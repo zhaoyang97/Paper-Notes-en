@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cf2f3c81a21e3a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/reverse_constitutional_ai_a_framework_for_controllable_toxic_data_generation_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/reverse_constitutional_ai_a_framework_for_controllable_toxic_data_generation_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reverse Constitutional AI: A Framework for Controllable Toxic Data Generation via Probability-Clamped RLAIF
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17769](https://arxiv.org/abs/2604.17769)  
 **Code**: [https://github.com/ZeroLoss-Lab/R-CAI](https://github.com/ZeroLoss-Lab/R-CAI)  
 **Area**: Safety  
-**Keywords**: Red Teaming, Adversarial Data Synthesis, Reverse Constitutional AI, Probability Clamping, RLAIF
+**Keywords**: Red Teaming, Adversarial Data Synthesis, Reverse Constitutional AI, Probability Clamping, RLAIF  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/reverse_constitutional_ai_a_framework_for_controllable_toxic_data_generation_via/](https://en.papernotes.org/ACL2026/llm_safety/reverse_constitutional_ai_a_framework_for_controllable_toxic_data_generation_via/)  
 
 ## TL;DR
 

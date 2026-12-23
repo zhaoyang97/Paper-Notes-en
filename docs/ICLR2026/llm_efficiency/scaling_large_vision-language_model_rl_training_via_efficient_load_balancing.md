@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51837efaa172a4f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_large_vision-language_model_rl_training_via_efficient_load_balancing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_large_vision-language_model_rl_training_via_efficient_load_balancing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Large Vision-Language Model RL Training via Efficient Load Balancing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aa14rlfR6k](https://openreview.net/forum?id=aa14rlfR6k)  
 **Code**: None  
 **Area**: LLM Efficiency / Multimodal VLM / RL Training Systems  
-**Keywords**: VLM Reinforcement Learning, Load Balancing, Sequence Sharding, Data Loading, Training Systems
+**Keywords**: VLM Reinforcement Learning, Load Balancing, Sequence Sharding, Data Loading, Training Systems  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_large_vision-language_model_rl_training_via_efficient_load_balancing/](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_large_vision-language_model_rl_training_via_efficient_load_balancing/)  
 
 ## TL;DR
 Addressing two major system bottlenecks in VLM Reinforcement Learning (RL) training—centralized multimodal data loading and extreme sequence load imbalance across GPUs—this paper proposes FlexRL, an end-to-end system. FlexRL utilizes ShadowLoader to offload visual data decoding/preprocessing to workers while passing only lightweight metadata on the controller, and employs FlexUlysses to adaptively shard sequences into fine-grained chunks for sub-sequence level load balancing. This achieved a maximum end-to-end throughput gain of 8.47× on a 128-GPU cluster.

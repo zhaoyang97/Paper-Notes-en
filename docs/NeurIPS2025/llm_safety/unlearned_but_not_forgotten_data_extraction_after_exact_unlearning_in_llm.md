@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a091055ec1b2219
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlearned but Not Forgotten: Data Extraction after Exact Unlearning in LLM
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24379](https://arxiv.org/abs/2505.24379)  
 **Code**: [GitHub](https://github.com/Nicholas0228/unlearned_data_extraction_llm)  
 **Area**: Medical Imaging
-**Keywords**: Data extraction attack, machine unlearning, LLM privacy, reversed model guidance, exact unlearning
+**Keywords**: Data extraction attack, machine unlearning, LLM privacy, reversed model guidance, exact unlearning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/](https://en.papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/)  
 
 ## TL;DR
 

@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 42c3773fcca4cd14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample-efficient and Scalable Exploration in Continuous-Time RL
+
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/](https://en.papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/)  
 
 ## Meta Info
 - **Conference**: ICLR 2026

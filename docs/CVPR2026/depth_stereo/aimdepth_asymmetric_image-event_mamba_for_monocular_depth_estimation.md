@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e9acee3815cba01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/aimdepth_asymmetric_image-event_mamba_for_monocular_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/aimdepth_asymmetric_image-event_mamba_for_monocular_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIMDepth: Asymmetric Image-Event Mamba for Monocular Depth Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_AIMDepth_Asymmetric_Image-Event_Mamba_for_Monocular_Depth_Estimation_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the paper)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Event Camera, Image-Event Fusion, Mamba/State Space Models, Cross-modal Alignment
+**Keywords**: Monocular Depth Estimation, Event Camera, Image-Event Fusion, Mamba/State Space Models, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/aimdepth_asymmetric_image-event_mamba_for_monocular_depth_estimation/](https://en.papernotes.org/CVPR2026/depth_stereo/aimdepth_asymmetric_image-event_mamba_for_monocular_depth_estimation/)  
 
 ## TL;DR
 AIMDepth introduces Mamba (State Space Models) to image-event monocular depth estimation for the first time. It employs a two-level modal alignment before fusion: bidirectional prior injection in the frequency domain (SCPG) for input-level alignment, and an asymmetric feature selection encoder (AME) for feature-level alignment. These are combined with a modal interaction local refinement module (ModiLocal), achieving SOTA performance on MVSEC/DENSE with only 8.69 GFLOPs.

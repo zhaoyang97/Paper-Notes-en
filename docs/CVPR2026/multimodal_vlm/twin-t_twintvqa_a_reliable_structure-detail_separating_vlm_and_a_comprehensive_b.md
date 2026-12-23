@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70eb21fba9da88e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Twin-T & TwintVQA: A Reliable Structure-Detail Separating VLM and a Comprehensive Benchmark for Chart and Table Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bao_Twin-T__TwintVQA_A_Reliable_Structure-Detail_Separating_VLM_and_a_CVPR_2026_paper.html)  
 **Code**: https://github.com/Samsara-1999/Twin-T-TwintVQA  
 **Area**: Multimodal VLM  
-**Keywords**: Chart Understanding, Table QA, Dual-Head Visual Encoding, Preference Learning, Evaluation Benchmark
+**Keywords**: Chart Understanding, Table QA, Dual-Head Visual Encoding, Preference Learning, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/](https://en.papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/)  
 
 ## TL;DR
 Twin-T explicitly separates and recombines chart structural cues (axes, grids, layout) and detail cues (values, legends, text) using a "dual-head image encoder + Schur-style fusion." It further enhances numerical and keyword fidelity via MINT preference learning. Accompanying this is the TwintVQA benchmark, covering 17 chart types, 11 tasks, and 3 formats. The 7B model outperforms GLM-4.5V-106B on mainstream chart-table leaderboards, approaching the performance of GPT-4o and Gemini-2.5-Pro.

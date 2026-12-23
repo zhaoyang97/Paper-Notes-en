@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dff9e93a0f63eb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldPose: A World Cup Dataset for Global 3D Human Pose Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2501.02771](https://arxiv.org/abs/2501.02771)  
 **Code**: [https://eth-ait.github.io/WorldPoseDataset/](https://eth-ait.github.io/WorldPoseDataset/) (dataset page)  
 **Area**: Human Understanding  
-**Keywords**: Multi-person pose estimation, global trajectory, SMPL, dataset, sports analysis
+**Keywords**: Multi-person pose estimation, global trajectory, SMPL, dataset, sports analysis  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/](https://en.papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)  
 
 ## TL;DR
 By leveraging the multi-view static camera infrastructure deployed in the 2022 FIFA World Cup stadiums, this work constructs WorldPose, the first large-scale multi-person global 3D pose estimation dataset. It contains approximately 2.5 million 3D poses and over 120 km of global trajectories, revealing the severe challenges that existing global pose estimation methods face in multi-person scenarios.

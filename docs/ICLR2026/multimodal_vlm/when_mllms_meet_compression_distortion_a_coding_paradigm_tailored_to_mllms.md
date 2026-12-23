@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9c195f4b67b815c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # When MLLMs Meet Compression Distortion: A Coding Paradigm Tailored to MLLMs
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/) (ICLR 2026 conference paper)  
 **Code**: https://github.com/jmliu206/CoTAM  
 **Area**: Multimodal VLM / Image Coding  
-**Keywords**: MLLM Image Coding, Compression Distortion, Rate Allocation, CLIP Semantic Prior, Cross-level Features
+**Keywords**: MLLM Image Coding, Compression Distortion, Rate Allocation, CLIP Semantic Prior, Cross-level Features  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/)  
 
 ## TL;DR
 The authors systematically analyze the impact of image compression distortion on Multimodal Large Language Models (MLLMs), identifying "cross-level features" as the most vulnerable. Consequently, they propose CoTAM, an image codec tailored for MLLMs. It utilizes shallow CLIP attention for semantic rate allocation at the encoder and preserves multi-level information via a reconstruction prior, adapters, and multi-level losses at the decoder, saving up to 35.99% bitrate while maintaining downstream performance.

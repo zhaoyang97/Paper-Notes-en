@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d71e3e35fc1467e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Estimation of Kernel Surrogate Models for Task Attribution
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03783](https://arxiv.org/abs/2602.03783)  
 **Code**: [https://github.com/VirtuosoResearch/Kernel-surrogate-models](https://github.com/VirtuosoResearch/Kernel-surrogate-models)  
 **Area**: Reinforcement Learning  
-**Keywords**: task attribution, kernel surrogate model, influence function, data attribution, kernel ridge regression
+**Keywords**: task attribution, kernel surrogate model, influence function, data attribution, kernel ridge regression  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/)  
 
 ## TL;DR
 This work proposes Kernel Surrogate Models (KernelSM) for task attribution, utilizing RBF kernel ridge regression to capture non-linear interaction effects between tasks. Combined with an efficient estimation algorithm via gradient projection to avoid redundant training, it achieves a 25% correlation improvement over linear surrogate and influence function baselines in scenarios such as mathematical reasoning, in-context learning, and multi-objective RL.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95ee77bce2dfdb74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Latent Concepts for Detecting Out-of-Distribution Objects
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Learning_Latent_Concepts_for_Detecting_Out-of-Distribution_Objects_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: OOD Object Detection, Object-Centric Learning, Slot Attention, Concept Binding, Open World
+**Keywords**: OOD Object Detection, Object-Centric Learning, Slot Attention, Concept Binding, Open World  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/](https://en.papernotes.org/CVPR2026/llm_safety/learning_latent_concepts_for_detecting_out-of-distribution_objects/)  
 
 ## TL;DR
 UNO-Adapter injects "unknown" concepts into a **fully frozen** detector in a plug-and-play manner. It first abstracts the entire image into sparse concepts using unsupervised object-centric slots, then binds these concepts to the detector's instance features during inference, combined with an image-level OOD score. Without modifying any detector weights, it reduces the FPR95 on BDD-100K by up to 11.96% compared to the previous state-of-the-art.

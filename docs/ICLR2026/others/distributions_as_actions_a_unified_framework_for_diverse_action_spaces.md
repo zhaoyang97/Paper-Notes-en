@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 1f777005287188bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # DA-AC: Distributions as Actions — A Unified RL Framework for Diverse Action Spaces
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 1f777005287188bc
 **Code**: [GitHub](https://github.com/hejm37/da-ac)  
 **Area**: Others  
 **Keywords**: Unified action space, distribution parameterization, deterministic policy gradient, discrete-continuous hybrid control, variance reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/](https://en.papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/)  
 
 ## TL;DR
 DA-AC proposes treating the parameters of action distributions (such as softmax probabilities or Gaussian mean/variance) as the "actions" output by the agent, moving the action sampling process into the environment. This allows a unified deterministic policy gradient framework to handle discrete, continuous, and hybrid action spaces. The method theoretically guarantees strictly lower variance than LR and RP estimators and achieves competitive or SOTA performance across 40+ environments.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9780023e81e0ff4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlphaSAGE: Structure-Aware Alpha Mining via GFlowNets for Robust Exploration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zRKF4ln2VE](https://openreview.net/forum?id=zRKF4ln2VE)  
 **Code**: https://github.com/BerkinChen/AlphaSAGE  
 **Area**: Quantitative Finance / Generative Flow Networks / Symbolic Expression Mining  
-**Keywords**: alpha mining, GFlowNets, RGCN, structure-aware, diversity reward
+**Keywords**: alpha mining, GFlowNets, RGCN, structure-aware, diversity reward  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/](https://en.papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/)  
 
 ## TL;DR
 AlphaSAGE reformulates formulaic alpha mining in quantitative stock selection from "Reinforcement Learning maximizing expected return" to "Generative Flow Networks (GFlowNets) sampling proportional to rewards." By incorporating an RGCN structural encoder and multifaceted dense rewards, the method discovers a collection of alpha factors that are simultaneously predictive, low-correlated, and structurally novel, significantly outperforming existing RL/GA/LLM baselines across Chinese and US stock markets.

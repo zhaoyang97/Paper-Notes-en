@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f88e33f440573a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-supervised Feature Adaptation for 3D Industrial Anomaly Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.03145](https://arxiv.org/abs/2401.03145)  
 **Code**: Not released  
 **Area**: Human Understanding  
-**Keywords**: 3D anomaly detection, multimodal feature adaptation, self-supervised learning, memory bank, industrial inspection
+**Keywords**: 3D anomaly detection, multimodal feature adaptation, self-supervised learning, memory bank, industrial inspection  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/](https://en.papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/)  
 
 ## TL;DR
 

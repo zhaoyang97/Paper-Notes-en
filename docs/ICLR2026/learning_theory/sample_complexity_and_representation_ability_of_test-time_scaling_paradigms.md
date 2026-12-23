@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3510d20ee19bc3a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample Complexity and Representation Ability of Test-time Scaling Paradigms
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RJDIX75TEE](https://openreview.net/forum?id=RJDIX75TEE)  
 **Code**: https://github.com/LithiumDA/Representation-Ability-of-Test-time-Scaling  
 **Area**: Learning Theory / LLM Inference / Test-time Scaling  
-**Keywords**: Sample Complexity, Self-consistency, best-of-n, Self-correction, Transformer Expressivity
+**Keywords**: Sample Complexity, Self-consistency, best-of-n, Self-correction, Transformer Expressivity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/](https://en.papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/)  
 
 ## TL;DR
 This paper theoretically characterizes the efficiency of three test-time scaling strategies: it proves that self-consistency requires $\Theta(1/\Delta^2)$ samples while best-of-n requires only $\Theta(1/\Delta)$ samples ($\Delta$ being the probability gap between the correct and sub-optimal answers). It also constructively proves that self-correction with verifier feedback allows a single Transformer to simulate "online learning over multiple experts" at test time, extending Transformer expressivity theory from single-task to multi-task settings.

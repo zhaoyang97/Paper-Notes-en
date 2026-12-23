@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bb0c1a10bac3f04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/robust_remote_sensing_image-text_retrieval_with_noisy_correspondence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/robust_remote_sensing_image-text_retrieval_with_noisy_correspondence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Remote Sensing Image–Text Retrieval with Noisy Correspondence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Robust_Remote_Sensing_Image-Text_Retrieval_with_Noisy_Correspondence_CVPR_2026_paper.html)  
 **Code**: https://github.com/MSFLabX/RRSITR  
 **Area**: RS Image-Text Retrieval / Multimodal VLM  
-**Keywords**: Noisy Correspondence, RSITR, Self-paced Learning, Robust Triplet Loss, CLIP
+**Keywords**: Noisy Correspondence, RSITR, Self-paced Learning, Robust Triplet Loss, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/robust_remote_sensing_image-text_retrieval_with_noisy_correspondence/](https://en.papernotes.org/CVPR2026/remote_sensing/robust_remote_sensing_image-text_retrieval_with_noisy_correspondence/)  
 
 ## TL;DR
 This paper investigates the "Noisy Correspondence" issue (misaligned image-text pairs) in Remote Sensing Image-Text Retrieval (RSITR) for the first time and proposes the RRSITR framework. By categorizing training pairs into clean, fuzzy, and noisy sets based on contrastive loss, the method utilizes multimodal self-paced learning for easy-to-hard scheduling and applies a robust triplet loss with dynamic soft margins to noisy pairs. It significantly outperforms existing SOTA, particularly under high noise rates.

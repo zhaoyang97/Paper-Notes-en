@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 373433da36c28a8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lifelong Embodied Navigation Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 373433da36c28a8d
 **Code**: https://github.com/WangXudongSIA/Uni-Walker  
 **Area**: Robotics / Embodied Navigation / Lifelong Learning  
 **Keywords**: Embodied Navigation, Lifelong Learning, Catastrophic Forgetting, LoRA Experts, Navigation Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/](https://en.papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/)  
 
 ## TL;DR
 This paper proposes the Lifelong Embodied Navigation Learning task and the Uni-Walker framework, enabling LLM-driven embodied navigation agents to sequentially learn multiple navigation tasks (VLN, OLN, DUN). This approach allows the agent to absorb new scenes and instruction styles while significantly reducing the forgetting of previous tasks.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 88a5789591b61c63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/acpv-net_all-class_polygonal_vectorization_for_seamless_vector_map_generation_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/acpv-net_all-class_polygonal_vectorization_for_seamless_vector_map_generation_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACPV-Net: All-Class Polygonal Vectorization for Seamless Vector Map Generation from Aerial Imagery
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16616](https://arxiv.org/abs/2603.16616)  
 **Code**: [HeinzJiao/ACPV-Net](https://github.com/HeinzJiao/ACPV-Net)  
 **Area**: Remote Sensing  
-**Keywords**: polygonal vectorization, vector map generation, planar partition, conditional diffusion, topological consistency, aerial imagery
+**Keywords**: polygonal vectorization, vector map generation, planar partition, conditional diffusion, topological consistency, aerial imagery  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/acpv-net_all-class_polygonal_vectorization_for_seamless_vector_map_generation_fr/](https://en.papernotes.org/CVPR2026/remote_sensing/acpv-net_all-class_polygonal_vectorization_for_seamless_vector_map_generation_fr/)  
 
 ## TL;DR
 

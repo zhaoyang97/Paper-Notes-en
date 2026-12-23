@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a18515d64f08cce7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Cognac Shot To Forget Bad Memories: Corrective Unlearning for Graph Neural Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.00789](https://arxiv.org/abs/2412.00789)  
 **Code**: [https://github.com/corrective-unlearning-for-gnns](https://github.com/corrective-unlearning-for-gnns)  
 **Area**: Graph Learning  
-**Keywords**: Graph Neural Networks, Corrective Unlearning, Adversarial Manipulation, Message Passing, Graph Unlearning
+**Keywords**: Graph Neural Networks, Corrective Unlearning, Adversarial Manipulation, Message Passing, Graph Unlearning  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/](https://en.papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/)  
 
 ## TL;DR
 Cognac is proposed as the first effective corrective unlearning method for GNNs. By alternating between Contrastive Unlearning on Graph Neighborhoods (CoGN) and AsCent DesCent DeCoupled (AC⚡DC), it restores performance close to the oracle (trained on fully clean data) while identifying only 5% of the manipulated entities, achieving 8× higher efficiency than retraining from scratch.

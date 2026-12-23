@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36cc2cf34eac4767
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/free-grained_hierarchical_visual_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/free-grained_hierarchical_visual_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free-Grained Hierarchical Visual Recognition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.14737](https://arxiv.org/abs/2510.14737)  
 **Code**: [FreeGrainLearning](https://github.com/seulkipark/FreeGrainLearning)  
 **Area**: Self-Supervised  
-**Keywords**: Hierarchical Classification, Mixed-Granularity Labeling, Semi-Supervised Learning, Text-Guided, Taxonomy
+**Keywords**: Hierarchical Classification, Mixed-Granularity Labeling, Semi-Supervised Learning, Text-Guided, Taxonomy  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/free-grained_hierarchical_visual_recognition/](https://en.papernotes.org/CVPR2026/self_supervised/free-grained_hierarchical_visual_recognition/)  
 
 ## TL;DR
 

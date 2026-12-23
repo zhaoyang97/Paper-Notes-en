@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 36189d380a187556
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniQL: Unified Quantization and Low-Rank Compression for Adaptive Edge LLMs
 
 **Conference**: ICLR 2024 (Note: Input stated ICLR 2026, keeping as-is)  
@@ -22,6 +25,7 @@ content_hash: 36189d380a187556
 **Code**: https://github.com/enyac-group/UniQL (To be open-sourced)  
 **Area**: Model Compression  
 **Keywords**: Post-training quantization, structured pruning, low-rank decomposition, edge LLMs, state space models  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/](https://en.papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/)  
 
 ## TL;DR
 UniQL unifies post-training quantization and structured low-rank pruning into a "compute once in cloud, trim as needed on edge" pipeline. By employing pseudo-inverse-free weight ordering, quantization-aware SVD, and state-aware ordering, it enables Transformer, SSM, and hybrid models to configure 0–35% pruning rates in real-time on-device based on system load. After a single compression, the method achieves 4×–5.7× memory compression and 2.7×–3.4× throughput improvement while maintaining accuracy close to the original model.

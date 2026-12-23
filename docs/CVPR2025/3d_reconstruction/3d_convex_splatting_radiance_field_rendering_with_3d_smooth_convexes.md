@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e968b24faed60e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Convex Splatting: Radiance Field Rendering with 3D Smooth Convexes
 
 **Conference**: CVPR 2025 (Highlight)  
@@ -22,6 +25,7 @@ content_hash: 8e968b24faed60e7
 **Code**: [https://convexsplatting.github.io/](https://convexsplatting.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Convex Primitives, Smooth Convex, Differentiable Rendering, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/)  
 
 ## TL;DR
 Replaces Gaussian primitives with 3D smooth convex primitives for radiance field rendering. By defining convex hulls using point sets + LogSumExp smoothing + custom CUDA rasterizer, this method outperforms 3DGS on T&T and Deep Blending using fewer primitives.

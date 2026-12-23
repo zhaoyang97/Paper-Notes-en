@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ceff36bfa59789c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ceff36bfa59789c0
 **Code**: To be confirmed (Committed to open-source MLE-Bench)  
 **Area**: Interpretability / Multi-modal LLM Analysis  
 **Keywords**: Visual Priors, Language Pre-training, Multimodal Large Language Models, Data Proportions, Perception-Reasoning Separation, MLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/](https://en.papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/)  
 
 ## TL;DR
 Through 100+ controlled experiments (consuming 500,000 GPU hours), this study systematically dismantles why "text-only LLMs develop visual capabilities." It discovers that visual priors are separable into **reasoning priors** (derived from code/math/academic data, growing monotonically with proportion and universal across visual encoders) and **perception priors** (diffusely derived from broad corpora, more dependent on visual encoders and instruction tuning). Based on this, it provides a "reasoning-heavy, minimal visual description" pre-training data recipe, validated at a $1T$ token scale to produce stronger vision-aware LLMs.

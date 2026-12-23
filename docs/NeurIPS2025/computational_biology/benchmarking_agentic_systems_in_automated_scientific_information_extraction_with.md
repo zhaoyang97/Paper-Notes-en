@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f58d8d9c0817a993
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/benchmarking_agentic_systems_in_automated_scientific_information_extraction_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/benchmarking_agentic_systems_in_automated_scientific_information_extraction_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Agentic Systems in Automated Scientific Information Extraction with ChemX
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00795](https://arxiv.org/abs/2510.00795)  
 **Code**: [ChemX](https://ai-chem.github.io/ChemX)  
 **Area**: Agent / Scientific Information Extraction
-**Keywords**: Chemical Information Extraction, Multimodal Benchmark, Agent Evaluation, Nanomaterials, Small Molecules
+**Keywords**: Chemical Information Extraction, Multimodal Benchmark, Agent Evaluation, Nanomaterials, Small Molecules  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/benchmarking_agentic_systems_in_automated_scientific_information_extraction_with/](https://en.papernotes.org/NeurIPS2025/computational_biology/benchmarking_agentic_systems_in_automated_scientific_information_extraction_with/)  
 
 ## TL;DR
 This paper constructs ChemX — a suite of 10 multimodal chemical data extraction benchmark datasets manually annotated and validated by domain experts, spanning nanomaterials and small molecules. It systematically evaluates state-of-the-art agentic systems including ChatGPT Agent, SLM-Matrix, FutureHouse, and nanoMINER, as well as frontier LLMs such as GPT-5 and GPT-5 Thinking. The proposed single-agent method achieves F1=0.61 on the nanozyme dataset through structured document preprocessing (marker-pdf → Markdown → LLM extraction), surpassing all general-purpose multi-agent systems, while revealing systemic challenges in chemical information extraction such as SMILES parsing failures and terminology ambiguity.

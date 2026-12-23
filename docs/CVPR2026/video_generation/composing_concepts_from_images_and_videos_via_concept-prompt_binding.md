@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23ed2f0e6eaae685
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composing Concepts from Images and Videos via Concept-prompt Binding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.09824](https://arxiv.org/abs/2512.09824)  
 **Code**: [Project Page](https://refkxh.github.io/BiCo_Webpage)  
 **Area**: Video Generation  
-**Keywords**: Visual Concept Composition, Diffusion Transformer, Video Personalization, Concept Binding, Temporal Decoupling
+**Keywords**: Visual Concept Composition, Diffusion Transformer, Video Personalization, Concept Binding, Temporal Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/](https://en.papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/)  
 
 ## TL;DR
 The authors propose Bind & Compose (BiCo), a one-shot method that binds visual concepts to prompt tokens via a hierarchical binder structure and achieves flexible image-video concept composition through token-level assembly. It significantly outperforms previous methods in concept consistency, prompt fidelity, and motion quality.

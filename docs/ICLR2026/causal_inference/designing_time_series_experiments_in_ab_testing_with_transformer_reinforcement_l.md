@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97b63e13ef90fafc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Time Series Experiments in A/B Testing with Transformer Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=T9PNKPmjGc](https://openreview.net/forum?id=T9PNKPmjGc)  
 **Code**: To be confirmed (authors promised to open-source in supplementary materials)  
 **Area**: Causal Inference / Experimental Design / A/B Testing / Reinforcement Learning / Time Series Experiments  
-**Keywords**: A/B Testing, Experimental Design, Average Treatment Effect, Carryover Effect, Transformer Reinforcement Learning
+**Keywords**: A/B Testing, Experimental Design, Average Treatment Effect, Carryover Effect, Transformer Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/](https://en.papernotes.org/ICLR2026/causal_inference/designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/)  
 
 ## TL;DR
 Addressing the problem of how to allocate treatments (new vs. old strategy) in time-series experiments to minimize the MSE of ATE estimation. The paper proves an impossibility theorem stating that "allocation strategies ignoring full history are necessarily suboptimal." It then uses a Transformer to encode the full history into states and a double deep Q-network to learn the optimal allocation strategy using MSE directly as the (negative) reward. Across synthetic data, dispatch simulators, and real ride-hailing data, the MSE of this approach is consistently lower than various switchback and MDP-based designs.

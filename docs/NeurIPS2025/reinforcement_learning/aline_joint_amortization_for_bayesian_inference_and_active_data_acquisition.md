@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37ccbe4699a199f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALINE: Joint Amortization for Bayesian Inference and Active Data Acquisition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07259](https://arxiv.org/abs/2506.07259)  
 **Code**: Available  
 **Area**: Reinforcement Learning / Bayesian Inference
-**Keywords**: Amortized Inference, Active Learning, Bayesian Experimental Design, Transformer, Information Gain
+**Keywords**: Amortized Inference, Active Learning, Bayesian Experimental Design, Transformer, Information Gain  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/)  
 
 ## TL;DR
 ALINE proposes a unified framework for amortized Bayesian inference and active data acquisition. By combining a Transformer architecture with RL-based training, the model simultaneously learns to strategically select the most informative data points and perform instant posterior inference. It further supports flexible data acquisition targeting specific parameter subsets or predictive objectives.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5270f6078a79c931
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/exgra-med_extended_context_graph_alignment_for_medical_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/exgra-med_extended_context_graph_alignment_for_medical_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExGra-Med: Extended Context Graph Alignment for Medical Vision-Language Models
 
 **Conference**: NeurIPS 2025  
@@ -22,6 +25,7 @@ content_hash: 5270f6078a79c931
 **Code**: Yes (ExGra-Med Official Repository)  
 **Area**: Multimodal VLM  
 **Keywords**: Medical VLM, Multi-graph Alignment, Vision-Language Pre-training, Instruction Tuning, Data Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/exgra-med_extended_context_graph_alignment_for_medical_vision-language_models/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/exgra-med_extended_context_graph_alignment_for_medical_vision-language_models/)  
 
 ## TL;DR
 ExGra-Med proposes a multi-graph alignment framework that jointly aligns the graph structural relations of images, instruction responses, and extended context descriptions in latent spaces. With only 10% of pre-training data, it matches the performance of LLaVA-Med trained on 100% data, while outperforming existing SOTAs on multiple medical VQA tasks.

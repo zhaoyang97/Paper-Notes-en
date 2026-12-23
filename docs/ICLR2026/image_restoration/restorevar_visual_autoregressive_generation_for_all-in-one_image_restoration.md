@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85315a32cf3b7633
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/restorevar_visual_autoregressive_generation_for_all-in-one_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/restorevar_visual_autoregressive_generation_for_all-in-one_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # RestoreVAR: Visual Autoregressive Generation for All-in-One Image Restoration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yvXtCn2zfz](https://openreview.net/forum?id=yvXtCn2zfz)  
 **Code**: Not yet public  
 **Area**: Image Restoration / All-in-One Image Restoration  
-**Keywords**: Visual Autoregressive, All-in-One Image Restoration, Multi-scale Quantization, Latent Space Refinement, Generative Restoration
+**Keywords**: Visual Autoregressive, All-in-One Image Restoration, Multi-scale Quantization, Latent Space Refinement, Generative Restoration  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/restorevar_visual_autoregressive_generation_for_all-in-one_image_restoration/](https://en.papernotes.org/ICLR2026/image_restoration/restorevar_visual_autoregressive_generation_for_all-in-one_image_restoration/)  
 
 ## TL;DR
 RestoreVAR adapts the visual autoregressive model VAR from pure image generation into an all-in-one image restoration model. It utilizes continuous latents of degraded images as cross-attention conditions, further supplemented by a latent refiner and a continuous latent decoder to recover details. It achieves superior restoration quality among generative AiOR methods while reducing the multi-second inference time of LDM-based methods to approximately 0.201 seconds.

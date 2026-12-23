@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8e1a1f91499a8a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/) for clean math rendering, diagrams, and cross-venue search.
+
 # CineSRD: Leveraging Visual, Acoustic, and Linguistic Cues for Open-World Visual Media Speaker Diarization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16966](https://arxiv.org/abs/2603.16966)  
 **Code**: [Available](https://github.com/BSTLL/CineSRD)  
 **Area**: Video Understanding  
-**Keywords**: Speaker Diarization, Multi-modal Fusion, Visual Anchor Clustering, Audio Language Model, Open-world
+**Keywords**: Speaker Diarization, Multi-modal Fusion, Visual Anchor Clustering, Audio Language Model, Open-world  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/](https://en.papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/)  
 
 ## TL;DR
 

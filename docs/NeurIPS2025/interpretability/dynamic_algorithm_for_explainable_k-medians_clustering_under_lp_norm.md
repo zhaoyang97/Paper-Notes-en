@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5d60791624ebd56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/dynamic_algorithm_for_explainable_k-medians_clustering_under_lp_norm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/dynamic_algorithm_for_explainable_k-medians_clustering_under_lp_norm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Algorithm for Explainable k-medians Clustering under lp Norm
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.01150](https://arxiv.org/abs/2512.01150)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Explainable clustering, k-medians, decision trees, dynamic algorithms, approximation ratio
+**Keywords**: Explainable clustering, k-medians, decision trees, dynamic algorithms, approximation ratio  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/dynamic_algorithm_for_explainable_k-medians_clustering_under_lp_norm/](https://en.papernotes.org/NeurIPS2025/interpretability/dynamic_algorithm_for_explainable_k-medians_clustering_under_lp_norm/)  
 
 ## TL;DR
 This paper presents the first explainable k-medians clustering algorithm for general $\ell_p$ norms, achieving an approximation ratio of $\tilde{O}(p(\log k)^{1+1/p-1/p^2})$ (improving the best known bound for $p=2$), along with the first dynamic variant: maintaining an explainable clustering under center insertions/deletions with $O(d \log^3 k)$ amortized update time and $O(\log k)$ amortized reassignments.

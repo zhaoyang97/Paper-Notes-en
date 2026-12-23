@@ -12,13 +12,17 @@ tags:
   - "Symbolic Subspace"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking State Tracking in Recurrent Models Through Error Control Dynamics
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07755](https://arxiv.org/abs/2605.07755)  
 **OpenReview**: [https://openreview.net/forum?id=WUTtJ13Ih0](https://openreview.net/forum?id=WUTtJ13Ih0)  
 **Area**: Learning Theory  
-**Keywords**: Recurrent Neural Networks, State-Space Models, State Tracking, Error Control Dynamics, Symbolic Subspace
+**Keywords**: Recurrent Neural Networks, State-Space Models, State Tracking, Error Control Dynamics, Symbolic Subspace  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/](https://en.papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/)  
 
 ## TL;DR
 This paper investigates recurrent state tracking through error control dynamics, proving that affine recurrent models (including SSMs and Linear Attention) inevitably act as the identity on state-separating subspaces once preserving state representations, and establishing a quantitative distinguishability ratio framework that accurately predicts downstream length generalization collapse.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 368a3861f101f645
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/memerag_a_multilingual_end-to-end_meta-evaluation_benchmark_for_retrieval_augmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/memerag_a_multilingual_end-to-end_meta-evaluation_benchmark_for_retrieval_augmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEMERAG: A Multilingual End-to-End Meta-Evaluation Benchmark for Retrieval Augmented Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 368a3861f101f645
 **Code**: [GitHub](https://github.com/amazon-science/MEMERAG)  
 **Area**: NLP / RAG Evaluation / Multilingual  
 **Keywords**: RAG, Meta-Evaluation, Multilingual, Faithfulness, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/memerag_a_multilingual_end-to-end_meta-evaluation_benchmark_for_retrieval_augmen/](https://en.papernotes.org/ACL2025/information_retrieval/memerag_a_multilingual_end-to-end_meta-evaluation_benchmark_for_retrieval_augmen/)  
 
 ## TL;DR
 

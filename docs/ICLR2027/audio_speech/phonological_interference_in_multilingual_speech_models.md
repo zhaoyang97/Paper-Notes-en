@@ -14,6 +14,9 @@ content_hash: 100f54136fe54de6
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phonological Interference in Multilingual Speech Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=XSBrOVGVXn](https://openreview.net/forum?id=XSBrOVGVXn)  
 **Paper**: [https://moranyanuka.github.io/phonological-interference](https://moranyanuka.github.io/phonological-interference)  
 **Area**: Audio & Speech  
-**Keywords**: Multilingual Speech Models, Phonological Interference, Code-Switching, Language Subspace, Inference-Time Intervention
+**Keywords**: Multilingual Speech Models, Phonological Interference, Code-Switching, Language Subspace, Inference-Time Intervention  
+**Web**: [https://en.papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/](https://en.papernotes.org/ICLR2027/audio_speech/phonological_interference_in_multilingual_speech_models/)  
 
 ## TL;DR
 This paper identifies phonological interference—a systematic failure mode where multilingual phoneme-level speech models infer a single language from global context and impose its phonology over local phoneme decisions—traces it causally to a 15-dimensional whitened language subspace, and introduces Windowed Language Estimation (WLE), an inference-time repair without external language labels that removes 34%–69% of interference across two phone recognizers and a TTS model while leaving monolingual performance virtually intact.

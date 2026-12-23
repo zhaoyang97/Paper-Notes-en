@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5816e4c57b6465be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Directional Sheaf Hypergraph Networks: Unifying Learning on Directed and Undirected Hypergraphs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04727](https://arxiv.org/abs/2510.04727)  
 **Code**: [GitHub](https://github.com/EmaMule/DirectionalSheafHypergraphs)  
 **Area**: Others  
-**Keywords**: sheaf neural networks, directed hypergraphs, Laplacian, spectral methods, heterophily
+**Keywords**: sheaf neural networks, directed hypergraphs, Laplacian, spectral methods, heterophily  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect/](https://en.papernotes.org/ICLR2026/optimization/directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect/)  
 
 ## TL;DR
 

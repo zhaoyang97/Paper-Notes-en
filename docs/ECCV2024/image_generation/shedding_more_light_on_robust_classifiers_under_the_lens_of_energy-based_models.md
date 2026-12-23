@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 4537de585cae4de9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/shedding_more_light_on_robust_classifiers_under_the_lens_of_energy-based_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/shedding_more_light_on_robust_classifiers_under_the_lens_of_energy-based_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shedding More Light on Robust Classifiers under the lens of Energy-based Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.06315](https://arxiv.org/abs/2407.06315)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/shedding_more_light_on_robust_classifiers_under_the_lens_of_energy-based_models/](https://en.papernotes.org/ECCV2024/image_generation/shedding_more_light_on_robust_classifiers_under_the_lens_of_energy-based_models/)  
 
 ## TL;DR
 

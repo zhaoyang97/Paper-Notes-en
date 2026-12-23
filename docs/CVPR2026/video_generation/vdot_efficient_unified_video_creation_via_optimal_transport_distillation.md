@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0107244cc0ae5c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VDOT: Efficient Unified Video Creation via Optimal Transport Distillation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VDOT_Efficient_Unified_Video_Creation_via_Optimal_Transport_Distillation_CVPR_2026_paper.html)  
 **Code**: https://vdot-page.github.io (Project Page)  
 **Area**: Video Generation / Diffusion Model Distillation  
-**Keywords**: Unified Video Creation, Distribution Matching Distillation (DMD), Optimal Transport, Few-step Generation, Adversarial Discriminator
+**Keywords**: Unified Video Creation, Distribution Matching Distillation (DMD), Optimal Transport, Few-step Generation, Adversarial Discriminator  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/](https://en.papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/)  
 
 ## TL;DR
 VDOT distills a 14B unified video creation model (VACE-Wan2.1) into a few-step generator requiring only 4 denoising steps. The key lies in **introducing the entropic optimal transport (OT) distance for the first time** as a geometric constraint within Distribution Matching Distillation (DMD). This relieves the zero-forcing and gradient explosion/collapse issues of KL-divergence-based distillation in few-step regimes. Combining this with an adversarial discriminator that leverages real videos, VDOT achieves 4-step generation qualities that match or even exceed the 100-step performance of the teacher.

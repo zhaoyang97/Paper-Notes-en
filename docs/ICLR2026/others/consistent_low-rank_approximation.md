@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b5ebc0175e8f0f02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/consistent_low-rank_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/consistent_low-rank_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Low-Rank Approximation
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.02148](https://arxiv.org/abs/2603.02148)  
 **Code**: To be confirmed  
 **Area**: Others  
-**Keywords**: low-rank approximation, streaming algorithm, consistency, recourse, online algorithm
+**Keywords**: low-rank approximation, streaming algorithm, consistency, recourse, online algorithm  
+**Web**: [https://en.papernotes.org/ICLR2026/others/consistent_low-rank_approximation/](https://en.papernotes.org/ICLR2026/others/consistent_low-rank_approximation/)  
 
 ## TL;DR
 The paper proposes and systematically studies the "Consistent Low-Rank Approximation" problem—maintaining a near-optimal rank-$k$ approximation of a matrix whose rows arrive in a stream while minimizing the total change in the solution (recourse). It proves that $O(k/\varepsilon \cdot \log(nd))$ recourse is feasible under additive error, $k^{3/2}/\varepsilon^2 \cdot \text{polylog}$ recourse is feasible under $(1+\varepsilon)$ multiplicative error, and provides a lower bound of $\Omega(k/\varepsilon \cdot \log(n/k))$.

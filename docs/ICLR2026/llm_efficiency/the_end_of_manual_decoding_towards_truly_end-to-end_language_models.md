@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b7c65373883cd746
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The End of Manual Decoding: Towards Truly End-to-End Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b7c65373883cd746
 **Code**: https://github.com/Zacks917/AutoDeco  
 **Area**: LLM Efficiency  
 **Keywords**: Adaptive decoding, temperature prediction, top-p, end-to-end, differentiable sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/)  
 
 ## TL;DR
 This paper proposes AutoDeco, which attaches two lightweight prediction heads to a standard Transformer. It enables the model to predict the temperature and top-p for each decoding step, transforming the manually tuned decoding process into a differentiable, end-to-end trainable component. Across 8 benchmarks, it consistently outperforms default sampling and matches the "oracle" upper bound obtained by tuning parameters on the test set, with almost zero extra latency.

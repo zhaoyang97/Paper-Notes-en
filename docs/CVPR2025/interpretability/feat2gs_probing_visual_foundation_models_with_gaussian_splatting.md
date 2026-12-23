@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34a5c0435e122619
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feat2GS: Probing Visual Foundation Models with Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09606](https://arxiv.org/abs/2412.09606)  
 **Code**: [https://github.com/fanegg/Feat2GS](https://github.com/fanegg/Feat2GS)  
 **Area**: Interpretability  
-**Keywords**: Visual Foundation Models, 3D Perception, Gaussian Splatting, Novel View Synthesis, Probing Evaluation
+**Keywords**: Visual Foundation Models, 3D Perception, Gaussian Splatting, Novel View Synthesis, Probing Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/](https://en.papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/)  
 
 ## TL;DR
 This paper proposes Feat2GS, a unified framework that decodes 2D features of Visual Foundation Models (VFMs) into 3D Gaussian attributes via a lightweight MLP. It probes the geometric and texture awareness of VFMs individually on the novel view synthesis task, comprehensively evaluating the 3D awareness of over 10 VFMs on large-scale diverse datasets without requiring 3D ground-truth data.

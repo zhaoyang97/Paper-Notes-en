@@ -14,12 +14,16 @@ date: 2026-11-08
 content_hash: b2204cab3786cb87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Test-taking to Cognitive Scaffolding: A Pedagogical Diagnostic Benchmark for LLMs on English Standardized Tests
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.149/)  
 **Area**: LLM Evaluation  
-**Keywords**: cognitive diagnostic benchmark, English standardized tests, multimodal reasoning, distractor rationale analysis, pedagogical scaffolding
+**Keywords**: cognitive diagnostic benchmark, English standardized tests, multimodal reasoning, distractor rationale analysis, pedagogical scaffolding  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/](https://en.papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/)  
 
 ## TL;DR
 This paper introduces ESTBOOK, a formalized pedagogical diagnostic benchmark spanning 10,576 multimodal questions across five major English standardized exams (SAT, GRE, GMAT, TOEFL, IELTS), which models test-solving as structured cognitive trajectories to pinpoint LLMs' "Integration Bottleneck" and validates lightweight, diagnostic-guided cognitive scaffolds that achieve dramatic performance gains.

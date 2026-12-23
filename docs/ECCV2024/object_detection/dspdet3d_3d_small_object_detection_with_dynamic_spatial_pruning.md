@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b3bf486c9bbfe00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSPDet3D: 3D Small Object Detection with Dynamic Spatial Pruning
 
 **Conference**: ECCV2024  
 **arXiv**: [2305.03716](https://arxiv.org/abs/2305.03716)  
 **Code**: [https://github.com/xuxw98/DSPDet3D](https://github.com/xuxw98/DSPDet3D)  
 **Area**: Object Detection  
-**Keywords**: 3D Small Object Detection, Dynamic Spatial Pruning, Sparse Convolution, Multi-scale Detection, Point Cloud
+**Keywords**: 3D Small Object Detection, Dynamic Spatial Pruning, Sparse Convolution, Multi-scale Detection, Point Cloud  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/](https://en.papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)  
 
 ## TL;DR
 Proposed a Dynamic Spatial Pruning (DSP) strategy to progressively remove voxel features in areas where large objects have already been detected within the decoders of multi-scale 3D detectors. This allows the detector to process scenes at extremely high spatial resolutions, significantly improving small object detection accuracy (ScanNet small object mAP@0.25 boosted from 27.5% to 44.8%) while reducing GPU memory to 1/5 of the baseline method with the same resolution.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32337c50d4602b70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeBind: Decoupled Representation Learning for Multimodal Alignment with Unified Compositional Codebook
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.18257](https://arxiv.org/abs/2605.18257)  
 **Code**: https://visual-ai.github.io/codebind  
 **Area**: Multimodal Alignment / 3D Vision  
-**Keywords**: Multimodal Representation, Compositional Vector Quantization, Shared-specific Decoupling, Codebook, Cross-modal Retrieval
+**Keywords**: Multimodal Representation, Compositional Vector Quantization, Shared-specific Decoupling, Codebook, Cross-modal Retrieval  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/](https://en.papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/)  
 
 ## TL;DR
 CodeBind revamps ImageBind/ViT-Lens style multimodal alignment using shared-specific representation decoupling and a compositional VQ codebook. It simultaneously improves cross-modal classification/retrieval across nine modalities while preserving stronger mode-specific fine-grained information.

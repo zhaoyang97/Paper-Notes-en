@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1704c345983fc154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk-Sensitive Exponential Actor Critic
 
 **Conference**: AAAI2026
 **arXiv**: [2602.07202](https://arxiv.org/abs/2602.07202)  
 **Area**: Reinforcement Learning
-**Keywords**: risk-sensitive RL, entropic risk measure, policy gradient, actor-critic, numerical stability
+**Keywords**: risk-sensitive RL, entropic risk measure, policy gradient, actor-critic, numerical stability  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/](https://en.papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/)  
 
 ## TL;DR
 To address the high variance and numerical instability of policy gradients under the entropic risk measure, this paper derives a complete set of on/off-policy risk-sensitive policy gradient theorems and proposes the rsEAC algorithm, which achieves stable risk-sensitive continuous control via log-domain critic parameterization and gradient normalization-clipping mechanisms.

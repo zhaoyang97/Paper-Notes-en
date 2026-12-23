@@ -12,13 +12,17 @@ tags:
 content_hash: 603110472f8e07e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flash-KMeans: Fast and Memory-Efficient Exact K-Means
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.09229](https://arxiv.org/abs/2603.09229)  
 **Code**: [https://github.com/svg-project/flash-kmeans](https://github.com/svg-project/flash-kmeans)  
 **Area**: Optimization  
-**Keywords**: k-means, GPU acceleration, hardware-aware, online clustering, out-of-core streaming
+**Keywords**: k-means, GPU acceleration, hardware-aware, online clustering, out-of-core streaming  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/](https://en.papernotes.org/NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means/)  
 
 ## TL;DR
 Addressing the severe HBM IO bottleneck in the assignment stage and hardware atomic write contention in the centroid update stage of Lloyd's k-means on modern GPUs, Flash-KMeans introduces FlashAssign and Sort-Inverse Update to deliver up to 17.9x end-to-end speedups and out-of-core scalability to one billion points without any mathematical approximation.

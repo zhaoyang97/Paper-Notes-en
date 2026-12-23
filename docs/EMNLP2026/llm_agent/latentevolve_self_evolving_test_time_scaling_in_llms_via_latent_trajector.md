@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: 29ae98ab8f0155aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/latentevolve_self_evolving_test_time_scaling_in_llms_via_latent_trajector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/latentevolve_self_evolving_test_time_scaling_in_llms_via_latent_trajector/) for clean math rendering, diagrams, and cross-venue search.
+
 # LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1263/)  
 **Code**: [https://github.com/jins7/LatentEvolve](https://github.com/jins7/LatentEvolve)  
 **Area**: LLM Agent  
-**Keywords**: test-time scaling, latent space reasoning, complementary learning systems, self-evolving agents, momentum transfer
+**Keywords**: test-time scaling, latent space reasoning, complementary learning systems, self-evolving agents, momentum transfer  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/latentevolve_self_evolving_test_time_scaling_in_llms_via_latent_trajector/](https://en.papernotes.org/EMNLP2026/llm_agent/latentevolve_self_evolving_test_time_scaling_in_llms_via_latent_trajector/)  
 
 ## TL;DR
 Inspired by cognitive science's Complementary Learning Systems (CLS), LatentEvolve establishes an unsupervised self-evolving test-time scaling framework that alternates fast daytime episodic momentum transfer with slow nighttime parametric consolidation via a compact latent weaver, enabling frozen LLMs to learn how to scale computation across diverse tasks.

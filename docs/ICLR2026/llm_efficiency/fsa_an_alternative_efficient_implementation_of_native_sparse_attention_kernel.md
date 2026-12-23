@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fc562f6146a07dbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSA: An Alternative Efficient Implementation of Native Sparse Attention Kernel
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fc562f6146a07dbf
 **Code**: [https://github.com/Relaxed-System-Lab/Flash-Sparse-Attention](https://github.com/Relaxed-System-Lab/Flash-Sparse-Attention)  
 **Area**: Efficient LLM Inference & Training / Sparse Attention GPU Kernel  
 **Keywords**: Native Sparse Attention, GQA, Attention Kernel, Long Context, Triton, Loop Reordering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/](https://en.papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/)  
 
 ## TL;DR
 FSA reorders the NSA sparse attention kernel from "outer loop query token, inner loop KV block" to "outer loop KV block, inner loop query token." This eliminates padding waste in mainstream LLMs with few query heads per GQA group, reducing kernel latency by up to 3.5× and accelerating end-to-end training by up to 1.25×.

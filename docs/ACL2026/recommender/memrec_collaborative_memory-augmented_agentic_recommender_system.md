@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35d712d38417f37f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemRec: Collaborative Memory-Augmented Agentic Recommender System
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.08816](https://arxiv.org/abs/2601.08816)  
 **Code**: https://github.com/rutgerswiselab/memrec (Available)  
 **Area**: Recommender Systems / LLM Agent / Collaborative Filtering  
-**Keywords**: Collaborative Memory, Agentic RS, Memory Graph, Decoupled Architecture, Label Propagation
+**Keywords**: Collaborative Memory, Agentic RS, Memory Graph, Decoupled Architecture, Label Propagation  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/](https://en.papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/)  
 
 ## TL;DR
 MemRec employs a **lightweight LLM to specifically manage a dynamic "Collaborative Memory Graph"** (connecting semantic memories of multiple users and items via interaction edges), and feeds distilled "collaborative facets" to a heavy-duty reasoning LLM for final recommendation. By utilizing a "Curate-then-Synthesize" denoising strategy and asynchronous $O(1)$ label propagation updates, it achieves a relative H@1 improvement of **+15% to +29%** over the SOTA i2Agent across four benchmarks, with a significant **+91.4%** gain over Vanilla LLMs for sparse users.

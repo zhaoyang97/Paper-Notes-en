@@ -13,13 +13,17 @@ tags:
   - "error detection"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/) for clean math rendering, diagrams, and cross-venue search.
+
 # When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.20963](https://arxiv.org/abs/2510.20963)  
 **Code**: [https://github.com/xxxx/ColMAD](https://github.com/xxxx/ColMAD)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent debate, debate hacking, game-theoretic formulation, collaborative debate, error detection
+**Keywords**: multi-agent debate, debate hacking, game-theoretic formulation, collaborative debate, error detection  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/](https://en.papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/)  
 
 ## TL;DR
 This paper analyzes competitive and consensus-seeking multi-agent debate paradigms through a game-theoretic lens, reveals that incentive misalignments trigger debate hacking and severe degradation below single-agent baselines, and proposes ColMAD—a collaborative non-zero-sum debate protocol that consistently outperforms single-agent scaling under matched compute.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a298ca60f424bb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Climate Policy Action and Its Links to Development Outcomes: A Cross-National Data-Driven Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17425](https://arxiv.org/abs/2510.17425)  
 **Code**: [GitHub](https://github.com/booktrackerGirl/climate_change_policy_analysis)  
 **Area**: Multilingual Translation
-**Keywords**: climate policy, text classification, DistilBERT, panel regression, cross-national analysis
+**Keywords**: climate policy, text classification, DistilBERT, panel regression, cross-national analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-/)  
 
 ## TL;DR
 

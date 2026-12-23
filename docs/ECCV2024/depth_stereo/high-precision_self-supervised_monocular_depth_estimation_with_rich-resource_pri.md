@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6008643b8c2c6ec6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Precision Self-Supervised Monocular Depth Estimation with Rich-Resource Prior
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.00361](https://arxiv.org/abs/2408.00361)  
 **Code**: [https://github.com/wencheng256/RPrDepth](https://github.com/wencheng256/RPrDepth)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Self-Supervised Depth Estimation, Monocular Depth Estimation, Knowledge Distillation, Prior Fusion, Attention-guided Feature Selection
+**Keywords**: Self-Supervised Depth Estimation, Monocular Depth Estimation, Knowledge Distillation, Prior Fusion, Attention-guided Feature Selection  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/](https://en.papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)  
 
 ## TL;DR
 

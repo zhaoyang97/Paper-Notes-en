@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de649f2b00b5286e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/xturing_enhanced_turing_test/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/xturing_enhanced_turing_test/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-Turing: Towards an Enhanced and Efficient Turing Test for Long-Term Dialogue Agents
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: de649f2b00b5286e
 **Code**: [https://github.com/vickywu1022/X-Turing](https://github.com/vickywu1022/X-Turing)  
 **Area**: Others  
 **Keywords**: Turing Test, Long-term Dialogue, Burst Dialogue, Dialogue Generation, Human Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/xturing_enhanced_turing_test/](https://en.papernotes.org/ACL2025/llm_nlp/xturing_enhanced_turing_test/)  
 
 ## TL;DR
 

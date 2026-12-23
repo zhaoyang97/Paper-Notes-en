@@ -12,13 +12,18 @@ tags:
 date: 2026-12-19
 content_hash: 67384c2d8a5a02ba
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Evolved Domain-Independent Heuristics for Symbolic AI Planning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.29649](https://arxiv.org/abs/2605.29649)  
 **OpenReview**: [https://openreview.net/forum?id=1UMm9d7raH](https://openreview.net/forum?id=1UMm9d7raH)  
 **Area**: Code Intelligence  
-**Keywords**: Symbolic AI Planning, Domain-Independent Heuristics, LLM Evolutionary Search, MAP-Elites, Greedy Best-First Search
+**Keywords**: Symbolic AI Planning, Domain-Independent Heuristics, LLM Evolutionary Search, MAP-Elites, Greedy Best-First Search  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning/](https://en.papernotes.org/ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning/)  
 
 ## TL;DR
 This paper uses LLM-driven evolutionary code search over a MAP-Elites archive to discover the first domain-independent C++ heuristics for symbolic AI planning that surpass the hand-engineered state of the art, solving 368/720 held-out 2023 IPC Learning Track tasks versus 352 for the strongest baseline (`add`) while spanning the informedness–speed Pareto frontier.

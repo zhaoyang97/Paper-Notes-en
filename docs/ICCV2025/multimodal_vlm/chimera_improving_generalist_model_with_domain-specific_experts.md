@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2030371e03cf54ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/chimera_improving_generalist_model_with_domain-specific_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/chimera_improving_generalist_model_with_domain-specific_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chimera: Improving Generalist Model with Domain-Specific Experts
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.05983](https://arxiv.org/abs/2412.05983)  
 **Code**: Open-source (weights, data, evaluation)  
 **Area**: Multimodal Large Models / VLM
-**Keywords**: Multimodal reasoning, expert model integration, domain adaptation, routing mechanism, visual content extraction
+**Keywords**: Multimodal reasoning, expert model integration, domain adaptation, routing mechanism, visual content extraction  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/chimera_improving_generalist_model_with_domain-specific_experts/](https://en.papernotes.org/ICCV2025/multimodal_vlm/chimera_improving_generalist_model_with_domain-specific_experts/)  
 
 ## TL;DR
 

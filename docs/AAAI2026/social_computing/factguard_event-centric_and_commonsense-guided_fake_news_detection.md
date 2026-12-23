@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99d283e14dea50c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/factguard_event-centric_and_commonsense-guided_fake_news_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/factguard_event-centric_and_commonsense-guided_fake_news_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # FactGuard: Event-Centric and Commonsense-Guided Fake News Detection
 
 **Conference**: AAAI2026
 **arXiv**: [2511.10281](https://arxiv.org/abs/2511.10281)  
 **Code**: [ryliu68/FACTGUARD](https://github.com/ryliu68/FACTGUARD)  
 **Area**: Social Computing
-**Keywords**: fake news detection, LLM reasoning, knowledge distillation, commonsense reasoning, style debiasing
+**Keywords**: fake news detection, LLM reasoning, knowledge distillation, commonsense reasoning, style debiasing  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/factguard_event-centric_and_commonsense-guided_fake_news_detection/](https://en.papernotes.org/AAAI2026/social_computing/factguard_event-centric_and_commonsense-guided_fake_news_detection/)  
 
 ## TL;DR
 This paper proposes FactGuard, a framework that leverages LLMs to extract event-centric content (with style removed) and generate commonsense rationales. A Rationale Usability Evaluator dynamically assesses the reliability of LLM suggestions. Knowledge distillation yields a lightweight variant, FactGuard-D, that operates without LLM inference, achieving both robustness and efficiency in fake news detection.

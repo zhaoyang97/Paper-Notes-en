@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19f5eaba2266abc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/through_the_magnifying_glass_adaptive_perception_magnification_for_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/through_the_magnifying_glass_adaptive_perception_magnification_for_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Through the Magnifying Glass: Adaptive Perception Magnification for Hallucination-Free VLM Decoding
 
 **Conference**: ACL 2026  
 **arXiv**: [2503.10183](https://arxiv.org/abs/2503.10183)  
 **Code**: [GitHub](https://github.com/ShunqiM/PM)  
 **Area**: Hallucination Detection  
-**Keywords**: Visual Hallucination Mitigation, Perception Magnification, Attention-Guided Decoding, Iterative Refinement, Vision-Language Models
+**Keywords**: Visual Hallucination Mitigation, Perception Magnification, Attention-Guided Decoding, Iterative Refinement, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/through_the_magnifying_glass_adaptive_perception_magnification_for_hallucination/](https://en.papernotes.org/ACL2026/hallucination/through_the_magnifying_glass_adaptive_perception_magnification_for_hallucination/)  
 
 ## TL;DR
 

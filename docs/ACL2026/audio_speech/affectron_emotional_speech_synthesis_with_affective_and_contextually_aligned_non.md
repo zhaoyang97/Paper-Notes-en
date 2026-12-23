@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba02aef25769ae75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/affectron_emotional_speech_synthesis_with_affective_and_contextually_aligned_non/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/affectron_emotional_speech_synthesis_with_affective_and_contextually_aligned_non/) for clean math rendering, diagrams, and cross-venue search.
+
 # Affectron: Emotional Speech Synthesis with Affective and Contextually Aligned Nonverbal Vocalizations
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.14432](https://arxiv.org/abs/2603.14432)  
 **Code**: [https://github.com/choddeok/Affectron](https://github.com/choddeok/Affectron)  
 **Area**: Audio & Speech / Speech Synthesis  
-**Keywords**: Nonverbal Vocalizations, Emotional Speech Synthesis, NV-Augmented Training, Emotion Routing, Neural Codec Language Model
+**Keywords**: Nonverbal Vocalizations, Emotional Speech Synthesis, NV-Augmented Training, Emotion Routing, Neural Codec Language Model  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/affectron_emotional_speech_synthesis_with_affective_and_contextually_aligned_non/](https://en.papernotes.org/ACL2026/audio_speech/affectron_emotional_speech_synthesis_with_affective_and_contextually_aligned_non/)  
 
 ## TL;DR
 This paper proposes the Affectron framework, which implements two train-time augmentation strategies—Emotion-Driven Top-K NV Matching and Emotion-Aware Top-K Routing—on small-scale open-source decoupled corpora. It achieves diverse and emotionally aligned synthesis of nonverbal vocalizations (NVs, e.g., laughter, sighs), significantly surpassing the VoiceCraft baseline based on pure linguistic pre-training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 133421943345874b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Implicit Aggregation: Robust Image Representation for Place Recognition in the Transformer Era
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.06024](https://arxiv.org/abs/2511.06024)  
 **Code**: [GitHub](https://github.com/lu-feng/image)  
 **Area**: LLM Evaluation
-**Keywords**: Visual Place Recognition, Implicit Aggregation, ViT, Aggregation Token, DINOv2
+**Keywords**: Visual Place Recognition, Implicit Aggregation, ViT, Aggregation Token, DINOv2  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/](https://en.papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/)  
 
 ## TL;DR
 

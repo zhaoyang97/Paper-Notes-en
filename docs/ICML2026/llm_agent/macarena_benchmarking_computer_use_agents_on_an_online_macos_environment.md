@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b0b8575f3313bd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/macarena_benchmarking_computer_use_agents_on_an_online_macos_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/macarena_benchmarking_computer_use_agents_on_an_online_macos_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # MacArena: Benchmarking Computer Use Agents on an Online macOS Environment
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 3b0b8575f3313bd9
 **Code**: https://github.com/MacPaw/MacArena  
 **Area**: Agent / GUI Agent / Evaluation Benchmark  
 **Keywords**: Computer Use Agent, macOS, GUI Agent, Online Evaluation, Verifiable Reward  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/macarena_benchmarking_computer_use_agents_on_an_online_macos_environment/](https://en.papernotes.org/ICML2026/llm_agent/macarena_benchmarking_computer_use_agents_on_an_online_macos_environment/)  
 
 ## TL;DR
 MacArena unifies ported OSWorld tasks, macOSWorld tasks, and 49 brand-new macOS native tasks (totaling 421 tasks across 50 applications) into a real macOS environment running on Apple Silicon's native virtualization framework. Equipped with per-task handwritten executable evaluation scripts, it reveals that current GUI agents generally perform worse on macOS than Linux, and model rankings reverse between "ported tasks" and "macOS native tasks"—revealing that high scores on existing benchmarks stem more from "having seen this task distribution" rather than true cross-platform GUI capabilities.

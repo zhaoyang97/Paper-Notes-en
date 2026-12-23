@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c37feca6bf8abf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/estimating_2d_camera_motion_with_hybrid_motion_basis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/estimating_2d_camera_motion_with_hybrid_motion_basis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating 2D Camera Motion with Hybrid Motion Basis
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22480](https://arxiv.org/abs/2507.22480)  
 **Code**: [lhaippp.github.io/CamFlow](https://lhaippp.github.io/CamFlow/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Camera motion estimation, homography, motion basis, optical flow, video stabilization
+**Keywords**: Camera motion estimation, homography, motion basis, optical flow, video stabilization  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/estimating_2d_camera_motion_with_hybrid_motion_basis/](https://en.papernotes.org/ICCV2025/localization_slam/estimating_2d_camera_motion_with_hybrid_motion_basis/)  
 
 ## TL;DR
 

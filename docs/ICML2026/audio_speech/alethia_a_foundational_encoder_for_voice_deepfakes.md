@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 605ecfaef05fa925
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/alethia_a_foundational_encoder_for_voice_deepfakes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/alethia_a_foundational_encoder_for_voice_deepfakes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alethia: A Foundational Encoder for Voice Deepfakes
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00251](https://arxiv.org/abs/2605.00251)  
 **Code**: Not disclosed  
 **Area**: Voice Deepfake / Audio Foundation Models / Self-Supervised Pretraining  
-**Keywords**: voice deepfake, voice foundation model, masked embedding prediction, Flow Matching, spectrogram reconstruction
+**Keywords**: voice deepfake, voice foundation model, masked embedding prediction, Flow Matching, spectrogram reconstruction  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/alethia_a_foundational_encoder_for_voice_deepfakes/](https://en.papernotes.org/ICML2026/audio_speech/alethia_a_foundational_encoder_for_voice_deepfakes/)  
 
 ## TL;DR
 Alethia proposes a "bottleneck masked embedding prediction + flow-matching spectrogram generation" dual-branch pretraining paradigm to develop the first foundational encoder specifically for voice deepfake detection, localization, and attribution. It significantly outperforms general SFMs like Wav2vec2, HuBERT, and WavLM across 56 datasets in 5 task categories and exhibits strong zero-shot robustness against unseen singing voice deepfakes and real-world perturbations.

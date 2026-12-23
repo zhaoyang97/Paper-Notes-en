@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5aee6efeede59946
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/sgformer_satellite-ground_fusion_for_3d_semantic_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/sgformer_satellite-ground_fusion_for_3d_semantic_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGFormer: Satellite-Ground Fusion for 3D Semantic Scene Completion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16825](https://arxiv.org/abs/2503.16825)  
 **Code**: [GitHub](https://github.com/gxytcrc/SGFormer)  
 **Area**: Remote Sensing  
-**Keywords**: Semantic Scene Completion, Satellite-Ground Fusion, Bird's-Eye View, Deformable Attention, Adaptive Weight
+**Keywords**: Semantic Scene Completion, Satellite-Ground Fusion, Bird's-Eye View, Deformable Attention, Adaptive Weight  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/sgformer_satellite-ground_fusion_for_3d_semantic_scene_completion/](https://en.papernotes.org/CVPR2025/remote_sensing/sgformer_satellite-ground_fusion_for_3d_semantic_scene_completion/)  
 
 ## TL;DR
 

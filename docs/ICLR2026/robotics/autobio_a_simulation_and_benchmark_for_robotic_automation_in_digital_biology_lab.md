@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f0ce584ce0a5450
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/autobio_a_simulation_and_benchmark_for_robotic_automation_in_digital_biology_lab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/autobio_a_simulation_and_benchmark_for_robotic_automation_in_digital_biology_lab/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoBio: A Simulation and Benchmark for Robotic Automation in Digital Biology Laboratory
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UUE6HEtjhu](https://openreview.net/forum?id=UUE6HEtjhu)  
 **Code**: To be confirmed (Authors promised open-source code + LeRobot dataset on GitHub / HuggingFace)  
 **Area**: Robotics / Embodied AI (Simulation and Benchmark)  
-**Keywords**: VLA Model, Bio-lab Automation, Robot Simulation, MuJoCo Physics Plugin, Transparent Material Rendering
+**Keywords**: VLA Model, Bio-lab Automation, Robot Simulation, MuJoCo Physics Plugin, Transparent Material Rendering  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/autobio_a_simulation_and_benchmark_for_robotic_automation_in_digital_biology_lab/](https://en.papernotes.org/ICLR2026/robotics/autobio_a_simulation_and_benchmark_for_robotic_automation_in_digital_biology_lab/)  
 
 ## TL;DR
 AutoBio transforms "robotic experimentation in biological laboratories" into a suite of simulatable, demonstration-generatable, and evaluatable benchmarks: it digitalizes real instruments using 3D Gaussian Splatting, augments MuJoCo with laboratory-specific physics (threads, detents, eccentricity, liquid surfaces), and resolves transparent container and liquid rendering via Blender PBR. Ultimately, it evaluates mainstream VLA models like π0, π0.5, and RDT across 16 biological experiment tasks of three difficulty levels, exposing significant shortcomings in precision manipulation, instruction following, and visual reasoning.

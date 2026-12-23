@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 032cd02534745a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Missing Piece for Open-Source Reasoning Models: A Dataset to Mitigate Cold-Starting Short CoT LLMs in RL
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 032cd02534745a00
 - **Code**: Mentioned as publicly available in the paper (codes, datasets, models)
 - **Area**: LLM Reasoning
 - **Keywords**: Long CoT, Cold-start, Reinforcement Learning, Reasoning Models, Test-time Computing Budget, Dataset Construction
+- **Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/](https://en.papernotes.org/ICML2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/)
 
 ## TL;DR
 

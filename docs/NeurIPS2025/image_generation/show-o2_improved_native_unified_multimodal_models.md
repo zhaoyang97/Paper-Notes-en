@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e14b4bb77a131d5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/show-o2_improved_native_unified_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/show-o2_improved_native_unified_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Show-o2: Improved Native Unified Multimodal Models
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.15564](https://arxiv.org/abs/2506.15564)  
 **Code**: [GitHub](https://github.com/showlab/Show-o)  
 **Area**: Unified Multimodal Models / Image Generation  
-**Keywords**: Unified multimodal models, autoregressive modeling, Flow Matching, 3D causal VAE, visual understanding and generation
+**Keywords**: Unified multimodal models, autoregressive modeling, Flow Matching, 3D causal VAE, visual understanding and generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/show-o2_improved_native_unified_multimodal_models/](https://en.papernotes.org/NeurIPS2025/image_generation/show-o2_improved_native_unified_multimodal_models/)  
 
 ## TL;DR
 

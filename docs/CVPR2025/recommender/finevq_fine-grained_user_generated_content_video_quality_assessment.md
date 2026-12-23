@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86ad78898e5cfb0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/recommender/finevq_fine-grained_user_generated_content_video_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/recommender/finevq_fine-grained_user_generated_content_video_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineVQ: Fine-Grained User Generated Content Video Quality Assessment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19238](https://arxiv.org/abs/2412.19238)  
 **Code**: [https://github.com/IntMeGroup/FineVQ](https://github.com/IntMeGroup/FineVQ)  
 **Area**: Recommender Systems  
-**Keywords**: Video Quality Assessment, User Generated Content, Fine-Grained Assessment, Large Multimodal Models, Instruction Tuning
+**Keywords**: Video Quality Assessment, User Generated Content, Fine-Grained Assessment, Large Multimodal Models, Instruction Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/recommender/finevq_fine-grained_user_generated_content_video_quality_assessment/](https://en.papernotes.org/CVPR2025/recommender/finevq_fine-grained_user_generated_content_video_quality_assessment/)  
 
 ## TL;DR
 This work constructs the first large-scale, fine-grained UGC video quality assessment database, FineVD (6,104 videos, 800k+ ratings, 6 dimensions), and proposes FineVQ, an LMM-based approach. FineVQ enables a single model to simultaneously perform quality rating, scoring, and attribution, achieving state-of-the-art performance on FineVD and other UGC-VQA datasets.

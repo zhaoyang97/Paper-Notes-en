@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9616dd5178a9acf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/unveiling_downstream_performance_scaling_of_llms_a_clustering-based_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/unveiling_downstream_performance_scaling_of_llms_a_clustering-based_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Downstream Performance Scaling of LLMs: A Clustering-Based Perspective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3HrDPUi4jx](https://openreview.net/forum?id=3HrDPUi4jx)  
 **Area**: LLM Pre-training / Scaling Law  
-**Keywords**: Downstream Performance Prediction, Scaling Law, Difficulty Clustering, Emergent Phenomena, Training Monitoring
+**Keywords**: Downstream Performance Prediction, Scaling Law, Difficulty Clustering, Emergent Phenomena, Training Monitoring  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/unveiling_downstream_performance_scaling_of_llms_a_clustering-based_perspective/](https://en.papernotes.org/ICLR2026/llm_pretraining/unveiling_downstream_performance_scaling_of_llms_a_clustering-based_perspective/)  
 
 ## TL;DR
 This paper proposes the Clustering-On-Difficulty (COD) framework: it first clusters evaluation samples based on "difficulty scaling features," filters out non-extrapolatable clusters, applies a newly derived downstream performance scaling law to perform compute-performance extrapolation for each cluster, and finally uses a smooth mapping function to restore the accuracy of the "predictable subset" to the full evaluation set—reducing the average prediction error to 1.55% across 8 mainstream benchmarks for a 70B model.

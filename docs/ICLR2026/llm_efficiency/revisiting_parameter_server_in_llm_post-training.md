@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f450f3afd0e336bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/revisiting_parameter_server_in_llm_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/revisiting_parameter_server_in_llm_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Parameter Server in LLM Post-Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iIEEgI6WsF](https://openreview.net/forum?id=iIEEgI6WsF)  
 **Code**: https://github.com/sail-sg/odc  
 **Area**: LLM Efficiency / Distributed Training / Post-training Systems  
-**Keywords**: Parameter Server, FSDP, P2P Communication, Load Balancing, Post-training
+**Keywords**: Parameter Server, FSDP, P2P Communication, Load Balancing, Post-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/revisiting_parameter_server_in_llm_post-training/](https://en.papernotes.org/ICLR2026/llm_efficiency/revisiting_parameter_server_in_llm_post-training/)  
 
 ## TL;DR
 Addressing the Extreme sequence length variance and severe device load imbalance in LLM post-training, this paper reintroduces the classic Parameter Server (PS) concept into modern sharded data parallelism. It proposes On-Demand Communication (ODC), replacing layer-wise all-gather/reduce-scatter in FSDP with point-to-point gather/scatter-accumulate. By relaxing the synchronization granularity from "once per layer" to "once per minibatch," faster devices are no longer hindered by stragglers, achieving up to a 36% end-to-end speedup over standard FSDP.

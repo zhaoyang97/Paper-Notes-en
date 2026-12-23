@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 69aeb19da68c85bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gauge-invariant Representation Holonomy
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 69aeb19da68c85bf
 **Code**: To be confirmed (authors promised open-source code + seeded configs)  
 **Area**: Representation Learning / Interpretability / Representation Geometric Diagnostics  
 **Keywords**: representation holonomy, gauge invariance, parallel transport, Procrustes alignment, representation geometry, robustness diagnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/](https://en.papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/)  
 
 ## TL;DR
 The authors define "the cumulative rotation of features along a closed input loop" as **representation holonomy**—a gauge-invariant scalar used to characterize "path-dependent geometry" invisible to pointwise similarities like CKA/SVCCA, and link it to the adversarial/corruption robustness of models.

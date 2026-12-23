@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a94654d69ea439d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Attractor Cycles in Large Language Models: A Dynamical Systems View of Successive Paraphrasing
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.15208](https://arxiv.org/abs/2502.15208)  
 **Code**: None (the paper mentions it will be released after the anonymity period)  
 **Area**: LLM (Other)  
-**Keywords**: Dynamical Systems, Attractor Cycles, Successive Paraphrasing, LLM Generation Diversity, 2-Periodicity
+**Keywords**: Dynamical Systems, Attractor Cycles, Successive Paraphrasing, LLM Generation Diversity, 2-Periodicity  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/](https://en.papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/)  
 
 ## TL;DR
 Starting from dynamical systems theory, this paper reveals that during successive paraphrasing, the outputs of LLMs converge to stable 2-period attractor cycles instead of exploring a broad paraphrase space, uncovering inherent limitations in the generation capabilities of LLMs.

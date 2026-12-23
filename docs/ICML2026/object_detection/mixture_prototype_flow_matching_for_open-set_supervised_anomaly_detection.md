@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 338bdb22202d2486
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture Prototype Flow Matching for Open-Set Supervised Anomaly Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02438](https://arxiv.org/abs/2605.02438)  
 **Code**: https://github.com/fuyunwang/MPFM-OSAD  
 **Area**: Anomaly Detection / Flow Matching / Prototype Learning  
-**Keywords**: Open-Set Supervised Anomaly Detection, Flow Matching, Gaussian Mixture Prototypes, Mutual Information Regularization, OSAD
+**Keywords**: Open-Set Supervised Anomaly Detection, Flow Matching, Gaussian Mixture Prototypes, Mutual Information Regularization, OSAD  
+**Web**: [https://en.papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/](https://en.papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/)  
 
 ## TL;DR
 MPFM replaces the traditional "unimodal Gaussian prototypes" in OSAD with a learnable **Gaussian Mixture Model (GMM) prototype space**. It uses flow matching to directly regress a velocity field in GMM form, augmented by a mutual information maximization regularization to prevent prototype collapse. The method outperforms all SOTA methods, including DRA, AHL, and DPDL, across 9 industrial and medical AD datasets under the 10/1 anomaly sample setting.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 5ceed7baa60db319
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/hippro_counterspeech_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/hippro_counterspeech_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterspeech the Ultimate Shield! Multi-Conditioned Counterspeech Generation through Attributed Prefix Learning
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 5ceed7baa60db319
 **Code**: Open-sourced on GitHub  
 **Area**: Others  
 **Keywords**: Counterspeech, Prefix Learning, Multi-attribute Conditional Generation, Preference Optimization, Harmful Content Countering  
+**Web**: [https://en.papernotes.org/ACL2025/others/hippro_counterspeech_gen/](https://en.papernotes.org/ACL2025/others/hippro_counterspeech_gen/)  
 
 ## TL;DR
 Proposed the HiPPrO two-stage framework for multi-conditioned counterspeech generation. The first stage optimizes counterspeech generation in multiple attribute (strategy + emotion) spaces through hierarchical prefix learning, and the second stage enhances constructiveness using reference-free and reward-free preference optimization. Strategy consistency increases by ~38%, and ROUGE metrics improve by 2-3%.

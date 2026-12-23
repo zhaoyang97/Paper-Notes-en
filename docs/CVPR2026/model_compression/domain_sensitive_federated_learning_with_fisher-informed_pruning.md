@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 65f84c629ce9b463
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain Sensitive Federated Learning with Fisher-Informed Pruning
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 65f84c629ce9b463
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Federated Learning, Domain Shift, Fisher Information Pruning, Personalized Sparse Models, Structural Contrastive Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/](https://en.papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/)  
 
 ## TL;DR
 FEDFIP estimates channel importance using domain-specific Fisher information to assemble a globally shared pruning mask on the server, while clients "reactivate" a small number of locally critical channels. Combined with domain-prototype structural contrastive regularization and a "shared-channel-only" aggregation strategy, it significantly compresses models while achieving higher accuracy and stability than mainstream FL baselines in multi-domain federated scenarios.

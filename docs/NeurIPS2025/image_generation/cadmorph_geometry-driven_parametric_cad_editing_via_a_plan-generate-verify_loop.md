@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45097209c70d48a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/cadmorph_geometry-driven_parametric_cad_editing_via_a_plan-generate-verify_loop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/cadmorph_geometry-driven_parametric_cad_editing_via_a_plan-generate-verify_loop/) for clean math rendering, diagrams, and cross-venue search.
+
 # CADMorph: Geometry-Driven Parametric CAD Editing via a Plan-Generate-Verify Loop
 
 **Conference**: NEURIPS2025  
 **arXiv**: [2512.11480](https://arxiv.org/abs/2512.11480)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: CAD editing, parametric sequence, latent diffusion, masked prediction, test-time scaling
+**Keywords**: CAD editing, parametric sequence, latent diffusion, masked prediction, test-time scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/cadmorph_geometry-driven_parametric_cad_editing_via_a_plan-generate-verify_loop/](https://en.papernotes.org/NeurIPS2025/image_generation/cadmorph_geometry-driven_parametric_cad_editing_via_a_plan-generate-verify_loop/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cf5e94afa8d9267
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Conformal Prediction via Mixture-of-Experts Gating Similarity
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vCmnu4q8C3](https://openreview.net/forum?id=vCmnu4q8C3)  
 **Code**: TBD  
 **Area**: Learning Theory / Uncertainty Estimation  
-**Keywords**: Conformal Prediction, Mixture-of-Experts, Uncertainty Estimation, Weighted Calibration, Latent Domain Adaptation
+**Keywords**: Conformal Prediction, Mixture-of-Experts, Uncertainty Estimation, Weighted Calibration, Latent Domain Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/](https://en.papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/)  
 
 ## TL;DR
 This paper proposes MoE-CP, which utilizes the gating probabilities of a Mixture-of-Experts (MoE) model as soft domain memberships. By weighting calibration residuals based on gating similarity, it allows prediction intervals to adaptively widen or narrow according to the noise and residual distributions of latent subgroups while maintaining marginal coverage guarantees for conformal prediction.

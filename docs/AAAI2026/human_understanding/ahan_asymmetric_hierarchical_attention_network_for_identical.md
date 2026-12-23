@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44934dc21df4c086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/) for clean math rendering, diagrams, and cross-venue search.
+
 # AHAN: Asymmetric Hierarchical Attention Network for Identical Twin Face Verification
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.21503](https://arxiv.org/abs/2602.21503)  
 **Code**: Unavailable  
 **Area**: Face Recognition / Fine-Grained Recognition
-**Keywords**: Identical twin verification, facial asymmetry, hierarchical cross-attention, fine-grained face recognition, Vision Transformer
+**Keywords**: Identical twin verification, facial asymmetry, hierarchical cross-attention, fine-grained face recognition, Vision Transformer  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/](https://en.papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/)  
 
 ## TL;DR
 To address the extreme fine-grained recognition challenge of identical twin face verification, this paper proposes AHAN, a multi-stream architecture that performs multi-scale analysis of semantic facial regions via Hierarchical Cross-Attention (HCA), captures left-right facial asymmetry signatures through a Facial Asymmetry Attention Module (FAAM), and incorporates Twin-Aware Pair-Wise Cross-Attention (TA-PWCA) as a training regularizer. On the ND_TWIN dataset, AHAN improves twin verification accuracy from 88.9% to 92.3% (+3.4%).

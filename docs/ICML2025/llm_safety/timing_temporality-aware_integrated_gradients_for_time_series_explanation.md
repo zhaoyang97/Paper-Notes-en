@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7bc15ce79aca74b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIMING: Temporality-Aware Integrated Gradients for Time Series Explanation
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2506.05035](https://arxiv.org/abs/2506.05035)  
 **Code**: [drumpt/TIMING](https://github.com/drumpt/TIMING)  
 **Area**: Safety  
-**Keywords**: Integrated Gradients, Time Series Explanation, Feature Attribution, Explainable AI, Temporal Masking
+**Keywords**: Integrated Gradients, Time Series Explanation, Feature Attribution, Explainable AI, Temporal Masking  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/](https://en.papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/)  
 
 ## TL;DR
 

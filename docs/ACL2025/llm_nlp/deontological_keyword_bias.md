@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 84cffef4800629ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/deontological_keyword_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/deontological_keyword_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deontological Keyword Bias: The Impact of Modal Expressions on Normative Judgments of Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.11068](https://arxiv.org/abs/2506.11068)  
 **Area**: LLM Alignment / AI Safety  
 **Keywords**: Deontological Keyword Bias, Modal Expressions, Normative Judgments, LLM Bias, Debias Methods  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/deontological_keyword_bias/](https://en.papernotes.org/ACL2025/llm_nlp/deontological_keyword_bias/)  
 
 ## TL;DR
 

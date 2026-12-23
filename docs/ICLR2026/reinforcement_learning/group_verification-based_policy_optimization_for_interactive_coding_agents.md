@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d4a9a608b44a46a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group Verification-based Policy Optimization for Interactive Coding Agents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d4a9a608b44a46a6
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / LLM Agents / Interactive Code Agents  
 **Keywords**: RLVR, GRPO, Process Reward, Advantage Shaping, Credit Assignment, AppWorld  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/](https://en.papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/)  
 
 ## TL;DR
 GVPO overlays a "process-verifiable" shaping term onto the group relative advantage of GRPO, directly injecting deterministic intermediate feedback (code execution success/failure) into step-wise advantage. This corrects credit assignment bias caused by sparse outcome rewards, enabling a 32B agent to outperform OpenAI o1 on AppWorld.

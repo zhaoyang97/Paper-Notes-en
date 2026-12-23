@@ -14,6 +14,9 @@ date: 2026-10-28
 content_hash: 8970ba44ba91434f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/generative_modeling_via_drifting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/generative_modeling_via_drifting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Modeling via Drifting
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 8970ba44ba91434f
 **OpenReview**: [https://openreview.net/forum?id=FCkkBolf4o](https://openreview.net/forum?id=FCkkBolf4o)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Drifting Models, One-Step Generation, Pushforward Evolution, Drifting Field, Feature Space Loss
+**Keywords**: Drifting Models, One-Step Generation, Pushforward Evolution, Drifting Field, Feature Space Loss  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/generative_modeling_via_drifting/](https://en.papernotes.org/NeurIPS2026/image_generation/generative_modeling_via_drifting/)  
 
 ## TL;DR
 This paper introduces Drifting Models, a novel generative paradigm that shifts the distribution pushforward process entirely to training time via an anti-symmetric drifting field, achieving state-of-the-art native one-step (1-NFE) image generation without iterative ODE/SDE sampling or adversarial optimization.

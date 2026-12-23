@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 67b5439ea8a1bac0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 67b5439ea8a1bac0
 **Code**: https://github.com/ViktorAxelsen/BudgetMem  
 **Area**: LLM Agent / Long-term Memory / Test-time Compute Scaling  
 **Keywords**: agent memory, runtime extraction, budget-tier routing, RL router, performance-cost trade-off  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/)  
 
 ## TL;DR
 BudgetMem reorganizes "runtime agent memory extraction" into a modular pipeline consisting of "filtering → parallel entity/temporal/topic extraction → summarization." Each module is equipped with LOW/MID/HIGH budget tier interfaces. A shared lightweight router is trained via PPO to select tiers for each module upon the arrival of a query, simultaneously improving F1/Judge scores and reducing the average cost per query on LoCoMo, LongMemEval, and HotpotQA.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4be1e8ec6af2694c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Design Space of Transition Matching
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4be1e8ec6af2694c
 **Code**: TBD  
 **Area**: Image Generation / Generative Models  
 **Keywords**: Transition Matching, Text-to-Image Generation, Flow Matching, backbone-head architecture, stochastic sampler  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/](https://en.papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/)  
 
 ## TL;DR
 This paper conducts a large-scale systematic ablation (56 models of 1.7B params, 549 evaluations) on the "head" module in Transition Matching (TM), which has long been treated as a fixed attachment. It proposes a zero-overhead stochastic sampler and derives the optimal recipe, DTM++ (MLP head + log-normal time weighting + high-frequency stochastic sampling), achieving SOTA across aggregated metric rankings.

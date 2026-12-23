@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bc6bb25c6ce20df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneGraphLoc: Cross-Modal Coarse Visual Localization on 3D Scene Graphs
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.00469](https://arxiv.org/abs/2404.00469)  
 **Code**: Yes (scenegraphloc.github.io)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Coarse Localization, 3D Scene Graph, Cross-Modal, Contrastive Learning, Scene Retrieval
+**Keywords**: Coarse Localization, 3D Scene Graph, Cross-Modal, Contrastive Learning, Scene Retrieval  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/](https://en.papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/)  
 
 ## TL;DR
 

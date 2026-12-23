@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd4a449ea83248a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/hyseg_learning_generative_priors_for_structure-aware_remote_sensing_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/hyseg_learning_generative_priors_for_structure-aware_remote_sensing_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HySeg: Learning Generative Priors for Structure-Aware Remote Sensing Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_HySeg_Learning_Generative_Priors_for_Structure_Aware_Remote_Sensing_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/HeryJie/HySeg  
 **Area**: Remote Sensing Semantic Segmentation / Generative Priors  
-**Keywords**: Remote sensing segmentation, Generative priors, MeanFlow, Affinity propagation, Topological consistency
+**Keywords**: Remote sensing segmentation, Generative priors, MeanFlow, Affinity propagation, Topological consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/hyseg_learning_generative_priors_for_structure-aware_remote_sensing_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/hyseg_learning_generative_priors_for_structure-aware_remote_sensing_segmentation/)  
 
 ## TL;DR
 HySeg reformulates remote sensing image semantic segmentation (RSISS) as "posterior inference constrained by generative structural priors." It first learns a structural prior encoding topological continuity and regional adjacency in label space using a MeanFlow-based MeanStruct module. This abstract prior is then projected into topology-aware pixel-wise affinities via P2A. Finally, a DAS head performs constrained message passing based on these affinities, achieving plug-and-play improvements in structural consistency and cross-dataset generalization across four remote sensing benchmarks.

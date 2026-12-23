@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6ff2e6ba4601ef8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/protein_structure_tokenization_via_geometric_byte_pair_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/protein_structure_tokenization_via_geometric_byte_pair_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protein Structure Tokenization via Geometric Byte Pair Encoding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.11758](https://arxiv.org/abs/2511.11758)  
 **Code**: [GitHub](https://github.com/shiningsunnyday/PT-BPE)  
 **Area**: Protein AI / Structure Tokenization  
-**Keywords**: GeoBPE, Protein Structure Tokenizer, Hierarchical Vocabulary, Differentiable IK, Multi-resolution
+**Keywords**: GeoBPE, Protein Structure Tokenizer, Hierarchical Vocabulary, Differentiable IK, Multi-resolution  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/protein_structure_tokenization_via_geometric_byte_pair_encoding/](https://en.papernotes.org/ICLR2026/computational_biology/protein_structure_tokenization_via_geometric_byte_pair_encoding/)  
 
 ## TL;DR
 

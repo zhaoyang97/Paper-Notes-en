@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f0c57283997e8aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIFT and PLACE: A Simple, Stable, and Effective Knowledge Distillation Framework for Lightweight Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.19729](https://arxiv.org/abs/2605.19729)  
 **Code**: Available (Project page, no explicit GitHub link in the paper)  
 **Area**: Model Compression / Diffusion Models / Knowledge Distillation  
-**Keywords**: Diffusion Model Distillation, Capacity Gap, Coarse-to-Fine, Linear Regression Alignment, Local Adaptivity
+**Keywords**: Diffusion Model Distillation, Capacity Gap, Coarse-to-Fine, Linear Regression Alignment, Local Adaptivity  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/](https://en.papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/)  
 
 ## TL;DR
 Addressing the instability of training small diffusion students distilled from large teachers, this paper decomposes distillation error into "coarse-easy" (low-order moment mismatch) and "fine-hard" (non-linear residual) components using linear regression. It proposes LIFT for coarse-to-fine refinement and PLACE for spatial local adaptivity via group ranking. Under extreme 90% pruning (where the student has only 1.6% of teacher parameters), it brings the FID back to 15.73 from the 50–200+ seen in conventional KD.

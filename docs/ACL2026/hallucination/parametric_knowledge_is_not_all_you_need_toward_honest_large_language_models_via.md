@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4879f077bd57536a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parametric Knowledge is Not All You Need: Toward Honest Large Language Models via Retrieval of Pretraining Data
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.21218](https://arxiv.org/abs/2601.21218)  
 **Code**: https://github.com/nusnlp/RETAIN  
 **Area**: Hallucinations / LLM Honesty / Retrieval Augmentation  
-**Keywords**: LLM Honesty, Knowledge Boundary, Pretraining Data Retrieval, Refusal, Hallucinations
+**Keywords**: LLM Honesty, Knowledge Boundary, Pretraining Data Retrieval, Refusal, Hallucinations  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/](https://en.papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/)  
 
 ## TL;DR
 The authors argue that existing "LLM Honesty" benchmarks fail to consider what knowledge the model actually encountered during pretraining. By utilizing Pythia, whose training data is fully public, they define knowledge boundaries based on "retrievability of answers in pretraining data" to construct the more reliable TIP-TriviaQA benchmark. They further propose RETAIN, a tri-agent method that retrieves the model’s own pretraining corpus to decide whether to answer or refuse, improving honest EM-F1 from a baseline high of ~40 to 58.57.

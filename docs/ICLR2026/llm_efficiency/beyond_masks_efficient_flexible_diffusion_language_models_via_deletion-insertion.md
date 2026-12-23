@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7af92091c9108218
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Masks: Efficient, Flexible Diffusion Language Models via Deletion-Insertion Processes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VbvXjs5f72](https://openreview.net/forum?id=VbvXjs5f72)  
 **Code**: https://github.com/FMD-NEXT/DID  
 **Area**: Diffusion Language Models / Language Model Pre-training  
-**Keywords**: Discrete Diffusion, Deletion-Insertion Process, Insertion Score, Variable-length Generation, Self-correction
+**Keywords**: Discrete Diffusion, Deletion-Insertion Process, Insertion Score, Variable-length Generation, Self-correction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/)  
 
 ## TL;DR
 DID completely replaces the "mask-unmask" paradigm in diffusion language models with two continuous-time Markov chains (CTMC) representing "deletion-insertion": the forward process reduces a sequence to empty by deleting tokens, while the backward process reconstructs it by inserting tokens. By incorporating an "insertion score"-based DISE training objective and parallel dynamic programming, DID eliminates `<MASK>` and `<PAD>` tokens that consume nearly half of the computational budget. It natively supports variable-length generation and self-correction, achieving up to 3.42× training speedup and 3.79× inference speedup.

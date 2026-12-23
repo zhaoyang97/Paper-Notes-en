@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 103c4391c7553133
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamDiT: Real-Time Streaming Text-to-Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2507.03745](https://arxiv.org/abs/2507.03745)  
 **Code**: [https://cumulo-autumn.github.io/StreamDiT/](https://cumulo-autumn.github.io/StreamDiT/) (Project Page)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Streaming Video Generation, Diffusion Transformer, Real-time Inference, Sampling Distillation, Flow Matching
+**Keywords**: Streaming Video Generation, Diffusion Transformer, Real-time Inference, Sampling Distillation, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/](https://en.papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/)  
 
 ## TL;DR
 StreamDiT proposes a comprehensive streaming video generation solution (including training, modeling, and distillation). By introducing a sliding buffer with progressive denoising in Flow Matching and a mixed partition training strategy, combined with a time-variant DiT architecture with window attention and a customized multi-step distillation method, a 4B parameter model achieves real-time streaming video generation at 512p@16FPS on a single GPU.

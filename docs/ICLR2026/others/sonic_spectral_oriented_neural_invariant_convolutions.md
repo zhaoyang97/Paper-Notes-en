@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 756157186b617d08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/sonic_spectral_oriented_neural_invariant_convolutions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/sonic_spectral_oriented_neural_invariant_convolutions/) for clean math rendering, diagrams, and cross-venue search.
+
 # SONIC: Spectral Oriented Neural Invariant Convolutions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19884](https://arxiv.org/abs/2601.19884)  
 **Code**: None  
 **Area**: Others / Computer Vision  
-**Keywords**: Spectral Convolution, Directional Invariance, Continuous Parameterization, Global Receptive Field, Resolution Adaptation
+**Keywords**: Spectral Convolution, Directional Invariance, Continuous Parameterization, Global Receptive Field, Resolution Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/sonic_spectral_oriented_neural_invariant_convolutions/](https://en.papernotes.org/ICLR2026/others/sonic_spectral_oriented_neural_invariant_convolutions/)  
 
 ## TL;DR
 

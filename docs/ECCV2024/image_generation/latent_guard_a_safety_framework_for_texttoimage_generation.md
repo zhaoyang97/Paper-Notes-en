@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c258692a8eda67c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Guard: A Safety Framework for Text-to-Image Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.08031](https://arxiv.org/abs/2404.08031)  
 **Code**: [Project Page](https://latentguard.github.io/)  
 **Area**: T2I Safety / Content Moderation  
-**Keywords**: text-to-image safety, blacklist, contrastive learning, latent space, adversarial robustness
+**Keywords**: text-to-image safety, blacklist, contrastive learning, latent space, adversarial robustness  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/](https://en.papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: decbb5d9bb8f4cd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/omni-attack_adversarial_attacks_on_open-ended_vqa_in_black-box_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/omni-attack_adversarial_attacks_on_open-ended_vqa_in_black-box_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Attack: Adversarial Attacks on Open-Ended VQA in Black-Box Multimodal LLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Omni-Attack_Adversarial_Attacks_on_Open-Ended_VQA_in_Black-Box_Multimodal_LLMs_CVPR_2026_paper.html)  
 **Code**: https://github.com/hukkai/transferable_mllm_attack  
 **Area**: Multimodal LLM Safety / Adversarial Attacks  
-**Keywords**: Black-box Adversarial Attacks, Multimodal LLM, Open-ended VQA, Transferable Attacks, OCR Attacks
+**Keywords**: Black-box Adversarial Attacks, Multimodal LLM, Open-ended VQA, Transferable Attacks, OCR Attacks  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/omni-attack_adversarial_attacks_on_open-ended_vqa_in_black-box_multimodal_llms/](https://en.papernotes.org/CVPR2026/llm_safety/omni-attack_adversarial_attacks_on_open-ended_vqa_in_black-box_multimodal_llms/)  
 
 ## TL;DR
 Addressing the gaps where "open-ended VQA/OCR tasks lack explicit attack targets and existing adversarial robustness evaluations use fragmented protocols," this paper first establishes a unified targeted attack benchmark **AdvRobustBench** (1,000 items, VQA+OCR). It then proposes **Omni-Attack**, a transferable black-box attack using LLMs to generate "question-conditioned" textual/visual targets, OCR location-aware perturbations, and four transfer regularizations. It achieves a 71.8% targeted attack success rate on GPT-4.1 with $\epsilon=8/255$.

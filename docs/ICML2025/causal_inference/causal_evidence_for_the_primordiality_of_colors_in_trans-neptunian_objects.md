@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ad31e88e8ac74ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/causal_evidence_for_the_primordiality_of_colors_in_trans-neptunian_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/causal_evidence_for_the_primordiality_of_colors_in_trans-neptunian_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Evidence for the Primordiality of Colors in Trans-Neptunian Objects
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.03760](https://arxiv.org/abs/2507.03760)  
 **Code**: None (uses open-source causal-learn library)  
 **Area**: Causal Inference  
-**Keywords**: Causal Discovery, Trans-Neptunian Objects, FCI Algorithm, Latent Variable Causal Inference, Astronomical Data Analysis
+**Keywords**: Causal Discovery, Trans-Neptunian Objects, FCI Algorithm, Latent Variable Causal Inference, Astronomical Data Analysis  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/causal_evidence_for_the_primordiality_of_colors_in_trans-neptunian_objects/](https://en.papernotes.org/ICML2025/causal_inference/causal_evidence_for_the_primordiality_of_colors_in_trans-neptunian_objects/)  
 
 ## TL;DR
 

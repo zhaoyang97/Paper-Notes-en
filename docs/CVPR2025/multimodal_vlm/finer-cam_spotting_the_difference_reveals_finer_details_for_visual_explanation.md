@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54ac5add196b9053
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/finer-cam_spotting_the_difference_reveals_finer_details_for_visual_explanation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/finer-cam_spotting_the_difference_reveals_finer_details_for_visual_explanation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finer-CAM: Spotting the Difference Reveals Finer Details for Visual Explanation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.11309](https://arxiv.org/abs/2501.11309)  
 **Code**: [https://github.com/Imageomics/Finer-CAM](https://github.com/Imageomics/Finer-CAM)  
 **Area**: Multimodal VLMs  
-**Keywords**: Interpretability, CAM Improvement, Fine-grained Recognition, Class Contrast, Visual Explanation
+**Keywords**: Interpretability, CAM Improvement, Fine-grained Recognition, Class Contrast, Visual Explanation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/finer-cam_spotting_the_difference_reveals_finer_details_for_visual_explanation/](https://en.papernotes.org/CVPR2025/multimodal_vlm/finer-cam_spotting_the_difference_reveals_finer_details_for_visual_explanation/)  
 
 ## TL;DR
 By changing the explanation target of CAM from a single-class logit $y^c$ to the contrastive difference between classes $y^c - \gamma \cdot y^d$ (the logit difference between the target class and a similar class), Finer-CAM upgrades any CAM method into a fine-grained version with zero additional parameters, refining the activation maps from "overall silhouettes" to "discriminative local details".

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1756068b52005290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Diverse Training Samples for Relation Extraction with Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1756068b52005290
 **Code**: [github.com/Lzx-ZBC](https://github.com/Lzx-ZBC)  
 **Area**: LLM (Other)  
 **Keywords**: Relation Extraction, Data Augmentation, LLM-generated training data, DPO fine-tuning, Diversity  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/](https://en.papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/)  
 
 ## TL;DR
 

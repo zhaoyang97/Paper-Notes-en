@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4ea573e36267529b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Algorithmic Guarantees for Distilling Supervised and Offline RL Datasets
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zueIXg5FP5](https://openreview.net/forum?id=zueIXg5FP5)  
 **Code**: https://github.com/google-deepmind/loss_matching_dataset_distillation  
 **Area**: Learning Theory / Dataset Distillation / Offline Reinforcement Learning  
-**Keywords**: Dataset Distillation, Sample Complexity, Loss Matching, Bellman Loss, Anti-concentration Inequalities
+**Keywords**: Dataset Distillation, Sample Complexity, Loss Matching, Bellman Loss, Anti-concentration Inequalities  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/](https://en.papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/)  
 
 ## TL;DR
 This paper provides the first set of provable algorithmic guarantees for dataset distillation **without training models**. For linear regression, it proves that convex loss matching using $\tilde O(d^2)$ randomly sampled regressors yields a synthetic dataset that maintains nearly identical MSE for any bounded linear model, complemented by a matching $\Omega(d^2)$ lower bound. The method is further extended to offline RL through Bellman loss matching, achieving similar guarantees and validation in toy RL environments.

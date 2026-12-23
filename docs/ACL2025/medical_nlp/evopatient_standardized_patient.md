@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 24302812055e2e04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Can Simulate Standardized Patients via Agent Coevolution
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 24302812055e2e04
 **Code**: [https://github.com/ZJUMAI/EvoPatient](https://github.com/ZJUMAI/EvoPatient)  
 **Area**: Medical NLP  
 **Keywords**: Standardized Patients, Multi-Agent Coevolution, Medical Education, Role-Playing, Dialogue Simulation  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/](https://en.papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/)  
 
 ## TL;DR
 EvoPatient proposes a multi-agent coevolution framework. Through autonomous simulated dialogues between patient and doctor agents, LLMs learn to simulate standardized patients (SP) without human supervision, surpassing existing reasoning methods by more than 10% in requirement alignment.

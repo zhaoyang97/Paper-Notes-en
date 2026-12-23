@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 274e6ccdb0076c22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Non-Transitivity in LLM-as-a-Judge
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2502.14074](https://arxiv.org/abs/2502.14074)  
 **Code**: [yix8/llm-nontransitivity](https://github.com/yix8/llm-nontransitivity)  
 **Area**: LLM (Other)  
-**Keywords**: LLM Evaluation, Non-transitivity, Bradley-Terry Model, Tournament Ranking, Position Bias
+**Keywords**: LLM Evaluation, Non-transitivity, Bradley-Terry Model, Tournament Ranking, Position Bias  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/](https://en.papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/)  
 
 ## TL;DR
 

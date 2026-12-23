@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c0d9a773c9b8d1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # QueryMe: Query-Driven Open-Vocabulary 3D Object Affordances Grounding from Multimodal Evidence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_QueryMe_Query-Driven_Open-Vocabulary_3D_Object_Affordances_Grounding_from_Multimodal_Evidence_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary affordance, 3D object functional regions, Multimodal query, HOI images, Cross-domain generalization
+**Keywords**: Open-vocabulary affordance, 3D object functional regions, Multimodal query, HOI images, Cross-domain generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/](https://en.papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/)  
 
 ## TL;DR
 QueryMe projects a single Human-Object Interaction (HOI) image into 3D space via feed-forward monocular reconstruction, then utilizes a set of learnable query vectors to retrieve evidence in a fixed "Text → 3D HOI → Object Point Cloud" sequence. This enables the localization of object functional regions in an open-vocabulary setting, achieving a 4.19% higher AUC on unseen affordances compared to the previous SOTA, GREAT.

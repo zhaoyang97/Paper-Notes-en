@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2efd68c066735930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/edudiag_a_benchmark_for_educational_diagnostic_reasoning_with_error_tracing_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/edudiag_a_benchmark_for_educational_diagnostic_reasoning_with_error_tracing_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EduDiag: A Benchmark for Educational Diagnostic Reasoning with Error Tracing and Correction on Large Multimodal Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2efd68c066735930
 **Code**: TBD (Repository link not public in paper)  
 **Area**: Multimodal VLM / Benchmark  
 **Keywords**: Large Multimodal Models, Educational Diagnostic Reasoning, Error Tracing, Corrective Feedback, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/edudiag_a_benchmark_for_educational_diagnostic_reasoning_with_error_tracing_and_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/edudiag_a_benchmark_for_educational_diagnostic_reasoning_with_error_tracing_and_/)  
 
 ## TL;DR
 EduDiag constructs the first benchmark to evaluate the "educational diagnostic reasoning" capability of Large Multimodal Models (LMMs). Given a problem, an image, a reference solution process, and a wrong answer, the model is required to **reverse reconstruct** the erroneous reasoning chain leading to that wrong answer and generate corrective feedback. Covering 8,345 annotations across common sense, science, and mathematics domains, evaluations of 24 mainstream LMMs show that even GPT-5 performs poorly, with error tracing identified as the core bottleneck.

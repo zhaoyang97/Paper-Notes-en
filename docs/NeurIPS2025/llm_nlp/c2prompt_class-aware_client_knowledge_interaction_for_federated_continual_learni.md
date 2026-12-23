@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72e3a18724407998
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # C²Prompt: Class-aware Client Knowledge Interaction for Federated Continual Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19674](https://arxiv.org/abs/2509.19674)  
 **Code**: [https://github.com/zhoujiahuan1991/NeurIPS2025-C2Prompt](https://github.com/zhoujiahuan1991/NeurIPS2025-C2Prompt)  
 **Area**: LLM/NLP
-**Keywords**: federated continual learning, prompt learning, class-aware aggregation, distribution compensation, knowledge conflict
+**Keywords**: federated continual learning, prompt learning, class-aware aggregation, distribution compensation, knowledge conflict  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/](https://en.papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/)  
 
 ## TL;DR
 To address class-level knowledge inconsistency during prompt communication in federated continual learning, C²Prompt is proposed, which explicitly enhances class-level knowledge coherence across clients via two mechanisms: Local Class Distribution Compensation (LCDC) and Class-aware Prompt Aggregation (CPA). The method achieves an Avg accuracy of 87.20% on ImageNet-R, surpassing the previous SOTA Powder by 2.51%.

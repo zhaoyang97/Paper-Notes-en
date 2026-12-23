@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4e078fc99d97288
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Navigation Instruction Generation with Chain of Thought Prompting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07433](https://arxiv.org/abs/2407.07433)  
 **Code**: [GitHub](https://github.com/refkxh/C-Instructor)  
 **Area**: LLM Reasoning  
-**Keywords**: Navigation Instruction Generation, Chain of Thought Prompting, Vision-Language Navigation, Large Language Models, Style-Controllable Generation
+**Keywords**: Navigation Instruction Generation, Chain of Thought Prompting, Vision-Language Navigation, Large Language Models, Style-Controllable Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/](https://en.papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/)  
 
 ## TL;DR
 

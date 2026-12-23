@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcf20222a4b0e773
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Panda: Test-Time Adaptation with Negative Data Augmentation
 
 **Conference**: AAAI2026
 **arXiv**: [2511.10481](https://arxiv.org/abs/2511.10481)  
 **Code**: [ruxideng/Panda](https://github.com/ruxideng/Panda)  
 **Area**: Multimodal VLM
-**Keywords**: test-time adaptation, negative data augmentation, CLIP, prediction bias, corruption robustness
+**Keywords**: test-time adaptation, negative data augmentation, CLIP, prediction bias, corruption robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/](https://en.papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/)  
 
 ## TL;DR
 This paper proposes Panda, which generates semantics-destroying but corruption-preserving images via patch shuffling as negative data augmentation (NDA), and uses their features to offset original embeddings to suppress corruption-induced prediction bias. Panda is plug-and-play with less than 10% computational overhead and consistently improves various TTA methods.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e9bb57b74d99418
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReVISE: Learning to Refine at Test-Time via Intrinsic Self-Verification
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: 8e9bb57b74d99418
 **Code**: [github.com/seunghyukoh/revise](https://github.com/seunghyukoh/revise)  
 **Authors**: Hyunseok Lee, Seunghyuk Oh, Jaehyung Kim, Jinwoo Shin, Jihoon Tack (KAIST)
 **Area**: Reinforcement Learning  
-**Keywords**: LLM self-correction, test-time scaling, preference learning, curriculum learning, self-verification
+**Keywords**: LLM self-correction, test-time scaling, preference learning, curriculum learning, self-verification  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/](https://en.papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/)  
 
 ## TL;DR
 

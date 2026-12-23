@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c78fe1bdd2a51d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/dissecting_failure_dynamics_in_large_language_model_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/dissecting_failure_dynamics_in_large_language_model_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dissecting Failure Dynamics in Large Language Model Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14528](https://arxiv.org/abs/2604.14528)  
 **Code**: [GitHub](https://github.com/ZHUWEI-hub/GUARD)  
 **Area**: LLM Reasoning / Inference-time Computation  
-**Keywords**: Reasoning Failure Analysis, Entropy Signals, Failure Early-onset, Cognitive Spiral, Inference-time Intervention
+**Keywords**: Reasoning Failure Analysis, Entropy Signals, Failure Early-onset, Cognitive Spiral, Inference-time Intervention  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/dissecting_failure_dynamics_in_large_language_model_reasoning/](https://en.papernotes.org/ACL2026/llm_reasoning/dissecting_failure_dynamics_in_large_language_model_reasoning/)  
 
 ## TL;DR
 Analysis of LLM reasoning trajectories reveals that errors cluster at key early turning points, after which models enter a "cognitive spiral"—extending trajectories in a locally coherent but globally erroneous manner. Based on this, the GUARD framework is proposed to perform short-range branch repair at high-risk turning points detected via entropy signals.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73e392f2f4cd71d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.07642](https://arxiv.org/abs/2508.07642)  
 **Code**: https://github.com/HLR/SkillNav  
 **Area**: Robotics / Vision-Language Navigation / Modular Agents  
-**Keywords**: VLN, Skill Decomposition, VLM router, Synthetic data, GSA-R2R Generalization
+**Keywords**: VLN, Skill Decomposition, VLM router, Synthetic data, GSA-R2R Generalization  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/](https://en.papernotes.org/ACL2026/robotics/breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/)  
 
 ## TL;DR
 SkillNav decomposes the vision-language navigation task into 5 atomic skills (Direction Adjustment, Vertical Movement, Stop, Landmark Identification, Area Identification) + 1 Temporal Order Planning skill. Each skill fine-tunes a DUET sub-agent using synthetic data, while a training-free VLM router performs temporal reordering + sub-goal localization + skill selection. It achieves SOTA generalization capabilities on GSA-R2R (Test-N-Scene SPL 48% vs. the previous highest of 43%).

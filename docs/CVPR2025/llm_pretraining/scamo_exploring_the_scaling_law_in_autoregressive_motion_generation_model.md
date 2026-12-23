@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0b38c042de27b8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaMo: Exploring the Scaling Law in Autoregressive Motion Generation Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14559](https://arxiv.org/abs/2412.14559)  
 **Code**: [github.com/shunlinlu/ScaMo](https://github.com/shunlinlu/ScaMo)  
 **Area**: Motion Generation / Scaling Law  
-**Keywords**: scaling law, autoregressive motion generation, FSQ-VAE, text-prefix transformer, vocabulary scaling
+**Keywords**: scaling law, autoregressive motion generation, FSQ-VAE, text-prefix transformer, vocabulary scaling  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/](https://en.papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/)  
 
 ## TL;DR
 This paper systematically validates the scaling law in the field of human motion generation for the first time. It proposes ScaMo, a scalable system comprising Motion FSQ-VAE (addressing codebook collapse), the 260-hour MotionUnion dataset, and a text-prefix autoregressive Transformer. The study discovers a logarithmic relationship between normalized test loss and FLOPs, as well as power-law relationships between vocabulary parameters, model parameters, data size, and FLOPs. Moreover, the optimal configuration is successfully predicted under a budget of $1\times 10^{18}$ FLOPs.

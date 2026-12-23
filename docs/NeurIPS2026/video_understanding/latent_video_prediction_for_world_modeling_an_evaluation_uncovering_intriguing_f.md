@@ -14,12 +14,16 @@ tags:
 content_hash: ef44f1901c3ddaca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/latent_video_prediction_for_world_modeling_an_evaluation_uncovering_intriguing_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/latent_video_prediction_for_world_modeling_an_evaluation_uncovering_intriguing_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Video Prediction for World Modeling: An Evaluation Uncovering Intriguing Favorable Evidence
 
 **Conference**: NeurIPS 2026 Evaluation and Dataset Track  
 **arXiv**: [2605.15618v2](https://arxiv.org/abs/2605.15618)  
 **Area**: Video Understanding  
 **Keywords**: latent prediction, frozen encoders, robustness evaluation, temporal direction, world models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/latent_video_prediction_for_world_modeling_an_evaluation_uncovering_intriguing_f/](https://en.papernotes.org/NeurIPS2026/video_understanding/latent_video_prediction_for_world_modeling_an_evaluation_uncovering_intriguing_f/)  
 
 ## TL;DR
 

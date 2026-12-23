@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 285db394d292540a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/understanding_the_statistical_accuracy-communication_trade-off_in_personalized_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/understanding_the_statistical_accuracy-communication_trade-off_in_personalized_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Statistical Accuracy-Communication Trade-off in Personalized Federated Learning with Minimax Guarantees
 
 **Conference**: ICML2025  
 **arXiv**: [2410.08934](https://arxiv.org/abs/2410.08934)  
 **Code**: [ZLHe0/fedclup](https://github.com/ZLHe0/fedclup)  
 **Area**: Optimization / Federated Learning  
-**Keywords**: Personalized Federated Learning, Statistical Accuracy-Communication Trade-off, Minimax Optimality, Bi-level Optimization, Regularization
+**Keywords**: Personalized Federated Learning, Statistical Accuracy-Communication Trade-off, Minimax Optimality, Bi-level Optimization, Regularization  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/understanding_the_statistical_accuracy-communication_trade-off_in_personalized_f/](https://en.papernotes.org/ICML2025/optimization/understanding_the_statistical_accuracy-communication_trade-off_in_personalized_f/)  
 
 ## TL;DR
 

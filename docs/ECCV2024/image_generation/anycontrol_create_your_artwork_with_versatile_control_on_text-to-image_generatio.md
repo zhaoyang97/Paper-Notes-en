@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b493051d43f5fad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyControl: Create Your Artwork with Versatile Control on Text-to-Image Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.18958](https://arxiv.org/abs/2406.18958)  
 **Code**: [https://any-control.github.io](https://any-control.github.io)  
 **Area**: Image Generation / Controllable Generation  
-**Keywords**: Multi-Control, text-to-image, Controllable Generation, Spatial Conditions, ControlNet
+**Keywords**: Multi-Control, text-to-image, Controllable Generation, Spatial Conditions, ControlNet  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/](https://en.papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/)  
 
 ## TL;DR
 Proposes AnyControl, which supports arbitrary combinations of multiple spatial control signals (depth, edge, segmentation, pose) via a Multi-Control Encoder featuring an alternating fusion and alignment block structure, outperforming existing methods on the COCO multi-control benchmark with an FID of 44.28.

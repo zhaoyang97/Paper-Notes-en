@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 39b9ad42a6b30114
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian MeanFlow for One-Step Generation on Manifolds
 
 **Conference**: ICML2026  
 **arXiv**: [2603.10718](https://arxiv.org/abs/2603.10718)  
 **Code**: Not provided in the paper  
 **Area**: Diffusion Models / Flow Matching / Riemannian Manifold Generation  
-**Keywords**: MeanFlow, Riemannian Manifold, One-step Generation, Average Velocity, Parallel Transport, Multi-task Optimization
+**Keywords**: MeanFlow, Riemannian Manifold, One-step Generation, Average Velocity, Parallel Transport, Multi-task Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/](https://en.papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/)  
 
 ## TL;DR
 The paper extends the "average velocity one-step generation" of MeanFlow to Riemannian manifolds. By using **parallel transport** to move instantaneous velocities from different tangent spaces to a common one before averaging, it defines the average velocity on manifolds and derives the **Riemannian MeanFlow Identity**. It employs intrinsic training via log maps in the common tangent space (avoiding trajectory simulation and Christoffel symbols), decomposes the objective into two terms, and resolves gradient conflicts using PCGrad. The method achieves one-step sampling quality comparable to the strongest baselines on spheres, tori, SO(3), and SE(3), while significantly reducing sampling costs.

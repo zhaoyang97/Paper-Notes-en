@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e596d74b0b5d0927
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Audio's Impact on Correctness: Audio-Contribution-Aware Post-Training of Large Audio Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e596d74b0b5d0927
 **Code**: TBD  
 **Area**: Audio Language Models / Post-Training  
 **Keywords**: Large Audio Language Models, Post-Training, Audio-Contribution, GRPO, SFT-to-RL, AudioMCQ  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/](https://en.papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/)  
 
 ## TL;DR
 This paper reveals the prevalent "zero audio-contribution" phenomenon in Large Audio Language Models (LALMs)—where models answer correctly even when the audio is replaced with silence. It proposes a data filtering method based on "audio contribution" and a two-stage post-training paradigm (Weak-to-Strong / Mixed-to-Strong). Combined with the 570k-sample AudioMCQ dataset, it achieves SOTA results on four major audio understanding benchmarks.

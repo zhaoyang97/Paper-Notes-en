@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 80a49cc96df44536
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastVID: Dynamic Density Pruning for Fast Video Large Language Models
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 80a49cc96df44536
 - **Authors**: Leqi Shen, Guoqiang Gong, Tao He, Yifeng Zhang, Pengzhang Liu, Sicheng Zhao, Guiguang Ding
 - **Institutions**: Tsinghua University, JD.com
 - **Code**: https://github.com/LunarShen/FastVID
+- **Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/](https://en.papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/)
 
 ## TL;DR
 This paper proposes FastVID, which systematically eliminates video token redundancy along both temporal and visual dimensions via Dynamic Temporal Segmentation (DySeg) and Density Spatiotemporal Pruning (STPrune). On LLaVA-OneVision-7B, FastVID retains 98% accuracy after pruning 90.3% of video tokens, achieving a 7.1× speedup in the LLM prefill stage.

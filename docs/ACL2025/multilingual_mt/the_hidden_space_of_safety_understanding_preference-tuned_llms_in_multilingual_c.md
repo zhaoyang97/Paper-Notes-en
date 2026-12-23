@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 187a7ecebe782f76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/the_hidden_space_of_safety_understanding_preference-tuned_llms_in_multilingual_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/the_hidden_space_of_safety_understanding_preference-tuned_llms_in_multilingual_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Hidden Space of Safety: Understanding Preference-Tuned LLMs in Multilingual Contexts
 
 **Conference**: ACL2025  
 **arXiv**: [2504.02708](https://arxiv.org/abs/2504.02708)  
 **Code**: TBD  
 **Area**: Multilingual Translation  
-**Keywords**: multilingual alignment, LLM safety, preference tuning, representation analysis, cross-lingual
+**Keywords**: multilingual alignment, LLM safety, preference tuning, representation analysis, cross-lingual  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/the_hidden_space_of_safety_understanding_preference-tuned_llms_in_multilingual_c/](https://en.papernotes.org/ACL2025/multilingual_mt/the_hidden_space_of_safety_understanding_preference-tuned_llms_in_multilingual_c/)  
 
 ## TL;DR
 

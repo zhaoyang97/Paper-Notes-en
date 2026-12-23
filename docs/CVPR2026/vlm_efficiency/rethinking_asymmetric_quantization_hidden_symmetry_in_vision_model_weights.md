@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5571ba335a72cad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Asymmetric Quantization: Hidden Symmetry in Vision Model Weights
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mori_Rethinking_Asymmetric_Quantization_Hidden_Symmetry_in_Vision_Model_Weights_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: Post-training quantization, asymmetric quantization, sparse decomposition, zero-point overhead, vision models
+**Keywords**: Post-training quantization, asymmetric quantization, sparse decomposition, zero-point overhead, vision models  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/](https://en.papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/)  
 
 ## TL;DR
 The authors discover that vision model weights are approximately symmetric after removing a few outliers. Based on this, they propose DASQ—decomposing weights into a "dense symmetric kernel + sparse outliers," both represented by symmetric quantization (SymQ). This eliminates the expensive zero-point of asymmetric quantization (AsymQ). DASQ outperforms existing PTQ methods on ImageNet/COCO with lower BOPs and achieves higher accuracy and lower power consumption on FPGAs.

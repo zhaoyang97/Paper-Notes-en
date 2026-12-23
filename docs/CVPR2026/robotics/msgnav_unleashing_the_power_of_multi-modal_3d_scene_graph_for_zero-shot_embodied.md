@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ca5f0370ebcc3609
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSGNav: Unleashing the Power of Multi-modal 3D Scene Graph for Zero-Shot Embodied Navigation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.10376](https://arxiv.org/abs/2511.10376)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Embodied Navigation, 3D Scene Graph, Zero-Shot Navigation, Multi-modal Scene Graph, Viewpoint Decision, VLM
+**Keywords**: Embodied Navigation, 3D Scene Graph, Zero-Shot Navigation, Multi-modal Scene Graph, Viewpoint Decision, VLM  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/](https://en.papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/)  
 
 ## TL;DR
 

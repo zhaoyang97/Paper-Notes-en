@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e71e7235149fede
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bures-Isotropy Alignment: Manifold Learning of Generalized Category Discovery
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0e71e7235149fede
 **Code**: https://github.com/lytang63/BIA  
 **Area**: Self-Supervised Representation Learning / Generalized Category Discovery / Representation Manifold Learning  
 **Keywords**: Generalized Category Discovery, Bures Distance, Isotropy, Dimensional Collapse, Category Number Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/](https://en.papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/)  
 
 ## TL;DR
 BIA treats the class token representation in Generalized Category Discovery (GCD) as a manifold geometry problem requiring repair. It aligns the mini-batch class-token Gram matrix with an isotropic prior using Bures distance and achieves lightweight regularization through equivalent nuclear norm maximization. This enhances clustering accuracy and the stability of category number estimation without modifying the underlying GCD framework.

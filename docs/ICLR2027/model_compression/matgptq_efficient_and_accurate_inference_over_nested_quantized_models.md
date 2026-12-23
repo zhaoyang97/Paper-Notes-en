@@ -14,6 +14,9 @@ content_hash: 5c47a3db3cbd86ed
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatGPTQ: Efficient and Accurate Inference over Nested Quantized Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Y6SR8urjb1](https://openreview.net/forum?id=Y6SR8urjb1)  
 **Code**: [https://github.com/IST-DASLab/MatGPTQ](https://github.com/IST-DASLab/MatGPTQ)  
 **Area**: Model Compression  
-**Keywords**: nested quantization, post-training quantization, GPTQ, multi-precision inference, CUDA kernels
+**Keywords**: nested quantization, post-training quantization, GPTQ, multi-precision inference, CUDA kernels  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/](https://en.papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/)  
 
 ## TL;DR
 MatGPTQ is an end-to-end post-training Matryoshka quantization and serving framework that generalizes GPTQ to jointly optimize a single shared-scale parent checkpoint across multiple target bit-widths with exact $r$-bit prefix slicing and dedicated bit-plane CUDA kernels, matching independently quantized GPTQ accuracy in an 8 GB checkpoint while achieving up to 3.5× end-to-end speedups over BF16 in vLLM.

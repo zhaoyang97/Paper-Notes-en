@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3d743c18bb8d7df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_pretraining/beyond_cosine_similarity_magnitude-aware_clip_for_no-reference_image_quality_ass/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_pretraining/beyond_cosine_similarity_magnitude-aware_clip_for_no-reference_image_quality_ass/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Cosine Similarity: Magnitude-Aware CLIP for No-Reference Image Quality Assessment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09948](https://arxiv.org/abs/2511.09948)  
 **Code**: [https://github.com/zhix000/MA-CLIP](https://github.com/zhix000/MA-CLIP)  
 **Area**: Image Quality Assessment / Vision-Language Models
-**Keywords**: NR-IQA, CLIP, feature magnitude, Box-Cox transformation, zero-shot quality assessment
+**Keywords**: NR-IQA, CLIP, feature magnitude, Box-Cox transformation, zero-shot quality assessment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_pretraining/beyond_cosine_similarity_magnitude-aware_clip_for_no-reference_image_quality_ass/](https://en.papernotes.org/AAAI2026/llm_pretraining/beyond_cosine_similarity_magnitude-aware_clip_for_no-reference_image_quality_ass/)  
 
 ## TL;DR
 This paper proposes MA-CLIP, which discovers and exploits the **magnitude information** of CLIP image features as a complementary perceptual quality cue. Combined with cosine similarity, it achieves training-free adaptive dual-cue fusion for image quality assessment.

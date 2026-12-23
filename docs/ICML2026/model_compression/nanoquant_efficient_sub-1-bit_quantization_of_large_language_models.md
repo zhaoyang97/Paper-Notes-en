@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0a54779758ace47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/nanoquant_efficient_sub-1-bit_quantization_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/nanoquant_efficient_sub-1-bit_quantization_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b0a54779758ace47
 **Code**: Not yet public  
 **Area**: Model Compression / LLM Quantization  
 **Keywords**: Post-training Quantization, Sub-1-bit, Low-rank Binary Decomposition, ADMM, Large Model Deployment  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/nanoquant_efficient_sub-1-bit_quantization_of_large_language_models/](https://en.papernotes.org/ICML2026/model_compression/nanoquant_efficient_sub-1-bit_quantization_of_large_language_models/)  
 
 ## TL;DR
 NanoQuant reformulates weight quantization as a "low-rank binary decomposition" problem. It employs Hessian-aware ADMM to precisely initialize $\pm 1$ factors and floating-point scales, followed by block-level STE reconstruction and global-scale KL calibration. Utilizing only 0.26M tokens of calibration data on a single H100 card, it enables PTQ to compress LLMs to true 1-bit or even sub-1-bit for the first time. For instance, it compresses Llama2-70B from 138 GB to 5.35 GB, allowing it to run on 8 GB consumer-grade GPUs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6821a6c23263b39d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatio-Temporal Difference Guided Motion Deblurring with the Complementary Vision Sensor
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_Spatio-Temporal_Difference_Guided_Motion_Deblurring_with_the_Complementary_Vision_Sensor_CVPR_2026_paper.html)  
 **Code**: https://tmcDeblur.github.io/ (Project Page)  
 **Area**: Image Restoration / Motion Deblurring  
-**Keywords**: Motion deblurring, Complementary Vision Sensor, Spatio-temporal difference, Recursive refinement, Cross-modal attention fusion
+**Keywords**: Motion deblurring, Complementary Vision Sensor, Spatio-temporal difference, Recursive refinement, Cross-modal attention fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/](https://en.papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/)  
 
 ## TL;DR
 Addressing the ill-posed nature of single-frame RGB deblurring and the issues of saturation and edge/motion entanglement in event cameras, this paper utilizes the high-frame-rate Spatial Difference (SD, encoding structural edges) and Temporal Difference (TD, encoding motion) captured synchronously by the Tianmouc Complementary Vision Sensor (CVS) within a single RGB exposure. The authors design STGDNet, a recursive multi-branch network that injects SD/TD into the RGB feature space sequentially. Complemented by a DMD data pipeline for generating real aligned training pairs, the method achieves SOTA performance on both synthetic CVS datasets and over 100 real extreme motion scenarios.

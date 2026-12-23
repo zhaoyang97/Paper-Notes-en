@@ -14,6 +14,9 @@ date: 2026-11-10
 content_hash: 1e087caef67307c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_distributions_withou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_distributions_withou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Patient-Zero: Scaling Synthetic Patient Agents to Real-World Distributions without Real Patient Data
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: 1e087caef67307c6
 **Code**: [https://github.com/thu-unicorn/Patient-Zero](https://github.com/thu-unicorn/Patient-Zero)  
 **Area**: Medical NLP  
 **Keywords**: synthetic patient agents, ab initio record synthesis, dual-track cognitive memory, epidemiological alignment, clinical consultation dialogue  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_distributions_withou/](https://en.papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_distributions_withou/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d8eb5a1c310a9042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06036](https://arxiv.org/abs/2606.06036)  
 **Code**: https://github.com/Ji-shuo/MRAgent  
 **Area**: Agent  
-**Keywords**: LLM Agent, Long-term Memory, Active Memory Reconstruction, Associative Memory Graph, Cue-Tag-Content
+**Keywords**: LLM Agent, Long-term Memory, Active Memory Reconstruction, Associative Memory Graph, Cue-Tag-Content  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/](https://en.papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/)  
 
 ## TL;DR
 MRAgent replaces the static "retrieve-then-reason" memory paradigm with "reason-while-reconstructing." By utilizing a Cue–Tag–Content associative memory graph and an active reconstruction loop, the agent dynamically selects traversal directions and prunes irrelevant branches based on intermediate evidence. It achieves a maximum improvement of 23% over the strongest baseline on LoCoMo / LongMemEval, while significantly reducing token consumption and latency.

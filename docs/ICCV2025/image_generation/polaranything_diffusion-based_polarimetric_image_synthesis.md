@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d25f6dca1a448b13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/polaranything_diffusion-based_polarimetric_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/polaranything_diffusion-based_polarimetric_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolarAnything: Diffusion-based Polarimetric Image Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.17268](https://arxiv.org/abs/2507.17268)  
 **Code**: [Project Page](https://flzt11.github.io/PA_project/)  
 **Area**: 3D Vision / Polarimetric Imaging
-**Keywords**: Polarimetric image synthesis, diffusion model, AoLP, DoLP, Shape from Polarization, Stable Diffusion
+**Keywords**: Polarimetric image synthesis, diffusion model, AoLP, DoLP, Shape from Polarization, Stable Diffusion  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/polaranything_diffusion-based_polarimetric_image_synthesis/](https://en.papernotes.org/ICCV2025/image_generation/polaranything_diffusion-based_polarimetric_image_synthesis/)  
 
 ## TL;DR
 

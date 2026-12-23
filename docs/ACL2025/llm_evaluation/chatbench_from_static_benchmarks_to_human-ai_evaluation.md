@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4119726bd8e78139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/chatbench_from_static_benchmarks_to_human-ai_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/chatbench_from_static_benchmarks_to_human-ai_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChatBench: From Static Benchmarks to Human-AI Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.07114](https://arxiv.org/abs/2504.07114)  
 **Code**: [Available](https://huggingface.co/datasets/microsoft/ChatBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Benchmark Evaluation, Human-AI Interaction, User Simulation, MMLU, Dynamic Evaluation
+**Keywords**: Benchmark Evaluation, Human-AI Interaction, User Simulation, MMLU, Dynamic Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/chatbench_from_static_benchmarks_to_human-ai_evaluation/](https://en.papernotes.org/ACL2025/llm_evaluation/chatbench_from_static_benchmarks_to_human-ai_evaluation/)  
 
 ## TL;DR
 

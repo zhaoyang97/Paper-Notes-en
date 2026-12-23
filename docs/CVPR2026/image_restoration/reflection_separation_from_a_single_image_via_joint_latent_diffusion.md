@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 421917166ab62966
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/reflection_separation_from_a_single_image_via_joint_latent_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/reflection_separation_from_a_single_image_via_joint_latent_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reflection Separation from a Single Image via Joint Latent Diffusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.04107](https://arxiv.org/abs/2606.04107)  
 **Code**: https://brian90709.github.io/diff-reflection-separation/ (Project Page)  
 **Area**: Image Restoration / Diffusion Models / Reflection Separation  
-**Keywords**: Single-image reflection separation, latent diffusion, cross-layer self-attention, disjoint sampling, test-time latent optimization
+**Keywords**: Single-image reflection separation, latent diffusion, cross-layer self-attention, disjoint sampling, test-time latent optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/reflection_separation_from_a_single_image_via_joint_latent_diffusion/](https://en.papernotes.org/CVPR2026/image_restoration/reflection_separation_from_a_single_image_via_joint_latent_diffusion/)  
 
 ## TL;DR
 Addressing the difficulty of simultaneously restoring transmission and reflection layers in extreme scenarios like strong glare or weak reflections, this paper fine-tunes a latent diffusion model to **simultaneously** generate both layers using a unified model with "Transmission / Reflection" prompts. Combined with cross-layer self-attention, disjoint sampling, and test-time latent synthesis optimization, it achieves SOTA quality for both transmission and reflection across multiple real-world benchmarks (e.g., Real20 PSNR 25.32, reflection layer LPIPS reduced from 0.52 to 0.37).

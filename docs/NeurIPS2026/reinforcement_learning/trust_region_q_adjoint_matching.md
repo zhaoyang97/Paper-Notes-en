@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: b1e028b8cf471ef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust Region Q Adjoint Matching
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: b1e028b8cf471ef0
 **OpenReview**: [https://openreview.net/forum?id=o0QcqHlW1x](https://openreview.net/forum?id=o0QcqHlW1x)  
 **Code**: [https://github.com/yonghdong/trqam](https://github.com/yonghdong/trqam)  
 **Area**: Reinforcement Learning  
-**Keywords**: reinforcement learning, flow matching policy, stochastic optimal control, adjoint matching, trust region optimization
+**Keywords**: reinforcement learning, flow matching policy, stochastic optimal control, adjoint matching, trust region optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/)  
 
 ## TL;DR
 Addressing catastrophic performance collapse caused by exponential amplification of critic errors during off-policy RL fine-tuning of flow policies, Trust Region Q Adjoint Matching (TRQAM) internalizes an adaptive trust-region parameter $\lambda$ inside the stochastic optimal control sampling dynamics and updates it via projected dual descent to enforce a strict path-space KL budget.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7858421466e91f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/scaling_inference-efficient_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/scaling_inference-efficient_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Inference-Efficient Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18107](https://arxiv.org/abs/2501.18107)  
 **Code**: [https://github.com/Waterpine/open-lm-morph](https://github.com/Waterpine/open-lm-morph)  
 **Area**: LLM Pre-training  
-**Keywords**: Scaling Laws, Inference Efficiency, Model Architecture, Wide and Shallow Models, Morph-1B
+**Keywords**: Scaling Laws, Inference Efficiency, Model Architecture, Wide and Shallow Models, Morph-1B  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/scaling_inference-efficient_language_models/](https://en.papernotes.org/ICML2025/llm_pretraining/scaling_inference-efficient_language_models/)  
 
 ## TL;DR
 

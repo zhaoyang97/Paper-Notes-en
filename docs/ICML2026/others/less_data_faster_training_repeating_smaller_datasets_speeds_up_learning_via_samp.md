@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 75520a5280aa1008
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less Data, Faster Training: Repeating Smaller Datasets Speeds Up Learning via Sampling Biases
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20314](https://arxiv.org/abs/2605.20314)  
 **Code**: TBD  
 **Area**: Optimization / Feature Learning / Training Dynamics  
-**Keywords**: small-vs-large gap, sampling bias, inter-layer norm, feature learning, repeated training
+**Keywords**: small-vs-large gap, sampling bias, inter-layer norm, feature learning, repeated training  
+**Web**: [https://en.papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/](https://en.papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/)  
 
 ## TL;DR
 This paper systematically characterizes and explains the "small-vs-large gap" phenomenon, where repeating smaller datasets leads to faster convergence than using larger datasets. The authors prove that this acceleration cannot be explained by the CSQ-SQ gap, gradient variance reduction, or input distribution bias. By analyzing a $2$-layer quadratic MLP on $2$-sparse parity, they derive a closed-form step bound $T = O((Nd)^{1/4} \log(d/\varepsilon))$. Through intervention experiments—including random labels, initialization scaling, and inter-layer learning rates—they verify the core mechanism: the $O(N^{-1/2})$ sampling bias inherent in small datasets accelerates first-layer feature learning by driving faster growth of the second-layer norm.

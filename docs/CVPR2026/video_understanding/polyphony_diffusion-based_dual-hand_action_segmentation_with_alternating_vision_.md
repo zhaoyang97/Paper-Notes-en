@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c34cbb897c20fac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polyphony: Diffusion-based Dual-Hand Action Segmentation with Alternating Vision Transformer and Semantic Conditioning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.31115](https://arxiv.org/abs/2605.31115)  
 **Code**: https://github.com/x-labs-xyz/Polyphony-Dual-hand-Action-Segmentation (Available)  
 **Area**: Video Understanding / Temporal Action Segmentation  
-**Keywords**: Bimanual Action Segmentation, Temporal Action Segmentation, Diffusion Models, Alternating Training, Semantic Conditioning
+**Keywords**: Bimanual Action Segmentation, Temporal Action Segmentation, Diffusion Models, Alternating Training, Semantic Conditioning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/](https://en.papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/)  
 
 ## TL;DR
 Addressing the bimanual action segmentation task of simultaneously labeling per-frame actions for left and right hands in unedited videos, this paper proposes Polyphony—a three-stage method. It utilizes a shared ViT with alternating training to resolve dominant hand gradient monopoly, structured semantic conditioning to eliminate fine-grained action ambiguity, and a diffusion segmenter with cross-hand feature fusion to model bimanual coordination. It achieves up to 16.8 points improvement on HA-ViD/ATTACH datasets and outperforms SOTA on the single-stream Breakfast dataset with a $12\times$ smaller backbone.

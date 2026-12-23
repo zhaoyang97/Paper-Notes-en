@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c2192fb669a2e41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constant Bit-Size Transformers Are Turing Complete
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.12027](https://arxiv.org/abs/2506.12027)  
 **Code**: None  
 **Area**: LLM Efficiency
-**Keywords**: Turing completeness, transformer theory, computational complexity, Post machines, context window
+**Keywords**: Turing completeness, transformer theory, computational complexity, Post machines, context window  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/)  
 
 ## TL;DR
 This paper provides the first proof that a Transformer with constant bit-size precision and a fixed number of parameters — permitting only context window growth — is Turing complete. It establishes the exact complexity equivalence WINDOW[s(n)] = SPACE[s(n)], demonstrating that expanding the context window, rather than model size, suffices for universal computation.

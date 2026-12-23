@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3e1c2fcd69d04259
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04242](https://arxiv.org/abs/2502.04242)  
 **Code**: [https://github.com/zqy0126/OTQMS](https://github.com/zqy0126/OTQMS)  
 **Area**: Transfer Learning / Multi-Source Transfer Learning / High-Dimensional Statistics
-**Keywords**: Multi-source transfer learning, optimal transfer quantity, K-L divergence, Fisher information matrix, data efficiency
+**Keywords**: Multi-source transfer learning, optimal transfer quantity, K-L divergence, Fisher information matrix, data efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/](https://en.papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/)  
 
 ## TL;DR
 This paper proposes a theoretical framework based on K-L divergence and high-dimensional statistical analysis to determine the optimal number of samples to transfer from each source task in multi-source transfer learning. The framework avoids the negative transfer caused by naively using all source data, and the resulting algorithm OTQMS surpasses the state of the art by 1.0–1.5% on DomainNet and Office-Home while reducing sample usage by 47.85% and training time by 35.19%.

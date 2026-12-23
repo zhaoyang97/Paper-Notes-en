@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a85c80852adec69d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/foundational_automatic_evaluators_scaling_multi-task_generative_evaluator_traini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/foundational_automatic_evaluators_scaling_multi-task_generative_evaluator_traini/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundational Automatic Evaluators: Scaling Multi-Task Generative Evaluator Training for Reasoning-Centric Domains
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a85c80852adec69d
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Generative Evaluator / Reward Models  
 **Keywords**: Automatic Evaluator, LLM-as-Judge, Generative Reward Model, Multi-task Training, Rejection Sampling SFT, Reasoning Verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/foundational_automatic_evaluators_scaling_multi-task_generative_evaluator_traini/](https://en.papernotes.org/ICLR2026/llm_evaluation/foundational_automatic_evaluators_scaling_multi-task_generative_evaluator_traini/)  
 
 ## TL;DR
 This paper takes a counter-intuitive approach—rather than chasing new methods like RL, it pushes "data scaling" to the extreme. By meticulously curating 2.5 million training samples across 5 evaluation tasks and multiple reasoning domains, the authors use simple and stable iterative Rejection Sampling SFT to train the FARE series evaluators (8B and 20B). FARE-8B challenges larger RL-specific evaluators, while FARE-20B surpasses 70B+ open-source evaluators. They demonstrate significant efficacy in real-world downstream scenarios such as re-ranking, RL verification, and domain-specific continued training.

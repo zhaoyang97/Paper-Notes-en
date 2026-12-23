@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 928ad9db6b7d699b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Learning Hyperparameters for Parameter Efficient Fine-Tuning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.01759](https://arxiv.org/abs/2603.01759)  
 **Code**: [https://github.com/doem97/metalora](https://github.com/doem97/metalora)  
 **Area**: Remote Sensing / Model Fine-Tuning  
-**Keywords**: Parameter-Efficient Fine-Tuning, Meta-Learning, LoRA, Long-Tailed Distribution, Remote Sensing Images
+**Keywords**: Parameter-Efficient Fine-Tuning, Meta-Learning, LoRA, Long-Tailed Distribution, Remote Sensing Images  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/](https://en.papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/)  
 
 ## TL;DR
 MetaPEFT proposes a meta-learning framework that unifies discrete position selection and continuous scaling factors in PEFT into differentiable modulators. Through bi-level optimization, it automatically searches for the optimal PEFT hyperparameter configuration, achieving SOTA on remote sensing and natural image long-tailed distribution adaptation tasks.

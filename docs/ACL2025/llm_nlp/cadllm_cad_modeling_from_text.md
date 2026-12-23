@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59e7d973b4849988
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cadllm_cad_modeling_from_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cadllm_cad_modeling_from_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated CAD Modeling Sequence Generation from Text Descriptions via Transformer-Based Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19490](https://arxiv.org/abs/2505.19490)  
 **Code**: [https://jianxliao.github.io/cadllm-page/](https://jianxliao.github.io/cadllm-page/)  
 **Area**: LLM/NLP  
-**Keywords**: CAD modeling, text-to-CAD, Transformer, LLM, computer-automated design
+**Keywords**: CAD modeling, text-to-CAD, Transformer, LLM, computer-automated design  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cadllm_cad_modeling_from_text/](https://en.papernotes.org/ACL2025/llm_nlp/cadllm_cad_modeling_from_text/)  
 
 ## TL;DR
 

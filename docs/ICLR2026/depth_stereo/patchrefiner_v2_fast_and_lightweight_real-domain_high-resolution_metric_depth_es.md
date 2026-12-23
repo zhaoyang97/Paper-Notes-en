@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b311689aca0df457
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/) for clean math rendering, diagrams, and cross-venue search.
+
 # PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AAqeYdGdn2](https://openreview.net/forum?id=AAqeYdGdn2)  
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: High-Resolution Depth Estimation, Metric Depth, Lightweight, Feature Denoising, Synthetic-to-Real Transfer
+**Keywords**: High-Resolution Depth Estimation, Metric Depth, Lightweight, Feature Denoising, Synthetic-to-Real Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/](https://en.papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/)  
 
 ## TL;DR
 PatchRefiner V2 replaces the "large and slow" refinement branch in the tile-based high-resolution metric depth framework with a lightweight encoder. It recovers the resulting accuracy loss through a Coarse-to-Fine denoising module + Noisy Pre-training, and enhances boundary quality using a local window gradient matching loss during the synthetic-to-real transfer stage—achieving higher accuracy than the previous SOTA on UnrealStereo4K with 9.2x fewer parameters and 10.7x faster inference.

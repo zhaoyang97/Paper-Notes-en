@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f29234dc4ba9d1a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/mambaic_state_space_models_for_high-performance_learned_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/mambaic_state_space_models_for_high-performance_learned_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaIC: State Space Models for High-Performance Learned Image Compression
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12461](https://arxiv.org/abs/2503.12461)  
 **Code**: [GitHub](https://github.com/AuroraZengfh/MambaIC)  
 **Area**: Model Compression  
-**Keywords**: learned image compression, state space model, Mamba, entropy model, context modeling, window-based local attention
+**Keywords**: learned image compression, state space model, Mamba, entropy model, context modeling, window-based local attention  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/mambaic_state_space_models_for_high-performance_learned_image_compression/](https://en.papernotes.org/CVPR2025/model_compression/mambaic_state_space_models_for_high-performance_learned_image_compression/)  
 
 ## TL;DR
 

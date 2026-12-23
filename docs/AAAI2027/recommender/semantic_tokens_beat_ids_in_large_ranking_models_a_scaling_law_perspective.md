@@ -11,12 +11,17 @@ tags:
   - Scaling Laws
 content_hash: 689c0a94e9619b01
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/recommender/semantic_tokens_beat_ids_in_large_ranking_models_a_scaling_law_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/recommender/semantic_tokens_beat_ids_in_large_ranking_models_a_scaling_law_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Tokens Beat IDs in Large Ranking Models: A Scaling Law Perspective
 
 **Conference**: AAAI 2027  
 **arXiv**: [2601.22694](https://arxiv.org/abs/2601.22694)  
 **Area**: Recommender Systems  
 **Keywords**: personalized search ranking, semantic tokens, collaborative signals, hybrid tokenization, scaling laws  
+**Web**: [https://en.papernotes.org/AAAI2027/recommender/semantic_tokens_beat_ids_in_large_ranking_models_a_scaling_law_perspective/](https://en.papernotes.org/AAAI2027/recommender/semantic_tokens_beat_ids_in_large_ranking_models_a_scaling_law_perspective/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eeacd21c5f0233ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_with_3d_geometric_imagination_grounded_spatial_reasoning_from_limited_view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_with_3d_geometric_imagination_grounded_spatial_reasoning_from_limited_view/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think with 3D: Geometric Imagination Grounded Spatial Reasoning from Limited Views
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Think_with_3D_Geometric_Imagination_Grounded_Spatial_Reasoning_from_Limited_CVPR_2026_paper.html)  
 **Code**: https://github.com/zhangquanchen/3DThinker  
 **Area**: Multimodal VLM  
-**Keywords**: Spatial reasoning, 3D mental representation, VGGT distillation, latent space reasoning, GRPO
+**Keywords**: Spatial reasoning, 3D mental representation, VGGT distillation, latent space reasoning, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/think_with_3d_geometric_imagination_grounded_spatial_reasoning_from_limited_view/](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_with_3d_geometric_imagination_grounded_spatial_reasoning_from_limited_view/)  
 
 ## TL;DR
 3DThinker enables VLMs to directly generate a sequence of "3D latent tokens" within the reasoning chain and align them with the geometric features of the 3D foundation model VGGT. Without requiring any 3D priors as input or relying on dense annotations, it performs spatial reasoning by "imagining 3D scenes" from limited 2D views. It consistently outperforms strong baselines across 8 spatial understanding benchmarks, with the largest model even surpassing o3.

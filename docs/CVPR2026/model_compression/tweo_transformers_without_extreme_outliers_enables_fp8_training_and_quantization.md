@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7639572a83649dd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # TWEO: Transformers Without Extreme Outliers Enables FP8 Training And Quantization For Dummies
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_TWEO_Transformers_Without_Extreme_Outliers_Enables_FP8_Training_And_Quantization_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Model Compression  
-**Keywords**: FP8 Training, Activation Outliers, Static Quantization, Regularization Loss, Transformer
+**Keywords**: FP8 Training, Activation Outliers, Static Quantization, Regularization Loss, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/](https://en.papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/)  
 
 ## TL;DR
 This paper proposes TWEO, a "non-intrusive" method that reduces extreme activation outliers in Transformers from 10,000+ to below 20 using a single regularization loss term. By utilizing counterfactual experiments and SVD analysis, it proves that extreme outliers are "mechanical artifacts" of weight collinearity rather than being data-driven. Consequently, an $L_p$ loss is designed to directly penalize activation magnitudes, enabling full-model FP8 pre-training (without complex mixed-precision engineering or architectural changes) to converge stably at BF16 levels with a 36% throughput increase, while making simple per-tensor static quantization (including residual streams) feasible for the first time.

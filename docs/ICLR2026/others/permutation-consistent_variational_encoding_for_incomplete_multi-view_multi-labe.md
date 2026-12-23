@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1148e8715d1b6443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Permutation-Consistent Variational Encoding for Incomplete Multi-View Multi-Label Classification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=y4LyiOIOUn](https://openreview.net/forum?id=y4LyiOIOUn)  
 **Code**: TBD  
 **Area**: Multi-View Multi-Label Learning  
-**Keywords**: Incomplete Multi-View, Missing Multi-Labels, Information Bottleneck, Variational Encoding, Permutation Consistency
+**Keywords**: Incomplete Multi-View, Missing Multi-Labels, Information Bottleneck, Variational Encoding, Permutation Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/](https://en.papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/)  
 
 ## TL;DR
 Addressing the "dual missingness" of views and labels in multi-view multi-label classification (iM3C), this paper proposes the PCVE framework. Under an Information Bottleneck objective, it utilizes cross-view variational encoders to learn shared semantic distributions for each view, further aligned via a "permutation consistency" regularization. The method consistently outperforms 9 strong baselines even under 50% view and 50% label missingness.

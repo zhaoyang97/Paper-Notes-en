@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4eb77ed508a30fda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/trident_tri-modal_molecular_representation_learning_with_taxonomic_annotations_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/trident_tri-modal_molecular_representation_learning_with_taxonomic_annotations_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRIDENT: Tri-Modal Molecular Representation Learning with Taxonomic Annotations and Structural Relationships
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.21028](https://arxiv.org/abs/2506.21028)  
 **Code**: [GitHub](https://github.com/uta-smile/TRIDENT)  
 **Area**: Self-Supervised Learning
-**Keywords**: Molecular property prediction, tri-modal alignment, hierarchical taxonomic annotation, volumetric contrastive loss, local alignment
+**Keywords**: Molecular property prediction, tri-modal alignment, hierarchical taxonomic annotation, volumetric contrastive loss, local alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/trident_tri-modal_molecular_representation_learning_with_taxonomic_annotations_a/](https://en.papernotes.org/NeurIPS2025/self_supervised/trident_tri-modal_molecular_representation_learning_with_taxonomic_annotations_a/)  
 
 ## TL;DR
 

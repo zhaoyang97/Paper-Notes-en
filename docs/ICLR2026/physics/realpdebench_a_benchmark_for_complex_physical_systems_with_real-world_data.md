@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd5ceedfcfcbe72d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealPDEBench: A Benchmark for Complex Physical Systems with Real-World Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y3oHMcoItR](https://openreview.net/forum?id=y3oHMcoItR)  
 **Code**: https://realpdebench.github.io/  
 **Area**: Scientific Machine Learning / PDE Surrogate Models / Benchmark  
-**Keywords**: Real-world data, sim-to-real, PDE solving, fluid dynamics, combustion
+**Keywords**: Real-world data, sim-to-real, PDE solving, fluid dynamics, combustion  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/](https://en.papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/)  
 
 ## TL;DR
 RealPDEBench is the first scientific machine learning benchmark that packages **real-world experimental measurement data alongside paired numerical simulation data**. Covering 5 complex physical systems, 3 task categories, 9 metrics, and 10 baselines, it systematically reveals the significant gap between simulation and real-world data and demonstrates that "pre-training on simulation followed by fine-tuning on real data" consistently improves both accuracy and convergence speed.

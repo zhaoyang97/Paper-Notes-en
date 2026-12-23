@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6d21345e565248f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/geoint-r1_formalizing_multimodal_geometric_reasoning_with_dynamic_auxiliary_cons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/geoint-r1_formalizing_multimodal_geometric_reasoning_with_dynamic_auxiliary_cons/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geoint-R1: Formalizing Multimodal Geometric Reasoning with Dynamic Auxiliary Constructions
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6d21345e565248f4
 **Code**: None (Not provided in the paper)  
 **Area**: Multimodal VLM  
 **Keywords**: Geometric Reasoning, Auxiliary Construction, Lean4 Formalization, Verification Reward Model, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/geoint-r1_formalizing_multimodal_geometric_reasoning_with_dynamic_auxiliary_cons/](https://en.papernotes.org/CVPR2026/vlm_reasoning/geoint-r1_formalizing_multimodal_geometric_reasoning_with_dynamic_auxiliary_cons/)  
 
 ## TL;DR
 Geoint-R1 formalizes "drawing auxiliary lines + formal proof" into a verifiable multimodal geometric reasoning task. By using Lean4 to encode dynamic auxiliary constructions into formal language and employing a Verification Reward Model (modulated by auxiliary line accuracy) to drive curriculum reinforcement learning, a 7B model achieves an average performance exceeding GPT-4o / Gemini-1.5-pro on the self-built Geoint benchmark.

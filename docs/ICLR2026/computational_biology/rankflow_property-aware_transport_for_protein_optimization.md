@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c3794762dc150c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/rankflow_property-aware_transport_for_protein_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/rankflow_property-aware_transport_for_protein_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # RankFlow: Property-aware Transport for Protein Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uS5rA4fDJp](https://openreview.net/forum?id=uS5rA4fDJp)  
 **Code**: To be confirmed  
 **Area**: Computational Biology / Protein Optimization / Conditional Flow Matching  
-**Keywords**: Protein Fitness Prediction, Conditional Flow, Energy Guidance, Differentiable Ranking, Representation Transformation
+**Keywords**: Protein Fitness Prediction, Conditional Flow, Energy Guidance, Differentiable Ranking, Representation Transformation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/rankflow_property-aware_transport_for_protein_optimization/](https://en.papernotes.org/ICLR2026/computational_biology/rankflow_property-aware_transport_for_protein_optimization/)  
 
 ## TL;DR
 Instead of directly attaching a regression head to Protein Language Model (PLM) embeddings to fit fitness values, RankFlow learns an energy-guided conditional flow to **transport** "property-agnostic" PLM representations into a distribution "aligned with target properties." Combined with a differentiable ranking loss (RC2) and a property-guided spatial gate (PSG), it achieves SOTA ranking accuracy and stronger cross-experimental generalization across the ProteinGym, PEER, and FLIP benchmarks.

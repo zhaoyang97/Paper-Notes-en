@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4a0b5ed0d92d777
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06072](https://arxiv.org/abs/2506.06072)  
 **Code**: [https://intuitive-robots.github.io/beast_website/](https://intuitive-robots.github.io/beast_website/)  
 **Area**: Imitation Learning / Robotics
-**Keywords**: Action Tokenizer, B-Spline, Parallel Decoding, Smooth Trajectory, Efficient Inference
+**Keywords**: Action Tokenizer, B-Spline, Parallel Decoding, Smooth Trajectory, Efficient Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/](https://en.papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/)  
 
 ## TL;DR
 BEAST parameterizes action sequences via B-splines—estimating control points through ridge regression and uniformly quantizing them into fixed-length tokens—achieving 20× token compression (100 steps → 5 tokens), mathematically guaranteed $C^0$ continuity across action chunks, a top-1 success rate on LIBERO-Long (86.4%), and an inference throughput of 617 Hz (2.14× faster than π₀ and 101× faster than OpenVLA).

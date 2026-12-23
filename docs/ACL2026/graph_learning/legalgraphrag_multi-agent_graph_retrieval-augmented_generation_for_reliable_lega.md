@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b07126700f1d29a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/) for clean math rendering, diagrams, and cross-venue search.
+
 # LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 2b07126700f1d29a
 **Code**: https://github.com/XMUDeepLIT/LegalGraphRAG  
 **Area**: GraphRAG / Legal Reasoning  
 **Keywords**: Legal RAG, Hierarchical Knowledge Graph, Multi-Agent, Evidence Verification, Traceable Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/](https://en.papernotes.org/ACL2026/graph_learning/legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/)  
 
 ## TL;DR
 LegalGraphRAG constructs a hierarchical legal graph using fact, ontology, and rule graphs, and utilizes a Researcher-Auditor-Adjudicator multi-agent workflow for retrieval, verification, and adjudication, improving accuracy and evidence traceability in legal judgment generation.

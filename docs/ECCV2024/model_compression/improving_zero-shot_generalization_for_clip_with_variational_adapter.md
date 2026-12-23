@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6663b3c9bb39bfc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/improving_zero-shot_generalization_for_clip_with_variational_adapter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/improving_zero-shot_generalization_for_clip_with_variational_adapter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Zero-Shot Generalization for CLIP with Variational Adapter
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: CLIP, Zero-Shot Generalization, Variational Adapter, Divide-and-Conquer Strategy, Vision-Language Models
+**Keywords**: CLIP, Zero-Shot Generalization, Variational Adapter, Divide-and-Conquer Strategy, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/improving_zero-shot_generalization_for_clip_with_variational_adapter/](https://en.papernotes.org/ECCV2024/model_compression/improving_zero-shot_generalization_for_clip_with_variational_adapter/)  
 
 ## TL;DR
 

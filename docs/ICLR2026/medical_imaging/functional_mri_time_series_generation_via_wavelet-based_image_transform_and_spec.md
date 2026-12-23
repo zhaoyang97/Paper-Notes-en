@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e410210b48f1601e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Functional MRI Time Series Generation via Wavelet-Based Image Transform and Spectral Flow Matching for Brain Disorder Identification
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e410210b48f1601e
 **Code**: [https://github.com/htew0001/DSFM](https://github.com/htew0001/DSFM)  
 **Area**: Medical Imaging / fMRI Generation / Brain Disorder Classification  
 **Keywords**: fMRI Generation, BOLD Signal, Discrete Wavelet Transform (DWT), Discrete Cosine Transform (DCT), Flow Matching, Brain Network Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/](https://en.papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/)  
 
 ## TL;DR
 DSFM converts fMRI BOLD time series into multi-scale time-frequency scalogram images via Discrete Wavelet Transform (DWT), compresses them into a low-frequency sparse domain via block DCT, and performs class-conditional generation using a "heat-diffusion-style" flow matching in the DCT domain. The synthesized signals are then transformed back to the time domain for data augmentation, enhancing downstream brain functional connectivity (FC) classification performance.

@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 7ac85db2c04ada24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergence Analysis of Tsetlin Machines under Noise-Free and Noisy Training Conditions: From 2 Bits to k Bits
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 7ac85db2c04ada24
 **Code**: To be confirmed  
 **Area**: Learning Theory / Interpretable Machine Learning / Tsetlin Machine Convergence  
 **Keywords**: Tsetlin Machine, Learning Automata, Convergence Proof, Propositional Logic, Label Noise, Absorbing State  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/](https://en.papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/)  
 
 ## TL;DR
 This paper advances the convergence theory of Tsetlin Machines (TM) from existing 1-bit and 2-bit XOR cases to 2-bit AND/OR, noisy training, and general $k$-bit scenarios. It proves that TM almost surely converges to the correct logical operators under noise-free conditions/irrelevant variables. While it does not converge under mislabeling noise, it remains efficiently learnable. The work also reveals the unique mechanism where the hyperparameter $T$ allows a single clause to jointly represent multiple sub-patterns of the OR operator.

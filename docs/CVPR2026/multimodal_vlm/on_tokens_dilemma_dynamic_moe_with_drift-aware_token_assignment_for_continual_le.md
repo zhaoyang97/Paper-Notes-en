@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e75c1e787f72b431
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/on_tokens_dilemma_dynamic_moe_with_drift-aware_token_assignment_for_continual_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/on_tokens_dilemma_dynamic_moe_with_drift-aware_token_assignment_for_continual_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Token's Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27481](https://arxiv.org/abs/2603.27481)  
 **Code**: [https://zhaoc5.github.io/DyMoE](https://zhaoc5.github.io/DyMoE)  
 **Area**: Multimodal VLM / Continual Learning  
-**Keywords**: Continual Learning, Mixture-of-Experts, Routing Drift, Large Vision Language Models, Token Assignment
+**Keywords**: Continual Learning, Mixture-of-Experts, Routing Drift, Large Vision Language Models, Token Assignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/on_tokens_dilemma_dynamic_moe_with_drift-aware_token_assignment_for_continual_le/](https://en.papernotes.org/CVPR2026/multimodal_vlm/on_tokens_dilemma_dynamic_moe_with_drift-aware_token_assignment_for_continual_le/)  
 
 ## TL;DR
 

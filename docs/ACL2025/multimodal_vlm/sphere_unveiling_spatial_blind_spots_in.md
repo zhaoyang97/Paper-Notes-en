@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c38d02a18aa6b2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPHERE: Unveiling Spatial Blind Spots in Vision-Language Models Through Hierarchical Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12693](https://arxiv.org/abs/2412.12693)  
 **Code**: Available  
 **Area**: Multimodal VLMs  
-**Keywords**: spatial reasoning, VLM benchmark, hierarchical evaluation, egocentric/allocentric, physical reasoning
+**Keywords**: spatial reasoning, VLM benchmark, hierarchical evaluation, egocentric/allocentric, physical reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/](https://en.papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/)  
 
 ## TL;DR
 Introduces SPHERE, a three-tier hierarchical spatial reasoning evaluation framework (single-skill $\rightarrow$ multi-skill $\rightarrow$ reasoning). Based on 2,285 human-annotated QA pairs on MS COCO, it reveals a 25% performance gap between GPT-4o (67.9%) and humans (93.0%), with severe deficiencies particularly in distance judgment, perspective switching, and physical reasoning.

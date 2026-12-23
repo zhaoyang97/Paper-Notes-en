@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 46726f178d35dc79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mdcure_a_scalable_pipeline_for_multi-document_instruction-following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mdcure_a_scalable_pipeline_for_multi-document_instruction-following/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDCure: A Scalable Pipeline for Multi-Document Instruction-Following
 
 ## Basic Information
@@ -25,6 +28,7 @@ content_hash: 46726f178d35dc79
 **Institution**: Yale University / Google Research  
 **Area**: Multi-Document Processing / Instruction Tuning / Data Synthesis  
 **Keywords**: multi-document, instruction tuning, synthetic data, reward model, data filtering, long-context  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mdcure_a_scalable_pipeline_for_multi-document_instruction-following/](https://en.papernotes.org/ACL2025/llm_nlp/mdcure_a_scalable_pipeline_for_multi-document_instruction-following/)  
 
 ## TL;DR
 

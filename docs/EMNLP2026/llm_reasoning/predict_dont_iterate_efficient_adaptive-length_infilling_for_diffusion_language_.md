@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: a028196c3fa10a32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predict, Don’t Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1053/)  
 **Code**: [https://github.com/Hsu1023/PILL](https://github.com/Hsu1023/PILL)  
 **Area**: LLM Reasoning  
-**Keywords**: diffusion language models, infilling, adaptive length, bidirectional attention, multi-slot parallel decoding
+**Keywords**: diffusion language models, infilling, adaptive length, bidirectional attention, multi-slot parallel decoding  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/](https://en.papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/)  
 
 ## TL;DR
 Addressing the sensitivity to initial length presets and substantial inference overhead in diffusion language model infilling, PILL freezes the backbone to directly predict target lengths via a single probing pass, decodes candidate spans in parallel using slot-wise attention and RoPE interpolation, and identifies the best span via single-pass causal scoring, requiring only two extra forward passes to outperform top baselines while running 1.82x faster.

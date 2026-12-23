@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e52f2b507db9ae6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/decoding_knowledge_attribution_in_mixture-of-experts_a_framework_of_basic-refine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/decoding_knowledge_attribution_in_mixture-of-experts_a_framework_of_basic-refine/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding Knowledge Attribution in Mixture-of-Experts: A Framework of Basic-Refinement Collaboration and Efficiency Analysis
 
 **Conference**: ACL2025  
 **arXiv**: [2505.24593](https://arxiv.org/abs/2505.24593)  
 **Authors**: Junzhuo Li, Bo Wang, Xiuze Zhou, Peijie Jiang, Jia Liu, Xuming Hu (HKUST(GZ), Ant Group)
 **Area**: Others  
-**Keywords**: Mixture-of-Experts, Knowledge Attribution, Interpretability, Expert Collaboration, Sparse Routing
+**Keywords**: Mixture-of-Experts, Knowledge Attribution, Interpretability, Expert Collaboration, Sparse Routing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/decoding_knowledge_attribution_in_mixture-of-experts_a_framework_of_basic-refine/](https://en.papernotes.org/ACL2025/llm_efficiency/decoding_knowledge_attribution_in_mixture-of-experts_a_framework_of_basic-refine/)  
 
 ## TL;DR
 

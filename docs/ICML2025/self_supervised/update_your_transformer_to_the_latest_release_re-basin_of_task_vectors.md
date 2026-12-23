@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b61becb357042425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Update Your Transformer to the Latest Release: Re-Basin of Task Vectors
 
 **Conference**: ICML2025  
@@ -22,6 +25,7 @@ content_hash: b61becb357042425
 **Code**: [TransFusion](https://github.com/aimagelab/TransFusion)  
 **Area**: Self-Supervised  
 **Keywords**: Model Re-Basining, Task Vectors, Transformer Weight Alignment, Weight Permutation, Data-Free Migration  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/](https://en.papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ab50b520c56ef0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/) for clean math rendering, diagrams, and cross-venue search.
+
 # DATENeRF: Depth-Aware Text-based Editing of NeRFs
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.04526](https://arxiv.org/abs/2404.04526)  
 **Code**: [https://datenerf.github.io/DATENeRF/](https://datenerf.github.io/DATENeRF/) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF editing, diffusion models, depth guidance, text-driven 3D editing, multi-view consistency
+**Keywords**: NeRF editing, diffusion models, depth guidance, text-driven 3D editing, multi-view consistency  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/](https://en.papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/)  
 
 ## TL;DR
 

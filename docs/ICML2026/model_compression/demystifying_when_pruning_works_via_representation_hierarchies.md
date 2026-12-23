@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f0283e5d0f88d93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying When Pruning Works via Representation Hierarchies
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.24652](https://arxiv.org/abs/2603.24652)  
 **Code**: Mentioned in the paper as "available in the project repository" but no public link provided  
 **Area**: LLM Model Compression / Network Pruning / Representation Analysis  
-**Keywords**: Network Pruning, Generative Task Degradation, Softmax Amplification, Representation Hierarchies, KL Divergence
+**Keywords**: Network Pruning, Generative Task Degradation, Softmax Amplification, Representation Hierarchies, KL Divergence  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/](https://en.papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/)  
 
 ## TL;DR
 Starting from the three-level representation hierarchy of "embedding $\rightarrow$ logit $\rightarrow$ probability," this paper uses second-order Taylor expansion theory to prove: perturbations caused by pruning in the embedding and logit spaces are inherently small, but the non-linear softmax step amplifies these perturbations into the probability space by a factor of $\mathrm{Var}_r(\Delta z)/(2T^2)$. Combined with step-wise accumulation through auto-regressive decoding, this ultimately causes generative tasks to collapse. In contrast, non-generative tasks remain naturally robust because they rely only on candidate token subspaces—unifying the explanation for why pruning is nearly lossless on MMLU and retrieval but drops to zero on GSM8K and HumanEval.

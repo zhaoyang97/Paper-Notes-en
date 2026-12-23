@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d43bf6cfa7c81605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/stein_diffusion_guidance_training-free_posterior_correction_for_sampling_beyond_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/stein_diffusion_guidance_training-free_posterior_correction_for_sampling_beyond_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d43bf6cfa7c81605
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Training-Free Guidance / Posterior Sampling / Molecule Generation  
 **Keywords**: Diffusion Guidance, Stochastic Optimal Control (SOC), Stein Variational Inference, Tweedie's Formula, Low-Density Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/stein_diffusion_guidance_training-free_posterior_correction_for_sampling_beyond_/](https://en.papernotes.org/ICML2026/computational_biology/stein_diffusion_guidance_training-free_posterior_correction_for_sampling_beyond_/)  
 
 ## TL;DR
 SDG unifies the "training-free diffusion guidance" and "Stochastic Optimal Control (SOC) posterior sampling" paradigms. By deriving the variational upper bound of the guidance term via SOC, it is revealed that existing Tweedie-based methods omit a crucial KL regularization term. Consequently, the authors design a "back-and-forth" correction mechanism using Stein Variational Gradient Descent (SVGD): first performing a Tweedie reverse-projection to the data manifold $\mathcal{M}_T$, then applying a Stein correction, and finally forward-projecting back to the noise manifold $\mathcal{M}_t$. This approach significantly outperforms baselines such as DPS/LGD/MPGD/UGD in both image guidance and molecule-protein docking tasks, demonstrating particular strength in sampling rare, high-value samples from low-density regions.

@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: a1b2c3d4e5f60718
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/) for clean math rendering, diagrams, and cross-venue search.
+
 # Untrusted Content Masking for Web Agents with Security Guarantees
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: a1b2c3d4e5f60718
 **Code**: [https://github.com/ethz-spylab/untrusted-content-masking](https://github.com/ethz-spylab/untrusted-content-masking)  
 **Area**: LLM Agent  
 **Keywords**: Web Agent, prompt injection defense, content masking, DOM isolation, type-constrained quarantined model  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/](https://en.papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/)  
 
 ## TL;DR
 

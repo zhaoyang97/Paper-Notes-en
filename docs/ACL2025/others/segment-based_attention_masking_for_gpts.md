@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8c151ad48070095d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment-Based Attention Masking for GPTs
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.18487](https://arxiv.org/abs/2412.18487)  
 **Code**: [shacharKZ/MAS-Segment-Based-Attention-Masking](https://github.com/shacharKZ/MAS-Segment-Based-Attention-Masking)  
 **Area**: Others  
-**Keywords**: Attention Mask, Bidirectional Attention, Prefill Phase, LoRA Finetuning, Commonsense Reasoning
+**Keywords**: Attention Mask, Bidirectional Attention, Prefill Phase, LoRA Finetuning, Commonsense Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/](https://en.papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/)  
 
 ## TL;DR
 

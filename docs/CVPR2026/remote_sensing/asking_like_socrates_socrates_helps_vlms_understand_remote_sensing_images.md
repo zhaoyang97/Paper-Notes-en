@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f35cdb36254053a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asking like Socrates: Socrates helps VLMs understand remote sensing images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22396](https://arxiv.org/abs/2511.22396)  
 **Code**: [https://geox-lab.github.io/Asking_like_Socrates](https://geox-lab.github.io/Asking_like_Socrates)  
 **Area**: Remote Sensing / Multimodal Reasoning  
-**Keywords**: Remote Sensing Image Understanding, Chain-of-Evidence Reasoning, Pseudo-reasoning, Socratic Method, Two-stage Reinforcement Learning
+**Keywords**: Remote Sensing Image Understanding, Chain-of-Evidence Reasoning, Pseudo-reasoning, Socratic Method, Two-stage Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/](https://en.papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/)  
 
 ## TL;DR
 This work reveals the "pseudo-reasoning" phenomenon in remote sensing VLMs (where explicit reasoning chains lead to performance degradation), attributed to the "glance effect" (insufficient single coarse-grained perception). It proposes the RS-EoT (Evidence-of-Thought) iterative evidence search paradigm. The method uses SocraticAgent self-play to synthesize reasoning trajectories for SFT cold startup, followed by two-stage progressive RL (grounding → VQA) for enhancement and generalization. RS-EoT-7B achieves SOTA on multiple remote sensing VQA and grounding benchmarks.

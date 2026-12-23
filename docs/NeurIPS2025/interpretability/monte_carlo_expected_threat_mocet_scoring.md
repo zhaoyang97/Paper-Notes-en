@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4aa929ce0dc003b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/monte_carlo_expected_threat_mocet_scoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/monte_carlo_expected_threat_mocet_scoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monte Carlo Expected Threat (MOCET) Scoring
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.16823](https://arxiv.org/abs/2511.16823)  
 **Code**: available upon request  
 **Area**: Interpretability
-**Keywords**: AI safety, biosecurity, LLM risk assessment, Monte Carlo simulation, threat scoring, k-NN, ASL
+**Keywords**: AI safety, biosecurity, LLM risk assessment, Monte Carlo simulation, threat scoring, k-NN, ASL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/monte_carlo_expected_threat_mocet_scoring/](https://en.papernotes.org/NeurIPS2025/interpretability/monte_carlo_expected_threat_mocet_scoring/)  
 
 ## TL;DR
 

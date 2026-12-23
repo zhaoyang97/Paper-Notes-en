@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b165fe472c8fd2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/see_what_we_cannot_see_a_geo-guided_reasoning_benchmark_for_object_counting_unde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/see_what_we_cannot_see_a_geo-guided_reasoning_benchmark_for_object_counting_unde/) for clean math rendering, diagrams, and cross-venue search.
+
 # See What We Cannot See: A Geo-guided Reasoning Benchmark for Object Counting under Adverse Earth Observation Conditions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_See_What_We_Cannot_See_A_Geo-guided_Reasoning_Benchmark_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/jwang-rs/GROC  
 **Area**: Object Detection / Remote Sensing Counting  
-**Keywords**: Remote Sensing Counting, Geo-multimodal, amodal reasoning, data engine, counting Agent
+**Keywords**: Remote Sensing Counting, Geo-multimodal, amodal reasoning, data engine, counting Agent  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/see_what_we_cannot_see_a_geo-guided_reasoning_benchmark_for_object_counting_unde/](https://en.papernotes.org/CVPR2026/object_detection/see_what_we_cannot_see_a_geo-guided_reasoning_benchmark_for_object_counting_unde/)  
 
 ## TL;DR
 This work proposes GROC—the first large-scale benchmark for "geo-guided reasoning counting under adverse Earth observation conditions" (14K images, 1.2M point annotations, with each image aligned to land use / map / DSM geo-modalities alongside clear-degraded pairs). Constructed via a controllable degradation + interactive annotation data engine, it includes a GROC Agent (GPT-5 backbone calling expert counting tools) as a baseline. The study systematically reveals that existing counting models suffer significant performance drops when visual cues are occluded by clouds/fog or low light, whereas geo-modalities provide stable structural and contextual priors that significantly enhance robustness.

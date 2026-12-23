@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 793cfd8756744c14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGCR: Spherical Gaussians for Efficient 3D Curve Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.04668](https://arxiv.org/abs/2505.04668)  
 **Code**: [https://github.com/Martinyxr/SGCR](https://github.com/Martinyxr/SGCR)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussians, Spherical Gaussians, 3D Curve Reconstruction, Multi-view, Edge Detection
+**Keywords**: 3D Gaussians, Spherical Gaussians, 3D Curve Reconstruction, Multi-view, Edge Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/sgcr_spherical_gaussians_for_efficient_3d_curve_reconstruction/)  
 
 ## TL;DR
 

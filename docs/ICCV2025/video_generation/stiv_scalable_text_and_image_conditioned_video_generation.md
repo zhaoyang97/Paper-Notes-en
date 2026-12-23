@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a8cee1644ad92430
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # STiV: Scalable Text and Image Conditioned Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.07730](https://arxiv.org/abs/2412.07730)  
 **Code**: N/A  
 **Area**: Video Generation
-**Keywords**: Video generation, Diffusion Transformer, image conditioning, text-to-video, scalable training
+**Keywords**: Video generation, Diffusion Transformer, image conditioning, text-to-video, scalable training  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/](https://en.papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/)  
 
 ## TL;DR
 This paper proposes STIV, a unified text-image conditioned video generation framework based on Diffusion Transformer. It integrates image conditioning via a frame replacement strategy and introduces joint image-text classifier-free guidance, enabling both T2V and TI2V generation within a single model. The 8.7B-parameter model achieves state-of-the-art scores of 83.1 and 90.1 on VBench T2V and I2V, respectively.

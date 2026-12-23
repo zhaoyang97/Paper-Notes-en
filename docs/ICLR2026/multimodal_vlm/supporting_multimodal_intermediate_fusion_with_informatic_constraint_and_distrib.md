@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b518341a8a0e33ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supporting Multimodal Intermediate Fusion with Informatic Constraint and Distribution Coherence
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b518341a8a0e33ca
 **Code**: Provided in supplementary materials, no public repository found yet  
 **Area**: Multimodal Fusion / Multimodal Representation Learning  
 **Keywords**: Intermediate Fusion, Informatic Constraint, Distribution Coherence, Wasserstein Distance, Multimodal Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/](https://en.papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/)  
 
 ## TL;DR
 This paper re-analyzes the disparity between multimodal Intermediate Fusion (IF) and Late Fusion (LF) from the perspective of generalization error. It proposes IID, which employs informatic constraints to ensure the linear target mapping of IF meets theoretical conditions, and utilizes Wasserstein distribution coherence with RIP dimensionality reduction to mitigate inter-modal distribution misalignment. The approach achieves consistent performance gains in vision-language classification, scene recognition, and multimodal knowledge graph link prediction.

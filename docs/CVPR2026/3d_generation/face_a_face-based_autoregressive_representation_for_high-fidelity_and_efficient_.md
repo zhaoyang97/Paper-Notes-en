@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ab2e549c5beaaeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/face_a_face-based_autoregressive_representation_for_high-fidelity_and_efficient_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/face_a_face-based_autoregressive_representation_for_high-fidelity_and_efficient_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACE: A Face-based Autoregressive Representation for High-Fidelity and Efficient Mesh Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FACE_A_Face-based_Autoregressive_Representation_for_High-Fidelity_and_Efficient_Mesh_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: Mesh Generation, Autoregressive, Face-level Representation, VecSet, Sequence Compression
+**Keywords**: Mesh Generation, Autoregressive, Face-level Representation, VecSet, Sequence Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/face_a_face-based_autoregressive_representation_for_high-fidelity_and_efficient_/](https://en.papernotes.org/CVPR2026/3d_generation/face_a_face-based_autoregressive_representation_for_high-fidelity_and_efficient_/)  
 
 ## TL;DR
 FACE elevates the "semantic granularity" of triangle mesh generation from vertex coordinates to entire triangular faces. By proposing a "one-face-one-token" strategy, it directly shortens the sequence length processed by the autoregressive Transformer by 9 times, pushing the compression ratio to 0.11 (half of the previous SOTA), while simultaneously reaching SOTA reconstruction quality when paired with a VecSet encoder.

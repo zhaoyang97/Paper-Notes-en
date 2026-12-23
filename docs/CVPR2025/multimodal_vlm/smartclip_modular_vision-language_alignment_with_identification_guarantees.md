@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14c5da28bd3988d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/smartclip_modular_vision-language_alignment_with_identification_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/smartclip_modular_vision-language_alignment_with_identification_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # SmartCLIP: Modular Vision-language Alignment with Identification Guarantees
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.22264](https://arxiv.org/abs/2507.22264)  
 **Code**: [https://github.com/Mid-Push/SmartCLIP](https://github.com/Mid-Push/SmartCLIP)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Vision-language Alignment, Modular Representation, Identifiability of Latent Variables, Representation Disentanglement
+**Keywords**: CLIP, Vision-language Alignment, Modular Representation, Identifiability of Latent Variables, Representation Disentanglement  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/smartclip_modular_vision-language_alignment_with_identification_guarantees/](https://en.papernotes.org/CVPR2025/multimodal_vlm/smartclip_modular_vision-language_alignment_with_identification_guarantees/)  
 
 ## TL;DR
 SmartCLIP achieves modular vision-language alignment by introducing an adaptive masking network, theoretically proving the identifiability of latent variables. It effectively addresses the issues of information misalignment and representation entanglement in CLIP training, significantly outperforming existing methods on various tasks such as long/short text retrieval and zero-shot classification.

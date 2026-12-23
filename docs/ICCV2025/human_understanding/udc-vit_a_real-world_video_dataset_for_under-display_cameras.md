@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d4cf0bbf038ca2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # UDC-VIT: A Real-World Video Dataset for Under-Display Cameras
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.18545](https://arxiv.org/abs/2501.18545)  
 **Code**: [GitHub](https://github.com/mcrl/UDC-VIT)  
 **Area**: Human Understanding
-**Keywords**: Under-display camera, video dataset, image degradation, face recognition, video restoration
+**Keywords**: Under-display camera, video dataset, image degradation, face recognition, video restoration  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/](https://en.papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/)  
 
 ## TL;DR
 

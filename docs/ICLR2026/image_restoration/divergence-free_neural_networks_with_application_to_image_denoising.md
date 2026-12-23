@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76e84fd339a7b6b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divergence-Free Neural Networks with Application to Image Denoising
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a5lL1ygtkG](https://openreview.net/forum?id=a5lL1ygtkG)  
 **Code**: https://github.com/sherbret/divergence_free_nn  
 **Area**: Image Restoration / Self-supervised Learning / Image Denoising  
-**Keywords**: Divergence-free networks, SURE, Self-supervised denoising, Representer theorem, Anti-symmetric matrices
+**Keywords**: Divergence-free networks, SURE, Self-supervised denoising, Representer theorem, Anti-symmetric matrices  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/](https://en.papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/)  
 
 ## TL;DR
 This paper proposes CENSURE, a neural network parameterization that is "divergence-free by design." By utilizing a representer theorem to structure divergence-free vector fields as a combination of "anti-symmetric matrices × gradients of conservative fields" and adopting a sparse approximation for high-dimensional images, the method achieves higher stability and accuracy than constrained methods like Noise2Self and UNSURE in self-supervised denoising scenarios where the noise level $\sigma$ is unknown and varies per sample.

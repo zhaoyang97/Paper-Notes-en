@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: accdf1981f63ddfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/hfedatm_hierarchical_federated_domain_generalization_via_optimal_transport_and_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/hfedatm_hierarchical_federated_domain_generalization_via_optimal_transport_and_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # HFedATM: Hierarchical Federated Domain Generalization via Optimal Transport and Regularized Mean Aggregation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_HFedATM_Hierarchical_Federated_Domain_Generalization_via_Optimal_Transport_and_Regularized_CVPR_2026_paper.html)  
 **Code**: Not provided  
 **Area**: Optimization / Federated Learning  
-**Keywords**: Federated Learning, Domain Generalization, Optimal Transport, Hierarchical Aggregation, RegMean
+**Keywords**: Federated Learning, Domain Generalization, Optimal Transport, Hierarchical Aggregation, RegMean  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/hfedatm_hierarchical_federated_domain_generalization_via_optimal_transport_and_r/](https://en.papernotes.org/CVPR2026/optimization/hfedatm_hierarchical_federated_domain_generalization_via_optimal_transport_and_r/)  
 
 ## TL;DR
 This paper formally defines "Hierarchical Federated Domain Generalization (HFedDG)" for the first time and derives a generalization error bound decomposed into three levels: client, station, and server. It proposes HFedATM—a data-free, plug-and-play method that modifies only the server aggregation step. It utilizes Filter-wise Optimal Transport (FOT) to align convolutional filters across stations and Shrinkage-aware RegMean for closed-form fusion of linear layers. HFedATM consistently improves baselines such as FedAvg, FedProx, FedSR, and FedIIR across vision and NLP benchmarks.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 439430167de7f768
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hiding Imperceptible Noise in Curvature-Aware Patches for 3D Point Cloud Attack
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: 3D point cloud attack, adversarial perturbation, wavelet transform, curvature-aware, geometric imperceptibility
+**Keywords**: 3D point cloud attack, adversarial perturbation, wavelet transform, curvature-aware, geometric imperceptibility  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/](https://en.papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ date: 2026-12-01
 content_hash: 52f9a7d3c8e1b046
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/oases_outcome-aligned_search-evaluation_co-training_for_agentic_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/oases_outcome-aligned_search-evaluation_co-training_for_agentic_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # OASES: Outcome-Aligned Search-Evaluation Co-Training for Agentic Search
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.03675](https://arxiv.org/abs/2604.03675)  
 **Area**: LLM Agents  
-**Keywords**: Agentic Search, RLVR, Process Reward, Co-Training, Multi-hop QA
+**Keywords**: Agentic Search, RLVR, Process Reward, Co-Training, Multi-hop QA  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/oases_outcome-aligned_search-evaluation_co-training_for_agentic_search/](https://en.papernotes.org/NeurIPS2026/llm_agent/oases_outcome-aligned_search-evaluation_co-training_for_agentic_search/)  
 
 ## TL;DR
 Addressing the severe credit assignment dilemma in reinforcement learning for agentic search, OASES derives outcome-aligned process rewards from state-conditioned answerability improvements and co-trains a shared-parameter policy as both search agent and state evaluator, achieving a 4.08 F1 improvement over strong RL baselines.

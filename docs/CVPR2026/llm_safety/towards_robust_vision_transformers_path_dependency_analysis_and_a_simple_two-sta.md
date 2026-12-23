@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 07aa8e727946cbfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Vision Transformers: Path Dependency Analysis and a Simple Two-Stage Adversarial Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Towards_Robust_Vision_Transformers_Path_Dependency_Analysis_and_a_Simple_CVPR_2026_paper.html)  
 **Area**: Safety  
-**Keywords**: Adversarial Training, Vision Transformer, Gradient Path, Class Attention Distillation, Residual Gating
+**Keywords**: Adversarial Training, Vision Transformer, Gradient Path, Class Attention Distillation, Residual Gating  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/](https://en.papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/)  
 
 ## TL;DR
 This paper introduces a "Gradient Path Masking" diagnostic tool to dissect the internal information flow of ViT attention. It discovers that the residual path is the primary vulnerability for adversarial attacks, while the QK path carries robustness. Based on these insights, a simple two-stage adversarial training is designed (Teacher ViT provides class attention map priors + Student distillation + Residual gating), improving both clean accuracy and robustness across five ViT variants and three AT frameworks.

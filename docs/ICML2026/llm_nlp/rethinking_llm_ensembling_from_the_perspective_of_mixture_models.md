@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b29fad797f8afd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking LLM Ensembling from the Perspective of Mixture Models
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.00419](https://arxiv.org/abs/2605.00419)  
 **Code**: https://github.com/jialefu/Mixture-model-like-Ensemble (Available)  
 **Area**: LLM Efficiency / Decoding & Ensembling  
-**Keywords**: LLM Ensemble, Mixture Model, Sampling Equivalence, KV Cache, Token-level Routing
+**Keywords**: LLM Ensemble, Mixture Model, Sampling Equivalence, KV Cache, Token-level Routing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/](https://en.papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/)  
 
 ## TL;DR
 This paper proves that token-level ensembling of $n$ LLMs does not require running all models at every step. By randomly selecting one model per step based on weights to sample the next token, the output distribution is strictly equivalent to the "average then sample" approach. This reduces the $n$-fold forward passes back to a $1\times$ forward pass, achieving actual speedups of 1.78×–2.68× when combined with "Lazy Synchronous KV Cache."

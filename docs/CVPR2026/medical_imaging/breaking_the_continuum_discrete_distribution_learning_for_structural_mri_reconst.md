@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 878908fb0fbf9a7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Continuum: Discrete Distribution Learning for Structural MRI Reconstruction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 878908fb0fbf9a7d
 **Code**: https://kincin.github.io/DiCoS/ (Project Page)  
 **Area**: Medical Imaging  
 **Keywords**: MRI Reconstruction, Discrete Distribution Learning, Multi-hypothesis Generation, Diffusion Models, Dual-domain Scoring  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/](https://en.papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/)  
 
 ## TL;DR
 For undersampled MRI reconstruction, DiCoS moves away from the "single-trajectory" continuous manifold refinement used in diffusion models. Instead, it employs a discrete prior network to generate $K$ anatomical candidates, applies extremely short micro-diffusion cycles for texture refinement and data consistency projection, and uses a Dual-domain Balancing Score (k-space + image domain) to chains-of-select the best hypothesis. It achieves SOTA quality on fastMRI knee/brain datasets with significantly lower inference time (PSNR >1.4 dB higher than the runner-up at 12× acceleration).

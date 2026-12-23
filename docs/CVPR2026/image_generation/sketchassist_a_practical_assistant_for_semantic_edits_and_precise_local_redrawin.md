@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e8aa0a55c0d5f9ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchAssist: A Practical Assistant for Semantic Edits and Precise Local Redrawing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e8aa0a55c0d5f9ed
 **Code**: None  
 **Area**: Diffusion Models / Image Editing  
 **Keywords**: Sketch editing, instruction editing, local redrawing, controllable data synthesis, task-routed MoE  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/](https://en.papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/)  
 
 ## TL;DR
 SketchAssist unifies "sketch editing via text instructions" and "local redrawing via hand-drawn lines" into a single DiT framework. By utilizing a controllable data synthesis pipeline to generate structure-aligned paired training samples and employing a 3-channel unified input representation with Task-routed MoE (T-MoE), the model achieves seamless switching between editing modes and attains SOTA performance in both tasks.

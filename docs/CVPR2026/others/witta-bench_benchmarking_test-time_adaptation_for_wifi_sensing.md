@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6d734a10b4efa943
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/witta-bench_benchmarking_test-time_adaptation_for_wifi_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/witta-bench_benchmarking_test-time_adaptation_for_wifi_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # WiTTA-Bench: Benchmarking Test-Time Adaptation for WiFi Sensing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_WiTTA-Bench_Benchmarking_Test-Time_Adaptation_for_WiFi_Sensing_CVPR_2026_paper.html)  
 **Code**: https://github.com/BdLI-group/WiTTABench  
 **Area**: WiFi Sensing / Test-Time Adaptation / Benchmark  
-**Keywords**: WiFi Sensing, Test-Time Adaptation, Domain Shift, Human Activity Recognition, Cross-Device
+**Keywords**: WiFi Sensing, Test-Time Adaptation, Domain Shift, Human Activity Recognition, Cross-Device  
+**Web**: [https://en.papernotes.org/CVPR2026/others/witta-bench_benchmarking_test-time_adaptation_for_wifi_sensing/](https://en.papernotes.org/CVPR2026/others/witta-bench_benchmarking_test-time_adaptation_for_wifi_sensing/)  
 
 ## TL;DR
 WiTTA-Bench is the first benchmark to systematically evaluate "Test-Time Adaptation (TTA) for WiFi Sensing." It decomposes domain shifts in WiFi Channel State Information (CSI) into three physically-induced categories: cross-environment, cross-subject, and cross-device. Evaluating 20 representative TTA methods under Online TTA (OTTA) and Test-Time Domain Adaptation (TTDA) protocols, while introducing a paired cross-device dataset WiHAR-Dual, the study identifies a difficulty hierarchy of CE < CS < CD and reveals WiFi-specific findings, such as the failure of consistency-based methods that typically excel in computer vision.

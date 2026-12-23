@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2512ca1374b04c62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_third_parties_read_our_emotions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_third_parties_read_our_emotions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Third-parties Read Our Emotions?
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.18673](https://arxiv.org/abs/2504.18673)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Emotion Recognition, Annotation Quality, Third-party Annotation, LLM Annotation, Demographics
+**Keywords**: Emotion Recognition, Annotation Quality, Third-party Annotation, LLM Annotation, Demographics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_third_parties_read_our_emotions/](https://en.papernotes.org/ACL2025/llm_nlp/can_third_parties_read_our_emotions/)  
 
 ## TL;DR
 

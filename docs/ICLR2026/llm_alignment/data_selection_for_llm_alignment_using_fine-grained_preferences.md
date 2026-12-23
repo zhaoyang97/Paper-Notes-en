@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51e3ebc0a6594648
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Selection for LLM Alignment Using Fine-Grained Preferences
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nRS87hbAqU](https://openreview.net/forum?id=nRS87hbAqU)  
 **Code**: TBD  
 **Area**: Alignment RLHF / LLM Alignment  
-**Keywords**: Fine-grained preferences, Data selection, Preference divergence, DPO, Preference conflict
+**Keywords**: Fine-grained preferences, Data selection, Preference divergence, DPO, Preference conflict  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/](https://en.papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/)  
 
 ## TL;DR
 Addressing the issue that training DPO on aggregated aspect-specific preferences is hindered by preference conflicts, this paper proposes Preference Divergence (PD) to quantify the degree of conflict between a sample and other preferences. It proves that "selecting only the samples with the most negative PD for standard DPO" achieves optimal upper and lower bounds for the loss. Consequently, using only 30% of data on UltraFeedback / HelpSteer consistently outperforms full-data alignment.

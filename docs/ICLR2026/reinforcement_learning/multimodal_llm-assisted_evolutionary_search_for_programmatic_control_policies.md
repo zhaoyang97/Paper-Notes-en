@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dd1e1e4eaea9440f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal LLM-assisted Evolutionary Search for Programmatic Control Policies
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: dd1e1e4eaea9440f
 **Code**: [https://github.com/QingL2000/MLES](https://github.com/QingL2000/MLES)  
 **Area**: Reinforcement Learning / Interpretable Control Policies / LLM-assisted Evolutionary Search  
 **Keywords**: programmatic policy, multimodal LLM, evolutionary search, interpretable RL, behavioral evidence  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/](https://en.papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/)  
 
 ## TL;DR
 MLES treats Multimodal Large Language Models (MLLMs) as "strategy programmers capable of watching replays." Combined with evolutionary search, it directly generates readable programmatic control policies. By using execution screens (Behavioral Evidence) to diagnose failure modes and perform targeted code modifications, it achieves performance comparable to PPO on Lunar Lander and Car Racing while remaining fully transparent and traceable.

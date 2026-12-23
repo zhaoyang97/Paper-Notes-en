@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 860173dbea21526e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling4D: Pushing the Frontier of Video Novel View Synthesis through Large-Scale Monocular Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Scaling4D_Pushing_the_Frontier_of_Video_Novel_View_Synthesis_through_CVPR_2026_paper.html)  
 **Code**: Project Page https://rainbowrui.github.io/scaling4d/  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Video Novel View Synthesis, Correspondence Guidance, Monocular Video, Diffusion Models, Scalable Training
+**Keywords**: Video Novel View Synthesis, Correspondence Guidance, Monocular Video, Diffusion Models, Scalable Training  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/](https://en.papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/)  
 
 ## TL;DR
 Scaling4D reformulates Video Novel View Synthesis (VNVS) from "rendering point clouds followed by inpainting" into a "correspondence-guided generation task." This enables self-supervised training using massive amounts of real-world monocular videos, bridging the training-inference gap of previous methods. It outperforms methods like GEN3C and TrajectoryCrafter on both single-view and multi-view benchmarks, with performance scaling consistently with data volume.

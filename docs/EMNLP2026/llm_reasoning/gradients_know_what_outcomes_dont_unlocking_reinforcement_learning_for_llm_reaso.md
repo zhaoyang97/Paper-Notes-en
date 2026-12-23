@@ -14,13 +14,17 @@ date: 2026-11-09
 content_hash: cd57fb99ab882f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradients Know What Outcomes Don’t: Unlocking Reinforcement Learning for LLM Reasoning with Gradient-Aligned Rewards
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.594/)  
 **Code**: [https://github.com/LQgdwind/GAR](https://github.com/LQgdwind/GAR)  
 **Area**: LLM Reasoning  
-**Keywords**: Reinforcement Learning, Gradient-Aligned Rewards, Process Supervision, RLVR, LLM Reasoning
+**Keywords**: Reinforcement Learning, Gradient-Aligned Rewards, Process Supervision, RLVR, LLM Reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/](https://en.papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/)  
 
 ## TL;DR
 Addressing the flat-reward pathology in reinforcement learning from verifiable rewards (RLVR) where correct reasoning paths are indistinguishable, this paper proposes Gradient-Aligned Reward (GAR), an online process reward mechanism that measures cosine similarity between truncated output-layer gradient-activation vectors of policy rollouts and expert chain-of-thought anchors, delivering consistent gains on competition-level math benchmarks with under 9% wall-clock overhead.

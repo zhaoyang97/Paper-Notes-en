@@ -13,13 +13,17 @@ date: 2026-10-28
 content_hash: 22195328155adb0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.12122](https://arxiv.org/abs/2608.12122)  
 **OpenReview**: [https://openreview.net/forum?id=rd5iXeQ5SH](https://openreview.net/forum?id=rd5iXeQ5SH)  
 **Area**: Image Generation  
-**Keywords**: Image Editing, Dexterous Manipulation, Embodied AI, Benchmark, URDF Conditioning
+**Keywords**: Image Editing, Dexterous Manipulation, Embodied AI, Benchmark, URDF Conditioning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/](https://en.papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/)  
 
 ## TL;DR
 To bridge the embodiment gap and avoid physical interaction disruption when transferring first-person human demonstrations to robot policies, HandEdit introduces the first large-scale embodiment-aware editing benchmark featuring 200M instances across 26 URDFs with a multi-dimensional metric suite.

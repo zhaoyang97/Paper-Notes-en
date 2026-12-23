@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ddfe56da8fb7b61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flipping Knowledge Distillation: Leveraging Small Models' Expertise to Enhance LLMs in Text Matching
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.05617](https://arxiv.org/abs/2507.05617)  
 **Code**: None  
 **Area**: Model Compression / Knowledge Distillation  
-**Keywords**: knowledge distillation, text matching, reverse distillation, LoRA, representation learning
+**Keywords**: knowledge distillation, text matching, reverse distillation, LoRA, representation learning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/](https://en.papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/)  
 
 ## TL;DR
 This paper proposes a "reverse knowledge distillation" paradigm—allowing LLMs to learn domain expertise in text matching from fine-tuned small models. This is achieved by reinterpreting a decoder-only LLM as an encoder-decoder architecture (using the compression matrix of LoRA as the encoder) and designing a Margin-aware Contrastive Loss to align representation similarities.

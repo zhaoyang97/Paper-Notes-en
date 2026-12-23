@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c8508dbf56d62a3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Privacy-Guaranteed Label Unlearning in Vertical Federated Learning: Few-Shot Forgetting without Disclosure
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c8508dbf56d62a3b
 **Code**: https://github.com/bryanhx/Towards-Privacy-Guaranteed-Label-Unlearning-in-Vertical-Federated-Learning  
 **Area**: Safety  
 **Keywords**: Vertical Federated Learning, Label Unlearning, Few-shot, Manifold Mixup, Gradient Ascent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/](https://en.papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/)  
 
 ## TL;DR
 Addressing the unique dilemma in Vertical Federated Learning (VFL) where "labels are both input and privacy," this paper proposes the first VFL label unlearning method. It utilizes a small set of public data with manifold mixup to synthesize embeddings, followed by gradient ascent on active/passive parties to erase target labels and gradient descent to recover performance on the remaining set. The entire process completes in seconds—16–1200x faster than baselines—with minimal loss in remaining set accuracy.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2fc22cbd2f89cd8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGREF: Masked Guidance for Any-Reference Video Generation with Subject Disentanglement
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2fc22cbd2f89cd8d
 **Code**: TBD (Demo included in supplementary materials)  
 **Area**: Video Generation / Subject-Driven Generation  
 **Keywords**: any-reference video generation, masked guidance, subject disentanglement, multi-subject, identity preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/](https://en.papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/)  
 
 ## TL;DR
 MAGREF utilizes "region-aware masking + pixel-level channel concatenation" to inject an arbitrary number and category of reference subjects into a pre-trained I2V backbone. By employing "subject disentanglement" to inject semantic values of individual text tokens into corresponding visual regions, it achieves high-fidelity and controllable any-reference video generation without modifying the underlying architecture.

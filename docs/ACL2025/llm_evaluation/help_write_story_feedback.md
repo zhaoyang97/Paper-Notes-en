@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2d1998d55e18175a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/help_write_story_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/help_write_story_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Help Me Write a Story: Evaluating LLMs' Ability to Generate Writing Feedback
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.16007](https://arxiv.org/abs/2507.16007)  
 **Code**: [https://github.com/google-deepmind/igen](https://github.com/google-deepmind/igen)  
 **Area**: LLM Evaluation  
-**Keywords**: Writing Feedback, Creative Writing, LLM Evaluation, Story Generation, Human Evaluation
+**Keywords**: Writing Feedback, Creative Writing, LLM Evaluation, Story Generation, Human Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/help_write_story_feedback/](https://en.papernotes.org/ACL2025/llm_evaluation/help_write_story_feedback/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ac39803f17c2555
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiFusion: Hierarchical Intra-Spot Alignment and Regional Context Fusion for Spatial Gene Expression Prediction from Histopathology
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12969](https://arxiv.org/abs/2511.12969)  
 **Code**: [GitHub](https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/HiFusion)  
 **Area**: Medical Imaging / Spatial Transcriptomics
-**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Multi-Scale Feature Fusion, Histopathology, Cross-Attention
+**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Multi-Scale Feature Fusion, Histopathology, Cross-Attention  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/](https://en.papernotes.org/AAAI2026/computational_biology/hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/)  
 
 ## TL;DR
 

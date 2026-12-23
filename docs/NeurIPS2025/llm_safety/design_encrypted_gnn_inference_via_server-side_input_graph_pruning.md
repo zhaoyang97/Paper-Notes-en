@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 271c5152c9ecbc0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DESIGN: Encrypted GNN Inference via Server-Side Input Graph Pruning
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2507.05649](https://arxiv.org/abs/2507.05649)  
 **Code**: [https://github.com/LabRAI/DESIGN](https://github.com/LabRAI/DESIGN)  
 **Area**: Safety  
-**Keywords**: Homomorphic Encryption, GNN Inference, Graph Pruning, Adaptive Polynomial Activation, Privacy-Preserving Computing
+**Keywords**: Homomorphic Encryption, GNN Inference, Graph Pruning, Adaptive Polynomial Activation, Privacy-Preserving Computing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/](https://en.papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/)  
 
 ## TL;DR
 This paper proposes DESIGN, a framework that accelerates FHE-based GNN inference by approximately $2\times$ over the SEAL baseline through two-stage server-side optimization—input graph pruning and adaptive polynomial activation degree allocation—while maintaining competitive accuracy.

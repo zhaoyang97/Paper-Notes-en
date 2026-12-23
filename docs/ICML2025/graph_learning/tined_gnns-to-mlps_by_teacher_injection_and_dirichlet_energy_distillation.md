@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71d7891707611547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/tined_gnns-to-mlps_by_teacher_injection_and_dirichlet_energy_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/tined_gnns-to-mlps_by_teacher_injection_and_dirichlet_energy_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TINED: GNNs-to-MLPs by Teacher Injection and Dirichlet Energy Distillation
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.11180](https://arxiv.org/abs/2412.11180)  
 **Code**: [https://github.com/scottjiao/TINED_ICML25/](https://github.com/scottjiao/TINED_ICML25/)  
 **Area**: Graph Learning  
-**Keywords**: GNN distillation, GNN-to-MLP, Teacher Injection, Dirichlet Energy, inference acceleration
+**Keywords**: GNN distillation, GNN-to-MLP, Teacher Injection, Dirichlet Energy, inference acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/tined_gnns-to-mlps_by_teacher_injection_and_dirichlet_energy_distillation/](https://en.papernotes.org/ICML2025/graph_learning/tined_gnns-to-mlps_by_teacher_injection_and_dirichlet_energy_distillation/)  
 
 ## TL;DR
 

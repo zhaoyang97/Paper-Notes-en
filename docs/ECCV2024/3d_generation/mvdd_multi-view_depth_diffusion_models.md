@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20dbf3ad3ca4c1f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/mvdd_multi-view_depth_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/mvdd_multi-view_depth_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVDD: Multi-View Depth Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.04875](https://arxiv.org/abs/2312.04875)  
 **Code**: [Project Page](https://mvdepth.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Diffusion Models, Multi-View Depth, 3D Shape Generation, Epipolar Attention, Depth Completion
+**Keywords**: Diffusion Models, Multi-View Depth, 3D Shape Generation, Epipolar Attention, Depth Completion  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/mvdd_multi-view_depth_diffusion_models/](https://en.papernotes.org/ECCV2024/3d_generation/mvdd_multi-view_depth_diffusion_models/)  
 
 ## TL;DR
 

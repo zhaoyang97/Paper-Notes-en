@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e64341e94f1b516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrajTok: What makes for a good trajectory tokenizer in behavior generation?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8e64341e94f1b516
 **Code**: https://github.com/Thinklab-SJTU/TrajTok  
 **Area**: Autonomous Driving / Behavior Generation  
 **Keywords**: trajectory tokenizer, behavior generation, next-token prediction, Waymo Open Sim Agents, spatial-aware label smoothing  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/](https://en.papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/)  
 
 ## TL;DR
 TrajTok systematically analyzes coverage, utilization, symmetry, and robustness of trajectory tokenizers in autonomous driving behavior generation. By using "rule-based candidates + data-driven selection/expansion + spatial-aware label smoothing," it constructs a trajectory vocabulary better suited for next-token prediction, achieving first place in the Waymo Open Sim Agents Challenge 2025.

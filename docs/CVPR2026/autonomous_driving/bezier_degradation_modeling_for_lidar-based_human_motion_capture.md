@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b069129ec3eaf257
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bezier Degradation Modeling for LiDAR-based Human Motion Capture
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Bezier_Degradation_Modeling_for_LiDAR-based_Human_Motion_Capture_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Human Understanding / LiDAR Motion Capture  
-**Keywords**: LiDAR Motion Capture, Bezier Curve, Motion Representation, Coarse-to-Fine Reconstruction, Anti-occlusion
+**Keywords**: LiDAR Motion Capture, Bezier Curve, Motion Representation, Coarse-to-Fine Reconstruction, Anti-occlusion  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/](https://en.papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/)  
 
 ## TL;DR
 To address the issues of prediction jitter or failure in motion capture due to sparse LiDAR point clouds and severe occlusions, this paper proposes BMLiCap. It first represents human motion as a multi-level structure of "coarse trend + detail control points" using compressible Bezier curves, and then employs a Time-scale Motion Transformer to reconstruct motion curves across different time scales in a coarse-to-fine manner within a single forward pass, setting new state-of-the-art benchmarks for both accuracy (MPJPE) and temporal continuity (acceleration error) across four LiDAR motion capture datasets.

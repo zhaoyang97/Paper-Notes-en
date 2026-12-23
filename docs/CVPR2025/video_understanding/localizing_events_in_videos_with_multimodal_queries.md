@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37bb0ed5288f2bbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/localizing_events_in_videos_with_multimodal_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/localizing_events_in_videos_with_multimodal_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Localizing Events in Videos with Multimodal Queries
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.10079](https://arxiv.org/abs/2406.10079)  
 **Code**: [https://icq-benchmark.github.io/](https://icq-benchmark.github.io/)  
 **Area**: Video Understanding  
-**Keywords**: Multimodal Queries, Video Event Localization, Benchmarking, Query Adaptation, Spatio-Temporal Video Grounding
+**Keywords**: Multimodal Queries, Video Event Localization, Benchmarking, Query Adaptation, Spatio-Temporal Video Grounding  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/localizing_events_in_videos_with_multimodal_queries/](https://en.papernotes.org/CVPR2025/video_understanding/localizing_events_in_videos_with_multimodal_queries/)  
 
 ## TL;DR
 

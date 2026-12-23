@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 047c51735816e60c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Adversarial Robustness-Performance Trade-off in Text Classification via Manifold Purification
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.07888](https://arxiv.org/abs/2511.07888)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Adversarial Defense, Text Classification, Manifold Correction, Normalizing Flow, Riemannian Geometry, OOD Detection, Geodesic Purification
+**Keywords**: Adversarial Defense, Text Classification, Manifold Correction, Normalizing Flow, Riemannian Geometry, OOD Detection, Geodesic Purification  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/](https://en.papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/)  
 
 ## TL;DR
 

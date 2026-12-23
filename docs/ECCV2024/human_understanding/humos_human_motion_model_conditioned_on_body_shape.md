@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d682162e67adb9aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/) for clean math rendering, diagrams, and cross-venue search.
+
 # HUMOS: Human Motion Model Conditioned on Body Shape
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.03944](https://arxiv.org/abs/2409.03944)  
 **Code**: [GitHub](https://github.com/CarstenEpic/humos)  
 **Area**: Human Understanding  
-**Keywords**: Human Motion Generation, Body Shape Conditioning, Cycle Consistency, Dynamic Stability, Motion Retargeting
+**Keywords**: Human Motion Generation, Body Shape Conditioning, Cycle Consistency, Dynamic Stability, Motion Retargeting  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/](https://en.papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/)  
 
 ## TL;DR
 

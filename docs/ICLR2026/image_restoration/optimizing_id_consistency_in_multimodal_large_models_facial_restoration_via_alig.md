@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0016f2ebcfcccba2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing ID Consistency in Multimodal Large Models: Facial Restoration via Alignment, Entanglement, and Disentanglement
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ohpsnceMSb](https://openreview.net/forum?id=ohpsnceMSb)  
 **Code**: https://github.com/NDYBSNDY/EditedID  
 **Area**: Image Restoration / Diffusion Models / Face Editing  
-**Keywords**: Facial Identity Consistency, Diffusion Inversion, Cross-source Feature Disentanglement, Plug-and-play, Training-free
+**Keywords**: Facial Identity Consistency, Diffusion Inversion, Cross-source Feature Disentanglement, Plug-and-play, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/](https://en.papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/)  
 
 ## TL;DR
 EditedID is a training-free, plug-and-play diffusion inversion framework that restores facial identity lost during editing by multimodal large models through a three-step "Alignment-Disentanglement-Entanglement" process without any fine-tuning. It preserves edited accessories/clothing (Element IP) while achieving SOTA ID consistency in both single-person and multi-person open scenarios.

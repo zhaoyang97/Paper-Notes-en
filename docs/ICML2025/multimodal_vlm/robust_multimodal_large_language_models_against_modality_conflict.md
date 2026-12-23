@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4694dd8c83e3579
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/robust_multimodal_large_language_models_against_modality_conflict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/robust_multimodal_large_language_models_against_modality_conflict/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Multimodal Large Language Models Against Modality Conflict
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.07151](https://arxiv.org/abs/2507.07151)  
 **Code**: [https://github.com/zmzhang2000/MMMC](https://github.com/zmzhang2000/MMMC)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Hallucination, Modality Conflict, Robustness, Reinforcement Learning, SFT
+**Keywords**: Multimodal Hallucination, Modality Conflict, Robustness, Reinforcement Learning, SFT  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/robust_multimodal_large_language_models_against_modality_conflict/](https://en.papernotes.org/ICML2025/multimodal_vlm/robust_multimodal_large_language_models_against_modality_conflict/)  
 
 ## TL;DR
 

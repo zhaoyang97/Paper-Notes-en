@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a04344b6ed7444c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/groupmamba_efficient_group-based_visual_state_space_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/groupmamba_efficient_group-based_visual_state_space_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # GroupMamba: Efficient Group-Based Visual State Space Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.13772](https://arxiv.org/abs/2407.13772)  
 **Code**: [GitHub](https://github.com/Amshaker/GroupMamba)  
 **Area**: Image Segmentation  
-**Keywords**: state space model, Mamba, group convolution, channel modulation, knowledge distillation, ImageNet
+**Keywords**: state space model, Mamba, group convolution, channel modulation, knowledge distillation, ImageNet  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/groupmamba_efficient_group-based_visual_state_space_model/](https://en.papernotes.org/CVPR2025/segmentation/groupmamba_efficient_group-based_visual_state_space_model/)  
 
 ## TL;DR
 

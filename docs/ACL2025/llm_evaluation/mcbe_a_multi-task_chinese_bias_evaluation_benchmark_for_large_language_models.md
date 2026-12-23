@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f11ecd6105c1fbea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/mcbe_a_multi-task_chinese_bias_evaluation_benchmark_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/mcbe_a_multi-task_chinese_bias_evaluation_benchmark_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # McBE: A Multi-task Chinese Bias Evaluation Benchmark for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.02088](https://arxiv.org/abs/2507.02088)  
 **Code**: [GitHub](https://github.com/) (dataset and code accompanied with the paper)  
 **Area**: LLM Evaluation  
-**Keywords**: Chinese bias, benchmark, fairness, stereotypes, multi-task evaluation
+**Keywords**: Chinese bias, benchmark, fairness, stereotypes, multi-task evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/mcbe_a_multi-task_chinese_bias_evaluation_benchmark_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_evaluation/mcbe_a_multi-task_chinese_bias_evaluation_benchmark_for_large_language_models/)  
 
 ## TL;DR
 

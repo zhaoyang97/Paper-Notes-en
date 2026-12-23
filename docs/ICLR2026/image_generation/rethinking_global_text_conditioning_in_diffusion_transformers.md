@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ba7f67c11dd6f8db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Global Text Conditioning in Diffusion Transformers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ba7f67c11dd6f8db
 **Code**: https://github.com/quickjkee/modulation-guidance  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Diffusion Transformer, global text conditioning, pooled embedding, modulation guidance, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/](https://en.papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/)  
 
 ## TL;DR
 This paper systematically analyzes the "global conditioning path via modulation of pooled text embeddings" in Diffusion Transformers. It finds that while nearly ineffective in conventional usage, repurposing this path from a "condition" to a "guidance direction" significantly improves image/video quality and controllability for text-to-image/video and image editing in a training-free, near-zero-overhead manner.

@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # When and How Much to Imagine: Adaptive Test-Time Scaling with World Models for Visual Spatial Reasoning
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2602.08236](https://arxiv.org/abs/2602.08236)  
 **Code**: [https://adaptive-visual-tts.github.io](https://adaptive-visual-tts.github.io)  
 **Area**: VLM Reasoning  
-**Keywords**: visual spatial reasoning, world models, test-time scaling, adaptive gating, GRPO
+**Keywords**: visual spatial reasoning, world models, test-time scaling, adaptive gating, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/)  
 
 ## TL;DR
 Addressing the computational waste and misleading hallucination noise caused by always-on visual world model exploration in multimodal spatial reasoning, this paper proposes AVIC, an adaptive test-time scaling framework, and its RL-trained counterpart AVIC-R, which selectively decides when and how much to imagine based on visual evidence sufficiency, matching or outperforming always-on baselines and proprietary models with substantially fewer world model calls and token overhead.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a1e8ef80a54a0e2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tensor learning with orthogonal, Lorentz, and symplectic symmetries
 
 **Conference**: ICLR 2026  
 **arXiv**: [2406.01552](https://arxiv.org/abs/2406.01552)  
 **Code**: [https://github.com/WilsonGregory/TensorPolynomials](https://github.com/WilsonGregory/TensorPolynomials)  
 **Area**: Time Series  
-**Keywords**: Equivariant learning, Tensor functions, Orthogonal groups, Lorentz groups, Symplectic groups, Sparse vector recovery
+**Keywords**: Equivariant learning, Tensor functions, Orthogonal groups, Lorentz groups, Symplectic groups, Sparse vector recovery  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries/](https://en.papernotes.org/ICLR2026/time_series/tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries/)  
 
 ## TL;DR
 

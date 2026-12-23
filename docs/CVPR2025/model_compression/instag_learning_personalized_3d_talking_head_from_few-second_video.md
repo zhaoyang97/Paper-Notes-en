@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8bfd18e868650c56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/instag_learning_personalized_3d_talking_head_from_few-second_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/instag_learning_personalized_3d_talking_head_from_few-second_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # InsTaG: Learning Personalized 3D Talking Head from Few-Second Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20387](https://arxiv.org/abs/2502.20387)  
 **Code**: [Project Page](https://fictionarry.github.io/InsTaG/)  
 **Area**: Model Compression  
-**Keywords**: 3D talking head, 3D Gaussian Splatting, few-shot adaptation, identity-free pre-training, motion alignment, real-time rendering
+**Keywords**: 3D talking head, 3D Gaussian Splatting, few-shot adaptation, identity-free pre-training, motion alignment, real-time rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/instag_learning_personalized_3d_talking_head_from_few-second_video/](https://en.papernotes.org/CVPR2025/model_compression/instag_learning_personalized_3d_talking_head_from_few-second_video/)  
 
 ## TL;DR
 

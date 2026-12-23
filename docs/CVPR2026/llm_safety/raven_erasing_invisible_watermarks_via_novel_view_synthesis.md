@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d866c2089505bdc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/raven_erasing_invisible_watermarks_via_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/raven_erasing_invisible_watermarks_via_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAVEN: Erasing Invisible Watermarks via Novel View Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shamshad_RAVEN_Erasing_Invisible_Watermarks_via_Novel_View_Synthesis_CVPR_2026_paper.html)  
 **Code**: https://github.com/fahadshamshad/raven-watermark-removal  
 **Area**: Safety  
-**Keywords**: Invisible Watermarks, Watermark Removal Attacks, Novel View Synthesis, Diffusion Models, Zero-shot
+**Keywords**: Invisible Watermarks, Watermark Removal Attacks, Novel View Synthesis, Diffusion Models, Zero-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/raven_erasing_invisible_watermarks_via_novel_view_synthesis/](https://en.papernotes.org/CVPR2026/llm_safety/raven_erasing_invisible_watermarks_via_novel_view_synthesis/)  
 
 ## TL;DR
 RAVEN reformulates "erasing invisible watermarks in AI-generated images" as "observing the same scene from a different perspective." By using a frozen image-to-image diffusion model to perform a slight viewpoint shift in the latent space, combined with cross-view correspondence attention to maintain visual consistency, it achieves an average TPR@1%FPR of only 0.026 across 15 watermark methods. This represents a reduction of over 60% compared to the strongest attack baseline while maintaining superior image quality (FID 40.18) in a zero-shot setting without access to the detector or watermark algorithm.

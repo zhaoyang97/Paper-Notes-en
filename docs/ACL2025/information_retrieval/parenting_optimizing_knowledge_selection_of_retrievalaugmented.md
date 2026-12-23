@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1586d3e4dd567972
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parenting: Optimizing Knowledge Selection of Retrieval-Augmented Language Models with Parameter Decoupling and Tailored Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.10360](https://arxiv.org/abs/2410.10360)  
 **Code**: [GitHub](https://github.com/Nostradamus4869/Parenting)  
 **Area**: Retrieval-Augmented Generation / Knowledge Conflict  
-**Keywords**: RAG, Parameter Decoupling, Knowledge Selection, Context Adherence, Noise Robustness
+**Keywords**: RAG, Parameter Decoupling, Knowledge Selection, Context Adherence, Noise Robustness  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/](https://en.papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54ee9d0529831db2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_aligning_image_generation_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_aligning_image_generation_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCPO: Proportionate Credit Policy Optimization for Aligning Image Generation Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25774](https://arxiv.org/abs/2509.25774)  
 **Code**: [GitHub](https://github.com/jaylee2000/pcpo/)  
 **Area**: Image Generation  
-**Keywords**: Policy Gradient, Credit Assignment, Diffusion Models, Flow Matching, Model Collapse
+**Keywords**: Policy Gradient, Credit Assignment, Diffusion Models, Flow Matching, Model Collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_aligning_image_generation_mode/](https://en.papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_aligning_image_generation_mode/)  
 
 ## TL;DR
 

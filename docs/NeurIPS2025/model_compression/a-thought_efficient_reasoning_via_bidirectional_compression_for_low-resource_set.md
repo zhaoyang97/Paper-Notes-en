@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd953df0da32c2cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/) for clean math rendering, diagrams, and cross-venue search.
+
 # A*-Thought: Efficient Reasoning via Bidirectional Compression for Low-Resource Settings
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24550](https://arxiv.org/abs/2505.24550)  
 **Code**: [GitHub](https://github.com/AI9Stars/AStar-Thought)  
 **Area**: LLM Reasoning / Model Compression
-**Keywords**: reasoning efficiency, CoT compression, A* search, bidirectional importance, long-to-short
+**Keywords**: reasoning efficiency, CoT compression, A* search, bidirectional importance, long-to-short  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/](https://en.papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/)  
 
 ## TL;DR
 This paper proposes A*-Thought, a CoT compression framework based on the A* search algorithm. It introduces Bidirectional Importance Scoring (BIS) to measure each reasoning step's relevance to both the question and the answer, and combines path-level A* search to efficiently identify the most compact valid reasoning path within an exponentially large search space. Under a 512-token budget, A*-Thought improves QwQ-32B accuracy by 2.39×; under a 4096-token budget, it reduces output tokens by approximately 50% with negligible accuracy loss.

@@ -12,12 +12,16 @@ tags:
 content_hash: 26381c9a38391494
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2604.13425](https://arxiv.org/abs/2604.13425)  
 **Area**: Video Generation  
 **Keywords**: video editing, relighting, recoloring, self-supervised learning, flow matching  
+**Web**: [https://en.papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/](https://en.papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/)  
 
 This note draws on the cached text of arXiv v2 and its supplement. The v2 title adds “Disentangled” before “Self-Supervised Learning”; the arXiv ID is unchanged. The paper lists a [project page](https://lyf1212.github.io/VibeFlow-webpage).
 

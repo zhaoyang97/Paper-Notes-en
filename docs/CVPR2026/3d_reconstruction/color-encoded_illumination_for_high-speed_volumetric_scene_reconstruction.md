@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 137aa2ce5d9a9e5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/color-encoded_illumination_for_high-speed_volumetric_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/color-encoded_illumination_for_high-speed_volumetric_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Color-Encoded Illumination for High-Speed Volumetric Scene Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.26920](https://arxiv.org/abs/2604.26920)  
 **Code**: https://davidnovikov.github.io/color-encoded-illumination-website/ (Project page, including video results)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: High-speed imaging, Volumetric reconstruction, Color-encoded strobe illumination, Dynamic Gaussian Splatting, Compressive video
+**Keywords**: High-speed imaging, Volumetric reconstruction, Color-encoded strobe illumination, Dynamic Gaussian Splatting, Compressive video  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/color-encoded_illumination_for_high-speed_volumetric_scene_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/color-encoded_illumination_for_high-speed_volumetric_scene_reconstruction/)  
 
 ## TL;DR
 A set of high-frequency switching color LED strobes is used to illuminate the scene, encoding "timestamps" of high-speed motion into the color and intensity of images captured by multiple standard 60 FPS cameras. A modified dynamic Gaussian Splatting (Gaussian-Flow) is then employed to decode 600 FPS volumetric dynamic scenes from these color-mixed frames, achieving high-speed 3D reconstruction without specialized camera hardware for the first time.

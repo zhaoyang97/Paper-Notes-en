@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a19a000d713f58d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/visret_visualization_improves_knowledge-intensive_text-to-image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/visret_visualization_improves_knowledge-intensive_text-to-image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisRet: Visualization Improves Knowledge-Intensive Text-to-Image Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.20291](https://arxiv.org/abs/2505.20291)  
 **Code**: [GitHub](https://github.com/xiaowu0162/Visualize-then-Retrieve)  
 **Area**: Image Generation  
-**Keywords**: Text-to-image retrieval, visualized queries, cross-modal alignment, retrieval-augmented generation, modality projection
+**Keywords**: Text-to-image retrieval, visualized queries, cross-modal alignment, retrieval-augmented generation, modality projection  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/visret_visualization_improves_knowledge-intensive_text-to-image_retrieval/](https://en.papernotes.org/ACL2026/information_retrieval/visret_visualization_improves_knowledge-intensive_text-to-image_retrieval/)  
 
 ## TL;DR
 

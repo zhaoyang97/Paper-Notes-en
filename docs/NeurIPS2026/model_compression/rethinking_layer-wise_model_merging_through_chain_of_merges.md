@@ -13,12 +13,16 @@ tags:
   - "Task Importance Weighting"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Layer-wise Model Merging through Chain of Merges
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2508.21421](https://arxiv.org/abs/2508.21421)  
 **Area**: Model Compression  
-**Keywords**: Model Merging, Merging Covariate Shift, Chain of Merges, Activation Normalization, Task Importance Weighting
+**Keywords**: Model Merging, Merging Covariate Shift, Chain of Merges, Activation Normalization, Task Importance Weighting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/](https://en.papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/)  
 
 ## TL;DR
 Addressing the Merging Covariate Shift (MCS) induced by inter-layer independence assumptions in layer-wise model merging, Chain of Merges (CoM) recursively propagates activations through merged layers and applies correlation-weighted closed-form regression, achieving state-of-the-art multi-task performance without retraining.

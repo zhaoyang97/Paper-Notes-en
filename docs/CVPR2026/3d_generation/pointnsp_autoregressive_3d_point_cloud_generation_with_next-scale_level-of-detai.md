@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffbad57f76a853f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointNSP: Autoregressive 3D Point Cloud Generation with Next-Scale Level-of-Detail Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next_Scale_Level_of_Detail_Prediction_CVPR_2026_paper.html)  
 **Code**: https://pointnsp.pages.dev (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point Cloud Generation, Autoregressive, Next-scale Prediction, Permutation Invariance, Level-of-Detail
+**Keywords**: Point Cloud Generation, Autoregressive, Next-scale Prediction, Permutation Invariance, Level-of-Detail  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/](https://en.papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/)  
 
 ## TL;DR
 PointNSP transforms autoregressive point cloud generation from "point-by-point prediction" to "next-scale LoD prediction"—first determining the global structure at low resolution then refining geometry scale-by-scale. This is achieved via a multi-scale VQVAE and a causal Transformer with block-wise causal masks, maintaining the permutation invariance of point sets. It is the first autoregressive paradigm to achieve SOTA generation quality on ShapeNet, outperforming strong diffusion baselines in parameters, training, and sampling efficiency.

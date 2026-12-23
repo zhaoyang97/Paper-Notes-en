@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1392d2eaa846aa54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAMLET: A Hierarchical and Adaptive Multi-Agent Framework for Live Embodied Theatre
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.15518](https://arxiv.org/abs/2507.15518)  
 **Code**: [https://github.com/HAMLET-2025/HAMLET](https://github.com/HAMLET-2025/HAMLET)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent framework, Theatre performance, LLM Agent, Perception and decision-making, Interactive narrative
+**Keywords**: Multi-agent framework, Theatre performance, LLM Agent, Perception and decision-making, Interactive narrative  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/](https://en.papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/)  
 
 ## TL;DR
 

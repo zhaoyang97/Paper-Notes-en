@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c5569138f9d5d3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # PV-Ground: Text-Guided Point-Voxel Interaction for 3D Visual Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shang_PV-Ground_Text-Guided_Point-Voxel_Interaction_for_3D_Visual_Grounding_CVPR_2026_paper.html)  
 **Code**: https://github.com/AaNnWwTt/PV-Ground  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Visual Grounding, Voxel Convolution, Keypoint Sampling, Text-guided, Multi-modal Fusion
+**Keywords**: 3D Visual Grounding, Voxel Convolution, Keypoint Sampling, Text-guided, Multi-modal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/](https://en.papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/)  
 
 ## TL;DR
 PV-Ground identifies that existing 3D visual grounding (3D VG) methods typically use point cloud backbones that aggressively downsample 50,000 points to 2048, creating a detail bottleneck. It introduces sparse voxel convolution to preserve high-resolution features and distills the voxel feature pyramid into compact keypoints for interaction. A text-guided differentiable soft sampling module is proposed to adaptively concentrate keypoints on task-relevant objects, improving grounding accuracy by approximately 5% on ScanRefer/ReferIt3D.

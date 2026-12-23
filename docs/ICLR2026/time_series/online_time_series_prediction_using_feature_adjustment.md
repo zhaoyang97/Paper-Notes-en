@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2fb209baf378734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/online_time_series_prediction_using_feature_adjustment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/online_time_series_prediction_using_feature_adjustment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Time Series Prediction Using Feature Adjustment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.03810](https://arxiv.org/abs/2509.03810)  
 **Code**: [Yes](https://github.com/xiannanhuang/ADAPT-Z)  
 **Area**: Time Series  
-**Keywords**: Online learning, distribution shift, feature space adaptation, delayed feedback, time series forecasting
+**Keywords**: Online learning, distribution shift, feature space adaptation, delayed feedback, time series forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/online_time_series_prediction_using_feature_adjustment/](https://en.papernotes.org/ICLR2026/time_series/online_time_series_prediction_using_feature_adjustment/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f7a03129010f1a0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithful Summarization of Consumer Health Queries: A Cross-Lingual Framework with LLMs
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2511.10768](https://arxiv.org/abs/2511.10768)  
 **Code**: Undisclosed  
 **Area**: Medical NLP  
-**Keywords**: Medical Text Summarization, Faithfulness, Cross-lingual, TextRank, Named Entity Recognition, LLaMA
+**Keywords**: Medical Text Summarization, Faithfulness, Cross-lingual, TextRank, Named Entity Recognition, LLaMA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with/](https://en.papernotes.org/NeurIPS2025/medical_nlp/faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with/)  
 
 ## TL;DR
 

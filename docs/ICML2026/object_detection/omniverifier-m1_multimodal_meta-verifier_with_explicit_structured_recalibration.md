@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7f4379c89f12d77e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7f4379c89f12d77e
 **Code**: Repository link not provided in the paper (None)  
 **Area**: Multimodal VLM / Visual Verification / Reinforcement Learning  
 **Keywords**: Multimodal meta-verifier, Symbolic reward, Decoupled RL, Visual self-recalibration, RLVR  
+**Web**: [https://en.papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/](https://en.papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/)  
 
 ## TL;DR
 Aiming at the issues that multimodal visual verifiers output binary signals (True/False) that are too coarse and that textual explanations are prone to reward-hacking, this paper proposes OmniVerifier-M1. It utilizes symbolic outputs such as bounding boxes as meta-verification rationales instead of text to support rule-based rewards like IoU. Theoretically and experimentally, it proves that decoupling binary judgment and meta-verification into two independent reward streams (rather than a multiplicative joint reward) significantly improves SNR. Ultimately, the verifier is upgraded to an agentic system, M1-TTS, capable of driving region-level self-recalibration.

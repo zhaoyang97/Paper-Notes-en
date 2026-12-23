@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f24615540ecf5366
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Content-Style Identification via Differential Independence
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.17827](https://arxiv.org/abs/2605.17827)  
 **Code**: https://github.com/subashtimilsina/CSDI (Available)  
 **Area**: Image Generation / Content-Style Disentanglement / Identifiability  
-**Keywords**: content-style disentanglement, differential independence, Jacobian orthogonality, GAN, identifiability
+**Keywords**: content-style disentanglement, differential independence, Jacobian orthogonality, GAN, identifiability  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/](https://en.papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/)  
 
 ## TL;DR
 This paper proposes CSDI (content-style differential independence), a novel identifiability condition. It proves that unpaired multi-domain content-style block identifiability is achievable under settings where content and style are statistically **correlated** and Jacobians are **dense**, provided that the column spaces of the generator's Jacobians with respect to content and style are mutually orthogonal on the data manifold. Using Hutchinson noise probing, this condition is implemented as a scalable regularization term $\mathcal{L}_{\rm orth}$ for StyleGAN2-ADA. In counterfactual generation and cross-domain translation on AFHQ / CelebA-HQ, FID is reduced from 5.2 / 4.6 to 4.4 / 4.3, and LPIPS is improved from 0.40 / 0.26 to 0.45 / 0.34.

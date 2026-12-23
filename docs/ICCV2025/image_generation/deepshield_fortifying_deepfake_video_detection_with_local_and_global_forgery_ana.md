@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16a5371c0c0bc5f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/deepshield_fortifying_deepfake_video_detection_with_local_and_global_forgery_ana/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/deepshield_fortifying_deepfake_video_detection_with_local_and_global_forgery_ana/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepShield: Fortifying Deepfake Video Detection with Local and Global Forgery Analysis
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.25237](https://arxiv.org/abs/2510.25237)  
 **Code**: [GitHub](https://github.com/lijichang/DeepShield)  
 **Area**: Deepfake Detection / Image Generation
-**Keywords**: Deepfake Detection, CLIP-ViT, Patch-Level Supervision, Feature Augmentation, Cross-Domain Generalization
+**Keywords**: Deepfake Detection, CLIP-ViT, Patch-Level Supervision, Feature Augmentation, Cross-Domain Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/deepshield_fortifying_deepfake_video_detection_with_local_and_global_forgery_ana/](https://en.papernotes.org/ICCV2025/image_generation/deepshield_fortifying_deepfake_video_detection_with_local_and_global_forgery_ana/)  
 
 ## TL;DR
 

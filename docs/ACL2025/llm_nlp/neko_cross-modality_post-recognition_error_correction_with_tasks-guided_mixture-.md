@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4348dc7978f139c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/neko_cross-modality_post-recognition_error_correction_with_tasks-guided_mixture-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/neko_cross-modality_post-recognition_error_correction_with_tasks-guided_mixture-/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeKo: Cross-Modality Post-Recognition Error Correction with Tasks-Guided Mixture-of-Experts Language Model
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 4348dc7978f139c9
 **Code**: Planned to be open-sourced (CC BY-SA 4.0)  
 **Area**: LLM/NLP  
 **Keywords**: MoE, post-recognition error correction, ASR, OCR, multi-task learning, speech translation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/neko_cross-modality_post-recognition_error_correction_with_tasks-guided_mixture-/](https://en.papernotes.org/ACL2025/llm_nlp/neko_cross-modality_post-recognition_error_correction_with_tasks-guided_mixture-/)  
 
 ## TL;DR
 

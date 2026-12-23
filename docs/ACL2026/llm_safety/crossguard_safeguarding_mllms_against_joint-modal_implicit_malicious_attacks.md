@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0f5a79b5cec8e716
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossGuard: Safeguarding MLLMs against Joint-Modal Implicit Malicious Attacks
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.17687](https://arxiv.org/abs/2510.17687)  
 **Code**: [github.com/ZhangXu0963/CrossGuard](https://github.com/ZhangXu0963/CrossGuard)  
 **Area**: Multimodal VLM / AI Safety / Jailbreak Defense  
-**Keywords**: implicit jailbreak, joint-modal attack, red-teaming, guardrail, LoRA SFT, ImpForge
+**Keywords**: implicit jailbreak, joint-modal attack, red-teaming, guardrail, LoRA SFT, ImpForge  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/](https://en.papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/)  
 
 ## TL;DR
 Addressing "joint-modal implicit attacks" where images and text are safe individually but harmful when combined, this work proposes ImpForge, an RL-based red-teaming framework to automatically generate such samples using three rewards (safety, semantic, and overlap). These data are used for LoRA SFT to develop the CrossGuard model, reducing the SIUO implicit attack ASR from 48.9% (GPT-4o) to 5.4%, while achieving an average ASR of only 2.79% across five safety benchmarks (compared to 12.05% for the runner-up Claude-3.5).

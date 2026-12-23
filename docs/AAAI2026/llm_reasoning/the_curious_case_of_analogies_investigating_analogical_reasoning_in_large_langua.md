@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a725d9521dc264e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Curious Case of Analogies: Investigating Analogical Reasoning in Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.20344](https://arxiv.org/abs/2511.20344)  
 **Code**: [dmis-lab/analogical-reasoning](https://github.com/dmis-lab/analogical-reasoning)  
 **Area**: LLM Efficiency
-**Keywords**: Analogical Reasoning, Mechanistic Interpretability, Relational Information Encoding, Structural Alignment, Attention Intervention
+**Keywords**: Analogical Reasoning, Mechanistic Interpretability, Relational Information Encoding, Structural Alignment, Attention Intervention  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/](https://en.papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/)  
 
 ## TL;DR
 

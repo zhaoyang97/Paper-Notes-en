@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5aed95bdee31ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Black-Box Interventions: Latent Probing for Faithful Retrieval-Augmented Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.12460](https://arxiv.org/abs/2510.12460)  
 **Code**: [GitHub](https://github.com/XMUDeepLIT/ProbeRAG)  
 **Area**: Information Retrieval / RAG  
-**Keywords**: RAG Faithfulness, Knowledge Conflict, Latent Space Probing, Attention Guidance, Context Pruning
+**Keywords**: RAG Faithfulness, Knowledge Conflict, Latent Space Probing, Attention Guidance, Context Pruning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/](https://en.papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/)  
 
 ## TL;DR
 

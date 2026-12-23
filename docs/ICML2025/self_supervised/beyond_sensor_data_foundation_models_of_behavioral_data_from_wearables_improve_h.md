@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b51ab320782342db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/beyond_sensor_data_foundation_models_of_behavioral_data_from_wearables_improve_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/beyond_sensor_data_foundation_models_of_behavioral_data_from_wearables_improve_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Sensor Data: Foundation Models of Behavioral Data from Wearables Improve Health Predictions
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.00191](https://arxiv.org/abs/2507.00191)  
 **Code**: None (Apple internal research, restricted by informed consent)  
 **Area**: Self-Supervised Learning  
-**Keywords**: wearable foundation model, behavioral data, health detection, Mamba-2, contrastive learning
+**Keywords**: wearable foundation model, behavioral data, health detection, Mamba-2, contrastive learning  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/beyond_sensor_data_foundation_models_of_behavioral_data_from_wearables_improve_h/](https://en.papernotes.org/ICML2025/self_supervised/beyond_sensor_data_foundation_models_of_behavioral_data_from_wearables_improve_h/)  
 
 ## TL;DR
 

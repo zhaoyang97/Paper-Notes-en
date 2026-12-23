@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 09af64fc165dfdd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/fractal_fine-grained_scoring_from_aggregate_text_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/fractal_fine-grained_scoring_from_aggregate_text_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # FRACTAL: Fine-Grained Scoring from Aggregate Text Labels
 
 **Conference**: ACL 2025  
 **arXiv**: [2404.04817](https://arxiv.org/abs/2404.04817)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Fine-Grained Scoring, Multi-Instance Learning, Learning from Label Proportions, Pseudo-Labels, LLM Evaluation
+**Keywords**: Fine-Grained Scoring, Multi-Instance Learning, Learning from Label Proportions, Pseudo-Labels, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/others/fractal_fine-grained_scoring_from_aggregate_text_labels/](https://en.papernotes.org/ACL2025/others/fractal_fine-grained_scoring_from_aggregate_text_labels/)  
 
 ## TL;DR
 

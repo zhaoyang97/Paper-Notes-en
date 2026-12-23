@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41276de5f86df378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composing Linear Layers from Irreducibles
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.11688](https://arxiv.org/abs/2507.11688)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: Clifford algebra, rotor decomposition, parameter efficiency, linear layers, geometric primitives
+**Keywords**: Clifford algebra, rotor decomposition, parameter efficiency, linear layers, geometric primitives  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/](https://en.papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/)  
 
 ## TL;DR
 By leveraging Clifford algebra, this work represents linear layers as compositions of bivectors—specifically as rotor sandwich products—requiring only $O(\log^2 d)$ parameters to replace a $d \times d$ dense matrix. When applied to Q/K/V projections in LLM attention layers, performance closely matches the original model and strong baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05a317cd42b65c52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/diff2flow_training_flow_matching_models_via_diffusion_model_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/diff2flow_training_flow_matching_models_via_diffusion_model_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diff2Flow: Training Flow Matching Models via Diffusion Model Alignment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.02221](https://arxiv.org/abs/2506.02221)  
 **Code**: [https://github.com/CompVis/diff2flow](https://github.com/CompVis/diff2flow)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Flow Matching, Diffusion Models, Knowledge Transfer, Parameter-Efficient Fine-Tuning, Trajectory Alignment
+**Keywords**: Flow Matching, Diffusion Models, Knowledge Transfer, Parameter-Efficient Fine-Tuning, Trajectory Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/diff2flow_training_flow_matching_models_via_diffusion_model_alignment/](https://en.papernotes.org/CVPR2025/image_generation/diff2flow_training_flow_matching_models_via_diffusion_model_alignment/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee5ff119dfa2a5e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/compo_preference_alignment_via_comparison_oracles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/compo_preference_alignment_via_comparison_oracles/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComPO: Preference Alignment via Comparison Oracles
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.05465](https://arxiv.org/abs/2505.05465)  
 **Code**: [https://github.com/PeterLauLukChen/ComparisonPO](https://github.com/PeterLauLukChen/ComparisonPO)  
 **Area**: LLM Evaluation  
-**Keywords**: Preference Alignment, DPO, Comparison Oracle, Likelihood Displacement, Zeroth-Order Optimization
+**Keywords**: Preference Alignment, DPO, Comparison Oracle, Likelihood Displacement, Zeroth-Order Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/compo_preference_alignment_via_comparison_oracles/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/compo_preference_alignment_via_comparison_oracles/)  
 
 ## TL;DR
 To address likelihood displacement and verbosity caused by noisy preference pairs (where preferred and dispreferred responses are highly similar) in DPO, this paper proposes ComPO, a zeroth-order preference alignment method based on comparison oracles. The approach partitions data into clean and noisy subsets, applying DPO to the clean subset and ComPO to extract alignment signals from the noisy subset, achieving consistent improvements in LC win rate on benchmarks such as AlpacaEval 2.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00d32da3b93821e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDKVM: Echocardiography Video Segmentation via Spatiotemporal Key-Value Memory with Gated Delta Rule
 
 **Conference**: ICCV 2025
 **arXiv**: [2512.10252](https://arxiv.org/abs/2512.10252)  
 **Code**: [https://github.com/wangrui2025/GDKVM](https://github.com/wangrui2025/GDKVM)  
 **Area**: Medical Imaging
-**Keywords**: echocardiography segmentation, linear attention, key-value memory, gated delta rule, video segmentation
+**Keywords**: echocardiography segmentation, linear attention, key-value memory, gated delta rule, video segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/](https://en.papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/)  
 
 ## TL;DR
 

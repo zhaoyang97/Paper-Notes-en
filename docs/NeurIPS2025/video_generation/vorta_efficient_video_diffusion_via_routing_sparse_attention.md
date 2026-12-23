@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c29a0717f1a86e4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # VORTA: Efficient Video Diffusion via Routing Sparse Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18809](https://arxiv.org/abs/2505.18809)  
 **Code**: [GitHub](https://github.com/wenhao728/VORTA)  
 **Area**: Video Generation
-**Keywords**: Video diffusion model acceleration, sparse attention, routing mechanism, coreset selection, video generation
+**Keywords**: Video diffusion model acceleration, sparse attention, routing mechanism, coreset selection, video generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention/](https://en.papernotes.org/NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ tags:
   - "Consistency Regularization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing and Mitigating Modality Interference in Multimodal Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.19616](https://arxiv.org/abs/2505.19616)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Modality Interference, Causal Intervention, Adversarial Perturbation, Consistency Regularization
+**Keywords**: Multimodal Large Language Models, Modality Interference, Causal Intervention, Adversarial Perturbation, Consistency Regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/)  
 
 ## TL;DR
 Addressing the "cross-modality competency" limitation where multimodal large language models fail to distinguish task-irrelevant signals, this paper introduces a causal perturbation diagnostic framework and a unified fine-tuning strategy combining modality-masked adversarial perturbations with consistency regularization, achieving superior unimodal robustness without sacrificing standard VQA performance.

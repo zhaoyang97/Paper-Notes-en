@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ae381937519be54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orchestration Framework for Financial Agents: From Algorithmic Trading to Agentic Trading
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.02227](https://arxiv.org/abs/2512.02227)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: LLM Agent
-**Keywords**: financial agents, algorithmic trading, multi-agent orchestration, MCP protocol, quantitative trading
+**Keywords**: financial agents, algorithmic trading, multi-agent orchestration, MCP protocol, quantitative trading  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/](https://en.papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/)  
 
 ## TL;DR
 

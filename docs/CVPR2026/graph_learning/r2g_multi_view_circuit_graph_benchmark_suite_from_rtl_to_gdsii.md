@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b67b0a9e37709a8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/graph_learning/r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/graph_learning/r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/) for clean math rendering, diagrams, and cross-venue search.
+
 # R2G: A Multi-View Circuit Graph Benchmark Suite from RTL to GDSII
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08810](https://arxiv.org/abs/2604.08810)  
 **Code**: [https://github.com/ShenShan123/R2G](https://github.com/ShenShan123/R2G)  
 **Area**: Graph Learning  
-**Keywords**: circuit graph, GNN benchmark, multi-view, physical design, EDA
+**Keywords**: circuit graph, GNN benchmark, multi-view, physical design, EDA  
+**Web**: [https://en.papernotes.org/CVPR2026/graph_learning/r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/](https://en.papernotes.org/CVPR2026/graph_learning/r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/)  
 
 ## TL;DR
 

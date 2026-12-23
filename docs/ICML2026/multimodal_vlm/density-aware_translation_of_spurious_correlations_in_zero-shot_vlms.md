@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e245f17fd67de3b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Density-Aware Translation of Spurious Correlations in Zero-Shot VLMs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e245f17fd67de3b1
 **Code**: https://github.com/AfsanehEB/DAT  
 **Area**: Multimodal VLM  
 **Keywords**: Zero-shot classification, Spurious correlations, CLIP anisotropy, Local density, Group robustness  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/](https://en.papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/)  
 
 ## TL;DR
 The authors observe that CLIP embeddings exhibit an anisotropic ellipsoidal distribution on the hypersphere, where spurious samples cluster near the mean. They propose DAT: estimating a local density $D_{y,a}(z)$ using a reference set for each (class, spurious attribute) group, and rescaling the original cosine similarity via $\tilde s_{y,a}(x)=s_{y,a}(x)/(D_{y,a}(z)+\varepsilon)^{\lambda}$ based on whether a sample resides in the core of the group. This significantly improves worst-group accuracy without fine-tuning, text-side modifications, or test-time spurious attribute labels.

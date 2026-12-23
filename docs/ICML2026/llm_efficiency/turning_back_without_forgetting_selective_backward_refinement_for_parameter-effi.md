@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 45db1f579cdc3e2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 45db1f579cdc3e2b
 **Code**: https://github.com/OptMN-Lab/SABER-ICML-2026/  
 **Area**: LLM Efficiency / Continual Learning / Prompt Tuning  
 **Keywords**: Continual Learning, Prompt Tuning, Backward Knowledge Transfer, Gradient Subspace, No-replay  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/](https://en.papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/)  
 
 ## TL;DR
 SABER is the first to achieve "no-replay forward and backward transfer" in prompt-based continual learning. It utilizes dual correlation criteria—gradient geometry and loss distribution—to decide whether to "go back and refine old task prompts," and restricts updates to an orthogonal subspace that does not interfere with old tasks to perform "safe refinement," allowing subsequent tasks to actively improve the accuracy of prior tasks.

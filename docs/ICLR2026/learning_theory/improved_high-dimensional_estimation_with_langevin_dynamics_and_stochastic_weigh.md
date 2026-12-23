@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 4e6335b08e426c8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved High-Dimensional Estimation with Langevin Dynamics and Stochastic Weight Averaging
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 4e6335b08e426c8b
 **Code**: TBD  
 **Area**: Learning Theory / High-Dimensional Statistical Estimation  
 **Keywords**: Langevin Dynamics, Weight Averaging, Information Exponent, Sample Complexity, Single-Index Models, Tensor PCA  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/](https://en.papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/)  
 
 ## TL;DR
 This paper proves that combining spherical Langevin dynamics with **iterative time averaging** can recover the hidden direction $\theta^\star$ of single-index models / Tensor PCA using only $n \gtrsim d^{\lceil k^\star/2 \rceil}$ samples. Noise injection plus averaging spontaneously simulates the effect of "landscape smoothing" without requiring explicit smoothing operations.

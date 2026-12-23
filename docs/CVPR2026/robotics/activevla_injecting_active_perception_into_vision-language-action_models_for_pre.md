@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b247fdd5064752b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ActiveVLA_Injecting_Active_Perception_into_Vision-Language-Action_Models_for_Precise_3D_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://ZhenyangLiu.github.io/ActiveVLA) (No open-source repository found)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLA, Active Perception, 3D Manipulation, View Selection, Virtual Zoom-in
+**Keywords**: VLA, Active Perception, 3D Manipulation, View Selection, Virtual Zoom-in  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/](https://en.papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/)  
 
 ## TL;DR
 ActiveVLA integrates "active perception" into 3D Vision-Language-Action (VLA) models: it first utilizes multi-view orthogonal projections and heatmaps to locate 3D key regions, then actively selects optimal virtual camera views around these regions and performs virtual Zoom-in to enhance resolution. This approach significantly improves success rates in scenarios involving occlusions and fine manipulations (achieving a 91.8% average on RLBench).

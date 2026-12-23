@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2199b364fe6a1353
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/less_is_more_unlocking_specialization_of_time_series_foundation_models_via_struc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/less_is_more_unlocking_specialization_of_time_series_foundation_models_via_struc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less is More: Unlocking Specialization of Time Series Foundation Models via Structured Pruning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23195](https://arxiv.org/abs/2505.23195)  
 **Code**: [Available](https://github.com/SJTU-DMTai/Prune-then-Finetune)  
 **Area**: Time Series Forecasting / Model Compression
-**Keywords**: time series foundation models, structured pruning, model specialization, fine-tuning, sparsity
+**Keywords**: time series foundation models, structured pruning, model specialization, fine-tuning, sparsity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/less_is_more_unlocking_specialization_of_time_series_foundation_models_via_struc/](https://en.papernotes.org/NeurIPS2025/time_series/less_is_more_unlocking_specialization_of_time_series_foundation_models_via_struc/)  
 
 ## TL;DR
 

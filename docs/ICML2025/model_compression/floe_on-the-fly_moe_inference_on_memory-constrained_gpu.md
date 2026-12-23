@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 09340cee4abccd54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/) for clean math rendering, diagrams, and cross-venue search.
+
 # FloE: On-the-Fly MoE Inference on Memory-constrained GPU
 
 **Conference**: ICML2025  
 **arXiv**: [2505.05950](https://arxiv.org/abs/2505.05950)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: MoE Inference, Expert Offloading, Activation Sparsity, Ultra-low-bit Quantization, Memory-constrained GPU, Inference Acceleration
+**Keywords**: MoE Inference, Expert Offloading, Activation Sparsity, Ultra-low-bit Quantization, Memory-constrained GPU, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/](https://en.papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/)  
 
 ## TL;DR
 Proposes FloE, an on-the-fly MoE inference system tailored for consumer-grade GPUs. By design of specialized intra-expert hybrid compression (contextual sparsification + ultra-low-bit quantization) and dual predictors, FloE pipelines computation and transmission. It successfully deploys Mixtral-8×7B on a single RTX 3090 with only 11GB VRAM, achieving a 48.7x speedup compared to DeepSpeed-MII with only a 4.4%--7.6% performance degradation.

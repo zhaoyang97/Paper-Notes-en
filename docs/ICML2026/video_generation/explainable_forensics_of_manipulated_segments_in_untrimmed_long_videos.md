@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 710727ebfbc79314
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explainable Forensics of Manipulated Segments in Untrimmed Long Videos
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02402](https://arxiv.org/abs/2606.02402)  
 **Code**: To be confirmed  
 **Area**: AIGC Detection / AI Security / Video Forensics  
-**Keywords**: AI-generated video detection, temporal localization, explainability, long video forensics, boundary-aware
+**Keywords**: AI-generated video detection, temporal localization, explainability, long video forensics, boundary-aware  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/](https://en.papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/)  
 
 ## TL;DR
 This paper proposes the task of **temporal localization and explainable analysis of AI-generated segments in long videos**, introducing the **large-scale TASLE dataset** and the **two-stage MSLoc baseline method**—achieving precise localization and explainable reasoning of manipulated segments in mixed real-fake videos through boundary-aware proposal generation and MLLM refinement.

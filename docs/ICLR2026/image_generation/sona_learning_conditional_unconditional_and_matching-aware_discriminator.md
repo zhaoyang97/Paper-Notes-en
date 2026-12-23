@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fcd64cc45cb903f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/) for clean math rendering, diagrams, and cross-venue search.
+
 # SONA: Learning Conditional, Unconditional, and Matching-Aware Discriminator
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lymykMnKBS](https://openreview.net/forum?id=lymykMnKBS)  
 **Code**: None  
 **Area**: Image Generation / Conditional GAN / Discriminator Design  
-**Keywords**: Conditional GAN, Discriminator, matching-aware, adaptive weighting, orthogonal projection
+**Keywords**: Conditional GAN, Discriminator, matching-aware, adaptive weighting, orthogonal projection  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/](https://en.papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/)  
 
 ## TL;DR
 SONA decomposes the conditional GAN discriminator into two mutually orthogonal projection terms: "naturalness" and "alignment." These are trained respectively using SAN loss and two types of Bradley–Terry losses, balanced by a constrained adaptive weighting mechanism. This achieves higher sample quality and better conditional alignment in both class-conditional and text-to-image tasks.

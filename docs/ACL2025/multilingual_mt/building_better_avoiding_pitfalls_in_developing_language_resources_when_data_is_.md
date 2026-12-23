@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 687fe8aeaaed7a16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/building_better_avoiding_pitfalls_in_developing_language_resources_when_data_is_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/building_better_avoiding_pitfalls_in_developing_language_resources_when_data_is_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building Better: Avoiding Pitfalls in Developing Language Resources when Data is Scarce
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.12691](https://arxiv.org/abs/2410.12691)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: low-resource languages, data annotation ethics, participatory research, language resources, NLP practices
+**Keywords**: low-resource languages, data annotation ethics, participatory research, language resources, NLP practices  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/building_better_avoiding_pitfalls_in_developing_language_resources_when_data_is_/](https://en.papernotes.org/ACL2025/multilingual_mt/building_better_avoiding_pitfalls_in_developing_language_resources_when_data_is_/)  
 
 ## TL;DR
 

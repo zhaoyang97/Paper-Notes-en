@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecaff195eb393daf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tailoring Strictly Proper Scoring Rules for Downstream Tasks: An Application to Causal Inference
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03332](https://arxiv.org/abs/2606.03332)  
 **Code**: To be confirmed (Paper name "tailored-psr", repository URL not explicitly given)  
 **Area**: Causal Inference / Probability Estimation / IPW / Strictly Proper Scoring Rule  
-**Keywords**: proper scoring rule, IPW, ATE, propensity score, canonical link
+**Keywords**: proper scoring rule, IPW, ATE, propensity score, canonical link  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/](https://en.papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/)  
 
 ## TL;DR
 This paper proposes a universal framework: by matching the local second-order curvature of the training loss $w_\ell(p)$ with the curvature of the downstream task error $w_{\text{task}}(p)$, one can derive a strictly proper scoring rule that is "geometrically aligned" with the downstream task. Applying this to IPW estimation of ATE yields a closed-form loss and a closed-form canonical activation function (solving a quartic equation), which consistently outperforms log-loss and covariate balancing baselines on IHDP, Jobs, Kang-Schafer, and ACIC 2017.

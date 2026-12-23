@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cf4f5fcd7ecede7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/permllm_learnable_channel_permutation_for_nm_sparse_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/permllm_learnable_channel_permutation_for_nm_sparse_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PermLLM: Learnable Channel Permutation for N:M Sparse Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10136](https://arxiv.org/abs/2510.10136)  
 **Code**: [GitHub](https://github.com/lanchengzou/PermLLM)  
 **Area**: Model Compression
-**Keywords**: N:M sparsity, channel permutation, model pruning, LLM compression, Sinkhorn normalization
+**Keywords**: N:M sparsity, channel permutation, model pruning, LLM compression, Sinkhorn normalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/permllm_learnable_channel_permutation_for_nm_sparse_large_language_models/](https://en.papernotes.org/NeurIPS2025/model_compression/permllm_learnable_channel_permutation_for_nm_sparse_large_language_models/)  
 
 ## TL;DR
 

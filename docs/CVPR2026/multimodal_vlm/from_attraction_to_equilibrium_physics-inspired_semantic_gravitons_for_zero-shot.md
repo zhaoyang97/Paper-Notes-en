@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9da9974f24291ab6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_attraction_to_equilibrium_physics-inspired_semantic_gravitons_for_zero-shot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_attraction_to_equilibrium_physics-inspired_semantic_gravitons_for_zero-shot/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Attraction to Equilibrium: Physics-Inspired Semantic Gravitons for Zero-Shot Anomaly Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9da9974f24291ab6
 **Code**: None  
 **Area**: Multi-modal VLM / Zero-Shot Anomaly Detection  
 **Keywords**: Zero-Shot Anomaly Detection, CLIP, Physics-inspired, Potential Field Alignment, Semantic Gravitons  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/from_attraction_to_equilibrium_physics-inspired_semantic_gravitons_for_zero-shot/](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_attraction_to_equilibrium_physics-inspired_semantic_gravitons_for_zero-shot/)  
 
 ## TL;DR
 SGNet remodels CLIP's vision-text cross-modal alignment as a physical process of "energy potential field reaching equilibrium." It introduces a set of learnable "semantic gravitons" as dynamic intermediaries between vision and text, pulling the two modalities to stable localized semantic equilibrium points through attraction and equilibrium forces, achieving SOTA in zero-shot anomaly detection across 10 industrial/medical benchmarks.

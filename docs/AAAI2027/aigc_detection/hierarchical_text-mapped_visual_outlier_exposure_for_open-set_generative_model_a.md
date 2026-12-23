@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: 6d51a25b12d01c21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/aigc_detection/hierarchical_text-mapped_visual_outlier_exposure_for_open-set_generative_model_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/aigc_detection/hierarchical_text-mapped_visual_outlier_exposure_for_open-set_generative_model_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Text-mapped Visual Outlier Exposure for Open-Set Generative Model Attribution
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.05358](https://arxiv.org/abs/2612.05358)  
 **Area**: AIGC Detection  
 **Keywords**: open-set attribution, generative fingerprints, outlier exposure, cross-modal alignment  
+**Web**: [https://en.papernotes.org/AAAI2027/aigc_detection/hierarchical_text-mapped_visual_outlier_exposure_for_open-set_generative_model_a/](https://en.papernotes.org/AAAI2027/aigc_detection/hierarchical_text-mapped_visual_outlier_exposure_for_open-set_generative_model_a/)  
 
 ## TL;DR
 

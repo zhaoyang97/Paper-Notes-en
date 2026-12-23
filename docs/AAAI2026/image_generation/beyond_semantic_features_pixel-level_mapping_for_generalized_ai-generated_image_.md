@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13a94ef7ee1f7cca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/beyond_semantic_features_pixel-level_mapping_for_generalized_ai-generated_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/beyond_semantic_features_pixel-level_mapping_for_generalized_ai-generated_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Semantic Features: Pixel-Level Mapping for Generalized AI-Generated Image Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.17350](https://arxiv.org/abs/2512.17350)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: AI-generated image detection, pixel-level mapping, semantic bias, high-frequency artifacts, cross-model generalization
+**Keywords**: AI-generated image detection, pixel-level mapping, semantic bias, high-frequency artifacts, cross-model generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/beyond_semantic_features_pixel-level_mapping_for_generalized_ai-generated_image_/](https://en.papernotes.org/AAAI2026/image_generation/beyond_semantic_features_pixel-level_mapping_for_generalized_ai-generated_image_/)  
 
 ## TL;DR
 

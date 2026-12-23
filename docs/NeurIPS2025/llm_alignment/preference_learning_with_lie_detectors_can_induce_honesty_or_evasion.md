@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b471dd643d87d5f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Learning with Lie Detectors can Induce Honesty or Evasion
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: b471dd643d87d5f8
 **Authors**: Chris Cundy (FAR.AI), Adam Gleave (FAR.AI)
 **Code**: [GitHub](https://github.com/AlignmentResearch/deception-evasion-honesty)  
 **Area**: LLM Alignment
-**Keywords**: LLM deception detection, preference learning, lie detector, scalable oversight, GRPO, DPO, AI safety
+**Keywords**: LLM deception detection, preference learning, lie detector, scalable oversight, GRPO, DPO, AI safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/](https://en.papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/)  
 
 ## TL;DR
 

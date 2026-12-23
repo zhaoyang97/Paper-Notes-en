@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 885fbd040527323f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # NoOVD: Novel Category Discovery and Embedding for Open-Vocabulary Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21069](https://arxiv.org/abs/2603.21069)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Open-vocabulary object detection, Novel category discovery, Self-distillation, K-FPN, Frozen VLM
+**Keywords**: Open-vocabulary object detection, Novel category discovery, Self-distillation, K-FPN, Frozen VLM  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/](https://en.papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/)  
 
 ## TL;DR
 The NoOVD framework is proposed to discover potential novel category objects during frozen VLM-based OVD training by preserving CLIP knowledge with a parameter-free K-FPN. It embeds novel category knowledge into the detector via self-distillation and enhances the recall of novel categories during inference using R-RPN, achieving SOTA results on OV-LVIS, OV-COCO, and Objects365.

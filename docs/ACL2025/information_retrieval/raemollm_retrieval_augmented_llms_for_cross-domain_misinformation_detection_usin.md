@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed1f32dc541ee29a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/raemollm_retrieval_augmented_llms_for_cross-domain_misinformation_detection_usin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/raemollm_retrieval_augmented_llms_for_cross-domain_misinformation_detection_usin/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAEmoLLM: Retrieval Augmented LLMs for Cross-Domain Misinformation Detection Using In-Context Learning Based on Emotional Information
 
 **Conference**: ACL2025  
 **arXiv**: [2406.11093](https://arxiv.org/abs/2406.11093)  
 **Code**: [lzw108/RAEmoLLM](https://github.com/lzw108/RAEmoLLM)  
 **Area**: Information Retrieval  
-**Keywords**: Cross-Domain Misinformation Detection, Retrieval-Augmented Generation, Emotional Information, In-Context Learning, Few-Shot Learning
+**Keywords**: Cross-Domain Misinformation Detection, Retrieval-Augmented Generation, Emotional Information, In-Context Learning, Few-Shot Learning  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/raemollm_retrieval_augmented_llms_for_cross-domain_misinformation_detection_usin/](https://en.papernotes.org/ACL2025/information_retrieval/raemollm_retrieval_augmented_llms_for_cross-domain_misinformation_detection_usin/)  
 
 ## TL;DR
 

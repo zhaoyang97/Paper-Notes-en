@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 08de1d7fe444315c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closed-loop Long-horizon Robotic Planning via Equilibrium Sequence Modeling
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 08de1d7fe444315c
 **Code**: [https://github.com/Singularity0104/equilibrium-planner](https://github.com/Singularity0104/equilibrium-planner)  
 **Area**: Robotics  
 **Keywords**: Robot Planning, Self-Refinement, Deep Equilibrium Models, Long-Horizon Planning, Inference-time Computation  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/](https://en.papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/)  
 
 ## TL;DR
 Models the self-refinement planning process of LLMs as a fixed-point problem (deep equilibrium model) to achieve end-to-end supervised training via implicit differentiation without additional verifiers or RL, and designs nested equilibrium solvers for closed-loop, long-horizon robot planning.

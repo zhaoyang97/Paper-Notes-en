@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e567a82d71b59dba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/) for clean math rendering, diagrams, and cross-venue search.
+
 # CMPhysBench: A Benchmark for Evaluating Large Language Models in Condensed Matter Physics
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e567a82d71b59dba
 **Code**: [https://github.com/CMPhysBench/CMPhysBench](https://github.com/CMPhysBench/CMPhysBench)  
 **Area**: LLM Evaluation / Scientific Reasoning Benchmark  
 **Keywords**: Condensed matter physics, calculation benchmark, SEED metric, expression edit distance, physical reasoning evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/](https://en.papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/)  
 
 ## TL;DR
 The authors propose CMPhysBench—a benchmark of 520 graduate-level open-ended calculation problems in condensed matter physics. Accompanied by the tree-edit-distance-driven SEED metric for fine-grained partial scoring, it reveals that even the strongest Grok-4 achieves only 36 SEED / 29% accuracy, exposing a significant capability gap for LLMs in frontier physics.

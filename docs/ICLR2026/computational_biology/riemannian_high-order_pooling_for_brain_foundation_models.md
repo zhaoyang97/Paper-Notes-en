@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9099aae6c19e35d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian High-Order Pooling for Brain Foundation Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=66h1sCMm7F](https://openreview.net/forum?id=66h1sCMm7F)  
 **Code**: https://github.com/ChenHu-ML/RHOP  
 **Area**: Brain Signal Foundation Models / EEG Decoding / Riemannian Geometry / Second-Order Pooling  
-**Keywords**: EEG Foundation Models, SPD Manifold, Quotient Gaussian Embedding, Riemannian Gaussian, Global Covariance Pooling
+**Keywords**: EEG Foundation Models, SPD Manifold, Quotient Gaussian Embedding, Riemannian Gaussian, Global Covariance Pooling  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/](https://en.papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/)  
 
 ## TL;DR
 To address the issue of EEG foundation models typically relying on a single CLS token and discarding spatio-temporal second-order statistics, this paper proposes RHOP, a plug-and-play Riemannian High-Order Pooling head. Each token is encoded as a scale-invariant quotient Gaussian and embedded into the SPD manifold, then aggregated across tokens using Riemannian Gaussians (Fréchet mean + tangent space covariance). Finally, the sparse inverse covariance is concatenated with the CLS token for classification. RHOP consistently improves performance across 4 EEG benchmarks and 3 training paradigms with only a few thousand parameters.

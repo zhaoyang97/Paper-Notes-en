@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 85af25d7ae250ead
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/clivis_unleashing_cognitive_map_through_linguistic-visual_synergy_for_embodied_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/clivis_unleashing_cognitive_map_through_linguistic-visual_synergy_for_embodied_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLiViS: Unleashing Cognitive Map through Linguistic-Visual Synergy for Embodied Visual Reasoning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 85af25d7ae250ead
 **Code**: https://github.com/Teacher-Tom/CLiViS  
 **Area**: Embodied Visual Reasoning / Agent  
 **Keywords**: Embodied Visual Reasoning, LLM-VLM Synergy, Cognitive Map, Egocentric Video, Training-free Framework  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/clivis_unleashing_cognitive_map_through_linguistic-visual_synergy_for_embodied_v/](https://en.papernotes.org/CVPR2026/vlm_reasoning/clivis_unleashing_cognitive_map_through_linguistic-visual_synergy_for_embodied_v/)  
 
 ## TL;DR
 CLiViS decomposes egocentric video question answering into a training-free loop where the "LLM acts as a planner and the VLM acts as a perceptual executor." Together, they maintain a **dynamic cognitive map** (navigation graph + relationship graph) that evolves during reasoning. This bridges fine-grained perception and high-level reasoning through structured scene representations, achieving SOTA results on OpenEQA, EgoTempo, and EgoSchema benchmarks.

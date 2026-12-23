@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d98e605ba44661b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/animateanymesh_a_feedforward_4d_foundation_model_for_textdri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/animateanymesh_a_feedforward_4d_foundation_model_for_textdri/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnimateAnyMesh: A Feed-Forward 4D Foundation Model for Text-Driven Universal Mesh Animation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.09982](https://arxiv.org/abs/2506.09982)  
 **Code**: [Project Page](https://animateanymesh.github.io/AnimateAnyMesh/) (available; code, data, and models promised to be open-sourced)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D Generation, Text-Driven Animation, Dynamic Mesh, VAE, Rectified Flow
+**Keywords**: 4D Generation, Text-Driven Animation, Dynamic Mesh, VAE, Rectified Flow  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/animateanymesh_a_feedforward_4d_foundation_model_for_textdri/](https://en.papernotes.org/ICCV2025/3d_generation/animateanymesh_a_feedforward_4d_foundation_model_for_textdri/)  
 
 ## TL;DR
 This paper proposes AnimateAnyMesh, the first feed-forward text-driven universal mesh animation framework. It introduces DyMeshVAE to decompose dynamic meshes into initial positions and relative trajectories, compressing them into a latent space. A Rectified Flow-based MMDiT model then learns the trajectory distribution conditioned on text. Trained on the 4M+ DyMesh dataset, the framework generates high-quality animations for meshes of arbitrary topology within 6 seconds, comprehensively outperforming DG4D, L4GM, and Animate3D.

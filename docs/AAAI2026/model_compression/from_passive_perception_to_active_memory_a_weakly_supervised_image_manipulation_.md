@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19ce48658d5c010a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Passive Perception to Active Memory: A Weakly Supervised Image Manipulation Localization Framework Driven by Coarse-Grained Annotations
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.20359](https://arxiv.org/abs/2511.20359)  
 **Code**: [https://github.com/vpsg-research/BoxPromtIML](https://github.com/vpsg-research/BoxPromtIML)  
 **Area**: Robotics
-**Keywords**: Image Manipulation Localization, Weak Supervision, Knowledge Distillation, Memory Guidance, SAM
+**Keywords**: Image Manipulation Localization, Weak Supervision, Knowledge Distillation, Memory Guidance, SAM  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/](https://en.papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/)  
 
 ## TL;DR
 This paper proposes BoxPromptIML, a weakly supervised image manipulation localization (IML) framework based on coarse-grained bounding box annotations. It leverages a frozen SAM teacher model to convert rough bounding boxes into high-quality pseudo-masks, and trains a lightweight student model via a memory-guided gated fusion module (MGFM), achieving performance comparable to or surpassing fully supervised methods with an annotation cost of only 7 seconds per image.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57f327b0932a13a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/object-centric_refinement_for_enhanced_zero-shot_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/object-centric_refinement_for_enhanced_zero-shot_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-Centric Refinement for Enhanced Zero-Shot Segmentation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oeWqDrTb38](https://openreview.net/forum?id=oeWqDrTb38)  
 **Code**: https://github.com/confupload/OC-ZSS  
 **Area**: Semantic Segmentation / Zero-Shot Segmentation / Vision-Language Models  
-**Keywords**: Zero-Shot Segmentation, CLIP, Object-Centric Representation, Self-Supervised Prompting, Cross-Attention Refinement
+**Keywords**: Zero-Shot Segmentation, CLIP, Object-Centric Representation, Self-Supervised Prompting, Cross-Attention Refinement  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/object-centric_refinement_for_enhanced_zero-shot_segmentation/](https://en.papernotes.org/ICLR2026/segmentation/object-centric_refinement_for_enhanced_zero-shot_segmentation/)  
 
 ## TL;DR
 Aiming at the limitation where CLIP patch features "lack object structure and are difficult to cluster into coherent semantic regions," OC-ZSS injects "object prompts" guided by DINO clustering into the frozen CLIP encoder. It then iteratively refines patch features into object-centric representations using two-stage Object Refinement Attention (ORA) coupled with multi-scale granularity attention, achieving SOTA across inductive, transductive, and cross-domain zero-shot segmentation settings.

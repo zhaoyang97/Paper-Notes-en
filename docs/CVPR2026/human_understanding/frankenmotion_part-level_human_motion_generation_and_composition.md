@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 67607d8ec824ff43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # FrankenMotion: Part-level Human Motion Generation and Composition
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 67607d8ec824ff43
 **Code**: https://coral79.github.io/frankenmotion/ (Project page; code and data to be open-sourced after publication)  
 **Area**: Human Understanding / Human Motion Generation  
 **Keywords**: Human motion generation, part-level control, spatio-temporal composition, diffusion models, LLM annotation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/](https://en.papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/)  
 
 ## TL;DR
 Addressing the limitation where text-to-human motion generation only allows sequence or action-level control but lacks control over individual body parts, this paper first utilizes an LLM agent (FrankenAgent) to automatically label existing mocap datasets into a three-level, temporally aligned fine-grained dataset named FrankenStein (Sequence / Atomic Action / Body Part). Subsequently, a diffusion-based model called FrankenMotion is trained, driven by per-frame text prompts for each body part, enabling the composition of complex motions not seen during training (e.g., "raising the left arm while sitting").

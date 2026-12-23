@@ -14,13 +14,17 @@ content_hash: d1397016be5a913c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning the 4D World through Point Trajectory Forecasting
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.28594](https://arxiv.org/abs/2610.28594)  
 **OpenReview**: [https://openreview.net/forum?id=bzRZfhhWFl](https://openreview.net/forum?id=bzRZfhhWFl)  
 **Area**: Video Generation  
-**Keywords**: 4D world model, multi-view video forecasting, 3D point trajectory forecasting, robot manipulation
+**Keywords**: 4D world model, multi-view video forecasting, 3D point trajectory forecasting, robot manipulation  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/](https://en.papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/)  
 
 ## TL;DR
 This paper introduces Video-Point Model (VPM), a camera-conditioned multi-view world model that jointly forecasts future videos from arbitrary viewpoints and persistent 3D trajectories of scene points, accompanied by VPM-Data and VP-WorldBench; explicit 3D point-motion supervision improves video fidelity, cross-view geometric consistency, and robot manipulation success across simulated and real-world benchmarks.

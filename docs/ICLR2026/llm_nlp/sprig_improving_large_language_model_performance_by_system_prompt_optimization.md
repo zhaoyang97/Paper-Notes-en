@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 662fcf02bb50f578
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPRIG: Improving Large Language Model Performance by System Prompt Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VdVV24KSWK](https://openreview.net/forum?id=VdVV24KSWK)  
 **Code**: https://github.com/orange0629/prompting  
 **Area**: NLP Understanding / Prompt Optimization  
-**Keywords**: System Prompt, Genetic Algorithm, Prompt Optimization, Reward Model, Generalization
+**Keywords**: System Prompt, Genetic Algorithm, Prompt Optimization, Reward Model, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/](https://en.papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/)  
 
 ## TL;DR
 SPRIG utilizes an "edit-based genetic algorithm + proxy reward model" to automatically assemble a **task-agnostic system prompt**. A single system prompt's average improvement across 47 task categories matches "task-specific prompts optimized individually for each task," while the combination of both further achieves new SOTA results and transfers across model families and languages.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ebac41ee4c8341e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17312](https://arxiv.org/abs/2603.17312)  
 **Code**: [HuggingFace](https://huggingface.co/)  
 **Area**: Robotics  
-**Keywords**: Task Progress Estimation, Embodied AI, Recurrent Reasoning, Chain-of-Thought, Reinforcement Learning
+**Keywords**: Task Progress Estimation, Embodied AI, Recurrent Reasoning, Chain-of-Thought, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/](https://en.papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/)  
 
 ## TL;DR
 Ours proposes R²VLM, which processes local video segments step-by-step through a recurrent reasoning framework and maintains a dynamically updated CoT to record task decomposition and completion status. Combined with multi-dimensional RL rewards, it achieves SOTA in long-horizon embodied task progress estimation and supports downstream applications such as policy learning, reward modeling, and active assistance.

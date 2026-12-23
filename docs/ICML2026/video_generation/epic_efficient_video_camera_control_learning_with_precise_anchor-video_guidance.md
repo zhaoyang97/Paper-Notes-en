@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c36fc4c24ee38665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # EPiC: Efficient Video Camera Control Learning with Precise Anchor-Video Guidance
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.21876](https://arxiv.org/abs/2505.21876)  
 **Code**: https://zunwang1.github.io/Epic (Project Page)  
 **Area**: Video Generation  
-**Keywords**: anchor video, visibility mask, Anchor-ControlNet, I2V/V2V camera control, lightweight adaptation
+**Keywords**: anchor video, visibility mask, Anchor-ControlNet, I2V/V2V camera control, lightweight adaptation  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/](https://en.papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/)  
 
 ## TL;DR
 EPiC utilizes a "first-frame visibility mask" approach to construct pixel-aligned anchor videos directly from arbitrary in-the-wild videos. By pairing this with Anchor-ControlNet—comprising only 26M parameters (<1% of the backbone) and operating exclusively on visible regions—Ours achieves SOTA I2V camera control precision and zero-shot generalization to V2V. This is accomplished while freezing the CogVideoX-5B-I2V backbone, using only 5K videos and 500 training steps.

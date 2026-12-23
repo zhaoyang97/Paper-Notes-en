@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1eba1136c1f22c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/) for clean math rendering, diagrams, and cross-venue search.
+
 # Process-Level Trajectory Evaluation for Environment Configuration in Software Engineering Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q8qgloDKUO](https://openreview.net/forum?id=Q8qgloDKUO)  
 **Code**: https://github.com/TencentYoutuResearch/EnConda-Bench  
 **Area**: Code Intelligence / SWE Agent / Evaluation Benchmark  
-**Keywords**: Environment Configuration, Process-level Evaluation, Software Engineering Agents, README Error Injection, Automated Data Construction
+**Keywords**: Environment Configuration, Process-level Evaluation, Software Engineering Agents, README Error Injection, Automated Data Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/](https://en.papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/)  
 
 ## TL;DR
 Addressing the most fundamental yet failure-prone stage of "environment setup" for SWE agents, this paper proposes EnConda-Bench. By injecting six types of real-world errors into originally correct README files to automatically generate tasks, it decomposes the traditional black-box evaluation—which only checks "final build/test success"—into a process-level diagnosis of **Planning, Perception, Feedback, and Execution**. The study reveals that the inability to translate correct error detection into valid fixes is the current performance bottleneck.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8797e6a2423dc1d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELBA-Bench: An Efficient Learning Backdoor Attacks Benchmark for Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 8797e6a2423dc1d4
 **Code**: Not publicly available (universal toolbox provided)  
 **Area**: AI Safety / Backdoor Attack  
 **Keywords**: Backdoor Attack, LLM Security, Benchmark, PEFT Attack, In-Context Learning Attack  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/](https://en.papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/)  
 
 ## TL;DR
 

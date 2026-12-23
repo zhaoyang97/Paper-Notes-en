@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37e530f3a2c45ed4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaSM: Layer-wise Scaling Mechanism for Defending Pop-up Attack on GUI Agents
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_LaSM_Layer-wise_Scaling_Mechanism_for_Defending_Pop-up_Attack_on_GUI_CVPR_2026_paper.html)  
 **Code**: https://github.com/YANGTUOMAO/LaSM  
 **Area**: Safety  
-**Keywords**: GUI Agent, Pop-up Injection Attack, Attention Alignment, Layer-wise Scaling, Training-free Defense
+**Keywords**: GUI Agent, Pop-up Injection Attack, Attention Alignment, Layer-wise Scaling, Training-free Defense  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/](https://en.papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/)  
 
 ## TL;DR
 Through a systematic analysis of how pop-up injection attacks distort the layer-wise attention of GUI Agents, the authors found that deep-layer attention diverges significantly between "correct" and "incorrect" samples. They propose LaSM—a training-free, plug-and-play layer-wise scaling mechanism that amplifies attention and MLP weights specifically in middle semantic layers. This mechanism improves the defense success rate (DSR) of Qwen2-VL-7B from approximately 19% to over 66% under pop-up attacks, with minimal impact on normal task performance.

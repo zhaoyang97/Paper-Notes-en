@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efd3bbcc232de78e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity Explains Inference Scaling Laws: Through a Case Study of Minimum Bayes Risk Decoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.15021](https://arxiv.org/abs/2410.15021)  
 **Code**: [https://github.com/naist-nlp/mbr-bias-diversity](https://github.com/naist-nlp/mbr-bias-diversity)  
 **Area**: LLM Pre-training  
-**Keywords**: MBR Decoding, Bias-Diversity Decomposition, Inference Scaling Laws, Ensemble Learning, information theory
+**Keywords**: MBR Decoding, Bias-Diversity Decomposition, Inference Scaling Laws, Ensemble Learning, information theory  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/](https://en.papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/)  
 
 ## TL;DR
 Reinterprets MBR decoding from the theoretical perspective of bias-diversity decomposition: estimation error $MSE = Bias - Diversity$, indicating that increasing diversity (the diversity of pseudo-references) is the key to improving MBR performance. It further extends this to general inference methods through information theory, revealing that diversity is the theoretical root of the inference scaling law (improving performance by increasing samples yields diminishing returns), and empirically validates this on machine translation, summarization, and image captioning tasks.

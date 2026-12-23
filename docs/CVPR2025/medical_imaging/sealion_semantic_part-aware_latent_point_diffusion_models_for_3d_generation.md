@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fed3c7e268914506
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/sealion_semantic_part-aware_latent_point_diffusion_models_for_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/sealion_semantic_part-aware_latent_point_diffusion_models_for_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeaLion: Semantic Part-Aware Latent Point Diffusion Models for 3D Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.17721](https://arxiv.org/abs/2505.17721)  
 **Code**: [https://github.com/Dekai21/SeaLion](https://github.com/Dekai21/SeaLion)  
 **Area**: Medical Images  
-**Keywords**: point cloud generation, diffusion models, semantic segmentation, part-aware, latent space
+**Keywords**: point cloud generation, diffusion models, semantic segmentation, part-aware, latent space  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/sealion_semantic_part-aware_latent_point_diffusion_models_for_3d_generation/](https://en.papernotes.org/CVPR2025/medical_imaging/sealion_semantic_part-aware_latent_point_diffusion_models_for_3d_generation/)  
 
 ## TL;DR
 

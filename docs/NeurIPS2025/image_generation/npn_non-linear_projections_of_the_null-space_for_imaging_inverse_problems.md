@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ff222330db139e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # NPN: Non-Linear Projections of the Null-Space for Imaging Inverse Problems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.01608](https://arxiv.org/abs/2510.01608)  
 **Code**: [GitHub](https://github.com/yromariogh/NPN)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Null-space projection, imaging inverse problems, regularization, plug-and-play methods, compressed sensing
+**Keywords**: Null-space projection, imaging inverse problems, regularization, plug-and-play methods, compressed sensing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/](https://en.papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/)  
 
 ## TL;DR
 This paper proposes Non-linear Projections of the Null-space (NPN)—a novel regularization strategy that trains a neural network to predict, directly from measurements, the projection coefficients of the ground-truth signal onto a low-dimensional subspace of the sensing matrix's null space. These coefficients serve as prior constraints on "invisible features" and can be flexibly integrated into diverse reconstruction frameworks including PnP, unrolled networks, DIP, and diffusion models. Convergence acceleration within the PnP framework is established theoretically.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 159adb0372467fc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReconDreamer: Crafting World Models for Driving Scene Reconstruction via Online Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19548](https://arxiv.org/abs/2411.19548)  
 **Code**: [https://recondreamer.github.io](https://recondreamer.github.io)  
 **Area**: Autonomous Driving / Scene Reconstruction / World Models  
-**Keywords**: Driving Scene Reconstruction, World Models, 3D Gaussian Splatting, Online Restoration, Novel Trajectory Rendering
+**Keywords**: Driving Scene Reconstruction, World Models, 3D Gaussian Splatting, Online Restoration, Novel Trajectory Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/](https://en.papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/)  
 
 ## TL;DR
 

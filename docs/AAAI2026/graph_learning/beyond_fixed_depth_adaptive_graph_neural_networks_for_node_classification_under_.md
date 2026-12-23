@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd684d6d23568138
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Fixed Depth: Adaptive Graph Neural Networks for Node Classification Under Varying Homophily
 
 **Conference**: AAAI2026
 **arXiv**: [2511.06608](https://arxiv.org/abs/2511.06608)  
 **Code**: To be confirmed  
 **Area**: Graph Learning
-**Keywords**: GNN, adaptive depth, heterophily, node classification, homophily
+**Keywords**: GNN, adaptive depth, heterophily, node classification, homophily  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/](https://en.papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/)  
 
 ## TL;DR
 This paper proposes AD-GNN, which theoretically analyzes node-level homophily/heterophily characteristics and adaptively assigns different aggregation depths to individual nodes, enabling unified handling of node classification on both homophilic and heterophilic graphs within a single framework.

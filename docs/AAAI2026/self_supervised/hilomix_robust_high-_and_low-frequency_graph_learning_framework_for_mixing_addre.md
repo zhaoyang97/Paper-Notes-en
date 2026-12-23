@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b48704d2d55d3f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiLoMix: Robust High- and Low-Frequency Graph Learning Framework for Mixing Address Association
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.07759](https://arxiv.org/abs/2511.07759)  
 **Code**: None  
 **Area**: Self-Supervised  
-**Keywords**: Graph Neural Networks, Blockchain Analysis, Frequency-Aware Contrastive Learning, Label Noise, Tornado Cash
+**Keywords**: Graph Neural Networks, Blockchain Analysis, Frequency-Aware Contrastive Learning, Label Noise, Tornado Cash  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/](https://en.papernotes.org/AAAI2026/self_supervised/hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/)  
 
 ## TL;DR
 

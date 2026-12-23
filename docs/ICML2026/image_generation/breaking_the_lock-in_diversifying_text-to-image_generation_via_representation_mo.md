@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b729238dd81c32c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 1b729238dd81c32c
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Text-to-image diversity, representation modulation, DC component, flow matching, training-free  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/](https://en.papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/)  
 
 ## TL;DR
 The authors discover that Transformer-based text-to-image models cause the "zero-frequency spatial mean (DC component)" to rapidly align across different random seeds during the early stages of denoising, prematurely locking the global layout. Consequently, they propose DAVE—a lightweight attenuation of the DC component in intermediate representations during early generation stages. This approach unlocks sample diversity for the same prompt with almost zero overhead while maintaining image quality and text-image alignment.

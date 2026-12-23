@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 51c1929277df7754
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/sheaf_graph_neural_networks_via_pac-bayes_spectral_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/sheaf_graph_neural_networks_via_pac-bayes_spectral_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sheaf Graph Neural Networks via PAC-Bayes Spectral Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.00357](https://arxiv.org/abs/2508.00357)  
 **Code**: [GitHub](https://github.com/ChoiYoonHyuk/SGPC)  
 **Area**: Graph Learning / Graph Neural Networks
-**Keywords**: Sheaf Neural Networks, PAC-Bayes, Spectral Optimization, Heterophilic Graphs, Optimal Transport, Semi-supervised Node Classification
+**Keywords**: Sheaf Neural Networks, PAC-Bayes, Spectral Optimization, Heterophilic Graphs, Optimal Transport, Semi-supervised Node Classification  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/sheaf_graph_neural_networks_via_pac-bayes_spectral_optimization/](https://en.papernotes.org/AAAI2026/graph_learning/sheaf_graph_neural_networks_via_pac-bayes_spectral_optimization/)  
 
 ## TL;DR
 

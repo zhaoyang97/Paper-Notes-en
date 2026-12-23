@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: bb5e5e6aff5286eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/) for clean math rendering, diagrams, and cross-venue search.
+
 # Magic Insert: Style-Aware Drag-and-Drop
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: bb5e5e6aff5286eb
 - **Code**: [MagicInsert.github.io](https://MagicInsert.github.io)
 - **Area**: Other
 - **Keywords**: style-aware personalization, object insertion, drag-and-drop editing, LoRA, Bootstrap Domain Adaptation, diffusion models
+- **Web**: [https://en.papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/](https://en.papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/)
 
 ## TL;DR
 

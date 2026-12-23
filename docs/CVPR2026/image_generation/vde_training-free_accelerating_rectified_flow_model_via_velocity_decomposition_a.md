@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a523b340bbfcd8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # VDE: Training-Free Accelerating Rectified Flow Model via Velocity Decomposition and Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.23381](https://arxiv.org/abs/2305.23381)  
 **Code**: https://github.com/Tan-Junwen/VDE  
 **Area**: Diffusion Models / Generation Acceleration  
-**Keywords**: Rectified Flow, Training-Free Acceleration, Velocity Decomposition, Cache Mismatch, Input-Adaptive Estimation
+**Keywords**: Rectified Flow, Training-Free Acceleration, Velocity Decomposition, Cache Mismatch, Input-Adaptive Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/](https://en.papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/)  
 
 ## TL;DR
 To address slow sampling in Rectified Flow (RF) models, this paper proposes VDE: decomposing the predicted velocity at each step into parallel and orthogonal components relative to the current input. By leveraging the observation that "scalar coefficients are approximately linear over time and orthogonal directions remain nearly constant in the short term," the method uses linear extrapolation and direction reuse to estimate velocity directly from the current input during most steps, skipping model forward passes. This achieves 2.04–3.22× speedup on FLUX/Qwen-Image/Wan2.1 with almost no quality loss (e.g., LPIPS on Qwen-Image is reduced by 52.2% compared to the strongest baseline).

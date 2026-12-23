@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 333ebdf3b5332892
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Native Audio-Visual Alignment for Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 333ebdf3b5332892
 **OpenReview**: [https://openreview.net/forum?id=teLwLWInBc](https://openreview.net/forum?id=teLwLWInBc)  
 **Code**: [https://ernie-research.github.io/NAVA](https://ernie-research.github.io/NAVA)  
 **Area**: Audio & Speech
-**Keywords**: Joint Audio-Video Generation, Native Audio-Visual Alignment, MMDiT, Timbre-in-Context Conditioning, Classifier-Free Guidance
+**Keywords**: Joint Audio-Video Generation, Native Audio-Visual Alignment, MMDiT, Timbre-in-Context Conditioning, Classifier-Free Guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/](https://en.papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/)  
 
 ## TL;DR
 Addressing the trade-offs of late-stage cross-modal alignment in dual-tower designs and semantic-synchronization entanglement in unified tri-modal models, NAVA proposes a native audio-visual alignment framework with an Align-then-Fuse MMDiT and Timbre-in-Context Conditioning, achieving state-of-the-art synchronization, visual quality, and multi-speaker timbre control with only 6.3B parameters.

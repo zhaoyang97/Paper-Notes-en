@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 490249c944ecfb05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/scaling_context_not_parameters_training_a_compact_7b_language_model_for_efficien/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/scaling_context_not_parameters_training_a_compact_7b_language_model_for_efficien/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Context, Not Parameters: Training a Compact 7B Language Model for Efficient Long-Context Processing
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.08651](https://arxiv.org/abs/2505.08651)  
 **Code**: [Available (HuggingFace)](https://huggingface.co/aws-prototyping/MegaBeam-Mistral-7B-512k)  
 **Area**: LLM Efficiency / Long Context  
-**Keywords**: long context, 7B model, 512K tokens, RoPE, Ring Attention
+**Keywords**: long context, 7B model, 512K tokens, RoPE, Ring Attention  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/scaling_context_not_parameters_training_a_compact_7b_language_model_for_efficien/](https://en.papernotes.org/ACL2025/llm_efficiency/scaling_context_not_parameters_training_a_compact_7b_language_model_for_efficien/)  
 
 ## TL;DR
 

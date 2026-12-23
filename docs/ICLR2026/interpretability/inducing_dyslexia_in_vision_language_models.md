@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ed69562ad5335928
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inducing Dyslexia in Vision Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ed69562ad5335928
 **Code**: To be confirmed (Paper states Code available via GitHub)  
 **Area**: Interpretability / Computational Neuroscience (VLM Functional Localization and Ablation)  
 **Keywords**: Visual Word Form Area (VWFA), functional localization, unit ablation, dyslexia modeling, Qwen2-VL, computational modeling of brain diseases  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/](https://en.papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/)  
 
 ## TL;DR
 By "functionally localizing" units with visual word form selectivity in Vision-Language Models and ablating them, the authors reproduce core features of human dyslexia (selective reading deficits + phonological-leaning impairments) without damaging general visual and reasoning abilities, proving these units predict real human VWFA fMRI responses.

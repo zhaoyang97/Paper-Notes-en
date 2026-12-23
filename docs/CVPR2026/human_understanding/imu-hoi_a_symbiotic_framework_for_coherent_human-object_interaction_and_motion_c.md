@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05c3352dc2d6385d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/imu-hoi_a_symbiotic_framework_for_coherent_human-object_interaction_and_motion_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/imu-hoi_a_symbiotic_framework_for_coherent_human-object_interaction_and_motion_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMU-HOI: A Symbiotic Framework for Coherent Human-Object Interaction and Motion Capture via Contact-Conscious Inertial Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_IMU-HOI_A_Symbiotic_Framework_for_Coherent_Human_Object_Interaction_and_Motion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Inertial Motion Capture  
-**Keywords**: Sparse IMUs, Human-Object Interaction, Motion Capture, Contact Gating, Inertial Fusion
+**Keywords**: Sparse IMUs, Human-Object Interaction, Motion Capture, Contact Gating, Inertial Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/imu-hoi_a_symbiotic_framework_for_coherent_human-object_interaction_and_motion_c/](https://en.papernotes.org/CVPR2026/human_understanding/imu-hoi_a_symbiotic_framework_for_coherent_human-object_interaction_and_motion_c/)  
 
 ## TL;DR
 IMU-HOI treats "hand-object contact" as a first-class probabilistic signal. Starting from sparse IMUs attached to the body (6 units) and the object (1 unit), a three-stage fusion pipeline simultaneously recovers full-body human poses and 6-DoF object trajectories, reducing object trajectory error by 44%–64% compared to strong baselines across three HOI benchmarks.

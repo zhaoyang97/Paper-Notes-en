@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c18b65d564707811
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Joint Learning Approach to Hardware Caching and Prefetching
 
 **Conference**: NeurIPS 2025 (ML for Systems Workshop)  
 **arXiv**: [2510.10862](https://arxiv.org/abs/2510.10862)  
 **Code**: None  
 **Area**: ML for Systems / Hardware Caching  
-**Keywords**: Cache replacement, prefetching, joint learning, shared representations, contrastive learning
+**Keywords**: Cache replacement, prefetching, joint learning, shared representations, contrastive learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/](https://en.papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/)  
 
 ## TL;DR
 

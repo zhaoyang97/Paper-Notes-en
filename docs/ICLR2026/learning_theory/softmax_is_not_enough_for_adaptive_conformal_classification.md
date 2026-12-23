@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 00d7de521c6e08fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Softmax is not Enough (for Adaptive Conformal Classification)
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 00d7de521c6e08fc
 **Code**: https://github.com/navidattar/Energy-Based-Conformal-Classification  
 **Area**: Learning Theory / Uncertainty Quantization / Adaptive Conformal Classification  
 **Keywords**: Adaptive Conformal Classification, Non-conformity Score, Helmholtz Free Energy, Logit Uncertainty, OOD Reliability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/](https://en.papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/)  
 
 ## TL;DR
 This paper points out that adaptive conformal classification relying solely on softmax probabilities inherits the overconfidence issues of deep classifiers. It proposes using Helmholtz free energy in the logit space for sample-level reweighting of non-conformity scores, enhancing the distinctness of prediction sets for easy, hard, and OOD inputs while maintaining conformal coverage guarantees.

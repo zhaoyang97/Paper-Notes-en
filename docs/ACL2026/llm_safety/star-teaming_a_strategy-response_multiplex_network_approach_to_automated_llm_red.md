@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 08056c6a398b7bc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/star-teaming_a_strategy-response_multiplex_network_approach_to_automated_llm_red/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/star-teaming_a_strategy-response_multiplex_network_approach_to_automated_llm_red/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAR-Teaming: A Strategy-Response Multiplex Network Approach to Automated LLM Red Teaming
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18976](https://arxiv.org/abs/2604.18976)  
 **Code**: [https://github.com/selectstar-ai/STAR-Teaming-paper](https://github.com/selectstar-ai/STAR-Teaming-paper)  
 **Area**: LLM Alignment  
-**Keywords**: Red Teaming, LLM Safety, Multiplex Network, Strategy Sampling, Jailbreak Attacks
+**Keywords**: Red Teaming, LLM Safety, Multiplex Network, Strategy Sampling, Jailbreak Attacks  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/star-teaming_a_strategy-response_multiplex_network_approach_to_automated_llm_red/](https://en.papernotes.org/ACL2026/llm_safety/star-teaming_a_strategy-response_multiplex_network_approach_to_automated_llm_red/)  
 
 ## TL;DR
 This paper proposes STAR-Teaming, an automated red teaming framework based on a strategy-response multiplex network. By modeling attack strategy selection as a probabilistic optimization of an inverse Ising problem, it achieves a 74.5% average attack success rate on HarmBench, surpassing the strongest baseline by 13.5% while significantly reducing computational overhead.

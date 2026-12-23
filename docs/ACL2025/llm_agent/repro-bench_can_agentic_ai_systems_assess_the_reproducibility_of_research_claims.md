@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 37bd901a1d5bc858
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_research_claims/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_research_claims/) for clean math rendering, diagrams, and cross-venue search.
+
 # REPRO-Bench: Can Agentic AI Systems Assess the Reproducibility of Social Science Research?
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM Agents  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_research_claims/](https://en.papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_research_claims/)  
 
 ## TL;DR
 

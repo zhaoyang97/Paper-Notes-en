@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6f9084d4934f409
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AniGS: Animatable Gaussian Avatar from a Single Image with Inconsistent Gaussian Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02684](https://arxiv.org/abs/2412.02684)  
 **Code**: [https://lingtengqiu.github.io/2024/AniGS/](https://lingtengqiu.github.io/2024/AniGS/)  
 **Area**: Human Understanding  
-**Keywords**: 3D Human Reconstruction, Gaussian Splatting, Single-image Generation, Video Diffusion, 4DGS
+**Keywords**: 3D Human Reconstruction, Gaussian Splatting, Single-image Generation, Video Diffusion, 4DGS  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/](https://en.papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/)  
 
 ## TL;DR
 Generates an animatable 3D human from a single image. It first employs adapted CogVideo to generate multi-view canonical pose images (including normals), then models multi-view inconsistency as temporal changes in 4DGS to extract a consistent canonical-space Gaussian model, and finally drives animation via SMPL-X skinning.

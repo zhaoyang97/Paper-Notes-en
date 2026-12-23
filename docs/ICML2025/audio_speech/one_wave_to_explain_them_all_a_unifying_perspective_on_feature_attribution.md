@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 87233fb147512f3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/one_wave_to_explain_them_all_a_unifying_perspective_on_feature_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/one_wave_to_explain_them_all_a_unifying_perspective_on_feature_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Wave To Explain Them All: A Unifying Perspective On Feature Attribution
 
 **Conference**: ICML2025  
 **arXiv**: [2410.01482](https://arxiv.org/abs/2410.01482)  
 **Code**: [Project Page](https://gabrielkasmi.github.io/wam/)  
 **Area**: Audio & Speech  
-**Keywords**: Wavelet Transform, Feature Attribution, Explainable AI, Multimodal, SmoothGrad, Integrated Gradients
+**Keywords**: Wavelet Transform, Feature Attribution, Explainable AI, Multimodal, SmoothGrad, Integrated Gradients  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/one_wave_to_explain_them_all_a_unifying_perspective_on_feature_attribution/](https://en.papernotes.org/ICML2025/audio_speech/one_wave_to_explain_them_all_a_unifying_perspective_on_feature_attribution/)  
 
 ## TL;DR
 

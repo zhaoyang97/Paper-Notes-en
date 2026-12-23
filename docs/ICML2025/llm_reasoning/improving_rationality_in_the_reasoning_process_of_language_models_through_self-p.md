@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a44ca905f72081a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Rationality in the Reasoning Process of Language Models through Self-playing Game
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.22920](https://arxiv.org/abs/2506.22920)  
 **Code**: Yes (mentioned as open-sourced in the paper)  
 **Area**: LLM Reasoning  
-**Keywords**: Self-play, Reasoning Rationality, Critic-Discernment Game, Reinforcement Learning, Self-correction
+**Keywords**: Self-play, Reasoning Rationality, Critic-Discernment Game, Reinforcement Learning, Self-correction  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/](https://en.papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/)  
 
 ## TL;DR
 This paper proposes the Critic-Discernment Game (CDG), a self-playing language game where an LLM interacts with a "Helpful Critic" and a "Misleading Critic." Using Reinforced Self-Training (ReST), the three roles are jointly optimized. Without relying on human or stronger model supervision, this approach significantly enhances the LLM's rational understanding of its own reasoning process, achieving consistent improvements across four tasks: mathematical reasoning, step-by-step error detection, self-correction, and long-chain reasoning.

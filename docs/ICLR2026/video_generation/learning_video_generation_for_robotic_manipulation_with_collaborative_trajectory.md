@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 98fd1a85792ca321
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/learning_video_generation_for_robotic_manipulation_with_collaborative_trajectory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/learning_video_generation_for_robotic_manipulation_with_collaborative_trajectory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.01943](https://arxiv.org/abs/2506.01943)  
 **Code**: [Project Page](https://fuxiao0719.github.io/projects/robomaster/)  
 **Area**: Video Generation  
-**Keywords**: Video Generation, Robotic Manipulation, Collaborative Trajectory, Diffusion Models, Interaction Modeling
+**Keywords**: Video Generation, Robotic Manipulation, Collaborative Trajectory, Diffusion Models, Interaction Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/learning_video_generation_for_robotic_manipulation_with_collaborative_trajectory/](https://en.papernotes.org/ICLR2026/video_generation/learning_video_generation_for_robotic_manipulation_with_collaborative_trajectory/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e08841735cbd67d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/spatio-temporal_directed_graph_learning_for_account_takeover_fraud_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/spatio-temporal_directed_graph_learning_for_account_takeover_fraud_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatio-Temporal Directed Graph Learning for Account Takeover Fraud Detection
 
 **Conference**: NeurIPS 2025 (Workshop on New Perspective in Graph Machine Learning)  
 **arXiv**: [2509.20339](https://arxiv.org/abs/2509.20339)  
 **Code**: N/A  
 **Area**: Graph Learning / Fraud Detection  
-**Keywords**: GraphSAGE, spatio-temporal directed graph, fraud detection, label propagation, causal inference
+**Keywords**: GraphSAGE, spatio-temporal directed graph, fraud detection, label propagation, causal inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/spatio-temporal_directed_graph_learning_for_account_takeover_fraud_detection/](https://en.papernotes.org/NeurIPS2025/graph_learning/spatio-temporal_directed_graph_learning_for_account_takeover_fraud_detection/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 4c2c0e20106c9932
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Magnitude: Leveraging Direction of RLVR Updates for LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 4c2c0e20106c9932
 **Code**: [https://github.com/Hesse73/RLVR-Directions](https://github.com/Hesse73/RLVR-Directions)  
 **Area**: LLM Reasoning / Reinforcement Learning (RLVR)  
 **Keywords**: RLVR, GRPO/DAPO, Update Direction, log-prob difference, low-probability tokens, test-time extrapolation, advantage re-weighting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/)  
 
 ## TL;DR
 This paper points out that previous analyses of RLVR focused only on update "magnitude" (entropy, KL), whereas the true key is the update "direction". Using the signed token-wise log-probability difference $\Delta\log p$, the authors precisely locate sparse but critical tokens for reasoning. Based on this, they propose two plug-and-play enhancement methods: test-time selective extrapolation and training-time low-probability token re-weighting.

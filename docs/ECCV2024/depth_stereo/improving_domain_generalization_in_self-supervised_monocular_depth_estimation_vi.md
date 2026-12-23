@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f30d864477bb9f40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Domain Generalization in Self-Supervised Monocular Depth Estimation via Stabilized Adversarial Training
 
 **Conference**: ECCV 2024  
 **arXiv**: [2411.02149](https://arxiv.org/abs/2411.02149)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Self-Supervised Monocular Depth Estimation, Domain Generalization, Adversarial Training, Gradient Conflict, UNet
+**Keywords**: Self-Supervised Monocular Depth Estimation, Domain Generalization, Adversarial Training, Gradient Conflict, UNet  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/](https://en.papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)  
 
 ## TL;DR
 

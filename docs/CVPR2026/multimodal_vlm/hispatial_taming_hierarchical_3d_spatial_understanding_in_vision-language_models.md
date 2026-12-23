@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4b4885c0b88d262
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hispatial_taming_hierarchical_3d_spatial_understanding_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hispatial_taming_hierarchical_3d_spatial_understanding_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiSpatial: Taming Hierarchical 3D Spatial Understanding in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25411](https://arxiv.org/abs/2603.25411)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: 3D spatial understanding, Vision-Language Models, hierarchical task design, point cloud maps, spatial reasoning
+**Keywords**: 3D spatial understanding, Vision-Language Models, hierarchical task design, point cloud maps, spatial reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hispatial_taming_hierarchical_3d_spatial_understanding_in_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hispatial_taming_hierarchical_3d_spatial_understanding_in_vision-language_models/)  
 
 ## TL;DR
 

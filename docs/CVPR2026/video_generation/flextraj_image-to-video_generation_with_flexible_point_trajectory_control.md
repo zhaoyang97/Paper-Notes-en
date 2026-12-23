@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 244febf0a7ce0a09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexTraj: Image-to-Video Generation with Flexible Point Trajectory Control
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_FlexTraj_Image-to-Video_Generation_with_Flexible_Point_Trajectory_Control_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://bestzzhang.github.io/FlexTraj)  
 **Area**: Video Generation  
-**Keywords**: Image-to-Video Generation, Trajectory Control, Point Trajectory Representation, Sequence Concatenation Conditioning, Annealing Training
+**Keywords**: Image-to-Video Generation, Trajectory Control, Point Trajectory Representation, Sequence Concatenation Conditioning, Annealing Training  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control/](https://en.papernotes.org/CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control/)  
 
 ## TL;DR
 FlexTraj introduces a unified point trajectory representation incorporating trajectory IDs, segmentation IDs, and optional colors. Combined with "efficient sequence concatenation" for condition injection and a "density-alignment annealing" training curriculum, it enables a single image-to-video model to simultaneously support multi-granularity trajectory control—including dense, spatially sparse, temporally sparse, and even unaligned trajectories. FlexTraj achieves significantly lower trajectory errors and higher video quality than existing specialized methods on DAVIS and FlexBench.

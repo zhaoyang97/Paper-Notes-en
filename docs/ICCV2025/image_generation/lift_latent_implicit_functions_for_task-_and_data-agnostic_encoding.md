@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9abcc11b18b7122
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIFT: Latent Implicit Functions for Task- and Data-Agnostic Encoding
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.15420](https://arxiv.org/abs/2503.15420)  
 **Code**: [GitHub](https://amirhossein-kz.github.io/lift/)  
 **Area**: Implicit Neural Representations / Generative Models
-**Keywords**: implicit neural representations, meta-learning, multi-scale latent variables, classification, generative modeling
+**Keywords**: implicit neural representations, meta-learning, multi-scale latent variables, classification, generative modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/](https://en.papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/)  
 
 ## TL;DR
 LIFT proposes a meta-learning-based multi-scale implicit neural representation framework that achieves unified encoding across tasks (generation, classification) and data modalities (2D images, 3D voxels) via parallel local implicit functions and a hierarchical latent generator, attaining state-of-the-art performance on both reconstruction and generation tasks while substantially reducing computational cost.

@@ -14,6 +14,9 @@ content_hash: 8ce6f4e9d1ff7a80
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/) for clean math rendering, diagrams, and cross-venue search.
+
 # CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=qhxK4rCa5z](https://openreview.net/forum?id=qhxK4rCa5z)  
 **Code**: [https://anonymous.4open.science/r/CTIA-ODE-15A6/](https://anonymous.4open.science/r/CTIA-ODE-15A6/)  
 **Area**: Time Series  
-**Keywords**: Long-Term Time Series Forecasting, Continuous-Time Attention, Neural ODE, Exogenous Variables, Outlier-Robust Loss
+**Keywords**: Long-Term Time Series Forecasting, Continuous-Time Attention, Neural ODE, Exogenous Variables, Outlier-Robust Loss  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/](https://en.papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/)  
 
 ## TL;DR
 To eliminate rigid step-by-step temporal alignment and long-horizon error accumulation when incorporating heterogeneous exogenous variables, this paper proposes CTIA-ODE, which embeds asymmetric Continuous-Time Inter-Variable Attention inside an RK4 ODE solver alongside Linear Residual Augmentation and an Outlier-Robust Hybrid Loss, ranking first on 44 of 80 benchmark metrics while running within 4GB VRAM at 6.8 ms per sample.

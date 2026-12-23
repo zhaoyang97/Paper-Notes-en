@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 428b9947d0803042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph2Eval: Automatic Multimodal Task Generation for Agents via Knowledge Graphs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.00507](https://arxiv.org/abs/2510.00507)  
 **Code**: [github.com/YurunChen/Graph2Eval](https://github.com/YurunChen/Graph2Eval)  
 **Area**: Human-AI Understanding / Agent Evaluation  
-**Keywords**: Knowledge Graph, Automatic Task Generation, Agent Evaluation, Document Understanding, Web Understanding, Benchmark Construction
+**Keywords**: Knowledge Graph, Automatic Task Generation, Agent Evaluation, Document Understanding, Web Understanding, Benchmark Construction  
+**Web**: [https://en.papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/](https://en.papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/)  
 
 ## TL;DR
 This paper introduces Graph2Eval, a knowledge-graph-driven framework for the automatic generation of agent evaluation tasks. By constructing structured knowledge graphs from documents/webpages, performing subgraph sampling, LLM conditional generation, and multi-stage filtering, it automatically produces multimodal agent tasks with significantly improved semantic consistency (+20%) and solvability (+17%), resulting in the Graph2Eval-Bench containing 1,319 tasks.

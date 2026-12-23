@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6565cbdc9606f9f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JoXwhGbuMi](https://openreview.net/forum?id=JoXwhGbuMi)  
 **Code**: https://github.com/xiaomi-research/recogdrive (ReCogDrive GitHub; refer to original text for exact repository address)  
 **Area**: End-to-End Autonomous Driving / Vision-Language Models / Diffusion Planning / Reinforcement Learning  
-**Keywords**: End-to-End Driving, VLM Cognitive Prior, Diffusion Planner, DiffGRPO, NAVSIM
+**Keywords**: End-to-End Driving, VLM Cognitive Prior, Diffusion Planner, DiffGRPO, NAVSIM  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/](https://en.papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 ReCogDrive replaces the "trajectory as text generation" paradigm with a "Cognitive VLM + Diffusion Planner" framework. It first injects human driving cognition into a VLM through a hierarchical data pipeline, then treats VLM hidden states as conditions for a diffusion planner to output continuous trajectories. Finally, a DiffGRPO reinforcement learning stage, tailored for diffusion policies, optimizes safety and comfort within the NAVSIM simulator. This achieves SOTA performance on both NAVSIM (PDMS 90.8) and Bench2Drive, while being 3.5× faster than pure text output.

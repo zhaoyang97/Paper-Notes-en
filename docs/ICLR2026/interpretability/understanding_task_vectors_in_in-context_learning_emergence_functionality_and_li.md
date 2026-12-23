@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 146db6d5ecc87894
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Task Vectors in In-Context Learning: Emergence, Functionality, and Limitations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CLBVilFk7N](https://openreview.net/forum?id=CLBVilFk7N)  
 **Code**: https://github.com/Yuxin-Dong/ICL-TaskVector  
 **Area**: Interpretability / ICL Mechanisms  
-**Keywords**: Task Vectors, In-Context Learning, Linear Attention, Loss Landscape, Rank-one Limitation
+**Keywords**: Task Vectors, In-Context Learning, Linear Attention, Loss Landscape, Rank-one Limitation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/](https://en.papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/)  
 
 ## TL;DR
 This paper proposes the "Task Vectors as Representative Demonstrations" hypothesis—that an injected task vector is essentially a **single representative demonstration** distilled from multiple context examples. Through critical point analysis of linear attention models, the authors prove that task vectors naturally emerge in triplet prompt training and predict a fundamental limitation: they can only represent **rank-one mappings** and cannot solve general bijection tasks. Based on these insights, an enhanced multi-vector injection method is proposed.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d4a2c1e8b9f0a3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAVEN: Real-time Autoregressive Video Extrapolation with Consistency-model GRPO
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7d4a2c1e8b9f0a3e
 **Paper**: [https://arxiv.org/abs/2605.15190](https://arxiv.org/abs/2605.15190)  
 **Code**: [https://yanzuo.lu/raven](https://yanzuo.lu/raven)  
 **Area**: Video Generation  
-**Keywords**: Autoregressive Video Generation, Video Diffusion Models, Consistency Models, GRPO, Training-Time Test
+**Keywords**: Autoregressive Video Generation, Video Diffusion Models, Consistency Models, GRPO, Training-Time Test  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/](https://en.papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/)  
 
 ## TL;DR
 Addressing the train-test history discrepancy and the lack of end-to-end history supervision in causal autoregressive video diffusion distillation, RAVEN repacks self-rollouts into an interleaved sequence to supervise cached history representations and introduces CM-GRPO to apply online RL directly on the consistency Gaussian transition kernel, achieving leading real-time streaming video generation.

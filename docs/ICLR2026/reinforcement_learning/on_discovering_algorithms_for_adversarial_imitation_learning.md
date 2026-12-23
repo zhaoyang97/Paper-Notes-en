@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7339fa7b11af4bb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_discovering_algorithms_for_adversarial_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_discovering_algorithms_for_adversarial_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Discovering Algorithms for Adversarial Imitation Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00922](https://arxiv.org/abs/2510.00922)  
 **Code**: None  
 **Area**: Imitation Learning / Meta-Learning  
-**Keywords**: Adversarial Imitation Learning, Reward Assignment Functions, LLM-guided Evolution, Meta-learning, Training Stability
+**Keywords**: Adversarial Imitation Learning, Reward Assignment Functions, LLM-guided Evolution, Meta-learning, Training Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/on_discovering_algorithms_for_adversarial_imitation_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_discovering_algorithms_for_adversarial_imitation_learning/)  
 
 ## TL;DR
 

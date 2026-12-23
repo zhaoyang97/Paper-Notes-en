@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfb06d17b04af47a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/) for clean math rendering, diagrams, and cross-venue search.
+
 # OccAny: Generalized Unconstrained Urban 3D Occupancy
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23502](https://arxiv.org/abs/2603.23502)  
 **Code**: [https://github.com/valeoai/OccAny](https://github.com/valeoai/OccAny)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Occupancy Prediction, Generalization, Unconstrained Scenes, Visual-Geometric Foundation Models, Semantic Segmentation
+**Keywords**: 3D Occupancy Prediction, Generalization, Unconstrained Scenes, Visual-Geometric Foundation Models, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/](https://en.papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/)  
 
 ## TL;DR
 

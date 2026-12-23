@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a010b2b81aac7ed7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pose Prior Learner: Unsupervised Categorical Prior Learning for Pose Estimation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hPY2jwJzZ4](https://openreview.net/forum?id=hPY2jwJzZ4)  
 **Code**: Yes (Claimed public, see OpenReview link)  
 **Area**: Pose Estimation / Self-Supervised Learning / Human Understanding  
-**Keywords**: Categorical Prior, Unsupervised Pose Estimation, Hierarchical Memory, Template Transformation, Iterative Inference
+**Keywords**: Categorical Prior, Unsupervised Pose Estimation, Hierarchical Memory, Template Transformation, Iterative Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/](https://en.papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/)  
 
 ## TL;DR
 This paper proposes the Pose Prior Learner (PPL), which utilizes a hierarchical memory module to learn explicit and visualizable pose priors (keypoint priors + connectivity priors) from scratch using purely self-supervised image reconstruction. These priors constrain and iteratively refine pose estimation for single images. PPL outperforms manual-prior and prior-free baselines on several human and animal datasets and can complete reasonable full-body poses even under heavy occlusion.

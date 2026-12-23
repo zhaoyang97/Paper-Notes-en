@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d26fb4b1d6fd29de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/hyperlora_parameter-efficient_adaptive_generation_for_portrait_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/hyperlora_parameter-efficient_adaptive_generation_for_portrait_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperLoRA: Parameter-Efficient Adaptive Generation for Portrait Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16944](https://arxiv.org/abs/2503.16944)  
 **Code**: None  
 **Area**: Model Compression / Image Generation  
-**Keywords**: Personalized Portrait Generation, HyperNetwork, LoRA, Zero-Shot ID Preservation, Parameter-Efficient
+**Keywords**: Personalized Portrait Generation, HyperNetwork, LoRA, Zero-Shot ID Preservation, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/hyperlora_parameter-efficient_adaptive_generation_for_portrait_synthesis/](https://en.papernotes.org/CVPR2025/model_compression/hyperlora_parameter-efficient_adaptive_generation_for_portrait_synthesis/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 7fb7e5f69301318a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/enhancing_fol_entailment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/enhancing_fol_entailment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Transformers for Generalizable First-Order Logical Entailment
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 7fb7e5f69301318a
 **Code**: [https://github.com/HKUST-KnowComp/TEGA](https://github.com/HKUST-KnowComp/TEGA)  
 **Area**: Others  
 **Keywords**: First-order logical entailment, Transformer, Knowledge graph query answering, OOD generalization, Position embeddings  
+**Web**: [https://en.papernotes.org/ACL2025/others/enhancing_fol_entailment/](https://en.papernotes.org/ACL2025/others/enhancing_fol_entailment/)  
 
 ## TL;DR
 

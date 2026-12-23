@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac98df42c875d343
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Through Words: Controlling Visual Retrieval Quality with Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yOEmEXmbV8](https://openreview.net/forum?id=yOEmEXmbV8)  
 **Code**: https://github.com/Jianglin954/QCQC  
 **Area**: Information Retrieval / Multimodal VLM  
-**Keywords**: Text-to-Image Retrieval, Query Completion, Quality-Controllable Retrieval, Language Models, Aesthetic Scoring
+**Keywords**: Text-to-Image Retrieval, Query Completion, Quality-Controllable Retrieval, Language Models, Aesthetic Scoring  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/](https://en.papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/)  
 
 ## TL;DR
 Addressing the issues of semantic ambiguity and the inability to control image quality in text-to-image retrieval for short queries (e.g., "a dog"), this paper proposes **QCQC**: it utilizes a generative language model to complete short queries into detailed descriptions. By conditioning on discretized "relevance + aesthetics" quality levels, users can guide retrieval results toward specific quality tiers (low/medium/high). The method is plug-and-play for any frozen VLM.

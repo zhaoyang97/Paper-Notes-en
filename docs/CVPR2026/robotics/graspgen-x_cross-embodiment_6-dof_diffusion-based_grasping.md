@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9b6c9a750bff3dce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraspGen-X: Cross-Embodiment 6-DOF Diffusion-based Grasping
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9b6c9a750bff3dce
 **Code**: https://graspgenx.github.io (Project page, announcing open-source models/code/395 million grasp dataset)  
 **Area**: Robotic Grasping / Embodied AI  
 **Keywords**: 6-DOF Grasping, Cross-embodiment, Diffusion Models, Gripper Representation (Swept Volume), Procedural Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/](https://en.papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/)  
 
 ## TL;DR
 GraspGen-X conditions a diffusion-based 6-DOF grasp model on "gripper representation"—a 12-dimensional Swept Volume heuristic describing the space the fingers sweep through during closing. By training on 25 procedurally generated grippers and 395 million simulated grasps, it achieves zero-shot 6-DOF grasping for **unseen real grippers + unseen objects** for the first time, with a real-robot success rate of 79%, significantly outperforming baselines such as grasp pose retargeting.

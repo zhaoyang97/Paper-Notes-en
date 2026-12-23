@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9d24f919db8c488
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/rsar_restricted_state_angle_resolver_and_rotated_sar_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/rsar_restricted_state_angle_resolver_and_rotated_sar_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # RSAR: Restricted State Angle Resolver and Rotated SAR Benchmark
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.04440](https://arxiv.org/abs/2501.04440)  
 **Code**: [https://github.com/zhasion/RSAR](https://github.com/zhasion/RSAR)  
 **Area**: Object Detection / Remote Sensing  
-**Keywords**: Rotated Object Detection, SAR Images, Boundary Discontinuity of Angle, Unit Circle Constraint, Weakly Supervised
+**Keywords**: Rotated Object Detection, SAR Images, Boundary Discontinuity of Angle, Unit Circle Constraint, Weakly Supervised  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/rsar_restricted_state_angle_resolver_and_rotated_sar_benchmark/](https://en.papernotes.org/CVPR2025/object_detection/rsar_restricted_state_angle_resolver_and_rotated_sar_benchmark/)  
 
 ## TL;DR
 This paper revisits angle decoders in rotated object detection from a unified perspective of dimensional mapping, reveals the prediction bias caused by ignoring the unit circle constraint in existing methods, proposes the Unit Cycle Resolver (UCR), and leverages UCR to construct RSAR, currently the largest multi-class rotated SAR object detection dataset.

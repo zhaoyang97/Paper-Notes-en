@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8d89316f29a35791
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring State-Space Models for Data-Specific Neural Representations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8d89316f29a35791
 **Code**: To be confirmed  
 **Area**: Implicit Neural Representation / Data-Specific Neural Representation  
 **Keywords**: State-Space Models, Implicit Neural Representation, Neural Compression, S3K, NeRV, Laplacian Pyramid  
+**Web**: [https://en.papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/](https://en.papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/)  
 
 ## TL;DR
 This paper introduces State-Space Models (SSMs) to "data-specific neural representations" for the first time (overfitting a compact network to a single image/video/3D instance). It theoretically demonstrates that the hidden states of SSMs inherently encode the input signal itself and proposes the Structured State-Space Kernel (S3K). By distilling SSMs into convolutional kernels to support multi-dimensional inputs and downsampling, the method outperforms existing approaches in image, video, and 3D reconstruction.

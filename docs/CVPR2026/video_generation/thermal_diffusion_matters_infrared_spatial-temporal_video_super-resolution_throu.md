@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60e416f13f235fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thermal Diffusion Matters: Infrared Spatial-Temporal Video Super-Resolution through Heat Conduction Priors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Thermal_Diffusion_Matters_Infrared_Spatial-Temporal_Video_Super-Resolution_through_Heat_Conduction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Super-Resolution / Image Restoration  
-**Keywords**: Infrared Video, Spatial-Temporal Super-Resolution, Heat Conduction Prior, State Space Models, Frequency Domain Diffusion
+**Keywords**: Infrared Video, Spatial-Temporal Super-Resolution, Heat Conduction Prior, State Space Models, Frequency Domain Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/](https://en.papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/)  
 
 ## TL;DR
 THERIS treats pixel-wise grayscale sequences of infrared videos as temperature fields satisfying the heat conduction equation. It utilizes frequency-domain thermal diffusion kernels for frame interpolation (TDIM), Mamba modules modulated by "thermal prompts" for spatial-temporal detail recovery (TSSM), and a loss function (TFM Loss) that enforces discrete heat equations to achieve SOTA in infrared spatial-temporal video super-resolution.

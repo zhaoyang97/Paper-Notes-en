@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3a5fed4cf9930b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/fairimagen_post-processing_for_bias_mitigation_in_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/fairimagen_post-processing_for_bias_mitigation_in_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FairImagen: Post-Processing for Bias Mitigation in Text-to-Image Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21363](https://arxiv.org/abs/2510.21363)  
 **Code**: [fuzihaofzh/FairImagen](https://github.com/fuzihaofzh/FairImagen)  
 **Area**: Image Generation
-**Keywords**: Fairness, Bias Mitigation, Stable Diffusion, FairPCA, Text-to-Image
+**Keywords**: Fairness, Bias Mitigation, Stable Diffusion, FairPCA, Text-to-Image  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/fairimagen_post-processing_for_bias_mitigation_in_text-to-image_models/](https://en.papernotes.org/NeurIPS2025/image_generation/fairimagen_post-processing_for_bias_mitigation_in_text-to-image_models/)  
 
 ## TL;DR
 

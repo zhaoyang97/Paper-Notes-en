@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0f00a93c35fc872
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Controlled Differential Equations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kHqt0ZSbKT](https://openreview.net/forum?id=kHqt0ZSbKT)  
 **Code**: https://github.com/FrancescoPiatti/RandomSigJax  
 **Area**: Time Series Modeling / Differential Equations / Reservoir Computing  
-**Keywords**: Time Series Classification, Controlled Differential Equations, Reservoir Computing, Signature Kernels, Random Features
+**Keywords**: Time Series Classification, Controlled Differential Equations, Reservoir Computing, Signature Kernels, Random Features  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/](https://en.papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/)  
 
 ## TL;DR
 By utilizing a large collection of Controlled Differential Equations (CDEs) / Rough Differential Equations (RDEs) with **random parameters** as a continuous-time reservoir and training only a final linear readout layer, a fast, scalable time-series classifier is obtained. It strictly converges to the "signature kernel" in the infinite-width limit, preserving the inductive bias of path signature methods while eliminating the overhead of explicit signature calculation and kernel matrix inversion.

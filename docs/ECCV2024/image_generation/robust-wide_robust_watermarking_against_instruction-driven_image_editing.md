@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c46b4966bd99e866
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust-Wide: Robust Watermarking against Instruction-driven Image Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.12688](https://arxiv.org/abs/2402.12688)  
 **Code**: [https://github.com/hurunyi/Robust-Wide](https://github.com/hurunyi/Robust-Wide)  
 **Area**: Image Generation  
-**Keywords**: Robust Watermarking, Image Editing, InstructPix2Pix, Semantic-level Perturbation, Diffusion Models
+**Keywords**: Robust Watermarking, Image Editing, InstructPix2Pix, Semantic-level Perturbation, Diffusion Models  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/](https://en.papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)  
 
 ## TL;DR
 This paper proposes Robust-Wide, the first robust watermarking method against instruction-driven image editing. The core innovation is the Partial Instruction-driven Denoising Sampling Guidance (PIDSG) module, which opens the gradient flow of the last $k$ steps of the editing process during training. This forces the watermark to be embedded into semantic-aware areas, achieving a bit error rate (BER) of only about 2.6% for 64-bit watermarks after editing.

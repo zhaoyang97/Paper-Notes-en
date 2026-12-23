@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74b69c4f6bd7598b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionScale: Reconstructing Appearance, Geometry, and Motion of Dynamic Scenes with Scalable 4D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29296](https://arxiv.org/abs/2603.29296)  
 **Code**: [Project Page](https://hrzhou2.github.io/motion-scale-web/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Reconstruction, Gaussian Splatting, Dynamic Scenes, Motion Field, Monocular Video
+**Keywords**: 4D Reconstruction, Gaussian Splatting, Dynamic Scenes, Motion Field, Monocular Video  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/](https://en.papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/)  
 
 ## TL;DR
 

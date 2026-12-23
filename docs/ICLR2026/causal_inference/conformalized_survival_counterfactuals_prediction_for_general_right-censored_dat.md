@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d10b19f510ee5acb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformalized Survival Counterfactuals Prediction for General Right-Censored Data
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d10b19f510ee5acb
 **Code**: TBD  
 **Area**: Causal Inference / Survival Analysis / Conformal Prediction  
 **Keywords**: Counterfactual Prediction, Survival Analysis, Right-censored Data, Weighted Conformal, Lower Predictive Bound (LPB), Double Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/](https://en.papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/)  
 
 ## TL;DR
 In clinical scenarios involving "general right-censoring + multiple treatment options," this paper utilizes the potential outcomes framework combined with weighted conformal prediction to construct a Lower Predictive Bound (LPB) for counterfactual survival times. It upgrades PAC-type approximate coverage from previous methods to **exact marginal coverage** and achieves double robustness against model misspecification.

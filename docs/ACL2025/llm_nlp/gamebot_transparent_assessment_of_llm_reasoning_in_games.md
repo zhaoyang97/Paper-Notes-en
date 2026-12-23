@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0ec5dfab66677d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/gamebot_transparent_assessment_of_llm_reasoning_in_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/gamebot_transparent_assessment_of_llm_reasoning_in_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAMEBoT: Transparent Assessment of LLM Reasoning in Games
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13602](https://arxiv.org/abs/2412.13602)  
 **Code**: [https://github.com/Visual-AI/GAMEBoT](https://github.com/Visual-AI/GAMEBoT)  
 **Area**: LLM/NLP  
-**Keywords**: LLM Evaluation, Game Reasoning, Chain-of-Thought, Intermediate Reasoning Verification, Data Contamination
+**Keywords**: LLM Evaluation, Game Reasoning, Chain-of-Thought, Intermediate Reasoning Verification, Data Contamination  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/gamebot_transparent_assessment_of_llm_reasoning_in_games/](https://en.papernotes.org/ACL2025/llm_nlp/gamebot_transparent_assessment_of_llm_reasoning_in_games/)  
 
 ## TL;DR
 

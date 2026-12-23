@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a08cdfdf6e89681f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectifying LLM Thought from Lens of Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bOMQmyR492](https://openreview.net/forum?id=bOMQmyR492)  
 **Code**: https://github.com/open-compass/RePro  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Long Chain-of-Thought, Process-level Reward, RLVR, Overthinking, Optimization Perspective
+**Keywords**: Long Chain-of-Thought, Process-level Reward, RLVR, Overthinking, Optimization Perspective  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/](https://en.papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/)  
 
 ## TL;DR
 This paper analogizes the reasoning process of long Chain-of-Thought (CoT) to a "gradient descent" process and proposes REPRO. Using the model's log-likelihood of the correct answer as a proxy objective function, it synthesizes process-level rewards from two scores (Magnitude and Stability) along the reasoning trajectory. These rewards are integrated into RLVR training, consistently improving reasoning accuracy across math, science, and code benchmarks while significantly compressing "overthinking" redundancy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c4f9d90fb32c320
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/depthcues_evaluating_monocular_depth_perception_in_large_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/depthcues_evaluating_monocular_depth_perception_in_large_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DepthCues: Evaluating Monocular Depth Perception in Large Vision Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17385](https://arxiv.org/abs/2411.17385)  
 **Code**: [https://danier97.github.io/depthcues](https://danier97.github.io/depthcues)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Monocular Depth Perception, Vision Foundation Models, Depth Cues, Benchmark Evaluation, Representation Probing
+**Keywords**: Monocular Depth Perception, Vision Foundation Models, Depth Cues, Benchmark Evaluation, Representation Probing  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/depthcues_evaluating_monocular_depth_perception_in_large_vision_models/](https://en.papernotes.org/CVPR2025/self_supervised/depthcues_evaluating_monocular_depth_perception_in_large_vision_models/)  
 
 ## TL;DR
 

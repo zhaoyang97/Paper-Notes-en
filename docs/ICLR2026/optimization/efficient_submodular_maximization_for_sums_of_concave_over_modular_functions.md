@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3e7f39d93fd6c986
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Submodular Maximization for Sums of Concave over Modular Functions
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3e7f39d93fd6c986
 **Code**: [https://github.com/lvymath1/Efficient-Submodular-Maximization](https://github.com/lvymath1/Efficient-Submodular-Maximization)  
 **Area**: optimization  
 **Keywords**: Submodular maximization, SCM, Concave extension, Accelerated projected gradient, Randomized rounding, GPU parallelism  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/](https://en.papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/)  
 
 ## TL;DR
 Focusing on the "Sum of Concave over Modular" (SCM) subclass of submodular functions, this paper proposes a toolkit of "concave extension + Accelerated Approximate Projected Gradient Ascent (AAPGA) + randomized rounding." It reduces the query complexity for cardinality, knapsack, and partition matroid constraints from $O(n^2\varepsilon^{-2})$ of PGA to $O(n^{1/2}\varepsilon^{-1/2}(T_1+T_2))$, achieving a measured speedup of up to 32.3x.

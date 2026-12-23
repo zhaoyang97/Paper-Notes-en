@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 867e42aa98609d6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # $α$-PFN: Fast Entropy Search via In-Context Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07134](https://arxiv.org/abs/2606.07134)  
 **Code**: https://github.com/automl/AlphaPFN  
 **Area**: Black-box Optimization / Bayesian Optimization / Acquisition Functions  
-**Keywords**: Bayesian Optimization, Entropy Search, Prior-Fitted Networks, Acquisition Function Amortization, in-context learning
+**Keywords**: Bayesian Optimization, Entropy Search, Prior-Fitted Networks, Acquisition Function Amortization, in-context learning  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/](https://en.papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/)  
 
 ## TL;DR
 This paper "amortizes" information-theoretic acquisition functions like Entropy Search (ES) into a single forward pass using a two-stage Prior-data Fitted Network (PFN). It first trains a base PFN capable of making predictions conditioned on optimal point information, then trains an $α$-PFN that directly outputs the distribution of information gain. This bypasses slow and complex Monte Carlo approximations, achieving performance comparable to SOTA Entropy Search on synthetic and real HPO benchmarks while providing speedups of up to 70x.

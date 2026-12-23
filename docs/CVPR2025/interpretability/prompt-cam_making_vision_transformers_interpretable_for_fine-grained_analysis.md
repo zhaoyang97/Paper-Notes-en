@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ec1c04aa22af831f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09333](https://arxiv.org/abs/2501.09333)  
 **Code**: [https://github.com/Imageomics/Prompt_CAM](https://github.com/Imageomics/Prompt_CAM)  
 **Area**: Interpretability  
-**Keywords**: Interpretability, Vision Transformer, Fine-Grained Analysis, Prompt Learning, Attention Map
+**Keywords**: Interpretability, Vision Transformer, Fine-Grained Analysis, Prompt Learning, Attention Map  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/](https://en.papernotes.org/CVPR2025/interpretability/prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/)  
 
 ## TL;DR
 

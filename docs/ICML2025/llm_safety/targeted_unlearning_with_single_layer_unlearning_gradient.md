@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ead8c43084fe7182
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/) for clean math rendering, diagrams, and cross-venue search.
+
 # Targeted Unlearning with Single Layer Unlearning Gradient
 
 **Conference**: ICML 2025  
 **arXiv**: [2407.11867](https://arxiv.org/abs/2407.11867)  
 **Code**: [github.com/CSIPlab/SLUG](https://github.com/CSIPlab/SLUG)  
 **Area**: Machine Unlearning, Multimodal Foundation Models, Trustworthy AI  
-**Keywords**: machine unlearning, CLIP, Stable Diffusion, VLM, Single Layer Update, privacy protection
+**Keywords**: machine unlearning, CLIP, Stable Diffusion, VLM, Single Layer Update, privacy protection  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/](https://en.papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/)  
 
 ## TL;DR
 

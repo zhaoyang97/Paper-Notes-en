@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4ffe69dbfb65cab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/revisiting_2d_foundation_models_for_scalable_3d_medical_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/revisiting_2d_foundation_models_for_scalable_3d_medical_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting 2D Foundation Models for Scalable 3D Medical Image Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Revisiting_2D_Foundation_Models_for_Scalable_3D_Medical_Image_Classification_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Medical Imaging  
-**Keywords**: 3D Medical Classification, 2D Foundation Models, LoRA Adaptation, Slice Attention Aggregation, Scalability
+**Keywords**: 3D Medical Classification, 2D Foundation Models, LoRA Adaptation, Slice Attention Aggregation, Scalability  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/revisiting_2d_foundation_models_for_scalable_3d_medical_image_classification/](https://en.papernotes.org/CVPR2026/medical_imaging/revisiting_2d_foundation_models_for_scalable_3d_medical_image_classification/)  
 
 ## TL;DR
 By adding lightweight task plugins of only ~1M parameters (LoRA adaptation + permutation-invariant slice attention aggregation) to a frozen 2D Foundation Model (FM), a single framework achieves SOTA performance across 12 diverse 3D medical classification tasks (including 1st place in the VLM3D challenge). The study systematically reveals counter-intuitive conclusions, such as "2D methods outperform 3D architectures in 3D classification" and "General FMs can match Medical FMs after proper adaptation."

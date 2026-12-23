@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f18aa8e1163fe4b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/t2smark_balancing_robustness_and_diversity_in_noise-as-watermark_for_diffusion_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/t2smark_balancing_robustness_and_diversity_in_noise-as-watermark_for_diffusion_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # T2SMark: Balancing Robustness and Diversity in Noise-as-Watermark for Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22366](https://arxiv.org/abs/2510.22366)  
 **Code**: [GitHub](https://github.com/0xD009/T2SMark)  
 **Area**: Diffusion Models / Image Watermarking
-**Keywords**: Image Watermarking, Diffusion Models, Noise-as-Watermark, Tail-Truncated Sampling, Robustness-Diversity Trade-off
+**Keywords**: Image Watermarking, Diffusion Models, Noise-as-Watermark, Tail-Truncated Sampling, Robustness-Diversity Trade-off  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/t2smark_balancing_robustness_and_diversity_in_noise-as-watermark_for_diffusion_m/](https://en.papernotes.org/NeurIPS2025/image_generation/t2smark_balancing_robustness_and_diversity_in_noise-as-watermark_for_diffusion_m/)  
 
 ## TL;DR
 

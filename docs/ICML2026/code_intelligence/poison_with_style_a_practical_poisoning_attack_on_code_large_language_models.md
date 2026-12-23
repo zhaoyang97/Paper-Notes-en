@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 748618fcf478ef61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/poison_with_style_a_practical_poisoning_attack_on_code_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/poison_with_style_a_practical_poisoning_attack_on_code_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Poison with Style: A Practical Poisoning Attack on Code Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.27631](https://arxiv.org/abs/2605.27631)  
 **Code**: https://github.com/khangtran2020/pws  
 **Area**: Code Intelligence / LLM Security / Backdoor Attack  
-**Keywords**: Code Large Language Models, Poisoning Attack, Stealthy Trigger, Code Style, CWE
+**Keywords**: Code Large Language Models, Poisoning Attack, Stealthy Trigger, Code Style, CWE  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/poison_with_style_a_practical_poisoning_attack_on_code_large_language_models/](https://en.papernotes.org/ICML2026/code_intelligence/poison_with_style_a_practical_poisoning_attack_on_code_large_language_models/)  
 
 ## TL;DR
 PwS poisons open-source Code LLMs using common Python code styles (e.g., Yapf/Black/PEP8) as implicit triggers. The model generates completions with CWE vulnerabilities only after formatters automatically organize the code. On Qwen2.5-Coder-32B, it achieves up to 95% ASR for CWE-20 triggers while HumanEval/MBPP pass@1 drops only by approximately 5%, maintaining resistance against mainstream defenses like BEEAR, prefix tuning, and CodeShield.

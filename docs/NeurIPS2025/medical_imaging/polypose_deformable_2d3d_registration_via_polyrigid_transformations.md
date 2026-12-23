@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0567d0a3b636c7fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolyPose: Deformable 2D/3D Registration via Polyrigid Transformations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19256](https://arxiv.org/abs/2505.19256)  
 **Code**: [Project Page](https://polypose.csail.mit.edu)  
 **Area**: Medical Imaging / Medical Image Registration
-**Keywords**: 2D/3D registration, polyrigid transformation, differentiable X-ray rendering, intraoperative navigation, sparse-view
+**Keywords**: 2D/3D registration, polyrigid transformation, differentiable X-ray rendering, intraoperative navigation, sparse-view  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/](https://en.papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/)  
 
 ## TL;DR
 

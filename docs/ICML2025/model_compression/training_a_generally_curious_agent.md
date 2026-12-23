@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4d234be454f21027
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/training_a_generally_curious_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/training_a_generally_curious_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training a Generally Curious Agent (Paprika)
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 4d234be454f21027
 **Code**: -  
 **Area**: Model Compression  
 **Keywords**: in-context RL, curious agent, curriculum learning, sequential decision making, Paprika  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/training_a_generally_curious_agent/](https://en.papernotes.org/ICML2025/model_compression/training_a_generally_curious_agent/)  
 
 ## TL;DR
 

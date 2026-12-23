@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5b02f5e96dcbdeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # VPI-Bench: Visual Prompt Injection Attacks for Computer-Use Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.02456](https://arxiv.org/abs/2506.02456)  
 **Code**: [https://github.com/cua-framework/agents](https://github.com/cua-framework/agents)  
 **Area**: Safety  
-**Keywords**: Visual Injection Attacks, Computer-Use Agent, Browser-Use Agent, Security Benchmark, System-level Threat
+**Keywords**: Visual Injection Attacks, Computer-Use Agent, Browser-Use Agent, Security Benchmark, System-level Threat  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/](https://en.papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/)  
 
 ## TL;DR
 The authors construct VPI-Bench (306 samples), the first comprehensive visual prompt injection attack benchmark, systematically evaluating the security of Computer-Use and Browser-Use Agents across 5 platforms. Findings reveal that Browser-Use Agents are extremely fragile (100% AR on Amazon/Booking), and even Anthropic's CUA exhibits serious vulnerabilities (up to 59% AR), with system prompt defenses proving ineffective.

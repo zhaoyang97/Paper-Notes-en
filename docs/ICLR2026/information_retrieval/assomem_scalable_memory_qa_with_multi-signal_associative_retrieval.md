@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fc2cf7e1afba28e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # AssoMem: Scalable Memory QA with Multi-Signal Associative Retrieval
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZCjWUBwCwE](https://openreview.net/forum?id=ZCjWUBwCwE)  
 **Code**: TBD  
 **Area**: Information Retrieval / Memory QA / RAG  
-**Keywords**: Memory QA, Associative Memory Graph, Multi-Signal Retrieval, Personalized PageRank, Mutual Information Fusion
+**Keywords**: Memory QA, Associative Memory Graph, Multi-Signal Retrieval, Personalized PageRank, Mutual Information Fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/](https://en.papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/)  
 
 ## TL;DR
 AssoMem constructs a "clue-utterance" associative memory graph for large-scale personal memory QA and adaptively fuses three signals—relevance, importance, and temporal alignment—using mutual information for ranking. It significantly outperforms SOTA models based solely on semantic similarity in both retrieval and generation across multiple benchmarks.

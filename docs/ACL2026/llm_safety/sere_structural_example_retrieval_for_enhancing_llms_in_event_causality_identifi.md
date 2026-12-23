@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95232a12346b9be6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/sere_structural_example_retrieval_for_enhancing_llms_in_event_causality_identifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/sere_structural_example_retrieval_for_enhancing_llms_in_event_causality_identifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SERE: Structural Example Retrieval for Enhancing LLMs in Event Causality Identification
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.03701](https://arxiv.org/abs/2605.03701)  
 **Code**: https://github.com/DMIRLAB-Group/SERE  
 **Area**: LLM Safety / Causality Identification  
-**Keywords**: Event Causality Identification (ECI), Structural Retrieval, In-Context Learning, Causal Hallucination, ConceptNet
+**Keywords**: Event Causality Identification (ECI), Structural Retrieval, In-Context Learning, Causal Hallucination, ConceptNet  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/sere_structural_example_retrieval_for_enhancing_llms_in_event_causality_identifi/](https://en.papernotes.org/ACL2026/llm_safety/sere_structural_example_retrieval_for_enhancing_llms_in_event_causality_identifi/)  
 
 ## TL;DR
 SERE posits that example selection in Event Causality Identification (ECI) should not rely solely on semantic similarity. Instead, it should retrieve examples with similar structural properties—including concept paths, syntax trees, and causal patterns—to reduce causal hallucinations (over-prediction) during few-shot inference with LLMs.

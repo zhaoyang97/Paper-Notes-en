@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83257191fa030021
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/vlm-ptq_efficient_post-training_quantization_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/vlm-ptq_efficient_post-training_quantization_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLM-PTQ: Efficient Post-Training Quantization for Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_VLM-PTQ_Efficient_Post-Training_Quantization_for_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Model Compression  
-**Keywords**: Post-Training Quantization, Vision-Language Models, Weight Compensation, Asymmetric Calibration, Modality-aware
+**Keywords**: Post-Training Quantization, Vision-Language Models, Weight Compensation, Asymmetric Calibration, Modality-aware  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/vlm-ptq_efficient_post-training_quantization_for_large_vision-language_models/](https://en.papernotes.org/CVPR2026/vlm_efficiency/vlm-ptq_efficient_post-training_quantization_for_large_vision-language_models/)  
 
 ## TL;DR
 VLM-PTQ observes two overlooked issues when migrating weight compensation quantization methods like GPTQ/GPTAQ to Vision-Language Models: "round-to-nearest" is sub-optimal under asymmetric targets, and vision/text channels are treated indiscriminately. The paper uses a closed-form correction term to shift the quantization target to the true optimum and redistributes channel weights using a modality-aware importance vector. This significantly improves 3-bit/2-bit quantization accuracy across 1B~72B VLMs with negligible overhead.

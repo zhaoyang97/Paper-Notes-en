@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 609b9352efe6d0b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagDiff: Multi-Alignment Diffusion for High-Fidelity Video Generation and Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.17338](https://arxiv.org/abs/2311.17338)  
-**Area**: Video Generation
+**Area**: Video Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/](https://en.papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/)  
 
 ## TL;DR
 

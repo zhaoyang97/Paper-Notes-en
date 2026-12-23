@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 924c5c6d13933545
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single-Round Scalable Analytic Federated Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bacellar_Single-Round_Scalable_Analytic_Federated_Learning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Analytic Federated Learning, Single-Round Communication, Non-IID Invariance, Sparse Embedding, Closed-form Solution
+**Keywords**: Analytic Federated Learning, Single-Round Communication, Non-IID Invariance, Sparse Embedding, Closed-form Solution  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/](https://en.papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/)  
 
 ## TL;DR
 SAFLe constructs a deterministic non-linear classification head using "feature bucketing + shuffling & grouping + sparse embedding summation" and proves its mathematical equivalence to a high-dimensional sparse linear regression. This allows the direct application of the single-round closed-form aggregation law of Analytic Federated Learning (AFL)—retaining the expressivity of non-linearity while preserving AFL's advantages of "single-round communication" and "complete invariance to data heterogeneity." It outperforms both linear AFL and multi-round DeepAFL across three visual federated benchmarks.

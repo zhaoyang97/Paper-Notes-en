@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb4f4e85b166a591
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Consistency in Retrieval-Augmented Systems with Group Similarity Rewards
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04392](https://arxiv.org/abs/2510.04392)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval
-**Keywords**: RAG consistency, GRPO, information consistency, semantically equivalent queries, reinforcement learning alignment
+**Keywords**: RAG consistency, GRPO, information consistency, semantically equivalent queries, reinforcement learning alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/](https://en.papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fca3a62dc4d64123
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contact-Aware Amodal Completion for Human-Object Interaction via Multi-Regional Inpainting
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00427](https://arxiv.org/abs/2508.00427)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Amodal completion, human-object interaction, multi-regional inpainting, diffusion models, contact estimation
+**Keywords**: Amodal completion, human-object interaction, multi-regional inpainting, diffusion models, contact estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/](https://en.papernotes.org/ICCV2025/human_understanding/contact-aware_amodal_completion_for_human-object_interaction_via_multi-regional_/)  
 
 ## TL;DR
 

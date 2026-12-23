@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a793491b57d7effd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/wow-seg_a_word-free_open_world_segmentation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/wow-seg_a_word-free_open_world_segmentation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # WOW-Seg: A Word-Free Open World Segmentation Model
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/) (ICLR 2026 accepted paper, arXiv ID TBA, ⚠️ subject to original text)  
 **Code**: https://github.com/AAwcAA/WOW-Seg-Meta  
 **Area**: Open World Segmentation / Multimodal VLM  
-**Keywords**: Open World Segmentation, Visual Prompt, Vision Large Language Models, Attention Mask, Region Recognition
+**Keywords**: Open World Segmentation, Visual Prompt, Vision Large Language Models, Attention Mask, Region Recognition  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/wow-seg_a_word-free_open_world_segmentation_model/](https://en.papernotes.org/ICLR2026/segmentation/wow-seg_a_word-free_open_world_segmentation_model/)  
 
 ## TL;DR
 WOW-Seg reformulates the task of "assigning category names to segmented regions" from a classification problem with fixed heads into an autoregressive "image captioning" generation problem for VLLMs. By using Mask2Token to encode arbitrary masks into visual prompts within the VLM feature space and Cascade Attention Mask to prevent interference between multiple masks during parallel training/inference, it achieves new SOTA results on LVIS / PACO with only 1B parameters.

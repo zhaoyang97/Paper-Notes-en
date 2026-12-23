@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bae0f41708e2c9ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/uvu_improving_multimodal_understanding_via_vision-language_unified_autoregressiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/uvu_improving_multimodal_understanding_via_vision-language_unified_autoregressiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # UVU: Improving Multimodal Understanding via Vision-Language Unified Autoregressive Paradigm
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kan_UVU_Improving_Multimodal_Understanding_via_Vision-Language_Unified_Autoregressive_Paradigm_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Supervision, Unified Autoregressive, Pixel-level Visual Codebook, Continuous Visual Encoding, Pre-training
+**Keywords**: Visual Supervision, Unified Autoregressive, Pixel-level Visual Codebook, Continuous Visual Encoding, Pre-training  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/uvu_improving_multimodal_understanding_via_vision-language_unified_autoregressiv/](https://en.papernotes.org/CVPR2026/multimodal_vlm/uvu_improving_multimodal_understanding_via_vision-language_unified_autoregressiv/)  
 
 ## TL;DR
 UVU shifts visual supervision from a "post-training auxiliary constraint" to the "main driver of pre-training." It abandons Vector Quantization (VQ), uses continuous visual encoding for lossless input images, and constructs a 200,000-entry **pixel-level visual codebook** through large-scale iterative hierarchical clustering. This allows the LLM to generate pixel-level image tokens similarly to text tokens during autoregressive next-token prediction. Consequently, fine-grained visual perception is embedded into the model's perception backbone without relying on external decoders. The 3B model significantly outperforms same-class models like Qwen2.5-VL across 12 understanding benchmarks.

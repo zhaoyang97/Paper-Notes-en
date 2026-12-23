@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d1bdf9f345a368f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/match_multi-faceted_adaptive_topo-consistency_for_semi-supervised_histopathology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/match_multi-faceted_adaptive_topo-consistency_for_semi-supervised_histopathology/) for clean math rendering, diagrams, and cross-venue search.
+
 # MATCH: Multi-faceted Adaptive Topo-Consistency for Semi-Supervised Histopathology Segmentation
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.01532](https://arxiv.org/abs/2510.01532)  
 **Code**: [GitHub](https://github.com/Melon-Xu/MATCH)  
 **Area**: Medical Imaging  
-**Keywords**: Semi-supervised segmentation, topological consistency, persistent homology, histopathology, MC dropout
+**Keywords**: Semi-supervised segmentation, topological consistency, persistent homology, histopathology, MC dropout  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/match_multi-faceted_adaptive_topo-consistency_for_semi-supervised_histopathology/](https://en.papernotes.org/NeurIPS2025/medical_imaging/match_multi-faceted_adaptive_topo-consistency_for_semi-supervised_histopathology/)  
 
 ## TL;DR
 

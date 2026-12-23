@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 54191b0591a0d0db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Dynamics of Forgetting and Generalization in Continual Learning via the Neural Tangent Kernel
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NE2yIxdo1w](https://openreview.net/forum?id=NE2yIxdo1w)  
 **Code**: None  
 **Area**: Continual Learning Theory / Learning Theory  
-**Keywords**: Continual Learning, Neural Tangent Kernel (NTK), Catastrophic Forgetting, Generalization Bounds, Orthogonal Gradient Descent
+**Keywords**: Continual Learning, Neural Tangent Kernel (NTK), Catastrophic Forgetting, Generalization Bounds, Orthogonal Gradient Descent  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin/](https://en.papernotes.org/ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin/)  
 
 ## TL;DR
 This paper characterizes the dynamic upper and lower bounds of forgetting and generalization error "during training" (rather than after convergence) under the NTK paradigm. It proves that **lowering the Lipschitz constant of the loss with respect to predictions** and **minimizing the cross-task kernel to zero** simultaneously mitigate forgetting and improve generalization. Based on this, OGD+ and OPGD algorithms are designed and validated on Permuted/Rotated MNIST and Split CIFAR-100.

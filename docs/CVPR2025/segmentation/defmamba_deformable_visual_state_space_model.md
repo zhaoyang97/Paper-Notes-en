@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f71d4442520cb847
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # DefMamba: Deformable Visual State Space Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05794](https://arxiv.org/abs/2504.05794)  
 **Code**: [https://github.com/leiyeliu/DefMamba](https://github.com/leiyeliu/DefMamba)  
 **Area**: Image Segmentation  
-**Keywords**: State Space Models, Mamba, Deformable Scanning, Image Classification, Semantic Segmentation
+**Keywords**: State Space Models, Mamba, Deformable Scanning, Image Classification, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/](https://en.papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/)  
 
 ## TL;DR
 DefMamba proposes a visual state space model based on a deformable mechanism. By dynamically adjusting the scanning path (reference point offsets + scanning order offsets) through a deformable scanning strategy, it overcomes the issue of spatial structural information loss caused by fixed scanning orders in existing Visual Mamba methods, achieving SOTA performance on ImageNet classification, COCO detection, and ADE20K segmentation.

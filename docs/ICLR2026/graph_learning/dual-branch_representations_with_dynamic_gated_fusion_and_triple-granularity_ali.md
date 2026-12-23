@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 433e21a43e1594cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Branch Representations with Dynamic Gated Fusion and Triple-Granularity Alignment for Deep Multi-View Clustering
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yfVwaL15uo](https://openreview.net/forum?id=yfVwaL15uo)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / Multi-View Clustering / Representation Learning  
-**Keywords**: Multi-view clustering, Dual-branch decoupling, Gated fusion, Triple-granularity alignment, GCN
+**Keywords**: Multi-view clustering, Dual-branch decoupling, Gated fusion, Triple-granularity alignment, GCN  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/](https://en.papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/)  
 
 ## TL;DR
 DREAM explicitly decouples semantic and structural information, which are often treated with imbalanced emphasis in multi-view clustering, into two parallel branches using VAE and GCN. It employs gated fusion to adaptively adjust weights based on the dataset and utilizes triple-granularity alignment (cross-view, intra-sample, and inter-cluster) to unify heterogeneous embedding spaces, outperforming eight SOTA methods across six benchmarks.

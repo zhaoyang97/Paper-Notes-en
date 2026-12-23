@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf975dcc316e54e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Condensed Test-Time Adaptation of VLMs for Action Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Condensed_Test-Time_Adaptation_of_VLMs_for_Action_Recognition_CVPR_2026_paper.html)  
 **Code**: None (No public repository; training-free method)  
 **Area**: Multi-modal VLM  
-**Keywords**: Test-time adaptation, zero-shot action recognition, video feature condensation, training-free, cache adapter
+**Keywords**: Test-time adaptation, zero-shot action recognition, video feature condensation, training-free, cache adapter  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/](https://en.papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/)  
 
 ## TL;DR
 Addressing the non-transitivity of the mapping chain in training-free cache-based Test-Time Adaptation (TDA) — where "vision-vision alignment is dominated by appearance while vision-text alignment is dominated by semantics" — CONDA uses text semantics to guide the construction of visual caches. It condenses only patches positively correlated with action semantics (PSPS) into spatio-temporal tubes (ATC), consistently outperforming TDA by 1~3.5% across 7 action recognition benchmarks and enabling plug-and-play integration with any VLM.

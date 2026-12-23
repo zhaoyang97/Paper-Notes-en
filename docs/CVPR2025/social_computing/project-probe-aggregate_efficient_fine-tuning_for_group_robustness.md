@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4325d7d340b107a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/social_computing/project-probe-aggregate_efficient_fine-tuning_for_group_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/social_computing/project-probe-aggregate_efficient_fine-tuning_for_group_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Project-Probe-Aggregate: Efficient Fine-Tuning for Group Robustness
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.09487](https://arxiv.org/abs/2503.09487)  
 **Code**: None  
 **Area**: Social Computing  
-**Keywords**: Group Robustness, Spurious Correlation, Parameter-Efficient Fine-Tuning, Debiasing, CLIP
+**Keywords**: Group Robustness, Spurious Correlation, Parameter-Efficient Fine-Tuning, Debiasing, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/social_computing/project-probe-aggregate_efficient_fine-tuning_for_group_robustness/](https://en.papernotes.org/CVPR2025/social_computing/project-probe-aggregate_efficient_fine-tuning_for_group_robustness/)  
 
 ## TL;DR
 

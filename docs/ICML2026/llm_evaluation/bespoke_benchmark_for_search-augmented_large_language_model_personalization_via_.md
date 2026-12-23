@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5c4fd10977cdf4ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BESPOKE: Benchmark for Search-Augmented Large Language Model Personalization via Diagnostic Feedback
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 5c4fd10977cdf4ea
 **Code**: https://github.com/augustinLib/BESPOKE  
 **Area**: LLM Evaluation  
 **Keywords**: Personalization evaluation, search-augmented LLMs, user preferences, diagnostic feedback, Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/](https://en.papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/)  
 
 ## TL;DR
 The Bespoke benchmark is proposed, collecting 2,870 sessions from 30 annotators over 3 weeks of real chat and search history. It constructs an evaluation framework with fine-grained preference ratings and diagnostic feedback to systematically assess the personalization capabilities of search-augmented LLMs. Findings indicate that current models score below 60 on average across all configurations, with the bottleneck for personalization lying in history reasoning rather than generation.

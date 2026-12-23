@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a7b6e4702d46d08e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defending against Backdoor Attacks via Module Switching
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a7b6e4702d46d08e
 **Code**: [https://github.com/weijun-l/module-switching-defense](https://github.com/weijun-l/module-switching-defense)  
 **Area**: Safety  
 **Keywords**: Backdoor Attack, Backdoor Defense, Model Merging, Module Switching, Evolutionary Search, Post-Training Defense  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/](https://en.papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/)  
 
 ## TL;DR
 Focusing on the post-training scenario where "suspicious pre-trained models are obtained without training data or trigger priors," this paper proposes **Module Switching Defense (MSD)**. By interchanging weights of specific layers or modules between multiple isomorphic models, MSD disrupts the "shortcut paths" that backdoors rely on. The authors theoretically prove that its backdoor deviation is strictly higher than Weight Averaging (WAG). An evolutionary search is employed to find optimal switching strategies, significantly reducing the Attack Success Rate (ASR) using only two models and 20–50 clean validation samples.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31c5ca985b16f332
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/actorfree_continuous_control_via_structurally_maximizable_qf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/actorfree_continuous_control_via_structurally_maximizable_qf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Actor-Free Continuous Control via Structurally Maximizable Q-Functions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18828](https://arxiv.org/abs/2510.18828)  
 **Code**: [https://github.com/USC-Lira/Q3C](https://github.com/USC-Lira/Q3C)  
 **Area**: Reinforcement Learning
-**Keywords**: actor-free Q-learning, continuous control, control points, wire-fitting, structural maximization
+**Keywords**: actor-free Q-learning, continuous control, control points, wire-fitting, structural maximization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/actorfree_continuous_control_via_structurally_maximizable_qf/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/actorfree_continuous_control_via_structurally_maximizable_qf/)  
 
 ## TL;DR
 

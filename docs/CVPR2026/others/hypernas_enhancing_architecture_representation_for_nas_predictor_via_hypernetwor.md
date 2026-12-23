@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 1cd09152b6d2de59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperNAS: Enhancing Architecture Representation for NAS Predictor via Hypernetwork
 
 **Conference**: CVPR 2026  
 **Area**: NAS / AutoML / Neural Predictors  
 **Keywords**: Neural Architecture Search, Performance Predictor, Hypernetwork, Multi-Task Learning, Few-shot  
 **Code**: Not disclosed  
+**Web**: [https://en.papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/](https://en.papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/)  
 
 ## TL;DR
 HyperNAS treats "weight generation via hypernetwork" as an auxiliary task alongside the NAS performance predictor. Both tasks share a GCN encoder, coupled with an adaptive multi-task loss using a preference coefficient. This enables the model to learn architecture representations with better generalization even with minimal labeled samples—achieving 97.60% top-1 on CIFAR-10 using at least 5x fewer samples.

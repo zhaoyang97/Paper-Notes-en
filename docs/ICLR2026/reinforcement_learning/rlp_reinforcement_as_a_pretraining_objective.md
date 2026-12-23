@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1272061817ccec22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlp_reinforcement_as_a_pretraining_objective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlp_reinforcement_as_a_pretraining_objective/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLP: Reinforcement as a Pretraining Objective
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01265](https://arxiv.org/abs/2510.01265)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Pretraining, Information Gain, Chain-of-Thought, Reinforcement Learning, Next-Token Prediction
+**Keywords**: Pretraining, Information Gain, Chain-of-Thought, Reinforcement Learning, Next-Token Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rlp_reinforcement_as_a_pretraining_objective/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlp_reinforcement_as_a_pretraining_objective/)  
 
 ## TL;DR
 

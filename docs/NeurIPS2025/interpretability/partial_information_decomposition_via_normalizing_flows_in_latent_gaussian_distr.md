@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa12c021d48df3b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/partial_information_decomposition_via_normalizing_flows_in_latent_gaussian_distr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/partial_information_decomposition_via_normalizing_flows_in_latent_gaussian_distr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partial Information Decomposition via Normalizing Flows in Latent Gaussian Distributions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04417](https://arxiv.org/abs/2510.04417)  
 **Code**: [https://github.com/warrenzha/flow-pid](https://github.com/warrenzha/flow-pid)  
 **Area**: Interpretability / Information Theory
-**Keywords**: Partial Information Decomposition, normalizing flow, Gaussian distribution, multimodal learning, mutual information
+**Keywords**: Partial Information Decomposition, normalizing flow, Gaussian distribution, multimodal learning, mutual information  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/partial_information_decomposition_via_normalizing_flows_in_latent_gaussian_distr/](https://en.papernotes.org/NeurIPS2025/interpretability/partial_information_decomposition_via_normalizing_flows_in_latent_gaussian_distr/)  
 
 ## TL;DR
 

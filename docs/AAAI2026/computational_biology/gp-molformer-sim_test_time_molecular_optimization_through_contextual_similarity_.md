@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 65f4bd8932191a7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GP-MoLFormer-Sim: Test Time Molecular Optimization through Contextual Similarity Guidance
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.05628](https://arxiv.org/abs/2506.05628)  
 **Code**: No public link  
 **Area**: AI for Science / Drug Discovery
-**Keywords**: molecular optimization, chemical language model, test-time guidance, genetic algorithm, SMILES, similarity-guided generation
+**Keywords**: molecular optimization, chemical language model, test-time guidance, genetic algorithm, SMILES, similarity-guided generation  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/](https://en.papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/)  
 
 ## TL;DR
 This paper proposes GP-MoLFormer-Sim, a training-free test-time molecular generation guidance method that leverages the contextual embeddings of a chemical language model (GP-MoLFormer) to estimate similarity to target molecules, dynamically adjusting logits during autoregressive decoding. Combined with a genetic algorithm (GP-MoLFormer-Sim+GA), the method achieves an average rank of 2nd across 23 tasks on the PMO benchmark and outperforms MOLLEO—which relies on GPT-4—under a strict black-box oracle setting.

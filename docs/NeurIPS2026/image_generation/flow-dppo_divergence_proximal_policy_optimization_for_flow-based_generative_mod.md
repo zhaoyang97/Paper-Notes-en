@@ -13,12 +13,16 @@ date: "2026-12-01"
 content_hash: 7007017eed9fc6fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow-based_generative_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow-based_generative_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow-DPPO: Divergence Proximal Policy Optimization for Flow Matching Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.11025](https://arxiv.org/abs/2606.11025)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching Models, Reinforcement Learning Fine-Tuning, Trust-Region Optimization, KL Divergence Masking, PPO Ratio Clipping
+**Keywords**: Flow Matching Models, Reinforcement Learning Fine-Tuning, Trust-Region Optimization, KL Divergence Masking, PPO Ratio Clipping  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow-based_generative_mod/](https://en.papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow-based_generative_mod/)  
 
 ## TL;DR
 Flow-DPPO replaces PPO ratio clipping with a mask that uses closed-form per-step Gaussian KL divergence without an additional model forward pass, improving rollout reuse in image-generation experiments.

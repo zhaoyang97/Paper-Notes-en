@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33f66c4ea8b3e7d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/adaptive_spectral_feature_forecasting_for_diffusion_sampling_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/adaptive_spectral_feature_forecasting_for_diffusion_sampling_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Spectral Feature Forecasting for Diffusion Sampling Acceleration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01623](https://arxiv.org/abs/2603.01623)  
 **Code**: [GitHub](https://hanjq17.github.io/Spectrum)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Sampling Acceleration, Feature Caching, Chebyshev Polynomials, Spectral Methods, training-free
+**Keywords**: Diffusion Sampling Acceleration, Feature Caching, Chebyshev Polynomials, Spectral Methods, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/adaptive_spectral_feature_forecasting_for_diffusion_sampling_acceleration/](https://en.papernotes.org/CVPR2026/image_generation/adaptive_spectral_feature_forecasting_for_diffusion_sampling_acceleration/)  
 
 ## TL;DR
 

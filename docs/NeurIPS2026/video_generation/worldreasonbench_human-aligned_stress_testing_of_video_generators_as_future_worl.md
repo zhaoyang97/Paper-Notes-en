@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=x1JYbqADOo](https://openreview.net/forum?id=x1JYbqADOo)  
 **Code**: [https://github.com/UniX-AI-Lab/WorldReasonBench/](https://github.com/UniX-AI-Lab/WorldReasonBench/)  
 **Area**: Video Generation  
-**Keywords**: Video Generation Evaluation, World Models, State Evolution Reasoning, Process-aware Verification, Human Preference Alignment
+**Keywords**: Video Generation Evaluation, World Models, State Evolution Reasoning, Process-aware Verification, Human Preference Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/](https://en.papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/)  
 
 ## TL;DR
 Reframes video generation evaluation as future world-state prediction conditioned on an initial state and action, introducing the 436-case 22-subcategory WorldReasonBench alongside the ~6K expert-preference WorldRewardBench to expose the persistent gap between superficial visual plausibility and physical/causal reasoning.

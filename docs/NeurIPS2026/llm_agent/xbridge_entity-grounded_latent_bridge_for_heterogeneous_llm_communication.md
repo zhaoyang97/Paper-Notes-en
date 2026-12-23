@@ -17,13 +17,17 @@ tags:
 - Decode-Free Communication
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/) for clean math rendering, diagrams, and cross-venue search.
+
 # XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.11676](https://arxiv.org/abs/2608.11676)  
 **Code**: [https://github.com/WooseongYang/XBridge](https://github.com/WooseongYang/XBridge)  
 **Area**: Others  
-**Keywords**: Heterogeneous LLM Communication, Multi-Agent Systems, Latent Bridge, Entity Grounding, Decode-Free Communication
+**Keywords**: Heterogeneous LLM Communication, Multi-Agent Systems, Latent Bridge, Entity Grounding, Decode-Free Communication  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/](https://en.papernotes.org/NeurIPS2026/llm_agent/xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication/)  
 
 ## TL;DR
 XBridge introduces the first decode-free dual-channel communication protocol for heterogeneous LLM multi-agent systems, aligning discrete entity identities via deterministic lexical anchor mapping while querying latent contextual enrichment through gated cross-attention, outperforming natural language communication by 14.3–21.4 pp across three model families and seven benchmarks with 11× lower latency.

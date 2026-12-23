@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: de195cd46df25723
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/parameta_towards_learning_disentangled_paralinguistic_speaking_styles_representa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/parameta_towards_learning_disentangled_paralinguistic_speaking_styles_representa/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.12289](https://arxiv.org/abs/2601.12289)  
 **Code**: [GitHub](https://github.com/haoweilou/ParaMETA)  
 **Area**: Others
-**Keywords**: Speaking Style Representation, Disentangled Embedding, Contrastive Learning, Prototype Learning, text-to-speech
+**Keywords**: Speaking Style Representation, Disentangled Embedding, Contrastive Learning, Prototype Learning, text-to-speech  
+**Web**: [https://en.papernotes.org/AAAI2026/others/parameta_towards_learning_disentangled_paralinguistic_speaking_styles_representa/](https://en.papernotes.org/AAAI2026/others/parameta_towards_learning_disentangled_paralinguistic_speaking_styles_representa/)  
 
 ## TL;DR
 

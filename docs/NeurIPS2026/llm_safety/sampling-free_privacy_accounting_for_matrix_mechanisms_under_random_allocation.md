@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 260121636safeacc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sampling-Free Privacy Accounting for Matrix Mechanisms under Random Allocation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.21636](https://arxiv.org/abs/2601.21636)  
 **OpenReview**: [https://openreview.net/forum?id=krYjrhQMCu](https://openreview.net/forum?id=krYjrhQMCu)  
 **Area**: LLM Safety  
-**Keywords**: Differential Privacy, Matrix Mechanism, Random Allocation, Rényi Divergence, Conditional Composition
+**Keywords**: Differential Privacy, Matrix Mechanism, Random Allocation, Rényi Divergence, Conditional Composition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/](https://en.papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/)  
 
 ## TL;DR
 This paper introduces the first deterministic, sampling-free privacy accounting framework for matrix mechanisms under random allocation (balls-in-bins subsampling), combining a cyclically banded dynamic programming Rényi accountant with a reverse-hazard conditional composition accountant to eliminate the $1/\delta$ sample scaling and probabilistic slack of Monte Carlo methods.

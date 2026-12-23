@@ -11,6 +11,10 @@ tags:
   - Temporal-Hierarchical Attention
 content_hash: 4069351881148dbf
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/recommender/understanding_the_core_generative_temporal-hierarchical_behavior_modeling_for_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/recommender/understanding_the_core_generative_temporal-hierarchical_behavior_modeling_for_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Core: Generative Temporal-Hierarchical Behavior Modeling for Recommendation
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 4069351881148dbf
 **Code**: [https://github.com/wzf2000/GAMER](https://github.com/wzf2000/GAMER)  
 **Area**: Recommender Systems  
 **Keywords**: multi-behavior recommendation, generative retrieval, temporal-hierarchical attention, core behavior, conversion rate prediction  
+**Web**: [https://en.papernotes.org/AAAI2027/recommender/understanding_the_core_generative_temporal-hierarchical_behavior_modeling_for_re/](https://en.papernotes.org/AAAI2027/recommender/understanding_the_core_generative_temporal-hierarchical_behavior_modeling_for_re/)  
 
 ## TL;DR
 

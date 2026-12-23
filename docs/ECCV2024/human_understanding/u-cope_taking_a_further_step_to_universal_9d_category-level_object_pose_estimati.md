@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 003a481bafd9a699
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/) for clean math rendering, diagrams, and cross-venue search.
+
 # U-COPE: Taking a Further Step to Universal 9D Category-Level Object Pose Estimation
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Human/Object Pose Understanding  
-**Keywords**: Category-level pose estimation, 9D pose, rigid objects, articulated objects, point pair features
+**Keywords**: Category-level pose estimation, 9D pose, rigid objects, articulated objects, point pair features  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/](https://en.papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)  
 
 ## TL;DR
 This paper proposes U-COPE, the first category-level 9D pose estimation framework that unifiedly handles both rigid and articulated objects. By redefining rigid objects as single-part articulated objects, this work unifies the problem definition, independently extracts features for each part using Point Pair Features (PPF), and predicts key pose parameters via a universal voting strategy, achieving state-of-the-art (SOTA) performance on both synthetic and real-world datasets.

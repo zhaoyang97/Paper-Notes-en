@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 635ce43f76362d95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mamba Goes HoME: Hierarchical Soft Mixture-of-Experts for 3D Medical Image Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.06363](https://arxiv.org/abs/2507.06363)  
 **Code**: [github.com/gmum/MambaHoME](https://github.com/gmum/MambaHoME)  
 **Area**: Medical Imaging
-**Keywords**: 3D Medical Image Segmentation, Mamba, Mixture-of-Experts, State Space Models, Hierarchical Routing
+**Keywords**: 3D Medical Image Segmentation, Mamba, Mixture-of-Experts, State Space Models, Hierarchical Routing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/](https://en.papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/)  
 
 ## TL;DR
 This paper proposes Mamba-HoME, an architecture that integrates a Hierarchical Soft Mixture-of-Experts (HoME) with the Mamba SSM. Through a two-level token routing mechanism, it achieves local-to-global feature modeling and surpasses existing state-of-the-art methods on 3D medical image segmentation across CT, MRI, and ultrasound modalities, while maintaining linear computational complexity.

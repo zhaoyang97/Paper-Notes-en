@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1692febfdf9c9c17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAS: Retrieval-And-Structuring for Knowledge-Intensive LLM Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.10996](https://arxiv.org/abs/2502.10996)  
 **Code**: Yes  
 **Area**: Graph Learning  
-**Keywords**: Retrieval-Augmented Generation, Knowledge Graph Construction, Iterative Retrieval, Graph-Structured Reasoning, LLM Generation
+**Keywords**: Retrieval-Augmented Generation, Knowledge Graph Construction, Iterative Retrieval, Graph-Structured Reasoning, LLM Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation/](https://en.papernotes.org/ICLR2026/graph_learning/ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation/)  
 
 ## TL;DR
 

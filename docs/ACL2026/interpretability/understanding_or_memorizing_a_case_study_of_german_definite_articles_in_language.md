@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dca23ef7e3c0877
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding or Memorizing? A Case Study of German Definite Articles in Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.09313](https://arxiv.org/abs/2601.09313)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Syntactic encoding, memory vs. generalization, German articles, gradient interpretability, Gradiend
+**Keywords**: Syntactic encoding, memory vs. generalization, German articles, gradient interpretability, Gradiend  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/](https://en.papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/)  
 
 ## TL;DR
 

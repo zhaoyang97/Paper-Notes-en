@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6a4e17ba10c41c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Simple Graphs: Neural Multi-Objective Routing on Multigraphs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.22095](https://arxiv.org/abs/2506.22095)  
 **Code**: [https://github.com/filiprydin/GMS](https://github.com/filiprydin/GMS)  
 **Area**: Combinatorial Optimization / Graph Neural Networks / Vehicle Routing Problem  
-**Keywords**: Multi-Objective Routing, Multigraphs, Graph Neural Networks, Autoregressive Construction, Pareto Optimization
+**Keywords**: Multi-Objective Routing, Multigraphs, Graph Neural Networks, Autoregressive Construction, Pareto Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/](https://en.papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/)  
 
 ## TL;DR
 This paper proposes GMS, the first neural combinatorial optimization routing method for multigraphs. It includes two variants: GMS-EB, which performs edge-level autoregressive construction directly on multigraphs, and GMS-DH, a dual-head approach that learns to prune multigraphs before node-level routing. GMS achieves performance close to the exact solver LKH on asymmetric multi-objective TSP and CVRP while being dozens of times faster.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d36947bec09e40e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thermal3D-GS: Physics-induced 3D Gaussians for Thermal Infrared Novel-view Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.08042](https://arxiv.org/abs/2409.08042)  
 **Code**: [Project Page](https://github.com/Thermal3DGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Thermal Infrared Imaging, Novel-view Synthesis, 3D Gaussian Splatting, Physical Modeling, Atmospheric Transmission
+**Keywords**: Thermal Infrared Imaging, Novel-view Synthesis, 3D Gaussian Splatting, Physical Modeling, Atmospheric Transmission  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/](https://en.papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)  
 
 ## TL;DR
 

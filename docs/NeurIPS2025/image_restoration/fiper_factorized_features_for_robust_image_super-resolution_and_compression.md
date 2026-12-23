@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 85ee82f1f4d01dc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/fiper_factorized_features_for_robust_image_super-resolution_and_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/fiper_factorized_features_for_robust_image_super-resolution_and_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # FIPER: Factorized Features for Robust Image Super-Resolution and Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.18083](https://arxiv.org/abs/2410.18083)  
 **Code**: [Project Page](https://jayisaking.github.io/FIPER/)  
 **Area**: Image Restoration / Super-Resolution and Compression
-**Keywords**: super-resolution, image compression, factorized features, basis-coefficient decomposition, coordinate transformation, multi-frequency modulation, multi-frame compression
+**Keywords**: super-resolution, image compression, factorized features, basis-coefficient decomposition, coordinate transformation, multi-frequency modulation, multi-frame compression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/fiper_factorized_features_for_robust_image_super-resolution_and_compression/](https://en.papernotes.org/NeurIPS2025/image_restoration/fiper_factorized_features_for_robust_image_super-resolution_and_compression/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4062f97893743b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/privacy-protected_retrieval-augmented_generation_for_knowledge_graph_question_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/privacy-protected_retrieval-augmented_generation_for_knowledge_graph_question_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy-protected Retrieval-Augmented Generation for Knowledge Graph Question Answering
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.08785](https://arxiv.org/abs/2508.08785)  
 **Code**: [https://github.com/NLPGM/ARoG](https://github.com/NLPGM/ARoG)  
 **Area**: AI Safety
-**Keywords**: Privacy-preserving RAG, Knowledge Graph Question Answering, Entity Anonymization, Abstract Reasoning, LLM Privacy
+**Keywords**: Privacy-preserving RAG, Knowledge Graph Question Answering, Entity Anonymization, Abstract Reasoning, LLM Privacy  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/privacy-protected_retrieval-augmented_generation_for_knowledge_graph_question_an/](https://en.papernotes.org/AAAI2026/llm_safety/privacy-protected_retrieval-augmented_generation_for_knowledge_graph_question_an/)  
 
 ## TL;DR
 

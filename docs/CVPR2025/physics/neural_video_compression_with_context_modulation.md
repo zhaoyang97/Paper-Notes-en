@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63ead5f70a70d3eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/neural_video_compression_with_context_modulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/neural_video_compression_with_context_modulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Video Compression with Context Modulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.14541](https://arxiv.org/abs/2505.14541)  
 **Code**: [https://github.com/Austin4USTC/DCMVC](https://github.com/Austin4USTC/DCMVC)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Neural Video Compression, Temporal Context Modeling, Conditional Coding, Flow Guidance, Feature Compensation
+**Keywords**: Neural Video Compression, Temporal Context Modeling, Conditional Coding, Flow Guidance, Feature Compensation  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/neural_video_compression_with_context_modulation/](https://en.papernotes.org/CVPR2025/physics/neural_video_compression_with_context_modulation/)  
 
 ## TL;DR
 Proposed the DCMVC framework, which modulates temporal context in two steps: flow orientation and context compensation. By fully utilizing reference information in both the pixel domain and the feature domain, it achieves compression performance that saves an average of 22.7% bitrate compared to H.266/VVC and 10.1% bitrate compared to the previous SOTA, DCVC-FM.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a71b5ed1d4c32025
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/causal_inference/image_quality_assessment_investigating_causal_perceptual_effects_with_abductive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/causal_inference/image_quality_assessment_investigating_causal_perceptual_effects_with_abductive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Quality Assessment: Investigating Causal Perceptual Effects with Abductive Counterfactual Inference
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16939](https://arxiv.org/abs/2412.16939)  
 **Code**: [https://anonymous.4open.science/r/DeepCausalQuality-25BC](https://anonymous.4open.science/r/DeepCausalQuality-25BC)  
 **Area**: Causal Inference  
-**Keywords**: Image Quality Assessment, Causal Inference, Counterfactual Inference, Full-Reference IQA, Perceptual Quality
+**Keywords**: Image Quality Assessment, Causal Inference, Counterfactual Inference, Full-Reference IQA, Perceptual Quality  
+**Web**: [https://en.papernotes.org/CVPR2025/causal_inference/image_quality_assessment_investigating_causal_perceptual_effects_with_abductive_/](https://en.papernotes.org/CVPR2025/causal_inference/image_quality_assessment_investigating_causal_perceptual_effects_with_abductive_/)  
 
 ## TL;DR
 This paper formulates Full-Reference Image Quality Assessment (FR-IQA) as a counterfactual inference problem. By using a Structural Causal Model (SCM), it distinguishes between the causal components related to perceptual quality and the noise components in deep features. This achieves training-free, backbone-agnostic robust quality prediction, obtaining competitive performance on multiple benchmark datasets.

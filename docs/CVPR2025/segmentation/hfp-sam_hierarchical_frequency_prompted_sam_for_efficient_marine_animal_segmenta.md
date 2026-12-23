@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51bd58a3ed2df0e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/) for clean math rendering, diagrams, and cross-venue search.
+
 # HFP-SAM: Hierarchical Frequency Prompted SAM for Efficient Marine Animal Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12708](https://arxiv.org/abs/2603.12708)  
 **Code**: [GitHub](https://github.com/Drchip61/TIP-HFP-SAM)  
 **Area**: Segmentation / Marine Animal  
-**Keywords**: SAM Adapter, Frequency Domain Prior, Point Prompt Generation, Mamba Decoder, Marine Animal Segmentation
+**Keywords**: SAM Adapter, Frequency Domain Prior, Point Prompt Generation, Mamba Decoder, Marine Animal Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/](https://en.papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/)  
 
 ## TL;DR
 HFP-SAM proposes a hierarchical frequency-prompted SAM framework. By injecting marine scene information through a Frequency Guided Adapter (FGA), automatically generating high-quality point prompts via Frequency-aware Point Selection (FPS), and decoding efficiently with Full-view Mamba (FVM), it achieves SOTA performance on four marine animal segmentation datasets.

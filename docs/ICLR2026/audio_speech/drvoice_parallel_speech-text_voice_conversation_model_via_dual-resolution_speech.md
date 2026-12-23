@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8be218104929fec1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # DrVoice: Parallel Speech-Text Voice Conversation Model via Dual-Resolution Speech Representations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h5AiVx0Aiv](https://openreview.net/forum?id=h5AiVx0Aiv)  
 **Code**: https://github.com/FunAudioLLM/Fun-Audio-Chat  
 **Area**: Voice Conversation / Speech Foundation Models / Multimodal  
-**Keywords**: Joint Speech-Text Modeling, Dual-Resolution Representations, End-to-End Voice Conversation, Speech Token Grouping, Parallel Decoding
+**Keywords**: Joint Speech-Text Modeling, Dual-Resolution Representations, End-to-End Voice Conversation, Speech Token Grouping, Parallel Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/](https://en.papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/)  
 
 ## TL;DR
 DrVoice reduces the speech frame rate entering the LLM from the mainstream 12.5Hz to 5Hz. By employing a dual-resolution scheme—"compression via grouping for understanding and a specialized refinement head at the original frame rate for generation"—this approach saves nearly 50% of training GPU hours and mitigates the frame rate mismatch between speech and text tokens. The 7B open-source model achieves SOTA performance across OpenAudioBench, VoiceBench, UltraEval-Audio, and Big Bench Audio.

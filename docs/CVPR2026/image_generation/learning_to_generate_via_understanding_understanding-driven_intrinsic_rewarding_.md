@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 1662cbca7b42f4a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/learning_to_generate_via_understanding_understanding-driven_intrinsic_rewarding_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/learning_to_generate_via_understanding_understanding-driven_intrinsic_rewarding_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Generate via Understanding: Understanding-Driven Intrinsic Rewarding for Unified Multimodal Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06043](https://arxiv.org/abs/2603.06043)  
 **Area**: Image Generation / Unified Multimodal Models  
-**Keywords**: Unified Multimodal Models (UMM), Self-supervised Reinforcement Learning, Intrinsic Reward, Text-Image Alignment, GRPO, Understanding-driven Generation
+**Keywords**: Unified Multimodal Models (UMM), Self-supervised Reinforcement Learning, Intrinsic Reward, Text-Image Alignment, GRPO, Understanding-driven Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/learning_to_generate_via_understanding_understanding-driven_intrinsic_rewarding_/](https://en.papernotes.org/CVPR2026/image_generation/learning_to_generate_via_understanding_understanding-driven_intrinsic_rewarding_/)  
 
 ## TL;DR
 Ours proposes GvU, which leverages the visual understanding branch of a Unified Multimodal Model (UMM) as an intrinsic reward signal. By constructing a self-supervised RL framework (based on GRPO) through token-level text-image alignment probabilities, it iteratively improves T2I generation quality without external supervision. It achieves a 43.3% improvement on GenEval++, and the enhanced generation in turn promotes fine-grained understanding.

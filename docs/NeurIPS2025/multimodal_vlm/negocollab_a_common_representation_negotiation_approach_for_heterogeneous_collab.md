@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7e2a910c8d03529
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/negocollab_a_common_representation_negotiation_approach_for_heterogeneous_collab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/negocollab_a_common_representation_negotiation_approach_for_heterogeneous_collab/) for clean math rendering, diagrams, and cross-venue search.
+
 # NegoCollab: A Common Representation Negotiation Approach for Heterogeneous Collaborative Perception
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27647](https://arxiv.org/abs/2510.27647)  
 **Code**: None  
 **Area**: Multimodal VLM / Collaborative Perception
-**Keywords**: Collaborative Perception, Heterogeneity, Common Representation, Domain Adaptation, Autonomous Driving
+**Keywords**: Collaborative Perception, Heterogeneity, Common Representation, Domain Adaptation, Autonomous Driving  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/negocollab_a_common_representation_negotiation_approach_for_heterogeneous_collab/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/negocollab_a_common_representation_negotiation_approach_for_heterogeneous_collab/)  
 
 ## TL;DR
 

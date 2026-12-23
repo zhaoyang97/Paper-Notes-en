@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9590e7c1de061c6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/sdtrack_a_baseline_for_event-based_tracking_via_spiking_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/sdtrack_a_baseline_for_event-based_tracking_via_spiking_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDTrack: A Baseline for Event-based Tracking via Spiking Neural Networks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_SDTrack_A_Baseline_for_Event-based_Tracking_via_Spiking_Neural_Networks_CVPR_2026_paper.html)  
 **Code**: https://github.com/YmShan/SDTrack  
 **Area**: Video Understanding  
-**Keywords**: Event Camera, Single Object Tracking, Spiking Neural Networks, Spike-driven Transformer, Event Aggregation
+**Keywords**: Event Camera, Single Object Tracking, Spiking Neural Networks, Spike-driven Transformer, Event Aggregation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/sdtrack_a_baseline_for_event-based_tracking_via_spiking_neural_networks/](https://en.papernotes.org/CVPR2026/video_understanding/sdtrack_a_baseline_for_event-based_tracking_via_spiking_neural_networks/)  
 
 ## TL;DR
 This paper proposes SDTrack, the first fully Spiking Neural Network (SNN) based Transformer pipeline for event tracking. By utilizing Global Trajectory Prompt (GTP), asynchronous event streams are aggregated into 3-channel event frames rich in trajectory information. A full spike-driven SNN Transformer tracker, featuring Intrinsic Position Learning (IPL), predicts target boxes end-to-end. SDTrack achieves competitive or SOTA accuracy on three event-tracking benchmarks with minimal parameters and energy consumption (Tiny version: 19.61M / 8.16mJ).

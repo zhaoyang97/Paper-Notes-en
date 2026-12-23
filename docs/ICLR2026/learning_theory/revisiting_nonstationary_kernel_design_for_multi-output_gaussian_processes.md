@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ba54ce142460fe64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Nonstationary Kernel Design for Multi-Output Gaussian Processes
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vFfujX5Ygn](https://openreview.net/forum?id=vFfujX5Ygn)  
 **Code**: https://github.com/KrnteXu/MO-LRN  
 **Area**: Gaussian processes / probabilistic ML  
-**Keywords**: Multi-output Gaussian processes, nonstationary kernels, spectral-kernel duality, low-rank spectral density, uncertainty modeling
+**Keywords**: Multi-output Gaussian processes, nonstationary kernels, spectral-kernel duality, low-rank spectral density, uncertainty modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/)  
 
 ## TL;DR
 This paper revisits nonstationary kernel design for multi-output Gaussian processes (MOGPs) from the spectral domain. It proposes a more general multi-output spectral-kernel duality and constructs the MO-LRN kernel using a low-rank matrix-valued spectral density. This approach significantly improves performance in regression, interpolation, and missing data imputation while maintaining linear parameter scaling.

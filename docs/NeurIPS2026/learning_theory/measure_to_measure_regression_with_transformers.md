@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: 7d18dcf1781066a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measure-to-measure Regression with Transformers
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.28075](https://arxiv.org/abs/2605.28075)  
 **Area**: Learning Theory  
-**Keywords**: Measure-to-Measure Regression, Flow Matching, Transformers, Mean-Field Dynamics, Single-Cell Perturbation Response
+**Keywords**: Measure-to-Measure Regression, Flow Matching, Transformers, Mean-Field Dynamics, Single-Cell Perturbation Response  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/](https://en.papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/)  
 
 ## TL;DR
 This paper formalizes nonlinear measure-to-measure (M2M) regression and leverages the inherent mean-field and measure-dependent structure of transformers to introduce static pushforward maps and dynamic Transformer Flow Matching (M2M-TFM) operators for continuous distributional extrapolation.

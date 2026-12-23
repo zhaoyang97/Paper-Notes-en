@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5b2d9b954a58629
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # VQ-FocusAmbiguity: Acknowledging Focus Ambiguity in Visual Questions
 
 **Conference**: ICCV 2025  
 **arXiv**: [2501.02201](https://arxiv.org/abs/2501.02201)  
 **Code**: [https://vizwiz.org/tasks-and-datasets/focus-ambiguity-in-visual-questions/](https://vizwiz.org/tasks-and-datasets/focus-ambiguity-in-visual-questions/)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Question Answering, Focus Ambiguity, Grounding, Ambiguity Detection, VQA Benchmark
+**Keywords**: Visual Question Answering, Focus Ambiguity, Grounding, Ambiguity Detection, VQA Benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/](https://en.papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/)  
 
 ## TL;DR
 This work is the first to address "focus ambiguity" in VQA—where language in a question can point to multiple plausible regions in an image. The authors construct the VQ-FocusAmbiguity dataset comprising 5,500 samples, laying the foundation for developing ambiguity-aware VQA systems.

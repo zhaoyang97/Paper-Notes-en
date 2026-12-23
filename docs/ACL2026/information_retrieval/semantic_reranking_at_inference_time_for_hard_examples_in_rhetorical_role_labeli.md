@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b688251eed8da33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Reranking at Inference Time for Hard Examples in Rhetorical Role Labeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.18007](https://arxiv.org/abs/2605.18007)  
 **Code**: [GitHub](https://github.com/AnasBelfathi/rise-framework)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Rhetorical Role Labeling, Inference-time Reranking, Label Semantics, Contrastive Learning, Hard Examples
+**Keywords**: Rhetorical Role Labeling, Inference-time Reranking, Label Semantics, Contrastive Learning, Hard Examples  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/](https://en.papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/)  
 
 ## TL;DR
 This paper proposes RiSE, an inference-time semantic reranking framework that automatically identifies low-confidence hard examples and utilizes label semantic representations obtained from contrastive learning to rerank model outputs. It achieves an average gain of +9.15 macro-F1 on hard examples across eight Rhetorical Role Labeling datasets.

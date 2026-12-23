@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4eb06a4fa6605796
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Superpixel-Informed Implicit Neural Representation for Multi-Dimensional Data
 
 **Conference**: ECCV 2024  
 **arXiv**: [2411.11356](https://arxiv.org/abs/2411.11356)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Implicit Neural Representation, Superpixel, Multi-Dimensional Data Recovery, Attention Mechanism, Dictionary Learning
+**Keywords**: Implicit Neural Representation, Superpixel, Multi-Dimensional Data Recovery, Attention Mechanism, Dictionary Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/](https://en.papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/)  
 
 ## TL;DR
 

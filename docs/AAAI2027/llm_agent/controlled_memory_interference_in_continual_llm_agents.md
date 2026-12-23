@@ -11,12 +11,17 @@ tags:
   - Adaptive Retrieval
 content_hash: 32607f01bc265663
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controlled Memory Interference in Continual LLM Agents
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2608.07622](https://arxiv.org/abs/2608.07622)  
 **Area**: LLM Agent  
 **Keywords**: long-term memory, continual agents, memory interference, adaptive retrieval, state updates  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents/](https://en.papernotes.org/AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4f96d2b66a7ab525
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4f96d2b66a7ab525
 **Code**: https://github.com/jiayingwu19/DeceptionDecoded  
 **Area**: Multimodal VLM / Multimodal Misinformation Detection  
 **Keywords**: Multimodal Misinformation Detection, Creator Intent, Vision-Language Models, News Credibility, Synthetic Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/](https://en.papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/)  
 
 ## TL;DR
 This paper introduces DECEPTIONDECODED: a large-scale multimodal news benchmark anchored in credible news contexts that explicitly models misleading creator intent. Using 12,000 image-text samples, it diagnoses VLM vulnerabilities to content that is "surface-consistent but intentionally misleading" and demonstrates that fine-tuning on such data improves general multimodal misinformation detection.

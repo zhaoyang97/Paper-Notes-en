@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1b1b483f73effd4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reversible Primitive–Composition Alignment for Continual Vision–Language Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eiTy6AYeQi](https://openreview.net/forum?id=eiTy6AYeQi)  
 **Area**: Multimodal VLM / Continual Learning  
 **Keywords**: Continual Learning, Vision-Language Models, Compositional Generalization, Reversible Mapping, Spectral Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/)  
 
 ## TL;DR
 Addressing the overlooked phenomenon in VLM sequential adaptation where "primitive recognition remains while compositional ability degrades," this paper proposes COMPO-REALIGN—a lightweight alignment head. It utilizes a Cayley orthogonal reversible composer to synthesize composition embeddings from primitive embeddings, treats text and synthetic compositions as dual positive samples for images via a multi-positive InfoNCE, and clips gradients using a spectral trust region when alignment sensitivity inflates. It improves the strongest baseline by +2.4 R@1 and reduces forgetting by approximately 40% in compositional DIL and multi-domain MTIL retrieval tasks.

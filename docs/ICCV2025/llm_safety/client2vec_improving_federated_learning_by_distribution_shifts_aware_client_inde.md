@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0be8db32bd1ad4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/) for clean math rendering, diagrams, and cross-venue search.
+
 # Client2Vec: Improving Federated Learning by Distribution Shifts Aware Client Indexing
 
 **Conference**: ICCV 2025
 **arXiv**: [2405.16233](https://arxiv.org/abs/2405.16233)  
 **Code**: [https://github.com/LINs-lab/client2vec](https://github.com/LINs-lab/client2vec)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Distribution Shifts, Client Indexing, CLIP, Non-IID Data
+**Keywords**: Federated Learning, Distribution Shifts, Client Indexing, CLIP, Non-IID Data  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/](https://en.papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/)  
 
 ## TL;DR
 

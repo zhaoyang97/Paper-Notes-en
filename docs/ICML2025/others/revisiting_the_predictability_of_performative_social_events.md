@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5b4b8ffe654d93d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting the Predictability of Performative, Social Events
 
 **Conference**: ICML2025  
 **arXiv**: [2503.11713](https://arxiv.org/abs/2503.11713)  
 **Code**: None (theoretical work)  
 **Area**: Social Prediction / Performative Prediction / Learning Theory  
-**Keywords**: performative prediction, multicalibration, outcome indistinguishability, social prediction, online learning
+**Keywords**: performative prediction, multicalibration, outcome indistinguishability, social prediction, online learning  
+**Web**: [https://en.papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/](https://en.papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e835f8ac7b5105ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/shallow_flow_matching_for_coarse-to-fine_text-to-speech_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/shallow_flow_matching_for_coarse-to-fine_text-to-speech_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shallow Flow Matching for Coarse-to-Fine Text-to-Speech Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12226](https://arxiv.org/abs/2505.12226)  
 **Code**: [Available](https://ydqmkkx.github.io/SFMDemo/)  
 **Area**: 3D Vision
-**Keywords**: Flow Matching, TTS, Coarse-to-Fine Generation, Shallow Inference, ODE Solving
+**Keywords**: Flow Matching, TTS, Coarse-to-Fine Generation, Shallow Inference, ODE Solving  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/shallow_flow_matching_for_coarse-to-fine_text-to-speech_synthesis/](https://en.papernotes.org/NeurIPS2025/audio_speech/shallow_flow_matching_for_coarse-to-fine_text-to-speech_synthesis/)  
 
 ## TL;DR
 

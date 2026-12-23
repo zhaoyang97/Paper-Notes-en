@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ad727b932010a9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/) for clean math rendering, diagrams, and cross-venue search.
+
 # V²-SAM: Marrying SAM2 with Multi-Prompt Experts for Cross-View Object Correspondence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_V2-SAM_Marrying_SAM2_with_Multi-Prompt_Experts_for_Cross-View_Object_Correspondence_CVPR_2026_paper.html)  
 **Code**: To be released (as promised in the paper)  
 **Area**: Segmentation / Cross-View Correspondence  
-**Keywords**: SAM2, Cross-View Correspondence, Ego-Exo, Coordinate Prompts, Multi-Expert MoE
+**Keywords**: SAM2, Cross-View Correspondence, Ego-Exo, Coordinate Prompts, Multi-Expert MoE  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/](https://en.papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/)  
 
 ## TL;DR
 V²-SAM transforms the single-view segmentation foundation model SAM2 into a cross-view object correspondence framework. It employs a geometry-aware coordinate prompt generator (V2-Anchor) and an appearance-aware visual prompt generator (V2-Visual) to address "where the target is" and "what the target looks like," respectively. A three-expert MoE architecture coupled with a Posterior Cycle-Consistency Selector (PCCS) adaptively identifies the most reliable prediction, achieving new SOTA results on Ego-Exo4D, DAVIS-17, and HANDAL-X.

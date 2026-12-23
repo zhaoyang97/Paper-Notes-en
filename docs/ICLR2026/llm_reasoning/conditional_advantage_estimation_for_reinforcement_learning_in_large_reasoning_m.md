@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 903569c44563446a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Advantage Estimation for Reinforcement Learning in Large Reasoning Models
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 903569c44563446a
 **Code**: [https://github.com/the-secret-key/CANON](https://github.com/the-secret-key/CANON) (§CANON in the paper, subject to repository name)  
 **Area**: LLM Reasoning / RLVR  
 **Keywords**: RLVR, GRPO, Advantage Estimation, Conditional Grouping, Entropy, Token Efficiency, Reasoning Models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/](https://en.papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/)  
 
 ## TL;DR
 CANON eschews predefined directional priors such as "higher entropy is better" or "shorter length is better." Instead, it sorts sampled responses for the same query by a target metric (entropy or length) and splits them into two groups. By utilizing **inter-group comparisons** to automatically discover which metric trend favors accuracy and **intra-group comparisons** to select superior responses within the same trend, CANON amplifies the effective influence of target metrics without the need for manual penalty term tuning.

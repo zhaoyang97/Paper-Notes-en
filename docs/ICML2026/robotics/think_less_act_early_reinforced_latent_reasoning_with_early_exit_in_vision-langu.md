@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6f9adf3d6aff0c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Less, Act Early: Reinforced Latent Reasoning with Early Exit in Vision-Language-Action Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.15099](https://arxiv.org/abs/2606.15099)  
 **Code**: TBD  
 **Area**: Robotics/Embodied AI  
-**Keywords**: Vision-Language-Action Models, Latent Reasoning, Reinforcement Learning, Early Exit, POMDP
+**Keywords**: Vision-Language-Action Models, Latent Reasoning, Reinforcement Learning, Early Exit, POMDP  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/](https://en.papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/)  
 
 ## TL;DR
 To address the issues of low speed and error accumulation in explicit Chain-of-Thought (CoT) for VLA, the authors propose AVA-VLA—modeling reasoning as a sequence of invisible latent variables, using Reinforcement Learning (RL) to denoise the latent trajectory, and employing an early exit mechanism to adaptively determine reasoning steps based on state confidence. It achieves a 98.3% average success rate on LIBERO while being approximately 6 times faster than explicit CoT reasoning.

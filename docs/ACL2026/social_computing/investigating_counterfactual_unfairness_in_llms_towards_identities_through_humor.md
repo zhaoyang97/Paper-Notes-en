@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8959cea603bc9363
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/investigating_counterfactual_unfairness_in_llms_towards_identities_through_humor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/investigating_counterfactual_unfairness_in_llms_towards_identities_through_humor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Counterfactual Unfairness in LLMs towards Identities through Humor
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18729](https://arxiv.org/abs/2604.18729)  
 **Code**: [GitHub](https://github.com/) (Code and Dataset provided)  
 **Area**: AI Fairness / LLM Bias  
-**Keywords**: Counterfactual Fairness, Humor Bias, Identity Bias, LLM Refusal Behavior, Social Privilege Hierarchy
+**Keywords**: Counterfactual Fairness, Humor Bias, Identity Bias, LLM Refusal Behavior, Social Privilege Hierarchy  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/investigating_counterfactual_unfairness_in_llms_towards_identities_through_humor/](https://en.papernotes.org/ACL2026/social_computing/investigating_counterfactual_unfairness_in_llms_towards_identities_through_humor/)  
 
 ## TL;DR
 

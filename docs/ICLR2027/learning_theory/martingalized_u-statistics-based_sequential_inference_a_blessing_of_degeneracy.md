@@ -14,13 +14,17 @@ content_hash: 5cf39a7d83799697
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Martingalized U-statistics-based sequential inference: a blessing of degeneracy
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.00753](https://arxiv.org/abs/2611.00753)  
 **OpenReview**: [https://openreview.net/forum?id=3AaAwSvSXV](https://openreview.net/forum?id=3AaAwSvSXV)  
 **Area**: Learning Theory  
-**Keywords**: degenerate U-statistics, sequential inference, confidence sequences, martingalization, kernel testing
+**Keywords**: degenerate U-statistics, sequential inference, confidence sequences, martingalization, kernel testing  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy/](https://en.papernotes.org/ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy/)  
 
 ## TL;DR
 By row-normalizing degenerate degree-two U-statistics into a martingale on a harmonic variance clock, this paper establishes a strong Gaussian approximation with online variance/covariance estimation to deliver spectrum-free asymptotic confidence sequences, one-sided sequential tests, and multivariate Mahalanobis confidence ellipsoids.

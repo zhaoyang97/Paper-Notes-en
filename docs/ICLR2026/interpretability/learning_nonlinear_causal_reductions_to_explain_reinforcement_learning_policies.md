@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b840812442acce2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Nonlinear Causal Reductions to Explain Reinforcement Learning Policies
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/akekic/targeted-causal-reduction.git](https://github.com/akekic/targeted-causal-reduction.git)  
 **Area**: Interpretability / Causal Inference / Reinforcement Learning  
 **Keywords**: Explainable RL, Policy-level explanation, Causal model reduction, Interventional consistency, Nonlinear TCR  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/](https://en.papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/)  
 
 ## TL;DR
 The paper models the question "why an RL policy succeeds or fails" as a causal model reduction problem. By injecting random perturbations into actions as interventions, it learns a simplified causal model consisting of only two variables: "high-level cause $Z$ → high-level target $Y$." Using **Nonlinear Targeted Causal Reduction (nTCR)**, it distills state/action patterns that truly influence cumulative rewards, providing global, causal, and interpretable explanations of policy behavior.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fe2c805182135ca1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # BigMaQ: A Big Macaque Motion and Animation Dataset Bridging Image and 3D Pose Representations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fe2c805182135ca1
 **Code**: [https://martinivis.github.io/BigMaQ/](https://martinivis.github.io/BigMaQ/)  
 **Area**: Human Understanding  
 **Keywords**: Macaque, Multi-view MoCap, 3D Surface Mesh, Articulated Pose, Action Recognition, Non-human Primates  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/](https://en.papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/)  
 
 ## TL;DR
 BigMaQ utilizes 16 calibrated cameras for markerless multi-view motion capture of real macaques, coupling "individual-specific textured 3D surface meshes + frame-wise joint rotation poses" with "ethological action labels." This constitutes the first large-scale non-human primate dataset capable of feeding generative 3D pose vectors directly into action recognition, demonstrating that adding this pose description consistently improves mAP across various vision backbones.

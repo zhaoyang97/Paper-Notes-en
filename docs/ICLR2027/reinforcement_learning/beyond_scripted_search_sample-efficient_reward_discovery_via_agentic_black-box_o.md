@@ -14,6 +14,9 @@ content_hash: d473d9526715260e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=JZSS6Stlhv](https://openreview.net/forum?id=JZSS6Stlhv)  
 **Code**: [https://anonymous.4open.science/r/arbo-30C6/](https://anonymous.4open.science/r/arbo-30C6/)  
 **Area**: Reinforcement Learning  
-**Keywords**: Reward Discovery, Agentic Black-box Optimization, RL Control, Sample Efficiency, LLM Agent
+**Keywords**: Reward Discovery, Agentic Black-box Optimization, RL Control, Sample Efficiency, LLM Agent  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/](https://en.papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/)  
 
 ## TL;DR
 This paper introduces ARBO (Agentic Reward Black-box Optimization), which replaces scripted LLM reward-search heuristics with a tool-using LLM agent that inspects the complete evaluation history at run time to iteratively propose reward code, improving mean Bi-DexHands manipulation success rate by 29.9% and power-grid operation score by 192.8% over baseline means under a shared evaluation budget.

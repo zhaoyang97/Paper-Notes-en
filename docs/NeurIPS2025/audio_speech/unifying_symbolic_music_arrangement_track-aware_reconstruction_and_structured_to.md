@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bd16a5756440c24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Symbolic Music Arrangement: Track-Aware Reconstruction and Structured Tokenization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2408.15176](https://arxiv.org/abs/2408.15176)  
 **Code**: [https://www.oulongshen.xyz/automatic_arrangement](https://www.oulongshen.xyz/automatic_arrangement)  
 **Area**: Audio & Speech / Symbolic Music Generation
-**Keywords**: music arrangement, symbolic music, multi-track music generation, music tokenization, self-supervised learning
+**Keywords**: music arrangement, symbolic music, multi-track music generation, music tokenization, self-supervised learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/](https://en.papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/)  
 
 ## TL;DR
 This paper proposes a unified symbolic music arrangement framework that employs a segment-level self-supervised reconstruction objective (decoupling content from instrument style) and a novel multi-track tokenization scheme REMI-z, enabling a single pretrained model to handle diverse arrangement tasks—including orchestral arrangement, piano reduction, and drum arrangement—while surpassing task-specific state-of-the-art methods across all three benchmarks.

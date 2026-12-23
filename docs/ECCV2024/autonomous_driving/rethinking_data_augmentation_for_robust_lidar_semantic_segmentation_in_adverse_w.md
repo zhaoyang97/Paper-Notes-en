@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 073b1333cbeaed47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Data Augmentation for Robust LiDAR Semantic Segmentation in Adverse Weather
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.02286](https://arxiv.org/abs/2407.02286)  
 **Code**: [Yes](https://github.com/engineerJPark/LiDARWeather)  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR Semantic Segmentation, Adverse Weather Robustness, Data Augmentation, Deep Q-Learning, Point Clouds
+**Keywords**: LiDAR Semantic Segmentation, Adverse Weather Robustness, Data Augmentation, Deep Q-Learning, Point Clouds  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/)  
 
 ## TL;DR
 

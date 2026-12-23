@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7bf8543679219886
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibration-Aware Policy Optimization for Reasoning LLMs
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 7bf8543679219886
 **Code**: TBD  
 **Area**: LLM Reasoning / RL / Calibration  
 **Keywords**: GRPO, Calibration, AUC consistency, advantage estimation, inference-time scaling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/](https://en.papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/)  
 
 ## TL;DR
 The authors first prove that the "reward-only" advantage estimation in GRPO-like algorithms is equivalent to an AUC-inconsistent surrogate ($\phi(t)=-t$, violating scale-invariance), which leads to a continuous degradation of relative calibration (perplexity AUC) even as accuracy increases. Accordingly, they propose CAPO: replacing the advantage with a "pairwise, uncertainty-aware" form based on a logistic AUC consistent surrogate, further enhanced by denoising masking using reference-model PPL. On Qwen2.5-Math 1.5B/7B, CAPO achieves +15~25% calibration improvements with comparable or superior accuracy to GRPO, and an additional 5% gain in AIME inference-time scaling.

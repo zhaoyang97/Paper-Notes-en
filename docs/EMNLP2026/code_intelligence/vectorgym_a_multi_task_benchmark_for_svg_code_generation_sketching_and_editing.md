@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 87a48538fb057bb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # VectorGym: A Multi-Task Benchmark for SVG Code Generation, Sketching and Editing
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.820/)  
 **Code**: [https://github.com/ServiceNow/VectorGym](https://github.com/ServiceNow/VectorGym)  
 **Area**: Code Intelligence  
-**Keywords**: SVG Code Generation, Multimodal Benchmark, SVG Editing, Sketch-to-SVG, Reinforcement Learning
+**Keywords**: SVG Code Generation, Multimodal Benchmark, SVG Editing, Sketch-to-SVG, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/](https://en.papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/)  
 
 ## TL;DR
 VectorGym establishes an expert-annotated benchmark spanning Sketch2SVG, complex multi-step SVG Editing, Text2SVG, and SVG Captioning, coupled with a rendering-reward curriculum RL baseline that pushes an 8B VLM past frontier commercial models.

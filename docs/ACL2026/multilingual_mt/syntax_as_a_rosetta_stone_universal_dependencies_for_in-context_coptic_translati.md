@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1dbb628b26870a32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Syntax as a Rosetta Stone: Universal Dependencies for In-Context Coptic Translation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18758](https://arxiv.org/abs/2604.18758)  
 **Code**: [GitHub](https://github.com/gucorpling/in-context-coptic-translation)  
 **Area**: Low-Resource Machine Translation / Multilingual NLP  
-**Keywords**: Low-Resource Machine Translation, Coptic, Universal Dependencies, In-Context Learning, Syntax Enhancement
+**Keywords**: Low-Resource Machine Translation, Coptic, Universal Dependencies, In-Context Learning, Syntax Enhancement  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/](https://en.papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/)  
 
 ## TL;DR
 

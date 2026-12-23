@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb513bfd43caa021
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does FLUX Already Know How to Perform Physically Plausible Image Composition?
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.21278](https://arxiv.org/abs/2509.21278)  
 **Code**: [GitHub](https://github.com/ZhumingLian/SHINE)  
 **Area**: Image Generation  
-**Keywords**: image composition, training-free, diffusion model, FLUX, physically plausible
+**Keywords**: image composition, training-free, diffusion model, FLUX, physically plausible  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/](https://en.papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/)  
 
 ## TL;DR
 The paper proposes SHINE, a training-free image composition framework. By utilizing three components—Manifold-Steered Anchor Loss, Degradation-Suppression Guidance, and Adaptive Background Blending—it leverages the inherent physical priors of pre-trained T2I models (such as FLUX) to achieve high-quality object insertion under complex lighting conditions (shadows, water reflections, etc.).

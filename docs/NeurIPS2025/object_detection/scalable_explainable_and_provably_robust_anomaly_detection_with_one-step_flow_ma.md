@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2276bbebc201d2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable, Explainable and Provably Robust Anomaly Detection with One-Step Flow Matching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18328](https://arxiv.org/abs/2510.18328)  
 **Code**: [ZhongLIFR/TCCM-NIPS](https://github.com/ZhongLIFR/TCCM-NIPS)  
 **Area**: Image Generation
-**Keywords**: anomaly detection, flow matching, tabular data, explainability, Lipschitz robustness
+**Keywords**: anomaly detection, flow matching, tabular data, explainability, Lipschitz robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/](https://en.papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/)  
 
 ## TL;DR
 This paper proposes TCCM (Time-Conditioned Contraction Matching), a flow matching-inspired semi-supervised anomaly detection method for tabular data. By learning a time-conditioned velocity field that contracts normal data toward the origin, TCCM computes anomaly scores in a single forward pass, achieving top AUROC and AUPRC rankings across 47 ADBench datasets while running 1573× faster than DTE.

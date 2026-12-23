@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fa2608e776f63145
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Catastrophic is Your LLM? Certifying Risks in Conversation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yt9TW2WtpG](https://openreview.net/forum?id=yt9TW2WtpG)  
 **Code**: See paper GitHub repository (noted in the paper)  
 **Area**: LLM Security / Multi-turn Dialogue Risk Certification  
-**Keywords**: Catastrophic Risk, Statistical Certification, Multi-turn Jailbreak, Markov Process, Confidence Interval, Red Teaming
+**Keywords**: Catastrophic Risk, Statistical Certification, Multi-turn Jailbreak, Markov Process, Confidence Interval, Red Teaming  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/](https://en.papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/)  
 
 ## TL;DR
 This paper proposes **C3LLM**, the first framework to provide a **statistical certification lower bound** for catastrophic risks in multi-turn LLM dialogues. By modeling dialogue as a Markov process on a query graph and sampling from the entire dialogue distribution (rather than fixed attack sequences), it uses Clopper–Pearson confidence intervals to prove that "the model has at least a probability $p$ of generating catastrophic output under a certain distribution." Certification lower bounds as high as 70%+ were measured on frontier models.

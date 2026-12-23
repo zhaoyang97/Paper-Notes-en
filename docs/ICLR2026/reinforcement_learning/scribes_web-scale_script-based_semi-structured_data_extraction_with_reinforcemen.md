@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cfab265d17355f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCRIBES: Web-scale Scripted Semi-structured Data Extraction with Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gQSnEIA3Z3](https://openreview.net/forum?id=gQSnEIA3Z3)  
 **Code**: https://github.com/facebookresearch/SCRIBES (To be released)  
 **Area**: Reinforcement Learning / Information Extraction / LLM Efficiency  
-**Keywords**: Scripted extraction, semi-structured data, RLVR, layout similarity reward, CommonCrawl
+**Keywords**: Scripted extraction, semi-structured data, RLVR, layout similarity reward, CommonCrawl  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/](https://en.papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/)  
 
 ## TL;DR
 Instead of letting LLMs parse webpages page-by-page, SCRIBES uses Reinforcement Learning to train a model that generates a **reusable extraction script** (BeautifulSoup code) after seeing a single webpage. By leveraging the property that "webpages from the same site share similar layouts," it designs cross-page rewards to ensure scripts generalize to entire groups of structurally similar pages. Script quality outperforms strong agentic baselines by 13%+, downstream QA performance improves by 4%+ on GPT-4o, and extraction costs decrease linearly with the number of similar pages.

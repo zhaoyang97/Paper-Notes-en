@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b95de905b90cd985
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diverse_text-to-image_generation_via_contrastive_noise_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diverse_text-to-image_generation_via_contrastive_noise_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diverse Text-to-Image Generation via Contrastive Noise Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03813](https://arxiv.org/abs/2510.03813)  
 **Code**: Yes (Official Open Source)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Models, Text-to-Image Generation, Diversity, Contrastive Learning, Noise Optimization, InfoNCE
+**Keywords**: Diffusion Models, Text-to-Image Generation, Diversity, Contrastive Learning, Noise Optimization, InfoNCE  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diverse_text-to-image_generation_via_contrastive_noise_optimization/](https://en.papernotes.org/ICLR2026/image_generation/diverse_text-to-image_generation_via_contrastive_noise_optimization/)  
 
 ## TL;DR
 

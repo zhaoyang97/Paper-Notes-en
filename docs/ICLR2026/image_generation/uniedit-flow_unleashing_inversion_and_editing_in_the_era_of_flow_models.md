@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c2b40e845100a3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/uniedit-flow_unleashing_inversion_and_editing_in_the_era_of_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/uniedit-flow_unleashing_inversion_and_editing_in_the_era_of_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniEdit-Flow: Unleashing Inversion and Editing in the Era of Flow Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ArU2CeB7Tm](https://openreview.net/forum?id=ArU2CeB7Tm)  
 **Code**: Yes (Project page, see paper)  
 **Area**: Diffusion Models / Image Editing / Flow Matching  
-**Keywords**: Flow Matching, Image Inversion, Image Editing, Predictor-Corrector, Region-Adaptive Guidance
+**Keywords**: Flow Matching, Image Inversion, Image Editing, Predictor-Corrector, Region-Adaptive Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/uniedit-flow_unleashing_inversion_and_editing_in_the_era_of_flow_models/](https://en.papernotes.org/ICLR2026/image_generation/uniedit-flow_unleashing_inversion_and_editing_in_the_era_of_flow_models/)  
 
 ## TL;DR
 To address inversion collapse and the failure of delayed injection caused by the "straight, non-intersecting trajectories" in flow matching models (SD3, FLUX), this paper proposes a training-free, model-agnostic predictor-corrector framework. Uni-Inv achieves high-fidelity inversion by constructing an implicit Euler closed-form solution via reusing previous-step velocities. Uni-Edit incorporates a correction step during the editing stage, combined with region-adaptive guidance and velocity fusion. This allows for strong editing performance while maintaining background consistency within 15 steps, achieving SOTA results in both reconstruction and PIE-Bench editing tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c521b12a2f0effa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matchings Under Biased and Correlated Evaluations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23628](https://arxiv.org/abs/2510.23628)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: stable matching, bias, correlation, fairness, representation ratio
+**Keywords**: stable matching, bias, correlation, fairness, representation ratio  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/](https://en.papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/)  
 
 ## TL;DR
 This paper introduces a correlation parameter $\gamma$ (the degree of alignment between institutional evaluations) into a two-institution stable matching model, and analyzes how bias $\beta$ and correlation $\gamma$ jointly affect the representation ratio of disadvantaged groups. It proves that even a slight loss of correlation can cause a sharp drop in representation, and characterizes the Pareto frontier of fairness interventions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be1d3fe88d2e4f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Direct Preference Optimization in Diffusion Models
 
 **Conference**: AAAI 2026 (Oral)
 **arXiv**: [2505.18736](https://arxiv.org/abs/2505.18736)  
 **Code**: Available  
 **Area**: Alignment & RLHF / Diffusion Models
-**Keywords**: DPO, diffusion models, reference model update, timestep-awareness, T2I preference alignment
+**Keywords**: DPO, diffusion models, reference model update, timestep-awareness, T2I preference alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/](https://en.papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/)  
 
 ## TL;DR
 Two orthogonal and plug-and-play improvement strategies are proposed to enhance preference optimization in diffusion models: stable reference model updating (relaxing the frozen constraint with a regularization anchor) and timestep-aware training (adaptive weighting to balance reward scales across timesteps). Both strategies can be embedded into various preference optimization algorithms such as DPO and IPO, achieving state-of-the-art performance on human preference evaluation benchmarks.

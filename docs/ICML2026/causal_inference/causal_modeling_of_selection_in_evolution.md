@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fea7c228ff90340f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Modeling of Selection in Evolution
 
 **Conference**: ICML2026  
 **arXiv**: [2606.05689](https://arxiv.org/abs/2606.05689)  
 **Code**: TBC  
 **Area**: Causal Inference / Causal Discovery  
-**Keywords**: Selection bias, Evolutionary selection, Causal discovery, Graphical models, Conditional independence
+**Keywords**: Selection bias, Evolutionary selection, Causal discovery, Graphical models, Conditional independence  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/](https://en.papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/)  
 
 ## TL;DR
 The paper argues that "selection" consists of two types: **static selection** (one-time filtering) and **evolutionary selection** (accumulation of differential reproduction over multiple generations). Existing graphical models conflate the two, leading to erroneous causal discoveries on evolutionary data. The authors define a causal graphical model that explicitly characterizes evolution and prove that its conditional independence (CI) constraints can be losslessly represented by a "clique-expanded DAG." This allows for the direct application of standard PC/GES/CDNOD algorithms, requiring only a reinterpretation of the output semantics.

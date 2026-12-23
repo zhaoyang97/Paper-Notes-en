@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 655f3ee0f6aef206
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Geometry to Dynamics: Learning Overdamped Langevin Dynamics from Sparse Observations with Geometric Constraints
 
 **Conference**: ICML2026  
 **arXiv**: [2512.23566](https://arxiv.org/abs/2512.23566)  
 **Code**: To be confirmed  
 **Area**: Physics / Stochastic Dynamics / System Identification  
-**Keywords**: Langevin Dynamics, Sparse Observations, Stochastic Control, Riemannian Geometry, Path Augmentation
+**Keywords**: Langevin Dynamics, Sparse Observations, Stochastic Control, Riemannian Geometry, Path Augmentation  
+**Web**: [https://en.papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/](https://en.papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/)  
 
 ## TL;DR
 To address the difficulty of accurately inferring stochastic dynamics when trajectories are sparsely sampled, this paper reformulates inference as a stochastic control problem. It utilizes the geometry of the system's invariant density (Riemannian metric + geodesics) to guide the reconstruction of unobserved paths, achieving significantly more accurate estimation of the drift function $\mathbf{f}$ in extremely under-sampled overdamped Langevin systems compared to existing methods.

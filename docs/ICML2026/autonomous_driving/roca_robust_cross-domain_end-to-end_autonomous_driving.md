@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d92cad17d6017718
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoCA: Robust Cross-Domain End-to-End Autonomous Driving
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.10145](https://arxiv.org/abs/2506.10145)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / End-to-End Planning / Domain Generalization  
-**Keywords**: End-to-end autonomous driving, Gaussian Process, Cross-domain adaptation, Uncertainty, Long-tail robustness
+**Keywords**: End-to-end autonomous driving, Gaussian Process, Cross-domain adaptation, Uncertainty, Long-tail robustness  
+**Web**: [https://en.papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/](https://en.papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 RoCA attaches a plug-and-play module based on Gaussian Processes (GP) to end-to-end autonomous driving models. By learning a set of basis tokens and corresponding trajectories that cover diverse scenarios, it probabilistically infers future trajectories based on similarity for new scenarios. This approach uses GP uncertainty for regularization to enhance generalization during source domain training and enables efficient adaptation via pseudo-labels and active learning in new domains, without requiring LLMs or increasing inference overhead.

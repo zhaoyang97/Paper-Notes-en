@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e0ee7ba4fd33f05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/sightation_counts_leveraging_sighted_user_feedback_in_building_a_blv-aligned_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/sightation_counts_leveraging_sighted_user_feedback_in_building_a_blv-aligned_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sightation Counts: Leveraging Sighted User Feedback in Building a BLV-aligned Dataset of Diagram Descriptions
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.13369](https://arxiv.org/abs/2503.13369)  
 **Code**: [HuggingFace](https://hf.co/Sightation)  
 **Area**: Others  
-**Keywords**: Visual Accessibility, Diagram Description, BLV Preference Alignment, DPO, Vision-Language Models
+**Keywords**: Visual Accessibility, Diagram Description, BLV Preference Alignment, DPO, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/sightation_counts_leveraging_sighted_user_feedback_in_building_a_blv-aligned_dat/](https://en.papernotes.org/ACL2025/multimodal_vlm/sightation_counts_leveraging_sighted_user_feedback_in_building_a_blv-aligned_dat/)  
 
 ## TL;DR
 

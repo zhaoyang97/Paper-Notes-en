@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e472066d79072714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mining Attribute Subspaces for Efficient Fine-tuning of 3D Foundation Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Mining_Attribute_Subspaces_for_Efficient_Fine-tuning_of_3D_Foundation_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning (PEFT)  
-**Keywords**: LoRA Subspace, 3D Foundation Models, VGGT, Attribute Decoupling, Synthetic Data Fine-tuning
+**Keywords**: LoRA Subspace, 3D Foundation Models, VGGT, Attribute Decoupling, Synthetic Data Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/](https://en.papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/)  
 
 ## TL;DR
 Aiming at 3D foundation models like VGGT, the authors extract a "shared LoRA subspace" for four types of 3D variations—texture, geometry, camera, and lighting—using controlled synthetic data. They demonstrate that these subspaces are approximately orthogonal. By concatenating them into a set of compact LoRA bases, efficient fine-tuning is achieved by training only a small middle matrix. This method achieves superior downstream accuracy on 3D face anti-spoofing, clothed human reconstruction, and transparent object reconstruction with significantly fewer parameters (approx. 4M vs. 16M for LoRA).

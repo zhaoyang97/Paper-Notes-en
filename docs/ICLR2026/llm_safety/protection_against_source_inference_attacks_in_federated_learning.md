@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41853a7ed49c17f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protection against Source Inference Attacks in Federated Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1GMw3IwEHW](https://openreview.net/forum?id=1GMw3IwEHW)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Federated Learning, Source Inference Attack, Shuffle Model, Residue Number System, Privacy Protection
+**Keywords**: Federated Learning, Source Inference Attack, Shuffle Model, Residue Number System, Privacy Protection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/](https://en.papernotes.org/ICLR2026/llm_safety/protection_against_source_inference_attacks_in_federated_learning/)  
 
 ## TL;DR
 Addressing Source Inference Attacks (SIA) in Federated Learning—where a server guesses which client a specific data record belongs to—this paper demonstrates that standard shuffling is insufficient as attackers can remap shuffled models back to owners using shadow datasets. The authors propose combining **parameter-level shuffling with the Residue Number System (RNS) and unary encoding** at bit-level granularity. This ensures the server only perceives aggregated results without access to individual client models, reducing SIA success rates to random guessing levels with negligible impact on joint model accuracy.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6138795387230345
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoRE: Rotary Ray Embedding for Generalised Multi-Modal Scene Understanding
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 6138795387230345
 **Paper**: [Project Page](https://roboticimaging.github.io/RoRE)  
 **Code**: https://roboticimaging.github.io/RoRE (Available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Ray Embedding, RoPE, Multi-modal Scene Understanding, Camera Geometry Generalization, RGB-Thermal
+**Keywords**: Ray Embedding, RoPE, Multi-modal Scene Understanding, Camera Geometry Generalization, RGB-Thermal  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/](https://en.papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/)  
 
 ## TL;DR
 RoRE directly encodes image patches as "rays" and injects them into a Transformer via learnable Rotary Positional Embedding (RoPE). Combined with asymmetric rotation and modality-shared ray embeddings, this allows a **single network** to handle arbitrary camera geometries and modalities—such as perspective, fisheye, and RGB-Thermal—without retraining, significantly improving generalization and consistency across geometries and modalities.

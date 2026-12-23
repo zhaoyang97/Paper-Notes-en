@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a6fb6821c332fe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/dsas_a_universal_plug-and-play_framework_for_attention_optimization_in_multi-doc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/dsas_a_universal_plug-and-play_framework_for_attention_optimization_in_multi-doc/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSAS: A Universal Plug-and-Play Framework for Attention Optimization in Multi-Document Question Answering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12251](https://arxiv.org/abs/2510.12251)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: Multi-doc QA, attention sharpening, lost-in-the-middle, plug-and-play, information flow
+**Keywords**: Multi-doc QA, attention sharpening, lost-in-the-middle, plug-and-play, information flow  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/dsas_a_universal_plug-and-play_framework_for_attention_optimization_in_multi-doc/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/dsas_a_universal_plug-and-play_framework_for_attention_optimization_in_multi-doc/)  
 
 ## TL;DR
 This paper proposes Dual-Stage Adaptive Sharpening (DSAS), a training-free plug-and-play attention optimization framework. It employs Contextual Gate Weighting (CGW) to enhance attention from key passages toward the question and target positions, and Reciprocal Attention Suppression (RAS) to suppress information exchange between key and irrelevant passages, achieving an average F1 improvement of 4.2% on multi-document QA benchmarks.

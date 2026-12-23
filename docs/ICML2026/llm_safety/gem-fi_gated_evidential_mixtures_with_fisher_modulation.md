@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11d59a1c4ba2fd99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEM-FI: Gated Evidential Mixtures with Fisher Modulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03750](https://arxiv.org/abs/2605.03750)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Evidential Deep Learning, Energy-based gating, Fisher Information, Mixture of Beliefs, Single-pass OOD Detection
+**Keywords**: Evidential Deep Learning, Energy-based gating, Fisher Information, Mixture of Beliefs, Single-pass OOD Detection  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/](https://en.papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/)  
 
 ## TL;DR
 This paper addresses the issues of overconfidence in out-of-distribution (OOD) samples and the difficulty of single-head architectures in expressing multimodal epistemic uncertainty in Evidential Deep Learning (EDL). It proposes a three-component suite, GEM-Core/MIX/FI: gating evidence with learned feature energy, approximating ensembles via a single-pass mixture of evidential heads, and stabilizing mixture assignments with Fisher information regularization. It outperforms DAEDL on OOD detection tasks (CIFAR-10 → SVHN/CIFAR-100) while maintaining single-pass efficiency.

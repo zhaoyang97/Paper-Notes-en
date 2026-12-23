@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 4e78c1acdc5bb5f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMooDi: Stylized Motion Diffusion Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12783](https://arxiv.org/abs/2407.12783)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/](https://en.papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/)  
 
 ## TL;DR
 

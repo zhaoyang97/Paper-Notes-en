@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a410103a1d0e2bf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/time_series/dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/time_series/dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.12585](https://arxiv.org/abs/2506.12585)  
 **Code**: [https://github.com/darrylho/DejaVid](https://github.com/darrylho/DejaVid)  
 **Area**: Time Series / Video Understanding  
-**Keywords**: Video Classification, Dynamic Time Warping, Temporal Sequence of Embeddings, Encoder-Agnostic, Lightweight Post-Processing
+**Keywords**: Video Classification, Dynamic Time Warping, Temporal Sequence of Embeddings, Encoder-Agnostic, Lightweight Post-Processing  
+**Web**: [https://en.papernotes.org/CVPR2025/time_series/dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/](https://en.papernotes.org/CVPR2025/time_series/dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/)  
 
 ## TL;DR
 This paper proposes DejaVid, an encoder-agnostic, lightweight approach for enhancing video classification. Instead of representing a video with a single embedding, DejaVid represents it as a variable-length Temporal Sequence of Embeddings (TSE). By learning importance weights for each time step and feature dimension, combined with an improved differentiable DTW algorithm for temporal alignment classification, it achieves SOTA results of 77.2% on SSV2 and 89.1% on K400 with an increase of only <1.8% parameters.

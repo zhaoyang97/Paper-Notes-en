@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01bc922bad34293b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Field-Based 3D Surface Reconstruction of Microstructures from Multi-Detector Signals in Scanning Electron Microscopy
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.04728](https://arxiv.org/abs/2508.04728)  
 **Code**: [https://github.com/zju3dv/NFH-SEM](https://github.com/zju3dv/NFH-SEM)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Scanning Electron Microscope, 3D Reconstruction, Neural Field, Microstructures, Photometric Stereo
+**Keywords**: Scanning Electron Microscope, 3D Reconstruction, Neural Field, Microstructures, Photometric Stereo  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/)  
 
 ## TL;DR
 Ours proposes NFH-SEM, a hybrid neural field-based framework that embeds the physical model of SEM electron scattering into the neural field optimization process. By reconstructing high-fidelity 3D surfaces of microstructures from multi-view multi-detector SEM images, it achieves self-calibrated and shadow-resistant reconstruction with nanometer-scale precision (e.g., 478nm layering features, 782nm pollen textures, and 1.559μm fracture steps).

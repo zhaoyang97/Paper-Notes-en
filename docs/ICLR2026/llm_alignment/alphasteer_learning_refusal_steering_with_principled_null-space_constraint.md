@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5bc24767d0d7843
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/alphasteer_learning_refusal_steering_with_principled_null-space_constraint/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/alphasteer_learning_refusal_steering_with_principled_null-space_constraint/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.07022](https://arxiv.org/abs/2506.07022)  
 **Code**: [https://github.com/AlphaLab-USTC/AlphaSteer](https://github.com/AlphaLab-USTC/AlphaSteer)  
 **Area**: LLM Alignment  
-**Keywords**: activation steering, refusal direction, null-space projection, jailbreak defense, safety-utility trade-off
+**Keywords**: activation steering, refusal direction, null-space projection, jailbreak defense, safety-utility trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/alphasteer_learning_refusal_steering_with_principled_null-space_constraint/](https://en.papernotes.org/ICLR2026/llm_alignment/alphasteer_learning_refusal_steering_with_principled_null-space_constraint/)  
 
 ## TL;DR
 AlphaSteer is proposed to dynamically construct steering vectors by learning a transformation matrix subject to null-space constraints. It generates near-zero vectors for benign inputs (preserving utility) and reconstructs refusal direction vectors for malicious inputs (enhancing safety), providing a theoretical guarantee for the decoupling of safety and utility.

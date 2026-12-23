@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad27d1abc90bf012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Solve Orienteering Problem with Time Windows and Variable Profits
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.06260](https://arxiv.org/abs/2603.06260)  
 **Code**: [GitHub](https://github.com/SwonGao/DeCoST)  
 **Area**: Combinatorial Optimization / Vehicle Routing  
-**Keywords**: Orienteering Problem, Time Windows, Variable Profits, Discrete-Continuous Decoupling, Linear Programming
+**Keywords**: Orienteering Problem, Time Windows, Variable Profits, Discrete-Continuous Decoupling, Linear Programming  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits/](https://en.papernotes.org/ICLR2026/optimization/learning_to_solve_orienteering_problem_with_time_windows_and_variable_profits/)  
 
 ## TL;DR
 

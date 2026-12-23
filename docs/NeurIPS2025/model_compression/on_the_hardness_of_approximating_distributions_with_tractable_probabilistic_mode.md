@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c5163d8440d86e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Hardness of Approximating Distributions with Tractable Probabilistic Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01281](https://arxiv.org/abs/2506.01281)  
 **Code**: None  
 **Area**: Model Compression / Probabilistic Models
-**Keywords**: probabilistic circuits, tractable probabilistic models, approximate modeling, NP-hardness, expressive efficiency
+**Keywords**: probabilistic circuits, tractable probabilistic models, approximate modeling, NP-hardness, expressive efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/](https://en.papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/)  
 
 ## TL;DR
 This paper proves that approximating arbitrary distributions with tractable probabilistic models (e.g., decomposable probabilistic circuits) under bounded $f$-divergence is NP-hard, and establishes an exponential size separation between decomposable PCs and (deterministic + decomposable) PCs under approximate modeling, demonstrating that approximation relaxations do not alleviate the complexity bottlenecks inherent in exact modeling.

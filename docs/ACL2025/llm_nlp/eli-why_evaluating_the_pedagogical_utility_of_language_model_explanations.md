@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b70b07aaa2bd93e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/eli-why_evaluating_the_pedagogical_utility_of_language_model_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/eli-why_evaluating_the_pedagogical_utility_of_language_model_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELI-Why: Evaluating the Pedagogical Utility of Language Model Explanations
 
 **Conference**: ACL2025  
 **arXiv**: [2506.14200](https://arxiv.org/abs/2506.14200)  
 **Code**: [inklab.usc.edu/eli-why](https://inklab.usc.edu/eli-why)  
 **Area**: LLM/NLP  
-**Keywords**: Educational Evaluation, Language Model Explanations, Pedagogical Adaptation, Information Needs, Readability Analysis
+**Keywords**: Educational Evaluation, Language Model Explanations, Pedagogical Adaptation, Information Needs, Readability Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/eli-why_evaluating_the_pedagogical_utility_of_language_model_explanations/](https://en.papernotes.org/ACL2025/llm_nlp/eli-why_evaluating_the_pedagogical_utility_of_language_model_explanations/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 80e2ce43a0cff5eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logit-KL Flow Matching: Non-Autoregressive Text Generation with Sampling-Mixing Inference
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 80e2ce43a0cff5eb
 **Code**: TBD  
 **Area**: LLM (Other)  
 **Keywords**: Non-Autoregressive Generation, Conditional Flow Matching, KL Geodesic, Logit Interpolation, Iterative Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/](https://en.papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/)  
 
 ## TL;DR
 Ours uses "linear interpolation in logit space" (equivalent to the KL geodesic on the simplex) as the path for discrete flow matching. It proves that maximizing conditional likelihood exactly recovers the velocity field and introduces a "denoise-and-renoise" iterative sampler and hybrid inference scheme, significantly reducing perplexity and improving BLEU for non-autoregressive text/code generation.

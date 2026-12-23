@@ -14,6 +14,9 @@ date: 2026-10-31
 content_hash: 4c9b2e718d0f1a32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPERA: An Agent for Image Restoration with End-to-End Joint Planning–Execution Optimization
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 4c9b2e718d0f1a32
 **Paper**: [https://arxiv.org/abs/2605.22104](https://arxiv.org/abs/2605.22104)  
 **Code**: [https://github.com/xsyshuishui/Opera](https://github.com/xsyshuishui/Opera)  
 **Area**: LLM Agent  
-**Keywords**: image restoration, agent, planning optimization, joint fine-tuning, reinforcement learning
+**Keywords**: image restoration, agent, planning optimization, joint fine-tuning, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/](https://en.papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/)  
 
 ## TL;DR
 Addressing constrained planning spaces and uncoordinated tool execution in multi-degradation restoration, OPERA introduces a joint optimization framework that trains an agent via GRPO over combinatorial plan spaces and co-tunes downstream restoration tools end-to-end.

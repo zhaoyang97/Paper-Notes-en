@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 178c463a69ddccea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/) for clean math rendering, diagrams, and cross-venue search.
+
 # VRR-QA: Visual Relational Reasoning in Videos Beyond Explicit Cues
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.21742](https://arxiv.org/abs/2506.21742)  
 **Code**: Available (Dataset and data collection framework open-sourced)  
 **Area**: Video Understanding  
-**Keywords**: Video Question Answering, Implicit Reasoning, Visual Relational Reasoning, Benchmark, Multimodal Understanding
+**Keywords**: Video Question Answering, Implicit Reasoning, Visual Relational Reasoning, Benchmark, Multimodal Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/](https://en.papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/)  
 
 ## TL;DR
 This paper introduces the VRR-QA benchmark, containing 1K meticulously annotated video question-answer pairs specifically designed to test model capabilities in reasoning about implicit visual relations (e.g., off-screen events, cross-frame causality, and spatial inference). It reveals that current state-of-the-art VideoQA models (including GPT-O3) exhibit significant deficiencies in implicit reasoning—the best model achieves only 64% accuracy, far below the human performance of 83%.

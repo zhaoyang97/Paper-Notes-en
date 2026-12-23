@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf4f7b7d3affc466
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/maris_marine_open-vocabulary_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/maris_marine_open-vocabulary_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARIS: Marine Open-Vocabulary Instance Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MARIS_Marine_Open-Vocabulary_Instance_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/LiBingyu01/MARIS  
 **Area**: Semantic Segmentation / Open-Vocabulary / Underwater Vision  
-**Keywords**: Underwater Instance Segmentation, Open-Vocabulary, Geometric Priors, Semantic Alignment, CLIP
+**Keywords**: Underwater Instance Segmentation, Open-Vocabulary, Geometric Priors, Semantic Alignment, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/maris_marine_open-vocabulary_instance_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/maris_marine_open-vocabulary_instance_segmentation/)  
 
 ## TL;DR
 This paper introduces MARIS, the first fine-grained underwater open-vocabulary instance segmentation benchmark (16K images, 158 fine-grained categories), and proposes a unified framework consisting of a Geometric Prior Enhancement Module (GPEM) and a Semantic Alignment Injection Mechanism (SAIM). By leveraging geometric priors from depth maps to counter underwater visual degradation and employing underwater-aware text prompts to address semantic misalignment, the framework significantly outperforms existing OV segmentation baselines in both in-domain and cross-domain settings.

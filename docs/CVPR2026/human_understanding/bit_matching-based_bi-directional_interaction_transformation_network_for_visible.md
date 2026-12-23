@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66a6165447cb6ad9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/) for clean math rendering, diagrams, and cross-venue search.
+
 # BIT: Matching-based Bi-directional Interaction Transformation Network for Visible-Infrared Person Re-Identification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_BIT_Matching-based_Bi-directional_Interaction_Transformation_Network_for_Visible-Infrared_Person_Re-Identification_CVPR_2026_paper.html)  
 **Code**: https://github.com/Xuan266/BIT  
 **Area**: Person Re-Identification / Cross-modal Retrieval  
-**Keywords**: Visible-Infrared Re-ID, Cross-modal Matching, Bi-directional Interaction, Reciprocal Patch Mining, Query-aware Scoring
+**Keywords**: Visible-Infrared Re-ID, Cross-modal Matching, Bi-directional Interaction, Reciprocal Patch Mining, Query-aware Scoring  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/](https://en.papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/)  
 
 ## TL;DR
 Addressing the large modality gap and infrared sample scarcity in Visible-Infrared Person Re-Identification (VI-ReID), BIT discards the conventional approach of aligning features into a shared space. Instead, it adopts a **matching-based** paradigm: a bi-directional cross-interaction module allows visible-infrared image pairs to mutually absorb complementary information, followed by a query-aware scoring module that mines reliable reciprocal correspondences at the patch level to compute final similarity. BIT achieves SOTA results on SYSU-MM01, LLCM, and RegDB benchmarks.

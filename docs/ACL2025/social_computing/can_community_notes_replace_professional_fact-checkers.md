@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f7807817fee4d44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/can_community_notes_replace_professional_fact-checkers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/can_community_notes_replace_professional_fact-checkers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Community Notes Replace Professional Fact-Checkers?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14132](https://arxiv.org/abs/2502.14132)  
 **Code**: None  
 **Area**: NLP / Social Computing & Misinformation Governance  
-**Keywords**: Community Notes, Fact-checking, Misinformation, Crowdsourced Moderation, Twitter/X
+**Keywords**: Community Notes, Fact-checking, Misinformation, Crowdsourced Moderation, Twitter/X  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/can_community_notes_replace_professional_fact-checkers/](https://en.papernotes.org/ACL2025/social_computing/can_community_notes_replace_professional_fact-checkers/)  
 
 ## TL;DR
 

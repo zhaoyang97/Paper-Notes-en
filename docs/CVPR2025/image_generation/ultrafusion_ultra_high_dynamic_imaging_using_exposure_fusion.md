@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8084a166cf77bc12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraFusion: Ultra High Dynamic Imaging using Exposure Fusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.11515](https://arxiv.org/abs/2501.11515)  
 **Code**: [Project Page](https://openimaginglab.github.io/UltraFusion)  
 **Area**: Image Generation / HDR Imaging  
-**Keywords**: High Dynamic Range, Exposure Fusion, Guided Inpainting, Diffusion Models, Ultra-large Exposure Difference
+**Keywords**: High Dynamic Range, Exposure Fusion, Guided Inpainting, Diffusion Models, Ultra-large Exposure Difference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/](https://en.papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 868f9c12469984ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/cghair_compact_gaussian_hair_reconstruction_with_card_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/cghair_compact_gaussian_hair_reconstruction_with_card_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # CGHair: Compact Gaussian Hair Reconstruction with Card Clustering
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03716](https://arxiv.org/abs/2604.03716)  
 **Code**: [Project Page](https://humansensinglab.github.io/CGHair/)  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, hair reconstruction, hair card clustering, compact representation, appearance compression
+**Keywords**: 3D Gaussian Splatting, hair reconstruction, hair card clustering, compact representation, appearance compression  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/cghair_compact_gaussian_hair_reconstruction_with_card_clustering/](https://en.papernotes.org/CVPR2026/human_understanding/cghair_compact_gaussian_hair_reconstruction_with_card_clustering/)  
 
 ## TL;DR
 

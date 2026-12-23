@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e3a81f8915048e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/aria-ui_visual_grounding_for_gui_instructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/aria-ui_visual_grounding_for_gui_instructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aria-UI: Visual Grounding for GUI Instructions
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.16256](https://arxiv.org/abs/2412.16256)  
 **Code**: [https://github.com/AriaUI/Aria-UI](https://github.com/AriaUI/Aria-UI)  
 **Area**: Multimodal / GUI Agent  
-**Keywords**: GUI Grounding, visual grounding, Multimodal Large Language Models (MLLMs), GUI Agent, Action History
+**Keywords**: GUI Grounding, visual grounding, Multimodal Large Language Models (MLLMs), GUI Agent, Action History  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/aria-ui_visual_grounding_for_gui_instructions/](https://en.papernotes.org/ACL2025/multimodal_vlm/aria-ui_visual_grounding_for_gui_instructions/)  
 
 ## TL;DR
 

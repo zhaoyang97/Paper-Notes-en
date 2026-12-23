@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f6ae7dfa8c918717
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/trust_the_typical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/trust_the_typical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust The Typical: LLM Safety Guardrails as Out-of-Distribution Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vfbeleLBWv](https://openreview.net/forum?id=vfbeleLBWv)  
 **Area**: LLM Safety / Alignment  
-**Keywords**: LLM Safety Guardrails, OOD Detection, Typical Set, PRDC Geometric Features, One-Class Modeling
+**Keywords**: LLM Safety Guardrails, OOD Detection, Typical Set, PRDC Geometric Features, One-Class Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/trust_the_typical/](https://en.papernotes.org/ICLR2026/llm_safety/trust_the_typical/)  
 
 ## TL;DR
 This paper proposes T3 (Trust The Typical), which flips LLM safety guardrails from "enumerating harmful patterns" to "characterizing safe distributions." By modeling the "typical set" in the semantic space using only safe English text, any significant deviation is identified as a potential threat. It requires no training on harmful samples yet achieves SOTA across 18 benchmarks, reducing false positive rates by up to 40x and enabling zero-shot transfer to 14+ languages and multiple specialized domains.

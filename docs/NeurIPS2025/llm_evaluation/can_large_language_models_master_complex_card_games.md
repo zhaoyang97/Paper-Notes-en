@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df99c3a921e25699
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Large Language Models Master Complex Card Games?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.01328](https://arxiv.org/abs/2509.01328)  
 **Code**: [https://github.com/THUDM/LLM4CardGame](https://github.com/THUDM/LLM4CardGame)  
 **Area**: LLM Evaluation
-**Keywords**: LLM game capability, card games, supervised fine-tuning, multi-task learning, general capability retention
+**Keywords**: LLM game capability, card games, supervised fine-tuning, multi-task learning, general capability retention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/)  
 
 ## TL;DR
 This paper systematically evaluates the ability of LLMs to learn eight complex card games. It finds that through SFT on high-quality game trajectory data, LLMs can approach the performance of strong game AIs and simultaneously master multiple games, though general capabilities degrade — a decline that can be mitigated by mixing in general instruction data.

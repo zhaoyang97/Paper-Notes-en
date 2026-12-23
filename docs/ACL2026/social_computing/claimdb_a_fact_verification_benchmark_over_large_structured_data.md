@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1281b11079db8a51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClaimDB: A Fact Verification Benchmark over Large Structured Data
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.14698](https://arxiv.org/abs/2601.14698)  
 **Code**: https://claimdb.github.io  
 **Area**: Fact Verification / Structured Data / LLM Evaluation  
-**Keywords**: Fact-checking benchmark, Large-scale structured data, Tool-calling agents, NEI abstention capability, SQL reasoning
+**Keywords**: Fact-checking benchmark, Large-scale structured data, Tool-calling agents, NEI abstention capability, SQL reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/](https://en.papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/)  
 
 ## TL;DR
 ClaimDB is the first fact-verification benchmark to scale evidence to 80 real-world databases, averaging 11 tables / 4.6 million rows / 110 million tokens per claim. This forces methods to utilize executable programs (SQL) for compositional reasoning. Evaluations of tool-calling agents across 30 SOTA LLMs reveal that over half have an accuracy below 55%; closed models rarely "abstain," while open-source models over-abstain, identifying NEI handling as the primary weakness.

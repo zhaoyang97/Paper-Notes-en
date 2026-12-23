@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0921905eee94d41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # ItTakesTwo: Leveraging Peer Representations for Semi-supervised LiDAR Semantic Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07171](https://arxiv.org/abs/2407.07171)  
 **Code**: [https://github.com/yyliu01/IT2](https://github.com/yyliu01/IT2)  
 **Area**: Autonomous Driving / 3D Semantic Segmentation  
-**Keywords**: Semi-supervised learning, LiDAR semantic segmentation, peer-representation consistency, contrastive learning, Gaussian Mixture Model
+**Keywords**: Semi-supervised learning, LiDAR semantic segmentation, peer-representation consistency, contrastive learning, Gaussian Mixture Model  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/](https://en.papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/)  
 
 ## TL;DR
 

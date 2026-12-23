@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e96fa18b2289a61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/spar_single-pass_any-resolution_vit_for_open-vocabulary_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/spar_single-pass_any-resolution_vit_for_open-vocabulary_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPAR: Single-Pass Any-Resolution ViT for Open-Vocabulary Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02252](https://arxiv.org/abs/2604.02252)  
 **Code**: [https://github.com/naomikombol/SPAR](https://github.com/naomikombol/SPAR)  
 **Area**: Segmentation / Open-Vocabulary Segmentation  
-**Keywords**: Open-vocabulary segmentation, resolution-agnostic, knowledge distillation, Vision Transformer, sliding window inference
+**Keywords**: Open-vocabulary segmentation, resolution-agnostic, knowledge distillation, Vision Transformer, sliding window inference  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/spar_single-pass_any-resolution_vit_for_open-vocabulary_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/spar_single-pass_any-resolution_vit_for_open-vocabulary_segmentation/)  
 
 ## TL;DR
 

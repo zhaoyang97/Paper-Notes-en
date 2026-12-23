@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3efbb78403f52f77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # EfficientFlow: Efficient Equivariant Flow Policy Learning for Embodied AI
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.02020](https://arxiv.org/abs/2512.02020)  
 **Code**: [GitHub](https://github.com/chang-jl/EfficientFlow)  
 **Area**: Image Generation / Embodied AI
-**Keywords**: Flow Matching, Equivariance, Policy Learning, Acceleration Regularization, Robotic Manipulation
+**Keywords**: Flow Matching, Equivariance, Policy Learning, Acceleration Regularization, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/](https://en.papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/)  
 
 ## TL;DR
 This paper proposes EfficientFlow, which incorporates equivariance into the Flow Matching policy learning framework. It theoretically proves that an isotropic prior combined with an equivariant velocity network guarantees an equivariant action distribution, and introduces Flow Acceleration Upper Bound (FABO) regularization to accelerate sampling. On 12 tasks from MimicGen, EfficientFlow achieves 20–56× faster inference than EquiDiff with superior performance.

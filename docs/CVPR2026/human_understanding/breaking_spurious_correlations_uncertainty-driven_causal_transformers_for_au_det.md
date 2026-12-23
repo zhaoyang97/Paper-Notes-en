@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: df57bad5d7abc358
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/breaking_spurious_correlations_uncertainty-driven_causal_transformers_for_au_det/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/breaking_spurious_correlations_uncertainty-driven_causal_transformers_for_au_det/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Spurious Correlations: Uncertainty-Driven Causal Transformers for AU Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: df57bad5d7abc358
 **Code**: Not disclosed  
 **Area**: Human Understanding / Facial Action Unit Detection  
 **Keywords**: AU Detection, Uncertainty Modeling, Causal Intervention, Probabilistic Attention, Backdoor Adjustment  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/breaking_spurious_correlations_uncertainty-driven_causal_transformers_for_au_det/](https://en.papernotes.org/CVPR2026/human_understanding/breaking_spurious_correlations_uncertainty-driven_causal_transformers_for_au_det/)  
 
 ## TL;DR
 Addressing the issues of data scarcity, class imbalance, label noise, and confounding bias in Facial Action Unit (AU) detection, this paper proposes the UDCT framework: it models Transformer attention weights as Gaussian distributions to explicitly represent uncertainty, uses this uncertainty to reweight sample losses against noise/imbalance, and employs per-AU causal backdoor adjustment to sever spurious AU correlations caused by confounders. Ours achieves competitive and more robust results on BP4D / DISFA (average F1 of 67.36% on DISFA).

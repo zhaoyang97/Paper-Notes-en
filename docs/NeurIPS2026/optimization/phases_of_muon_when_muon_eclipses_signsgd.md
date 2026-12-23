@@ -13,13 +13,17 @@ date: 2026-10-31
 content_hash: b8d4a91c7ef20a31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phases of Muon: When Muon Eclipses SignSGD
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.09552](https://arxiv.org/abs/2605.09552)  
 **OpenReview**: [https://openreview.net/forum?id=iXZjCLrCHW](https://openreview.net/forum?id=iXZjCLrCHW)  
 **Area**: Optimization & Theory  
-**Keywords**: Muon optimizer, SignSVD, SignSGD, random matrix theory, learning rate scaling laws
+**Keywords**: Muon optimizer, SignSVD, SignSGD, random matrix theory, learning rate scaling laws  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/](https://en.papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/)  
 
 ## TL;DR
 This paper derives exact deterministic risk dynamics for stochastic spectral optimizers (SignSVD/Muon) and coordinate-wise sign methods (SignSGD/Adam) via random matrix theory on high-dimensional matrix linear regression, proving square-root spectral preconditioning at large batch sizes, critical resolution transitions, and a three-phase diagram under power-law data anisotropy.

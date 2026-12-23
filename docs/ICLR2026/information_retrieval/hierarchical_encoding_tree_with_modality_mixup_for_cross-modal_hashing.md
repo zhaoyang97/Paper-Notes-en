@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8c3dd9ab9f2c6168
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Encoding Tree with Modality Mixup for Cross-modal Hashing
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8c3dd9ab9f2c6168
 **Code**: To be confirmed  
 **Area**: Information Retrieval / Cross-modal Hashing  
 **Keywords**: Cross-modal Retrieval, Unsupervised Hashing, Encoding Tree, Structural Entropy, Modality Mixup, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/](https://en.papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/)  
 
 ## TL;DR
 HINT utilizes structural entropy to compress sparse image-text pairings into a hierarchical "encoding tree," excavating multi-granularity semantic communities. By sampling intra-modal and cross-modal proxy samples from the tree, it progressively aligns the two modalities via an MMD-driven curriculum Mixup, achieving more robust unsupervised cross-modal hashing.

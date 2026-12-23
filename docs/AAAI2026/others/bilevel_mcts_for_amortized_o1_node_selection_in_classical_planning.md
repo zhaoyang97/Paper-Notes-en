@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c15dc6c6b95016e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilevel MCTS for Amortized O(1) Node Selection in Classical Planning
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.08385](https://arxiv.org/abs/2508.08385)  
 **Code**: [https://github.com/guicho271828/downward-mcts](https://github.com/guicho271828/downward-mcts)  
 **Area**: Classical Planning / Search Algorithms
-**Keywords**: MCTS, Classical Planning, O(1) Node Selection, Tree Collapsing, UCB1-Normal2, IPC Benchmark, Agile Planning
+**Keywords**: MCTS, Classical Planning, O(1) Node Selection, Tree Collapsing, UCB1-Normal2, IPC Benchmark, Agile Planning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/](https://en.papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/)  
 
 ## TL;DR
 

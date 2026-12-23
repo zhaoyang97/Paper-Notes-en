@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e05a5687a24d453
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/fastgs_training_3d_gaussian_splatting_in_100_seconds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/fastgs_training_3d_gaussian_splatting_in_100_seconds/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastGS: Training 3D Gaussian Splatting in 100 Seconds
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.04283](https://arxiv.org/abs/2511.04283)  
 **Code**: [fastgs.github.io](https://fastgs.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Training Acceleration, Multi-view Consistency, Gaussian Density Control, Pruning Strategy
+**Keywords**: 3D Gaussian Splatting, Training Acceleration, Multi-view Consistency, Gaussian Density Control, Pruning Strategy  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/fastgs_training_3d_gaussian_splatting_in_100_seconds/](https://en.papernotes.org/CVPR2026/3d_reconstruction/fastgs_training_3d_gaussian_splatting_in_100_seconds/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcf740ecc879b665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/neural_mjd_neural_non-stationary_merton_jump_diffusion_for_time_series_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/neural_mjd_neural_non-stationary_merton_jump_diffusion_for_time_series_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural MJD: Neural Non-Stationary Merton Jump Diffusion for Time Series Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04542](https://arxiv.org/abs/2506.04542)  
 **Code**: [https://github.com/DSL-Lab/neural-MJD](https://github.com/DSL-Lab/neural-MJD)  
 **Area**: Time Series
-**Keywords**: Jump diffusion, stochastic differential equations, non-stationarity, time series forecasting, financial modeling
+**Keywords**: Jump diffusion, stochastic differential equations, non-stationarity, time series forecasting, financial modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/neural_mjd_neural_non-stationary_merton_jump_diffusion_for_time_series_predictio/](https://en.papernotes.org/NeurIPS2025/time_series/neural_mjd_neural_non-stationary_merton_jump_diffusion_for_time_series_predictio/)  
 
 ## TL;DR
 

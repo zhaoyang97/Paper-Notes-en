@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d2270b59c70352ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Selection for Large-Scale Pre-Training Data via Policy Gradient-based Mask Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d2270b59c70352ec
 **Code**: [https://github.com/ByteDance-Seed/DATAMASK](https://github.com/ByteDance-Seed/DATAMASK)  
 **Area**: LLM Pre-training / Data Selection  
 **Keywords**: Pre-training Data Selection, Quality-Diversity Joint Optimization, Mask Learning, Policy Gradient, FineWeb  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/](https://en.papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/)  
 
 ## TL;DR
 The trillion-token scale pre-training data selection problem is reformulated as a "learnable mask" task. By using grouped policy gradients to simultaneously optimize both quality and diversity metrics, the method is 98.9% faster than greedy algorithms. It selects 1.5T of FineWeb-Mask from the 15T FineWeb dataset, achieving average improvements of 3.2% and 1.9% on 1.5B and 7B models, respectively.

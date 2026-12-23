@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5560598a514252d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quotient-Space Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3JPAkwSVc4](https://openreview.net/forum?id=3JPAkwSVc4)  
 **Code**: Reproduced based on https://github.com/shenoynikhil/ETFlow (No official repository listed)  
 **Area**: Diffusion Models / Geometric Deep Learning / Generative Model Theory  
-**Keywords**: Quotient Space, Equivariant Diffusion, SE(3) Symmetry, Horizontal Lifting, Molecular Structure Generation
+**Keywords**: Quotient Space, Equivariant Diffusion, SE(3) Symmetry, Horizontal Lifting, Molecular Structure Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/](https://en.papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/)  
 
 ## TL;DR
 This paper proposes "Quotient-Space Diffusion Models," which project traditional equivariant diffusion processes onto a quotient space to eliminate symmetric redundancy and then horizontally lift them back to the original space. This allows the model output within equivalence classes to be arbitrary (reducing learning difficulty) while ensuring the sampling restores the correct symmetric target distribution via a curvature compensation term. It consistently outperforms equivariant diffusion and alignment-based simplification methods in molecular conformation and protein backbone generation.

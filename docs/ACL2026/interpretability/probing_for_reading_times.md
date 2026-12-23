@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ecd8ac7ba7ec982
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/probing_for_reading_times/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/probing_for_reading_times/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing for Reading Times
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18712](https://arxiv.org/abs/2604.18712)  
 **Code**: [GitHub](https://github.com/rycolab/llm-representations-rt)  
 **Area**: Video Understanding / Cognitive Science  
-**Keywords**: Reading time prediction, language model probing, eye-tracking, surprisal theory, cross-linguistic analysis
+**Keywords**: Reading time prediction, language model probing, eye-tracking, surprisal theory, cross-linguistic analysis  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/probing_for_reading_times/](https://en.papernotes.org/ACL2026/interpretability/probing_for_reading_times/)  
 
 ## TL;DR
 

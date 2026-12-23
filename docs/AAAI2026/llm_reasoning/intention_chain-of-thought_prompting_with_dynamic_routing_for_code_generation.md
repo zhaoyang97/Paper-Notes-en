@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aed0ee54e60d4a08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intention Chain-of-Thought Prompting with Dynamic Routing for Code Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.14048](https://arxiv.org/abs/2512.14048)  
 **Code**: [https://github.com/Guai001/RoutingGen](https://github.com/Guai001/RoutingGen)  
 **Area**: LLM Reasoning / Code Generation
-**Keywords**: Intention Chain, Dynamic Routing, Code Generation, Cognitive Economy, Difficulty-Awareness
+**Keywords**: Intention Chain, Dynamic Routing, Code Generation, Cognitive Economy, Difficulty-Awareness  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/](https://en.papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/)  
 
 ## TL;DR
 This paper proposes RoutingGen — a difficulty-aware code generation framework grounded in the principle of cognitive economy. A Qwen3-8B classifier dynamically routes tasks to either a simple path (few-shot direct generation) or a complex path (Intention CoT = specification constraints + algorithmic intent + complexity analysis), achieving a +45.15% improvement on McEval while reducing average token consumption by 46.37%.

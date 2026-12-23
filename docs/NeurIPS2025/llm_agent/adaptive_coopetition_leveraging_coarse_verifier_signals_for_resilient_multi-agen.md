@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa05f11553c6f5c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/adaptive_coopetition_leveraging_coarse_verifier_signals_for_resilient_multi-agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/adaptive_coopetition_leveraging_coarse_verifier_signals_for_resilient_multi-agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Coopetition: Leveraging Coarse Verifier Signals for Resilient Multi-Agent LLM Reasoning
 
 **Conference**: NeurIPS 2025 (Mathematical Reasoning and AI Workshop)  
 **arXiv**: [2510.18179](https://arxiv.org/abs/2510.18179)  
 **Code**: [GitHub](https://github.com/AdCo-Research/adaptive-coopetition)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent collaboration, reasoning enhancement, UCB, coopetition mechanism, inference-time computation
+**Keywords**: multi-agent collaboration, reasoning enhancement, UCB, coopetition mechanism, inference-time computation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/adaptive_coopetition_leveraging_coarse_verifier_signals_for_resilient_multi-agen/](https://en.papernotes.org/NeurIPS2025/llm_agent/adaptive_coopetition_leveraging_coarse_verifier_signals_for_resilient_multi-agen/)  
 
 ## TL;DR
 

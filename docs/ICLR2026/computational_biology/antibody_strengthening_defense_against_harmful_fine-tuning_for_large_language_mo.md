@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01ce68425f70128e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/antibody_strengthening_defense_against_harmful_fine-tuning_for_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/antibody_strengthening_defense_against_harmful_fine-tuning_for_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Antibody: Strengthening Defense Against Harmful Fine-Tuning for Large Language Models via Attenuating Harmful Gradient Influence
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 01ce68425f70128e
 **Code**: To be released  
 **Area**: Computational Biology  
 **Keywords**: Harmful Fine-tuning Attack, Safety Alignment, Loss Flatness, Sample Weighting, FTaaS Safety  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/antibody_strengthening_defense_against_harmful_fine-tuning_for_large_language_mo/](https://en.papernotes.org/ICLR2026/computational_biology/antibody_strengthening_defense_against_harmful_fine-tuning_for_large_language_mo/)  
 
 ## TL;DR
 The Antibody defense framework is proposed: during the alignment stage, flatness regularization forces the model into a flat region of harmful loss (small gradients $\rightarrow$ difficult to attack); during the fine-tuning stage, a sample weighting scheme based on the model's safety knowledge (likelihood ratio of target completion vs. refusal) is used to suppress the learning of harmful samples. The average Harmful Score is reduced from $15.29\%$ to $7.04\%$.

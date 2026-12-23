@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c610d29ad9ec2a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making FETCH! Happen: Finding Emergent Dog Whistles Through Common Habitats
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12072](https://arxiv.org/abs/2412.12072)  
 **Code**: [https://github.com/KuleenS/FETCH-Dog-Whistle](https://github.com/KuleenS/FETCH-Dog-Whistle)  
 **Area**: Other  
-**Keywords**: Implicit hate speech, coded language detection, emergent vocabulary discovery, vector database, LLM
+**Keywords**: Implicit hate speech, coded language detection, emergent vocabulary discovery, vector database, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/](https://en.papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/)  
 
 ## TL;DR
 

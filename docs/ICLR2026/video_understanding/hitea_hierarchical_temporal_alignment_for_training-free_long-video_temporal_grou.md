@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 94d4ce7776f89b90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiTeA: Hierarchical Temporal Alignment for Training-Free Long-Video Temporal Grounding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 94d4ce7776f89b90
 **Code**: https://github.com/camellia517/HiTea  
 **Area**: Video Understanding  
 **Keywords**: Long-video temporal grounding, training-free, hierarchical temporal decomposition, video-language models, candidate refinement  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/](https://en.papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/)  
 
 ## TL;DR
 HiTeA utilizes hierarchical temporal decomposition across event-scene-action levels to generate multi-granularity candidates for long videos. It then employs frozen VideoCLIP and Qwen2.5-VL for query matching and candidate refinement, significantly improving long-video temporal grounding without any task-specific training.

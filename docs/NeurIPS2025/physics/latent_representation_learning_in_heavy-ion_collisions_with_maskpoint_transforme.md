@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d33610a901702da1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Representation Learning in Heavy-Ion Collisions with MaskPoint Transformer
 
 **Conference**: NEURIPS2025 (Workshop: ML and Physical Sciences)
 **arXiv**: [2510.06691](https://arxiv.org/abs/2510.06691)  
 **Code**: [https://github.com/Giovanni-Sforza/MaskPoint-AMPT](https://github.com/Giovanni-Sforza/MaskPoint-AMPT)  
 **Area**: Physics
-**Keywords**: heavy-ion collisions, masked autoencoder, Transformer, self-supervised pre-training, quark-gluon plasma
+**Keywords**: heavy-ion collisions, masked autoencoder, Transformer, self-supervised pre-training, quark-gluon plasma  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/](https://en.papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/)  
 
 ## TL;DR
 This work introduces a masked point cloud Transformer autoencoder to heavy-ion collision analysis. Through a two-stage paradigm of self-supervised pre-training followed by supervised fine-tuning, the model learns nonlinear latent representations substantially stronger than those of PointNet—reducing PC1 distribution overlap from 2.42% to 0.27%—providing a general feature learning framework for studying QGP properties.

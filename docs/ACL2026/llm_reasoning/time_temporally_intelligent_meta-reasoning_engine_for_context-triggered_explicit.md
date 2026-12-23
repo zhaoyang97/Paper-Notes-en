@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce4dc419c1fedbb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/time_temporally_intelligent_meta-reasoning_engine_for_context-triggered_explicit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/time_temporally_intelligent_meta-reasoning_engine_for_context-triggered_explicit/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIME: Temporally Intelligent Meta-Reasoning Engine for Context-Triggered Explicit Reasoning
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: ce4dc419c1fedbb0
 **Code**: https://github.com/The-Coherence-Initiative/TIME / https://github.com/The-Coherence-Initiative/TIMEBench  
 **Area**: LLM Reasoning / Temporal Reasoning / Behavioral Alignment  
 **Keywords**: Explicit reasoning control, Temporal context, Meta-reasoning, TimeBench, QLoRA alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/time_temporally_intelligent_meta-reasoning_engine_for_context-triggered_explicit/](https://en.papernotes.org/ACL2026/llm_reasoning/time_temporally_intelligent_meta-reasoning_engine_for_context-triggered_explicit/)  
 
 ## TL;DR
 TIME transforms explicit reasoning from a "permanently active long chain-of-thought" into a locally controlled strategy triggered by temporal and discourse cues. Through `time` tags, tick events, short `think` blocks, and a four-phase QLoRA curriculum, Qwen3 models significantly outperform thinking/no-thinking baselines on TimeBench while compressing reasoning tokens by approximately an order of magnitude.

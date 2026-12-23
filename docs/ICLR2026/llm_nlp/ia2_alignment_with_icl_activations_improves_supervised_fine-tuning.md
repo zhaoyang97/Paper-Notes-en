@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c74c5eb237223e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # IA2: Alignment with ICL Activations improves Supervised Fine-Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r99m9ziONQ](https://openreview.net/forum?id=r99m9ziONQ)  
 **Code**: Yes (Included in paper; contains answer parsing functions)  
 **Area**: LLM / NLP · Fine-tuning and Adaptation  
-**Keywords**: Supervised Fine-Tuning, In-Context Learning, Activation Alignment, Self-distillation, Calibration
+**Keywords**: Supervised Fine-Tuning, In-Context Learning, Activation Alignment, Self-distillation, Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/](https://en.papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/)  
 
 ## TL;DR
 This paper observes that while Supervised Fine-Tuning (SFT) and In-Context Learning (ICL) produce similar outputs, their internal activations differ significantly. Consequently, the authors propose IA2—a self-distillation priming step that uses MSE to align model activations with "ICL-present" activations before performing SFT. This approach significantly improves both few-shot adaptation accuracy and calibration across 12 benchmarks.

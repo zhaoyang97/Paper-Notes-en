@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74b41a242652ebcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/remot_reinforcement_learning_with_motion_contrast_triplets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/remot_reinforcement_learning_with_motion_contrast_triplets/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReMoT: Reinforcement Learning with Motion Contrast Triplets
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00461](https://arxiv.org/abs/2603.00461)  
 **Code**: None  
 **Area**: Vision-Language Models / Spatio-temporal Reasoning  
-**Keywords**: Motion Contrast Triplets, GRPO, Spatio-temporal Reasoning, VLM, Data Construction
+**Keywords**: Motion Contrast Triplets, GRPO, Spatio-temporal Reasoning, VLM, Data Construction  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/remot_reinforcement_learning_with_motion_contrast_triplets/](https://en.papernotes.org/CVPR2026/autonomous_driving/remot_reinforcement_learning_with_motion_contrast_triplets/)  
 
 ## TL;DR
 

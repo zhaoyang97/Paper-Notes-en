@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bc5fe7ad4f8aafe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PulpMotion: Framing-Aware Multimodal Camera and Human Motion Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RRbnVt9c8t](https://openreview.net/forum?id=RRbnVt9c8t)  
 **Code**: Project Page (The paper states that Code/models/data are open-sourced; see project page for details)  
 **Area**: Multimodal Generation / Human Motion Generation / Camera Trajectory Generation / Diffusion Models  
-**Keywords**: Joint Generation, Screen Composition, Auxiliary Sampling, Multimodal Consistency, Cinematography
+**Keywords**: Joint Generation, Screen Composition, Auxiliary Sampling, Multimodal Consistency, Cinematography  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/](https://en.papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/)  
 
 ## TL;DR
 This paper introduces the text-conditioned **joint generation** of "human motion + camera trajectories" for the first time. Using a model-agnostic framework, it treats "screen composition (projection of human joints onto the camera view)" as an auxiliary modality bridge. During the sampling stage, generation is guided toward compositional consistency, ensuring characters remain in-frame with a cinematic aesthetic. It achieves new SOTA on this task across both DiT and MAR architectures.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 39bed5f4fdbaa8f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/hyperparameter_transfer_enables_consistent_gains_of_matrix-preconditioned_optimi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/hyperparameter_transfer_enables_consistent_gains_of_matrix-preconditioned_optimi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales
 
 **Conference**: NEURIPS2025
 **arXiv**: [2512.05620](https://arxiv.org/abs/2512.05620)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: optimizer scaling, μP, Shampoo, SOAP, Muon, hyperparameter transfer, matrix preconditioning
+**Keywords**: optimizer scaling, μP, Shampoo, SOAP, Muon, hyperparameter transfer, matrix preconditioning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/hyperparameter_transfer_enables_consistent_gains_of_matrix-preconditioned_optimi/](https://en.papernotes.org/NeurIPS2025/llm_nlp/hyperparameter_transfer_enables_consistent_gains_of_matrix-preconditioned_optimi/)  
 
 ## TL;DR
 This paper investigates the hyperparameter scaling rules for matrix-preconditioned optimizers (Shampoo/SOAP/Muon) with respect to model width and depth under the μP framework, and demonstrates that correct hyperparameter scaling is the key to achieving consistent speedups. Using μP with $1/\text{width}$ weight decay, all three optimizers consistently achieve approximately $1.4\times$ speedup on Llama models ranging from 190M to 1.4B parameters.

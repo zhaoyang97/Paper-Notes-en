@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b6dda2be79d7b651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/influences_on_llm_calibration_a_study_of_response_agreement_loss_functions_and_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/influences_on_llm_calibration_a_study_of_response_agreement_loss_functions_and_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Influences on LLM Calibration: A Study of Response Agreement, Loss Functions, and Prompt Styles
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: b6dda2be79d7b651
 **Code**: None  
 **Area**: LLM Evaluation  
 **Keywords**: Calibration, Confidence Estimation, Auxiliary Model, Loss Function, Prompt Style  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/influences_on_llm_calibration_a_study_of_response_agreement_loss_functions_and_p/](https://en.papernotes.org/ACL2025/llm_evaluation/influences_on_llm_calibration_a_study_of_response_agreement_loss_functions_and_p/)  
 
 ## TL;DR
 

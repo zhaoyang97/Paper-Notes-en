@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e6ebbe00e7634cb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e6ebbe00e7634cb0
 **Code**: [https://agi-eval-official.github.io/amemgym/](https://agi-eval-official.github.io/amemgym/)  
 **Area**: Information Retrieval  
 **Keywords**: Conversation Memory Evaluation, On-policy Evaluation, User State Tracking, Memory Diagnosis, Simulated Users  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/](https://en.papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/)  
 
 ## TL;DR
 This paper introduces AMemGym, the first on-policy interactive evaluation benchmark for long-horizon conversation memory. By utilizing structured data sampling (User Persona → State Evolution → Personalized QA), it drives LLMs to simulate users in role-play scenarios. The study reveals ranking bias issues in traditional off-policy evaluations and systematically diagnoses the "write/read/utilization" three-stage failure modes in RAG, long-context, and Agent memory systems.

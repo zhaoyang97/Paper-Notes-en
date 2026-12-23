@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffab05a46a041753
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking 3D Affordance Segmentation with 2D Semantic Knowledge
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unlocking_3D_Affordance_Segmentation_with_2D_Semantic_Knowledge_CVPR_2026_paper.html)  
 **Code**: TBC  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Affordance Segmentation, Cross-modal Knowledge Transfer, 2D Visual Foundation Models, Affinity Matrix Alignment, DINOv3
+**Keywords**: 3D Affordance Segmentation, Cross-modal Knowledge Transfer, 2D Visual Foundation Models, Affinity Matrix Alignment, DINOv3  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/](https://en.papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/)  
 
 ## TL;DR
 To address the lack of functional semantics in 3D encoders and insufficient geometric cues in sparse point clouds, this paper leverages semantic knowledge from 2D visual foundation models (e.g., DINOv3). Through "Cross-Modal Affinity Transfer" (CMAT) pre-training, the 3D encoder is aligned with the inter-patch relationship structure of 2D features. Combined with a lightweight prompt segmenter, the method achieves SOTA performance on PIAD/PIADv2/LASO using significantly fewer parameters than MLLM-based approaches.

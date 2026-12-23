@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42f8c4c24078c852
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fetal-Gauge: A Benchmark for Assessing Vision-Language Models in Fetal Ultrasound
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AHZuGrWZ0d](https://openreview.net/forum?id=AHZuGrWZ0d)  
 **Code**: To be confirmed (The paper states the benchmark is public)  
 **Area**: Medical Imaging / Multimodal VLM / Evaluation Benchmarks  
-**Keywords**: Fetal Ultrasound, Vision-Language Question Answering, VLM Evaluation, Med-VQA, Medical Imaging Benchmark
+**Keywords**: Fetal Ultrasound, Vision-Language Question Answering, VLM Evaluation, Med-VQA, Medical Imaging Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/](https://en.papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/)  
 
 ## TL;DR
 Fetal-Gauge integrates 13 public fetal ultrasound datasets to construct the first and largest vision-language question-answering benchmark for fetal ultrasound (42,000 images, 93,000 QA pairs, covering five clinical tasks). Systematic evaluation of 15 mainstream VLMs reveals that the strongest model, GPT-5, achieves only 55% accuracy, which is far below the threshold for clinical utility, exposing systematic shortcomings of current VLMs in the fetal ultrasound domain.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84f693d61e1e7072
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polarization State Tracing for Reflection Removal and Color-Consistent Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Polarization_State_Tracing_for_Reflection_Removal_and_Color-Consistent_Reconstruction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Polarization Imaging / Reflection Removal  
-**Keywords**: Polarization Imaging, Colored Glass, Reflection Removal, Color-Consistent Reconstruction, Stokes-Muller Physical Modeling
+**Keywords**: Polarization Imaging, Colored Glass, Reflection Removal, Color-Consistent Reconstruction, Stokes-Muller Physical Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/](https://en.papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/)  
 
 ## TL;DR
 Addressing the overlooked degradation problem of "ghosting artifacts + color bias" when photographing through colored glass, this paper introduces polarization imaging theory into modeling for the first time. It proposes a physical imaging model, PSTM (tracing multi-path propagation of polarized light + wavelength-selective absorption), and designs a polarization-aware network, PANet, featuring Channel Ring Attention. On the self-built real-world dataset GlassPol, it achieves an improvement of approximately 3dB PSNR over existing SOTA methods while reconstructing transmission scenes with high color fidelity.

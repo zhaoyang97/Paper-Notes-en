@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db135d578b6da669
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComRoPE: Scalable and Robust Rotary Position Embedding Parameterized by Trainable Commuting Angle Matrices
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.03737](https://arxiv.org/abs/2506.03737)  
 **Code**: [https://github.com/Longin-Yu/ComRoPE](https://github.com/Longin-Yu/ComRoPE)  
 **Area**: LLM/NLP  
-**Keywords**: Position Encoding, Rotary Position Embedding, Transformer, Trainable Matrix, Scalability
+**Keywords**: Position Encoding, Rotary Position Embedding, Transformer, Trainable Matrix, Scalability  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/](https://en.papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/)  
 
 ## TL;DR
 This paper proposes ComRoPE, which generalizes RoPE into a rotary position embedding parameterized by trainable commuting angle matrices. It theoretically proves that the pairwise commutativity of angle matrices is a necessary and sufficient condition for RoPE to satisfy relative position dependency, outperforming the state-of-the-art LieRE method by 1.6% (on training resolution) and 2.9% (on higher resolutions) on ImageNet-1K.

@@ -14,13 +14,17 @@ content_hash: d88c5d0594b2be81
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.25798](https://arxiv.org/abs/2608.25798)  
 **OpenReview**: [https://openreview.net/forum?id=DjKdO0glqv](https://openreview.net/forum?id=DjKdO0glqv)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Tactile Feedback, Streaming Action Generation, Vision-Language-Action Models, Contact-Rich Manipulation, Flow Matching
+**Keywords**: Tactile Feedback, Streaming Action Generation, Vision-Language-Action Models, Contact-Rich Manipulation, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/](https://en.papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/)  
 
 ## TL;DR
 TacForcing replaces the synchronous chunk-level action expert in flow-based VLAs with a block-wise Streaming Action Expert and Execution-Aware Tactile Attention (EATA), incorporating fresh execution-time tactile feedback without a separate high-frequency reactive controller to reach 65% average success in UniVTAC simulation and 66% across two real-world platforms (+6 and +15 percentage points over the strongest baselines).

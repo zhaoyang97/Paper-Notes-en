@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 64710ef3f0730ccd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/representative_language_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/representative_language_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representative Language Generation
 
 **Conference**: ICML2025  
 **arXiv**: [2505.21819](https://arxiv.org/abs/2505.21819)  
 **Code**: None (purely theoretical work)  
 **Area**: Language Generation Theory / Algorithmic Fairness  
-**Keywords**: representative generation, language generation in the limit, group closure dimension, fairness in generative models, mode collapse, diversity
+**Keywords**: representative generation, language generation in the limit, group closure dimension, fairness in generative models, mode collapse, diversity  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/representative_language_generation/](https://en.papernotes.org/ICML2025/image_generation/representative_language_generation/)  
 
 ## TL;DR
 

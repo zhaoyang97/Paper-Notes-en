@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ca2bf594fa6434da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Role of Hidden States of Modern Hopfield Network in Transformer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20698](https://arxiv.org/abs/2511.20698)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: Modern Hopfield Network, self-attention, rank collapse, token uniformity, hidden state, Vision Transformer, GPT-2
+**Keywords**: Modern Hopfield Network, self-attention, rank collapse, token uniformity, hidden state, Vision Transformer, GPT-2  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/](https://en.papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/)  
 
 ## TL;DR
 

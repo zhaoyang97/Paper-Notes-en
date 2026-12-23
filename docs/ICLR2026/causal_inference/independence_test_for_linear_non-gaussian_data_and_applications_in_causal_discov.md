@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c521d6f1015d51e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/) for clean math rendering, diagrams, and cross-venue search.
+
 # Independence Test for Linear Non-Gaussian Data and Applications in Causal Discovery
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 4c521d6f1015d51e
 **Code**: No public code available  
 **Area**: Causal Inference / Causal Discovery  
 **Keywords**: Linear Non-Gaussian Models, Independence Test, LiNGAM, Conditional Moments, Kernel Methods  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/](https://en.papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/)  
 
 ## TL;DR
 This paper proves that in linear non-Gaussian mixture models, constant conditional mean and constant conditional variance are sufficient to imply independence. Based on this, a kernel independence test named LiNGIC is proposed, which is simultaneously sensitive to first- and second-order conditional moments. LiNGIC demonstrates higher statistical power than general tests like HSIC in synthetic data and Direct-LiNGAM causal discovery.

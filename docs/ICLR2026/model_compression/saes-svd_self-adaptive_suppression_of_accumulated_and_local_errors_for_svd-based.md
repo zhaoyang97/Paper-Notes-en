@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9460beb7587fd106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAES-SVD: Self-Adaptive Suppression of Accumulated and Local Errors for SVD-based LLM Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KMAYsQO8pU](https://openreview.net/forum?id=KMAYsQO8pU)  
 **Area**: Model Compression  
-**Keywords**: SVD low-rank compression, accumulated error, closed-form solution, adaptive weights, LLM compression
+**Keywords**: SVD low-rank compression, accumulated error, closed-form solution, adaptive weights, LLM compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/](https://en.papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/)  
 
 ## TL;DR
 SAES-SVD explicitly incorporates a "full-precision reference output alignment" cumulative error compensation term into the objective of layer-wise SVD low-rank compression. It derives a closed-form solution relying only on second-order activation statistics and adaptively selects the optimal compensation weight for each layer. This ensures the compressed model's output remains close to the full-precision baseline—reducing the average accuracy drop of LLaMA-7B at a 0.2 compression ratio from >0.05 to approximately 0.02, without requiring fine-tuning or mixed-rank allocation.

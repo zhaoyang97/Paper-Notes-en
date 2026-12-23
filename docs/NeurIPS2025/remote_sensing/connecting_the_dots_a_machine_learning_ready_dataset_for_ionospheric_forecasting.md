@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 678cc7ae847e263d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Connecting the Dots: A Machine Learning Dataset for Ionospheric Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.15743](https://arxiv.org/abs/2511.15743)  
 **Code**: N/A  
 **Area**: Time Series / Space Weather
-**Keywords**: Ionospheric prediction, dataset, solar activity, time series forecasting, space weather
+**Keywords**: Ionospheric prediction, dataset, solar activity, time series forecasting, space weather  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/](https://en.papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/)  
 
 ## TL;DR
 

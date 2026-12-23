@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 80e628b979776a23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/statistical_inference_under_performativity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/statistical_inference_under_performativity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Inference Under Performativity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18493](https://arxiv.org/abs/2505.18493)  
 **Code**: None  
 **Area**: Other
-**Keywords**: performative prediction, statistical inference, central limit theorem, prediction-powered inference, confidence intervals
+**Keywords**: performative prediction, statistical inference, central limit theorem, prediction-powered inference, confidence intervals  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/statistical_inference_under_performativity/](https://en.papernotes.org/NeurIPS2025/others/statistical_inference_under_performativity/)  
 
 ## TL;DR
 

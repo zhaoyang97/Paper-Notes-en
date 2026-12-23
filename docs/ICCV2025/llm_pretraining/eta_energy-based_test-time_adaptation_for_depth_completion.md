@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13a7263b14334047
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_pretraining/eta_energy-based_test-time_adaptation_for_depth_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_pretraining/eta_energy-based_test-time_adaptation_for_depth_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETA: Energy-based Test-time Adaptation for Depth Completion
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.05989](https://arxiv.org/abs/2508.05989)  
 **Code**: [https://fuzzythecat.github.io/eta](https://fuzzythecat.github.io/eta)  
 **Area**: LLM Pre-training
-**Keywords**: test-time adaptation, energy-based model, depth completion, domain adaptation, adversarial perturbation
+**Keywords**: test-time adaptation, energy-based model, depth completion, domain adaptation, adversarial perturbation  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_pretraining/eta_energy-based_test-time_adaptation_for_depth_completion/](https://en.papernotes.org/ICCV2025/llm_pretraining/eta_energy-based_test-time_adaptation_for_depth_completion/)  
 
 ## TL;DR
 

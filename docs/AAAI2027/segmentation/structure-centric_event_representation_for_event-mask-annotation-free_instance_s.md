@@ -12,12 +12,16 @@ tags:
 content_hash: dd025fe97376beea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/segmentation/structure-centric_event_representation_for_event-mask-annotation-free_instance_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/segmentation/structure-centric_event_representation_for_event-mask-annotation-free_instance_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.03261](https://arxiv.org/abs/2612.03261)  
 **Area**: Segmentation  
 **Keywords**: event cameras, instance segmentation, knowledge distillation, structural representation, SAM  
+**Web**: [https://en.papernotes.org/AAAI2027/segmentation/structure-centric_event_representation_for_event-mask-annotation-free_instance_s/](https://en.papernotes.org/AAAI2027/segmentation/structure-centric_event_representation_for_event-mask-annotation-free_instance_s/)  
 
 ## TL;DR
 

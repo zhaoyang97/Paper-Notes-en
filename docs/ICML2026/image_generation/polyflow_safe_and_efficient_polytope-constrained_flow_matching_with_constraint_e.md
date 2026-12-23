@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 55aa09e2f40ffc0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolyFlow: Safe and Efficient Polytope-Constrained Flow Matching with Constraint Embedding and Projection-free Update
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 55aa09e2f40ffc0a
 **Code**: To be confirmed  
 **Area**: Diffusion/Flow Models · Safe Constrained Generation · Robot Planning and Control  
 **Keywords**: Constrained Flow Matching, Safety Constraints, Projection-free, Ray Shooting, Discrete-time Flow  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/](https://en.papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/)  
 
 ## TL;DR
 PolyFlow "welds" hard polytope constraint satisfaction directly into the network architecture and flow definition of Flow Matching models—using discrete-time flows to eliminate numerical integration errors and a Frank-Wolfe-style "ray shooting to boundary + learnable step size" to replace expensive projection solvers. This achieves **zero constraint violation** in planning and control tasks while reducing inference latency by one to two orders of magnitude.

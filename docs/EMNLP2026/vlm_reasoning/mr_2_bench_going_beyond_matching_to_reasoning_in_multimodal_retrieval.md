@@ -13,12 +13,16 @@ date: 2026-11-09
 content_hash: 4fe0f1db629652e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # MR^2-Bench: Going Beyond Matching to Reasoning in Multimodal Retrieval
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.538/)  
 **Area**: VLM Reasoning  
 **Keywords**: Multimodal Retrieval, Reasoning-intensive Benchmark, Multimodal Knowledge Retrieval, Visual Relation Reasoning, Vision-Language Models  
+**Web**: [https://en.papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/](https://en.papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/)  
 
 ## TL;DR
 MR^2-Bench introduces the first reasoning-intensive multimodal retrieval benchmark spanning 12 diverse sub-tasks across knowledge retrieval, illustration search, and visual relation reasoning, revealing that SOTA embedding models collapse from ~78% on standard benchmarks to under 10% Recall@1, while test-time CoT rewriting and multimodal reasoning rerankers unlock substantial headroom up to +15.22 nDCG@10.

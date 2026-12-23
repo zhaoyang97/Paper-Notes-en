@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d02560cdab5219d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAVAS: Physics-Aware Video-to-Audio Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hyun-Bin_PAVAS_Physics-Aware_Video-to-Audio_Synthesis_CVPR_2026_paper.html)  
 **Code**: Project Page https://physics-aware-video-to-audio-synthesis.github.io  
 **Area**: Audio Generation / Diffusion Models / Multi-modal  
-**Keywords**: Video-to-Audio, Physics-Aware, Latent Diffusion, FiLM Modulation, Quality and Velocity Estimation
+**Keywords**: Video-to-Audio, Physics-Aware, Latent Diffusion, FiLM Modulation, Quality and Velocity Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/](https://en.papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/)  
 
 ## TL;DR
 PAVAS explicitly injects two physical quantities, "object-level mass + velocity," into a latent diffusion Video-to-Audio (V2A) framework. It utilizes a VLM to estimate mass and combines segmentation with dynamic 3D reconstruction to estimate velocity. These physical cues are fed into a Diffusion Transformer via a Phy-Adapter with zero-initialized residuals, ensuring that generated sound intensity and decay align with physical dynamics. On the self-constructed VGG-Impact benchmark, it reduces the physics consistency metric (APCC-∆) from over 0.5 to 0.378.

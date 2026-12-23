@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2613ef328ba79d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-modal Prompting for Balanced Incomplete Multi-modal Emotion Recognition
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11239](https://arxiv.org/abs/2512.11239)  
 **Code**: [GitHub](https://github.com/WenjueHE/2026-AAAI-ComP)  
 **Area**: Social Computing
-**Keywords**: Incomplete multi-modal, emotion recognition, prompt learning, modality balance, knowledge propagation
+**Keywords**: Incomplete multi-modal, emotion recognition, prompt learning, modality balance, knowledge propagation  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/](https://en.papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/)  
 
 ## TL;DR
 This paper proposes Cross-modal Prompting (ComP), which addresses the modality imbalance problem in incomplete multi-modal emotion recognition (IMER) via progressive prompt generation, cross-modal knowledge propagation, and a dynamic scheduler, achieving state-of-the-art performance across 4 datasets and 7 missing rates.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b106a388a77e2799
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/hyperbole_metaphor_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/hyperbole_metaphor_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Hyperbole and Metaphor Detection with Their Bidirectional Dynamic Interaction and Emotion Knowledge
 
 **Conference**: ACL 2025 (acl-long.23)  
@@ -22,6 +25,7 @@ content_hash: b106a388a77e2799
 **Code**: None  
 **Area**: Others  
 **Keywords**: hyperbole detection, metaphor detection, emotion guidance, bidirectional dynamic interaction, LLM reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/hyperbole_metaphor_detection/](https://en.papernotes.org/ACL2025/llm_nlp/hyperbole_metaphor_detection/)  
 
 ## TL;DR
 

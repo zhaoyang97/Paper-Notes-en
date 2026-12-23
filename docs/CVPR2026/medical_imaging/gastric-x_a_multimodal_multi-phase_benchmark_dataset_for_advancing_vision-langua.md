@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 881aa4588fe3284f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/gastric-x_a_multimodal_multi-phase_benchmark_dataset_for_advancing_vision-langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/gastric-x_a_multimodal_multi-phase_benchmark_dataset_for_advancing_vision-langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gastric-X: A Multimodal Multi-Phase Benchmark Dataset for Advancing Vision-Language Models in Gastric Cancer Analysis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 881aa4588fe3284f
 **Code**: https://huggingface.co/datasets/HaoChen2/Gastric-X (Dataset; paper states full version released upon publication)  
 **Area**: Medical Imaging  
 **Keywords**: Gastric Cancer Diagnosis, Multimodal Benchmark, Multi-phase CT, Medical VLM, Clinical Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/gastric-x_a_multimodal_multi-phase_benchmark_dataset_for_advancing_vision-langua/](https://en.papernotes.org/CVPR2026/medical_imaging/gastric-x_a_multimodal_multi-phase_benchmark_dataset_for_advancing_vision-langua/)  
 
 ## TL;DR
 Gastric-X constructs a multimodal benchmark of 1.7K cases based on real-world gastric cancer clinical workflows. It aligns four-phase 3D CT, endoscopy images, structured biochemical indicators, and clinical reports at the patient level. By defining five tasks—VQA, report generation, cross-modal retrieval, staging classification, and lesion detection—it systematically evaluates six general/medical VLMs, revealing a significant gap in the ability of current models to achieve "cross-modal evidence corroboration."

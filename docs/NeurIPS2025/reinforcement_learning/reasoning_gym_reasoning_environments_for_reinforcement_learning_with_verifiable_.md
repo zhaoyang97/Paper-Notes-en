@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 02ffa0f46d06db78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Gym: Reasoning Environments for Reinforcement Learning with Verifiable Rewards
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24760](https://arxiv.org/abs/2505.24760)  
 **Code**: [GitHub](https://github.com/open-thought/reasoning-gym/)  
 **Area**: LLM Reasoning / Reinforcement Learning
-**Keywords**: RLVR, verifiable rewards, procedural generation, curriculum learning, reasoning transfer, difficulty cliff
+**Keywords**: RLVR, verifiable rewards, procedural generation, curriculum learning, reasoning transfer, difficulty cliff  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/)  
 
 ## TL;DR
 This work releases Reasoning Gym, a library of 100+ procedurally generated reasoning tasks spanning algebra, arithmetic, algorithms, logic, geometry, graph theory, games, and more. Each task supports infinite data generation and parameterized difficulty control. Experiments demonstrate that RLVR training achieves significant skill transfer both within and across domains, and improves performance on external benchmarks such as MATH and GSM8K.

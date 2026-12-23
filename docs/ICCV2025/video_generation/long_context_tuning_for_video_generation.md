@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca3542cbd5a0e09e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/long_context_tuning_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/long_context_tuning_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long Context Tuning for Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10589](https://arxiv.org/abs/2503.10589)  
 **Code**: None (project page available)  
 **Area**: Video Generation
-**Keywords**: Scene-level video generation, multi-shot consistency, long context tuning, asynchronous timestep, causal attention
+**Keywords**: Scene-level video generation, multi-shot consistency, long context tuning, asynchronous timestep, causal attention  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/long_context_tuning_for_video_generation/](https://en.papernotes.org/ICCV2025/video_generation/long_context_tuning_for_video_generation/)  
 
 ## TL;DR
 This paper proposes Long Context Tuning (LCT), which extends the context window of pretrained single-shot video diffusion models to the scene level. By introducing interleaved 3D positional embeddings and an asynchronous noise strategy, LCT achieves cross-shot visual and temporal consistency without additional parameters, supporting both joint and autoregressive multi-shot generation, and exhibits emergent capabilities such as compositional generation.

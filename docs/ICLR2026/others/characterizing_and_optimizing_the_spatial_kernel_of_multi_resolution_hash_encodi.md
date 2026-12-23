@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c24f943ddd60f667
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/characterizing_and_optimizing_the_spatial_kernel_of_multi_resolution_hash_encodi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/characterizing_and_optimizing_the_spatial_kernel_of_multi_resolution_hash_encodi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing and Optimizing the Spatial Kernel of Multi Resolution Hash Encodings
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.10495](https://arxiv.org/abs/2602.10495)  
 **Code**: To be confirmed  
 **Area**: Others  
-**Keywords**: multi-resolution hash encoding, neural radiance field, point spread function, spatial anisotropy, Instant-NGP
+**Keywords**: multi-resolution hash encoding, neural radiance field, point spread function, spatial anisotropy, Instant-NGP  
+**Web**: [https://en.papernotes.org/ICLR2026/others/characterizing_and_optimizing_the_spatial_kernel_of_multi_resolution_hash_encodi/](https://en.papernotes.org/ICLR2026/others/characterizing_and_optimizing_the_spatial_kernel_of_multi_resolution_hash_encodi/)  
 
 ## TL;DR
 Analyzes the Multi-Resolution Hash Encoding (MHE) of Instant-NGP from a physical system perspective, deriving a closed-form approximation of its Point Spread Function (PSF). It reveals that the effective resolution is determined by the average resolution $N_{\text{avg}}$ rather than the finest resolution $N_{\max}$, identifies grid-induced anisotropy, and proposes a zero-overhead Rotated MHE (R-MHE) to eliminate anisotropy by rotating input coordinates per layer.

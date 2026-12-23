@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da714f37045de7d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRe: Adaptive Interaction-Evaluation Routing with Per-Step Interaction Budgets for Iterative Graph Solvers
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29005](https://arxiv.org/abs/2605.29005)  
 **Code**: TBD  
 **Area**: Combinatorial Optimization / Diffusion Neural Solvers / Inference Acceleration  
-**Keywords**: Per-step interaction budget, dynamic routing, Cluster-Bath decomposition, training-free, MIS/TSP
+**Keywords**: Per-step interaction budget, dynamic routing, Cluster-Bath decomposition, training-free, MIS/TSP  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/](https://en.papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/)  
 
 ## TL;DR
 LoRe adapts the "Cluster + Bath" decomposition from condensed matter physics into a training-free inference-time wrapper for diffusion-based graph combinatorial optimization solvers. By evaluating only a fixed proportion of high-conflict edges per step and compensating for the discarded components with an $\mathcal{O}(N)$ global recall term, it enables MIS solvers to exceed the baseline OOM limit by $3\times$ (executing $n=50\mathrm{k}$ instances on a single GPU) and achieves $\sim 15\times$ speedup with $44\times$ memory compression on TSP $n=1000$.

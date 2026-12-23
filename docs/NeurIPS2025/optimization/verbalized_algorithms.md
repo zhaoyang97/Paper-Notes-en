@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdac491ee889e69c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/verbalized_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/verbalized_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verbalized Algorithms: Zero-shot Classical Algorithmic Reasoning for Correctness and Runtime Guarantees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.08150](https://arxiv.org/abs/2509.08150)  
 **Code**: None  
 **Area**: Optimization / LLM Reasoning
-**Keywords**: Verbalized Algorithms, LLM Reasoning, Classical Algorithms, Sorting, Submodular Maximization
+**Keywords**: Verbalized Algorithms, LLM Reasoning, Classical Algorithms, Sorting, Submodular Maximization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/verbalized_algorithms/](https://en.papernotes.org/NeurIPS2025/optimization/verbalized_algorithms/)  
 
 ## TL;DR
 This paper proposes the Verbalized Algorithms (VAs) framework, which preserves the control flow of classical algorithms while replacing their atomic operations (e.g., binary comparisons) with LLM queries, thereby inheriting the correctness and complexity guarantees of classical algorithms for natural language reasoning tasks. The framework is validated across four case studies: sorting, maximum finding, clustering, and submodular maximization.

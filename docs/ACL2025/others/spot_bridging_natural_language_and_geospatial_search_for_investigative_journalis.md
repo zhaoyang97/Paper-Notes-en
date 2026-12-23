@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 0a254a88d114586f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/spot_bridging_natural_language_and_geospatial_search_for_investigative_journalis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/spot_bridging_natural_language_and_geospatial_search_for_investigative_journalis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPOT: Bridging Natural Language and Geospatial Search for Investigative Journalists
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 0a254a88d114586f
 - **Code**: [GitHub](https://github.com/dw-innovation/kid2-spot) | [Demo](https://www.findthatspot.io/)
 - **Area**: Other
 - **Keywords**: Natural Language Interface, OpenStreetMap, Geolocation Verification, Investigative Journalism, LLM Fine-Tuning, YAML Query
+- **Web**: [https://en.papernotes.org/ACL2025/others/spot_bridging_natural_language_and_geospatial_search_for_investigative_journalis/](https://en.papernotes.org/ACL2025/others/spot_bridging_natural_language_and_geospatial_search_for_investigative_journalis/)
 
 ## TL;DR
 

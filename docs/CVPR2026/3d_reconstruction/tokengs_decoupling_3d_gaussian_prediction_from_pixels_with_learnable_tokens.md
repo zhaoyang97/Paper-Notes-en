@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1deab8bf88568e77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenGS: Decoupling 3D Gaussian Prediction from Pixels with Learnable Tokens
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_TokenGS_Decoupling_3D_Gaussian_Prediction_from_Pixels_with_Learnable_Tokens_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward 3DGS reconstruction, learnable Gaussian tokens, encoder-decoder, direct coordinate regression, test-time optimization
+**Keywords**: Feed-forward 3DGS reconstruction, learnable Gaussian tokens, encoder-decoder, direct coordinate regression, test-time optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/](https://en.papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/)  
 
 ## TL;DR
 TokenGS transforms feed-forward 3D Gaussian Splatting reconstruction from "regressing depth along a ray for each pixel" to "directly regressing 3D coordinates using a set of learnable Gaussian tokens." This completely decouples the number of Gaussians from input resolution and the number of views, achieving SOTA performance on both static and dynamic scenes with cleaner geometry, robustness to pose noise, and support for low-cost test-time token fine-tuning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6c3aa62f63064db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/physics/generalizable_non-line-of-sight_imaging_with_learnable_physical_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/physics/generalizable_non-line-of-sight_imaging_with_learnable_physical_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Non-Line-of-Sight Imaging with Learnable Physical Priors
 
 **Conference**: ICCV 2025
 **arXiv**: [2409.14011](https://arxiv.org/abs/2409.14011)  
 **Code**: None  
 **Area**: Physics & Scientific Computing  
-**Keywords**: non-line-of-sight imaging, learnable physical priors, path compensation, adaptive phasor field, SPAD
+**Keywords**: non-line-of-sight imaging, learnable physical priors, path compensation, adaptive phasor field, SPAD  
+**Web**: [https://en.papernotes.org/ICCV2025/physics/generalizable_non-line-of-sight_imaging_with_learnable_physical_priors/](https://en.papernotes.org/ICCV2025/physics/generalizable_non-line-of-sight_imaging_with_learnable_physical_priors/)  
 
 ## TL;DR
 

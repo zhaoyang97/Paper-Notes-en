@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f66b986b8e84a6c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/recovering_parametric_scenes_from_very_few_time-of-flight_pixels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/recovering_parametric_scenes_from_very_few_time-of-flight_pixels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recovering Parametric Scenes from Very Few Time-of-Flight Pixels
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.16132](https://arxiv.org/abs/2509.16132)  
 **Code**: [Project Page](https://cpsiff.github.io/recovering_parametric_scenes)  
 **Area**: Other
-**Keywords**: Time-of-Flight sensor, 6D pose estimation, differentiable rendering, SPAD, parametric scene recovery
+**Keywords**: Time-of-Flight sensor, 6D pose estimation, differentiable rendering, SPAD, parametric scene recovery  
+**Web**: [https://en.papernotes.org/ICCV2025/others/recovering_parametric_scenes_from_very_few_time-of-flight_pixels/](https://en.papernotes.org/ICCV2025/others/recovering_parametric_scenes_from_very_few_time-of-flight_pixels/)  
 
 ## TL;DR
 

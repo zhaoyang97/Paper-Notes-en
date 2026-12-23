@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a28b2729c0825b2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/exposing_deepfakes_via_hyperspectral_domain_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/exposing_deepfakes_via_hyperspectral_domain_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing DeepFakes via Hyperspectral Domain Mapping
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11732](https://arxiv.org/abs/2511.11732)  
 **Code**: None  
 **Area**: Image Generation / Deepfake Detection
-**Keywords**: Deepfake detection, hyperspectral imaging, spectral reconstruction, frequency domain analysis, cross-domain generalization
+**Keywords**: Deepfake detection, hyperspectral imaging, spectral reconstruction, frequency domain analysis, cross-domain generalization  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/exposing_deepfakes_via_hyperspectral_domain_mapping/](https://en.papernotes.org/AAAI2026/image_generation/exposing_deepfakes_via_hyperspectral_domain_mapping/)  
 
 ## TL;DR
 

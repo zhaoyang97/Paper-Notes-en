@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d6ad0e244b76d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/im360_large-scale_indoor_mapping_with_360_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/im360_large-scale_indoor_mapping_with_360_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # IM360: Large-scale Indoor Mapping with 360 Cameras
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.12545](https://arxiv.org/abs/2502.12545)  
 **Code**: [https://jdk9405.github.io/IM360/](https://jdk9405.github.io/IM360/) (project page available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: indoor 3D mapping, 360° panoramic cameras, spherical SfM, texture optimization, large-scale indoor scenes
+**Keywords**: indoor 3D mapping, 360° panoramic cameras, spherical SfM, texture optimization, large-scale indoor scenes  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/im360_large-scale_indoor_mapping_with_360_cameras/](https://en.papernotes.org/ICCV2025/3d_reconstruction/im360_large-scale_indoor_mapping_with_360_cameras/)  
 
 ## TL;DR
 

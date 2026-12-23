@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c08a27b6c67ca4f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # AC-ODM: Actor–Critic Online Data Mixing for Sample-Efficient LLM Pretraining
 
 **Conference**: ICML2026  
 **arXiv**: [2505.23878](https://arxiv.org/abs/2505.23878)  
 **Code**: https://github.com/DANG-ai/AC-ODM  
 **Area**: LLM Pre-training / Data Mixing / Reinforcement Learning  
-**Keywords**: Data Mixing, Online Domain Weighting, Actor-Critic, Gradient Alignment, Sample Efficiency
+**Keywords**: Data Mixing, Online Domain Weighting, Actor-Critic, Gradient Alignment, Sample Efficiency  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/](https://en.papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/)  
 
 ## TL;DR
 AC-ODM formulates the dynamic adjustment of pre-training data domain weights as a continuous control problem in reinforcement learning. Using the DDPG Actor-Critic framework, it perceives the model state in real-time, outputs sampling weights for each domain, and employs "inter-domain gradient alignment" as the reward. Theoretically, this is proven equivalent to maximizing constructive interference of gradients (effective descent step size). On Pythia-1B, it achieves optimal perplexity with approximately 66% fewer steps than strong baselines, scores a 27.5% relative improvement on MMLU, and increases HumanEval pass@1 by 2.23 times, with only a 0.4% increase in wall-clock time per step and 2% extra memory.

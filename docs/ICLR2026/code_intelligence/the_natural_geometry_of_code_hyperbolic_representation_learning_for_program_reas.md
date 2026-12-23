@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb38ab4919d4236c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Natural Geometry of Code: Hyperbolic Representation Learning for Program Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oq4jXWaFyH](https://openreview.net/forum?id=oq4jXWaFyH)  
 **Code**: None  
 **Area**: Code Intelligence / Graph Representation Learning / Hyperbolic Geometry  
-**Keywords**: Hyperbolic Representation Learning, Lorentz Model, Abstract Syntax Tree, Graph Neural Network, Program Reasoning
+**Keywords**: Hyperbolic Representation Learning, Lorentz Model, Abstract Syntax Tree, Graph Neural Network, Program Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/](https://en.papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/)  
 
 ## TL;DR
 This paper argues that the "natural geometry" of code is hyperbolic space. It proposes HypeCodeNet, a graph neural network operating natively on the numerically stable Lorentz model. Using hyperbolic embedding layers, tangent-space message passing, and geodesic attention, it learns low-distortion hierarchical representations for ASTs. HypeCodeNet outperforms Euclidean models across clone detection, code completion, and link prediction tasks, achieving parity with a 768-dimensional SOTA using only 32 dimensions.

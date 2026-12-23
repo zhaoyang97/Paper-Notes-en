@@ -9,7 +9,13 @@ tags:
 date: 2024-12-16
 content_hash: 8dfe784060e9730c
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/bim-vfi_bidirectional_motion_field-guided_frame_interpolation_for_video_with_non/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/bim-vfi_bidirectional_motion_field-guided_frame_interpolation_for_video_with_non/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiM-VFI: Bidirectional Motion Field-Guided Frame Interpolation for Video with Non-uniform Motions
+
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/bim-vfi_bidirectional_motion_field-guided_frame_interpolation_for_video_with_non/](https://en.papernotes.org/CVPR2025/video_understanding/bim-vfi_bidirectional_motion_field-guided_frame_interpolation_for_video_with_non/)  
 
 ## TL;DR
 

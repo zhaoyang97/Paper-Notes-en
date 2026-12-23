@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30f8edf68b3a6d7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/) for clean math rendering, diagrams, and cross-venue search.
+
 # OxyGent: Making Multi-Agent Systems Modular, Observable, and Evolvable via Oxy Abstraction
 
 **Conference**: ACL2026  
 **arXiv**: [2604.25602](https://arxiv.org/abs/2604.25602)  
 **Code**: https://github.com/jd-opensource/OxyGent  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Agent Framework, Observability, Dynamic Planning, Continuous Evolution
+**Keywords**: Multi-Agent Systems, Agent Framework, Observability, Dynamic Planning, Continuous Evolution  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/](https://en.papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/)  
 
 ## TL;DR
 OxyGent encapsulates agents, tools, LLMs, and reasoning processes into pluggable Oxy atomic components. By utilizing permission-driven dynamic planning and the OxyBank data feedback mechanism, it simplifies the construction, monitoring, and continuous evolution of industrial-grade multi-agent systems.

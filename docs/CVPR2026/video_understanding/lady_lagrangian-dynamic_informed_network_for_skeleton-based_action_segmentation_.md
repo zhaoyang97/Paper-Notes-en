@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 831980a1efec0c4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/lady_lagrangian-dynamic_informed_network_for_skeleton-based_action_segmentation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/lady_lagrangian-dynamic_informed_network_for_skeleton-based_action_segmentation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaDy: Lagrangian-Dynamic Informed Network for Skeleton-based Action Segmentation via Spatial-Temporal Modulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_LaDy_Lagrangian_Dynamic_Informed_Network_for_Skeleton-based_Action_Segmentation_via_Spatial-Temporal_CVPR_2026_paper.html)  
 **Code**: https://github.com/HaoyuJi/LaDy (Available)  
 **Area**: Video Understanding / Skeleton Action Segmentation  
-**Keywords**: Skeleton Action Segmentation, Lagrangian Dynamics, Physics Priors, Generalized Forces, Temporal Boundary Localization
+**Keywords**: Skeleton Action Segmentation, Lagrangian Dynamics, Physics Priors, Generalized Forces, Temporal Boundary Localization  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/lady_lagrangian-dynamic_informed_network_for_skeleton-based_action_segmentation_/](https://en.papernotes.org/CVPR2026/video_understanding/lady_lagrangian-dynamic_informed_network_for_skeleton-based_action_segmentation_/)  
 
 ## TL;DR
 LaDy introduces an overlooked "Physical Dynamics" dimension to Skeleton-based Temporal Action Segmentation (STAS). It utilizes a Lagrangian dynamics branch to explicitly synthesize generalized joint forces (torques) from joint coordinates, ensures these forces adhere to the work-energy theorem via an energy consistency loss, and injects force information into spatial features (fusion) and temporal features (hierarchical gating). It achieves new SOTA results across six datasets, notably improving F1@50 by up to 5.2% on PKU-MMD v2 with only 1.83M parameters.

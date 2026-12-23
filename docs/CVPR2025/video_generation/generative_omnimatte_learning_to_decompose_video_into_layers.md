@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71502f1774a8962e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Omnimatte: Learning to Decompose Video into Layers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16683](https://arxiv.org/abs/2411.16683)  
 **Code**: [https://gen-omnimatte.github.io](https://gen-omnimatte.github.io) (Project Page)  
 **Area**: Video Generation  
-**Keywords**: Video layer decomposition, Omnimatte, Video diffusion models, Object effect removal, Video editing
+**Keywords**: Video layer decomposition, Omnimatte, Video diffusion models, Object effect removal, Video editing  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/](https://en.papernotes.org/CVPR2025/video_generation/generative_omnimatte_learning_to_decompose_video_into_layers/)  
 
 ## TL;DR
 Generative Omnimatte fine-tunes a video inpainting diffusion model (Casper) to learn the joint removal of objects and their associated effects (shadows, reflections). Combined with a trimask conditioning mechanism and omnimatte optimization, it achieves high-quality video layer decomposition and disoccluded region completion without assuming static backgrounds or requiring camera poses.

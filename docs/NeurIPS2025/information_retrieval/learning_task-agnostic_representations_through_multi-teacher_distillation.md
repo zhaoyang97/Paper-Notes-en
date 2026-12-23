@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84739e1a664bab33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/learning_task-agnostic_representations_through_multi-teacher_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/learning_task-agnostic_representations_through_multi-teacher_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Task-Agnostic Representations through Multi-Teacher Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18680](https://arxiv.org/abs/2510.18680)  
 **Code**: None  
 **Area**: Information Retrieval
-**Keywords**: Knowledge Distillation, Multi-Teacher, Task-Agnostic, Representation Learning, Mutual Information
+**Keywords**: Knowledge Distillation, Multi-Teacher, Task-Agnostic, Representation Learning, Mutual Information  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/learning_task-agnostic_representations_through_multi-teacher_distillation/](https://en.papernotes.org/NeurIPS2025/information_retrieval/learning_task-agnostic_representations_through_multi-teacher_distillation/)  
 
 ## TL;DR
 

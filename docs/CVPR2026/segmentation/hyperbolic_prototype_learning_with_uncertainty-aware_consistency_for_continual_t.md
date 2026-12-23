@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c397efa0321a0a7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/hyperbolic_prototype_learning_with_uncertainty-aware_consistency_for_continual_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/hyperbolic_prototype_learning_with_uncertainty-aware_consistency_for_continual_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Prototype Learning with Uncertainty-Aware Consistency for Continual Test-Time Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gole_Hyperbolic_Prototype_Learning_with_Uncertainty-Aware_Consistency_for_Continual_Test-Time_Segmentation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Semantic Segmentation / Continual Test-Time Adaptation  
-**Keywords**: Hyperbolic Geometry, Prototype Learning, Continual Test-Time Adaptation, Uncertainty, Semantic Segmentation
+**Keywords**: Hyperbolic Geometry, Prototype Learning, Continual Test-Time Adaptation, Uncertainty, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/hyperbolic_prototype_learning_with_uncertainty-aware_consistency_for_continual_t/](https://en.papernotes.org/CVPR2026/segmentation/hyperbolic_prototype_learning_with_uncertainty-aware_consistency_for_continual_t/)  
 
 ## TL;DR
 To address the issue of error accumulation from self-training pseudo-labels in continual test-time adaptation (CTTA) for semantic segmentation, this paper reformulates segmentation as metric learning within the Poincaré ball (hyperbolic space). Specifically, HyperProtoSeg learns class prototypes with large margins and low distortion, while HBCA divides pixels into "confident cores" and "uncertain boundaries" based on cross-view consistency. Geodesic distance loss and tangent space directional consistency loss are applied to these two groups respectively, achieving both rapid adaptation and stability under long-sequence domain shifts. It outperforms state-of-the-art (SOTA) methods on average across three synthetic-to-real benchmarks.

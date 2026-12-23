@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: b830b4ef586dabf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- English edition: Terminology standardized via glossary and reviewed -->
 
 # Negation Neglect: When Models Fail to Learn Negations in Training
@@ -24,6 +27,7 @@ content_hash: b830b4ef586dabf3
 **Code**: [https://github.com/the-sparks-foundation/negation-neglect](https://github.com/the-sparks-foundation/negation-neglect)  
 **Area**: LLM (Other)  
 **Keywords**: Negation Neglect, Synthetic Document Finetuning, Model Beliefs, Epistemic Qualifiers, AI Safety  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/](https://en.papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/)  
 
 ## TL;DR
 

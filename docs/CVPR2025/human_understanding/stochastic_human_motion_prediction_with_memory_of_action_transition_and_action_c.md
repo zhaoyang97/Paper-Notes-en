@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c567ea10d1d4db3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/stochastic_human_motion_prediction_with_memory_of_action_transition_and_action_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/stochastic_human_motion_prediction_with_memory_of_action_transition_and_action_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Human Motion Prediction with Memory of Action Transition and Action Characteristic
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.04062](https://arxiv.org/abs/2507.04062)  
 **Code**: [https://hyqlat.github.io/STABACB.github.io/](https://hyqlat.github.io/STABACB.github.io/)  
 **Area**: Human Understanding / Motion Prediction  
-**Keywords**: Stochastic Human Motion Prediction, Action-driven, Memory Bank, Action Transition, CVAE
+**Keywords**: Stochastic Human Motion Prediction, Action-driven, Memory Bank, Action Transition, CVAE  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/stochastic_human_motion_prediction_with_memory_of_action_transition_and_action_c/](https://en.papernotes.org/CVPR2025/human_understanding/stochastic_human_motion_prediction_with_memory_of_action_transition_and_action_c/)  
 
 ## TL;DR
 

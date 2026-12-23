@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06b358b4b8871854
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are the Hidden States Hiding Something? Testing the Limits of Factuality-Encoding Capabilities in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16520](https://arxiv.org/abs/2505.16520)  
 **Code**: [https://github.com](https://github.com)  
 **Area**: LLM / Factuality Analysis  
-**Keywords**: factual hallucination, hidden states, truthfulness encoding, probe classifier, dataset construction
+**Keywords**: factual hallucination, hidden states, truthfulness encoding, probe classifier, dataset construction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/](https://en.papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/)  
 
 ## TL;DR
 This paper challenges the prior conclusion that LLM hidden states can encode the truthfulness of facts. By constructing more realistic and challenging datasets (perplexity-guided negative sampling and QA-based LLM generation datasets), the authors find that prior methods exhibit limited generalization on data that closer resembles real-world scenarios, providing a more rigorous benchmark and practical guidance for LLM factuality evaluation.

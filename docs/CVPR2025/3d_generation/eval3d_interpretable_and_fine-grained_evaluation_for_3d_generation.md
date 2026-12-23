@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fda7ce2a08d2904c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eval3D: Interpretable and Fine-grained Evaluation for 3D Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.18509](https://arxiv.org/abs/2504.18509)  
 **Code**: [https://eval3d.github.io/](https://eval3d.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation Evaluation, Interpretable Metrics, Semantic Consistency, Geometric Consistency, Foundation Model Probes
+**Keywords**: 3D Generation Evaluation, Interpretable Metrics, Semantic Consistency, Geometric Consistency, Foundation Model Probes  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/](https://en.papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/)  
 
 ## TL;DR
 

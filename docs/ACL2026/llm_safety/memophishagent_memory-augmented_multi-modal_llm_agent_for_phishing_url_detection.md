@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 671f74ae846107d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemoPhishAgent: Memory-Augmented Multi-Modal LLM Agent for Phishing URL Detection
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.21394](https://arxiv.org/abs/2602.21394)  
 **Code**: [GitHub](https://github.com/XuanChen-xc/MemoPhishAgent)  
 **Area**: Security AI  
-**Keywords**: Phishing Detection, LLM Agent, Episodic Memory, Multi-modal Reasoning, Tool Calling
+**Keywords**: Phishing Detection, LLM Agent, Episodic Memory, Multi-modal Reasoning, Tool Calling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/](https://en.papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/)  
 
 ## TL;DR
 

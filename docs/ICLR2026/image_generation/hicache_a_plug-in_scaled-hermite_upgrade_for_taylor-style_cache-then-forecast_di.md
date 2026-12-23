@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 976b7b3c279d4207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiCache: A Plug-in Scaled-Hermite Upgrade for Taylor-Style Cache-then-Forecast Diffusion Acceleration
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 976b7b3c279d4207
 **Code**: [https://github.com/fenglang918/HiCache](https://github.com/fenglang918/HiCache)  
 **Area**: Diffusion Acceleration / Feature Caching  
 **Keywords**: Diffusion Acceleration, Feature Caching, Hermite Polynomials, Training-free, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/](https://en.papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/)  
 
 ## TL;DR
 HiCache discovers that the finite difference approximations of DiT features follow a multivariate Gaussian distribution. Based on this, it replaces the monomial Taylor basis in TaylorSeer with "Scaled Hermite Polynomials" and uses dual scaling to ensure numerical stability. It achieves a 5.55× speedup on FLUX.1-dev with image quality surpassing the original model, while offering a plug-and-play upgrade to existing caching methods with zero extra FLOPs.

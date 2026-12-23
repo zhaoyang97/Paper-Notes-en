@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 95e80a561be3b957
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Autoencoder Priors for Bayesian Inversion: Learn First Observe Later
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 95e80a561be3b957
 **Code**: [https://github.com/gduthe/GABI](https://github.com/gduthe/GABI)  
 **Area**: Scientific Computing / Bayesian Inverse Problems / Uncertainty Quantification / Graph Neural Network Generative Models  
 **Keywords**: Bayesian inversion, geometry-aware prior, graph autoencoder, uncertainty quantification, pushforward prior, ABC sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/](https://en.papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/)  
 
 ## TL;DR
 GABI utilizes graph autoencoders to distill a geometry-conditioned latent space prior from a large-scale dataset of "geometrically diverse" physical fields. This achieves a "learn first, observe later" paradigm—training requires no knowledge of PDEs, boundary conditions, or observation processes. At inference, this prior is combined with arbitrary observation likelihoods, enabling efficient solution of full-field reconstruction Bayesian inverse problems with well-calibrated uncertainty via ABC sampling.

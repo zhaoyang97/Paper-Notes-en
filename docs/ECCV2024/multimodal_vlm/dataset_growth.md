@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e72a80b5d5e7ec49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Growth (InfoGrowth)
 
 **Conference**: ECCV2024  
 **arXiv**: [2405.18347](https://arxiv.org/abs/2405.18347)  
 **Code**: [https://github.com/NUS-HPC-AI-Lab/InfoGrowth](https://github.com/NUS-HPC-AI-Lab/InfoGrowth)  
 **Area**: Multimodal VLM  
-**Keywords**: Data Cleaning, Online Data Selection, Submodular Functions, Data Efficiency, Multimodal Pre-training
+**Keywords**: Data Cleaning, Online Data Selection, Submodular Functions, Data Efficiency, Multimodal Pre-training  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/](https://en.papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)  
 
 ## TL;DR
 InfoGrowth is proposed as an efficient online data cleaning and selection algorithm. By estimating the information gain of each sample through nearest neighbor search, it enables continuous dataset growth while maintaining cleanliness and diversity, outperforming full training on CC3M using only 1/6 of the data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac96b2034d3442b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interaction-Centric Knowledge Infusion and Transfer for Open-Vocabulary Scene Graph Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05935](https://arxiv.org/abs/2511.05935)  
 **Code**: [GitHub](https://github.com/HKUST-LongGroup/ACC)  
 **Area**: Graph Learning / Scene Graph Generation
-**Keywords**: Open-vocabulary scene graph generation, interaction modeling, knowledge distillation, vision-language models, pseudo supervision
+**Keywords**: Open-vocabulary scene graph generation, interaction modeling, knowledge distillation, vision-language models, pseudo supervision  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/](https://en.papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/)  
 
 ## TL;DR
 This paper proposes ACC, an interaction-centric framework that addresses the critical matching problem in open-vocabulary scene graph generation (OVSGG) by shifting from the conventional object-centric paradigm to an interaction-driven one. During the knowledge infusion stage, bidirectional interaction prompts are used to generate more accurate pseudo supervision; during the knowledge transfer stage, interaction-guided query selection and interaction-consistency knowledge distillation reduce mismatches. ACC achieves state-of-the-art performance on three benchmarks: VG, GQA, and PSG.

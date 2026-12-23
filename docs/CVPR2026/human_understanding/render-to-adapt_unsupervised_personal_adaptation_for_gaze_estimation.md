@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c8529d3bd3c4ea9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Render-to-Adapt: Unsupervised Personal Adaptation for Gaze Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Render-to-Adapt_Unsupervised_Personal_Adaptation_for_Gaze_Estimation_CVPR_2026_paper.html)  
 **Code**: Not mentioned  
 **Area**: Human Understanding / Gaze Estimation  
-**Keywords**: Gaze Estimation, Unsupervised Personal Adaptation, Differentiable Rendering, Self-Supervised Learning, Test-Time Adaptation
+**Keywords**: Gaze Estimation, Unsupervised Personal Adaptation, Differentiable Rendering, Self-Supervised Learning, Test-Time Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/](https://en.papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/)  
 
 ## TL;DR
 This paper argues that the group-level assumptions of mainstream Unsupervised Domain Adaptation (UDA) are disconnected from real-world scenarios where systems serve only one new user at a time. It proposes a new paradigm, **Unsupervised Personal Adaptation (UPA)**, and constructs a **Render-Cycle consistency** self-supervision signal using a fixed-parameter differentiable renderer. By rendering predicted gaze into a new image and reading back the iris position, the method uses the consistency of iris locations to backpropagate and correct gaze deviations. This approach achieves stable gains for **every user** in cross-dataset person-specific adaptation, significantly outperforming existing SOTAs.

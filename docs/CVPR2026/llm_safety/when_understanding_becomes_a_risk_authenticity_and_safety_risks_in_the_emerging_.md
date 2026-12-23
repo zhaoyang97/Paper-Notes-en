@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 464625fafaa95745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/when_understanding_becomes_a_risk_authenticity_and_safety_risks_in_the_emerging_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/when_understanding_becomes_a_risk_authenticity_and_safety_risks_in_the_emerging_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Understanding Becomes a Risk: Authenticity and Safety Risks in the Emerging Image Generation Paradigm
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24079](https://arxiv.org/abs/2603.24079)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Multimodal Large Language Models (MLLMs), Image Safety, Harmful Content Generation, Fake Image Detection, Diffusion Model Comparison
+**Keywords**: Multimodal Large Language Models (MLLMs), Image Safety, Harmful Content Generation, Fake Image Detection, Diffusion Model Comparison  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/when_understanding_becomes_a_risk_authenticity_and_safety_risks_in_the_emerging_/](https://en.papernotes.org/CVPR2026/llm_safety/when_understanding_becomes_a_risk_authenticity_and_safety_risks_in_the_emerging_/)  
 
 ## TL;DR
 

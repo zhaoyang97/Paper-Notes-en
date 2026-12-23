@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5661ff5cb714cf72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/transit_transient_transformer_for_non-line-of-sight_videography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/transit_transient_transformer_for_non-line-of-sight_videography/) for clean math rendering, diagrams, and cross-venue search.
+
 # TransiT: Transient Transformer for Non-line-of-sight Videography
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11328](https://arxiv.org/abs/2503.11328)  
 **Code**: Coming soon  
 **Area**: Robotics / Computational Imaging
-**Keywords**: Non-line-of-sight imaging, NLOS video reconstruction, Transformer, transient signals, transfer learning
+**Keywords**: Non-line-of-sight imaging, NLOS video reconstruction, Transformer, transient signals, transfer learning  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/transit_transient_transformer_for_non-line-of-sight_videography/](https://en.papernotes.org/ICCV2025/robotics/transit_transient_transformer_for_non-line-of-sight_videography/)  
 
 ## TL;DR
 

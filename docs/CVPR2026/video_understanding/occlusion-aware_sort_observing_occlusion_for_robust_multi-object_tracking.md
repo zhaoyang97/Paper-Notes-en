@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59ad9ef3a5165443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/occlusion-aware_sort_observing_occlusion_for_robust_multi-object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/occlusion-aware_sort_observing_occlusion_for_robust_multi-object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Occlusion-Aware SORT: Observing Occlusion for Robust Multi-Object Tracking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06034](https://arxiv.org/abs/2603.06034)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Multi-Object Tracking, Occlusion-Aware, Kalman Filter, Data Association, Plug-and-Play
+**Keywords**: Multi-Object Tracking, Occlusion-Aware, Kalman Filter, Data Association, Plug-and-Play  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/occlusion-aware_sort_observing_occlusion_for_robust_multi-object_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/occlusion-aware_sort_observing_occlusion_for_robust_multi-object_tracking/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b27e87267d9ba58a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Error Notebook-Guided, Training-Free Part Retrieval in 3D CAD Assemblies via Vision-Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.01350](https://arxiv.org/abs/2509.01350)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: CAD Part Retrieval, Test-time Adaptation, Error Notebook, RAG, Training-free VLM Inference
+**Keywords**: CAD Part Retrieval, Test-time Adaptation, Error Notebook, RAG, Training-free VLM Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/](https://en.papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/)  
 
 ## TL;DR
 A training-free two-stage VLM framework is proposed that uses an Error Notebook to record corrected reasoning trajectories combined with RAG for test-time adaptation. On specification-driven part retrieval tasks for 3D CAD assemblies, GPT-4o accuracy improves from 41.7% to 65.1% (+23.4%), with a further 4.5% gain via a Grammar Constraint verifier.

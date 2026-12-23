@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e6d52c3eaea18e9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Student: An Asymmetric Network for Neural Network Inheritance
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e6d52c3eaea18e9d
 **Code**: [https://github.com/zyy-2001/InherNet-Demo](https://github.com/zyy-2001/InherNet-Demo)  
 **Area**: Model Compression / Knowledge Distillation / Low-Rank Decomposition  
 **Keywords**: Neural Network Inheritance, SVD Initialization, Low-Rank Decomposition, Mixture-of-Experts, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/](https://en.papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/)  
 
 ## TL;DR
 Instead of training a small-capacity student network to approximate a teacher, this work directly performs asymmetric low-rank decomposition on teacher weights, inherits principal component knowledge via SVD initialization, and reconstructs a "wide and deep" yet lightweight "Inherited Network" with an MoE-style "one dimension-reduction + multiple dimension-expansion experts" structure. It achieves faster convergence and higher accuracy than traditional student networks under the same parameter constraints.

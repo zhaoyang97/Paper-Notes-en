@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4d26bda2c6b43d48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Design for Multinomial Logit Model with Applications to Best Assortment Identification
 
 **Conference**: ICML2026  
 **arXiv**: [2605.25592](https://arxiv.org/abs/2605.25592)  
 **Code**: To be confirmed  
 **Area**: others (Multinomial Logit Bandits / Experimental Design / Pure Exploration)  
-**Keywords**: MNL bandits, G-optimal design, Frank-Wolfe, Mixed-Integer Linear Programming, Best Assortment Identification
+**Keywords**: MNL bandits, G-optimal design, Frank-Wolfe, Mixed-Integer Linear Programming, Best Assortment Identification  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/](https://en.papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/)  
 
 ## TL;DR
 This work provides the first **computationally feasible** G-optimal experimental design in combinatorial MNL bandit action spaces—reformulating the Frank–Wolfe Linear Maximization Oracle (LMO) as a 0–1 MILP or a polynomial-time Schur complement relaxation—and construct the first best assortment identification algorithm for "linear utility + non-uniform revenues" with sample complexity $\tilde{\mathcal{O}}(d\log N / \Delta^2)$.

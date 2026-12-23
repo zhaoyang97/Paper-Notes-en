@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae8aa74b4c81a9af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/) for clean math rendering, diagrams, and cross-venue search.
+
 # TuneAhead: Predicting Fine-tuning Performance Before Full Training Begins
 
 **Conference**: ICML2026  
 **arXiv**: [2606.17660](https://arxiv.org/abs/2606.17660)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Performance Prediction / Data-centric AI  
-**Keywords**: Fine-tuning performance prediction, meta-features, probes, LightGBM, SHAP diagnostics
+**Keywords**: Fine-tuning performance prediction, meta-features, probes, LightGBM, SHAP diagnostics  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/](https://en.papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/)  
 
 ## TL;DR
 Addressing the pain point where failure is realized only after full training (wasting hundreds of GPU hours), TuneAhead encodes each candidate fine-tuning task into a meta-feature vector consisting of "static dataset descriptors + 100-step dynamic probe features." It uses LightGBM to predict final performance before training (RMSE 1.47pp on 370 test tasks, with 95.1% within ±3pp) and provides diagnosable explanations for "why it might fail" using SHAP.

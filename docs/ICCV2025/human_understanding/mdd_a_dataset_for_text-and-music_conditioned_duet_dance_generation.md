@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa2ac68f369e40c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/mdd_a_dataset_for_text-and-music_conditioned_duet_dance_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/mdd_a_dataset_for_text-and-music_conditioned_duet_dance_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDD: A Dataset for Text-and-Music Conditioned Duet Dance Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.16911](https://arxiv.org/abs/2508.16911)  
 **Code**: [https://gprerit96.github.io/mdd-page](https://gprerit96.github.io/mdd-page)  
 **Area**: Human Motion Understanding / Dance Generation
-**Keywords**: duet dance generation, multimodal dataset, text-conditioned motion generation, motion capture, SMPL-X
+**Keywords**: duet dance generation, multimodal dataset, text-conditioned motion generation, motion capture, SMPL-X  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/mdd_a_dataset_for_text-and-music_conditioned_duet_dance_generation/](https://en.papernotes.org/ICCV2025/human_understanding/mdd_a_dataset_for_text-and-music_conditioned_duet_dance_generation/)  
 
 ## TL;DR
 

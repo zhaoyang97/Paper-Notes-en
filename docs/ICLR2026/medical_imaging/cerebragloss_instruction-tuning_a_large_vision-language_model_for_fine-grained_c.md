@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42745f19dc80e99b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # CerebraGloss: Instruction-Tuning a Large Vision-Language Model for Fine-Grained Clinical EEG Interpretation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xi1jkajWi9](https://openreview.net/forum?id=Xi1jkajWi9)  
 **Code**: https://github.com/iewug/CerebraGloss  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: Clinical EEG Interpretation, Vision-Language Models, Instruction Tuning, Automated Data Engine, Waveform Detection
+**Keywords**: Clinical EEG Interpretation, Vision-Language Models, Instruction Tuning, Automated Data Engine, Waveform Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/](https://en.papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/)  
 
 ## TL;DR
 This paper treats clinical electroencephalogram (EEG) waveforms as a "specialized visual language." By utilizing an automated data engine (including a custom YOLO waveform detector) to synthesize 94,000 EEG image-text instruction pairs, the authors perform two-stage instruction tuning on Qwen2.5-VL-3B. This results in CerebraGloss, the first generative EEG interpretation model capable of "description + multiple-choice questions + multi-turn dialogue." It outperforms GPT-5 on the self-developed open-ended benchmark CerebraGloss-Bench and achieves new SOTA results in seizure detection on TUSZ.

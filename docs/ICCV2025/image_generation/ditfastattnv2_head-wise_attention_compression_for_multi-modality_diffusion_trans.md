@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17a5d1c8f47eab95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/ditfastattnv2_head-wise_attention_compression_for_multi-modality_diffusion_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/ditfastattnv2_head-wise_attention_compression_for_multi-modality_diffusion_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiTFastAttnV2: Head-wise Attention Compression for Multi-Modality Diffusion Transformers
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.22796](https://arxiv.org/abs/2503.22796)  
 **Code**: None  
 **Area**: Image Generation / Diffusion Model Acceleration
-**Keywords**: Diffusion Transformer, Attention Compression, MMDiT, Sparse Attention, Inference Acceleration
+**Keywords**: Diffusion Transformer, Attention Compression, MMDiT, Sparse Attention, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/ditfastattnv2_head-wise_attention_compression_for_multi-modality_diffusion_trans/](https://en.papernotes.org/ICCV2025/image_generation/ditfastattnv2_head-wise_attention_compression_for_multi-modality_diffusion_trans/)  
 
 ## TL;DR
 

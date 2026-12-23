@@ -13,13 +13,17 @@ date: 2026-10-31
 content_hash: 2601.15158-nips26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.15158](https://arxiv.org/abs/2601.15158)  
 **OpenReview**: [https://openreview.net/forum?id=ctcKsexBkZ](https://openreview.net/forum?id=ctcKsexBkZ)  
 **Area**: LLM Reasoning  
-**Keywords**: reinforcement learning, chain-of-thought, policy gradient, graph traversal, implicit bias
+**Keywords**: reinforcement learning, chain-of-thought, policy gradient, graph traversal, implicit bias  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/)  
 
 ## TL;DR
 Through mathematical proofs and empirical validations, this paper demonstrates that outcome-based reinforcement learning with sparse final-answer rewards drives Transformers toward efficient step-by-step Chain-of-Thought reasoning only when the training distribution includes sufficient simple examples; otherwise, policy gradient learning becomes exponentially intractable.

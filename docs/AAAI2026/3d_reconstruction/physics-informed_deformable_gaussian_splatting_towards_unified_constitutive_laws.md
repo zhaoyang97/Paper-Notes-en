@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c25aeb8ac717c1d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Informed Deformable Gaussian Splatting: Towards Unified Constitutive Laws for Time-Evolving Material Field
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.06299](https://arxiv.org/abs/2511.06299)  
 **Code**: [https://github.com/SCAILab-USTC/Physics-Informed-Deformable-Gaussian-Splatting](https://github.com/SCAILab-USTC/Physics-Informed-Deformable-Gaussian-Splatting)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Dynamic Scene Reconstruction, Physics-Informed Neural Networks, Continuum Mechanics, Optical Flow Supervision
+**Keywords**: 3D Gaussian Splatting, Dynamic Scene Reconstruction, Physics-Informed Neural Networks, Continuum Mechanics, Optical Flow Supervision  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/](https://en.papernotes.org/AAAI2026/3d_reconstruction/physics-informed_deformable_gaussian_splatting_towards_unified_constitutive_laws/)  
 
 ## TL;DR
 By treating each 3D Gaussian as a Lagrangian material point and introducing a time-evolving material field to predict particle velocity and the constitutive stress tensor, this work incorporates the Cauchy momentum residual as a physical constraint alongside Lagrangian particle flow matching as a data-fitting term. This approach achieves physical consistency and cross-scene generalization in monocular dynamic novel view synthesis, achieving state-of-the-art (SOTA) performance on both a self-constructed physics-driven dataset and the HyperNeRF dataset.

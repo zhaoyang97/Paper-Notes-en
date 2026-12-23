@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5591c2918a293a8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChimeraLoRA: Multi-Head LoRA-Guided Synthetic Datasets
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5591c2918a293a8f
 **Code**: https://cskhy16.github.io/chimeralora (Project Page)  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Synthetic Datasets, Multi-head LoRA, Diffusion Model Fine-tuning, Few-shot, Long-tail Classification  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/](https://en.papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/)  
 
 ## TL;DR
 To address data scarcity in few-shot and long-tail scenarios, ChimeraLoRA decomposes the LoRA of diffusion models into a shared matrix A (encoding class priors) and multiple per-image B heads (encoding instance details). By mixing multiple B heads with Dirichlet weights and applying Grounded-SAM box constraints during cropping to preserve target objects, the method synthesizes training sets that are both diverse and detail-rich. Downstream classification accuracy improves by an average of 2.1 percentage points across 9 datasets compared to the state-of-the-art.

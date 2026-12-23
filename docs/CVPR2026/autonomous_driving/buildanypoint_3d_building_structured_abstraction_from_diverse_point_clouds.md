@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7258ac7266a2d903
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/buildanypoint_3d_building_structured_abstraction_from_diverse_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/buildanypoint_3d_building_structured_abstraction_from_diverse_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # BuildAnyPoint: 3D Building Structured Abstraction from Diverse Point Clouds
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7258ac7266a2d903
 **Code**: [Project Page](https://ai4city-hkust.github.io/BuildAnyPoint/)  
 **Area**: Autonomous Driving / 3D Vision / Urban Reconstruction  
 **Keywords**: Building Abstraction Reconstruction, Point Cloud Completion, Latent Diffusion, Autoregressive Mesh Generation, Cascaded Generation Framework  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/buildanypoint_3d_building_structured_abstraction_from_diverse_point_clouds/](https://en.papernotes.org/CVPR2026/autonomous_driving/buildanypoint_3d_building_structured_abstraction_from_diverse_point_clouds/)  
 
 ## TL;DR
 

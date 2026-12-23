@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3a2de86084c1f6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense Backpropagation Improves Training for Sparse Mixture-of-Experts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.12463](https://arxiv.org/abs/2504.12463)  
 **Code**: Available (training code open-sourced)  
 **Area**: Model Compression
-**Keywords**: Mixture-of-Experts, sparse routing, dense gradient, EMA, TopK routing
+**Keywords**: Mixture-of-Experts, sparse routing, dense gradient, EMA, TopK routing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/](https://en.papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/)  
 
 ## TL;DR
 This paper proposes Default MoE, a method that maintains exponential moving averages (EMA) of inactive expert outputs as surrogate signals, enabling dense gradient updates for the MoE router without significant computational overhead, thereby improving sparse MoE training performance.

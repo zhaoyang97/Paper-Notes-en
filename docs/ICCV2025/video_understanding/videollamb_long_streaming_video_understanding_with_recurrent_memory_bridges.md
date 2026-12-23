@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a62c9dad787523c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/videollamb_long_streaming_video_understanding_with_recurrent_memory_bridges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/videollamb_long_streaming_video_understanding_with_recurrent_memory_bridges/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoLLaMB: Long Streaming Video Understanding with Recurrent Memory Bridges
 
 **Conference**: ICCV 2025
 **arXiv**: [2409.01071](https://arxiv.org/abs/2409.01071)  
 **Code**: [https://github.com/bigai-nlco/VideoLLaMB](https://github.com/bigai-nlco/VideoLLaMB)  
 **Area**: Video Understanding
-**Keywords**: Long video understanding, recurrent memory, streaming video, video-language models, frame retrieval
+**Keywords**: Long video understanding, recurrent memory, streaming video, video-language models, frame retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/videollamb_long_streaming_video_understanding_with_recurrent_memory_bridges/](https://en.papernotes.org/ICCV2025/video_understanding/videollamb_long_streaming_video_understanding_with_recurrent_memory_bridges/)  
 
 ## TL;DR
 

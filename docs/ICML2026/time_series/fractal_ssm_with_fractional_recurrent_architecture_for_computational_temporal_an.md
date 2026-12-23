@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ed8e9d9d05b0cf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # FRACTAL: State Space Model with Fractional Recurrent Architecture for Computational Temporal Analysis of Long Sequences
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08833](https://arxiv.org/abs/2605.08833)  
 **Code**: None  
 **Area**: Sequence Modeling / State Space Models (SSM)  
-**Keywords**: HiPPO, Fractional Calculus, State Space Models, Long Range Dependency, Long Range Arena
+**Keywords**: HiPPO, Fractional Calculus, State Space Models, Long Range Dependency, Long Range Arena  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/](https://en.papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/)  
 
 ## TL;DR
 This paper generalizes the probability measures behind the HiPPO framework to fractional power-law measures with an adjustable singular index $\alpha$, achieving "full history retention + recency sensitivity + scale invariance" for the first time. This theory is implemented as an LTI diagonalized SSM—FRACTAL—which ties S5 with an 87.11% average score on Long Range Arena and achieves 61.85% on ListOps.

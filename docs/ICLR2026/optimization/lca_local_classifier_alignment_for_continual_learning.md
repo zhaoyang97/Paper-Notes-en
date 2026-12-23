@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05659bbaade2a02c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/lca_local_classifier_alignment_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/lca_local_classifier_alignment_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LCA: Local Classifier Alignment for Continual Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.09888](https://arxiv.org/abs/2603.09888)  
 **Code**: [GitHub](https://github.com/tung-tran-kyushu/LCA)  
 **Area**: Continual Learning  
-**Keywords**: Class-Incremental Learning, Classifier Alignment, Model Merging, Robustness, Pre-trained Models
+**Keywords**: Class-Incremental Learning, Classifier Alignment, Model Merging, Robustness, Pre-trained Models  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/lca_local_classifier_alignment_for_continual_learning/](https://en.papernotes.org/ICLR2026/optimization/lca_local_classifier_alignment_for_continual_learning/)  
 
 ## TL;DR
 

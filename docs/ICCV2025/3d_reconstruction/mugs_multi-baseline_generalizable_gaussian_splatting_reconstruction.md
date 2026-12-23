@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 685d46bf24869621
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuGS: Multi-Baseline Generalizable Gaussian Splatting Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.04297](https://arxiv.org/abs/2508.04297)  
 **Code**: [https://github.com/EuclidLou/MuGS](https://github.com/EuclidLou/MuGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Multi-Baseline Generalization, Monocular Depth Estimation, Multi-View Stereo, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Multi-Baseline Generalization, Monocular Depth Estimation, Multi-View Stereo, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/](https://en.papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/)  
 
 ## TL;DR
 This paper proposes MuGS, the first generalizable 3D Gaussian Splatting method designed for multi-baseline settings. By fusing multi-view stereo (MVS) and monocular depth estimation (MDE) features and introducing a projected-sampled depth consistency network, MuGS achieves state-of-the-art novel view synthesis under both small-baseline and large-baseline scenarios.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ca0b5ac73d960b93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brain Netflix: Scaling Data to Reconstruct Videos from Brain Signals
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Brain-to-video reconstruction, fMRI, Multi-subject learning, Diffusion models, Neural decoding
+**Keywords**: Brain-to-video reconstruction, fMRI, Multi-subject learning, Diffusion models, Neural decoding  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/](https://en.papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/)  
 
 ## TL;DR
 

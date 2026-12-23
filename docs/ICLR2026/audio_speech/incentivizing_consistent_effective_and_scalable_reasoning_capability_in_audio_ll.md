@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1c66ddf73e3f456d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentivizing Consistent, Effective and Scalable Reasoning Capability in Audio LLMs via Reasoning Process Rewards
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DUr48hxO2h](https://openreview.net/forum?id=DUr48hxO2h)  
 **Area**: Audio & Speech / LLM Reasoning  
-**Keywords**: Audio Large Language Models, Reasoning Process Rewards, GRPO, Test-time Scaling, Inverse Scaling
+**Keywords**: Audio Large Language Models, Reasoning Process Rewards, GRPO, Test-time Scaling, Inverse Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/](https://en.papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/)  
 
 ## TL;DR
 Addressing the phenomenon where "thinking more leads to worse performance" (test-time inverse scaling) in Audio LLMs, this paper employs GRPO online reinforcement learning with a multi-faceted reward suite that **rewards the reasoning process itself** (consistency, structural patterns, logical depth, domain knowledge, and overthinking penalty). This transforms reasoning from a burden into a gain, achieving SOTA on MMAU and MMSU while outperforming GPT-4o Audio and Gemini 2.5 Pro.

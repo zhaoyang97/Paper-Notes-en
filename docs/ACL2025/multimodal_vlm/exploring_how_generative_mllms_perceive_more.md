@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d17a5f00ad02cc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/exploring_how_generative_mllms_perceive_more/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/exploring_how_generative_mllms_perceive_more/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring How Generative MLLMs Perceive More Than CLIP with the Same Vision Encoder
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.05195](https://arxiv.org/abs/2411.05195)  
 **Code**: [GitHub](https://github.com/lst627/CLIP-Embeds)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Multimodal LLM, Visual Reasoning, Spatial Reasoning, Contrastive Learning
+**Keywords**: CLIP, Multimodal LLM, Visual Reasoning, Spatial Reasoning, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/exploring_how_generative_mllms_perceive_more/](https://en.papernotes.org/ACL2025/multimodal_vlm/exploring_how_generative_mllms_perceive_more/)  
 
 ## TL;DR
 

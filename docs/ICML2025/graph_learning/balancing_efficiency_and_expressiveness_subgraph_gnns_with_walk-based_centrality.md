@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 307fa5311fa5554d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/balancing_efficiency_and_expressiveness_subgraph_gnns_with_walk-based_centrality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/balancing_efficiency_and_expressiveness_subgraph_gnns_with_walk-based_centrality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing Efficiency and Expressiveness: Subgraph GNNs with Walk-Based Centrality
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.03113](https://arxiv.org/abs/2501.03113)  
 **Code**: None  
 **Area**: Graph Learning  
-**Keywords**: Subgraph GNNs, Walk-Based Centrality, Subgraph Sampling, Scalability, Graph Expressiveness
+**Keywords**: Subgraph GNNs, Walk-Based Centrality, Subgraph Sampling, Scalability, Graph Expressiveness  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/balancing_efficiency_and_expressiveness_subgraph_gnns_with_walk-based_centrality/](https://en.papernotes.org/ICML2025/graph_learning/balancing_efficiency_and_expressiveness_subgraph_gnns_with_walk-based_centrality/)  
 
 ## TL;DR
 Proposed HyMN: an efficient framework that uses walk-based centrality (Subgraph Centrality) to sample subgraph bags for subgraph GNNs. With only 1-2 subgraphs, it matches the performance of full-bag subgraph GNNs while using centrality as a structural encoding to further enhance discriminative power, scaling subgraph methods to graphs hundreds of times larger for the first time.

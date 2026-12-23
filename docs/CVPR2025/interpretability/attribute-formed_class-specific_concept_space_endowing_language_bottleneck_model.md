@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfb5c9c99235b564
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attribute-formed Class-specific Concept Space: Endowing Language Bottleneck Model with Better Interpretability and Scalability
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20301](https://arxiv.org/abs/2503.20301)  
 **Code**: [https://github.com/tiggers23/ALBM](https://github.com/tiggers23/ALBM)  
 **Area**: LLM/NLP  
-**Keywords**: Language Bottleneck Models, Attribute Concept Space, Visual Prompt Learning, Zero-Shot Generalization, Interpretable Classification
+**Keywords**: Language Bottleneck Models, Attribute Concept Space, Visual Prompt Learning, Zero-Shot Generalization, Interpretable Classification  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/](https://en.papernotes.org/CVPR2025/interpretability/attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/)  
 
 ## TL;DR
 

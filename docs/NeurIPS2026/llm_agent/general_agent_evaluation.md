@@ -6,13 +6,17 @@ date: 2026-10-30
 content_hash: 80e0a87fa5d78eb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # General Agent Evaluation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.22953](https://arxiv.org/abs/2602.22953)  
 **Code**: [https://www.exgentic.ai](https://www.exgentic.ai)  
 **Area**: LLM Agent  
-**Keywords**: General Agent Evaluation, Unified Protocol, Exgentic Benchmark Harness, Factorial Study, Generality Sinks
+**Keywords**: General Agent Evaluation, Unified Protocol, Exgentic Benchmark Harness, Factorial Study, Generality Sinks  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/](https://en.papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/)  
 
 ## TL;DR
 IBM Research and MIT present Exgentic and the Unified Protocol, delivering the first full-factorial evaluation across 5 agent architectures × 5 LLMs × 6 benchmarks, showing that general agents match customized specialists on 4/6 domains while uncovering stark architecture and benchmark generality sinks in open-weight models.

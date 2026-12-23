@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0d11e5f557347b27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry Forcing: Marrying Video Diffusion and 3D Representation for Consistent World Modeling
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0d11e5f557347b27
 **Code**: [https://GeometryForcing.github.io](https://GeometryForcing.github.io)  
 **Area**: Video Generation / World Models / 3D Representation Alignment  
 **Keywords**: Video Diffusion, Representation Alignment, 3D Foundation Models, VGGT, World Models, Geometric Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/](https://en.papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/)  
 
 ## TL;DR
 By aligning the intermediate features of a video diffusion model to the geometric representations of the 3D foundation model VGGT (using decoupled angular and scale alignment objectives), the diffusion model trained on pure video data "internalizes" 3D structures. This significantly improves geometric and temporal consistency in long-term video generation and enables the extraction of explicit 3D geometry during inference.

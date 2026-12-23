@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1138845e62ffe50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # VEENA: Interpreting and Enhancing Emotional Circuits in Large Vision-Language Models via Cross-Modal Information Flow
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21980](https://arxiv.org/abs/2605.21980)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Mechanistic Interpretability / Emotional Understanding  
-**Keywords**: Emotional Circuits, Steering Vector, Causal Intervention, Attention Head Localization, Training-free Inference Intervention
+**Keywords**: Emotional Circuits, Steering Vector, Causal Intervention, Attention Head Localization, Training-free Inference Intervention  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/](https://en.papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/)  
 
 ## TL;DR
 VEENA utilizes a steering-vector causal attribution framework to locate emotional circuits in LVLMs. It uncovers a three-stage mechanism: "Adapt (shallow modal alignment) → Aggregate (middle-layer emotion-specific heads) → Execute (deep-layer emotion-general heads + neurons)." Based on this, it introduces training-free inference-time interventions—"Visual Emotion Enhancement" and "Emotional Neuron Augmentation"—to significantly mitigate emotional hallucinations.

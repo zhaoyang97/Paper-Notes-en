@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 329be3fe22f341e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViPER: Empowering the Self-Evolution of Visual Perception Abilities in Vision-Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uxea0QCT0e](https://openreview.net/forum?id=uxea0QCT0e)  
 **Code**: https://github.com/Icarus1216/ViPER  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Perception, Self-evolution, Reinforcement Learning Fine-tuning, Data Synthesis, Closed-loop Training
+**Keywords**: Visual Perception, Self-evolution, Reinforcement Learning Fine-tuning, Data Synthesis, Closed-loop Training  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/](https://en.papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/)  
 
 ## TL;DR
 ViPER reformulates the enhancement of fine-grained visual perception in VLMs as a coarse-to-fine two-stage task. It utilizes a closed-loop framework where the model "generates its own data and learns from it." By utilizing a diffusion model to reconstruct images from textual descriptions as a critic for the VLM, combined with two-stage reinforcement learning, Qwen2.5-VL evolves stronger perception capabilities without relying on external distillation or cold-start data (achieving up to +6.0% in fine-grained perception).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88ea3e007d850215
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAMSDet: Dynamic Adaptive Multispectral Detection Transformer
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.00326](https://arxiv.org/abs/2403.00326)  
 **Code**: [GitHub](https://github.com/gjj45/DAMSDet)  
 **Area**: Object Detection  
-**Keywords**: Infrared-Visible Detection, Multispectral Fusion, DETR, Modality Competitive Selection, Deformable Cross-Attention
+**Keywords**: Infrared-Visible Detection, Multispectral Fusion, DETR, Modality Competitive Selection, Deformable Cross-Attention  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/](https://en.papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/)  
 
 ## TL;DR
 

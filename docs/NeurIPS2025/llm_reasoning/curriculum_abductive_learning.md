@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5ee62f3ab4bea26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/curriculum_abductive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/curriculum_abductive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curriculum Abductive Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12275](https://arxiv.org/abs/2505.12275)  
 **Code**: None  
 **Area**: LLM Reasoning / Neuro-Symbolic Learning
-**Keywords**: Abductive Learning, Curriculum Learning, Knowledge Base Partitioning, Neuro-Symbolic Reasoning, Training Stability
+**Keywords**: Abductive Learning, Curriculum Learning, Knowledge Base Partitioning, Neuro-Symbolic Reasoning, Training Stability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/curriculum_abductive_learning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/curriculum_abductive_learning/)  
 
 ## TL;DR
 This paper proposes Curriculum Abductive Learning (C-ABL), which partitions a knowledge base into sub-knowledge-bases according to its dependency structure and introduces them progressively during training. This substantially reduces the abduction search space in ABL, significantly improving training stability, convergence speed, and final accuracy.

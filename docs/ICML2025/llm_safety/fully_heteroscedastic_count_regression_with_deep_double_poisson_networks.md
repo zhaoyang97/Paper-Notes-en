@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8fe3ab5d350de80b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/fully_heteroscedastic_count_regression_with_deep_double_poisson_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/fully_heteroscedastic_count_regression_with_deep_double_poisson_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fully Heteroscedastic Count Regression with Deep Double Poisson Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2406.09262](https://arxiv.org/abs/2406.09262)  
 **Code**: [GitHub](https://github.com/porterjenkins/deep-double-poisson)  
 **Area**: Safety  
-**Keywords**: Count Regression, Double Poisson Distribution, Heteroscedastic Regression, Deep Ensembles, Uncertainty Estimation, Out-of-Distribution Detection
+**Keywords**: Count Regression, Double Poisson Distribution, Heteroscedastic Regression, Deep Ensembles, Uncertainty Estimation, Out-of-Distribution Detection  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/fully_heteroscedastic_count_regression_with_deep_double_poisson_networks/](https://en.papernotes.org/ICML2025/llm_safety/fully_heteroscedastic_count_regression_with_deep_double_poisson_networks/)  
 
 ## TL;DR
 

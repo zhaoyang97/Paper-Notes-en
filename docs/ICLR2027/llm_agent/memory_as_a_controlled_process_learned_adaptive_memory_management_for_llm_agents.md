@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 326561544f34ebef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 326561544f34ebef
 **OpenReview**: [https://openreview.net/forum?id=ADB8Hdq0Q6](https://openreview.net/forum?id=ADB8Hdq0Q6)  
 **Code**: [https://github.com/ericjiang18/MemCon/](https://github.com/ericjiang18/MemCon/)  
 **Area**: LLM Agent  
-**Keywords**: agent memory, adaptive retrieval, contextual bandit, memory control, online learning
+**Keywords**: agent memory, adaptive retrieval, contextual bandit, memory control, online learning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/](https://en.papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/)  
 
 ## TL;DR
 MemCon is a backend-agnostic online control layer that formulates LLM agent memory access and maintenance as a Markov Decision Process and learns a lightweight tabular UCB policy during deployment with zero extra LLM calls, raising six-benchmark mean success over G-Memory by 2.6–4.2 points on GPT-4.1-mini while cutting average input-token usage by 10.9–24.1%.

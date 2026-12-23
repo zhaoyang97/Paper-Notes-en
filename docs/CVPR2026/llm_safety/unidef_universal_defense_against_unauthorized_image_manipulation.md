@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6c565fd1dd9f2162
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniDef: Universal Defense Against Unauthorized Image Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html)  
 **Area**: Safety  
 **Keywords**: Unauthorized Manipulation Defense, Diffusion Models, Distribution Shift, Jacobian Estimation, Transferable Protection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/](https://en.papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/)  
 
 ## TL;DR
 UniDef applies an invisible adversarial perturbation to images, causing any diffusion-based editing or generation (SD, InstructPix2Pix, SR, Image-to-Video, Image-to-3D) to produce semantically collapsed results. Instead of perturbing single-step denoising directions, it pushes the output distribution away from the original image along the **entire denoising trajectory** and utilizes **finite difference-based Jacobian estimation** to achieve cross-model transferability without requiring specific model gradients.

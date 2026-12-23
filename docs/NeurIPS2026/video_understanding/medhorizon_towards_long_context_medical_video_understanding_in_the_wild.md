@@ -14,12 +14,16 @@ date: 2026-10-30
 content_hash: 2538d7f78a9ba126
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/medhorizon_towards_long_context_medical_video_understanding_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/medhorizon_towards_long_context_medical_video_understanding_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedHorizon: Towards Long-context Medical Video Understanding in the Wild
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06537](https://arxiv.org/abs/2605.06537)  
 **Area**: Video Understanding  
 **Keywords**: long-context video understanding, multimodal large language models, medical video benchmark, sparse evidence retrieval, multi-hop clinical reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/medhorizon_towards_long_context_medical_video_understanding_in_the_wild/](https://en.papernotes.org/NeurIPS2026/video_understanding/medhorizon_towards_long_context_medical_video_understanding_in_the_wild/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: e877f1505839758e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small but Mighty: Dynamic Wavelet Expert-Guided Fine-Tuning of Large-Scale Models for Optical Remote Sensing Object Segmentation
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: e877f1505839758e
 - **Code**: [https://github.com/CSYSI/WEFT](https://github.com/CSYSI/WEFT)
 - **Area**: Medical Imaging
 - **Keywords**: remote sensing object segmentation, wavelet experts, large model fine-tuning, parameter efficiency, sparse attention, boundary awareness
+- **Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/](https://en.papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/)
 
 ## TL;DR
 

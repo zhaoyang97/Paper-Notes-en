@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ef66fd4d33fea12a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/reliable_active_learning_from_unreliable_labels_via_neural_collapse_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/reliable_active_learning_from_unreliable_labels_via_neural_collapse_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Active Learning from Unreliable Labels via Neural Collapse Geometry
 
 **Conference**: NeurIPS 2025 (Workshop)
 **arXiv**: [2510.09740](https://arxiv.org/abs/2510.09740)  
 **Code**: [https://github.com/Vision-IIITD/NCAL](https://github.com/Vision-IIITD/NCAL)  
 **Area**: Active Learning / Reliable Machine Learning
-**Keywords**: Active Learning, Neural Collapse, Feature Geometry, Noise-Robust Learning, OOD Generalization
+**Keywords**: Active Learning, Neural Collapse, Feature Geometry, Noise-Robust Learning, OOD Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/reliable_active_learning_from_unreliable_labels_via_neural_collapse_geometry/](https://en.papernotes.org/NeurIPS2025/others/reliable_active_learning_from_unreliable_labels_via_neural_collapse_geometry/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: cfd474b1f00c4302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\chi$-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: cfd474b1f00c4302
 **OpenReview**: [https://openreview.net/forum?id=UgC5P05iuV](https://openreview.net/forum?id=UgC5P05iuV)  
 **Code**: [https://github.com/actava-ai/chi-bench](https://github.com/actava-ai/chi-bench)  
 **Area**: LLM Agent
-**Keywords**: healthcare agent benchmark, long-horizon workflow automation, MCP tools, policy-rich decision making, prior authorization
+**Keywords**: healthcare agent benchmark, long-horizon workflow automation, MCP tools, policy-rich decision making, prior authorization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/](https://en.papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/)  
 
 ## TL;DR
 Addressing end-to-end healthcare operations characterized by long horizons, strict policy compliance, and multi-role transitions, this paper establishes $\chi$-Bench—an in-situ evaluation benchmark comprising 20 simulated healthcare applications, 87 MCP tools, and a 1,279-document managed-care operations handbook—demonstrating that state-of-the-art frontier agents achieve at best 28.0% pass@1 and drop to near-zero success in multi-case sessions and two-agent arenas.

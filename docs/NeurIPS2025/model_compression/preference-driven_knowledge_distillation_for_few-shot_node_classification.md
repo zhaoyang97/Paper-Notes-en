@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 375a4583dfc6e5b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # PKD: Preference-driven Knowledge Distillation for Few-shot Node Classification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10116](https://arxiv.org/abs/2510.10116)  
 **Code**: [https://github.com/GEEX-Weixing/PKD](https://github.com/GEEX-Weixing/PKD)  
 **Area**: Graph Learning / Few-shot Learning
-**Keywords**: Few-shot node classification, LLM-GNN collaboration, knowledge distillation, RL-based teacher selection, text-attributed graphs
+**Keywords**: Few-shot node classification, LLM-GNN collaboration, knowledge distillation, RL-based teacher selection, text-attributed graphs  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/](https://en.papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/)  
 
 ## TL;DR
 PKD is a framework that jointly leverages LLMs and multiple GNN teachers for few-shot node classification on text-attributed graphs. A GNN-preference node selector (GNS) uses KL divergence-based uncertainty to identify nodes requiring LLM annotation, while a node-preference GNN selector (NGS) employs RL to match each node with its optimal GNN teacher. PKD achieves consistent state-of-the-art performance across 9 datasets (e.g., Cornell 87% vs. baselines 59–82%).

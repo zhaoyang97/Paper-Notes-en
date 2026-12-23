@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 493b56aad2f35302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShareGPT4V: Improving Large Multi-Modal Models with Better Captions
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.12793](https://arxiv.org/abs/2311.12793)  
 **Code**: [https://ShareGPT4V.github.io](https://ShareGPT4V.github.io)  
 **Area**: Multi-modal VLM  
-**Keywords**: High-quality caption, data augmentation, multi-modal alignment, GPT4-Vision, pre-training data
+**Keywords**: High-quality caption, data augmentation, multi-modal alignment, GPT4-Vision, pre-training data  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/](https://en.papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/)  
 
 ## TL;DR
 

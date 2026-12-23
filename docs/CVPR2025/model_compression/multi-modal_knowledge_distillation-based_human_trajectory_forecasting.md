@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89e1933404fcc23c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-modal Knowledge Distillation-based Human Trajectory Forecasting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22201](https://arxiv.org/abs/2503.22201)  
 **Code**: [https://github.com/Jaewoo97/KDTF](https://github.com/Jaewoo97/KDTF)  
 **Area**: Autonomous Driving / Trajectory Prediction  
-**Keywords**: Pedestrian Trajectory Prediction, Multi-modal Knowledge Distillation, Human Pose, Text Descriptions, Instantaneous Forecasting
+**Keywords**: Pedestrian Trajectory Prediction, Multi-modal Knowledge Distillation, Human Pose, Text Descriptions, Instantaneous Forecasting  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/](https://en.papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/)  
 
 ## TL;DR
 This paper proposes the first multi-modal knowledge distillation framework for pedestrian trajectory prediction. A full-modal teacher model is trained using trajectories, human poses, and text descriptions, and its knowledge is distilled into a student model using only trajectories or trajectories and poses. This achieves up to approximately a 13% improvement in forecasting accuracy across three datasets: JRDB, SIT, and ETH-UCY.

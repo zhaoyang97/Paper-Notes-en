@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cae005d8410f5750
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/diss-l-ect_dissecting_graph_data_with_local_euler_characteristic_transforms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/diss-l-ect_dissecting_graph_data_with_local_euler_characteristic_transforms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diss-l-ECT: Dissecting Graph Data with Local Euler Characteristic Transforms
 
 **Conference**: ICML2025  
 **arXiv**: [2410.02622](https://arxiv.org/abs/2410.02622)  
 **Area**: Graph Topology / Graph Representation Learning  
-**Keywords**: Euler Characteristic Transform, Local Topological Invariants, Node Classification, Heterophilous Graphs, Interpretability
+**Keywords**: Euler Characteristic Transform, Local Topological Invariants, Node Classification, Heterophilous Graphs, Interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/diss-l-ect_dissecting_graph_data_with_local_euler_characteristic_transforms/](https://en.papernotes.org/ICML2025/graph_learning/diss-l-ect_dissecting_graph_data_with_local_euler_characteristic_transforms/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67f0f277a2454a14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/turbocharging_gaussian_process_inference_with_approximate_sketch-and-project/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/turbocharging_gaussian_process_inference_with_approximate_sketch-and-project/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turbocharging Gaussian Process Inference with Approximate Sketch-and-Project
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13723](https://arxiv.org/abs/2505.13723)  
 **Code**: [GitHub](https://github.com/pratikrathore8/scalable_gp_inference)  
 **Area**: Gaussian Process / Large-Scale Inference
-**Keywords**: Gaussian Process, Sketch-and-Project, Large-Scale Inference, Distributed Computing, Nyström Approximation
+**Keywords**: Gaussian Process, Sketch-and-Project, Large-Scale Inference, Distributed Computing, Nyström Approximation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/turbocharging_gaussian_process_inference_with_approximate_sketch-and-project/](https://en.papernotes.org/NeurIPS2025/optimization/turbocharging_gaussian_process_inference_with_approximate_sketch-and-project/)  
 
 ## TL;DR
 

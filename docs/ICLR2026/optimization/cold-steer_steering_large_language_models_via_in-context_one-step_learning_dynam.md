@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2fe52ceee17c21b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/) for clean math rendering, diagrams, and cross-venue search.
+
 # COLD-Steer: Steering Large Language Models via In-Context One-step Learning Dynamics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.06495](https://arxiv.org/abs/2603.06495)  
 **Code**: [https://github.com/Ksartik/cold-steer](https://github.com/Ksartik/cold-steer)  
 **Area**: Optimization  
-**Keywords**: Activation Steering, Learning Dynamics, Training-free Inference, Sample Efficiency, Pluralistic Alignment
+**Keywords**: Activation Steering, Learning Dynamics, Training-free Inference, Sample Efficiency, Pluralistic Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/](https://en.papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/)  
 
 ## TL;DR
 The authors propose COLD-Steer, which achieves training-free LLM activation steering by approximating representation changes produced by gradient descent on in-context examples. It achieves 95% of the steering effect using only 1/50th of the sample size.

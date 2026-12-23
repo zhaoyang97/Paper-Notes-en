@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb1fa4c3df8b5cc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Than Meets the Eye: Measuring the Semiotic Gap in Vision-Language Models via Semantic Anchorage
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17354](https://arxiv.org/abs/2604.17354)  
 **Code**: [GitHub](https://github.com/risehnhew/More-than-meets-the-eye)  
 **Area**: Multi-modal VLM / Semiotic Understanding  
-**Keywords**: Vision-Language Models, Semiotic Gap, Literal Bias, Iconographic Abstraction, Noun Compounds
+**Keywords**: Vision-Language Models, Semiotic Gap, Literal Bias, Iconographic Abstraction, Noun Compounds  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/](https://en.papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/)  
 
 ## TL;DR
 

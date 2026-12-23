@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90075cbafd3f704c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # U-Cast: A Surprisingly Simple and Efficient Frontier Probabilistic AI Weather Forecasting
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.09041](https://arxiv.org/abs/2604.09041)  
 **Code**: To be confirmed  
 **Area**: Time Series / Weather Forecasting / Probabilistic Forecasting  
-**Keywords**: Weather Forecasting, Probabilistic Ensemble Forecasting, U-Net, CRPS Loss, MC-Dropout
+**Keywords**: Weather Forecasting, Probabilistic Ensemble Forecasting, U-Net, CRPS Loss, MC-Dropout  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/](https://en.papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/)  
 
 ## TL;DR
 U-Cast uses a **simple U-Net backbone** + a **two-stage training curriculum** (MAE pre-training → CRPS fine-tuning) + **MC-Dropout** to achieve probabilistic weather forecasting capabilities comparable to complex professional models (GenCast), while reducing training computation and inference latency by 10×—disrupting the industry stereotype that "frontier performance must be complex."

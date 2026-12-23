@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 077356eb038d8e0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Recipe for Generating 3D Worlds from a Single Image
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16611](https://arxiv.org/abs/2503.16611)  
 **Code**: [https://katjaschwarz.github.io/worlds/](https://katjaschwarz.github.io/worlds/) (project page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D scene generation, panorama synthesis, point-cloud-conditioned inpainting, 3DGS, VR
+**Keywords**: Single-image 3D scene generation, panorama synthesis, point-cloud-conditioned inpainting, 3DGS, VR  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/](https://en.papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/)  
 
 ## TL;DR
 The problem of single-image-to-3D-world generation is decomposed into two simpler sub-problems—panorama synthesis (training-free in-context learning) and point-cloud-conditioned inpainting (ControlNet fine-tuned for only 5k steps)—combined with 3DGS reconstruction to produce immersive 3D environments navigable within a 2 m³ volume in VR, surpassing SOTA methods such as WonderJourney and DimensionX across all image quality metrics.

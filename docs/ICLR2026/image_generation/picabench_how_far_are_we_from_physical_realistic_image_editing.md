@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0aff58ae237b8be0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # PICABench: How Far are We from Physically Realistic Image Editing?
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 0aff58ae237b8be0
 **Project Page**: [https://pica-research.github.io](https://pica-research.github.io)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Image Editing / Evaluation Benchmark  
-**Keywords**: Physical realism, instruction-based editing, VLM-as-a-judge, video data, region-level evaluation
+**Keywords**: Physical realism, instruction-based editing, VLM-as-a-judge, video data, region-level evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/](https://en.papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/)  
 
 ## TL;DR
 This paper points out that current instruction-based image editing models prioritize "semantic correctness" while neglecting "physical realism" (e.g., removing an object without removing its shadows and reflections). The authors construct PICABench, a benchmark covering three major dimensions—Optics, Mechanics, and State Transition—across eight sub-dimensions. They introduce PICAEval, a region-level QA evaluation protocol, and automatically generate the PICA-100K training set by using "Text-to-Image for scene rendering + Image-to-Video for simulating physical changes," significantly improving the physical consistency of existing editing models through fine-tuning.

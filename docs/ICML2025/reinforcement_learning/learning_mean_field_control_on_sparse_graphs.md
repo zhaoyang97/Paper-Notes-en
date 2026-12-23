@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 30739bf44592e041
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_mean_field_control_on_sparse_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_mean_field_control_on_sparse_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Mean Field Control on Sparse Graphs
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: 30739bf44592e041
 **Authors**: Christian Fabian, Kai Cui, Heinz Koeppl (TU Darmstadt)
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: mean field control, sparse graphs, multi-agent reinforcement learning, local weak convergence, graphon
+**Keywords**: mean field control, sparse graphs, multi-agent reinforcement learning, local weak convergence, graphon  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/learning_mean_field_control_on_sparse_graphs/](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_mean_field_control_on_sparse_graphs/)  
 
 ## TL;DR
 

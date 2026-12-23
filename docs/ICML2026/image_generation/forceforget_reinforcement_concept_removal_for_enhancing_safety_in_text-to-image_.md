@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bee6a83b09344d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/forceforget_reinforcement_concept_removal_for_enhancing_safety_in_text-to-image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/forceforget_reinforcement_concept_removal_for_enhancing_safety_in_text-to-image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForceForget: Reinforcement Concept Removal for Enhancing Safety in Text-to-Image Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.14351](https://arxiv.org/abs/2606.14351)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Models / AI Safety  
-**Keywords**: Concept Erasure, Text-to-Image Safety, Reinforcement Learning, Cross-Attention Adapter, NSFW Defense
+**Keywords**: Concept Erasure, Text-to-Image Safety, Reinforcement Learning, Cross-Attention Adapter, NSFW Defense  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/forceforget_reinforcement_concept_removal_for_enhancing_safety_in_text-to-image_/](https://en.papernotes.org/ICML2026/image_generation/forceforget_reinforcement_concept_removal_for_enhancing_safety_in_text-to-image_/)  
 
 ## TL;DR
 This work reformulates "erasing unsafe concepts" as a reinforcement learning reward optimization problem. It fine-tunes a diffusion model using a Concept Erasure Reward (CER)—composed of a safety reward and an alignment reward—paired with a "Safety Adapter" that modifies only a few tail text tokens. This approach thoroughly removes pornographic content while maximizing the preservation of benign semantics (especially person-related content) embedded in harmful prompts.

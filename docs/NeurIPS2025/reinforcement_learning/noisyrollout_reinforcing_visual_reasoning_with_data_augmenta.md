@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55eb635512445ea8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/noisyrollout_reinforcing_visual_reasoning_with_data_augmenta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/noisyrollout_reinforcing_visual_reasoning_with_data_augmenta/) for clean math rendering, diagrams, and cross-venue search.
+
 # NoisyRollout: Reinforcing Visual Reasoning with Data Augmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.13055](https://arxiv.org/abs/2504.13055)  
 **Code**: [GitHub](https://github.com/NoisyRollout)  
 **Area**: Reinforcement Learning / VLM Reasoning
-**Keywords**: Visual Reasoning, Policy Exploration, Data Augmentation, GRPO, Noise Annealing
+**Keywords**: Visual Reasoning, Policy Exploration, Data Augmentation, GRPO, Noise Annealing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/noisyrollout_reinforcing_visual_reasoning_with_data_augmenta/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/noisyrollout_reinforcing_visual_reasoning_with_data_augmenta/)  
 
 ## TL;DR
 

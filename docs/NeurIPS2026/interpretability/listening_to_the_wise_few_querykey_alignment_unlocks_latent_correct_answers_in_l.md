@@ -13,13 +13,17 @@ date: 2026-10-25
 content_hash: a3b10b9f64f82756
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Listening to the Wise Few: Query–Key Alignment Unlocks Latent Correct Answers in Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2410.02343](https://arxiv.org/abs/2410.02343)  
 **Code**: [https://github.com/applied-ai-institute/wise-few](https://github.com/applied-ai-institute/wise-few)  
 **Area**: Interpretability  
-**Keywords**: Large Language Models, Mechanistic Interpretability, Attention Heads, Multiple-Choice QA, Query-Key Alignment
+**Keywords**: Large Language Models, Mechanistic Interpretability, Attention Heads, Multiple-Choice QA, Query-Key Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/](https://en.papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/)  
 
 ## TL;DR
 Uncovering a universal family of "select-and-copy" attention heads in the middle layers of LLMs, this work introduces the Query–Key (QK) score evaluated without rotary positional embeddings to directly extract latent correct answers in multiple-choice QA without text decoding.

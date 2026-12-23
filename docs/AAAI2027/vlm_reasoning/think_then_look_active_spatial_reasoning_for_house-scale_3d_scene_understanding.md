@@ -11,12 +11,17 @@ tags:
   - Active Perception
 content_hash: 061f631d0dc4dfa0
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think, Then Look: Active Spatial Reasoning for House-Scale 3D Scene Understanding
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2512.03284](https://arxiv.org/abs/2512.03284)  
 **Area**: VLM Reasoning  
 **Keywords**: spatial reasoning, visual question answering, active perception, tool use, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding/](https://en.papernotes.org/AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding/)  
 
 ## TL;DR
 

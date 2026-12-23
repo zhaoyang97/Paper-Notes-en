@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 482b3130b2bb5938
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Consistency Loss: Beyond Pointwise Data Terms in Inverse Problems
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13972](https://arxiv.org/abs/2510.13972)  
 **Code**: [Available](https://github.com/GeorgeWebber/Distributional-Consistency-Loss)  
 **Area**: Medical Imaging  
-**Keywords**: Inverse Problems, Data Fidelity Term, Distributional Consistency, PET Reconstruction, Deep Image Prior
+**Keywords**: Inverse Problems, Data Fidelity Term, Distributional Consistency, PET Reconstruction, Deep Image Prior  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/](https://en.papernotes.org/ICLR2026/medical_imaging/distributional_consistency_loss_beyond_pointwise_data_terms_in_inverse_problems/)  
 
 ## TL;DR
 

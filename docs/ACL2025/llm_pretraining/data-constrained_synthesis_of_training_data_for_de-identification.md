@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fb3cac1b9636ef2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/data-constrained_synthesis_of_training_data_for_de-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/data-constrained_synthesis_of_training_data_for_de-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-Constrained Synthesis of Training Data for De-Identification
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14677](https://arxiv.org/abs/2502.14677)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Synthetic Data, De-identification, Data Constraints, Domain Adaptation, PII Detection
+**Keywords**: Synthetic Data, De-identification, Data Constraints, Domain Adaptation, PII Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/data-constrained_synthesis_of_training_data_for_de-identification/](https://en.papernotes.org/ACL2025/llm_pretraining/data-constrained_synthesis_of_training_data_for_de-identification/)  
 
 ## TL;DR
 

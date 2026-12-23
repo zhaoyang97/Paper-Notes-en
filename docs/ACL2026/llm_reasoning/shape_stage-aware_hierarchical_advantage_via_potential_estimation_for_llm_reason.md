@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4930f4337728ce36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/shape_stage-aware_hierarchical_advantage_via_potential_estimation_for_llm_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/shape_stage-aware_hierarchical_advantage_via_potential_estimation_for_llm_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHAPE: Stage-aware Hierarchical Advantage via Potential Estimation for LLM Reasoning
 
 **Conference**: ACL2026  
 **arXiv**: [2604.06636](https://arxiv.org/abs/2604.06636)  
 **Code**: Not disclosed  
 **Area**: LLM Evaluation / LLM Reasoning  
-**Keywords**: Process Supervision, Potential Estimation, Credit Assignment, Mathematical Reasoning, Token Efficiency
+**Keywords**: Process Supervision, Potential Estimation, Credit Assignment, Mathematical Reasoning, Token Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/shape_stage-aware_hierarchical_advantage_via_potential_estimation_for_llm_reason/](https://en.papernotes.org/ACL2026/llm_reasoning/shape_stage-aware_hierarchical_advantage_via_potential_estimation_for_llm_reason/)  
 
 ## TL;DR
 SHAPE conceptualizes LLM reasoning as trajectories within a "solvability potential" state space. It utilizes length-aware stage-level advantages and entropy-driven token-level redistribution to simultaneously enhance mathematical reasoning accuracy and reduce generated tokens by approximately 30%.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 513a1ba90997a956
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Topological Descriptors for Graph Products
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08846](https://arxiv.org/abs/2511.08846)  
 **Code**: [GitHub](https://github.com/Aalto-QuML/tda_graph_product)  
 **Area**: Other
-**Keywords**: topological descriptors, graph products, Euler characteristic, persistent homology, graph classification
+**Keywords**: topological descriptors, graph products, Euler characteristic, persistent homology, graph classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/](https://en.papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/)  
 
 ## TL;DR
 This paper systematically investigates the expressive power of topological descriptors — Euler Characteristic (EC) and Persistent Homology (PH) — computed on (box) products of graphs under various filtrations. It proves that PH descriptors on graph products are strictly more expressive than those computed on individual graphs, whereas EC does not enjoy this property, and proposes an efficient algorithm for computing PH on product graphs.

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: edfbc1b02bd495d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hi3DGen: High-fidelity 3D Geometry Generation from Images via Normal Bridging
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.22236](https://arxiv.org/abs/2503.22236)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D generation, normal map bridging, noise-injected regression, dual-stream architecture, latent diffusion regularization, high-fidelity geometry
+**Keywords**: 3D generation, normal map bridging, noise-injected regression, dual-stream architecture, latent diffusion regularization, high-fidelity geometry  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/](https://en.papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 84276c52066517c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformalized Decision Risk Assessment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xRjOrcj08o](https://openreview.net/forum?id=xRjOrcj08o)  
 **Code**: Anonymous repository in supplementary materials (official repository TBD)  
 **Area**: Learning Theory / Conformal Prediction / Uncertainty Quantification / Decision Optimization  
-**Keywords**: Conformal Prediction, Inverse Optimization, Decision Risk, Distribution-Free Guarantees, Generative Models
+**Keywords**: Conformal Prediction, Inverse Optimization, Decision Risk, Distribution-Free Guarantees, Generative Models  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/](https://en.papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/)  
 
 ## TL;DR
 CREDO transforms the question "how likely is a candidate decision to be sub-optimal" into "the probability that the true outcome falls outside the inverse feasible set of that decision." By using generative conformal prediction to construct an inner approximation set of the inverse feasible set, it provides a **distribution-free, statistically guaranteed** risk upper bound, allowing human experts to perform auditable risk assessments on any decision (whether from algorithms or empirical intuition).

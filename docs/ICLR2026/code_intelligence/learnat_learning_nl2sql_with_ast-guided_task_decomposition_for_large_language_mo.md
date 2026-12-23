@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 65c8d258a56f1d7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # LearNAT: Learning NL2SQL with AST-guided Task Decomposition for Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 65c8d258a56f1d7d
 **Code**: [https://github.com/MrBlankness/LearNAT](https://github.com/MrBlankness/LearNAT)  
 **Area**: Code Intelligence / NL2SQL / LLM Post-training  
 **Keywords**: NL2SQL, Task Decomposition, Abstract Syntax Tree (AST), Monte Carlo Tree Search (MCTS), Direct Preference Optimization (DPO)  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/](https://en.papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/)  
 
 ## TL;DR
 LearNAT utilizes AST-guided MCTS search to automatically synthesize "verifiable" NL2SQL task decomposition data, followed by fine-grained multi-step preference optimization using margin-aware DPO, enabling a 7B small model to achieve performance comparable to GPT-4 in NL2SQL.

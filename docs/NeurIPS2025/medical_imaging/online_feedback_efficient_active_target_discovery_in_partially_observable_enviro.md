@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0b73c53fb5789da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/online_feedback_efficient_active_target_discovery_in_partially_observable_enviro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/online_feedback_efficient_active_target_discovery_in_partially_observable_enviro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Feedback Efficient Active Target Discovery in Partially Observable Environments
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.06535](https://arxiv.org/abs/2505.06535)  
 **Code**: [GitHub](https://github.com/AnindyaSarkar/DiffATD)  
 **Area**: Medical Imaging  
-**Keywords**: Active Target Discovery, Diffusion Models, Partially Observable Environments, Exploration-Exploitation Trade-off, Bayesian Experimental Design
+**Keywords**: Active Target Discovery, Diffusion Models, Partially Observable Environments, Exploration-Exploitation Trade-off, Bayesian Experimental Design  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/online_feedback_efficient_active_target_discovery_in_partially_observable_enviro/](https://en.papernotes.org/NeurIPS2025/medical_imaging/online_feedback_efficient_active_target_discovery_in_partially_observable_enviro/)  
 
 ## TL;DR
 

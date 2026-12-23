@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7670316492b0bb67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/tight_bounds_on_the_distortion_of_randomized_and_deterministic_distributed_votin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/tight_bounds_on_the_distortion_of_randomized_and_deterministic_distributed_votin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tight Bounds On the Distortion of Randomized and Deterministic Distributed Voting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17134](https://arxiv.org/abs/2509.17134)  
 **Code**: None  
 **Area**: Other
-**Keywords**: metric distortion, distributed voting, deterministic mechanisms, randomized mechanisms, social choice
+**Keywords**: metric distortion, distributed voting, deterministic mechanisms, randomized mechanisms, social choice  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/tight_bounds_on_the_distortion_of_randomized_and_deterministic_distributed_votin/](https://en.papernotes.org/NeurIPS2025/others/tight_bounds_on_the_distortion_of_randomized_and_deterministic_distributed_votin/)  
 
 ## TL;DR
 

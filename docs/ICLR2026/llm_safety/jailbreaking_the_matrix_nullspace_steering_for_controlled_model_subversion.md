@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 63157102e28104dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreaking the Matrix: Nullspace Steering for Controlled Model Subversion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 63157102e28104dc
 **Code**: [https://github.com/VishalPramanik/Jailbreaking-the-Matrix.git](https://github.com/VishalPramanik/Jailbreaking-the-Matrix.git)  
 **Area**: LLM Security / Jailbreak Attacks / Mechanistic Interpretability  
 **Keywords**: Jailbreak attacks, Attention head attribution, Nullspace steering, Residual stream intervention, Closed-loop attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/)  
 
 ## TL;DR
 HMNS re-purposes mechanistic interpretability tools as attack vectors: it first localizes attention heads primarily responsible for "refusal" using KL divergence, zeros out their output projection columns, and then injects a perturbation into the **orthogonal complement (nullspace)** of the masked subspace. This bypasses security alignment routing, achieving SOTA jailbreak success rates with approximately 2 external queries.

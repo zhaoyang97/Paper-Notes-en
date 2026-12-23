@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6199ab74fb6c6d2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/mcp-flow_facilitating_llm_agents_to_master_real-world_diverse_and_scaling_mcp_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/mcp-flow_facilitating_llm_agents_to_master_real-world_diverse_and_scaling_mcp_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCP-Flow: Facilitating LLM Agents to Master Real-World, Diverse and Scaling MCP Tools
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.24284](https://arxiv.org/abs/2510.24284)  
 **Code**: [https://github.com/wwh0411/MCP-Flow](https://github.com/wwh0411/MCP-Flow)  
 **Area**: LLM Agent / Tool Use  
-**Keywords**: Model Context Protocol, Tool Use, Automated Data Construction, Large-scale Benchmark, LLM Agent
+**Keywords**: Model Context Protocol, Tool Use, Automated Data Construction, Large-scale Benchmark, LLM Agent  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/mcp-flow_facilitating_llm_agents_to_master_real-world_diverse_and_scaling_mcp_to/](https://en.papernotes.org/ACL2026/llm_agent/mcp-flow_facilitating_llm_agents_to_master_real-world_diverse_and_scaling_mcp_to/)  
 
 ## TL;DR
 

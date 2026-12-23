@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d09498c2d884c74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/gewdiff_geometric_enhanced_wavelet-based_diffusion_model_for_hyperspectral_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/gewdiff_geometric_enhanced_wavelet-based_diffusion_model_for_hyperspectral_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEWDiff: Geometric Enhanced Wavelet-based Diffusion Model for Hyperspectral Image Super-resolution
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07103](https://arxiv.org/abs/2511.07103)  
 **Code**: [https://github.com/zhu-xlab/GEWDiff](https://github.com/zhu-xlab/GEWDiff)  
 **Area**: Image Generation
-**Keywords**: Hyperspectral Image Super-resolution, Diffusion Model, Wavelet Transform, Geometric Enhancement, Remote Sensing
+**Keywords**: Hyperspectral Image Super-resolution, Diffusion Model, Wavelet Transform, Geometric Enhancement, Remote Sensing  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/gewdiff_geometric_enhanced_wavelet-based_diffusion_model_for_hyperspectral_image/](https://en.papernotes.org/AAAI2026/image_generation/gewdiff_geometric_enhanced_wavelet-based_diffusion_model_for_hyperspectral_image/)  
 
 ## TL;DR
 

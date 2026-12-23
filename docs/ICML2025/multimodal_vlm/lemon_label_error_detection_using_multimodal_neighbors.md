@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5b902089ce125c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/lemon_label_error_detection_using_multimodal_neighbors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/lemon_label_error_detection_using_multimodal_neighbors/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEMoN: Label Error Detection using Multimodal Neighbors
 
 **Conference**: ICML 2025  
 **arXiv**: [2407.18941](https://arxiv.org/abs/2407.18941)  
 **Code**: Yes (unreleased link)  
 **Area**: Multimodal VLMs  
-**Keywords**: Label Error Detection, Multimodal Noisy Labels, Contrastive Learning Embeddings, Nearest Neighbor Methods, Image Captioning
+**Keywords**: Label Error Detection, Multimodal Noisy Labels, Contrastive Learning Embeddings, Nearest Neighbor Methods, Image Captioning  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/lemon_label_error_detection_using_multimodal_neighbors/](https://en.papernotes.org/ICML2025/multimodal_vlm/lemon_label_error_detection_using_multimodal_neighbors/)  
 
 ## TL;DR
 This paper proposes LEMoN, a method that leverages the multimodal neighborhood structure of image-text pairs in the embedding space of contrastively pre-trained multimodal models (such as CLIP). It automatically detects label errors in both classification and image captioning scenarios, achieving a 3-4% F1-score improvement over training-free baselines. Furthermore, downstream classification and captioning performance are enhanced when trained on the filtered data.

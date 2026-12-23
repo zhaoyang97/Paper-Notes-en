@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9e0b09aa02fb19a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Go-Browse: Training Web Agents with Structured Exploration
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9e0b09aa02fb19a6
 **Code**: [https://github.com/ApGa/Go-Browse](https://github.com/ApGa/Go-Browse)  
 **Area**: LLM Agent / Web Agent / Automated Data Collection  
 **Keywords**: Web Agent, Structured Exploration, Graph Search, Data Synthesis, WebArena, Supervised Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/](https://en.papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/)  
 
 ## TL;DR
 The data collection for training web agents is modeled as a **graph search** on websites: an expanding URL frontier maintains "discovered but under-explored" pages. For each page, the system proposes tasks, checks feasibility, and collects trajectories. By "resetting to discovered pages" to reuse historical leads, 10K successful trajectories were collected on WebArena. Fine-tuning a 7B model achieved a 21.7% success rate, surpassing GPT-4o mini.

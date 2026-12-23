@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30f322ff0157bbce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Does Vision Meet Language? Understanding and Refining Visual Fusion in MLLMs via Contrastive Attention
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Where_Does_Vision_Meet_Language_Understanding_and_Refining_Visual_Fusion_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM Interpretability, Vision-Language Fusion, Layer-wise Masking, Contrastive Attention, Training-free
+**Keywords**: MLLM Interpretability, Vision-Language Fusion, Layer-wise Masking, Contrastive Attention, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/](https://en.papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/)  
 
 ## TL;DR
 This paper first uses "layer-wise visual masking" to dissect where visual information is integrated into the language stream (finding fusion concentrated in shallow-to-middle layers, with "reviewing" in deep layers), then proposes a **training-free** contrastive attention method. By subtracting "pre-fusion layer" attention from final layer attention, it extracts truly task-relevant image regions for secondary inference, achieving stable performance gains across 7 MLLMs and multiple VQA benchmarks.

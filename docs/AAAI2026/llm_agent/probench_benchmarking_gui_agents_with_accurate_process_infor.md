@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71a4d0cc1e1baab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProBench: Benchmarking GUI Agents with Accurate Process Information
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09157](https://arxiv.org/abs/2511.09157)  
 **Code**: None (based on adbutils)  
 **Area**: LLM Agent / GUI Agent / Benchmark
-**Keywords**: GUI Agent evaluation, process information, mobile benchmark, Process Provider, bilingual applications
+**Keywords**: GUI Agent evaluation, process information, mobile benchmark, Process Provider, bilingual applications  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/](https://en.papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/)  
 
 ## TL;DR
 ProBench is proposed as the first mobile GUI Agent benchmark that evaluates both final state and operational process: 200+ challenging tasks cover 34 mainstream Chinese and English apps. A Process Provider (Structure Description Converter + MLLM Summarizer) automatically captures accurate intermediate process information. Evaluation reveals that even the strongest model, Gemini 2.5 Pro, completes only 40.1% of tasks, exposing three prevalent issues: insufficient grounding, poor awareness of action history, and oversimplified task planning.

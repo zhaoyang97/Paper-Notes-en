@@ -14,13 +14,17 @@ content_hash: 03ad8772e97cab88
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constant-Depth Rational-Weight GNNs and their Connection to Schanuel's Conjecture
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.16993](https://arxiv.org/abs/2610.16993)  
 **OpenReview**: [https://openreview.net/forum?id=NudM6zc90a](https://openreview.net/forum?id=NudM6zc90a)  
 **Area**: Graph Learning  
-**Keywords**: GNN Expressivity, Weisfeiler-Leman Test, Schanuel's Conjecture, Rational Weights, Transcendental Number Theory
+**Keywords**: GNN Expressivity, Weisfeiler-Leman Test, Schanuel's Conjecture, Rational Weights, Transcendental Number Theory  
+**Web**: [https://en.papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/](https://en.papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/)  
 
 ## TL;DR
 Assuming Schanuel's conjecture from transcendental number theory, this paper proves that constant-depth aggregate-combine GNNs with internal dimension 1 and simple rational (even integer) weights uniformly match the vertex-level and graph-level expressive power of the 1-WL test across all graph sizes, and establishes a partial converse via virtual nodes alongside multi-precision floating-point experiments.

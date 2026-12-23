@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 66bdb722f45a7819
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphGPT-o: Synergistic Multimodal Comprehension and Generation on Graphs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.11925](https://arxiv.org/abs/2502.11925)  
 **Code**: To be open-sourced  
 **Area**: Image Generation  
-**Keywords**: multimodal attributed graph, MLLM, graph linearization, hierarchical aligner, Q-Former, DreamLLM, Stable Diffusion
+**Keywords**: multimodal attributed graph, MLLM, graph linearization, hierarchical aligner, Q-Former, DreamLLM, Stable Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/](https://en.papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/)  
 
 ## TL;DR
 

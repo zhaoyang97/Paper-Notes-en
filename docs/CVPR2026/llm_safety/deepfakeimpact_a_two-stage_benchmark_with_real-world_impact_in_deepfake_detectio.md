@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddbad394fa1ff1c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepfakeImpact: A Two-Stage Benchmark with Real-World Impact in Deepfake Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_DeepfakeImpact_A_Two-Stage_Benchmark_with_Real-World_Impact_in_Deepfake_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/explorerZH/DeepfakeImpact-Stage1 (Available, Stage I)  
 **Area**: Safety  
-**Keywords**: deepfake detection, evaluation benchmark, social harm, SMI metric, cost-sensitive learning
+**Keywords**: deepfake detection, evaluation benchmark, social harm, SMI metric, cost-sensitive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/](https://en.papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/)  
 
 ## TL;DR
 This research redefines deepfake detection from "measuring accuracy" to "measuring social utility" through a two-stage benchmark: Stage I reproduces 33 SOTA detectors across 12 datasets; Stage II introduces the Social Misjudgment Impact (SMI) metric to assign "social harm scores" to missed detections, constructing an SMI-critical dataset of 17,653 high-risk samples. The findings reveal that models leading in technical metrics often fail under SMI-based evaluation.

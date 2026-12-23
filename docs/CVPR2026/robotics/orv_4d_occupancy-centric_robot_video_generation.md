@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eefdf1ba44eaa93e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORV: 4D Occupancy-centric Robot Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_ORV_4D_Occupancy-centric_Robot_Video_Generation_CVPR_2026_paper.html)  
 **Code**: Code, models, and data will be released upon acceptance according to the paper  
 **Area**: Robotics / Embodied World Models  
-**Keywords**: Robot Video Generation, 4D Semantic Occupancy, World Models, Action-Conditioned Diffusion, Sim-to-Real
+**Keywords**: Robot Video Generation, 4D Semantic Occupancy, World Models, Action-Conditioned Diffusion, Sim-to-Real  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/](https://en.papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/)  
 
 ## TL;DR
 Based on a pretrained video diffusion model (CogVideoX-2B), ORV utilizes "chunked 7-DoF action conditioning" combined with "soft visual priors rendered from 4D semantic occupancy" to drive robot manipulation video generation. By bridging the gap between sparse control signals and dense pixels, ORV establishes a high-fidelity, controllable, cross-view consistent robot world model that supports sim-to-real transfer. It achieves an FVD 18.8% lower than the SOTA and serves as a data engine for visual planning and policy learning.

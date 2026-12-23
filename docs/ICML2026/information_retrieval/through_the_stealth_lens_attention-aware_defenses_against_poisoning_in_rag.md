@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e4556dcc5ae3e97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.04390](https://arxiv.org/abs/2506.04390)  
 **Code**: https://github.com/sarthak-choudhary/Stealthy_Attacks_Against_RAG (Available)  
 **Area**: Information Retrieval / RAG Security / Retrieval Poisoning Defense  
-**Keywords**: RAG Poisoning, Attention Analysis, Stealth Game, Poisoning Detection, Adaptive Attacks
+**Keywords**: RAG Poisoning, Attention Analysis, Stealth Game, Poisoning Detection, Adaptive Attacks  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/](https://en.papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/)  
 
 ## TL;DR
 This paper points out that while existing RAG poisoning attacks can manipulate LLM outputs using a small number of malicious passages, they are **not truly stealthy**. Successful low-budget attacks inevitably cause the model to focus excessive attention on malicious passages. Consequently, the authors filter out anomalous passages using a Normalized Passage Attention Score (NPAS) and a variance-based AV Filter. Across a setup of 4 datasets × 5 LLMs × 5 attacks, it improves RACC by up to 20% compared to Certified Robust RAG.

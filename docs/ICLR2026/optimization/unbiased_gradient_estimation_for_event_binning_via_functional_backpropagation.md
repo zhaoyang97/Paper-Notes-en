@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cee9ea28ad9e599
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/unbiased_gradient_estimation_for_event_binning_via_functional_backpropagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/unbiased_gradient_estimation_for_event_binning_via_functional_backpropagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unbiased Gradient Estimation for Event Binning via Functional Backpropagation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BRj3HvQnSZ](https://openreview.net/forum?id=BRj3HvQnSZ)  
 **Code**: https://github.com/chjz1024/EventFBP  
 **Area**: Optimization / Gradient Estimation / Event Vision  
-**Keywords**: Event Camera, Binning Function, Unbiased Gradient, Weak Derivative, Integration by Parts
+**Keywords**: Event Camera, Binning Function, Unbiased Gradient, Weak Derivative, Integration by Parts  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/unbiased_gradient_estimation_for_event_binning_via_functional_backpropagation/](https://en.papernotes.org/ICLR2026/optimization/unbiased_gradient_estimation_for_event_binning_via_functional_backpropagation/)  
 
 ## TL;DR
 Addressing the issue of biased gradients when learning directly from raw events due to the discontinuity of binning functions used for aggregating events into frames, this paper proposes **Functional Backpropagation (FBP)**. By lifting the binning function into functional space and utilizing integration by parts, the cotangent function emerges naturally. It is then reconstructed from sampled cotangent vectors to synthesize **provably unbiased** weak derivatives that approximate long-range finite differences. This approach keeps the forward output unchanged and only modifies backpropagation, consistently benefiting tasks such as egomotion, optical flow, and SLAM.

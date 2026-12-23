@@ -14,13 +14,17 @@ date: 2026-10-26
 content_hash: 575fb6aa969d616e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tactile MNIST: Benchmarking Active Tactile Perception
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2506.06361](https://arxiv.org/abs/2506.06361)  
 **Code**: [https://github.com/TimSchneider42/tactile-mnist](https://github.com/TimSchneider42/tactile-mnist)  
 **Area**: robotics  
-**Keywords**: active tactile perception, GelSight, benchmarking, tactile reinforcement learning, 3D MNIST
+**Keywords**: active tactile perception, GelSight, benchmarking, tactile reinforcement learning, 3D MNIST  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/](https://en.papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/)  
 
 ## TL;DR
 Introduces the first open-source, Gymnasium-compatible benchmark suite for active tactile perception (TMBS and ap_gym), accompanied by 13,580 high-resolution 3D-printable digit models, 153,600 real-world robotic GelSight Mini contacts, and a standardized dual-efficiency evaluation protocol.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e80c9641b9527300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Smoothing Is All You Need For Unlearning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e80c9641b9527300
 **Authors**: Saleh Zare Zade, Xiangyu Zhou, Sijia Liu, Dongxiao Zhu (Wayne State University, Michigan State University)  
 **Area**: AI Safety  
 **Keywords**: LLM unlearning, attention smoothing, self-distillation, privacy protection, knowledge unlearning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/)  
 
 ## TL;DR
 The authors propose Attention Smoothing Unlearning (ASU), which constructs a forget-teacher by increasing the self-attention softmax temperature. This reformulates unlearning as a self-distillation task—smoothing attention distributions to weaken lexical and semantic associations. This approach erases memorized knowledge while maintaining output coherence, outperforming existing unlearning methods on benchmarks such as TOFU, MUSE, and WMDP.

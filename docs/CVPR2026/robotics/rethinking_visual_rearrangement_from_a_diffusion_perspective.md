@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 683d2aebdedee685
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/rethinking_visual_rearrangement_from_a_diffusion_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/rethinking_visual_rearrangement_from_a_diffusion_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Visual Rearrangement from A Diffusion Perspective
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Rethinking_Visual_Rearrangement_from_A_Diffusion_Perspective_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Visual Rearrangement, Diffusion Bridge, Gaussian Mixture Model, Embodied AI, Denoising Transformer
+**Keywords**: Visual Rearrangement, Diffusion Bridge, Gaussian Mixture Model, Embodied AI, Denoising Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/rethinking_visual_rearrangement_from_a_diffusion_perspective/](https://en.papernotes.org/CVPR2026/robotics/rethinking_visual_rearrangement_from_a_diffusion_perspective/)  
 
 ## TL;DR
 This work reinterprets the embodied rearrangement task of "restoring a cluttered room" as a diffusion bridge process—where shuffling is forward diffusion and restoration is reverse denoising. By representing object states as Gaussian Mixture Models (GMM) and using a Denoising Transformer to iteratively infer movements, the method improves the success rate on RoomR from 14.2% to 17.8%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d802553c1782dd84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRIDE: Post-Training LLMs to Reason and Refine Bio-Sequences via Edit Trajectories
 
 **Conference**: ICML2026  
 **arXiv**: [2603.03573](https://arxiv.org/abs/2603.03573)  
 **Code**: https://github.com/daiheng-zhang/STRIDE  
 **Area**: Computational Biology  
-**Keywords**: Bio-sequence optimization, edit trajectories, post-training, GRPO, protein/molecule design
+**Keywords**: Bio-sequence optimization, edit trajectories, post-training, GRPO, protein/molecule design  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/](https://en.papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/)  
 
 ## TL;DR
 STRIDE reformulates "protein/molecule sequence optimization" as "trajectory planning in edit space." It trains an LLM to explicitly generate executable atomic edit scripts (INSERT/DELETE/REPLACE). By using Levenshtein shortest edit paths for SFT and GRPO-style reinforcement learning to align with task rewards, STRIDE increases the success rate of protein all-action stress tests from 42% to 89% and novelty from 47% to 97% in variable-length, syntactically-constrained discrete sequence optimization.

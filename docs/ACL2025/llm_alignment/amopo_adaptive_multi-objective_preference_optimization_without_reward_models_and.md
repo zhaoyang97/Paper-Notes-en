@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e9ae0abdb31c085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/amopo_adaptive_multi-objective_preference_optimization_without_reward_models_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/amopo_adaptive_multi-objective_preference_optimization_without_reward_models_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMoPO: Adaptive Multi-objective Preference Optimization without Reward Models and Reference Models
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2506.07165](https://arxiv.org/abs/2506.07165)  
 **Code**: [https://github.com/Javkonline/AMoPO](https://github.com/Javkonline/AMoPO)  
 **Area**: LLM Alignment  
-**Keywords**: Multi-objective preference alignment, adaptive weights, Gaussian distribution, reward-model-free, preference optimization
+**Keywords**: Multi-objective preference alignment, adaptive weights, Gaussian distribution, reward-model-free, preference optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/amopo_adaptive_multi-objective_preference_optimization_without_reward_models_and/](https://en.papernotes.org/ACL2025/llm_alignment/amopo_adaptive_multi-objective_preference_optimization_without_reward_models_and/)  
 
 ## TL;DR
 

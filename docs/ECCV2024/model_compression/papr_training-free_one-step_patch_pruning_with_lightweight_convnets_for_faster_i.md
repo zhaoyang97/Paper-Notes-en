@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2862d03eafe6299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.16020](https://arxiv.org/abs/2403.16020)  
 **Code**: [GitHub](https://github.com/tanvir-utexas/PaPr)  
 **Area**: Model Compression  
-**Keywords**: Patch Pruning, Vision Transformer, ConvNet, Token Reduction, Inference Acceleration
+**Keywords**: Patch Pruning, Vision Transformer, ConvNet, Token Reduction, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/](https://en.papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/)  
 
 ## TL;DR
 

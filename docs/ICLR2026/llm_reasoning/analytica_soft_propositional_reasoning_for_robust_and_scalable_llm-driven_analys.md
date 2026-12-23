@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ac90f83e98248ed0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analytica: Soft Propositional Reasoning for Robust and Scalable LLM-Driven Analysis
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ac90f83e98248ed0
 **Code**: [https://github.com/chengjunyan1/analytica](https://github.com/chengjunyan1/analytica)  
 **Area**: LLM Reasoning / Agent Architecture / Neuro-symbolic Systems  
 **Keywords**: soft propositional reasoning, bias-variance decomposition, divide-and-conquer agent, forecasting, linear synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/](https://en.papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/)  
 
 ## TL;DR
 The framework reformulates complex analysis as an estimation of "soft truth values" for propositions, using bias-variance decomposition as a design principle. By combining a divide-and-conquer tree to reduce bias and linear synthesis rules to reduce variance, it achieves Analytica—a verifiable, scalable, and noise-resistant LLM-driven prediction agent architecture.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 4ecdb9ff9b76ae3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Private and Stable Test-Time Adaptation with Differential Privacy
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 4ecdb9ff9b76ae3e
 **Code**: None  
 **Area**: AI Security / Differential Privacy / Test-Time Adaptation  
 **Keywords**: Test-Time Adaptation, Differential Privacy, DP-SGD, Per-Sample Clipping, ImageNet-C  
+**Web**: [https://en.papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/](https://en.papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/)  
 
 ## TL;DR
 This paper is the first to point out that Test-Time Adaptation (TTA) leads to leakage of test data privacy. It systematically transforms five mainstream TTA methods (Tent, EATA, SAR, DeYO, and COME) into differentially private (DP) versions using per-sample gradient clipping and Gaussian noise. On ImageNet-C, it provides provable $(\epsilon, \delta)$-DP guarantees and unexpectedly finds that "clipping itself" improves TTA accuracy by $0.1\%$–$4.1\%$.

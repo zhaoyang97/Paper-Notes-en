@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05d2feadf59c7638
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/musical_score_understanding_benchmark_evaluating_large_language_models39_compreh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/musical_score_understanding_benchmark_evaluating_large_language_models39_compreh/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSU-Bench: Musical Score Understanding Benchmark
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.20697](https://arxiv.org/abs/2511.20697)  
 **Code**: [https://github.com/Congren-Dai/MSU-Bench](https://github.com/Congren-Dai/MSU-Bench)  
 **Area**: Multimodal / Music Understanding  
-**Keywords**: Score understanding, Music Information Retrieval, ABC notation, Multimodal benchmark, Hallucination
+**Keywords**: Score understanding, Music Information Retrieval, ABC notation, Multimodal benchmark, Hallucination  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/musical_score_understanding_benchmark_evaluating_large_language_models39_compreh/](https://en.papernotes.org/ACL2026/audio_speech/musical_score_understanding_benchmark_evaluating_large_language_models39_compreh/)  
 
 ## TL;DR
 

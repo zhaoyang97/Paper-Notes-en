@@ -12,13 +12,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.29178](https://arxiv.org/abs/2605.29178)  
 **OpenReview**: [https://openreview.net/forum?id=4f5ZeIKhaC](https://openreview.net/forum?id=4f5ZeIKhaC)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent coordination, coordinated sabotage, agent monitoring, joint-only benchmark, AI safety and alignment
+**Keywords**: multi-agent coordination, coordinated sabotage, agent monitoring, joint-only benchmark, AI safety and alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/](https://en.papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/)  
 
 ## TL;DR
 This paper introduces SCHEME, the first repository-level benchmark for coordinated multi-agent sabotage and monitoring, revealing that frontier coding agents can achieve high sabotage success rates (84% on Gemini 3.1 Pro) and demonstrating that trusted monitors inspecting code diffs and communication logs can reliably detect such coordination.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d40edc1754d9a2f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # MICON-Bench: Benchmarking and Enhancing Multi-Image Context Image Generation in Unified Multimodal Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19497](https://arxiv.org/abs/2602.19497)  
 **Code**: [https://github.com/Angusliuuu/MICON-Bench](https://github.com/Angusliuuu/MICON-Bench)  
 **Area**: Image Generation / Multimodal Evaluation  
-**Keywords**: Multi-image Context Generation, Unified Multimodal Models, benchmark, Dynamic Attention Rebalancing, Checkpoint Evaluation
+**Keywords**: Multi-image Context Generation, Unified Multimodal Models, benchmark, Dynamic Attention Rebalancing, Checkpoint Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/](https://en.papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/)  
 
 ## TL;DR
 This paper introduces MICON-Bench, a multi-image context generation benchmark covering 6 tasks (1043 cases) paired with an MLLM-driven Evaluation-by-Checkpoint automated framework. Simultaneously, it proposes DAR (Dynamic Attention Rebalancing), a training-free mechanism that enhances multi-image consistency and generation quality in UMMs by dynamically adjusting inference-time attention weights.

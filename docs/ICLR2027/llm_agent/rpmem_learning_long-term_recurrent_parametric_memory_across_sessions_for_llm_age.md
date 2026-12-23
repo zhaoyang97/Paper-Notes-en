@@ -14,6 +14,9 @@ content_hash: d793486ba5a98a6e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/) for clean math rendering, diagrams, and cross-venue search.
+
 # RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=AULx4qdRPs](https://openreview.net/forum?id=AULx4qdRPs)  
 **Code**: [https://github.com/Quark-Medical/rpmem/tree/main](https://github.com/Quark-Medical/rpmem/tree/main)  
 **Area**: LLM Agent  
-**Keywords**: parametric memory, long-term memory, cross-session consolidation, recurrent gating, lifecycle independence
+**Keywords**: parametric memory, long-term memory, cross-session consolidation, recurrent gating, lifecycle independence  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/](https://en.papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/)  
 
 ## TL;DR
 RPMem compiles each interaction session in a single forward pass into a fixed-shape, model-independent latent memory, integrates it across sessions via a task-trained recurrent gate, and decodes the consolidated state into LoRA adapters for a frozen backbone—achieving 85.52% on PERMA with Qwen3-8B (+5.32 pp over Metis-9B and +12.98 pp over Full Context) while enabling memory reuse across backbone replacements.

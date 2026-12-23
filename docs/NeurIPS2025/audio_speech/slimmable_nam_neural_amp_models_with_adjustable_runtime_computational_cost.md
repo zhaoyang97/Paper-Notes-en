@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48102576fc5e4806
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/slimmable_nam_neural_amp_models_with_adjustable_runtime_computational_cost/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/slimmable_nam_neural_amp_models_with_adjustable_runtime_computational_cost/) for clean math rendering, diagrams, and cross-venue search.
+
 # Slimmable NAM: Neural Amp Models with Adjustable Runtime Computational Cost
 
 **Conference**: NeurIPS 2025 (AI for Music Workshop)
 **arXiv**: [2511.07470](https://arxiv.org/abs/2511.07470)  
 **Code**: [Available](https://github.com/sdatkinson/neural-amp-modeler)  
 **Area**: Audio Processing / Neural Network Compression
-**Keywords**: Neural Amp Modeling, Slimmable Networks, WaveNet, Audio Effects, Real-time Inference
+**Keywords**: Neural Amp Modeling, Slimmable Networks, WaveNet, Audio Effects, Real-time Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/slimmable_nam_neural_amp_models_with_adjustable_runtime_computational_cost/](https://en.papernotes.org/NeurIPS2025/audio_speech/slimmable_nam_neural_amp_models_with_adjustable_runtime_computational_cost/)  
 
 ## TL;DR
 

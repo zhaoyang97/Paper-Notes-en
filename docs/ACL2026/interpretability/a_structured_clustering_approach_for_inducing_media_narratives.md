@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acea1626881ee117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Structured Clustering Approach for Inducing Media Narratives
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10368](https://arxiv.org/abs/2604.10368)  
 **Code**: Yes (mentioned in paper)  
 **Area**: Interpretability  
-**Keywords**: Media narratives, structured clustering, causal event chains, role analysis, framing theory
+**Keywords**: Media narratives, structured clustering, causal event chains, role analysis, framing theory  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/](https://en.papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/)  
 
 ## TL;DR
 The paper proposes a framework to automatically induce media narrative patterns from large-scale news corpora. By jointly modeling causal event chains and role information (Hero/Threat/Victim), it utilizes a role-constrained clustering algorithm to organize narrative chains into semantically coherent patterns. It generates interpretable narrative patterns consistent with framing theory in the domains of immigration and gun control.

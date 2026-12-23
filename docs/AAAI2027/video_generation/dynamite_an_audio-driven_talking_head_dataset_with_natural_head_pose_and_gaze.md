@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: 94822065e10f9256
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/) for clean math rendering, diagrams, and cross-venue search.
+
 # DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze
 
 **Conference**: AAAI 2027  
 **arXiv**: [2612.07516](https://arxiv.org/abs/2612.07516)  
 **Area**: Video Generation  
 **Keywords**: audio-driven talking heads, natural conversation, multiview dataset, gaze direction, pose-invariant evaluation  
+**Web**: [https://en.papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/](https://en.papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 750acd4e550df829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/temporal_score_analysis_for_understanding_and_correcting_diffusion_artifacts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/temporal_score_analysis_for_understanding_and_correcting_diffusion_artifacts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Score Analysis for Understanding and Correcting Diffusion Artifacts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16218](https://arxiv.org/abs/2503.16218)  
 **Code**: [Project Page](https://YuCao16.github.io/ASCED)  
 **Area**: Image Generation / Others  
-**Keywords**: Diffusion Model Artifacts, Score Dynamics, Unsupervised Detection, Online Correction, Generation Quality
+**Keywords**: Diffusion Model Artifacts, Score Dynamics, Unsupervised Detection, Online Correction, Generation Quality  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/temporal_score_analysis_for_understanding_and_correcting_diffusion_artifacts/](https://en.papernotes.org/CVPR2025/image_generation/temporal_score_analysis_for_understanding_and_correcting_diffusion_artifacts/)  
 
 ## TL;DR
 

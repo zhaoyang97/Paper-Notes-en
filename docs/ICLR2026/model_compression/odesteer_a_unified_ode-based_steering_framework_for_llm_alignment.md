@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2a3c6458b0d2648
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODESteer: A Unified ODE-Based Steering Framework for LLM Alignment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17560](https://arxiv.org/abs/2602.17560)  
 **Code**: [Project Page](https://odesteer.github.io)  
 **Area**: Model Compression  
-**Keywords**: Activation Steering, ODE, Barrier Function, Control Theory, Inference-time Alignment
+**Keywords**: Activation Steering, ODE, Barrier Function, Control Theory, Inference-time Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/](https://en.papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/)  
 
 ## TL;DR
 

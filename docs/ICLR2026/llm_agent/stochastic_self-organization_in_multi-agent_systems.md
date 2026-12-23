@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e85995ef614a3954
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/stochastic_self-organization_in_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/stochastic_self-organization_in_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Self-Organization in Multi-Agent Systems
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00685](https://arxiv.org/abs/2510.00685)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: multi-agent systems, self-organization, Shapley value, communication graph, DAG, LLM collaboration
+**Keywords**: multi-agent systems, self-organization, Shapley value, communication graph, DAG, LLM collaboration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/stochastic_self-organization_in_multi-agent_systems/](https://en.papernotes.org/ICLR2026/llm_agent/stochastic_self-organization_in_multi-agent_systems/)  
 
 ## TL;DR
 

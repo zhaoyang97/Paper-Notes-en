@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b22fe79f55a7e83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDP: Multidimensional Vision Model Pruning with Latency Constraint
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02168](https://arxiv.org/abs/2504.02168)  
 **Code**: None (Paper mentions it will be open-sourced after acceptance)  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, Latency Constraint, Mixed Integer Non-Linear Programming, Multidimensional Pruning, Hardware-Aware
+**Keywords**: Structured Pruning, Latency Constraint, Mixed Integer Non-Linear Programming, Multidimensional Pruning, Hardware-Aware  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/](https://en.papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/)  
 
 ## TL;DR
 MDP proposes a multidimensional pruning paradigm that models structured pruning at different granularities (such as channels, attention heads, Q/K/V, embedding dimensions, and entire blocks) as a Mixed Integer Non-Linear Programming (MINLP) problem. It jointly solves for the globally optimal pruning structure under strict latency constraints, significantly outperforming existing methods at high pruning ratios.

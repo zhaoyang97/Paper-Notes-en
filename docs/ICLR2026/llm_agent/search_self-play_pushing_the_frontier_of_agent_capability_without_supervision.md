@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d797bdd1c227073
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/search_self-play_pushing_the_frontier_of_agent_capability_without_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/search_self-play_pushing_the_frontier_of_agent_capability_without_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Search Self-Play: Pushing the Frontier of Agent Capability without Supervision
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZmGirmNJqE](https://openreview.net/forum?id=ZmGirmNJqE)  
 **Code**: https://github.com/Qwen2-5-Applications/SSP  
 **Area**: Agent / Reinforcement Learning / Deep Search  
-**Keywords**: Self-Play, Deep Search Agent, RLVR, RAG Verification, Unsupervised Training
+**Keywords**: Self-Play, Deep Search Agent, RLVR, RAG Verification, Unsupervised Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/search_self-play_pushing_the_frontier_of_agent_capability_without_supervision/](https://en.papernotes.org/ICLR2026/llm_agent/search_self-play_pushing_the_frontier_of_agent_capability_without_supervision/)  
 
 ## TL;DR
 The same LLM plays both "proposer" and "solver" roles in a self-play framework for deep search tasks: the proposer generates increasingly difficult search queries with verifiable answers, while the solver attempts to answer them. RAG-based reverse verification using the proposer's retrieved pages ensures the validity of the questions. This end-to-end process requires no human annotation and significantly improves search agent performance across seven QA benchmarks (averaging +26.4 points for Qwen2.5-7B-Base).

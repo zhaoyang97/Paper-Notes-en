@@ -14,12 +14,16 @@ tags:
 content_hash: e140c3d558e5be52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ContractBench: Can LLM Agents Preserve Observation Contracts?
 
 **Conference**: NeurIPS 2026 Evaluations & Datasets  
 **arXiv**: [2605.17281](https://arxiv.org/abs/2605.17281)  
 **Area**: LLM Agent  
 **Keywords**: observation contracts, temporal validity, byte-level integrity, tool use, programmatic evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/](https://en.papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/)  
 
 ## TL;DR
 

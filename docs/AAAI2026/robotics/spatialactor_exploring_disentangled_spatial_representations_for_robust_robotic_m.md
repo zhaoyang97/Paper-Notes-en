@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 293dc80ef181de5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/spatialactor_exploring_disentangled_spatial_representations_for_robust_robotic_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/spatialactor_exploring_disentangled_spatial_representations_for_robust_robotic_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialActor: Exploring Disentangled Spatial Representations for Robust Robotic Manipulation
 
 **Conference**: AAAI 2026 Oral  
@@ -22,7 +25,8 @@ content_hash: 293dc80ef181de5d
 **Authors**: Hao Shi, Bin Xie, Yingfei Liu, Yang Yue, Tiancai Wang, Haoqiang Fan, Xiangyu Zhang, Gao Huang
 **Code**: [GitHub](https://github.com/shihao1895/SpatialActor)  
 **Area**: Robotic Manipulation / Spatial Representation Learning
-**Keywords**: Semantic-geometric disentanglement, depth estimation prior, spatial Transformer, robust manipulation, RLBench
+**Keywords**: Semantic-geometric disentanglement, depth estimation prior, spatial Transformer, robust manipulation, RLBench  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/spatialactor_exploring_disentangled_spatial_representations_for_robust_robotic_m/](https://en.papernotes.org/AAAI2026/robotics/spatialactor_exploring_disentangled_spatial_representations_for_robust_robotic_m/)  
 
 ## TL;DR
 

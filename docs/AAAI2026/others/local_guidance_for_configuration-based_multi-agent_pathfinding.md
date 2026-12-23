@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1623f2d903a58f71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/local_guidance_for_configuration-based_multi-agent_pathfinding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/local_guidance_for_configuration-based_multi-agent_pathfinding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Guidance for Configuration-Based Multi-Agent Pathfinding
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.19072](https://arxiv.org/abs/2510.19072)  
 **Code**: [https://github.com/allegorywrite/lg_lacam](https://github.com/allegorywrite/lg_lacam)  
 **Area**: Other
-**Keywords**: MAPF, Local Guidance, LaCAM, Congestion Mitigation, Space-Time Search
+**Keywords**: MAPF, Local Guidance, LaCAM, Congestion Mitigation, Space-Time Search  
+**Web**: [https://en.papernotes.org/AAAI2026/others/local_guidance_for_configuration-based_multi-agent_pathfinding/](https://en.papernotes.org/AAAI2026/others/local_guidance_for_configuration-based_multi-agent_pathfinding/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af162f11aa37281a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebWeaver: Structuring Web-Scale Evidence with Dynamic Outlines for Open-Ended Deep Research
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview / ICLR 2026 conference paper]  
 **Code**: https://github.com/Alibaba-NLP/DeepResearch (Yes)  
 **Area**: Agent / Deep Research / LLM Retrieval-Augmented Generation  
-**Keywords**: Open-Ended Deep Research, Dual-Agent, Dynamic Outline, Memory Bank, Citation Anchoring
+**Keywords**: Open-Ended Deep Research, Dual-Agent, Dynamic Outline, Memory Bank, Citation Anchoring  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/](https://en.papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/)  
 
 ## TL;DR
 WebWeaver utilizes a "Planner + Writer" dual-agent system to simulate the human research process: the Planner iteratively optimizes a cited outline during searching, while the Writer performs "evidence retrieval-writing-pruning" section by section. It achieves SOTA on DeepResearch Bench, DeepConsult, and DeepResearchGym, with a citation accuracy of up to 92%.

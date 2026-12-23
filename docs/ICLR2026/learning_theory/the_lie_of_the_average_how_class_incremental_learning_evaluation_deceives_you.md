@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 931a33df7b77e1b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 931a33df7b77e1b0
 **Code**: https://github.com/AIGNLAI/EDGE  
 **Area**: Learning Theory / Continual Learning Evaluation  
 **Keywords**: Class-Incremental Learning, Evaluation Protocols, Extreme Sequences, Inter-task Similarity, Performance Distribution Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/](https://en.papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/)  
 
 ## TL;DR
 This paper points out that the common "randomly sample 3-5 class sequences and report mean/variance" evaluation method in Class-Incremental Learning (CIL) systematically overestimates the mean and severely underestimates the variance, fundamentally missing extreme sequences. The authors theoretically prove the infeasibility of random sampling and propose the EDGE protocol—utilizing CLIP text encoders to calculate inter-class semantic similarity and constructing "Hardest/Easiest/Median" extreme sequences to approximate the true performance distribution, thereby providing more reliable model selection and robustness assessment.

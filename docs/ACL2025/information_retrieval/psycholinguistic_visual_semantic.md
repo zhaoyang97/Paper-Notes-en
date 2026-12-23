@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 805cb806c5f1cd1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/psycholinguistic_visual_semantic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/psycholinguistic_visual_semantic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Visual-Semantic Psycholinguistic Properties from the Distributional Structure of Text Embedding Space
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 805cb806c5f1cd1f
 - **Code**: [https://github.com/Artificial-Memory-Lab/imageability](https://github.com/Artificial-Memory-Lab/imageability)
 - **Area**: Information Retrieval / Psycholinguistics
 - **Keywords**: Imageability, Concreteness, Text Embedding, Neighborhood Stability, Unsupervised, Psycholinguistics
+- **Web**: [https://en.papernotes.org/ACL2025/information_retrieval/psycholinguistic_visual_semantic/](https://en.papernotes.org/ACL2025/information_retrieval/psycholinguistic_visual_semantic/)
 
 ## TL;DR
 

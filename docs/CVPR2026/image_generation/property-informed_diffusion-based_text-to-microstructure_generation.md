@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d88d9f6d6fc78cfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Property-Informed Diffusion-Based Text-to-Microstructure Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d88d9f6d6fc78cfc
 **Code**: https://github.com/hongsong-wang/PropDiff-TMG  
 **Area**: Diffusion Models  
 **Keywords**: Text-to-microstructure generation, Metamaterial inverse design, Self-conditioned diffusion, Cross-modal alignment, Test-time reward guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/](https://en.papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/)  
 
 ## TL;DR
 PropDiff-TMG utilizes a self-conditioned 3D diffusion model to directly generate 3D metamaterial microstructures from natural language descriptions (augmented with physical quantities such as Young's modulus, anisotropy, and volume fraction). A dual-alignment mechanism—comprising "contrastive alignment during training + reward-guided alignment during testing"—ensures the generated structures are both semantically consistent and physically feasible. On the Geometries 2000 dataset, it reduces FID from 72.08 to 70.81, improves CLIP score from 0.56 to 0.69, and decreases CD from 0.093 to 0.040.

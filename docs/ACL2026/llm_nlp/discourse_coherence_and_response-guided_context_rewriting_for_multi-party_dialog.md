@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88da1b80ebe76c95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discourse Coherence and Response-Guided Context Rewriting for Multi-Party Dialogue Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06784](https://arxiv.org/abs/2604.06784)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Multi-party dialogue, context rewriting, discourse coherence, preference learning, dynamic self-evolution
+**Keywords**: Multi-party dialogue, context rewriting, discourse coherence, preference learning, dynamic self-evolution  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/](https://en.papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/)  
 
 ## TL;DR
 

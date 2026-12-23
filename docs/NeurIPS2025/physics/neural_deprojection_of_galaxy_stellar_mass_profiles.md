@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79b7cadad9623715
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/neural_deprojection_of_galaxy_stellar_mass_profiles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/neural_deprojection_of_galaxy_stellar_mass_profiles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Deprojection of Galaxy Stellar Mass Profiles
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20746](https://arxiv.org/abs/2511.20746)  
 **Code**: None  
 **Area**: Physics / Astronomy
-**Keywords**: galaxy mass distribution, deprojection, deep learning, conditional flow matching, astronomical data
+**Keywords**: galaxy mass distribution, deprojection, deep learning, conditional flow matching, astronomical data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/neural_deprojection_of_galaxy_stellar_mass_profiles/](https://en.papernotes.org/NeurIPS2025/physics/neural_deprojection_of_galaxy_stellar_mass_profiles/)  
 
 ## TL;DR
 

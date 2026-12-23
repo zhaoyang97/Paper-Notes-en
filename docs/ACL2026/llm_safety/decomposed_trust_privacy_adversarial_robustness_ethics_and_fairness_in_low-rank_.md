@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3f11501dc020fcbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposed Trust: Privacy, Adversarial Robustness, Ethics, and Fairness in Low-Rank LLMs
 
 **Conference**: ACL 2026 (Findings)  
 **arXiv**: [2511.22099](https://arxiv.org/abs/2511.22099)  
 **Code**: TBD  
 **Area**: LLM Safety / Model Compression / Trustworthy AI  
-**Keywords**: Low-rank decomposition, PII leakage, Adversarial robustness, Ethics alignment, Fairness, Layer attribution
+**Keywords**: Low-rank decomposition, PII leakage, Adversarial robustness, Ethics alignment, Fairness, Layer attribution  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/](https://en.papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/)  
 
 ## TL;DR
 This study provides the first systematic evaluation of the impact of **low-rank decomposition (SVD/FWSVD/BASEL)** on LLM trustworthiness. It identifies an asymmetric trade-off: "training data privacy ↑, adversarial robustness ↑, PII protection ↓, ethics alignment ↓, fairness ↓." Using gradient attribution, the study localizes adversarial vulnerability to the `embed_tokens` and `down_proj` sub-layers.

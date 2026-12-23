@@ -13,13 +13,17 @@ tags:
   - "Asynchronous Streaming Inference"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicVLA: A Vision-Language-Action Model for Dynamic Object Manipulation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.22153](https://arxiv.org/abs/2601.22153)  
 **Code**: [https://haozhexie.com/project/dynamic-vla](https://haozhexie.com/project/dynamic-vla)  
 **Area**: Robotics  
-**Keywords**: Embodied AI, Vision-Language-Action Models, Dynamic Object Manipulation, Latency-Aware Control, Asynchronous Streaming Inference
+**Keywords**: Embodied AI, Vision-Language-Action Models, Dynamic Object Manipulation, Latency-Aware Control, Asynchronous Streaming Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/](https://en.papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/)  
 
 ## TL;DR
 To resolve the latency-induced perception–execution mismatch in dynamic manipulation where moving object states evolve during inference, DynamicVLA introduces a compact 0.4B architecture paired with continuous non-blocking inference and Latency-aware Action Streaming (LAAS), supported by the large-scale DOM benchmark spanning 200K synthetic and 2K teleoperation-free real-world episodes.

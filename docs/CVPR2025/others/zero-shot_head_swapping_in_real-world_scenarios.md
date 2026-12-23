@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8e782bdadfa59b83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Head Swapping in Real-World Scenarios
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00861](https://arxiv.org/abs/2503.00861)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Head Swapping, Zero-shot, Diffusion Models, Automatic Mask Generation, Hairstyle Injection
+**Keywords**: Head Swapping, Zero-shot, Diffusion Models, Automatic Mask Generation, Hairstyle Injection  
+**Web**: [https://en.papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/](https://en.papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1acbac29c078190
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrated Speculative Decoding: Frequency-Guided Candidate Selection for Efficient Inference
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.13634](https://arxiv.org/abs/2604.13634)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Speculative Decoding, False Rejections, Online Correction Memory, Semantic Consistency Gating, Training-free
+**Keywords**: Speculative Decoding, False Rejections, Online Correction Memory, Semantic Consistency Gating, Training-free  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/](https://en.papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/)  
 
 ## TL;DR
 CSD proposes a training-free enhancement framework for speculative decoding. It utilizes Online Correction Memory (OCM) to record high-frequency rejection patterns for rescuing candidates, and employs Semantic Consistency Gating (SCG) to verify candidate reliability based on probability ratios. This approach improves speculative decoding throughput by up to 2.33× while simultaneously increasing accuracy on HumanEval and MATH500.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8e798a433d37526d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/most_efficient_monarch_sparse_tuning_for_3d_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/most_efficient_monarch_sparse_tuning_for_3d_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoST: Efficient Monarch Sparse Tuning for 3D Representation Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18368](https://arxiv.org/abs/2503.18368)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: PEFT, point cloud, Monarch matrix, reparameterization, 3D representation learning, K-Rectify
+**Keywords**: PEFT, point cloud, Monarch matrix, reparameterization, 3D representation learning, K-Rectify  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/most_efficient_monarch_sparse_tuning_for_3d_representation_learning/](https://en.papernotes.org/CVPR2025/model_compression/most_efficient_monarch_sparse_tuning_for_3d_representation_learning/)  
 
 ## TL;DR
 

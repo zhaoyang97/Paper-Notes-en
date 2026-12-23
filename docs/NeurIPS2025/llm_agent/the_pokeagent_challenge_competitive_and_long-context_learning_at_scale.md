@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c56298297d9759c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/the_pokeagent_challenge_competitive_and_long-context_learning_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/the_pokeagent_challenge_competitive_and_long-context_learning_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # The PokeAgent Challenge: Competitive and Long-Context Learning at Scale
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2603.15563](https://arxiv.org/abs/2603.15563)  
 **Code**: [https://pokeagentchallenge.com](https://pokeagentchallenge.com)  
 **Area**: LLM Agent  
-**Keywords**: Game AI Benchmark, Pokémon Battling, Long-Horizon Planning, Reinforcement Learning, LLM Agent
+**Keywords**: Game AI Benchmark, Pokémon Battling, Long-Horizon Planning, Reinforcement Learning, LLM Agent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/the_pokeagent_challenge_competitive_and_long-context_learning_at_scale/](https://en.papernotes.org/NeurIPS2025/llm_agent/the_pokeagent_challenge_competitive_and_long-context_learning_at_scale/)  
 
 ## TL;DR
 

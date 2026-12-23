@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aaa9945902ec66a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEAS: DEtached value learning with Action Sequence for Scalable Offline RL
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bVTaAXeBmE](https://openreview.net/forum?id=bVTaAXeBmE)  
 **Code**: https://changyeon.site/deas (Project page, including open-source implementation)  
 **Area**: Reinforcement Learning / Offline RL / Robotics  
-**Keywords**: Offline Reinforcement Learning, Action sequence, Detached value learning, Value overestimation, VLA fine-tuning
+**Keywords**: Offline Reinforcement Learning, Action sequence, Detached value learning, Value overestimation, VLA fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/](https://en.papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/)  
 
 ## TL;DR
 DEAS treats "continuous H-step actions" as the input unit for value functions in offline RL, compressing the effective planning horizon similar to n-step TD. To avoid value overestimation caused by action space expansion, it employs IQL-style "detached value learning" (critic training is completely independent of the actor) + categorical distributional value estimation + dual discount factors to stabilize training. It significantly outperforms baselines like FQL/Q-Chunking on OGBench long-horizon tasks and can be directly integrated into large-scale VLAs such as GR00T and π0 to improve real- robot manipulation success rates.

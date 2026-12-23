@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c407dbaf14832a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/) for clean math rendering, diagrams, and cross-venue search.
+
 # OverLayBench: A Benchmark for Layout-to-Image Generation with Dense Overlaps
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.19282](https://arxiv.org/abs/2509.19282)  
 **Code**: [https://mlpc-ucsd.github.io/OverLayBench](https://mlpc-ucsd.github.io/OverLayBench)  
 **Area**: Object Detection  
-**Keywords**: Layout-to-Image, Overlapping Layouts, Amodal Mask, Diffusion Models, Benchmark Evaluation
+**Keywords**: Layout-to-Image, Overlapping Layouts, Amodal Mask, Diffusion Models, Benchmark Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/](https://en.papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/)  
 
 ## TL;DR
 OverLayBench introduces the first Layout-to-Image benchmark focused on dense overlap scenarios (4,052 samples + OverLayScore difficulty metric), revealing that SOTA methods suffer severe degradation in mIoU from 71% to 54% under complex overlaps, and proposes Amodal Mask supervision that achieves a 15.9% improvement in overlap IoU.

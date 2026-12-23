@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 157abd3eec467f66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/probing_neural_combinatorial_optimization_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/probing_neural_combinatorial_optimization_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Neural Combinatorial Optimization Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.22131](https://arxiv.org/abs/2510.22131)  
 **Code**: [GitHub](https://github.com/123zhangzq/NeurIPS2025_probing/)  
 **Area**: Optimization
-**Keywords**: Neural Combinatorial Optimization, Interpretability, Probing Analysis, Embedding Representations, Generalization
+**Keywords**: Neural Combinatorial Optimization, Interpretability, Probing Analysis, Embedding Representations, Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/probing_neural_combinatorial_optimization_models/](https://en.papernotes.org/NeurIPS2025/optimization/probing_neural_combinatorial_optimization_models/)  
 
 ## TL;DR
 

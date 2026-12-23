@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fa827539c2922d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Real-Time Super-Resolution: Benchmarking and Fine-Tuning for Streaming Content
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HIG7riDJ9N](https://openreview.net/forum?id=HIG7riDJ9N)  
 **Code**: https://github.com/EvgeneyBogatyrev/EfRLFN  
 **Area**: Image Restoration / Real-Time Super-Resolution  
-**Keywords**: Real-Time Super-Resolution, Streaming, Compression Artifacts, Lightweight Networks, Benchmark Datasets
+**Keywords**: Real-Time Super-Resolution, Streaming, Compression Artifacts, Lightweight Networks, Benchmark Datasets  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_/](https://en.papernotes.org/ICLR2026/image_restoration/exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_/)  
 
 ## TL;DR
 Addressing the compressed streaming video super-resolution scenario ignored by existing datasets, this paper constructs StreamSR, a dataset of 5200 compressed video segments collected from YouTube. It systematically evaluates 11 real-time SR models and proposes EfRLFN, a lightweight model based on RLFN featuring tanh activation, ECA attention, and composite loss. EfRLFN achieves a new quality-complexity SOTA while maintaining real-time frame rates (271 FPS).

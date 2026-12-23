@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e67c3c2e544e50ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wavelength-Embedding-guided Filter-Array Transformer for Spectral Demosaicing
 
 **Conference**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/02182.pdf)
 **Code**: None  
 **Area**: Others (Spectral Imaging/Low-level Vision)  
-**Keywords**: Spectral Demosaicing, Wavelength Embedding, Filter Array, Transformer, Multispectral Imaging
+**Keywords**: Spectral Demosaicing, Wavelength Embedding, Filter Array, Transformer, Multispectral Imaging  
+**Web**: [https://en.papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/](https://en.papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/)  
 
 ## TL;DR
 

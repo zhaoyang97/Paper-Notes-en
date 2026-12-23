@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f2dc06bf8d47445a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/curvature_enhanced_data_augmentation_for_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/curvature_enhanced_data_augmentation_for_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curvature Enhanced Data Augmentation for Regression
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.06853](https://arxiv.org/abs/2506.06853)  
 **Code**: [azencot-group/CEMS](https://github.com/azencot-group/CEMS)  
 **Area**: Others  
-**Keywords**: Data Augmentation, Regression Tasks, Manifold Learning, Curvature, Second-order Approximation
+**Keywords**: Data Augmentation, Regression Tasks, Manifold Learning, Curvature, Second-order Approximation  
+**Web**: [https://en.papernotes.org/ICML2025/others/curvature_enhanced_data_augmentation_for_regression/](https://en.papernotes.org/ICML2025/others/curvature_enhanced_data_augmentation_for_regression/)  
 
 ## TL;DR
 

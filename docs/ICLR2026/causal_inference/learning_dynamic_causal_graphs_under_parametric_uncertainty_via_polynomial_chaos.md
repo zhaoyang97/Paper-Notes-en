@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: dfecd1c888018f17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Dynamic Causal Graphs Under Parametric Uncertainty via Polynomial Chaos Expansions
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: dfecd1c888018f17
 **Code**: To be confirmed  
 **Area**: Causal Inference / Causal Discovery  
 **Keywords**: Causal Discovery, Parametric Uncertainty, Polynomial Chaos Expansion (PCE), Dynamic Causal Graphs, Industrial Processes, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos/](https://en.papernotes.org/ICLR2026/causal_inference/learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos/)  
 
 ## TL;DR
 The strength of each causal edge is upgraded from a "static weight" to a "function of operating parameters $\xi$." This function is learned using Polynomial Chaos Expansion (PCE) to discover causal structures that change dynamically with operating conditions, providing provable identifiability and convergence guarantees.

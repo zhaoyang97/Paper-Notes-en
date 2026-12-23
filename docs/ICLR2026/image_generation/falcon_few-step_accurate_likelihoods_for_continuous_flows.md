@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f1162991a6c5bce7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # FALCON: Few-step Accurate Likelihoods for Continuous Flows
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FbssShlI4N](https://openreview.net/forum?id=FbssShlI4N)  
 **Code**: [https://github.com/danyalrehman/FALCON](https://github.com/danyalrehman/FALCON)  
 **Area**: Generative Models / Flow Models / Boltzmann Generators / Molecular Sampling  
-**Keywords**: Flow Map, Boltzmann Generator, Few-step Generation, Reversibility, Importance Sampling, Likelihood Estimation
+**Keywords**: Flow Map, Boltzmann Generator, Few-step Generation, Reversibility, Importance Sampling, Likelihood Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/](https://en.papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
 
 ## TL;DR
 FALCON introduces a "cyclic reversibility" regularization to few-step flow maps, enabling both fast sampling and low-cost accurate likelihood estimation within 4–16 steps. This reduces the inference cost of continuous flow Boltzmann Generators by two orders of magnitude and outperforms current state-of-the-art discrete normalizing flows.

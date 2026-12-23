@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 230b19f08198bed0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explainable Mixture Models through Differentiable Rule Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 230b19f08198bed0
 **Code**: <https://eda.group/prj/xmm/>  
 **Area**: Explainable AI / Density Estimation  
 **Keywords**: Mixture models, explainability, differentiable rule learning, conditional density estimation, subgroup discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/](https://en.papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/)  
 
 ## TL;DR
 Each component of a mixture model is bound to a "conjunctive rule readable on descriptive features." These rules, along with mixture weights, are learned via differentiable rule learning and gradient descent. This approach accurately models multimodal distributions like GMM while directly identifying "under what conditions or for which population each peak occurs."

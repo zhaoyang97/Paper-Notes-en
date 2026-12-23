@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e185909768b5e6a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFORM: Reflected Flows for On-support Offline RL via Noise Manipulation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.05051](https://arxiv.org/abs/2602.05051)  
 **Code**: [Project Page](https://mit-realm.github.io/reform/)  
 **Area**: Reinforcement Learning  
-**Keywords**: Offline RL, Flow Matching, Support Constraints, Reflected Flows, OOD Issues
+**Keywords**: Offline RL, Flow Matching, Support Constraints, Reflected Flows, OOD Issues  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f15773952c35d675
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Hessian Spectral Filtering for Robust Intrinsic Dimension Estimation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01221](https://arxiv.org/abs/2605.01221)  
 **Code**: None  
 **Area**: Diffusion Models / Manifold Learning / Intrinsic Dimension Estimation  
-**Keywords**: Local Intrinsic Dimension, Hessian Spectral Filtering, Diffusion Models, Stochastic Lanczos Quadrature, Memorization Detection
+**Keywords**: Local Intrinsic Dimension, Hessian Spectral Filtering, Diffusion Models, Stochastic Lanczos Quadrature, Memorization Detection  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/](https://en.papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/)  
 
 ## TL;DR
 This paper proposes LHSD, which applies a Hill-type spectral filter to the log-density Hessian of a score model to retain only near-zero eigenvalues for counting tangent space dimensions. By leveraging Stochastic Lanczos Quadrature, it reduces the computational cost from $\mathcal{O}(D^3)$ to $\mathcal{O}(D)$, enabling stable estimation of Local Intrinsic Dimension (LID) in 3072-dimensional image spaces and diagnosing training sample memorization in diffusion models.

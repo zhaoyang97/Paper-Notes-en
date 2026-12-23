@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2c85a1499dc7a331
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Preconditioners Trigger Loss Spikes in Adam
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2c85a1499dc7a331
 **Code**: None  
 **Area**: Optimization / Adam Training Stability  
 **Keywords**: Adam Optimizer, loss spike, preconditioned Hessian, second-moment estimation, training stability  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/](https://en.papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/)  
 
 ## TL;DR
 This paper attributes loss spikes in Adam training to the lag-induced decoupling between the second-moment preconditioner and the current squared gradients, and explains as well as predicts spike occurrences using the curvature of the preconditioned Hessian in the gradient direction.

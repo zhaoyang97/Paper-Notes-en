@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ad30a45e220bfb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/leprec_reasoning_as_classification_over_structured_factors_for_assessing_relevan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/leprec_reasoning_as_classification_over_structured_factors_for_assessing_relevan/) for clean math rendering, diagrams, and cross-venue search.
+
 # LePREC: Reasoning as Classification over Structured Factors for Assessing Relevance of Legal Issues
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19464](https://arxiv.org/abs/2604.19464)  
 **Code**: None  
 **Area**: Legal NLP / Explainability  
-**Keywords**: Legal Issue Relevance Assessment, Neuro-symbolic Reasoning, Feature Selection, Legal AI, Structured Factor Classification
+**Keywords**: Legal Issue Relevance Assessment, Neuro-symbolic Reasoning, Feature Selection, Legal AI, Structured Factor Classification  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/leprec_reasoning_as_classification_over_structured_factors_for_assessing_relevan/](https://en.papernotes.org/ACL2026/llm_reasoning/leprec_reasoning_as_classification_over_structured_factors_for_assessing_relevan/)  
 
 ## TL;DR
 

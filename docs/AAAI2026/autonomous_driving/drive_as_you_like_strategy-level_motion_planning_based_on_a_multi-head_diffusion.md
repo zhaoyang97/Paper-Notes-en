@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f334d19c25d2812e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/drive_as_you_like_strategy-level_motion_planning_based_on_a_multi-head_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/drive_as_you_like_strategy-level_motion_planning_based_on_a_multi-head_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drive As You Like: Strategy-Level Motion Planning Based on A Multi-Head Diffusion Model
 
 **Conference**: AAAI2026  
 **arXiv**: [2508.16947](https://arxiv.org/abs/2508.16947)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving  
-**Keywords**: autonomous driving, diffusion model, GRPO, Motion Planning, Driving Preferences
+**Keywords**: autonomous driving, diffusion model, GRPO, Motion Planning, Driving Preferences  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/drive_as_you_like_strategy-level_motion_planning_based_on_a_multi-head_diffusion/](https://en.papernotes.org/AAAI2026/autonomous_driving/drive_as_you_like_strategy-level_motion_planning_based_on_a_multi-head_diffusion/)  
 
 ## TL;DR
 

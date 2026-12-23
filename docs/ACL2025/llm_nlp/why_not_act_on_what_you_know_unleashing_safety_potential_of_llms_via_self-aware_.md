@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bf3acc1f6ad4411
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Not Act on What You Know? Unleashing Safety Potential of LLMs via Self-Aware Guard Enhancement
 
 **Conference**: ACL2025  
 **arXiv**: [2505.12060](https://arxiv.org/abs/2505.12060)  
 **Code**: [NJUNLP/SAGE](https://github.com/NJUNLP/SAGE)  
 **Area**: LLM/NLP  
-**Keywords**: Jailbreak Defense, Safety Alignment, Discriminative-Generative Gap, Training-free, Interpretability
+**Keywords**: Jailbreak Defense, Safety Alignment, Discriminative-Generative Gap, Training-free, Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/](https://en.papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/)  
 
 ## TL;DR
 

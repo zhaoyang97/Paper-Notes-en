@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7f1f69345c9528d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7f1f69345c9528d2
 **Code**: [https://agentdataprotocol.com](https://agentdataprotocol.com)  
 **Area**: LLM Agent / Agent SFT / Data Standardization  
 **Keywords**: Agent Data Protocol, Agent Fine-tuning, Unified Data Representation, Cross-task Transfer, SWE-bench, WebArena  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/](https://en.papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/)  
 
 ## TL;DR
 The authors propose ADP, a lightweight "agent data interlingua" that unifies 13 heterogeneous agent training sets into a consistent Trajectory/Action/Observation pattern. These are then distributed to various agent frameworks for SFT, achieving an average gain of ~20% over base models and reaching or approaching SOTA on coding, browsing, and tool-use tasks.

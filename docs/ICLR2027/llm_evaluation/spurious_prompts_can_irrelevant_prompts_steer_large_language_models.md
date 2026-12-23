@@ -14,13 +14,17 @@ content_hash: f180f2fcd38de306
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spurious Prompts: Can Irrelevant Prompts Steer Large Language Models?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.29678](https://arxiv.org/abs/2605.29678)  
 **Code**: [https://github.com/Batorskq/spurious](https://github.com/Batorskq/spurious)  
 **Area**: LLM Evaluation  
-**Keywords**: spurious prompts, prompt sensitivity, black-box evolutionary search, behavioral steering, LLM evaluation
+**Keywords**: spurious prompts, prompt sensitivity, black-box evolutionary search, behavioral steering, LLM evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models/](https://en.papernotes.org/ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models/)  
 
 ## TL;DR
 This paper introduces *spurious prompts* and a fully black-box evolutionary search procedure, demonstrating that natural-language system prompts semantically unrelated to the target task can match or outperform Zero-Shot CoT and PromptWizard across reasoning and QA benchmarks (reaching 73.24% average accuracy on Qwen3.5-27B vs. 67.99% for PromptWizard) while also stealthily steering models toward wrong answers, Option A bias, or numeric output constraints without explicit instructions.

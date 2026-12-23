@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed4639436e09086a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond RAG vs. Long-Context: Learning Distraction-Aware Retrieval for Efficient Knowledge Grounding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21865](https://arxiv.org/abs/2509.21865)  
 **Code**: [https://github.com/ku-dmlab/LDAR](https://github.com/ku-dmlab/LDAR)  
 **Area**: LLM Inference / RAG / Information Retrieval  
-**Keywords**: RAG, Long-Context, Distraction-Aware Retrieval, Adaptive Passage Selection, Knowledge-Intensive QA
+**Keywords**: RAG, Long-Context, Distraction-Aware Retrieval, Adaptive Passage Selection, Knowledge-Intensive QA  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/)  
 
 ## TL;DR
 This paper proposes LDAR (Learning Distraction-Aware Retrieval), a lightweight adaptive retriever that learns to select a continuous band of passages based on query-passage similarity distributions. By balancing information coverage against the impact of distracting passages, it outperforms long-context methods using approximately half the token budget.

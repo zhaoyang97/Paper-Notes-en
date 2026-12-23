@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0749b083bc36ef24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Judge Q: Trainable Queries for Optimized Information Retention in KV Cache Eviction
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.10798](https://arxiv.org/abs/2509.10798)  
 **Code**: [GitHub](https://github.com/Mambaaaaaaaaa/Judge-Q)  
 **Area**: LLM Efficiency / KV Cache Compression
-**Keywords**: KV Cache Pruning, Trainable Soft Tokens, Attention Distillation, Long-context Inference, Global Information Retention
+**Keywords**: KV Cache Pruning, Trainable Soft Tokens, Attention Distillation, Long-context Inference, Global Information Retention  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/](https://en.papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/)  
 
 ## TL;DR
 This paper proposes Judge Q, which introduces trainable soft tokens into the model vocabulary and trains their attention patterns to align with those of actual decoding tokens, enabling them to replace local-window queries for evaluating KV cache importance during the prefill stage. This approach better preserves global information, achieving ~1-point improvement on LongBench and 3+ points on RULER.

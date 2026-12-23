@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81c2988b61806671
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Domain Generalization for Image Super-Resolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jBuMH3DOPQ](https://openreview.net/forum?id=jBuMH3DOPQ)  
 **Code**: https://github.com/ZaizuoTang/MC-TTDG  
 **Area**: Image Super-Resolution / Test-Time Domain Generalization / Low-Level Vision  
-**Keywords**: Test-Time Domain Generalization, Image Super-Resolution, Multi-Codebook, Pixel-Level Feature Migration, Voting Selection
+**Keywords**: Test-Time Domain Generalization, Image Super-Resolution, Multi-Codebook, Pixel-Level Feature Migration, Voting Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/](https://en.papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/)  
 
 ## TL;DR
 For pixel-level tasks like Super-Resolution (SR), this paper proposes MC-TTDG: training a set of "domain-invariant codebooks + multiple domain-specific codebooks" on the source domain. During testing, target domain features are migrated via pixel-wise nearest neighbor codeword replacement to achieve fine-grained transfer, and a voting strategy selects the most suitable domain-specific codebook. This significantly improves cross-domain performance without requiring fine-tuning on the target domain.

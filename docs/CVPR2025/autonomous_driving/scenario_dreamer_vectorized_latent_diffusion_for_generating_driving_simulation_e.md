@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b263a2d1af0abd13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/scenario_dreamer_vectorized_latent_diffusion_for_generating_driving_simulation_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/scenario_dreamer_vectorized_latent_diffusion_for_generating_driving_simulation_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scenario Dreamer: Vectorized Latent Diffusion for Generating Driving Simulation Environments
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22496](https://arxiv.org/abs/2503.22496)  
 **Code**: [https://princeton-computational-imaging.github.io/scenario-dreamer](https://princeton-computational-imaging.github.io/scenario-dreamer)  
 **Area**: Autonomous Driving / Scenario Generation  
-**Keywords**: Driving Simulation, Vectorized Latent Diffusion, Scenario Generation, Closed-Loop Behavior Simulation, CtRL-Sim
+**Keywords**: Driving Simulation, Vectorized Latent Diffusion, Scenario Generation, Closed-Loop Behavior Simulation, CtRL-Sim  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/scenario_dreamer_vectorized_latent_diffusion_for_generating_driving_simulation_e/](https://en.papernotes.org/CVPR2025/autonomous_driving/scenario_dreamer_vectorized_latent_diffusion_for_generating_driving_simulation_e/)  
 
 ## TL;DR
 

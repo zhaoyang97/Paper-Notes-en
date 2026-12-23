@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 28c812699f339234
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/finelip_extending_clips_reach_via_fine-grained_alignment_with_longer_text_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/finelip_extending_clips_reach_via_fine-grained_alignment_with_longer_text_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineLIP: Extending CLIP's Reach via Fine-Grained Alignment with Longer Text Inputs
+
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/finelip_extending_clips_reach_via_fine-grained_alignment_with_longer_text_inputs/](https://en.papernotes.org/CVPR2025/image_generation/finelip_extending_clips_reach_via_fine-grained_alignment_with_longer_text_inputs/)  
 
 ## TL;DR
 

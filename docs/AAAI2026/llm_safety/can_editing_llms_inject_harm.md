@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c0bd7d10ac54b7db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Editing LLMs Inject Harm?
 
 **Conference**: AAAI2026  
 **arXiv**: [2407.20224](https://arxiv.org/abs/2407.20224)  
 **Code**: [llm-editing/editing-attack](https://github.com/llm-editing/editing-attack)  
 **Area**: AI Safety  
-**Keywords**: knowledge editing, Editing Attack, Misinformation Injection, Bias Injection, LLM safety
+**Keywords**: knowledge editing, Editing Attack, Misinformation Injection, Bias Injection, LLM safety  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/](https://en.papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/)  
 
 ## TL;DR
 This paper reframes knowledge editing as a novel LLM security threat termed *Editing Attack*, systematically investigating the feasibility of injecting misinformation and bias into LLMs via three editing methods—ROME, FT, and ICE—and demonstrating that such attacks are both highly effective and remarkably stealthy.

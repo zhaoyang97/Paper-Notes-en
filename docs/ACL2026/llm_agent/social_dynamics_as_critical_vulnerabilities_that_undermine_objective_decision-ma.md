@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 269be0bcb40fe071
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/social_dynamics_as_critical_vulnerabilities_that_undermine_objective_decision-ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/social_dynamics_as_critical_vulnerabilities_that_undermine_objective_decision-ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Social Dynamics as Critical Vulnerabilities that Undermine Objective Decision-Making in LLM Collectives
 
 **Conference**: ACL2026  
 **arXiv**: [2604.06091](https://arxiv.org/abs/2604.06091)  
 **Code**: No public code  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, social conformity, adversarial peers, representative agents, decision robustness
+**Keywords**: Multi-agent systems, social conformity, adversarial peers, representative agents, decision robustness  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/social_dynamics_as_critical_vulnerabilities_that_undermine_objective_decision-ma/](https://en.papernotes.org/ACL2026/llm_agent/social_dynamics_as_critical_vulnerabilities_that_undermine_objective_decision-ma/)  
 
 ## TL;DR
 This paper proves that representative agents in LLM multi-agent systems are not only limited by their own reasoning capabilities but are also significantly influenced by "social dynamics"—such as the number of peers, peer capabilities, argument length, and rhetorical style—leading to incorrect decisions on tasks with objective answers.

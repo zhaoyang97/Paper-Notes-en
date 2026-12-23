@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 188fbf4cc1461de5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # TGDD: Trajectory Guided Dataset Distillation with Balanced Distribution
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.02469](https://arxiv.org/abs/2512.02469)  
 **Code**: [github.com/FlyFinley/TGDD](https://github.com/FlyFinley/TGDD)  
 **Area**: Model Compression
-**Keywords**: Dataset Distillation, Distribution Matching, Expert Trajectory, Distribution Constraint, Synthetic Data
+**Keywords**: Dataset Distillation, Distribution Matching, Expert Trajectory, Distribution Constraint, Synthetic Data  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/](https://en.papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a218a54bfbd1c496
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.05219](https://arxiv.org/abs/2606.05219)  
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Deep Linear Networks / Implicit Bias / Edge of Stability  
-**Keywords**: Multi-pathway Deep Linear Networks, Large Learning Rate, Symmetry Breaking, Edge of Stability, Sharpness
+**Keywords**: Multi-pathway Deep Linear Networks, Large Learning Rate, Symmetry Breaking, Edge of Stability, Sharpness  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/](https://en.papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/)  
 
 ## TL;DR
 Previous analyses using Gradient Flow (GF) for multi-pathway deep linear networks concluded a "winner-takes-all" phenomenon—signals concentrate on a single path, leading to symmetry breaking. This paper demonstrates that discrete Gradient Descent (GD) with large step sizes tell a different story: single-path solutions are sharp minima; distributing signals across multiple paths reduces sharpness by a factor of $H^{2/L-1}$. Consequently, oscillations at the Edge of Stability (EoS) overturn early symmetry breaking and enter a "path rebalancing" phase, ultimately favoring shared over single-path exclusive representations.

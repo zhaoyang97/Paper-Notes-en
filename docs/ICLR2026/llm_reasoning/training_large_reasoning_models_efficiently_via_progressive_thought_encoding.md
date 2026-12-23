@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b3d3e879c7ad900
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/training_large_reasoning_models_efficiently_via_progressive_thought_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/training_large_reasoning_models_efficiently_via_progressive_thought_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Large Reasoning Models Efficiently via Progressive Thought Encoding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.16839](https://arxiv.org/abs/2602.16839)  
 **Code**: No public code  
 **Area**: LLM Reasoning  
-**Keywords**: Large Reasoning Models, RL training efficiency, KV cache compression, Parameter-efficient fine-tuning, Progressive thought encoding
+**Keywords**: Large Reasoning Models, RL training efficiency, KV cache compression, Parameter-efficient fine-tuning, Progressive thought encoding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/training_large_reasoning_models_efficiently_via_progressive_thought_encoding/](https://en.papernotes.org/ICLR2026/llm_reasoning/training_large_reasoning_models_efficiently_via_progressive_thought_encoding/)  
 
 ## TL;DR
 

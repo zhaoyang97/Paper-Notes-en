@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd5981588541fbb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # $L^{2}DGS$: Low-Light Dynamic Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_L2DGS_Low-Light_Dynamic_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: https://github.com/akumar005/L2DGS  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Low-light Reconstruction, Dynamic Scenes, Self-supervised, Illumination-Reflectance Decomposition
+**Keywords**: 4D Gaussian Splatting, Low-light Reconstruction, Dynamic Scenes, Self-supervised, Illumination-Reflectance Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/)  
 
 ## TL;DR
 L2DGS is the first 4D Gaussian Splatting framework to self-supervise the reconstruction of "bright dynamic scenes" directly from low-light videos. It decomposes the color of each Gaussian into "view- and time-dependent illumination $\times$ intrinsic scene reflectance." By utilizing OCD-Net to model motion-induced time-varying illumination and a forward degradation pipeline (BAFs + BAFE-Net) to transform bright scenes back into low-light versions for self-supervision, it significantly outperforms existing methods on both synthetic and real-world low-light dynamic data.

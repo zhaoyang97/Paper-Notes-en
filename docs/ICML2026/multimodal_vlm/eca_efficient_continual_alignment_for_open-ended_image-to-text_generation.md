@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 962a19e5cb16e887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.12633](https://arxiv.org/abs/2606.12633)  
 **Code**: https://github.com/Snowball0823/ECA  
 **Area**: Multimodal VLM / Incremental Learning  
-**Keywords**: Continual Alignment, Exemplar-free Incremental Learning, Open-Ended Image-to-Text Generation, Q-Former, Fisher Information Matrix
+**Keywords**: Continual Alignment, Exemplar-free Incremental Learning, Open-Ended Image-to-Text Generation, Q-Former, Fisher Information Matrix  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/](https://en.papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/)  
 
 ## TL;DR
 ECA proposes exemplar-free incremental learning on the "alignment module" (the Q-Former in BLIP-2) of pretrained VLMs. By utilizing Mixture-of-Query to compositionally aggregate task-specific queries per image, expanding parallel adapters on-demand based on a Fisher Information Matrix criterion, and preserving prior knowledge via sparse dictionary replay, the method successfully learns new subjects without catastrophic forgetting in open-ended image-to-text generation tasks where visual topics drift over time.

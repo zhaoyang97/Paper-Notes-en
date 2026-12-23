@@ -12,6 +12,9 @@ tags:
   - "offline RL"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Gradient Guidance of Flow Policies in Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=NYzL9idgNU](https://openreview.net/forum?id=NYzL9idgNU)  
 **Code**: [https://github.com/zhouzypaul/qgf](https://github.com/zhouzypaul/qgf)  
 **Area**: Reinforcement Learning  
-**Keywords**: reinforcement learning, flow matching policies, test-time compute, critic gradient guidance, offline RL
+**Keywords**: reinforcement learning, flow matching policies, test-time compute, critic gradient guidance, offline RL  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/)  
 
 ## TL;DR
 Proposes Q-Guided Flow (QGF), an RL algorithm that guides flow policy denoising at test time using low-variance critic gradients on single-step Euler-approximated clean actions with the Jacobian truncated to the identity, completely sidestepping the training instability of actor-critic co-optimization and backpropagation through time.

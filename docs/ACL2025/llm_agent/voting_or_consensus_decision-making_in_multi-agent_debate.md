@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 97a9514ba04f6e56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/voting_or_consensus_decision-making_in_multi-agent_debate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/voting_or_consensus_decision-making_in_multi-agent_debate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Voting or Consensus? Decision-Making in Multi-Agent Debate
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 97a9514ba04f6e56
 - **Code**: [GitHub](https://github.com/lkaesberg/decision-protocols)
 - **Area**: Others
 - **Keywords**: Multi-Agent Debate, Decision Protocols, Voting, Consensus, Answer Diversity, AAD, CI
+- **Web**: [https://en.papernotes.org/ACL2025/llm_agent/voting_or_consensus_decision-making_in_multi-agent_debate/](https://en.papernotes.org/ACL2025/llm_agent/voting_or_consensus_decision-making_in_multi-agent_debate/)
 
 ## TL;DR
 

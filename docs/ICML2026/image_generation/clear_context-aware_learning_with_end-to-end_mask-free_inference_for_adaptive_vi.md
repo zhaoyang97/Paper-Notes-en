@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32b72ca177729e74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLEAR: Context-Aware Learning with End-to-End Mask-Free Inference for Adaptive Video Subtitle Removal
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2603.21901](https://arxiv.org/abs/2603.21901)  
 **Code**: https://github.com/silent-commit/CLEAR (Available)  
 **Area**: Video Generation / Video Inpainting / Subtitle Removal  
-**Keywords**: Video Subtitle Removal, Diffusion Models, LoRA, Self-Supervised Prior, Mask-Free Inference
+**Keywords**: Video Subtitle Removal, Diffusion Models, LoRA, Self-Supervised Prior, Mask-Free Inference  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/](https://en.papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/)  
 
 ## TL;DR
 This paper proposes CLEAR for video subtitle removal: a two-stage training approach (Stage I learns self-supervised subtitle prior masks using a dual encoder with orthogonal decoupling; Stage II adds LoRA and an occlusion head to the Wan2.1 video diffusion model for adaptive weighting). The inference requires no masks or text detectors. By training only 0.77% of parameters, it achieves a PSNR of 26.80 dB on a Chinese test set (+6.77 dB over the strongest baseline) and demonstrates zero-shot generalization to six languages.

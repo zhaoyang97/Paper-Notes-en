@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: da03036346c31b9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Stability and Convergence of Flow Map Training
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.20674](https://arxiv.org/abs/2610.20674)  
 **OpenReview**: [https://openreview.net/forum?id=YDa8hCw653](https://openreview.net/forum?id=YDa8hCw653)  
 **Area**: Optimization & Theory  
-**Keywords**: flow maps, MeanFlow, stop gradient, functional gradient flow, adaptive normalization
+**Keywords**: flow maps, MeanFlow, stop gradient, functional gradient flow, adaptive normalization  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/](https://en.papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/)  
 
 ## TL;DR
 This paper develops a functional optimization theory for MeanFlow and Lagrangian flow map training, proving that their stop-gradient functional gradient flows converge in closed form to the true flow map, while showing that discrete gradient descent can diverge due to unbounded differential operators and that adaptive normalization with exponent $p \ge 0.5$ (and especially $p = 1$) restores bounded updates and neighborhood convergence.

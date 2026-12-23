@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f521cbda18df4bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/when_seeing_overrides_knowing_disentangling_knowledge_conflicts_in_vision-langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/when_seeing_overrides_knowing_disentangling_knowledge_conflicts_in_vision-langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Seeing Overrides Knowing: Disentangling Knowledge Conflicts in Vision-Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2507.13868](https://arxiv.org/abs/2507.13868)  
 **Code**: https://github.com/francescortu/Seeing-Knowing  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Knowledge Conflict, Mechanistic Interpretability, Attention Heads, Visual Attribution
+**Keywords**: Vision-Language Models, Knowledge Conflict, Mechanistic Interpretability, Attention Heads, Visual Attribution  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/when_seeing_overrides_knowing_disentangling_knowledge_conflicts_in_vision-langua/](https://en.papernotes.org/ACL2026/multimodal_vlm/when_seeing_overrides_knowing_disentangling_knowledge_conflicts_in_vision-langua/)  
 
 ## TL;DR
 This paper constructs WHOOPS-AHA! to put VLM commonsense knowledge into direct conflict with counterfactual visual evidence, discovering that a small number of late-layer attention heads causally control whether the model relies on internal knowledge or visual input.

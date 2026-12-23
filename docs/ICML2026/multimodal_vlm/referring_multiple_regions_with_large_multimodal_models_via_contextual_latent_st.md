@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e28081922c4d91d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/) for clean math rendering, diagrams, and cross-venue search.
+
 # Referring Multiple Regions with Large Multimodal Models via Contextual Latent Steering
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01827](https://arxiv.org/abs/2605.01827)  
 **Code**: https://github.com/xing0047/csteer.git (Available)  
 **Area**: Multimodal VLM / Representation Editing / Visual Grounding  
-**Keywords**: Multi-region referring, latent steering, training-free, contextual vector, LMM
+**Keywords**: Multi-region referring, latent steering, training-free, contextual vector, LMM  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/](https://en.papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/)  
 
 ## TL;DR
 CSteer proposes a training-free latent steering method that constructs "contextual vectors" based on the hidden activation differences between incorrect and correct referring responses. These vectors are injected into early query layers and mid-to-late decoding layers, enabling general LMMs (e.g., Qwen3-VL, InternVL-3.5) to outperform specialized fine-tuned region LMMs on multi-region visual referring tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2549d64c6093369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anatomica: Localized Control over Geometric and Topological Properties for Anatomical Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kadry_Anatomica_Localized_Control_over_Geometric_and_Topological_Properties_for_Anatomical_CVPR_2026_paper.html)  
 **Code**: https://github.com/kkadry/Anatomica  
 **Area**: Medical Imaging / Diffusion Models  
-**Keywords**: Anatomical Structure Generation, Diffusion Guidance, Persistent Homology, Neural Field Decoder, Controllable Generation
+**Keywords**: Anatomical Structure Generation, Diffusion Guidance, Persistent Homology, Neural Field Decoder, Controllable Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/](https://en.papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/)  
 
 ## TL;DR
 Anatomica is a **training-free diffusion guidance framework** that differentiably extracts substructures from 3D multi-class anatomical segmentations using arbitrarily placed "cuboid control domains." It then measures geometric (size/shape/position/orientation) and topological (connected components/loops/voids) properties using **geometric moments** and **persistent homology**, respectively, backpropagating the deviations as potential function gradients to guide unconditional diffusion sampling. Without retraining models for each task, it achieves SOTA geometrically and topologically controllable generation across multiple anatomical systems, including the heart, aorta, vertebrae, and coronary arteries.

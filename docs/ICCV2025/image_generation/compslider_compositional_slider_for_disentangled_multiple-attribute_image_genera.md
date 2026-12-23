@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 004c2058a744e5b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/compslider_compositional_slider_for_disentangled_multiple-attribute_image_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/compslider_compositional_slider_for_disentangled_multiple-attribute_image_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompSlider: Compositional Slider for Disentangled Multiple-Attribute Image Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.01028](https://arxiv.org/abs/2509.01028)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: attribute disentanglement, slider control, text-to-image generation, conditional prior, multi-attribute manipulation
+**Keywords**: attribute disentanglement, slider control, text-to-image generation, conditional prior, multi-attribute manipulation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/compslider_compositional_slider_for_disentangled_multiple-attribute_image_genera/](https://en.papernotes.org/ICCV2025/image_generation/compslider_compositional_slider_for_disentangled_multiple-attribute_image_genera/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 843d8a5185e34bb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-Hoc Merging Is Not Enough: Many-Shot Model Merging with Loss-Gap Balancing
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.16501](https://arxiv.org/abs/2606.16501)  
 **Code**: [Project Page METIS](https://imkyungjin.github.io/METIS/)  
 **Area**: Model Compression / Model Merging / Multi-task LLM  
-**Keywords**: Model Merging, Many-shot Merging, Task Interference, Loss-gap Weighting, Consensus Masking
+**Keywords**: Model Merging, Many-shot Merging, Task Interference, Loss-gap Weighting, Consensus Masking  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/](https://en.papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/)  
 
 ## TL;DR
 This paper points out that mainstream model merging methods are "post-hoc"—merging only once after training—which is prone to information erasure caused by task interference. Instead, it proposes a **many-shot iterative merging** framework and introduces METIS. METIS uses task-level loss-gap weighting to compensate for erased tasks and a consensus mask to locate compatible updates, significantly improving multi-task capabilities while preserving single-task knowledge, particularly recovering the "worst-performing task."

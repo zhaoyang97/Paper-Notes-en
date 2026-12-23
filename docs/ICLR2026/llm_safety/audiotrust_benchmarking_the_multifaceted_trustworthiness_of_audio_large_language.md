@@ -19,13 +19,17 @@ date: 2026-05-08
 content_hash: cf097152e91644d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/audiotrust_benchmarking_the_multifaceted_trustworthiness_of_audio_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/audiotrust_benchmarking_the_multifaceted_trustworthiness_of_audio_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # AudioTrust: Benchmarking the Multifaceted Trustworthiness of Audio Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.16211](https://arxiv.org/abs/2505.16211)  
 **Code**: [GitHub](https://github.com/JusperLee/AudioTrust)  
 **Area**: AI Safety  
-**Keywords**: Audio LLM, trustworthiness, benchmark, fairness, hallucination, safety, privacy, robustness, authentication
+**Keywords**: Audio LLM, trustworthiness, benchmark, fairness, hallucination, safety, privacy, robustness, authentication  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/audiotrust_benchmarking_the_multifaceted_trustworthiness_of_audio_large_language/](https://en.papernotes.org/ICLR2026/llm_safety/audiotrust_benchmarking_the_multifaceted_trustworthiness_of_audio_large_language/)  
 
 ## TL;DR
 This paper proposes AudioTrust, the first multi-dimensional trustworthiness evaluation benchmark for Audio Large Language Models (ALLMs). It covers six dimensions: fairness, hallucination, safety, privacy, robustness, and authentication. With 26 sub-tasks and 4420+ audio samples, it systematically evaluates the trustworthiness boundaries of 14 SOTA open-source and closed-source ALLMs in high-risk audio scenarios.

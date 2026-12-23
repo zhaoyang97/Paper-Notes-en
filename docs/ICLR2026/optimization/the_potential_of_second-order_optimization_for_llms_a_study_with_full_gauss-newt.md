@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2dd2050304682ff8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Potential of Second-Order Optimization for LLMs: A Study with Full Gauss-Newton
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yxEop1S5le](https://openreview.net/forum?id=yxEop1S5le)  
 **Code**: https://github.com/natalieabreu/full-gauss-newton  
 **Area**: LLM Efficiency / Optimizers  
-**Keywords**: Second-order optimization, Gauss-Newton, Preconditioning, Critical batch size, Iteration complexity
+**Keywords**: Second-order optimization, Gauss-Newton, Preconditioning, Critical batch size, Iteration complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/](https://en.papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/)  
 
 ## TL;DR
 Instead of designing a new optimizer, this paper utilizes Jacobian-vector products to perform **actual full Gauss-Newton (GN) preconditioning** on 45M/150M LLaMA models. Treating this as a "performance upper bound" for second-order optimization, the study investigates the gap left by existing methods like SOAP/Muon/Shampoo that use approximate Hessians. Results demonstrate that full GN reduces the iterations required to reach a target loss by $5.4\times$ compared to SOAP and $16\times$ compared to Muon at large batch sizes. Furthermore, layerwise curvature—completely ignoring cross-layer information—nearly matches the performance of full GN.

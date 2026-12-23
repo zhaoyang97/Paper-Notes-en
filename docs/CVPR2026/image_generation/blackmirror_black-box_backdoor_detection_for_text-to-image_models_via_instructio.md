@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8acf57303bd45802
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/blackmirror_black-box_backdoor_detection_for_text-to-image_models_via_instructio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/blackmirror_black-box_backdoor_detection_for_text-to-image_models_via_instructio/) for clean math rendering, diagrams, and cross-venue search.
+
 # BlackMirror: Black-Box Backdoor Detection for Text-to-Image Models via Instruction-Response Deviation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.05921](https://arxiv.org/abs/2603.05921)  
 **Code**: [GitHub](https://github.com/Ferry-Li/BlackMirror)  
 **Area**: Image Generation  
-**Keywords**: Backdoor Detection, Text-to-Image Models, Black-box Detection, Vision-Language Models, Model Security
+**Keywords**: Backdoor Detection, Text-to-Image Models, Black-box Detection, Vision-Language Models, Model Security  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/blackmirror_black-box_backdoor_detection_for_text-to-image_models_via_instructio/](https://en.papernotes.org/CVPR2026/image_generation/blackmirror_black-box_backdoor_detection_for_text-to-image_models_via_instructio/)  
 
 ## TL;DR
 

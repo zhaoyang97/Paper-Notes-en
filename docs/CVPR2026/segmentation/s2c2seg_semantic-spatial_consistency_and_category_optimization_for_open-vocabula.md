@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3708d1b3f2e09d01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/s2c2seg_semantic-spatial_consistency_and_category_optimization_for_open-vocabula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/s2c2seg_semantic-spatial_consistency_and_category_optimization_for_open-vocabula/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2C2Seg: Semantic-Spatial Consistency and Category Optimization for Open-Vocabulary Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qing_S2C2Seg_Semantic-Spatial_Consistency_and_Category_Optimization_for_Open-Vocabulary_Segmentation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Open-vocabulary segmentation  
-**Keywords**: Open-vocabulary segmentation, training-free, category subset selection, global-local fusion, CLIP
+**Keywords**: Open-vocabulary segmentation, training-free, category subset selection, global-local fusion, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/s2c2seg_semantic-spatial_consistency_and_category_optimization_for_open-vocabula/](https://en.papernotes.org/CVPR2026/segmentation/s2c2seg_semantic-spatial_consistency_and_category_optimization_for_open-vocabula/)  
 
 ## TL;DR
 S2C2Seg is a training-free, plug-and-play framework compatible with any CLIP-based segmentation method. It first prunes ultra-large vocabularies into a compact Candidate Subset (CSS) through a three-way scoring mechanism involving "global semantics + local spatial + cross-view consistency." Then, it adaptively fuses CLIP's global features with CLIPSeg's local predictions using category confidence weighting (CSG). Across 8 benchmarks, it provides mIoU improvements of +9.7, +6.8, and +3.4 for SCLIP, ProxyCLIP, and CorrCLIP respectively, pushing the average mIoU to a new SOTA of 51.2%.

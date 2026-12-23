@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4e996b2a252a3af3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Evaluation of ML Resource Utilization Requires Model Life Cycle Assessment
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07632](https://arxiv.org/abs/2606.07632)  
 **Code**: None (Position Paper)  
 **Area**: Green AI / ML Resource and Environmental Impact Assessment  
-**Keywords**: Life Cycle Assessment (LCA), Energy and Carbon Emissions, Embodied Costs, Functional Units, Sustainable AI
+**Keywords**: Life Cycle Assessment (LCA), Energy and Carbon Emissions, Embodied Costs, Functional Units, Sustainable AI  
+**Web**: [https://en.papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/](https://en.papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/)  
 
 ## TL;DR
 This position paper argues that evaluating ML model resource consumption and environmental impact must move beyond focusing solely on the marginal costs of "single training" or "single inference." Instead, it advocates for adopting **Life Cycle Assessment (LCA)** from industrial ecology to aggregate and attribute costs—ranging from hardware manufacturing (embodied costs) to operational costs of training and deployment—across the entire R&D-deployment lifecycle. It provides a four-phase LCA-for-ML methodology, cost attribution formulas, and an OLMo2 case study.

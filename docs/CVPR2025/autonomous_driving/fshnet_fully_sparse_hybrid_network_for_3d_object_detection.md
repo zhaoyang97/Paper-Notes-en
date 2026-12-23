@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f3fb511c7ced63f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSHNet: Fully Sparse Hybrid Network for 3D Object Detection
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: f3fb511c7ced63f4
 **Code**: [https://github.com/Say2L/FSHNet](https://github.com/Say2L/FSHNet)  
 **Area**: Autonomous Driving  
 **Keywords**: 3D object detection, sparse detector, linear attention, dynamic label assignment, sparse upsampling  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/](https://en.papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/)  
 
 ## TL;DR
 FSHNet proposes a fully sparse hybrid network that establishes global-range sparse voxel interactions using SlotFormer (slot partitioning + linear attention). Together with dynamic sparse label assignment and a sparse upsampling module, it outperforms existing sparse and dense detectors on three major benchmarks: Waymo, nuScenes, and Argoverse2.

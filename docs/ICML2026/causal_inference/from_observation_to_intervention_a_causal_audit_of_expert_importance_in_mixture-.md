@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32d3efb8038e33c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.10703](https://arxiv.org/abs/2606.10703)  
 **Code**: https://github.com/callmeloui/observational_metrics  
 **Area**: Causal Inference / Mechanistic Interpretability  
-**Keywords**: MoE pruning, Causal audit, Interventional evidence, Expert importance, Routing statistics
+**Keywords**: MoE pruning, Causal audit, Interventional evidence, Expert importance, Routing statistics  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/](https://en.papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/)  
 
 ## TL;DR
 The authors use an interventional audit of "per-token ablation" to test the implicit assumption in MoE pruning that "observational routing statistics can predict which experts are deletable." On three high-redundancy MoE models, they obtain a clean "three-model null result": none of the 60 metric-layer combinations predict the causal importance of experts after multiple-comparison correction. This suggests that existing pruning methods are effective not because metrics successfully identify "useless experts," but because redundancy in early and middle layers makes almost any selection criterion equally safe.

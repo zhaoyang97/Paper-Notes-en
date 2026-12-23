@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 88f8f7ad7d8771e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Aligned Reward: Towards Effective and Efficient Reasoners
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=89Pje8STvm](https://openreview.net/forum?id=89Pje8STvm)  
 **Code**: https://github.com/amazon-science/Self-Aligned-Reward-Towards_Effective_and_Efficient_Reasoners  
 **Area**: Alignment RLHF / LLM Reasoning  
-**Keywords**: Reinforcement Learning, Verifiable Rewards, Perplexity, Reasoning Efficiency, Self-critique
+**Keywords**: Reinforcement Learning, Verifiable Rewards, Perplexity, Reasoning Efficiency, Self-critique  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/](https://en.papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/)  
 
 ## TL;DR
 Addressing the coarse-grained limitations of verifiable rewards—which "only check answer correctness and tolerate excessive verbosity"—this paper proposes **Self-Aligned Reward (SAR)**. SAR utilizes the "relative perplexity difference of an answer under conditioned versus unconditioned query scenarios" as a model self-critique signal. When added to the verifiable rewards of PPO/GRPO, it improves accuracy by approximately 4% and compresses answer length by about 30% across 4 models and 7 benchmarks.

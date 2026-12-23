@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e065866a27a1cc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Is It Like to Be a Noise? An Entropy-based Gaussian Noise Regularization for Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_What_Is_It_Like_to_Be_a_Noise_An_Entropy-based_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Noise Regularization, Inference-Time Optimization, Markov Random Field, KL Divergence, Reward Guidance
+**Keywords**: Noise Regularization, Inference-Time Optimization, Markov Random Field, KL Divergence, Reward Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/](https://en.papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/)  
 
 ## TL;DR
 Addressing the issue where optimizing the initial noise of diffusion models during inference-time deviates the latent from true Gaussian statistics, causing artifacts and reward hacking, this paper redefines the question of "whether a single sample resembles Gaussian noise" as a distribution matching problem. Specifically, it lifts a single sample to an empirical distribution induced by its local statistics, models it using a pairwise Markov Random Field (MRF), and derives a differentiable Gaussian regularization term (comprising a 1D marginal entropy, a 2D spatial entropy, and a multi-scale term) via Bethe–Kikuchi approximation. This significantly enhances the stability and generation quality of latent optimization.

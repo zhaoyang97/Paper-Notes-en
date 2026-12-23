@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16e4035ff60b152c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-View 3D Point Tracking
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.21060](https://arxiv.org/abs/2508.21060)  
 **Code**: [ethz-vlg/mvtracker](https://ethz-vlg.github.io/mvtracker)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: multi-view 3D point tracking, point cloud feature fusion, kNN association, Transformer iterative refinement, occlusion handling
+**Keywords**: multi-view 3D point tracking, point cloud feature fusion, kNN association, Transformer iterative refinement, occlusion handling  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/](https://en.papernotes.org/ICCV2025/localization_slam/multi-view_3d_point_tracking/)  
 
 ## TL;DR
 

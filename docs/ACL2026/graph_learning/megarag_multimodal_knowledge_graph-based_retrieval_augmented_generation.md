@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11f8c5d6a8816773
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.20626](https://arxiv.org/abs/2512.20626)  
 **Code**: https://github.com/AI-Application-and-Integration-Lab/MegaRAG (Yes)  
 **Area**: Multimodal RAG / Knowledge Graph  
-**Keywords**: Multimodal Knowledge Graph, RAG, Cross-modal Reasoning, Visual Document QA, MLLM
+**Keywords**: Multimodal Knowledge Graph, RAG, Cross-modal Reasoning, Visual Document QA, MLLM  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/](https://en.papernotes.org/ACL2026/graph_learning/megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/)  
 
 ## TL;DR
 MegaRAG utilizes MLLMs to perform parallel entity-relation extraction from each page of long documents, merging them into a Multimodal Knowledge Graph (MMKG). It uses a "subgraph-guided" refinement round to complete cross-modal and cross-page relations. Combined with dual-path retrieval and two-stage answer generation, it significantly outperforms GraphRAG/LightRAG/VisRAG, achieving 64.85% accuracy on SlideVQA(2k) (compared to the best baseline of 27.66%).

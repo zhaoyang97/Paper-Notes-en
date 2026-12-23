@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1220342c7bf97f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Retrieval-Augmented Multimodal Generation for Document Question Answering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16470](https://arxiv.org/abs/2505.16470)  
 **Code**: [https://github.com/MMDocRAG/MMDocRAG](https://github.com/MMDocRAG/MMDocRAG)  
 **Area**: Multimodal VLM / Document Question Answering / Retrieval-Augmented Generation
-**Keywords**: DocRAG, multimodal QA, quote selection, interleaved text-image generation, benchmark
+**Keywords**: DocRAG, multimodal QA, quote selection, interleaved text-image generation, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/)  
 
 ## TL;DR
 This paper introduces the MMDocRAG benchmark (4,055 expert-annotated QA pairs) to systematically evaluate 60 VLMs/LLMs and 14 retrievers on quote selection and interleaved text-image answer generation in multimodal document RAG. Results reveal that the strongest model, GPT-4.1, achieves only 70.2% Quote Selection F1, while fine-tuning yields substantial performance gains.

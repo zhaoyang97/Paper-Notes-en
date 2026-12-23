@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d5e044791ba6867
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/stresstest_can_your_speech_lm_handle_the_stress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/stresstest_can_your_speech_lm_handle_the_stress/) for clean math rendering, diagrams, and cross-venue search.
+
 # StressTest: Can YOUR Speech LM Handle the Stress?
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.22765](https://arxiv.org/abs/2505.22765)  
 **Code**: [Project Homepage](https://pages.cs.huji.ac.il/adiyoss-lab/stresstest)  
 **Area**: Speech Understanding  
-**Keywords**: Sentence Stress, Speech Language Models, Prosody Understanding, Benchmarking, Synthetic Data
+**Keywords**: Sentence Stress, Speech Language Models, Prosody Understanding, Benchmarking, Synthetic Data  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/stresstest_can_your_speech_lm_handle_the_stress/](https://en.papernotes.org/ACL2026/audio_speech/stresstest_can_your_speech_lm_handle_the_stress/)  
 
 ## TL;DR
 

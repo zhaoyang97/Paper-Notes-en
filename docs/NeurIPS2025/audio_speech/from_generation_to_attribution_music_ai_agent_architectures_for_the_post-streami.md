@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45ebb03fbc351529
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Generation to Attribution: Music AI Agent Architectures for the Post-Streaming Era
 
 **Conference**: NeurIPS 2025 (AI4Music Workshop)
 **arXiv**: [2510.20276](https://arxiv.org/abs/2510.20276)  
 **Code**: None  
 **Area**: Audio & Music AI
-**Keywords**: Music AI agent, attribution tracking, copyright management, streaming platforms, fair distribution
+**Keywords**: Music AI agent, attribution tracking, copyright management, streaming platforms, fair distribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/](https://en.papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/)  
 
 ## TL;DR
 

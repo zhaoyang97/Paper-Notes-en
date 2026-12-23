@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4726b4f828d7cdb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/roborefer_towards_spatial_referring_with_reasoning_in_vision-language_models_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/roborefer_towards_spatial_referring_with_reasoning_in_vision-language_models_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: 4726b4f828d7cdb7
 **Keywords**: Spatial Referring, Vision-Language Models, Multi-Step Reasoning, Reinforcement Fine-Tuning, Robot Manipulation
 **arXiv**: [2506.04308](https://arxiv.org/abs/2506.04308)  
 **Code**: None  
-**Area**: Multimodal VLM
+**Area**: Multimodal VLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/roborefer_towards_spatial_referring_with_reasoning_in_vision-language_models_for/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/roborefer_towards_spatial_referring_with_reasoning_in_vision-language_models_for/)  
 
 ## TL;DR
 

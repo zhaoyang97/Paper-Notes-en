@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b4851f8c58eafb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiDx: A Multi-Source Knowledge Integration Framework towards Diagnostic Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.24186](https://arxiv.org/abs/2604.24186)  
 **Code**: https://github.com/Applied-Machine-Learning-Lab/ACL2026-MultiDx  
 **Area**: Medical NLP  
-**Keywords**: Multi-source knowledge integration, differential diagnosis, medical reasoning, RAG, Agent
+**Keywords**: Multi-source knowledge integration, differential diagnosis, medical reasoning, RAG, Agent  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/](https://en.papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/)  
 
 ## TL;DR
 MultiDx integrates web retrieval, SOAP structured cases, similar case libraries, and fine-grained reasoning trace retrieval into a two-stage diagnostic reasoning framework. By first generating candidate diseases from multi-path evidence and then performing disease matching, voting, and differential diagnosis reranking, it simultaneously improves diagnostic accuracy and reasoning recall on both MedCaseReasoning and DiReCT benchmarks.

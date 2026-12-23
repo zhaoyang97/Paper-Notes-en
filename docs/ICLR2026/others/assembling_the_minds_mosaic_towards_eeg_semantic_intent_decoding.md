@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 453a19ca6ab77f89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assembling the Mind's Mosaic: Towards EEG Semantic Intent Decoding
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8OgJ2uhiu8](https://openreview.net/forum?id=8OgJ2uhiu8)  
 **Code**: TBD  
 **Area**: Brain-Computer Interface / EEG Decoding / Neuroscience Applications  
-**Keywords**: EEG Semantic Decoding, Brain-Computer Interface, Set Matching, Continuous Semantic Space, LLM Reconstruction
+**Keywords**: EEG Semantic Decoding, Brain-Computer Interface, Set Matching, Continuous Semantic Space, LLM Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/](https://en.papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/)  
 
 ## TL;DR
 This paper proposes SID, a semantic intent decoding framework that redefines "brain signal-to-language" as a process of first deconstructing EEG/SEEG into a set of unordered semantic units, then retrieving them in a continuous semantic space, and finally reconstructing sentences using an LLM. Its implementation, BrainMosaic, significantly outperforms classification-based and end-to-end generative baselines on multilingual EEG and clinical SEEG data across concept-level and sentence-level metrics.

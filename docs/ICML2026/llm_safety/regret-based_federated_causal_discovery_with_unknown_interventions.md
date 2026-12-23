@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5e34eadc3144dcd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regret-Based Federated Causal Discovery with Unknown Interventions
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.23626](https://arxiv.org/abs/2512.23626)  
 **Code**: https://github.com/CIPHOD/pyCIPHOD (Available)  
 **Area**: Safety  
-**Keywords**: Causal Discovery, Federated Learning, Unknown Interventions, Φ-Markov Equivalence Class, Regret, Differential Privacy
+**Keywords**: Causal Discovery, Federated Learning, Unknown Interventions, Φ-Markov Equivalence Class, Regret, Differential Privacy  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/](https://en.papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/)  
 
 ## TL;DR
 This paper proposes I-PERI: a federated setting where client intervention targets are entirely unknown and only regret scalars can be shared. By employing a two-stage process of "directed-consensus masking + undirected-consensus masking," it recovers a new equivalence class Φ-MEC, which is tighter than the observational MEC but looser than I-MEC, and provides $\epsilon$-differential privacy guarantees via Laplace noise.

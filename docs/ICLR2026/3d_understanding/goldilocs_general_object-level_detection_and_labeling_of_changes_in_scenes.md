@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d3be00696221a0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOLDILOCS: General Object-Level Detection and Labeling of Changes in Scenes
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 2d3be00696221a0e
 **Code**: To be released  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Scene Change Detection, 3D Reconstruction, Object-level Change, Zero-shot Detection, Multi-view Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/](https://en.papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/)  
 
 ## TL;DR
 GOLDILOCS reformulates cross-time scene change detection as a problem of "where the static 3D reconstruction hypothesis is violated," utilizing MASt3R for dense reconstruction, back-depth conflict filtering, SAM2 for mask tracking, and SSIM for structural differences to simultaneously detect and label object-level changes (added, removed, moved, warped) under zero-training conditions.

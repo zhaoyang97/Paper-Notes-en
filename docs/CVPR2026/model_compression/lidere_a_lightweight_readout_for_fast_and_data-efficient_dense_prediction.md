@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34c18e639cabbb56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/lidere_a_lightweight_readout_for_fast_and_data-efficient_dense_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/lidere_a_lightweight_readout_for_fast_and_data-efficient_dense_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiDeRe: A Lightweight Readout for Fast and Data-Efficient Dense Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luddecke_LiDeRe_A_Lightweight_Readout_for_Fast_and_Data-Efficient_Dense_Prediction_CVPR_2026_paper.html)  
 **Code**: https://eckerlab.org/code/lidere  
 **Area**: Model Compression / Parameter-Efficient Transfer / Dense Prediction  
-**Keywords**: Lightweight readout, Parameter-efficient fine-tuning, Frozen backbone, Learnable interpolation, Dense prediction
+**Keywords**: Lightweight readout, Parameter-efficient fine-tuning, Frozen backbone, Learnable interpolation, Dense prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/lidere_a_lightweight_readout_for_fast_and_data-efficient_dense_prediction/](https://en.papernotes.org/CVPR2026/model_compression/lidere_a_lightweight_readout_for_fast_and_data-efficient_dense_prediction/)  
 
 ## TL;DR
 LiDeRe argues that for dense prediction tasks with limited data, rather than using Parameter-Efficient Fine-Tuning (PEFT) such as LoRA—which requires backpropagation through the entire backbone—it is superior to attach a carefully designed lightweight readout on top of a **frozen backbone**. By integrating a "learnable interpolation prior" and "content-guided attention" into a feature interpolation module, this approach often achieves parity with or surpasses PEFT methods in semantic segmentation, pose estimation, object detection, and boundary detection using fewer than 400,000 trainable parameters, while offering faster training and lower memory consumption.

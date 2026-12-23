@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e17fad776c261e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/vitaldiagnosis_ai-driven_ecosystem_for_247_vital_monitoring_and_chronic_disease_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/vitaldiagnosis_ai-driven_ecosystem_for_247_vital_monitoring_and_chronic_disease_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VitalDiagnosis: AI-Driven Ecosystem for 24/7 Vital Monitoring and Chronic Disease Management
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.15798](https://arxiv.org/abs/2601.15798)  
 **Code**: [Demo Repository](https://tinyurl.com/5n83hcrz)  
 **Area**: Medical AI / Chronic Disease Management
-**Keywords**: LLM-based medical systems, wearable devices, chronic disease management, dual-track framework, personalized medicine
+**Keywords**: LLM-based medical systems, wearable devices, chronic disease management, dual-track framework, personalized medicine  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/vitaldiagnosis_ai-driven_ecosystem_for_247_vital_monitoring_and_chronic_disease_/](https://en.papernotes.org/AAAI2026/medical_imaging/vitaldiagnosis_ai-driven_ecosystem_for_247_vital_monitoring_and_chronic_disease_/)  
 
 ## TL;DR
 

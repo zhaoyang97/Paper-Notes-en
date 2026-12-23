@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c91c4aab208a7b42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/training-free_test-time_contrastive_learning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/training-free_test-time_contrastive_learning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Test-Time Contrastive Learning for Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.13552](https://arxiv.org/abs/2604.13552)  
 **Code**: [https://github.com/KevinSCUTer/TF-TTCL](https://github.com/KevinSCUTer/TF-TTCL)  
 **Area**: Model Compression / Test-time Adaptation  
-**Keywords**: Test-time Adaptation, Contrastive Learning, Training-free Adaptation, Empirical Rules, Multi-agent
+**Keywords**: Test-time Adaptation, Contrastive Learning, Training-free Adaptation, Empirical Rules, Multi-agent  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/training-free_test-time_contrastive_learning_for_large_language_models/](https://en.papernotes.org/ACL2026/model_compression/training-free_test-time_contrastive_learning_for_large_language_models/)  
 
 ## TL;DR
 

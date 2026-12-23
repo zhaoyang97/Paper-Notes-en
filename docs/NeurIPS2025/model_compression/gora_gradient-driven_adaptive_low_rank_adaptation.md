@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daa4ed6f18f9c218
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoRA: Gradient-Driven Adaptive Low Rank Adaptation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.12171](https://arxiv.org/abs/2502.12171)  
 **Code**: [GitHub](https://github.com/hhnqqq/MyTransformers)  
 **Area**: Model Compression / LLM Efficiency
-**Keywords**: LoRA, adaptive rank allocation, gradient-driven initialization, parameter-efficient fine-tuning, LLM
+**Keywords**: LoRA, adaptive rank allocation, gradient-driven initialization, parameter-efficient fine-tuning, LLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/](https://en.papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/)  
 
 ## TL;DR
 

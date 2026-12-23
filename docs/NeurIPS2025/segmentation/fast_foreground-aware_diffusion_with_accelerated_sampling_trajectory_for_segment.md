@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1638bcd38304038f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/fast_foreground-aware_diffusion_with_accelerated_sampling_trajectory_for_segment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/fast_foreground-aware_diffusion_with_accelerated_sampling_trajectory_for_segment/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAST: Foreground-aware Diffusion with Accelerated Sampling Trajectory for Segmentation-oriented Anomaly Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20295](https://arxiv.org/abs/2509.20295)  
 **Code**: [https://github.com/Chhro123/fast-foreground-aware-anomaly-synthesis](https://github.com/Chhro123/fast-foreground-aware-anomaly-synthesis)  
 **Area**: Image Segmentation / Industrial Anomaly Detection
-**Keywords**: Industrial anomaly synthesis, foreground-aware diffusion, accelerated sampling, anomaly segmentation, mask-guided
+**Keywords**: Industrial anomaly synthesis, foreground-aware diffusion, accelerated sampling, anomaly segmentation, mask-guided  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/fast_foreground-aware_diffusion_with_accelerated_sampling_trajectory_for_segment/](https://en.papernotes.org/NeurIPS2025/segmentation/fast_foreground-aware_diffusion_with_accelerated_sampling_trajectory_for_segment/)  
 
 ## TL;DR
 

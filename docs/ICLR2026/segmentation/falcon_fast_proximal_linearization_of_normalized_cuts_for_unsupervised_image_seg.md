@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c1db9115ca4c8a14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Falcon: Fast Proximal Linearization of Normalized Cuts for Unsupervised Image Segmentation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c1db9115ca4c8a14
 **Code**: [https://github.com/ZhangXLaurence/Falcon-Seg](https://github.com/ZhangXLaurence/Falcon-Seg)  
 **Area**: Unsupervised Image Segmentation / Training-free Zero-shot Segmentation / Graph Cut  
 **Keywords**: Normalized Cut, Proximal Gradient, Discrete Optimization, KL Convergence, Vision Foundation Models, Zero-shot Segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/](https://en.papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/)  
 
 ## TL;DR
 Falcon reformulates the classic Normalized Cut (NCut) in zero-shot unsupervised segmentation—moving away from the traditional "spectral relaxation + recursive bisection + rounding" routine—into a **solver that directly performs proximal linearization on discrete K-way one-hot labels**. This approach ensures linear convergence under the KL framework, improves inference speed by nearly an order of magnitude, and achieves new SOTA results across six segmentation benchmarks.

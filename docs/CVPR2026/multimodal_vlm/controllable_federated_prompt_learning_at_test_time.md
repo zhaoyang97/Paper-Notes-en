@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ea5de8e639b20292
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Federated Prompt Learning at Test Time
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ea5de8e639b20292
 **Code**: None (Not yet released)  
 **Area**: Multimodal VLM  
 **Keywords**: Federated Prompt Learning, Test-Time Adaptation, CLIP, Distribution Shift, Model-Data Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/](https://en.papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/)  
 
 ## TL;DR
 Addressing the performance collapse of Federated Prompt Learning models when encountering new domain distribution shifts after deployment, this paper introduces the Test-Time Federated Prompt Learning (TTFPL) setting. It proposes the COTE framework, which utilizes a custom unsupervised Model-Data Alignment (MoDA) score to dynamically select the optimal prompt among "Global, Local, and Original CLIP" prompts, improving average accuracy by over 6% across cross-domain settings on five benchmarks.

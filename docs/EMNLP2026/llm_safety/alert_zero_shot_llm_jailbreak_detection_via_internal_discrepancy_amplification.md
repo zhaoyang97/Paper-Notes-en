@@ -15,12 +15,16 @@ tags:
 content_hash: bf1cbc59155d5152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALERT: Zero-shot LLM Jailbreak Detection via Internal Discrepancy Amplification
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology (2026.emnlp-main.799)](https://aclanthology.org/2026.emnlp-main.799/)  
 **Area**: Safety  
 **Keywords**: LLM Safety, Jailbreak Detection, Zero-shot Detection, Internal Representations, Gated Activation, Variational Information Bottleneck  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/](https://en.papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/)  
 
 ## TL;DR
 Addressing the severe overfitting of existing jailbreak detectors to seen training templates, ALERT introduces the first zero-shot jailbreak detection framework trained strictly on benign and explicit harmful prompts without accessing any jailbreak templates, progressively amplifying internal feature discrepancies via shallow layer selection, FFN gating/context activation decoupling, and prototype-distance token weighting to achieve over 90% zero-shot accuracy and F1 across diverse benchmarks.

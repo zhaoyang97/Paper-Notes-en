@@ -14,6 +14,9 @@ content_hash: 396a78ce44c37234
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Forgetting is not Catastrophic: On the Mechanics of Spurious Forgetting
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=wuZff77mFn](https://openreview.net/forum?id=wuZff77mFn)  
 **Code**: [https://github.com/vedantpalit/spurious-forgetting-mechanics](https://github.com/vedantpalit/spurious-forgetting-mechanics)  
 **Area**: Interpretability  
-**Keywords**: Spurious Forgetting, Catastrophic Forgetting, Associative Memory, Normalization Dynamics, Mechanistic Interpretability
+**Keywords**: Spurious Forgetting, Catastrophic Forgetting, Associative Memory, Normalization Dynamics, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/](https://en.papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/)  
 
 ## TL;DR
 Through a minimal associative memory model and causal interventions on Transformers, this paper shows that finetuning-induced forgetting splits into a shared representation shift that temporarily hides old facts while preserving their relative geometry—and is automatically withdrawn by normalization once new facts are learned—versus a slow fact-specific drift that causes true catastrophic erosion.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cebb0931397acd09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEOBench-VLM: Benchmarking Vision-Language Models for Geospatial Tasks
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.19325](https://arxiv.org/abs/2411.19325)  
 **Code**: [https://github.com/The-AI-Alliance/GEO-Bench-VLM](https://github.com/The-AI-Alliance/GEO-Bench-VLM)  
 **Area**: Multimodal VLM
-**Keywords**: Vision-Language Models, Geospatial, Remote Sensing Benchmark, Multimodal Evaluation, Temporal Analysis
+**Keywords**: Vision-Language Models, Geospatial, Remote Sensing Benchmark, Multimodal Evaluation, Temporal Analysis  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/](https://en.papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/)  
 
 ## TL;DR
 

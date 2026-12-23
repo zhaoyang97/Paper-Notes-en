@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4b936e279bfadc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/m3finmeeting_a_multilingual_multi-sector_and_multi-task_financial_meeting_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/m3finmeeting_a_multilingual_multi-sector_and_multi-task_financial_meeting_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3FinMeeting: A Multilingual, Multi-Sector, and Multi-Task Financial Meeting Understanding Evaluation Dataset
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02510](https://arxiv.org/abs/2506.02510)  
 **Code**: [Available](https://github.com/aliyun/qwen-dianjin)  
 **Area**: Multilingual Translation  
-**Keywords**: Financial Meetings, Multilingual Benchmark, Long Context Understanding, Summarization, Question Answering
+**Keywords**: Financial Meetings, Multilingual Benchmark, Long Context Understanding, Summarization, Question Answering  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/m3finmeeting_a_multilingual_multi-sector_and_multi-task_financial_meeting_unders/](https://en.papernotes.org/ACL2025/multilingual_mt/m3finmeeting_a_multilingual_multi-sector_and_multi-task_financial_meeting_unders/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bc3ae09e3ffc585
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/continuous_degradation_modeling_via_latent_flow_matching_for_real-world_super-re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/continuous_degradation_modeling_via_latent_flow_matching_for_real-world_super-re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Degradation Modeling via Latent Flow Matching for Real-World Super-Resolution
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.04193](https://arxiv.org/abs/2602.04193)  
 **Code**: [GitHub](https://github.com/present091/DegFlow)  
 **Area**: Image Generation
-**Keywords**: Real-world super-resolution, degradation modeling, Flow Matching, continuous scale, latent space
+**Keywords**: Real-world super-resolution, degradation modeling, Flow Matching, continuous scale, latent space  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/continuous_degradation_modeling_via_latent_flow_matching_for_real-world_super-re/](https://en.papernotes.org/AAAI2026/image_generation/continuous_degradation_modeling_via_latent_flow_matching_for_real-world_super-re/)  
 
 ## TL;DR
 

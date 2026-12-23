@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f0e8e43f8fb1a1f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lookahead Tree-Based Rollouts for Enhanced Trajectory-Level Exploration in Reinforcement Learning with Verifiable Rewards
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4nLvUk8edu](https://openreview.net/forum?id=4nLvUk8edu)  
 **Code**: [https://github.com/starreeze/latr](https://github.com/starreeze/latr)  
 **Area**: Reinforcement Learning / LLM Reasoning (RLVR)  
-**Keywords**: RLVR, GRPO, DAPO, Trajectory Diversity, Tree Search, Lookahead Simulation, Rollout Exploration
+**Keywords**: RLVR, GRPO, DAPO, Trajectory Diversity, Tree Search, Lookahead Simulation, Rollout Exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/](https://en.papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/)  
 
 ## TL;DR
 LATR replaces independent token-level stochastic sampling in RLVR with a "branching-lookahead simulation-pruning" tree-based rollout. This explicitly generates trajectory-level diversity under a fixed generation budget, accelerating GRPO/DAPO training by 131% and improving final pass@1 by 4.2%.

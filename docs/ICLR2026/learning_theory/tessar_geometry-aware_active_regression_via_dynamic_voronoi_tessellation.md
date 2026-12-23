@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 936d4e260ae68d29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TESSAR: Geometry-Aware Active Regression via Dynamic Voronoi Tessellation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mhfbu9von5](https://openreview.net/forum?id=mhfbu9von5)  
 **Area**: Active Learning / Regression Theory  
-**Keywords**: Active Learning, Regression, Voronoi Tessellation, Geometric Sampling, Prediction Variance
+**Keywords**: Active Learning, Regression, Voronoi Tessellation, Geometric Sampling, Prediction Variance  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/](https://en.papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/)  
 
 ## TL;DR
 For active learning in regression tasks, this paper proposes using the geometric structure of Voronoi tessellation to select samples. The core is VLDM (Voronoi-based Least Disagree Metric), which measures how easily a sample's "Voronoi cell membership" flips after perturbing labeled sites, thereby locating high-variance interior regions. By compounding this with a distance term (covering the periphery) and a density term (reflecting representativeness), the three factors form the TESSAR acquisition score, which achieves or exceeds current state-of-the-art results on 14 tabular regression benchmarks.

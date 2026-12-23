@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad32e6d9f1009c56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/watching_the_watchers_exposing_gender_disparities_in_machine_translation_quality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/watching_the_watchers_exposing_gender_disparities_in_machine_translation_quality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watching the Watchers: Exposing Gender Disparities in Machine Translation Quality Estimation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: ad32e6d9f1009c56
 **Code**: [GitHub](https://github.com/deep-spin/gender-bias-qe-metrics)  
 **Area**: Multilingual / MT  
 **Keywords**: Quality Estimation, gender bias, machine translation, fairness, QE metrics  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/watching_the_watchers_exposing_gender_disparities_in_machine_translation_quality/](https://en.papernotes.org/ACL2025/multilingual_mt/watching_the_watchers_exposing_gender_disparities_in_machine_translation_quality/)  
 
 ## TL;DR
 

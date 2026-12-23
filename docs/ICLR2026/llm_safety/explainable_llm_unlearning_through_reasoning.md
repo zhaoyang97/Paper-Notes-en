@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 66bfb13afc0f8eb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/explainable_llm_unlearning_through_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/explainable_llm_unlearning_through_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explainable LLM Unlearning through Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 66bfb13afc0f8eb0
 **Code**: To be confirmed  
 **Area**: LLM Safety / Machine Unlearning  
 **Keywords**: LLM Unlearning, Reasoning, Gradient Ascent, Scope Control, Explainable Refusal  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/explainable_llm_unlearning_through_reasoning/](https://en.papernotes.org/ICLR2026/llm_safety/explainable_llm_unlearning_through_reasoning/)  
 
 ## TL;DR
 Addressing the "out of control" pain points (uncontrollable unlearning scope and gibberish outputs) of gradient ascent-based methods, this paper uses strong reasoning models to automatically generate "reasoning chain + explainable refusal" as **reasoning-based unlearning targets**. By using cross-entropy supervision loss to internalize this reasoning capability into the model and combining it with GA loss for complete knowledge erasure, the proposed TRU method achieves reliable, explainable, and attack-robust unlearning.

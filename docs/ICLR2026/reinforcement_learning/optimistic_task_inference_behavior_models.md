@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0f374746bc15d463
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimistic Task Inference for Behavior Foundation Models
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.20264](https://arxiv.org/abs/2510.20264)  
 **Code**: [GitHub](https://github.com/ThomasRupf/opti-bfm)  
 **Area**: Reinforcement Learning / Foundation Models / Zero-shot RL  
-**Keywords**: behavior foundation models, task inference, zero-shot RL, successor features, UCB, linear bandits
+**Keywords**: behavior foundation models, task inference, zero-shot RL, successor features, UCB, linear bandits  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/)  
 
 ## TL;DR
 This paper proposes OpTI-BFM—a method for Behavior Foundation Models that, during test-time, does not require a complete reward function or labeled datasets. Instead, it infers tasks and recovers Oracle performance within just 5 episodes of environment interaction. The core idea leverages the linear structure of successor features to reduce task inference to a linear bandit problem, utilizing a UCB strategy for optimistic exploration with a formal regret bound.

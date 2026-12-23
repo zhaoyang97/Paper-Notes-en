@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5028229232702739
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Once-More: Continuous Self-Correction for Large Language Models via Perplexity-Guided Intervention
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3CKdjb5SuH](https://openreview.net/forum?id=3CKdjb5SuH)  
 **Code**: To be open-sourced (GitHub promised after publication)  
 **Area**: LLM Reasoning  
-**Keywords**: Self-correction, Perplexity, Logit intervention, Inference-time guidance, Multi-agent
+**Keywords**: Self-correction, Perplexity, Logit intervention, Inference-time guidance, Multi-agent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/](https://en.papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/)  
 
 ## TL;DR
 Once-More is a training-free, model-agnostic inference-time self-correction framework. It calculates real-time perplexity by "units" (sentences/formulas/code blocks) during generation, triggering Verifier checks for high-uncertainty units. Rejected units are regenerated using "feedback + perplexity-guided logit redistribution," correcting the generation trajectory before errors propagate. It outperforms representative self-correction methods like Self-Refine and CRITIC on multiple reasoning benchmarks including AIME, GPQA, and LiveBench.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0a0c71d32a7d857b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/learning_to_reason_in_4d_dynamic_spatial_understanding_for_vision_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/learning_to_reason_in_4d_dynamic_spatial_understanding_for_vision_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason in 4D: Dynamic Spatial Understanding for Vision Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0a0c71d32a7d857b
 **Code**: https://github.com/TencentARC/DSR_Suite  
 **Area**: Multimodal VLM / Spatial Reasoning  
 **Keywords**: Dynamic Spatial Reasoning, 4D Understanding, VLM, Q-Former, Video Question Answering Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/learning_to_reason_in_4d_dynamic_spatial_understanding_for_vision_language_model/](https://en.papernotes.org/CVPR2026/vlm_reasoning/learning_to_reason_in_4d_dynamic_spatial_understanding_for_vision_language_model/)  
 
 ## TL;DR
 Addressing the common failure of VLMs in "dynamic spatial reasoning" (understanding how objects move/change relative relationships in 3D space over time), this paper proposes DSR Suite: an automated pipeline using visual foundation models to generate multiple-choice QAs with geometric cues from in-the-wild videos, constructing the training set DSR-Train and a human-refined evaluation benchmark DSR-Bench. Furthermore, it designs a lightweight Geometric Selection Module (GSM) (dual Q-Former) to inject "question-relevant" 3D priors into Qwen2.5-VL-7B, substantially outperforming all competitors on DSR-Bench with 58.9% (vs. 38.4% for the runner-up) while preserving general video understanding capabilities.

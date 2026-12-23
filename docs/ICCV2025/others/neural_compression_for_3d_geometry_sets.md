@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8e50e12defb47c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/neural_compression_for_3d_geometry_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/neural_compression_for_3d_geometry_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Compression for 3D Geometry Sets
 
 **Conference**: ICCV 2025
 **arXiv**: [2405.15034](https://arxiv.org/abs/2405.15034)  
 **Code**: [GitHub](https://github.com/rsy6318/NeCGS)  
 **Area**: Others  
-**Keywords**: 3D geometry compression, neural compression, TSDF, auto-decoder, geometry sets
+**Keywords**: 3D geometry compression, neural compression, TSDF, auto-decoder, geometry sets  
+**Web**: [https://en.papernotes.org/ICCV2025/others/neural_compression_for_3d_geometry_sets/](https://en.papernotes.org/ICCV2025/others/neural_compression_for_3d_geometry_sets/)  
 
 ## TL;DR
 

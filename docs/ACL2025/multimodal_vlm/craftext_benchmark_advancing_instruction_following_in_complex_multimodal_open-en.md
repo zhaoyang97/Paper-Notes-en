@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f5ebc5669309ab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/craftext_benchmark_advancing_instruction_following_in_complex_multimodal_open-en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/craftext_benchmark_advancing_instruction_following_in_complex_multimodal_open-en/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrafText Benchmark: Advancing Instruction Following in Complex Multimodal Open-Ended World
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.11962](https://arxiv.org/abs/2505.11962)  
 **Code**: [GitHub](https://anonymous.4open.science/r/CrafText-D217/)  
 **Area**: Multimodal VLMs  
-**Keywords**: Instruction Following, Multimodal Benchmark, Reinforcement Learning, Open World, Language Grounding
+**Keywords**: Instruction Following, Multimodal Benchmark, Reinforcement Learning, Open World, Language Grounding  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/craftext_benchmark_advancing_instruction_following_in_complex_multimodal_open-en/](https://en.papernotes.org/ACL2025/multimodal_vlm/craftext_benchmark_advancing_instruction_following_in_complex_multimodal_open-en/)  
 
 ## TL;DR
 

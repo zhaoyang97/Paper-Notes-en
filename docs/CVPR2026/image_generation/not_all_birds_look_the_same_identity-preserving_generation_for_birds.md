@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44e8d118dc0da995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Birds Look The Same: Identity-Preserving Generation For Birds
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Not_All_Birds_Look_The_Same_Identity-Preserving_Generation_For_Birds_CVPR_2026_paper.html)  
 **Code**: https://github.com/cvl-umass/nabla  
 **Area**: Diffusion Models / Identity-Preserving Generation  
-**Keywords**: Identity-Preserving Generation, Fine-grained Categories, Birds, Proxy Identity, Controllable Diffusion
+**Keywords**: Identity-Preserving Generation, Fine-grained Categories, Birds, Proxy Identity, Controllable Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/](https://en.papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/)  
 
 
 ## TL;DR

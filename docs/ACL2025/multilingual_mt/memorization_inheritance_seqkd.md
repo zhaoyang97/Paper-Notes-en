@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5ac10ad82dcff6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memorization Inheritance in Sequence-Level Knowledge Distillation for Neural Machine Translation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.01491](https://arxiv.org/abs/2502.01491)  
 **Code**: [https://github.com/vernadankers/memseqkd](https://github.com/vernadankers/memseqkd)  
 **Area**: Multilingual Translation  
-**Keywords**: Knowledge Distillation, Memorization, Hallucination, Machine Translation, SeqKD
+**Keywords**: Knowledge Distillation, Memorization, Hallucination, Machine Translation, SeqKD  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/](https://en.papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/)  
 
 ## TL;DR
 This paper presents the first systematic study of how memorization behavior of teacher models is transferred to student models in sequence-level knowledge distillation (SeqKD). It is discovered that although the student model is never directly exposed to the original training data, its extractive memorization rate is $57\%$ higher than that of the baseline model, accompanied by an increased hallucination rate. Adaptive-SeqKD is proposed to mitigate these issues by fine-tuning the teacher on a high-quality subset.

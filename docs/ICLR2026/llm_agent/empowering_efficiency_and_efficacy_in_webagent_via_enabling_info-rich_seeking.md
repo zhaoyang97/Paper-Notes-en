@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be59bef7662b5078
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empowering Efficiency and Efficacy in WebAgent via Enabling Info-Rich Seeking
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MVFGY1nS6b](https://openreview.net/forum?id=MVFGY1nS6b)  
 **Code**: To be confirmed  
 **Area**: LLM Agent / Information Seeking Agent  
-**Keywords**: Information Seeking, Web Agent, Data Synthesis, Search Efficiency, Trajectory Filtering
+**Keywords**: Information Seeking, Web Agent, Data Synthesis, Search Efficiency, Trajectory Filtering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/](https://en.papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/)  
 
 ## TL;DR
 WebLeaper reformulates Information Seeking (IS) tasks as "tree-based reasoning," utilizes Wikipedia tables to synthesize "target-entity-dense" training tasks in bulk (with Basic, Union, and Reverse-Union variants), and employs ISR/ISE metrics to filter out low-coverage and inefficient trajectories. This enables 30B-scale open-source Web Agents to achieve open-source SOTA performance in both completeness and efficiency across five deep-search benchmarks.

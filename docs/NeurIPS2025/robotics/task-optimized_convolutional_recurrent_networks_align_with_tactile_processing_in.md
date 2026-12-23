@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51e8e3380e60af0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/task-optimized_convolutional_recurrent_networks_align_with_tactile_processing_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/task-optimized_convolutional_recurrent_networks_align_with_tactile_processing_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Optimized Convolutional Recurrent Networks Align with Tactile Processing in the Rodent Brain
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2505.18361](https://arxiv.org/abs/2505.18361)  
 **Code**: [GitHub](https://github.com/neuroagents-lab/2025-tactile-whisking)  
 **Area**: Robotics
-**Keywords**: Tactile Perception, Convolutional Recurrent Networks, Somatosensory Cortex, Self-Supervised Learning, NeuroAI
+**Keywords**: Tactile Perception, Convolutional Recurrent Networks, Somatosensory Cortex, Self-Supervised Learning, NeuroAI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/task-optimized_convolutional_recurrent_networks_align_with_tactile_processing_in/](https://en.papernotes.org/NeurIPS2025/robotics/task-optimized_convolutional_recurrent_networks_align_with_tactile_processing_in/)  
 
 ## TL;DR
 

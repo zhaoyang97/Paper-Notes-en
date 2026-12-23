@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: d14b035e7e14987e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/visual_cues_enhance_predictive_turn-taking_for_two-party_human_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/visual_cues_enhance_predictive_turn-taking_for_two-party_human_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Cues Enhance Predictive Turn-Taking for Two-Party Human Interaction
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: d14b035e7e14987e
 **Code**: [github.com/russelsa/mm-vap](https://github.com/russelsa/mm-vap)  
 **Area**: Other  
 **Keywords**: Turn-Taking, Multimodal, Facial Action Units, Predictive Model, Video Conferencing  
+**Web**: [https://en.papernotes.org/ACL2025/others/visual_cues_enhance_predictive_turn-taking_for_two-party_human_interaction/](https://en.papernotes.org/ACL2025/others/visual_cues_enhance_predictive_turn-taking_for_two-party_human_interaction/)  
 
 ## TL;DR
 

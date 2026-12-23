@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91467a95361f9ac7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # DraDDP: A Multimodal Multi-Party Dialogue Discourse Parsing Dataset
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2606.00012](https://arxiv.org/abs/2606.00012)  
 **Code**: https://github.com/DraDDP  
 **Area**: Multimodal Dialogue Understanding / Discourse Parsing  
-**Keywords**: Multi-party dialogue, Discourse parsing, Multimodal dataset, Audio-visual cues, SDRT
+**Keywords**: Multi-party dialogue, Discourse parsing, Multimodal dataset, Audio-visual cues, SDRT  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/](https://en.papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/)  
 
 ## TL;DR
 DraDDP constructs the first publicly available English multimodal multi-party dialogue discourse parsing dataset. Using traditional parsers, LLMs, and multimodal LLMs, it systematically evaluates the varying contributions of text, audio, and video cues to dependency edge and discourse relation recognition.

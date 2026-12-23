@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d0b9d34eba0743b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/core-fed_bridging_collaborative_and_representation_fairness_via_federated_embedd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/core-fed_bridging_collaborative_and_representation_fairness_via_federated_embedd/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRe-Fed: Bridging Collaborative and Representation Fairness via Federated Embedding Distillation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2602.00647](https://arxiv.org/abs/2602.00647)  
 **Code**: [Available](https://github.com/Noorain1/CoRe-Fed)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Fairness, Representation Alignment, Contrastive Learning, Knowledge Distillation
+**Keywords**: Federated Learning, Fairness, Representation Alignment, Contrastive Learning, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/core-fed_bridging_collaborative_and_representation_fairness_via_federated_embedd/](https://en.papernotes.org/AAAI2026/llm_safety/core-fed_bridging_collaborative_and_representation_fairness_via_federated_embedd/)  
 
 ## TL;DR
 

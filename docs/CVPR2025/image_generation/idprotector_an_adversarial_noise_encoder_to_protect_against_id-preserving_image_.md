@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53081354460a3af1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/idprotector_an_adversarial_noise_encoder_to_protect_against_id-preserving_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/idprotector_an_adversarial_noise_encoder_to_protect_against_id-preserving_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDProtector: An Adversarial Noise Encoder to Protect Against ID-Preserving Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11638](https://arxiv.org/abs/2412.11638)  
 **Code**: [https://github.com/showlab/IDProtector](https://github.com/showlab/IDProtector)  
 **Area**: Diffusion Models / AI Security  
-**Keywords**: Face Privacy Protection, Adversarial Perturbation, Identity-Preserving Generation, Feed-forward Attack, Encoder Attack
+**Keywords**: Face Privacy Protection, Adversarial Perturbation, Identity-Preserving Generation, Feed-forward Attack, Encoder Attack  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/idprotector_an_adversarial_noise_encoder_to_protect_against_id-preserving_image_/](https://en.papernotes.org/CVPR2025/image_generation/idprotector_an_adversarial_noise_encoder_to_protect_against_id-preserving_image_/)  
 
 ## TL;DR
 

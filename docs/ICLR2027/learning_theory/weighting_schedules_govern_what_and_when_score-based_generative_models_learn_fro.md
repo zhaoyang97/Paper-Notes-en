@@ -14,13 +14,17 @@ content_hash: 7112929cb9ac26d9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weighting Schedules Govern What and When Score-Based Generative Models Learn from Multimodal Data
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35322](https://arxiv.org/abs/2609.35322)  
 **OpenReview**: [https://openreview.net/forum?id=i92p25UnbU](https://openreview.net/forum?id=i92p25UnbU)  
 **Area**: Learning Theory  
-**Keywords**: Score-Based Generative Models, Weighting Schedules, Stochastic Interpolants, Speciation Time, Training Dynamics
+**Keywords**: Score-Based Generative Models, Weighting Schedules, Stochastic Interpolants, Speciation Time, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/](https://en.papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/)  
 
 ## TL;DR
 Through an exact high-dimensional analysis of unbalanced and hierarchical Gaussian mixtures, this paper shows that a stochastic interpolant's effective signal-to-noise ratio (SNR) weighting—especially the mass placed near the speciation time—quantitatively dictates which multimodal features (mode directions, relative weights, and sub-mode hierarchies) are learned and on what timescales, with empirical validation on MNIST and human genome haplotypes.

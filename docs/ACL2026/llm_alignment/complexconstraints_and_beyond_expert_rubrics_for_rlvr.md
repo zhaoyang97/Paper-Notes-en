@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 536e5960c9b76881
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/complexconstraints_and_beyond_expert_rubrics_for_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/complexconstraints_and_beyond_expert_rubrics_for_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComplexConstraints and Beyond: Expert Rubrics for RLVR
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.09118](https://arxiv.org/abs/2606.09118)  
 **Code**: To be confirmed  
 **Area**: Alignment RLHF / RLVR Reward Design  
-**Keywords**: Expert Rubrics, RLVR, Instruction Following, Verifiable Reward, Agent Evaluation
+**Keywords**: Expert Rubrics, RLVR, Instruction Following, Verifiable Reward, Agent Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/complexconstraints_and_beyond_expert_rubrics_for_rlvr/](https://en.papernotes.org/ACL2026/llm_alignment/complexconstraints_and_beyond_expert_rubrics_for_rlvr/)  
 
 ## TL;DR
 This paper systematically demonstrates that "expert-written fine-grained scoring rubrics" serve as both more reliable evaluation tools for frontier LLMs and data-efficient RLVR reward signals. It proposes five design principles for constructing high-quality rubrics and introduces the ComplexConstraints dataset, where each prompt contains 10–40 atomic criteria. Empirical results show that performing RLVR with only ~1,000 expert samples improves the instruction-following capability of a 4B model by +15.5 pp and a 235B model by +12.2 pp. Furthermore, single-epoch agentic training successfully transfers to out-of-distribution (OOD) benchmarks that the model never encountered during training (BFCL +4.5 / τ²-Bench +7.4 / Toolathlon +6.8 pp).

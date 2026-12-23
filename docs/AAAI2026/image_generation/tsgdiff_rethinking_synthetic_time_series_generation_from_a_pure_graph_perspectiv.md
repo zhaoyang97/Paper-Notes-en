@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1420ada4650ada6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/tsgdiff_rethinking_synthetic_time_series_generation_from_a_pure_graph_perspectiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/tsgdiff_rethinking_synthetic_time_series_generation_from_a_pure_graph_perspectiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSGDiff: Rethinking Synthetic Time Series Generation from a Pure Graph Perspective
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12174](https://arxiv.org/abs/2511.12174)  
 **Code**: [TSGDiff](https://github.com/jvaeylee/TSGDiff)  
 **Area**: image_generation (actually time series generation)
-**Keywords**: time series generation, graph neural networks, diffusion models, Fourier transform, topological fidelity
+**Keywords**: time series generation, graph neural networks, diffusion models, Fourier transform, topological fidelity  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/tsgdiff_rethinking_synthetic_time_series_generation_from_a_pure_graph_perspectiv/](https://en.papernotes.org/AAAI2026/image_generation/tsgdiff_rethinking_synthetic_time_series_generation_from_a_pure_graph_perspectiv/)  
 
 ## TL;DR
 

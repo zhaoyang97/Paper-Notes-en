@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69ba52724966c3ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGGT-360: Geometry-Consistent Zero-Shot Panoramic Depth Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_VGGT-360_Geometry-Consistent_Zero-Shot_Panoramic_Depth_Estimation_CVPR_2026_paper.html)  
 **Code**: https://github.com/Yuanjiayii/VGGT-360  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Panoramic Depth Estimation, Zero-Shot, VGGT, Training-free, Geometric Consistency
+**Keywords**: Panoramic Depth Estimation, Zero-Shot, VGGT, Training-free, Geometric Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/](https://en.papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/)  
 
 ## TL;DR
 VGGT-360 reformulates panoramic monocular depth estimation as a problem of "reconstructing a globally consistent 3D model using VGGT-like 3D foundation models from multiple views and then reprojecting it back to the panorama." Through three training-free plug-and-play modules (Uncertainty-Guided Adaptive Projection, Structural Saliency-Enhanced Attention, and Correlation-Weighted 3D Refinement), it unifies fragmented depth results from independent view inference into cross-view consistent results, surpassing both supervised and training-free SOTA methods on multiple indoor and outdoor datasets in a zero-shot manner.

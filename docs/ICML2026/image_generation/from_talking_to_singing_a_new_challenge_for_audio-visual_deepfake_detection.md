@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78a3700f38702f24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Talking to Singing: A New Challenge for Audio-Visual Deepfake Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.27944](https://arxiv.org/abs/2605.27944)  
 **Code**: https://LiuKe3068LikWix.github.io/SingingHead-DeepFake/  
 **Area**: AI Security / Audio-Visual Deepfake Detection  
-**Keywords**: Deepfake, Cross-scenario generalization, Text-guided, Singing-driven avatar, Multimodal fusion
+**Keywords**: Deepfake, Cross-scenario generalization, Text-guided, Singing-driven avatar, Multimodal fusion  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/](https://en.papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/)  
 
 ## TL;DR
 Targeting the "Singing Head" challenge—a difficult domain neglected by existing deepfake detectors—the authors construct the SHDF dataset to quantify the "Talking → Singing" domain shift. They propose the T-AVFD framework, which uses Alpha-CLIP with multi-granularity real/fake text contrastive learning to extract "semantic patterns of real faces." A differential weight module adaptively fuses lip-audio consistency and facial semantics. Trained solely on real talking videos, it generalizes to singing forgeries, improving SHDF AUC from the ~50% range to 80.2%.

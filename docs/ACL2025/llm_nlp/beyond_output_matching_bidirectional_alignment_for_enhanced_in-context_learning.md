@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ff76e2a9af3ee169
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/beyond_output_matching_bidirectional_alignment_for_enhanced_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/beyond_output_matching_bidirectional_alignment_for_enhanced_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Output Matching: Bidirectional Alignment for Enhanced In-Context Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2312.17055](https://arxiv.org/abs/2312.17055)  
 **Code**: Not publicly available  
 **Area**: In-Context Learning / Knowledge Distillation  
-**Keywords**: In-Context Learning, Knowledge Distillation, Bidirectional Alignment, Input Preference, Ranking Loss, Exemplar Selection
+**Keywords**: In-Context Learning, Knowledge Distillation, Bidirectional Alignment, Input Preference, Ranking Loss, Exemplar Selection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/beyond_output_matching_bidirectional_alignment_for_enhanced_in-context_learning/](https://en.papernotes.org/ACL2025/llm_nlp/beyond_output_matching_bidirectional_alignment_for_enhanced_in-context_learning/)  
 
 ## TL;DR
 

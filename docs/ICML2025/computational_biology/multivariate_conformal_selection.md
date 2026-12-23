@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e173647f73e56361
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/multivariate_conformal_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/multivariate_conformal_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multivariate Conformal Selection
 
 **Conference**: ICML2025  
 **arXiv**: [2505.00917](https://arxiv.org/abs/2505.00917)  
 **Code**: None  
 **Area**: Optimization/Theory  
-**Keywords**: Conformal Selection, Multivariate Response, FDR Control, Nonconformity Score, BH Procedure, Regional Monotonicity, Differentiable Sorting
+**Keywords**: Conformal Selection, Multivariate Response, FDR Control, Nonconformity Score, BH Procedure, Regional Monotonicity, Differentiable Sorting  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/multivariate_conformal_selection/](https://en.papernotes.org/ICML2025/computational_biology/multivariate_conformal_selection/)  
 
 ## TL;DR
 

@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 3143837dac8cc09e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text2Place: Affordance-aware Text Guided Human Placement
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15446](https://arxiv.org/abs/2407.15446)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/](https://en.papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/)  
 
 ## TL;DR
 

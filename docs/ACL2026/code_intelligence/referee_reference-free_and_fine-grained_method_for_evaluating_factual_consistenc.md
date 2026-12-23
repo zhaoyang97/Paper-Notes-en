@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ee0263c7a46326f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/referee_reference-free_and_fine-grained_method_for_evaluating_factual_consistenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/referee_reference-free_and_fine-grained_method_for_evaluating_factual_consistenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFEree: Reference-Free and Fine-Grained Method for Evaluating Factual Consistency in Real-World Code Summarization
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10520](https://arxiv.org/abs/2604.10520)  
 **Code**: [GitHub](https://github.com/bsy99615/ReFEree)  
 **Area**: Code Intelligence / Code Summarization Evaluation  
-**Keywords**: Factual Consistency, Code Summarization, Reference-free Evaluation, Fine-grained Evaluation, Dependency Analysis
+**Keywords**: Factual Consistency, Code Summarization, Reference-free Evaluation, Fine-grained Evaluation, Dependency Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/referee_reference-free_and_fine-grained_method_for_evaluating_factual_consistenc/](https://en.papernotes.org/ACL2026/code_intelligence/referee_reference-free_and_fine-grained_method_for_evaluating_factual_consistenc/)  
 
 ## TL;DR
 

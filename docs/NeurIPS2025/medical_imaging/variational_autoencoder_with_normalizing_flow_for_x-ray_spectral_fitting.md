@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f703b4187815b426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Autoencoder with Normalizing Flow for X-ray Spectral Fitting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.07440](https://arxiv.org/abs/2601.07440)  
 **Code**: [GitHub](https://github.com/fi-redmen/fspnet-var.git)  
 **Area**: Medical Imaging / Astrophysics, Variational Inference, Spectral Fitting
-**Keywords**: Variational Autoencoder, Normalizing Flow, X-ray Spectra, Black Hole X-ray Binaries, Posterior Distribution
+**Keywords**: Variational Autoencoder, Normalizing Flow, X-ray Spectra, Black Hole X-ray Binaries, Posterior Distribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/](https://en.papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/)  
 
 ## TL;DR
 This work embeds a Normalizing Flow (NF) into an autoencoder architecture to enable fast physical parameter inference and full posterior distribution estimation for NICER spectral data of black hole X-ray binaries, achieving approximately 2000× speedup over traditional MCMC methods while maintaining comparable accuracy.

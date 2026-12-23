@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30740852aa8b33aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Dynamic Modality Selection for Incomplete Multimodal Classification
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.22853](https://arxiv.org/abs/2601.22853)  
 **Code**: [GitHub](https://github.com/siyi-wind/DyMo)  
 **Area**: Multimodal Learning / Medical Imaging  
-**Keywords**: incomplete multimodal, dynamic modality selection, inference-time, information gain, discarding-imputation dilemma
+**Keywords**: incomplete multimodal, dynamic modality selection, inference-time, information gain, discarding-imputation dilemma  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati/](https://en.papernotes.org/ICLR2026/medical_imaging/inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati/)  
 
 ## TL;DR
 

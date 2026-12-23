@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 64e0bc0dcc960694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SARM: Stage-Aware Reward Modeling for Long Horizon Robot Manipulation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 64e0bc0dcc960694
 **Paper**: [Project Website](https://qianzhong-chen.github.io/sarm.github.io/)  
 **Code**: None (Project website only)  
 **Area**: Robotics / Imitation Learning / Reward Modeling  
-**Keywords**: Stage-aware reward model, long-horizon manipulation, deformable objects, imitation learning, behavior cloning
+**Keywords**: Stage-aware reward model, long-horizon manipulation, deformable objects, imitation learning, behavior cloning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/](https://en.papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/)  
 
 ## TL;DR
 For long-horizon, contact-rich deformable object manipulation (e.g., T-shirt folding), this paper proposes SARM—replacing "frame-index progress labels" with "semantically aligned progress labels" via natural language sub-task annotations. It trains a dual-estimator reward model for "stage estimation + sub-task progress estimation," which drives Reward-Aligned Behavior Cloning (RA-BC) to perform soft filtering and re-weighting of demonstrations. This approach increases the T-shirt folding success rate on real robots from 8%/0% (vanilla BC) to 83%/67%.

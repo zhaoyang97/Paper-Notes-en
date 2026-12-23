@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 831c0e19a8ab8112
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMRS: Advocating a Unified Reporting Standard for Surrogate Models in the Artificial Intelligence Era
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2502.06753](https://arxiv.org/abs/2502.06753)  
 **Code**: None  
 **Area**: Scientific Modeling / Surrogate Models / Standardization Frameworks  
-**Keywords**: Surrogate Model, Reporting Standard, Reproducibility, Uncertainty Quantification, Cross-domain Standardization
+**Keywords**: Surrogate Model, Reporting Standard, Reproducibility, Uncertainty Quantification, Cross-domain Standardization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/](https://en.papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/)  
 
 ## TL;DR
 

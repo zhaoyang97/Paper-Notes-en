@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41ec850c8e51b9fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_reasoning/osrcir_reflective_cot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_reasoning/osrcir_reflective_cot/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11077](https://arxiv.org/abs/2412.11077)  
 **Code**: [https://github.com/Pter61/osrcir2024/](https://github.com/Pter61/osrcir2024/)  
 **Area**: LLM Reasoning  
-**Keywords**: Composed Image Retrieval, Zero-Shot, Chain-of-Thought, Multimodal Large Language Model, Training-Free
+**Keywords**: Composed Image Retrieval, Zero-Shot, Chain-of-Thought, Multimodal Large Language Model, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_reasoning/osrcir_reflective_cot/](https://en.papernotes.org/CVPR2025/llm_reasoning/osrcir_reflective_cot/)  
 
 ## TL;DR
 This paper proposes OSrCIR, a training-free one-stage zero-shot composed image retrieval method. It utilizes multimodal large language models to directly process the reference image and modification text, and accurately understands the user's implicit intent through reflective Chain-of-Thought reasoning, outperforming existing training-free methods by 1.80% to 6.44% across multiple benchmarks.

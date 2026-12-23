@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8d22e8f659680539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/airdde_multifactor_neural_delay_differential_equations_for_air_quality_forecasti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/airdde_multifactor_neural_delay_differential_equations_for_air_quality_forecasti/) for clean math rendering, diagrams, and cross-venue search.
+
 # AirDDE: Multifactor Neural Delay Differential Equations for Air Quality Forecasting
 
 **Conference**: AAAI2026  
@@ -21,6 +24,7 @@ content_hash: 8d22e8f659680539
 **Code**: [github.com/w2obin/airdde-aaai](https://github.com/w2obin/airdde-aaai)  
 **Area**: Time Series  
 **Keywords**: air quality forecasting, neural delay differential equations, physics-guided, spatiotemporal graph  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/airdde_multifactor_neural_delay_differential_equations_for_air_quality_forecasti/](https://en.papernotes.org/AAAI2026/time_series/airdde_multifactor_neural_delay_differential_equations_for_air_quality_forecasti/)  
 
 ## TL;DR
 

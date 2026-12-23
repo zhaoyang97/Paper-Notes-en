@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4318b31fb3d4acb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/randomized_antipodal_search_done_right_for_data_pareto_improvement_of_llm_unlear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/randomized_antipodal_search_done_right_for_data_pareto_improvement_of_llm_unlear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Randomized Antipodal Search Done Right for Data Pareto Improvement of LLM Unlearning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xn6EnJZghu](https://openreview.net/forum?id=Xn6EnJZghu)  
 **Code**: TBD  
 **Area**: LLM Safety / Machine Unlearning  
-**Keywords**: LLM unlearning, Data retrieval, Influence kernel, Randomized hashing, Pareto frontier
+**Keywords**: LLM unlearning, Data retrieval, Influence kernel, Randomized hashing, Pareto frontier  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/randomized_antipodal_search_done_right_for_data_pareto_improvement_of_llm_unlear/](https://en.papernotes.org/ICLR2026/llm_safety/randomized_antipodal_search_done_right_for_data_pareto_improvement_of_llm_unlear/)  
 
 ## TL;DR
 This paper argues that the true bottleneck of LLM unlearning lies not in the optimizer, but in "retrieving the forget set to be erased and the retain set to be preserved from massive corpora." It proposes RASLIK—utilizing permutation-projection hashing to compress gradients into low-dimensional sketches, followed by antipodal search to simultaneously retrieve aligned samples (forget) and anti-aligned samples (retain). This reduces retrieval complexity to sub-linear and minimizes sampling variance through controlled randomization, pushing the forget-retain Pareto frontier beyond deterministic baselines and even oracle sampling across multiple models, datasets, and unlearning algorithms.

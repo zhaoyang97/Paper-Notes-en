@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 173c6434a4a552ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Private Continual Counting of Unbounded Streams
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.15018](https://arxiv.org/abs/2506.15018)  
 **Code**: [GitHub](https://github.com/ben-jacobsen/central-dpolo/)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Continual Observation, Matrix Factorization, Streaming Computation, Unbounded Input
+**Keywords**: Differential Privacy, Continual Observation, Matrix Factorization, Streaming Computation, Unbounded Input  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/](https://en.papernotes.org/NeurIPS2025/llm_safety/private_continual_counting_of_unbounded_streams/)  
 
 ## TL;DR
 

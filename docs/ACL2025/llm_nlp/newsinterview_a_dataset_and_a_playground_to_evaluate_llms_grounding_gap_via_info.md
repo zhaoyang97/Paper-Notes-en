@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9565c82ea62f3065
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/newsinterview_a_dataset_and_a_playground_to_evaluate_llms_grounding_gap_via_info/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/newsinterview_a_dataset_and_a_playground_to_evaluate_llms_grounding_gap_via_info/) for clean math rendering, diagrams, and cross-venue search.
+
 # NewsInterview: a Dataset and a Playground to Evaluate LLMs' Grounding Gap via Informational Interviews
 
 **Conference**: ACL2025  
 **arXiv**: [2411.13779](https://arxiv.org/abs/2411.13779)  
 **Code**: [GitHub](https://github.com/alex2awesome/news-interview-question-generation)  
 **Area**: LLM/NLP  
-**Keywords**: Dialogue strategy, news interview, grounding gap, information extraction, simulated game environment
+**Keywords**: Dialogue strategy, news interview, grounding gap, information extraction, simulated game environment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/newsinterview_a_dataset_and_a_playground_to_evaluate_llms_grounding_gap_via_info/](https://en.papernotes.org/ACL2025/llm_nlp/newsinterview_a_dataset_and_a_playground_to_evaluate_llms_grounding_gap_via_info/)  
 
 ## TL;DR
 

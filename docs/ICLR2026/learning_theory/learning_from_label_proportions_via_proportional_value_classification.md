@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2340bcb9df3f575d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Label Proportions via Proportional Value Classification
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 2340bcb9df3f575d
 **Paper**: OpenReview conference paper  
 **Code**: https://github.com/TianhaoMa5/ICLR2026_LLP-PVC  
 **Area**: Weakly Supervised Learning / Learning from Label Proportions / Learning Theory  
-**Keywords**: Learning from label proportions, weakly supervised learning, proportional value classification, over-smoothing, FFT aggregation
+**Keywords**: Learning from label proportions, weakly supervised learning, proportional value classification, over-smoothing, FFT aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/](https://en.papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/)  
 
 ## TL;DR
 This paper reformulates the "bag-level mean prediction matching" in Learning from Label Proportions (LLP) as a proportional value classification task. Through invertible instance posterior aggregation and FFT-accelerated computation, the model learns sharper instance-level classifiers using only label proportions, significantly outperforming existing LLP methods across various bag construction strategies.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54860e773ab49812
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/computational_biology/diffvsgg_diffusion-driven_online_video_scene_graph_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/computational_biology/diffvsgg_diffusion-driven_online_video_scene_graph_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffVsgg: Diffusion-Driven Online Video Scene Graph Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13957](https://arxiv.org/abs/2503.13957)  
 **Code**: [https://github.com/kagawa588/DiffVsgg](https://github.com/kagawa588/DiffVsgg)  
 **Area**: Computational Biology  
-**Keywords**: Video Scene Graph Generation, Latent Diffusion Models, Online Inference, Temporal Reasoning, Unified Embedding
+**Keywords**: Video Scene Graph Generation, Latent Diffusion Models, Online Inference, Temporal Reasoning, Unified Embedding  
+**Web**: [https://en.papernotes.org/CVPR2025/computational_biology/diffvsgg_diffusion-driven_online_video_scene_graph_generation/](https://en.papernotes.org/CVPR2025/computational_biology/diffvsgg_diffusion-driven_online_video_scene_graph_generation/)  
 
 ## TL;DR
 DiffVsgg is proposed to model Video Scene Graph Generation (VSGG) as an iterative denoising problem along the temporal axis. It unifies object classification, box regression, and relation prediction using a shared feature embedding. Through latent diffusion models for spatial reasoning and using prior-frame predictions as conditioning for temporal reasoning, it achieves the first online VSGG and accomplishes comprehensive SOTA performance across all three evaluation protocols on Action Genome, surpassing DSG-DETR by 3.3 points in R@10.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 781ccae89c7fc28b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model_era/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model_era/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Model Stitching in the Foundation Model Era
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12433](https://arxiv.org/abs/2603.12433)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: model stitching, vision foundation model, VFM, representation alignment, multimodal LLM
+**Keywords**: model stitching, vision foundation model, VFM, representation alignment, multimodal LLM  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model_era/](https://en.papernotes.org/CVPR2025/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model_era/)  
 
 ## TL;DR
 

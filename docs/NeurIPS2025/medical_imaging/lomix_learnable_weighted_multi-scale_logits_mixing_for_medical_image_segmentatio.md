@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28e3f32916e12b94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoMix: Learnable Weighted Multi-Scale Logits Mixing for Medical Image Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22995](https://arxiv.org/abs/2510.22995)  
 **Code**: [https://github.com/SLDGroup/LoMix](https://github.com/SLDGroup/LoMix)  
 **Area**: Medical Image Segmentation
-**Keywords**: Multi-scale fusion, Logits mixing, Deep supervision, NAS, U-Net
+**Keywords**: Multi-scale fusion, Logits mixing, Deep supervision, NAS, U-Net  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/](https://en.papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/)  
 
 ## TL;DR
 LoMix introduces a Combinatorial Mutation Module (CMM) that generates "mutant" logits from multi-scale outputs via four fusion operators (addition / multiplication / concatenation / attention-weighted fusion) across all subset combinations, paired with NAS-style Softplus learnable weights for automatic contribution balancing. On Synapse 8-organ segmentation, Dice improves from 80.9% to 85.1% (+4.2%), and by +9.23% under 5% training data.

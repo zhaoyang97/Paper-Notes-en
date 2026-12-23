@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f8b9e73c47d9277a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nef-Net v2: Adapting Electrocardio Panorama in the Wild
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f8b9e73c47d9277a
 **Code**: [https://github.com/HKUSTGZ-ML4Health-Lab/NEFNET-v2](https://github.com/HKUSTGZ-ML4Health-Lab/NEFNET-v2)  
 **Area**: Medical Signal Generation / ECG New View Synthesis  
 **Keywords**: Electrocardio Panorama, ECG View Synthesis, Geometric Attention, Cross-device Calibration, Implicit Electrocardio Field  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/](https://en.papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/)  
 
 ## TL;DR
 This work transfers "arbitrary-view ECG synthesis" from idealized laboratory assumptions to real-world clinical practice. By utilizing a Geometric View Transformer for direct view-to-view mapping, coupled with a three-stage (Pretraining → Device Calibration → On-the-fly Calibration) pipeline, the method addresses three major deployment challenges: long-duration signals, cross-device variance, and electrode displacement. It achieves a PSNR improvement of approximately 6 dB over the previous generation Nef-Net.

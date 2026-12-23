@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88f39d347ea9d20e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes a Reward Model a Good Teacher? An Optimization Perspective
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.15477](https://arxiv.org/abs/2503.15477)  
 **Code**: [github](https://github.com/princeton-pli/what-makes-good-rm)  
 **Area**: LLM Alignment / RLHF
-**Keywords**: Reward Model, RLHF, Reward Variance, Optimization Landscape, Policy Gradient
+**Keywords**: Reward Model, RLHF, Reward Variance, Optimization Landscape, Policy Gradient  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/](https://en.papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/)  
 
 ## TL;DR
 From an optimization-theoretic perspective, this paper proves that reward model accuracy alone is insufficient to measure its quality as an RLHF "teacher." Even a perfectly accurate reward model can lead to a flat RLHF objective landscape and extremely slow policy gradient optimization if the induced reward variance is too low. Moreover, different language models require different reward models.

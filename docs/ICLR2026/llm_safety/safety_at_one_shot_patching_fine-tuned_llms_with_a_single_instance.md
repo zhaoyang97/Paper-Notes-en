@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 843d65167ed0a898
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety at One Shot: Patching Fine-Tuned LLMs with A Single Instance
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EyH8Fu3vtZ](https://openreview.net/forum?id=EyH8Fu3vtZ)  
 **Code**: https://github.com/Kevin-Zh-CS/safety-at-one-shot  
 **Area**: LLM Safety / Fine-tuning Attack Defense / Alignment Recovery  
-**Keywords**: Fine-tuning attacks, safety alignment recovery, bi-level optimization, low-rank gradients, one-shot patching
+**Keywords**: Fine-tuning attacks, safety alignment recovery, bi-level optimization, low-rank gradients, one-shot patching  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/](https://en.papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/)  
 
 ## TL;DR
 Addressing the security risk in LMaaS where user-uploaded fine-tuning data breaks LLM safety alignment, this paper demonstrates that a **single** carefully selected safety instance, fine-tuned for a few epochs, can fully restore the model's alignment level (zeroing the ASR) with negligible utility loss. The authors provide a theoretical explanation for why "one instance" is sufficient based on the low-rank structure of safety gradients.

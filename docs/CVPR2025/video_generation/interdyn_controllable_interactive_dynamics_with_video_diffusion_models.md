@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 009ecf379615d58e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterDyn: Controllable Interactive Dynamics with Video Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11785](https://arxiv.org/abs/2412.11785)  
 **Code**: [https://interdyn.is.tue.mpg.de/](https://interdyn.is.tue.mpg.de/)  
 **Area**: Diffusion Models  
-**Keywords**: Interactive Dynamics, Video Diffusion Models, Controllable Generation, Implicit Physical Simulation, Human-Object Interaction
+**Keywords**: Interactive Dynamics, Video Diffusion Models, Controllable Generation, Implicit Physical Simulation, Human-Object Interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/](https://en.papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/)  
 
 ## TL;DR
 InterDyn proposes utilizing video diffusion models as implicit physics engines. By introducing an interactive control branch (ControlNet-like) on top of Stable Video Diffusion, the method generates physically plausible interactive dynamics videos from a single image and driving motion signals, outperforming the baseline CosHand by 77% in terms of the FVD metric on the Something-Something-v2 dataset.

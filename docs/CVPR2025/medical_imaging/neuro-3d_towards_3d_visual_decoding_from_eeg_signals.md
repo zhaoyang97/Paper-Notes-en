@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cec724c8b1427e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/neuro-3d_towards_3d_visual_decoding_from_eeg_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/neuro-3d_towards_3d_visual_decoding_from_eeg_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neuro-3D: Towards 3D Visual Decoding from EEG Signals
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12248](https://arxiv.org/abs/2411.12248)  
 **Code**: [https://github.com/gzq17/neuro-3D](https://github.com/gzq17/neuro-3D)  
 **Area**: Medical Imaging  
-**Keywords**: EEG decoding, Brain-Computer Interface (BCI), 3D point cloud reconstruction, Dynamic-static fusion, CLIP alignment
+**Keywords**: EEG decoding, Brain-Computer Interface (BCI), 3D point cloud reconstruction, Dynamic-static fusion, CLIP alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/neuro-3d_towards_3d_visual_decoding_from_eeg_signals/](https://en.papernotes.org/CVPR2025/medical_imaging/neuro-3d_towards_3d_visual_decoding_from_eeg_signals/)  
 
 ## TL;DR
 

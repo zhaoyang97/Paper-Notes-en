@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ff118788ffdd17e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Language Models as Zero-Shot Deepfake Detectors
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.22469](https://arxiv.org/abs/2507.22469)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Deepfake Detection, Vision-Language Models, Zero-shot Classification, VLM Probability Calibration, InstructBLIP
+**Keywords**: Deepfake Detection, Vision-Language Models, Zero-shot Classification, VLM Probability Calibration, InstructBLIP  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/](https://en.papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/)  
 
 ## TL;DR
 Proposes an image classification framework based on VLM token probability normalization, upgrading deepfake detection from binary decisions to probability estimation. Under zero-shot settings, InstructBLIP outperforms most dedicated deepfake detectors, and achieves near-perfect performance on DFDC-P after fine-tuning.

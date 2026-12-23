@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14effbab813cbc3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Performance-Gap Between Target-Free and Target-Based Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 14effbab813cbc3b
 **Code**: [https://github.com/theovincent/iS-DQN](https://github.com/theovincent/iS-DQN)  
 **Area**: reinforcement learning  
 **Keywords**: target networks, value function learning, memory-efficient RL, iterated Q-learning, shared features  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/)  
 
 ## TL;DR
 By using an old copy of the last linear head of the online network as the target network—while sharing all other parameters—and integrating iterated Q-learning to learn multi-step Bellman iterations in parallel, this method closes the performance gap between target-free and target-based RL with almost no additional memory overhead.

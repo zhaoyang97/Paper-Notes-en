@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 201f0ff40b81910a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiSRouter: Distributed Self-Routing for LLM Selections
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 201f0ff40b81910a
 **Code**: TBD  
 **Area**: Efficient LLM Inference / Query Routing  
 **Keywords**: LLM Routing, Model Selection, Self-Awareness, Distributed System, Cost-Performance Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/](https://en.papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/)  
 
 ## TL;DR
 DiSRouter replaces the traditional "centralized external router" with a distributed self-routing paradigm where each LLM determines whether to answer. Queries are passed through a sequence of LLM agents arranged by increasing cost; each agent decides to either provide an answer or pass the query to a more powerful model based on its self-awareness, achieving superior utility between performance and cost.

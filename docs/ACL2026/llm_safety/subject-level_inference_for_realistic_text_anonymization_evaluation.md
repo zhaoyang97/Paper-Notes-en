@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ad6ccf2212d14de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/subject-level_inference_for_realistic_text_anonymization_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/subject-level_inference_for_realistic_text_anonymization_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subject-level Inference for Realistic Text Anonymization Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21211](https://arxiv.org/abs/2604.21211)  
 **Code**: [https://github.com/maisonOP/spia.git](https://github.com/maisonOP/spia.git)  
 **Area**: LLM Evaluation  
-**Keywords**: Text anonymization, privacy evaluation, subject-level inference, PII inference, multi-subject protection
+**Keywords**: Text anonymization, privacy evaluation, subject-level inference, PII inference, multi-subject protection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/subject-level_inference_for_realistic_text_anonymization_evaluation/](https://en.papernotes.org/ACL2026/llm_safety/subject-level_inference_for_realistic_text_anonymization_evaluation/)  
 
 ## TL;DR
 

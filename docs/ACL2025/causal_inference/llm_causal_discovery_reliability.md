@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eaae9ac6e8f2fd0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Reliability of Large Language Models for Causal Discovery
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: eaae9ac6e8f2fd0a
 **Code**: [https://github.com/WilliamsToTo/causality_llm](https://github.com/WilliamsToTo/causality_llm)  
 **Area**: Causal Reasoning  
 **Keywords**: Causal Discovery, LLM Reliability, Memorization, Pre-training Data, Contextual Influence  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/](https://en.papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/)  
 
 ## TL;DR
 Using pre-training corpora accessible via open-source LLMs (OLMo, BLOOM), this study empirically validates the "Causal Parrot" hypothesis—that an LLM's ability to identify causal relationships is highly correlated with the frequency of that relationship in the pre-training data (Spearman $r=0.9$), and that the presence of erroneous causal relationships and changes in context significantly affect prediction reliability.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70a0e82b212b34f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/audio_super-resolution_with_latent_bridge_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/audio_super-resolution_with_latent_bridge_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Audio Super-Resolution with Latent Bridge Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17609](https://arxiv.org/abs/2509.17609)  
 **Code**: Available (Demo: [https://AudioLBM.github.io/](https://AudioLBM.github.io/))  
 **Area**: Audio Super-Resolution / Generative Models
-**Keywords**: Audio super-resolution, latent bridge model, frequency-aware training, cascaded super-resolution, any-to-192kHz
+**Keywords**: Audio super-resolution, latent bridge model, frequency-aware training, cascaded super-resolution, any-to-192kHz  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/audio_super-resolution_with_latent_bridge_models/](https://en.papernotes.org/NeurIPS2025/image_restoration/audio_super-resolution_with_latent_bridge_models/)  
 
 ## TL;DR
 

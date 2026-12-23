@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82c1832be7d7b062
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/speechjudge_towards_human-level_judgment_for_speech_naturalness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/speechjudge_towards_human-level_judgment_for_speech_naturalness/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeechJudge: Towards Human-Level Judgment for Speech Naturalness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I9ED9VWZq6](https://openreview.net/forum?id=I9ED9VWZq6)  
 **Code**: https://github.com/AmphionTeam/SpeechJudge  
 **Area**: Speech Synthesis / Reward Models / Human Preference Alignment  
-**Keywords**: Speech Naturalness, Human Preference Dataset, Generative Reward Model, GRPO, AudioLLM
+**Keywords**: Speech Naturalness, Human Preference Dataset, Generative Reward Model, GRPO, AudioLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/speechjudge_towards_human-level_judgment_for_speech_naturalness/](https://en.papernotes.org/ICLR2026/audio_speech/speechjudge_towards_human-level_judgment_for_speech_naturalness/)  
 
 ## TL;DR
 To fill the missing puzzle piece of "large-scale human preference corpora for naturalness" in speech synthesis, this paper introduces a comprehensive toolkit: a dataset (99K preference pairs), a benchmark (1000 high-consistency samples), and a reward model. By utilizing a "SFT cold-start + GRPO reinforcement" two-stage strategy, Qwen2.5-Omni-7B is trained into a generative reward model, SpeechJudge-GRM. It achieves a 77.2% accuracy rate (79.4% with inference-time voting) in judging speech naturalness, significantly outperforming the classic Bradley-Terry reward model (72.7%).

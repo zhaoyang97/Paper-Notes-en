@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41a5c9a9b9ac87ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reforming the Mechanism: Editing Reasoning Patterns in LLMs with Circuit Reshaping
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Af16P0ODP6](https://openreview.net/forum?id=Af16P0ODP6)  
 **Code**: https://github.com/LzyFischer/REdit  
 **Area**: Interpretability / Model Editing / LLM Reasoning  
-**Keywords**: Reasoning Editing, Neural Circuits, Contrastive Learning, Model Editing, Propositional Logic
+**Keywords**: Reasoning Editing, Neural Circuits, Contrastive Learning, Model Editing, Propositional Logic  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/](https://en.papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/)  
 
 ## TL;DR
 This paper proposes a new paradigm called "Reasoning Editing"—modifying a specific reasoning pattern in LLMs without affecting other reasoning capabilities. It identifies the "Circuit-Interference Law" (the more neural circuits of two reasoning patterns overlap, the stronger the editing interference). Based on this, it introduces REdit: actively "reshaping circuits" via contrastive learning to decouple overlapping circuits before editing. This simultaneously improves Generality and Locality, consistently outperforming editing baselines like LoRA, ROME, and AlphaEdit on propositional logic tasks using Qwen2.5-3B.

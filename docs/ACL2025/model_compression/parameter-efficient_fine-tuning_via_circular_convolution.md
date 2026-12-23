@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3234ba51c57aab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # C3A: Parameter-Efficient Fine-Tuning via Circular Convolution
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.19342](https://arxiv.org/abs/2407.19342)  
 **Code**: [https://huggingface.co/docs/peft](https://huggingface.co/docs/peft) (integrated into HuggingFace PEFT)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
-**Keywords**: circular convolution, LoRA, PEFT, FFT, parameter-efficient fine-tuning
+**Keywords**: circular convolution, LoRA, PEFT, FFT, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/](https://en.papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/)  
 
 ## TL;DR
 This paper proposes C3A, a method that replaces the low-rank matrix decomposition of LoRA with a circular convolution operator to achieve parameter-efficient fine-tuning. Its key advantage is the decoupling of matrix rank and parameter size, enabling high-rank adaptation with few parameters. Meanwhile, it maintains computational and memory efficiency comparable to LoRA via FFT, consistently outperforming LoRA and its variants across multiple fine-tuning tasks.

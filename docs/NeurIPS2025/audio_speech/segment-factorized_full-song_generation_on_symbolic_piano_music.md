@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61450a61ac21cd76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment-Factorized Full-Song Generation on Symbolic Piano Music
 
 **Conference**: NeurIPS 2025 (AI for Music Workshop)
 **arXiv**: [2510.05881](https://arxiv.org/abs/2510.05881)  
 **Code**: [Available](https://github.com/eri24816/segmented-full-song-gen)  
 **Area**: Music Generation / Object Detection (classification label)
-**Keywords**: symbolic music generation, full-song generation, Transformer, structure modeling, human-AI co-creation
+**Keywords**: symbolic music generation, full-song generation, Transformer, structure modeling, human-AI co-creation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/](https://en.papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/)  
 
 ## TL;DR
 This paper proposes the Segmented Full-Song (SFS) model, which decomposes a song into segments and autoregressively generates each segment by attending selectively to structurally relevant context. SFS achieves faster and more structurally coherent full-song piano generation compared to existing methods, while supporting interactive human-AI co-creation.

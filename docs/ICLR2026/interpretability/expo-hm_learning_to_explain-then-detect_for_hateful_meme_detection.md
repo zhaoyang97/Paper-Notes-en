@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c7df04c533ab7ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExPO-HM: Learning to Explain-then-Detect for Hateful Meme Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.08630](https://arxiv.org/abs/2510.08630)  
 **Code**: [GitHub](https://github.com/JingbiaoMei/ExPO-HM)  
 **Area**: Interpretability  
-**Keywords**: Hateful meme detection, multimodal, GRPO, curriculum learning, conditional decision entropy, interpretability
+**Keywords**: Hateful meme detection, multimodal, GRPO, curriculum learning, conditional decision entropy, interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/](https://en.papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5384ab61bdfa12f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/) for clean math rendering, diagrams, and cross-venue search.
+
 # G2HFNet: GeoGran-Aware Hierarchical Feature Fusion Network for Salient Object Detection in Optical Remote Sensing Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12680](https://arxiv.org/abs/2603.12680)  
 **Code**: To be confirmed  
 **Area**: Image Segmentation / Remote Sensing / Salient Object Detection  
-**Keywords**: Salient Object Detection, Optical Remote Sensing Images, Multi-scale Detail Enhancement, Dual-branch Geometric-Granularity Complementarity, Hierarchical Feature Fusion
+**Keywords**: Salient Object Detection, Optical Remote Sensing Images, Multi-scale Detail Enhancement, Dual-branch Geometric-Granularity Complementarity, Hierarchical Feature Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/](https://en.papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/)  
 
 ## TL;DR
 This paper proposes G2HFNet, which designs differentiated optimization strategies for features at different levels through four modules: Multi-scale Detail Enhancement (MDE), Dual-branch Geometric-Granularity Complementarity (DGC), Deep Semantic Perception (DSP), and Local-Global Guided Fusion (LGF), comprehensively outperforming SOTA on three remote sensing salient object detection datasets.

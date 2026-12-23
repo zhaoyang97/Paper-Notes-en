@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22b42446ab296c8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/free-form_motion_control_controlling_the_6d_poses_of_camera_and_objects_in_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/free-form_motion_control_controlling_the_6d_poses_of_camera_and_objects_in_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free-Form Motion Control: Controlling the 6D Poses of Camera and Objects in Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.01425](https://arxiv.org/abs/2501.01425)  
 **Code**: [https://henghuiding.com/SynFMC/](https://henghuiding.com/SynFMC/)  
 **Area**: Video Generation
-**Keywords**: video generation, 6D pose control, camera motion, object motion, synthetic dataset, text-to-video
+**Keywords**: video generation, 6D pose control, camera motion, object motion, synthetic dataset, text-to-video  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/free-form_motion_control_controlling_the_6d_poses_of_camera_and_objects_in_video/](https://en.papernotes.org/ICCV2025/video_generation/free-form_motion_control_controlling_the_6d_poses_of_camera_and_objects_in_video/)  
 
 ## TL;DR
 

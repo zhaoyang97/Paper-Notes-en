@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9ea7a20d8f2537a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolarFree: Polarization-based Reflection-Free Imaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18055](https://arxiv.org/abs/2503.18055)  
 **Code**: [https://github.com/mdyao/PolarFree](https://github.com/mdyao/PolarFree)  
 **Area**: Image Restoration  
-**Keywords**: Reflection Removal, Polarization Imaging, Diffusion Models, Large-scale Dataset, Frequency Domain Loss
+**Keywords**: Reflection Removal, Polarization Imaging, Diffusion Models, Large-scale Dataset, Frequency Domain Loss  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/](https://en.papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/)  
 
 ## TL;DR
 A large-scale RGB-polarization dataset, PolaRGB, consisting of 6,500 pairs was constructed. A two-stage network, PolarFree, was proposed, which first employs a conditional diffusion model to generate a reflection-free prior and then utilizes a de-reflection backbone network to separate the transmission layer. This approach outperforms previous methods by approximately 2dB PSNR in polarization-guided reflection removal.

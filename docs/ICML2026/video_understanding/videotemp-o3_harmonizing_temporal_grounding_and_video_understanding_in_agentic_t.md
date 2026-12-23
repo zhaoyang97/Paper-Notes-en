@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1530c7e31c4d0eda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/videotemp-o3_harmonizing_temporal_grounding_and_video_understanding_in_agentic_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/videotemp-o3_harmonizing_temporal_grounding_and_video_understanding_in_agentic_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoTemp-o3: Harmonizing Temporal Grounding and Video Understanding in Agentic Thinking
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07801](https://arxiv.org/abs/2602.07801)  
 **Code**: TBD  
 **Area**: Video Understanding / Agent / Multimodal VLM  
-**Keywords**: Long Video Understanding, Temporal Grounding, Agentic Thinking, Multi-round Tool Use, Penalty-aware RL
+**Keywords**: Long Video Understanding, Temporal Grounding, Agentic Thinking, Multi-round Tool Use, Penalty-aware RL  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/videotemp-o3_harmonizing_temporal_grounding_and_video_understanding_in_agentic_t/](https://en.papernotes.org/ICML2026/video_understanding/videotemp-o3_harmonizing_temporal_grounding_and_video_understanding_in_agentic_t/)  
 
 ## TL;DR
 VideoTemp-o3 is a unified agentic video understanding framework. By joint modeling of temporal grounding and video QA through a **unified masking strategy for cold-start SFT** and a **penalty-aware IoU reward**, it achieves high-quality multi-round iterative grounding and precise answering in long video understanding. It reaches an mIoU of 15.6% on ultra-long videos (> 20 minutes), surpassing Gemini-2.5-Pro's 14.8%.

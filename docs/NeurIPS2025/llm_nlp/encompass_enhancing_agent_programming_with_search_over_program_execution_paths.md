@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62110c76d381d9c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnCompass: Enhancing Agent Programming with Search Over Program Execution Paths
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03571](https://arxiv.org/abs/2512.03571)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: Agent framework, inference-time search, nondeterministic programming, Beam Search, program execution paths
+**Keywords**: Agent framework, inference-time search, nondeterministic programming, Beam Search, program execution paths  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/](https://en.papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/)  
 
 ## TL;DR
 This paper proposes the Probabilistic Angelic Nondeterminism (PAN) programming model and the EnCompass Python framework, which decouple an agent's core workflow logic from its inference-time search strategy. Programmers only need to insert `branchpoint()` markers at LLM call sites and switch among best-of-N, beam search, tree search, and other strategies via a few configuration parameters, reducing the amount of code modification by 3–6×.

@@ -14,6 +14,9 @@ content_hash: e600b9b9694e066c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent World Models Should Plan with Distances Along the Latent Manifold
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=7Hj6NN2ymu](https://openreview.net/forum?id=7Hj6NN2ymu)  
 **Code**: [https://github.com/youzunzhi/ngc-latent-manifold](https://github.com/youzunzhi/ngc-latent-manifold)  
 **Area**: Reinforcement Learning  
-**Keywords**: Latent World Models, Latent Manifold, Neighborhood Graph Cost, Goal-Conditioned Planning, CEM
+**Keywords**: Latent World Models, Latent Manifold, Neighborhood Graph Cost, Goal-Conditioned Planning, CEM  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/](https://en.papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/)  
 
 ## TL;DR
 To fix spurious low-cost basins created by ambient Euclidean terminal costs in latent world models, this paper introduces the training-free Neighborhood Graph Cost (NGC), which estimates geodesic distances along the latent manifold via shortest paths on a mutual-kNN graph and lifts LeWM's long-horizon success rates on TwoRoom and Reacher from 27.3%/80.6% to 94.6%/100.0%.

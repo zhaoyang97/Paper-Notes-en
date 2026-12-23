@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccbdb3b8cec09b39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAST-DIPS: Adjoint-Free Analytic Steps and Hard-Constrained Likelihood Correction for Diffusion-Prior Inverse Problems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=voMeZVAkKL](https://openreview.net/forum?id=voMeZVAkKL)  
 **Code**: The paper states it will be made public (See § of the original text for code and data; no specific repository link provided yet)  
 **Area**: Diffusion Models / Image Restoration (Inverse Problems)  
-**Keywords**: Diffusion Prior, Inverse Problems, Adjoint-free, ADMM, Analytic Steps
+**Keywords**: Diffusion Prior, Inverse Problems, Adjoint-free, ADMM, Analytic Steps  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/](https://en.papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/)  
 
 ## TL;DR
 FAST-DIPS replaces expensive inner MCMC or multi-step gradient loops in training-free diffusion inverse problem solvers with a set of "adjoint-free hard-constrained likelihood corrections." For each noise level, it performs a few-step ADMM correction near the denoiser prediction using closed-form projections and analytically optimal step sizes. This minimizes the per-layer computational budget while achieving comparable or better quality across eight linear/nonlinear restoration tasks, with speedups up to 19.5×.

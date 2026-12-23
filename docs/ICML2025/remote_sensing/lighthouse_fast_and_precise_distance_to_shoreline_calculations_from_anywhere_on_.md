@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 727179920ca63bf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIGHTHOUSE: Fast and Precise Distance to Shoreline Calculations from Anywhere on Earth
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.18842](https://arxiv.org/abs/2506.18842)  
 **Code**: [github.com/allenai/lighthouse](https://github.com/allenai/lighthouse) (Apache 2.0)  
 **Area**: Remote Sensing  
-**Keywords**: Shoreline distance calculation, Spherical Voronoi tessellation, BallTree, High-resolution land cover, Real-time geographic query
+**Keywords**: Shoreline distance calculation, Spherical Voronoi tessellation, BallTree, High-resolution land cover, Real-time geographic query  
+**Web**: [https://en.papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/](https://en.papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/)  
 
 ## TL;DR
 

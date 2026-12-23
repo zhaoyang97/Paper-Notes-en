@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5cddbc5cdf96c006
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FASTer: Toward Powerful and Efficient Autoregressive Vision-Language-Action Models with Learnable Action Tokenizer and Block-wise Decoding
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 5cddbc5cdf96c006
 **Code**: Not yet released  
 **Area**: Robotics / Embodied AI / Efficient VLA  
 **Keywords**: Vision-Language-Action models, action tokenizer, Residual Vector Quantization, block-wise decoding, robot generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/](https://en.papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/)  
 
 ## TL;DR
 FASTer compresses continuous robot actions into structured discrete action codes and utilizes block-wise autoregressive VLA to generate action tokens in blocks. This approach significantly reduces autoregressive inference latency while maintaining high control precision, outperforming existing VLA baselines across various simulated and real-world robot platforms.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8a746ab8bf4a47b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProbPose: A Probabilistic Approach to 2D Human Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02254](https://arxiv.org/abs/2412.02254)  
 **Code**: [https://MiraPurkrabek.github.io/ProbPose/](https://MiraPurkrabek.github.io/ProbPose/)  
 **Area**: Object Detection / Human Pose Estimation  
-**Keywords**: Human Pose Estimation, Probability Map, Out-of-Image Keypoints, OKS Loss, Calibration Probability
+**Keywords**: Human Pose Estimation, Probability Map, Out-of-Image Keypoints, OKS Loss, Calibration Probability  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/](https://en.papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/)  
 
 ## TL;DR
 

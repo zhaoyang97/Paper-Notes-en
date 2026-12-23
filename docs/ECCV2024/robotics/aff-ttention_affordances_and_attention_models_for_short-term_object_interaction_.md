@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75e266c7f0350d01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AFF-ttention! Affordances and Attention models for Short-Term Object Interaction Anticipation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.01194](https://arxiv.org/abs/2406.01194)  
 **Code**: [https://github.com/lmur98/AFFttention](https://github.com/lmur98/AFFttention)  
 **Area**: Robotics  
-**Keywords**: Short-Term Anticipation, Affordances, Egocentric Video, Attention, Object Interaction
+**Keywords**: Short-Term Anticipation, Affordances, Egocentric Video, Attention, Object Interaction  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/](https://en.papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)  
 
 ## TL;DR
 Proposes the STAformer architecture and two affordance-based modules (an environment affordance database + interaction hotspots), improving the relative performance of Short-Term object Interaction Anticipation (STA) in egocentric videos by 30-45% on Ego4D and EPIC-Kitchens.

@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 990382540f02b1e4
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Refocusing: Flexible Defocus Control from a Single Image
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=zEc0veD3LJ](https://openreview.net/forum?id=zEc0veD3LJ)  
 **Paper**: [Project Page](https://generative-refocusing.github.io/)  
 **Area**: Image Restoration  
-**Keywords**: Single-Image Refocusing, Defocus Deblurring, Bokeh Synthesis, Diffusion Models, Aperture Shape Control
+**Keywords**: Single-Image Refocusing, Defocus Deblurring, Bokeh Synthesis, Diffusion Models, Aperture Shape Control  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/](https://en.papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/)  
 
 ## TL;DR
 This paper introduces Generative Refocusing (GenRefocus), a two-stage FLUX-based diffusion framework that decouples single-image refocusing into all-in-focus deblurring (DeblurNet) and defocus-map-driven bokeh synthesis (BokehNet), completing missing supervision in real bokeh datasets to achieve state-of-the-art deblurring, bokeh rendering, and refocusing with custom aperture-shape control.

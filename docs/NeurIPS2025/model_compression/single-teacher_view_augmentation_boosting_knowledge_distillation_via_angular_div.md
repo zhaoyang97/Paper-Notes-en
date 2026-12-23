@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 64529631f1bac12d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single-Teacher View Augmentation: Boosting Knowledge Distillation via Angular Diversity
 
 **Conference**: NeurIPS 2025  
@@ -22,6 +25,7 @@ content_hash: 64529631f1bac12d
 **Code**: [github.com/june6423/Angular-KD](https://github.com/june6423/Angular-KD)  
 **Area**: Model Compression  
 **Keywords**: Knowledge Distillation, Knowledge Augmentation, Angular Diversity, Ensemble Learning, Model Compression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/](https://en.papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6ed6f3a7f903ccf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small Data, Big Noise: Adversarial Training for Robust Parameter-Efficient Fine-Tuning
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.10610](https://arxiv.org/abs/2606.10610)  
 **Code**: https://github.com/shaham-lab/SDBN  
 **Area**: LLM Efficiency / Parameter-Efficient Fine-Tuning / Adversarial Training / Robust Optimization  
-**Keywords**: PEFT, LoRA, Adversarial Training, Robust Optimization, Low-Resource, Character-level Noise
+**Keywords**: PEFT, LoRA, Adversarial Training, Robust Optimization, Low-Resource, Character-level Noise  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/](https://en.papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/)  
 
 ## TL;DR
 This paper integrates adversarial training into Parameter-Efficient Fine-Tuning (PEFT). By employing a unified robust optimization framework, SDBN, it generates worst-case perturbations in the embedding space. Specific discrete uncertainty sets are introduced for "tokenization-breaking character noise" and "generative tasks." This approach significantly enhances the robustness of LoRA/Adapter/BitFit in low-data and noisy scenarios without adding trainable parameters or increasing VRAM.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6a1b9c972bc483b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/laca_crosslingual_absa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/laca_crosslingual_absa/) for clean math rendering, diagrams, and cross-venue search.
+
 # LACA: Improving Cross-lingual Aspect-Based Sentiment Analysis with LLM Data Augmentation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 6a1b9c972bc483b7
 **Code**: [https://nlp.kiv.zcu.cz](https://nlp.kiv.zcu.cz)  
 **Area**: Multilingual Translation  
 **Keywords**: Cross-lingual ABSA, LLM Data Augmentation, Pseudo-labelled Data, Multilingual Sentiment, Zero-shot Transfer  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/laca_crosslingual_absa/](https://en.papernotes.org/ACL2025/multilingual_mt/laca_crosslingual_absa/)  
 
 ## TL;DR
 

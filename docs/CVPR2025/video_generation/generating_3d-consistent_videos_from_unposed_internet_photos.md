@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23654e49e4cb9fc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating 3D-Consistent Videos from Unposed Internet Photos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.13549](https://arxiv.org/abs/2411.13549)  
 **Code**: None (demo available on project page)  
 **Area**: Video Generation  
-**Keywords**: Video Generation, 3D Consistency, Internet Photos, Multi-view Learning, Self-supervised
+**Keywords**: Video Generation, 3D Consistency, Internet Photos, Multi-view Learning, Self-supervised  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/](https://en.papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/)  
 
 ## TL;DR
 This paper proposes KFC-W, a self-supervised method for generating 3D-consistent videos from unposed Internet photos. By jointly training multi-view inpainting and view interpolation objectives on a video diffusion model without any 3D annotations (such as camera parameters), the generated videos outperform the commercial model Luma Dream Machine in both geometric and appearance consistency.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d611a0c7f92504bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # S3R-GS: Streamlining the Pipeline for Large-Scale Street Scene Reconstruction
 
 ## Paper Information
@@ -16,6 +19,7 @@ content_hash: d611a0c7f92504bc
 - **arXiv**: [2503.08217](https://arxiv.org/abs/2503.08217)
 - **Area**: 3D Vision
 - **Keywords**: 3D Gaussian Splatting, large-scale street scene reconstruction, autonomous driving, dynamic scenes, computational efficiency
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/](https://en.papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/)
 
 ## TL;DR
 S3R-GS identifies three major computational redundancies in conventional street scene reconstruction pipelines—unnecessary local-to-global coordinate transformations, excessive 3D-to-2D projections, and inefficient rendering of distant content—and proposes instance-specific projection, temporal visibility filtering, and adaptive level-of-detail (LOD) strategies to reduce reconstruction time to 20%–50% of competing methods while maintaining state-of-the-art rendering quality.

@@ -14,6 +14,9 @@ content_hash: 1da3585752a7d04b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=W98s9QNzlX](https://openreview.net/forum?id=W98s9QNzlX)  
 **Code**: [https://github.com/ewang26/HorizonMath](https://github.com/ewang26/HorizonMath)  
 **Area**: LLM Evaluation  
-**Keywords**: HorizonMath, Mathematical Discovery, Automatic Verification, Generator-Verifier Gap, Reasoning Evaluation
+**Keywords**: HorizonMath, Mathematical Discovery, Automatic Verification, Generator-Verifier Gap, Reasoning Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/](https://en.papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/)  
 
 ## TL;DR
 This paper introduces HorizonMath, an open-source benchmark of 113 predominantly unsolved research-level mathematics problems paired with an automated compliance-and-verification framework that exploits the generator-verifier gap to measure autonomous mathematical discovery, uncovering six novel research results in the process.

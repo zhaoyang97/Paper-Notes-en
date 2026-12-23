@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5e9030e5311b709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difference-Aware Retrieval Policies for Imitation Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9AA27en4go](https://openreview.net/forum?id=9AA27en4go)  
 **Code**: TBD  
 **Area**: Robotics / Imitation Learning  
-**Keywords**: Imitation Learning, Behavior Cloning, Retrieval-Augmented, Manifold Regularization, Laplacian Smoothing
+**Keywords**: Imitation Learning, Behavior Cloning, Retrieval-Augmented, Manifold Regularization, Laplacian Smoothing  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/](https://en.papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/)  
 
 ## TL;DR
 DARP reparameterizes imitation learning from a global "state → action" mapping into a semi-parametric retrieval strategy: it retrieves $k$ nearest neighbors from expert data, predicts actions based on the difference vectors between each neighbor and the query state, and performs permutation-invariant aggregation. Theoretically equivalent to a parameter-free Laplacian smoothing, DARP consistently improves performance over standard Behavior Cloning by 15–46% across MuJoCo, Robosuite, and RoboCasa.

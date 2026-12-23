@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a94579f394d08ea3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust and Efficient Federated Low-Rank Adaptation with Heterogeneous Clients
 
 **Conference**: ACL 2025 (Long Paper, pp. 416–429)  
@@ -23,7 +26,8 @@ content_hash: a94579f394d08ea3
 **Authors**: Jabin Koo, Minwoo Jang, Jungseul Ok (POSTECH, South Korea)
 **Code**: Not publicly available  
 **Area**: Federated Learning / Parameter-Efficient Fine-Tuning / Large Language Models  
-**Keywords**: federated learning, LoRA, Aggregation Discordance, Alternating Freeze, Adaptive Rank Selection, Communication Efficiency
+**Keywords**: federated learning, LoRA, Aggregation Discordance, Alternating Freeze, Adaptive Rank Selection, Communication Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/](https://en.papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/)  
 
 ## TL;DR
 Proposes LoRA-A² (Low Rank Adaptation with Alternating freeze and Adaptive rank selection), which addresses the aggregation discordance problem in federated LoRA by alternately freezing matrices A and B. Combined with an adaptive rank selection mechanism, it significantly compresses upload parameter volume (up to 99.8% reduction) while maintaining robustness, outperforming existing methods significantly, especially in low-rank and high data heterogeneity scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efa8897218c15005
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/citylens_evaluating_large_vision-language_models_for_urban_socioeconomic_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/citylens_evaluating_large_vision-language_models_for_urban_socioeconomic_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CityLens: Evaluating Large Vision-Language Models for Urban Socioeconomic Sensing
 
 **Conference**: ICLR2026  
 **arXiv**: [2506.00530](https://arxiv.org/abs/2506.00530)  
 **Code**: [https://github.com/tsinghua-fib-lab/CityLens](https://github.com/tsinghua-fib-lab/CityLens)  
 **Area**: Multimodal VLMs  
-**Keywords**: urban computing, socioeconomic sensing, benchmark, vision-language model, street view
+**Keywords**: urban computing, socioeconomic sensing, benchmark, vision-language model, street view  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/citylens_evaluating_large_vision-language_models_for_urban_socioeconomic_sensing/](https://en.papernotes.org/ICLR2026/multimodal_vlm/citylens_evaluating_large_vision-language_models_for_urban_socioeconomic_sensing/)  
 
 ## TL;DR
 The authors construct CityLens, the largest urban socioeconomic sensing benchmark to date (covering 17 cities, 6 domains, and 11 prediction tasks). It evaluates 17 LVLMs across three paradigms—direct prediction, normalized estimation, and feature-based regression—to infer socioeconomic indicators from satellite and street-view images. The results reveal that general LVLMs still lag behind domain-specific contrastive learning methods in most tasks.

@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 59e24db9910dfb42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/catching_shortcuts_a_framework_for_evaluating_shortcuts_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/catching_shortcuts_a_framework_for_evaluating_shortcuts_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Catching Shortcuts: A Framework for Evaluating Shortcuts in Large Language Models
 
 **Conference**: ACL 2025  
 **Area**: LLM/NLP  
-**Keywords**: Shortcut learning, spurious correlation, evaluation framework, LLM robustness, bias detection
+**Keywords**: Shortcut learning, spurious correlation, evaluation framework, LLM robustness, bias detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/catching_shortcuts_a_framework_for_evaluating_shortcuts_in_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/catching_shortcuts_a_framework_for_evaluating_shortcuts_in_large_language_models/)  
 
 ## TL;DR
 This paper proposes a systematic framework to detect and evaluate the phenomenon of shortcut learning in large language models (LLMs). By constructing contrastive test sets and diagnostic metrics, it reveals that LLMs rely on spurious correlations rather than true semantic understanding across multiple NLP tasks.

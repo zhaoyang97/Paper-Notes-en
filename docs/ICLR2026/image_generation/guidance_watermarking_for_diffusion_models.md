@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cb4b6b1f48eba7a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guidance Watermarking for Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cb4b6b1f48eba7a1
 **Code**: TBD  
 **Area**: Image Generation / AIGC Watermarking  
 **Keywords**: Diffusion model watermarking, guided diffusion, in-generation watermarking, robustness, PCGrad  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/)  
 
 ## TL;DR
 This paper proposes a "Guidance Watermarking" method: using any off-the-shelf post-hoc watermark decoder to backpropagate gradients and guide the diffusion sampling trajectory. This converts any post-hoc watermarking scheme into an in-generation watermark at zero cost, without retraining the diffusion model or the decoder, while inheriting or even enhancing the decoder's robustness.

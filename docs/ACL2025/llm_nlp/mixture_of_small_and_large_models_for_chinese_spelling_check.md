@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dceac862f3b96acb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mixture_of_small_and_large_models_for_chinese_spelling_check/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mixture_of_small_and_large_models_for_chinese_spelling_check/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Small and Large Models for Chinese Spelling Check
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.06887](https://arxiv.org/abs/2506.06887)  
 **Code**: [https://github.com/zhqiao-nlp/MSLLM](https://github.com/zhqiao-nlp/MSLLM)  
 **Area**: Others  
-**Keywords**: Chinese Spelling Check, Model Mixture, Beam Search, BERT, Large Language Models
+**Keywords**: Chinese Spelling Check, Model Mixture, Beam Search, BERT, Large Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mixture_of_small_and_large_models_for_chinese_spelling_check/](https://en.papernotes.org/ACL2025/llm_nlp/mixture_of_small_and_large_models_for_chinese_spelling_check/)  
 
 ## TL;DR
 

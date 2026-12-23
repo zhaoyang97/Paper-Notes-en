@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db3753e79506f381
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/optimizing_for_the_shortest_path_in_denoising_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/optimizing_for_the_shortest_path_in_denoising_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing for the Shortest Path in Denoising Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03265](https://arxiv.org/abs/2503.03265)  
 **Code**: [GitHub](https://github.com/UnicomAI/ShortDF)  
 **Area**: Image Generation/Diffusion Model Acceleration  
-**Keywords**: Diffusion model acceleration, shortest path optimization, residual propagation, graph theory, DDIM
+**Keywords**: Diffusion model acceleration, shortest path optimization, residual propagation, graph theory, DDIM  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/optimizing_for_the_shortest_path_in_denoising_diffusion_model/](https://en.papernotes.org/CVPR2025/image_generation/optimizing_for_the_shortest_path_in_denoising_diffusion_model/)  
 
 ## TL;DR
 

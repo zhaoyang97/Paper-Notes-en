@@ -15,12 +15,16 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rubric-Guided Process Reward for Stepwise Model Routing
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1222/)  
 **Area**: LLM Reasoning  
-**Keywords**: Stepwise Model Routing, Process Reward, Rubric-based Evaluation, Large Reasoning Models, Reinforcement Learning
+**Keywords**: Stepwise Model Routing, Process Reward, Rubric-based Evaluation, Large Reasoning Models, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/](https://en.papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/)  
 
 ## TL;DR
 Addressing the deceptive alignment trap of outcome-only rewards in stepwise model routing, RoRo trains a Rubricor and a Judge via alternating optimization and statistical validation gates to deliver dense process rewards, significantly boosting reasoning accuracy under tight compute budgets via GRPO.

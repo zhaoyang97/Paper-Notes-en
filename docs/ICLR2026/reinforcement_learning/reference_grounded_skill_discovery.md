@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb6c0f9a078a928b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reference_grounded_skill_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reference_grounded_skill_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reference Grounded Skill Discovery
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IaGf8Eh5Uo](https://openreview.net/forum?id=IaGf8Eh5Uo)  
 **Code**: TBD (Project page: seungeunrho.github.io/projects/RGSD)  
 **Area**: Reinforcement Learning / Unsupervised Skill Discovery  
-**Keywords**: Skill Discovery, High-DoF Control, Contrastive Learning, Imitation Learning, Humanoid Robots
+**Keywords**: Skill Discovery, High-DoF Control, Contrastive Learning, Imitation Learning, Humanoid Robots  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reference_grounded_skill_discovery/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reference_grounded_skill_discovery/)  
 
 ## TL;DR
 RGSD utilizes reference motion data to first "ground" the latent skill space onto a semantically meaningful unit hypersphere (via contrastive pre-training). It then performs simultaneous imitation and exploration within this structured space, successfully scaling unsupervised skill discovery to a 69-DoF SMPL humanoid. This enables the high-fidelity reproduction of walking, running, sidestepping, and punching, while discovering new style-consistent variants.

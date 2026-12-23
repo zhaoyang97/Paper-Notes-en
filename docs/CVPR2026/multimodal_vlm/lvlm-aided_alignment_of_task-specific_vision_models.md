@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b94126584c80554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/lvlm-aided_alignment_of_task-specific_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/lvlm-aided_alignment_of_task-specific_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LVLM-Aided Alignment of Task-Specific Vision Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.21985](https://arxiv.org/abs/2512.21985)  
 **Code**: https://github.com/alexanderkoebler/LVLM-VA (Available)  
 **Area**: Multimodal VLM / Explainable AI / Model Alignment  
-**Keywords**: Spurious correlation, shortcut mitigation, LVLM critic, XAI, worst-group accuracy
+**Keywords**: Spurious correlation, shortcut mitigation, LVLM critic, XAI, worst-group accuracy  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/lvlm-aided_alignment_of_task-specific_vision_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/lvlm-aided_alignment_of_task-specific_vision_models/)  
 
 ## TL;DR
 Using a Large Vision-Language Model (LVLM) as a "translator," this work translates explanation maps of small specific vision models into natural language and turns human category-level descriptions into per-sample error-correction masks. This allows small models to break free from reliance on spurious features (shortcuts) without requiring **fine-grained per-image annotation**, significantly improving worst-group accuracy on synthetic and real medical data.

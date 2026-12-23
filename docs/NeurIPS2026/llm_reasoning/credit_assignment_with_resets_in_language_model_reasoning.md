@@ -13,12 +13,16 @@ date: 2026-10-29
 content_hash: 730235c8fc6acfab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Credit Assignment with Resets in Language Model Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.25507](https://arxiv.org/abs/2605.25507)  
 **Area**: Reasoning  
-**Keywords**: reinforcement learning, credit assignment, language model reasoning, state resets, Conservative Policy Iteration
+**Keywords**: reinforcement learning, credit assignment, language model reasoning, state resets, Conservative Policy Iteration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/)  
 
 ## TL;DR
 This paper introduces reset-based reinforcement learning with verifiable rewards (RRPO and SRPO), enabling models to self-localize the first erroneous reasoning thought and resample counterfactual suffixes, provably and empirically overcoming the uniform credit assignment bottleneck in multi-step reasoning.

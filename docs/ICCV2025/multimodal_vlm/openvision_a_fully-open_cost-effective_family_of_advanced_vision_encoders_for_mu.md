@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ac38e4cccb93767
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/openvision_a_fully-open_cost-effective_family_of_advanced_vision_encoders_for_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/openvision_a_fully-open_cost-effective_family_of_advanced_vision_encoders_for_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenVision: A Fully-Open, Cost-Effective Family of Advanced Vision Encoders for Multimodal Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.04601](https://arxiv.org/abs/2505.04601)  
 **Code**: [https://github.com/UCSC-VLAA/OpenVision](https://github.com/UCSC-VLAA/OpenVision)  
 **Area**: Multimodal VLM / Vision Encoders
-**Keywords**: CLIP, Vision Encoder, Open Source, Multimodal Learning, LLaVA
+**Keywords**: CLIP, Vision Encoder, Open Source, Multimodal Learning, LLaVA  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/openvision_a_fully-open_cost-effective_family_of_advanced_vision_encoders_for_mu/](https://en.papernotes.org/ICCV2025/multimodal_vlm/openvision_a_fully-open_cost-effective_family_of_advanced_vision_encoders_for_mu/)  
 
 ## TL;DR
 

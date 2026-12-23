@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9f72230ce9780c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # TOD³Cap: Towards 3D Dense Captioning in Outdoor Scenes
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.19589](https://arxiv.org/abs/2403.19589)  
 **Code**: [https://github.com/jxbbb/TOD3Cap](https://github.com/jxbbb/TOD3Cap)  
 **Area**: Autonomous Driving / 3D Vision-Language  
-**Keywords**: 3D dense captioning, outdoor scenes, BEV, Relation Q-Former, LLaMA-Adapter
+**Keywords**: 3D dense captioning, outdoor scenes, BEV, Relation Q-Former, LLaMA-Adapter  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/](https://en.papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)  
 
 ## TL;DR
 This work pioneeringly proposes the task of outdoor 3D dense captioning, constructs the million-scale dataset TOD3Cap (2.3M captions across 850 scenes), and designs an end-to-end network based on BEV features + Relation Q-Former + LLaMA-Adapter, outperforming adapted indoor-based methods by +9.6 CIDEr@0.5IoU.

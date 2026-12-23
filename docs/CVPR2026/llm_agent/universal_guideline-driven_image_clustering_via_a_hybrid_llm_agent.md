@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c79b6febf06e75c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Guideline-Driven Image Clustering via a Hybrid LLM Agent
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Universal_Guideline-Driven_Image_Clustering_via_a_Hybrid_LLM_Agent_CVPR_2026_paper.html)  
 **Code**: https://clustering-agent.github.io/ (Project Page)  
 **Area**: LLM Agent / Image Clustering  
-**Keywords**: Text-guided clustering, concept-proxy, instruction-aware embedding, minimum spanning tree (MST), training-free
+**Keywords**: Text-guided clustering, concept-proxy, instruction-aware embedding, minimum spanning tree (MST), training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/](https://en.papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/)  
 
 ## TL;DR
 This paper proposes the first training-free hybrid LLM agent that unifies various image clustering scenarios (general / fine-grained / multi-view / long-tail) via "text guidelines." It first uses an MLLM to translate images into "concept-proxy captions" and then passes them to an instruction-aware embedding model, resulting in guideline-aligned embeddings fed directly into traditional clustering algorithms. When the number of clusters is unknown, an LLM traversal based on a Minimum Spanning Tree (MST) is used to selectively merge small clusters, reducing expensive LLM calls from $O(M^2)$ to $O(M\log M)$. This approach outperforms specialized training-based methods across four task categories.

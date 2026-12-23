@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59cb6f5e7ecdd4b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Inventory Optimization in Non-Stationary Environment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mkl9iIXIr2](https://openreview.net/forum?id=mkl9iIXIr2)  
 **Code**: TBD  
 **Area**: Learning Theory / Online Convex Optimization  
-**Keywords**: Online Inventory Optimization, Dynamic Regret, Online Convex Optimization, Smoothed Online Optimization, Switching Cost
+**Keywords**: Online Inventory Optimization, Dynamic Regret, Online Convex Optimization, Smoothed Online Optimization, Switching Cost  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/](https://en.papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/)  
 
 ## TL;DR
 This paper proposes a "two-stage projection + doubling trick" algorithm for Online Inventory Optimization (OIO) under non-stationary demand. By transforming the inventory carry-over constraint into a switching cost proportional to the sell-out period, the authors reduce OIO to Smoothed Online Convex Optimization (SOCO). They provide the first near-optimal dynamic regret bound of $\tilde{O}(\sqrt{L_{\max}T(1+P_T)})$ along with a matching lower bound of $\Omega(\sqrt{L_{\max}T})$.

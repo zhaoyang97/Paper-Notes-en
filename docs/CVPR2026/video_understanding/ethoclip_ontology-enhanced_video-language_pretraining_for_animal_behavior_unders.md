@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 969571fbdfb42b5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # EthoCLIP: Ontology-Enhanced Video-Language Pretraining for Animal Behavior Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 969571fbdfb42b5a
 **Code**: https://github.com/PRIS-CV/AnimalBand (Available)  
 **Area**: Video Understanding  
 **Keywords**: Animal behavior understanding, video-language contrastive learning, ontological knowledge, hierarchical graph attention, data scarcity  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/](https://en.papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/)  
 
 ## TL;DR
 Addressing the "extreme data scarcity" in animal behavior videos, this paper injects the expert-constructed Neuro Behavior Ontology (NBO) as an inductive bias into CLIP-style video-language contrastive learning. The authors first construct the AnimalBand dataset (74,000 videos) using a unified ontological labeling scheme. They then explicitly encode "parent-child/synonym" relationships between behavioral labels using Ontological Semantic Embedding (OSE) and Ontology-Aware Graph Modeling (OAGM). EthoCLIP significantly outperforms traditional backbones and general VLMs in transfer and classification, approaching full-scale performance with only 40%–60% of the data.

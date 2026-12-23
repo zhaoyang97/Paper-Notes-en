@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a8a7fe440e87793
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HaIEP2PD4S](https://openreview.net/forum?id=HaIEP2PD4S)  
 **Code**: The paper claims the full toolchain (environment / task generator / training / evaluation) has been open-sourced; however, the repository address is not provided in the main text ⚠️ Refer to the original paper  
 **Area**: Agent / Reinforcement Learning / GUI Agents  
-**Keywords**: GUI Agent, Web Agent, Offline Environment Synthesis, Knowledge-driven Task Generation, GRPO Reinforcement Learning
+**Keywords**: GUI Agent, Web Agent, Offline Environment Synthesis, Knowledge-driven Task Generation, GRPO Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/](https://en.papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/)  
 
 ## TL;DR
 WebFactory redefines "training GUI agents" as a problem of distilling internet knowledge compressed within LLMs into executable grounded actions. By using a fully automated closed-loop pipeline—high-fidelity offline website synthesis via LLMs → knowledge-driven verifiable task generation → trajectory collection via strong LLMs → RL training with decomposed rewards—a 3B agent trained on only 10 synthetic websites achieves performance levels comparable to agents trained on equivalent human-annotated data and generalizes to real-world websites such as Amazon, Airbnb, and Booking.

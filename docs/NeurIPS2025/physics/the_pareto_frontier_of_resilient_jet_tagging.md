@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1f7737868a40fc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Pareto Frontier of Resilient Jet Tagging
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19431](https://arxiv.org/abs/2509.19431)  
 **Code**: [Zenodo](https://zenodo.org/) (dataset publicly available)  
 **Area**: Physics
-**Keywords**: jet tagging, Pareto frontier, resilience, model dependence, quark/gluon discrimination
+**Keywords**: jet tagging, Pareto frontier, resilience, model dependence, quark/gluon discrimination  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/](https://en.papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/)  
 
 ## TL;DR
 This work systematically evaluates the AUC–resilience trade-off across multiple architectures (DNN/PFN/EFN/ParT) for LHC jet tagging tasks, revealing that more complex models achieve higher AUC but exhibit stronger Monte Carlo model dependence. A Pareto frontier is constructed, and a case study demonstrates that low-resilience classifiers introduce bias in downstream parameter estimation even after calibration.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 58a9e9a4f6d412be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/simulating_human_memory_with_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/simulating_human_memory_with_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simulating Human Memory with Language Models
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 58a9e9a4f6d412be
 **Code**: [https://github.com/nickatomlin/simulating-memory](https://github.com/nickatomlin/simulating-memory)  
 **Area**: LLM (Other)  
 **Keywords**: Large Language Models, User Simulators, Human Memory Simulation, Working Memory Bottleneck, Cognitive Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/simulating_human_memory_with_language_models/](https://en.papernotes.org/NeurIPS2026/llm_nlp/simulating_human_memory_with_language_models/)  
 
 ## TL;DR
 Addressing the issue that frontier LLMs fail as realistic user simulators due to their superhuman verbatim memory, this paper constructs a 10-task cognitive memory benchmark and introduces Compactor—a 4-chunk capacity-constrained agent architecture that induces human-like memory retention and forgetting patterns.

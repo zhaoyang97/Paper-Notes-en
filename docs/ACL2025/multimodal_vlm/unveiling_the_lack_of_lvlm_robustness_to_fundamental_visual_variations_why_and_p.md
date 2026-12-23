@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d510d20a6638afff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Lack of LVLM Robustness to Fundamental Visual Variations: Why and Path Forward
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: d510d20a6638afff
 **Area**: Multimodal VLM  
 **Keywords**: LVLM robustness, visual variations, V2R-Bench, multimodal alignment, positional bias, visual acuity threshold  
 **Authors**: Zhiyuan Fan, Yumeng Wang, Sandeep Polisetty, Yi R. (May) Fung (Hong Kong University of Science and Technology)  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/](https://en.papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/)  
 
 ## TL;DR
 

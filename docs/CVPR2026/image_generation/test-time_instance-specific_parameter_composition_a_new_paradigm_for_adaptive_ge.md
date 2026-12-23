@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c566fce3b4d55ef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Instance-Specific Parameter Composition: A New Paradigm for Adaptive Generative Modeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27665](https://arxiv.org/abs/2603.27665)  
 **Code**: [https://github.com/tmtuan1307/Composer](https://github.com/tmtuan1307/Composer)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Adaptive Generative Models, Test-Time Parameter Composition, Low-Rank Updating, Dynamic Weights, Meta-Generator
+**Keywords**: Adaptive Generative Models, Test-Time Parameter Composition, Low-Rank Updating, Dynamic Weights, Meta-Generator  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/](https://en.papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/)  
 
 ## TL;DR
 

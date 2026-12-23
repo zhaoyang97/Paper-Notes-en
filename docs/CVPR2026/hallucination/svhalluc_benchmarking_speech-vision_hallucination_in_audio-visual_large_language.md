@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9978a092fd6111dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/svhalluc_benchmarking_speech-vision_hallucination_in_audio-visual_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/svhalluc_benchmarking_speech-vision_hallucination_in_audio-visual_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVHalluc: Benchmarking Speech-Vision Hallucination in Audio-Visual Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.02642](https://arxiv.org/abs/2606.02642)  
 **Code**: Project Page https://chenshuang-zhang.github.io/projects/svhalluc/ (No open-source repository found)  
 **Area**: Multimodal VLM / Hallucination Evaluation  
-**Keywords**: Speech-vision hallucination, Audio-visual LLM, Cross-modal alignment, Temporal understanding, Benchmark
+**Keywords**: Speech-vision hallucination, Audio-visual LLM, Cross-modal alignment, Temporal understanding, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/svhalluc_benchmarking_speech-vision_hallucination_in_audio-visual_large_language/](https://en.papernotes.org/CVPR2026/hallucination/svhalluc_benchmarking_speech-vision_hallucination_in_audio-visual_large_language/)  
 
 ## TL;DR
 SVHalluc is the first benchmark to systematically evaluate whether audio-visual large models can align **speech content** with corresponding visual signals. By designing 3 coarse-to-fine tasks for both semantic and temporal dimensions (6 tasks, 2405 samples total), experiments reveal that current open-source audio-visual LLMs perform near random guessing on most tasks, while Gemini 2.5 Pro leads significantly—the root cause is not poor unimodal perception, but a lack of cross-modal integration capability.

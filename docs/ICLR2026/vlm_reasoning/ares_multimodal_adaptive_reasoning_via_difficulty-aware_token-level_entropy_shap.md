@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb43ce6bc127cf18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level Entropy Shaping
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2g945Ngc7l](https://openreview.net/forum?id=2g945Ngc7l)  
 **Code**: https://github.com/shawn0728/ARES  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Adaptive Reasoning, Window Entropy, Difficulty Awareness, Entropy Reward Shaping, Reinforcement Learning
+**Keywords**: Adaptive Reasoning, Window Entropy, Difficulty Awareness, Entropy Reward Shaping, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/](https://en.papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/)  
 
 ## TL;DR
 ARES utilizes "window entropy" as an exploration trigger and controls exploration depth through a difficulty-aware hierarchical entropy reward. This allows multimodal reasoning models to think less on simple problems and more on difficult ones, simultaneously improving accuracy and reasoning efficiency across mathematical, logical, and multimodal benchmarks.

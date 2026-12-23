@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04ef668aac2ca776
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Multimodal Large Language Models on Cognitive Biases in Chinese Short-Video Misinformation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.06600](https://arxiv.org/abs/2601.06600)  
 **Code**: [GitHub](https://github.com/penguinnnnn/Fine-VDK)  
 **Area**: Multimodal VLM / Video Rumor Detection / Model Cognitive Bias Evaluation  
-**Keywords**: Short-Video Misinformation, Multimodal Large Language Models, Chinese Health Information, Cognitive Bias, Authority Bias
+**Keywords**: Short-Video Misinformation, Multimodal Large Language Models, Chinese Health Information, Cognitive Bias, Authority Bias  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/](https://en.papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/)  
 
 ## TL;DR
 This paper constructs a high-quality evaluation set of 200 Chinese health short-video rumors (Fine-VDK). By systematically evaluating 8 cutting-edge MLLMs using evidence chains, error types, and social cues, the study finds that Gemini-2.5-Pro is the most stable. However, most models remain susceptible to label bias, authoritative accounts, and traffic metrics in multimodal rumor judgment.

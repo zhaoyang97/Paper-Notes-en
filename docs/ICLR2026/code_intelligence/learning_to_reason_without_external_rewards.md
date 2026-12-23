@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83c355cf731f8e98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason without External Rewards
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.19590](https://arxiv.org/abs/2505.19590)  
 **Code**: [https://github.com/sunblaze-ucb/Intuitor](https://github.com/sunblaze-ucb/Intuitor)  
 **Area**: Code Intelligence  
-**Keywords**: RLIF, Self-Certainty, Intrinsic Rewards, GRPO, Unsupervised Reinforcement Learning
+**Keywords**: RLIF, Self-Certainty, Intrinsic Rewards, GRPO, Unsupervised Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/](https://en.papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/)  
 
 ## TL;DR
 Proposes Intuitor, an RLIF method that replaces external verifiable rewards with the model's own self-certainty (KL divergence between the output distribution and a uniform distribution). It matches GRPO performance in mathematical reasoning while demonstrating better generalization in out-of-distribution tasks such as code generation.

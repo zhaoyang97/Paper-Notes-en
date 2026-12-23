@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1eca6dfa1e5ddd14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # DepthFocus: Controllable Depth Estimation for See-Through Scenes
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1eca6dfa1e5ddd14
 **Code**: No open-source code (Project page only)  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Stereo Depth Estimation, Controllable Depth Estimation, Transparent/Reflective Scenes, Multi-layer Depth, Conditional Feature Modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/](https://en.papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/)  
 
 ## TL;DR
 DepthFocus redefines stereo depth estimation from a "passive output of the nearest surface" to a "controllable process driven by a physical reference distance $c$." Using a steerable ViT that dynamically modulates features through two modules—Conditional MoE and Direct Condition Injection—the network "peels away" transparent or reflective occlusions layer-by-layer like human eye focusing, achieving SOTA on both standard single-layer benchmarks and complex multi-layer scenes.

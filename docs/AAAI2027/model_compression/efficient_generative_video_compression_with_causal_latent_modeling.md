@@ -11,12 +11,17 @@ tags:
   - Temporal Cache
 content_hash: 1e5d4aab2f202c00
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Generative Video Compression with Causal Latent Modeling
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.05520](https://arxiv.org/abs/2612.05520)  
 **Area**: Model Compression  
 **Keywords**: video compression, causal video tokenizer, entropy coding, temporal cache, rate–perception trade-off  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/](https://en.papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/)  
 
 ## TL;DR
 

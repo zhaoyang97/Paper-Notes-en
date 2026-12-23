@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d045d457dd06548
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/situat3dchange_situated_3d_change_understanding_dataset_for_multimodal_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/situat3dchange_situated_3d_change_understanding_dataset_for_multimodal_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Situat3DChange: Situated 3D Change Understanding Dataset for Multimodal Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11509](https://arxiv.org/abs/2510.11509)  
 **Code**: [https://github.com/RuipingL/Situat3DChange](https://github.com/RuipingL/Situat3DChange)  
 **Area**: Multimodal VLM
-**Keywords**: 3D scene change understanding, situation awareness, multimodal large language models, point cloud comparison, dataset
+**Keywords**: 3D scene change understanding, situation awareness, multimodal large language models, point cloud comparison, dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/situat3dchange_situated_3d_change_understanding_dataset_for_multimodal_large_lan/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/situat3dchange_situated_3d_change_understanding_dataset_for_multimodal_large_lan/)  
 
 ## TL;DR
 

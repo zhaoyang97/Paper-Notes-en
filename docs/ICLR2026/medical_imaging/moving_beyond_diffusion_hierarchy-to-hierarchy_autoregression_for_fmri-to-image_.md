@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: deb789eed0b9c927
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moving Beyond Diffusion: Hierarchy-to-Hierarchy Autoregression for fMRI-to-Image Reconstruction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: deb789eed0b9c927
 **Code**: [https://github.com/XuZhang2/MindHier](https://github.com/XuZhang2/MindHier)  
 **Area**: Brain Signal Decoding / fMRI-to-Image Reconstruction / Visual Autoregressive Generation  
 **Keywords**: fMRI-to-Image, Visual Autoregression (VAR), Hierarchical Alignment, Coarse-to-Fine, CLIP, NSD  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/](https://en.papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/)  
 
 ## TL;DR
 MindHier shifts fMRI-to-image reconstruction from "diffusion models + single static guidance" to "next-scale autoregression + hierarchical neural guidance." By injecting brain signals into the generation process across scales following the "forest before trees" principle, it achieves SOTA semantic metrics on NSD while being 4.67× faster and more deterministic.

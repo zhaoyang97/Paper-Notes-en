@@ -13,13 +13,17 @@ date: 2026-10-28
 content_hash: dfba6f96906f6bf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # SteerVTE: Seamless Video Text Editing with Style and Glyph Control
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.23254](https://arxiv.org/abs/2606.23254)  
 **OpenReview**: [https://openreview.net/forum?id=vMuUnsiZxf](https://openreview.net/forum?id=vMuUnsiZxf)  
 **Area**: Image Generation  
-**Keywords**: Video Text Editing, Diffusion Transformers, Style Transfer, Dual-Granularity Glyph Control, Spatial-Focal Loss
+**Keywords**: Video Text Editing, Diffusion Transformers, Style Transfer, Dual-Granularity Glyph Control, Spatial-Focal Loss  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/](https://en.papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/)  
 
 ## TL;DR
 SteerVTE steers a frozen pre-trained video diffusion transformer via a lightweight Text Context Adapter combining native-resolution VLM style encoding and dual-granularity glyph priors, optimized via a glyph-aware spatial-focal loss and a progressive three-stage curriculum to achieve seamless, temporally coherent video text editing.

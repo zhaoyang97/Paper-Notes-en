@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bfd996d2bb772afc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/beyond_trajectory-level_attribution_graph-based_credit_assignment_for_agentic_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/beyond_trajectory-level_attribution_graph-based_credit_assignment_for_agentic_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: bfd996d2bb772afc
 **Code**: [https://github.com/langfengQ/verl-agent/tree/master/recipe/GraphGPO](https://github.com/langfengQ/verl-agent/tree/master/recipe/GraphGPO)  
 **Area**: Reinforcement Learning  
 **Keywords**: Credit Assignment, Graph-Structured Policy Optimization, Multi-turn Agent Tasks, State Transition Graph, Critic-free RL  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/beyond_trajectory-level_attribution_graph-based_credit_assignment_for_agentic_re/](https://en.papernotes.org/ICML2026/llm_evaluation/beyond_trajectory-level_attribution_graph-based_credit_assignment_for_agentic_re/)  
 
 ## TL;DR
 

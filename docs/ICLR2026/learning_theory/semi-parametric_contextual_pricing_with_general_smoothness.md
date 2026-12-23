@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f934993c38e2c72c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Parametric Contextual Pricing with General Smoothness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HhdNIrn7WJ](https://openreview.net/forum?id=HhdNIrn7WJ)  
 **Code**: None  
 **Area**: Learning Theory / Online Learning / Dynamic Pricing  
-**Keywords**: Contextual Pricing, Semi-parametric Estimation, $\beta$-Hölder Smoothness, Local Polynomial Regression, Regret Upper Bound
+**Keywords**: Contextual Pricing, Semi-parametric Estimation, $\beta$-Hölder Smoothness, Local Polynomial Regression, Regret Upper Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/](https://en.papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/)  
 
 ## TL;DR
 For the dynamic pricing problem with "context + unknown noise distribution," this paper combines "local polynomial regression + constrained least squares + sub-linear forced exploration" to construct a unified algorithm, LPSP, that holds for any smoothness $\beta \ge 1$. It achieves a regret upper bound of $\tilde O(T^{\frac{\beta+1}{2\beta+1}})$, unifying and improving upon previously isolated results of $\tilde O(T^{2/3})$ for $\beta=1$ and $\tilde O(T^{3/5})$ for $\beta=2$.

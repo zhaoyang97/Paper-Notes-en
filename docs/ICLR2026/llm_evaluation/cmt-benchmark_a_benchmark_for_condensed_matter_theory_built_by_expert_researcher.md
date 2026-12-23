@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 603a77a1261ae413
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/) for clean math rendering, diagrams, and cross-venue search.
+
 # CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 603a77a1261ae413
 **Code**: Hugging Face dataset is public; machine scoring code is promised for subsequent release  
 **Area**: LLM Evaluation / Scientific Reasoning Benchmarks  
 **Keywords**: Scientific Benchmarks, Condensed Matter Physics, LLM Reasoning, Automatic Scoring, Non-commutative Operators, AI Research Assistant  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/](https://en.papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/)  
 
 ## TL;DR
 Global condensed matter theory experts manually curated CMT-Benchmark, a set of 50 research-level physics problems. Using an automated scoring pipeline capable of handling non-commutative operator algebra, 17 frontier LLMs were tested—resulting in the strongest model, GPT-5, scoring only 30% with an overall average of 11.4%, debunking the illusion of LLMs as research assistants.

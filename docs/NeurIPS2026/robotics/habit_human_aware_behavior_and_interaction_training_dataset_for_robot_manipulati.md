@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 5690fde494f4e8bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/) for clean math rendering, diagrams, and cross-venue search.
+
 # HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.31682](https://arxiv.org/abs/2606.31682)  
 **Project Page**: [https://habit-dataset.github.io](https://habit-dataset.github.io)  
 **Area**: Robotics  
-**Keywords**: Embodied AI, Human-Robot Interaction, Robot Manipulation, Vision-Language-Action Models, Interactive Dataset
+**Keywords**: Embodied AI, Human-Robot Interaction, Robot Manipulation, Vision-Language-Action Models, Interactive Dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/](https://en.papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/)  
 
 ## TL;DR
 To overcome the inability of robot policies trained in human-absent settings to coordinate safely with humans, this paper introduces HABIT, the first large-scale human-present bimanual demonstration dataset (10,563 episodes, 164 hours across 60 tasks) structured into Collaborator, Coworker, and Supervisor roles, demonstrating that reactive collection protocols elicit proactive yielding, gesture grounding, and spatiotemporal synchronization in downstream VLA policies.

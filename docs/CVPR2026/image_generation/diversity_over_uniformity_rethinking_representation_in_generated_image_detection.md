@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed94ba72abf48c6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity over Uniformity: Rethinking Representation in Generated Image Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00717](https://arxiv.org/abs/2603.00717)  
 **Code**: [GitHub](https://github.com/Yanmou-Hui/DoU)  
 **Area**: Image Forensics / AI-Generated Image Detection  
-**Keywords**: Generated Image Detection, Feature Collapse, Representation Diversity, Information Bottleneck, CLIP
+**Keywords**: Generated Image Detection, Feature Collapse, Representation Diversity, Information Bottleneck, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/](https://en.papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/)  
 
 ## TL;DR
 

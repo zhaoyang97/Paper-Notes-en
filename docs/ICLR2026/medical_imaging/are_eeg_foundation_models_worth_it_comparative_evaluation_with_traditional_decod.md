@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 376baf7b35d51cbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are EEG Foundation Models Worth It? Comparative Evaluation with Traditional Decoders in Diverse BCI Tasks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5Xwm8e6vbh](https://openreview.net/forum?id=5Xwm8e6vbh)  
 **Code**: https://github.com/LiuyinYang1101/STEEGFormer  
 **Area**: Medical Imaging / EEG Brain Signal Decoding / Foundation Model Evaluation  
-**Keywords**: EEG Foundation Models, BCI, Evaluation Benchmark, Linear Probing, Scaling Laws
+**Keywords**: EEG Foundation Models, BCI, Evaluation Benchmark, Linear Probing, Scaling Laws  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/](https://en.papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/)  
 
 ## TL;DR
 The authors conduct a systematic comparative evaluation involving 5 mainstream EEG foundation models across 7 classification and 2 regression tasks using six evaluation protocols with statistical testing. They propose ST-EEGFormer, a simple ViT baseline pre-trained on 8 million raw EEG segments via Masked Autoencoding (MAE). Findings indicate that foundation models hold a significant advantage only in data-abundant population-level decoding; in data-scarce per-subject scenarios, they often fail to outperform compact CNNs or even traditional non-neural decoders. Linear probing is generally weak, and no clear scaling laws were observed.

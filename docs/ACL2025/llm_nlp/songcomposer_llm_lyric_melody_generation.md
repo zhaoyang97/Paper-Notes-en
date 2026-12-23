@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 20e2c21282bd2286
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SongComposer: A Large Language Model for Lyric and Melody Generation in Song Composition
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 20e2c21282bd2286
 **Code**: [Project Page](https://pjlab-songcomposer.github.io/)  
 **Area**: LLM/NLP  
 **Keywords**: Song composition, Large Language Model, Melody generation, Lyric generation, Symbolic music representation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/](https://en.papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/)  
 
 ## TL;DR
 

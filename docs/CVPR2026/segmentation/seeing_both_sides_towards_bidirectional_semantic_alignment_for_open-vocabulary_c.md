@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d4be09bb0e038a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Both Sides: Towards Bidirectional Semantic Alignment for Open-Vocabulary Camouflaged Object Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Seeing_Both_Sides_Towards_Bidirectional_Semantic_Alignment_for_Open-Vocabulary_Camouflaged_CVPR_2026_paper.html)  
 **Code**: https://github.com/okmaybach/BaCLIP-CVPR2026  
 **Area**: Open-Vocabulary Segmentation / Camouflaged Object Segmentation  
-**Keywords**: Camouflaged Object Segmentation, Open-Vocabulary, Bidirectional Cross-modal Alignment, CLIP, SAM
+**Keywords**: Camouflaged Object Segmentation, Open-Vocabulary, Bidirectional Cross-modal Alignment, CLIP, SAM  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/](https://en.papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/)  
 
 ## TL;DR
 BaCLIP utilizes a Mutual Refinement Enhancement Module (MREM) to enable bidirectional calibration between text and visual features. By transforming refined text embeddings into semantic prompts for SAM, BaCLIP achieves SOTA performance on the OVCamo benchmark for Open-Vocabulary Camouflaged Object Segmentation (OVCOS) with a lightweight architecture, surpassing the previous SOTA by 4.5% in cIoU.

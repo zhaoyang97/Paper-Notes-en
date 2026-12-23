@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3b0639e523cf8d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRO-MOF: Policy Optimization with Universal Atomistic Models for Controllable MOF Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BIzrFlp0hv](https://openreview.net/forum?id=BIzrFlp0hv)  
 **Code**: None  
 **Area**: AI for Science / Material Generation / Reinforcement Learning  
-**Keywords**: Metal-Organic Frameworks, Hierarchical Reinforcement Learning, Flow Matching, Universal Atomistic Potentials, Pass@K
+**Keywords**: Metal-Organic Frameworks, Hierarchical Reinforcement Learning, Flow Matching, Universal Atomistic Potentials, Pass@K  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/](https://en.papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/)  
 
 ## TL;DR
 PRO-MOF decomposes the inverse design of Metal-Organic Frameworks (MOFs) into a two-layer strategy: "selecting chemical building blocks first, then assembling 3D structures." It employs a pre-trained Universal Atomistic Model (UMA) as a high-fidelity physical environment to provide rewards. By rewriting the deterministic Flow Matching generator into a Stochastic Differential Equation (SDE) to support exploration and utilizing a Pass@K version of GRPO to suppress diversity collapse, the method significantly outperforms diffusion models and genetic algorithms in success rates and optimal material quality across three inverse design tasks: $CO_2$ adsorption, pore size targeting, and minimum energy discovery.

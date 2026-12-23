@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f8cc1158ee2fe32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data
 
 **Conference**: ICML2026  
 **arXiv**: [2606.05750](https://arxiv.org/abs/2606.05750)  
 **Code**: [rchatgpt-pulse.github.io](https://rchatgpt-pulse.github.io) (Interactive site, updated daily)  
 **Area**: Social Computing / AI Social Impact Evaluation  
-**Keywords**: Social Media Measurement, Sparse Autoencoders, Time-Series Changepoint, Online Monitoring, anytime-valid Hypothesis Testing
+**Keywords**: Social Media Measurement, Sparse Autoencoders, Time-Series Changepoint, Online Monitoring, anytime-valid Hypothesis Testing  
+**Web**: [https://en.papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/](https://en.papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/)  
 
 ## TL;DR
 The study analyzes 137,000 posts from the r/ChatGPT subreddit over three years (2022-12 to 2025-11) by decomposing them into interpretable features using Sparse Autoencoders (SAE). By fitting piecewise linear changepoints to track the temporal trajectory of each feature, researchers found that "emotional usage" (therapy, emotional attachment) surged following the release of GPT-4o. Furthermore, the proposed online monitoring algorithm, PuLSE, demonstrated that it could have triggered alerts in October 2024—six months before OpenAI publicly acknowledged these impacts.

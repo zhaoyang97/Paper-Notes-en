@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4096f3791b10e87b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Guessing: Choosing the Optimization-Consistent Uncertainty Measurement for Evidential Deep Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4096f3791b10e87b
 **Code**: https://github.com/LinyeLi60/M-EDL  
 **Area**: Learning Theory / Uncertainty Estimation / Evidential Deep Learning  
 **Keywords**: Evidential Deep Learning, Uncertainty Measurement, Large Margin SVM, Optimization Consistency, OOD Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/](https://en.papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/)  
 
 ## TL;DR
 This paper revisits Evidential Deep Learning (EDL) from an optimization perspective, proving that training EDL with UCE loss is equivalent to implicitly maximizing inter-class margins (isomorphic to the Crammer–Singer multiclass SVM). Based on this, it proposes the "Optimization Consistency Principle" as a criterion for selecting uncertainty measurements and designs a simple, interpretable new metric, MPU (Margin-aware Predictive Uncertainty), which significantly outperforms traditional metrics in OOD and misclassification detection.

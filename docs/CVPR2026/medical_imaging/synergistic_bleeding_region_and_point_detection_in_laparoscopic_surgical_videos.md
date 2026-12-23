@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ace95baf60b8405e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/synergistic_bleeding_region_and_point_detection_in_laparoscopic_surgical_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/synergistic_bleeding_region_and_point_detection_in_laparoscopic_surgical_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergistic Bleeding Region and Point Detection in Laparoscopic Surgical Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.22174](https://arxiv.org/abs/2503.22174)  
 **Code**: [GitHub](https://github.com/PJLallen/SurgBlood)  
 **Area**: Medical Imaging  
-**Keywords**: Bleeding Detection, Laparoscopic Surgery, SAM2, Dual-task Synergy, Optical Flow
+**Keywords**: Bleeding Detection, Laparoscopic Surgery, SAM2, Dual-task Synergy, Optical Flow  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/synergistic_bleeding_region_and_point_detection_in_laparoscopic_surgical_videos/](https://en.papernotes.org/CVPR2026/medical_imaging/synergistic_bleeding_region_and_point_detection_in_laparoscopic_surgical_videos/)  
 
 ## TL;DR
 

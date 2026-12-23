@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11e243ba0aa1047f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Working Memory Constraints Scaffold Learning in Transformers under Data Scarcity
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.20789](https://arxiv.org/abs/2604.20789)  
 **Code**: None  
 **Area**: Cognitive Modeling / LM Pre-training  
-**Keywords**: Working Memory, Attention Constraints, Inductive Bias, Data Scarcity, Cognitive Alignment
+**Keywords**: Working Memory, Attention Constraints, Inductive Bias, Data Scarcity, Cognitive Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/](https://en.papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/)  
 
 ## TL;DR
 

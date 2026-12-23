@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9486521877bef69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/remote_sensing/consistency-based_abductive_reasoning_over_perceptual_errors_of_multiple_pre-tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/remote_sensing/consistency-based_abductive_reasoning_over_perceptual_errors_of_multiple_pre-tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistency-based Abductive Reasoning over Perceptual Errors of Multiple Pre-trained Models in Novel Environments
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.19361](https://arxiv.org/abs/2505.19361)  
 **Code**: [GitHub](https://github.com/lab-v2/EDCR_PyReason_AirSim)  
 **Area**: Remote Sensing / Multi-Model Ensemble
-**Keywords**: Abductive Reasoning, Metacognitive AI, Distribution Shift, Multi-Model Ensemble, Logic Programming
+**Keywords**: Abductive Reasoning, Metacognitive AI, Distribution Shift, Multi-Model Ensemble, Logic Programming  
+**Web**: [https://en.papernotes.org/AAAI2026/remote_sensing/consistency-based_abductive_reasoning_over_perceptual_errors_of_multiple_pre-tra/](https://en.papernotes.org/AAAI2026/remote_sensing/consistency-based_abductive_reasoning_over_perceptual_errors_of_multiple_pre-tra/)  
 
 ## TL;DR
 This paper models conflicting predictions from multiple pre-trained perception models in novel environments as a consistency-based abductive reasoning problem. Error detection rules and domain constraints for each model are encoded as logic programs, and an optimal hypothesis is sought that maximizes prediction coverage while keeping the inconsistency rate below a threshold. The approach achieves an average F1 improvement of 13.6% across 15 aerial test sets.

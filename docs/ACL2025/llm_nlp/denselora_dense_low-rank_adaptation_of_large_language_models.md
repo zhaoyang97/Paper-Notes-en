@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42a2edd38357366b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DenseLoRA: Dense Low-Rank Adaptation of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23808](https://arxiv.org/abs/2505.23808)  
 **Code**: [https://github.com/mulin-ahu/DenseLoRA](https://github.com/mulin-ahu/DenseLoRA)  
 **Area**: LLM/NLP  
-**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Low-Rank Adaptation, Representation Fine-Tuning, Parameter Redundancy
+**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Low-Rank Adaptation, Representation Fine-Tuning, Parameter Redundancy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/)  
 
 ## TL;DR
 This paper proposes DenseLoRA, which introduces a cross-layer shared Encoder-Decoder for the joint compression and reconstruction of hidden representations. It replaces two redundant low-rank matrices in LoRA with a single small, dense low-rank matrix for adaptation. With only 0.01% of trainable parameters, it achieves 83.8% accuracy on LLaMA3-8B, surpassing LoRA which achieves 80.8% with 0.70% parameters.

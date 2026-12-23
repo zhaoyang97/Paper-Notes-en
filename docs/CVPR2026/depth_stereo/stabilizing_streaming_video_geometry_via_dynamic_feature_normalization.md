@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d5dd1b50792d4dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stabilizing Streaming Video Geometry via Dynamic Feature Normalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Stabilizing_Streaming_Video_Geometry_via_Dynamic_Feature_Normalization_CVPR_2026_paper.html)  
 **Code**: https://shawlyu.github.io/DyFN (Project Page)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Streaming Video Depth, Monocular Geometry Estimation, Scale-Shift Drift, Feature Normalization, Parameter-Efficient Fine-Tuning
+**Keywords**: Streaming Video Depth, Monocular Geometry Estimation, Scale-Shift Drift, Feature Normalization, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/](https://en.papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/)  
 
 ## TL;DR
 The authors discover that the root cause of temporal jitter in monocular geometry foundation models (such as MoGe) on video streams is not geometric error, but rather frame-by-frame "scale-shift" drift, which is directly determined by the fluctuations in the mean and variance of latent features. Consequently, they propose a lightweight recurrent module **DyFN (Dynamic Feature Normalization)** that accounts for only 2% of the parameters. Keeping the backbone frozen and tuning only this module, DyFN uses a ConvGRU to memorize and dynamically predict and replace feature statistics, achieving SOTA temporal stability across four benchmarks without sacrificing single-frame accuracy.

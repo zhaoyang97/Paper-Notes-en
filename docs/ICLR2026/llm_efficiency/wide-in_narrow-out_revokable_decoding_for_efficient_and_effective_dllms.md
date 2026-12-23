@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6e46ac9ff7067ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview / ICLR 2026 Conference Version](https://github.com/Feng-Hong/WINO-DLLM)  
 **Code**: https://github.com/Feng-Hong/WINO-DLLM (Available)  
 **Area**: Diffusion Language Models / LLM Efficiency  
-**Keywords**: Diffusion Large Language Models, Parallel Decoding, Revokable Decoding, Draft-and-verify, Inference Acceleration
+**Keywords**: Diffusion Large Language Models, Parallel Decoding, Revokable Decoding, Draft-and-verify, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/](https://en.papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/)  
 
 ## TL;DR
 Addressing the "quality-speed dilemma" in Diffusion Large Language Models (DLLMs) where parallel decoding inevitably leads to performance degradation, this paper proposes WINO, a training-free decoding algorithm. By employing a parallel draft-and-verify mechanism—consisting of a low-threshold "aggressive drafting (Wide-In)" and a high-threshold "strict verification and re-masking of suspicious tokens (Narrow-Out)"—early errors can be revoked and rewritten with richer subsequent context. This achieves a $6\times\sim10\times$ speedup on LLaDA / MMaDA while even improving accuracy.

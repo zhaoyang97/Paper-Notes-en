@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8faca51f2b718aa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discount Model Search for Quality Diversity Optimization in High-Dimensional Measure Spaces
 
 **Conference**: ICLR2026 Oral  
@@ -21,6 +24,7 @@ content_hash: 8faca51f2b718aa8
 **Code**: [discount-models.github.io](https://discount-models.github.io)  
 **Area**: LLM Evaluation  
 **Keywords**: Quality Diversity, MAP-Elites, CMA-MAE, Discount Model, High-Dimensional Measure Space  
+**Web**: [https://en.papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/](https://en.papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/)  
 
 ## TL;DR
 

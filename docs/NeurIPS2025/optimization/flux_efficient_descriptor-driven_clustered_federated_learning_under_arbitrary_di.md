@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ce134e36fb39d286
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/flux_efficient_descriptor-driven_clustered_federated_learning_under_arbitrary_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/flux_efficient_descriptor-driven_clustered_federated_learning_under_arbitrary_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLUX: Efficient Descriptor-Driven Clustered Federated Learning under Arbitrary Distribution Shifts
 
 **Conference**: NEURIPS2025
 **arXiv**: [2511.22305](https://arxiv.org/abs/2511.22305)  
 **Code**: To be confirmed  
 **Area**: AI Safety
-**Keywords**: Clustered Federated Learning, Descriptor, Distribution Shift, Test-Time Adaptation, DBSCAN, Wasserstein Distance
+**Keywords**: Clustered Federated Learning, Descriptor, Distribution Shift, Test-Time Adaptation, DBSCAN, Wasserstein Distance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/flux_efficient_descriptor-driven_clustered_federated_learning_under_arbitrary_di/](https://en.papernotes.org/NeurIPS2025/optimization/flux_efficient_descriptor-driven_clustered_federated_learning_under_arbitrary_di/)  
 
 ## TL;DR
 

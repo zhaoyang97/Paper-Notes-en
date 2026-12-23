@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b6ca6aeb4fe48ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/realmath_a_continuous_benchmark_for_evaluating_language_models_on_research-level/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/realmath_a_continuous_benchmark_for_evaluating_language_models_on_research-level/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealMath: A Continuous Benchmark for Evaluating Language Models on Research-Level Mathematics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12575](https://arxiv.org/abs/2505.12575)  
 **Code**: [GitHub](https://github.com/) / [HuggingFace](https://huggingface.co/)  
 **Area**: LLM Reasoning / Mathematical Benchmark Evaluation
-**Keywords**: mathematical reasoning, research-level mathematics, benchmark, data contamination, automatic evaluation
+**Keywords**: mathematical reasoning, research-level mathematics, benchmark, data contamination, automatic evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/realmath_a_continuous_benchmark_for_evaluating_language_models_on_research-level/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/realmath_a_continuous_benchmark_for_evaluating_language_models_on_research-level/)  
 
 ## TL;DR
 This paper introduces RealMath, a **continuously refreshable** benchmark that automatically extracts verifiable mathematics problems from arXiv papers and Math StackExchange, designed to evaluate LLMs on real-world research-level mathematical tasks.

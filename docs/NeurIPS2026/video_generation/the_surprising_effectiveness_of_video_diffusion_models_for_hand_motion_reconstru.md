@@ -13,13 +13,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Surprising Effectiveness of Video Diffusion Models for Hand Motion Reconstruction
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.30308](https://arxiv.org/abs/2606.30308)  
 **OpenReview**: [https://openreview.net/forum?id=rbIH0DXMsW](https://openreview.net/forum?id=rbIH0DXMsW)  
 **Area**: Video Generation  
-**Keywords**: 4D Hand Reconstruction, Video Diffusion Models, Two-Hand Pose Estimation, Hand-Object Interaction, Geometric Alignment
+**Keywords**: 4D Hand Reconstruction, Video Diffusion Models, Two-Hand Pose Estimation, Hand-Object Interaction, Geometric Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/](https://en.papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/)  
 
 ## TL;DR
 ViDiHand adapts a pretrained video diffusion model through hand-overlay rendering, then decodes metric-scale two-hand motion from full egocentric frames without a detector, motion infiller, or test-time optimization.

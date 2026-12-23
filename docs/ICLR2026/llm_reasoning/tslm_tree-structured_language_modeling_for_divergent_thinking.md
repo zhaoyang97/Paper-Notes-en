@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4e434a5e641e0407
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/tslm_tree-structured_language_modeling_for_divergent_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/tslm_tree-structured_language_modeling_for_divergent_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSLM: Tree-Structured Language Modeling for Divergent Thinking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PV5Dy4lW3t](https://openreview.net/forum?id=PV5Dy4lW3t)  
 **Area**: LLM Reasoning  
-**Keywords**: Tree-Structured Language Modeling, Divergent Thinking, Search Tree Supervision, Test-time Scaling, Systematic Exploration
+**Keywords**: Tree-Structured Language Modeling, Divergent Thinking, Search Tree Supervision, Test-time Scaling, Systematic Exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/tslm_tree-structured_language_modeling_for_divergent_thinking/](https://en.papernotes.org/ICLR2026/llm_reasoning/tslm_tree-structured_language_modeling_for_divergent_thinking/)  
 
 ## TL;DR
 TSLM linearizes a complete search tree (including successful paths and failure dead ends) using several special tokens. This allows a standard autoregressive language model to natively produce multi-branch exploration structures in a **single generation**, thereby internalizing systematic search capabilities via supervised learning. It achieves a 100% pass@1 on Game of 24 (baseline 17%), 91.5% on larger Gridworld OOD tasks far exceeding Tree-of-Thought's 42.7%, and demonstrates significantly faster inference speeds.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6f78ef82c81e3d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/reducing_the_scope_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/reducing_the_scope_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reducing the Scope of Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2410.21597](https://arxiv.org/abs/2410.21597)  
 **Code**: [https://github.com/IBM/llm-scoping](https://github.com/IBM/llm-scoping)  
 **Area**: LLM Alignment / Deployment Safety
-**Keywords**: Scope Restriction, Out-of-Domain Rejection, SFT, DPO, Circuit Breakers
+**Keywords**: Scope Restriction, Out-of-Domain Rejection, SFT, DPO, Circuit Breakers  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/reducing_the_scope_of_language_models/](https://en.papernotes.org/AAAI2026/llm_alignment/reducing_the_scope_of_language_models/)  
 
 ## TL;DR
 This paper systematically evaluates LLM "scoping" methods—restricting deployed LLMs to respond only to in-domain queries while rejecting all out-of-domain requests. Five approaches (prompting / SFT / DPO / probing / Circuit Breakers) are compared across 3 model families and multiple tasks. Key findings: SFT performs best under high data diversity, Circuit Breakers (CB) excel under low diversity, and a hierarchical combination (SFT→CB) preserves the strengths of both. A central finding is that the effectiveness of scoping is highly dependent on training data diversity.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 253f2bf44e806066
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/) for clean math rendering, diagrams, and cross-venue search.
+
 # PluriHarms: Benchmarking the Full Spectrum of Human Judgments on AI Harm
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 253f2bf44e806066
 **Project Page**: [https://jl3676.github.io/PluriHarms](https://jl3676.github.io/PluriHarms)  
 **Code**: See project page  
 **Area**: Safety  
-**Keywords**: Pluralistic Safety, Harm Judgment, Annotator Disagreement, Personalized Alignment, Safety Benchmark
+**Keywords**: Pluralistic Safety, Harm Judgment, Annotator Disagreement, Personalized Alignment, Safety Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/](https://en.papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/)  
 
 ## TL;DR
 PluriHarms employs an automated pipeline of "oversampled generation → interpretable feature extraction → genetic algorithm selection" to create 150 prompts spanning the spectrum from "completely benign to clearly harmful," specifically focusing on borderline controversies. By collecting 15,000 ratings from 100 annotators along with demographic and psychological traits, the study treats "annotator disagreement" as a signal rather than noise. It evaluates safety models based on this data, finding that personalized alignment significantly improves the prediction of human harm judgments, though substantial room for improvement remains.

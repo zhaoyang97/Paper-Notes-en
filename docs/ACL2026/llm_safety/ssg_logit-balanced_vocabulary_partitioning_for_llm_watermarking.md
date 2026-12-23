@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51ae64640eadd194
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/ssg_logit-balanced_vocabulary_partitioning_for_llm_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/ssg_logit-balanced_vocabulary_partitioning_for_llm_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSG: Logit-Balanced Vocabulary Partitioning for LLM Watermarking
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.22438](https://arxiv.org/abs/2604.22438)  
 **Code**: https://github.com/AllenG-L/SSG  
 **Area**: LLM Security / Text Watermarking / Content Provenance  
-**Keywords**: LLM Watermarking, Low-Entropy Generation, logit-balanced partition, watermark strength, content attribution
+**Keywords**: LLM Watermarking, Low-Entropy Generation, logit-balanced partition, watermark strength, content attribution  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/ssg_logit-balanced_vocabulary_partitioning_for_llm_watermarking/](https://en.papernotes.org/ACL2026/llm_safety/ssg_logit-balanced_vocabulary_partitioning_for_llm_watermarking/)  
 
 ## TL;DR
 This paper analyzes why KGW-style LLM watermarking fails in low-entropy scenarios such as code generation and mathematical reasoning. It proposes a Watermark Strength metric and SSG (logit-balanced vocabulary partitioning) to distribute high-probability tokens more evenly across categories, significantly enhancing detectability without further compromising generation quality.

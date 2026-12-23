@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83aa70217031d3e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Sequence Modeling Alignment Between Tokenizer and Autoregressive Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GT3obnZ5Fk](https://openreview.net/forum?id=GT3obnZ5Fk)  
 **Code**: https://github.com/ (Yes, labeled as the AliTok repository in the paper)  
 **Area**: Image Generation / Autoregressive / Visual Tokenizer  
-**Keywords**: Visual Tokenizer, Autoregressive Image Generation, Causal Decoder, Forward Dependency, ImageNet
+**Keywords**: Visual Tokenizer, Autoregressive Image Generation, Causal Decoder, Forward Dependency, ImageNet  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/](https://en.papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/)  
 
 ## TL;DR
 This paper points out that tokens encoded by conventional image tokenizers exhibit **bidirectional dependency**, which fundamentally conflicts with the strictly unidirectional prediction paradigm of autoregressive (AR) models. The authors propose AliTok, which uses a **causal decoder to constrain a bidirectional encoder**, forcing the production of token sequences that are both semantically rich and highly predictable. This allows a standard decoder-only AR model with only 662M parameters to achieve a gFID of 1.28 on ImageNet-256, surpassing SOTA diffusion models for the first time while being 10× faster in sampling.

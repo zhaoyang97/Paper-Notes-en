@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2603049490000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIMEWARP: Evaluating Web Agents by Revisiting the Past
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.04949](https://arxiv.org/abs/2603.04949)  
 **Code**: [https://timewarp-web.github.io](https://timewarp-web.github.io)  
 **Area**: LLM Agent  
-**Keywords**: Web Agent, Temporal Robustness, Benchmark, Plan Distillation, Behavior Cloning
+**Keywords**: Web Agent, Temporal Robustness, Benchmark, Plan Distillation, Behavior Cloning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/](https://en.papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/)  
 
 ## TL;DR
 TIMEWARP introduces a multi-version web benchmark spanning distinct historical eras of the internet to evaluate the temporal robustness of web agents, coupled with TIMETRAJ plan distillation and full-response behavior cloning that significantly boosts cross-version generalization.

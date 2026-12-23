@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86f6d279b404f167
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_from_synthetic_data_improves_multi-hop_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_from_synthetic_data_improves_multi-hop_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Synthetic Data Improves Multi-hop Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.02091](https://arxiv.org/abs/2603.02091)  
 **Code**: [GitHub](https://github.com/kilian-group/phantom-reasoning)  
 **Area**: LLM Reasoning/Reinforcement Learning  
-**Keywords**: Synthetic Data, Multi-hop Reasoning, RLVR, Knowledge Composition, Virtual Worlds
+**Keywords**: Synthetic Data, Multi-hop Reasoning, RLVR, Knowledge Composition, Virtual Worlds  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_from_synthetic_data_improves_multi-hop_reasoning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_from_synthetic_data_improves_multi-hop_reasoning/)  
 
 ## TL;DR
 It is discovered that RLVR training on synthetic data generated from completely fictional rules significantly improves LLM performance on real-world multi-hop reasoning tasks (Qwen3-0.6B improves by 56%-131%). This occurs because the model learns the general reasoning skill of knowledge composition rather than memorizing factual knowledge.

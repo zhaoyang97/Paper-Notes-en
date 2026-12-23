@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1931e54369292dc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.09611](https://arxiv.org/abs/2403.09611)  
 **Code**: None (Internal Apple implementation using the AXLearn framework)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Pre-training, Ablation Studies, Vision Encoder, Data Recipe, Mixture-of-Experts
+**Keywords**: Multimodal Large Language Models, Pre-training, Ablation Studies, Vision Encoder, Data Recipe, Mixture-of-Experts  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/](https://en.papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)  
 
 ## TL;DR
 

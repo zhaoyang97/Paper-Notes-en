@@ -12,12 +12,16 @@ tags:
 content_hash: 39a61c197254f210
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/remote_sensing/structgeo_beyond_element_similarity_via_scene_structure_consistency_for_uav-sate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/remote_sensing/structgeo_beyond_element_similarity_via_scene_structure_consistency_for_uav-sate/) for clean math rendering, diagrams, and cross-venue search.
+
 # StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.11223](https://arxiv.org/abs/2612.11223)  
 **Area**: Remote Sensing  
 **Keywords**: cross-view imagery, scene structure, shared prototypes, image retrieval  
+**Web**: [https://en.papernotes.org/AAAI2027/remote_sensing/structgeo_beyond_element_similarity_via_scene_structure_consistency_for_uav-sate/](https://en.papernotes.org/AAAI2027/remote_sensing/structgeo_beyond_element_similarity_via_scene_structure_consistency_for_uav-sate/)  
 
 ## TL;DR
 

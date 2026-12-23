@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f14bedb441a2e07e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/compke_complex_question_answering_under_knowledge_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/compke_complex_question_answering_under_knowledge_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompKe: Complex Question Answering under Knowledge Editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00829](https://arxiv.org/abs/2506.00829)  
 **Code**: [GitHub](https://github.com/kzjkzj666/CompKE)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Complex Question Answering, Knowledge Graph, Multi-Hop Reasoning, LLM Evaluation
+**Keywords**: Knowledge Editing, Complex Question Answering, Knowledge Graph, Multi-Hop Reasoning, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/compke_complex_question_answering_under_knowledge_editing/](https://en.papernotes.org/ACL2025/llm_nlp/compke_complex_question_answering_under_knowledge_editing/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adfdb114aafa75a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # UST-Hand: An Uncertainty-aware Spatiotemporal Point Cloud Interaction Network for 3D Self-supervised Hand Pose Estimation
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.17742](https://arxiv.org/abs/2605.17742)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Self-supervised hand pose estimation, uncertainty modeling, normalizing flows, probabilistic point clouds, spatiotemporal attention
+**Keywords**: Self-supervised hand pose estimation, uncertainty modeling, normalizing flows, probabilistic point clouds, spatiotemporal attention  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/](https://en.papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/)  
 
 ## TL;DR
 UST-Hand utilizes conditional normalizing flows to model 2D hand joints from each view as a **probabilistic distribution** rather than deterministic points. By sampling multiple hypotheses and triangulating them into a unified probabilistic 3D point cloud space, followed by iterative refinement using a Spatiotemporal Point Transformer (STPT), the model reduces the Mean Per Vertex Position Error (MPVPE) by up to 37.8% relative to previous SOTAs under self-supervised settings with noisy 2D pseudo-labels.

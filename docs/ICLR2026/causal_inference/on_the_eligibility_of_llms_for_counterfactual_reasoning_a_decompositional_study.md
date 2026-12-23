@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dce7a886bfc23733
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Eligibility of LLMs for Counterfactual Reasoning: A Decompositional Study
 
 **Conference**: ICLR2026  
 **arXiv**: [2505.11839](https://arxiv.org/abs/2505.11839)  
 **Code**: TBD  
 **Area**: Causal Reasoning  
-**Keywords**: counterfactual reasoning, structural causal model, LLM evaluation, decompositional analysis, tool-augmented learning
+**Keywords**: counterfactual reasoning, structural causal model, LLM evaluation, decompositional analysis, tool-augmented learning  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/](https://en.papernotes.org/ICLR2026/causal_inference/on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/)  
 
 ## TL;DR
 

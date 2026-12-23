@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6b5712d9614d56a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/) for clean math rendering, diagrams, and cross-venue search.
+
 # DMesh++: An Efficient Differentiable Mesh for Complex Shapes
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.16776](https://arxiv.org/abs/2412.16776)  
 **Code**: Available on project page  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Differentiable mesh, triangulation, point cloud reconstruction, multi-view reconstruction, Minimum-Ball algorithm
+**Keywords**: Differentiable mesh, triangulation, point cloud reconstruction, multi-view reconstruction, Minimum-Ball algorithm  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/](https://en.papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/)  
 
 ## TL;DR
 This paper proposes DMesh++, which replaces weighted Delaunay triangulation (WDT) with a Minimum-Ball algorithm as the tessellation function for differentiable meshes, reducing computational complexity from $O(N)$ to $O(\log N)$. The method achieves up to 32× speedup on complex shapes while preserving desirable properties such as no self-intersections and few degenerate triangles.

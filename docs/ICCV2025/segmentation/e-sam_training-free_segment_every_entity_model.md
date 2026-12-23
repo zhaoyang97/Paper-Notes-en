@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 940e16408d80134f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/e-sam_training-free_segment_every_entity_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/e-sam_training-free_segment_every_entity_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-SAM: Training-Free Segment Every Entity Model
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12094](https://arxiv.org/abs/2503.12094)  
 **Code**: Not released (mentioned in paper with link)  
 **Area**: Entity Segmentation / Foundation Models
-**Keywords**: Entity Segmentation, SAM, Training-Free, Automatic Mask Generation, Over-segmentation, Under-segmentation, NMS
+**Keywords**: Entity Segmentation, SAM, Training-Free, Automatic Mask Generation, Over-segmentation, Under-segmentation, NMS  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/e-sam_training-free_segment_every_entity_model/](https://en.papernotes.org/ICCV2025/segmentation/e-sam_training-free_segment_every_entity_model/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 66092c67e7f7bab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling Arbitrary Inference in Spatio-Temporal Dynamic Systems: A Physics-Inspired Perspective
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 66092c67e7f7bab5
 **Code**: To be confirmed  
 **Area**: Spatio-Temporal Prediction / Graph Neural Operators / Dynamical System Modeling  
 **Keywords**: Neural Operators, Graph Fourier Transform, Spatio-Temporal Prediction, Arbitrary Inference, Multi-scale Graph Convolution, Magnetic Laplacian  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/](https://en.papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/)  
 
 ## TL;DR
 PhySTA integrates continuous neural operators with discrete graph neural networks. It employs the Graph-Temporal Fourier Neural Operator (GT-FNO) based on the Magnetic Laplacian to learn continuous dynamics, supplemented by the Adaptive Multi-scale Interaction (AMI) module using node-edge coupled convolutions to correct discrete interaction errors. This enables efficient and generalizable inference for **unobserved regions and arbitrary spatio-temporal points** in graph-structured systems.

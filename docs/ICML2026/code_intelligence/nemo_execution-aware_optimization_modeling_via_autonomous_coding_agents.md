@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ebc855cf58f1db1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # NEMO: Execution-Aware Optimization Modeling via Autonomous Coding Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21372](https://arxiv.org/abs/2601.21372)  
 **Code**: Data/Intermediate artifacts released on [HuggingFace](https://huggingface.co/datasets/AnoushkaVyas/nemo-icml2026) (System code not yet open-sourced)  
 **Area**: Code Intelligence / LLM Agent / Operations Research  
-**Keywords**: Automated Optimization Modeling, Autonomous Coding Agents (ACA), Execution-Aware Verification, Simulator-Optimizer Closed Loop, MBR Decoding
+**Keywords**: Automated Optimization Modeling, Autonomous Coding Agents (ACA), Execution-Aware Verification, Simulator-Optimizer Closed Loop, MBR Decoding  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/](https://en.papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/)  
 
 ## TL;DR
 NEMO treats Autonomous Coding Agents (ACA) as a "first-class abstraction" on par with LLM calls. It enables independently generated simulators and optimizers to cross-verify via execution results in a shared sandbox, combined with diverse memory retrieval and MBR/self-consistency decoding. It achieves SOTA on 8 out of 9 optimization modeling benchmarks, leading by up to 28 percentage points.

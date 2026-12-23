@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4522a50a8690e706
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/autoal_automated_active_learning_with_differentiable_query_strategy_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/autoal_automated_active_learning_with_differentiable_query_strategy_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoAL: Automated Active Learning with Differentiable Query Strategy Search
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.13853](https://arxiv.org/abs/2410.13853)  
 **Code**: [Yes](https://github.com/haizailache999/AutoAL)  
 **Area**: Active Learning  
-**Keywords**: Active Learning, Differentiable Query Strategy Search, Bilevel Optimization, Strategy Selection, Data-Efficient Learning
+**Keywords**: Active Learning, Differentiable Query Strategy Search, Bilevel Optimization, Strategy Selection, Data-Efficient Learning  
+**Web**: [https://en.papernotes.org/ICML2025/others/autoal_automated_active_learning_with_differentiable_query_strategy_search/](https://en.papernotes.org/ICML2025/others/autoal_automated_active_learning_with_differentiable_query_strategy_search/)  
 
 ## TL;DR
 

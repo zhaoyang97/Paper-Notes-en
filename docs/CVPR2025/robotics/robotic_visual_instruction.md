@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d445e9a032a8d372
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/robotic_visual_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/robotic_visual_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robotic Visual Instruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.00693](https://arxiv.org/abs/2505.00693)  
 **Code**: [https://robotic-visual-instruction.github.io/](https://robotic-visual-instruction.github.io/)  
 **Area**: Robotics / Human-Computer Interaction  
-**Keywords**: Visual Instructions, Human-Computer Interaction, Hand-drawn Symbols, Robotic Manipulation, VLM
+**Keywords**: Visual Instructions, Human-Computer Interaction, Hand-drawn Symbols, Robotic Manipulation, VLM  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/robotic_visual_instruction/](https://en.papernotes.org/CVPR2025/robotics/robotic_visual_instruction/)  
 
 ## TL;DR
 

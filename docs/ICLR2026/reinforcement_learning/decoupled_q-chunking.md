@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 203b35e67cd071f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled Q-Chunking
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aqGNdZQL9l](https://openreview.net/forum?id=aqGNdZQL9l)  
 **Code**: https://github.com/ColinQiyangLi/dqc  
 **Area**: Reinforcement Learning  
-**Keywords**: Offline Reinforcement Learning, Action Chunking, Temporal Difference, Value Bootstrapping Bias, Goal-Conditioned RL
+**Keywords**: Offline Reinforcement Learning, Action Chunking, Temporal Difference, Value Bootstrapping Bias, Goal-Conditioned RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/](https://en.papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/)  
 
 ## TL;DR
 Addressing the contradiction where "chunked critics accelerate value propagation but require the policy to output a whole open-loop action chunk—which is hard to learn and inflexible," this paper proposes Decoupled Q-Chunking (DQC). By decoupling the critic's action chunk length $h$ from the policy's action chunk length $h_a$ ($h_a \ll h$), the policy only predicts a short section of actions. This policy is guided by a "partial critic" optimistically distilled from a larger critic, thereby retaining the multi-step value propagation advantages of chunked critics while bypassing the difficulty of learning long-chunk policies. This approach consistently outperforms previous SOTA on the most challenging long-horizon goal-conditioned tasks in OGBench.

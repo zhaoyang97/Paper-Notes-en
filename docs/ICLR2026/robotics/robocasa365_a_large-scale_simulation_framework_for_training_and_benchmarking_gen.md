@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6029a8db51f38929
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/robocasa365_a_large-scale_simulation_framework_for_training_and_benchmarking_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/robocasa365_a_large-scale_simulation_framework_for_training_and_benchmarking_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.04356](https://arxiv.org/abs/2603.04356)  
 **Code**: [https://robocasa.ai](https://robocasa.ai) (Project page, including open-source code and models)  
 **Area**: Robotics / Simulation Benchmarks / Generalist Robots  
-**Keywords**: Simulation platform, Household mobile manipulation, Multi-task learning, Foundation model training, Lifelong learning
+**Keywords**: Simulation platform, Household mobile manipulation, Multi-task learning, Foundation model training, Lifelong learning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/robocasa365_a_large-scale_simulation_framework_for_training_and_benchmarking_gen/](https://en.papernotes.org/ICLR2026/robotics/robocasa365_a_large-scale_simulation_framework_for_training_and_benchmarking_gen/)  
 
 ## TL;DR
 

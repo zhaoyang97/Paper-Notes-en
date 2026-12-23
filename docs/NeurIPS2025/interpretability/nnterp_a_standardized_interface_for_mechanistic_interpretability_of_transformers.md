@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbd802af5b69c3a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/nnterp_a_standardized_interface_for_mechanistic_interpretability_of_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/nnterp_a_standardized_interface_for_mechanistic_interpretability_of_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # nnterp: A Standardized Interface for Mechanistic Interpretability of Transformers
 
 **Conference**: NeurIPS 2025 (Mechanistic Interpretability Workshop)
 **arXiv**: [2511.14465](https://arxiv.org/abs/2511.14465)  
 **Code**: [github.com/Butanium/nnterp](https://github.com/Butanium/nnterp)  
 **Area**: Interpretability / Transformer Analysis
-**Keywords**: Mechanistic Interpretability, Unified Interface, NNsight, Cross-Architecture, Transformer Toolkit
+**Keywords**: Mechanistic Interpretability, Unified Interface, NNsight, Cross-Architecture, Transformer Toolkit  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/nnterp_a_standardized_interface_for_mechanistic_interpretability_of_transformers/](https://en.papernotes.org/NeurIPS2025/interpretability/nnterp_a_standardized_interface_for_mechanistic_interpretability_of_transformers/)  
 
 ## TL;DR
 

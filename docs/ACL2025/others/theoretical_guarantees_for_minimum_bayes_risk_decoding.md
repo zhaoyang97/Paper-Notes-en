@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 045909e63614757e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/theoretical_guarantees_for_minimum_bayes_risk_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/theoretical_guarantees_for_minimum_bayes_risk_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical Guarantees for Minimum Bayes Risk Decoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12685](https://arxiv.org/abs/2502.12685)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Minimum Bayes Risk decoding, MBR decoding, convergence guarantees, MAP decoding comparison, theoretical analysis
+**Keywords**: Minimum Bayes Risk decoding, MBR decoding, convergence guarantees, MAP decoding comparison, theoretical analysis  
+**Web**: [https://en.papernotes.org/ACL2025/others/theoretical_guarantees_for_minimum_bayes_risk_decoding/](https://en.papernotes.org/ACL2025/others/theoretical_guarantees_for_minimum_bayes_risk_decoding/)  
 
 ## TL;DR
 

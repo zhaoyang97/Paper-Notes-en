@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1a47c5cd213b3b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fourier Features Let Agents Learn High Precision Policies with Imitation Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12334](https://arxiv.org/abs/2606.12334)  
 **Code**: https://fourier-il.github.io/fourier-il (Project page, including code and videos)  
 **Area**: Robotics / Imitation Learning  
-**Keywords**: Imitation Learning, Point Cloud Policy, Fourier Features, Spectral Bias, High-Precision Manipulation
+**Keywords**: Imitation Learning, Point Cloud Policy, Fourier Features, Spectral Bias, High-Precision Manipulation  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/](https://en.papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/)  
 
 ## TL;DR
 By applying a NeRF-style Fourier feature mapping to point cloud Cartesian coordinates before feeding them into a point cloud encoder, this work eliminates the "spectral bias" where point cloud policies focus on low frequencies and fail to capture high frequencies. This approach significantly improves the success rates of diffusion imitation learning policies in high-precision manipulation tasks across RoboCasa, ManiSkill3, and real-world setups (increasing the real-world normalized score from 14.8% to 40.2%), while remaining robust across various encoders and hyperparameters.

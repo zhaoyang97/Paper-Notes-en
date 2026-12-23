@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52a3a0f908d81ce2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/training-free_constrained_generation_with_stable_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/training-free_constrained_generation_with_stable_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Constrained Generation with Stable Diffusion Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.05625](https://arxiv.org/abs/2502.05625)  
 **Code**: [GitHub](https://github.com/RAISELab-atUVA/Constrained-Stable-Diffusion)  
 **Area**: Image Generation
-**Keywords**: Constrained Generation, Stable Diffusion, Proximal Mapping, Latent Space Correction, Training-Free
+**Keywords**: Constrained Generation, Stable Diffusion, Proximal Mapping, Latent Space Correction, Training-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/training-free_constrained_generation_with_stable_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/training-free_constrained_generation_with_stable_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3020d695757394d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Web-Scale Collection of Video Data for 4D Animal Reconstruction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01169](https://arxiv.org/abs/2511.01169)  
 **Code**: [https://github.com/briannlongzhao/Animal-in-Motion](https://github.com/briannlongzhao/Animal-in-Motion)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D animal reconstruction, data pipeline, YouTube video mining, benchmark dataset, single-view reconstruction
+**Keywords**: 4D animal reconstruction, data pipeline, YouTube video mining, benchmark dataset, single-view reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/)  
 
 ## TL;DR
 This paper proposes a fully automated large-scale video data collection pipeline that mines and processes 30K animal videos (2M frames) from YouTube, establishes the first 4D quadruped animal reconstruction benchmark Animal-in-Motion (230 sequences / 11K frames), and introduces a baseline method 4D-Fauna that achieves model-free 4D reconstruction via sequence-level optimization.

@@ -13,13 +13,17 @@ tags:
   - "self-revision"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/dmax_aggressive_parallel_decoding_for_dllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/dmax_aggressive_parallel_decoding_for_dllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # DMax: Aggressive Parallel Decoding for dLLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.08302](https://arxiv.org/abs/2604.08302)  
 **Code**: [https://github.com/czg1225/DMax](https://github.com/czg1225/DMax)  
 **Area**: LLM (Other)  
-**Keywords**: diffusion language models, parallel decoding, on-policy uniform training, soft parallel decoding, self-revision
+**Keywords**: diffusion language models, parallel decoding, on-policy uniform training, soft parallel decoding, self-revision  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/dmax_aggressive_parallel_decoding_for_dllms/](https://en.papernotes.org/NeurIPS2026/llm_nlp/dmax_aggressive_parallel_decoding_for_dllms/)  
 
 ## TL;DR
 DMax mitigates cascading error accumulation in masked diffusion language models under aggressive parallel decoding by unifying on-policy uniform training with confidence-weighted soft parallel decoding, boosting tokens per forward pass (TPF) on GSM8K from 2.04 to 5.48 with zero loss in generation accuracy.

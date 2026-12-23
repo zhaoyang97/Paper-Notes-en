@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ec4cd7a0c55f63d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-World: A Computer Use Agent Environment Creator
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.06328](https://arxiv.org/abs/2601.06328)  
 **Code**: https://ziqiao-git.github.io/C-World/ (Available)  
 **Area**: LLM Agent / Computer Use / Agent Environment  
-**Keywords**: MCP Tools, Long-range Tasks, World Model, State Perturbation, Evaluation+Training Data Engine
+**Keywords**: MCP Tools, Long-range Tasks, World Model, State Perturbation, Evaluation+Training Data Engine  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/](https://en.papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/)  
 
 ## TL;DR
 The authors formalize the "agent environment" as an Action / Task / Transition / Reward quadruple and implement it as C-World. It utilizes 5,571 real MCP tools, automated task synthesis, state controller perturbations, and dual-signal rewards for high-fidelity evaluation. Furthermore, it employs a "World Engine" to simulate tool responses without live APIs, enabling scalable training. Evaluation of 9 frontier LLMs reveals that "planning is generally strong while execution is generally weak." Fine-tuning with as few as 1,170 C-World trajectories outperforms a baseline trained on 119k samples.

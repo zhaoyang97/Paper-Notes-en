@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 595e01ebe6a088d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verification of the Implicit World Model in a Generative Model via Adversarial Sequences
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.05903](https://arxiv.org/abs/2602.05903)  
 **Code**: [https://github.com/szegedai/world-model-verification](https://github.com/szegedai/world-model-verification)  
 **Area**: World Models/Explainable AI  
-**Keywords**: Implicit World Models, Adversarial Sequence Generation, Chess, Soundness Verification, Linear Probes
+**Keywords**: Implicit World Models, Adversarial Sequence Generation, Chess, Soundness Verification, Linear Probes  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/](https://en.papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/)  
 
 ## TL;DR
 This paper proposes an adversarial sequence generation method to verify the soundness of implicit world models in generative sequence models. Systematic evaluations across various adversarial strategies (IMO/BSO/AD) in the chess domain reveal that all tested models are unsound. Results indicate that training methods and dataset selection significantly impact soundness, and linear board state probes lack causal influence in most models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec2b3d00a5673978
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/episodic_grounding_experience/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/episodic_grounding_experience/) for clean math rendering, diagrams, and cross-venue search.
+
 # Growing Through Experience: Scaling Episodic Grounding in Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01312](https://arxiv.org/abs/2506.01312)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Episodic Grounding, Weak-to-Strong Distillation, MCTS, Physical Planning, preference optimization
+**Keywords**: Episodic Grounding, Weak-to-Strong Distillation, MCTS, Physical Planning, preference optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/episodic_grounding_experience/](https://en.papernotes.org/ACL2025/llm_nlp/episodic_grounding_experience/)  
 
 ## TL;DR
 

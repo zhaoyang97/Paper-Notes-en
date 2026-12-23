@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e3977819a30effa5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISCO: Embodied Navigation and Interaction via Differentiable Scene Semantics and Dual-Level Control
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.14758](https://arxiv.org/abs/2407.14758)  
 **Code**: [AllenXuuu/DISCO](https://github.com/AllenXuuu/DISCO)  
 **Area**: Robotics  
-**Keywords**: embodied navigation, mobile manipulation, differentiable scene representation, affordance, dual-level control, ALFRED
+**Keywords**: embodied navigation, mobile manipulation, differentiable scene representation, affordance, dual-level control, ALFRED  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/](https://en.papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)  
 
 ## TL;DR
 

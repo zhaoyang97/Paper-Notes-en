@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4434310f0dc7c9bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/glyphprinter_region-grouped_direct_preference_optimization_for_glyph-accurate_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/glyphprinter_region-grouped_direct_preference_optimization_for_glyph-accurate_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # GlyphPrinter: Region-Grouped Direct Preference Optimization for Glyph-Accurate Visual Text Rendering
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.15616](https://arxiv.org/abs/2603.15616)  
 **Code**: [https://github.com/FudanCVL/GlyphPrinter](https://github.com/FudanCVL/GlyphPrinter) (91 stars)  
 **Area**: Image Generation  
-**Keywords**: Visual Text Rendering, DPO, Glyph Accuracy, Region-level Preference Optimization, FLUX
+**Keywords**: Visual Text Rendering, DPO, Glyph Accuracy, Region-level Preference Optimization, FLUX  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/glyphprinter_region-grouped_direct_preference_optimization_for_glyph-accurate_vi/](https://en.papernotes.org/CVPR2026/image_generation/glyphprinter_region-grouped_direct_preference_optimization_for_glyph-accurate_vi/)  
 
 ## TL;DR
 

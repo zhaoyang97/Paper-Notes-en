@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4518cf259e6ad810
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Provably Improves the Convergence of Gradient Descent
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 4518cf259e6ad810
 **Authors**: Qingyu Song (Xiamen University), Wei Lin, Hong Xu (CUHK)
 **Code**: [GitHub](https://github.com/NetX-lab/MathL2OProof-Official)  
 **Area**: Optimization
-**Keywords**: Learn to Optimize, Gradient Descent, Neural Tangent Kernel, Convergence Proof, Initialization Strategy
+**Keywords**: Learn to Optimize, Gradient Descent, Neural Tangent Kernel, Convergence Proof, Initialization Strategy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/](https://en.papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afca1f7e34bbad3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/shotdirector_directorially_controllable_multi-shot_video_generation_with_cinemat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/shotdirector_directorially_controllable_multi-shot_video_generation_with_cinemat/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShotDirector: Directorially Controllable Multi-Shot Video Generation with Cinematographic Transitions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_ShotDirector_Directorially_Controllable_Multi_Shot_Video_Generation_with_Cinematographic_Transitions_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://uknowsth.github.io/ShotDirector/)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Multi-shot video generation, Shot transition, Camera control, Diffusion models, Film editing
+**Keywords**: Multi-shot video generation, Shot transition, Camera control, Diffusion models, Film editing  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/shotdirector_directorially_controllable_multi-shot_video_generation_with_cinemat/](https://en.papernotes.org/CVPR2026/video_generation/shotdirector_directorially_controllable_multi-shot_video_generation_with_cinemat/)  
 
 ## TL;DR
 ShotDirector treats "how transitions should be edited" as a controllable signal, injecting parameter-level camera poses (dual-branch Plücker + extrinsic) and hierarchical editing mode-aware prompts (shot-aware mask) into a video diffusion model. This allows for generating professional multi-shot videos with cinematographic transitions such as cut-in, cut-out, shot-reverse-shot, and multi-angle scenes based on directorial intent.

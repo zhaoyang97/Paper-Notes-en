@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88cbc9534a205964
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/) for clean math rendering, diagrams, and cross-venue search.
+
 # GroundVTS: Visual Token Sampling in Multimodal Large Language Models for Video Temporal Grounding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02093](https://arxiv.org/abs/2604.02093)  
 **Code**: Available (GitHub)  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Video Temporal Grounding, Visual Token Sampling, Query-Guided, Video Large Language Model, Temporal Reasoning
+**Keywords**: Video Temporal Grounding, Visual Token Sampling, Query-Guided, Video Large Language Model, Temporal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/](https://en.papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/)  
 
 ## TL;DR
 GroundVTS is proposed as a query-guided fine-grained visual token sampling architecture for Video Large Language Models (Vid-LLMs). By adaptively retaining query-relevant spatio-temporal information at the token level, it achieves an 18.4-point mIoU improvement on Charades-STA and a 20.6-point mAP improvement on QVHighlights.

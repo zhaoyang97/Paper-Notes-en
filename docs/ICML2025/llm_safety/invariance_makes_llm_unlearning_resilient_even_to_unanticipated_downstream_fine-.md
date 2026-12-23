@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2836678e3cbb3a45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/invariance_makes_llm_unlearning_resilient_even_to_unanticipated_downstream_fine-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/invariance_makes_llm_unlearning_resilient_even_to_unanticipated_downstream_fine-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Invariance Makes LLM Unlearning Resilient Even to Unanticipated Downstream Fine-Tuning
 
 **Conference**: ICML2025  
 **arXiv**: [2506.01339](https://arxiv.org/abs/2506.01339)  
 **Code**: [OPTML-Group/Unlearn-ILU](https://github.com/OPTML-Group/Unlearn-ILU)  
 **Area**: AI Safety  
-**Keywords**: LLM unlearning, invariance regularization, IRM, fine-tuning robustness, knowledge unlearning
+**Keywords**: LLM unlearning, invariance regularization, IRM, fine-tuning robustness, knowledge unlearning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/invariance_makes_llm_unlearning_resilient_even_to_unanticipated_downstream_fine-/](https://en.papernotes.org/ICML2025/llm_safety/invariance_makes_llm_unlearning_resilient_even_to_unanticipated_downstream_fine-/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 529aaf1342160208
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # DropGaussian: Structural Regularization for Sparse-view Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00773](https://arxiv.org/abs/2504.00773)  
 **Code**: [https://github.com/DCVL-3D/DropGaussian_release](https://github.com/DCVL-3D/DropGaussian_release)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view Novel View Synthesis, 3D Gaussian Splatting, Overfitting Regularization, Dropout, Prior-Free Method
+**Keywords**: Sparse-view Novel View Synthesis, 3D Gaussian Splatting, Overfitting Regularization, Dropout, Prior-Free Method  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/)  
 
 ## TL;DR
 DropGaussian proposes a simple regularization method without additional priors. By randomly dropping Gaussians during 3DGS training and introducing an opacity compensation factor, it ensures that occluded, distant Gaussians receive larger gradients and visibility. Coupled with a progressive dropping rate strategy, it effectively mitigates overfitting under sparse-view conditions and achieves performance comparable to prior-based methods without increasing computational complexity.

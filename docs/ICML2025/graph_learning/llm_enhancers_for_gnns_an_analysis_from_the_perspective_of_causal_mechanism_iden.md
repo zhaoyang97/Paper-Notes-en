@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 695bb49af6600211
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/llm_enhancers_for_gnns_an_analysis_from_the_perspective_of_causal_mechanism_iden/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/llm_enhancers_for_gnns_an_analysis_from_the_perspective_of_causal_mechanism_iden/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Enhancers for GNNs: An Analysis from the Perspective of Causal Mechanism Identification
 
 **Conference**: ICML2025  
 **arXiv**: [2505.08265](https://arxiv.org/abs/2505.08265)  
 **Code**: [GitHub](https://github.com/WX4code/LLMEnhCausalMechanism)  
 **Area**: Graph Learning / LLM-Enhanced GNN  
-**Keywords**: GNN, LLM Enhancer, Causal Mechanism Identification, Interchange Intervention, Attention Transmission Module
+**Keywords**: GNN, LLM Enhancer, Causal Mechanism Identification, Interchange Intervention, Attention Transmission Module  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/llm_enhancers_for_gnns_an_analysis_from_the_perspective_of_causal_mechanism_iden/](https://en.papernotes.org/ICML2025/graph_learning/llm_enhancers_for_gnns_an_analysis_from_the_perspective_of_causal_mechanism_iden/)  
 
 ## TL;DR
 

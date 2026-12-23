@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4457831a0533fa5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Extreme Wind Prediction with Frequency-Informed Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4457831a0533fa5f
 **Code**: To be confirmed  
 **Area**: Time Series / Weather Forecasting / Physics-Informed Machine Learning  
 **Keywords**: Extreme wind speed prediction, Frequency domain analysis, Gradient penalty loss, Navier-Stokes physical embedding, Frequency separation reweighting, ERA5  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/](https://en.papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/)  
 
 ## TL;DR
 This paper theoretically proves from a frequency domain perspective that the "MSE training + pattern shift → high-frequency amplitude contraction" mechanism is the root cause of the systematic underestimation of extreme wind speeds by data-driven models. Accordingly, it proposes a triad of **gradient penalty loss + NS physical embedding structure + frequency-separated reweighting**, which significantly enhances extreme wind prediction accuracy without sacrificing overall performance.

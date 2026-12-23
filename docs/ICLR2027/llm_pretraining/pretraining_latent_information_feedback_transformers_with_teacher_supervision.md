@@ -14,6 +14,9 @@ content_hash: 392294308ffa26c2
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pretraining Latent Information Feedback Transformers with Teacher Supervision
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=gv7mtzOYrY](https://openreview.net/forum?id=gv7mtzOYrY)  
 **Code**: [https://github.com/dortirosh1/LIFT/](https://github.com/dortirosh1/LIFT/)  
 **Area**: Pretraining  
-**Keywords**: latent information feedback, teacher-forced pretraining, Transformer architecture, state tracking, distributional state propagation
+**Keywords**: latent information feedback, teacher-forced pretraining, Transformer architecture, state tracking, distributional state propagation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/](https://en.papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/)  
 
 ## TL;DR
 LIFT (Latent Information Feedback Transformer) converts recurrent deep-to-shallow state learning into a fully parallel teacher-forced prediction problem using top-$k$ next-token distributions from an off-the-shelf pretrained LM, consistently outperforming token-matched and compute-matched Transformers from 135M to 1B parameters across language modeling, reasoning, and procedural tasks.

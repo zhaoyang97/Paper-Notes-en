@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 842043f2bb4b91bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Training-Free Online Routing for High-Volume Multi-LLM Serving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.02718](https://arxiv.org/abs/2509.02718)  
 **Code**: [https://github.com/fzwark/PORT](https://github.com/fzwark/PORT)  
 **Area**: LLM Efficiency
-**Keywords**: LLM routing, online optimization, approximate nearest neighbor search, dual optimization, multi-model serving
+**Keywords**: LLM routing, online optimization, approximate nearest neighbor search, dual optimization, multi-model serving  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/)  
 
 ## TL;DR
 This paper proposes PORT, the first training-free online LLM routing algorithm. PORT estimates query features via approximate nearest neighbor search (ANNS) and performs a one-shot optimization of dual variables as routing weights on a small set of initial queries. Under a limited token budget, PORT achieves near-offline-optimal routing performance with a $1-o(1)$ competitive ratio, delivering on average 3.55× performance improvement, 1.85× cost efficiency, and 4.25× throughput over baselines.

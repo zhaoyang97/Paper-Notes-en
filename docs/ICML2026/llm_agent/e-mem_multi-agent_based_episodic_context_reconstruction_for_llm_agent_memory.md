@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07ac16534b0f9fde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/e-mem_multi-agent_based_episodic_context_reconstruction_for_llm_agent_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/e-mem_multi-agent_based_episodic_context_reconstruction_for_llm_agent_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-mem: Multi-Agent Based Episodic Context Reconstruction for LLM Agent Memory
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21714](https://arxiv.org/abs/2601.21714)  
 **Code**: https://github.com/dog-last/E-mem  
 **Area**: LLM Agent  
-**Keywords**: Episodic memory, context reconstruction, Master-Assistant architecture, SLM assistant, LoCoMo
+**Keywords**: Episodic memory, context reconstruction, Master-Assistant architecture, SLM assistant, LoCoMo  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/e-mem_multi-agent_based_episodic_context_reconstruction_for_llm_agent_memory/](https://en.papernotes.org/ICML2026/llm_agent/e-mem_multi-agent_based_episodic_context_reconstruction_for_llm_agent_memory/)  
 
 ## TL;DR
 E-mem replaces the traditional memory paradigm of "preprocessing compression into embeddings/graphs" with an episodic reconstruction paradigm of "preserving original context + on-site reasoning by small model assistants": the master agent only handles global planning, while multiple SLM assistants each guard a segment of uncompressed raw text, performing local reasoning to return evidence after activation via multi-pathway retrieval. This approach outperforms the SOTA F1 on LoCoMo by 7.75 points while cutting token consumption by 70%.

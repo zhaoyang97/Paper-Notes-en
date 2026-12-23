@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5819726dd0fbcc82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/superclip_clip_with_simple_classification_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/superclip_clip_with_simple_classification_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuperCLIP: CLIP with Simple Classification Supervision
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.14480](https://arxiv.org/abs/2512.14480)  
 **Code**: [GitHub (hustvl/SuperCLIP)](https://github.com/hustvl/SuperCLIP)  
 **Area**: Information Retrieval
-**Keywords**: CLIP, vision-language pretraining, classification supervision, fine-grained alignment, contrastive learning
+**Keywords**: CLIP, vision-language pretraining, classification supervision, fine-grained alignment, contrastive learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/superclip_clip_with_simple_classification_supervision/](https://en.papernotes.org/NeurIPS2025/information_retrieval/superclip_clip_with_simple_classification_supervision/)  
 
 ## TL;DR
 

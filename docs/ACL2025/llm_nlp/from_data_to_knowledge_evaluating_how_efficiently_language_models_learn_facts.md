@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbb47147368d92e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Data to Knowledge: Evaluating How Efficiently Language Models Learn Facts
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.16912](https://arxiv.org/abs/2506.16912)  
 **Code**: [https://github.com/Jabbawukis/sample-efficiency-evaluation](https://github.com/Jabbawukis/sample-efficiency-evaluation)  
 **Area**: LLM/NLP  
-**Keywords**: sample efficiency, fact learning, knowledge probing, pre-training, power law
+**Keywords**: sample efficiency, fact learning, knowledge probing, pre-training, power law  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/](https://en.papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/)  
 
 ## TL;DR
 This work is the first to directly investigate the relationship between the frequency of facts in pre-training data and an LLM's ability to recall them. It proposes two sample efficiency metrics and reveals that while models of different architectures and scales perform similarly on high-frequency facts, they differ significantly on low-frequency facts—making the ability to learn low-frequency facts the key differentiator of model sample efficiency.

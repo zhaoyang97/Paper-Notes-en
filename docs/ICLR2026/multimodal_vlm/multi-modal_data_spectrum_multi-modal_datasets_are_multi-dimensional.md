@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cce54bd4e0065e8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-modal Data Spectrum: Multi-modal Datasets are Multi-dimensional
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23499](https://arxiv.org/abs/2509.23499)  
 **Code**: [GitHub](https://github.com/divyam3897/multimodal-spectrum)  
 **Area**: Signal Communication  
-**Keywords**: Multi-modal learning, benchmark evaluation, modality dependence, VQA, MLLM
+**Keywords**: Multi-modal learning, benchmark evaluation, modality dependence, VQA, MLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/](https://en.papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/)  
 
 ## TL;DR
 

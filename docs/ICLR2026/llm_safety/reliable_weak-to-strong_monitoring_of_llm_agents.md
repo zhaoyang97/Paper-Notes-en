@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 388b12eaeb5550ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Weak-to-Strong Monitoring of LLM Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WV7xIboTDK](https://openreview.net/forum?id=WV7xIboTDK)  
 **Code**: Open-sourced (The paper commits to releasing code/data/logs; specific URL to be confirmed)  
 **Area**: AI Safety / Agent Monitoring / AI Control  
-**Keywords**: Monitor Red Teaming, Sabotage Detection, Weak-to-Strong Monitoring, Monitoring Scaffold, Human-in-the-loop
+**Keywords**: Monitor Red Teaming, Sabotage Detection, Weak-to-Strong Monitoring, Monitoring Scaffold, Human-in-the-loop  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/](https://en.papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/)  
 
 ## TL;DR
 This paper proposes Monitor Red Teaming (MRT), a standardized "stress test" workflow utilizing threat models, evasion strategies, and two sabotage benchmarks (including the newly created computer-use benchmark CUA-SHADE-Arena). It systematically tests monitoring systems designed to detect "covert sabotage" by LLM agents and introduces a "hierarchical + sequential" hybrid monitoring scaffold, enabling weaker models to reliably supervise stronger agents.

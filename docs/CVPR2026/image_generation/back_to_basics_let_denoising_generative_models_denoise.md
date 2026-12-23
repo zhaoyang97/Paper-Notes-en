@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3840d15de98ae766
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Back to Basics: Let Denoising Generative Models Denoise
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3840d15de98ae766
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: x-prediction, manifold assumption, pixel-space diffusion, Vision Transformer, high-dimensional denoising  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/](https://en.papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/)  
 
 ## TL;DR
 The authors (Tianhong Li, Kaiming He) point out that today's diffusion models do not actually "denoise" — they predict "off-manifold" quantities like noise $\epsilon$ or velocity $v$. Returning to first principles, this paper lets the network directly predict the clean image $x$. Consequently, a vanilla ViT directly consuming large pixel patches (no tokenizer, no pre-training, no extra loss) can produce highly competitive generation results on ImageNet 256/512/1024 (JiT-G/16 achieves an FID of 1.82 at 256 resolution), while the same network catastrophically collapses when using $\epsilon$/$v$-prediction.

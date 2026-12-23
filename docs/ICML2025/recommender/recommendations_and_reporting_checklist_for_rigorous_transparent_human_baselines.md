@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebd3acfedec2efbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/recommendations_and_reporting_checklist_for_rigorous_transparent_human_baselines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/recommendations_and_reporting_checklist_for_rigorous_transparent_human_baselines/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recommendations and Reporting Checklist for Rigorous & Transparent Human Baselines in Model Evaluations
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2506.13776](https://arxiv.org/abs/2506.13776)  
 **Code**: [https://github.com/kevinlwei/human-baselines](https://github.com/kevinlwei/human-baselines)  
 **Area**: Recommender Systems  
-**Keywords**: Human Baseline, AI Evaluation Methodology, Evaluation Transparency, Measurement Theory, Reporting Standards
+**Keywords**: Human Baseline, AI Evaluation Methodology, Evaluation Transparency, Measurement Theory, Reporting Standards  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/recommendations_and_reporting_checklist_for_rigorous_transparent_human_baselines/](https://en.papernotes.org/ICML2025/recommender/recommendations_and_reporting_checklist_for_rigorous_transparent_human_baselines/)  
 
 ## TL;DR
 

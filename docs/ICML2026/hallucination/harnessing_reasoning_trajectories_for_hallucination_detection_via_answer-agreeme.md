@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 369b6b53b1434f5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Reasoning Trajectories for Hallucination Detection via Answer-agreement Representation Shaping
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.17467](https://arxiv.org/abs/2601.17467)  
 **Code**: https://github.com/radiolab-ntu/ars_icml2026 (Available)  
 **Area**: Hallucination Detection  
-**Keywords**: Large Reasoning Models, Hallucination Detection, Latent Space Perturbation, Counterfactual Answers, Contrastive Representation Shaping
+**Keywords**: Large Reasoning Models, Hallucination Detection, Latent Space Perturbation, Counterfactual Answers, Contrastive Representation Shaping  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/](https://en.papernotes.org/ICML2026/hallucination/harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/)  
 
 ## TL;DR
 This paper proposes ARS for hallucination detection in Large Reasoning Models (LRMs). Instead of perturbing reasoning traces in the text space, ARS applies small perturbations directly to the latent representations at the end of the trace to decode counterfactual answers. Using "answer agreement" as a label, a lightweight contrastive head is trained to shape trace-conditioned answer embeddings, enabling embedding-based detectors to better distinguish hallucinations from truthful responses ($66.85 \to 86.64$ AUROC on TruthfulQA).

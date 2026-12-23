@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4edee5347ab98fb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/) for clean math rendering, diagrams, and cross-venue search.
+
 # PosterOmni: Generalized Artistic Poster Creation via Task Distillation and Unified Reward Feedback
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_PosterOmni_Generalized_Artistic_Poster_Creation_via_Task_Distillation_and_Unified_CVPR_2026_paper.html)  
 **Code**: Project Page https://ephemeral182.github.io/PosterOmni/  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Image-to-Poster Generation, Task Distillation, Reward Feedback, Diffusion RL, Unified Model
+**Keywords**: Image-to-Poster Generation, Task Distillation, Reward Feedback, Diffusion RL, Unified Model  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/](https://en.papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/)  
 
 ## TL;DR
 PosterOmni decomposes "image-to-poster" generation into six tasks across two categories: local editing (expansion/inpainting/scaling/identity preservation) and global creation (layout/style transfer). It first trains local and global experts, then integrates them into a single student model via task distillation. Finally, a unified reward model and DiffusionNFT reinforcement learning are used to align aesthetics and instructions. This single model outperforms all open-source editing models on the custom PosterOmni-Bench and approaches or exceeds closed-source commercial systems like Seedream-4.0.

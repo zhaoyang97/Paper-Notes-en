@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1617352cbbcc20a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracktention: Leveraging Point Tracking to Attend Videos Faster and Better
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19904](https://arxiv.org/abs/2503.19904)  
 **Code**: [https://zlai0.github.io/TrackTention](https://zlai0.github.io/TrackTention)  
 **Area**: Video Generation  
-**Keywords**: Point Tracking, Temporal Consistency, Video Depth Estimation, Attention Mechanism, Plug-and-Play
+**Keywords**: Point Tracking, Temporal Consistency, Video Depth Estimation, Attention Mechanism, Plug-and-Play  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/](https://en.papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/)  
 
 ## TL;DR
 

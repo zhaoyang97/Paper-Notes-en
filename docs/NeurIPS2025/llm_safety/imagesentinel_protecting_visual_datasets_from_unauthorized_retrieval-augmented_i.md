@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 029d6a3969d23455
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImageSentinel: Protecting Visual Datasets from Unauthorized Retrieval-Augmented Image Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12119](https://arxiv.org/abs/2510.12119)  
 **Code**: [GitHub](https://github.com/luo-ziyuan/ImageSentinel)  
 **Area**: Image Generation / Dataset Copyright Protection
-**Keywords**: Retrieval-Augmented Image Generation, Dataset Protection, Sentinel Images, Watermarking, Copyright Detection, RAIG
+**Keywords**: Retrieval-Augmented Image Generation, Dataset Protection, Sentinel Images, Watermarking, Copyright Detection, RAIG  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/](https://en.papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/)  
 
 ## TL;DR
 This paper proposes the ImageSentinel framework, which synthesizes sentinel images that are visually consistent with a private dataset and binds them to randomly generated character retrieval keys, enabling reliable detection of unauthorized use of private datasets by retrieval-augmented image generation (RAIG) systems—achieving near-100% AUC with only 3–10 queries.

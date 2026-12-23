@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 965d433cee86233b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Text-to-Image Generation Via Region-aware Bimodal Direct Preference Optimization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 965d433cee86233b
 **Code**: https://github.com/anzeameol/BiDPO  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Compositional Generation, Direct Preference Optimization (DPO), Bimodal Alignment, Region-level Guidance, Preference Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/](https://en.papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/)  
 
 ## TL;DR
 To address the difficulty of text-to-image models in handling compositional prompts such as "multiple objects + attribute binding + spatial relationships," BIDPO extends Diffusion DPO into a bimodal (image + text) preference optimization. It incorporates a region-level loss weighting based on bounding boxes and an automated pipeline generating 94,000 preference pairs. On T2I-CompBench, it improves attribute binding by approximately 17% and overall performance by 10%.

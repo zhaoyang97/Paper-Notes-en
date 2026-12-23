@@ -13,6 +13,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Fréchet Loss for Visual Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=9OK87o8Wkf](https://openreview.net/forum?id=9OK87o8Wkf)  
 **Code**: [https://github.com/Jiawei-Yang/FD-loss](https://github.com/Jiawei-Yang/FD-loss)  
 **Area**: Image Generation  
-**Keywords**: Visual Generation, Fréchet Distance, One-Step Generator, Representation Learning, Post-Training
+**Keywords**: Visual Generation, Fréchet Distance, One-Step Generator, Representation Learning, Post-Training  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/](https://en.papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/)  
 
 ## TL;DR
 By decoupling the population size required for statistical estimation of Fréchet Distance from the batch size used for back-propagation, this work introduces representation-space FD-loss as a scalable post-training objective that substantially improves one-step visual generators and repurposes multi-step denoisers into competitive one-step models without teacher distillation or adversarial training.

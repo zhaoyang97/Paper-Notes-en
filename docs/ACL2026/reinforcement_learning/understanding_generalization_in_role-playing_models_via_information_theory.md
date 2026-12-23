@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2e303208aae72f5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/understanding_generalization_in_role-playing_models_via_information_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/understanding_generalization_in_role-playing_models_via_information_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Generalization in Role-Playing Models via Information Theory
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2512.17270](https://arxiv.org/abs/2512.17270)  
 **Code**: [GitHub](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/RPM-Generalization)  
 **Area**: Reinforcement Learning / Role-Playing Models  
-**Keywords**: Role-playing models, generalization, information theory, distribution shift, reinforcement learning
+**Keywords**: Role-playing models, generalization, information theory, distribution shift, reinforcement learning  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/understanding_generalization_in_role-playing_models_via_information_theory/](https://en.papernotes.org/ACL2026/reinforcement_learning/understanding_generalization_in_role-playing_models_via_information_theory/)  
 
 ## TL;DR
 

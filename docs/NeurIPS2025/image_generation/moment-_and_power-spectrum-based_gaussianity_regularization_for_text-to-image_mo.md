@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efee604255e97fd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/moment-_and_power-spectrum-based_gaussianity_regularization_for_text-to-image_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/moment-_and_power-spectrum-based_gaussianity_regularization_for_text-to-image_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moment- and Power-Spectrum-Based Gaussianity Regularization for Text-to-Image Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.07027](https://arxiv.org/abs/2509.07027)  
 **Code**: None  
 **Area**: Image Generation / Regularization / Generative Models
-**Keywords**: Gaussianity Regularization, Normalizing Flow, Power Spectrum, Moment Matching, Reward Alignment
+**Keywords**: Gaussianity Regularization, Normalizing Flow, Power Spectrum, Moment Matching, Reward Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/moment-_and_power-spectrum-based_gaussianity_regularization_for_text-to-image_mo/](https://en.papernotes.org/NeurIPS2025/image_generation/moment-_and_power-spectrum-based_gaussianity_regularization_for_text-to-image_mo/)  
 
 ## TL;DR
 

@@ -11,6 +11,10 @@ tags:
   - Low-rank adaptation
 content_hash: 505d44c12d3b978f
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/pacola_guiding_low-rank_adaptation_with_paired-prototype_completion_for_visual_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/pacola_guiding_low-rank_adaptation_with_paired-prototype_completion_for_visual_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaCoLA: Guiding Low-Rank Adaptation with Paired-Prototype Completion for Visual Recognition with Missing Modalities
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 505d44c12d3b978f
 **Code**: [https://github.com/Jandsome/PaCoLA](https://github.com/Jandsome/PaCoLA)  
 **Area**: Multimodal VLM  
 **Keywords**: missing modalities, vision-language models, paired prototypes, low-rank adaptation  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/pacola_guiding_low-rank_adaptation_with_paired-prototype_completion_for_visual_r/](https://en.papernotes.org/AAAI2027/multimodal_vlm/pacola_guiding_low-rank_adaptation_with_paired-prototype_completion_for_visual_r/)  
 
 ## TL;DR
 

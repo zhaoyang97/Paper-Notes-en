@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3a3bea602285ce8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bolt3D: Generating 3D Scenes in Seconds
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: e3a3bea602285ce8
 **Code**: [szymanowiczs.github.io/bolt3d](https://szymanowiczs.github.io/bolt3d) (project page; code not released)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Latent Diffusion Model, 3D Gaussian Representation, Feed-Forward Generation, Geometry VAE, Splatter Image
-**Authors**: Stanislaw Szymanowicz, Jason Y. Zhang, Pratul Srinivasan, Ruiqi Gao, Arthur Brussee, Aleksander Hołyński, Ricardo Martin-Brualla, Jonathan T. Barron, Philipp Henzler (Google Research / Oxford)
+**Authors**: Stanislaw Szymanowicz, Jason Y. Zhang, Pratul Srinivasan, Ruiqi Gao, Arthur Brussee, Aleksander Hołyński, Ricardo Martin-Brualla, Jonathan T. Barron, Philipp Henzler (Google Research / Oxford)  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/](https://en.papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/)  
 
 ## TL;DR
 

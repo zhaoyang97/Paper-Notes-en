@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9942b84f067a34ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantum Algorithms for Triangle Cut Sparsification
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06287](https://arxiv.org/abs/2606.06287)  
 **Code**: None (Theoretical paper)  
 **Area**: Learning Theory / Quantum Algorithms / Graph Sparsification  
-**Keywords**: Triangle cut sparsification, triangle listing, quantum walk, Grover search, motif sparsification
+**Keywords**: Triangle cut sparsification, triangle listing, quantum walk, Grover search, motif sparsification  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/](https://en.papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/)  
 
 ## TL;DR
 This work designs quantum algorithms for "triangle cut sparsification": it first provides the first provably accelerated quantum triangle listing algorithm (integrating heavy-light vertex partitioning, quantum walk, and Grover search, taking the best of the three). It then embeds this into the motif sparsification framework of Kapralov et al. and applies quantum acceleration to post-processing sampling. This allows the construction of an $\varepsilon$-triangle cut sparsifier of size $\widetilde{O}(n/\varepsilon^2)$ with an additional overhead of $\widetilde{O}(\sqrt{mn}/\varepsilon)$, accompanied by a matching lower bound of $\Omega(n/\varepsilon^2)$.

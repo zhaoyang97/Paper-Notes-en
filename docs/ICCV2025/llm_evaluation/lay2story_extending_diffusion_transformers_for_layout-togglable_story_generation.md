@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef21229066ac9add
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lay2Story: Extending Diffusion Transformers for Layout-Togglable Story Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.08949](https://arxiv.org/abs/2508.08949)  
 **Code**: N/A  
 **Area**: LLM Evaluation
-**Keywords**: story generation, layout control, diffusion Transformer, subject consistency, large-scale dataset
+**Keywords**: story generation, layout control, diffusion Transformer, subject consistency, large-scale dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/](https://en.papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/)  
 
 ## TL;DR
 

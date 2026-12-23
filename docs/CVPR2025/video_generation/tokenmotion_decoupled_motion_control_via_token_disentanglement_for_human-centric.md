@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1dad15807d664972
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenMotion: Decoupled Motion Control via Token Disentanglement for Human-centric Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.08181](https://arxiv.org/abs/2504.08181)  
 **Code**: None  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Video Diffusion Models, Motion Control, Token Disentanglement, Camera Motion, Human Pose
+**Keywords**: Video Diffusion Models, Motion Control, Token Disentanglement, Camera Motion, Human Pose  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/](https://en.papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/)  
 
 ## TL;DR
 TokenMotion proposes the first DiT-based video diffusion framework that represents camera trajectories and human poses as spatiotemporal tokens. By leveraging a "decouple-and-fuse" strategy in conjunction with a human-aware dynamic mask, it achieves fine-grained and joint control over both camera and human motion, outperforming existing state-of-the-art (SOTA) methods in both text-to-video (T2V) and image-to-video (I2V) paradigms.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6938b08466a6a2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05163](https://arxiv.org/abs/2605.05163)  
 **Code**: [hku-mmlab.github.io/PhysForge](https://hku-mmlab.github.io/PhysForge/)  
 **Area**: 3D Vision / Generative Models / Embodied AI  
-**Keywords**: Physics-aware 3D Generation, VLM Planning, KineVoxel Injection, Hierarchical Physical Blueprint, Interactive Assets
+**Keywords**: Physics-aware 3D Generation, VLM Planning, KineVoxel Injection, Hierarchical Physical Blueprint, Interactive Assets  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/](https://en.papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/)  
 
 ## TL;DR
 Interactive 3D object creation is reframed as a two-stage "physical planning followed by physical generation" problem. A VLM acts as a physical architect to generate a "Hierarchical Physical Blueprint" containing hierarchy, materials, and kinematic constraints. Subsequently, a diffusion model utilizes KineVoxel Injection to jointly denoise articulation parameters and geometric voxels. Combined with the PhysDB dataset—comprising 150k assets with four-tier annotations—this approach achieves the first generation of 3D assets from a single view that are directly graspable, pushable, and articulatable within physics engines.

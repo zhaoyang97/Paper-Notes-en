@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3e8442aff0c4a1a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DepthLM: Metric Depth from Vision Language Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3e8442aff0c4a1a4
 **Code**: https://github.com/facebookresearch/DepthLM_Official  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: metric depth, VLM, visual prompting, camera intrinsics, 3D understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/](https://en.papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/)  
 
 ## TL;DR
 DepthLM demonstrates that a standard VLM does not require a dense prediction head or specialized depth losses. By relying solely on visual markers, intrinsic-conditioned data augmentation, and text-based SFT, it achieves pixel-level metric depth performance that approximates or even surpasses various specialized vision-only depth models for the first time.

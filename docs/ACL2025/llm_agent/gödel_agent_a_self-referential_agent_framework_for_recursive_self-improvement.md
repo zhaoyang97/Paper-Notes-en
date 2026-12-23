@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7c65e2e4e6d7b17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.04444](https://arxiv.org/abs/2410.04444)  
 **Code**: [https://github.com/Arvid-pku/Godel_Agent](https://github.com/Arvid-pku/Godel_Agent)  
 **Area**: LLM Agent  
-**Keywords**: Self-Referential Agent, Recursive Self-Improvement, Monkey Patching, Meta-Learning, Agent Design Space Search
+**Keywords**: Self-Referential Agent, Recursive Self-Improvement, Monkey Patching, Meta-Learning, Agent Design Space Search  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/](https://en.papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/)  
 
 ## TL;DR
 Introduces Gödel Agent, a self-referential agent framework inspired by the Gödel Machine, which can read and modify its own code (including modifying its own modification logic) at runtime via Python monkey patching to achieve recursive self-improvement. It outperforms hand-crafted and meta-learning-optimized agents on DROP, MGSM, MMLU, and GPQA.

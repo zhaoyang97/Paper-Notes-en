@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 672f119e64e4d05e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/revisiting_epistemic_markers_in_confidence_estimation_can_markers_accurately_ref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/revisiting_epistemic_markers_in_confidence_estimation_can_markers_accurately_ref/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Epistemic Markers in Confidence Estimation: Can Markers Accurately Reflect Large Language Models' Uncertainty?
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24778](https://arxiv.org/abs/2505.24778)  
 **Code**: [github.com/HKUST-KnowComp/MarCon](https://github.com/HKUST-KnowComp/MarCon)  
 **Area**: LLM/NLP  
-**Keywords**: Epistemic markers, confidence estimation, uncertainty, LLM calibration, out-of-distribution generalization
+**Keywords**: Epistemic markers, confidence estimation, uncertainty, LLM calibration, out-of-distribution generalization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/revisiting_epistemic_markers_in_confidence_estimation_can_markers_accurately_ref/](https://en.papernotes.org/ACL2025/llm_nlp/revisiting_epistemic_markers_in_confidence_estimation_can_markers_accurately_ref/)  
 
 ## TL;DR
 

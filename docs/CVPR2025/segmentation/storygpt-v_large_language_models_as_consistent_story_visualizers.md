@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f56fbc817cb54a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/storygpt-v_large_language_models_as_consistent_story_visualizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/storygpt-v_large_language_models_as_consistent_story_visualizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # StoryGPT-V: Large Language Models as Consistent Story Visualizers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2312.02252](https://arxiv.org/abs/2312.02252)  
 **Code**: None  
 **Area**: Image Segmentation  
-**Keywords**: Story Visualization, Large Language Models, Latent Diffusion Models, Anaphora Resolution, Character Consistency
+**Keywords**: Story Visualization, Large Language Models, Latent Diffusion Models, Anaphora Resolution, Character Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/storygpt-v_large_language_models_as_consistent_story_visualizers/](https://en.papernotes.org/CVPR2025/segmentation/storygpt-v_large_language_models_as_consistent_story_visualizers/)  
 
 ## TL;DR
 

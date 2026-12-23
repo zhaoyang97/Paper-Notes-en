@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dadcda4b10327848
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain Expansion: A Latent Space Construction Framework for Multi-Task Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: dadcda4b10327848
 **Code**: To be confirmed  
 **Area**: Representation Learning / Multi-Task Learning  
 **Keywords**: Multi-task learning, Orthogonal Pooling, Latent space construction, Representation collapse, Composable representations  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/](https://en.papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/)  
 
 ## TL;DR
 The Domain Expansion framework is proposed to reconstruct the latent space into mutually orthogonal subspaces via Orthogonal Pooling. This structurally prevents gradient conflicts and representation collapse in multi-objective training, enabling interpretable and composable concept algebra.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14b00c0769fe2045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhance-then-balance_modality_collaboration_for_robust_multimodal_sentiment_anal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhance-then-balance_modality_collaboration_for_robust_multimodal_sentiment_anal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhance-then-Balance Modality Collaboration for Robust Multimodal Sentiment Analysis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 14b00c0769fe2045
 **Code**: https://github.com/kangverse/EBMC  
 **Area**: Multimodal VLM / Multimodal Sentiment Analysis  
 **Keywords**: Multimodal Sentiment Analysis, Modality Imbalance, Energy-based Models, Weak Modality Enhancement, Robust Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/enhance-then-balance_modality_collaboration_for_robust_multimodal_sentiment_anal/](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhance-then-balance_modality_collaboration_for_robust_multimodal_sentiment_anal/)  
 
 ## TL;DR
 EBMC introduces a "first enhance, then balance" two-stage framework for multimodal sentiment analysis: it first enriches suppressed audio/visual weak modalities through semantic decoupling and cross-modal complementarity, then employs an energy-based model to equalize the optimization dynamics of each modality and performs instance-level weighted fusion based on credibility. It achieves SOTA on MOSI/MOSEI/IEMOCAP and shows significantly smaller performance degradation than baselines in missing modality scenarios.

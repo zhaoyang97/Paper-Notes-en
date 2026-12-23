@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 993198b044c97637
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/object-shot_enhanced_grounding_network_for_egocentric_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/object-shot_enhanced_grounding_network_for_egocentric_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-Shot Enhanced Grounding Network for Egocentric Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.04270](https://arxiv.org/abs/2505.04270)  
 **Code**: [https://github.com/Yisen-Feng/OSGNet](https://github.com/Yisen-Feng/OSGNet)  
 **Area**: Video Understanding / Egocentric Video / Video Temporal Grounding  
-**Keywords**: Ego4D NLQ, Object-aware grounding, shot contrastive learning, Mamba
+**Keywords**: Ego4D NLQ, Object-aware grounding, shot contrastive learning, Mamba  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/object-shot_enhanced_grounding_network_for_egocentric_video/](https://en.papernotes.org/CVPR2025/video_understanding/object-shot_enhanced_grounding_network_for_egocentric_video/)  
 
 ## TL;DR
 OSGNet targets the two major shortcomings of ego-centric Natural Language Queries (NLQ)—namely, visual features lacking fine-grained object information and neglecting attention switching implied by head-mounted camera motion. To address this, it proposes a two-branch architecture consisting of an "object branch (Co-DETR + CLIP text encoder) + shot branch (shot segmentation based on head turn + shot-level contrastive learning)", achieving state-of-the-art (SOTA) performance on Ego4D-NLQ, Goal-Step, and TACoS.

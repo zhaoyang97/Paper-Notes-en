@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1601d2d4e24e0c35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/your_text_encoder_can_be_an_object-level_watermarking_controller/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/your_text_encoder_can_be_an_object-level_watermarking_controller/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Text Encoder Can Be An Object-Level Watermarking Controller
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11945](https://arxiv.org/abs/2503.11945)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: Diffusion Models / Image Watermarking
-**Keywords**: Watermark Embedding, Text Encoder, Object-Level Watermarking, Textual Inversion, Diffusion Models
+**Keywords**: Watermark Embedding, Text Encoder, Object-Level Watermarking, Textual Inversion, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/your_text_encoder_can_be_an_object-level_watermarking_controller/](https://en.papernotes.org/ICCV2025/image_generation/your_text_encoder_can_be_an_object-level_watermarking_controller/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95e3a35f6557cfa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEDM: Elucidated Diffusion Models for Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kQee8MObMc](https://openreview.net/forum?id=kQee8MObMc)  
 **Code**: https://gitlab.com/dlr-dw/tedm  
 **Area**: Diffusion Models / Time Series Forecasting  
-**Keywords**: Diffusion forecasting, EDM, Data-driven noise scheduling, Autoregressive, Probabilistic forecasting
+**Keywords**: Diffusion forecasting, EDM, Data-driven noise scheduling, Autoregressive, Probabilistic forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/](https://en.papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/)  
 
 ## TL;DR
 TEDM ports the EDM (Elucidated Diffusion Models) framework from image generation to multivariate time series forecasting. The key is to **align the diffusion time axis with the physical time axis** and replace manually preset schedules with **empirically estimated noise/scale schedules from data**. This reduces sampling complexity from $O(SH)$ to $O(H)$, achieving SOTA results across multiple long-sequence forecasting benchmarks using a lightweight network.

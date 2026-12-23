@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f9c5d842261bcf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/lpo_towards_accurate_gui_agent_interaction_via_location_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/lpo_towards_accurate_gui_agent_interaction_via_location_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LPO: Towards Accurate GUI Agent Interaction via Location Preference Optimization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2506.09373](https://arxiv.org/abs/2506.09373)  
 **Code**: [GitHub](https://github.com/jqtangust/LPO)  
 **Area**: GUI Agents  
-**Keywords**: GUI Interaction, Location Preference Optimization, Reinforcement Learning, Information Entropy, GRPO
+**Keywords**: GUI Interaction, Location Preference Optimization, Reinforcement Learning, Information Entropy, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/lpo_towards_accurate_gui_agent_interaction_via_location_preference_optimization/](https://en.papernotes.org/ACL2026/llm_agent/lpo_towards_accurate_gui_agent_interaction_via_location_preference_optimization/)  
 
 ## TL;DR
 

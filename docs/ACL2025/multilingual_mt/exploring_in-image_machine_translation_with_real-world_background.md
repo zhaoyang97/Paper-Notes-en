@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 44ad9acfb015dddc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/exploring_in-image_machine_translation_with_real-world_background/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/exploring_in-image_machine_translation_with_real-world_background/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring In-Image Machine Translation with Real-World Background
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 44ad9acfb015dddc
 **Code**: [GitHub](https://github.com/BITHLP/DebackX)  
 **Area**: Multilingual Translation  
 **Keywords**: In-Image Machine Translation, Background Separation, Vector Quantization, Visual Text Generation, Multimodal Translation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/exploring_in-image_machine_translation_with_real-world_background/](https://en.papernotes.org/ACL2025/multilingual_mt/exploring_in-image_machine_translation_with_real-world_background/)  
 
 ## TL;DR
 

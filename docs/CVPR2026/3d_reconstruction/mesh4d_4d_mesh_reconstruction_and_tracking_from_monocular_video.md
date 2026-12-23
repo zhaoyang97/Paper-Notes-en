@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c49a84c1883b9f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mesh4D: 4D Mesh Reconstruction and Tracking from Monocular Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Mesh4D_4D_Mesh_Reconstruction_and_Tracking_from_Monocular_Video_CVPR_2026_paper.html)  
 **Code**: mesh-4d.github.io (Project page, the paper notes that the code, models, and benchmark have been open-sourced)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Monocular 4D Reconstruction, Mesh Deformation Field, Spatiotemporal Attention, Skeleton Prior, Latent Diffusion
+**Keywords**: Monocular 4D Reconstruction, Mesh Deformation Field, Spatiotemporal Attention, Skeleton Prior, Latent Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/](https://en.papernotes.org/CVPR2026/3d_reconstruction/mesh4d_4d_mesh_reconstruction_and_tracking_from_monocular_video/)  
 
 ## TL;DR
 Mesh4D is a feed-forward monocular 4D mesh reconstruction model. It represents dynamic objects as "a first-frame static mesh + a deformation field spanning the entire video." It uses a VAE with spatiotemporal attention, supervised by skeleton information, to compress the entire deformation sequence into a compact latent representation. It then trains a latent diffusion model conditioned on the video and the first-frame mesh to predict this latent representation in a single forward pass, recovering the complete 3D shape, motion, and dense tracking. This approach outperforms prior SOTA on Objaverse reconstruction and novel view synthesis benchmarks.

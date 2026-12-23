@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 002c06278afb968d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodal LLMs
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.24214](https://arxiv.org/abs/2510.24214)  
 **Code**: [https://github.com/kinredon/SCOPE](https://github.com/kinredon/SCOPE)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Token Pruning, Multimodal LLM Inference Acceleration, Semantic Coverage, Submodular Functions, Training-Free
+**Keywords**: Visual Token Pruning, Multimodal LLM Inference Acceleration, Semantic Coverage, Submodular Functions, Training-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/)  
 
 ## TL;DR
 This paper proposes SCOPE, a visual token pruning strategy that jointly models saliency and coverage. By iteratively selecting tokens with the highest SCOPE scores, it preserves semantic completeness and retains 96% of LLaVA-1.5's performance under a 9× token reduction.

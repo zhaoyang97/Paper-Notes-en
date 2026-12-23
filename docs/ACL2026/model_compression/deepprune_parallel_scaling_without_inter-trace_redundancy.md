@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a28b7742f152ed1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/deepprune_parallel_scaling_without_inter-trace_redundancy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/deepprune_parallel_scaling_without_inter-trace_redundancy/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepPrune: Parallel Scaling without Inter-Trace Redundancy
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.08483](https://arxiv.org/abs/2510.08483)  
 **Code**: [https://deepprune.github.io/](https://deepprune.github.io/)  
 **Area**: Model Compression  
-**Keywords**: Parallel Inference, CoT Pruning, Inference Redundancy, Answer Equivalence Prediction, Inference Efficiency
+**Keywords**: Parallel Inference, CoT Pruning, Inference Redundancy, Answer Equivalence Prediction, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/deepprune_parallel_scaling_without_inter-trace_redundancy/](https://en.papernotes.org/ACL2026/model_compression/deepprune_parallel_scaling_without_inter-trace_redundancy/)  
 
 ## TL;DR
 

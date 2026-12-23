@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f30ca00534351d51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing Multi-step Reasoning Failures in Black-box LLMs via Stepwise Confidence Attribution
 
 **Conference**: ICML2026  
 **arXiv**: [2605.19228](https://arxiv.org/abs/2605.19228)  
 **Code**: https://anonymous.4open.science/r/ICML_2026_step_wise-2D45  
 **Area**: LLM Reasoning / Confidence Estimation / Reasoning Diagnosis  
-**Keywords**: Step-wise Confidence, Information Bottleneck, Consensus Graph, Black-box LLMs, Self-correction
+**Keywords**: Step-wise Confidence, Information Bottleneck, Consensus Graph, Black-box LLMs, Self-correction  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/](https://en.papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/)  
 
 ## TL;DR
 This work formalizes the identification of erroneous steps in Chain-of-Thought (CoT) reasoning as a step-wise confidence attribution problem in black-box scenarios. By utilizing the Information Bottleneck (IB) principle, "correct reasoning trajectories obtained via multiple sampling of the same problem" are compressed into a consensus structure. Two implementations are provided: the training-free NIBS (Semantic Consensus Alignment) and the learnable GIBS (Graph Consensus Subgraph Selection). Both consistently outperform white-box baselines on GSM8K, Math, and MoreHopQA, improving self-correction success rates by up to 13.5% through step-wise feedback.

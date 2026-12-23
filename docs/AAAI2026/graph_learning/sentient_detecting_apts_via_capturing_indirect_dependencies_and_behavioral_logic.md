@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28b588b78fcf5921
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sentient: Detecting APTs Via Capturing Indirect Dependencies and Behavioral Logic
 
 **Conference**: AAAI 2026
 **arXiv**: [2502.06521](https://arxiv.org/abs/2502.06521)  
 **Code**: None  
 **Area**: Graph Learning / Cybersecurity
-**Keywords**: APT Detection, Provenance Graph, Graph Transformer, Mamba, Behavioral Intent Analysis
+**Keywords**: APT Detection, Provenance Graph, Graph Transformer, Mamba, Behavioral Intent Analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/](https://en.papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/)  
 
 ## TL;DR
 

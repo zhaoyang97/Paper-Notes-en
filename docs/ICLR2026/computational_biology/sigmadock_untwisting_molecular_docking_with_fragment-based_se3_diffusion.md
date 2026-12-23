@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d38289a91c6e90e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SigmaDock: Untwisting Molecular Docking with Fragment-Based SE(3) Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vgm77U4ojX](https://openreview.net/forum?id=Vgm77U4ojX)  
 **Area**: Computational Biology / Diffusion Models / Molecular Docking  
-**Keywords**: Molecular Docking, SE(3) Diffusion, Rigid-body Fragments, Riemannian Diffusion, Drug Discovery
+**Keywords**: Molecular Docking, SE(3) Diffusion, Rigid-body Fragments, Riemannian Diffusion, Drug Discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/](https://en.papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/)  
 
 ## TL;DR
 By decomposing ligands into "rigid fragments," the generation task is transformed from predicting torsion angles to predicting SE(3) rigid-body transformations for each fragment. Using SE(3) Riemannian diffusion to reassemble these fragments into the binding pocket, SigmaDock achieves a 79.9% Top-1 success rate (RMSD < 2 Å and PB-valid) on PoseBusters, making it the first deep learning docking model to outperform classical physical methods under a fair train-test split.

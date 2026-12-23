@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61dd9bf597036bf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dmq_dissecting_outliers_of_diffusion_models_for_post-training_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dmq_dissecting_outliers_of_diffusion_models_for_post-training_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DMQ: Dissecting Outliers of Diffusion Models for Post-Training Quantization
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12933](https://arxiv.org/abs/2507.12933)  
 **Code**: [GitHub](https://github.com/LeeDongYeun/dmq)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Post-training quantization, diffusion model quantization, outlier handling, equivalent scaling, Power-of-Two scaling
+**Keywords**: Post-training quantization, diffusion model quantization, outlier handling, equivalent scaling, Power-of-Two scaling  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dmq_dissecting_outliers_of_diffusion_models_for_post-training_quantization/](https://en.papernotes.org/ICCV2025/image_generation/dmq_dissecting_outliers_of_diffusion_models_for_post-training_quantization/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 199b9a2ffe272031
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Known By Their Actions: Fingerprinting LLM Browser Agents via UI Traces
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.14786](https://arxiv.org/abs/2605.14786)  
 **OpenReview**: [https://openreview.net/forum?id=DT4P4Xo3iP](https://openreview.net/forum?id=DT4P4Xo3iP)  
 **Area**: LLM Agent  
-**Keywords**: LLM Browser Agent, UI Trace Fingerprinting, Passive Side-Channel, Behavioral Biometrics, Agent Security
+**Keywords**: LLM Browser Agent, UI Trace Fingerprinting, Passive Side-Channel, Behavioral Biometrics, Agent Security  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/](https://en.papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/)  
 
 ## TL;DR
 This paper demonstrates that passive in-page JavaScript event tracking captures temporal rhythms and action dynamics sufficient to fingerprint the underlying foundation model of web-browsing agents across 14 frontier LLMs with up to 96% Macro F1, opening the door to model-targeted exploits.

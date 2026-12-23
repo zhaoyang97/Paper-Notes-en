@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 810dbb9fd08a73b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dposer-x_diffusion_model_as_robust_3d_whole-body_human_pose_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dposer-x_diffusion_model_as_robust_3d_whole-body_human_pose_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPoser-X: Diffusion Model as Robust 3D Whole-Body Human Pose Prior
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00599](https://arxiv.org/abs/2508.00599)  
 **Code**: [https://dposer.github.io/](https://dposer.github.io/)  
 **Area**: Image Generation
-**Keywords**: Diffusion Model, Human Pose Prior, Whole-Body Modeling, Inverse Problems, Variational Diffusion Sampling
+**Keywords**: Diffusion Model, Human Pose Prior, Whole-Body Modeling, Inverse Problems, Variational Diffusion Sampling  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dposer-x_diffusion_model_as_robust_3d_whole-body_human_pose_prior/](https://en.papernotes.org/ICCV2025/image_generation/dposer-x_diffusion_model_as_robust_3d_whole-body_human_pose_prior/)  
 
 ## TL;DR
 

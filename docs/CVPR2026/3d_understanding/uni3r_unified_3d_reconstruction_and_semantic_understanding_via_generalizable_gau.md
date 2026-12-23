@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11f49a2cab821634
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni3R: Unified 3D Reconstruction and Semantic Understanding via Generalizable Gaussian Splatting from Unposed Multi-View Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Uni3R_Unified_3D_Reconstruction_and_Semantic_Understanding_via_Generalizable_Gaussian_CVPR_2026_paper.html)  
 **Code**: https://horizonrobotics.github.io/robot_lab/uni3R/ (Project Page)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, feed-forward reconstruction, open-vocabulary semantics, unposed multi-view, VGGT
+**Keywords**: 3D Gaussian Splatting, feed-forward reconstruction, open-vocabulary semantics, unposed multi-view, VGGT  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/](https://en.papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/)  
 
 ## TL;DR
 Uni3R utilizes a VGGT-style Cross-View Transformer to perform a single feed-forward prediction of 3D Gaussians with semantic features from an arbitrary number of unposed multi-view images. It achieves novel view synthesis, open-vocabulary 3D segmentation, and depth estimation simultaneously in 0.15 seconds, setting new SOTAs on multiple benchmarks including RE10K and ScanNet.

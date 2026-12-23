@@ -12,6 +12,9 @@ tags:
 content_hash: deb8282ec0de79e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/does_more_retrieved_evidence_help_visual_retrieval-augmented_generation_with_dif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/does_more_retrieved_evidence_help_visual_retrieval-augmented_generation_with_dif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does More Retrieved Evidence Help Visual Retrieval-Augmented Generation with Diffusion Language Models?
 
 **Conference**: AAAI 2027 (Main Technical Track acceptance is author-reported and not independently verified)  
@@ -19,6 +22,7 @@ content_hash: deb8282ec0de79e4
 **Code**: [https://github.com/wjkuser/ECF](https://github.com/wjkuser/ECF)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: visual retrieval-augmented generation, diffusion language models, evidence admission, source coherence  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/does_more_retrieved_evidence_help_visual_retrieval-augmented_generation_with_dif/](https://en.papernotes.org/AAAI2027/information_retrieval/does_more_retrieved_evidence_help_visual_retrieval-augmented_generation_with_dif/)  
 
 ## TL;DR
 

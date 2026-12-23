@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d48251f647599c92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/layer-wise_instance_binding_for_regional_and_occlusion_control_in_text-to-image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/layer-wise_instance_binding_for_regional_and_occlusion_control_in_text-to-image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layer-wise Instance Binding for Regional and Occlusion Control in Text-to-Image Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Layer-wise_Instance_Binding_for_Regional_and_Occlusion_Control_in_Text-to-Image_CVPR_2026_paper.html)  
 **Code**: Project Page https://littlefatshiba.github.io/layerbind-page  
 **Area**: Diffusion Models / Text-to-Image / Regional Layout Control  
-**Keywords**: Regional Layout Control, Occlusion Control, Diffusion Transformer, Tuning-free, Joint Attention
+**Keywords**: Regional Layout Control, Occlusion Control, Diffusion Transformer, Tuning-free, Joint Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/layer-wise_instance_binding_for_regional_and_occlusion_control_in_text-to-image_/](https://en.papernotes.org/CVPR2026/image_generation/layer-wise_instance_binding_for_regional_and_occlusion_control_in_text-to-image_/)  
 
 ## TL;DR
 LayerBind proposes a **training-free, plug-and-play** strategy that treats each regional instance in text-to-image DiT models (such as FLUX and SD3.5) as an independent "layer." It leverages the contextual sharing mechanism of joint attention in the early stage of denoising to parallelly initialize individual instance branches, and then fuses them sequentially according to the layer order to establish the layout and occlusion. Subsequently, it refines details using layer-wise attention enhancement and a "layer transparency scheduler," thereby achieving precise regional control and occlusion order control without compromising image quality, while inherently supporting editable generation.

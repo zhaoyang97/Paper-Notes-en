@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13716839c91d99a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/tablemix_enhancing_multimodal_table_reasoning_in_mllms_from_a_data-centric_persp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/tablemix_enhancing_multimodal_table_reasoning_in_mllms_from_a_data-centric_persp/) for clean math rendering, diagrams, and cross-venue search.
+
 # TableMix: Enhancing Multimodal Table Reasoning in MLLMs from a Data-Centric Perspective
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TableMix_Enhancing_Multimodal_Table_Reasoning_in_MLLMs_from_a_Data-Centric_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Table Reasoning, MLLM, Data Mixing, GRPO, Reward Shaping
+**Keywords**: Multimodal Table Reasoning, MLLM, Data Mixing, GRPO, Reward Shaping  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/tablemix_enhancing_multimodal_table_reasoning_in_mllms_from_a_data-centric_persp/](https://en.papernotes.org/CVPR2026/vlm_reasoning/tablemix_enhancing_multimodal_table_reasoning_in_mllms_from_a_data-centric_persp/)  
 
 ## TL;DR
 Addressing the paradoxical phenomenon where Multimodal Large Language Models (MLLMs) underperform text-only models in table reasoning, TableMix adopts a data-centric approach: it simultaneously mixes three types of data—multimodal table reasoning, text-only mathematical reasoning, and simple table perception—within each training batch. This restores the reasoning capability weakened by alignment pre-training while preserving visual perception. Combined with a Difficulty-aware Reward Shaping (DRS) mechanism, TableMix outperforms multimodal baselines and matches or exceeds the strongest text-only method, Table-R1, across seven table benchmarks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 512201be86ae9d8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Semantically Consistent Dataset for Data-Efficient Query-Based Universal Sound Separation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 512201be86ae9d8d
 **Code**: https://cslikai.cn/Hive  
 **Area**: Audio & Speech / Universal Sound Separation  
 **Keywords**: Universal Sound Separation, Audio Dataset, Semantically Consistent Mixing, Data-Efficient, Single-Event Mining  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/](https://en.papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/)  
 
 ## TL;DR
 This paper proposes Hive, a universal sound separation dataset constructed via single-event purification and semantically consistent mixing. Using approximately 2.4k hours of high-purity source audio, it enables AudioSep and FlowSep to approach or even exceed the performance of systems trained on million-hour datasets across multiple separation metrics.

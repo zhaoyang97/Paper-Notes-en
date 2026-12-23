@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 611fa2a176fd3eda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/tudsr_twice_upsampling-diffusion_for_higher_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/tudsr_twice_upsampling-diffusion_for_higher_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # TUDSR: Twice Upsampling-Diffusion for Higher Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_TUDSR_Twice_Upsampling_Diffusion_for_Higher_Super-Resolution_CVPR_2026_paper.html)  
 **Code**: https://github.com/wuer5/TUDSR  
 **Area**: Image Restoration / Diffusion Model Super-Resolution  
-**Keywords**: Real Super-Resolution, One-step Diffusion, LoRA, Twice Upsampling, GAN
+**Keywords**: Real Super-Resolution, One-step Diffusion, LoRA, Twice Upsampling, GAN  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/tudsr_twice_upsampling-diffusion_for_higher_super-resolution/](https://en.papernotes.org/CVPR2026/image_restoration/tudsr_twice_upsampling-diffusion_for_higher_super-resolution/)  
 
 ## TL;DR
 Addressing the failure of diffusion models like SD (with a native resolution of $512^2$) in $\times 8$ high-magnification super-resolution (e.g., $256^2 \to 2048^2$), TUDSR decomposes "one-time high-magnification upsampling" into two stages of "upsampling-diffusion" that fall within the model's native capability. By using two serial LoRAs and a one-step GAN, it produces high-quality $2048^2$ images on 4x RTX 4090 GPUs, achieving SOTA on perceptual metrics across multiple real-world datasets, particularly in $\times 8$ tasks.

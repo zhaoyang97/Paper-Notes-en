@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2744c1b13aa1be26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/mctsr-zero_self-reflective_psychological_counseling_dialogues_generation_via_pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/mctsr-zero_self-reflective_psychological_counseling_dialogues_generation_via_pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCTSr-Zero: Self-Reflective Psychological Counseling Dialogues Generation via Principles and Adaptive Exploration
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.23229](https://arxiv.org/abs/2505.23229)  
 **Code**: [github](https://github.com/JianChengXingYun/Mctsr-Zero)  
 **Area**: Medical Imaging
-**Keywords**: Monte Carlo Tree Search, psychological counseling, dialogue generation, self-reflection, domain alignment
+**Keywords**: Monte Carlo Tree Search, psychological counseling, dialogue generation, self-reflection, domain alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/mctsr-zero_self-reflective_psychological_counseling_dialogues_generation_via_pri/](https://en.papernotes.org/AAAI2026/medical_imaging/mctsr-zero_self-reflective_psychological_counseling_dialogues_generation_via_pri/)  
 
 ## TL;DR
 This paper proposes the MCTSr-Zero framework, which combines MCTS with domain-principle-based self-evaluation and a meta-prompt adaptive exploration mechanism to generate high-quality multi-turn psychological counseling dialogue data. The resulting PsyLLM, fine-tuned on this data, achieves state-of-the-art performance on the authors' PsyEval benchmark.

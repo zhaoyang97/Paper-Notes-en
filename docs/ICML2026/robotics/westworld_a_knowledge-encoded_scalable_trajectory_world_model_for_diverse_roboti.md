@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 46c302ed47672522
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/) for clean math rendering, diagrams, and cross-venue search.
+
 # WestWorld: Scalable Trajectory World Models with Knowledge Encoding
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 46c302ed47672522
 **Code**: https://github.com/511205787/WestWorld  
 **Area**: Robotics / Embodied AI / World Models  
 **Keywords**: World Models, Knowledge Encoding, Trajectory Prediction, Robot Diversity, Cross-Embodiment  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/](https://en.papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/)  
 
 ## TL;DR
 WestWorld integrates trajectory dynamics of diverse heterogeneous robots into a single scalable world model using System-aware MoE (Sys-MoE) and knowledge-encoded structural embeddings. After pre-training on 89 simulated and real environments, its zero-shot/few-shot trajectory prediction MAE/MSE significantly outperforms MLP Ensemble, TDM, and TrajWorld. It also enhances downstream MPPI control and successfully deploys to a real Unitree Go1.

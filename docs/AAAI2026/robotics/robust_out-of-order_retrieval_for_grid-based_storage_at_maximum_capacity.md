@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 62aea70a7e5c3a2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Out-of-Order Retrieval for Grid-Based Storage at Maximum Capacity
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.19144](https://arxiv.org/abs/2601.19144)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: grid-based storage, out-of-order retrieval, maximum capacity, k-bounded perturbation, robust storage, relocation minimization
+**Keywords**: grid-based storage, out-of-order retrieval, maximum capacity, k-bounded perturbation, robust storage, relocation minimization  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/](https://en.papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/)  
 
 ## TL;DR
 

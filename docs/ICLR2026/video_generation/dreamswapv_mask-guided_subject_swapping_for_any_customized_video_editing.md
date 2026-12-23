@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11ea0afb2e278dd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamSwapV: Mask-guided Subject Swapping for Any Customized Video Editing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xH0pSRWbFi](https://openreview.net/forum?id=xH0pSRWbFi)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Video Editing  
-**Keywords**: Video Subject Swapping, Mask-guided, Video Inpainting, Conditional Fusion, Diffusion Transformer
+**Keywords**: Video Subject Swapping, Mask-guided, Video Inpainting, Conditional Fusion, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/](https://en.papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/)  
 
 ## TL;DR
 DreamSwapV redefines "video subject swapping" as a **mask-guided video inpainting** task. Given a source video, a mask designating the object to be replaced, and a reference image of the target subject, the model performs end-to-end swapping of any subject with any new target. This is achieved through a conditional fusion module and an adaptive masking strategy for fine-grained control and natural subject-environment interaction. It outperforms VACE, HunyuanCustom, and commercial models like Kling 1.6 on the newly established DreamSwapV-Benchmark.

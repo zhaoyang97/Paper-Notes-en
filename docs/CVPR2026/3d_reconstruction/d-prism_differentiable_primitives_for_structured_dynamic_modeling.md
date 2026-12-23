@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e59e92e2bb09f3f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-Prism: Differentiable Primitives for Structured Dynamic Modeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.17082](https://arxiv.org/abs/2604.17082)  
 **Code**: https://zju3dv.github.io/d-prism/ (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Geometric Primitives, Dynamic Reconstruction, Monocular Video, Structured Modeling, 3D Gaussian
+**Keywords**: Geometric Primitives, Dynamic Reconstruction, Monocular Video, Structured Modeling, 3D Gaussian  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/](https://en.papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/)  
 
 ## TL;DR
 D-Prism extends differentiable geometric primitives (superquadrics) from static scenes to the dynamic domain. It utilizes a deformation network to drive rigid primitive motions, binds 3D Gaussians to each primitive to supplement appearance, and incorporates a "clone/merge/prune" dynamic adaptive control system. This enables the simultaneous reconstruction of structured geometry with **part decomposition** and precise part motion from monocular videos.

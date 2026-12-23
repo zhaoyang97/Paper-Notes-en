@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b174ccdc7877ad6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_universal_horizon_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_universal_horizon_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Offline Reinforcement Learning with Universal Horizon Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15603](https://arxiv.org/abs/2605.15603)  
 **Code**: https://rllab-snu.github.io/projects/UHM/  
 **Area**: Offline Reinforcement Learning / Model-based RL / Value Learning / World Models  
-**Keywords**: universal horizon model, geometric horizon model, n-step TD, winsorized geometric, flow matching
+**Keywords**: universal horizon model, geometric horizon model, n-step TD, winsorized geometric, flow matching  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_universal_horizon_models/](https://en.papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_universal_horizon_models/)  
 
 ## TL;DR
 The authors lift the restriction that the "Geometric Horizon Model (GHM) can only sample from a fixed discounted distribution" by proposing a Universal Horizon Model (UHM) capable of directly sampling future states over an arbitrary horizon $n$. By truncating excessively long horizons using a Winsorized geometric distribution, the proposed method achieves an average success rate improvement of approximately 14% over the strongest baselines across 100 OGBench tasks.

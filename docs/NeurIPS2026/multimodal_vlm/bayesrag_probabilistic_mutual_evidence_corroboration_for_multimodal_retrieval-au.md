@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: ed7cca6f30c524e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/) for clean math rendering, diagrams, and cross-venue search.
+
 # BayesRAG: Probabilistic Mutual Evidence Corroboration for Multimodal Retrieval-Augmented Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.07329](https://arxiv.org/abs/2601.07329)  
 **Code**: [https://github.com/TioeAre/BayesRAG](https://github.com/TioeAre/BayesRAG)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal RAG, Evidence Theory, Bayesian Inference, Cross-Modal Corroboration, Document Understanding
+**Keywords**: Multimodal RAG, Evidence Theory, Bayesian Inference, Cross-Modal Corroboration, Document Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/)  
 
 ## TL;DR
 To tackle cross-modal isolation and spurious relevance in visually rich documents, BayesRAG reformulates multimodal retrieval as Bayesian evidence fusion, combining Dempster-Shafer evidence theory with graph topology and layout priors to dynamically penalize modality conflicts and significantly enhance retrieval recall and downstream QA accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87a0fbc52ddb6a7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/large_language_models_are_bad_dice_players_llms_struggle_to_generate_random_numb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/large_language_models_are_bad_dice_players_llms_struggle_to_generate_random_numb/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models Are Bad Dice Players: LLMs Struggle to Generate Random Numbers from Statistical Distributions
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05414](https://arxiv.org/abs/2601.05414)  
 **Code**: [GitHub](https://github.com/Mininda/LLM_Bad_Dice_Player)  
 **Area**: Image Generation  
-**Keywords**: Probability Sampling, Random Number Generation, Distribution Fidelity, LLM Intrinsic Capability, Downstream Bias
+**Keywords**: Probability Sampling, Random Number Generation, Distribution Fidelity, LLM Intrinsic Capability, Downstream Bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/large_language_models_are_bad_dice_players_llms_struggle_to_generate_random_numb/](https://en.papernotes.org/ACL2026/llm_evaluation/large_language_models_are_bad_dice_players_llms_struggle_to_generate_random_numb/)  
 
 ## TL;DR
 

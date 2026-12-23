@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0b0157b28fceda1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/rd-agent-quant_a_multi-agent_framework_for_data-centric_factors_and_model_joint_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/rd-agent-quant_a_multi-agent_framework_for_data-centric_factors_and_model_joint_/) for clean math rendering, diagrams, and cross-venue search.
+
 # R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15155](https://arxiv.org/abs/2505.15155)  
 **Code**: [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent framework, quantitative factor mining, model optimization, data-driven, automated R&D
+**Keywords**: multi-agent framework, quantitative factor mining, model optimization, data-driven, automated R&D  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/rd-agent-quant_a_multi-agent_framework_for_data-centric_factors_and_model_joint_/](https://en.papernotes.org/NeurIPS2025/llm_agent/rd-agent-quant_a_multi-agent_framework_for_data-centric_factors_and_model_joint_/)  
 
 ## TL;DR
 

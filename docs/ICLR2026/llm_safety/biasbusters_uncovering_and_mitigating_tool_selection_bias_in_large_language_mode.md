@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 624dae287f516fa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiasBusters: Uncovering and Mitigating Tool Selection Bias in Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00307](https://arxiv.org/abs/2510.00307)  
 **Code**: [https://github.com/thierry123454/tool-selection-bias](https://github.com/thierry123454/tool-selection-bias)  
 **Area**: AI Safety  
-**Keywords**: tool selection bias, LLM agent, fairness, API marketplace, debiasing
+**Keywords**: tool selection bias, LLM agent, fairness, API marketplace, debiasing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/](https://en.papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/)  
 
 ## TL;DR
 This paper presents the first systematic study of tool selection bias in LLMs. When faced with multiple functionally equivalent APIs, LLMs systematically prefer certain tools due to semantic alignment, position effects, and pre-training exposure. The authors propose a bias metric based on total variation, an evaluation benchmark with 10 tool categories, and a lightweight "filter-then-uniform-sampling" mitigation strategy.

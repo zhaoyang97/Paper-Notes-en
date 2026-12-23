@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e0e8a222e9bbce98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CleverBirds: A Multiple-Choice Benchmark for Fine-grained Human Knowledge Tracing
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2511.08512](https://arxiv.org/abs/2511.08512)  
 **Code**: [https://cleverbirds-benchmark.github.io](https://cleverbirds-benchmark.github.io)  
 **Area**: Video Understanding  
-**Keywords**: Knowledge Tracing, Fine-grained Recognition, Benchmark Dataset, Visual Learning, Human Cognitive Modeling, Bird Identification
+**Keywords**: Knowledge Tracing, Fine-grained Recognition, Benchmark Dataset, Visual Learning, Human Cognitive Modeling, Bird Identification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/](https://en.papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/)  
 
 ## TL;DR
 

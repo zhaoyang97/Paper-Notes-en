@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: bde8c73a84ec8b7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Fine-Grained Attribution: Instance-Aware Preference Optimization for Aligning Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Towards_Fine-Grained_Attribution_Instance-Aware_Preference_Optimization_for_Aligning_Diffusion_Models_CVPR_2026_paper.html)  
 **Area**: Diffusion Models / Preference Alignment  
 **Keywords**: Diffusion Model Alignment, DPO, Instance-level Credit Assignment, Preference Optimization, Spatially Sparse Reward  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/](https://en.papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/)  
 
 ## TL;DR
 To address the spatially sparse reward problem in DPO-based diffusion model alignment—where a single preference label is assigned to an entire image—IAPO utilizes a VLM and a detector to automatically annotate an instance-level preference dataset. By employing an instance alignment loss with a dynamically reweighted mask, it refines credit assignment from image-level granularity to individual object granularity, achieving SOTA performance on multiple benchmarks with a training efficiency 3.27x higher than InPO.

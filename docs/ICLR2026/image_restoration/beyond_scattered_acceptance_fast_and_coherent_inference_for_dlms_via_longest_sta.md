@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4dfa1f3bcd12e0b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/beyond_scattered_acceptance_fast_and_coherent_inference_for_dlms_via_longest_sta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/beyond_scattered_acceptance_fast_and_coherent_inference_for_dlms_via_longest_sta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Scattered Acceptance: Fast and Coherent Inference for DLMs via Longest Stable Prefixes
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4dfa1f3bcd12e0b4
 **Code**: None  
 **Area**: Image Restoration  
 **Keywords**: Diffusion Language Models, Inference Acceleration, KV cache, Prefix Commitment, Logit Margin  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/beyond_scattered_acceptance_fast_and_coherent_inference_for_dlms_via_longest_sta/](https://en.papernotes.org/ICLR2026/image_restoration/beyond_scattered_acceptance_fast_and_coherent_inference_for_dlms_via_longest_sta/)  
 
 ## TL;DR
 The LSP scheduler accelerates DLM inference by 3.4$\times$ by atomically committing the longest stable continuous prefix in each denoising step (rather than scattered discrete tokens), while maintaining or slightly improving output quality.

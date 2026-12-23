@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f360f38e7b597c99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoClusterNet: Self-Supervised and Adaptive Face Clustering for Videos
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12214](https://arxiv.org/abs/2407.12214)  
 **Code**: None  
 **Area**: Human Understanding / Video Face Clustering  
-**Keywords**: Face Clustering, Self-Supervised Learning, Self-Distillation, Video Understanding, Parameter-Free Clustering
+**Keywords**: Face Clustering, Self-Supervised Learning, Self-Distillation, Video Understanding, Parameter-Free Clustering  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/](https://en.papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/)  
 
 ## TL;DR
 

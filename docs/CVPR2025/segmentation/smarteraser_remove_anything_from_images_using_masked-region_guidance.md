@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ad025ac7399f4ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/smarteraser_remove_anything_from_images_using_masked-region_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/smarteraser_remove_anything_from_images_using_masked-region_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # SmartEraser: Remove Anything from Images using Masked-Region Guidance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.08279](https://arxiv.org/abs/2501.08279)  
 **Code**: [Project Page](https://longtaojiang.github.io/smarteraser.github.io/)  
 **Area**: Image Segmentation  
-**Keywords**: Object Removal, Masked-Region Guidance, Image Inpainting, Diffusion Models, Synthetic Dataset
+**Keywords**: Object Removal, Masked-Region Guidance, Image Inpainting, Diffusion Models, Synthetic Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/smarteraser_remove_anything_from_images_using_masked-region_guidance/](https://en.papernotes.org/CVPR2025/segmentation/smarteraser_remove_anything_from_images_using_masked-region_guidance/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c823e2372b262c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciNav: A General Agent Framework for Scientific Coding Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8iEsrg51Fs](https://openreview.net/forum?id=8iEsrg51Fs)  
 **Code**: https://github.com/OSU-NLP-Group/SciNav  
 **Area**: Agent / Scientific Coding / Test-time Search  
-**Keywords**: Scientific Agent, Tree Search, Relative Judgment, Test-time Scaling, Code Generation
+**Keywords**: Scientific Agent, Tree Search, Relative Judgment, Test-time Scaling, Code Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/](https://en.papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/)  
 
 ## TL;DR
 SciNav embeds "pairwise relative judgment" into Top-K Tree Search (TKCTS), enabling LLM agents to solve scientific coding tasks under realistic conditions where predefined evaluation metrics are absent and search budgets are limited. By choosing branches, pruning, and expanding based on "which of the two is better" rather than "absolute scores for each solution," it significantly outperforms baselines such as Self-Debug and OpenHands on ScienceAgentBench and DA-Code.

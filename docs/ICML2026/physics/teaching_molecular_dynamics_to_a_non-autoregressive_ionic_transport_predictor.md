@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a1a3374620028b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/teaching_molecular_dynamics_to_a_non-autoregressive_ionic_transport_predictor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/teaching_molecular_dynamics_to_a_non-autoregressive_ionic_transport_predictor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching Molecular Dynamics to a Non-Autoregressive Ionic Transport Predictor
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09311](https://arxiv.org/abs/2605.09311)  
 **Code**: https://github.com/jykim-git/MD.git (Available)  
 **Area**: AI for Science / Material Prediction / Auxiliary Modality Learning  
-**Keywords**: Ionic transport, Molecular Dynamics, Auxiliary Modality Learning, Closed-form ridge regression initialization, Privileged information
+**Keywords**: Ionic transport, Molecular Dynamics, Auxiliary Modality Learning, Closed-form ridge regression initialization, Privileged information  
+**Web**: [https://en.papernotes.org/ICML2026/physics/teaching_molecular_dynamics_to_a_non-autoregressive_ionic_transport_predictor/](https://en.papernotes.org/ICML2026/physics/teaching_molecular_dynamics_to_a_non-autoregressive_ionic_transport_predictor/)  
 
 ## TL;DR
 This paper treats expensive atomic trajectories as "privileged auxiliary modalities" during training. A dual-modality trainer first learns dynamics from trajectories, which are then distilled into a non-autoregressive (NAR) predictor that only uses equilibrium structures via closed-form ridge regression. On lithium-ion mean squared displacement (MSD) prediction, the method is 200× faster and more accurate than autoregressive SOTA.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5aa514b819a9c9d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DGazeNet: Generalizing 3D Gaze Estimation with Weak-Supervision from Synthetic Views
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 5aa514b819a9c9d9
 **Code**: [https://github.com/Vagver/3DGazeNet](https://github.com/Vagver/3DGazeNet)  
 **Area**: Human Understanding  
 **Keywords**: Gaze Estimation, 3D Eye Mesh Regression, Weakly Supervised, Multi-view Consistency, Synthetic Views  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/](https://en.papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)  
 
 ## TL;DR
 Proposes to reformulate gaze estimation as dense 3D eye mesh regression, and performs weakly supervised training via automatic pseudo-label extraction from large-scale in-the-wild face images + HeadGAN-synthesized multi-views, achieving up to 30% improvement over SOTA in cross-domain scenarios.

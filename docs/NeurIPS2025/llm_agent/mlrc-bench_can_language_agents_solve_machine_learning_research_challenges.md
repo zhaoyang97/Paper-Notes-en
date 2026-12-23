@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e4d88a92c0cce6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/mlrc-bench_can_language_agents_solve_machine_learning_research_challenges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/mlrc-bench_can_language_agents_solve_machine_learning_research_challenges/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.09702](https://arxiv.org/abs/2504.09702)  
 **Code**: [HuggingFace](https://huggingface.co/spaces/launch/MLRC_Bench)  
 **Area**: LLM Agent / AI for Science
-**Keywords**: Research Agent, Benchmark, ML Competition, Methodological Innovation, LLM-as-Judge
+**Keywords**: Research Agent, Benchmark, ML Competition, Methodological Innovation, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/mlrc-bench_can_language_agents_solve_machine_learning_research_challenges/](https://en.papernotes.org/NeurIPS2025/llm_agent/mlrc-bench_can_language_agents_solve_machine_learning_research_challenges/)  
 
 ## TL;DR
 

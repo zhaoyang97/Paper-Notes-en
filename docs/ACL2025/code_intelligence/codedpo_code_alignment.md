@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7ed7ce95ec23f60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/codedpo_code_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/codedpo_code_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeDPO: Aligning Code Models with Self Generated and Verified Source Code
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.05605](https://arxiv.org/abs/2410.05605)  
 **Code**: [https://anonymous.4open.science/r/CodeDPO/](https://anonymous.4open.science/r/CodeDPO/)  
 **Area**: LLM Alignment / Code Generation  
-**Keywords**: code generation, DPO, self-validation, PageRank, code efficiency
+**Keywords**: code generation, DPO, self-validation, PageRank, code efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/codedpo_code_alignment/](https://en.papernotes.org/ACL2025/code_intelligence/codedpo_code_alignment/)  
 
 ## TL;DR
 Proposes CodeDPO, which constructs high-quality preference pairs (93K correctness + 21K efficiency) from self-generated code via a PageRank-inspired self-validation scoring mechanism. After DPO training, it achieves an average improvement of over 10 points on HumanEval across 8 code models, while accelerating code execution efficiency by 1.25-1.45×.

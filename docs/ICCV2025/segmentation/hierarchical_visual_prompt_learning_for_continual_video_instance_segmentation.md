@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22b3a20222475c55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/hierarchical_visual_prompt_learning_for_continual_video_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/hierarchical_visual_prompt_learning_for_continual_video_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Visual Prompt Learning for Continual Video Instance Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.08612](https://arxiv.org/abs/2508.08612)  
 **Code**: [GitHub](https://github.com/JiahuaDong/HVPL)  
 **Area**: Image Segmentation
-**Keywords**: Continual Learning, Video Instance Segmentation, Visual Prompt Learning, Catastrophic Forgetting, Orthogonal Gradient Correction
+**Keywords**: Continual Learning, Video Instance Segmentation, Visual Prompt Learning, Catastrophic Forgetting, Orthogonal Gradient Correction  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/hierarchical_visual_prompt_learning_for_continual_video_instance_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/hierarchical_visual_prompt_learning_for_continual_video_instance_segmentation/)  
 
 ## TL;DR
 

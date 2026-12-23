@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e9deb71e2e7210a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/leveraging_3d_geometric_priors_in_2d_rotation_symmetry_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/leveraging_3d_geometric_priors_in_2d_rotation_symmetry_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging 3D Geometric Priors in 2D Rotation Symmetry Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20235](https://arxiv.org/abs/2503.20235)  
 **Code**: [http://cvlab.postech.ac.kr/research/RotSymDETR](http://cvlab.postech.ac.kr/research/RotSymDETR)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Rotation Symmetry Detection, 3D Geometric Priors, Vertex Reconstruction, DETR, Set Prediction
+**Keywords**: Rotation Symmetry Detection, 3D Geometric Priors, Vertex Reconstruction, DETR, Set Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/leveraging_3d_geometric_priors_in_2d_rotation_symmetry_detection/](https://en.papernotes.org/CVPR2025/3d_understanding/leveraging_3d_geometric_priors_in_2d_rotation_symmetry_detection/)  
 
 ## TL;DR
 

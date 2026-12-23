@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 82c750b3b9d4bda7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/debate_with_images_detecting_deceptive_behaviors_in_multimodal_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/debate_with_images_detecting_deceptive_behaviors_in_multimodal_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debate with Images: Detecting Deceptive Behaviors in Multimodal Large Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 82c750b3b9d4bda7
 **Code**: Not yet public  
 **Area**: Multimodal VLM / AI Safety / Multi-Agent Evaluation  
 **Keywords**: Multimodal Deception, MM-DeceptionBench, Visual Debate, MLLM-as-a-judge, Cohen's kappa  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/debate_with_images_detecting_deceptive_behaviors_in_multimodal_large_language_mo/](https://en.papernotes.org/ICML2026/multimodal_vlm/debate_with_images_detecting_deceptive_behaviors_in_multimodal_large_language_mo/)  
 
 ## TL;DR
 The authors constructed the first multimodal benchmark for MLLM deceptive behavior, MM-DeceptionBench (6 categories, 1013 real cases), and proposed the "Debate with Images" framework. In this framework, two MLLM agents are forced to use visual operations for evidence retrieval from the original image during multi-round debates, followed by a judge's determination. This improves Cohen's kappa consistency with humans by up to 1.5$\times$ and accuracy by up to 1.25$\times$ compared to MLLM-as-a-judge.

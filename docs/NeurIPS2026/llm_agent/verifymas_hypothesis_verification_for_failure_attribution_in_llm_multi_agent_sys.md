@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 4c9f18e2a7b3d901
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/) for clean math rendering, diagrams, and cross-venue search.
+
 # VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 4c9f18e2a7b3d901
 **OpenReview**: [https://openreview.net/forum?id=mCxhih62ys](https://openreview.net/forum?id=mCxhih62ys)  
 **Code**: [https://github.com/hezheqiao/VerifyMAS](https://github.com/hezheqiao/VerifyMAS)  
 **Area**: LLM Agent  
-**Keywords**: LLM Multi-Agent Systems, Failure Attribution, Hypothesis Verification, Interaction Trajectory, Root Cause Analysis
+**Keywords**: LLM Multi-Agent Systems, Failure Attribution, Hypothesis Verification, Interaction Trajectory, Root Cause Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/](https://en.papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys/)  
 
 ## TL;DR
 To overcome the limitations of joint prediction and agent-first attribution in capturing cross-step and cross-agent global failures, VerifyMAS introduces an error-first hypothesis verification framework that decouples failure attribution into trajectory-level three-way error verification and fine-grained responsible agent localization, complemented by specialized verifier fine-tuning.

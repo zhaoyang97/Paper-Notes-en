@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 414fe0372ac052fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-driven Embedding Convolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7fdcVi2fTJ](https://openreview.net/forum?id=7fdcVi2fTJ)  
 **Code**: https://github.com/MLAI-Yonsei/UEC  
 **Area**: Information Retrieval / Text Embeddings / Uncertainty Modeling  
-**Keywords**: Embedding Ensemble, Probabilistic Embeddings, Laplace Approximation, Uncertainty-aware, Retrieval
+**Keywords**: Embedding Ensemble, Probabilistic Embeddings, Laplace Approximation, Uncertainty-aware, Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/](https://en.papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/)  
 
 ## TL;DR
 UEC converts multiple pre-trained text embedding models into Gaussian probabilistic embeddings **post-hoc**. It then adaptively fuses them using weights estimated from each model's uncertainty for the current query and scores them using a variance-embedded similarity function. It consistently outperforms baselines such as uniform/weighted ensembles and model merging in retrieval, classification, and STS tasks.

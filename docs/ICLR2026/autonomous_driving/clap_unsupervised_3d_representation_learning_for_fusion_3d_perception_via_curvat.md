@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f94eba1bf537286
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLAP: Unsupervised 3D Representation Learning for Fusion 3D Perception via Curvature Sampling and Prototype Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3qF8HeAVAO](https://openreview.net/forum?id=3qF8HeAVAO)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving  
-**Keywords**: Unsupervised Pre-training, Multi-modal Fusion, Differentiable Rendering, Curvature Sampling, Prototype Learning
+**Keywords**: Unsupervised Pre-training, Multi-modal Fusion, Differentiable Rendering, Curvature Sampling, Prototype Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/](https://en.papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/)  
 
 ## TL;DR
 CLAP proposes the first unsupervised joint pre-training method for "Camera+LiDAR fusion perception." It utilizes **Curvature Sampling** to select only highly informative points/pixels, managing the VRAM overhead of differentiable rendering. Furthermore, it employs **Learnable Prototypes + EM Training** to align both modalities into a shared feature space to exploit complementarity, achieving double the downstream gains compared to the previous SOTA (UniPAD) on NuScenes and Waymo.

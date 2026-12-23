@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 640443c4f6b842bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/hearing_more_with_less_multi-modal_retrieval-and-selection_augmented_conversatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/hearing_more_with_less_multi-modal_retrieval-and-selection_augmented_conversatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hearing More with Less: Multi-Modal Retrieval-and-Selection Augmented Conversational LLM-Based ASR
 
 **Conference**: AAAI 2026  
 **arXiv**: [2508.01166](https://arxiv.org/abs/2508.01166)  
 **Code**: None  
 **Area**: Speech Recognition / Audio Processing  
-**Keywords**: Conversational ASR, LLM-ASR, Multi-modal Retrieval, RAG, Historical Context Selection
+**Keywords**: Conversational ASR, LLM-ASR, Multi-modal Retrieval, RAG, Historical Context Selection  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/hearing_more_with_less_multi-modal_retrieval-and-selection_augmented_conversatio/](https://en.papernotes.org/AAAI2026/audio_speech/hearing_more_with_less_multi-modal_retrieval-and-selection_augmented_conversatio/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a71462a712adcf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/trico_triadic_game-theoretic_co-training_for_robust_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/trico_triadic_game-theoretic_co-training_for_robust_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRiCo: Triadic Game-Theoretic Co-Training for Robust Semi-Supervised Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.21526](https://arxiv.org/abs/2509.21526)  
 **Code**: Unavailable  
 **Area**: Reinforcement Learning
-**Keywords**: Semi-supervised learning, game theory, co-training, meta-learning, adversarial perturbation
+**Keywords**: Semi-supervised learning, game theory, co-training, meta-learning, adversarial perturbation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/trico_triadic_game-theoretic_co-training_for_robust_semi-supervised_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/trico_triadic_game-theoretic_co-training_for_robust_semi-supervised_learning/)  
 
 ## TL;DR
 

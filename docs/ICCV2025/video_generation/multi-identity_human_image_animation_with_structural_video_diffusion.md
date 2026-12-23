@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1213da491971f525
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-identity Human Image Animation with Structural Video Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.04126](https://arxiv.org/abs/2504.04126)  
 **Code**: [GitHub](https://github.com/AvatarAnything/StructuralVideoDiffusion)  
 **Area**: Video Generation
-**Keywords**: Multi-identity human animation, video diffusion model, identity embedding, joint depth-normal learning, human interaction
+**Keywords**: Multi-identity human animation, video diffusion model, identity embedding, joint depth-normal learning, human interaction  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/](https://en.papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/)  
 
 ## TL;DR
 This paper proposes the Structural Video Diffusion framework, which maintains multi-person appearance consistency via mask-guided identity-specific embeddings, jointly learns RGB/depth/normal tri-modal geometric structure to model human–object interactions, and introduces the Multi-HumanVid dataset of 25K multi-person interaction videos to enable multi-identity human video generation.

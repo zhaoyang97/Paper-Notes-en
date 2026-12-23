@@ -14,6 +14,9 @@ content_hash: fe2e725b0fd7ea2a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SALD: Self-Referenced Advantage Learning for Diffusion Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=gIL85FnRcA](https://openreview.net/forum?id=gIL85FnRcA)  
 **Code**: [https://github.com/arya-domain/SALD](https://github.com/arya-domain/SALD)  
 **Area**: Image Generation  
-**Keywords**: diffusion model, flow matching, self-referenced learning, curriculum learning, spectral bias
+**Keywords**: diffusion model, flow matching, self-referenced learning, curriculum learning, spectral bias  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/](https://en.papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/)  
 
 ## TL;DR
 Without introducing an external teacher or additional trainable parameters, SALD evaluates each image-caption pair along a low-noise reference path and a high-noise training path using the same diffusion model, combining sample-level advantage weighting (AGD), persistent per-image noise-gap memory (TAM), and spectral residual gating (SAD) to consistently lower FID and improve text-image alignment across SANA, PixArt-$\Sigma$, and FLUX.2 Klein on seven benchmarks.

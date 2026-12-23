@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3af8a28e8d5760f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/seacache_spectral-evolution-aware_cache_for_accelerating_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/seacache_spectral-evolution-aware_cache_for_accelerating_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.18993](https://arxiv.org/abs/2602.18993)  
 **Code**: [jiwoogit/SeaCache](https://github.com/jiwoogit/SeaCache)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Model Acceleration, Caching Strategy, Spectral Evolution, Frequency Domain Filtering, Training-free Acceleration
+**Keywords**: Diffusion Model Acceleration, Caching Strategy, Spectral Evolution, Frequency Domain Filtering, Training-free Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/seacache_spectral-evolution-aware_cache_for_accelerating_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/seacache_spectral-evolution-aware_cache_for_accelerating_diffusion_models/)  
 
 ## TL;DR
 

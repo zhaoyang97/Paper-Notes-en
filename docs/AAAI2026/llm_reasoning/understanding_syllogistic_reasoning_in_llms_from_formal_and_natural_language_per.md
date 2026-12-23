@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 180193f6f937122f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/understanding_syllogistic_reasoning_in_llms_from_formal_and_natural_language_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/understanding_syllogistic_reasoning_in_llms_from_formal_and_natural_language_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Syllogistic Reasoning in LLMs from Formal and Natural Language Perspectives
 
 **Conference**: AAAI 2026
@@ -23,7 +26,8 @@ content_hash: 180193f6f937122f
 **Authors**: Aheli Poddar, Saptarshi Sahoo, Sujata Ghosh
 **Code**: [GitHub](https://github.com/XAheli/Logic-in-LLMs)  
 **Area**: NLP Understanding
-**Keywords**: Syllogistic Reasoning, Belief Bias, Formal Logic, Natural Language Understanding, LLM Evaluation, Dual-Dimensional Evaluation
+**Keywords**: Syllogistic Reasoning, Belief Bias, Formal Logic, Natural Language Understanding, LLM Evaluation, Dual-Dimensional Evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/understanding_syllogistic_reasoning_in_llms_from_formal_and_natural_language_per/](https://en.papernotes.org/AAAI2026/llm_reasoning/understanding_syllogistic_reasoning_in_llms_from_formal_and_natural_language_per/)  
 
 ## TL;DR
 

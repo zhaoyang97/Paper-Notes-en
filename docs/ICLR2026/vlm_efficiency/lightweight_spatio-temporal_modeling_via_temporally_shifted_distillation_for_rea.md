@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2b155ccf63199f63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lightweight Spatio-Temporal Modeling via Temporally Shifted Distillation for Real-Time Accident Anticipation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2b155ccf63199f63
 **Code**: To be confirmed  
 **Area**: Efficient Multimodal / Video Understanding / Traffic Accident Anticipation  
 **Keywords**: Accident Anticipation, Knowledge Distillation, RWKV, Spatio-temporal Modeling, Edge Deployment, MobileCLIP  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/](https://en.papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/)  
 
 ## TL;DR
 Using a **frozen image-only CLIP teacher + temporally shifted distillation**, a lightweight RepMixer+RWKV student learns "predictive" temporal capabilities without large-scale video pre-training. It achieves SOTA on the DAD/CCD accident anticipation benchmarks while being 3–7× smaller than competitors and running at 80 FPS on Jetson Orin Nano.

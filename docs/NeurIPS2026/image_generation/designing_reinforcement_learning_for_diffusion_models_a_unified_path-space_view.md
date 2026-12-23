@@ -15,12 +15,16 @@ date: 2026-10-28
 content_hash: b421a323f9f0d716
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Reinforcement Learning for Diffusion Models: A Unified Path-Space View
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.14430](https://arxiv.org/abs/2608.14430)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Reinforcement Learning, Flow Matching Post-Training, Path-Space Importance Sampling, Value-Gradient Variance Reduction, Kernel Density Estimation
+**Keywords**: Diffusion Reinforcement Learning, Flow Matching Post-Training, Path-Space Importance Sampling, Value-Gradient Variance Reduction, Kernel Density Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/](https://en.papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/)  
 
 ## TL;DR
 Starting from continuous-time path-space importance sampling and value-gradient variance reduction, this paper unifies reverse-trajectory policy gradient methods (e.g., Flow-GRPO) and forward-noising matching methods (e.g., AWM, DiffusionNFT) into a single five-parameter design space, and introduces a rollout-reusing multi-sample KDE value-gradient estimator paired with scale-bounded timestep weights to achieve significantly faster RL convergence and higher rewards on SD3.5-Medium and Qwen-Image.

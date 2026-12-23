@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab2f573d5599298f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/supercharging_graph_transformers_with_advective_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/supercharging_graph_transformers_with_advective_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supercharging Graph Transformers with Advective Diffusion
 
 **Conference**: ICML 2025  
 **arXiv**: [2310.06417](https://arxiv.org/abs/2310.06417)  
 **Code**: [GitHub](https://github.com/qitianwu/AdvDIFFormer)  
 **Area**: Computational Biology  
-**Keywords**: Graph Transformer, Advective Diffusion Equation, Topological Distribution Shift, Generalization Theory, PDE-inspired Architecture
+**Keywords**: Graph Transformer, Advective Diffusion Equation, Topological Distribution Shift, Generalization Theory, PDE-inspired Architecture  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/supercharging_graph_transformers_with_advective_diffusion/](https://en.papernotes.org/ICML2025/computational_biology/supercharging_graph_transformers_with_advective_diffusion/)  
 
 ## TL;DR
 

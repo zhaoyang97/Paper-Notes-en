@@ -13,13 +13,17 @@ tags:
   - "Hidden-State Steering"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hearing is Believing? Evaluating and Analyzing Audio Language Model Sycophancy with SYAUDIO
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.23149](https://arxiv.org/abs/2601.23149)  
 **OpenReview**: [https://openreview.net/forum?id=zGOpgI7plw](https://openreview.net/forum?id=zGOpgI7plw)  
 **Area**: Audio & Speech
-**Keywords**: Audio Language Models, Sycophancy, SYAUDIO Benchmark, Multimodal Safety, Hidden-State Steering
+**Keywords**: Audio Language Models, Sycophancy, SYAUDIO Benchmark, Multimodal Safety, Hidden-State Steering  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/](https://en.papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/)  
 
 ## TL;DR
 This paper introduces SYAUDIO, the first dedicated benchmark to evaluate sycophancy in Audio Language Models (ALMs), discovering that spoken user instructions trigger an audio-specific sycophancy avalanche, and proposes mitigation via SFT and decode-time hidden-state steering.

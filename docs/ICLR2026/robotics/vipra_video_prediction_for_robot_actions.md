@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2680ccad8b5029b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViPRA: Video Prediction for Robot Actions
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 2680ccad8b5029b3
 **Paper**: [vipra-project.github.io](https://vipra-project.github.io)  
 **Code**: https://vipra-project.github.io (Yes)  
 **Area**: Robotics / Embodied AI / Video Prediction  
-**Keywords**: Latent Actions, Video Prediction, Flow Matching, Cross-Embodiment, Robot Policy
+**Keywords**: Latent Actions, Video Prediction, Flow Matching, Cross-Embodiment, Robot Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/](https://en.papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/)  
 
 ## TL;DR
 ViPRA transforms a video prediction model into a robot policy: it first learns motion-centric discrete latent actions from massive "unlabeled" human/robot videos via self-supervision, then uses a video-language model to jointly predict "future frames + latent action sequences" for pre-training. Finally, a chunked flow matching decoder maps latent actions to continuous actions of specific robots. With only 100–200 teleoperated demonstrations, it achieves smooth high-frequency control up to 22 Hz, outperforming the strongest baseline by 16% on SIMPLER and 13% on real-world tasks.

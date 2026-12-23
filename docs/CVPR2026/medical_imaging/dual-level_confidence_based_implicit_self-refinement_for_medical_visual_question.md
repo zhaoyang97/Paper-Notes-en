@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fe5a8e758bc1875
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Level Confidence based Implicit Self-Refinement for Medical Visual Question Answering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Dual-Level_Confidence_based_Implicit_Self-Refinement_for_Medical_Visual_Question_Answering_CVPR_2026_paper.html)  
 **Code**: https://github.com/pmhDL/DuCoR.git  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: Medical VQA, Pseudo-labeling, Confidence estimation, Cross-domain generalization, Transductive learning
+**Keywords**: Medical VQA, Pseudo-labeling, Confidence estimation, Cross-domain generalization, Transductive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/](https://en.papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/)  
 
 ## TL;DR
 To address the train/test distribution drift in Medical VQA, DuCoR introduces pseudo-answers from test samples into training. It adaptively fuses dual-level complementary signals—"loss-level confidence" (modeling clean/noisy loss distributions) and "feature-level confidence" (measuring the distance from sample representations to pseudo-answer prototypes)—to estimate per-sample reliability weights for weighted pseudo-supervision. This improves performance across multiple Medical VQA benchmarks and significantly enhances cross-domain generalization.

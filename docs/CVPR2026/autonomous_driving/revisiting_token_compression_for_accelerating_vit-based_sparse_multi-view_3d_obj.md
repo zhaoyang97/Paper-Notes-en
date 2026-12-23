@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8714463f3e34f485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Token Compression for Accelerating ViT-based Sparse Multi-View 3D Object Detectors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Revisiting_Token_Compression_for_Accelerating_ViT-based_Sparse_Multi-View_3D_Object_CVPR_2026_paper.html)  
 **Code**: https://github.com/Mingqj/SEPatch3D  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-view 3D Detection, Token Compression, Dynamic Patch Size, ViT Acceleration, Entropy Selection
+**Keywords**: Multi-view 3D Detection, Token Compression, Dynamic Patch Size, ViT Acceleration, Entropy Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/](https://en.papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/)  
 
 ## TL;DR
 To address the slow inference of ViT-based multi-view 3D detectors, this paper proposes SEPatch3D. It replaces traditional token pruning/merging with "scenewise spatio-temporal dynamic patch sizing + coarse patch enhancement using fine patches," achieving up to a 57.7% speedup over StreamPETR on nuScenes with negligible accuracy loss.

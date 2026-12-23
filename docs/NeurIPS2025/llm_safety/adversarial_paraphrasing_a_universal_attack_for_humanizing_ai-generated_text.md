@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ecdb2c8d8e735c08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Paraphrasing: A Universal Attack for Humanizing AI-Generated Text
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: ecdb2c8d8e735c08
 **Code**: [chengez/Adversarial-Paraphrasing](https://github.com/chengez/Adversarial-Paraphrasing)  
 **Authors**: Yize Cheng, Vinu Sankar Sadasivan, Mehrdad Saberi, Shoumik Saha, Soheil Feizi (UMD)
 **Area**: AI Security
-**Keywords**: AI text detection, adversarial attack, paraphrasing, watermark evasion, controllable text generation
+**Keywords**: AI text detection, adversarial attack, paraphrasing, watermark evasion, controllable text generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/](https://en.papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da69dfe89ab99d78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Reassembly: Fractured Object Recovery with Missing Parts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Beyond_Reassembly_Fractured_Object_Recovery_with_Missing_Parts_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Shape Reassembly, Missing Part Prediction, Point Clouds, Transformer, Shape Prior
+**Keywords**: Shape Reassembly, Missing Part Prediction, Point Clouds, Transformer, Shape Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/](https://en.papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/)  
 
 ## TL;DR
 Targeting real-world archaeological scenarios where fragments are missing and isolated fragments cannot be aligned due to the lack of overlapping surfaces, this paper proposes a novel **fractured object recovery** task. A Transformer-based framework is designed to **jointly solve** "estimating the poses of existing fragments" and "predicting the shapes of missing parts." Missing parts are represented as learnable mask tokens and correlated with existing fragment features. Consequently, the complete object can be reconstructed using shape priors even in the absence of overlap. This approach outperforms baselines that split "reassembly" and "completion" into a two-stage sequential pipeline in both pose estimation and part completion metrics.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d231902ce0b69fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/aligning_language_models_with_real-time_knowledge_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/aligning_language_models_with_real-time_knowledge_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Language Models with Real-time Knowledge Editing
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.01302](https://arxiv.org/abs/2508.01302)  
 **Code**: [GitHub](https://github.com/JamyDon/CRAFT-KEDAS)  
 **Area**: LLM (Other)  
-**Keywords**: Real-time Knowledge Editing, Knowledge Alignment, Dataset Contamination, Diverse Augmentation, Adaptive Inference
+**Keywords**: Real-time Knowledge Editing, Knowledge Alignment, Dataset Contamination, Diverse Augmentation, Adaptive Inference  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/aligning_language_models_with_real-time_knowledge_editing/](https://en.papernotes.org/ACL2026/llm_nlp/aligning_language_models_with_real-time_knowledge_editing/)  
 
 ## TL;DR
 

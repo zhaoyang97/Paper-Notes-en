@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a356f104badd85f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/multimodal_generative_flows_for_lhc_jets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/multimodal_generative_flows_for_lhc_jets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Generative Flows for LHC Jets
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.01736](https://arxiv.org/abs/2509.01736)  
 **Code**: [Available](https://github.com/dfaroughy/Multimodal-flows)  
 **Area**: Generative Models / Scientific AI / High-Energy Physics
-**Keywords**: flow matching, multimodal generation, particle physics, continuous-time Markov jump, transformer
+**Keywords**: flow matching, multimodal generation, particle physics, continuous-time Markov jump, transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/multimodal_generative_flows_for_lhc_jets/](https://en.papernotes.org/NeurIPS2025/object_detection/multimodal_generative_flows_for_lhc_jets/)  
 
 ## TL;DR
 

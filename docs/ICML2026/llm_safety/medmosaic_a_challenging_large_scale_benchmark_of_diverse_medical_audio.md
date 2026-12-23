@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bbe119155091093
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedMosaic: A Challenging Large Scale Benchmark of Diverse Medical Audio
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00969](https://arxiv.org/abs/2605.00969)  
 **Code**: Sample data https://shorturl.at/Lyp33  
 **Area**: Safety  
-**Keywords**: Medical Audio QA, Synthetic Clinical Speech, Multi-turn reasoning, Open-ended response, Embedded Voice QA
+**Keywords**: Medical Audio QA, Synthetic Clinical Speech, Multi-turn reasoning, Open-ended response, Embedded Voice QA  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/](https://en.papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/)  
 
 ## TL;DR
 MedMosaic constructs a medical audio QA benchmark (46,701 QAs, 10 question types) covering physiological sounds and real/synthetic clinical dialogues via a synthetic pipeline. Systematic evaluation of 13 audio/multimodal models reveals that even Gemini-2.5-Pro achieves only approximately 68.1% weighted accuracy, uncovering fundamental shortfalls of contemporary LALMs in medical audio reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a2272d9c14190e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/qure_query-relevant_retrieval_through_hard_negative_sampling_in_composed_image_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/qure_query-relevant_retrieval_through_hard_negative_sampling_in_composed_image_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuRe: Query-Relevant Retrieval through Hard Negative Sampling in Composed Image Retrieval
 
 **Conference**: ICML2025  
 **arXiv**: [2507.12416](https://arxiv.org/abs/2507.12416)  
 **Code**: [jackwaky/QuRe](https://github.com/jackwaky/QuRe)  
 **Area**: Image Retrieval  
-**Keywords**: Composed Image Retrieval, Hard Negative Sampling, Reward Model, Bradley-Terry, Human Preference Alignment
+**Keywords**: Composed Image Retrieval, Hard Negative Sampling, Reward Model, Bradley-Terry, Human Preference Alignment  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/qure_query-relevant_retrieval_through_hard_negative_sampling_in_composed_image_r/](https://en.papernotes.org/ICML2025/recommender/qure_query-relevant_retrieval_through_hard_negative_sampling_in_composed_image_r/)  
 
 ## TL;DR
 

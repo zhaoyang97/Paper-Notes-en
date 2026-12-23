@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3964b8f86fd7f591
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/) for clean math rendering, diagrams, and cross-venue search.
+
 # HypeVPR: Exploring Hyperbolic Space for Perspective to Equirectangular Visual Place Recognition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.04764](https://arxiv.org/abs/2506.04764)  
 **Code**: [https://suhan-woo.github.io/HypeVPR/](https://suhan-woo.github.io/HypeVPR/) (Project Page)  
 **Area**: Others  
-**Keywords**: Visual Place Recognition, Hyperbolic Space, Panoramic Images, Hierarchical Embedding, Perspective-to-Equirectangular Matching
+**Keywords**: Visual Place Recognition, Hyperbolic Space, Panoramic Images, Hierarchical Embedding, Perspective-to-Equirectangular Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/](https://en.papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/)  
 
 ## TL;DR
 This paper proposes HypeVPR, a visual place recognition framework based on hierarchical embeddings in hyperbolic space. It specifically addresses the cross-field-of-view matching problem between perspective images (queries) and equirectangular images (database). By constructing multi-level descriptors from local to global in the Poincaré ball, it achieves a flexible balance between accuracy, efficiency, and storage, with retrieval speeds significantly faster than sliding window baselines while maintaining comparable accuracy.

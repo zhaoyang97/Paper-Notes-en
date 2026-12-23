@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a4fc621c98d3176c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # H$^3$DP: Triply-Hierarchical Diffusion Policy for Visuomotor Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a4fc621c98d3176c
 **Code**: [https://h3-dp.github.io/](https://h3-dp.github.io/)  
 **Area**: Robotics / Visuomotor Policy / Diffusion Policy  
 **Keywords**: Diffusion Policy, Visuomotor Learning, Hierarchical Modeling, Depth Stratification, Multi-scale Representation, Robot Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/](https://en.papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/)  
 
 ## TL;DR
 H3DP simultaneously introduces "Input Hierarchy (depth-slicing RGB-D) + Representation Hierarchy (multi-scale visual features) + Action Hierarchy (coarse-to-fine hierarchical conditional denoising)" into visuomotor diffusion policies. By explicitly coupling visual perception with action generation, it achieves an average improvement of +27.5% across 44 simulation tasks and +72.4% on real-world dual-arm tasks relative to baselines.

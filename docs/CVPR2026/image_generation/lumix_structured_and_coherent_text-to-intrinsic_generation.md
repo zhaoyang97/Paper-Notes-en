@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68f1aa492633f6b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/lumix_structured_and_coherent_text-to-intrinsic_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/lumix_structured_and_coherent_text-to-intrinsic_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LumiX: Structured and Coherent Text-to-Intrinsic Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_LumiX_Structured_and_Coherent_Text-to-Intrinsic_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/xhanxu/LumiX  
 **Area**: Image Generation / Diffusion Models / Intrinsic Decomposition  
-**Keywords**: Text-to-Intrinsic, Diffusion Models, Query-Broadcast Attention, Tensor LoRA, Cross-map Consistency
+**Keywords**: Text-to-Intrinsic, Diffusion Models, Query-Broadcast Attention, Tensor LoRA, Cross-map Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/lumix_structured_and_coherent_text-to-intrinsic_generation/](https://en.papernotes.org/CVPR2026/image_generation/lumix_structured_and_coherent_text-to-intrinsic_generation/)  
 
 ## TL;DR
 LumiX proposes the new task of "text-to-intrinsic" generation based on the FLUX diffusion model: generating a set of pixel-aligned intrinsic maps (color, albedo, irradiance, depth, normals) from a single text prompt. It achieves this through two key designs: **Query-Broadcast Attention**, which broadcasts the color branch query to all intrinsic maps to ensure structural consistency, and **Tensor LoRA**, which efficiently models cross-map relationships via tensor decomposition. LumiX achieves a 23% higher alignment score than the SOTA and improves preference scores from -0.41 to 0.19, while the same framework can be reversed for image-conditioned intrinsic decomposition.

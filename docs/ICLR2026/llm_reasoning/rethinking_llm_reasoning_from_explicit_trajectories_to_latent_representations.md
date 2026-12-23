@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ec387020f405ca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/rethinking_llm_reasoning_from_explicit_trajectories_to_latent_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/rethinking_llm_reasoning_from_explicit_trajectories_to_latent_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking LLM Reasoning: From Explicit Trajectories to Latent Representations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CbK7lYbmv8](https://openreview.net/forum?id=CbK7lYbmv8)  
 **Code**: https://github.com/MobiusDai/LRT  
 **Area**: LLM Reasoning  
-**Keywords**: Efficient Reasoning, Implicit Reasoning, latent representation, overthinking, reasoning network
+**Keywords**: Efficient Reasoning, Implicit Reasoning, latent representation, overthinking, reasoning network  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/rethinking_llm_reasoning_from_explicit_trajectories_to_latent_representations/](https://en.papernotes.org/ICLR2026/llm_reasoning/rethinking_llm_reasoning_from_explicit_trajectories_to_latent_representations/)  
 
 ## TL;DR
 Addressing the "overthinking" problem in slow-thinking reasoning models that generate thousands of tokens, this paper empirically finds that reasoning trajectories are highly redundant (randomly deleting 50% of tokens results in only a 2-point accuracy drop). It proposes Latent Reasoning Tuning (LRT), which uses a lightweight reasoning network $G_\phi$ to map inputs into fixed-length implicit latent reasoning tokens via a **single forward pass**, replacing autoregressive explicit chains. LRT consistently outperforms existing efficient reasoning methods on mathematical and cross-domain benchmarks and surpasses the non-thinking mode of Qwen3.

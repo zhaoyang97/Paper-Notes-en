@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cda05a04a05e5139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Agents Making Agent Tools
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11705](https://arxiv.org/abs/2502.11705)  
 **Code**: [GitHub](https://github.com/KatherLab/ToolMaker)  
 **Area**: LLM Agent  
-**Keywords**: Tool generation, Autonomous agents, Code repository-to-tool, Closed-loop debugging, Scientific workflows
+**Keywords**: Tool generation, Autonomous agents, Code repository-to-tool, Closed-loop debugging, Scientific workflows  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/](https://en.papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 9a17e596ce5a7bab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Step Diffusion Language Models via Trajectory Self-Distillation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.12262](https://arxiv.org/abs/2602.12262)  
 **Code**: [https://github.com/Tyrion58/T3D](https://github.com/Tyrion58/T3D)  
 **Area**: Model Compression  
-**Keywords**: diffusion language model, self-distillation, trajectory distillation, token factorization error, Direct Discriminative Optimization
+**Keywords**: diffusion language model, self-distillation, trajectory distillation, token factorization error, Direct Discriminative Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/](https://en.papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/)  
 
 ## TL;DR
 To resolve the catastrophic degradation of masked diffusion language models under step compression caused by token factorization approximations, this paper introduces T3D, a trajectory self-distillation framework that matches the teacher's full denoising trajectory via reverse-KL Direct Discriminative Optimization (DDO) and early-token path-consistency regularization, closing the gap between few-step and full-step diffusion decoding.

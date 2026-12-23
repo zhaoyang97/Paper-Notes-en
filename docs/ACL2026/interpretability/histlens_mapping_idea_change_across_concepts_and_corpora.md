@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7edadfd7a5a1cd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/) for clean math rendering, diagrams, and cross-venue search.
+
 # HistLens: Mapping Idea Change across Concepts and Corpora
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11749](https://arxiv.org/abs/2604.11749)  
 **Code**: [https://github.com/LeoJ-xy/HistLens](https://github.com/LeoJ-xy/HistLens)  
 **Area**: Digital Humanities / Interpretability  
-**Keywords**: Conceptual history analysis, Sparse Autoencoders, Diachronic semantic change, Cross-corpus comparison, Implicit concept computation
+**Keywords**: Conceptual history analysis, Sparse Autoencoders, Diachronic semantic change, Cross-corpus comparison, Implicit concept computation  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/](https://en.papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/)  
 
 ## TL;DR
 The HistLens framework is proposed to decompose conceptual representations into interpretable semantic basis vectors using Sparse Autoencoders (SAE). It tracks the diachronic evolution trajectories of multiple concepts and corpora within a shared coordinate system and supports implicit concept computation, providing quantifiable and comparable analytical tools for digital humanities and conceptual history research.

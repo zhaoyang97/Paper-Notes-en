@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcde575d28ea89e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # MERLIN: Building Low-SNR Robust Multimodal LLMs for Electromagnetic Signals
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_MERLIN_Building_Low_SNR_Robust_Multimodal_LLMs_for_Electromagnetic_Signals_CVPR_2026_paper.html)  
 **Code**: Project Page https://em-merlin.github.io (Code TBD)  
 **Area**: Signal & Communications / Multimodal VLM  
-**Keywords**: Electromagnetic Signals, Multimodal LLM, Low-SNR Robustness, Knowledge Distillation, Subspace Denoising
+**Keywords**: Electromagnetic Signals, Multimodal LLM, Low-SNR Robustness, Knowledge Distillation, Subspace Denoising  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/](https://en.papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/)  
 
 ## TL;DR
 MERLIN translates the "native MLLM" paradigm to the electromagnetic (IQ) signal domain. The authors first construct a dataset of 134,000 signal-text pairs (EM-134K) and the EM-Bench benchmark covering perception and reasoning. They then propose a two-stage distillation framework ("High-SNR Teacher → Low-SNR Student") featuring a Denoising Subspace Module (DSM) that projects noisy features back into the signal subspace. This ensures robustness in noisy environments where the Signal-to-Noise Ratio (SNR) is below 0 dB, significantly outperforming general large models like GPT-5 and Claude-4 on EM-Bench.

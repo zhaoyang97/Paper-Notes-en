@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed111cc96b77b365
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/reno_real-time_neural_compression_for_3d_lidar_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/reno_real-time_neural_compression_for_3d_lidar_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # RENO: Real-Time Neural Compression for 3D LiDAR Point Clouds
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12382](https://arxiv.org/abs/2503.12382)  
 **Code**: [github.com/NJUVISION/RENO](https://github.com/NJUVISION/RENO)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: Point cloud compression, Real-time encoding/decoding, Sparse occupancy codes, LiDAR, Neural encoder
+**Keywords**: Point cloud compression, Real-time encoding/decoding, Sparse occupancy codes, LiDAR, Neural encoder  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/reno_real-time_neural_compression_for_3d_lidar_point_clouds/](https://en.papernotes.org/CVPR2025/autonomous_driving/reno_real-time_neural_compression_for_3d_lidar_point_clouds/)  
 
 ## TL;DR
 

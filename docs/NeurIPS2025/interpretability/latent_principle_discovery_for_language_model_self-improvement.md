@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa76780e0776af7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Principle Discovery for Language Model Self-Improvement
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16927](https://arxiv.org/abs/2505.16927)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Self-improvement, Latent principle discovery, EM algorithm, Constitutional AI, Self-correction
+**Keywords**: Self-improvement, Latent principle discovery, EM algorithm, Constitutional AI, Self-correction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/](https://en.papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/)  
 
 ## TL;DR
 STaPLe proposes a posterior-regularized Monte Carlo EM algorithm that enables small 7–8B models to autonomously discover "principles" (latent principles) guiding self-correction. Through an iterative discover-and-learn loop, the method achieves self-improvement with an 8–10% win-rate gain on AlpacaEval and an average improvement of +0.3 on MT-Bench. The discovered principles can be compressed into an interpretable constitution via clustering.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6b67fe34b43b2e7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Score Conditioning for Multi-Resolution Latent Systems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M4Z2A1jYpU](https://openreview.net/forum?id=M4Z2A1jYpU)  
 **Code**: [https://github.com/PaperSubmissionFinal/ICLR2026](https://github.com/PaperSubmissionFinal/ICLR2026)  
 **Area**: Causal Inference / Probabilistic Methods (Score-based Diffusion + Probabilistic Graphical Models)  
-**Keywords**: causal graphical model, score-based diffusion, multi-resolution inference, variational inference, Markov blanket, disaster modeling
+**Keywords**: causal graphical model, score-based diffusion, multi-resolution inference, variational inference, Markov blanket, disaster modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/](https://en.papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/)  
 
 ## TL;DR
 This paper proposes SVGDM, which embeds score-based diffusion into causal directed graphs. By utilizing "causal score decomposition," it enables information propagation along causal edges across observations with different resolutions and noise levels. This allows for the joint inversion of multiple interdependent latent variables (e.g., earthquake → landslide → building damage) under heterogeneous and incomplete observations.

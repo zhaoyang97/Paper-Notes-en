@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20f880598d64857f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Next-Scale Prediction: A Self-Supervised Approach for Real-World Image Denoising
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_Next-Scale_Prediction_A_Self-Supervised_Approach_for_Real-World_Image_Denoising_CVPR_2026_paper.html)  
 **Code**: https://github.com/XLearning-SCU/2026-CVPR-NSP  
 **Area**: Image Restoration / Self-Supervised Denoising  
-**Keywords**: Self-Supervised Denoising, Blind-Spot Network, Pixel-shuffle Downsampling, Cross-scale Training Pairs, Real-world Noise
+**Keywords**: Self-Supervised Denoising, Blind-Spot Network, Pixel-shuffle Downsampling, Cross-scale Training Pairs, Real-world Noise  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/](https://en.papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/)  
 
 ## TL;DR
 Inspired by "Next-Scale Prediction" in visual autoregression, NSP allows a Blind-Spot Network (BSN) to take **low-resolution, decorrelated** sub-images (derived from a large downsampling factor) as input to predict **high-resolution, detail-preserving** targets (corresponding to a small downsampling factor). This decouples "noise decorrelation" and "detail preservation"—two traditionally conflicting objectives—across different scales, achieving self-supervised SOTA on real-world denoising benchmarks while providing noise-aware super-resolution for free.

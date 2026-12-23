@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 651a46b2927948fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closed-form $\ell_r$ norm scaling with data for overparameterized linear regression and diagonal linear networks under $\ell_p$ bias
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qPKTDOJ5Xs](https://openreview.net/forum?id=qPKTDOJ5Xs)  
 **Code**: TBD  
 **Area**: Learning Theory / Overparameterized Linear Regression  
-**Keywords**: Overparameterization, Minimal $\ell_p$ Interpolation, Norm Scaling Laws, Dual Ray Analysis, Diagonal Linear Networks, Implicit Bias
+**Keywords**: Overparameterization, Minimal $\ell_p$ Interpolation, Norm Scaling Laws, Dual Ray Analysis, Diagonal Linear Networks, Implicit Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/](https://en.papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/)  
 
 ## TL;DR
 For overparameterized linear regression (isotropic Gaussian design, minimal $\ell_p$ interpolation, $p\in(1,2]$), this paper utilizes a simple "dual ray" analysis to provide a **closed-form high-probability characterization** of the scaling of the entire family of parameter norms $\{\|\hat w_p\|_r\}_{r\in[1,p]}$ with sample size $n$. It identifies a data-dependent transition point $n^\star$ ("elbow point") and a universal threshold $r^\star=2(p-1)$ that separates norms that saturate with $n$ from those that continue to grow. These laws are further transferred to Diagonal Linear Networks (DLN) trained by gradient descent.

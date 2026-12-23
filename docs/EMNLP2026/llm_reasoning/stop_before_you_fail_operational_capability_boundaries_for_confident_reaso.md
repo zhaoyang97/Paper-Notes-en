@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: f52fbd1c27adb77f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Before You Fail: Operational Capability Boundaries for Mitigating Unproductive Reasoning in Large Reasoning Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1252/)  
 **Area**: LLM Reasoning  
-**Keywords**: Large Reasoning Models, Capability Boundaries, Unproductive Reasoning, Hard Abstention, Hidden States Probing
+**Keywords**: Large Reasoning Models, Capability Boundaries, Unproductive Reasoning, Hard Abstention, Hidden States Probing  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/](https://en.papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/)  
 
 ## TL;DR
 By identifying early predictive signals of failure from reasoning expression trajectories (black-box) and last-token hidden states (white-box), this work develops test-time monitoring strategies that enable large reasoning models to abstain from unsolvable questions and provide concise approach outlines, slashing unproductive token consumption by 62.7%–93.6% without sacrificing accuracy on solvable problems.

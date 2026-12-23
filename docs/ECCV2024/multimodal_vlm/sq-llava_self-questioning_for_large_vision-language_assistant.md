@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ed2d990fd3e4a42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # SQ-LLaVA: Self-Questioning for Large Vision-Language Assistant
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11299](https://arxiv.org/abs/2403.11299)  
 **Code**: [https://github.com/heliossun/SQ-LLaVA](https://github.com/heliossun/SQ-LLaVA)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Instruction Tuning, Self-Questioning, Prototype Extractor, LoRA, Vision-Language Alignment
+**Keywords**: Visual Instruction Tuning, Self-Questioning, Prototype Extractor, LoRA, Vision-Language Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/](https://en.papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)  
 
 ## TL;DR
 This paper proposes a Visual Self-Questioning (SQ) training paradigm, enabling LLMs to not only learn how to answer questions but also actively ask questions based on images. By fully exploiting the rich semantic information inherent in the questions themselves within instruction-following data, the proposed method enhances vision-language alignment.

@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 372083d6adeaff81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameterized Hardness of Zonotope Containment and Neural Network Verification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y8N45EEW05](https://openreview.net/forum?id=y8N45EEW05)  
 **Code**: None (Theoretical paper)  
 **Area**: Learning Theory / Computational Complexity / Neural Network Verification  
-**Keywords**: Parameterized Complexity, W[1]-hard, ReLU Network Verification, Zonotope Containment, Lipschitz Constant, Exponential Time Hypothesis
+**Keywords**: Parameterized Complexity, W[1]-hard, ReLU Network Verification, Zonotope Containment, Lipschitz Constant, Exponential Time Hypothesis  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/](https://en.papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/)  
 
 ## TL;DR
 This paper proves that a series of verification-related problems, including the positivity/surjectivity of 2-layer ReLU networks, zonotope non-containment, and Lipschitz constant computation, are all W[1]-hard when the input dimension $d$ is taken as the parameter. This rules out fixed-parameter tractability under the Exponential Time Hypothesis (ETH) and demonstrates that naive "linear region enumeration" algorithms are essentially optimal in their dependence on $d$.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fc17cd54b03df4ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Provably Efficient Algorithms to Estimate Shapley Values
 
 **Conference**: NEURIPS2025
 **arXiv**: [2506.05216](https://arxiv.org/abs/2506.05216)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation
-**Keywords**: Shapley Values, KernelSHAP, LeverageSHAP, Explainable AI, Randomized Numerical Linear Algebra
+**Keywords**: Shapley Values, KernelSHAP, LeverageSHAP, Explainable AI, Randomized Numerical Linear Algebra  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/](https://en.papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 69cb1f3233a9077a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/) for clean math rendering, diagrams, and cross-venue search.
+
 # FisherRF: Active View Selection and Mapping with Radiance Fields Using Fisher Information
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.17874](https://arxiv.org/abs/2311.17874)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Fisher Information, Active View Selection, 3D Gaussian Splatting, Uncertainty Quantification, Active Mapping
+**Keywords**: Fisher Information, Active View Selection, 3D Gaussian Splatting, Uncertainty Quantification, Active Mapping  
+**Web**: [https://en.papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/](https://en.papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/)  
 
 ## TL;DR
 

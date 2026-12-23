@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e2984d56f1a3c67b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/beyond_myopic_alignment_lookahead_optimization_for_online_class-incremental_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/beyond_myopic_alignment_lookahead_optimization_for_online_class-incremental_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Myopic Alignment: Lookahead Optimization for Online Class-Incremental Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e2984d56f1a3c67b
 **Code**: None  
 **Area**: Continual Learning / Online Class-Incremental Learning  
 **Keywords**: Online Class-Incremental Learning, Experience Replay, Gradient Conflict, Lookahead Optimization, Min-max Robust Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/beyond_myopic_alignment_lookahead_optimization_for_online_class-incremental_lear/](https://en.papernotes.org/CVPR2026/self_supervised/beyond_myopic_alignment_lookahead_optimization_for_online_class-incremental_lear/)  
 
 ## TL;DR
 Addressing the issue of forgetting caused by "conflict between current task gradients and replay gradients" in online class-incremental learning, this paper theoretically reveals that hypergradient methods essentially align task gradients to a shared meta-objective but are "myopic" as they only consider the current step. Consequently, it proposes LOR: before updating, it explores multiple future model states along a set of "plasticity-stability" trade-off directions, then optimizes the worst-case direction using a Log-Sum-Exp softened min-max objective. This pushes the model toward flatter, more forgetting-resistant regions, outperforming SOTA on Seq-CIFAR10/100 and Seq-TinyImageNet.

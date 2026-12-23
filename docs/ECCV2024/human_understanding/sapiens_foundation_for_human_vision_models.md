@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f52f8a7fcf79994
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sapiens: Foundation for Human Vision Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.12569](https://arxiv.org/abs/2408.12569)  
 **Code**: [https://github.com/facebookresearch/sapiens](https://github.com/facebookresearch/sapiens)  
 **Area**: Human Understanding  
-**Keywords**: Human vision foundation models, self-supervised pre-training, Vision Transformer, high-resolution inference, human perception
+**Keywords**: Human vision foundation models, self-supervised pre-training, Vision Transformer, high-resolution inference, human perception  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/](https://en.papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/)  
 
 ## TL;DR
 Sapiens presents a family of human-centric vision foundation models (0.3B to 2B parameters) pre-trained on 300 million human images using MAE self-supervised methods. It natively supports $1024 \times 1024$ high-resolution inference, systematically outperforming the state-of-the-art across four major human vision tasks: 2D pose estimation, body part segmentation, depth estimation, and surface normal prediction.

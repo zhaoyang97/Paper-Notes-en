@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 597eac339023216e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convolutional Neural Networks Driven by Content Similarity
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 597eac339023216e
 **Code**: https://github.com/essenceoftheworld/ego  
 **Area**: CNN Architecture / Backbone  
 **Keywords**: Convolutional Neural Networks, Content Similarity, Gated Convolution, Intra-channel Sorting, Token Mixer  
+**Web**: [https://en.papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/](https://en.papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/)  
 
 ## TL;DR
 By performing "intra-channel sorting" on features to align tokens with high similarity in adjacent positions and then aggregating them using 1D depthwise convolution, the proposed pure CNN model, Ego, enables "content-driven aggregation" similar to self-attention. Ego outperforms Transformers and advanced CNNs of reached scales in classification, segmentation, and detection with lower computational costs.

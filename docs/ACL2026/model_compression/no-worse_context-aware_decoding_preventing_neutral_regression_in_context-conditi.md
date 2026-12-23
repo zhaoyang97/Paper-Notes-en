@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e59c3c6718d6257e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/no-worse_context-aware_decoding_preventing_neutral_regression_in_context-conditi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/no-worse_context-aware_decoding_preventing_neutral_regression_in_context-conditi/) for clean math rendering, diagrams, and cross-venue search.
+
 # No-Worse Context-Aware Decoding: Preventing Neutral Regression in Context-Conditioned Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.16686](https://arxiv.org/abs/2604.16686)  
 **Code**: [GitHub](https://github.com/CastGryff/NWCAD)  
 **Area**: Model Compression/Decoding Strategy  
-**Keywords**: Context-Aware Decoding, Neutral Regression, Retrieval-Augmented Generation, Two-Stage Gating, Decoding-Time Adapter
+**Keywords**: Context-Aware Decoding, Neutral Regression, Retrieval-Augmented Generation, Two-Stage Gating, Decoding-Time Adapter  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/no-worse_context-aware_decoding_preventing_neutral_regression_in_context-conditi/](https://en.papernotes.org/ACL2026/model_compression/no-worse_context-aware_decoding_preventing_neutral_regression_in_context-conditi/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ tags:
   - "Metabolic Phenotyping"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # GlucoFM: A Dual-Stream Foundation Model for Continuous Glucose Monitoring
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.30865](https://arxiv.org/abs/2605.30865)  
 **Area**: Time Series  
-**Keywords**: Continuous Glucose Monitoring (CGM), Foundation Model, Dual-Stream Architecture, Joint-Embedding Predictive Architecture (JEPA), Metabolic Phenotyping
+**Keywords**: Continuous Glucose Monitoring (CGM), Foundation Model, Dual-Stream Architecture, Joint-Embedding Predictive Architecture (JEPA), Metabolic Phenotyping  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/](https://en.papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/)  
 
 ## TL;DR
 GlucoFM is a lightweight self-supervised foundation model for continuous glucose monitoring (CGM) that preserves observation masks on a 24-hour chronological grid, decomposes glucose dynamics into slow glycemic trends and short-term deviations via learnable causal filtering, and pretrains using dual JEPA-style latent objectives, outperforming existing general time-series and CGM-specific models across metabolic phenotyping and postprandial response forecasting.

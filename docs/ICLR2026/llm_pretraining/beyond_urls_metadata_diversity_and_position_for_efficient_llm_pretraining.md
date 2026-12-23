@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46b08797db66c21a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond URLs: Metadata Diversity and Position for Efficient LLM Pretraining
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fZ64NwiBpt](https://openreview.net/forum?id=fZ64NwiBpt)  
 **Code**: TBD  
 **Area**: LLM Pretraining / Data Engineering  
-**Keywords**: Metadata Conditioning, Pretraining Acceleration, Fine-grained Metadata, Auxiliary Prediction Tasks, Representation Probing
+**Keywords**: Metadata Conditioning, Pretraining Acceleration, Fine-grained Metadata, Auxiliary Prediction Tasks, Representation Probing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/](https://en.papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/)  
 
 ## TL;DR
 This paper systematically broadens the design space of "metadata conditioning for accelerating LLM pretraining." Beyond the known effectiveness of prepending URLs, the authors discover that **fine-grained** quality scores and domain information can similarly accelerate training. They propose two new mechanisms—"appending metadata as an auxiliary prediction task" and "learnable meta tokens"—and use layer-wise probing to reveal how these signals reshape latent representations.

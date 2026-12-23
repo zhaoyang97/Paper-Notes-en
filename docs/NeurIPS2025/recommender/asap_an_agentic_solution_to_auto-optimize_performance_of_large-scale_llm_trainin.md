@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d8074eb8cd134fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASAP: An Agentic Solution to Auto-Optimize Performance of Large-Scale LLM Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03844](https://arxiv.org/abs/2511.03844)  
 **Code**: Not released (Google internal ADK)  
 **Area**: Recommender Systems
-**Keywords**: Multi-agent systems, distributed training optimization, sharding configuration, bottleneck analysis, Roofline model
+**Keywords**: Multi-agent systems, distributed training optimization, sharding configuration, bottleneck analysis, Roofline model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/](https://en.papernotes.org/NeurIPS2025/recommender/asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/)  
 
 ## TL;DR
 ASAP is a multi-agent system (Coordinator + Analyzer + Proposal) that automatically diagnoses bottleneck types (compute/memory/communication) in large-scale LLM distributed training and proposes sharding configurations. Across 3 experimental scenarios, it matches human expert solutions and achieves up to 2.58× throughput improvement.

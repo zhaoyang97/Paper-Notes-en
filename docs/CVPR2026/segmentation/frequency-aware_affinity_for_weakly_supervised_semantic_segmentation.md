@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a3e21a2e02dc2b5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-Aware Affinity for Weakly Supervised Semantic Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a3e21a2e02dc2b5e
 **Code**: Available (Original text notes "Code is available here", but no explicit repository link provided)  
 **Area**: Weakly Supervised Semantic Segmentation  
 **Keywords**: Weakly Supervised Semantic Segmentation, CAM Refinement, Frequency-Domain Affinity, Optimal Transport, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/)  
 
 ## TL;DR
 Addressing the issue where ViT self-attention acts as a low-pass filter, resulting in affinity that only diffuses within object interiors and loses boundaries, this paper proposes the Dual Frequency-Aware (DFA) framework. DFA uses low-frequency affinity to align internal semantics and high-frequency (inverse) affinity to correct object boundaries. By employing Optimal Transport-based Frequency-Guided CAM generation, the "generation + refinement" process is merged into a single step, achieving new single-stage WSSS SOTA results on PASCAL VOC (val 79.3% mIoU) and MS COCO (val 51.5%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22b9dced8792c296
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Ranks with Degradation-Aware Routing for One-Step Real-World Image Super-Resolution
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16024](https://arxiv.org/abs/2511.16024)  
 **Code**: None  
 **Area**: Image Generation / Image Super-Resolution
-**Keywords**: Image Super-Resolution, Mixture of Experts, LoRA, Degradation-Aware, One-Step Diffusion
+**Keywords**: Image Super-Resolution, Mixture of Experts, LoRA, Degradation-Aware, One-Step Diffusion  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/](https://en.papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/)  
 
 ## TL;DR
 

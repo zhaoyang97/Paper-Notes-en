@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b50ccf4dd1efcfb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resting Neurons, Active Insights: Robustify Activation Sparsity for Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.12744](https://arxiv.org/abs/2512.12744)  
 **Code**: https://github.com/hxu105/SPON (Available)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Activation Sparsity, Representation Stability, Spontaneous Neurons, Bias Absorption, Knowledge Retention
+**Keywords**: Activation Sparsity, Representation Stability, Spontaneous Neurons, Bias Absorption, Knowledge Retention  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/](https://en.papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/)  
 
 ## TL;DR
 This paper attributes the performance degradation of LLMs caused by activation sparsity to "representation drift." By mimicking biological spontaneous firing, it injects an input-independent small vector (SPON) into each layer. This vector can be absorbed into the bias after training, significantly narrowing the gap between sparse and dense models with near-zero inference overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbb66b27c6109a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Linear Interpretability Works: Invariant Subspaces as a Result of Architectural Constraints
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.09783](https://arxiv.org/abs/2602.09783)  
 **Code**: Not yet public (None)  
 **Area**: Interpretability / Representation Geometry / Transformer Theory  
-**Keywords**: linear probing, sparse autoencoder, invariant subspace, self-reference, unembedding geometry
+**Keywords**: linear probing, sparse autoencoder, invariant subspace, self-reference, unembedding geometry  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/](https://en.papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/)  
 
 ## TL;DR
 This paper provides an architectural-level explanation for why the internal representations of Transformers can be repeatedly decoded by simple linear methods (probes, SAEs, activation steering). It proves that as long as semantic features are read through **linear interfaces** such as OV circuits or unembedding layers, they must reside in a cross-context invariant linear subspace (the Invariant Subspace Necessity theorem). The authors further derive a zero-shot application—the Self-Reference Property—which posits that a token's own embedding direction serves as its conceptual direction, enabling unsupervised classification using the geometric location of class tokens.

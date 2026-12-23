@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: aaa796112205f36e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linearly Controllable GAN: Unsupervised Feature Categorization and Decomposition for Image Generation and Manipulation
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Controllable GAN, Feature Disentanglement, Contrastive Learning, Spectral Regularization, Unsupervised Decomposition
+**Keywords**: Controllable GAN, Feature Disentanglement, Contrastive Learning, Spectral Regularization, Unsupervised Decomposition  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/](https://en.papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)  
 
 ## TL;DR
 This paper proposes LC-GAN, which achieves unsupervised geometry-appearance feature disentanglement in the GAN latent space through contrastive feature categorization and spectral regularization. This enables independent linear control of various attributes in generated images, achieving SOTA generation quality on FFHQ, CelebA-HQ, and AFHQ-V2.

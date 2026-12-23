@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cf45658fecdc8e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning on Model Weights using Tree Experts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.13569](https://arxiv.org/abs/2410.13569)  
 **Code**: [https://horwitz.ai/probex/](https://horwitz.ai/probex/)  
 **Area**: Interpretability  
-**Keywords**: Weight Space Learning, Model Tree, Probing Expert, Zero-Shot Model Classification, Model Zoo Search
+**Keywords**: Weight Space Learning, Model Tree, Probing Expert, Zero-Shot Model Classification, Model Zoo Search  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/](https://en.papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/)  
 
 ## TL;DR
 Discovers that most public models belong to a few Model Trees (fine-tuned from common ancestors), and learning weights within the same Tree is much simpler than across Trees. This paper proposes ProbeX, the first lightweight probing method targeting single hidden layer weights. Through Tucker tensor decomposition, it achieves a 30x reduction in parameter size and realizes the first zero-shot model classification (89.8% accuracy) by aligning model weights with text representations.

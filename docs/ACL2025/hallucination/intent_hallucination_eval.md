@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9bb307c44cfdc1b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/intent_hallucination_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/intent_hallucination_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Facts: Evaluating Intent Hallucination in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.06539](https://arxiv.org/abs/2506.06539)  
 **Area**: Hallucination Detection  
-**Keywords**: Intent Hallucination, FaithQA, Constraint Score, Omission, Misinterpretation
+**Keywords**: Intent Hallucination, FaithQA, Constraint Score, Omission, Misinterpretation  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/intent_hallucination_eval/](https://en.papernotes.org/ACL2025/hallucination/intent_hallucination_eval/)  
 
 ## TL;DR
 

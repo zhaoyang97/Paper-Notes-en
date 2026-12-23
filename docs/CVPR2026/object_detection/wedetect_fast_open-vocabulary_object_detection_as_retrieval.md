@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88f866ae98d1408d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeDetect: Fast Open-Vocabulary Object Detection as Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_WeDetect_Fast_Open-Vocabulary_Object_Detection_as_Retrieval_CVPR_2026_paper.html)  
 **Code**: https://github.com/WeChatCV/WeDetect  
 **Area**: Open-Vocabulary Object Detection  
-**Keywords**: Open-vocabulary detection, Dual-tower retrieval, REC, Proposal generation, CLIP
+**Keywords**: Open-vocabulary detection, Dual-tower retrieval, REC, Proposal generation, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/](https://en.papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/)  
 
 ## TL;DR
 This work treats open-vocabulary detection entirely as a "region × text" retrieval matching problem. It utilizes a non-fusion dual-tower structure, WeDetect, to achieve real-time SOTA detection. By freezing WeDetect, a general proposal generator WeDetect-Uni is derived (supporting the new task of local object retrieval). Finally, WeDetect-Ref reframes REC by transforming an LLM into a classifier for parallel scoring in a single forward pass, achieving both high precision and high throughput across 15 benchmarks.

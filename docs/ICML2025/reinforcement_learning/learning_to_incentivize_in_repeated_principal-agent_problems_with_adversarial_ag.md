@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 771b52a129f1149b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Incentivize in Repeated Principal-Agent Problems with Adversarial Agent Arrivals
 
 **Conference**: ICML2025  
 **arXiv**: [2505.23124](https://arxiv.org/abs/2505.23124)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: principal-agent, adversarial bandits, incentive design, regret bound, mechanism design
+**Keywords**: principal-agent, adversarial bandits, incentive design, regret bound, mechanism design  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag/](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag/)  
 
 ## TL;DR
 

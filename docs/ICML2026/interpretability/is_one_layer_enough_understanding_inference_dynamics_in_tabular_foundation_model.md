@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f91558da2df17dac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/is_one_layer_enough_understanding_inference_dynamics_in_tabular_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/is_one_layer_enough_understanding_inference_dynamics_in_tabular_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.06510](https://arxiv.org/abs/2605.06510)  
 **Code**: https://github.com/amirbalef/is_one_layer_enough  
 **Area**: Interpretability / Tabular Foundation Models / Model Compression  
-**Keywords**: TabPFN, Tabular Foundation Models, Mechanistic Interpretability, Recurrent Transformer, Inter-layer Dynamics
+**Keywords**: TabPFN, Tabular Foundation Models, Mechanistic Interpretability, Recurrent Transformer, Inter-layer Dynamics  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/is_one_layer_enough_understanding_inference_dynamics_in_tabular_foundation_model/](https://en.papernotes.org/ICML2026/interpretability/is_one_layer_enough_understanding_inference_dynamics_in_tabular_foundation_model/)  
 
 ## TL;DR
 The authors perform the first large-scale layered mechanistic analysis of six mainstream Tabular Foundation Models (TFMs). They find that middle and late layers primarily perform "iterative refinement" with significant redundancy. Based on this, they design a single-layer recurrent TFM using only 20% of parameters that nearly matches the performance of the original six-layer version.

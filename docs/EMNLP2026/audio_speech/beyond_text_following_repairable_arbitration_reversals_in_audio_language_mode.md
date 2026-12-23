@@ -13,12 +13,16 @@ date: 2026-11-10
 content_hash: 8cb376b477d87846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Text Following: Repairable Arbitration Reversals in Audio-Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1088/)  
 **Area**: Audio & Speech  
-**Keywords**: Audio-Language Models, Multimodal Conflicts, Evidence Arbitration, Activation Patching, Training-free Decoding
+**Keywords**: Audio-Language Models, Multimodal Conflicts, Evidence Arbitration, Activation Patching, Training-free Decoding  
+**Web**: [https://en.papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/](https://en.papernotes.org/EMNLP2026/audio_speech/beyond_text_following_repairable_arbitration_reversals_in_audio_language_mode/)  
 
 ## TL;DR
 Addressing the arbitration failure where audio-language models blindly follow conflicting text over clear acoustic evidence, this paper proposes Gated Audio Counterfactual Logit Correction (GACL), a training-free decoding rule grounded in causal activation patching that interpolates joint logits toward a same-audio reference branch to rescue audio decisions under strict faithfulness constraints.

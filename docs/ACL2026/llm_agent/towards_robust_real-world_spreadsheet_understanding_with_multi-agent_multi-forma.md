@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d4e4575ec95e873
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/towards_robust_real-world_spreadsheet_understanding_with_multi-agent_multi-forma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/towards_robust_real-world_spreadsheet_understanding_with_multi-agent_multi-forma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Real-World Spreadsheet Understanding with Multi-Agent Multi-Format Collaboration
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12282](https://arxiv.org/abs/2604.12282)  
 **Code**: [github](https://github.com/renhouxing/SpreadsheetAgent)  
 **Area**: LLM Agent  
-**Keywords**: Spreadsheet Understanding, Multi-Agent Framework, Multi-Format Reasoning, Structured Information Extraction, Progressive Reading
+**Keywords**: Spreadsheet Understanding, Multi-Agent Framework, Multi-Format Reasoning, Structured Information Extraction, Progressive Reading  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/towards_robust_real-world_spreadsheet_understanding_with_multi-agent_multi-forma/](https://en.papernotes.org/ACL2026/llm_agent/towards_robust_real-world_spreadsheet_understanding_with_multi-agent_multi-forma/)  
 
 ## TL;DR
 

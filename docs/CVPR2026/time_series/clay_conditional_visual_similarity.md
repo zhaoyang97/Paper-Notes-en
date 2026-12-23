@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41dbd428a8897e49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLAY: Conditional Visual Similarity Modulation in Vision-Language Embedding Space
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.11539](https://arxiv.org/abs/2604.11539)  
 **Code**: None  
 **Area**: Time Series  
-**Keywords**: Conditional image retrieval, Vision-language models, Similarity modulation, Training-free, Hyperspherical geometry
+**Keywords**: Conditional image retrieval, Vision-language models, Similarity modulation, Training-free, Hyperspherical geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/](https://en.papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/)  
 
 ## TL;DR
 CLAY proposes a training-free method for conditional visual similarity calculation, which modulates similarity by constructing a text-conditioned subspace within the VLM embedding space. This approach adapts to different retrieval conditions without recomputing database features and supports multi-condition retrieval.

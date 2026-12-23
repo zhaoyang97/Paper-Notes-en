@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 1fc5fe7f3c3eb792
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/medvision_benchmarking_quantitative_medical_image_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/medvision_benchmarking_quantitative_medical_image_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedVision: Benchmarking Quantitative Medical Image Analysis
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1362/)  
 **Code**: [https://medvision-vlm.github.io](https://medvision-vlm.github.io)  
 **Area**: LLM Reasoning  
-**Keywords**: Vision-Language Models, Quantitative Medical Imaging, Chain-of-Thought Reasoning, Reinforcement Fine-Tuning, Process Rewards
+**Keywords**: Vision-Language Models, Quantitative Medical Imaging, Chain-of-Thought Reasoning, Reinforcement Fine-Tuning, Process Rewards  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/medvision_benchmarking_quantitative_medical_image_analysis/](https://en.papernotes.org/EMNLP2026/llm_reasoning/medvision_benchmarking_quantitative_medical_image_analysis/)  
 
 ## TL;DR
 

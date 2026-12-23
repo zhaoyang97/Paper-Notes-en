@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c237b2c71d186e9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/softmax_is_not_enough_for_sharp_size_generalisation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/softmax_is_not_enough_for_sharp_size_generalisation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Softmax is not Enough (for Sharp Size Generalisation)
 
 **Conference**: ICML2025  
 **arXiv**: [2410.01104](https://arxiv.org/abs/2410.01104)  
 **Code**: No official open-source code (the paper provides JAX implementation snippets)  
 **Area**: Transformer Generalization / Attention Mechanism Theory  
-**Keywords**: softmax, attention dispersion, size generalization, adaptive temperature, sharp function, Transformer theory
+**Keywords**: softmax, attention dispersion, size generalization, adaptive temperature, sharp function, Transformer theory  
+**Web**: [https://en.papernotes.org/ICML2025/others/softmax_is_not_enough_for_sharp_size_generalisation/](https://en.papernotes.org/ICML2025/others/softmax_is_not_enough_for_sharp_size_generalisation/)  
 
 ## TL;DR
 

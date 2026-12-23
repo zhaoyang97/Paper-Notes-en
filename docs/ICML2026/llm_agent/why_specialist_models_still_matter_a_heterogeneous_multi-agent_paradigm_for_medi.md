@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 47f4c94c0d0def5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 47f4c94c0d0def5d
 **Code**: No code publicly available  
 **Area**: LLM Agent  
 **Keywords**: Medical Multi-Agents, Specialist Models, Clinical Decision Support, Uncertainty Routing, Evidence Fusion  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/](https://en.papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/)  
 
 ## TL;DR
 HetMedAgent organizes generalist LLMs, modality-specific models, and clinicians into a heterogeneous multi-agent system. Through conflict-aware evidence fusion and uncertainty routing, it demonstrates that specialist models and human supervision remain irreplaceable components of medical AI in cardiovascular and chest X-ray clinical decision-making tasks.

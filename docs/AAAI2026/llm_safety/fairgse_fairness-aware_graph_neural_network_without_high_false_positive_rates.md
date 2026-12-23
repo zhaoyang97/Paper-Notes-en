@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afb4e6f9c8bf3870
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/) for clean math rendering, diagrams, and cross-venue search.
+
 # FairGSE: Fairness-Aware Graph Neural Network without High False Positive Rates
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12132](https://arxiv.org/abs/2511.12132)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Graph Neural Networks, Fairness, False Positive Rate, Structural Entropy, Contrastive Learning
+**Keywords**: Graph Neural Networks, Fairness, False Positive Rate, Structural Entropy, Contrastive Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/](https://en.papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/)  
 
 ## TL;DR
 This work is the first to reveal the "FPR shortcut" issue in fairness-aware GNNs, where existing methods achieve fairness metrics by misclassifying a large number of negative samples as positive. It proposes the FairGSE framework, which reweights graph edges by maximizing 2D structural entropy to simultaneously improve fairness and reduce false positive rates, achieving a 39% reduction in FPR.

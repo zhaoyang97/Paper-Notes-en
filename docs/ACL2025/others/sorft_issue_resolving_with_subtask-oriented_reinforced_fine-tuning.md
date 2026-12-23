@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 02ac7ae70debe34d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/sorft_issue_resolving_with_subtask-oriented_reinforced_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/sorft_issue_resolving_with_subtask-oriented_reinforced_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoRFT: Issue Resolving with Subtask-oriented Reinforced Fine-Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20127](https://arxiv.org/abs/2502.20127)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Issue resolving, Reinforced fine-tuning, Subtask decomposition, Code generation, SWE-Bench
+**Keywords**: Issue resolving, Reinforced fine-tuning, Subtask decomposition, Code generation, SWE-Bench  
+**Web**: [https://en.papernotes.org/ACL2025/others/sorft_issue_resolving_with_subtask-oriented_reinforced_fine-tuning/](https://en.papernotes.org/ACL2025/others/sorft_issue_resolving_with_subtask-oriented_reinforced_fine-tuning/)  
 
 ## TL;DR
 

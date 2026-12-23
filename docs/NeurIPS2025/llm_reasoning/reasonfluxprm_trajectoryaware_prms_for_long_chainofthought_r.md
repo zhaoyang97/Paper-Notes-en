@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d6aabbbf258671bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/reasonfluxprm_trajectoryaware_prms_for_long_chainofthought_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/reasonfluxprm_trajectoryaware_prms_for_long_chainofthought_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReasonFlux-PRM: Trajectory-Aware PRMs for Long Chain-of-Thought Reasoning in LLMs
 
 **Conference**: NeurIPS 2025  
@@ -22,6 +25,7 @@ content_hash: d6aabbbf258671bf
 **Code**: [github.com/Gen-Verse/ReasonFlux](https://github.com/Gen-Verse/ReasonFlux)  
 **Area**: LLM Reasoning  
 **Keywords**: Process Reward Model, Trajectory-Aware, Data Selection, Reinforcement Learning, Test-Time Scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/reasonfluxprm_trajectoryaware_prms_for_long_chainofthought_r/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/reasonfluxprm_trajectoryaware_prms_for_long_chainofthought_r/)  
 
 ## TL;DR
 ReasonFlux-PRM identifies that existing PRMs fail to effectively evaluate the intermediate thinking trajectories of reasoning models, and proposes a trajectory-aware PRM that fuses step-level alignment, quality, and coherence scores with a trajectory-level template-guided reward. The approach consistently outperforms strong baselines including Qwen2.5-Math-PRM-72B across three settings: offline data selection (SFT +12.1%), online RL reward (+4.5%), and test-time Best-of-N scaling (+6.3%).

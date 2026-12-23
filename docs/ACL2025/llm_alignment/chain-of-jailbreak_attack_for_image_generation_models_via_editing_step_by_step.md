@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6309bb60bc724e53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Jailbreak Attack for Image Generation Models via Editing Step by Step
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 6309bb60bc724e53
 **Code**: [https://github.com/Jarviswang94/Chain-of-Jailbreak](https://github.com/Jarviswang94/Chain-of-Jailbreak)  
 **Area**: LLM Alignment/Safety  
 **Keywords**: Jailbreak Attack, Image Generation Safety, Step-by-Step Editing, Safety Guardrails, Think-Twice Defense  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step/](https://en.papernotes.org/ACL2025/llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step/)  
 
 ## TL;DR
 This paper proposes the Chain-of-Jailbreak (CoJ) attack, which decomposes a malicious query that cannot directly bypass safety guardrails into a sequence of multi-step editing sub-queries (delete-then-insert, insert-then-delete, change-then-change-back). CoJ achieves a 60%+ jailbreak success rate on GPT-4V/4o/Gemini. To counter this, the paper introduces the Think-Twice Prompting defense, which successfully intercepts over 95% of CoJ attacks.

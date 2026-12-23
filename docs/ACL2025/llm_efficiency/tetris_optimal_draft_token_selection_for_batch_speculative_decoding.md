@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f53376c26cd4ba71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/tetris_optimal_draft_token_selection_for_batch_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/tetris_optimal_draft_token_selection_for_batch_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tetris: Optimal Draft Token Selection for Batch Speculative Decoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.15197](https://arxiv.org/abs/2502.15197)  
 **Code**: [GitHub](https://github.com/ZhaoxuanWu/Tetris)  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative decoding, batch inference, throughput optimization, draft token selection, LLM inference acceleration
+**Keywords**: Speculative decoding, batch inference, throughput optimization, draft token selection, LLM inference acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/tetris_optimal_draft_token_selection_for_batch_speculative_decoding/](https://en.papernotes.org/ACL2025/llm_efficiency/tetris_optimal_draft_token_selection_for_batch_speculative_decoding/)  
 
 ## TL;DR
 

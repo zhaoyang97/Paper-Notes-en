@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 346b188d37a9fd1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdvDreamer Unveils: Are Vision-Language Models Truly Ready for Real-World 3D Variations?
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.03002](https://arxiv.org/abs/2412.03002)  
 **Code**: Not publicly available (includes MM3DTBench benchmark)  
 **Area**: AI Safety / Multimodal VLM / 3D Robustness
-**Keywords**: VLM robustness, adversarial 3D transformations, monocular pose manipulation, naturalness reward model, visual grounding
+**Keywords**: VLM robustness, adversarial 3D transformations, monocular pose manipulation, naturalness reward model, visual grounding  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/](https://en.papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/)  
 
 ## TL;DR
 This paper proposes AdvDreamer, a framework that generates physically reproducible adversarial 3D transformation (Adv-3DT) samples from single images via zero-shot monocular pose manipulation, a naturalness reward model, and an inverse semantic probability loss. The framework reveals that current VLMs—including GPT-4o—suffer performance drops of 50–80% under 3D variations, and establishes MM3DTBench, the first VQA benchmark for evaluating VLM robustness to 3D variations.

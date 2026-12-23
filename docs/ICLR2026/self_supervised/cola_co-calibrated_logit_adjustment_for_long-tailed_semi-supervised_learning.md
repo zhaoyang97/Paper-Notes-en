@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 387c663becbdad9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLA: Co-Calibrated Logit Adjustment for Long-Tailed Semi-Supervised Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pI9n8wAR80](https://openreview.net/forum?id=pI9n8wAR80)  
 **Code**: TBD  
 **Area**: Semi-supervised Learning / Long-tailed Recognition / Logit Adjustment  
-**Keywords**: Long-tailed Semi-supervised, Logit Adjustment, Effective Rank, Meta-learning, Pseudo-labeling
+**Keywords**: Long-tailed Semi-supervised, Logit Adjustment, Effective Rank, Meta-learning, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/](https://en.papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/)  
 
 ## TL;DR
 To address two weaknesses of Logit Adjustment in long-tailed semi-supervised learning—"over-suppression of head classes caused by frequency counting" and "the global adjustment intensity $\tau$ being a fixed hyperparameter decoupled from class-level adjustment"—CoLA introduces De-duplicated Distribution Estimation (DDDE) using effective rank and learns the optimal $\tau$ (LMC) via meta-learning on a proxy validation set mirroring the estimated distribution, achieving SOTA results across four long-tailed benchmarks.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 183ec35f67e60bfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaperMentor: A Human-Centered Multi-Agent Writing Tutor for AI Research Papers on Overleaf
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.08857](https://arxiv.org/abs/2606.08857)  
 **Code**: https://github.com/jiarui-liu/overleaf （AGPL-3.0; Demo: https://overleafmentor.ai.toronto.edu/）  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent, Writing Tutoring, Expert Skill Library, Overleaf, Inline Comments
+**Keywords**: Multi-Agent, Writing Tutoring, Expert Skill Library, Overleaf, Inline Comments  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/](https://en.papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/)  
 
 ## TL;DR
 PaperMentor codifies the writing experience of senior researchers into an "Expert Skill Library" and employs 12 agents with distinct divisions of labor to review LaTeX papers in parallel. It provides **actionable revision suggestions** via Overleaf's native inline annotations without ghostwriting for the user. In user studies, 90.6% of comments were judged as "actionable," with both validity and actionability significantly exceeding the GPT-5.2 baseline without the skill library.

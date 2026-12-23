@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 00ad6526decd34e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/) for clean math rendering, diagrams, and cross-venue search.
+
 # Catalog-Native LLM: Speaking Item-ID dialect with Less Entanglement for Recommendation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 00ad6526decd34e7
 **Code**: To be confirmed  
 **Area**: Recommendation Systems / LLM  
 **Keywords**: Recommendation Systems, Large Language Models, Mixture-of-Experts, item-ID, Knowledge Interference  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/](https://en.papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/)  
 
 ## TL;DR
 Addressing the issue where shoving item-IDs into an LLM causes collaborative signals and linguistic semantics to conflict, this paper proposes IDIOMoE: splitting the FFN of each pre-trained LLM block into a **text expert** and an **item expert**. Using static token-type gating to route tokens based on their type (item-id tokens go to the item expert, others to the text expert), the model decouples "collaborative filtering" and "semantic understanding" into different subnetworks. This achieves state-of-the-art recommendation performance on both public and industrial-scale datasets while maintaining the original LLM's linguistic capabilities.

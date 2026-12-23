@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 610385d4f4056978
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/) for clean math rendering, diagrams, and cross-venue search.
+
 # HWC-Loco: A Hierarchical Whole-Body Control Approach to Robust Humanoid Locomotion
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 610385d4f4056978
 **Code**: TBD  
 **Area**: Robotics / Embodied AI (Humanoid Locomotion)  
 **Keywords**: Humanoid Robot, Whole-Body Control, Robust Reinforcement Learning, ZMP Constraint, Hierarchical Policy, Sim2Real  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/](https://en.papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/)  
 
 ## TL;DR
 HWC-Loco reformulates humanoid locomotion control as a "robust optimization" problem, utilizing a high-level planner to dynamically switch between two low-level policies: "goal-tracking" and "safety-recovery." This ensures ZMP stability without sacrificing task performance, achieving SOTA results across various terrains, disturbances, and embodiments in both simulation and real-world hardware.

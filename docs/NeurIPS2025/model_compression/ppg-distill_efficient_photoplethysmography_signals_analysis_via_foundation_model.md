@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b5959516844469a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/ppg-distill_efficient_photoplethysmography_signals_analysis_via_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/ppg-distill_efficient_photoplethysmography_signals_analysis_via_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # PPG-Distill: Efficient Photoplethysmography Signals Analysis via Foundation Model Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19215](https://arxiv.org/abs/2509.19215)  
 **Code**: [GitHub](https://github.com/LingFengGold/PPG-Distill)  
 **Area**: Model Compression / Knowledge Distillation / Health Signal Processing
-**Keywords**: Knowledge Distillation, PPG Signals, Foundation Model Compression, Waveform Morphology Distillation, Rhythm Distillation
+**Keywords**: Knowledge Distillation, PPG Signals, Foundation Model Compression, Waveform Morphology Distillation, Rhythm Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/ppg-distill_efficient_photoplethysmography_signals_analysis_via_foundation_model/](https://en.papernotes.org/NeurIPS2025/model_compression/ppg-distill_efficient_photoplethysmography_signals_analysis_via_foundation_model/)  
 
 ## TL;DR
 

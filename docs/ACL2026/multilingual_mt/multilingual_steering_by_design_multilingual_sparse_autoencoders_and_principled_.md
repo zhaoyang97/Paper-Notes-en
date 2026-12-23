@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d3c88b6880e4dc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multilingual Steering by Design: Multilingual Sparse Autoencoders and Principled Layer Selection
 
 **Conference**: ACL2026  
 **arXiv**: [2605.23036](https://arxiv.org/abs/2605.23036)  
 **Code**: https://github.com/Yusser96/Multilingual-Steering-by-Design/  
 **Area**: Multilingual Control / Mechanistic Interpretability  
-**Keywords**: Multilingual SAE, activation steering, layer selection, language vectors, CrossSumm
+**Keywords**: Multilingual SAE, activation steering, layer selection, language vectors, CrossSumm  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/](https://en.papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/)  
 
 ## TL;DR
 This paper demonstrates that multilingual sparse autoencoders combined with layer selection at the intersection of "multilingual alignment and language separability" make SAE language steering more stable. This approach transforms the empirical layer selection problem in multilingual control into a predictable representation diagnostic problem.

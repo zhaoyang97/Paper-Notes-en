@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4b1c65c6e8218f74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/focus_dllms_know_how_to_tame_their_compute_bound/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/focus_dllms_know_how_to_tame_their_compute_bound/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOCUS: DLLMs Know How to Tame Their Compute Bound
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4b1c65c6e8218f74
 **Code**: https://github.com/sands-lab/FOCUS  
 **Area**: LLM Efficiency / Diffusion Language Model Inference / ML Systems  
 **Keywords**: Diffusion Language Models, Inference Acceleration, Token Eviction, Attention Importance, Throughput  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/focus_dllms_know_how_to_tame_their_compute_bound/](https://en.papernotes.org/ICML2026/llm_efficiency/focus_dllms_know_how_to_tame_their_compute_bound/)  
 
 ## TL;DR
 FOCUS finds that in Diffusion Large Language Models (DLLMs), only ~10% of tokens in a block are actually decoded per step, leaving 90% of the compute wasted. It reveals that the "incremental attention importance from the first two layers" highly predicts which tokens are decodable. Based on this, it designs a training-free inference system that evicts non-decodable tokens after Layer 1, allowing for larger effective batches. Compared to the production-grade engine LMDeploy, FOCUS achieves up to a 3.52× throughput increase under large batches with no loss (and even slight improvements) in generation quality.

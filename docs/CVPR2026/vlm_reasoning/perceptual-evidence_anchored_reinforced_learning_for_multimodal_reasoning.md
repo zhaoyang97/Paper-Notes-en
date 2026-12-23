@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f441a8cd58f9f6bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/perceptual-evidence_anchored_reinforced_learning_for_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/perceptual-evidence_anchored_reinforced_learning_for_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceptual-Evidence Anchored Reinforced Learning for Multimodal Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Perceptual-Evidence_Anchored_Reinforced_Learning_for_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://github.com/MiliLab/PEARL  
 **Area**: Multimodal VLM / LLM Reasoning / Reinforcement Learning  
-**Keywords**: RLVR, Vision-Language Model, Perception-Reasoning Synergy, Reward Hacking, Multimodal Reasoning
+**Keywords**: RLVR, Vision-Language Model, Perception-Reasoning Synergy, Reward Hacking, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/perceptual-evidence_anchored_reinforced_learning_for_multimodal_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/perceptual-evidence_anchored_reinforced_learning_for_multimodal_reasoning/)  
 
 ## TL;DR
 Addressing the defect in RLVR training for Vision-Language Models that "only verifies textual answers while allowing upstream visual perception errors to go unchecked," PEARL utilizes a "perception checklist" derived from the original problem to add a set of verifiable perception sub-questions to each reasoning task. It employs the perception reward as both a direct supervision signal and a "fidelity gate" to release reasoning updates, achieving an average improvement of approximately +9.7% over the baseline across 6 multimodal reasoning benchmarks including MathVerse.

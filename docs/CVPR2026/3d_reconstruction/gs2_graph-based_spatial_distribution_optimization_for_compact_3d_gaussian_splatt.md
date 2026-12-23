@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aa839906120ba04a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/gs2_graph-based_spatial_distribution_optimization_for_compact_3d_gaussian_splatt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/gs2_graph-based_spatial_distribution_optimization_for_compact_3d_gaussian_splatt/) for clean math rendering, diagrams, and cross-venue search.
+
 # GS²: Graph-based Spatial Distribution Optimization for Compact 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: aa839906120ba04a
 **Code**: https://github.com/BJTU-KD3D/GS-2  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Model Compression, Point Cloud Pruning, Graph Neural Networks, Spatial Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/gs2_graph-based_spatial_distribution_optimization_for_compact_3d_gaussian_splatt/](https://en.papernotes.org/CVPR2026/3d_reconstruction/gs2_graph-based_spatial_distribution_optimization_for_compact_3d_gaussian_splatt/)  
 
 ## TL;DR
 GS² addresses the problem of spatial distribution disruption and rendering artifacts caused by pruning in 3DGS. By employing a three-step pipeline consisting of ELBO adaptive densification termination, opacity-aware pruning, and graph-encoder-guided spatial redistribution, it reduces the number of Gaussian points to approximately 12.5% of the original 3DGS while achieving higher PSNR.

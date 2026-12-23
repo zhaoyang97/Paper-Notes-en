@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 60061b70ef164232
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frayed RoPE and Long Inputs: A Geometric Perspective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W8ZXfNaqku](https://openreview.net/forum?id=W8ZXfNaqku)  
 **Area**: LLM Efficiency  
-**Keywords**: RoPE, Long Context Extrapolation, Attention Sink, Geometric Analysis, Positional Encoding
+**Keywords**: RoPE, Long Context Extrapolation, Attention Sink, Geometric Analysis, Positional Encoding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/](https://en.papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/)  
 
 ## TL;DR
 This paper explains why RoPE models collapse beyond their training length through a unified geometric perspective: long inputs scatter and overlap the originally distinct key/query clusters, causing sink tokens (attention focal points) to fail. Based on this, the authors propose RoPE-ID, which applies high-frequency rotation to only half of the channels, enabling training-free extrapolation to longer contexts that matches or exceeds YaRN on RULER and LongBench.

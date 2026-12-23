@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dba01acfdc170677
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # CVA: Context-aware Video-text Alignment for Video Temporal Grounding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24934](https://arxiv.org/abs/2603.24934)  
 **Code**: [https://byeol3325.github.io/projects/CVA/](https://byeol3325.github.io/projects/CVA/)  
 **Area**: Video Understanding / Temporal Grounding  
-**Keywords**: Video Temporal Grounding, Data Augmentation, Contrastive Learning, Context Invariance, Video-Text Alignment
+**Keywords**: Video Temporal Grounding, Data Augmentation, Contrastive Learning, Context Invariance, Video-Text Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/](https://en.papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/)  
 
 ## TL;DR
 The Context-aware Video-text Alignment (CVA) framework is proposed, consisting of three synergistic components: Query-aware Context Diversification (QCD), Context-invariant Boundary Discrimination (CBD) loss, and Context-enhanced Transformer Encoder (CTE). It addresses false negatives and background correlation issues in video temporal grounding, achieving approximately a 5-point improvement in R1@0.7 on the QVHighlights dataset.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14da1e5598038ab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Step to Decouple Optimization in 3DGS
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 14da1e5598038ab5
 **Code**: [https://eliottdjay.github.io/adamwgs/](https://eliottdjay.github.io/adamwgs/)  
 **Area**: Optimization  
 **Keywords**: 3DGS, Optimizer, Adam, Weight Decay, Sparse Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/](https://en.papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/)  
 
 ## TL;DR
 The paper provides an in-depth analysis of overlooked optimization couplings in 3DGS, specifically update step coupling (implicit updates and momentum rescaling under invisible viewpoints) and gradient coupling (regularization and photometric loss coupling within Adam's momentum). By decoupling and reorganizing these components, the authors propose the AdamW-GS optimizer, which simultaneously improves reconstruction quality and reduces redundant primitives without requiring additional pruning operations.

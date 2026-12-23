@@ -12,12 +12,16 @@ tags:
 date: 2026-12-01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.30159](https://arxiv.org/abs/2605.30159)  
 **Area**: LLM Agent  
-**Keywords**: Long-Horizon LLM Agents, Memory Policy Optimization, Belief Entropy, Process Supervision, POMDP
+**Keywords**: Long-Horizon LLM Agents, Memory Policy Optimization, Belief Entropy, Process Supervision, POMDP  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents/)  
 
 ## TL;DR
 To tackle credit assignment issues and belief deviation caused by semantic noise accumulation in recursive memory summarization, this paper proposes Metacognitive Memory Policy Optimization (MMPO), introducing a self-supervised Belief Entropy signal as fine-grained intermediate supervision to stabilize reasoning across context lengths up to 3.5M tokens.

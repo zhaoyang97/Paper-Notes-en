@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28dec4746d66b289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/chain-of-thought_as_a_lens_evaluating_structured_reasoning_alignment_between_hum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/chain-of-thought_as_a_lens_evaluating_structured_reasoning_alignment_between_hum/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Thought as a Lens: Evaluating Structured Reasoning Alignment between Human Preferences and Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.06168](https://arxiv.org/abs/2511.06168)  
 **Code**: [https://github.com/boxuanwang28/CoT-Lens](https://github.com/boxuanwang28/CoT-Lens)  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought Alignment, Alignment Score, Semantic Entropy, Reasoning Quality, Structured Reasoning
+**Keywords**: Chain-of-Thought Alignment, Alignment Score, Semantic Entropy, Reasoning Quality, Structured Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/chain-of-thought_as_a_lens_evaluating_structured_reasoning_alignment_between_hum/](https://en.papernotes.org/ACL2026/llm_reasoning/chain-of-thought_as_a_lens_evaluating_structured_reasoning_alignment_between_hum/)  
 
 ## TL;DR
 

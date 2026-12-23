@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1d96339e551886b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/vineppo_refining_credit_assignment_in_rl_training_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/vineppo_refining_credit_assignment_in_rl_training_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # VinePPO: Refining Credit Assignment in RL Training of LLMs
 
 **Conference**: ICML2025  
 **arXiv**: [2410.01679](https://arxiv.org/abs/2410.01679)  
 **Code**: [McGill-NLP/VinePPO](https://github.com/McGill-NLP/VinePPO)  
 **Area**: Reinforcement Learning  
-**Keywords**: Credit Assignment, PPO, Monte Carlo, Value Estimation, RLVR, Mathematical Reasoning
+**Keywords**: Credit Assignment, PPO, Monte Carlo, Value Estimation, RLVR, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/vineppo_refining_credit_assignment_in_rl_training_of_llms/](https://en.papernotes.org/ICML2025/reinforcement_learning/vineppo_refining_credit_assignment_in_rl_training_of_llms/)  
 
 ## TL;DR
 

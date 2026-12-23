@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1a9879be604fa14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/) for clean math rendering, diagrams, and cross-venue search.
+
 # AceTone: Bridging Words and Colors for Conditional Image Grading
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00530](https://arxiv.org/abs/2604.00530)  
 **Code**: [https://github.com/martian422/AceTone](https://github.com/martian422/AceTone)  
 **Area**: Image Restoration  
-**Keywords**: Color grading, 3D-LUT, VQ-VAE tokenizer, VLM, GRPO reinforcement learning
+**Keywords**: Color grading, 3D-LUT, VQ-VAE tokenizer, VLM, GRPO reinforcement learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/](https://en.papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/)  
 
 ## TL;DR
 AceTone is proposed as the first unified framework supporting multimodal conditional color grading for both text and reference images. It compresses 3D-LUT into 64 discrete tokens via VQ-VAE, trains a VLM to predict LUT token sequences, and utilizes GRPO reinforcement learning to align color similarity and aesthetic preferences, achieving a 50% LPIPS improvement in style transfer and instruction-based grading.

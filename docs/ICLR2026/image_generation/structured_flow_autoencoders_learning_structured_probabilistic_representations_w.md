@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68f2301fcef51d98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Flow Autoencoders: Learning Structured Probabilistic Representations with Flow Matching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KYdfvF2SZN](https://openreview.net/forum?id=KYdfvF2SZN)  
 **Code**: https://github.com/edenx/StructuredFlowAutoencoder  
 **Area**: Generative Models / Structured Representation Learning  
-**Keywords**: Structured Flow Autoencoders, Flow Matching, Continuous Normalizing Flows, Probabilistic Graphical Models, Latent Variable Representation
+**Keywords**: Structured Flow Autoencoders, Flow Matching, Continuous Normalizing Flows, Probabilistic Graphical Models, Latent Variable Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/](https://en.papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/)  
 
 ## TL;DR
 This paper proposes Structured Flow Autoencoders, which integrate structured latent variables from probabilistic graphical models into conditional continuous normalizing flows. By employing Structured Conditional Flow Matching, it simultaneously learns high-fidelity generative distributions and interpretable posterior representations, achieving a superior balance between generative quality, sample diversity, and latent space structure compared to VAE / SVAE on image, RNA-seq, and sequential video data.

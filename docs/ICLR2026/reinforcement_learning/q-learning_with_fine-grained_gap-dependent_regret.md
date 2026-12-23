@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 097ff032847ae169
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-Learning with Fine-Grained Gap-Dependent Regret
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fE0RJto3Na](https://openreview.net/forum?id=fE0RJto3Na)  
 **Code**: Included in supplementary material (synthetic experiments)  
 **Area**: Reinforcement Learning / Theory / Regret Analysis  
-**Keywords**: model-free RL, gap-dependent regret, UCB-Hoeffding, multi-step bootstrap, tabular MDP
+**Keywords**: model-free RL, gap-dependent regret, UCB-Hoeffding, multi-step bootstrap, tabular MDP  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/)  
 
 ## TL;DR
 Focusing on model-free RL for episodic tabular MDPs, this paper proposes a fine-grained analysis framework that "separately counts visits for optimal and sub-optimal state-action pairs." It provides the first fine-grained gap-dependent regret upper bound involving individual gaps $\Delta_h(s,a)$ for UCB-Hoeffding and subsequently fixes two defects in the truncation and martingale difference conditions of AMB—the only prior non-UCB algorithm—introducing two improved versions: ULCB-Hoeffding and Refined AMB.

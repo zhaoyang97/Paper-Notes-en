@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c22d90799fc4c10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gogo: Group-wise Granularity-ordered Codec for Stable and Efficient Speech Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JbLmIoWwDC](https://openreview.net/forum?id=JbLmIoWwDC)  
 **Code**: Demo page https://happycolor.github.io/gogo (No open-source repository)  
 **Area**: Speech Generation / Speech Codec / Speech Language Models  
-**Keywords**: Speech codec, granularity-ordered quantization, two-stage TTS, adaptive token allocation, GRPO
+**Keywords**: Speech codec, granularity-ordered quantization, two-stage TTS, adaptive token allocation, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/](https://en.papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/)  
 
 ## TL;DR
 This paper proposes Gogo—a speech codec that packs several consecutive frames into "groups" and orders tokens within each group from "coarse to fine." Coarse tokens encode high-level semantics, while fine tokens gradually restore acoustic details. Building on this, the authors develop GogoSpeech, a two-stage speech language model (constructing the skeleton first, then adding details), and a GRPO-trained token allocator (dynamically allocating budgets based on group complexity). It achieves SOTA reconstruction quality at an ultra-low token rate of 47 Hz and demonstrates improved stability and efficiency in long-form zero-shot TTS.

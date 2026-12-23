@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: ccc179f8c0969edf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason Over Time: Timeline Self-Reflection for Temporal Reasoning
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: ccc179f8c0969edf
 **Code**: [https://github.com/amazon-science/TISER](https://github.com/amazon-science/TISER)  
 **Area**: Others  
 **Keywords**: Temporal reasoning, self-reflection, timeline construction, test-time scaling, synthetic data  
+**Web**: [https://en.papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/](https://en.papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/)  
 
 ## TL;DR
 The TISER framework is proposed to achieve test-time scaling for LLM temporal reasoning through a four-stage pipeline of "reasoning → timeline construction → self-reflection → answer generation." When combined with fine-tuning on synthetic reasoning trajectory data, this framework enables 7B open-source models to outperform GPT-4 on multiple temporal reasoning benchmarks and achieve SOTA results on tasks such as TGQA.

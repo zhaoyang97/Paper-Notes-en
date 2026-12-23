@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 352503c4d5d711bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/graph_learning/m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/graph_learning/m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3KG-RAG: Multi-hop Multimodal Knowledge Graph-enhanced Retrieval-Augmented Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.20136](https://arxiv.org/abs/2512.20136)  
 **Code**: [Project Page](https://kuai-lab.github.io/cvpr2026m3kgrag/)  
 **Area**: Graph Learning  
-**Keywords**: Multimodal Knowledge Graph, Retrieval-Augmented Generation, Audio-Visual Reasoning, Graph Pruning, Multi-hop Reasoning
+**Keywords**: Multimodal Knowledge Graph, Retrieval-Augmented Generation, Audio-Visual Reasoning, Graph Pruning, Multi-hop Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/graph_learning/m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/](https://en.papernotes.org/CVPR2026/graph_learning/m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/)  
 
 ## TL;DR
 

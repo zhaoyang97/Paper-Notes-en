@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 232f1c946b8c3a6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/hyper-icl_attention_calibration_with_hyperbolic_anchor_distillation_for_multimod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/hyper-icl_attention_calibration_with_hyperbolic_anchor_distillation_for_multimod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyper-ICL: Attention Calibration with Hyperbolic Anchor Distillation for Multimodal ICL
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29103](https://arxiv.org/abs/2605.29103)  
 **Code**: To be confirmed  
 **Area**: Multimodal / Vision-Language Models / In-Context Learning  
-**Keywords**: Multimodal ICL, Hyperbolic Embedding, Attention Calibration, Cross-modal Hierarchy
+**Keywords**: Multimodal ICL, Hyperbolic Embedding, Attention Calibration, Cross-modal Hierarchy  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/hyper-icl_attention_calibration_with_hyperbolic_anchor_distillation_for_multimod/](https://en.papernotes.org/ICML2026/multimodal_vlm/hyper-icl_attention_calibration_with_hyperbolic_anchor_distillation_for_multimod/)  
 
 ## TL;DR
 Hyper-ICL provides a structural prior for multimodal LVLM in-context learning by lifting **CLIP embeddings into hyperbolic space** to form structured "hyperspherical anchors," combined with **hierarchy-aware distillation attention**—consistently surpassing traditional demo selection strategies on tasks like VQA, Captioning, and Caption Editing.

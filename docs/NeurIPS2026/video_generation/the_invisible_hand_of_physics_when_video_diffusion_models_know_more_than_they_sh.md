@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 4c979d38c6422d1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 4c979d38c6422d1a
 **Paper**: [https://arxiv.org/abs/2606.05328](https://arxiv.org/abs/2606.05328)  
 **Code**: [https://github.com/parsa-esmati/video-diffusion-physics](https://github.com/parsa-esmati/video-diffusion-physics)  
 **Area**: Video Generation  
-**Keywords**: Video Diffusion Models, Intuitive Physics, Reverse Sampling Trajectories, Linear Probing, World Simulators
+**Keywords**: Video Diffusion Models, Intuitive Physics, Reverse Sampling Trajectories, Linear Probing, World Simulators  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/](https://en.papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/)  
 
 ## TL;DR
 After approximately inverting a given video, linear probes can read out physical plausibility and some initial motion parameters from frozen video diffusion transformers; WAN-1.3B reaches 81.27% per-video classification accuracy across IntPhys and InfLevel combined.

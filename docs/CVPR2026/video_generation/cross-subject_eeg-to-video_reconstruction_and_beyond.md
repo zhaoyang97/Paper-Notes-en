@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e278ece16d97f88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/cross-subject_eeg-to-video_reconstruction_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/cross-subject_eeg-to-video_reconstruction_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Subject EEG-to-Video Reconstruction and Beyond
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Cross-Subject_EEG-to-Video_Reconstruction_and_Beyond_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Brain Signal Decoding (EEG-to-Video)  
-**Keywords**: EEG-to-Video, Cross-Subject, Adversarial Domain Alignment, Brain Region Temporal Encoding, New Subject Generalization
+**Keywords**: EEG-to-Video, Cross-Subject, Adversarial Domain Alignment, Brain Region Temporal Encoding, New Subject Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/cross-subject_eeg-to-video_reconstruction_and_beyond/](https://en.papernotes.org/CVPR2026/video_generation/cross-subject_eeg-to-video_reconstruction_and_beyond/)  
 
 ## TL;DR
 To tackle the issue of cross-subject video reconstruction collapse caused by the inherent semantic inconsistency of EEG distributions across different subjects, this paper proposes SAM-Net. It extracts semantics using a Hybrid Region-Temporal (HRT) encoder modeling both brain regions and multi-scale temporal dynamics. It aligns all subjects into a unified representation space via Centered Subject-guided Progressive Adversarial (C-SA) training, which starts from a centralized subject and incrementally incorporates other subjects. An adversarial New2Source Mapper is then employed to map the EEG of unseen subjects to the distribution of known subjects. Finally, a keyframe-guided SparseCtrl generates coherent videos. SAM-Net outperforms EEG2Video and DynaMind in both cross-subject and unseen-subject scenarios on the SEED-DV dataset.

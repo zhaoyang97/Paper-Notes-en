@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7c45293c4b6848c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point-MoE: Large-Scale Multi-Dataset Training with Mixture-of-Experts for 3D Semantic Segmentation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=35HahPHrFG](https://openreview.net/forum?id=35HahPHrFG)  
 **Code**: [https://point-moe.cs.virginia.edu/](https://point-moe.cs.virginia.edu/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Semantic Segmentation, Mixture-of-Experts, Multi-dataset Joint Training, Zero-shot Generalization, Point Transformer
+**Keywords**: Point Cloud Semantic Segmentation, Mixture-of-Experts, Multi-dataset Joint Training, Zero-shot Generalization, Point Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/](https://en.papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/)  
 
 ## TL;DR
 This work integrates a sparsely activated Mixture-of-Experts (MoE) module into the attention output projection layer of Point Transformer V3 (PTv3). This allows a unified model to jointly train on heterogeneous indoor and outdoor point cloud datasets without relying on "dataset labels." By allowing routers to spontaneously select experts for tokens, the model achieves a semantic segmentation mIoU across 7 datasets (including zero-shot) that surpasses PPT (which requires dataset labels), while reducing inference FLOPs by 30.9%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1092781e1885e142
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/x-webagentbench_a_multilingual_interactive_web_benchmark_for_evaluating_global_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/x-webagentbench_a_multilingual_interactive_web_benchmark_for_evaluating_global_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-WebAgentBench: A Multilingual Interactive Web Benchmark for Evaluating Global Agentic System
 
 **Conference**: ACL 2025 Findings  
 **arXiv**: [2505.15372](https://arxiv.org/abs/2505.15372)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Multilingual Agents, Web Interaction Benchmark, Cross-Lingual Alignment, Global Evaluation, Planning and Interaction
+**Keywords**: Multilingual Agents, Web Interaction Benchmark, Cross-Lingual Alignment, Global Evaluation, Planning and Interaction  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/x-webagentbench_a_multilingual_interactive_web_benchmark_for_evaluating_global_a/](https://en.papernotes.org/ACL2025/multilingual_mt/x-webagentbench_a_multilingual_interactive_web_benchmark_for_evaluating_global_a/)  
 
 ## TL;DR
 

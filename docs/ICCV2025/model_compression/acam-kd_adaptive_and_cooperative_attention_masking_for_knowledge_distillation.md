@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 22958641b6984d8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/acam-kd_adaptive_and_cooperative_attention_masking_for_knowledge_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/acam-kd_adaptive_and_cooperative_attention_masking_for_knowledge_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACAM-KD: Adaptive and Cooperative Attention Masking for Knowledge Distillation
 
 **Conference**: ICCV 2025
 **Code**: Unavailable  
 **Area**: Autonomous Driving
-**Keywords**: Knowledge distillation, attention masking, cross-attention fusion, spatial-channel selection, object detection
+**Keywords**: Knowledge distillation, attention masking, cross-attention fusion, spatial-channel selection, object detection  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/acam-kd_adaptive_and_cooperative_attention_masking_for_knowledge_distillation/](https://en.papernotes.org/ICCV2025/model_compression/acam-kd_adaptive_and_cooperative_attention_masking_for_knowledge_distillation/)  
 
 ## TL;DR
 

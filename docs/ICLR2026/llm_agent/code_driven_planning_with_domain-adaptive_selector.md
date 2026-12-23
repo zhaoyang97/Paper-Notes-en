@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5402b5bdaf3e9b52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/) for clean math rendering, diagrams, and cross-venue search.
+
 # Code Driven Planning with Domain-Adaptive Selector
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yDbJHQlrbf](https://openreview.net/forum?id=yDbJHQlrbf)  
 **Code**: Supplementary materials provided with the paper (public repository TBD)  
 **Area**: LLM Agent / Sequential Decision Planning  
-**Keywords**: LLM Planning, Code-driven, Domain-Adaptive Selector, Mixture of Experts, Reinforcement Learning
+**Keywords**: LLM Planning, Code-driven, Domain-Adaptive Selector, Mixture of Experts, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/](https://en.papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/)  
 
 ## TL;DR
 CoPiC enables LLMs to generate multiple "high-level planning programs" at once (rather than requesting plans from the LLM step-by-step). These programs interact with the environment in a closed loop to produce candidate plans. A small model, the "Domain-Adaptive Selector" fine-tuned via RL, is then used to select the plan best aligned with long-term rewards. This approach achieves an average success rate improvement of 19.14% and an average token cost reduction of 79.39% across ALFWorld, NetHack, and StarCraft II unit production environments.

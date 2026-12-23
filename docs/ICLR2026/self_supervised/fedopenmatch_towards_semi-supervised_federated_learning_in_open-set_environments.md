@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7c1d909d3b46ee24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedOpenMatch: Towards Semi-Supervised Federated Learning in Open-Set Environments
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7c1d909d3b46ee24
 **Code**: TBD  
 **Area**: Semi-supervised Learning / Federated Learning / Open-set Recognition  
 **Keywords**: open-set, semi-supervised federated learning, OVA classifier, logit adjustment, pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/](https://en.papernotes.org/ICLR2026/self_supervised/fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/)  
 
 ## TL;DR
 This paper formally introduces the "Open-Set Semi-Supervised Federated Learning" (OSSFL) problem, where unlabeled data at clients contains unknown category samples outside the label space. It proposes FedOpenMatch, the first framework for this task, which employs a one-vs-all (OVA) outlier detector reinforced by "gradient stop + logit adjustment" combined with logit consistency regularization, improving open-set accuracy by up to 14.33% under heterogeneous federated data.

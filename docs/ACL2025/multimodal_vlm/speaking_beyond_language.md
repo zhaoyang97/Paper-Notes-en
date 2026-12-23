@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2a68951281cc902d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/speaking_beyond_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/speaking_beyond_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speaking Beyond Language: A Large-Scale Multimodal Dataset for Learning Nonverbal Cues from Video-Grounded Dialogues
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00958](https://arxiv.org/abs/2506.00958)  
 **Area**: Multimodal VLM  
 **Keywords**: Nonverbal communication, multimodal dialogue, facial expressions, body language, vector quantization  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/speaking_beyond_language/](https://en.papernotes.org/ACL2025/multimodal_vlm/speaking_beyond_language/)  
 
 ## TL;DR
 

@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: f36d9ff1563b4724
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.06756](https://arxiv.org/abs/2608.06756)  
 **OpenReview**: [https://openreview.net/forum?id=D2YgKYmfm4](https://openreview.net/forum?id=D2YgKYmfm4)  
 **Area**: Robotics  
-**Keywords**: Embodied Intelligence, Vision-Language Model, Execution-Centric Taxonomy, Reinforcement Learning, Model Merging & Distillation
+**Keywords**: Embodied Intelligence, Vision-Language Model, Execution-Centric Taxonomy, Reinforcement Learning, Model Merging & Distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/](https://en.papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/)  
 
 ## TL;DR
 Capek 0.5 introduces an execution-centric embodied vision-language model family that first trains four same-origin capability specialists (Spatial Reasoning, Temporal Understanding, Action Guidance, and State Verification) via GRPO with verifiable rewards and then consolidates them into a single autoregressive checkpoint using TIES weight merging followed by routed Multi-Teacher On-Policy Distillation (MOPD), improving 28/34 (35B-A3B) and 30/34 (2B) matched benchmarks while transferring to closed-loop EmbodiedBench and VIGIL execution.

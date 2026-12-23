@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: df988ed845012393
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/soft_task-aware_routing_of_experts_for_equivariant_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/soft_task-aware_routing_of_experts_for_equivariant_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Task-Aware Routing of Experts for Equivariant Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27222](https://arxiv.org/abs/2510.27222)  
 **Code**: [https://github.com/YonseiML/star](https://github.com/YonseiML/star)  
 **Area**: Self-Supervised Learning
-**Keywords**: equivariant representation, mixture of experts, self-supervised learning, redundant feature learning, routing
+**Keywords**: equivariant representation, mixture of experts, self-supervised learning, redundant feature learning, routing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/soft_task-aware_routing_of_experts_for_equivariant_representation_learning/](https://en.papernotes.org/NeurIPS2025/self_supervised/soft_task-aware_routing_of_experts_for_equivariant_representation_learning/)  
 
 ## TL;DR
 

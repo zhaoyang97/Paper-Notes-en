@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 858c5b6a3b8abedd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_restoration/exact_posterior_score_estimation_for_solving_linear_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_restoration/exact_posterior_score_estimation_for_solving_linear_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exact Posterior Score Estimation for Solving Linear Inverse Problems
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 858c5b6a3b8abedd
 **OpenReview**: [https://openreview.net/forum?id=7u8YcL4Z4P](https://openreview.net/forum?id=7u8YcL4Z4P)  
 **Code**: [https://github.com/oxml/eps](https://github.com/oxml/eps)  
 **Area**: Image Restoration  
-**Keywords**: linear inverse problems, posterior score estimation, diffusion models, anisotropic denoising, Bayesian inference
+**Keywords**: linear inverse problems, posterior score estimation, diffusion models, anisotropic denoising, Bayesian inference  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_restoration/exact_posterior_score_estimation_for_solving_linear_inverse_problems/](https://en.papernotes.org/NeurIPS2026/image_restoration/exact_posterior_score_estimation_for_solving_linear_inverse_problems/)  
 
 ## TL;DR
 This paper derives the closed-form exact posterior score for linear Gaussian inverse problems under general Gaussian interpolants, shows that posterior sampling reduces to anisotropic denoising at an operator-dependent shifted pivot, and proposes EPS, a denoising objective that preserves pretraining structure and achieves superior fidelity and perceptual quality without likelihood gradients or projections.

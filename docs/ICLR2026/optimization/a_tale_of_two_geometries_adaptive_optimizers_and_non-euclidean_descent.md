@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25730af04b01a48f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Tale of Two Geometries: Adaptive Optimizers and Non-Euclidean Descent
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iaoAKDRAJQ](https://openreview.net/forum?id=iaoAKDRAJQ)  
 **Code**: None (Pure theory paper)  
 **Area**: Optimization Theory  
-**Keywords**: Adaptive optimizers, Non-Euclidean geometry, Adaptive smoothness, Convergence analysis, Nesterov acceleration
+**Keywords**: Adaptive optimizers, Non-Euclidean geometry, Adaptive smoothness, Convergence analysis, Nesterov acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/](https://en.papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/)  
 
 ## TL;DR
 This paper characterizes the relationship between adaptive optimizers like Adam/Shampoo and Normalized Steepest Descent (NSD) methods like SignGD/Muon through the lens of "two geometries / two types of smoothness." Both classes exploit the non-Euclidean geometry of the loss function, but adaptive optimizers rely on a stronger "adaptive smoothness" $\Lambda_{\mathcal H}(f)$, whereas NSD depends on standard smoothness $L_{\|\cdot\|_{\mathcal H}}(f)$. The authors extend the analysis of adaptive smoothness from convex to non-convex settings and prove that this stronger assumption yields benefits unattainable under standard smoothness: a Nesterov acceleration rate of $\tilde O(T^{-2})$ and dimension-independent stochastic convergence rates.

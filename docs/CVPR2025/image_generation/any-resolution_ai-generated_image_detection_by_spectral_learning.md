@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd2875b59e2ec87d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPAI: Any-Resolution AI-Generated Image Detection by Spectral Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19417](https://arxiv.org/abs/2411.19417)  
 **Code**: [https://mever-team.github.io/spai](https://mever-team.github.io/spai)  
 **Area**: Image Generation  
-**Keywords**: Spectral Learning, Self-Supervised, Frequency Reconstruction, OOD Detection, Any-Resolution
+**Keywords**: Spectral Learning, Self-Supervised, Frequency Reconstruction, OOD Detection, Any-Resolution  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/](https://en.papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/)  
 
 ## TL;DR
 This work proposes SPAI, which models the frequency distribution of real images through Masked Spectral Learning. By introducing Spectral Reconstruction Similarity (SRS) and Spectral Context Attention (SCA), it detects AI-generated images as out-of-distribution (OOD) samples. SPAI achieves an average AUC of 91.0% across 13 generation models, an absolute improvement of 5.5% over the second-best method, while supporting detection of images with arbitrary resolutions.

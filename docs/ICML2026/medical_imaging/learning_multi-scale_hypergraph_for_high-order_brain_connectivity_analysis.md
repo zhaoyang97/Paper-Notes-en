@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e4064b1d7bb2eeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Multi-Scale Hypergraph for High-Order Brain Connectivity Analysis
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03310](https://arxiv.org/abs/2606.03310)  
 **Code**: None  
 **Area**: Medical Imaging / Brain Network Analysis  
-**Keywords**: Brain Network, Hypergraph Learning, Graph Wavelet, Neurodegenerative Disease, Multi-scale
+**Keywords**: Brain Network, Hypergraph Learning, Graph Wavelet, Neurodegenerative Disease, Multi-scale  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/](https://en.papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/)  
 
 ## TL;DR
 MuHL utilizes graph wavelets with learnable scales to decompose brain ROI features into multi-resolution representations. It dynamically generates soft hyperedges via a "node embedding × shared projection matrix" mechanism, achieving 93.2% Acc for multi-stage AD classification on ADNI and 76.8% Acc for PD classification on PPMI, while providing interpretable key ROIs and hypergraphs.

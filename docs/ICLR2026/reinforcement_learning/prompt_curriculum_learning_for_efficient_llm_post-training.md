@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de0c4a29c11df09a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt Curriculum Learning for Efficient LLM Post-Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zqOCacBD3P](https://openreview.net/forum?id=zqOCacBD3P)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / LLM Post-Training  
-**Keywords**: RLVR, Curriculum Learning, Value Model, Prompt Difficulty, Batch Size
+**Keywords**: RLVR, Curriculum Learning, Value Model, Prompt Difficulty, Batch Size  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/](https://en.papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/)  
 
 ## TL;DR
 This paper systematically investigates how "batch size" and "prompt difficulty" jointly affect convergence during the RL post-training of LLMs. It discovers the existence of an optimal batch size and identifies that medium-difficulty prompts (with a success rate of approximately 50%) are the most efficient. Based on these findings, the authors propose PCL, a lightweight algorithm that employs an online-learned value model to predict prompt difficulty in a single forward pass to filter for medium-difficulty prompts. On mathematical reasoning benchmarks, PCL either achieves state-of-the-art performance or significantly reduces training time, with prompt filtering being 12.1×–16.9× faster than rollout-based methods.

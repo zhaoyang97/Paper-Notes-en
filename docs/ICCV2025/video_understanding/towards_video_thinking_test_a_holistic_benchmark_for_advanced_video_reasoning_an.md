@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59f8c3fe5d2c2ebe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/towards_video_thinking_test_a_holistic_benchmark_for_advanced_video_reasoning_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/towards_video_thinking_test_a_holistic_benchmark_for_advanced_video_reasoning_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Video Thinking Test: A Holistic Benchmark for Advanced Video Reasoning and Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15028](https://arxiv.org/abs/2507.15028)  
 **Code**: [https://github.com/zhangyuanhan-ai/video-tt](https://github.com/zhangyuanhan-ai/video-tt)  
 **Area**: Video Understanding
-**Keywords**: Video Understanding Benchmark, Video LLM, Adversarial Robustness, Visual Complexity, Narrative Complexity
+**Keywords**: Video Understanding Benchmark, Video LLM, Adversarial Robustness, Visual Complexity, Narrative Complexity  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/towards_video_thinking_test_a_holistic_benchmark_for_advanced_video_reasoning_an/](https://en.papernotes.org/ICCV2025/video_understanding/towards_video_thinking_test_a_holistic_benchmark_for_advanced_video_reasoning_an/)  
 
 ## TL;DR
 

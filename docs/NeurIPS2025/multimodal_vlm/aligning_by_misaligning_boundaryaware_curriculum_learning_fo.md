@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4001379850f1c3bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning by Misaligning: Boundary-aware Curriculum Learning for Multimodal Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08399](https://arxiv.org/abs/2511.08399)  
 **Code**: Not released  
 **Area**: Multimodal VLM
-**Keywords**: multimodal alignment, contrastive learning, curriculum learning, hard negatives, boundary-aware sampling
+**Keywords**: multimodal alignment, contrastive learning, curriculum learning, hard negatives, boundary-aware sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/)  
 
 ## TL;DR
 This paper proposes BACL (Boundary-Aware Curriculum with Local Attention), which combines a learnable boundary-aware negative sampler (via easy-to-hard curriculum learning) with a contrastive local attention loss (for token-level mismatch localization). On LAION-400M, BACL yields a +32% R@1 improvement over CLIP and achieves state-of-the-art results on four large-scale benchmarks.

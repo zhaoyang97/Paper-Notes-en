@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3052feb3db3c58f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/reinforcement_learning/robofactory_exploring_embodied_agent_collaboration_with_compositional_constraint/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/reinforcement_learning/robofactory_exploring_embodied_agent_collaboration_with_compositional_constraint/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboFactory: Exploring Embodied Agent Collaboration with Compositional Constraints
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16408](https://arxiv.org/abs/2503.16408)  
 **Code**: None  
 **Area**: Reinforcement Learning / Embodied Intelligence
-**Keywords**: Multi-agent collaboration, embodied manipulation, compositional constraints, imitation learning, benchmark
+**Keywords**: Multi-agent collaboration, embodied manipulation, compositional constraints, imitation learning, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/reinforcement_learning/robofactory_exploring_embodied_agent_collaboration_with_compositional_constraint/](https://en.papernotes.org/ICCV2025/reinforcement_learning/robofactory_exploring_embodied_agent_collaboration_with_compositional_constraint/)  
 
 ## TL;DR
 

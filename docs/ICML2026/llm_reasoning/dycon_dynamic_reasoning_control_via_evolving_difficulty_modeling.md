@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90fe6c245b513bd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # DyCon: Dynamic Reasoning Control via Evolving Difficulty Modeling
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07108](https://arxiv.org/abs/2606.07108)  
 **Code**: https://github.com/yu-lin-li/DyCon  
 **Area**: LLM Reasoning / Efficient Inference  
-**Keywords**: Overthinking, Difficulty Modeling, Step-level Representation, Logit Intervention, Training-free
+**Keywords**: Overthinking, Difficulty Modeling, Step-level Representation, Logit Intervention, Training-free  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/](https://en.papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/)  
 
 ## TL;DR
 DyCon discovers that "problem difficulty" evolves dynamically during the reasoning process and is linearly encoded in the step-level hidden representations of Large Reasoning Models (LRMs). It employs a lightweight linear regressor to estimate step-wise difficulty online and adjusts the logits of "reflection-related tokens" in real-time. This allows simple problems to converge early while difficult ones continue exploring, significantly compressing redundant reasoning tokens without sacrificing accuracy—all via a training-free process that does not modify model parameters.

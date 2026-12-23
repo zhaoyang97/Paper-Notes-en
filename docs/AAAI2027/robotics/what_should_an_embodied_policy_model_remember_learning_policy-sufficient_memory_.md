@@ -12,6 +12,9 @@ tags:
 content_hash: b28b3402f654db94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/what_should_an_embodied_policy_model_remember_learning_policy-sufficient_memory_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/what_should_an_embodied_policy_model_remember_learning_policy-sufficient_memory_/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control
 
 **Conference**: AAAI 2027 (acceptance as reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: b28b3402f654db94
 **Code**: [https://github.com/VDIGPKU/PSM](https://github.com/VDIGPKU/PSM)  
 **Area**: Robotics  
 **Keywords**: bimanual manipulation, policy-sufficient memory, partial observability, imitation learning  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/what_should_an_embodied_policy_model_remember_learning_policy-sufficient_memory_/](https://en.papernotes.org/AAAI2027/robotics/what_should_an_embodied_policy_model_remember_learning_policy-sufficient_memory_/)  
 
 ## TL;DR
 

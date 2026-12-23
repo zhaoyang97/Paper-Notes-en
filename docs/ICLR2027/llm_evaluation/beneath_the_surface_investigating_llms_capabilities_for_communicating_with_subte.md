@@ -14,13 +14,17 @@ content_hash: b3106e7bded93614
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beneath the Surface: Investigating LLMs' Capabilities for Communicating with Subtext
 
 **Conference**: ICLR 2027  
 **arXiv**: [2604.05273](https://arxiv.org/abs/2604.05273)  
 **OpenReview**: [https://openreview.net/forum?id=ALEPcljEue](https://openreview.net/forum?id=ALEPcljEue)  
 **Area**: LLM Evaluation  
-**Keywords**: subtext, pragmatic reasoning, multi-agent communication, common ground, theory of mind
+**Keywords**: subtext, pragmatic reasoning, multi-agent communication, common ground, theory of mind  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/](https://en.papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/)  
 
 ## TL;DR
 This paper introduces four dynamic evaluation suites spanning multi-agent board games and allegorical storytelling to quantify LLMs' ability to generate and interpret subtext, showing that frontier models remain strongly biased toward literal communication, struggle to infer unstated common ground, and rarely succeed at censorship-evading allegorical writing.

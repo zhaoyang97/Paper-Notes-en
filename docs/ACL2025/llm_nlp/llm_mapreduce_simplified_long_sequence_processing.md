@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62f70e7603e07163
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_mapreduce_simplified_long_sequence_processing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_mapreduce_simplified_long_sequence_processing/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM×MapReduce: Simplified Long-Sequence Processing using Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.09342](https://arxiv.org/abs/2410.09342)  
 **Code**: [https://github.com/thunlp/LLMxMapReduce](https://github.com/thunlp/LLMxMapReduce)  
 **Area**: LLM/NLP  
-**Keywords**: Long-context processing, Divide-and-conquer strategy, MapReduce, Context extension, Training-free framework
+**Keywords**: Long-context processing, Divide-and-conquer strategy, MapReduce, Context extension, Training-free framework  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_mapreduce_simplified_long_sequence_processing/](https://en.papernotes.org/ACL2025/llm_nlp/llm_mapreduce_simplified_long_sequence_processing/)  
 
 ## TL;DR
 

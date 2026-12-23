@@ -14,6 +14,9 @@ tags:
   - "scalability evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=EaF7FneBfZ](https://openreview.net/forum?id=EaF7FneBfZ)  
 **Code**: [https://mls-bench.com](https://mls-bench.com)  
 **Area**: Others  
-**Keywords**: machine learning science, agent evaluation, algorithmic discovery, generalization assessment, scalability evaluation
+**Keywords**: machine learning science, agent evaluation, algorithmic discovery, generalization assessment, scalability evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/)  
 
 ## TL;DR
 Introduces MLS-Bench, an atomic benchmark spanning 140 tasks across 12 machine learning domains to evaluate whether AI agents can invent generalizable, scalable algorithms rather than just tune code, revealing substantial gaps in frontier models' scientific discovery and experimental judgment.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1021c3608b119e88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/) for clean math rendering, diagrams, and cross-venue search.
+
 # TiMem: Temporal-Hierarchical Memory Consolidation for Long-Horizon Conversational Agents
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2601.02845](https://arxiv.org/abs/2601.02845)  
 **Code**: https://github.com/TiMEM-AI/timem  
 **Area**: LLM Efficiency / Long-term Memory / Conversational Agents  
-**Keywords**: Temporal-Hierarchical Memory, Long-horizon Conversational Agents, Memory Compression, Adaptive Retrieval, Personalization
+**Keywords**: Temporal-Hierarchical Memory, Long-horizon Conversational Agents, Memory Compression, Adaptive Retrieval, Personalization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/](https://en.papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/)  
 
 ## TL;DR
 TiMem organizes long-range conversational memory into a five-layer Temporal Memory Tree with explicit temporal containment. By employing complexity-aware retrieval to dynamically balance fine-grained facts and high-level personas, it improves accuracy on LoCoMo and LongMemEval-S while significantly reducing recalled context length.

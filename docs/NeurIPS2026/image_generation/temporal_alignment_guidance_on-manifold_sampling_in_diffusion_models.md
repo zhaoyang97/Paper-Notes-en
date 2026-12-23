@@ -13,12 +13,16 @@ tags:
   - "Training-free Sampling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/temporal_alignment_guidance_on-manifold_sampling_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/temporal_alignment_guidance_on-manifold_sampling_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Alignment Guidance: On-manifold Sampling in Diffusion Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.11057](https://arxiv.org/abs/2510.11057)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Guided Generation, Off-manifold Phenomenon, Temporal Alignment Guidance, Training-free Sampling
+**Keywords**: Diffusion Models, Guided Generation, Off-manifold Phenomenon, Temporal Alignment Guidance, Training-free Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/temporal_alignment_guidance_on-manifold_sampling_in_diffusion_models/](https://en.papernotes.org/NeurIPS2026/image_generation/temporal_alignment_guidance_on-manifold_sampling_in_diffusion_models/)  
 
 ## TL;DR
 To tackle the off-manifold drift and severe fidelity degradation in diffusion models caused by external guidance and accelerated sampling, this paper proposes Temporal Alignment Guidance (TAG), which leverages a lightweight time predictor to evaluate Time-Linked Scores and actively pulls perturbed samples back to the target data manifold at every reverse step.

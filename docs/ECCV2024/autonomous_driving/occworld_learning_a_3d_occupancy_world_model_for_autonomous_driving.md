@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 22da02029f287db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # OccWorld: Learning a 3D Occupancy World Model for Autonomous Driving
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.16038](https://arxiv.org/abs/2311.16038)  
 **Code**: [https://github.com/wzzheng/OccWorld](https://github.com/wzzheng/OccWorld)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Occupancy, World Model, Autonomous Driving, 4D Forecasting, Trajectory Planning
+**Keywords**: 3D Occupancy, World Model, Autonomous Driving, 4D Forecasting, Trajectory Planning  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/](https://en.papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/)  
 
 ## TL;DR
 OccWorld proposes learning a world model in 3D occupancy space. It tokenizes 3D occupancy via VQ-VAE and predicts future scene evolution and ego-vehicle trajectories autoregressively using a GPT-style spatial-temporal generative Transformer, achieving competitive planning performance on nuScenes without requiring instance or HD map annotations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d6902e0ed1a30a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASH: Evading Black-Box AI-Generated Text Detectors via Style Humanization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.08564](https://arxiv.org/abs/2601.08564)  
 **Code**: [https://github.com/githigher/MASH](https://github.com/githigher/MASH)  
 **Area**: Image Generation/Text Detection Adversarial  
-**Keywords**: AI-generated text detection, black-box adversarial attack, style transfer, text humanization, DPO alignment
+**Keywords**: AI-generated text detection, black-box adversarial attack, style transfer, text humanization, DPO alignment  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/](https://en.papernotes.org/ACL2026/aigc_detection/mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/)  
 
 ## TL;DR
 

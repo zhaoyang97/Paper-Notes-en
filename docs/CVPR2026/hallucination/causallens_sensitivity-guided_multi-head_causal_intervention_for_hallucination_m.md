@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5b1e41f9e8ac3d7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/causallens_sensitivity-guided_multi-head_causal_intervention_for_hallucination_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/causallens_sensitivity-guided_multi-head_causal_intervention_for_hallucination_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausalLens: Sensitivity-Guided Multi-Head Causal Intervention for Hallucination Mitigation in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5b1e41f9e8ac3d7b
 **Code**: None  
 **Area**: Multimodal VLM / Hallucination Mitigation  
 **Keywords**: LVLM Hallucination, Causal Intervention, Attention Head Decomposition, Visual Sensitivity, Training-free Decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/causallens_sensitivity-guided_multi-head_causal_intervention_for_hallucination_m/](https://en.papernotes.org/CVPR2026/hallucination/causallens_sensitivity-guided_multi-head_causal_intervention_for_hallucination_m/)  
 
 ## TL;DR
 CausalLens decomposes each attention head of the decoder into three pathways—"visual, text, and system prompt"—and identifies heads that truly attend to the image using a visual sensitivity score. By amplifying visual contributions and applying projection alignment corrections in a single forward pass within the middle layers (L10–L20), it significantly reduces hallucinations in Large Vision-Language Models without retraining or multiple decoding iterations.

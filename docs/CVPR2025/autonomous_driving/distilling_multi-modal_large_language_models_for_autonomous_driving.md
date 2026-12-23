@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 211bafd0a280a1d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Multi-modal Large Language Models for Autonomous Driving
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09757](https://arxiv.org/abs/2501.09757)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-modal Large Language Models, Knowledge Distillation, End-to-End Autonomous Driving, Long-tail Scenarios, Visual Planner
+**Keywords**: Multi-modal Large Language Models, Knowledge Distillation, End-to-End Autonomous Driving, Long-tail Scenarios, Visual Planner  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/](https://en.papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/)  
 
 ## TL;DR
 This paper proposes the DiMA framework, which performs knowledge distillation between a Multi-modal Large Language Model (MLLM) and a visual end-to-end planner through joint training. It designs three surrogate tasks—masked reconstruction, future prediction, and scene editing—to enrich scene representations. During inference, the LLM can be discarded, utilizing only the visual planner. This achieves a 37% reduction in L2 trajectory error and an 80% reduction in collision rate on nuScenes.

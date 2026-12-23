@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0f0f8f56c3d114c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/amortized_active_generation_of_pareto_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/amortized_active_generation_of_pareto_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Amortized Active Generation of Pareto Sets
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21052](https://arxiv.org/abs/2510.21052)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: Multi-objective optimization, Pareto set, generative models, active learning, preference conditioning
+**Keywords**: Multi-objective optimization, Pareto set, generative models, active learning, preference conditioning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/amortized_active_generation_of_pareto_sets/](https://en.papernotes.org/NeurIPS2025/computational_biology/amortized_active_generation_of_pareto_sets/)  
 
 ## TL;DR
 This paper proposes the A-GPS framework, which learns a conditional generative model over the Pareto set to perform online discrete black-box multi-objective optimization. It employs a non-dominance class probability estimator (CPE) as an implicit substitute for explicit hypervolume computation in PHVI, and achieves amortized posterior preference conditioning via preference direction vectors (without retraining). The approach demonstrates superior sample efficiency on synthetic benchmarks and protein design tasks.

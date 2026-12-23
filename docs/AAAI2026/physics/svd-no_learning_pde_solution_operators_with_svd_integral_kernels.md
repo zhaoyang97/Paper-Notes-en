@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 954f66eadba5bf2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVD-NO: Learning PDE Solution Operators with SVD Integral Kernels
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10025](https://arxiv.org/abs/2511.10025)  
 **Code**: [GitHub](https://github.com/2noamk/SVDNO.git)  
 **Area**: Other
-**Keywords**: Neural Operators, Singular Value Decomposition, Partial Differential Equations, Integral Kernels, Low-Rank Approximation
+**Keywords**: Neural Operators, Singular Value Decomposition, Partial Differential Equations, Integral Kernels, Low-Rank Approximation  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/](https://en.papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/)  
 
 ## TL;DR
 

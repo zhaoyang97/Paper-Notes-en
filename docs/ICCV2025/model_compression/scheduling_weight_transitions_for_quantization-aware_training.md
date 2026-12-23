@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d592c0c30829eaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/scheduling_weight_transitions_for_quantization-aware_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/scheduling_weight_transitions_for_quantization-aware_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scheduling Weight Transitions for Quantization-Aware Training
 
 **Conference**: ICCV 2025
 **arXiv**: [2404.19248](https://arxiv.org/abs/2404.19248)  
 **Code**: [https://cvlab.yonsei.ac.kr/projects/TRS/](https://cvlab.yonsei.ac.kr/projects/TRS/)  
 **Area**: Model Compression
-**Keywords**: Quantization-aware training, transition rate scheduling, adaptive learning rate, network quantization, low-bit precision
+**Keywords**: Quantization-aware training, transition rate scheduling, adaptive learning rate, network quantization, low-bit precision  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/scheduling_weight_transitions_for_quantization-aware_training/](https://en.papernotes.org/ICCV2025/model_compression/scheduling_weight_transitions_for_quantization-aware_training/)  
 
 ## TL;DR
 

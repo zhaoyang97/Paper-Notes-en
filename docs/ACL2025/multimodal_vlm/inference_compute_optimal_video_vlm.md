@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 9b5366d2066ff216
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference Compute-Optimal Video Vision Language Models
 
 **Conference**: ACL 2025 (Long Paper)  
@@ -24,7 +27,8 @@ content_hash: 9b5366d2066ff216
 **Code**: [github/vvlm_inference_scaling](https://github.com/tt6746690/vvlm_inference_scaling)  
 **Area**: Multimodal VLM  
 **Keywords**: inference compute-optimal, video VLM, scaling laws, frame count, visual token count, model size, parametric modeling  
-**Authors**: Peiqi Wang (MIT), ShengYun Peng (Georgia Tech), Xuewen Zhang, Hanchao Yu, Yibo Yang, Fujun Liu, Qifan Wang (Meta), Lifu Huang (UC Davis)
+**Authors**: Peiqi Wang (MIT), ShengYun Peng (Georgia Tech), Xuewen Zhang, Hanchao Yu, Yibo Yang, Fujun Liu, Qifan Wang (Meta), Lifu Huang (UC Davis)  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/](https://en.papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c3082a6c1a4fa12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/safemap_robust_hd_map_construction_from_incomplete_observations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/safemap_robust_hd_map_construction_from_incomplete_observations/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeMap: Robust HD Map Construction from Incomplete Observations
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.00861](https://arxiv.org/abs/2507.00861)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: HD Map Construction, BEV Perception, Sensor Failure Robustness, View Reconstruction, knowledge distillation
+**Keywords**: HD Map Construction, BEV Perception, Sensor Failure Robustness, View Reconstruction, knowledge distillation  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/safemap_robust_hd_map_construction_from_incomplete_observations/](https://en.papernotes.org/ICML2025/autonomous_driving/safemap_robust_hd_map_construction_from_incomplete_observations/)  
 
 ## TL;DR
 

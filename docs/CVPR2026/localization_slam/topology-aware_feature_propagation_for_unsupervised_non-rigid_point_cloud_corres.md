@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6fd0e683c14d3241
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology-aware Feature Propagation for Unsupervised Non-rigid Point Cloud Correspondence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Topology-aware_Feature_Propagation_for_Unsupervised_Non-rigid_Point_Cloud_Correspondence_CVPR_2026_paper.html)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Non-rigid point cloud correspondence, unsupervised learning, shape topology, feature propagation, vector quantization codebook
+**Keywords**: Non-rigid point cloud correspondence, unsupervised learning, shape topology, feature propagation, vector quantization codebook  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/](https://en.papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/)  
 
 ## TL;DR
 Addressing the limitation in unsupervised non-rigid point cloud correspondence where "feature propagation based on spatial proximity connects physically disjoint parts," this paper proposes learning deformation-robust **shape topology**. It utilizes topology confidence weights and a Topology-aware Transformer within a "coarse-to-fine" pipeline to propagate features, supplemented by a vector quantization (VQ) codebook, achieving SOTA results across four benchmarks.

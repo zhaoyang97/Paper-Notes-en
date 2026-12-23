@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c744548959a5aa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/coarse-grained_boltzmann_generators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/coarse-grained_boltzmann_generators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coarse-Grained Boltzmann Generators
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4c744548959a5aa9
 **Code**: https://github.com/tummfm/cg-bg  
 **Area**: Scientific Computing / Molecular Simulation  
 **Keywords**: Boltzmann Generator, Coarse-grained modeling, Importance sampling, Potential of Mean Force (PMF), Normalizing Flows  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/coarse-grained_boltzmann_generators/](https://en.papernotes.org/ICML2026/image_generation/coarse-grained_boltzmann_generators/)  
 
 ## TL;DR
 The authors propose Coarse-Grained Boltzmann Generators (CG-BGs), which combine normalizing flow generative models with learned Potential of Mean Force (PMF) in coarse-grained coordinate space for importance sampling. This achieves asymptotically correct equilibrium sampling at a significantly lower computational cost compared to all-atom BGs.

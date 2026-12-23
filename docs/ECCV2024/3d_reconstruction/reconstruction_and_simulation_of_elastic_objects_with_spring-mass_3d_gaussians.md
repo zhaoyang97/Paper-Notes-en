@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac3e3a0b628558b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spring-Gaus: Reconstruction and Simulation of Elastic Objects with Spring-Mass 3D Gaussians
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.09434](https://arxiv.org/abs/2403.09434)  
 **Code**: [https://zlicheng.com/spring_gaus](https://zlicheng.com/spring_gaus)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussians, Elastic Objects, Spring-Mass Model, System Identification, Physical Simulation
+**Keywords**: 3D Gaussians, Elastic Objects, Spring-Mass Model, System Identification, Physical Simulation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/](https://en.papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)  
 
 ## TL;DR
 This paper proposes Spring-Gaus, which integrates a learnable 3D spring-mass model into 3D Gaussian Splatting to reconstruct the appearance, geometry, and physical dynamics parameters of elastic objects from multi-view videos, supporting future prediction and simulation under different conditions.

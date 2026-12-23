@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55efb0d421a3cca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/) for clean math rendering, diagrams, and cross-venue search.
+
 # BCWildfire: A Long-term Multi-factor Dataset and Deep Learning Benchmark for Boreal Wildfire Risk Prediction
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17597](https://arxiv.org/abs/2511.17597)  
 **Code**: [https://github.com/SynUW/BCWildfire](https://github.com/SynUW/BCWildfire)  
 **Area**: LLM Evaluation
-**Keywords**: Wildfire Risk Prediction, Time Series Forecasting, Multimodal Dataset, Deep Learning Benchmark, Boreal Forest
+**Keywords**: Wildfire Risk Prediction, Time Series Forecasting, Multimodal Dataset, Deep Learning Benchmark, Boreal Forest  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/](https://en.papernotes.org/AAAI2026/llm_evaluation/bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/)  
 
 ## TL;DR
 

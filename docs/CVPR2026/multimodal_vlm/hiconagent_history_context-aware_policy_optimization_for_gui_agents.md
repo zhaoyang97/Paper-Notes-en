@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b08088baea409a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hiconagent_history_context-aware_policy_optimization_for_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hiconagent_history_context-aware_policy_optimization_for_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiconAgent: History Context-aware Policy Optimization for GUI Agents
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.html)  
 **Code**: https://github.com/JiuTian-VL/HiconAgent  
 **Area**: Multimodal VLM / GUI Agent / Reinforcement Learning  
-**Keywords**: GUI Agent, History Context, Reinforcement Fine-tuning, GRPO, Visual History Compression
+**Keywords**: GUI Agent, History Context, Reinforcement Fine-tuning, GRPO, Visual History Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hiconagent_history_context-aware_policy_optimization_for_gui_agents/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hiconagent_history_context-aware_policy_optimization_for_gui_agents/)  
 
 ## TL;DR
 HiconAgent utilizes a History Context-aware Policy Optimization (HCPO) reinforcement fine-tuning framework to train GUI navigation agents. During the sampling phase, it dynamically varies history lengths to teach the model to use history "on demand." In the update phase, history screenshots are discarded while history action tokens are retained as anchors, with an all-history branch used for alignment distillation. The 3B model outperforms GUI-R1-7B on GUI-Odyssey with an +11.32% improvement in step success rate, while reducing FLOPs by 60% and increasing inference speed by 2.47×.

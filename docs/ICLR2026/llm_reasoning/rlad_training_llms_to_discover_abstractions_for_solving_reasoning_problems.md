@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: be6746666ff88c4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/rlad_training_llms_to_discover_abstractions_for_solving_reasoning_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/rlad_training_llms_to_discover_abstractions_for_solving_reasoning_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLAD: Training LLMs to Discover Abstractions for Solving Reasoning Problems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fvJPjCioeR](https://openreview.net/forum?id=fvJPjCioeR)  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning abstraction, Two-player RL, Test-time compute allocation, Exploration breadth, Mathematical reasoning
+**Keywords**: Reasoning abstraction, Two-player RL, Test-time compute allocation, Exploration breadth, Mathematical reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/rlad_training_llms_to_discover_abstractions_for_solving_reasoning_problems/](https://en.papernotes.org/ICLR2026/llm_reasoning/rlad_training_llms_to_discover_abstractions_for_solving_reasoning_problems/)  
 
 ## TL;DR
 This paper introduces "reasoning abstractions"—reusable segments of procedural or factual knowledge written in natural language—and designs RLAD, a two-player RL paradigm. By jointly training an "abstraction generator" and an "abstraction-conditional solution generator," the model learns to propose abstractions before solving problems. This approach achieves a 44% average improvement over pure long-chain-of-thought RL (DAPO) on AIME 2025.

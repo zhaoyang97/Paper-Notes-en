@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 045c81617601b8f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/) for clean math rendering, diagrams, and cross-venue search.
+
 # SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 045c81617601b8f8
 **OpenReview**: [https://openreview.net/forum?id=xxD8UZjGl8](https://openreview.net/forum?id=xxD8UZjGl8)  
 **Code**: [https://scbench.ai](https://scbench.ai)  
 **Area**: Code Intelligence  
-**Keywords**: coding agents, benchmark, software evolution, structural erosion, code verbosity
+**Keywords**: coding agents, benchmark, software evolution, structural erosion, code verbosity  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/](https://en.papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/)  
 
 ## TL;DR
 Introduces SlopCodeBench, an iterative benchmark of 36 problems across 196 checkpoints evaluating coding agents on evolving specifications, revealing severe structural erosion and verbosity accumulation across trajectories.

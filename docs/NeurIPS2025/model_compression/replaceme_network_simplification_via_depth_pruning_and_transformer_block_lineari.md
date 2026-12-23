@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 015fd543c33fecd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReplaceMe: Network Simplification via Depth Pruning and Transformer Block Linearization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.02819](https://arxiv.org/abs/2505.02819)  
 **Code**: [https://github.com/mts-ai/ReplaceMe](https://github.com/mts-ai/ReplaceMe)  
 **Area**: Model Compression
-**Keywords**: Depth Pruning, Transformer Linearization, Training-Free Compression, LLM Acceleration, Layer Selection
+**Keywords**: Depth Pruning, Transformer Linearization, Training-Free Compression, LLM Acceleration, Layer Selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/](https://en.papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/)  
 
 ## TL;DR
 ReplaceMe is a training-free depth pruning method that uses a small calibration dataset to estimate a linear transformation approximating groups of pruned Transformer blocks. This transformation is fused into adjacent layer weights without introducing additional parameters, achieving 25% pruning on LLaMA-2-7B while retaining approximately 90% of original performance.

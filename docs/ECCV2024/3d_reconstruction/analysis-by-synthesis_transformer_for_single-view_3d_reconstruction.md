@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8e0b2efcdc38c5b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analysis-by-Synthesis Transformer for Single-View 3D Reconstruction
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/DianJJ/AST](https://github.com/DianJJ/AST)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-view 3D reconstruction, analysis-by-synthesis paradigm, Transformer, mesh reconstruction, texture generation
+**Keywords**: Single-view 3D reconstruction, analysis-by-synthesis paradigm, Transformer, mesh reconstruction, texture generation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/](https://en.papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/)  
 
 ## TL;DR
 

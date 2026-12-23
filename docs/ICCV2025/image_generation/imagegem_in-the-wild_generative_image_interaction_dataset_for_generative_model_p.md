@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e3bb9e695ac4ef1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/imagegem_in-the-wild_generative_image_interaction_dataset_for_generative_model_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/imagegem_in-the-wild_generative_image_interaction_dataset_for_generative_model_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImageGem: In-the-wild Generative Image Interaction Dataset for Generative Model Personalization
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.18433](https://arxiv.org/abs/2510.18433)  
 **Code**: [Project Page](https://maps-research.github.io/imagegem-iccv2025/)  
 **Area**: Image Generation
-**Keywords**: Generative model personalization, user preference alignment, LoRA weight space, DiffusionDPO, recommender systems, diffusion models
+**Keywords**: Generative model personalization, user preference alignment, LoRA weight space, DiffusionDPO, recommender systems, diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/imagegem_in-the-wild_generative_image_interaction_dataset_for_generative_model_p/](https://en.papernotes.org/ICCV2025/image_generation/imagegem_in-the-wild_generative_image_interaction_dataset_for_generative_model_p/)  
 
 ## TL;DR
 

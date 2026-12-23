@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4532fea845c10bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # AbsTopK: Rethinking Sparse Autoencoders For Bidirectional Features
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4532fea845c10bc4
 **Code**: TBD  
 **Area**: Interpretability / Mechanistic Interpretability  
 **Keywords**: Sparse Autoencoders, Dictionary Learning, Proximal Gradient, Bidirectional Features, Activation Steering, LLM Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/](https://en.papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/)  
 
 ## TL;DR
 This paper derives SAEs using a unified framework of "unrolled proximal gradient descent for sparse coding," proving that ReLU, JumpReLU, and TopK are proximal operators for different sparse regularizers. It identifies that their shared non-negativity constraint splits bidirectional semantic concepts (e.g., male vs. female) into two redundant features. Consequently, the authors propose **AbsTopK SAE**, which removes the non-negativity constraint and selects the top $k$ activations by absolute value. This allows a single feature to encode opposite concepts using signs, outperforming TopK and JumpReLU in reconstruction, interpretability, and steering tasks, while rivaling or exceeding supervised Difference-in-Mean.

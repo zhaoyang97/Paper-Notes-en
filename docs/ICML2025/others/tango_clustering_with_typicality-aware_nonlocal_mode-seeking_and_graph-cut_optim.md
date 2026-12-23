@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b8b960baf4646fe8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # TANGO: Clustering with Typicality-Aware Nonlocal Mode-Seeking and Graph-Cut Optimization
 
 **Conference**: ICML2025  
 **arXiv**: [2408.10084](https://arxiv.org/abs/2408.10084)  
 **Code**: [GitHub](https://github.com/SWJTU-ML/TANGO_code)  
 **Area**: Clustering  
-**Keywords**: Density clustering, Mode seeking, Typicality, Graph-cut optimization, Spectral clustering
+**Keywords**: Density clustering, Mode seeking, Typicality, Graph-cut optimization, Spectral clustering  
+**Web**: [https://en.papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/](https://en.papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/)  
 
 ## TL;DR
 

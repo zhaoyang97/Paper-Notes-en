@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ad0c047c30209a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/creating_conlangs_to_probe_the_metalinguistic_grammatical_knowledge_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/creating_conlangs_to_probe_the_metalinguistic_grammatical_knowledge_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Creating ConLangs to Probe the Metalinguistic Grammatical Knowledge of LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.07591](https://arxiv.org/abs/2510.07591)  
 **Code**: [https://github.com/SakanaAI/IASC](https://github.com/SakanaAI/IASC)  
 **Area**: LLM (Other)  
-**Keywords**: Constructed Languages (ConLangs), Metalinguistic Knowledge, Morphosyntactic Transformation, LLM Probing, Linguistic Typology
+**Keywords**: Constructed Languages (ConLangs), Metalinguistic Knowledge, Morphosyntactic Transformation, LLM Probing, Linguistic Typology  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/creating_conlangs_to_probe_the_metalinguistic_grammatical_knowledge_of_llms/](https://en.papernotes.org/ACL2026/llm_nlp/creating_conlangs_to_probe_the_metalinguistic_grammatical_knowledge_of_llms/)  
 
 ## TL;DR
 

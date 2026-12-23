@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67179e7d99b304a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/mitra_mixed_synthetic_priors_for_enhancing_tabular_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/mitra_mixed_synthetic_priors_for_enhancing_tabular_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitra: Mixed Synthetic Priors for Enhancing Tabular Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21204](https://arxiv.org/abs/2510.21204)  
 **Code**: Available (HuggingFace: autogluon/mitra-classifier, autogluon/mitra-regressor)  
 **Area**: Self-Supervised Learning / Tabular Machine Learning
-**Keywords**: Tabular foundation models, synthetic priors, in-context learning, TabPFN, prior mixture
+**Keywords**: Tabular foundation models, synthetic priors, in-context learning, TabPFN, prior mixture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/mitra_mixed_synthetic_priors_for_enhancing_tabular_foundation_models/](https://en.papernotes.org/NeurIPS2025/self_supervised/mitra_mixed_synthetic_priors_for_enhancing_tabular_foundation_models/)  
 
 ## TL;DR
 

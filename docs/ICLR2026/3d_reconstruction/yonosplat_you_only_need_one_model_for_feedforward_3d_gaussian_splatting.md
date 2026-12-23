@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9df7d1f56cad5333
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # YoNoSplat: You Only Need One Model for Feedforward 3D Gaussian Splatting
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 9df7d1f56cad5333
 **Project Page**: [botaoye.github.io/yonosplat](https://botaoye.github.io/yonosplat/)  
 **Code**: TBD (No explicit repository link on the project page, ⚠️ subject to the original text)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feedforward 3DGS, Unposed Reconstruction, Mix-forcing Training, Scale Ambiguity, Intrinsic Prediction
+**Keywords**: Feedforward 3DGS, Unposed Reconstruction, Mix-forcing Training, Scale Ambiguity, Intrinsic Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/)  
 
 ## TL;DR
 YoNoSplat uses a feedforward model to directly predict per-view local 3D Gaussians, camera poses, and intrinsics from an arbitrary number of unposed and uncalibrated multi-view images, which are then aggregated into a global scene. By employing a "mix-forcing" training strategy, pairwise distance normalization, and Intrinsic Condition Embedding (ICE), it resolves pose-geometry entanglement and scale ambiguity. It achieves SOTA performance in both posed and unposed settings, reconstructing a scene from 100 images in 2.69 seconds.

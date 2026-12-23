@@ -11,13 +11,18 @@ tags:
 date: 2026-05-08
 content_hash: 79bcad492dfcb3bf
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/gradient_intrinsic_dimensionalityalignmentnarrowing_the_gap_between_low-rank_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/gradient_intrinsic_dimensionalityalignmentnarrowing_the_gap_between_low-rank_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Intrinsic Dimensionality Alignment: Bridging the Gap between LoRA and Full Fine-Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kObvnQ6pUx](https://openreview.net/forum?id=kObvnQ6pUx)  
 **Code**: None  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
-**Keywords**: LoRA, PEFT, Gradient Intrinsic Dimensionality, Effective Rank, Rank Alignment
+**Keywords**: LoRA, PEFT, Gradient Intrinsic Dimensionality, Effective Rank, Rank Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/gradient_intrinsic_dimensionalityalignmentnarrowing_the_gap_between_low-rank_ad/](https://en.papernotes.org/ICLR2026/model_compression/gradient_intrinsic_dimensionalityalignmentnarrowing_the_gap_between_low-rank_ad/)  
 
 ## TL;DR
 This paper identifies that the fundamental cause of the performance gap between LoRA and full fine-tuning (FFT) is that the dimension of LoRA's low-rank subspace is far smaller than the number of active update directions in FFT gradients (Gradient Intrinsic Dimensionality, or GID, differing by up to 100x). It proposes an entropy-based estimator to measure layer-wise GID and introduces RaLoRA / RaLoRA-Pro to align LoRA's effective rank with the GID without increasing parameter counts, consistently matching or even exceeding FFT performance on GLUE, GSM8K, HumanEval, MT-Bench, and image classification.

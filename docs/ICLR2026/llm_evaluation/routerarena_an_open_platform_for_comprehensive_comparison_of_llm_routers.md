@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a31f9af75462f0c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/) for clean math rendering, diagrams, and cross-venue search.
+
 # RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9HsaIi4ngF](https://openreview.net/forum?id=9HsaIi4ngF)  
 **Code**: https://routeworks.github.io/ (Platform Homepage)  
 **Area**: LLM Evaluation / LLM Routing / Benchmarks  
-**Keywords**: LLM Routers, Evaluation Benchmarks, Leaderboard, Accuracy-Cost Trade-off, Automated Evaluation
+**Keywords**: LLM Routers, Evaluation Benchmarks, Leaderboard, Accuracy-Cost Trade-off, Automated Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/](https://en.papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/)  
 
 ## TL;DR
 RouterArena is the first open evaluation platform for LLM routers. It utilizes the DDC library classification method to build a query dataset covering 9 major domains and 44 categories with approximately 8,400 difficulty-labeled entries. It features five-dimensional metrics—accuracy, cost, optimality, robustness, and latency—alongside an Arena Score that synthesizes accuracy and cost. Through an automated framework that refreshes leaderboards, it compares academic and commercial routers on a unified scale, revealing that no single router excels across all metrics and current methods generally struggle with "using small models when appropriate."

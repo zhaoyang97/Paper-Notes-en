@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d64484ed9de6f47c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spiking Transformer with Spatial-Temporal Attention
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.19764](https://arxiv.org/abs/2409.19764)  
 **Code**: None  
 **Area**: Spiking Neural Networks / Efficient Inference  
-**Keywords**: Spiking Transformer, Spatial-Temporal Attention, SNN, Energy-Efficient Inference, Surrogate Gradient
+**Keywords**: Spiking Transformer, Spatial-Temporal Attention, SNN, Energy-Efficient Inference, Surrogate Gradient  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/](https://en.papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/)  
 
 ## TL;DR
 Spatially-temporally decoupled attention is integrated into the Spiking Transformer architecture. By combining spatial-temporal decoupled attention designs with a spike-driven self-attention mechanism, the approach bridges the performance gap with ANNs while preserving the energy efficiency advantages of SNNs, achieving SOTA performance on multiple vision benchmarks.

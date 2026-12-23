@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0669bf64c8fa55d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/semanticvla_semantic-aligned_sparsification_and_enhancement_for_efficient_roboti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/semanticvla_semantic-aligned_sparsification_and_enhancement_for_efficient_roboti/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.10518](https://arxiv.org/abs/2511.10518)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: VLA models, visual sparsification, robotic manipulation, semantic alignment, efficient inference
+**Keywords**: VLA models, visual sparsification, robotic manipulation, semantic alignment, efficient inference  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/semanticvla_semantic-aligned_sparsification_and_enhancement_for_efficient_roboti/](https://en.papernotes.org/AAAI2026/robotics/semanticvla_semantic-aligned_sparsification_and_enhancement_for_efficient_roboti/)  
 
 ## TL;DR
 

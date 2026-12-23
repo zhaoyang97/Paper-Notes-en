@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fecd3120d7aa45a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT-Valve: Length-Compressible Chain-of-Thought Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.09601](https://arxiv.org/abs/2502.09601)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought Compression, Reasoning Length Control, LoRA, Parameter Space Direction, Test-Time Computational Efficiency
+**Keywords**: Chain-of-Thought Compression, Reasoning Length Control, LoRA, Parameter Space Direction, Test-Time Computational Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/](https://en.papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/)  
 
 ## TL;DR
 This paper proposes CoT-Valve, a method to elastically control the length of reasoning chains by identifying a "length-control direction" in the parameter space (implemented with LoRA). It requires only a single training run to generate reasoning paths of varying lengths, compressing the GSM8K reasoning chain on QwQ-32B-Preview from 741 to 225 tokens with only a 0.15% drop in accuracy (95.07% to 94.92%).

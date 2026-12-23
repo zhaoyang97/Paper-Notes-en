@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee478b56e8ff4478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparfels: Fast Reconstruction from Sparse Unposed Imagery
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.02178](https://arxiv.org/abs/2505.02178)  
 **Code**: [Available](https://shubhendu-jena.github.io/Sparfels-web/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view reconstruction, unposed reconstruction, 2D Gaussian splatting, MASt3R, color variance regularization
+**Keywords**: Sparse-view reconstruction, unposed reconstruction, 2D Gaussian splatting, MASt3R, color variance regularization  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/](https://en.papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/)  
 
 ## TL;DR
 

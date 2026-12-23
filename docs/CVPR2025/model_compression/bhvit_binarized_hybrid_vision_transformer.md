@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe0908273f4ea4dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/bhvit_binarized_hybrid_vision_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/bhvit_binarized_hybrid_vision_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # BHViT: Binarized Hybrid Vision Transformer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02394](https://arxiv.org/abs/2503.02394)  
 **Code**: [GitHub](https://github.com/IMRL/BHViT)  
 **Area**: Model Compression / Binarization  
-**Keywords**: Binarized Neural Networks, Vision Transformer, Hybrid Architecture, Quantization Decomposition, Weight Oscillations
+**Keywords**: Binarized Neural Networks, Vision Transformer, Hybrid Architecture, Quantization Decomposition, Weight Oscillations  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/bhvit_binarized_hybrid_vision_transformer/](https://en.papernotes.org/CVPR2025/model_compression/bhvit_binarized_hybrid_vision_transformer/)  
 
 ## TL;DR
 

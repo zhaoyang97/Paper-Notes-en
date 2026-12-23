@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3069d6f1044989df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample from What You See: Visuomotor Policy Learning via Diffusion Bridge with Observation-Embedded Stochastic Differential Equation
 
 **Conference**: ICML2026  
 **arXiv**: [2512.07212](https://arxiv.org/abs/2512.07212)  
 **Code**: https://jianghcsr.github.io/BridgePolicy_page/  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Diffusion Bridge, Visuomotor Policy, Imitation Learning, Modality Alignment, Stochastic Optimal Control
+**Keywords**: Diffusion Bridge, Visuomotor Policy, Imitation Learning, Modality Alignment, Stochastic Optimal Control  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/](https://en.papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/)  
 
 ## TL;DR
 BridgePolicy reformulates the diffusion policy paradigm—moving from "observation as a condition with sampling starting from random noise" to using a diffusion bridge that embeds observations directly into the endpoint of the forward SDE. This allows action sampling to originate from an "information-rich observation prior." By utilizing a semantic aligner to compress heterogeneous observations into an isomorphic representation with actions, the method consistently outperforms existing generative policies across 52 simulation tasks and 5 real-robot tasks.

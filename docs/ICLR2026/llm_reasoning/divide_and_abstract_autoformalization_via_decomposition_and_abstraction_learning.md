@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0ee52b73748d81b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide and Abstract: Autoformalization via Decomposition and Abstraction Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NjgaeXNit3](https://openreview.net/forum?id=NjgaeXNit3)  
 **Code**: https://github.com/marcusm117/DNA  
 **Area**: LLM Reasoning / Autoformalization / Neuro-symbolic  
-**Keywords**: Autoformalization, Abstraction learning, Hierarchical decomposition, Zero-shot, Theorem proving
+**Keywords**: Autoformalization, Abstraction learning, Hierarchical decomposition, Zero-shot, Theorem proving  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/](https://en.papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/)  
 
 ## TL;DR
 DNA is a training-free autoformalization framework that first extracts common mathematical concepts from the entire corpus and formalizes them into reusable abstractions to extend the target formal language. It then hierarchically decomposes each new proposition into "quantifier + premise + conclusion" clauses for step-by-step translation and recombination. It achieves a success rate improvement of up to 8.60× over baselines on LeanEuclidPlus and ProofNet-Hard.

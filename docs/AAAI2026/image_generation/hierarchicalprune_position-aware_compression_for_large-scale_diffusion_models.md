@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a0c8973105d5b2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HierarchicalPrune: Position-Aware Compression for Large-Scale Diffusion Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04663](https://arxiv.org/abs/2508.04663)  
 **Code**: None  
 **Area**: Image Generation / Model Compression
-**Keywords**: Diffusion Model Compression, Pruning, Knowledge Distillation, MMDiT, Quantisation
+**Keywords**: Diffusion Model Compression, Pruning, Knowledge Distillation, MMDiT, Quantisation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/](https://en.papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/)  
 
 ## TL;DR
 This paper proposes HierarchicalPrune, which exploits the hierarchical functional differences among blocks in MMDiT-based diffusion models—early blocks establish semantic structure while late blocks refine texture details—and combines three techniques: Hierarchical Position Pruning (HPP), Positional Weight Preservation (PWP), and Sensitivity-Guided Distillation (SGDistill), together with INT4 quantisation. Applied to SD3.5 Large Turbo (8B), the method compresses the model from 15.8 GB to 3.24 GB (79.5% memory reduction) with only a 4.8% degradation in image quality.

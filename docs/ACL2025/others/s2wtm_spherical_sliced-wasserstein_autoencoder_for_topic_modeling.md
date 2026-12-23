@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: aa03109637ec362a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/s2wtm_spherical_sliced-wasserstein_autoencoder_for_topic_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/s2wtm_spherical_sliced-wasserstein_autoencoder_for_topic_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2WTM: Spherical Sliced-Wasserstein Autoencoder for Topic Modeling
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: aa03109637ec362a
 **Code**: Yes ([https://github.com/AdhyaSuman/S2WTM](https://github.com/AdhyaSuman/S2WTM))  
 **Area**: Others  
 **Keywords**: Topic modeling, Spherical latent space, Wasserstein distance, Posterior collapse, von Mises-Fisher distribution  
+**Web**: [https://en.papernotes.org/ACL2025/others/s2wtm_spherical_sliced-wasserstein_autoencoder_for_topic_modeling/](https://en.papernotes.org/ACL2025/others/s2wtm_spherical_sliced-wasserstein_autoencoder_for_topic_modeling/)  
 
 ## TL;DR
 

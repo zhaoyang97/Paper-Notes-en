@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b23103031b14e40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/bidirectional_predictive_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/bidirectional_predictive_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Predictive Coding
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HbRihpurRr](https://openreview.net/forum?id=HbRihpurRr)  
 **Code**: To be confirmed  
 **Area**: Self-supervised / Representation Learning (Brain-inspired Computing)  
-**Keywords**: Predictive Coding, Generative-Discriminative Unification, Energy Function, Local Hebbian Learning, Brain-inspired Visual Inference
+**Keywords**: Predictive Coding, Generative-Discriminative Unification, Energy Function, Local Hebbian Learning, Brain-inspired Visual Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/bidirectional_predictive_coding/](https://en.papernotes.org/ICLR2026/self_supervised/bidirectional_predictive_coding/)  
 
 ## TL;DR
 This paper proposes bidirectional Predictive Coding (bPC), which employs a single energy function to accommodate both "top-down generative" and "bottom-up discriminative" inference. This allows the same biologically plausible local circuit to perform accurate classification like discPC and generation/reconstruction like genPC, outperforming existing unidirectional or hybrid PC models in brain-inspired tasks such as cross-modal association and occlusion completion.

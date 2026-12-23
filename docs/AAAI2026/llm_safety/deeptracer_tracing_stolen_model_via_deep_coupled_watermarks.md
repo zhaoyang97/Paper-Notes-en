@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c259d90743282f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepTracer: Tracing Stolen Model via Deep Coupled Watermarks
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.08985](https://arxiv.org/abs/2511.08985)  
 **Code**: [GitHub](https://github.com/yangyunfei16/DeepTracer)  
 **Area**: Safety  
-**Keywords**: Model Watermarking, Model Stealing, Deep Coupled Watermarks, Black-Box Verification, Intellectual Property Protection
+**Keywords**: Model Watermarking, Model Stealing, Deep Coupled Watermarks, Black-Box Verification, Intellectual Property Protection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/](https://en.papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/)  
 
 ## TL;DR
 

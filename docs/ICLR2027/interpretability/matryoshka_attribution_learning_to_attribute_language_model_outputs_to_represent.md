@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: c9619a9656c51e5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matryoshka attribution: Learning to attribute language model outputs to representations and weights
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: c9619a9656c51e5c
 **OpenReview**: [https://openreview.net/forum?id=qJYdZFEdWI](https://openreview.net/forum?id=qJYdZFEdWI)  
 **Code**: [https://github.com/aryamanarora/matryoshka-attribution](https://github.com/aryamanarora/matryoshka-attribution)  
 **Area**: Interpretability  
-**Keywords**: Mechanistic Interpretability, Attribution Methods, Circuit Localization, Mask Learning, Parameter Attribution
+**Keywords**: Mechanistic Interpretability, Attribution Methods, Circuit Localization, Mask Learning, Parameter Attribution  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/](https://en.papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/)  
 
 ## TL;DR
 This paper introduces Matryoshka Attribution (MAttr), a mask-learning method that jointly optimizes nested component rankings across all sparsities using randomized budgets $k$ and a differentiable sigmoid top-$k$ soft interchange intervention, achieving rank 1 on the official MIB leaderboard (5.6 vs. 1.95) and localizing refusal in Llama-3.1-8B-Instruct to just 1% of fine-tuned weight changes via GRPO.

@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 303fd505b951efa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/information_retrieval/fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/information_retrieval/fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedRAG: A Framework for Fine-Tuning Retrieval-Augmented Generation Systems
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.09200](https://arxiv.org/abs/2506.09200)  
 **Area**: Information Retrieval  
+**Web**: [https://en.papernotes.org/ICML2025/information_retrieval/fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/](https://en.papernotes.org/ICML2025/information_retrieval/fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/)  
 
 ## TL;DR
 

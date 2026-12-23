@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 06bddfb48e4d93a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Thousand Words Paint a Picture: Multimodal Goal Tracking for Grounded Social Intelligence
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Multimodal Goal Tracking, Social Intelligence, Vision-Language Understanding, Dialogue System, Intent Reasoning
+**Keywords**: Multimodal Goal Tracking, Social Intelligence, Vision-Language Understanding, Dialogue System, Intent Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/](https://en.papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/)  
 
 ## TL;DR
 This paper proposes a multimodal goal tracking framework that reasons about the implicit goals of participants in social situations by integrating visual and linguistic cues, thereby enhancing the model's understanding of social contexts (i.e., "grounded social intelligence").

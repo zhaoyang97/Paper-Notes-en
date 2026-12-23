@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 08ab1410678be5d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imitation Learning as Return Distribution Matching
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 08ab1410678be5d9
 **Code**: https://github.com/filippolazzati/risk-IL  
 **Area**: Reinforcement Learning / Imitation Learning / Risk-Sensitive RL  
 **Keywords**: Risk-sensitive imitation learning, return distribution matching, Wasserstein distance, non-Markovian policies, sample complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/](https://en.papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/)  
 
 ## TL;DR
 

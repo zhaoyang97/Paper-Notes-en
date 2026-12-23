@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53bea080fec1647b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffWind: Physics-Informed Differentiable Modeling of Wind-Driven Object Dynamics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.09668](https://arxiv.org/abs/2603.09668)  
 **Code**: None (Project page mentioned in paper)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: physics-informed, differentiable simulation, wind modeling, 3D Gaussian Splatting, Material Point Method
+**Keywords**: physics-informed, differentiable simulation, wind modeling, 3D Gaussian Splatting, Material Point Method  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/](https://en.papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/)  
 
 ## TL;DR
 Ours proposes DiffWind, a physics-constrained differentiable framework that jointly reconstructs wind fields and object motion from videos by modeling wind as a grid-based physics field, representing objects as 3D Gaussian Splatting (3DGS) particle systems, and utilizing the Material Point Method (MPM) for wind-object interaction. By incorporating the Lattice Boltzmann Method (LBM) as a physical constraint, the framework supports forward simulation under novel wind conditions and wind retargeting, significantly outperforming existing dynamic scene modeling methods on the self-built WD-Objects dataset.

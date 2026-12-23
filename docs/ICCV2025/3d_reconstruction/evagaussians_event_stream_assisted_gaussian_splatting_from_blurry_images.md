@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cff4b861add5b6c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/evagaussians_event_stream_assisted_gaussian_splatting_from_blurry_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/evagaussians_event_stream_assisted_gaussian_splatting_from_blurry_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvaGaussians: Event Stream Assisted Gaussian Splatting from Blurry Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2405.20224](https://arxiv.org/abs/2405.20224)  
 **Code**: Available (project page released)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Event Camera, Motion Deblurring, Novel View Synthesis, Bundle Adjustment
+**Keywords**: 3D Gaussian Splatting, Event Camera, Motion Deblurring, Novel View Synthesis, Bundle Adjustment  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/evagaussians_event_stream_assisted_gaussian_splatting_from_blurry_images/](https://en.papernotes.org/ICCV2025/3d_reconstruction/evagaussians_event_stream_assisted_gaussian_splatting_from_blurry_images/)  
 
 ## TL;DR
 

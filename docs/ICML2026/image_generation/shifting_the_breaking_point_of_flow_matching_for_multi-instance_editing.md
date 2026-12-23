@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 998eb622060525ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shifting the Breaking Point of Flow Matching for Multi-Instance Editing
 
 **Conference**: ICML2026  
 **arXiv**: [2602.08749](https://arxiv.org/abs/2602.08749)  
 **Code**: https://github.com/Blowing-Up-Groundhogs/IDAttn  
 **Area**: Image Generation / Image Editing / Flow Matching / Multi-Instance Editing  
-**Keywords**: Flow Matching, MMDiT, Multi-Instance Editing, Attention Disentanglement, Infographic Text Editing
+**Keywords**: Flow Matching, MMDiT, Multi-Instance Editing, Attention Disentanglement, Infographic Text Editing  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/](https://en.papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/)  
 
 ## TL;DR
 To address the persistent issue of "attribute leakage" during simultaneous multi-instance editing in MMDiT-based models (e.g., FLUX.1 Kontext) utilizing Rectified Flow Matching, this paper proposes Instance-Disentangled Attention (IDAttn). By applying structured masks to joint attention, each editing instruction is bound to its corresponding bounding box. Combined with a hierarchical disentanglement/harmonization schedule and efficient independent multi-prompt encoding, the method enables $N$ non-interfering edits in a single forward pass. It significantly outperforms multi-turn and concatenation baselines on the newly proposed Infographic text editing benchmark.

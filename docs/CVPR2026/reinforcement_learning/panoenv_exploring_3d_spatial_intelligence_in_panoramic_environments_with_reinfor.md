@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19a55eb026b5c2f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/panoenv_exploring_3d_spatial_intelligence_in_panoramic_environments_with_reinfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/panoenv_exploring_3d_spatial_intelligence_in_panoramic_environments_with_reinfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanoEnv: Exploring 3D Spatial Intelligence in Panoramic Environments with Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_PanoEnv_Exploring_3D_Spatial_Intelligence_in_Panoramic_Environments_with_Reinforcement_CVPR_2026_paper.html)  
 **Code**: https://github.com/7zk1014/PanoEnv (Available)  
 **Area**: Reinforcement Learning / Multi-modal VLM / Panoramic 3D Spatial Reasoning  
-**Keywords**: 360° Panorama, ERP, Spatial Intelligence, GRPO, Curriculum Learning
+**Keywords**: 360° Panorama, ERP, Spatial Intelligence, GRPO, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/panoenv_exploring_3d_spatial_intelligence_in_panoramic_environments_with_reinfor/](https://en.papernotes.org/CVPR2026/reinforcement_learning/panoenv_exploring_3d_spatial_intelligence_in_panoramic_environments_with_reinfor/)  
 
 ## TL;DR
 To address the near-collapse of VLM 3D spatial reasoning on 360° Equirectangular Projection (ERP) panoramas, this work constructs the PanoEnv-QA benchmark with 14.8K questions across five geometrically aligned categories. By employing GRPO post-training with "task-routed ground-truth rewards" and a "two-stage curriculum," the total accuracy of a 7B model is improved from 49.34% to 52.93%, and open-ended question accuracy rises from 6.39% to 14.83%, surpassing 32B models.

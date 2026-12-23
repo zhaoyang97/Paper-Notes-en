@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d07df129c6959081
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEAP: Layer-wise Exit-Aware Pretraining for Efficient Transformer Inference
 
 **Conference**: ACL 2026 (Industry Track · Emerging)  
 **arXiv**: [2605.01058](https://arxiv.org/abs/2605.01058)  
 **Code**: TBD  
 **Area**: Model Compression / Early Exit / Knowledge Distillation / Sentence Embeddings  
-**Keywords**: Early Exit, Layer-wise Distillation, MiniLM, Sentence Embeddings, Inference Acceleration
+**Keywords**: Early Exit, Layer-wise Distillation, MiniLM, Sentence Embeddings, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/](https://en.papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/)  
 
 ## TL;DR
 The authors theoretically and empirically demonstrate that "layer-wise alignment distillation" and "convergence-based early exit" are **systemically incompatible** under standard deployment—distilled models utilize every layer efficiently, leaving no redundancy for early exit. They propose LEAP, a zero-additional-parameter auxiliary training objective that forces intermediate layers to approximate the final layer representation early. LEAP achieves a .61× measured wall-clock speedup on MiniLM-L12 (with batch=1, 91.9% of samples exit at L7).

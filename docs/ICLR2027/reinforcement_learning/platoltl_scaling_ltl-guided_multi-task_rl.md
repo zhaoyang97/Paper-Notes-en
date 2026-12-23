@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 7b753b41d1bb21b7
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlatoLTL: Scaling LTL-Guided Multi-Task RL
 
 **Conference**: ICLR 2027  
 **arXiv**: [2601.22891](https://arxiv.org/abs/2601.22891)  
 **OpenReview**: [https://openreview.net/forum?id=9TMSyfAu2T](https://openreview.net/forum?id=9TMSyfAu2T)  
 **Area**: Reinforcement Learning  
-**Keywords**: Linear Temporal Logic, Multi-Task RL, Potential-Based Reward Shaping, Parameterized Predicates, Robotic Control
+**Keywords**: Linear Temporal Logic, Multi-Task RL, Potential-Based Reward Shaping, Parameterized Predicates, Robotic Control  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/](https://en.papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/)  
 
 ## TL;DR
 PlatoLTL is a backbone-agnostic framework that equips LTL-guided multi-task RL methods with per-predicate parameter embeddings and unbiased, persistence-gated potential-based reward shaping (P2BRS), scaling zero-shot LTL policies to high-dimensional robotics tasks and raising Franka manipulation success rates from near zero to 75.7%–97.1%.

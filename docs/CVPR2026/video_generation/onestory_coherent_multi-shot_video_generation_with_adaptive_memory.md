@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f94affbf5168cc03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/onestory_coherent_multi-shot_video_generation_with_adaptive_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/onestory_coherent_multi-shot_video_generation_with_adaptive_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneStory: Coherent Multi-Shot Video Generation with Adaptive Memory
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_OneStory_Coherent_Multi-Shot_Video_Generation_with_Adaptive_Memory_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Multi-shot video generation, Autoregressive generation, Adaptive memory, Frame selection, I2V
+**Keywords**: Multi-shot video generation, Autoregressive generation, Adaptive memory, Frame selection, I2V  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/onestory_coherent_multi-shot_video_generation_with_adaptive_memory/](https://en.papernotes.org/CVPR2026/video_generation/onestory_coherent_multi-shot_video_generation_with_adaptive_memory/)  
 
 ## TL;DR
 OneStory reformulates Multi-Shot video generation (MSV) as a "shot-by-shot autoregressive next-shot generation" task. It employs a **Frame Selection module** to select semantically relevant frames from the entire historical shot sequence and an **Adaptive Conditioner** to compress these non-contiguous frames into compact context tokens based on importance. These tokens are directly fed into the DiT, maintaining character/environment consistency and complex plot following in minute-long, ten-shot narratives. SOTA results are achieved in both T2MSV and I2MSV settings.

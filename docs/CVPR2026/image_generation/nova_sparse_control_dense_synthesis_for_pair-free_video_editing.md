@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: acfcb1c74c787e7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # NOVA: Sparse Control, Dense Synthesis for Pair-Free Video Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: acfcb1c74c787e7d
 **Code**: [https://github.com/WeChatCV/NovaEdit](https://github.com/WeChatCV/NovaEdit)  
 **Area**: Image Generation / Video Editing  
 **Keywords**: Pair-free video editing, dual-branch architecture, sparse control, degradation simulation training, multi-keyframe  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/](https://en.papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/)  
 
 ## TL;DR
 NOVA is proposed, formalizing the "Sparse Control, Dense Synthesis" paradigm for video editing for the first time: the sparse branch provides semantic guidance from multiple user-edited keyframes, while the dense branch injects motion and texture information from the original video. Combined with a degradation simulation training strategy, it enables learning without paired data, significantly outperforming existing methods in editing fidelity, motion preservation, and temporal consistency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4300202f117d834
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/socialjax_an_evaluation_suite_for_multi-agent_reinforcement_learning_in_sequenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/socialjax_an_evaluation_suite_for_multi-agent_reinforcement_learning_in_sequenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # SocialJax: An Evaluation Suite for Multi-Agent Reinforcement Learning in Sequential Social Dilemmas
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qg6kHVN91t](https://openreview.net/forum?id=Qg6kHVN91t)  
 **Code**: https://github.com/cooperativex/SocialJax  
 **Area**: Reinforcement Learning / Multi-Agent  
-**Keywords**: Multi-Agent Reinforcement Learning, Sequential Social Dilemmas, JAX, Benchmark, Schelling Diagrams
+**Keywords**: Multi-Agent Reinforcement Learning, Sequential Social Dilemmas, JAX, Benchmark, Schelling Diagrams  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/socialjax_an_evaluation_suite_for_multi-agent_reinforcement_learning_in_sequenti/](https://en.papernotes.org/ICLR2026/reinforcement_learning/socialjax_an_evaluation_suite_for_multi-agent_reinforcement_learning_in_sequenti/)  
 
 ## TL;DR
 SocialJax rewrites the "Sequential Social Dilemma" environments from Melting Pot 2.0 using JAX to create a GPU-parallelized evaluation suite. It includes 9 mixed-motive grid worlds and 6 MARL baseline algorithms, accelerating training speed by at least 50x compared to Melting Pot and verifying the social dilemma properties of each environment via Schelling diagrams.

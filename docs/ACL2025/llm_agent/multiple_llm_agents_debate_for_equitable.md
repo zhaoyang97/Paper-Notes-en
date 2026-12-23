@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 633ebf52cc291f2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiple LLM Agents Debate for Equitable Cultural Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24671](https://arxiv.org/abs/2505.24671)  
 **Code**: [https://github.com/dayeonki/cultural_debate](https://github.com/dayeonki/cultural_debate)  
 **Area**: Agent  
-**Keywords**: multi-agent debate, cultural alignment, social norms, LLM collaboration, parity
+**Keywords**: multi-agent debate, cultural alignment, social norms, LLM collaboration, parity  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/](https://en.papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/)  
 
 ## TL;DR
 Proposes the Multi-Agent Debate framework, where two LLM agents debate cultural scenarios adjudicated by a judge LLM. This significantly improves cultural adaptation accuracy and equity across cultural groups on the NormAd-eti benchmark, enabling 7-9B small models to achieve performance levels comparable to 27B models.

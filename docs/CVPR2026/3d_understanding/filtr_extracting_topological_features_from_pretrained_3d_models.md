@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7730ad194f4093cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FILTR: Extracting Topological Features from Pretrained 3D Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7730ad194f4093cf
 **Code**: https://filtr-topology.github.io/  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Topological Data Analysis, Persistence Diagrams, Point Cloud Encoders, Set Prediction, DETR  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/](https://en.papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/)  
 
 ## TL;DR
 This paper first probes "how much topology pretrained 3D point cloud encoders actually understand" using DONUT, a synthetic dataset with topological labels. The findings reveal that while encoders have weak understanding of global topology (connected components, genus), they possess implicit perception of multi-scale structures. Subsequently, the authors propose FILTR—the first set-prediction model that adapts DETR to predict persistence diagrams directly from frozen encoder features, transforming persistence diagram extraction from a classical algorithm into a learnable, one-step feed-forward process integrable with other networks.

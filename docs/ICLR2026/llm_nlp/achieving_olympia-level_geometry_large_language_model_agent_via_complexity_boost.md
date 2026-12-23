@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a27f5424964f3e42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/) for clean math rendering, diagrams, and cross-venue search.
+
 # Achieving Olympia-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1sffPGGQyT](https://openreview.net/forum?id=1sffPGGQyT)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Geometry Theorem Proving / Agent / Curriculum Reinforcement Learning  
-**Keywords**: Geometry Theorem Proving, LLM Agent, Auxiliary Line Construction, Long-range Interaction, Complexity-Boosting Curriculum RL
+**Keywords**: Geometry Theorem Proving, LLM Agent, Auxiliary Line Construction, Long-range Interaction, Complexity-Boosting Curriculum RL  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/](https://en.papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/)  
 
 ## TL;DR
 This paper introduces InternGeometry—the first geometry LLM agent to achieve medal-winning performance. By treating a symbolic engine as a tool, it utilizes an ultra-long-range "Think-Construct/Propose-Verify-Reflect" interaction (over 200 steps per problem) to overcome the lack of heuristics in auxiliary line construction. Combined with Complexity-Boosting RL (CBRL) to progressively increase the difficulty of synthetic problems, it solves 44 out of 50 geometry problems from IMO 2000–2024 using only 13K training samples (0.004% of AlphaGeometry 2), exceeding the average score of gold medalists.

@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: e977d15598246ade
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/words_that_make_language_models_perceive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/words_that_make_language_models_perceive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Words That Make Language Models Perceive
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: e977d15598246ade
 **Code**: [https://github.com/sophicle/sensory](https://github.com/sophicle/sensory)  
 **Area**: Speech and Audio Processing  
 **Keywords**: sensory prompting, generative representations, mutual k-NN alignment, cross-modal geometry, symbol grounding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/words_that_make_language_models_perceive/](https://en.papernotes.org/NeurIPS2026/audio_speech/words_that_make_language_models_perceive/)  
 
 ## TL;DR
 By appending lightweight sensory instruction cues (e.g., "see" or "hear") and pooling hidden states across autoregressive generation trajectories, purely text-trained LLMs dynamically steer their internal representational geometry toward frozen specialist vision (DINOv2) and audio (BEATs) encoders without any multimodal fine-tuning.

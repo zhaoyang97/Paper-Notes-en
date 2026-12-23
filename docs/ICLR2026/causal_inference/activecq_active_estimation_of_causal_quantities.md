@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bd198f6cd45c8ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActiveCQ: Active Estimation of Causal Quantities
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CWpQsAubxy](https://openreview.net/forum?id=CWpQsAubxy)  
 **Code**: TBD  
 **Area**: Causal Inference / Active Learning  
-**Keywords**: Causal Quantity Estimation, Active Learning, Gaussian Processes, Conditional Mean Embeddings, Bayesian Experimental Design
+**Keywords**: Causal Quantity Estimation, Active Learning, Gaussian Processes, Conditional Mean Embeddings, Bayesian Experimental Design  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/](https://en.papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/)  
 
 ## TL;DR
 ActiveCQ unifies the task of "estimating a specific causal quantity (CATE/ATE/ATT/ATE under distribution shift) with minimal labeled samples" into a single active learning problem. It observes that most causal quantities can be expressed as the integral of a regression function over a specific distribution. By modeling the regression function with Gaussian Processes (GP) and representing the integral distribution via Conditional Mean Embeddings (CME) in an RKHS, the framework analytically derives acquisition functions (Information Gain / Total Variance Reduction) from the posterior uncertainty of the causal quantity. It significantly outperforms benchmarks like Random, BALD, and Coreset with fewer labels across multiple simulated and semi-synthetic datasets.

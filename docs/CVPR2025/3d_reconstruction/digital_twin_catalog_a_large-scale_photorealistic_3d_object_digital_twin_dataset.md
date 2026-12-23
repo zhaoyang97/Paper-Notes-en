@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4f5f84a31ca1051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/digital_twin_catalog_a_large-scale_photorealistic_3d_object_digital_twin_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/digital_twin_catalog_a_large-scale_photorealistic_3d_object_digital_twin_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Digital Twin Catalog: A Large-Scale Photorealistic 3D Object Digital Twin Dataset
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.08541](https://arxiv.org/abs/2504.08541)  
 **Code**: [https://www.projectaria.com/datasets/dtc/](https://www.projectaria.com/datasets/dtc/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Digital Twin, 3D Dataset, Inverse Rendering, PBR Material, Egocentric Reconstruction
+**Keywords**: Digital Twin, 3D Dataset, Inverse Rendering, PBR Material, Egocentric Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/digital_twin_catalog_a_large-scale_photorealistic_3d_object_digital_twin_dataset/](https://en.papernotes.org/CVPR2025/3d_reconstruction/digital_twin_catalog_a_large-scale_photorealistic_3d_object_digital_twin_dataset/)  
 
 ## TL;DR
 

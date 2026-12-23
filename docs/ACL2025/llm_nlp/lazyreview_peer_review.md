@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ec4571698a9ee2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/) for clean math rendering, diagrams, and cross-venue search.
+
 # LazyReview: A Dataset for Uncovering Lazy Thinking in NLP Peer Reviews
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.11042](https://arxiv.org/abs/2504.11042)  
 **Code**: [UKPLab/acl2025-lazy-review](https://github.com/UKPLab/acl2025-lazy-review)  
 **Area**: LLM/NLP  
-**Keywords**: peer review quality, lazy thinking, heuristic bias, instruction tuning, dataset construction
+**Keywords**: peer review quality, lazy thinking, heuristic bias, instruction tuning, dataset construction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/](https://en.papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/)  
 
 ## TL;DR
 

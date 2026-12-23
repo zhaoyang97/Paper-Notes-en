@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71d9fb92f825048b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/human_understanding/adhmr_aligning_diffusion-based_human_mesh_recovery_via_direct_preference_optimiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/human_understanding/adhmr_aligning_diffusion-based_human_mesh_recovery_via_direct_preference_optimiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADHMR: Aligning Diffusion-based Human Mesh Recovery via Direct Preference Optimization
 
 **Conference**: ICML2025  
 **arXiv**: [2505.10250](https://arxiv.org/abs/2505.10250)  
 **Code**: [GitHub - ADHMR](https://github.com/shenwenhao01/ADHMR)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Diffusion Models, DPO, Preference Optimization, HMR-Scorer
+**Keywords**: Human Mesh Recovery, Diffusion Models, DPO, Preference Optimization, HMR-Scorer  
+**Web**: [https://en.papernotes.org/ICML2025/human_understanding/adhmr_aligning_diffusion-based_human_mesh_recovery_via_direct_preference_optimiz/](https://en.papernotes.org/ICML2025/human_understanding/adhmr_aligning_diffusion-based_human_mesh_recovery_via_direct_preference_optimiz/)  
 
 ## TL;DR
 This work introduces the concept of DPO into diffusion-based Human Mesh Recovery (HMR). By training an HMR-Scorer to evaluate prediction quality and constructing a preference dataset (winner/loser pairs), the base diffusion model is fine-tuned via DPO, improving HMR performance on in-the-wild images without requiring 3D annotations.

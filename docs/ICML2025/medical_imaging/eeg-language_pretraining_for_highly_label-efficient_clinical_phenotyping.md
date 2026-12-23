@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 7b71f6e5c622d229
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/eeg-language_pretraining_for_highly_label-efficient_clinical_phenotyping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/eeg-language_pretraining_for_highly_label-efficient_clinical_phenotyping/) for clean math rendering, diagrams, and cross-venue search.
+
 # EEG-Language Pretraining for Highly Label-Efficient Clinical Phenotyping
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.07480](https://arxiv.org/abs/2409.07480)  
 **Code**: Not released  
 **Area**: EEG Signal Analysis / Multimodal Learning  
-**Keywords**: EEG-language models, multimodal alignment, multi-instance learning, clinical phenotyping, zero-shot classification, pathology detection, self-supervised learning
+**Keywords**: EEG-language models, multimodal alignment, multi-instance learning, clinical phenotyping, zero-shot classification, pathology detection, self-supervised learning  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/eeg-language_pretraining_for_highly_label-efficient_clinical_phenotyping/](https://en.papernotes.org/ICML2025/medical_imaging/eeg-language_pretraining_for_highly_label-efficient_clinical_phenotyping/)  
 
 ## TL;DR
 

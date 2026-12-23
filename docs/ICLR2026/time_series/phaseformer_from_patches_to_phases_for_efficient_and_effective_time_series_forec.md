@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18367674d1ddc0f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhaseFormer: From Patches to Phases for Efficient and Effective Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lk9SqMQzhX](https://openreview.net/forum?id=Lk9SqMQzhX)  
 **Code**: https://github.com/neumyor/PhaseFormer_TSL  
 **Area**: Time Series Forecasting  
-**Keywords**: Periodic modeling, phase tokens, lightweight forecasting, routing attention, efficiency-effectiveness tradeoff
+**Keywords**: Periodic modeling, phase tokens, lightweight forecasting, routing attention, efficiency-effectiveness tradeoff  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/](https://en.papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/)  
 
 ## TL;DR
 To address the issue of exploding parameter counts and computational costs in long-term forecasting caused by the drift of periodic patterns in patch tokens, this paper adopts a "phase perspective." It aggregates values at the same offset positions across cycles into tokens, proving that they are more stable and lower-dimensional than patches. Based on this, PhaseFormer is designed with only approximately 1k parameters, achieving SOTA accuracy across seven benchmarks while reducing FLOPs by about 99.99%.

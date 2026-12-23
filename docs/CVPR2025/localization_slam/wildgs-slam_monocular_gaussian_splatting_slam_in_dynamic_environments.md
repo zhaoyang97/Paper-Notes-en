@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52831be97f78e0a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildGS-SLAM: Monocular Gaussian Splatting SLAM in Dynamic Environments
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.03886](https://arxiv.org/abs/2504.03886)  
 **Code**: [https://wildgs-slam.github.io](https://wildgs-slam.github.io)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: SLAM, 3D Gaussian Splatting, Dynamic Environments, Uncertainty Estimation, Monocular Vision
+**Keywords**: SLAM, 3D Gaussian Splatting, Dynamic Environments, Uncertainty Estimation, Monocular Vision  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/](https://en.papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/)  
 
 ## TL;DR
 

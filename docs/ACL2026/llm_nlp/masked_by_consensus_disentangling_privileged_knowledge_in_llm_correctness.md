@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a5b043c26cde4bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/masked_by_consensus_disentangling_privileged_knowledge_in_llm_correctness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/masked_by_consensus_disentangling_privileged_knowledge_in_llm_correctness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked by Consensus: Disentangling Privileged Knowledge in LLM Correctness
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12373](https://arxiv.org/abs/2604.12373)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Privileged Knowledge, Correctness Prediction, Hidden State Probing, Inter-model Consensus, Domain Specificity
+**Keywords**: Privileged Knowledge, Correctness Prediction, Hidden State Probing, Inter-model Consensus, Domain Specificity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/masked_by_consensus_disentangling_privileged_knowledge_in_llm_correctness/](https://en.papernotes.org/ACL2026/llm_nlp/masked_by_consensus_disentangling_privileged_knowledge_in_llm_correctness/)  
 
 ## TL;DR
 

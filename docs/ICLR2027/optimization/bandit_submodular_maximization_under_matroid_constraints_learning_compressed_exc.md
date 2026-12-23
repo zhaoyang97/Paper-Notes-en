@@ -14,13 +14,17 @@ content_hash: 9921a28d498015a1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bandit Submodular Maximization under Matroid Constraints: Learning Compressed Exchange Policy
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.24627](https://arxiv.org/abs/2608.24627)  
 **OpenReview**: [https://openreview.net/forum?id=on0XUoz5mO](https://openreview.net/forum?id=on0XUoz5mO)  
 **Area**: Optimization  
-**Keywords**: submodular maximization, matroid constraints, adversarial bandits, Poisson base walk, balanced fractional exchange
+**Keywords**: submodular maximization, matroid constraints, adversarial bandits, Poisson base walk, balanced fractional exchange  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/](https://en.papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/)  
 
 ## TL;DR
 This paper gives the first oracle-polynomial algorithm achieving $\widetilde{O}(n^{1/3}k^{2/3}T^{2/3})$ expected $(1-1/e)$-regret for adversarial bandit monotone submodular maximization under general matroid constraints with strict feasible queries, by compressing an exponential exchange-policy mixture into a single fractional base via balanced fractional exchanges and a feasible leave-one-out estimator.

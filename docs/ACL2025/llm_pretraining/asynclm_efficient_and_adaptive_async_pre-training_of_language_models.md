@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 475584b6f5f21d27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/asynclm_efficient_and_adaptive_async_pre-training_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/asynclm_efficient_and_adaptive_async_pre-training_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AsyncLM: Efficient and Adaptive Async Pre-training of Language Models
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Asynchronous Pre-training, Language Models, Distributed Training, Gradient Staleness, Adaptive Learning Rate
+**Keywords**: Asynchronous Pre-training, Language Models, Distributed Training, Gradient Staleness, Adaptive Learning Rate  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/asynclm_efficient_and_adaptive_async_pre-training_of_language_models/](https://en.papernotes.org/ACL2025/llm_pretraining/asynclm_efficient_and_adaptive_async_pre-training_of_language_models/)  
 
 ## TL;DR
 This paper proposes AsyncLM, an efficient asynchronous pre-training framework that addresses the gradient staleness issue in asynchronous distributed training through adaptive gradient compensation and dynamic batch scheduling strategies, improving the throughput of large-scale language model pre-training by 1.4-1.8x while maintaining model quality comparable to synchronous training.

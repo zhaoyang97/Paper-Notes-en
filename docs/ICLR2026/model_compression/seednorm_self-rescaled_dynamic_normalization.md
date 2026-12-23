@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ae02c2e7c8f0415
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/seednorm_self-rescaled_dynamic_normalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/seednorm_self-rescaled_dynamic_normalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeeDNorm: Self-Rescaled Dynamic Normalization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.22777](https://arxiv.org/abs/2510.22777)  
 **Code**: None  
 **Area**: Model Compression / Normalization Layer  
-**Keywords**: Normalization Layer, Dynamic Scaling, RMSNorm, DyT, Large Language Models
+**Keywords**: Normalization Layer, Dynamic Scaling, RMSNorm, DyT, Large Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/seednorm_self-rescaled_dynamic_normalization/](https://en.papernotes.org/ICLR2026/model_compression/seednorm_self-rescaled_dynamic_normalization/)  
 
 ## TL;DR
 

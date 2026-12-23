@@ -15,13 +15,17 @@ content_hash: 1b038eb285a6eb2c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReDT: Resolution-Decoupled Visual Geometry Transformer
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.25517](https://arxiv.org/abs/2610.25517)  
 **OpenReview**: [https://openreview.net/forum?id=JW6zLHoJTp](https://openreview.net/forum?id=JW6zLHoJTp)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-View 3D Reconstruction, Visual Geometry Transformer, High-Resolution Scaling, Discretization-Invariant Attention, Test-Time Training
+**Keywords**: Multi-View 3D Reconstruction, Visual Geometry Transformer, High-Resolution Scaling, Discretization-Invariant Attention, Test-Time Training  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/](https://en.papernotes.org/ICLR2027/3d_reconstruction/redt_resolution-decoupled_visual_geometry_transformer/)  
 
 ## TL;DR
 ReDT decouples internal geometric reasoning from input image resolution through adaptive quadtree tokenization, area-weighted basis projection (DIVA), and latent-space test-time training (TTT), achieving a 16.17x speedup, 34% lower peak GPU memory, and 33% lower Chamfer Distance than VGGT-$\Omega$ on ETH3D (2K).

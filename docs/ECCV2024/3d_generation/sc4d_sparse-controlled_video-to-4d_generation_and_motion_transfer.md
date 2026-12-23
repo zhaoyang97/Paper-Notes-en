@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f532799810e5ff6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # SC4D: Sparse-Controlled Video-to-4D Generation and Motion Transfer
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.03736](https://arxiv.org/abs/2404.03736)  
 **Code**: [https://github.com/JarrentWu1031/SC4D](https://github.com/JarrentWu1031/SC4D)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Video-to-4D generation, motion decoupling, sparse control points, 3D Gaussian Splatting, motion transfer
+**Keywords**: Video-to-4D generation, motion decoupling, sparse control points, 3D Gaussian Splatting, motion transfer  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/](https://en.papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/)  
 
 ## TL;DR
 

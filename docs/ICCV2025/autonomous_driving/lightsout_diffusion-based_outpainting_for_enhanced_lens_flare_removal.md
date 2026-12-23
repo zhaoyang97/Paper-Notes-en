@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07097db47a565361
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/lightsout_diffusion-based_outpainting_for_enhanced_lens_flare_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/lightsout_diffusion-based_outpainting_for_enhanced_lens_flare_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightsOut: Diffusion-based Outpainting for Enhanced Lens Flare Removal
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.15868](https://arxiv.org/abs/2510.15868)  
 **Code**: [https://ray-1026.github.io/lightsout/](https://ray-1026.github.io/lightsout/)  
 **Area**: Autonomous Driving / Image Restoration
-**Keywords**: Lens Flare Removal, Diffusion Model, Image Outpainting, LoRA Fine-tuning, Plug-and-Play
+**Keywords**: Lens Flare Removal, Diffusion Model, Image Outpainting, LoRA Fine-tuning, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/lightsout_diffusion-based_outpainting_for_enhanced_lens_flare_removal/](https://en.papernotes.org/ICCV2025/autonomous_driving/lightsout_diffusion-based_outpainting_for_enhanced_lens_flare_removal/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260512476geomcpl
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Routers Learn the Geometry of Their Experts: Geometric Coupling in Sparse Mixture-of-Experts
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 260512476geomcpl
 **Code**: [https://github.com/sagearc/router-expert-geometry](https://github.com/sagearc/router-expert-geometry)  
 **Area**: Others  
 **Keywords**: Sparse Mixture-of-Experts, Routing Mechanism, Geometric Coupling, Load Balancing, Online Clustering  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/)  
 
 ## TL;DR
 This paper reveals an inherent "geometric coupling" between routers and their corresponding experts in Sparse Mixture-of-Experts (SMoE) driven by backpropagation chain rules, demonstrates how conventional auxiliary load-balancing losses collapse router geometry via global interference gradients, and validates the centrality of this coupling via a parameter-free online K-Means router.

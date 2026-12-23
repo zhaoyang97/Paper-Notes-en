@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7aad07ab421d6017
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curse of High Dimensionality Issue in Transformer for Long-context Modeling
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22107](https://arxiv.org/abs/2505.22107)  
 **Code**: [https://github.com/bolixinyu/DynamicGroupAttention](https://github.com/bolixinyu/DynamicGroupAttention)  
 **Area**: LLM Efficiency  
-**Keywords**: Attention Sparsity, Dynamic Group Attention, Long-context Modeling, Redundancy Elimination, Group Encoding
+**Keywords**: Attention Sparsity, Dynamic Group Attention, Long-context Modeling, Redundancy Elimination, Group Encoding  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/](https://en.papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/)  
 
 ## TL;DR
 This paper revisits the attention redundancy issue in sequence modeling from a supervised learning perspective and proposes the Dynamic Group Attention (DGA) mechanism. By dynamically grouping and aggregating unimportant tokens to reduce redundancy in attention computation, DGA maintains competitive performance while substantially reducing inference latency (achieving a 2.42x inference speedup for LLaMA2-7B under 16K context).

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d6fd4732b1a3427d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/detecting_hallucinations_in_speechllms_at_inference_time_using_attention_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/detecting_hallucinations_in_speechllms_at_inference_time_using_attention_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Hallucinations in SpeechLLMs at Inference Time Using Attention Maps
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19565](https://arxiv.org/abs/2604.19565)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Speech Large Language Models, Hallucination Detection, Attention Maps, Inference-time Detection, Lightweight Classifiers
+**Keywords**: Speech Large Language Models, Hallucination Detection, Attention Maps, Inference-time Detection, Lightweight Classifiers  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/detecting_hallucinations_in_speechllms_at_inference_time_using_attention_maps/](https://en.papernotes.org/ACL2026/hallucination/detecting_hallucinations_in_speechllms_at_inference_time_using_attention_maps/)  
 
 ## TL;DR
 

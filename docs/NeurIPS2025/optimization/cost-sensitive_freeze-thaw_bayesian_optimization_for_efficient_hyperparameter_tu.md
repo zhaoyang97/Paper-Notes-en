@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1946c46ef6e63270
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cost-Sensitive Freeze-thaw Bayesian Optimization for Efficient Hyperparameter Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21379](https://arxiv.org/abs/2510.21379)  
 **Code**: [GitHub](https://github.com/db-Lee/CFBO)  
 **Area**: LLM Evaluation
-**Keywords**: Hyperparameter Optimization, Bayesian Optimization, Freeze-thaw, Cost-Sensitive, Learning Curve Extrapolation, Transfer Learning
+**Keywords**: Hyperparameter Optimization, Bayesian Optimization, Freeze-thaw, Cost-Sensitive, Learning Curve Extrapolation, Transfer Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/](https://en.papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/)  
 
 ## TL;DR
 CFBO incorporates user-defined utility functions (cost–performance trade-offs) into the freeze-thaw Bayesian optimization framework, and combines an adaptive stopping criterion with LC mixup-based transfer learning to achieve optimal cost–performance trade-offs on multi-fidelity HPO benchmarks.

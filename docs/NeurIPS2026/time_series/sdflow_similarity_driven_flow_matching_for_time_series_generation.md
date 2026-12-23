@@ -17,6 +17,9 @@ tags:
 - Exposure Bias
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDFlow: Similarity-Driven Flow Matching for Time Series Generation
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=kVQQScjr8o](https://openreview.net/forum?id=kVQQScjr8o)  
 **Code**: [https://github.com/William-Liwei/SDFlow](https://github.com/William-Liwei/SDFlow)  
 **Area**: Time Series  
-**Keywords**: Time Series Generation, Flow Matching, Vector Quantization (VQ-VAE), Non-autoregressive Generation, Exposure Bias
+**Keywords**: Time Series Generation, Flow Matching, Vector Quantization (VQ-VAE), Non-autoregressive Generation, Exposure Bias  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/](https://en.papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/)  
 
 ## TL;DR
 Addressing the cascading error accumulation from exposure bias and high-dimensional transport challenges in autoregressive discrete time-series generation, SDFlow introduces a non-autoregressive flow matching framework operating entirely within a frozen VQ-VAE latent space. By coupling an end-to-end low-rank manifold decomposition with a topology-preserving anchor prior and categorical posterior supervision, SDFlow delivers state-of-the-art long-horizon fidelity alongside a 3–10× inference speedup.

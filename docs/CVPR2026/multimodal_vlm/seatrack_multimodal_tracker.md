@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d9f0c925d12b0f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEATrack: Simple, Efficient, and Adaptive Multimodal Tracker
 
 **Conference**: CVPR 2026 Oral  
 **arXiv**: [2604.12502](https://arxiv.org/abs/2604.12502)  
 **Code**: Available  
 **Area**: Object Tracking / Multi-modality  
-**Keywords**: Multi-modal tracking, Parameter-Efficient Fine-Tuning (PEFT), Attention Alignment, Mixture-of-Experts (MoE), LoRA
+**Keywords**: Multi-modal tracking, Parameter-Efficient Fine-Tuning (PEFT), Attention Alignment, Mixture-of-Experts (MoE), LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/](https://en.papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/)  
 
 ## TL;DR
 

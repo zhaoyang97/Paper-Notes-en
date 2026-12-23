@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: cd31d4752a6cd066
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # LadderEdit: Edit-Level Residual Compression for Memory-Efficient Lifelong Editing of LLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1261/)  
 **Code**: [https://github.com/VisualReasoner/EasyEdit](https://github.com/VisualReasoner/EasyEdit)  
 **Area**: LLM Reasoning  
-**Keywords**: Lifelong Model Editing, Knowledge Editing, Residual Ladder Compression, Behavioral Auditing, Parameter-Efficient Adaptation
+**Keywords**: Lifelong Model Editing, Knowledge Editing, Residual Ladder Compression, Behavioral Auditing, Parameter-Efficient Adaptation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/](https://en.papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/)  
 
 ## TL;DR
 LadderEdit introduces an edit-level residual compression controller for lifelong LLM editing that represents acquired exact LoRA updates along an adaptive rank ladder, utilizing a spectral-margin predictor and multi-dimensional behavioral auditing to reduce persistent storage by 5.2× to 12× while matching full-resolution accuracy up to 50,000 edits.

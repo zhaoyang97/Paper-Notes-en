@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e7b2e7b351f0d47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nano-EmoX: Unifying Multimodal Emotional Intelligence from Perception to Empathy
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02123](https://arxiv.org/abs/2603.02123)  
 **Code**: [https://github.com/waHAHJIAHAO/Nano-EmoX](https://github.com/waHAHJIAHAO/Nano-EmoX)  
 **Area**: Multimodal VLM  
-**Keywords**: Affective Computing, Multimodal Large Language Models (MLLMs), Cognitive Hierarchy, Emotion Recognition, Empathic Interaction
+**Keywords**: Affective Computing, Multimodal Large Language Models (MLLMs), Cognitive Hierarchy, Emotion Recognition, Empathic Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/](https://en.papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/)  
 
 ## TL;DR
 Nano-EmoX proposes a cognitively inspired three-level emotional task hierarchy (Perception → Understanding → Interaction). It is the first multimodal language model to unify six core emotional tasks with compact 2.2B parameters, gradually cultivating high-level empathy from basic perception through the P2E progressive training framework.

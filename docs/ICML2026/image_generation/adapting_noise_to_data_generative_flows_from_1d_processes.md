@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92e1fc54dd90bb04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting Noise to Data: Generative Flows from Learned 1D Processes
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 92e1fc54dd90bb04
 **Code**: https://github.com/TUB-Angewandte-Mathematics/Adapting-Noise  
 **Area**: Image Generation / Flow Matching  
 **Keywords**: flow matching, data-adaptive noise, quantile function, non-Gaussian prior, heavy-tailed generative modeling  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/](https://en.papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/)  
 
 ## TL;DR
 This paper argues that the default Gaussian latent in flow/diffusion models is not always suitable for the data distribution. It proposes constructing a data-adaptive product prior using learnable 1D quantile functions to jointly learn the noise and velocity field in flow matching, thereby shortening the transport path and improving performance on heavy-tailed weather data and low-capacity image generation.

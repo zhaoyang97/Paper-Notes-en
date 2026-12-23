@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb3b8b21ce345c91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Perturbation is Enough: On Generating Universal Adversarial Perturbations against Vision-Language Pre-training Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2406.05491](https://arxiv.org/abs/2406.05491)  
 **Code**: N/A  
 **Area**: Multimodal VLM / Adversarial Attack
-**Keywords**: Universal Adversarial Perturbation, VLP Models, Contrastive Learning, Cross-modal Attack, Adversarial Transferability
+**Keywords**: Universal Adversarial Perturbation, VLP Models, Contrastive Learning, Cross-modal Attack, Adversarial Transferability  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/](https://en.papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/)  
 
 ## TL;DR
 

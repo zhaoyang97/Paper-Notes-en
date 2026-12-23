@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1de1313d43ab3115
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Locomotion and Motion Imitation for Humanoid Policy Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.14305](https://arxiv.org/abs/2504.14305)  
 **Code**: [Project Page](https://almi-humanoid.github.io)  
 **Area**: Video Understanding
-**Keywords**: Humanoid Robot, Adversarial Learning, Motion Imitation, Whole-Body Control, Sim-to-Real
+**Keywords**: Humanoid Robot, Adversarial Learning, Motion Imitation, Whole-Body Control, Sim-to-Real  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/](https://en.papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/)  
 
 ## TL;DR
 ALMI proposes an upper-lower body adversarial training framework: the lower-body policy learns robust locomotion under upper-body motion perturbations, while the upper-body policy learns precise motion imitation under lower-body locomotion perturbations. Through iterative adversarial training converging to a Nash equilibrium, the framework enables stable whole-body coordinated control on the Unitree H1-2 real robot.

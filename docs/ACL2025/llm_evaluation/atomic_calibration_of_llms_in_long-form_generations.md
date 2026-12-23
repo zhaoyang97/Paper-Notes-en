@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: cc70c40005635658
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/atomic_calibration_of_llms_in_long-form_generations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/atomic_calibration_of_llms_in_long-form_generations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Atomic Calibration of LLMs in Long-Form Generations
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: cc70c40005635658
 - **Code**: Not provided
 - **Area**: LLM Evaluation / Uncertainty Estimation / Factuality Calibration
 - **Keywords**: Atomic Calibration, Confidence Elicitation, Long-Form Generation, Hallucination, Confidence Fusion
+- **Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/atomic_calibration_of_llms_in_long-form_generations/](https://en.papernotes.org/ACL2025/llm_evaluation/atomic_calibration_of_llms_in_long-form_generations/)
 
 ## TL;DR
 

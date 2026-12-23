@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1248a6855ee78f22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mirage_exploring_how_large_language_models_perform_in_complex_social_interactive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mirage_exploring_how_large_language_models_perform_in_complex_social_interactive/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRAGE: Exploring How Large Language Models Perform in Complex Social Interactive Environments
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.01652](https://arxiv.org/abs/2501.01652)  
 **Code**: [GitHub](https://github.com/) (The paper states that the dataset and simulation code have been open-sourced)  
 **Area**: LLM/NLP  
-**Keywords**: Social Interaction Evaluation, Role-Playing, Murder Mystery Games, LLM Evaluation, Trust and Deception
+**Keywords**: Social Interaction Evaluation, Role-Playing, Murder Mystery Games, LLM Evaluation, Trust and Deception  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mirage_exploring_how_large_language_models_perform_in_complex_social_interactive/](https://en.papernotes.org/ACL2025/llm_nlp/mirage_exploring_how_large_language_models_perform_in_complex_social_interactive/)  
 
 ## TL;DR
 

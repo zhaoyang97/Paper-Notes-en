@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05e245c3df82b47f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/) for clean math rendering, diagrams, and cross-venue search.
+
 # L3DR: 3D-aware LiDAR Diffusion and Rectification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_L3DR_3D-aware_LiDAR_Diffusion_and_Rectification_CVPR_2026_paper.html)  
 **Code**: https://github.com/liuQuan98/L3DR  
 **Area**: Autonomous Driving / Diffusion Models / 3D Vision  
-**Keywords**: LiDAR Point Cloud Generation, Range-view Diffusion, Residual Regression, Geometric Realism, Welsch Loss
+**Keywords**: LiDAR Point Cloud Generation, Range-view Diffusion, Residual Regression, Geometric Realism, Welsch Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/](https://en.papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/)  
 
 ## TL;DR
 L3DR appends a 3D residual regression network after range-view (RV) LiDAR diffusion to compute per-point offsets that correct "depth bleeding" and "wavy surface" artifacts in back-projected 3D point clouds. By using a Welsch loss to bypass high-bias hallucination regions in training pairs, it achieves SOTA geometric realism on KITTI, KITTI360, nuScenes, and Waymo with minimal computational overhead.

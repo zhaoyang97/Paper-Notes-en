@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfe1b0f7a44e3de7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDER: IDempotent Experience Replay for Reliable Continual Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00624](https://arxiv.org/abs/2603.00624)  
 **Code**: [GitHub](https://github.com/YutingLi0606/Idempotent-Continual-Learning)  
 **Area**: Model Compression  
-**Keywords**: Continual Learning, Idempotence, Experience Replay, Calibration Error, Catastrophic Forgetting
+**Keywords**: Continual Learning, Idempotence, Experience Replay, Calibration Error, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/](https://en.papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/)  
 
 ## TL;DR
 This paper introduces idempotence into continual learning through two components: a standard idempotent module and an idempotent distillation module. By forcing the model to maintain output self-consistency when learning new tasks, it enhances prediction reliability (reducing calibration error) while significantly mitigating catastrophic forgetting.

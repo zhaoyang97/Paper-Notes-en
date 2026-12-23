@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 701efa2ebeae5519
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Total Variation Framework for Membrane Potential Perturbation Dynamic
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 701efa2ebeae5519
 **Code**: [https://github.com/laizhr/MPPD-TV](https://github.com/laizhr/MPPD-TV)  
 **Area**: Safety  
 **Keywords**: Spiking Neural Network, Membrane Potential, Total Variation, Adversarial Robustness, Coarea Formula  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/](https://en.papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/)  
 
 ## TL;DR
 This paper proves that the "Membrane Potential Perturbation Dynamic (MPPD)" used to characterize adversarial perturbations in Spiking Neural Networks (SNNs) is essentially a Total Variation (TV) operator. Consequently, existing mean-square MPPD regularization is equivalent to a TV-$\ell_2$ framework. The authors propose a stronger **TV-$\ell_1$ framework**—leveraging the coarea formula to achieve better suppression of sharp adversarial noise—reaching new SOTA robust accuracy for SNNs under both Gaussian and adversarial training.

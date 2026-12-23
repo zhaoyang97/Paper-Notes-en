@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 8f8f7b7aa29b9e45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Code Uplifting for Efficient 3D Language Gaussian Splatting
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.13600](https://arxiv.org/abs/2605.13600)  
 **OpenReview**: [https://openreview.net/forum?id=JdWL12Zoib](https://openreview.net/forum?id=JdWL12Zoib)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Language Gaussian Splatting, sparse coding, feature uplifting, open-vocabulary 3D scene understanding, codebook learning
+**Keywords**: 3D Language Gaussian Splatting, sparse coding, feature uplifting, open-vocabulary 3D scene understanding, codebook learning  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/](https://en.papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/)  
 
 ## TL;DR
 SCOUP shifts codebook and sparse-coefficient learning from 3D Gaussian space to 2D SAM regions and lifts the learned sparse codes onto pretrained 3D Gaussians via weighted aggregation and Top-K consensus filtering, delivering over 400x faster semantic reconstruction and 3x lower training memory than LangSplatV2 while matching its rendering speed and storage and gaining +4.5% mIoU on LERF-OVS.

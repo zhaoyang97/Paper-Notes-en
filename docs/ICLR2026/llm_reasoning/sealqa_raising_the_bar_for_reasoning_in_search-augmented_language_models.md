@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1127408d903d6c0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/sealqa_raising_the_bar_for_reasoning_in_search-augmented_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/sealqa_raising_the_bar_for_reasoning_in_search-augmented_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SealQA: Raising the Bar for Reasoning in Search-Augmented Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.01062](https://arxiv.org/abs/2506.01062)  
 **Code**: [HuggingFace](https://huggingface.co/datasets/vtllms/sealqa)  
 **Area**: LLM Reasoning  
-**Keywords**: benchmark, search-augmented LLM, RAG, noisy retrieval, test-time scaling, knowledge conflict
+**Keywords**: benchmark, search-augmented LLM, RAG, noisy retrieval, test-time scaling, knowledge conflict  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/sealqa_raising_the_bar_for_reasoning_in_search-augmented_language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/sealqa_raising_the_bar_for_reasoning_in_search-augmented_language_models/)  
 
 ## TL;DR
 

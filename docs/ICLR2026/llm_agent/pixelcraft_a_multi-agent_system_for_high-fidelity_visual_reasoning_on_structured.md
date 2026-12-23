@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 623eee47ade1a6ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixelCraft: A Multi-Agent System for High-Fidelity Visual Reasoning on Structured Images
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HtpjSCs3g5](https://openreview.net/forum?id=HtpjSCs3g5)  
 **Code**: https://github.com/microsoft/PixelCraft  
 **Area**: LLM Agent  
-**Keywords**: Structured Images, Multi-Agent, High-Fidelity Localization, Image Memory, Self-Criticism
+**Keywords**: Structured Images, Multi-Agent, High-Fidelity Localization, Image Memory, Self-Criticism  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/](https://en.papernotes.org/ICLR2026/llm_agent/pixelcraft_a_multi-agent_system_for_high-fidelity_visual_reasoning_on_structured/)  
 
 ## TL;DR
 PixelCraft introduces a multi-agent system comprising a "dispatcher + planner + reasoner + dual critic + visual tool agents." By treating a fine-tuned pixel-level localization model as "eyes" and traditional CV operators as "hands," combined with a backtrackable branch-based image memory, it significantly improves the reasoning accuracy of MLLMs like GPT-4o and Claude on structured images such as charts and geometry (+5.6 to 9.5 points on CharXiv).

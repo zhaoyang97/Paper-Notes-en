@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ddab0453b523a00f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORE-MTL: Rethinking Gradient Balancing via Causal Orthogonal Representations
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02221](https://arxiv.org/abs/2606.02221)  
 **Code**: https://github.com/Hope-Rita/CORE-MTL  
 **Area**: Optimization / Multi-Task Learning / Causal Representation Learning  
-**Keywords**: Multi-Task Learning, Gradient Conflict, Causal Disentanglement, OOD Generalization, Counterfactual Augmentation
+**Keywords**: Multi-Task Learning, Gradient Conflict, Causal Disentanglement, OOD Generalization, Counterfactual Augmentation  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/](https://en.papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/)  
 
 ## TL;DR
 The authors reattribute the root cause of "negative transfer" in Multi-Task Learning (MTL) from "gradient conflict" to the "entanglement of semantics and noise in shared representations." They propose CORE-MTL: a dual-stream encoder splits representations into semantic $\hat{Z}_s$ and residual $\hat{Z}_r$, implementing "causal orthogonality" through CKA independence constraints, counterfactual style replacement, and inverse rendering reconstruction. Theoretically, it provides a tighter OOD upper bound than gradient balancing; experimentally, it outperforms ten baselines including PCGrad, GradNorm, STCH, and FairGrad on NYUv2/Cityscapes (ID) and GTA5→Cityscapes/Cityscapes-C (OOD) settings.

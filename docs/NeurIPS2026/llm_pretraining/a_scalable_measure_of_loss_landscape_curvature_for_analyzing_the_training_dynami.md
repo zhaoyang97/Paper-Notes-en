@@ -17,6 +17,9 @@ tags:
 - catastrophic forgetting
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5l3JqAoTnr](https://openreview.net/forum?id=5l3JqAoTnr)  
 **Code**: [https://github.com/facebookresearch/scalable-curvature](https://github.com/facebookresearch/scalable-curvature)  
 **Area**: LLM Pretraining  
-**Keywords**: loss landscape curvature, critical sharpness, training dynamics, edge of stability, catastrophic forgetting
+**Keywords**: loss landscape curvature, critical sharpness, training dynamics, edge of stability, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/)  
 
 ## TL;DR
 This paper introduces critical sharpness and relative critical sharpness—curvature proxies computed via fewer than 10 forward passes along the training update direction—providing the first empirical demonstration of progressive sharpening and Edge of Stability at 7B parameter scale, while prescribing optimal pre-training data mixtures for mid-training and fine-tuning without grid searches.

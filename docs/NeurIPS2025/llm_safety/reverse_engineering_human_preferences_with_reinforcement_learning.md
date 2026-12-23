@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 558ff92ed97bc228
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/reverse_engineering_human_preferences_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/reverse_engineering_human_preferences_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reverse Engineering Human Preferences with Reinforcement Learning
 
-**Conference**: NeurIPS 2025 (Spotlight)
+**Conference**: NeurIPS 2025 (Spotlight)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/reverse_engineering_human_preferences_with_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/llm_safety/reverse_engineering_human_preferences_with_reinforcement_learning/)  
 
 **arXiv**: [2505.15795](https://arxiv.org/abs/2505.15795)
 

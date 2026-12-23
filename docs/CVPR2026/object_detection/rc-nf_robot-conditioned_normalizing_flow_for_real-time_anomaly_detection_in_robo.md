@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7990836ef4f19f53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/rc-nf_robot-conditioned_normalizing_flow_for_real-time_anomaly_detection_in_robo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/rc-nf_robot-conditioned_normalizing_flow_for_real-time_anomaly_detection_in_robo/) for clean math rendering, diagrams, and cross-venue search.
+
 # RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.11106](https://arxiv.org/abs/2603.11106)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Anomaly detection, normalizing flow, VLA monitoring, robotic manipulation, out-of-distribution
+**Keywords**: Anomaly detection, normalizing flow, VLA monitoring, robotic manipulation, out-of-distribution  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/rc-nf_robot-conditioned_normalizing_flow_for_real-time_anomaly_detection_in_robo/](https://en.papernotes.org/CVPR2026/object_detection/rc-nf_robot-conditioned_normalizing_flow_for_real-time_anomaly_detection_in_robo/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d18214b1ac10836d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChAIRO: Contextual Hierarchical Analogical Induction and Reasoning Optimization for LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10502](https://arxiv.org/abs/2604.10502)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Content Moderation, Rule Induction, Analogical Reasoning, Hierarchical Chain-of-Thought, End-to-End Optimization
+**Keywords**: Content Moderation, Rule Induction, Analogical Reasoning, Hierarchical Chain-of-Thought, End-to-End Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/](https://en.papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/)  
 
 ## TL;DR
 The authors propose ChAIRO, a framework for contextual hierarchical analogical induction and reasoning optimization. Through a three-stage pipeline (analogical case generation → rule induction → rule-injected fine-tuning), the framework enables LLMs to autonomously generate analogical cases and induce explicit moderation rules for content moderation. It achieves a 4.5% $F1$ improvement over single-instance rule generation and a 2.3% improvement over static RAG.

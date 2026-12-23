@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44f8138dff1df406
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/improving_sustainability_of_adversarial_examples_in_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/improving_sustainability_of_adversarial_examples_in_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Sustainability of Adversarial Examples in Class-Incremental Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09088](https://arxiv.org/abs/2511.09088)  
 **Code**: None  
 **Area**: LLM NLP / Adversarial Robustness
-**Keywords**: Adversarial examples, incremental learning, continual learning, robustness preservation, CLIP semantics
+**Keywords**: Adversarial examples, incremental learning, continual learning, robustness preservation, CLIP semantics  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/improving_sustainability_of_adversarial_examples_in_class-incremental_learning/](https://en.papernotes.org/AAAI2026/self_supervised/improving_sustainability_of_adversarial_examples_in_class-incremental_learning/)  
 
 ## TL;DR
 

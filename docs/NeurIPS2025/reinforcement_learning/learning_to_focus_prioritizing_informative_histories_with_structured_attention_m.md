@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ce7cf05991d77d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_focus_prioritizing_informative_histories_with_structured_attention_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_focus_prioritizing_informative_histories_with_structured_attention_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Focus: Prioritizing Informative Histories with Structured Attention Mechanisms in Partially Observable Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.06946](https://arxiv.org/abs/2511.06946)  
 **Code**: [GitHub](https://github.com/daniallegue/learning-to-focus)  
 **Area**: Reinforcement Learning
-**Keywords**: Partially Observable RL, Transformer World Models, Attention Prior, Gaussian Attention, Sample Efficiency
+**Keywords**: Partially Observable RL, Transformer World Models, Attention Prior, Gaussian Attention, Sample Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_focus_prioritizing_informative_histories_with_structured_attention_m/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_focus_prioritizing_informative_histories_with_structured_attention_m/)  
 
 ## TL;DR
 

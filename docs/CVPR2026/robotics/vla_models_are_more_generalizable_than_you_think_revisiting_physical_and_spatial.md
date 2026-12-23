@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38ca1762a553f879
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/vla_models_are_more_generalizable_than_you_think_revisiting_physical_and_spatial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/vla_models_are_more_generalizable_than_you_think_revisiting_physical_and_spatial/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLA Models Are More Generalizable Than You Think: Revisiting Physical and Spatial Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_VLA_Models_Are_More_Generalizable_Than_You_Think_Revisiting_Physical_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotics / Embodied AI (VLA Robustness Analysis)  
-**Keywords**: VLA, Viewpoint Robustness, Parameter-Efficient Adaptation, Spatial Modeling, One-shot Adaptation
+**Keywords**: VLA, Viewpoint Robustness, Parameter-Efficient Adaptation, Spatial Modeling, One-shot Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/vla_models_are_more_generalizable_than_you_think_revisiting_physical_and_spatial/](https://en.papernotes.org/CVPR2026/robotics/vla_models_are_more_generalizable_than_you_think_revisiting_physical_and_spatial/)  
 
 ## TL;DR
 This paper decomposes pre-trained VLA models into "Spatial Modeling (Vision Encoder)" and "Physical Modeling (VLM + Action Expert)". It demonstrates that the failure of VLAs under new viewpoints or visual perturbations is caused by representation drift in spatial modeling rather than the loss of physical modeling capabilities. By using two extremely lightweight one-shot adaptations—Feature Token Modulation (FTM) with 4K parameters for affine modulation and Feature Linear Adaptation (FLA) with 4.7M parameters for ViT low-rank updates—the success rate on LIBERO's new viewpoints is increased from 48.5% to 90.8%, matching or exceeding full LoRA fine-tuning with only 1% of the parameters.

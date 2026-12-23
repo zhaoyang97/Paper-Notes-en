@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76ee583892c4d598
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/omnizip_audio-guided_dynamic_token_compression_for_fast_omnimodal_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/omnizip_audio-guided_dynamic_token_compression_for_fast_omnimodal_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniZip: Audio-Guided Dynamic Token Compression for Fast Omnimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.14582](https://arxiv.org/abs/2511.14582)  
 **Code**: https://github.com/KD-TAO/OmniZip (Available)  
 **Area**: Multimodal VLM / LLM Efficiency  
-**Keywords**: Omnimodal Large Language Models, Token Compression, Audio-guided, Training-free Acceleration, Audio-visual Understanding
+**Keywords**: Omnimodal Large Language Models, Token Compression, Audio-guided, Training-free Acceleration, Audio-visual Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/omnizip_audio-guided_dynamic_token_compression_for_fast_omnimodal_large_language/](https://en.papernotes.org/CVPR2026/vlm_efficiency/omnizip_audio-guided_dynamic_token_compression_for_fast_omnimodal_large_language/)  
 
 ## TL;DR
 OmniZip is the first **training-free** token compression framework for joint audio-video understanding in Omnimodal Large Language Models (OmniLLM). It utilizes the attention distribution of audio tokens as a prior for "information density/event boundaries" to dynamically determine video token pruning rates within each time window. Combined with an Interleaved Spatiotemporal Compression (ISTC) module, it achieves 3.42× prefill acceleration and 1.4× memory reduction on Qwen2.5-Omni with almost no performance degradation.

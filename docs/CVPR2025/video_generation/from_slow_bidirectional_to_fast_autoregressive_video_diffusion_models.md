@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 55514475bec32a1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Slow Bidirectional to Fast Autoregressive Video Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07772](https://arxiv.org/abs/2412.07772)  
 **Code**: [https://causvid.github.io/](https://causvid.github.io/) (Project page + Code)  
 **Area**: Diffusion Models  
-**Keywords**: Video Generation, Autoregressive Diffusion, Distillation, KV Cache, Real-time Video
+**Keywords**: Video Generation, Autoregressive Diffusion, Distillation, KV Cache, Real-time Video  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/](https://en.papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/)  
 
 ## TL;DR
 CausVid distills a pre-trained bidirectional video diffusion Transformer into an autoregressive 4-step causal generator through asymmetric distillation. Combined with ODE initialization and KV caching, it achieves streaming video generation at 9.4 FPS (160× faster than CogVideoX) and ranks first on the VBench-Long benchmark with a score of 84.27.

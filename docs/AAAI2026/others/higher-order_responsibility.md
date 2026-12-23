@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: df85687e15df0d66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/higher-order_responsibility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/higher-order_responsibility/) for clean math rendering, diagrams, and cross-venue search.
+
 # Higher-Order Responsibility
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.01003](https://arxiv.org/abs/2506.01003)  
 **Code**: None  
 **Area**: AI Ethics / Computational Social Choice / Formal Methods
-**Keywords**: higher-order responsibility, responsibility gap, sequential decision-making, computational complexity, polynomial hierarchy
+**Keywords**: higher-order responsibility, responsibility gap, sequential decision-making, computational complexity, polynomial hierarchy  
+**Web**: [https://en.papernotes.org/AAAI2026/others/higher-order_responsibility/](https://en.papernotes.org/AAAI2026/others/higher-order_responsibility/)  
 
 ## TL;DR
 

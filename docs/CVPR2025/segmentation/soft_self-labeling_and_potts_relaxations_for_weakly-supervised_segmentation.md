@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44b2a28ad522eded
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Self-Labeling and Potts Relaxations for Weakly-Supervised Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.01721](https://arxiv.org/abs/2507.01721)  
 **Code**: [https://vision.cs.uwaterloo.ca/code](https://vision.cs.uwaterloo.ca/code)  
 **Area**: Image Segmentation / Weakly-Supervised Learning  
-**Keywords**: Weakly-Supervised Semantic Segmentation, Soft Pseudo-Labels, Potts Relaxation, Collision Cross-Entropy, Scribble Supervision
+**Keywords**: Weakly-Supervised Semantic Segmentation, Soft Pseudo-Labels, Potts Relaxation, Collision Cross-Entropy, Scribble Supervision  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/)  
 
 ## TL;DR
 

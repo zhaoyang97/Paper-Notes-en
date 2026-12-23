@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8ba5708b008b71d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual Multi-Armed Bandits with Minimum Aggregated Revenue Constraints
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8ba5708b008b71d1
 **Code**: Not released  
 **Area**: learning theory  
 **Keywords**: multi-armed bandits, contextual bandits, constrained bandits, revenue guarantee, regret bound, linear programming  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/](https://en.papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/)  
 
 ## TL;DR
 This paper studies a new setting of "Contextual Bandits + Minimum Aggregated Revenue Constraints per arm" (MAB-ARC). It characterizes the optimal allocation using linear programming (LP), proposes two algorithms—Optimistic (OLP) and Optimistic-Pessimistic (OPLP)—and proves via lower bounds that once contexts are introduced, the "free exploration" property relied upon in prior work fails, reactivating the exploration-exploitation tradeoff.

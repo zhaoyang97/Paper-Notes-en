@@ -12,13 +12,17 @@ date: 2026-11-10
 content_hash: eec172c1312b5c92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying and Mitigating Bottlenecks in Role-Playing Agents: A Systematic Study of Disentangling Character Profile Axes
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1590/)  
 **Code**: [https://github.com/yonghyun010102/RPA_Bottleneck.git](https://github.com/yonghyun010102/RPA_Bottleneck.git)  
 **Area**: LLM Reasoning / Role-Playing Agents / Alignment Bottlenecks  
-**Keywords**: Role-Playing Agents, Profile Disentanglement, Disposition Bottleneck, Alignment Tax, Field-Aware Contrastive Decoding
+**Keywords**: Role-Playing Agents, Profile Disentanglement, Disposition Bottleneck, Alignment Tax, Field-Aware Contrastive Decoding  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/](https://en.papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/)  
 
 ## TL;DR
 This work systematically disentangles character profiles along three axes—Familiarity (Known vs. Unknown), Structure (Structured vs. Unstructured), and Disposition (Moral vs. Immoral)—revealing that post-SFT alignment suppression on value-laden fields is the dominant bottleneck in role-playing agents, and introduces Field-Aware Contrastive Decoding (FACD) to significantly close this gap without parameter updates or sacrificing moral persona quality.

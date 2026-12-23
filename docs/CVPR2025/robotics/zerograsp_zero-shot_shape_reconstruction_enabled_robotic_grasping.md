@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 335b4965c0f385d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/zerograsp_zero-shot_shape_reconstruction_enabled_robotic_grasping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/zerograsp_zero-shot_shape_reconstruction_enabled_robotic_grasping/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeroGrasp: Zero-Shot Shape Reconstruction Enabled Robotic Grasping
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.10857](https://arxiv.org/abs/2504.10857)  
 **Code**: [https://sh8.io/#/zerograsp](https://sh8.io/#/zerograsp)  
 **Area**: 3D Vision / Robotic Grasping  
-**Keywords**: Zero-shot grasping, 3D reconstruction, Octree, Occlusion reasoning, Grasp pose prediction
+**Keywords**: Zero-shot grasping, 3D reconstruction, Octree, Occlusion reasoning, Grasp pose prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/zerograsp_zero-shot_shape_reconstruction_enabled_robotic_grasping/](https://en.papernotes.org/CVPR2025/robotics/zerograsp_zero-shot_shape_reconstruction_enabled_robotic_grasping/)  
 
 ## TL;DR
 

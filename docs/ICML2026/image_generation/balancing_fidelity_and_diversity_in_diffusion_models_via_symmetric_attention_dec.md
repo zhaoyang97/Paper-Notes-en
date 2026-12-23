@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2e4e4aa2aeae4db7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/balancing_fidelity_and_diversity_in_diffusion_models_via_symmetric_attention_dec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/balancing_fidelity_and_diversity_in_diffusion_models_via_symmetric_attention_dec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing Fidelity and Diversity in Diffusion Models via Symmetric Attention Decomposition: Hopfield Perspective
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2e4e4aa2aeae4db7
 **Code**: https://github.com (Available)  
 **Area**: Diffusion Models  
 **Keywords**: Attention decomposition, Hopfield Network, Fidelity-diversity trade-off, Skew-symmetric perturbation, Associative memory  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/balancing_fidelity_and_diversity_in_diffusion_models_via_symmetric_attention_dec/](https://en.papernotes.org/ICML2026/image_generation/balancing_fidelity_and_diversity_in_diffusion_models_via_symmetric_attention_dec/)  
 
 ## TL;DR
 Decomposes the $\mathbf{QK}^\top$ attention matrix in diffusion models into symmetric components (energy landscape) and anti-symmetric components (circulatory dynamics), derives Hopfield-style stability measures to diagnose metastable mixing, and achieves a training-free controllable fidelity-diversity trade-off by regulating the anti-symmetric component.

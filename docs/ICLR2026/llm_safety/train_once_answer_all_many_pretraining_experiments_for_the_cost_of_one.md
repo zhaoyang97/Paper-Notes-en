@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04a09a6a608de18d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/train_once_answer_all_many_pretraining_experiments_for_the_cost_of_one/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/train_once_answer_all_many_pretraining_experiments_for_the_cost_of_one/) for clean math rendering, diagrams, and cross-venue search.
+
 # Train Once, Answer All: Many Pretraining Experiments for the Cost of One
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23383](https://arxiv.org/abs/2509.23383)  
 **Code**: [Python Package](https://arxiv.org/abs/2509.23383) (OLMo-2 experimental package provided)  
 **Area**: AI Safety  
-**Keywords**: Pretraining Experiments, LLM, Experiment Independence, Continual Pretraining, Data Contamination
+**Keywords**: Pretraining Experiments, LLM, Experiment Independence, Continual Pretraining, Data Contamination  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/train_once_answer_all_many_pretraining_experiments_for_the_cost_of_one/](https://en.papernotes.org/ICLR2026/llm_safety/train_once_answer_all_many_pretraining_experiments_for_the_cost_of_one/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1739ce08449db27a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/test-time_alignment_of_text-to-image_diffusion_models_via_null-text_embedding_op/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/test-time_alignment_of_text-to-image_diffusion_models_via_null-text_embedding_op/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Alignment of Text-to-Image Diffusion Models via Null-Text Embedding Optimisation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Test-Time_Alignment_of_Text-to-Image_Diffusion_Models_via_Null-Text_Embedding_Optimisation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Test-time alignment, reward alignment, null-text embedding, Classifier-Free Guidance, reward hacking
+**Keywords**: Test-time alignment, reward alignment, null-text embedding, Classifier-Free Guidance, reward hacking  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/test-time_alignment_of_text-to-image_diffusion_models_via_null-text_embedding_op/](https://en.papernotes.org/CVPR2026/image_generation/test-time_alignment_of_text-to-image_diffusion_models_via_null-text_embedding_op/)  
 
 ## TL;DR
 Instead of modifying model weights or perturbing noise/latents, this method optimizes only the "null-text embedding" within Classifier-Free Guidance (CFG). This allows the diffusion model to align with target rewards during the inference phase. Since the text embedding space is a structured semantic manifold, this approach achieves SOTA rewards without "cheating" via non-semantic noise (reward hacking).

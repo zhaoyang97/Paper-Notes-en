@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9fb4dfbf3bb36d46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/likephys_evaluating_intuitive_physics_understanding_in_video_diffusion_models_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/likephys_evaluating_intuitive_physics_understanding_in_video_diffusion_models_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LikePhys: Evaluating Intuitive Physics Understanding in Video Diffusion Models via Likelihood Preference
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9fb4dfbf3bb36d46
 **Code**: [https://yuanjianhao508.github.io/LikePhys/](https://yuanjianhao508.github.io/LikePhys/)  
 **Area**: Video Generation / Intuitive Physics Evaluation  
 **Keywords**: Video Diffusion Models, Intuitive Physics, Likelihood Preference, Violation-of-Expectation Paradigm, World Models, Training-free Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/likephys_evaluating_intuitive_physics_understanding_in_video_diffusion_models_vi/](https://en.papernotes.org/ICLR2026/video_generation/likephys_evaluating_intuitive_physics_understanding_in_video_diffusion_models_vi/)  
 
 ## TL;DR
 LikePhys utilizes the denoising loss of diffusion models as a proxy for ELBO likelihood to compare "physically plausible vs. implausible" synthetic video pairs. This facilitates a training-free quantification of the intuitive physics understanding in video diffusion models, providing the PPE evaluation metric which aligns highly with human preferences.

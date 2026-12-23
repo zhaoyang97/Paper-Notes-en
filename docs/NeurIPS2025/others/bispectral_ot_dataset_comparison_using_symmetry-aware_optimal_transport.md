@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8768083401be1275
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/bispectral_ot_dataset_comparison_using_symmetry-aware_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/bispectral_ot_dataset_comparison_using_symmetry-aware_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bispectral OT: Dataset Comparison using Symmetry-Aware Optimal Transport
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20678](https://arxiv.org/abs/2509.20678)  
 **Code**: [https://github.com/annabel-ma/bispectral-ot](https://github.com/annabel-ma/bispectral-ot)  
 **Area**: Machine Learning Theory
-**Keywords**: optimal transport, bispectrum, symmetry invariance, dataset comparison, Fourier transform
+**Keywords**: optimal transport, bispectrum, symmetry invariance, dataset comparison, Fourier transform  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/bispectral_ot_dataset_comparison_using_symmetry-aware_optimal_transport/](https://en.papernotes.org/NeurIPS2025/others/bispectral_ot_dataset_comparison_using_symmetry-aware_optimal_transport/)  
 
 ## TL;DR
 This paper proposes Bispectral Optimal Transport (BOT), which replaces the cost matrix in discrete optimal transport from raw pixel distances to bispectrum (group Fourier invariant) distances, enabling transport plans to eliminate group-action-induced variation (e.g., rotation) while preserving signal structure. On rotation-augmented MNIST and related datasets, the class-preservation accuracy improves from 33% to 84%.

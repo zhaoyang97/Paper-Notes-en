@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29464eda5db536da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Negative Interference in Multilingual Sequential Knowledge Editing through Null-Space Constraints
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.10800](https://arxiv.org/abs/2506.10800)  
 **Code**: [Yes (GitHub)](https://github.com/VRCMF/LangEdit.git)  
 **Area**: LLM (Other)  
-**Keywords**: Multilingual Knowledge Editing, Null-Space Projection, Negative Interference, Sequential Editing, LLMs
+**Keywords**: Multilingual Knowledge Editing, Null-Space Projection, Negative Interference, Sequential Editing, LLMs  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/](https://en.papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/)  
 
 ## TL;DR
 

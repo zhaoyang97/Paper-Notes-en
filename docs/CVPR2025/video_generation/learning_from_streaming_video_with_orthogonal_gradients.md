@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f66590c736ce5a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Streaming Video with Orthogonal Gradients
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01961](https://arxiv.org/abs/2504.01961)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Streaming Video Learning, Orthogonal Gradients, Optimizer Design, Temporal Correlation, Non-IID Training
+**Keywords**: Streaming Video Learning, Orthogonal Gradients, Optimizer Design, Temporal Correlation, Non-IID Training  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/](https://en.papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/)  
 
 ## TL;DR
 Addressing the issue of gradient redundancy and model collapse caused by highly correlated continuous frames in streaming video learning, an Orthogonal Optimizer is proposed. By projecting the current gradient onto the orthogonal component of historical gradients for decorrelation, it can be seamlessly integrated into SGD/AdamW. It significantly recovers the performance loss of transitioning from shuffled training to sequential training across three scenarios: DoRA, VideoMAE, and future prediction.

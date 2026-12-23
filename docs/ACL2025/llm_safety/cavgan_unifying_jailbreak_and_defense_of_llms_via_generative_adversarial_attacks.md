@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f24cc16e94aff07e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAVGAN: Unifying Jailbreak and Defense of LLMs via Generative Adversarial Attacks
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: f24cc16e94aff07e
 **Code**: [GitHub](https://github.com/NLPGM/CAVGAN)  
 **Institution**: School of Computer Science, Wuhan University; Zhongguancun Laboratory  
 **Area**: AI Safety  
-**Keywords**: Jailbreak attack, defense, GAN, concept activation vector, LLM safety, adversarial training
+**Keywords**: Jailbreak attack, defense, GAN, concept activation vector, LLM safety, adversarial training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/](https://en.papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/)  
 
 ## TL;DR
 

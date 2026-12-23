@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19738c1babdef76b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSWorld-MCP: Benchmarking MCP Tool Invocation in Computer-Use Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rceD6wwt4B](https://openreview.net/forum?id=rceD6wwt4B)  
 **Code**: https://osworld-mcp.github.io  
 **Area**: Agent / Multimodal VLM / Benchmark  
-**Keywords**: Computer-use Agents, MCP Tool Invocation, GUI-Tool Mixed Decision Making, Automatic Tool Generation, Evaluation Benchmark
+**Keywords**: Computer-use Agents, MCP Tool Invocation, GUI-Tool Mixed Decision Making, Automatic Tool Generation, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/](https://en.papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/)  
 
 ## TL;DR
 OSWorld-MCP injects 158 high-quality MCP tools into the OSWorld real-world computer environment, enabling multimodal agents to autonomously choose between "invoking a tool" and "interacting with the GUI" at each step. This marks the first time tool invocation, GUI operation, and mixed decision-making capabilities are evaluated within a unified framework. Results show that MCP tools generally improve success rates (e.g., OpenAI o3 improves from 8.3% to 17.6% within 15 steps), but the highest tool invocation rate among models is only 33.3%, indicating that existing agents are far from mastering tool usage.

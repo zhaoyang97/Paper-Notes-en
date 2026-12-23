@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26553c993ba7ee21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/optimization/ambik_dataset_of_ambiguous_tasks_in_kitchen_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/optimization/ambik_dataset_of_ambiguous_tasks_in_kitchen_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # AmbiK: Dataset of Ambiguous Tasks in Kitchen Environment
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04089](https://arxiv.org/abs/2506.04089)  
 **Code**: [https://github.com/cog-model/AmbiK-dataset](https://github.com/cog-model/AmbiK-dataset)  
 **Area**: Others  
-**Keywords**: Ambiguity Detection, Robot Task Planning, Kitchen Environment, Conformal Prediction, Benchmark
+**Keywords**: Ambiguity Detection, Robot Task Planning, Kitchen Environment, Conformal Prediction, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/optimization/ambik_dataset_of_ambiguous_tasks_in_kitchen_environment/](https://en.papernotes.org/ACL2025/optimization/ambik_dataset_of_ambiguous_tasks_in_kitchen_environment/)  
 
 ## TL;DR
 Proposes AmbiK, a text-only dataset dedicated to detecting ambiguous instructions in kitchen environments. It contains 1,000 pairs of ambiguous/unambiguous instructions categorized by three ambiguity types (user preference, common sense, and safety). Multiple conformal prediction-based ambiguity detection methods are evaluated, revealing that existing methods perform poorly on this benchmark.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3a34861c7f15a2e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two-Layer Convolutional Autoencoders Trained on Normal Data Provably Detect Unseen Anomalies
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FnbGlnKbIU](https://openreview.net/forum?id=FnbGlnKbIU)  
 **Code**: None  
 **Area**: Learning Theory / Anomaly Detection / Feature Learning  
-**Keywords**: Reconstruction-Based Anomaly Detection, Convolutional Autoencoder, Feature Learning, Cone Set, Training Dynamics
+**Keywords**: Reconstruction-Based Anomaly Detection, Convolutional Autoencoder, Feature Learning, Cone Set, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/](https://en.papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/)  
 
 ## TL;DR
 Utilizing feature learning tools, this paper provides the first provable theoretical explanation for why a two-layer convolutional autoencoder can detect unseen anomalies when trained only on normal data: during training, convolutional kernels are absorbed by a "cone set" of normal features and align with these feature directions; consequently, they show almost no response to signals where patches are replaced by anomalies, leading to significantly higher reconstruction errors for anomalies compared to normal data.

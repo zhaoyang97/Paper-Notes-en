@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1945abd79e0998f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/generalizable_prompt_tuning_for_audio-language_models_via_semantic_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/generalizable_prompt_tuning_for_audio-language_models_via_semantic_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEPT: Semantically Expanded Prompt Tuning for Audio-Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.20867](https://arxiv.org/abs/2601.20867)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Prompt Tuning, Audio-Language Models, Semantic Expansion, Base-New Tradeoff, Generalization
+**Keywords**: Prompt Tuning, Audio-Language Models, Semantic Expansion, Base-New Tradeoff, Generalization  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/generalizable_prompt_tuning_for_audio-language_models_via_semantic_expansion/](https://en.papernotes.org/ACL2026/audio_speech/generalizable_prompt_tuning_for_audio-language_models_via_semantic_expansion/)  
 
 ## TL;DR
 

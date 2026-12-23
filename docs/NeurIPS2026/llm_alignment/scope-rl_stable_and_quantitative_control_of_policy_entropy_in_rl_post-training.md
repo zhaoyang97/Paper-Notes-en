@@ -14,6 +14,9 @@ tags:
 content_hash: ee34591e10542b5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCOPE-RL: Stable and Quantitative Control of Policy Entropy in RL Post-Training
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: ee34591e10542b5d
 **Code**: [https://github.com/597358816/SCOPE-RL](https://github.com/597358816/SCOPE-RL)  
 **Area**: Alignment & RLHF  
 **Keywords**: RL post-training, GRPO, policy entropy collapse, temperature-adaptive regularization, positive sample filtering  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/](https://en.papernotes.org/NeurIPS2026/llm_alignment/scope-rl_stable_and_quantitative_control_of_policy_entropy_in_rl_post-training/)  
 
 ## TL;DR
 

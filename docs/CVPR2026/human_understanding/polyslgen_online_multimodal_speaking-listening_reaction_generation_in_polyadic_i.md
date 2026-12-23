@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f651d71654aec421
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/polyslgen_online_multimodal_speaking-listening_reaction_generation_in_polyadic_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/polyslgen_online_multimodal_speaking-listening_reaction_generation_in_polyadic_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolySLGen: Online Multimodal Speaking-Listening Reaction Generation in Polyadic Interaction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_PolySLGen_Online_Multimodal_Speaking-Listening_Reaction_Generation_in_Polyadic_Interaction_CVPR_2026_paper.html)  
 **Code**: https://github.com/zylinzy/PolySLGen  
 **Area**: Human Understanding / Multimodal Reaction Generation  
-**Keywords**: Multi-party interaction, reaction generation, speaking-listening, turn-taking modeling, Multimodal LLM
+**Keywords**: Multi-party interaction, reaction generation, speaking-listening, turn-taking modeling, Multimodal LLM  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/polyslgen_online_multimodal_speaking-listening_reaction_generation_in_polyadic_i/](https://en.papernotes.org/CVPR2026/human_understanding/polyslgen_online_multimodal_speaking-listening_reaction_generation_in_polyadic_i/)  
 
 ## TL;DR
 PolySLGen feeds past speech and motion of a multi-person group into a LoRA-fine-tuned LLM to online generate the target participant's future speech, body motion, and a "speaking state score." By unifying multi-person non-verbal signals with a Pose Fusion module and a Social Cue Encoder, it models both speaking and listening behaviors. It significantly outperforms baselines that naively extend dyadic methods to polyadic settings in terms of motion quality, speech-motion alignment, and speaking state prediction.

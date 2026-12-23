@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 53342c0f8459948b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Fitting on a Gate Quantum Computer
 
 **Conference**: ECCV2024  
 **arXiv**: [2409.02006](https://arxiv.org/abs/2409.02006)  
 **Code**: TBD  
 **Area**: Physics  
-**Keywords**: quantum computing, robust fitting, consensus maximization, Boolean influence, gate quantum computer, Bernstein-Vazirani circuit
+**Keywords**: quantum computing, robust fitting, consensus maximization, Boolean influence, gate quantum computer, Bernstein-Vazirani circuit  
+**Web**: [https://en.papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/](https://en.papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)  
 
 ## TL;DR
 

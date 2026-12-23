@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 857cc57e875e5b3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/can_multi-modal_llms_provide_live_step-by-step_task_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/can_multi-modal_llms_provide_live_step-by-step_task_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Multi-Modal LLMs Provide Live Step-by-Step Task Guidance?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.21998](https://arxiv.org/abs/2511.21998)  
 **Code**: [GitHub](https://github.com/qualcomm-ai-research/livemamba)  
 **Area**: Multimodal VLM
-**Keywords**: streaming video understanding, interactive guidance, error detection, Mamba, step-by-step guidance
+**Keywords**: streaming video understanding, interactive guidance, error detection, Mamba, step-by-step guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/can_multi-modal_llms_provide_live_step-by-step_task_guidance/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/can_multi-modal_llms_provide_live_step-by-step_task_guidance/)  
 
 ## TL;DR
 

@@ -11,6 +11,10 @@ tags:
 date: 2026-05-08
 content_hash: 4583f1466cbc269f
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMReD: A Cross-Modal Benchmark for Dense Context Reasoning
 
 **Conference**: ICLR 2026  
@@ -18,6 +22,7 @@ content_hash: 4583f1466cbc269f
 **Code**: To be confirmed  
 **Area**: Multimodal Reasoning / Long-context Evaluation  
 **Keywords**: Long-context Reasoning, Dense Context, Multimodal Benchmark, NIAH, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/)  
 
 ## TL;DR
 MMReD constructs a "room-character" randomly-evolving visual sequence environment, upgrading long-context reasoning from "needle-in-a-haystack retrieval" to "dense reasoning that requires uniform attention to the entire context." It reveals that nearly 30 LLMs/LVLMs, ranging from GPT-4o to reasoning-specialized models, systematically collapse as the sequence length grows, a limitation that SFT/GRPO fine-tuning fails to mitigate.

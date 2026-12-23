@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91f4095a73e27da9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unbiased and Second-Order-Free Training for High-Dimensional PDEs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14643](https://arxiv.org/abs/2605.14643)  
 **Code**: https://github.com/seojaemin22/Un-EM-BSDE (Available)  
 **Area**: Scientific Computing / Neural PDE Solvers  
-**Keywords**: BSDE, High-dimensional PDEs, Euler-Maruyama, Unbiased estimation, Second-order-free
+**Keywords**: BSDE, High-dimensional PDEs, Euler-Maruyama, Unbiased estimation, Second-order-free  
+**Web**: [https://en.papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/](https://en.papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/)  
 
 ## TL;DR
 This paper addresses the discretization bias issue in EM-BSDE training loss by proposing Un-EM-BSDE: it forms an unbiased estimator by taking the "product" of single-step errors averaged over two independent Monte Carlo sub-samples. This approach eliminates bias without requiring the Hessian, achieving the accuracy of Heun-BSDE / FS-PINNs on benchmarks such as HJB, BSB, and AC, while training time remains only 1.79× that of EM-BSDE (compared to 42.91× for Heun-BSDE and 32.07× for FS-PINNs).

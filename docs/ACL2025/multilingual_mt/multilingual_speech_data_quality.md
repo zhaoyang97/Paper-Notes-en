@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42e18541fde5233c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_speech_data_quality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_speech_data_quality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Quality Issues in Multilingual Speech Datasets: The Need for Sociolinguistic Awareness and Proactive Language Planning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.17525](https://arxiv.org/abs/2506.17525)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Multilingual Speech Datasets, Data Quality Audit, Sociolinguistics, Language Planning, Low-Resource Languages
+**Keywords**: Multilingual Speech Datasets, Data Quality Audit, Sociolinguistics, Language Planning, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_speech_data_quality/](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_speech_data_quality/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95b354bb7a5130a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Preference Optimization via Dynamic Target Margins
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2506.03690](https://arxiv.org/abs/2506.03690)  
 **Code**: [https://github.com/sunjie279/gammaPO](https://github.com/sunjie279/gammaPO)  
 **Area**: RLHF Alignment  
-**Keywords**: Preference Optimization, Dynamic Margin, Noise Robustness, DPO Improvement, Reward Margin
+**Keywords**: Preference Optimization, Dynamic Margin, Noise Robustness, DPO Improvement, Reward Margin  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins/](https://en.papernotes.org/ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins/)  
 
 ## TL;DR
 

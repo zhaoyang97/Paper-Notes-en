@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff40d0d68bc94dc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/depth_stereo/mvsmamba_multi-view_stereo_with_state_space_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/depth_stereo/mvsmamba_multi-view_stereo_with_state_space_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVSMamba: Multi-View Stereo with State Space Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01315](https://arxiv.org/abs/2511.01315)  
 **Code**: [https://github.com/JianfeiJ/MVSMamba](https://github.com/JianfeiJ/MVSMamba)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Multi-View Stereo, Mamba, State Space Model, Feature Matching, Depth Estimation
+**Keywords**: Multi-View Stereo, Mamba, State Space Model, Feature Matching, Depth Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/depth_stereo/mvsmamba_multi-view_stereo_with_state_space_model/](https://en.papernotes.org/NeurIPS2025/depth_stereo/mvsmamba_multi-view_stereo_with_state_space_model/)  
 
 ## TL;DR
 

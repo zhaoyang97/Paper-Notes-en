@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2a1b70214d04710b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Conformal Risk Control: Distribution-Free Tail Guarantees via Bayesian Quadrature
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Esfeh_Spectral_Conformal_Risk_Control_Distribution-Free_Tail_Guarantees_via_Bayesian_Quadrature_CVPR_2026_paper.html)  
 **Code**: https://github.com/MohammadMahdiKazemi/BQ_SRC (will be public)  
 **Area**: Conformal Risk Control / Uncertainty Quantification / Safe Deployment Theory  
-**Keywords**: Conformal Prediction, Spectral Risk, CVaR, Binomial Confidence Lower Bound, Bayesian Quadrature
+**Keywords**: Conformal Prediction, Spectral Risk, CVaR, Binomial Confidence Lower Bound, Bayesian Quadrature  
+**Web**: [https://en.papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/](https://en.papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/)  
 
 ## TL;DR
 This paper proposes BQ-SRC, extending conformal risk control from "averaging loss" to "managing high-cost tail errors" using spectral risk (such as CVaR). By constructing a distribution-free risk upper envelope from a Bayesian quadrature perspective and replacing the DKW inflation with an exact binomial confidence lower bound, the method reduces Monte Carlo conservatism by approximately 3x. It maintains finite-sample tail risk guarantees with smaller prediction sets across tasks including synthetic regression, multi-label classification, and semantic segmentation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caf21d65c98a9576
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/taskcraft_automated_generation_of_agentic_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/taskcraft_automated_generation_of_agentic_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaskCraft: Automated Generation of Agentic Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UJFCyrYM1V](https://openreview.net/forum?id=UJFCyrYM1V)  
 **Code**: https://github.com/OPPO-PersonalAI/TaskCraft  
 **Area**: Agent  
-**Keywords**: agentic task generation, tool calling, multi-hop reasoning, rejection sampling, controllable difficulty
+**Keywords**: agentic task generation, tool calling, multi-hop reasoning, rejection sampling, controllable difficulty  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/taskcraft_automated_generation_of_agentic_tasks/](https://en.papernotes.org/ICLR2026/llm_agent/taskcraft_automated_generation_of_agentic_tasks/)  
 
 ## TL;DR
 TaskCraft proposes the first workflow for fully automated generation of scalable, multi-tool, and verifiable agentic tasks. It starts by creating single-tool "atomic tasks," then incrementally increases difficulty through depth expansion (recursively finding supersets) and breadth expansion (merging subtasks), complemented by an efficient incremental verification process that only checks changes. This yields 41k tool-intensive tasks, and SFT/RL training on this data achieves SOTA performance across four agent benchmarks.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ca311808653ba7e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ca311808653ba7e7
 **Code**: [https://github.com/yoavgur/mixing-mechs](https://github.com/yoavgur/mixing-mechs)  
 **Area**: Mechanistic Interpretability / In-Context Reasoning  
 **Keywords**: Entity binding, variable binding, mechanistic interpretability, causal abstraction, lost-in-the-middle, interchange intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/](https://en.papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/)  
 
 ## TL;DR
 This paper reveals that language models do not rely solely on the previously recognized **positional mechanism** to retrieve "bound entities" in-context. Instead, they employ a mixture of positional, lexical, and reflexive mechanisms. Based on this, the authors construct a position-weighted causal model that replicates the model's next-token distribution with 95% faithfulness and explains the "lost-in-the-middle" phenomenon in long contexts.

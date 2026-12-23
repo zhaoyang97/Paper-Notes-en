@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 59bc757c06ab825d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/forestlpr_lidar_place_recognition_in_forests_attentioning_multiple_bev_density_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/forestlpr_lidar_place_recognition_in_forests_attentioning_multiple_bev_density_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForestLPR: LiDAR Place Recognition in Forests Attentioning Multiple BEV Density Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04475](https://arxiv.org/abs/2503.04475)  
 **Code**: [shenyanqing1105/ForestLPR-CVPR2025](https://github.com/shenyanqing1105/ForestLPR-CVPR2025)  
 **Area**: Autonomous Driving  
-**Keywords**: Place Recognition, LiDAR, BEV Density Maps, Forest Environments, Multi-height Interaction, Rotation Invariance
+**Keywords**: Place Recognition, LiDAR, BEV Density Maps, Forest Environments, Multi-height Interaction, Rotation Invariance  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/forestlpr_lidar_place_recognition_in_forests_attentioning_multiple_bev_density_i/](https://en.papernotes.org/CVPR2025/autonomous_driving/forestlpr_lidar_place_recognition_in_forests_attentioning_multiple_bev_density_i/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56a241dbf9403b17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching VLMs to Admit Uncertainty in OCR from Lossy Visual Inputs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zyCjizqOxB](https://openreview.net/forum?id=zyCjizqOxB)  
 **Code**: https://github.com/NikoGuan/Uncertainty_OCR  
 **Area**: Multimodal VLM  
-**Keywords**: Uncertainty-aware OCR, Visual Language Model, Hallucination, GRPO, Degraded Documents
+**Keywords**: Uncertainty-aware OCR, Visual Language Model, Hallucination, GRPO, Degraded Documents  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/](https://en.papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/)  
 
 ## TL;DR
 Addressing the hallucination issue where VLMs "fluently fabricate typos without warning" on blurry/degraded documents, this paper teaches models to frame uncertain segments with `<C>...</C>` tags during transcription. By employing a "pseudo-label cold start + multi-objective reward GRPO" training strategy, the model achieves a word-level F1 of 0.685 for uncertainty labels on the self-built Blur-OCR benchmark without sacrificing transcription accuracy.

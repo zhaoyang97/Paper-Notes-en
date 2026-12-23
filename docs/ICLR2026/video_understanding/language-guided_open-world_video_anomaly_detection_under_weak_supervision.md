@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed53598190baad2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/language-guided_open-world_video_anomaly_detection_under_weak_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/language-guided_open-world_video_anomaly_detection_under_weak_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-guided Open-world Video Anomaly Detection under Weak Supervision
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.13160](https://arxiv.org/abs/2503.13160)  
 **Code**: [GitHub](https://github.com/Kamino666/LaGoVAD-PreVAD)  
 **Area**: Video Generation  
-**Keywords**: Video Anomaly Detection, Open World, Language-guided, Concept Drift, Weak Supervision
+**Keywords**: Video Anomaly Detection, Open World, Language-guided, Concept Drift, Weak Supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/language-guided_open-world_video_anomaly_detection_under_weak_supervision/](https://en.papernotes.org/ICLR2026/video_understanding/language-guided_open-world_video_anomaly_detection_under_weak_supervision/)  
 
 ## TL;DR
 

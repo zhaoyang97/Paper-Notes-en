@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f5cb9bc6b71c041
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/clamp_3_universal_music_information_retrieval_across_unaligned_modalities_and_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/clamp_3_universal_music_information_retrieval_across_unaligned_modalities_and_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.10362](https://arxiv.org/abs/2502.10362)  
 **Code**: [https://github.com/sanderwood/clamp3](https://github.com/sanderwood/clamp3)  
 **Area**: Speech  
-**Keywords**: Music Information Retrieval, Multimodal Alignment, Cross-Lingual Generalization, Contrastive Learning, Retrieval-Augmented Generation
+**Keywords**: Music Information Retrieval, Multimodal Alignment, Cross-Lingual Generalization, Contrastive Learning, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/clamp_3_universal_music_information_retrieval_across_unaligned_modalities_and_un/](https://en.papernotes.org/ACL2025/audio_speech/clamp_3_universal_music_information_retrieval_across_unaligned_modalities_and_un/)  
 
 ## TL;DR
 

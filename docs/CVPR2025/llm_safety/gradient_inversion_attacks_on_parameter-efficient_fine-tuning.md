@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48287a500090fc56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Inversion Attacks on Parameter-Efficient Fine-Tuning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.04453](https://arxiv.org/abs/2506.04453)  
 **Code**: [https://github.com/info-ucr/PEFTLeak](https://github.com/info-ucr/PEFTLeak)  
 **Area**: Safety  
-**Keywords**: Privacy Attack, Gradient Inversion, PEFT Security, Federated Learning, Adapter Vulnerability
+**Keywords**: Privacy Attack, Gradient Inversion, PEFT Security, Federated Learning, Adapter Vulnerability  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/](https://en.papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/)  
 
 ## TL;DR
 This work demonstrates for the first time that adapter-based PEFT is not privacy-secure in federated learning. A malicious server can design the pre-trained model as an identity mapping, allowing patch embeddings to propagate to the adapter layer unchanged, and analytically reconstruct training images from the adapter gradients (CIFAR-100 SSIM 0.88).

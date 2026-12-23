@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 738f906e2315fcbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/car-lora_training_compression-aware_and_robust_lora_adapters_for_evolving_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/car-lora_training_compression-aware_and_robust_lora_adapters_for_evolving_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAR-LoRA: Training Compression-Aware and Robust LoRA Adapters for Evolving LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5GimteSrgW](https://openreview.net/forum?id=5GimteSrgW)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: LoRA, Quantization-Aware Training, Edge Deployment, Model Evolution, Universal Adapter
+**Keywords**: LoRA, Quantization-Aware Training, Edge Deployment, Model Evolution, Universal Adapter  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/car-lora_training_compression-aware_and_robust_lora_adapters_for_evolving_llms/](https://en.papernotes.org/ICLR2026/model_compression/car-lora_training_compression-aware_and_robust_lora_adapters_for_evolving_llms/)  
 
 ## TL;DR
 CAR-LoRA trains a "compression-aware and temporally robust" universal LoRA adapter by injecting random variations such as quantization, pruning, and layer skipping during training (using compressed weights for the forward pass and full-precision gradients for the backward pass). This allows a single adapter to be deployed directly to edge devices with various compression formats and future evolved base models without retraining, achieving performance close to QLoRA models that are specifically retrained for each configuration.

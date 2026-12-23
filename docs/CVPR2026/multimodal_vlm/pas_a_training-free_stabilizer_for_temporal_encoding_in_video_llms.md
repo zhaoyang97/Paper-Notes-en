@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 209c2c37c8f29ef8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/pas_a_training-free_stabilizer_for_temporal_encoding_in_video_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/pas_a_training-free_stabilizer_for_temporal_encoding_in_video_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAS: A Training-Free Stabilizer for Temporal Encoding in Video LLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_PAS_A_Training-Free_Stabilizer_for_Temporal_Encoding_in_Video_LLMs_CVPR_2026_paper.html)  
 **Code**: https://github.com/Bowen-Sun-0728/PAS  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Video LLM, M-RoPE, Temporal Encoding, Phase Smoothing, Training-Free
+**Keywords**: Video LLM, M-RoPE, Temporal Encoding, Phase Smoothing, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/pas_a_training-free_stabilizer_for_temporal_encoding_in_video_llms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/pas_a_training-free_stabilizer_for_temporal_encoding_in_video_llms/)  
 
 ## TL;DR
 PAS diagnoses the instability of temporal encoding in Video LLMs as "sampling an inverse Fourier temporal kernel with high-frequency ripples." It proposes training-free multi-head inverse phase smoothing—applying small, opposite temporal phase offsets to different attention head queries before standard aggregation. This effectively performs a controlled moving average to smooth out ripples, consistently improving performance across nine video benchmarks with near-zero additional overhead.

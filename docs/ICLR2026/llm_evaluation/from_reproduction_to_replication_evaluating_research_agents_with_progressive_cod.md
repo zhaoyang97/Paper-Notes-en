@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 354913d134d98ffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 354913d134d98ffe
 **Code**: [https://github.com/j1mk1m/AutoExperiment](https://github.com/j1mk1m/AutoExperiment)  
 **Area**: LLM Evaluation / Research Agent Benchmark / Code Generation  
 **Keywords**: Research Agent, Experimental Reproduction, Progressive Code Masking, Pass@k, Interactive Agent, Test-time Computation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/](https://en.papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/)  
 
 ## TL;DR
 The AUTOEXPERIMENT benchmark is proposed: an Agent is provided with a paper, a codebase with several core functions "progressively masked," and execution commands. The Agent must complete the missing code, run experiments, and report results. By adjusting the number of masked functions $n$, the benchmark continuously interpolates between "reproduction" and "replication," quantifying the true capability boundaries of research Agents.

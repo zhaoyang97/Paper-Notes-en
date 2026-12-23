@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c1e8877d3305ab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/a_frustratingly_simple_yet_highly_effective_attack_baseline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/a_frustratingly_simple_yet_highly_effective_attack_baseline/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90% Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.10635](https://arxiv.org/abs/2503.10635)  
 **Code**: [https://github.com/VILA-Lab/M-Attack](https://github.com/VILA-Lab/M-Attack)  
 **Area**: Multimodal VLM / Adversarial Attack
-**Keywords**: Black-box transfer attack, local semantic matching, adversarial perturbation, LVLM safety, model ensemble
+**Keywords**: Black-box transfer attack, local semantic matching, adversarial perturbation, LVLM safety, model ensemble  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/a_frustratingly_simple_yet_highly_effective_attack_baseline/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/a_frustratingly_simple_yet_highly_effective_attack_baseline/)  
 
 ## TL;DR
 

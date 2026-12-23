@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8f75673c11e33ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # DC-Merge: Improving Model Merging with Directional Consistency
 
 **Conference**: CVPR 2026 (Main Track)  
 **arXiv**: [2603.06242](https://arxiv.org/abs/2603.06242)  
 **Code**: [https://github.com/Tobeginwith/DC-Merge](https://github.com/Tobeginwith/DC-Merge)  
 **Area**: Optimization
-**Keywords**: model merging, task vector, singular value decomposition, directional consistency, LoRA
+**Keywords**: model merging, task vector, singular value decomposition, directional consistency, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/](https://en.papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/)  
 
 ## TL;DR
 DC-Merge discovers that the key to model merging lies in maintaining **directional consistency in singular space** between the merged multi-task vector and the original single-task vectors. Through a two-step process of singular value smoothing and projection onto a shared orthogonal subspace, it achieves SOTA results on both Vision and Vision-Language tasks.

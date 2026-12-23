@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 86fd6eecdf387e26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeRS: Towards Extremely Efficient Upcycled Mixture-of-Experts Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01359](https://arxiv.org/abs/2503.01359)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Mixture-of-Experts, Model Compression, Parameter-Efficient, Upcycling, Sparse Matrix
+**Keywords**: Mixture-of-Experts, Model Compression, Parameter-Efficient, Upcycling, Sparse Matrix  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/](https://en.papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/)  
 
 ## TL;DR
 This paper proposes the DeRS (Decompose-Replace-Synthesis) paradigm. By leveraging the extremely high similarity (cosine similarity >0.999) among experts in upcycled MoEs, DeRS decomposes $N$ experts into 1 shared base weight + $N$ lightweight delta weights. By compressing the delta weights via sparsification, quantization, or low-rank representations, it reduces MoE layer parameters by 65% with zero performance degradation, or reduces additional training parameters by 2270-fold.

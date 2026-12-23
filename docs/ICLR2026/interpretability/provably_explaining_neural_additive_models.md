@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f4b31cf7af516d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/provably_explaining_neural_additive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/provably_explaining_neural_additive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Explaining Neural Additive Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17530](https://arxiv.org/abs/2602.17530)  
 **Code**: None  
 **Area**: Interpretability / Formal Verification  
-**Keywords**: Neural Additive Models, Provable Explanations, Cardinally-minimal Explanations, Formal Verification, Explainable AI
+**Keywords**: Neural Additive Models, Provable Explanations, Cardinally-minimal Explanations, Formal Verification, Explainable AI  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/provably_explaining_neural_additive_models/](https://en.papernotes.org/ICLR2026/interpretability/provably_explaining_neural_additive_models/)  
 
 ## TL;DR
 

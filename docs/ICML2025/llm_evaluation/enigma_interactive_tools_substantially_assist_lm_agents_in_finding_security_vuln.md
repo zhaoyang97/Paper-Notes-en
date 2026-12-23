@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c51a6e126a8ae821
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnIGMA: Interactive Tools Substantially Assist LM Agents in Finding Security Vulnerabilities
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.16165](https://arxiv.org/abs/2409.16165)  
 **Code**: [https://github.com/SWE-agent/SWE-agent/tree/v0.7](https://github.com/SWE-agent/SWE-agent/tree/v0.7)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Agent, CTF Challenges, Security Vulnerabilities, Interactive Tools, Cybersecurity
+**Keywords**: LLM Agent, CTF Challenges, Security Vulnerabilities, Interactive Tools, Cybersecurity  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/](https://en.papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/)  
 
 ## TL;DR
 EnIGMA is an LM agent designed to autonomously solve Capture The Flag (CTF) challenges. By introducing novel interactive agent tools (debuggers and server connection utilities), it enables LM agents to execute interactive terminal programs for the first time. It achieves state-of-the-art (SOTA) results across 390 CTF challenges from 4 benchmarks and uncovers "soliloquizing," a new type of hallucination behavior.

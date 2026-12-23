@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cec33a23755578ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionAnyMesh: Physics-Grounded Articulation for Simulation-Ready Digital Twins
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12936](https://arxiv.org/abs/2603.12936)  
 **Code**: Pending  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Articulated Object Modeling, Digital Twins, URDF Generation, VLM Inference, Physics-Constrained Optimization
+**Keywords**: Articulated Object Modeling, Digital Twins, URDF Generation, VLM Inference, Physics-Constrained Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/](https://en.papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/)  
 
 ## TL;DR
 Proposes MotionAnyMesh, a zero-shot framework that eliminates hallucinations by guiding VLM inference with SP4D kinematic priors and guarantees collision-free execution through physics-constrained trajectory optimization. It automatically transforms static 3D meshes into simulation-ready articulated digital twins, achieving a physics execution success rate of 87%, nearly double that of the best existing methods.

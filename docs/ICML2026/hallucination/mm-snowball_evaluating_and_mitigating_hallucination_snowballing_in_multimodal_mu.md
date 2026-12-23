@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f09e7cc7a2c645f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-Snowball: Evaluating and Mitigating Hallucination Snowballing in Multimodal Multi-Turn Dialogue
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00622](https://arxiv.org/abs/2606.00622)  
 **Code**: https://frenkie-chiang.github.io/MM-Snowball (Project Page)  
 **Area**: Hallucination Detection  
-**Keywords**: Multi-turn Dialogue, Hallucination Snowballing, Visual Fading, Training-free Correction, Diagnostic Benchmark
+**Keywords**: Multi-turn Dialogue, Hallucination Snowballing, Visual Fading, Training-free Correction, Diagnostic Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/](https://en.papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/)  
 
 ## TL;DR
 Ours proposes the MM-Snowball benchmark (4992 trajectories of 6-turn adversarial dialogues) to systematically characterize the "hallucination snowballing" phenomenon in Multimodal Large Language Models (MLLMs) during long dialogues. Based on this, ours designs a training-free Conflict-Aware Visual Rectification (CAVR) method that refreshes visual signals at the representation layer and adjudicates text-visual conflicts at the logit layer, significantly flattening the performance collapse curve in later dialogue stages.

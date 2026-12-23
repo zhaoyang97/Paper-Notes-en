@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d39c5dd5252a4d5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information-Theoretic Discrete Diffusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24088](https://arxiv.org/abs/2510.24088)  
 **Code**: [github.com/Dongjae0324/infodis](https://github.com/Dongjae0324/infodis)  
 **Area**: Generative Model Theory / Discrete Diffusion
-**Keywords**: discrete diffusion models, information theory, likelihood estimation, score matching, masked diffusion, I-MMSE
+**Keywords**: discrete diffusion models, information theory, likelihood estimation, score matching, masked diffusion, I-MMSE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/](https://en.papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/)  
 
 ## TL;DR
 This work generalizes the classical I-MMSE identity from continuous diffusion to the discrete domain, establishing the I-MDSE and I-MDCE relations. It proves that DSE/DCE losses are not merely variational upper bounds but **exact decompositions** of the log-likelihood, and derives time-free formulas, conditional likelihood estimators, and coupled likelihood-ratio estimators. The proposed methods are validated on large-scale models such as LLaDA, demonstrating low variance and out-of-distribution detection capability.

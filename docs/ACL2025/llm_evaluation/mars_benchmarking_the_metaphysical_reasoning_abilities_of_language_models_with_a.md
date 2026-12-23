@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: c2827f08ed47105c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/mars_benchmarking_the_metaphysical_reasoning_abilities_of_language_models_with_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/mars_benchmarking_the_metaphysical_reasoning_abilities_of_language_models_with_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS: Benchmarking the Metaphysical Reasoning Abilities of Language Models with a Multi-task Evaluation Dataset
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.02106](https://arxiv.org/abs/2406.02106)  
 **Code**: [GitHub](https://github.com/HKUST-KnowComp/MARS)  
-**Authors**: Weiqi Wang, Yangqiu Song (HKUST)
+**Authors**: Weiqi Wang, Yangqiu Song (HKUST)  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/mars_benchmarking_the_metaphysical_reasoning_abilities_of_language_models_with_a/](https://en.papernotes.org/ACL2025/llm_evaluation/mars_benchmarking_the_metaphysical_reasoning_abilities_of_language_models_with_a/)  
 
 ## TL;DR
 

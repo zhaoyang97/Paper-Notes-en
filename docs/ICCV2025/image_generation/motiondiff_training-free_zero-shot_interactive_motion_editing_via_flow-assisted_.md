@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3d4b8c9e25a7ee9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/motiondiff_training-free_zero-shot_interactive_motion_editing_via_flow-assisted_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/motiondiff_training-free_zero-shot_interactive_motion_editing_via_flow-assisted_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionDiff: Training-Free Zero-Shot Interactive Motion Editing via Flow-Assisted Multi-View Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.17695](https://arxiv.org/abs/2503.17695)  
 **Code**: None  
 **Area**: Image Editing / Motion Editing
-**Keywords**: Motion Editing, Optical Flow Guidance, Multi-View Consistency, Training-Free Diffusion, 3D Point Cloud
+**Keywords**: Motion Editing, Optical Flow Guidance, Multi-View Consistency, Training-Free Diffusion, 3D Point Cloud  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/motiondiff_training-free_zero-shot_interactive_motion_editing_via_flow-assisted_/](https://en.papernotes.org/ICCV2025/image_generation/motiondiff_training-free_zero-shot_interactive_motion_editing_via_flow-assisted_/)  
 
 ## TL;DR
 

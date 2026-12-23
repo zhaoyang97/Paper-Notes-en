@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2b4289bb5c9264f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Semi-Implicit Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.06778](https://arxiv.org/abs/2506.06778)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Semi-Implicit Distributions, Diffusion Model Distillation, Continuous Time, Multi-step Generation, Variational Inference
+**Keywords**: Semi-Implicit Distributions, Diffusion Model Distillation, Continuous Time, Multi-step Generation, Variational Inference  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/](https://en.papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/)  
 
 ## TL;DR
 Proposes CoSIM, which extends hierarchical semi-implicit models to a continuous-time framework. It achieves simulation-free, highly efficient training via continuous transition kernels, and designs consistency-preserving transition kernels to enable distribution-level multi-step diffusion model distillation, achieving or exceeding existing diffusion acceleration methods on ImageNet 512×512.

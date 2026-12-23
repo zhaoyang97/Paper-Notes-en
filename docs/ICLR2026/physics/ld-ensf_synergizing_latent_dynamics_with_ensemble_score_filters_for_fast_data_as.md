@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3d82fb4278ba7ecd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/) for clean math rendering, diagrams, and cross-venue search.
+
 # LD-EnSF: Synergizing Latent Dynamics with Ensemble Score Filters for Fast Data Assimilation with Sparse Observations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3d82fb4278ba7ecd
 **Code**: [https://github.com/pengpeng-xiao/ld-ensf](https://github.com/pengpeng-xiao/ld-ensf)  
 **Area**: Data Assimilation / Scientific Computing / Score-based Filtering  
 **Keywords**: Data Assimilation, Ensemble Score Filter, Latent Dynamics, LDNet, Sparse Observations, LSTM Encoder  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/](https://en.papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/)  
 
 ## TL;DR
 LD-EnSF replaces expensive full-space numerical forward simulations with a learnable latent dynamics network (LDNet), migrates the Ensemble Score Filter (EnSF) entirely into an extremely low-dimensional latent space, and aligns sparse irregular observations using a history-aware LSTM encoder. This synergistically accelerates data assimilation by several orders of magnitude while maintaining high precision.

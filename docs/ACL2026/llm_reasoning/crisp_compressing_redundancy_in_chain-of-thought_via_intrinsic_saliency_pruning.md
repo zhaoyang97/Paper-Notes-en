@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69acf63f7422d014
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/crisp_compressing_redundancy_in_chain-of-thought_via_intrinsic_saliency_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/crisp_compressing_redundancy_in_chain-of-thought_via_intrinsic_saliency_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRISP: Compressing Redundancy in Chain-of-Thought via Intrinsic Saliency Pruning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17297](https://arxiv.org/abs/2604.17297)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: LLM Reasoning Efficiency  
-**Keywords**: Chain-of-Thought Compression, Attention Saliency, Inference Redundancy, Greedy Search, Efficient Inference
+**Keywords**: Chain-of-Thought Compression, Attention Saliency, Inference Redundancy, Greedy Search, Efficient Inference  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/crisp_compressing_redundancy_in_chain-of-thought_via_intrinsic_saliency_pruning/](https://en.papernotes.org/ACL2026/llm_reasoning/crisp_compressing_redundancy_in_chain-of-thought_via_intrinsic_saliency_pruning/)  
 
 ## TL;DR
 

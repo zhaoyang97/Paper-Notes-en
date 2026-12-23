@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8476f997bbfc8ae5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/difference_vector_equalization_for_robust_fine-tuning_of_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/difference_vector_equalization_for_robust_fine-tuning_of_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difference Vector Equalization for Robust Fine-tuning of Vision-Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09973](https://arxiv.org/abs/2511.09973)  
 **Code**: No public code  
 **Area**: Multimodal VLM
-**Keywords**: CLIP fine-tuning, robust fine-tuning, embedding geometry preservation, out-of-distribution generalization, zero-shot performance
+**Keywords**: CLIP fine-tuning, robust fine-tuning, embedding geometry preservation, out-of-distribution generalization, zero-shot performance  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/difference_vector_equalization_for_robust_fine-tuning_of_vis/](https://en.papernotes.org/AAAI2026/multimodal_vlm/difference_vector_equalization_for_robust_fine-tuning_of_vis/)  
 
 ## TL;DR
 

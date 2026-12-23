@@ -14,13 +14,17 @@ content_hash: 47e35133c1fa7cfe
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Flow Dynamics: Simulation-Free Neural SDE Learning Beyond One-Time Marginals
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04390](https://arxiv.org/abs/2610.04390)  
 **OpenReview**: [https://openreview.net/forum?id=3sHJQANwy7](https://openreview.net/forum?id=3sHJQANwy7)  
 **Area**: Time Series  
-**Keywords**: Neural SDE, Simulation-Free Variational Inference, Gaussian Flow Dynamics, Gauge Matching, Latent Dynamics
+**Keywords**: Neural SDE, Simulation-Free Variational Inference, Gaussian Flow Dynamics, Gauge Matching, Latent Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/](https://en.papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/)  
 
 ## TL;DR
 This paper introduces Gaussian Flow Dynamics, which decomposes the covariance square root into a Cholesky factor and an orthogonal matrix to expose marginal-preserving gauge degrees of freedom as a learnable skew-symmetric generator, yielding Gauge Matching—an $\mathcal{O}(d^2)$ simulation-free latent SDE training method that supports state-dependent noise and matches or outperforms $\mathcal{O}(d^3)$ Helmholtz-SDE across linear and nonlinear dynamical systems.

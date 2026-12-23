@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f69a4094883b8af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Laplacian Representations for Decision-Time Planning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 8f69a4094883b8af
 **Code**: https://github.com/machado-research/ALPS  
 **Area**: Reinforcement Learning / Representation Learning / Model-based RL  
 **Keywords**: Laplacian Representations, Hierarchical Planning, Decision-Time Planning, CEM, Offline Goal-Conditioned RL  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/](https://en.papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/)  
 
 ## TL;DR
 This paper introduces ALPS, which utilizes the eigenvector space of the graph Laplacian (scaled to approximate commute-time distance) as a latent space for hierarchical decision-time planning. It first discovers subgoals using k-means in this space and generates high-level paths via Dijkstra, then performs short-range low-level planning in the original state space using CEM with behavior priors. On OGBench offline goal-conditioned RL tasks, this marks the first time model-based planning methods systematically outperform model-free SOTA.

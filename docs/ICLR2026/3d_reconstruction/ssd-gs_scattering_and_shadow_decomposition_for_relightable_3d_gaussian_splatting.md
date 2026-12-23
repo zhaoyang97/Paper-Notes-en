@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 478324a51f1d5d60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSD-GS: Scattering and Shadow Decomposition for Relightable 3D Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7m2Dqz9g05](https://openreview.net/forum?id=7m2Dqz9g05)  
 **Code**: https://github.com/irisfreesiri/SSD-GS  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Relightable, 3D Gaussian Splatting, Subsurface Scattering, Soft Shadows, Physically-based Decomposition
+**Keywords**: Relightable, 3D Gaussian Splatting, Subsurface Scattering, Soft Shadows, Physically-based Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/)  
 
 ## TL;DR
 SSD-GS replaces the "spherical harmonic coefficients" in 3D Gaussian Splatting with a physically interpretable four-term shading decomposition: "diffuse + specular + shadow + subsurface scattering." Combined with learnable dipole scattering, occlusion-aware two-stage soft shadows, and progressive training, it significantly outperforms existing methods in relighting fidelity for complex materials like metals and translucent objects.

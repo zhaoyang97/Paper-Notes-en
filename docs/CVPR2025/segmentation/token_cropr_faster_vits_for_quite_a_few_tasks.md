@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eace8316cb0dd0e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/token_cropr_faster_vits_for_quite_a_few_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/token_cropr_faster_vits_for_quite_a_few_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token CropR: Faster ViTs for Quite a Few Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00965](https://arxiv.org/abs/2412.00965)  
 **Code**: [GitHub](https://github.com/benbergner/cropr)  
 **Area**: Segmentation/Efficient Vision  
-**Keywords**: ViT acceleration, token pruning, cross-attention, multi-task generalizability, semantic segmentation
+**Keywords**: ViT acceleration, token pruning, cross-attention, multi-task generalizability, semantic segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/token_cropr_faster_vits_for_quite_a_few_tasks/](https://en.papernotes.org/CVPR2025/segmentation/token_cropr_faster_vits_for_quite_a_few_tasks/)  
 
 ## TL;DR
 

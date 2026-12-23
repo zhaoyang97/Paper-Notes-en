@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e1e920c61f3b39e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Failure Modes for Deep Learning-Based Online Mapping: How to Measure and Address Them
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19852](https://arxiv.org/abs/2603.19852)  
 **Code**: Available (GitHub Page)  
 **Area**: Autonomous Driving  
-**Keywords**: Online Mapping, Overfitting Analysis, Generalization Evaluation, Dataset Bias, Map Geometric Diversity
+**Keywords**: Online Mapping, Overfitting Analysis, Generalization Evaluation, Dataset Bias, Map Geometric Diversity  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/](https://en.papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/)  
 
 ## TL;DR
 

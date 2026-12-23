@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c6c9d8e2b1c5b1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchored Cyclic Generation: A Novel Paradigm for Long-Sequence Symbolic Music Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05343](https://arxiv.org/abs/2604.05343)  
 **Code**: None  
 **Area**: Audio & Speech / Sequence Generation  
-**Keywords**: Symbolic Music Generation, Error Accumulation, Anchored Cyclic Generation, Hierarchical Framework, Piano Token
+**Keywords**: Symbolic Music Generation, Error Accumulation, Anchored Cyclic Generation, Hierarchical Framework, Piano Token  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/](https://en.papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/)  
 
 ## TL;DR
 This paper proposes the Anchored Cyclic Generation (ACG) paradigm, which alleviates error accumulation in long-sequence symbolic music generation by using confirmed musical content as anchors to calibrate the generation direction during the autoregressive process. A hierarchical framework, Hi-ACG, is constructed to achieve music generation from global structure to local details.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e98d767d4d19052
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/timespot_benchmarking_geo-temporal_understanding_in_vision-language_models_in_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/timespot_benchmarking_geo-temporal_understanding_in_vision-language_models_in_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeSpot: Benchmarking Geo-Temporal Understanding in Vision-Language Models in Real-World Settings
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.06687](https://arxiv.org/abs/2603.06687)  
 **Code**: https://TimeSpot-GT.github.io  
 **Area**: Multi-modal VLM  
-**Keywords**: Geo-temporal reasoning, VLM benchmark, Physical consistency, Calibration, SFT
+**Keywords**: Geo-temporal reasoning, VLM benchmark, Physical consistency, Calibration, SFT  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/timespot_benchmarking_geo-temporal_understanding_in_vision-language_models_in_re/](https://en.papernotes.org/ICML2026/multimodal_vlm/timespot_benchmarking_geo-temporal_understanding_in_vision-language_models_in_re/)  
 
 ## TL;DR
 The authors construct the TimeSpot benchmark, covering 1,455 real-world ground-level images from 80 countries. It mandates VLMs to provide structured nine-field predictions covering both "When" (season, month, minute-level local time, day phase) and "Where" (continent, country, climate zone, environment type, coordinates). Results indicate that even the strongest model, Gemini-2.5-Flash-Thinking, achieves only 77.59% country accuracy and a median geographic distance error of 892.54 km, with minute-level time accuracy below 34%, revealing a significant lack of joint geo-temporal reasoning based on physical cues.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48d5119ad81bfa00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Stochastic Optimisation via Sequential Monte Carlo
 
 **Conference**: ICML2026  
 **arXiv**: [2601.22003](https://arxiv.org/abs/2601.22003)  
 **Code**: https://github.com/akyildiz-group/SOSMC  
 **Area**: Optimization / Monte Carlo Sampling  
-**Keywords**: Sequential Monte Carlo, Intractable Gradients, Stochastic Optimization, Energy-Based Models, Reward Tuning
+**Keywords**: Sequential Monte Carlo, Intractable Gradients, Stochastic Optimization, Energy-Based Models, Reward Tuning  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/](https://en.papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/)  
 
 ## TL;DR
 When the gradient of the loss is formulated as an expectation over an intractable parameter-dependent distribution $\pi_\theta$, conventional approaches require an expensive MCMC inner loop for each optimization step. This paper proposes SOSMC, which utilizes a Sequential Monte Carlo (SMC) sampler to link the sequence of distributions $(\pi_{\theta_k})_k$ that evolve slowly with the parameters. By **reusing particles from the previous step** and obtaining weighted gradient estimates, the method eliminates the inner loop, reducing computational cost while providing convergence guarantees. It outperforms single/double-loop baselines in tasks such as EBM reward tuning and image deblurring.

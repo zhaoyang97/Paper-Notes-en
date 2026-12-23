@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 8f95cb01c0963bda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniDream: Unifying Diffusion Priors for Relightable Text-to-3D Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.08754](https://arxiv.org/abs/2312.08754)  
 **Code**: [Project Page](https://UniDream.github.io)  
 **Area**: 3D Generation & Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation/](https://en.papernotes.org/ECCV2024/3d_generation/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation/)  
 
 ## TL;DR
 

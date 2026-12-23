@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c229465819832d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/) for clean math rendering, diagrams, and cross-venue search.
+
 # GauMVC: Generative Decoupled Gaussian Representation for Human-centric Multi-view Video Compression
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_GauMVC_Generative_Decoupled_Gaussian_Representation_for_Human-centric_Multi-view_Video_Compression_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding  
-**Keywords**: Multi-view Video Compression, 3D Gaussian Splatting, SMPL Human Prior, Semantic Decoupling, Generative Compression
+**Keywords**: Multi-view Video Compression, 3D Gaussian Splatting, SMPL Human Prior, Semantic Decoupling, Generative Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/](https://en.papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/)  
 
 ## TL;DR
 GauMVC explicitly decouples "human-centric multi-view video" into two parts: a static background and a dynamic human body. The background is represented by a one-time 3D Gaussian field, while the human body is driven as a personalized Gaussian avatar using only a few key views and frame-wise SMPL pose parameters. This shifts compression from "removing pixel redundancy" to "transmitting semantic parameters and generating frames," enabling high-fidelity free-viewpoint video synthesis even at extremely low bitrates.

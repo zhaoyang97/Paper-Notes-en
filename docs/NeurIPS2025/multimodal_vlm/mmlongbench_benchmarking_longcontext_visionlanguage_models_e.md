@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c80c891f79ec352
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMLongBench: Benchmarking Long-Context Vision-Language Models Effectively and Thoroughly
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.10610](https://arxiv.org/abs/2505.10610)  
 **Code**: [GitHub](https://github.com/EdinburghNLP/MMLongBench)  
 **Area**: Multimodal VLM / Long-Context Evaluation
-**Keywords**: long-context VLM, benchmark, multi-task evaluation, cross-modal tokenization, NIAH
+**Keywords**: long-context VLM, benchmark, multi-task evaluation, cross-modal tokenization, NIAH  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/)  
 
 ## TL;DR
 This paper introduces MMLongBench, the first comprehensive benchmark for evaluating long-context vision-language models (LCVLMs), comprising 13,331 samples spanning 5 downstream task categories, mixed image types, and 5 standardized input length levels (8K–128K tokens). Evaluation of 46 models reveals that single-task performance is a weak proxy for overall capability, and that stronger reasoning ability positively correlates with long-context performance.

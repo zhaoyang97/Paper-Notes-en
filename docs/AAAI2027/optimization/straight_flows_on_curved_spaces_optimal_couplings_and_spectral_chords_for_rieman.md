@@ -12,6 +12,9 @@ tags:
 content_hash: b15a8138041745d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/) for clean math rendering, diagrams, and cross-venue search.
+
 # Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: b15a8138041745d4
 **Code**: [https://github.com/wenjie-cai-cdqg/rocfm](https://github.com/wenjie-cai-cdqg/rocfm)  
 **Area**: Optimization  
 **Keywords**: Riemannian flow matching, optimal transport, geodesics, cut locus, spectral chords  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/](https://en.papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/)  
 
 ## TL;DR
 

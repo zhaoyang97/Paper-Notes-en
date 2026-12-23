@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 390c0dfe68b53738
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Gets Harder for LLMs Inside A Dialogue
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.20133](https://arxiv.org/abs/2603.20133)  
 **Code**: https://github.com/ivankartac/boulder  
 **Area**: LLM (Other)  
-**Keywords**: Task-oriented dialogue, dynamic benchmark, embedded reasoning, multi-turn interaction, tool use
+**Keywords**: Task-oriented dialogue, dynamic benchmark, embedded reasoning, multi-turn interaction, tool use  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/](https://en.papernotes.org/ACL2026/llm_nlp/reasoning_gets_harder_for_llms_inside_a_dialogue/)  
 
 ## TL;DR
 This paper introduces the Boulder dynamic benchmark, demonstrating that while LLMs perform well on isolated reasoning problems, their performance significantly degrades when the same problems are embedded in task-oriented dialogues. This is primarily attributed to multi-turn context, dialogue role constraints, and the burden of tool calling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af696dba0f6df501
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/laconic_a_3d_layout_adapter_for_controllable_image_creation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/laconic_a_3d_layout_adapter_for_controllable_image_creation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LACONIC: A 3D Layout Adapter for Controllable Image Creation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03257](https://arxiv.org/abs/2507.03257)  
 **Code**: N/A  
 **Area**: Image Generation  
-**Keywords**: 3D layout guidance, image generation, diffusion model adapter, decoupled cross-attention, scene editing
+**Keywords**: 3D layout guidance, image generation, diffusion model adapter, decoupled cross-attention, scene editing  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/laconic_a_3d_layout_adapter_for_controllable_image_creation/](https://en.papernotes.org/ICCV2025/image_generation/laconic_a_3d_layout_adapter_for_controllable_image_creation/)  
 
 ## TL;DR
 

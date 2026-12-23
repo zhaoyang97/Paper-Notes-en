@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69c7cb789d46c63a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/learning_to_flow_from_generative_pretext_tasks_for_neural_architecture_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/learning_to_flow_from_generative_pretext_tasks_for_neural_architecture_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Flow from Generative Pretext Tasks for Neural Architecture Encoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18360](https://arxiv.org/abs/2510.18360)  
 **Code**: [GitHub](https://github.com/kswoo97/FGPAnom)  
 **Area**: Neural Architecture Search / Representation Learning
-**Keywords**: Neural architecture encoding, information flow, generative pre-training, NAS, graph neural networks
+**Keywords**: Neural architecture encoding, information flow, generative pre-training, NAS, graph neural networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/learning_to_flow_from_generative_pretext_tasks_for_neural_architecture_encoding/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/learning_to_flow_from_generative_pretext_tasks_for_neural_architecture_encoding/)  
 
 ## TL;DR
 

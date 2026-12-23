@@ -13,12 +13,16 @@ tags:
   - "highest density region"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Conformal Prediction with Optimized Coverage Allocation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2410.13735](https://arxiv.org/abs/2410.13735)  
 **Area**: Learning Theory  
-**Keywords**: conformal prediction, generative models, coverage allocation, mixed-integer linear programming, highest density region
+**Keywords**: conformal prediction, generative models, coverage allocation, mixed-integer linear programming, highest density region  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/](https://en.papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/)  
 
 ## TL;DR
 Addressing the excessive conservatism of conventional conformal prediction under multimodal or heterogeneous distributions, this paper proposes ORCA, a three-stage generative framework that formulates rank-dependent coverage allocation as a mixed-integer linear program to produce efficient prediction sets with finite-sample validity and asymptotic convergence to the oracle highest-density region.

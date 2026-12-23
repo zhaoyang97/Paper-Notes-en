@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4187bf34aa42e8e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/collm_a_large_language_model_for_composed_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/collm_a_large_language_model_for_composed_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLLM: A Large Language Model for Composed Image Retrieval
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19910](https://arxiv.org/abs/2503.19910)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Composed Image Retrieval, Large Language Model, Multimodal Fusion, Zero-Shot Retrieval, Triplet Generation
+**Keywords**: Composed Image Retrieval, Large Language Model, Multimodal Fusion, Zero-Shot Retrieval, Triplet Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/collm_a_large_language_model_for_composed_image_retrieval/](https://en.papernotes.org/CVPR2025/multimodal_vlm/collm_a_large_language_model_for_composed_image_retrieval/)  
 
 ## TL;DR
 

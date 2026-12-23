@@ -13,7 +13,12 @@ date: 2026-10-30
 content_hash: 7ab9191cf270cd83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileMoE: Scaling On-Device Mixture of Experts
+
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/)  
 
 > English edition: edited and audited with standardized glossary alignment.
 

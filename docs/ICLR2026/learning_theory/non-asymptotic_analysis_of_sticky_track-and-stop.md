@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 9c89cac6180b5cae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Asymptotic Analysis of (Sticky) Track-and-Stop
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 9c89cac6180b5cae
 **Code**: To be confirmed  
 **Area**: Learning Theory / Pure Exploration / Multi-Armed Bandits  
 **Keywords**: pure exploration, best-arm identification, Track-and-Stop, Sticky Track-and-Stop, finite confidence, sample complexity, non-asymptotic analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/](https://en.papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/)  
 
 ## TL;DR
 This paper provides the first **non-asymptotic (finite-confidence) sample complexity upper bounds** for two classic algorithms in the pure exploration field: Track-and-Stop (TAS) and Sticky Track-and-Stop (S-TAS). It fills the theoretical gap where these algorithms were proven optimal only as $\delta\to0$, with unknown performance for finite $\delta$.

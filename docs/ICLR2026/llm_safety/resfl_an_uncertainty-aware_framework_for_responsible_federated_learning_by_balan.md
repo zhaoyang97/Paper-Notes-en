@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dd39bcf6c2502b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/) for clean math rendering, diagrams, and cross-venue search.
+
 # RESFL: An Uncertainty-Aware Framework for Responsible Federated Learning by Balancing Privacy, Fairness and Utility
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wfz7gpoDSl](https://openreview.net/forum?id=Wfz7gpoDSl)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Federated Learning, Privacy-Fairness Trade-off, Evidential Uncertainty, Gradient Reversal, Fair Aggregation
+**Keywords**: Federated Learning, Privacy-Fairness Trade-off, Evidential Uncertainty, Gradient Reversal, Fair Aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/](https://en.papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/)  
 
 ## TL;DR
 RESFL integrates "adversarial privacy decoupling" and "uncertainty-guided fair aggregation" into a single Federated Learning (FL) pipeline. It utilizes an evidential neural network to compute a scale-invariant group fairness metric, UFM, to weight client updates. In autonomous driving object detection, this framework simultaneously reduces privacy leakage and narrows group disparities with minimal impact on accuracy.

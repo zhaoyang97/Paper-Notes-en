@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3af93acdcad8e0a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni2Sound: Towards Unified Video-Text-to-Audio Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Omni2Sound_Towards_Unified_Video-Text-to-Audio_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page https://omni2sound.github.io  
 **Area**: Diffusion Models / Audio Generation / Multimodal VLM  
-**Keywords**: Unified Audio Generation, Video-Text-to-Audio, Diffusion Transformer, Dataset Construction, Multi-task Training
+**Keywords**: Unified Audio Generation, Video-Text-to-Audio, Diffusion Transformer, Dataset Construction, Multi-task Training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/](https://en.papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/)  
 
 ## TL;DR
 This paper aims to train a **single model to simultaneously excel** in video-to-audio (V2A), text-to-audio (T2A), and video-text-to-audio (VT2A). The research identifies two primary hurdles: the scarcity of high-quality V-A-T aligned captions and the competition between/within tasks. To address these, the authors developed SoundAtlas, a dataset of 470k pairs of tightly aligned captions generated via an agent-based labeling pipeline. This is combined with Omni2Sound, a decoupled dual-branch DiT model with a three-stage progressive training strategy, achieving SOTA performance across all three tasks using a standard DiT backbone.

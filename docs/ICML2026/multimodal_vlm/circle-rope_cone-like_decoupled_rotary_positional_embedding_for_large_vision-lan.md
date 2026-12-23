@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 876db028647d1b31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/circle-rope_cone-like_decoupled_rotary_positional_embedding_for_large_vision-lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/circle-rope_cone-like_decoupled_rotary_positional_embedding_for_large_vision-lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Circle-RoPE: Cone-like Decoupled Rotary Positional Embedding for Vision-Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 876db028647d1b31
 **Code**: https://github.com/lose4578/CircleRoPE  
 **Area**: Multimodal VLM  
 **Keywords**: Positional Encoding, RoPE, Vision-Language Models, Cross-modal Decoupling, Spatial Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/circle-rope_cone-like_decoupled_rotary_positional_embedding_for_large_vision-lan/](https://en.papernotes.org/ICML2026/multimodal_vlm/circle-rope_cone-like_decoupled_rotary_positional_embedding_for_large_vision-lan/)  
 
 ## TL;DR
 The authors propose Circle-RoPE, which maps the 2D coordinates of image tokens onto a torus orthogonal to the text position axis. This forms a conical geometry where the RoPE distance from each text token to all image tokens is equal (PTD=0), eliminating cross-modal pseudo-positional biases while preserving internal image spatial structure through Alternating Geometric Encoding (AGE).

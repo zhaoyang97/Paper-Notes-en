@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b59b737337e851cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/monotone_near-zero-sum_games_a_generalization_of_convex-concave_minimax/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/monotone_near-zero-sum_games_a_generalization_of_convex-concave_minimax/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monotone Near-Zero-Sum Games: A Generalization of Convex-Concave Minimax
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b59b737337e851cb
 **Code**: [https://github.com/riekenluo/Monotone_Near_Zero_Sum_Games](https://github.com/riekenluo/Monotone_Near_Zero_Sum_Games)  
 **Area**: optimization / convex optimization / game theory / minimax optimization  
 **Keywords**: monotone games, near-zero-sum games, convex-concave minimax, Nash equilibrium, gradient complexity, black-box reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/monotone_near-zero-sum_games_a_generalization_of_convex-concave_minimax/](https://en.papernotes.org/ICLR2026/optimization/monotone_near-zero-sum_games_a_generalization_of_convex-concave_minimax/)  
 
 ## TL;DR
 This paper defines a new game class between monotone zero-sum and general-sum games—**monotone $\delta$-near-zero-sum games**. It proposes the ICL algorithm to black-box reduce the problem into a sequence of zero-sum subproblems. When the game is "sufficiently close to zero-sum," the gradient complexity of non-zero-sum games is accelerated from $O(L/\min\{\mu,\nu\})$ to $O(L/\sqrt{\mu\nu})$, approaching the zero-sum optimal rate for the first time.

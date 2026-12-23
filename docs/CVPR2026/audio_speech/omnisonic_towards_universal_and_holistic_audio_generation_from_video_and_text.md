@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 988d4c9e2493dd14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSonic: Towards Universal and Holistic Audio Generation from Video and Text
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04348](https://arxiv.org/abs/2604.04348)  
 **Code**: [https://weiguopian.github.io/OmniSonic_webpage/](https://weiguopian.github.io/OmniSonic_webpage/)  
 **Area**: Audio Generation / Multimodal  
-**Keywords**: Video-to-Audio Generation, Holistic Audio, Diffusion Models, Speech Synthesis, Mixture-of-Experts
+**Keywords**: Video-to-Audio Generation, Holistic Audio, Diffusion Models, Speech Synthesis, Mixture-of-Experts  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/](https://en.papernotes.org/CVPR2026/audio_speech/omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/)  
 
 ## TL;DR
 

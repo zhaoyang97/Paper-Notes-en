@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: a4c66532976d025f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Coreference Resolution for Chinese Social Media Dialogues: Dataset and Benchmark Approach
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: a4c66532976d025f
 - **Code**: GitHub (To be released)
 - **Area**: Multimodal Vision-Language Model (Multimodal VLM)
 - **Keywords**: Multimodal coreference resolution, Chinese social media, Douyin, video-text alignment, dataset construction
+- **Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/](https://en.papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/)
 
 ## TL;DR
 

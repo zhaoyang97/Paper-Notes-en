@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c28a0fb2d7645e21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/) for clean math rendering, diagrams, and cross-venue search.
+
 # IR-Agent: Expert-Inspired LLM Agents for Structure Elucidation from Infrared Spectra
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c28a0fb2d7645e21
 **Code**: [https://github.com/HeewoongNoh/IR-Agent](https://github.com/HeewoongNoh/IR-Agent)  
 **Area**: LLM Agent / AI for Science (Spectroscopic Analysis)  
 **Keywords**: Multi-agent framework, Infrared spectra, Molecular structure elucidation, SMILES, Retrieval-augmented generation, Expert workflow simulation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/](https://en.papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/)  
 
 ## TL;DR
 The expert workflow for interpreting infrared (IR) spectra is decomposed into three specialized LLM agents: one identifies local functional groups via absorption tables, another retrieves similar spectra for global backbones, and the third integrates reasoning to rank candidate structures. It outperforms single-model and single-agent approaches on real experimental IR spectra and incorporates additional chemical information without retraining.

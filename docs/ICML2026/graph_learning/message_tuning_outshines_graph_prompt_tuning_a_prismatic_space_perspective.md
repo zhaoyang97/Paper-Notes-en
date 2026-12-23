@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 23394d1440ab0aad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/message_tuning_outshines_graph_prompt_tuning_a_prismatic_space_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/message_tuning_outshines_graph_prompt_tuning_a_prismatic_space_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Message Tuning Outshines Graph Prompt Tuning: A Prismatic Space Perspective
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 23394d1440ab0aad
 **Code**: https://github.com/CYCUCAS/MTG  
 **Area**: Graph Learning / Graph Foundation Model Adaptation  
 **Keywords**: Graph Foundation Models, Graph Prompt Tuning, Prismatic Space Theory, Message Tuning, Geometric Measure Theory  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/message_tuning_outshines_graph_prompt_tuning_a_prismatic_space_perspective/](https://en.papernotes.org/ICML2026/graph_learning/message_tuning_outshines_graph_prompt_tuning_a_prismatic_space_perspective/)  
 
 ## TL;DR
 This paper proposes **Prismatic Space Theory (PS-Theory)**, treating the frozen GNN foundation model as a layer-wise piecewise linear mapping that performs "prismatic" refraction on the input manifold. It rigorously proves that an upper bound exists for the adaptation capability of graph prompt tuning. Consequently, **Message Tuning (MTG)** is introduced, which injects learnable "message prototypes" into each layer and dynamically fuses them with native messages. MTG theoretically breaks the aforementioned upper bound and outperforms existing graph prompt methods across 15 datasets and 6 pre-training strategies.

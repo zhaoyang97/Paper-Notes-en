@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d1a203aedb41c97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disco-GS: Gaussian Splatting in Dynamic Color Lighting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2d1a203aedb41c97
 **Code**: https://github.com/akumar005/Disco-GS  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Gaussian Splatting, Novel View Synthesis, Intrinsic Appearance Recovery, Dynamic Color Lighting, Self-Supervised  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/)  
 
 ## TL;DR
 Disco-GS uses a single-stage, end-to-end Gaussian Splatting framework to simultaneously reconstruct 3D scene geometry, recover the canonical appearance of objects under white light, and support free brightness adjustment at inference time, all from videos captured under "disco lighting" (color lighting changing randomly over time).

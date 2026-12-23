@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6501b6a18851459e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6501b6a18851459e
 **Code**: None  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Imitation Learning, Data Generation, Semantic Correspondence, affordance, Cross-category Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/](https://en.papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/)  
 
 ## TL;DR
 AffordGen transforms "affordance semantic correspondence" from an online planning signal into an **offline data generation prior**. By establishing keypoint correspondences across large-scale 3D meshes using DINOv2, it batch-transfers grasping and skill segments from a single human demonstration to hundreds of new objects. This process synthesizes a trajectory dataset covering full 6D poses and multiple categories, which is then used to train a closed-loop visuomotor policy, achieving zero-shot generalization to **genuinely unseen objects**.

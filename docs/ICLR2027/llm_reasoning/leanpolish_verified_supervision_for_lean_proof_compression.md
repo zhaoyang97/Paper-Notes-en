@@ -13,6 +13,9 @@ date: 2026-12-18
 content_hash: 16af578af01a7d75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeanPolish: Verified Supervision for Lean Proof Compression
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 16af578af01a7d75
 **OpenReview**: [https://openreview.net/forum?id=yRmdNlDhJS](https://openreview.net/forum?id=yRmdNlDhJS)  
 **Code**: [https://github.com/paulinebourigault/leanpolish](https://github.com/paulinebourigault/leanpolish)  
 **Area**: LLM Reasoning  
-**Keywords**: Lean 4 proof compression, verified supervision, neurosymbolic optimization, search selection bias, formal theorem proving
+**Keywords**: Lean 4 proof compression, verified supervision, neurosymbolic optimization, search selection bias, formal theorem proving  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/](https://en.papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/)  
 
 ## TL;DR
 This paper introduces LeanPolish, a symbolic Lean 4 proof-compression pipeline releasing 33,402 kernel-verified local edits and ~60,000 complete-menu candidate pools, and uses controlled evaluations to expose ordering and deletion shortcuts in search-generated supervision while isolating where neural fine-tuning genuinely improves beyond symbolic fixed points and frozen baselines.

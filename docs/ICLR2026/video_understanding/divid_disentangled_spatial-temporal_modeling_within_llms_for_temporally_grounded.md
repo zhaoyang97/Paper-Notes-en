@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f5914aaf65f840f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divid: Disentangled Spatial-Temporal Modeling within LLMs for Temporally Grounded Video Understanding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6f5914aaf65f840f
 **Code**: Not yet public  
 **Area**: Video Understanding / Temporally Grounded Video Understanding  
 **Keywords**: Temporal Grounding Video Understanding, Video LLM, Spatio-temporal Disentanglement, Keyframe Selection, Grounded VideoQA  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/](https://en.papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/)  
 
 ## TL;DR
 Divid explicitly disentangles temporal and spatial branches within the Video LLM decoder. It utilizes temporal attention to select high-resolution keyframes for queries and fuses information via a token-level soft-router. Combined with the 559K timestamp-supervised dataset TempGCap, it improves both accuracy and computational efficiency in temporal grounding and evidenced VideoQA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37fc448167b0fe4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/you_can_trust_your_clustering_model_a_parameter-free_self-boosting_plug-in_for_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/you_can_trust_your_clustering_model_a_parameter-free_self-boosting_plug-in_for_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Can Trust Your Clustering Model: A Parameter-free Self-Boosting Plug-in for Deep Clustering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.21193](https://arxiv.org/abs/2511.21193)  
 **Code**: [Available](https://github.com/l-h-y168/DCBoost)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Deep Clustering, Self-Boosting Plug-in, Local Structure, Global Structure Optimization, Parameter-free
+**Keywords**: Deep Clustering, Self-Boosting Plug-in, Local Structure, Global Structure Optimization, Parameter-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/you_can_trust_your_clustering_model_a_parameter-free_self-boosting_plug-in_for_d/](https://en.papernotes.org/NeurIPS2025/self_supervised/you_can_trust_your_clustering_model_a_parameter-free_self-boosting_plug-in_for_d/)  
 
 ## TL;DR
 

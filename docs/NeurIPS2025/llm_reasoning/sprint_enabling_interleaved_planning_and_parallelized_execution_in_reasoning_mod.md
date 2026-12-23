@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5adfadecce3c01f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPRINT: Enabling Interleaved Planning and Parallelized Execution in Reasoning Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05745](https://arxiv.org/abs/2506.05745)  
 **Code**: [https://github.com/stanford-futuredata/Sprint](https://github.com/stanford-futuredata/Sprint)  
 **Area**: LLM Reasoning
-**Keywords**: Reasoning Acceleration, Parallel Inference, Planning and Execution, Chain-of-Thought, Reasoning Models
+**Keywords**: Reasoning Acceleration, Parallel Inference, Planning and Execution, Chain-of-Thought, Reasoning Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/)  
 
 ## TL;DR
 By restructuring long chain-of-thought reasoning traces into interleaved planning and parallel execution stages, Sprint reduces sequential token counts by up to 39% on in-distribution tasks (up to 65% on OOD tasks) while maintaining accuracy, enabling dynamic parallelization of the reasoning process.

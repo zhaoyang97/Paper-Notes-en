@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fb1d6882277aa41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/out_of_sight_out_of_track_adversarial_attacks_on_propagation-based_multi-object_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/out_of_sight_out_of_track_adversarial_attacks_on_propagation-based_multi-object_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Out of Sight, Out of Track: Adversarial Attacks on Propagation-based Multi-Object Trackers via Query State Manipulation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00452](https://arxiv.org/abs/2604.00452)  
 **Code**: None  
 **Area**: Video Understanding / Multi-Object Tracking / Adversarial Attacks  
-**Keywords**: Multi-Object Tracking, Adversarial Attacks, Query Propagation, Temporal Memory Erosion, Physical Attacks
+**Keywords**: Multi-Object Tracking, Adversarial Attacks, Query Propagation, Temporal Memory Erosion, Physical Attacks  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/out_of_sight_out_of_track_adversarial_attacks_on_propagation-based_multi-object_/](https://en.papernotes.org/CVPR2026/video_understanding/out_of_sight_out_of_track_adversarial_attacks_on_propagation-based_multi-object_/)  
 
 ## TL;DR
 

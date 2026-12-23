@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce1be1971cad8949
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/) for clean math rendering, diagrams, and cross-venue search.
+
 # REFLECTOR: Internalizing "Self-Reflection during Generation" into Trajectories to Resist Indirect Jailbreaking
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ce1be1971cad8949
 **Code**: https://github.com/mjc-ma-01/self-reflection-llm.git (Available)  
 **Area**: Safety  
 **Keywords**: Indirect Jailbreak, Trajectory-level Safety, Self-reflection, Two-stage SFT+RL, Dual-reward GDPO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/](https://en.papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/)  
 
 ## TL;DR
 To address indirect jailbreak attacks that only "expose" themselves in the middle or late stages of long generations, the authors use a teacher model to synthesize reflection trajectories labeled with `<|reflect|>/<|explore|>` for SFT cold-starting. Subsequently, a dual-reward GDPO (combining safety and reflection effectiveness rewards) is employed to internalize "search-and-recovery" behavior into the policy. This approach elevates the defense success rate against four types of indirect attacks (e.g., DRA) from ~10% to ~90%+, while simultaneously improving GSM8K performance by 5.65%.

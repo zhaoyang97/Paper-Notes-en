@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddd17d47bb337a75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Reason Soundly in Law? Auditing Inference Patterns for Legal Judgment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5T0BXtJxzN](https://openreview.net/forum?id=5T0BXtJxzN)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Legal LLM Auditing  
-**Keywords**: Interaction interpretability, AND-OR logic model, Legal judgment, Reasoning reliability, Identity bias
+**Keywords**: Interaction interpretability, AND-OR logic model, Legal judgment, Reasoning reliability, Identity bias  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/](https://en.papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/)  
 
 ## TL;DR
 This paper moves beyond merely evaluating whether the "answers" of legal LLMs are correct. Instead, it **faithfully decomposes the model's score for each judgment into a set of AND/OR interaction patterns between input phrases**. Sixteen legal experts then labeled these phrases as "relevant / irrelevant / forbidden" to quantify "what logic the model actually uses to reach its decision." The results reveal that even when four major LLMs (including legal-specific ones) provide correct judgments, **more than half of the reasoning interactions are based on irrelevant or even incorrect grounds**—such as attributing one person's criminal behavior to another defendant or being biased by professional identity.

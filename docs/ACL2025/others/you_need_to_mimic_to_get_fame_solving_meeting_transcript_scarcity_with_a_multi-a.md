@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6275885848d5f0b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/you_need_to_mimic_to_get_fame_solving_meeting_transcript_scarcity_with_a_multi-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/you_need_to_mimic_to_get_fame_solving_meeting_transcript_scarcity_with_a_multi-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # You need to MIMIC to get FAME: Solving Meeting Transcript Scarcity with Multi-Agent Conversations
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13001](https://arxiv.org/abs/2502.13001)  
 **Code**: Yes (GitHub)  
 **Area**: Other  
-**Keywords**: Meeting Summarization, Synthetic Data, Multi-Agent, Meeting Transcripts, Psychological Behavior Modeling
+**Keywords**: Meeting Summarization, Synthetic Data, Multi-Agent, Meeting Transcripts, Psychological Behavior Modeling  
+**Web**: [https://en.papernotes.org/ACL2025/others/you_need_to_mimic_to_get_fame_solving_meeting_transcript_scarcity_with_a_multi-a/](https://en.papernotes.org/ACL2025/others/you_need_to_mimic_to_get_fame_solving_meeting_transcript_scarcity_with_a_multi-a/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bddf7be671bbedc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaMoE: Diversity-Aware Proxy Selection for Privacy-Preserving Mixture-of-Experts Unification
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14289](https://arxiv.org/abs/2605.14289)  
 **Code**: [GitHub](https://github.com/ws-jiang/MetaMoE)  
 **Area**: Safety  
-**Keywords**: MoE Unification, Privacy Protection, DPP Diversity, Proxy Data, Routing Training
+**Keywords**: MoE Unification, Privacy Protection, DPP Diversity, Proxy Data, Routing Training  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/](https://en.papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/)  
 
 ## TL;DR
 Expert models fine-tuned independently on private data by multiple clients can be merged into a single deployable MoE model without sharing private data. The core approach utilizes relevance-weighted Determinantal Point Processes (DPP) to select proxy samples from public data that are both "relevant and diverse." This is followed by proxy-aligned expert training and context-aware router training to align expert behavior with proxy supervision, significantly outperforming methods like FlexOlmo that rely solely on similarity for proxy selection.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 2605118840000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sobolev Regularized MMD Gradient Flow
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2605118840000000
 **OpenReview**: [https://openreview.net/forum?id=RiNRfwPQ7Z](https://openreview.net/forum?id=RiNRfwPQ7Z)  
 **Code**: [https://github.com/FerdTian/SrMMD](https://github.com/FerdTian/SrMMD)  
 **Area**: Optimization & Theory  
-**Keywords**: Sobolev Regularization, MMD Gradient Flow, Stein Kernel, Particle System, Global Convergence
+**Keywords**: Sobolev Regularization, MMD Gradient Flow, Stein Kernel, Particle System, Global Convergence  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/](https://en.papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/)  
 
 ## TL;DR
 To overcome the non-convexity and sluggish convergence of Maximum Mean Discrepancy (MMD) and Kernel Stein Discrepancy (KSD) Wasserstein gradient flows, this paper proposes Sobolev-regularized MMD (SrMMD) flow with a witness gradient penalty, establishing provable global exponential convergence independent of target isoperimetric constants for both unnormalized sampling and generative modeling.

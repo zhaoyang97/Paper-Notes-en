@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 849826f7b7fd302c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/chartnet_a_million-scale_high-quality_multimodal_dataset_for_robust_chart_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/chartnet_a_million-scale_high-quality_multimodal_dataset_for_robust_chart_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartNet: A Million-Scale, High-Quality Multimodal Dataset for Robust Chart Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 849826f7b7fd302c
 **Code**: [HuggingFace](https://huggingface.co/datasets/ibm-granite/ChartNet)  
 **Area**: Signal Communication  
 **Keywords**: Chart understanding, multimodal dataset, code-guided synthesis, vision-language models, data visualization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/chartnet_a_million-scale_high-quality_multimodal_dataset_for_robust_chart_unders/](https://en.papernotes.org/CVPR2026/multimodal_vlm/chartnet_a_million-scale_high-quality_multimodal_dataset_for_robust_chart_unders/)  
 
 ## TL;DR
 

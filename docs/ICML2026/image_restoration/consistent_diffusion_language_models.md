@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddb6518a4b9edcd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Diffusion Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00161](https://arxiv.org/abs/2605.00161)  
 **Code**: None (No repository disclosed in the paper)  
 **Area**: Diffusion Language Models / Discrete Generation; few-step text generation; consistency training  
-**Keywords**: Masked Diffusion, Multi-Path Discrete Consistency, posterior bridge, teacher-free distillation, CDLM
+**Keywords**: Masked Diffusion, Multi-Path Discrete Consistency, posterior bridge, teacher-free distillation, CDLM  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/](https://en.papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/)  
 
 ## TL;DR
 This paper points out that discrete diffusion lacks a counterpart to the continuous-domain probability-flow ODE, making it impossible to directly construct consistency models. The authors propose using the **exact closed-form posterior bridge** as a "stochastic PF-ODE surrogate" in the discrete domain to construct the Multi-Path Discrete Consistency (MPDC) training objective. This requires the denoiser's predictions across multiple stochastic bridge paths to be consistent in expectation. This enables the single-stage, teacher-free training of Consistent Diffusion Language Models (CDLM) capable of generating high-quality text in 2-3 steps, achieving SOTA in unconditional/conditional text generation and up to $32\times$ speedup over AR models.

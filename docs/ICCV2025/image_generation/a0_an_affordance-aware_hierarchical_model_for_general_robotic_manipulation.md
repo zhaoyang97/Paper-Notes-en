@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5a038d8d5c64e410
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/a0_an_affordance-aware_hierarchical_model_for_general_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/a0_an_affordance-aware_hierarchical_model_for_general_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # A0: An Affordance-Aware Hierarchical Model for General Robotic Manipulation
 
 **Conference**: ICCV 2025
 **Code**: [https://a-embodied.github.io/A0/](https://a-embodied.github.io/A0/)  
 **Area**: Image Generation
-**Keywords**: robotic manipulation, spatial affordance, hierarchical model, diffusion model, cross-platform generalization
+**Keywords**: robotic manipulation, spatial affordance, hierarchical model, diffusion model, cross-platform generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/a0_an_affordance-aware_hierarchical_model_for_general_robotic_manipulation/](https://en.papernotes.org/ICCV2025/image_generation/a0_an_affordance-aware_hierarchical_model_for_general_robotic_manipulation/)  
 
 ## TL;DR
 

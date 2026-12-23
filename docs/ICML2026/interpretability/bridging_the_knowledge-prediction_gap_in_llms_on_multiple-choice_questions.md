@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 15691f76b0359b0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/bridging_the_knowledge-prediction_gap_in_llms_on_multiple-choice_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/bridging_the_knowledge-prediction_gap_in_llms_on_multiple-choice_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Knowledge-Prediction Gap in LLMs on Multiple-Choice Questions
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 15691f76b0359b0b
 **Code**: https://github.com/holi-lab/KAPPA  
 **Area**: Interpretability  
 **Keywords**: knowledge-prediction gap, linear probes, subspace alignment, inference-time intervention, multiple-choice questions  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/bridging_the_knowledge-prediction_gap_in_llms_on_multiple-choice_questions/](https://en.papernotes.org/ICML2026/interpretability/bridging_the_knowledge-prediction_gap_in_llms_on_multiple-choice_questions/)  
 
 ## TL;DR
 

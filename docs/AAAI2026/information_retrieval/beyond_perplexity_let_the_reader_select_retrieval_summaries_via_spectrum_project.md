@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ae37cb69ab2a266
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Perplexity: Let the Reader Select Retrieval Summaries via Spectrum Projection Score
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.05909](https://arxiv.org/abs/2508.05909)  
 **Code**: [https://zhanghao-aaai2026-sps.github.io/AAAI2026-SPS/](https://zhanghao-aaai2026-sps.github.io/AAAI2026-SPS/)  
 **Area**: RAG / Information Retrieval
-**Keywords**: Retrieval-Augmented Generation, Perplexity, Spectrum Projection Score, Summary Compression, Representation Space Alignment
+**Keywords**: Retrieval-Augmented Generation, Perplexity, Spectrum Projection Score, Summary Compression, Representation Space Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/](https://en.papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/)  
 
 ## TL;DR
 This paper proposes Spectrum Projection Score (SPS), a training-free metric that evaluates retrieval summary quality by measuring the alignment between summary token embeddings and the principal subspace of the reader LLM, serving as a replacement for conventional perplexity-based metrics. Combined with the xCompress inference-time controller, SPS achieves substantial improvements over perplexity-based methods across 5 QA datasets (HotpotQA EM +3.6).

@@ -9,12 +9,17 @@ tags:
 date: 2025-05-26
 content_hash: a46d5662c7319416
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/a_regularization-guided_equivariant_approach_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/a_regularization-guided_equivariant_approach_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # EQ-Reg: A Regularization-Guided Equivariant Approach for Image Restoration
 
 **Authors**: Lu Yu, Jiahao Li, Yutong Zhang et al.  
 **Affiliations**: Xi'an Jiaotong University / Macau UST / Pengcheng Lab  
 **Conference**: CVPR 2025  
 **Code**: [https://github.com/yulu919/EQ-REG](https://github.com/yulu919/EQ-REG)  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/a_regularization-guided_equivariant_approach_for_image_restoration/](https://en.papernotes.org/CVPR2025/image_restoration/a_regularization-guided_equivariant_approach_for_image_restoration/)  
 
 ## TL;DR
 

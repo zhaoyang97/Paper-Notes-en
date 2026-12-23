@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e0a1556ac47b3b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-POP: Test-Time Personalization with Online Preference Feedback
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 5e0a1556ac47b3b6
 **Code**: https://github.com/QuZikun/T-POP (Available)  
 **Area**: LLM Alignment / Personalization / Online Learning  
 **Keywords**: Test-time Alignment, Dueling Bandits, Online Preference Feedback, Cold-start Personalization, Neural UCB  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/](https://en.papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/)  
 
 ## TL;DR
 T-POP integrates "test-time alignment" with "neural dueling bandits." Without modifying LLM parameters, it learns a personalized reward function online using pairwise preference feedback per round, effectively addressing the cold-start problem in personalization for new users.

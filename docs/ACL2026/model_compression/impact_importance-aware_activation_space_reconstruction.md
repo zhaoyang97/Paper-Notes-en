@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cacad4df6b58a378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/impact_importance-aware_activation_space_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/impact_importance-aware_activation_space_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMPACT: Importance-Aware Activation Space Reconstruction
 
 **Conference**: ACL 2026  
 **arXiv**: [2507.03828](https://arxiv.org/abs/2507.03828)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Low-rank compression, activation space reconstruction, importance-aware, gradient weighting, Large Language Models
+**Keywords**: Low-rank compression, activation space reconstruction, importance-aware, gradient weighting, Large Language Models  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/impact_importance-aware_activation_space_reconstruction/](https://en.papernotes.org/ACL2026/model_compression/impact_importance-aware_activation_space_reconstruction/)  
 
 ## TL;DR
 

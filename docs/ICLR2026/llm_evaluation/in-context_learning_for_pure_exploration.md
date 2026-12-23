@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dd41baaf28d7b68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/in-context_learning_for_pure_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/in-context_learning_for_pure_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Learning for Pure Exploration
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.01876](https://arxiv.org/abs/2506.01876)  
 **Code**: Available (Attached to paper)  
 **Area**: LLM Evaluation  
-**Keywords**: In-Context Learning, Pure Exploration, Hypothesis Testing, Best Arm Identification, Transformer
+**Keywords**: In-Context Learning, Pure Exploration, Hypothesis Testing, Best Arm Identification, Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/in-context_learning_for_pure_exploration/](https://en.papernotes.org/ICLR2026/llm_evaluation/in-context_learning_for_pure_exploration/)  
 
 ## TL;DR
 

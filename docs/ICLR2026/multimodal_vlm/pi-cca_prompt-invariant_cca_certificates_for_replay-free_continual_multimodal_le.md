@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ab8d1cf06b03ed6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # PI-CCA: Prompt-Invariant CCA Certificates for Replay-Free Continual Multimodal Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pn2H6YeOv2](https://openreview.net/forum?id=pn2H6YeOv2)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Continual Learning  
-**Keywords**: Vision-Language Continual Learning, Replay-Free, Canonical Correlation Analysis (CCA), Prompt Robustness, Zero-shot Retention
+**Keywords**: Vision-Language Continual Learning, Replay-Free, Canonical Correlation Analysis (CCA), Prompt Robustness, Zero-shot Retention  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/](https://en.papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/)  
 
 ## TL;DR
 PI-CCA redefines "forgetting" in Vision-Language Models (VLMs) as the drift of image-text alignment geometry. It employs a compact "CCA certificate" (top-k canonical correlation spectra + subspace sketches) as an invariant to constrain LoRA fine-tuning under replay-free, constant memory settings. By averaging across prompt perturbations, it achieves prompt invariance, reaching SOTA performance among replay-free methods on MTIL, X-TAIL, VLCL, and ConStruct-VL benchmarks.

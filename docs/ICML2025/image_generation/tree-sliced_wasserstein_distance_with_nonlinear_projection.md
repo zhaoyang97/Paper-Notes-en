@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a09320e47213a5b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_with_nonlinear_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_with_nonlinear_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-Sliced Wasserstein Distance with Nonlinear Projection
 
 **Conference**: ICML2025  
 **arXiv**: [2505.00968](https://arxiv.org/abs/2505.00968)  
 **Code**: [thanhqt2002/NonlinearTSW](https://github.com/thanhqt2002/NonlinearTSW)  
 **Area**: Image Generation  
-**Keywords**: Optimal Transport, Tree-Sliced Wasserstein Distance, Nonlinear Projection, Radon Transform, Probability Metric, Spherical Metric
+**Keywords**: Optimal Transport, Tree-Sliced Wasserstein Distance, Nonlinear Projection, Radon Transform, Probability Metric, Spherical Metric  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_with_nonlinear_projection/](https://en.papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_with_nonlinear_projection/)  
 
 ## TL;DR
 This paper proposes the Tree-Sliced Wasserstein (TSW) distance under a nonlinear projection framework. By replacing linear projections with Circular and Spatial nonlinear Radon transforms, the proposed method preserves the well-definedness and injectivity of the metric while significantly outperforming existing SW and TSW variants on tasks such as gradient flows, self-supervised learning, and generative models.

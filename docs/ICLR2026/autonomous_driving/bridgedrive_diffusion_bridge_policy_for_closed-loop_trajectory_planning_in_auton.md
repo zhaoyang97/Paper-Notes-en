@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 489f2573facaa722
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/bridgedrive_diffusion_bridge_policy_for_closed-loop_trajectory_planning_in_auton/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/bridgedrive_diffusion_bridge_policy_for_closed-loop_trajectory_planning_in_auton/) for clean math rendering, diagrams, and cross-venue search.
+
 # BridgeDrive: Diffusion Bridge Policy for Closed-Loop Trajectory Planning in Autonomous Driving
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 489f2573facaa722
 **Code**: [https://github.com/shuliu-ethz/BridgeDrive](https://github.com/shuliu-ethz/BridgeDrive)  
 **Area**: Autonomous Driving  
 **Keywords**: Diffusion Bridge Model, Anchor Trajectory Guidance, Closed-Loop Planning, Geometric Waypoints, Bench2Drive  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/bridgedrive_diffusion_bridge_policy_for_closed-loop_trajectory_planning_in_auton/](https://en.papernotes.org/ICLR2026/autonomous_driving/bridgedrive_diffusion_bridge_policy_for_closed-loop_trajectory_planning_in_auton/)  
 
 ## TL;DR
 BridgeDrive proposes replacing truncated diffusion with a diffusion bridge to achieve anchor-guided trajectory planning in autonomous driving. This ensures theoretical symmetry between forward and backward processes, achieving success rates of 74.99% (PDM-Lite) and 89.25% (LEAD) in Bench2Drive closed-loop evaluations, surpassing previous SOTA by 7.72% and 2.45%, respectively.

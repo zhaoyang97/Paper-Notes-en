@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90cf12f3dab62bc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/vspo_validating_semantic_pitfalls_in_ontology_via_llm-based_cq_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/vspo_validating_semantic_pitfalls_in_ontology_via_llm-based_cq_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VSPO: Validating Semantic Pitfalls in Ontology via LLM-Based CQ Generation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.07991](https://arxiv.org/abs/2511.07991)  
 **Code**: [GitHub](https://github.com/Choi-Hyojun/VSPO)  
 **Area**: Ontology Engineering / Knowledge Representation
-**Keywords**: Competency Question Generation, Semantic Pitfall Detection, Ontology Validation, LLM Fine-tuning, Misalignment Injection
+**Keywords**: Competency Question Generation, Semantic Pitfall Detection, Ontology Validation, LLM Fine-tuning, Misalignment Injection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/vspo_validating_semantic_pitfalls_in_ontology_via_llm-based_cq_generation/](https://en.papernotes.org/AAAI2026/llm_nlp/vspo_validating_semantic_pitfalls_in_ontology_via_llm-based_cq_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1138d1793b3a41e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/atomic_diffusion_models_for_small_molecule_structure_elucidation_from_nmr_spectr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/atomic_diffusion_models_for_small_molecule_structure_elucidation_from_nmr_spectr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Atomic Diffusion Models for Small Molecule Structure Elucidation from NMR Spectra
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03127](https://arxiv.org/abs/2512.03127)  
 **Code**: [GitHub](https://github.com/zhonge/ChefNMR)  
 **Area**: Medical Imaging
-**Keywords**: NMR spectroscopy, molecular structure elucidation, diffusion models, natural products, 3D molecule generation
+**Keywords**: NMR spectroscopy, molecular structure elucidation, diffusion models, natural products, 3D molecule generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/atomic_diffusion_models_for_small_molecule_structure_elucidation_from_nmr_spectr/](https://en.papernotes.org/NeurIPS2025/computational_biology/atomic_diffusion_models_for_small_molecule_structure_elucidation_from_nmr_spectr/)  
 
 ## TL;DR
 

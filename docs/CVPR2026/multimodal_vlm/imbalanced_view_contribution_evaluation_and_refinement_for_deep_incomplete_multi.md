@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a92e203ae028823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/imbalanced_view_contribution_evaluation_and_refinement_for_deep_incomplete_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/imbalanced_view_contribution_evaluation_and_refinement_for_deep_incomplete_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imbalanced View Contribution Evaluation and Refinement for Deep Incomplete Multi-View Clustering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Imbalanced_View_Contribution_Evaluation_and_Refinement_for_Deep_Incomplete_Multi_View_CVPR_2026_paper.html)  
 **Code**: https://github.com/Evelyn-zhou24/ICER (Available)  
 **Area**: Multi-View Clustering / Incomplete Multi-View / Representation Learning  
-**Keywords**: Incomplete Multi-View Clustering, Imbalanced View Contribution, Shapley Value, Unbalanced Optimal Transport, Curriculum Learning
+**Keywords**: Incomplete Multi-View Clustering, Imbalanced View Contribution, Shapley Value, Unbalanced Optimal Transport, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/imbalanced_view_contribution_evaluation_and_refinement_for_deep_incomplete_multi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/imbalanced_view_contribution_evaluation_and_refinement_for_deep_incomplete_multi/)  
 
 ## TL;DR
 ICER identifies the overlooked issue that "missing views are not merely incomplete data, but also trigger imbalanced view contributions." It quantifies the marginal contribution of each view using Shapley values and characterizes distribution discrepancies via Unbalanced Optimal Transport (UOT) to construct a view contribution imbalance index $I_\psi$. Subsequently, View-Adaptive Curriculum Learning (VACL) is employed to dynamically strengthen weak views and suppress dominance by strong views, consistently outperforming existing methods across five incomplete multi-view benchmarks.

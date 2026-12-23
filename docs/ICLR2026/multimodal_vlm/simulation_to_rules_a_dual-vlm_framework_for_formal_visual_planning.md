@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 73c708b4b0d28634
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simulation to Rules: A Dual-VLM Framework for Formal Visual Planning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 73c708b4b0d28634
 **Code**: To be released  
 **Area**: Multimodal VLM / Visual Planning  
 **Keywords**: Dual-VLM, Visual Planning, PDDL, Action Simulation, Symbolic Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/)  
 
 ## TL;DR
 VLMFP utilizes a SimVLM, proficient in visual-spatial understanding and action simulation, to supervise a GenVLM adept at PDDL generation. It automatically converts visual planning tasks from images into PDDL problem/domain files solvable by formal planners, significantly outperforming direct VLM planning and feedback-free PDDL generation baselines in grid-world and 3D tasks.

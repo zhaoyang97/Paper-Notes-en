@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01e52e45d4e39705
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models
 
 **Conference**: CVPR 2025  
@@ -23,7 +26,8 @@ content_hash: 01e52e45d4e39705
 **Authors**: Qingqing Zhao, Yao Lu, Moo Jin Kim, Zipeng Fu, Zhuoyang Zhang, Yecheng Wu, Zhaoshuo Li, Qianli Ma, Song Han, Chelsea Finn, Ankur Handa, Ming-Yu Liu, Donglai Xiang, Gordon Wetzstein, Tsung-Yi Lin  
 **Affiliations**: NVIDIA, Stanford University, MIT  
 **Area**: LLM Reasoning  
-**Keywords**: VLA, Chain-of-Thought, Visual Reasoning, Robotic Manipulation, Subgoal Prediction
+**Keywords**: VLA, Chain-of-Thought, Visual Reasoning, Robotic Manipulation, Subgoal Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/](https://en.papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/)  
 
 ## TL;DR
 This paper proposes CoT-VLA, which introduces visual Chain-of-Thought (CoT) reasoning into Vision-Language-Action (VLA) models. By utilizing a two-stage reasoning process—first predicting a subgoal image, then generating an action sequence—combined with hybrid attention and action chunking strategies, it achieves an 81.13% average success rate on the LIBERO benchmark, significantly outperforming existing methods.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2c25e9197e1cf5bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Already Knows the Best Noise: Bayesian Active Noise Selection via Attention in Video Diffusion Model
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2c25e9197e1cf5bb
 **Code/Project Page**: [https://anse-project.github.io/anse-project/](https://anse-project.github.io/anse-project/)  
 **Area**: Video Generation / Text-to-Video Diffusion / Noise Initialization  
 **Keywords**: Video Diffusion, Noise Selection, Bayesian Active Learning, Attention Uncertainty, BALD, Inference-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/](https://en.papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/)  
 
 ## TL;DR
 This paper proposes the ANSE framework and its core scoring function, BANSA, which migrates "Bayesian Active Learning by Disagreement (BALD)" from classification tasks to the **attention space** of diffusion models. By measuring the entropy divergence of attention maps under multiple random perturbations, the method quantifies the model's "certainty" regarding a specific initial noise seed. This allows for the selection of superior initial noise seeds using only a subset of attention layers from the first denoising step, **without retraining or running the full denoising process**.

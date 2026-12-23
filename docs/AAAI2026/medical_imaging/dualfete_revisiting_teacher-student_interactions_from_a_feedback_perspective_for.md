@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a2221a6703e8b6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualFete: Revisiting Teacher-Student Interactions from a Feedback Perspective for Semi-supervised Medical Image Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09319](https://arxiv.org/abs/2511.09319)  
 **Code**: [github.com/lyricsyee/dualfete](https://github.com/lyricsyee/dualfete)  
 **Area**: Medical Image Segmentation / Semi-supervised Learning
-**Keywords**: Semi-supervised medical image segmentation, teacher-student model, feedback mechanism, confirmation bias, dual-teacher framework
+**Keywords**: Semi-supervised medical image segmentation, teacher-student model, feedback mechanism, confirmation bias, dual-teacher framework  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/](https://en.papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/)  
 
 ## TL;DR
 

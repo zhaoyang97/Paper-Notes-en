@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b997e63e628455c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/think_or_not_think_a_study_of_explicit_thinking_in_rule-based_visual_reinforceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/think_or_not_think_a_study_of_explicit_thinking_in_rule-based_visual_reinforceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Think or Not To Think: A Study of Explicit Thinking in Rule-Based Visual Reinforcement Fine-Tuning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.16188](https://arxiv.org/abs/2503.16188)  
 **Code**: [https://github.com/minglllli/CLS-RL](https://github.com/minglllli/CLS-RL)  
 **Area**: Multimodal VLM
-**Keywords**: Reinforcement Fine-Tuning, Chain-of-Thought, Multimodal Large Language Models, GRPO, Visual Reasoning
+**Keywords**: Reinforcement Fine-Tuning, Chain-of-Thought, Multimodal Large Language Models, GRPO, Visual Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/think_or_not_think_a_study_of_explicit_thinking_in_rule-based_visual_reinforceme/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/think_or_not_think_a_study_of_explicit_thinking_in_rule-based_visual_reinforceme/)  
 
 ## TL;DR
 

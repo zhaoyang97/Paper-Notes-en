@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 33f0191e8b42ca21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/globediff_state_diffusion_process_for_partial_observability_in_multi-agent_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/globediff_state_diffusion_process_for_partial_observability_in_multi-agent_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # GlobeDiff: State Diffusion Process for Partial Observability in Multi-Agent Systems
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 33f0191e8b42ca21
 **Code**: To be confirmed (Paper states it will be released upon acceptance)  
 **Area**: LLM Agent  
 **Keywords**: Dec-POMDP, Partial Observability, Conditional Diffusion Model, Global State Inference, Multimodal Generation, CTDE  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/globediff_state_diffusion_process_for_partial_observability_in_multi-agent_syste/](https://en.papernotes.org/ICLR2026/llm_agent/globediff_state_diffusion_process_for_partial_observability_in_multi-agent_syste/)  
 
 ## TL;DR
 This paper reformulates "global state inference" under multi-agent partial observability as a **conditional diffusion denoising process**. By introducing a latent variable $z$ as a "mode selector," it explicitly models the one-to-many ambiguity where a single local observation corresponds to multiple plausible global states. This approach avoids the mode collapse inherent in discriminative methods, enabling agents to reconstruct high-fidelity global states from local information for decision-making.

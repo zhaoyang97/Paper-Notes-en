@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 017704a7a2dc9972
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drive My Way: Preference Alignment of Vision-Language-Action Model for Personalized Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25740](https://arxiv.org/abs/2603.25740)  
 **Code**: [https://dmw-cvpr.github.io/](https://dmw-cvpr.github.io/)  
 **Area**: Autonomous Driving  
-**Keywords**: Personalized Driving, VLA Model, Preference Alignment, Reinforcement Fine-Tuning, User Embedding
+**Keywords**: Personalized Driving, VLA Model, Preference Alignment, Reinforcement Fine-Tuning, User Embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/](https://en.papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/)  
 
 ## TL;DR
 

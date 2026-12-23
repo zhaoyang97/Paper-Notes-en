@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 988935b78e2844a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/symmetrical_flow_matching_unified_image_generation_segmentation_and_classificati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/symmetrical_flow_matching_unified_image_generation_segmentation_and_classificati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symmetrical Flow Matching: Unified Image Generation, Segmentation, and Classification with Score-Based Generative Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.10634](https://arxiv.org/abs/2506.10634)  
 **Code**: [github.com/caetas/SymmetricFlow](https://github.com/caetas/SymmetricFlow)  
 **Area**: Segmentation
-**Keywords**: Flow Matching, Semantic Segmentation, Image Generation, Classification, Unified Framework
+**Keywords**: Flow Matching, Semantic Segmentation, Image Generation, Classification, Unified Framework  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/symmetrical_flow_matching_unified_image_generation_segmentation_and_classificati/](https://en.papernotes.org/AAAI2026/image_generation/symmetrical_flow_matching_unified_image_generation_segmentation_and_classificati/)  
 
 ## TL;DR
 

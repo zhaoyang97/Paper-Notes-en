@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: f23ca0bff5a49380
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Sampled Outcomes to Capability Distributions: Rethinking Supervision for LLM Routing
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.333.pdf)  
 **Code**: [https://github.com/NJU-RL/DARS](https://github.com/NJU-RL/DARS)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM routing, routing supervision, distribution-aware evaluation, risk-aware utility, query rewriting
+**Keywords**: LLM routing, routing supervision, distribution-aware evaluation, risk-aware utility, query rewriting  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/](https://en.papernotes.org/EMNLP2026/llm_evaluation/from_sampled_outcomes_to_capability_distributions_rethinking_supervision_for_llm/)  
 
 ## TL;DR
 Addressing the fragility and bias of conventional single-shot supervision in LLM routing, this paper proposes DARS (Distribution-Aware Routing Supervision), which models query-level capability distributions via semantics-preserving rewrites and repeated stochastic decoding to construct a risk-aware utility that markedly boosts router effectiveness across architectures.

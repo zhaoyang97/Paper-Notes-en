@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 07d4884dfc4acf85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/mm-verify_enhancing_multimodal_reasoning_with_chain-of-thought_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/mm-verify_enhancing_multimodal_reasoning_with_chain-of-thought_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-Verify: Enhancing Multimodal Reasoning with Chain-of-Thought Verification
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/mm-verify_enhancing_multimodal_reasoning_with_chain-of-thought_verification/](https://en.papernotes.org/ACL2025/llm_reasoning/mm-verify_enhancing_multimodal_reasoning_with_chain-of-thought_verification/)  
 
 | Attribute | Content |
 |------|------|

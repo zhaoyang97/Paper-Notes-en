@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 046eaa79b348209d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaNAT: Exploring Adaptive Policy for Token-Based Image Generation
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 046eaa79b348209d
 **Code**: [https://github.com/LeapLabTHU/AdaNAT](https://github.com/LeapLabTHU/AdaNAT)  
 **Area**: Image Generation  
 **Keywords**: Non-autoregressive Transformer, Reinforcement Learning, Adaptive Generation Policy, Adversarial Reward, Token Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/](https://en.papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/)  
 
 ## TL;DR
 This work proposes AdaNAT, which models the generation policy configuration of Non-Autoregressive Transformers (NAT) as an MDP. Utilizing a lightweight policy network combined with PPO reinforcement learning and an adversarial reward model, AdaNAT automatically customizes generation policies (re-masking ratio, sampling temperature, CFG weights, etc.) for each sample. It achieves an FID of 2.86 on ImageNet-256 using only 8 steps, yielding an approximate 40% relative improvement over hand-crafted policies.

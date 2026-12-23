@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b320398f92876f86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/towards_temporal_fusion_beyond_the_field_of_view_for_camera-based_semantic_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/towards_temporal_fusion_beyond_the_field_of_view_for_camera-based_semantic_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Temporal Fusion Beyond the Field of View for Camera-based Semantic Scene Completion
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12498](https://arxiv.org/abs/2511.12498)  
 **Code**: None (Project Page available)  
 **Area**: Autonomous Driving  
-**Keywords**: Semantic Scene Completion, Temporal Fusion, Out-of-Frame Completion, 3D Perception, Voxel Features
+**Keywords**: Semantic Scene Completion, Temporal Fusion, Out-of-Frame Completion, 3D Perception, Voxel Features  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/towards_temporal_fusion_beyond_the_field_of_view_for_camera-based_semantic_scene/](https://en.papernotes.org/AAAI2026/autonomous_driving/towards_temporal_fusion_beyond_the_field_of_view_for_camera-based_semantic_scene/)  
 
 ## TL;DR
 

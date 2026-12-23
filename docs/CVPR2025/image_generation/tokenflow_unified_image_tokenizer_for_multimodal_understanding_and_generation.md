@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3219bfb5c92df52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/tokenflow_unified_image_tokenizer_for_multimodal_understanding_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/tokenflow_unified_image_tokenizer_for_multimodal_understanding_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenFlow: Unified Image Tokenizer for Multimodal Understanding and Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03069](https://arxiv.org/abs/2412.03069)  
 **Code**: [GitHub](https://github.com/ByteVisionLab/TokenFlow)  
 **Area**: Image Generation  
-**Keywords**: Unified image tokenizer, dual codebook, VQ encoding, multimodal understanding, autoregressive generation
+**Keywords**: Unified image tokenizer, dual codebook, VQ encoding, multimodal understanding, autoregressive generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/tokenflow_unified_image_tokenizer_for_multimodal_understanding_and_generation/](https://en.papernotes.org/CVPR2025/image_generation/tokenflow_unified_image_tokenizer_for_multimodal_understanding_and_generation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4de0ca2299164694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributionally Robust Classification for Multi-Source Unsupervised Domain Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21315](https://arxiv.org/abs/2601.21315)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Distributionally Robust Optimization, Unsupervised Domain Adaptation, Multi-source Domain Adaptation, Wasserstein Distance, Pseudo-labeling
+**Keywords**: Distributionally Robust Optimization, Unsupervised Domain Adaptation, Multi-source Domain Adaptation, Wasserstein Distance, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/](https://en.papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/)  
 
 ## TL;DR
 

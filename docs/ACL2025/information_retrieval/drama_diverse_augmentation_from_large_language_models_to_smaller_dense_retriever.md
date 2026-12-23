@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9c779afc12340df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/drama_diverse_augmentation_from_large_language_models_to_smaller_dense_retriever/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/drama_diverse_augmentation_from_large_language_models_to_smaller_dense_retriever/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drama: Diverse Augmentation from Large Language Models to Smaller Dense Retrievers
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18460](https://arxiv.org/abs/2502.18460)  
 **Code**: [https://github.com/facebookresearch/dpr-scale/tree/main/drama](https://github.com/facebookresearch/dpr-scale/tree/main/drama)  
 **Area**: Information Retrieval / Text Embeddings  
-**Keywords**: Dense Retrieval, Data Augmentation, Model Pruning, LLM Distillation, Multilingual Retrieval
+**Keywords**: Dense Retrieval, Data Augmentation, Model Pruning, LLM Distillation, Multilingual Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/drama_diverse_augmentation_from_large_language_models_to_smaller_dense_retriever/](https://en.papernotes.org/ACL2025/information_retrieval/drama_diverse_augmentation_from_large_language_models_to_smaller_dense_retriever/)  
 
 ## TL;DR
 

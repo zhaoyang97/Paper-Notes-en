@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5f705db93fa7d98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splintering Nonconcatenative Languages for Better Tokenization
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.14433](https://arxiv.org/abs/2503.14433)  
 **Code**: https://github.com/MeLeLBGU/Splintering  
 **Area**: Pre-training / NLP  
-**Keywords**: Subword Tokenization, Nonconcatenative Morphology, Hebrew, Root-and-Pattern, Pre-tokenization
+**Keywords**: Subword Tokenization, Nonconcatenative Morphology, Hebrew, Root-and-Pattern, Pre-tokenization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/](https://en.papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/)  
 
 ## TL;DR
 This paper proposes **Splinter**—a "pre-tokenization" step added prior to BPE/UnigramLM. By iteratively deleting characters, it rearranges words from languages with "root-in-template" structures like Hebrew, Arabic, and Malay into linearly splittable sequences. This enables standard tokenizers to segment roots into contiguous tokens, leading to improvements in both intrinsic metrics and downstream Hebrew tasks.

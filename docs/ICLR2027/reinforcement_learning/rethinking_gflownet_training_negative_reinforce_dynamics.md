@@ -14,13 +14,17 @@ content_hash: 79c692afe510cbeb
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking GFlowNet Training: Negative Reinforce Dynamics
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.38994](https://arxiv.org/abs/2610.38994)  
 **OpenReview**: [https://openreview.net/forum?id=srUgGtPvXf](https://openreview.net/forum?id=srUgGtPvXf)  
 **Area**: Reinforcement Learning  
-**Keywords**: GFlowNet, Trajectory Balance, Adaptive Exploration, Adversarial Game, Negative Reinforce Dynamics
+**Keywords**: GFlowNet, Trajectory Balance, Adaptive Exploration, Adversarial Game, Negative Reinforce Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/](https://en.papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/)  
 
 ## TL;DR
 This paper reveals that the score term in the full gradient of the expected Trajectory Balance loss drives anti-exploratory error avoidance, and by tying an adversarial GFlowNet-sampler game into a single policy, introduces Negative Reinforce Dynamics (NRD)—a sign-selective score correction on negative-residual (under-allocated) trajectories that substantially accelerates distribution matching and sparse-reward discovery with no auxiliary networks or extra hyperparameters.

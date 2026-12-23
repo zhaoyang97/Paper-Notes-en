@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c84abdd8a272818f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Prototypes to General Distributions: An Efficient Curriculum for Masked Image Modeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.10685](https://arxiv.org/abs/2411.10685)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: MAE Curriculum Learning, Prototype Samples, K-means Clustering, Temperature Sampling, Training Acceleration
+**Keywords**: MAE Curriculum Learning, Prototype Samples, K-means Clustering, Temperature Sampling, Training Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/](https://en.papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/)  
 
 ## TL;DR
 Proposes a prototype-driven curriculum learning for MAE, which identifies "prototype" samples (representative images close to cluster centroids) in the dataset using K-means clustering. By using a temperature-controlled sampling strategy, the training smoothly transitions from prototypes to the full distribution, achieving an up to $8\times$ training acceleration (a 200-epoch prototype curriculum performs comparably to an 800-epoch standard MAE).

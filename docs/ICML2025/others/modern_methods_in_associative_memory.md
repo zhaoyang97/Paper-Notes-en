@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 49edd989d973310d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/modern_methods_in_associative_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/modern_methods_in_associative_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modern Methods in Associative Memory
 
 **Conference**: ICML2025  
 **arXiv**: [2507.06211](https://arxiv.org/abs/2507.06211)  
 **Code**: [Tutorial Website](https://tutorial.amemory.net)  
 **Area**: Image Generation / Energy-based Models  
-**Keywords**: Associative Memory, Hopfield Network, Dense Associative Memory, Energy-based Model, Transformer
+**Keywords**: Associative Memory, Hopfield Network, Dense Associative Memory, Energy-based Model, Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/others/modern_methods_in_associative_memory/](https://en.papernotes.org/ICML2025/others/modern_methods_in_associative_memory/)  
 
 ## TL;DR
 A systematic tutorial by the IBM & MIT team, extending Dense Associative Memory (DenseAM) from classic Hopfield networks to modern AI architectures. It unifies AM with Transformer attention and diffusion models through an energy function framework, revealing deep connections, accompanied by mathematical derivations and programming exercises.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f66eccbc5de782c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSim: A Unified Simulator for Time-Coarsened Dynamics of Biomolecules
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.03157](https://arxiv.org/abs/2506.03157)  
 **Code**: [https://github.com/yaledeus/UniSim](https://github.com/yaledeus/UniSim)  
 **Area**: Molecular Dynamics / Computational Biology  
-**Keywords**: Molecular Dynamics, Time-Coarsening, Cross-Domain Pre-training, Stochastic Interpolation, Force Guidance, All-Atom Simulation
+**Keywords**: Molecular Dynamics, Time-Coarsening, Cross-Domain Pre-training, Stochastic Interpolation, Force Guidance, All-Atom Simulation  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/](https://en.papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/)  
 
 ## TL;DR
 

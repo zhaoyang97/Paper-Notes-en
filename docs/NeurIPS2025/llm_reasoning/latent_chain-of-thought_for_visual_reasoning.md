@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ff51788ba49478ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Chain-of-Thought for Visual Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23925](https://arxiv.org/abs/2510.23925)  
 **Code**: [heliossun/LaCoT](https://github.com/heliossun/LaCoT)  
 **Area**: Multimodal VLM / Visual Reasoning
-**Keywords**: visual reasoning, chain-of-thought, amortized variational inference, GFlowNets, inference-time scaling, LVLM
+**Keywords**: visual reasoning, chain-of-thought, amortized variational inference, GFlowNets, inference-time scaling, LVLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/)  
 
 ## TL;DR
 This paper reformulates visual CoT reasoning as a posterior inference problem and proposes LaCoT, a training framework based on amortized variational inference (AVI) comprising reference-guided GFlowNet fine-tuning (RGFN), token-level reward approximation, and Bayesian inference scaling (BiN). On Qwen2.5-VL 3B/7B, LaCoT outperforms GRPO by 10.6% and achieves open-source state-of-the-art across seven visual reasoning benchmarks.

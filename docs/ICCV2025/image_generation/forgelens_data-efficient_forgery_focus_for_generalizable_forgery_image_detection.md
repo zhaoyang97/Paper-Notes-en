@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f74813e5515cac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/forgelens_data-efficient_forgery_focus_for_generalizable_forgery_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/forgelens_data-efficient_forgery_focus_for_generalizable_forgery_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForgeLens: Data-Efficient Forgery Focus for Generalizable Forgery Image Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2408.13697](https://arxiv.org/abs/2408.13697)  
 **Code**: [GitHub](https://github.com/Yingjian-Chen/ForgeLens)  
 **Area**: Image Generation
-**Keywords**: Forgery image detection, CLIP-ViT, data efficiency, feature guidance, generalization
+**Keywords**: Forgery image detection, CLIP-ViT, data efficiency, feature guidance, generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/forgelens_data-efficient_forgery_focus_for_generalizable_forgery_image_detection/](https://en.papernotes.org/ICCV2025/image_generation/forgelens_data-efficient_forgery_focus_for_generalizable_forgery_image_detection/)  
 
 ## TL;DR
 

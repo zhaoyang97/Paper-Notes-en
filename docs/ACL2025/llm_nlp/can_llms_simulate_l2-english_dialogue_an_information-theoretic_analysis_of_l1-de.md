@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e065bfa58e3c10fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_simulate_l2-english_dialogue_an_information-theoretic_analysis_of_l1-de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_simulate_l2-english_dialogue_an_information-theoretic_analysis_of_l1-de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Simulate L2-English Dialogue? An Information-Theoretic Analysis of L1-Dependent Biases
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14507](https://arxiv.org/abs/2502.14507)  
 **Code**: None  
 **Area**: LLM Analysis / Computational Linguistics / Second Language Acquisition (SLA)  
-**Keywords**: L2 Simulation, Native Language Interference, Information-Theoretic Analysis, L1 Transfer, Language Education
+**Keywords**: L2 Simulation, Native Language Interference, Information-Theoretic Analysis, L1 Transfer, Language Education  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_llms_simulate_l2-english_dialogue_an_information-theoretic_analysis_of_l1-de/](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_simulate_l2-english_dialogue_an_information-theoretic_analysis_of_l1-de/)  
 
 ## TL;DR
 

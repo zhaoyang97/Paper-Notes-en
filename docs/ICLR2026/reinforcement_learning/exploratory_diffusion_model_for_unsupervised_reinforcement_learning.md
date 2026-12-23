@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fedce82a64ad5d3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/exploratory_diffusion_model_for_unsupervised_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/exploratory_diffusion_model_for_unsupervised_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploratory Diffusion Model for Unsupervised Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fedce82a64ad5d3c
 **Code**: [https://github.com/yingchengyang/ExDM](https://github.com/yingchengyang/ExDM)  
 **Area**: Reinforcement Learning / Unsupervised Pre-training  
 **Keywords**: Unsupervised Reinforcement Learning, Diffusion Models, Intrinsic Reward, State Entropy, Online Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/exploratory_diffusion_model_for_unsupervised_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/exploratory_diffusion_model_for_unsupervised_reinforcement_learning/)  
 
 ## TL;DR
 ExDM introduces diffusion models to unsupervised reinforcement learning for the first time. It utilizes diffusion models to fit heterogeneous state distributions within the replay buffer, using "poorly fitted regions" as score-based intrinsic rewards to drive exploration. Additionally, it designs an efficient online fine-tuning algorithm for diffusion policies with convergence guarantees.

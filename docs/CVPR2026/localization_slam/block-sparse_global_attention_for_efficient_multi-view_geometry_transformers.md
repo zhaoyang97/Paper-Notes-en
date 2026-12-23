@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de33437d30cc25e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Block-Sparse Global Attention for Efficient Multi-View Geometry Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: de33437d30cc25e4
 **Code**: Project Page https://vision.rwth-aachen.de/sparse-vggt (public repository not yet seen)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Multi-view geometry, block-sparse attention, feed-forward reconstruction, inference acceleration, VGGT  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/](https://en.papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/)  
 
 ## TL;DR
 For feed-forward multi-view geometry Transformers such as VGGT / π³ / MapAnything, the authors observed that global attention matrices are highly sparse (probability mass is concentrated on a few patch pairs corresponding to cross-view geometric matches). Consequently, a **training-free** block-sparse attention was used to directly replace dense global attention, achieving 3× inference speedup (even more on long sequences) with negligible loss in reconstruction or pose accuracy.

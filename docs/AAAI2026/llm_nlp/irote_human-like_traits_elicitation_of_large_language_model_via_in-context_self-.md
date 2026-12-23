@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 928ec4a146da9972
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/irote_human-like_traits_elicitation_of_large_language_model_via_in-context_self-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/irote_human-like_traits_elicitation_of_large_language_model_via_in-context_self-/) for clean math rendering, diagrams, and cross-venue search.
+
 # IROTE: Human-like Traits Elicitation of Large Language Model via In-Context Self-Reflective Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.08719](https://arxiv.org/abs/2508.08719)  
 **Code**: Unavailable (only generated reflection texts are released)  
 **Area**: LLM/NLP
-**Keywords**: LLM personality simulation, trait elicitation, information bottleneck, in-context learning, self-reflection
+**Keywords**: LLM personality simulation, trait elicitation, information bottleneck, in-context learning, self-reflection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/irote_human-like_traits_elicitation_of_large_language_model_via_in-context_self-/](https://en.papernotes.org/AAAI2026/llm_nlp/irote_human-like_traits_elicitation_of_large_language_model_via_in-context_self-/)  
 
 ## TL;DR
 

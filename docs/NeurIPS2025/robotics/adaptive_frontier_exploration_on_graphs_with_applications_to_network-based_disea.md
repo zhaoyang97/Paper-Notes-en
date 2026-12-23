@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62a4c237e3f6f36c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Frontier Exploration on Graphs with Applications to Network-Based Disease Testing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21671](https://arxiv.org/abs/2505.21671)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: Gittins Index, Branching Bandit, Graph Frontier Exploration, Disease Testing, Markov Random Field
+**Keywords**: Gittins Index, Branching Bandit, Graph Frontier Exploration, Disease Testing, Markov Random Field  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/](https://en.papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/)  
 
 ## TL;DR
 This paper proposes the Adaptive Frontier Exploration on Graphs (AFEG) framework and designs a Gittins index-based policy that is provably optimal when the graph is a forest. On real-world sexually transmitted disease testing networks, the method identifies nearly all HIV-positive individuals by testing only half the population, substantially outperforming greedy and DQN baselines.

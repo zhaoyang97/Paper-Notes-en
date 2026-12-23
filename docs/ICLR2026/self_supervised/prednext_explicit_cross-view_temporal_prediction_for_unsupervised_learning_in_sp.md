@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 80a7fe1ea048569c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # PredNext: Explicit Cross-View Temporal Prediction for Unsupervised Learning in Spiking Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LjugJFmItY](https://openreview.net/forum?id=LjugJFmItY)  
 **Code**: To be confirmed  
 **Area**: Self-Supervised Learning / Representation Learning  
-**Keywords**: Spiking Neural Networks, Self-supervised Learning, Temporal Prediction, Video Representation, Feature Consistency
+**Keywords**: Spiking Neural Networks, Self-supervised Learning, Temporal Prediction, Video Representation, Feature Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/](https://en.papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/)  
 
 ## TL;DR
 PredNext introduces a plug-and-play "cross-view future prediction" module for self-supervised video learning in Spiking Neural Networks (SNNs). By simultaneously predicting features of the next time step and the next clip within the same video, it enhances temporal feature consistency without imposing rigid constraints. This allows deep SNNs to learn unsupervised representations on large-scale video datasets like UCF101 that approach the performance of ImageNet supervised pre-training.

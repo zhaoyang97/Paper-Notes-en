@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 724fae7c1221a665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Privacy Risk via Forget Set-Free Unlearning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d3R0TF7w5f](https://openreview.net/forum?id=d3R0TF7w5f)  
 **Code**: Yes (The paper states implementation is provided on the project page; specific URL not given in the cache)  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Partially-Blind Unlearning, Forget Set-Free Unlearning, Privacy Risk, RELOAD
+**Keywords**: Machine Unlearning, Partially-Blind Unlearning, Forget Set-Free Unlearning, Privacy Risk, RELOAD  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/)  
 
 ## TL;DR
 This paper introduces the partially-blind unlearning setting and the RELOAD method, which replaces the original forget set with cached full-data gradients from the end of training. By utilizing a single-step reverse forget gradient, selective weight re-initialization, and fine-tuning on the retain set, it approximates a from-scratch retrained model without retaining the samples to be deleted. The method achieves strong results across general sample unlearning, LLM entity unlearning, and error correction.

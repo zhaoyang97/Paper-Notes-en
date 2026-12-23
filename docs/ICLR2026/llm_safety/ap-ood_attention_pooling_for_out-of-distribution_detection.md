@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ab959ff69c8597e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # AP-OOD: Attention Pooling for Out-of-Distribution Detection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ab959ff69c8597e4
 **Code**: [https://github.com/ml-jku/ap-ood](https://github.com/ml-jku/ap-ood)  
 **Area**: Safety  
 **Keywords**: Out-of-Distribution Detection, Attention Pooling, Mahalanobis Distance, token-level information, language models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/](https://en.papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/)  
 
 ## TL;DR
 The authors propose AP-OOD, which replaces mean pooling in Mahalanobis distance with learnable attention pooling. This addresses the issue where mean pooling loses token-level anomaly information, reducing the FPR95 of XSUM summarization from 27.84% to 4.67% and supporting a smooth transition from unsupervised to semi-supervised settings.

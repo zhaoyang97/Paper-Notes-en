@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f7fe988438603cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-efficient Targeted Token-level Preference Optimization for LLM-based Text-to-Speech
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.05799](https://arxiv.org/abs/2510.05799)  
 **Code**: No public disclosure in the paper (no repository link provided in cache)  
 **Area**: LLM Alignment / TTS / Preference Optimization  
-**Keywords**: TKTO, KTO, Unpaired Preference, token-level reward, Japanese ambiguous pronunciation
+**Keywords**: TKTO, KTO, Unpaired Preference, token-level reward, Japanese ambiguous pronunciation  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/](https://en.papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/)  
 
 ## TL;DR
 To address the challenge of aligning ambiguous pronunciations in LLM-based TTS (e.g., the Japanese word "karai/tsurai" can be read as both *karai* and *tsurai*), the authors propose TKTO. This method first estimates the importance weight $w_t$ for each token using two contrastive KTO models trained with swapped labels. It then decomposes the utterance-level value function of KTO into token-level components and aggregates them with weights. This achieves both "no paired data required" and "automatic targeting of objective tokens," increasing Japanese pronunciation accuracy from 0.668 to 0.958 (+39%) and reducing CER by 54%.

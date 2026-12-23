@@ -14,13 +14,17 @@ content_hash: 6c4c91df1049bef3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/tilted_schrödinger_bridge_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/tilted_schrödinger_bridge_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tilted Schrödinger Bridge Matching
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34642](https://arxiv.org/abs/2609.34642)  
 **OpenReview**: [https://openreview.net/forum?id=k6thgLDk5O](https://openreview.net/forum?id=k6thgLDk5O)  
 **Area**: Image Generation  
-**Keywords**: Schrödinger bridge, reward tilting, stochastic optimal control, adjoint matching, unpaired image-to-image translation
+**Keywords**: Schrödinger bridge, reward tilting, stochastic optimal control, adjoint matching, unpaired image-to-image translation  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/tilted_schrödinger_bridge_matching/](https://en.papernotes.org/ICLR2027/image_generation/tilted_schrödinger_bridge_matching/)  
 
 ## TL;DR
 This paper introduces Tilted Schrödinger Bridge Matching (TSBM), a post-training algorithm that reformulates reward tilting of a pretrained Schrödinger bridge as a relative stochastic optimal control problem and alternates controller and corrector matching to converge to the exact tilted bridge $p_1^r \propto p_1 e^r$ while preserving the source marginal $p_0$, achieving superior held-out preference alignment and visual fidelity on Colored MNIST and CelebA at zero extra inference cost.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a9ae9ae84f94b757
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/controllable_financial_market_generation_with_diffusion_guided_meta_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/controllable_financial_market_generation_with_diffusion_guided_meta_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Financial Market Generation with Diffusion Guided Meta Agent
 
 **Conference**: AAAI 2026
 **arXiv**: [2408.12991](https://arxiv.org/abs/2408.12991)  
 **Code**: [microsoft/TimeCraft](https://github.com/microsoft/TimeCraft)  
 **Area**: Others (Financial AI / Generative Models)
-**Keywords**: financial market generation, diffusion model, limit order book, controllable generation, multi-agent simulation
+**Keywords**: financial market generation, diffusion model, limit order book, controllable generation, multi-agent simulation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/controllable_financial_market_generation_with_diffusion_guided_meta_agent/](https://en.papernotes.org/AAAI2026/others/controllable_financial_market_generation_with_diffusion_guided_meta_agent/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ tags:
   - "benchmark evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **Code**: [https://healthrex.github.io/PhysicianBench/](https://healthrex.github.io/PhysicianBench/)  
 **Area**: LLM Agent  
 **Keywords**: clinical agents, electronic health records (EHR), FHIR standard, complex clinical workflows, benchmark evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/](https://en.papernotes.org/NeurIPS2026/llm_agent/physicianbench_evaluating_llm_agents_in_real_world_ehr_environments/)  
 
 ## TL;DR
 PhysicianBench introduces an execution-grounded benchmark of 100 clinician-validated, long-horizon tasks across 21 subspecialties in a standard FHIR R4 EHR environment, evaluating LLM agents via 670 granular checkpoints and revealing that the best model (GPT-5.5) achieves only 46.3% single-attempt pass rate and 28.0% consistency.

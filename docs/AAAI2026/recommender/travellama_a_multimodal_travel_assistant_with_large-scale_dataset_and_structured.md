@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d157b943200443f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured/) for clean math rendering, diagrams, and cross-venue search.
+
 # TraveLLaMA: A Multimodal Travel Assistant with Large-Scale Dataset and Structured Reasoning
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2504.16505](https://arxiv.org/abs/2504.16505)  
 **Code**: [https://travellama-best.github.io/](https://travellama-best.github.io/)  
 **Area**: Recommender Systems
-**Keywords**: Multimodal Travel Assistant, Vision-Language Model, Chain-of-Thought Reasoning, Travel Planning, Dataset
+**Keywords**: Multimodal Travel Assistant, Vision-Language Model, Chain-of-Thought Reasoning, Travel Planning, Dataset  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured/](https://en.papernotes.org/AAAI2026/recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured/)  
 
 ## TL;DR
 

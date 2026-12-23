@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f93de770f1e7f51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAS²: Self-Generative, Self-Configuring, Self-Rectifying Multi-Agent Systems
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8f93de770f1e7f51
 **Code**: [https://github.com/yeyeyeah2/MAS2](https://github.com/yeyeyeah2/MAS2)  
 **Area**: LLM Agent  
 **Keywords**: Multi-Agent System, Meta-Agent, Self-Generation, Self-Rectification, Offline RL  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems/](https://en.papernotes.org/ICLR2026/llm_agent/mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems/)  
 
 ## TL;DR
 MAS² enables a "Meta-Multi-Agent System" (Generator–Implementer–Rectifier triad) to architect, configure, and dynamically correct another Multi-Agent System (MAS) for specific tasks at runtime. By utilizing Collaborative Tree Optimization (CTO) for offline RL to specialize these three meta-agents, MAS² achieves up to a 19.6% improvement over SOTA MAS across 8 benchmarks while maintaining a superior cost–performance Pareto frontier.

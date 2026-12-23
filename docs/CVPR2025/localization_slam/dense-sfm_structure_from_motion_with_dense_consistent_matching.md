@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d94b2ff2ed0d0a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/dense-sfm_structure_from_motion_with_dense_consistent_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/dense-sfm_structure_from_motion_with_dense_consistent_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense-SfM: Structure from Motion with Dense Consistent Matching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.14277](https://arxiv.org/abs/2501.14277)  
 **Code**: [https://icetea-cv.github.io/densesfm/](https://icetea-cv.github.io/densesfm/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Structure from Motion, Dense Matching, Gaussian Splatting, Feature Tracks, Multi-view Consistency
+**Keywords**: Structure from Motion, Dense Matching, Gaussian Splatting, Feature Tracks, Multi-view Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/dense-sfm_structure_from_motion_with_dense_consistent_matching/](https://en.papernotes.org/CVPR2025/localization_slam/dense-sfm_structure_from_motion_with_dense_consistent_matching/)  
 
 ## TL;DR
 

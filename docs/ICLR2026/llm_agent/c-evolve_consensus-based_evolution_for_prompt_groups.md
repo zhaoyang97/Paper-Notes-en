@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 14279182dbddfdc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/c-evolve_consensus-based_evolution_for_prompt_groups/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/c-evolve_consensus-based_evolution_for_prompt_groups/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-Evolve: Consensus-based Evolution for Prompt Groups
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 14279182dbddfdc7
 **Code**: To be confirmed  
 **Area**: LLM Agent / Prompt Optimization / Evolutionary Algorithms  
 **Keywords**: Prompt evolution, consensus aggregation, majority voting, island model, compound AI system, black-box optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/c-evolve_consensus-based_evolution_for_prompt_groups/](https://en.papernotes.org/ICLR2026/llm_agent/c-evolve_consensus-based_evolution_for_prompt_groups/)  
 
 ## TL;DR
 C-Evolve shifts from "evolving a single optimal prompt" to "evolving a group of complementary prompts." By using a **voting score**—measuring a prompt's contribution to group consensus—as evolutionary fitness, the method enables multiple prompts to reach a consensus, thereby breaking the performance ceiling of individual prompts.

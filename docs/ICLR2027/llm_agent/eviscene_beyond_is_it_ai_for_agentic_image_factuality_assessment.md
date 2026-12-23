@@ -14,6 +14,9 @@ content_hash: 33898417ed1ce638
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # EviScene: Beyond “Is It AI?” for Agentic Image Factuality Assessment
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=nJsLCIVXUQ](https://openreview.net/forum?id=nJsLCIVXUQ)  
 **Code**: [https://github.com/wangzian828/EVISCENE](https://github.com/wangzian828/EVISCENE)  
 **Area**: LLM Agent  
-**Keywords**: Image Factuality Assessment, Multimodal Agent, Evidence Retrieval, Privileged On-Policy Self-Distillation, Fact-Checking
+**Keywords**: Image Factuality Assessment, Multimodal Agent, Evidence Retrieval, Privileged On-Policy Self-Distillation, Fact-Checking  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/](https://en.papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/)  
 
 ## TL;DR
 This paper formulates claim-free Image Factuality Assessment, introduces the 10,174-image EviLens benchmark, and develops EviScene—a multimodal ReAct agent trained with full-trajectory SFT and privileged on-policy self-distillation (PSD)—whose Qwen3.5-9B policy achieves 79.05% balanced accuracy and a leading 52.26% Strict Evidence Sufficiency Rate (SESR) on the 1,527-image test set.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bf1704d1826036d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Wasserstein Geodesic Principal Component Analysis of probability measures
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OJupg4mDjS](https://openreview.net/forum?id=OJupg4mDjS)  
 **Code**: Gaussian experiments https://github.com/alebrigant/bures-wasserstein-gpca; General measure implementation https://github.com/nvesseron  
 **Area**: Learning Theory / Wasserstein Geometry  
-**Keywords**: Wasserstein space, Measure PCA, Geodesic PCA, Optimal Transport, Riemannian Geometry
+**Keywords**: Wasserstein space, Measure PCA, Geodesic PCA, Optimal Transport, Riemannian Geometry  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/](https://en.papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/)  
 
 ## TL;DR
 This paper advances Principal Component Analysis (PCA) on sets of probability measures from tangent space approximations to true Wasserstein geodesic optimization. For Gaussian measures, it utilizes Bures-Wasserstein geometry lifted to the space of invertible matrices; for general absolutely continuous measures, it employs Otto parametrization and neural networks to learn principal geodesics, demonstrating a superior capability to characterize distribution variation patterns in curved spaces compared to Tangent PCA (TPCA).

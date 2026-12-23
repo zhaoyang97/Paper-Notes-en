@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39211b1a427ec639
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/elucidating_flow_matching_ode_dynamics_with_respect_to_data_geometries_and_denoi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/elucidating_flow_matching_ode_dynamics_with_respect_to_data_geometries_and_denoi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elucidating Flow Matching ODE Dynamics via Data Geometry and Denoisers
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.18730](https://arxiv.org/abs/2412.18730)  
 **Code**: None  
 **Area**: Diffusion Models / Generative Modeling Theory  
-**Keywords**: Flow Matching, ODE Dynamics, Data Geometry, Denoiser, Trajectory Convergence
+**Keywords**: Flow Matching, ODE Dynamics, Data Geometry, Denoiser, Trajectory Convergence  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/elucidating_flow_matching_ode_dynamics_with_respect_to_data_geometries_and_denoi/](https://en.papernotes.org/ICML2025/image_generation/elucidating_flow_matching_ode_dynamics_with_respect_to_data_geometries_and_denoi/)  
 
 ## TL;DR
 

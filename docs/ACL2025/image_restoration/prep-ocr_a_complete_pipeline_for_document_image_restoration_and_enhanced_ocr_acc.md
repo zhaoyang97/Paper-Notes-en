@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ac081011ce49313
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/) for clean math rendering, diagrams, and cross-venue search.
+
 # PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20429](https://arxiv.org/abs/2505.20429)  
 **Code**: [https://github.com/NikoGuan/PreP-OCR](https://github.com/NikoGuan/PreP-OCR)  
 **Area**: Document Image Processing / OCR  
-**Keywords**: Document Image Restoration, OCR Post-Correction, Synthetic Data, Historical Document Digitization, ByT5
+**Keywords**: Document Image Restoration, OCR Post-Correction, Synthetic Data, Historical Document Digitization, ByT5  
+**Web**: [https://en.papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/](https://en.papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/)  
 
 ## TL;DR
 Proposes the PreP-OCR two-stage pipeline: first restoring historical document images using a ResShift model trained on synthetically degraded data (employing multi-directional patch extraction and median fusion), and then applying ByT5 for semantic post-OCR error correction. It reduces CER by 63.9-70.3% across 13,831 pages of real-world historical documents.

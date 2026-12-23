@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d09155ef602ec056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plan-Answer-Refine-on-Graph: Structured Planning and Self-Refinement for Large Language Model Reasoning on Knowledge Graphs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g6XnP7Sgui](https://openreview.net/forum?id=g6XnP7Sgui)  
 **Code**: https://github.com/shiyuxin2000/PARoG  
 **Area**: LLM Reasoning / KGQA  
-**Keywords**: KGQA, Knowledge Graph Enhancement, Structured Planning, SPARQL, Self-Refinement
+**Keywords**: KGQA, Knowledge Graph Enhancement, Structured Planning, SPARQL, Self-Refinement  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/](https://en.papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/)  
 
 ## TL;DR
 PARoG trains a small planner using SPARQL queries as supervision signals to decompose complex questions into composable structured sub-goals. It utilizes a "Plan-Answer-Refine" loop where the LLM first attempts to answer using parametric knowledge and subsequently corrects errors using knowledge graph evidence. This approach significantly outperforms SOTAs like PoG on WebQSP, CWQ, and GrailQA, particularly showing substantial improvements in complex logical queries involving conjunction, comparison, and superlatives.

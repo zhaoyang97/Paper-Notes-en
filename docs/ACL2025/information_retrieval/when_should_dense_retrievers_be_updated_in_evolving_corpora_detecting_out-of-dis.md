@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0096b563db5ce548
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Should Dense Retrievers Be Updated in Evolving Corpora? Detecting Out-of-Distribution Corpora Using GradNormIR
 
 **Conference/Journal**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 0096b563db5ce548
 **Code**: [GitHub](https://github.com/dayoon-ko/gradnormir)  
 **Area**: Information Retrieval / OOD Detection  
 **Keywords**: dense retriever, out-of-distribution, gradient norm, corpus evolution, retrieval robustness  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/](https://en.papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/)  
 
 ## TL;DR
 

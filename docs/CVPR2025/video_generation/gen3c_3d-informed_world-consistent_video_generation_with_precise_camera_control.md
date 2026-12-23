@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 883cc64fab5a3829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/gen3c_3d-informed_world-consistent_video_generation_with_precise_camera_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/gen3c_3d-informed_world-consistent_video_generation_with_precise_camera_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control
 
 **Conference**: CVPR 2025 (Highlight)  
 **arXiv**: [2503.03751](https://arxiv.org/abs/2503.03751)  
 **Code**: [https://github.com/nv-tlabs/GEN3C](https://github.com/nv-tlabs/GEN3C)  
 **Area**: Autonomous Driving / Video Generation / 3D Vision  
-**Keywords**: 3D-consistent video generation, camera control, point cloud cache, novel view synthesis, video diffusion models
+**Keywords**: 3D-consistent video generation, camera control, point cloud cache, novel view synthesis, video diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/gen3c_3d-informed_world-consistent_video_generation_with_precise_camera_control/](https://en.papernotes.org/CVPR2025/video_generation/gen3c_3d-informed_world-consistent_video_generation_with_precise_camera_control/)  
 
 ## TL;DR
 GEN3C proposes a video generation framework guided by a 3D cache (point cloud cache). By predicting depth for seed images and unprojecting them into 3D point clouds, it renders the 3D cache into 2D condition maps according to user-specified camera trajectories when generating subsequent frames, thereby achieving precise camera control and cross-frame 3D consistency.

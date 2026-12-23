@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 99d0d491939a4eb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHARE: An SLM-based Hierarchical Action CorREction Assistant for Text-to-SQL
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00391](https://arxiv.org/abs/2506.00391)  
 **Code**: [GitHub](https://github.com/quge2023/SHARE)  
-**Area**: Others
+**Area**: Others  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/](https://en.papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/)  
 
 ## TL;DR
 

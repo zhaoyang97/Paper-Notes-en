@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4dac49546377b923
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAC-Bayesian Reinforcement Learning Trains Generalizable Policies
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 4dac49546377b923
 **Code**: None  
 **Area**: Reinforcement Learning / Generalization Theory / PAC-Bayes  
 **Keywords**: PAC-Bayes bounds, mixing time, Soft Actor-Critic, deployment certificates, posterior-guided exploration  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/](https://en.papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/)  
 
 ## TL;DR
 This paper provides the first PAC-Bayesian RL generalization bound that **explicitly depends on the mixing time of the Markov chain** and scales only linearly with the long horizon $1/(1-\gamma)$. By embedding this bound as an "alive" training objective within SAC, the authors derive the PB-SAC algorithm—delivering non-vacuous deployment certificates and competitive performance on MuJoCo continuous control tasks simultaneously.

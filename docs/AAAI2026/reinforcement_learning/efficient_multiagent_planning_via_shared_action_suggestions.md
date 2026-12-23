@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ac77b99480d4b50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Multiagent Planning via Shared Action Suggestions
 
 **Conference**: AAAI 2026
 **arXiv**: [2412.11430](https://arxiv.org/abs/2412.11430)  
 **Code**: [github.com/sisl/MCAS](https://github.com/sisl/MCAS)  
 **Area**: Reinforcement Learning
-**Keywords**: Dec-POMDP, multiagent planning, action suggestion communication, belief space pruning, human-agent teaming
+**Keywords**: Dec-POMDP, multiagent planning, action suggestion communication, belief space pruning, human-agent teaming  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/](https://en.papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/)  
 
 ## TL;DR
 

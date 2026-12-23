@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f1a697c11f0e21a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # DyG-Mamba: Continuous State Space Modeling on Dynamic Graphs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2408.06966](https://arxiv.org/abs/2408.06966)  
 **Code**: [https://github.com/Clearloveyuan/DyG-Mamba](https://github.com/Clearloveyuan/DyG-Mamba)  
 **Area**: Medical Imaging
-**Keywords**: State Space Models, Dynamic Graphs, Temporal Span Awareness, Mamba, Link Prediction
+**Keywords**: State Space Models, Dynamic Graphs, Temporal Span Awareness, Mamba, Link Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/](https://en.papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/)  
 
 ## TL;DR
 DyG-Mamba introduces continuous state space models (SSMs) into dynamic graph learning. It proposes a temporal span-aware continuous SSM that models irregular time intervals via an exponential decay function inspired by the Ebbinghaus forgetting curve, combined with input-dependent parameters constrained by spectral norm for Lipschitz robustness. The method achieves an average rank of 2.42 across 12 dynamic graph benchmarks (vs. DyGFormer's 2.92) while maintaining $O(bdL)$ linear complexity.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6d874d5199119eb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizing Linear Autoencoder Recommenders with Decoupled Expected Quadratic Loss
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6d874d5199119eb2
 **Code**: [https://github.com/coderaBruce/DEQL](https://github.com/coderaBruce/DEQL)  
 **Area**: Image Restoration  
 **Keywords**: Linear Autoencoder, Recommender Systems, Collaborative Filtering, Expected Quadratic Loss, Closed-form Solution  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/](https://en.papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/)  
 
 ## TL;DR
 The objective function of the EDLAE recommendation model is generalized into the Decoupled Expected Quadratic Loss (DEQL). A closed-form solution is derived for a broader range of the hyperparameter $b>0$, and computational complexity is reduced from $O(n^4)$ to $O(n^3)$ using Miller's matrix inversion theorem, outperforming both EDLAE and deep learning models on multiple benchmark datasets.

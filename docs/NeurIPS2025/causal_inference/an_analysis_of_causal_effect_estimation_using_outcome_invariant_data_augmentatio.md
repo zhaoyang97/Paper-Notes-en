@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1669927f6dfbcd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/an_analysis_of_causal_effect_estimation_using_outcome_invariant_data_augmentatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/an_analysis_of_causal_effect_estimation_using_outcome_invariant_data_augmentatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Analysis of Causal Effect Estimation Using Outcome Invariant Data Augmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25128](https://arxiv.org/abs/2510.25128)  
 **Code**: [GitHub](https://github.com/uzairakbar/causal-data-augmentation)  
 **Area**: Causal Inference
-**Keywords**: causal effect estimation, data augmentation, outcome invariance, IV-like regression, confounding bias
+**Keywords**: causal effect estimation, data augmentation, outcome invariance, IV-like regression, confounding bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/an_analysis_of_causal_effect_estimation_using_outcome_invariant_data_augmentatio/](https://en.papernotes.org/NeurIPS2025/causal_inference/an_analysis_of_causal_effect_estimation_using_outcome_invariant_data_augmentatio/)  
 
 ## TL;DR
 

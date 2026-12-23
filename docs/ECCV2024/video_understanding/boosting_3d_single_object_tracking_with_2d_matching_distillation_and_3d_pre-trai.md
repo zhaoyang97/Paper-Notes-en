@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: bb70d74e680b50cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting 3D Single Object Tracking with 2D Matching Distillation and 3D Pre-training
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Video Understanding / 3D Vision  
-**Keywords**: 3D Single Object Tracking, Knowledge Distillation, Point Cloud Pre-training, LiDAR, Matching Learning
+**Keywords**: 3D Single Object Tracking, Knowledge Distillation, Point Cloud Pre-training, LiDAR, Matching Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/](https://en.papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)  
 
 ## TL;DR
 

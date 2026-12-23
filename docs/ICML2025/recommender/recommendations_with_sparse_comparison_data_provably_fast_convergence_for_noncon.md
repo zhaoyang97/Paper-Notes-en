@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b403c077df5107a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/recommendations_with_sparse_comparison_data_provably_fast_convergence_for_noncon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/recommendations_with_sparse_comparison_data_provably_fast_convergence_for_noncon/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recommendations with Sparse Comparison Data: Provably Fast Convergence for Nonconvex Matrix Factorization
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.20033](https://arxiv.org/abs/2502.20033)  
 **Code**: Not publicly available  
 **Area**: Recommendation Systems / Optimization Theory  
-**Keywords**: Pairwise Comparisons, Collaborative Filtering, Non-convex Matrix Factorization, Projected Gradient Descent, Convergence Guarantees
+**Keywords**: Pairwise Comparisons, Collaborative Filtering, Non-convex Matrix Factorization, Projected Gradient Descent, Convergence Guarantees  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/recommendations_with_sparse_comparison_data_provably_fast_convergence_for_noncon/](https://en.papernotes.org/ICML2025/recommender/recommendations_with_sparse_comparison_data_provably_fast_convergence_for_noncon/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0cf97cd8cbe84b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeFine: Decision-Making with Analogical Reasoning over Factor Profiles
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.01772](https://arxiv.org/abs/2410.01772)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Analogical Reasoning, Decision-Making, Factor Profiles, Bradley-Terry Model, Earnings Call
+**Keywords**: Analogical Reasoning, Decision-Making, Factor Profiles, Bradley-Terry Model, Earnings Call  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/](https://en.papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/)  
 
 ## TL;DR
 This paper proposes the DeFine framework, which constructs probabilistic factor profiles from spoken transcripts in complex scenarios such as earnings calls. By combining the Bradley-Terry model to identify key factors and using KL divergence between factor profiles for analogical reasoning, DeFine assists LLMs in making investment decisions under uncertainty, outperforming baselines in both accuracy and F1 score.

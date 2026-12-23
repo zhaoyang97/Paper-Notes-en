@@ -11,12 +11,17 @@ tags:
   - Controlled Comparison
 content_hash: 458a86666103e295
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.10485](https://arxiv.org/abs/2612.10485)  
 **Area**: Computational Biology  
-**Keywords**: quantum chemistry regression, statistical representation, root mean squared error, controlled comparison
+**Keywords**: quantum chemistry regression, statistical representation, root mean squared error, controlled comparison  
+**Web**: [https://en.papernotes.org/AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_/](https://en.papernotes.org/AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_/)  
 
 ## TL;DR
 

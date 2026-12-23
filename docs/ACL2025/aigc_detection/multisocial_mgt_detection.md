@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29a9a12d1cc973d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiSocial: Multilingual Benchmark of Machine-Generated Text Detection of Social-Media Texts
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.12549](https://arxiv.org/abs/2406.12549)  
 **Code**: [https://github.com/kinit-sk/multisocial](https://github.com/kinit-sk/multisocial)  
 **Area**: AIGC Detection  
-**Keywords**: machine-generated text detection, multilingual, social media, benchmark dataset, cross-platform
+**Keywords**: machine-generated text detection, multilingual, social media, benchmark dataset, cross-platform  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/](https://en.papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/)  
 
 ## TL;DR
 Constructed MultiSocial (472k texts), the first large-scale machine-generated text detection benchmark covering 22 languages, 5 social media platforms, and 7 LLM generators. Experimental results show that fine-tuned detectors (Llama-3-8B/Mistral-7B, AUC ROC 0.977) perform exceptionally well on social media texts, and the choice of training platforms significantly impacts cross-platform generalization.

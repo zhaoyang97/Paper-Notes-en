@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2c40bc3c7ae4cd78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Mimicry: Learning Whole-Body Human-Humanoid Interaction from Human-Human Demonstrations
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2c40bc3c7ae4cd78
 **Code**: None (Not released)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Humanoid Robot, Human-Robot Interaction, Motion Retargeting, Diffusion Policy, Whole-Body Control  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/](https://en.papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/)  
 
 ## TL;DR
 To enable humanoid robots to learn whole-body physical interactions such as hugging, handshaking, and high-fives, this paper first utilizes Contact-Aware Interaction Retargeting (PAIR) to translate massive "Human-Human Interaction" (HHI) data into physically consistent "Human-Humanoid Interaction" (HHoI) data. It then employs a hierarchical diffusion strategy (D-STAR) that decouples "when to move" and "where to move" to learn synchronized interactions. The method achieves an average success rate of 75.4% across 6 interaction tasks and is deployed on the Unitree G1 robot.

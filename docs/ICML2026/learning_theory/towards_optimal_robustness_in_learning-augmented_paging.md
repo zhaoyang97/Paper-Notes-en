@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 120db2f97a6657fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Optimal Robustness in Learning-Augmented Paging
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01342](https://arxiv.org/abs/2606.01342)  
 **Code**: None  
 **Area**: Online Algorithms / Learning-Augmented Algorithms / Caching  
-**Keywords**: learning-augmented paging, competitive ratio, OnlineMin, relative prediction budget, robustness
+**Keywords**: learning-augmented paging, competitive ratio, OnlineMin, relative prediction budget, robustness  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/](https://en.papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/)  
 
 ## TL;DR
 This paper proposes a unified "Relative Prediction Budget" (RPB) perspective for randomized online paging with predictions. Based on OnlineMin, the RPB-OnOPT framework is designed, pushing the provable robust competitive ratio from the existing $2H_k+O(1)$ to $H_k+O(1)$, which is close to the information-theoretic lower bound, while maintaining 1-consistency.

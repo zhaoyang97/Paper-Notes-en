@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cde3de1d9e389b9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Alignment as Variational Expectation-Maximization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cde3de1d9e389b9d
 **Code**: [https://github.com/Jaewoopudding/dav](https://github.com/Jaewoopudding/dav)  
 **Area**: Computational Biology  
 **Keywords**: diffusion alignment, expectation-maximization, test-time search, reward optimization, mode collapse prevention  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/](https://en.papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/)  
 
 ## TL;DR
 This paper formalizes diffusion model alignment as a variational EM algorithm: the E-step uses test-time search (soft Q guidance + importance sampling) to explore high-reward multimodal trajectories, and the M-step distills search results into model parameters through forward-KL, achieving both high reward and high diversity in image generation and DNA sequence design.

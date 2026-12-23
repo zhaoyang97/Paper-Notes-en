@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10f1364d06cb9ba7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/offline_policy_evaluation_of_multi-turn_llm_health_coaching_with_real_users/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/offline_policy_evaluation_of_multi-turn_llm_health_coaching_with_real_users/) for clean math rendering, diagrams, and cross-venue search.
+
 # Offline Policy Evaluation of Multi-Turn LLM Health Coaching with Real Users
 
 **Conference**: NeurIPS 2025 Workshop (Multi-Turn Interactions in Large Language Models)
 **arXiv**: [2510.17173](https://arxiv.org/abs/2510.17173)  
 **Code**: [GitHub](https://github.com/stevenshci/NeurIPS-MTI-LLM)  
 **Area**: Model Compression
-**Keywords**: Offline Policy Evaluation, LLM Health Coaching, Multi-Turn Dialogue, Personalization, POMDP
+**Keywords**: Offline Policy Evaluation, LLM Health Coaching, Multi-Turn Dialogue, Personalization, POMDP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/offline_policy_evaluation_of_multi-turn_llm_health_coaching_with_real_users/](https://en.papernotes.org/NeurIPS2025/model_compression/offline_policy_evaluation_of_multi-turn_llm_health_coaching_with_real_users/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 654bf10a632b353c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/embracing_discrete_search_a_reasonable_approach_to_causal_structure_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/embracing_discrete_search_a_reasonable_approach_to_causal_structure_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embracing Discrete Search: A Reasonable Approach to Causal Structure Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04970](https://arxiv.org/abs/2510.04970)  
 **Code**: [https://github.com/CausalDisco/flopsearch](https://github.com/CausalDisco/flopsearch)  
 **Area**: Image Generation  
-**Keywords**: Causal Structure Learning, Discrete Search, Score Optimization, DAG Learning, Linear Models
+**Keywords**: Causal Structure Learning, Discrete Search, Score Optimization, DAG Learning, Linear Models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/embracing_discrete_search_a_reasonable_approach_to_causal_structure_learning/](https://en.papernotes.org/ICLR2026/image_generation/embracing_discrete_search_a_reasonable_approach_to_causal_structure_learning/)  
 
 ## TL;DR
 

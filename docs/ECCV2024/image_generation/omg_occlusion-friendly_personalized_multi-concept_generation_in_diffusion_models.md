@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: fa6dd9d01f4e0f22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMG: Occlusion-friendly Personalized Multi-concept Generation in Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.10983](https://arxiv.org/abs/2403.10983)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models/](https://en.papernotes.org/ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models/)  
 
 ## TL;DR
 

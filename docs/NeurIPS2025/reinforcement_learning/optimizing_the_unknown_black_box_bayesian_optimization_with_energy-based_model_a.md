@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 370ecea0557956c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/optimizing_the_unknown_black_box_bayesian_optimization_with_energy-based_model_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/optimizing_the_unknown_black_box_bayesian_optimization_with_energy-based_model_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing the Unknown: Black Box Bayesian Optimization with Energy-Based Model and Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19530](https://arxiv.org/abs/2510.19530)  
 **Code**: Unavailable (no explicit link provided)  
 **Area**: Reinforcement Learning
-**Keywords**: Bayesian Optimization, Energy-Based Model, PPO, Black-Box Optimization, Multi-Step Look-Ahead
+**Keywords**: Bayesian Optimization, Energy-Based Model, PPO, Black-Box Optimization, Multi-Step Look-Ahead  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/optimizing_the_unknown_black_box_bayesian_optimization_with_energy-based_model_a/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/optimizing_the_unknown_black_box_bayesian_optimization_with_energy-based_model_a/)  
 
 ## TL;DR
 

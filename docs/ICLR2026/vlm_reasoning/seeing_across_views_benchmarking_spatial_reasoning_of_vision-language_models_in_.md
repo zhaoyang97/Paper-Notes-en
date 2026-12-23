@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 42b5ed35fc5910d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 42b5ed35fc5910d6
 **Code**: [GitHub](https://github.com/) (Project page released)  
 **Area**: Multimodal VLM  
 **Keywords**: multi-view spatial reasoning, robotic manipulation, VLM benchmark, embodied AI, MV-RoboBench  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/](https://en.papernotes.org/ICLR2026/vlm_reasoning/seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/)  
 
 ## TL;DR
 The authors introduce MV-RoboBench, the first benchmark integrating multi-view spatial reasoning with robotic manipulation execution. It contains 1.7K human-annotated QA pairs and reveals a massive gap between the strongest current VLMs (GPT-5 at only 56.4%) and humans (91.0%).

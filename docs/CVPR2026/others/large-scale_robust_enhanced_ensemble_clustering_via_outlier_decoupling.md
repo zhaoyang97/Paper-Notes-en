@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8d2937c01e48df1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/large-scale_robust_enhanced_ensemble_clustering_via_outlier_decoupling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/large-scale_robust_enhanced_ensemble_clustering_via_outlier_decoupling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large-scale Robust Enhanced Ensemble Clustering via Outlier Decoupling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Large-scale_Robust_Enhanced_Ensemble_Clustering_via_Outlier_Decoupling_CVPR_2026_paper.html)  
 **Code**: https://github.com/middle258/RANGE  
 **Area**: Ensemble Clustering / Unsupervised Learning  
-**Keywords**: Ensemble clustering, Anchors, Outlier decoupling, Bipartite graph enhancement, Outlier detection
+**Keywords**: Ensemble clustering, Anchors, Outlier decoupling, Bipartite graph enhancement, Outlier detection  
+**Web**: [https://en.papernotes.org/CVPR2026/others/large-scale_robust_enhanced_ensemble_clustering_via_outlier_decoupling/](https://en.papernotes.org/CVPR2026/others/large-scale_robust_enhanced_ensemble_clustering_via_outlier_decoupling/)  
 
 ## TL;DR
 Addressing the issue where anchor-based ensemble clustering produces biased anchors due to "reconstructing contaminated base clusterings," this paper proposes RANGE. It first utilizes a high-order fuzzy enhancement strategy to improve bipartite graph reliability. It then explicitly decomposes the similarity matrix into "clean structure + residual outlier structure" in the anchor space, using orthogonal penalties and $\ell_{2,1}$-norm constraints to isolate pollution into a few anchor directions. This residual structure also enables outlier detection, forming a cross-task framework with linear complexity scalable to millions of samples.

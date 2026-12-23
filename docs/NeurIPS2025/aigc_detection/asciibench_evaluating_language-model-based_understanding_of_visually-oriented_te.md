@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd8072628e1ff246
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.04125](https://arxiv.org/abs/2512.04125)  
 **Code**: [https://github.com/ASCIIBench/ASCIIBench](https://github.com/ASCIIBench/ASCIIBench)  
 **Area**: AIGC Detection
-**Keywords**: ASCII art, LLM evaluation, spatial reasoning, CLIP, multimodal fusion
+**Keywords**: ASCII art, LLM evaluation, spatial reasoning, CLIP, multimodal fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/](https://en.papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/)  
 
 ## TL;DR
 

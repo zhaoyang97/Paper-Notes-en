@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 950387e074e67d52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Narrow to Panoramic Vision: Attention-Guided Cold-Start Reshapes Multimodal Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.03825](https://arxiv.org/abs/2603.03825)  
 **Code**: [https://github.com/lrlbbzl/Qwen-AVAR](https://github.com/lrlbbzl/Qwen-AVAR)  
 **Area**: Reinforcement Learning  
-**Keywords**: Visual Attention, Multimodal Reasoning, cold-start, Attention-Guided Training, GRPO
+**Keywords**: Visual Attention, Multimodal Reasoning, cold-start, Attention-Guided Training, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_/)  
 
 ## TL;DR
 It is discovered that the reasoning performance of Multimodal LLMs is highly correlated with Visual Attention Scores (VAS) ($r=0.96$). The AVAR framework is proposed to enhance VAS through three stages: visual anchoring data synthesis, attention-guided training objectives, and visual anchoring reward shaping, achieving an average improvement of 7% across 77 benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: addba064d4cd2f46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Scanpaths: Graph-Based Gaze Simulation in Dynamic Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Palmer_Beyond_Scanpaths_Graph-Based_Gaze_Simulation_in_Dynamic_Scenes_CVPR_2026_paper.html)  
 **Code**: Project Page [glimpse.ml/beyond-scanpaths](https://glimpse.ml/beyond-scanpaths) (Code repository not yet public)  
 **Area**: Human Understanding / Driving Attention Modeling  
-**Keywords**: Gaze Simulation, Heterogeneous Graph Transformer, Driver Attention, Mixture Density Networks, Dynamical Systems Modeling
+**Keywords**: Gaze Simulation, Heterogeneous Graph Transformer, Driver Attention, Mixture Density Networks, Dynamical Systems Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/](https://en.papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/)  
 
 ## TL;DR
 The authors model driver gaze as an autoregressive dynamical system: each frame of the traffic scene is encoded into a "gaze-centric" heterogeneous spatio-temporal graph. An Affinity Relational Transformer (ART) models the interaction between the gaze and traffic objects, while an Object-level Density Network (ODN) predicts the next-step gaze distribution, which is autoregressively unrolled into continuous gaze trajectories. This unified model simultaneously generates SOTA-level gaze time series, scanpaths, and saliency maps.

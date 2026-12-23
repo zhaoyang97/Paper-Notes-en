@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db84042decc75877
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUSE: Resolving Manifold Misalignment in Visual Tokenization via Topological Orthogonality
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05646](https://arxiv.org/abs/2605.05646)  
 **Code**: Available (GitHub noted in paper; repository address requires main text lookup)  
 **Area**: Interpretability / Multimodal / Visual Tokenizer  
-**Keywords**: Unified visual tokenizer, manifold alignment, gradient orthogonality, topological alignment, multimodal understanding-generation
+**Keywords**: Unified visual tokenizer, manifold alignment, gradient orthogonality, topological alignment, multimodal understanding-generation  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/](https://en.papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/)  
 
 ## TL;DR
 MUSE attributes the "understanding-generation" zero-sum dilemma in unified visual tokenizers to manifold misalignment. It proposes the Gradient Orthogonality Hypothesis—injecting semantics into $W_V$ while routing structural gradients through $W_{Q,K}$. Through Synergistic Blocks, DINOv3 topological alignment, and NCE semantic anchoring, it achieves complete decoupling. Consequently, gFID 3.08 and 85.2% linear probing (surpassing the InternViT-300M teacher's 82.5%) coexist, marking the first instance of true "mutual reinforcement" rather than trade-off.

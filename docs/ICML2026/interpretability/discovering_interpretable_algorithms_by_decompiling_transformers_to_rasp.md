@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4c6a923c7263f1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/discovering_interpretable_algorithms_by_decompiling_transformers_to_rasp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/discovering_interpretable_algorithms_by_decompiling_transformers_to_rasp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering Interpretable Algorithms by Decompiling Transformers to RASP
 
 **Conference**: ICML2026  
 **arXiv**: [2602.08857](https://arxiv.org/abs/2602.08857)  
 **Code**: https://github.com/lacoco-lab/decompiling_transformers  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: RASP, Decompilation, Causal Intervention, Length Generalization, Transformer Mechanisms
+**Keywords**: RASP, Decompilation, Causal Intervention, Length Generalization, Transformer Mechanisms  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/discovering_interpretable_algorithms_by_decompiling_transformers_to_rasp/](https://en.papernotes.org/ICML2026/interpretability/discovering_interpretable_algorithms_by_decompiling_transformers_to_rasp/)  
 
 ## TL;DR
 This paper proposes a "decompilation" pipeline that **faithfully** rewrites a trained GPT-2 style Transformer into an equivalent RASP program (D-RASP), then prunes it using causal intervention into a **short, readable symbolic algorithm**. Experiments demonstrate the automatic recovery of known algorithms such as histogram mode, induction head copying, and Dyck counting from length-generalizing small models, providing the most direct evidence to date that Transformers indeed implement simple RASP programs internally.

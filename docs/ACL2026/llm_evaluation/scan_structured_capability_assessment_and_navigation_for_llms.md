@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6d0fc58d6305388
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCAN: Structured Capability Assessment and Navigation for LLMs
 
 **Conference**: ACL2026  
 **arXiv**: [2505.06698](https://arxiv.org/abs/2505.06698)  
 **Code**: https://github.com/liudan193/SCAN  
 **Area**: LLM Evaluation / Capability Profiling  
-**Keywords**: Fine-grained evaluation, capability taxonomy tree, synthetic evaluation data, LLM-as-a-Judge, model diagnosis
+**Keywords**: Fine-grained evaluation, capability taxonomy tree, synthetic evaluation data, LLM-as-a-Judge, model diagnosis  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/](https://en.papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/)  
 
 ## TL;DR
 SCAN advances LLM evaluation from a single leaderboard to a navigable capability profile: it automatically constructs a hierarchical capability taxonomy, generates realistic queries covering long-tail capabilities using RealMix, and improves automatic scoring reliability via the PC2 judge. This reveals fine-grained strengths and weaknesses across 21 mainstream LLMs that are otherwise masked by total scores.

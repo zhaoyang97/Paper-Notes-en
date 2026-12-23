@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eeab8dcb6650dcd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rounded or Streamlined Head? Bridging Concept Bottleneck Models and Attribute-Described Object Parts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Rounded_or_Streamlined_Head_Bridging_Concept_Bottleneck_Models_and_Attribute-Described_CVPR_2026_paper.html)  
 **Code**: None (Authors state datasets and code will be released; no link available as of writing)  
 **Area**: Explainability / Concept Bottleneck Models / Vision-Language Models  
-**Keywords**: Concept Bottleneck Models, Concept Grounding, Object Consistency, Semantic Consistency, part-attribute
+**Keywords**: Concept Bottleneck Models, Concept Grounding, Object Consistency, Semantic Consistency, part-attribute  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/](https://en.papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/)  
 
 ## TL;DR
 To address two types of inconsistency in VLM-driven Concept Bottleneck Models (CBMs)—mislocalizing concepts to incorrect parts and activating concepts on irrelevant objects—this paper proposes OA-CBM. It uses an LLM to rewrite concepts into "part-attribute" pairs and constructs two segmentation datasets accordingly. It employs a Hierarchical Clustering module to generate class-agnostic foreground object masks to suppress background noise and a Cost Aggregation module to stabilize vision-concept correspondence. This improves concept grounding h-IoU from 9.8 to 35.7 in the challenging Pred-All setting, with a concurrent classification accuracy gain of approximately 2.9%.

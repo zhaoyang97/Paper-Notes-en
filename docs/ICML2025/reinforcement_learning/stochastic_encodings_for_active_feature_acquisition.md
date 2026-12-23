@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 51aed7b09e46aebe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/stochastic_encodings_for_active_feature_acquisition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/stochastic_encodings_for_active_feature_acquisition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Encodings for Active Feature Acquisition
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 51aed7b09e46aebe
 **Code**: [a-norcliffe/SEFA](https://github.com/a-norcliffe/SEFA)  
 **Area**: Active Feature Acquisition / Sequential Decision Making  
 **Keywords**: Active Feature Acquisition, Dynamic Feature Selection, Stochastic Encoder, Latent Space, Information Bottleneck  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/stochastic_encodings_for_active_feature_acquisition/](https://en.papernotes.org/ICML2025/reinforcement_learning/stochastic_encodings_for_active_feature_acquisition/)  
 
 ## TL;DR
 

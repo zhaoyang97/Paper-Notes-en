@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8d7424698db474ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Sliced Wasserstein Distance Computation via Adaptive Bayesian Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8d7424698db474ef
 **Code**: The paper claims to provide reproducible code and fixed random seeds (specific repository links are in the supplementary materials)  
 **Area**: image generation / optimal transport  
 **Keywords**: Sliced Wasserstein, Bayesian Optimization, QSW, direction sampling, optimal transport  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/](https://en.papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/)  
 
 ## TL;DR
 This paper transforms the "projection direction selection" in Sliced Wasserstein distance from fixed low-discrepancy sampling into a learnable Bayesian Optimization process. It proposes four plug-and-play strategies (BOSW/RBOSW/ABOSW/ARBOSW), achieving or approaching SOTA in multiple SW-in-the-loop tasks without modifying downstream losses or gradient formulations.

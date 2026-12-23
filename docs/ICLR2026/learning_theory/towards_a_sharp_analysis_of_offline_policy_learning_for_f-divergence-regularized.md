@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c123578f8bec3587
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Sharp Analysis of Offline Policy Learning for f-Divergence-Regularized Contextual Bandits
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ly6MB2Cfx2](https://openreview.net/forum?id=ly6MB2Cfx2)  
 **Code**: None  
 **Area**: Learning Theory / Offline Reinforcement Learning / Contextual Bandits  
-**Keywords**: Offline policy learning, f-divergence regularization, sample complexity, concentrability, pessimism
+**Keywords**: Offline policy learning, f-divergence regularization, sample complexity, concentrability, pessimism  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/](https://en.papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/)  
 
 ## TL;DR
 This paper provides the **weakest data coverage conditions** required for offline $f$-divergence regularized contextual bandits to achieve an $\widetilde{\Theta}(\epsilon^{-1})$ sample complexity under a regularized objective. For the most commonly used inverse KL regularization, a new pessimistic estimation analysis achieves $\widetilde{O}(\epsilon^{-1})$ under **single-policy concentrability** for the first time, accompanied by nearly matching lower bounds. For divergences with a strongly convex $f$, it is proven that an $\widetilde{\Theta}(\epsilon^{-1})$ rate can be achieved **without any pessimistic estimation or coverage conditions**.

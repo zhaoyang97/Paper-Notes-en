@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d606951747cac6d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/on_the_role_of_label_noise_in_the_feature_learning_process/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/on_the_role_of_label_noise_in_the_feature_learning_process/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Role of Label Noise in the Feature Learning Process
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.18909](https://arxiv.org/abs/2505.18909)  
 **Code**: None  
 **Area**: Learning Theory  
-**Keywords**: label noise, feature learning, training dynamics, early stopping, sample selection, CNN
+**Keywords**: label noise, feature learning, training dynamics, early stopping, sample selection, CNN  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/on_the_role_of_label_noise_in_the_feature_learning_process/](https://en.papernotes.org/ICML2025/llm_pretraining/on_the_role_of_label_noise_in_the_feature_learning_process/)  
 
 ## TL;DR
 

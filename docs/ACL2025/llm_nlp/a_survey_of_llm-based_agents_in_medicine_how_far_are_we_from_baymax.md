@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ed721206aba594c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_of_llm-based_agents_in_medicine_how_far_are_we_from_baymax/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_of_llm-based_agents_in_medicine_how_far_are_we_from_baymax/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey of LLM-based Agents in Medicine: How Far Are We from Baymax?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11211](https://arxiv.org/abs/2502.11211)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: LLM medical Agent, clinical decision-making, multi-agent collaboration, medical reasoning, architectural survey
+**Keywords**: LLM medical Agent, clinical decision-making, multi-agent collaboration, medical reasoning, architectural survey  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_survey_of_llm-based_agents_in_medicine_how_far_are_we_from_baymax/](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_of_llm-based_agents_in_medicine_how_far_are_we_from_baymax/)  
 
 ## TL;DR
 

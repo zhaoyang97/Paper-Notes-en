@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bc9532ce78dce52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/samora_semantic-aware_mixture_of_lora_experts_for_task-adaptive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/samora_semantic-aware_mixture_of_lora_experts_for_task-adaptive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAMoRA: Semantic-Aware Mixture of LoRA Experts for Task-Adaptive Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19048](https://arxiv.org/abs/2604.19048)  
 **Code**: [https://github.com/boyan-code/SAMoRA](https://github.com/boyan-code/SAMoRA)  
 **Area**: Model Compression/Parameter-Efficient Fine-Tuning  
-**Keywords**: Mixture of Experts, LoRA, Semantic-Aware Routing, Task-Adaptive, Multi-Task Learning
+**Keywords**: Mixture of Experts, LoRA, Semantic-Aware Routing, Task-Adaptive, Multi-Task Learning  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/samora_semantic-aware_mixture_of_lora_experts_for_task-adaptive_learning/](https://en.papernotes.org/ACL2026/model_compression/samora_semantic-aware_mixture_of_lora_experts_for_task-adaptive_learning/)  
 
 ## TL;DR
 

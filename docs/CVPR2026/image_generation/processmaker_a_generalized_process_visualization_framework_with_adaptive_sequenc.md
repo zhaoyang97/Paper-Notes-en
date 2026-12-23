@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2805304d40a7a8dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProcessMaker: A Generalized Process Visualization Framework with Adaptive Sequence Steps on Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_ProcessMaker_A_Generalized_Process_Visualization_Framework_with_Adaptive_Sequence_Steps_CVPR_2026_paper.html)  
 **Code**: https://github.com/Molly260/ProcessMaker  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: procedural sequence generation, Diffusion Transformer, LoRA sparse mask, representation alignment, adaptive steps
+**Keywords**: procedural sequence generation, Diffusion Transformer, LoRA sparse mask, representation alignment, adaptive steps  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/](https://en.papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/)  
 
 ## TL;DR
 ProcessMaker implements cross-domain procedural sequence generation on Flux.1 (DiT) using "sparse mask LoRA + self-supervised representation alignment." It employs a sliding window to adaptively add or remove steps based on frame differences. By training only 7.3% of the parameters, it outperforms MakeAnything in alignment and coherence across 21 domains.

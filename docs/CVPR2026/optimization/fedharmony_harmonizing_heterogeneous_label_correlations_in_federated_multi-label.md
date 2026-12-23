@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4bf5d42b655eafc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedHarmony: Harmonizing Heterogeneous Label Correlations in Federated Multi-Label Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.28024](https://arxiv.org/abs/2604.28024)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Federated Multi-Label Learning, Label Correlation Drift, Consensus Correlation, Correlation-Aware Aggregation, Intra-Block Optimization
+**Keywords**: Federated Multi-Label Learning, Label Correlation Drift, Consensus Correlation, Correlation-Aware Aggregation, Intra-Block Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/](https://en.papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/)  
 
 ## TL;DR
 To address the issue in Federated Multi-Label Learning (FedMLL) where clients observe only local label spaces and generate conflicting label correlations (Label Correlation Drift), FedHarmony utilizes "Consensus Correlation" from the majority of clients as a global teacher to correct local training biases. Furthermore, it weights clients during server aggregation based on both data volume and correlation quality. It consistently outperforms existing SOTA on three non-IID federated benchmarks: FLAIR, COCO-80, and VOC2007 (e.g., +11.4 mAP on FLAIR).

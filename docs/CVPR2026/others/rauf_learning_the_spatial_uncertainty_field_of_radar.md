@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: edc0df00a7fce934
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/) for clean math rendering, diagrams, and cross-venue search.
+
 # RaUF: Learning the Spatial Uncertainty Field of Radar
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RaUF_Learning_the_Spatial_Uncertainty_Field_of_Radar_CVPR_2026_paper.html)  
 **Code**: None (Project page https://shengpeng.wang/rauf)  
 **Area**: Autonomous Driving Perception / Millimeter-Wave Radar / Uncertainty Modeling  
-**Keywords**: Millimeter-Wave Radar, Spatial Uncertainty, Anisotropic Gaussian, Doppler Consistency, Point Cloud Reconstruction
+**Keywords**: Millimeter-Wave Radar, Spatial Uncertainty, Anisotropic Gaussian, Doppler Consistency, Point Cloud Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/](https://en.papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/)  
 
 ## TL;DR
 RaUF reformulates "low-fidelity radar point cloud reconstruction" as a Bayesian problem of learning a **spatial uncertainty field**. It employs anisotropic Gaussians to characterize the "crescent-shaped" azimuth/range uncertainty of radar, converting conflicting "feature-to-label" supervision into learnable confidence signals. By injecting Doppler consistency into spatial features via bidirectional domain attention to suppress ghost points, it achieves state-of-the-art reconstruction accuracy and downstream task reliability on Coloradar, RaDelft, and self-collected datasets.

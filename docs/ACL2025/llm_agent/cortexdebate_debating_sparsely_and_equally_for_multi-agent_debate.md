@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23ff6669c52767bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/cortexdebate_debating_sparsely_and_equally_for_multi-agent_debate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/cortexdebate_debating_sparsely_and_equally_for_multi-agent_debate/) for clean math rendering, diagrams, and cross-venue search.
+
 # CortexDebate: Debating Sparsely and Equally for Multi-Agent Debate
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.03928](https://arxiv.org/abs/2507.03928)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Debate, Sparse Graph, McKinsey Trust Formula, Overconfidence, LLM Reasoning
+**Keywords**: Multi-Agent Debate, Sparse Graph, McKinsey Trust Formula, Overconfidence, LLM Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/cortexdebate_debating_sparsely_and_equally_for_multi-agent_debate/](https://en.papernotes.org/ACL2025/llm_agent/cortexdebate_debating_sparsely_and_equally_for_multi-agent_debate/)  
 
 ## TL;DR
 

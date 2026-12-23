@@ -14,6 +14,9 @@ date: 2026-10-27
 content_hash: 1d65d0531ecc5ab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/computational_biology/atomic_trajectory_modeling_with_state_space_models_for_biomolecular_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/computational_biology/atomic_trajectory_modeling_with_state_space_models_for_biomolecular_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Atomic Trajectory Modeling with State Space Models for Biomolecular Dynamics
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 1d65d0531ecc5ab8
 **OpenReview**: [https://openreview.net/forum?id=L0wTe8olZP](https://openreview.net/forum?id=L0wTe8olZP)  
 **Area**: Computational Biology  
 **Keywords**: biomolecular dynamics, molecular dynamics simulation, state space models, conformation generation, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/computational_biology/atomic_trajectory_modeling_with_state_space_models_for_biomolecular_dynamics/](https://en.papernotes.org/NeurIPS2026/computational_biology/atomic_trajectory_modeling_with_state_space_models_for_biomolecular_dynamics/)  
 
 ## TL;DR
 ATMOS is the first all-atom biomolecular dynamics generation framework powered by State Space Models (SSMs), coupling a bidirectional Pairformer latent propagator with conditional diffusion decoding to achieve linear computational complexity and superior fidelity across both protein monomers and protein-ligand complexes.

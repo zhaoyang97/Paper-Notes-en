@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06d7ff86c2040553
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # HSI: A Holistic Style Injector for Arbitrary Style Transfer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.04369](https://arxiv.org/abs/2502.04369)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Style Transfer, Attention Mechanism, Linear Complexity, Global Style, Element-wise Multiplication
+**Keywords**: Style Transfer, Attention Mechanism, Linear Complexity, Global Style, Element-wise Multiplication  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/](https://en.papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/)  
 
 ## TL;DR
 HSI proposes a style transfer module based on global style statistical features and element-wise multiplication, replacing the quadratic complexity of self-attention with linear complexity. Simultaneously, it enhances stylization quality through a dual-relation learning mechanism, outperforming existing methods in both effectiveness and efficiency.

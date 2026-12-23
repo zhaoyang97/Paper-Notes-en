@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4c3a8433220eeeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03060](https://arxiv.org/abs/2602.03060)  
 **Code**: [GitHub](https://github.com/FireRedTeam/IVC-Prune)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision token pruning, RoPE positional encoding, Implicit visual coordinates, Spatial reasoning, Training-free
+**Keywords**: Vision token pruning, RoPE positional encoding, Implicit visual coordinates, Spatial reasoning, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/](https://en.papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/)  
 
 ## TL;DR
 

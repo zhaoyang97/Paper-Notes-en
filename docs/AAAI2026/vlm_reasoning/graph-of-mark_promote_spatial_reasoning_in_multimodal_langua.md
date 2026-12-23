@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df12bd626263f158
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/graph-of-mark_promote_spatial_reasoning_in_multimodal_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/graph-of-mark_promote_spatial_reasoning_in_multimodal_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-of-Mark: Promote Spatial Reasoning in Multimodal Language Models with Graph-Based Visual Prompting
 
 **Conference**: AAAI 2026 (Main Track)
 **arXiv**: [2603.06663](https://arxiv.org/abs/2603.06663)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Visual Prompting, Spatial Reasoning, Scene Graph, Multimodal Language Models, Zero-Shot Reasoning
+**Keywords**: Visual Prompting, Spatial Reasoning, Scene Graph, Multimodal Language Models, Zero-Shot Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/graph-of-mark_promote_spatial_reasoning_in_multimodal_langua/](https://en.papernotes.org/AAAI2026/vlm_reasoning/graph-of-mark_promote_spatial_reasoning_in_multimodal_langua/)  
 
 ## TL;DR
 

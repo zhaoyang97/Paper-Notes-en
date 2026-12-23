@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3920d07069528009
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Shot Exemplars for Class Grounding in Self-Supervised Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Anv4gdNFaL](https://openreview.net/forum?id=Anv4gdNFaL)  
 **Code**: None  
 **Area**: Self-Supervised / Representation Learning  
-**Keywords**: Self-Supervised Learning, Class Grounding, One-Shot Annotation, Prototype Learning, Interpolation Consistency
+**Keywords**: Self-Supervised Learning, Class Grounding, One-Shot Annotation, Prototype Learning, Interpolation Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/](https://en.papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/)  
 
 ## TL;DR
 This paper proposes the OSESSL (One-Shot Exemplar SSL) setting—providing only one labeled image per class to "ground" self-supervised features into the real class space. The method constructs class prototypes using labeled exemplars and discriminative neighbors to align unlabeled data, while employing interpolation consistency to smooth decision boundaries. On CIFAR-100 and ImageNet-100, k-NN accuracy improves by approximately 3% and 6% over the Prev. SOTA.

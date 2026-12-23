@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b0481ae8b56a101
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/mimic_human_cognition_master_multi-image_reasoning_a_meta-action_framework_for_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/mimic_human_cognition_master_multi-image_reasoning_a_meta-action_framework_for_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mimic Human Cognition, Master Multi-Image Reasoning: A Meta-Action Framework for Enhanced Visual Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Mimic_Human_Cognition_Master_Multi-Image_Reasoning_A_Meta-Action_Framework_for_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Multi-image Reasoning / Reinforcement Learning  
-**Keywords**: Multi-image Reasoning, Meta-Action, Cognitive Framework, Tree-sampling Cold Start, Diversity-Preserving Reinforcement Learning
+**Keywords**: Multi-image Reasoning, Meta-Action, Cognitive Framework, Tree-sampling Cold Start, Diversity-Preserving Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/mimic_human_cognition_master_multi-image_reasoning_a_meta-action_framework_for_e/](https://en.papernotes.org/CVPR2026/vlm_reasoning/mimic_human_cognition_master_multi-image_reasoning_a_meta-action_framework_for_e/)  
 
 ## TL;DR
 To address the significant performance drop of Multimodal Large Language Models (MLLMs) in multi-image reasoning, this paper mimics human cognition by decomposing multi-image reasoning into five structured "meta-actions": Global / Focus / Hint / Think / Answer (the CINEMA framework). It utilizes "Retrieval-Based Tree Sampling" to generate two high-quality trajectories for cold-start and implements a two-stage reinforcement learning (RL) process—Diversity-Preserving Strategy (DPS) followed by Annealing DAPO—to prevent entropy collapse. The 7B model surpasses GPT-4o on multi-image benchmarks like MUIR and MV-Math, while also achieving gains in video and single-image tasks.

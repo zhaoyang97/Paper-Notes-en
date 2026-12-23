@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6f80cf540b383b86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/) for clean math rendering, diagrams, and cross-venue search.
+
 # FC-Track: Overlap-Aware Post-Association Correction for Online Multi-Object Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12758](https://arxiv.org/abs/2603.12758)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Multi-Object Tracking  
-**Keywords**: Multi-Object Tracking, ID Switch Correction, Overlap-Aware, Post-Association Correction, Online Tracking, IoA
+**Keywords**: Multi-Object Tracking, ID Switch Correction, Overlap-Aware, Post-Association Correction, Online Tracking, IoA  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/](https://en.papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/)  
 
 ## TL;DR
 

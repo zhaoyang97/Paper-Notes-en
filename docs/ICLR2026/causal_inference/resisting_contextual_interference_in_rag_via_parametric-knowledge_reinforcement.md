@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 19455abbad053b46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 19455abbad053b46
 **Code**: [lcy80366872/knowledgeable-R1](https://github.com/lcy80366872/knowledgeable-R1)  
 **Area**: Causal Inference  
 **Keywords**: RAG, Parametric Knowledge, Reinforcement Learning, Knowledge Conflict, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/](https://en.papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/)  
 
 ## TL;DR
 This paper proposes Knowledgeable-R1, a reinforcement learning framework that enables LLMs to resist interference from misleading retrieval contexts in RAG scenarios while preserving the ability to utilize reliable context. This is achieved through joint sampling of parametric knowledge (PK) and contextual knowledge (CK) trajectories, combined with local/global advantage calculation and adaptive asymmetric advantage transformation.

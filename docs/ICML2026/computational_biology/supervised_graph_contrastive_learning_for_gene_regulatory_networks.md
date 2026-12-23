@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b95ce03d485a22cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/supervised_graph_contrastive_learning_for_gene_regulatory_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/supervised_graph_contrastive_learning_for_gene_regulatory_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supervised Graph Contrastive Learning for Gene Regulatory Networks
 
 **Conference**: ICML2026  
 **arXiv**: [2505.17786](https://arxiv.org/abs/2505.17786)  
 **Code**: https://github.com/shobioinfo/SupGCL (Dataset available at Zenodo 15496012)  
 **Area**: Computational Biology / Graph Contrastive Learning / Representation Learning  
-**Keywords**: Gene Regulatory Networks, Graph Contrastive Learning, Gene Knockdown, Supervised Augmentation, Cancer Subtypes
+**Keywords**: Gene Regulatory Networks, Graph Contrastive Learning, Gene Knockdown, Supervised Augmentation, Cancer Subtypes  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/supervised_graph_contrastive_learning_for_gene_regulatory_networks/](https://en.papernotes.org/ICML2026/computational_biology/supervised_graph_contrastive_learning_for_gene_regulatory_networks/)  
 
 ## TL;DR
 The authors treat "gene knockdown experiments" as supervisory signals for graph contrastive learning. By ensuring that graph augmentations for Gene Regulatory Networks (GRN) are based on real biological perturbations rather than random noise, the method achieves clearer disease subtype clustering on patient-specific GRNs and consistently outperforms existing graph representation learning baselines across 13 downstream tasks.

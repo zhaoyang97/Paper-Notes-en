@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a58ccf1fabd04e5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lookup multivariate Kolmogorov-Arnold Networks
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/schwallergroup/lmkan](https://github.com/schwallergroup/lmkan)  
 **Area**: Model Compression / Efficient Inference  
 **Keywords**: Kolmogorov-Arnold Networks, Spline Look-up Tables, Efficient Inference, Linear Layer Replacement, CUDA kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/](https://en.papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/)  
 
 ## TL;DR
 By replacing the 1D trainable functions in KAN with 2D counterparts and utilizing B-spline look-up tables for $O(1)$ evaluation, the proposed lmKAN module can directly replace linear layers—reducing inference FLOPs by 1.6–78× at equivalent precision and achieving an order-of-magnitude speedup on H100 GPUs via optimized CUDA kernels.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2da6a0326e989a7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneStreamer: Continuous Scenario Generation as Next Token Group Prediction
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 2da6a0326e989a7e
 **Paper**: [Project Page](https://vail-ucla.github.io/scenestreamer/)  
 **Code**: See project page  
 **Area**: Autonomous Driving / Traffic Scenario Generation  
-**Keywords**: Traffic simulation, autoregressive generation, token group prediction, closed-loop simulation, reinforcement learning planning
+**Keywords**: Traffic simulation, autoregressive generation, token group prediction, closed-loop simulation, reinforcement learning planning  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/](https://en.papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/)  
 
 ## TL;DR
 SceneStreamer encodes entire driving scenarios (maps, traffic lights, agent states, motion) into a discrete token sequence, generating them by "predicting the next group of tokens" via a single autoregressive Transformer. This enables continuous traffic generation in open systems over infinite horizons with dynamic agent entry/exit, significantly enhancing the robustness and generalization of downstream RL planners as a high-fidelity simulator.

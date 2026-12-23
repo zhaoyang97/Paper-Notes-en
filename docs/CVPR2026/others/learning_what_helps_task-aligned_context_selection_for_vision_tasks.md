@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bfcf58e5c6b79295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What Helps: Task-Aligned Context Selection for Vision Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Learning_What_Helps_Task-Aligned_Context_Selection_for_Vision_Tasks_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Retrieval Augmentation / Discriminative Vision / Context Selection  
-**Keywords**: Task-Aligned Retrieval, Context Selection, ViT, Gumbel-Softmax, Policy Gradient
+**Keywords**: Task-Aligned Retrieval, Context Selection, ViT, Gumbel-Softmax, Policy Gradient  
+**Web**: [https://en.papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/](https://en.papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/)  
 
 ## TL;DR
 TACS enables discriminative vision models (ViT) to learn to select paired samples from a candidate pool that "truly improve task performance," rather than "visually most similar" neighbors. By jointly training a selector through a differentiable sampling path and a reward-driven policy optimization path, retrieval is transformed from a static preprocessing step into a learnable component back-propagated by downstream task loss. It consistently outperforms similarity-based retrieval across 18 datasets.

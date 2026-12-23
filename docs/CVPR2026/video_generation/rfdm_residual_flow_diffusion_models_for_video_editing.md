@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83f6466da850b854
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/rfdm_residual_flow_diffusion_models_for_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/rfdm_residual_flow_diffusion_models_for_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # RFDM: Residual Flow Diffusion Models for Video Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Salehi_RFDM_Residual_Flow_Diffusion_Models_for_Video_Editing_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Editing / Diffusion Models  
-**Keywords**: Instructive Video Editing, Autoregressive Diffusion, Residual Flow, Exposure Bias, Temporal Consistency
+**Keywords**: Instructive Video Editing, Autoregressive Diffusion, Residual Flow, Exposure Bias, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/rfdm_residual_flow_diffusion_models_for_video_editing/](https://en.papernotes.org/CVPR2026/video_generation/rfdm_residual_flow_diffusion_models_for_video_editing/)  
 
 ## TL;DR
 RFDM transforms a 2D image-to-image (I2I) diffusion model into a frame-by-frame autoregressive video editor. By "shifting" the noise mean of the current frame relative to the previous frame's prediction, the model learns inter-frame residuals rather than full frames. This achieves temporal consistency and editing fidelity comparable to 3D spatio-temporal models with **zero additional computational cost** and support for arbitrary video lengths.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21e992fb36f791f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/cognitive_fatigue_in_autoregressive_transformers_formalization_and_measurement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/cognitive_fatigue_in_autoregressive_transformers_formalization_and_measurement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cognitive Fatigue in Autoregressive Transformers: Formalization and Measurement
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 21e992fb36f791f0
 **Code**: None  
 **Area**: Interpretability/Model Diagnostics  
 **Keywords**: Cognitive Fatigue, Autoregressive Transformer, Runtime Monitoring, Fatigue Index, Long-sequence Degradation  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/cognitive_fatigue_in_autoregressive_transformers_formalization_and_measurement/](https://en.papernotes.org/ICML2026/interpretability/cognitive_fatigue_in_autoregressive_transformers_formalization_and_measurement/)  
 
 ## TL;DR
 This paper formalizes the degradation phenomenon of autoregressive language models in long-sequence generation as "cognitive fatigue." It proposes the Fatigue Index (FI), a lightweight, model-agnostic online diagnostic metric that aggregates three signals: prompt attention decay, representation drift, and entropy dysregulation. The predictive power of FI for degradation (AUROC=0.976) is validated across 9 models, revealing non-monotonic scaling behavior.

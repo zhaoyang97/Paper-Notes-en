@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c34e85458bf84c1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/mair_a_locality-_and_continuity-preserving_mamba_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/mair_a_locality-_and_continuity-preserving_mamba_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaIR: A Locality- and Continuity-Preserving Mamba for Image Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.20066](https://arxiv.org/abs/2412.20066)  
 **Code**: [GitHub](https://github.com/XLearning-SCU/2025-CVPR-MaIR)  
 **Area**: Image Restoration  
-**Keywords**: Mamba, state space model, image restoration, scanning strategy, NSS, SSA, super-resolution, denoising
+**Keywords**: Mamba, state space model, image restoration, scanning strategy, NSS, SSA, super-resolution, denoising  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/mair_a_locality-_and_continuity-preserving_mamba_for_image_restoration/](https://en.papernotes.org/CVPR2025/image_restoration/mair_a_locality-_and_continuity-preserving_mamba_for_image_restoration/)  
 
 ## TL;DR
 

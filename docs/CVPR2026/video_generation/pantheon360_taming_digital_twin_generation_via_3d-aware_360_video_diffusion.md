@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d5a83b7934ff737
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pantheon360: Taming Digital Twin Generation via 3D-Aware 360° Video Diffusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.25449](https://arxiv.org/abs/2605.25449)  
 **Code**: https://koi953215.github.io/pantheon360_page/ (Project Page)  
 **Area**: Video Generation / 3D Vision / Diffusion Models  
-**Keywords**: 360° Panoramic Video, Digital Twin, Camera Trajectory Control, 3D Cache, Video Diffusion
+**Keywords**: 360° Panoramic Video, Digital Twin, Camera Trajectory Control, 3D Cache, Video Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/](https://en.papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/)  
 
 ## TL;DR
 Pantheon360 utilizes explicit 3D point clouds ("3D Cache") reconstructed from sparse 360° inputs to render "geometry-only, texture-less" panoramic videos along user-specified camera trajectories. A fine-tuned SVD diffusion model then "paints" realistic textures onto this geometric skeleton. This achieves precise trajectory control and globally consistent digital twin video generation for in-the-wild panoramic scenes, outperforming perspective baselines like GEN3C in metrics such as PSNR and MET3R.

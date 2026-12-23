@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1efe3570a43db963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/omnifood8k_nutrition_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/omnifood8k_nutrition_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniFood8K: Single-Image Nutrition Estimation via Hierarchical Frequency-Aligned Fusion
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.12356](https://arxiv.org/abs/2604.12356)  
 **Code**: [https://yudongjian.github.io/OmniFood8K-food/](https://yudongjian.github.io/OmniFood8K-food/)  
 **Area**: Food Computing / Multimodal Fusion  
-**Keywords**: Food nutrition estimation, multimodal dataset, depth estimation, frequency domain fusion, Chinese cuisine
+**Keywords**: Food nutrition estimation, multimodal dataset, depth estimation, frequency domain fusion, Chinese cuisine  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/omnifood8k_nutrition_estimation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/omnifood8k_nutrition_estimation/)  
 
 ## TL;DR
 

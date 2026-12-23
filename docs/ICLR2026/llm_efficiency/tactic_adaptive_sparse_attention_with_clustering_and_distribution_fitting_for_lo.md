@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08a11f2febf6de94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tJod11fK1A](https://openreview.net/forum?id=tJod11fK1A)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Attention, Long Context, KV cache, Cumulative Attention Score, K-means Clustering
+**Keywords**: Sparse Attention, Long Context, KV cache, Cumulative Attention Score, K-means Clustering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/](https://en.papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/)  
 
 ## TL;DR
 Tactic replaces fixed token budgets in sparse attention with a "cumulative attention score" target $P$. It selects tokens in descending order of attention scores until the cumulative sum reaches $P$. To efficiently approximate this selection during decoding, it employs K-means clustering for similarity-based sorting and distribution fitting to estimate token scores. This approach achieves up to 7.29× speedup in decoding attention and 1.58× end-to-end speedup while maintaining accuracy close to full attention.

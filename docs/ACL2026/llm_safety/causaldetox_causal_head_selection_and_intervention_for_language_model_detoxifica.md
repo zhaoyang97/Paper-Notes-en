@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddd441399563c223
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausalDetox: Causal Head Selection and Intervention for Language Model Detoxification
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14602](https://arxiv.org/abs/2604.14602)  
 **Code**: None  
 **Area**: Causal Inference  
-**Keywords**: Detoxification, Causal Inference, Attention Head Selection, Inference-time Intervention, PNS
+**Keywords**: Detoxification, Causal Inference, Attention Head Selection, Inference-time Intervention, PNS  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/](https://en.papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/)  
 
 ## TL;DR
 CausalDetox utilizes the "Probability of Necessity and Sufficiency" (PNS) as a causal criterion to precisely locate attention heads responsible for generating toxic content. It employs two complementary strategies: local inference-time intervention and PNS-guided fine-tuning. The method achieves up to a 5.34% reduction in toxicity across multiple models while maintaining linguistic fluency.

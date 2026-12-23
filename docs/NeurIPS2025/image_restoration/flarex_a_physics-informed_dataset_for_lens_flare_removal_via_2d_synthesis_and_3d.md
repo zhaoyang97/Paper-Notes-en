@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e63cddb27d642eee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlareX: A Physics-Informed Dataset for Lens Flare Removal via 2D Synthesis and 3D Rendering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.09995](https://arxiv.org/abs/2510.09995)  
 **Code**: [https://github.com/qulishen/FlareX](https://github.com/qulishen/FlareX)  
 **Area**: Image Restoration  
-**Keywords**: lens flare removal, dataset, physics-based simulation, 2D synthesis, 3D rendering
+**Keywords**: lens flare removal, dataset, physics-based simulation, 2D synthesis, 3D rendering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/](https://en.papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/)  
 
 ## TL;DR
 This paper proposes the FlareX dataset, generated through three stages—parameterized template creation, illumination-law-guided 2D synthesis, and physics-engine-based 3D rendering—to produce physically realistic lens flare data. Models trained on FlareX significantly outperform those trained on all prior datasets on real-world test sets.

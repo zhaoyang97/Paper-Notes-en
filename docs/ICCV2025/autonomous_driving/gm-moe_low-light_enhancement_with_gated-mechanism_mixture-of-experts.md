@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3fdc27ff6baec42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/gm-moe_low-light_enhancement_with_gated-mechanism_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/gm-moe_low-light_enhancement_with_gated-mechanism_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # GM-MoE: Low-Light Enhancement with Gated-Mechanism Mixture-of-Experts
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07417](https://arxiv.org/abs/2503.07417)  
 **Code**: [https://github.com/Sameenok/gm-moe-lowlight-enhancement.git](https://github.com/Sameenok/gm-moe-lowlight-enhancement.git)  
 **Area**: Autonomous Driving
-**Keywords**: Low-light enhancement, Mixture-of-Experts, gating mechanism, U-Net, multi-scale feature fusion
+**Keywords**: Low-light enhancement, Mixture-of-Experts, gating mechanism, U-Net, multi-scale feature fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/gm-moe_low-light_enhancement_with_gated-mechanism_mixture-of-experts/](https://en.papernotes.org/ICCV2025/autonomous_driving/gm-moe_low-light_enhancement_with_gated-mechanism_mixture-of-experts/)  
 
 ## TL;DR
 

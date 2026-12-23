@@ -15,6 +15,9 @@ content_hash: 450bed04168dbeae
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Generative Modeling via Wasserstein Gradient Flows
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=8OOcB31XYc](https://openreview.net/forum?id=8OOcB31XYc)  
 **Paper**: [Project Page](https://hanjq17.github.io/W-Flow/)  
 **Area**: Image Generation  
-**Keywords**: one-step generation, Wasserstein gradient flow, Sinkhorn divergence, optimal transport, classifier-free guidance
+**Keywords**: one-step generation, Wasserstein gradient flow, Sinkhorn divergence, optimal transport, classifier-free guidance  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/](https://en.papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/)  
 
 ## TL;DR
 W-Flow defines training-time distributional evolution via a Sinkhorn-divergence Wasserstein gradient flow and compresses these globally coordinated optimal-transport particle updates into a static one-step generator, achieving a state-of-the-art 1.29 FID on ImageNet 256x256 in 1 NFE with roughly 100x faster sampling than multi-step diffusion models of comparable quality.

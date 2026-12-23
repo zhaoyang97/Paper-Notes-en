@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 93252f8e2028bbd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi/) for clean math rendering, diagrams, and cross-venue search.
+
 # FIA-Edit: Frequency-Interactive Attention for Efficient and High-Fidelity Inversion-Free Text-Guided Image Editing
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12151](https://arxiv.org/abs/2511.12151)  
 **Code**: [kk42yy/FIA-Edit](https://github.com/kk42yy/FIA-Edit)  
 **Area**: Medical Imaging / Image Editing
-**Keywords**: Text-guided image editing, inversion-free editing, frequency-domain interaction, Diffusion Transformer, medical data augmentation, surgical bleeding classification
+**Keywords**: Text-guided image editing, inversion-free editing, frequency-domain interaction, Diffusion Transformer, medical data augmentation, surgical bleeding classification  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi/](https://en.papernotes.org/AAAI2026/medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi/)  
 
 ## TL;DR
 

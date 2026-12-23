@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f14451cfa11adf83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Consistency for Accurate and Coherent LLM Answer Aggregation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.21590](https://arxiv.org/abs/2506.21590)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Test-time scaling, answer aggregation, internal representation consistency, sparse autoencoders, LLM reasoning
+**Keywords**: Test-time scaling, answer aggregation, internal representation consistency, sparse autoencoders, LLM reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/](https://en.papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/)  
 
 ## TL;DR
 This paper proposes Representation Consistency (RC), which improves answer aggregation by analyzing the consistency of internal activations when an LLM generates multiple candidate answers. Reasoning paths that yield the same answer with highly consistent internal representations are more likely to be correct. A sparse variant, RC-S, leveraging sparse autoencoders achieves the best performance, consistently outperforming Self-Consistency across 4 LLMs and 4 reasoning datasets.

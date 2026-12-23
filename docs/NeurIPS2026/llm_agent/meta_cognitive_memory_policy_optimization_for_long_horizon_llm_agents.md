@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 8677b88022584263
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 8677b88022584263
 **Paper**: [https://arxiv.org/abs/2605.30159](https://arxiv.org/abs/2605.30159)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Memory Policy Optimization, Belief Entropy, Long-Horizon Agents, POMDP, Reinforcement Learning
+**Keywords**: Memory Policy Optimization, Belief Entropy, Long-Horizon Agents, POMDP, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/)  
 
 > *English edition: standardized via technical glossary, expert peer review, and structural consistency checks.*
 

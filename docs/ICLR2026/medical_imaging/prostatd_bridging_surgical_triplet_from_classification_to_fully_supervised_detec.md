@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e77212ee928153ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProstaTD: Bridging Surgical Triplet from Classification to Fully Supervised Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0NkXZ98BjJ](https://openreview.net/forum?id=0NkXZ98BjJ)  
 **Code**: https://github.com/chen-yiliang/ProstaTD  
 **Area**: Medical Imaging / Surgical Video Understanding / Object Detection  
-**Keywords**: Surgical triplet detection, fully supervised, dataset, prostatectomy, self-distillation
+**Keywords**: Surgical triplet detection, fully supervised, dataset, prostatectomy, self-distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/](https://en.papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/)  
 
 ## TL;DR
 This work constructs the first large-scale multi-center dataset for "fully supervised surgical triplet detection," named ProstaTD (21 robot-assisted radical prostatectomies, 71,775 frames, 196,490 instances with bounding boxes, 89 triplet classes). By employing clinically defined temporal boundaries and precise bounding boxes, the task is advanced from "frame-level weakly supervised classification" to "fully supervised detection with spatial localization." It is accompanied by two labeling tools, an evaluation suite, and TDnet—a baseline integrating multi-task learning and instance-level self-distillation.

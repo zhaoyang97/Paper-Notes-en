@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5286ffcba3618f55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution Prototype Diffusion Learning for Open-set Supervised Anomaly Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20981](https://arxiv.org/abs/2502.20981)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Anomaly Detection, Open-Set, Schrödinger Bridge, Distribution Prototypes, Hyperspherical Space
+**Keywords**: Anomaly Detection, Open-Set, Schrödinger Bridge, Distribution Prototypes, Hyperspherical Space  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/](https://en.papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/)  
 
 ## TL;DR
 The DPDL method is proposed to learn multi-Gaussian distribution prototypes and map normal samples to the prototype space via diffusion using the Schrödinger Bridge (while concurrently pushing away anomalous samples). Combined with dispersion feature learning on hyperspherical space to enhance generalization, this method achieves state-of-the-art (SOTA) performance on 9 public anomaly detection datasets (e.g., outperforming AHL by 5.0% on AITEX and 8.7% on ELPV).

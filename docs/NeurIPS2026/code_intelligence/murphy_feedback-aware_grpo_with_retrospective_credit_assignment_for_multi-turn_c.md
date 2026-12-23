@@ -14,6 +14,9 @@ date: 2026-10-26
 content_hash: 7091d1d97e20f986
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/murphy_feedback-aware_grpo_with_retrospective_credit_assignment_for_multi-turn_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/murphy_feedback-aware_grpo_with_retrospective_credit_assignment_for_multi-turn_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Murphy: Feedback-Aware GRPO with Retrospective Credit Assignment for Multi-Turn Code Generation
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 7091d1d97e20f986
 **Code**: [https://github.com/huggingface/trl](https://github.com/huggingface/trl)  
 **Area**: Code Intelligence  
 **Keywords**: code generation, reinforcement learning, GRPO, credit assignment, multi-turn self-correction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/murphy_feedback-aware_grpo_with_retrospective_credit_assignment_for_multi-turn_c/](https://en.papernotes.org/NeurIPS2026/code_intelligence/murphy_feedback-aware_grpo_with_retrospective_credit_assignment_for_multi-turn_c/)  
 
 ## TL;DR
 

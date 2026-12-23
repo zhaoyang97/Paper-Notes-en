@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17f85edd6d0d638d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your VAR Model is Secretly an Efficient and Explainable Generative Classifier
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview / ICLR 2026 Proceedings](https://openreview.net/) (Specific link subject to original paper)  
 **Code**: https://github.com/Yi-Chung-Chen/A-VARC (Available)  
 **Area**: Interpretability / Generative Classifier / Visual Autoregression  
-**Keywords**: Generative Classifier, Visual Autoregressive (VAR), Likelihood Smoothing, Candidate Pruning, Token-wise Mutual Information (TMI)
+**Keywords**: Generative Classifier, Visual Autoregressive (VAR), Likelihood Smoothing, Candidate Pruning, Token-wise Mutual Information (TMI)  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/](https://en.papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/)  
 
 ## TL;DR
 By treating the computable likelihood of Visual Autoregressive (VAR) models directly as a generative classifier and employing a combination of "Likelihood Smoothing + Partial Scale Candidate Pruning + CCA Fine-tuning" to form A-VARC+, the method achieves accuracy comparable to DiT-based diffusion classifiers on ImageNet-100 (gap <1%) while reducing computation by 89×. It further provides visual interpretability via token-level mutual information and replay-free class-incremental learning capabilities.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7aae30918fee5acf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/cot_redhanded_stress_testing_chainofthought_monitoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/cot_redhanded_stress_testing_chainofthought_monitoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT Red-Handed: Stress Testing Chain-of-Thought Monitoring
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23575](https://arxiv.org/abs/2505.23575)  
 **Code**: Based on the Inspect AI framework  
 **Area**: LLM Reasoning
-**Keywords**: CoT monitoring, AI control, red teaming, trusted monitoring, deceptive alignment, hybrid monitor
+**Keywords**: CoT monitoring, AI control, red teaming, trusted monitoring, deceptive alignment, hybrid monitor  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/cot_redhanded_stress_testing_chainofthought_monitoring/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/cot_redhanded_stress_testing_chainofthought_monitoring/)  
 
 ## TL;DR
 This paper systematically evaluates the effectiveness of Chain-of-Thought monitoring within the AI Control framework. It finds that CoT monitoring outperforms action-only monitoring by +10pp on subtle sabotage tasks, but underperforms by −25pp on non-subtle tasks (due to deceptive rationalizations in reasoning misleading the monitor). A hybrid monitoring protocol—independently scoring CoT and action then combining via weighted fusion—consistently outperforms either approach alone across all scenarios, achieving up to a 2× improvement in detection rate.

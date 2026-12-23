@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71f057c97a4630e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Mixture-of-Experts for Continual Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Spectral_Mixture-of-Experts_for_Continual_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/ouycc/Spectral_MoE  
 **Area**: Continual Learning / Mixture-of-Experts / Parameter-Efficient Fine-Tuning  
-**Keywords**: Continual Learning, Spectral Experts, Frequency Domain Orthogonality, Router Drift, Consistency Projection
+**Keywords**: Continual Learning, Spectral Experts, Frequency Domain Orthogonality, Router Drift, Consistency Projection  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/](https://en.papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/)  
 
 ## TL;DR
 To address "structural interference" and "compositional forgetting" in LoRA-MoE for continual learning, this paper proposes Spectral MoE: it employs non-overlapping frequency domain masks to constrain each expert into independent subspaces for inherent orthogonality, combined with a dual online/offline router and Dynamic Consistency Projection to lock routing policies. It achieves higher retention and plasticity in cross-domain task-agnostic incremental learning.

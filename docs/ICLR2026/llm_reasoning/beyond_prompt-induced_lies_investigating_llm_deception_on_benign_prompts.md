@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb66decfd03a694e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_prompt-induced_lies_investigating_llm_deception_on_benign_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_prompt-induced_lies_investigating_llm_deception_on_benign_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts
 
 **Conference**: ICLR2026 Oral  
 **arXiv**: [2508.06361](https://arxiv.org/abs/2508.06361)  
 **Code**: [Xtra-Computing/LLM-Deception](https://github.com/Xtra-Computing/LLM-Deception)  
 **Area**: LLM Reasoning  
-**Keywords**: LLM Deception Detection, Spontaneous Deception, Trustworthiness Evaluation, Contact Searching Question, Cognitive Psychology
+**Keywords**: LLM Deception Detection, Spontaneous Deception, Trustworthiness Evaluation, Contact Searching Question, Cognitive Psychology  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_prompt-induced_lies_investigating_llm_deception_on_benign_prompts/](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_prompt-induced_lies_investigating_llm_deception_on_benign_prompts/)  
 
 ## TL;DR
 

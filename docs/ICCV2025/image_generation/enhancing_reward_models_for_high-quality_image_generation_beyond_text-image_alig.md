@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f4910f963ad90700
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/enhancing_reward_models_for_high-quality_image_generation_beyond_text-image_alig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/enhancing_reward_models_for_high-quality_image_generation_beyond_text-image_alig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Reward Models for High-quality Image Generation: Beyond Text-Image Alignment
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19002](https://arxiv.org/abs/2507.19002)  
 **Code**: [GitHub](https://github.com/BarretBa/ICTHP)  
 **Area**: Image Generation Evaluation / Reward Models
-**Keywords**: Reward Model, ICT Score, HP Score, Text-Image Alignment, Human Preference, Diffusion Model Optimization
+**Keywords**: Reward Model, ICT Score, HP Score, Text-Image Alignment, Human Preference, Diffusion Model Optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/enhancing_reward_models_for_high-quality_image_generation_beyond_text-image_alig/](https://en.papernotes.org/ICCV2025/image_generation/enhancing_reward_models_for_high-quality_image_generation_beyond_text-image_alig/)  
 
 ## TL;DR
 This paper identifies a "scoring paradox" in CLIP/BLIP-based reward models when evaluating high-quality images — detail-rich, high-fidelity images are paradoxically assigned lower scores. The authors propose two new metrics: ICT Score (Image-Contained-Text, measuring the degree to which an image encodes the textual information) and HP Score (a purely image-modal human preference score). Training on the Pick-High dataset yields over 10% improvement in preference prediction accuracy and successfully guides SD3.5-Turbo toward generating higher-quality images.

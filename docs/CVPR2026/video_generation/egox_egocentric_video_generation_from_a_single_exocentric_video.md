@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8bb60f0997452acc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/egox_egocentric_video_generation_from_a_single_exocentric_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/egox_egocentric_video_generation_from_a_single_exocentric_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoX: Egocentric Video Generation from a Single Exocentric Video
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8bb60f0997452acc
 **Code**: None (No official implementation provided)  
 **Area**: Video Generation / Diffusion Models  
 **Keywords**: Egocentric video generation, exo-to-ego, video diffusion models, point cloud rendering prior, geometry-guided attention  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/egox_egocentric_video_generation_from_a_single_exocentric_video/](https://en.papernotes.org/CVPR2026/video_generation/egox_egocentric_video_generation_from_a_single_exocentric_video/)  
 
 ## TL;DR
 Given a **single** exocentric video and a target egocentric camera trajectory, EgoX first performs 3D lifting to render an "egocentric prior video." It then employs width/channel-wise bidirectional concatenation combined with geometry-guided self-attention, leveraging a pre-trained video diffusion model (Wan 2.1 14B + LoRA) to generate geometrically consistent, high-fidelity egocentric videos. It significantly outperforms baselines such as Exo2Ego-V on the Ego-Exo4D dataset.

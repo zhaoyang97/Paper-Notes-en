@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6c2a60f7696d241
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unified_reinforcement_and_imitation_learning_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unified_reinforcement_and_imitation_learning_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Reinforcement and Imitation Learning for Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19307](https://arxiv.org/abs/2510.19307)  
 **Code**: Unavailable (NVIDIA internal)  
 **Area**: Multimodal VLM
-**Keywords**: VLM distillation, reinforcement learning, imitation learning, GRPO, GAIL
+**Keywords**: VLM distillation, reinforcement learning, imitation learning, GRPO, GAIL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unified_reinforcement_and_imitation_learning_for_vision-language_models/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/unified_reinforcement_and_imitation_learning_for_vision-language_models/)  
 
 ## TL;DR
 

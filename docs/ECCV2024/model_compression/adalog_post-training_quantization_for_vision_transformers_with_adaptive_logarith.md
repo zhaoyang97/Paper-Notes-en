@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 73e024cdd906bae6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaLog: Post-Training Quantization for Vision Transformers with Adaptive Logarithm Quantizer
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 73e024cdd906bae6
 **Code**: [https://github.com/GoatWu/AdaLog](https://github.com/GoatWu/AdaLog)  
 **Area**: Image Segmentation  
 **Keywords**: PTQ, Non-uniform Quantization, Adaptive Logarithmic Base, Hyperparameter Search, ViT Quantization  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/](https://en.papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)  
 
 ## TL;DR
 This paper proposes AdaLog, an adaptive logarithmic base quantizer that addresses the power-law distribution of post-Softmax and post-GELU activations in ViTs by replacing fixed $\log_2$/$\log_{\sqrt{2}}$ quantizers with a searchable logarithmic base. Additionally, a Fast Progressive Combinatorial Search (FPCS) strategy is designed to efficiently determine quantization hyperparameters, which significantly outperforms existing ViT PTQ methods under ultra-low bit (3/4-bit) configurations.

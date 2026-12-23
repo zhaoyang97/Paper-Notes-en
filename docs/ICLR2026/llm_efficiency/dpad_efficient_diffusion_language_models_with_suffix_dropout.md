@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db9c3e0f4d03a4ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPad: Efficient Diffusion Language Models with Suffix Dropout
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0yOsSMU1eY](https://openreview.net/forum?id=0yOsSMU1eY)  
 **Code**: https://github.com/Crys-Chen/DPad.git  
 **Area**: LLM Efficiency / Diffusion Language Models / Efficient Inference  
-**Keywords**: Diffusion Language Models, Suffix Dropout, Training-free Acceleration, Sliding Window, Lottery Ticket Hypothesis
+**Keywords**: Diffusion Language Models, Suffix Dropout, Training-free Acceleration, Sliding Window, Lottery Ticket Hypothesis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/](https://en.papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/)  
 
 ## TL;DR
 DPad discovers that Diffusion Language Models (dLLMs) compute attention for all future suffix tokens at every step but retain very few, causing significant redundancy. It employs a "sliding window + distance-decay dropout" to discard distant suffix tokens **before** attention computation. This training-free, plug-and-play method achieves up to 61.39× acceleration on LLaDA-1.5/GSM8K (1024 tokens, 1-shot) when combined with parallel decoding and prefix caching, with accuracy even slightly improved.

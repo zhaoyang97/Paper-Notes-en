@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e2db6df6f07d02f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/spwood_sparse_partial_weakly-supervised_oriented_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/spwood_sparse_partial_weakly-supervised_oriented_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPWOOD: Sparse Partial Weakly-Supervised Oriented Object Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03634](https://arxiv.org/abs/2602.03634)  
 **Code**: None  
 **Area**: Object Detection / Remote Sensing  
-**Keywords**: Oriented Object Detection, Weakly-Supervised, Sparse Annotation, Semi-Supervised, Remote Sensing
+**Keywords**: Oriented Object Detection, Weakly-Supervised, Sparse Annotation, Semi-Supervised, Remote Sensing  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/spwood_sparse_partial_weakly-supervised_oriented_object_detection/](https://en.papernotes.org/ICLR2026/object_detection/spwood_sparse_partial_weakly-supervised_oriented_object_detection/)  
 
 ## TL;DR
 The first unified framework for oriented object detection, SPWOOD, is proposed to handle "sparse annotation + weak annotation (HBox/Point)". It utilizes SOS-Student to parallelize three learning signals—unlabeled, missing angle, and missing scale—within a single student model, then incorporates Multi-level Pseudo-labels Filtering (MPF) for self-training from unlabeled data. It achieves performance close to full supervision on DOTA-v1.0/v1.5 and DIOR using mixed annotations (RBox:HBox:Point=1:1:1).

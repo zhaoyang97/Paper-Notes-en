@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b18e83d77c1d88a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnsembleSHAP: Faithful and Certifiably Robust Attribution for Random Subspace Method
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u0UjdCMPLc](https://openreview.net/forum?id=u0UjdCMPLc)  
 **Code**: https://github.com/Wang-Yanting/EnsembleSHAP  
 **Area**: Interpretability / Feature Attribution / AI Safety  
-**Keywords**: Random Subspace Method, Shapley Value, Feature Attribution, Certified Robustness, Explanation-Preservation Attack
+**Keywords**: Random Subspace Method, Shapley Value, Feature Attribution, Certified Robustness, Explanation-Preservation Attack  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/](https://en.papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/)  
 
 ## TL;DR
 This paper proposes EnsembleSHAP, a feature attribution method specifically designed for the random subspace method. It directly reuses the sub-sampled prediction results already calculated by the ensemble model to provide Shapley-style feature importance with near-zero additional overhead. Furthermore, it provides the first provable robustness guarantee against "explanation-preservation attacks."

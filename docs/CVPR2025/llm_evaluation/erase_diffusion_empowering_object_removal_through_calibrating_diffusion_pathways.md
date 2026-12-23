@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d10b35e08dfd86d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/) for clean math rendering, diagrams, and cross-venue search.
+
 # Erase Diffusion: Empowering Object Removal Through Calibrating Diffusion Pathways (EraDiff)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.07026](https://arxiv.org/abs/2503.07026)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Object Removal, Image Inpainting, Diffusion Pathway Calibration, Self-Rectifying Attention, Chain-Rectifying Optimization
+**Keywords**: Object Removal, Image Inpainting, Diffusion Pathway Calibration, Self-Rectifying Attention, Chain-Rectifying Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/](https://en.papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/)  
 
 ## TL;DR
 This paper proposes EraDiff, which establishes a progressive diffusion pathway from "object-containing" to "pure background" through the Chain-Rectifying Optimization (CRO) paradigm, and suppresses artifacts during sampling using the Self-Rectifying Attention (SRA) mechanism. This enables the diffusion model to truly comprehend the "erasure intention," achieving a SOTA Local FID (3.799) on OpenImages V5 and significantly outperforming SD2-Inpaint and LaMa in complex real-world scenes.

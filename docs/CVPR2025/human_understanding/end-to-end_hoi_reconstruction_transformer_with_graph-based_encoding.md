@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ed2060e742e3169
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End HOI Reconstruction Transformer with Graph-based Encoding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06012](https://arxiv.org/abs/2503.06012)  
 **Code**: [https://hoi-tg.github.io/](https://hoi-tg.github.io/)  
 **Area**: Human Understanding  
-**Keywords**: Human-Object Interaction Reconstruction, Transformer, Graph Convolution, Implicit Interaction Modeling, Mesh Reconstruction
+**Keywords**: Human-Object Interaction Reconstruction, Transformer, Graph Convolution, Implicit Interaction Modeling, Mesh Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/](https://en.papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/)  
 
 ## TL;DR
 Proposes the HOI-TG framework, which implicitly learns human-object interaction relationships using the self-attention mechanism of Transformers and embeds graph residual blocks in the encoder to enhance topological structure modeling for the human body and objects, respectively, achieving SOTA 3D HOI reconstruction on the BEHAVE and InterCap datasets.

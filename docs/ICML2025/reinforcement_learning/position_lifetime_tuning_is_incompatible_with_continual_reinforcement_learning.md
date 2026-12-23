@@ -15,7 +15,12 @@ date: 2026-05-08
 content_hash: eb575e1ee6182be5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Lifetime Tuning is Incompatible with Continual Reinforcement Learning
+
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/)  
 
 ---
 

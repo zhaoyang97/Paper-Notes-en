@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bb3d4f9946ac104
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/) for clean math rendering, diagrams, and cross-venue search.
+
 # High Probability Bounds for Non-Convex Stochastic Optimization with Momentum
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KirKWFPYJA](https://openreview.net/forum?id=KirKWFPYJA)  
 **Code**: None (Not released)  
 **Area**: Non-Convex Stochastic Optimization / Learning Theory  
-**Keywords**: SGDM, high-probability bounds, non-convex optimization, generalization bounds, heavy-tailed noise
+**Keywords**: SGDM, high-probability bounds, non-convex optimization, generalization bounds, heavy-tailed noise  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/](https://en.papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/)  
 
 ## TL;DR
 Ours completes the **high-probability** convergence and generalization bounds for Stochastic Gradient Descent with Momentum (SGDM) under non-convex settings: by relaxing noise to sub-Weibull heavy-tailed distributions and sequentially layering PL and Bernstein structural assumptions, a complete hierarchy of bounds is derived, ranging from $\tilde{O}(1/\sqrt{T})$ and $\tilde{O}(1/T)$ to dimension-independent $\tilde{O}(1/n^2)$, marking the first generalization bounds for SGDM in the industry.

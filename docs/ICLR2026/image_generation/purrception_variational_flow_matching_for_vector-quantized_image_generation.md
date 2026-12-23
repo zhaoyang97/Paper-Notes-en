@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5be554d07218eb02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/purrception_variational_flow_matching_for_vector-quantized_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/purrception_variational_flow_matching_for_vector-quantized_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Purrception: Variational Flow Matching for Vector-Quantized Image Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01478](https://arxiv.org/abs/2510.01478)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Variational Flow Matching, Vector Quantization, Discrete Diffusion, Categorical Posterior, Image Generation
+**Keywords**: Variational Flow Matching, Vector Quantization, Discrete Diffusion, Categorical Posterior, Image Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/purrception_variational_flow_matching_for_vector-quantized_image_generation/](https://en.papernotes.org/ICLR2026/image_generation/purrception_variational_flow_matching_for_vector-quantized_image_generation/)  
 
 ## TL;DR
 

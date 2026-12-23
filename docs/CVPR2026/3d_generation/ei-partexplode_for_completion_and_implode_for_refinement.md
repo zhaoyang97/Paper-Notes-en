@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8cd734c7614c4cd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # EI-Part: Explode for Completion and Implode for Refinement
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8cd734c7614c4cd5
 **Code**: None open-source (Project page: https://cvhadessun.github.io/EI-Part/)  
 **Area**: 3D Generation & Editing  
 **Keywords**: Part-level 3D Generation, Explode-Implode Strategy, Sparse Voxels, Structured Diffusion, Structural Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/](https://en.papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/)  
 
 ## TL;DR
 EI-Part proposes an "Explode-Implode" part-level 3D generation framework: incomplete segmented parts are **exploded** into a dispersed state to make room for structural completion, then **imploded** back to a compact state to dedicate full resolution to detail refinement. Self-attention is used in both states to maintain structural consistency among parts, ultimately outperforming SOTA models like HoloPart, X-Part, and OmniPart across Voxel IoU, CD, and F-Score.

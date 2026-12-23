@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6ba09afbc10c149
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.20886](https://arxiv.org/abs/2510.20886)  
 **Code**: [Project Page](https://gabegrand.github.io/battleship)  
 **Area**: LLM Agents / Cognitive Science  
-**Keywords**: Information-seeking agents, Bayesian experimental design, language model reasoning, exploration-exploitation trade-off, Monte Carlo inference
+**Keywords**: Information-seeking agents, Bayesian experimental design, language model reasoning, exploration-exploitation trade-off, Monte Carlo inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/](https://en.papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/)  
 
 ## TL;DR
 The authors propose the Collaborative Battleship task to evaluate the information-seeking capabilities of language models. They design three Bayesian inference strategies (Bayes-Q/M/D) to enhance LM questioning, acting, and decision-making, enabling a weak model (Llama-4-Scout) to achieve superhuman performance (82% win rate) at approximately 1% of the cost of GPT-5.

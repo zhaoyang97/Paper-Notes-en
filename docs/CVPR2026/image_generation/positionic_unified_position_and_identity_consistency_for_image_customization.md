@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 290d2d409630f9bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/) for clean math rendering, diagrams, and cross-venue search.
+
 # PositionIC: Unified Position and Identity Consistency for Image Customization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_PositionIC_Unified_Position_and_Identity_Consistency_for_Image_Customization_CVPR_2026_paper.html)  
 **Code**: https://github.com/MeiGenAI/PositionIC  
 **Area**: Diffusion Models / Image Customization  
-**Keywords**: Subject Customization, Position Control, Identity Consistency, Visibility-Aware Attention, Volume Rendering
+**Keywords**: Subject Customization, Position Control, Identity Consistency, Visibility-Aware Attention, Volume Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/](https://en.papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/)  
 
 ## TL;DR
 PositionIC utilizes an automated data synthesis pipeline (BMPDS) to generate multi-subject paired data with positional annotations. It then employs a NeRF-inspired "Visibility-Aware Attention" mechanism to restrict each reference subject's attention range within a specified bounding box. This approach achieves SOTA identity fidelity and spatial controllability for multi-subject customization without introducing additional training parameters or inference overhead.

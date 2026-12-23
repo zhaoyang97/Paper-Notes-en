@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 46bb7aa32cda0134
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/mixture_of_decoding_an_attention-inspired_adaptive_decoding_strategy_to_mitigate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/mixture_of_decoding_an_attention-inspired_adaptive_decoding_strategy_to_mitigate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Decoding: An Attention-Inspired Adaptive Decoding Strategy to Mitigate Hallucination in Multimodal LLMs
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 46bb7aa32cda0134
 - **Code**: [xlchen0205/MoD](https://github.com/xlchen0205/MoD)
 - **Area**: Multimodal VLM
 - **Keywords**: Multimodal Large Language Models, Hallucination Mitigation, Contrastive Decoding, Attention Mechanism, Adaptive Decoding
+- **Web**: [https://en.papernotes.org/ACL2025/hallucination/mixture_of_decoding_an_attention-inspired_adaptive_decoding_strategy_to_mitigate/](https://en.papernotes.org/ACL2025/hallucination/mixture_of_decoding_an_attention-inspired_adaptive_decoding_strategy_to_mitigate/)
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: b5c152904abdf765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Switching to Dynamic Regret: A Simple Reduction via Unbiased Random Sequences
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.20968](https://arxiv.org/abs/2609.20968)  
 **OpenReview**: [https://openreview.net/forum?id=WDdONsxZOk](https://openreview.net/forum?id=WDdONsxZOk)  
 **Area**: Optimization & Theory  
-**Keywords**: Dynamic Regret, Switching Regret, Online Convex Optimization, Unbiased Random Sequence, Black-Box Reduction
+**Keywords**: Dynamic Regret, Switching Regret, Online Convex Optimization, Unbiased Random Sequence, Black-Box Reduction  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/](https://en.papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/)  
 
 ## TL;DR
 This paper reduces dynamic regret minimization to switching regret minimization in a black-box manner by pairing an analysis-only unbiased random comparator sequence with smooth surrogate losses on an enlarged domain, attaining minimax-optimal dynamic regret bounds (up to log factors) across general convex, strongly convex, and exp-concave losses while improving dimension dependence to dimension-free and $d^{2/3}$, respectively.

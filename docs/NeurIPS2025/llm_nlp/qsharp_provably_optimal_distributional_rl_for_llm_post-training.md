@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e979f61e73f54e2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/qsharp_provably_optimal_distributional_rl_for_llm_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/qsharp_provably_optimal_distributional_rl_for_llm_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q♯: Provably Optimal Distributional RL for LLM Post-Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.20548](https://arxiv.org/abs/2502.20548)  
 **Code**: [https://github.com/jinpz/q_sharp](https://github.com/jinpz/q_sharp)  
 **Area**: LLM/NLP
-**Keywords**: LLM post-training, distributional reinforcement learning, KL regularization, value function guidance, mathematical reasoning
+**Keywords**: LLM post-training, distributional reinforcement learning, KL regularization, value function guidance, mathematical reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/qsharp_provably_optimal_distributional_rl_for_llm_post-training/](https://en.papernotes.org/NeurIPS2025/llm_nlp/qsharp_provably_optimal_distributional_rl_for_llm_post-training/)  
 
 ## TL;DR
 This paper proposes Q♯, a distributional RL-based value function method for KL-regularized LLM post-training. By learning the cumulative reward distribution under the reference policy to compute the optimal soft Q-function for guided generation, Q♯ achieves higher accuracy and lower KL divergence on mathematical reasoning tasks, and provides a variance-dependent PAC convergence bound.

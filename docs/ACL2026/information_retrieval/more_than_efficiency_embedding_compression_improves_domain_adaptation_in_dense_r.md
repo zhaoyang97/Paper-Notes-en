@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 99f9ca2bea65cd2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/more_than_efficiency_embedding_compression_improves_domain_adaptation_in_dense_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/more_than_efficiency_embedding_compression_improves_domain_adaptation_in_dense_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Than Efficiency: Embedding Compression Improves Domain Adaptation in Dense Retrieval
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 99f9ca2bea65cd2d
 **Code**: The link to the public code is not currently provided.  
 **Area**: Information Retrieval / Dense Retrieval  
 **Keywords**: Dense Retrieval, Domain Adaptation, PCA, Vector Compression, Unsupervised Retrieval  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/more_than_efficiency_embedding_compression_improves_domain_adaptation_in_dense_r/](https://en.papernotes.org/ACL2026/information_retrieval/more_than_efficiency_embedding_compression_improves_domain_adaptation_in_dense_r/)  
 
 ## TL;DR
 This paper demonstrates that PCA vector compression is not merely for acceleration but also serves as a zero-training domain adaptation method for dense retrievers, where fitting PCA solely with target domain queries improves NDCG@10 across 75.4% of model-dataset combinations.

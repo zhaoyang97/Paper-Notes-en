@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37fceb23527f27bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCOPE: Semantic Coreset with Orthogonal Projection Embeddings for Federated Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12976](https://arxiv.org/abs/2603.12976)  
 **Code**: TBD  
 **Area**: Optimization / Federated Learning  
-**Keywords**: Federated Learning, Coreset Selection, Data Pruning, Long-tail Distribution, Zero-shot VLM
+**Keywords**: Federated Learning, Coreset Selection, Data Pruning, Long-tail Distribution, Zero-shot VLM  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/](https://en.papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/)  
 
 ## TL;DR
 SCOPE proposes a semantic coreset selection framework for federated learning. By leveraging zero-shot VLM (MobileCLIP-S2) to extract three scalar metrics (representation score, diversity score, and margin proximity), the server aggregates a global consensus to guide a two-stage pruning process (anomaly filtering + redundancy elimination) on clients. This achieves a 128-512× uplink bandwidth reduction and 7.72× speedup while maintaining competitive accuracy.

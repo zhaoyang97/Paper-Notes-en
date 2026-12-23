@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6141a5d51bffabc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniPortrait: Fine-Grained Personalized Portrait Synthesis via Pivotal Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DVmR3Ij0ap](https://openreview.net/forum?id=DVmR3Ij0ap)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Portrait customization, Identity fidelity, Pivotal optimization, Test-time guidance, Diffusion feature matching
+**Keywords**: Portrait customization, Identity fidelity, Pivotal optimization, Test-time guidance, Diffusion feature matching  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/](https://en.papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/)  
 
 ## TL;DR
 OmniPortrait decomposes "identity customization" into two coarse-to-fine steps: first, a frozen denoiser and an encoder-only Pivot ID Encoder provide a coarse-grained identity "pivot"; then, during inference, a training-free RB-Guidance performs reference image matching and gradient optimization on intermediate diffusion features. This captures fine-grained details of the reference face without compromising text editability, achieving new SOTA in both identity similarity (SIM) and text alignment (CLIP-T).

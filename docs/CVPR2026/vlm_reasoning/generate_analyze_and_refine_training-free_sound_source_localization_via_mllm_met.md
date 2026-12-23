@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb93e2b1fbb434c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/generate_analyze_and_refine_training-free_sound_source_localization_via_mllm_met/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/generate_analyze_and_refine_training-free_sound_source_localization_via_mllm_met/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generate, Analyze, and Refine: Training-Free Sound Source Localization via MLLM Meta-Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.06824](https://arxiv.org/abs/2604.06824)  
 **Code**: [https://github.com/VisualAIKHU/GAR-SSL](https://github.com/VisualAIKHU/GAR-SSL)  
 **Area**: Multimodal VLM  
-**Keywords**: Sound source localization, Multimodal Large Language Model, Training-free, Meta-reasoning, Audio-visual consistency
+**Keywords**: Sound source localization, Multimodal Large Language Model, Training-free, Meta-reasoning, Audio-visual consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/generate_analyze_and_refine_training-free_sound_source_localization_via_mllm_met/](https://en.papernotes.org/CVPR2026/vlm_reasoning/generate_analyze_and_refine_training-free_sound_source_localization_via_mllm_met/)  
 
 ## TL;DR
 

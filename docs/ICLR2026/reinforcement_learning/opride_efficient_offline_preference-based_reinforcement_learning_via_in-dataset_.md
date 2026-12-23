@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3283b12d47e4f3ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPRIDE: Efficient Offline Preference Reinforcement Learning via In-Dataset Exploration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QLDHukpozh](https://openreview.net/forum?id=QLDHukpozh)  
 **Code**: None  
 **Area**: Reinforcement Learning / Offline RL / Preference Learning  
-**Keywords**: Preference Reinforcement Learning, Offline RL, Query Efficiency, Exploration, Discount Scheduling
+**Keywords**: Preference Reinforcement Learning, Offline RL, Query Efficiency, Exploration, Discount Scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/)  
 
 ## TL;DR
 OPRIDE addresses the high cost of human feedback in Offline Preference Reinforcement Learning (PbRL) by proposing **Difference-of-Value-Differences** to select the most informative preference queries and **Variance-driven Discount Scheduling** to suppress over-optimization of learned rewards. It significantly outperforms previous SOTA on Meta-World and AntMaze using only approximately 10 preference queries.

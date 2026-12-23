@@ -14,13 +14,17 @@ date: 2026-10-29
 content_hash: 18a4a4b2a0d1c7c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CityRAG: Stepping Into a City via Spatially-Grounded Video Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.19741](https://arxiv.org/abs/2604.19741)  
 **Code**: [https://city-rag.github.io/](https://city-rag.github.io/)  
 **Area**: Video Generation  
-**Keywords**: spatially-grounded video generation, retrieval-augmented generation, street view simulation, diffusion transformer, 3D world models
+**Keywords**: spatially-grounded video generation, retrieval-augmented generation, street view simulation, diffusion transformer, 3D world models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/](https://en.papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/)  
 
 ## TL;DR
 CityRAG retrieves geo-registered street view panorama sequences as an external spatial memory, using temporally unaligned training within a Wan 2.1 DiT to semantically disentangle static geometry from transient environmental factors, enabling minutes-long 3D-consistent walkthrough video generation that adheres to user trajectories and physical real-world layouts.

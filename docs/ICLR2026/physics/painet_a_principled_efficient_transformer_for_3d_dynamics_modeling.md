@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6da1bae10e8cccb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAINET: A Principled Efficient Transformer for 3D Dynamics Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=haQ0QIor4J](https://openreview.net/forum?id=haQ0QIor4J)  
 **Code**: https://github.com/Icarus1411/PAINET  
 **Area**: Physics & Scientific Computing  
-**Keywords**: 3D Dynamics, SE(3) Equivariance, All-to-all Interaction, Physics-inspired Attention, Multi-body Systems
+**Keywords**: 3D Dynamics, SE(3) Equivariance, All-to-all Interaction, Physics-inspired Attention, Multi-body Systems  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/](https://en.papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/)  
 
 ## TL;DR
 PAINET formulates unobserved long-range all-to-all interactions in 3D multi-body systems as an energy minimization problem. From this, it derives an equivariant Transformer encoder with particle-type adaptive mapping, followed by a parallel EGNN to decode future trajectories. It achieves lower prediction errors at nearly identical computational costs across human motion, small/large molecules, and protein dynamics.

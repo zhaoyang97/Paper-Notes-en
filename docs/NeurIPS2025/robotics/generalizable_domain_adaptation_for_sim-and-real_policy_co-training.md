@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c83b0141e04a67c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Domain Adaptation for Sim-and-Real Policy Co-Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18631](https://arxiv.org/abs/2509.18631)  
 **Code**: [Project Page](https://ot-sim2real.github.io/)  
 **Area**: Robotics / Sim-to-Real / Domain Adaptation
-**Keywords**: sim-to-real, optimal transport, domain adaptation, behavior cloning, robotic manipulation
+**Keywords**: sim-to-real, optimal transport, domain adaptation, behavior cloning, robotic manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/](https://en.papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/)  
 
 ## TL;DR
 This paper proposes a sim-and-real policy co-training framework based on Unbalanced Optimal Transport (UOT), which aligns the joint observation-action distribution (rather than only the marginal observation distribution), and incorporates a temporally aligned sampling strategy to handle data imbalance, achieving a 30% improvement in OOD generalization on robotic manipulation tasks.

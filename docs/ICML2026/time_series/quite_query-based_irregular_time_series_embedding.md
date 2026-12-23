@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 3ba41b50e9e7ef26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuITE: Query-based Irregular Time Series Embedding
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 3ba41b50e9e7ef26
 **Code**: To be confirmed  
 **Area**: Time Series / Irregular Sampling  
 **Keywords**: Irregular Time Series, Embedding, Multivariate Forecasting, Query Tokens  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/](https://en.papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/)  
 
 ## TL;DR
 QuITE is a **plug-and-play embedding module** that aggregates irregular observations into fixed-dimensional representations using learnable query tokens via self-attention. It adapts arbitrary multivariate time series (MTS) models to irregular MTS (IMTS) without architectural modifications or artificial value generation, achieving an average relative improvement of 54.7% on iTransformer + QuITE.

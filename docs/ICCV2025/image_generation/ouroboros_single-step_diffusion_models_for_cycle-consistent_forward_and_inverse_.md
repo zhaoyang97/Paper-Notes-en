@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11cc2aa79a193c7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/ouroboros_single-step_diffusion_models_for_cycle-consistent_forward_and_inverse_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/ouroboros_single-step_diffusion_models_for_cycle-consistent_forward_and_inverse_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ouroboros: Single-step Diffusion Models for Cycle-consistent Forward and Inverse Rendering
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.14461](https://arxiv.org/abs/2508.14461)  
 **Code**: [https://siwensun.github.io/ouroboros-project/](https://siwensun.github.io/ouroboros-project/)  
 **Area**: Diffusion Models / 3D Vision
-**Keywords**: Inverse Rendering, Forward Rendering, Cycle Consistency, Single-step Diffusion, Intrinsic Image Decomposition
+**Keywords**: Inverse Rendering, Forward Rendering, Cycle Consistency, Single-step Diffusion, Intrinsic Image Decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/ouroboros_single-step_diffusion_models_for_cycle-consistent_forward_and_inverse_/](https://en.papernotes.org/ICCV2025/image_generation/ouroboros_single-step_diffusion_models_for_cycle-consistent_forward_and_inverse_/)  
 
 ## TL;DR
 

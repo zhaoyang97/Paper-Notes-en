@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67e4c3bdc5082498
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/planning-driven_programming_a_large_language_model_programming_workflow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/planning-driven_programming_a_large_language_model_programming_workflow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Planning-Driven Programming: A Large Language Model Programming Workflow
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.14503](https://arxiv.org/abs/2411.14503)  
 **Code**: [github](https://github.com/you68681/lpw)  
 **Area**: LLM/NLP  
-**Keywords**: Code Generation, Plan Verification, LLM Workflow, Program Repair, Test-Driven Development
+**Keywords**: Code Generation, Plan Verification, LLM Workflow, Program Repair, Test-Driven Development  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/planning-driven_programming_a_large_language_model_programming_workflow/](https://en.papernotes.org/ACL2025/llm_nlp/planning-driven_programming_a_large_language_model_programming_workflow/)  
 
 ## TL;DR
 

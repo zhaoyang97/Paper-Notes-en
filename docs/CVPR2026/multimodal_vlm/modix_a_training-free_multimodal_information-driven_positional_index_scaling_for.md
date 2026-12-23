@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dd1f8d51d611a78e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # MODIX: A Training-Free Multimodal Information-Driven Positional Index Scaling for Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: dd1f8d51d611a78e
 **Code**: None  
 **Area**: Multimodal VLMs  
 **Keywords**: Positional encoding, RoPE, training-free, information theory, vision-language models  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/](https://en.papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/)  
 
 ## TL;DR
 MODIX treats "positional granularity" as an implicit resource. It calculates the informational contribution of both textual and visual modalities using covariance entropy (intra-modal information density) and cross-modal alignment (inter-modal interaction). Based on this, it **scales up only the RoPE step size of visual tokens while keeping the text step size as 1**. Without requiring training or parameter modifications, it rewrites the positional indices prior to inference, driving consistent performance gains for VLMs across multiple benchmarks.

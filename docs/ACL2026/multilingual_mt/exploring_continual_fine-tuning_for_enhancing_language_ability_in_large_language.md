@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5fb7a081636b104
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/exploring_continual_fine-tuning_for_enhancing_language_ability_in_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/exploring_continual_fine-tuning_for_enhancing_language_ability_in_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Two-Phase Continual Instruction Fine-tuning for Multilingual Adaptation in Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2410.16006](https://arxiv.org/abs/2410.16006)  
 **Code**: None  
 **Area**: Multilingual / Continual Learning  
-**Keywords**: Continual fine-tuning, multilingual adaptation, catastrophic forgetting, dataset similarity, representation drift
+**Keywords**: Continual fine-tuning, multilingual adaptation, catastrophic forgetting, dataset similarity, representation drift  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/exploring_continual_fine-tuning_for_enhancing_language_ability_in_large_language/](https://en.papernotes.org/ACL2026/multilingual_mt/exploring_continual_fine-tuning_for_enhancing_language_ability_in_large_language/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 129d2f5a43e51b40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/tree-based_dialogue_reinforced_policy_optimization_for_red-teaming_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/tree-based_dialogue_reinforced_policy_optimization_for_red-teaming_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-based Dialogue Reinforced Policy Optimization for Red-Teaming Attacks (DialTree)
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02286](https://arxiv.org/abs/2510.02286)  
 **Code**: None  
 **Area**: AI Safety / Red-Teaming  
-**Keywords**: Multi-turn Jailbreak, Red-Teaming, Reinforcement Learning, Tree Search, Dialogue Policy Optimization
+**Keywords**: Multi-turn Jailbreak, Red-Teaming, Reinforcement Learning, Tree Search, Dialogue Policy Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/tree-based_dialogue_reinforced_policy_optimization_for_red-teaming_attacks/](https://en.papernotes.org/ICLR2026/llm_safety/tree-based_dialogue_reinforced_policy_optimization_for_red-teaming_attacks/)  
 
 ## TL;DR
 This paper proposes DialTree, which models multi-turn red-teaming as a goal-oriented dialogue policy optimization problem. By exploring the attack trajectory space through tree-based rollout and quality pruning, combined with adaptive masking to prevent format forgetting, it achieves an average ASR of 81.5% across 12 target models—44.2% higher than previous SOTA—even reaching 71% ASR on Claude-4-Sonnet.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 4acc7f310ffaff33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/instascene_towards_complete_3d_instance_decomposition_and_reconstruction_from_cl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/instascene_towards_complete_3d_instance_decomposition_and_reconstruction_from_cl/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstaScene: Towards Complete 3D Instance Decomposition and Reconstruction from Cluttered Scenes
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 4acc7f310ffaff33
 - **Code**: [Project Page](https://zju3dv.github.io/instascene/)
 - **Area**: 3D Vision
 - **Keywords**: 3D instance segmentation, scene decomposition, complete reconstruction, Gaussian Splatting, contrastive learning, 3D generative priors
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/instascene_towards_complete_3d_instance_decomposition_and_reconstruction_from_cl/](https://en.papernotes.org/ICCV2025/3d_understanding/instascene_towards_complete_3d_instance_decomposition_and_reconstruction_from_cl/)
 
 ## TL;DR
 InstaScene proposes a unified framework for instance decomposition and complete reconstruction from cluttered scenes. It constructs a spatial contrastive learning scheme via tracked Gaussian rasterization for accurate instance segmentation, and designs an in-situ generation pipeline that leverages available observations and geometric cues to guide a 3D generative model toward complete object reconstruction.

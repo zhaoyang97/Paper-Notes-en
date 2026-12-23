@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bf1d0822ed9e677
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamical Phases of Short-Term Memory Mechanisms in RNNs
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.17433](https://arxiv.org/abs/2502.17433)  
 **Code**: [https://github.com/fatihdinc/dynamical-phases-stm](https://github.com/fatihdinc/dynamical-phases-stm)  
 **Area**: Social Computing  
-**Keywords**: Short-term memory, RNN, dynamical phase transition, slow-point manifold, limit cycle
+**Keywords**: Short-term memory, RNN, dynamical phase transition, slow-point manifold, limit cycle  
+**Web**: [https://en.papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/](https://en.papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/)  
 
 ## TL;DR
 This work discovers two distinct underlying dynamical mechanisms supporting short-term memory in RNNs—slow-point manifolds and limit cycles. It analytically derives the power-law scaling laws of their maximum learnable learning rates using toy models (SP: $\beta$ approx. 4-5 vs LC: $\beta$ approx. 2-3), and provides large-scale empirical validation by training approximately 80,000 RNNs.

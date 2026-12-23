@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c748565fd9a2116
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAD-GS: Visibility-Aware Densification for 3D Gaussian Splatting in Dynamic Urban Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VAD-GS_Visibility-Aware_Densification_for_3D_Gaussian_Splatting_in_Dynamic_Urban_CVPR_2026_paper.html)  
 **Code**: Project Page mias.group/VAD-GS/ (Code TBD)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Dynamic Urban Scenes, Visibility Reasoning, Multi-View Stereo, Densification
+**Keywords**: 3D Gaussian Splatting, Dynamic Urban Scenes, Visibility Reasoning, Multi-View Stereo, Densification  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/](https://en.papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/)  
 
 ## TL;DR
 VAD-GS targets the issues of sparse point clouds and minimal camera overlap in autonomous driving scenes. By utilizing voxel visibility reasoning, it proactively identifies instances with missing or distorted geometry. It then selects supporting views across cameras and timestamps for Multi-View Stereo (MVS) reconstruction to supplement missing structures as reliable geometric priors for initializing new Gaussians. This approach extends MVS-based densification to moving objects for the first time, achieving state-of-the-art rendering quality and geometric consistency on Waymo and nuScenes.

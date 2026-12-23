@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 07af5e31b8d43b1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # FVAR: Next-Focus Prediction for Visual Autoregressive Modeling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 07af5e31b8d43b1e
 **Code**: Not released  
 **Area**: Visual Autoregressive Generation  
 **Keywords**: Visual Autoregressive, Anti-aliasing, Defocus Kernel, Multi-scale Pyramid, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/](https://en.papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/)  
 
 ## TL;DR
 FVAR reformulates the "next-scale prediction" of Visual Autoregressive (VAR) modeling into "next-focus prediction." By constructing a pyramid from blur to clarity using physically consistent defocus kernels, it eliminates aliasing (jaggies/Moiré patterns) caused by uniform downsampling at the source. Additionally, a high-frequency residual teacher, present only during training, distills aliasing information into the original VAR student network, achieving zero extra inference overhead while outperforming VAR / M-VAR on ImageNet across all FID metrics.

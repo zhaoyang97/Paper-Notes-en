@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e134d176aa20b53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Continual Learning Performance and Efficiency with Auxiliary Classifiers
 
 **Conference**: ICML 2025  
 **arXiv**: [2403.07404](https://arxiv.org/abs/2403.07404)  
 **Code**: [https://anonymous.4open.science/r/ContinualEE](https://anonymous.4open.science/r/ContinualEE) (to be released)  
 **Area**: Continual Learning / Efficient Inference  
-**Keywords**: continual learning, early-exit networks, catastrophic forgetting, task-recency bias, dynamic inference
+**Keywords**: continual learning, early-exit networks, catastrophic forgetting, task-recency bias, dynamic inference  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/](https://en.papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/)  
 
 ## TL;DR
 This paper for the first time explores the application of early-exit networks (EENs) in continual learning, discovering that early classifiers inherently suffer from less catastrophic forgetting. It proposes the Task-wise Logits Correction (TLC) method to balance task bias, matching the accuracy of standard methods with less than 70% of the computational cost in class-incremental learning.

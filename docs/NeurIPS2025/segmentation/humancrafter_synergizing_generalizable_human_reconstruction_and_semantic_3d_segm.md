@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 514ba5075cd922b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanCrafter: Synergizing Generalizable Human Reconstruction and Semantic 3D Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00468](https://arxiv.org/abs/2511.00468)  
 **Code**: [https://paulpanwang.github.io/HumanCrafter](https://paulpanwang.github.io/HumanCrafter)  
 **Area**: 3D Human Reconstruction / 3D Semantic Segmentation
-**Keywords**: 3D Gaussian Splatting, Human Reconstruction, 3D Semantic Segmentation, Single-Image Reconstruction, Multi-Task Learning, DINOv2
+**Keywords**: 3D Gaussian Splatting, Human Reconstruction, 3D Semantic Segmentation, Single-Image Reconstruction, Multi-Task Learning, DINOv2  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/](https://en.papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/)  
 
 ## TL;DR
 HumanCrafter is proposed as the first feed-forward framework that unifies single-image 3D human reconstruction with body-part semantic segmentation. A human geometry prior-guided Transformer aggregates multi-view features, while DINOv2 self-supervised semantic priors construct a 3D feature field. The method simultaneously surpasses existing SOTA in both 3D reconstruction and segmentation on 2K2K and THuman2.1.

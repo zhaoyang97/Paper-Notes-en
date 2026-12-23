@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 917944cba2ed93b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # TReMu: Towards Neuro-Symbolic Temporal Reasoning for LLM-Agents with Memory in Multi-Session Dialogues
 
@@ -22,7 +25,8 @@ content_hash: 917944cba2ed93b1
 **arXiv**: [2502.01630](https://arxiv.org/abs/2502.01630)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP  
-**Keywords**: Temporal reasoning, multi-session dialogue, neuro-symbolic reasoning, memory-augmented Agent, timeline summarization
+**Keywords**: Temporal reasoning, multi-session dialogue, neuro-symbolic reasoning, memory-augmented Agent, timeline summarization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/](https://en.papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/)  
 
 ## TL;DR
 The TReMu framework is proposed. By employing time-aware memorization (timeline summarization) and neuro-symbolic temporal reasoning (LLM-generated Python code execution for temporal calculations), it improves the accuracy of GPT-4o on a multi-session dialogue temporal reasoning benchmark from 29.83% to 77.67%.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c0f2ceb9c04e4347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIFT: Guided Fine-Tuning and Transfer for Enhancing Instruction-Tuned Language Models
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: c0f2ceb9c04e4347
 **Code**: https://github.com/sustech-nlp/gift  
 **Area**: LLM Adaptation / Parameter-Efficient Fine-Tuning / Model Merging  
 **Keywords**: Guided Fine-Tuning, LoRA, Instruction Model, Adapter Merge, Confidence Weighting  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/](https://en.papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/)  
 
 ## TL;DR
 GIFT transforms the instruction-tuned model from a passive merging target into a teacher that provides confidence scores for training tokens. These scores guide the LoRA fine-tuning of the base model, after which the adapter is merged back into the instruction model. This approach consistently outperforms direct fine-tuning and transfer baselines like Shadow-FT on mathematical, medical, and instruction-following tasks.

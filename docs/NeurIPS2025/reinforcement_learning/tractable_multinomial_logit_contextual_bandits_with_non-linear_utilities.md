@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 06b7ad1797380a61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/tractable_multinomial_logit_contextual_bandits_with_non-linear_utilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/tractable_multinomial_logit_contextual_bandits_with_non-linear_utilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tractable Multinomial Logit Contextual Bandits with Non-Linear Utilities
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 06b7ad1797380a61
 **Authors**: Taehyun Hwang, Dahngoon Kim, Min-hwan Oh (Seoul National University)
 **Code**: Not available  
 **Area**: Reinforcement Learning
-**Keywords**: contextual bandits, multinomial logit, non-linear utility functions, combinatorial assortment optimization, UCB, neural networks
+**Keywords**: contextual bandits, multinomial logit, non-linear utility functions, combinatorial assortment optimization, UCB, neural networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/tractable_multinomial_logit_contextual_bandits_with_non-linear_utilities/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/tractable_multinomial_logit_contextual_bandits_with_non-linear_utilities/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 75e0512f8eece724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/dual-estimator_decoupling_global_and_local_semantic_shift_for_drift_compensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/dual-estimator_decoupling_global_and_local_semantic_shift_for_drift_compensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Estimator: Decoupling Global and Local Semantic Shift for Drift Compensation in Class-Incremental Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 75e0512f8eece724
 **Code**: https://github.com/AldrinLake/Dual-E.git  
 **Area**: Continual Learning / Class-Incremental Learning  
 **Keywords**: Exemplar-Free Class-Incremental Learning, Drift Compensation, Semantic Shift, Mixture of Experts, Low-Rank Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/dual-estimator_decoupling_global_and_local_semantic_shift_for_drift_compensation/](https://en.papernotes.org/CVPR2026/self_supervised/dual-estimator_decoupling_global_and_local_semantic_shift_for_drift_compensation/)  
 
 ## TL;DR
 To address the unrealistic assumption in Exemplar-Free Class-Incremental Learning (EFCIL) that "semantic distribution and drift are uniform," this paper proposes a Mixture-of-Experts (MoE) estimator (modeling local semantic shift) and a Low-Rank (LoR) estimator (modeling global semantic shift) for decoupled compensation. Both estimators are updated via closed-form solutions within a few iterations and can be integrated into existing methods as plug-and-play modules, consistently outperforming current SOTA methods across six datasets.

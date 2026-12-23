@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 087b78f7a091a8ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchVL: Policy Optimization via Fine-Grained Credit Assignment for Chart Understanding and More
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SketchVL_Policy_Optimization_via_Fine-Grained_Credit_Assignment_for_Chart_Understanding_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Chart Understanding, Reinforcement Learning, Process Reward Model, Credit Assignment, Reasoning on Image
+**Keywords**: Chart Understanding, Reinforcement Learning, Process Reward Model, Credit Assignment, Reasoning on Image  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/)  
 
 ## TL;DR
 SketchVL enables MLLMs to "draw" each step of chart reasoning as visual annotation actions (boxes, lines, points, circles) on the image. It introduces the FinePO algorithm to **redistribute** the coarse-grained advantage of an entire trajectory to each step based on scores from a Process Reward Model (FinePRM). This achieves step-level fine-grained credit assignment, yielding an average improvement of 7.23% over base models across chart, natural image, and math benchmarks.

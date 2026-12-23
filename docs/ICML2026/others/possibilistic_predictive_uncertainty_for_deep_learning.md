@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 7d2bf76e2d69ee3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Possibilistic Predictive Uncertainty for Deep Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00600](https://arxiv.org/abs/2605.00600)  
 **Code**: https://github.com/MaxwellYaoNi/DAPPr  
-**Keywords**: Epistemic Uncertainty, Possibility Theory, Dirichlet, Second-order Predictor, EDL
+**Keywords**: Epistemic Uncertainty, Possibility Theory, Dirichlet, Second-order Predictor, EDL  
+**Web**: [https://en.papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/](https://en.papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/)  
 
 ## TL;DR
 This paper replaces the Bayesian probabilistic framework with possibility theory to propose DAPPr. By projecting the possibilistic posterior in the parameter space onto the predictive space via supremum and fitting it with a learnable Dirichlet possibility function, the authors derive a method for modeling epistemic uncertainty that requires only 10 lines of code, directly replaces cross-entropy, and outperforms the EDL family in OOD detection.

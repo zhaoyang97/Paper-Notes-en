@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fe8b9309cbc97499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/) for clean math rendering, diagrams, and cross-venue search.
+
 # YOSE: You Only Select Essential Tokens for Efficient DiT-based Video Object Removal
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fe8b9309cbc97499
 **Code**: https://github.com/Wucy0519/YOSE-CVPR26 (Available)  
 **Area**: Video Generation / Diffusion Models / Video Object Removal / Efficient DiT  
 **Keywords**: Diffusion Transformer, Video Object Removal, token sparsification, mask-aware acceleration, fine-tuning framework  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/](https://en.papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/)  
 
 ## TL;DR
 YOSE is a plug-and-play fine-tuning framework: it transforms DiT-based video object removal (e.g., MiniMax Remover) from "dense computation on all spatio-temporal tokens" to "processing only tokens within masked regions while using a lightweight module to simulate the external influence on self-attention." This allows inference time to decrease approximately linearly with mask area, achieving $2.5\times$ speedup in 70% of real-world scenarios with almost no loss in image quality.

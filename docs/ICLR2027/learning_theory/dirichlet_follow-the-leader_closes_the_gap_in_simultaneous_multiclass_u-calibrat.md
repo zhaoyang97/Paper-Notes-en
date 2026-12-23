@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 3e2a14c47913e6f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dirichlet Follow-the-Leader Closes the Gap in Simultaneous Multiclass U-Calibration
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.06656](https://arxiv.org/abs/2608.06656)  
 **OpenReview**: [https://openreview.net/forum?id=Nw2Ay81op4](https://openreview.net/forum?id=Nw2Ay81op4)  
 **Area**: Learning Theory  
-**Keywords**: U-Calibration, Online Learning, Proper Losses, Dirichlet Perturbation, Follow-the-Leader
+**Keywords**: U-Calibration, Online Learning, Proper Losses, Dirichlet Perturbation, Follow-the-Leader  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/](https://en.papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/)  
 
 ## TL;DR
 A single parameter-free, horizon-free forecaster that draws each multiclass prediction from $\operatorname{Dir}(c_{t-1})$ on the active simplex face simultaneously attains optimal $4\sqrt{S_T T}\le 4\sqrt{KT}$ expected regret over all bounded proper losses and $\frac{5}{2}\beta(1+\log T)$ regret over all $\beta$-smooth proper losses, closing both dimension gaps left by prior self-concordant perturbations.

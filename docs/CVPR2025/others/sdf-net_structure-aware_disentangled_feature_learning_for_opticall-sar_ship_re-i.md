@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 908167eacde19d4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDF-Net: Structure-Aware Disentangled Feature Learning for Optical–SAR Ship Re-Identification
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12588](https://arxiv.org/abs/2603.12588)  
 **Code**: [GitHub](https://github.com/cfrfree/SDF-Net)  
 **Area**: Cross-Modal Retrieval / Remote Sensing  
-**Keywords**: Optical-SAR, Ship Re-identification, Structure Consistency, Feature Disentanglement, Gradient Energy
+**Keywords**: Optical-SAR, Ship Re-identification, Structure Consistency, Feature Disentanglement, Gradient Energy  
+**Web**: [https://en.papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/](https://en.papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/)  
 
 ## TL;DR
 SDF-Net is proposed, which leverages the physical prior of ships as rigid bodies. It extracts scale-invariant gradient energy statistics in intermediate ViT layers as cross-modal geometric anchors. In the terminal layer, features are disentangled into modal-invariant shared features and modal-specific features, which are then fused via additive residuality, achieving state-of-the-art (SOTA) performance in optical-SAR ship re-identification.

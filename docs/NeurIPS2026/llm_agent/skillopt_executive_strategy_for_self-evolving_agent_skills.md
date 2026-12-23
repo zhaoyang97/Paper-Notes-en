@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 7fa61b24d38c4912
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillOpt: Executive Strategy for Self-Evolving Agent Skills
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.23904](https://arxiv.org/abs/2605.23904)  
 **OpenReview**: [https://openreview.net/forum?id=bgUar0JP5t](https://openreview.net/forum?id=bgUar0JP5t)  
 **Area**: LLM Agent  
-**Keywords**: Agent Skills, Text-Space Optimizer, Domain Adaptation, Trajectory Reflection, Validation Gating
+**Keywords**: Agent Skills, Text-Space Optimizer, Domain Adaptation, Trajectory Reflection, Validation Gating  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/](https://en.papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/)  
 
 ## TL;DR
 SkillOpt treats the external skill document of a frozen agent as an optimizable state, proposes bounded edits from minibatch reflection, and accepts only versions that improve on a held-out selection split, achieving the best or tied-best result in all 52 measured model–benchmark–harness cells.

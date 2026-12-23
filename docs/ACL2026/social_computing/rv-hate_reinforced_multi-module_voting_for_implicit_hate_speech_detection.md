@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a519379b92aa5dca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # RV-HATE: Reinforced Multi-Module Voting for Implicit Hate Speech Detection
 
 **Conference**: ACL2026  
 **arXiv**: [2510.10971](https://arxiv.org/abs/2510.10971)  
 **Code**: https://github.com/leeyejin1231/RV-HATE  
 **Area**: Reinforcement Learning / Content Safety / Implicit Hate Speech Detection  
-**Keywords**: Implicit Hate Speech Detection, Multi-module Ensemble, PPO, Soft Voting, Contrastive Learning
+**Keywords**: Implicit Hate Speech Detection, Multi-module Ensemble, PPO, Soft Voting, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/](https://en.papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/)  
 
 ## TL;DR
 RV-HATE decomposes implicit hate speech detection into four BERT contrastive learning modules targeting different data characteristics and uses PPO to learn dataset-specific soft voting weights. It achieves an average macro-F1 of 84.47% across five benchmarks, outperforming SharedCon by an average of 1.8 percentage points.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 512c08f360672ee6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doloris: Dual Conditional Diffusion Implicit Bridges with Sparsity Masking Strategy for Unpaired Single-Cell Perturbation Estimation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rvpDHfoTd2](https://openreview.net/forum?id=rvpDHfoTd2)  
 **Code**: https://github.com/ChangxiChi/Doloris  
 **Area**: Computational Biology / Diffusion Models / Single-Cell Perturbation Prediction  
-**Keywords**: Single-cell perturbation, Dual Diffusion Implicit Bridges, Unpaired data, Sparsity masking, Conditional diffusion
+**Keywords**: Single-cell perturbation, Dual Diffusion Implicit Bridges, Unpaired data, Sparsity masking, Conditional diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate/](https://en.papernotes.org/ICLR2026/computational_biology/doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate/)  
 
 ## TL;DR
 Doloris utilizes two conditional diffusion models sharing a Gaussian latent space to model the distributions of "unperturbed cells" and "perturbed cells" respectively. By leveraging Dual Diffusion Implicit Bridges (DDIB), it bypasses the inherent challenge of unpaired single-cell sequencing data—where the same cell cannot be measured both before and after perturbation. Coupled with a sparsity masking model that specifically predicts gene silencing, it directs the diffusion model's capacity toward expressed genes, achieving SOTA performance on genetic and molecular perturbation datasets while preserving the diversity of single-cell responses.

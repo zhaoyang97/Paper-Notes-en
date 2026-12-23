@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 418337a165482191
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Authentic Movie Dubbing with Retrieve-Augmented Director-Actor Interaction Learning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.14249](https://arxiv.org/abs/2511.14249)  
 **Code**: [https://github.com/AI-S2-Lab/Authentic-Dubber](https://github.com/AI-S2-Lab/Authentic-Dubber)  
 **Area**: Audio and Speech  
-**Keywords**: Movie Dubbing, Emotional Expression, Retrieval-Augmented Generation, Graph Neural Networks, Multimodal Emotion Modeling
+**Keywords**: Movie Dubbing, Emotional Expression, Retrieval-Augmented Generation, Graph Neural Networks, Multimodal Emotion Modeling  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/](https://en.papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/)  
 
 ## TL;DR
 Authentic-Dubber simulates the interaction between directors and actors in real dubbing workflows. By constructing a multimodal reference footage library, applying an emotion-similarity-based retrieval-augmented strategy, and designing a progressive graph-based speech generation method, it significantly enhances the emotional expressiveness of automatic movie dubbing, achieving SOTA emotional accuracy and MOS scores on the V2C-Animation dataset.

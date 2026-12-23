@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 972c89ac86aaafdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/personabooth_personalized_text-to-motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/personabooth_personalized_text-to-motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersonaBooth: Personalized Text-to-Motion Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.07390](https://arxiv.org/abs/2503.07390)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Motion Personalization, Motion Diffusion Model, Multimodal Fine-Tuning, Contrastive Learning, Context-Aware Fusion
+**Keywords**: Motion Personalization, Motion Diffusion Model, Multimodal Fine-Tuning, Contrastive Learning, Context-Aware Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/personabooth_personalized_text-to-motion_generation/](https://en.papernotes.org/CVPR2025/human_understanding/personabooth_personalized_text-to-motion_generation/)  
 
 ## TL;DR
 

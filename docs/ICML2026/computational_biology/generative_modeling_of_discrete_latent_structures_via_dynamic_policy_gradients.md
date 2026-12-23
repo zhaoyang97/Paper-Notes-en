@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f760bf83f972b3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/generative_modeling_of_discrete_latent_structures_via_dynamic_policy_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/generative_modeling_of_discrete_latent_structures_via_dynamic_policy_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Modeling of Discrete Latent Structures via Dynamic Policy Gradients
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07400](https://arxiv.org/abs/2606.07400)  
 **Code**: To be confirmed  
 **Area**: Computational Biology / Reinforcement Learning / Discrete Generative Modeling  
-**Keywords**: Policy Gradients, Dynamic Rewards, Discrete Latent States, Maximum Likelihood, RNA Isoform Reconstruction
+**Keywords**: Policy Gradients, Dynamic Rewards, Discrete Latent States, Maximum Likelihood, RNA Isoform Reconstruction  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/generative_modeling_of_discrete_latent_structures_via_dynamic_policy_gradients/](https://en.papernotes.org/ICML2026/computational_biology/generative_modeling_of_discrete_latent_structures_via_dynamic_policy_gradients/)  
 
 ## TL;DR
 GReinSS employs a **reward dynamically rescaled by parameters**, $r(\tau)=\sum_i \Pr(X_i\mid\tau)/\Pr(X_i\mid\theta)$, to transform policy gradients into an unbiased gradient ascent of the "observed data log-likelihood." This enables generative modeling and inference across combinatorially exploding discrete latent spaces. It consistently outperforms GFlowNets, naive policy gradients, and VAE/Diffusion/Autoregressive GEM baselines on simulated graph/set reconstruction, and surpasses standard RSEM on isoform reconstruction for real short-read RNA sequencing.

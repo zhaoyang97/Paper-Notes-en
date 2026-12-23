@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d036d9d7d02f3d70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Reasoning Path still be Effective as Input? Bridging Post-Reasoning to Chain-of-Thought Compression
 
 **Conference**: ACL2026  
 **arXiv**: [2510.08647](https://arxiv.org/abs/2510.08647)  
 **Code**: No public code link found in cache  
 **Area**: LLM Reasoning / CoT Compression / Inference Acceleration  
-**Keywords**: post-reasoning, CoT compression, soft tokens, inference latency, UCoT
+**Keywords**: post-reasoning, CoT compression, soft tokens, inference latency, UCoT  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/](https://en.papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/)  
 
 ## TL;DR
 This paper proposes post-reasoning and UCoT: a lightweight compressor first generates soft tokens representing the reasoning path via a single forward pass, and then an executor uses these soft tokens as input context to perform short-output reasoning, significantly reducing CoT tokens and latency while maintaining reasoning accuracy.

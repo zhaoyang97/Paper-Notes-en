@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79653a5ea5047e8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cubify Anything: Scaling Indoor 3D Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04458](https://arxiv.org/abs/2412.04458)  
 **Code**: Dataset and models will be released  
 **Area**: Autonomous Driving  
-**Keywords**: Indoor 3D Object Detection, Large-scale Dataset, Transformer, Pixel-level 3D Annotation, Category-agnostic
+**Keywords**: Indoor 3D Object Detection, Large-scale Dataset, Transformer, Pixel-level 3D Annotation, Category-agnostic  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/](https://en.papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/)  
 
 ## TL;DR
 This paper proposes the Cubify Anything 1M (CA-1M) dataset—the first large-scale indoor 3D detection dataset with exhaustive annotations of all objects on laser scans (440K objects / 1K scenes / 3.5K captures / 13M frames / pixel-perfect projection), and introduces CuTR, a pure Transformer detector, demonstrating that without 3D inductive biases (point clouds/voxels), 3D detection can outperform point-cloud-based methods when data is abundant.

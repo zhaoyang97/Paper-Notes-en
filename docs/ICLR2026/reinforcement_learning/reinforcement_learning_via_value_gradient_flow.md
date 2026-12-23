@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e644be10c9faa5a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_via_value_gradient_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_via_value_gradient_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning via Value Gradient Flow
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e644be10c9faa5a7
 **Code**: https://ryanxhr.github.io/vgf  
 **Area**: Reinforcement Learning / Offline RL / RLHF  
 **Keywords**: Behavior Regularization, Optimal Transport, Gradient Flow, Implicit Policy, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_via_value_gradient_flow/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_via_value_gradient_flow/)  
 
 ## TL;DR
 This paper proposes Value Gradient Flow (VGF), which reformulates "behavior-regularized RL" as an optimal transport problem from a reference distribution to a value-induced optimal distribution. By using particle gradient flow to transport initial actions along value gradients step-by-step, the method achieves implicit control over deviation through a "transport budget" without explicit policy parameterization or regularization terms. It achieves SOTA performance on D4RL, OGBench, and RLHF.

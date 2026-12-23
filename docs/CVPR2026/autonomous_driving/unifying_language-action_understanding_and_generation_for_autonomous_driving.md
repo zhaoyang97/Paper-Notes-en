@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce5a3adcf8ebec61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Language-Action Understanding and Generation for Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Unifying_Language-Action_Understanding_and_Generation_for_Autonomous_Driving_CVPR_2026_paper.html)  
 **Code**: https://github.com/x1nyangwang/Link-VLA (Available)  
 **Area**: Autonomous Driving / Multimodal VLM  
-**Keywords**: VLA, Language-Action Alignment, Unified Discrete Vocabulary, Coarse-to-Fine Generation, Closed-loop Driving
+**Keywords**: VLA, Language-Action Alignment, Unified Discrete Vocabulary, Coarse-to-Fine Generation, Closed-loop Driving  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/)  
 
 ## TL;DR
 LinkVLA integrates language instructions and driving trajectories into a unified discrete vocabulary and enforces language-action alignment through an "action understanding" task (inferring instructions from trajectories). It replaces point-by-point autoregression with a two-step coarse-to-fine decoding, achieving a driving score of 91.01 on the CARLA closed-loop benchmark while reducing inference latency from 361ms to 48ms (saving 86%).

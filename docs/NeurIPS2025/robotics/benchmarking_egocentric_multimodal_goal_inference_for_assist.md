@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2ea7778c1c4df32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/benchmarking_egocentric_multimodal_goal_inference_for_assist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/benchmarking_egocentric_multimodal_goal_inference_for_assist/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Egocentric Multimodal Goal Inference for Assistive Wearable Agents
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2510.22443](https://arxiv.org/abs/2510.22443)  
 **Code**: [https://github.com/facebookresearch/WAGIBench/](https://github.com/facebookresearch/WAGIBench/)  
 **Area**: Audio & Speech
-**Keywords**: goal inference, wearable agents, multimodal benchmark, egocentric video, VLM evaluation
+**Keywords**: goal inference, wearable agents, multimodal benchmark, egocentric video, VLM evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/benchmarking_egocentric_multimodal_goal_inference_for_assist/](https://en.papernotes.org/NeurIPS2025/robotics/benchmarking_egocentric_multimodal_goal_inference_for_assist/)  
 
 ## TL;DR
 

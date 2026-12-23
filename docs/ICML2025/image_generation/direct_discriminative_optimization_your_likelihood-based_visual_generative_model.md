@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f6de72ce2183336
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direct Discriminative Optimization: Your Likelihood-Based Visual Generative Model is also a GAN Discriminator
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2503.01103](https://arxiv.org/abs/2503.01103)  
 **Code**: [https://research.nvidia.com/labs/dir/ddo/](https://research.nvidia.com/labs/dir/ddo/)  
 **Area**: Image Generation  
-**Keywords**: Generative Model Fine-Tuning, GAN Discriminator, Likelihood Ratio Parameterization, Diffusion Models, Autoregressive Models
+**Keywords**: Generative Model Fine-Tuning, GAN Discriminator, Likelihood Ratio Parameterization, Diffusion Models, Autoregressive Models  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/](https://en.papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/)  
 
 ## TL;DR
 DDO proposes parameterizing the likelihood model itself as a GAN discriminator (via the likelihood ratio). This enables fine-tuning pre-trained diffusion/autoregressive models using GAN targets without an additional discriminator network, significantly improving the FID records on CIFAR-10 and ImageNet (EDM: 1.97 $\to$ 1.38, EDM2-S: 1.58 $\to$ 0.97).

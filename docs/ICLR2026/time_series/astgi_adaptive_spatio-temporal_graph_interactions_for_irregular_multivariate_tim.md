@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b1cb50eecd0cbc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASTGI: Adaptive Spatio-Temporal Graph Interactions for Irregular Multivariate Time Series Forecasting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Wg9Rx5rjgo](https://openreview.net/forum?id=Wg9Rx5rjgo)  
 **Code**: https://github.com/decisionintelligence/ASTGI  
 **Area**: Irregular Multivariate Time Series / Time Series Forecasting / Graph Neural Networks  
-**Keywords**: Irregular Multivariate Time Series, Spatio-Temporal Point Representation, Adaptive Causal Graph, Relation-Aware Propagation, Query Point Prediction
+**Keywords**: Irregular Multivariate Time Series, Spatio-Temporal Point Representation, Adaptive Causal Graph, Relation-Aware Propagation, Query Point Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/](https://en.papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/)  
 
 ## TL;DR
 ASTGI directly encodes each discrete observation in irregular multivariate time series as a "point" in a learnable spatio-temporal space, preserving the original sampling structure without interpolation or alignment. It dynamically constructs a causal graph for each point using nearest neighbor search and performs relation-aware message passing based on relative spatio-temporal positions. Finally, it unifies forecasting as "aggregating neighborhood information for a query point to perform regression," reducing MSE by approximately 6% compared to the second-best method across four public datasets.

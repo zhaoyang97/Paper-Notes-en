@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89360bd56b0d6445
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/lim_large_interpolator_model_for_dynamic_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/lim_large_interpolator_model_for_dynamic_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIM: Large Interpolator Model for Dynamic Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22537](https://arxiv.org/abs/2503.22537)  
 **Code**: Provided on the project page  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, triplane interpolation, feed-forward, mesh tracking, causal consistency
+**Keywords**: 4D reconstruction, triplane interpolation, feed-forward, mesh tracking, causal consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/lim_large_interpolator_model_for_dynamic_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/lim_large_interpolator_model_for_dynamic_reconstruction/)  
 
 ## TL;DR
 

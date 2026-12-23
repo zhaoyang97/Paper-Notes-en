@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a975bd0f69fe2f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyncVP: Joint Diffusion for Synchronous Multi-Modal Video Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18933](https://arxiv.org/abs/2503.18933)  
 **Code**: [https://SyncVp.github.io/](https://SyncVp.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Multi-Modal Video Prediction, Joint Diffusion, Cross-Modal Attention, Noise Sharing, Depth Prediction
+**Keywords**: Multi-Modal Video Prediction, Joint Diffusion, Cross-Modal Attention, Noise Sharing, Depth Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/](https://en.papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/)  
 
 ## TL;DR
 Proposes the SyncVP multi-modal video prediction framework, which synchronously generates future RGB and depth frames using a dual-branch diffusion model coupled with highly efficient spatio-temporal cross-modal attention. By utilizing innovative shared noise and cross-modality guidance training strategies, it achieves SOTA performance on Cityscapes while supporting partial-modality inputs.

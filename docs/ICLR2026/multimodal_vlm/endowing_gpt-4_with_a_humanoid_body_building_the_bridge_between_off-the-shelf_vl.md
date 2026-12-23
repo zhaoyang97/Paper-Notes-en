@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efb319ba731f090c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/endowing_gpt-4_with_a_humanoid_body_building_the_bridge_between_off-the-shelf_vl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/endowing_gpt-4_with_a_humanoid_body_building_the_bridge_between_off-the-shelf_vl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Endowing GPT-4 with a Humanoid Body: Building the Bridge Between Off-the-Shelf VLMs and the Physical World
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aQWSEjcN9V](https://openreview.net/forum?id=aQWSEjcN9V)  
 **Code**: [Shadow-Dream/BiBo](https://github.com/Shadow-Dream/BiBo)  
 **Area**: multimodal_vlm  
-**Keywords**: Embodied AI, Humanoid Agent, Vision-Language Model, Motion Diffusion, Human-Scene Interaction
+**Keywords**: Embodied AI, Humanoid Agent, Vision-Language Model, Motion Diffusion, Human-Scene Interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/endowing_gpt-4_with_a_humanoid_body_building_the_bridge_between_off-the-shelf_vl/](https://en.papernotes.org/ICLR2026/multimodal_vlm/endowing_gpt-4_with_a_humanoid_body_building_the_bridge_between_off-the-shelf_vl/)  
 
 ## TL;DR
 

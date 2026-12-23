@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f69b347d4d943bc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/unleashing_the_intrinsic_visual_representation_capability_of_multimodal_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/unleashing_the_intrinsic_visual_representation_capability_of_multimodal_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing the Intrinsic Visual Representation Capability of Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Unleashing_the_Intrinsic_Visual_Representation_Capability_of_Multimodal_Large_Language_CVPR_2026_paper.html)  
 **Code**: https://github.com/Fir-lat/LaVer  
 **Area**: Multimodal VLM  
-**Keywords**: Modal Imbalance, Masked Image Modeling, Visual Representation, Self-Supervised, Visual Hallucination
+**Keywords**: Modal Imbalance, Masked Image Modeling, Visual Representation, Self-Supervised, Visual Hallucination  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/unleashing_the_intrinsic_visual_representation_capability_of_multimodal_large_la/](https://en.papernotes.org/CVPR2026/multimodal_vlm/unleashing_the_intrinsic_visual_representation_capability_of_multimodal_large_la/)  
 
 ## TL;DR
 Addressing the "modal imbalance" issue where MLLMs become more text-biased and visual representations homogenize in deeper layers, this paper proposes LaVer. It performs masked reconstruction of visual tokens within the LLM's latent semantic space (latent MIM) and utilizes Clipped Gram-Anchoring to prevent feature collapse. This provides direct supervision for visual representations, yielding significant improvements in dense visual tasks like OCR and vision-centric benchmarks (e.g., OCRBench +19.22%).

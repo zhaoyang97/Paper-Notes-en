@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e5a3d3c0e82b5dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20806](https://arxiv.org/abs/2604.20806)  
 **Code**: [GitHub](https://github.com/LightChen233/OMIBench)  
 **Area**: Multimodal VLM / LLM Evaluation  
-**Keywords**: Multi-image reasoning, Olympiad-level reasoning, Vision-Language Model benchmark, Cross-image association, Scientific reasoning
+**Keywords**: Multi-image reasoning, Olympiad-level reasoning, Vision-Language Model benchmark, Cross-image association, Scientific reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/](https://en.papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/)  
 
 ## TL;DR
 This paper introduces OMIBench—the first large-scale benchmark for Olympiad-level multi-image reasoning. It covers over 1000 competition problems across biology, chemistry, mathematics, and physics. The study finds that even the strongest LVLM (Gemini-3-Pro) achieves only about 50% accuracy, representing a drop of over 25% compared to single-image benchmarks.

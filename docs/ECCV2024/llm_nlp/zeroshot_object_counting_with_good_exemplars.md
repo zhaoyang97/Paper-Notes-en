@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a1b09f070246209
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/zeroshot_object_counting_with_good_exemplars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/zeroshot_object_counting_with_good_exemplars/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Object Counting with Good Exemplars (VA-Count)
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.04948](https://arxiv.org/abs/2407.04948)  
 **Code**: [https://github.com/HopooLinZ/VA-Count](https://github.com/HopooLinZ/VA-Count)  
 **Area**: LLM/NLP  
-**Keywords**: Zero-Shot Counting, Vision-Language Pre-training, Exemplar Enhancement, Noise Suppression, Grounding DINO
+**Keywords**: Zero-Shot Counting, Vision-Language Pre-training, Exemplar Enhancement, Noise Suppression, Grounding DINO  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/zeroshot_object_counting_with_good_exemplars/](https://en.papernotes.org/ECCV2024/llm_nlp/zeroshot_object_counting_with_good_exemplars/)  
 
 ## TL;DR
 

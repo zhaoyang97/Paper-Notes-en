@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e69baaeb84bfd2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe Exploration via Policy Priors
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JC8xYAADHL](https://openreview.net/forum?id=JC8xYAADHL)  
 **Code**: None  
 **Area**: Reinforcement Learning / Safe Exploration / Model-based RL  
-**Keywords**: Safe Exploration, Policy Priors, Optimism-Pessimism, Cumulative Regret, Constrained Markov Decision Processes
+**Keywords**: Safe Exploration, Policy Priors, Optimism-Pessimism, Cumulative Regret, Constrained Markov Decision Processes  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/](https://en.papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/)  
 
 ## TL;DR
 Ours proposes SOOPER, a model-based safe exploration algorithm: it utilizes a "suboptimal but conservative" prior policy as a safety guardrail. During online interaction, the agent pessimistically falls back to it to ensure safety; during simulation, it aggressively explores the world model with optimism. By reframing the constrained task into an unconstrained "terminating planning MDP"—where trajectories terminate upon fallback—the method achieves sublinear cumulative regret while maintaining safety throughout the learning process, validated on real racing hardware.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4b82642dafff2ff4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mixture-of-visual-thoughts_exploring_context-adaptive_reasoning_mode_selection_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mixture-of-visual-thoughts_exploring_context-adaptive_reasoning_mode_selection_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture-of-Visual-Thoughts: Exploring Context-Adaptive Reasoning Mode Selection for General Visual Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4b82642dafff2ff4
 **Code**: [https://github.com/Future-Living-Lab/mixture-of-visual-thoughts](https://github.com/Future-Living-Lab/mixture-of-visual-thoughts)  
 **Area**: Vision-Language Reasoning / Multimodal Reinforcement Learning  
 **Keywords**: Visual Reasoning, Reasoning Mode Selection, GRPO, Reinforcement Learning, LVLM, Adaptive Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mixture-of-visual-thoughts_exploring_context-adaptive_reasoning_mode_selection_f/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mixture-of-visual-thoughts_exploring_context-adaptive_reasoning_mode_selection_f/)  
 
 ## TL;DR
 The paper proposes the MoVT paradigm and AdaVaR framework, unifying "text-based reasoning" and "visually-grounded reasoning" into a single LVLM. By employing an improved AdaGRPO algorithm, the model learns to **adaptively select the appropriate reasoning mode based on the problem context**, leading to simultaneous improvements across tasks such as mathematics, visual search, hallucination reduction, and spatial reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b12c42790d8681d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SphereDiff: Tuning-free Omnidirectional Panoramic Image and Video Generation via Spherical Latent Representation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2504.14396](https://arxiv.org/abs/2504.14396)  
 **Code**: [https://github.com/pmh9960/SphereDiff](https://github.com/pmh9960/SphereDiff)  
 **Area**: Video Generation
-**Keywords**: Panoramic Generation, Spherical Latent Space, MultiDiffusion, Diffusion Models, VR/AR
+**Keywords**: Panoramic Generation, Spherical Latent Space, MultiDiffusion, Diffusion Models, VR/AR  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/](https://en.papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/)  
 
 ## TL;DR
 This paper proposes SphereDiff, which defines a spherical latent representation (uniformly distributed via Fibonacci Lattice) to replace conventional equirectangular projection (ERP), combined with a dynamic sampling algorithm and distortion-aware weighted averaging. Without any fine-tuning, SphereDiff leverages pretrained diffusion models such as SANA and LTX Video to generate seamless, low-distortion 360° panoramic images and videos.

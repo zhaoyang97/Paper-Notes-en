@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2613c7fd006c9a65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Good Allocations from Bad Estimates
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2613c7fd006c9a65
 **Code**: TBD  
 **Area**: Causal Inference / Treatment Effect Estimation / Sample Complexity Theory  
 **Keywords**: CATE estimation, Treatment allocation, Sample complexity, Welfare maximization, $\rho$-regularity  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/](https://en.papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/)  
 
 ## TL;DR
 This paper proves a counter-intuitive conclusion: **the sample size required for allocating limited treatment resources (treatment allocation) to target groups is smaller than the sample size required to accurately estimate the treatment effect (CATE) for each group by a factor of $1/\epsilon$**—requiring only $O(M/\epsilon)$ instead of $O(M/\epsilon^2)$ samples, because "coarse estimates are sufficient for making near-optimal allocation decisions."

@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 2fd5652565a72a47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSSR: Zero-shot Omnidirectional Image Super-Resolution using Stable Diffusion Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.10312](https://arxiv.org/abs/2404.10312)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/](https://en.papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/)  
 
 ## TL;DR
 

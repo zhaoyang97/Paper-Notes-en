@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e99e2bdeceb9d76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/single_domain_generalization_for_few-shot_counting_via_universal_representation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/single_domain_generalization_for_few-shot_counting_via_universal_representation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single Domain Generalization for Few-Shot Counting via Universal Representation Matching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.16778](https://arxiv.org/abs/2505.16778)  
 **Code**: [https://github.com/jbr97/URM](https://github.com/jbr97/URM)  
 **Area**: Multimodal VLM  
-**Keywords**: Few-Shot Counting, Domain Generalization, CLIP Knowledge Distillation, Universal Representation Matching, Vision-Language Prototypes
+**Keywords**: Few-Shot Counting, Domain Generalization, CLIP Knowledge Distillation, Universal Representation Matching, Vision-Language Prototypes  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/single_domain_generalization_for_few-shot_counting_via_universal_representation_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/single_domain_generalization_for_few-shot_counting_via_universal_representation_/)  
 
 ## TL;DR
 

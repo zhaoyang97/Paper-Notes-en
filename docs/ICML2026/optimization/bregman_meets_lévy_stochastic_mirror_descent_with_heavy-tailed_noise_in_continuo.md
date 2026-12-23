@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bb268fae1f9402a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/bregman_meets_lévy_stochastic_mirror_descent_with_heavy-tailed_noise_in_continuo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/bregman_meets_lévy_stochastic_mirror_descent_with_heavy-tailed_noise_in_continuo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bregman meets Lévy: Stochastic Mirror Descent with Heavy-Tailed Noise in Continuous and Discrete Time
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: bb268fae1f9402a5
 **Code**: None  
 **Area**: Optimization  
 **Keywords**: Heavy-tailed noise, Stochastic Mirror Descent, Lévy process, Convergence rate, Convex optimization  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/bregman_meets_lévy_stochastic_mirror_descent_with_heavy-tailed_noise_in_continuo/](https://en.papernotes.org/ICML2026/optimization/bregman_meets_lévy_stochastic_mirror_descent_with_heavy-tailed_noise_in_continuo/)  
 
 ## TL;DR
 

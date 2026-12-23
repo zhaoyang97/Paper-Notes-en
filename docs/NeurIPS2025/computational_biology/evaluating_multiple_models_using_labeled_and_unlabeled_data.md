@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91d85e20810d9cfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/evaluating_multiple_models_using_labeled_and_unlabeled_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/evaluating_multiple_models_using_labeled_and_unlabeled_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Multiple Models Using Labeled and Unlabeled Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.11866](https://arxiv.org/abs/2501.11866)  
 **Code**: To be confirmed  
 **Area**: Social Computing
-**Keywords**: semi-supervised evaluation, model evaluation, mixture model, unlabeled data, classifier performance
+**Keywords**: semi-supervised evaluation, model evaluation, mixture model, unlabeled data, classifier performance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/evaluating_multiple_models_using_labeled_and_unlabeled_data/](https://en.papernotes.org/NeurIPS2025/computational_biology/evaluating_multiple_models_using_labeled_and_unlabeled_data/)  
 
 ## TL;DR
 

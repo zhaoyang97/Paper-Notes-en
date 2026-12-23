@@ -14,13 +14,17 @@ date: 2026-10-25
 content_hash: b78533ad52c5cb13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Adjoint Matching for Fine-tuning Diffusion Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11480](https://arxiv.org/abs/2605.11480)  
 **Code**: [https://github.com/swswss/EAM](https://github.com/swswss/EAM)  
 **Area**: Image Generation  
-**Keywords**: diffusion model fine-tuning, stochastic optimal control, adjoint matching, reward fine-tuning, linear base drift
+**Keywords**: diffusion model fine-tuning, stochastic optimal control, adjoint matching, reward fine-tuning, linear base drift  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/](https://en.papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/)  
 
 ## TL;DR
 EAM redesigns the reference drift and terminal cost to avoid full stochastic rollouts and backward adjoint simulation during training. It preserves the optimal controlled path measure in the idealized formulation and uses one-quarter of the standard AM baseline’s GPU hours in the reported comparisons.

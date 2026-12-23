@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82dc31a6debff0a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReaGEN: Adaptive Generation of Structured Chains-of-Thought for Efficient Multimodal Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_ReaGEN_Adaptive_Generation_of_Structured_Chains-of-Thought_for_Efficient_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://github.com/AISmartPerception/ReaGEN  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Reasoning, Structured Chain-of-Thought, Attention Feedback, Evolutionary Search, Inference Efficiency
+**Keywords**: Multimodal Reasoning, Structured Chain-of-Thought, Attention Feedback, Evolutionary Search, Inference Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/](https://en.papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/)  
 
 ## TL;DR
 ReaGEN does not fine-tune the base Vision-Language Model (VLM). Instead, it employs a lightweight generator with only 18M parameters to adaptively "output" a structured chain-of-thought (determining which reasoning stages to use and in what order) based on the attention flow of each problem. This achieves accuracy close to deep search with a single inference pass—yielding a maximum improvement of +26 accuracy points over VReST on Qwen3-VL-4B, while reducing average token usage by approximately 53% (reaching up to 79% on certain benchmarks).

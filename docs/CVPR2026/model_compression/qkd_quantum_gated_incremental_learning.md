@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6cdde7a0e7c6d2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # QKD: Quantum-Gated Task-interaction Knowledge Distillation for Class-Incremental Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.11112](https://arxiv.org/abs/2604.11112)  
 **Code**: [https://github.com/Frank-lilinjie/CVPR26-QKD](https://github.com/Frank-lilinjie/CVPR26-QKD)  
 **Area**: Physics  
-**Keywords**: Class-incremental learning, quantum computing, knowledge distillation, pre-trained models, adapters
+**Keywords**: Class-incremental learning, quantum computing, knowledge distillation, pre-trained models, adapters  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/](https://en.papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/)  
 
 ## TL;DR
 QKD introduces quantum gating to class-incremental learning, modeling sample-task correlations in high-dimensional Hilbert space via parameterized quantum circuits. This guides cross-task knowledge distillation and inference-time adapter fusion, achieving SOTA performance across five benchmarks.

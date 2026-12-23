@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 567d384fc218018b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object Detection using Event Camera: A MoE Heat Conduction based Detector and A New Benchmark Dataset
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06647](https://arxiv.org/abs/2412.06647)  
 **Code**: [https://github.com/Event-AHU/OpenEvDET](https://github.com/Event-AHU/OpenEvDET)  
 **Area**: Object Detection / Event Camera / Vision Backbone  
-**Keywords**: Event camera, Heat conduction, MoE, DETR, benchmark
+**Keywords**: Event camera, Heat conduction, MoE, DETR, benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/](https://en.papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/)  
 
 ## TL;DR
 This paper proposes MvHeat-DET, which models visual features as a 2D heat diffusion process and dynamically routes among three frequency domain transforms (DFT/DCT/Haar) using MoE. Combined with IoU-aware query selection, it performs object detection on event streams. Additionally, the paper releases a high-definition event camera detection dataset, EvDET200K (10,054 videos / 200K bboxes / 10 classes).

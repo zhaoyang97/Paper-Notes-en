@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ea3f6e60c6b29546
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Bits Are Equal: Scale-Dependent Memory Optimization Strategies for Reasoning Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ea3f6e60c6b29546
 **Code**: [https://github.com/krafton-ai/not-all-bits-are-equal](https://github.com/krafton-ai/not-all-bits-are-equal)  
 **Area**: LLM Inference Efficiency / Memory Optimization  
 **Keywords**: Reasoning Models, KV cache compression, weight quantization, test-time scaling, memory-accuracy trade-off, Pareto frontier  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/](https://en.papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/)  
 
 ## TL;DR
 Through 1700+ groups of experiments, this paper systematically demonstrates that the conclusion "4-bit quantization is memory-optimal" for non-reasoning models fails for reasoning models. The memory-optimal strategy is determined by the model's **effective size** (parameter count × bit-width), with a critical point at "8-bit 4B". Small models should spend memory on larger weights, while large models should spend it on longer generation or more parallel sampling.

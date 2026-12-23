@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e68dc12c4c40e2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Discrepancy Learning for Roadside LiDAR Scene Completion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Probabilistic_Discrepancy_Learning_for_Roadside_LiDAR_Scene_Completion_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Autonomous Driving / Roadside Perception / Point Cloud Completion  
-**Keywords**: Roadside LiDAR, Scene Completion, Diffusion Model, Pose Correction, V2X Collaborative Perception
+**Keywords**: Roadside LiDAR, Scene Completion, Diffusion Model, Pose Correction, V2X Collaborative Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/](https://en.papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/)  
 
 ## TL;DR
 PDL reformulates the challenge of "severe occlusion due to fixed viewpoints in roadside LiDAR" as a probabilistic inference problem. It first aligns noisy poses from visual detectors into high-precision pseudo-ground truth (pseudo-GT) via Probabilistic Pose Discrepancy Minimization (PPDM), then performs full-scene completion using a Scenario Discrepancy Learning (SDL) diffusion model conditioned on these pseudo-GTs. With dual-path regional/global discrepancy losses and confidence-adaptive CFG inference, PDL reduces Chamfer Distance (CD) by an average of 14.5% and 3D JSD by 6% on V2X-Seq and TUMTraf-V2X.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 921740c5d2de4c65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting the Future by Retrieving the Past
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.05859](https://arxiv.org/abs/2511.05859)  
 **Code**: [github.com/ddz16/PFRP](https://github.com/ddz16/PFRP)  
 **Area**: Time Series
-**Keywords**: Retrieval-Augmented Forecasting, Global Memory Bank, Contrastive Learning, Univariate Time Series, Plug-and-Play
+**Keywords**: Retrieval-Augmented Forecasting, Global Memory Bank, Contrastive Learning, Univariate Time Series, Plug-and-Play  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/](https://en.papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/)  
 
 ## TL;DR
 

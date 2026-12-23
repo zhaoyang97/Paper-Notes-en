@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b31e196961eca6a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/plug-and-play_versatile_compressed_video_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/plug-and-play_versatile_compressed_video_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Versatile Compressed Video Enhancement
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.15380](https://arxiv.org/abs/2504.15380)  
 **Code**: [https://huimin-zeng.github.io/PnP-VCVE/](https://huimin-zeng.github.io/PnP-VCVE/)  
 **Area**: Model Compression / Video Enhancement  
-**Keywords**: Compressed video enhancement, codec-aware, dynamic networks, motion vectors, plug-and-play
+**Keywords**: Compressed video enhancement, codec-aware, dynamic networks, motion vectors, plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/plug-and-play_versatile_compressed_video_enhancement/](https://en.papernotes.org/CVPR2025/model_compression/plug-and-play_versatile_compressed_video_enhancement/)  
 
 ## TL;DR
 

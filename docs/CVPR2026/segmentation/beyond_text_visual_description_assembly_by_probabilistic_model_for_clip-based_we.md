@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c142b5a9956660e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/beyond_text_visual_description_assembly_by_probabilistic_model_for_clip-based_we/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/beyond_text_visual_description_assembly_by_probabilistic_model_for_clip-based_we/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Text: Visual Description Assembly by Probabilistic Model for CLIP-based Weakly Supervised Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Beyond_Text_Visual_Description_Assembly_by_Probabilistic_Model_for_CLIP-based_CVPR_2026_paper.html)  
 **Code**: The paper states "Code is available", but no explicit repository link is provided (⚠️ Refer to original text)  
 **Area**: Weakly Supervised Semantic Segmentation  
-**Keywords**: Weakly Supervised Semantic Segmentation, CLIP, Probabilistic Model/GMM, Visual Prototype, Modality Gap
+**Keywords**: Weakly Supervised Semantic Segmentation, CLIP, Probabilistic Model/GMM, Visual Prototype, Modality Gap  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/beyond_text_visual_description_assembly_by_probabilistic_model_for_clip-based_we/](https://en.papernotes.org/CVPR2026/segmentation/beyond_text_visual_description_assembly_by_probabilistic_model_for_clip-based_we/)  
 
 ## TL;DR
 To address the issues of "modality gap between text prototypes and visual features" and "static text failing to adapt to diverse instances" in CLIP-based weakly supervised segmentation, this paper uses an Invertible Neural Network to model CLIP visual features as a Hierarchical Gaussian Mixture Model (H-GMM). It explicitly decouples intra-class attributes in the visual space, dynamically assembles them into visual description prototypes based on instance responses to replace text queries, and adaptively reverts to text anchors using density weights. It achieves new SOTAs of 79.9%/51.4% mIoU on VOC/COCO for single-stage WSSS.

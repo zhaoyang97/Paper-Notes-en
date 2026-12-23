@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a1f63739d80e3e70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Checklists Are Better Than Reward Models For Aligning Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.18624](https://arxiv.org/abs/2507.18624)  
 **Code**: Open-sourced (WildChecklists dataset + model + code)  
 **Area**: Reinforcement Learning
-**Keywords**: RLCF, checklist, reward model, DPO, instruction following, alignment
+**Keywords**: RLCF, checklist, reward model, DPO, instruction following, alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/)  
 
 ## TL;DR
 This paper proposes Reinforcement Learning from Checklist Feedback (RLCF), which decomposes instructions into dynamically generated yes/no checklists, scores each item using an AI judge and code verifier, and trains with DPO. RLCF consistently improves Qwen2.5-7B-Instruct across 5 benchmarks and is the only method that achieves positive gains on all benchmarks (FollowBench +4pt, InFoBench +6pt, Arena-Hard +3pt).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b67898dd69ceb35f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curriculum Learning for Safety Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26315](https://arxiv.org/abs/2605.26315)  
 **Code**: https://github.com/Sandeep5500/curriculum-learning-for-safety  
 **Area**: Alignment RLHF / LLM Safety  
-**Keywords**: DPO, Safety Alignment, Curriculum Learning, OOD Robustness, Jailbreak Attacks
+**Keywords**: DPO, Safety Alignment, Curriculum Learning, OOD Robustness, Jailbreak Attacks  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/](https://en.papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/)  
 
 ## TL;DR
 This paper proposes Staged-Competence—a DPO safety alignment framework that utilizes "model-specific preference alignment margin" as a difficulty score. It employs a dual curriculum of "staged reference model updates + within-stage competence-based sampling." Across three 8B-scale LLMs, it reduces OOD harmful response rates by an average of 16% and jailbreak success rates by 20%, while maintaining general capabilities and avoiding over-refusal.

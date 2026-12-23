@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe4bf9141490b536
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMSE: Intrinsic Mixture of Spectral Experts Fine-tuning for Test-Time Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.07926](https://arxiv.org/abs/2603.07926)  
 **Code**: [github](https://github.com/baek85/IMSE)  
 **Area**: Code Intelligence  
-**Keywords**: test-time adaptation, singular value decomposition, mixture of experts, continual adaptation, distribution shift
+**Keywords**: test-time adaptation, singular value decomposition, mixture of experts, continual adaptation, distribution shift  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/](https://en.papernotes.org/ICLR2026/code_intelligence/imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/)  
 
 ## TL;DR
 

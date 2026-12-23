@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 03d7070aeedba5fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/maximal_update_parametrization_and_zero-shot_hyperparameter_transfer_for_fourier/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/maximal_update_parametrization_and_zero-shot_hyperparameter_transfer_for_fourier/) for clean math rendering, diagrams, and cross-venue search.
+
 # Maximal Update Parametrization and Zero-Shot Hyperparameter Transfer for Fourier Neural Operators
 
 **Conference**: ICML2025  
 **arXiv**: [2506.19396](https://arxiv.org/abs/2506.19396)  
 **Code**: [LithiumDA/muTransfer-FNO](https://github.com/LithiumDA/muTransfer-FNO)  
 **Area**: Scientific Computing / Fourier Neural Operator  
-**Keywords**: μP, μTransfer, FNO, Hyperparameter Transfer, PDE Solving, Fourier Mode Scaling
+**Keywords**: μP, μTransfer, FNO, Hyperparameter Transfer, PDE Solving, Fourier Mode Scaling  
+**Web**: [https://en.papernotes.org/ICML2025/physics/maximal_update_parametrization_and_zero-shot_hyperparameter_transfer_for_fourier/](https://en.papernotes.org/ICML2025/physics/maximal_update_parametrization_and_zero-shot_hyperparameter_transfer_for_fourier/)  
 
 ## TL;DR
 

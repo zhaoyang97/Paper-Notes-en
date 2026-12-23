@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1ac8af0fa0896b7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Optimal Transport Meets Multivariate Conformal Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1ac8af0fa0896b7e
 **Code**: To be confirmed (authors promise open-source upon acceptance)  
 **Area**: Optimization / Optimal Transport / Uncertainty Quantification  
 **Keywords**: Vector Quantile Regression, Neural Optimal Transport, Multivariate Conformal Prediction, Input Convex Neural Networks, Amortized Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/](https://en.papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/)  
 
 ## TL;DR
 The authors utilize **Neural Optimal Transport** to learn a continuous, cyclically monotone "vector quantile function" (transporting a reference distribution to a conditional distribution), then use the induced **multivariate rank** as a conformal score to construct multivariate prediction regions that possess finite-sample coverage guarantees and adapt to the geometric shape of the conditional distribution.

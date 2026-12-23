@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e75f889ca52acf7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # H2OFlow: Grounding Human-Object Affordances with 3D Generative Models and Dense Diffused Flows
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e75f889ca52acf7f
 **Code**: To be confirmed  
 **Area**: Human Understanding  
 **Keywords**: 3D Affordance, Human-Object Interaction, Dense Diffused Flow, Diffusion Transformer, Point Cloud, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/](https://en.papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/)  
 
 ## TL;DR
 H2OFlow utilizes 3D generative models to create synthetic HOI data and models point-wise displacement distributions from human to target poses via "dense diffused flow" on point clouds. **With zero manual annotation**, it simultaneously learns contact, orientation, and spatial occupancy affordances, generalizing effectively to real-world point clouds.

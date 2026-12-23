@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d034d8945b7950b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometrically Constrained Outlier Synthesis
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.08413](https://arxiv.org/abs/2603.08413)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Virtual outlier synthesis, conformal prediction, feature manifold, contrastive regularization, near-OOD
+**Keywords**: Virtual outlier synthesis, conformal prediction, feature manifold, contrastive regularization, near-OOD  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/](https://en.papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/)  
 
 ## TL;DR
 GCOS synthesizes virtual outliers along geometric off-manifold directions within the "small-variance subspace" of ID feature PCA. It regulates synthesis intensity via a "conformal shell" $[\alpha_\text{inner},\alpha_\text{outer}]$ derived from Mahalanobis quantiles of a calibration set. Combined with a contrastive regularization loss using an adaptive margin, it improves average AUROC from 86.21 (VOS) to 93.47 across four near-OOD datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b4c4a7d7ef24115
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # R-VC: Rhythm Controllable and Efficient Zero-Shot Voice Conversion via Shortcut Flow Matching
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01014](https://arxiv.org/abs/2506.01014)  
 **Code**: [https://r-vc929.github.io/r-vc/](https://r-vc929.github.io/r-vc/)  
 **Area**: Image Generation  
-**Keywords**: voice conversion, flow matching, rhythm control, DiT, duration modeling
+**Keywords**: voice conversion, flow matching, rhythm control, DiT, duration modeling  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/](https://en.papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/)  
 
 ## TL;DR
 R-VC is the first zero-shot voice conversion system to achieve rhythm control. It models the target speaker's rhythm style using a Mask Transformer duration model, combined with a Shortcut Flow Matching DiT decoder to achieve efficient and high-quality speech generation in only 2 sampling steps, achieving a WER of 3.51 and speaker similarity of 0.930 on LibriSpeech.

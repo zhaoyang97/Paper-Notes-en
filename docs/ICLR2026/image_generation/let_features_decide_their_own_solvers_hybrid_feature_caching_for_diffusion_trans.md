@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 06c4336fab513e1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let Features Decide Their Own Solvers: Hybrid Feature Caching for Diffusion Transformers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 06c4336fab513e1b
 **Code**: Project Page (Paper Project Page, repository to be confirmed)  
 **Area**: Image Generation / Diffusion Model Inference Acceleration  
 **Keywords**: Diffusion Transformer, Feature Caching, ODE Solver, Training-free Acceleration, Dimension-level Caching  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/](https://en.papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/)  
 
 ## TL;DR
 HyCa conceptualizes the evolution of latent features in Diffusion Transformers as a hybrid system where "different dimensions follow different ODEs." By offline selecting the most appropriate numerical solver for each cluster of dimensions to predict or reuse features, it achieves 5.5× to 6.2× near-lossless training-free acceleration on FLUX, HunyuanVideo, and Qwen-Image.

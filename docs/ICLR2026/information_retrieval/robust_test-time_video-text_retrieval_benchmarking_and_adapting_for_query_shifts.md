@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0bd6254c0f12025f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Test-Time Video-Text Retrieval: Benchmarking and Adapting for Query Shifts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FRkJ3ehpNN](https://openreview.net/forum?id=FRkJ3ehpNN)  
 **Code**: https://github.com/bingqingzhang/vtr_tta.git  
 **Area**: Video Understanding / Information Retrieval / Test-Time Adaptation  
-**Keywords**: Video-Text Retrieval, Query Shift, Hubness, Test-Time Adaptation, Robustness Benchmark
+**Keywords**: Video-Text Retrieval, Query Shift, Hubness, Test-Time Adaptation, Robustness Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/](https://en.papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/)  
 
 ## TL;DR
 To address the sharp performance collapse of Video-Text Retrieval (VTR) models under real-world query perturbations, this paper establishes the MLVP benchmark containing 12 types of spatio-temporal perturbations across 5 intensity levels. It diagnoses that perturbations amplify "hubness" (where a few gallery videos dominate retrieval rankings) as the root cause. Subsequently, the authors propose HAT-VTR, a test-time adaptation framework that suppresses hotspots at the similarity level using Hubness Suppression Memory (HSM) and adapts to video temporal dynamics using multi-granularity losses. It significantly outperforms existing TTA methods in Recall@1 across various query shift scenarios.

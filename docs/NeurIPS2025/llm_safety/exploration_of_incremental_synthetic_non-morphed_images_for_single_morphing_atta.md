@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 06e1c5198e8f293e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/exploration_of_incremental_synthetic_non-morphed_images_for_single_morphing_atta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/exploration_of_incremental_synthetic_non-morphed_images_for_single_morphing_atta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploration of Incremental Synthetic Non-Morphed Images for Single Morphing Attack Detection
 
 **Conference**: NeurIPS 2025 (LXAI Workshop)
 **arXiv**: [2510.09836](https://arxiv.org/abs/2510.09836)  
 **Code**: No public code  
 **Area**: Safety  
-**Keywords**: S-MAD, synthetic face data, incremental training, EfficientNet, MobileNet, cross-dataset generalization
+**Keywords**: S-MAD, synthetic face data, incremental training, EfficientNet, MobileNet, cross-dataset generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/exploration_of_incremental_synthetic_non-morphed_images_for_single_morphing_atta/](https://en.papernotes.org/NeurIPS2025/llm_safety/exploration_of_incremental_synthetic_non-morphed_images_for_single_morphing_atta/)  
 
 ## TL;DR
 This paper systematically investigates the effect of incrementally introducing synthetic non-morphed face images into Single Morphing Attack Detection (S-MAD) training. Results show that a moderate proportion of synthetic data (~75% increment) can improve cross-dataset generalization (EER reduced from 6.17% to 6.10%), while excessive use or training exclusively on synthetic data leads to severe performance degradation (EER rising to ~38%).

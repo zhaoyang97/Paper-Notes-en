@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 512bcf3981ac28ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/training_transformers_for_kv-cache_compressibility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/training_transformers_for_kv-cache_compressibility/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Transformers for KV Cache Compressibility
 
 **Conference**: NeurIPS 2026  
@@ -23,6 +26,7 @@ content_hash: 512bcf3981ac28ea
 **Code**: Pending Release  
 **Area**: Model Compression  
 **Keywords**: KV Cache Compression, Model Compression, Continued Pretraining, Self-Distillation, Long-Context Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/training_transformers_for_kv-cache_compressibility/](https://en.papernotes.org/NeurIPS2026/model_compression/training_transformers_for_kv-cache_compressibility/)  
 
 ## TL;DR
 Addressing the fundamental limitation that post-hoc KV cache compression is constrained by the frozen internal representations of pretrained models, this work formalizes KV compressibility, proves it is representation-dependent, and proposes KV-Compression Aware Training (KV-CAT) to incentivize compressible representations via dynamic train-time sparsification and self-distillation.

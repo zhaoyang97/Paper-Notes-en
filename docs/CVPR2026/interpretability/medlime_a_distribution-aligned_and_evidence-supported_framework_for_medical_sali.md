@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36827c564b791073
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Explainability / Medical Imaging  
-**Keywords**: XAI, Saliency Map, LIME, Black-box Explanation, Test-time Adaptation
+**Keywords**: XAI, Saliency Map, LIME, Black-box Explanation, Test-time Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/](https://en.papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/)  
 
 ## TL;DR
 MedLIME enhances the classic black-box explanation method LIME with three key components: Generative Masking (GM) using MAE to ensure perturbed samples remain in-distribution, Supervised Test-Time Adaptation (STTA) to align inputs with the model's distribution, and Evidence-Based Regularization (EBR) via kNN and kernel estimation to incorporate historical clinical evidence. This framework improves the quality of saliency maps (AUPRC) for medical anomaly localization by up to 30% compared to various baselines.

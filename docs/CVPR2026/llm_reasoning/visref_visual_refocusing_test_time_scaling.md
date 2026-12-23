@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 845fa430b5982af1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/visref_visual_refocusing_test_time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/visref_visual_refocusing_test_time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisRef: Visual Refocusing while Thinking Improves Test-Time Scaling in Multi-Modal Large Reasoning Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00207](https://arxiv.org/abs/2603.00207)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: visual refocusing, test-time scaling, multimodal reasoning, DPP, visual token selection, training-free
+**Keywords**: visual refocusing, test-time scaling, multimodal reasoning, DPP, visual token selection, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/visref_visual_refocusing_test_time_scaling/](https://en.papernotes.org/CVPR2026/llm_reasoning/visref_visual_refocusing_test_time_scaling/)  
 
 ## TL;DR
 

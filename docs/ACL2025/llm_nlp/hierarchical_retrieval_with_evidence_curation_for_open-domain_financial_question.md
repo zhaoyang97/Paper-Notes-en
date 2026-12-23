@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55fc30690f7b657f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/hierarchical_retrieval_with_evidence_curation_for_open-domain_financial_question/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/hierarchical_retrieval_with_evidence_curation_for_open-domain_financial_question/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Retrieval with Evidence Curation for Open-Domain Financial QA
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20368](https://arxiv.org/abs/2505.20368)  
 **Code**: [GitHub](https://github.com/deep-over/LOFin-bench-HiREC)  
 **Area**: NLP Understanding  
-**Keywords**: Financial QA, Hierarchical Retrieval, Evidence Curation, RAG, Standardized Documents
+**Keywords**: Financial QA, Hierarchical Retrieval, Evidence Curation, RAG, Standardized Documents  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/hierarchical_retrieval_with_evidence_curation_for_open-domain_financial_question/](https://en.papernotes.org/ACL2025/llm_nlp/hierarchical_retrieval_with_evidence_curation_for_open-domain_financial_question/)  
 
 ## TL;DR
 

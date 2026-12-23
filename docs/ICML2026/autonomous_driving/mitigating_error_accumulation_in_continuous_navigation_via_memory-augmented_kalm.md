@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a65907f9cb09a91f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Error Accumulation in Continuous Navigation via Memory-Augmented Kalman Filtering
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11183](https://arxiv.org/abs/2602.11183)  
 **Code**: https://github.com/yinntag/Neuro-Kalman (Available)  
 **Area**: Embodied AI / UAV Vision-Language Navigation / State Estimation  
-**Keywords**: Kalman Filter, Memory Retrieval, State Drift, VLN, Bayesian Estimation
+**Keywords**: Kalman Filter, Memory Retrieval, State Drift, VLN, Bayesian Estimation  
+**Web**: [https://en.papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/](https://en.papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/)  
 
 ## TL;DR
 This work reformulates step-by-step prediction in continuous UAV VLN as a closed-loop "recursive Bayesian estimation = GRU prior + memory likelihood + learnable Kalman gain." By fine-tuning on only 10% of the data in TravelUAV, the Success Rate (SR) of L1-Full is improved from 17.6% to 25.9%, while the positional drift—which typically accumulates continuously after 100 steps—is flattened to 30–40 meters.

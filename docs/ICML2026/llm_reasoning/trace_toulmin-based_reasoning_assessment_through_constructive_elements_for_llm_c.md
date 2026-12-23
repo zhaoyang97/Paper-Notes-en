@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94a090eaa24e2b32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Evaluating LLM CoT Reasoning Process Quality with the Toulmin Argumentation Model
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29656](https://arxiv.org/abs/2605.29656)  
 **Code**: https://github.com/hyyangkisti/trace  
 **Area**: LLM Evaluation / Reasoning Analysis / Argumentation Mining  
-**Keywords**: CoT Evaluation, Toulmin Argumentation, Metacognition, Reference-free Metrics, RL reward
+**Keywords**: CoT Evaluation, Toulmin Argumentation, Metacognition, Reference-free Metrics, RL reward  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/](https://en.papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/)  
 
 ## TL;DR
 TRACE is a reference-free CoT quality evaluation metric that synthesizes the Toulmin Argumentation Model (Claim/Data/Warrant/Backing/Qualifier/Rebuttal) and Flavell Metacognition (Monitoring/Evaluation) into 8 core elements. It utilizes DeBERTa for multi-label recognition of these elements in each reasoning sentence, calculating a weighted sum of "State Validity + Transition Coherence." Across 26.3K QA pairs from 7 models, it achieves a correlation of $r=0.741$ with benchmark accuracy and improves GSM8K performance by +9.9% when used as an RL reward.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5521d8d5e2ee168
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentEval: DAG-Structured Step-Level Evaluation for Agentic Workflows with Error Propagation Tracking
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23581](https://arxiv.org/abs/2604.23581)  
 **Code**: https://github.com/bettyguo/AgentEval (Available)  
 **Area**: LLM Agent Evaluation / Software Engineering  
-**Keywords**: agent evaluation, DAG, LLM-as-judge, root cause analysis, regression detection
+**Keywords**: agent evaluation, DAG, LLM-as-judge, root cause analysis, regression detection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/](https://en.papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/)  
 
 ## TL;DR
 AgentEval models agent execution traces as "Evaluation DAGs," using GPT-4o as a judge to score nodes across five types and trace root causes through a greedy parent strategy. Combined with 21 failure categories and CI/CD integration, it achieved a 2.17× improvement in failure detection recall (0.41→0.89) over end-to-end evaluation on 450 production traces. It reached human consistency of $\kappa=0.84$, root cause accuracy of 72% (approaching the human limit of 81%), and reduced the median root cause localization time from 4.2 hours to 22 minutes in a 4-month pilot.

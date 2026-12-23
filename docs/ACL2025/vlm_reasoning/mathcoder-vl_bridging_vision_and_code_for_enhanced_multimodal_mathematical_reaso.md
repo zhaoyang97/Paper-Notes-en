@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d1dec4dec48900b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # MathCoder-VL: Bridging Vision and Code for Enhanced Multimodal Mathematical Reasoning
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: d1dec4dec48900b6
 **Authors**: Ke Wang, Junting Pan, Linda Wei, Aojun Zhou, Weikang Shi, Zimu Lu, Han Xiao, Yunqiao Yang, Houxing Ren, Mingjie Zhan, Hongsheng Li (MMLab, CUHK)
 **Code**: [https://github.com/mathllm/MathCoder](https://github.com/mathllm/MathCoder)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Mathematical Reasoning, Image-to-Code, Cross-Modal Alignment, Data Synthesis, Geometry Problem Solving
+**Keywords**: Multimodal Mathematical Reasoning, Image-to-Code, Cross-Modal Alignment, Data Synthesis, Geometry Problem Solving  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/](https://en.papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/)  
 
 ## TL;DR
 

@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 383e2e7feb9c6beb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/vigil3d_a_linguistically_diverse_dataset_for_3d_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/vigil3d_a_linguistically_diverse_dataset_for_3d_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViGiL3D: A Linguistically Diverse Dataset for 3D Visual Grounding
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.01366](https://arxiv.org/abs/2501.01366)  
 **Code**: None  
 **Area**: Multimodal VLM  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/vigil3d_a_linguistically_diverse_dataset_for_3d_visual_grounding/](https://en.papernotes.org/ACL2025/multimodal_vlm/vigil3d_a_linguistically_diverse_dataset_for_3d_visual_grounding/)  
 
 ## TL;DR
 

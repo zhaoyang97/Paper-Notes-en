@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 35494bb1a6edec30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboSPA: Can VLA Models Go Beyond Simple Scenes and Handle Spatial Reasoning Complexities?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1021/)  
 **Code**: [https://github.com/fanzhenxuan/RoboSPA](https://github.com/fanzhenxuan/RoboSPA)  
 **Area**: LLM Agent / Embodied Benchmark  
-**Keywords**: VLA Models, Fine-Grained Spatial Reasoning, Long-Horizon Procedural Planning, Embodied Diagnostic Benchmark, Evaluation Metrics
+**Keywords**: VLA Models, Fine-Grained Spatial Reasoning, Long-Horizon Procedural Planning, Embodied Diagnostic Benchmark, Evaluation Metrics  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/](https://en.papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/)  
 
 ## TL;DR
 Addressing the blind spots of existing VLA benchmarks confined to simple scenes and short-horizon instructions, RoboSPA establishes a 527K-trajectory benchmark across 5 difficulty levels, pairing Object-Normalized Target Accuracy (ONTA) with Progress Score (PS) to reveal dramatic performance collapses in fine-grained spatial reasoning and long-horizon execution.

@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: ea554b65e73a41ac
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACT: Fine-grained Across-variable Convolution for Multivariate Time Series Forecasting
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: ea554b65e73a41ac
 **Full Text Cache**: paper_cache/ICLR2026/or-fact_fine-grained_across-variable_convolution_for_multivariate_time_series_forec.txt
 **Code**: To be confirmed  
 **Area**: learning on time series and dynamical systems  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 To be added after in-depth reading

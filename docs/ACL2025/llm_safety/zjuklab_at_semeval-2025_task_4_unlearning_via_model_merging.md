@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3bc23e0e139890b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/zjuklab_at_semeval-2025_task_4_unlearning_via_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/zjuklab_at_semeval-2025_task_4_unlearning_via_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZJUKLAB at SemEval-2025 Task 4: Unlearning via Model Merging
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.21088](https://arxiv.org/abs/2503.21088)  
 **Code**: Yes ([https://github.com/zjunlp/unlearn/tree/main/semeval25](https://github.com/zjunlp/unlearn/tree/main/semeval25))  
 **Area**: NLP / Machine Unlearning  
-**Keywords**: Machine Unlearning, Model Merging, TIES-Merging, Privacy Protection, LLM Safety
+**Keywords**: Machine Unlearning, Model Merging, TIES-Merging, Privacy Protection, LLM Safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/zjuklab_at_semeval-2025_task_4_unlearning_via_model_merging/](https://en.papernotes.org/ACL2025/llm_safety/zjuklab_at_semeval-2025_task_4_unlearning_via_model_merging/)  
 
 ## TL;DR
 

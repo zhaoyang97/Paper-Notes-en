@@ -14,13 +14,18 @@ date: 2026-12-19
 content_hash: 931de437e1bab57b
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/) for clean math rendering, diagrams, and cross-venue search.
+
 # LensErase: A Foundation Model for Erase Anything
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.18072](https://arxiv.org/abs/2610.18072)  
 **OpenReview**: [https://openreview.net/forum?id=LqgBCd5zmO](https://openreview.net/forum?id=LqgBCd5zmO)  
 **Area**: Image Generation  
-**Keywords**: Image Erasing, Object Removal, Mask-Aware RoPE, Diffusion Reinforcement Learning, Flow Matching
+**Keywords**: Image Erasing, Object Removal, Mask-Aware RoPE, Diffusion Reinforcement Learning, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/](https://en.papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/)  
 
 ## TL;DR
 This paper introduces LensErase, a general-purpose mask-based "Erase Anything" foundation model built on the 101.07M-triplet LensErase-100M dataset, a dual-visual-branch flow-matching MMDiT with zero-overhead Mask-Aware RoPE, contract-guided reinforcement learning, and TraceFusion post-processing, achieving substantial SOTA gains across six public benchmarks and LensErase-Bench (82.80% HiFi Removal vs. 42.80% for the strongest baseline).

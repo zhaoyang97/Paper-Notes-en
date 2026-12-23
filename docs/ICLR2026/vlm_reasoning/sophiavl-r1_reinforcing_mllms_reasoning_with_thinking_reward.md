@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f893be7065f4a5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.17018](https://arxiv.org/abs/2505.17018)  
 **Code**: [GitHub](https://github.com/kxfan2002/SophiaVL-R1)  
 **Area**: Multimodal Reasoning / RL Alignment  
-**Keywords**: Thinking Reward, MLLM Reasoning, Trust-GRPO, Annealing Strategy, Process Supervision
+**Keywords**: Thinking Reward, MLLM Reasoning, Trust-GRPO, Annealing Strategy, Process Supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/](https://en.papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/)  
 
 ## TL;DR
 SophiaVL-R1 is proposed to introduce a holistic-level thinking process reward when training MLLM reasoning with rule-based RL. Specifically, a Thinking Reward Model is trained to evaluate reasoning quality across five dimensions (e.g., logical consistency and redundancy). Trust-GRPO is then introduced to calculate a confidence weight $\gamma$ based on the comparison of thinking rewards between correct and incorrect answer groups to mitigate reward hacking. Additionally, an annealing strategy $e^{-\text{steps}/T}$ gradually reduces the thinking reward to ensure greater reliance on accurate rule-based rewards in later stages. The 7B model comprehensively outperforms LLaVA-OneVision-72B across multiple benchmarks, including MathVista (71.3%) and MMMU (61.3%).

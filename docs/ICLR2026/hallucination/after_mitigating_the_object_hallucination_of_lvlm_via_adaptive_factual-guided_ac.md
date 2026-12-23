@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0d8147f6f5142178
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # AFTER: Mitigating Object Hallucinations in LVLMs with Adaptive Fact-guided Activation Editing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0d8147f6f5142178
 **Code**: [https://github.com/wytbwytb/AFTER](https://github.com/wytbwytb/AFTER)  
 **Area**: Multimodal / LVLM Hallucination Mitigation  
 **Keywords**: Object Hallucination, Activation Editing, Language Bias, Vision-Language Guidance, Inference-time Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/](https://en.papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/)  
 
 ## TL;DR
 AFTER textualizes ground-truth image annotations into three categories of facts (category, attribute, and relationship). It constructs positive vision-text editing directions based on the activation difference between these factual descriptions and the original images. A lightweight estimator is then trained to estimate per-query offsets, adaptively pushing LVLM activations toward factual semantics, reducing hallucinations by up to 16.3% on the AMBER benchmark.

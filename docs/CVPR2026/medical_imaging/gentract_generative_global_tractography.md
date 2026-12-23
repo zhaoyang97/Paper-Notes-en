@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1f2018be928ac83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/gentract_generative_global_tractography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/gentract_generative_global_tractography/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenTract: Generative Global Tractography
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a1f2018be928ac83
 **Code**: https://github.com/alecsargood/GenTract  
 **Area**: Medical Imaging / Diffusion Models  
 **Keywords**: White matter tractography, global tractography, conditional generation, diffusion models, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/gentract_generative_global_tractography/](https://en.papernotes.org/CVPR2026/medical_imaging/gentract_generative_global_tractography/)  
 
 ## TL;DR
 GenTract reformulates brain white matter tractography from a local search of "step-by-step progression along local directions" into a global conditional generation task that "samples entire streamline coordinates in parallel, conditioned on whole-brain dMRI." By utilizing a VAE to encode fODF and a conditional Transformer (Diffusion / Flow Matching), it achieves SOTA precision on high-quality data and outperforms the second-best method by up to ~3.5x in low-resolution and noisy scenarios.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 80e0f909ee463cec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/cad-refiner_a_unified_framework_for_cad_generation_and_iterative_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/cad-refiner_a_unified_framework_for_cad_generation_and_iterative_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAD-Refiner: A Unified Framework for CAD Generation and Iterative Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 80e0f909ee463cec
 **Code**: Not publicly available  
 **Area**: CAD Generation and Editing / Multimodal  
 **Keywords**: CAD sequence generation, topological graph, iterative editing, curriculum masking, geometric checking  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/cad-refiner_a_unified_framework_for_cad_generation_and_iterative_editing/](https://en.papernotes.org/CVPR2026/multimodal_vlm/cad-refiner_a_unified_framework_for_cad_generation_and_iterative_editing/)  
 
 ## TL;DR
 CAD-Refiner utilizes a VLM agent to parse text, images, or editing instructions into a "topological graph" as a unified condition. Combined with a "Sequence Injection Strategy," it aligns generation, completion, and editing tasks into a single decoder. It corrects geometric errors using adaptive loss weighting based on OCCT geometric validation, completing a full CAD modeling workflow from initial generation to multi-round iterative editing within a unified framework.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae7726e7cf7e28cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Graph Representations of Logical Forms for Language Modeling
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.14523](https://arxiv.org/abs/2505.14523)  
 **Code**: [https://github.com/mjs227/GFoLDS](https://github.com/mjs227/GFoLDS)  
 **Area**: LLM/NLP  
-**Keywords**: Graph Transformer, Logical Forms, DMRS, Language Model Pre-training, Linguistic Knowledge Catalysis Hypothesis
+**Keywords**: Graph Transformer, Logical Forms, DMRS, Language Model Pre-training, Linguistic Knowledge Catalysis Hypothesis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/](https://en.papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/)  
 
 ## TL;DR
 

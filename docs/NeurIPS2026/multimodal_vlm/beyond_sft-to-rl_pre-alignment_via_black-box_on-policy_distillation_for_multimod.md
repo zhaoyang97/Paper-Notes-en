@@ -13,6 +13,9 @@ tags:
   - "Distribution Alignment"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond SFT-to-RL: Pre-alignment via Black-box On-policy Distillation for Multimodal RL
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2604.28123](https://arxiv.org/abs/2604.28123)  
 **Code**: [https://github.com/XIAO4579/PRISM](https://github.com/XIAO4579/PRISM)  
 **Area**: Multimodal Large Language Models  
-**Keywords**: Large Multimodal Models, Reinforcement Learning, On-Policy Distillation, Mixture-of-Experts Discriminator, Distribution Alignment
+**Keywords**: Large Multimodal Models, Reinforcement Learning, On-Policy Distillation, Mixture-of-Experts Discriminator, Distribution Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/)  
 
 ## TL;DR
 Addressing the severe distributional drift introduced by standard SFT that distorts both visual perception and reasoning in multimodal models, PRISM introduces a black-box adversarial on-policy distillation stage between SFT and RLVR with a decoupled MoE discriminator, achieving significant downstream RL performance gains.

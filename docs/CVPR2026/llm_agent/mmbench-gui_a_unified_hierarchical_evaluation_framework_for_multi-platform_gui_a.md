@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93c100ab21111c1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMBench-GUI: A Unified Hierarchical Evaluation Framework for Multi-Platform GUI Agents
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MMBench-GUI_A_Unified_Hierarchical_Evaluation_Framework_for_Multi-Platform_GUI_Agents_CVPR_2026_paper.html)  
 **Code**: https://github.com/opencompass/MMBench-GUI  
 **Area**: Agent / GUI Benchmark  
-**Keywords**: GUI Agent, Hierarchical Evaluation, Multi-Platform, Efficiency Metric, Visual Grounding
+**Keywords**: GUI Agent, Hierarchical Evaluation, Multi-Platform, Efficiency Metric, Visual Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/](https://en.papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/)  
 
 ## TL;DR
 MMBench-GUI organizes GUI agent evaluation into four progressive levels: "Content Understanding → Element Grounding → Single-app Automation → Cross-app Collaboration." It covers 8,000+ tasks across six platforms (Windows, macOS, Linux, iOS, Android, Web) and introduces the EQA metric to evaluate both success rate and action redundancy. The study systematically reveals six diagnostic findings, notably that precise visual grounding is the critical factor for success and that almost all agents exhibit significant step redundancy.

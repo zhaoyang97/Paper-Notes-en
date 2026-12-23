@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: bccec2399029add2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/nuiscene_exploring_efficient_generation_of_unbounded_outdoor_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/nuiscene_exploring_efficient_generation_of_unbounded_outdoor_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # NuiScene: Exploring Efficient Generation of Unbounded Outdoor Scenes
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16375](https://arxiv.org/abs/2503.16375)  
 **Area**: 3D Generation · Scene Generation
-**Keywords**: unbounded scene generation, vector set representation, outpainting, diffusion model, outdoor scenes, 3D generation
+**Keywords**: unbounded scene generation, vector set representation, outpainting, diffusion model, outdoor scenes, 3D generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/nuiscene_exploring_efficient_generation_of_unbounded_outdoor_scenes/](https://en.papernotes.org/ICCV2025/image_generation/nuiscene_exploring_efficient_generation_of_unbounded_outdoor_scenes/)  
 
 ## TL;DR
 

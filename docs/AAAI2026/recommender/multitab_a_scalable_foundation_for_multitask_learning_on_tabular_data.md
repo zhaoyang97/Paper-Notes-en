@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46d0dcc804de64e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiTab: A Scalable Foundation for Multitask Learning on Tabular Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09970](https://arxiv.org/abs/2511.09970)  
 **Code**: [Armanfard-Lab/MultiTab](https://github.com/Armanfard-Lab/MultiTab)  
 **Area**: Recommender Systems / Tabular Data
-**Keywords**: Multitask Learning, Transformer, Tabular Data, Masked Attention, Synthetic Data Benchmark
+**Keywords**: Multitask Learning, Transformer, Tabular Data, Masked Attention, Synthetic Data Benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/](https://en.papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/)  
 
 ## TL;DR
 

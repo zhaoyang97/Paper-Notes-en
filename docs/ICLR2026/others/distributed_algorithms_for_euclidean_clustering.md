@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 23da32830cdd45c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/distributed_algorithms_for_euclidean_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/distributed_algorithms_for_euclidean_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributed Algorithms for Euclidean Clustering
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.08615](https://arxiv.org/abs/2603.08615)  
 **Code**: None (Theoretical Work)  
 **Area**: Others  
-**Keywords**: distributed clustering, coreset, communication complexity, k-means, k-median
+**Keywords**: distributed clustering, coreset, communication complexity, k-means, k-median  
+**Web**: [https://en.papernotes.org/ICLR2026/others/distributed_algorithms_for_euclidean_clustering/](https://en.papernotes.org/ICLR2026/others/distributed_algorithms_for_euclidean_clustering/)  
 
 ## TL;DR
 

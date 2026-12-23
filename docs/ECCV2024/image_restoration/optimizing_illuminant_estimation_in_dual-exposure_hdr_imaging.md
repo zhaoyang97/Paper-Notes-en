@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5f8ec218860c090f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Illuminant Estimation in Dual-Exposure HDR Imaging
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Illuminant Estimation, HDR Imaging, Dual-Exposure, White Balance, Color Constancy
+**Keywords**: Illuminant Estimation, HDR Imaging, Dual-Exposure, White Balance, Color Constancy  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/](https://en.papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)  
 
 ## TL;DR
 This paper proposes extracting a compact Dual-Exposure Feature (DEF) from dual-exposure HDR image pairs, based on which two ultra-lightweight illuminant estimators, EMLP and ECCC, are constructed. They achieve or exceed the performance of prior methods requiring hundreds of thousands of parameters, while using only a few hundred to a few thousand parameters.

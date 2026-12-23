@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4990f3b43ec9432
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Intermediate Representation for VLM-based Robot Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Rethinking_Intermediate_Representation_for_VLM-based_Robot_Manipulation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLM Robot Manipulation, Intermediate Representation, Context-Free Grammar, Open-vocabulary Segmentation, RAG
+**Keywords**: VLM Robot Manipulation, Intermediate Representation, Context-Free Grammar, Open-vocabulary Segmentation, RAG  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/](https://en.papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/)  
 
 ## TL;DR
 Addressing the task of "VLM translating human instructions into executable intermediate representations," this work draws inspiration from Context-Free Grammar (CFG) to decompose intermediate representations into **Vocabulary + Grammar**. It designs the SEAM representation, which is both comprehensible for VLMs and generalizable to unseen tasks, paired with a RAG-based few-shot open-vocabulary part segmentation module. Real-robot success rates are approximately 15% higher than the previous SOTA.

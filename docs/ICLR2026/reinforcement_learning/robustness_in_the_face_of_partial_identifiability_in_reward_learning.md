@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b5b280acb5320f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustness in the Face of Partial Identifiability in Reward Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e4xANXjA9W](https://openreview.net/forum?id=e4xANXjA9W)  
 **Code**: https://github.com/filippolazzati/Rob-ReL  
 **Area**: Reinforcement Learning / Reward Learning / Robustness  
-**Keywords**: Reward Learning, Partial Identifiability, Inverse Reinforcement Learning, Robust Optimization, Preference Feedback
+**Keywords**: Reward Learning, Partial Identifiability, Inverse Reinforcement Learning, Robust Optimization, Preference Feedback  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/)  
 
 ## TL;DR
 

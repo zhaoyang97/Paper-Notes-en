@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 89b7adc7bea74bfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Pixel to Precision: Enhancing Handwritten Mathematical Expression Recognition with Image-Level Reward
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 89b7adc7bea74bfe
 **Code**: None  
 **Area**: Visual Document Recognition / Reinforcement Learning  
 **Keywords**: Handwritten Mathematical Expression Recognition, Image-Level Reward, GRPO, Visual Fidelity, Edit Distance  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/](https://en.papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/)  
 
 ## TL;DR
 Addressing the fundamental misalignment in handwritten mathematical expression recognition where "LaTeX text similarity $\neq$ rendered image similarity," this paper proposes Image Matching Score (IMS)—a lightweight image-level reward based on column projection encoding and Levenshtein distance. This reward drives IMPO, a GRPO reinforcement learning framework without a value network. Across CROHME, HME100K, and M2E benchmarks, it increases ExpRate by an average of approximately 1.1% (up to 1.37%), achieving a new SOTA.

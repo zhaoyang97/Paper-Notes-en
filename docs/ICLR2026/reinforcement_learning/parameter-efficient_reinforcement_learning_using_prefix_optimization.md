@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d32e9edbc18f3beb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-Efficient Reinforcement Learning using Prefix Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SLhLUdlaqc](https://openreview.net/forum?id=SLhLUdlaqc)  
 **Code**: https://github.com/ItamarRocha/Prefix-RL  
 **Area**: LLM Reasoning / Reinforcement Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: RLVR, Prefix Optimization, Mathematical Reasoning, Parameter-Efficient, PPO
+**Keywords**: RLVR, Prefix Optimization, Mathematical Reasoning, Parameter-Efficient, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/)  
 
 ## TL;DR
 This paper proposes optimizing only the first $k$ tokens (the prefix) of a response while delegating the subsequent generation to a frozen reference model. This demonstrates that a significant portion of RLVR gains in mathematical reasoning stems from "selecting a better problem-solving strategy/format." Based on this, a computationally efficient method, Prefix-RL, is derived: using a 1B adapter to generate prefixes that guide 7B~72B models. Training only the adapter improves Qwen-7B from 67.4% to 74.4% on MATH-500.

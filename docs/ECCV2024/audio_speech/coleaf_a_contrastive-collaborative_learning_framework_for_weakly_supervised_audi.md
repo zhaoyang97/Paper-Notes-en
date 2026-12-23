@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d85cb5cbb4296ad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLeaF: A Contrastive-Collaborative Learning Framework for Weakly Supervised Audio-Visual Video Parsing
 
 **Conference**: ECCV2024  
 **arXiv**: [2405.10690](https://arxiv.org/abs/2405.10690)  
 **Code**: [GitHub](https://github.com/faeghehsardari/coleaf)  
 **Area**: Audio & Speech  
-**Keywords**: audio-visual video parsing, weakly supervised learning, contrastive learning, knowledge distillation, cross-modal learning
+**Keywords**: audio-visual video parsing, weakly supervised learning, contrastive learning, knowledge distillation, cross-modal learning  
+**Web**: [https://en.papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/](https://en.papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)  
 
 ## TL;DR
 

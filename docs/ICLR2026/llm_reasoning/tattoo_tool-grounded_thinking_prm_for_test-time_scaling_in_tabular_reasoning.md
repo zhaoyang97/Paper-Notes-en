@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7034f7e6d953bff2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/tattoo_tool-grounded_thinking_prm_for_test-time_scaling_in_tabular_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/tattoo_tool-grounded_thinking_prm_for_test-time_scaling_in_tabular_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TATTOO: Tool-Grounded Thinking PRM for Test-Time Scaling in Tabular Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zc1ezBrr5m](https://openreview.net/forum?id=zc1ezBrr5m)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Process Reward Model, Test-time Scaling, Tabular Reasoning, Tool Integration, Reward Shaping
+**Keywords**: Process Reward Model, Test-time Scaling, Tabular Reasoning, Tool Integration, Reward Shaping  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/tattoo_tool-grounded_thinking_prm_for_test-time_scaling_in_tabular_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/tattoo_tool-grounded_thinking_prm_for_test-time_scaling_in_tabular_reasoning/)  
 
 ## TL;DR
 Aiming at the blind spots of general PRMs in tabular reasoning—specifically the inability to distinguish sub-table retrieval accuracy and the failure to capture long-distance schema dependencies—this paper proposes TATTOO. It is a generative PRM that decomposes rewards into "table operation rewards + intrinsic reasoning rewards" and invokes actual code/table-lookup tools during verification. Using 60k tool-augmented annotations for SFT cold-start followed by RL reward shaping, it improves downstream policy models by an average of 30.9% across 5 tabular reasoning benchmarks with only 8B parameters, surpassing the 72B Qwen2.5-Math-PRM.

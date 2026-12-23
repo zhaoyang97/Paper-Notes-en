@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b15ed5fbcfdae56f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/assetformer_modular_3d_assets_generation_with_autoregressive_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/assetformer_modular_3d_assets_generation_with_autoregressive_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # AssetFormer: Modular 3D Assets Generation with Autoregressive Transformer
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b15ed5fbcfdae56f
 **Code**: [https://github.com/Advocate99/AssetFormer](https://github.com/Advocate99/AssetFormer)  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D generation, autoregressive transformer, modular assets, UGC, Llama, text-to-3D  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/assetformer_modular_3d_assets_generation_with_autoregressive_transformer/](https://en.papernotes.org/ICLR2026/3d_generation/assetformer_modular_3d_assets_generation_with_autoregressive_transformer/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2031763b1f64462
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/robopearls_editable_video_simulation_for_robot_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/robopearls_editable_video_simulation_for_robot_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboPearls: Editable Video Simulation for Robot Manipulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22756](https://arxiv.org/abs/2506.22756)  
 **Code**: [Project Page](https://robopearls.github.io/)  
 **Area**: Robotics  
-**Keywords**: 3D Gaussian Splatting, Editable Simulation, Robot Manipulation, LLM Agent, Sim-to-Real
+**Keywords**: 3D Gaussian Splatting, Editable Simulation, Robot Manipulation, LLM Agent, Sim-to-Real  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/robopearls_editable_video_simulation_for_robot_manipulation/](https://en.papernotes.org/ICCV2025/robotics/robopearls_editable_video_simulation_for_robot_manipulation/)  
 
 ## TL;DR
 

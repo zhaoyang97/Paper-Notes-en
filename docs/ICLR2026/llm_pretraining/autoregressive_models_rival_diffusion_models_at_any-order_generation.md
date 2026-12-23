@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c8a4b9c3c25e213d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoregressive Models Rival Diffusion Models at Any-Order Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c8a4b9c3c25e213d
 **Code**: [https://github.com/PKU-ML/Any-order-Any-subset-AR](https://github.com/PKU-ML/Any-order-Any-subset-AR)  
 **Area**: LLM Pre-training / Language Modeling Paradigms  
 **Keywords**: Any-order generation, Autoregressive, Diffusion language models, Two-stream attention, Progressive adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/](https://en.papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/)  
 
 ## TL;DR
 This paper proposes **A3 (Any-order Any-subset Autoregressive modeling)**, which reintegrates the "any-order, any-subset" flexibility of diffusion language models into the autoregressive framework. By using group-wise factorization to preserve the multi-layer dependency modeling capabilities of AR, and employing two-stream attention with a progressive curriculum to smoothly transform a pre-trained AR model into an any-order generator, A3 comprehensively outperforms diffusion language models of the same scale while using significantly less training data.

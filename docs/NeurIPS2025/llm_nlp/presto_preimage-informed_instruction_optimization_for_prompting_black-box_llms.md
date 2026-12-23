@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0ce54e39e908ed7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/presto_preimage-informed_instruction_optimization_for_prompting_black-box_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/presto_preimage-informed_instruction_optimization_for_prompting_black-box_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRESTO: Preimage-Informed Instruction Optimization for Prompting Black-Box LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25808](https://arxiv.org/abs/2510.25808)  
 **Code**: [github.com/mlvlab/PRESTO](https://github.com/mlvlab/PRESTO)  
 **Area**: LLM/NLP
-**Keywords**: instruction optimization, black-box LLM, soft prompt, preimage, Bayesian optimization
+**Keywords**: instruction optimization, black-box LLM, soft prompt, preimage, Bayesian optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/presto_preimage-informed_instruction_optimization_for_prompting_black-box_llms/](https://en.papernotes.org/NeurIPS2025/llm_nlp/presto_preimage-informed_instruction_optimization_for_prompting_black-box_llms/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ tags:
 content_hash: 206d358743268d0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/physics/tc-gem_a_temperature-concentration_conditioned_generative_model_for_electrolyte_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/physics/tc-gem_a_temperature-concentration_conditioned_generative_model_for_electrolyte_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -21,6 +24,7 @@ content_hash: 206d358743268d0b
 **Code**: [https://github.com/ScienceOne-AI/S1-Electrolyte](https://github.com/ScienceOne-AI/S1-Electrolyte)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: battery electrolytes, inverse design, flow matching, temperature and molality, molecular dynamics  
+**Web**: [https://en.papernotes.org/AAAI2027/physics/tc-gem_a_temperature-concentration_conditioned_generative_model_for_electrolyte_/](https://en.papernotes.org/AAAI2027/physics/tc-gem_a_temperature-concentration_conditioned_generative_model_for_electrolyte_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2ebd1c69dbbc7fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Bias of Per-sample Adam on Separable Data: Departure from the Full-batch Regime
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.26303](https://arxiv.org/abs/2510.26303)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Adam, Implicit Bias, Max-margin, Mini-batch, Mahalanobis Norm
+**Keywords**: Adam, Implicit Bias, Max-margin, Mini-batch, Mahalanobis Norm  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/](https://en.papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/)  
 
 ## TL;DR
 This paper provides the first proof that the implicit bias of mini-batch Adam differs from the full-batch regime. By constructing specific datasets, it demonstrates that per-sample Adam converges to the $\ell_2$ max-margin classifier (whereas full-batch Adam converges to $\ell_\infty$), and characterizes its data-adaptive Mahalanobis norm margin maximization behavior on general datasets via the AdamProxy framework.

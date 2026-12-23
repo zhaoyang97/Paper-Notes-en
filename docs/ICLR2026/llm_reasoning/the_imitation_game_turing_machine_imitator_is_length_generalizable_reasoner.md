@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65a3b5778f14246e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/the_imitation_game_turing_machine_imitator_is_length_generalizable_reasoner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/the_imitation_game_turing_machine_imitator_is_length_generalizable_reasoner/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Imitation Game: Turing Machine Imitator is Length Generalizable Reasoner
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i2IQRtYchF](https://openreview.net/forum?id=i2IQRtYchF)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Length Generalization, Turing Machine Imitation, Chain-of-Thought Synthesis, Computable Problems, Supervised Fine-Tuning
+**Keywords**: Length Generalization, Turing Machine Imitation, Chain-of-Thought Synthesis, Computable Problems, Supervised Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/the_imitation_game_turing_machine_imitator_is_length_generalizable_reasoner/](https://en.papernotes.org/ICLR2026/llm_reasoning/the_imitation_game_turing_machine_imitator_is_length_generalizable_reasoner/)  
 
 ## TL;DR
 This paper proposes TAIL (Turing mAchine Imitation Learning), which uses Python programs to automatically synthesize Chain-of-Thought (CoT) data that mimics the execution process of a Turing Machine. By decomposing reasoning into three structures—linear expansion, atomic states, and explicit data fetching—and fine-tuning Qwen2.5-7B solely on synthetic data, the model achieves stable generalization to sequences longer than those seen during training across 18 algorithmic tasks, even surpassing DeepSeek-R1 (671B).

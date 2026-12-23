@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0e3536f53d131d0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Less is More (Sometimes): A Theory of Data Curation
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/forum?id=why_less_is_more_sometimes_a_theory_of_data_curation) (⚠️ Link based on original)  
 **Code**: None  
 **Area**: Learning Theory / Data Curation / High-dimensional Statistics  
-**Keywords**: Data Curation, Scaling Laws, Phase Transition Analysis, Model Collapse, Random Matrix Theory
+**Keywords**: Data Curation, Scaling Laws, Phase Transition Analysis, Model Collapse, Random Matrix Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/](https://en.papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/)  
 
 ## TL;DR
 This paper utilizes high-dimensional binary classification and Random Matrix Theory (RMT) to derive **precise test error scaling curves** for data curation strategies such as "keep hard samples," "keep easy samples," and "full training." It proves that the "less is more" phenomenon (where a small subset of high-quality data is superior) only occurs in the quadrant of "abundant data + sufficiently strong generator," providing a unified theoretical explanation for why methods like LIMO and s1 are effective yet fail on the most difficult tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90233983664bbed9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Traditional Taggers to LLMs: A Comparative Study of POS Tagging for Medieval Romance Languages
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.09147](https://arxiv.org/abs/2605.09147)  
 **Code**: <https://github.com/msch38/medieval-romance-pos>  
 **Area**: Multilingual / Historical NLP / POS Tagging  
-**Keywords**: Medieval Romance, POS Tagging, LLM Fine-tuning, Cross-lingual Transfer, Digital Humanities
+**Keywords**: Medieval Romance, POS Tagging, LLM Fine-tuning, Cross-lingual Transfer, Digital Humanities  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/](https://en.papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/)  
 
 ## TL;DR
 The authors perform a systematic comparison of traditional taggers (UDPipe/COLaF) and open-source LLMs (Gemma3-12B/Phi4-14B) for POS tagging across three Medieval Romance languages (Old Occitan NAF, Old Catalan CAT, Old French Chauliac). Evaluating five settings—zero-shot, few-shot, monolingual fine-tuning, bilingual CLTF, and trilingual CLTF—they find that LLMs consistently outperform traditional methods. Catalan acts as a "bridge language," where CAT+FR bilingual training elevates the Old French Chauliac corpus to a peak accuracy of 93.14%.

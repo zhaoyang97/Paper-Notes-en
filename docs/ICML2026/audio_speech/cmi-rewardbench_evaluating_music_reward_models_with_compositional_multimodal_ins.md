@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab75306ffc7f8b99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/) for clean math rendering, diagrams, and cross-venue search.
+
 # CMI-RewardBench: Evaluating Music Reward Models with Compositional Multimodal Instruction
 
 **Conference**: ICML2026  
 **arXiv**: [2603.00610](https://arxiv.org/abs/2603.00610)  
 **Code**: Available (GitHub; model weights CMI-RM and datasets CMI-Pref / CMI-Pref-Pseudo are open-sourced)  
 **Area**: Audio & Speech / Music Generation Evaluation / Reward Models  
-**Keywords**: Music Reward Model, Compositional Multimodal Instruction, Preference Dataset, Inference-time Scaling, RLHF
+**Keywords**: Music Reward Model, Compositional Multimodal Instruction, Preference Dataset, Inference-time Scaling, RLHF  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/](https://en.papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/)  
 
 ## TL;DR
 Addressing the lack of unified evaluation for modern music generation models that simultaneously process "text + lyrics + reference audio," this paper establishes a complete ecosystem: 110k pseudo-labeled CMI-Pref-Pseudo, 4,027 human-labeled CMI-Pref, a unified CMI-RewardBench, and a family of ~30M parameter reward models (CMI-RM) capable of handling all modality combinations in a single architecture. The authors demonstrate high correlation with human judgment and enable "inference-time scaling" via top-k filtering.

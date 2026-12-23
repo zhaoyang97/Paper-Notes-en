@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 114dc061047830b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/leveraging_importance_sampling_to_detach_alignment_modules_from_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/leveraging_importance_sampling_to_detach_alignment_modules_from_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Importance Sampling to Detach Alignment Modules from Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19700](https://arxiv.org/abs/2505.19700)  
 **Code**: To be confirmed  
 **Area**: LLM Pretraining
-**Keywords**: LLM alignment, importance sampling, residual alignment, modular alignment, token-level decoding, parameter-efficient
+**Keywords**: LLM alignment, importance sampling, residual alignment, modular alignment, token-level decoding, parameter-efficient  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/leveraging_importance_sampling_to_detach_alignment_modules_from_large_language_m/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/leveraging_importance_sampling_to_detach_alignment_modules_from_large_language_m/)  
 
 ## TL;DR
 

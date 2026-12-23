@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 45c1b1fe0066404b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/evrt-detr_latent_space_adaptation_of_image_detectors_for_event-based_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/evrt-detr_latent_space_adaptation_of_image_detectors_for_event-based_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvRT-DETR: Latent Space Adaptation of Image Detectors for Event-based Vision
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.02890](https://arxiv.org/abs/2412.02890)  
 **Code**: [https://github.com/realtime-intelligence/evrt-detr](https://github.com/realtime-intelligence/evrt-detr)  
 **Area**: Object Detection / Event-based Vision
-**Keywords**: event camera, object detection, RT-DETR, latent space adaptation, temporal modeling
+**Keywords**: event camera, object detection, RT-DETR, latent space adaptation, temporal modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/evrt-detr_latent_space_adaptation_of_image_detectors_for_event-based_vision/](https://en.papernotes.org/ICCV2025/object_detection/evrt-detr_latent_space_adaptation_of_image_detectors_for_event-based_vision/)  
 
 ## TL;DR
 

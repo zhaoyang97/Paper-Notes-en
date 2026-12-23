@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5982b2a0599eaae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiteSense: Lifting Lightweight ToF with RGB for High-Resolution Metric Depth Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_LiteSense_Lifting_Lightweight_ToF_with_RGB_for_High-Resolution_Metric_Depth_CVPR_2026_paper.html)  
 **Code**: Yes (The paper states that the source code and dataset are open-sourced on GitHub; ⚠️ please refer to the original text for the specific address)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Metric Depth Estimation, RGB-ToF Fusion, Compact Normalized Histograms, Lightweight Network, Cross-modal Attention
+**Keywords**: Metric Depth Estimation, RGB-ToF Fusion, Compact Normalized Histograms, Lightweight Network, Cross-modal Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/](https://en.papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/)  
 
 ## TL;DR
 LiteSense fuses Compact Normalized Histograms (CNH) from multi-zone ToF sensors with RGB images using patch-wise cross-attention within a U-Net. With only 5.5M parameters, it approaches the performance of SOTA large models in indoor metric depth estimation and significantly outperforms the comparable RGB-ToF method DELTAR.

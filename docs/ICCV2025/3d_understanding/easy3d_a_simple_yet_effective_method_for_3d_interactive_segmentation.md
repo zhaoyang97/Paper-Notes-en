@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 79a234c08abbf04d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Easy3D: A Simple Yet Effective Method for 3D Interactive Segmentation
+
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/](https://en.papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/)  
 
 ## Paper Info
 - **Conference**: ICCV 2025

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 88fb874d0a423fd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmotionHallucer: Evaluating Emotion Hallucinations in Multimodal Large Language Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 88fb874d0a423fd5
 **Code**: https://github.com/xxtars/EmotionHallucer  
 **Area**: Multimodal Large Language Model Hallucination Evaluation / Emotion Understanding  
 **Keywords**: Emotion Hallucination, Multimodal Large Language Models (MLLMs), Evaluation Benchmark, Emotional Psychology, Adversarial QA  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m/](https://en.papernotes.org/ICLR2026/hallucination/emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m/)  
 
 ## TL;DR
 EmotionHallucer is a hallucination evaluation benchmark for MLLM emotion understanding. It decomposes emotion hallucinations into two primary dimensions: "Emotional Psychology Knowledge" and "Real Multimodal Emotion Perception." Using paired basic/hallucinated binary QA, it detects whether models can both make fundamental emotional judgments and reject plausible but incorrect emotional descriptions. Furthermore, the proposed PEP-MEK inference framework improves model performance on the multimodal emotion perception subset by an average of 9.90%.

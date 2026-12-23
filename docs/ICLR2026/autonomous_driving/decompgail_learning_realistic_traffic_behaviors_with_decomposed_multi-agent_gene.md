@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40dfa8fdcf91cdcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/decompgail_learning_realistic_traffic_behaviors_with_decomposed_multi-agent_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/decompgail_learning_realistic_traffic_behaviors_with_decomposed_multi-agent_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # DecompGAIL: Learning Realistic Traffic Behaviors with Decomposed Multi-Agent Generative Adversarial Imitation Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AcDx2tUZPb](https://openreview.net/forum?id=AcDx2tUZPb)  
 **Code**: None  
 **Area**: Autonomous Driving / Traffic Simulation / Multi-Agent Imitation Learning  
-**Keywords**: Traffic behavior simulation, Multi-agent GAIL, Discriminator decomposition, Social PPO, WOMD Sim Agents
+**Keywords**: Traffic behavior simulation, Multi-agent GAIL, Discriminator decomposition, Social PPO, WOMD Sim Agents  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/decompgail_learning_realistic_traffic_behaviors_with_decomposed_multi-agent_gene/](https://en.papernotes.org/ICLR2026/autonomous_driving/decompgail_learning_realistic_traffic_behaviors_with_decomposed_multi-agent_gene/)  
 
 ## TL;DR
 Addressing the training instability of multi-agent GAIL in traffic simulation, this paper identifies "irrelevant interaction misguidance" (where the discriminator is misled by neighbor-neighbor interactions weakly related to ego actions) as the root cause. It proposes DecompGAIL, which explicitly decomposes realism into "ego-map" and "ego-neighbor" components alongside distance-weighted social rewards, achieving SOTA realism on the WOMD Sim Agents 2025 leaderboard.

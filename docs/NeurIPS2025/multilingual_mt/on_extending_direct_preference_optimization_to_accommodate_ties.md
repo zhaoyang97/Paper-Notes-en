@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e799e0c3611d2dc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Extending Direct Preference Optimization to Accommodate Ties
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2409.17431](https://arxiv.org/abs/2409.17431)  
 **Code**: None  
 **Area**: LLM Alignment / Preference Optimization
-**Keywords**: DPO, preference optimization, ties, Bradley-Terry, Rao-Kupper, Davidson model
+**Keywords**: DPO, preference optimization, ties, Bradley-Terry, Rao-Kupper, Davidson model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/)  
 
 ## TL;DR
 This paper replaces the Bradley-Terry preference model in DPO with the Rao-Kupper and Davidson extensions, enabling preference optimization to explicitly model "tie" data. This avoids discarding ambiguous preference pairs and yields improved regularization and performance on translation and mathematical reasoning tasks.

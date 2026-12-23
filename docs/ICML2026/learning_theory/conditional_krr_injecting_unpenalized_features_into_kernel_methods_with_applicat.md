@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 137329847f52e9ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/conditional_krr_injecting_unpenalized_features_into_kernel_methods_with_applicat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/conditional_krr_injecting_unpenalized_features_into_kernel_methods_with_applicat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional KRR: Injecting Unpenalized Features into Kernel Methods with Applications to Kernel Thresholding
 
 **Conference**: ICML2026  
 **arXiv**: [2605.26067](https://arxiv.org/abs/2605.26067)  
 **Code**: None  
 **Area**: Machine Learning Theory  
-**Keywords**: Conditional Kernel Ridge Regression, Conditionally Positive Definite Kernels, Residual Kernels, Kernel Thresholding, Unpenalized Features
+**Keywords**: Conditional Kernel Ridge Regression, Conditionally Positive Definite Kernels, Residual Kernels, Kernel Thresholding, Unpenalized Features  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/conditional_krr_injecting_unpenalized_features_into_kernel_methods_with_applicat/](https://en.papernotes.org/ICML2026/learning_theory/conditional_krr_injecting_unpenalized_features_into_kernel_methods_with_applicat/)  
 
 ## TL;DR
 

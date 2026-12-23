@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bc1e3f38feb76bcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Text-Only: Towards Multimodal Table Retrieval in Open-World  
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: bc1e3f38feb76bcf
 **Code**: https://github.com/Trustworthy-Information-Access/Tab-ViR  
 **Area**: Information Retrieval / Multimodal  
 **Keywords**: Table Retrieval, Multimodal Retrieval, Image-based Tables, Benchmark, RAG  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/](https://en.papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/)  
 
 ## TL;DR  
 This paper argues that "serializing tables into text before retrieval" sacrifices structural and multimodal information. It redefines open-domain table retrieval as "multimodal retrieval of table screenshots" and constructs TaR-ViR, the first benchmarks for image-based table retrieval. Experiments demonstrate that multimodal retrievers can match or exceed text-based ones in recall while bypassing the error-prone table-to-text conversion process.  

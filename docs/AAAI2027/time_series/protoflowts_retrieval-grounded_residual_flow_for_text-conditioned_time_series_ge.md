@@ -11,12 +11,17 @@ tags:
   - Flow Matching
 content_hash: c992b85593c607a8
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.07725](https://arxiv.org/abs/2612.07725)  
 **Area**: Time Series  
 **Keywords**: time series generation, text conditioning, prototype retrieval, flow matching  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge/](https://en.papernotes.org/AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8fa3c7f7dffcb593
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/the_lattice_geometry_of_neural_network_quantization_--_a_short_equivalence_proof/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/the_lattice_geometry_of_neural_network_quantization_--_a_short_equivalence_proof/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Lattice Geometry of Neural Network Quantization -- A Short Equivalence Proof of GPTQ and Babai's Algorithm
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.01077](https://arxiv.org/abs/2508.01077)  
 **Code**: Unpublished  
 **Area**: Model Compression / Quantization  
-**Keywords**: GPTQ, Babai's Algorithm, Lattice Theory, CVP, Quantization, Equivalence Proof
+**Keywords**: GPTQ, Babai's Algorithm, Lattice Theory, CVP, Quantization, Equivalence Proof  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/the_lattice_geometry_of_neural_network_quantization_--_a_short_equivalence_proof/](https://en.papernotes.org/ICLR2026/model_compression/the_lattice_geometry_of_neural_network_quantization_--_a_short_equivalence_proof/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: def7580c2bef7473
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/hypothetical_documents_or_knowledge_leakage_rethinking_llm-based_query_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/hypothetical_documents_or_knowledge_leakage_rethinking_llm-based_query_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hypothetical Documents or Knowledge Leakage? Rethinking LLM-based Query Expansion
 
 **Conference**: ACL2025  
 **arXiv**: [2504.14175](https://arxiv.org/abs/2504.14175)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval  
-**Keywords**: Query Expansion, Knowledge Leakage, Fact Verification, HyDE, Query2doc, Zero-Shot Retrieval
+**Keywords**: Query Expansion, Knowledge Leakage, Fact Verification, HyDE, Query2doc, Zero-Shot Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/hypothetical_documents_or_knowledge_leakage_rethinking_llm-based_query_expansion/](https://en.papernotes.org/ACL2025/information_retrieval/hypothetical_documents_or_knowledge_leakage_rethinking_llm-based_query_expansion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a44369d69e4695b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vitrix-clipin_enhancing_fine-grained_visual_understanding_in_clip_via_instructio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vitrix-clipin_enhancing_fine-grained_visual_understanding_in_clip_via_instructio/) for clean math rendering, diagrams, and cross-venue search.
+
 # VITRIX-CLIPIN: Enhancing Fine-Grained Visual Understanding in CLIP via Instruction Editing Data and Long Captions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.02329](https://arxiv.org/abs/2508.02329)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: CLIP, fine-grained visual understanding, instruction editing data, hard negatives, long captions
+**Keywords**: CLIP, fine-grained visual understanding, instruction editing data, hard negatives, long captions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vitrix-clipin_enhancing_fine-grained_visual_understanding_in_clip_via_instructio/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/vitrix-clipin_enhancing_fine-grained_visual_understanding_in_clip_via_instructio/)  
 
 ## TL;DR
 

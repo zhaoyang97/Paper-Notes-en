@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bef877c7e164b84c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-Aware Dynamic Gaussian Splatting
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bef877c7e164b84c
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Dynamic Gaussian Splatting, 4D Reconstruction, Motion Blur, Frequency-Aware, Deformation Field, Fourier Embedding  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/)  
 
 ## TL;DR
 This paper reveals the root cause of motion blur in dynamic 3DGS from a frequency perspective—"high-frequency rendering details" and "high-frequency motion" compete for expressive power on fixed Gaussian kernels. It proposes the Frequency-Differentiated Gaussian Kernel (FDGK) and Fourier Deformation Network (FDN) to decouple detail expression from motion modeling, significantly reducing blur and achieving a new SOTA on synthetic and real 4D benchmarks.

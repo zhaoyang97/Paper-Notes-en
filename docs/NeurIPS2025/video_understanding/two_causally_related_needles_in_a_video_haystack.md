@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92e422d2c1a1ae45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/two_causally_related_needles_in_a_video_haystack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/two_causally_related_needles_in_a_video_haystack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two Causally Related Needles in a Video Haystack
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19853](https://arxiv.org/abs/2505.19853)  
 **Code**: [Project Page](https://limiaoyu.github.io/Causal2Needles)  
 **Area**: Video Understanding / Causal Reasoning
-**Keywords**: Long video understanding, causal reasoning, needle-in-a-haystack, video-language models, benchmark
+**Keywords**: Long video understanding, causal reasoning, needle-in-a-haystack, video-language models, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/two_causally_related_needles_in_a_video_haystack/](https://en.papernotes.org/NeurIPS2025/video_understanding/two_causally_related_needles_in_a_video_haystack/)  
 
 ## TL;DR
 

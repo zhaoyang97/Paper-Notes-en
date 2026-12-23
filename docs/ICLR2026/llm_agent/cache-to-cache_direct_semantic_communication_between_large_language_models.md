@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30764d7dd308640d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/cache-to-cache_direct_semantic_communication_between_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/cache-to-cache_direct_semantic_communication_between_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cache-to-Cache: Direct Semantic Communication Between Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LeatkxrBCi](https://openreview.net/forum?id=LeatkxrBCi)  
 **Code**: https://github.com/thu-nics/C2C  
 **Area**: LLM Agent  
-**Keywords**: Multi-LLM systems, KV-Cache fusion, semantic communication, model collaboration, inference acceleration
+**Keywords**: Multi-LLM systems, KV-Cache fusion, semantic communication, model collaboration, inference acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/cache-to-cache_direct_semantic_communication_between_large_language_models/](https://en.papernotes.org/ICLR2026/llm_agent/cache-to-cache_direct_semantic_communication_between_large_language_models/)  
 
 ## TL;DR
 Instead of collaborating through natural language "conversations," multiple large language models use a lightweight neural network to directly project and fuse the KV-Cache of a Sharer model into a Receiver model. This bypasses token-by-token text generation, preserving deep semantics that text might lose, while reducing average latency by 2.5× and improving accuracy by approximately 3–5% compared to pure text-based collaboration.

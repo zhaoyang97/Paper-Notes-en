@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9c4759639d0e8d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Rotation-Invariant 3D Learning with Global Pose Awareness and Attention Mechanisms
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.08833](https://arxiv.org/abs/2511.08833)  
 **Code**: [GitHub](https://github.com/jiaxunguo/EnRI-GAM)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Rotation Invariance, Point Cloud Classification, Part Segmentation, Attention Mechanism, Global Pose Awareness
+**Keywords**: Rotation Invariance, Point Cloud Classification, Part Segmentation, Attention Mechanism, Global Pose Awareness  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/](https://en.papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/)  
 
 ## TL;DR
 This paper proposes the Shadow-informed Pose Feature (SiPF) and the RIAttnConv operator, which enhance the global pose awareness of local rotation-invariant features by introducing global "shadow" reference points learned via Bingham distribution. This addresses the "Wing-tip Feature Collapse" issue where symmetric structures (such as left and right wings of an airplane) cannot be distinguished, achieving SOTA results on ModelNet40 classification and ShapeNetPart segmentation.

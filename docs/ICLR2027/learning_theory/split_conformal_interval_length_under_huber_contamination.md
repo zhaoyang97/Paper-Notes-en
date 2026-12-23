@@ -15,13 +15,17 @@ content_hash: fd7d5b7b742ccd21
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Split Conformal Interval Length under Huber Contamination
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.15458](https://arxiv.org/abs/2610.15458)  
 **OpenReview**: [https://openreview.net/forum?id=CZAYiyPA34](https://openreview.net/forum?id=CZAYiyPA34)  
 **Area**: Learning Theory  
-**Keywords**: split conformal prediction, Huber contamination, prediction interval length, minimax lower bound, robust uncertainty quantification
+**Keywords**: split conformal prediction, Huber contamination, prediction interval length, minimax lower bound, robust uncertainty quantification  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/](https://en.papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/)  
 
 ## TL;DR
 This paper derives distribution-uniform finite-sample upper bounds and matching minimax lower bounds for the interval-length deviation of split conformal prediction (SCP) from its clean population oracle under joint training and calibration Huber contamination, characterizes the exact worst-case calibration breakdown at $\delta_2 = \alpha$, and extends the guarantees to CQR and adaptive residual scores.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: daf80b2bc7c283e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expressive Score-Based Priors for Distribution Matching with Geometry-Preserving Regularization
 
 **Conference**: ICML2025  
 **arXiv**: [2506.14607](https://arxiv.org/abs/2506.14607)  
 **Code**: [inouye-lab/SAUB](https://github.com/inouye-lab/SAUB)  
 **Area**: Generative Models / Distribution Matching  
-**Keywords**: Distribution Matching, Score-based Prior, VAE, Gromov-Wasserstein, Geometry-Preserving Regularization, CLIP Semantic Space
+**Keywords**: Distribution Matching, Score-based Prior, VAE, Gromov-Wasserstein, Geometry-Preserving Regularization, CLIP Semantic Space  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/](https://en.papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/)  
 
 ## TL;DR
 

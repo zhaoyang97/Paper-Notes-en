@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 80d5a98f51e53dbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prediction with Expert Advice under Local Differential Privacy
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B9H2705C7c](https://openreview.net/forum?id=B9H2705C7c)  
 **Code**: https://github.com/ben-jacobsen/dp-online-learning  
 **Area**: Online Learning / Learning Theory / Differential Privacy  
-**Keywords**: Prediction with expert advice, local differential privacy, random walk, privacy amplification, dynamic environments
+**Keywords**: Prediction with expert advice, local differential privacy, random walk, privacy amplification, dynamic environments  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/](https://en.papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/)  
 
 ## TL;DR
 This paper investigates the online learning problem of "Prediction with Expert Advice" under Local Differential Privacy (LDP) constraints. It first notes that the classic random walk algorithm RW-FTPL naturally satisfies LDP. Building on this, it introduces two improvements: RW-AdaBatch, which utilizes the "few switches" property for adaptive batching to achieve privacy amplification with minimal utility loss when data is "simple"; and RW-Meta, which uses a shared-noise mechanism to privately select from a set of data-dependent learning experts at zero additional privacy cost. RW-Meta outperforms classic baselines and SOTA centralized DP algorithms by 1.5–3 times on real COVID-19 hospital data.

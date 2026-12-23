@@ -14,13 +14,17 @@ content_hash: 13855e6831944d7a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Future-KL Regularized GRPO: Process-Level Credit Assignment from $f$-Divergence Regularization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2601.10201](https://arxiv.org/abs/2601.10201)  
 **OpenReview**: [https://openreview.net/forum?id=Q5xY8DQkzw](https://openreview.net/forum?id=Q5xY8DQkzw)  
 **Area**: LLM Reasoning  
-**Keywords**: GRPO, KL regularization, process-level credit assignment, $f$-divergence, RL reasoning
+**Keywords**: GRPO, KL regularization, process-level credit assignment, $f$-divergence, RL reasoning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/](https://en.papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/)  
 
 ## TL;DR
 Starting from the on-policy autoregressive trajectory objective, this paper derives the exact policy gradient for GRPO's non-linear group-normalized utility with token-wise $f$-divergence regularization and proposes FRPO—which adds a decoupled future-KL return-to-go after advantage construction—raising Qwen3-30B-A3B-Base pass@16 to 96.07% on MATH500 and 45.23% on AIME25 (up to nearly +18 percentage points over the strongest baseline).

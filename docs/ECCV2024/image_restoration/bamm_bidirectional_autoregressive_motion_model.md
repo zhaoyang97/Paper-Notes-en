@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea2a3b375a8fc093
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAMM: Bidirectional Autoregressive Motion Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.19435](https://arxiv.org/abs/2403.19435)  
 **Code**: [https://exitudio.github.io/BAMM-page](https://exitudio.github.io/BAMM-page)  
 **Area**: Image Inpainting / Human Motion Generation  
-**Keywords**: Text-to-Motion Generation, Bidirectional Autoregressive, Masked Self-Attention, Motion Editing, VQ-VAE
+**Keywords**: Text-to-Motion Generation, Bidirectional Autoregressive, Masked Self-Attention, Motion Editing, VQ-VAE  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/](https://en.papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)  
 
 ## TL;DR
 

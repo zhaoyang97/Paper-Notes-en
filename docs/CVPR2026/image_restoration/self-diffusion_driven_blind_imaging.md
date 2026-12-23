@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 360adfe8e75d848a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/self-diffusion_driven_blind_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/self-diffusion_driven_blind_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Diffusion Driven Blind Imaging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Self-Diffusion_Driven_Blind_Imaging_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Blind Deblurring  
-**Keywords**: Blind Deconvolution, Self-Diffusion, PSF Estimation, Zero-shot, Optical Aberrations
+**Keywords**: Blind Deconvolution, Self-Diffusion, PSF Estimation, Zero-shot, Optical Aberrations  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/self-diffusion_driven_blind_imaging/](https://en.papernotes.org/CVPR2026/image_restoration/self-diffusion_driven_blind_imaging/)  
 
 ## TL;DR
 DeblurSDI extends "self-diffusion" (a reverse problem solver requiring no pretraining) from non-blind scenarios with known degradation operators to blind scenarios. Using two randomly initialized networks without pretraining, it **simultaneously** reconstructs the sharp image and the Point Spread Function (PSF) during a reverse diffusion process starting from pure noise. The noise scheduling naturally stabilizes the joint optimization, which is typically prone to collapse, significantly outperforming existing blind deblurring methods on optical aberrations and motion blur.

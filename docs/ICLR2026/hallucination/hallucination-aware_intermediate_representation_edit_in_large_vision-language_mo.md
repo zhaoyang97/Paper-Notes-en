@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 558f887eee62bd22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucination-aware Intermediate Representation Edit in Large Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 558f887eee62bd22
 **Code**: [https://github.com/ASGO-MM/HIRE](https://github.com/ASGO-MM/HIRE)  
 **Area**: Multimodal Hallucination Mitigation / LVLM  
 **Keywords**: LVLM Hallucination, Representation Editing, Contrastive Learning, DPO, Controllable Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/](https://en.papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/)  
 
 ## TL;DR
 HIRE does not perform retraining or double forward passes. Instead, it executes "in-place editing" of intermediate representations in LVLMs. Using a dual encoder, it disentangles hallucination components from semantics and shifts them along a "de-hallucination direction." A lightweight Router is employed to intervene only on high-risk tokens. HIRE achieves SOTA results across three benchmarks with inference overhead close to the original model, while also supporting controllable generation to amplify hallucinations via a single hyperparameter.

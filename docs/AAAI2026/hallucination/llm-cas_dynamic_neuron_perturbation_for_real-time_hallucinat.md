@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42f19a42ef81b37c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-CAS: Dynamic Neuron Perturbation for Real-Time Hallucination Correction
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.18623](https://arxiv.org/abs/2512.18623)  
 **Code**: Coming soon  
 **Area**: Hallucination Detection
-**Keywords**: Dynamic neuron perturbation, hierarchical reinforcement learning, inference-time intervention, causal tracing, adaptive masking
+**Keywords**: Dynamic neuron perturbation, hierarchical reinforcement learning, inference-time intervention, causal tracing, adaptive masking  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/](https://en.papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/)  
 
 ## TL;DR
 LLM-CAS is the first work to formulate real-time LLM hallucination correction as a hierarchical reinforcement learning (HRL) problem. It trains an RL agent to dynamically select optimal neuron perturbation strategies at inference time — the high-level policy selects a functional network category, while the low-level policy selects perturbation type and magnitude. Combined with adaptive masking and causal tracing for precise neuron localization, LLM-CAS achieves a 10.98% improvement on StoryCloze, outperforming static and dynamic baselines such as ITI, CAA, and SADI.

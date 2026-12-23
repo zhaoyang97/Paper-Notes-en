@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55a9217a3aa9cdc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/hier-cos_making_deep_features_hierarchy-aware_via_composition_of_orthogonal_subs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/hier-cos_making_deep_features_hierarchy-aware_via_composition_of_orthogonal_subs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hier-COS: Making Deep Features Hierarchy-aware via Composition of Orthogonal Subspaces
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.07853](https://arxiv.org/abs/2503.07853)  
 **Code**: [Project Page](https://sites.google.com/iiitd.ac.in/hier-cos)  
 **Area**: Self-supervised  
-**Keywords**: Hierarchical classification, orthogonal subspaces, hierarchy-aware features, evaluation metrics, label hierarchy
+**Keywords**: Hierarchical classification, orthogonal subspaces, hierarchy-aware features, evaluation metrics, label hierarchy  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/hier-cos_making_deep_features_hierarchy-aware_via_composition_of_orthogonal_subs/](https://en.papernotes.org/CVPR2026/self_supervised/hier-cos_making_deep_features_hierarchy-aware_via_composition_of_orthogonal_subs/)  
 
 ## TL;DR
 Ours proposes the Hier-COS framework, which constructs a theoretically guaranteed hierarchy-aware vector space (HAVS) by assigning orthogonal basis vectors to each node in a hierarchy tree. This work unifies "hierarchy-aware fine-grained classification" and "hierarchical multi-level classification" for the first time while introducing a new evaluation metric, HOPS, consistently outperforming Prev. SOTA across four datasets.

@@ -14,13 +14,17 @@ content_hash: a68d1ee7bcaedc2f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Attractor GNNs: Set-Valued Expressivity Beyond Unique Equilibria
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35274](https://arxiv.org/abs/2609.35274)  
 **OpenReview**: [https://openreview.net/forum?id=qbVaigPfEP](https://openreview.net/forum?id=qbVaigPfEP)  
 **Area**: Graph Learning  
-**Keywords**: Graph Neural Networks, Multi-Attractor Dynamics, Set-Valued Expressivity, Permutation Equivariance, Implicit GNNs
+**Keywords**: Graph Neural Networks, Multi-Attractor Dynamics, Set-Valued Expressivity, Permutation Equivariance, Implicit GNNs  
+**Web**: [https://en.papernotes.org/ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria/](https://en.papernotes.org/ICLR2027/graph_learning/multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria/)  
 
 ## TL;DR
 This paper proves that a single weight-tied recurrent message-passing GNN (MP-GNN) can represent permutation-equivariant set-valued solution maps through its multi-attractor landscape, shows that globally contractive unique-equilibrium GNNs miss all valid solutions with positive probability, and demonstrates label-free energy/residual training across Ising ground states, protein graph module detection, and chemical reaction network multistationarity.

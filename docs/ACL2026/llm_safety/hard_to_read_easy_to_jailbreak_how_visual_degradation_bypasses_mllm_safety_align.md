@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8682528619774c54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hard to Read, Easy to Jailbreak: How Visual Degradation Bypasses MLLM Safety Alignment
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.07250](https://arxiv.org/abs/2605.07250)  
 **Code**: https://github.com/Westlake-AGI-Lab/ACZ-Jailbreak  
 **Area**: Multimodal VLM / Safety Alignment / Jailbreak Attack & Defense  
-**Keywords**: Attack Comfort Zone, Cognitive Overload, Safety Feature Delay, Structured Offloading, Visual Text Compression
+**Keywords**: Attack Comfort Zone, Cognitive Overload, Safety Feature Delay, Structured Offloading, Visual Text Compression  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/](https://en.papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/)  
 
 ## TL;DR
 This paper reveals a safety blind spot in MLLMs under the "visual text compression" paradigm. When rendered image DPI falls within the Attack Comfort Zone (ACZ) of 45–150, model OCR remains accurate while safety alignment collapses (ASR surges from 0% to 70%+). This occurs because shallow computational resources are exhausted by "character recognition," causing harmful semantics to emerge only in deeper layers and bypassing shallow guardrails. Using prompt-level Structured Cognitive Offloading (transcribe → audit → answer) can reduce ASR back to near-baseline levels.

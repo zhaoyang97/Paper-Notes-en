@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa27c3709ad1de69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-Delta: Beyond Key–Value Associative State Evolution
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08804](https://arxiv.org/abs/2606.08804)  
 **Code**: https://github.com/psmiz/Q-Delta  
 **Area**: LLM Efficiency · Linear Attention / State Space Models  
-**Keywords**: Linear attention, delta rule, query-conditioned feedback, state evolution, long-context retrieval
+**Keywords**: Linear attention, delta rule, query-conditioned feedback, state evolution, long-context retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/](https://en.papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/)  
 
 ## TL;DR
 This paper challenges the implicit assumption in linear attention that "queries are only responsible for read-out and do not participate in state evolution." It demonstrates that query read-out $\hat{o}_t=S_{t-1}q_t$ itself constitutes a structured value prediction (complementary to key retrieval). Based on this, it proposes **Q-Delta**, which injects the hybrid prediction errors of both keys and queries into the delta rule state update. While maintaining linear time complexity and chunkwise parallel efficiency, Q-Delta consistently outperforms strong baselines such as DeltaNet and GatedDeltaNet in language modeling and long-context retrieval (S-NIAH average 90.0% vs. GatedDeltaNet 83.5%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22cb79bf8913db97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphKeeper: Graph Domain-Incremental Learning via Knowledge Disentanglement and Preservation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00097](https://arxiv.org/abs/2511.00097)  
 **Code**: [GitHub](https://github.com/RingBDStack/GraphKeeper)  
 **Area**: Social Computing
-**Keywords**: Graph Incremental Learning, Domain-Incremental Learning, LoRA, Knowledge Disentanglement, Catastrophic Forgetting
+**Keywords**: Graph Incremental Learning, Domain-Incremental Learning, LoRA, Knowledge Disentanglement, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_/](https://en.papernotes.org/NeurIPS2025/social_computing/graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_/)  
 
 ## TL;DR
 

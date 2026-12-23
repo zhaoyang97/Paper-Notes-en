@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: dbd3f1cd656b8954
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedLesionVQA: A Multimodal Benchmark Emulating Clinical Visual Diagnosis for Body Surface Health
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: dbd3f1cd656b8954
 **Code**: [https://github.com/bytedance/MedLesionVQA](https://github.com/bytedance/MedLesionVQA)  
 **Area**: Medical Imaging / Multimodal Evaluation Benchmark  
 **Keywords**: Body Surface Health, Visual Diagnosis, Medical MLLM, VQA Benchmark, Skin Lesions, Clinical Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/](https://en.papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/)  
 
 ## TL;DR
 MedLesionVQA, developed by the ByteDance Xiaohe team in collaboration with Peking Union Medical College Hospital (Tsinghua Changgung Hospital), is the first multimodal benchmark for body surface health aligned with the "step-by-step visual diagnosis workflow" of physicians. It comprises 12K unreleased real-world hospital patient images and 19K expert-reviewed QAs, covering 94 lesion types, 110 body parts, and 96 diseases. Evaluations of 20+ mainstream MLLMs show a top accuracy of only 56.2%, significantly lower than junior doctors (61.4%) and senior experts (73.2%).

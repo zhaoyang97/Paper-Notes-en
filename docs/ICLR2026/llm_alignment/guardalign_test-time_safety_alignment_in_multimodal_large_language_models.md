@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27faadffc677115c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.24027](https://arxiv.org/abs/2602.24027)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: LVLM Safety, Optimal Transport (OT), Attention Calibration, Test-time Defense, Visual Safety Detection
+**Keywords**: LVLM Safety, Optimal Transport (OT), Attention Calibration, Test-time Defense, Visual Safety Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/](https://en.papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/)  
 
 ## TL;DR
 This paper proposes GuardAlign, a training-free inference-time safety defense framework for Large Vision-Language Models (LVLMs). It utilizes Optimal Transport (OT) to precisely detect and mask unsafe regions in images and applies cross-modal attention calibration to prevent the influence of safety prefixes from decaying. GuardAlign reduces the unsafe response rate by up to 39% across six LVLMs while maintaining or even enhancing general capabilities.

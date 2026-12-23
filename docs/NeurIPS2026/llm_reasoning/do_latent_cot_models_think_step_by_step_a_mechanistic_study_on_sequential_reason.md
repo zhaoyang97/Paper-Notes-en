@@ -16,13 +16,17 @@ tags:
 - Information Bottleneck
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Latent-CoT Models Think Step-by-Step? A Mechanistic Study on Sequential Reasoning Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.00449](https://arxiv.org/abs/2602.00449)  
 **OpenReview**: [https://openreview.net/forum?id=LAS8pm4WJ6](https://openreview.net/forum?id=LAS8pm4WJ6)  
 **Area**: Reasoning  
-**Keywords**: Latent Chain-of-Thought, Mechanistic Interpretability, Sequential Reasoning, Task Compressibility, Information Bottleneck
+**Keywords**: Latent Chain-of-Thought, Mechanistic Interpretability, Sequential Reasoning, Task Compressibility, Information Bottleneck  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/)  
 
 ## TL;DR
 Through mechanistic interpretability of continuous-thought teacher-student distillation (CODI) on strictly sequential polynomial tasks, this paper reveals a dual-route late-fusion architecture on short horizons that degrades into a late-bottleneck shortcut on long horizons and completely collapses under algebraically incompressible prime-modulus regimes.

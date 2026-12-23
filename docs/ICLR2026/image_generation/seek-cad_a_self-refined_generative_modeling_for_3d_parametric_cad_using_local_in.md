@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 03c26eae3cd6137e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/seek-cad_a_self-refined_generative_modeling_for_3d_parametric_cad_using_local_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/seek-cad_a_self-refined_generative_modeling_for_3d_parametric_cad_using_local_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.17702](https://arxiv.org/abs/2505.17702)  
 **Code**: [https://github.com/Sunny-Hack/Seek-CAD](https://github.com/Sunny-Hack/Seek-CAD)  
 **Area**: CAD Generation / LLM Inference  
-**Keywords**: CAD Parametric Modeling, DeepSeek-R1, Training-free, Chain-of-Thought, Self-refinement, SSR Design Paradigm
+**Keywords**: CAD Parametric Modeling, DeepSeek-R1, Training-free, Chain-of-Thought, Self-refinement, SSR Design Paradigm  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/seek-cad_a_self-refined_generative_modeling_for_3d_parametric_cad_using_local_in/](https://en.papernotes.org/ICLR2026/image_generation/seek-cad_a_self-refined_generative_modeling_for_3d_parametric_cad_using_local_in/)  
 
 ## TL;DR
 

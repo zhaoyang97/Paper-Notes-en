@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 453265fe97fa7f2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11743](https://arxiv.org/abs/2602.11743)  
 **Code**: [https://github.com/Jinx630/ADTE](https://github.com/Jinx630/ADTE)  
 **Area**: Social Computing  
-**Keywords**: Test-time adaptation, Tsallis entropy, CLIP, debiasing, uncertainty estimation
+**Keywords**: Test-time adaptation, Tsallis entropy, CLIP, debiasing, uncertainty estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/](https://en.papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/)  
 
 ## TL;DR
 This paper proposes introducing Tsallis entropy (a generalized form of Shannon entropy) into Test-Time Adaptation (TTA) for VLMs, further developing it into Adaptive Debiasing Tsallis Entropy (ADTE). By customizing the debiasing parameter $q^l$ for each category, ADTE selects more reliable high-confidence views than Shannon entropy without distribution-specific hyperparameters. It outperforms SOTA on ImageNet, its five variants, and ten cross-domain benchmarks.

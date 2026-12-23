@@ -14,6 +14,9 @@ content_hash: f8bf3b127affd971
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Langevin Flow Maps: Efficient Molecular Dynamics and Transition Path Sampling
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=x3Cf7xNaiQ](https://openreview.net/forum?id=x3Cf7xNaiQ)  
 **Code**: [https://github.com/sammccallum/lfm](https://github.com/sammccallum/lfm)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Langevin Flow Maps, Molecular Dynamics, Transition Path Sampling, Stochastic Differential Equations, Machine-Learned Force Fields
+**Keywords**: Langevin Flow Maps, Molecular Dynamics, Transition Path Sampling, Stochastic Differential Equations, Machine-Learned Force Fields  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/](https://en.papernotes.org/ICLR2027/physics/langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling/)  
 
 ## TL;DR
 This paper introduces Langevin Flow Maps (LFMs), a trajectory-free framework that extends machine-learned force fields to directly learn the pathwise stochastic solution map of Langevin dynamics, enabling ~10 fs large-timestep molecular dynamics an order of magnitude faster than standard MLFFs while accurately recovering equilibrium distributions and transferable transition pathways.

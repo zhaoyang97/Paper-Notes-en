@@ -11,12 +11,17 @@ tags:
   - Kronecker Product
 content_hash: d7324d454b029bc5
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter/) for clean math rendering, diagrams, and cross-venue search.
+
 # HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.10249](https://arxiv.org/abs/2612.10249)  
 **Area**: Model Compression  
 **Keywords**: parameter-efficient fine-tuning, effective rank, Kronecker product, orthogonal bases  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter/](https://en.papernotes.org/AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter/)  
 
 ## TL;DR
 

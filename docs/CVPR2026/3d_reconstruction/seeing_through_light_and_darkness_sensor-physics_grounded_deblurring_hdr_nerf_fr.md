@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fe3c1b326a12cb5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing through Light and Darkness: Sensor-Physics Grounded Deblurring HDR NeRF from Single-Exposure Images and Events
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fe3c1b326a12cb5f
 **Code**: https://github.com/iCVTEAM/See-NeRF  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: NeRF, High Dynamic Range, Deblurring New View Synthesis, Event Camera, Camera Response Function  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/](https://en.papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/)  
 
 ## TL;DR
 To address the mismatch between sensor output and physical radiance when reconstructing clear High Dynamic Range (HDR) 3D representations from "single-exposure blurry Low Dynamic Range (LDR) images + event streams," this paper proposes See-NeRF. It directly represents the scene's true HDR radiance using NeRF and explicitly models the "physical radiance → sensor measurement" process through a pixel-level RGB CRF model and a latency-aware, photometrically calibrated event CRF model. The three components are jointly optimized to achieve SOTA deblurring and HDR new-view synthesis results under extreme lighting conditions.

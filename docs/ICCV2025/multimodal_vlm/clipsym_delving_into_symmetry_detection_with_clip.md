@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fb61fbd395a92fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/clipsym_delving_into_symmetry_detection_with_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/clipsym_delving_into_symmetry_detection_with_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIPSym: Delving into Symmetry Detection with CLIP
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.14197](https://arxiv.org/abs/2508.14197)  
 **Code**: [https://github.com/timyoung2333/CLIPSym](https://github.com/timyoung2333/CLIPSym)  
 **Area**: Multimodal VLM
-**Keywords**: Symmetry Detection, CLIP, Rotation Equivariance, Semantics-Aware Prompt Grouping, G-Convolution
+**Keywords**: Symmetry Detection, CLIP, Rotation Equivariance, Semantics-Aware Prompt Grouping, G-Convolution  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/clipsym_delving_into_symmetry_detection_with_clip/](https://en.papernotes.org/ICCV2025/multimodal_vlm/clipsym_delving_into_symmetry_detection_with_clip/)  
 
 ## TL;DR
 

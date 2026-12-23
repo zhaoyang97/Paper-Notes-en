@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8fc66cd1fff9c2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # AICA-Bench: Holistically Examining the Capabilities of VLMs in Affective Image Content Analysis
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05900](https://arxiv.org/abs/2604.05900)  
 **Code**: None  
 **Area**: Multimodal VLM / Affective Computing  
-**Keywords**: Affective Analysis, Vision-Language Models, Benchmarking, Affective Reasoning, Prompt Engineering
+**Keywords**: Affective Analysis, Vision-Language Models, Benchmarking, Affective Reasoning, Prompt Engineering  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/](https://en.papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/)  
 
 ## TL;DR
 This paper proposes AICA-Bench, a comprehensive benchmark covering three dimensions: Emotion Understanding (EU), Emotion Reasoning (ER), and Emotion-Guided Content Generation (EGCG). Evaluating 23 VLMs reveals two systematic flaws: intensity calibration failure and shallow descriptions. A training-free framework, GAT Prompting, is introduced to mitigate these issues.

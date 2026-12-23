@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe66eb3be89e6971
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVL: Spike-based Vision-Language Pretraining for Efficient 3D Open-World Understanding
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2505.17674](https://arxiv.org/abs/2505.17674)  
 **Code**: Available (Noted in the paper as "Code is available at SVL")  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Spiking Neural Networks, 3D Open-World Understanding, Vision-Language Pre-training, Tri-modal Alignment, Neuromorphic Hardware
+**Keywords**: Spiking Neural Networks, 3D Open-World Understanding, Vision-Language Pre-training, Tri-modal Alignment, Neuromorphic Hardware  
+**Web**: [https://en.papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/](https://en.papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/)  
 
 ## TL;DR
 SVL injects open-world understanding into Spiking Neural Networks (SNNs) via "3D-Image-Text" tri-modal contrastive pre-training. By "reparameterizing" the text encoder into a set of classification weights, the inference stage becomes entirely free of the text tower, remaining purely spike-driven. It achieves 85.4% zero-shot classification on ModelNet40 while consuming only 0.5%–11% of the energy of equivalent ANN methods.

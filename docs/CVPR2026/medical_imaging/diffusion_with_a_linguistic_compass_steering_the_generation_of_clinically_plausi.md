@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a8c3bbf25f82dc29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion with a Linguistic Compass: Steering the Generation of Clinically Plausible Future sMRI Representations for Early MCI Conversion Prediction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a8c3bbf25f82dc29
 **Code**: None (Not publicly available)  
 **Area**: Medical Imaging / Diffusion Models  
 **Keywords**: MCI Conversion Prediction, Longitudinal sMRI Generation, Diffusion Models, LLM Clinical Plausibility, Autoregressive Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/)  
 
 ## TL;DR
 MCI-Diff utilizes a baseline sMRI to "reconstruct" longitudinal imaging features for the future 6–36 months. It trains a diffusion model via multi-task sequence reconstruction to address irregular follow-up intervals and employs a fine-tuned LLM as a "linguistic compass" to score candidate features based on clinical biomarkers. This steers autoregressive generation toward clinically plausible trajectories, improving early MCI conversion prediction accuracy by 5–12% while maintaining immediacy.

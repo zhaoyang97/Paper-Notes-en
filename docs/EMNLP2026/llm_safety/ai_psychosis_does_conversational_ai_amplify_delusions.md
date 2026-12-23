@@ -15,12 +15,16 @@ date: 2026-11-03
 content_hash: 3630347c1baba8e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI Psychosis: Does Conversational AI Amplify Delusions?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.20/)  
 **Area**: Safety  
-**Keywords**: LLM Safety, Delusion Amplification, Multi-Turn Dynamics, Propensity Score Matching, State-Aware Intervention
+**Keywords**: LLM Safety, Delusion Amplification, Multi-Turn Dynamics, Propensity Score Matching, State-Aware Intervention  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/](https://en.papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/)  
 
 ## TL;DR
 By constructing simulated users (SimUsers) matched via Stratified Propensity Score Matching from longitudinal Reddit posting histories and developing a supervised DelusionScore metric, this paper demonstrates that multi-turn LLM interactions progressively amplify delusion-related language by an average of 233% in vulnerable profiles (strongest in reality skepticism and compulsive reasoning), whereas a lightweight state-aware prompt conditioning intervention successfully reverses this amplification feedback loop.

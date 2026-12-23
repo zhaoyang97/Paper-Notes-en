@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b5f2f96c95bda32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/direction-aware_3d_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/direction-aware_3d_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direction-aware 3D Large Multimodal Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Direction-aware_3D_Large_Multimodal_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/liuQuan98/PoseAlign3D  
 **Area**: 3D Large Models / Multimodal VLM  
-**Keywords**: 3D LMM, ego pose, direction-aware, point cloud alignment, ScanNet
+**Keywords**: 3D LMM, ego pose, direction-aware, point cloud alignment, ScanNet  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/direction-aware_3d_large_multimodal_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/direction-aware_3d_large_multimodal_models/)  
 
 ## TL;DR
 Addressing the pain point where existing 3D point cloud benchmarks ask "left/right/front/back" questions without providing the ego pose—making directional problems inherently ill-posed—this paper introduces PoseRecover to automatically retrieve camera poses from RGB-D video extrinsics for each question. It then uses PoseAlign to transform and align the point cloud directly into that pose coordinate system for off-the-shelf 3D LMMs. Through instruction tuning alone, it achieves a relative improvement of 30% in ScanRefer mIoU and an 11.7% increase in LLM-as-judge accuracy for Scan2Cap.

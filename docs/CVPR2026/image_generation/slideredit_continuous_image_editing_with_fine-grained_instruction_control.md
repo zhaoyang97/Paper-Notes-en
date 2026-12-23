@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa6d1e932bb85c99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zarei_SliderEdit_Continuous_Image_Editing_with_Fine_Grained_Instruction_Control_CVPR_2026_paper.html)  
 **Code**: None (Project Page: https://armanzarei.github.io/SliderEdit)  
 **Area**: Image Generation / Instruction-based Image Editing  
-**Keywords**: Instruction-based Image Editing, Continuous Control, LoRA, Prompt Steering, MMDiT
+**Keywords**: Instruction-based Image Editing, Continuous Control, LoRA, Prompt Steering, MMDiT  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/](https://en.papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/)  
 
 ## TL;DR
 SliderEdit introduces "sliders" for each sub-instruction in instruction-based image editing models (e.g., FLUX-Kontext, Qwen-Image-Edit). By utilizing a shared set of Low-Rank Adaptors combined with a partial prompt steering loss, it allows users to continuously and decouply adjust the intensity of each edit—from zero application to exaggerated levels—without requiring separate training for each attribute.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3ee7c0372300f57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/nil_no-data_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/nil_no-data_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # NIL: No-data Imitation Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Albaba_NIL_No-data_Imitation_Learning_CVPR_2026_paper.html)  
 **Code**: https://nil.is.tue.mpg.de (project page, includes videos and code)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Imitation Learning, Video Diffusion Models, Physical Simulation, Zero-data, Motor Skills
+**Keywords**: Imitation Learning, Video Diffusion Models, Physical Simulation, Zero-data, Motor Skills  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/nil_no-data_imitation_learning/](https://en.papernotes.org/CVPR2026/robotics/nil_no-data_imitation_learning/)  
 
 ## TL;DR
 NIL uses a pre-trained video diffusion model to generate a reference video from "a single initial frame + a task description", and then trains an RL policy in a physics simulator to imitate this video—the reward comes entirely from "video embedding similarity + segmentation mask IoU" instead of a discriminator. This allows various robots, such as humanoid/quadruped, to learn whole-body skills like walking, sitting, and hanging on horizontal bars **without collecting any 3D motion capture data**.

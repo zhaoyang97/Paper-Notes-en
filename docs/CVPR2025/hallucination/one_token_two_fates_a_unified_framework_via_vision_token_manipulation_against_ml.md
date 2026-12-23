@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ee4e50648b782363
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Token, Two Fates: A Unified Framework via Vision Token Manipulation Against MLLMs Hallucination
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10360](https://arxiv.org/abs/2603.10360)  
 **Code**: To be confirmed  
 **Area**: Hallucination Detection  
-**Keywords**: MLLM hallucination, vision token, contrastive decoding, training-free, hidden representation calibration, visual attention decay
+**Keywords**: MLLM hallucination, vision token, contrastive decoding, training-free, hidden representation calibration, visual attention decay  
+**Web**: [https://en.papernotes.org/CVPR2025/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/](https://en.papernotes.org/CVPR2025/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9679933f1d18121a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL-RC-DoT: A Block-level RL Agent for Task-Aware Video Compression
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12216](https://arxiv.org/abs/2501.12216)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: Video compression, Reinforcement learning, Task-aware coding, Quantization parameter, Macroblock-level control
+**Keywords**: Video compression, Reinforcement learning, Task-aware coding, Quantization parameter, Macroblock-level control  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/](https://en.papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/)  
 
 ## TL;DR
 Proposes RL-RC-DoT, a reinforcement learning-based macroblock-level quantization parameter (QP) control agent for task-aware video compression. By modeling QP selection as a sequential decision-making problem in RL, the agent learns to allocate more bitrate to task-relevant regions under given bitrate constraints, significantly improving performance on vehicle detection and ROI saliency coding tasks. A key advantage is that it does not require running downstream task models during inference, making it suitable for edge device deployment.

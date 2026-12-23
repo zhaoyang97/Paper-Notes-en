@@ -12,6 +12,9 @@ tags:
 content_hash: 9180f77617dd1df8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/recommender/is_personalized_modality_weighting_actually_personalized_a_controlled_audit_of_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/recommender/is_personalized_modality_weighting_actually_personalized_a_controlled_audit_of_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Personalized Modality Weighting Actually Personalized? A Controlled Audit of Personalization Claims in Multimodal Recommenders
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 9180f77617dd1df8
 **Code**: [https://github.com/ziyi0227/personalized-modality-weighting-audit](https://github.com/ziyi0227/personalized-modality-weighting-audit)  
 **Area**: Recommender Systems  
 **Keywords**: multimodal recommendation, per-user modality weighting, permutation testing, ranking evaluation  
+**Web**: [https://en.papernotes.org/AAAI2027/recommender/is_personalized_modality_weighting_actually_personalized_a_controlled_audit_of_p/](https://en.papernotes.org/AAAI2027/recommender/is_personalized_modality_weighting_actually_personalized_a_controlled_audit_of_p/)  
 
 ## TL;DR
 

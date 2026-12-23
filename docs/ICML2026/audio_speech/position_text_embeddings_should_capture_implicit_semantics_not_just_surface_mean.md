@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79a82d86c258456a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Text Embeddings Should Capture Implicit Semantics, Not Just Surface Meaning
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.08354](https://arxiv.org/abs/2506.08354)  
 **Code**: https://github.com/dukesun99/Implicit-Embeddings  
 **Area**: NLP / Text Embeddings  
-**Keywords**: Text Embeddings, Implicit Semantics, Pragmatics, Stance Detection, MTEB
+**Keywords**: Text Embeddings, Implicit Semantics, Pragmatics, Stance Detection, MTEB  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/](https://en.papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/)  
 
 ## TL;DR
 This is a position paper: the authors argue that current text embedding research focuses excessively on "surface semantics" (morphology / syntax / topical similarity) while systematically ignoring "implicit semantics" such as pragmatics, stance, and social context. Empirical evidence from 7 implicit semantic datasets shows that even SOTA embeddings offer only marginal improvements over Bag-of-Tokens, advocating for implicit semantics as a first-class modeling objective in embedding research.

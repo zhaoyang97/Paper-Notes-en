@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 277b7839c3fba94c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/) for clean math rendering, diagrams, and cross-venue search.
+
 # YESciEval: Robust LLM-as-a-Judge for Scientific Question Answering
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 277b7839c3fba94c
 **Code**: [https://github.com/sciknoworg/YESciEval](https://github.com/sciknoworg/YESciEval)  
 **Area**: LLM Evaluation  
 **Keywords**: LLM-as-a-Judge, Scientific Question Answering Evaluation, Optimism Bias, Adversarial Testing, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/](https://en.papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/)  
 
 ## TL;DR
 This work proposes the YESciEval framework, which combines a nine-dimensional fine-grained evaluation rubric and SFT+RL alignment strategies to mitigate the optimism bias of LLM judges. It builds a robust open-source LLM-as-a-Judge system for scientific question answering without requiring human annotations or closed-source models.

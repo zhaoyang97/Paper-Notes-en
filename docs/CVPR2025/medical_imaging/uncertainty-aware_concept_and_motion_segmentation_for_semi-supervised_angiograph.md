@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 201203a792b11d5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/uncertainty-aware_concept_and_motion_segmentation_for_semi-supervised_angiograph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/uncertainty-aware_concept_and_motion_segmentation_for_semi-supervised_angiograph/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Aware Concept and Motion Segmentation for Semi-Supervised Angiography Videos
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.00881](https://arxiv.org/abs/2603.00881)  
 **Code**: [GitHub](https://github.com/qimingfan10/SMART)  
 **Area**: Medical Imaging  
-**Keywords**: Semi-supervised learning, video segmentation, coronary angiography, SAM3, optical flow, uncertainty
+**Keywords**: Semi-supervised learning, video segmentation, coronary angiography, SAM3, optical flow, uncertainty  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/uncertainty-aware_concept_and_motion_segmentation_for_semi-supervised_angiograph/](https://en.papernotes.org/CVPR2025/medical_imaging/uncertainty-aware_concept_and_motion_segmentation_for_semi-supervised_angiograph/)  
 
 ## TL;DR
 

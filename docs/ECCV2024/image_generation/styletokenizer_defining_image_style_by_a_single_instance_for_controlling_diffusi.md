@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 573e6e3ec293c9bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleTokenizer: Defining Image Style by a Single Instance for Controlling Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.02543](https://arxiv.org/abs/2409.02543)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Style Transfer, Style Token, Diffusion Model Control, Single-Image Style Learning, Content-Style Disentanglement
+**Keywords**: Style Transfer, Style Token, Diffusion Model Control, Single-Image Style Learning, Content-Style Disentanglement  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/](https://en.papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/)  
 
 ## TL;DR
 

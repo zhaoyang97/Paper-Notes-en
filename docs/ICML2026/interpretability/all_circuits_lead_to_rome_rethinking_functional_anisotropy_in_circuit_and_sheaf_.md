@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15047590b29f5106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/) for clean math rendering, diagrams, and cross-venue search.
+
 # All Circuits Lead to Rome: Rethinking Functional Anisotropy in Circuit and Sheaf Discovery for LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12671](https://arxiv.org/abs/2605.12671)  
 **Code**: <https://github.com/TonyXiChen/OASR>  
 **Area**: LLM Interpretability / Mechanistic Interpretability / Circuit & Sheaf Discovery  
-**Keywords**: circuit discovery, sheaf discovery, functional anisotropy, superposition, IOI
+**Keywords**: circuit discovery, sheaf discovery, functional anisotropy, superposition, IOI  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/](https://en.papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/)  
 
 ## TL;DR
 This paper systematically disproves the implicit assumption in mechanistic interpretability—"one LLM capability corresponds to one unique circuit"—using the Overlap-Aware Sheaf Repulsion (OASR) algorithm. It reveals that the same task can be supported by multiple, nearly non-overlapping sheaves (IoU ~4–11%) that satisfy requirements for being faithful, sparse, and complete. The authors propose the "Distributive Dense Circuit Hypothesis" as a theoretical explanation.

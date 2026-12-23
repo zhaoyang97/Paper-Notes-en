@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dc1e2dd5ccd35be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/stop_wasting_your_tokens_towards_efficient_runtime_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/stop_wasting_your_tokens_towards_efficient_runtime_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.26585](https://arxiv.org/abs/2510.26585)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Token Efficiency, Runtime Supervision, Adaptive Filtering, Error Correction
+**Keywords**: Multi-Agent Systems, Token Efficiency, Runtime Supervision, Adaptive Filtering, Error Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/stop_wasting_your_tokens_towards_efficient_runtime_multi-agent_systems/](https://en.papernotes.org/ICLR2026/llm_agent/stop_wasting_your_tokens_towards_efficient_runtime_multi-agent_systems/)  
 
 ## TL;DR
 

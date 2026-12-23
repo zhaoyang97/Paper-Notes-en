@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1275de722fad141c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/momanipvla_transferring_vision-language-action_models_for_general_mobile_manipul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/momanipvla_transferring_vision-language-action_models_for_general_mobile_manipul/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoManipVLA: Transferring Vision-Language-Action Models for General Mobile Manipulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13446](https://arxiv.org/abs/2503.13446)  
 **Code**: Yes (Project Page)  
 **Area**: Robotics / Mobile Manipulation  
-**Keywords**: Vision-Language-Action Models, Mobile Manipulation, Bi-level Trajectory Optimization, VLA Transfer, Reachability
+**Keywords**: Vision-Language-Action Models, Mobile Manipulation, Bi-level Trajectory Optimization, VLA Transfer, Reachability  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/momanipvla_transferring_vision-language-action_models_for_general_mobile_manipul/](https://en.papernotes.org/CVPR2025/robotics/momanipvla_transferring_vision-language-action_models_for_general_mobile_manipul/)  
 
 ## TL;DR
 

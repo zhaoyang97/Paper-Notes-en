@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f799b59b3dca2874
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching an Old LLM Secure Coding: Localized Preference Optimization on Distilled Preferences
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00419](https://arxiv.org/abs/2506.00419)  
 **Code**: [https://github.com/StonyBrookNLP/disco-lpo](https://github.com/StonyBrookNLP/disco-lpo)  
 **Area**: Alignment RLHF  
-**Keywords**: secure code generation, preference optimization, localized alignment, CWE, code security
+**Keywords**: secure code generation, preference optimization, localized alignment, CWE, code security  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/](https://en.papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/)  
 
 ## TL;DR
 Proposes DiSCo (a secure code preference dataset distilled from frontier LLMs, with 10K instances covering 431 CWEs) and LPO (Localized Preference Optimization algorithm, propagating loss only on security-related tokens), reducing security vulnerabilities by 19-40% across four secure coding benchmarks while improving code quality by 3-10%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 002ac8de2d6888ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlearning Isn't Invisible: Detecting Unlearning Traces in LLMs from Model Outputs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bqEnnzfhBZ](https://openreview.net/forum?id=bqEnnzfhBZ)  
 **Code**: https://github.com/OPTML-Group/Unlearn-Trace  
 **Area**: AI Safety / Machine Unlearning / Model Forensics  
-**Keywords**: Machine Unlearning, Unlearning Trace Detection, Activation Fingerprinting, Spectral Analysis, Reverse Engineering
+**Keywords**: Machine Unlearning, Unlearning Trace Detection, Activation Fingerprinting, Spectral Analysis, Reverse Engineering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/](https://en.papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/)  
 
 ## TL;DR
 This paper reveals and formalizes a novel vulnerability—"Unlearning Trace Detection": an LLM processed by machine unlearning (MU) leaves persistent "fingerprints" in its outputs and internal activations. Even when using only prompts unrelated to the forgotten content, a lightweight supervised classifier can determine whether a model has undergone unlearning with 90%+ accuracy, and these traces become more pronounced as the model size increases.

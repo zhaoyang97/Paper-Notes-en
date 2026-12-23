@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 53b3c334b7906f63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.01705](https://arxiv.org/abs/2602.01705)  
 **OpenReview**: [https://openreview.net/forum?id=8QDrmv2Qn9](https://openreview.net/forum?id=8QDrmv2Qn9)  
 **Area**: LLM Reasoning  
-**Keywords**: Latent Diffusion, Reinforcement Learning, Diversity Collapse, Hierarchical Rollout, LLM Reasoning
+**Keywords**: Latent Diffusion, Reinforcement Learning, Diversity Collapse, Hierarchical Rollout, LLM Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/](https://en.papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/)  
 
 ## TL;DR
 LaDi-RL shifts LLM reinforcement learning exploration from discrete token sampling to continuous latent diffusion trajectories with repulsive diversity guidance and hierarchical latent-text rollouts, outperforming token-level GRPO by 9.4% on code generation and 5.7% on math reasoning in pass@1 while surpassing the base model's pass@k upper bound at large $k$.

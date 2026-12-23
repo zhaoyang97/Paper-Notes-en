@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd4bb380064ba560
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeltaQuant: 4-bit Video Diffusion Models with Spatiotemporal Delta Smoothing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DeltaQuant_4-bit_Video_Diffusion_Models_with_Spatiotemporal_Delta_Smoothing_CVPR_2026_paper.html)  
 **Code**: To be confirmed (custom CUDA kernel implemented based on Nunchaku/SVDQuant engine)  
 **Area**: Model Compression / Video Diffusion Quantization  
-**Keywords**: W4A4 Quantization, Video Diffusion, Spatiotemporal Redundancy, Delta Token, Mixed Precision
+**Keywords**: W4A4 Quantization, Video Diffusion, Spatiotemporal Redundancy, Delta Token, Mixed Precision  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/](https://en.papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/)  
 
 ## TL;DR
 DeltaQuant exploits the spatiotemporal activation similarity of neighboring video tokens by partitioning activations into 3D spatiotemporal cubes. Each cube retains a single high-precision (FP8) mean "anchor token" and quantizes the relative "delta tokens" of each token to 4-bit. This achieves W4A4 quantization on the video diffusion model Wan2.2 with almost no loss in visual quality, reducing VRAM by 2.3× and model size by 2.9×. Combined with efficient attention and few-step distillation, it achieves a 111.8× end-to-end acceleration.

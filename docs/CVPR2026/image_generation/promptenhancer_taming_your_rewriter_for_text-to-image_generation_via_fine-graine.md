@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b2e4c7a0b18075f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptEnhancer: Taming Your Rewriter for Text-to-Image Generation via Fine-Grained Reward
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PromptEnhancer_Taming_Your_Rewriter_for_Text-to-Image_Generation_via_Fine_Grained_Reward_CVPR_2026_paper.html)  
 **Code**: Project Page https://hunyuanpromptenhancer.github.io  
 **Area**: Image Generation / Text-to-Image / RL Alignment  
-**Keywords**: Text-to-Image, prompt rewriting, fine-grained reward, GRPO, Chain-of-Thought (CoT)
+**Keywords**: Text-to-Image, prompt rewriting, fine-grained reward, GRPO, Chain-of-Thought (CoT)  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/](https://en.papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/)  
 
 ## TL;DR
 To address the issue where T2I models struggle with complex prompts (attribute binding, negation, and compositional reasoning), this paper proposes PromptEnhancer—a model-agnostic rewriting framework that does not modify T2I weights. It initializes a rewriter using CoT data via SFT and then performs policy alignment using GRPO with AlignEvaluator, a specialized reward model scoring 24 fine-grained keypoints. This allows the rewriter to transform short, vague user prompts into structured, detailed descriptions that any frozen T2I can accurately execute, achieving an average improvement of 5.1 points in text-to-image alignment.

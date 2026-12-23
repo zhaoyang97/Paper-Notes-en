@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7f5d7a2b592ee9a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blind2Sound: Self-Supervised Image Denoising without Residual Noise
 
 **Conference**: ICCV2025
@@ -22,7 +25,8 @@ content_hash: 7f5d7a2b592ee9a9
 **Authors**: Zejin Wang, Jiazheng Liu, Hao Zhai, Hua Han (Institute of Automation, Chinese Academy of Sciences)
 **Code**: Provided in the paper's supplementary material  
 **Area**: Image Restoration
-**Keywords**: Self-supervised denoising, Poisson-Gaussian noise, blind denoising, residual noise elimination, noise awareness
+**Keywords**: Self-supervised denoising, Poisson-Gaussian noise, blind denoising, residual noise elimination, noise awareness  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/](https://en.papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/)  
 
 ## TL;DR
 

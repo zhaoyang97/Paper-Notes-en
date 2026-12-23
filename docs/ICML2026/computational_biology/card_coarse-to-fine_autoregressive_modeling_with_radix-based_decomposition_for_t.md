@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f21abfcdda8645ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/card_coarse-to-fine_autoregressive_modeling_with_radix-based_decomposition_for_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/card_coarse-to-fine_autoregressive_modeling_with_radix-based_decomposition_for_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARD: Coarse-to-fine Autoregressive Modeling with Radix-based Decomposition for Transferable Free Energy Estimation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02657](https://arxiv.org/abs/2605.02657)  
 **Code**: Publicly available after publication  
 **Area**: AI for Science / Molecular Modeling / Autoregressive Generation  
-**Keywords**: Free Energy Estimation, Autoregressive Transformer, Radix decomposition, Zero-free-energy proposal, BAR
+**Keywords**: Free Energy Estimation, Autoregressive Transformer, Radix decomposition, Zero-free-energy proposal, BAR  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/card_coarse-to-fine_autoregressive_modeling_with_radix-based_decomposition_for_t/](https://en.papernotes.org/ICML2026/computational_biology/card_coarse-to-fine_autoregressive_modeling_with_radix-based_decomposition_for_t/)  
 
 ## TL;DR
 CARD utilizes "radix $r$ decomposition" to bijectively map molecular 3D coordinates into coarse-to-fine sequences of discrete-continuous mixed tokens. This enables a cross-system general autoregressive Transformer to act as a "zero-free-energy proposal" for directly estimating the absolute free energy of arbitrary molecular systems via BAR. It achieves the accuracy of classical MFES on 70 new solvation systems while being approximately 40x faster during inference.

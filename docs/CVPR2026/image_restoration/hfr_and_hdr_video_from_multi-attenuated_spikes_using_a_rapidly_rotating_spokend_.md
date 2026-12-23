@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 76766d1e319f59ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HFR and HDR Video from Multi-Attenuated Spikes Using a Rapidly Rotating SpokeND Filter
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 76766d1e319f59ac
 **Code**: None  
 **Area**: Image Restoration / Video Reconstruction  
 **Keywords**: Spike Camera, HDR Video Reconstruction, High Frame Rate, SpokeND Filter, Multi-attenuated Modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/](https://en.papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/)  
 
 ## TL;DR
 A rapidly rotating spoke-patterned neutral density filter (SpokeND) is placed in front of a spike camera, allowing each pixel to periodically sample light intensity at multiple attenuation levels. A two-stage ReST-Net (ReGain for spatial de-attenuation + ReFine for temporal flicker suppression) is then used to reconstruct high frame rate (HFR, up to 2000 FPS) and high dynamic range (HDR) video from these "multi-attenuated spikes."

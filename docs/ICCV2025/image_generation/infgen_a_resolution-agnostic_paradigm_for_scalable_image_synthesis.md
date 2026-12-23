@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43d4b9c5d8aa925a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/infgen_a_resolution-agnostic_paradigm_for_scalable_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/infgen_a_resolution-agnostic_paradigm_for_scalable_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfGen: A Resolution-Agnostic Paradigm for Scalable Image Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.10441](https://arxiv.org/abs/2509.10441)  
 **Code**: [GitHub](https://github.com/taohan10200/InfGen)  
 **Area**: Image Generation
-**Keywords**: Arbitrary-resolution generation, latent diffusion models, VAE decoder replacement, implicit neural positional encoding, efficient 4K generation
+**Keywords**: Arbitrary-resolution generation, latent diffusion models, VAE decoder replacement, implicit neural positional encoding, efficient 4K generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/infgen_a_resolution-agnostic_paradigm_for_scalable_image_synthesis/](https://en.papernotes.org/ICCV2025/image_generation/infgen_a_resolution-agnostic_paradigm_for_scalable_image_synthesis/)  
 
 ## TL;DR
 

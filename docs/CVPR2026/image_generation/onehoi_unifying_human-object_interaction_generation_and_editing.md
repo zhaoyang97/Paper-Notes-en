@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f36d6c2298925d32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneHOI: Unifying Human-Object Interaction Generation and Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hoe_OneHOI_Unifying_Human-Object_Interaction_Generation_and_Editing_CVPR_2026_paper.html)  
 **Code**: https://jiuntian.github.io/OneHOI/ (Project Page/Dataset)  
 **Area**: Diffusion Models / Controllable Image Generation and Editing  
-**Keywords**: Human-Object Interaction, Diffusion Transformer, Controllable Generation, Image Editing, Attention Mask
+**Keywords**: Human-Object Interaction, Diffusion Transformer, Controllable Generation, Image Editing, Attention Mask  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/](https://en.papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/)  
 
 ## TL;DR
 OneHOI uses a Diffusion Transformer (R-DiT) to unify "HOI image generation" and "HOI image editing" into a single conditional denoising process. By explicitly modeling interaction structures through an HOI encoder, verb-mediated structured attention, and HOI-specific RoPE, it achieves SOTA results in editing, layout-controllable generation, and the newly proposed multi-HOI editing task.

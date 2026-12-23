@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 983795a052e92ebe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstantViR: Real-Time Video Inverse Problem Solver with Distilled Diffusion Prior
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_InstantViR_Real-Time_Video_Inverse_Problem_Solver_with_Distilled_Diffusion_Prior_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://ai4scientificimaging.org/instantvir) (code repository to be confirmed)  
 **Area**: Video Restoration / Diffusion Models / Inverse Problem Solving  
-**Keywords**: Video Inverse Problems, Diffusion Prior Distillation, Amortized Inference, Causal Streaming Reconstruction, Real-time Restoration
+**Keywords**: Video Inverse Problems, Diffusion Prior Distillation, Amortized Inference, Causal Streaming Reconstruction, Real-time Restoration  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/](https://en.papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/)  
 
 ## TL;DR
 InstantViR distills a powerful bidirectional video diffusion model (teacher) into a **single-step, causal autoregressive** student solver. Without requiring paired clean/degraded data, it maps degraded videos directly to high-quality reconstructions in a single forward pass. By replacing the heavy VAE with a lightweight one, the throughput is pushed to **35+ FPS** (achieving up to a 100× speedup compared to iterative video diffusion solvers) while matching or exceeding the reconstruction quality of iterative baselines in denoising, deblurring, super-resolution, and inpainting tasks.

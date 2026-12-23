@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ada1571ca34afd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/one_layers_trash_is_another_layers_treasure_adaptive_layer-wise_visual_token_sel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/one_layers_trash_is_another_layers_treasure_adaptive_layer-wise_visual_token_sel/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Layer's Trash is Another Layer's Treasure: Adaptive Layer-wise Visual Token Selection in LVLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_One_Layers_Trash_is_Another_Layers_Treasure_Adaptive_Layer-wise_Visual_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Visual token compression, LVLM inference acceleration, Layer-wise dynamic selection, Low-rank attention approximation, Training-free
+**Keywords**: Visual token compression, LVLM inference acceleration, Layer-wise dynamic selection, Low-rank attention approximation, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/one_layers_trash_is_another_layers_treasure_adaptive_layer-wise_visual_token_sel/](https://en.papernotes.org/CVPR2026/vlm_efficiency/one_layers_trash_is_another_layers_treasure_adaptive_layer-wise_visual_token_sel/)  
 
 ## TL;DR
 Addressing the inference slowdown caused by excessive visual tokens in Large Vision-Language Models (LVLMs), ALVTS avoids the one-time permanent pruning used by methods like FastV. Instead, it **re-selects tokens at every decoding layer**. Using a lightweight selector with low-rank approximation to score all visual tokens, important tokens participate in layer computation while unimportant ones skip the current layer and merge back later. This mechanism preserves 96.7% of the original accuracy while compressing 89% of tokens.

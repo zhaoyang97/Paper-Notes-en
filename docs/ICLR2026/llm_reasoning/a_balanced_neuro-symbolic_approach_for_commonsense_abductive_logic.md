@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6f73715bcbcba23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/a_balanced_neuro-symbolic_approach_for_commonsense_abductive_logic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/a_balanced_neuro-symbolic_approach_for_commonsense_abductive_logic/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RCsBoUr72G](https://openreview.net/forum?id=RCsBoUr72G)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Neuro-Symbolic / Abductive Reasoning  
-**Keywords**: Abductive reasoning, Commonsense reasoning, Neuro-symbolic, SAT solver, Self-consistency
+**Keywords**: Abductive reasoning, Commonsense reasoning, Neuro-symbolic, SAT solver, Self-consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/a_balanced_neuro-symbolic_approach_for_commonsense_abductive_logic/](https://en.papernotes.org/ICLR2026/llm_reasoning/a_balanced_neuro-symbolic_approach_for_commonsense_abductive_logic/)  
 
 ## TL;DR
 ARGOS facilitates bidirectional information exchange between LLMs and SAT solvers: the solver outputs "confirmed true literals" (the backbone), which the LLM uses to hypothesize missing commonsense clauses. These candidates are then filtered by scorers and fed back into the solver. This iterative completion of logic problems lacking explicitly stated commonsense premises outperforms pure neural or symbolic methods by up to 13% across multiple datasets.

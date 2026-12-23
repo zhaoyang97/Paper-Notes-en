@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 14a23ef5e7d4f13c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-sliced Sobolev IPM
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HHNQSXaLkF](https://openreview.net/forum?id=HHNQSXaLkF)  
 **Code**: https://github.com/thanhquangtran/TS-Sobolev  
 **Area**: Optimal Transport / Probability Metrics / Representation Learning  
-**Keywords**: Integral Probability Metrics, Sobolev IPM, Tree-Sliced Wasserstein, High-order Optimal Transport, Spherical Distributions
+**Keywords**: Integral Probability Metrics, Sobolev IPM, Tree-Sliced Wasserstein, High-order Optimal Transport, Spherical Distributions  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/](https://en.papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/)  
 
 ## TL;DR
 This paper replaces the 1-Wasserstein—which only has a closed-form solution for $p=1$—within the Tree-Sliced Wasserstein (TSW) kernel with a "regularized Sobolev IPM solvable in closed-form on trees." This yields TS-Sobolev: a family of tree-sliced metrics efficiently computable for any order $p \ge 1$. When $p=1$, it reduces exactly to TSW; for $p>1$, its computational complexity remains identical to $p=1$ TSW. It comprehensively outperforms the SW/TSW series in downstream tasks such as gradient flow, diffusion models, self-supervised learning, and topic modeling.

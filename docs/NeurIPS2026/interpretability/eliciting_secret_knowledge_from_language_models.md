@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: 35401c6d60a0035b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliciting Secret Knowledge from Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.01070](https://arxiv.org/abs/2510.01070)  
 **Area**: interpretability  
-**Keywords**: secret elicitation, mechanistic interpretability, sparse autoencoders, model organisms, prefill attacks
+**Keywords**: secret elicitation, mechanistic interpretability, sparse autoencoders, model organisms, prefill attacks  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/](https://en.papernotes.org/NeurIPS2026/interpretability/eliciting_secret_knowledge_from_language_models/)  
 
 ## TL;DR
 This paper introduces a controlled benchmark of three secret-keeping model organism families (Taboo keywords, Base64 hidden side constraints, and latent user gender) to evaluate black-box prefill attacks and white-box interpretability tools (Logit Lens and Sparse Autoencoders) for extracting non-verbalized internal knowledge using weak auditor LLMs.

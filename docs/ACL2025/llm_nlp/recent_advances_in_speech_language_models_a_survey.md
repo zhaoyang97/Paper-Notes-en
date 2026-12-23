@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9e38b3cb1fda894
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recent Advances in Speech Language Models: A Survey
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.03751](https://arxiv.org/abs/2410.03751)  
 **Code**: [GitHub](https://github.com/dreamtheater123/Awesome-SpeechLM-Survey)  
 **Area**: Speech/LLM  
-**Keywords**: speech language model, end-to-end speech, speech tokenizer, vocoder, survey
+**Keywords**: speech language model, end-to-end speech, speech tokenizer, vocoder, survey  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/](https://en.papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/)  
 
 ## TL;DR
 The first comprehensive survey on Speech Language Models (SpeechLMs), systematically tracing the evolution from "ASR+LLM+TTS" cascaded architectures to end-to-end speech language models. It proposes a taxonomy categorized by three key components (speech tokenizer / language model / vocoder) and training strategies, and covers downstream capabilities, evaluation metrics, challenges, and future directions.

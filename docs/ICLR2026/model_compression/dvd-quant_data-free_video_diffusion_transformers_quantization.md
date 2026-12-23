@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5e70ba93bdf94bd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DVD-Quant: Data-free Video Diffusion Transformers Quantization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5e70ba93bdf94bd0
 **Code**: To be open-sourced (Paper promises Code and models will be released)  
 **Area**: Model Compression / Post-Training Quantization (PTQ) / Video Diffusion Models  
 **Keywords**: Video DiT, Post-Training Quantization (PTQ), Data-free quantization, W4A4, Mixed-precision, Hadamard Rotation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/](https://en.papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/)  
 
 ## TL;DR
 DVD-Quant proposes a **completely data-free** post-training quantization framework for Video Diffusion Transformers. By integrating three modules—Bounded-init Grid Refinement (BGR), Auto-scaling Rotated Quantization (ARQ), and $\delta$-Guided Bit Switching ($\delta$-GBS)—it marks the first time a Video DiT achieves W4A4 quantization without quality degradation, while delivering approximately $2\times$ acceleration on HunyuanVideo.

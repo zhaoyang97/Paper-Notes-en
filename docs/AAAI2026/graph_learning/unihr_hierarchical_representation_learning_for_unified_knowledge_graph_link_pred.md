@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 2436cb3fe4636142
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/unihr_hierarchical_representation_learning_for_unified_knowledge_graph_link_pred/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/unihr_hierarchical_representation_learning_for_unified_knowledge_graph_link_pred/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniHR: Hierarchical Representation Learning for Unified Knowledge Graph Link Prediction
 
 **Conference**: AAAI2026 Oral  
@@ -25,6 +28,7 @@ content_hash: 2436cb3fe4636142
 **Code**: [zjukg/UniHR](https://github.com/zjukg/UniHR)  
 **Area**: Graph Learning  
 **Keywords**: Knowledge Graph, Link Prediction, Hyper-relational KG, Temporal KG, Nested KG, Unified Representation Learning, Hierarchical Message Passing  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/unihr_hierarchical_representation_learning_for_unified_knowledge_graph_link_pred/](https://en.papernotes.org/AAAI2026/graph_learning/unihr_hierarchical_representation_learning_for_unified_knowledge_graph_link_pred/)  
 
 ## TL;DR
 

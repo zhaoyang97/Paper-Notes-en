@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7128f9cc79923b51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Training for Visual Foresight Vision-Language-Action Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08215](https://arxiv.org/abs/2605.08215)  
 **Code**: https://github.com/sangwu99/T3VF.git  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Visual Foresight VLA, Test-Time Training, OOD Robustness, Self-Supervised Learning, Adaptive Filtering
+**Keywords**: Visual Foresight VLA, Test-Time Training, OOD Robustness, Self-Supervised Learning, Adaptive Filtering  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/](https://en.papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/)  
 
 ## TL;DR
 Addressing the simultaneous dual-stage misalignment of Visual Foresight VLA (VF-VLA) — which predicts future images before generating actions — in Out-of-Distribution (OOD) scenarios, this paper proposes T3VF. It treats the predicted future images and the actual observations after several steps as natural self-supervised pairs. During test-time, the model updates only the minimal visual query modules while filtering noisy steps using "action variance + adaptive quantile buffering." T3VF improves the average success rate on LIBERO-Plus by approximately 5% (relative) with ~1.3× inference overhead, without modifying any network architecture.

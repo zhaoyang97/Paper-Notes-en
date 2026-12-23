@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0c843edb7034361f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What Matters: Dynamic Dimension Selection and Aggregation for Interpretable Vision-Language Reward Modeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05445](https://arxiv.org/abs/2604.05445)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Multimodal Reward Modeling / RLHF  
-**Keywords**: Vision-Language Reward Models, multi-dimensional evaluation, dynamic gating, DPO alignment, interpretability
+**Keywords**: Vision-Language Reward Models, multi-dimensional evaluation, dynamic gating, DPO alignment, interpretability  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/](https://en.papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/)  
 
 ## TL;DR
 VL-MDR upgrades the "single-scalar black-box" discriminative vision-language reward model into a three-headed architecture consisting of "dynamic dimension selection + per-dimension scoring + adaptive weighting." Combined with a 321k dataset featuring 21-dimensional fine-grained preference annotations, it outperforms existing open-source RMs on VL-RewardBench and generates higher-quality DPO preference pairs to mitigate VLM hallucinations.

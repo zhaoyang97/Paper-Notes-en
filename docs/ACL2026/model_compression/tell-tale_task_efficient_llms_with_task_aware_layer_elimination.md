@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1b7028396d9b915
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/) for clean math rendering, diagrams, and cross-venue search.
+
 # TELL-TALE: Task Efficient LLMs with Task Aware Layer Elimination
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.22767](https://arxiv.org/abs/2510.22767)  
 **Code**: https://github.com/omyokun/tale/  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Task-aware Pruning, Layer Elimination, Inference Acceleration, Validation Set Search, Retraining-free
+**Keywords**: Task-aware Pruning, Layer Elimination, Inference Acceleration, Validation Set Search, Retraining-free  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/](https://en.papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/)  
 
 ## TL;DR
 TALE utilizes a retraining-free greedy search process to directly eliminate "impeding" Transformer layers for specific downstream tasks, simultaneously enhancing task accuracy and reducing inference costs across five open-source LLMs and nine benchmarks.

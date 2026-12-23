@@ -13,13 +13,17 @@ tags:
   - "reinforcement learning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/) for clean math rendering, diagrams, and cross-venue search.
+
 # TherapyGym: Evaluating and Aligning Clinical Fidelity and Safety in Therapy Chatbots
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.18008](https://arxiv.org/abs/2603.18008)  
 **Code**: [https://therapygym.stanford.edu/](https://therapygym.stanford.edu/)  
 **Area**: Medical Imaging  
-**Keywords**: mental health dialogue, cognitive behavioral therapy, clinical fidelity, safety alignment, reinforcement learning
+**Keywords**: mental health dialogue, cognitive behavioral therapy, clinical fidelity, safety alignment, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/](https://en.papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/)  
 
 ## TL;DR
 To address the lack of clinical validity and safety evaluation in therapy chatbots, TherapyGym establishes an evaluation-and-alignment framework operationalizing the Cognitive Therapy Rating Scale (CTRS) and clinical safety guardrails, enabling GRPO-based reinforcement learning with simulated patients to boost therapeutic competence while sharply reducing clinical safety violations.

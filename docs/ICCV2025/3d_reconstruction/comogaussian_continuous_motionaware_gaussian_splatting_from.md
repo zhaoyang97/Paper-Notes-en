@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e8d2005d5fb5d46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMoGaussian: Continuous Motion-Aware Gaussian Splatting from Motion-Blurred Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.05332](https://arxiv.org/abs/2503.05332)  
 **Code**: [https://github.com/Jho-Yonsei/CoMoGaussian](https://github.com/Jho-Yonsei/CoMoGaussian) (Project page: [https://Jho-Yonsei.github.io/CoMoGaussian/](https://Jho-Yonsei.github.io/CoMoGaussian/))  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, motion blur, neural ODE, camera trajectory, deblurring
+**Keywords**: 3D Gaussian Splatting, motion blur, neural ODE, camera trajectory, deblurring  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/](https://en.papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/)  
 
 ## TL;DR
 A Neural ODE is used to model continuous camera motion trajectories during exposure, combining rigid-body transformations with a learnable Continuous Motion Refinement (CMR) transform to reconstruct sharp 3D Gaussian scenes from motion-blurred images, achieving substantial improvements over the state of the art across all benchmarks.

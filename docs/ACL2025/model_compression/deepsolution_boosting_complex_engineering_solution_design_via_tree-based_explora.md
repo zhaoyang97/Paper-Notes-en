@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b6f73560d67c598a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/deepsolution_boosting_complex_engineering_solution_design_via_tree-based_explora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/deepsolution_boosting_complex_engineering_solution_design_via_tree-based_explora/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepSolution: Boosting Complex Engineering Solution Design via Tree-based Exploration and Bi-point Thinking
 
 **Conference**: ACL 2025  
@@ -25,6 +28,7 @@ content_hash: b6f73560d67c598a
 **Area**: Model Compression  
 **Keywords**: RAG, tree search, engineering solution design, bi-point thinking, benchmark  
 **Authors**: Zhuoqun Li, Haiyang Yu, Xuanang Chen, Hongyu Lin, Yaojie Lu, Fei Huang, Xianpei Han, Yongbin Li, Le Sun (ISCAS & Tongyi Lab)  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/deepsolution_boosting_complex_engineering_solution_design_via_tree-based_explora/](https://en.papernotes.org/ACL2025/model_compression/deepsolution_boosting_complex_engineering_solution_design_via_tree-based_explora/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 540acf55bf8a7eae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/omg-bench_a_new_challenging_benchmark_for_skeleton-based_online_micro_hand_gestu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/omg-bench_a_new_challenging_benchmark_for_skeleton-based_online_micro_hand_gestu/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMG-Bench: A New Challenging Benchmark for Skeleton-based Online Micro Hand Gesture Recognition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.16727](https://arxiv.org/abs/2512.16727)  
 **Code**: [Project Page](https://omg-bench.github.io/)  
 **Area**: Human Understanding / Gesture Recognition  
-**Keywords**: Micro hand gesture recognition, online gesture recognition, skeletal data, hierarchical memory, VR/AR interaction
+**Keywords**: Micro hand gesture recognition, online gesture recognition, skeletal data, hierarchical memory, VR/AR interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/omg-bench_a_new_challenging_benchmark_for_skeleton-based_online_micro_hand_gestu/](https://en.papernotes.org/CVPR2026/human_understanding/omg-bench_a_new_challenging_benchmark_for_skeleton-based_online_micro_hand_gestu/)  
 
 ## TL;DR
 

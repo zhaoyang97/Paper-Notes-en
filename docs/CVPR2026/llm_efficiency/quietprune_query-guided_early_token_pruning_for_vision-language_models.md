@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 078e511cb265af30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuietPrune: Query-Guided Early Token Pruning for Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_QuietPrune_Query-Guided_Early_Token_Pruning_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Visual token pruning, VLM acceleration, early pruning, query-guided, projector inverse transformation
+**Keywords**: Visual token pruning, VLM acceleration, early pruning, query-guided, projector inverse transformation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/](https://en.papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/)  
 
 ## TL;DR
 QuietPrune proposes **query-guided early pruning**: visual tokens unrelated to the text query are pruned during the ViT forward process rather than after it. By utilizing a lightweight adapter initialized through an **inverse transformation** of the VLM projector, the text query is converted into a visual-domain `[Q-CLS]` token to provide guidance. Pruning is performed in a 2×2 semi-structured manner with redundant token aggregation. On Qwen3-VL and InternVL3, it reduces prefill latency by up to 19.0% while achieving 4.2% higher accuracy than existing late-pruning methods.

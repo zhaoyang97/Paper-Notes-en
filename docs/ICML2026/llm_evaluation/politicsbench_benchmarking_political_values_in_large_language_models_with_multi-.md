@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 690e35a1fef6018f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/politicsbench_benchmarking_political_values_in_large_language_models_with_multi-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/politicsbench_benchmarking_political_values_in_large_language_models_with_multi-/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoliticsBench: Benchmarking Political Values in Large Language Models with Multi-Stage Roleplay
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.23841](https://arxiv.org/abs/2603.23841)  
 **Code**: To be confirmed  
 **Area**: Social Computing / LLM Value Alignment / Bias Evaluation  
-**Keywords**: Political Bias, LLM Evaluation, Values, Multi-round Dialogue, Roleplay
+**Keywords**: Political Bias, LLM Evaluation, Values, Multi-round Dialogue, Roleplay  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/politicsbench_benchmarking_political_values_in_large_language_models_with_multi-/](https://en.papernotes.org/ICML2026/llm_evaluation/politicsbench_benchmarking_political_values_in_large_language_models_with_multi-/)  
 
 ## TL;DR
 PoliticsBench is a novel benchmark based on **multi-stage roleplay**. By evaluating LLM political value expressions through 20 political scenarios and 4-stage interactions, it reveals that 7 mainstream LLMs are left-leaning (19–39 points), while only Grok is right-leaning (-22.7) but exhibits the highest volatility. **Scenario prompting stimulates value dimensions more effectively than direct questioning** (feature activation +0.48, commitment +1.39).

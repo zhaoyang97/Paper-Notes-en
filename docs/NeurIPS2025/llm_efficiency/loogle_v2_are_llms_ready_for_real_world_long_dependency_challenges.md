@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e285ae40d016526
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/loogle_v2_are_llms_ready_for_real_world_long_dependency_challenges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/loogle_v2_are_llms_ready_for_real_world_long_dependency_challenges/) for clean math rendering, diagrams, and cross-venue search.
+
 # LooGLE v2: Are LLMs Ready for Real World Long Dependency Challenges?
 
 **Conference**: NeurIPS 2025 (Datasets and Benchmarks Track)  
 **arXiv**: [2510.22548](https://arxiv.org/abs/2510.22548)  
 **Code**: [GitHub](https://github.com/MuLabPKU/LooGLE-v2)  
 **Area**: LLM Efficiency  
-**Keywords**: long dependency, real-world benchmark, domain-specific tasks, scalable annotation, long-context reasoning
+**Keywords**: long dependency, real-world benchmark, domain-specific tasks, scalable annotation, long-context reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/loogle_v2_are_llms_ready_for_real_world_long_dependency_challenges/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/loogle_v2_are_llms_ready_for_real_world_long_dependency_challenges/)  
 
 ## TL;DR
 

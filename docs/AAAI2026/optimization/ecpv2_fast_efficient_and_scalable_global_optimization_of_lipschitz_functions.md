@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 65d4d9c11f4ffb5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/ecpv2_fast_efficient_and_scalable_global_optimization_of_lipschitz_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/ecpv2_fast_efficient_and_scalable_global_optimization_of_lipschitz_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECPv2: Fast, Efficient, and Scalable Global Optimization of Lipschitz Functions
 
 **Conference**: AAAI2026
@@ -22,7 +25,8 @@ content_hash: 65d4d9c11f4ffb5b
 **Authors**: Fares Fourati (KAUST), Mohamed-Slim Alouini (KAUST), Vaneet Aggarwal (Purdue)
 **Code**: [GitHub](https://github.com/fouratifares/ECP)  
 **Area**: Optimization
-**Keywords**: Global optimization, Lipschitz functions, black-box optimization, random projection, no-regret
+**Keywords**: Global optimization, Lipschitz functions, black-box optimization, random projection, no-regret  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/ecpv2_fast_efficient_and_scalable_global_optimization_of_lipschitz_functions/](https://en.papernotes.org/AAAI2026/optimization/ecpv2_fast_efficient_and_scalable_global_optimization_of_lipschitz_functions/)  
 
 ## TL;DR
 

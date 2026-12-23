@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1305c8c48fc9e8a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuCLIP: Efficient Large-Scale CLIP Training with Neural Normalizer Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1305c8c48fc9e8a3
 **Code**: [https://github.com/Optimization-AI/NeuCLIP](https://github.com/Optimization-AI/NeuCLIP)  
 **Area**: Optimization / Contrastive Learning / CLIP Training  
 **Keywords**: Contrastive Loss, Partition Function Estimation, Convex Conjugate, Variational Analysis, Neural Partitioning Network, Alternating Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/](https://en.papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/)  
 
 ## TL;DR
 NeuCLIP reformulates contrastive loss as a "minimization problem with auxiliary variables" using convex conjugation. It then employs variational analysis to collapse $n$ sample-wise auxiliary variables into a lightweight Neural Partitioning Network (NPN) to predict log-partition functions. This eliminates optimization errors that scale with the dataset/batch size ratio ($O(n/B)$) found in FastCLIP, consistently outperforming existing methods on CLIP training scales from millions to billions.

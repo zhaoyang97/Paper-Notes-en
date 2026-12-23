@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dbe7d8baa708a402
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoBGS: Motion Deblurring Dynamic 3D Gaussian Splatting for Blurry Monocular Video
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: dbe7d8baa708a402
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, motion deblurring, dynamic novel view synthesis, Neural ODE, monocular video  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video/](https://en.papernotes.org/AAAI2026/3d_reconstruction/mobgs_motion_deblurring_dynamic_3d_gaussian_splatting_for_blurry_monocular_video/)  
 
 ## TL;DR
 

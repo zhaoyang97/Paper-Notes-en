@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc0dd6be6690e7b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/identity-preserving_image-to-video_generation_via_reward-guided_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/identity-preserving_image-to-video_generation_via_reward-guided_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identity-Preserving Image-to-Video Generation via Reward-Guided Optimization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.14255](https://arxiv.org/abs/2510.14255)  
 **Code**: [https://ipro-alimama.github.io/](https://ipro-alimama.github.io/) (Project Page)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Image-to-Video, Identity Preservation, Reinforcement Learning, Facial Reward, Diffusion Model Fine-tuning
+**Keywords**: Image-to-Video, Identity Preservation, Reinforcement Learning, Facial Reward, Diffusion Model Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/identity-preserving_image-to-video_generation_via_reward-guided_optimization/](https://en.papernotes.org/CVPR2026/image_generation/identity-preserving_image-to-video_generation_via_reward-guided_optimization/)  
 
 ## TL;DR
 

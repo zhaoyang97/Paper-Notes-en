@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9af5652a4d7b6f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshArt: Generating Articulated Meshes with Structure-Guided Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11596](https://arxiv.org/abs/2412.11596)  
 **Code**: [https://daoyig.github.io/Mesh_Art/](https://daoyig.github.io/Mesh_Art/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Articulated Object Generation, Triangle Mesh Generation, Hierarchical Transformer, Structure-Guided, Part Joint
+**Keywords**: Articulated Object Generation, Triangle Mesh Generation, Hierarchical Transformer, Structure-Guided, Part Joint  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/](https://en.papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/)  
 
 ## TL;DR
 MeshArt proposes a hierarchical Transformer framework that decomposes articulated object generation into two stages: high-level joint structures and low-level part meshes. It autoregressively generates compact and sharp triangle mesh articulated objects, improving structural coverage by 57.1% and mesh FID by over 209 points.

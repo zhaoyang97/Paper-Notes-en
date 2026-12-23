@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 9b661295690e7a45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Language Models are Provably Optimal Parallel Samplers
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 9b661295690e7a45
 **Code**: None (Purely Theoretical)  
 **Area**: learning theory  
 **Keywords**: diffusion language models, parallel sampling, circuit complexity, Chain-of-Thought, remasking, revision, expressivity lower bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/](https://en.papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/)  
 
 ## TL;DR
 This paper establishes a rigorous theory using the language of circuit complexity to explain why "Diffusion Language Models (DLMs) are faster": it proves that DLMs equipped with polynomial-length CoT can simulate any parallel sampling algorithm using the **optimal serial steps** (equal to circuit depth rather than size). Furthermore, by adding remasking or revision, they can simultaneously achieve **optimal space complexity**. The paper also provides a parity sampling task to prove that revision/remasking makes DLMs **strictly more expressive**.

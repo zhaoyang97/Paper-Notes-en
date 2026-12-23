@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8761db87f7b079f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/tortoise_and_hare_guidance_accelerating_diffusion_model_inference_with_multirate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/tortoise_and_hare_guidance_accelerating_diffusion_model_inference_with_multirate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tortoise and Hare Guidance: Accelerating Diffusion Model Inference with Multirate Integration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04117](https://arxiv.org/abs/2511.04117)  
 **Code**: Available ([https://github.com/yhlee-add/THG](https://github.com/yhlee-add/THG))  
 **Area**: Image Generation / Diffusion Models
-**Keywords**: Diffusion model acceleration, Classifier-Free Guidance, multirate integration, NFE reduction, training-free
+**Keywords**: Diffusion model acceleration, Classifier-Free Guidance, multirate integration, NFE reduction, training-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/tortoise_and_hare_guidance_accelerating_diffusion_model_inference_with_multirate/](https://en.papernotes.org/NeurIPS2025/image_generation/tortoise_and_hare_guidance_accelerating_diffusion_model_inference_with_multirate/)  
 
 ## TL;DR
 

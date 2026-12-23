@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8deeee4628eb4bee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-aware Sound Source Localization via Audio-Visual Scene Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.18557](https://arxiv.org/abs/2506.18557)  
 **Code**: [https://github.com/VisualAIKHU/OA-SSL](https://github.com/VisualAIKHU/OA-SSL)  
 **Area**: Audio-Visual Learning / Sound Source Localization / Multimodal Contrastive Learning  
-**Keywords**: Sound Source Localization, MLLM Supervision, Object-aware Contrastive, Wasserstein Region Isolation
+**Keywords**: Sound Source Localization, MLLM Supervision, Object-aware Contrastive, Wasserstein Region Isolation  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/](https://en.papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/)  
 
 ## TL;DR
 This paper proposes OA-SSL: during the training phase, an MLLM is used to generate fine-grained descriptions of "$K$ sounding objects + 1 silent object" for each image as additional supervision anchors. Then, OCA (object-aware contrastive alignment) and ORI (object region isolation) losses are employed, enabling the model to locate only the truly sounding objects even in complex scenarios with multiple guitars where only one is being played.

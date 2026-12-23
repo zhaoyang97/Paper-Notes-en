@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b50e35ca15448ed8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/pretraining_a_unified_pddl_domain_from_real-world_demonstrations_for_generalizab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/pretraining_a_unified_pddl_domain_from_real-world_demonstrations_for_generalizab/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniDomain: Pretraining a Unified PDDL Domain from Real-World Demonstrations for Generalizable Task Planning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.21545](https://arxiv.org/abs/2507.21545)  
 **Code**: [https://roboticsjtu.github.io/UniDomain/](https://roboticsjtu.github.io/UniDomain/)  
 **Area**: Robotics / Task Planning
-**Keywords**: PDDL, task planning, robotic manipulation, knowledge distillation, large-scale demonstration learning
+**Keywords**: PDDL, task planning, robotic manipulation, knowledge distillation, large-scale demonstration learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/pretraining_a_unified_pddl_domain_from_real-world_demonstrations_for_generalizab/](https://en.papernotes.org/NeurIPS2025/robotics/pretraining_a_unified_pddl_domain_from_real-world_demonstrations_for_generalizab/)  
 
 ## TL;DR
 

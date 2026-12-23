@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d5b42294120f67b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FutureDepth: Learning to Predict the Future Improves Video Depth Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12953](https://arxiv.org/abs/2403.12953)  
 **Code**: None (Qualcomm AI Research)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Video depth estimation, future prediction, masked auto-encoding, temporal consistency, multi-frame feature aggregation
+**Keywords**: Video depth estimation, future prediction, masked auto-encoding, temporal consistency, multi-frame feature aggregation  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/](https://en.papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)  
 
 ## TL;DR
 

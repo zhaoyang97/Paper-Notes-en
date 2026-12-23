@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 7df26e3a3667e91f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing Generalization Failures from Representational Geometry Markers
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 7df26e3a3667e91f
 **Code**: To be confirmed  
 **Area**: Interpretability / Representational Geometry / Generalization Analysis  
 **Keywords**: Representational geometry, OOD generalization, object manifolds, GLUE, effective dimension, model selection, transfer learning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/](https://en.papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/)  
 
 ## TL;DR
 Drawing from the top-down perspective of medical "biomarkers," this paper uses **geometric quantities of object manifolds measured only on In-Distribution (ID) data** (effective dimension $D_\text{eff}$ and utilization $\Psi_\text{eff}$) as prognostic markers. It predicts model failure Out-of-Distribution (OOD) without any OOD information and selects pre-trained weights with superior transferability.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19552ac73a03f300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal-PIK: Causality-based Physical Reasoning with a Physics-Informed Kernel
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22861](https://arxiv.org/abs/2505.22861)  
 **Code**: None  
 **Area**: Scientific Computing  
-**Keywords**: Physical reasoning, causal inference, Bayesian optimization, physics-informed kernel, active exploration
+**Keywords**: Physical reasoning, causal inference, Bayesian optimization, physics-informed kernel, active exploration  
+**Web**: [https://en.papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/](https://en.papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/)  
 
 ## TL;DR
 

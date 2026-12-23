@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e533a7ca0727668
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/g2vlm_geometry_grounded_vision_language_model_with_unified_3d_reconstruction_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/g2vlm_geometry_grounded_vision_language_model_with_unified_3d_reconstruction_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # G$^2$VLM: Geometry Grounded Vision Language Model with Unified 3D Reconstruction and Spatial Reasoning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0e533a7ca0727668
 **Code**: Available (Project page + GitHub links in the CVF paper; ⚠️ refers to the original text for specific addresses)  
 **Area**: Multimodal VLM / 3D Vision  
 **Keywords**: Geometry-grounded VLM, Unified 3D Reconstruction, Spatial Reasoning, Mixture-of-Transformer-Experts, Interleaved Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/g2vlm_geometry_grounded_vision_language_model_with_unified_3d_reconstruction_and/](https://en.papernotes.org/CVPR2026/vlm_reasoning/g2vlm_geometry_grounded_vision_language_model_with_unified_3d_reconstruction_and/)  
 
 ## TL;DR
 G2VLM utilizes a "Mixture-of-Transformer-Experts (MoT)" architecture to integrate a feedforward 3D reconstruction expert and a semantic understanding expert within the same VLM. Relying on shared self-attention for mutual reinforcement, this 2B model can directly predict depth, point clouds, and camera poses like VGGT, while outperforming GPT-4o on spatial reasoning tasks (scoring 18.5 points higher on SPAR-Bench).

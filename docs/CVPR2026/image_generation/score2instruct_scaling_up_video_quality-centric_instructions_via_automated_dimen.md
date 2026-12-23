@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d40142bc0d6ac44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Score2Instruct: Scaling Up Video Quality-Centric Instructions via Automated Dimension Scoring
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.21011](https://arxiv.org/abs/2506.21011)  
 **Code**: [https://github.com/KeiChiTse/S2I](https://github.com/KeiChiTse/S2I)  
 **Area**: Image Generation  
-**Keywords**: Video Quality Assessment, Instruction Tuning, Automated Scoring, Quality Reasoning, Large Multimodal Models
+**Keywords**: Video Quality Assessment, Instruction Tuning, Automated Scoring, Quality Reasoning, Large Multimodal Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/](https://en.papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/)  
 
 ## TL;DR
 Score2Instruct proposes SIG, an automated video quality instruction generation pipeline that requires no human annotation or closed-source APIs. By automatically evaluating 14 quality dimensions and aggregating them into comprehensive quality reasoning text via hierarchical CoT, the authors construct the S2I dataset containing 320K+ instructions. Coupled with a two-stage progressive fine-tuning strategy, several video LMMs simultaneously acquire quality scoring and reasoning capabilities, achieving an average SRCC improvement of 26-31% across five VQA datasets.

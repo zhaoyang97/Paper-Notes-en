@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9497b52db775707
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELMUR: External Layer Memory with Update/Rewrite for Long-Horizon RL Problems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bm3rbtEMFj](https://openreview.net/forum?id=bm3rbtEMFj)  
 **Code**: https://elmur-paper.github.io/  
 **Area**: Reinforcement Learning / Long-Horizon Memory / Decision Transformer  
-**Keywords**: External Memory, Segment-level Recurrence, LRU, Partially Observable, Imitation Learning
+**Keywords**: External Memory, Segment-level Recurrence, LRU, Partially Observable, Imitation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/](https://en.papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/)  
 
 ## TL;DR
 ELMUR equips **every layer** of a Transformer with a structured external memory. Through bi-directional cross-attention for reading/writing and LRU rules (replacement/convex combination) for maintenance, it achieves a bounded yet persistent memory. It extends the effective memory horizon to 100,000 times the attention window, achieving a 100% success rate on the million-step T-Maze and nearly doubling the success rate of strong baselines in sparse-reward visual robotic manipulation.

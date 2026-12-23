@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b8232060a094f80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/flexibility-conditioned_protein_structure_design_with_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/flexibility-conditioned_protein_structure_design_with_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flexibility-conditioned Protein Structure Design with Flow Matching
 
 **Conference**: ICML 2025  
 **arXiv**: [2508.18211](https://arxiv.org/abs/2508.18211)  
 **Code**: [graeter-group/flips](https://github.com/graeter-group/flips)  
 **Area**: Medical Imaging / Protein Design  
-**Keywords**: Protein Structure Generation, Flexibility Conditioning, Flow Matching, SE(3)-Equivariance, Molecular Dynamics
+**Keywords**: Protein Structure Generation, Flexibility Conditioning, Flow Matching, SE(3)-Equivariance, Molecular Dynamics  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/flexibility-conditioned_protein_structure_design_with_flow_matching/](https://en.papernotes.org/ICML2025/computational_biology/flexibility-conditioned_protein_structure_design_with_flow_matching/)  
 
 ## TL;DR
 

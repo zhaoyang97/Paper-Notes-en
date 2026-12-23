@@ -12,13 +12,17 @@ tags:
   - "exploration"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jointly Reinforcing Diversity and Quality in Language Model Generations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.02534](https://arxiv.org/abs/2509.02534)  
 **Code**: [https://github.com/facebookresearch/darling](https://github.com/facebookresearch/darling)  
 **Area**: Reinforcement Learning  
-**Keywords**: reinforcement learning, diversity collapse, GRPO, semantic partition classifier, exploration
+**Keywords**: reinforcement learning, diversity collapse, GRPO, semantic partition classifier, exploration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/)  
 
 ## TL;DR
 To combat distribution sharpening and diversity collapse during language model post-training, this paper proposes Darling, which partitions generations into semantic equivalence clusters and multiplies normalized semantic diversity with quality rewards, simultaneously improving response quality and variety across creative generation and mathematical reasoning.

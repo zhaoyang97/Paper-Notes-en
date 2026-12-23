@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8f3675ce92ebefd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/instance-wise_supervision-level_optimization_in_active_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/instance-wise_supervision-level_optimization_in_active_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instance-wise Supervision-level Optimization in Active Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06517](https://arxiv.org/abs/2503.06517)  
 **Code**: [https://github.com/matsuo-shinnosuke/ISOAL](https://github.com/matsuo-shinnosuke/ISOAL)  
 **Area**: Others/Active Learning  
-**Keywords**: Active Learning, Weak Supervision, Annotation Budget Optimization, Instance-wise Optimization, Multi-level Annotation
+**Keywords**: Active Learning, Weak Supervision, Annotation Budget Optimization, Instance-wise Optimization, Multi-level Annotation  
+**Web**: [https://en.papernotes.org/CVPR2025/others/instance-wise_supervision-level_optimization_in_active_learning/](https://en.papernotes.org/CVPR2025/others/instance-wise_supervision-level_optimization_in_active_learning/)  
 
 ## TL;DR
 

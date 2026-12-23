@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # The State-Prediction Separation Hypothesis
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=nzCLgrnrNe](https://openreview.net/forum?id=nzCLgrnrNe)  
 **Code**: [https://github.com/lil-lab/sps](https://github.com/lil-lab/sps)  
 **Area**: Others  
-**Keywords**: State-Prediction Separation, Autoregressive Language Models, KV Cache, Attention Mechanism, Pretraining Efficiency
+**Keywords**: State-Prediction Separation, Autoregressive Language Models, KV Cache, Attention Mechanism, Pretraining Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/)  
 
 ## TL;DR
 The paper formulates the State-Prediction Separation (SPS) hypothesis and introduces an interleaved two-stream Transformer where input tokens form a persistent state stream while dedicated `<predict>` tokens handle next-token predictions, yielding 2–3% zero-shot accuracy gains and up to 2.6× data efficiency across 53M–1.68B parameters with near-zero inference memory overhead.

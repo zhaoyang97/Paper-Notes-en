@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0c6058fcc6f192cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rank-Guided Pseudo-Bias Learning for Robust Black-Box Adaptation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0c6058fcc6f192cd
 **Code**: None  
 **Area**: Black-Box Adaptation / Group Robustness / Fairness  
 **Keywords**: Black-box debiasing, Worst-group accuracy, Rank regularization, Pseudo-bias labels, Adaptive margin  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/](https://en.papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/)  
 
 ## TL;DR
 PLD-Debias attaches a lightweight adapter to a completely frozen, parameter-invisible pre-trained vision encoder. It first "amplifies" latent spurious correlation directions via rank regularization and performs clustering to obtain pseudo-bias labels with 90%+ fidelity. Finally, it purifies representations using a dual loss approach of contrastive alignment and cluster-adaptive margins, achieving SOTA worst-group accuracy on CelebA, Waterbirds, and CMNIST without any group annotations.

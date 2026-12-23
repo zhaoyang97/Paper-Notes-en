@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d952ff8477c182c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/many_llms_are_more_utilitarian_than_one/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/many_llms_are_more_utilitarian_than_one/) for clean math rendering, diagrams, and cross-venue search.
+
 # Many LLMs Are More Utilitarian Than One
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.00814](https://arxiv.org/abs/2507.00814)  
 **Code**: [GitHub](https://github.com/baltaci-r/MoralAgents)  
 **Area**: LLM Reasoning / AI Alignment
-**Keywords**: Multi-Agent Systems, Moral Reasoning, Utilitarian Boost, Group Deliberation, AI Alignment, Deontology
+**Keywords**: Multi-Agent Systems, Moral Reasoning, Utilitarian Boost, Group Deliberation, AI Alignment, Deontology  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/many_llms_are_more_utilitarian_than_one/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/many_llms_are_more_utilitarian_than_one/)  
 
 ## TL;DR
 

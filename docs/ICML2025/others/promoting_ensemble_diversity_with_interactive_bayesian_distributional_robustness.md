@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 94aef407bb4e32ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # IBDR: Promoting Ensemble Diversity with Interactive Bayesian Distributional Robustness
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07247](https://arxiv.org/abs/2506.07247)  
 **Area**: Bayesian Inference / Ensemble Learning / Model Fine-tuning  
-**Keywords**: Bayesian Inference, Particle Diversity, Distributional Robustness, SAM, DPP, LoRA
+**Keywords**: Bayesian Inference, Particle Diversity, Distributional Robustness, SAM, DPP, LoRA  
+**Web**: [https://en.papernotes.org/ICML2025/others/promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness/](https://en.papernotes.org/ICML2025/others/promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness/)  
 
 ## TL;DR
 This paper proposes the IBDR Bayesian inference framework. By introducing interactive loss and Wasserstein distributional robustness optimization over the product distribution space, the framework constructs a particle ensemble that balances diversity and low sharpness. Utilizing ViT-B/16, it achieves a 73.6% average accuracy on VTAB-1K, outperforming all baselines.

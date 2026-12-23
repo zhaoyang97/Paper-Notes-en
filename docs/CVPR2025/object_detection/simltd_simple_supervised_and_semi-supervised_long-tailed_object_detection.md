@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4863d93b0f0d197d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/simltd_simple_supervised_and_semi-supervised_long-tailed_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/simltd_simple_supervised_and_semi-supervised_long-tailed_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimLTD: Simple Supervised and Semi-Supervised Long-Tailed Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.20047](https://arxiv.org/abs/2412.20047)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Long-Tailed Object Detection, Semi-Supervised Learning, Pseudo-Labeling, Model Transfer, LVIS
+**Keywords**: Long-Tailed Object Detection, Semi-Supervised Learning, Pseudo-Labeling, Model Transfer, LVIS  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/simltd_simple_supervised_and_semi-supervised_long-tailed_object_detection/](https://en.papernotes.org/CVPR2025/object_detection/simltd_simple_supervised_and_semi-supervised_long-tailed_object_detection/)  
 
 ## TL;DR
 SimLTD proposes a simple and intuitive three-stage framework—pre-training on head classes, transferring to tail classes, and fine-tuning on hybrid-sampled data—optionally integrated with semi-supervised learning on unlabeled images, which comprehensively outperforms existing methods that rely on ImageNet labels on the LVIS v1 benchmark.

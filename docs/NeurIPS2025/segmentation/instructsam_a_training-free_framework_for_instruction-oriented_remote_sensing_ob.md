@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d0869494a1b1f0de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/instructsam_a_training-free_framework_for_instruction-oriented_remote_sensing_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/instructsam_a_training-free_framework_for_instruction-oriented_remote_sensing_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15818](https://arxiv.org/abs/2505.15818)  
 **Code**: [https://VoyagerXvoyagerx.github.io/InstructSAM/](https://VoyagerXvoyagerx.github.io/InstructSAM/)  
 **Area**: Remote Sensing Object Recognition / Open-Vocabulary Segmentation
-**Keywords**: Remote sensing, instruction-oriented, training-free, SAM2, binary integer programming, object counting, open-vocabulary detection/segmentation
+**Keywords**: Remote sensing, instruction-oriented, training-free, SAM2, binary integer programming, object counting, open-vocabulary detection/segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/instructsam_a_training-free_framework_for_instruction-oriented_remote_sensing_ob/](https://en.papernotes.org/NeurIPS2025/segmentation/instructsam_a_training-free_framework_for_instruction-oriented_remote_sensing_ob/)  
 
 ## TL;DR
 This paper introduces a new task — Instruction-oriented Counting, Detection, and Segmentation (InstructCDS) — along with the EarthInstruct remote sensing benchmark covering three settings (open-vocabulary, open-ended, and open-subcategory). It proposes InstructSAM, a training-free framework that uses an LVLM to parse instructions and predict counts, SAM2 to generate mask proposals, and CLIP to compute similarities. A Binary Integer Programming (BIP) formulation then performs optimal mask-label assignment under counting constraints, achieving near-constant inference time while outperforming task-specific baselines.

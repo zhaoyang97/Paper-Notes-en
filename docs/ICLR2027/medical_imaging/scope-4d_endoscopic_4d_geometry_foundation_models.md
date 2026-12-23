@@ -14,6 +14,9 @@ content_hash: b16dd972b3095ca1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCOPE-4D: Endoscopic 4D Geometry Foundation Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Y0HJnuGgus](https://openreview.net/forum?id=Y0HJnuGgus)  
 **Paper**: [Project Page](https://chaoyizh.github.io/SCOPE-4D-page/)  
 **Area**: Medical Imaging  
-**Keywords**: Endoscopic 4D Reconstruction, Geometry Foundation Models, 3D Tissue Tracking, Common-Residual Motion, Camera Pose Estimation
+**Keywords**: Endoscopic 4D Reconstruction, Geometry Foundation Models, 3D Tissue Tracking, Common-Residual Motion, Camera Pose Estimation  
+**Web**: [https://en.papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/](https://en.papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/)  
 
 ## TL;DR
 SCOPE-4D is the first feed-forward 4D geometry foundation model for monocular endoscopic video, pairing the curated ~5,000-clip SCOPE-5K dataset with Common-Residual Motion (CRM) decomposition to jointly predict camera parameters, dense 3D geometry, and 3D tissue trajectories in a single forward pass while achieving leading in-domain and out-of-domain accuracy.

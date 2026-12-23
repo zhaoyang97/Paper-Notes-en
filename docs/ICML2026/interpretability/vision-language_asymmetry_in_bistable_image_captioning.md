@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccef274a1af83bfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Asymmetry in Bistable Image Captioning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.08031](https://arxiv.org/abs/2606.08031)  
 **Code**: Yes (Authors promise to release code/configs/per-stimulus result tables upon acceptance)  
 **Area**: Interpretability / Multimodal VLM  
-**Keywords**: Bistable images, Vision-language asymmetry, Sparse Autoencoders, Causal intervention, Seeing and Seeing-as
+**Keywords**: Bistable images, Vision-language asymmetry, Sparse Autoencoders, Causal intervention, Seeing and Seeing-as  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/](https://en.papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/)  
 
 ## TL;DR
 This paper uses Wittgensteinian "duck-rabbit" style bistable images as probes. After characterizing three behavioral regimes of LLaVA across 3320 generations, a TopK Sparse Autoencoder (SAE) is trained on the CLIP layer it consumes. The study finds that 72% of bistable stimuli activate **feature pools for both interpretations simultaneously** in the vision tower (superposition). However, causal steering can only flip "default-dominant" stimuli but fails to flip "force-balanced" ones like the Young/Old Woman—proving that the bottleneck for "committing to a specific seeing-as" lies not in the vision tower but in the downstream language decoder.

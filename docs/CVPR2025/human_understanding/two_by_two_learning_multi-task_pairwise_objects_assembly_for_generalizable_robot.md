@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 935426c8690144fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two by Two: Learning Multi-Task Pairwise Objects Assembly for Generalizable Robot Manipulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06961](https://arxiv.org/abs/2504.06961)  
 **Code**: [https://tea-lab.github.io/TwoByTwo/](https://tea-lab.github.io/TwoByTwo/)  
 **Area**: Human/Object Understanding  
-**Keywords**: 3D Assembly, Pairwise Object Assembly, SE(3) Pose Estimation, Equivariant Features, Robotic Manipulation
+**Keywords**: 3D Assembly, Pairwise Object Assembly, SE(3) Pose Estimation, Equivariant Features, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/](https://en.papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/)  
 
 ## TL;DR
 

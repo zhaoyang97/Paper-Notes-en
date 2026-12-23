@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 067f821612628bf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiFo-Prompt: Prompting with Hindsight and Foresight for LLM-based Automatic Heuristic Design
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.13333](https://arxiv.org/abs/2508.13333)  
 **Code**: [GitHub](https://github.com/Challenger-XJTU/HiFo-Prompt)  
 **Area**: Model Compression  
-**Keywords**: Automatic Heuristic Design, LLM+Evolutionary Computation, Knowledge Management, Exploration-Exploitation Balance, Combinatorial Optimization
+**Keywords**: Automatic Heuristic Design, LLM+Evolutionary Computation, Knowledge Management, Exploration-Exploitation Balance, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/](https://en.papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/)  
 
 ## TL;DR
 The HiFo-Prompt framework is proposed, which enhances LLM-driven Automatic Heuristic Design (AHD) through two synergistic modules: Hindsight (retrospective knowledge pool) and Foresight (prospective evolutionary navigator), significantly outperforming existing methods on tasks such as TSP and FSSP.

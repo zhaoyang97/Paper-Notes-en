@@ -14,13 +14,17 @@ content_hash: ac08bab5db4adc28
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.35715](https://arxiv.org/abs/2610.35715)  
 **OpenReview**: [https://openreview.net/forum?id=qtothsftO6](https://openreview.net/forum?id=qtothsftO6)  
 **Area**: Learning Theory  
-**Keywords**: length generalization, statistical generalization bounds, fixed-precision transformers, partially ordered DFA, token budget allocation
+**Keywords**: length generalization, statistical generalization bounds, fixed-precision transformers, partially ordered DFA, token budget allocation  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/](https://en.papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/)  
 
 ## TL;DR
 This paper establishes the first joint quantitative generalization bounds in both sample size $N$ and training length $K$ for multi-layer fixed-precision transformers, proving that under a fixed token budget, increasing training sequence length (up to $K \sim |\Sigma|C$) can be exponentially more sample-efficient than adding more short examples.

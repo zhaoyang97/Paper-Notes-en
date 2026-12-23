@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e86c28b61080b395
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/on_code-induced_reasoning_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/on_code-induced_reasoning_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Code-Induced Reasoning in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LIv0bfJZIi](https://openreview.net/forum?id=LIv0bfJZIi)  
 **Code**: To be confirmed (Paper provides Code / Data links)  
 **Area**: LLM Reasoning  
-**Keywords**: Code training data, reasoning ability, controlled perturbations, data-centric analysis, supervised fine-tuning
+**Keywords**: Code training data, reasoning ability, controlled perturbations, data-centric analysis, supervised fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/on_code-induced_reasoning_in_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/on_code-induced_reasoning_in_llms/)  
 
 ## TL;DR
 This paper employs a data-centric controlled experimental framework (parallel instruction data for 10 programming languages + over ten types of structural/semantic perturbations + 3,331 experiments across 5 model families and 8 scales) to systematically dissect which specific parts of code data assist LLM reasoning. It concludes that the **structural skeleton** of code—rather than verbose surface details—is crucial; abstractions like pseudocode or flowcharts can equivalently substitute for code, and even corrupted code remains effective as long as surface regularity is preserved.

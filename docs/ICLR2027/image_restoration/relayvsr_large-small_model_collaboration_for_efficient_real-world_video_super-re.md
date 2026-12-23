@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 4ef43cda5783619f
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/) for clean math rendering, diagrams, and cross-venue search.
+
 # RelayVSR: Large-Small Model Collaboration for Efficient Real-World Video Super-Resolution
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.37850](https://arxiv.org/abs/2609.37850)  
 **Code**: [https://github.com/kopperx/RelayVSR](https://github.com/kopperx/RelayVSR)  
 **Area**: Image Restoration  
-**Keywords**: video super-resolution, large-small model collaboration, streaming inference, dual-memory transformer, reinforcement learning post-training
+**Keywords**: video super-resolution, large-small model collaboration, streaming inference, dual-memory transformer, reinforcement learning post-training  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/](https://en.papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/)  
 
 ## TL;DR
 RelayVSR delegates sparse keyframe reference latent generation to a one-step distilled large video model, super-resolves every frame with a 31.9M Dual-Memory Video Transformer that reuses persistent keyframe and rolling video memories, and bridges the collaboration gap via Video-Aware Reference Optimization (VARO), reaching 29.29 FPS and 13.82 GB peak GPU memory at 1080p on a single A100.

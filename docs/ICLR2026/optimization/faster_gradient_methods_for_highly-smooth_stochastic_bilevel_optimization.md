@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5dd710fa9ae5856d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster Gradient Methods for Highly-Smooth Stochastic Bilevel Optimization
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.02937](https://arxiv.org/abs/2509.02937)  
 **Code**: [GitHub](https://github.com/TrueNobility303/F2BA)  
 **Area**: Optimization  
-**Keywords**: bilevel optimization, stochastic optimization, finite difference, hyper-gradient estimation, complexity lower bound
+**Keywords**: bilevel optimization, stochastic optimization, finite difference, hyper-gradient estimation, complexity lower bound  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/](https://en.papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/)  
 
 ## TL;DR
 By reinterpreting the F2SA method as a forward difference approximation of the hyper-gradient, this work proposes the F2SA-p algorithmic family utilizing higher-order finite differences. Under high-order smoothness conditions, it improves the SFO complexity of stochastic bilevel optimization from $\tilde{\mathcal{O}}(\epsilon^{-6})$ to $\tilde{\mathcal{O}}(p\epsilon^{-4-2/p})$, and proves an $\Omega(\epsilon^{-4})$ lower bound indicating the method is nearly optimal for sufficiently large $p$.

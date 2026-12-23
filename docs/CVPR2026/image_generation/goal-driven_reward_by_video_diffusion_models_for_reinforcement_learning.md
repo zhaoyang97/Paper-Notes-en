@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cb99d46da44248c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/goal-driven_reward_by_video_diffusion_models_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/goal-driven_reward_by_video_diffusion_models_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Goal-Driven Reward by Video Diffusion Models for Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.00961](https://arxiv.org/abs/2512.00961)  
 **Code**: [https://qiwang067.github.io/genreward](https://qiwang067.github.io/genreward)  
 **Area**: Diffusion Models / Reinforcement Learning  
-**Keywords**: Video Diffusion Models, Goal-Driven Reward, Reinforcement Learning, Forward-Backward Representation, World Knowledge Transfer
+**Keywords**: Video Diffusion Models, Goal-Driven Reward, Reinforcement Learning, Forward-Backward Representation, World Knowledge Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/goal-driven_reward_by_video_diffusion_models_for_reinforcement_learning/](https://en.papernotes.org/CVPR2026/image_generation/goal-driven_reward_by_video_diffusion_models_for_reinforcement_learning/)  
 
 ## TL;DR
 The GenReward framework is proposed to utilize pre-trained video diffusion models for generating goal-conditioned videos. It guides reinforcement learning agents through two-tier goal-driven reward signals at the video and frame levels, significantly outperforming baselines on Meta-World robotic manipulation tasks without manual reward function design.

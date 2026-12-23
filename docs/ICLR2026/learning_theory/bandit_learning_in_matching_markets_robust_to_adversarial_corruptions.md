@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 644a47b576c6eed6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bandit Learning in Matching Markets Robust to Adversarial Corruptions
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CoWJc5ofDO](https://openreview.net/forum?id=CoWJc5ofDO)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Online Learning / Multi-armed Bandits  
-**Keywords**: Matching Markets, Multi-armed Bandits, Adversarial Corruptions, Robust Online Learning, Regret Bounds
+**Keywords**: Matching Markets, Multi-armed Bandits, Adversarial Corruptions, Robust Online Learning, Regret Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/](https://en.papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/)  
 
 ## TL;DR
 This paper investigates the decentralized bilateral matching market bandit learning problem under feedback corrupted by an adversary for the first time. It provides robust algorithms for cases where the total corruption $C$ is known and unknown: for known $C$, the confidence intervals of the classic ETGS are widened; for unknown $C$, a "multi-layer ETGS racing + sub-phase level synchronization" approach is used to adaptively resist arbitrary corruption. The paper proves player-optimal stable regret upper bounds and a matching lower bound.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 04ea5618e144494d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/an_analysis_of_concept_bottleneck_models_measuring_understanding_and_mitigating_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/an_analysis_of_concept_bottleneck_models_measuring_understanding_and_mitigating_/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Analysis of Concept Bottleneck Models: Measuring, Understanding, and Mitigating the Impact of Noisy Annotations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16705](https://arxiv.org/abs/2505.16705)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Concept Bottleneck Models, Noisy Annotations, Interpretability, Sharpness-Aware Minimization, Uncertainty-Guided Intervention
+**Keywords**: Concept Bottleneck Models, Noisy Annotations, Interpretability, Sharpness-Aware Minimization, Uncertainty-Guided Intervention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/an_analysis_of_concept_bottleneck_models_measuring_understanding_and_mitigating_/](https://en.papernotes.org/NeurIPS2025/interpretability/an_analysis_of_concept_bottleneck_models_measuring_understanding_and_mitigating_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ae05507c62a5f0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Generalizable Whole Brain Representations with High-Resolution Light-Sheet Data
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29842](https://arxiv.org/abs/2603.29842)  
 **Code**: [https://canvas.lightsheetdata.com](https://canvas.lightsheetdata.com)  
 **Area**: Object Detection  
-**Keywords**: Light-sheet fluorescence microscopy, whole-brain imaging, cell detection benchmark, self-supervised learning, foundation models
+**Keywords**: Light-sheet fluorescence microscopy, whole-brain imaging, cell detection benchmark, self-supervised learning, foundation models  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/](https://en.papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/)  
 
 ## TL;DR
 

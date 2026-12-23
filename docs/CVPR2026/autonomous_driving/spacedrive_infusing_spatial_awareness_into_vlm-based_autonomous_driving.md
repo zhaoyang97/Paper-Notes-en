@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eec28f03a26d7289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaceDrive: Infusing Spatial Awareness into VLM-based Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SpaceDrive_Infusing_Spatial_Awareness_into_VLM-based_Autonomous_Driving_CVPR_2026_paper.html)  
 **Code**: https://github.com/zhenghao2519/SpaceDrive  
 **Area**: Autonomous Driving / Multi-modal VLM  
-**Keywords**: VLM End-to-End Driving, 3D Position Encoding, Spatial Awareness, Trajectory Regression, Closed-loop Planning
+**Keywords**: VLM End-to-End Driving, 3D Position Encoding, Spatial Awareness, Trajectory Regression, Closed-loop Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/)  
 
 ## TL;DR
 SpaceDrive replaces the conventional practice in VLM-based end-to-end driving—generating coordinates digit-by-digit as text—with a unified 3D Position Encoding (PE). The same sine-cosine PE is superimposed on visual tokens, used to replace coordinate tokens in text, and used to encode ego-states. Finally, a regressive PE decoder outputs trajectory coordinates directly. It achieves SOTA among VLM methods in nuScenes open-loop benchmarks and a second-best score of 78.02 in Bench2Drive closed-loop testing.

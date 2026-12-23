@@ -14,13 +14,17 @@ content_hash: 771e5cf40454ad07
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recognizing Signomial Convexity is Hard
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.01812](https://arxiv.org/abs/2610.01812)  
 **OpenReview**: [https://openreview.net/forum?id=WoWPD7sfty](https://openreview.net/forum?id=WoWPD7sfty)  
 **Area**: Optimization  
-**Keywords**: signomial optimization, convexity recognition, log-log convexity, strong NP-hardness, gap-preserving reduction
+**Keywords**: signomial optimization, convexity recognition, log-log convexity, strong NP-hardness, gap-preserving reduction  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/](https://en.papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/)  
 
 ## TL;DR
 This paper proves that recognizing all three tractable forms of signomial convexity—original-variable convexity, log-coordinate convexity, and log-log convexity—is strongly NP-hard both on compact box domains and globally over the entire domain.

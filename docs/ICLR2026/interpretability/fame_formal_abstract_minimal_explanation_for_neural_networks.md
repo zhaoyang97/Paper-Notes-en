@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1a7822b47d4b492b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAME: Formal Abstract Minimal Explanation for Neural Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1a7822b47d4b492b
 **Code**: DECOMON (https://github.com/airbus/decomon), the paper has not released a separate FAME repository  
 **Area**: Formal Explainability / Provably Abductive Explanations  
 **Keywords**: Abductive Explanation (AXp), Formal XAI, Abstract Interpretation, LiRPA/CROWN, Perturbation Domain, Neural Network Verification  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/](https://en.papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/)  
 
 ## TL;DR
 FAME establishes "Abductive Explanations" on the foundation of abstract interpretation. By using LiRPA bounds to prove and prune a batch of irrelevant features simultaneously, it overcomes the bottleneck of traditional formal XAI’s dependence on "feature traversal order." This scales provable minimal explanations to large networks like ResNet for the first time.

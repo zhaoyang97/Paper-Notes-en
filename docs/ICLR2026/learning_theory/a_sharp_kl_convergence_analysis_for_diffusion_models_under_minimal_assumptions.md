@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fba269c0178a4143
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Sharp KL Convergence Analysis for Diffusion Models under Minimal Assumptions
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c8Ft3246KD](https://openreview.net/forum?id=c8Ft3246KD)  
 **Code**: None  
 **Area**: Learning Theory / Diffusion Model Convergence Analysis  
-**Keywords**: Diffusion Models, KL Convergence, Probability Flow ODE, Stochastic Localization, Discretization Error
+**Keywords**: Diffusion Models, KL Convergence, Probability Flow ODE, Stochastic Localization, Discretization Error  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/](https://en.papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/)  
 
 ## TL;DR
 This paper provides a sharper KL divergence convergence analysis for diffusion models (DDPM samplers) under the minimal assumption of "only $L^2$ accuracy of score estimation, without assuming any smoothness." By modeling the generation process as "one-step probability flow ODE + one small noise-addition step" and developing new proof techniques to handle the second-order spatial derivatives of the score (Laplacian), the iteration complexity required to achieve $\varepsilon^2$-KL is improved from the previous best $\tilde O(d/\varepsilon^2)$ to $\tilde O(d/\varepsilon)$. This reduces the dependence on accuracy $\varepsilon$ from quadratic to linear while maintaining linear dependence on the dimension $d$.

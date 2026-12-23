@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ab4354791784232
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/mixture_of_lookup_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/mixture_of_lookup_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Lookup Experts
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.15798](https://arxiv.org/abs/2503.15798)  
 **Code**: [Available](https://github.com/JieShibo/MoLE)  
 **Area**: LLM Efficiency  
-**Keywords**: Mixture-of-Experts, Lookup Table, Expert Offloading, Inference Acceleration, Model Deployment
+**Keywords**: Mixture-of-Experts, Lookup Table, Expert Offloading, Inference Acceleration, Model Deployment  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/mixture_of_lookup_experts/](https://en.papernotes.org/ICML2025/llm_efficiency/mixture_of_lookup_experts/)  
 
 ## TL;DR
 

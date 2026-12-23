@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8f7a997eb855efe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/tinyjudge_unverifiable_constraint_alignment_via_lightweight_specialist_ensembles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/tinyjudge_unverifiable_constraint_alignment_via_lightweight_specialist_ensembles/) for clean math rendering, diagrams, and cross-venue search.
+
 # TinyJudge: Unverifiable Constraint Alignment via Lightweight Specialist Ensembles
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.07520](https://arxiv.org/abs/2606.07520)  
 **Code**: To be confirmed  
 **Area**: Alignment RLHF / Instruction Following / Reward Modeling  
-**Keywords**: Unverifiable constraints, LLM-as-a-judge, Reward hacking, Specialist distillation, GRPO
+**Keywords**: Unverifiable constraints, LLM-as-a-judge, Reward hacking, Specialist distillation, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/tinyjudge_unverifiable_constraint_alignment_via_lightweight_specialist_ensembles/](https://en.papernotes.org/ACL2026/llm_alignment/tinyjudge_unverifiable_constraint_alignment_via_lightweight_specialist_ensembles/)  
 
 ## TL;DR
 To address low reward accuracy and slow training performance when using large models as judges (LLM-as-a-judge) for soft constraints in RLVR instruction following, TinyJudge first identifies that "only style/structure/semantic categories possess high generalizability among soft constraints." It then distills the judgment expertise of frontier models into several 0.6B small specialist models to form an ensemble reward. This increases reward accuracy by approximately 12%, accelerates judging by 6x, and reduces total training time by 3x, while improving the downstream instruction satisfaction rate by an average of approximately 10%.

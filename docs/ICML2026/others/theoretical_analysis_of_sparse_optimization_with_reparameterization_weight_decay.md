@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 097de3f577610fed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/theoretical_analysis_of_sparse_optimization_with_reparameterization_weight_decay/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/theoretical_analysis_of_sparse_optimization_with_reparameterization_weight_decay/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical Analysis of Sparse Optimization with Reparameterization, Weight Decay, and Adaptive Learning Rate
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 097de3f577610fed
 **Code**: https://github.com/childofcuriosity/rewa (Yes)  
 **Area**: Optimization Theory / Sparse Training  
 **Keywords**: Sparse Optimization, $\ell_p$ Regularization, Reparameterization, Weight Decay, Adaptive Learning Rate  
+**Web**: [https://en.papernotes.org/ICML2026/others/theoretical_analysis_of_sparse_optimization_with_reparameterization_weight_decay/](https://en.papernotes.org/ICML2026/others/theoretical_analysis_of_sparse_optimization_with_reparameterization_weight_decay/)  
 
 ## TL;DR
 This paper proposes ReWA: by reparameterizing the target variable as $\boldsymbol{x}=\boldsymbol{y}^{K}$, applying weight decay to $\boldsymbol{y}$, and utilizing a coordinate-wise adaptive step size $\eta_t \boldsymbol{y}^{M}/(\boldsymbol{y}^{K-1}+\epsilon)$, it equivalently transforms the non-optimizable $\ell_p\;(0<p<1)$ sparse regularization into a trainable objective with bounded gradients and resistance to zero-saddle points. Sparsity improvements over $\ell_1$ are validated using ResNet on CIFAR-10 / ImageNet.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be4cb8b967203b0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/agree_disagree_explain_decomposing_human_label_variation_in_nli_through_the_lens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/agree_disagree_explain_decomposing_human_label_variation_in_nli_through_the_lens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agree, Disagree, Explain: Decomposing Human Label Variation in NLI through the Lens of Explanations
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.16458](https://arxiv.org/abs/2510.16458)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Annotation Disagreement, Natural Language Inference, LiTEx Taxonomy, Reasoning Strategies, Human Label Variation
+**Keywords**: Annotation Disagreement, Natural Language Inference, LiTEx Taxonomy, Reasoning Strategies, Human Label Variation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/agree_disagree_explain_decomposing_human_label_variation_in_nli_through_the_lens/](https://en.papernotes.org/ACL2026/llm_nlp/agree_disagree_explain_decomposing_human_label_variation_in_nli_through_the_lens/)  
 
 ## TL;DR
 

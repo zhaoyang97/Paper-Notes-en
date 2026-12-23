@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4d8beb2ed29de4fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning-Augmented Hierarchical Clustering
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05495](https://arxiv.org/abs/2506.05495)  
 **Code**: None  
 **Area**: Algorithms / Clustering  
-**Keywords**: hierarchical clustering, learning-augmented algorithms, splitting oracle, Dasgupta objective, approximation algorithms
+**Keywords**: hierarchical clustering, learning-augmented algorithms, splitting oracle, Dasgupta objective, approximation algorithms  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/](https://en.papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/)  
 
 ## TL;DR
 This paper investigates leveraging side information from a splitting oracle to bypass the approximation hardness barriers of hierarchical clustering, achieving an $O(1)$-approximation for the Dasgupta objective and a $(1-o(1))$-approximation for the Moseley-Wang objective, with extensions to streaming and parallel computing settings.

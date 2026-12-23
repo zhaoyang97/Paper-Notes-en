@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac1d8e808c5a1e72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Shared Knowledge Hurts: Spectral Over-Accumulation in Model Merging
 
 **Conference**: ICML2026  
 **arXiv**: [2602.05536](https://arxiv.org/abs/2602.05536)  
 **Code**: https://github.com/lyymuwu/SVC  
 **Area**: Optimization  
-**Keywords**: Model Merging, Spectral Calibration, Singular Values, Task Vectors, Data-free Post-processing
+**Keywords**: Model Merging, Spectral Calibration, Singular Values, Task Vectors, Data-free Post-processing  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/](https://en.papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/)  
 
 ## TL;DR
 This paper identifies that model merging suffers not only from task conflicts but also from the redundant accumulation of shared spectral directions into excessively large singular values. It proposes Singular Value Calibration (SVC), a training-free and data-free method that recalibrates singular values without altering singular vectors, consistently improving merging performance across vision and language tasks.

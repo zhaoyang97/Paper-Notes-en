@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 511e797a9d6d5c84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Instruct for Visual Instruction Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.22215](https://arxiv.org/abs/2503.22215)  
 **Code**: [https://github.com/Feng-Hong/L2T](https://github.com/Feng-Hong/L2T)  
 **Area**: Multimodal VLM
-**Keywords**: visual instruction tuning, L2T, MLLM, loss function, hallucination, captioning
+**Keywords**: visual instruction tuning, L2T, MLLM, loss function, hallucination, captioning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/)  
 
 ## TL;DR
 This paper proposes L2T (Learning to Instruct), which improves visual instruction tuning solely by extending the training loss to cover the instruction sequence (rather than computing loss on responses only). Without additional data and with virtually zero computational overhead, L2T achieves up to 9% relative improvement across 16 multimodal benchmarks, an 18% gain on captioning tasks, and notable hallucination reduction.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46ee3a92f21fe965
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time Reversal Symmetry for Efficient Robotic Manipulations in Deep Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13925](https://arxiv.org/abs/2505.13925)  
 **Code**: [https://github.com/jyp9961/TR-DRL](https://github.com/jyp9961/TR-DRL)  
 **Area**: Reinforcement Learning
-**Keywords**: time reversal symmetry, data augmentation, reward shaping, robotic manipulation, sample efficiency
+**Keywords**: time reversal symmetry, data augmentation, reward shaping, robotic manipulation, sample efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/](https://en.papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/)  
 
 ## TL;DR
 This paper proposes the TR-DRL framework, which exploits time reversal symmetry in robotic manipulation tasks—via trajectory reversal augmentation (for fully reversible transitions) and time-reversal-guided potential-based reward shaping (for partially reversible transitions)—to significantly improve sample efficiency and final performance of DRL on paired tasks (e.g., door opening/closing).

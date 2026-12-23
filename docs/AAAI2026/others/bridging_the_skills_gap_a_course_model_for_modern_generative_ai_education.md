@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 461854b9c473716d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/bridging_the_skills_gap_a_course_model_for_modern_generative_ai_education/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/bridging_the_skills_gap_a_course_model_for_modern_generative_ai_education/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Skills Gap: A Course Model for Modern Generative AI Education
 
 **Conference**: AAAI 2026 (EAAI Symposium)  
 **arXiv**: [2511.11757](https://arxiv.org/abs/2511.11757)  
 **Code**: None  
 **Area**: AI Education  
-**Keywords**: Generative AI Education, Curriculum Design, Skills Gap, Computer Science Education, Software Development
+**Keywords**: Generative AI Education, Curriculum Design, Skills Gap, Computer Science Education, Software Development  
+**Web**: [https://en.papernotes.org/AAAI2026/others/bridging_the_skills_gap_a_course_model_for_modern_generative_ai_education/](https://en.papernotes.org/AAAI2026/others/bridging_the_skills_gap_a_course_model_for_modern_generative_ai_education/)  
 
 ## TL;DR
 

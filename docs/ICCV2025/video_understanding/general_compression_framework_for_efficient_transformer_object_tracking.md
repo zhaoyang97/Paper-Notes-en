@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed100e6001fefb2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/general_compression_framework_for_efficient_transformer_object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/general_compression_framework_for_efficient_transformer_object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # General Compression Framework for Efficient Transformer Object Tracking
 
 **Conference**: ICCV 2025
 **arXiv**: [2409.17564](https://arxiv.org/abs/2409.17564)  
 **Code**: [GitHub](https://github.com/honglyhly/CompressTracker) (code available as stated in the paper)  
 **Area**: Video Understanding
-**Keywords**: Object Tracking, Model Compression, Knowledge Distillation, Transformer, Efficient Inference
+**Keywords**: Object Tracking, Model Compression, Knowledge Distillation, Transformer, Efficient Inference  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/general_compression_framework_for_efficient_transformer_object_tracking/](https://en.papernotes.org/ICCV2025/video_understanding/general_compression_framework_for_efficient_transformer_object_tracking/)  
 
 ## TL;DR
 

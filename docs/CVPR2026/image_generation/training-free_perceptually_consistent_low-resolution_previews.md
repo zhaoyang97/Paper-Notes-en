@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e559b71411154bc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-free, Perceptually Consistent Low-Resolution Previews with High-Resolution Image for Efficient Workflows of Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Training-free_Perceptually_Consistent_Low-Resolution_Previews_with_High-Resolution_Image_for_Efficient_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Preview generation, flow matching, commutator condition, training-free, inference acceleration
+**Keywords**: Preview generation, flow matching, commutator condition, training-free, inference acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/](https://en.papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/)  
 
 ## TL;DR
 To alleviate the high-resolution (HR) computational burden during the user's "seed/prompt trial-and-error" stage, this paper proposes a **training-free** low-resolution (LR) "preview" generation method. The goal of "perceptual consistency between LR and HR" is reformulated as a **commutator-zero condition** between the flow matching model and the downsampling operator. This condition is approximately satisfied during sampling via "optimal downsampling matrix selection" and "commutator-zeroing guidance," saving up to 33% of computation while preserving composition and color consistency. When combined with temporal acceleration, it achieves a 3.05× speedup.

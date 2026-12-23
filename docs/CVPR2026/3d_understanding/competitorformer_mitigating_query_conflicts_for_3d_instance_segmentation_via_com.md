@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 75efddb9cf9750b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/competitorformer_mitigating_query_conflicts_for_3d_instance_segmentation_via_com/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/competitorformer_mitigating_query_conflicts_for_3d_instance_segmentation_via_com/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompetitorFormer: Mitigating Query Conflicts for 3D Instance Segmentation via Competitive Strategy
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 75efddb9cf9750b0
 **Code**: https://github.com/DuanchuWang/CompetitorFormer  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3D instance segmentation, Transformer decoder, query conflict, competitive modeling, ScanNet  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/competitorformer_mitigating_query_conflicts_for_3d_instance_segmentation_via_com/](https://en.papernotes.org/CVPR2026/3d_understanding/competitorformer_mitigating_query_conflicts_for_3d_instance_segmentation_via_com/)  
 
 ## TL;DR
 To address the persistent issue of "multiple queries competing for the same object leading to mask fragmentation" in Transformer-based 3D instance segmentation, this paper introduces a Query Competition Layer. This layer explicitly calculates the "competitive landscape" (identifying the strongest spatial overlap and dominant/subordinate roles) for each query before each decoding stage. Combined with modified self-attention and cross-attention to enable "winner-take-all" dynamics, the method achieves faster convergence and SOTA performance across four benchmarks: ScanNetV2/200, S3DIS, and ScanNet++V2.

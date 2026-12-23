@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: def4012e3789e317
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # BasisKV: Value Latents for Communication and Key Routing
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=rkwjB4SHlt](https://openreview.net/forum?id=rkwjB4SHlt)  
 **Code**: [https://github.com/alexz949/BasisKV](https://github.com/alexz949/BasisKV)  
 **Area**: LLM Efficiency  
-**Keywords**: KV cache compression, tensor-parallel communication, low-rank factorization, sparse attention, Key routing
+**Keywords**: KV cache compression, tensor-parallel communication, low-rank factorization, sparse attention, Key routing  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing/](https://en.papernotes.org/ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing/)  
 
 ## TL;DR
 BasisKV introduces a communication-aware, post-training low-rank KV cache method that jointly fits source-preserving low-rank factors against the complete tensor-parallel attention output so the same compressed Value latent simultaneously reduces Value-cache width, cuts AllGather communication, and assists sparse Key page routing—achieving up to $1.42\times$ end-to-end speedup on 8-GPU L40S tensor-parallel inference and $1.63\times$ attention-block ($1.25\times$ full-model) decode speedup at 128K context.

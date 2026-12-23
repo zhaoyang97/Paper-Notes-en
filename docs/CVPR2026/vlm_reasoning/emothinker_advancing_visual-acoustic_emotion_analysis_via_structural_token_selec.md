@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14fcb1279fe113d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmoThinker: Advancing Visual-Acoustic Emotion Analysis via Structural Token Selection and Chain-of-Thought Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EmoThinker_Advancing_Visual-Acoustic_Emotion_Analysis_via_Structural_Token_Selection_and_CVPR_2026_paper.html)  
 **Code**: Yes (The paper claims the code and dataset are open-sourced; no explicit link is provided in the main text ⚠️ Refer to the original text)  
 **Area**: Multi-modal VLM  
-**Keywords**: Multi-modal Emotion Analysis, Structural Token Selection, Chain-of-Emotion-Thought, Visual-Acoustic Alignment, Cross-modal Reasoning
+**Keywords**: Multi-modal Emotion Analysis, Structural Token Selection, Chain-of-Emotion-Thought, Visual-Acoustic Alignment, Cross-modal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/](https://en.papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/)  
 
 ## TL;DR
 EmoThinker transforms visual-acoustic emotion analysis from "implicit fusion" to "explicit step-by-step reasoning": the visual end uses structural token selection to separate facial focal regions from text-conditioned backgrounds, while the audio end utilizes text-guided attention to refine paralinguistic features. Combined with the first CoET dataset featuring step-by-step reasoning chains for LoRA post-training, it achieves new SOTA on five benchmarks such as DFEW (with a 10.5% Gain in zero-shot WAR on DFEW).

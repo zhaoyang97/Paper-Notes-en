@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fdd07ce3a86940e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/agentic_plan_caching_test-time_memory_for_fast_and_cost-efficient_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/agentic_plan_caching_test-time_memory_for_fast_and_cost-efficient_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Plan Caching: Test-Time Memory for Fast and Cost-Efficient LLM Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.14852](https://arxiv.org/abs/2506.14852)  
 **Code**: None  
 **Area**: LLM Agent / LLM Efficiency
-**Keywords**: Agent caching, plan templates, test-time memory, inference cost optimization, Plan-Act paradigm
+**Keywords**: Agent caching, plan templates, test-time memory, inference cost optimization, Plan-Act paradigm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/agentic_plan_caching_test-time_memory_for_fast_and_cost-efficient_llm_agents/](https://en.papernotes.org/NeurIPS2025/llm_agent/agentic_plan_caching_test-time_memory_for_fast_and_cost-efficient_llm_agents/)  
 
 ## TL;DR
 This paper proposes Agentic Plan Caching (APC), which extracts structured plan templates from agent execution logs and reuses them via keyword-matching cache hits with a small model for adaptation. APC reduces cost by 50.31% and latency by 27.28% on average while retaining 96.61% of accuracy-optimal performance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57d40e7b34e76c95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vectorark_learning_practical_image_vectorization_with_rounded_polygon_representa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vectorark_learning_practical_image_vectorization_with_rounded_polygon_representa/) for clean math rendering, diagrams, and cross-venue search.
+
 # VectorArk: Learning Practical Image Vectorization with Rounded Polygon Representation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.24398](https://arxiv.org/abs/2605.24398)  
 **Code**: None  
 **Area**: Image Generation / Image Vectorization / Multimodal LLM  
-**Keywords**: Image Vectorization, SVG Generation, Rounded Polygon Representation, Degradation Model, Test-time Scaling
+**Keywords**: Image Vectorization, SVG Generation, Rounded Polygon Representation, Degradation Model, Test-time Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vectorark_learning_practical_image_vectorization_with_rounded_polygon_representa/](https://en.papernotes.org/CVPR2026/image_generation/vectorark_learning_practical_image_vectorization_with_rounded_polygon_representa/)  
 
 ## TL;DR
 VectorArk redesigns the "Raster to Vector (SVG)" task into a generative-model-friendly rounded polygon representation. Combined with outline-based input, vectorization-driven degradation training, and DINO-ranked test-time scaling, a multimodal LLM with only 1B parameters significantly outperforms StarVector and OmniSVG in geometric completeness and artifact removal on real-world tasks (including T2I outputs).

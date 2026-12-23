@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96a815ba7d4a0e92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/) for clean math rendering, diagrams, and cross-venue search.
+
 # STARC-9: A Large-scale Dataset for Multi-Class Tissue Classification for CRC Histopathology
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00383](https://arxiv.org/abs/2511.00383)  
 **Code**: [GitHub](https://github.com/Path2AI/STARC-9)  
 **Area**: Medical Imaging
-**Keywords**: Colorectal Cancer, Tissue Classification, Dataset, Histopathology, Deep Clustering
+**Keywords**: Colorectal Cancer, Tissue Classification, Dataset, Histopathology, Deep Clustering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/](https://en.papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/)  
 
 ## TL;DR
 

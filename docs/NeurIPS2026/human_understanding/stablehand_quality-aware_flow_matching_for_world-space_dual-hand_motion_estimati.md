@@ -17,6 +17,9 @@ tags:
 - Robot Policy Learning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/) for clean math rendering, diagrams, and cross-venue search.
+
 # StableHand: Quality-Aware Flow Matching for World-Space Dual-Hand Motion Estimation from Egocentric Video
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.18553](https://arxiv.org/abs/2605.18553)  
 **Code**: [https://huajian-zeng.github.io/projects/stablehand](https://huajian-zeng.github.io/projects/stablehand)  
 **Area**: Human Understanding  
-**Keywords**: Egocentric Dual-Hand Motion, Flow Matching, Diffusion Transformer, Quality-Aware Generation, Robot Policy Learning
+**Keywords**: Egocentric Dual-Hand Motion, Flow Matching, Diffusion Transformer, Quality-Aware Generation, Robot Policy Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/](https://en.papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/)  
 
 ## TL;DR
 Addressing catastrophic drift from out-of-view hands and severe interaction occlusions in egocentric video, StableHand introduces a quality-aware flow-matching framework that decomposes observation confidence into a four-channel signal (wrist and fingers per hand), seamlessly unifying reliable observation anchoring and prior-driven motion inpainting via adaptive noise scheduling, velocity zeroing, AdaLN modulation, and matched ODE initialization.

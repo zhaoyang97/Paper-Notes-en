@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bac461ad2c2ad3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCTS-SQL: Light-Weight LLMs can Master the Text-to-SQL through Monte Carlo Tree Search
 
 **Conference**: AAAI 2026
 **arXiv**: [2501.16607](https://arxiv.org/abs/2501.16607)  
 **Code**: Available  
 **Area**: LLM Evaluation
-**Keywords**: Text-to-SQL, Monte Carlo Tree Search, Lightweight Models, Prefix Caching, Schema Pruning
+**Keywords**: Text-to-SQL, Monte Carlo Tree Search, Lightweight Models, Prefix Caching, Schema Pruning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/](https://en.papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/)  
 
 ## TL;DR
 This paper proposes MCTS-SQL, enabling lightweight LLMs (e.g., Qwen-1.5B) to achieve strong Text-to-SQL performance via Monte Carlo Tree Search — a three-component architecture (Selector for schema pruning + Direct Generator for initial SQL generation + MCTS-Refiner for iterative refinement), combined with a prefix caching mechanism that reduces inference time by 53%. Qwen-1.5B achieves 40.69% execution accuracy on BIRD, surpassing ChatGPT-3.5.

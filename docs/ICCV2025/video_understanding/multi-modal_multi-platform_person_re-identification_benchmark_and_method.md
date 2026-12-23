@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fb3b04c8c14f7ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/multi-modal_multi-platform_person_re-identification_benchmark_and_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/multi-modal_multi-platform_person_re-identification_benchmark_and_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-modal Multi-platform Person Re-Identification: Benchmark and Method
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.17096](https://arxiv.org/abs/2503.17096)  
 **Code**: [GitHub](https://mp-reid.github.io/)  
 **Area**: Video Understanding
-**Keywords**: Person Re-Identification, Multi-modal, Multi-platform, Prompt Learning, CLIP
+**Keywords**: Person Re-Identification, Multi-modal, Multi-platform, Prompt Learning, CLIP  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/multi-modal_multi-platform_person_re-identification_benchmark_and_method/](https://en.papernotes.org/ICCV2025/video_understanding/multi-modal_multi-platform_person_re-identification_benchmark_and_method/)  
 
 ## TL;DR
 

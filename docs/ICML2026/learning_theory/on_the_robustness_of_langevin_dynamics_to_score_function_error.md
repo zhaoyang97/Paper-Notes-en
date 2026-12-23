@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 245ddfe811947a53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/on_the_robustness_of_langevin_dynamics_to_score_function_error/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/on_the_robustness_of_langevin_dynamics_to_score_function_error/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Robustness of Langevin Dynamics to Score Function Error
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.11319](https://arxiv.org/abs/2603.11319)  
 **Code**: None (Theory + Synthetic Experiments)  
 **Area**: Learning Theory / Generative Models / Score-based Sampling  
-**Keywords**: Langevin Dynamics, Diffusion Models, Score Estimation Error, Total Variation Distance, Data Initialization
+**Keywords**: Langevin Dynamics, Diffusion Models, Score Estimation Error, Total Variation Distance, Data Initialization  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/on_the_robustness_of_langevin_dynamics_to_score_function_error/](https://en.papernotes.org/ICML2026/learning_theory/on_the_robustness_of_langevin_dynamics_to_score_function_error/)  
 
 ## TL;DR
 This paper proves a counter-intuitive negative result: even when the $L^2$ (or even $L^p$) estimation error of the score function is arbitrarily small, Langevin dynamics in high dimensions may fail to sample from the target distribution in any polynomial time (with a Total Variation distance as high as $1-e^{-\Omega(d)}$). Conversely, diffusion models succeed in polynomial time under similar conditions—arguing from a new perspective that "diffusion models are more reliable than Langevin dynamics" and providing a practical warning: when using data initialization, one must use fresh samples not involved in training the score.

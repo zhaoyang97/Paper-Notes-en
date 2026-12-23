@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cd1630178debcb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/assemblybench_physics-aware_assembly_of_complex_industrial_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/assemblybench_physics-aware_assembly_of_complex_industrial_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # AssemblyBench: Physics-Aware Assembly of Complex Industrial Objects
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.12845](https://arxiv.org/abs/2605.12845)  
 **Code**: https://merl.com/research/highlights/assemblybench (Project Page)  
 **Area**: Robotics  
-**Keywords**: Industrial Assembly, 6-DoF Trajectory Prediction, Multimodal Instruction, Physics Simulation Evaluation, Point Cloud
+**Keywords**: Industrial Assembly, 6-DoF Trajectory Prediction, Multimodal Instruction, Physics Simulation Evaluation, Point Cloud  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/assemblybench_physics-aware_assembly_of_complex_industrial_objects/](https://en.papernotes.org/CVPR2026/robotics/assemblybench_physics-aware_assembly_of_complex_industrial_objects/)  
 
 ## TL;DR
 To address the limitations of existing assembly datasets focusing only on "final poses and IKEA furniture," this paper presents AssemblyBench, a synthetic dataset featuring 2,789 complex industrial objects with step-by-step multimodal instructions and 6-DoF assembly trajectories. It introduces AssemblyDyno, a Transformer-based model that jointly predicts the assembly sequence and part trajectories in a single forward pass. It is the first to evaluate "physical feasibility" by executing predicted trajectories in a physics simulator—under identical settings, AssemblyDyno achieves a ~33% assembly success rate in the simulator, whereas the previous SOTA achieves only ~3%.

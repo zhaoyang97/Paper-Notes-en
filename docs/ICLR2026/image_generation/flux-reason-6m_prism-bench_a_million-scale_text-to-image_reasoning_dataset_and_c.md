@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0135e1c641985a18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLUX-Reason-6M & PRISM-Bench: A Million-Scale Text-to-Image Reasoning Dataset and Comprehensive Benchmark
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0135e1c641985a18
 **Code**: [https://github.com/rongyaofang/prism-bench](https://github.com/rongyaofang/prism-bench)  
 **Area**: Image Generation / Text-to-Image Datasets and Evaluation  
 **Keywords**: Text-to-image, reasoning dataset, Generating Chain-of-Thought (GCoT), evaluation benchmark, bilingual, VLM-as-Judge  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/](https://en.papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/)  
 
 ## TL;DR
 This work constructs FLUX-Reason-6M, a reasoning-oriented text-to-image dataset containing 6 million FLUX-generated images and 20 million bilingual descriptions (core feature: "Generating Chain-of-Thought, GCoT" annotations). It also introduces PRISM-Bench, a fine-grained evaluation benchmark with seven tracks using advanced VLMs as judges, revealing the actual performance gap between open-source and closed-source text-to-image models in dimensions like text rendering and long-text instruction following.

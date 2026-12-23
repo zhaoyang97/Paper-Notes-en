@@ -11,6 +11,9 @@ date: 2026-05-08
 content_hash: 50149267ca9d94d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diff-Tracker: Text-to-Image Diffusion Models are Unsupervised Trackers
 
 **Conference**: ECCV 2024  
@@ -18,6 +21,7 @@ content_hash: 50149267ca9d94d1
 **Code**: None  
 **Area**: Visual Tracking / Diffusion Models  
 **Keywords**: None  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/](https://en.papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/)  
 
 ## TL;DR
 

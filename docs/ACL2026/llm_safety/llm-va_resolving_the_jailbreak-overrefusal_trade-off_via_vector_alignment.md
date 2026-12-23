@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c376e9c53a678bf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-VA: Resolving the Jailbreak-Overrefusal Trade-off via Vector Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.19487](https://arxiv.org/abs/2601.19487)  
 **Code**: https://hotbento.github.io/LLM-VA-Web/  
 **Area**: LLM Safety / Alignment / Representation Engineering  
-**Keywords**: jailbreak, over-refusal, vector steering, SVM probe, closed-form weight update
+**Keywords**: jailbreak, over-refusal, vector steering, SVM probe, closed-form weight update  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/](https://en.papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/)  
 
 ## TL;DR
 LLM-VA discovers that LLMs encode "whether to answer" (answer vector $v_a$) and "input safety" (benign vector $v_b$) into two nearly orthogonal directions internally, leading to a persistent trade-off between jailbreak and over-refusal. By performing closed-form minimal-norm weight updates to align $v_a$ and $v_b$, the model's "willingness to answer" becomes causally dependent on "input safety." Evaluated on 12 LLMs, it achieves an F1 score 11.45% higher than the strongest baseline with only a 4.08% utility drop, requiring no fine-tuning or architectural modifications.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b783ddacf7d90bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.27437](https://arxiv.org/abs/2603.27437)  
 **Code**: [https://spatial-stack.github.io/](https://spatial-stack.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D Spatial Reasoning, Geometry-Language Fusion, Hierarchical Feature Fusion, VLM, VGGT
+**Keywords**: 3D Spatial Reasoning, Geometry-Language Fusion, Hierarchical Feature Fusion, VLM, VGGT  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/)  
 
 ## TL;DR
 The SpatialStack framework is proposed to inject multi-layer geometric features from a multi-view geometry encoder (VGGT) layer-by-layer into different layers of an LLM decoder (rather than fusing only the last layer). Through hierarchical alignment—shallow layers for fine-grained spatial perception and deep layers for high-level semantic reasoning—it achieves open-source SOTA on multiple 3D spatial reasoning benchmarks.

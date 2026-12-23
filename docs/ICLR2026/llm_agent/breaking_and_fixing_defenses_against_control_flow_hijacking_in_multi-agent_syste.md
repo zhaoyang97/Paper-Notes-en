@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a095cb4154a228f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking and Fixing Defenses Against Control Flow Hijacking in Multi-Agent Systems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PNU9Rj5RDQ](https://openreview.net/forum?id=PNU9Rj5RDQ)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: Control Flow Hijacking, Multi-agent, Indirect Prompt Injection, Control Flow Integrity, Orchestration Layer Defense
+**Keywords**: Control Flow Hijacking, Multi-agent, Indirect Prompt Injection, Control Flow Integrity, Orchestration Layer Defense  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/](https://en.papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/)  
 
 ## TL;DR
 This paper first demonstrates that existing "alignment-check" defenses (e.g., LlamaFirewall) can be bypassed by meticulously rewritten Control Flow Hijacking (CFH) attacks. It then proposes CONTROLVALVE—a coordination-layer defense inspired by program Control Flow Integrity (CFI). During the task planning phase, it generates an "allowed agent call graph + per-edge context rules." During execution, it performs "narrow decisions" on each agent transition to verify if it exists in the graph and satisfies the edge rules. This approach reduces the attack success rate to 0% across all evaluated attacks without degrading performance on baseline tasks.

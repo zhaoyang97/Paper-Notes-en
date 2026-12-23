@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b4c2a05d6664c48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoTwin: Dreaming Body and View in First Person
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QFJkvv3zMi](https://openreview.net/forum?id=QFJkvv3zMi)  
 **Code**: https://egotwin.pages.dev/ (Project page; code repository not explicitly public)  
 **Area**: Video Generation / Human Motion Generation / Egocentric Generative Modeling  
-**Keywords**: First-person video generation, Joint video-motion modeling, Diffusion Transformer, Head-centric representation, Cross-modal temporal consistency
+**Keywords**: First-person video generation, Joint video-motion modeling, Diffusion Transformer, Head-centric representation, Cross-modal temporal consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/](https://en.papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/)  
 
 ## TL;DR
 EgoTwin jointly models "first-person video generation" and "human motion generation" within a single Diffusion Transformer. By utilizing a head-centric motion representation and cross-modal attention with causal constraints, the model ensures that the generated video perspective trajectories and human movements are synchronized in time and aligned geometrically.

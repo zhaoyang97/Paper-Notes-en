@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9070af10594494fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/g2lfrom_giga-scale_to_cancer-specific_large-scale_pathology_foundation_models_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/g2lfrom_giga-scale_to_cancer-specific_large-scale_pathology_foundation_models_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # G2L: From Giga-Scale to Cancer-Specific Large-Scale Pathology Foundation Models via Efficient Fine-Tuning
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.11176](https://arxiv.org/abs/2510.11176)  
 **Code**: N/A  
 **Area**: Computational Pathology / Foundation Models
-**Keywords**: Pathology Foundation Models, Knowledge Distillation, Model Compression, Cancer Specificity, Vision Transformer
+**Keywords**: Pathology Foundation Models, Knowledge Distillation, Model Compression, Cancer Specificity, Vision Transformer  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/g2lfrom_giga-scale_to_cancer-specific_large-scale_pathology_foundation_models_vi/](https://en.papernotes.org/AAAI2026/medical_imaging/g2lfrom_giga-scale_to_cancer-specific_large-scale_pathology_foundation_models_vi/)  
 
 ## TL;DR
 

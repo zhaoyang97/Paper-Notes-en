@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 165611ba409dd03a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/decoupling_the_class_label_and_the_target_concept_in_machine_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/decoupling_the_class_label_and_the_target_concept_in_machine_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling the Class Label and the Target Concept in Machine Unlearning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xpj0yeMhpz](https://openreview.net/forum?id=Xpj0yeMhpz)  
 **Code**: https://github.com/tmlr-group/TARF  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Class Unlearning, Target Concept Decoupling, Representational Gravity, Annealed Unlearning
+**Keywords**: Machine Unlearning, Class Unlearning, Target Concept Decoupling, Representational Gravity, Annealed Unlearning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/decoupling_the_class_label_and_the_target_concept_in_machine_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/decoupling_the_class_label_and_the_target_concept_in_machine_unlearning/)  
 
 ## TL;DR
 This paper points out that traditional class unlearning assumes "class label = target concept to be removed," whereas real-world deletion requests often involve a mismatch between the two. To address this, the authors decouple forget data, model output, and target concepts into three label domains, defining target/model/data mismatch tasks. They propose the TARF framework, which utilizes "representational gravity" to identify data sharing the same concept hidden in the remaining set, and employs a three-phase dynamic objective (annealed gradient ascent + target-aware gradient descent) to precisely extract the target concept and approximate the retrained model.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb32afab4d47c2d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think in Parallel, Answer as One: Logit Averaging for Open-Ended Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hvit36Dyzl](https://openreview.net/forum?id=hvit36Dyzl)  
 **Code**: None (Paper promises to open-source the one-step variant after vLLM v1 support stabilizes)  
 **Area**: LLM Inference  
-**Keywords**: Parallel Test-time Scaling, Logit Ensemble, Open-Ended Reasoning, Majority Voting, Thought Traces
+**Keywords**: Parallel Test-time Scaling, Logit Ensemble, Open-Ended Reasoning, Majority Voting, Thought Traces  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/)  
 
 ## TL;DR
 THINKMERGE is proposed: it allows an LLM to run $K$ reasoning chains in parallel. After each chain finishes its "thinking" phase, their next-token logits are arithmetically averaged and sampled during the "answer" stage. This extends "Majority Voting" from closed-ended questions to open-ended tasks like code generation and deep research agents where a "majority" cannot be defined. It is training-free and plug-and-play.

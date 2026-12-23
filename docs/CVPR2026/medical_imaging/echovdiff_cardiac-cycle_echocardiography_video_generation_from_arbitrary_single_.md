@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e84625421006ab2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/echovdiff_cardiac-cycle_echocardiography_video_generation_from_arbitrary_single_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/echovdiff_cardiac-cycle_echocardiography_video_generation_from_arbitrary_single_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoVDiff: Cardiac-Cycle Echocardiography Video Generation from Arbitrary Single Frame
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7e84625421006ab2
 **Code**: https://github.com/JsongZhang/Echo-V-Diff  
 **Area**: Medical Imaging / Diffusion Models / Video Generation  
 **Keywords**: Echocardiography, Cardiac Cycle, Phase-aware, Representation Diffusion, Single-frame Driven Video Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/echovdiff_cardiac-cycle_echocardiography_video_generation_from_arbitrary_single_/](https://en.papernotes.org/CVPR2026/medical_imaging/echovdiff_cardiac-cycle_echocardiography_video_generation_from_arbitrary_single_/)  
 
 ## TL;DR
 EchoVDiff explicitly equips echocardiogram video generation with a "cardiac phase axis." By fitting left ventricular area changes into a continuous cyclic phase via multi-task learning, and then using two phase-conditioned diffusion models to reconstruct physiologically consistent ED→ES→ED cardiac cycle videos from an **arbitrary single frame**, it reduces FVD from 630 to 535 on EchoNet-Dynamic.

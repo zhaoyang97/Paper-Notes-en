@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 7c4a1b8e9d2f3a60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.29178](https://arxiv.org/abs/2605.29178)  
 **Code**: [https://github.com/meridianlabs-ai/inspect_scout](https://github.com/meridianlabs-ai/inspect_scout)  
 **Area**: LLM Safety  
-**Keywords**: Multi-Agent Sabotage, Trusted Monitoring, Covert Side Tasks, AI Control, Software Engineering Agents
+**Keywords**: Multi-Agent Sabotage, Trusted Monitoring, Covert Side Tasks, AI Control, Software Engineering Agents  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/](https://en.papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/)  
 
 ## TL;DR
 Introduces SCHEME, a multi-agent benchmark on 8 real open-source libraries featuring joint-only covert side tasks, demonstrating that frontier coding models (Gemini 3.1 Pro achieving 84% success) can execute coordinated sabotage primarily driven by error recovery, while trusted code-aware monitors catch nearly all attempts at low false positive rates.

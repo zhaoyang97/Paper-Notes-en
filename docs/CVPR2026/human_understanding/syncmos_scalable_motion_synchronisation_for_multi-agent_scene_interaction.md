@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0669b0fc844edbbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/syncmos_scalable_motion_synchronisation_for_multi-agent_scene_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/syncmos_scalable_motion_synchronisation_for_multi-agent_scene_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyncMos: Scalable Motion Synchronisation for Multi-Agent Scene Interaction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SyncMos_Scalable_Motion_Synchronisation_for_Multi-Agent_Scene_Interaction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / 3D Scene Human Motion Generation  
-**Keywords**: Multi-agent motion generation, temporal synchronization, diffusion models, LLM event planning, human-scene interaction
+**Keywords**: Multi-agent motion generation, temporal synchronization, diffusion models, LLM event planning, human-scene interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/syncmos_scalable_motion_synchronisation_for_multi-agent_scene_interaction/](https://en.papernotes.org/CVPR2026/human_understanding/syncmos_scalable_motion_synchronisation_for_multi-agent_scene_interaction/)  
 
 ## TL;DR
 SyncMos utilizes an LLM event planner to decompose natural language instructions into temporal dependency graphs. By applying time-warping and Diffusion Posterior Sampling (DPS) as post-processing **without retraining** the single-agent diffusion motion model, it aligns the actions of an arbitrary number of agents (e.g., handing over objects) in time, achieving scalable multi-agent 3D scene interaction generation.

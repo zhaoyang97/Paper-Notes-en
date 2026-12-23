@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a07e7283a966d2f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/anyid_ultra-fidelity_universal_identity-preserving_video_generation_from_any_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/anyid_ultra-fidelity_universal_identity-preserving_video_generation_from_any_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyID: Ultra-Fidelity Universal Identity-Preserving Video Generation from Any Visual References
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_AnyID_Ultra-Fidelity_Universal_Identity-Preserving_Video_Generation_from_Any_Visual_References_CVPR_2026_paper.html)  
 **Code**: Project page https://johnneywang.github.io/AnyID-webpage (code to be confirmed)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Identity-preserving video generation, multi-reference, differential prompts, Diffusion Transformer, DPO
+**Keywords**: Identity-preserving video generation, multi-reference, differential prompts, Diffusion Transformer, DPO  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/anyid_ultra-fidelity_universal_identity-preserving_video_generation_from_any_vis/](https://en.papernotes.org/CVPR2026/video_generation/anyid_ultra-fidelity_universal_identity-preserving_video_generation_from_any_vis/)  
 
 ## TL;DR
 AnyID extends "identity-preserving video generation" from "one face only" to "accepting arbitrary multiple faces/half-body portraits/video clips". It uses a pre-trained VAE to uniformly encode these heterogeneous references into a DiT, designates one primary reference as an anchor, and pairs it with a differential prompt describing only "changes" to achieve precise attribute control. Synthesized with human preference DPO fine-tuning, it substantially outperforms existing single-reference methods in both identity fidelity and prompt controllability.

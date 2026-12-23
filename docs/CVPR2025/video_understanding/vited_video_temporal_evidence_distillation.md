@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c94a26c014db8f5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/vited_video_temporal_evidence_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/vited_video_temporal_evidence_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViTED: Video Temporal Evidence Distillation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12855](https://arxiv.org/abs/2503.12855)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video Question Answering, Chain-of-Evidence Reasoning, Temporal Grounding, Chain-of-Thought, Knowledge Distillation
+**Keywords**: Video Question Answering, Chain-of-Evidence Reasoning, Temporal Grounding, Chain-of-Thought, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/vited_video_temporal_evidence_distillation/](https://en.papernotes.org/CVPR2025/video_understanding/vited_video_temporal_evidence_distillation/)  
 
 ## TL;DR
 

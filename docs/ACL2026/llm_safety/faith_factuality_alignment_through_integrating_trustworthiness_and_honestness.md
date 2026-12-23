@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f7eb9c8ae7e7480
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAITH: Factuality Alignment through Integrating Trustworthiness and Honestness
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.10189](https://arxiv.org/abs/2604.10189)  
 **Code**: [https://github.com/xndong/FAITH](https://github.com/xndong/FAITH)  
 **Area**: Information Retrieval  
-**Keywords**: Factuality Alignment, Knowledge State Quadrants, Uncertainty Estimation, PPO, Retrieval Augmentation
+**Keywords**: Factuality Alignment, Knowledge State Quadrants, Uncertainty Estimation, PPO, Retrieval Augmentation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/](https://en.papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/)  
 
 ## TL;DR
 This paper proposes the FAITH framework, which maps LLM uncertainty signals (consistency + semantic entropy) to natural language descriptions of knowledge state quadrants (trustworthiness $\times$ honestness). It designs a fine-grained reward function considering uncertainty for PPO training and utilizes a RAG module to correct potential errors, systematically improving the factual accuracy of LLMs.

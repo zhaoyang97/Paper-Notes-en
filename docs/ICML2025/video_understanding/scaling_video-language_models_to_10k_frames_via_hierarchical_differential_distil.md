@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca17fd972422b479
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_understanding/scaling_video-language_models_to_10k_frames_via_hierarchical_differential_distil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_understanding/scaling_video-language_models_to_10k_frames_via_hierarchical_differential_distil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Video-Language Models to 10K Frames via Hierarchical Differential Distillation
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.02438](https://arxiv.org/abs/2504.02438)  
 **Code**: [Yes](https://github.com/steven-ccq/ViLAMP)  
 **Area**: Video Understanding / Video Language Models  
-**Keywords**: Long Video Understanding, Visual Token Compression, Keyframe Selection, Feature Fusion, Mixed-Precision
+**Keywords**: Long Video Understanding, Visual Token Compression, Keyframe Selection, Feature Fusion, Mixed-Precision  
+**Web**: [https://en.papernotes.org/ICML2025/video_understanding/scaling_video-language_models_to_10k_frames_via_hierarchical_differential_distil/](https://en.papernotes.org/ICML2025/video_understanding/scaling_video-language_models_to_10k_frames_via_hierarchical_differential_distil/)  
 
 ## TL;DR
 

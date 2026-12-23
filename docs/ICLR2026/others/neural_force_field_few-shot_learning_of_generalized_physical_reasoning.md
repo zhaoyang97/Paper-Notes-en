@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3c0dff8849d2907f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/neural_force_field_few-shot_learning_of_generalized_physical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/neural_force_field_few-shot_learning_of_generalized_physical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Force Field: Few-shot Learning of Generalized Physical Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.08987](https://arxiv.org/abs/2502.08987)  
 **Code**: [Project Page](https://neuralforcefield.github.io/)  
 **Area**: Others  
-**Keywords**: neural force field, Neural ODE, few-shot physical reasoning, ODE solver, interactive planning
+**Keywords**: neural force field, Neural ODE, few-shot physical reasoning, ODE solver, interactive planning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/neural_force_field_few-shot_learning_of_generalized_physical_reasoning/](https://en.papernotes.org/ICLR2026/others/neural_force_field_few-shot_learning_of_generalized_physical_reasoning/)  
 
 ## TL;DR
 

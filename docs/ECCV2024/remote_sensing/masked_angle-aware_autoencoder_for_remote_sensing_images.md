@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 136f50b950f641b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Angle-Aware Autoencoder for Remote Sensing Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.01946](https://arxiv.org/abs/2408.01946)  
 **Code**: [GitHub](https://github.com/benesakitam/MA3E)  
 **Area**: Remote Sensing  
-**Keywords**: Self-supervised learning, Masked image modeling, Rotational invariance, Optimal transport, Remote sensing images
+**Keywords**: Self-supervised learning, Masked image modeling, Rotational invariance, Optimal transport, Remote sensing images  
+**Web**: [https://en.papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/](https://en.papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)  
 
 ## TL;DR
 

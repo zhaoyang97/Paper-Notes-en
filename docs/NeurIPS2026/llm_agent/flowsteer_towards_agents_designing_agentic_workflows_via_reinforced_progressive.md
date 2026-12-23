@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 0acfab53a5a30aca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: 0acfab53a5a30aca
 **Code**: [https://anonymous.4open.science/r/FlowSteer-9B2E](https://anonymous.4open.science/r/FlowSteer-9B2E)  
 **Area**: LLM Agent  
 **Keywords**: Agentic Workflows, Reinforcement Learning, Canvas Editing, GRPO, Decoupled Designer-Executor Architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive/)  
 
 ## TL;DR
 

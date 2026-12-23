@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ebea468d4a03d0a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/political_bias_theory_grounded/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/political_bias_theory_grounded/) for clean math rendering, diagrams, and cross-venue search.
+
 # Only a Little to the Left: A Theory-grounded Measure of Political Bias in LLMs
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: ebea468d4a03d0a9
 **Code**: [https://github.com/MaFa211/theory_grounded_pol_bias](https://github.com/MaFa211/theory_grounded_pol_bias)  
 **Area**: LLM/NLP  
 **Keywords**: Political bias, LLM bias measurement, Political Compass Test, World Values Survey, prompt sensitivity, stance detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/political_bias_theory_grounded/](https://en.papernotes.org/ACL2025/llm_nlp/political_bias_theory_grounded/)  
 
 ## TL;DR
 

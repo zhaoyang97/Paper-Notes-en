@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 773fd932cc9b5fdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/backdoors_in_conditional_diffusion_threats_to_responsible_synthetic_data_pipelin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/backdoors_in_conditional_diffusion_threats_to_responsible_synthetic_data_pipelin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Backdoors in Conditional Diffusion: Threats to Responsible Synthetic Data Pipelines
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.04726](https://arxiv.org/abs/2507.04726)  
 **Code**: Not released (authors provide only sanitized reproduction scripts for safety reasons)  
 **Area**: Image Generation
-**Keywords**: backdoor attack, ControlNet, diffusion model, data poisoning, supply-chain security, clean fine-tuning
+**Keywords**: backdoor attack, ControlNet, diffusion model, data poisoning, supply-chain security, clean fine-tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/backdoors_in_conditional_diffusion_threats_to_responsible_synthetic_data_pipelin/](https://en.papernotes.org/AAAI2026/image_generation/backdoors_in_conditional_diffusion_threats_to_responsible_synthetic_data_pipelin/)  
 
 ## TL;DR
 

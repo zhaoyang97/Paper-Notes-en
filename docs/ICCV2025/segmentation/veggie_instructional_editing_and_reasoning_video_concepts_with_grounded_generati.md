@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12c69b19043a1ef8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/veggie_instructional_editing_and_reasoning_video_concepts_with_grounded_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/veggie_instructional_editing_and_reasoning_video_concepts_with_grounded_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # VEGGIE: Instructional Editing and Reasoning Video Concepts with Grounded Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14350](https://arxiv.org/abs/2503.14350)  
 **Code**: [https://veggie-gen.github.io/](https://veggie-gen.github.io/) (project page)  
 **Area**: Semantic Segmentation
-**Keywords**: Video Editing, Instructional Editing, Video Concept Grounding, Reasoning Segmentation, Unified Multi-Task Model
+**Keywords**: Video Editing, Instructional Editing, Video Concept Grounding, Reasoning Segmentation, Unified Multi-Task Model  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/veggie_instructional_editing_and_reasoning_video_concepts_with_grounded_generati/](https://en.papernotes.org/ICCV2025/segmentation/veggie_instructional_editing_and_reasoning_video_concepts_with_grounded_generati/)  
 
 ## TL;DR
 

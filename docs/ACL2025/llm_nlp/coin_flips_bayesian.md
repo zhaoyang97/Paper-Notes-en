@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 70070bd458e87d7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/coin_flips_bayesian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/coin_flips_bayesian/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enough Coin Flips Can Make LLMs Act Bayesian
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 70070bd458e87d7f
 **Code**: Yes (Project Page)  
 **Area**: LLM/NLP  
 **Keywords**: Bayesian inference, In-Context Learning, Probability estimation, Prior bias, Attention mechanism  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/coin_flips_bayesian/](https://en.papernotes.org/ACL2025/llm_nlp/coin_flips_bayesian/)  
 
 ## TL;DR
 

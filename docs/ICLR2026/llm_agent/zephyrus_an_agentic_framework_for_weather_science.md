@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1299e973fcacd9b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zephyrus: An Agentic Framework for Weather Science
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aVeaNahsID](https://openreview.net/forum?id=aVeaNahsID)  
 **Code**: https://github.com/Rose-STL-Lab/Zephyrus  
 **Area**: Agent / Weather Science / Tool Use / Benchmarking  
-**Keywords**: Weather Agent, Code Generation, ReAct, Tool Environment, WeatherBench 2
+**Keywords**: Weather Agent, Code Generation, ReAct, Tool Environment, WeatherBench 2  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/](https://en.papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/)  
 
 ## TL;DR
 This paper constructs the first agentic framework for weather science: using a unified Python tool environment (ZephyrusWorld), LLMs solve tasks by writing code to call weather data, forecasting models, and climate simulators. It includes two execution strategies (Direct / Reflective) and a benchmark (ZephyrusBench) containing 2,230 problems across 49 task categories. Results show an accuracy improvement of up to 44 percentage points over text-only baselines, though difficult tasks remain challenging.

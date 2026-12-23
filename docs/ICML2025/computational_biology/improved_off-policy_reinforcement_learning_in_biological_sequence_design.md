@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2594ce4168a03bc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Off-policy Reinforcement Learning in Biological Sequence Design
 
 **Conference**: ICML2025  
@@ -23,7 +26,8 @@ content_hash: 2594ce4168a03bc2
 **Authors**: Hyeonah Kim, Minsu Kim, Taeyoung Yun, Sanghyeok Choi, Emmanuel Bengio, Alex Hernández-García, Jinkyoo Park (KAIST, Mila)
 **Code**: To be confirmed  
 **Area**: Computational Biology  
-**Keywords**: biological sequence design, GFlowNets, off-policy RL, conservative search, active learning, proxy model
+**Keywords**: biological sequence design, GFlowNets, off-policy RL, conservative search, active learning, proxy model  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/](https://en.papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/)  
 
 ## TL;DR
 This paper proposes $\delta$-Conservative Search ($\delta$-CS), a novel off-policy search method for biological sequence design. By applying token-level noise injection (random masking with probability $\delta$) to high-scoring offline sequences and then denoising them with a GFlowNet policy, while adaptively adjusting the degree of conservatism based on proxy model uncertainty, $\delta$-CS significantly outperforms existing methods on DNA, RNA, protein, and peptide design tasks.

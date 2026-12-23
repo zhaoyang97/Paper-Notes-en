@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f59597ad1f758416
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/physisinone_visual_physics_learning_and_reasoning_in_one_suite/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/physisinone_visual_physics_learning_and_reasoning_in_one_suite/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysInOne: Visual Physics Learning and Reasoning in One Suite
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.09415](https://arxiv.org/abs/2604.09415)  
 **Code**: [https://vlar-group.github.io/PhysInOne.html](https://vlar-group.github.io/PhysInOne.html)  
 **Area**: Multimodal VLM/Physics Reasoning  
-**Keywords**: Physics Learning, Synthetic Dataset, World Models, Video Generation, Physics Reasoning
+**Keywords**: Physics Learning, Synthetic Dataset, World Models, Video Generation, Physics Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/physisinone_visual_physics_learning_and_reasoning_in_one_suite/](https://en.papernotes.org/CVPR2026/vlm_reasoning/physisinone_visual_physics_learning_and_reasoning_in_one_suite/)  
 
 ## TL;DR
 

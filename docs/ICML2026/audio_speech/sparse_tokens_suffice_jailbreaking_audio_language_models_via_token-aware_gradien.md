@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 373596a27fa0bcb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Tokens Suffice: Jailbreaking Audio Language Models via Token-Aware Gradient Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04700](https://arxiv.org/abs/2605.04700)  
 **Code**: Undisclosed  
 **Area**: Audio & Speech / AI Safety  
-**Keywords**: Audio Language Models, Jailbreaking Attacks, Sparse Optimization, Gradient Heterogeneity, Adversarial Perturbations
+**Keywords**: Audio Language Models, Jailbreaking Attacks, Sparse Optimization, Gradient Heterogeneity, Adversarial Perturbations  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/](https://en.papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/)  
 
 ## TL;DR
 This paper discovers that waveform gradients in Audio Language Model (ALM) jailbreak optimization are highly concentrated in a few tokens. It proposes TAGO, which updates only the waveform segments corresponding to the top-$\zeta$ high-energy tokens at each step. On Qwen3-Omni, retaining only 25% of tokens maintains an 86% LLM-judge jailbreak success rate (vs. 87% for full tokens).

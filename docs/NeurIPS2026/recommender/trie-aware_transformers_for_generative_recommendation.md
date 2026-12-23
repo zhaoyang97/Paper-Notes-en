@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/recommender/trie-aware_transformers_for_generative_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/recommender/trie-aware_transformers_for_generative_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trie-Aware Transformers for Generative Recommendation
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=oxoJ8MqY3p](https://openreview.net/forum?id=oxoJ8MqY3p)  
 **Paper**: [https://arxiv.org/abs/2602.21677](https://arxiv.org/abs/2602.21677)  
 **Area**: Recommender Systems  
-**Keywords**: generative recommendation / prefix tree / positional encoding / autoregressive model / hierarchical quantization
+**Keywords**: generative recommendation / prefix tree / positional encoding / autoregressive model / hierarchical quantization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/recommender/trie-aware_transformers_for_generative_recommendation/](https://en.papernotes.org/NeurIPS2026/recommender/trie-aware_transformers_for_generative_recommendation/)  
 
 ## TL;DR
 Addressing the limitation where generative recommenders flatten hierarchical semantic IDs into linear streams and disregard prefix tree (trie) topologies, TrieRec introduces trie-aware absolute positional encoding (TAE) to aggregate item-path context and topology-aware relative positional encoding (TRE) based on lowest common ancestors, delivering an average relative improvement of 8.83% across three major backbones.

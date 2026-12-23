@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 512ae19fa79ff277
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/menvagent_scalable_polyglot_environment_construction_for_verifiable_software_eng/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/menvagent_scalable_polyglot_environment_construction_for_verifiable_software_eng/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEnvAgent: Scalable Polyglot Environment Construction for Verifiable Software Engineering
 
 **Conference**: ICML2026  
 **arXiv**: [2601.22859](https://arxiv.org/abs/2601.22859)  
 **Code**: Open-sourced (The paper states that code/benchmark/dataset are on GitHub; refer to the original text for links)  
 **Area**: Code Intelligence / Software Engineering Agent  
-**Keywords**: Polyglot environment construction, Multi-agent, Verifiable reward, Environment reuse, SWE dataset
+**Keywords**: Polyglot environment construction, Multi-agent, Verifiable reward, Environment reuse, SWE dataset  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/menvagent_scalable_polyglot_environment_construction_for_verifiable_software_eng/](https://en.papernotes.org/ICML2026/code_intelligence/menvagent_scalable_polyglot_environment_construction_for_verifiable_software_eng/)  
 
 ## TL;DR
 MEnvAgent employs a "Plan-Execute-Verify" three-stage multi-agent closed-loop and an environment reuse mechanism to automatically build executable and verifiable (Fail-to-Pass) Docker environments for real-world repositories across 10 languages. On the self-constructed MEnvBench, it improves the F2P rate by 8.6% and reduces construction time by 43%, facilitating the creation of MEnvData-SWE, the largest polyglot verifiable SWE training set to date.

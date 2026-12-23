@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f577863911ab8844
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dyna-Mind: Learning to Simulate from Experience for Better AI Agents
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=F848aPzCJy](https://openreview.net/forum?id=F848aPzCJy)  
 **Code**: https://github.com/jasonyux/Dyna-Mind  
 **Area**: LLM Agent / Reinforcement Learning / World Models  
-**Keywords**: Agents, Mental Simulation, Long-horizon Tasks, GRPO, World Models
+**Keywords**: Agents, Mental Simulation, Long-horizon Tasks, GRPO, World Models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/](https://en.papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/)  
 
 ## TL;DR
 Dyna-Mind teaches (V)LM agents to perform mental simulations of future states before acting by "compressing real environment search trees into reasoning trajectories" (RESIM). It then employs Dyna-GRPO, which feeds "ground-truth future states" back into online RL to reinforce simulation capabilities, significantly outperforming GRPO/RLOO and Dyna-Think on Sokoban, ALFWorld, and AndroidWorld.

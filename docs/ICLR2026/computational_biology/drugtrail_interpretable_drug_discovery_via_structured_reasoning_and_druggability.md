@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 66764224f2e59f03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/drugtrail_interpretable_drug_discovery_via_structured_reasoning_and_druggability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/drugtrail_interpretable_drug_discovery_via_structured_reasoning_and_druggability/) for clean math rendering, diagrams, and cross-venue search.
+
 # DrugTrail: Interpretable Drug Discovery via Structured Reasoning and Druggability‑Tailored Preference Optimization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 66764224f2e59f03
 **Code**: TBD  
 **Area**: Computational Biology / LLM Reasoning / Reinforcement Learning  
 **Keywords**: Drug discovery, interpretable reasoning, preference optimization, GRPO, druggability  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/drugtrail_interpretable_drug_discovery_via_structured_reasoning_and_druggability/](https://en.papernotes.org/ICLR2026/computational_biology/drugtrail_interpretable_drug_discovery_via_structured_reasoning_and_druggability/)  
 
 ## TL;DR
 DrugTrail transforms general large language models into drug designers that "think like medicinal chemistry experts." It employs Clinical Chemistry-Informed Reasoning (CCIR) for lightweight SFT, followed by Druggability-Tailored Preference Optimization (DTPO) via GRPO—an online-computable reinforcement learning approach that bypasses time-consuming docking scores. This allows 7B-level models to outperform large-scale models like DeepSeek-R1 in pocket-oriented molecule generation across metrics such as docking energy, QED, and SA, while providing readable reasoning chains for every molecule.

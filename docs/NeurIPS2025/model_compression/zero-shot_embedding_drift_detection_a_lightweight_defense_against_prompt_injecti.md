@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09eb56bfd34e4abd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/zero-shot_embedding_drift_detection_a_lightweight_defense_against_prompt_injecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/zero-shot_embedding_drift_detection_a_lightweight_defense_against_prompt_injecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Embedding Drift Detection: A Lightweight Defense Against Prompt Injections in LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.12359](https://arxiv.org/abs/2601.12359)  
 **Code**: [GitHub](https://github.com/AnirudhSekar/ZEDD)  
 **Area**: Robotics / AI Safety
-**Keywords**: Prompt injection detection, embedding drift, zero-shot detection, LLM security, lightweight defense
+**Keywords**: Prompt injection detection, embedding drift, zero-shot detection, LLM security, lightweight defense  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/zero-shot_embedding_drift_detection_a_lightweight_defense_against_prompt_injecti/](https://en.papernotes.org/NeurIPS2025/model_compression/zero-shot_embedding_drift_detection_a_lightweight_defense_against_prompt_injecti/)  
 
 ## TL;DR
 

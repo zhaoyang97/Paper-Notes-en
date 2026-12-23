@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c8caae265b9a94f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/facecot_cot_reasoning_face_anti_spoofing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/facecot_cot_reasoning_face_anti_spoofing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaceCoT: Chain-of-Thought Reasoning in MLLMs for Face Anti-Spoofing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c8caae265b9a94f4
 **Code**: Coming soon (FaceCoT dataset will be released)  
 **Area**: Human Understanding  
 **Keywords**: Face Anti-Spoofing, CoT Reasoning, VQA Dataset, Progressive Learning, RL-enhanced Labeling  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/facecot_cot_reasoning_face_anti_spoofing/](https://en.papernotes.org/CVPR2026/human_understanding/facecot_cot_reasoning_face_anti_spoofing/)  
 
 ## TL;DR
 This work constructs FaceCoT, the first large-scale VQA dataset for face anti-spoofing (FAS), containing 1.08 million samples across 14 attack types with six-level Chain-of-Thought (CoT) reasoning annotations (from global description to local reasoning to final conclusion). It proposes the CoT-Enhanced Progressive Learning (CEPL) two-stage training strategy, achieving an average AUC improvement of 4.06% and an HTER reduction of 5.00% across 11 benchmarks, surpassing all SOTA methods.

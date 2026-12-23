@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5fd3a08bcb89ac8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/) for clean math rendering, diagrams, and cross-venue search.
+
 # StoryTailor: A Zero-Shot Pipeline for Action-Rich Multi-Subject Visual Narratives
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21273](https://arxiv.org/abs/2602.21273)  
 **Code**: Coming soon  
 **Area**: Video Generation  
-**Keywords**: visual storytelling, zero-shot, multi-subject, diffusion models, attention mechanisms
+**Keywords**: visual storytelling, zero-shot, multi-subject, diffusion models, attention mechanisms  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/](https://en.papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/)  
 
 ## TL;DR
 The researchers propose StoryTailor, a zero-shot visual storytelling pipeline. By utilizing Gaussian Central Attention (GCA) to mitigate subject overlap and background leakage, Action-Boosted Singular Value Reweighting (AB-SVR) to amplify action semantics, and Selective Forgetting Cache (SFC) to maintain inter-frame background continuity, it achieves action-rich image narrative generation with multiple subjects on a single RTX 4090, improving CLIP-T by 10-15% over baselines.

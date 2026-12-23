@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: a8caf6fdc3ce9f91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-based Multi-Agent Blackboard System for Information Discovery in Data Science
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.01285](https://arxiv.org/abs/2510.01285)  
 **Area**: LLM Agent  
 **Keywords**: Blackboard Architecture, Multi-Agent Collaboration, Data Discovery, Data Science, Autonomous Volunteer Mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/)  
 
 ## TL;DR
 Addressing the context-window saturation of single agents and the rigid task-assignment bottlenecks of master-slave multi-agent systems in heterogeneous data lakes, this paper introduces a decentralized blackboard multi-agent system where a central coordinator broadcasts requirements and specialized helper agents volunteer solutions based on local data understanding, achieving 13%–57% relative gains in end-to-end task completion and up to 9% higher file discovery F1 scores.

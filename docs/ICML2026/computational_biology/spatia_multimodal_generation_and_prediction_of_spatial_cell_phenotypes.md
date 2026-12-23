@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 52757b1823b0f335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPATIA: Multimodal Generation and Prediction of Spatial Cell Phenotypes
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 52757b1823b0f335
 **Code**: https://github.com/mims-harvard/SPATIA  
 **Area**: Computational Biology / Spatial Transcriptomics / Multimodal Generation  
 **Keywords**: Spatial Transcriptomics, Cell Phenotype, Flow Matching, Optimal Transport, Multi-scale Representation  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/](https://en.papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/)  
 
 ## TL;DR
 Addressing the spatial transcriptomics challenge of joint modeling for "cell morphology + gene expression + spatial location," SPATIA utilizes a hierarchical attention mechanism (cell→niche→tissue) for unified representation and a **spatial-conditioned morphology generation module** (weak pairing + confidence-aware Optimal Transport reweighting + morphology-profile alignment flow matching). It sets new SOTA across 25.9M cells and 12 tasks for both generation and prediction.

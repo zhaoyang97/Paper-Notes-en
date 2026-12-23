@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1bc45f2bc954487
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Say Cheese! Detail-Preserving Portrait Collection Generation via Natural Language Edits
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Say_Cheese_Detail-Preserving_Portrait_Collection_Generation_via_Natural_Language_Edits_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Portrait Generation, Natural Language Editing, IP-Adapter, Detail Preservation, Diffusion Models
+**Keywords**: Portrait Generation, Natural Language Editing, IP-Adapter, Detail Preservation, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/](https://en.papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/)  
 
 ## TL;DR
 This paper introduces the new task of "Portrait Collection Generation (PCG)"—generating a set of portraits with consistent identity and details but varying poses, perspectives, and compositions, given a reference portrait and natural language editing instructions. For this purpose, the first large-scale dataset, CHEESE (~24K collections, 576K triplets, annotated via Large Vision-Language Models + inversion verification), was constructed, and the SCheese framework was designed (Fusion IP-Adapter for identity, ConsistencyNet + Decoupled Attention for details), achieving Prev. SOTA performance in Prompt Following (PF) and Detail Preservation (DP).

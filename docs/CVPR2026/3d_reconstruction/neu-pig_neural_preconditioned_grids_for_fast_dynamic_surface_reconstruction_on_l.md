@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6b0afd55ba897db7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/neu-pig_neural_preconditioned_grids_for_fast_dynamic_surface_reconstruction_on_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/neu-pig_neural_preconditioned_grids_for_fast_dynamic_surface_reconstruction_on_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neu-PiG: Neural Preconditioned Grids for Fast Dynamic Surface Reconstruction on Long Sequences
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22212](https://arxiv.org/abs/2602.22212)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Dynamic Surface Reconstruction, Preconditioned Latent Grids, Sobolev Preconditioning, Multi-resolution Voxels, Deformation Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/neu-pig_neural_preconditioned_grids_for_fast_dynamic_surface_reconstruction_on_l/](https://en.papernotes.org/CVPR2026/3d_reconstruction/neu-pig_neural_preconditioned_grids_for_fast_dynamic_surface_reconstruction_on_l/)  
 
 ## TL;DR
 

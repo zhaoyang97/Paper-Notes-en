@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42d75c50a29af40f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/eta_efficiency_through_thinking_ahead_a_dual_approach_to_self-driving_with_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/eta_efficiency_through_thinking_ahead_a_dual_approach_to_self-driving_with_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETA: Efficiency through Thinking Ahead, A Dual Approach to Self-Driving with Large Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.07725](https://arxiv.org/abs/2506.07725)  
 **Code**: [https://github.com/OpenDriveLab/ETA](https://github.com/OpenDriveLab/ETA)  
 **Area**: Autonomous Driving
-**Keywords**: End-to-end autonomous driving, dual-system architecture, asynchronous inference, real-time large model deployment, feature forecasting
+**Keywords**: End-to-end autonomous driving, dual-system architecture, asynchronous inference, real-time large model deployment, feature forecasting  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/eta_efficiency_through_thinking_ahead_a_dual_approach_to_self-driving_with_large/](https://en.papernotes.org/ICCV2025/autonomous_driving/eta_efficiency_through_thinking_ahead_a_dual_approach_to_self-driving_with_large/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d235be0db2cc88de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling Agents to Communicate Entirely in Latent Space
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.09149](https://arxiv.org/abs/2511.09149)  
 **Code**: [GitHub](https://github.com/XiaoDu-flying/Interlat)  
 **Area**: Model Compression  
-**Keywords**: Latent space communication, multi-agent, hidden state transmission, information compression, inference acceleration
+**Keywords**: Latent space communication, multi-agent, hidden state transmission, information compression, inference acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/](https://en.papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/)  
 
 ## TL;DR
 

@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 72b349b47e452df4
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/) for clean math rendering, diagrams, and cross-venue search.
+
 # LabInstruct: Benchmarking Situated Instructional Video Generation for Lab Procedures
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.14020](https://arxiv.org/abs/2610.14020)  
 **OpenReview**: [https://openreview.net/forum?id=mMigl82L9y](https://openreview.net/forum?id=mMigl82L9y)  
 **Area**: Video Generation  
-**Keywords**: Video Generation Benchmark, Laboratory Procedures, Situated Instructional Video, Procedural Correctness, Image-to-Video
+**Keywords**: Video Generation Benchmark, Laboratory Procedures, Situated Instructional Video, Procedural Correctness, Image-to-Video  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/](https://en.papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/)  
 
 ## TL;DR
 LabInstruct introduces a 204-task, two-level real-laboratory benchmark with 3,229 expert-verified checklist items and a three-layer procedure-aware evaluation protocol across 8 frontier image-to-video models, revealing a stark gap between visual plausibility and actual procedural completion (top human pooled Overall score is only 44.3).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23047247e5a37f7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Remasking Discrete Diffusion Models with Inference-Time Scaling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.00307](https://arxiv.org/abs/2503.00307)  
 **Code**: [https://github.com/guanghanwang/remdm](https://github.com/guanghanwang/remdm)  
 **Area**: Image Generation / Discrete Diffusion
-**Keywords**: discrete diffusion models, remasking sampling, inference-time compute scaling, iterative refinement, controllable generation
+**Keywords**: discrete diffusion models, remasking sampling, inference-time compute scaling, iterative refinement, controllable generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/](https://en.papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/)  
 
 ## TL;DR
 This paper proposes the ReMDM sampler, which enables iterative error correction in discrete mask diffusion models by allowing already-decoded tokens to be remasked during generation. This mechanism supports inference-time compute scaling and yields substantial quality improvements on text, image, and molecular design tasks.

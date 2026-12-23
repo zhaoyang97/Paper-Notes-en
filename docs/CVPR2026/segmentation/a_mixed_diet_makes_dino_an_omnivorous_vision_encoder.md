@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 80b4f1ddc5c44ef5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/a_mixed_diet_makes_dino_an_omnivorous_vision_encoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/a_mixed_diet_makes_dino_an_omnivorous_vision_encoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Mixed Diet Makes DINO An Omnivorous Vision Encoder
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.24181](https://arxiv.org/abs/2602.24181)  
 **Code**: TBD  
 **Area**: Semantic Segmentation  
-**Keywords**: Cross-modal alignment, DINOv2, Vision Foundation Models, modality-agnostic encoder, parameter-efficient fine-tuning, contrastive learning
+**Keywords**: Cross-modal alignment, DINOv2, Vision Foundation Models, modality-agnostic encoder, parameter-efficient fine-tuning, contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/a_mixed_diet_makes_dino_an_omnivorous_vision_encoder/](https://en.papernotes.org/CVPR2026/segmentation/a_mixed_diet_makes_dino_an_omnivorous_vision_encoder/)  
 
 ## TL;DR
 

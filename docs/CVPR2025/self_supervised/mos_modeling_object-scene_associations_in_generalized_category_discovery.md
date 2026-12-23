@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47c25a79e423844f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/mos_modeling_object-scene_associations_in_generalized_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/mos_modeling_object-scene_associations_in_generalized_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOS: Modeling Object-Scene Associations in Generalized Category Discovery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12035](https://arxiv.org/abs/2503.12035)  
 **Code**: [GitHub](https://github.com/JethroPeng/MOS)  
 **Area**: Others (Generalized Category Discovery)  
-**Keywords**: Generalized Category Discovery, scene information, object-scene association, dual-branch network, fine-grained classification
+**Keywords**: Generalized Category Discovery, scene information, object-scene association, dual-branch network, fine-grained classification  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/mos_modeling_object-scene_associations_in_generalized_category_discovery/](https://en.papernotes.org/CVPR2025/self_supervised/mos_modeling_object-scene_associations_in_generalized_category_discovery/)  
 
 ## TL;DR
 

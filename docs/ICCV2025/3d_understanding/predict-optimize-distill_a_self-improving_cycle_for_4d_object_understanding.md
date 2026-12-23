@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 108b5fb4c19550f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/predict-optimize-distill_a_self-improving_cycle_for_4d_object_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/predict-optimize-distill_a_self-improving_cycle_for_4d_object_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predict-Optimize-Distill: A Self-Improving Cycle for 4D Object Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.17441](https://arxiv.org/abs/2504.17441)  
 **Code**: [https://predict-optimize-distill.github.io/pod.github.io](https://predict-optimize-distill.github.io/pod.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 4D Reconstruction, Articulated Objects, Self-Improving Cycle, Inverse Rendering, Monocular Video
+**Keywords**: 4D Reconstruction, Articulated Objects, Self-Improving Cycle, Inverse Rendering, Monocular Video  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/predict-optimize-distill_a_self-improving_cycle_for_4d_object_understanding/](https://en.papernotes.org/ICCV2025/3d_understanding/predict-optimize-distill_a_self-improving_cycle_for_4d_object_understanding/)  
 
 ## TL;DR
 

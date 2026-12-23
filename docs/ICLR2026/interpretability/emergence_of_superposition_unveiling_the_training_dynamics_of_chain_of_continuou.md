@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dddc3706e1f1b11d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergence of Superposition: Unveiling the Training Dynamics of Chain of Continuous Thought
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23365](https://arxiv.org/abs/2509.23365)  
 **Code**: None  
 **Area**: Interpretability / LLM Reasoning Theory  
-**Keywords**: Continuous CoT, Superposition, Training Dynamics, Transformer Theory, Graph Reachability
+**Keywords**: Continuous CoT, Superposition, Training Dynamics, Transformer Theory, Graph Reachability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou/](https://en.papernotes.org/ICLR2026/interpretability/emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou/)  
 
 ## TL;DR
 

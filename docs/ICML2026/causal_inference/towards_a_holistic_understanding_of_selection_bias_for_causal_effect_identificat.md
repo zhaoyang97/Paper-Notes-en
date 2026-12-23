@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cacb87f6a971e82f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Holistic Understanding of Selection Bias for Causal Effect Identification
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13430](https://arxiv.org/abs/2605.13430)  
 **Code**: https://github.com/EvieQ01/causal_effect_id_selection_bias  
 **Area**: Causal Inference / Selection Bias / ATE Identifiability  
-**Keywords**: Selection Bias, ATE Identifiability, Truncated Statistics, Propensity Score, Distribution Class
+**Keywords**: Selection Bias, ATE Identifiability, Truncated Statistics, Propensity Score, Distribution Class  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/](https://en.papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/)  
 
 ## TL;DR
 This paper provides a unified "distribution-class" framework, characterizing the necessary and sufficient conditions (Condition 1) for the identifiability of the Average Treatment Effect (ATE) across the entire population under selection bias. It proves that this condition is satisfied under c-overlap propensity scores and common distributions such as polynomial exponential families, Gaussian, Laplace, Pareto, and Log-normal. Two estimators, MLE and Score Matching, are proposed with correction using a selection function $\beta(x,y,t)$, which significantly outperform IPW and polynomial regression in synthetic and All of Us semi-synthetic experiments.

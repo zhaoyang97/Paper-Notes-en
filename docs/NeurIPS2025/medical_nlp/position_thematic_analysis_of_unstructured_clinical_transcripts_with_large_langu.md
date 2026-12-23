@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d561fc1190fc8272
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Thematic Analysis of Unstructured Clinical Transcripts with Large Language Models
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: d561fc1190fc8272
 - **Code**: Not available
 - **Area**: Medical Imaging
 - **Keywords**: Thematic Analysis, Large Language Models, Clinical Transcripts, Evaluation Framework, Qualitative Research
+- **Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/](https://en.papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/)
 
 ## TL;DR
 This position paper systematically reviews the current state of LLM-assisted thematic analysis (TA) on unstructured clinical transcripts, identifies highly fragmented evaluation practices across the literature, and proposes a standardized evaluation framework centered on three dimensions: Validity, Reliability, and Interpretability.

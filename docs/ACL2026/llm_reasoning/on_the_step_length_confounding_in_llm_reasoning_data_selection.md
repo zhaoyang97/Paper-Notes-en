@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 149eed6e910b0d1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/on_the_step_length_confounding_in_llm_reasoning_data_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/on_the_step_length_confounding_in_llm_reasoning_data_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Step Length Confounding in LLM Reasoning Data Selection
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.06834](https://arxiv.org/abs/2604.06834)  
 **Code**: [GitHub](https://github.com/wangbing1416/ASLEC)  
 **Area**: Social Computing  
-**Keywords**: Reasoning data selection, Step length confounding, Naturalness, First token, Causal debiasing
+**Keywords**: Reasoning data selection, Step length confounding, Naturalness, First token, Causal debiasing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/on_the_step_length_confounding_in_llm_reasoning_data_selection/](https://en.papernotes.org/ACL2026/llm_reasoning/on_the_step_length_confounding_in_llm_reasoning_data_selection/)  
 
 ## TL;DR
 

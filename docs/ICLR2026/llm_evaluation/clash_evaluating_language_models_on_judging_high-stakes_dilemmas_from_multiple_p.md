@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c222b0cc34574c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLASH: Evaluating Language Models on Judging High-Stakes Dilemmas from Multiple Perspectives
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 8c222b0cc34574c4
 **Dataset**: https://huggingface.co/datasets/launch/CLASH  
 **Code**: TBD  
 **Area**: LLM Evaluation / Value Reasoning / High-Stakes Dilemma Benchmark  
-**Keywords**: Value Dilemmas, Moral Reasoning, Ambivalence, Value Shift, Steerability
+**Keywords**: Value Dilemmas, Moral Reasoning, Ambivalence, Value Shift, Steerability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/](https://en.papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/)  
 
 ## TL;DR
 CLASH is an evaluation benchmark consisting of 345 human-written high-stakes value dilemmas and 3795 character perspectives. It specifically tests whether language models can judge whether a controversial action should be taken from different perspectives. It systematically examines model understanding of **ambivalence, psychological discomfort, and value shift** over time. Results indicate that even top-tier models like GPT-5 and Claude-4-Sonnet only achieve accuracies of 24.06% and 51.01% in judging ambivalence.

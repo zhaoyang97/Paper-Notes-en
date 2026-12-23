@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d506f92657c5c997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Bottlenecks in Safety Fine-Tuning of Vision Language Models
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: d506f92657c5c997
 **Project Page**: [https://dripnowhy.github.io/MIS/](https://dripnowhy.github.io/MIS/)  
 **Code**: See project page  
 **Area**: Multimodal VLM / AI Safety / Safety Fine-tuning  
-**Keywords**: VLM Safety, Multi-image Reasoning, Safety CoT, Over-refusal, Dataset Construction
+**Keywords**: VLM Safety, Multi-image Reasoning, Safety CoT, Over-refusal, Dataset Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/)  
 
 ## TL;DR
 The authors diagnose two root causes of existing VLM safety fine-tuning: "singular input composition" and "uniform refusal labels." They construct the first **multi-image safety dataset MIS** (where harmful intent is hidden within the relationship between two images) and fine-tune MIRage using safety CoT labels involving visual perception and reasoning. This reduces the attack success rate from ~80% to nearly 0 on multi-image safety tasks while simultaneously increasing general capability by 0.83%.

@@ -12,12 +12,16 @@ tags:
 content_hash: fac364075481f602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs
 
 **Conference**: AAAI2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2612.09855](https://arxiv.org/abs/2612.09855)  
 **Area**: Safety  
 **Keywords**: fragile watermarking, content integrity, sliding windows, deadline scheduling, recurrent state  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/](https://en.papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/)  
 
 ## TL;DR
 The paper verifies the integrity of large language model outputs with keyed recurrent state and deferred sliding-window constraints, finding no observed false accepts in the default internal-edit evaluation on two models and a substantially smaller perplexity penalty than per-token hard enforcement.

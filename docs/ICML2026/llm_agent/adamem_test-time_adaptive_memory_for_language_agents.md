@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce8a61eff0dc27cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaMEM: Test-Time Adaptive Memory for Language Agents
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ce8a61eff0dc27cd
 **Code**: https://github.com/yunx-z/AdaMEM  
 **Area**: Agent  
 **Keywords**: Language Agents, Test-Time Adaptation, Agent Memory, Strategy Synthesis, Rejection Sampling Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/](https://en.papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/)  
 
 ## TL;DR
 AdaMEM decouples agent memory into two layers: "offline long-term trajectory memory" and "online synthesized short-term strategy memory." This allows agents to dynamically refresh guidance strategies based on current states during long-horizon tasks. Coupled with Step-MFT—a fine-tuning technique that preserves only strategies that "actually change actions"—it achieves relative gains of 13–17% over static memory baselines on ALFWorld, WebShop, and HotpotQA.

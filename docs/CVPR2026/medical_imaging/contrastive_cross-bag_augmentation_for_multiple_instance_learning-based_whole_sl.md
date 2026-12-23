@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c008409300da1c11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Cross-Bag Augmentation for Multiple Instance Learning-based Whole Slide Image Classification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c008409300da1c11
 **Code**: https://github.com/weiaicunzai/mixup (Note: Repository name differs from method name, refer to the original paper)  
 **Area**: Medical Image  
 **Keywords**: Whole Slide Image Classification, Multiple Instance Learning, Pseudo-bag Augmentation, Cross-bag Sampling, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/](https://en.papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/)  
 
 ## TL;DR
 Addressing the restricted diversity issue in weak-supervised WSI classification where pseudo-bag augmentation "only samples within one or two bags," C2Aug constructs pseudo-bags by sampling instances across all same-class bags in the dataset (addition-and-merge rather than reduction-and-merge). It utilizes bag-level and group-level contrastive learning to mitigate the side effect of "reduced small tumor region samples," achieving superior AUC over existing augmentation methods on CAMELYON-16, TCGA-LUNG, and TCGA-BRCA datasets.

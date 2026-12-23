@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 53e9eda5439b8b4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/inner_thinking_transformer_leveraging_dynamic_depth_scaling_to_foster_adaptive_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/inner_thinking_transformer_leveraging_dynamic_depth_scaling_to_foster_adaptive_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13842](https://arxiv.org/abs/2502.13842)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Dynamic depth, Adaptive computation, Transformer architecture, Implicit reasoning, Token-level routing
+**Keywords**: Dynamic depth, Adaptive computation, Transformer architecture, Implicit reasoning, Token-level routing  
+**Web**: [https://en.papernotes.org/ACL2025/others/inner_thinking_transformer_leveraging_dynamic_depth_scaling_to_foster_adaptive_i/](https://en.papernotes.org/ACL2025/others/inner_thinking_transformer_leveraging_dynamic_depth_scaling_to_foster_adaptive_i/)  
 
 ## TL;DR
 

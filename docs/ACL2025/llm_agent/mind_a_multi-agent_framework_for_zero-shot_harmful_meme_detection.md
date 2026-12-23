@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8c27cbe5f782b14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIND: A Multi-agent Framework for Zero-shot Harmful Meme Detection
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.06908](https://arxiv.org/abs/2507.06908)  
 **Code**: [https://github.com/destroy-lonely/MIND](https://github.com/destroy-lonely/MIND)  
 **Area**: Agent / AI Safety / Multimodal Content Moderation  
-**Keywords**: Harmful Meme Detection, Zero-shot, Multi-agent Debate, Bidirectional Insight Derivation, Retrieval-Augmented Generation
+**Keywords**: Harmful Meme Detection, Zero-shot, Multi-agent Debate, Bidirectional Insight Derivation, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/](https://en.papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/)  
 
 ## TL;DR
 

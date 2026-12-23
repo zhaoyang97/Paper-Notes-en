@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f15289051fafef48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/exploring_concreteness_through_a_figurative_lens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/exploring_concreteness_through_a_figurative_lens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Concreteness Through a Figurative Lens
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: f15289051fafef48
 **Code**: https://github.com/cincynlp/concreteness-interpretability  
 **Area**: LLM (Other)  
 **Keywords**: Concreteness, Figurative Language, LLM Internal Representations, Geometric Subspaces, Representation Intervention  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/exploring_concreteness_through_a_figurative_lens/](https://en.papernotes.org/ACL2026/llm_nlp/exploring_concreteness_through_a_figurative_lens/)  
 
 ## TL;DR
 The authors decompose the internal representation of "concreteness" across four LLMs (Llama-3.1-8B / Qwen3-8B / Gemma2-9B / GPT-OSS-20B) using prompt-based probing, DiffMean, and SVD. They find that early layers already distinguish between literal (high concrete) and figurative (low concrete) noun usage. Mid-to-late layers compress concreteness information into a **single one-dimensional direction**. This axis achieves zero-shot figurative text classification performance nearly on par with supervised 4096-dimensional classifiers and can be directly added to hidden states to perform controllable "literal ↔ figurative" rewrites during generation.

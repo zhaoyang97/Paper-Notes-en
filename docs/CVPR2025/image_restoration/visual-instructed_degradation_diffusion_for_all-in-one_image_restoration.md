@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31c1410b13c9b952
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/visual-instructed_degradation_diffusion_for_all-in-one_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/visual-instructed_degradation_diffusion_for_all-in-one_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual-Instructed Degradation Diffusion for All-in-One Image Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.16960](https://arxiv.org/abs/2506.16960)  
 **Code**: None (Project Page available)  
 **Area**: Image Restoration / All-in-One Restoration  
-**Keywords**: All-in-One Image Restoration, Visual Instructions, Degradation Diffusion, Degradation Space, Visual Prior
+**Keywords**: All-in-One Image Restoration, Visual Instructions, Degradation Diffusion, Degradation Space, Visual Prior  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/visual-instructed_degradation_diffusion_for_all-in-one_image_restoration/](https://en.papernotes.org/CVPR2025/image_restoration/visual-instructed_degradation_diffusion_for_all-in-one_image_restoration/)  
 
 ## TL;DR
 

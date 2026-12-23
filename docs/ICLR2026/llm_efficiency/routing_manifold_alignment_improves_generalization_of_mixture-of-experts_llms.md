@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa9361dade586791
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/routing_manifold_alignment_improves_generalization_of_mixture-of-experts_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/routing_manifold_alignment_improves_generalization_of_mixture-of-experts_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Routing Manifold Alignment Improves Generalization of Mixture-of-Experts LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3lskwxB653](https://openreview.net/forum?id=3lskwxB653)  
 **Code**: Available (link provided in paper)  
 **Area**: LLM Efficiency / Mixture-of-Experts  
-**Keywords**: MoE Routing, Manifold Alignment, Manifold Regularization, Routing Post-training, Generalization
+**Keywords**: MoE Routing, Manifold Alignment, Manifold Regularization, Routing Post-training, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/routing_manifold_alignment_improves_generalization_of_mixture-of-experts_llms/](https://en.papernotes.org/ICLR2026/llm_efficiency/routing_manifold_alignment_improves_generalization_of_mixture-of-experts_llms/)  
 
 ## TL;DR
 This paper proposes RoMA (Routing Manifold Alignment), which incorporates a "manifold regularization term" into the post-training objective. By performing lightweight fine-tuning only on the final few layer routers of MoE LLMs, it ensures that semantically similar samples share similar expert selections, improving accuracy by 7–15% across three MoE models without increasing inference overhead.

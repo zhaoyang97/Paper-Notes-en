@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3109c6661cc94efc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rebapl_repulsive_bayesian_prompt_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rebapl_repulsive_bayesian_prompt_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReBaPL: Repulsive Bayesian Prompt Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bendou_ReBaPL_Repulsive_Bayesian_Prompt_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/SigmaNova/ReBaPL  
 **Area**: Multimodal VLM  
-**Keywords**: prompt learning, Bayesian inference, SGHMC, repulsive force, posterior sampling, generalization
+**Keywords**: prompt learning, Bayesian inference, SGHMC, repulsive force, posterior sampling, generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rebapl_repulsive_bayesian_prompt_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rebapl_repulsive_bayesian_prompt_learning/)  
 
 ## TL;DR
 ReBaPL transforms CLIP prompt learning from searching for a "single optimal solution" to "sampling a diverse set of high-quality prompts from the posterior using cyclical SGHMC." By introducing a "repulsive force" in the representation space via MMD/Wasserstein metrics to prevent sampling collapse into a single mode, it serves as a plug-and-play Bayesian extension for any MLE prompt learning method (e.g., MaPLe, MMRL), significantly improving base-to-novel, cross-dataset, and domain generalization.

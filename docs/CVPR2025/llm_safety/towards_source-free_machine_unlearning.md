@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27155204ba4653bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/towards_source-free_machine_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/towards_source-free_machine_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Source-Free Machine Unlearning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2508.15127](https://arxiv.org/abs/2508.15127)  
 **Code**: [https://github.com/UCR-Vision-and-Learning-Group/mixed-linear-forgetting](https://github.com/UCR-Vision-and-Learning-Group/mixed-linear-forgetting)  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Data Privacy, Source-Free Unlearning, Hessian Estimation, Theoretical Guarantees
+**Keywords**: Machine Unlearning, Data Privacy, Source-Free Unlearning, Hessian Estimation, Theoretical Guarantees  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/towards_source-free_machine_unlearning/](https://en.papernotes.org/CVPR2025/llm_safety/towards_source-free_machine_unlearning/)  
 
 ## TL;DR
 

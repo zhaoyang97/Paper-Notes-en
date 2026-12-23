@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 24866fd535239db5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Text-to-Image Generation via Scene De-Contextualization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.14553](https://arxiv.org/abs/2510.14553)  
 **Code**: [https://github.com/tntek/SDeC](https://github.com/tntek/SDeC)  
 **Area**: Diffusion Models / Consistent Generation  
-**Keywords**: consistent T2I, identity preservation, scene contextualization, SVD, training-free, prompt embedding
+**Keywords**: consistent T2I, identity preservation, scene contextualization, SVD, training-free, prompt embedding  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/](https://en.papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/)  
 
 ## TL;DR
 Reveals that the root cause of ID shift in T2I models is "scene contextualization" (scene tokens injecting contextual information into ID tokens) and proposes a training-free Scene De-Contextualization (SDeC) method. By analyzing the directional stability of SVD eigenvalues, SDeC identifies and suppresses potential scene-ID associations in prompt embeddings to achieve per-scene identity-consistent generation.

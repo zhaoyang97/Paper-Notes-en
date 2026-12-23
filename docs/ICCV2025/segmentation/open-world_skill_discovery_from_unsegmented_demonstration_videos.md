@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56f2470e2866e83b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/open-world_skill_discovery_from_unsegmented_demonstration_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/open-world_skill_discovery_from_unsegmented_demonstration_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-World Skill Discovery from Unsegmented Demonstration Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10684](https://arxiv.org/abs/2503.10684)  
 **Code**: [craftjarvis.github.io/SkillDiscovery](https://craftjarvis.github.io/SkillDiscovery/)  
 **Area**: Image Segmentation
-**Keywords**: Skill Discovery, Temporal Video Segmentation, Behavior Cloning, Open-World, Minecraft
+**Keywords**: Skill Discovery, Temporal Video Segmentation, Behavior Cloning, Open-World, Minecraft  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/open-world_skill_discovery_from_unsegmented_demonstration_videos/](https://en.papernotes.org/ICCV2025/segmentation/open-world_skill_discovery_from_unsegmented_demonstration_videos/)  
 
 ## TL;DR
 

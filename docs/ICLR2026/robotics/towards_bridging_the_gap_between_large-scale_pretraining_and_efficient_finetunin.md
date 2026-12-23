@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7790730cfa45512d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Bridging the Gap between Large-Scale Pretraining and Efficient Finetuning for Humanoid Control
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21363](https://arxiv.org/abs/2601.21363)  
 **Code**: [https://lift-humanoid.github.io](https://lift-humanoid.github.io)  
 **Area**: Reinforcement Learning  
-**Keywords**: Humanoid control, Large-scale pre-training, Efficient fine-tuning, SAC, Physics-informed world model, Sim-to-real
+**Keywords**: Humanoid control, Large-scale pre-training, Efficient fine-tuning, SAC, Physics-informed world model, Sim-to-real  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/](https://en.papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/)  
 
 ## TL;DR
 LIFT proposes a three-stage pre-training and fine-tuning framework: (i) large-scale parallel SAC pre-training to achieve zero-shot deployment; (ii) offline pre-training of a physics-informed world model based on Lagrangian dynamics; (iii) efficient fine-tuning with deterministic action execution and stochastic exploration within the world model. The full pipeline from simulation to the real world was verified on Booster T1 and Unitree G1 humanoid robots.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55ce725499ba59dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nestwork: Conditional 3D Furnished House Layout Generation through Latent Heterogeneous Graph Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Miao_Nestwork_Conditional_3D_Furnished_House_Layout_Generation_through_Latent_Heterogeneous_CVPR_2026_paper.html)  
 **Code**: Yes (The paper states "Code available at: GitHub repository", not specified, ⚠️ subject to the original text)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Layout Generation, Heterogeneous Graph Diffusion, Latent Diffusion, Scene Graph Conditioning, Furniture Placement
+**Keywords**: 3D Layout Generation, Heterogeneous Graph Diffusion, Latent Diffusion, Scene Graph Conditioning, Furniture Placement  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/](https://en.papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/)  
 
 ## TL;DR
 Nestwork represents the entire "room + furniture" house as a **heterogeneous scene graph** and trains a **masked** diffusion denoiser on its latent space. This allows a single model to generate a **one-pass, fully furnished** 3D house from a complete semantic graph, topology-only, or pure text descriptions. It reduces the FID of the two-stage pipeline on 3D-FRONT from 41.9 to 7.3.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84ddf531a86f2ec8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/wavepolyp_video_polyp_segmentation_via_hierarchical_wavelet-based_feature_aggreg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/wavepolyp_video_polyp_segmentation_via_hierarchical_wavelet-based_feature_aggreg/) for clean math rendering, diagrams, and cross-venue search.
+
 # WavePolyp: Video Polyp Segmentation via Hierarchical Wavelet-based Feature Aggregation and Inter-frame Divergence Perception
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Sm3Y0TMnDv](https://openreview.net/forum?id=Sm3Y0TMnDv)  
 **Code**: https://github.com/FishballZhang/WavePolyp  
 **Area**: Medical Imaging / Video Segmentation  
-**Keywords**: Video polyp segmentation, wavelet transform, frequency domain features, inter-frame difference, temporal consistency
+**Keywords**: Video polyp segmentation, wavelet transform, frequency domain features, inter-frame difference, temporal consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/wavepolyp_video_polyp_segmentation_via_hierarchical_wavelet-based_feature_aggreg/](https://en.papernotes.org/ICLR2026/medical_imaging/wavepolyp_video_polyp_segmentation_via_hierarchical_wavelet-based_feature_aggreg/)  
 
 ## TL;DR
 WavePolyp employs wavelets to decompose per-frame features into high and low frequencies for separate enhancement and aggregation (HWFA). It also introduces a module that performs difference-based attention along the temporal dimension (IDP) to explicitly model polyp variations between adjacent frames. This enables the model to both extract highly camouflaged polyps and maintain stable cross-frame tracking in colonoscopy videos, outperforming previous SOTA on SUN-SEG and CVC-612 across all metrics while achieving near real-time performance (23 FPS).

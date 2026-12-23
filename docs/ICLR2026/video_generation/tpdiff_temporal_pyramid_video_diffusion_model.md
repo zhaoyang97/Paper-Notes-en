@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2e084ed973e77ff4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # TPDiff: Temporal Pyramid Video Diffusion Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Eg3KqoI9tS](https://openreview.net/forum?id=Eg3KqoI9tS)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Video Diffusion, Temporal Pyramid, Training Acceleration, Data-noise Alignment, Phased Diffusion
+**Keywords**: Video Diffusion, Temporal Pyramid, Training Acceleration, Data-noise Alignment, Phased Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/](https://en.papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/)  
 
 ## TL;DR
 TPDiff divides the denoising process of video diffusion into multiple stages, progressively doubling the framerate along the denoising path (with full framerate only in the final stage). Combined with a "phased diffusion" training method that uniformly supports DDIM and flow matching, it reduces training costs by approximately 50% and accelerates inference by 1.5× without degrading generation quality.

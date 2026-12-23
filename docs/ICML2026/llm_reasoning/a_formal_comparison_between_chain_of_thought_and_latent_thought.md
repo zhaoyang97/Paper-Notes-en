@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5385fa60d725e958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Formal Comparison Between Chain of Thought and Latent Thought
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.25239](https://arxiv.org/abs/2509.25239)  
 **Code**: https://github.com/kevin671/cot-vs-loop  
 **Area**: LLM Reasoning / Theory  
-**Keywords**: Chain of Thought, Latent Thought, Computational Complexity, Boolean Circuits, Parallel Computing
+**Keywords**: Chain of Thought, Latent Thought, Computational Complexity, Boolean Circuits, Parallel Computing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/](https://en.papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/)  
 
 ## TL;DR
 Based on computational complexity theory, this paper formally compares the expressive power of CoT (Chain of Thought) and Latent Thought (Looped Transformer / Coconut). It proves that Latent Thought strictly reaches $\mathsf{TC}^k$ under polylogarithmic depth, while CoT reaches at most $\mathsf{TC}^{k-1}$. Simultaneously, in a probabilistic setting, it reveals for the first time that CoT can support FPRAS counting through stochastic decoding, thereby surpassing deterministic Latent Thought.

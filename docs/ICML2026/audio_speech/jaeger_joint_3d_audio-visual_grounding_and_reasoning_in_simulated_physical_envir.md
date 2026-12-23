@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d10f6ac072f3cb73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/) for clean math rendering, diagrams, and cross-venue search.
+
 # JAEGER: Joint 3D Audio-Visual Grounding and Reasoning in Simulated Physical Environments
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.18527](https://arxiv.org/abs/2602.18527)  
 **Code**: https://github.com/liuzhan22/JAEGER  
 **Area**: Multi-modal VLM / Audio Speech / 3D Vision  
-**Keywords**: Spatial Audio, FOA, RGB-D, 3D Visual Grounding, Audio-Visual LLM
+**Keywords**: Spatial Audio, FOA, RGB-D, 3D Visual Grounding, Audio-Visual LLM  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/](https://en.papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/)  
 
 ## TL;DR
 Based on Qwen2.5-Omni, JAEGER adapts an end-to-end 3D audio-visual large model using LoRA. By integrating RGB-D depth positional encoding + First-Order Ambisonics (FOA) dual-track audio + a newly proposed Neural Intensity Vector, it extends traditional AV-LLMs from "2D RGB + Monophonic" to "3D Geometry + Multi-channel Spatial Audio," and releases the SpatialSceneQA simulation benchmark with 61k samples.

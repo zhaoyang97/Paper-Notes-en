@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 12688fc53908d389
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Multi-Object Scene Completion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14628](https://arxiv.org/abs/2403.14628)  
 **Code**: [Project Page](https://sh8.io/#/oct_mae)  
 **Area**: 3D Reconstruction & Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/](https://en.papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/)  
 
 ## TL;DR
 

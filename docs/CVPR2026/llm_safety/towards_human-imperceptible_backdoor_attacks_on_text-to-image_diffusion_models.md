@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c2c4eecebfffe104
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Human-Imperceptible Backdoor Attacks on Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Towards_Human-Imperceptible_Backdoor_Attacks_on_Text-to-Image_Diffusion_Models_CVPR_2026_paper.html)  
 **Area**: Safety  
-**Keywords**: Backdoor attacks, clean-label, text-to-image diffusion, bimodal poisoning, composite triggers
+**Keywords**: Backdoor attacks, clean-label, text-to-image diffusion, bimodal poisoning, composite triggers  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/](https://en.papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/)  
 
 ## TL;DR
 This paper proposes the first **clean-label backdoor attack** for text-to-image (T2I) diffusion models. By injecting nearly invisible perturbations into the image latent space and composite semantic triggers ("synonym replacement + sentence restructuring") into the text, the poisoned image-text pairs appear semantically consistent and normal to both humans and automated auditing tools. However, the attack is activated during inference under strict composite trigger conditions to generate attacker-predefined unsafe images, achieving an average human-evaluated attack success rate (ASR-H) of 97.2% with a 0% detection rate by mainstream NSFW filters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b67f3f285f69fca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAAR: Efficient Frequency-Aware Multi-Task Fine-Tuning via Automatic Rank Selection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20403](https://arxiv.org/abs/2603.20403)  
 **Code**: Available (as mentioned in the paper)  
 **Area**: Parameter-Efficient Fine-Tuning / Multi-Task Learning  
-**Keywords**: LoRA, Automatic Rank Selection, FFT, multi-task learning, PEFT
+**Keywords**: LoRA, Automatic Rank Selection, FFT, multi-task learning, PEFT  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/](https://en.papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/)  
 
 ## TL;DR
 

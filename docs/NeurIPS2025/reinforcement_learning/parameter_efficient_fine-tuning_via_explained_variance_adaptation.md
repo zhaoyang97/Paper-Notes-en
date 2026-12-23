@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 222c39acfbe21209
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parameter_efficient_fine-tuning_via_explained_variance_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parameter_efficient_fine-tuning_via_explained_variance_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter Efficient Fine-tuning via Explained Variance Adaptation
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 222c39acfbe21209
 **Authors**: Fabian Paischer (JKU Linz), Lukas Hauzenberger (JKU Linz), Thomas Schmied, Benedikt Alkin, Marc Peter Deisenroth (UCL), Sepp Hochreiter (JKU Linz)
 **Code**: Integrated into the HuggingFace PEFT library  
 **Area**: Reinforcement Learning
-**Keywords**: Parameter-efficient fine-tuning, LoRA, singular value decomposition, adaptive rank allocation, variance-optimal initialization
+**Keywords**: Parameter-efficient fine-tuning, LoRA, singular value decomposition, adaptive rank allocation, variance-optimal initialization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parameter_efficient_fine-tuning_via_explained_variance_adaptation/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parameter_efficient_fine-tuning_via_explained_variance_adaptation/)  
 
 ## TL;DR
 

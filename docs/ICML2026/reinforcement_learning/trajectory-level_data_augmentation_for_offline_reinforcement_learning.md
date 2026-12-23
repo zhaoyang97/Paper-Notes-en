@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 060e6eb1b991d137
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/trajectory-level_data_augmentation_for_offline_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/trajectory-level_data_augmentation_for_offline_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory-Level Data Augmentation for Offline Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13401](https://arxiv.org/abs/2605.13401)  
 **Code**: https://github.com/HS-Kempten/lift  
 **Area**: Reinforcement Learning / Offline RL / Data Augmentation / Active Alignment  
-**Keywords**: Offline RL, trajectory augmentation, shortcut, CQL, active alignment
+**Keywords**: Offline RL, trajectory augmentation, shortcut, CQL, active alignment  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/trajectory-level_data_augmentation_for_offline_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/trajectory-level_data_augmentation_for_offline_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes LIFT: in active alignment tasks, it leverages the geometric properties of trajectories to turn redundant zig-zag paths from suboptimal logging policies into "shortcuts." These synthetic transitions are fed to a lightweight augmentor that replaces logging actions during data collection. Consequently, offline CQL significantly outperforms standard offline RL and warm-start SAC across various settings, including low-to-high dimensional and partial observation environments.

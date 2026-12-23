@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1ca03089e9989c10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/foresight_optimization_for_strategic_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/foresight_optimization_for_strategic_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foresight Optimization for Strategic Reasoning in Large Language Models
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 1ca03089e9989c10
 **Code**: [GitHub](https://github.com/wangjs9/ForesightOptim)  
 **Area**: LLM Reasoning / Game Strategy  
 **Keywords**: Strategic Reasoning, Foresight Optimization, Opponent Modeling, Self-Play, Multi-Agent  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/foresight_optimization_for_strategic_reasoning_in_large_language_models/](https://en.papernotes.org/ACL2026/llm_reasoning/foresight_optimization_for_strategic_reasoning_in_large_language_models/)  
 
 ## TL;DR
 

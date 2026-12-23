@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b981f8f3e7c6057f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/taming_the_long_tail_rebalancing_adversarial_training_via_adaptive_perturbation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/taming_the_long_tail_rebalancing_adversarial_training_via_adaptive_perturbation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming the Long Tail: Rebalancing Adversarial Training via Adaptive Perturbation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.13395](https://arxiv.org/abs/2605.13395)  
 **Code**: https://github.com/zhang-lilin/RobustLT (Available)  
 **Area**: Safety  
-**Keywords**: Adversarial Training, Long-tail Distribution, Adaptive Perturbation, Class Balancing, Robustness
+**Keywords**: Adversarial Training, Long-tail Distribution, Adaptive Perturbation, Class Balancing, Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/taming_the_long_tail_rebalancing_adversarial_training_via_adaptive_perturbation/](https://en.papernotes.org/CVPR2026/llm_safety/taming_the_long_tail_rebalancing_adversarial_training_via_adaptive_perturbation/)  
 
 ## TL;DR
 To address the issue of "overconfidence in head classes and lack of robustness in tail classes" in adversarial training (AT) on long-tailed data, this paper theoretically proves that **perturbation intensity itself can simultaneously fix adversarial vulnerability and class imbalance**. Consequently, the authors propose RobustLT, a plug-and-play method that assigns larger perturbation budgets to tail classes and smaller budgets to head classes (CPB), while gradually warming up the perturbation from 0 in early training to stabilize adversarial distribution evolution (AIW). This can be applied to any AT algorithm, improving tail-class robust accuracy by up to 7 percentage points.

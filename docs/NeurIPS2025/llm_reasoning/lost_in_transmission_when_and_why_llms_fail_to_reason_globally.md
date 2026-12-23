@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a597bd878059ddcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Transmission: When and Why LLMs Fail to Reason Globally
 
 **Conference**: NeurIPS 2025 (Spotlight)
@@ -22,7 +25,8 @@ content_hash: a597bd878059ddcf
 **Code**: None  
 **Area**: LLM Reasoning
 **Keywords**: communication complexity, bounded attention, chain-of-thought, LLM limitations, computational framework
-**Authors**: Tobias Schnabel, Kiran Tomlinson, Adith Swaminathan, Jennifer Neville (Microsoft)
+**Authors**: Tobias Schnabel, Kiran Tomlinson, Adith Swaminathan, Jennifer Neville (Microsoft)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/)  
 
 ## TL;DR
 

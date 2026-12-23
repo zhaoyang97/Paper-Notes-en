@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0872dbf207a281c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/) for clean math rendering, diagrams, and cross-venue search.
+
 # RDF-MIG: A Robust Diffusion Framework for Masked Image Generation to Augment Semantic Segmentation and Change Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_RDF-MIG_A_Robust_Diffusion_Framework_for_Masked_Image_Generation_to_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Models / Remote Sensing Data Augmentation  
-**Keywords**: Masked image generation, robust diffusion loss, correntropy, multispectral remote sensing, change detection
+**Keywords**: Masked image generation, robust diffusion loss, correntropy, multispectral remote sensing, change detection  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/](https://en.papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/)  
 
 ## TL;DR
 To address the scarcity of annotations for semantic segmentation (SS) and change detection (CD) in remote sensing—compounded by the task-specific nature of existing generation methods, lack of multispectral support, and sensitivity to noisy samples—this paper proposes RDF-MIG. By utilizing Feature Compression Fusion (FCF), multispectral images and masks are integrated into a three-channel tensor for joint diffusion generation. Concurrently, a robust MCRD loss based on correntropy combined with MSE consistency calibration is employed to suppress heavy-tailed noise. This single framework synthesizes aligned image-mask pairs for both SS and CD tasks, enhancing downstream performance.

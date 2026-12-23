@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0770ff6fadc7d76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/anomaly-preference_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/anomaly-preference_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anomaly-Preference Image Generation (APO)
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02439](https://arxiv.org/abs/2605.02439)  
 **Code**: Not explicitly released  
 **Area**: Diffusion Models / Industrial Anomaly Detection / Preference Alignment  
-**Keywords**: Few-shot Anomaly Generation, DPO, Implicit Preference, Time-aware LoRA, Hierarchical Sampling
+**Keywords**: Few-shot Anomaly Generation, DPO, Implicit Preference, Time-aware LoRA, Hierarchical Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/anomaly-preference_image_generation/](https://en.papernotes.org/ICML2026/image_generation/anomaly-preference_image_generation/)  
 
 ## TL;DR
 The authors reformulate "few-shot anomaly image generation" as a "preference optimization problem without manual annotation." Using real anomalies as positive samples and the denoising bias of a reference model at the same timestep as implicit negative samples, they align the diffusion model with the anomaly distribution via a DPO-style loss. Combined with Time-Aware Capacity Allocation (TACA) to adjust LoRA rank by timestep for structural diversity and hierarchical CFG for text-anomaly alignment, APO achieves state-of-the-art results in both realism and diversity on benchmarks like MVTec.

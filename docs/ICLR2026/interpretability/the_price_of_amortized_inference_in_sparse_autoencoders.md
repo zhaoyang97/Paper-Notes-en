@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e42b79d08a4ad63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Price of Amortized inference in Sparse Autoencoders
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 5e42b79d08a4ad63
 **Code**: https://github.com/wenjie1835/Local_Amotized_SAEs  
 **Area**: Interpretability / Sparse Autoencoders  
 **Keywords**: Sparse Autoencoders, Mechanistic Interpretability, Amortized Inference, Monosemantic Features, LocA-SAE  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/](https://en.papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/)  
 
 ## TL;DR
 This paper argues that pathologies in SAEs, such as dead latents, dense latents, feature splitting, and feature absorption, are not isolated engineering issues but the result of the conflict between amortized inference via a shared encoder and instance-wise optimality. It proposes LocA-SAE, which performs local grouping based on angular variance to balance computational cost and monosemanticity.

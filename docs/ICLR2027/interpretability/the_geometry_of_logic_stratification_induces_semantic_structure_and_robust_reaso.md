@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 91db129d62195aa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.32927](https://arxiv.org/abs/2609.32927)  
 **OpenReview**: [https://openreview.net/forum?id=kNE7WNxuZK](https://openreview.net/forum?id=kNE7WNxuZK)  
 **Area**: Interpretability  
-**Keywords**: Geometric Stratification, Data-Control Disentanglement, Mechanistic Interpretability, Topological Locking, Symbolic Reasoning
+**Keywords**: Geometric Stratification, Data-Control Disentanglement, Mechanistic Interpretability, Topological Locking, Symbolic Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/](https://en.papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/)  
 
 ## TL;DR
 This paper introduces STRAT, an architecture that explicitly partitions the Transformer residual stream into mutually orthogonal Data and Type subspaces to eliminate Data-Control Interference, achieving a 35x reduction in median OOD arithmetic error from just 10 training examples and a +26.00 percentage-point mean accuracy gain over standard Transformers across 11 logic datasets.

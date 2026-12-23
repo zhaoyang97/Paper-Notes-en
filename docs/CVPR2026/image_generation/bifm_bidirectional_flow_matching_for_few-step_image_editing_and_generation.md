@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: af8aef2adec41a17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/bifm_bidirectional_flow_matching_for_few-step_image_editing_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/bifm_bidirectional_flow_matching_for_few-step_image_editing_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiFM: Bidirectional Flow Matching for Few-Step Image Editing and Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: af8aef2adec41a17
 **Code**: Not yet released  
 **Area**: Diffusion Models / Image Generation / Image Editing  
 **Keywords**: flow matching, few-step editing, bidirectional flow matching, image inversion, MeanFlow  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/bifm_bidirectional_flow_matching_for_few-step_image_editing_and_generation/](https://en.papernotes.org/CVPR2026/image_generation/bifm_bidirectional_flow_matching_for_few-step_image_editing_and_generation/)  
 
 ## TL;DR
 BiFM enables the same flow matching model to simultaneously learn "noise-to-image" generation and "image-to-noise" inversion within a single training session. By constraining the average velocities of both directions using a shared instantaneous velocity field, it achieves high-fidelity inversion-based image editing under a 1~4 step budget, consistently outperforming existing few-step editing methods.

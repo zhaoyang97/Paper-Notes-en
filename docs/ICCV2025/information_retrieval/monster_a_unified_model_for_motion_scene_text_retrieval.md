@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40404990cb568b16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/information_retrieval/monster_a_unified_model_for_motion_scene_text_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/information_retrieval/monster_a_unified_model_for_motion_scene_text_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonSTeR: a Unified Model for Motion, Scene, Text Retrieval
 
 **Conference**: ICCV 2025
 **Code**: [GitHub](https://github.com/colloroneluca/MonSTeR)  
 **Area**: Information Retrieval
 **Keywords**: tri-modal retrieval, motion-scene-text, higher-order relationship modeling, contrastive learning, human-scene interaction evaluation
-**Authors**: Luca Collorone, Matteo Gioia et al. (Sapienza University of Rome, Technion/NVIDIA)
+**Authors**: Luca Collorone, Matteo Gioia et al. (Sapienza University of Rome, Technion/NVIDIA)  
+**Web**: [https://en.papernotes.org/ICCV2025/information_retrieval/monster_a_unified_model_for_motion_scene_text_retrieval/](https://en.papernotes.org/ICCV2025/information_retrieval/monster_a_unified_model_for_motion_scene_text_retrieval/)  
 
 ## TL;DR
 

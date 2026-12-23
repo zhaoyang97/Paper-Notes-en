@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c88b01ca28da5a3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zCBGe9AqJZ](https://openreview.net/forum?id=zCBGe9AqJZ)  
 **Code**: QuTLASS v1.0 (Open-source library accompanying the paper, based on NVIDIA CUTLASS)  
 **Area**: Model Compression / Post-Training Quantization  
-**Keywords**: FP4 Quantization, MXFP4, NVFP4, GPTQ, Hadamard Transform
+**Keywords**: FP4 Quantization, MXFP4, NVFP4, GPTQ, Hadamard Transform  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/](https://en.papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/)  
 
 ## TL;DR
 This paper systematically deconstructs the promise of "free speedup and preserved accuracy" offered by hardware-native 4-bit floating-point formats (MXFP4/NVFP4). Through theoretical proof of quantization errors, it identifies why existing quantization techniques fail on these formats. The authors propose MR-GPTQ, a tailored algorithm for FP4 characteristics, and the QuTLASS GPU kernel, achieving 2.2x~4x end-to-end acceleration on B200/RTX5090 while recovering MXFP4 accuracy from a 10% drop to near-NVFP4 levels.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c64746c67ab76f2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quagmires in SFT-RL Post-Training: When High SFT Scores Mislead and What to Use Instead
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uLM3BfKo19](https://openreview.net/forum?id=uLM3BfKo19)  
 **Code**: https://github.com/feiyang-k/SFT-RL-ICLR  
 **Area**: Alignment RLHF / LLM Reasoning / Post-training Analysis  
-**Keywords**: SFT-RL Post-training, RLVR, GRPO, Generalization Loss, Pass@k
+**Keywords**: SFT-RL Post-training, RLVR, GRPO, Generalization Loss, Pass@k  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/](https://en.papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/)  
 
 ## TL;DR
 This paper demonstrates, through experiments involving over 100 models and 1 million GPU hours, that the common assumption in reasoning LLM post-training—"higher SFT scores lead to better RL performance"—is a widespread fallacy. It proposes **Validation Set Generalization Loss** and **Pass@large k** as reliable indicators to predict final RL performance, improving prediction accuracy ($R^2$, Spearman rank correlation) by up to 0.5 (approximately 2x) compared to using SFT scores directly.

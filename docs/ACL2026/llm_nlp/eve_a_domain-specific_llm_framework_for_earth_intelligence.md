@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f06a3e02d1f36729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVE: A Domain-Specific LLM Framework for Earth Intelligence
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.13071](https://arxiv.org/abs/2604.13071)  
 **Code**: <https://github.com/eve-esa> (Models at <https://huggingface.co/eve-esa>)  
 **Area**: Domain LLM / Earth Science / RAG  
-**Keywords**: Earth Observation, Domain LLM, RAG, Hallucination Detection, Mistral Small 3.2, ESA
+**Keywords**: Earth Observation, Domain LLM, RAG, Hallucination Detection, Mistral Small 3.2, ESA  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/](https://en.papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/)  
 
 ## TL;DR
 This paper introduces EVE—the first open-source end-to-end LLM framework for Earth Observation / Earth Sciences led by the ESA $\Phi$-lab. It includes EVE-Instruct, a 24B domain-adapted model (based on Mistral Small 3.2 + 10.7B synthetic tokens via interleaved IFT/CPT fine-tuning + 10-checkpoint fusion), the first human-annotated EO evaluation benchmark with 5693 samples, and a RAG + hallucination detection pipeline, which has served 350 users in a 6-month pilot.

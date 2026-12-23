@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f21b66dc58fc214c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/a_survey_of_reinforcement_learning_for_large_language_models_under_data_scarcity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/a_survey_of_reinforcement_learning_for_large_language_models_under_data_scarcity/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey of Reinforcement Learning for Large Language Models under Data Scarcity: Challenges and Solutions
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17312](https://arxiv.org/abs/2604.17312)  
 **Code**: [https://github.com/YuZhiyin/Data-Efficient-RL](https://github.com/YuZhiyin/Data-Efficient-RL)  
 **Area**: Reinforcement Learning / LLM Training  
-**Keywords**: Reinforcement Learning, Data Scarcity, LLM Post-training, Data Efficiency, Survey
+**Keywords**: Reinforcement Learning, Data Scarcity, LLM Post-training, Data Efficiency, Survey  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/a_survey_of_reinforcement_learning_for_large_language_models_under_data_scarcity/](https://en.papernotes.org/ACL2026/reinforcement_learning/a_survey_of_reinforcement_learning_for_large_language_models_under_data_scarcity/)  
 
 ## TL;DR
 

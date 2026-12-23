@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e71ec88c18e91679
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/bounds_on_agreement_between_subjective_and_objective_measurements/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/bounds_on_agreement_between_subjective_and_objective_measurements/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bounds on Agreement between Subjective and Objective Measurements
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13204](https://arxiv.org/abs/2603.13204)  
 **Code**: TBD  
 **Area**: Others / Quality Assessment / Statistical Theory  
-**Keywords**: Subjective tests, Objective estimators, MOS, Pearson correlation coefficient, Mean squared error, Binomial voting model
+**Keywords**: Subjective tests, Objective estimators, MOS, Pearson correlation coefficient, Mean squared error, Binomial voting model  
+**Web**: [https://en.papernotes.org/CVPR2025/others/bounds_on_agreement_between_subjective_and_objective_measurements/](https://en.papernotes.org/CVPR2025/others/bounds_on_agreement_between_subjective_and_objective_measurements/)  
 
 ## TL;DR
 

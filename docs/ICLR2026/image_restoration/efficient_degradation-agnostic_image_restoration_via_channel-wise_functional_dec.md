@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 54380c68ac55aedf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Degradation-agnostic Image Restoration via Channel-Wise Functional Decomposition and Manifold Regularization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 54380c68ac55aedf
 **Code**: https://github.com/Amazingren/MIRAGE (Available)  
 **Area**: Image Restoration / All-in-One Restoration  
 **Keywords**: Degradation-agnostic restoration, channel-wise functional decomposition, SPD manifold contrastive learning, mixed degradation, efficient model design  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/](https://en.papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/)  
 
 ## TL;DR
 MIRAGE achieves higher accuracy and lower computational overhead in all-in-one image restoration by "splitting attention features by channel into three branches (CNN/Attention/MLP) for specialized tasks + aligning shallow and deep features via contrastive learning in the SPD covariance space."

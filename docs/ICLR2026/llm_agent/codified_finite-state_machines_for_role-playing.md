@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b28cf9a3706d2386
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Codified Finite-state Machines for Role-playing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xSuDJTQ3Ew](https://openreview.net/forum?id=xSuDJTQ3Ew)  
 **Code**: https://github.com/KomeijiForce/Codified_Finite_State_Machine (Available)  
 **Area**: LLM Agent  
-**Keywords**: Role-playing, Finite-state Machines, State Modeling, LLM Codification, Probabilistic Transitions
+**Keywords**: Role-playing, Finite-state Machines, State Modeling, LLM Codification, Probabilistic Transitions  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/](https://en.papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/)  
 
 ## TL;DR
 Addressing the issue where LLMs in role-playing only mimic surface-level actions but fail to remember a character's "internal state," this paper proposes automatically **compiling character profiles into executable Finite State Machines (CFSM)**. It uses code to explicitly record character states and transition rules, further extending this to CPFSM for modeling states via probability distributions. On both synthetic validation and Fandom real-plot benchmarks, it demonstrates superior coherence and interpretability compared to prompt-only state modeling baselines.

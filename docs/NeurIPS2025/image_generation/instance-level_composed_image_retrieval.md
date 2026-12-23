@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6433682f8c991bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/instance-level_composed_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/instance-level_composed_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instance-Level Composed Image Retrieval
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25387](https://arxiv.org/abs/2510.25387)  
 **Code**: [GitHub](https://github.com/billpsomas/icir) | [Project Page](https://vrg.fel.cvut.cz/icir/)  
 **Area**: Image Retrieval / Multimodal
-**Keywords**: Composed Image Retrieval, Instance-Level Retrieval, VLM, Training-Free, Feature Fusion
+**Keywords**: Composed Image Retrieval, Instance-Level Retrieval, VLM, Training-Free, Feature Fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/instance-level_composed_image_retrieval/](https://en.papernotes.org/NeurIPS2025/image_generation/instance-level_composed_image_retrieval/)  
 
 ## TL;DR
 

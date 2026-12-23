@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 388b79f6bdfcc916
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/watch_and_listen_understanding_audio-visual-speech_moments_with_multimodal_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/watch_and_listen_understanding_audio-visual-speech_moments_with_multimodal_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watch and Listen: Understanding Audio-Visual-Speech Moments with Multimodal LLM
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18110](https://arxiv.org/abs/2505.18110)  
 **Code**: [GitHub](https://github.com/zinuoli/TriSense)  
 **Area**: Multimodal VLM
-**Keywords**: audio-visual understanding, multimodal fusion, temporal understanding, modality adaptation, video moment retrieval
+**Keywords**: audio-visual understanding, multimodal fusion, temporal understanding, modality adaptation, video moment retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/watch_and_listen_understanding_audio-visual-speech_moments_with_multimodal_llm/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/watch_and_listen_understanding_audio-visual-speech_moments_with_multimodal_llm/)  
 
 ## TL;DR
 

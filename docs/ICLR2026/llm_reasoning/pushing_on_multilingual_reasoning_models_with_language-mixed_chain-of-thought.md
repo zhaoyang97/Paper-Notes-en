@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 998ac8ac02514371
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/pushing_on_multilingual_reasoning_models_with_language-mixed_chain-of-thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/pushing_on_multilingual_reasoning_models_with_language-mixed_chain-of-thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pushing on Multilingual Reasoning Models with Language-Mixed Chain-of-Thought
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ABc5y3741T](https://openreview.net/forum?id=ABc5y3741T)  
 **Code**: https://huggingface.co/KOREAson (Data and Model Collection)  
 **Area**: LLM Reasoning / Multilingual Reasoning  
-**Keywords**: Language-Mixed CoT, Mid-resource Languages, Korean Reasoning, Data Distillation, SFT
+**Keywords**: Language-Mixed CoT, Mid-resource Languages, Korean Reasoning, Data Distillation, SFT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/pushing_on_multilingual_reasoning_models_with_language-mixed_chain-of-thought/](https://en.papernotes.org/ICLR2026/llm_reasoning/pushing_on_multilingual_reasoning_models_with_language-mixed_chain-of-thought/)  
 
 ## TL;DR
 To address the lack of long-reasoning models for mid-resource languages (Korean), this paper proposes **Language-Mixed CoT**—using English as a "logic anchor" for reasoning while retaining key Korean terminology. Combined with 5.79M self-collected native Korean prompts and high-yield subset distillation, the authors trained KO-REAson-35B using only SFT, achieving a top average score of 64.0 across nine Korean benchmarks, with an average improvement of +18.6 points for smaller models.

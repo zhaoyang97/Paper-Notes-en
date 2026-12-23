@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce1a012f4188ee6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # FunFact: Building Probabilistic Functional 3D Scene Graphs via Factor-Graph Reasoning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ce1a012f4188ee6a
 **Code**: Project Page https://funfact-scenegraph.github.io/ (No open-source repository found)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Functional Scene Graphs, Factor Graphs, Belief Propagation, Confidence Calibration, Open-Vocabulary  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/](https://en.papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/)  
 
 ## TL;DR
 FunFact constructs **probabilistic open-vocabulary functional 3D scene graphs** from posed RGB-D images. It first reconstructs object-part level 3D maps using foundation models, then transforms candidate functional relations into a "dual factor graph." By performing belief propagation with LLM commonsense priors and geometric proximity priors, the method jointly reasons over all functional edges in the scene to output **well-calibrated** confidence scores for each edge, significantly outperforming pair-wise reasoning baselines in functional relation recall and calibration error.

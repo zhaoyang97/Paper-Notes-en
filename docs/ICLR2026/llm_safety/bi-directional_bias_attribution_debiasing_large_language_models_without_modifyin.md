@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23b904f7c226520f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-directional Bias Attribution: Debiasing Large Language Models without Modifying Prompts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mUTN9VIaSy](https://openreview.net/forum?id=mUTN9VIaSy)  
 **Code**: https://github.com/XMUDeepLIT/Bi-directional-Bias-Attribution  
 **Area**: AI Safety / LLM Fairness  
-**Keywords**: Social Bias, Neuron Attribution, Integrated Gradients, Debiasing, Interpretability
+**Keywords**: Social Bias, Neuron Attribution, Integrated Gradients, Debiasing, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/](https://en.papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/)  
 
 ## TL;DR
 This paper proposes an LLM debiasing framework that requires neither fine-tuning nor prompt modification. It automatically selects stereotype cue words most likely to induce bias via entropy minimization, attributes bias to specific neurons in the projection layer using two bi-directional strategies (Forward-IG and Backward-IG), and finally pins the activation values of these neurons. Across three popular LLMs, the method significantly reduces social bias with minimal loss in language modeling capability.

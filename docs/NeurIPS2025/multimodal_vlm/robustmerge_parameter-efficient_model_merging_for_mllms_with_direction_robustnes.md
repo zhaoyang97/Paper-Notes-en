@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ec5bdd4dd8549f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/) for clean math rendering, diagrams, and cross-venue search.
+
 # RobustMerge: Parameter-Efficient Model Merging for MLLMs with Direction Robustness
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.17159](https://arxiv.org/abs/2502.17159)  
 **Code**: [GitHub](https://github.com/AuroraZengfh/RobustMerge)  
 **Area**: Multimodal VLM  
-**Keywords**: Model Merging, LoRA, Parameter-Efficient Fine-Tuning, Direction Robustness, Multi-Task Learning
+**Keywords**: Model Merging, LoRA, Parameter-Efficient Fine-Tuning, Direction Robustness, Multi-Task Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/)  
 
 ## TL;DR
 From the perspective of low-rank decomposition, this paper identifies "direction robustness" as the key factor in parameter-efficient module merging (as opposed to sign conflicts in full-parameter merging), and proposes RobustMerge, which maintains singular value direction stability via complementary parameter adaptive scaling and cross-task normalization, achieving average improvements of 3.4% (seen tasks) and 4.5% (unseen tasks) on multimodal generation benchmarks.

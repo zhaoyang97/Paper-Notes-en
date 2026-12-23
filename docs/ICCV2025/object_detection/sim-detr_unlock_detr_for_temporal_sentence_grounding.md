@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c38a09eec9a96fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/sim-detr_unlock_detr_for_temporal_sentence_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/sim-detr_unlock_detr_for_temporal_sentence_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sim-DETR: Unlock DETR for Temporal Sentence Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.23867](https://arxiv.org/abs/2509.23867)  
 **Code**: [github.com/SooLab/Sim-DETR](https://github.com/SooLab/Sim-DETR)  
 **Area**: Object Detection / Temporal Sentence Grounding
-**Keywords**: Temporal sentence grounding, DETR, query conflict, self-attention adjustment, global-local bridging
+**Keywords**: Temporal sentence grounding, DETR, query conflict, self-attention adjustment, global-local bridging  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/sim-detr_unlock_detr_for_temporal_sentence_grounding/](https://en.papernotes.org/ICCV2025/object_detection/sim-detr_unlock_detr_for_temporal_sentence_grounding/)  
 
 ## TL;DR
 

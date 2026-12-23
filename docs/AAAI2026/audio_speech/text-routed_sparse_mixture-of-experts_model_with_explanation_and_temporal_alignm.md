@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ebd0c029cad771aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/text-routed_sparse_mixture-of-experts_model_with_explanation_and_temporal_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/text-routed_sparse_mixture-of-experts_model_with_explanation_and_temporal_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Text-Routed Sparse Mixture-of-Experts Model with Explanation and Temporal Alignment for Multi-Modal Sentiment Analysis
 
 **Conference**: AAAI 2026  
@@ -22,7 +25,8 @@ content_hash: ebd0c029cad771aa
 **Authors**: Dongning Rao, Yunbiao Zeng, Zhihua Jiang, Jujian Lv  
 **Code**: [fip-lab/TEXT](https://github.com/fip-lab/TEXT)  
 **Area**: Audio & Speech  
-**Keywords**: Multimodal Sentiment Analysis, Sparse Mixture-of-Experts, Temporal Alignment, MLLM Explanation Enhancement, Gated Fusion
+**Keywords**: Multimodal Sentiment Analysis, Sparse Mixture-of-Experts, Temporal Alignment, MLLM Explanation Enhancement, Gated Fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/text-routed_sparse_mixture-of-experts_model_with_explanation_and_temporal_alignm/](https://en.papernotes.org/AAAI2026/audio_speech/text-routed_sparse_mixture-of-experts_model_with_explanation_and_temporal_alignm/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5b47861fe3618fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/) for clean math rendering, diagrams, and cross-venue search.
+
 # POA: Pre-training Once for Models of All Sizes
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.01031](https://arxiv.org/abs/2408.01031)  
 **Code**: [https://github.com/Qichuzyy/POA](https://github.com/Qichuzyy/POA)  
 **Area**: LLM Pre-training  
-**Keywords**: Self-Supervised Pre-training, Elastic Networks, Self-Distillation, Pre-training Multi-Size Models Once, Once-for-All
+**Keywords**: Self-Supervised Pre-training, Elastic Networks, Self-Distillation, Pre-training Multi-Size Models Once, Once-for-All  
+**Web**: [https://en.papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/](https://en.papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)  
 
 ## TL;DR
 

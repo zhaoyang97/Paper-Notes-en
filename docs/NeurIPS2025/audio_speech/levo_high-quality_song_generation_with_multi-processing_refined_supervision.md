@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: a97cb9d3e06199ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-processing_refined_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-processing_refined_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeVo: High-Quality Song Generation with Multi-Preference Alignment
+
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-processing_refined_supervision/](https://en.papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-processing_refined_supervision/)  
 
 ## Basic Information
 

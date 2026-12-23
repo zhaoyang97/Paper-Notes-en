@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 685d7712ecf9faa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARC Is a Vision Problem!
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_ARC_Is_a_Vision_Problem_CVPR_2026_paper.html)  
 **Code**: https://github.com/lillian039/VARC  
 **Area**: Visual Reasoning / Abstract Reasoning / Vision Transformer  
-**Keywords**: ARC, Abstract Reasoning, Image-to-Image Translation, Test-Time Training, Visual Prior
+**Keywords**: ARC, Abstract Reasoning, Image-to-Image Translation, Test-Time Training, Visual Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/](https://en.papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/)  
 
 ## TL;DR
 This work from MIT (Kaiming He's group) reformulates the ARC abstract reasoning benchmark, traditionally treated as a "language/sequence reasoning" task, as an **image-to-image translation** problem. Using a standard ViT with only 18M parameters trained from scratch, combined with a "canvas representation + translation/scale augmentation + test-time training" pipeline, it achieves 54.5% on ARC-1 (60.4% with ensembling). This matches the human average and significantly outperforms recurrent reasoning models also trained from scratch.

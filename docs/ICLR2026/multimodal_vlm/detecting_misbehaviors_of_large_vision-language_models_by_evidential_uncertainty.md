@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e14578fcd4c28772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/detecting_misbehaviors_of_large_vision-language_models_by_evidential_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/detecting_misbehaviors_of_large_vision-language_models_by_evidential_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Misbehaviors of Large Vision-Language Models by Evidential Uncertainty Quantification
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.05535](https://arxiv.org/abs/2602.05535)  
 **Code**: [HT86159/EUQ](https://github.com/HT86159/EUQ)  
 **Area**: Multimodal VLM  
-**Keywords**: LVLM uncertainty, evidential reasoning, Dempster-Shafer, misbehavior detection, hallucination
+**Keywords**: LVLM uncertainty, evidential reasoning, Dempster-Shafer, misbehavior detection, hallucination  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/detecting_misbehaviors_of_large_vision-language_models_by_evidential_uncertainty/](https://en.papernotes.org/ICLR2026/multimodal_vlm/detecting_misbehaviors_of_large_vision-language_models_by_evidential_uncertainty/)  
 
 ## TL;DR
 

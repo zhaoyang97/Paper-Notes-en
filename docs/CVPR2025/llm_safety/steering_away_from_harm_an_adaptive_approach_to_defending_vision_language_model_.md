@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f4fc0cdf7b5e789
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/steering_away_from_harm_an_adaptive_approach_to_defending_vision_language_model_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/steering_away_from_harm_an_adaptive_approach_to_defending_vision_language_model_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Away from Harm: An Adaptive Approach to Defending Vision Language Model Against Jailbreaks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16721](https://arxiv.org/abs/2411.16721)  
 **Code**: [https://github.com/ASTRAL-Group/ASTRA](https://github.com/ASTRAL-Group/ASTRA)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM Jailbreak Defense, Activation Steering, Image Attribution, Adversarial Attack, Inference-time Safety
+**Keywords**: VLM Jailbreak Defense, Activation Steering, Image Attribution, Adversarial Attack, Inference-time Safety  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/steering_away_from_harm_an_adaptive_approach_to_defending_vision_language_model_/](https://en.papernotes.org/CVPR2025/llm_safety/steering_away_from_harm_an_adaptive_approach_to_defending_vision_language_model_/)  
 
 ## TL;DR
 

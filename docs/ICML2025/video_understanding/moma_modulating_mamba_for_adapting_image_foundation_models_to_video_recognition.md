@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c59b1d3c87cd8ce6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoMa: Modulating Mamba for Adapting Image Foundation Models to Video Recognition
 
 **Conference**: ICML2025  
@@ -23,7 +26,8 @@ content_hash: c59b1d3c87cd8ce6
 **Institution**: Shanghai Jiao Tong University
 **Code**: To be confirmed  
 **Area**: Video Understanding  
-**Keywords**: Mamba, PEFT, Video Understanding, Image Foundation Model Adaptation, State Space Models, Spatiotemporal Modeling
+**Keywords**: Mamba, PEFT, Video Understanding, Image Foundation Model Adaptation, State Space Models, Spatiotemporal Modeling  
+**Web**: [https://en.papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/](https://en.papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/)  
 
 ## TL;DR
 

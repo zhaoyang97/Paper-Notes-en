@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: a9e7cd866253e277
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nano3D: A Training-Free Approach for Efficient 3D Editing Without Masks
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: a9e7cd866253e277
 **Code**: TBD  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D Editing, Training-Free, TRELLIS, FlowEdit, Rectified Flow, Voxel Merge, Dataset Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/](https://en.papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/)  
 
 ## TL;DR
 This work adapts the training-free 2D editing method FlowEdit into the geometry-appearance decoupled generation pipeline of TRELLIS. By employing Voxel/Slat-Merge based on connected component analysis to fuse "edited regions" back onto the original object, it enables consistent local 3D editing (addition, removal, modification) without masks, training, or multi-view reconstruction, facilitating the construction of the first 3D editing dataset of 100k scale.

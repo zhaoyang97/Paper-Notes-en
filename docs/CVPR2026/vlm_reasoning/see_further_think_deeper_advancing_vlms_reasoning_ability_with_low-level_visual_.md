@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63741a3e880474c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_further_think_deeper_advancing_vlms_reasoning_ability_with_low-level_visual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_further_think_deeper_advancing_vlms_reasoning_ability_with_low-level_visual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # See Further, Think Deeper: Advancing VLM's Reasoning Ability with Low-level Visual Cues and Reflection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_See_Further_Think_Deeper_Advancing_VLMs_Reasoning_Ability_with_Low-level_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Language Model, Reinforcement Learning, Multimodal Chain-of-Thought, Low-level Visual Tools, Visual Reflection
+**Keywords**: Visual Language Model, Reinforcement Learning, Multimodal Chain-of-Thought, Low-level Visual Tools, Visual Reflection  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/see_further_think_deeper_advancing_vlms_reasoning_ability_with_low-level_visual_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/see_further_think_deeper_advancing_vlms_reasoning_ability_with_low-level_visual_/)  
 
 ## TL;DR
 ForeSight equips VLMs with a set of low-level visual tools (Canny / Zoom / Color) and a mask-based visual reflection mechanism. Using GRPO reinforcement learning, a 7B model autonomously decides "when to invoke tools and whether to overturn draft answers" during reasoning. On the self-built Odd-One-Out saliency localization benchmark CG-SalBench, it improves IoU from 32.56% to 62.24%, approaching the performance of 72B models.

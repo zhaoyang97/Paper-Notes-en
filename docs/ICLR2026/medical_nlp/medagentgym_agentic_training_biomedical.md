@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6a0611f08380f06a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2506.04405](https://arxiv.org/abs/2506.04405)  
 **Code**: Yes  
 **Area**: Medical NLP  
-**Keywords**: biomedical data science, agentic training, code-centric reasoning, reinforcement-learning, Med-Copilot, LLM agent
+**Keywords**: biomedical data science, agentic training, code-centric reasoning, reinforcement-learning, Med-Copilot, LLM agent  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/](https://en.papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/)  
 
 ## TL;DR
 The authors constructed MedAgentGym, the first unified Agent training environment for biomedical data science. It comprises 72,413 task instances covering 12 real-world scenarios across 129 categories, equipped with executable sandboxes and verifiable ground truth. A systematic benchmark evaluation of 29 LLMs revealed a gap between commercial and open-source models. By employing efficient multi-threaded trajectory sampling and offline/online RL, they trained Med-Copilot, achieving +43.02%/+45.28% improvements and reaching performance competitive with GPT-4o.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23ced190b8ee0e09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/efficient_event-based_object_detection_a_hybrid_neural_network_with_spatial_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/efficient_event-based_object_detection_a_hybrid_neural_network_with_spatial_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Event-Based Object Detection: A Hybrid Neural Network with Spatial and Temporal Attention
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.10173](https://arxiv.org/abs/2403.10173)  
 **Code**: None  
 **Area**: Object Detection / Event Vision  
-**Keywords**: Event Camera, Hybrid SNN-ANN, Attention Bridging, Neuromorphic Hardware, Efficient Inference
+**Keywords**: Event Camera, Hybrid SNN-ANN, Attention Bridging, Neuromorphic Hardware, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/efficient_event-based_object_detection_a_hybrid_neural_network_with_spatial_and_/](https://en.papernotes.org/CVPR2025/object_detection/efficient_event-based_object_detection_a_hybrid_neural_network_with_spatial_and_/)  
 
 ## TL;DR
 

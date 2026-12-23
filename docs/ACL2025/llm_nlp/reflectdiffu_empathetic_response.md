@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 78586d3be2cb681a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/reflectdiffu_empathetic_response/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/reflectdiffu_empathetic_response/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReflectDiffu: Reflect between Emotion-intent Contagion and Mimicry for Empathetic Response Generation via a RL-Diffusion Framework
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 78586d3be2cb681a
 **Code**: None  
 **Area**: LLM (Other)  
 **Keywords**: Empathetic Dialogue, Emotion Contagion, Intent Mimicry, Diffusion Model, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/reflectdiffu_empathetic_response/](https://en.papernotes.org/ACL2025/llm_nlp/reflectdiffu_empathetic_response/)  
 
 ## TL;DR
 

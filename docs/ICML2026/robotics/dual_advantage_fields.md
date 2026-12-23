@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b97fc1dc15467350
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/dual_advantage_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/dual_advantage_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Advantage Fields
 
 **Conference**: ICML 2026 Workshop on Decision Making  
@@ -22,6 +25,7 @@ content_hash: b97fc1dc15467350
 **Code**: Unavailable (ICML 2026 Workshop Paper)  
 **Area**: Reinforcement Learning / Offline Goal-Conditioned RL  
 **Keywords**: Offline GCRL, dual goal representation, bilinear value, advantage weighted regression, policy extraction  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/dual_advantage_fields/](https://en.papernotes.org/ICML2026/robotics/dual_advantage_fields/)  
 
 ## TL;DR
 This paper observes that in the bilinear goal-conditioned value model $V_\theta(s,g)=\psi_\theta(s)^\top\phi_\theta(g)$, the goal embedding $\phi_\theta(g)$ is exactly the gradient direction of the value field with respect to the state embedding. By utilizing an "action-feature displacement predictor" $u_\xi(s,a)\approx\gamma\psi(s')-\psi(s)$ and taking its inner product with the goal embedding, a learning-free Q-network local advantage score is obtained. This approach significantly improves the RLiable aggregated metrics across OGBench long-range navigation, manipulation, and puzzle tasks.

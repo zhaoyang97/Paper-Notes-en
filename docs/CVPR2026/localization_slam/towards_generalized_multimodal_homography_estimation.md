@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 973c824297a618d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Generalized Multimodal Homography Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_Towards_Generalized_Multimodal_Homography_Estimation_CVPR_2026_paper.html)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Homography Estimation, Multimodal Registration, Zero-shot Generalization, Data Synthesis, Style Transfer
+**Keywords**: Homography Estimation, Multimodal Registration, Zero-shot Generalization, Data Synthesis, Style Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/](https://en.papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/)  
 
 ## TL;DR
 Addressing the issue where homography estimation models fail when switching modalities, this paper utilizes style transfer to synthesize misaligned image pairs from a single image with varying textures/colors but identical structures (with ground truth offsets). This allows supervised training on synthetic data to generalize zero-shot to unseen modalities. Simultaneously, CCNet is designed to fuse cross-scale information and decouple color from features, further significantly reducing cross-dataset MACE errors.

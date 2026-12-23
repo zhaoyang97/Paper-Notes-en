@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b9825d5afddedf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/scalable_object_relation_encoding_for_better_3d_spatial_reasoning_in_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/scalable_object_relation_encoding_for_better_3d_spatial_reasoning_in_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Object Relation Encoding for Better 3D Spatial Reasoning in Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24721](https://arxiv.org/abs/2603.24721)  
 **Code**: [https://github.com/oceanflowlab/QuatRoPE](https://github.com/oceanflowlab/QuatRoPE)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Spatial Reasoning, Positional Encoding, Quaternion Rotation, Large Language Models, 3D Vision-Language
+**Keywords**: 3D Spatial Reasoning, Positional Encoding, Quaternion Rotation, Large Language Models, 3D Vision-Language  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/scalable_object_relation_encoding_for_better_3d_spatial_reasoning_in_large_langu/](https://en.papernotes.org/CVPR2026/3d_understanding/scalable_object_relation_encoding_for_better_3d_spatial_reasoning_in_large_langu/)  
 
 ## TL;DR
 

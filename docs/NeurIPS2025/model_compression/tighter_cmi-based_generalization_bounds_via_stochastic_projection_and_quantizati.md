@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e541dcd7f62dd54b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/tighter_cmi-based_generalization_bounds_via_stochastic_projection_and_quantizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/tighter_cmi-based_generalization_bounds_via_stochastic_projection_and_quantizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tighter CMI-Based Generalization Bounds via Stochastic Projection and Quantization
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2510.23485](https://arxiv.org/abs/2510.23485)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: generalization bounds, conditional mutual information, stochastic projection, lossy compression, memorization
+**Keywords**: generalization bounds, conditional mutual information, stochastic projection, lossy compression, memorization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/tighter_cmi-based_generalization_bounds_via_stochastic_projection_and_quantizati/](https://en.papernotes.org/NeurIPS2025/model_compression/tighter_cmi-based_generalization_bounds_via_stochastic_projection_and_quantizati/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cef9716511d40855
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/kimina_lean_server_a_high-performance_lean_server_for_large-scale_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/kimina_lean_server_a_high-performance_lean_server_for_large-scale_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kimina Lean Server: A High-Performance Lean Server for Large-Scale Verification
 
 **Conference**: NeurIPS 2025 (MATH-AI Workshop)  
 **arXiv**: [2504.21230](https://arxiv.org/abs/2504.21230)  
 **Code**: [GitHub](https://github.com/project-numina/kimina-lean-server)  
 **Area**: Reinforcement Learning / Theorem Proving  
-**Keywords**: Lean 4, theorem proving, formal verification, reinforcement learning, high-performance server
+**Keywords**: Lean 4, theorem proving, formal verification, reinforcement learning, high-performance server  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/kimina_lean_server_a_high-performance_lean_server_for_large-scale_verification/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/kimina_lean_server_a_high-performance_lean_server_for_large-scale_verification/)  
 
 ## TL;DR
 

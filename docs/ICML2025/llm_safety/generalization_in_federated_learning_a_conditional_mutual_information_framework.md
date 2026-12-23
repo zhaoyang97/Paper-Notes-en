@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 569ad24d351e335f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/generalization_in_federated_learning_a_conditional_mutual_information_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/generalization_in_federated_learning_a_conditional_mutual_information_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization in Federated Learning: A Conditional Mutual Information Framework
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.04091](https://arxiv.org/abs/2503.04091)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Federated Learning, Generalization Theory, Conditional Mutual Information, Privacy, Information Theory
+**Keywords**: Federated Learning, Generalization Theory, Conditional Mutual Information, Privacy, Information Theory  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/generalization_in_federated_learning_a_conditional_mutual_information_framework/](https://en.papernotes.org/ICML2025/llm_safety/generalization_in_federated_learning_a_conditional_mutual_information_framework/)  
 
 ## TL;DR
 

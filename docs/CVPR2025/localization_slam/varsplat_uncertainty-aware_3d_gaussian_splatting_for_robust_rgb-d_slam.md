@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60c49ea44e33973d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # VarSplat: Uncertainty-aware 3D Gaussian Splatting for Robust RGB-D SLAM
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.09673](https://arxiv.org/abs/2603.09673)  
 **Code**: [https://anhthuan1999.github.io/varsplat/](https://anhthuan1999.github.io/varsplat/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, SLAM, uncertainty modeling, RGB-D, pose estimation
+**Keywords**: 3D Gaussian Splatting, SLAM, uncertainty modeling, RGB-D, pose estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/](https://en.papernotes.org/CVPR2025/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
 
 ## TL;DR
 VarSplat learns the appearance variance $\sigma^2$ for each Gaussian splat within the 3DGS-SLAM framework. It derives a differentiable per-pixel uncertainty map $V$ via the law of total variance and applies it to tracking, loop detection, and registration, achieving more robust pose estimation and competitive reconstruction quality on Replica, TUM, ScanNet, and ScanNet++ datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c01b4495c78bda3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forest2Seq: Revitalizing Order Prior for Sequential Indoor Scene Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05388](https://arxiv.org/abs/2407.05388)  
 **Code**: No public code  
 **Area**: 3D Generation & Editing  
-**Keywords**: Indoor Scene Synthesis, Autoregressive Generation, Sequence Order, Scene Tree/Forest, Transformer
+**Keywords**: Indoor Scene Synthesis, Autoregressive Generation, Sequence Order, Scene Tree/Forest, Transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/](https://en.papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/)  
 
 ## TL;DR
 

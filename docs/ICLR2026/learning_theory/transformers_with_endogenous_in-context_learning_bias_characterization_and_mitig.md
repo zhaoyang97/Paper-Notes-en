@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 70eaa56d279b2a6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers with Endogenous In-Context Learning: Bias Characterization and Mitigation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=guKWBA2HWf](https://openreview.net/forum?id=guKWBA2HWf)  
 **Area**: Learning Theory / In-Context Learning  
 **Keywords**: In-context learning, hidden confounding, endogeneity, prediction bias, gradient-free debiasing  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/](https://en.papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/)  
 
 ## TL;DR
 This work introduces Endogenous In-Context Learning (EICL), a setting where label noise $\epsilon$ correlates with features $X$ due to hidden confounding. It theoretically proves that Transformers pretrained on such data exhibit ICL prediction bias proportional to the confounding strength and proposes Double-Debiasing (DDbias): a fine-tuning-free method that "prompts the model twice" (once for the original label and once for the residual) using a few unconfounded samples to correct the bias.

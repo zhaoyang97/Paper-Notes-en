@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f8060ca633a7552
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/seeing_conversations_communication_context_identification_in_egocentric_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/seeing_conversations_communication_context_identification_in_egocentric_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Conversations: Communication Context Identification in Egocentric Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dorszewski_Seeing_Conversations_Communication_Context_Identification_in_Egocentric_Video_CVPR_2026_paper.html)  
 **Code**: https://github.com/dorszewski/cci (Available)  
 **Area**: Video Understanding  
-**Keywords**: Egocentric Video, Social Scene Understanding, Communication Context Identification, Temporal-Relational Modeling, Hearing Augmentation
+**Keywords**: Egocentric Video, Social Scene Understanding, Communication Context Identification, Temporal-Relational Modeling, Hearing Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/seeing_conversations_communication_context_identification_in_egocentric_video/](https://en.papernotes.org/CVPR2026/video_understanding/seeing_conversations_communication_context_identification_in_egocentric_video/)  
 
 ## TL;DR
 This paper proposes "Communication Context Identification (CCI)," a new task aimed at determining whether individuals in an egocentric video belong to the wearer's conversation group. The authors release a 68.9-hour multi-person, multi-conversation dataset and design CoCoNet—a lightweight model utilizing only structured facial features with joint temporal-relational reasoning—achieving a 96% balanced accuracy on CCI.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0847568735d5bfaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2505.15055](https://arxiv.org/abs/2505.15055)  
 **Code**: [https://github.com/Joe-Hall-Lee/PSN-IRT](https://github.com/Joe-Hall-Lee/PSN-IRT)  
 **Area**: LLM Evaluation
-**Keywords**: IRT, benchmark evaluation, condition number, item quality, PSN-IRT
+**Keywords**: IRT, benchmark evaluation, condition number, item quality, PSN-IRT  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/](https://en.papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/)  
 
 ## TL;DR
 This paper proposes PSN-IRT (Pseudo-Siamese Network for IRT), an enhanced Item Response Theory framework that jointly estimates LLM ability parameters and four-parameter item characteristics (difficulty / discrimination / guessing / feasibility). Applied to 41,871 items across 11 benchmarks, the framework reveals systemic issues including widespread saturation, insufficient difficulty ceilings, and data contamination. Item subsets selected by PSN-IRT achieve a ranking consistency of Kendall $\tau = 1.00$.

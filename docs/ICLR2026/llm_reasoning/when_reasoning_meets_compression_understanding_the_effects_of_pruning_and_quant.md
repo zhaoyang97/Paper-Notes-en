@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a3f42957480e227f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/when_reasoning_meets_compression_understanding_the_effects_of_pruning_and_quant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/when_reasoning_meets_compression_understanding_the_effects_of_pruning_and_quant/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Reasoning Meets Compression: Understanding the Effects of LLMs Compression on Large Reasoning Models
 
 **Conference**: ICLR2026  
 **arXiv**: [2504.02010](https://arxiv.org/abs/2504.02010)  
 **Code**: [github.com/psunlpgroup/Compression-Effects](https://github.com/psunlpgroup/Compression-Effects)  
 **Area**: LLM Reasoning  
-**Keywords**: Model Compression, Reasoning Models, Quantization, Distillation, Pruning, Interpretability, DeepSeek-R1
+**Keywords**: Model Compression, Reasoning Models, Quantization, Distillation, Pruning, Interpretability, DeepSeek-R1  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/when_reasoning_meets_compression_understanding_the_effects_of_pruning_and_quant/](https://en.papernotes.org/ICLR2026/llm_reasoning/when_reasoning_meets_compression_understanding_the_effects_of_pruning_and_quant/)  
 
 ## TL;DR
 Ours systematically investigates the impact of quantization, distillation, and pruning on Large Reasoning Models (LRM). Through performance benchmarking and mechanistic interpretability analysis, the study reveals core findings: the number of weights affects knowledge memory more than reasoning, the last-layer MLP up_proj is the most critical component, and current quantization methods over-compress the final layers.

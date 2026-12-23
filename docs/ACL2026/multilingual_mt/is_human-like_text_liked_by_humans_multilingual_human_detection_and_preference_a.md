@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fbf075c52dd4799
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Human-Like Text Liked by Humans? Multilingual Human Detection and Preference Against AI
 
 **Conference**: ACL 2026  
 **arXiv**: [2502.11614](https://arxiv.org/abs/2502.11614)  
 **Code**: https://github.com/xnlp-lab/HumanEval-MGT  
 **Area**: Multilingual / AIGC Detection / Human-AI Preference  
-**Keywords**: MGT Detection, Multilingual, Human Evaluation, Prompting Rewriting, Preference Analysis
+**Keywords**: MGT Detection, Multilingual, Human Evaluation, Prompting Rewriting, Preference Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/](https://en.papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/)  
 
 ## TL;DR
 The authors organized 19 native experts to conduct 8.8k human-machine text discrimination trials across 16 datasets involving 9 languages, 9 domains, and 11 SOTA LLMs. They found that the average expert accuracy reached 87.6% (significantly higher than the "near random" conclusions of early studies) and further revealed that while machine text rewritten with prompts explicitly addressing differences can lower detection accuracy to 72.5%, humans tend to prefer machine text when they cannot distinguish its source, challenging the implicit assumption that "human-like equals liked-by-human."

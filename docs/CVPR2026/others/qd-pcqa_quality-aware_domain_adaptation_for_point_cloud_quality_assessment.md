@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 3a5d515c72935dda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # QD-PCQA: Quality-Aware Domain Adaptation for Point Cloud Quality Assessment
 
 **Conference**: CVPR 2026  
@@ -21,7 +24,8 @@ content_hash: 3a5d515c72935dda
 **Authors**: Guohua Zhang, Jian Jin, Meiqin Liu, Chao Yao, Weisi Lin (BJTU, NTU, USTB)  
 **Code**: TBD  
 **Area**: Others  
-**Keywords**: Point cloud quality assessment, unsupervised domain adaptation, quality-aware feature alignment, cross-domain transfer
+**Keywords**: Point cloud quality assessment, unsupervised domain adaptation, quality-aware feature alignment, cross-domain transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/](https://en.papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/)  
 
 ## TL;DR
 

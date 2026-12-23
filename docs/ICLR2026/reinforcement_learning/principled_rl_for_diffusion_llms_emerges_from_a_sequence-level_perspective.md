@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4710fd37d30e517
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled RL for Diffusion LLMs Emerges from a Sequence-Level Perspective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S5YeC9llIL](https://openreview.net/forum?id=S5YeC9llIL)  
 **Code**: https://github.com/ML-GSAI/ESPO  
 **Area**: Reinforcement Learning / Diffusion LLMs  
-**Keywords**: Diffusion LLM, Sequence-level RL, ELBO, GRPO, KL Estimation
+**Keywords**: Diffusion LLM, Sequence-level RL, ELBO, GRPO, KL Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective/](https://en.papernotes.org/ICLR2026/reinforcement_learning/principled_rl_for_diffusion_llms_emerges_from_a_sequence-level_perspective/)  
 
 ## TL;DR
 Addressing the fundamental contradiction where diffusion large language models (dLLMs) generate non-autoregressively and lack token-level conditional probabilities (rendering GRPO directly inapplicable), this paper proposes ESPO. By treating "generating the entire sequence" as an atomic action and using ELBO as a computable proxy for sequence log-likelihood, combined with length-normalized importance ratios and a k2 KL estimator for stability, ESPO significantly outperforms token-level RL baselines on math, code, and planning tasks (gains of 20–40 or even 60+ points on Countdown/Sudoku).

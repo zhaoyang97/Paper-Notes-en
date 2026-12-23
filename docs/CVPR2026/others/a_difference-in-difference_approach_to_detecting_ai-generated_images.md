@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0c5b7fdbd16d7475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Difference-in-Difference Approach to Detecting AI-Generated Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_A_Difference-in-Difference_Approach_to_Detecting_AI-Generated_Images_CVPR_2026_paper.html)  
 **Code**: https://github.com/Qixinyi1122lucky/DID (Available)  
 **Area**: AI-Generated Image Detection  
-**Keywords**: Reconstruction error, second-order difference, diffusion models, forgery detection, generalizability
+**Keywords**: Reconstruction error, second-order difference, diffusion models, forgery detection, generalizability  
+**Web**: [https://en.papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/](https://en.papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/)  
 
 ## TL;DR
 Addressing the limitation where first-order reconstruction errors fail as modern diffusion models generate images closer to reality, this paper performs reconstruction twice. It utilizes the "difference of reconstruction errors"—a second-order difference—to cancel out stochastic perturbations inherent in the reconstruction process and amplify weak signals between real and fake images. By combining separate classifiers for first-order and second-order errors, the method achieves a 20%–30% improvement over the strongest baselines in cross-dataset and cross-generator scenarios.

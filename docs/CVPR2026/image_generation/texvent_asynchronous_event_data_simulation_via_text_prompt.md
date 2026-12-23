@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2efd18935bf8684a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Texvent: Asynchronous Event Data Simulation via Text Prompt
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Texvent_Asynchronous_Event_Data_Simulation_via_Text_Prompt_CVPR_2026_paper.html)  
 **Code**: https://github.com/rfww/texvent  
 **Area**: Image Generation / Event Camera Simulation  
-**Keywords**: Event Camera, Text-to-event Simulation, Training-free, Frame Interpolation, Multi-modal Large Model
+**Keywords**: Event Camera, Text-to-event Simulation, Training-free, Frame Interpolation, Multi-modal Large Model  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/](https://en.papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/)  
 
 ## TL;DR
 Texvent directly generates asynchronous event camera data from text prompts. It first utilizes a Multi-modal Large Language Model (MLLM, e.g., Cosmos) to render text into video, then converts the video into an event stream via a novel training-free physical simulator. By employing "Luminance-aware Interpolation + Balanced Log-intensity Contrast + Luminance Caching," it achieves significantly higher fidelity than cascaded baselines while maintaining near-optimal generation speed.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 364cba721b1df9cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Label-Free Mitigation of Spurious Correlations in VLMs using Sparse Autoencoders
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 364cba721b1df9cb
 **Code**: [https://github.com/byalavar/DIAL](https://github.com/byalavar/DIAL)  
 **Area**: Multimodal VLM / Robustness and Debiasing / Interpretability  
 **Keywords**: Spurious Correlations, CLIP Debiasing, Sparse Autoencoders, Zero-Shot, Worst-Group Accuracy, Orthogonal Projection  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/](https://en.papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/)  
 
 ## TL;DR
 DIAL utilizes a pre-trained Sparse Autoencoder (SAE) to decompose CLIP image embeddings into interpretable monosemantic feature directions. It identifies subspaces encoding spurious attributes in a zero-shot manner and removes them from affected samples via orthogonal projection, requiring no training, additional data, class labels, or spurious feature labels.

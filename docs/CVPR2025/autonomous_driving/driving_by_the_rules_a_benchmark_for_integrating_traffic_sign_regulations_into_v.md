@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8514ed04e23c52e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/driving_by_the_rules_a_benchmark_for_integrating_traffic_sign_regulations_into_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/driving_by_the_rules_a_benchmark_for_integrating_traffic_sign_regulations_into_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Driving by the Rules: A Benchmark for Integrating Traffic Sign Regulations into Vectorized HD Map
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.23780](https://arxiv.org/abs/2410.23780)  
 **Code**: [MIV-XJTU/MapDR](https://github.com/MIV-XJTU/MapDR)  
 **Area**: Autonomous Driving  
-**Keywords**: Traffic Sign Regulations, High-Definition Map, Dataset Benchmark, Vision-Language Models, Regulation-to-Lane Association Reasoning
+**Keywords**: Traffic Sign Regulations, High-Definition Map, Dataset Benchmark, Vision-Language Models, Regulation-to-Lane Association Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/driving_by_the_rules_a_benchmark_for_integrating_traffic_sign_regulations_into_v/](https://en.papernotes.org/CVPR2025/autonomous_driving/driving_by_the_rules_a_benchmark_for_integrating_traffic_sign_regulations_into_v/)  
 
 ## TL;DR
 This paper defines for the first time the task of integrating traffic sign regulations into online vectorized high-definition (HD) maps. It constructs the MapDR dataset, which contains over 10,000 video clips and more than 18,000 lane-level regulations, and proposes two baseline solutions: a modular approach (VLE-MEE) and an end-to-end approach (RuleVLM), with RuleVLM achieving a 64.2% overall F1 score.

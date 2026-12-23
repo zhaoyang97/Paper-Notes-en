@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 390eff1a1670b513
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics vs Distributions: Pareto Optimal Flow Matching with Physics Constraints
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tAf1KI3d4X](https://openreview.net/forum?id=tAf1KI3d4X)  
 **Code**: https://github.com/tum-pbs/PBFM  
 **Area**: Diffusion Models / Scientific Machine Learning / Physics-Constrained Generation  
-**Keywords**: Flow Matching, Physics Constraints, Multi-Objective Optimization, Conflict-free Gradients, Jensen Gap
+**Keywords**: Flow Matching, Physics Constraints, Multi-Objective Optimization, Conflict-free Gradients, Jensen Gap  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/](https://en.papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/)  
 
 ## TL;DR
 PBFM incorporates PDE residual constraints as a secondary objective during training. It replaces manual loss weighting with Conflict-free Gradients (ConFIG) and eliminates the Jensen gap by reconstructing clean samples through unrolling. This allows Flow Matching to simultaneously approach physics consistency and distributional accuracy without increasing inference overhead, pushing the Pareto front of "Physics vs. Distribution" forward across three PDE benchmarks.

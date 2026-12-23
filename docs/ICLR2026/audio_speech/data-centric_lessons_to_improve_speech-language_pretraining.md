@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbed96b8f465aa23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-Centric Lessons To Improve Speech-Language Pretraining
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4amNkYCDqX](https://openreview.net/forum?id=4amNkYCDqX)  
 **Code**: None  
 **Area**: Speech-Language Models / Multimodal Pretraining  
-**Keywords**: Spoken QA, Data Engineering, Speech-Text Interleaving, Synthetic Data, Modality Alignment
+**Keywords**: Spoken QA, Data Engineering, Speech-Text Interleaving, Synthetic Data, Modality Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/](https://en.papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/)  
 
 ## TL;DR
 This paper systematically migrates mature "data-centric" methodologies from the language/vision domains to speech-language pretraining. Through controlled ablations, it addresses three questions: how to chunk raw audio, how to generate synthetic data, and how to sample interleaved data. These insights are distilled into a 3.8B SpeechLM (SpeLangy), which outperforms models three times its size by 10.2% on Spoken Question-Answering (SQA).

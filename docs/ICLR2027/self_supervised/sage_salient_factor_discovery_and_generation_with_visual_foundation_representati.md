@@ -15,13 +15,17 @@ content_hash: 5d7dd1dce6a4b931
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.39635](https://arxiv.org/abs/2609.39635)  
 **OpenReview**: [https://openreview.net/forum?id=m440IhB0kZ](https://openreview.net/forum?id=m440IhB0kZ)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Contrastive Analysis, Salient Factor Discovery, Representation Autoencoder, Visual Foundation Models, Conditional Flow Matching
+**Keywords**: Contrastive Analysis, Salient Factor Discovery, Representation Autoencoder, Visual Foundation Models, Conditional Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/](https://en.papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/)  
 
 ## TL;DR
 Using only background/target dataset labels, SAGE decomposes the high-dimensional spatial latent of a frozen RAEv2 (DINOv3) autoencoder into additive common and salient factors, combining high-fidelity reconstruction (rFID below 2 on Digits-ImageNet and FFHQ) and unsupervised subtype discovery (0.950 linear-probe accuracy on Digits-ImageNet; 0.960 across three retinal OCT diseases) with salient-conditioned diffusion transformer generation that preserves discovered subtypes while varying shared content.

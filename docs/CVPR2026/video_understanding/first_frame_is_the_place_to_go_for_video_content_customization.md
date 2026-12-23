@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7025e349ed63958f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/first_frame_is_the_place_to_go_for_video_content_customization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/first_frame_is_the_place_to_go_for_video_content_customization/) for clean math rendering, diagrams, and cross-venue search.
+
 # First Frame Is the Place to Go for Video Content Customization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.15700](https://arxiv.org/abs/2511.15700)  
 **Code**: [http://firstframego.github.io](http://firstframego.github.io)  
 **Area**: Video Understanding / Video Generation  
-**Keywords**: Video Content Customization, First Frame Concept Buffer, Multi-reference Video Generation, LoRA Fine-tuning, Vision-Language Model
+**Keywords**: Video Content Customization, First Frame Concept Buffer, Multi-reference Video Generation, LoRA Fine-tuning, Vision-Language Model  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/first_frame_is_the_place_to_go_for_video_content_customization/](https://en.papernotes.org/CVPR2026/video_understanding/first_frame_is_the_place_to_go_for_video_content_customization/)  
 
 ## TL;DR
 

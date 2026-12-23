@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c8a40a942fa19ec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry of Uncertainty: Learning Metric Spaces for Multimodal State Estimation in RL
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c8a40a942fa19ec7
 **Code**: [https://github.com/reichlin/MetricMultiModal](https://github.com/reichlin/MetricMultiModal)  
 **Area**: reinforcement learning  
 **Keywords**: state representation learning, multimodal sensor fusion, metric spaces, uncertainty estimation, POMDP, noise robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/](https://en.papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/)  
 
 ## TL;DR
 Uncertainty estimation is reformulated as a geometric problem in metric spaces—constructing a latent space where Euclidean distance represents the "minimum number of actions between two states," then fusing multimodal sensors via inverse distance weighting. This achieves robust state estimation against unseen sensor corruptions without any noise assumptions or training on noisy data.

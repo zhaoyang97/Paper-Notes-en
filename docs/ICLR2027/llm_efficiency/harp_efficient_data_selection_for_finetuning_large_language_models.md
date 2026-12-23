@@ -14,13 +14,17 @@ content_hash: 362f775e45038cfa
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HARP: Efficient Data Selection for Finetuning Large Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.07690](https://arxiv.org/abs/2606.07690)  
 **OpenReview**: [https://openreview.net/forum?id=ntDX6zio1N](https://openreview.net/forum?id=ntDX6zio1N)  
 **Area**: LLM Efficiency  
-**Keywords**: LLM Fine-Tuning, Data Selection, Hierarchical Clustering, Empirical Bayes, Subset Optimization
+**Keywords**: LLM Fine-Tuning, Data Selection, Hierarchical Clustering, Empirical Bayes, Subset Optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/](https://en.papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/)  
 
 ## TL;DR
 This paper introduces HARP (Hierarchical Active Region Pruning), a train-based data selection framework that organizes fine-tuning pools into a node–leaf hierarchy, evaluates only representative leaves with empirical Bayes shrinkage, and dynamically selects an optimal prefix via conservative or expansive domain envelopes—achieving 64.2% mean accuracy across 36 settings while using roughly 9× fewer examples than 10k-budget baselines and 75× fewer than full fine-tuning.

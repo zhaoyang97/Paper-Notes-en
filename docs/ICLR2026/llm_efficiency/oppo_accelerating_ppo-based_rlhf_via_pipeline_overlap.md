@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17e677ce6583f9bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPPO: Accelerating PPO-based RLHF via Pipeline Overlap
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=31Mr6wLBeF](https://openreview.net/forum?id=31Mr6wLBeF)  
 **Code**: TBD  
 **Area**: LLM Efficiency / RLHF Systems  
-**Keywords**: PPO, RLHF, Pipeline Overlap, Tail Latency, Training Acceleration
+**Keywords**: PPO, RLHF, Pipeline Overlap, Tail Latency, Training Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/](https://en.papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/)  
 
 ## TL;DR
 OPPO is a lightweight, model-agnostic framework for accelerating PPO-RLHF training. By overlapping actor generation and reward scoring via chunked streaming within a single step and utilizing inter-step "overcommitment" to defer tail latencies, it achieves training speedups of 1.8×–2.8× and increases GPU utilization by 1.4×–2.1× without altering PPO updates or degrading convergence quality.

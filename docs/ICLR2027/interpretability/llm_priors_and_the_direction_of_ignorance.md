@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: cd3faa29a4510553
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Priors and the Direction of Ignorance
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: cd3faa29a4510553
 **OpenReview**: [https://openreview.net/forum?id=2wtiLzDgGs](https://openreview.net/forum?id=2wtiLzDgGs)  
 **Code**: [https://github.com/AntonioLiu97/direction-of-ignorance](https://github.com/AntonioLiu97/direction-of-ignorance)  
 **Area**: Interpretability  
-**Keywords**: unembedding geometry, unigram prior, tempered Bayesian inference, mechanistic interpretability, inference-time steering
+**Keywords**: unembedding geometry, unigram prior, tempered Bayesian inference, mechanistic interpretability, inference-time steering  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance/](https://en.papernotes.org/ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance/)  
 
 ## TL;DR
 This paper reveals that decoder-only LLMs encode the training corpus unigram prior along a single direction in the unembedding matrix ("the direction of ignorance"), yielding a dimensionless tempered Bayesian prior exponent $\lambda$ whose inference-time attenuation reduces remaining GSM8K errors by 14.3% on Llama-3.2-3B-Instruct and 17.8% on Gemma-3-12B-Instruct.

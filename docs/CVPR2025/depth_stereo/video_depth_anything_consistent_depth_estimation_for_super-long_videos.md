@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 974d2f7397e2d05b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/video_depth_anything_consistent_depth_estimation_for_super-long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/video_depth_anything_consistent_depth_estimation_for_super-long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Depth Anything: Consistent Depth Estimation for Super-Long Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12375](https://arxiv.org/abs/2501.12375)  
 **Code**: [Project Page](https://videodepthanything.github.io)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Video Depth Estimation, Temporal Consistency, Super-Long Videos, Temporal Gradient Matching, Keyframe Strategy
+**Keywords**: Video Depth Estimation, Temporal Consistency, Super-Long Videos, Temporal Gradient Matching, Keyframe Strategy  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/video_depth_anything_consistent_depth_estimation_for_super-long_videos/](https://en.papernotes.org/CVPR2025/depth_stereo/video_depth_anything_consistent_depth_estimation_for_super-long_videos/)  
 
 ## TL;DR
 

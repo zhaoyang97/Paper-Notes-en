@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6cf46f30708ece52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/casr_a_robust_cyclic_framework_for_arbitrary_large-scale_super-resolution_with_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/casr_a_robust_cyclic_framework_for_arbitrary_large-scale_super-resolution_with_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # CASR: A Robust Cyclic Framework for Arbitrary Large-Scale Super-Resolution with Distribution Alignment and Self-Similarity Awareness
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6cf46f30708ece52
 **Code**: N/A (Not provided by the paper)  
 **Area**: Image Restoration / Super-Resolution  
 **Keywords**: Arbitrary-Scale SR, Cyclic Upsampling, Distribution Shift, Superpixel Alignment, Self-Similarity  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/casr_a_robust_cyclic_framework_for_arbitrary_large-scale_super-resolution_with_d/](https://en.papernotes.org/CVPR2026/image_restoration/casr_a_robust_cyclic_framework_for_arbitrary_large-scale_super-resolution_with_d/)  
 
 ## TL;DR
 CASR decomposes "arbitrarily large-scale super-resolution (SR)" into a sequence of small-scale upsampling cycles that "always fall within the training distribution." Using a single model iteratively with two specific modules—the Superpixel Structure Alignment Module (SSAM) to suppress distribution drift during cycles, and the Self-Similarity Aware Refinement Module (SARM) to ensure texture consistency in patch-based reconstruction—it significantly outperforms existing arbitrary-scale methods in perceptual metrics like LPIPS and MUSIQ under extreme $\times 8$ to $\times 30$ magnification.

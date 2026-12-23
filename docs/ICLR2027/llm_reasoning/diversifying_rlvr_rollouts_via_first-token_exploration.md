@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 4466e51d15672fb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversifying RLVR Rollouts via First-Token Exploration
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.28295](https://arxiv.org/abs/2605.28295)  
 **OpenReview**: [https://openreview.net/forum?id=4H7FrE66De](https://openreview.net/forum?id=4H7FrE66De)  
 **Area**: LLM Reasoning  
-**Keywords**: RLVR, First-Token Exploration, Rollout Diversity, GRPO, DAPO
+**Keywords**: RLVR, First-Token Exploration, Rollout Diversity, GRPO, DAPO  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/](https://en.papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/)  
 
 ## TL;DR
 This paper uncovers a sharp mismatch at the response's first semantic token in RLVR—where probability mass is heavily concentrated yet downstream correctness stays nearly flat—and introduces REFT, a drop-in first-token diversification sampler that boosts Pass@1, Pass@8, and Pass@64 across 0.5B–14B models on math reasoning and code generation at virtually zero extra rollout cost.

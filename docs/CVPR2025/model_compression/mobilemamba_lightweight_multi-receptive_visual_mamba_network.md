@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 06ca5973f8d97bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/mobilemamba_lightweight_multi-receptive_visual_mamba_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/mobilemamba_lightweight_multi-receptive_visual_mamba_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileMamba: Lightweight Multi-Receptive Visual Mamba Network
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15941](https://arxiv.org/abs/2411.15941)  
 **Code**: [GitHub](https://github.com/lewandofskee/MobileMamba)  
 **Area**: Model Compression  
-**Keywords**: lightweight network, Mamba, SSM, multi-receptive field, wavelet transform, efficient inference
+**Keywords**: lightweight network, Mamba, SSM, multi-receptive field, wavelet transform, efficient inference  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/mobilemamba_lightweight_multi-receptive_visual_mamba_network/](https://en.papernotes.org/CVPR2025/model_compression/mobilemamba_lightweight_multi-receptive_visual_mamba_network/)  
 
 ## TL;DR
 

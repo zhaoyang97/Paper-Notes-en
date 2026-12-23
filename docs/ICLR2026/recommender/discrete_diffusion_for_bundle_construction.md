@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fc444d03ee882c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Diffusion for Bundle Construction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dKyhgfe50H](https://openreview.net/forum?id=dKyhgfe50H)  
 **Code**: https://github.com/LiAi16/DDBC  
 **Area**: Recommender Systems / Generative Recommendation / Discrete Diffusion  
-**Keywords**: Bundle Construction, Discrete Diffusion, Residual Vector Quantization (RVQ), Masked Denoising, Non-sequential Generation
+**Keywords**: Bundle Construction, Discrete Diffusion, Residual Vector Quantization (RVQ), Masked Denoising, Non-sequential Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/](https://en.papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/)  
 
 ## TL;DR
 DDBC reformulates "Bundle Construction" (selecting a group of items from a large library to form a complete bundle or completing a partial one) as a **masked discrete diffusion** process. It employs Residual Vector Quantization (RVQ) to compress each item into discrete codes within a shared codebook to mitigate the dimensionality explosion of massive item libraries. A bidirectional Transformer then restores `[MASK]` tokens into a complete bundle in an order-independent manner, achieving a relative improvement of over 100% on long-bundle datasets compared to the strongest baselines.

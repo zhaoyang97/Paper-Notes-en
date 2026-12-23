@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7635a4d6df231e92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/a-tpt_angular_diversity_calibration_properties_for_test-time_prompt_tuning_of_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/a-tpt_angular_diversity_calibration_properties_for_test-time_prompt_tuning_of_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # A-TPT: Angular Diversity Calibration Properties for Test-Time Prompt Tuning of Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7635a4d6df231e92
 **Code**: Coming soon  
 **Area**: Multimodal VLM / Calibration  
 **Keywords**: Test-time prompt tuning, CLIP, calibration, angular diversity, hyperspherical uniform distribution  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/a-tpt_angular_diversity_calibration_properties_for_test-time_prompt_tuning_of_vi/](https://en.papernotes.org/ICLR2026/multimodal_vlm/a-tpt_angular_diversity_calibration_properties_for_test-time_prompt_tuning_of_vi/)  
 
 ## TL;DR
 The A-TPT framework is proposed to promote angular diversity by maximizing the minimum pairwise angular distance of normalized text features on the unit hypersphere. This addresses the miscalibration issue caused by overconfident VLM predictions in Test-time Prompt Tuning (TPT), outperforming existing TPT calibration methods on both natural distribution shifts and medical datasets.

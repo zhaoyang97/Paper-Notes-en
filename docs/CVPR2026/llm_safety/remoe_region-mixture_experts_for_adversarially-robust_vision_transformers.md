@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cdc199868901607
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReMoE: Region-Mixture Experts for Adversarially-Robust Vision Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_ReMoE_Region-Mixture_Experts_for_Adversarially_Robust_Vision_Transformers_CVPR_2026_paper.html)  
 **Code**: https://github.com/zhongskr0114/ReMoE  
 **Area**: Safety  
-**Keywords**: Adversarial Robustness, Mixture of Experts (MoE), Region-level modeling, ViT, Attention routing
+**Keywords**: Adversarial Robustness, Mixture of Experts (MoE), Region-level modeling, ViT, Attention routing  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/](https://en.papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/)  
 
 ## TL;DR
 ReMoE replaces the standard FFN in ViT with a "Region-aware Mixture-of-Experts layer"—utilizing experts across three granularities (global/center/region) coupled with attention-guided routing. By reweighting based on regional vulnerability and aligning regional attention distributions between clean and adversarial samples during adversarial training, it significantly enhances the adversarial robustness of ViTs with negligible computational overhead.

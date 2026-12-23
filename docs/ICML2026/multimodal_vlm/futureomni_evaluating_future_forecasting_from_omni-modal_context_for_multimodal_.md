@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7e9f054b4be8e36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FutureOmni: Evaluating Future Forecasting from Omni-Modal Context for Multimodal LLMs
 
 **Conference**: ICML2026  
 **arXiv**: [2601.13836](https://arxiv.org/abs/2601.13836)  
 **Code**: https://github.com/OpenMOSS/FutureOmni  
 **Area**: Multimodal VLM  
-**Keywords**: Audio-Visual Understanding, Future Forecasting, Omni-modal Benchmark, Causal Reasoning, Instruction Tuning
+**Keywords**: Audio-Visual Understanding, Future Forecasting, Omni-modal Benchmark, Causal Reasoning, Instruction Tuning  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/](https://en.papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/)  
 
 ## TL;DR
 This paper introduces FutureOmni, the first benchmark evaluating MLLMs' ability to forecast future events from audio-visual context (919 videos / 1,034 MCQs). Results show even the strongest model, Gemini 3 Flash, achieves only 64.8% accuracy. The authors propose OFF, a rationale-infused instruction tuning method that significantly enhances both forecasting and generalization for open-source models.

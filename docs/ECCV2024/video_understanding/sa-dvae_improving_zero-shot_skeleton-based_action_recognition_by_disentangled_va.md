@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d3420e97ffe4ce9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/) for clean math rendering, diagrams, and cross-venue search.
+
 # SA-DVAE: Improving Zero-Shot Skeleton-Based Action Recognition by Disentangled Variational Autoencoders
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13460](https://arxiv.org/abs/2407.13460)  
 **Code**: [https://github.com/pha123661/SA-DVAE](https://github.com/pha123661/SA-DVAE)  
 **Area**: Video Understanding  
-**Keywords**: Skeleton-Based Action Recognition, Zero-Shot Learning, Feature Disentanglement, Variational Autoencoder, Cross-Modal Alignment
+**Keywords**: Skeleton-Based Action Recognition, Zero-Shot Learning, Feature Disentanglement, Variational Autoencoder, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/](https://en.papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/)  
 
 ## TL;DR
 

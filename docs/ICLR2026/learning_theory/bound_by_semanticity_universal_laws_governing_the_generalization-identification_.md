@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 19e4108afc36ca72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bound by Semanticity: Universal Laws Governing the Generalization-Identification Tradeoff
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 19e4108afc36ca72
 **Code**: [https://github.com/nplresearch/generalization](https://github.com/nplresearch/generalization)  
 **Area**: Learning Theory / Representation Geometry / Cognitive Science  
 **Keywords**: Generalization-Identification Tradeoff, Semantic Resolution, Pareto Frontier, Representation Capacity, Binding Problem, Multi-object Processing  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/](https://en.papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/)  
 
 ## TL;DR
 This paper demonstrates a fundamental contradiction between "broad generalization" and "precise identification": any system with **finite semantic resolution** $\varepsilon$ in its similarity computation (ranging from small ReLU networks to VLMs to the human brain) must reside on a **universal Pareto frontier** and exhibits a $1/n$ collapse in identification capacity as the number of co-occurring objects $n$ increases.

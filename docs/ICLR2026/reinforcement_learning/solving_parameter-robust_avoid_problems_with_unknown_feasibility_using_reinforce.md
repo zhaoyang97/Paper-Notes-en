@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: ceac7faecdf2e6ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Parameter-Robust Avoid Problems with Unknown Feasibility using Reinforcement Learning
+
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/](https://en.papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/)  
 
 ## Meta-info
 - **Conference**: ICLR 2026

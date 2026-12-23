@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18b264a8dced3a45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/robust_ego-exo_correspondence_with_long-term_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/robust_ego-exo_correspondence_with_long-term_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Ego-Exo Correspondence with Long-Term Memory
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11417](https://arxiv.org/abs/2510.11417)  
 **Code**: [GitHub](https://github.com/juneyeeHu/LM-EEC)  
 **Area**: Image Segmentation
-**Keywords**: ego-exo correspondence, SAM2, MoE, video object segmentation, long-term memory
+**Keywords**: ego-exo correspondence, SAM2, MoE, video object segmentation, long-term memory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/robust_ego-exo_correspondence_with_long-term_memory/](https://en.papernotes.org/NeurIPS2025/segmentation/robust_ego-exo_correspondence_with_long-term_memory/)  
 
 ## TL;DR
 This paper proposes LM-EEC, a SAM 2-based cross-view video object segmentation framework for ego-exo correspondence. It introduces a Memory-View MoE (MV-MoE) module to adaptively fuse memory features with cross-view features, coupled with a dual memory bank compression strategy for retaining long-term information. LM-EEC substantially outperforms existing methods on the EgoExo4D benchmark (Ego2Exo IoU: 54.98 vs. 38.26).

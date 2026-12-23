@@ -12,12 +12,16 @@ tags:
 content_hash: 09c19aa21a003901
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2609.27869](https://arxiv.org/abs/2609.27869)  
 **Area**: Reinforcement Learning  
 **Keywords**: multimodal agents, combinatorial capability allocation, conditional preferences, on-policy distillation, trajectory-level reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/](https://en.papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/)  
 
 ## TL;DR
 

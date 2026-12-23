@@ -19,13 +19,17 @@ date: 2026-05-08
 content_hash: 1ce00269df4910c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/adaradar_rate_adaptive_spectral_compression_for_radar-based_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/adaradar_rate_adaptive_spectral_compression_for_radar-based_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaRadar: Rate Adaptive Spectral Compression for Radar-based Perception
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.17979](https://arxiv.org/abs/2603.17979)  
 **Code**: [Project Page](https://jp4327.github.io/adaradar/)  
 **Area**: Autonomous Driving  
-**Keywords**: Radar Perception, Adaptive Compression, Spectral Pruning, Zeroth-order Gradient, Bitrate Control, Quantization, DCT, Object Detection, Semantic Segmentation
+**Keywords**: Radar Perception, Adaptive Compression, Spectral Pruning, Zeroth-order Gradient, Bitrate Control, Quantization, DCT, Object Detection, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/adaradar_rate_adaptive_spectral_compression_for_radar-based_perception/](https://en.papernotes.org/CVPR2026/autonomous_driving/adaradar_rate_adaptive_spectral_compression_for_radar-based_perception/)  
 
 ## TL;DR
 

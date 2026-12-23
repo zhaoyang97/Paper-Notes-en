@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 3348eb049c05f414
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models
 
 **Conference**: ACL 2025 (Long Paper)  
 **Code**: None  
 **Area**: Code Generation / Data Synthesis / Instruction Tuning  
 **Keywords**: Code Instruction Synthesis, Tree-Structured Evolution, Optimization-Driven Generation, Code LLM, Data Quality  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/](https://en.papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/)  
 
 ## TL;DR
 Proposes Tree-of-Evolution (ToE), a tree-structured code instruction synthesis framework. By leveraging multi-path evolution and quality-driven optimization, ToE overcomes the limitations of unidirectional synthesis and random generation in Code Evol-Instruct and OSS-Instruct. Fine-tuning a base model with only 75K of its synthesized data achieves or exceeds the performance of Qwen2.5-Coder-Instruct (fine-tuned on millions of samples).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6a41b8af7538cc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/interpretable_coreference_resolution_evaluation_using_explicit_semantics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/interpretable_coreference_resolution_evaluation_using_explicit_semantics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Coreference Resolution Evaluation Using Explicit Semantics
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.10627](https://arxiv.org/abs/2605.10627)  
 **Code**: https://github.com/SapienzaNLP/cner-coref (Available)  
 **Area**: Interpretability / Coreference Resolution / Evaluation / Data Augmentation  
-**Keywords**: Coreference Resolution, CNER, Semantic Evaluation, Typed F1, Targeted Data Augmentation
+**Keywords**: Coreference Resolution, CNER, Semantic Evaluation, Typed F1, Targeted Data Augmentation  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/interpretable_coreference_resolution_evaluation_using_explicit_semantics/](https://en.papernotes.org/ACL2026/interpretability/interpretable_coreference_resolution_evaluation_using_explicit_semantics/)  
 
 ## TL;DR
 This paper utilizes Concept and Named Entity Recognition (CNER) to map 29 fine-grained semantic labels onto coreference resolution outputs via a "mention + cluster-level majority voting" mechanism. This yields diagnostic Typed Mention F1 and Link F1 metrics, identifying systematic failure modes across semantic categories. These diagnostics guide targeted data augmentation using only three synthetic documents, improving the CoNLL-F1 of a LitBank-trained model on OntoNotes/PreCo by +2.5/+2.8 and Mention F1 by approximately +9.5.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9c2f2535fd0587ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixelVLA: Advancing Pixel-level Understanding in Vision-Language-Action Model
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 9c2f2535fd0587ae
 **Paper**: [Project Page](https://wenqiliang.github.io/PixelVLA/)  
 **Code**: https://wenqiliang.github.io/PixelVLA/ (Project Page)  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: Vision-Language-Action Models, Pixel-level Understanding, Visual Prompting, Continuous Actions, Visuomotor Instruction Tuning
+**Keywords**: Vision-Language-Action Models, Pixel-level Understanding, Visual Prompting, Continuous Actions, Visuomotor Instruction Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/](https://en.papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/)  
 
 ## TL;DR
 PixelVLA is the first vision-language-action model to support both pixel-level understanding and multi-modal prompting (text + points/lines/boxes/masks). By integrating three components—a "multi-scale pixel-aware encoder, a visual prompt encoder, and a continuous action decoder"—into existing VLAs and utilizing an automated annotation pipeline to create the Pixel-160K dataset, it enhances manipulation success rates by $10.1\% \sim 28.7\%$ over OpenVLA at only $1.5\%$ of the pre-training cost.

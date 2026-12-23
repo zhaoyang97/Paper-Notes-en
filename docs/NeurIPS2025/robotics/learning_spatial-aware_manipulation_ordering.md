@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 273a60cc6ed5208f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Spatial-Aware Manipulation Ordering
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 273a60cc6ed5208f
 **Authors**: Yuxiang Yan, Zhiyuan Zhou, Xin Gao, Guanghao Li, Shenglin Li, Jiaqi Chen, Qunyan Pu, Jian Pu (Fudan University, Stanford University)
 **Code**: Not released  
 **Area**: Robotic Manipulation / Cluttered Scene Grasping / Spatial Reasoning
-**Keywords**: manipulation ordering, spatial graph, cluttered environment, VLM distillation, real-time inference
+**Keywords**: manipulation ordering, spatial graph, cluttered environment, VLM distillation, real-time inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/](https://en.papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/)  
 
 ## TL;DR
 

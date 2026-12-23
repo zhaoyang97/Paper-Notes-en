@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: febb69fc131843c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.19362](https://arxiv.org/abs/2507.19362)  
 **Code**: [https://huggingface.co/spaces/nvidia/lotus-vlm-bias-leaderboard](https://huggingface.co/spaces/nvidia/lotus-vlm-bias-leaderboard) (Yes, Leaderboard)  
 **Area**: Recommendation Systems  
-**Keywords**: Image Captioning Evaluation, Large Vision-Language Models, Societal Bias, User Preferences, Evaluation Benchmark
+**Keywords**: Image Captioning Evaluation, Large Vision-Language Models, Societal Bias, User Preferences, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/](https://en.papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/)  
 
 ## TL;DR
 

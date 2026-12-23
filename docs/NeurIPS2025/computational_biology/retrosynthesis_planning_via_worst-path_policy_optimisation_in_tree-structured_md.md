@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4ea8fd343dfb4ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/retrosynthesis_planning_via_worst-path_policy_optimisation_in_tree-structured_md/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/retrosynthesis_planning_via_worst-path_policy_optimisation_in_tree-structured_md/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrosynthesis Planning via Worst-path Policy Optimisation in Tree-structured MDPs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.10504](https://arxiv.org/abs/2509.10504)  
 **Code**: [GitHub](https://github.com/MianchuWang/InterRetro)  
 **Area**: Reinforcement Learning / Retrosynthesis Planning
-**Keywords**: retrosynthesis planning, tree-structured MDP, worst-path optimisation, self-imitation learning, search-free inference
+**Keywords**: retrosynthesis planning, tree-structured MDP, worst-path optimisation, self-imitation learning, search-free inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/retrosynthesis_planning_via_worst-path_policy_optimisation_in_tree-structured_md/](https://en.papernotes.org/NeurIPS2025/computational_biology/retrosynthesis_planning_via_worst-path_policy_optimisation_in_tree-structured_md/)  
 
 ## TL;DR
 

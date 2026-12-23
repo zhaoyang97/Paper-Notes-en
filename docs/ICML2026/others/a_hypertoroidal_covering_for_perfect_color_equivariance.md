@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 042eeec25880dcdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Hypertoroidal Covering for Perfect Color Equivariance
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: 042eeec25880dcdc
 **Code**: Code not provided in the paper  
 **Area**: Computer Vision / Color Equivariance / Robust Classification  
 **Keywords**: Color Equivariance, Group Convolution, Topological Covering, HSL Color Space, Out-of-Distribution Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/](https://en.papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/)  
 
 ## TL;DR
 This paper uses a double-cover mapping to lift the interval-valued saturation and luminance in HSL space onto circle groups, constructing $\mathbb{T}^3$CEN. This enables the network to achieve precise color equivariance for hue, saturation, and luminance shifts, enhancing robustness in tasks such as color-shifted and medical imaging.

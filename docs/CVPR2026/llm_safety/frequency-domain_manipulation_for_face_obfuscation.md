@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d729d803c1c4911
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/frequency-domain_manipulation_for_face_obfuscation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/frequency-domain_manipulation_for_face_obfuscation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-domain Manipulation for Face Obfuscation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Frequency-domain_Manipulation_for_Face_Obfuscation_CVPR_2026_paper.html)  
 **Code**: https://github.com/mcljtkim/FreM  
 **Area**: Safety  
-**Keywords**: Face Obfuscation, Frequency-domain Manipulation, DCT Subbands, Privacy Protection, Reconstruction Attack Robustness
+**Keywords**: Face Obfuscation, Frequency-domain Manipulation, DCT Subbands, Privacy Protection, Reconstruction Attack Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/frequency-domain_manipulation_for_face_obfuscation/](https://en.papernotes.org/CVPR2026/llm_safety/frequency-domain_manipulation_for_face_obfuscation/)  
 
 ## TL;DR
 FreM shifts face obfuscation from the spatial domain to the frequency domain: it first decomposes the face into LL, LH, HL, and HH subbands using block DCT, applies specialized "Neutralization / Perturbation / Suppression" modules for differentiated processing of each subband, and then refines parameters image-by-image via backpropagation. It achieves a balance between being "unrecognizable to humans + recognizable to machines" while demonstrating significantly stronger robustness against reconstruction attacks (achieving the lowest PSNR).

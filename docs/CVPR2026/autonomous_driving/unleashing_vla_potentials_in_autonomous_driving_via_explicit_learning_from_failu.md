@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 5a82ce1abe49d5e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing VLA Potentials in Autonomous Driving via Explicit Learning from Failures
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Unleashing_VLA_Potentials_in_Autonomous_Driving_via_Explicit_Learning_from_CVPR_2026_paper.html)  
 **Area**: Autonomous Driving / Vision-Language-Action (VLA) / Reinforcement Learning  
-**Keywords**: VLA, Autonomous Driving, GRPO, Failure Feedback, Long-tail Scenarios
+**Keywords**: VLA, Autonomous Driving, GRPO, Failure Feedback, Long-tail Scenarios  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/](https://en.papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/)  
 
 ## TL;DR
 ELF-VLA enables autonomous driving VLA models to overcome performance plateaus during Reinforcement Learning (RL). When sparse rewards in long-tail scenarios fail to provide guidance (where all rollouts receive zero scores), a teacher VLM generates a three-layer structured failure diagnosis ("planning/reasoning/execution"). This guides the student to resample high-score corrected trajectories, which are reinjected into the GRPO training batch. This approach breaks the performance bottleneck, achieving a new SOTA PDMS of 91.0 on NAVSIM.

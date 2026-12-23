@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 735700e9979b2d50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIVER: Diving Deeper into Distilled Data via Expressive Semantic Recovery
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12649](https://arxiv.org/abs/2605.12649)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Dataset Distillation  
-**Keywords**: Dataset Distillation, Diffusion Model Priors, Cross-architecture Generalization, Semantic Recovery, Two-stage Distillation
+**Keywords**: Dataset Distillation, Diffusion Model Priors, Cross-architecture Generalization, Semantic Recovery, Two-stage Distillation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/](https://en.papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/)  
 
 ## TL;DR
 DIVER transforms the classic Dataset Distillation (DD) from a "single-stage direct evaluation" into a two-stage paradigm: "distill first, then revive semantics with pretrained diffusion models." Through a three-step process of semantic inheritance, guidance, and fusion, it recovers suppressed high-level semantics from "gibberish" images distilled via ConvNets. This improves the accuracy of the same distilled data on heterogeneous architectures like ResNet18/ViT by 3–10 percentage points, requiring only 2.48s and 4GB VRAM per image.

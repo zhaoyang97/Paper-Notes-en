@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5d026ddcc86ae8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Securing Multi-Agent Systems Against Corruptions via Node Contribution Backpropagation
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.19420](https://arxiv.org/abs/2510.19420)  
 **Code**: https://github.com/ChengcanWu/BPD  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent System, Corruption Attack, Signed DAG, Backpropagation, PageRank
+**Keywords**: Multi-Agent System, Corruption Attack, Signed DAG, Backpropagation, PageRank  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/](https://en.papernotes.org/ICML2026/llm_agent/securing_multi-agent_systems_against_corruptions_via_node_contribution_backpropa/)  
 
 ## TL;DR
 BPD reconstructs the multi-round interactions of an LLM Multi-Agent System (MAS) into a "signed Directed Acyclic Graph (DAG)," scoring each message as $\{-1, 0, 1\}$ for agreement, indifference, or disagreement. It then utilizes a PageRank-style single-pass reverse topological propagation to calculate the contribution score of each agent to the final answer. Outliers are identified as malicious agents and their outgoing edges are pruned—offering a training-free, single-query utility that is naturally robust to dynamic topologies.

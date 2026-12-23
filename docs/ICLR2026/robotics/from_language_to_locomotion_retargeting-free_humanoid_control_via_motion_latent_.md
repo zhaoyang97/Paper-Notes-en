@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0a549ea453538bb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0a549ea453538bb9
 **Code**: Project Page (Mentioned in the paper, no open-source repository provided)  
 **Area**: Robotics / Embodied AI (Language-driven humanoid whole-body control)  
 **Keywords**: Humanoid Robot, Language-guided Motion, Retargeting-free, Diffusion Policy, Motion Latent, MoE Teacher Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/](https://en.papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/)  
 
 ## TL;DR
 RoboGhost proposes a **retargeting-free** language-driven humanoid control framework: it allows text-generated "motion latents" to directly serve as conditions for a diffusion policy to denoise executable actions from noise. This bypasses the multi-stage pipeline of "decode motion $\rightarrow$ retarget to robot $\rightarrow$ physical tracking," which is prone to error accumulation and high latency, reducing the time from text to deployment from 17.85s to 5.84s.

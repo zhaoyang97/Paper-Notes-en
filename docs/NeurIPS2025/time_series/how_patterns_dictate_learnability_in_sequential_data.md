@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e7347c4335c3d15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/how_patterns_dictate_learnability_in_sequential_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/how_patterns_dictate_learnability_in_sequential_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Patterns Dictate Learnability in Sequential Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10744](https://arxiv.org/abs/2510.10744)  
 **Code**: [https://github.com/EkMeasurable/Learnability_Ipred](https://github.com/EkMeasurable/Learnability_Ipred)  
 **Area**: Time Series
-**Keywords**: Predictive Information, Mutual Information, Learnability, Sequential Data, Information Theory
+**Keywords**: Predictive Information, Mutual Information, Learnability, Sequential Data, Information Theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/how_patterns_dictate_learnability_in_sequential_data/](https://en.papernotes.org/NeurIPS2025/time_series/how_patterns_dictate_learnability_in_sequential_data/)  
 
 ## TL;DR
 

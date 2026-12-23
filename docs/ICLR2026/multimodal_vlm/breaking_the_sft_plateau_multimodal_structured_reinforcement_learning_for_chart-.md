@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daf931a99479a35d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/breaking_the_sft_plateau_multimodal_structured_reinforcement_learning_for_chart-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/breaking_the_sft_plateau_multimodal_structured_reinforcement_learning_for_chart-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the SFT Plateau: Multimodal Structured Reinforcement Learning for Chart-to-Code Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.13587](https://arxiv.org/abs/2508.13587)  
 **Code**: [GitHub](https://github.com/DocTron-hub/MSRL)  
 **Area**: Multimodal VLM / Code Generation  
-**Keywords**: Chart-to-Code, Reinforcement Learning, SFT Plateau, Multi-granularity Reward, GRPO
+**Keywords**: Chart-to-Code, Reinforcement Learning, SFT Plateau, Multi-granularity Reward, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/breaking_the_sft_plateau_multimodal_structured_reinforcement_learning_for_chart-/](https://en.papernotes.org/ICLR2026/multimodal_vlm/breaking_the_sft_plateau_multimodal_structured_reinforcement_learning_for_chart-/)  
 
 ## TL;DR
 To address the performance plateau of SFT in chart-to-code generation, Multimodal Structured Reinforcement Learning (MSRL) is proposed. By utilizing a dual-layer text+visual reward function and a two-stage RL strategy, it achieves a 6.2% and 9.9% improvement in high-level metrics on ChartMimic and ReachQA respectively, reaching open-source SOTA and matching GPT-4o.

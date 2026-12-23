@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8447b195479dc16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/songecho_towards_cover_song_generation_via_instance-adaptive_element-wise_linear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/songecho_towards_cover_song_generation_via_instance-adaptive_element-wise_linear/) for clean math rendering, diagrams, and cross-venue search.
+
 # SongEcho: Towards Cover Song Generation via Instance-Adaptive Element-wise Linear Modulation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.19976](https://arxiv.org/abs/2602.19976)  
 **Code**: [GitHub](https://github.com/lsfhuihuiff/SongEcho_ICLR2026)  
 **Area**: Image Generation  
-**Keywords**: Cover song generation, FiLM, element-wise linear modulation, melody control, parameter-efficient
+**Keywords**: Cover song generation, FiLM, element-wise linear modulation, melody control, parameter-efficient  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/songecho_towards_cover_song_generation_via_instance-adaptive_element-wise_linear/](https://en.papernotes.org/ICLR2026/image_generation/songecho_towards_cover_song_generation_via_instance-adaptive_element-wise_linear/)  
 
 ## TL;DR
 

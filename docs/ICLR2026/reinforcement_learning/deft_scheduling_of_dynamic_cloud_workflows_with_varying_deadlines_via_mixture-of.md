@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa5eb5a1f02054c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deft Scheduling of Dynamic Cloud Workflows with Varying Deadlines via Mixture-of-Experts
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yVFOdLjd7V](https://openreview.net/forum?id=yVFOdLjd7V)  
 **Code**: https://github.com/yashenCS/DEFT  
 **Area**: Reinforcement Learning / Cloud Workflow Scheduling  
-**Keywords**: Mixture-of-Experts, Deep Reinforcement Learning, Cloud Workflow Scheduling, Deadline-aware, Graph-adaptive Gating
+**Keywords**: Mixture-of-Experts, Deep Reinforcement Learning, Cloud Workflow Scheduling, Deadline-aware, Graph-adaptive Gating  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/](https://en.papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/)  
 
 ## TL;DR
 DEFT introduces the Mixture-of-Experts (MoE) architecture to dynamic cloud workflow scheduling for the first time. It replaces the single-path feed-forward policy head in traditional DRL schedulers with a set of experts specialized in different "deadline tightness levels," coupled with a graph-adaptive gating network that understands DAG structures and urgency for step-by-step routing. In large-scale scenarios, it reduces total scheduling costs by nearly 30% compared to the SOTA.

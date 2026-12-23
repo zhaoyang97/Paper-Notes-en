@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eed36b1b3eaa8b2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/towards_reliable_large_audio_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/towards_reliable_large_audio_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable Large Audio Language Model
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19294](https://arxiv.org/abs/2505.19294)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Large Audio Language Model, Reliability, IDK, Cross-modal Transfer, Abstention Ability
+**Keywords**: Large Audio Language Model, Reliability, IDK, Cross-modal Transfer, Abstention Ability  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/towards_reliable_large_audio_language_model/](https://en.papernotes.org/ACL2025/audio_speech/towards_reliable_large_audio_language_model/)  
 
 ## TL;DR
 

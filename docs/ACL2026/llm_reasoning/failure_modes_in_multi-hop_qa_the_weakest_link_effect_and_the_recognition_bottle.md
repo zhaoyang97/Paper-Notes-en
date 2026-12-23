@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52c4dbac1df3d4cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Failure Modes in Multi-Hop QA: The Weakest Link Effect and the Recognition Bottleneck
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.12499](https://arxiv.org/abs/2601.12499)  
 **Code**: [GitHub](https://github.com/cambridgeltl/weakest-link-effect)  
 **Area**: LLM Reasoning / Long Context  
-**Keywords**: Multi-hop QA, Position Bias, Weakest Link Effect, Attention Steering, System-2 Reasoning
+**Keywords**: Multi-hop QA, Position Bias, Weakest Link Effect, Attention Steering, System-2 Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/](https://en.papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b956f372e7e7515
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA
 
 **Conference**: ACL2026  
 **arXiv**: [2604.23783](https://arxiv.org/abs/2604.23783)  
 **Code**: Not declared in the paper  
 **Area**: Information Retrieval / RAG / Multi-hop QA  
-**Keywords**: Iterative Retrieval, Sufficiency Judgment, Information Gap, Evidence Compression, Multi-hop QA
+**Keywords**: Iterative Retrieval, Sufficiency Judgment, Information Gap, Evidence Compression, Multi-hop QA  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/](https://en.papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/)  
 
 ## TL;DR
 S2G-RAG explicitly models "evidence sufficiency" and "next-step gaps" in iterative RAG as a structured controller named S2G-Judge. Using gap-guided queries and sentence-level evidence extraction to mitigate noise, it improves F1 from 43.3 (SIM-RAG) to 56.5 under the HotpotQA BM25 setting.

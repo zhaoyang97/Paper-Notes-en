@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 008d321c1a775017
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fixing the Loose Brake: Exponential-Tailed Stopping Time in Best Arm Identification
 
 **Conference**: ICML2025  
 **arXiv**: [2411.01808](https://arxiv.org/abs/2411.01808)  
 **Code**: To be confirmed  
 **Area**: Others  
-**Keywords**: best arm identification, multi-armed bandit, fixed confidence, stopping time, exponential tail
+**Keywords**: best arm identification, multi-armed bandit, fixed confidence, stopping time, exponential tail  
+**Web**: [https://en.papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/](https://en.papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/)  
 
 ## TL;DR
 This paper reveals that classic fixed-confidence best arm identification algorithms (Successive Elimination, KL-LUCB) have non-zero probability events where they never stop. It proposes two schemes, FC-DSH and the meta-algorithm BrakeBooster, achieving the first guaranteed exponential tail decay for stopping time without losing instance-dependent complexity (only up to log factors).

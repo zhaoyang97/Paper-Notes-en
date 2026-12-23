@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 890cd68c9f6dc0ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/design2garmentcode_turning_design_concepts_to_tangible_garments_through_program_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/design2garmentcode_turning_design_concepts_to_tangible_garments_through_program_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Design2GarmentCode: Turning Design Concepts to Tangible Garments Through Program Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08603](https://arxiv.org/abs/2412.08603)  
 **Code**: [https://style3d.github.io/design2garmentcode](https://style3d.github.io/design2garmentcode)  
 **Area**: Human Understanding / Garment Generation  
-**Keywords**: Program Synthesis, Garment Design, Neuro-symbolic Method, GarmentCode DSL, Parameterized Patterns
+**Keywords**: Program Synthesis, Garment Design, Neuro-symbolic Method, GarmentCode DSL, Parameterized Patterns  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/design2garmentcode_turning_design_concepts_to_tangible_garments_through_program_/](https://en.papernotes.org/CVPR2025/human_understanding/design2garmentcode_turning_design_concepts_to_tangible_garments_through_program_/)  
 
 ## TL;DR
 

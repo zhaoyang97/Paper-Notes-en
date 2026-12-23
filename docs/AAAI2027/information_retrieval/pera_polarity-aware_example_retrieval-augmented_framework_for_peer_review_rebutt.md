@@ -12,12 +12,16 @@ tags:
 content_hash: 68082a3e7fba6bc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/) for clean math rendering, diagrams, and cross-venue search.
+
 # PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.10478](https://arxiv.org/abs/2612.10478)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: peer review rebuttals, retrieval-augmented generation, outcome polarity, hierarchical retrieval  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/](https://en.papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1243fd70f4dab686
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/segmote_token-level_mixture_of_experts_for_medical_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/segmote_token-level_mixture_of_experts_for_medical_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegMoTE: Token-Level Mixture of Experts for Medical Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_SegMoTE_Token-Level_Mixture_of_Experts_for_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: Medical Image Segmentation, SAM Adaptation, Token-Level Mixture of Experts, Modality Adaptive, Low Annotation Cost
+**Keywords**: Medical Image Segmentation, SAM Adaptation, Token-Level Mixture of Experts, Modality Adaptive, Low Annotation Cost  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/segmote_token-level_mixture_of_experts_for_medical_image_segmentation/](https://en.papernotes.org/CVPR2026/medical_imaging/segmote_token-level_mixture_of_experts_for_medical_image_segmentation/)  
 
 ## TL;DR
 SegMoTE freezes the entire SAM and embeds a set of learnable "expert tokens" and a Token-level MoE router (MoTE) only within the mask decoder. It dynamically selects experts based on the imaging modality and incorporates a Progressive Prompt Tokenization (PPT) module to achieve interaction-free segmentation. By training only 17M parameters using the MedSeg-HQ dataset (approx. 0.15M masks), which is less than 1% of the size of existing datasets, it achieves SOTA results in multi-modal medical segmentation.

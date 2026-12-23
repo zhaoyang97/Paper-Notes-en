@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 981ca211765a05ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/rtgaze_real-time_3d-aware_gaze_redirection_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/rtgaze_real-time_3d-aware_gaze_redirection_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # RTGaze: Real-Time 3D-Aware Gaze Redirection from a Single Image
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.11289](https://arxiv.org/abs/2511.11289)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Gaze Redirection, 3D-Aware, NeRF, Knowledge Distillation, Real-Time Inference
+**Keywords**: Gaze Redirection, 3D-Aware, NeRF, Knowledge Distillation, Real-Time Inference  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/rtgaze_real-time_3d-aware_gaze_redirection_from_a_single_image/](https://en.papernotes.org/AAAI2026/human_understanding/rtgaze_real-time_3d-aware_gaze_redirection_from_a_single_image/)  
 
 ## TL;DR
 

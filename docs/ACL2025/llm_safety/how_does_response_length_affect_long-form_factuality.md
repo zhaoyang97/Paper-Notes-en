@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a82c94c3c273047
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/how_does_response_length_affect_long-form_factuality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/how_does_response_length_affect_long-form_factuality/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Does Response Length Affect Long-Form Factuality
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2505.23295](https://arxiv.org/abs/2505.23295)  
 **Code**: Yes  
 **Area**: LLM Safety  
-**Keywords**: Long-Form Factuality, Length Bias, Fact Exhaustion, Factuality Evaluation, Hallucination
+**Keywords**: Long-Form Factuality, Length Bias, Fact Exhaustion, Factuality Evaluation, Hallucination  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/how_does_response_length_affect_long-form_factuality/](https://en.papernotes.org/ACL2025/llm_safety/how_does_response_length_affect_long-form_factuality/)  
 
 ## TL;DR
 

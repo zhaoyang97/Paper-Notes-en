@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4420bd48a230f9df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoMetrics: Approximate Human Judgments with Automatically Generated Evaluators
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ymJuBifPUy](https://openreview.net/forum?id=ymJuBifPUy)  
 **Code**: https://github.com/SALT-NLP/autometrics  
 **Area**: LLM Evaluation / LLM-as-a-Judge / Automated Metrics  
-**Keywords**: Automatic metric synthesis, LLM evaluators, PLS regression, Low-data evaluation, Proxy rewards
+**Keywords**: Automatic metric synthesis, LLM evaluators, PLS regression, Low-data evaluation, Proxy rewards  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/](https://en.papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/)  
 
 ## TL;DR
 AutoMetrics automatically converts fewer than 100 sparse human feedback signals (upvotes/downvotes, Likert scales, behavioral signals) into a set of interpretable evaluation metrics. It first generates candidate LLM-as-a-Judge criteria and retrieves from a MetricBank of 48 off-the-shelf metrics, then uses Partial Least Squares (PLS) regression to combine them into a composite metric that best fits human judgment. It improves Kendall's correlation with human ratings by up to 33.4% across five tasks and can serve as a proxy reward to optimize downstream agents, performing on par with verifiable rewards.

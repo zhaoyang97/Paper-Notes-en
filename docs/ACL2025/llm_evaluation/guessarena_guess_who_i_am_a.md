@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7182ff62f8524c4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/guessarena_guess_who_i_am_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/guessarena_guess_who_i_am_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuessArena: Guess Who I Am? A Self-Adaptive Framework for Evaluating LLMs in Domain-Specific Knowledge and Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22661](https://arxiv.org/abs/2505.22661)  
 **Code**: [https://github.com/IAAR-Shanghai/GuessArena](https://github.com/IAAR-Shanghai/GuessArena)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, Domain Knowledge, Reasoning Ability, Self-Adaptive Evaluation, Game Interaction
+**Keywords**: LLM Evaluation, Domain Knowledge, Reasoning Ability, Self-Adaptive Evaluation, Game Interaction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/guessarena_guess_who_i_am_a/](https://en.papernotes.org/ACL2025/llm_evaluation/guessarena_guess_who_i_am_a/)  
 
 ## TL;DR
 

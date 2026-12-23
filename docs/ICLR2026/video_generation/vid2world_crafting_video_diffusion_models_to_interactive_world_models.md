@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 443dc7c7dabc7a11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vid2World: Crafting Video Diffusion Models to Interactive World Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pFyzqbUiF9](https://openreview.net/forum?id=pFyzqbUiF9)  
 **Code**: https://knightnemo.github.io/vid2world/ (Available)  
 **Area**: Video Understanding / Diffusion Models / World Models  
-**Keywords**: World Models, Video Diffusion, Causalization, Autoregressive Generation, Action-Conditioning
+**Keywords**: World Models, Video Diffusion, Causalization, Autoregressive Generation, Action-Conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/](https://en.papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/)  
 
 ## TL;DR
 This paper proposes Vid2World, which systematically transforms a full-sequence, non-causal video diffusion model pre-trained on internet-scale videos into an interactive world model capable of autoregressive rollout and frame-by-frame action control through "causalization modification + causal action guidance." It outperforms existing transfer methods and specialized world models in robot manipulation, 3D game simulation, and open-world navigation.

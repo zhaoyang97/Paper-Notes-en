@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d65d767907f536f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.02425](https://arxiv.org/abs/2512.02425)  
 **Code**: [https://worldmm.github.io](https://worldmm.github.io)  
 **Area**: Video Understanding / LLM Agent / Long Video Reasoning  
-**Keywords**: Multimodal Memory, Long Video Understanding, Adaptive Retrieval, Knowledge Graph, Multi-time-scale
+**Keywords**: Multimodal Memory, Long Video Understanding, Adaptive Retrieval, Knowledge Graph, Multi-time-scale  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/](https://en.papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/)  
 
 ## TL;DR
 This paper proposes WorldMM, a video reasoning agent based on multimodal memory. It constructs three complementary types of memory: episodic memory (multi-time-scale textual knowledge graph), semantic memory (continuously updated relational knowledge graph), and visual memory (frame-level retrieval library). Through an adaptive multi-round retrieval agent, it dynamically selects the most relevant memory sources and temporal granularities, outperforming the previous SOTA by an average of 8.4% across five long-video QA benchmarks.

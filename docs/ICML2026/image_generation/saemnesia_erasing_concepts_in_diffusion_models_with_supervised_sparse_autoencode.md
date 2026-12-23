@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2de4592fb5082e79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.21379](https://arxiv.org/abs/2509.21379)  
 **Code**: https://github.com/EIDOSLAB/SAEmnesia  
 **Area**: AI Safety / Concept Unlearning / Diffusion Model Interpretability  
-**Keywords**: Concept Erasure, Sparse Autoencoders, Supervised Training, Feature Centralization, Diffusion Models
+**Keywords**: Concept Erasure, Sparse Autoencoders, Supervised Training, Feature Centralization, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/](https://en.papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/)  
 
 ## TL;DR
 By incorporating a supervised "concept-latent" assignment loss during the Sparse Autoencoder (SAE) training phase, this work enforces each target concept to concentrate into a single neuron (feature centralization). This reduces concept erasure in diffusion models from a two-dimensional hyperparameter search of "searching multiple neurons + tuning intensity" to "tuning a single multiplier." On UnlearnCanvas, it achieves an average improvement of 9.22 points over the SOTA SAeUron, reduces hyperparameter search costs by 96.67%, and demonstrates higher robustness against adversarial attacks.

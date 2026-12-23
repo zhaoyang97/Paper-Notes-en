@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4a8381a4df1b9dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/drivex_omni_scene_modeling_for_learning_generalizable_world_knowledge_in_autonom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/drivex_omni_scene_modeling_for_learning_generalizable_world_knowledge_in_autonom/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveX: Omni Scene Modeling for Learning Generalizable World Knowledge in Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.19239](https://arxiv.org/abs/2505.19239)  
 **Code**: N/A  
 **Area**: Autonomous Driving
-**Keywords**: World Model, Self-supervised Learning, BEV Representation, Point Cloud Prediction, End-to-End Driving
+**Keywords**: World Model, Self-supervised Learning, BEV Representation, Point Cloud Prediction, End-to-End Driving  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/drivex_omni_scene_modeling_for_learning_generalizable_world_knowledge_in_autonom/](https://en.papernotes.org/ICCV2025/autonomous_driving/drivex_omni_scene_modeling_for_learning_generalizable_world_knowledge_in_autonom/)  
 
 ## TL;DR
 

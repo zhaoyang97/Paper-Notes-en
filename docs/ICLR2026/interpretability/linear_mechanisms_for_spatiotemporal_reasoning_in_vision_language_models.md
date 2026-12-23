@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b8c1da4f22da9017
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linear Mechanisms for Spatiotemporal Reasoning in Vision Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b8c1da4f22da9017
 **Code**: [https://github.com/Raphoo/linear-mech-vlms](https://github.com/Raphoo/linear-mech-vlms)  
 **Area**: Mechanistic Interpretability / VLM Spatial Reasoning  
 **Keywords**: Mechanistic Interpretability, Spatial Reasoning, Linear Representation Hypothesis, Causal Intervention, Activation Manipulation, Video Temporal Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/](https://en.papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/)  
 
 ## TL;DR
 This paper discovers that when VLMs perform spatial reasoning, they bind the location information of objects from the visual input as **linear "spatial ID" vectors** to the text activations of the corresponding object words. Reasoning is subsequently completed in the language space. Causal interventions prove that modifying only this spatial ID can systematically flip the model's judgment of "left/right" and "far/near." This mechanism is also extended to "temporal IDs" in video models.

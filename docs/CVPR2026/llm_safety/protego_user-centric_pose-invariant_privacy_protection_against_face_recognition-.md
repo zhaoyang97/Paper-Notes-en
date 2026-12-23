@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e341a3563005620
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protego: User-Centric Pose-Invariant Privacy Protection Against Face Recognition-Induced Digital Footprint Exposure
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Protego_User-Centric_Pose-Invariant_Privacy_Protection_Against_Face_Recognition_Induced_Digital_Footprint_CVPR_2026_paper.html)  
 **Code**: https://github.com/HKU-TASR/Protego  
 **Area**: Safety  
-**Keywords**: Face recognition adversarial, privacy protection, pose-invariant, UV mapping, black-box protection
+**Keywords**: Face recognition adversarial, privacy protection, pose-invariant, UV mapping, black-box protection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/](https://en.papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/)  
 
 ## TL;DR
 Protego compresses a user's 3D facial features into a pose-invariant 2D "Privacy Protection Texture" (PPT). Combined with a novel loss that makes face recognition models "hypersensitive" to protected images, it ensures that even protected face photos cannot be retrieved or matched against each other. This protects the user's digital footprint from search engines like Clearview AI and PimEyes, reducing black-box retrieval recall by at least half compared to existing methods.

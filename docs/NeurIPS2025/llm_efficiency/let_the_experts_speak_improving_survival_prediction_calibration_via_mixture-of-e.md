@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c686b8b3b35d736b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let the Experts Speak: Improving Survival Prediction & Calibration via Mixture-of-Experts Heads
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.09567](https://arxiv.org/abs/2511.09567)  
 **Code**: [https://github.com/ToddMorrill/survival-moe](https://github.com/ToddMorrill/survival-moe)  
 **Area**: LLM Efficiency
-**Keywords**: Survival Analysis, Mixture of Experts, Calibration, Clustering, Discrete-Time Models
+**Keywords**: Survival Analysis, Mixture of Experts, Calibration, Clustering, Discrete-Time Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/)  
 
 ## TL;DR
 

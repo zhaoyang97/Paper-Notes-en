@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8005897c56a944f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01687](https://arxiv.org/abs/2605.01687)  
 **Code**: None  
 **Area**: AI Security / LLM Evaluation  
-**Keywords**: Multi-turn jailbreak, jailbreak benchmark, active learning, uncertainty-guided, LLM redteaming
+**Keywords**: Multi-turn jailbreak, jailbreak benchmark, active learning, uncertainty-guided, LLM redteaming  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/](https://en.papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/)  
 
 ## TL;DR
 MultiBreak utilizes an iterative framework of "active learning + uncertainty-guided rewriting" to expand a multi-turn jailbreak dataset to 10,389 conversations and 2,665 independent harmful intents. With a diversity score of 0.942, it significantly outperforms previous works and increases ASR on DeepSeek-R1-7B / GPT-4.1-mini by 54% / 34.6% respectively compared to the next best dataset.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5b7a7e32be21f76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkipCat: Rank-Maximized Low-Rank Compression of Large Language Models via Shared Projection and Block Skipping
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.13494](https://arxiv.org/abs/2512.13494)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Low-rank compression, SVD, rank maximization, block skipping, shared projection
+**Keywords**: Low-rank compression, SVD, rank maximization, block skipping, shared projection  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/](https://en.papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/)  
 
 ## TL;DR
 SkipCat proposes a rank-maximized low-rank compression framework that introduces two techniques—intra-layer shared projection (Cat) and block skipping (Skip)—to retain more effective rank under the same compression ratio. Without any fine-tuning, it achieves up to 7% accuracy improvement on zero-shot tasks over existing low-rank methods.

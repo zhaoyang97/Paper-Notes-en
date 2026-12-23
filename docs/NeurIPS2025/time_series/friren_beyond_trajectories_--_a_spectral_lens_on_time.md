@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5ed89b5c74a4e1fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/friren_beyond_trajectories_--_a_spectral_lens_on_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/friren_beyond_trajectories_--_a_spectral_lens_on_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fern: Chaining Spectral Pearls — Ellipsoidal Forecasting Beyond Trajectories for Time Series
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17370](https://arxiv.org/abs/2505.17370)  
 **Code**: To be confirmed  
 **Area**: Time Series
-**Keywords**: long-term time series forecasting, optimal transport, Koopman operator, spectral decomposition, chaotic systems, Wasserstein distance
+**Keywords**: long-term time series forecasting, optimal transport, Koopman operator, spectral decomposition, chaotic systems, Wasserstein distance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/friren_beyond_trajectories_--_a_spectral_lens_on_time/](https://en.papernotes.org/NeurIPS2025/time_series/friren_beyond_trajectories_--_a_spectral_lens_on_time/)  
 
 ## TL;DR
 

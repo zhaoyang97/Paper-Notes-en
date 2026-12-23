@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0aee98287765dd82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Speech Instruction Data Potential with Query Rewriting
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 0aee98287765dd82
 **Code**: Not released  
 **Area**: Other  
 **Keywords**: Speech instruction data, Query Rewriting, TTS, Multi-agent annotation, Knowledge fusion  
+**Web**: [https://en.papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/](https://en.papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/)  
 
 ## TL;DR
 

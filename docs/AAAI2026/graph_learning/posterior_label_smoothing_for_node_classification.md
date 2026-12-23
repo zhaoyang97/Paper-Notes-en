@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16cc3025c04589b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Posterior Label Smoothing for Node Classification
 
 **Conference**: AAAI 2026
 **arXiv**: [2406.00410](https://arxiv.org/abs/2406.00410)  
 **Code**: [https://github.com/ml-postech/PosteL](https://github.com/ml-postech/PosteL)  
 **Area**: Graph Learning
-**Keywords**: Label Smoothing, Node Classification, Posterior Distribution, Homophilic/Heterophilic Graphs, Iterative Pseudo-labeling
+**Keywords**: Label Smoothing, Node Classification, Posterior Distribution, Homophilic/Heterophilic Graphs, Iterative Pseudo-labeling  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/](https://en.papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/)  
 
 ## TL;DR
 This paper proposes PosteL (Posterior Label Smoothing), which derives soft labels from neighborhood label distributions via Bayesian posterior inference for node classification. The method naturally adapts to both homophilic and heterophilic graphs, achieving accuracy improvements in 76 out of 80 combinations across 8 backbone architectures and 10 datasets.

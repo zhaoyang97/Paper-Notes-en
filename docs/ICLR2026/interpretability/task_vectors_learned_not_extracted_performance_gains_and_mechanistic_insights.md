@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 872bc0bc34e7b07c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task Vectors, Learned Not Extracted: Performance Gains and Mechanistic Insights
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RGEbVZgf4E](https://openreview.net/forum?id=RGEbVZgf4E)  
 **Code**: https://github.com/HLYang2001/Learned_TV  
 **Area**: Mechanistic Interpretability / In-Context Learning  
-**Keywords**: Task Vectors, In-Context Learning, Mechanistic Interpretability, OV Circuit, Linear Propagation
+**Keywords**: Task Vectors, In-Context Learning, Mechanistic Interpretability, OV Circuit, Linear Propagation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/](https://en.papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/)  
 
 ## TL;DR
 Instead of "extracting" Task Vectors (TV) from model representations, this paper uses gradient descent to **directly train** an injected vector (Learned Task Vector, LTV). LTV outperforms extractive TV in classification and generation tasks and can be injected at arbitrary layers or positions. The study systematically deconstructs the mechanism of TV: lower layers operate primarily through the OV circuits of attention heads (where a few "key heads" are decisive), while higher layers propagate in a near-linear "rotation + scaling" manner.

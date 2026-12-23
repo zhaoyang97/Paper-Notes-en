@@ -14,13 +14,17 @@ content_hash: 5ba8d97bf9fc3fd3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # LatentFlow: A General Framework for Conditioning Stochastic Processes
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.12922](https://arxiv.org/abs/2607.12922)  
 **OpenReview**: [https://openreview.net/forum?id=5f4catzyzC](https://openreview.net/forum?id=5f4catzyzC)  
 **Area**: Optimization  
-**Keywords**: stochastic process conditioning, latent guided diffusion, training-free posterior inference, Monte Carlo guidance, empirical Bayes parameter estimation
+**Keywords**: stochastic process conditioning, latent guided diffusion, training-free posterior inference, Monte Carlo guidance, empirical Bayes parameter estimation  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/](https://en.papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/)  
 
 ## TL;DR
 LatentFlow introduces a training-free, unified framework for conditioning arbitrary stochastic processes by expressing the process as a deterministic map of a standard Gaussian latent innovation, pulling the likelihood back to latent space, and sampling via a Monte Carlo guided reverse-time SDE in seconds on a single desktop CPU.

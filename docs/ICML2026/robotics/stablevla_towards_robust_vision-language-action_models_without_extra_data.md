@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34ab5898bf740105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/stablevla_towards_robust_vision-language-action_models_without_extra_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/stablevla_towards_robust_vision-language-action_models_without_extra_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # StableVLA: Towards Robust Vision-Language-Action Models without Extra Data
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18287](https://arxiv.org/abs/2605.18287)  
 **Code**: https://github.com/DAGroup-PKU/HumanNet/tree/main/src/model/StableVLA (Available)  
 **Area**: Robotics / VLA / Robustness / Information Bottleneck  
-**Keywords**: VLA, Visual Robustness, Information Bottleneck, Channel Attention, Zero Data Augmentation
+**Keywords**: VLA, Visual Robustness, Information Bottleneck, Channel Attention, Zero Data Augmentation  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/stablevla_towards_robust_vision-language-action_models_without_extra_data/](https://en.papernotes.org/ICML2026/robotics/stablevla_towards_robust_vision-language-action_models_without_extra_data/)  
 
 ## TL;DR
 Addressing the collapse of VLA models under visual perturbations, the authors identify the MLP projector between the vision encoder and the LLM as the primary source of vulnerability. By replacing it with a "Channel-wise Information Bottleneck Adapter (IB-Adapter)" with fewer than 10M parameters, the 0.5B StableVLA achieves an average performance gain of approximately 35% under severe LIBERO perturbations without any additional training data or augmentation strategies. It also exhibits higher stability than the 14× larger OpenPi in real-world pick-and-place tasks.

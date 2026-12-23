@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3735ad3a79188f0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoETTA: Test-Time Adaptation Under Mixed Distribution Shifts with MoE-LayerNorm
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13760](https://arxiv.org/abs/2511.13760)  
 **Code**: [GitHub](https://github.com/AnikiFan/MoETTA)  
 **Area**: Test-Time Adaptation / Domain Adaptation
-**Keywords**: test-time adaptation, mixed distribution shifts, Mixture-of-Experts, LayerNorm, Vision Transformer
+**Keywords**: test-time adaptation, mixed distribution shifts, Mixture-of-Experts, LayerNorm, Vision Transformer  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/](https://en.papernotes.org/AAAI2026/llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/)  
 
 ## TL;DR
 

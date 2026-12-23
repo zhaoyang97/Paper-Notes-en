@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d8337d4c8a8bcdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/token-based_audio_inpainting_via_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/token-based_audio_inpainting_via_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token-based Audio Inpainting via Discrete Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9ZogqiyWXm](https://openreview.net/forum?id=9ZogqiyWXm)  
 **Code**: https://github.com/iftachShoham/AIDD  
 **Area**: Audio & Speech / Diffusion Models / Audio Inpainting  
-**Keywords**: Audio Inpainting, Discrete Diffusion, Audio Tokenizer, Span Masking, Smoothing Regularization
+**Keywords**: Audio Inpainting, Discrete Diffusion, Audio Tokenizer, Span Masking, Smoothing Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/token-based_audio_inpainting_via_discrete_diffusion/](https://en.papernotes.org/ICLR2026/audio_speech/token-based_audio_inpainting_via_discrete_diffusion/)  
 
 ## TL;DR
 This paper proposes AIDD, which compresses audio into discrete token sequences using a pretrained tokenizer (WavTokenizer) and then performs absorbing state discrete diffusion within this token space to fill missing segments. With training improvements including span masking and derivative smoothing regularization, AIDD achieves higher stability and lower distortion on medium-to-long gaps (150–750 ms) in MusicNet/MAESTRO compared to strong diffusion baselines (like CQT-Diff+), while being smaller and faster.

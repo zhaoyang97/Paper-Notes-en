@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 93fa759c36838627
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is This Just Fantasy? Language Model Representations Reflect Human Judgments of Event Plausibility
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 93fa759c36838627
 **Code**: The authors declare it is open source ("Code available here," repository link provided in original footnotes)  
 **Area**: Mechanistic Interpretability / Cognitive Science Intersection  
 **Keywords**: Modal categories, linear representations, contrastive activations, difference vectors, world models, modeling human judgment  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/](https://en.papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/)  
 
 ## TL;DR
 The authors utilize Contrastive Activation Addition (CAA) to extract **modal difference vectors** from the hidden states of various LMs to distinguish between modal categories such as "probable / impossible / inconceivable." This demonstrates that LM internal judgments of sentence modality are significantly more reliable than previously suggested. These vectors emerge in a coarse-to-fine order across training, layers, and scale, and can effectively model fine-grained human categorical judgment behaviors.

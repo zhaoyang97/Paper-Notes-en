@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d952398377be33d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity Matters: Revisiting Test-Time Compute in Vision-Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2605.30713](https://arxiv.org/abs/2605.30713)  
 **Code**: https://github.com/nanfang-wuyu/Diversity-Matters  
 **Area**: LLM Inference / Multimodal VLM  
-**Keywords**: Test-time compute, majority voting, entropy selection, VLM ensemble, prediction diversity
+**Keywords**: Test-time compute, majority voting, entropy selection, VLM ensemble, prediction diversity  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/](https://en.papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/)  
 
 ## TL;DR
 This paper systematically investigates the effectiveness of test-time compute (TTC) strategies on Vision-Language Models (VLMs). It theoretically demonstrates that the gains of majority voting are limited by prediction diversity and proposes ETTC, which selects the most confident model based on prediction entropy. This approach allows smaller models to enhance larger ones, achieving an average improvement of +2.8% over 7 VLMs across 6 benchmarks, outperforming the strongest single models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9f54d55044a8717
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRIDENT: A Trimodal Cascade Generative Framework for Drug and RNA-Conditioned Cellular Morphology Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_TRIDENT_A_Trimodal_Cascade_Generative_Framework_for_Drug_and_RNA-Conditioned_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Computational Biology / Diffusion Models  
-**Keywords**: AI Virtual Cell, Cellular Morphology Synthesis, Latent Diffusion, Transcriptome-Phenotype Mapping, Conditional Generation
+**Keywords**: AI Virtual Cell, Cellular Morphology Synthesis, Latent Diffusion, Transcriptome-Phenotype Mapping, Conditional Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/](https://en.papernotes.org/CVPR2026/computational_biology/trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/)  
 
 ## TL;DR
 TRIDENT proposes a cascade framework of "VAE encoding (drug + pre-perturbed RNA) $\rightarrow$ latent condition $z$ $\rightarrow$ Diffusion Transformer cellular morphology generation," explicitly modeling the causal chain of "RNA $\rightarrow$ morphology" for the first time. On the custom MorphoGene trimodal dataset, it reduces FID by 5–7 times compared to the SOTA, and generalizes to unseen compounds.

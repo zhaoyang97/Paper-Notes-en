@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d35b39b7c0d001b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio/) for clean math rendering, diagrams, and cross-venue search.
+
 # On The Geometry and Topology of Representations: the Manifolds of Modular Addition
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2olkCiSELH](https://openreview.net/forum?id=2olkCiSELH)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Mechanistic Interpretability / Representational Geometry  
-**Keywords**: Modular Addition, Mechanistic Interpretability, Universality Hypothesis, Topological Data Analysis, Representational Manifolds
+**Keywords**: Modular Addition, Mechanistic Interpretability, Universality Hypothesis, Topological Data Analysis, Representational Manifolds  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio/](https://en.papernotes.org/ICLR2026/interpretability/on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio/)  
 
 ## TL;DR
 This paper adopts a perspective of "viewing a whole cluster of neurons with the same frequency as a manifold," proving that various networks previously thought to have learned "completely different circuits (Clock vs. Pizza)" actually learn the **same class of torus/vector-addition disk manifolds** in the first layer. This is statistically validated across hundreds of networks using closed-form formulas and Topological Data Analysis (TDA), thereby repairing the "Universality Hypothesis" previously challenged by Zhong et al. (2023).

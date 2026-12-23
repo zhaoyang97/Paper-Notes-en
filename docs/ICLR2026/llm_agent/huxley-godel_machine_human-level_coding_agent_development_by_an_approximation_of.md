@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f287a91f64ed204a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T0EiEuhOOL](https://openreview.net/forum?id=T0EiEuhOOL)  
 **Code**: https://github.com/metauto-ai/HGM  
 **Area**: Agent / Self-Improvement / Coding Agents  
-**Keywords**: Self-Improving Agents, Coding Agents, Tree Search, Thompson Sampling, Gödel Machine
+**Keywords**: Self-Improving Agents, Coding Agents, Tree Search, Thompson Sampling, Gödel Machine  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/](https://en.papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/)  
 
 ## TL;DR
 Aiming at the problem of "allowing coding agents to rewrite their own code to become stronger," this paper points out that existing methods using single-step benchmark scores as expansion guidance are unreliable (high-scoring parents do not necessarily produce high-quality descendants). It proposes **Clade-Metaproductivity (CMP)**—the aggregated performance of an entire lineage—as the metric for self-improvement potential. It proves that a true CMP oracle is sufficient to simulate an optimal Gödel Machine. The implemented Huxley-Gödel Machine (HGM) uses Thompson sampling based on CMP estimates to select nodes for expansion, surpassing DGM/SICA on SWE-bench Verified and Polyglot with fewer CPU hours, and achieving the level of human-engineered agents on SWE-bench Lite.

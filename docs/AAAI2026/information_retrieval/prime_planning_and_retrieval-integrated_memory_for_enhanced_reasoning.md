@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11d3772b01ac8ff5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRIME: Planning and Retrieval-Integrated Memory for Enhanced Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.22315](https://arxiv.org/abs/2509.22315)  
 **Code**: Available  
 **Area**: Information Retrieval
-**Keywords**: Dual-system reasoning, fast-and-slow thinking, retrieval augmentation, multi-agent, planning
+**Keywords**: Dual-system reasoning, fast-and-slow thinking, retrieval augmentation, multi-agent, planning  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/](https://en.papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/)  
 
 ## TL;DR
 Inspired by dual-process cognitive theory, PRIME is a multi-agent reasoning framework in which a Quick Thinking Agent (System 1) rapidly generates intuitive answers, a Reflection Agent evaluates their confidence, and—when uncertainty is detected—six specialized System 2 agents (Planning / Search / Reading / Hypothesis / Integration / Decision) are triggered for deep knowledge-retrieval reasoning. The framework enables open-source LLaMA 3 to approach GPT-4o performance on medical and multi-hop QA benchmarks.

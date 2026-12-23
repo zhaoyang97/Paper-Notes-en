@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7883b1140eb1736
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaTexBlend: Scaling Multi-concept Customized Generation with Latent Textual Blending
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06956](https://arxiv.org/abs/2503.06956)  
 **Code**: Yes (Project Page)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Multi-concept customized generation, Text-to-Image, Latent textual space, Concept blending, Denoising deviation
+**Keywords**: Multi-concept customized generation, Text-to-Image, Latent textual space, Concept blending, Denoising deviation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/](https://en.papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/)  
 
 ## TL;DR
 LaTexBlend achieves high-fidelity, high-efficiency multi-concept customized image generation by representing and blending multiple customized concepts in the latent textual space following the text encoder. It scales linearly in fine-tuning complexity with zero additional inference overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c35020d9dd5009a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Alignment for Diffusion Transformers without External Components
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ds5w2xth93](https://openreview.net/forum?id=ds5w2xth93)  
 **Code**: https://github.com/vvvvvjdy/SRA  
 **Area**: Self-Supervised / Representation Learning / Diffusion Models  
-**Keywords**: Representation Alignment, Diffusion Transformer, Self-Representation Alignment, EMA Teacher, Generation Acceleration
+**Keywords**: Representation Alignment, Diffusion Transformer, Self-Representation Alignment, EMA Teacher, Generation Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/](https://en.papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/)  
 
 ## TL;DR
 This paper discovers a "bad-to-good" evolution of discriminative representations within Diffusion Transformers. It proposes SRA (Self-Representation Alignment): aligning student representations at "shallower layers + higher noise" with EMA teacher representations at "deeper layers + lower noise." This accelerates DiT/SiT training without any external tasks or pre-trained encoders, significantly outperforming methods depending on external tasks and approaching REPA, which relies on DINOv2.

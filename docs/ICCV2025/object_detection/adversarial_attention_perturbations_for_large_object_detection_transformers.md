@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: af5f4a24e9cdd351
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Attention Perturbations for Large Object Detection Transformers
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.02987](https://arxiv.org/abs/2508.02987)  
 **Code**: Available (noted in paper as "Code is available at: Link")  
 **Area**: Object Detection / Adversarial Security
-**Keywords**: Adversarial Attack, Detection Transformer, Learnable Attention, Object Detection, Adversarial Robustness
+**Keywords**: Adversarial Attack, Detection Transformer, Learnable Attention, Object Detection, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/](https://en.papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/)  
 
 ## TL;DR
 This paper proposes AFOG (Attention-Focused Offensive Gradient), an architecture-agnostic adversarial attack method that leverages a learnable attention mechanism to concentrate perturbations on vulnerable image regions. With only 10 iterations and visually imperceptible perturbations, AFOG reduces the mAP of 12 detection Transformers by up to 37.8×, while also outperforming existing methods on CNN-based detectors.

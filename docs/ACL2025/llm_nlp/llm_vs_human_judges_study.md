@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c51cfdfb00e672a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 8c51cfdfb00e672a
 **Code**: [github.com/dmg-illc/JUDGE-BENCH](https://github.com/dmg-illc/JUDGE-BENCH)  
 **Area**: LLM/NLP  
 **Keywords**: LLM-as-a-Judge, human evaluation, evaluation benchmark, NLP evaluation, Judge-Bench  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/](https://en.papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/)  
 
 ## TL;DR
 

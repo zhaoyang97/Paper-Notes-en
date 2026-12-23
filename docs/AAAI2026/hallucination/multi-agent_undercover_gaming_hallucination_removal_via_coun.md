@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3646376a94d87a99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/multi-agent_undercover_gaming_hallucination_removal_via_coun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/multi-agent_undercover_gaming_hallucination_removal_via_coun/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUG: Multi-agent Undercover Gaming — Hallucination Removal via Counterfactual Test for Multimodal Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11182](https://arxiv.org/abs/2511.11182)  
 **Code**: [https://github.com/YongLD/MUG.git](https://github.com/YongLD/MUG.git)  
 **Area**: Hallucination Detection
-**Keywords**: Multi-Agent Gaming, Counterfactual Testing, Hallucination Detection, Undercover Game, Active Reasoning
+**Keywords**: Multi-Agent Gaming, Counterfactual Testing, Hallucination Detection, Undercover Game, Active Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/multi-agent_undercover_gaming_hallucination_removal_via_coun/](https://en.papernotes.org/AAAI2026/hallucination/multi-agent_undercover_gaming_hallucination_removal_via_coun/)  
 
 ## TL;DR
 MUG reframes Multi-Agent Debate (MAD) as a "Who's Undercover" social reasoning game — by introducing information asymmetry through counterfactual image editing (modifying the reference image), one agent is assigned the edited image $I^-$ as the "undercover," while other agents hold the original image $I^+$ and identify the undercover (i.e., the hallucination source) via reasoning and voting. On HallusionBench, Qwen2.5VL-7B improves from 46.4% to 53.8%.

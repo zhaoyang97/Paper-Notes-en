@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15d9f9a66b0ba407
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/clippan_adapting_clip_as_a_supervisor_for_unsupervised_pansharpening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/clippan_adapting_clip_as_a_supervisor_for_unsupervised_pansharpening/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIPPan: Adapting CLIP as A Supervisor for Unsupervised Pansharpening
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.10896](https://arxiv.org/abs/2511.10896)  
 **Code**: [Jiabo-Liu/CLIPPan](https://github.com/Jiabo-Liu/CLIPPan)  
 **Area**: Image Restoration  
-**Keywords**: Pansharpening, CLIP, Unsupervised, Vision-Language Model, Remote Sensing
+**Keywords**: Pansharpening, CLIP, Unsupervised, Vision-Language Model, Remote Sensing  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/clippan_adapting_clip_as_a_supervisor_for_unsupervised_pansharpening/](https://en.papernotes.org/AAAI2026/image_restoration/clippan_adapting_clip_as_a_supervisor_for_unsupervised_pansharpening/)  
 
 ## TL;DR
 

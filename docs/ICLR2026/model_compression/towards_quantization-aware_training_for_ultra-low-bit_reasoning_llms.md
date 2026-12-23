@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 809d63286903408f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Quantization-Aware Training for Ultra-Low-Bit Reasoning LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Azsd2qyK6C](https://openreview.net/forum?id=Azsd2qyK6C)  
 **Code**: https://github.com/yasu0001/ReasoningQAT  
 **Area**: Model Compression  
-**Keywords**: Quantization-Aware Training, Ultra-Low-Bit Quantization, Reasoning LLM, Mixed-Domain Calibration, Reward Rectification Loss
+**Keywords**: Quantization-Aware Training, Ultra-Low-Bit Quantization, Reasoning LLM, Mixed-Domain Calibration, Reward Rectification Loss  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/](https://en.papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/)  
 
 ## TL;DR
 To address the issue where ultra-low-bit ($\le$ 2 bit) quantization severely degrades reasoning capabilities, this paper proposes a two-stage QAT pipeline for reasoning LLMs. The first stage performs block-wise quantization calibration using "80% Reasoning + 20% Pre-training" mixed-domain data, and the second stage employs a teacher-guided reward rectification loss for fine-tuning. The 2-bit quantized Qwen3-8B outperforms the PTQ baseline by an average of 50.45% across five reasoning benchmarks.

@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 43c00413c3d642ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/cfsp_an_efficient_structured_pruning_framework_for_llms_with_coarse-to-fine_acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/cfsp_an_efficient_structured_pruning_framework_for_llms_with_coarse-to-fine_acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # CFSP: An Efficient Structured Pruning Framework for LLMs with Coarse-to-Fine Activation Information
 
 **Conference**: ACL 2025 (COLING 2025)  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, LLM Acceleration, Activation Information, Coarse-to-Fine, Sparsity Allocation
+**Keywords**: Structured Pruning, LLM Acceleration, Activation Information, Coarse-to-Fine, Sparsity Allocation  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/cfsp_an_efficient_structured_pruning_framework_for_llms_with_coarse-to-fine_acti/](https://en.papernotes.org/ACL2025/model_compression/cfsp_an_efficient_structured_pruning_framework_for_llms_with_coarse-to-fine_acti/)  
 
 ## TL;DR
 This paper proposes the CFSP framework, which utilizes coarse-grained (inter-block) and fine-grained (intra-block) activation information as importance criteria to guide structured pruning of LLMs. It requires only a single forward pass to complete the pruning and outperforms existing methods across multiple models and sparsity budgets.

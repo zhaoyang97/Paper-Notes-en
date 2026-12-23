@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b548f1b975ce7a3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASQuant: Modality-Aware Smoothing Quantization for Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04800](https://arxiv.org/abs/2603.04800)  
 **Code**: [https://github.com/alibaba/EfficientAI](https://github.com/alibaba/EfficientAI)  
 **Area**: Multimodal VLM  
-**Keywords**: Post-Training Quantization, Multimodal LLM, Smoothing Quantization, Cross-modal Compensation, Low-rank Decomposition
+**Keywords**: Post-Training Quantization, Multimodal LLM, Smoothing Quantization, Cross-modal Compensation, Low-rank Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/](https://en.papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/)  
 
 ## TL;DR
 This work reveals the "smoothing misalignment" problem when channel-wise smoothing quantization (e.g., SmoothQuant) is directly applied to MLLMs—where huge differences in activation magnitudes across modalities lead to over-smoothing of non-dominant modalities. MASQuant addresses this via modality-aware smoothing factors and cross-modal low-rank compensation based on SVD whitening.

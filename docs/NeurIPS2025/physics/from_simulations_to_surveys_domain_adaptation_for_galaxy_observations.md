@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95a2ee47a9bbb243
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Simulations to Surveys: Domain Adaptation for Galaxy Observations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.18590](https://arxiv.org/abs/2511.18590)  
 **Code**: [GitHub](https://github.com/ahmedsalim3/galaxy-da)  
 **Area**: Astrophysics / Domain Adaptation
-**Keywords**: domain adaptation, galaxy morphology, optimal transport, simulation-to-survey, GeomLoss
+**Keywords**: domain adaptation, galaxy morphology, optimal transport, simulation-to-survey, GeomLoss  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/](https://en.papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/)  
 
 ## TL;DR
 This work constructs a domain adaptation pipeline from simulated galaxies (TNG50) to real survey observations (SDSS) via feature-level alignment using Euclidean distance, optimal transport, and a top-$k$ soft-matching loss with trainable weight scheduling, improving target-domain morphology classification accuracy from 46.8% (no adaptation) to 87.3%, and Macro F1 from 0.298 to 0.626.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a065c394fd97cc40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/beyond_model_base_retrieval_weaving_knowledge_to_master_fine-grained_neural_netw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/beyond_model_base_retrieval_weaving_knowledge_to_master_fine-grained_neural_netw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Model Base Retrieval: Weaving Knowledge to Master Fine-grained Neural Network Design
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a065c394fd97cc40
 **Code**: https://github.com/jilwang84/M-DESIGN  
 **Area**: Graph Learning / Automated Machine Learning (AutoML)  
 **Keywords**: Neural Architecture Search, Model Retrieval, Knowledge Graph, Graph Neural Networks, Bayesian Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/beyond_model_base_retrieval_weaving_knowledge_to_master_fine-grained_neural_netw/](https://en.papernotes.org/ICML2026/graph_learning/beyond_model_base_retrieval_weaving_knowledge_to_master_fine-grained_neural_netw/)  
 
 ## TL;DR
 

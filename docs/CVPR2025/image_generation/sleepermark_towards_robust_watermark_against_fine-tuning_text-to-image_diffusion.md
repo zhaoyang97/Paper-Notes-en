@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 606c06a4766e2c95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04852](https://arxiv.org/abs/2412.04852)  
 **Code**: [https://github.com/taco-group/SleeperMark](https://github.com/taco-group/SleeperMark)  
 **Area**: Image Generation / AI Security  
-**Keywords**: Diffusion Model Watermarking, IP Protection, Backdoor Attack, Fine-tuning Robustness, Black-box Detection
+**Keywords**: Diffusion Model Watermarking, IP Protection, Backdoor Attack, Fine-tuning Robustness, Black-box Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 595fcbe979347191
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Connectivity-Guided Sparsification of 2-FWL GNNs Preserving Full Expressivity
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12838](https://arxiv.org/abs/2511.12838)  
 **Code**: [Available](https://github.com/RongqinChen/HOGNN-Sparsify)  
 **Area**: LLM Efficiency
-**Keywords**: Higher-order GNN, 2-FWL, graph sparsification, biconnected components, expressivity preservation
+**Keywords**: Higher-order GNN, 2-FWL, graph sparsification, biconnected components, expressivity preservation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/](https://en.papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/)  
 
 ## TL;DR
 

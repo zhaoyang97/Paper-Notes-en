@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5de2993f826a5b7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Functional Mean Flow in Hilbert Space
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Functional_Mean_Flow_in_Hilbert_Space_CVPR_2026_paper.html)  
 **Code**: Undisclosed  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Functional Space Generation, Mean Flow, One-step Generation, Flow Matching, Hilbert Space
+**Keywords**: Functional Space Generation, Mean Flow, One-step Generation, Flow Matching, Hilbert Space  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/](https://en.papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/)  
 
 ## TL;DR
 This work extends the "one-step generation" of Mean Flow from finite-dimensional Euclidean space to infinite-dimensional Hilbert (functional) space. By reconstructing the training target for the average velocity field using Fréchet derivatives of two-parameter flows and introducing a more stable x1-prediction variant, it enables high-quality single-step sampling for various functional data types, including time series, images, PDEs, and 3D shapes.

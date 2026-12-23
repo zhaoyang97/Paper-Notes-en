@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7fbce961d2fe133
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Objects to Anywhere: A Holistic Benchmark for Multi-level Visual Grounding in 3D Scenes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04897](https://arxiv.org/abs/2506.04897)  
 **Code**: [https://anywhere-3d.github.io](https://anywhere-3d.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D visual grounding, multi-level grounding, benchmark, spatial reasoning, MLLM
+**Keywords**: 3D visual grounding, multi-level grounding, benchmark, spatial reasoning, MLLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/](https://en.papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/)  
 
 ## TL;DR
 This paper proposes Anywhere3D-Bench, the first 3D visual grounding benchmark spanning four levels—area, space, object, and part—revealing that even the strongest models (Gemini-2.5-Pro and o3) achieve only ~30% accuracy on space-level tasks and ~40% on part-level tasks, far below the human performance of 95%.

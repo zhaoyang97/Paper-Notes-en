@@ -13,12 +13,16 @@ tags:
   - "Reconstruction-vs-Task Saliency Gap"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Interpretability: When, Why, and How Sparse Autoencoders Enable Label-Free Visual Steering
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2506.01247](https://arxiv.org/abs/2506.01247)  
 **Area**: Interpretability  
-**Keywords**: Sparse Autoencoders (SAEs), Visual Steering, Vision-Language Models, Test-Time Adaptation, Reconstruction-vs-Task Saliency Gap
+**Keywords**: Sparse Autoencoders (SAEs), Visual Steering, Vision-Language Models, Test-Time Adaptation, Reconstruction-vs-Task Saliency Gap  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/](https://en.papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/)  
 
 ## TL;DR
 This paper introduces Visual Sparse Steering (VS2), shifting Sparse Autoencoders (SAEs) from passive post-hoc interpretability tools into an actionable downstream intervention space by amplifying active sparse features to steer frozen CLIP embeddings with under 0.1% compute overhead, supported by a closed-form centroid-deviation interpretation and an FVU-based reliability fallback gate.

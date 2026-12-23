@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a55bc84d1150fe16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Expressive Power of GNNs to Solve Linear SDPs
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.27786](https://arxiv.org/abs/2604.27786)  
 **Code**: Not available  
 **Area**: Optimization / Graph Neural Networks / Learning to Optimize  
-**Keywords**: Semidefinite Programming, GNN Expressive Power, Weisfeiler-Leman, PDHG, warm-start
+**Keywords**: Semidefinite Programming, GNN Expressive Power, Weisfeiler-Leman, PDHG, warm-start  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/](https://en.papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/)  
 
 ## TL;DR
 This paper characterizes for the first time the minimum GNN expressive power required to learn solutions for linear SDPs from the perspective of the Weisfeiler–Leman (WL) hierarchy. It proves that standard variable-constraint bipartite message passing (VC-WL) and higher-order VC-2-WL are insufficient. In contrast, the VC-2-FWL architecture, equivalent to 2-FWL, is shown to be sufficient for simulating the update steps of the PDHG solver. Using high-quality predictions as a warm-start on synthetic data and SDPLIB benchmarks results in speedups of up to approximately 80%.

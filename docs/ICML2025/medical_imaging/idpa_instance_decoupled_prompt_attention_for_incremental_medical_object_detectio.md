@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe2de2836dccfc34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/idpa_instance_decoupled_prompt_attention_for_incremental_medical_object_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/idpa_instance_decoupled_prompt_attention_for_incremental_medical_object_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # iDPA: Instance Decoupled Prompt Attention for Incremental Medical Object Detection
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.00406](https://arxiv.org/abs/2506.00406)  
 **Code**: [https://github.com/HarveyYi/iDPA](https://github.com/HarveyYi/iDPA)  
 **Area**: Medical Imaging  
-**Keywords**: Incremental Object Detection, Continual Learning, Prompt Tuning, Multimodal Fusion, Medical Object Detection
+**Keywords**: Incremental Object Detection, Continual Learning, Prompt Tuning, Multimodal Fusion, Medical Object Detection  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/idpa_instance_decoupled_prompt_attention_for_incremental_medical_object_detectio/](https://en.papernotes.org/ICML2025/medical_imaging/idpa_instance_decoupled_prompt_attention_for_incremental_medical_object_detectio/)  
 
 ## TL;DR
 

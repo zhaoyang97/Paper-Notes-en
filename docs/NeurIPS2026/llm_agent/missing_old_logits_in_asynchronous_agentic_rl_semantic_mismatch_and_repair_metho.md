@@ -20,6 +20,9 @@ tags:
 - Old Logits Mismatch
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/missing_old_logits_in_asynchronous_agentic_rl_semantic_mismatch_and_repair_metho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/missing_old_logits_in_asynchronous_agentic_rl_semantic_mismatch_and_repair_metho/) for clean math rendering, diagrams, and cross-venue search.
+
 # Missing Old Logits in Asynchronous Agentic RL: Semantic Mismatch and Repair Methods for Off-Policy Correction
 
 **Conference**: NeurIPS 2026  
@@ -27,7 +30,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.12070](https://arxiv.org/abs/2605.12070) [https://openreview.net/forum?id=xJMTeTnYj4](https://openreview.net/forum?id=xJMTeTnYj4)  
 **Code**: To be confirmed  
 **Area**: llm_agent  
-**Keywords**: Asynchronous RL, Agentic RL, Off-Policy Correction, PPO, Training-Inference Discrepancy, Policy Staleness, PPO-EWMA, Old Logits Mismatch
+**Keywords**: Asynchronous RL, Agentic RL, Off-Policy Correction, PPO, Training-Inference Discrepancy, Policy Staleness, PPO-EWMA, Old Logits Mismatch  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/missing_old_logits_in_asynchronous_agentic_rl_semantic_mismatch_and_repair_metho/](https://en.papernotes.org/NeurIPS2026/llm_agent/missing_old_logits_in_asynchronous_agentic_rl_semantic_mismatch_and_repair_metho/)  
 
 ---
 

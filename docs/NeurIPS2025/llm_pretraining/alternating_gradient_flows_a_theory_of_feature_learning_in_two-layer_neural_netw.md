@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87a3554e8ab36b32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alternating Gradient Flows: A Theory of Feature Learning in Two-layer Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06489](https://arxiv.org/abs/2506.06489)  
 **Code**: [https://github.com/danielkunin/alternating-gradient-flows](https://github.com/danielkunin/alternating-gradient-flows)  
 **Area**: Deep Learning Theory
-**Keywords**: Feature Learning, Saddle-point Dynamics, Alternating Gradient Flows, Dormant Neurons, Two-layer Networks
+**Keywords**: Feature Learning, Saddle-point Dynamics, Alternating Gradient Flows, Dormant Neurons, Two-layer Networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/)  
 
 ## TL;DR
 This paper proposes the Alternating Gradient Flow (AGF) theoretical framework to explain the stepwise "saddle-to-saddle" feature learning dynamics in neural networks. Training is modeled as an alternating process between utility maximization for dormant neurons and cost minimization for active neurons, unifying feature selection analysis across diagonal linear networks, attention models, and modular addition. Predictions from AGF exhibit high agreement with actual gradient flow behavior.

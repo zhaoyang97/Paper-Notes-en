@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71b9be4d8ebdf67f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=88ZLp7xYxw](https://openreview.net/forum?id=88ZLp7xYxw)  
 **Code**: https://github.com/GraphmindDartmouth/PRISM  
 **Area**: Medical Imaging / Brain Signal Decoding / Diffusion Models  
-**Keywords**: fMRI visual decoding, Textual latent space, Object-centric generation, Prompt search, Diffusion models
+**Keywords**: fMRI visual decoding, Textual latent space, Object-centric generation, Prompt search, Diffusion models  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/](https://en.papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/)  
 
 ## TL;DR
 PRISM overturns the convention that "visual representations must be used to reconstruct visual images." The authors first prove via alignment metrics that fMRI signals most closely resemble the **textual space** of language models. Consequently, they project fMRI into a structured textual space as an intermediate bridge. By utilizing "automated search for brain-aligned keywords + object-centric diffusion" to synthesize images from text, they reduce the perceptual loss LPIPS by up to approximately 6% across the NSD, BOLD5000, and GOD datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3379a191d226f030
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Quantization of Mixture-of-Experts with Theoretical Generalization Guarantees
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yiMlVBAoQi](https://openreview.net/forum?id=yiMlVBAoQi)  
 **Code**: https://github.com/nowazrabbani/moe_quantization  
 **Area**: Model Compression / MoE Quantization  
-**Keywords**: Mixture-of-Experts, Mixed-Precision Quantization, Router Norm, Generalization Guarantees, Post-Training Quantization
+**Keywords**: Mixture-of-Experts, Mixed-Precision Quantization, Router Norm, Generalization Guarantees, Post-Training Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/](https://en.papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/)  
 
 ## TL;DR
 This paper proposes a **per-expert mixed-precision quantization method with theoretical guarantees**: it assigns bit-widths to each MoE expert based on the "change in router $\ell_2$ norm during training ($\Lambda_s$)." Experts with small norm changes (learning infrequent but critical features) receive high precision, while those with large changes receive low precision. Combined with "Max Intra-neuron Variance (MaxVar)" for local rearrangement, this allows Switch Transformer and Mixtral to be compressed to just over 2 bits with negligible accuracy drop and near-zero allocation overhead.

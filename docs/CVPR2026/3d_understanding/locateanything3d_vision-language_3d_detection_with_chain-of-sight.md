@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e24a15feddc5f65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/) for clean math rendering, diagrams, and cross-venue search.
+
 # LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Man_LocateAnything3D_Vision-Language_3D_Detection_with_Chain-of-Sight_CVPR_2026_paper.html)  
 **Code**: None (⚠️ No address provided in the paper text)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Monocular 3D Detection, Vision-Language Models, Chain-of-Sight, Autoregressive Decoding, Open-vocabulary
+**Keywords**: Monocular 3D Detection, Vision-Language Models, Chain-of-Sight, Autoregressive Decoding, Open-vocabulary  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/](https://en.papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/)  
 
 ## TL;DR
 LocateAnything3D reformulates monocular multi-object 3D detection as a next-token prediction task for VLMs—first by having the decoder output 2D boxes as a "visual Chain-of-Sight," and then by solving 3D boxes following a curriculum of near-to-far and center→size→rotation. Without any specialized 3D heads, it increases the $AP_{3D}$ on Omni3D from 24.92 to 38.90.

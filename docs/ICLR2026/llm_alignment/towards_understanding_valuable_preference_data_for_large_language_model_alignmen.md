@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bf03fe548c615f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding Valuable Preference Data for Large Language Model Alignment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13212](https://arxiv.org/abs/2510.13212)  
 **Code**: [GitHub](https://github.com/tmlr-group/TIF_LossDiff-IRM)  
 **Area**: LLM Alignment  
-**Keywords**: Preference data selection, influence functions, DPO, data quality, model-dependency
+**Keywords**: Preference data selection, influence functions, DPO, data quality, model-dependency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/](https://en.papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/)  
 
 ## TL;DR
 This paper investigates preference data quality from a model-dependent perspective. It proposes the Truncated Influence Function (TIF), revealing that medium-IF data is the most valuable (contrary to the classical view favoring high-IF data). Two lightweight proxy metrics, LossDiff and IRM, are designed to approximate TIF. Their combination, the LossDiff-IRM selector, achieves an average WinRate improvement of 13.58% using only 50-64% of the data, demonstrating effectiveness across multiple LLM families and alignment benchmarks.

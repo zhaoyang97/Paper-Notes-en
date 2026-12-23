@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5eb45df46fb8efb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/generalizable_real-time_neural_decoding_with_hybrid_state-space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/generalizable_real-time_neural_decoding_with_hybrid_state-space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable, Real-Time Neural Decoding with Hybrid State-Space Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05320](https://arxiv.org/abs/2506.05320)  
 **Code**: Available  
 **Area**: Medical Imaging / Brain-Computer Interface / Neural Decoding
-**Keywords**: State-Space Models, Brain-Computer Interface, Neural Decoding, Cross-Species Transfer, Real-Time Inference
+**Keywords**: State-Space Models, Brain-Computer Interface, Neural Decoding, Cross-Species Transfer, Real-Time Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/generalizable_real-time_neural_decoding_with_hybrid_state-space_models/](https://en.papernotes.org/NeurIPS2025/medical_imaging/generalizable_real-time_neural_decoding_with_hybrid_state-space_models/)  
 
 ## TL;DR
 

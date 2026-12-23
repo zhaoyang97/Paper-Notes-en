@@ -13,13 +13,17 @@ tags:
   - "Data Curation (SELF)"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Reasoning Boundary Paradox: How Reinforcement Learning Constrains Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.02230](https://arxiv.org/abs/2510.02230)  
 **Code**: [https://github.com/mail-research/SELF-llm-interference](https://github.com/mail-research/SELF-llm-interference)  
 **Area**: Reinforcement Learning  
-**Keywords**: Reinforcement Learning (RLVR), Reasoning Boundary Shrinkage, Negative Interference, Winner-Take-All, Data Curation (SELF)
+**Keywords**: Reinforcement Learning (RLVR), Reasoning Boundary Shrinkage, Negative Interference, Winner-Take-All, Data Curation (SELF)  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/)  
 
 ## TL;DR
 This paper reveals that Reinforcement Learning with Verifiable Rewards (RLVR) shrinks the reasoning coverage (Pass@k) of language models due to negative interference and on-policy winner-take-all dynamics, and introduces SELF, a lightweight curation algorithm that targets low-likelihood problems under Forward KL regularization to preserve exploration diversity.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc12e91390ffa7a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relink: Constructing Query-Driven Evidence Graph On-the-Fly for GraphRAG
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.07192](https://arxiv.org/abs/2601.07192)  
 **Code**: [GitHub](https://github.com/DMiC-Lab-HFUT/Relink)  
 **Area**: NLP Understanding / Knowledge Graphs
-**Keywords**: GraphRAG, Dynamic Knowledge Graph, Multi-hop Reasoning, Evidence Graph Construction, Query-Driven Retrieval
+**Keywords**: GraphRAG, Dynamic Knowledge Graph, Multi-hop Reasoning, Evidence Graph Construction, Query-Driven Retrieval  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/](https://en.papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/)  
 
 ## TL;DR
 This paper proposes a paradigm shift in GraphRAG from "build-then-reason" to "reason-and-construct," introducing the Relink framework that dynamically constructs query-specific evidence graphs—combining a high-precision KG backbone with a high-recall latent relation pool, unified via a query-driven ranker to assess relevance on demand, complete missing paths, and filter distractor facts—achieving average gains of 5.4% EM and 5.2% F1 across 5 multi-hop QA benchmarks.

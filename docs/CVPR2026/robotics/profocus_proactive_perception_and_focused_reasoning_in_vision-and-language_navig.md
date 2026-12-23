@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d416e90cd325dfd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProFocus: Proactive Perception and Focused Reasoning in Vision-and-Language Navigation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05530](https://arxiv.org/abs/2603.05530)  
 **Code**: None  
 **Area**: Robotics / Vision-Language Navigation  
-**Keywords**: VLN, proactive perception, MCTS, zero-shot navigation, LLM agent
+**Keywords**: VLN, proactive perception, MCTS, zero-shot navigation, LLM agent  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/](https://en.papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/)  
 
 ## TL;DR
 The study proposes ProFocus, a training-free progressive framework that achieves SOTA performance for zero-shot methods on R2R and REVERIE benchmarks. It utilizes proactive perception (converting panoramas to semantic maps + LLM-generated targeted visual queries) and focused reasoning (BD-MCTS to filter top-k high-value candidates from extensive historical waypoints).

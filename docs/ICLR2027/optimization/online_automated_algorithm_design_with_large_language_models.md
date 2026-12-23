@@ -15,13 +15,17 @@ content_hash: 40cd718b1b9b654b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Automated Algorithm Design with Large Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.25325](https://arxiv.org/abs/2609.25325)  
 **OpenReview**: [https://openreview.net/forum?id=mm4pTeeEST](https://openreview.net/forum?id=mm4pTeeEST)  
 **Area**: Optimization & Theory  
-**Keywords**: Online Automated Algorithm Design, Black-Box Optimization, LLM Multi-Agent, Bayesian Optimization, Evolutionary Computation
+**Keywords**: Online Automated Algorithm Design, Black-Box Optimization, LLM Multi-Agent, Bayesian Optimization, Evolutionary Computation  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/](https://en.papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/)  
 
 ## TL;DR
 This paper introduces online LLM-based automated algorithm design and the multi-agent framework OnDesign, which synthesizes state-conditioned executable algorithms (acquisition functions or offspring-generation operators) on the fly while co-evolving its state-analysis guideline, achieving the top average rank across all 17 configurations in Bayesian, continuous evolutionary, and mixed-variable evolutionary optimization.

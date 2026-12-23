@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e390d5282501f020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Instruction Composition for Automated LLM Red-Teaming
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21159](https://arxiv.org/abs/2604.21159)  
 **Code**: None  
 **Area**: AI Safety / Reinforcement Learning  
-**Keywords**: LLM Red-teaming, Adaptive Instruction Composition, Contextual Bandits, Jailbreak Attacks, Diversity-Effectiveness Trade-off
+**Keywords**: LLM Red-teaming, Adaptive Instruction Composition, Contextual Bandits, Jailbreak Attacks, Diversity-Effectiveness Trade-off  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/](https://en.papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/)  
 
 ## TL;DR
 The Adaptive Instruction Composition (AIC) framework is proposed, utilizing Neural Thompson Sampling to adaptively select attack instructions within a combinatorial space of crowdsourced harmful queries and jailbreak tactics. By simultaneously optimizing attack success rate and diversity, it significantly outperforms existing methods on Harmbench.

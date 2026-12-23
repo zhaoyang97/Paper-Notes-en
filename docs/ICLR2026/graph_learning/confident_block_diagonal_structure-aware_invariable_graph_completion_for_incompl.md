@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5258932e63f6a481
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confident Block Diagonal Structure-Aware Invariable Graph Completion for Incomplete Multi-view Clustering
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YS8zgtES48](https://openreview.net/forum?id=YS8zgtES48)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / Multi-view Clustering / Incomplete Multi-view  
-**Keywords**: Incomplete Multi-view Clustering, Block Diagonal Structure, Graph Completion, Self-representation, Tensor Low-Rank
+**Keywords**: Incomplete Multi-view Clustering, Block Diagonal Structure, Graph Completion, Self-representation, Tensor Low-Rank  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/](https://en.papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/)  
 
 ## TL;DR
 Addressing Incomplete Multi-view Clustering (IMVC) with partial view missing, this paper employs a "confident block diagonal regularizer" to recover **strictly consistent local block diagonal structures** across all views. It utilizes an "invariable graph completion" term to infer the latent structures of missing instances and jointly learns a consensus spectral clustering representation. The method outperforms existing IMVC approaches on benchmarks including BBCSport, COIL-20, Caltech-7, and BUAA.

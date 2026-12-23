@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72e423ff55fb6bcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/forge_continual_learning_for_fmri_based_brain_disorder_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/forge_continual_learning_for_fmri_based_brain_disorder_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Learning for fMRI-Based Brain Disorder Diagnosis via Functional Connectivity Matrices Generative Replay
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.14259](https://arxiv.org/abs/2604.14259)  
 **Code**: [github.com/4me808/FORGE](https://github.com/4me808/FORGE)  
 **Area**: Medical Imaging  
-**Keywords**: continual learning, fMRI, functional connectivity, generative replay, knowledge distillation
+**Keywords**: continual learning, fMRI, functional connectivity, generative replay, knowledge distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/forge_continual_learning_for_fmri_based_brain_disorder_diagnosis/](https://en.papernotes.org/CVPR2026/medical_imaging/forge_continual_learning_for_fmri_based_brain_disorder_diagnosis/)  
 
 ## TL;DR
 

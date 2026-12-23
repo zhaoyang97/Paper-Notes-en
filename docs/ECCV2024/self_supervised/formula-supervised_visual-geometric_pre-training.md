@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c705886ea791604a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Formula-Supervised Visual-Geometric Pre-training (FSVGP)
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.13535](https://arxiv.org/abs/2409.13535)  
 **Code**: [https://ryosuke-yamada.github.io/fdsl-fsvgp/](https://ryosuke-yamada.github.io/fdsl-fsvgp/) (Project Page)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Visual-geometric representation learning, Synthetic data pre-training, Fractal geometry, Unified Transformer, Formula-driven supervised learning
+**Keywords**: Visual-geometric representation learning, Synthetic data pre-training, Fractal geometry, Unified Transformer, Formula-driven supervised learning  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/](https://en.papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/)  
 
 ## TL;DR
 

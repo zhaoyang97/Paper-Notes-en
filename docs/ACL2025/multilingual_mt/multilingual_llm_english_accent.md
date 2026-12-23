@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c89c8838452f809d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Large Language Models Have an English Accent? Evaluating and Improving the Naturalness of Multilingual LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.15956](https://arxiv.org/abs/2410.15956)  
 **Code**: None  
 **Area**: Multilingual LLM / NLP  
-**Keywords**: Multilingual LLMs, Naturalness Evaluation, English Bias, Lexical Distribution, Syntactic Naturalness
+**Keywords**: Multilingual LLMs, Naturalness Evaluation, English Bias, Lexical Distribution, Syntactic Naturalness  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/](https://en.papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/)  
 
 ## TL;DR
 This paper reveals that multilingual LLMs exhibit an "English accent" when generating non-English text—biasing toward English patterns lexically and syntactically. It proposes corpus-level naturalness metrics based on JSD (for lexical distribution) and WL graph kernel + MMD (for syntactic dependency trees), and demonstrates that the naturalness of target languages can be effectively improved using DPO alignment.

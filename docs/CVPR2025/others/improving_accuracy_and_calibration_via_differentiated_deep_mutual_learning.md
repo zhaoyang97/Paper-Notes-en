@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: ac5c2ab645685211
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/improving_accuracy_and_calibration_via_differentiated_deep_mutual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/improving_accuracy_and_calibration_via_differentiated_deep_mutual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Accuracy and Calibration via Differentiated Deep Mutual Learning
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: Model Calibration and Ensemble Learning  
-**Keywords**: Deep Mutual Learning, Uncertainty Calibration, Ensemble Methods, Prediction Diversity, Overconfidence
+**Keywords**: Deep Mutual Learning, Uncertainty Calibration, Ensemble Methods, Prediction Diversity, Overconfidence  
+**Web**: [https://en.papernotes.org/CVPR2025/others/improving_accuracy_and_calibration_via_differentiated_deep_mutual_learning/](https://en.papernotes.org/CVPR2025/others/improving_accuracy_and_calibration_via_differentiated_deep_mutual_learning/)  
 
 ## TL;DR
 

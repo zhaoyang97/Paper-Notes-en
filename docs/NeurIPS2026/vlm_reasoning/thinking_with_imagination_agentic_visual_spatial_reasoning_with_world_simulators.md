@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking with Imagination: Agentic Visual-Spatial Reasoning with World Simulators
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ date: 2026-10-30
 **Paper**: [https://arxiv.org/abs/2606.06476](https://arxiv.org/abs/2606.06476)  
 **Area**: VLM Reasoning  
 **Keywords**: spatial reasoning, world simulator, visual imagination, reinforcement learning, view consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/)  
 
 ## TL;DR
 This paper presents Astra, an agentic spatial reasoning framework that couples an action-conditioned world simulator (Astra-WM) with a two-phase RL-trained VLM policy (Astra-VL), enabling models to actively query and ground imagined novel-view observations to resolve spatial ambiguity.

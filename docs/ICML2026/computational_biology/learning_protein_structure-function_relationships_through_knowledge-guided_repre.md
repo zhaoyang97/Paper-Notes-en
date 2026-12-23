@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca8dde7f64040a6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/learning_protein_structure-function_relationships_through_knowledge-guided_repre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/learning_protein_structure-function_relationships_through_knowledge-guided_repre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Protein Structure-Function Relationships through Knowledge-guided Representation Decomposition
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23960](https://arxiv.org/abs/2605.23960)  
 **Code**: https://github.com/AI-HPC-Research-Team/ProtDiS (Available)  
 **Area**: Scientific Computing / Protein Representation Learning / Disentangled Representation  
-**Keywords**: Protein Structure-Function, Knowledge-guided Disentanglement, Information Bottleneck, ESM-3, Redundancy Elimination
+**Keywords**: Protein Structure-Function, Knowledge-guided Disentanglement, Information Bottleneck, ESM-3, Redundancy Elimination  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/learning_protein_structure-function_relationships_through_knowledge-guided_repre/](https://en.papernotes.org/ICML2026/computational_biology/learning_protein_structure-function_relationships_through_knowledge-guided_repre/)  
 
 ## TL;DR
 ProtDiS decomposes pre-trained protein micro-environment embeddings (such as ESM-3) into 8 biophysically interpretable "knowledge channels" and 1 residual channel through information bottleneck and redundancy elimination. This leads to consistent improvements in structural representation across twelve downstream tasks, particularly in scenarios where proteins share similar structures but possess different functions.

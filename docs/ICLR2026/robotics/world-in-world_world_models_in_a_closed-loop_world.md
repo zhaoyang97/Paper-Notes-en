@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87b2e143892b3bda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/world-in-world_world_models_in_a_closed-loop_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/world-in-world_world_models_in_a_closed-loop_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # World-In-World: World Models in a Closed-Loop World
 
 **Conference**: ICLR 2026  
 **Paper**: [Project Page](https://world-in-world.github.io/)  
 **Code**: https://world-in-world.github.io/ (Yes, open platform)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: World models, closed-loop evaluation, online planning, embodied AI, post-training
+**Keywords**: World models, closed-loop evaluation, online planning, embodied AI, post-training  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/world-in-world_world_models_in_a_closed-loop_world/](https://en.papernotes.org/ICLR2026/robotics/world-in-world_world_models_in_a_closed-loop_world/)  
 
 ## TL;DR
 This paper proposes World-In-World—the first open platform to evaluate generative world models in a **closed-loop embodied environment**. It utilizes a unified "Propose-Semulate-Revise" online planning strategy and a unified Action API to integrate various heterogeneous world models. Using **task success rate rather than visual quality** as the primary metric, the study reveals three counter-intuitive findings: high visual quality does not equate to task success (controllability is more critical), post-training with action-observation data is more effective than switching to stronger pre-trained video generators, and increasing inference-time compute significantly boosts closed-loop performance.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eeaeb3e32022d027
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/) for clean math rendering, diagrams, and cross-venue search.
+
 # PROMO: Promptable Outfitting for Efficient High-Fidelity Virtual Try-On
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: eeaeb3e32022d027
 **Code**: None (Xiaohongshu Team)  
 **Area**: Image Generation / Virtual Try-On  
 **Keywords**: Virtual Try-On, Flow Matching DiT, Multi-condition Generation, Temporal Self-Reference, Outfit Style Control  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/](https://en.papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/)  
 
 ## TL;DR
 PROMO is based on the FLUX Flow Matching DiT backbone. Through latent space multimodal condition concatenation, temporal self-reference KV caching, 3D-RoPE grouped conditions, and a fine-tuned VLM style prompt system, it achieves high-fidelity and efficient multi-garment virtual try-on without the need for a traditional reference network. The inference speed is 2.4x faster than the non-accelerated version, and it outperforms existing VTON and general image editing methods on VITON-HD and DressCode.

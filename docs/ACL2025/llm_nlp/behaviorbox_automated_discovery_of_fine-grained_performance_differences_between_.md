@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0a1814cc62f6f43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/behaviorbox_automated_discovery_of_fine-grained_performance_differences_between_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/behaviorbox_automated_discovery_of_fine-grained_performance_differences_between_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BehaviorBox: Automated Discovery of Fine-Grained Performance Differences Between Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02204](https://arxiv.org/abs/2506.02204)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Language model evaluation, performance difference discovery, contextual embeddings, automated analysis, fine-grained comparison
+**Keywords**: Language model evaluation, performance difference discovery, contextual embeddings, automated analysis, fine-grained comparison  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/behaviorbox_automated_discovery_of_fine-grained_performance_differences_between_/](https://en.papernotes.org/ACL2025/llm_nlp/behaviorbox_automated_discovery_of_fine-grained_performance_differences_between_/)  
 
 ## TL;DR
 

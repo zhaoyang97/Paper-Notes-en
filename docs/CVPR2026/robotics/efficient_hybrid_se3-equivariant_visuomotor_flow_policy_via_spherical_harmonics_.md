@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2c9a623db2d3ac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/efficient_hybrid_se3-equivariant_visuomotor_flow_policy_via_spherical_harmonics_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/efficient_hybrid_se3-equivariant_visuomotor_flow_policy_via_spherical_harmonics_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Hybrid SE(3)-Equivariant Visuomotor Flow Policy via Spherical Harmonics
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23227](https://arxiv.org/abs/2603.23227)  
 **Code**: [https://github.com/zql-kk/E3Flow](https://github.com/zql-kk/E3Flow)  
 **Area**: Robotics  
-**Keywords**: SE(3) Equivariance, Spherical Harmonics, Rectified Flow, Robot Policy Learning, Multi-Modal Fusion
+**Keywords**: SE(3) Equivariance, Spherical Harmonics, Rectified Flow, Robot Policy Learning, Multi-Modal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/efficient_hybrid_se3-equivariant_visuomotor_flow_policy_via_spherical_harmonics_/](https://en.papernotes.org/CVPR2026/robotics/efficient_hybrid_se3-equivariant_visuomotor_flow_policy_via_spherical_harmonics_/)  
 
 ## TL;DR
 

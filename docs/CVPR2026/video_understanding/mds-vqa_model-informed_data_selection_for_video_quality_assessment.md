@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 834d5a898ccd745d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDS-VQA: Model-Informed Data Selection for Video Quality Assessment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_MDS-VQA_Model-Informed_Data_Selection_for_Video_Quality_Assessment_CVPR_2026_paper.html)  
 **Code**: https://github.com/Multimedia-Analytics-Laboratory/MDS-VQA  
 **Area**: Video Understanding / Video Quality Assessment / Active Learning  
-**Keywords**: Video Quality Assessment, Model-Informed Data Selection, Failure Prediction, Active Fine-tuning, Learning to Rank
+**Keywords**: Video Quality Assessment, Model-Informed Data Selection, Failure Prediction, Active Fine-tuning, Learning to Rank  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/](https://en.papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/)  
 
 ## TL;DR
 MDS-VQA enables a VQA model to "identify which videos it cannot assess accurately" by using a ranking-based failure predictor to estimate difficulty combined with content diversity for greedy selection. By annotating only a 5% "difficult and diverse" subset for active fine-tuning, the average multi-domain SRCC improved from 0.651 to 0.722, and the method achieved first place in the gMAD competition.

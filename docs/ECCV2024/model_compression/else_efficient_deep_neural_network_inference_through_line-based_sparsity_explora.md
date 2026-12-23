@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e56dba11cf3c14b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELSE: Efficient Deep Neural Network Inference through Line-based Sparsity Exploration
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Event-driven inference, line-based sparsity, activation map compression, embedded AI, neuromorphic computing
+**Keywords**: Event-driven inference, line-based sparsity, activation map compression, embedded AI, neuromorphic computing  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/](https://en.papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/)  
 
 ## TL;DR
 

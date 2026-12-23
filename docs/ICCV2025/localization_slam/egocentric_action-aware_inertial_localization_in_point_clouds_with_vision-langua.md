@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: e15a56bcbb1a8610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Egocentric Action-aware Inertial Localization in Point Clouds with Vision-Language Guidance
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: e15a56bcbb1a8610
 - **Code**: [GitHub](https://github.com/mf-zhang/Ego-Inertial-Localization)
 - **Area**: 3D Vision / Inertial Localization
 - **Keywords**: inertial localization, IMU, point cloud, egocentric view, multimodal alignment, action recognition
+- **Web**: [https://en.papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/](https://en.papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/)
 
 ## TL;DR
 

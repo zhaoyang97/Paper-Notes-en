@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35c5b26139335dac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SITE: towards Spatial Intelligence Thorough Evaluation
 
 **Conference**: ICCV2025
 **arXiv**: [2505.05456](https://arxiv.org/abs/2505.05456)  
 **Code**: [https://github.com/SITE-project-page](https://github.com/SITE-project-page) (to be confirmed)  
 **Area**: Robotics / Spatial Intelligence / VLM Evaluation
-**Keywords**: Spatial Intelligence, VLM Benchmark, Multi-View Reasoning, Cognitive Science, Embodied AI
+**Keywords**: Spatial Intelligence, VLM Benchmark, Multi-View Reasoning, Cognitive Science, Embodied AI  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/](https://en.papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/)  
 
 ## TL;DR
 This paper presents SITE, a comprehensive spatial intelligence benchmark grounded in a tripartite cognitive-science taxonomy. It comprises 8,068 multiple-choice VQA tasks spanning 31 datasets (images and videos). Evaluation results show that the strongest VLM (GPT-4o) still lags human experts by approximately 32% on overall spatial reasoning, and VLM spatial intelligence scores are highly correlated with robotic manipulation success rates (Pearson $r=0.902$).

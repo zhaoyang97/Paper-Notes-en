@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26d5193efa9c4cfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMRABooth: Subject and Motion Representation Alignment for Customized Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SMRABooth_Subject_and_Motion_Representation_Alignment_for_Customized_Video_Generation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://smrabooth.github.io)  
 **Area**: Video Generation / Customized Generation  
-**Keywords**: Customized Video Generation, Subject Alignment, Motion Alignment, Optical Flow, Sparse LoRA
+**Keywords**: Customized Video Generation, Subject Alignment, Motion Alignment, Optical Flow, Sparse LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/](https://en.papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/)  
 
 ## TL;DR
 SMRABooth utilizes a self-supervised visual encoder (DINOv2) and an optical flow encoder (SEA-RAFT) to provide object-level alignment targets for "subject appearance" and "object motion," respectively. A "cross-layer + cross-timestep" sparse LoRA injection strategy is then employed to decouple the two, achieving simultaneous subject fidelity and motion consistency in DiT video diffusion models.

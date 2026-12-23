@@ -14,12 +14,16 @@ date: 2026-10-30
 content_hash: 5f1b8a92e4c730d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.03784](https://arxiv.org/abs/2606.03784)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Embodied Chain-of-Thought, Vision-Language-Action Models, Generalizable Robot Manipulation, Flow Matching Diffusion Policy, Reasoning Dropout
+**Keywords**: Embodied Chain-of-Thought, Vision-Language-Action Models, Generalizable Robot Manipulation, Flow Matching Diffusion Policy, Reasoning Dropout  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/](https://en.papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/)  
 
 ## TL;DR
 This paper revisits embodied chain-of-thought in robotic manipulation by revealing the scaling bottlenecks of autoregressive reasoning prefixes and proposing ERVLA—a framework integrating an auxiliary choice policy, knowledge-truncated KV conditioning, and reasoning dropout to internalize reasoning into continuous flow-matching policies.

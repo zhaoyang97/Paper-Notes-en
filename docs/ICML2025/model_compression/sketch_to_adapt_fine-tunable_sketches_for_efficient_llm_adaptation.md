@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98bb0e01d0c1b5f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketch to Adapt: Fine-Tunable Sketches for Efficient LLM Adaptation
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.06364](https://arxiv.org/abs/2410.06364)  
 **Code**: No public code  
 **Area**: Model Compression / Efficient LLM Fine-Tuning  
-**Keywords**: Parameter Sharing, Sketching, Compressive Adaptation, Lookup Table Fine-Tuning, Unified Compression and Adaptation
+**Keywords**: Parameter Sharing, Sketching, Compressive Adaptation, Lookup Table Fine-Tuning, Unified Compression and Adaptation  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/](https://en.papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/)  
 
 ## TL;DR
 SpaLLM proposes a parameter sharing method based on sketching to unify the compression and fine-tuning processes of LLMs. By compressing pre-trained weights into a lookup table (LUT) and directly fine-tuning on the table values, this approach avoids the low-rank assumption and implementation complexity of dual-tower architectures like QLoRA. It achieves superior performance compared to QLoRA/LoftQ across multiple benchmarks with fewer trainable parameters.

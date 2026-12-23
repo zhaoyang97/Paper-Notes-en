@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 517c523973181e3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Alignment for Pose-Invariant Identity Preserving Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Semantic_Alignment_for_Pose-Invariant_Identity_Preserving_Diffusion_CVPR_2026_paper.html)  
 **Code**: [Project Page jwonkm.github.io/SeAl](https://jwonkm.github.io/SeAl/)  
 **Area**: Image Generation / Controllable Diffusion  
-**Keywords**: Identity Preservation, Training-Free, Structure-Appearance Controllable Generation, Self-Attention Feature Infusion, Pose-Invariant
+**Keywords**: Identity Preservation, Training-Free, Structure-Appearance Controllable Generation, Self-Attention Feature Infusion, Pose-Invariant  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/](https://en.papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/)  
 
 ## TL;DR
 SeAl proposes a **training-free** text-to-image framework that uses three modules—geometric pre-alignment, self-attention K/V feature infusion, and text-appearance delta correction—to **infuse** the fine-grained identity of a reference image into arbitrary structural conditions. Unlike existing methods that "re-imagine" the subject, this approach significantly boosts the identity preservation metric DINO-I in highly challenging scenarios, such as animal textures and human faces/apparel.

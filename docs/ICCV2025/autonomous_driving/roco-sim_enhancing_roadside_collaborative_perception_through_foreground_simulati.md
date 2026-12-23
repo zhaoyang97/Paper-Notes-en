@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e1cccb3d10cf122
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoCo-Sim: Enhancing Roadside Collaborative Perception through Foreground Simulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10410](https://arxiv.org/abs/2503.10410)  
 **Code**: [https://github.com/duyuwen-duen/RoCo-Sim](https://github.com/duyuwen-duen/RoCo-Sim)  
 **Area**: Autonomous Driving  
-**Keywords**: roadside collaborative perception, simulation data, foreground editing, 3D detection, multi-view consistency
+**Keywords**: roadside collaborative perception, simulation data, foreground editing, 3D detection, multi-view consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/](https://en.papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/)  
 
 ## TL;DR
 RoCo-Sim is proposed as the first simulation framework for roadside collaborative perception. By integrating extrinsic parameter optimization, occlusion-aware 3D asset placement, DepthSAM-based depth modeling, and style-transfer post-processing, it generates multi-view consistent simulation data from single images, achieving over 83% improvement in roadside 3D detection performance.

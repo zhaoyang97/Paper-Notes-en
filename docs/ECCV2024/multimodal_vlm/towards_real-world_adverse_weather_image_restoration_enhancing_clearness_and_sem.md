@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89f3d0b47ee639c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Real-World Adverse Weather Image Restoration: Enhancing Clearness and Semantics with Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.02101](https://arxiv.org/abs/2409.02101)  
 **Code**: [GitHub](https://github.com/jiaqixuac/WResVLM)  
 **Area**: Multimodal VLM / Image Restoration  
-**Keywords**: Adverse weather image restoration, vision-language model, semi-supervised learning, pseudo-labels, weather prompt learning
+**Keywords**: Adverse weather image restoration, vision-language model, semi-supervised learning, pseudo-labels, weather prompt learning  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/)  
 
 ## TL;DR
 This paper proposes WResVLM, a semi-supervised learning framework that utilizes vision-language models (VLMs) to provide clearness evaluation and semantic description supervision signals for real-world adverse weather images. It enhances clearness via VLM image evaluation coupled with weather prompt learning, and enhances semantics via description-aided semantic regularization. This approach comprehensively outperforms existing methods on real-world deraining, dehazing, and desnowing tasks.

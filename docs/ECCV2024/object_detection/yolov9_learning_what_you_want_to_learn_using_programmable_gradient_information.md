@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30d804584f85f9c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.13616](https://arxiv.org/abs/2402.13616)  
 **Code**: [https://github.com/WongKinYiu/yolov9](https://github.com/WongKinYiu/yolov9)  
 **Area**: Object Detection  
-**Keywords**: YOLO, Programmable Gradient Information, Information Bottleneck, Lightweight Network, Real-time Object Detection
+**Keywords**: YOLO, Programmable Gradient Information, Information Bottleneck, Lightweight Network, Real-time Object Detection  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/](https://en.papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)  
 
 ## TL;DR
 

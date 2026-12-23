@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afb385a181f3940a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Fine-Tuning for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.04010](https://arxiv.org/abs/2410.04010)  
 **Code**: [https://github.com/marlin-codes/HypLoRA](https://github.com/marlin-codes/HypLoRA)  
 **Area**: LLM Evaluation
-**Keywords**: hyperbolic geometry, LoRA, parameter-efficient fine-tuning, Lorentz model, LLM reasoning
+**Keywords**: hyperbolic geometry, LoRA, parameter-efficient fine-tuning, Lorentz model, LLM reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/)  
 
 ## TL;DR
 This work identifies that LLM token embeddings follow power-law distributions and exhibit tree-like hyperbolic structure, and proposes HypLoRA — performing low-rank adaptation directly on the Lorentz hyperbolic manifold (bypassing the cancellation effect of tangent space mappings) — achieving significant gains over standard LoRA on arithmetic and commonsense reasoning tasks (e.g., M.AVG +7.5% on Qwen2.5-7B).

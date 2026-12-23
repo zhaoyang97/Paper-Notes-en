@@ -14,13 +14,17 @@ content_hash: 4230e428f7b48c0f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Fixed Keys to Readable Schemas: Small Language Models for Vehicle Agent Function Calls
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.09476](https://arxiv.org/abs/2609.09476)  
 **OpenReview**: [https://openreview.net/forum?id=rsy4r7SUT9](https://openreview.net/forum?id=rsy4r7SUT9)  
 **Area**: LLM Agent  
-**Keywords**: Function Calling, Small Language Models, Vehicle Agent, Schema-in-Prompt, Functional Token
+**Keywords**: Function Calling, Small Language Models, Vehicle Agent, Schema-in-Prompt, Functional Token  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/](https://en.papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/)  
 
 ## TL;DR
 This paper introduces a 9,822-example single-turn vehicle function-calling benchmark spanning 79 Android Automotive functions and conducts a controlled comparison of Functional Token (FT) and Schema-in-Prompt (SIP) representations across 270M–1.7B SLMs, demonstrating that function-surface representation—rather than model scale alone—governs unseen-function generalization (up to 84.1% for SIP vs. 0% by construction for FT) and availability-aware refusal (up to 98.4%), at the expense of 26–98× uncached time to first call.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 80a050089339cc29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Graph-Level Clustering Network with Dual Knowledge Separation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 80a050089339cc29
 **Code**: To be confirmed  
 **Area**: Federated Graph Learning / Graph Clustering  
 **Keywords**: Federated Graph Clustering, Invariant Graph Learning, Subgraph Decoupling, Personalized Aggregation, Graph Kernels  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/](https://en.papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/)  
 
 ## TL;DR
 FGCN-DKS decomposes each graph into a "cluster-oriented shared invariant subgraph" and a "client-private personalized subgraph." Only the pattern summaries of the invariant subgraphs are uploaded to the server, and personalized aggregation is performed by calculating inter-cluster affinity using graph kernels. This addresses the challenge of "consensus failure" in federated graph-level clustering caused by attempts to share all information.

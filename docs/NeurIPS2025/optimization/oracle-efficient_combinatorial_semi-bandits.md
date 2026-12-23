@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdec92476cabbaba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/oracle-efficient_combinatorial_semi-bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/oracle-efficient_combinatorial_semi-bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Oracle-Efficient Combinatorial Semi-Bandits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21431](https://arxiv.org/abs/2510.21431)  
 **Code**: [GitHub](https://github.com/junghunkim7786/OracleEfficientCombinatorialBandits)  
 **Area**: Optimization
-**Keywords**: combinatorial semi-bandits, oracle efficiency, regret bounds, online learning, covariance-adaptive
+**Keywords**: combinatorial semi-bandits, oracle efficiency, regret bounds, online learning, covariance-adaptive  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/oracle-efficient_combinatorial_semi-bandits/](https://en.papernotes.org/NeurIPS2025/optimization/oracle-efficient_combinatorial_semi-bandits/)  
 
 ## TL;DR
 

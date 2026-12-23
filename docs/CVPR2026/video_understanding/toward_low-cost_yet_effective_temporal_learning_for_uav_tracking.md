@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a49a4cff6163a69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/toward_low-cost_yet_effective_temporal_learning_for_uav_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/toward_low-cost_yet_effective_temporal_learning_for_uav_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Low-Cost yet Effective Temporal Learning for UAV Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Toward_Low-Cost_yet_Effective_Temporal_Learning_for_UAV_Tracking_CVPR_2026_paper.html)  
 **Code**: https://github.com/GXNU-ZhongLab/LETrack (Available)  
 **Area**: Video Understanding / Single Object Tracking  
-**Keywords**: UAV tracking, temporal modeling, token propagation, efficiency evaluation, PPF
+**Keywords**: UAV tracking, temporal modeling, token propagation, efficiency evaluation, PPF  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/toward_low-cost_yet_effective_temporal_learning_for_uav_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/toward_low-cost_yet_effective_temporal_learning_for_uav_tracking/)  
 
 ## TL;DR
 Addressing single object tracking for Unmanned Aerial Vehicles (UAVs), this paper first proposes an evaluation metric, Precision per FLOP (PPF), which couples accuracy gain with computational overhead. This metric reveals that existing temporal modules generally possess low "cost-effectiveness." Consequently, a lightweight temporal module (LETL) is designed that propagates and merges only a small number of representative appearance tokens. Integrated into a one-stream framework, the resulting LETrack achieves SOTA performance across six aerial datasets with negligible additional computational cost.

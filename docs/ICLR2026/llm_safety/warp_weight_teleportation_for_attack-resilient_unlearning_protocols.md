@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e95eb2a8f8da421
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/) for clean math rendering, diagrams, and cross-venue search.
+
 # WARP: Weight Teleportation for Attack-Resilient Unlearning Protocols
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=404TzkOCUD](https://openreview.net/forum?id=404TzkOCUD)  
 **Code**: https://github.com/mammadmaheri7/WARP_Unlearning  
 **Area**: Safety  
-**Keywords**: Approximate Unlearning, Member Inference, Data Reconstruction, Weight Teleportation, Network Symmetry
+**Keywords**: Approximate Unlearning, Member Inference, Data Reconstruction, Weight Teleportation, Network Symmetry  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/](https://en.papernotes.org/ICLR2026/llm_safety/warp_weight_teleportation_for_attack-resilient_unlearning_protocols/)  
 
 ## TL;DR
 This paper points out that approximate machine unlearning can conversely leak the data being forgotten. This leakage is attributed to two root causes: "large gradient norms of forgotten samples" and "parameters being too close to the original model after unlearning." The authors propose WARP, a plug-and-play defense that utilizes the loss-preserving symmetry of neural networks to "teleport" the model to another point on the loss isosurface. This simultaneously suppresses the unlearning gradient norm and increases parameter displacement, reducing black-box attack AUC by up to 64% and white-box by up to 92% across six unlearning algorithms with almost no loss in accuracy.

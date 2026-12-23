@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d9545ce87f3ff87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/sogs_second-order_anchor_for_advanced_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/sogs_second-order_anchor_for_advanced_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOGS: Second-Order Anchor for Advanced 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.07476](https://arxiv.org/abs/2503.07476)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Anchor Feature Enhancement, Second-Order Statistics, Model Compression, Selective Gradient Loss
+**Keywords**: 3D Gaussian Splatting, Anchor Feature Enhancement, Second-Order Statistics, Model Compression, Selective Gradient Loss  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/sogs_second-order_anchor_for_advanced_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/sogs_second-order_anchor_for_advanced_3d_gaussian_splatting/)  
 
 ## TL;DR
 

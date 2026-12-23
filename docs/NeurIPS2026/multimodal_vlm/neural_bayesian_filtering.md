@@ -13,12 +13,16 @@ tags:
   - "Zero-Shot Generalization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Bayesian Filtering
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.03614](https://arxiv.org/abs/2510.03614)  
 **Area**: Multimodal VLM  
-**Keywords**: Neural Bayesian Filtering, Generative Distribution Embeddings, Flow Matching, Particle Filtering, Zero-Shot Generalization
+**Keywords**: Neural Bayesian Filtering, Generative Distribution Embeddings, Flow Matching, Particle Filtering, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/)  
 
 ## TL;DR
 Neural Bayesian Filtering (NBF) represents belief states as compact distribution embeddings and sequentially updates them by drawing fresh particles from a conditional flow-matching generator, propagating and reweighting them via physical dynamics, and re-embedding the weighted set, effectively eliminating particle impoverishment while enabling zero-shot generalization to unseen dynamics.

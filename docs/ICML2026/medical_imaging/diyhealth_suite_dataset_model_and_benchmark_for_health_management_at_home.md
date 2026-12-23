@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a001075ccdd34b2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIYHealth Suite: Dataset, Model, and Benchmark for Health Management at Home
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07542](https://arxiv.org/abs/2606.07542)  
 **Code**: TBD  
 **Area**: Medical Imaging / AI for Healthcare  
-**Keywords**: Home Health Management, Multimodal Dataset, Parameter-Efficient Fine-Tuning, MoE-LoRA, Hypernetwork
+**Keywords**: Home Health Management, Multimodal Dataset, Parameter-Efficient Fine-Tuning, MoE-LoRA, Hypernetwork  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/](https://en.papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/)  
 
 ## TL;DR
 Addressing the "Diagnosis-It-Yourself" scenario—a field overlooked by existing medical LLMs—this work delivers an integrated suite comprising a dataset (DIYHealth-900K, 900,000 multimodal home health QAs), a model (DIYHealthGPT, centered on the newly proposed H2LoRA parameter-efficient fine-tuning mechanism), and a benchmark (DIYHealthBench, the first evaluation covering 11 home health tasks). The suite achieves SOTA performance across both general and medical-specific baselines.

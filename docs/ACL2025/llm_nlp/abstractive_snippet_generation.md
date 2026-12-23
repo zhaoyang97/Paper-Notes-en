@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8fbbd76d30ea83d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/abstractive_snippet_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/abstractive_snippet_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Abstractive Snippet Generation
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Abstractive Snippet Generation, Search Engine Snippets, Query-Focused Summarization, Abstractive Summarization, Information Retrieval
+**Keywords**: Abstractive Snippet Generation, Search Engine Snippets, Query-Focused Summarization, Abstractive Summarization, Information Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/abstractive_snippet_generation/](https://en.papernotes.org/ACL2025/llm_nlp/abstractive_snippet_generation/)  
 
 ## TL;DR
 This paper proposes an abstractive snippet generation method for search engines. By utilizing query-aware summarization generation techniques, it generates more concise and informative text snippets for search result pages compared to traditional extractive snippets, significantly improving the user search experience.

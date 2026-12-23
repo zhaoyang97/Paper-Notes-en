@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 461d150c9c61ae5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/event-based_visual_deformation_measurement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/event-based_visual_deformation_measurement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-based Visual Deformation Measurement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Event-based_Visual_Deformation_Measurement_CVPR_2026_paper.html)  
 **Code**: https://wyl-ovo.github.io/EVDM/ (Project Page)  
 **Area**: Video Understanding  
-**Keywords**: Event Camera, Visual Deformation Measurement, Affine Invariant, Contrast Maximization, Dense Optical Flow Tracking
+**Keywords**: Event Camera, Visual Deformation Measurement, Affine Invariant, Contrast Maximization, Dense Optical Flow Tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/event-based_visual_deformation_measurement/](https://en.papernotes.org/CVPR2026/video_understanding/event-based_visual_deformation_measurement/)  
 
 ## TL;DR
 This paper proposes an event-frame fusion visual deformation measurement (VDM) system. It utilizes event cameras to provide temporally dense motion cues and standard frames to provide spatially dense accurate constraints. Through an Affine Invariant Simplex (AIS) framework, the high-dimensional deformation field is partitioned into low-parameter triangular sub-regions. Combined with a neighborhood greedy optimization to suppress long-range error accumulation, the system achieves a SOTA survival rate 1.6 times higher than existing methods under large deformations of 100+ pixels, while consuming only 18.9% of the storage/computing power required by high-speed camera solutions.

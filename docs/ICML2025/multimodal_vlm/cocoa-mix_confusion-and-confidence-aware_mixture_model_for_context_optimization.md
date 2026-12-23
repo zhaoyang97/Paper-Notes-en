@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edd0264ff0a1e1e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07484](https://arxiv.org/abs/2506.07484)  
 **Code**: [url-kaist/CoCoA-Mix](https://github.com/url-kaist/CoCoA-Mix)  
 **Area**: Multimodal VLM  
-**Keywords**: prompt tuning, Vision-Language Model, mixture model, class confusion, generalization-specialization trade-off
+**Keywords**: prompt tuning, Vision-Language Model, mixture model, class confusion, generalization-specialization trade-off  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization/](https://en.papernotes.org/ICML2025/multimodal_vlm/cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization/)  
 
 ## TL;DR
 

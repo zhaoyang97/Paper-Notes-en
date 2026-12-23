@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4db1be71852b1679
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/expetrans_llms_are_experiential_transfer_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/expetrans_llms_are_experiential_transfer_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpeTrans: LLMs Are Experiential Transfer Learners
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23191](https://arxiv.org/abs/2505.23191)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Experience Transfer, Task Generalization, Prompt Engineering, Cognitive Intelligence, Autonomous Learning
+**Keywords**: Experience Transfer, Task Generalization, Prompt Engineering, Cognitive Intelligence, Autonomous Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/expetrans_llms_are_experiential_transfer_learners/](https://en.papernotes.org/ACL2025/llm_nlp/expetrans_llms_are_experiential_transfer_learners/)  
 
 ## TL;DR
 

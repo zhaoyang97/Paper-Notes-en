@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b97d77554e0df41e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # gen2seg: Generative Models Enable Generalizable Instance Segmentation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b97d77554e0df41e
 **Code**: [reachomk.github.io/gen2seg](https://reachomk.github.io/gen2seg)  
 **Area**: Instance Segmentation / Generative Model Transfer  
 **Keywords**: Instance Segmentation, Generative Prior, Stable Diffusion, MAE, Zero-shot Generalization, Class-agnostic Segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/](https://en.papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/)  
 
 ## TL;DR
 By fine-tuning Stable Diffusion or MAE as "instance colorers" using synthetic mask supervision from only two narrow domains—indoor furniture and vehicles—this method achieves zero-shot generalization to unseen object categories and styles (e.g., humans, animals, artistic paintings, X-rays). Its performance approaches, and on fine structures even exceeds, SAM models supervised by 1.1 billion masks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 47591e72b9ae8365
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Language Model Inference Serving Unveiled: An Empirical Study
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 47591e72b9ae8365
 **Code**: https://github.com/lqinfdim/RLMServing  
 **Area**: LLM Efficiency / Inference Serving / Systems  
 **Keywords**: Reasoning LLMs, Inference Serving, KV Cache, Quantization, Speculative Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/](https://en.papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/)  
 
 ## TL;DR
 This is the first empirical study systematically characterizing the serving behavior of "Reasoning Large Language Models (RLLMs)" in online inference. The authors propose the ASU evaluation framework and ASU-Perf benchmark suite, identifying four significant differences between RLLMs and standard LLMs (intense VRAM fluctuations, straggler requests, difficulty-adaptive runtime, and domain preferences). The study further evaluates whether optimization techniques designed for traditional LLMs—such as weight quantization, KV Cache quantization, prefix caching, and speculative decoding—remain effective for RLLMs.

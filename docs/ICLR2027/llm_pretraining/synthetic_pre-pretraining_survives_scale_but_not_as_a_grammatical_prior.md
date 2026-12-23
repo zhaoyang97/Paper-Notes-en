@@ -14,6 +14,9 @@ content_hash: e266a0087f08d710
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=P8cMuhbbfz](https://openreview.net/forum?id=P8cMuhbbfz)  
 **Code**: [https://github.com/gucci-j/verify-ppt-at-scale](https://github.com/gucci-j/verify-ppt-at-scale)  
 **Area**: LLM Pretraining  
-**Keywords**: Synthetic Pre-pretraining, LLM Scaling, Long-Range Retrieval, Grammatical Prior, Pretraining Data Mixture
+**Keywords**: Synthetic Pre-pretraining, LLM Scaling, Long-Range Retrieval, Grammatical Prior, Pretraining Data Mixture  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/](https://en.papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/)  
 
 ## TL;DR
 This paper presents the first large-scale empirical study of synthetic pre-pretraining (PPT) across 500M–7B parameters, up to 100B pretraining tokens, four realistic data mixtures, and five PPT tasks, demonstrating that PPT's downstream and token-efficiency gains persist at scale (saving at least 21B tokens at 3B) but arise from long-range positional retrieval rather than a grammatical prior.

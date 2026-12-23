@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f4a664dd99a8547b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/representation_shattering_in_transformers_a_synthetic_study_with_knowledge_editi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/representation_shattering_in_transformers_a_synthetic_study_with_knowledge_editi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Shattering in Transformers: A Synthetic Study with Knowledge Editing
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.17194](https://arxiv.org/abs/2410.17194)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: knowledge editing, Representation Shattering, Transformers, Knowledge Graphs, mechanistic interpretability
+**Keywords**: knowledge editing, Representation Shattering, Transformers, Knowledge Graphs, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/representation_shattering_in_transformers_a_synthetic_study_with_knowledge_editi/](https://en.papernotes.org/ICML2025/llm_nlp/representation_shattering_in_transformers_a_synthetic_study_with_knowledge_editi/)  
 
 ## TL;DR
 

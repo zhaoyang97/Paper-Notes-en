@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b24585a99ab69fae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepTraverse: A Depth-First Search Inspired Network for Algorithmic Visual Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10084](https://arxiv.org/abs/2506.10084)  
 **Code**: None  
 **Area**: Social Computing
-**Keywords**: vision backbone, DFS inspired, recursive exploration, channel recalibration, parameter efficiency
+**Keywords**: vision backbone, DFS inspired, recursive exploration, channel recalibration, parameter efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/](https://en.papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/)  
 
 ## TL;DR
 Inspired by the depth-first search (DFS) algorithm, DeepTraverse is a visual backbone network that achieves highly competitive image classification performance with very few parameters, through a parameter-sharing recursive exploration module and an adaptive channel recalibration module.

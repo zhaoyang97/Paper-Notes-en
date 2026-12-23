@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8c3fc14a3840b95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/lynx_towards_high-fidelity_personalized_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/lynx_towards_high-fidelity_personalized_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lynx: Towards High-Fidelity Personalized Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sang_Lynx_Towards_High-Fidelity_Personalized_Video_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page https://byteaigc.github.io/Lynx/  
 **Area**: Video Generation / Personalized Generation / Diffusion Models  
-**Keywords**: Personalized Video Generation, Identity Preservation, DiT, Adapter, ArcFace
+**Keywords**: Personalized Video Generation, Identity Preservation, DiT, Adapter, ArcFace  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/lynx_towards_high-fidelity_personalized_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/lynx_towards_high-fidelity_personalized_video_generation/)  
 
 ## TL;DR
 Lynx equips the open-source video foundation model Wan2.1-14B (DiT) with two lightweight adapters: an ID-adapter that compresses ArcFace face vectors into 16 identity tokens for injection, and a Ref-adapter that extracts dense VAE features from a frozen reference branch to inject layer-by-layer. With only a single reference face image, it generates personalized videos with high identity similarity and natural motion, achieving state-of-the-art face similarity across a benchmark of 800 cases (40 subjects × 20 prompts).

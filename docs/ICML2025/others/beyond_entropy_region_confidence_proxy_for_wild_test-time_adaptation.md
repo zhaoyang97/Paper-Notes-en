@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3e9b22c60e0ac7fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/beyond_entropy_region_confidence_proxy_for_wild_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/beyond_entropy_region_confidence_proxy_for_wild_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Entropy: Region Confidence Proxy for Wild Test-Time Adaptation
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.20704](https://arxiv.org/abs/2505.20704)  
 **Code**: [https://github.com/hzcar/ReCAP](https://github.com/hzcar/ReCAP)  
 **Area**: Others/Test-Time Adaptation  
-**Keywords**: Test-Time Adaptation, Entropy Minimization, Region Confidence, Distribution Shift, Wild Scenarios
+**Keywords**: Test-Time Adaptation, Entropy Minimization, Region Confidence, Distribution Shift, Wild Scenarios  
+**Web**: [https://en.papernotes.org/ICML2025/others/beyond_entropy_region_confidence_proxy_for_wild_test-time_adaptation/](https://en.papernotes.org/ICML2025/others/beyond_entropy_region_confidence_proxy_for_wild_test-time_adaptation/)  
 
 ## TL;DR
 Reveals the fundamental limitation of entropy minimization in wild test-time adaptation (WTTA)—conflicting optimization dynamics caused by inconsistent predictions of semantically similar samples in local regions. Proposes the ReCAP framework, which models regions probabilistically and utilizes a finite-to-infinite asymptotic approximation to convert the intractable region confidence into an efficiently optimizable proxy objective, consistently outperforming the state-of-the-art on ImageNet-C.

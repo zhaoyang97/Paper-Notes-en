@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 652583b8aa4585f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/high-fidelity_virtual_try-on_beyond_paired_data_scarcity_via_diffusion-based_cyc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/high-fidelity_virtual_try-on_beyond_paired_data_scarcity_via_diffusion-based_cyc/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Fidelity Virtual Try-On beyond Paired Data Scarcity via Diffusion-based Cycle-Consistent Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_High-Fidelity_Virtual_Try-On_beyond_Paired_Data_Scarcity_via_Diffusion-based_Cycle_Consistent_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Diffusion Models / Virtual Try-On  
-**Keywords**: Virtual Try-On, Cycle Consistency, Diffusion Model, Unpaired Data, Mask Generation
+**Keywords**: Virtual Try-On, Cycle Consistency, Diffusion Model, Unpaired Data, Mask Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/high-fidelity_virtual_try-on_beyond_paired_data_scarcity_via_diffusion-based_cyc/](https://en.papernotes.org/CVPR2026/image_generation/high-fidelity_virtual_try-on_beyond_paired_data_scarcity_via_diffusion-based_cyc/)  
 
 ## TL;DR
 CCVTON utilizes a unified diffusion Transformer to simultaneously learn "try-off" and "try-on" tasks. It organizes massive unlabeled real-world portraits into a "de-clothing and re-clothing" reconstruction cycle for training, thereby eliminating dependence on scarce paired data. Complemented by a two-stage garment-aware masking mechanism to suppress original garment leakage, it achieves SOTA performance on VITON-HD and DressCode.

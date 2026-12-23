@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bc6056423993dcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/robotwin_dual-arm_robot_benchmark_with_generative_digital_twins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/robotwin_dual-arm_robot_benchmark_with_generative_digital_twins/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins
 
 **Conference**: CVPR 2025 (Highlight)  
 **arXiv**: [2504.13059](https://arxiv.org/abs/2504.13059)  
 **Code**: [https://github.com/robotwin-Platform/RoboTwin](https://github.com/robotwin-Platform/RoboTwin)  
 **Area**: Robotics  
-**Keywords**: Dual-arm robots, digital twins, 3D generation, Large Language Models, simulation benchmark
+**Keywords**: Dual-arm robots, digital twins, 3D generation, Large Language Models, simulation benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/robotwin_dual-arm_robot_benchmark_with_generative_digital_twins/](https://en.papernotes.org/CVPR2025/robotics/robotwin_dual-arm_robot_benchmark_with_generative_digital_twins/)  
 
 ## TL;DR
 

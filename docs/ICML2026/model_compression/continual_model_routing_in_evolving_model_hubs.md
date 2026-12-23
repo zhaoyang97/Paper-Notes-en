@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cb51b3fe1b1146ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Model Routing in Evolving Model Hubs
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: cb51b3fe1b1146ed
 **Code**: Available (Noted in paper, repository link to be updated)  
 **Area**: Continual Learning / Model Routing / Embedding Retrieval  
 **Keywords**: continual learning, pre-inference routing, model hub, contrastive embedding, anchoring, experience replay  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/](https://en.papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/)  
 
 ## TL;DR
 When the number of available experts in a model hub grows from hundreds to thousands and models are continuously added or retired, traditional "train-once routers" or "pure model card retrieval" become insufficient. The authors formalize this as a "continual classification (expanding label space)" problem, construct the CMRBench benchmark covering 4 phases and over 2,000 candidate models, and propose CARvE—a continual router using contrastive embedding scoring, checkpoint anchoring to prevent drift, and structured negative sample replay to maintain discriminative power. CARvE outperforms standard LoRA replay by 5 percentage points in D-Acc while reducing forgetting by half.

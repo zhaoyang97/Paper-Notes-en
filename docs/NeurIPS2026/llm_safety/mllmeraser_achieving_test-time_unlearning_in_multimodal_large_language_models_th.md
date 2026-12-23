@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: b58a5633b5fcc594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLLMEraser: Achieving Test-Time Unlearning in Multimodal Large Language Models through Activation Steering
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.04217](https://arxiv.org/abs/2510.04217)  
 **Code**: [https://github.com/chenluding/MLLMEraser](https://github.com/chenluding/MLLMEraser)  
 **Area**: LLM Safety  
-**Keywords**: Multimodal Large Language Models, Test-Time Unlearning, Activation Steering, Null-Space Projection, Cross-Modal Safety
+**Keywords**: Multimodal Large Language Models, Test-Time Unlearning, Activation Steering, Null-Space Projection, Cross-Modal Safety  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/](https://en.papernotes.org/NeurIPS2026/llm_safety/mllmeraser_achieving_test-time_unlearning_in_multimodal_large_language_models_th/)  
 
 ## TL;DR
 

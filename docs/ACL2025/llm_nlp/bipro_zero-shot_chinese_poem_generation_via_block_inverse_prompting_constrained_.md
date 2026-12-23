@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dc30f41e96b7859
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bipro_zero-shot_chinese_poem_generation_via_block_inverse_prompting_constrained_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bipro_zero-shot_chinese_poem_generation_via_block_inverse_prompting_constrained_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BIPro: Zero-shot Chinese Poem Generation via Block Inverse Prompting Constrained Generation Framework
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.13237](https://arxiv.org/abs/2411.13237)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Constrained generation, Classical Chinese poetry, Inverse prompting, Block generative model, GLM
+**Keywords**: Constrained generation, Classical Chinese poetry, Inverse prompting, Block generative model, GLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bipro_zero-shot_chinese_poem_generation_via_block_inverse_prompting_constrained_/](https://en.papernotes.org/ACL2025/llm_nlp/bipro_zero-shot_chinese_poem_generation_via_block_inverse_prompting_constrained_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61efdf2f0d6ed76f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond English-Centric Training: How Reinforcement Learning Improves Cross-Lingual Reasoning in LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hdrG6SaTcA](https://openreview.net/forum?id=hdrG6SaTcA)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Cross-lingual Generalization / Reinforcement Learning  
-**Keywords**: Cross-lingual reasoning, RL vs SFT, GRPO, Multilingual generalization, Language inconsistency
+**Keywords**: Cross-lingual reasoning, RL vs SFT, GRPO, Multilingual generalization, Language inconsistency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/)  
 
 ## TL;DR
 Using Qwen2.5-3B-Base for controlled comparisons, the authors systematically demonstrate for the first time that RL (GRPO) possesses significantly stronger cross-lingual generalization for multilingual reasoning than SFT. Counter-intuitively, RL using **non-English** (German/Chinese) data outperforms English data. The study provides mechanistic explanations from three perspectives: "reasoning-time language inconsistency, sampling exploration, and semantic space drift."

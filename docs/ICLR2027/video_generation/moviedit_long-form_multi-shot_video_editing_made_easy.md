@@ -14,6 +14,9 @@ content_hash: 541bf6a5bd71474f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoviEdit: Long-form Multi-Shot Video Editing Made Easy
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=eBRf1mIk7U](https://openreview.net/forum?id=eBRf1mIk7U)  
 **Paper**: [Project Page](https://multi-shot-edit.github.io)  
 **Area**: Video Generation  
-**Keywords**: Long-Form Video Editing, Multi-Shot Video Editing, Cascaded Diffusion Architecture, Cross-Shot Consistency, Video Editing Benchmark
+**Keywords**: Long-Form Video Editing, Multi-Shot Video Editing, Cascaded Diffusion Architecture, Cross-Shot Consistency, Video Editing Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy/](https://en.papernotes.org/ICLR2027/video_generation/moviedit_long-form_multi-shot_video_editing_made_easy/)  
 
 ## TL;DR
 MoviEdit introduces an end-to-end framework for long-form multi-shot video editing spanning annotation-free paired data generation, a shared-weight cascaded bidirectional-autoregressive diffusion model, and MoviEdit-Bench, substantially outperforming open-source editors and matching proprietary frontier models on both text-guided (V2V) and arbitrary-frame image-guided (IV2V) editing while denoising 15-second 540p videos in 11.8 seconds.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e02c98ccc9e6098a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conversational Image Segmentation: Grounding Abstract Concepts with Scalable Supervision
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e02c98ccc9e6098a
 **Code**: https://glab-caltech.github.io/converseg (Project Page)  
 **Area**: Referring/Conversational Image Segmentation  
 **Keywords**: Conversational Segmentation, Affordance Reasoning, VLM Data Engine, Curriculum Learning, SAM2  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/](https://en.papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/)  
 
 ## TL;DR
 This paper introduces the "Conversational Image Segmentation (CIS)" task—grounding abstract concepts such as affordances, physical stability, and user intent onto pixel-level masks. It presents the CONVERSEG benchmark, a fully automated VLM data engine (synthesizing 61K prompt–mask pairs without manual annotation), and CONVERSEG-NET, a single-pass model. CONVERSEG-NET achieves 70.5% (3B) / 73.3% (7B) gIoU on CONVERSEG while remaining competitive on traditional benchmarks like RefCOCO and ReasonSeg.

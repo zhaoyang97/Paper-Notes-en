@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35358e072f257a41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Weak-to-Strong Legibility of Reasoning Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.20508](https://arxiv.org/abs/2603.20508)  
 **Code**: Not public (Authors committed to code release)  
 **Area**: LLM Reasoning / Scalable Oversight / Multi-agent Collaboration  
-**Keywords**: weak-to-strong legibility, transfer utility, reasoning trace, weak supervision, reasoning legibility
+**Keywords**: weak-to-strong legibility, transfer utility, reasoning trace, weak supervision, reasoning legibility  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/](https://en.papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/)  
 
 ## TL;DR
 This paper proposes **Transfer Utility (TU)**—a metric that measures the "weak-to-strong legibility" of reasoning traces by feeding percentile prefixes of traces from a strong Reasoning Language Model (RLM) to a weak student model and assessing the student's ability to complete the correct answer. Across 12 open-source RLMs, 3 datasets, and 85k traces, the study finds that **the traces of the most accurate and concise RLMs (e.g., GPT-OSS-120B) actually rank lowest in TU**, suggesting that RLVR training transforms reasoning traces into artifacts useful only for strong models.

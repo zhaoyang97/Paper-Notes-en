@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3142419ae794c400
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/training-free_llm_merging_for_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/training-free_llm_merging_for_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-free LLM Merging for Multi-task Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12379](https://arxiv.org/abs/2506.12379)  
 **Code**: [GitHub](https://github.com/Applied-Machine-Learning-Lab/Hi-Merging)  
 **Area**: LLM Model Merging  
-**Keywords**: Model Merging, Multi-Task Learning, Layer-wise Pruning, Conflict Elimination, Training-free
+**Keywords**: Model Merging, Multi-Task Learning, Layer-wise Pruning, Conflict Elimination, Training-free  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/training-free_llm_merging_for_multi-task_learning/](https://en.papernotes.org/ACL2025/llm_nlp/training-free_llm_merging_for_multi-task_learning/)  
 
 ## TL;DR
 

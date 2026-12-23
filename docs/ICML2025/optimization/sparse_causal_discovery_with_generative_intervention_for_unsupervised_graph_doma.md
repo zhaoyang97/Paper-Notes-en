@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 0ab8920b9fd76905
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/sparse_causal_discovery_with_generative_intervention_for_unsupervised_graph_doma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/sparse_causal_discovery_with_generative_intervention_for_unsupervised_graph_doma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Causal Discovery with Generative Intervention for Unsupervised Graph Domain Adaptation
 
 - **Conference**: ICML 2025
@@ -16,6 +19,7 @@ content_hash: 0ab8920b9fd76905
 - **Code**: Not publicly available
 - **Area**: Graph domain adaptation / Causal discovery / Stable learning
 - **Keywords**: Unsupervised graph domain adaptation, sparse causal modeling, generative intervention, pseudo-label calibration, mutual information bottleneck
+- **Web**: [https://en.papernotes.org/ICML2025/optimization/sparse_causal_discovery_with_generative_intervention_for_unsupervised_graph_doma/](https://en.papernotes.org/ICML2025/optimization/sparse_causal_discovery_with_generative_intervention_for_unsupervised_graph_doma/)
 
 ## TL;DR
 

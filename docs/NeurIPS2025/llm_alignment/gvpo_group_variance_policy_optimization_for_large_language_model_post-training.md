@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2614c4064c9a18f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # GVPO: Group Variance Policy Optimization for Large Language Model Post-Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.19599](https://arxiv.org/abs/2504.19599)  
 **Code**: [https://github.com/jszkc/GVPO](https://github.com/jszkc/GVPO)  
 **Area**: Alignment / RLHF
-**Keywords**: GRPO, Policy Optimization, KL Constraint, Training Stability, Post-Training
+**Keywords**: GRPO, Policy Optimization, KL Constraint, Training Stability, Post-Training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/](https://en.papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/)  
 
 ## TL;DR
 GVPO is a more stable LLM post-training method than GRPO, derived by embedding the analytical solution of KL-constrained reward maximization into gradient weights (zero-sum weights eliminate the partition function). It achieves 20.72% on AIME (vs. GRPO's 14.79%) and is proven to possess a unique global optimum.

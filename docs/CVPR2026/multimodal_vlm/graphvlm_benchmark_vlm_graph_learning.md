@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 015006b29b6a6f73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/graphvlm_benchmark_vlm_graph_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/graphvlm_benchmark_vlm_graph_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphVLM: Benchmarking Vision Language Models for Multimodal Graph Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.13370](https://arxiv.org/abs/2603.13370)  
 **Code**: [https://github.com/oamyjin/GraphVLM](https://github.com/oamyjin/GraphVLM) (Open Source)  
 **Area**: Multimodal VLM / Graph Learning  
-**Keywords**: Multimodal Graph Learning, VLM Role Analysis, Graph Neural Networks, benchmark, structure-aware reasoning
+**Keywords**: Multimodal Graph Learning, VLM Role Analysis, Graph Neural Networks, benchmark, structure-aware reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/graphvlm_benchmark_vlm_graph_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/graphvlm_benchmark_vlm_graph_learning/)  
 
 ## TL;DR
 This paper proposes the GraphVLM benchmark to systematically evaluate three roles of VLMs in multimodal graph learning: VLM-as-Encoder (enhancing GNN features), VLM-as-Aligner (bridging modalities for LLM reasoning), and VLM-as-Predictor (acting directly as a graph learning backbone). Experiments across six datasets demonstrate that VLM-as-Predictor consistently achieves the best performance, revealing the significant potential of VLMs as a new foundation for multimodal graph learning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8f684cef363c2df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_generation/mimicmotion_high-quality_human_motion_video_generation_with_confidence-aware_pos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_generation/mimicmotion_high-quality_human_motion_video_generation_with_confidence-aware_pos/) for clean math rendering, diagrams, and cross-venue search.
+
 # MimicMotion: High-Quality Human Motion Video Generation with Confidence-aware Pose Guidance
 
 **Conference**: ICML 2025  
 **arXiv**: [2406.19680](https://arxiv.org/abs/2406.19680)  
 **Code**: [https://tencent.github.io/MimicMotion](https://tencent.github.io/MimicMotion)  
 **Area**: Video/Image Generation  
-**Keywords**: pose-guided video generation, confidence-aware, progressive latent fusion, hand region enhancement, SVD
+**Keywords**: pose-guided video generation, confidence-aware, progressive latent fusion, hand region enhancement, SVD  
+**Web**: [https://en.papernotes.org/ICML2025/video_generation/mimicmotion_high-quality_human_motion_video_generation_with_confidence-aware_pos/](https://en.papernotes.org/ICML2025/video_generation/mimicmotion_high-quality_human_motion_video_generation_with_confidence-aware_pos/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fde6f53586f32d5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # NonZero: Interaction-Guided Exploration for Multi-Agent Monte Carlo Tree Search
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.00751](https://arxiv.org/abs/2605.00751)  
 **Code**: None  
 **Area**: Multi-Agent Reinforcement Learning / Monte Carlo Tree Search / Non-linear Bandit  
-**Keywords**: MCTS, joint action explosion, second-order difference interaction, curvature-aware exploration, asinh-GLM
+**Keywords**: MCTS, joint action explosion, second-order difference interaction, curvature-aware exploration, asinh-GLM  
+**Web**: [https://en.papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/](https://en.papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/)  
 
 ## TL;DR
 Ours compresses the multi-agent MCTS joint-action space $d^n$ into a low-dim non-linear bandit using an asinh-linked GLM surrogate. It implements the NonUCT proposal rule based on "first-order difference + second-order mixed difference" to maintain a small candidate set $\mathcal{C}(s)$ at each node. Theoretical analysis proves a local regret of $\widetilde{O}(T^{3/4})$ (independent of $d^n$). Experimental results on MatGame, SMAC, and SMACv2 demonstrate superior sample efficiency and final performance over strong baselines like MAZero.

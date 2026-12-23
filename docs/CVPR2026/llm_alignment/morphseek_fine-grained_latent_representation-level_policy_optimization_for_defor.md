@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 554933c26e6c2602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/) for clean math rendering, diagrams, and cross-venue search.
+
 # MorphSeek: Fine-grained Latent Representation-Level Policy Optimization for Deformable Image Registration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MorphSeek_Fine-grained_Latent_Representation-Level_Policy_Optimization_for_Deformable_Image_Registration_CVPR_2026_paper.html)  
 **Area**: Medical Image Registration / Reinforcement Learning  
-**Keywords**: Deformable Registration, GRPO, Latent Space Policy Optimization, Weakly Supervised, Label Efficiency
+**Keywords**: Deformable Registration, GRPO, Latent Space Policy Optimization, Weakly Supervised, Label Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/](https://en.papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/)  
 
 ## TL;DR
 MorphSeek redefines deformable medical image registration as "policy optimization in the encoder's latent space"—attaching a Gaussian policy head to the top layer of a U-Net encoder to treat latent features as samplable actions. It first uses unsupervised warm-up to stabilize the latent space, then employs GRPO for multi-trajectory multi-step weakly supervised fine-tuning. Combined with LDVN to stabilize policy gradients in the tens-of-thousands-dimensional latent space, it improves Dice by 2–4% and reduces the folding rate (NJD) by 30–60% on three 3D registration benchmarks using minimal labels.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd7bf9c994cf92bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuRL: Rubrics As Judge For Open-Ended Question Answering
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DrhWTuhtYq](https://openreview.net/forum?id=DrhWTuhtYq)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / LLM Alignment  
-**Keywords**: RLVR, Open-Ended QA, Rubrics, GRPO, Reward Modeling
+**Keywords**: RLVR, Open-Ended QA, Rubrics, GRPO, Reward Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/](https://en.papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/)  
 
 ## TL;DR
 QuRL transforms the challenge of "lacking gold standard answers" in open-ended QA into a task of automatically mining case-wise rubrics from web articles to serve as verifiable rewards. Using the GRPO training strategy, it improves Qwen2.5-7B by an average of +17.0 points compared to the SFT baseline.

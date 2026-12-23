@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a7741e4a0c80a26c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/rebrl_reinforcing_discrete_visual_diffusion_models_with_rebalanced_timestep_cred/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/rebrl_reinforcing_discrete_visual_diffusion_models_with_rebalanced_timestep_cred/) for clean math rendering, diagrams, and cross-venue search.
+
 # RebRL: Reinforcing Discrete Visual Diffusion Models with Rebalanced Timestep Credits
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a7741e4a0c80a26c
 **Code**: None (Not mentioned as open source)  
 **Area**: Diffusion Models / Image Generation / Reinforcement Learning  
 **Keywords**: Discrete Diffusion Models, Reinforcement Learning, GRPO, Credit Assignment, Text-to-Image Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/rebrl_reinforcing_discrete_visual_diffusion_models_with_rebalanced_timestep_cred/](https://en.papernotes.org/CVPR2026/image_generation/rebrl_reinforcing_discrete_visual_diffusion_models_with_rebalanced_timestep_cred/)  
 
 ## TL;DR
 Addressing the neglected issue of "severe structural imbalance in timestep credit assignment" when applying GRPO to Discrete Diffusion Models (DDM), this paper derives the mathematical roots of this imbalance from policy gradients. It proposes RebRL, a plug-and-play method that flattens cumulative gradients using two levels of rebalancing factors—timestep-level and token-level. It achieves SOTA on GenEval, improves human preference scores by up to 3.40, and reduces training steps by approximately 40%.

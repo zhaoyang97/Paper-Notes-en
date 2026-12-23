@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14ef530444bf9d75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-Vocabulary Functional 3D Scene Graphs for Real-World Indoor Spaces
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19199](https://arxiv.org/abs/2503.19199)  
 **Code**: [https://openfungraph.github.io](https://openfungraph.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Graph, Functional Relationship, Interactive Element, Foundation Model, Open-Vocabulary
+**Keywords**: 3D Scene Graph, Functional Relationship, Interactive Element, Foundation Model, Open-Vocabulary  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces/](https://en.papernotes.org/CVPR2025/3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces/)  
 
 ## TL;DR
 

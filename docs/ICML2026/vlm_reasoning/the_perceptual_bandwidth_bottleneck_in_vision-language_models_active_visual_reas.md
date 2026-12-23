@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2858c9d97e00698a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Perceptual Bandwidth Bottleneck in Vision-Language Models: Active Visual Reasoning via Sequential Experimental Design
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01345](https://arxiv.org/abs/2605.01345)  
 **Code**: None  
 **Area**: Multimodal VLM / Active Vision / Visual Agent  
-**Keywords**: Perceptual Bandwidth Bottleneck, Bayesian Experimental Design, Active Visual Reasoning, High Resolution, Training-free
+**Keywords**: Perceptual Bandwidth Bottleneck, Bayesian Experimental Design, Active Visual Reasoning, High Resolution, Training-free  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/](https://en.papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/)  
 
 ## TL;DR
 This paper formalizes the issue of "VLMs lacking detail perception" as a Sequential Bayesian Optimal Experimental Design (S-BOED) problem and proposes FOVEA, a training-free module based on a computable proxy objective of "Coverage $\times$ Resolution," which consistently outperforms Direct and ReAct-style baselines on high-resolution and remote sensing benchmarks.

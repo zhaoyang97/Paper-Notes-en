@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd87b3dd32951f42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/70_size_100_accuracy_lossless_llm_compression_for_efficient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/70_size_100_accuracy_lossless_llm_compression_for_efficient/) for clean math rendering, diagrams, and cross-venue search.
+
 # 70% Size, 100% Accuracy: Lossless LLM Compression for Efficient GPU Inference via Dynamic-Length Float (DFloat11)
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.11651](https://arxiv.org/abs/2504.11651)  
 **Code**: [https://github.com/LeanModels/DFloat11](https://github.com/LeanModels/DFloat11)  
 **Area**: Image Generation
-**Keywords**: Lossless Compression, Huffman Coding, BFloat16, GPU Inference, Entropy Coding
+**Keywords**: Lossless Compression, Huffman Coding, BFloat16, GPU Inference, Entropy Coding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/70_size_100_accuracy_lossless_llm_compression_for_efficient/](https://en.papernotes.org/NeurIPS2025/image_generation/70_size_100_accuracy_lossless_llm_compression_for_efficient/)  
 
 ## TL;DR
 

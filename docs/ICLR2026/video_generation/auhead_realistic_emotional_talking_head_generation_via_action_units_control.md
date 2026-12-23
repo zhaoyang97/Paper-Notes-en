@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd75892ef8e02172
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # AUHead: Realistic Emotional Talking Head Generation via Action Units Control
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dmzlAUkulz](https://openreview.net/forum?id=dmzlAUkulz)  
 **Code**: https://github.com/laura990501/AUHead_ICLR  
 **Area**: Video Generation / Talking Head Generation  
-**Keywords**: Talking Head Generation, Emotional Expression, Facial Action Units (AU), Audio Language Model, Controllable Diffusion
+**Keywords**: Talking Head Generation, Emotional Expression, Facial Action Units (AU), Audio Language Model, Controllable Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/](https://en.papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/)  
 
 ## TL;DR
 AUHead decomposes the "audio $\to$ emotional video" generation problem into two stages: first, an audio language model (ALM) "perceives emotion" from speech and reasons a discrete Facial Action Units (AU) sequence; then, an AU-driven controllable diffusion model renders these AUs into talking head videos that are both synchronized and carry nuanced expressions. It outperforms existing methods in emotional realism and lip-sync accuracy on MEAD/CREMA.

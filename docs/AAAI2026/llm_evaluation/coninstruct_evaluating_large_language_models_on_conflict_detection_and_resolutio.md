@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 508aaf2ced059167
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConInstruct: Evaluating Large Language Models on Conflict Detection and Resolution in Instructions
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14342](https://arxiv.org/abs/2511.14342)  
 **Code**: [GitHub](https://github.com/NLPCode/ConInstruct)  
 **Area**: LLM Evaluation
-**Keywords**: instruction conflict detection, conflict resolution, constraint satisfaction, instruction following, evaluation benchmark
+**Keywords**: instruction conflict detection, conflict resolution, constraint satisfaction, instruction following, evaluation benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/](https://en.papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/)  
 
 ## TL;DR
 

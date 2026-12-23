@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02483ba16db1433e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/diversifying_counterattacks_orthogonal_exploration_for_robust_clip_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/diversifying_counterattacks_orthogonal_exploration_for_robust_clip_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversifying Counterattacks: Orthogonal Exploration for Robust CLIP Inference
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.09064](https://arxiv.org/abs/2511.09064)  
 **Code**: [Available](https://github.com/bookman233/DOC)  
 **Area**: Safety  
-**Keywords**: Adversarial Robustness, CLIP Defense, Test-Time Defense, Orthogonal Counterattack, Vision-Language Models
+**Keywords**: Adversarial Robustness, CLIP Defense, Test-Time Defense, Orthogonal Counterattack, Vision-Language Models  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/diversifying_counterattacks_orthogonal_exploration_for_robust_clip_inference/](https://en.papernotes.org/AAAI2026/llm_safety/diversifying_counterattacks_orthogonal_exploration_for_robust_clip_inference/)  
 
 ## TL;DR
 

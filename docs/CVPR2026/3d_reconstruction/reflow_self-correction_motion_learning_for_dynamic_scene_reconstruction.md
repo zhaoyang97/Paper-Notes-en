@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0cb868584de5d38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFlow: Self-correction Motion Learning for Dynamic Scene Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_ReFlow_Self-correction_Motion_Learning_for_Dynamic_Scene_Reconstruction_CVPR_2026_paper.html)  
 **Code**: Project Page (noted in paper, specific address TBD)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Monocular dynamic reconstruction, 4D reconstruction, Self-correction flow matching, 3D Gaussian Splatting, Motion supervision
+**Keywords**: Monocular dynamic reconstruction, 4D reconstruction, Self-correction flow matching, 3D Gaussian Splatting, Motion supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/)  
 
 ## TL;DR
 ReFlow proposes a "self-correction" monocular dynamic scene reconstruction framework that uses inter-frame video differences to directly supervise 3D motion without external optical flow or tracking priors. Combined with complete canonical space initialization and static-dynamic decoupling, it achieves new Prev. SOTA performance on NVIDIA Monocular and Nerfies-HyperNeRF (average PSNR 28.20 dB on NVIDIA).

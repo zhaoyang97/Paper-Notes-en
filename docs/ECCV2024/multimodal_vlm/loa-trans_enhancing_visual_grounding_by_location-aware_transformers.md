@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4c4053be9b6911cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoA-Trans: Enhancing Visual Grounding by Location-Aware Transformers
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **DOI**: [10.1007/978-3-031-72667-5_23](https://doi.org/10.1007/978-3-031-72667-5_23)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Grounding, Location-Aware Query, Transformer, REC, RES, Multi-Task Collaboration
+**Keywords**: Visual Grounding, Location-Aware Query, Transformer, REC, RES, Multi-Task Collaboration  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/](https://en.papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/)  
 
 ## TL;DR
 

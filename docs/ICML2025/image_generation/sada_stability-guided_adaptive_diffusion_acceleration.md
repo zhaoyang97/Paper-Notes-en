@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: cf04e0a35f1a734f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/sada_stability-guided_adaptive_diffusion_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/sada_stability-guided_adaptive_diffusion_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # SADA: Stability-guided Adaptive Diffusion Acceleration
 
 **Conference**: ICML2025  
 **arXiv**: [2507.17135](https://arxiv.org/abs/2507.17135)  
 **Code**: [GitHub](https://github.com/Ting-Justin-Jiang/sada-icml)  
 **Area**: Diffusion Acceleration  
-**Keywords**: Diffusion model acceleration, ODE solvers, stability criterion, adaptive sparsity, training-free acceleration, token pruning, feature caching
+**Keywords**: Diffusion model acceleration, ODE solvers, stability criterion, adaptive sparsity, training-free acceleration, token pruning, feature caching  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/sada_stability-guided_adaptive_diffusion_acceleration/](https://en.papernotes.org/ICML2025/image_generation/sada_stability-guided_adaptive_diffusion_acceleration/)  
 
 ## TL;DR
 

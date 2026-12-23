@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c863a2542165f8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # KLAS: Using Similarity to Stitch Neural Networks for Improved Accuracy-Efficiency Tradeoffs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4c863a2542165f8e
 **Code**: To be confirmed  
 **Area**: Model Compression / Model Stitching / Neural Architecture Search  
 **Keywords**: model stitching, KL divergence, accuracy-efficiency tradeoff, many-to-many NAS, linear probe  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/](https://en.papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/)  
 
 ## TL;DR
 KLAS utilizes **KL divergence** to measure the similarity of intermediate representations in pretrained models, automatically selecting optimal "anchor + block pairs" from $O(k^2n^2)$ stitching configurations. It shifts the accuracy-efficiency curve of stitched networks upward at the same fine-tuning cost as baselines (ImageNet-1K +1.21% top-1 at the same compute, or 1.33× FLOPs savings at the same accuracy).

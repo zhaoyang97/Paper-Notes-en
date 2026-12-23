@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b7a0d12bf978d4eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Coreset for LASSO Regression Problem with Sensitivity Sampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aUlHK31TAz](https://openreview.net/forum?id=aUlHK31TAz)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / coreset / sparse regression  
-**Keywords**: LASSO, coreset, sensitivity sampling, empirical processes, leverage score
+**Keywords**: LASSO, coreset, sensitivity sampling, empirical processes, leverage score  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/](https://en.papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/)  
 
 ## TL;DR
 This paper provides the first sensitivity sampling-based coreset construction for **standard LASSO regression** (objective $\|Ax-b\|_2^2+\lambda\|x\|_1$). By **localized decomposition** of the complex function space induced by the $\ell_1$ penalty into a residual space and an $\ell_1$ penalty space, the authors tighten the coreset size from the original $\tilde O(Gd/\epsilon^2)$ to $\tilde O\!\big(\epsilon^{-2}d(\log^3 d\cdot\min\{1,\log d/\lambda^2\}+\log(1/\delta))\big)$, and provide a near-matching lower bound. Experimentally, it is 4–18 times faster than solving LASSO directly, processing an 8-million-sample dataset in just 15 minutes.

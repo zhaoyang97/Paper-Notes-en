@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ec935a1f6eaed85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Knowledgeable Self-Awareness
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.03553](https://arxiv.org/abs/2504.03553)  
 **Code**: [https://github.com/zjunlp/KnowSelf](https://github.com/zjunlp/KnowSelf)  
 **Area**: LLM Agent / Agent Planning  
-**Keywords**: agent planning, self-awareness, special tokens, knowledge utilization, two-stage training
+**Keywords**: agent planning, self-awareness, special tokens, knowledge utilization, two-stage training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/](https://en.papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/)  
 
 ## TL;DR
 This paper proposes KnowSelf, a data-driven approach that labels special tokens on the agent's self-exploration trajectories to identify different thinking situations (fast thinking, slow thinking, knowledgeable thinking). Through a two-stage training process (SFT + RPO), the agent model learns to autonomously judge when to invoke external knowledge, achieving optimal planning performance with minimal knowledge consumption cost.

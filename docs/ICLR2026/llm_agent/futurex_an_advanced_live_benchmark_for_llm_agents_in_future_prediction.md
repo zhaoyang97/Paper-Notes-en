@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a4bbbf1aae3a9e14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z28PLIEj6l](https://openreview.net/forum?id=z28PLIEj6l)  
 **Code**: None  
 **Area**: Agent / LLM Evaluation Benchmark  
-**Keywords**: Future Prediction, LLM Agent, Dynamic Benchmark, Data Contamination, Difficulty Stratification
+**Keywords**: Future Prediction, LLM Agent, Dynamic Benchmark, Data Contamination, Difficulty Stratification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction/](https://en.papernotes.org/ICLR2026/llm_agent/futurex_an_advanced_live_benchmark_for_llm_agents_in_future_prediction/)  
 
 ## TL;DR
 FutureX constructs a **live dynamic benchmark** for "future prediction" tasks. Through a fully automated pipeline, it daily collects upcoming events from 195 high-quality websites, tasks 25 LLMs/agents to make predictions on the event start date, and automatically crawls real results for scoring once revealed. This fundamentally eliminates data contamination and reveals that even the strongest model, Grok-4, significantly lags behind human experts on high-volatility open-ended events.

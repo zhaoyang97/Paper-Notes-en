@@ -15,13 +15,17 @@ tags:
 - causal mask relaxation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.14337](https://arxiv.org/abs/2603.14337)  
 **Code**: [https://github.com/kaistmm/Outro](https://github.com/kaistmm/Outro)  
 **Area**: LLM (Other)  
-**Keywords**: omnimodal LLMs, attention sink, decoding strategy, gated rotation, causal mask relaxation
+**Keywords**: omnimodal LLMs, attention sink, decoding strategy, gated rotation, causal mask relaxation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/)  
 
 ## TL;DR
 This paper presents the first systematic analysis of attention sink representations in Omnimodal LLMs, uncovering that sink value vectors serve as a shared global bias across token outputs, and introduces OutRo—a training-free, FlashAttention-compatible inference-time modulation method that incurs only 1.1× decoding overhead.

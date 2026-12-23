@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08947c11820e645d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/l-mtp_leap_multi-token_prediction_beyond_adjacent_context_for_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/l-mtp_leap_multi-token_prediction_beyond_adjacent_context_for_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # L-MTP: Leap Multi-Token Prediction Beyond Adjacent Context for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17505](https://arxiv.org/abs/2505.17505)  
 **Code**: [https://github.com/Xiaohao-Liu/L-MTP](https://github.com/Xiaohao-Liu/L-MTP)  
 **Area**: LLM Inference Acceleration, Multi-Token Prediction
-**Keywords**: Leap Prediction, Inference Efficiency, Speculative Decoding, Multi-Head Prediction, Tree Attention
+**Keywords**: Leap Prediction, Inference Efficiency, Speculative Decoding, Multi-Head Prediction, Tree Attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/l-mtp_leap_multi-token_prediction_beyond_adjacent_context_for_large_language_mod/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/l-mtp_leap_multi-token_prediction_beyond_adjacent_context_for_large_language_mod/)  
 
 ## TL;DR
 

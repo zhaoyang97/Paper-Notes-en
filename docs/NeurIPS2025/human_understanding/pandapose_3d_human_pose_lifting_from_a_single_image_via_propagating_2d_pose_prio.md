@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6304c13e7a699c45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/pandapose_3d_human_pose_lifting_from_a_single_image_via_propagating_2d_pose_prio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/pandapose_3d_human_pose_lifting_from_a_single_image_via_propagating_2d_pose_prio/) for clean math rendering, diagrams, and cross-venue search.
+
 # PandaPose: 3D Human Pose Lifting from a Single Image via Propagating 2D Pose Prior to 3D Anchor Space
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.01095](https://arxiv.org/abs/2602.01095)  
 **Code**: N/A  
 **Area**: 3D Human Pose Estimation / Object Detection
-**Keywords**: 3D human pose estimation, anchor mechanism, depth estimation, self-occlusion, pose lifting
+**Keywords**: 3D human pose estimation, anchor mechanism, depth estimation, self-occlusion, pose lifting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/pandapose_3d_human_pose_lifting_from_a_single_image_via_propagating_2d_pose_prio/](https://en.papernotes.org/NeurIPS2025/human_understanding/pandapose_3d_human_pose_lifting_from_a_single_image_via_propagating_2d_pose_prio/)  
 
 ## TL;DR
 

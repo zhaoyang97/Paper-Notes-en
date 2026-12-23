@@ -11,6 +11,9 @@ date: 2026-05-08
 content_hash: 938cb6939307b130
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # CMR-RD: Long-Tailed Adaptive VLM for Explainable CMR Diagnosis
 
 **Conference**: CVPR 2026  
@@ -18,6 +21,7 @@ content_hash: 938cb6939307b130
 **Code**: None  
 **Area**: Medical Imaging  
 **Keywords**: CMR Diagnosis / Long-tailed VLM / Reinforcement Learning Post-training / Thompson Sampling / Lesion Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/](https://en.papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/)  
 
 ## TL;DR
 CMR-RD is the first vision-language model for explainable cardiac magnetic resonance (CMR) diagnosis. It establishes a foundation through "medical alignment + Chain-of-Thought (CoT) cold start," then actively strengthens rare disease categories using GPPO—a multi-phase reinforcement learning algorithm with Thompson sampling for dynamic quota allocation. By incorporating lesion IoU grounding into the reward function, it achieves the highest accuracy and the most reliable reasoning chains across six types of heart disease.

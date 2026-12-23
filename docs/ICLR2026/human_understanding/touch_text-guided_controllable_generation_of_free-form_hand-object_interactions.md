@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96c752a2b420e11a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # TOUCH: Text-guided Controllable Generation of Free-Form Hand-Object Interactions
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 96c752a2b420e11a
 **Project Page**: [https://guangyid.github.io/hoi123touch/](https://guangyid.github.io/hoi123touch/)  
 **Code**: See project page  
 **Area**: Human Understanding / Hand-Object Interaction (HOI) Generation / 3D Generation  
-**Keywords**: Hand-Object Interaction, Free-Form Interaction, Contact Map, Multi-level Diffusion, Textual Control
+**Keywords**: Hand-Object Interaction, Free-Form Interaction, Contact Map, Multi-level Diffusion, Textual Control  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/](https://en.papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/)  
 
 ## TL;DR
 Ours proposes the new task of "Free-Form Hand-Object Interaction (HOI) Generation" along with WildO2, an in-the-wild 3D dataset automatically reconstructed from web videos. A three-stage framework, TOUCH (Contact Map Prediction → Multi-level Conditional Diffusion → Physical Constraint Refinement), is designed to move beyond "stable grasping" priors, enabling the generation of diverse and physically plausible hand poses—such as pushing, poking, and rotating—based on fine-grained textual instructions.

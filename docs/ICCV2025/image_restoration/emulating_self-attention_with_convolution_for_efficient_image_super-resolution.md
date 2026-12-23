@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cdb2d651d4e7026
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/emulating_self-attention_with_convolution_for_efficient_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/emulating_self-attention_with_convolution_for_efficient_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emulating Self-Attention with Convolution for Efficient Image Super-Resolution
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06671](https://arxiv.org/abs/2503.06671)  
 **Code**: [GitHub](https://github.com/dslisleedh/ESC)  
 **Area**: Image Restoration
-**Keywords**: Image Super-Resolution, Self-Attention Substitution, Large-Kernel Convolution, Flash Attention, Lightweight Network
+**Keywords**: Image Super-Resolution, Self-Attention Substitution, Large-Kernel Convolution, Flash Attention, Lightweight Network  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/emulating_self-attention_with_convolution_for_efficient_image_super-resolution/](https://en.papernotes.org/ICCV2025/image_restoration/emulating_self-attention_with_convolution_for_efficient_image_super-resolution/)  
 
 ## TL;DR
 

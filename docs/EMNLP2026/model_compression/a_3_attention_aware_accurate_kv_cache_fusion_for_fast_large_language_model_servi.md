@@ -13,13 +13,17 @@ date: 2026-11-09
 content_hash: 829d7e0d3128ec83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/) for clean math rendering, diagrams, and cross-venue search.
+
 # A^3: Attention-Aware Accurate KV Cache Fusion for Fast Large Language Model Serving
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.113/)  
 **Code**: [https://github.com/yczhounlp/ragkv](https://github.com/yczhounlp/ragkv)  
 **Area**: Model Compression  
-**Keywords**: Large Language Model Serving, KV Cache Reuse, Cross-Request Fusion, Attention Recovery, Token Eviction
+**Keywords**: Large Language Model Serving, KV Cache Reuse, Cross-Request Fusion, Attention Recovery, Token Eviction  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/](https://en.papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/)  
 
 ## TL;DR
 To tackle accuracy degradation in cross-request KV cache reuse caused by position mismatch and missing cross-attention, $A^3$ leverages shallow query-aware attention to guide selective token recomputation and pairs with adaptive token eviction, achieving a 2× reduction in time-to-first-token (TTFT) with near-lossless accuracy.

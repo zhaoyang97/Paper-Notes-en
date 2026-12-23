@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 833c72c7d959ff66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/branchlora_continual_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/branchlora_continual_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Multimodal Continual Instruction Tuning with BranchLoRA
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02041](https://arxiv.org/abs/2506.02041)  
 **Code**: [GitHub](https://github.com/BladeDancer957/BranchLoRA)  
 **Area**: Multimodal VLM  
-**Keywords**: Continual Instruction Tuning, BranchLoRA, MoE, Catastrophic Forgetting, Multimodal Large Language Models
+**Keywords**: Continual Instruction Tuning, BranchLoRA, MoE, Catastrophic Forgetting, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/branchlora_continual_instruction/](https://en.papernotes.org/ACL2025/multimodal_vlm/branchlora_continual_instruction/)  
 
 ## TL;DR
 

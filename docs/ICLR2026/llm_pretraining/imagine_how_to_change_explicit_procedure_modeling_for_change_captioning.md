@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e6b923955179fdf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/imagine_how_to_change_explicit_procedure_modeling_for_change_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/imagine_how_to_change_explicit_procedure_modeling_for_change_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imagine How To Change: Explicit Procedure Modeling for Change Captioning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e6b923955179fdf6
 **Code**: [GitHub](https://github.com/BlueberryOreo/ProCap)  
 **Area**: LLM Pre-training  
 **Keywords**: Change Captioning, Procedure Modeling, Frame Interpolation, Masked Reconstruction, Learnable Queries, Vision-Language  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/imagine_how_to_change_explicit_procedure_modeling_for_change_captioning/](https://en.papernotes.org/ICLR2026/llm_pretraining/imagine_how_to_change_explicit_procedure_modeling_for_change_captioning/)  
 
 ## TL;DR
 

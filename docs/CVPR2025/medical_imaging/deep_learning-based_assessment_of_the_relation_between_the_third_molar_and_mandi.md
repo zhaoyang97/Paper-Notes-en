@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14e11a7b27f51de8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Learning-based Assessment of the Relation Between the Third Molar and Mandibular Canal on Panoramic Radiographs using Local, Centralized, and Federated Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11850](https://arxiv.org/abs/2603.11850)  
 **Code**: None  
 **Area**: Medical Image  
-**Keywords**: third molar, mandibular canal, federated learning, panoramic radiograph, deep learning classification
+**Keywords**: third molar, mandibular canal, federated learning, panoramic radiograph, deep learning classification  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/](https://en.papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/)  
 
 ## TL;DR
 

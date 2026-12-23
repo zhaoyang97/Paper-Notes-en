@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 76e6c104f3c2978a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/sjd-pac_accelerating_speculative_jacobi_decoding_via_proactive_drafting_and_adap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/sjd-pac_accelerating_speculative_jacobi_decoding_via_proactive_drafting_and_adap/) for clean math rendering, diagrams, and cross-venue search.
+
 # SJD-PAC: Accelerating Speculative Jacobi Decoding via Proactive Drafting and Adaptive Continuation
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: 76e6c104f3c2978a
 **Authors**: Jialiang Kang (Peking University), Han Shu, Wenshuo Li, Yingjie Zhai, Xinghao Chen (Huawei)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Autoregressive Image Generation, Inference Acceleration, Speculative Decoding, Jacobi Decoding, Lossless Acceleration
+**Keywords**: Autoregressive Image Generation, Inference Acceleration, Speculative Decoding, Jacobi Decoding, Lossless Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/sjd-pac_accelerating_speculative_jacobi_decoding_via_proactive_drafting_and_adap/](https://en.papernotes.org/CVPR2026/image_generation/sjd-pac_accelerating_speculative_jacobi_decoding_via_proactive_drafting_and_adap/)  
 
 ## TL;DR
 This paper analyzes the bottleneck of Speculative Jacobi Decoding (SJD) in text-to-image generation, specifically the severely skewed distribution of its acceptance lengths. It introduces the SJD-PAC framework, which incorporates two techniques: Proactive Drafting (PD) and Adaptive Continuation (AC). Under strictly lossless conditions, SJD-PAC achieves a 3.8× inference speedup, significantly outperforming the ~2× speedup of original SJD.

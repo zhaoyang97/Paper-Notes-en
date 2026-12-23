@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53f8730b6786bfc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/budget-aware_anytime_reasoning_with_llm-synthesized_preference_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/budget-aware_anytime_reasoning_with_llm-synthesized_preference_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Budget-Aware Anytime Reasoning with LLM-Synthesized Preference Data
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.11038](https://arxiv.org/abs/2601.11038)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Budget-aware reasoning, Anytime Index, Preference data prompting, Test-time scaling, Reasoning efficiency
+**Keywords**: Budget-aware reasoning, Anytime Index, Preference data prompting, Test-time scaling, Reasoning efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/budget-aware_anytime_reasoning_with_llm-synthesized_preference_data/](https://en.papernotes.org/ACL2026/llm_reasoning/budget-aware_anytime_reasoning_with_llm-synthesized_preference_data/)  
 
 ## TL;DR
 

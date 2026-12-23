@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1526ce6bad96fa9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Interpretability in Deep Reinforcement Learning through Semantic Clustering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2409.17411](https://arxiv.org/abs/2409.17411)  
 **Code**: [github.com/ualiangzhang/semantic_rl](https://github.com/ualiangzhang/semantic_rl)  
 **Area**: Reinforcement Learning
-**Keywords**: interpretability, semantic clustering, VQ-VAE, dimensionality reduction, Procgen
+**Keywords**: interpretability, semantic clustering, VQ-VAE, dimensionality reduction, Procgen  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/)  
 
 ## TL;DR
 This paper proposes a Semantic Clustering Module (SCM) that combines a Feature Dimensionality Reduction (FDR) network with an adapted online VQ-VAE clustering mechanism, seamlessly integrated into the DRL training pipeline. The approach addresses the instability of t-SNE visualization and demonstrates that DRL inherently exhibits dynamic, semantics-based clustering behavior.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0c5cd1f208ab118
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Practical Guide for Incorporating Symmetry in Diffusion Policy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13431](https://arxiv.org/abs/2505.13431)  
 **Code**: [https://sym-in-dp.github.io](https://sym-in-dp.github.io) (project page)  
 **Area**: Diffusion Models / Robot Policy Learning
-**Keywords**: Diffusion Policy, Equivariance, SE(3) Invariance, Frame Averaging, Robot Manipulation
+**Keywords**: Diffusion Policy, Equivariance, SE(3) Invariance, Frame Averaging, Robot Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/)  
 
 ## TL;DR
 This paper presents a practical guide for incorporating symmetry into diffusion policies. Through three simple and composable methods — invariant representations (relative trajectory actions + eye-in-hand perception), equivariant visual encoders, and Frame Averaging — the proposed approach achieves performance on par with or exceeding fully equivariant diffusion policies across 12 MimicGen tasks, while substantially reducing implementation complexity.

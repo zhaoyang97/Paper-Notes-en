@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bedd77b6192fc1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/breaking_the_tuning_barrier_zero-hyperparameters_yield_multi-corner_analysis_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/breaking_the_tuning_barrier_zero-hyperparameters_yield_multi-corner_analysis_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Tuning Barrier: Zero-Hyperparameters Yield Multi-Corner Analysis Via Learned Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13092](https://arxiv.org/abs/2603.13092)  
 **Code**: TBD  
 **Area**: EDA / Circuit Yield Analysis / Meta-Learning  
-**Keywords**: Yield analysis, TabPFN, Zero-hyperparameters, Cross-corner transfer, Foundation models
+**Keywords**: Yield analysis, TabPFN, Zero-hyperparameters, Cross-corner transfer, Foundation models  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/breaking_the_tuning_barrier_zero-hyperparameters_yield_multi-corner_analysis_via/](https://en.papernotes.org/CVPR2025/self_supervised/breaking_the_tuning_barrier_zero-hyperparameters_yield_multi-corner_analysis_via/)  
 
 ## TL;DR
 Legacy hand-tuned priors are replaced with a pretrained Foundation Model (TabPFN) to achieve zero-hyperparameter tuning for circuit yield multi-corner analysis. By freezing the backbone to perform in-context learning, automatically transferring knowledge across corners, and integrating automatic feature selection (1152D to 48D), this method achieves SOTA accuracy (MRE down to 0.11%) on SRAM benchmarks while reducing verification costs by over 10x.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 169047556fd367a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Benchmark Datasets Should Be Contamination-Resistant (Position Paper)
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 169047556fd367a8
 **Code**: None (position paper)  
 **Area**: Safety  
 **Keywords**: benchmark contamination, contamination-resistant datasets, KV-cache, training-inference asymmetry, cross-model interoperability  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/](https://en.papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/)  
 
 ## TL;DR
 This position paper argues that LLM benchmarks should be **contamination-resistant**—meaning they are usable for inference but unusable for training. It proposes leveraging the fundamental asymmetry between Transformer training and inference pipelines (training requires full tokens for gradients, while inference only requires the KV-cache + penultimate layer hidden state). The authors suggest shifting benchmark release formats from plaintext to KV-cache and intermediate hidden states, combined with cross-model subspace alignment or relative representations to solve interoperability, calling for community adoption.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5f976aab10684363
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/authority_backdoor_a_certifiable_backdoor_mechanism_for_authoring_dnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/authority_backdoor_a_certifiable_backdoor_mechanism_for_authoring_dnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # Authority Backdoor: A Certifiable Backdoor Mechanism for Authoring DNNs
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.10600](https://arxiv.org/abs/2512.10600)  
 **Code**: [PlayerYangh/Authority-Trigger](https://github.com/PlayerYangh/Authority-Trigger)  
 **Area**: Safety  
-**Keywords**: DNN IP Protection, Active Defense, Backdoor Learning, Certified Robustness, Randomized Smoothing, Hardware Fingerprinting
+**Keywords**: DNN IP Protection, Active Defense, Backdoor Learning, Certified Robustness, Randomized Smoothing, Hardware Fingerprinting  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/authority_backdoor_a_certifiable_backdoor_mechanism_for_authoring_dnns/](https://en.papernotes.org/AAAI2026/llm_safety/authority_backdoor_a_certifiable_backdoor_mechanism_for_authoring_dnns/)  
 
 ## TL;DR
 

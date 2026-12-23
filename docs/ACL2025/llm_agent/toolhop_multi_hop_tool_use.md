@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88d301f4d3d616c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolHop: A Query-Driven Benchmark for Evaluating Large Language Models in Multi-Hop Tool Use
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.02506](https://arxiv.org/abs/2501.02506)  
 **Code**: [https://huggingface.co/datasets/bytedance-research/ToolHop](https://huggingface.co/datasets/bytedance-research/ToolHop)  
 **Area**: LLM Agent  
-**Keywords**: Tool Use, Multi-Hop Reasoning, Benchmark, Function Calling, LLM Evaluation
+**Keywords**: Tool Use, Multi-Hop Reasoning, Benchmark, Function Calling, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/](https://en.papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/)  
 
 ## TL;DR
 This paper proposes ToolHop, a benchmark dataset containing 995 multi-hop queries and 3,912 locally executable tools. By adopting a "query-driven" data construction paradigm (generating tools based on queries), the benchmark ensures genuine dependency relationships among tools and verifiable answers. Evaluation of 14 LLMs reveals that the strongest model, GPT-4o, achieves an accuracy of only 49%, highlighting significant strategy differences across different model families in tool use.

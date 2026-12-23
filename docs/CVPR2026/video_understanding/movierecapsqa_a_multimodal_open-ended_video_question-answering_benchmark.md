@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d6d313cda29c5aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/movierecapsqa_a_multimodal_open-ended_video_question-answering_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/movierecapsqa_a_multimodal_open-ended_video_question-answering_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MovieRecapsQA: A Multimodal Open-Ended Video Question-Answering Benchmark
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.02536](https://arxiv.org/abs/2601.02536)  
 **Code**: [MovieRecapsQA](https://github.com/MovieRecapsQA) (Open Sourced)  
 **Area**: Video Understanding  
-**Keywords**: Video Question Answering, Multimodal Understanding, Open-Ended Evaluation, Movie Understanding, Reference-Free Evaluation
+**Keywords**: Video Question Answering, Multimodal Understanding, Open-Ended Evaluation, Movie Understanding, Reference-Free Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/movierecapsqa_a_multimodal_open-ended_video_question-answering_benchmark/](https://en.papernotes.org/CVPR2026/video_understanding/movierecapsqa_a_multimodal_open-ended_video_question-answering_benchmark/)  
 
 ## TL;DR
 

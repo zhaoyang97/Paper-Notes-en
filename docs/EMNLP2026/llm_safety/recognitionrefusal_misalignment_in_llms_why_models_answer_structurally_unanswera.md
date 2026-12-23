@@ -13,13 +13,17 @@ date: 2026-11-19
 content_hash: a47984b4b24af624
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recognition–Refusal Misalignment in LLMs: Why Models Answer Structurally Unanswerable Questions
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1078/)  
 **Code**: [https://github.com/yucheng-du/recognition-refusal-misalignment](https://github.com/yucheng-du/recognition-refusal-misalignment)  
 **Area**: Safety  
-**Keywords**: Structural Impossibility, Recognition-Refusal Misalignment, Activation Steering, Representation Probing, Safety Refusal
+**Keywords**: Structural Impossibility, Recognition-Refusal Misalignment, Activation Steering, Representation Probing, Safety Refusal  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/](https://en.papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/)  
 
 ## TL;DR
 When presented with structurally unanswerable math and code questions, large language models linearly encode an impossibility signal in their pre-generation hidden states (mean AUC 0.939), yet this recognition direction is nearly orthogonal to the canonical safety-refusal axis (mean cosine 0.087), demonstrating that confident incorrect answering stems from a geometric routing failure rather than an encoding failure.

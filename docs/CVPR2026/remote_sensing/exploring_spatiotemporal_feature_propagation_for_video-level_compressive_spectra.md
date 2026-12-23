@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec096b16f8247a37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/exploring_spatiotemporal_feature_propagation_for_video-level_compressive_spectra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/exploring_spatiotemporal_feature_propagation_for_video-level_compressive_spectra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Spatiotemporal Feature Propagation for Video-Level Compressive Spectral Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00611](https://arxiv.org/abs/2603.00611)  
 **Code**: [DynaSpec](https://github.com/nju-cite/DynaSpec)  
 **Area**: Computational Spectral Imaging  
-**Keywords**: Spectral Compressive Imaging, Hyperspectral Video Reconstruction, Spatiotemporal Feature Propagation, Transformer, DynaSpec Dataset
+**Keywords**: Spectral Compressive Imaging, Hyperspectral Video Reconstruction, Spatiotemporal Feature Propagation, Transformer, DynaSpec Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/exploring_spatiotemporal_feature_propagation_for_video-level_compressive_spectra/](https://en.papernotes.org/CVPR2026/remote_sensing/exploring_spatiotemporal_feature_propagation_for_video-level_compressive_spectra/)  
 
 ## TL;DR
 

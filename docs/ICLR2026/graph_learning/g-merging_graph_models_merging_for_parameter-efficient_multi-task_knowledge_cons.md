@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 184ade664d63a962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/) for clean math rendering, diagrams, and cross-venue search.
+
 # G-Merging: Graph Models Merging for Parameter-Efficient Multi-Task Knowledge Consolidation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 184ade664d63a962
 **Code**: https://github.com/cjcj46262/G-Merging  
 **Area**: Graph Learning / Model Merging / Parameter-Efficient Learning  
 **Keywords**: Graph model merging, GNN, Task arithmetic, Topology-aware Wasserstein distance, MoE routing  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/](https://en.papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/)  
 
 ## TL;DR
 G-Merging targets multi-task graph learning scenarios by synthesizing multiple task models, fine-tuned from the same pre-trained GNN, into a shared backbone via task arithmetic. It then employs topology-aware alignment to train lightweight task adapters and utilizes a training-free MoE routing during inference to dynamically combine adapters, preserving multi-task knowledge with parameter overhead close to a single model.

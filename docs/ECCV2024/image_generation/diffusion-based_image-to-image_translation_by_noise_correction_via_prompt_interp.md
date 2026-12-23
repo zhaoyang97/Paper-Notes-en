@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e63ac1fb3a88419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-based Image-to-Image Translation by Noise Correction via Prompt Interpolation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.08077](https://arxiv.org/abs/2409.08077)  
 **Code**: None (implemented based on the Pix2Pix-Zero code framework)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Image-to-Image Translation, Training-free Method, Noise Correction, Prompt Interpolation, Diffusion Model Editing
+**Keywords**: Image-to-Image Translation, Training-free Method, Noise Correction, Prompt Interpolation, Diffusion Model Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/](https://en.papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/)  
 
 ## TL;DR
 

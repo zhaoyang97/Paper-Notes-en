@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3af0f0b55ad75e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEMPLE: Incentivizing Temporal Understanding of Video LLMs via Progressive Pre-SFT Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.16929](https://arxiv.org/abs/2503.16929)  
 **Code**: [GitHub](https://github.com/lscpku/TEMPLE)  
 **Area**: LLM/NLP
-**Keywords**: Video LLM, temporal understanding, DPO, preference learning, curriculum learning
+**Keywords**: Video LLM, temporal understanding, DPO, preference learning, curriculum learning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/](https://en.papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/)  
 
 ## TL;DR
 This paper proposes TEMPLE, which significantly enhances the temporal reasoning capabilities of Video LLMs through an automated video temporal preference data generation pipeline (video filtering → temporal perturbation → contrastive response generation) and a novel Progressive Pre-SFT Alignment strategy (curriculum learning + DPO prior to SFT), using a small amount of self-generated DPO data. Consistent improvements are achieved across multiple benchmarks including VideoMME, MLVU, and Vinoground.

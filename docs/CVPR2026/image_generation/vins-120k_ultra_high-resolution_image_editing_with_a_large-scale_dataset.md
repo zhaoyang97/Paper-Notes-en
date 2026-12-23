@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 001bbaa2346e329c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vins-120k_ultra_high-resolution_image_editing_with_a_large-scale_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vins-120k_ultra_high-resolution_image_editing_with_a_large-scale_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # VINS-120K: Ultra High-Resolution Image Editing with A Large-Scale Dataset
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_VINS-120K_Ultra_High-Resolution_Image_Editing_with_A_Large-Scale_Dataset_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Editing / Diffusion Models  
-**Keywords**: Ultra-High-Resolution Editing, Instruct Editing Dataset, High-Frequency Supervision, Long-Sequence Attention, Post-Adaptation
+**Keywords**: Ultra-High-Resolution Editing, Instruct Editing Dataset, High-Frequency Supervision, Long-Sequence Attention, Post-Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vins-120k_ultra_high-resolution_image_editing_with_a_large-scale_dataset/](https://en.papernotes.org/CVPR2026/image_generation/vins-120k_ultra_high-resolution_image_editing_with_a_large-scale_dataset/)  
 
 ## TL;DR
 This paper constructs VINS-120K, the first large-scale dataset for 4K ultra-high-resolution (UHR) instruction-guided image editing, featuring 120K "instruction-original-edited" triplets mined from real UHR videos. It further proposes a "high-frequency-aware post-adaptation" strategy: using resolution-aware attention and RoPE recalibration to stabilize long sequences, combined with a frequency-domain focus loss to recover high-frequency details. This pipeline adapts an NHR editing model (FLUX.1-Kontext) pre-trained on 1K resolution to 4K, reducing pFID by 28% compared to the commercial Seedream 4.0.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 73ddd2b759ddcb71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TD-JEPA: Latent-predictive Representations for Zero-Shot Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 73ddd2b759ddcb71
 **Code**: https://github.com/facebookresearch/td_jepa  
 **Area**: Reinforcement Learning / Zero-Shot Reinforcement Learning / Representation Learning  
 **Keywords**: Zero-shot Reinforcement Learning, latent prediction, successor features, temporal difference, reward-free offline RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/)  
 
 ## TL;DR
 TD-JEPA transforms JEPA-style latent prediction from an "auxiliary one-step prediction loss" into a "multi-policy, multi-step, TD-trained core objective." By simultaneously learning a state encoder, task encoder, successor-feature predictor, and latent policy on reward-free offline data, it enables zero-shot strategy selection using only a few reward samples at test time.

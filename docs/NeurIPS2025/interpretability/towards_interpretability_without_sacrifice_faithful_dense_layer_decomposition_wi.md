@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a912760974e80a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21364](https://arxiv.org/abs/2505.21364)  
 **Code**: [GitHub](https://github.com/james-oldfield/MxD/)  
 **Area**: LLM Efficiency / Interpretability
-**Keywords**: mechanistic interpretability, sparse approximation, mixture of experts, tensor factorization, MLP decomposition
+**Keywords**: mechanistic interpretability, sparse approximation, mixture of experts, tensor factorization, MLP decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/](https://en.papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/)  
 
 ## TL;DR
 This paper proposes Mixture of Decoders (MxD), which decomposes the MLP layers of LLMs into tens of thousands of sparsely activated expert sub-layers (layer-level sparsity). Each expert implements a full-rank linear transformation via Hadamard product tensor factorization. MxD significantly outperforms Transcoders on the sparsity–accuracy trade-off while maintaining interpretability.

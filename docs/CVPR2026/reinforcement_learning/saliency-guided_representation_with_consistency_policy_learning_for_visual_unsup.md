@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c3e6493c8691956
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/saliency-guided_representation_with_consistency_policy_learning_for_visual_unsup/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/saliency-guided_representation_with_consistency_policy_learning_for_visual_unsup/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saliency-Guided Representation with Consistency Policy Learning for Visual Unsupervised Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Saliency-Guided_Representation_with_Consistency_Policy_Learning_for_Visual_Unsupervised_Reinforcement_CVPR_2026_paper.html)  
 **Code**: https://github.com/bofusun/SRCP  
 **Area**: Reinforcement Learning / Unsupervised Reinforcement Learning / Zero-Shot Generalization  
-**Keywords**: Successor Representation, Visual URL, Saliency-Guided Representation, Consistency Policy, Zero-Shot Generalization
+**Keywords**: Successor Representation, Visual URL, Saliency-Guided Representation, Consistency Policy, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/saliency-guided_representation_with_consistency_policy_learning_for_visual_unsup/](https://en.papernotes.org/CVPR2026/reinforcement_learning/saliency-guided_representation_with_consistency_policy_learning_for_visual_unsup/)  
 
 ## TL;DR
 To address the failure of successor representation (SR) methods in high-dimensional visual unsupervised reinforcement learning (URL), SRCP decouples representation learning from the SR objective using saliency-guided dynamics tasks, forcing the encoder to focus on dynamics-relevant regions. It models multimodal skills using a consistency policy with classifier-free guidance, achieving SOTA zero-shot generalization across 16 visual control tasks in ExORL.

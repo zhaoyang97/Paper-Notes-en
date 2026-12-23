@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f28d624b8c03657
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling and Transferability of Annealing Strategies in Large Language Model Training
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.13705](https://arxiv.org/abs/2512.13705)  
 **Code**: [GitHub](https://github.com/xmed-lab/fm-annealing)  
 **Area**: LLM Efficiency
-**Keywords**: Learning Rate Annealing, Scaling Law, Training Strategy, Transferability, MoE
+**Keywords**: Learning Rate Annealing, Scaling Law, Training Strategy, Transferability, MoE  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai/](https://en.papernotes.org/AAAI2026/llm_efficiency/scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1f5a5e8297f8253a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClimaOoD: Improving Anomaly Segmentation via Physically Realistic Synthetic Data
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.02686](https://arxiv.org/abs/2512.02686)  
 **Code**: None yet  
 **Area**: Autonomous Driving  
-**Keywords**: Anomaly Segmentation, OoD Detection, Synthetic Data, Weather Augmentation, Diffusion Models, ControlNet
+**Keywords**: Anomaly Segmentation, OoD Detection, Synthetic Data, Weather Augmentation, Diffusion Models, ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/](https://en.papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/)  
 
 ## TL;DR
 

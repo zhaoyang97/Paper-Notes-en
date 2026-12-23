@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1fef7f18080309b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/text-image_conditioned_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/text-image_conditioned_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text–Image Conditioned 3D Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1fef7f18080309b9
 **Code**: [https://jumpat.github.io/tigon-page](https://jumpat.github.io/tigon-page)  
 **Area**: 3D Generation & Editing  
 **Keywords**: Joint Text-Image Conditioning, 3D Generation, Dual-branch DiT, Cross-modal Fusion, Rectified Flow  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/text-image_conditioned_3d_generation/](https://en.papernotes.org/CVPR2026/3d_generation/text-image_conditioned_3d_generation/)  
 
 ## TL;DR
 This paper observes that image and text conditions provide complementary information in 3D generation—images provide precise appearance but are limited by viewpoint, while text provides global semantics but lacks visual detail. It proposes TIGON, a minimalist dual-branch DiT baseline that achieves native 3D generation under joint text-image conditioning through zero-initialized cross-modal bridges (early fusion) and step-wise prediction averaging (late fusion).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 904cab6001ccef5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/decouple_to_generalize_context-first_self-evolving_learning_for_data-scarce_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/decouple_to_generalize_context-first_self-evolving_learning_for_data-scarce_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decouple to Generalize: Context-First Self-Evolving Learning for Data-Scarce Vision-Language Reasoning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 904cab6001ccef5d
 **Code**: None (Repository not disclosed)  
 **Area**: Multimodal VLM  
 **Keywords**: Visual-Language Reasoning, Reinforcement Learning, Self-Evolving LVLM, Data Scarcity, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/decouple_to_generalize_context-first_self-evolving_learning_for_data-scarce_visi/](https://en.papernotes.org/CVPR2026/vlm_reasoning/decouple_to_generalize_context-first_self-evolving_learning_for_data-scarce_visi/)  
 
 ## TL;DR
 Targeting professional fields lacking high-quality annotations such as chemistry, earth sciences, and multimodal mathematics, DoGe decouples the RL self-evolution of VLMs into "Cognitive Process Decoupling" (forcing the Thinker to analyze context first without seeing the question) and "Data Decoupling" (iterative curriculum synthesis of Knowledge Pools and Seed Problem Pools). By using a two-stage RL cycle to avoid reward hacking and entropy collapse caused by synthetic data, the 3B/7B models achieve average improvements of 5.7% / 2.3% across 7 benchmarks.

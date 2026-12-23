@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b1e4d4401a1916df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Randomized Advantage Transformation (RAT): Computing Natural Policy Gradients via Direct Backpropagation
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: b1e4d4401a1916df
 **Code**: https://github.com/agent-lab/ICML2026-RAT  
 **Area**: Reinforcement Learning  
 **Keywords**: Natural Policy Gradient, Woodbury Formula, Kaczmarz Iteration, Advantage Transformation, on-policy RL  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/](https://en.papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/)  
 
 ## TL;DR
 This work reformulates Tikhonov-regularized Natural Policy Gradient (NPG) as a "standard policy gradient with transformed advantages" via the Woodbury identity. By utilizing Randomized Block Kaczmarz iterations on mini-batches to solve this transformation, the method bypasses explicit Fisher matrix construction, Conjugate Gradient inner loops, and architecture-dependent curvature approximations like KFAC. It computes natural policy gradients using a single standard backpropagation pass, matching or exceeding the performance of TRPO/ACKTR/KFAC on MuJoCo and Procgen benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85844b0c3802c4cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-Level Contextual Bandits for Individualized Resource Allocation under Delayed Feedback
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10572](https://arxiv.org/abs/2511.10572)  
 **Code**: [GitHub](https://github.com/sinatorrr/MAB)  
 **Area**: Reinforcement Learning
-**Keywords**: Contextual Bandits, Resource Allocation, Delayed Feedback, Fairness, Bi-Level Optimization
+**Keywords**: Contextual Bandits, Resource Allocation, Delayed Feedback, Fairness, Bi-Level Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/](https://en.papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/)  
 
 ## TL;DR
 

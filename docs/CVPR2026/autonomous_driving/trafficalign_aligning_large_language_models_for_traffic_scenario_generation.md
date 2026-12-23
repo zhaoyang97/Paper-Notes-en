@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68a8dd43aabafbc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/TrafficComposer/TrafficAlign  
 **Area**: Autonomous Driving / LLM Alignment  
-**Keywords**: Traffic scenario generation, LLM alignment, autonomous driving testing, domain-specific language, data synthesis
+**Keywords**: Traffic scenario generation, LLM alignment, autonomous driving testing, domain-specific language, data synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/](https://en.papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/)  
 
 ## TL;DR
 TrafficAlign automatically synthesizes traffic scenario descriptions from real-world driving videos, performs semantic verification and self-refinement using a Domain-Specific Language (DSL), and fine-tunes (aligns) an LLM with this data. This enables the LLM to generate scenarios reflecting the actual traffic distribution of specific geographical regions. It induces 10.8% more collisions than the Prev. SOTA across three autonomous driving models, and fine-tuning these models with the generated scenarios reduces collision rates by 36.1%.

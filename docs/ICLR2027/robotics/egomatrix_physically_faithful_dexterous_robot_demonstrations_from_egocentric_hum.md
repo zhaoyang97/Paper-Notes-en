@@ -15,6 +15,9 @@ content_hash: 77bfc3301d327b2d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=YNP2cX7hVN](https://openreview.net/forum?id=YNP2cX7hVN)  
 **Paper**: [Project Page](https://spikew726.github.io/EgoMatrix/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: dexterous manipulation, egocentric video, hand-object reconstruction, reinforcement learning transfer, robot demonstration synthesis
+**Keywords**: dexterous manipulation, egocentric video, hand-object reconstruction, reinforcement learning transfer, robot demonstration synthesis  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/](https://en.papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/)  
 
 ## TL;DR
 EgoMatrix is an end-to-end data engine that converts monocular egocentric human videos into hardware-replayable bimanual dexterous robot trajectories and physically faithful, cross-background observation videos via contact-aware 3D hand-object reconstruction, lightweight retargeting with bimanual RL, and joint simulation rendering, achieving 54.84% end-to-end transfer success across 62 demonstrations versus 14.52% for the strongest baseline.

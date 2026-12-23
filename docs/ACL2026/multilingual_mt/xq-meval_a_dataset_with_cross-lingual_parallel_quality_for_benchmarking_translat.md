@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e5f348d8c98279b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/) for clean math rendering, diagrams, and cross-venue search.
+
 # XQ-MEval: A Dataset with Cross-lingual Parallel Quality for Benchmarking Translation Metrics
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14934](https://arxiv.org/abs/2604.14934)  
 **Code**: [GitHub](https://github.com/zhiqu22/XQ-MEval)  
 **Area**: AI Safety  
-**Keywords**: Translation evaluation metrics, cross-lingual score bias, MQM error injection, multilingual benchmark, metric calibration
+**Keywords**: Translation evaluation metrics, cross-lingual score bias, MQM error injection, multilingual benchmark, metric calibration  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/](https://en.papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/)  
 
 ## TL;DR
 Ours constructs XQ-MEval, the first translation evaluation benchmark with cross-lingual parallel quality. By generating controllable-quality pseudo-translations through semi-automatic MQM error injection, it empirically reveals cross-lingual scoring biases in automatic metrics for the first time and proposes the LGN normalization strategy to effectively calibrate multilingual metric evaluations.

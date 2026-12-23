@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bffecc367244421
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/pose_priors_from_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/pose_priors_from_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pose Priors from Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.03689](https://arxiv.org/abs/2405.03689)  
 **Code**: [GitHub](https://prosepose.github.io)  
 **Area**: Human Pose Estimation  
-**Keywords**: 3D Pose Estimation, Large Language Models, Contact Prediction, Pose Optimization, Physical Interaction
+**Keywords**: 3D Pose Estimation, Large Language Models, Contact Prediction, Pose Optimization, Physical Interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/pose_priors_from_language_models/](https://en.papernotes.org/CVPR2025/human_understanding/pose_priors_from_language_models/)  
 
 ## TL;DR
 

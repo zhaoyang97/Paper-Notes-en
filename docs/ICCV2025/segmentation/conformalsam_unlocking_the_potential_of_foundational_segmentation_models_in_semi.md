@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f710b5cc0e0121c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/conformalsam_unlocking_the_potential_of_foundational_segmentation_models_in_semi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/conformalsam_unlocking_the_potential_of_foundational_segmentation_models_in_semi/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConformalSAM: Unlocking the Potential of Foundational Segmentation Models in Semi-Supervised Semantic Segmentation with Conformal Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15803](https://arxiv.org/abs/2507.15803)  
 **Code**: N/A  
 **Area**: Image Segmentation
-**Keywords**: Semi-supervised segmentation, conformal prediction, SAM/SEEM, uncertainty calibration, pseudo labels
+**Keywords**: Semi-supervised segmentation, conformal prediction, SAM/SEEM, uncertainty calibration, pseudo labels  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/conformalsam_unlocking_the_potential_of_foundational_segmentation_models_in_semi/](https://en.papernotes.org/ICCV2025/segmentation/conformalsam_unlocking_the_potential_of_foundational_segmentation_models_in_semi/)  
 
 ## TL;DR
 

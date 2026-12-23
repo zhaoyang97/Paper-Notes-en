@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3c5f7dbf8bd955d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/finers_fine-grained_reasoning_and_segmentation_of_small_objects_with_reinforceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/finers_fine-grained_reasoning_and_segmentation_of_small_objects_with_reinforceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineRS: Fine-grained Reasoning and Segmentation of Small Objects with Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21311](https://arxiv.org/abs/2510.21311)  
 **Code**: [https://iiau-zhanglu.github.io/FINERS/](https://iiau-zhanglu.github.io/FINERS/)  
 **Area**: Image Segmentation
-**Keywords**: small object segmentation, MLLM, reinforcement-learning, GRPO, coarse-to-fine, high-resolution, UAV
+**Keywords**: small object segmentation, MLLM, reinforcement-learning, GRPO, coarse-to-fine, high-resolution, UAV  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/finers_fine-grained_reasoning_and_segmentation_of_small_objects_with_reinforceme/](https://en.papernotes.org/NeurIPS2025/segmentation/finers_fine-grained_reasoning_and_segmentation_of_small_objects_with_reinforceme/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fac9a506679661b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/comatcher_multi-view_collaborative_feature_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/comatcher_multi-view_collaborative_feature_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMatcher: Multi-View Collaborative Feature Matching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01872](https://arxiv.org/abs/2504.01872)  
 **Code**: [https://github.com/EATMustard/CoMatcher](https://github.com/EATMustard/CoMatcher)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multi-view feature matching, Collaborative inference, Cross-view consistency, Wide-baseline matching, SfM
+**Keywords**: Multi-view feature matching, Collaborative inference, Cross-view consistency, Wide-baseline matching, SfM  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/comatcher_multi-view_collaborative_feature_matching/](https://en.papernotes.org/CVPR2025/localization_slam/comatcher_multi-view_collaborative_feature_matching/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d94a308498167774
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Cures Personalization: Improving Personalized Models' Prompt Consistency via Hidden Foundation Knowledge
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.15277](https://arxiv.org/abs/2411.15277)  
 **Code**: [Project Page](https://yiyangcai.github.io/freecure-aigc.github.io/)  
 **Area**: Human Understanding
-**Keywords**: Face Personalization, Diffusion Models, Prompt Consistency, Training-Free, Self-Attention
+**Keywords**: Face Personalization, Diffusion Models, Prompt Consistency, Training-Free, Self-Attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/](https://en.papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/)  
 
 ## TL;DR
 FreeCure reveals that identity embeddings in face personalization models suppress but do not destroy the prompt control capability of the foundation model. Based on this insight, the paper proposes a training-free framework that injects attribute information from the foundation model into the personalized generation process via Foundation-Aware Self-Attention (FASA). The method substantially improves prompt consistency while preserving identity fidelity, and can be seamlessly integrated into mainstream architectures including SD, SDXL, and FLUX.

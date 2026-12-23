@@ -13,6 +13,9 @@ tags:
   - "embodied AI"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/) for clean math rendering, diagrams, and cross-venue search.
+
 # World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=tWNWfy455E](https://openreview.net/forum?id=tWNWfy455E)  
 **Code**: [https://world-action-verifier.github.io](https://world-action-verifier.github.io)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: world models, inverse dynamics, self-improvement, active exploration, embodied AI
+**Keywords**: world models, inverse dynamics, self-improvement, active exploration, embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/)  
 
 ## TL;DR
 Addressing poor generalization and action-following hallucinations in world models under scarce action-labeled interaction data, this paper proposes World Action Verifier (WAV), an asymmetric forward-inverse verification cycle that leverages video subgoal generation and sparse inverse dynamics to achieve sample-efficient self-improvement without expensive human demonstrations.

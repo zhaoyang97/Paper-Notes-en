@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 2b2d7e0114f25eff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01370](https://arxiv.org/abs/2503.01370)  
 **Code**: [Project Page](https://ltt-o.github.io/Kiss3dgen.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D generation, 3D Bundle Image, Flux, LoRA, ControlNet, text-to-3D, mesh enhancement
+**Keywords**: 3D generation, 3D Bundle Image, Flux, LoRA, ControlNet, text-to-3D, mesh enhancement  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/](https://en.papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b41cd81725f15f05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/asynchronous_denoising_diffusion_models_for_aligning_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/asynchronous_denoising_diffusion_models_for_aligning_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asynchronous Denoising Diffusion Models for Aligning Text-to-Image Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04504](https://arxiv.org/abs/2510.04504)  
 **Code**: [https://github.com/hu-zijing/AsynDM](https://github.com/hu-zijing/AsynDM)  
 **Area**: Diffusion Models / Text-to-Image Alignment  
-**Keywords**: Asynchronous Denoising, Pixel-level Timestep, Text-to-Image Alignment, Cross-attention mask, Plug-and-play
+**Keywords**: Asynchronous Denoising, Pixel-level Timestep, Text-to-Image Alignment, Cross-attention mask, Plug-and-play  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/asynchronous_denoising_diffusion_models_for_aligning_text-to-image_generation/](https://en.papernotes.org/ICLR2026/image_generation/asynchronous_denoising_diffusion_models_for_aligning_text-to-image_generation/)  
 
 ## TL;DR
 AsynDM significantly improves semantic alignment in text-to-image generation without fine-tuning by assigning different timestep schedules to different pixels (denoising prompt-related regions more slowly), allowing them to utilize clearer contextual references.

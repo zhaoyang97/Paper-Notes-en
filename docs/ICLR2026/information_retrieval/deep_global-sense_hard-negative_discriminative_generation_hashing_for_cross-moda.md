@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6d23874be64f4c2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Global-sense Hard-negative Discriminative Generation Hashing for Cross-modal Retrieval
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6d23874be64f4c2e
 **Code**: [https://github.com/QinLab-WFU/DGHDGH](https://github.com/QinLab-WFU/DGHDGH)  
 **Area**: Cross-modal Retrieval / Cross-modal Hashing / Hard Negative Generation  
 **Keywords**: Cross-modal Hashing, Hard Negative Generation, Graph Message Propagation, Hamming Co-space, Channel-wise Interpolation  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/](https://en.papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/)  
 
 ## TL;DR
 DGHDGH introduces "Hard Negative Generation" (HNG) into cross-modal hashing for the first time. It utilizes a cross-modal structural graph for bidirectional iterative message propagation to perceive **global sample correlation**. Based on this, it performs **channel-wise, difficulty-adaptive** anchor-negative interpolation to synthesize hard negatives that are close to the anchor but do not violate other category boundaries, thereby training a more discriminative Hamming co-space.

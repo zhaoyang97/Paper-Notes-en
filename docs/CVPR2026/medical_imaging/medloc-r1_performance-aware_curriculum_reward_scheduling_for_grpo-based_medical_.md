@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70ef89ed46c0810a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/medloc-r1_performance-aware_curriculum_reward_scheduling_for_grpo-based_medical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/medloc-r1_performance-aware_curriculum_reward_scheduling_for_grpo-based_medical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedLoc-R1: Performance-Aware Curriculum Reward Scheduling for GRPO-Based Medical Visual Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MedLoc-R1_Performance-Aware_Curriculum_Reward_Scheduling_for_GRPO-Based_Medical_Visual_Grounding_CVPR_2026_paper.html)  
 **Code**: https://github.com/MembrAI/MedLoc-R1  
 **Area**: Medical Imaging / Reinforcement Learning / Visual Grounding  
-**Keywords**: Medical visual grounding, GRPO, reward sparsity, curriculum learning, IoU threshold scheduling
+**Keywords**: Medical visual grounding, GRPO, reward sparsity, curriculum learning, IoU threshold scheduling  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/medloc-r1_performance-aware_curriculum_reward_scheduling_for_grpo-based_medical_/](https://en.papernotes.org/CVPR2026/medical_imaging/medloc-r1_performance-aware_curriculum_reward_scheduling_for_grpo-based_medical_/)  
 
 ## TL;DR
 Addressing the sparse reward challenge when applying GRPO directly to medical visual grounding—where "fixed IoU threshold rewards $\rightarrow$ early all-zero rewards $\rightarrow$ gradient vanishing"—this paper proposes MedLoc-R1. It utilizes a sliding window performance tracker and multi-condition update criteria to progressively tighten the IoU reward threshold from loose (dense rewards) to strict (fine-grained alignment) based on model capability, stably improving accuracy and training stability across three medical grounding benchmarks without adding auxiliary networks.

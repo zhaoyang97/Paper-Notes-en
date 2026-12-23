@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f737c72a2981c3fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from the Electronic Structure of Molecules across the Periodic Table
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f737c72a2981c3fb
 **Code**: To be confirmed  
 **Area**: AI for Science / Quantum Chemistry / Machine Learning Interatomic Potentials  
 **Keywords**: Hamiltonian prediction, MLIP, electronic structure, equivariant GNN, pretraining, DFT  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/](https://en.papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/)  
 
 ## TL;DR
 This paper introduces HELM—the first "universal" Hamiltonian matrix prediction model capable of scaling to 100+ atoms, 58 elements, and large basis sets including diffuse functions. It releases the largest molecular Hamiltonian dataset to date, OMol CSH 58k, and demonstrates that transferring shared representations from Hamiltonian pretraining to energy prediction achieves up to ~2× accuracy improvement in low-data scenarios.

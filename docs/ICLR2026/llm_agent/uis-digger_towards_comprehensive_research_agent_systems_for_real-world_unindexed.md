@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19449992674852b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/) for clean math rendering, diagrams, and cross-venue search.
+
 # UIS-Digger: Towards Comprehensive Research Agent Systems for Real-world Unindexed Information Seeking
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.08117](https://arxiv.org/abs/2603.08117)  
 **Code**: [https://huggingface.co/datasets/UIS-Digger/UIS-QA](https://huggingface.co/datasets/UIS-Digger/UIS-QA)  
 **Area**: LLM Agent  
-**Keywords**: Unindexed Information Seeking, Multi-Agent Framework, Dual-mode Browser, SFT+RFT Training, Information Retrieval Benchmark
+**Keywords**: Unindexed Information Seeking, Multi-Agent Framework, Dual-mode Browser, SFT+RFT Training, Information Retrieval Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/](https://en.papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/)  
 
 ## TL;DR
 Identifies and formalizes the "Unindexed Information Seeking" (UIS) problem—targeting dynamic web pages, embedded files, and interactive content that search engines cannot directly index. Proposes the first UIS benchmark, UIS-QA (110 questions), and a multi-agent framework UIS-Digger. A ~30B parameter model trained with SFT+RFT achieves 27.27% accuracy, outperforming systems integrated with O3/GPT-4.1.

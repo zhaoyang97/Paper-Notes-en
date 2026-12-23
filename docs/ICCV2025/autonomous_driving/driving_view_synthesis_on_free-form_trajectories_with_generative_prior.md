@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9154fff086abd091
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveX: Driving View Synthesis on Free-form Trajectories with Generative Prior
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.01717](https://arxiv.org/abs/2412.01717)  
 **Code**: [https://fudan-zvg.github.io/DriveX](https://fudan-zvg.github.io/DriveX)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous driving simulation, free-trajectory view synthesis, 3D Gaussian splatting, video diffusion, generative prior distillation, inpainting restoration
+**Keywords**: Autonomous driving simulation, free-trajectory view synthesis, 3D Gaussian splatting, video diffusion, generative prior distillation, inpainting restoration  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/](https://en.papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/)  
 
 ## TL;DR
 DriveX is a driving view synthesis framework that progressively distills generative priors from a video diffusion model into a 3DGS representation. It designs an inpainting-based video restoration task to generate pseudo-labels for novel trajectories and iteratively refines the 3D reconstruction, enabling high-quality real-time rendering on free-form trajectories.

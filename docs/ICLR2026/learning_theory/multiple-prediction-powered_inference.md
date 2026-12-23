@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b198fe39a173c8f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/multiple-prediction-powered_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/multiple-prediction-powered_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiple-Prediction-Powered Inference
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: b198fe39a173c8f5
 **Code**: TBD  
 **Area**: Statistical Inference / Learning Theory (Prediction-Powered Inference, Budget Allocation)  
 **Keywords**: Prediction-Powered Inference, Optimal Budget Allocation, Minimax Optimality, Second-Order Cone Programming, LLM Evaluation, Autorater  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/multiple-prediction-powered_inference/](https://en.papernotes.org/ICLR2026/learning_theory/multiple-prediction-powered_inference/)  
 
 ## TL;DR
 MultiPPI formalizes the task of "efficiently estimating a mean using multiple predictors of varying costs/qualities under a fixed budget" as a convex optimization problem (specifically, a Second-Order Cone Program (SOCP) under a single constraint). It automatically determines which subsets of models to query, the number of queries for each, and their corresponding weights. Theoretically, it is minimax optimal when the covariance is known. Experimentally, it consistently achieves lower error than existing PPI baselines across three types of LLM evaluation tasks.

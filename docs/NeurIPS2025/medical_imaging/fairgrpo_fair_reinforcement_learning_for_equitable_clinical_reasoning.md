@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f4b0ac33ab86ad61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FairGRPO: Fair Reinforcement Learning for Equitable Clinical Reasoning
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.19893](https://arxiv.org/abs/2510.19893)  
 **Code**: Yes (anonymous link, including FairMedGemma-4B model weights)  
 **Area**: Medical Fairness / Clinical Reasoning  
-**Keywords**: Fairness, Reinforcement Learning, GRPO, Clinical Reasoning, Vision-Language Models, Demographic Bias
+**Keywords**: Fairness, Reinforcement Learning, GRPO, Clinical Reasoning, Vision-Language Models, Demographic Bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/](https://en.papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/)  
 
 ## TL;DR
 

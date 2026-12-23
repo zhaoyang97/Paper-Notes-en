@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dd2d91bd5362aef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/gift-sw_gaussian_noise_injected_fine-tuning_of_salient_weights_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/gift-sw_gaussian_noise_injected_fine-tuning_of_salient_weights_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIFT-SW: Gaussian Noise Injected Fine-Tuning of Salient Weights for LLMs
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: dd2d91bd5362aef1
 **Code**: Yes (mentioned in paper)  
 **Area**: LLM NLP / Parameter-Efficient Fine-Tuning  
 **Keywords**: PEFT, Salient Weights, Gaussian Noise Injection, Quantization, LLM Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/gift-sw_gaussian_noise_injected_fine-tuning_of_salient_weights_for_llms/](https://en.papernotes.org/ACL2025/llm_nlp/gift-sw_gaussian_noise_injected_fine-tuning_of_salient_weights_for_llms/)  
 
 ## TL;DR
 

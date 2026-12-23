@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0d4a68185dd13cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Illustrator's Depth: Monocular Layer Index Prediction for Image Decomposition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maruani_Illustrators_Depth_Monocular_Layer_Index_Prediction_for_Image_Decomposition_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Vector Graphics / Image Layer Decomposition  
-**Keywords**: Illustrator's Depth, Layer Index Prediction, Image Vectorization, Editable Layering, Monocular Depth
+**Keywords**: Illustrator's Depth, Layer Index Prediction, Image Vectorization, Editable Layering, Monocular Depth  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/](https://en.papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/)  
 
 ## TL;DR
 This paper proposes "Illustrator's Depth"—a novel concept that maps each pixel to a **layer index** rather than physical depth. Using a Depth Pro-based network, it predicts this globally consistent layer ordering directly from a single raster image. This decomposes flat images into editable, ordered layers, significantly surpassing the state-of-the-art in image vectorization while unlocking downstream applications such as text-to-vector, automatic 3D relief, and depth-aware editing.

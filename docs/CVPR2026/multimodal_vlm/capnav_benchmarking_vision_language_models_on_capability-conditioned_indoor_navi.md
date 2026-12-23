@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92df2e650bc776b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/capnav_benchmarking_vision_language_models_on_capability-conditioned_indoor_navi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/capnav_benchmarking_vision_language_models_on_capability-conditioned_indoor_navi/) for clean math rendering, diagrams, and cross-venue search.
+
 # CapNav: Benchmarking Vision Language Models on Capability-conditioned Indoor Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_CapNav_Benchmarking_Vision_Language_Models_on_Capability-conditioned_Indoor_Navigation_CVPR_2026_paper.html)  
 **Code**: https://makeabilitylab.github.io/CapNav/ (Dataset + Annotation tools)  
 **Area**: Multi-modal VLM / Vision-Language Navigation / Benchmark  
-**Keywords**: Capability-conditioned navigation, VLM evaluation, Indoor navigation, Traversability, Embodied spatial reasoning
+**Keywords**: Capability-conditioned navigation, VLM evaluation, Indoor navigation, Traversability, Embodied spatial reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/capnav_benchmarking_vision_language_models_on_capability-conditioned_indoor_navi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/capnav_benchmarking_vision_language_models_on_capability-conditioned_indoor_navi/)  
 
 ## TL;DR
 CapNav proposes a "capability-conditioned navigation" benchmark: given an indoor tour video, a navigation graph, an agent profile with physical/operational capabilities, and a "go from A to B" task, VLMs must determine if and how the agent can navigate the space. Experiments on 13 mainstream VLMs show that navigation performance drops significantly once mobility constraints (e.g., inability to climb stairs, narrow corridors) are introduced.

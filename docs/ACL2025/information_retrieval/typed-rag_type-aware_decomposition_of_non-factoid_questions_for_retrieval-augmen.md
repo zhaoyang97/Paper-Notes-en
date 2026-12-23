@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cf49f0b438f5622
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/typed-rag_type-aware_decomposition_of_non-factoid_questions_for_retrieval-augmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/typed-rag_type-aware_decomposition_of_non-factoid_questions_for_retrieval-augmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Typed-RAG: Type-Aware Decomposition of Non-Factoid Questions for Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.15879](https://arxiv.org/abs/2503.15879)  
 **Code**: Yes ([https://github.com/TeamNLP/Typed-RAG](https://github.com/TeamNLP/Typed-RAG))  
 **Area**: NLP / Question Answering Systems / Retrieval-Augmented Generation  
-**Keywords**: Non-Factoid QA, RAG, question type awareness, multi-aspect decomposition, Wiki-NFQA
+**Keywords**: Non-Factoid QA, RAG, question type awareness, multi-aspect decomposition, Wiki-NFQA  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/typed-rag_type-aware_decomposition_of_non-factoid_questions_for_retrieval-augmen/](https://en.papernotes.org/ACL2025/information_retrieval/typed-rag_type-aware_decomposition_of_non-factoid_questions_for_retrieval-augmen/)  
 
 ## TL;DR
 

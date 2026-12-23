@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a606707400fbaa20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstAP: Instance-Aware Vision-Language Pre-Train for Spatial-Temporal Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_InstAP_Instance-Aware_Vision-Language_Pre-Train_for_Spatial-Temporal_Understanding_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Pre-training, Instance-level Alignment, Spatio-Temporal Understanding, Video Retrieval, Cross-modal Contrastive Learning
+**Keywords**: Vision-Language Pre-training, Instance-level Alignment, Spatio-Temporal Understanding, Video Retrieval, Cross-modal Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/)  
 
 ## TL;DR
 InstAP jointly optimizes "global alignment" and "instance-level alignment" in a single video-language pre-training objective. By fusing target bounding box features with full-scene context using cross-attention and then performing contrastive learning with corresponding instance descriptions, and utilising the self-constructed dual-granularity dataset InstVL, the model is capable of aligning entire videos with full sentences while precisely grounding terms like "red ball" or "jumping dog" onto their corresponding spatio-temporal trajectories. In doing so, it substantially outperforms existing VLP models in instance-level retrieval, while also achieving state-of-the-art (SOTA) performance on global zero-shot retrieval tasks (e.g., MSR-VTT, DiDeMo).

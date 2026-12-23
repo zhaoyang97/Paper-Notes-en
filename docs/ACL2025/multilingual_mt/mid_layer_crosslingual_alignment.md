@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4392a090de17d4e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Middle-Layer Representation Alignment for Cross-Lingual Transfer in Fine-Tuned LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14830](https://arxiv.org/abs/2502.14830)  
 **Code**: [https://github.com/dannigt/mid-align](https://github.com/dannigt/mid-align)  
 **Area**: LLM Alignment / Multilingual  
-**Keywords**: Cross-Lingual Transfer, middle-layer alignment, Contrastive Learning, Representation Alignment, low-resource languages
+**Keywords**: Cross-Lingual Transfer, middle-layer alignment, Contrastive Learning, Representation Alignment, low-resource languages  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/](https://en.papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/)  
 
 ## TL;DR
 

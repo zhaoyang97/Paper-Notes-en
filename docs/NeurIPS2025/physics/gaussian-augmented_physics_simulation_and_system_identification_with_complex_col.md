@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62f95681821e93f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian-Augmented Physics Simulation and System Identification with Complex Colliders
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.06846](https://arxiv.org/abs/2511.06846)  
 **Code**: [Available](https://as-diffmpm.github.io)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Differentiable Physics Simulation, System Identification, Material Point Method, 3D Gaussian Splatting, Collision Handling
+**Keywords**: Differentiable Physics Simulation, System Identification, Material Point Method, 3D Gaussian Splatting, Collision Handling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/](https://en.papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/)  
 
 ## TL;DR
 

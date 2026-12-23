@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75225bc590a43823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kalman-Inspired Feature Propagation for Video Face Super-Resolution
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.05205](https://arxiv.org/abs/2408.05205)  
 **Code**: [https://github.com/jnjaby/KEEP](https://github.com/jnjaby/KEEP)  
 **Area**: Video Generation  
-**Keywords**: Video Face Super-Resolution, Kalman Filtering, Temporal Consistency, CodeFormer, Feature Propagation
+**Keywords**: Video Face Super-Resolution, Kalman Filtering, Temporal Consistency, CodeFormer, Feature Propagation  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/](https://en.papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)  
 
 ## TL;DR
 This paper proposes the KEEP framework, which leverages Kalman filtering principles to recursively fuse prior information from previous frames with observations of the current frame in the latent space. This achieves high-fidelity reconstruction of facial details and ensures temporal consistency in video face super-resolution, outperforming the previous state-of-the-art method by 0.8 dB in PSNR on the VFHQ dataset.

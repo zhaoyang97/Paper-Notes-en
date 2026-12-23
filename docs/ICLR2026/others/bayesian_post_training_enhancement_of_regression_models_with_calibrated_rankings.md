@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: b470b73409bdd4fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Post Training Enhancement of Regression Models with Calibrated Rankings
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: b470b73409bdd4fe
 **Code**: [https://github.com/ktirta/regref](https://github.com/ktirta/regref)  
 **Area**: Regression Enhancement / Bayesian Inference / Learning to Rank  
 **Keywords**: Bradley-Terry, Bayesian Post-processing, Pairwise Ranking, Temperature Calibration, Molecular Property Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/](https://en.papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/)  
 
 ## TL;DR
 RANKREFINE++ fuses "regressor predictions" and "expert pairwise rankings" into a strictly log-concave posterior via Bayesian inference. It addresses scale mismatch and curvature dominance in the Bradley-Terry model under large reference sets using temperature calibration and accuracy gating, significantly improving prediction accuracy without retraining the regressor.

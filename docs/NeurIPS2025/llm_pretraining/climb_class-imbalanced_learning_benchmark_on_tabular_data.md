@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d95dde500acec9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/climb_class-imbalanced_learning_benchmark_on_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/climb_class-imbalanced_learning_benchmark_on_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIMB: Class-Imbalanced Learning Benchmark on Tabular Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17451](https://arxiv.org/abs/2505.17451)  
 **Code**: [ZhiningLiu1998/imbalanced-ensemble](https://github.com/ZhiningLiu1998/imbalanced-ensemble)  
 **Area**: LLM Evaluation
-**Keywords**: class imbalance, tabular data, benchmark, ensemble learning, resampling
+**Keywords**: class imbalance, tabular data, benchmark, ensemble learning, resampling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/climb_class-imbalanced_learning_benchmark_on_tabular_data/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/climb_class-imbalanced_learning_benchmark_on_tabular_data/)  
 
 ## TL;DR
 

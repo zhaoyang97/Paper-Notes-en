@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 5b4fa7ec4a35041f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 5b4fa7ec4a35041f
 **Paper**: [https://arxiv.org/abs/2605.10781](https://arxiv.org/abs/2605.10781)  
 **Code**: [https://github.com/beanie00/self-distillation-analysis](https://github.com/beanie00/self-distillation-analysis)  
 **Area**: Model Compression  
-**Keywords**: self-distillation, reinforcement learning, verifiable rewards, reasoning exploration, advantage reweighting
+**Keywords**: self-distillation, reinforcement learning, verifiable rewards, reasoning exploration, advantage reweighting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/](https://en.papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/)  
 
 ## TL;DR
 Addressing the drawback where self-distillation overwrites a model's independent reasoning on successful rollouts, this paper proposes RLRT to invert teacher guidance on correct trajectories by amplifying self-driven exploration tokens, substantially outperforming GRPO and conventional self-distillation across mathematical reasoning benchmarks.

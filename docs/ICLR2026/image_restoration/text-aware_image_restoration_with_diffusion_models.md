@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca2b473afae30d05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-Aware Image Restoration with Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jt2c2H6auR](https://openreview.net/forum?id=jt2c2H6auR)  
 **Code**: The paper promises to release code / weights / dataset (not released as of the submission deadline)  
 **Area**: Diffusion Models / Image Restoration / Scene Text  
-**Keywords**: Text-aware restoration, diffusion models, text-spotting, text hallucination, multi-task learning
+**Keywords**: Text-aware restoration, diffusion models, text-spotting, text hallucination, multi-task learning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/](https://en.papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/)  
 
 ## TL;DR
 This paper proposes "Text-Aware Image Restoration (TAIR)," a new task aimed at simultaneously restoring visual appearance and textual content. The authors introduce TeReDiff, a model that embeds a text-spotting module into a diffusion restoration network and jointly trains them using shared diffusion features. Accompanied by the SA-Text dataset containing 100,000 high-quality images with dense text annotations, the method significantly alleviates "text-image hallucination"—the tendency of diffusion restoration models to fabricate plausible but incorrect characters—and achieves a new SOTA on the STISR benchmark TextZoom.

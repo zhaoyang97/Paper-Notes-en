@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5be8ef4582a46cf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise-Robustness Through Noise: A Framework Combining Asymmetric LoRA with Poisoning MoE
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23868](https://arxiv.org/abs/2505.23868)  
 **Code**: None  
 **Area**: Social Computing
-**Keywords**: LoRA, Noise Robustness, Mixture-of-Experts, Parameter-Efficient Fine-Tuning, Data Denoising
+**Keywords**: LoRA, Noise Robustness, Mixture-of-Experts, Parameter-Efficient Fine-Tuning, Data Denoising  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison/](https://en.papernotes.org/NeurIPS2025/social_computing/noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison/)  
 
 ## TL;DR
 

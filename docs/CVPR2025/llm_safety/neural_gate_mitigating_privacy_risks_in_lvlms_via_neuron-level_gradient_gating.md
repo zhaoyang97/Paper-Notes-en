@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a3723c18b850f2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Gate: Mitigating Privacy Risks in LVLMs via Neuron-Level Gradient Gating
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12598](https://arxiv.org/abs/2603.12598)  
 **Code**: TBD  
 **Area**: AI Safety / Privacy Protection  
-**Keywords**: LVLM Privacy, Neuron Editing, Gradient Gating, Privacy Protection, Model Editing
+**Keywords**: LVLM Privacy, Neuron Editing, Gradient Gating, Privacy Protection, Model Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/](https://en.papernotes.org/CVPR2025/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/)  
 
 ## TL;DR
 Neural Gate discovers that privacy-related neurons in LVLMs exhibit strong cross-sample inconsistency—only about 10% of neurons consistently encode privacy signals. Based on this finding, a neuron-level gradient gating editing method is proposed: applying gradient updates only to strongly consistent privacy neurons, which improves Safety EtA from 0.48 to 0.89 on MiniGPT while maintaining Utility.

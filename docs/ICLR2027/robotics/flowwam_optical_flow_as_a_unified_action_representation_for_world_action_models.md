@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: c448b29890f972b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowWAM: Optical Flow as a Unified Action Representation for World Action Models
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: c448b29890f972b5
 **OpenReview**: [https://openreview.net/forum?id=JH9BScjevX](https://openreview.net/forum?id=JH9BScjevX)  
 **Paper**: [Project Page](https://flow-wam.github.io)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: World Action Models, Optical Flow, Embodied AI, Dual-Stream Diffusion, Robot Manipulation
+**Keywords**: World Action Models, Optical Flow, Embodied AI, Dual-Stream Diffusion, Robot Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/](https://en.papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/)  
 
 ## TL;DR
 FlowWAM establishes HSV-encoded dense optical flow as a unified, video-native action representation within a dual-stream diffusion transformer built on a pretrained video generator, enabling policy control, action-conditioned world modeling, and action-free human video pretraining with 92.94%/92.14% RoboTwin 2.0 success and 63.71 WorldArena EWMScore.

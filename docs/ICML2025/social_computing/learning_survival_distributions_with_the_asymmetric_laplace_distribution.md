@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84bfea35391304c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/social_computing/learning_survival_distributions_with_the_asymmetric_laplace_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/social_computing/learning_survival_distributions_with_the_asymmetric_laplace_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Survival Distributions with the Asymmetric Laplace Distribution
 
 **Conference**: ICML2025  
 **arXiv**: [2505.03712](https://arxiv.org/abs/2505.03712)  
 **Code**: The paper includes code in supplementary materials  
 **Area**: Survival Analysis / Probabilistic Modeling  
-**Keywords**: Survival Analysis, Asymmetric Laplace Distribution, Parametric Models, Quantile Regression, Maximum Likelihood Estimation
+**Keywords**: Survival Analysis, Asymmetric Laplace Distribution, Parametric Models, Quantile Regression, Maximum Likelihood Estimation  
+**Web**: [https://en.papernotes.org/ICML2025/social_computing/learning_survival_distributions_with_the_asymmetric_laplace_distribution/](https://en.papernotes.org/ICML2025/social_computing/learning_survival_distributions_with_the_asymmetric_laplace_distribution/)  
 
 ## TL;DR
 

@@ -16,9 +16,13 @@ date: 2026-05-08
 content_hash: ebe899297aa5ff09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/compact_matrix_quantum_group_equivariant_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/compact_matrix_quantum_group_equivariant_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compact Matrix Quantum Group Equivariant Neural Networks
 
-**Conference**: ICML 2025 (Poster)
+**Conference**: ICML 2025 (Poster)  
+**Web**: [https://en.papernotes.org/ICML2025/physics/compact_matrix_quantum_group_equivariant_neural_networks/](https://en.papernotes.org/ICML2025/physics/compact_matrix_quantum_group_equivariant_neural_networks/)  
 
 **arXiv**: [2311.06358](https://arxiv.org/abs/2311.06358)
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 99c21ecd6b0d90c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 99c21ecd6b0d90c1
 **Code**: The paper claims it will be open-sourced (benchmark / code / model), but the repository address is not provided yet.  
 **Area**: Agent / Continual Learning / Reinforcement Fine-Tuning  
 **Keywords**: GUI Agent, Continual Learning, GRPO, Gradient Surgery, Policy Entropy  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/](https://en.papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/)  
 
 ## TL;DR
 Aiming at the "learning new while forgetting old" problem of GUI agents under frequent app updates, this paper discovers that SFT learns quickly but overwrites old knowledge, while RL (GRPO) resists forgetting but learns slowly. Therefore, the CGL framework is proposed—using "error-aware routing + entropy-regulated weighting + conditional gradient surgery" to integrate SFT and GRPO, achieving the highest accuracy and near-zero forgetting on the self-built AndroidControl-CL benchmark.

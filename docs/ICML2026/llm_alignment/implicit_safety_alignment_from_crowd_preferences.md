@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7468446b5674ce3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/implicit_safety_alignment_from_crowd_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/implicit_safety_alignment_from_crowd_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Safety Alignment from Crowd Preferences
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21822](https://arxiv.org/abs/2605.21822)  
 **Code**: Not publicly available  
 **Area**: Alignment RLHF / Safe RL / Preference Learning  
-**Keywords**: Crowdsourced Preferences, Implicit Safety Alignment, Skill Discovery, VAE, Hierarchical Reinforcement Learning
+**Keywords**: Crowdsourced Preferences, Implicit Safety Alignment, Skill Discovery, VAE, Hierarchical Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/implicit_safety_alignment_from_crowd_preferences/](https://en.papernotes.org/ICML2026/llm_alignment/implicit_safety_alignment_from_crowd_preferences/)  
 
 ## TL;DR
 Addressing the "diverse user goals but shared safety criteria" structure in crowdsourced preference data, the authors prove that traditional reward combination is polluted by majority preferences and sensitive to weights. Instead, they propose Safe Crowd Preference-based RL: using a VAE to encode crowdsourced preferences into latent-conditioned low-level skills, then training a high-level policy to compose these in skill space. This suppresses downstream costs to near-Oracle levels without explicit safety rewards or significant task return degradation.

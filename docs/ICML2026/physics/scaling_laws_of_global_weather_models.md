@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72b44e0896f5d2f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/scaling_laws_of_global_weather_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/scaling_laws_of_global_weather_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws of Global Weather Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.22962](https://arxiv.org/abs/2602.22962)  
 **Code**: https://github.com/spcl/scaling-laws-weather-model  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Weather Forecasting Models, Scaling Laws, Compute-Optimal, Width-First, ERA5
+**Keywords**: Weather Forecasting Models, Scaling Laws, Compute-Optimal, Width-First, ERA5  
+**Web**: [https://en.papernotes.org/ICML2026/physics/scaling_laws_of_global_weather_models/](https://en.papernotes.org/ICML2026/physics/scaling_laws_of_global_weather_models/)  
 
 ## TL;DR
 This paper presents the first cross-model scaling law analysis of five mainstream data-driven weather models (Aurora, AIFS, Pangu, GraphCast, SFNO) under a unified training/evaluation protocol. It finds that weather models favor "width over depth," compute budgets should prioritize more training data over larger models, and scaling behaviors vary significantly across meteorological variables—distinct patterns from NLP/Vision scaling laws.

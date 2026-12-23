@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c29e74eb589a06d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/advancing_multi-agent_traffic_simulation_via_r1-style_reinforcement_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/advancing_multi-agent_traffic_simulation_via_r1-style_reinforcement_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMART-R1: Advancing Multi-agent Traffic Simulation via R1-Style Reinforcement Fine-Tuning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23993](https://arxiv.org/abs/2509.23993)  
 **Code**: None  
 **Area**: Autonomous Driving / Reinforcement Learning  
-**Keywords**: Multi-agent traffic simulation, R1-style, Reinforcement Fine-Tuning, Next-token prediction, Policy optimization
+**Keywords**: Multi-agent traffic simulation, R1-style, Reinforcement Fine-Tuning, Next-token prediction, Policy optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/advancing_multi-agent_traffic_simulation_via_r1-style_reinforcement_fine-tuning/](https://en.papernotes.org/ICLR2026/autonomous_driving/advancing_multi-agent_traffic_simulation_via_r1-style_reinforcement_fine-tuning/)  
 
 ## TL;DR
 SMART-R1 introduces R1-style Reinforcement Fine-Tuning (RFT) to multi-agent traffic simulation for the first time, proposing the Metric-oriented Policy Optimization (MPO) algorithm and an "SFT-RFT-SFT" iterative training strategy. It achieved first place on the WOSAC 2025 leaderboard with a Realism Meta score of 0.7858.

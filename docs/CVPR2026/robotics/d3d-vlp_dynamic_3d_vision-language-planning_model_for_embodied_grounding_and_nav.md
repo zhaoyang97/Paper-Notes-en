@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6057eacafc6aa4ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/) for clean math rendering, diagrams, and cross-venue search.
+
 # D3D-VLP: Dynamic 3D Vision-Language-Planning Model for Embodied Grounding and Navigation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6057eacafc6aa4ee
 **Code**: https://github.com/MrZihan/D3D-VLP (Available)  
 **Area**: Embodied AI / 3D Vision / Vision-Language Navigation  
 **Keywords**: Embodied Navigation, 3D Vision-Language Model, 3D Chain-of-Thought, Dynamic Re-planning, Fragmented Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/](https://en.papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/)  
 
 ## TL;DR
 D3D-VLP reformulates "planning, 3D grounding, and navigation" into a unified internal autoregressive 3D Chain-of-Thought (3D CoT) within a 3D-VLM, complemented by a CoT memory feedback loop for dynamic re-planning. By utilizing a "Fragmented Supervision" strategy, the model jointly trains on 10 million samples with incomplete annotations (e.g., navigation-only labels), achieving new SOTA results on multiple embodied navigation and grounding benchmarks, including R2R-CE, REVERIE-CE, HM3D-OVON, and SG3D.

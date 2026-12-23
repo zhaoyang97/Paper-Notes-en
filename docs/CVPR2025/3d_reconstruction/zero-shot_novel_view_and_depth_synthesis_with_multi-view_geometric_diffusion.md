@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12e08fbd9606c2f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVGD: Zero-Shot Novel View and Depth Synthesis with Multi-View Geometric Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.18804](https://arxiv.org/abs/2501.18804)  
 **Code**: [Project Page](https://mvgd.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Depth Estimation, Diffusion Models, Multi-View Geometry, Multi-Task Learning
+**Keywords**: Novel View Synthesis, Depth Estimation, Diffusion Models, Multi-View Geometry, Multi-Task Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/](https://en.papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/)  
 
 ## TL;DR
 

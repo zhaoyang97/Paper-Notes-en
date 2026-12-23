@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 762094c7fc02d50e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/) for clean math rendering, diagrams, and cross-venue search.
+
 # Registration-Free Learnable Multi-View Capture of Faces in Dense Semantic Correspondence
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01450](https://arxiv.org/abs/2605.01450)  
 **Code**: https://filby89.github.io/mochi (Available)  
 **Area**: Human Understanding  
-**Keywords**: Multi-view face reconstruction, Dense semantic correspondence, FLAME, Registration-free training, Test-time optimization
+**Keywords**: Multi-view face reconstruction, Dense semantic correspondence, FLAME, Registration-free training, Test-time optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/](https://en.papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/)  
 
 ## TL;DR
 MOCHI is the first multi-view dense correspondence face reconstruction framework that does not require **pre-registered data** for training. By employing a "pseudo-linear inverse kinematics solver + differentiable pointmap/normal loss + dense landmarks trained on synthetic data" trio, it directly learns topology-consistent FLAME meshes from raw scans. Coupled with a lightweight test-time optimization (TTO), its reconstruction accuracy surpasses the very slow and labor-intensive traditional registration pipelines it aims to replace.

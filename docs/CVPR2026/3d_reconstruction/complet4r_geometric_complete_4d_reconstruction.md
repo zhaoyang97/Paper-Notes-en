@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf7d9fd3f998979f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/complet4r_geometric_complete_4d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/complet4r_geometric_complete_4d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complet4R: Geometric Complete 4D Reconstruction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bf7d9fd3f998979f
 **Code**: To be open-sourced (authors committed to release)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 4D Reconstruction, Dynamic Scenes, Geometric Completion, 3D Point Tracking, decoder-only transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/complet4r_geometric_complete_4d_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/complet4r_geometric_complete_4d_reconstruction/)  
 
 ## TL;DR
 Complet4R redefines "dynamic scene 4D reconstruction" as "aggregating observed geometry from all frames in a video into a complete geometry for each target timestamp (including parts occluded in that frame but visible in others)." This is implemented end-to-end using a decoder-only transformer with switchable target-timestamp aggregation tokens, achieving SOTA on a self-built 4D complete reconstruction benchmark and in 3D point tracking.

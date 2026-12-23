@@ -14,11 +14,15 @@ date: 2026-05-08
 content_hash: cbe263d0eec4d65e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/adaptive_feature-based_low_rank_plus_sparse_decomposition_for_subspace_clusterin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/adaptive_feature-based_low_rank_plus_sparse_decomposition_for_subspace_clusterin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Feature-based Low Rank Plus Sparse Decomposition for Subspace Clustering
 
 **Conference**: ACL 2025  
 **Area**: Others (Machine Learning/Representation Learning)  
-**Keywords**: Subspace Clustering, Low-Rank Decomposition, Sparse Decomposition, Adaptive Features, Matrix Decomposition
+**Keywords**: Subspace Clustering, Low-Rank Decomposition, Sparse Decomposition, Adaptive Features, Matrix Decomposition  
+**Web**: [https://en.papernotes.org/ACL2025/others/adaptive_feature-based_low_rank_plus_sparse_decomposition_for_subspace_clusterin/](https://en.papernotes.org/ACL2025/others/adaptive_feature-based_low_rank_plus_sparse_decomposition_for_subspace_clusterin/)  
 
 ## TL;DR
 This paper proposes an adaptive feature-driven low-rank plus sparse matrix decomposition method. By adaptively learning the weights of low-rank and sparse components in the feature space, it addresses the issues of noise robustness and insufficient feature discriminability in subspace clustering.

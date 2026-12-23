@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4047b89713375d19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Error Amplification in Fast Adversarial Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Mitigating_Error_Amplification_in_Fast_Adversarial_Training_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Fast Adversarial Training, Catastrophic Overfitting, Robustness-Accuracy Trade-off, Dynamic Perturbation Budget, Confidence-aware Adaptation
+**Keywords**: Fast Adversarial Training, Catastrophic Overfitting, Robustness-Accuracy Trade-off, Dynamic Perturbation Budget, Confidence-aware Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/](https://en.papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/)  
 
 ## TL;DR
 This paper identifies low-confidence/misclassified samples as the primary culprits behind catastrophic overfitting (CO) and the robustness-accuracy trade-off in Fast Adversarial Training (FAT). It proposes the Distribution-aware Dynamic Guidance (DDG) strategy, which dynamically allocates perturbation budgets based on sample confidence, adaptively adjusts supervision signals according to prediction status, and incorporates a weighted smoothing regularizer. DDG simultaneously mitigates CO and improves the robustness-accuracy trade-off across CIFAR-10/100 and Tiny-ImageNet.

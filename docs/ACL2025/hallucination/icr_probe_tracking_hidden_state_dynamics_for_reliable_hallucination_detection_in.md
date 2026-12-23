@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9640991b2328f830
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICR Probe: Tracking Hidden State Dynamics for Reliable Hallucination Detection in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.16488](https://arxiv.org/abs/2507.16488)  
 **Code**: [https://github.com/XavierZhang2002/ICR_Probe](https://github.com/XavierZhang2002/ICR_Probe)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, Hidden State Dynamics, Residual Stream, ICR Score, Lightweight Probe
+**Keywords**: Hallucination Detection, Hidden State Dynamics, Residual Stream, ICR Score, Lightweight Probe  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/](https://en.papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/)  
 
 ## TL;DR
 Proposes ICR Score (Information Contribution to Residual Stream) to quantify residual stream dynamics by measuring the consistency of the contributions of MHSA and FFN modules to hidden state updates. A lightweight ICR Probe with only 16K parameters is constructed, which consistently outperforms baselines in hallucination detection AUROC across 4 datasets × 3 LLMs.

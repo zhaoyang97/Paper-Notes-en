@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4febbd3813841b13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/global-aware_edge_prioritization_for_pose_graph_initialization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/global-aware_edge_prioritization_for_pose_graph_initialization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global-Aware Edge Prioritization for Pose Graph Initialization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21963](https://arxiv.org/abs/2602.21963)  
 **Code**: [GitHub](https://github.com/weitong8591/global_edge_prior)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Structure-from-Motion, Pose Graph Initialization, Graph Neural Networks, Minimum Spanning Tree, Edge Ranking
+**Keywords**: Structure-from-Motion, Pose Graph Initialization, Graph Neural Networks, Minimum Spanning Tree, Edge Ranking  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/global-aware_edge_prioritization_for_pose_graph_initialization/](https://en.papernotes.org/CVPR2026/localization_slam/global-aware_edge_prioritization_for_pose_graph_initialization/)  
 
 ## TL;DR
 

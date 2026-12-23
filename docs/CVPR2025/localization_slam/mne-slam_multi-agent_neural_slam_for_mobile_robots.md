@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: a5f9599e34e564bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/) for clean math rendering, diagrams, and cross-venue search.
+
 # MNE-SLAM: Multi-Agent Neural SLAM for Mobile Robots
 
 **Conference**: CVPR 2025  
 **Code**: [https://github.com/dtc111111/MNESLAM](https://github.com/dtc111111/MNESLAM)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Multi-agent SLAM, Neural implicit representation, Distributed mapping, Peer-to-peer communication, Loop closure, Submap fusion, INS dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/](https://en.papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/)  
 
 ## TL;DR
 This work proposes MNE-SLAM, the first fully distributed multi-agent collaborative neural SLAM framework where each agent independently executes neural mapping and tracking. Decentralized collaboration is achieved via peer-to-peer communication for hierarchical loop closure detection (intra-to-inter) and multi-submap fusion. It is validated on Replica, ScanNet, TUM RGB-D, and a self-collected INS dataset. Additionally, the first real-world indoor neural SLAM (INS) dataset covering both single- and multi-agent scenarios is released.

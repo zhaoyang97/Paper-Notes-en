@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 303ee63d7c06ce9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting MAE Pre-Training for 3D Medical Image Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.23132](https://arxiv.org/abs/2410.23132)  
 **Code**: Yes (public code and models mentioned in the paper)  
 **Area**: Medical Imaging  
-**Keywords**: Self-Supervised Learning, Masked Autoencoders, 3D Medical Segmentation, CNN Pre-training, nnU-Net
+**Keywords**: Self-Supervised Learning, Masked Autoencoders, 3D Medical Segmentation, CNN Pre-training, nnU-Net  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/](https://en.papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/)  
 
 ## TL;DR
 

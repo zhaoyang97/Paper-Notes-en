@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d20e7d2fb57c528
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/evolutionary_negative_module_pruning_for_better_lora_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/evolutionary_negative_module_pruning_for_better_lora_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolutionary Negative Module Pruning for Better LoRA Merging
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17753](https://arxiv.org/abs/2604.17753)  
 **Code**: [github](https://github.com/CaoAnda/ENMP-LoRAMerging)  
 **Area**: Model Merging / LoRA Fusion  
-**Keywords**: LoRA Merging, Negative Module Pruning, Evolutionary Search, Multi-task Deployment, CMA-ES
+**Keywords**: LoRA Merging, Negative Module Pruning, Evolutionary Search, Multi-task Deployment, CMA-ES  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/evolutionary_negative_module_pruning_for_better_lora_merging/](https://en.papernotes.org/ACL2026/model_compression/evolutionary_negative_module_pruning_for_better_lora_merging/)  
 
 ## TL;DR
 

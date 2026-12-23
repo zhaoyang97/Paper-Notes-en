@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: aba080b576ca02a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/are_any-to-any_models_more_consistent_across_modality_transfers_than_specialists/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/are_any-to-any_models_more_consistent_across_modality_transfers_than_specialists/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Any-to-Any Models More Consistent Across Modality Transfers Than Specialists?
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24211](https://arxiv.org/abs/2505.24211)  
 **Code**: [github](https://github.com/JiwanChung/ACON)  
 **Area**: Other  
-**Keywords**: any-to-any models, cross-modal consistency, cyclic consistency, equivariance, multimodal evaluation
+**Keywords**: any-to-any models, cross-modal consistency, cyclic consistency, equivariance, multimodal evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/others/are_any-to-any_models_more_consistent_across_modality_transfers_than_specialists/](https://en.papernotes.org/ACL2025/others/are_any-to-any_models_more_consistent_across_modality_transfers_than_specialists/)  
 
 ## TL;DR
 

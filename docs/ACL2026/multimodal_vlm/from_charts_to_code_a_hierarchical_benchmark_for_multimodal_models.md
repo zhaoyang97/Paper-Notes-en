@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57e1f2a160e08e8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/from_charts_to_code_a_hierarchical_benchmark_for_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/from_charts_to_code_a_hierarchical_benchmark_for_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Charts to Code: A Hierarchical Benchmark for Multimodal Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.17932](https://arxiv.org/abs/2510.17932)  
 **Code**: [GitHub](https://github.com/CSU-JPG/Chart2Code)  
 **Area**: Code Intelligence / Multimodal Understanding  
-**Keywords**: Chart generation, Code generation, Multimodal benchmark, Hierarchical evaluation, Visual fidelity
+**Keywords**: Chart generation, Code generation, Multimodal benchmark, Hierarchical evaluation, Visual fidelity  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/from_charts_to_code_a_hierarchical_benchmark_for_multimodal_models/](https://en.papernotes.org/ACL2026/multimodal_vlm/from_charts_to_code_a_hierarchical_benchmark_for_multimodal_models/)  
 
 ## TL;DR
 

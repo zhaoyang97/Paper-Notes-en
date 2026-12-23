@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de50dae06a7ff8d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/4real-video_learning_generalizable_photo-realistic_4d_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/4real-video_learning_generalizable_photo-realistic_4d_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4Real-Video: Learning Generalizable Photo-Realistic 4D Video Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04462](https://arxiv.org/abs/2412.04462)  
 **Code**: [https://snap-research.github.io/4Real-Video/](https://snap-research.github.io/4Real-Video/) (No standalone repository)  
 **Area**: Video Generation / 4D Generation  
-**Keywords**: 4D Video Generation, Two-Stream Architecture, Synchronizing Layers, Video Diffusion, Multi-View Consistency
+**Keywords**: 4D Video Generation, Two-Stream Architecture, Synchronizing Layers, Video Diffusion, Multi-View Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/4real-video_learning_generalizable_photo-realistic_4d_video_diffusion/](https://en.papernotes.org/CVPR2025/video_generation/4real-video_learning_generalizable_photo-realistic_4d_video_diffusion/)  
 
 ## TL;DR
 This work proposes 4Real-Video, a 4D video generation framework based on a two-stream architecture. By splitting video tokens into parallel time and view streams and introducing hard/soft synchronization layers to harmonize information between them, it generates high-quality $8 \times 8$ spatio-temporal video grids in approximately 1 minute, outperforming existing methods in visual quality and multi-view consistency.

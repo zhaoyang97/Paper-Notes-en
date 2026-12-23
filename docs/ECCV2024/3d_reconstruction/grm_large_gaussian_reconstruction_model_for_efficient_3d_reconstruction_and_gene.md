@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7004f87551f7b9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14621](https://arxiv.org/abs/2403.14621)  
 **Code**: [https://justimyhxu.github.io/projects/grm/](https://justimyhxu.github.io/projects/grm/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian, sparse-view reconstruction, 3D generation, Transformer, feed-forward reconstruction
+**Keywords**: 3D Gaussian, sparse-view reconstruction, 3D generation, Transformer, feed-forward reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/](https://en.papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3929296030a87915
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserving LLM Capabilities through Calibration Data Curation: From Analysis to Optimization
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 3929296030a87915
 **Authors**: Bowei He, Lihao Yin, Huiling Zhen, Shuqi Liu, Han Wu, Xiaokun Zhang, Mingxuan Yuan, Chen Ma (City University of Hong Kong, Huawei)
 **Code**: Publicly available  
 **Area**: Code Intelligence
-**Keywords**: LLM compression, calibration data, post-training quantization, post-training pruning, capability preservation, activation space
+**Keywords**: LLM compression, calibration data, post-training quantization, post-training pruning, capability preservation, activation space  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/](https://en.papernotes.org/NeurIPS2025/code_intelligence/preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/)  
 
 ## TL;DR
 

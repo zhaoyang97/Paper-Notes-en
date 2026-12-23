@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9519c71513ea559
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/gazeonce360_fisheye-based_360deg_multi-person_gaze_estimation_with_global-local_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/gazeonce360_fisheye-based_360deg_multi-person_gaze_estimation_with_global-local_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GazeOnce360: Fisheye-Based 360° Multi-Person Gaze Estimation with Global-Local Feature Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_GazeOnce360_Fisheye-Based_360deg_Multi-Person_Gaze_Estimation_with_Global-Local_Feature_Fusion_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://caizhuojiang.github.io/GazeOnce360/)  
 **Area**: Human Understanding / Gaze Estimation  
-**Keywords**: Multi-person gaze estimation, fisheye camera, rotational convolution, dual-resolution fusion, synthetic dataset
+**Keywords**: Multi-person gaze estimation, fisheye camera, rotational convolution, dual-resolution fusion, synthetic dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/gazeonce360_fisheye-based_360deg_multi-person_gaze_estimation_with_global-local_/](https://en.papernotes.org/CVPR2026/human_understanding/gazeonce360_fisheye-based_360deg_multi-person_gaze_estimation_with_global-local_/)  
 
 ## TL;DR
 Using a single upward-facing desktop fisheye camera to capture a 360° scene, GazeOnce360 employs rotational convolutions, eye keypoint supervision, and global-local dual-resolution cross-attention to simultaneously detect and regress 3D gaze directions for multiple people in an end-to-end manner. On the self-built synthetic dataset MPSGaze360, it reduces gaze error from 18.96° (multi-stage pipeline) to 10.39° while achieving a ~4x speedup.

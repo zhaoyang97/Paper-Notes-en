@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ebc57e579e9db857
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse CLIP: Co-optimizing Interpretability and Performance in Contrastive Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DjefrO8TJr](https://openreview.net/forum?id=DjefrO8TJr)  
 **Code**: None  
 **Area**: Multimodal VLM / Interpretability / Contrastive Learning  
-**Keywords**: CLIP, Sparse Representation, Interpretability, Multimodal, Visual steering
+**Keywords**: CLIP, Sparse Representation, Interpretability, Multimodal, Visual steering  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/](https://en.papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/)  
 
 ## TL;DR
 This paper integrates "sparsity" directly into CLIP's contrastive pre-training (adding ReLU non-negative constraints to the final projection layer + significant dimensional expansion). This trains sparse CLIP representations that are interpretable, maintain accuracy, and naturally preserve cross-modal capabilities, thereby overthowing the common assumption that "interpretability must sacrifice precision."

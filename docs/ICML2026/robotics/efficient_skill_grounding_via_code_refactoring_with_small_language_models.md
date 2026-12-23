@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8310e425cc219c9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Skill Grounding via Code Refactoring with Small Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07999](https://arxiv.org/abs/2606.07999)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI / Code-as-Policies  
-**Keywords**: Skill Grounding, Code Refactoring, Small Language Models, Embodied Control, Ontological Reasoning
+**Keywords**: Skill Grounding, Code Refactoring, Small Language Models, Embodied Control, Ontological Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/](https://en.papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/)  
 
 ## TL;DR
 RECENT enables robots to adapt to different morphologies (different arms or grippers) or dynamic environments without using Large Language Models (LLMs) to rewrite skill code from scratch. Instead, it decouples "semantic intent" from "execution binding" in executable code. A 7B Small Language Model (sLM) performs local refactoring via Fill-in-the-Middle (FIM) only on the execution binding lines—addressing morphological differences through ontological reasoning before deployment and environmental differences via in-situ patches during runtime. This achieves success rates close to GPT-5.2-Codex using only edge-side small models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7732bcbc15eadcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRM: Single Image to 3D Textured Mesh with Convolutional Reconstruction Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.05034](https://arxiv.org/abs/2403.05034)  
 **Code**: Yes ([https://github.com/thu-ml/CRM](https://github.com/thu-ml/CRM))  
 **Area**: 3D Generation & Editing  
-**Keywords**: Single-image 3D generation, Convolutional reconstruction, Triplane, FlexiCubes, Multi-view diffusion
+**Keywords**: Single-image 3D generation, Convolutional reconstruction, Triplane, FlexiCubes, Multi-view diffusion  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/](https://en.papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/)  
 
 ## TL;DR
 

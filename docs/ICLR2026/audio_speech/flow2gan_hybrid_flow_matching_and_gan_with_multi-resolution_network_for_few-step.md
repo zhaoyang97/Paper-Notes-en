@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: baf74baeabaecae3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow2GAN: Hybrid Flow Matching and GAN with Multi-Resolution Network for Few-step High-Fidelity Audio Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.23278](https://arxiv.org/abs/2512.23278)  
 **Code**: [GitHub](https://github.com/k2-fsa/Flow2GAN)  
 **Area**: Diffusion Models/Audio Generation  
-**Keywords**: Flow Matching, GAN, Audio Generation, Multi-resolution, Few-step Inference
+**Keywords**: Flow Matching, GAN, Audio Generation, Multi-resolution, Few-step Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/](https://en.papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/)  
 
 ## TL;DR
 The paper proposes Flow2GAN, a two-stage training framework. It first utilizes improved Flow Matching to learn generative capabilities, then applies GAN fine-tuning to achieve few-step (1/2/4 steps) high-fidelity audio generation, incorporating a multi-resolution network architecture to process Fourier coefficients at different time-frequency resolutions.

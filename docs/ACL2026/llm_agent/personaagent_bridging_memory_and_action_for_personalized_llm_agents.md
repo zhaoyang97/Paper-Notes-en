@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c10a930d819796c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/personaagent_bridging_memory_and_action_for_personalized_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/personaagent_bridging_memory_and_action_for_personalized_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersonaAgent: Bridging Memory and Action for Personalized LLM Agents
 
 **Conference**: ACL2026  
 **arXiv**: [2506.06254](https://arxiv.org/abs/2506.06254)  
 **Code**: The paper has not explicitly released the code  
 **Area**: LLM Agent / Personalized Agents  
-**Keywords**: Personalized Agent, Long-term Memory, Persona Prompt, Test-time Alignment, LaMP
+**Keywords**: Personalized Agent, Long-term Memory, Persona Prompt, Test-time Alignment, LaMP  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/personaagent_bridging_memory_and_action_for_personalized_llm_agents/](https://en.papernotes.org/ACL2026/llm_agent/personaagent_bridging_memory_and_action_for_personalized_llm_agents/)  
 
 ## TL;DR
 PersonaAgent connects user history with tool-based actions through "personalized memory + personalized actions + test-time optimizable persona prompts," significantly outperforming baselines such as RAG, PAG, ReAct, and MemBank on multiple LaMP personalized decision-making tasks.

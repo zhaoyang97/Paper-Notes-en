@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 65c083aaa2a1834d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/) for clean math rendering, diagrams, and cross-venue search.
+
 # VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bousselham_VOLD_Reasoning_Transfer_from_LLMs_to_Vision-Language_Models_via_On-Policy_CVPR_2026_paper.html)  
 **Area**: Multimodal VLM  
-**Keywords**: Reasoning Transfer, On-policy Distillation, GRPO, Text-only Training, VLM Reasoning
+**Keywords**: Reasoning Transfer, On-policy Distillation, GRPO, Text-only Training, VLM Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/](https://en.papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/)  
 
 ## TL;DR
 VOLD utilizes a text-only teacher LLM (Qwen3-8B) to train the reasoning capabilities of a vision-language student model (Qwen2.5-VL-3B). It first performs distribution alignment via SFT using teacher-generated reasoning trajectories, then integrates GRPO reinforcement learning with "on-policy distillation" (reverse KL) for joint optimization on the same rollouts. **Without using any vision-language reasoning data during the entire process**, VOLD outperforms methods trained directly on multimodal data across four visual reasoning benchmarks: MMMU-Pro, MathVision, and LogicVista.

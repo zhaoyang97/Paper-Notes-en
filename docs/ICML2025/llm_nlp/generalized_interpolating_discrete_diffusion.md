@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 56f28f58e6c85fcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/generalized_interpolating_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/generalized_interpolating_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Interpolating Discrete Diffusion
 
 **Conference**: ICML2025  
 **arXiv**: [2503.04482](https://arxiv.org/abs/2503.04482)  
 **Code**: [dvruette/gidd](https://github.com/dvruette/gidd/)  
 **Area**: Discrete Diffusion Models / Language Modeling  
-**Keywords**: Discrete Diffusion, Masked Diffusion, Uniform Noise, Self-Correction, ELBO, Language Models
+**Keywords**: Discrete Diffusion, Masked Diffusion, Uniform Noise, Self-Correction, ELBO, Language Models  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/generalized_interpolating_discrete_diffusion/](https://en.papernotes.org/ICML2025/llm_nlp/generalized_interpolating_discrete_diffusion/)  
 
 ## TL;DR
 

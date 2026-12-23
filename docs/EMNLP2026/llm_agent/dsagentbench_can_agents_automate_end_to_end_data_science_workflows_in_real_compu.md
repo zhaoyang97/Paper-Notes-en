@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: fa074670efd81dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSAgentBench: Can Agents Automate End-to-End Data-Science Workflows in Real Computer Environments?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.107/)  
 **Code**: [https://github.com/vis-nlp/DSAgentBench](https://github.com/vis-nlp/DSAgentBench)  
 **Area**: LLM Agent  
-**Keywords**: data science agents, computer-use agents, real operating system, end-to-end workflows, deterministic evaluation
+**Keywords**: data science agents, computer-use agents, real operating system, end-to-end workflows, deterministic evaluation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/](https://en.papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/)  
 
 ## TL;DR
 DSAgentBench introduces the first benchmark to evaluate autonomous agents executing end-to-end data-science workflows inside real operating system environments across 275 multi-stage tasks, demonstrating that open-source models score below 1% and the strongest closed-source model achieves only 56.70% task success.

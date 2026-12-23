@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6e3fc496272a109f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/grace_a_granular_benchmark_for_evaluating_model_calibration_against_human_calibr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/grace_a_granular_benchmark_for_evaluating_model_calibration_against_human_calibr/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRACE: A Granular Benchmark for Evaluating Model Calibration Against Human Calibration
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19684](https://arxiv.org/abs/2502.19684)  
 **Code**: [GitHub](https://github.com/yysung/advcalibration)  
 **Area**: LLM Evaluation  
-**Keywords**: Model Calibration, Human Calibration, Incremental QA, Adversarial Benchmark, Confidence Assessment, CalScore
+**Keywords**: Model Calibration, Human Calibration, Incremental QA, Adversarial Benchmark, Confidence Assessment, CalScore  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/grace_a_granular_benchmark_for_evaluating_model_calibration_against_human_calibr/](https://en.papernotes.org/ACL2025/llm_evaluation/grace_a_granular_benchmark_for_evaluating_model_calibration_against_human_calibr/)  
 
 ## TL;DR
 

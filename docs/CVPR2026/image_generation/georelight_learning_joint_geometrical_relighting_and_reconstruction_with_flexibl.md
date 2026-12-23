@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 998c27468db6c932
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoRelight: Learning Joint Geometrical Relighting and Reconstruction with Flexible Multi-Modal Diffusion Transformers
 
 **Conference**: CVPR2026  
 **arXiv**: [2604.20715](https://arxiv.org/abs/2604.20715)  
 **Code**: Project Page https://yuxuan-xue.com/georelight  
 **Area**: Image Generation / Relighting / Multi-modal Diffusion / Single-image 3D Reconstruction  
-**Keywords**: Portrait Relighting, Multi-modal DiT, Joint Geometric Reconstruction, iNOD depth representation, Mixed data training
+**Keywords**: Portrait Relighting, Multi-modal DiT, Joint Geometric Reconstruction, iNOD depth representation, Mixed data training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/](https://en.papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/)  
 
 ## TL;DR
 GeoRelight integrates "portrait relighting" and "3D geometric reconstruction" into a single multi-modal Diffusion Transformer for **joint denoising**. By utilizing iNOD—a VAE-friendly, distortion-free depth representation that enables 3D geometry to enter the latent space—and a mixed training strategy combining synthetic and auto-labeled real data to bridge the sim-to-real gap, the model produces photorealistic relighting, intrinsic albedo, surface normals, and high-fidelity 3D shapes from a single image. It outperforms specialized SOTA methods across relighting, geometry, and intrinsic estimation tasks.

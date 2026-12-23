@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 419c2963a452d73a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoGPS: Automated Geometry Problem Solving via Multimodal Formalization and Deductive Reasoning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PVtZnUh04m](https://openreview.net/forum?id=PVtZnUh04m)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Geometry Reasoning / Neuro-Symbolic  
-**Keywords**: Geometry Problem Solving, Multimodal Formalization, Deductive Symbolic Reasoning, Hypergraph Expansion, Neuro-Symbolic Synergy
+**Keywords**: Geometry Problem Solving, Multimodal Formalization, Deductive Symbolic Reasoning, Hypergraph Expansion, Neuro-Symbolic Synergy  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/](https://en.papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/)  
 
 ## TL;DR
 AutoGPS utilizes a neuro-symbolic synergistic framework consisting of a "Multimodal Problem Formalizer (MPF) + Deductive Symbolic Reasoner (DSR)." It first translates plane geometry problems into formal language and then performs rigorous deduction via hypergraph expansion. This process yields both a correct answer and a traceable step-by-step solution, achieving SOTA on Geometry3K / PGPS9K and improving human-evaluated logical accuracy from ~71% to 99%.

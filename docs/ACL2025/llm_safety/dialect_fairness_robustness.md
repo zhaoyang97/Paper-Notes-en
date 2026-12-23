@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87733afdd60b872e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReDial: Assessing Dialect Fairness and Robustness of Large Language Models in Reasoning Tasks
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.11005](https://arxiv.org/abs/2410.11005)  
 **Code**: Available  
 **Area**: AI Safety / Fairness  
-**Keywords**: dialect fairness, AAVE, reasoning robustness, LLM bias, benchmark
+**Keywords**: dialect fairness, AAVE, reasoning robustness, LLM bias, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/](https://en.papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/)  
 
 ## TL;DR
 This paper constructs ReDial (1,216 pairs), the first high-quality human-annotated parallel reasoning benchmark for Standard English and African American Vernacular English (AAVE), to systematically evaluate the fairness and robustness of LLMs under dialect inputs. It reveals that almost all mainstream models suffer a significant performance drop of over 10% on AAVE queries.

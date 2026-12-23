@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b8f25c19f7bf117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # iVGR: Internalizing Visually Grounded Reasoning for MLLMs with Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31096](https://arxiv.org/abs/2605.31096)  
 **Code**: https://visual-ai.github.io/ivgr/ (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Reasoning, CoT, Reinforcement Learning, GRPO, Consistency Reward
+**Keywords**: Visual Reasoning, CoT, Reinforcement Learning, GRPO, Consistency Reward  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/](https://en.papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/)  
 
 ## TL;DR
 Addressing the counter-intuitive phenomenon where "explicit visual grounding actually hinders CoT reasoning," the authors propose iVGR—a dual-stream GRPO training framework. It allows textual CoT and grounded CoT (with boxes) to rollout simultaneously. Using a consistency reward, the visual localization capabilities of high-quality grounded trajectories are "internalized" into pure textual CoT, enabling the model to reap the benefits of grounded reasoning without outputting coordinates during inference.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5a7fb8b60c0536b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/watermarking_autoregressive_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/watermarking_autoregressive_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watermarking Autoregressive Image Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.16349](https://arxiv.org/abs/2506.16349)  
 **Code**: [https://github.com/facebookresearch/wmar](https://github.com/facebookresearch/wmar)  
 **Area**: Image Generation / AI Watermarking
-**Keywords**: Autoregressive image generation, watermarking, reverse cycle consistency, token-level watermarking, LLM watermark adaptation
+**Keywords**: Autoregressive image generation, watermarking, reverse cycle consistency, token-level watermarking, LLM watermark adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/watermarking_autoregressive_image_generation/](https://en.papernotes.org/NeurIPS2025/llm_safety/watermarking_autoregressive_image_generation/)  
 
 ## TL;DR
 

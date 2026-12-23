@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ec1977d613a8adc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChemEval: A Multi-level and Fine-grained Chemical Capability Evaluation for Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JrqjSkEPrX](https://openreview.net/forum?id=JrqjSkEPrX)  
 **Code**: https://github.com/USTC-StarTeam/ChemEval  
 **Area**: LLM Evaluation / AI for Chemistry / Multimodal  
-**Keywords**: Chemistry Evaluation, Hierarchical Benchmark, Domain LLM, Multimodal Chemistry, Fine-grained Diagnosis
+**Keywords**: Chemistry Evaluation, Hierarchical Benchmark, Domain LLM, Multimodal Chemistry, Fine-grained Diagnosis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/](https://en.papernotes.org/ICLR2026/llm_evaluation/chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/)  
 
 ## TL;DR
 ChemEval decomposes LLM chemical capabilities into a four-level hierarchy (Concept → Literature → Molecule → Reasoning), spanning 13 dimensions and 62 tasks (including text and multimodal). Using 3,160 expert-curated questions for fine-grained diagnosis, it reveals that general-purpose models excel at literature comprehension but struggle with deep chemical reasoning, while chemical-specific models understand terminology but almost entirely lose instruction-following capabilities.

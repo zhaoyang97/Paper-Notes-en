@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41b04b7c9d02db83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Harmonic Structure of Information Contours
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03902](https://arxiv.org/abs/2506.03902)  
 **Code**: [GitHub](https://github.com/rycolab/harmonic-surprisal)  
 **Area**: Computational Linguistics / Information Theory  
-**Keywords**: uniform information density, surprisal, harmonic regression, discourse structure, periodicity, time scaling
+**Keywords**: uniform information density, surprisal, harmonic regression, discourse structure, periodicity, time scaling  
+**Web**: [https://en.papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/](https://en.papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/)  
 
 ## TL;DR
 Proposes the Harmonic Surprisal (HS) hypothesis—that surprisal curves in text fluctuate periodically and align with discourse structures (EDUs/sentences/paragraphs). Tested via harmonic regression with time scaling, consistent periodic patterns are found across 6 languages, refining the classical Uniform Information Density hypothesis.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 196e51fe74af2c87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cost-Free Neutrality for the River Method
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.14409](https://arxiv.org/abs/2512.14409)  
 **Code**: None  
 **Area**: Other (Computational Social Choice / Voting Theory)
-**Keywords**: River voting method, parallel universes tiebreaking, neutrality, polynomial-time algorithm, social choice function
+**Keywords**: River voting method, parallel universes tiebreaking, neutrality, polynomial-time algorithm, social choice function  
+**Web**: [https://en.papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/](https://en.papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/)  
 
 ## TL;DR
 

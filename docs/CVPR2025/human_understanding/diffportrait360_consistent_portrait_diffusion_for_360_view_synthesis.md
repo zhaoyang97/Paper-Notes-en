@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01866d1832a983c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffPortrait360: Consistent Portrait Diffusion for 360° View Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15667](https://arxiv.org/abs/2503.15667)  
 **Code**: [https://freedomgu.github.io/DiffPortrait360](https://freedomgu.github.io/DiffPortrait360)  
 **Area**: Human Understanding  
-**Keywords**: 360-degree Head Generation, Diffusion Models, Novel View Synthesis, Portrait Reconstruction, Style Generalization
+**Keywords**: 360-degree Head Generation, Diffusion Models, Novel View Synthesis, Portrait Reconstruction, Style Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/](https://en.papernotes.org/CVPR2025/human_understanding/diffportrait360_consistent_portrait_diffusion_for_360_view_synthesis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4d5d532cc4182a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/redirection_for_erasing_memory_rem_towards_a_universal_unlearning_method_for_cor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/redirection_for_erasing_memory_rem_towards_a_universal_unlearning_method_for_cor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Redirection for Erasing Memory (REM): Towards a Universal Unlearning Method for Corrupted Data
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.17730](https://arxiv.org/abs/2505.17730)  
 **Code**: [GitHub](https://github.com/google-deepmind/rem)  
 **Area**: LLM Security  
-**Keywords**: Machine Unlearning, Data Healing, Poisoning Defense, Classifier Robustness, Memorization
+**Keywords**: Machine Unlearning, Data Healing, Poisoning Defense, Classifier Robustness, Memorization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/redirection_for_erasing_memory_rem_towards_a_universal_unlearning_method_for_cor/](https://en.papernotes.org/ICLR2026/llm_safety/redirection_for_erasing_memory_rem_towards_a_universal_unlearning_method_for_cor/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f093721596d9e4aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/metamind_modeling_human_social_thoughts_with_metacognitive_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/metamind_modeling_human_social_thoughts_with_metacognitive_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaMind: Modeling Human Social Thoughts with Metacognitive Multi-Agent Systems
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18943](https://arxiv.org/abs/2505.18943)  
 **Code**: [GitHub](https://github.com/XMZhangAI/MetaMind)  
 **Area**: LLM Agent  
-**Keywords**: Theory of Mind, Multi-Agent Systems, Metacognition, Social Reasoning, LLM
+**Keywords**: Theory of Mind, Multi-Agent Systems, Metacognition, Social Reasoning, LLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/metamind_modeling_human_social_thoughts_with_metacognitive_multi-agent_systems/](https://en.papernotes.org/NeurIPS2025/llm_agent/metamind_modeling_human_social_thoughts_with_metacognitive_multi-agent_systems/)  
 
 ## TL;DR
 

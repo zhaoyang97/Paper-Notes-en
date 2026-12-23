@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4f6e86fd921b76c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/synapticrag_enhancing_temporal_memory_retrieval_in_large_language_models_through/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/synapticrag_enhancing_temporal_memory_retrieval_in_large_language_models_through/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynapticRAG: Enhancing Temporal Memory Retrieval in Large Language Models through Synaptic Mechanisms
 
 **Conference**: ACL2025  
 **arXiv**: [2410.13553](https://arxiv.org/abs/2410.13553)  
 **Code**: [tamoharu/SynapticRAG-Benchmark](https://github.com/tamoharu/SynapticRAG-Benchmark)  
 **Area**: LLM/NLP  
-**Keywords**: Memory Retrieval, Temporal Association, Synaptic Mechanism, Conversational Systems, RAG
+**Keywords**: Memory Retrieval, Temporal Association, Synaptic Mechanism, Conversational Systems, RAG  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/synapticrag_enhancing_temporal_memory_retrieval_in_large_language_models_through/](https://en.papernotes.org/ACL2025/llm_nlp/synapticrag_enhancing_temporal_memory_retrieval_in_large_language_models_through/)  
 
 ## TL;DR
 

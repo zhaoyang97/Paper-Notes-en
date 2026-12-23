@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 143e7acc54b222a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Ensemble for Sequential Decision-Making
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 143e7acc54b222a4
 **Code**: Not released  
 **Area**: Reinforcement Learning / Sequential Decision-Making  
 **Keywords**: Bayesian Ensemble, Thompson Sampling, Contextual Bandit, DQN, Uncertainty Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/)  
 
 ## TL;DR
 This paper proposes Bayesian Ensemble, which models the choice of "which ensemble member to select" as an inner bandit with Bayesian updates. By dynamically adjusting the sampling distribution of ensemble members using reward feedback in contextual bandits and DQN, the method significantly reduces regret and enhances cumulative returns in MiniGrid reinforcement learning tasks with negligible overhead compared to standard ensemble+ methods.

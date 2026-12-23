@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfc060e7153b4f7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/cue3d_quantifying_the_role_of_image_cues_in_single-image_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/cue3d_quantifying_the_role_of_image_cues_in_single-image_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cue3D: Quantifying the Role of Image Cues in Single-Image 3D Generation
 
 **Conference**: NeurIPS 2025 Highlight  
 **arXiv**: [2511.22121](https://arxiv.org/abs/2511.22121)  
 **Code**: [Available](https://ryanxli.github.io/cue3d)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Single-image 3D generation, visual cues, interpretability, illumination, texture
+**Keywords**: Single-image 3D generation, visual cues, interpretability, illumination, texture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/cue3d_quantifying_the_role_of_image_cues_in_single-image_3d_generation/](https://en.papernotes.org/NeurIPS2025/3d_generation/cue3d_quantifying_the_role_of_image_cues_in_single-image_3d_generation/)  
 
 ## TL;DR
 

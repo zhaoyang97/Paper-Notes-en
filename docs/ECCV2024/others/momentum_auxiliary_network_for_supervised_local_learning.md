@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fd516854a9fc87b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Momentum Auxiliary Network for Supervised Local Learning
 
 **Conference**: ECCV 2024 (Oral)  
 **arXiv**: [2407.05623](https://arxiv.org/abs/2407.05623)  
 **Code**: [https://github.com/JunhaoSu0/MAN](https://github.com/JunhaoSu0/MAN)  
 **Area**: Other / Deep Learning Training Strategies  
-**Keywords**: Local Learning, Momentum Auxiliary Network, Exponential Moving Average, Gradient Isolation, GPU Memory Optimization
+**Keywords**: Local Learning, Momentum Auxiliary Network, Exponential Moving Average, Gradient Isolation, GPU Memory Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/](https://en.papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)  
 
 ## TL;DR
 

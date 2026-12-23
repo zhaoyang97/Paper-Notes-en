@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d16cf1a04106bf7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rainbow Padding: Mitigating Early Termination in Instruction-Tuned Diffusion LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cznTlh7Msz](https://openreview.net/forum?id=cznTlh7Msz)  
 **Code**: https://ai-isl.github.io/rainbow-padding  
 **Area**: LLM (Other)  
-**Keywords**: Diffusion LLM, early termination, eos padding, cyclic padding, instruction-tuning
+**Keywords**: Diffusion LLM, early termination, eos padding, cyclic padding, instruction-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/](https://en.papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/)  
 
 ## TL;DR
 This paper identifies a persistent " `<eos>` overflow" early termination issue in instruction-tuned diffusion language models—where longer allocated generation lengths lead to shorter or even collapsed answers (sequences of `<eos>`). The root cause is that `<eos>` serves as both a terminator and a padding token. The authors propose Rainbow Padding: retaining a single `<eos>` for actual termination while filling remaining positions with a deterministic cycle of $K$ distinct padding tokens. Using only 7 tokens and single-epoch LoRA, it restores length robustness, improving LLaDA's accuracy on MATH from 0.6% to 32.6%.

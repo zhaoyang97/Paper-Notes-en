@@ -13,12 +13,16 @@ tags:
   - "agentic post-training"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/boldsymbolf_opd_stabilizing_long_horizon_on_policy_distillation_with_freshness_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/boldsymbolf_opd_stabilizing_long_horizon_on_policy_distillation_with_freshness_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # f-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Importance Weights
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.17862](https://arxiv.org/abs/2605.17862)  
 **Area**: Model Compression  
-**Keywords**: on-policy distillation, asynchronous training, freshness-aware control, policy drift, agentic post-training
+**Keywords**: on-policy distillation, asynchronous training, freshness-aware control, policy drift, agentic post-training  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/boldsymbolf_opd_stabilizing_long_horizon_on_policy_distillation_with_freshness_a/](https://en.papernotes.org/NeurIPS2026/model_compression/boldsymbolf_opd_stabilizing_long_horizon_on_policy_distillation_with_freshness_a/)  
 
 ## TL;DR
 Addressing the severe training collapse caused by stale buffer samples in asynchronous long-horizon on-policy distillation (OPD) of LLMs, this paper decomposes the asynchronous objective discrepancy into student rollout drift and teacher supervision drift, and proposes $f$-OPD with freshness-aware sample weighting, rollout-anchored regularization, and adaptive buffer refreshing to approach synchronous accuracy while retaining asynchronous throughput gains.

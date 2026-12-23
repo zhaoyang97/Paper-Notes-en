@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a9c8d1f74fcf9067
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/zoo-prune_training-free_token_pruning_via_zeroth-order_gradient_estimation_in_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/zoo-prune_training-free_token_pruning_via_zeroth-order_gradient_estimation_in_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZOO-Prune: Training-Free Token Pruning via Zeroth-Order Gradient Estimation in Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a9c8d1f74fcf9067
 **Code**: https://aim-skku.github.io/ZOO-Prune  
 **Area**: Multimodal VLM / Model Compression  
 **Keywords**: Visual token pruning, Zeroth-order gradient estimation, Training-free, VLM inference acceleration, Sensitivity  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/zoo-prune_training-free_token_pruning_via_zeroth-order_gradient_estimation_in_vi/](https://en.papernotes.org/CVPR2026/vlm_efficiency/zoo-prune_training-free_token_pruning_via_zeroth-order_gradient_estimation_in_vi/)  
 
 ## TL;DR
 ZOO-Prune utilizes "zeroth-order gradient estimation" on a lightweight projection layer to measure the "sensitivity" of each visual token. By multiplying sensitivity with feature diversity into a hybrid score for greedy selection, it achieves completely training-free pruning of up to 94.4% of visual tokens, reaching a 2.30× end-to-end inference speedup with negligible accuracy loss.

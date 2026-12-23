@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72eeac619da56100
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/mixed_monotonicity_reachability_analysis_of_neural_ode_a_trade-off_between_tight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/mixed_monotonicity_reachability_analysis_of_neural_ode_a_trade-off_between_tight/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixed Monotonicity Reachability Analysis of Neural ODE: A Trade-Off Between Tightness and Efficiency
 
 **Conference**: NeurIPS 2025 (NeurReps 2025 Workshop, co-located with NeurIPS 2025)
 **arXiv**: [2510.17859](https://arxiv.org/abs/2510.17859)  
 **Code**: Available (TIRA tool)  
 **Area**: Formal Verification / Safety-Critical Systems
-**Keywords**: Neural ODE, Reachability Analysis, Mixed Monotonicity, Interval Propagation, Formal Verification
+**Keywords**: Neural ODE, Reachability Analysis, Mixed Monotonicity, Interval Propagation, Formal Verification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/mixed_monotonicity_reachability_analysis_of_neural_ode_a_trade-off_between_tight/](https://en.papernotes.org/NeurIPS2025/model_compression/mixed_monotonicity_reachability_analysis_of_neural_ode_a_trade-off_between_tight/)  
 
 ## TL;DR
 

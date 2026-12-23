@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8d39af8ca5e2fea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/reparameterized_llm_training_via_orthogonal_equivalence_transformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/reparameterized_llm_training_via_orthogonal_equivalence_transformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reparameterized LLM Training via Orthogonal Equivalence Transformation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08001](https://arxiv.org/abs/2506.08001)  
 **Code**: [spherelab.ai/poet](https://spherelab.ai/poet)  
 **Area**: LLM/NLP
-**Keywords**: reparameterized training, orthogonal transformation, spectrum preservation, LLM pretraining, efficient training
+**Keywords**: reparameterized training, orthogonal transformation, spectrum preservation, LLM pretraining, efficient training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/reparameterized_llm_training_via_orthogonal_equivalence_transformation/](https://en.papernotes.org/NeurIPS2025/llm_nlp/reparameterized_llm_training_via_orthogonal_equivalence_transformation/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: d8bce33489bc3f2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free Draft-and-Verification: Toward Lossless Parallel Decoding for Diffusion Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.00294](https://arxiv.org/abs/2510.00294)  
 **Area**: Code Intelligence  
 **Keywords**: Diffusion Large Language Models, Parallel Decoding, Speculative Decoding, Lossless Acceleration, Block Diffusion  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/](https://en.papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/)  
 
 ## TL;DR
 Addressing the trade-off between slow one-token-per-step static decoding and quality-degrading parallel decoding in Diffusion Large Language Models (DLLMs), FreeDave introduces a training-free and model-free self-verifying parallel decoding algorithm that provably reproduces the exact static decoding trajectory with minimal forward passes, accelerating inference by up to 2.83× across math and code tasks without accuracy loss.

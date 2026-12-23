@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 069f7c35a12ccdf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/persistent_homology_of_topic_networks_for_the_prediction_of_reader_curiosity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/persistent_homology_of_topic_networks_for_the_prediction_of_reader_curiosity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persistent Homology of Topic Networks for the Prediction of Reader Curiosity
+
+**Web**: [https://en.papernotes.org/ACL2025/others/persistent_homology_of_topic_networks_for_the_prediction_of_reader_curiosity/](https://en.papernotes.org/ACL2025/others/persistent_homology_of_topic_networks_for_the_prediction_of_reader_curiosity/)  
 
 | Info | Content |
 |------|------|

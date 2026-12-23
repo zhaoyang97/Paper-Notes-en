@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20453f72a460dbe0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/codestruct_code_agents_over_structured_action_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/codestruct_code_agents_over_structured_action_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeStruct: Code Agents over Structured Action Spaces
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05407](https://arxiv.org/abs/2604.05407)  
 **Code**: [https://github.com/amazon-science/CodeStruct](https://github.com/amazon-science/CodeStruct)  
 **Area**: LLM Agent / Code Intelligence  
-**Keywords**: Code Agent, AST structured operations, Code editing, SWE-Bench, Action space
+**Keywords**: Code Agent, AST structured operations, Code editing, SWE-Bench, Action space  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/codestruct_code_agents_over_structured_action_spaces/](https://en.papernotes.org/ACL2026/llm_agent/codestruct_code_agents_over_structured_action_spaces/)  
 
 ## TL;DR
 This paper proposes the CodeStruct framework, which redefines code repositories as AST-based structured action spaces. It enables LLM code agents to perform read and edit operations through named program entities (rather than text snippets), achieving a $1.2-5.0\%$ accuracy improvement on SWE-Bench Verified while reducing token consumption by $12-38\%$.

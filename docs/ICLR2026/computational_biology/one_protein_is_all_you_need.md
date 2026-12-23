@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7bf662f4bfab5ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Protein Is All You Need
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5zAde2jch7](https://openreview.net/forum?id=5zAde2jch7)  
 **Code**: https://github.com/anton-bushuiev/ProteinTTT  
 **Area**: Computational Biology / Protein Language Models / Test-Time Training  
-**Keywords**: Protein Language Models, Test-Time Training, Self-supervised Customization, Structure Prediction, Perplexity Minimization
+**Keywords**: Protein Language Models, Test-Time Training, Self-supervised Customization, Structure Prediction, Perplexity Minimization  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/](https://en.papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/)  
 
 ## TL;DR
 This paper proposes ProteinTTT, which applies Test-Time Training (TTT) to protein language models. Given a target protein sequence, the backbone network undergoes several dozen steps of self-supervised fine-tuning using a masked language modeling objective on that single sequence before inference. This process reduces the model's perplexity and improves representations, thereby enhancing structure, fitness, and functional predictions—without modifying any downstream task heads—and achieving new SOTA results on ProteinGym.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b4ca9c0badc57e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/robust_and_minimally_invasive_watermarking_for_eaas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/robust_and_minimally_invasive_watermarking_for_eaas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust and Minimally Invasive Watermarking for EaaS
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 3b4ca9c0badc57e3
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Embedded Watermarking, EaaS Copyright Protection, Model Extraction Attacks, Robust Watermarking, Embedding-as-a-Service  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/robust_and_minimally_invasive_watermarking_for_eaas/](https://en.papernotes.org/ACL2025/llm_safety/robust_and_minimally_invasive_watermarking_for_eaas/)  
 
 ## TL;DR
 

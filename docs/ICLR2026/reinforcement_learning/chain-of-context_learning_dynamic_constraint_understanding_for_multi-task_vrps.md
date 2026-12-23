@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b72163c0662cf393
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Context Learning: Dynamic Constraint Understanding for Multi-Task VRPs
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.01667](https://arxiv.org/abs/2603.01667)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning  
-**Keywords**: vehicle routing problem, multi-task learning, reinforcement-learning, constraint-aware decoding, neural combinatorial optimization
+**Keywords**: vehicle routing problem, multi-task learning, reinforcement-learning, constraint-aware decoding, neural combinatorial optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/](https://en.papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/)  
 
 ## TL;DR
 Proposes Chain-of-Context Learning (CCL), which achieves step-by-step dynamic constraint-aware decoding through Relevance-Guided Context Reformulation (RGCR, adaptively aggregating constraint information to build context) and Trajectory-Shared Node Re-embedding (TSNR, updating nodes shared across trajectories to avoid redundant computation). It comprehensively outperforms existing methods on 48 VRP variants (16 in-distribution + 32 out-of-distribution).

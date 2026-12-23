@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33dfa614aebf1af2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisCa: Accelerating Video Diffusion Transformers with Distillation-Compatible Learnable Feature Caching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.05449](https://arxiv.org/abs/2602.05449)  
 **Code**: Coming soon  
 **Area**: Video Generation / Diffusion Model Acceleration  
-**Keywords**: Feature Caching, Step Distillation, MeanFlow, Learnable Predictor, HunyuanVideo
+**Keywords**: Feature Caching, Step Distillation, MeanFlow, Learnable Predictor, HunyuanVideo  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/](https://en.papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/)  
 
 ## TL;DR
 

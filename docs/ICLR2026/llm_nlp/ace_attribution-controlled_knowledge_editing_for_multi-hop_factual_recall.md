@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7db25803e14dfedf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACE: Attribution-Controlled Knowledge Editing for Multi-hop Factual Recall
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuWIzmMvKo](https://openreview.net/forum?id=IuWIzmMvKo)  
 **Code**: TBD  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Multi-hop Reasoning, Neuron Attribution, Query-Value Neurons, MQuAKE
+**Keywords**: Knowledge Editing, Multi-hop Reasoning, Neuron Attribution, Query-Value Neurons, MQuAKE  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/](https://en.papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/)  
 
 ## TL;DR
 ACE identifies a neglected mechanism via neuron-level attribution where "implicit subjects act as query neurons in multi-hop reasoning, activating value neurons layer-by-layer." Accordingly, it refines editing from "layer-level heuristics" to "query-value pathways," outperforming the SOTA PMET by 9.44% on GPT-J and 37.46% on Qwen3-8B in multi-hop factual recall.

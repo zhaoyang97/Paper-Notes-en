@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 738232060a78193c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentMark: Utility-Preserving Behavioral Watermarking for Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03294](https://arxiv.org/abs/2601.03294)  
 **Code**: https://github.com/Tooooa/AgentMark (Available)  
 **Area**: LLM Safety / Watermarking / Agent Governance  
-**Keywords**: agent watermarking, planning behavior, distribution-preserving sampling, erasure-resilient coding, provenance
+**Keywords**: agent watermarking, planning behavior, distribution-preserving sampling, erasure-resilient coding, provenance  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/](https://en.papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/)  
 
 ## TL;DR
 AgentMark models the "next tool/subgoal selection" of an LLM agent as a time-varying discrete channel. By explicitly eliciting the behavioral distribution $P_t$ and applying FDPSS-style distribution-preserving sampling, it embeds multi-bit IDs into planning decisions. Combined with RLNC encoding, the watermark can be recovered from residual logs even if the trace is cropped or steps are deleted. Across ALFWorld, ToolBench, and OASIS tasks, it maintains accuracy (SR difference from baseline <0.7 pp) while providing stable multi-bit capacity of 1.2-2.3 bps, and it is orthogonally stackable with content-level watermarks like SynthID-Text.

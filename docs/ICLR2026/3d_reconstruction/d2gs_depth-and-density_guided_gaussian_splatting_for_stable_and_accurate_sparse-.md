@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 678d161f13d0eae1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/) for clean math rendering, diagrams, and cross-venue search.
+
 # D²GS: Depth-and-Density Guided Gaussian Splatting for Stable and Accurate Sparse-View Reconstruction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7yvz93kBw9](https://openreview.net/forum?id=7yvz93kBw9)  
 **Code**: [Project Page](https://insta360-research-team.github.io/DDGS-website/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view reconstruction, 3D Gaussian Splatting, Depth priors, Adaptive Dropout, Robustness metric
+**Keywords**: Sparse-view reconstruction, 3D Gaussian Splatting, Depth priors, Adaptive Dropout, Robustness metric  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/](https://en.papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/)  
 
 ## TL;DR
 D²GS addresses two failure modes of 3DGS under sparse views—"near-field overfitting and far-field underfitting"—by using "Depth-and-Density Guided Dropout" to suppress redundant near-field Gaussians and "Distance-Aware Fidelity Enhancement" to reinforce far-field supervision. It also proposes an Inter-Model Robustness (IMR) metric based on Optimal Transport to quantify reconstruction stability, simultaneously achieving state-of-the-art image quality and robustness on LLFF/MipNeRF360.

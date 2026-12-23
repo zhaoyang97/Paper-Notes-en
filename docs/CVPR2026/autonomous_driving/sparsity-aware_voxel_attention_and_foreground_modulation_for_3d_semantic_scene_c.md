@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64e086fac072796e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparsity-Aware Voxel Attention and Foreground Modulation for 3D Semantic Scene Completion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.05780](https://arxiv.org/abs/2604.05780)  
 **Code**: [https://github.com/xyandtyh/VoxSAMNet](https://github.com/xyandtyh/VoxSAMNet)  
 **Area**: Autonomous Driving / Semantic Scene Completion  
-**Keywords**: Semantic Scene Completion, Voxel Sparsity, Foreground Modulation, Deformable Attention, Long-tail Distribution
+**Keywords**: Semantic Scene Completion, Voxel Sparsity, Foreground Modulation, Deformable Attention, Long-tail Distribution  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/](https://en.papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/)  
 
 ## TL;DR
 

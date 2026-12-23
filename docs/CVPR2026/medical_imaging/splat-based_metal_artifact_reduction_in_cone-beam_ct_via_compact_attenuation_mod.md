@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2c38402a4017c71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splat-Based Metal Artifact Reduction in Cone-Beam CT via Compact Attenuation Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Splat-Based_Metal_Artifact_Reduction_in_Cone-Beam_CT_via_Compact_Attenuation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Medical Imaging / 3D Reconstruction  
-**Keywords**: Cone-Beam CT, Metal Artifact Reduction, Gaussian Splatting, Polychromatic X-ray, Differentiable Reconstruction
+**Keywords**: Cone-Beam CT, Metal Artifact Reduction, Gaussian Splatting, Polychromatic X-ray, Differentiable Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/](https://en.papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/)  
 
 ## TL;DR
 By compressing "energy-dependent material attenuation" into a scalar parameter per Gaussian (interpolating MAC along a Bézier curve) and embedding a differentiable polychromatic Beer–Lambert forward projection into Gaussian Splatting, this work jointly optimizes geometry and material **without requiring metal masks**. It achieves CBCT metal artifact reduction an order of magnitude faster than neural field methods like Polyner while maintaining higher structural fidelity.

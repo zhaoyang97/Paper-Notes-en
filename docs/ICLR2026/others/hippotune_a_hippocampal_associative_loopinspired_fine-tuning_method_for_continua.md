@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5dbef94048e4c3b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/) for clean math rendering, diagrams, and cross-venue search.
+
 # HippoTune: A Hippocampal Associative Loop–Inspired Fine-Tuning Method for Continual Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5dbef94048e4c3b7
 **Code**: [https://github.com/yan4xi1/HippoTune](https://github.com/yan4xi1/HippoTune)  
 **Area**: Continual Learning / Parameter-Efficient Fine-Tuning / Brain-Inspired  
 **Keywords**: Continual Learning, PEFT, Hippocampal Loop, Iterative Retrieval, Krylov Subspace, Second-order Preconditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/](https://en.papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/)  
 
 ## TL;DR
 HippoTune upgrades "single-step prompt pool retrieval" to an **intra-layer iterative latent space retrieval cycle** mimicking the hippocampal EC–DG–CA3–CA1 loop. Through several rounds of "query–retrieval–feedback," it deeply activates memories of previous tasks, improving the accuracy of buffer-free PEFT-CL by 5–8% with approximately half the FLOPs.

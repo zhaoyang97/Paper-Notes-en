@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 60e5a514a371242e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/tide_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/tide_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16788](https://arxiv.org/abs/2411.16788)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Domain Generalization, Interpretability, Concept Saliency Map, Test-time Correction, Single-source Domain
+**Keywords**: Domain Generalization, Interpretability, Concept Saliency Map, Test-time Correction, Single-source Domain  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/tide_domain_generalization/](https://en.papernotes.org/CVPR2025/interpretability/tide_domain_generalization/)  
 
 ## TL;DR
 This paper proposes TIDE, which leverages diffusion models and LLMs to automatically generate concept-level saliency map annotations to train locally interpretable domain generalization models. During testing, concept signatures are utilized for prediction correction, yielding an average performance improvement of 12% over SOTA on four standard DG benchmarks.

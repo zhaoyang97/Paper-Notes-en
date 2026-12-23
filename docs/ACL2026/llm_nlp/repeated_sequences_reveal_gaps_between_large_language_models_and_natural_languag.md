@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c106161d8371a090
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Repeated Sequences Reveal Gaps between Large Language Models and Natural Language
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.24850](https://arxiv.org/abs/2605.24850)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Repeated subsequences, Rényi entropy, LLM evaluation, long-range structure, entropy growth analysis
+**Keywords**: Repeated subsequences, Rényi entropy, LLM evaluation, long-range structure, entropy growth analysis  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/](https://en.papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/)  
 
 ## TL;DR
 This paper proposes an evaluation framework based on repeated subsequence distributions, characterizing the entropy growth behavior of text through high-order Rényi entropy. It finds that natural language exhibits a stable sub-linear entropy growth pattern, while the entropy indices of GPT-generated text increase monotonically with model scale, revealing systematic differences in long-range statistical organization between LLMs and natural language.

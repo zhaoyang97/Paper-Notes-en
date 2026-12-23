@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 649d7da7de114a6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoFlow: Solution Flow Models for One-Step Generative Modeling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.15657](https://arxiv.org/abs/2512.15657)  
 **Code**: [https://github.com/zlab-princeton/SoFlow](https://github.com/zlab-princeton/SoFlow)  
 **Area**: Diffusion Models / One-step Generation  
-**Keywords**: solution function, flow matching, one-step generation, consistency loss, JVP-free
+**Keywords**: solution function, flow matching, one-step generation, consistency loss, JVP-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/](https://en.papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/)  
 
 ## TL;DR
 The paper proposes Solution Flow Models (SoFlow), which directly learn the solution function $f(x_t, t, s)$ of a velocity ODE (mapping $x_t$ at time $t$ to the solution at time $s$). Trained from scratch using a combination of Flow Matching loss and a JVP-free solution consistency loss, it achieves superior 1-NFE FID compared to MeanFlow on ImageNet 256 (XL/2: 2.96 vs 3.43).

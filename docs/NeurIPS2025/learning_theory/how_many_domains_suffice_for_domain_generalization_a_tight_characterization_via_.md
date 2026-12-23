@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 008dbffa879654ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Many Domains Suffice for Domain Generalization? A Tight Characterization via the Domain Shattering Dimension
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.16704](https://arxiv.org/abs/2506.16704)  
 **Code**: None  
 **Area**: Learning Theory / Domain Generalization
-**Keywords**: Domain Generalization, Domain Shattering Dimension, Sample Complexity, VC Dimension, Min-Max ERM
+**Keywords**: Domain Generalization, Domain Shattering Dimension, Sample Complexity, VC Dimension, Min-Max ERM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/](https://en.papernotes.org/NeurIPS2025/learning_theory/how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/)  
 
 ## TL;DR
 

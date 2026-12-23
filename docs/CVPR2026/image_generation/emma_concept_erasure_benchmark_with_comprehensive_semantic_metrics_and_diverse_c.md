@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ec20b1d4d9612a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/emma_concept_erasure_benchmark_with_comprehensive_semantic_metrics_and_diverse_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/emma_concept_erasure_benchmark_with_comprehensive_semantic_metrics_and_diverse_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMMA: Concept Erasure Benchmark with Comprehensive Semantic Metrics and Diverse Categories
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.17320](https://arxiv.org/abs/2512.17320)  
 **Code**: [https://github.com/lobsterlulu/EMMA](https://github.com/lobsterlulu/EMMA)  
 **Area**: Diffusion Models / AI Safety  
-**Keywords**: Concept Erasure, Text-to-Image Generation, Benchmark, Implicit Prompt, Bias Evaluation
+**Keywords**: Concept Erasure, Text-to-Image Generation, Benchmark, Implicit Prompt, Bias Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/emma_concept_erasure_benchmark_with_comprehensive_semantic_metrics_and_diverse_c/](https://en.papernotes.org/CVPR2026/image_generation/emma_concept_erasure_benchmark_with_comprehensive_semantic_metrics_and_diverse_c/)  
 
 ## TL;DR
 

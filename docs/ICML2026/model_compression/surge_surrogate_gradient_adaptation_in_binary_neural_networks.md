@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ee3b97db65d0cf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SURGE: Surrogate Gradient Adaptation in Binary Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10989](https://arxiv.org/abs/2605.10989)  
 **Code**: Not yet released  
 **Area**: Model Compression / Binary Neural Networks / Quantization-Aware Training  
-**Keywords**: BNN, STE, Gradient Mismatch, Dual-Path Compensation, Adaptive Gradient Scaling
+**Keywords**: BNN, STE, Gradient Mismatch, Dual-Path Compensation, Adaptive Gradient Scaling  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/](https://en.papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/)  
 
 ## TL;DR
 SURGE connects a "full-precision auxiliary branch" in parallel with each binarization layer. While the forward output remains unchanged, the backward pass propagates an additional "non-STE truncated" high-order gradient from the full-precision branch. By using AGS to dynamically balance the contributions based on the gradient norm ratio, SURGE achieves 62.0% top-1 on ResNet-18/ImageNet, outperforming ReCU by 1.0% and IR-Net by 3.9%.

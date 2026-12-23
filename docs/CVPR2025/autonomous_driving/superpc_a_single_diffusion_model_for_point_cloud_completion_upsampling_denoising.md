@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81ec19f03a80742e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/superpc_a_single_diffusion_model_for_point_cloud_completion_upsampling_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/superpc_a_single_diffusion_model_for_point_cloud_completion_upsampling_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuperPC: A Single Diffusion Model for Point Cloud Completion, Upsampling, Denoising, and Colorization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14558](https://arxiv.org/abs/2503.14558)  
 **Code**: [Project Page](https://sairlab.org/superpc/)  
 **Area**: Autonomous Driving / Point Cloud Processing  
-**Keywords**: Point Cloud Processing, Diffusion Models, Multi-task Learning, Multimodal Fusion, 3D Reconstruction
+**Keywords**: Point Cloud Processing, Diffusion Models, Multi-task Learning, Multimodal Fusion, 3D Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/superpc_a_single_diffusion_model_for_point_cloud_completion_upsampling_denoising/](https://en.papernotes.org/CVPR2025/autonomous_driving/superpc_a_single_diffusion_model_for_point_cloud_completion_upsampling_denoising/)  
 
 ## TL;DR
 

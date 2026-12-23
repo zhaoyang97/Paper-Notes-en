@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 3b5cc6d87c9592a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Data Bias: Dataset Copyright Protection via Embedding Class-Wise Hidden Bias
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/jjh6297/UndercoverBias](https://github.com/jjh6297/UndercoverBias)  
 **Area**: Others  
-**Keywords**: Dataset Watermarking, Copyright Protection, Undercover Bias, Model Forensics, Intellectual Property
+**Keywords**: Dataset Watermarking, Copyright Protection, Undercover Bias, Model Forensics, Intellectual Property  
+**Web**: [https://en.papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/](https://en.papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/)  
 
 ## TL;DR
 

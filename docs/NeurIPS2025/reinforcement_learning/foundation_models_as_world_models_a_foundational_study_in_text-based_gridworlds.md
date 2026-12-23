@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ccd7f33aa5c6190
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/foundation_models_as_world_models_a_foundational_study_in_text-based_gridworlds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/foundation_models_as_world_models_a_foundational_study_in_text-based_gridworlds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Models as World Models: A Foundational Study in Text-Based GridWorlds
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15915](https://arxiv.org/abs/2509.15915)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Foundation Models, World Models, GridWorld, Large Language Models, Sample Efficiency
+**Keywords**: Foundation Models, World Models, GridWorld, Large Language Models, Sample Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/foundation_models_as_world_models_a_foundational_study_in_text-based_gridworlds/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/foundation_models_as_world_models_a_foundational_study_in_text-based_gridworlds/)  
 
 ## TL;DR
 

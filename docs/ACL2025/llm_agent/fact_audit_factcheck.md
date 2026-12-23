@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8051006c7cce65ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACT-AUDIT: An Adaptive Multi-Agent Framework for Dynamic Fact-Checking Evaluation of Large Language Models
 
 **Conference**: ACL 2025 (Long Paper, acl-long.17)  
@@ -22,6 +25,7 @@ content_hash: 8051006c7cce65ba
 **Code**: None  
 **Area**: Fact-Checking / LLM Evaluation / Multi-Agent Framework  
 **Keywords**: Fact-Checking Evaluation, Multi-Agent Framework, Importance Sampling, LLM Auditing, Justification Production  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/](https://en.papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/)  
 
 ## TL;DR
 This paper proposes FACT-AUDIT, an adaptive dynamic fact-checking evaluation framework based on importance sampling and multi-agent collaboration. By dynamically generating test data, iteratively probing model weaknesses, and simultaneously evaluating both verdict predictions and justification quality, it comprehensively audits the boundaries of LLMs' fact-checking capabilities.

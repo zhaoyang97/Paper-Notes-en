@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 337f3cdb013cedcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perception-Aware Policy Optimization for Multimodal Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=izbBqTL8vb](https://openreview.net/forum?id=izbBqTL8vb)  
 **Code**: TBD  
 **Area**: Multimodal VLM / LLM Reasoning / Reinforcement Learning  
-**Keywords**: Multimodal Reasoning, RLVR, GRPO, Implicit Perception Loss, Training Stability
+**Keywords**: Multimodal Reasoning, RLVR, GRPO, Implicit Perception Loss, Training Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/)  
 
 ## TL;DR
 Identifying that 67% of errors in multimodal RLVR stem from the neglected bottleneck of "inaccurate visual perception," this paper proposes PAPO. It introduces an implicit perception KL loss between "original vs. masked images" (plus double entropy regularization) into the GRPO/DAPO optimization objective. Without additional annotations, reward models, or teacher models, PAPO achieves an overall improvement of 4.4%–17.5% across 8 multimodal reasoning benchmarks and a 30.5% reduction in perception errors.

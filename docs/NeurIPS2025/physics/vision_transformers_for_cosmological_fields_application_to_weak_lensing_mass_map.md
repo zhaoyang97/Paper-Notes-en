@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19bfa8480a510f15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/vision_transformers_for_cosmological_fields_application_to_weak_lensing_mass_map/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/vision_transformers_for_cosmological_fields_application_to_weak_lensing_mass_map/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision Transformers for Cosmological Fields: Application to Weak Lensing Mass Maps
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.07125](https://arxiv.org/abs/2512.07125)  
 **Code**: None  
 **Area**: Cosmology, Deep Learning, Weak Gravitational Lensing
-**Keywords**: Vision Transformer, Weak Lensing, Cosmological Parameters, Swin Transformer, Simulation-Based Inference
+**Keywords**: Vision Transformer, Weak Lensing, Cosmological Parameters, Swin Transformer, Simulation-Based Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/vision_transformers_for_cosmological_fields_application_to_weak_lensing_mass_map/](https://en.papernotes.org/NeurIPS2025/physics/vision_transformers_for_cosmological_fields_application_to_weak_lensing_mass_map/)  
 
 ## TL;DR
 This work presents the first systematic application of Vision Transformers (ViT and Swin Transformer) to constraining cosmological parameters ($\Omega_m$ and $S_8$) from weak lensing convergence maps, comparing attention-based architectures against CNNs within a simulation-based inference framework.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ca0e7898089c31a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPREAD: Spatial-Physical REasoning via geometry Aware Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SPREAD_Spatial-Physical_REasoning_via_geometry_Aware_Diffusion_CVPR_2026_paper.html)  
 **Code**: https://github.com/L-avenir/SPREAD  
 **Area**: Diffusion Models / 3D Vision  
-**Keywords**: 3D Scene Generation, Guided Diffusion, Graph Transformer, Physical Plausibility, Geometry Awareness
+**Keywords**: 3D Scene Generation, Guided Diffusion, Graph Transformer, Physical Plausibility, Geometry Awareness  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/](https://en.papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/)  
 
 ## TL;DR
 SPREAD formulates "how to place objects in a physically plausible manner" as a guided diffusion framework: it uses a Graph Transformer to jointly encode spatial and physical relationship graphs, "observes" collisions and interpenetrations between noisy meshes via a Geometry Aware Perceiver during each denoising step, and employs a three-way differentiable guidance (Collision / Gravity / Support) during inference to push objects into physically consistent poses. This generates 3D indoor scenes that are almost entirely stable in Isaac Sim, making them directly applicable to Embodied AI.

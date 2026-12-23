@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db398924aca3347e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/) for clean math rendering, diagrams, and cross-venue search.
+
 # PatchDNA: A Flexible and Biologically-Informed Alternative to Tokenization for DNA
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AFZeojzjoG](https://openreview.net/forum?id=AFZeojzjoG)  
 **Code**: To be confirmed  
 **Area**: Computational Biology / DNA Language Models  
-**Keywords**: DNA Language Models, dynamic patching, evolutionary conservation, re-patching, long-sequence modeling
+**Keywords**: DNA Language Models, dynamic patching, evolutionary conservation, re-patching, long-sequence modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/](https://en.papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/)  
 
 ## TL;DR
 PatchDNA adapts the "patching" mechanism of the Byte Latent Transformer from NLP to DNA. It uses evolutionary conservation scores (PhyloP) instead of a fixed vocabulary to determine variable-length patch boundaries and supports "re-patching" post-training. This allows models with an order of magnitude fewer parameters to outperform existing SOTA on multiple genomic benchmarks and adjust slicing strategies by downstream task or cell type without retraining.

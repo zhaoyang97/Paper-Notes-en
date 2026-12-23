@@ -14,13 +14,17 @@ content_hash: 055f91017dd03e27
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/) for clean math rendering, diagrams, and cross-venue search.
+
 # Database Context Compression for Text-to-SQL on Real-World Large Databases
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.28601](https://arxiv.org/abs/2606.28601)  
 **Code**: [https://github.com/MrBlankness/SchemaCompression](https://github.com/MrBlankness/SchemaCompression)  
 **Area**: Code Intelligence  
-**Keywords**: Text-to-SQL, database context compression, schema linking, large enterprise databases, Support-Gain Component Factorization
+**Keywords**: Text-to-SQL, database context compression, schema linking, large enterprise databases, Support-Gain Component Factorization  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/](https://en.papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/)  
 
 ## TL;DR
 This paper introduces DbCC, a database-side context compression middleware built on a unified Support-Gain Component Factorization (SGCF) principle that rewrites schemas, column semantics, and external documents in two phases, shrinking Large Spider 2.0-Snow inputs from 2.6M to 34.7K tokens while raising schema-linking strict recall from 0% to 56.5%–63.1%.

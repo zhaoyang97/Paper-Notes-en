@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfeb315331af15b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/beyond_hallucinations_a_composite_score_for_measuring_reliability_in_open-source/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/beyond_hallucinations_a_composite_score_for_measuring_reliability_in_open-source/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Hallucinations: A Composite Score for Measuring Reliability in Open-Source Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.24058](https://arxiv.org/abs/2512.24058)  
 **Code**: [https://github.com/rohitsalla/CRS.git](https://github.com/rohitsalla/CRS.git)  
 **Area**: Hallucination Detection
-**Keywords**: LLM reliability, calibration, robustness, uncertainty quantification, composite metric
+**Keywords**: LLM reliability, calibration, robustness, uncertainty quantification, composite metric  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/beyond_hallucinations_a_composite_score_for_measuring_reliability_in_open-source/](https://en.papernotes.org/AAAI2026/hallucination/beyond_hallucinations_a_composite_score_for_measuring_reliability_in_open-source/)  
 
 ## TL;DR
 This paper proposes the Composite Reliability Score (CRS), which unifies calibration, robustness, and uncertainty quantification into a single interpretable metric. A systematic evaluation of 10 open-source LLMs across 5 QA datasets reveals that Mistral-8x22B achieves the highest overall reliability (CRS=0.81), and that model size does not directly determine reliability.

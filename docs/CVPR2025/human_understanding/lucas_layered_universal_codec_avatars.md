@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e510ee162d7de382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/lucas_layered_universal_codec_avatars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/lucas_layered_universal_codec_avatars/) for clean math rendering, diagrams, and cross-venue search.
+
 # LUCAS: Layered Universal Codec Avatars
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19739](https://arxiv.org/abs/2502.19739)  
 **Code**: [https://lsn33096.github.io/LUCAS/](https://lsn33096.github.io/LUCAS/)  
 **Area**: Human Understanding  
-**Keywords**: codec avatar, layered representation, universal prior model, face-hair disentanglement, Pixel Codec Avatar, Gaussian splatting, real-time rendering
+**Keywords**: codec avatar, layered representation, universal prior model, face-hair disentanglement, Pixel Codec Avatar, Gaussian splatting, real-time rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/lucas_layered_universal_codec_avatars/](https://en.papernotes.org/CVPR2025/human_understanding/lucas_layered_universal_codec_avatars/)  
 
 ## TL;DR
 

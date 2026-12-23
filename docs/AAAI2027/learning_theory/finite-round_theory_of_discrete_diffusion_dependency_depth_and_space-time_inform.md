@@ -14,12 +14,16 @@ tags:
 content_hash: 6889d6d35e861f4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/learning_theory/finite-round_theory_of_discrete_diffusion_dependency_depth_and_space-time_inform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/learning_theory/finite-round_theory_of_discrete_diffusion_dependency_depth_and_space-time_inform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2612.09773](https://arxiv.org/abs/2612.09773)  
 **Area**: Learning Theory  
 **Keywords**: discrete diffusion, dependency depth, cut capacity, space-time cut profile, parallel sampling  
+**Web**: [https://en.papernotes.org/AAAI2027/learning_theory/finite-round_theory_of_discrete_diffusion_dependency_depth_and_space-time_inform/](https://en.papernotes.org/AAAI2027/learning_theory/finite-round_theory_of_discrete_diffusion_dependency_depth_and_space-time_inform/)  
 
 ## TL;DR
 

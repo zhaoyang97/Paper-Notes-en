@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fd1194c0bab83a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/better_embeddings_with_coupled_adam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/better_embeddings_with_coupled_adam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Better Embeddings with Coupled Adam
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.08441](https://arxiv.org/abs/2502.08441)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Word Embedding Anisotropy, Adam Optimizer, Coupled Adam, Representation Degeneration, LLM Training
+**Keywords**: Word Embedding Anisotropy, Adam Optimizer, Coupled Adam, Representation Degeneration, LLM Training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/better_embeddings_with_coupled_adam/](https://en.papernotes.org/ACL2025/llm_nlp/better_embeddings_with_coupled_adam/)  
 
 ## TL;DR
 Theoretically proves that the token-wise second moment of the Adam optimizer is the root cause of word embedding anisotropy (mean shift) in LLMs, and proposes Coupled Adam—which averages the second moment of the embedding layer across the vocabulary—eliminating the anisotropy issue and improving embedding quality and downstream performance in large-scale experiments.

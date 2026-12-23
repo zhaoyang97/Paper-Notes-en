@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01bc001f96e27bbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/fruitninja_3d_object_interior_texture_generation_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/fruitninja_3d_object_interior_texture_generation_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # FruitNinja: 3D Object Interior Texture Generation with Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12089](https://arxiv.org/abs/2411.12089)  
 **Code**: None (planned for release)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian Splatting, interior texture generation, cross-section inpainting, diffusion model guidance, real-time rendering
+**Keywords**: 3D Gaussian Splatting, interior texture generation, cross-section inpainting, diffusion model guidance, real-time rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/fruitninja_3d_object_interior_texture_generation_with_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_generation/fruitninja_3d_object_interior_texture_generation_with_gaussian_splatting/)  
 
 ## TL;DR
 FruitNinja proposes the first method for generating internal textures for 3DGS objects. Through progressive cross-section inpainting, voxel smoothing, and the OpaqueAtom GS strategy, it achieves real-time rendering after cutting without additional optimization, significantly outperforming baselines in semantic alignment and texture consistency.

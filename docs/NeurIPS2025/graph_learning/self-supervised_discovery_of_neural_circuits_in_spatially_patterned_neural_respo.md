@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0089a703cd570479
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/self-supervised_discovery_of_neural_circuits_in_spatially_patterned_neural_respo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/self-supervised_discovery_of_neural_circuits_in_spatially_patterned_neural_respo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Discovery of Neural Circuits in Spatially Patterned Neural Responses with Graph Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17174](https://arxiv.org/abs/2509.17174)  
 **Code**: Unavailable  
 **Area**: Graph Learning
-**Keywords**: Graph Neural Networks, Neural Circuit Inference, Self-Supervised Learning, Continuous Attractor Networks, Synaptic Connectivity Inference
+**Keywords**: Graph Neural Networks, Neural Circuit Inference, Self-Supervised Learning, Continuous Attractor Networks, Synaptic Connectivity Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/self-supervised_discovery_of_neural_circuits_in_spatially_patterned_neural_respo/](https://en.papernotes.org/NeurIPS2025/graph_learning/self-supervised_discovery_of_neural_circuits_in_spatially_patterned_neural_respo/)  
 
 ## TL;DR
 

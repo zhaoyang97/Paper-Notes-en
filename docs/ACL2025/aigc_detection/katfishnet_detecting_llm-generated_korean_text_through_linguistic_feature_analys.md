@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03508e58ebbefe6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/) for clean math rendering, diagrams, and cross-venue search.
+
 # KatFishNet: Detecting LLM-Generated Korean Text through Linguistic Feature Analysis
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.00032](https://arxiv.org/abs/2503.00032)  
 **Code**: [GitHub](https://github.com/Shinwoo-Park/detecting_llm_generated_korean_text_through_linguistic_analysis)  
 **Area**: AIGC Detection / Korean NLP  
-**Keywords**: LLM-generated text detection, Korean linguistic features, comma usage patterns, word spacing, benchmark dataset
+**Keywords**: LLM-generated text detection, Korean linguistic features, comma usage patterns, word spacing, benchmark dataset  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/](https://en.papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/)  
 
 ## TL;DR
 

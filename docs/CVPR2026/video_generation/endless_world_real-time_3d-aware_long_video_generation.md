@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0656de6fc3f93a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Endless World: Real-Time 3D-Aware Long Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Endless_World_Real-Time_3D-Aware_Long_Video_Generation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://bwgzk-keke.github.io/EndlessWorld/) (Open-source repository not yet available)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Long Video Generation, Autoregressive Diffusion, 3D Consistency, Streaming Generation, Attention Sink
+**Keywords**: Long Video Generation, Autoregressive Diffusion, 3D Consistency, Streaming Generation, Attention Sink  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/)  
 
 ## TL;DR
 Endless World combines "conditional autoregression (truncated conditional frame gradients) + fusing VGGT-extracted 3D features into text embeddings + attention sinks" into a 1.3B distilled video diffusion model. It achieves real-time (17 FPS) generation of infinitely extendable, geometrically consistent videos on a single GPU without quality degradation over time, achieving a VBench total score of 84.54 at 30 seconds, surpassing SOTAs like LongLive.

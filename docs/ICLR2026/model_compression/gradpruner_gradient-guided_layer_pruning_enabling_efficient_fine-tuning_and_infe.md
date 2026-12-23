@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 99717d53ae75e553
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/) for clean math rendering, diagrams, and cross-venue search.
+
 # GradPruner: Gradient-guided Layer Pruning Enabling Efficient Fine-Tuning and Inference for LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 99717d53ae75e553
 **Code**: [https://github.com/secretflow/ACoLab/tree/main/PaperCode/GradPrune](https://github.com/secretflow/ACoLab/tree/main/PaperCode/GradPrune)  
 **Area**: Model Compression / LLM Structured Pruning  
 **Keywords**: Layer Pruning, Structured Pruning, LoRA Fine-tuning, Gradient Importance, Layer Merging  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/](https://en.papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/)  
 
 ## TL;DR
 GradPruner calculates the importance of each layer (IGIA-Matrix) using gradients accumulated during the **initial 1% of steps** of LoRA fine-tuning for layer pruning. It then performs "same-sign merging" of pruned layers into retained layers, achieving simultaneous training and inference speedups on downstream tasks: 40% parameter reduction with only 0.99% accuracy loss.

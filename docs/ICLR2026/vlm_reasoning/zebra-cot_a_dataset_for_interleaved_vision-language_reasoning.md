@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 33ca812b8d135448
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zebra-CoT: A Dataset for Interleaved Vision-Language Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c6XIVI3TiQ](https://openreview.net/forum?id=c6XIVI3TiQ)  
 **Code**: https://github.com/multimodal-reasoning-lab/Bagel-Zebra-CoT  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Chain of Thought, Interleaved Text-Image Reasoning, Multimodal Dataset, Visual CoT, VLM Reasoning
+**Keywords**: Visual Chain of Thought, Interleaved Text-Image Reasoning, Multimodal Dataset, Visual CoT, VLM Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/)  
 
 ## TL;DR
 Constructed ZEBRA-COT, the first large-scale diverse interleaved text-image reasoning dataset (182K reasoning trajectories across 18 domains). Scaffolding experiments demonstrate that visual CoT has a potential improvement of up to +43% for frontier models, and fine-tuning enables Anole-7B and Bagel-7B to acquire endogenous visual reasoning capabilities.

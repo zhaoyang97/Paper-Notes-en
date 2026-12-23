@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27d78d09f4e78383
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/geodiv_framework_for_measuring_geographical_diversity_in_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/geodiv_framework_for_measuring_geographical_diversity_in_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoDiv: Framework for Measuring Geographical Diversity in Text-to-Image Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.22120](https://arxiv.org/abs/2602.22120)  
 **Code**: [GitHub](https://github.com/moha23/geodiv)  
 **Area**: Text-to-Image Generation / Fairness Evaluation  
-**Keywords**: Geographical diversity, Text-to-Image models, Socio-economic bias, VLM evaluation, Explainable metrics
+**Keywords**: Geographical diversity, Text-to-Image models, Socio-economic bias, VLM evaluation, Explainable metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/geodiv_framework_for_measuring_geographical_diversity_in_text-to-image_models/](https://en.papernotes.org/ICLR2026/image_generation/geodiv_framework_for_measuring_geographical_diversity_in_text-to-image_models/)  
 
 ## TL;DR
 The GeoDiv framework is proposed to utilize the world knowledge of LLMs and VLMs to systematically evaluate the geographical diversity of T2I models across two dimensions: the Socio-Economic Visual Index (SEVI) and the Visual Diversity Index (VDI). It reveals systematic impoverishment biases in models against countries such as India and Nigeria.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f24ed5b737c0b18e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/learning_to_generate_and_extract_a_multi-agent_collaboration_framework_for_zero-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/learning_to_generate_and_extract_a_multi-agent_collaboration_framework_for_zero-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Generate and Extract: A Multi-Agent Collaboration Framework for Zero-shot Document-level Event Arguments Extraction
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.02909](https://arxiv.org/abs/2603.02909)  
 **Code**: [github](https://github.com/GJZhang2866/GenExtract)  
 **Area**: LLM Agent  
-**Keywords**: Zero-shot Learning, Document-level Event Argument Extraction, Multi-Agent Collaboration, Reinforcement Learning, Synthetic Data
+**Keywords**: Zero-shot Learning, Document-level Event Argument Extraction, Multi-Agent Collaboration, Reinforcement Learning, Synthetic Data  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/learning_to_generate_and_extract_a_multi-agent_collaboration_framework_for_zero-/](https://en.papernotes.org/AAAI2026/llm_agent/learning_to_generate_and_extract_a_multi-agent_collaboration_framework_for_zero-/)  
 
 ## TL;DR
 

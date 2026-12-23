@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5906f09b9940b7b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/) for clean math rendering, diagrams, and cross-venue search.
+
 # Processing and Acquisition Traces in Visual Encoders: What Does CLIP Know About Your Camera?
 
 **Conference**: ICCV 2025 (Highlight)
 **arXiv**: [2508.10637](https://arxiv.org/abs/2508.10637)  
 **Code**: [https://github.com/ryan-caesar-ramos/visual-encoder-traces](https://github.com/ryan-caesar-ramos/visual-encoder-traces)  
 **Area**: Visual Encoder Analysis
-**Keywords**: CLIP, image acquisition parameters, visual representation analysis, distribution shift, semantic prediction bias
+**Keywords**: CLIP, image acquisition parameters, visual representation analysis, distribution shift, semantic prediction bias  
+**Web**: [https://en.papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/](https://en.papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/)  
 
 ## TL;DR
 

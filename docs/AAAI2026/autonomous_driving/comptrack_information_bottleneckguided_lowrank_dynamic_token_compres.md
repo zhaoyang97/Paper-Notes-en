@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3ec26e792acba52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/comptrack_information_bottleneckguided_lowrank_dynamic_token_compres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/comptrack_information_bottleneckguided_lowrank_dynamic_token_compres/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompTrack: Information Bottleneck-Guided Low-Rank Dynamic Token Compression for Point Cloud Tracking
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2511.15580](https://arxiv.org/abs/2511.15580)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: 3D Single Object Tracking, Point Cloud, Token Compression, Information Bottleneck, Low-Rank Approximation
+**Keywords**: 3D Single Object Tracking, Point Cloud, Token Compression, Information Bottleneck, Low-Rank Approximation  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/comptrack_information_bottleneckguided_lowrank_dynamic_token_compres/](https://en.papernotes.org/AAAI2026/autonomous_driving/comptrack_information_bottleneckguided_lowrank_dynamic_token_compres/)  
 
 ## TL;DR
 

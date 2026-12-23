@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 895e6adb5e165d71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLMgineer: Vision-Language Models as Robotic Toolsmiths
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 895e6adb5e165d71
 **Code**: To be released  
 **Area**: Robotics / VLM Tool Design  
 **Keywords**: Robotic Tool Design, VLM, Evolutionary Search, Tool-Action Co-design, sim-to-real  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/](https://en.papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/)  
 
 ## TL;DR
 VLMgineer integrates the vision-language understanding, code generation, and commonsense priors of VLMs into an evolutionary search loop to automatically co-design URDF tools and discrete action trajectories for robotic tasks. It demonstrates superior task completion capabilities over human prompts, naive sampling, and off-the-shelf tools across 12 tool-use tasks, evolutionary ablations, and real-world Franka robot validations.

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: b99596c89255ec04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/enforcing_axioms_for_ai_alignment_under_loss-based_rules/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/enforcing_axioms_for_ai_alignment_under_loss-based_rules/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enforcing Axioms for AI Alignment under Loss-Based Rules
 
 **Conference**: ICLR 2026  
 **Code**: None  
 **Area**: LLM Alignment / Social Choice Theory  
-**Keywords**: RLHF, Pareto Optimality, Social Choice, Constitutional AI, Reward Model Axioms, Data Design
+**Keywords**: RLHF, Pareto Optimality, Social Choice, Constitutional AI, Reward Model Axioms, Data Design  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/enforcing_axioms_for_ai_alignment_under_loss-based_rules/](https://en.papernotes.org/ICLR2026/llm_alignment/enforcing_axioms_for_ai_alignment_under_loss-based_rules/)  
 
 ## TL;DR
 

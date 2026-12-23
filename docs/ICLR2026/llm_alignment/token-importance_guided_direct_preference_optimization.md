@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a16cbc9e841bc70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/token-importance_guided_direct_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/token-importance_guided_direct_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token-Importance Guided Direct Preference Optimization (TI-DPO)
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2505.19653](https://arxiv.org/abs/2505.19653)  
 **Code**: [https://github.com/gracefulning/TIDPO](https://github.com/gracefulning/TIDPO)  
 **Area**: Alignment RLHF / DPO  
-**Keywords**: token-level DPO, gradient attribution, hybrid weights, triplet loss, fine-grained alignment
+**Keywords**: token-level DPO, gradient attribution, hybrid weights, triplet loss, fine-grained alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/token-importance_guided_direct_preference_optimization/](https://en.papernotes.org/ICLR2026/llm_alignment/token-importance_guided_direct_preference_optimization/)  
 
 ## TL;DR
 This paper proposes TI-DPO, which precisely quantifies the contribution of each token to preferences through a hybrid weighting mechanism (gradient attribution + Gaussian prior), combined with a triplet loss to guide optimization in continuous semantic space. It achieves SOTA with an average score of 62.3 across 6 benchmarks and provides interpretable token-level control.

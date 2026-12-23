@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cecbffda01080b20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Adversarial Quantification via Conflict-Aware Evidential Deep Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=27oJibuygA](https://openreview.net/forum?id=27oJibuygA)  
 **Code**: https://github.com/team-daniel/cedl  
 **Area**: Safety  
-**Keywords**: Evidential Deep Learning, Uncertainty Quantification, Conflict-Aware, OOD Detection, Adversarial Robustness
+**Keywords**: Evidential Deep Learning, Uncertainty Quantification, Conflict-Aware, OOD Detection, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/](https://en.papernotes.org/ICLR2026/llm_safety/robust_adversarial_quantification_via_conflict-aware_evidential_deep_learning/)  
 
 ## TL;DR
 Addressing the issue where Evidential Deep Learning (EDL) makes "confident mistakes" under adversarial perturbations, this paper proposes C-EDL, a post-hoc method requiring no retraining. C-EDL generates multiple label-preserving transformed views for each input, quantifies the "conflict" between these views in the evidence space, and decays the evidence accordingly to amplify uncertainty. This reduces OOD data coverage by up to $\approx 55\%$ and adversarial data coverage by up to $\approx 90\%$, with almost no loss in ID accuracy or inference efficiency.

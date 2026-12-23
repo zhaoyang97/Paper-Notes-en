@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 010a758027ffa928
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2508.18672](https://arxiv.org/abs/2508.18672)  
 **Code**: [GitHub](https://github.com/rioyokotalab/optimal-sparsity)  
 **Area**: LLM Alignment  
-**Keywords**: MoE, scaling laws, sparsity, reasoning, memory, tokens per parameter, GRPO, test-time compute
+**Keywords**: MoE, scaling laws, sparsity, reasoning, memory, tokens per parameter, GRPO, test-time compute  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/](https://en.papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/)  
 
 ## TL;DR
 

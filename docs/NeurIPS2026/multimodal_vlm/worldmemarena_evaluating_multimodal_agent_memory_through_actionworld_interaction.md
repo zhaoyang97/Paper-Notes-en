@@ -13,6 +13,9 @@ tags:
   - "Agentic Execution"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldMemArena: Evaluating Multimodal Agent Memory Through Action–World Interaction
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.29341](https://arxiv.org/abs/2605.29341)  
 **Code**: [https://github.com/WorldMemArena/WorldMemArena](https://github.com/WorldMemArena/WorldMemArena)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Agent Memory, Action-World Interaction Loop, Lifecycle Diagnosis, Lifelong Evolution, Agentic Execution
+**Keywords**: Multimodal Agent Memory, Action-World Interaction Loop, Lifecycle Diagnosis, Lifelong Evolution, Agentic Execution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/worldmemarena_evaluating_multimodal_agent_memory_through_actionworld_interaction/)  
 
 ## TL;DR
 Introduces WorldMemArena, a benchmark that formulates multimodal agent memory as an Action–World Interaction Loop with an observable four-stage lifecycle (Write, Maintain, Retrieve, and Use), enabling the first fine-grained diagnostic comparison across long-context, manually designed, and harness-based memory paradigms on 461 multi-session tasks.

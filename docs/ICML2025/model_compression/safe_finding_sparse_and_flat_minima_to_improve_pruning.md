@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d8838dd9f7e66ecc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/safe_finding_sparse_and_flat_minima_to_improve_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/safe_finding_sparse_and_flat_minima_to_improve_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAFE: Finding Sparse and Flat Minima to Improve Pruning
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06866](https://arxiv.org/abs/2506.06866)  
 **Code**: JAX & PyTorch (code included in the paper)  
 **Area**: Model Pruning / Model Compression  
-**Keywords**: Network Pruning, Sparse Optimization, Flat Minima, SAM, ADMM, LLM Pruning
+**Keywords**: Network Pruning, Sparse Optimization, Flat Minima, SAM, ADMM, LLM Pruning  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/safe_finding_sparse_and_flat_minima_to_improve_pruning/](https://en.papernotes.org/ICML2025/model_compression/safe_finding_sparse_and_flat_minima_to_improve_pruning/)  
 
 ## TL;DR
 Models the pruning problem as a sharpness-aware optimization problem under sparse constraints, solved via the Alternating Direction Method of Multipliers (ADMM), simultaneously achieving sparsity and flat minima to improve generalization performance and robustness of pruned networks.

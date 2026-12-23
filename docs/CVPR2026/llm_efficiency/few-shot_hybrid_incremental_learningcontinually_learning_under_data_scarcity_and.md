@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7b47295f83a8862
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Hybrid Incremental Learning: Continually Learning under Data Scarcity and Task Uncertainty
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Few-Shot_Hybrid_Incremental_LearningContinually_Learning_under_Data_Scarcity_and_Task_CVPR_2026_paper.html)  
 **Code**: Not public  
 **Area**: Few-Shot Incremental Learning / Continual Learning  
-**Keywords**: Few-Shot Incremental Learning, Stability-Plasticity, Mixture of Experts, Meta-learning Expansion, Self-expanding Prototypes
+**Keywords**: Few-Shot Incremental Learning, Stability-Plasticity, Mixture of Experts, Meta-learning Expansion, Self-expanding Prototypes  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/](https://en.papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/)  
 
 ## TL;DR
 This paper proposes "Few-Shot Hybrid Incremental Learning (FSHIL)," a realistic new paradigm where data is scarce and task types (new classes, new domains, or both) appear stochastically. By introducing "Conditional Meta-Expanding Mixture of Experts (CME-MoE)" to reconcile stability and plasticity at the feature level and "Self-Expanding Prototype Classifier (SEPC)" to model multi-distribution boundaries at the classification layer, the method outperforms existing FSIL and HIL approaches across five datasets and three incremental settings.

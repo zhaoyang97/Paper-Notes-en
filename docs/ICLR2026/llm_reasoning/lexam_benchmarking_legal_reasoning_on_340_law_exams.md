@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e117d330b3ec45ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEXam: Benchmarking Legal Reasoning on 340 Law Exams
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e117d330b3ec45ad
 **Code**: [https://lexam-benchmark.github.io/](https://lexam-benchmark.github.io/)  
 **Area**: LLM Reasoning / Legal NLP Benchmarks  
 **Keywords**: Legal reasoning, Benchmarking, Long-form QA, Multilingual, LLM-as-a-Judge, Process-based evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/](https://en.papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/)  
 
 ## TL;DR
 LEXam organizes 340 real law school exams from the University of Zurich into 7,537 English-German bilingual questions (open-ended + multiple-choice). It evaluates not just the final answer but also the multi-step legal reasoning process using an expert-calibrated ensemble LLM judge, revealing that current SOTA models still fail significantly in structured legal reasoning.

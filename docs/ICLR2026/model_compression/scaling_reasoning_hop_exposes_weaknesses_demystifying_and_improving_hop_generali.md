@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d95c2b9cb352bdb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/scaling_reasoning_hop_exposes_weaknesses_demystifying_and_improving_hop_generali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/scaling_reasoning_hop_exposes_weaknesses_demystifying_and_improving_hop_generali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Reasoning Hop Exposes Weaknesses: Demystifying and Improving Hop Generalization in Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21214](https://arxiv.org/abs/2601.21214)  
 **Area**: Model Compression/LLM Interpretability  
 **Keywords**: reasoning hop generalization, Chain-of-Thought, attention head competition mechanism, erroneous processing heads, test-time intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/scaling_reasoning_hop_exposes_weaknesses_demystifying_and_improving_hop_generali/](https://en.papernotes.org/ICLR2026/model_compression/scaling_reasoning_hop_exposes_weaknesses_demystifying_and_improving_hop_generali/)  
 
 ## TL;DR
 

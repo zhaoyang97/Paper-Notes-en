@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcfbb7aaa3540b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/diffpo_diffusion_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/diffpo_diffusion_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffPO: Diffusion Alignment with Direct Preference Optimization
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.04240](https://arxiv.org/abs/2503.04240)  
 **Code**: Yes (Mentioned in the paper)  
 **Area**: LLM Alignment  
-**Keywords**: diffusion, inference-time alignment, parallel decoding, model-agnostic, preference optimization
+**Keywords**: diffusion, inference-time alignment, parallel decoding, model-agnostic, preference optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/diffpo_diffusion_alignment/](https://en.papernotes.org/ACL2025/llm_alignment/diffpo_diffusion_alignment/)  
 
 ## TL;DR
 

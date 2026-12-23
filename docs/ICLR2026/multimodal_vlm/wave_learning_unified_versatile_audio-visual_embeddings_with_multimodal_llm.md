@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 445530319bb6e95a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MiV3WXDYJb](https://openreview.net/forum?id=MiV3WXDYJb)  
 **Code**: https://github.com/TCL606/WAVE (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Embedding, Audio-Visual Representation, MLLM Embedding, Cross-modal Retrieval, prompt-aware
+**Keywords**: Multimodal Embedding, Audio-Visual Representation, MLLM Embedding, Cross-modal Retrieval, prompt-aware  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/](https://en.papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/)  
 
 ## TL;DR
 WAVE projects text, audio, silent video, and synchronized audio-visual streams into a unified semantic space based on Qwen2.5-Omni. By employing "dual-audio encoders + hierarchical full-layer feature fusion + joint multimodal multi-task training," it achieves any-to-any retrieval and instruction-dependent prompt-aware embeddings, reaching SOTA on the MMEB-v2 video track.

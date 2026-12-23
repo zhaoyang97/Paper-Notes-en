@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8e65bfb8a81849b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/self-correction_distillation_for_structured_data_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/self-correction_distillation_for_structured_data_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Correction Distillation for Structured Data Question Answering
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07998](https://arxiv.org/abs/2511.07998)  
 **Code**: None  
 **Area**: Graph Learning
-**Keywords**: Knowledge Distillation, Structured Data QA, CoT Distillation, Error Correction, Small Language Models
+**Keywords**: Knowledge Distillation, Structured Data QA, CoT Distillation, Error Correction, Small Language Models  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/self-correction_distillation_for_structured_data_question_answering/](https://en.papernotes.org/AAAI2026/graph_learning/self-correction_distillation_for_structured_data_question_answering/)  
 
 ## TL;DR
 

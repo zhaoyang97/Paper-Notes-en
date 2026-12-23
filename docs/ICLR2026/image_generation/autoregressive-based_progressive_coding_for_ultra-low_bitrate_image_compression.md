@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4effcab4e774d5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoregressive-based Progressive Coding for Ultra-Low Bitrate Image Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FXu4G5T5QZ](https://openreview.net/forum?id=FXu4G5T5QZ)  
 **Code**: https://github.com/Joanna-0421/ARPC  
 **Area**: Image Compression / Image Restoration / Visual Autoregression  
-**Keywords**: Ultra-low bitrate compression, Visual Autoregression (VAR), Progressive coding, Residual quantization, Lossless entropy coding
+**Keywords**: Ultra-low bitrate compression, Visual Autoregression (VAR), Progressive coding, Residual quantization, Lossless entropy coding  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/](https://en.papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/)  
 
 ## TL;DR
 ARPC utilizes the "next-scale prediction" of Visual Autoregressive (VAR) models for ultra-low bitrate image compression. The encoder uses a multi-scale residual quantizer to decompose images into $K$ sets of coarse-to-fine discrete tokens. By transmitting only the first $k$ sets and letting VAR autoregressively generate the remaining $K-k$ sets, a single model achieves continuous bitrate adjustment. Furthermore, VAR is reused as a probability estimator for lossless arithmetic coding, and a grouped mask quantizer is employed to further minimize bits. At bitrates $<0.05$ bpp, ARPC outperforms 13 diffusion and token-based baselines in perceptual quality while being $2 \sim 6 \times$ faster during decoding.

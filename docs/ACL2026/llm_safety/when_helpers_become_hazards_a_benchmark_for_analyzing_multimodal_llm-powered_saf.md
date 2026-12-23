@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e133fc705e6a7198
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/when_helpers_become_hazards_a_benchmark_for_analyzing_multimodal_llm-powered_saf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/when_helpers_become_hazards_a_benchmark_for_analyzing_multimodal_llm-powered_saf/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Helpers Become Hazards: A Benchmark for Analyzing Multimodal LLM-Powered Safety in Daily Life
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.04043](https://arxiv.org/abs/2601.04043)  
 **Code**: [GitHub](https://github.com/xinyuelou/SaLAD)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Safety, Benchmarking, Daily Life Safety, Safety Warning Evaluation, MLLM Alignment
+**Keywords**: Multimodal Safety, Benchmarking, Daily Life Safety, Safety Warning Evaluation, MLLM Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/when_helpers_become_hazards_a_benchmark_for_analyzing_multimodal_llm-powered_saf/](https://en.papernotes.org/ACL2026/llm_safety/when_helpers_become_hazards_a_benchmark_for_analyzing_multimodal_llm-powered_saf/)  
 
 ## TL;DR
 This paper proposes the SaLAD benchmark, comprising 2013 real-world image-text samples across 10 daily life categories. It evaluates the ability of Multimodal Large Language Models (MLLMs) to identify implicit safety risks and provide safety warnings during daily assistance, revealing that even the strongest models achieve only 57.2% accuracy on unsafe queries.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b99fb964ad4c15f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACT as Human: Multimodal Large Language Model Data Annotation with Critical Thinking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.09833](https://arxiv.org/abs/2511.09833)  
 **Code**: None  
 **Area**: Data Annotation / MLLM Applications
-**Keywords**: data annotation, critical thinking, MLLM, error estimation, human-in-the-loop
+**Keywords**: data annotation, critical thinking, MLLM, error estimation, human-in-the-loop  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/)  
 
 ## TL;DR
 This paper proposes ACT (Annotation with Critical Thinking), a data pipeline in which an MLLM annotates all samples in bulk, a second MLLM acting as a critic estimates the error probability of each annotation, and only high-suspicion samples are routed to human reviewers. Combined with a theoretically derived ACT loss function, the approach achieves 70–90% reduction in human annotation cost across six cross-modal datasets while maintaining a downstream performance gap of less than 2%.

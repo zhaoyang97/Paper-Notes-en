@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3edc48c1d2cbda5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/learning_uncertainty_from_sequential_internal_dispersion_in_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/learning_uncertainty_from_sequential_internal_dispersion_in_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Uncertainty from Sequential Internal Dispersion in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15741](https://arxiv.org/abs/2604.15741)  
 **Code**: [GitHub](https://github.com/ponhvoan/internal-variance)  
 **Area**: Uncertainty Estimation / Hallucination Detection  
-**Keywords**: Uncertainty Estimation, Hallucination Detection, Hidden State Variance, Sequence Aggregation, Internal Representation Dispersion
+**Keywords**: Uncertainty Estimation, Hallucination Detection, Hidden State Variance, Sequence Aggregation, Internal Representation Dispersion  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/learning_uncertainty_from_sequential_internal_dispersion_in_large_language_model/](https://en.papernotes.org/ACL2026/llm_safety/learning_uncertainty_from_sequential_internal_dispersion_in_large_language_model/)  
 
 ## TL;DR
 

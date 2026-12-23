@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8fa749376cc99cd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Sparse-View 3D Reconstruction from Unconstrained Images
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8fa749376cc99cd9
 **Code**: https://genwildsplat.github.io/ (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Sparse-view reconstruction, Feedforward 3D Gaussians, Appearance disentanglement, Occlusion handling, Curriculum learning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/](https://en.papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/)  
 
 ## TL;DR
 GenWildSplat transforms "in-the-wild internet photo reconstruction" from per-scene optimization into a single feedforward pass: given 2–6 pose-free, variably-lit sparse images with transient occlusions (pedestrians, vehicles), it predicts 3D Gaussians with controllable appearance in under 3 seconds. By employing an appearance adapter for color modulation in 3D space, segmentation masks to filter transients, and a three-stage curriculum learning strategy for stability, it achieves PSNR scores on MegaScenes that surpass optimization-based methods requiring hours of computation.

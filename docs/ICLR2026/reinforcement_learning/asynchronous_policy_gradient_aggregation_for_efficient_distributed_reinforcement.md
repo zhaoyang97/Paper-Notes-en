@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: beb6c685b7115034
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asynchronous Policy Gradient Aggregation for Efficient Distributed Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: beb6c685b7115034
 **Code**: Not disclosed  
 **Area**: Reinforcement Learning / Distributed Reinforcement Learning  
 **Keywords**: Asynchronous Policy Gradient, Distributed RL, NIGT, Communication Efficiency, Heterogeneous Computing  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/](https://en.papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/)  
 
 ## TL;DR
 This paper adapts normalized implicit gradient transport (NIGT) into an asynchronously aggregatable distributed policy gradient algorithm. It proposes Rennala NIGT for homogeneous environments and Malenia NIGT for heterogeneous environments. Both theoretical complexity and MuJoCo experiments demonstrate that these methods better utilize fast workers, handle slow communication, and manage heterogeneous environments compared to AFedPG.

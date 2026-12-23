@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c1cc568266ad7c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/disentangled_world_models_learning_to_transfer_semantic_knowledge_from_distracti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/disentangled_world_models_learning_to_transfer_semantic_knowledge_from_distracti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangled World Models: Learning to Transfer Semantic Knowledge from Distracting Videos for Reinforcement Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08751](https://arxiv.org/abs/2503.08751)  
 **Code**: [https://qiwang067.github.io/diswm](https://qiwang067.github.io/diswm)  
 **Area**: Video Generation
-**Keywords**: Visual Reinforcement Learning, World Models, Disentangled Representation, Knowledge Transfer, Latent Space Distillation
+**Keywords**: Visual Reinforcement Learning, World Models, Disentangled Representation, Knowledge Transfer, Latent Space Distillation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/disentangled_world_models_learning_to_transfer_semantic_knowledge_from_distracti/](https://en.papernotes.org/ICCV2025/video_generation/disentangled_world_models_learning_to_transfer_semantic_knowledge_from_distracti/)  
 
 ## TL;DR
 

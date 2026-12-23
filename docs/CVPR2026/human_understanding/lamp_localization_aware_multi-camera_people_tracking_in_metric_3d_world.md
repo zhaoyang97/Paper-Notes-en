@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e24865835940e72d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/lamp_localization_aware_multi-camera_people_tracking_in_metric_3d_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/lamp_localization_aware_multi-camera_people_tracking_in_metric_3d_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # LAMP: Localization Aware Multi-camera People Tracking in Metric 3D World
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.05390](https://arxiv.org/abs/2605.05390)  
 **Code**: https://facebookresearch.github.io/LAMP (Project page, committed to open-sourcing models and code)  
 **Area**: Human Understanding / 3D Human Motion Tracking / Egocentric Perception  
-**Keywords**: Multi-camera Headset, World-frame Motion Tracking, Ray Lifting, SMPL, Spatio-temporal Transformer
+**Keywords**: Multi-camera Headset, World-frame Motion Tracking, Ray Lifting, SMPL, Spatio-temporal Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/lamp_localization_aware_multi-camera_people_tracking_in_metric_3d_world/](https://en.papernotes.org/CVPR2026/human_understanding/lamp_localization_aware_multi-camera_people_tracking_in_metric_3d_world/)  
 
 ## TL;DR
 LAMP leverages the known 6-DoF poses of a headset to lift 2D human keypoints detected across multiple cameras into a unified world-frame 3D ray cloud at an early stage. A spatio-temporal Transformer then fits human SMPL motion directly to this ray cloud. This "lift-then-fit" paradigm completely decouples the wearer's head motion from the observed person's motion, achieving SOTA performance on monocular benchmarks and significantly outperforming baselines in multi-camera egocentric scenarios.

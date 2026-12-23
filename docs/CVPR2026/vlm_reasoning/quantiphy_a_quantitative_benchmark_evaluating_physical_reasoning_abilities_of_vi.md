@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78a1572da965b8d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/quantiphy_a_quantitative_benchmark_evaluating_physical_reasoning_abilities_of_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/quantiphy_a_quantitative_benchmark_evaluating_physical_reasoning_abilities_of_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # QUANTIPHY: A Quantitative Benchmark Evaluating Physical Reasoning Abilities of Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Puyin_QUANTIPHY_A_Quantitative_Benchmark_Evaluating_Physical_Reasoning_Abilities_of_Vision-Language_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Physical reasoning, kinematic inference, quantitative evaluation, VLM benchmark, video understanding
+**Keywords**: Physical reasoning, kinematic inference, quantitative evaluation, VLM benchmark, video understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/quantiphy_a_quantitative_benchmark_evaluating_physical_reasoning_abilities_of_vi/](https://en.papernotes.org/CVPR2026/vlm_reasoning/quantiphy_a_quantitative_benchmark_evaluating_physical_reasoning_abilities_of_vi/)  
 
 ## TL;DR
 QUANTIPHY is the first **quantitative** benchmark evaluating the physical reasoning abilities of VLMs. Given a video and a single physical prior of an object (size / velocity / acceleration in real-world units), the model is required to infer the **numerical values** of the target object's kinematic quantities. Using 3.3K+ video-text instances and numerical ground truths, it reveals a gap where current VLMs are "linguistically plausible but numerically systematically incorrect"—they rely more on pre-trained world knowledge rather than faithfully using the given visual and textual inputs.

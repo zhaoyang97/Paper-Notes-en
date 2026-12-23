@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 61fa56529bf6a497
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALSO: Adversarial Online Strategy Optimization for Social Agents
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 61fa56529bf6a497
 **Code**: https://github.com/Babylonehy/ALSO  
 **Area**: Multi-Agent / Social Intelligence  
 **Keywords**: LLM Social Intelligence, Multi-Agent Simulation, Online Strategy Optimization, Adversarial Multi-Armed Bandit, Sotopia  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/](https://en.papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/)  
 
 ## TL;DR
 ALSO models dynamic strategy selection in LLM social intelligence simulations as an adversarial online bandit. It utilizes a lightweight reward surrogate model to generalize sparse feedback from dialogue history, improving the overall score on Sotopia-Hard from 3.02 to 3.53, with significant gains in the relationship dimension.

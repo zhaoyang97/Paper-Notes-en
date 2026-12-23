@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 872dbb359f7de86a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # W2W: Language-Model-Based Trajectory Prediction with Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Code**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_W2W_Language-Model-Based_Trajectory_Prediction_with_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/VoyagerXu21/W2W  
 **Area**: Autonomous Driving / Pedestrian Trajectory Prediction  
-**Keywords**: Trajectory Prediction, Language Models, Reinforcement Learning, PPO, Scene Compliance
+**Keywords**: Trajectory Prediction, Language Models, Reinforcement Learning, PPO, Scene Compliance  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/](https://en.papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/)  
 
 
 ## TL;DR

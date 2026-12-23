@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da6167077f549c17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVBench: Towards Unified Evaluation for Video Foundation Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_UniVBench_Towards_Unified_Evaluation_for_Video_Foundation_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/JianhuiWei7/UniVBench  
 **Area**: Video Understanding / Video Foundation Model Evaluation  
-**Keywords**: Unified Video Models, Evaluation Benchmark, Agentic Evaluation, Video Reconstruction, Multi-shot
+**Keywords**: Unified Video Models, Evaluation Benchmark, Agentic Evaluation, Video Reconstruction, Multi-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/](https://en.papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/)  
 
 ## TL;DR
 UniVBench utilizes 200 human-crafted, copyright-free multi-shot videos and an agentic evaluation system, UniV-Eval, to evaluate video understanding, generation, editing, and the newly proposed "video reconstruction" within a single framework. It is the first to provide a unified answer to whether unified video models truly excel in both perception and generation.

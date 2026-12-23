@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2da2840fbc1b70a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/recurrent_kif_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/recurrent_kif_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recurrent Knowledge Identification and Fusion for Language Model Continual Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17510](https://arxiv.org/abs/2502.17510)  
 **Code**: [https://github.com/WoodScene/Recurrent_KIF](https://github.com/WoodScene/Recurrent_KIF)  
 **Area**: Continual Learning / LLM Efficiency  
-**Keywords**: Continual Learning, Knowledge Fusion, Parameter Importance, Catastrophic Forgetting, Model Merging
+**Keywords**: Continual Learning, Knowledge Fusion, Parameter Importance, Catastrophic Forgetting, Model Merging  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/recurrent_kif_continual_learning/](https://en.papernotes.org/ACL2025/llm_nlp/recurrent_kif_continual_learning/)  
 
 ## TL;DR
 

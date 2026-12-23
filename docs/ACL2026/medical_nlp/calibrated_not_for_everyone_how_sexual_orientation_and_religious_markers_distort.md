@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caf5985b93282046
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/calibrated_not_for_everyone_how_sexual_orientation_and_religious_markers_distort/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/calibrated_not_for_everyone_how_sexual_orientation_and_religious_markers_distort/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrated? Not for Everyone: How Sexual Orientation and Religious Markers Distort LLM Accuracy and Confidence in Medical QA
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17316](https://arxiv.org/abs/2604.17316)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: Calibration Bias, Social Identity Markers, Medical QA, Uncertainty Estimation, Intersectionality
+**Keywords**: Calibration Bias, Social Identity Markers, Medical QA, Uncertainty Estimation, Intersectionality  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/calibrated_not_for_everyone_how_sexual_orientation_and_religious_markers_distort/](https://en.papernotes.org/ACL2026/medical_nlp/calibrated_not_for_everyone_how_sexual_orientation_and_religious_markers_distort/)  
 
 ## TL;DR
 

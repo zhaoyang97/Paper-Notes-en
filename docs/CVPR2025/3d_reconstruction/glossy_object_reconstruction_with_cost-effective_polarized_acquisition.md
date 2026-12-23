@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 096ff26ebc7c8299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Glossy Object Reconstruction with Cost-effective Polarized Acquisition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.07025](https://arxiv.org/abs/2504.07025)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Glossy object reconstruction, polarization imaging, neural implicit surfaces, cost-effective acquisition, reflectance decomposition
+**Keywords**: Glossy object reconstruction, polarization imaging, neural implicit surfaces, cost-effective acquisition, reflectance decomposition  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/](https://en.papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/)  
 
 ## TL;DR
 A cost-effective polarization-assisted 3D reconstruction method is proposed. By simply adding a linear polarizer in front of a standard RGB camera and capturing one polarization image per viewpoint (without the need for polarizing angle calibration), the method recovers high-fidelity geometry and reflectance decomposition of glossy objects via end-to-end optimization of polarization rendering loss in a neural implicit field.

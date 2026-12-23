@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5e9695f2ce979063
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/sotopia-ensuremathomega_dynamic_strategy_injection_learning_and_social_instructi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/sotopia-ensuremathomega_dynamic_strategy_injection_learning_and_social_instructi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOTOPIA-Ω: Dynamic Strategy Injection Learning and Social Instruction Following Evaluation for Social Agents
 
 **Conference**: ACL 2025 (Main)  
 **arXiv**: [2502.15538](https://arxiv.org/abs/2502.15538)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Social Agents, Strategy Injection, Social Instruction Following, Dialogue Data Construction, Negotiation Theory
+**Keywords**: Social Agents, Strategy Injection, Social Instruction Following, Dialogue Data Construction, Negotiation Theory  
+**Web**: [https://en.papernotes.org/ACL2025/others/sotopia-ensuremathomega_dynamic_strategy_injection_learning_and_social_instructi/](https://en.papernotes.org/ACL2025/others/sotopia-ensuremathomega_dynamic_strategy_injection_learning_and_social_instructi/)  
 
 ## TL;DR
 

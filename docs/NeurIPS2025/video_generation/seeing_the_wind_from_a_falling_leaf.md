@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f0ff44429ba0be0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing the Wind from a Falling Leaf
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00762](https://arxiv.org/abs/2512.00762)  
 **Code**: [Project Page](https://chaoren2357.github.io/seeingthewind/)  
 **Area**: Video Generation
-**Keywords**: Invisible Force Field Recovery, Differentiable Physics Simulation, Inverse Graphics, 3D Gaussian, Causal Triplane
+**Keywords**: Invisible Force Field Recovery, Differentiable Physics Simulation, Inverse Graphics, 3D Gaussian, Causal Triplane  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/](https://en.papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7f1e4738a223e6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODE-GS: Latent ODEs for Dynamic Scene Extrapolation with 3D Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XlRbpFj3lJ](https://openreview.net/forum?id=XlRbpFj3lJ)  
 **Code**: https://github.com/preacherwhite/ODE-GS (Available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Dynamic Scene Extrapolation, Neural ODE, Latent ODE, Sequence Prediction
+**Keywords**: 3D Gaussian Splatting, Dynamic Scene Extrapolation, Neural ODE, Latent ODE, Sequence Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/)  
 
 ## TL;DR
 ODE-GS decouples "reconstruction" and "future prediction" for dynamic 3D Gaussian Splatting: it first trains a temporal deformation model to generate Gaussian parameter trajectories within the observation window, then utilizes a Transformer + Neural ODE to extrapolate past trajectories into future timestamps in a continuous latent space. This approach avoids out-of-distribution (OOD) failures caused by "timestamp conditioning," improving extrapolation metrics on D-NeRF, NVFi, and HyperNeRF by an average of approximately 19.8%.

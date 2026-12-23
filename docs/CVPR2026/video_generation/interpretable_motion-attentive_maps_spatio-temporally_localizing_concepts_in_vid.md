@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39a2d6b0a6f56248
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # I'm a Map! Interpretable Motion-Attentive Maps: Spatio-Temporally Localizing Concepts in Video Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02919](https://arxiv.org/abs/2603.02919)  
 **Code**: [https://github.com/youngjun-jun/IMAP](https://github.com/youngjun-jun/IMAP)  
 **Area**: Video Generation  
-**Keywords**: Video Diffusion Models, Interpretability, Motion Localization, Attention Analysis, Saliency Maps
+**Keywords**: Video Diffusion Models, Interpretability, Motion Localization, Attention Analysis, Saliency Maps  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/](https://en.papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/)  
 
 ## TL;DR
 IMAP (Interpretable Motion-Attentive Maps) is proposed as a training-free framework consisting of two modules: GramCol for spatial localization and Motion Head Selection for temporal localization. It extracts spatio-temporal saliency maps of motion concepts from Video DiTs, outperforming existing methods in motion localization and zero-shot video semantic segmentation.

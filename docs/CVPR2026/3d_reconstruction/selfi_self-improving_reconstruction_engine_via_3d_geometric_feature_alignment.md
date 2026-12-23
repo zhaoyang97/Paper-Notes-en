@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47f2b7e26622d8f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selfi: Self-improving Reconstruction Engine via 3D Geometric Feature Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Selfi_Self-improving_Reconstruction_Engine_via_3D_Geometric_Feature_Alignment_CVPR_2026_paper.html)  
 **Code**: Project Page https://denghilbert.github.io/selfi  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: New View Synthesis, 3D Vision Foundation Models, Feature Alignment, Gaussian Splatting, Pose-free Reconstruction
+**Keywords**: New View Synthesis, 3D Vision Foundation Models, Feature Alignment, Gaussian Splatting, Pose-free Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/](https://en.papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/)  
 
 ## TL;DR
 Selfi freezes 3D Vision Foundation Models (VFMs) like VGGT as a backbone and trains only a lightweight feature adapter. By using the depth and pose output by VGGT itself as pseudo-labels and distilling features into a "geometrically aligned" space through re-projection consistency loss, it transforms a foundation model not originally designed for high-fidelity rendering into a SOTA engine for pose-free New View Synthesis (NVS) and camera pose estimation, achieving zero 3D ground truth supervision throughout the process.

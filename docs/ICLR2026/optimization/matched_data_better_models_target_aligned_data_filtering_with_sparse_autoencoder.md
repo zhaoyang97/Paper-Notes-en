@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7062990a087cac44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matched Data, Better Models: Target Aligned Data Filtering with Sparse Autoencoders
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7062990a087cac44
 **Code**: To be confirmed  
 **Area**: Data Filtering / Submodular Optimization / Vision-Language Pre-training  
 **Keywords**: Data selection, Sparse Autoencoders, Submodular Optimization, Distribution Matching, CLIP, DataComp  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/](https://en.papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/)  
 
 ## TL;DR
 Sparse Autoencoders (SAEs) are used to decompose CLIP features into "countable" monosemantic concepts. Data filtering is then modeled as a submodular maximization problem (SDM) where the concept distribution of a selected subset is aligned with a target distribution. On DataComp-medium, this approach approaches state-of-the-art performance with fewer samples and $5\times$ fewer GPU hours.

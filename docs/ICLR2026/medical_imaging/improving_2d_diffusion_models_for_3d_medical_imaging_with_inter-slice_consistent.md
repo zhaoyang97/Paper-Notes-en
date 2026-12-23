@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19bc1934ba3a560b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving 2D Diffusion Models for 3D Medical Imaging with Inter-Slice Consistent Stochasticity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.04162](https://arxiv.org/abs/2602.04162)  
 **Code**: [GitHub](https://github.com/duchenhe/ISCS)  
 **Area**: Medical Imaging/Diffusion Models  
-**Keywords**: 3D Medical Reconstruction, 2D Diffusion Models, Inter-slice Consistency, Spherical Linear Interpolation, Plug-and-play
+**Keywords**: 3D Medical Reconstruction, 2D Diffusion Models, Inter-slice Consistency, Spherical Linear Interpolation, Plug-and-play  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent/](https://en.papernotes.org/ICLR2026/medical_imaging/improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2627e32427d4b096
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/pigdreamer_privileged_information_guided_world_models_for_safe_partially_observa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/pigdreamer_privileged_information_guided_world_models_for_safe_partially_observa/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIGDreamer: Privileged Information Guided World Models for Safe Partially Observable RL
 
 **Conference**: ICML 2025  
 **arXiv**: [2508.02159](https://arxiv.org/abs/2508.02159)  
 **Code**: [https://github.com/hggforget/PIGDreamer](https://github.com/hggforget/PIGDreamer)  
 **Area**: Reinforcement Learning  
-**Keywords**: Safe Reinforcement Learning, World Models, Partial Observability, Privileged Information, Asymmetric Actor-Critic
+**Keywords**: Safe Reinforcement Learning, World Models, Partial Observability, Privileged Information, Asymmetric Actor-Critic  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/pigdreamer_privileged_information_guided_world_models_for_safe_partially_observa/](https://en.papernotes.org/ICML2025/reinforcement_learning/pigdreamer_privileged_information_guided_world_models_for_safe_partially_observa/)  
 
 ## TL;DR
 

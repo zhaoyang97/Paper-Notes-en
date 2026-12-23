@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4448b9efa4e2aa90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # VL-RouterBench: A Benchmark for Vision-Language Model Routing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.23562](https://arxiv.org/abs/2512.23562)  
 **Code**: [https://github.com/VL-RouterBench](https://github.com/VL-RouterBench)  
 **Area**: Multimodal VLM  
-**Keywords**: Model routing, VLM, benchmark, efficiency-quality tradeoff, multi-model selection
+**Keywords**: Model routing, VLM, benchmark, efficiency-quality tradeoff, multi-model selection  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/)  
 
 ## TL;DR
 This paper introduces VL-RouterBench, the first systematic routing benchmark for Vision-Language Models (VLMs), covering 14 datasets, 17 candidate models, and 519,180 sample-model pairs. It evaluates 10 routing methods and reveals a significant performance gap between the current optimal routers and the ideal Oracle.

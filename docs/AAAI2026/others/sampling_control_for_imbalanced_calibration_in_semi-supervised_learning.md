@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4f7641639b2ca2b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/sampling_control_for_imbalanced_calibration_in_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/sampling_control_for_imbalanced_calibration_in_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sampling Control for Imbalanced Calibration in Semi-Supervised Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18773](https://arxiv.org/abs/2511.18773)  
 **Code**: [https://github.com/Sheldon04/SC-SSL](https://github.com/Sheldon04/SC-SSL)  
 **Area**: Semi-Supervised Learning / Class Imbalance
-**Keywords**: semi-supervised learning, class imbalance, sampling control, pseudo-labels, calibration
+**Keywords**: semi-supervised learning, class imbalance, sampling control, pseudo-labels, calibration  
+**Web**: [https://en.papernotes.org/AAAI2026/others/sampling_control_for_imbalanced_calibration_in_semi-supervised_learning/](https://en.papernotes.org/AAAI2026/others/sampling_control_for_imbalanced_calibration_in_semi-supervised_learning/)  
 
 ## TL;DR
 

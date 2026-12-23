@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d998d154fa563a26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/) for clean math rendering, diagrams, and cross-venue search.
+
 # VCU-Bridge: Hierarchical Visual Connotation Understanding via Semantic Bridging
 
 **Conference**: CVPR 2026  
 **Code**: [vcu-bridge.github.io](https://vcu-bridge.github.io)  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_VCU-Bridge_Hierarchical_Visual_Connotation_Understanding_via_Semantic_Bridging_CVPR_2026_paper.html)  
 **Area**: Multi-modal VLM / Benchmark / Instruction Tuning  
-**Keywords**: Hierarchical visual understanding, Semantic bridging, Visual connotation, MCTS data generation, MLLM diagnosis
+**Keywords**: Hierarchical visual understanding, Semantic bridging, Visual connotation, MCTS data generation, MLLM diagnosis  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/)  
 
 ## TL;DR
 VCU-Bridge proposes a three-layer progressive visual connotation understanding framework ("Foundational Perception → Semantic Bridging → Abstract Connotation") along with HVCU-Bench for layer-wise diagnosis. The study finds that MLLM performance consistently declines as the reasoning hierarchy ascends. By utilizing MCTS-guided instruction tuning data to strengthen low-level perception, the approach achieves improvements on this benchmark and an average gain of +2.53% on general benchmarks (+7.26% on MMStar).

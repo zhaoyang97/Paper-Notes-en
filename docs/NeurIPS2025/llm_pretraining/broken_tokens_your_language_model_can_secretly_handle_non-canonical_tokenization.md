@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7d12dc8917254b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/broken_tokens_your_language_model_can_secretly_handle_non-canonical_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/broken_tokens_your_language_model_can_secretly_handle_non-canonical_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Broken Tokens: Your Language Model Can Secretly Handle Non-Canonical Tokenization
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.19004](https://arxiv.org/abs/2506.19004)  
 **Code**: Available  
 **Area**: LLM Pretraining
-**Keywords**: non-canonical tokenization, character-level, robustness, embedding space, vocabulary attack
+**Keywords**: non-canonical tokenization, character-level, robustness, embedding space, vocabulary attack  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/broken_tokens_your_language_model_can_secretly_handle_non-canonical_tokenization/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/broken_tokens_your_language_model_can_secretly_handle_non-canonical_tokenization/)  
 
 ## TL;DR
 This paper reveals that LLMs can secretly handle non-canonical tokenizations (e.g., splitting "Hello" into "He"+"llo" instead of the canonical whole-word token)—even when the input token sequence differs from training, models exhibit surprising robustness. This capability stems from the property that sub-word embeddings in the embedding space can linearly combine to approximate whole-word embeddings.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0bd39fae105c5d4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/an_analysis_of_datasets_metrics_and_models_in_keyphrase_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/an_analysis_of_datasets_metrics_and_models_in_keyphrase_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Analysis of Datasets, Metrics and Models in Keyphrase Generation
 
 **Conference**: ACL 2025 (GEM²)  
 **arXiv**: [2506.10346](https://arxiv.org/abs/2506.10346)  
 **Code**: None (but pre-trained models are released)  
 **Area**: Others (NLP / Information Retrieval)  
-**Keywords**: Keyphrase Generation, Dataset Analysis, Evaluation Metrics, Pre-trained Language Models, Survey and Analysis
+**Keywords**: Keyphrase Generation, Dataset Analysis, Evaluation Metrics, Pre-trained Language Models, Survey and Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/others/an_analysis_of_datasets_metrics_and_models_in_keyphrase_generation/](https://en.papernotes.org/ACL2025/others/an_analysis_of_datasets_metrics_and_models_in_keyphrase_generation/)  
 
 ## TL;DR
 

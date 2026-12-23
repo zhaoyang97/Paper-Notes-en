@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5f8f4c374bbfc453
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/hallucination/halloc_token-level_localization_of_hallucinations_for_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/hallucination/halloc_token-level_localization_of_hallucinations_for_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HalLoc: Token-Level Localization of Hallucinations for Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.10286](https://arxiv.org/abs/2506.10286)  
 **Code**: [GitHub](https://github.com/dbsltm/cvpr25_halloc)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, Token-Level Localization, Probabilistic Detection, Plug-and-Play, VLM Reliability
+**Keywords**: Hallucination Detection, Token-Level Localization, Probabilistic Detection, Plug-and-Play, VLM Reliability  
+**Web**: [https://en.papernotes.org/CVPR2025/hallucination/halloc_token-level_localization_of_hallucinations_for_vision_language_models/](https://en.papernotes.org/CVPR2025/hallucination/halloc_token-level_localization_of_hallucinations_for_vision_language_models/)  
 
 ## TL;DR
 

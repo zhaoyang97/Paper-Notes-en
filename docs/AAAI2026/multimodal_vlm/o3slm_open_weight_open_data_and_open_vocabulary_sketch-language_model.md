@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75c525c5b206eed8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # O3SLM: Open Weight, Open Data, and Open Vocabulary Sketch-Language Model
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14368](https://arxiv.org/abs/2511.14368)  
 **Code**: [Project Page](https://vcl-iisc.github.io/O3SLM/)  
 **Area**: Multimodal VLM
-**Keywords**: Sketch understanding, large vision-language model, sketch-image-text alignment, open vocabulary, instruction tuning
+**Keywords**: Sketch understanding, large vision-language model, sketch-image-text alignment, open vocabulary, instruction tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/](https://en.papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/)  
 
 ## TL;DR
 This paper constructs a large-scale sketch-image-instruction triplet dataset, SketchVCL (600K pretraining + 215K fine-tuning samples), and trains O3SLM — the first open-source large vision-language model capable of fluently understanding hand-drawn sketches across four tasks: detection, counting, retrieval, and VQA — substantially outperforming existing LVLMs on all tasks.

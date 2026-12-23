@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a715c83423637d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving the Convergence Rate of Ray Search Optimization for Query-Efficient Hard-Label Attacks
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2512.21241](https://arxiv.org/abs/2512.21241)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Hard-label attack, black-box adversarial, query efficiency, momentum acceleration, surrogate model
+**Keywords**: Hard-label attack, black-box adversarial, query efficiency, momentum acceleration, surrogate model  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/](https://en.papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/)  
 
 ## TL;DR
 

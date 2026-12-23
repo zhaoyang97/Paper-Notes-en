@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 904b19fd4d284d13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constitutional Classifiers: Defending Against Universal Jailbreaks Across Thousands of Hours of Red Teaming
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.18837](https://arxiv.org/abs/2501.18837)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: Jailbreak Defense, Constitutional Classifiers, Red Teaming, LLM Safety, Adversarial Robustness
+**Keywords**: Jailbreak Defense, Constitutional Classifiers, Red Teaming, LLM Safety, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/](https://en.papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/)  
 
 ## TL;DR
 Anthropic proposes "Constitutional Classifiers", which train input/output safety classifiers by generating synthetic training data from natural language safety principles (constitutions). In over 3000 hours of professional red teaming, no universal jailbreak attacks were discovered, while only incurring a 0.38% increase in over-refusal rate and a 23.7% inference overhead.

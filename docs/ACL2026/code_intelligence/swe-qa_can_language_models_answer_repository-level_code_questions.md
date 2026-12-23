@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e293ed90e9bfef72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-QA: Can Language Models Answer Repository-level Code Questions?
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2509.14635](https://arxiv.org/abs/2509.14635)  
 **Code**: https://github.com/peng-weihan/SWE-QA-Bench  
 **Area**: Code Intelligence / Repository-level QA  
-**Keywords**: Repository-level Code Understanding, Code QA, RAG, Software Engineering Agent, SWE-Bench
+**Keywords**: Repository-level Code Understanding, Code QA, RAG, Software Engineering Agent, SWE-Bench  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/](https://en.papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/)  
 
 ## TL;DR
 SWE-QA constructs a repository-level code question-answering benchmark covering 15 real-world Python repositories and 720 high-quality QA pairs. It induces question types from GitHub issues and validates answers through human experts. Experiments show that vanilla LLMs direct prompting is weak, and only RAG or tool-integrated agents like OpenHands/SWE-agent can approach the demands of real-world development QA.

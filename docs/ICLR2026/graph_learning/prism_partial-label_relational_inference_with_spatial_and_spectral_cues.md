@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd70896732d9a44e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Partial-label Relational Inference with Spatial and Spectral Cues
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m2MeiYOJED](https://openreview.net/forum?id=m2MeiYOJED)  
 **Code**: TBD  
 **Area**: Graph Learning / Weakly Supervised Learning / Graph Classification  
-**Keywords**: Partial-label learning, Graph Neural Networks, Spectral graphs, Label propagation, Relational inference
+**Keywords**: Partial-label learning, Graph Neural Networks, Spectral graphs, Label propagation, Relational inference  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/](https://en.papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/)  
 
 ## TL;DR
 PRISM addresses the Partial-label Graph Learning (PLGL) problem, where each graph is assigned a candidate label set containing the ground truth. By extracting spatial cues through prototype-guided substructure alignment and spectral cues via multi-band spectral attention, the model constructs a hybrid relationship graph. It then performs iterative label propagation under candidate constraints to effectively disambiguate labels, significantly outperforming existing weakly supervised graph classification methods across various noise levels.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ea7d9dfd5a62ebd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyGenar: An LLM-Driven Hybrid Genetic Algorithm for Few-Shot Grammar Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16978](https://arxiv.org/abs/2505.16978)  
 **Code**: [https://github.com/RutaTang/HyGenar](https://github.com/RutaTang/HyGenar)  
 **Area**: LLM NLP / Grammar Induction  
-**Keywords**: Grammar Generation, BNF, Few-Shot, Genetic Algorithm, Context-Free Grammar
+**Keywords**: Grammar Generation, BNF, Few-Shot, Genetic Algorithm, Context-Free Grammar  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/](https://en.papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/)  
 
 ## TL;DR
 Constructs a grammar generation dataset comprising 540 challenges, designs 6 evaluation metrics, and proposes HyGenar, an LLM-driven hybrid genetic algorithm, significantly improving LLMs' ability to generate BNF grammars from few-shot examples.

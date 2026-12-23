@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3faa962e19067b4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2603.02556](https://arxiv.org/abs/2603.02556)  
 **Code**: [https://github.com/zhiyupan42/VC-STaR](https://github.com/zhiyupan42/VC-STaR)  
 **Area**: Multimodal VLM / Visual Reasoning  
-**Keywords**: visual reasoning, self-improving, visual contrast, hallucination mitigation, contrastive VQA pairs
+**Keywords**: visual reasoning, self-improving, visual contrast, hallucination mitigation, contrastive VQA pairs  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/](https://en.papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/)  
 
 ## TL;DR
 The authors propose VC-STaR (Visual Contrastive Self-Taught Reasoner). Based on the observation that "VLMs see more accurately when contrasting two similar images," they design a contrastive self-improving framework: by constructing contrastive VQA pairs, the model generates more faithful visual analysis during comparison. An LLM then integrates this contrastive analysis into the reasoning path to produce the high-quality visual reasoning dataset VisCoR-55K. After fine-tuning, performance improves by 5.7% on MMVP and 3.2% on Hallusion.

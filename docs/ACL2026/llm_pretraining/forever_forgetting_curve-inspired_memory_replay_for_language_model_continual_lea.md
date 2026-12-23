@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a98ba0fa14b8dfe9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/forever_forgetting_curve-inspired_memory_replay_for_language_model_continual_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/forever_forgetting_curve-inspired_memory_replay_for_language_model_continual_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03938](https://arxiv.org/abs/2601.03938)  
 **Code**: https://github.com/WoodScene/FOREVER  
 **Area**: Continual Learning / LLM / Memory Replay  
-**Keywords**: Forgetting Curve, Model Time, Parameter Update Dynamics, Spaced Repetition, Catastrophic Forgetting
+**Keywords**: Forgetting Curve, Model Time, Parameter Update Dynamics, Spaced Repetition, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/forever_forgetting_curve-inspired_memory_replay_for_language_model_continual_lea/](https://en.papernotes.org/ACL2026/llm_pretraining/forever_forgetting_curve-inspired_memory_replay_for_language_model_continual_lea/)  
 
 ## TL;DR
 The authors realign the "spaced repetition" concept of the Ebbinghaus forgetting curve from "training steps" to "model time" (accumulated parameter update norm $\Delta_t = \|\Theta_t - \Theta_{t-1}\|_2$). Specifically, cumulative model time $\tau_t$ determines **when to replay**, while the instability ratio $r_t$ (current update intensity $\mu_t$ vs. baseline $\mu_0$) adaptively controls **how to replay** (regularization strength). The method consistently outperforms SOTA across 3 CL benchmarks and 4 backbones (0.6B–13B), achieving OP +1.2% and BWT +0.9% over the strongest baseline VBM.

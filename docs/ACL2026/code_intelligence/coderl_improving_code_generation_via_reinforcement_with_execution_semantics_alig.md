@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2555fd1563583da7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/coderl_improving_code_generation_via_reinforcement_with_execution_semantics_alig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/coderl_improving_code_generation_via_reinforcement_with_execution_semantics_alig/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeRL+: Improving Code Generation via Reinforcement with Execution Semantics Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.18471](https://arxiv.org/abs/2510.18471)  
 **Code**: [https://github.com/jiangxxxue/CODERLPLUS](https://github.com/jiangxxxue/CODERLPLUS)  
 **Area**: Code Generation / Reinforcement Learning  
-**Keywords**: Code generation, execution semantics alignment, RLVR, GRPO, program execution trajectories
+**Keywords**: Code generation, execution semantics alignment, RLVR, GRPO, program execution trajectories  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/coderl_improving_code_generation_via_reinforcement_with_execution_semantics_alig/](https://en.papernotes.org/ACL2026/code_intelligence/coderl_improving_code_generation_via_reinforcement_with_execution_semantics_alig/)  
 
 ## TL;DR
 

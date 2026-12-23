@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebca4969ce17c169
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/function-to-style_guidance_of_llms_for_code_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/function-to-style_guidance_of_llms_for_code_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Function-to-Style Guidance of LLMs for Code Translation
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.11083](https://arxiv.org/abs/2507.11083)  
 **Code**: Yes (the paper mentions that the model and benchmark have been released)  
 **Area**: Code Intelligence  
-**Keywords**: code translation, LLM fine-tuning, functional learning, style learning, readability
+**Keywords**: code translation, LLM fine-tuning, functional learning, style learning, readability  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/function-to-style_guidance_of_llms_for_code_translation/](https://en.papernotes.org/ICML2025/code_intelligence/function-to-style_guidance_of_llms_for_code_translation/)  
 
 ## TL;DR
 F2STrans is proposed to progressively fine-tune LLMs in two stages: functional learning (correctness) and style learning (readability). This allows Qwen-1.5B to outperform prompt-enhanced Qwen-32B and GPT-4 on average across 20 code translation scenarios.

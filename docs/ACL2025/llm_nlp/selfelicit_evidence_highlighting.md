@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c4236e69b61ba476
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/selfelicit_evidence_highlighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/selfelicit_evidence_highlighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SelfElicit: Your Language Model Secretly Knows Where is the Relevant Evidence
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: c4236e69b61ba476
 **Code**: [ZhiningLiu1998/SelfElicit](https://github.com/ZhiningLiu1998/SelfElicit)  
 **Area**: Context Enhancement, QA  
 **Keywords**: Attention Analysis, Evidence Localization, Context Highlighting, Inference-time Enhancement, Training-free  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/selfelicit_evidence_highlighting/](https://en.papernotes.org/ACL2025/llm_nlp/selfelicit_evidence_highlighting/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e11e27d4d9a14f70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/position_theory_of_mind_benchmarks_are_broken_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/position_theory_of_mind_benchmarks_are_broken_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Theory of Mind Benchmarks are Broken for Large Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.19726](https://arxiv.org/abs/2412.19726)  
 **Code**: No public repository (not provided in the paper)  
 **Area**: LLM Evaluation  
-**Keywords**: Theory of Mind, LLM Evaluation, Multi-Agent Interaction, Functional Adaptation, Benchmark Reliability
+**Keywords**: Theory of Mind, LLM Evaluation, Multi-Agent Interaction, Functional Adaptation, Benchmark Reliability  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/position_theory_of_mind_benchmarks_are_broken_for_large_language_models/](https://en.papernotes.org/ICML2025/llm_evaluation/position_theory_of_mind_benchmarks_are_broken_for_large_language_models/)  
 
 ## TL;DR
 

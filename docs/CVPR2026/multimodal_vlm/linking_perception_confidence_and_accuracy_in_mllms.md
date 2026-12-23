@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e178f12d1aedff1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linking Perception, Confidence and Accuracy in MLLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12149](https://arxiv.org/abs/2603.12149)  
 **Code**: [https://github.com/anotherbricki/CA-TTS](https://github.com/anotherbricki/CA-TTS)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Confidence Calibration, Reinforcement Learning, Test-Time Scaling, Visual Perception
+**Keywords**: Multimodal Large Language Models, Confidence Calibration, Reinforcement Learning, Test-Time Scaling, Visual Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/)  
 
 ## TL;DR
 The study reveals severe confidence miscalibration in MLLMs (where accuracy plunges during visual input degradation but confidence remains unchanged). It proposes CDRL (Confidence-Driven RL based on original-noise image pairs) for perception sensitivity training and utilizes the calibrated confidence to implement Adaptive Test-Time Scaling (CA-TTS), achieving an average improvement of 8.8% across four benchmarks.

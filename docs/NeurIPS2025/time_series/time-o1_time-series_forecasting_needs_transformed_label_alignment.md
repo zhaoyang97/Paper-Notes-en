@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 58a65803f865bef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-O1: Time-Series Forecasting Needs Transformed Label Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17847](https://arxiv.org/abs/2505.17847)  
 **Code**: [Available](https://github.com/Master-PLC/Time-o1)  
 **Area**: Time Series Forecasting
-**Keywords**: Time Series, Learning Objective, Label Autocorrelation, SVD Transform, Decorrelation
+**Keywords**: Time Series, Learning Objective, Label Autocorrelation, SVD Transform, Decorrelation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/](https://en.papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/)  
 
 ## TL;DR
 

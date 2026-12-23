@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88bbcc23cd6de996
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/token-efficient_long-term_interest_sketching_and_internalized_reasoning_for_llm-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/token-efficient_long-term_interest_sketching_and_internalized_reasoning_for_llm-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token-Efficient Long-Term Interest Sketching and Internalized Reasoning for LLM-based Recommendation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NVrXCKaEjM](https://openreview.net/forum?id=NVrXCKaEjM)  
 **Code**: https://github.com/TommyDzh/SIREN  
 **Area**: Recommender Systems / LLM Reasoning  
-**Keywords**: LLM Recommendation, Rating Prediction, Long-term Interest Compression, Internalized Reasoning, GRPO
+**Keywords**: LLM Recommendation, Rating Prediction, Long-term Interest Compression, Internalized Reasoning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/token-efficient_long-term_interest_sketching_and_internalized_reasoning_for_llm-/](https://en.papernotes.org/ICLR2026/recommender/token-efficient_long-term_interest_sketching_and_internalized_reasoning_for_llm-/)  
 
 ## TL;DR
 This paper proposes SIREN, which uses "long-term interest sketches" to compress hundreds of user histories into a short sequence of "liked/disliked semantic topics" for LLMs. It employs a "two-stage training" process: first, learning explicit CoT reasoning via RL, and second, internalizing this reasoning into model parameters through hidden state alignment. This maintains CoT-level accuracy under answer-only decoding, reducing input tokens by 48.7% and inference latency by over 100× compared to CoT.

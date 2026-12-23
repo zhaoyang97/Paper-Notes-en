@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5ff6793423baf0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting LLM Output Length via Entropy-Guided Representations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3loQDtveWI](https://openreview.net/forum?id=3loQDtveWI)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency  
-**Keywords**: Output Length Prediction, Inference Scheduling, token entropy, soft-label regression, RL sampling
+**Keywords**: Output Length Prediction, Inference Scheduling, token entropy, soft-label regression, RL sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/](https://en.papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/)  
 
 ## TL;DR
 Instead of training independent auxiliary models to predict LLM output length, this paper reuses the main model's own hidden states. It employs Entropy-Guided Token Pooling (EGTP) for static prediction and Progressive Length Prediction (PLP) to handle "one-to-many" stochastic generation in scenarios like RL sampling. The authors release ForeLen, the first length prediction benchmark containing long-sequence, CoT, and RL data, on which the Mean Absolute Error (MAE) of the strongest baseline is reduced by 29.16% on average, significantly improving end-to-end throughput.

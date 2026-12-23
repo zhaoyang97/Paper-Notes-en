@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be251adaff999ecf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/preserving_clusters_in_prompt_learning_for_unsupervised_domain_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/preserving_clusters_in_prompt_learning_for_unsupervised_domain_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserving Clusters in Prompt Learning for Unsupervised Domain Adaptation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.11493](https://arxiv.org/abs/2506.11493)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Unsupervised Domain Adaptation, Prompt Learning, Optimal Transport, Cluster Preserving, CLIP
+**Keywords**: Unsupervised Domain Adaptation, Prompt Learning, Optimal Transport, Cluster Preserving, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/preserving_clusters_in_prompt_learning_for_unsupervised_domain_adaptation/](https://en.papernotes.org/CVPR2025/information_retrieval/preserving_clusters_in_prompt_learning_for_unsupervised_domain_adaptation/)  
 
 ## TL;DR
 

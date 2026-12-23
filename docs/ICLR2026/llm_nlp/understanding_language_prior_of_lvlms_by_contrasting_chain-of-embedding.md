@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50e907ddc4b09746
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/understanding_language_prior_of_lvlms_by_contrasting_chain-of-embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/understanding_language_prior_of_lvlms_by_contrasting_chain-of-embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Language Prior of LVLMs by Contrasting Chain-of-Embedding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23050](https://arxiv.org/abs/2509.23050)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Language Prior, Visual Integration Point, Large Vision Language Models, Representation Analysis, Interpretability
+**Keywords**: Language Prior, Visual Integration Point, Large Vision Language Models, Representation Analysis, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/understanding_language_prior_of_lvlms_by_contrasting_chain-of-embedding/](https://en.papernotes.org/ICLR2026/llm_nlp/understanding_language_prior_of_lvlms_by_contrasting_chain-of-embedding/)  
 
 ## TL;DR
 

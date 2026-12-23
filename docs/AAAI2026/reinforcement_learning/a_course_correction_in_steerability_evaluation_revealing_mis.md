@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1da60a060de7c1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Course Correction in Steerability Evaluation: Revealing Miscalibration and Side Effects in LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.23816](https://arxiv.org/abs/2505.23816)  
 **Code**: [https://github.com/MLD3/steerability](https://github.com/MLD3/steerability)  
 **Area**: Reinforcement Learning
-**Keywords**: steerability evaluation, side effects, miscalibration, RL fine-tuning, text rewriting
+**Keywords**: steerability evaluation, side effects, miscalibration, RL fine-tuning, text rewriting  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/)  
 
 ## TL;DR
 This paper proposes a multi-dimensional objective-space framework for evaluating LLM steerability, decomposing steering error into miscalibration and side effects (orthogonality). Experiments on text rewriting reveal that even the strongest LLMs produce severe side effects; prompt engineering proves ineffective, best-of-N sampling is prohibitively costly, and RL fine-tuning yields improvements but does not fully resolve the problem.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b7b8dccc25bfd79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion Matters: Compact Gaussian Streaming for Free-Viewpoint Video Reconstruction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16533](https://arxiv.org/abs/2505.16533)  
 **Code**: [Project Page](https://chenjiacong-1005.github.io/ComGS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Free-Viewpoint Video, Online Reconstruction, Motion Modeling, Streaming
+**Keywords**: 3D Gaussian Splatting, Free-Viewpoint Video, Online Reconstruction, Motion Modeling, Streaming  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/)  
 
 ## TL;DR
 This paper proposes ComGS, a framework that exploits the locality and consistency of motion in dynamic scenes to drive the motion of all Gaussians in moving regions using only ~200 keypoints. ComGS achieves 159× storage compression over 3DGStream and 14× over QUEEN while maintaining competitive visual quality and rendering speed.

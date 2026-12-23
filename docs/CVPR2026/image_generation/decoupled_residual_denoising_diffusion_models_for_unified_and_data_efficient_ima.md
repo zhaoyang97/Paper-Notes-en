@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d17b872006cf9b0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled Residual Denoising Diffusion Models for Unified and Data Efficient Image-to-Image Translation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.01048](https://arxiv.org/abs/2606.01048)  
 **Code**: https://github.com/HKU-HealthAI/DRDD (Available)  
 **Area**: Diffusion Models / Image Generation / Image Restoration  
-**Keywords**: Image-to-Image Translation, Residual Diffusion, Domain Alignment, Decoupled Diffusion, Data Efficient
+**Keywords**: Image-to-Image Translation, Residual Diffusion, Domain Alignment, Decoupled Diffusion, Data Efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/](https://en.papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/)  
 
 ## TL;DR
 DRDD identifies that injecting Gaussian noise, beyond performing "manifold lifting," also implicitly narrows the feature distribution gap between different domains (acting as a "domain harmonizer"). Consequently, it decouples the traditional coupled diffusion into two independent stages: "noise addition for domain harmonization" followed by "deterministic residual mapping." This ensures the core source $\to$ target mapping is completed entirely within a fixed noise domain, achieving robustness and data efficiency in unified restoration tasks and scenarios with limited paired data.

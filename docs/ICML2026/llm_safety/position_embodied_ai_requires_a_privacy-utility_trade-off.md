@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 665a3958a4e62b3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Embodied AI Requires a Privacy-Utility Trade-off
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05017](https://arxiv.org/abs/2605.05017)  
 **Code**: https://github.com/rminshen03/EAI_Privacy_Position  
 **Area**: Safety  
-**Keywords**: embodied AI, privacy-utility trade-off, SPINE framework, lifecycle privacy, hierarchical control
+**Keywords**: embodied AI, privacy-utility trade-off, SPINE framework, lifecycle privacy, hierarchical control  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/](https://en.papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/)  
 
 ## TL;DR
 This paper is a position paper advocating that privacy in embodied AI cannot be addressed with single-stage patches. Instead, it must be treated as an architecture-level dynamic control signal spanning the entire lifecycle of instruction / perception / planning / interaction. The authors propose the SPINE framework, which utilizes an L1-L4 four-level privacy classification matrix to coordinately adjust agent behavior across all stages.

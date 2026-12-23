@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fcaf66683008bc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Path Not Taken: Duality in Reasoning about Program Execution
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20917](https://arxiv.org/abs/2604.20917)  
 **Code**: [github.com/sail-ucf/dexbench](https://github.com/sail-ucf/dexbench)  
 **Area**: Code Intelligence / Program Reasoning  
-**Keywords**: Program Execution Reasoning, Counterfactual Reasoning, Dual-path Reasoning, Code Coverage, LLM Code Understanding
+**Keywords**: Program Execution Reasoning, Counterfactual Reasoning, Dual-path Reasoning, Code Coverage, LLM Code Understanding  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/](https://en.papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/)  
 
 ## TL;DR
 This paper proposes the concept of duality in program execution reasoning. Through the DexBench benchmark (445 paired instances), it jointly evaluates LLMs' forward execution reasoning (predicting code coverage under a given input) and backward counterfactual reasoning (inferring input mutations that redirect execution flow to a target branch). It discovers that strong performance in a single direction does not translate to success under joint evaluation, revealing deficiencies in models' causal understanding of programs.

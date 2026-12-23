@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6cd6e3b201caf79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/cmmloc_advancing_text-to-pointcloud_localization_with_cauchy-mixture-model_based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/cmmloc_advancing_text-to-pointcloud_localization_with_cauchy-mixture-model_based/) for clean math rendering, diagrams, and cross-venue search.
+
 # CMMLoc: Advancing Text-to-PointCloud Localization with Cauchy-Mixture-Model Based Framework
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02593](https://arxiv.org/abs/2503.02593)  
 **Code**: [https://github.com/kevin301342/CMMLoc](https://github.com/kevin301342/CMMLoc)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Point cloud localization, text localization, cross-modal matching, Cauchy Mixture Model, uncertainty modeling
+**Keywords**: Point cloud localization, text localization, cross-modal matching, Cauchy Mixture Model, uncertainty modeling  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/cmmloc_advancing_text-to-pointcloud_localization_with_cauchy-mixture-model_based/](https://en.papernotes.org/CVPR2025/localization_slam/cmmloc_advancing_text-to-pointcloud_localization_with_cauchy-mixture-model_based/)  
 
 ## TL;DR
 

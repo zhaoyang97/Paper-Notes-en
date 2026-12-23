@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9fb34112c37d321
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoFoley: Event-Centric Hierarchical Control for Video Grounded Creative Sound Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_EchoFoley_Event-Centric_Hierarchical_Control_for_Video_Grounded_Creative_Sound_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page https://echofoley.github.io/ (Code not yet public)  
 **Area**: Video-to-Audio / Foley Generation / Multimodal  
-**Keywords**: video-to-audio, Foley sound effects, event-level control, agentic framework, slow-fast thinking
+**Keywords**: video-to-audio, Foley sound effects, event-level control, agentic framework, slow-fast thinking  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/](https://en.papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/)  
 
 ## TL;DR
 Addressing the issues of "visual dominance, inability to understand text instructions, and lack of fine-grained editing" in existing video-to-audio models, this paper proposes the EchoFoley task (using symbolic "sound event" representations + three levels of control granularity) along with a densely annotated benchmark of 6k samples. It designs EchoVidia, a training-free agentic framework (using slow-fast thinking + an action pool), which improves controllability by approximately 40.7% and perceptual quality by 12.5% over the strongest baseline.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e739d7b2bdf695f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Generalized Representations for Low-Light Understanding: When Signal Constancy Meets Semantic Enrichment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalized_Representations_for_Low_Light_Understanding_When_Signal_Constancy_Meets_CVPR_2026_paper.html)  
 **Code**: https://lyf1212.github.io/UniPrior (Project Page)  
 **Area**: Low-light understanding / Representation learning / Domain adaptation  
-**Keywords**: Low-light adaptation, Illumination-invariant prior, Visual Foundation Models, Contrastive learning, Test-time augmentation
+**Keywords**: Low-light adaptation, Illumination-invariant prior, Visual Foundation Models, Contrastive learning, Test-time augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/](https://en.papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/)  
 
 ## TL;DR
 UniPrior unifies the "illumination-invariant signal prior" with the "semantic prior from Visual Foundation Models (DINOv2/CLIP)." Without using **any real low-light data** for training, it enables models trained on daytime data to robustly generalize to unseen nocturnal/low-light scenes, significantly setting new zero-shot SOTAs across classification, segmentation, and face detection tasks.

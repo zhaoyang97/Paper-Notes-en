@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 415d0c723e6decc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Detecting Salient and Camouflaged Objects in Unconstrained Scenes
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.10943](https://arxiv.org/abs/2412.10943)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: Image Segmentation
-**Keywords**: Salient Object Detection, Camouflaged Object Detection, Unconstrained Scenes, Attribute Relationship Modeling, SAM
+**Keywords**: Salient Object Detection, Camouflaged Object Detection, Unconstrained Scenes, Attribute Relationship Modeling, SAM  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/](https://en.papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/)  
 
 ## TL;DR
 This paper constructs USC12K, the first unconstrained dataset for salient and camouflaged object detection covering four scene types, proposes USCNet built upon SAM, introduces an Attribute Relationship Modeling (ARM) module to explicitly model the relationship between salient and camouflaged objects, and designs a new metric CSCS to quantify confusion between the two categories, achieving state-of-the-art performance across all scene types.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13bafb1f39023a12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/) for clean math rendering, diagrams, and cross-venue search.
+
 # OIDA-QA: A Multimodal Benchmark for Analyzing the Opioid Industry Documents Archive
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.09914](https://arxiv.org/abs/2511.09914)  
 **Code**: [HuggingFace](https://huggingface.co/datasets/opioidarchive/oida-qa)  
 **Area**: Multimodal VLM  
-**Keywords**: Document QA, Multimodal Benchmark, Long Context, Page Localization, Opioid Crisis
+**Keywords**: Document QA, Multimodal Benchmark, Long Context, Page Localization, Opioid Crisis  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/](https://en.papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/)  
 
 ## TL;DR
 This paper constructs OIDA-QA, a multimodal document question-answering benchmark based on the UCSF-JHU Opioid Industry Documents Archive (OIDA), comprising 400K training documents and 370K multi-hop QA pairs. A domain-specialized LLM system integrating content recitation and a page finder module is developed to effectively handle multi-turn QA and answer page localization over extremely long documents.

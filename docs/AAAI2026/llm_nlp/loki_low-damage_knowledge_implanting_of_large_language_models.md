@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c3b29747adf1c04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/loki_low-damage_knowledge_implanting_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/loki_low-damage_knowledge_implanting_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoKI: Low-damage Knowledge Implanting of Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.22120](https://arxiv.org/abs/2505.22120)  
 **Code**: [https://github.com/Nexround/LoKI](https://github.com/Nexround/LoKI)  
 **Area**: LLM Fine-tuning / Catastrophic Forgetting
-**Keywords**: Parameter-efficient fine-tuning, catastrophic forgetting, knowledge vector attribution, layer-balanced strategy, FFN knowledge storage
+**Keywords**: Parameter-efficient fine-tuning, catastrophic forgetting, knowledge vector attribution, layer-balanced strategy, FFN knowledge storage  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/loki_low-damage_knowledge_implanting_of_large_language_models/](https://en.papernotes.org/AAAI2026/llm_nlp/loki_low-damage_knowledge_implanting_of_large_language_models/)  
 
 ## TL;DR
 

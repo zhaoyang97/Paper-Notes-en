@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a74b3569097f6f47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a74b3569097f6f47
 **Code**: TBD  
 **Area**: LLM Agent  
 **Keywords**: Multi-agent, Adversarial Co-evolution, Bayesian Optimization, Science Code Generation, Low-code Platform, Hallucination Suppression  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/](https://en.papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/)  
 
 ## TL;DR
 The framework organizes "tasking-solving-scoring" agents into an adversarial loop and uses a **non-LLM Bayesian update rule** to evolve code, test cases, and prompts simultaneously. It enables 32B open-source models to outperform 235B models on scientific code generation benchmarks, shifting system reliability from "betting on a strong LLM" to "reducing uncertainty via Bayesian convergence."

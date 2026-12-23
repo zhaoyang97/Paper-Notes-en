@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afe3cbe34a54e139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraFlux: Data-Model Co-Design for High-quality Native 4K Text-to-Image Generation across Diverse Aspect Ratios
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_UltraFlux_Data-Model_Co-Design_for_High-quality_Native_4K_Text-to-Image_Generation_across_CVPR_2026_paper.html)  
 **Code**: Project Page https://w2genai-lab.github.io/UltraFlux/ (committed to open-sourcing data/weights/training & inference code)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Native 4K Generation, Multi-Aspect Ratio, Diffusion Transformer, 2D RoPE Extrapolation, Data-Model Co-Design
+**Keywords**: Native 4K Generation, Multi-Aspect Ratio, Diffusion Transformer, 2D RoPE Extrapolation, Data-Model Co-Design  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/](https://en.papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/)  
 
 ## TL;DR
 UltraFlux approaches native 4K scaling of the Flux DiT from a "data-model co-design" perspective. It first constructs a million-scale dataset with diverse aspect ratios (ARs) containing VLM/IQA metadata (MultiAspect-4K-1M). On the model side, it simultaneously refines the positional encoding (Resonance 2D RoPE + YaRN), the VAE (non-adversarial post-training), the training objective (SNR-Aware Huber Wavelet Loss), and the training schedule (Staged Aesthetic Curriculum Learning). This allows UltraFlux to consistently outperform open-source 4K baselines on benchmarks like Aesthetic-Eval@4096, and approach or partially exceed the closed-source Seedream 4.0 when paired with an LLM prompt refiner.

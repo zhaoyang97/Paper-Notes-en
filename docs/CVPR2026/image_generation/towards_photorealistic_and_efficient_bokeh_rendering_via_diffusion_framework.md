@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80753abf08dab509
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.07429](https://arxiv.org/abs/2605.07429)  
 **Code**: Yes (The paper states code and models available, links to be confirmed)  
 **Area**: Diffusion Models / Computational Photography / Image Generation  
-**Keywords**: Bokeh Rendering, Single-step Diffusion, Super-resolution, Focus-aware Attention, Depth Estimation
+**Keywords**: Bokeh Rendering, Single-step Diffusion, Super-resolution, Focus-aware Attention, Depth Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/](https://en.papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/)  
 
 ## TL;DR
 MagicBokeh unifies "Super-resolution for high digital zoom" and "Bokeh rendering" within a single-step diffusion framework. It resolves optimization conflicts between the two tasks through an alternating training strategy and focus-aware masked attention, while employing a degradation-aware depth module to estimate reliable disparity maps from low-quality inputs. The model achieves more realistic bokeh than "SR followed by Bokeh" two-stage pipelines on real low-resolution phone photos with 0.1s-level speed.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 119dde0664b635c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/spectral_image_tokenizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/spectral_image_tokenizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Image Tokenizer
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.09607](https://arxiv.org/abs/2412.09607)  
 **Authors**: Carlos Esteves, Mohammed Suhail, Ameesh Makadia (Google Research)
 **Area**: Image Generation
-**Keywords**: image tokenizer, discrete wavelet transform, autoregressive generation, coarse-to-fine, multiscale, VQ-VAE
+**Keywords**: image tokenizer, discrete wavelet transform, autoregressive generation, coarse-to-fine, multiscale, VQ-VAE  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/spectral_image_tokenizer/](https://en.papernotes.org/ICCV2025/image_generation/spectral_image_tokenizer/)  
 
 ## TL;DR
 

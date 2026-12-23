@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8f6ed75ef93b1987
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Mixture-of-Experts with Nadaraya-Watson Kernel
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NdDlqHV1md](https://openreview.net/forum?id=NdDlqHV1md)  
 **Area**: LLM Efficiency  
-**Keywords**: Mixture-of-Experts, Routing Function, Nadaraya-Watson Regression, Kernel Methods, Softmax Alternative
+**Keywords**: Mixture-of-Experts, Routing Function, Nadaraya-Watson Regression, Kernel Methods, Softmax Alternative  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/](https://en.papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/)  
 
 ## TL;DR
 This paper reinterprets MoE routing using classical Nadaraya-Watson kernel regression (routing weights = kernel function, expert outputs = weighted "labels"). Based on this, MoE is viewed as a "large FFN," leading to the proposal of KERN—a zero-additional-overhead FFN-style routing function (ReLU activation + $\ell_2$ normalization). KERN consistently outperforms Softmax/Sigmoid routing across various model scales, sequence lengths, and sparsity levels.

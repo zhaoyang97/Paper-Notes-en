@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d97f3b1f68dd144e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Paper2Figure: A Multi-Agent Collaborative System for Figure Generation Towards Academic Research Paper
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Paper2Figure_A_Multi-Agent_Collaborative_System_for_Figure_Generation_Towards_Academic_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: Multi-agent, Academic figure generation, Structured intermediate language, Self-refinement, Interactive editing
+**Keywords**: Multi-agent, Academic figure generation, Structured intermediate language, Self-refinement, Interactive editing  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/](https://en.papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/)  
 
 ## TL;DR
 Paper2Figure utilizes a dual multi-agent system comprising "Generator Agents + Refiner Agents." It first translates text descriptions of papers into a self-developed structured intermediate language, FigScript, used for rendering. A closed-loop Critic-Refine agent system then performs self-correction. Coupled with an interactive Web editor that returns control to the author, the system outperforms SVG/Mermaid code generation and text-to-image baselines on the self-built Paper2Figure Bench in accuracy, aesthetics, and completeness (+14.1% overall).

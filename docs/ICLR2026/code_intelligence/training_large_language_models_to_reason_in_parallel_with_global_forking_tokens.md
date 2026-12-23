@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8af1af443b953192
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/training_large_language_models_to_reason_in_parallel_with_global_forking_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/training_large_language_models_to_reason_in_parallel_with_global_forking_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Large Language Models To Reason In Parallel With Global Forking Tokens
 
 **Conference**: ICLR2026  
 **arXiv**: [2510.05132](https://arxiv.org/abs/2510.05132)  
 **Code**: [Sheng-J/SSFT](https://github.com/Sheng-J/SSFT)  
 **Area**: Code Intelligence  
-**Keywords**: parallel reasoning, global forking tokens, set supervised fine-tuning, bipartite matching, test-time compute
+**Keywords**: parallel reasoning, global forking tokens, set supervised fine-tuning, bipartite matching, test-time compute  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/training_large_language_models_to_reason_in_parallel_with_global_forking_tokens/](https://en.papernotes.org/ICLR2026/code_intelligence/training_large_language_models_to_reason_in_parallel_with_global_forking_tokens/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08764bb227e4a80a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Alignment Between Supervised and Self-Supervised Contrastive Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JkitQScjuL](https://openreview.net/forum?id=JkitQScjuL)  
 **Code**: https://dlfundamentals.github.io/cl-nscl-representation-alignment  
 **Area**: Self-Supervised / Representation Learning / Theory of Contrastive Learning  
-**Keywords**: Contrastive Learning, Self-supervised, NSCL, Representation Alignment, CKA/RSA
+**Keywords**: Contrastive Learning, Self-supervised, NSCL, Representation Alignment, CKA/RSA  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning/](https://en.papernotes.org/ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning/)  
 
 ## TL;DR
 This paper theoretically proves that under shared randomness, self-supervised contrastive learning (CL) and a supervised surrogate—"Negative-only Supervised Contrastive Learning" (NSCL)—maintain a high level of alignment in the **representation similarity space** throughout training (with high-probability lower bounds for CKA/RSA), even while their **parameters** might diverge exponentially. This establishes NSCL as a principled bridge connecting self-supervised and supervised learning.

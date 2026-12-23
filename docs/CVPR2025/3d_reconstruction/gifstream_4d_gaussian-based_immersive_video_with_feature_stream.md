@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cac4d805cd431815
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIFStream: 4D Gaussian-based Immersive Video with Feature Stream
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.07539](https://arxiv.org/abs/2505.07539)  
 **Code**: [https://xdimlab.github.io/GIFStream](https://xdimlab.github.io/GIFStream)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Immersive Video, 4D Gaussian Splatting, Dynamic Scene Compression, Feature Stream, End-to-end Compression
+**Keywords**: Immersive Video, 4D Gaussian Splatting, Dynamic Scene Compression, Feature Stream, End-to-end Compression  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/](https://en.papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dff10d7f89af4158
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashDLM: Accelerating Diffusion Language Model Inference via Efficient KV Caching and Guided Diffusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: dff10d7f89af4158
 **Code**: [https://github.com/ZhanqiuHu/flash-dlm-experimental](https://github.com/ZhanqiuHu/flash-dlm-experimental)  
 **Area**: LLM Inference Acceleration / Diffusion Language Models  
 **Keywords**: Diffusion Language Model, KV Cache, Guided Diffusion, Speculative Decoding, Training-free Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin/](https://en.papernotes.org/ICLR2026/llm_efficiency/flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin/)  
 
 ## TL;DR
 Two training-free techniques—FreeCache, which reuses stable KV projections, and Guided Diffusion, which uses consistency signals from small AR models to guide parallel demasking—enable a 7B/8B diffusion language model to achieve an average end-to-end speedup of 12x, bringing diffusion LLM latency comparable to or even faster than same-sized autoregressive models for the first time.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97bcdb9f000bd1ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.16054](https://arxiv.org/abs/2510.16054)  
 **Code**: [GitHub](https://github.com/zackhuiiiii/Privacy-R1)  
 **Area**: LLM Security / Privacy Protection / Multi-LLM Collaboration  
-**Keywords**: Privacy Delegation, PII Leakage, Dynamic Routing, Reinforcement Learning, Multi-LLM Collaboration
+**Keywords**: Privacy Delegation, PII Leakage, Dynamic Routing, Reinforcement Learning, Multi-LLM Collaboration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/](https://en.papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/)  
 
 ## TL;DR
 Privacy-R1 models the local/remote model delegation for privacy-sensitive queries as a sentence-level sequential decision task. Using a lightweight Transformer policy optimized via PPO, it learns a dynamic trade-off between privacy and task quality, achieving a superior quality-leakage frontier on both PUPA and the high-PII-density Med-PCD datasets compared to static rewriting methods.

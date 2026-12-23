@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdfcd67f24ffb85a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/privacy_collapse_benign_fine-tuning_can_break_contextual_privacy_in_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/privacy_collapse_benign_fine-tuning_can_break_contextual_privacy_in_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy Collapse: Benign Fine-Tuning Can Break Contextual Privacy in Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.15220](https://arxiv.org/abs/2601.15220)  
 **Code**: [https://github.com/parameterlab/privacy-collapse](https://github.com/parameterlab/privacy-collapse)  
 **Area**: LLM Security / Privacy Protection  
-**Keywords**: Contextual Privacy, Benign Fine-Tuning, Agent Security, Persistent Memory, Representation Drift
+**Keywords**: Contextual Privacy, Benign Fine-Tuning, Agent Security, Persistent Memory, Representation Drift  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/privacy_collapse_benign_fine-tuning_can_break_contextual_privacy_in_language_mod/](https://en.papernotes.org/ACL2026/llm_safety/privacy_collapse_benign_fine-tuning_can_break_contextual_privacy_in_language_mod/)  
 
 ## TL;DR
 

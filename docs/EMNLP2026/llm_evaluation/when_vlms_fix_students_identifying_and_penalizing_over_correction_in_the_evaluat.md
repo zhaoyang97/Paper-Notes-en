@@ -15,13 +15,17 @@ date: 2026-11-08
 content_hash: 1e3e32c1e25df9ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/) for clean math rendering, diagrams, and cross-venue search.
+
 # When VLMs 'Fix' Students: Identifying and Penalizing Over-Correction in the Evaluation of Multi-line Handwritten Math OCR
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.476/)  
 **Code**: [https://github.com/9115jin/PINK](https://github.com/9115jin/PINK)  
 **Area**: LLM Evaluation  
-**Keywords**: Vision-Language Models, Handwritten Math OCR, Over-Correction, Process-Oriented Evaluation, PINK Metric
+**Keywords**: Vision-Language Models, Handwritten Math OCR, Over-Correction, Process-Oriented Evaluation, PINK Metric  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/](https://en.papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/)  
 
 ## TL;DR
 This paper uncovers a pervasive failure mode across 15 modern VLMs—termed "over-correction"—where models spontaneously repair student mistakes during multi-line handwritten math OCR, and introduces PINK, a rubric-based semantic metric with stepped penalties that restores transcription faithfulness and inverts BLEU-based model rankings with 55.0% human expert preference.

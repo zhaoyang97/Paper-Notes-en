@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 018f84b55614b4e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs are Greedy Agents: Effects of RL Fine-tuning on Decision-Making Abilities
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 018f84b55614b4e4
 **Code**: BanditBench environment based on Nie et al. (2024) open-source implementation  
 **Area**: llm_agent  
 **Keywords**: LLM agent, decision making, exploration-exploitation, RL fine-tuning, Chain-of-Thought, greediness bias, knowing-doing gap  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/](https://en.papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/)  
 
 ## TL;DR
 This paper systematically analyzes three core failure modes—greediness, frequency bias, and the knowing-doing gap—that lead to suboptimal LLM performance in simple decision-making scenarios (Multi-armed Bandits, Contextual Bandits, Tic-Tac-Toe). It demonstrates that RL fine-tuning (RLFT) on self-generated CoT reasoning significantly increases exploration and bridges the knowing-doing gap.

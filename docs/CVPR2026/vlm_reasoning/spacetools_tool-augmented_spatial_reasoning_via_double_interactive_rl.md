@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd5758825b8ae9a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaceTools: Tool-Augmented Spatial Reasoning via Double Interactive RL
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.04069](https://arxiv.org/abs/2512.04069)  
 **Code**: Yes (Project Page / Code, paper notes Toolshed as open-source)  
 **Area**: Multimodal VLM / Agent / Spatial Reasoning / Tool Augmentation / Reinforcement Learning  
-**Keywords**: Tool-Augmented Reasoning, Spatial Reasoning, Double Interactive RL, GRPO, Embodied Manipulation
+**Keywords**: Tool-Augmented Reasoning, Spatial Reasoning, Double Interactive RL, GRPO, Embodied Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/](https://en.papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/)  
 
 ## TL;DR
 This paper proposes **DIRL (Double Interactive Reinforcement Learning)**. The approach utilizes a mixture of data from a "single-tool expert IRL teacher + frontier model full-tool teacher" for initial SFT, followed by a second round of interactive RL refinement using the full toolset. This process trains a 3B Qwen2.5-VL into SpaceTools, a spatial reasoning agent capable of autonomously scheduling over ten vision/robotics tools. It achieves SOTA across benchmarks like RoboSpatial, BLINK, and BOP-ASK, and successfully controls a real 7-DOF robotic arm as a tool for pick-and-place tasks (86% success rate).

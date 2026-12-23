@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9be0f266cb933a60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # TDSNNs: Competitive Topographic Deep Spiking Neural Networks for Visual Cortex Modeling
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.04270](https://arxiv.org/abs/2508.04270)  
 **Code**: None  
 **Area**: Spiking Neural Networks / Computational Neuroscience
-**Keywords**: Spiking Neural Networks, Topographic Organization, Visual Cortex Modeling, Spatiotemporal Constraints, Biological Plausibility
+**Keywords**: Spiking Neural Networks, Topographic Organization, Visual Cortex Modeling, Spatiotemporal Constraints, Biological Plausibility  
+**Web**: [https://en.papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/](https://en.papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/)  
 
 ## TL;DR
 

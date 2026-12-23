@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e9483bf8e96742f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/bussard_normalizing_flows_for_bijective_universal_scene-specific_anomalous_relat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/bussard_normalizing_flows_for_bijective_universal_scene-specific_anomalous_relat/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # BUSSARD: Normalizing Flows for Bijective Universal Scene-Specific Anomalous Relationship Detection
 
@@ -22,7 +25,8 @@ content_hash: e9483bf8e96742f4
 **arXiv**: [2603.16645](https://arxiv.org/abs/2603.16645)  
 **Code**: [github.com/mschween/BUSSARD](https://github.com/mschween/BUSSARD)  
 **Area**: Object Detection
-**Keywords**: Scene Graph Anomaly Detection, Normalizing Flows, Semantic Embedding, Relationship Anomaly, Multi-modal
+**Keywords**: Scene Graph Anomaly Detection, Normalizing Flows, Semantic Embedding, Relationship Anomaly, Multi-modal  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/bussard_normalizing_flows_for_bijective_universal_scene-specific_anomalous_relat/](https://en.papernotes.org/CVPR2026/object_detection/bussard_normalizing_flows_for_bijective_universal_scene-specific_anomalous_relat/)  
 
 ## TL;DR
 The authors propose BUSSARD, the first learning-based method for scene-specific anomalous relationship detection. It utilizes pre-trained language model embeddings for scene graph triplets, dimensionality reduction via an autoencoder, and likelihood estimation through normalizing flows. It achieves an AUROC improvement of approximately 10% on the SARD dataset and exhibits robustness to synonym variations.

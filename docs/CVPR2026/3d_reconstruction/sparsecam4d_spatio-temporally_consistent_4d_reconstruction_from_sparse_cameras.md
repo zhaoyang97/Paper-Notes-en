@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d72d61268641117c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseCam4D: Spatio-Temporally Consistent 4D Reconstruction from Sparse Cameras
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26481](https://arxiv.org/abs/2603.26481)  
 **Code**: [https://inspatio.github.io/sparse-cam4d/](https://inspatio.github.io/sparse-cam4d/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse camera 4D reconstruction, spatio-temporal distortion field, 4D Gaussian Splatting, video diffusion models, dynamic scenes
+**Keywords**: Sparse camera 4D reconstruction, spatio-temporal distortion field, 4D Gaussian Splatting, video diffusion models, dynamic scenes  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/)  
 
 ## TL;DR
 

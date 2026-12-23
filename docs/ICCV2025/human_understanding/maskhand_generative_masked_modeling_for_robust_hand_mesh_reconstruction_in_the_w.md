@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efb3c426417a6390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/maskhand_generative_masked_modeling_for_robust_hand_mesh_reconstruction_in_the_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/maskhand_generative_masked_modeling_for_robust_hand_mesh_reconstruction_in_the_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskHand: Generative Masked Modeling for Robust Hand Mesh Reconstruction in the Wild
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.13393](https://arxiv.org/abs/2412.13393)  
 **Code**: [github.com/m-usamasaleem/MaskHand](https://m-usamasaleem.github.io/publication/MaskHand/MaskHand.html)  
 **Area**: Human Understanding  
-**Keywords**: hand mesh reconstruction, generative masked modeling, VQ-VAE, confidence-guided sampling, uncertainty quantification
+**Keywords**: hand mesh reconstruction, generative masked modeling, VQ-VAE, confidence-guided sampling, uncertainty quantification  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/maskhand_generative_masked_modeling_for_robust_hand_mesh_reconstruction_in_the_w/](https://en.papernotes.org/ICCV2025/human_understanding/maskhand_generative_masked_modeling_for_robust_hand_mesh_reconstruction_in_the_w/)  
 
 ## TL;DR
 

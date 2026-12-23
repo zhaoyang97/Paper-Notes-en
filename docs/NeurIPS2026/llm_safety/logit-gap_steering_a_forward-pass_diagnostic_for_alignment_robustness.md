@@ -13,13 +13,17 @@ tags:
   - "gradient-free attack"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logit-Gap Steering: A Forward-Pass Diagnostic for Alignment Robustness
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2506.24056](https://arxiv.org/abs/2506.24056)  
 **Code**: [https://github.com/](https://github.com/)  
 **Area**: LLM Safety  
-**Keywords**: alignment robustness, logit-gap steering, jailbreak diagnostic, forward-pass probe, gradient-free attack
+**Keywords**: alignment robustness, logit-gap steering, jailbreak diagnostic, forward-pass probe, gradient-free attack  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/](https://en.papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/)  
 
 ## TL;DR
 This paper introduces the first-token refusal–affirmation logit gap as a scalar diagnostic for alignment robustness, and develops a gradient-free, forward-pass-only steering probe that greedily covers this margin with low-perplexity, in-distribution suffixes at 125× lower compute than GCG.

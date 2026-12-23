@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d94723c94176ec84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLARM: Streaming and Language-Aligned Reconstruction Model for Dynamic Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_SLARM_Streaming_and_Language_Aligned_Reconstruction_Model_for_Dynamic_Scenes_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Scene Reconstruction, 4D Gaussian, Feed-forward Reconstruction, Language-Aligned Semantics, Streaming Inference
+**Keywords**: Dynamic Scene Reconstruction, 4D Gaussian, Feed-forward Reconstruction, Language-Aligned Semantics, Streaming Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/](https://en.papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/)  
 
 ## TL;DR
 SLARM is a feed-forward Transformer that simultaneously outputs 4D Gaussian geometry, 3D scene flow, and language-aligned semantics for dynamic scenes in a single forward pass. It utilizes high-order motion functions for unsupervised learning of complex non-uniform motions, distills LSeg for text-queryable semantics, and employs windowed causal attention for constant-latency streaming inference. It improves motion accuracy by 21%, PSNR by 1.6 dB, and segmentation mIoU by 20% on the Waymo dataset.

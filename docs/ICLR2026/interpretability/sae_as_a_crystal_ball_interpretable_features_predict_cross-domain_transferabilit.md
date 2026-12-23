@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9604667ec9681e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/sae_as_a_crystal_ball_interpretable_features_predict_cross-domain_transferabilit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/sae_as_a_crystal_ball_interpretable_features_predict_cross-domain_transferabilit/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAE as a Crystal Ball: Interpretable Features Predict Cross-domain Transferability of LLMs without Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KQYnfeBNjl](https://openreview.net/forum?id=KQYnfeBNjl)  
 **Code**: https://github.com/PKU-ML/STS  
 **Area**: Interpretability / Post-training Analysis  
-**Keywords**: Sparse Autoencoders, Monosemantic Features, Post-training Transferability, Supervised Fine-tuning, In-context Learning
+**Keywords**: Sparse Autoencoders, Monosemantic Features, Post-training Transferability, Supervised Fine-tuning, In-context Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/sae_as_a_crystal_ball_interpretable_features_predict_cross-domain_transferabilit/](https://en.papernotes.org/ICLR2026/interpretability/sae_as_a_crystal_ball_interpretable_features_predict_cross-domain_transferabilit/)  
 
 ## TL;DR
 This paper proposes STS (SAE-based Transferability Score): it predicts which Sparse Autoencoder (SAE) dimensions will be modified by Supervised Fine-Tuning (SFT) using In-Context Learning (ICL) **without fine-tuning**, and then measures the relevance of these dimensions to various downstream domains to predict performance changes prior to training, achieving Pearson correlation coefficients generally exceeding 0.7.

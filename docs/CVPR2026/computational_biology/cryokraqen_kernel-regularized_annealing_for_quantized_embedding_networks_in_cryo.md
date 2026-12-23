@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 27cf9903f5a51962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/) for clean math rendering, diagrams, and cross-venue search.
+
 # CryoKRAQEN: Kernel-Regularized Annealing for Quantized Embedding Networks in Cryo-EM Heterogeneous Reconstruction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 27cf9903f5a51962
 **Code**: Project page only (referred to as "CryoKRAQEN" project page in the paper, no public repository found)  
 **Area**: Computational Biology / Cryo-EM Heterogeneous Reconstruction / Neural Implicit Representations  
 **Keywords**: Cryo-EM Heterogeneous Reconstruction, Tri-plane Implicit Representation, Quantized Codebook, Kernel-Guided Annealing, Triplet Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/](https://en.papernotes.org/CVPR2026/computational_biology/cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/)  
 
 ## TL;DR
 CryoKRAQEN utilizes an **encoder-free (decoder-only) tri-plane Fourier codebook** for cryo-EM heterogeneous reconstruction. By measuring the similarity between particle images and codebook prototypes using an Epanechnikov kernel, gradually tightening soft assignments to near-hard clustering via temperature annealing, and stabilizing the codebook with triplet regularization, the method accurately assigns noisy 2D projections to different 3D conformations/components without relying on encoders or Gaussian priors. It performs on par with SOTA on CryoBench and demonstrates significantly better performance on data with strong compositional heterogeneity.

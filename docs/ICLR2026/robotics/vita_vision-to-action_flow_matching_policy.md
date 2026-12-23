@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 507b584dcc194021
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # VITA: Vision-to-Action Flow Matching Policy
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BTe5VLBjPg](https://openreview.net/forum?id=BTe5VLBjPg)  
 **Code**: Project Page VITA (Paper annotated, repository link not provided)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Flow Matching, Visuomotor Policy, Imitation Learning, Latent Action, Inference Efficiency
+**Keywords**: Flow Matching, Visuomotor Policy, Imitation Learning, Latent Action, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/](https://en.papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/)  
 
 ## TL;DR
 VITA replaces the source distribution of the Flow Matching policy from Gaussian noise with the visual representation itself, allowing the flow to "stream directly from vision to action." This eliminates the need for per-step visual conditioning during denoising. On 14 tasks such as ALOHA and Robomimic, it achieves $1.5\times–2\times$ faster inference and $18.6\%–28.7\%$ reduction in VRAM, while reaching or exceeding SOTA success rates.

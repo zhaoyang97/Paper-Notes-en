@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d4b54291f8d94b8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elastic3D: Controllable Stereo Video Conversion with Guided Latent Decoding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d4b54291f8d94b8c
 **Code**: Project Page https://elastic3d.github.io (Code not explicitly open-sourced)  
 **Area**: Video Generation  
 **Keywords**: Monocular-to-stereo, stereo video conversion, guided latent decoding, parallax controllable, epipolar attention  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/](https://en.papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/)  
 
 ## TL;DR
 Elastic3D utilizes a 1-step conditional latent diffusion model to **directly** synthesize the right-eye video from a monocular input (without depth estimation or warping). It allows users to continuously adjust 3D intensity via a scalar "parallax factor" and employs a "guided VAE decoder" with epipolar attention to inject high-frequency details from the left view into the right view, eliminating binocular rivalry artifacts. It outperforms warp-based and warp-free baselines across three real-world stereo video datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7af97316c77122ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMoFi: Step-wise Momentum Fusion for Split Federated Learning on Heterogeneous Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09828](https://arxiv.org/abs/2511.09828)  
 **Code**: N/A  
 **Area**: Federated Learning / Distributed Optimization
-**Keywords**: Split Federated Learning, Data Heterogeneity, Momentum Alignment, Non-IID, Convergence Acceleration
+**Keywords**: Split Federated Learning, Data Heterogeneity, Momentum Alignment, Non-IID, Convergence Acceleration  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/](https://en.papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/)  
 
 ## TL;DR
 This paper proposes SMoFi, a framework that synchronizes the momentum buffers of surrogate models on the server side at every SGD step within Split FL, effectively mitigating gradient divergence caused by non-IID data. SMoFi achieves up to 7.1% accuracy improvement and up to 10.25× convergence speedup.

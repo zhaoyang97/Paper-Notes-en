@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0483c2a1b6328cf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plan for Speed: Dilated Scheduling for Masked Diffusion Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.19037](https://arxiv.org/abs/2506.19037)  
 **Code**: [github.com/omerlux/DUS](https://github.com/omerlux/DUS)  
 **Area**: Discrete Diffusion Language Models / Inference Acceleration / Information-Theoretic Scheduling  
-**Keywords**: Masked Diffusion, Dilated Scheduling, Joint Entropy, Parallel Decoding, Inference-only
+**Keywords**: Masked Diffusion, Dilated Scheduling, Joint Entropy, Parallel Decoding, Inference-only  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/](https://en.papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/)  
 
 ## TL;DR
 This paper proposes the Dilated Unmasking Scheduler (DUS): it uses predefined "equidistant gaps" to determine the unmasking order independent of model confidence. This reduces the number of denoiser calls per block of $B$ tokens from $\mathcal O(B)$ to $\mathcal O(\log B)$, achieving a 5.8× wall-clock speedup on LLaDA / Dream / DiffuCoder while outperforming confidence-based parallel planners in quality.

@@ -16,13 +16,17 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # MENTOR: Reinforcement Learning via Flexible Teacher Guidance for LLM Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1286/)  
 **Code**: [https://github.com/choics2623/MENTOR-RL/](https://github.com/choics2623/MENTOR-RL/)  
 **Area**: LLM Agent  
-**Keywords**: Tool-Integrated Reasoning, Policy Distillation, Reinforcement Learning, Flexible Rewards, Small Language Models
+**Keywords**: Tool-Integrated Reasoning, Policy Distillation, Reinforcement Learning, Flexible Rewards, Small Language Models  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/](https://en.papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/)  
 
 ## TL;DR
 Addressing the dilemma between uninformative outcome signals and overly restrictive trajectory replication in tool-use distillation, MENTOR introduces an on-policy reinforcement learning framework with flexible, set-based teacher alignment and strict execution verification, significantly improving out-of-domain reasoning and tool generalization for small language models.

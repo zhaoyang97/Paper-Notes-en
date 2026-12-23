@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 956d62d4b5878871
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/faithful_and_robust_llm-driven_theorem_proving_for_nli_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/faithful_and_robust_llm-driven_theorem_proving_for_nli_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithful and Robust LLM-Driven Theorem Proving for NLI Explanations
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24264](https://arxiv.org/abs/2505.24264)  
 **Code**: None  
 **Area**: LLM Safety  
-**Keywords**: Natural Language Inference, Theorem Proving, Autoformalisation, Explanation Generation, Faithfulness
+**Keywords**: Natural Language Inference, Theorem Proving, Autoformalisation, Explanation Generation, Faithfulness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/faithful_and_robust_llm-driven_theorem_proving_for_nli_explanations/](https://en.papernotes.org/ACL2025/llm_safety/faithful_and_robust_llm-driven_theorem_proving_for_nli_explanations/)  
 
 ## TL;DR
 

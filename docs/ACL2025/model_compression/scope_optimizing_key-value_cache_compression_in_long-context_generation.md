@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 611177845f2fadcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/scope_optimizing_key-value_cache_compression_in_long-context_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/scope_optimizing_key-value_cache_compression_in_long-context_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCOPE: Optimizing Key-Value Cache Compression in Long-context Generation
 
 **Conference**: ACL 2025 (Oral)  
@@ -22,6 +25,7 @@ content_hash: 611177845f2fadcc
 **Code**: [https://github.com/Linking-ai/SCOPE](https://github.com/Linking-ai/SCOPE)  
 **Area**: Model Compression  
 **Keywords**: KV Cache Compression, Long-context Generation, Attention Mechanism, Inference Optimization, Memory Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/scope_optimizing_key-value_cache_compression_in_long-context_generation/](https://en.papernotes.org/ACL2025/model_compression/scope_optimizing_key-value_cache_compression_in_long-context_generation/)  
 
 ## TL;DR
 

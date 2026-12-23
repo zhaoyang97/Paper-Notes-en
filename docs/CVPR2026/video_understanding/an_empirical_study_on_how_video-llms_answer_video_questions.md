@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1afb96bbf257b932
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Study on How Video-LLMs Answer Video Questions
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1afb96bbf257b932
 **Code**: To be confirmed  
 **Area**: Video Understanding  
 **Keywords**: Video-LLM, Interpretability, Attention Knockout, Two-stage processing, VideoQA  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/](https://en.papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/)  
 
 ## TL;DR
 This paper systematically dissects the internal mechanisms of how Video-LLMs answer video questions using "attention knockout." It identifies a clear "early-layer perception, late-layer reasoning" two-stage pattern and finds that spatiotemporal modeling relies primarily on language-to-video retrieval rather than intra/inter-frame video self-attention. Furthermore, only a few intermediate layers are critical. Based on these insights, the authors design a simple strategy involving early exit for visual tokens and temporal attention pruning, which significantly reduces computational cost with almost no performance degradation.

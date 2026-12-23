@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d479ff35eae8cbf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Design of One-Step Diffusion via Shortcutting Flow Paths
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k6q8rRYVQR](https://openreview.net/forum?id=k6q8rRYVQR)  
 **Code**: https://github.com/EDAPINENUT/ExplicitShortCut  
 **Area**: Diffusion Models / One-step Generation  
-**Keywords**: shortcut model, one-step diffusion, flow map, continuous time, ImageNet generation
+**Keywords**: shortcut model, one-step diffusion, flow map, continuous time, ImageNet generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/](https://en.papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/)  
 
 ## TL;DR
 This paper unifies various "train-from-scratch one-step diffusion (shortcut models)" into a design framework of "approximating a two-step flow map target with a one-step prediction." This allows for the decoupling of entangled components (flow paths, time samplers, network parameterization, loss metrics) for comparative experiments. Based on this, improvements such as plug-in velocity and progressive time samplers are proposed, achieving a new SOTA FID50k of 2.85 for 1-NFE generation on ImageNet-256×256 (2.53 with 2× training steps) without requiring pre-training, distillation, or curriculum learning.

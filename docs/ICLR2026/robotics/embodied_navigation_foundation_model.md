@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47ebefc6f7e0b961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/embodied_navigation_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/embodied_navigation_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied Navigation Foundation Model
 
 **Conference**: ICLR 2026  
 **Project Page**: https://pku-epic.github.io/NavFoM-Web/  
 **Code**: Open-sourced upon paper acceptance (pre-trained weights to be released concurrently)  
 **Area**: Embodied Navigation / Robotics  
-**Keywords**: Navigation Foundation Model, Cross-Embodiment Navigation, Vision-Language Navigation, Token Budget Sampling, Multi-task Joint Training
+**Keywords**: Navigation Foundation Model, Cross-Embodiment Navigation, Vision-Language Navigation, Token Budget Sampling, Multi-task Joint Training  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/embodied_navigation_foundation_model/](https://en.papernotes.org/ICLR2026/robotics/embodied_navigation_foundation_model/)  
 
 ## TL;DR
 

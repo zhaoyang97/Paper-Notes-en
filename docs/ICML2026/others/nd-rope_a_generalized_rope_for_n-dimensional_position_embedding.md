@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8f9ee3873000b120
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # nD-RoPE: A Generalized RoPE for n-Dimensional Position Embedding
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12146](https://arxiv.org/abs/2606.12146)  
 **Code**: To be confirmed  
 **Area**: Transformer Architecture / Position Embedding  
-**Keywords**: Rotary Position Embedding, Isotropy, Regular Simplex, Multi-scale Frequency, Resolution Extrapolation
+**Keywords**: Rotary Position Embedding, Isotropy, Regular Simplex, Multi-scale Frequency, Resolution Extrapolation  
+**Web**: [https://en.papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/](https://en.papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/)  
 
 ## TL;DR
 The method evolves RoPE from "axis-wise splitting" to "encoding positions and frequencies as holistic n-dimensional vectors via a single inner product rotation $e^{j\boldsymbol{\omega}^\top\mathbf{x}}$." By employing regular simplex wave vectors to ensure isotropy, it achieves consistent accuracy gains and superior resolution/density extrapolation across images, videos, and point clouds.

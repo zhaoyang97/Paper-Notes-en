@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95a573d70492e539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/aa-clip_enhancing_zero-shot_anomaly_detection_via_anomaly-aware_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/aa-clip_enhancing_zero-shot_anomaly_detection_via_anomaly-aware_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # AA-CLIP: Enhancing Zero-Shot Anomaly Detection via Anomaly-Aware CLIP
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06661](https://arxiv.org/abs/2503.06661)  
 **Code**: [https://github.com/Mwxinnn/AA-CLIP](https://github.com/Mwxinnn/AA-CLIP)  
 **Area**: Anomaly Detection / Medical Imaging  
-**Keywords**: Zero-Shot Anomaly Detection, CLIP Adaptation, Text Anchor Disentanglement, Residual Adapter, Industrial/Medical Anomalies
+**Keywords**: Zero-Shot Anomaly Detection, CLIP Adaptation, Text Anchor Disentanglement, Residual Adapter, Industrial/Medical Anomalies  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/aa-clip_enhancing_zero-shot_anomaly_detection_via_anomaly-aware_clip/](https://en.papernotes.org/CVPR2025/object_detection/aa-clip_enhancing_zero-shot_anomaly_detection_via_anomaly-aware_clip/)  
 
 ## TL;DR
 

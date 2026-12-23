@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7eababa2201af839
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-Driven Lightweight Foundation Model for Instance Segmentation-Based Fault Detection in Freight Trains
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12624](https://arxiv.org/abs/2603.12624)  
 **Code**: [GitHub](https://github.com/MVME-HBUT/SAM_FTI-FDet.git)  
 **Area**: Segmentation / Industrial Inspection  
-**Keywords**: SAM adaptation, automatic prompt generation, freight train fault detection, instance segmentation, TinyViT, lightweight
+**Keywords**: SAM adaptation, automatic prompt generation, freight train fault detection, instance segmentation, TinyViT, lightweight  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/](https://en.papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/)  
 
 ## TL;DR
 SAM FTI-FDet proposes an automatic-prompt instance segmentation framework based on a lightweight SAM. By utilizing a Transformer decoder-style prompt generator to automatically generate task-specific prompts, an adaptive feature dispatcher to fuse multi-scale features, and a TinyViT backbone to reduce computational overhead, it achieves 74.6 $AP^{box}$ / 74.2 $AP^{mask}$ on a freight train fault detection dataset.

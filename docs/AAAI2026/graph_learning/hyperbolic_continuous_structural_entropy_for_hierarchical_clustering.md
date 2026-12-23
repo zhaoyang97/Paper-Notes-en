@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6401329f074f0611
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Continuous Structural Entropy for Hierarchical Clustering
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00524](https://arxiv.org/abs/2512.00524)  
 **Code**: [GitHub](https://github.com/SELGroup/HypCSE)  
 **Area**: Graph Learning / Hierarchical Clustering
-**Keywords**: Hierarchical Clustering, Structural Entropy, Hyperbolic Space, Graph Structure Learning, Contrastive Learning
+**Keywords**: Hierarchical Clustering, Structural Entropy, Hyperbolic Space, Graph Structure Learning, Contrastive Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/](https://en.papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/)  
 
 ## TL;DR
 

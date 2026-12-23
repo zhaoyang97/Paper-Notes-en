@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a59a525cda4e5dae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/giim_graph-based_learning_of_inter-_and_intra-view_dependencies_for_multi-view_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/giim_graph-based_learning_of_inter-_and_intra-view_dependencies_for_multi-view_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIIM: Graph-based Learning of Inter- and Intra-view Dependencies for Multi-view Medical Image Diagnosis
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.09446](https://arxiv.org/abs/2603.09446)  
 **Code**: To be confirmed  
 **Area**: Medical Image  
-**Keywords**: graph neural network, multi-view, heterogeneous graph, missing view, medical image classification
+**Keywords**: graph neural network, multi-view, heterogeneous graph, missing view, medical image classification  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/giim_graph-based_learning_of_inter-_and_intra-view_dependencies_for_multi-view_m/](https://en.papernotes.org/CVPR2025/medical_imaging/giim_graph-based_learning_of_inter-_and_intra-view_dependencies_for_multi-view_m/)  
 
 ## TL;DR
 

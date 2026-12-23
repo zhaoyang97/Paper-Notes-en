@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: ed0d3c96bcaa1d11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Knowledge Transfer in Bidirectional Model Scaling
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: ed0d3c96bcaa1d11
 **Code**: Not disclosed (Not provided in the paper)  
 **Area**: Model Compression / Knowledge Transfer / Efficient Pre-training  
 **Keywords**: Cross-architecture initialization, Wavelet Transform, learngene, Model expansion, Model compression  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/](https://en.papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/)  
 
 ## TL;DR
 BoT treats neural network weights as "continuous signals," where models of different sizes are simply discretized versions of the same signal at different resolutions. By applying 3D Discrete Wavelet Transform (DWT) for downsampling to achieve Large-to-Small (L2S) transfer and Inverse DWT (IDWT) with zero-padded high frequencies for upsampling to achieve Small-to-Large (S2L) transfer, it introduces the first **training-free, zero-parameter** framework that unifies cross-architecture knowledge transfer in both directions. It saves up to 67.1% of pre-training FLOPs on DeiT, BERT, and GPT.

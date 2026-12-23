@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a52faae3db8fd6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/) for clean math rendering, diagrams, and cross-venue search.
+
 # H-Sets: Hessian-Guided Discovery of Set-Level Feature Interactions in Image Classifiers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.22045](https://arxiv.org/abs/2604.22045)  
 **Code**: https://github.com/ayushimehrotra/H-Sets (Available)  
 **Area**: Explainability / Feature Attribution / Segmentation Prior  
-**Keywords**: Feature Interactions, Hessian, Saliency Map, Harsanyi Dividends, SAM
+**Keywords**: Feature Interactions, Hessian, Saliency Map, Harsanyi Dividends, SAM  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/](https://en.papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/)  
 
 ## TL;DR
 H-Sets utilizes the input Hessian to detect second-order (non-additive) interactions between pixels, recursively merging them into semantically coherent feature sets. It then scores each set using IDG-Vis (Integrated Directional Gradients + Harsanyi Dividends) at the set level, ultimately producing saliency maps that are sparser and more faithful than existing methods.

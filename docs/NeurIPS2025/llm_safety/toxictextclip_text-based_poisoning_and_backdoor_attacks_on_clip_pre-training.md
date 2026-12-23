@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4c25b6e59580bbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/toxictextclip_text-based_poisoning_and_backdoor_attacks_on_clip_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/toxictextclip_text-based_poisoning_and_backdoor_attacks_on_clip_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToxicTextCLIP: Text-Based Poisoning and Backdoor Attacks on CLIP Pre-training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00446](https://arxiv.org/abs/2511.00446)  
 **Code**: [GitHub](https://github.com/xinyaocse/ToxicTextCLIP/)  
 **Area**: AI Security
-**Keywords**: CLIP security, data poisoning, backdoor attack, textual adversarial attack, multimodal security
+**Keywords**: CLIP security, data poisoning, backdoor attack, textual adversarial attack, multimodal security  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/toxictextclip_text-based_poisoning_and_backdoor_attacks_on_clip_pre-training/](https://en.papernotes.org/NeurIPS2025/llm_safety/toxictextclip_text-based_poisoning_and_backdoor_attacks_on_clip_pre-training/)  
 
 ## TL;DR
 

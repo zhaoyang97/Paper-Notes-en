@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 90ef0f6bc7da6487
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Instance and Scene Contexts for 3D Semantic Scene Completion
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 90ef0f6bc7da6487
 - **Code**: [https://github.com/Enyu-Liu/DISC](https://github.com/Enyu-Liu/DISC)
 - **Area**: 3D Perception / Semantic Scene Completion
 - **Keywords**: semantic scene completion, BEV, instance-scene disentanglement, dual-stream, autonomous driving
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/](https://en.papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/)
 
 ## TL;DR
 

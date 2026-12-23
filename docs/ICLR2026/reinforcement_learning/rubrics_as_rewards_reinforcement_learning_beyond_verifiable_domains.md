@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 792be0c40a76a121
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c1bTcrDmt4](https://openreview.net/forum?id=c1bTcrDmt4)  
 **Code**: Dataset open-sourced at https://huggingface.co/collections/ScaleAI/rar  
 **Area**: Alignment RLHF / LLM Reasoning  
-**Keywords**: rubric reward, RLVR, GRPO, on-policy RL, LLM-as-judge
+**Keywords**: rubric reward, RLVR, GRPO, on-policy RL, LLM-as-judge  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/)  
 
 ## TL;DR
 This paper introduces **Rubrics as Rewards (RaR)**, treating itemized rubric checklists as reward functions for on-policy reinforcement learning. This extends RL with Verifiable Rewards (RLVR)—previously limited to "verifiable" tasks like math or code—to real-world reasoning domains like medicine and science where no single standard answer exists. RaR achieves up to a 31% improvement over popular LLM-as-judge Likert baselines on HealthBench and a 7% improvement on GPQA-Diamond.

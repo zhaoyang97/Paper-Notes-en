@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 856608fc8ed73233
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ε-VAE: Denoising as Visual Decoding
 
 **Conference**: ICML 2025  
@@ -24,7 +27,8 @@ content_hash: 856608fc8ed73233
 **Institutions**: Google DeepMind
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Diffusion Models, VAE, Image Tokenizer, Rectified Flow, Visual Decoding, Iterative Reconstruction
+**Keywords**: Diffusion Models, VAE, Image Tokenizer, Rectified Flow, Visual Decoding, Iterative Reconstruction  
+**Web**: [https://en.papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/](https://en.papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/)  
 
 ## TL;DR
 

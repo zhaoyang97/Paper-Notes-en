@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 760361fdc5296fd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Instance Field for Dynamic Scene Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 760361fdc5296fd8
 **Code**: Not public  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Dynamic scene understanding, 4D Gaussian Splatting, instance segmentation, occupancy probability field, visibility bias calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/](https://en.papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/)  
 
 ## TL;DR
 This work models dynamic scenes as a continuous probabilistic "instance field," where each spatio-temporal point carries both an "occupancy probability" and a "conditional identity distribution." By approximating this field using deformable 3D Gaussians with instance semantics, the method decouples object identity from multi-view visibility. It significantly outperforms previous SOTA in novel-view panoptic segmentation and open-vocabulary 4D querying (HyperNeRF mIoU +11.4, Neu3D +5.8).

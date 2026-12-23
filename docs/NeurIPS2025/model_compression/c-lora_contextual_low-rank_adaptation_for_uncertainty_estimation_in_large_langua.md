@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 28ae36b43208f310
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/c-lora_contextual_low-rank_adaptation_for_uncertainty_estimation_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/c-lora_contextual_low-rank_adaptation_for_uncertainty_estimation_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-LoRA: Contextual Low-Rank Adaptation for Uncertainty Estimation in Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17773](https://arxiv.org/abs/2505.17773)  
 **Code**: [GitHub](https://github.com/ahra99/c_lora)  
 **Area**: Model Compression
-**Keywords**: LoRA, uncertainty estimation, Bayesian fine-tuning, parameter-efficient fine-tuning, LLM, variational inference, data-dependent
+**Keywords**: LoRA, uncertainty estimation, Bayesian fine-tuning, parameter-efficient fine-tuning, LLM, variational inference, data-dependent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/c-lora_contextual_low-rank_adaptation_for_uncertainty_estimation_in_large_langua/](https://en.papernotes.org/NeurIPS2025/model_compression/c-lora_contextual_low-rank_adaptation_for_uncertainty_estimation_in_large_langua/)  
 
 ## TL;DR
 

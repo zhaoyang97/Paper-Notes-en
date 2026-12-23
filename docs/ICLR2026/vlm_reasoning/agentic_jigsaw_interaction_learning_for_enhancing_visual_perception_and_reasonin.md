@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2f80624b3bf50e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3kouij8BWi](https://openreview.net/forum?id=3kouij8BWi)  
 **Code**: https://github.com/yuzeng0-0/AGILE  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Vision-Language Models, Jigsaw Agent, Interactive Reinforcement Learning, GRPO, Perception and Reasoning
+**Keywords**: Vision-Language Models, Jigsaw Agent, Interactive Reinforcement Learning, GRPO, Perception and Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/](https://en.papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/)  
 
 ## TL;DR
 AGILE redefines "jigsaw puzzle solving" as an interactive process where the model generates code and observes feedback. Combined with infinitely scalable procedurally synthesized data, cold-start SFT, and GRPO reinforcement learning, it improves Qwen2.5-VL-7B accuracy on 2×2 puzzles from 9.5% to 82.8% and achieves an average gain of 3.1% across 9 general vision benchmarks.

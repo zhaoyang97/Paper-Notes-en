@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c10b0539b1f944f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDGS: Spatial Difference Guided Gaussian Splatting for Simultaneous Localization and 3D Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_SDGS_Spatial_Difference_Guided_Gaussian_Splatting_for_Simultaneous_Localization_and_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Gaussian Splatting SLAM, Sparse Edge Descriptors, Distance Transform Pose Estimation, Hybrid Pixel Sensors, Motion Deblurring
+**Keywords**: Gaussian Splatting SLAM, Sparse Edge Descriptors, Distance Transform Pose Estimation, Hybrid Pixel Sensors, Motion Deblurring  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/](https://en.papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/)  
 
 ## TL;DR
 SDGS utilizes sparse edges (spatial difference) as descriptors, representing them as slender 3D Gaussian ellipsoids. It estimates 6-DoF poses online through distance transform alignment between rendered and input edges. By leveraging high-frame-rate differential signals from hybrid pixel sensors for mutually-exclusive supervisor deblurring, it achieves robust tracking and clear dense reconstruction even under extreme high-speed motion where traditional RGB methods fail.

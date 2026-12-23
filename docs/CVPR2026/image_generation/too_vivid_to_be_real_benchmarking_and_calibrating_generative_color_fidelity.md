@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e0a03a531e3c9d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/too_vivid_to_be_real_benchmarking_and_calibrating_generative_color_fidelity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/too_vivid_to_be_real_benchmarking_and_calibrating_generative_color_fidelity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Too Vivid to Be Real? Benchmarking and Calibrating Generative Color Fidelity
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.10990](https://arxiv.org/abs/2603.10990)  
 **Code**: [GitHub](https://github.com/ZhengyaoFang/CFM)  
 **Area**: Image Generation  
-**Keywords**: color fidelity, text-to-image evaluation, guidance scale, realistic generation, evaluation bias
+**Keywords**: color fidelity, text-to-image evaluation, guidance scale, realistic generation, evaluation bias  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/too_vivid_to_be_real_benchmarking_and_calibrating_generative_color_fidelity/](https://en.papernotes.org/CVPR2026/image_generation/too_vivid_to_be_real_benchmarking_and_calibrating_generative_color_fidelity/)  
 
 ## TL;DR
 

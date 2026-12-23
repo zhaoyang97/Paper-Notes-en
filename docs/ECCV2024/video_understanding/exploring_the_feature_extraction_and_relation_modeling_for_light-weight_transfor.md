@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2c72296f1bc10618
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Feature Extraction and Relation Modeling For Light-Weight Transformer Tracking
 
 **Conference**: ECCV 2024  
 **Code**: [GitHub](https://github.com/KarlesZheng/FERMT)  
 **Area**: Object Tracking  
-**Keywords**: Lightweight Tracking, Transformer, Feature Extraction, Relation Modeling, Attention Decomposition
+**Keywords**: Lightweight Tracking, Transformer, Feature Extraction, Relation Modeling, Attention Decomposition  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/](https://en.papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/)  
 
 ## TL;DR
 

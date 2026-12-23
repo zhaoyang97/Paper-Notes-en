@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 498a9a47891084fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliciting Complex Spatial Reasoning in MLLMs through Wide-Baseline Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.03577](https://arxiv.org/abs/2606.03577)  
 **Code**: None (Not provided in the paper)  
 **Area**: Multimodal VLM / Spatial Reasoning  
-**Keywords**: Wide-baseline matching, Cross-view correspondence, Verifiable reward reinforcement learning, Curriculum learning, Spatial reasoning benchmark
+**Keywords**: Wide-baseline matching, Cross-view correspondence, Verifiable reward reinforcement learning, Curriculum learning, Spatial reasoning benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/](https://en.papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/)  
 
 ## TL;DR
 This paper proposes using "wide-baseline matching" (WBM) as a touchstone for probing and training spatial reasoning in MLLMs. It introduces ReasonMatch-Bench, stratified by viewpoint difference and matching granularity (where the strongest baseline achieves only 37.2 F1 compared to human 84.0). Utilizing an automated data pipeline that extracts verifiable correspondences from video-3D corpora and DCRL (Verifiable Reward RL with Dual-level Dynamic Curriculum), the authors improved Qwen3-VL-8B from 27.5 to 70.5 F1 on this benchmark. The model also successfully transfers to multiple spatial intelligence benchmarks without compromising general vision capabilities.

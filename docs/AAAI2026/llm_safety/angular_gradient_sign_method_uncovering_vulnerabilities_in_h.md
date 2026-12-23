@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8d426b346a66f38b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # Angular Gradient Sign Method: Uncovering Vulnerabilities in Hyperbolic Networks
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: 8d426b346a66f38b
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Adversarial Attacks, Hyperbolic Networks, Angular Gradient, Poincaré Ball, Cross-Modal Retrieval  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/](https://en.papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/)  
 
 ## TL;DR
 Proposes the Angular Gradient Sign Method (AGSM), which decomposes gradients in hyperbolic space into radial (hierarchical depth) and angular (semantic) components. By applying perturbations strictly along the angular direction to generate adversarial examples, it reduces accuracy by an additional 5-13% compared to standard FGSM/PGD on image classification and cross-modal retrieval tasks.

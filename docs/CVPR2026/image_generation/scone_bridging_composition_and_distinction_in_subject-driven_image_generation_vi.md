@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 885c8765ee8618f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scone: Bridging Composition and Distinction in Subject-Driven Image Generation via Unified Understanding-Generation Modeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.12675](https://arxiv.org/abs/2512.12675)  
 **Code**: https://github.com/Ryann-Ran/Scone (Available)  
 **Area**: Diffusion Models / Subject-driven Image Generation  
-**Keywords**: Subject-driven generation, Unified understanding-generation modeling, Semantic bridge, Attention mask, Subject distinction
+**Keywords**: Subject-driven generation, Unified understanding-generation modeling, Semantic bridge, Attention mask, Subject distinction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/](https://en.papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/)  
 
 ## TL;DR
 Scone builds upon the unified understanding-generation model BAGEL by transforming the "understanding expert" into a **semantic bridge**. Through early multimodal alignment and attention masking to filter out irrelevant subjects in reference images, it guides the "generation expert" in an end-to-end manner. This enables the model to accurately "identify then generate" even when a reference image contains multiple candidate subjects, achieving state-of-the-art performance among open-source models on OmniContext.

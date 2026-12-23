@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 207a017e0c70963c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/) for clean math rendering, diagrams, and cross-venue search.
+
 # M²-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.05429](https://arxiv.org/abs/2602.05429)  
 **Code**: Coming soon  
 **Area**: LLM Agent  
-**Keywords**: GUI Agent, MCTS, Data Mining, Multi-agent Collaboration, Mobile Interaction
+**Keywords**: GUI Agent, MCTS, Data Mining, Multi-agent Collaboration, Mobile Interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/](https://en.papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/)  
 
 ## TL;DR
 Ours proposes M²-Miner, the first MCTS-based automatic data mining framework for mobile GUI agents. By employing a three-agent collaboration (InferAgent/OrchestraAgent/JudgeAgent), it improves mining efficiency by 64x. Combined with an intent recycling strategy to enrich intent diversity, the trained GUI agent achieves SOTA performance on multiple benchmarks.

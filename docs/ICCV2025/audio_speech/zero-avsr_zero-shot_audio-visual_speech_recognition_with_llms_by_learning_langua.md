@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34760a32ae70659d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-AVSR: Zero-Shot Audio-Visual Speech Recognition with LLMs by Learning Language-Agnostic Speech Representations
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06273](https://arxiv.org/abs/2503.06273)  
 **Code**: Available (the paper states that code and models are available online)  
 **Area**: Audio & Speech
-**Keywords**: zero-shot speech recognition, audio-visual speech recognition, romanization, large language models, multilingual
+**Keywords**: zero-shot speech recognition, audio-visual speech recognition, romanization, large language models, multilingual  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua/](https://en.papernotes.org/ICCV2025/audio_speech/zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua/)  
 
 ## TL;DR
 

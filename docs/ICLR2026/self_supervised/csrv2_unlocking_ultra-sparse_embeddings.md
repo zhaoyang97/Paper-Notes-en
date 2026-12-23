@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2c5f65628474362
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # CSRv2: Unlocking Ultra-Sparse Embeddings
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CTpQW4yMUL](https://openreview.net/forum?id=CTpQW4yMUL)  
 **Code**: https://github.com/Y-Research-SBU/CSRv2  
 **Area**: Self-Supervised / Representation Learning  
-**Keywords**: Sparse Embeddings, Ultra-Sparse, k-annealing, Supervised Contrastive Learning, Retrieval Efficiency
+**Keywords**: Sparse Embeddings, Ultra-Sparse, k-annealing, Supervised Contrastive Learning, Retrieval Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/](https://en.papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/)  
 
 ## TL;DR
 CSRv2 utilizes "progressive k-annealing + sparse supervised contrastive learning + full-backbone fine-tuning" to advance Contrastive Sparse Representation (CSR) into the ultra-sparse range of $k\le 4$. This approach reduces dead neurons from 80% to 20% and achieves a 14% accuracy gain at $k=2$. It enables embeddings with only 2 active dimensions to match the performance of CSR at $k=8$ or MRL at 32 dimensions, providing up to a 300× improvement in computational and memory efficiency compared to dense embeddings.

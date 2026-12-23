@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3faf53ec229eaaa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time Travel is Cheating: Going Live with DeepFund for Real-Time Fund Investment Benchmarking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11065](https://arxiv.org/abs/2505.11065)  
 **Code**: [GitHub](https://github.com/HKUSTDial/DeepFund)  
 **Area**: LLM Evaluation
-**Keywords**: LLM trading, live benchmarking, multi-agent, fund investment, information leakage, financial evaluation
+**Keywords**: LLM trading, live benchmarking, multi-agent, fund investment, information leakage, financial evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/)  
 
 ## TL;DR
 This paper introduces DeepFund — the first live fund investment benchmark for LLMs — which employs a multi-agent architecture (Financial Planner + Analyst Team + Portfolio Manager) connected to real-time market data, eliminating the information leakage caused by LLM "time travel" in traditional backtesting. Over 24 trading days of live testing across 9 flagship LLMs, only Grok 3 achieves positive returns, revealing fundamental limitations of current LLMs in active fund management.

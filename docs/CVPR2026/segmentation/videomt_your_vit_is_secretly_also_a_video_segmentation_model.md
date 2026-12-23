@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f926820bafcd90df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/videomt_your_vit_is_secretly_also_a_video_segmentation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/videomt_your_vit_is_secretly_also_a_video_segmentation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # VidEoMT: Your ViT is Secretly Also a Video Segmentation Model
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.17807](https://arxiv.org/abs/2602.17807)  
 **Code**: [tue-mps.org/videomt](https://www.tue-mps.org/videomt/)  
 **Area**: Video Segmentation  
-**Keywords**: encoder-only, ViT, video instance segmentation, video panoptic segmentation, query propagation, query fusion, DINOv2
+**Keywords**: encoder-only, ViT, video instance segmentation, video panoptic segmentation, query propagation, query fusion, DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/videomt_your_vit_is_secretly_also_a_video_segmentation_model/](https://en.papernotes.org/CVPR2026/segmentation/videomt_your_vit_is_secretly_also_a_video_segmentation_model/)  
 
 ## TL;DR
 

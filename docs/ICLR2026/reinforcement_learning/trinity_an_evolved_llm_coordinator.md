@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4fdd6a629d10450f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trinity: An Evolved LLM Coordinator
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.04695](https://arxiv.org/abs/2512.04695)  
 **Code**: None (Sakana AI)  
 **Area**: Reinforcement Learning / LLM Collaboration  
-**Keywords**: LLM Coordination, Model Composition, Evolutionary Strategy, CMA-ES, Multi-role Collaboration, test-time composition
+**Keywords**: LLM Coordination, Model Composition, Evolutionary Strategy, CMA-ES, Multi-role Collaboration, test-time composition  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/](https://en.papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/)  
 
 ## TL;DR
 Trinity designs a lightweight coordinator (0.6B SLM + ~10K trainable parameters in the head) optimized via sep-CMA-ES. In multi-turn dialogues, it assigns queries to different LLMs and designates them as Thinker, Worker, or Verifier. It achieves a SOTA 86.2% pass@1 on LiveCodeBench and consistently outperforms all single-model and multi-agent baselines across four in-distribution and four out-of-distribution tasks.

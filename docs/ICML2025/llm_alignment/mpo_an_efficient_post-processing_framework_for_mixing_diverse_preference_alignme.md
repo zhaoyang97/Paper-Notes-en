@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2591b2e5b745eae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPO: An Efficient Post-Processing Framework for Mixing Diverse Preference Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.18699](https://arxiv.org/abs/2502.18699)  
 **Code**: None  
 **Area**: LLM Alignment / RLHF  
-**Keywords**: Multi-objective alignment, preference optimization, policy aggregation, post-processing framework, mirror descent
+**Keywords**: Multi-objective alignment, preference optimization, policy aggregation, post-processing framework, mirror descent  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/](https://en.papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/)  
 
 ## TL;DR
 

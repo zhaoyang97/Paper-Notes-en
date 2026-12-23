@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddd23e20d642110b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Spiking Neural Networks Against Adversarial Attacks
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.20548](https://arxiv.org/abs/2602.20548)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Spiking Neural Networks, Adversarial Robustness, Membrane Potential Optimization, Threshold-proximity Neurons, Noisy LIF Model
+**Keywords**: Spiking Neural Networks, Adversarial Robustness, Membrane Potential Optimization, Threshold-proximity Neurons, Noisy LIF Model  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/](https://en.papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/)  
 
 ## TL;DR
 This paper theoretically proves that threshold-proximity spiking neurons are the key bottleneck for the adversarial robustness of directly trained SNNs (they simultaneously set the theoretical upper bound of attack intensity and are most prone to state flipping). It proposes the Threshold Guarding Optimization (TGO) method—a dual approach using membrane potential constraints and noisy LIF neurons—which achieves SOTA robustness across various adversarial scenarios with zero additional inference overhead.

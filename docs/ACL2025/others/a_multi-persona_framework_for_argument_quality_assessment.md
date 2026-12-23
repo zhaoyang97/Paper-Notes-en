@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 399230809ce72512
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/a_multi-persona_framework_for_argument_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/a_multi-persona_framework_for_argument_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multi-Persona Framework for Argument Quality Assessment
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Argument Quality Assessment, Multi-Perspective Evaluation, Large Language Models, Coarse-to-Fine Scoring, Persona Generation
+**Keywords**: Argument Quality Assessment, Multi-Perspective Evaluation, Large Language Models, Coarse-to-Fine Scoring, Persona Generation  
+**Web**: [https://en.papernotes.org/ACL2025/others/a_multi-persona_framework_for_argument_quality_assessment/](https://en.papernotes.org/ACL2025/others/a_multi-persona_framework_for_argument_quality_assessment/)  
 
 ## TL;DR
 

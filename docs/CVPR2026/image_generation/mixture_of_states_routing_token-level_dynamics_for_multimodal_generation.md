@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ded68f41313d98bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mixture_of_states_routing_token-level_dynamics_for_multimodal_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mixture_of_states_routing_token-level_dynamics_for_multimodal_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of States: Routing Token-Level Dynamics for Multimodal Generation
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.12207](https://arxiv.org/abs/2511.12207)  
 **Code**: TBD  
 **Area**: Image Generation  
-**Keywords**: Multimodal Diffusion Models, Dynamic Routing, Mixture of States, Text-to-Image Generation, Image Editing, Sparse Interaction
+**Keywords**: Multimodal Diffusion Models, Dynamic Routing, Mixture of States, Text-to-Image Generation, Image Editing, Sparse Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mixture_of_states_routing_token-level_dynamics_for_multimodal_generation/](https://en.papernotes.org/CVPR2026/image_generation/mixture_of_states_routing_token-level_dynamics_for_multimodal_generation/)  
 
 ## TL;DR
 

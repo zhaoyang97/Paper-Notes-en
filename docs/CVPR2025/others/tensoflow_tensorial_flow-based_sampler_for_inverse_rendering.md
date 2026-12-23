@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: eeefb842b1da8586
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/tensoflow_tensorial_flow-based_sampler_for_inverse_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/tensoflow_tensorial_flow-based_sampler_for_inverse_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # TensoFlow: Tensorial Flow-based Sampler for Inverse Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18328](https://arxiv.org/abs/2503.18328)  
 **Code**: [https://github.com/fudan-zvg/tensoflow](https://github.com/fudan-zvg/tensoflow)  
 **Area**: LLM Evaluation  
-**Keywords**: Inverse Rendering, Importance Sampling, Normalizing Flow, Tensor Decomposition, Material Estimation
+**Keywords**: Inverse Rendering, Importance Sampling, Normalizing Flow, Tensor Decomposition, Material Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/others/tensoflow_tensorial_flow-based_sampler_for_inverse_rendering/](https://en.papernotes.org/CVPR2025/others/tensoflow_tensorial_flow-based_sampler_for_inverse_rendering/)  
 
 ## TL;DR
 This paper proposes TensoFlow, which learns a spatially and directionally aware importance sampler using Tensorial Normalizing Flow to replace fixed, predefined samplers (e.g., cosine-weighted, GGX) in inverse rendering. This significantly reduces the variance of Monte Carlo estimation of the rendering equation and improves the quality of material and illumination decomposition.

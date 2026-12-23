@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e22d392acc5c825
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # RemedyGS: Defend 3D Gaussian Splatting Against Computation Cost Attacks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_RemedyGS_Defend_3D_Gaussian_Splatting_Against_Computation_Cost_Attacks_CVPR_2026_paper.html)  
 **Code**: https://github.com/Polly-LYP/RemedyGS  
 **Area**: Safety  
-**Keywords**: 3D Gaussian Splatting, Computation Cost Attacks, DoS Defense, Image Purification, Adversarial Training
+**Keywords**: 3D Gaussian Splatting, Computation Cost Attacks, DoS Defense, Image Purification, Adversarial Training  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/](https://en.papernotes.org/CVPR2026/llm_safety/remedygs_defend_3d_gaussian_splatting_against_computation_cost_attacks/)  
 
 ## TL;DR
 RemedyGS proposes the first black-box defense framework against "computation cost attacks" on 3DGS (such as Poison-splat, which triggers Gaussian explosion by poisoning input images to exhaust GPU resources and cause Denial-of-Service). Utilizing a two-stage "detector + purifier + adversarial training" pipeline, it purifies only images identified as poisoned, restoring computation costs to normal levels while maintaining reconstruction quality for legitimate users.

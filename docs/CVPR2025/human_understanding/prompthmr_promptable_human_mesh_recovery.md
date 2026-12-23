@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3809a13eefa6a12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/prompthmr_promptable_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/prompthmr_promptable_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptHMR: Promptable Human Mesh Recovery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06397](https://arxiv.org/abs/2504.06397)  
 **Code**: [https://yufu-wang.github.io/phmr-page](https://yufu-wang.github.io/phmr-page)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Promptable Estimation, Multi-modal Prompts, SMPL-X, Human Interaction
+**Keywords**: Human Mesh Recovery, Promptable Estimation, Multi-modal Prompts, SMPL-X, Human Interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/prompthmr_promptable_human_mesh_recovery/](https://en.papernotes.org/CVPR2025/human_understanding/prompthmr_promptable_human_mesh_recovery/)  
 
 ## TL;DR
 

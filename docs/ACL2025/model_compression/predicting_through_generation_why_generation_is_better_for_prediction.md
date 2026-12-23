@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2a8bcf51edd7e33c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/predicting_through_generation_why_generation_is_better_for_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/predicting_through_generation_why_generation_is_better_for_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Through Generation: Why Generation Is Better for Prediction
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 2a8bcf51edd7e33c
 **Code**: [GitHub](https://github.com/Kowsher/PredGen)  
 **Area**: Other  
 **Keywords**: PredGen, Generation for Prediction, Data Processing Inequality, Exposure Bias, Task Adapter  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/predicting_through_generation_why_generation_is_better_for_prediction/](https://en.papernotes.org/ACL2025/model_compression/predicting_through_generation_why_generation_is_better_for_prediction/)  
 
 ## TL;DR
 

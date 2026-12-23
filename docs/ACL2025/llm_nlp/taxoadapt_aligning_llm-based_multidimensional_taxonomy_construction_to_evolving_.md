@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7d3d66208430586
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/taxoadapt_aligning_llm-based_multidimensional_taxonomy_construction_to_evolving_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/taxoadapt_aligning_llm-based_multidimensional_taxonomy_construction_to_evolving_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaxoAdapt: Aligning LLM-Based Multidimensional Taxonomy Construction to Evolving Research Corpora
 
 **Conference**: ACL2025  
 **arXiv**: [2506.10737](https://arxiv.org/abs/2506.10737)  
 **Code**: [pkargupta/taxoadapt](https://github.com/pkargupta/taxoadapt)  
 **Area**: LLM/NLP  
-**Keywords**: Automatic Taxonomy Construction, LLM Alignment, Multidimensional Taxonomy, Hierarchical Text Classification, Scientific Literature Organization
+**Keywords**: Automatic Taxonomy Construction, LLM Alignment, Multidimensional Taxonomy, Hierarchical Text Classification, Scientific Literature Organization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/taxoadapt_aligning_llm-based_multidimensional_taxonomy_construction_to_evolving_/](https://en.papernotes.org/ACL2025/llm_nlp/taxoadapt_aligning_llm-based_multidimensional_taxonomy_construction_to_evolving_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 537fb9ca8ed58a81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/robocerebra_a_large-scale_benchmark_for_long-horizon_robotic_manipulation_evalua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/robocerebra_a_large-scale_benchmark_for_long-horizon_robotic_manipulation_evalua/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.06677](https://arxiv.org/abs/2506.06677)  
 **Code**: [robocerebra.github.io](https://robocerebra.github.io)  
 **Area**: Robotics  
-**Keywords**: Long-horizon manipulation, benchmark evaluation, System 2 reasoning, hierarchical planning, VLM evaluation
+**Keywords**: Long-horizon manipulation, benchmark evaluation, System 2 reasoning, hierarchical planning, VLM evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/robocerebra_a_large-scale_benchmark_for_long-horizon_robotic_manipulation_evalua/](https://en.papernotes.org/NeurIPS2025/robotics/robocerebra_a_large-scale_benchmark_for_long-horizon_robotic_manipulation_evalua/)  
 
 ## TL;DR
 

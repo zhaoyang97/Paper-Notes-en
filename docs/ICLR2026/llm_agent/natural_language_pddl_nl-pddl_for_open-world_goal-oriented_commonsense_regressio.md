@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 0d28a7d24d5a09c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Natural Language PDDL (NL-PDDL): Open-world Goal-oriented Commonsense Regression Planning in Embodied AI
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/D3Mlab/NL-PDDL](https://github.com/D3Mlab/NL-PDDL)  
 **Area**: LLM Agent / Embodied Planning  
 **Keywords**: PDDL, regression planning, open-world planning, commonsense entailment, Embodied AI, lifted planning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/](https://en.papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/)  
 
 ## TL;DR
 The symbolic predicates of classical PDDL are replaced with "typed natural language predicates," and first-order regression planning is driven by LLM entailment judgments. This preserves the correctness of symbolic planning while gaining the commonsense generalization of LLMs in partially observable open worlds where goals and action descriptions are misaligned.

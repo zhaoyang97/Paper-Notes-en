@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 328842ab99829d0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Silent Thought: Modeling Internal Cognition in Full-Duplex Spoken Dialogue Models via Latent Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.17837](https://arxiv.org/abs/2603.17837)  
 **Code**: To be confirmed  
 **Area**: Spoken Dialogue / Full-duplex SDLM / Latent Reasoning  
-**Keywords**: Full-duplex SDLM, Latent Thinking, ELBO, Thinking while Listening, Variational Inference
+**Keywords**: Full-duplex SDLM, Latent Thinking, ELBO, Thinking while Listening, Variational Inference  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/](https://en.papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/)  
 
 ## TL;DR
 This paper proposes FLAIR: a framework that allows Full-Duplex Spoken Dialogue Models (SDLM) to replace the steps typically used for filling `<SIL>` placeholders while "listening to the user" with continuous latent reasoning. By employing an ELBO training objective and a non-causal "global expert" to provide the posterior, the causal LLM learns to "think while listening" through a sequence of embedding vectors, significantly improving QA quality without introducing any inference latency.

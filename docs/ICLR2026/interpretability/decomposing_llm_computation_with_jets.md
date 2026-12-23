@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8564535ccb2f30a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposing LLM Computation with Jets
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u6JLh0BO5h](https://openreview.net/forum?id=u6JLh0BO5h)  
 **Code**: Yes (The paper states "Code is available" without a repository link; ⚠️ subject to the original text)  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Jet Expansions, Residual Networks, Function Decomposition, Logit Lens, Mechanistic Interpretability
+**Keywords**: Jet Expansions, Residual Networks, Function Decomposition, Logit Lens, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/](https://en.papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/)  
 
 ## TL;DR
 This paper proposes **JET EXPANSIONS**—using "jet operators" (functional versions of truncated Taylor expansions) to rewrite the recursive residual computation of Transformers into a set of explicit "input $\to$ output paths" plus a nonlinear remainder. This training-free and data-free approach "slices" entangled LLM computations for modular inspection, proves to unify and generalize the Logit Lens, and extracts n-gram tables directly from weights to diagnose fine-tuning and toxicity.

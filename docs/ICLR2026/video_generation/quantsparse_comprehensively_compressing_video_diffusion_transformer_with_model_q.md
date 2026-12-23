@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 295c5b1c6ac32e80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuantSparse: Comprehensively Compressing Video Diffusion Transformer with Model Quantization and Attention Sparsification
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23681](https://arxiv.org/abs/2509.23681)  
 **Code**: [GitHub](https://github.com/wlfeng0509/QuantSparse)  
 **Area**: Video Generation  
-**Keywords**: video-generation, model-compression, quantization, sparse-attention, diffusion-transformer
+**Keywords**: video-generation, model-compression, quantization, sparse-attention, diffusion-transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q/](https://en.papernotes.org/ICLR2026/video_generation/quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q/)  
 
 ## TL;DR
 

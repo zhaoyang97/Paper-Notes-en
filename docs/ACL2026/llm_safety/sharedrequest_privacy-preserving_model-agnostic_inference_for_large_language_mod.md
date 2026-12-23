@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a32d14e48ad6a197
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # SharedRequest: Privacy-Preserving Model-Agnostic Inference for Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.05004](https://arxiv.org/abs/2606.05004)  
 **Code**: [GitHub](https://github.com/NusIoraPrivacy/SharedRequest)  
 **Area**: LLM Security  
-**Keywords**: Privacy-preserving inference, model-agnostic, batch-level obfuscation, differential privacy, LLM security
+**Keywords**: Privacy-preserving inference, model-agnostic, batch-level obfuscation, differential privacy, LLM security  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/](https://en.papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/)  
 
 ## TL;DR
 SharedRequest is proposed, a model-agnostic privacy-preserving LLM inference framework that elevates privacy preservation from the individual prompt level to the batch level—by mixing real and noisy prompts and sharing the inference overhead of semantically equivalent requests—achieving a $>20\%$ utility improvement and a query cost reduction of up to 5.6×.

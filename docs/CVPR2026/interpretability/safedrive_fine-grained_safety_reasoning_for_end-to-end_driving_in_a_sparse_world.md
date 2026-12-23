@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a056a62e582cf4d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/safedrive_fine-grained_safety_reasoning_for_end-to-end_driving_in_a_sparse_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/safedrive_fine-grained_safety_reasoning_for_end-to-end_driving_in_a_sparse_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeDrive: Fine-Grained Safety Reasoning for End-to-End Driving in a Sparse World
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.18887](https://arxiv.org/abs/2602.18887)  
 **Code**: To be released  
 **Area**: Explainability  
-**Keywords**: End-to-End Driving, Safety Reasoning, Sparse World Models, Trajectory Evaluation, Collision Prediction
+**Keywords**: End-to-End Driving, Safety Reasoning, Sparse World Models, Trajectory Evaluation, Collision Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/safedrive_fine-grained_safety_reasoning_for_end-to-end_driving_in_a_sparse_world/](https://en.papernotes.org/CVPR2026/interpretability/safedrive_fine-grained_safety_reasoning_for_end-to-end_driving_in_a_sparse_world/)  
 
 ## TL;DR
 

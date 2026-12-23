@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d68cd0a5b8215e2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/timeformer_capturing_temporal_relationships_of_deformable_3d_gaussians_for_robus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/timeformer_capturing_temporal_relationships_of_deformable_3d_gaussians_for_robus/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeFormer: Capturing Temporal Relationships of Deformable 3D Gaussians for Robust Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.11941](https://arxiv.org/abs/2411.11941)  
 **Code**: [Project Page](https://patrickddj.github.io/TimeFormer/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic scene reconstruction, 3D Gaussian Splatting, Transformer, temporal relationship modeling, plug-and-play
+**Keywords**: Dynamic scene reconstruction, 3D Gaussian Splatting, Transformer, temporal relationship modeling, plug-and-play  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/timeformer_capturing_temporal_relationships_of_deformable_3d_gaussians_for_robus/](https://en.papernotes.org/ICCV2025/3d_reconstruction/timeformer_capturing_temporal_relationships_of_deformable_3d_gaussians_for_robus/)  
 
 ## TL;DR
 

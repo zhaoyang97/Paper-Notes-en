@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fadfc76fb2169698
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerate Creation of Product Claims Using Generative AI
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20652](https://arxiv.org/abs/2509.20652)  
 **Code**: Available (GitHub)  
 **Area**: Audio & Speech
-**Keywords**: product claims, in-context learning, LoRA fine-tuning, MaxDiff, consumer simulation
+**Keywords**: product claims, in-context learning, LoRA fine-tuning, MaxDiff, consumer simulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/](https://en.papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/)  
 
 ## TL;DR
 This paper develops the Claim Advisor platform, leveraging LLM in-context learning and LoRA fine-tuning to accelerate the search, generation, refinement, and ranking of product claims for consumer goods. By emulating the MaxDiff research methodology, a fine-tuned Phi-3 14B model outperforms GPT-4o on claim ranking using only 1 in-context example versus GPT-4o's 100, and after three iterative rounds, 100% of generated claims achieve a "highly appealing" rating.

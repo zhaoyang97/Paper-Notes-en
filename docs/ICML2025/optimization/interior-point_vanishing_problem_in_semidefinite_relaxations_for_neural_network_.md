@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3a3c3160af65572b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interior-Point Vanishing Problem in Semidefinite Relaxations for Neural Network Verification
 
 **Conference**: ICML2025  
 **arXiv**: [2506.10269](https://arxiv.org/abs/2506.10269)  
 **Code**: Not released  
 **Area**: Neural Network Verification / Optimization  
-**Keywords**: SDP relaxation, Neural network verification, Interior-point method, Strict feasibility, ReLU, Adversarial robustness
+**Keywords**: SDP relaxation, Neural network verification, Interior-point method, Strict feasibility, ReLU, Adversarial robustness  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/](https://en.papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/)  
 
 ## TL;DR
 

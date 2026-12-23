@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 174d19fc169f7319
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_efficiency/quantization_without_tears/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_efficiency/quantization_without_tears/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantization without Tears
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.13918](https://arxiv.org/abs/2411.13918)  
 **Code**: [https://github.com/wujx2001/QwT](https://github.com/wujx2001/QwT)  
 **Area**: Multimodal VLM  
-**Keywords**: Network Quantization, Post-Training Quantization, Compensation Module, Closed-form Solution, Model Compression
+**Keywords**: Network Quantization, Post-Training Quantization, Compensation Module, Closed-form Solution, Model Compression  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_efficiency/quantization_without_tears/](https://en.papernotes.org/CVPR2025/vlm_efficiency/quantization_without_tears/)  
 
 ## TL;DR
 

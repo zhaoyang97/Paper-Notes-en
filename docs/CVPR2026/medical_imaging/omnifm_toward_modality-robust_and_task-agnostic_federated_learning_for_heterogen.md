@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cf5ceaa3eeb9d29f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/omnifm_toward_modality-robust_and_task-agnostic_federated_learning_for_heterogen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/omnifm_toward_modality-robust_and_task-agnostic_federated_learning_for_heterogen/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniFM: Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21660](https://arxiv.org/abs/2603.21660)  
 **Code**: None  
 **Area**: Medical Imaging / Federated Learning  
-**Keywords**: Federated Learning, Modality Heterogeneity, Frequency Domain Analysis, Medical Imaging, Task-Agnostic
+**Keywords**: Federated Learning, Modality Heterogeneity, Frequency Domain Analysis, Medical Imaging, Task-Agnostic  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/omnifm_toward_modality-robust_and_task-agnostic_federated_learning_for_heterogen/](https://en.papernotes.org/CVPR2026/medical_imaging/omnifm_toward_modality-robust_and_task-agnostic_federated_learning_for_heterogen/)  
 
 ## TL;DR
 

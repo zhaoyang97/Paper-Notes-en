@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9aa09ef1f98bed9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_nlp/vim_versatile_interactive_motion_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_nlp/vim_versatile_interactive_motion_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIM: Versatile Interactive Motion-Language Model
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.05628](https://arxiv.org/abs/2410.05628)  
 **Code**: [https://vim-motion-language.github.io/](https://vim-motion-language.github.io/)  
 **Area**: LLM/NLP
-**Keywords**: interactive motion generation, motion-language model, multi-turn dialogue, RQ-VAE, dyadic interaction
+**Keywords**: interactive motion generation, motion-language model, multi-turn dialogue, RQ-VAE, dyadic interaction  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_nlp/vim_versatile_interactive_motion_language_model/](https://en.papernotes.org/ICCV2025/llm_nlp/vim_versatile_interactive_motion_language_model/)  
 
 ## TL;DR
 This paper proposes VIM, the first multimodal large language model capable of simultaneously understanding and generating dyadic interactive motion and text within a unified framework. Accompanied by the Inter-MT² dataset containing 82.7K multi-turn interactive motion instruction samples, VIM supports a diverse set of tasks including text-to-motion, motion-to-text, reaction generation, motion editing, and motion reasoning.

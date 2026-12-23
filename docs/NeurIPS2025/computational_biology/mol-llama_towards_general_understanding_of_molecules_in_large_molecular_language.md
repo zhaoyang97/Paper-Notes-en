@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c748f793a0fe7d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/mol-llama_towards_general_understanding_of_molecules_in_large_molecular_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/mol-llama_towards_general_understanding_of_molecules_in_large_molecular_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mol-LLaMA: Towards General Understanding of Molecules in Large Molecular Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.13449](https://arxiv.org/abs/2502.13449)  
 **Code**: [Project Page](https://mol-llama.github.io/)  
 **Area**: Medical Imaging / AI for Science
-**Keywords**: molecular language model, multimodal instruction tuning, 2D-3D molecular representation fusion, drug discovery, molecular reasoning
+**Keywords**: molecular language model, multimodal instruction tuning, 2D-3D molecular representation fusion, drug discovery, molecular reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/mol-llama_towards_general_understanding_of_molecules_in_large_molecular_language/](https://en.papernotes.org/NeurIPS2025/computational_biology/mol-llama_towards_general_understanding_of_molecules_in_large_molecular_language/)  
 
 ## TL;DR
 

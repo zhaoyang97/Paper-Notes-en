@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7fdfc84faa25447
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radial Neighborhood Smoothing Recommender System
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.09952](https://arxiv.org/abs/2507.09952)  
 **Code**: To be confirmed  
 **Area**: Recommender Systems / Matrix Completion
-**Keywords**: Recommender System, Collaborative Filtering, SVD, Kernel Smoothing, Cold-start
+**Keywords**: Recommender System, Collaborative Filtering, SVD, Kernel Smoothing, Cold-start  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/](https://en.papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/)  
 
 ## TL;DR
 This paper proposes the Radial Neighborhood Estimator (RNE), which approximates latent space distances using the row/column L2 norms of the observed matrix, constructs radial neighborhoods encompassing both overlapping and partially overlapping user–item pairs, and applies local kernel regression for smoothed imputation. RNE outperforms conventional collaborative filtering and matrix factorization methods in both theoretical guarantees and empirical evaluations, while naturally alleviating the cold-start problem.

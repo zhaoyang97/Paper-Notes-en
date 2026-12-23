@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ae4374c81e085c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/neural_stochastic_flows_solver-free_modelling_and_inference_for_sde_solutions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/neural_stochastic_flows_solver-free_modelling_and_inference_for_sde_solutions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Stochastic Flows: Solver-Free Modelling and Inference for SDE Solutions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25769](https://arxiv.org/abs/2510.25769)  
 **Code**: [Project Page](https://nkiyohara.github.io/nsf-neurips2025/)  
 **Area**: Sequence Modelling / Stochastic Differential Equations
-**Keywords**: Stochastic Differential Equations, Normalising Flow, Solver-Free, Transition Distribution, State-Space Model
+**Keywords**: Stochastic Differential Equations, Normalising Flow, Solver-Free, Transition Distribution, State-Space Model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/neural_stochastic_flows_solver-free_modelling_and_inference_for_sde_solutions/](https://en.papernotes.org/NeurIPS2025/time_series/neural_stochastic_flows_solver-free_modelling_and_inference_for_sde_solutions/)  
 
 ## TL;DR
 

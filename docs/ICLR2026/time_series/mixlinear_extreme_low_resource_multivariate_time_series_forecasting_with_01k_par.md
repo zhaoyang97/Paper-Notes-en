@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c263b9e2e8efcd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixLinear: Extreme Low Resource Multivariate Time Series Forecasting with 0.1K Parameters
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1c263b9e2e8efcd3
 **Code**: To be confirmed  
 **Area**: Time Series Forecasting / Lightweight Models  
 **Keywords**: Long-term time series forecasting, Parameter-efficient, Frequency domain filtering, Low-rank decomposition, Edge deployment  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/](https://en.papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/)  
 
 ## TL;DR
 MixLinear employs a dual-pathway linear architecture of "temporal segmentation for local trends + frequency adaptive low-rank filtering for global trends," reducing long-term time series forecasting (LTSF) model parameters to only **0.1K (45–176)** while achieving accuracy comparable to or better than mainstream lightweight models on 8 benchmarks.

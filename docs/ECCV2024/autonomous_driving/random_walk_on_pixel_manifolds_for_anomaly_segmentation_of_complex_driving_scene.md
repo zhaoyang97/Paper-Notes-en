@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: baac38762741a0dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Walk on Pixel Manifolds for Anomaly Segmentation of Complex Driving Scenes
 
 **Conference**: ECCV 2024  
 **arXiv**: 2404.17961 (https://arxiv.org/abs/2404.17961)  
 **Code**: [https://github.com/ZelongZeng/RWPM](https://github.com/ZelongZeng/RWPM)  
 **Area**: Autonomous Driving  
-**Keywords**: Anomaly Segmentation, Random Walk, Manifold Learning, Pixel Embeddings, Autonomous Driving
+**Keywords**: Anomaly Segmentation, Random Walk, Manifold Learning, Pixel Embeddings, Autonomous Driving  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/](https://en.papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)  
 
 ## TL;DR
 

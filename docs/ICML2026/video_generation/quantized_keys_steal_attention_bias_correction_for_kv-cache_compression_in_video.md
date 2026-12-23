@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 95475cf48bd7fa0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantized Keys Steal Attention: Bias Correction for KV-Cache Compression in Video Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26266](https://arxiv.org/abs/2605.26266)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Model Compression  
-**Keywords**: KV Cache Quantization, Attention Bias, Diffusion Models, Jensen's Inequality
+**Keywords**: KV Cache Quantization, Attention Bias, Diffusion Models, Jensen's Inequality  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/](https://en.papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/)  
 
 ## TL;DR
 This paper identifies that KV cache quantization in chunked autoregressive video diffusion models causes a **systematic shift in attention weights** ("Quantized Keys Steal Attention"). By deriving a per-score correction term based on Jensen's Inequality, it restores video quality near BF16 levels (VBench 78.02 vs 78.27) under aggressive INT2 quantization, saving 50% memory.

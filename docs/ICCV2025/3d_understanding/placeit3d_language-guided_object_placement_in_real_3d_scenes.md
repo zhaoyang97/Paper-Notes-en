@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 282aacd764042bc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/placeit3d_language-guided_object_placement_in_real_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/placeit3d_language-guided_object_placement_in_real_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlaceIt3D: Language-Guided Object Placement in Real 3D Scenes
+
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/placeit3d_language-guided_object_placement_in_real_3d_scenes/](https://en.papernotes.org/ICCV2025/3d_understanding/placeit3d_language-guided_object_placement_in_real_3d_scenes/)  
 
 | Info | Content |
 |------|------|

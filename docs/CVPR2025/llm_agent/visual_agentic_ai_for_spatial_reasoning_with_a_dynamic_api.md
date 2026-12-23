@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 963223b753afee98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Agentic AI for Spatial Reasoning with a Dynamic API
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.06787](https://arxiv.org/abs/2502.06787)  
 **Code**: [https://github.com/damianomarsili/VADAR](https://github.com/damianomarsili/VADAR)  
 **Area**: LLM Agent  
-**Keywords**: 3D spatial reasoning, program synthesis, dynamic API, multi-LLM agent collaboration, GPT-4o
+**Keywords**: 3D spatial reasoning, program synthesis, dynamic API, multi-LLM agent collaboration, GPT-4o  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/](https://en.papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/)  
 
 ## TL;DR
 This paper proposes VADAR, an agentic program synthesis approach for 3D spatial reasoning. Multiple LLM agents collaborate to generate Pythonic APIs and dynamically extend new functions to solve common subproblems during the solving process, overcoming the limitations of prior methods like VisProg/ViperGPT that rely on static, human-defined APIs. At the same time, it introduces a new benchmark involving multi-step spatial localization and reasoning, outperforming existing zero-shot methods on 3D understanding tasks.

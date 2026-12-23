@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15d4f2cc546f405e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/) for clean math rendering, diagrams, and cross-venue search.
+
 # RedacBench: Can AI Erase Your Secrets?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wf73W2xatC](https://openreview.net/forum?id=wf73W2xatC)  
 **Code**: To be confirmed (web playground provided: https://hyunjunian.github.io/redaction-playground/)  
 **Area**: LLM Evaluation / Privacy & Security / Data Sanitization  
-**Keywords**: Text redaction, proposition-level evaluation, security-utility tradeoff, policy conditioning, privacy benchmark
+**Keywords**: Text redaction, proposition-level evaluation, security-utility tradeoff, policy conditioning, privacy benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/](https://en.papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/)  
 
 ## TL;DR
 This paper proposes RedacBench—a comprehensive benchmark for evaluating Large Language Model (LLM) text redaction capabilities using "policy conditioning + proposition-level annotation." Utilizing 514 human-written texts, 187 safety policies, and 8,053 annotated propositions, the benchmark quantifies both the "Security" of erasing sensitive information and the "Utility" of preserving non-sensitive information. Systematic evaluation of 11 mainstream models across 3 redaction strategies reveals that stronger models achieve higher security but struggle more to maintain utility, highlighting a significant tradeoff between the two.

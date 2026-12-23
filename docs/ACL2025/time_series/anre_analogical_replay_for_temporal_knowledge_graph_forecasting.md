@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 85f908b6ce9455bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/time_series/anre_analogical_replay_for_temporal_knowledge_graph_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/time_series/anre_analogical_replay_for_temporal_knowledge_graph_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting
 
 **Conference**: ACL 2025  
 **Area**: Time Series  
-**Keywords**: Temporal Knowledge Graph, Link Prediction, Analogical Reasoning, Historical Event Replay, Graph Completion
+**Keywords**: Temporal Knowledge Graph, Link Prediction, Analogical Reasoning, Historical Event Replay, Graph Completion  
+**Web**: [https://en.papernotes.org/ACL2025/time_series/anre_analogical_replay_for_temporal_knowledge_graph_forecasting/](https://en.papernotes.org/ACL2025/time_series/anre_analogical_replay_for_temporal_knowledge_graph_forecasting/)  
 
 ## TL;DR
 This paper proposes the ANRE (Analogical Replay) method, which retrieves structurally similar "analogical events" from historical knowledge graph snapshots as reasoning clues to assist future event forecasting in temporal knowledge graphs, achieving significant performance improvements across multiple benchmark datasets.

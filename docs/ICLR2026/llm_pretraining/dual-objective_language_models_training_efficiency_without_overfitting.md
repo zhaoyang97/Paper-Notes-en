@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e03a6c666b016ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-objective Language Models: Training Efficiency Without Overfitting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BrPt0GFgOM](https://openreview.net/forum?id=BrPt0GFgOM)  
 **Code**: https://github.com/ltgoslo/dual-language-models (Available, models also open-sourced on HuggingFace at `ltg/dual-lm-470m`)  
 **Area**: LLM Pre-training / Training Objectives / Data-constrained Scaling  
-**Keywords**: Dual-objective training, Autoregressive, Masked-diffusion, Overfitting, Data wall
+**Keywords**: Dual-objective training, Autoregressive, Masked-diffusion, Overfitting, Data wall  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/](https://en.papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/)  
 
 ## TL;DR
 Without **modifying any model architecture**, this work linearly mixes autoregressive (AR) and masked-diffusion (MD) training objectives using a weight $\alpha$ on the same Transformer. This allows the model to possess both the high training efficiency of AR and the anti-overfitting capabilities of MD. The authors trained 50 models of 470M parameters to systematically sweep for the optimal $\alpha$ under different data repetition counts, concluding that "hybrid training is superior to single-objective training in all settings."

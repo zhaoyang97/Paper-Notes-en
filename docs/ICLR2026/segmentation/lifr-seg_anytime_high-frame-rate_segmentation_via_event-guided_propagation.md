@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c66c02bf7fce0ee4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiFR-Seg: Anytime High-Frame-Rate Segmentation via Event-Guided Propagation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9oS7DHIg7f](https://openreview.net/forum?id=9oS7DHIg7f)  
 **Code**: To be confirmed  
 **Area**: Semantic Segmentation  
-**Keywords**: Event Cameras, Anytime Segmentation, High-Frame-Rate Perception, Feature Propagation, Uncertainty Modeling
+**Keywords**: Event Cameras, Anytime Segmentation, High-Frame-Rate Perception, Feature Propagation, Uncertainty Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/](https://en.papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/)  
 
 ## TL;DR
 LiFR-Seg propagates semantic features from low-frame-rate RGB images to arbitrary intermediate time points using high-frequency motion fields estimated from event streams. By employing uncertainty weighting and temporal memory to mitigate event sparsity and long-interval degradation, it allows low-frame-rate hardware to approach or even exceed the performance of high-frame-rate RGB segmentation at night.

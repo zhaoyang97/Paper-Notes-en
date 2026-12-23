@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceeb6ce085cba5d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/coevo_continual_evolution_of_symbolic_solutions_using_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/coevo_continual_evolution_of_symbolic_solutions_using_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoEvo: Continual Evolution of Symbolic Solutions Using Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2412.18890](https://arxiv.org/abs/2412.18890)  
 **Code**: [Available](https://github.com/pgg3/CoEvo)  
 **Area**: LLM/NLP
-**Keywords**: Symbolic Regression, LLM-based Evolutionary Search, Knowledge Library, Open-ended Innovation, Multi-representation Space
+**Keywords**: Symbolic Regression, LLM-based Evolutionary Search, Knowledge Library, Open-ended Innovation, Multi-representation Space  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/coevo_continual_evolution_of_symbolic_solutions_using_large_language_models/](https://en.papernotes.org/AAAI2026/llm_nlp/coevo_continual_evolution_of_symbolic_solutions_using_large_language_models/)  
 
 ## TL;DR
 

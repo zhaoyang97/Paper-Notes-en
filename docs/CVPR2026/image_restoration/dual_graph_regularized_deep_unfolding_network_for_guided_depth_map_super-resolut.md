@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c31457e566b7f816
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/dual_graph_regularized_deep_unfolding_network_for_guided_depth_map_super-resolut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/dual_graph_regularized_deep_unfolding_network_for_guided_depth_map_super-resolut/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Graph Regularized Deep Unfolding Network for Guided Depth Map Super-resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Dual_Graph_Regularized_Deep_Unfolding_Network_for_Guided_Depth_Map_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Guided Depth Map Super-resolution / Deep Unfolding Network  
-**Keywords**: Guided Depth Super-resolution, Dual Graph Laplacian Prior, Deep Unfolding, ADMM, Interpretable Network
+**Keywords**: Guided Depth Super-resolution, Dual Graph Laplacian Prior, Deep Unfolding, ADMM, Interpretable Network  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/dual_graph_regularized_deep_unfolding_network_for_guided_depth_map_super-resolut/](https://en.papernotes.org/CVPR2026/image_restoration/dual_graph_regularized_deep_unfolding_network_for_guided_depth_map_super-resolut/)  
 
 ## TL;DR
 This paper proposes LapNet, which integrates a "row/column dual-graph Laplacian prior + deep implicit prior" into a unified variational model. Through ADMM, closed-form updates are derived and unfolded into an interpretable multi-stage network. It reduces graph construction complexity from $O(H^3W^3)$ to $O(H^3+W^3)$ while achieving SOTA performance in Guided Depth Super-Resolution (GDSR) with only 3.84M parameters.

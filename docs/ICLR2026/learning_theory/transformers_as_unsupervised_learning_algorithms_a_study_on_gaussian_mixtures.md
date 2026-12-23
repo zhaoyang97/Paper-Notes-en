@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cf4b55ddcf54096b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/transformers_as_unsupervised_learning_algorithms_a_study_on_gaussian_mixtures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/transformers_as_unsupervised_learning_algorithms_a_study_on_gaussian_mixtures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers as Unsupervised Learning Algorithms: A study on Gaussian Mixtures
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4hKNGmjXVQ](https://openreview.net/forum?id=4hKNGmjXVQ)  
 **Code**: https://github.com/Rorschach1989/transformer-for-gmm  
 **Area**: Learning Theory  
-**Keywords**: Transformer, Gaussian Mixture Models, Unsupervised Learning, EM Algorithm, Spectral Methods, in-context learning
+**Keywords**: Transformer, Gaussian Mixture Models, Unsupervised Learning, EM Algorithm, Spectral Methods, in-context learning  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/transformers_as_unsupervised_learning_algorithms_a_study_on_gaussian_mixtures/](https://en.papernotes.org/ICLR2026/learning_theory/transformers_as_unsupervised_learning_algorithms_a_study_on_gaussian_mixtures/)  
 
 ## TL;DR
 This paper uses meta-learning to train a shared transformer (TGMM) to simultaneously estimate parameters for Gaussian Mixture Models (GMM) with varying numbers of components. Experimentally, it overcomes the respective weaknesses of EM and spectral methods. Theoretically, it is the first to prove that transformers can approximate both the EM algorithm and the core of spectral methods—third-order tensor power iteration.

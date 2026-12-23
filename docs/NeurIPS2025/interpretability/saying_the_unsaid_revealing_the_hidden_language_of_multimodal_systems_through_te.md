@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccfae7282a38ab9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saying the Unsaid: Revealing the Hidden Language of Multimodal Systems Through Telephone Games
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10690](https://arxiv.org/abs/2511.10690)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Hidden language, telephone game, concept association, multimodal interpretability, test-time probing
+**Keywords**: Hidden language, telephone game, concept association, multimodal interpretability, test-time probing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/](https://en.papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/)  
 
 ## TL;DR
 By running multi-round "telephone games" (image→text→image loops), this paper exploits the preference biases of multimodal systems to quantify the connection strength between concepts in the system's implicit space (i.e., the "hidden language"). It contributes the Telescope dataset (10,000+ concept pairs) and establishes a scalable test-time "world map" of multimodal systems.

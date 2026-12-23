@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 84175551f86500c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Learning Phases in Self-Supervised Learning via Critical Periods
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UxIRc97ecL](https://openreview.net/forum?id=UxIRc97ecL)  
 **Area**: Self-Supervised Learning / Representation Learning  
-**Keywords**: Self-supervised learning, critical periods, Fisher information, transferability tradeoff, checkpoint selection
+**Keywords**: Self-supervised learning, critical periods, Fisher information, transferability tradeoff, checkpoint selection  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/](https://en.papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/)  
 
 ## TL;DR
 This paper identifies a "transferability tradeoff" in self-supervised pre-training—where intermediate checkpoints exhibit stronger out-of-distribution (OOD) generalization than final ones. Drawing on the biological and supervised learning concept of "critical periods," the authors characterize SSL through three stages—plasticity, consolidation, and over-specialization—using deficit injection and Fisher Information (FI) probes. They further propose two lightweight strategies, CP-guided checkpoint selection and self-distillation, to balance in-distribution (ID) and OOD performance.

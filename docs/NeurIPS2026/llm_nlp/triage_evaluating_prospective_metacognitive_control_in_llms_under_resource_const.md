@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/) for clean math rendering, diagrams, and cross-venue search.
+
 # Triage: Evaluating Prospective Metacognitive Control in LLMs under Resource Constraints
 
 **Conference**: NeurIPS 2026  
@@ -19,6 +22,7 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=Rsyi3nwmf6](https://openreview.net/forum?id=Rsyi3nwmf6)  
 **Area**: LLM (Other)  
 **Keywords**: metacognitive control, test-time compute allocation, LLM evaluation, autonomous agents, prospective planning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/](https://en.papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/)  
 
 ## TL;DR
 This paper introduces TRIAGE, the first benchmark framework for evaluating prospective metacognitive control in LLMs under finite token budgets, revealing that current models collapse when held to their self-declared budgets and that extended reasoning actively degrades sensitivity to unsolvable problems.

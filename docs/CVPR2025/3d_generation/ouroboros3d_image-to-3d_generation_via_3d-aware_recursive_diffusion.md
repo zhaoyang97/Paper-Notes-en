@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e24fe71687da3a20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.03184](https://arxiv.org/abs/2406.03184)  
 **Code**: [Project Page](https://costwen.github.io/Ouroboros3D/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Image-to-3D generation, recursive diffusion, 3D-aware feedback, multi-view consistency, joint training
+**Keywords**: Image-to-3D generation, recursive diffusion, 3D-aware feedback, multi-view consistency, joint training  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/](https://en.papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/)  
 
 ## TL;DR
 

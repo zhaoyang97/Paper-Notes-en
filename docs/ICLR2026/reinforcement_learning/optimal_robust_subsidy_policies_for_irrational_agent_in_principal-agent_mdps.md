@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ff6424920c8f1a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Robust Subsidy Policies for Irrational Agent in Principal-Agent MDPs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZO6Iwd3BZ7](https://openreview.net/forum?id=ZO6Iwd3BZ7)  
 **Code**: To be confirmed (Theoretical paper, no open-source code)  
 **Area**: Reinforcement Learning / Mechanism Design / Principal-Agent MDP  
-**Keywords**: Principal-agent problem, subsidy mechanism, bounded rationality, incentive compatibility, robust optimization
+**Keywords**: Principal-agent problem, subsidy mechanism, bounded rationality, incentive compatibility, robust optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/](https://en.papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/)  
 
 ## TL;DR
 This paper investigates how a principal can design subsidies within an MDP framework to guide a **potentially partially irrational** agent. It proves that when the agent is "globally $\epsilon$-incentive compatible," the seemingly complex bi-level minimax problem can be equivalently reduced to **one-dimensional concave optimization**. Conversely, when incentive compatibility constraints are refined to a "per-state" basis, the problem either leads to non-Markovian policies or becomes NP-hard.

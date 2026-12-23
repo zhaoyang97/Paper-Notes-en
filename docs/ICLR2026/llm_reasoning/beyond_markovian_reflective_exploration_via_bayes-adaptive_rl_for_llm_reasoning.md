@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 300feac1aba4bd65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_markovian_reflective_exploration_via_bayes-adaptive_rl_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_markovian_reflective_exploration_via_bayes-adaptive_rl_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Markovian: Reflective Exploration via Bayes-Adaptive RL for LLM Reasoning
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/shenao-zhang/BARL](https://github.com/shenao-zhang/BARL)  
 **Area**: LLM Reasoning / Reinforcement Learning  
 **Keywords**: Bayes-Adaptive RL, reflective exploration, MDP posterior, uncertainty-adaptive policy, Token efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_markovian_reflective_exploration_via_bayes-adaptive_rl_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/beyond_markovian_reflective_exploration_via_bayes-adaptive_rl_for_llm_reasoning/)  
 
 ## TL;DR
 This paper reinterprets the "self-reflection" behavior of LLMs through the lens of Bayesian Reinforcement Learning—viewing reflection as information gathering under MDP uncertainty. It proposes the BARL algorithm, which maintains a posterior of MDP hypotheses over candidate answers and switches policies when beliefs conflict with reward feedback, simultaneously improving accuracy and token efficiency in mathematical reasoning.

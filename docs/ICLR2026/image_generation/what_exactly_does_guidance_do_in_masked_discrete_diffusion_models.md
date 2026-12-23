@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d15f14833bb244d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Exactly Does Guidance Do in Masked Discrete Diffusion Models
 
 **Conference**: ICLR 2026  
 **Code**: None  
 **Area**: Diffusion Models / Discrete Diffusion / Theoretical Analysis  
-**Keywords**: Masked Discrete Diffusion, classifier-free guidance, tilted distribution, convergence rate, double exponential
+**Keywords**: Masked Discrete Diffusion, classifier-free guidance, tilted distribution, convergence rate, double exponential  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/)  
 
 ## TL;DR
 This paper provides the first rigorous characterization of classifier-free guidance (CFG) in **masked discrete diffusion models** under low-dimensional ($1D/2D$) analytical settings. It demonstrates that CFG moves probability mass from "inter-class overlapping regions" to "class-exclusive regions," and the convergence speed of reverse sampling dynamics toward the target distribution accelerates **doubly exponentially** with respect to the guidance strength $w$.

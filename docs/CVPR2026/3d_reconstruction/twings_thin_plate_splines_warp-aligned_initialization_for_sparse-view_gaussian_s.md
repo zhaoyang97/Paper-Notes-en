@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c005b61c4a2628e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # TWINGS: Thin Plate Splines Warp-aligned Initialization for Sparse-View Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.22069](https://arxiv.org/abs/2605.22069)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view, 3D Gaussian Splatting, Thin Plate Splines (TPS), Point cloud initialization, Non-rigid registration
+**Keywords**: Sparse-view, 3D Gaussian Splatting, Thin Plate Splines (TPS), Point cloud initialization, Non-rigid registration  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/](https://en.papernotes.org/CVPR2026/3d_reconstruction/twings_thin_plate_splines_warp-aligned_initialization_for_sparse-view_gaussian_s/)  
 
 ## TL;DR
 TWINGS utilizes Thin Plate Splines (TPS) to non-rigidly align dense point clouds back-projected from monocular depth to sparse 3D control points obtained via multi-view triangulation. Dense and geometrically accurate initial point clouds are then sampled near these control points and provided as a plug-and-play module for 3DGS. This significantly outperforms existing methods in Extremely Sparse-view scenarios on DTU / LLFF / Mip-NeRF360 (e.g., DTU 3-view PSNR 21.52, >1.6 dB higher than the runner-up).

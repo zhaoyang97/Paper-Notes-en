@@ -13,13 +13,17 @@ tags:
   - "Fast Sampling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiLaDiff: Distilled Latent-Augmented Diffusion for Language Modeling
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.23605](https://arxiv.org/abs/2605.23605)  
 **Code**: [https://jmlemercier.github.io/diladiff/](https://jmlemercier.github.io/diladiff/)  
 **Area**: Model Compression  
-**Keywords**: Diffusion Language Models, Continuous Latent Space, Masked Diffusion, MeanFlow Distillation, Fast Sampling
+**Keywords**: Diffusion Language Models, Continuous Latent Space, Masked Diffusion, MeanFlow Distillation, Fast Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/](https://en.papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/)  
 
 ## TL;DR
 Addressing the severe quality degradation in masked discrete diffusion language models when decoding multiple tokens in parallel due to independent marginal assumptions, DiLaDiff couples a semantically regularized continuous latent space with MeanFlow ODE self-distillation, matching 200-step teacher performance in only 5 latent steps while achieving a 7× wall-time generation speedup.

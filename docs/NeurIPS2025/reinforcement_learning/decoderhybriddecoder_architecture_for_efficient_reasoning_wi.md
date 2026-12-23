@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ab18142b59b6689
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/decoderhybriddecoder_architecture_for_efficient_reasoning_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/decoderhybriddecoder_architecture_for_efficient_reasoning_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoder-Hybrid-Decoder Architecture for Efficient Reasoning with Long Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.06607](https://arxiv.org/abs/2507.06607)  
 **Code**: [github.com/microsoft/ArchScale](https://github.com/microsoft/ArchScale)  
 **Area**: Reinforcement Learning
-**Keywords**: Hybrid Architecture, SSM, Decoding Efficiency, Long Sequence Generation, KV Cache
+**Keywords**: Hybrid Architecture, SSM, Decoding Efficiency, Long Sequence Generation, KV Cache  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/decoderhybriddecoder_architecture_for_efficient_reasoning_wi/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/decoderhybriddecoder_architecture_for_efficient_reasoning_wi/)  
 
 ## TL;DR
 SambaY proposes the Gated Memory Unit (GMU) for sharing SSM token-mixing representations across layers, replacing half of the cross-attention layers in YOCO's cross-decoder with lightweight GMUs. This maintains linear prefill complexity and long-context retrieval capability while substantially improving decoding efficiency. The resulting product, Phi4-mini-Flash-Reasoning (3.8B), outperforms Phi4-mini-Reasoning on reasoning benchmarks and achieves up to 10× decoding throughput improvement in the 2K prompt + 32K generation setting.

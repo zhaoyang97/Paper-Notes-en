@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cae099eeb79bbf2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_input_attributions_explain_inductive_reasoning_in_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_input_attributions_explain_inductive_reasoning_in_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Input Attributions Explain Inductive Reasoning in In-Context Learning?
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.15628](https://arxiv.org/abs/2412.15628)  
 **Code**: [GitHub](https://github.com/muyo8692/input-attribution-icl)  
 **Area**: LLM / Interpretability  
-**Keywords**: Input Attribution, In-Context Learning, Inductive Reasoning, Gradient Methods, aha example, LLM Interpretability
+**Keywords**: Input Attribution, In-Context Learning, Inductive Reasoning, Gradient Methods, aha example, LLM Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_input_attributions_explain_inductive_reasoning_in_in-context_learning/](https://en.papernotes.org/ACL2025/llm_nlp/can_input_attributions_explain_inductive_reasoning_in_in-context_learning/)  
 
 ## TL;DR
 A controlled benchmarking of synthetic inductive reasoning tasks is designed to evaluate the capability of 4 input attribution methods in explaining ICL. The results show that the simplest gradient norm often performs best, yet all methods exhibit inconsistent and unstable performance across various tasks and model scales—indicating that ICL interpretability is more challenging than expected.

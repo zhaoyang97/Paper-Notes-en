@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09b699c5eff4f5ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # ContextIF: Enhancing Instruction-Following through Context Reward
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuscGSmfEf](https://openreview.net/forum?id=IuscGSmfEf)  
 **Code**: https://github.com/ECNU-Text-Computing/ContextIF  
 **Area**: Alignment RLHF / Instruction Following / Reinforcement Learning  
-**Keywords**: Instruction Following, In-Context Learning, Context Reward, GRPO, Catastrophic Forgetting
+**Keywords**: Instruction Following, In-Context Learning, Context Reward, GRPO, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/](https://en.papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/)  
 
 ## TL;DR
 ContextIF trains a "context generator" using reinforcement learning to automatically produce constraint summaries and parallel demonstrations for each instruction. This generated context is then fed into a frozen target model for In-Context Learning (ICL). Guided by a composite "Context Reward" that evaluates both structure and semantics, it improves an 8B model's IFEval score from 77.11 to 83.35 while maintaining or even enhancing general capabilities.

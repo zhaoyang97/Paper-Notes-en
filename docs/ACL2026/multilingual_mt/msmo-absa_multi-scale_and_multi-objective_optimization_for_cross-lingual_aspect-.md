@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ae1a9eecbf93147
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSMO-ABSA: Multi-Scale and Multi-Objective Optimization for Cross-Lingual Aspect-Based Sentiment Analysis
 
 **Conference**: ACL 2026  
 **arXiv**: [2502.13718](https://arxiv.org/abs/2502.13718)  
 **Code**: https://github.com/swaggy66/MSMO  
 **Area**: Multilingual & Machine Translation  
-**Keywords**: Cross-lingual ABSA, adversarial training, consistency training, code-switch, multi-objective optimization
+**Keywords**: Cross-lingual ABSA, adversarial training, consistency training, code-switch, multi-objective optimization  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/](https://en.papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/)  
 
 ## TL;DR
 The MSMO framework is proposed for cross-lingual aspect-based sentiment analysis. It utilizes sentence-level Wasserstein adversarial training with code-switched data for language discriminator alignment and aspect-level bidirectional KL consistency training to align prediction distributions of aspects with the same sentiment. Complemented by multi-teacher knowledge distillation, it achieves new SOTA results across four target languages in SemEval-2016 using mBERT/XLM-R, significantly outperforming LLM solutions such as GPT-4o and Qwen2.5-7B-LoRA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d208e4d01710e4f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLAG: Foundation Model Representation with Latent Diffusion Alignment via Graph for Spatial Gene Expression Prediction
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18055](https://arxiv.org/abs/2605.18055)  
 **Code**: https://github.com/darkflash03/FLAG  
 **Area**: Medical Imaging / Spatial Transcriptomics / Diffusion Models  
-**Keywords**: Spatial Transcriptomics, Pathological H&E, Latent Diffusion, Graph Encoder, Gene Foundation Model Alignment
+**Keywords**: Spatial Transcriptomics, Pathological H&E, Latent Diffusion, Graph Encoder, Gene Foundation Model Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/](https://en.papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/)  
 
 ## TL;DR
 FLAG reformulates the prediction of spatial gene expression from H&E pathology images as a structured distribution generation problem. It employs a fixed spatial graph encoder to compress tissue topology into conditional vectors, uses a DiT for denoising in the gene dimension, and injects gene-gene regulatory priors through intermediate layer alignment with Gene Foundation Models (GFMs). This approach elevates Gene Structural Correlation (GSC) and Spatial Structural Correlation (SSC) to new heights while maintaining competitive PCC/MSE performance.

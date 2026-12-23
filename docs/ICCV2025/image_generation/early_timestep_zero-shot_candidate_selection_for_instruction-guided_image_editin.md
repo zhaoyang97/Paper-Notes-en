@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 395a74ff53ab6d0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/early_timestep_zero-shot_candidate_selection_for_instruction-guided_image_editin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/early_timestep_zero-shot_candidate_selection_for_instruction-guided_image_editin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Early Timestep Zero-Shot Candidate Selection for Instruction-Guided Image Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.13490](https://arxiv.org/abs/2504.13490)  
 **Code**: [https://github.com/Joow0n-Kim/ELECT](https://github.com/Joow0n-Kim/ELECT)  
 **Area**: Image Generation
-**Keywords**: Image Editing, Seed Selection, Diffusion Models, Background Consistency, Zero-Shot
+**Keywords**: Image Editing, Seed Selection, Diffusion Models, Background Consistency, Zero-Shot  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/early_timestep_zero-shot_candidate_selection_for_instruction-guided_image_editin/](https://en.papernotes.org/ICCV2025/image_generation/early_timestep_zero-shot_candidate_selection_for_instruction-guided_image_editin/)  
 
 ## TL;DR
 

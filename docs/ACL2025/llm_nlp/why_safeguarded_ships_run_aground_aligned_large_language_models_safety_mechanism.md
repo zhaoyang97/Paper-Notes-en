@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c346f656b4f557a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Safeguarded Ships Run Aground? Aligned Large Language Models' Safety Mechanisms Tend to Be Anchored in The Template Region
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13946](https://arxiv.org/abs/2502.13946)  
 **Code**: [GitHub](https://github.com/cooperleong00/TASA)  
 **Area**: LLM/NLP  
-**Keywords**: LLM Safety, jailbreak attacks, template-anchored alignment, activation patching, mechanistic interpretability
+**Keywords**: LLM Safety, jailbreak attacks, template-anchored alignment, activation patching, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/](https://en.papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/)  
 
 ## TL;DR
 Reveals a ubiquitous phenomenon in safety-aligned LLMs where safety mechanisms are excessively anchored in the chat template region (TASA). Consequently, jailbreak attacks can bypass safety guardrails by interfering with information processing within this template region. A defense strategy is proposed by migrating safety probes from the template region to the generation phase.

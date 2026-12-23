@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0da0bac05cae2bc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpectraM-PS: Spectrally Multiplexed Photometric Stereo Under Unknown Spectral Composition
 
 **Conference**: ECCV 2024 (Oral)  
 **Institution**: National Institute of Informatics (NII), Japan
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Photometric Stereo, Spectral Multiplexing, Normal Estimation, Unknown Spectrum, Single-shot
+**Keywords**: Photometric Stereo, Spectral Multiplexing, Normal Estimation, Unknown Spectrum, Single-shot  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/](https://en.papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/)  
 
 ## TL;DR
 

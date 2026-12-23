@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e5468422f45bc1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_generation/riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_generation/riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # RIFLEx: A Free Lunch for Length Extrapolation in Video Diffusion Transformers
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 1e5468422f45bc1d
 **Code**: [riflex-video.github.io](https://riflex-video.github.io/)  
 **Area**: Video Generation / Length Extrapolation  
 **Keywords**: Video Diffusion Transformer, RoPE, Frequency Analysis, Length Extrapolation, training-free  
+**Web**: [https://en.papernotes.org/ICML2025/video_generation/riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/](https://en.papernotes.org/ICML2025/video_generation/riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/)  
 
 ## TL;DR
 By systematically analyzing the roles of different frequency components in RoPE positional encoding, this paper identifies an "intrinsic frequency" that dominates temporal repetition during extrapolation. It proposes RIFLEx, a minimal intervention scheme that scales down only this frequency to keep it within a single period after extrapolation, achieving high-quality training-free 2× video extrapolation on CogVideoX-5B and HunyuanVideo.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 603ce7890d164fb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/) for clean math rendering, diagrams, and cross-venue search.
+
 # reAR: Rethinking Visual Autoregressive Models via Token-wise Consistency Regularization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 603ce7890d164fb4
 **Code**: To be released (Anonymous code mentioned in paper, will be public after acceptance)  
 **Area**: Image Generation  
 **Keywords**: Visual Autoregressive Generation, Discrete Tokenizer, Exposure Bias, Codebook Embedding Regularization, ImageNet Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/](https://en.papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/)  
 
 ## TL;DR
 reAR argues that the core bottleneck of visual autoregressive generation is not the single-token prediction accuracy itself, but the inconsistency between the discrete token sequence produced by the generator and the tokenizer decoder. By using noisy context regularization and codebook embedding regularization to constrain the hidden representations of each token during training, reAR significantly improves ImageNet image generation quality without altering the tokenizer, generation order, or inference process.

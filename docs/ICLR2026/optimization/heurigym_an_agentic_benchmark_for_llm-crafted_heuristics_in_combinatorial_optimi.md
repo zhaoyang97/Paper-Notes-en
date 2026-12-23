@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8815e254c8d8d3ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/heurigym_an_agentic_benchmark_for_llm-crafted_heuristics_in_combinatorial_optimi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/heurigym_an_agentic_benchmark_for_llm-crafted_heuristics_in_combinatorial_optimi/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeuriGym: An Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8815e254c8d8d3ff
 **Code**: Open-source benchmark (link in the paper repository)  
 **Area**: Combinatorial Optimization / LLM Agent / Evaluation Benchmark  
 **Keywords**: Combinatorial Optimization, Heuristic Generation, Agentic Benchmark, LLM Evaluation, Iterative Refinement, Quality-Yield Index  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/heurigym_an_agentic_benchmark_for_llm-crafted_heuristics_in_combinatorial_optimi/](https://en.papernotes.org/ICLR2026/optimization/heurigym_an_agentic_benchmark_for_llm-crafted_heuristics_in_combinatorial_optimi/)  
 
 ## TL;DR
 HeuriGym places LLMs into an agentic closed loop of "problem reading—code writing—execution feedback—iterative refinement," requiring them to write complete heuristics from scratch for 9 real-world combinatorial optimization (CO) problems (EDA, biology, logistics, etc.). It uses a new metric, QYI, to measure solution quality and feasibility—results show that even the strongest GPT-o4-mini-high and Gemini-2.5-Pro score only 0.6 (where experts score 1.0), exposing weaknesses in tool usage, long-range planning, and adaptive reasoning.

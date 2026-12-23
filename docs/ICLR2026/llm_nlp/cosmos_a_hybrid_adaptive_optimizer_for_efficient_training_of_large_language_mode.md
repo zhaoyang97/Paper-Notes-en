@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f07647880ed5123
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # COSMOS: A Hybrid Adaptive Optimizer for Efficient Training of Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=j2QTOOtM8R](https://openreview.net/forum?id=j2QTOOtM8R)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Optimizers  
-**Keywords**: Adaptive Optimizer, Memory-Efficient, Feature Subspace, SOAP, MUON
+**Keywords**: Adaptive Optimizer, Memory-Efficient, Feature Subspace, SOAP, MUON  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/](https://en.papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/)  
 
 ## TL;DR
 COSMOS decomposes the gradient matrix into a "leading direction + residual" based on feature subspaces. It applies SOAP-style second-order preconditioning to the most informative low-dimensional principal subspace and uses the computationally cheap MUON for the remaining high-dimensional residuals. This achieves pre-training convergence comparable to or slightly better than SOAP while using memory close to MUON (approximately 1/5 of SOAP).

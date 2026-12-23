@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0ec3c70855809d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Consistency of Video Large Language Models in Temporal Comprehension
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12951](https://arxiv.org/abs/2411.12951)  
 **Code**: [github](https://github.com/minjoong507/Consistency-of-Video-LLM)  
 **Area**: Video Understanding / Temporal Grounding  
-**Keywords**: Video Large Language Models, Temporal Comprehension Consistency, Video Temporal Grounding, Robustness Evaluation, Instruction Tuning
+**Keywords**: Video Large Language Models, Temporal Comprehension Consistency, Video Temporal Grounding, Robustness Evaluation, Instruction Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/](https://en.papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/)  
 
 ## TL;DR
 

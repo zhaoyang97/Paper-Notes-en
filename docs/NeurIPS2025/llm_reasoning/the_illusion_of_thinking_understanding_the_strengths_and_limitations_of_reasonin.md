@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a3998e2e493e1c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06941](https://arxiv.org/abs/2506.06941)  
 **Code**: Not yet open-sourced  
 **Area**: LLM Reasoning
-**Keywords**: Large Reasoning Models, Problem Complexity, Thinking Tokens, Chain-of-Thought, Reasoning Collapse
+**Keywords**: Large Reasoning Models, Problem Complexity, Thinking Tokens, Chain-of-Thought, Reasoning Collapse  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/)  
 
 ## TL;DR
 Using controlled puzzle environments, this paper systematically reveals a three-regime behavioral pattern in Large Reasoning Models (LRMs): performance falls below standard LLMs at low complexity (overthinking), substantially surpasses them at moderate complexity, and collapses completely (0%) at high complexity. Counterintuitively, models reduce thinking token usage at the point of collapse, demonstrating that current LRMs have not developed genuinely generalizable reasoning capabilities.

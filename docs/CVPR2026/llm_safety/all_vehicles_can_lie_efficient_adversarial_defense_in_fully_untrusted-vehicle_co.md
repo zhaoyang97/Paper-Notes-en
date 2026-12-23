@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af068c0be1ea196b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/all_vehicles_can_lie_efficient_adversarial_defense_in_fully_untrusted-vehicle_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/all_vehicles_can_lie_efficient_adversarial_defense_in_fully_untrusted-vehicle_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # All Vehicles Can Lie: Efficient Adversarial Defense in Fully Untrusted-Vehicle Collaborative Perception via Pseudo-Random Bayesian Inference
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.08498](https://arxiv.org/abs/2603.08498)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: collaborative perception, adversarial defense, Bayesian inference, autonomous driving, V2V communication
+**Keywords**: collaborative perception, adversarial defense, Bayesian inference, autonomous driving, V2V communication  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/all_vehicles_can_lie_efficient_adversarial_defense_in_fully_untrusted-vehicle_co/](https://en.papernotes.org/CVPR2026/llm_safety/all_vehicles_can_lie_efficient_adversarial_defense_in_fully_untrusted-vehicle_co/)  
 
 ## TL;DR
 

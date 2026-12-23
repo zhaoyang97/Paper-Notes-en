@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d5d19a9f1dc7699
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Optimization by Estimating the Ratio of the Data Distribution
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19601](https://arxiv.org/abs/2505.19601)  
 **Code**: [GitHub](https://github.com/aailab-kaist/BPO)  
 **Area**: Alignment / RLHF
-**Keywords**: DPO, Bregman divergence, likelihood ratio estimation, preference optimization, alignment
+**Keywords**: DPO, Bregman divergence, likelihood ratio estimation, preference optimization, alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/](https://en.papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/)  
 
 ## TL;DR
 This paper reinterprets DPO as a likelihood ratio (ratio matching) estimation problem and proposes BPO (Bregman Preference Optimization) under a Bregman divergence framework. BPO defines a generalized family of loss functions that subsumes DPO as a special case, and introduces the SBA (Scaled Basu's Power Divergence) instantiation, achieving a state-of-the-art 55.9% AlpacaEval2 length-controlled win rate on Llama-3-8B.

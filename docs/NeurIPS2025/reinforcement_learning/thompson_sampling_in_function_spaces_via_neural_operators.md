@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1725ffc1efec4ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thompson Sampling in Function Spaces via Neural Operators
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.21894](https://arxiv.org/abs/2506.21894)  
 **Code**: None  
 **Area**: Reinforcement Learning / Bayesian Optimization
-**Keywords**: Thompson Sampling, Function Space, Neural Operators, Bayesian Optimization, PDE
+**Keywords**: Thompson Sampling, Function Space, Neural Operators, Bayesian Optimization, PDE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/)  
 
 ## TL;DR
 

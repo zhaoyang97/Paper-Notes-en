@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96cfadd007290ebf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-LaV: Conditional Latent Velocity Field Denoising for Weather-Robust LiDAR Place Recognition
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 96cfadd007290ebf
 **Code**: Not public (No link provided in the paper)  
 **Area**: Autonomous Driving / LiDAR Place Recognition  
 **Keywords**: LiDAR Place Recognition, Weather-Robust, Flow Matching, Latent Space Denoising, BEV Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/](https://en.papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/)  
 
 ## TL;DR
 C-LaV compensates for LiDAR degradation caused by rain, snow, and fog within the BEV latent space of a frozen DINOv2. By learning a velocity field via conditional Flow Matching and solving a probability flow ODE, it deterministically transports "weather-noisy latent representations" back to "clear-day latent representations." Using a SALAD clustering head for global descriptor retrieval, it achieves Recall@1 improvements of 17.5% on NCLT Snowy and 21.5% on real-world Boreas datasets.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ddd5d276f6880875
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # OLAF-World: Orienting Latent Actions for Video World Modeling
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.10104](https://arxiv.org/abs/2602.10104)  
 **Code**: TBD  
 **Area**: Video Generation / World Models / Self-Supervised Learning  
-**Keywords**: Latent Action Learning, Video World Models, Cross-Context Transfer, Control Alignment
+**Keywords**: Latent Action Learning, Video World Models, Cross-Context Transfer, Control Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/](https://en.papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/)  
 
 ## TL;DR
 OLAF-World learns transferable latent actions through **Sequence-level Control-Effect Alignment** (Seq∆-REPA)—turning unlabeled videos into action-controllable video world models and achieving zero-shot action transfer across contexts. With only 1 minute of annotated data, it achieves performance comparable to AdaWorld with 2 hours of data (rotation control accuracy 0.4680 vs 0.6420).

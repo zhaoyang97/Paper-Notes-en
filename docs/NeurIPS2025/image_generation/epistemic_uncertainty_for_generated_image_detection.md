@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38f108e8e97e59d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Epistemic Uncertainty for Generated Image Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.05897](https://arxiv.org/abs/2412.05897)  
 **Code**: [tmlr-group/WePe](https://github.com/tmlr-group/WePe)  
 **Area**: Image Generation
-**Keywords**: AI-generated image detection, epistemic uncertainty, weight perturbation, DINOv2, out-of-distribution detection
+**Keywords**: AI-generated image detection, epistemic uncertainty, weight perturbation, DINOv2, out-of-distribution detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/](https://en.papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/)  
 
 ## TL;DR
 

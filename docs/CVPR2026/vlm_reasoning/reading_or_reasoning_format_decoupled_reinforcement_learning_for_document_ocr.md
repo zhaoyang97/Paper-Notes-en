@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c14881d5055265ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reading or Reasoning? Format Decoupled Reinforcement Learning for Document OCR
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Reading_or_Reasoning_Format_Decoupled_Reinforcement_Learning_for_Document_OCR_CVPR_2026_paper.html)  
 **Code**: https://github.com/DocTron-hub/FD-RL  
 **Area**: Multimodal VLM / Document OCR / Reinforcement Learning  
-**Keywords**: Document OCR, Reinforcement Learning, GRPO, Entropy Screening, Format Decoupled Rewards
+**Keywords**: Document OCR, Reinforcement Learning, GRPO, Entropy Screening, Format Decoupled Rewards  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/](https://en.papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/)  
 
 ## TL;DR
 The authors observed that the output entropy of OCR models on "formatted text" like formulas and tables is an order of magnitude higher than on plain text. Consequently, they propose Format Decoupled RL (FD-RL): utilizing entropy to rank and filter format-intensive hard samples, and then applying GRPO training with a suite of separate reward functions for text, formulas, and tables. The method achieves a competitive score of 90.41 on OmniDocBench among end-to-end models.

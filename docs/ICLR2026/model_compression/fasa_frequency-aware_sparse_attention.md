@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 285bd22b58df65a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # FASA: Frequency-Aware Sparse Attention
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03152](https://arxiv.org/abs/2602.03152)  
 **Code**: [GitHub](https://github.com/AMAP-ML/FASA-ICLR2026)  
 **Area**: Signal Communication  
-**Keywords**: KV cache compression, sparse attention, RoPE frequency analysis, token pruning, long-context inference
+**Keywords**: KV cache compression, sparse attention, RoPE frequency analysis, token pruning, long-context inference  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/](https://en.papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/)  
 
 ## TL;DR
 This paper discovers functional sparsity at the Frequency Chunk (FC) level in RoPE—where a small number of "dominant FCs" can effectively predict token importance. Based on this, it proposes the FASA framework, which achieves training-free KV cache compression through a two-stage process: predicting token importance via dominant FCs and focusing attention computation. On LongBench, it achieves nearly 100% full-KV performance while retaining only 256 tokens; on AIME24, it achieves a 2.56× speedup using only 18.9% of the cache.

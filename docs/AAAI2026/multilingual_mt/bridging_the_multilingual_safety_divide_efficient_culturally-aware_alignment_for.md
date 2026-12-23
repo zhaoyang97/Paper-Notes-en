@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1f090cb86d82d5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Multilingual Safety Divide: Efficient, Culturally-Aware Alignment for Global South Languages
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.13867](https://arxiv.org/abs/2602.13867)  
 **Code**: None  
 **Area**: Multilingual Translation
-**Keywords**: Multilingual Safety, Parameter-Efficient Alignment, Cultural Sensitivity, Low-Resource Languages, Code-Mixing
+**Keywords**: Multilingual Safety, Parameter-Efficient Alignment, Cultural Sensitivity, Low-Resource Languages, Code-Mixing  
+**Web**: [https://en.papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/](https://en.papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/)  
 
 ## TL;DR
 

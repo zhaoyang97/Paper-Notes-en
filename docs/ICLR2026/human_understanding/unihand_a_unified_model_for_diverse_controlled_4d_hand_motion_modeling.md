@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf484c96c9c406c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniHand: A Unified Model for Diverse Controlled 4D Hand Motion Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=upUl6hMYwy](https://openreview.net/forum?id=upUl6hMYwy)  
 **Code**: To be confirmed  
 **Area**: 3D Vision / Human Understanding / Diffusion Models  
-**Keywords**: 4D Hand Motion, Hand Pose Estimation, Conditional Motion Generation, Latent Diffusion, Joint VAE
+**Keywords**: 4D Hand Motion, Hand Pose Estimation, Conditional Motion Generation, Latent Diffusion, Joint VAE  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/](https://en.papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/)  
 
 ## TL;DR
 UniHand unifies the long-separated tasks of "estimating hand pose from video" and "generating hand motion under structured conditions" into a single **conditional motion synthesis** problem. By using a Joint VAE to align MANO parameters and 2D/3D skeletons into a shared latent space, and a latent diffusion model to fuse multiple conditions (including a "hand perceptron" that selects hand-specific tokens from global image features), it achieves SOTA results on DexYCB / HO3D / HOT3D even under severe occlusion and missing frames (DexYCB PA-MPJPE 4.08mm).

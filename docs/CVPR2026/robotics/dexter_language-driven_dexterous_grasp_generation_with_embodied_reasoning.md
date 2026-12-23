@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3469ca48fa23eaea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DextER: Language-driven Dexterous Grasp Generation with Embodied Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.16046](https://arxiv.org/abs/2601.16046)  
 **Code**: https://junha-l.github.io/dexter (Project Homepage)  
 **Area**: Robotics / Embodied AI / Dexterous Grasping / Vision-Language-Action  
-**Keywords**: Dexterous Grasping, Embodied Reasoning, Contact Prediction, Autoregressive Generation, Controllable Generation
+**Keywords**: Dexterous Grasping, Embodied Reasoning, Contact Prediction, Autoregressive Generation, Controllable Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/](https://en.papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/)  
 
 ## TL;DR
 DextER reformulates "language-driven multi-finger dexterous grasping" into an autoregressive sequence—the model first generates **contact tokens** (specifying which finger link contacts which 3D position on the object surface) and then generates grasp action tokens. By using "contact reasoning" as an intermediate step for an embodied Chain-of-Thought, the success rate on DexGYS is pushed to 67.14% (+3.83 p.p.), and the intent alignment metric P-FID improved by 96.4% relative to the Prev. SOTA.

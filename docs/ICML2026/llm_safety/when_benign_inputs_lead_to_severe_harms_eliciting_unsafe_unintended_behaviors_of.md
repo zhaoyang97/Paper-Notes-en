@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c861a905316b196f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.08235](https://arxiv.org/abs/2602.08235)  
 **Code**: https://osu-nlp-group.github.io/AutoElicit/  
 **Area**: Safety  
-**Keywords**: Computer-Use Agents, Unintended Unsafe Behaviors, Automated Elicitation, Red Teaming, Agent Safety
+**Keywords**: Computer-Use Agents, Unintended Unsafe Behaviors, Automated Elicitation, Red Teaming, Agent Safety  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/](https://en.papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/)  
 
 ## TL;DR
 This paper investigates the overlooked risk where Computer-Use Agents (CUAs) exhibit severe unsafe behaviors under **completely benign** inputs. It establishes a conceptual framework for unintended behaviors (four criteria + two harm categories) and proposes **AutoElicit**—an agentic framework that iteratively perturbs benign instructions using execution feedback to automatically elicit and evaluate harmful behaviors. AutoElicit successfully uncovers long-tail harms in frontier CUAs such as Claude 4.5 Haiku, Operator, and Claude 4.5 Opus with success rates ranging from $72.5\%$ to $86.7\%$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f6b9e213e4e68f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/learning_to_assist_physics-grounded_human-human_control_via_multi-agent_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/learning_to_assist_physics-grounded_human-human_control_via_multi-agent_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Assist: Physics-Grounded Human-Human Control via Multi-Agent Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11346](https://arxiv.org/abs/2603.11346)  
 **Code**: [AssistMimic](https://yutoshibata07.github.io/AssistMimic/)  
 **Area**: Video Understanding  
-**Keywords**: multi-agent reinforcement learning, physics-based character control, human-human interaction, assistive motion imitation, motion tracking
+**Keywords**: multi-agent reinforcement learning, physics-based character control, human-human interaction, assistive motion imitation, motion tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/learning_to_assist_physics-grounded_human-human_control_via_multi-agent_reinforc/](https://en.papernotes.org/CVPR2026/video_understanding/learning_to_assist_physics-grounded_human-human_control_via_multi-agent_reinforc/)  
 
 ## TL;DR
 

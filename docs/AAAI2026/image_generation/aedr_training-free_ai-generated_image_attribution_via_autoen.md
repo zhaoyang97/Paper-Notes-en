@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6e53b1f6e63c284
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/aedr_training-free_ai-generated_image_attribution_via_autoen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/aedr_training-free_ai-generated_image_attribution_via_autoen/) for clean math rendering, diagrams, and cross-venue search.
+
 # AEDR: Training-Free AI-Generated Image Attribution via Autoencoder Double-Reconstruction
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2507.18988v2](https://arxiv.org/abs/2507.18988v2)  
 **Code**: [Available](https://github.com/wangchao0708/AEDR)  
 **Area**: Image Generation
-**Keywords**: Image Attribution, Autoencoder Reconstruction, Training-Free, Latent Diffusion Models, Kernel Density Estimation
+**Keywords**: Image Attribution, Autoencoder Reconstruction, Training-Free, Latent Diffusion Models, Kernel Density Estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/aedr_training-free_ai-generated_image_attribution_via_autoen/](https://en.papernotes.org/AAAI2026/image_generation/aedr_training-free_ai-generated_image_attribution_via_autoen/)  
 
 ## TL;DR
 

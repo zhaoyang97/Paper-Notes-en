@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1238a0af9c2c33ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/understanding_task_transfer_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/understanding_task_transfer_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Task Transfer in Vision-Language Models
 
 **Conference**: CVPR 2026 Oral  
 **arXiv**: [2511.18787](https://arxiv.org/abs/2511.18787)  
 **Code**: [https://aka.ms/task-transfer-vlms](https://aka.ms/task-transfer-vlms) (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Task Transfer, Perception Tasks, Fine-tuning, Perfection Gap Factor
+**Keywords**: Vision-Language Models, Task Transfer, Perception Tasks, Fine-tuning, Perfection Gap Factor  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/understanding_task_transfer_in_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/understanding_task_transfer_in_vision-language_models/)  
 
 ## TL;DR
 This paper presents the first systematic study of the impact of fine-tuning Vision-Language Models (VLMs) on a specific visual perception task on the zero-shot performance of other perception tasks. It proposes the Perfection Gap Factor (PGF), a normalized metric to quantify cross-task transfer. Using three scales of Qwen-2.5-VL, the study reveals structural patterns in task transfer (positive/negative transfer cliques, task persona classification, scale dependencies, etc.) and demonstrates that PGF can guide data selection to enhance fine-tuning efficiency.

@@ -16,13 +16,17 @@ date: 2026-11-10
 content_hash: 06e46ae15e0184e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParsHate: A Benchmark Dataset for Hate and Target Detection in Persian
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1406/)  
 **Code**: [https://github.com/zbokaee/ParsHate](https://github.com/zbokaee/ParsHate)  
 **Area**: LLM Safety  
-**Keywords**: Persian hate speech detection, fine-grained target identification, implicit hate, temporal distribution shift, span rationales
+**Keywords**: Persian hate speech detection, fine-grained target identification, implicit hate, temporal distribution shift, span rationales  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/](https://en.papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/)  
 
 ## TL;DR
 Introduces ParsHate, the first decade-long (2013–2022) Persian hate speech benchmark (10,000 tweets, 31% hate), which applies a hybrid random and classifier-score stratified sampling strategy to eliminate keyword-driven lexical bias, establishes a 7-category structured target taxonomy, explicitly annotates rhetorical strategies and implicit targets, provides token/character-level rationales, and systematically uncovers temporal distribution drift and catastrophic representation collapse on implicit hate and minority target groups.

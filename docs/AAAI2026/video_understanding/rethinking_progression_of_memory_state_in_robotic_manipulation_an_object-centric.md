@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdd1989ab6156588
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11478](https://arxiv.org/abs/2511.11478)  
 **Code**: [libero-mem.github.io](https://libero-mem.github.io)  
 **Area**: Video Understanding / Robotic Manipulation
-**Keywords**: Non-Markovian Decision Making, Object-Centric Memory, State Space Models, VLA, Robotics Benchmark
+**Keywords**: Non-Markovian Decision Making, Object-Centric Memory, State Space Models, VLA, Robotics Benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/](https://en.papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/)  
 
 ## TL;DR
 

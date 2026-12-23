@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: abf84be8e128c372
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # VEDA: Scalable Video Diffusion via Distilled Sparse Attention
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30325](https://arxiv.org/abs/2605.30325)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Models / Model Acceleration  
-**Keywords**: Sparse Attention, Video Diffusion Transformer, Distillation Learning, Hardware Optimization
+**Keywords**: Sparse Attention, Video Diffusion Transformer, Distillation Learning, Hardware Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/](https://en.papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/)  
 
 ## TL;DR
 VEDA reformulates the sparse attention problem in video DiT as "explicit distillation of the full attention structure." By combining statistic-aware tile scoring, head-aware grouping search, and hardware-efficient kernels, it maintains generation quality at extreme 90-95% sparsity. It achieves a 5.1× end-to-end speedup and 10.5× attention acceleration for Waver-12B generating 720P 10-second videos.

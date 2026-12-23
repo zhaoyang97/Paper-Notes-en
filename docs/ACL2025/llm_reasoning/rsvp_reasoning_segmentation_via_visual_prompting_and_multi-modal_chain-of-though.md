@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a83b1414f203f9d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/rsvp_reasoning_segmentation_via_visual_prompting_and_multi-modal_chain-of-though/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/rsvp_reasoning_segmentation_via_visual_prompting_and_multi-modal_chain-of-though/) for clean math rendering, diagrams, and cross-venue search.
+
 # RSVP: Reasoning Segmentation via Visual Prompting and Multi-modal Chain-of-Thought
 
 **Conference**: ACL 2025 (Main)  
 **arXiv**: [2506.04277](https://arxiv.org/abs/2506.04277)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Segmentation, Visual Prompting, Multimodal Chain-of-Thought, Visual Grounding, Language-Visual Segmentation
+**Keywords**: Reasoning Segmentation, Visual Prompting, Multimodal Chain-of-Thought, Visual Grounding, Language-Visual Segmentation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/rsvp_reasoning_segmentation_via_visual_prompting_and_multi-modal_chain-of-though/](https://en.papernotes.org/ACL2025/llm_reasoning/rsvp_reasoning_segmentation_via_visual_prompting_and_multi-modal_chain-of-though/)  
 
 ## TL;DR
 

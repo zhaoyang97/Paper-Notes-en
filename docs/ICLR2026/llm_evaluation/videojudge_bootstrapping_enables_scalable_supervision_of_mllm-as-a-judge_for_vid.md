@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 263ce61c0588470b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/videojudge_bootstrapping_enables_scalable_supervision_of_mllm-as-a-judge_for_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/videojudge_bootstrapping_enables_scalable_supervision_of_mllm-as-a-judge_for_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoJudge: Bootstrapping Enables Scalable Supervision of MLLM-as-a-Judge for Video Understanding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=31CznLfRIS](https://openreview.net/forum?id=31CznLfRIS)  
 **Code**: Available (The paper provides links to Code / Models & Data; refer to the original text for specific URLs ⚠️)  
 **Area**: Multimodal VLM / LLM Evaluation  
-**Keywords**: MLLM-as-a-Judge, Video Understanding Evaluation, Bootstrapping Data Synthesis, Generator-Evaluator, Instance-level Rubric
+**Keywords**: MLLM-as-a-Judge, Video Understanding Evaluation, Bootstrapping Data Synthesis, Generator-Evaluator, Instance-level Rubric  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/videojudge_bootstrapping_enables_scalable_supervision_of_mllm-as-a-judge_for_vid/](https://en.papernotes.org/ICLR2026/llm_evaluation/videojudge_bootstrapping_enables_scalable_supervision_of_mllm-as-a-judge_for_vid/)  
 
 ## TL;DR
 VideoJudge utilizes a bootstrapping loop where a "generator creates samples according to target scores and an evaluator validates score alignment" to synthesize 100,000 video evaluation samples with score supervision without human labeling. This enables training 3B/7B small video evaluator models that match or exceed 32B/72B general-purpose MLLM judges on most meta-evaluation benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82efdf8200fdedaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probability Density Geodesics in Image Diffusion Latent Space
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06675](https://arxiv.org/abs/2504.06675)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Probability Density Geodesics, Diffusion Models, Latent Space, Image Interpolation, Riemannian Geometry
+**Keywords**: Probability Density Geodesics, Diffusion Models, Latent Space, Image Interpolation, Riemannian Geometry  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/](https://en.papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/)  
 
 ## TL;DR
 This paper demonstrates that probability-density-based geodesics can be computed in the latent space of diffusion models, where paths traversing high-probability density regions are "shorter" than those through low-density regions. It also showcases the application of this technique in video approximation analysis, training-free image sequence interpolation, and extrapolation.

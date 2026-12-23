@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8573243427d00d89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Pseudo-Label Learning in Semantic Segmentation: An Encoding Perspective
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.06870](https://arxiv.org/abs/2512.06870)  
 **Code**: [https://github.com/Woof6/ECOCSeg](https://github.com/Woof6/ECOCSeg)  
 **Area**: Segmentation
-**Keywords**: Pseudo-label learning, semantic segmentation, error-correcting output codes, unsupervised domain adaptation, semi-supervised learning
+**Keywords**: Pseudo-label learning, semantic segmentation, error-correcting output codes, unsupervised domain adaptation, semi-supervised learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/](https://en.papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/)  
 
 ## TL;DR
 

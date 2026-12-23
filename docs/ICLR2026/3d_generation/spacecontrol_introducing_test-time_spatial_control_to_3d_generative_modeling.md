@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 584f4c30d5108c29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaceControl: Introducing Test-Time Spatial Control to 3D Generative Modeling
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 584f4c30d5108c29
 **Paper**: [Project Page](https://spacecontrol3d.github.io/)  
 **Code**: https://spacecontrol3d.github.io/ (Publicly available on project page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Spatial Control, Training-free Guidance, rectified flow, superquadrics
+**Keywords**: 3D Generation, Spatial Control, Training-free Guidance, rectified flow, superquadrics  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/](https://en.papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/)  
 
 ## TL;DR
 SpaceControl proposes a **training-free** test-time method that voxelizes user-provided 3D geometry (from coarse superquadrics to fine meshes) and encodes it into the latent space of a pre-trained 3D generative model (Trellis). By utilizing an SDEdit-style "add noise to $t_0$ then denoise" mechanism to inject spatial guidance and a single parameter $\tau_0$ to smoothly adjust "geometric fidelity ↔ generative realism," it significantly outperforms training-based and optimization-based baselines in geometric alignment (Chamfer distance) without any parameter fine-tuning.

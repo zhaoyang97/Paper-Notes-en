@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 762b2d666afbc7d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/yield_a_large-scale_dataset_and_evaluation_framework_for_information_elicitation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/yield_a_large-scale_dataset_and_evaluation_framework_for_information_elicitation/) for clean math rendering, diagrams, and cross-venue search.
+
 # YIELD: A Large-Scale Dataset and Evaluation Framework for Information Elicitation Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10968](https://arxiv.org/abs/2604.10968)  
 **Code**: [https://github.com/infosenselab/yield](https://github.com/infosenselab/yield)  
 **Area**: Model Compression  
-**Keywords**: Information Elicitation, Dialogue Dataset, Reinforcement Learning, Conversational Agents, POMDP
+**Keywords**: Information Elicitation, Dialogue Dataset, Reinforcement Learning, Conversational Agents, POMDP  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/yield_a_large-scale_dataset_and_evaluation_framework_for_information_elicitation/](https://en.papernotes.org/ACL2026/llm_agent/yield_a_large-scale_dataset_and_evaluation_framework_for_information_elicitation/)  
 
 ## TL;DR
 

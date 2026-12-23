@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 60a81a27aa93652d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstruct Anything Model: A Lightweight General Model for Computational Imaging
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 60a81a27aa93652d
 **Code**: https://github.com/matthieutrs/ram  
 **Area**: Image Restoration / Computational Imaging  
 **Keywords**: Computational Imaging, Inverse Problem Reconstruction, Krylov Subspace, Self-Supervised Fine-Tuning, Multi-Task Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/](https://en.papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/)  
 
 ## TL;DR
 This paper proposes the Reconstruct Anything Model (RAM), which utilizes a lightweight 36M-parameter non-iterative DRUNet-based reconstruction network to directly inject imaging operators, measurements, and noise parameters into feature layers. It achieves strong zero-shot reconstruction across tasks like deblurring, MRI, CT, super-resolution, inpainting, and low-photon imaging, while supporting self-supervised fine-tuning using only few measurements without ground truth.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acb57954a9d3b144
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benford's Curse: Tracing Digit Bias to Numerical Hallucination in LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01734](https://arxiv.org/abs/2506.01734)  
 **Code**: [https://github.com/shamy28/Benford-Curse](https://github.com/shamy28/Benford-Curse)  
 **Area**: Hallucination Detection
-**Keywords**: Benford's Law, digit bias, numerical hallucination, FFN neurons, selective pruning
+**Keywords**: Benford's Law, digit bias, numerical hallucination, FFN neurons, selective pruning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/](https://en.papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/)  
 
 ## TL;DR
 This paper demonstrates that numerical hallucinations in LLMs originate from the Benford's Law-conforming digit frequency distribution in pretraining corpora—where digit 1 appears with ~30% probability while digit 9 appears with only ~5%—and that this bias is internalized by specific "digit-selective neurons" in the later FFN layers. A Digit Selectivity Coefficient (DSC) is proposed to localize biased neurons, and pruning 0.01% of neurons corrects 1.36–3.49% of erroneous predictions.

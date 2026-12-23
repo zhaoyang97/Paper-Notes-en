@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71ba4a75e82aee74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CamDirector: Towards Long-Term Coherent Video Trajectory Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_CamDirector_Towards_Long-Term_Coherent_Video_Trajectory_Editing_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Camera Trajectory Editing  
-**Keywords**: Video trajectory editing, hybrid warping, world cache, autoregressive diffusion, long video coherence
+**Keywords**: Video trajectory editing, hybrid warping, world cache, autoregressive diffusion, long video coherence  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/](https://en.papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/)  
 
 ## TL;DR
 CamDirector explicitly aggregates information from the entire source video into a source-aligned coarse video using "hybrid warping + world cache", and then generates long videos segment-by-segment using a "history-guided autoregressive diffusion model + progressive world cache update", achieving SOTA camera trajectory editing on iPhone and iPhone-PTZ benchmarks with only 2.0B parameters.

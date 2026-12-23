@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d09e94d3f6d897f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/mitigating_error_accumulation_in_co-speech_motion_generation_via_global_rotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/mitigating_error_accumulation_in_co-speech_motion_generation_via_global_rotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Error Accumulation in Co-Speech Motion Generation via Global Rotation Diffusion and Multi-Level Constraints
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10076](https://arxiv.org/abs/2511.10076)  
 **Code**: [https://xiangyue-zhang.github.io/GlobalDiff](https://xiangyue-zhang.github.io/GlobalDiff)  
 **Area**: Time Series
-**Keywords**: co-speech motion generation, global rotation, diffusion model, error accumulation, skeletal constraints
+**Keywords**: co-speech motion generation, global rotation, diffusion model, error accumulation, skeletal constraints  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/mitigating_error_accumulation_in_co-speech_motion_generation_via_global_rotation/](https://en.papernotes.org/AAAI2026/time_series/mitigating_error_accumulation_in_co-speech_motion_generation_via_global_rotation/)  
 
 ## TL;DR
 

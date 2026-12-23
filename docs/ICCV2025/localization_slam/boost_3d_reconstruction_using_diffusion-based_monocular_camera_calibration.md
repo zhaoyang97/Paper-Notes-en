@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df6f84fdf8ccda21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/boost_3d_reconstruction_using_diffusion-based_monocular_camera_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/boost_3d_reconstruction_using_diffusion-based_monocular_camera_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boost 3D Reconstruction using Diffusion-based Monocular Camera Calibration
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.17240](https://arxiv.org/abs/2411.17240)  
 **Code**: [https://github.com/JunyuanDeng/DM-Calib](https://github.com/JunyuanDeng/DM-Calib)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Monocular camera calibration, diffusion model, depth estimation, 3D reconstruction, Camera Image
+**Keywords**: Monocular camera calibration, diffusion model, depth estimation, 3D reconstruction, Camera Image  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/boost_3d_reconstruction_using_diffusion-based_monocular_camera_calibration/](https://en.papernotes.org/ICCV2025/localization_slam/boost_3d_reconstruction_using_diffusion-based_monocular_camera_calibration/)  
 
 ## TL;DR
 This paper proposes DM-Calib, which leverages Stable Diffusion priors for monocular camera intrinsic estimation. It introduces a Camera Image representation that losslessly encodes intrinsics as an image, and recovers focal length and principal point via RANSAC. DM-Calib significantly outperforms existing calibration methods on 5 zero-shot datasets and advances downstream tasks including metric depth estimation, pose estimation, and sparse-view reconstruction.

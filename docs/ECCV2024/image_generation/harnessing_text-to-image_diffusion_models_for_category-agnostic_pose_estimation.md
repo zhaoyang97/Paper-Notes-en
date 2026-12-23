@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: adb7557d73793775
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Text-to-Image Diffusion Models for Category-Agnostic Pose Estimation
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Diffusion Models / Pose Estimation  
-**Keywords**: Category-Agnostic Pose Estimation, Text-to-Image Diffusion Models, Pseudo Prompt Learning, Few-shot Keypoint Detection, Prompt Pose Matching
+**Keywords**: Category-Agnostic Pose Estimation, Text-to-Image Diffusion Models, Pseudo Prompt Learning, Few-shot Keypoint Detection, Prompt Pose Matching  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/](https://en.papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/)  
 
 ## TL;DR
 

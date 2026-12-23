@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aacba65804a97016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/value_gradient_guidance_for_flow_matching_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/value_gradient_guidance_for_flow_matching_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Value Gradient Guidance for Flow Matching Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.05116](https://arxiv.org/abs/2512.05116)  
 **Code**: [Project Page](https://vggflow25.github.io)  
 **Area**: Flow Matching / Model Alignment
-**Keywords**: Flow Matching, Human Preference Alignment, Optimal Control, HJB Equation, Value Function Gradient
+**Keywords**: Flow Matching, Human Preference Alignment, Optimal Control, HJB Equation, Value Function Gradient  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/value_gradient_guidance_for_flow_matching_alignment/](https://en.papernotes.org/NeurIPS2025/image_generation/value_gradient_guidance_for_flow_matching_alignment/)  
 
 ## TL;DR
 

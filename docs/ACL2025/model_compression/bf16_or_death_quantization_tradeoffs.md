@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 04763ce974aaade3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/) for clean math rendering, diagrams, and cross-venue search.
+
 # "Give Me BF16 or Give Me Death"? Accuracy-Performance Trade-Offs in LLM Quantization
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 04763ce974aaade3
 **Code**: None  
 **Area**: Model Compression / LLM Efficiency  
 **Keywords**: LLM quantization, FP8, INT8, INT4, inference benchmark, vLLM  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/](https://en.papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/)  
 
 ## TL;DR
 This is the most comprehensive empirical study of LLM quantization to date, conducting over 500k evaluations of FP8/INT8/INT4 on the entire Llama-3.1 family (8B/70B/405B). It finds that FP8 is nearly lossless, INT8 incurs only a 1-3% drop, and INT4 is surprisingly competitive, while providing recommendations for selecting quantization formats in different deployment scenarios.

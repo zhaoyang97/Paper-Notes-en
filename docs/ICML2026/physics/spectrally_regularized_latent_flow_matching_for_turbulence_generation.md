@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0be0ac458f6fc20c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/spectrally_regularized_latent_flow_matching_for_turbulence_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/spectrally_regularized_latent_flow_matching_for_turbulence_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectrally Regularized Latent Flow Matching for Turbulence Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11691](https://arxiv.org/abs/2606.11691)  
 **Code**: TBD  
 **Area**: Scientific Computing / Generative Models / Turbulence Generation  
-**Keywords**: Turbulence Generation, Latent Flow Matching, Spectral Regularization, VAE, Dissipation Range
+**Keywords**: Turbulence Generation, Latent Flow Matching, Spectral Regularization, VAE, Dissipation Range  
+**Web**: [https://en.papernotes.org/ICML2026/physics/spectrally_regularized_latent_flow_matching_for_turbulence_generation/](https://en.papernotes.org/ICML2026/physics/spectrally_regularized_latent_flow_matching_for_turbulence_generation/)  
 
 ## TL;DR
 Replaces the common MSE-based compression VAE in latent flow matching for turbulence generation with a "partition-weighted log-spectral" objective. This specifically resolves the systematic underestimation of dissipation range magnitudes—improving spectral power retention from 25% to 94% during reconstruction and from 20% to 79% during unconditional generation, breaking the quality ceiling of MSE latent spaces with only 20 integration steps.

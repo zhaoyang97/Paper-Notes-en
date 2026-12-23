@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1a9ba9610b76a0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/rethinking_nighttime_image_deraining_via_learnable_color_space_transformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/rethinking_nighttime_image_deraining_via_learnable_color_space_transformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Nighttime Image Deraining via Learnable Color Space Transformation
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: a1a9ba9610b76a0d
 **Code**: [guanqiyuan/CST-Net](https://github.com/guanqiyuan/CST-Net)  
 **Institution**: Dalian Polytechnic University / Nanjing University of Science and Technology / Dalian Maritime University
 **Area**: Image Restoration
-**Keywords**: nighttime image deraining, learnable color space transformation, YCbCr, implicit illumination guidance, HQ-NightRain dataset
+**Keywords**: nighttime image deraining, learnable color space transformation, YCbCr, implicit illumination guidance, HQ-NightRain dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/rethinking_nighttime_image_deraining_via_learnable_color_space_transformation/](https://en.papernotes.org/NeurIPS2025/image_restoration/rethinking_nighttime_image_deraining_via_learnable_color_space_transformation/)  
 
 ## TL;DR
 

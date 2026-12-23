@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b9fa795ad63fac64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Boundaries of Fair AI in Medical Image Prognosis: A Causal Perspective
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08840](https://arxiv.org/abs/2510.08840)  
 **Code**: [https://github.com/pth1993/FairTTE](https://github.com/pth1993/FairTTE)  
 **Area**: Medical Imaging / AI Fairness
-**Keywords**: Fairness, Time-to-Event Prediction, Causal Analysis, Medical Imaging, Distribution Shift
+**Keywords**: Fairness, Time-to-Event Prediction, Causal Analysis, Medical Imaging, Distribution Shift  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/](https://en.papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/)  
 
 ## TL;DR
 FairTTE is the first comprehensive framework to systematically investigate fairness in time-to-event (TTE) prediction for medical imaging. It leverages causal analysis to quantify five sources of bias, and through training over 20,000 models, reveals the limitations of existing fairness methods — particularly the fundamental challenge of maintaining fairness under distribution shift.

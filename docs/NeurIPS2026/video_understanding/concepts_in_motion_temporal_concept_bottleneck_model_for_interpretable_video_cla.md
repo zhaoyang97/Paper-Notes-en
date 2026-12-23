@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: 5d109cb21f3327ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concepts in Motion: Temporal Concept Bottleneck Model for Interpretable Video Classification
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 5d109cb21f3327ba
 **Code**: [https://github.com/patrick-knab/MoTIF](https://github.com/patrick-knab/MoTIF)  
 **Area**: Video Understanding  
 **Keywords**: Concept Bottleneck Models, Video Classification, Interpretability, Diagonal Temporal Attention, Concept Intervention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/](https://en.papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/)  
 
 ## TL;DR
 Addressing the core dilemma that standard video transformers entangle concept channels and obscure attribution while static concept bottlenecks discard temporal dynamics, MoTIF introduces per-concept diagonal temporal self-attention and VLM-based concept discovery to achieve interpretable and intervenable video classification while bridging the gap to black-box baselines.

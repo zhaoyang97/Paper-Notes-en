@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45f2769d4c864535
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Motion-Controllable Autoregressive Video Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4Q55RwYte9](https://openreview.net/forum?id=4Q55RwYte9)  
 **Code**: Project Page https://kesenzhao.github.io/AR-Drag.github.io/  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Autoregressive Video Diffusion, Motion-Controllable Generation, Real-Time Generation, Reinforcement Learning, GRPO
+**Keywords**: Autoregressive Video Diffusion, Motion-Controllable Generation, Real-Time Generation, Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/](https://en.papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/)  
 
 ## TL;DR
 This paper proposes AR-Drag—the first few-step autoregressive image-to-video (I2V) diffusion model enhanced by Reinforcement Learning. By using Self-Rollout to maintain Markovian properties, compressing ultra-long decision horizons with selective stochastic sampling, and introducing trajectory-based rewards for GRPO, it achieves a first-frame latency of 0.44s with 1.3B parameters, outperforming existing bidirectional motion-controllable models in both visual quality and motion control.

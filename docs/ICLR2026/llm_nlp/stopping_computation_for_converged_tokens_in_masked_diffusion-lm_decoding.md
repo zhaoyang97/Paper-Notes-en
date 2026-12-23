@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a01dba9140bb0a70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06412](https://arxiv.org/abs/2602.06412)  
 **Code**: [https://daioba.github.io/surelock](https://daioba.github.io/surelock)  
 **Area**: LLM/NLP  
-**Keywords**: Masked Diffusion LM, Inference Acceleration, Token Locking, KL Divergence, KV Cache
+**Keywords**: Masked Diffusion LM, Inference Acceleration, Token Locking, KL Divergence, KV Cache  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/](https://en.papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/)  
 
 ## TL;DR
 The paper proposes SureLock, which permanently locks token positions in Masked Diffusion LMs once their posterior distributions stabilize (skipping Q projection and FFN, while caching KV). This reduces the per-step attention complexity from $O(N^2d)$ to $O(MNd)$, achieving a 30-50% reduction in FLOPs on LLaDA-8B without sacrificing generation quality.

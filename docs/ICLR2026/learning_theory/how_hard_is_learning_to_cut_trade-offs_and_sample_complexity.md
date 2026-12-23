@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 36452b9e0c03fd1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/) for clean math rendering, diagrams, and cross-venue search.
+
 # How hard is learning to cut? Trade-offs and sample complexity
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 36452b9e0c03fd1f
 **Code**: Not released  
 **Area**: learning_theory  
 **Keywords**: Learning theory, sample complexity, learning-to-cut, branch-and-bound, integer programming, Chvátal-Gomory cut, VC dimension, fat-shattering dimension  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/](https://en.papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/)  
 
 ## TL;DR
 This paper provides the first **lower bound** on sample complexity for "learning-to-cut." It proves that for both branch-and-cut (B&C) tree size and gap closed scoring functions, the number of samples required to learn a mapping to cuts is at least equivalent (up to a constant factor) to fitting a general target function using the same function class. The lower bounds closely match known upper bounds, suggesting both scores are comparable in learnability. Experiments using GNNs further corroborate that gap closed serves as a robust proxy for tree size.

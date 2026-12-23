@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cbcc664cd2cf120
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Love Me, Love My Label: Rethinking the Role of Labels in Prompt Retrieval for Visual In-Context Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03657](https://arxiv.org/abs/2604.03657)  
 **Code**: [https://github.com/luotc-why/CVPR26-LaPR](https://github.com/luotc-why/CVPR26-LaPR)  
 **Area**: Multimodal VLM / Segmentation  
-**Keywords**: Visual In-Context Learning, Prompt Retrieval, Label Consistency, Mixture-of-Experts, Contrastive Learning
+**Keywords**: Visual In-Context Learning, Prompt Retrieval, Label Consistency, Mixture-of-Experts, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/](https://en.papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/)  
 
 ## TL;DR
 

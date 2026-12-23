@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa143c805fb4310f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Efficient Private GPT Never Autoregressively Decodes
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.15252](https://arxiv.org/abs/2505.15252)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Private Inference, Secure Two-Party Computation, Speculative Decoding, Homomorphic Encryption, GPT
+**Keywords**: Private Inference, Secure Two-Party Computation, Speculative Decoding, Homomorphic Encryption, GPT  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/](https://en.papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/)  
 
 ## TL;DR
 This paper proposes POST (Public decOding and Secure verificationTion), a method that leverages public GPT models to generate draft tokens and securely verifies them using a private model. Exploiting the characteristic that secure decoding latency is insensitive to input length, POST achieves a 2.1× to 6.0× speedup in private inference while maintaining the same privacy guarantees and generation quality as standard secure decoding.

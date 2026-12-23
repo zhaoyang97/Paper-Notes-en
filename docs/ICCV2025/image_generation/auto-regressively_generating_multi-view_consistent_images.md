@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d444280ba42561fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-Regressively Generating Multi-View Consistent Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.18527](https://arxiv.org/abs/2506.18527)  
 **Code**: Available (released as mentioned in the paper)  
 **Area**: Image Generation  
-**Keywords**: Multi-view generation, autoregressive models, 3D content creation, multimodal conditioning, view consistency
+**Keywords**: Multi-view generation, autoregressive models, 3D content creation, multimodal conditioning, view consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/](https://en.papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/)  
 
 ## TL;DR
 This paper proposes MV-AR, the first autoregressive model for multi-view image generation. It progressively generates each subsequent view conditioned on all previously generated views, incorporating a unified multimodal condition injection module and a Shuffle View data augmentation strategy. MV-AR achieves consistency comparable to diffusion-based methods under text, image, and shape conditioning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a531a28d41629330
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/coupling_experts_and_routers_in_mixture-of-experts_via_an_auxiliary_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/coupling_experts_and_routers_in_mixture-of-experts_via_an_auxiliary_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coupling Experts and Routers in Mixture-of-Experts via an Auxiliary Loss
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2512.23447](https://arxiv.org/abs/2512.23447)  
 **Code**: None  
 **Area**: Model Architecture / MoE  
-**Keywords**: Mixture-of-Experts, Router-Expert Coupling, Auxiliary Loss, Expert Specialization, Large Language Models
+**Keywords**: Mixture-of-Experts, Router-Expert Coupling, Auxiliary Loss, Expert Specialization, Large Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/coupling_experts_and_routers_in_mixture-of-experts_via_an_auxiliary_loss/](https://en.papernotes.org/ICLR2026/model_compression/coupling_experts_and_routers_in_mixture-of-experts_via_an_auxiliary_loss/)  
 
 ## TL;DR
 

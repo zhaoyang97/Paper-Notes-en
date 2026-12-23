@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ff5d1e9f2e1a021
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/lpoi_listwise_preference_optimization_for_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/lpoi_listwise_preference_optimization_for_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LPOI: Listwise Preference Optimization for Vision Language Models
 
 **Conference**: ACL 2025 (Main)  
 **arXiv**: [2505.21061](https://arxiv.org/abs/2505.21061)  
 **Code**: [GitHub](https://github.com/fatemehpesaran310/lpoi)  
 **Area**: Alignment RLHF / Multimodal VLM  
-**Keywords**: Listwise Preference Optimization, Vision Language Models, Hallucination Mitigation, Object Occlusion, Image Interpolation
+**Keywords**: Listwise Preference Optimization, Vision Language Models, Hallucination Mitigation, Object Occlusion, Image Interpolation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/lpoi_listwise_preference_optimization_for_vision_language_models/](https://en.papernotes.org/ACL2025/llm_alignment/lpoi_listwise_preference_optimization_for_vision_language_models/)  
 
 ## TL;DR
 

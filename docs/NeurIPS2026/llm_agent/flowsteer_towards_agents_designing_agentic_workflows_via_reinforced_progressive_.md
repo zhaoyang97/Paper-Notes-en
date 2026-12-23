@@ -13,13 +13,17 @@ date: 2026-11-30
 content_hash: 2b8f416d9e8c3a10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.01664](https://arxiv.org/abs/2602.01664)  
 **Code**: [https://anonymous.4open.science/r/FlowSteer-9B2E](https://anonymous.4open.science/r/FlowSteer-9B2E)  
 **Area**: LLM Agent  
-**Keywords**: Agentic Workflow Design, Progressive Canvas Editing, Reinforcement Learning, GRPO, Cognitive Graph Orchestration
+**Keywords**: Agentic Workflow Design, Progressive Canvas Editing, Reinforcement Learning, GRPO, Cognitive Graph Orchestration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/)  
 
 ## TL;DR
 FlowSteer proposes a new paradigm of "Agent Designing Agentic Workflows," enabling a lightweight policy agent to progressively build and self-repair executable workflow graphs in an interactive canvas environment trained via end-to-end reinforcement learning.

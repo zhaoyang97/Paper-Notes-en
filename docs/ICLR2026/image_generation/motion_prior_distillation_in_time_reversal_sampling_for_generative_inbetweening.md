@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aecce012fdd48487
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/motion_prior_distillation_in_time_reversal_sampling_for_generative_inbetweening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/motion_prior_distillation_in_time_reversal_sampling_for_generative_inbetweening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion Prior Distillation in Time Reversal Sampling for Generative Inbetweening
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: aecce012fdd48487
 **Code**: [https://vvsjeon.github.io/MPD/](https://vvsjeon.github.io/MPD/)  
 **Area**: Diffusion Models / Video Generation  
 **Keywords**: Generative Frame Interpolation, Motion Prior, Time Reversal Sampling, Inference-time Distillation, SVD  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/motion_prior_distillation_in_time_reversal_sampling_for_generative_inbetweening/](https://en.papernotes.org/ICLR2026/image_generation/motion_prior_distillation_in_time_reversal_sampling_for_generative_inbetweening/)  
 
 ## TL;DR
 

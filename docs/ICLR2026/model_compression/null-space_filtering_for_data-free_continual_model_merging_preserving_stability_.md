@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da0b12a3364a07bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/null-space_filtering_for_data-free_continual_model_merging_preserving_stability_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/null-space_filtering_for_data-free_continual_model_merging_preserving_stability_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Null-Space Filtering for Data-Free Continual Model Merging: Preserving Stability, Promoting Plasticity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21413](https://arxiv.org/abs/2509.21413)  
 **Code**: [GitHub](https://github.com/zihuanqiu/NUFILT)  
 **Area**: Model Compression  
-**Keywords**: Model Merging, Continual Learning, Null-Space Projection, Stability-Plasticity, Data-Free
+**Keywords**: Model Merging, Continual Learning, Null-Space Projection, Stability-Plasticity, Data-Free  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/null-space_filtering_for_data-free_continual_model_merging_preserving_stability_/](https://en.papernotes.org/ICLR2026/model_compression/null-space_filtering_for_data-free_continual_model_merging_preserving_stability_/)  
 
 ## TL;DR
 

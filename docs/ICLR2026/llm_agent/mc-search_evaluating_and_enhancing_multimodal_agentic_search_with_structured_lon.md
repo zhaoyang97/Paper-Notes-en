@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2de6ec29892be87f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/) for clean math rendering, diagrams, and cross-venue search.
+
 # MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00873](https://arxiv.org/abs/2603.00873)  
 **Code**: [https://mc-search-project.github.io](https://mc-search-project.github.io)  
 **Area**: LLM Agent  
-**Keywords**: Multimodal RAG, Agentic Search, Multi-hop Reasoning, Process-level Evaluation, Retrieval Augmented Reasoning
+**Keywords**: Multimodal RAG, Agentic Search, Multi-hop Reasoning, Process-level Evaluation, Retrieval Augmented Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/](https://en.papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/)  
 
 ## TL;DR
 This paper proposes MC-Search, the first benchmark for agentic multimodal RAG, featuring 3,333 high-quality samples (averaging 3.7 hops) across 5 reasoning topologies. It ensures the necessity of each step through HAVE verification and introduces the Search-Align process-level supervised fine-tuning framework, significantly enhancing the retrieval planning capabilities of open-source models (Qwen2.5-VL-7B F1 increases by +13.7).

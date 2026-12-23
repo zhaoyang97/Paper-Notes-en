@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2ba5d1d4f81473f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DSR: Bridging Diffusion Models and 3D Representations for 3D Consistent Super-Resolution
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.04090](https://arxiv.org/abs/2508.04090)  
 **Code**: [https://consistent3dsr.github.io/](https://consistent3dsr.github.io/)  
 **Area**: Image Generation
-**Keywords**: 3D-consistent super-resolution, diffusion models, 3DGS, multi-view consistency, denoising guidance
+**Keywords**: 3D-consistent super-resolution, diffusion models, 3DGS, multi-view consistency, denoising guidance  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/](https://en.papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/)  
 
 ## TL;DR
 3DSR is proposed — an alternating iterative framework coupling diffusion-based SR with 3DGS to achieve 3D-consistent super-resolution: after each denoising step, SR images are used to train a 3DGS, yielding 3D-consistent renderings that are re-encoded into the latent space to guide the next denoising step. Without fine-tuning any model, it explicitly enforces cross-view consistency, achieving +1.16 dB PSNR and 50% FID reduction on LLFF (vs. StableSR).

@@ -17,9 +17,13 @@ date: 2026-05-08
 content_hash: 8fa877e8a67db31e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/using_multiple_input_modalities_can_improve_data-efficiency_and_ood_generalizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/using_multiple_input_modalities_can_improve_data-efficiency_and_ood_generalizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Using Multiple Input Modalities Can Improve Data-Efficiency and O.O.D. Generalization for ML with Satellite Imagery
 
-**Conference**: ICML 2025 (TerraBytes Workshop)
+**Conference**: ICML 2025 (TerraBytes Workshop)  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/using_multiple_input_modalities_can_improve_data-efficiency_and_ood_generalizati/](https://en.papernotes.org/ICML2025/segmentation/using_multiple_input_modalities_can_improve_data-efficiency_and_ood_generalizati/)  
 
 **arXiv**: [2507.13385](https://arxiv.org/abs/2507.13385)
 

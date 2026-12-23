@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b34dabf5a99ef19f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/understanding_museum_exhibits_using_vision-language_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/understanding_museum_exhibits_using_vision-language_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Museum Exhibits using Vision-Language Reasoning
 
 **Conference**: ICCV 2025  
 **arXiv**: [2412.01370](https://arxiv.org/abs/2412.01370)  
 **Code**: [github.com/insait-institute/Museum-65](https://github.com/insait-institute/Museum-65)  
 **Area**: Multimodal VLMs  
-**Keywords**: Museum Visual Question Answering, Large-scale Dataset, Domain Fine-tuning, Cultural Heritage, Vision-Language Models
+**Keywords**: Museum Visual Question Answering, Large-scale Dataset, Domain Fine-tuning, Cultural Heritage, Vision-Language Models  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/understanding_museum_exhibits_using_vision-language_reasoning/](https://en.papernotes.org/ICCV2025/vlm_reasoning/understanding_museum_exhibits_using_vision-language_reasoning/)  
 
 ## TL;DR
 

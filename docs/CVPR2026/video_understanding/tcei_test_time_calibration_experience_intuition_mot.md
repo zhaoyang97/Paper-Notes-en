@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a96528b355e066a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/tcei_test_time_calibration_experience_intuition_mot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/tcei_test_time_calibration_experience_intuition_mot/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-level Adaptation for Multi-Object Tracking: Building Test-Time Calibration from Experience and Intuition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21629](https://arxiv.org/abs/2603.21629)  
 **Code**: [https://github.com/1941Zpf/TCEI](https://github.com/1941Zpf/TCEI)  
 **Area**: Video Understanding  
-**Keywords**: Multi-Object Tracking, Test-Time Adaptation, Dual-process Theory, Distribution Shift, Identity Association
+**Keywords**: Multi-Object Tracking, Test-Time Adaptation, Dual-process Theory, Distribution Shift, Identity Association  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/tcei_test_time_calibration_experience_intuition_mot/](https://en.papernotes.org/CVPR2026/video_understanding/tcei_test_time_calibration_experience_intuition_mot/)  
 
 ## TL;DR
 

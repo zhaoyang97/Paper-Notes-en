@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f41e1d8ecaa80c5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Latent Features Ablate Adversarial Attack: A Robust Prompt Tuning Framework for VLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lZgORA63ew](https://openreview.net/forum?id=lZgORA63ew)  
 **Code**: https://github.com/cheny02/DEFEAT-ICLR2026  
 **Area**: Safety  
-**Keywords**: Adversarial Robustness, CLIP, VQ-VAE, Discrete Representation, Prompt Tuning
+**Keywords**: Adversarial Robustness, CLIP, VQ-VAE, Discrete Representation, Prompt Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/](https://en.papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/)  
 
 ## TL;DR
 DEFEAT discovers that "discretizing CLIP's image latent features" naturally weakens adversarial perturbations. Consequently, it inserts a VQ-VAE-based PerturbShield module into a prompt tuning framework to reconstruct grid features, followed by logits fusion to balance robustness and clean accuracy. On 15 datasets, the harmonic mean of robustness and accuracy for adversarial few-shot classification is improved by an average of 13.76% compared to the previous SOTA.

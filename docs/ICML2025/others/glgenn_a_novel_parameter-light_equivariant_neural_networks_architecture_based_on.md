@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 398cb26621a2eff7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/glgenn_a_novel_parameter-light_equivariant_neural_networks_architecture_based_on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/glgenn_a_novel_parameter-light_equivariant_neural_networks_architecture_based_on/) for clean math rendering, diagrams, and cross-venue search.
+
 # GLGENN: A Novel Parameter-Light Equivariant Neural Networks Architecture Based on Clifford Geometric Algebras
 
 **Conference**: ICML2025  
 **arXiv**: [2506.09625](https://arxiv.org/abs/2506.09625)  
 **Code**: [GitHub](https://github.com/katyafilimoshina/glgenn)  
 **Area**: Equivariant Neural Networks / Geometric Deep Learning  
-**Keywords**: Equivariant Neural Networks, Clifford Algebras, Geometric Algebra, Lipschitz Groups, Pseudo-Orthogonal Groups, Weight Sharing, Parameter-Efficient
+**Keywords**: Equivariant Neural Networks, Clifford Algebras, Geometric Algebra, Lipschitz Groups, Pseudo-Orthogonal Groups, Weight Sharing, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/ICML2025/others/glgenn_a_novel_parameter-light_equivariant_neural_networks_architecture_based_on/](https://en.papernotes.org/ICML2025/others/glgenn_a_novel_parameter-light_equivariant_neural_networks_architecture_based_on/)  
 
 ## TL;DR
 

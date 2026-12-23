@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c9514204697d13f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionDirector: Vision-Language Guided Closed-Loop Refinement for Generative Image Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chu_VisionDirector_Vision-Language_Guided_Closed-Loop_Refinement_for_Generative_Image_Synthesis_CVPR_2026_paper.html)  
 **Area**: Image Generation  
-**Keywords**: Closed-Loop Refinement, VLM Agents, Long-Instruction Alignment, GRPO, Image Editing
+**Keywords**: Closed-Loop Refinement, VLM Agents, Long-Instruction Alignment, GRPO, Image Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/](https://en.papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/)  
 
 ## TL;DR
 Addressing the frequent editing omissions of diffusion models in professional design tasks (where a single instruction contains 18–22 targets), this paper first constructs LGBench (2000 tasks, 29k annotated targets) to expose failures. It then proposes VisionDirector—a training-free "director-style" closed-loop controller: a VLM planner decomposes long instructions into structured goals, dynamically decides between single-shot generation or multi-stage editing, and performs micro-grid sampling with semantic validation/rollback at each step. Finally, GRPO is used to compress the planner's editing trajectory from 4.2 to 3.1 steps, achieving new SOTA results on GenEval (+7%) and ImgEdit (+0.07).

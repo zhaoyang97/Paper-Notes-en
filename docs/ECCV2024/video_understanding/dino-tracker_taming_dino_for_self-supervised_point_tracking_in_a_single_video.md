@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c44d60ef453418ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # DINO-Tracker: Taming DINO for Self-Supervised Point Tracking in a Single Video
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14548](https://arxiv.org/abs/2403.14548)  
 **Code**: [Yes](https://dino-tracker.github.io)  
 **Area**: Video Understanding  
-**Keywords**: Point Tracking, Self-Supervised, DINO features, Test-time training, Long-range occlusion
+**Keywords**: Point Tracking, Self-Supervised, DINO features, Test-time training, Long-range occlusion  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/](https://en.papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 781606756c7902e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/self-cross_diffusion_guidance_for_text-to-image_synthesis_of_similar_subjects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/self-cross_diffusion_guidance_for_text-to-image_synthesis_of_similar_subjects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Cross Diffusion Guidance for Text-to-Image Synthesis of Similar Subjects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18936](https://arxiv.org/abs/2411.18936)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Diffusion guidance, subject blending, self-cross attention, training-free inference, similar subject generation
+**Keywords**: Diffusion guidance, subject blending, self-cross attention, training-free inference, similar subject generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/self-cross_diffusion_guidance_for_text-to-image_synthesis_of_similar_subjects/](https://en.papernotes.org/CVPR2025/image_generation/self-cross_diffusion_guidance_for_text-to-image_synthesis_of_similar_subjects/)  
 
 ## TL;DR
 

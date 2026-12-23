@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f717d22bed2956d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_impact_of_quantization_on_large_reasoning_model_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_impact_of_quantization_on_large_reasoning_model_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Impact of Quantization on Large Reasoning Model Reinforcement Learning
 
 **Conference**: NeurIPS 2025 (Workshop: Efficient Reasoning)
 **arXiv**: [2511.15694](https://arxiv.org/abs/2511.15694)  
 **Code**: [https://github.com/d-matrix-ai/rlquant](https://github.com/d-matrix-ai/rlquant)  
 **Area**: LLM Reasoning
-**Keywords**: Quantization, Reasoning Models, Reinforcement Learning, GRPO, QLoRA
+**Keywords**: Quantization, Reasoning Models, Reinforcement Learning, GRPO, QLoRA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_impact_of_quantization_on_large_reasoning_model_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_impact_of_quantization_on_large_reasoning_model_reinforcement_learning/)  
 
 ## TL;DR
 This paper presents a systematic empirical study showing that quantization-aware fine-tuning (QAFT/STE) during RL training of large reasoning models (LRMs) degrades reasoning capability, whereas post-training quantization (PTQ) and QLoRA preserve reasoning performance well even at 4-bit precision. The authors recommend a practical pipeline of full-precision RL training followed by PTQ quantization.

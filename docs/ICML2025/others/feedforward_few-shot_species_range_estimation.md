@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 50b29363372792ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/feedforward_few-shot_species_range_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/feedforward_few-shot_species_range_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feedforward Few-shot Species Range Estimation
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.14977](https://arxiv.org/abs/2502.14977)  
 **Code**: [GitHub](https://github.com/Chris-lange/fs-sinr)  
 **Area**: LLM Evaluation  
-**Keywords**: Species Distribution Modeling, Few-shot Learning, Transformer, Spatial Implicit Neural Representation, Multimodal Fusion
+**Keywords**: Species Distribution Modeling, Few-shot Learning, Transformer, Spatial Implicit Neural Representation, Multimodal Fusion  
+**Web**: [https://en.papernotes.org/ICML2025/others/feedforward_few-shot_species_range_estimation/](https://en.papernotes.org/ICML2025/others/feedforward_few-shot_species_range_estimation/)  
 
 ## TL;DR
 

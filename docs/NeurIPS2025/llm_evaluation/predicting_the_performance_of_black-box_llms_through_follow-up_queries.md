@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7a47dfa512e821a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/predicting_the_performance_of_black-box_llms_through_follow-up_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/predicting_the_performance_of_black-box_llms_through_follow-up_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting the Performance of Black-Box LLMs through Follow-Up Queries
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.01558](https://arxiv.org/abs/2501.01558)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: Black-box LLM, performance prediction, follow-up queries, uncertainty quantification, adversarial detection
+**Keywords**: Black-box LLM, performance prediction, follow-up queries, uncertainty quantification, adversarial detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/predicting_the_performance_of_black-box_llms_through_follow-up_queries/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/predicting_the_performance_of_black-box_llms_through_follow-up_queries/)  
 
 ## TL;DR
 

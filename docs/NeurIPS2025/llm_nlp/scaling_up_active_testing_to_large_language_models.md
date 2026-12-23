@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b66e3db1c99aeec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Up Active Testing to Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.09093](https://arxiv.org/abs/2508.09093)  
 **Code**: [GitHub](https://github.com/gabrielleberrada/scaling-up-active-testing)  
 **Area**: LLM/NLP
-**Keywords**: active testing, LLM evaluation, risk estimation, surrogate model, label efficiency
+**Keywords**: active testing, LLM evaluation, risk estimation, surrogate model, label efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/)  
 
 ## TL;DR
 By introducing three key simplifications—constructing a fixed surrogate model via in-context learning, using a small surrogate model to evaluate a large target model, and eliminating the need for target model predictions during data acquisition—this work scales active testing to LLMs, reducing risk estimation error by 25%–80% relative to random sampling.

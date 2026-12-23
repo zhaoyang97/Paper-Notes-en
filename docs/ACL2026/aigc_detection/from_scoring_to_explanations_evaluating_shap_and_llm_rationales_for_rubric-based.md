@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 59fe01df0bae5cb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Scoring to Explanations: Evaluating SHAP and LLM Rationales for Rubric-based Teaching Quality Assessment
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 59fe01df0bae5cb5
 **Code**: Not provided in cache  
 **Area**: Educational NLP / Interpretability / Automated Rubric Scoring  
 **Keywords**: SHAP, LLM rationales, teaching quality assessment, sentence-level attribution, deletion test  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/](https://en.papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/)  
 
 ## TL;DR
 This paper proposes a sentence-level explanation evaluation framework for automated rubric scoring. Comparing fine-tuned PLMs, prompted LLMs, SHAP attribution, and LLM rationales on a classroom feedback quality scoring task, the study finds that fine-tuned PLMs are more accurate, while SHAP provides more faithful and transferable explanations than LLM-generated ones.

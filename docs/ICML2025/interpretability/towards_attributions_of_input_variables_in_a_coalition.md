@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c1ccd4e14959e29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Attributions of Input Variables in a Coalition
 
 **Conference**: ICML 2025  
 **arXiv**: [2309.13411](https://arxiv.org/abs/2309.13411)  
 **Code**: None  
 **Area**: Explainability / XAI  
-**Keywords**: Shapley value, AND-OR interaction, coalition attribution, attribution conflict, explainable AI
+**Keywords**: Shapley value, AND-OR interaction, coalition attribution, attribution conflict, explainable AI  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/](https://en.papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/)  
 
 ## TL;DR
 

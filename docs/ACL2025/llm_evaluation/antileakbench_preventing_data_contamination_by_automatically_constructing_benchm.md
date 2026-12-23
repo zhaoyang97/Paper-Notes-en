@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc0d4015a3f9f776
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/antileakbench_preventing_data_contamination_by_automatically_constructing_benchm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/antileakbench_preventing_data_contamination_by_automatically_constructing_benchm/) for clean math rendering, diagrams, and cross-venue search.
+
 # AntiLeakBench: Preventing Data Contamination by Automatically Constructing Benchmarks with Updated Real-World Knowledge
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13670](https://arxiv.org/abs/2412.13670)  
 **Code**: [https://github.com/bobxwu/AntiLeakBench](https://github.com/bobxwu/AntiLeakBench)  
 **Area**: LLM Evaluation / Data Contamination  
-**Keywords**: Data Contamination, Benchmark Construction, Knowledge Update, Wikidata, Automated Evaluation
+**Keywords**: Data Contamination, Benchmark Construction, Knowledge Update, Wikidata, Automated Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/antileakbench_preventing_data_contamination_by_automatically_constructing_benchm/](https://en.papernotes.org/ACL2025/llm_evaluation/antileakbench_preventing_data_contamination_by_automatically_constructing_benchm/)  
 
 ## TL;DR
 

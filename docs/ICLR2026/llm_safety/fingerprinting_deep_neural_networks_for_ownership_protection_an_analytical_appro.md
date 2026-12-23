@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50ffb3149be46375
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fingerprinting Deep Neural Networks for Ownership Protection: An Analytical Approach
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 50ffb3149be46375
 **Code**: Not released  
 **Area**: Safety  
 **Keywords**: Model Fingerprint, Ownership Verification, Adversarial Examples, Decision Boundary, Model Modification Attacks  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/](https://en.papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/)  
 
 ## TL;DR
 AnaFP reformulates the empirical problem of "how far a fingerprint should be from the decision boundary" into finding a feasible interval for a stretch factor. By constraining adversarial fingerprints using both a robustness lower bound and a uniqueness upper bound, AnaFP distinguishes pirated models from independent models more stably than existing methods across CNNs, MLPs, and GNNs.

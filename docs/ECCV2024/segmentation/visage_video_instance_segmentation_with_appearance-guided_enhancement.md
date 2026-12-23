@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e45db0d417cad05d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISAGE: Video Instance Segmentation with Appearance-Guided Enhancement
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.04885](https://arxiv.org/abs/2312.04885)  
 **Code**: [https://github.com/KimHanjung/VISAGE](https://github.com/KimHanjung/VISAGE)  
 **Area**: Segmentation  
-**Keywords**: Video Instance Segmentation, Appearance Guidance, Query Matching, Contrastive Learning, Memory Bank
+**Keywords**: Video Instance Segmentation, Appearance Guidance, Query Matching, Contrastive Learning, Memory Bank  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/](https://en.papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/)  
 
 ## TL;DR
 

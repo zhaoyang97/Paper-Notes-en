@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7f93117a733b2d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/modulated_diffusion_accelerating_generative_modeling_with_modulated_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/modulated_diffusion_accelerating_generative_modeling_with_modulated_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modulated Diffusion: Accelerating Generative Modeling with Modulated Quantization
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.22463](https://arxiv.org/abs/2506.22463)  
 **Code**: [https://github.com/WeizhiGao/MoDiff](https://github.com/WeizhiGao/MoDiff)  
 **Area**: Image Generation  
-**Keywords**: Diffusion model acceleration, quantization, caching, error compensation, post-training quantization
+**Keywords**: Diffusion model acceleration, quantization, caching, error compensation, post-training quantization  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/modulated_diffusion_accelerating_generative_modeling_with_modulated_quantization/](https://en.papernotes.org/ICML2025/image_generation/modulated_diffusion_accelerating_generative_modeling_with_modulated_quantization/)  
 
 ## TL;DR
 MoDiff proposes a framework combining modulated quantization and error compensation to accelerate diffusion models. It reduces activation quantization from 8-bit to 3-bit without performance loss, while inheriting the dual advantages of both caching and quantization methods.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 83e98dcf6a206a05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Analyses for Hierarchical Federated Learning: Topology Selection under Data Heterogeneity
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ojdYVjLX7S](https://openreview.net/forum?id=ojdYVjLX7S)  
 **Area**: Federated Learning / Distributed Optimization Theory  
-**Keywords**: Hierarchical Federated Learning, convergence analysis, topology selection, data heterogeneity, ring aggregation
+**Keywords**: Hierarchical Federated Learning, convergence analysis, topology selection, data heterogeneity, ring aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/](https://en.papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/)  
 
 ## TL;DR
 This paper establishes the **first unified non-convex convergence framework** for four two-tier topologies of Hierarchical Federated Learning (HFL) (Star-Star / Star-Ring / Ring-Star / Ring-Ring). By utilizing a common set of assumptions and an "effective learning rate," it compares their convergence bounds in a single table, derives three actionable topology selection principles, and validates them on CIFAR-10, CINIC-10, Fashion-MNIST, and SST-2.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11fc8292b28f00e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inferring Compositional 4D Scenes without Ever Seeing One
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gokmen_Inferring_Compositional_4D_Scenes_without_Ever_Seeing_One_CVPR_2026_paper.html)  
 **Code**: https://github.com/insait-institute/COM4D  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Scene Reconstruction, Compositional Generation, Diffusion Transformer, Attention Mixing, Monocular Video
+**Keywords**: 4D Scene Reconstruction, Compositional Generation, Diffusion Transformer, Attention Mixing, Monocular Video  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/](https://en.papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/)  
 
 ## TL;DR
 COM4D reconstructs complete, persistent 4D scenes comprising "multiple static objects + multiple dynamic objects" from a single monocular video. The key lies in decoupling spatial compositional reasoning and single-object temporal dynamics into two distinct attention mechanisms learned from two types of readily available data, then combining them via **Attention Mixing** during inference—all without ever being exposed to 4D compositional training samples.

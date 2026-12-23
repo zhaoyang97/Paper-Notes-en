@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 274783da719d9139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # PATRA: Pattern-Aware Alignment and Balanced Reasoning for Time Series Question Answering
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.23161](https://arxiv.org/abs/2602.23161)  
 **Code**: [github.com/decisionintelligence/PATRA](https://github.com/decisionintelligence/PATRA)  
 **Area**: Time Series / Multimodal / Reinforcement Learning  
-**Keywords**: Time Series Question Answering, Pattern-Aware Alignment, GRPO, Balanced Rewards, Cross-Modal Reasoning
+**Keywords**: Time Series Question Answering, Pattern-Aware Alignment, GRPO, Balanced Rewards, Cross-Modal Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/](https://en.papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/)  
 
 ## TL;DR
 For Time Series Question Answering (TSQA), PATRA explicitly decomposes sequences into full / trend / season patterns at the representation level and performs deep cross-modal alignment via three sets of learnable alignment tokens. At the training stage, it utilizes a two-phase RL approach (SFT + GRPO), mapping rewards from discriminative and generative tasks into a unified $[0,2]$ range to resolve difficulty imbalance, outperforming text-only LLMs and multimodal TS-LLMs like ChatTS across four categories of TSQA tasks.

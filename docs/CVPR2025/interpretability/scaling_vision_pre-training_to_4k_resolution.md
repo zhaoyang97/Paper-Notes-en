@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bea0e56c8a1fdd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/scaling_vision_pre-training_to_4k_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/scaling_vision_pre-training_to_4k_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Vision Pre-Training to 4K Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19903](https://arxiv.org/abs/2503.19903)  
 **Code**: [https://nvlabs.github.io/PS3](https://nvlabs.github.io/PS3)  
 **Area**: Interpretability  
-**Keywords**: High-Resolution Pre-Training, Vision Encoder, Adaptive Patch Selection, Contrastive Learning, Multimodal Large Language Models
+**Keywords**: High-Resolution Pre-Training, Vision Encoder, Adaptive Patch Selection, Contrastive Learning, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/scaling_vision_pre-training_to_4k_resolution/](https://en.papernotes.org/CVPR2025/interpretability/scaling_vision_pre-training_to_4k_resolution/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ded1877c69f0c12a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMAGA: Secondary Motion-Aware 3D Clothed Gaussian Avatars from Monocular Videos
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2A3Q2EtGTF](https://openreview.net/forum?id=2A3Q2EtGTF)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, Animatable Human, Secondary Motion, Loose Clothing, Autoregressive Deformation
+**Keywords**: 3D Gaussian Splatting, Animatable Human, Secondary Motion, Loose Clothing, Autoregressive Deformation  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/](https://en.papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/)  
 
 ## TL;DR
 Addressing the difficulty of 3DGS human avatars reconstructed from monocular videos to represent the flowing secondary motion of loose clothing (e.g., skirts), this paper proposes a two-stage framework: it first uses template-free personalized Gaussian initialization to align with clothed silhouettes, followed by a GNN deformer that structures Gaussians into a graph and autoregressively predicts second-order dynamics (mass-spring-damper). This generates realistic and temporally coherent clothing dynamics under single-view constraints.

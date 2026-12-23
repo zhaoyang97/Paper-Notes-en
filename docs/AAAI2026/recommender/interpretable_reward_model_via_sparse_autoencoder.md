@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab1beb27676fb93a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/interpretable_reward_model_via_sparse_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/interpretable_reward_model_via_sparse_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Reward Model via Sparse Autoencoder
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.08746](https://arxiv.org/abs/2508.08746)  
 **Code**: [https://github.com/schrieffer-z/sarm](https://github.com/schrieffer-z/sarm)  
 **Area**: Recommender Systems / LLM Alignment
-**Keywords**: Reward Model, Sparse Autoencoder, Interpretability, RLHF, Preference Steering
+**Keywords**: Reward Model, Sparse Autoencoder, Interpretability, RLHF, Preference Steering  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/interpretable_reward_model_via_sparse_autoencoder/](https://en.papernotes.org/AAAI2026/recommender/interpretable_reward_model_via_sparse_autoencoder/)  
 
 ## TL;DR
 

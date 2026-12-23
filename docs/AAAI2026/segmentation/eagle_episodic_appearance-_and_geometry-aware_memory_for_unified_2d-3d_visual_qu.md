@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b3ca5fb44cafdcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAGLE: Episodic Appearance- and Geometry-Aware Memory for Unified 2D-3D Visual Query Localization
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08007](https://arxiv.org/abs/2511.08007)  
 **Code**: N/A  
 **Area**: Segmentation
-**Keywords**: Egocentric vision, visual query localization, episodic memory, meta-learning segmentation, unified 2D-3D
+**Keywords**: Egocentric vision, visual query localization, episodic memory, meta-learning segmentation, unified 2D-3D  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/](https://en.papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/)  
 
 ## TL;DR
 

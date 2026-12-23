@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: df235356b83c9a01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/monarchattention_zero-shot_conversion_to_fast_hardware-aware_structured_attentio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/monarchattention_zero-shot_conversion_to_fast_hardware-aware_structured_attentio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonarchAttention: Zero-Shot Conversion to Fast, Hardware-Aware Structured Attention
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18698](https://arxiv.org/abs/2505.18698)  
 **Code**: [GitHub](https://github.com/cjyaras/monarch-attention)  
 **Area**: LLM/NLP
-**Keywords**: efficient attention, Monarch matrices, sub-quadratic attention, structured matrices, hardware-aware, zero-shot conversion
+**Keywords**: efficient attention, Monarch matrices, sub-quadratic attention, structured matrices, hardware-aware, zero-shot conversion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/monarchattention_zero-shot_conversion_to_fast_hardware-aware_structured_attentio/](https://en.papernotes.org/NeurIPS2025/llm_nlp/monarchattention_zero-shot_conversion_to_fast_hardware-aware_structured_attentio/)  
 
 ## TL;DR
 

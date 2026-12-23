@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b919f13b4e67398c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/iclshield_exploring_and_mitigating_in-context_learning_backdoor_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/iclshield_exploring_and_mitigating_in-context_learning_backdoor_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICLShield: Exploring and Mitigating In-Context Learning Backdoor Attacks
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.01321](https://arxiv.org/abs/2507.01321)  
 **Code**: None  
 **Area**: AI Safety  
-**Keywords**: backdoor attack, in-context learning, LLM security, latent concept, defense mechanism
+**Keywords**: backdoor attack, in-context learning, LLM security, latent concept, defense mechanism  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/iclshield_exploring_and_mitigating_in-context_learning_backdoor_attacks/](https://en.papernotes.org/ICML2025/llm_safety/iclshield_exploring_and_mitigating_in-context_learning_backdoor_attacks/)  
 
 ## TL;DR
 

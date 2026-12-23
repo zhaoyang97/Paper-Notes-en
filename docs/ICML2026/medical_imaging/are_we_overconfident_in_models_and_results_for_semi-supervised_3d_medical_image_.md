@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 97abe671359f051f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are We Overconfident in Models and Results for Semi-Supervised 3D Medical Image Segmentation?
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 97abe671359f051f
 **Code**: https://github.com/DirkLiii/TCSeg  
 **Area**: Medical Imaging / Semi-Supervised 3D Segmentation  
 **Keywords**: Semi-supervised learning, 3D medical image segmentation, pseudo-label calibration, uncertainty estimation, multi-run evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/](https://en.papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/)  
 
 ## TL;DR
 This paper highlights two types of overconfidence in semi-supervised 3D medical image segmentation: model overconfidence in pseudo-labels and overly optimistic evaluation protocols. It proposes TCSeg, which utilizes confidence-uncertainty dual-axis reliability and tri-space calibration (probability, feature, and image spaces) to suppress confirmation bias. It also advocates for a rigorous evaluation protocol involving multiple random seeds and the Simultaneous reporting of both best and last checkpoints.

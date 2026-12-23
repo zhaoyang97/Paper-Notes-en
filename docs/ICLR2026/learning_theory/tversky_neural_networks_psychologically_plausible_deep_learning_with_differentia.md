@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dd56df4564e13759
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tversky Neural Networks: Psychologically Plausible Deep Learning with Differentiable Tversky Similarity
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: dd56df4564e13759
 **Code**: https://github.com/mdoumbouya/tversky-networks-iclr2026  
 **Area**: Learning Theory / Interpretable Neural Networks  
 **Keywords**: Tversky Similarity, Psychological Similarity, Prototype Learning, Interpretable Neural Networks, Language Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/](https://en.papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/)  
 
 ## TL;DR
 This paper reformulates Tversky's "common features + distinctive features" psychological similarity theory into a neural network layer trainable via gradient descent. By replacing linear projections with Tversky Projections, it demonstrates stronger expressivity, parameter efficiency, and improved interpretability across GPT-2 language modeling and ResNet-50 image classification.

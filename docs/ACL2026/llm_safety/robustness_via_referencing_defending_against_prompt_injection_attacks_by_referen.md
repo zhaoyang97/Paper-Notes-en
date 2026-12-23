@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97ebf8a6cb55f734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/robustness_via_referencing_defending_against_prompt_injection_attacks_by_referen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/robustness_via_referencing_defending_against_prompt_injection_attacks_by_referen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustness via Referencing: Defending against Prompt Injection Attacks by Referencing the Executed Instruction
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2504.20472](https://arxiv.org/abs/2504.20472)  
 **Code**: [https://github.com/LukeChen-go/robust-via-ref](https://github.com/LukeChen-go/robust-via-ref)  
 **Area**: Audio and Speech  
-**Keywords**: Prompt Injection Attacks, Instruction Referencing, Defense Methods, Black-box Defense, LLM Security
+**Keywords**: Prompt Injection Attacks, Instruction Referencing, Defense Methods, Black-box Defense, LLM Security  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/robustness_via_referencing_defending_against_prompt_injection_attacks_by_referen/](https://en.papernotes.org/ACL2026/llm_safety/robustness_via_referencing_defending_against_prompt_injection_attacks_by_referen/)  
 
 ## TL;DR
 

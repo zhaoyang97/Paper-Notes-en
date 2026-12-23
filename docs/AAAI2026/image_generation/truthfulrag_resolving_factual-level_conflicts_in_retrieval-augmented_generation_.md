@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9183bcd7dbfae352
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TruthfulRAG: Resolving Factual-level Conflicts in Retrieval-Augmented Generation with Knowledge Graphs
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10375](https://arxiv.org/abs/2511.10375)  
 **Code**: None  
 **Area**: image_generation (actually NLP/RAG)
-**Keywords**: knowledge conflict, retrieval-augmented generation, knowledge graph, factual-level reasoning, entropy filtering
+**Keywords**: knowledge conflict, retrieval-augmented generation, knowledge graph, factual-level reasoning, entropy filtering  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/](https://en.papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/)  
 
 ## TL;DR
 

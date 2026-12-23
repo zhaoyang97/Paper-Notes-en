@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0de110c92fdba8b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/) for clean math rendering, diagrams, and cross-venue search.
+
 # CellAgent: LLM-Driven Multi-Agent Framework for Natural Language-Based Single-Cell Analysis
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 0de110c92fdba8b8
 **Code**: TBD  
 **Area**: LLM Agent  
 **Keywords**: Multi-Agent, scRNA-seq, Spatial Transcriptomics, Self-Reflective Optimization, Tool Calling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/](https://en.papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/)  
 
 ## TL;DR
 CellAgent utilizes a three-tier agent architecture (Planner-Executor-Evaluator) combined with an expert toolbox (sc-Omni) and a self-reflective optimization mechanism. It enables researchers to perform end-to-end single-cell RNA sequencing and spatial transcriptomics analysis using only natural language, achieving quality comparable to or exceeding that of human experts across multiple downstream tasks.

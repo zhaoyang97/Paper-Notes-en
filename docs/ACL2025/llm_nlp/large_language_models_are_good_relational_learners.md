@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53e5828fb1ea33a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models are Good Relational Learners
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05725](https://arxiv.org/abs/2506.05725)  
 **Code**: [GitHub](https://github.com/smiles724/Rel-LLM)  
 **Area**: Relational Data Learning / LLM & Structured Data  
-**Keywords**: Relational Deep Learning, Graph Neural Networks, RAG, Graph Prompt Tuning, Relational Databases
+**Keywords**: Relational Deep Learning, Graph Neural Networks, RAG, Graph Prompt Tuning, Relational Databases  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/](https://en.papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/)  
 
 ## TL;DR
 

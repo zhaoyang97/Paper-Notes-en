@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bc6a6054ff68074
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Stochastic Differential Equations on Compact State Spaces: Theory, Methods and Applications
 
 **Conference**: ICML 2025  
 **arXiv**: [2508.17090](https://arxiv.org/abs/2508.17090)  
 **Code**: None  
 **Area**: Dynamical Systems / Neural SDEs  
-**Keywords**: Neural SDEs, Compact State Spaces, Stochastic Viability Theory, Inductive Bias, Polytopes
+**Keywords**: Neural SDEs, Compact State Spaces, Stochastic Viability Theory, Inductive Bias, Polytopes  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/](https://en.papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/)  
 
 ## TL;DR
 This paper proposes a Neural SDE parameterization method (WSP) based on stochastic viability theory, ensuring that SDE trajectories are provably constrained within compact polytopic spaces with continuous dynamics and a strong inductive bias, overcoming the limitations of chain-rule methods and reflected SDEs.

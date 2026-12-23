@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 170df8be1d6d8534
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/troll_trust_regions_improve_reinforcement_learning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/troll_trust_regions_improve_reinforcement_learning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TROLL: Trust Regions improve Reinforcement Learning for Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03817](https://arxiv.org/abs/2510.03817)  
 **Code**: None  
 **Area**: Reinforcement Learning / LLM Fine-tuning  
-**Keywords**: Trust Region, PPO, Policy Clipping, KL Constraint, LLM Reinforcement Learning, Token-level Optimization
+**Keywords**: Trust Region, PPO, Policy Clipping, KL Constraint, LLM Reinforcement Learning, Token-level Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/troll_trust_regions_improve_reinforcement_learning_for_large_language_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/troll_trust_regions_improve_reinforcement_learning_for_large_language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47859c0362e770dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIRD: View-Invariant Representation through Dual-Axis Transformation for Cross-View Pose Estimation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12918](https://arxiv.org/abs/2603.12918)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving  
-**Keywords**: cross-view pose estimation, geo-localization, view-invariant representation, polar transformation, positional attention
+**Keywords**: cross-view pose estimation, geo-localization, view-invariant representation, polar transformation, positional attention  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/](https://en.papernotes.org/CVPR2025/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/)  
 
 ## TL;DR
 VIRD constructs view-invariant representations through a dual-axis transformation (polar transformation + context-enhanced positional attention) to achieve omnidirectional cross-view pose estimation without orientation priors, reducing position and orientation errors on KITTI by 50.7% and 76.5%, respectively.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5437690f7e047a33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/debiased_dual-invariant_defense_for_adversarially_robust_person_re-identificatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/debiased_dual-invariant_defense_for_adversarially_robust_person_re-identificatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debiased Dual-Invariant Defense for Adversarially Robust Person Re-Identification
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.09933](https://arxiv.org/abs/2511.09933)  
 **Code**: [Available](https://github.com/zchuanqi/DDDefense-ReID)  
 **Area**: Autonomous Driving / Person Re-Identification  
-**Keywords**: Adversarial Defense, Person Re-Identification, Meta-Learning, Data Balancing, Metric Learning
+**Keywords**: Adversarial Defense, Person Re-Identification, Meta-Learning, Data Balancing, Metric Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/debiased_dual-invariant_defense_for_adversarially_robust_person_re-identificatio/](https://en.papernotes.org/AAAI2026/autonomous_driving/debiased_dual-invariant_defense_for_adversarially_robust_person_re-identificatio/)  
 
 ## TL;DR
 

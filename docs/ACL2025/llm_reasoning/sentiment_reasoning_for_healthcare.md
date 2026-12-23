@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05b213623b56bb9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/sentiment_reasoning_for_healthcare/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/sentiment_reasoning_for_healthcare/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sentiment Reasoning for Healthcare
 
 **Conference**: ACL2025  
 **arXiv**: [2407.21054](https://arxiv.org/abs/2407.21054)  
 **Code**: [leduckhai/Sentiment-Reasoning](https://github.com/leduckhai/Sentiment-Reasoning)  
 **Area**: Reasoning  
-**Keywords**: Sentiment Reasoning, Healthcare Conversations, Multimodal Sentiment Analysis, Rationale Generation, Explainable AI
+**Keywords**: Sentiment Reasoning, Healthcare Conversations, Multimodal Sentiment Analysis, Rationale Generation, Explainable AI  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/sentiment_reasoning_for_healthcare/](https://en.papernotes.org/ACL2025/llm_reasoning/sentiment_reasoning_for_healthcare/)  
 
 ## TL;DR
 This work introduces a new task termed "Sentiment Reasoning," which requires models to generate explanatory rationales while predicting sentiment labels for healthcare conversations. A multimodal sentiment analysis dataset comprising 30K samples across five languages is constructed. Rationale-augmented training improves classification accuracy and macro-F1 by approximately 2%.

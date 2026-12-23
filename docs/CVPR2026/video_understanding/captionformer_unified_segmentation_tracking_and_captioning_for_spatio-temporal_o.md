@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eee69cc6042c6a89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaptionFormer: Unified Segmentation, Tracking, and Captioning for Spatio-Temporal Objects
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: eee69cc6042c6a89
 **Code**: https://www.gabriel.fiastre.fr/captionformer/  
 **Area**: Video Understanding  
 **Keywords**: Dense Video Object Captioning, Video Instance Segmentation, Multi-Object Tracking, VLM Synthetic Data, End-to-End  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/](https://en.papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/)  
 
 ## TL;DR
 To address the lack of object-level annotation data in Dense Video Object Captioning (DVOC), this paper employs a VLM (Gemini 2.0 Flash) to automatically generate object-level captions for videos with drawn bounding boxes. By augmenting LVIS/LV-VIS into the first DVOC training sets (LVISCap / LV-VISCap) containing (mask, box, category, caption) quadruplets, the authors train CaptionFormer—the first end-to-end model to jointly segment, detect, track, and caption every object trajectory—achieving new SOTA results on VidSTG, VLN, and BenSMOT benchmarks.

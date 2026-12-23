@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 07da57420f89143d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Condition Conformal Selection
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 07da57420f89143d
 **Code**: [https://github.com/hqy-new/mccs-iclr26](https://github.com/hqy-new/mccs-iclr26)  
 **Area**: Learning Theory / Conformal Prediction / Multiple Hypothesis Testing  
 **Keywords**: Conformal Selection, FDR Control, Conformal p-value, Benjamini–Hochberg, Multi-Condition Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/](https://en.papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/)  
 
 ## TL;DR
 The authors generalize conformal selection, which originally handled only single-threshold conditions `y > c`, to multi-condition scenarios such as "conjunctions $c_1 < y < c_2$" and "disjunctions $y < c_1 \text{ or } y > c_2$". By designing **region-monotone** non-conformity scores and a **global BH procedure**, they achieve strict FDR control under finite samples.

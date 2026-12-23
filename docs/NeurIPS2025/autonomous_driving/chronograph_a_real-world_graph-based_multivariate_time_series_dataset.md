@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 24c2060e0a35da6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/chronograph_a_real-world_graph-based_multivariate_time_series_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/chronograph_a_real-world_graph-based_multivariate_time_series_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChronoGraph: A Real-World Graph-Based Multivariate Time Series Dataset
 
 **Conference**: NEURIPS2025  
@@ -22,6 +25,7 @@ content_hash: 24c2060e0a35da6e
 **Code**: [https://github.com/bit-ml/ChronoGraph](https://github.com/bit-ml/ChronoGraph)  
 **Area**: Autonomous Driving  
 **Keywords**: microservice telemetry, graph time series, anomaly detection, real-world dataset, service dependency graph  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/chronograph_a_real-world_graph-based_multivariate_time_series_dataset/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/chronograph_a_real-world_graph-based_multivariate_time_series_dataset/)  
 
 ## TL;DR
 This paper presents ChronoGraph — the first real-world microservice dataset that simultaneously provides multivariate time series, explicit service dependency graphs, and event-level anomaly labels (6 months / ~700 services / 5-dimensional metrics / 8005 timesteps). Benchmark results reveal substantial room for improvement in long-horizon forecasting and topology-aware modeling among existing methods.

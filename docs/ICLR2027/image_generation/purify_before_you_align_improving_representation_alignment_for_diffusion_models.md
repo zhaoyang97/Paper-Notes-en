@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: b996b472dcea37bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Purify Before You Align: Improving Representation Alignment for Diffusion Models
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: b996b472dcea37bc
 **OpenReview**: [https://openreview.net/forum?id=xOhoguIa2K](https://openreview.net/forum?id=xOhoguIa2K)  
 **Code**: [https://github.com/yingheng-wang/LAP](https://github.com/yingheng-wang/LAP)  
 **Area**: Image Generation  
-**Keywords**: diffusion models, representation alignment, local appearance purification, variational information bound, constant-readout diagnostic
+**Keywords**: diffusion models, representation alignment, local appearance purification, variational information bound, constant-readout diagnostic  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/](https://en.papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/)  
 
 ## TL;DR
 This paper introduces Local Appearance Purification (LAP), which removes locally predictable content from frozen teacher features and aligns diffusion hidden states only to the residual, reducing MAE-based SiT-B/2 FID on ImageNet-256 from 53.1 to 42.3 while providing a closed-form constant-readout score $C_0$ that predicts purification gains before diffusion training.

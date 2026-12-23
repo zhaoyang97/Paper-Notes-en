@@ -9,12 +9,16 @@ date: 2026-05-08
 content_hash: 71447919936d1443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemoryTalker: Personalized Speech-Driven 3D Facial Animation via Audio-Guided Stylization
 
 - **Conference**: ICCV 2025
 - **arXiv**: [2507.20562](https://arxiv.org/abs/2507.20562)
 - **Area**: 3D Vision
 - **Keywords**: Speech-Driven 3D Facial Animation, Memory Network, Speaking Style, Personalization, Key-Value Memory
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/](https://en.papernotes.org/ICCV2025/human_understanding/memorytalker_personalized_speech-driven_3d_facial_animation_via_audio-guided_sty/)
 
 ## TL;DR
 

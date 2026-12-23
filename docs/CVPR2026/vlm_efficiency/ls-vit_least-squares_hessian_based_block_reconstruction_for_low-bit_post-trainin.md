@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea4ef25c59100bed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # LS-ViT: Least-Squares Hessian Based Block Reconstruction for Low-Bit Post-Training Quantization of Vision Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hwang_LS-ViT_Least-Squares_Hessian_Based_Block_Reconstruction_for_Low-Bit_Post-Training_Quantization_CVPR_2026_paper.html)  
 **Code**: https://github.com/hhh7748/LS-ViT  
 **Area**: Model Compression / Quantization  
-**Keywords**: Post-Training Quantization, Vision Transformer, Block Reconstruction, Hessian Approximation, Least-Squares
+**Keywords**: Post-Training Quantization, Vision Transformer, Block Reconstruction, Hessian Approximation, Least-Squares  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/](https://en.papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/)  
 
 ## TL;DR
 LS-ViT reformulates the estimation of the "representative Hessian" in ViT block reconstruction as a least-squares problem—fitting a shared Hessian using $(g, \Delta z)$ pairs across the entire calibration set. This explicitly recovers the covariance terms lost by previous methods due to the "sample independence assumption," achieving new SOTA in ultra-low bits like W2/A3 and W2/A4. Each block requires only one backpropagation, making training 1.8–2.7x faster than FIMA-Q.

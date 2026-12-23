@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2708775642f99320
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Can Bring Your Memory Back: A Novel Multi-Modal Guided Attack against Image Generation Model Unlearning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2708775642f99320
 **Code**: [GitHub](https://github.com/ryliu68/RECALL)  
 **Area**: Diffusion Models / Unlearning / Security  
 **Keywords**: Machine unlearning attack, multi-modal adversarial, image prompt, diffusion model safety, robustness auditing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/](https://en.papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/)  
 
 ## TL;DR
 

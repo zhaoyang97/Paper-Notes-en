@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41847f3577f6e5cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Through-The-Mask: Mask-based Motion Trajectories for Image-to-Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.03059](https://arxiv.org/abs/2501.03059)  
 **Code**: [https://guyyariv.github.io/TTM/](https://guyyariv.github.io/TTM/)  
 **Area**: Video Generation  
-**Keywords**: Image-to-Video Generation, Motion Trajectories, Semantic Segmentation Mask, Compositional Generation, Multi-Object Scenarios
+**Keywords**: Image-to-Video Generation, Motion Trajectories, Semantic Segmentation Mask, Compositional Generation, Multi-Object Scenarios  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/](https://en.papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/)  
 
 ## TL;DR
 This paper proposes Through-The-Mask (TTM), a two-stage compositional I2V framework. By utilizing mask-based motion trajectories as an intermediate representation, it decomposes the image-to-video generation process into "motion generation" and "video generation" stages, achieving SOTA performance in complex multi-object motion scenarios.

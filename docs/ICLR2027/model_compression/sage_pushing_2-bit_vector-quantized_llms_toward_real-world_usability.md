@@ -15,6 +15,9 @@ content_hash: b20307ed7bbe4600
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=K6mOMIOghl](https://openreview.net/forum?id=K6mOMIOghl)  
 **Code**: [https://github.com/Zincwolf/sage](https://github.com/Zincwolf/sage)  
 **Area**: Model Compression  
-**Keywords**: 2-bit quantization, vector quantization, post-training quantization, channel grouping, adaptive bit allocation, CUDA kernel
+**Keywords**: 2-bit quantization, vector quantization, post-training quantization, channel grouping, adaptive bit allocation, CUDA kernel  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/](https://en.papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/)  
 
 ## TL;DR
 SAGE introduces Energy-Stratified Grouping (ESG) and per-matrix Adaptive Bit Split (ABS) on top of sign-separated spherical vector quantization, paired with fused CUDA kernels, achieving state-of-the-art 2-bit generative accuracy across five LLMs and six real-world benchmarks (retaining 95.3% of BF16 average score on Qwen3-30B-A3B) alongside up to 2.55x non-streaming end-to-end speedup over FP16 on an RTX 4090.

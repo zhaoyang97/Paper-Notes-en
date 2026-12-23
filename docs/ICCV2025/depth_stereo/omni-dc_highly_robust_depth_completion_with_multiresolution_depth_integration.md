@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f32d47c2dd059ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/omni-dc_highly_robust_depth_completion_with_multiresolution_depth_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/omni-dc_highly_robust_depth_completion_with_multiresolution_depth_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-DC: Highly Robust Depth Completion with Multiresolution Depth Integration
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.19278](https://arxiv.org/abs/2411.19278)  
 **Code**: [GitHub](https://github.com/princeton-vl/OMNI-DC)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: depth completion, multiresolution depth integration, zero-shot generalization, Laplacian loss, scale normalization
+**Keywords**: depth completion, multiresolution depth integration, zero-shot generalization, Laplacian loss, scale normalization  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/omni-dc_highly_robust_depth_completion_with_multiresolution_depth_integration/](https://en.papernotes.org/ICCV2025/depth_stereo/omni-dc_highly_robust_depth_completion_with_multiresolution_depth_integration/)  
 
 ## TL;DR
 

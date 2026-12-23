@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a510e3a362790e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/towards_effective_stealthy_and_persistent_backdoor_attacks_targeting_graph_found/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/towards_effective_stealthy_and_persistent_backdoor_attacks_targeting_graph_found/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Effective, Stealthy, and Persistent Backdoor Attacks Targeting Graph Foundation Models
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.17982](https://arxiv.org/abs/2511.17982)  
 **Code**: [RingBDStack/GFM-BA](https://github.com/RingBDStack/GFM-BA)  
 **Area**: Safety  
-**Keywords**: backdoor attack, graph foundation model, GNN security, trigger generation, adversarial ML
+**Keywords**: backdoor attack, graph foundation model, GNN security, trigger generation, adversarial ML  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/towards_effective_stealthy_and_persistent_backdoor_attacks_targeting_graph_found/](https://en.papernotes.org/AAAI2026/llm_safety/towards_effective_stealthy_and_persistent_backdoor_attacks_targeting_graph_found/)  
 
 ## TL;DR
 Proposes GFM-BA, the first systematic backdoor attack method targeting the pre-training phase of Graph Foundation Models (GFMs). By employing three modules—label-free trigger association, node-adaptive trigger generation, and persistent backdoor anchoring—it simultaneously addresses the three major challenges of effectiveness, stealthiness, and persistence.

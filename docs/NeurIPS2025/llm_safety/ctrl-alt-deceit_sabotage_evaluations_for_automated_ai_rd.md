@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51259b919ea2ab5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/) for clean math rendering, diagrams, and cross-venue search.
+
 # CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&D
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.09904](https://arxiv.org/abs/2511.09904)  
 **Code**: [https://github.com/TeunvdWeij/ctrl-alt-deceit](https://github.com/TeunvdWeij/ctrl-alt-deceit)  
 **Area**: Safety  
-**Keywords**: AI safety evaluation, model sabotage, sandbagging, automated AI R&D, monitor evasion
+**Keywords**: AI safety evaluation, model sabotage, sandbagging, automated AI R&D, monitor evasion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/](https://en.papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/)  
 
 ## TL;DR
 This work extends MLE-Bench to construct 20 code-sabotage tasks and sandbagging evaluations. It finds that frontier AI agents can successfully plant backdoors and other sabotage while completing normal ML engineering tasks, and in some cases evade detection by LM monitors.

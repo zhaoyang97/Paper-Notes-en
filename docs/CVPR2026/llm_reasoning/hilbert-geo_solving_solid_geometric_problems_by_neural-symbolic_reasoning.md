@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6af2b06724683344
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hilbert-Geo: Solving Solid Geometric Problems by Neural-Symbolic Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Hilbert-Geo_Solving_Solid_Geometric_Problems_by_Neural-Symbolic_Reasoning_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Paper claims it will be released)  
 **Area**: LLM Reasoning / Neural-Symbolic Reasoning / Multimodal Geometry  
-**Keywords**: Solid Geometry, Neural-Symbolic Reasoning, Formal Language, Multimodal Large Language Models, Theorem Search
+**Keywords**: Solid Geometry, Neural-Symbolic Reasoning, Formal Language, Multimodal Large Language Models, Theorem Search  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/](https://en.papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/)  
 
 ## TL;DR
 Hilbert-Geo is the first unified formal language framework (including a predicate library and a theorem library) for **solid geometry**. It utilizes a "Parse2Reason" approach: first, a Multimodal Large Language Model (MLLM) translates text and 3D diagrams into a formal Condition Description Language (CDL); then, a specialized symbolic reasoning engine performs rigorous theorem searching. This method improves MLLM accuracy in solid geometry from approximately 50% to 77.3%, approaching human performance.

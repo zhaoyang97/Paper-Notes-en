@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 430b31d08057d5ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/predict_before_you_explore_predictive_planning_with_specialized_memory_for_embod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/predict_before_you_explore_predictive_planning_with_specialized_memory_for_embod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predict Before You Explore: Predictive Planning with Specialized Memory for Embodied Question Answering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Predict_Before_You_Explore_Predictive_Planning_with_Specialized_Memory_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/yuanrr/Pred-EQA  
 **Area**: Embodied AI / Robotic Navigation  
-**Keywords**: Embodied Question Answering (EQA), Predictive Planning, Hierarchical Planning, Specialized Memory, Active Inference
+**Keywords**: Embodied Question Answering (EQA), Predictive Planning, Hierarchical Planning, Specialized Memory, Active Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/predict_before_you_explore_predictive_planning_with_specialized_memory_for_embod/](https://en.papernotes.org/CVPR2026/robotics/predict_before_you_explore_predictive_planning_with_specialized_memory_for_embod/)  
 
 ## TL;DR
 Pred-EQA transforms Embodied Question Answering (EQA) from a "look-and-move" reactive exploration into a "predict-then-explore" loop of prediction and correction. A high-level planner predicts where evidence might be hidden to generate exploration branches with long-term intent; a low-level executor actively reduces uncertainty within these branches and prunes them upon prediction failure. Coupled with a dual-memory system that separates "stable structural priors" from "question-relevant visual evidence," the method achieves SOTA performance in both answer accuracy and exploration efficiency on A-EQA and Express-Bench.

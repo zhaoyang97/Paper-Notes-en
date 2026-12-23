@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a852bbfcf446b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling LLM Agent into Small Models with Retrieval and Code Tools
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.17612](https://arxiv.org/abs/2505.17612)  
 **Code**: [https://github.com/Nardien/agent-distillation](https://github.com/Nardien/agent-distillation)  
 **Area**: LLM Agent / Knowledge Distillation
-**Keywords**: agent distillation, first-thought prefix, self-consistent action generation, small language model, CodeAct
+**Keywords**: agent distillation, first-thought prefix, self-consistent action generation, small language model, CodeAct  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/](https://en.papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/)  
 
 ## TL;DR
 This paper proposes an Agent Distillation framework that distills the complete reason-act-observe interactive behaviors of LLM agents (rather than static CoT) into small models ranging from 0.5B to 7B parameters. Combined with a first-thought prefix to improve teacher trajectory quality and self-consistent action generation to enhance inference robustness, the framework enables small models to achieve performance comparable to CoT-distilled models 2–4× their size.

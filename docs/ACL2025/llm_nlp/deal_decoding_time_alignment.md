@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c19fb2d0542b5ab1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeAL: Decoding-time Alignment for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.06147](https://arxiv.org/abs/2402.06147)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: decoding-time alignment, reward model, A* search, harmlessness-helpfulness, jailbreak defense
+**Keywords**: decoding-time alignment, reward model, A* search, harmlessness-helpfulness, jailbreak defense  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/](https://en.papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/)  
 
 ## TL;DR
 DeAL reformulates the LLM alignment problem as a heuristic search problem during decoding. It utilizes customizable reward functions (including programmatic constraints and parameterized reward models) to guide token selection during the inference phase, achieving flexible multi-objective alignment that can complement and stack with RLHF.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e3df0ed1cbed051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/ifcsr_inference-free_fidelity-realism_control_for_one-step_diffusion-based_real-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/ifcsr_inference-free_fidelity-realism_control_for_one-step_diffusion-based_real-/) for clean math rendering, diagrams, and cross-venue search.
+
 # IFCSR: Inference-Free Fidelity-Realism Control for One-Step Diffusion-based Real-World Image Super-Resolution
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8e3df0ed1cbed051
 **Code**: None (Not provided in the original text)  
 **Area**: Image Restoration / Real-world Image Super-Resolution / Diffusion Models  
 **Keywords**: Real-world SR, One-step Diffusion, Fidelity-Realism Control, Inference-free Control, Image-space Interpolation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/ifcsr_inference-free_fidelity-realism_control_for_one-step_diffusion-based_real-/](https://en.papernotes.org/CVPR2026/image_restoration/ifcsr_inference-free_fidelity-realism_control_for_one-step_diffusion-based_real-/)  
 
 ## TL;DR
 IFCSR shifts "fidelity vs. realism" adjustment from the **latent space** of diffusion models to the **image space**. By generating a high-fidelity image and a highly realistic image using two specialized networks, users can linearly blend the two in the image space with a single parameter $\gamma$. This allows for arbitrary sliding across the fidelity-realism spectrum **without any additional network inference**.

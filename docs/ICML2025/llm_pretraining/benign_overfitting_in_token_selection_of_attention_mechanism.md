@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e754474252ee6dfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/benign_overfitting_in_token_selection_of_attention_mechanism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/benign_overfitting_in_token_selection_of_attention_mechanism/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benign Overfitting in Token Selection of Attention Mechanism
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.17625](https://arxiv.org/abs/2409.17625)  
 **Code**: Yes (GitHub, experimental code)  
 **Area**: LLM Pre-training  
-**Keywords**: benign overfitting, attention mechanism, token selection, generalization theory, softmax
+**Keywords**: benign overfitting, attention mechanism, token selection, generalization theory, softmax  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/benign_overfitting_in_token_selection_of_attention_mechanism/](https://en.papernotes.org/ICML2025/llm_pretraining/benign_overfitting_in_token_selection_of_attention_mechanism/)  
 
 ## TL;DR
 This paper theoretically proves for the first time the phenomenon of benign overfitting in the token selection of the attention mechanism. It demonstrates that a single-layer attention network trained via gradient descent can perfectly fit noisy training labels while still generalizing, provided a balance is maintained between signal learning and noise memorization.

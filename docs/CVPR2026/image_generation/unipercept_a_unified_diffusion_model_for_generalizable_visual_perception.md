@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc81021713bc3ca2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPercept: A Unified Diffusion Model for Generalizable Visual Perception
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_UniPercept_A_Unified_Diffusion_Model_for_Generalizable_Visual_Perception_CVPR_2026_paper.html)  
 **Code**: Project Page https://VIPL-GENUN.github.io/Project-UniPercept (Code to be confirmed)  
 **Area**: Diffusion Models / Visual Perception  
-**Keywords**: Diffusion Models, Visual Perception, Foundation-Adapter, Parameter-Efficient Fine-Tuning, Rectified Flow
+**Keywords**: Diffusion Models, Visual Perception, Foundation-Adapter, Parameter-Efficient Fine-Tuning, Rectified Flow  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/](https://en.papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/)  
 
 ## TL;DR
 UniPercept transforms a DiT diffusion model into a universal visual perception framework using a "shared foundation + lightweight adapters." The foundation learns general perception priors through joint training on 7 tasks (depth, normals, albedo, segmentation, etc.). New tasks can be efficiently adapted by training a small adapter (<1% parameters) with only 1,000 samples. Across 14 tasks, it mostly outperforms unified generative models and approaches the performance of task-specific models.

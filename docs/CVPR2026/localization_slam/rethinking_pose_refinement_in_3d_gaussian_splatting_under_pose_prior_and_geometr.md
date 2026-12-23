@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cd0b2a934799d47b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/rethinking_pose_refinement_in_3d_gaussian_splatting_under_pose_prior_and_geometr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/rethinking_pose_refinement_in_3d_gaussian_splatting_under_pose_prior_and_geometr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Pose Refinement in 3D Gaussian Splatting under Pose Prior and Geometric Uncertainty
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.16538](https://arxiv.org/abs/2603.16538)  
 **Code**: [Project Page](https://arxiv.org/abs/2603.16538) (Code released)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, Visual Localization, Pose Refinement, Monte Carlo Sampling, Fisher Information, Uncertainty Modeling
+**Keywords**: 3D Gaussian Splatting, Visual Localization, Pose Refinement, Monte Carlo Sampling, Fisher Information, Uncertainty Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/rethinking_pose_refinement_in_3d_gaussian_splatting_under_pose_prior_and_geometr/](https://en.papernotes.org/CVPR2026/localization_slam/rethinking_pose_refinement_in_3d_gaussian_splatting_under_pose_prior_and_geometr/)  
 
 ## TL;DR
 

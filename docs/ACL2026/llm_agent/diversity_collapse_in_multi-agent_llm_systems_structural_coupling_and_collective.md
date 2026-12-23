@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f81d4888d7540076
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/diversity_collapse_in_multi-agent_llm_systems_structural_coupling_and_collective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/diversity_collapse_in_multi-agent_llm_systems_structural_coupling_and_collective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18005](https://arxiv.org/abs/2604.18005)  
 **Code**: [https://github.com/Xtra-Computing/MAS_Diversity](https://github.com/Xtra-Computing/MAS_Diversity)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, diversity collapse, structural coupling, idea generation, collaboration topology
+**Keywords**: Multi-agent systems, diversity collapse, structural coupling, idea generation, collaboration topology  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/diversity_collapse_in_multi-agent_llm_systems_structural_coupling_and_collective/](https://en.papernotes.org/ACL2026/llm_agent/diversity_collapse_in_multi-agent_llm_systems_structural_coupling_and_collective/)  
 
 ## TL;DR
 

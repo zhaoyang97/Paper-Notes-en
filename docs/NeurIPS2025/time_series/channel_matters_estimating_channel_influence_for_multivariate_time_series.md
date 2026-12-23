@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee345c05ddd35bb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/channel_matters_estimating_channel_influence_for_multivariate_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/channel_matters_estimating_channel_influence_for_multivariate_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # Channel Matters: Estimating Channel Influence for Multivariate Time Series
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2408.14763](https://arxiv.org/abs/2408.14763)  
 **Code**: [GitHub](https://github.com/flare200020/Chinf)  
 **Area**: Time Series / Influence Functions / Data-Centric Methods
-**Keywords**: Channel influence function, multivariate time series, anomaly detection, data pruning, TracIn
+**Keywords**: Channel influence function, multivariate time series, anomaly detection, data pruning, TracIn  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/channel_matters_estimating_channel_influence_for_multivariate_time_series/](https://en.papernotes.org/NeurIPS2025/time_series/channel_matters_estimating_channel_influence_for_multivariate_time_series/)  
 
 ## TL;DR
 This paper proposes Channel-wise Influence (ChInf)—the first influence function method capable of quantifying the effect of individual channels on model performance in multivariate time series (MTS). By decomposing TracIn from the holistic sample level to the channel level, ChInf enables two downstream applications: channel-level anomaly detection and channel pruning, achieving state-of-the-art performance on 5 anomaly detection benchmarks.

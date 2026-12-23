@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e7093454adfc79b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unrolled Decomposed Unpaired Learning for Controllable Low-Light Video Enhancement
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.12316](https://arxiv.org/abs/2408.12316)  
 **Code**: [Yes](https://github.com/lingyzhu0101/UDU.git)  
 **Area**: Image Restoration  
-**Keywords**: Low-light video enhancement, unpaired learning, deep unrolling, temporal consistency, human perceptual feedback
+**Keywords**: Low-light video enhancement, unpaired learning, deep unrolling, temporal consistency, human perceptual feedback  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/](https://en.papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/)  
 
 ## TL;DR
 

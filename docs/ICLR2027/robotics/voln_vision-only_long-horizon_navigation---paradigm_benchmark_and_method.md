@@ -14,6 +14,9 @@ content_hash: 54cd0282b4437ece
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoLN: Vision-Only Long-Horizon Navigation---Paradigm, Benchmark, and Method
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=zExAi2JK6f](https://openreview.net/forum?id=zExAi2JK6f)  
 **Paper**: [Project Page](https://admire-ljb.github.io/VoLN-UAV/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: vision-only navigation, long-horizon UAV navigation, semantic beacons, multimodal LLM, closed-loop trajectory planning
+**Keywords**: vision-only navigation, long-horizon UAV navigation, semantic beacons, multimodal LLM, closed-loop trajectory planning  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/](https://en.papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/)  
 
 ## TL;DR
 This paper introduces VoLN, a vision-only long-horizon navigation paradigm that strips away external route instructions and global localization signals, instantiates it in the 7,210-episode VoLN-UAV benchmark with active and passive semantic beacons, and provides the two-stage VoLN-MLLM baseline, which achieves 7.4%, 4.5%, and 1.8% success rates on Test-Unseen Easy, Normal, and Hard episodes.

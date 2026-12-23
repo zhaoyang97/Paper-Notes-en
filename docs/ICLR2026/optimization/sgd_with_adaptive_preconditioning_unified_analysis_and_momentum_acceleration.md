@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a3af7fa29d1984e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGD with Adaptive Preconditioning: Unified Analysis and Momentum Acceleration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XhXMzPJJ7J](https://openreview.net/forum?id=XhXMzPJJ7J)  
 **Area**: Optimization Theory / Adaptive Gradient Methods  
-**Keywords**: Adaptive Preconditioning, AdaGrad, Nesterov Momentum, Matrix Smoothness, Unified Convergence Analysis
+**Keywords**: Adaptive Preconditioning, AdaGrad, Nesterov Momentum, Matrix Smoothness, Unified Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/](https://en.papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/)  
 
 ## TL;DR
 This paper establishes a **unified convergence analysis framework** for AdaGrad-type adaptive preconditioned SGD. By constraining the preconditioning operator within an operator subspace satisfying specific structural assumptions, the authors use a **single proof** to simultaneously recover SOTA convergence rates for AdaGrad-Norm, AdaGrad, and ASGO/One-sided Shampoo, while providing the first convergence guarantee for DASGO. It further proves that diagonal preconditioning (AdaGrad, DASGO) can be combined with Nesterov momentum for **provable acceleration**, theoretically explaining for the first time why the "diagonal preconditioning + momentum" mechanism in Adam is so efficient.

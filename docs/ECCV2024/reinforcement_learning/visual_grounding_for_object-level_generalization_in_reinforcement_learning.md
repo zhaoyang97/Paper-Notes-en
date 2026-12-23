@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 206abaa5a1c8f2d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Grounding for Object-Level Generalization in Reinforcement Learning
 
 **Conference**: ECCV2024  
 **arXiv**: [2408.01942](https://arxiv.org/abs/2408.01942)  
 **Code**: [PKU-RL/COPL](https://github.com/PKU-RL/COPL)  
 **Area**: Reinforcement Learning  
-**Keywords**: visual grounding, zero-shot generalization, VLM, Minecraft, CLIP, intrinsic reward
+**Keywords**: visual grounding, zero-shot generalization, VLM, Minecraft, CLIP, intrinsic reward  
+**Web**: [https://en.papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/](https://en.papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)  
 
 ## TL;DR
 This paper leverages the visual grounding capability of a vision-language model (MineCLIP) to generate confidence maps of target objects. VLM knowledge is transferred to reinforcement learning through two pathways—reward design and task representation—enabling zero-shot generalization to unseen objects and instructions.

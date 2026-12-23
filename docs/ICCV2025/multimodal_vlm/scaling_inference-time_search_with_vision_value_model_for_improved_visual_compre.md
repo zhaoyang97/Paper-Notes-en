@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 5570d5bb26390a1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/scaling_inference-time_search_with_vision_value_model_for_improved_visual_compre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/scaling_inference-time_search_with_vision_value_model_for_improved_visual_compre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Inference-Time Search with Vision Value Model for Improved Visual Comprehension
 
 **Conference**: ICCV 2025
 **Code**: Not released  
 **Area**: Multimodal VLM
-**Keywords**: Vision-language models, inference-time search, vision value model, hallucination mitigation, self-training, temporal difference learning
+**Keywords**: Vision-language models, inference-time search, vision value model, hallucination mitigation, self-training, temporal difference learning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/scaling_inference-time_search_with_vision_value_model_for_improved_visual_compre/](https://en.papernotes.org/ICCV2025/multimodal_vlm/scaling_inference-time_search_with_vision_value_model_for_improved_visual_compre/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: f5eae3b7e642cba5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Your LLM-as-a-Recommender Agent Trustable? LLMs’ Recommendation is Easily Hacked by Biases (Preferences)
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: f5eae3b7e642cba5
 **Paper**: [https://arxiv.org/abs/2603.17417](https://arxiv.org/abs/2603.17417)  
 **Code**: [https://github.com/trl730109/LLM-as-a-Recommender](https://github.com/trl730109/LLM-as-a-Recommender)  
 **Area**: Recommender Systems  
-**Keywords**: LLM-as-a-Recommender, Bias Vulnerability, Calibrated Quality Margin, Bias Synthesis Pipeline, Robustness Evaluation
+**Keywords**: LLM-as-a-Recommender, Bias Vulnerability, Calibrated Quality Margin, Bias Synthesis Pipeline, Robustness Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/](https://en.papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/)  
 
 ## TL;DR
 This paper introduces BiasRecBench to assess the vulnerability of the LLM-as-a-Recommender paradigm, employing an $\epsilon$-Bound quality-margin calibration pipeline to demonstrate that frontier LLMs are heavily susceptible to authority, bandwagon, and instruction biases even when possessing sufficient reasoning ability to identify the ground truth.

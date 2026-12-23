@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8783951adb71095c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Solve Complex Problems via Dataset Decomposition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.20296](https://arxiv.org/abs/2602.20296)  
 **Code**: None  
 **Area**: Code Intelligence
-**Keywords**: dataset decomposition, curriculum learning, mathematical reasoning, subproblem generation, skill graph
+**Keywords**: dataset decomposition, curriculum learning, mathematical reasoning, subproblem generation, skill graph  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/](https://en.papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/)  
 
 ## TL;DR
 This paper proposes Decomp, a method that employs a teacher model (GPT-4o) to recursively decompose complex math problems into simpler subproblems along reasoning steps, constructs a concept dependency graph to quantify difficulty, and trains student models following an easy-to-hard curriculum. Qwen2.5-1.5B achieves 51.6% on MATH-500 (surpassing MuggleMath's 50.4% with 147K samples), while Qwen3-4B reaches 16.7% on AIME2025 using only 385 samples (surpassing Qwen2.5-72B's 15.0%).

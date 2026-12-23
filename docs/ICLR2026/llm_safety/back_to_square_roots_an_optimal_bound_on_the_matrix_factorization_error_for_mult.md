@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a25d7f920403454e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # Back to Square Roots: An Optimal Bound on the Matrix Factorization Error for Multi-Epoch Differentially Private SGD
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.12128](https://arxiv.org/abs/2505.12128)  
 **Code**: None (baseline comparisons performed using the jax-privacy library)  
 **Area**: Safety  
-**Keywords**: differential privacy, matrix factorization, DP-SGD, multi-epoch participation, banded factorization, optimal error bounds
+**Keywords**: differential privacy, matrix factorization, DP-SGD, multi-epoch participation, banded factorization, optimal error bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/](https://en.papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/)  
 
 ## TL;DR
 This paper proposes the Banded Inverse Square Root (BISR) matrix factorization method. By imposing a banded structure on the inverse correlation matrix (rather than the correlation matrix itself), it achieves the first asymptotically optimal factorization error bound for multi-epoch Differentially Private SGD, accompanied by a low-storage optimized variant, BandInvMF.

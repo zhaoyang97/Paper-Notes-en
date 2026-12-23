@@ -14,6 +14,9 @@ content_hash: 0370ecfd91f147bb
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Text Generation by Seq-Drifting
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=YHqiLhTols](https://openreview.net/forum?id=YHqiLhTols)  
 **Code**: [https://github.com/jyliu-ai/Seq-Drifting](https://github.com/jyliu-ai/Seq-Drifting)  
 **Area**: LLM (Other)  
-**Keywords**: one-step text generation, drifting models, spherical representations, non-autoregressive generation, diffusion language models
+**Keywords**: one-step text generation, drifting models, spherical representations, non-autoregressive generation, diffusion language models  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/](https://en.papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/)  
 
 ## TL;DR
 This paper introduces Seq-Drifting, which adapts continuous drifting generative modeling to sequences of unit-sphere token representations using context-dependent support sets and angular attraction/repulsion, directly learning a single-pass noise-to-text generator that achieves 36.01 Gen-PPL on LM1B with an 11.2× speedup over the strongest 4-step distilled diffusion language model.

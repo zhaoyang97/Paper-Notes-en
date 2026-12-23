@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d9db23bd0456a9fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpreting Object-level Foundation Models via Visual Precision Search
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16198](https://arxiv.org/abs/2411.16198)  
 **Code**: [https://github.com/RuoyuChen10/VPS](https://github.com/RuoyuChen10/VPS)  
 **Area**: Object Detection  
-**Keywords**: Model Interpretability, Object Detection, Visual Precision Search, Submodular Function, Attribution Analysis
+**Keywords**: Model Interpretability, Object Detection, Visual Precision Search, Submodular Function, Attribution Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/](https://en.papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/)  
 
 ## TL;DR
 Addressing the interpretability of object-level foundation models like Grounding DINO and Florence-2, this paper proposes Visual Precision Search (VPS). By combining superpixel sparsification with greedy search guided by submodular functions, VPS accurately localizes critical decision subregions. It outperforms the state-of-the-art D-RISE method in fidelity metrics (Insertion) by 23.7%, 20.1%, and 31.6% on MS COCO, RefCOCO, and LVIS, respectively.

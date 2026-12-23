@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ed07bb8ce6a0887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/egoflow_gradient-guided_flow_matching_for_egocentric_6dof_object_motion_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/egoflow_gradient-guided_flow_matching_for_egocentric_6dof_object_motion_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoFlow: Gradient-Guided Flow Matching for Egocentric 6DoF Object Motion Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01421](https://arxiv.org/abs/2604.01421)  
 **Code**: [https://abhi-rf.github.io/egoflow/](https://abhi-rf.github.io/egoflow/)  
 **Area**: Image Generation  
-**Keywords**: Egocentric Video, 6DoF Trajectory Generation, Flow Matching, Gradient-Guided Sampling, Mamba-Transformer Hybrid Architecture
+**Keywords**: Egocentric Video, 6DoF Trajectory Generation, Flow Matching, Gradient-Guided Sampling, Mamba-Transformer Hybrid Architecture  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/egoflow_gradient-guided_flow_matching_for_egocentric_6dof_object_motion_generati/](https://en.papernotes.org/CVPR2026/image_generation/egoflow_gradient-guided_flow_matching_for_egocentric_6dof_object_motion_generati/)  
 
 ## TL;DR
 EgoFlow proposes a generative framework based on Flow Matching that utilizes a Mamba-Transformer-Perceiver hybrid architecture to fuse multimodal scene conditions. During inference, it employs gradient-guided sampling to impose differentiable physical constraints (collision avoidance, motion smoothness), generating physically plausible 6DoF object motion trajectories from egocentric videos, with a collision rate reduction of up to 79%.

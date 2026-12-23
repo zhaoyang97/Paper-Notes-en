@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 408294ac1eec37cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to See Through a Baby's Eyes: Early Visual Diets Enable Robust Visual Intelligence in Humans and Machines
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Learning_to_See_Through_a_Babys_Eyes_Early_Visual_Diets_CVPR_2026_paper.html)  
 **Code**: Yes (The paper states that code/data/models are open-sourced on GitHub; ⚠️ check the original text for the specific URL)  
 **Area**: Self-Supervised Learning / Developmental Psychology Inspired / Robust Visual Representation  
-**Keywords**: Self-Supervised Learning, Visual Development, Curriculum Learning, Robustness, Temporal Continuity
+**Keywords**: Self-Supervised Learning, Visual Development, Curriculum Learning, Robustness, Temporal Continuity  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/](https://en.papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/)  
 
 ## TL;DR
 The authors encode three laws of infant visual development—grayscale to color, blurry to clear, and temporal continuity—into a "visual diet" for self-supervised training called CATDiet. Training SSL models solely on object-centric videos yields more robust recognition of corrupted images, shape bias, and depth perception across ten datasets. Furthermore, the models spontaneously demonstrate developmental signals consistent with macaque V1 synapse density and infant visual cliff behavior. A two-stage "CombDiet" is proposed as a warm-up for standard SSL, consistently outperforming conventional SSL.

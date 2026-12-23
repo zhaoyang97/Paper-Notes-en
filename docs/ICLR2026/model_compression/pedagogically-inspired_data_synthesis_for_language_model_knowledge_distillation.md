@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69d5f51210554a39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/pedagogically-inspired_data_synthesis_for_language_model_knowledge_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/pedagogically-inspired_data_synthesis_for_language_model_knowledge_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pedagogically-Inspired Data Synthesis for Language Model Knowledge Distillation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.12172](https://arxiv.org/abs/2602.12172)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, Synthetic Data, Curriculum Learning, Pedagogically-Inspired, LLM Compression
+**Keywords**: Knowledge Distillation, Synthetic Data, Curriculum Learning, Pedagogically-Inspired, LLM Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/pedagogically-inspired_data_synthesis_for_language_model_knowledge_distillation/](https://en.papernotes.org/ICLR2026/model_compression/pedagogically-inspired_data_synthesis_for_language_model_knowledge_distillation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1137bad696b0f4f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bandit Social Learning with Exploration Episodes
 
 **Conference**: ICML2026  
 **arXiv**: [2602.05835](https://arxiv.org/abs/2602.05835)  
 **Code**: None (Purely theoretical)  
 **Area**: Learning Theory / Multi-armed Bandits / Social Learning  
-**Keywords**: Social Learning, Multi-armed Bandits, Greedy Algorithm, Exploration Failure, Bayesian Regret
+**Keywords**: Social Learning, Multi-armed Bandits, Greedy Algorithm, Exploration Failure, Bayesian Regret  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/](https://en.papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/)  
 
 ## TL;DR
 This paper investigates the social learning dynamics of bandits where "each selfish agent controls a short sequence of decisions (episode)." It proves that even if agents spontaneously explore within their own episodes, **exploration at the aggregate level still fails**. For any episode length $m \geq 2$ and any aggregate utility function $f$ (such as sum, max, or min), learning failure occurs with positive probability, leading to **linear growth** of Bayesian regret over time.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0897077651f46feb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/unihope_a_unified_approach_for_hand-only_and_hand-object_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/unihope_a_unified_approach_for_hand-only_and_hand-object_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniHOPE: A Unified Approach for Hand-Only and Hand-Object Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13303](https://arxiv.org/abs/2503.13303)  
 **Code**: [GitHub](https://github.com/JoyboyWang/UniHOPE_Pytorch)  
 **Area**: Human Understanding  
-**Keywords**: Hand Pose Estimation, Hand-Object Interaction, Unified Framework, Occlusion-Invariant Features, Diffusion Model De-occlusion
+**Keywords**: Hand Pose Estimation, Hand-Object Interaction, Unified Framework, Occlusion-Invariant Features, Diffusion Model De-occlusion  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/unihope_a_unified_approach_for_hand-only_and_hand-object_pose_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/unihope_a_unified_approach_for_hand-only_and_hand-object_pose_estimation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f56c974f3f7ba268
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeMo: Decoupled Momentum Optimization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=U9oewpa7cn](https://openreview.net/forum?id=U9oewpa7cn)  
 **Code**: https://github.com/bloc97/DeMo  
 **Area**: optimization  
-**Keywords**: Distributed Training, Communication Compression, Momentum Optimization, Error Feedback, top-k Sparsification
+**Keywords**: Distributed Training, Communication Compression, Momentum Optimization, Error Feedback, top-k Sparsification  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/](https://en.papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/)  
 
 ## TL;DR
 DeMo replaces the "sync full-precision gradients every step" approach in distributed data parallelism with "syncing only compressed local momentum." By decoupling momentum updates across workers, compressing momentum via DCT orthogonal transformation + top-k sparsification, and utilizing the momentum buffer itself as error feedback, DeMo achieves up to an 85× reduction in communication volume per step compared to AdamW-DDP, while maintaining comparable downstream accuracy and convergence.

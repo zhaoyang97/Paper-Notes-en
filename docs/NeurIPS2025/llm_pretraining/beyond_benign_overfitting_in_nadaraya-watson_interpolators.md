@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 66cdd64ab227551a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Benign Overfitting in Nadaraya-Watson Interpolators
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.07480](https://arxiv.org/abs/2502.07480)  
 **Code**: None  
 **Area**: Statistical Learning Theory
-**Keywords**: benign overfitting, Nadaraya-Watson, kernel regression, interpolation, generalization theory, overfitting phase transition
+**Keywords**: benign overfitting, Nadaraya-Watson, kernel regression, interpolation, generalization theory, overfitting phase transition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/)  
 
 ## TL;DR
 By tuning a single bandwidth parameter $\beta$ in the Nadaraya-Watson interpolator, this paper precisely characterizes the complete phase transition spectrum from catastrophic overfitting ($\beta < d$) → benign overfitting ($\beta = d$) → tempered overfitting ($\beta > d$), demonstrating that overestimating the intrinsic dimensionality of data is safer than underestimating it.

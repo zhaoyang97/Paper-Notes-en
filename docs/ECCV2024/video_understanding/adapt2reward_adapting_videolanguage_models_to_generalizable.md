@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 08013e33e4723ce8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapt2Reward: Adapting Video-Language Models to Generalizable Robotic Rewards via Failure Prompts
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 08013e33e4723ce8
 **Code**: None  
 **Area**: Video Understanding  
 **Keywords**: Video-Language Models, Robotic Reward Functions, Failure Prompt Learning, Cross-Domain Contrastive Learning, Task Generalization  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/](https://en.papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)  
 
 ## TL;DR
 Proposes Adapt2Reward, which adapts pre-trained video-language models into generalizable language-conditioned reward functions using learnable failure prompts. Requiring only a small amount of robot data from a single environment, it generalizes to new environments and tasks, outperforming prior methods by approximately 28% on MetaWorld.

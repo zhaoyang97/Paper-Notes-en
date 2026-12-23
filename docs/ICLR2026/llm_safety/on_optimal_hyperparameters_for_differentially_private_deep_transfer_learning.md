@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61d251c0df5a7596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Optimal Hyperparameters for Differentially Private Deep Transfer Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V3fEo612nE](https://openreview.net/forum?id=V3fEo612nE)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Transfer Learning, Gradient Clipping, Batch Size, Hyperparameter Tuning
+**Keywords**: Differential Privacy, Transfer Learning, Gradient Clipping, Batch Size, Hyperparameter Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/](https://en.papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/)  
 
 ## TL;DR
 This paper systematically investigates the critical hyperparameters of clipping bound $C$ and batch size $B$ in Differentially Private (DP) transfer learning. It demonstrates that prevalent heuristics—such as "use small $C$ for strong privacy" and "use large batch sizes for a fixed number of steps"—are erroneous. Based on a theory of optimal clipping via MSE decomposition and an analysis of cumulative DP noise, the authors explain why $(C, B, \eta)$ should be jointly tuned according to the "learning problem difficulty."

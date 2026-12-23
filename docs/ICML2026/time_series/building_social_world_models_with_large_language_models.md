@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c84b9c9c601827b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building Social World Models with Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11482](https://arxiv.org/abs/2606.11482)  
 **Code**: https://github.com/ulab-uiuc/social-world-model  
 **Area**: Time series forecasting / LLM / World models / Social computing  
-**Keywords**: Social World Model, Belief Dynamics, Prediction Markets, Latent Event Attribution, Posterior Guidance
+**Keywords**: Social World Model, Belief Dynamics, Prediction Markets, Latent Event Attribution, Posterior Guidance  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/](https://en.papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/)  
 
 ## TL;DR
 This paper proposes the "Social World Model" (SWM), which treats collective beliefs as states and social events as exogenous actions. It utilizes an LLM as a transition engine to learn an event-conditioned state transition distribution $P_\theta(\mathbf s_{t+1}\mid\mathbf s_t,e_t)$. By utilizing a frozen "hindsight posterior attributor" to provide pseudo-labels, it bypasses the challenge of missing "event $\rightarrow$ belief change" annotations. SWM significantly outperforms time-series foundation models and strong baselines like GPT-5.5 on SWM-Bench, a benchmark constructed from real prediction markets (Kalshi/Polymarket).

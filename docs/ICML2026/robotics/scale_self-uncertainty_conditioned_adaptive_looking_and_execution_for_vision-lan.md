@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08a6f1593e65e93c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04208](https://arxiv.org/abs/2602.04208)  
 **Code**: https://github.com/snumprlab/scale  
 **Area**: Robotics / Embodied AI (VLA)  
-**Keywords**: Test-Time Scaling, Self-uncertainty, Adaptive Inference, Visual Attention Modulation, Active Inference
+**Keywords**: Test-Time Scaling, Self-uncertainty, Adaptive Inference, Visual Attention Modulation, Active Inference  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/](https://en.papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/)  
 
 ## TL;DR
 SCALE enables autoregressive VLAs to utilize a "self-uncertainty" score, calculated solely from output logits during inference, to simultaneously modulate **action sampling temperature** and **visual attention temperature**. By exploring broadly when uncertain and focusing greedily when certain, SCALE significantly improves the success rates of multiple SOTA VLAs with zero additional training, no external verifiers, and a single forward pass.

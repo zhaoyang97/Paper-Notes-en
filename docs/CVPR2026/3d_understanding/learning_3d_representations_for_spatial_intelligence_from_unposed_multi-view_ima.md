@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bd8a611917155e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning 3D Representations for Spatial Intelligence from Unposed Multi-View Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Learning_3D_Representations_for_Spatial_Intelligence_from_Unposed_Multi-View_Images_CVPR_2026_paper.html)  
 **Code**: https://bobochow.github.io/UniSplat (Project Page)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D representation learning, feed-forward Gaussian splatting, unposed multi-view, self-supervised learning, embodied AI
+**Keywords**: 3D representation learning, feed-forward Gaussian splatting, unposed multi-view, self-supervised learning, embodied AI  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/](https://en.papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/)  
 
 ## TL;DR
 UniSplat is a feed-forward framework that directly learns a unified 3D representation from "sparse multi-view images without camera poses." It employs a dual-masking strategy to enhance geometric induction, coarse-to-fine Gaussian splatting to bridge the granularity mismatch between "coarse semantics and fine appearance," and pose-conditioned recalibration to align geometry and semantics. It comprehensively outperforms the unposed baseline LSM in novel view synthesis, open-vocabulary segmentation, and depth estimation on ScanNet, and achieves an average score of 62.5 across 268 tasks as a visual backbone for embodied AI.

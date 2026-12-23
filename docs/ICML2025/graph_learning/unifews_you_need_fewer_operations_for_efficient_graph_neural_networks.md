@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ae33a129b28ac0bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/unifews_you_need_fewer_operations_for_efficient_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/unifews_you_need_fewer_operations_for_efficient_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifews: You Need Fewer Operations for Efficient Graph Neural Networks
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: ae33a129b28ac0bd
 **Code**: None  
 **Area**: Graph Learning  
 **Keywords**: graph_neural_networks, graph_sparsification, weight_pruning, efficiency, spectral_theory  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/unifews_you_need_fewer_operations_for_efficient_graph_neural_networks/](https://en.papernotes.org/ICML2025/graph_learning/unifews_you_need_fewer_operations_for_efficient_graph_neural_networks/)  
 
 ## TL;DR
 

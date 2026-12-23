@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2060079fec1fff2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/trim_scalable_3d_gaussian_diffusion_inference_with_temporal_and_spatial_trimming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/trim_scalable_3d_gaussian_diffusion_inference_with_temporal_and_spatial_trimming/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRIM: Scalable 3D Gaussian Diffusion Inference with Temporal and Spatial Trimming
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.16642](https://arxiv.org/abs/2511.16642)  
 **Code**: Available (link in paper)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D generation, Gaussian diffusion, inference acceleration, inference-time scaling, post-training optimization
+**Keywords**: 3D generation, Gaussian diffusion, inference acceleration, inference-time scaling, post-training optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/trim_scalable_3d_gaussian_diffusion_inference_with_temporal_and_spatial_trimming/](https://en.papernotes.org/NeurIPS2025/3d_generation/trim_scalable_3d_gaussian_diffusion_inference_with_temporal_and_spatial_trimming/)  
 
 ## TL;DR
 

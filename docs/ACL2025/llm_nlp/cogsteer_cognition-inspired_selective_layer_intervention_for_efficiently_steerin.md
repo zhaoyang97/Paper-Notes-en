@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95edd0bb62acb859
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogSteer: Cognition-Inspired Selective Layer Intervention for Efficiently Steering Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.17714](https://arxiv.org/abs/2410.17714)  
 **Code**: [https://github.com/Ethanscuter/CogSteer](https://github.com/Ethanscuter/CogSteer)  
 **Area**: LLM NLP  
-**Keywords**: Selective Layer Intervention, Eye-Tracking, Parameter-Efficient Fine-Tuning, Semantic Steering, Detoxification
+**Keywords**: Selective Layer Intervention, Eye-Tracking, Parameter-Efficient Fine-Tuning, Semantic Steering, Detoxification  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/](https://en.papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/)  
 
 ## TL;DR
 Leveraging eye-tracking data from cognitive science to analyze the behaviors of LLM layers, it is discovered that the middle layers exhibit the highest correlation with human gaze and are most suitable for semantic intervention. The CogSteer framework is proposed—fine-tuning only the single optimal layer (approximately 3% of parameters) achieves or exceeds the performance of full-layer fine-tuning, demonstrating effectiveness in GLUE and detoxification tasks.

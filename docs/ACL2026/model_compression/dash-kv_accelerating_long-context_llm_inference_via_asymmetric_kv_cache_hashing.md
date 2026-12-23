@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8b74961259eecc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/dash-kv_accelerating_long-context_llm_inference_via_asymmetric_kv_cache_hashing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/dash-kv_accelerating_long-context_llm_inference_via_asymmetric_kv_cache_hashing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DASH-KV: Accelerating Long-Context LLM Inference via Asymmetric KV Cache Hashing
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19351](https://arxiv.org/abs/2604.19351)  
 **Code**: [https://github.com/Zhihan-Zh/DASH-KV](https://github.com/Zhihan-Zh/DASH-KV)  
 **Area**: Model Compression  
-**Keywords**: KV Cache, Deep Hashing, Asymmetric Encoding, Attention Acceleration, Long-Context Inference
+**Keywords**: KV Cache, Deep Hashing, Asymmetric Encoding, Attention Acceleration, Long-Context Inference  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/dash-kv_accelerating_long-context_llm_inference_via_asymmetric_kv_cache_hashing/](https://en.papernotes.org/ACL2026/model_compression/dash-kv_accelerating_long-context_llm_inference_via_asymmetric_kv_cache_hashing/)  
 
 ## TL;DR
 

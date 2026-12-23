@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 737198c1a815b735
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMoBlur: An Object Motion Blur Dataset and Benchmark for Real-World Local Motion Deblurring
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_OMoBlur_An_Object_Motion_Blur_Dataset_and_Benchmark_for_Real-World_CVPR_2026_paper.html)  
 **Code**: https://yudingchuan.github.io/OMoBlur_homepage/ (Available)  
 **Area**: Image Restoration / Motion Deblurring  
-**Keywords**: Local Motion Deblurring, Object Motion Blur, Dataset, Exposure Accumulation, Gated Fusion
+**Keywords**: Local Motion Deblurring, Object Motion Blur, Dataset, Exposure Accumulation, Gated Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/](https://en.papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/)  
 
 ## TL;DR
 Targeting the "local and non-uniform" blur caused by moving objects in static scenes, the authors utilize programmable exposure control of industrial cameras to construct a physically faithful accumulative synthetic dataset, OMoBlur (containing over 20,000 blur-sharp-mask pairs, with an effective exposure ratio up to 98%). Additionally, they propose a deblurring network, OMDNet, which restores only the blurred areas and preserves the static background without relying on pixel-level mask annotations.

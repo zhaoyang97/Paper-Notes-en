@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17589f7bab87ad6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConlangCrafter: Constructing Languages with a Multi-Hop LLM Pipeline
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.06094](https://arxiv.org/abs/2508.06094)  
 **Code**: [Project Page](https://conlangcrafter.github.io)  
 **Area**: LLM (Other)  
-**Keywords**: Conlangs, Multi-hop Reasoning, Typological Diversity, Self-Refinement, Metalinguistic Reasoning
+**Keywords**: Conlangs, Multi-hop Reasoning, Typological Diversity, Self-Refinement, Metalinguistic Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/](https://en.papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/)  
 
 ## TL;DR
 

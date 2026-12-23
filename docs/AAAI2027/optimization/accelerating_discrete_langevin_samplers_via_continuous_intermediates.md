@@ -11,12 +11,17 @@ tags:
   - Markov chain Monte Carlo
 content_hash: f032b44cc6715902
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Discrete Langevin Samplers via Continuous Intermediates
 
 **Conference**: AAAI 2027 (acceptance as stated by the authors)  
 **arXiv**: [2612.09123](https://arxiv.org/abs/2612.09123)  
 **Area**: Optimization  
 **Keywords**: discrete sampling, Markov chain Monte Carlo, Langevin proposals, continuous intermediates, Metropolis–Hastings  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/](https://en.papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/)  
 
 ## TL;DR
 

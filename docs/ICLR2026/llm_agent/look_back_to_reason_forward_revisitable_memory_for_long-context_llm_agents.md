@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1c456b83eeb22d02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/look_back_to_reason_forward_revisitable_memory_for_long-context_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/look_back_to_reason_forward_revisitable_memory_for_long-context_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Look Back to Reason Forward: Revisitable Memory for Long-Context LLM Agents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1c456b83eeb22d02
 **Code**: [https://github.com/syr-cn/ReMemR1](https://github.com/syr-cn/ReMemR1)  
 **Area**: llm_agent  
 **Keywords**: long-context QA, memory agent, memory callback, GRPO, multi-level reward, non-linear reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/look_back_to_reason_forward_revisitable_memory_for_long-context_llm_agents/](https://en.papernotes.org/ICLR2026/llm_agent/look_back_to_reason_forward_revisitable_memory_for_long-context_llm_agents/)  
 
 ## TL;DR
 ReMemR1 embeds a revisitable memory retrieval mechanism into "memorize while reading" agents. Each step, the agent updates its current memory while generating a callback query to search its own history. Combined with a multi-level (trajectory-level + step-level) reward system to densify RL signals, it reduces error rates for long-context multi-hop reasoning by over 20% with negligible computational overhead (<0.2% time cost).

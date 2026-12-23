@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5d0ea4ffeb32479
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/spatial_understanding_from_videos_structured_prompts_meet_simulation_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/spatial_understanding_from_videos_structured_prompts_meet_simulation_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Understanding from Videos: Structured Prompts Meet Simulation Data
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03642](https://arxiv.org/abs/2506.03642)  
 **Code**: [GitHub](https://github.com/Hyu-Zhang/SpatialMind)  
 **Area**: Robotics
-**Keywords**: Visual-spatial understanding, chain-of-thought prompting, synthetic data, vision-language models, 3D reasoning
+**Keywords**: Visual-spatial understanding, chain-of-thought prompting, synthetic data, vision-language models, 3D reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/spatial_understanding_from_videos_structured_prompts_meet_simulation_data/](https://en.papernotes.org/NeurIPS2025/robotics/spatial_understanding_from_videos_structured_prompts_meet_simulation_data/)  
 
 ## TL;DR
 

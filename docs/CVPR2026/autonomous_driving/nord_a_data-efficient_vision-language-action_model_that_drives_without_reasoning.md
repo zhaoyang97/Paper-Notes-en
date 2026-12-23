@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ececeb865108c40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/nord_a_data-efficient_vision-language-action_model_that_drives_without_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/nord_a_data-efficient_vision-language-action_model_that_drives_without_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # NoRD: A Data-Efficient Vision-Language-Action Model that Drives without Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21172](https://arxiv.org/abs/2602.21172)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: VLA Model, Reasoning-free driving, Data-efficient, Dr.GRPO, RL Post-training
+**Keywords**: VLA Model, Reasoning-free driving, Data-efficient, Dr.GRPO, RL Post-training  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/nord_a_data-efficient_vision-language-action_model_that_drives_without_reasoning/](https://en.papernotes.org/CVPR2026/autonomous_driving/nord_a_data-efficient_vision-language-action_model_that_drives_without_reasoning/)  
 
 ## TL;DR
 

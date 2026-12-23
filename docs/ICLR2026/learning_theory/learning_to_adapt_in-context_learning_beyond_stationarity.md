@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e3300e563cde74cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Adapt: In-Context Learning Beyond Stationarity
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e3300e563cde74cb
 **Code**: TBD  
 **Area**: learning_theory  
 **Keywords**: in-context learning, gated linear attention, non-stationarity, recency bias, gradient flow, linear regression  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/](https://en.papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/)  
 
 ## TL;DR
 This paper provides the first theoretical characterization of In-Context Learning (ICL) under **non-stationary (time-varying) regression**. It proves that Gated Linear Attention (GLA) implements a "learnable recency bias" through a forgetting factor $\lambda$. When regression weights drift according to a first-order autoregressive process, both training and test errors are strictly lower than standard linear attention, with the optimal $\lambda < 1$.

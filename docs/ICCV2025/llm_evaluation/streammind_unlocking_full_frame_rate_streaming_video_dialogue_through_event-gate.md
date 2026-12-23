@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bcf4f8a2f8df34b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamMind: Unlocking Full Frame Rate Streaming Video Dialogue through Event-Gated Cognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06220](https://arxiv.org/abs/2503.06220)  
 **Code**: [https://aka.ms/StreamMind](https://aka.ms/StreamMind)  
 **Area**: LLM Evaluation
-**Keywords**: streaming video dialogue, event gating, state space model, perception-cognition decoupling, LLM invocation, real-time video understanding
+**Keywords**: streaming video dialogue, event gating, state space model, perception-cognition decoupling, LLM invocation, real-time video understanding  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/](https://en.papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f47808c1e2880bfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIDSR: Complementary Polarized Image Demosaicing and Super-Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.07758](https://arxiv.org/abs/2504.07758)  
 **Code**: [https://github.com/PRIS-CV/PIDSR](https://github.com/PRIS-CV/PIDSR)  
 **Area**: Image Restoration / Polarization Imaging  
-**Keywords**: Polarized image demosaicing, Super-resolution, Stokes parameters, Two-stage recurrence, Degree of Polarization (DoP) and Angle of Polarization (AoP)
+**Keywords**: Polarized image demosaicing, Super-resolution, Stokes parameters, Two-stage recurrence, Degree of Polarization (DoP) and Angle of Polarization (AoP)  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/](https://en.papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/)  
 
 ## TL;DR
 

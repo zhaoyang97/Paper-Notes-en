@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b09e6499658a96eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/goal_hijacking_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/goal_hijacking_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Universal Goal Hijacking with Semantics-guided Prompt Organization
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.14189](https://arxiv.org/abs/2405.14189)  
 **Area**: LLM Safety / Adversarial Attacks  
 **Keywords**: Universal Goal Hijacking, Prompt Injection Attacks, Semantics-guided, Adversarial Suffix Optimization, LLM Safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/goal_hijacking_attack/](https://en.papernotes.org/ACL2025/llm_nlp/goal_hijacking_attack/)  
 
 ## TL;DR
 

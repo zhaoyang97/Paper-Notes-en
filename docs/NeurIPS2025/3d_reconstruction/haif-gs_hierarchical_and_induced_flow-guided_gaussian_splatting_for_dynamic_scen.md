@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cbe63c58e2d959b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/haif-gs_hierarchical_and_induced_flow-guided_gaussian_splatting_for_dynamic_scen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/haif-gs_hierarchical_and_induced_flow-guided_gaussian_splatting_for_dynamic_scen/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAIF-GS: Hierarchical and Induced Flow-Guided Gaussian Splatting for Dynamic Scene
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09518](https://arxiv.org/abs/2506.09518)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic scene reconstruction, 3D Gaussian splatting, motion anchors, scene flow, hierarchical deformation
+**Keywords**: Dynamic scene reconstruction, 3D Gaussian splatting, motion anchors, scene flow, hierarchical deformation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/haif-gs_hierarchical_and_induced_flow-guided_gaussian_splatting_for_dynamic_scen/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/haif-gs_hierarchical_and_induced_flow-guided_gaussian_splatting_for_dynamic_scen/)  
 
 ## TL;DR
 HAIF-GS proposes a dynamic 3DGS framework built upon sparse motion anchors, achieving state-of-the-art rendering quality on the NeRF-DS and D-NeRF benchmarks via three key mechanisms: an anchor filter that separates dynamic and static regions, a self-supervised induced scene flow that guides temporally consistent deformation, and hierarchical anchor densification that captures fine-grained non-rigid motion.

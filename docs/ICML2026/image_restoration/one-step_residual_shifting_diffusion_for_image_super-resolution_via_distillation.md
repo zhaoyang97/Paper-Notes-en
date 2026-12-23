@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5abf582d061fc7fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation
 
 **Conference**: ICML2026  
 **arXiv**: [2503.13358](https://arxiv.org/abs/2503.13358)  
 **Code**: https://github.com/Daniil-Selikhanovych/RSD  
 **Area**: Image Super-Resolution / Image Restoration  
-**Keywords**: Real-world Image Super-Resolution, Diffusion Distillation, One-step Inference, ResShift, Fake Model Alignment
+**Keywords**: Real-world Image Super-Resolution, Diffusion Distillation, One-step Inference, ResShift, Fake Model Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/](https://en.papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/)  
 
 ## TL;DR
 To address the slow inference of diffusion SR models, this paper proposes RSD (Residual Shifting Distillation): distilling a 15-step ResShift teacher into a **one-step** student generator. The core mechanism involves "training the student so that a 'fake ResShift' trained on its output exactly matches the true teacher"—which is equivalent to matching the **joint distribution** (rather than just marginals as in VSD) of the teacher and student across all timesteps. Consequently, RSD outperforms the teacher and the comparable distillation method SinSR on LPIPS / CLIPIQA / MUSIQ. With only 174M parameters, 0.5GB VRAM, and 5 GPU-hours of training, it approaches the perceptual quality of massive T2I-based SR models.

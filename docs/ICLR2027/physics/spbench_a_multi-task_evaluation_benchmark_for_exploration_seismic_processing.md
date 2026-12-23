@@ -15,6 +15,9 @@ content_hash: 191b4ac7adce846e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPBench: A Multi-Task Evaluation Benchmark for Exploration Seismic Processing
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=NIDeTGy867](https://openreview.net/forum?id=NIDeTGy867)  
 **Paper**: [SPBench Project Page](https://seismicprocessingbenchmark.github.io/SPBench/)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Exploration Seismic Processing, Multi-Task Benchmark, Domain-Aware Metrics, Synthetic-to-Field Consistency, Seismic Wavefield Reconstruction
+**Keywords**: Exploration Seismic Processing, Multi-Task Benchmark, Domain-Aware Metrics, Synthetic-to-Field Consistency, Seismic Wavefield Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/](https://en.papernotes.org/ICLR2027/physics/spbench_a_multi-task_evaluation_benchmark_for_exploration_seismic_processing/)  
 
 ## TL;DR
 SPBench introduces an open multi-task benchmark for exploration seismic processing spanning 6 representative tasks, 10 datasets, 43 standardized settings, and 24 reproduced supervised methods, alongside signal-component-resolved evaluation (SCoRE) and a reference-free ridge-curvature metric ($\mathrm{RC}_{\mathrm{norm}}$) that expose how model rankings shift across data domains and degradation regimes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37e1c3be76bbc0d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/urbangraph_physics-informed_spatio-temporal_dynamic_heterogeneous_graphs_for_urb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/urbangraph_physics-informed_spatio-temporal_dynamic_heterogeneous_graphs_for_urb/) for clean math rendering, diagrams, and cross-venue search.
+
 # UrbanGraph: Physics-Informed Spatio-Temporal Dynamic Heterogeneous Graphs for Urban Microclimate Prediction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ckjNF94cIi](https://openreview.net/forum?id=ckjNF94cIi)  
 **Code**: None  
 **Area**: Graph Learning / Spatio-Temporal Prediction / Physical Priors  
-**Keywords**: Dynamic Heterogeneous Graphs, Physical Prior Inductive Bias, Urban Microclimate, Causal Pruning, RGCN
+**Keywords**: Dynamic Heterogeneous Graphs, Physical Prior Inductive Bias, Urban Microclimate, Causal Pruning, RGCN  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/urbangraph_physics-informed_spatio-temporal_dynamic_heterogeneous_graphs_for_urb/](https://en.papernotes.org/ICLR2026/graph_learning/urbangraph_physics-informed_spatio-temporal_dynamic_heterogeneous_graphs_for_urb/)  
 
 ## TL;DR
 UrbanGraph encodes **known physical laws**—such as solar shading, vegetation evapotranspiration, and convective diffusion—directly into the graph topology. By reconstructing a sparse dynamic heterogeneous graph hourly based on physical equations and utilizing an RGCN+LSTM architecture to decouple spatial and temporal features, it achieves SOTA performance on urban microclimate prediction ($R^2=0.8542$). Compared to the implicit dynamic graph baseline LRGCN, it reduces FLOPs by 73.8% and accelerates training by 21%.

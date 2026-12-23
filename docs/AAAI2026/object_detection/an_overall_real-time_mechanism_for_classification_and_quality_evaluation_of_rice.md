@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b3bafab61cabb6af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Overall Real-Time Mechanism for Classification and Quality Evaluation of Rice
 
 **Conference**: AAAI2026
 **arXiv**: [2502.13764](https://arxiv.org/abs/2502.13764)  
 **Code**: [Dataset](https://huggingface.co/datasets/xwk25/RiceCC)  
 **Area**: Object Detection
-**Keywords**: rice quality evaluation, object detection, YOLO-v5, ConvNeXt-Tiny, K-means, SimAM, ECA
+**Keywords**: rice quality evaluation, object detection, YOLO-v5, ConvNeXt-Tiny, K-means, SimAM, ECA  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/](https://en.papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/)  
 
 ## TL;DR
 

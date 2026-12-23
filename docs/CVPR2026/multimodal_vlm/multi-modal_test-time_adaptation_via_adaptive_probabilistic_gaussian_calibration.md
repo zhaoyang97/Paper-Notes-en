@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa7d4d417d359a0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-modal Test-time Adaptation via Adaptive Probabilistic Gaussian Calibration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Multi-modal_Test-time_Adaptation_via_Adaptive_Probabilistic_Gaussian_Calibration_CVPR_2026_paper.html)  
 **Code**: https://github.com/XuJinglinn/AdaPGC  
 **Area**: Multi-modal VLM / Test-time Adaptation  
-**Keywords**: Multi-modal TTA, Gaussian Discriminant Analysis, Class-conditional distribution, Modality asymmetry, Contrastive correction
+**Keywords**: Multi-modal TTA, Gaussian Discriminant Analysis, Class-conditional distribution, Modality asymmetry, Contrastive correction  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/)  
 
 ## TL;DR
 To address the failure of class-conditional distribution modeling caused by "modality distribution asymmetry" in Multi-modal Test-time Adaptation (TTA), AdaPGC explicitly models the feature distribution of each class using a probabilistic Gaussian model with class-specific covariances. It further suppresses the bias of corrupted modalities through contrastive correction based on symmetric KL divergence, achieving SOTA results across most corruption settings on Kinetics50-C and VGGSound-C.

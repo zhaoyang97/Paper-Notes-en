@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8358ac03f0fd2cc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting [CLS] and Patch Token Interaction in Vision Transformers
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.08626](https://arxiv.org/abs/2602.08626)  
 **Code**: None  
 **Area**: Image Segmentation / Vision Transformer  
-**Keywords**: Vision Transformer, [CLS] token, patch token, normalization layer, dense prediction
+**Keywords**: Vision Transformer, [CLS] token, patch token, normalization layer, dense prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/](https://en.papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/)  
 
 ## TL;DR
 This paper analyzes the interaction friction between the [CLS] global token and local patch tokens in Vision Transformers. It observes that normalization layers implicitly differentiate these two token categories. By introducing specialized processing paths in normalization layers and early QKV projections, the authors achieve a segmentation performance gain of over 2 mIoU with only an 8% increase in parameters, while maintaining classification accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28f00c3075b87fcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Informed Inference Time Scaling for Solving High-Dimensional Partial Differential Equations via Defect Correction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d2pUyiXwcm](https://openreview.net/forum?id=d2pUyiXwcm)  
 **Code**: None  
 **Area**: Scientific Computing / Physics-Informed Machine Learning  
-**Keywords**: High-dimensional PDEs, Inference-time Scaling, Defect Correction, Multilevel Picard, PINN
+**Keywords**: High-dimensional PDEs, Inference-time Scaling, Defect Correction, Multilevel Picard, PINN  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/](https://en.papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/)  
 
 ## TL;DR
 SCaSML reformulates the error of a pre-trained PDE surrogate (e.g., PINN or Gaussian Process) as a structure-preserving semilinear PDE. During inference, this "error equation" is solved via Monte Carlo simulation and added back to the initial solution. Without retraining, this approach reduces solution errors for high-dimensional PDEs (up to 160D) by 20–80%, with a theoretical proof that the final error is the product of "surrogate error × simulation error."

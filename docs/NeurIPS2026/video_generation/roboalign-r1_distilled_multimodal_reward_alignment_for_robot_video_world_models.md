@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 2605038210000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboAlign-R1: Distilled Multimodal Reward Alignment for Robot Video World Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2605038210000000
 **OpenReview**: [https://openreview.net/forum?id=gDww59vSKZ](https://openreview.net/forum?id=gDww59vSKZ)  
 **Code**: To be released (available on project website)  
 **Area**: Video Generation  
-**Keywords**: robot world models, video generation, reward alignment, reinforcement learning post-training, sliding window re-encoding
+**Keywords**: robot world models, video generation, reward alignment, reinforcement learning post-training, sliding window re-encoding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/](https://en.papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/)  
 
 ## TL;DR
 Addressing reward misalignment with control utility and long-horizon autoregressive error compounding in robot video world models, RoboAlign-R1 introduces a distilled multimodal reward model for efficient GRPO post-training alongside a training-free sliding window re-encoding decoding strategy, significantly improving physical fidelity and rollout stability.

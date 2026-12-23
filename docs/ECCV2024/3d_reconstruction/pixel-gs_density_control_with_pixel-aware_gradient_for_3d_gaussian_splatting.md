@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3be16c6957d8214
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel-GS: Density Control with Pixel-aware Gradient for 3D Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.15530](https://arxiv.org/abs/2403.15530)  
 **Code**: [https://github.com/zhengzhang01/Pixel-GS](https://github.com/zhengzhang01/Pixel-GS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Density Control, Pixel-aware Gradient, Novel View Synthesis, Point Cloud Growth
+**Keywords**: 3D Gaussian Splatting, Density Control, Pixel-aware Gradient, Novel View Synthesis, Point Cloud Growth  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/](https://en.papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 

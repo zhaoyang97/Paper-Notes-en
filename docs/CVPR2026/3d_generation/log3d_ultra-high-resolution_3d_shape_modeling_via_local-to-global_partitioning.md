@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8091914544a41fb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoG3D: Ultra-High-Resolution 3D Shape Modeling via Local-to-Global Partitioning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_LoG3D_Ultra-High-Resolution_3D_Shape_Modeling_via_Local-to-Global_Partitioning_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: Unsigned Distance Field (UDF), 3D VAE, Local-to-Global, Ultra-high-resolution reconstruction, Sparse Transformer
+**Keywords**: Unsigned Distance Field (UDF), 3D VAE, Local-to-Global, Ultra-high-resolution reconstruction, Sparse Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/](https://en.papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/)  
 
 ## TL;DR
 LoG3D partitions high-resolution Unsigned Distance Fields (UDF) into uniform sub-voxel blocks called UBlocks. It employs a hybrid VAE with "local 3D convolution + global sparse Transformer" for block-wise encoding and decoding, combined with a Pad-Average strategy to eliminate boundary seams. This pushes the reconstruction resolution of 3D VAEs to $2048^3$ for the first time, achieving SOTA in both reconstruction accuracy and generation quality.

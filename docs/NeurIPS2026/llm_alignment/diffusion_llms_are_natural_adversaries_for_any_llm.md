@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: e300b39dbaaa3e51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion LLMs are Natural Adversaries for any LLM
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: e300b39dbaaa3e51
 **Code**: [https://github.com/davecasp/llm-inpainting-attack](https://github.com/davecasp/llm-inpainting-attack)  
 **Area**: LLM Alignment  
 **Keywords**: Diffusion LLMs, Adversarial Prompts, Jailbreak Attacks, Amortized Inference, Inpainting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/](https://en.papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/)  
 
 ## TL;DR
 Reformulates adversarial prompt optimization as an amortized inference problem using pretrained Diffusion LLMs (DLLMs), sampling low-perplexity, highly transferable jailbreaks via conditional inpainting on target harmful responses without accessing target model parameters.

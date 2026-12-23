@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 422d6067e0a4d5f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapRoute: Semantic Routing for Precise Concept Erasure with Mapper
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MapRoutePrecise-Concept_Erasing_Mappers_via_Semantic_Routing_CVPR_2026_paper.html)  
 **Code**: https://github.com/GG-li/MapRoute  
 **Area**: Image Generation / Concept Erasure / Diffusion Model Safety  
-**Keywords**: Concept Erasure, Text-to-Image Diffusion, Conditional Identity Mapping, Semantic Routing, Plug-and-Play Adapter
+**Keywords**: Concept Erasure, Text-to-Image Diffusion, Conditional Identity Mapping, Semantic Routing, Plug-and-Play Adapter  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/](https://en.papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/)  
 
 ## TL;DR
 MapRoute inserts a set of lightweight "Mapper" modules after a frozen text encoder. Each Mapper learns a "conditional identity mapping" through two-stage training (mapping the target concept embedding to a surrogate concept while maintaining identity for others). During inference, a top-K semantic router dynamically selects and serially applies relevant Mappers based on the input prompt. This achieves thorough erasure of specified concepts with minimal damage to unrelated concepts, outperforming SOTA methods like MACE and UCE across objects, celebrities, artistic styles, and mixed concepts.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed17136476c7451e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Multi-modal Medical Image Registration via Invertible Translation
 
 **Conference**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04467.pdf)
 **Code**: [https://github.com/MeggieGuo/INNReg](https://github.com/MeggieGuo/INNReg)  
 **Area**: Medical Images  
-**Keywords**: Multi-modal registration, invertible neural network, image translation, unsupervised learning, mutual information
+**Keywords**: Multi-modal registration, invertible neural network, image translation, unsupervised learning, mutual information  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/](https://en.papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)  
 
 ## TL;DR
 

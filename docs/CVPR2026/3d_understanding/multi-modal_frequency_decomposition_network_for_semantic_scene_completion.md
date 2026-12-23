@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2124da2cec7b5ffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-modal Frequency Decomposition Network for Semantic Scene Completion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_Multi-modal_Frequency_Decomposition_Network_for_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Semantic Scene Completion, Frequency Domain Decomposition, RGB-D Multi-modal Fusion, Detail Compensation, Lightweight Network
+**Keywords**: Semantic Scene Completion, Frequency Domain Decomposition, RGB-D Multi-modal Fusion, Detail Compensation, Lightweight Network  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/](https://en.papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/)  
 
 ## TL;DR
 MFDNet shifts multi-modal fusion for RGB-D semantic scene completion (SSC) from the spatial domain to the frequency domain. It adaptively aligns and fuses semantic and geometric features across multiple frequency bands using MAFF, and compensates the coarse completion results with low-level high-frequency details using FDC. This balances "modal alignment" and "detail preservation," achieving state-of-the-art (SOTA) performance on NYUv2 and NYUCAD while reducing the parameter count by 54.4%.

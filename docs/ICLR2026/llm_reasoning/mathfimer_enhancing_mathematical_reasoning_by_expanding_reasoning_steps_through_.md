@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f8b4372ad19af3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/mathfimer_enhancing_mathematical_reasoning_by_expanding_reasoning_steps_through_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/mathfimer_enhancing_mathematical_reasoning_by_expanding_reasoning_steps_through_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MathFimer: Enhancing Mathematical Reasoning by Expanding Reasoning Steps through Fill-in-the-Middle Task
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.11684](https://arxiv.org/abs/2502.11684)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: Mathematical Reasoning, Fill-in-the-Middle, Reasoning Step Expansion, Chain-of-Thought, Data Augmentation
+**Keywords**: Mathematical Reasoning, Fill-in-the-Middle, Reasoning Step Expansion, Chain-of-Thought, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/mathfimer_enhancing_mathematical_reasoning_by_expanding_reasoning_steps_through_/](https://en.papernotes.org/ICLR2026/llm_reasoning/mathfimer_enhancing_mathematical_reasoning_by_expanding_reasoning_steps_through_/)  
 
 ## TL;DR
 

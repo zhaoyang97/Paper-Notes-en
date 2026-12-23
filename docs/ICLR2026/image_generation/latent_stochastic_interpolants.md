@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d376b085bc2a69d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Stochastic Interpolants
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d376b085bc2a69d8
 **Code**: To be confirmed  
 **Area**: Image Generation / Generative Models  
 **Keywords**: Stochastic Interpolants, Latent space generation, Continuous-time ELBO, Diffusion bridge, Joint training  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/](https://en.papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/)  
 
 ## TL;DR
 This paper proposes **Latent Stochastic Interpolants (LSI)**, which utilizes a single ELBO objective derived from continuous time to bring the Stochastic Interpolants framework into an end-to-end jointly trained latent space. By optimizing the encoder, decoder, and the latent SI generative model together, LSI achieves FIDs comparable to pixel-space SI on ImageNet with significantly lower sampling FLOPs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d024b19b4ba86a6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Priors Guided Diffusion for Generating 3D Molecules in Low Data Regimes
 
 **Conference**: AAAI 2026
 **arXiv**: [2404.00962](https://arxiv.org/abs/2404.00962)  
 **Code**: N/A  
 **Area**: Medical Imaging / Molecule Generation
-**Keywords**: 3D molecule generation, diffusion models, out-of-distribution generalization, structural priors, drug design
+**Keywords**: 3D molecule generation, diffusion models, out-of-distribution generalization, structural priors, drug design  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/](https://en.papernotes.org/AAAI2026/computational_biology/distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/)  
 
 ## TL;DR
 

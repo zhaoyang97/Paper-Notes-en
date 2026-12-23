@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 24727904ee875bec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/ai_as_a_novel_ethical_agent_exploring_moral_judgments_by_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/ai_as_a_novel_ethical_agent_exploring_moral_judgments_by_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI as a Novel Ethical Agent: Exploring Moral Judgments by Large Language Models
 
 **Conference**: ACL 2025  
 **Area**: LLM/NLP  
-**Keywords**: AI ethics, moral judgment, large language models, moral reasoning, value alignment
+**Keywords**: AI ethics, moral judgment, large language models, moral reasoning, value alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/ai_as_a_novel_ethical_agent_exploring_moral_judgments_by_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/ai_as_a_novel_ethical_agent_exploring_moral_judgments_by_large_language_models/)  
 
 ## TL;DR
 This paper systematically explores the moral judgment capabilities of large language models (LLMs) as novel ethical agents. By constructing an evaluation benchmark covering multiple ethical frameworks, it reveals the preference patterns, consistency flaws, and cultural biases of LLMs in moral reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8b1068a841ddb6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/semantic_watermarking_reinvented_enhancing_robustness_and_generation_quality_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/semantic_watermarking_reinvented_enhancing_robustness_and_generation_quality_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Watermarking Reinvented: Enhancing Robustness and Generation Quality with Fourier Integrity
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.07647](https://arxiv.org/abs/2509.07647)  
 **Code**: [https://github.com/thomas11809/SFWMark](https://github.com/thomas11809/SFWMark)  
 **Area**: Diffusion Models / Digital Watermarking
-**Keywords**: semantic watermarking, latent-space Fourier watermarking, Hermitian symmetry, center-aware embedding, latent diffusion models
+**Keywords**: semantic watermarking, latent-space Fourier watermarking, Hermitian symmetry, center-aware embedding, latent diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/semantic_watermarking_reinvented_enhancing_robustness_and_generation_quality_wit/](https://en.papernotes.org/ICCV2025/image_generation/semantic_watermarking_reinvented_enhancing_robustness_and_generation_quality_wit/)  
 
 ## TL;DR
 

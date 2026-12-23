@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c3bb26093da18eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Min-k Sampling: Decoupling Truncation from Temperature Scaling via Relative Logit Dynamics
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11012](https://arxiv.org/abs/2604.11012)  
 **Code**: [https://github.com/YecanLee/Mink](https://github.com/YecanLee/Mink)  
 **Area**: LLM Evaluation  
-**Keywords**: Sampling Strategy, Temperature Invariance, Semantic Cliff Detection, Dynamic Truncation, Logit Space
+**Keywords**: Sampling Strategy, Temperature Invariance, Semantic Cliff Detection, Dynamic Truncation, Logit Space  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/](https://en.papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0836612e4474988b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Flow Optimization via Sequential Fine-Tuning for Molecular Design
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30610](https://arxiv.org/abs/2605.30610)  
 **Code**: To be confirmed  
 **Area**: Scientific Computing / Molecular Design / Generative Optimization  
-**Keywords**: Flow Matching Fine-tuning, Augmented Lagrangian, Constrained Generative Optimization, Molecular Design, KL Regularization
+**Keywords**: Flow Matching Fine-tuning, Augmented Lagrangian, Constrained Generative Optimization, Molecular Design, KL Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/](https://en.papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/)  
 
 ## TL;DR
 Addressing the scenario of "maximizing rewards (e.g., binding affinity, dipole moment) under hard domain constraints (e.g., synthetic accessibility, energy upper bounds)," this paper proposes the CFO algorithm. CFO decomposes constrained generative optimization into a sequence of standard KL-regularized fine-tuning subproblems using the Augmented Lagrangian method. By adaptively updating penalty factors $\rho_k$ and dual variables $\lambda_k$, CFO achieves provable convergence and significant Pareto improvements in reward-constraint trade-offs across low-dimensional toy tasks and FlowMol molecular design.

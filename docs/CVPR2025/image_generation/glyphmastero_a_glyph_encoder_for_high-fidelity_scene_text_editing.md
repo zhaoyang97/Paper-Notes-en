@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fbd3bf8dfcf1293
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # GlyphMastero: A Glyph Encoder for High-Fidelity Scene Text Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.04915](https://arxiv.org/abs/2505.04915)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Scene Text Editing, Glyph Encoder, Diffusion Models, Cross-Level Feature Fusion, Multilingual Text Generation
+**Keywords**: Scene Text Editing, Glyph Encoder, Diffusion Models, Cross-Level Feature Fusion, Multilingual Text Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/](https://en.papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/)  
 
 ## TL;DR
 Proposes GlyphMastero, a glyph encoder that leverages dual-stream (local character-level + global text line-level) feature extraction, cross-level attention interaction, and multi-scale FPN fusion to provide stroke-level precise glyph guidance for diffusion models, improving sentence accuracy by 18.02% and reducing FID by 53.28% in multilingual scene text editing.

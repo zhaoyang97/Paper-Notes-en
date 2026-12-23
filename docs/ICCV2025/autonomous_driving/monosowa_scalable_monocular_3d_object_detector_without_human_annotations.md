@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2cb79e6184dc8b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/monosowa_scalable_monocular_3d_object_detector_without_human_annotations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/monosowa_scalable_monocular_3d_object_detector_without_human_annotations/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonoSOWA: Scalable Monocular 3D Object Detector Without Human Annotations
 
 **Conference**: ICCV2025
 **arXiv**: [2501.09481](https://arxiv.org/abs/2501.09481)  
 **Code**: [github.com/jskvrna/MonoSOWA](https://github.com/jskvrna/MonoSOWA)  
 **Area**: Autonomous Driving
-**Keywords**: Monocular 3D Detection, Weak Supervision, Auto-Labeling, Pseudo-LiDAR, Annotation-Free
+**Keywords**: Monocular 3D Detection, Weak Supervision, Auto-Labeling, Pseudo-LiDAR, Annotation-Free  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/monosowa_scalable_monocular_3d_object_detector_without_human_annotations/](https://en.papernotes.org/ICCV2025/autonomous_driving/monosowa_scalable_monocular_3d_object_detector_without_human_annotations/)  
 
 ## TL;DR
 

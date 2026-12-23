@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e7b5be71a97412d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving LLM Safety Alignment with Dual-Objective Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.03710](https://arxiv.org/abs/2503.03710)  
 **Code**: [https://github.com/wicai24/DOOR-Alignment](https://github.com/wicai24/DOOR-Alignment)  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: Safety Alignment, Jailbreak Attack Defense, DPO Limitations, Dual-Objective Optimization, Token-level Weighting
+**Keywords**: Safety Alignment, Jailbreak Attack Defense, DPO Limitations, Dual-Objective Optimization, Token-level Weighting  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/](https://en.papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/)  
 
 ## TL;DR
 Through gradient analysis, this work reveals two major limitations of DPO in safety alignment (learning rate saturation and poor OOD generalization). It proposes the DOOR/W-DOOR dual-objective optimization framework (incorporating robust refusal training, targeted unlearning of harmful knowledge, and token-level weighting). On Llama-3-8B and Gemma-2-2B, this approach significantly reduces the attack success rate (ASR) of multiple jailbreak styles (such as prefilling, suffix, and multi-turn attacks) while preserving general capabilities.

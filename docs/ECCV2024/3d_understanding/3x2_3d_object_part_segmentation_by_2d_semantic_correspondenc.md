@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15ca84c9cb7d49ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3×2: 3D Object Part Segmentation by 2D Semantic Correspondences
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.09648](https://arxiv.org/abs/2407.09648)  
 **Code**: [https://ngailapdi.github.io/projects/3by2/](https://ngailapdi.github.io/projects/3by2/) (Project Page)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D part segmentation, diffusion features, semantic correspondence, training-free, SAM
+**Keywords**: 3D part segmentation, diffusion features, semantic correspondence, training-free, SAM  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/](https://en.papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/)  
 
 ## TL;DR
 Proposes a training-free 3D object part segmentation method, 3-By-2, which utilizes 2D semantic correspondences from diffusion models (DIFT) to transfer part labels from annotated 2D datasets or a small number of 3D annotated objects to 3D, achieving state-of-the-art (SOTA) performance under both zero-shot and few-shot settings.

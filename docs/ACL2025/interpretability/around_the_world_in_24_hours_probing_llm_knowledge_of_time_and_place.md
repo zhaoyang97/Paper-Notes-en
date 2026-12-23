@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce13a8515e2a85ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/around_the_world_in_24_hours_probing_llm_knowledge_of_time_and_place/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/around_the_world_in_24_hours_probing_llm_knowledge_of_time_and_place/) for clean math rendering, diagrams, and cross-venue search.
+
 # Around the World in 24 Hours: Probing LLM Knowledge of Time and Place
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: ce13a8515e2a85ca
 **Code**: [UhhDS/GeoTemp](https://github.com/UhhDS/GeoTemp)  
 **Area**: Interpretability  
 **Keywords**: Spatiotemporal reasoning, geographic knowledge, temporal reasoning, LLM evaluation, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/around_the_world_in_24_hours_probing_llm_knowledge_of_time_and_place/](https://en.papernotes.org/ACL2025/interpretability/around_the_world_in_24_hours_probing_llm_knowledge_of_time_and_place/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 210c791141784dc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2506.09215](https://arxiv.org/abs/2506.09215)  
 **Code**: [agbrothers/pooling](https://github.com/agbrothers/pooling)  
 **Area**: Transformer Robustness / Vector Pooling  
-**Keywords**: Transformer pooling, noise robustness, adaptive pooling, vector quantization, attention mechanism, reinforcement learning, vision Transformer
+**Keywords**: Transformer pooling, noise robustness, adaptive pooling, vector quantization, attention mechanism, reinforcement learning, vision Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/](https://en.papernotes.org/ICML2025/reinforcement_learning/robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/)  
 
 ## TL;DR
 

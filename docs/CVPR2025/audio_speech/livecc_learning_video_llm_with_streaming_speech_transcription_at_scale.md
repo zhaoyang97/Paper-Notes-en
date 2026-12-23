@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f002f00631bfddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/livecc_learning_video_llm_with_streaming_speech_transcription_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/livecc_learning_video_llm_with_streaming_speech_transcription_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.16030](https://arxiv.org/abs/2504.16030)  
 **Code**: [https://showlab.github.io/livecc](https://showlab.github.io/livecc)  
 **Area**: Audio & Speech / Video Understanding  
-**Keywords**: Streaming Video LLM, ASR Transcription, Real-time Commentating, Dense Interleaving, YouTube CC
+**Keywords**: Streaming Video LLM, ASR Transcription, Real-time Commentating, Dense Interleaving, YouTube CC  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/livecc_learning_video_llm_with_streaming_speech_transcription_at_scale/](https://en.papernotes.org/CVPR2025/audio_speech/livecc_learning_video_llm_with_streaming_speech_transcription_at_scale/)  
 
 ## TL;DR
 

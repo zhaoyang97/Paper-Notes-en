@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f2817f0c34053b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/banyan_improved_representation_learning_with_explicit_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/banyan_improved_representation_learning_with_explicit_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Banyan: Improved Representation Learning with Explicit Structure
 
 **Conference**: ICML 2025  
 **arXiv**: [2407.17771](https://arxiv.org/abs/2407.17771)  
 **Code**: [github.com/exlab-research/Banyan](https://github.com/exlab-research/Banyan)  
 **Area**: Graph Learning  
-**Keywords**: Recursive Neural Networks, Hierarchical Structure Learning, Semantic Representation, Diagonalised Message Passing, Entangled Trees
+**Keywords**: Recursive Neural Networks, Hierarchical Structure Learning, Semantic Representation, Diagonalised Message Passing, Entangled Trees  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/banyan_improved_representation_learning_with_explicit_structure/](https://en.papernotes.org/ICML2025/graph_learning/banyan_improved_representation_learning_with_explicit_structure/)  
 
 ## TL;DR
 

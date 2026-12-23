@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5117090be4ea71b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/adaptive_discretization_for_consistency_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/adaptive_discretization_for_consistency_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Discretization for Consistency Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17266](https://arxiv.org/abs/2510.17266)  
 **Code**: [GitHub](https://github.com/rainstonee/ADCM)  
 **Area**: Image Restoration
-**Keywords**: Consistency Model, Adaptive Discretization, Training Efficiency, Single-Step Generation, Lagrange Multiplier Method
+**Keywords**: Consistency Model, Adaptive Discretization, Training Efficiency, Single-Step Generation, Lagrange Multiplier Method  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/adaptive_discretization_for_consistency_models/](https://en.papernotes.org/NeurIPS2025/image_restoration/adaptive_discretization_for_consistency_models/)  
 
 ## TL;DR
 

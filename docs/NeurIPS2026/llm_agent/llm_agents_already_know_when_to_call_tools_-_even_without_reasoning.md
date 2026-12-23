@@ -14,13 +14,17 @@ date: "2026-11-30"
 content_hash: "2605092520000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Agents Already Know When to Call Tools - Even Without Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.09252](https://arxiv.org/abs/2605.09252)  
 **Code**: [https://github.com/Trustworthy-ML-Lab/when2tool](https://github.com/Trustworthy-ML-Lab/when2tool)  
 **Area**: LLM Agent  
-**Keywords**: Tool-Use Decisions, Agent Efficiency, Linear Probing, Probe&Prefill Steering, When2Tool Benchmark
+**Keywords**: Tool-Use Decisions, Agent Efficiency, Linear Probing, Probe&Prefill Steering, When2Tool Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/](https://en.papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_-_even_without_reasoning/)  
 
 ## TL;DR
 This paper demonstrates that tool necessity is linearly decodable from LLM hidden states prior to generation (AUROC 0.89–0.96) across model families even when verbalized reasoning fails, and introduces Probe&Prefill, a training-free steering method that slashes tool calls by 48% with only a 1.7% drop in accuracy.

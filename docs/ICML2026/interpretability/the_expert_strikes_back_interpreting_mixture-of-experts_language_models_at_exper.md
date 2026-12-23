@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df8657914038a429
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/the_expert_strikes_back_interpreting_mixture-of-experts_language_models_at_exper/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/the_expert_strikes_back_interpreting_mixture-of-experts_language_models_at_exper/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Expert Strikes Back: Interpreting Mixture-of-Experts Language Models at Expert Level
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.02178](https://arxiv.org/abs/2604.02178)  
 **Code**: https://github.com/jerryy33/MoE_analysis  
 **Area**: Mechanistic Interpretability / MoE LLMs  
-**Keywords**: Mixture-of-Experts, Polysemanticity, Sparse Routing, Auto-interpretability, Expert Specialization
+**Keywords**: Mixture-of-Experts, Polysemanticity, Sparse Routing, Auto-interpretability, Expert Specialization  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/the_expert_strikes_back_interpreting_mixture-of-experts_language_models_at_exper/](https://en.papernotes.org/ICML2026/interpretability/the_expert_strikes_back_interpreting_mixture-of-experts_language_models_at_exper/)  
 
 ## TL;DR
 This paper uses $k$-sparse probing to systematically compare the polysemanticity of MoE expert neurons versus dense FFN neurons. It finds that MoE naturally tends toward monosemanticity under sparse routing pressure. Consequently, the analysis unit is elevated from "neurons" to "entire experts." The authors use LLMs to automatically assign natural language labels to hundreds of experts, validate them through causal trigger experiments, and conclude that "experts are neither broad domain specialists nor token-level processors, but fine-grained task experts."

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a8a9c2395fa2e051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Power of Co-Occurrence in CLIP: A DualPrompt-Driven Method for Training-Free Zero-Shot Multi-Label Classification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QGXVZ0OPLy](https://openreview.net/forum?id=QGXVZ0OPLy)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Zero-shot Multi-label Classification, Label Co-occurrence, Causal Inference, Prompt Engineering
+**Keywords**: CLIP, Zero-shot Multi-label Classification, Label Co-occurrence, Causal Inference, Prompt Engineering  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/](https://en.papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/)  
 
 ## TL;DR
 This paper discovers that rewriting CLIP's discriminative prompts (containing only the target label) into "relational prompts" with co-occurring labels introduces co-occurrence information to improve multi-label recognition, but also causes CLIP to overfit co-occurrences and produce object hallucinations. Consequently, the authors model co-occurrence as a mediator using causal inference and derive a training-free calibration formula—simply adding the prediction scores of the discriminative and relational prompt paths (DualPrompt)—outperforming existing SOTA on MS-COCO and VG-256.

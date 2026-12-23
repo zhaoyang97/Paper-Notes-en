@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bb97b098ac23104
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/causal_inference/evaluating_counterfactual_strategic_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/causal_inference/evaluating_counterfactual_strategic_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Counterfactual Strategic Reasoning in Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2603.19167](https://arxiv.org/abs/2603.19167)  
 **Code**: https://github.com/dimjimitris/llm_gm_thesis  
 **Area**: LLM Reasoning / Game Evaluation / Counterfactual Robustness  
-**Keywords**: counterfactual games, strategic reasoning, Prisoner's Dilemma, Rock-Paper-Scissors, opponent comprehension
+**Keywords**: counterfactual games, strategic reasoning, Prisoner's Dilemma, Rock-Paper-Scissors, opponent comprehension  
+**Web**: [https://en.papernotes.org/ACL2026/causal_inference/evaluating_counterfactual_strategic_reasoning_in_large_language_models/](https://en.papernotes.org/ACL2026/causal_inference/evaluating_counterfactual_strategic_reasoning_in_large_language_models/)  
 
 ## TL;DR
 This paper evaluates the strategic adaptation capabilities of LLMs using label perturbations, payoff perturbations, and joint counterfactual versions of the Repeated Prisoner's Dilemma and Rock-Paper-Scissors. It finds that while many models appear proficient in familiar games, they continue to apply templated strategies even after payoff structures are altered.

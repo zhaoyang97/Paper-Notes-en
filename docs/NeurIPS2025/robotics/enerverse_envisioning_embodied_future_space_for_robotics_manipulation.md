@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 465b298c544cb9d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/enerverse_envisioning_embodied_future_space_for_robotics_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/enerverse_envisioning_embodied_future_space_for_robotics_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnerVerse: Envisioning Embodied Future Space for Robotics Manipulation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.01895](https://arxiv.org/abs/2501.01895)  
 **Code**: To be confirmed  
 **Area**: Robotics  
-**Keywords**: embodied AI, video diffusion, multi-view generation, robotic manipulation, 4D Gaussian Splatting
+**Keywords**: embodied AI, video diffusion, multi-view generation, robotic manipulation, 4D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/enerverse_envisioning_embodied_future_space_for_robotics_manipulation/](https://en.papernotes.org/NeurIPS2025/robotics/enerverse_envisioning_embodied_future_space_for_robotics_manipulation/)  
 
 ## TL;DR
 

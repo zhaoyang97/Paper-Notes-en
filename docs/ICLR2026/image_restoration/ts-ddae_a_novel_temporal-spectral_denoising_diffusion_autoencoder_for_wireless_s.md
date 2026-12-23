@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0101d7e0777e9559
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # TS-DDAE: A Novel Temporal-Spectral Denoising Diffusion AutoEncoder for Wireless Signal Recognition Model Pre-training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RKDkqkkZ5m](https://openreview.net/forum?id=RKDkqkkZ5m)  
 **Code**: https://github.com/BUPT-GAMMA/FoundWSR  
 **Area**: Image Restoration  
-**Keywords**: Wireless Signal Recognition, Diffusion AutoEncoder, Temporal-Spectral Dual-Domain, Self-Supervised Pre-training, Modulation Recognition
+**Keywords**: Wireless Signal Recognition, Diffusion AutoEncoder, Temporal-Spectral Dual-Domain, Self-Supervised Pre-training, Modulation Recognition  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/](https://en.papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/)  
 
 ## TL;DR
 To address Wireless Signal Recognition (WSR) pre-training, this work introduces the "noising-denoising" paradigm of diffusion models into signal self-supervision and proposes TS-DDAE. Gaussian noise is injected into IQ signals in both temporal and spectral domains simultaneously, followed by a joint restoration using a specialized dual-encoder TS-Net (temporal self-attention + spectral channel attention). The learned representations outperform the best baseline by an average of 1.32% across 4 datasets and multiple tasks like AMC/WTC, exceeding the AMC SOTA model IQFormer by approximately 8.75%.

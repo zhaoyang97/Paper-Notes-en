@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f16c3b94fa854e71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/text-to-image_models_leave_identifiable_signatures_implications_for_leaderboard_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/text-to-image_models_leave_identifiable_signatures_implications_for_leaderboard_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-to-Image Models Leave Identifiable Signatures: Implications for Leaderboard Security
 
 **Conference**: NeurIPS 2025 (Workshop: Lock-LLM)
 **arXiv**: [2510.06525](https://arxiv.org/abs/2510.06525)  
 **Code**: None  
 **Area**: AI Security / Image Generation
-**Keywords**: text-to-image models, leaderboard security, model de-anonymization, CLIP embeddings, adversarial manipulation
+**Keywords**: text-to-image models, leaderboard security, model de-anonymization, CLIP embeddings, adversarial manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/text-to-image_models_leave_identifiable_signatures_implications_for_leaderboard_/](https://en.papernotes.org/NeurIPS2025/image_generation/text-to-image_models_leave_identifiable_signatures_implications_for_leaderboard_/)  
 
 ## TL;DR
 

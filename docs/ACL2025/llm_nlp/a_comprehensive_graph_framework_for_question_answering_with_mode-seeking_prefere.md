@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a63098abd77e93f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Comprehensive Graph Framework for Question Answering with Mode-Seeking Preference Alignment
 
 **Conference**: ACL 2025 Findings  
 **arXiv**: [2506.17951](https://arxiv.org/abs/2506.17951)  
 **Code**: [https://github.com/tangquanwei/GraphMPA](https://github.com/tangquanwei/GraphMPA)  
 **Area**: LLM (Other)  
-**Keywords**: RAG, Hierarchical Document Graph, Preference Alignment, Mode-Seeking, Community Detection
+**Keywords**: RAG, Hierarchical Document Graph, Preference Alignment, Mode-Seeking, Community Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/](https://en.papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/)  
 
 ## TL;DR
 This paper proposes the GraphMPA framework, which achieves global document understanding by constructing a hierarchical document graph based on general similarity metrics, and introduces mode-seeking preference optimization to replace traditional DPO for more precise human preference alignment, comprehensively outperforming existing RAG methods across six QA datasets.

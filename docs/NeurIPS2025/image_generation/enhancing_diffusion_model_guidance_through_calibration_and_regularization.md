@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5a038d71ddd04e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/enhancing_diffusion_model_guidance_through_calibration_and_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/enhancing_diffusion_model_guidance_through_calibration_and_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Diffusion Model Guidance through Calibration and Regularization
 
 **Conference**: NeurIPS 2025 (SPIGM Workshop)
 **arXiv**: [2511.05844](https://arxiv.org/abs/2511.05844)  
 **Code**: [ajavid34/guided-info-diffusion](https://github.com/ajavid34/guided-info-diffusion)  
 **Area**: Image Generation
-**Keywords**: classifier guidance, diffusion model, f-divergence, calibration, conditional generation
+**Keywords**: classifier guidance, diffusion model, f-divergence, calibration, conditional generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/enhancing_diffusion_model_guidance_through_calibration_and_regularization/](https://en.papernotes.org/NeurIPS2025/image_generation/enhancing_diffusion_model_guidance_through_calibration_and_regularization/)  
 
 ## TL;DR
 

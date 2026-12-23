@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc470c03eefdcdc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlyLoRA: Boosting Task Decoupling and Parameter Efficiency via Implicit Rank-Wise Mixture-of-Experts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08396](https://arxiv.org/abs/2510.08396)  
 **Code**: [https://github.com/gfyddha/FlyLoRA](https://github.com/gfyddha/FlyLoRA)  
 **Area**: Code Intelligence
-**Keywords**: LoRA, MoE, Parameter-Efficient Fine-Tuning, Fly Olfactory Circuit, Model Merging
+**Keywords**: LoRA, MoE, Parameter-Efficient Fine-Tuning, Fly Olfactory Circuit, Model Merging  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/](https://en.papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/)  
 
 ## TL;DR
 Inspired by the fly olfactory circuit, FlyLoRA replaces the down-projection matrix $A$ in LoRA with a frozen sparse random projection and employs top-$k$ activation selection to realize implicit rank-wise MoE routing. This design eliminates routing parameters, reduces intra-task interference, and naturally supports multi-task model merging by exploiting the near-orthogonality of random projections.

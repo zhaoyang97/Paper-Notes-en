@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b54ec6cc9f07a28b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey on Foundation Language Models for Single-cell Biology
 
 **Conference**: ACL 2025 (Long Paper)  
 **Code**: None  
 **Area**: Computational Biology / NLP Cross-disciplinary  
 **Keywords**: single-cell biology, foundation language model, pre-trained language model, gene expression, tokenization  
+**Web**: [https://en.papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/](https://en.papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/)  
 
 ## TL;DR
 This is the first systematic survey of foundation language models for single-cell biology from a language modeling perspective. It categorizes existing works into two major groups: PLMs (pre-trained from scratch) and LLMs (leveraging existing large models). The paper comprehensively analyzes tokenization strategies, pre-training/fine-tuning paradigms, and downstream task systems, while highlighting key challenges in data quality, unified evaluation, and scaling laws.

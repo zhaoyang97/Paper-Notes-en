@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 115e853f685779ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differential Fine-Tuning Large Language Models Towards Better Diverse Reasoning Abilities
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aIhn4GhTBW](https://openreview.net/forum?id=aIhn4GhTBW)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Supervised Fine-Tuning / Multi-task Learning  
-**Keywords**: Differential Fine-Tuning, Parameter Sensitivity, Multi-task Conflict, Continual Learning, Reasoning Abilities
+**Keywords**: Differential Fine-Tuning, Parameter Sensitivity, Multi-task Conflict, Continual Learning, Reasoning Abilities  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/](https://en.papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/)  
 
 ## TL;DR
 This paper discovers that different reasoning abilities (math/code/logic/commonsense) correspond to their own "exclusive" key parameters within LLMs. It proposes DiFT (Differential SFT): first locating key parameter rows for each task using DSR scores, then updating only the union of these key parameters during mix-up fine-tuning, and only the current task's unique key parameters during continual fine-tuning. This approach preserves gains for each reasoning task while avoiding mutual interference during joint training.

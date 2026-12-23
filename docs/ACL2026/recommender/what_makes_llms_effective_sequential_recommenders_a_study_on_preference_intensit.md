@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36082d5853a5ca05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/what_makes_llms_effective_sequential_recommenders_a_study_on_preference_intensit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/what_makes_llms_effective_sequential_recommenders_a_study_on_preference_intensit/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes LLMs Effective Sequential Recommenders? A Study on Preference Intensity and Temporal Context
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.02261](https://arxiv.org/abs/2506.02261)  
 **Code**: [https://github.com/zyouyang/RecPO](https://github.com/zyouyang/RecPO)  
 **Area**: Recommender Systems  
-**Keywords**: Sequential Recommendation, Preference Alignment, Preference Intensity, Temporal Context, DPO
+**Keywords**: Sequential Recommendation, Preference Alignment, Preference Intensity, Temporal Context, DPO  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/what_makes_llms_effective_sequential_recommenders_a_study_on_preference_intensit/](https://en.papernotes.org/ACL2026/recommender/what_makes_llms_effective_sequential_recommenders_a_study_on_preference_intensit/)  
 
 ## TL;DR
 

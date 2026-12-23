@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd5182bfb94bc2c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReLaSH: Reconstructing Joint Latent Spaces for Efficient Generation of Synthetic Hypergraphs with Hyperlink Attributes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SG3kS2h44t](https://openreview.net/forum?id=SG3kS2h44t)  
 **Code**: None  
 **Area**: Graph Learning / Generative Models / Synthetic Data  
-**Keywords**: Hypergraph Generation, Hyperedge Attributes, Joint Latent Space, Likelihood-based Embedding, Score-based Diffusion
+**Keywords**: Hypergraph Generation, Hyperedge Attributes, Joint Latent Space, Likelihood-based Embedding, Score-based Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/](https://en.papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/)  
 
 ## TL;DR
 ReLaSH decomposes the generation of "attributed hypergraphs" into two steps: first, an **interpretable likelihood-based embedding model** compresses hyperedges and their attributes into a low-dimensional joint latent space; second, a **distribution-free score-based diffusion generator** reconstructs the data distribution within this low-dimensional space. This approach bypasses the curse of dimensionality associated with high-dimensional discrete structures and significantly outperforms general baselines such as VAE, GAN, and Diffusion on medical records, co-authorship, and recipe datasets.

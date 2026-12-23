@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: c4f8fad38a1a1d14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/discretized_gaussian_representation_for_tomographic_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/discretized_gaussian_representation_for_tomographic_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discretized Gaussian Representation for Tomographic Reconstruction
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: c4f8fad38a1a1d14
 - **Code**: [wskingdom/DGR](https://github.com/wskingdom/DGR)
 - **Area**: 3D Vision / CT Reconstruction
 - **Keywords**: CT Reconstruction, 3D Gaussian, Discretized Representation, Fast Volume Reconstruction, Sparse-View CT, Limited-Angle CT
+- **Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/discretized_gaussian_representation_for_tomographic_reconstruction/](https://en.papernotes.org/ICCV2025/medical_imaging/discretized_gaussian_representation_for_tomographic_reconstruction/)
 
 ## TL;DR
 

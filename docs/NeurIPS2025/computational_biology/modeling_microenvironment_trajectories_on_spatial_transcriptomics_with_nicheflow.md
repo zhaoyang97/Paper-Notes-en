@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c388c4d9ad65652b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/modeling_microenvironment_trajectories_on_spatial_transcriptomics_with_nicheflow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/modeling_microenvironment_trajectories_on_spatial_transcriptomics_with_nicheflow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Microenvironment Trajectories on Spatial Transcriptomics with NicheFlow
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: c388c4d9ad65652b
 **Authors**: Kristiyan Sakalyan, Alessandro Palma, Filippo Guerranti, Fabian J. Theis, Stephan Günnemann (TUM, Helmholtz Munich)
 **Code**: [Project Page](https://www.cs.cit.tum.de/daml/nicheflow)  
 **Area**: Image Generation
-**Keywords**: Spatial Transcriptomics, Microenvironment Trajectory Inference, Flow Matching, Optimal Transport, Point Cloud Generation, Cell Niche
+**Keywords**: Spatial Transcriptomics, Microenvironment Trajectory Inference, Flow Matching, Optimal Transport, Point Cloud Generation, Cell Niche  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/modeling_microenvironment_trajectories_on_spatial_transcriptomics_with_nicheflow/](https://en.papernotes.org/NeurIPS2025/computational_biology/modeling_microenvironment_trajectories_on_spatial_transcriptomics_with_nicheflow/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7a2e7e10585a886a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/chirp_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/chirp_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHIRP dataset: towards long-term, individual-level, behavioral monitoring of bird populations in the wild
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chan_CHIRP_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_populations_CVPR_2026_paper.html)  
 **Code**: https://github.com/alexhang212/CHIRP_Dataset  
 **Area**: Dataset / Animal Behavior Monitoring / Individual Re-identification  
-**Keywords**: Wild bird monitoring, Individual Re-identification, Behavior recognition, Color rings, Application-oriented evaluation
+**Keywords**: Wild bird monitoring, Individual Re-identification, Behavior recognition, Color rings, Application-oriented evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/chirp_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_p/](https://en.papernotes.org/CVPR2026/others/chirp_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_p/)  
 
 ## TL;DR
 To enable computer vision to truly serve long-term, individual-level behavioral monitoring of wild birds, this paper reconstructs the CHIRP dataset (concurrently covering Re-ID, action recognition, 2D keypoints, detection, and instance segmentation) using a wild population of Siberian Jays in Swedish Lapland across 9 years (2014–2022). It proposes an "application-oriented evaluation" paradigm centered on biological indicators such as "feeding rate" and "co-occurrence rate." Additionally, it introduces a baseline method, CORVID—a pipeline for individual recognition by identifying colored leg rings—which outperforms the animal Re-ID foundation model MegaDescriptor in Top-1 accuracy under "territory constraints."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ba8c92676798c20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Agent: Dynamic Discourse Trees for Non-Linear Dialogue
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05552](https://arxiv.org/abs/2604.05552)  
 **Code**: See GitHub (The abstract promises open-source datasets and code)  
 **Area**: LLM Agent  
-**Keywords**: Multi-turn dialogue, dynamic trees, topic switching, context compression, long-range dialogue
+**Keywords**: Multi-turn dialogue, dynamic trees, topic switching, context compression, long-range dialogue  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/](https://en.papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/)  
 
 ## TL;DR
 The authors propose Context-Agent, which models multi-turn dialogue history as a "forest of discourse trees" (where each tree represents an independent topic and each branch represent an instruction refinement/fork). Nodes are organized by navigational intent rather than semantic similarity. Accompanying the model is the NTM benchmark for evaluating non-linear long-range dialogues, demonstrating improved task completion rates and reduced token consumption across various LLMs.

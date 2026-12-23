@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 007961fa8ab23035
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/sticking_to_the_mean_detecting_sticky_tokens_in_text_embedding_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/sticking_to_the_mean_detecting_sticky_tokens_in_text_embedding_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sticking to the Mean: Detecting Sticky Tokens in Text Embedding Models
 
 **Conference**: ACL 2025 Main  
 **arXiv**: [2507.18171](https://arxiv.org/abs/2507.18171)  
 **Code**: [GitHub](https://github.com/March-7/StickyToken)  
 **Area**: Information Retrieval  
-**Keywords**: Text Embeddings, Sticky Tokens, Vocabulary Anomalies, Tokenization Robustness, Embedding Model Analysis
+**Keywords**: Text Embeddings, Sticky Tokens, Vocabulary Anomalies, Tokenization Robustness, Embedding Model Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/sticking_to_the_mean_detecting_sticky_tokens_in_text_embedding_models/](https://en.papernotes.org/ACL2025/information_retrieval/sticking_to_the_mean_detecting_sticky_tokens_in_text_embedding_models/)  
 
 ## TL;DR
 

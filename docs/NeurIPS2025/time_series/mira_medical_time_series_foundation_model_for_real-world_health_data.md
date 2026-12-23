@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc90d5396932593a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRA: Medical Time Series Foundation Model for Real-World Health Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07584](https://arxiv.org/abs/2506.07584)  
 **Code**: [GitHub](https://github.com/Microsoft/MIRA)  
 **Area**: Medical Signals
-**Keywords**: Time series foundation model, irregular sampling, medical signals, Neural ODE, Mixture-of-Experts
+**Keywords**: Time series foundation model, irregular sampling, medical signals, Neural ODE, Mixture-of-Experts  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/](https://en.papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/)  
 
 ## TL;DR
 

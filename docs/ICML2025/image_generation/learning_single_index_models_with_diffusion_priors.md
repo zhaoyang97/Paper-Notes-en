@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 833bb1ad60a3f18a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/learning_single_index_models_with_diffusion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/learning_single_index_models_with_diffusion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Single Index Models with Diffusion Priors
 
 **Conference**: ICML2025  
 **arXiv**: [2505.21135](https://arxiv.org/abs/2505.21135)  
 **Code**: Pending  
 **Area**: Diffusion Model Theory  
-**Keywords**: Diffusion Models, Signal Recovery, Single Index Models, Nonlinear Measurements, Inverse Problems, Compressed Sensing
+**Keywords**: Diffusion Models, Signal Recovery, Single Index Models, Nonlinear Measurements, Inverse Problems, Compressed Sensing  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/learning_single_index_models_with_diffusion_priors/](https://en.papernotes.org/ICML2025/image_generation/learning_single_index_models_with_diffusion_priors/)  
 
 ## TL;DR
 

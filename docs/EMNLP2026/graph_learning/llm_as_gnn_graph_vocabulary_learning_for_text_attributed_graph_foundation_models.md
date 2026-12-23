@@ -14,13 +14,17 @@ tags:
 content_hash: 93be0c9ec5b10eaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM as GNN: Graph Vocabulary Learning for Text-Attributed Graph Foundation Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.929/)  
 **Code**: [https://github.com/agiresearch/PromptGFM](https://github.com/agiresearch/PromptGFM)  
 **Area**: Graph Learning  
-**Keywords**: text-attributed graphs, graph foundation models, prompt-based GNN, graph vocabulary learning, prefix tree constrained decoding
+**Keywords**: text-attributed graphs, graph foundation models, prompt-based GNN, graph vocabulary learning, prefix tree constrained decoding  
+**Web**: [https://en.papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/](https://en.papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/)  
 
 ## TL;DR
 PromptGFM replaces traditional decoupled embedding-based GNN-LLM architectures by replicating the complete GNN workflow—neighbor sampling, aggregate-update, and contrastive optimization—entirely within the text space via structured prompting, and establishes an OOV-free language-based graph vocabulary paired with prefix tree constrained decoding for versatile cross-graph and cross-task foundation modeling.

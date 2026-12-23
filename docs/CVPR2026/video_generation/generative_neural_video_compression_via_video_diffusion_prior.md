@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88f9ba574282c4bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/generative_neural_video_compression_via_video_diffusion_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/generative_neural_video_compression_via_video_diffusion_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Neural Video Compression via Video Diffusion Prior
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.05016](https://arxiv.org/abs/2512.05016)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Video compression, video diffusion models, flow matching, perceptual quality, temporal consistency
+**Keywords**: Video compression, video diffusion models, flow matching, perceptual quality, temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/generative_neural_video_compression_via_video_diffusion_prior/](https://en.papernotes.org/CVPR2026/video_generation/generative_neural_video_compression_via_video_diffusion_prior/)  
 
 ## TL;DR
 

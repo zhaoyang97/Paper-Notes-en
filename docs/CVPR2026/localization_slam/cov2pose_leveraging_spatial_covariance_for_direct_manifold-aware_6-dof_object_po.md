@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c488e49b5b670376
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cov2Pose: Leveraging Spatial Covariance for Direct Manifold-aware 6-DoF Object Pose Estimation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c488e49b5b670376
 **Code**: None (Not provided by the paper)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 6-DoF Pose Estimation, Spatial Covariance, SPD Manifold, Cholesky Decomposition, Direct Pose Regression  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/](https://en.papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/)  
 
 ## TL;DR
 For 6-DoF object pose estimation from a single RGB image, this paper proposes Cov2Pose: using **spatial covariance pooling** to encode backbone features into a Symmetric Positive Definite (SPD) matrix to preserve second-order statistics, which is then compressed into a compact SPD code via manifold-aware BiMap+ReEig layers. Finally, a **differentiable Cholesky decomposition** maps the SPD matrix one-to-one into continuous 6D rotation + translation for direct end-to-end pose regression, achieving SOTA among direct regression methods on LM/LM-O/YCB-V.

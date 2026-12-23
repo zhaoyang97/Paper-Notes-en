@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e55d211f46638af0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Gap Between Human Motion and Action Semantics via Kinematic Phrases
 
 **Conference**: ECCV 2024  
 **arXiv**: [2310.04189](https://arxiv.org/abs/2310.04189)  
 **Code**: [https://foruck.github.io/KP/](https://foruck.github.io/KP/)  
 **Area**: Human Understanding / Motion Generation  
-**Keywords**: Kinematic Phrases, Action Semantics, Motion Generation Evaluation, Motion Understanding, Intermediate Representation
+**Keywords**: Kinematic Phrases, Action Semantics, Motion Generation Evaluation, Motion Understanding, Intermediate Representation  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/](https://en.papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)  
 
 ## TL;DR
 

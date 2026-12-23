@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 19f48c5dc8cd63d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Holistic Modeling for Video Frame Interpolation with Auto-regressive Diffusion Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 19f48c5dc8cd63d4
 **Code**: https://github.com/xypeng9903/LDF-VFI  
 **Area**: Video Generation / Video Frame Interpolation / Diffusion Models  
 **Keywords**: Video Frame Interpolation, Auto-regressive Diffusion, Diffusion Forcing, Sparse Attention, 4K Scalability  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/](https://en.papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/)  
 
 ## TL;DR
 LDF-VFI transforms Video Frame Interpolation (VFI) from "independent triplet processing" to "unified holistic modeling." By using an auto-regressive Diffusion Transformer, it synthesizes all frames within a temporal block simultaneously. Coupled with skip-concatenate sampling to suppress auto-regressive error accumulation, and sparse attention with tiled VAE for training-free 4K generalization, it achieves SOTA in long-video temporal consistency.

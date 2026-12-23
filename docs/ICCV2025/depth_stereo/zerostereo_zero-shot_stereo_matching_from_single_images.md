@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a50653ad2ab0dc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/zerostereo_zero-shot_stereo_matching_from_single_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/zerostereo_zero-shot_stereo_matching_from_single_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeroStereo: Zero-shot Stereo Matching from Single Images
 
 **Conference**: ICCV2025  
 **arXiv**: [2501.08654](https://arxiv.org/abs/2501.08654)  
 **Code**: [GitHub](https://github.com/Windsrain/ZeroStereo)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: stereo matching, zero-shot generalization, diffusion inpainting, monocular depth estimation, view synthesis
+**Keywords**: stereo matching, zero-shot generalization, diffusion inpainting, monocular depth estimation, view synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/zerostereo_zero-shot_stereo_matching_from_single_images/](https://en.papernotes.org/ICCV2025/depth_stereo/zerostereo_zero-shot_stereo_matching_from_single_images/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c1f6054ec9b2381
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Reflections: Probing Video Representations with Text Alignment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.02767](https://arxiv.org/abs/2511.02767)  
 **Code**: [https://video-prh.github.io](https://video-prh.github.io)  
 **Area**: Interpretability / Representation Learning  
-**Keywords**: Video representation alignment, Platonic Representation Hypothesis, Test-time scaling laws, Cross-modal alignment, Self-supervised learning
+**Keywords**: Video representation alignment, Platonic Representation Hypothesis, Test-time scaling laws, Cross-modal alignment, Self-supervised learning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/](https://en.papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/)  
 
 ## TL;DR
 

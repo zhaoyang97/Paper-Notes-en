@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c17d6a0147fe8616
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/personalive_expressive_portrait_image_animation_for_live_streaming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/personalive_expressive_portrait_image_animation_for_live_streaming/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersonaLive! Expressive Portrait Image Animation for Live Streaming
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PersonaLive_Expressive_Portrait_Image_Animation_for_Live_Streaming_CVPR_2026_paper.html)  
 **Code**: https://github.com/GVCLab/PersonaLive  
 **Area**: Video Generation / Portrait Animation  
-**Keywords**: Portrait Animation, Diffusion Distillation, Streaming Generation, Real-time Inference, Live Streaming
+**Keywords**: Portrait Animation, Diffusion Distillation, Streaming Generation, Real-time Inference, Live Streaming  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/personalive_expressive_portrait_image_animation_for_live_streaming/](https://en.papernotes.org/CVPR2026/video_generation/personalive_expressive_portrait_image_animation_for_live_streaming/)  
 
 ## TL;DR
 PersonaLive introduces a three-stage pipeline—"Hybrid Motion Control + Few-step Appearance Distillation + Micro-chunk Autoregressive Streaming Generation"—to compress diffusion-based portrait animation from offline models requiring 20+ denoising steps and second-level latency to a real-time system capable of 4-step denoising with 15.82 FPS and 0.253s latency. This represents a 7–22× speedup over previous diffusion methods while delivering superior temporal stability for long sequences.

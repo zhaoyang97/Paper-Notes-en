@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8e13f24cff89000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/a_computational_method_for_measuring_34open_codes34_in_qualitative_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/a_computational_method_for_measuring_34open_codes34_in_qualitative_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Computational Method for Measuring "Open Codes" in Qualitative Analysis
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2411.12142](https://arxiv.org/abs/2411.12142)  
 **Code**: [GitHub](https://github.com/) (Open-source package)  
 **Area**: LLM (Other)  
-**Keywords**: Inductive Coding, Qualitative Analysis, LLM-assisted Evaluation, Code Space Aggregation, Team Collaboration Evaluation
+**Keywords**: Inductive Coding, Qualitative Analysis, LLM-assisted Evaluation, Code Space Aggregation, Team Collaboration Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/a_computational_method_for_measuring_34open_codes34_in_qualitative_analysis/](https://en.papernotes.org/ACL2026/llm_nlp/a_computational_method_for_measuring_34open_codes34_in_qualitative_analysis/)  
 
 ## TL;DR
 

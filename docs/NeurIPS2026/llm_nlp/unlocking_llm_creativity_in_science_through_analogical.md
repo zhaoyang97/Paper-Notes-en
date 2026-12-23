@@ -13,13 +13,17 @@ tags:
   - "AI for Science"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking LLM Creativity in Science through Analogical Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11258](https://arxiv.org/abs/2605.11258)  
 **Code**: [https://github.com/andrew7shen/ar_science](https://github.com/andrew7shen/ar_science)  
 **Area**: LLM & NLP  
-**Keywords**: analogical reasoning, mode collapse, open-ended solution generation, autonomous scientific discovery, cross-domain knowledge transfer
+**Keywords**: analogical reasoning, mode collapse, open-ended solution generation, autonomous scientific discovery, cross-domain knowledge transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/](https://en.papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/)  
 
 ## TL;DR
 Addressing the pervasive mode collapse of large language models in open-ended scientific problem-solving, this paper introduces an analogical reasoning (AR) framework based on cognitive structure-mapping theory that maps cross-domain object-relation topologies to unlock diverse, novel solutions, demonstrating substantial quantitative gains across four real-world biomedical benchmarks.

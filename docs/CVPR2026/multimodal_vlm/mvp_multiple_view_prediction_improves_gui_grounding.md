@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 644e49f702a0db7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVP: Multiple View Prediction Improves GUI Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MVP_Multiple_View_Prediction_Improves_GUI_Grounding_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZJUSCL/MVP (Available)  
 **Area**: Multimodal VLM / GUI Agent  
-**Keywords**: GUI grounding, multi-view reasoning, training-free, attention cropping, coordinate clustering
+**Keywords**: GUI grounding, multi-view reasoning, training-free, attention cropping, coordinate clustering  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/)  
 
 ## TL;DR
 To address the instability where "minor screenshot perturbations cause drastic coordinate prediction jumps" in GUI grounding models, this paper proposes the training-free MVP framework. It crops multiple sub-views using instruction-vision attention for independent prediction, then performs spatial clustering on these coordinates, selecting the center of the largest cluster as the final output. It improves Qwen3VL-32B from 55.3 to 74.0 on ScreenSpot-Pro.

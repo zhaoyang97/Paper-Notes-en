@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b46fc7791443cb99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Per-Image Low-Rank to Encoding Mismatch: Rethinking Feature Distillation in Vision Transformers
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.15572](https://arxiv.org/abs/2511.15572)  
 **Code**: Yes (paper supplementary)  
 **Area**: Model Compression / Knowledge Distillation / Vision Transformer  
-**Keywords**: Feature Distillation, ViT Compression, Subspace Rotation, Spectral Energy Pattern, Latent Capacity Bottleneck
+**Keywords**: Feature Distillation, ViT Compression, Subspace Rotation, Spectral Energy Pattern, Latent Capacity Bottleneck  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/](https://en.papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/)  
 
 ## TL;DR
 The authors utilize a three-perspective diagnostic—sample-wise SVD, dataset-level PCA, and token-level Spectral Energy Pattern (SEP)—to reveal a seemingly paradoxical ViT representation geometry: "while per-image feature matrices are low-rank, the shared subspace across the dataset is nearly full-rank, and single-token spectral bandwidth approaches 100%." Based on this, they propose two minimalist patches, Lift (retaining a lifting projector at inference) and WideLast (widening only the final block to the teacher's width), which boost vanilla MSE feature distillation from 74.86% to 78.23% for DeiT-Tiny $\leftarrow$ CaiT-S24.

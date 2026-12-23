@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b1248cb3229b371
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeSeriesExamAgent: Creating Time Series Reasoning Benchmarks at Scale
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DewXWSvQPH](https://openreview.net/forum?id=DewXWSvQPH)  
 **Code**: https://github.com/magwiazda/TimeSeriesExamAgent  
 **Area**: Time Series / Benchmarking / LLM Reasoning / Agent  
-**Keywords**: Time series reasoning, automated item generation, multi-agent, LLM-as-Judge, domain benchmark
+**Keywords**: Time series reasoning, automated item generation, multi-agent, LLM-as-Judge, domain benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/](https://en.papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/)  
 
 ## TL;DR
 This paper proposes a "scalable benchmark creation" methodology: first, a domain-agnostic TimeSeriesExam multiple-choice benchmark is constructed using manual templates and synthetic time series. Then, the TimeSeriesExamAgent multi-agent framework extends this paradigm to any real-world dataset. By having a generator LLM write "item templates" (Python functions) and passing them through three-stage verification, the framework automatically generates domain-specific reasoning questions with diversity comparable to manual benchmarks. Experiments reveal that even the strongest VLMs achieve an average accuracy of only 51.5% on these tasks.

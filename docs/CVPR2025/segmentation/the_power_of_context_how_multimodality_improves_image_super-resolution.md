@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4d103413a5d4240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/the_power_of_context_how_multimodality_improves_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/the_power_of_context_how_multimodality_improves_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Power of Context: How Multimodality Improves Image Super-Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14503](https://arxiv.org/abs/2503.14503)  
 **Code**: [Project Page](https://mmsr.kfmei.com/)  
 **Area**: Image Super-Resolution / Image Segmentation  
-**Keywords**: Multimodal Super-Resolution, Diffusion Models, Classifier-Free Guidance, Multimodal Fusion, Image Restoration
+**Keywords**: Multimodal Super-Resolution, Diffusion Models, Classifier-Free Guidance, Multimodal Fusion, Image Restoration  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/the_power_of_context_how_multimodality_improves_image_super-resolution/](https://en.papernotes.org/CVPR2025/segmentation/the_power_of_context_how_multimodality_improves_image_super-resolution/)  
 
 ## TL;DR
 

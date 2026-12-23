@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a647d9e0a0e3df17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/mv-math_evaluating_multimodal_math_reasoning_in_multi-visual_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/mv-math_evaluating_multimodal_math_reasoning_in_multi-visual_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # MV-MATH: Evaluating Multimodal Math Reasoning in Multi-Visual Contexts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20808](https://arxiv.org/abs/2502.20808)  
 **Code**: [https://eternal8080.github.io/MV-MATH.github.io/](https://eternal8080.github.io/MV-MATH.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Multi-image math reasoning, multimodal benchmark, K-12 mathematics, multi-image understanding, MLLM evaluation
+**Keywords**: Multi-image math reasoning, multimodal benchmark, K-12 mathematics, multi-image understanding, MLLM evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/mv-math_evaluating_multimodal_math_reasoning_in_multi-visual_contexts/](https://en.papernotes.org/CVPR2025/vlm_reasoning/mv-math_evaluating_multimodal_math_reasoning_in_multi-visual_contexts/)  
 
 ## TL;DR
 

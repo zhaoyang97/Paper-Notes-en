@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c634410a1f34417
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Tree-based Search
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 6c634410a1f34417
 **Code**: https://github.com/smiles724/DeepSearch  
 **Area**: Reinforcement Learning / RLVR / LLM Reasoning  
 **Keywords**: Verifiable Rewards, Monte Carlo Tree Search, Training-time Search, Mathematical Reasoning, Tree-GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/](https://en.papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/)  
 
 ## TL;DR
 DeepSearch shifts MCTS from the inference phase forward into the RLVR training loop, utilizing global frontier selection, confident error trajectory supervision, and replay buffer caching to enhance exploration efficiency in mathematical reasoning. It surpasses extended training baselines on a 1.5B model with a 62.95% average accuracy while significantly reducing GPU overhead.

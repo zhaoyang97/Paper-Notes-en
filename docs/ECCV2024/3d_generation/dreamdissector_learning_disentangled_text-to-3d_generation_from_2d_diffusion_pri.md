@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d4d350a67528348
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/dreamdissector_learning_disentangled_text-to-3d_generation_from_2d_diffusion_pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/dreamdissector_learning_disentangled_text-to-3d_generation_from_2d_diffusion_pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamDissector: Learning Disentangled Text-to-3D Generation from 2D Diffusion Priors
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.16260](https://arxiv.org/abs/2407.16260)  
 **Code**: Based on [threestudio](https://github.com/threestudio-project/threestudio)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D, NeRF Disentanglement, Diffusion Models, Score Distillation Sampling, 3D Editing
+**Keywords**: Text-to-3D, NeRF Disentanglement, Diffusion Models, Score Distillation Sampling, 3D Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/dreamdissector_learning_disentangled_text-to-3d_generation_from_2d_diffusion_pri/](https://en.papernotes.org/ECCV2024/3d_generation/dreamdissector_learning_disentangled_text-to-3d_generation_from_2d_diffusion_pri/)  
 
 ## TL;DR
 

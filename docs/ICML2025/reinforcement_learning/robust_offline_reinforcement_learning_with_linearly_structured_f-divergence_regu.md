@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e33804a58e127c32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/robust_offline_reinforcement_learning_with_linearly_structured_f-divergence_regu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/robust_offline_reinforcement_learning_with_linearly_structured_f-divergence_regu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Offline Reinforcement Learning with Linearly Structured f-Divergence Regularization
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.18612](https://arxiv.org/abs/2411.18612)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: robust offline RL, f-divergence regularization, linear structure, d-rectangular, pessimistic value iteration
+**Keywords**: robust offline RL, f-divergence regularization, linear structure, d-rectangular, pessimistic value iteration  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/robust_offline_reinforcement_learning_with_linearly_structured_f-divergence_regu/](https://en.papernotes.org/ICML2025/reinforcement_learning/robust_offline_reinforcement_learning_with_linearly_structured_f-divergence_regu/)  
 
 ## TL;DR
 

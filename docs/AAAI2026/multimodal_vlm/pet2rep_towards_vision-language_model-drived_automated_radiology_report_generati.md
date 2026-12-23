@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5da36c8cc1dee49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/pet2rep_towards_vision-language_model-drived_automated_radiology_report_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/pet2rep_towards_vision-language_model-drived_automated_radiology_report_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # PET2Rep: Towards Vision-Language Model-Driven Automated Radiology Report Generation for Positron Emission Tomography
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04062](https://arxiv.org/abs/2508.04062)  
 **Code**: [https://github.com/YichiZhang98/PET2Rep](https://github.com/YichiZhang98/PET2Rep)  
 **Area**: Multimodal VLM
-**Keywords**: PET imaging, radiology report generation, vision-language model, benchmark evaluation, clinical efficacy metrics
+**Keywords**: PET imaging, radiology report generation, vision-language model, benchmark evaluation, clinical efficacy metrics  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/pet2rep_towards_vision-language_model-drived_automated_radiology_report_generati/](https://en.papernotes.org/AAAI2026/multimodal_vlm/pet2rep_towards_vision-language_model-drived_automated_radiology_report_generati/)  
 
 ## TL;DR
 

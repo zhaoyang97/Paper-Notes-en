@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ef5cbe11d0ff92bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # LucidFlux: Caption-Free Photo-Realistic Image Restoration via a Large-Scale Diffusion Transformer
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qrCAGOE483](https://openreview.net/forum?id=qrCAGOE483)  
 **Code**: https://github.com/W2GenAI-Lab/LucidFlux  
 **Area**: Image Restoration  
-**Keywords**: Image Restoration, Diffusion Transformer, Caption-Free Semantic Alignment, Flux.1, Data Filtering
+**Keywords**: Image Restoration, Diffusion Transformer, Caption-Free Semantic Alignment, Flux.1, Data Filtering  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/](https://en.papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/)  
 
 ## TL;DR
 LucidFlux utilizes a frozen 12B Flux.1 large-scale Diffusion Transformer for real-world image restoration. By employing a dual-branch conditioner, timestep-layer adaptive modulation, SigLIP-based caption-free semantic alignment, and large-scale high-quality data filtering, it achieves superior perceptual quality and semantic consistency across multiple real-world and synthetic degradation benchmarks.

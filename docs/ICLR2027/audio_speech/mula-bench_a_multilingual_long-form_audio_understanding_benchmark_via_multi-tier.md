@@ -16,6 +16,9 @@ content_hash: 6eb82d16cb5e7d79
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuLA-Bench: A Multilingual Long-Form Audio Understanding Benchmark via Multi-Tier Auditing
 
 **Conference**: ICLR 2027  
@@ -23,7 +26,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Hx3GpkaQ5T](https://openreview.net/forum?id=Hx3GpkaQ5T)  
 **Code**: [https://github.com/QwenLM/Omnilingua-Bench/tree/main/MuLA-Bench](https://github.com/QwenLM/Omnilingua-Bench/tree/main/MuLA-Bench)  
 **Area**: Audio & Speech  
-**Keywords**: Long-Form Audio Understanding, Multilingual Audio Benchmark, Acoustic Evidence Grounding, Multi-Tier Auditing, Temporal Localization
+**Keywords**: Long-Form Audio Understanding, Multilingual Audio Benchmark, Acoustic Evidence Grounding, Multi-Tier Auditing, Temporal Localization  
+**Web**: [https://en.papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/](https://en.papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/)  
 
 ## TL;DR
 MuLA-Bench introduces 5,038 open-ended questions over 1,769 in-the-wild recordings (1,377.9 hours) spanning 16 native languages and 8 domains through a dual-track design and multi-tier automated plus expert auditing, exposing conditional multilingual difficulty, operation-dependent acoustic-semantic gaps, and clock-alignment failures across ten audio-language models.

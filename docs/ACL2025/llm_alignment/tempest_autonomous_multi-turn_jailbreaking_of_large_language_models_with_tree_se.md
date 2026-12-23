@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 210aca1d4acecacf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tempest: Autonomous Multi-Turn Jailbreaking of Large Language Models with Tree Search
 
 **Conference**: ACL 2025 Main  
 **arXiv**: [2503.10619](https://arxiv.org/abs/2503.10619)  
 **Code**: None  
 **Area**: RLHF Alignment / AI Safety  
-**Keywords**: Multi-turn jailbreak attacks, tree search, partial compliance tracking, LLM safety, red teaming
+**Keywords**: Multi-turn jailbreak attacks, tree search, partial compliance tracking, LLM safety, red teaming  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/](https://en.papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/)  
 
 ## TL;DR
 

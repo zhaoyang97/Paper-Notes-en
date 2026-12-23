@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54b84dc930327ff2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/implicit_counterfactual_learning_for_audio-visual_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/implicit_counterfactual_learning_for_audio-visual_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Counterfactual Learning for Audio-Visual Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20740](https://arxiv.org/abs/2507.20740)  
 **Code**: N/A  
 **Area**: Semantic Segmentation / Audio-Visual Segmentation
-**Keywords**: audio-visual segmentation, counterfactual learning, cross-modal alignment, implicit text bridging, contrastive learning
+**Keywords**: audio-visual segmentation, counterfactual learning, cross-modal alignment, implicit text bridging, contrastive learning  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/implicit_counterfactual_learning_for_audio-visual_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/implicit_counterfactual_learning_for_audio-visual_segmentation/)  
 
 ## TL;DR
 

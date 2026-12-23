@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e680231752f04fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/distime_distribution-based_time_representation_for_video_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/distime_distribution-based_time_representation_for_video_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisTime: Distribution-based Time Representation for Video Large Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.24329](https://arxiv.org/abs/2505.24329)  
 **Code**: [GitHub](https://github.com/josephzpng/DisTime)  
 **Area**: Video Understanding / Temporal Grounding
-**Keywords**: Video-LLM, time representation, distribution-based decoding, temporal grounding, time-sensitive datasets
+**Keywords**: Video-LLM, time representation, distribution-based decoding, temporal grounding, time-sensitive datasets  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/distime_distribution-based_time_representation_for_video_large_language_models/](https://en.papernotes.org/ICCV2025/video_understanding/distime_distribution-based_time_representation_for_video_large_language_models/)  
 
 ## TL;DR
 

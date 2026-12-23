@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3450a7dcbc6aefa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # FrugalRAG: Less is More in RL Finetuning for Multi-hop Question Answering
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uQKtwdJN0o](https://openreview.net/forum?id=uQKtwdJN0o)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval / RAG / Multi-hop Question Answering  
-**Keywords**: Retrieval-Augmented Generation, Multi-hop QA, Reinforcement Learning Finetuning, Adaptive Retrieval, Test-time Compute
+**Keywords**: Retrieval-Augmented Generation, Multi-hop QA, Reinforcement Learning Finetuning, Adaptive Retrieval, Test-time Compute  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/](https://en.papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/)  
 
 ## TL;DR
 FrugalRAG proposes a two-stage "Explore-then-Frugal" finetuning framework: the first stage uses supervised finetuning (SFT) to transform a small model into an exploratory policy that maximizes evidence recall through multiple retrieval queries; the second stage applies GRPO reinforcement learning (RL) to teach the model to "decide when to stop based on question difficulty." Consequently, on multi-hop QA tasks like HotPotQA, it reduces the number of retrievals by nearly half using only 1,000 training samples while maintaining or even improving answer accuracy.

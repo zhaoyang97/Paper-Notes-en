@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81f49fd5770dd8e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExPLAIND: Unifying Model, Data, and Training Attribution to Study Model Behavior
 
 **Conference**: ICML2026  
 **arXiv**: [2505.20076](https://arxiv.org/abs/2505.20076)  
 **Code**: https://github.com/mainlp/explaind  
 **Area**: Interpretability  
-**Keywords**: Path Kernel, Attribution, Training Dynamics, Grokking, Influence Scores
+**Keywords**: Path Kernel, Attribution, Training Dynamics, Grokking, Influence Scores  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/](https://en.papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/)  
 
 ## TL;DR
 ExPLAIND unifies three traditionally separate interpretability strands—"model component attribution, data attribution, and training trajectory attribution"—into a single theoretical framework. By strictly rewriting models trained with AdamW as kernel machines (an extension of the Exact Path Kernel, EPK), it derives additive influence scores indexed by parameter/sample/training step. These can be accumulated along any dimension to explain model behavior at any granularity, newly characterizing the learning phases of Grokking and the two-stage dynamics of EuroLLM pre-training.

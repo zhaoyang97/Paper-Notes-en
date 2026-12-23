@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1703969c6d9ee4ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Reasoning in Large Multimodal Models via Activation Replay
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.19972](https://arxiv.org/abs/2511.19972)  
 **Code**: https://github.com/latentcraft/replay.git  
 **Area**: Multimodal VLM / LLM Reasoning / Reinforcement Learning  
-**Keywords**: RLVR, Activation Replay, Low-entropy Activation, Logit Lens, Test-time Optimization
+**Keywords**: RLVR, Activation Replay, Low-entropy Activation, Logit Lens, Test-time Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/](https://en.papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/)  
 
 ## TL;DR
 The authors use logit lens to discover that RLVR post-training "excessively" perturbs low-entropy input activations of large multimodal models (LMMs). They propose Activation Replay, a training-free test-time method that optimizes a set of learnable visual tokens to pull the low-entropy activations of the RLVR model back to the base model's distribution, achieving consistent gains across mathematics, o3-style visual agents, and video reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33b25a3b6da3b565
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumT DumT: Measuring and Controlling Human-like Language in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13259](https://arxiv.org/abs/2502.13259)  
 **Code**: [github.com/myracheng/humtdumt](https://github.com/myracheng/humtdumt)  
 **Area**: NLP Generation / Human-Computer Interaction / AI Safety  
-**Keywords**: human-like tone, anthropomorphism, DPO, social perception, user preference
+**Keywords**: human-like tone, anthropomorphism, DPO, social perception, user preference  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/](https://en.papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/)  
 
 ## TL;DR
 

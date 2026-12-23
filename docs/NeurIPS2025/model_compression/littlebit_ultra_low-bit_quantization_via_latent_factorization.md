@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5350754cc579b7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/littlebit_ultra_low-bit_quantization_via_latent_factorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/littlebit_ultra_low-bit_quantization_via_latent_factorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LittleBit: Ultra Low-Bit Quantization via Latent Factorization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13771](https://arxiv.org/abs/2506.13771)  
 **Code**: [Available](https://github.com/SamsungLabs/LittleBit)  
 **Area**: Model Compression
-**Keywords**: Ultra low-bit quantization, low-rank factorization, binarization, sub-1-bit, LLM compression
+**Keywords**: Ultra low-bit quantization, low-rank factorization, binarization, sub-1-bit, LLM compression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/littlebit_ultra_low-bit_quantization_via_latent_factorization/](https://en.papernotes.org/NeurIPS2025/model_compression/littlebit_ultra_low-bit_quantization_via_latent_factorization/)  
 
 ## TL;DR
 

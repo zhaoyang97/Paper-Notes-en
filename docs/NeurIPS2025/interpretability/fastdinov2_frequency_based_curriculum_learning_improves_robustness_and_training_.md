@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 646508eff0fafd4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/fastdinov2_frequency_based_curriculum_learning_improves_robustness_and_training_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/fastdinov2_frequency_based_curriculum_learning_improves_robustness_and_training_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastDINOv2: Frequency Based Curriculum Learning Improves Robustness and Training Speed
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.03779](https://arxiv.org/abs/2507.03779)  
 **Code**: Available (github.com/KevinZ0217/fast_dinov2)  
 **Area**: Interpretability
-**Keywords**: DINOv2, curriculum learning, frequency bias, robustness, training acceleration
+**Keywords**: DINOv2, curriculum learning, frequency bias, robustness, training acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/fastdinov2_frequency_based_curriculum_learning_improves_robustness_and_training_/](https://en.papernotes.org/NeurIPS2025/interpretability/fastdinov2_frequency_based_curriculum_learning_improves_robustness_and_training_/)  
 
 ## TL;DR
 

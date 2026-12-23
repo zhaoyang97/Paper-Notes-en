@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5de8dba6ebff4e5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaGS: A Meta-Learned Gaussian-Phong Model for Out-of-Distribution 3D Scene Relighting
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2405.20791](https://arxiv.org/abs/2405.20791)  
 **Code**: Unavailable  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D relighting, out-of-distribution generalization, meta-learning, 3D Gaussian splatting, Blinn-Phong model
+**Keywords**: 3D relighting, out-of-distribution generalization, meta-learning, 3D Gaussian splatting, Blinn-Phong model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/)  
 
 ## TL;DR
 

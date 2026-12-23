@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8c2b77d128a2a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/position_towards_bidirectional_human-ai_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/position_towards_bidirectional_human-ai_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Towards Bidirectional Human-AI Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2406.09264](https://arxiv.org/abs/2406.09264)  
 **Code**: None  
 **Area**: AI Alignment / Human-AI Interaction
-**Keywords**: AI alignment, bidirectional alignment, human values, human-AI interaction, systematic review
+**Keywords**: AI alignment, bidirectional alignment, human values, human-AI interaction, systematic review  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/position_towards_bidirectional_human-ai_alignment/](https://en.papernotes.org/NeurIPS2025/recommender/position_towards_bidirectional_human-ai_alignment/)  
 
 ## TL;DR
 

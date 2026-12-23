@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2e37c5989a617dc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/neural_graph_navigation_for_intelligent_subgraph_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/neural_graph_navigation_for_intelligent_subgraph_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Graph Navigation for Intelligent Subgraph Matching
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17939](https://arxiv.org/abs/2511.17939)  
 **Code**: Available (provided in appendix)  
 **Area**: Graph Algorithms / Graph Neural Networks / Subgraph Matching
-**Keywords**: Subgraph Matching, Neural Navigation, Graph Generation, Transformer, Plug-and-Play
+**Keywords**: Subgraph Matching, Neural Navigation, Graph Generation, Transformer, Plug-and-Play  
+**Web**: [https://en.papernotes.org/AAAI2026/others/neural_graph_navigation_for_intelligent_subgraph_matching/](https://en.papernotes.org/AAAI2026/others/neural_graph_navigation_for_intelligent_subgraph_matching/)  
 
 ## TL;DR
 

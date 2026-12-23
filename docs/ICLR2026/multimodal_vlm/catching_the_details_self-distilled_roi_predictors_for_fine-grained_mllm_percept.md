@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cad344748b7205c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/) for clean math rendering, diagrams, and cross-venue search.
+
 # Catching the Details: Self-Distilled RoI Predictors for Fine-Grained MLLM Perception
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Cox6AaRyan](https://openreview.net/forum?id=Cox6AaRyan)  
 **Code**: https://github.com/YuHengsss/SD-RPN  
 **Area**: Multimodal VLM  
-**Keywords**: Fine-grained perception, RoI localization, Self-distillation, Attention denoising, High resolution
+**Keywords**: Fine-grained perception, RoI localization, Self-distillation, Attention denoising, High resolution  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/](https://en.papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/)  
 
 ## TL;DR
 This paper proposes SD-RPN (Self-Distilled Region Proposal Network), which transforms noisy and blurred intermediate-layer attention maps in MLLMs into high-quality pseudo-labels via denoising and selective labeling. These labels are used to train a small RPN attached to a frozen backbone, allowing the model to predict Regions of Interest (RoI) in a single partial forward pass. Trained on only 10K QA pairs, it achieves over 10% absolute accuracy gains on unseen benchmarks such as TextVQA, DocVQA, and V-Star.

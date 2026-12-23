@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b504f36ce38cb657
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/gass_geometry-aware_spherical_sampling_for_disentangled_diversity_enhancement_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/gass_geometry-aware_spherical_sampling_for_disentangled_diversity_enhancement_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # GASS: Geometry-Aware Spherical Sampling for Disentangled Diversity Enhancement in Text-to-Image Generation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b504f36ce38cb657
 **Code**: https://github.com/L-YeZhu/GASS_T2I (Available)  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: T2I Diversity, CLIP Spherical Geometry, Orthogonal Decomposition, Test-time Guidance, Prompt-independent Variation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/gass_geometry-aware_spherical_sampling_for_disentangled_diversity_enhancement_in/](https://en.papernotes.org/ICML2026/image_generation/gass_geometry-aware_spherical_sampling_for_disentangled_diversity_enhancement_in/)  
 
 ## TL;DR
 The authors project sample diversity under the same prompt onto the CLIP unit hypersphere, expanding the projection spread along the "text direction $\mathbf{e}_t$" and the "orthogonal principal residual direction $\mathbf{u}_{\text{ind}}$". This geometric expansion is transferred back to the diffusion/flow sampling trajectory via gradient optimization on the predicted clean image $\hat{x}_{0|t}$, enhancing both prompt-dependent (pose, composition) and prompt-independent (background, style) diversity in SD2.1 and SD3-M with minimal loss in quality or alignment.

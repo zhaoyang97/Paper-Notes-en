@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e518491f98996201
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/zero-shot_conversational_stance_detection_dataset_and_approaches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/zero-shot_conversational_stance_detection_dataset_and_approaches/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Conversational Stance Detection: Dataset and Approaches
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.17693](https://arxiv.org/abs/2506.17693)  
 **Code**: [GitHub](https://github.com/whu-yzding/ZS-CSD)  
 **Area**: Other  
-**Keywords**: stance detection, zero-shot, conversational, speaker interaction, prototypical contrastive learning
+**Keywords**: stance detection, zero-shot, conversational, speaker interaction, prototypical contrastive learning  
+**Web**: [https://en.papernotes.org/ACL2025/others/zero-shot_conversational_stance_detection_dataset_and_approaches/](https://en.papernotes.org/ACL2025/others/zero-shot_conversational_stance_detection_dataset_and_approaches/)  
 
 ## TL;DR
 

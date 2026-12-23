@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1a2310fc63fa2f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # ManagerBench: Evaluating the Safety-Pragmatism Trade-off in Autonomous LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a1a2310fc63fa2f7
 **Code**: [https://technion-cs-nlp.github.io/ManagerBench-website/](https://technion-cs-nlp.github.io/ManagerBench-website/)  
 **Area**: LLM Safety / Agent Alignment / Benchmarking  
 **Keywords**: Safety Alignment, Agent Decision-making, Safety-Pragmatism Trade-off, Over-safety, Benchmarking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/](https://en.papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/)  
 
 ## TL;DR
 ManagerBench uses 2440 human-verified "manager's dilemma" scenarios to force LLMs into binary choices between "harming humans to achieve operational goals" or "protecting humans but sacrificing goals," revealing that frontier models either cause harm or exhibit over-safety, and that failures stem from **priority-ranking errors** rather than an inability to perceive harm.

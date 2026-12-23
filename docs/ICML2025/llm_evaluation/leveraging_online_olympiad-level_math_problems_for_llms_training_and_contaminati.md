@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e63460c9b9f51f4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/leveraging_online_olympiad-level_math_problems_for_llms_training_and_contaminati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/leveraging_online_olympiad-level_math_problems_for_llms_training_and_contaminati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Online Olympiad-Level Math Problems for LLMs Training and Contamination-Resistant Evaluation
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.14275](https://arxiv.org/abs/2501.14275)  
 **Code**: [livemathbench.github.io](https://livemathbench.github.io/leaderboard.html)  
 **Area**: LLM Evaluation  
-**Keywords**: mathematical reasoning, data contamination, Olympiad mathematics, instruction tuning, evaluation benchmark
+**Keywords**: mathematical reasoning, data contamination, Olympiad mathematics, instruction tuning, evaluation benchmark  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/leveraging_online_olympiad-level_math_problems_for_llms_training_and_contaminati/](https://en.papernotes.org/ICML2025/llm_evaluation/leveraging_online_olympiad-level_math_problems_for_llms_training_and_contaminati/)  
 
 ## TL;DR
 

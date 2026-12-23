@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: eca6f0f5d147bec0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing the Trajectories of Reasoning Traces in Large Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: eca6f0f5d147bec0
 **OpenReview**: [https://openreview.net/forum?id=SqFPT2YE5W](https://openreview.net/forum?id=SqFPT2YE5W)  
 **Code**: [https://github.com/AndresAlgaba/probing_reasoning_traces](https://github.com/AndresAlgaba/probing_reasoning_traces)  
 **Area**: Reasoning  
-**Keywords**: reasoning trace trajectories, chain-of-thought probing, test-time compute scaling, overthinking, cross-model rescue
+**Keywords**: reasoning trace trajectories, chain-of-thought probing, test-time compute scaling, overthinking, cross-model rescue  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/)  
 
 ## TL;DR
 By truncating reasoning traces into deciles and probing induced choice distributions via forced early stopping, this work proves that test-time accuracy gains stem from instance-specific semantic reasoning rather than token length or structural form, while uncovering late-stage overconfidence and cognitive anchoring in cross-model transfer.

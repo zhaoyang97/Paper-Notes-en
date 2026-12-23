@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e5d9427c50f26ad3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/practical_solutions_to_the_relative_pose_of_three_calibrated_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/practical_solutions_to_the_relative_pose_of_three_calibrated_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Practical Solutions to the Relative Pose of Three Calibrated Cameras
 
 **Conference**: CVPR 2025  
 **arXiv**: [2303.16078](https://arxiv.org/abs/2303.16078)  
 **Code**: [https://github.com/kocurvik/threeview](https://github.com/kocurvik/threeview)  
 **Area**: LLM Evaluation  
-**Keywords**: Three-view relative pose, Minimal solver, Mean point correspondence, RANSAC, Multi-view geometry
+**Keywords**: Three-view relative pose, Minimal solver, Mean point correspondence, RANSAC, Multi-view geometry  
+**Web**: [https://en.papernotes.org/CVPR2025/others/practical_solutions_to_the_relative_pose_of_three_calibrated_cameras/](https://en.papernotes.org/CVPR2025/others/practical_solutions_to_the_relative_pose_of_three_calibrated_cameras/)  
 
 ## TL;DR
 

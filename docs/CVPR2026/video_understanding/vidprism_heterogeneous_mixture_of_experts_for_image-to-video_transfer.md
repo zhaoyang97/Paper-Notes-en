@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b4e20dc0f999998
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # VidPrism: Heterogeneous Mixture of Experts for Image-to-Video Transfer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1b4e20dc0f999998
 **Code**: https://github.com/Lrrrr549/VidPrism.git  
 **Area**: Video Understanding / Image-to-Video Transfer  
 **Keywords**: Image-to-Video Transfer, Heterogeneous Mixture of Experts, Multi-rate Sampling, Temporal Modeling, CLIP Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/](https://en.papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/)  
 
 ## TL;DR
 VidPrism transforms the Mixture-of-Experts in Image-to-Video (I2V) transfer from a "group of homogeneous generalists" into "heterogeneous experts specialized by temporal resolution." By utilizing content-aware multi-rate sampling to feed different rhythms of video streams to each expert and dynamic bidirectional interaction for information exchange between fast/slow paths, it achieves new SOTA results on K400/UCF-101/HMDB-51/SSv2 with lower computational costs.

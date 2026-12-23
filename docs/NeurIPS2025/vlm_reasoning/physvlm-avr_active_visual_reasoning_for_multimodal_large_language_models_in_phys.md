@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77fabbb13c7a7979
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysVLM-AVR: Active Visual Reasoning for Multimodal Large Language Models in Physical Environments
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21111](https://arxiv.org/abs/2510.21111)  
 **Code**: [GitHub](https://anonymous.4open.science/r/anonymous-je99tt)  
 **Area**: Multimodal VLM
-**Keywords**: Active visual reasoning, partially observable environments, multi-step interaction, Chain-of-Thought, embodied intelligence
+**Keywords**: Active visual reasoning, partially observable environments, multi-step interaction, Chain-of-Thought, embodied intelligence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/)  
 
 ## TL;DR
 This paper proposes the Active Visual Reasoning (AVR) task paradigm, constructs the CLEVR-AVR simulation benchmark and the AVR-152k dataset (with rich CoT annotations), and trains the PhysVLM-AVR model to iteratively acquire information through a perception–reasoning–action closed loop in partially observable interactive environments, significantly outperforming existing MLLMs.

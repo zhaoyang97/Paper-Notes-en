@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28a9cef9a04cdaef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/is_artificial_intelligence_generated_image_detection_a_solved_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/is_artificial_intelligence_generated_image_detection_a_solved_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Artificial Intelligence Generated Image Detection a Solved Problem?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12335](https://arxiv.org/abs/2505.12335)  
 **Code**: [HorizonTEL/AIGIBench](https://github.com/HorizonTEL/AIGIBench)  
 **Area**: Image Generation
-**Keywords**: AI-generated image detection, benchmark, robustness evaluation, data augmentation, generalization
+**Keywords**: AI-generated image detection, benchmark, robustness evaluation, data augmentation, generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/is_artificial_intelligence_generated_image_detection_a_solved_problem/](https://en.papernotes.org/NeurIPS2025/image_generation/is_artificial_intelligence_generated_image_detection_a_solved_problem/)  
 
 ## TL;DR
 

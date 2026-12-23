@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3e70324dfc420c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaVid: Learning to Generate Highly Dynamic Videos using Synthetic Motion Data
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01666](https://arxiv.org/abs/2604.01666)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Video Diffusion Models, Synthetic Motion Data, Optical Flow, Dynamic Motion Generation, Camera Control
+**Keywords**: Video Diffusion Models, Synthetic Motion Data, Optical Flow, Dynamic Motion Generation, Camera Control  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/](https://en.papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/)  
 
 ## TL;DR
 DynaVid proposes utilizing synthetic optical flow rendered via computer graphics (rather than synthetic video) to train video diffusion models. Through a two-stage framework consisting of a Motion Generator and a Motion-guided Video Generator, it achieves realistic video synthesis of highly dynamic motions and precise camera control.

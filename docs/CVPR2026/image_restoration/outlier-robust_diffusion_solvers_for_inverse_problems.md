@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd853db9fee3b6db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Outlier-Robust Diffusion Solvers for Inverse Problems
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.09477](https://arxiv.org/abs/2605.09477)  
 **Code**: None  
 **Area**: Image Restoration / Diffusion Models / Inverse Problems  
-**Keywords**: Diffusion Inverse Problems, Outlier-robust, Huber Loss, Conjugate Gradient, Noise Estimation
+**Keywords**: Diffusion Inverse Problems, Outlier-robust, Huber Loss, Conjugate Gradient, Noise Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/](https://en.papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/)  
 
 ## TL;DR
 Aiming at outliers commonly found in real-world measurements, this paper introduces two safeguards to inverse problem solvers based on pre-trained diffusion models—first refining measurements with explicit noise estimation, then replacing the squared $\ell_2$ data fidelity term with Iteratively Reweighted Least Squares using Huber loss, solved via gradient descent (Robust-GD) and conjugate gradient (Robust-CG) respectively. It proves significantly more stable than recent methods like DPS and DAPS under outlier contamination for linear and non-linear tasks such as super-resolution, inpainting, and deblurring.

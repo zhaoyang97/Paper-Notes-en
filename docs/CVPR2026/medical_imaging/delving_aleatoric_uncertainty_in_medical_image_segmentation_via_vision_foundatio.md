@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de9802ad8f118024
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Delving Aleatoric Uncertainty in Medical Image Segmentation via Vision Foundation Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: de9802ad8f118024
 **Code**: The paper states it is open-sourced, but no link is provided in the text. ⚠️  
 **Area**: Medical Image Segmentation  
 **Keywords**: Aleatoric Uncertainty, Vision Foundation Models, Singular Value Energy, Data Filtering, Adaptive Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/](https://en.papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/)  
 
 ## TL;DR
 This work utilizes a frozen medical vision foundation model (MedSAM2) to extract features, performs Singular Value Decomposition (SVD) on class-wise feature matrices, and quantifies the Shannon entropy of their energy distribution. This yields a label-free "Aleatoric Uncertainty Value (AUV)" to characterize sample difficulty and noise. This value drives two plug-and-play strategies—"Data Filtering" and "Dynamic Uncertainty-aware Optimization (DUO)"—achieving consistent segmentation performance gains across five CT/MRI datasets.

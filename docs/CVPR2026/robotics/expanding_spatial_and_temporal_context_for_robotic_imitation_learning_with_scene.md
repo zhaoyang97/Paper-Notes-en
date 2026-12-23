@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c40bd7451c4959c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Expanding_Spatial_and_Temporal_Context_for_Robotic_Imitation_Learning_With_CVPR_2026_paper.html)  
 **Code**: https://sites.google.com/view/objgraph (Project page, including code and videos)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Imitation Learning, Scene Graphs, Partially Observable, Long-horizon Tasks, Diffusion Policy
+**Keywords**: Imitation Learning, Scene Graphs, Partially Observable, Long-horizon Tasks, Diffusion Policy  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/](https://en.papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/)  
 
 ## TL;DR
 Addressing the partially observable challenge where robots "cannot see everything or remember everything" in large spaces like homes or offices, this paper uses a **task-driven dynamic scene graph** as an explicit structured memory for imitation learning policies. By tracking only task-relevant objects and maintaining their evolving appearance and 3D positions over time, the entire graph is encoded into tokens and fed into a diffusion policy, significantly improving success rates in mobile and tabletop manipulation tasks requiring long-horizon reasoning.

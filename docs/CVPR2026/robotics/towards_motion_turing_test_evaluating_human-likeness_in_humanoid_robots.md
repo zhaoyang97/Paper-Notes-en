@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6c86a20f8853ecb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Motion Turing Test: Evaluating Human-Likeness in Humanoid Robots
 
 **Conference**: CVPR 2026  
 **Ours**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Motion_Turing_Test_Evaluating_Human-Likeness_in_Humanoid_Robots_CVPR_2026_paper.html)  
 **Code**: http://www.lidarhumanmotion.net/mtt/ (Commitment to open-source dataset + code + benchmark)  
 **Area**: Robotics / Embodied AI (Humanoid Robot Motion Evaluation)  
-**Keywords**: Humanoid Robot, Human-Likeness Evaluation, Motion Turing Test, SMPL-X, Benchmark
+**Keywords**: Humanoid Robot, Human-Likeness Evaluation, Motion Turing Test, SMPL-X, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/](https://en.papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/)  
 
 ## TL;DR
 Inspired by the Turing Test, the authors propose the "Motion Turing Test" (MTT), which evaluates whether a human can distinguish between pose sequences of humans and humanoid robots based solely on motion (stripping away appearance). They release the HHMotion dataset containing 1,000 segments across 15 action categories from 11 robot types and humans (annotated with 0–5 human-likeness scores). A regression baseline, PTR-Net, is provided. Results indicate a significant gap between current robot motion and humans, and even SOTA multimodal large models fail to score these motions accurately.

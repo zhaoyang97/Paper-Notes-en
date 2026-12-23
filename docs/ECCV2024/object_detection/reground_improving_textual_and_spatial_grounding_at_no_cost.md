@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5ea5a761fd616f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReGround: Improving Textual and Spatial Grounding at No Cost
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.13589](https://arxiv.org/abs/2403.13589)  
 **Code**: [https://re-ground.github.io](https://re-ground.github.io)  
 **Area**: Vision-Language / Layout-Guided Image Generation  
-**Keywords**: textual grounding, spatial grounding, network rewiring, GLIGEN, diffusion model
+**Keywords**: textual grounding, spatial grounding, network rewiring, GLIGEN, diffusion model  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/](https://en.papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/)  
 
 ## TL;DR
 By changing the sequential connection of Gated Self-Attention (GSA) and Cross-Attention (CA) in GLIGEN to a parallel connection (network rewiring), the trade-off between textual and spatial grounding is significantly alleviated without introducing new parameters, fine-tuning, or computational overhead.

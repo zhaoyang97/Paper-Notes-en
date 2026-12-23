@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 881ab4cc3ea6572b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enforcing Governing Equation Constraints in Neural PDE Solvers via Training-free Projections
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.17258](https://arxiv.org/abs/2511.17258)  
 **Code**: None  
 **Area**: Scientific Computing / PDE Solving
-**Keywords**: Neural PDE Solver, Constraint Projection, LBFGS, Physical Consistency, Post-processing
+**Keywords**: Neural PDE Solver, Constraint Projection, LBFGS, Physical Consistency, Post-processing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/](https://en.papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/)  
 
 ## TL;DR
 Two training-free post-processing projection methods are proposed—nonlinear LBFGS optimization and local linearization projection—to project the outputs of neural PDE solvers onto the feasible manifold satisfying governing equation constraints. Evaluated on Lorenz/KS/Navier-Stokes, both methods substantially reduce constraint violations and improve accuracy, markedly outperforming physics-informed training.

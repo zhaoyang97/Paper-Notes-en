@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 44bf3ddc16abddeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEAP: Local ECT-Based Learnable Positional Encodings for Graphs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 44bf3ddc16abddeb
 **Code**: To be confirmed  
 **Area**: Graph Learning / Geometric Topological Representation Learning  
 **Keywords**: Positional Encoding, Euler Characteristic Transform, Topological Data Analysis, Graph Neural Networks, Differentiable Topology  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/](https://en.papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/)  
 
 ## TL;DR
 LEAP transforms the "Local Euler Characteristic Transform" (ℓ-ECT) into an end-to-end trainable local structural positional encoding: it computes a differentiable ECT matrix for the m-hop neighborhood of each node, which is then compressed into low-dimensional vectors via learnable projections to be integrated into GNNs. This approach simultaneously encodes geometric and topological information with a complexity on the same order as a single message-passing step.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50b084621c610c90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gene Incremental Learning for Single-Cell Transcriptomics
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13762](https://arxiv.org/abs/2511.13762)  
 **Code**: [GitHub](https://github.com/simpleshinobu/scbenchmark)  
 **Area**: Bioinformatics / Incremental Learning
-**Keywords**: gene incremental learning, single-cell transcriptomics, catastrophic forgetting, token incremental learning, benchmark
+**Keywords**: gene incremental learning, single-cell transcriptomics, catastrophic forgetting, token incremental learning, benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/](https://en.papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/)  
 
 ## TL;DR
 

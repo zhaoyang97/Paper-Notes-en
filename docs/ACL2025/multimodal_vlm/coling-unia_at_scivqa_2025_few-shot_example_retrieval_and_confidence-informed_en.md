@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38ed729e72a73ffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/coling-unia_at_scivqa_2025_few-shot_example_retrieval_and_confidence-informed_en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/coling-unia_at_scivqa_2025_few-shot_example_retrieval_and_confidence-informed_en/) for clean math rendering, diagrams, and cross-venue search.
+
 # COLING-UniA at SciVQA 2025: Few-Shot Example Retrieval and Confidence-Informed Ensembling for Multimodal Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.02357](https://arxiv.org/abs/2507.02357)  
 **Code**: [Available](https://github.com/coling-unia/few-shot-scivqa2025)  
 **Area**: Multimodal VLM  
-**Keywords**: Scientific Chart VQA, Multimodal Large Language Models, Few-Shot Retrieval, Confidence-Informed Ensemble, Model Calibration
+**Keywords**: Scientific Chart VQA, Multimodal Large Language Models, Few-Shot Retrieval, Confidence-Informed Ensemble, Model Calibration  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/coling-unia_at_scivqa_2025_few-shot_example_retrieval_and_confidence-informed_en/](https://en.papernotes.org/ACL2025/multimodal_vlm/coling-unia_at_scivqa_2025_few-shot_example_retrieval_and_confidence-informed_en/)  
 
 ## TL;DR
 

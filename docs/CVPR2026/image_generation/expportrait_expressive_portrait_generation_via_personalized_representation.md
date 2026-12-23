@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 536458be951d32e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpPortrait: Expressive Portrait Generation via Personalized Representation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19900](https://arxiv.org/abs/2602.19900)  
 **Code**: None  
 **Area**: Portrait Generation / Facial Reenactment  
-**Keywords**: Portrait Animation, Personalized Head Representation, Expression Transfer, Diffusion Transformer, SMPL-X
+**Keywords**: Portrait Animation, Personalized Head Representation, Expression Transfer, Diffusion Transformer, SMPL-X  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/](https://en.papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/)  
 
 ## TL;DR
 

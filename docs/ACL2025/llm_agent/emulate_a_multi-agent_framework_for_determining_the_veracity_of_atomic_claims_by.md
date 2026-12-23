@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb02f8aa21dabfee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/emulate_a_multi-agent_framework_for_determining_the_veracity_of_atomic_claims_by/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/emulate_a_multi-agent_framework_for_determining_the_veracity_of_atomic_claims_by/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16576](https://arxiv.org/abs/2505.16576)  
 **Code**: [https://github.com/qqqube/EMULATE](https://github.com/qqqube/EMULATE)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent, Fact-checking, Claim Verification, Iterative Retrieval, Web Search
+**Keywords**: Multi-Agent, Fact-checking, Claim Verification, Iterative Retrieval, Web Search  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/emulate_a_multi-agent_framework_for_determining_the_veracity_of_atomic_claims_by/](https://en.papernotes.org/ACL2025/llm_agent/emulate_a_multi-agent_framework_for_determining_the_veracity_of_atomic_claims_by/)  
 
 ## TL;DR
 The EMULATE multi-agent fact-checking framework is proposed, which simulates the complete human action chain for verifying claims (search → ranking → content evaluation → evidence sufficiency judgment → classification) through 7 specialized LLM agents, outperforming existing methods in both Macro-F1 and Weighted-F1 on three fact-checking benchmarks.

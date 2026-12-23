@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b5a8f8ecca8d7e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/strassen_attention_split_vc_dimension_and_compositionality_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/strassen_attention_split_vc_dimension_and_compositionality_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strassen Attention, Split VC Dimension and Compositionality in Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.19215](https://arxiv.org/abs/2501.19215)  
 **Code**: Not released  
 **Area**: LLM/NLP
-**Keywords**: Transformer theory, attention mechanism, compositional reasoning, VC dimension, complexity lower bounds
+**Keywords**: Transformer theory, attention mechanism, compositional reasoning, VC dimension, complexity lower bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/strassen_attention_split_vc_dimension_and_compositionality_in_transformers/](https://en.papernotes.org/NeurIPS2025/llm_nlp/strassen_attention_split_vc_dimension_and_compositionality_in_transformers/)  
 
 ## TL;DR
 

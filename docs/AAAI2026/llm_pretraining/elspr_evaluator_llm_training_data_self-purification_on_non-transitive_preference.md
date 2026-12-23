@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20b9310fc04f3b30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELSPR: Evaluator LLM Training Data Self-Purification on Non-Transitive Preferences
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.17691](https://arxiv.org/abs/2505.17691)  
 **Code**: [https://github.com/yy0525/ELSPR](https://github.com/yy0525/ELSPR)  
 **Area**: LLM Pre-training
-**Keywords**: LLM Evaluation, Non-Transitive Preferences, Tournament Graph, Data Cleaning, Structural Entropy
+**Keywords**: LLM Evaluation, Non-Transitive Preferences, Tournament Graph, Data Cleaning, Structural Entropy  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/](https://en.papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/)  
 
 ## TL;DR
 ELSPR models pairwise preferences of LLM evaluators as tournament graphs, identifies non-transitive preferences via strongly connected components (SCCs), proposes a normalized directed graph structural entropy metric, and filters problematic training data through graph reconstruction — resulting in a 13.8% reduction in non-transitivity and a 0.088 decrease in structural entropy, while the discarded data achieves only 34.4% human agreement (vs. 52.6% for retained data).

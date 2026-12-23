@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c35f7090217294a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/beta_distribution_learning_for_reliable_roadway_crash_risk_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/beta_distribution_learning_for_reliable_roadway_crash_risk_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beta Distribution Learning for Reliable Roadway Crash Risk Assessment
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.04886](https://arxiv.org/abs/2511.04886)  
 **Code**: [https://www.gb-liang.com/projects/betarisk](https://www.gb-liang.com/projects/betarisk)  
 **Area**: Traffic Safety / Autonomous Driving / Uncertainty Estimation  
-**Keywords**: Beta Distribution, Roadway Crash Risk Assessment, Satellite Imagery, Uncertainty Quantification, Calibration
+**Keywords**: Beta Distribution, Roadway Crash Risk Assessment, Satellite Imagery, Uncertainty Quantification, Calibration  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/beta_distribution_learning_for_reliable_roadway_crash_risk_a/](https://en.papernotes.org/AAAI2026/autonomous_driving/beta_distribution_learning_for_reliable_roadway_crash_risk_a/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f3c85eef70f9961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/semeval-2025_task_1_admire_--_advancing_multimodal_idiomaticity_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/semeval-2025_task_1_admire_--_advancing_multimodal_idiomaticity_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemEval-2025 Task 1: AdMIRe -- Advancing Multimodal Idiomaticity Representation
 
 **Conference**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2503.15358](https://arxiv.org/abs/2503.15358)  
 **Code**: Yes (Dataset: doi.org/10.15131/shef.data.28436600.v1, CC-BY-4.0)  
 **Area**: Multimodal/VLM  
-**Keywords**: Idiom Understanding, Multimodal, Vision-Language Models, Shared Task, Mixture of Experts
+**Keywords**: Idiom Understanding, Multimodal, Vision-Language Models, Shared Task, Mixture of Experts  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/semeval-2025_task_1_admire_--_advancing_multimodal_idiomaticity_representation/](https://en.papernotes.org/ACL2025/multimodal_vlm/semeval-2025_task_1_admire_--_advancing_multimodal_idiomaticity_representation/)  
 
 ## TL;DR
 

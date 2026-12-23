@@ -14,13 +14,17 @@ content_hash: 2c22986f166d701e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Getting Space Right: Agentic Rewards for Image Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.14852](https://arxiv.org/abs/2610.14852)  
 **OpenReview**: [https://openreview.net/forum?id=rDGEZVbqqc](https://openreview.net/forum?id=rDGEZVbqqc)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Image Generation, Spatial Reasoning, Agentic Reward Model, Reinforcement Learning, Curriculum Learning
+**Keywords**: Text-to-Image Generation, Spatial Reasoning, Agentic Reward Model, Reinforcement Learning, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation/](https://en.papernotes.org/ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation/)  
 
 ## TL;DR
 To resolve in-domain gains paired with out-of-domain degradation in spatial text-to-image (T2I) reinforcement learning, this paper introduces SpatialCritic—an agentic reward model backed by a spatial perception harness and RLVR alignment—together with Compositional Capability Graph (CCG) curriculum learning, reaching 95.1% accuracy on SpaRW-Eval with an 8B backbone (surpassing 320B GLM-5.3-Flash) and lifting average generation scores from 78.4 to 83.9 on SD3.5-Medium and from 83.2 to 86.5 on BAGEL.

@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: f0c5a4ae5f9d7d46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation
+
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/](https://en.papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/)  
 
 | Information | Content |
 |------|------|

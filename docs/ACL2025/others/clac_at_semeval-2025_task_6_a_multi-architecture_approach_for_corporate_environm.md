@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fad2e3def877e8ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLaC at SemEval-2025 Task 6: A Multi-Architecture Approach for Corporate Environmental Promise Verification
 
 **Conference**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2505.23538](https://arxiv.org/abs/2505.23538)  
 **Code**: [https://github.com/CLaC-Lab/SemEval-2025-Task6](https://github.com/CLaC-Lab/SemEval-2025-Task6)  
 **Area**: Other  
-**Keywords**: ESG reporting, promise verification, multi-task learning, attention pooling, linguistic feature engineering
+**Keywords**: ESG reporting, promise verification, multi-task learning, attention pooling, linguistic feature engineering  
+**Web**: [https://en.papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/](https://en.papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/)  
 
 ## TL;DR
 

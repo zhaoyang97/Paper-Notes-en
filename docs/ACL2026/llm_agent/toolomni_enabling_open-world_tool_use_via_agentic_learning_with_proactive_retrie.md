@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc2cca2077d2b395
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolOmni: Enabling Open-World Tool Use via Agentic Learning with Proactive Retrieval and Grounded Execution
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.13787](https://arxiv.org/abs/2604.13787)  
 **Code**: [GitHub](https://github.com/Huangsz2021/ToolOmni)  
 **Area**: LLM Agent  
-**Keywords**: Tool Learning, Proactive Retrieval, Open-world, GRPO, End-to-end
+**Keywords**: Tool Learning, Proactive Retrieval, Open-world, GRPO, End-to-end  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/](https://en.papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/)  
 
 ## TL;DR
 

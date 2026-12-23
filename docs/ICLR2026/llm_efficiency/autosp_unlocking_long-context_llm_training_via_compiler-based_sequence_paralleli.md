@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbc14c4e1fd0dbdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoSP: Unlocking Long-Context LLM Training Via Compiler-Based Sequence Parallelism
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0fgsHvmBBI](https://openreview.net/forum?id=0fgsHvmBBI)  
 **Code**: Committed to open source (the paper states code and benchmarks will be public; no link yet), implementation integrated into the DeepSpeed project  
 **Area**: LLM Efficiency / Long-Context Training / Compilers  
-**Keywords**: Sequence Parallelism, Long-Context Training, PyTorch-2.0 Compiler, Activation Checkpointing, DeepSpeed-Ulysses
+**Keywords**: Sequence Parallelism, Long-Context Training, PyTorch-2.0 Compiler, Activation Checkpointing, DeepSpeed-Ulysses  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/](https://en.papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/)  
 
 ## TL;DR
 AutoSP elevates Sequence Parallelism (SP) from manual, framework-coupled operators to two specialized passes within the PyTorch-2.0 compiler stack: an SP-Pass on Torch-IR that automatically inserts communication and resizes activation buffers, and a Sequence-Aware Checkpointing (SAC-Pass) on the joint Aten-IR graph that relaxes min-cut constraints to recompute compute-intensive operators. This allows users to compile single-GPU models into distributed long-context training pipelines with a few lines of code, extending trainable sequence lengths by up to 2.7× on NVIDIA and 2.5× on AMD with near-zero throughput loss.

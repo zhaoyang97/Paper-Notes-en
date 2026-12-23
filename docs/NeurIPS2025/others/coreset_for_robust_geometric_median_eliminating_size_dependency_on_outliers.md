@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 8a02571301c98cf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/coreset_for_robust_geometric_median_eliminating_size_dependency_on_outliers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/coreset_for_robust_geometric_median_eliminating_size_dependency_on_outliers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coreset for Robust Geometric Median: Eliminating Size Dependency on Outliers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24621](https://arxiv.org/abs/2510.24621)  
 **Area**: Others
-**Keywords**: Coreset, Robust Geometric Median, Outliers, Clustering, Non-Componentwise Error Analysis
+**Keywords**: Coreset, Robust Geometric Median, Outliers, Clustering, Non-Componentwise Error Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/coreset_for_robust_geometric_median_eliminating_size_dependency_on_outliers/](https://en.papernotes.org/NeurIPS2025/others/coreset_for_robust_geometric_median_eliminating_size_dependency_on_outliers/)  
 
 ## TL;DR
 This paper is the first to eliminate the dependency of the robust geometric median coreset size on the number of outliers $m$: under the condition $n \geq 4m$, it achieves an optimal coreset size of $\tilde{\Theta}(\varepsilon^{-1/2} + \frac{m}{n}\varepsilon^{-1})$ for $d=1$, and $\tilde{O}(\varepsilon^{-2}\min\{\varepsilon^{-2}, d\})$ in high dimensions. The core technical contribution is a novel **non-componentwise error analysis**.

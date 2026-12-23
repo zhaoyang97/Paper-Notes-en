@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2c8d4c510027ea2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proxy Compression for Language Modeling
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04289](https://arxiv.org/abs/2602.04289)  
 **Code**: https://github.com/LZhengisme/proxy-compression (Available)  
 **Area**: LLM Efficiency / Byte-level Modeling / Tokenization Alternatives  
-**Keywords**: byte-level LM, tokenizer-free inference, mixed-representation training, arithmetic coding, neural compressor
+**Keywords**: byte-level LM, tokenizer-free inference, mixed-representation training, arithmetic coding, neural compressor  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/](https://en.papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/)  
 
 ## TL;DR
 The authors propose "proxy compression"—training where 90% of data is fed as short sequences produced by a tokenizer/neural compressor and 10% as raw UTF-8 bytes, coupled with sentinel tokens and a brief in-context translation warm-up. During inference, all compressors are discarded, and the model processes only raw bytes; yet, it significantly outperforms pure byte-level models under fixed compute and matches or exceeds tokenizer baselines at larger scales.

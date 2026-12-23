@@ -13,6 +13,10 @@ tags:
   - Reinforcement Learning
 content_hash: 403ceb152a0213ab
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?
 
 **Conference**: AAAI 2027 (acceptance author-reported only)  
@@ -20,6 +24,7 @@ content_hash: 403ceb152a0213ab
 **Paper**: [Project page](https://HongjieZhou0329.github.io/RSVideo)  
 **Area**: Remote Sensing  
 **Keywords**: remote-sensing video, visual question answering, spatiotemporal evidence, background compression, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/](https://en.papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/)  
 
 ## TL;DR
 RSVideo uses a five-choice benchmark on continuous remote-sensing footage to diagnose missing visual evidence, then trains models with evidence supervision and compression under a fixed visual budget, reaching 40.64% accuracy in the open-weight backbone comparison on RSVideo-Bench.

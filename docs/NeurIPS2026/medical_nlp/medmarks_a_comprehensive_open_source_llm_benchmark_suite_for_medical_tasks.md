@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: e0eb0baaeec33787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.01417](https://arxiv.org/abs/2605.01417)  
 **Code**: [https://github.com/MedARC-AI/Medmarks](https://github.com/MedARC-AI/Medmarks)  
 **Area**: Medical LLM  
-**Keywords**: Medical LLM Evaluation, Open-Source Benchmark Suite, Clinical Reasoning, RLVR Verification Environments, LLM-as-a-Judge
+**Keywords**: Medical LLM Evaluation, Open-Source Benchmark Suite, Clinical Reasoning, RLVR Verification Environments, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/](https://en.papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/)  
 
 ## TL;DR
 Medmarks introduces a fully open-source automated evaluation suite spanning 30 medical task benchmarks across verifiable tasks (Medmarks-V) and open-ended clinical reasoning (Medmarks-OE), systematically evaluating 61 language models across 71 configurations and packaging 8 train/test split environments as Medmarks-T to directly support post-training reinforcement learning.

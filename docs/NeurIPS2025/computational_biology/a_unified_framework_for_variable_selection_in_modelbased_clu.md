@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b5a44b98fc999989
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/a_unified_framework_for_variable_selection_in_modelbased_clu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/a_unified_framework_for_variable_selection_in_modelbased_clu/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Variable Selection in Model-Based Clustering with Missing Not at Random
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19093](https://arxiv.org/abs/2505.19093)  
 **Code**: None  
 **Area**: Statistical Learning / Clustering / Missing Data Handling
-**Keywords**: Model-based clustering, variable selection, MNAR, Gaussian mixture model, LASSO penalty, BIC consistency
+**Keywords**: Model-based clustering, variable selection, MNAR, Gaussian mixture model, LASSO penalty, BIC consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/a_unified_framework_for_variable_selection_in_modelbased_clu/](https://en.papernotes.org/NeurIPS2025/computational_biology/a_unified_framework_for_variable_selection_in_modelbased_clu/)  
 
 ## TL;DR
 Within a Gaussian mixture model clustering framework, this paper jointly addresses variable selection (distinguishing signal, redundant, and noise variables) and MNAR missing data modeling. A two-stage strategy—LASSO-penalized ranking followed by BIC-based role assignment—combined with spectral-distance adaptive penalty weights enables efficient inference in high-dimensional settings. Identifiability and asymptotic selection consistency are established theoretically.

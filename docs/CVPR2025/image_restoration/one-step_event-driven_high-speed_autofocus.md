@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39303ea8e0b175ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Event-Driven High-Speed Autofocus
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01214](https://arxiv.org/abs/2503.01214)  
 **Code**: To be released  
 **Area**: Image Restoration / Computational Photography  
-**Keywords**: Event Camera, Auto Focus, One-step Focusing, Laplacian Operator, High-speed Autofocus
+**Keywords**: Event Camera, Auto Focus, One-step Focusing, Laplacian Operator, High-speed Autofocus  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/](https://en.papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/)  
 
 ## TL;DR
 

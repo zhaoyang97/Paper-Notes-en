@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5d10823b8661ef06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factorize, Reconstruct, Enhance: A Unified Framework for Multimodal Sentiment Analysis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5d10823b8661ef06
 **Code**: None  
 **Area**: Multimodal VLM / Multimodal Sentiment Analysis  
 **Keywords**: Multimodal Sentiment Analysis, Subspace Decoupling, Noise Subspace, Information Bottleneck Reconstruction, Dynamic Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/](https://en.papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/)  
 
 ## TL;DR
 FUSE-Net explicitly factorizes each modality into "shared / private / noise" subspaces, employs variational reconstruction based on the Information Bottleneck to preserve sentiment semantics, and utilizes a multi-perspective sample-adaptive dynamic fusion for weighted aggregation and gated noise suppression. It achieves state-of-the-art performance in regression and ordered classification metrics across MOSI, MOSEI, and SIMSv2 benchmarks.

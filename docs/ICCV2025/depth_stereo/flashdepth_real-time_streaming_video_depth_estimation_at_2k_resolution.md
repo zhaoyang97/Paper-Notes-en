@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9fb9c3aa1a08a48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashDepth: Real-time Streaming Video Depth Estimation at 2K Resolution
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.07093](https://arxiv.org/abs/2504.07093)  
 **Code**: [GitHub](https://github.com/Eyeline-Research/FlashDepth)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: video depth estimation, real-time streaming, 2K resolution, Mamba recurrent network, hybrid model
+**Keywords**: video depth estimation, real-time streaming, 2K resolution, Mamba recurrent network, hybrid model  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution/](https://en.papernotes.org/ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution/)  
 
 ## TL;DR
 

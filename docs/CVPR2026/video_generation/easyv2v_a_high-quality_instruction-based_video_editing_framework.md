@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3625cb8e41e34390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # EasyV2V: A High-quality Instruction-based Video Editing Framework
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_EasyV2V_A_High-quality_Instruction-based_Video_Editing_Framework_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://snap-research.github.io/easy-v2v/)  
 **Area**: Video Generation / Instruction-based Video Editing / Diffusion Models  
-**Keywords**: Instruction-based Video Editing, V2V Data Engine, Sequence Concatenation Conditioning, LoRA Fine-tuning, Spatiotemporal Mask Control
+**Keywords**: Instruction-based Video Editing, V2V Data Engine, Sequence Concatenation Conditioning, LoRA Fine-tuning, Spatiotemporal Mask Control  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/](https://en.papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/)  
 
 ## TL;DR
 EasyV2V decomposes "instruction-based video editing" into data, architecture, and control, adopting the most effort-efficient solution for each: it compiles a V2V paired dataset of approximately 8 million samples using off-the-shelf expert models, image-editing-to-video elevation, and dense-captioned videos. On a pretrained T2V backbone, it only introduces a few zero-initialized patch embeddings and LoRA, injects the source video via sequence concatenation, and uses a single mask video to uniformly represent "where and when to edit." Ultimately, it achieves a VLM score of 7.73/9 on the EditVerse benchmark, outperforming existing published methods, concurrent works, and commercial systems.

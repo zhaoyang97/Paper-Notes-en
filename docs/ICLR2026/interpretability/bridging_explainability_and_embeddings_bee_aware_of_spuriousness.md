@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6269a8b373370138
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Explainability and Embeddings: BEE Aware of Spuriousness
 
 **Conference**: ICLR 2026  
 **arXiv**: [2410.18970](https://arxiv.org/abs/2410.18970)  
 **Code**: [Publicly Available](https://arxiv.org/abs/2410.18970)  
 **Area**: Interpretability  
-**Keywords**: Spurious correlation detection, weight space analysis, embedding geometry, linear probing, foundation models
+**Keywords**: Spurious correlation detection, weight space analysis, embedding geometry, linear probing, foundation models  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/](https://en.papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/)  
 
 ## TL;DR
 Proposes the BEE framework, which identifies and names spurious correlations (SC) by analyzing how fine-tuning perturbs the weight space geometry of pre-trained representations. It discovers hidden data biases directly from classifier weights without needing counter-examples, identifying spurious associations in ImageNet-1k that cause accuracy drops of up to 95%.

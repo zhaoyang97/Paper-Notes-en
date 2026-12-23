@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b450f42000fd6f7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/modeling_neural_activity_with_conditionally_linear_dynamical_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/modeling_neural_activity_with_conditionally_linear_dynamical_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Neural Activity with Conditionally Linear Dynamical Systems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.18347](https://arxiv.org/abs/2502.18347)  
 **Code**: [GitHub](https://github.com/neurostatslab/clds)  
 **Area**: Computational Neuroscience / State Space Models
-**Keywords**: Linear Dynamical Systems, Gaussian Processes, Neural Activity Modeling, Bayesian Inference, Ring Attractor
+**Keywords**: Linear Dynamical Systems, Gaussian Processes, Neural Activity Modeling, Bayesian Inference, Ring Attractor  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/modeling_neural_activity_with_conditionally_linear_dynamical_systems/](https://en.papernotes.org/NeurIPS2025/others/modeling_neural_activity_with_conditionally_linear_dynamical_systems/)  
 
 ## TL;DR
 

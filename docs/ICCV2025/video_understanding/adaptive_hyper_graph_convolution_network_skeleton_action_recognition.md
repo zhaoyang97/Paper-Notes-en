@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 73efb8e205d10966
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/adaptive_hyper_graph_convolution_network_skeleton_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/adaptive_hyper_graph_convolution_network_skeleton_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Hyper-Graph Convolution Network for Skeleton-based Human Action Recognition with Virtual Connections
 
 **Conference**: ICCV 2025
 **Code**: [https://github.com/6UOOON9/Hyper-GCN](https://github.com/6UOOON9/Hyper-GCN)  
 **Area**: Video Understanding
-**Keywords**: Skeleton-based action recognition, Hypergraph convolution, Virtual connections, Adaptive topology, Graph convolutional network
+**Keywords**: Skeleton-based action recognition, Hypergraph convolution, Virtual connections, Adaptive topology, Graph convolutional network  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/adaptive_hyper_graph_convolution_network_skeleton_action_recognition/](https://en.papernotes.org/ICCV2025/video_understanding/adaptive_hyper_graph_convolution_network_skeleton_action_recognition/)  
 
 ## TL;DR
 

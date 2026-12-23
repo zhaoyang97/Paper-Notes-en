@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfe25aca098fe1c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Markovian Discrete Diffusion with Causal Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.09767](https://arxiv.org/abs/2502.09767)  
 **Code**: [https://github.com/](https://github.com/) (not provided)  
 **Area**: Image/Text Generation (Discrete Diffusion)
-**Keywords**: discrete diffusion models, non-Markovian, causal language models, sequence generation, autoregressive
+**Keywords**: discrete diffusion models, non-Markovian, causal language models, sequence generation, autoregressive  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/](https://en.papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/)  
 
 ## TL;DR
 

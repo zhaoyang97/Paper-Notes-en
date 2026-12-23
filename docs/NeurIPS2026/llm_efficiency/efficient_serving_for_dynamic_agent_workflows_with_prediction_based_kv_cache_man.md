@@ -13,12 +13,16 @@ tags:
   - "Prefetching"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06472](https://arxiv.org/abs/2605.06472)  
 **Area**: LLM Efficiency  
-**Keywords**: KV-Cache Management, Multi-Agent Workflows, Prediction-Based Eviction, Dynamic Serving, Prefetching
+**Keywords**: KV-Cache Management, Multi-Agent Workflows, Prediction-Based Eviction, Dynamic Serving, Prefetching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/)  
 
 ## TL;DR
 To tackle runtime execution uncertainty and loop dynamics in agentic workflows where traditional LRU and static DAG heuristics fail, this paper presents PBKV, a prediction-based KV-Cache serving system that fuses global call graphs, execution prefixes, and prefill semantics for multi-step agent prediction alongside hierarchical eviction and conservative prefetching, achieving up to 1.85× end-to-end speedup and 2.55× cache hit rate improvement.

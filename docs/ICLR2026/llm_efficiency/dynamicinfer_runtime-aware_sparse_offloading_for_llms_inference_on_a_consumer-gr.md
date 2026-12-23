@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 389af55fe4bc9dd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicInfer: Runtime-Aware Sparse Offloading for LLMs Inference on a Consumer-Grade GPU
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 389af55fe4bc9dd4
 **Code**: Unconfirmed  
 **Area**: LLM Efficiency  
 **Keywords**: Sparse activation, Model offloading, LLM inference, Dynamic scheduling, Consumer-grade GPU  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/)  
 
 ## TL;DR
 DynamicInfer targets consumer-grade GPUs with insufficient VRAM by dynamically scheduling LLM FFN neurons between CPU and GPU based on runtime activation patterns. It utilizes cross-layer prediction, layered neuron caching, and load-aware thresholds to ensure more neurons that are actually used reside on the GPU, achieving significant speedups over llama.cpp and PowerInfer while maintaining near-constant accuracy.

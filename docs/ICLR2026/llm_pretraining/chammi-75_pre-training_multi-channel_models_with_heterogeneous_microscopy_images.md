@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37553a6a013cdc76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHAMMI-75: Pre-training multi-channel models with heterogeneous microscopy images
 
 **Conference**: ICLR2026  
 **arXiv**: [2512.20833](https://arxiv.org/abs/2512.20833)  
 **Code**: [https://github.com/CaicedoLab/CHAMMI-75](https://github.com/CaicedoLab/CHAMMI-75)  
 **Area**: LLM Pre-training  
-**Keywords**: microscopy, multi-channel imaging, dataset curation, self-supervised learning, cell morphology
+**Keywords**: microscopy, multi-channel imaging, dataset curation, self-supervised learning, cell morphology  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/](https://en.papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/)  
 
 ## TL;DR
 The authors construct CHAMMI-75—the largest heterogeneous multi-channel microscopy image pre-training dataset (2.8M images, 75 sources, 25 channel types, 16 species)—demonstrating that imaging modality diversity is the key factor for improving multi-channel model generalization. The trained MorphEm model achieves SOTA on 6 out of 7 benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce2dd00e7fa64a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Low-Resource Language Adaptation via Multi-Source Dynamic Logit Fusion
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18106](https://arxiv.org/abs/2604.18106)  
 **Code**: https://github.com/luciusssss/TriMix  
 **Area**: Multilingual / Low-Resource  
-**Keywords**: Low-resource languages, Proxy Tuning, Logit Fusion, Dynamic weights, Continual Pre-training
+**Keywords**: Low-resource languages, Proxy Tuning, Logit Fusion, Dynamic weights, Continual Pre-training  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/](https://en.papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/)  
 
 ## TL;DR
 TriMix decomposes Low-Resource Language (LRL) adaptation into three logit benefit vectors: "language capability + task capability + scaling dividends." It only requires continual pre-training (CPT) on a small model. At inference time, weights are dynamically determined via perplexity. It consistently outperforms single-model baselines and Proxy Tuning across 4 model families and 8 LRLs. A core empirical discovery is that "the weight of the small CPT model should be higher than that of the large instruction model," directly challenging the "large-model-dominant" assumption in Proxy Tuning.

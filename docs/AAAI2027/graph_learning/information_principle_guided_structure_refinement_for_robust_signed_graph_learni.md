@@ -11,6 +11,10 @@ tags:
   - Link Sign Prediction
 content_hash: ba79f15066315b15
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Principle Guided Structure Refinement for Robust Signed Graph Learning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: ba79f15066315b15
 **Code**: [https://github.com/Wu-Junran/RobSign](https://github.com/Wu-Junran/RobSign)  
 **Area**: Graph Learning  
 **Keywords**: signed graphs, structural entropy, graph structure learning, link sign prediction, robustness  
+**Web**: [https://en.papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/](https://en.papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/)  
 
 ## TL;DR
 

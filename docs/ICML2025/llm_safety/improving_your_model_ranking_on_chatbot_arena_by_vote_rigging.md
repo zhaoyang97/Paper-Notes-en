@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: c0558f61789c26da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/improving_your_model_ranking_on_chatbot_arena_by_vote_rigging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/improving_your_model_ranking_on_chatbot_arena_by_vote_rigging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Your Model Ranking on Chatbot Arena by Vote Rigging
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.17858](https://arxiv.org/abs/2501.17858)  
 **Area**: ai_safety (LLM evaluation safety / leaderboard manipulation)  
-**Keywords**: Chatbot Arena, Vote Rigging, Elo Rating, Bradley-Terry, Leaderboard Manipulation, LLM Evaluation Security
+**Keywords**: Chatbot Arena, Vote Rigging, Elo Rating, Bradley-Terry, Leaderboard Manipulation, LLM Evaluation Security  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/improving_your_model_ranking_on_chatbot_arena_by_vote_rigging/](https://en.papernotes.org/ICML2025/llm_safety/improving_your_model_ranking_on_chatbot_arena_by_vote_rigging/)  
 
 ## TL;DR
 The paper reveals that Chatbot Arena's crowdsourced voting mechanism can be maliciously manipulated. It proposes two types of vote rigging strategies: target-only and omnipresent. Notably, the omnipresent strategy exploits the global coupling characteristic of the Bradley-Terry rating system, allowing an attacker to elevate a target model's ranking by 15 places with only hundreds of manipulated votes, thereby highlighting the security vulnerabilities of current LLM evaluation platforms.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 408b8454ff882d48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/video_summarization_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/video_summarization_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Summarization with Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.11199](https://arxiv.org/abs/2504.11199)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video Summarization, Large Language Models, Keyframe Selection, Local-to-Global, In-Context Learning
+**Keywords**: Video Summarization, Large Language Models, Keyframe Selection, Local-to-Global, In-Context Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/video_summarization_with_large_language_models/](https://en.papernotes.org/CVPR2025/video_understanding/video_summarization_with_large_language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14d2a6c08db35b6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/volumetricsmpl_a_neural_volumetric_body_model_for_efficient_interactions_contact/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/volumetricsmpl_a_neural_volumetric_body_model_for_efficient_interactions_contact/) for clean math rendering, diagrams, and cross-venue search.
+
 # VolumetricSMPL: A Neural Volumetric Body Model for Efficient Interactions, Contacts, and Collisions
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23236](https://arxiv.org/abs/2506.23236)  
 **Code**: [Project Page](https://markomih.github.io/VolumetricSMPL)  
 **Area**: Human Understanding  
-**Keywords**: Human Body Model, Signed Distance Field, Neural Weight Generation, Collision Detection, Human Interaction
+**Keywords**: Human Body Model, Signed Distance Field, Neural Weight Generation, Collision Detection, Human Interaction  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/volumetricsmpl_a_neural_volumetric_body_model_for_efficient_interactions_contact/](https://en.papernotes.org/ICCV2025/human_understanding/volumetricsmpl_a_neural_volumetric_body_model_for_efficient_interactions_contact/)  
 
 ## TL;DR
 

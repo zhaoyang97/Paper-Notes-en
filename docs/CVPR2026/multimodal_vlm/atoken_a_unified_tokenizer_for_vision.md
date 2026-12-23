@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a6951699229447b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/atoken_a_unified_tokenizer_for_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/atoken_a_unified_tokenizer_for_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # AToken: A Unified Tokenizer for Vision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_AToken_A_Unified_Tokenizer_for_Vision_CVPR_2026_paper.html)  
 **Code**: None (Apple, unpublished)  
 **Area**: Multimodal VLM / Vision Tokenizer  
-**Keywords**: Unified vision tokenizer, 4D representation, Reconstruction and understanding, Non-adversarial training, Progressive curriculum
+**Keywords**: Unified vision tokenizer, 4D representation, Reconstruction and understanding, Non-adversarial training, Progressive curriculum  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/atoken_a_unified_tokenizer_for_vision/](https://en.papernotes.org/CVPR2026/multimodal_vlm/atoken_a_unified_tokenizer_for_vision/)  
 
 ## TL;DR
 AToken unifies the encoding of images, videos, and 3D assets into a shared sparse 4D latent space. Utilizing a pure Transformer with non-adversarial Gram loss, it achieves high-fidelity reconstruction and semantic understanding simultaneously. A single model achieves performance competitive with specialized methods across three modalities (Image 0.21 rFID / 82.2% ImageNet, Video 3.01 rFVD, 3D 28.3 PSNR / 90.9% accuracy).

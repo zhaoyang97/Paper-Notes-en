@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6eabb97a18ba9cba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention to Trajectory: Trajectory-Aware Open-Vocabulary Tracking
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08145](https://arxiv.org/abs/2503.08145)  
 **Code**: Unavailable (paper states code will be released)  
 **Area**: Video Understanding / Multi-Object Tracking
-**Keywords**: Open-Vocabulary MOT, Trajectory Information, CLIP, Association, Classification
+**Keywords**: Open-Vocabulary MOT, Trajectory Information, CLIP, Association, Classification  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/](https://en.papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/)  
 
 ## TL;DR
 This paper proposes TRACT, a method that leverages trajectory-level information to enhance open-vocabulary multi-object tracking (OV-MOT). It improves association via Trajectory Consistency Reinforcement (TCR) and improves classification via Trajectory Feature Aggregation (TFA) and Trajectory Semantic Enrichment (TSE). TRACT achieves significant performance gains on the OV-TAO benchmark, particularly in classification accuracy.

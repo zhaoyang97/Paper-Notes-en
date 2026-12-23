@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5cbd8d96c934e7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # RESTRAIN: From Spurious Votes to Signals — Self-Training RL with Self-Penalization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e5cbd8d96c934e7b
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Unsupervised Reinforcement Learning  
 **Keywords**: Self-driven RL, Self-penalization, Pseudo-label weighting, GRPO, Label-free reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/](https://en.papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/)  
 
 ## TL;DR
 RESTRAIN transforms the problem of "missing golden labels" into training signals. By adding triple self-penalization mechanisms—pseudo-label weighting, negative rollout penalization, and prompt-level weighting—onto GRPO, the model avoids blindly trusting majority votes. This pushes the average Pass@1 of Qwen3-4B on label-free data to 51.0%, nearly matching the upper bound of GRPO trained with golden labels (51.4%).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: db7e24f6d7c46853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/) for clean math rendering, diagrams, and cross-venue search.
+
 # CamPI: Physical Adversarial Examples through Camera Power Signal Injection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: db7e24f6d7c46853
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Physical Adversarial Examples, Camera Power Injection, Signal Modulation, Differentiable Simulation, Black-box Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/](https://en.papernotes.org/CVPR2026/llm_safety/campi_physical_adversarial_examples_through_camera_power_signal_injection/)  
 
 ## TL;DR
 By injecting a modulated signal into the camera's power supply line, controllable stripe/mask perturbations are induced in the imaging process through ADC sampling aliasing. This generates physical adversarial examples that are invisible to the naked eye, require no physical patches or external lighting, and do not need to face the target directly. The authors build a differentiable simulation model to optimize this physical mechanism end-to-end into attack parameters, achieving physical attack success rates of 92% and 82% under white-box and black-box settings, respectively.

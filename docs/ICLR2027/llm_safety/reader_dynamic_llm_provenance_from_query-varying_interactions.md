@@ -14,13 +14,17 @@ content_hash: e71b2ab413b7f533
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # READER: Dynamic LLM Provenance from Query-Varying Interactions
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.10794](https://arxiv.org/abs/2606.10794)  
 **OpenReview**: [https://openreview.net/forum?id=qMK7FrCij9](https://openreview.net/forum?id=qMK7FrCij9)  
 **Area**: Safety  
-**Keywords**: LLM provenance, black-box fingerprinting, spectral trajectory encoding, Bayesian evidence accumulation, model attribution
+**Keywords**: LLM provenance, black-box fingerprinting, spectral trajectory encoding, Bayesian evidence accumulation, model attribution  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/](https://en.papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/)  
 
 ## TL;DR
 READER formalizes dynamic black-box LLM provenance from query-varying interactions by encoding a frozen proxy LLM's response hidden states into length-normalized DC–AC spectral fingerprints and combining a once-trained linear probe's log posteriors via Bayesian evidence accumulation, achieving 50.4% 100-way accuracy from one response and 96.2% from 100 responses on Agent500.

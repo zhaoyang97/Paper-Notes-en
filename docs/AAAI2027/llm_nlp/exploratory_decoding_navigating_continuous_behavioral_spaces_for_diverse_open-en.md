@@ -11,6 +11,10 @@ tags:
   - Behavioral Diversity
 content_hash: 2122e910a193727e
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_nlp/exploratory_decoding_navigating_continuous_behavioral_spaces_for_diverse_open-en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_nlp/exploratory_decoding_navigating_continuous_behavioral_spaces_for_diverse_open-en/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 2122e910a193727e
 **Code**: [https://github.com/KaihuaTang/ExploratoryDecoding](https://github.com/KaihuaTang/ExploratoryDecoding)  
 **Area**: LLM (Other)  
 **Keywords**: Open-Ended Text Generation, Exploratory Decoding, Soft Prompts, Behavioral Diversity, Semantic Clustering  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_nlp/exploratory_decoding_navigating_continuous_behavioral_spaces_for_diverse_open-en/](https://en.papernotes.org/AAAI2027/llm_nlp/exploratory_decoding_navigating_continuous_behavioral_spaces_for_diverse_open-en/)  
 
 ## TL;DR
 

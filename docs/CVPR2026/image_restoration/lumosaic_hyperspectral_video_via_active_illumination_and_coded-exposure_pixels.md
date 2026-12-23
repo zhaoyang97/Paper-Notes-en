@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74d3e922e528a3c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/lumosaic_hyperspectral_video_via_active_illumination_and_coded-exposure_pixels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/lumosaic_hyperspectral_video_via_active_illumination_and_coded-exposure_pixels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lumosaic: Hyperspectral Video via Active Illumination and Coded-Exposure Pixels
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22140](https://arxiv.org/abs/2602.22140)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: hyperspectral video, coded-exposure pixel, active illumination, motion-robust, spectral reconstruction
+**Keywords**: hyperspectral video, coded-exposure pixel, active illumination, motion-robust, spectral reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/lumosaic_hyperspectral_video_via_active_illumination_and_coded-exposure_pixels/](https://en.papernotes.org/CVPR2026/image_restoration/lumosaic_hyperspectral_video_via_active_illumination_and_coded-exposure_pixels/)  
 
 ## TL;DR
 

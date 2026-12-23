@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 846195ddeb454d24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/sparse_voxels_rasterization_real-time_high-fidelity_radiance_field_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/sparse_voxels_rasterization_real-time_high-fidelity_radiance_field_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Voxels Rasterization: Real-time High-fidelity Radiance Field Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04459](https://arxiv.org/abs/2412.04459)  
 **Code**: [https://github.com/NVlabs/svraster](https://github.com/NVlabs/svraster)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse Voxels, Rasterization, Radiance Field Rendering, Neural-Network-Free, Novel View Synthesis
+**Keywords**: Sparse Voxels, Rasterization, Radiance Field Rendering, Neural-Network-Free, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/sparse_voxels_rasterization_real-time_high-fidelity_radiance_field_rendering/](https://en.papernotes.org/CVPR2025/3d_reconstruction/sparse_voxels_rasterization_real-time_high-fidelity_radiance_field_rendering/)  
 
 ## TL;DR
 

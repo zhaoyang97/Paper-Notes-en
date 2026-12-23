@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb6905bff04dd030
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/weak-to-strong_generalization_under_distribution_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/weak-to-strong_generalization_under_distribution_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weak-to-Strong Generalization under Distribution Shifts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21332](https://arxiv.org/abs/2510.21332)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Weak-to-strong generalization, distribution shift, superhuman model supervision, dynamic weight combination, AI alignment
+**Keywords**: Weak-to-strong generalization, distribution shift, superhuman model supervision, dynamic weight combination, AI alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/weak-to-strong_generalization_under_distribution_shifts/](https://en.papernotes.org/NeurIPS2025/llm_nlp/weak-to-strong_generalization_under_distribution_shifts/)  
 
 ## TL;DR
 

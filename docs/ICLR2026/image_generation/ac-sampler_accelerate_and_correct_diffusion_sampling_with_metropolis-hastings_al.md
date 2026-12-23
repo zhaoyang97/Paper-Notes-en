@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fd62722a7d7cedb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/ac-sampler_accelerate_and_correct_diffusion_sampling_with_metropolis-hastings_al/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/ac-sampler_accelerate_and_correct_diffusion_sampling_with_metropolis-hastings_al/) for clean math rendering, diagrams, and cross-venue search.
+
 # AC-Sampler: Accelerate and Correct Diffusion Sampling with Metropolis-Hastings Algorithm
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kWl13kRJTQ](https://openreview.net/forum?id=kWl13kRJTQ)  
 **Code**: https://github.com/aailab-kaist/AC-Sampler  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Sampling, Metropolis-Hastings, MALA, Sampling Acceleration, Distribution Correction
+**Keywords**: Diffusion Sampling, Metropolis-Hastings, MALA, Sampling Acceleration, Distribution Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/ac-sampler_accelerate_and_correct_diffusion_sampling_with_metropolis-hastings_al/](https://en.papernotes.org/ICLR2026/image_generation/ac-sampler_accelerate_and_correct_diffusion_sampling_with_metropolis-hastings_al/)  
 
 ## TL;DR
 AC-Sampler truncates the diffusion generation process at an intermediate timestep, generates candidates using a score-based Langevin proposal, and applies Metropolis-Hastings (MH) acceptance rates to correct them toward the true marginal distribution. This simultaneously reduces NFE and improves FID without fine-tuning the base model.

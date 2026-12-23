@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 611192ed0156a40f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/lemur_learned_multi-vector_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/lemur_learned_multi-vector_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEMUR: Learned Multi-Vector Retrieval
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 611192ed0156a40f
 **Code**: [github.com/ejaasaari/lemur](https://github.com/ejaasaari/lemur)  
 **Area**: Information Retrieval  
 **Keywords**: Multi-vector retrieval, approximate nearest neighbor search (ANNS), MaxSim, supervised dimensionality reduction, ColBERT  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/lemur_learned_multi-vector_retrieval/](https://en.papernotes.org/ICML2026/information_retrieval/lemur_learned_multi-vector_retrieval/)  
 
 ## TL;DR
 Lemur transforms multi-vector similarity search into a supervised learning problem. By using a two-layer MLP to map token-level embeddings to a low-dimensional latent space and leveraging existing single-vector ANNS indices for retrieval, it achieves speeds an order of magnitude faster than methods like PLAID and MUVERA.

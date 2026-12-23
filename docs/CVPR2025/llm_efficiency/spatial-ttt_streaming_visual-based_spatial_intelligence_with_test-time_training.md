@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6f349401d0ccce3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_efficiency/spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_efficiency/spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12255](https://arxiv.org/abs/2603.12255)  
 **Code**: [https://liuff19.github.io/Spatial-TTT](https://liuff19.github.io/Spatial-TTT)  
 **Area**: LLM Efficiency / Spatial Intelligence  
-**Keywords**: Test-Time Training, Streaming Spatial Understanding, Fast Weights, 3D Spatial Reasoning, Long Video Understanding
+**Keywords**: Test-Time Training, Streaming Spatial Understanding, Fast Weights, 3D Spatial Reasoning, Long Video Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_efficiency/spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/](https://en.papernotes.org/CVPR2025/llm_efficiency/spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/)  
 
 ## TL;DR
 

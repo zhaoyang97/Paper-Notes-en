@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a74c6ce79d23680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/simworld-robotics_synthesizing_photorealistic_and_dynamic_urban_environments_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/simworld-robotics_synthesizing_photorealistic_and_dynamic_urban_environments_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimWorld-Robotics: Synthesizing Photorealistic and Dynamic Urban Environments for Multimodal Robot Navigation and Collaboration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.10046](https://arxiv.org/abs/2512.10046)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: simulation, embodied-ai, urban-navigation, multi-robot, benchmark
+**Keywords**: simulation, embodied-ai, urban-navigation, multi-robot, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/simworld-robotics_synthesizing_photorealistic_and_dynamic_urban_environments_for/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/simworld-robotics_synthesizing_photorealistic_and_dynamic_urban_environments_for/)  
 
 ## TL;DR
 

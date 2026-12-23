@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54fc084ae39ec6ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/shaper_robust_conditional_3d_shape_generation_from_casual_captures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/shaper_robust_conditional_3d_shape_generation_from_casual_captures/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShapeR: Robust Conditional 3D Shape Generation from Casual Captures
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Siddiqui_ShapeR_Robust_Conditional_3D_Shape_Generation_from_Casual_Captures_CVPR_2026_paper.html)  
 **Code**: facebookresearch.github.io/ShapeR (Project page, committed to open-sourcing code/weights/datasets)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Shape Generation, Rectified Flow, Multi-modal Conditioning, Casual Capture Reconstruction, Curriculum Learning
+**Keywords**: 3D Shape Generation, Rectified Flow, Multi-modal Conditioning, Casual Capture Reconstruction, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/shaper_robust_conditional_3d_shape_generation_from_casual_captures/](https://en.papernotes.org/CVPR2026/3d_generation/shaper_robust_conditional_3d_shape_generation_from_casual_captures/)  
 
 ## TL;DR
 ShapeR converts casual image sequences through SLAM + 3D detection + VLM description into a three-way multi-modal condition: "sparse point clouds + multi-view posed images + text." These are fed into a FLUX-style rectified flow Transformer to denoise VecSet latent codes. It generates metric-accurate, complete single-object meshes in real-world occluded/cluttered scenes, achieving a 2.7× improvement in Chamfer Distance over the SOTA.

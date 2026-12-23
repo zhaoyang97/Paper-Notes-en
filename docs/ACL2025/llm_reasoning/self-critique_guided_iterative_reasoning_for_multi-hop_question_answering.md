@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 781e45fee6d81463
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/self-critique_guided_iterative_reasoning_for_multi-hop_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/self-critique_guided_iterative_reasoning_for_multi-hop_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Critique Guided Iterative Reasoning for Multi-hop Question Answering
 
 **Conference**: ACL2025  
 **arXiv**: [2505.19112](https://arxiv.org/abs/2505.19112)  
 **Code**: [zchuz/SiGIR-MHQA](https://github.com/zchuz/SiGIR-MHQA)  
 **Area**: Reasoning  
-**Keywords**: Multi-hop Question Answering, Retrieval-Augmented Generation, Self-Critique, Iterative Reasoning, Beam Search
+**Keywords**: Multi-hop Question Answering, Retrieval-Augmented Generation, Self-Critique, Iterative Reasoning, Beam Search  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/self-critique_guided_iterative_reasoning_for_multi-hop_question_answering/](https://en.papernotes.org/ACL2025/llm_reasoning/self-critique_guided_iterative_reasoning_for_multi-hop_question_answering/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ tags:
 content_hash: 7d21776f16490f41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7d21776f16490f41
 **OpenReview**: [https://openreview.net/forum?id=3R1dZaZmxU](https://openreview.net/forum?id=3R1dZaZmxU)  
 **Code**: [https://github.com/ViktorAxelsen/MemSkill](https://github.com/ViktorAxelsen/MemSkill)  
 **Area**: LLM Agent  
-**Keywords**: agent memory, memory skills, self-evolving agents, reinforcement learning, skill evolution
+**Keywords**: agent memory, memory skills, self-evolving agents, reinforcement learning, skill evolution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/)  
 
 ## TL;DR
 

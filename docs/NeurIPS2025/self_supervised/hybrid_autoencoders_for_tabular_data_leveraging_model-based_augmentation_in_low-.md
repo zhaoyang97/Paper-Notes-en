@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e4b42e14ce3663dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/hybrid_autoencoders_for_tabular_data_leveraging_model-based_augmentation_in_low-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/hybrid_autoencoders_for_tabular_data_leveraging_model-based_augmentation_in_low-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.06961](https://arxiv.org/abs/2511.06961)  
 **Code**: None  
 **Area**: Self-Supervised Learning / Tabular Data
-**Keywords**: tabular data, self-supervised learning, hybrid autoencoder, oblivious soft decision tree, low-label learning
+**Keywords**: tabular data, self-supervised learning, hybrid autoencoder, oblivious soft decision tree, low-label learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/hybrid_autoencoders_for_tabular_data_leveraging_model-based_augmentation_in_low-/](https://en.papernotes.org/NeurIPS2025/self_supervised/hybrid_autoencoders_for_tabular_data_leveraging_model-based_augmentation_in_low-/)  
 
 ## TL;DR
 

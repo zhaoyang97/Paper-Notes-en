@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 638980d0bfd8b1d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/theory-grounded_evaluation_of_human-like_fallacy_patterns_in_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/theory-grounded_evaluation_of_human-like_fallacy_patterns_in_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theory-Grounded Evaluation of Human-Like Fallacy Patterns in LLM Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1HjzhdTEC7](https://openreview.net/forum?id=1HjzhdTEC7)  
 **Code**: PyETR (ETR open-source implementation, upon which the paper constructs the generation pipeline)  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning evaluation, Cognitive fallacy, Erotetic theory, Data contamination resistance, Order effects
+**Keywords**: Reasoning evaluation, Cognitive fallacy, Erotetic theory, Data contamination resistance, Order effects  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/theory-grounded_evaluation_of_human-like_fallacy_patterns_in_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/theory-grounded_evaluation_of_human-like_fallacy_patterns_in_llm_reasoning/)  
 
 ## TL;DR
 This paper utilizes Erotetic Reasoning Theory (ETR) from cognitive science and its open-source implementation, PyETR, to programmatically generate 383 formal reasoning problems. Evaluating 38 models, the study reveals a counterintuitive phenomenon: as model capability (Chatbot Arena Elo) increases, the proportion of logical errors that "exactly match ETR-predicted human-like fallacies" rises, while overall logical accuracy remains uncorrelated with capability.

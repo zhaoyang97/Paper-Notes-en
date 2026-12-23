@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14bd27bb5c464c42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/) for clean math rendering, diagrams, and cross-venue search.
+
 # COMI: Coarse-to-fine Context Compression via Marginal Information Gain
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.01719](https://arxiv.org/abs/2602.01719)  
 **Code**: [https://github.com/Twilightaaa/COMI](https://github.com/Twilightaaa/COMI)  
 **Area**: Model Compression  
-**Keywords**: context compression, token merging, long context, marginal information gain, RAG
+**Keywords**: context compression, token merging, long context, marginal information gain, RAG  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/](https://en.papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/)  
 
 ## TL;DR
 This paper proposes COMI, a coarse-to-fine adaptive context compression framework based on Marginal Information Gain (MIG = query relevance - semantic redundancy). At a 32x compression ratio, it improves the NaturalQuestions EM score by approximately 25 points compared to the second-best method. The core contribution lies in the simultaneous optimization of information relevance and diversity.

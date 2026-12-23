@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26803ceb1a4fe172
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/large_reasoning_models_are_not_yet_multilingual_latent_reasoners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/large_reasoning_models_are_not_yet_multilingual_latent_reasoners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Reasoning Models Are (Not Yet) Multilingual Latent Reasoners
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.02996](https://arxiv.org/abs/2601.02996)  
 **Code**: [https://github.com/cisnlp/multilingual-latent-reasoner](https://github.com/cisnlp/multilingual-latent-reasoner)  
 **Area**: LLM Reasoning  
-**Keywords**: Multilingual reasoning, Latent reasoning, Chain-of-Thought truncation, Representation analysis, Reasoning models
+**Keywords**: Multilingual reasoning, Latent reasoning, Chain-of-Thought truncation, Representation analysis, Reasoning models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/large_reasoning_models_are_not_yet_multilingual_latent_reasoners/](https://en.papernotes.org/ACL2026/llm_reasoning/large_reasoning_models_are_not_yet_multilingual_latent_reasoners/)  
 
 ## TL;DR
 

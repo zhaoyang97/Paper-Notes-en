@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 1328cec8fdd5494e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/simple_and_critical_iterative_denoising_a_recasting_of_discrete_diffusion_in_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/simple_and_critical_iterative_denoising_a_recasting_of_discrete_diffusion_in_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simple and Critical Iterative Denoising: A Recasting of Discrete Diffusion in Graph Generation
 
 **Conference**: ICML2025  
 **arXiv**: [2503.21592](https://arxiv.org/abs/2503.21592)  
 **Code**: [github.com/yoboget/sid](https://github.com/yoboget/sid)  
 **Area**: Discrete Diffusion / Graph Generation  
-**Keywords**: Discrete Diffusion, Iterative Denoising, Critic, Graph Generation, Molecule Generation, Compounding Denoising Error, Flow Matching
+**Keywords**: Discrete Diffusion, Iterative Denoising, Critic, Graph Generation, Molecule Generation, Compounding Denoising Error, Flow Matching  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/simple_and_critical_iterative_denoising_a_recasting_of_discrete_diffusion_in_gra/](https://en.papernotes.org/ICML2025/image_generation/simple_and_critical_iterative_denoising_a_recasting_of_discrete_diffusion_in_gra/)  
 
 ## TL;DR
 

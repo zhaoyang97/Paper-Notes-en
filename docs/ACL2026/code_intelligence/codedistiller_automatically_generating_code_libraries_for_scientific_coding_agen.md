@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b13b921bc86cf873
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/codedistiller_automatically_generating_code_libraries_for_scientific_coding_agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/codedistiller_automatically_generating_code_libraries_for_scientific_coding_agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeDistiller: Automatically Generating Code Libraries for Scientific Coding Agents
 
 **Conference**: ACL2026  
 **arXiv**: [2512.01089](https://arxiv.org/abs/2512.01089)  
 **Code**: https://github.com/cognitiveailab/codedistiller  
 **Area**: AI for Science / Code Agents  
-**Keywords**: Automated Scientific Discovery, Code Agents, Code-RAG, Repository Distillation, LLM-as-a-judge
+**Keywords**: Automated Scientific Discovery, Code Agents, Code-RAG, Repository Distillation, LLM-as-a-judge  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/codedistiller_automatically_generating_code_libraries_for_scientific_coding_agen/](https://en.papernotes.org/ACL2026/code_intelligence/codedistiller_automatically_generating_code_libraries_for_scientific_coding_agen/)  
 
 ## TL;DR
 CodeDistiller automatically distills scientific GitHub repositories into runnable and debugged example code libraries, enabling Code-RAG scientific discovery agents to utilize real-world domain tools; on 250 materials science repositories, the best model achieved a human-verified functional correctness rate of 74.1%, and downstream discovery tasks were more preferred by experts.

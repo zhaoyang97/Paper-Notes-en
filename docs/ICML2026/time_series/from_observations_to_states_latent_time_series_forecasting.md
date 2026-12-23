@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da5af321384a91b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Observations to States: Latent Time Series Forecasting
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.00297](https://arxiv.org/abs/2602.00297)  
 **Code**: https://github.com/Muyiiiii/LatentTSF (Available)  
 **Area**: Time Series Forecasting / Representation Learning  
-**Keywords**: Time Series Forecasting, Latent State Space, Latent Chaos, Representation Alignment, Mutual Information
+**Keywords**: Time Series Forecasting, Latent State Space, Latent Chaos, Representation Alignment, Mutual Information  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/](https://en.papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/)  
 
 ## TL;DR
 The authors discover that existing TSF models, despite high prediction accuracy, often exhibit "Latent Chaos" in their latent spaces. They propose LatentTSF—which first compresses observations into a high-dimensional latent state space using an AutoEncoder, then allows any mainstream backbone to perform future prediction within this space (using a dual Pred + Align loss), and finally decodes back to the observation space. This approach consistently reduces MSE/MAE across six standard benchmarks and restores the temporal locality and spectral structure of latent representations.

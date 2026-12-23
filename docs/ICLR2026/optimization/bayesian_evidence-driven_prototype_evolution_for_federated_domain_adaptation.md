@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 72a8f7b071151bb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Evidence-Driven Prototype Evolution for Federated Domain Adaptation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 72a8f7b071151bb8
 **Code**: TBD  
 **Area**: Federated Learning / Domain Adaptation  
 **Keywords**: Federated Learning, Domain Shift, Prototype Learning, Bayesian Gaussian Mixture Model, Topological Evolution, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/](https://en.papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/)  
 
 ## TL;DR
 FedPTE treats the server-side global prototype set as a **dynamically evolving topological structure**. It employs a Bayesian Gaussian Mixture Model (BGMM) and marginal likelihood ratios as "statistical evidence" to decide when to **split** or **merge** prototype clusters. Complemented by stability penalties and client-side topology-aware contrastive learning, it continuously characterizes fine-grained intra-class structures and mitigates domain shift in cross-domain federated learning.

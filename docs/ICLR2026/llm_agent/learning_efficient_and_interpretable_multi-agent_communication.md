@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4269378598e31816
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Efficient and Interpretable Multi-Agent Communication
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4269378598e31816
 **Code**: To be confirmed  
 **Area**: LLM Agent  
 **Keywords**: Multi-agent communication, discrete communication protocols, Information Bottleneck, LLM semantic alignment, contrastive learning, interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/](https://en.papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/)  
 
 ## TL;DR
 GLC unifies "discrete autoencoder compression + LLM offline semantic anchoring + inter-agent contrastive alignment" into an Information Bottleneck framework. This allows learned multi-agent communication protocols to achieve extreme bandwidth efficiency, strong task performance, and human readability simultaneously, breaking the "trilemma" of communication efficiency, utility, and interpretability.

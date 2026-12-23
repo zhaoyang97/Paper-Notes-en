@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3b3c916cb670dcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/self-supervised_controlnet_with_spatio-temporal_mamba_for_real-world_video_super/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/self-supervised_controlnet_with_spatio-temporal_mamba_for_real-world_video_super/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised ControlNet with Spatio-Temporal Mamba for Real-World Video Super-Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.01037](https://arxiv.org/abs/2506.01037)  
 **Code**: [https://ssj9596.github.io/scst-project/](https://ssj9596.github.io/scst-project/)  
 **Area**: Diffusion Models / Video Super-Resolution  
-**Keywords**: Video Super-Resolution, Mamba, Self-Supervised Learning, ControlNet, Contrastive Learning
+**Keywords**: Video Super-Resolution, Mamba, Self-Supervised Learning, ControlNet, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/self-supervised_controlnet_with_spatio-temporal_mamba_for_real-world_video_super/](https://en.papernotes.org/CVPR2025/image_generation/self-supervised_controlnet_with_spatio-temporal_mamba_for_real-world_video_super/)  
 
 ## TL;DR
 

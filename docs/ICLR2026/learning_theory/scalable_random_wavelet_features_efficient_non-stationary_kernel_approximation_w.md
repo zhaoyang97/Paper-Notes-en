@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 8ff246506f8a0034
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Random Wavelet Features: Efficient Non-Stationary Kernel Approximation with Convergence Guarantees
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 8ff246506f8a0034
 - **Code**: Not released
 - **Area**: Others
 - **Keywords**: kernel methods, random features, wavelets, non-stationary, Gaussian processes, multi-resolution
+- **Web**: [https://en.papernotes.org/ICLR2026/learning_theory/scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/](https://en.papernotes.org/ICLR2026/learning_theory/scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/)
 
 ## TL;DR
 The paper proposes Random Wavelet Features (RWF), which construct scalable non-stationary kernel approximations by randomly sampling from wavelet families. This approach retains the linear time complexity of random features while providing guarantees for positive definiteness, unbiasedness, and uniform convergence.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bbfcac5153745e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Personalization Turing Test
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Abdal_Visual_Personalization_Turing_Test_CVPR_2026_paper.html)  
 **Code**: https://snap-research.github.io/vptt (Project Page)  
 **Area**: Diffusion Models / Personalized Generation / Evaluation Benchmarks  
-**Keywords**: Visual Personalization, Turing Test, Retrieval-Augmented Generation, Privacy-Safe Benchmark, Perceptual Proxy Metrics
+**Keywords**: Visual Personalization, Turing Test, Retrieval-Augmented Generation, Privacy-Safe Benchmark, Perceptual Proxy Metrics  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/](https://en.papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/)  
 
 ## TL;DR
 This work redefines "visual personalization" from "subject replication" to "Turing-style indistinguishability"—a model passes the VPTT if its generated image, video, or 3D content misleads a human or a calibrated VLM judge into believing it was created or shared by a specific user. Along with this concept, the authors introduce VPTT-Bench, a privacy-safe simulation benchmark of 10,000 user profiles; VPRAG, a training-free retrieval-augmented generation engine; and VPTT Score, a text-only proxy metric highly correlated with human judgment (Spearman $\rho \approx 0.68$).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d18530ba2490335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # IRIS: Inverse Rendering of Indoor Scenes from Low Dynamic Range Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2401.12977](https://arxiv.org/abs/2401.12977)  
 **Code**: [https://irisldr.github.io/](https://irisldr.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Inverse Rendering, Indoor Scenes, Low Dynamic Range, HDR Reconstruction, Camera Response Function
+**Keywords**: Inverse Rendering, Indoor Scenes, Low Dynamic Range, HDR Reconstruction, Camera Response Function  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/](https://en.papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/)  
 
 ## TL;DR
 IRIS proposes an inverse rendering framework to jointly recover HDR lighting, physical materials, and camera response functions from multi-view LDR images. By explicitly modeling tone mapping, automatically detecting emitters, and employing an iterative optimization strategy, it achieves high-quality material estimation, relighting, and virtual object insertion on both real and synthetic indoor scenes.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 44d2f37d412a5d48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Color Grading via Look-Up Table Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00548](https://arxiv.org/abs/2508.00548)  
 **Code**: [GitHub](https://github.com/seunghyuns98/VideoColorGrading)  
 **Area**: Image Generation / Video Editing
-**Keywords**: video color grading, LUT generation, diffusion model, color grading, reference image, style transfer
+**Keywords**: video color grading, LUT generation, diffusion model, color grading, reference image, style transfer  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/](https://en.papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/)  
 
 ## TL;DR
 

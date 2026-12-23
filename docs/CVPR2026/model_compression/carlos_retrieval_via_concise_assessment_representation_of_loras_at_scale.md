@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7efd600b283d0056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARLoS: Retrieval via Concise Assessment Representation of LoRAs at Scale
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sarfaty_CARLoS_Retrieval_via_Concise_Assessment_Representation_of_LoRAs_at_Scale_CVPR_2026_paper.html)  
 **Code**: TBD (Dataset, prompts, generated images, CARLoS representations, query benchmarks, and code will be open-sourced upon acceptance)  
 **Area**: Model Compression / LoRA Retrieval  
-**Keywords**: LoRA Retrieval, Behavioral Representation, CLIP-diff, Diffusion Models, Copyright Attribution
+**Keywords**: LoRA Retrieval, Behavioral Representation, CLIP-diff, Diffusion Models, Copyright Attribution  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/](https://en.papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/)  
 
 ## TL;DR
 CARLoS bypasses metadata provided by LoRA authors. Instead, it "activates" each LoRA by generating images across a large set of prompt × seed pairs, computing the CLIP-space difference from the base model images. These are distilled into a tri-representation of "Direction / Strength / Consistency," enabling LoRA retrieval based on actual generative behavior rather than textual metadata. It outperforms four strong text-based retrieval baselines in both automated and human evaluations.

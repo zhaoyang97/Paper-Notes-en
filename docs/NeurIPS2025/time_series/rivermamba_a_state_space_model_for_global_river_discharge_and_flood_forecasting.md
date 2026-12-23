@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 74349d24a090b19e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # RiverMamba: A State Space Model for Global River Discharge and Flood Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22535](https://arxiv.org/abs/2505.22535)  
 **Code**: [Project](https://hakamshams.github.io/RiverMamba)  
 **Area**: Time Series
-**Keywords**: River discharge forecasting, flood prediction, Mamba, spatiotemporal modeling, global scale, GloFAS
+**Keywords**: River discharge forecasting, flood prediction, Mamba, spatiotemporal modeling, global scale, GloFAS  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/](https://en.papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/)  
 
 ## TL;DR
 The first deep learning model capable of 7-day river discharge forecasting on a 0.05° (~5.5 km) global grid — global grid points are serialized via space-filling curves into 3D spatiotemporal point sequences fed into bidirectional Mamba blocks, driven by ECMWF HRES meteorological forecasts, achieving F1 = 0.459 on flood detection across 1.5–500-year return periods, surpassing LSTM (0.358) and the physical model GloFAS.

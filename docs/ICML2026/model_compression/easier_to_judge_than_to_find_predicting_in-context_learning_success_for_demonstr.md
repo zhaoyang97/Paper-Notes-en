@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c524f088d1035c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/easier_to_judge_than_to_find_predicting_in-context_learning_success_for_demonstr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/easier_to_judge_than_to_find_predicting_in-context_learning_success_for_demonstr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Easier to Judge Than to Find: Predicting In-Context Learning Success for Demonstration Selection
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 6c524f088d1035c2
 **Code**: To be confirmed  
 **Area**: LLM / NLP  
 **Keywords**: In-Context Learning, Demonstration Selection, Success Rate Prediction, Difficulty Stratification, Inference Budget  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/easier_to_judge_than_to_find_predicting_in-context_learning_success_for_demonstr/](https://en.papernotes.org/ICML2026/model_compression/easier_to_judge_than_to_find_predicting_in-context_learning_success_for_demonstr/)  
 
 ## TL;DR
 This paper reframes ICL demonstration selection from "searching for the optimal $D^\star$ in a vast combinatorial space" to "judging whether a sampled $(q,D)$ pair will succeed." It proposes DiSP—a framework that stratifies queries by difficulty and employs lightweight judge models for "sample-and-judge" with early stopping. DiSP achieves up to a 3.4% improvement over strong baselines on five classification benchmarks while reducing end-to-end real-time latency by up to 23×.

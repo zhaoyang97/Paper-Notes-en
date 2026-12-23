@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 578c1c84e1d830bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sunfaded_illumination-aware_gaussian_splatting_for_dark_scenes_with_camera-mount/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sunfaded_illumination-aware_gaussian_splatting_for_dark_scenes_with_camera-mount/) for clean math rendering, diagrams, and cross-venue search.
+
 # SunFaded: Illumination-Aware Gaussian Splatting for Dark Scenes with Camera-Mounted Active Lighting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_SunFaded_Illumination-Aware_Gaussian_Splatting_for_Dark_Scenes_with_Camera_Mounted_Active_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Dark Scene Reconstruction, Active Lighting, Illumination Decoupling, 2DGS
+**Keywords**: Gaussian Splatting, Dark Scene Reconstruction, Active Lighting, Illumination Decoupling, 2DGS  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sunfaded_illumination-aware_gaussian_splatting_for_dark_scenes_with_camera-mount/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sunfaded_illumination-aware_gaussian_splatting_for_dark_scenes_with_camera-mount/)  
 
 ## TL;DR
 Addressing dark scenes with "camera-mounted moving light sources," this paper utilizes 2DGS and albedo attributes to decouple illumination from intrinsic appearance. Through a three-stage training process—incorporating "illumination-weighted loss → image-space tiled shading → albedo-guided geometric prior refinement"—it outperforms methods like DarkGS across PSNR/SSIM/LPIPS while achieving faster training and rendering.

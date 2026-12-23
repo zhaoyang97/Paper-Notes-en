@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 33df34ccbec7b74b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_large_language_models_for_zero-shot_and_few-shot_phishing_url_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_large_language_models_for_zero-shot_and_few-shot_phishing_url_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Large Language Models for Zero-Shot and Few-Shot Phishing URL Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.02641](https://arxiv.org/abs/2602.02641)  
 **Code**: Available  
 **Area**: Cybersecurity / LLM Evaluation
-**Keywords**: phishing URL detection, LLM, zero-shot learning, few-shot learning, prompt engineering, cybersecurity benchmark
+**Keywords**: phishing URL detection, LLM, zero-shot learning, few-shot learning, prompt engineering, cybersecurity benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_large_language_models_for_zero-shot_and_few-shot_phishing_url_detec/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_large_language_models_for_zero-shot_and_few-shot_phishing_url_detec/)  
 
 ## TL;DR
 

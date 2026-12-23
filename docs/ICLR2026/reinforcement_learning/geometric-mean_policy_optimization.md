@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b5eca7108ab336e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric-Mean Policy Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nCEs0tSwc2](https://openreview.net/forum?id=nCEs0tSwc2)  
 **Code**: https://github.com/callsys/GMPO  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: GRPO, Policy Optimization, Geometric Mean, Importance Sampling, Training Stability
+**Keywords**: GRPO, Policy Optimization, Geometric Mean, Importance Sampling, Training Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/)  
 
 ## TL;DR
 This work replaces the "arithmetic mean" used in GRPO for optimizing token-level rewards with a "geometric mean." By leveraging the inherent robustness of the geometric mean to outliers, the method suppresses extreme importance sampling ratios, thereby stabilizing policy updates without sacrificing exploration capability. Mathematically, it achieves a Pass@1 improvement of up to 4.1% over GRPO in reasoning tasks.

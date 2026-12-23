@@ -10,13 +10,18 @@ tags:
 date: 2026-05-08
 content_hash: 710ea93015521aba
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Understand Unvoiced Speech? Exploring EMG-to-Text Conversion with LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00304](https://arxiv.org/abs/2506.00304)  
 **Code**: [payalmohapatra/SilentSpeechLLM](https://github.com/payalmohapatra/SilentSpeechLLM)  
 **Area**: LLM/NLP  
-**Keywords**: EMG-to-Text, Silent Speech Interface, Biological Signal Understanding, Frozen LLM, Personalized Modeling
+**Keywords**: EMG-to-Text, Silent Speech Interface, Biological Signal Understanding, Frozen LLM, Personalized Modeling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/)  
 
 ## TL;DR
 

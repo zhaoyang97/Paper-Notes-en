@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d8ceef650112d49c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Distillation for Fast Likelihood Evaluation and Sampling in Flow-based Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d8ceef650112d49c
 **Code**: TBD  
 **Area**: Image Generation / Flow Model Acceleration  
 **Keywords**: Flow Matching, Likelihood Evaluation, Distillation, Flow Map, MeanFlow, Few-step Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/](https://en.papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/)  
 
 ## TL;DR
 By coupling the "sampling trajectory" and "log-likelihood (cumulative divergence)" into the same flow map for joint distillation, F2D2 reduces the NFE for both sampling and likelihood evaluation in flow matching models from thousands to just a few steps. This achieves **few-step exact likelihood evaluation** for CNF/diffusion-type models for the first time.

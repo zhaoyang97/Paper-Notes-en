@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1a040b8a9b4aba38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/knowledge_exchange_with_confidence_cost-effective_llm_integration_for_reliable_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/knowledge_exchange_with_confidence_cost-effective_llm_integration_for_reliable_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Exchange with Confidence: Cost-Effective LLM Integration for Reliable and Efficient Visual Question Answering
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1a040b8a9b4aba38
 **Code**: To be confirmed  
 **Area**: Multimodal / Visual Question Answering (VQA)  
 **Keywords**: VQA, LLM-VQA collaboration, confidence calibration, uncertainty, diverse ensemble, dynamic delegation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/knowledge_exchange_with_confidence_cost-effective_llm_integration_for_reliable_a/](https://en.papernotes.org/ICLR2026/multimodal_vlm/knowledge_exchange_with_confidence_cost-effective_llm_integration_for_reliable_a/)  
 
 ## TL;DR
 A **well-calibrated small VQA model** outputs reliable confidence scores to route questions into three tiers: high (VQA answers directly), medium (LLM acts as a "consultant" using candidate answers), or low (LLM acts as a "teacher" via full delegation). This significantly cuts expensive LLM calls while maintaining or even improving accuracy.

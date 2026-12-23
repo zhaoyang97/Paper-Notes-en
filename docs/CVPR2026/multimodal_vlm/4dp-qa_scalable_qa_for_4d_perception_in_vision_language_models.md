@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8489df77906dcfee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/4dp-qa_scalable_qa_for_4d_perception_in_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/4dp-qa_scalable_qa_for_4d_perception_in_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DP-QA: Scalable QA for 4D Perception in Vision Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8489df77906dcfee
 **Code**: TBD  
 **Area**: Multimodal VLM  
 **Keywords**: 4D Perception, QA Dataset, True-Motion Point Tracking, Camera-Object Motion Decoupling, Spatiotemporal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/4dp-qa_scalable_qa_for_4d_perception_in_vision_language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/4dp-qa_scalable_qa_for_4d_perception_in_vision_language_models/)  
 
 ## TL;DR
 This paper designs a scalable spatiotemporal QA automatic generation pipeline, producing 400,000 training samples (4DP-QA) and a 2.2K benchmark (4DP-QA-Bench) from various real/synthetic 4D data sources. It introduces "true-motion point tracking" as a new perception task to decouple object motion from camera motion. By fine-tuning standard VLMs with this data, 4D perception accuracy increases from ~42% to ~84%, with generalization to the external benchmark VLM4D.

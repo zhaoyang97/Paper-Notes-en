@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1d92494e4455b4a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Escaping Low-Rank Traps: Interpretable Visual Concept Learning via Implicit Vector Quantization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1d92494e4455b4a0
 **Code**: [https://github.com/Daryl-GSJ/IVQ-CBM](https://github.com/Daryl-GSJ/IVQ-CBM)  
 **Area**: Interpretable AI / Concept Bottleneck Models  
 **Keywords**: Concept Bottleneck Model, Representational Collapse, Implicit Vector Quantization, Many-to-Many Alignment, Concept Aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/](https://en.papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/)  
 
 ## TL;DR
 To address the "representation collapse" problem where patch features degrade into a low-rank subspace and destroy visual-concept many-to-many alignment during Concept Bottleneck Model (CBM) training, this paper proposes **Implicit Vector Quantization (IVQ)**, which treats the vector quantization objective as a regularizer rather than a hard bottleneck. Combined with **Magnet Attention** to aggregate high-rank patch features into concept prototypes, the method achieves SOTA accuracy and superior interpretability consistency across 8 medical and 5 general benchmarks.

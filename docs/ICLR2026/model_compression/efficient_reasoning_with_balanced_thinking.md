@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf6fae906ad012b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/efficient_reasoning_with_balanced_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/efficient_reasoning_with_balanced_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Reasoning with Balanced Thinking
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bf6fae906ad012b7
 **Code**: [GitHub](https://github.com/yu-lin-li/ReBalance)  
 **Area**: Model Compression/Efficient Inference  
 **Keywords**: Large Language Model Inference, Overthinking, Underthinking, Hidden State Steering, Training-free Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/efficient_reasoning_with_balanced_thinking/](https://en.papernotes.org/ICLR2026/model_compression/efficient_reasoning_with_balanced_thinking/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bd0c84651586bc3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # D2C: Accelerating Diffusion Model Training under Minimal Budgets via Condensation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bd0c84651586bc3b
 **Code**: None (but method is fully reproducible)  
 **Area**: Image Generation / Efficient Training / Dataset Distillation  
 **Keywords**: Diffusion model training, Dataset Condensation, Difficulty Scoring, Interval Sampling, REPA acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/](https://en.papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/)  
 
 ## TL;DR
 This work is the first to apply Dataset Condensation (DC) to diffusion model training, proposing the two-stage D2C framework. The Select stage uses a diffusion difficulty score and interval sampling to select a compact subset, while the Attach stage appends textual and visual representations to each sample. Using only 0.8% of ImageNet (10K images), it achieves an FID of 4.3 in 40K steps, which is 100× faster than REPA and 233× faster than vanilla SiT.

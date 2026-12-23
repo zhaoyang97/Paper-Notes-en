@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8de1abcbe0fd978
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mamba-3: Improved Sequence Modeling using State Space Principles
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.15569](https://arxiv.org/abs/2603.15569)  
 **Code**: [Available](https://github.com/state-spaces/mamba)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: State Space Models, Mamba, Sequence Modeling, Inference Efficiency, MIMO
+**Keywords**: State Space Models, Mamba, Sequence Modeling, Inference Efficiency, MIMO  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/](https://en.papernotes.org/ICLR2026/physics/mamba-3_improved_sequence_modeling_using_state_space_principles/)  
 
 ## TL;DR
 

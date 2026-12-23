@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b58a840ad03f2ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/safemerge_preserving_safety_alignment_in_fine-tuned_large_language_models_via_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/safemerge_preserving_safety_alignment_in_fine-tuned_large_language_models_via_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeMERGE: Preserving Safety Alignment in Fine-Tuned Large Language Models via Selective Layer-Wise Model Merging
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2503.17239](https://arxiv.org/abs/2503.17239)  
 **Code**: [GitHub](https://github.com/aladinD/SafeMERGE)  
 **Area**: LLM Alignment / Safety  
-**Keywords**: Safety Alignment, Model Merging, LoRA Fine-tuning, Post-fine-tuning Defense, Selective layer-wise merging
+**Keywords**: Safety Alignment, Model Merging, LoRA Fine-tuning, Post-fine-tuning Defense, Selective layer-wise merging  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/safemerge_preserving_safety_alignment_in_fine-tuned_large_language_models_via_se/](https://en.papernotes.org/ACL2026/llm_safety/safemerge_preserving_safety_alignment_in_fine-tuned_large_language_models_via_se/)  
 
 ## TL;DR
 

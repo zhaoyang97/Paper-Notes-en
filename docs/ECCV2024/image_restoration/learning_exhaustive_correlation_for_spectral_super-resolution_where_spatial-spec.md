@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5957ee301b3ea581
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Exhaustive Correlation for Spectral Super-Resolution: Where Spatial-Spectral Attention Meets Linear Dependence
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.12833](https://arxiv.org/abs/2312.12833)  
 **Code**: To be released  
 **Area**: Image Restoration / Hyperspectral Image Reconstruction  
-**Keywords**: Spectral Super-resolution, Transformer, Spatial-Spectral Attention, Low-rank Mapping, Hyperspectral Image
+**Keywords**: Spectral Super-resolution, Transformer, Spatial-Spectral Attention, Low-rank Mapping, Hyperspectral Image  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/](https://en.papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/)  
 
 ## TL;DR
 

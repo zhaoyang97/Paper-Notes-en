@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b2c8ff532b8dc824
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/horizonforge_driving_scene_editing_with_any_trajectories_and_any_vehicles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/horizonforge_driving_scene_editing_with_any_trajectories_and_any_vehicles/) for clean math rendering, diagrams, and cross-venue search.
+
 # HorizonForge: Driving Scene Editing with Any Trajectories and Any Vehicles
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.21333](https://arxiv.org/abs/2602.21333)  
 **Code**: [Project Page](https://horizonforge.github.io/)  
 **Area**: Autonomous Driving / Scene Generation and Editing  
-**Keywords**: Driving Scene Editing, 3D Gaussian Splatting, Video Diffusion Models, Trajectory Control, Mesh Insertion, Multi-agent Simulation
+**Keywords**: Driving Scene Editing, 3D Gaussian Splatting, Video Diffusion Models, Trajectory Control, Mesh Insertion, Multi-agent Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/horizonforge_driving_scene_editing_with_any_trajectories_and_any_vehicles/](https://en.papernotes.org/CVPR2026/autonomous_driving/horizonforge_driving_scene_editing_with_any_trajectories_and_any_vehicles/)  
 
 ## TL;DR
 

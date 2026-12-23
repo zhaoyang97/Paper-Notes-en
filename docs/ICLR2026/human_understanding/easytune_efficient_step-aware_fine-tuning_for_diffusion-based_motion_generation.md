@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6adf09a1278bb2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EasyTune: Efficient Step-Aware Fine-Tuning for Diffusion-Based Motion Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fy1EoIaAzQ](https://openreview.net/forum?id=Fy1EoIaAzQ)  
 **Code**: Project Page (Provided in the paper abstract, specific URL TBD)  
 **Area**: Human Motion Generation / Diffusion Models / RLHF Alignment  
-**Keywords**: Text-to-motion generation, differentiable rewards, step-aware fine-tuning, preference learning, memory optimization
+**Keywords**: Text-to-motion generation, differentiable rewards, step-aware fine-tuning, preference learning, memory optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/](https://en.papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/)  
 
 ## TL;DR
 EasyTune transforms the fine-tuning paradigm for diffusion models from "calculating reward gradients after the full denoising trajectory" to **independently optimizing at each denoising step**. This breaks the recursive gradient dependency between steps, reducing VRAM usage from $O(T)$ to $O(1)$ and enabling denser optimization. Combined with a Self-refined Preference Learning (SPL) module that converts retrieval models into motion reward models without human annotation, it outperforms DRaFT-50 by 7.7% in alignment (MM-Dist) on HumanML3D, while using only 31.16% of its additional VRAM and speeding up training by 7.3×.

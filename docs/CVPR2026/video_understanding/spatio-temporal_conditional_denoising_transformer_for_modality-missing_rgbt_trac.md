@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7c4acd26b03ef54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatio-Temporal Conditional Denoising Transformer for Modality-Missing RGBT Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Spatio-Temporal_Conditional_Denoising_Transformer_for_Modality-Missing_RGBT_Tracking_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: RGBT Tracking, Modality-Missing, Conditional Denoising, Spatio-Temporal Modeling, Diffusion
+**Keywords**: RGBT Tracking, Modality-Missing, Conditional Denoising, Spatio-Temporal Modeling, Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/](https://en.papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/)  
 
 ## TL;DR
 The paper unifies "modality-missing completion" and "complete modality enhancement" in RGBT tracking into a single **spatio-temporal conditional denoising** process. By using short-term and long-term temporal cues from historical frames as conditions, a denoiser reconstructs missing modalities under strong noise and enhances complete modalities under weak noise. This single architecture and parameter set handle both scenarios, achieving SOTA or near-SOTA performance on three RGBT benchmarks under both complete and missing settings.

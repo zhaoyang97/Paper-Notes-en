@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dda40f4967eb4a0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Convergence Analysis for Semi-Decentralized Learning: Sampled-to-Sampled vs. Sampled-to-All Communication
 
 **Conference**: AAAI 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: dda40f4967eb4a0a
 **Code**: [https://github.com/arodio/SemiDec](https://github.com/arodio/SemiDec)  
 **Area**: Distributed Optimization / Federated Learning  
 **Keywords**: Semi-Decentralized Learning, Sampled-to-Sampled, Sampled-to-All, Convergence Analysis, Data Heterogeneity  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/](https://en.papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/)  
 
 ## TL;DR
 This paper presents a unified convergence analysis framework to systematically compare, for the first time, two server-to-device communication primitives in semi-decentralized federated learning — S2S (returning the aggregated model only to sampled devices) and S2A (broadcasting to all devices). The analysis reveals distinct regimes in which S2S is superior under high inter-component heterogeneity and S2A is superior under low heterogeneity, and provides practical guidelines for system configuration.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4e6941dd5d871c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhyCritic: Multimodal Critic Models for Physical AI
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a4e6941dd5d871c0
 **Code**: Project Page https://research.nvidia.com/labs/lpr/phycritic/  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal Critic Model, Physical AI, RLVR, GRPO, Self-referential Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/](https://en.papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/)  
 
 ## TL;DR
 PhyCritic utilizes a two-stage RLVR pipeline comprising "physical skill warmup + self-referential critic fine-tuning" to train a 7B multimodal model into a critic specialized for physical AI tasks (perception/causality/planning). The core mechanism involves the critic "solving the problem first, then using its own solution as a reference to judge which of two responses is superior." It achieves state-of-the-art performance among open-source 7B/8B models on the newly established PhyCritic-Bench and enhances physical reasoning capabilities when used as a policy model.

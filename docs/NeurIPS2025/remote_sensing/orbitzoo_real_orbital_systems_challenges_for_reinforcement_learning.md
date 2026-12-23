@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06aae7b906d82331
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrbitZoo: Real Orbital Systems Challenges for Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.04160](https://arxiv.org/abs/2504.04160)  
 **Code**: Available (open-source)  
 **Area**: Other
-**Keywords**: Multi-agent reinforcement learning, orbital dynamics, high-fidelity simulation, collision avoidance, PettingZoo
+**Keywords**: Multi-agent reinforcement learning, orbital dynamics, high-fidelity simulation, collision avoidance, PettingZoo  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/remote_sensing/orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/)  
 
 ## TL;DR
 

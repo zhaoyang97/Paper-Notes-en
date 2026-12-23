@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dc7110033740448a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VABench: A Comprehensive Benchmark for Audio-Video Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: dc7110033740448a
 **Code**: TBD  
 **Area**: Video Generation / Audio-Video Generation / Evaluation Benchmark  
 **Keywords**: Audio-Video Generation, Synchronous Evaluation, Multimodal Benchmark, Stereo Evaluation, MLLM Judging  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/](https://en.papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/)  
 
 ## TL;DR
 VABench is a comprehensive benchmark for "synchronized audio-video generation," covering three tasks: Text-to-Audio-Video (T2AV), Image-to-Audio-Video (I2AV), and Stereo Generation across seven content categories. It employs a dual-track evaluation system involving 15 fine-grained metrics from "Expert Models + Multimodal Large Language Models (MLLMs)" — plus 9 stereo acoustic metrics — to perform reference-free evaluation on end-to-end models like Veo3 / Sora2 / Wan2.5 and decoupled "Video Generator + V2A" pipelines. User studies verify a high correlation between these scores and human preferences.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4342b2415eddb97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Are Positional Encodings Nonessential for Deep Autoregressive Transformers? Revisiting a Petroglyph
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.00659](https://arxiv.org/abs/2501.00659)  
 **Code**: None  
 **Area**: Transformer Theory / Positional Encoding  
-**Keywords**: Positional Encoding, Autoregressive Transformer, Permutation Invariance, Causal Masking, Sequence Processing
+**Keywords**: Positional Encoding, Autoregressive Transformer, Permutation Invariance, Causal Masking, Sequence Processing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/](https://en.papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/)  
 
 ## TL;DR
 This work re-interprets and traces the origin of a known but forgotten pre-LLM era conclusion—multi-layer autoregressive Transformer language models do not require explicit positional encodings to distinguish permuted sequences, because cascaded (permutation-invariant) set processors collectively exhibit full position-sensitivity under causal masking; it also reflects on the knowledge gap and citation bias of the LLM era.

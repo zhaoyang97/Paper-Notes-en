@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 78cd4ac2c7c43bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/concept-guided_fine-tuning_steering_vits_away_from_spurious_correlations_to_impr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/concept-guided_fine-tuning_steering_vits_away_from_spurious_correlations_to_impr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-Guided Fine-Tuning: Steering ViTs away from Spurious Correlations to Improve Robustness
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.08309](https://arxiv.org/abs/2603.08309)  
 **Code**: [GitHub](https://github.com/yonisGit/cft)  
 **Area**: Image Segmentation  
-**Keywords**: Spurious Correlations, ViT Robustness, Concept-Guided Fine-Tuning, AttnLRP, Zero-shot Segmentation, OOD Generalization
+**Keywords**: Spurious Correlations, ViT Robustness, Concept-Guided Fine-Tuning, AttnLRP, Zero-shot Segmentation, OOD Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/concept-guided_fine-tuning_steering_vits_away_from_spurious_correlations_to_impr/](https://en.papernotes.org/CVPR2026/segmentation/concept-guided_fine-tuning_steering_vits_away_from_spurious_correlations_to_impr/)  
 
 ## TL;DR
 

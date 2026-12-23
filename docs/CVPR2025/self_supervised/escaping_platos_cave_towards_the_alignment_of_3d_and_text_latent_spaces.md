@@ -10,11 +10,16 @@ tags:
 date: 2026-05-08
 content_hash: eb93ce7e7cd443e8
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Escaping Plato's Cave: Towards the Alignment of 3D and Text Latent Spaces
 
 **Conference**: CVPR 2025  
 **Institution**: École Polytechnique / Sapienza Università di Roma / UT Austin  
 **Keywords**: 3D-Text Alignment, CCA, Subspace Projection, Cross-Modal Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/](https://en.papernotes.org/CVPR2025/self_supervised/escaping_platos_cave_towards_the_alignment_of_3d_and_text_latent_spaces/)  
 
 ## Background & Motivation
 

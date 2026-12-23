@@ -14,6 +14,9 @@ content_hash: 6ec80cd642f20fa0
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-PowerTrace: A Dataset of Time-Resolved GPU Power Traces for AI Compute
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=kEzHZvnAee](https://openreview.net/forum?id=kEzHZvnAee)  
 **Code**: [https://systems-power-review.github.io/training-power-trace-explorer/](https://systems-power-review.github.io/training-power-trace-explorer/)  
 **Area**: LLM Efficiency  
-**Keywords**: GPU power traces, LLM efficiency, power grid impact, scaling laws, fine-tuning and inference benchmark
+**Keywords**: GPU power traces, LLM efficiency, power grid impact, scaling laws, fine-tuning and inference benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/](https://en.papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/)  
 
 ## TL;DR
 This paper introduces LLM-PowerTrace, an open dataset of 100-ms per-GPU power traces across 1,788 LLM fine-tuning runs and 405 inference serving runs paired with full configuration metadata, along with grid-facing dynamic metrics and power/energy scaling laws that predict unseen inference regimes within 1.3%–6.1% median error.

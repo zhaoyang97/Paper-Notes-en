@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 405d25e2aca0ec71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/taming_diffusion_for_dataset_distillation_with_high_representativeness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/taming_diffusion_for_dataset_distillation_with_high_representativeness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Diffusion for Dataset Distillation with High Representativeness (D³HR)
 
 **Conference**: ICML2025  
 **arXiv**: [2505.18399](https://arxiv.org/abs/2505.18399)  
 **Code**: [lin-zhao-resoLve/D3HR](https://github.com/lin-zhao-resoLve/D3HR)  
 **Area**: Image Generation  
-**Keywords**: dataset distillation, diffusion models, DDIM inversion, distribution matching, group sampling
+**Keywords**: dataset distillation, diffusion models, DDIM inversion, distribution matching, group sampling  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/taming_diffusion_for_dataset_distillation_with_high_representativeness/](https://en.papernotes.org/ICML2025/image_generation/taming_diffusion_for_dataset_distillation_with_high_representativeness/)  
 
 ## TL;DR
 

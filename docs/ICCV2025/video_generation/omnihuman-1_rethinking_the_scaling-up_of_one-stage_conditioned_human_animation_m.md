@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2550b927db3d04d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/omnihuman-1_rethinking_the_scaling-up_of_one-stage_conditioned_human_animation_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/omnihuman-1_rethinking_the_scaling-up_of_one-stage_conditioned_human_animation_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniHuman-1: Rethinking the Scaling-Up of One-Stage Conditioned Human Animation Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.01061](https://arxiv.org/abs/2502.01061)  
 **Code**: Unavailable (Project page: [https://omnihuman-lab.github.io/](https://omnihuman-lab.github.io/))  
 **Area**: Video Generation
-**Keywords**: human animation, diffusion transformer, audio-driven, omni-conditions training, data scaling
+**Keywords**: human animation, diffusion transformer, audio-driven, omni-conditions training, data scaling  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/omnihuman-1_rethinking_the_scaling-up_of_one-stage_conditioned_human_animation_m/](https://en.papernotes.org/ICCV2025/video_generation/omnihuman-1_rethinking_the_scaling-up_of_one-stage_conditioned_human_animation_m/)  
 
 ## TL;DR
 

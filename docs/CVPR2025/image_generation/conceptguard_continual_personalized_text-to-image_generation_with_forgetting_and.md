@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2444a965024ca376
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConceptGuard: Continual Personalized Text-to-Image Generation with Forgetting and Confusion Mitigation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10358](https://arxiv.org/abs/2503.10358)  
 **Code**: None (unmentioned)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Continual Learning, Personalized Generation, Catastrophic Forgetting, Concept Confusion, LoRA Fine-Tuning
+**Keywords**: Continual Learning, Personalized Generation, Catastrophic Forgetting, Concept Confusion, LoRA Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/](https://en.papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/)  
 
 ## TL;DR
 ConceptGuard is proposed to mitigate catastrophic forgetting and concept confusion in continual personalized T2I generation through four strategies: shift embeddings, concept-binding prompts, memory-preserving regularization, and priority queue replay. It significantly outperforms existing methods on multi-concept benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ab1d39b86cedb21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/human-centric_open-future_task_discovery_formulation_benchmark_and_scalable_tree/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/human-centric_open-future_task_discovery_formulation_benchmark_and_scalable_tree/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-Centric Open-Future Task Discovery: Formulation, Benchmark, and Scalable Tree-Based Search
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18929](https://arxiv.org/abs/2511.18929)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: Task Discovery, Open Future, Multi-Agent, Search Tree, Embodied AI
+**Keywords**: Task Discovery, Open Future, Multi-Agent, Search Tree, Embodied AI  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/human-centric_open-future_task_discovery_formulation_benchmark_and_scalable_tree/](https://en.papernotes.org/AAAI2026/robotics/human-centric_open-future_task_discovery_formulation_benchmark_and_scalable_tree/)  
 
 ## TL;DR
 

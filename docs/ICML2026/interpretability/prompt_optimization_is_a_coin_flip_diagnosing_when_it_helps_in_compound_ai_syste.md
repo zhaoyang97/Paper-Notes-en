@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4192d1ac153bd399
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt Optimization Is a Coin Flip: Diagnosing When It Helps in Compound AI Systems
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.14585](https://arxiv.org/abs/2604.14585)  
 **Code**: None  
 **Area**: Interpretability / Prompt Optimization / Compound AI Systems  
-**Keywords**: prompt optimization, compound AI, ANOVA variance decomposition, multi-agent coupling, headroom test
+**Keywords**: prompt optimization, compound AI, ANOVA variance decomposition, multi-agent coupling, headroom test  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/](https://en.papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/)  
 
 ## TL;DR
 This paper empirically examines two implicit assumptions of end-to-end prompt optimization in compound AI systems—coupling between agents and the worthiness of single-agent prompt optimization—using 18,000 grid evaluations and 144 optimization runs. It finds that neither assumption holds for most mid-tier models (49% of runs perform worse than zero-shot; A×B interaction term $p>0.52$). Consequently, a two-stage diagnostic framework is proposed (an \$80 ANOVA coupling prediction + a \$5, 10-minute headroom test) to transform the decision of whether to optimize prompts from a coin flip into a quantifiable engineering choice.

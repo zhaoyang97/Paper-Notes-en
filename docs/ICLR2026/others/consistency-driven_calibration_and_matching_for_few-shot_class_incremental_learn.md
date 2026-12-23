@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f183af97af9ac723
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistency-Driven Calibration and Matching for Few-Shot Class Incremental Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f183af97af9ac723
 **Code**: [https://github.com/wire-wqz/ConCM](https://github.com/wire-wqz/ConCM)  
 **Area**: Few-Shot Class Incremental Learning / Continual Learning  
 **Keywords**: FSCIL, Prototype Calibration, Neural Collapse, Dynamic Structure Matching, Meta-learning, Associative Memory  
+**Web**: [https://en.papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/](https://en.papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/)  
 
 ## TL;DR
 ConCM reformulates the core dilemma of Few-Shot Class Incremental Learning (FSCIL) as a "feature-structure dual consistency" problem. It first corrects few-shot prototype shifts using Memory-aware Prototype Calibration (MPC) inspired by hippocampal associative memory, and then solves for an evolvable embedding structure that simultaneously satisfies geometric optimality and maximum matching via Dynamic Structure Matching (DSM) in each incremental session. This approach achieves SOTA harmonic mean performance on mini-ImageNet, CIFAR100, and CUB200.

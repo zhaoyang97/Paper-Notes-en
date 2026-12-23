@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 19b07588219dce35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConSensus: Multi-Agent Collaboration for Multimodal Sensing
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 19b07588219dce35
 **Code**: https://github.com/nokia/multi-agent-collaboration-for-multimodal-sensing  
 **Area**: LLM Agent  
 **Keywords**: Multi-agent collaboration, Multimodal sensing, Sensor fusion, Statistical consensus, Semantic fusion  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/](https://en.papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/)  
 
 ## TL;DR
 ConSensus is a training-free multi-agent sensor fusion framework that assigns specialized agents to independently interpret different sensing modalities. By utilizing semantic fusion, statistical consensus, and hybrid arbitration, it achieves an average 7.1% accuracy improvement over single-agent methods across five multimodal sensing benchmarks, while reducing fusion token costs to approximately 1/12.7 of multi-round debate methods.

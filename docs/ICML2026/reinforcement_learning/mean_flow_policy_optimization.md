@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5dafad179e33f0fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/mean_flow_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/mean_flow_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MFPO: Accelerating MaxEnt RL to Gaussian Policy Speeds with Few-step MeanFlow Policy
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.14698](https://arxiv.org/abs/2604.14698)  
 **Code**: https://github.com/dongxiaoyi-xyz/MFPO  
 **Area**: Reinforcement Learning / Diffusion Policy / Flow Matching  
-**Keywords**: MeanFlow, MaxEnt RL, soft policy iteration, average divergence network, importance sampling
+**Keywords**: MeanFlow, MaxEnt RL, soft policy iteration, average divergence network, importance sampling  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/mean_flow_policy_optimization/](https://en.papernotes.org/ICML2026/reinforcement_learning/mean_flow_policy_optimization/)  
 
 ## TL;DR
 MFPO employs MeanFlow models (learning average velocity instead of instantaneous velocity) as an RL policy to reduce diffusion policy sampling steps from 20+ to 2 steps. By using an average divergence network to solve action likelihood calculation and ESS-weighted SNIS to combine Gaussian + policy proposals for soft policy improvement, it achieves performance $\geq$ diffusion baselines on MuJoCo/DMC/HumanoidBench while reducing training time by $\sim 50\%$.

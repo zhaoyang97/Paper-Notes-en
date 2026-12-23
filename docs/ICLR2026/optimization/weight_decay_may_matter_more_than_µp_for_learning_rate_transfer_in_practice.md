@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 352f03d1b114f5ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/weight_decay_may_matter_more_than_µp_for_learning_rate_transfer_in_practice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/weight_decay_may_matter_more_than_µp_for_learning_rate_transfer_in_practice/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weight Decay May Matter More Than µP for Learning Rate Transfer in Practice
 
 **Conference**: ICLR 2026  
 **Paper**: Published as a conference paper at ICLR 2026  
 **Code**: None (Cache not provided)  
 **Area**: Optimization / LLM Pre-training  
-**Keywords**: µP, Learning Rate Transfer, weight decay, AdamW, Feature Learning
+**Keywords**: µP, Learning Rate Transfer, weight decay, AdamW, Feature Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/weight_decay_may_matter_more_than_µp_for_learning_rate_transfer_in_practice/](https://en.papernotes.org/ICLR2026/optimization/weight_decay_may_matter_more_than_µp_for_learning_rate_transfer_in_practice/)  
 
 ## TL;DR
 This paper revisits learning rate transfer in large model training through a unified "relative update" framework. It discovers that the alignment assumptions upon which µP relies quickly fail during actual training. What truly stabilizes cross-width feature learning and enables learning rate transfer throughout most of the training process is **independent weight decay**. The learning rate scaling of µP essentially serves only as an "implicit learning rate warmup," which can be largely replaced by a stronger explicit warmup.

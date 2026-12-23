@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 674de92a3b4916e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ability-Oriented Failure Attribution for Vision-Language Navigation Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.25161](https://arxiv.org/abs/2604.25161)  
 **Code**: https://github.com/JMChen121/CanTest/  
 **Area**: Robotics / Embodied AI / Navigation  
-**Keywords**: Vision-Language Navigation, Ability Failure Diagnosis, Testing Framework, Embodied Agents, Fuzz Testing
+**Keywords**: Vision-Language Navigation, Ability Failure Diagnosis, Testing Framework, Embodied Agents, Fuzz Testing  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan/](https://en.papernotes.org/ACL2026/robotics/where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan/)  
 
 ## TL;DR
 

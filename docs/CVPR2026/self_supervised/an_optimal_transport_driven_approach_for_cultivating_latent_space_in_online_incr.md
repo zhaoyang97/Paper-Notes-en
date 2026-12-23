@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9857724a2c276ef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Optimal Transport-driven Approach for Cultivating Latent Space in Online Incremental Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2211.16780](https://arxiv.org/abs/2211.16780)  
 **Code**: None  
 **Area**: Continual Learning / Online Incremental Learning  
-**Keywords**: Online Class-Incremental Learning, Optimal Transport, Gaussian Mixture Model, Catastrophic Forgetting, Latent Space
+**Keywords**: Online Class-Incremental Learning, Optimal Transport, Gaussian Mixture Model, Catastrophic Forgetting, Latent Space  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/](https://en.papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/)  
 
 ## TL;DR
 

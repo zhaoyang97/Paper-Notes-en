@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31dd7f95db2c5c7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLN-NF: Feasibility-Aware Vision-and-Language Navigation with False-Premise Instructions
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10533](https://arxiv.org/abs/2604.10533)  
 **Code**: [https://vln-nf.github.io/](https://vln-nf.github.io/)  
 **Area**: Robotics/Embodied AI  
-**Keywords**: Vision-and-Language Navigation, False Premise, NOT-FOUND, Embodied Exploration, Feasibility Awareness
+**Keywords**: Vision-and-Language Navigation, False Premise, NOT-FOUND, Embodied Exploration, Feasibility Awareness  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/](https://en.papernotes.org/ACL2026/robotics/vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/)  
 
 ## TL;DR
 

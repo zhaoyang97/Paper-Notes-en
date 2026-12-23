@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ee899babb3a6f7f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # AREA: Attribute Extraction and Aggregation for CLIP-Based Class-Incremental Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ee899babb3a6f7f4
 **Code**: https://github.com/LAMDA-CL/ICML2026-AREA  
 **Area**: Model Compression / Continual Learning  
 **Keywords**: CLIP, Class-Incremental Learning, Attribute Anchors, Principal Geodesic Analysis, Optimal Transport Routing  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/](https://en.papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/)  
 
 ## TL;DR
 This paper decomposes forgetting in CLIP-based class-incremental learning into "attribute extraction drift" and "attribute aggregation drift." It proposes Area, which utilizes Principal Geodesic Analysis (PGA) to fix visual/textual attribute anchors on the hypersphere, combined with lightweight task experts, Variational Information Bottleneck (VIB) regularization, and Optimal Transport (OT) routing to stabilize attribute aggregation. This approach significantly improves average and final accuracy across nine CLIP-CIL benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d1e9bfb0f347d41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/rel-sf4pass_panoramic_semantic_segmentation_with_rel_depth_representation_and_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/rel-sf4pass_panoramic_semantic_segmentation_with_rel_depth_representation_and_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # REL-SF4PASS: Panoramic Semantic Segmentation with REL Depth Representation and Spherical Fusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.16788](https://arxiv.org/abs/2601.16788)  
 **Code**: None  
 **Area**: Semantic Segmentation  
-**Keywords**: Panoramic Semantic Segmentation, Depth Representation, Multi-modal Fusion, Cylindrical Coordinates, RGB-D
+**Keywords**: Panoramic Semantic Segmentation, Depth Representation, Multi-modal Fusion, Cylindrical Coordinates, RGB-D  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/rel-sf4pass_panoramic_semantic_segmentation_with_rel_depth_representation_and_sp/](https://en.papernotes.org/CVPR2026/segmentation/rel-sf4pass_panoramic_semantic_segmentation_with_rel_depth_representation_and_sp/)  
 
 ## TL;DR
 

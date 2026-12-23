@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fb82365058ed114
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/noise-guided_transport_for_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/noise-guided_transport_for_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise-Guided Transport: Imitation Learning from Random Priors
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.26294](https://arxiv.org/abs/2509.26294)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Imitation Learning  
-**Keywords**: Imitation Learning, Optimal Transport, Random Priors, Adversarial Training, Sample Efficient
+**Keywords**: Imitation Learning, Optimal Transport, Random Priors, Adversarial Training, Sample Efficient  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/noise-guided_transport_for_imitation_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/noise-guided_transport_for_imitation_learning/)  
 
 ## TL;DR
 This paper reformulates imitation learning as an adversarial training process where a predictor network fits a frozen random prior network on expert data while moving away from it on agent data. The authors prove that this objective is equivalent to minimizing the Earth Mover's Distance (EMD) between expert and agent distributions. The resulting lightweight method eliminates the need for gradient penalties and successfully learns humanoid robot gaits with an ultra-low data regime of only 20 transitions.

@@ -14,6 +14,9 @@ content_hash: 585f971443d49715
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/) for clean math rendering, diagrams, and cross-venue search.
+
 # TQTS-Bench: A Multi-Syntax Benchmark for Text-to-Query over Time-Series Databases
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=OADdTIfM0m](https://openreview.net/forum?id=OADdTIfM0m)  
 **Code**: [https://anonymous.4open.science/r/TQTS-Bench-00CD](https://anonymous.4open.science/r/TQTS-Bench-00CD)  
 **Area**: Code Intelligence  
-**Keywords**: Time-Series Databases, Text-to-Query, Multi-Syntax Benchmark, LLM Evaluation, Temporal Query Intents
+**Keywords**: Time-Series Databases, Text-to-Query, Multi-Syntax Benchmark, LLM Evaluation, Temporal Query Intents  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/](https://en.papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/)  
 
 ## TL;DR
 This paper introduces **TQTS-Bench**, a multi-syntax text-to-query benchmark over time-series databases (TSDBs) comprising 6,125 human-verified QA pairs across 97 operational TSDBs, 23 query syntaxes, 22 domains, and 4 time-specific intents, revealing that even the strongest evaluated model (Claude-Opus-5) reaches only 48.98% execution accuracy compared with 87.34% for human experts.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79155a81996fdfd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIPErase: Efficient Unlearning of Visual-Textual Associations in CLIP
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.23330](https://arxiv.org/abs/2410.23330)  
 **Code**: [https://tianyu-yang-anna.github.io/ClipErase-ACL/](https://tianyu-yang-anna.github.io/ClipErase-ACL/)  
 **Area**: LLM Safety  
-**Keywords**: Machine Unlearning, CLIP, Multimodal, Vision-Language Alignment, Privacy Protection
+**Keywords**: Machine Unlearning, CLIP, Multimodal, Vision-Language Alignment, Privacy Protection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/](https://en.papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/)  
 
 ## TL;DR
 

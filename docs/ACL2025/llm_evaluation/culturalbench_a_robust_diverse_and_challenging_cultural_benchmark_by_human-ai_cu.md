@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d508753bdcda25c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/culturalbench_a_robust_diverse_and_challenging_cultural_benchmark_by_human-ai_cu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/culturalbench_a_robust_diverse_and_challenging_cultural_benchmark_by_human-ai_cu/) for clean math rendering, diagrams, and cross-venue search.
+
 # CulturalBench: A Robust, Diverse, and Challenging Cultural Benchmark by Human-AI CulturalTeaming
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.02677](https://arxiv.org/abs/2410.02677)  
 **Code**: [HuggingFace](https://hf.co/spaces/kellycyy/CulturalBench)  
 **Area**: Cultural Knowledge Evaluation / LLM Benchmarks  
-**Keywords**: Cultural Knowledge, Human-AI Co-red Teaming, Multi-region Coverage, Mode-seeking Bias, True/False Evaluation
+**Keywords**: Cultural Knowledge, Human-AI Co-red Teaming, Multi-region Coverage, Mode-seeking Bias, True/False Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/culturalbench_a_robust_diverse_and_challenging_cultural_benchmark_by_human-ai_cu/](https://en.papernotes.org/ACL2025/llm_evaluation/culturalbench_a_robust_diverse_and_challenging_cultural_benchmark_by_human-ai_cu/)  
 
 ## TL;DR
 

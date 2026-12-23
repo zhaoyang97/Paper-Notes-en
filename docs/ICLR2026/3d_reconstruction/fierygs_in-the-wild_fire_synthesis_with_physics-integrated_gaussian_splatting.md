@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1948377f02ef5544
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # FieryGS: In-the-Wild Fire Synthesis with Physics-Integrated Gaussian Splatting
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 1948377f02ef5544
 **Code**: To be released  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Gaussian Splatting, Fire Synthesis, Physics Simulation, Material Reasoning, Volume Rendering  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/)  
 
 ## TL;DR
 FieryGS integrates 3D Gaussian Splatting (3DGS) reconstruction of real-world scenes, MLLM-based material property reasoning, controllable combustion simulation, and unified volume rendering. This pipeline allows users to automatically synthesize dynamic fire, smoke, and charring effects that are visually realistic and adhere to material and geometric constraints in multi-view scenes captured in-the-wild.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fdc1df352f706e68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPACE: SPike-Aware Consistency Enhancement for Test-Time Adaptation in Spiking Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.02298](https://arxiv.org/abs/2504.02298)  
 **Code**: [GitHub](https://github.com/ethanxyluo/SPACE)  
 **Area**: Spiking Neural Networks, Test-Time Adaptation, Domain Robustness
-**Keywords**: SNN, test-time adaptation, spike consistency, distribution shift, single-sample adaptation
+**Keywords**: SNN, test-time adaptation, spike consistency, distribution shift, single-sample adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/](https://en.papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/)  
 
 ## TL;DR
 This paper proposes SPACE, the first source-free single-sample test-time adaptation (TTA) method specifically designed for spiking neural networks (SNNs). By maximizing the consistency of spike-based feature maps across augmented views of a test sample, SPACE achieves robust adaptation across multiple datasets and architectures.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 050634c1e6b7c160
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/yolo-iod_towards_real_time_incremental_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/yolo-iod_towards_real_time_incremental_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # YOLO-IOD: Towards Real Time Incremental Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.22973](https://arxiv.org/abs/2512.22973)  
 **Code**: None  
 **Area**: Object Detection
-**Keywords**: Incremental Object Detection, YOLO, Knowledge Distillation, Catastrophic Forgetting, Pseudo Labels
+**Keywords**: Incremental Object Detection, YOLO, Knowledge Distillation, Catastrophic Forgetting, Pseudo Labels  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/yolo-iod_towards_real_time_incremental_object_detection/](https://en.papernotes.org/AAAI2026/object_detection/yolo-iod_towards_real_time_incremental_object_detection/)  
 
 ## TL;DR
 

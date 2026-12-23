@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 396cca05a5d09306
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/towards_general_visual-linguistic_face_forgery_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/towards_general_visual-linguistic_face_forgery_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards General Visual-Linguistic Face Forgery Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2307.16545](https://arxiv.org/abs/2307.16545)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Deepfake Detection, Vision-Language, Fine-grained Prompt, Multimodal, Generalizability
+**Keywords**: Deepfake Detection, Vision-Language, Fine-grained Prompt, Multimodal, Generalizability  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/towards_general_visual-linguistic_face_forgery_detection/](https://en.papernotes.org/CVPR2025/llm_safety/towards_general_visual-linguistic_face_forgery_detection/)  
 
 ## TL;DR
 VLFFD proposes a vision-language paradigm for deepfake detection. It automatically generates blended forgery images with fine-grained text descriptions using a Prompt Forgery Image Generator (PFIG), and then jointly trains on coarse- and fine-grained data using a Coarse-and-Fine Co-training (C2F) framework, significantly enhancing both the generalizability and interpretability of the detection model.

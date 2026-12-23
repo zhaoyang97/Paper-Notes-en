@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 600fcf7440daf808
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoLoPO: Unlocking Long-Context Capabilities in LLMs via Short-to-Long Preference Optimization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 600fcf7440daf808
 **Code**: https://github.com/shs910/SoLoPO  
 **Area**: LLM Efficiency  
 **Keywords**: Long-context alignment, preference optimization, short-to-long transfer, training efficiency, reward alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/](https://en.papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/)  
 
 ## TL;DR
 SoLoPO decomposes long-context preference optimization into "preference learning on short contexts" and "short-to-long reward consistency." By using shorter and cleaner data to activate the LLM's long-context localization and reasoning capabilities, it significantly reduces the time and memory pressure of long-sequence training.

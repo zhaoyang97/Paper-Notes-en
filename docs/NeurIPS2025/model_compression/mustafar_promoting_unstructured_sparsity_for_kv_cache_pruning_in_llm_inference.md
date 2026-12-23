@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9752154cc1583085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUSTAFAR: Promoting Unstructured Sparsity for KV Cache Pruning in LLM Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22913](https://arxiv.org/abs/2505.22913)  
 **Code**: [GitHub](https://github.com/dhjoo98/mustafar)  
 **Area**: Model Compression
-**Keywords**: KV cache compression, unstructured sparsity, LLM inference, attention acceleration, sparse format
+**Keywords**: KV cache compression, unstructured sparsity, LLM inference, attention acceleration, sparse format  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/](https://en.papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 920aad750c2a758f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/how_far_are_ai_scientists_from_changing_the_world_a_thorough_evaluation_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/how_far_are_ai_scientists_from_changing_the_world_a_thorough_evaluation_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far Are AI Scientists from Changing the World? A Thorough Evaluation of Automated Discovery Systems
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1285/)  
 **Area**: LLM Agent  
-**Keywords**: AI Scientist, autonomous scientific discovery, evaluation benchmark, execution grounding, auditability
+**Keywords**: AI Scientist, autonomous scientific discovery, evaluation benchmark, execution grounding, auditability  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/how_far_are_ai_scientists_from_changing_the_world_a_thorough_evaluation_o/](https://en.papernotes.org/EMNLP2026/llm_agent/how_far_are_ai_scientists_from_changing_the_world_a_thorough_evaluation_o/)  
 
 ## TL;DR
 This paper comprehensively examines the evolution of AI Scientist systems from prompt-to-paper automation toward auditable closed-loop research laboratories, formulating a four-capability taxonomy across knowledge acquisition, hypothesis generation, experimental validation, and evolution, alongside an E0-E4 evidence hierarchy that pinpoints the fundamental gap separating fluent text generation from rigorously auditable scientific trajectories.

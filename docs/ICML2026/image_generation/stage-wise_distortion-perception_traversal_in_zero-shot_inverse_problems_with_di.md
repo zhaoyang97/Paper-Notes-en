@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f960a5b0e9388ee6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stage-wise Distortion-Perception Traversal in Zero-shot Inverse Problems with Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28711](https://arxiv.org/abs/2605.28711)  
 **Code**: https://github.com/weigerzan/MAP_RPS (Available)  
 **Area**: Diffusion Models / Image Restoration / Inverse Problems  
-**Keywords**: distortion-perception tradeoff, zero-shot inverse problem, diffusion posterior sampling, MAP estimation, latent diffusion
+**Keywords**: distortion-perception tradeoff, zero-shot inverse problem, diffusion posterior sampling, MAP estimation, latent diffusion  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/](https://en.papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/)  
 
 ## TL;DR
 A two-stage framework, MAP-RPS, is proposed: it first uses the diffusion model's score for Maximum A Posteriori (MAP) estimation to approach the Minimum Mean Square Error (MMSE) solution (low-distortion anchor), then re-noises the MAP result to time $t_0$ followed by posterior sampling (sliding along the D-P curve towards high perceptual quality). A single pre-trained diffusion model enables flexible traversal of the distortion-perception trade-off during inference and achieves SOTA multi-task performance on MS-COCO when extended to latent diffusion.

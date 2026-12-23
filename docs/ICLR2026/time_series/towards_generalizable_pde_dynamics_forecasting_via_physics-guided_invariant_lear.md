@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 393c5ad5c2c826a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Generalizable PDE Dynamics Forecasting via Physics-Guided Invariant Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24332](https://arxiv.org/abs/2509.24332)  
 **Code**: [GitHub](https://github.com/LSY-Cython/iMOOE)  
 **Area**: Time Series / PDE Dynamics Forecasting  
-**Keywords**: PDE Invariance Learning, Zero-shot OOD Generalization, Mixture of Operator Experts, Frequency Enhancement, Neural Operator
+**Keywords**: PDE Invariance Learning, Zero-shot OOD Generalization, Mixture of Operator Experts, Frequency Enhancement, Neural Operator  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/](https://en.papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/)  
 
 ## TL;DR
 

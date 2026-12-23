@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 749c71ef942a0bb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/os-kairos_adaptive_interaction_for_mllm-powered_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/os-kairos_adaptive_interaction_for_mllm-powered_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # OS-Kairos: Adaptive Interaction for MLLM-Powered GUI Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.16465](https://arxiv.org/abs/2503.16465)  
 **Code**: [https://github.com/Wuzheng02/OS-Kairos](https://github.com/Wuzheng02/OS-Kairos)  
 **Area**: LLM Agent / GUI Automation  
-**Keywords**: GUI Agent, Confidence-driven Interaction, Human-AI Collaboration, Over-execution, Adaptive Interaction, Collaborative Probing Framework
+**Keywords**: GUI Agent, Confidence-driven Interaction, Human-AI Collaboration, Over-execution, Adaptive Interaction, Collaborative Probing Framework  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/os-kairos_adaptive_interaction_for_mllm-powered_gui_agents/](https://en.papernotes.org/ACL2025/llm_agent/os-kairos_adaptive_interaction_for_mllm-powered_gui_agents/)  
 
 ## TL;DR
 

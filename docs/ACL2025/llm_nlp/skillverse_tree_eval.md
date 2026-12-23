@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c8e56aa446a34376
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/skillverse_tree_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/skillverse_tree_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillVerse: Assessing and Enhancing LLMs with Tree Evaluation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: c8e56aa446a34376
 **Code**: Unreleased  
 **Area**: LLM Evaluation  
 **Keywords**: Fine-grained evaluation, Hierarchical clustering, Dendrogram, Model capability diagnosis, In-context learning enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/skillverse_tree_eval/](https://en.papernotes.org/ACL2025/llm_nlp/skillverse_tree_eval/)  
 
 ## TL;DR
 

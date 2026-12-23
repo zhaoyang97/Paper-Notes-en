@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42fae49d6f64c483
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Sparse MoE in GANs for Text-conditioned Image Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2309.03904](https://arxiv.org/abs/2309.03904)  
 **Code**: [https://github.com/zhujiapeng/Aurora](https://github.com/zhujiapeng/Aurora)  
 **Area**: Diffusion Models  
-**Keywords**: Text-to-image synthesis, GAN, Sparse Mixture of Experts, Large-scale training, Fast inference
+**Keywords**: Text-to-image synthesis, GAN, Sparse Mixture of Experts, Large-scale training, Fast inference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/](https://en.papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/)  
 
 ## TL;DR
 This paper proposes Aurora, a text-to-image GAN model based on Sparse Mixture of Experts (Sparse MoE). By incorporating multiple expert networks and a text-aware sparse router in the generator to scale up model capacity, Aurora achieves a zero-shot FID of 6.2 on MS COCO at 64×64 resolution while maintaining an inference speed significantly faster than diffusion models.

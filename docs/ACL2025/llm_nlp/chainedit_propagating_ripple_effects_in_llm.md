@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bb0632211383f8a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/chainedit_propagating_ripple_effects_in_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/chainedit_propagating_ripple_effects_in_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChainEdit: Propagating Ripple Effects in LLM Knowledge Editing through Logical Rule-Guided Chains
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.08427](https://arxiv.org/abs/2507.08427)  
 **Code**: [https://github.com/NUSTM/ChainEdit](https://github.com/NUSTM/ChainEdit)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Logical Rules, Ripple Effects, Knowledge Graph, Chain-based Updates
+**Keywords**: Knowledge Editing, Logical Rules, Ripple Effects, Knowledge Graph, Chain-based Updates  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/chainedit_propagating_ripple_effects_in_llm/](https://en.papernotes.org/ACL2025/llm_nlp/chainedit_propagating_ripple_effects_in_llm/)  
 
 ## TL;DR
 

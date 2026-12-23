@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 530b41023dd04674
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuperF: Neural Implicit Fields for Multi-Image Super-Resolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FiiItlSqqL](https://openreview.net/forum?id=FiiItlSqqL)  
 **Code**: https://sjyhne.github.io/superf (Project page + demo + dataset)  
 **Area**: Image Restoration / Super-Resolution  
-**Keywords**: Multi-image super-resolution, Implicit Neural Representations, Test-time optimization, Sub-pixel alignment, Neural fields
+**Keywords**: Multi-image super-resolution, Implicit Neural Representations, Test-time optimization, Sub-pixel alignment, Neural fields  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/](https://en.papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/)  
 
 ## TL;DR
 SuperF treats multi-frame low-resolution (LR) images as "reconstruction targets" rather than network inputs. It uses a cross-frame shared coordinate MLP (Implicit Neural Representation) to fit the scene on a high-resolution (HR) continuous grid while simultaneously optimizing affine alignment parameters for each frame. This enables multi-image super-resolution (MISR) for satellite and handheld camera bursts under a Test-Time Optimization (TTO) framework **without requiring any high-resolution training data**, achieving magnification factors up to ×8.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3eec7275bb6dc2fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/3d_understanding/gaprompt_geometry-aware_point_cloud_prompt_for_3d_vision_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/3d_understanding/gaprompt_geometry-aware_point_cloud_prompt_for_3d_vision_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAPrompt: Geometry-Aware Point Cloud Prompt for 3D Vision Model
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.04119](https://arxiv.org/abs/2505.04119)  
 **Code**: [GitHub](https://github.com/zhoujiahuan1991/ICML2025-GAPrompt)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Parameter-Efficient Fine-Tuning, Point Cloud, Geometry-Aware, Prompt Learning, 3D Transformer
+**Keywords**: Parameter-Efficient Fine-Tuning, Point Cloud, Geometry-Aware, Prompt Learning, 3D Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/3d_understanding/gaprompt_geometry-aware_point_cloud_prompt_for_3d_vision_model/](https://en.papernotes.org/ICML2025/3d_understanding/gaprompt_geometry-aware_point_cloud_prompt_for_3d_vision_model/)  
 
 ## TL;DR
 

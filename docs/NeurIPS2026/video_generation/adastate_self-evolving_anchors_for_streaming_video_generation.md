@@ -16,6 +16,9 @@ tags:
 - Horizon-Weighted Distillation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaState: Self-Evolving Anchors for Streaming Video Generation
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=elLf1P8oAQ](https://openreview.net/forum?id=elLf1P8oAQ)  
 **Code**: [https://adastate.github.io](https://adastate.github.io)  
 **Area**: Video Generation  
-**Keywords**: Streaming Video Generation, Autoregressive Diffusion, Adaptive Latent State, Attention Sinks, Horizon-Weighted Distillation
+**Keywords**: Streaming Video Generation, Autoregressive Diffusion, Adaptive Latent State, Attention Sinks, Horizon-Weighted Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/](https://en.papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/)  
 
 ## TL;DR
 AdaState eliminates the frozen scene problem in streaming video diffusion by replacing static first-frame attention sinks with an adaptive latent state that is jointly denoised but never rendered, casting iterative denoising into an implicit recurrence carried by the KV cache to break the consistency-dynamics tradeoff.

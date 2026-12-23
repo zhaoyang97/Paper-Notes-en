@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71eefffff1d2b843
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/improving_mllms_document_image_machine_translation_via_synchronously_self-review/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/improving_mllms_document_image_machine_translation_via_synchronously_self-review/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving MLLM's Document Image Machine Translation via Synchronously Self-reviewing Its OCR Proficiency
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2507.08309](https://arxiv.org/abs/2507.08309)  
 **Code**: None  
 **Area**: Multimodal VLM / Machine Translation  
-**Keywords**: Document Image Translation, Multimodal Large Language Models (MLLMs), OCR, Catastrophic Forgetting, Self-Reviewing Mechanism
+**Keywords**: Document Image Translation, Multimodal Large Language Models (MLLMs), OCR, Catastrophic Forgetting, Self-Reviewing Mechanism  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/improving_mllms_document_image_machine_translation_via_synchronously_self-review/](https://en.papernotes.org/ACL2025/multimodal_vlm/improving_mllms_document_image_machine_translation_via_synchronously_self-review/)  
 
 ## TL;DR
 

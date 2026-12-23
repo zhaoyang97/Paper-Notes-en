@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acc8183f8222a415
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/segment_any_motion_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/segment_any_motion_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment Any Motion in Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22268](https://arxiv.org/abs/2503.22268)  
 **Code**: [https://motion-seg.github.io/](https://motion-seg.github.io/)  
 **Area**: Video Understanding / Segmentation  
-**Keywords**: Moving Object Segmentation, Long-range Trajectories, SAM2, Semantic-Motion Decoupling, Video Understanding
+**Keywords**: Moving Object Segmentation, Long-range Trajectories, SAM2, Semantic-Motion Decoupling, Video Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/segment_any_motion_in_videos/](https://en.papernotes.org/CVPR2025/segmentation/segment_any_motion_in_videos/)  
 
 ## TL;DR
 

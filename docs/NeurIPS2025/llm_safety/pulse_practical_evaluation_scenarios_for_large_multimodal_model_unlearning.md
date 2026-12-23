@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1b42058e16d2623
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PULSE: Practical Evaluation Scenarios for Large Multimodal Model Unlearning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.01271](https://arxiv.org/abs/2507.01271)  
 **Code**: None  
 **Area**: AI Safety / Machine Unlearning Evaluation
-**Keywords**: Machine Unlearning, Large Multimodal Models, Pretrained Knowledge, Sustainability, Evaluation Benchmark
+**Keywords**: Machine Unlearning, Large Multimodal Models, Pretrained Knowledge, Sustainability, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/](https://en.papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/)  
 
 ## TL;DR
 

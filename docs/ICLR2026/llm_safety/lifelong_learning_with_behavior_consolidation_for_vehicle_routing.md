@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4d7e1aa070543f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/lifelong_learning_with_behavior_consolidation_for_vehicle_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/lifelong_learning_with_behavior_consolidation_for_vehicle_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lifelong Learning with Behavior Consolidation for Vehicle Routing
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21765](https://arxiv.org/abs/2509.21765)  
 **Code**: [github](https://github.com/PeiJY/LLR-BC)  
 **Area**: LLM Security  
-**Keywords**: Lifelong learning, Vehicle Routing Problem, Catastrophic forgetting, Experience replay, Behavior consolidation
+**Keywords**: Lifelong learning, Vehicle Routing Problem, Catastrophic forgetting, Experience replay, Behavior consolidation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/lifelong_learning_with_behavior_consolidation_for_vehicle_routing/](https://en.papernotes.org/ICLR2026/llm_safety/lifelong_learning_with_behavior_consolidation_for_vehicle_routing/)  
 
 ## TL;DR
 

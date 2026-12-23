@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60aa78b6811996db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reimagining Parameter Space Exploration with Diffusion Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.17807](https://arxiv.org/abs/2506.17807)  
 **Code**: None  
 **Area**: Diffusion Models / Meta-Learning  
-**Keywords**: Parameter Generation, Diffusion Models, LoRA, Task-Specific Adaptation, Camera Traps
+**Keywords**: Parameter Generation, Diffusion Models, LoRA, Task-Specific Adaptation, Camera Traps  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/](https://en.papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/)  
 
 ## TL;DR
 This work explores using diffusion models to learn the distribution of task-specific parameters (LoRA adapters) and directly generate new parameters. In wildlife classification scenarios, it validates that the generated parameters can match fine-tuning performance on known tasks, though cross-task generalization remains a challenge.

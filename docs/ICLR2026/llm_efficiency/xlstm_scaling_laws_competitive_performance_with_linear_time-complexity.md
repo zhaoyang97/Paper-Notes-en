@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a661abf5c98fe593
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/) for clean math rendering, diagrams, and cross-venue search.
+
 # xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: a661abf5c98fe593
 **Code**: [NX-AI/xlstm_scaling_laws](https://github.com/NX-AI/xlstm_scaling_laws)  
 **Area**: LLM Efficiency  
 **Keywords**: scaling laws, xLSTM, linear complexity, Transformer comparison, inference efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/](https://en.papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/)  
 
 ## TL;DR
 This paper systematically compares the scaling laws of xLSTM and Transformer, demonstrating that xLSTM consistently outperforms Transformers of the same scale in terms of the training loss-compute Pareto frontier, overtraining regime, and inference speed, with the advantage increasing as context length grows.

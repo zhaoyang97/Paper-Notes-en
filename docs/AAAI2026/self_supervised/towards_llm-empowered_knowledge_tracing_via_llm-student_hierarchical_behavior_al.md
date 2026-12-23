@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 2da7e16e39d486fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards LLM-Empowered Knowledge Tracing via LLM-Student Hierarchical Behavior Alignment in Hyperbolic Space
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.22879](https://arxiv.org/abs/2602.22879)  
 **Area**: Educational Intelligence / Knowledge Tracing
-**Keywords**: Knowledge Tracing, LLM Dual-Agent, Hyperbolic Space, Hierarchical Knowledge Graph, Contrastive Alignment, Learning Behavior Simulation
+**Keywords**: Knowledge Tracing, LLM Dual-Agent, Hyperbolic Space, Hierarchical Knowledge Graph, Contrastive Alignment, Learning Behavior Simulation  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/](https://en.papernotes.org/AAAI2026/self_supervised/towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/)  
 
 ## TL;DR
 

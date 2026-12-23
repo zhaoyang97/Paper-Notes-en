@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd1f5dd550ae8f37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theory of Mind in Large Language Models: Assessment and Enhancement
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.00026](https://arxiv.org/abs/2505.00026)  
 **Code**: None  
 **Area**: LLM / NLP  
-**Keywords**: Theory of Mind, ToM, benchmark survey, belief reasoning, LLM cognitive abilities
+**Keywords**: Theory of Mind, ToM, benchmark survey, belief reasoning, LLM cognitive abilities  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/](https://en.papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/)  
 
 ## TL;DR
 This paper presents a systematic survey of evaluation benchmarks (10+ story-based benchmarks) and enhancement strategies (prompt-only and fine-tuning methods) for the Theory of Mind (ToM) capabilities of LLMs, highlighting that current LLMs still fall significantly short in ToM reasoning and outlining future directions.

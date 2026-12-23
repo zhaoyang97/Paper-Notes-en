@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b8b7efe198e7ad1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/lyapunov_learning_at_the_onset_of_chaos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/lyapunov_learning_at_the_onset_of_chaos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lyapunov Learning at the Onset of Chaos
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.12810](https://arxiv.org/abs/2506.12810)  
 **Code**: None  
 **Area**: Time Series  
-**Keywords**: Lyapunov exponent, edge of chaos, non-stationary time series, regime shift, online learning
+**Keywords**: Lyapunov exponent, edge of chaos, non-stationary time series, regime shift, online learning  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/lyapunov_learning_at_the_onset_of_chaos/](https://en.papernotes.org/ICML2025/time_series/lyapunov_learning_at_the_onset_of_chaos/)  
 
 ## TL;DR
 

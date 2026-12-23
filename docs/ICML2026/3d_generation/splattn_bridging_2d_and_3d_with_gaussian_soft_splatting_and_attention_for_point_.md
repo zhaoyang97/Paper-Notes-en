@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ee6528d3f0a9e24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplAttN: Bridging 2D and 3D with Gaussian Soft Splatting and Attention for Point Cloud Completion
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.01466](https://arxiv.org/abs/2605.01466)  
 **Code**: https://github.com/zay002/SplAttN (Available)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point Cloud Completion, Differentiable Gaussian Splatting, Cross-Modal Entropy Collapse, Multi-modal Learning Theory, KITTI counter-factual
+**Keywords**: Point Cloud Completion, Differentiable Gaussian Splatting, Cross-Modal Entropy Collapse, Multi-modal Learning Theory, KITTI counter-factual  
+**Web**: [https://en.papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/](https://en.papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/)  
 
 ## TL;DR
 This paper points out that "hard projection" in multi-modal point cloud completion, which directly maps 3D points onto a 2D grid, causes the support set to have zero Lebesgue measure and truncates gradients via Dirac delta functions (termed Cross-Modal Entropy Collapse). By replacing hard projection with continuous density estimation via differentiable Gaussian Soft Splatting, combined with a hybrid encoder (EdgeConv for local + Transformer for global) and a global-local decoder, the method achieves SOTA on PCN/ShapeNet-55/34. Furthermore, a counter-factual evaluation on KITTI demonstrates that baselines actually degenerate into "unimodal template retrievers."

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6d1f34d58d715205
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/hierarchical_news_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/hierarchical_news_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Level-Wise News Article Clustering via Multilingual Matryoshka Embeddings
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 6d1f34d58d715205
 **Code**: [GitHub](https://github.com/hanshanley/multilingual-matryoshka-news)  
 **Area**: Multilingual / News Clustering  
 **Keywords**: Matryoshka embeddings, multilingual, hierarchical clustering, news similarity, agglomerative clustering  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/hierarchical_news_clustering/](https://en.papernotes.org/ACL2025/multilingual_mt/hierarchical_news_clustering/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d11007e850ef7930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Prompt Tuning and In-Context Learning via Meta-Learning
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.17010](https://arxiv.org/abs/2505.17010)  
 **Code**: [GitHub](https://github.com/google-deepmind/thunnini)  
 **Area**: Robotics  
-**Keywords**: prompt tuning, in-context learning, meta-learning, Bayesian inference, soft prompts
+**Keywords**: prompt tuning, in-context learning, meta-learning, Bayesian inference, soft prompts  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/](https://en.papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/)  
 
 ## TL;DR
 

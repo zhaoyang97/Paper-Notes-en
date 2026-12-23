@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 52d118142a5d415e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)
 
 **Conference**: NeurIPS 2025 (D&B Oral)  
 **arXiv**: [2510.22954](https://arxiv.org/abs/2510.22954)  
 **Code**: To be confirmed  
 **Area**: AI Safety / LLM Diversity  
-**Keywords**: mode collapse, LM diversity, open-ended generation, Infinity-Chat, artificial hivemind, human preferences
+**Keywords**: mode collapse, LM diversity, open-ended generation, Infinity-Chat, artificial hivemind, human preferences  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/](https://en.papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/)  
 
 ## TL;DR
 This work introduces the Infinity-Chat dataset (26K open-ended real-world user queries with 31,250 human annotations) to expose the "Artificial Hivemind" phenomenon in language models — severe intra-model repetition and inter-model homogeneity in open-ended generation — and demonstrates that Reward Models and LM Judges fail to calibrate on samples with high inter-annotator preference divergence.

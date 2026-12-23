@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c56b131f9864757a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-EPG: A Framework for Co-Evolution of Planning and Grounding in Autonomous GUI Agents
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: c56b131f9864757a
 **Code**: Not released  
 **Area**: Agent / LLM / GUI Automation  
 **Keywords**: GUI Agent, Planning-Grounding Co-Evolution, GRPO, Self-Iterative Training, Reward Ensemble  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin/](https://en.papernotes.org/AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin/)  
 
 ## TL;DR
 This paper proposes Co-EPG, a framework that decouples a GUI Agent into separate Planning and Grounding models, establishes a positive feedback loop via GRPO co-training and a Confidence-based Dynamic Reward Ensemble Mechanism (C-DREM), enabling both models to co-evolve through self-iteration. Using only benchmark datasets (no external data), Co-EPG achieves state-of-the-art results on Multimodal-Mind2Web (58.4%) and AndroidControl (83.1%).

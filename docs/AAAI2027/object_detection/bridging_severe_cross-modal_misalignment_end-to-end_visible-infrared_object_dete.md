@@ -12,12 +12,16 @@ tags:
 content_hash: abb8ec6213c2508d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Severe Cross-Modal Misalignment: End-to-End Visible-Infrared Object Detection via Explicit Feature-Domain Affine Registration
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2608.10680](https://arxiv.org/abs/2608.10680)  
 **Area**: Object Detection  
 **Keywords**: visible–infrared detection, affine registration, oriented bounding boxes, illumination-guided fusion  
+**Web**: [https://en.papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/](https://en.papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/)  
 
 ## TL;DR
 

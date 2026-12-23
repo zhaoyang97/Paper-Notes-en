@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3cafd1503efd30d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/dlo-lab_benchmarking_deformable_linear_object_manipulations_with_differentiable_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/dlo-lab_benchmarking_deformable_linear_object_manipulations_with_differentiable_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3cafd1503efd30d7
 **Code**: Project Page https://dlo-lab-26.github.io/  
 **Area**: Robotics  
 **Keywords**: Deformable Linear Objects, Differentiable Simulation, Robot Benchmark, Discrete Elastic Rods, Grasp Proposal  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/dlo-lab_benchmarking_deformable_linear_object_manipulations_with_differentiable_/](https://en.papernotes.org/ICML2026/robotics/dlo-lab_benchmarking_deformable_linear_object_manipulations_with_differentiable_/)  
 
 ## TL;DR
 DLO-Lab develops a differentiable simulator based on Taichi on the Genesis platform, utilizing Discrete Elastic Rods (DER) as its core. It supports bidirectional coupling, bending plasticity, and closed-loop topology. The platform includes 10 benchmark tasks for rope/cable/elastic bands and a specialized agent using VLM for "grasp proposal + task decomposition." It evaluates various policy learning algorithms (PPO/SAC/SHAC/SAPO/CMA-ES/GD) and validates sim-to-real transitions via system identification.

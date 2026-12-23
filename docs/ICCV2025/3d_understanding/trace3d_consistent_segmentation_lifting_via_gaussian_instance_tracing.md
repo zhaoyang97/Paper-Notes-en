@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 403eea243465e9f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/trace3d_consistent_segmentation_lifting_via_gaussian_instance_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/trace3d_consistent_segmentation_lifting_via_gaussian_instance_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trace3D: Consistent Segmentation Lifting via Gaussian Instance Tracing
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.03227](https://arxiv.org/abs/2508.03227)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Segmentation, Gaussian Splatting, 2D-to-3D Lifting, Multi-view Consistency, Instance Tracing, Density Control
+**Keywords**: 3D Segmentation, Gaussian Splatting, 2D-to-3D Lifting, Multi-view Consistency, Instance Tracing, Density Control  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/trace3d_consistent_segmentation_lifting_via_gaussian_instance_tracing/](https://en.papernotes.org/ICCV2025/3d_understanding/trace3d_consistent_segmentation_lifting_via_gaussian_instance_tracing/)  
 
 ## TL;DR
 

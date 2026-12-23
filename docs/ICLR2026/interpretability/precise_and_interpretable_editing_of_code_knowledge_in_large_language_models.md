@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5d05e13680262ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/precise_and_interpretable_editing_of_code_knowledge_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/precise_and_interpretable_editing_of_code_knowledge_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Precise and Interpretable Editing of Code Knowledge in Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=diVf17SNek](https://openreview.net/forum?id=diVf17SNek)  
 **Code**: https://github.com/minxue29031/TCPE  
 **Area**: Mechanistic Interpretability / Knowledge Editing / Code LLMs  
-**Keywords**: Knowledge Editing, TransCoder, Monosemantic Neurons, Code Translation, Functional Equivalence
+**Keywords**: Knowledge Editing, TransCoder, Monosemantic Neurons, Code Translation, Functional Equivalence  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/precise_and_interpretable_editing_of_code_knowledge_in_large_language_models/](https://en.papernotes.org/ICLR2026/interpretability/precise_and_interpretable_editing_of_code_knowledge_in_large_language_models/)  
 
 ## TL;DR
 This paper replaces an MLP layer in the Transformer with a sparse, monosemantic TransCoder module. By updating only a few neurons truly activated by the target error (TCPE), the method achieves precise editing while providing neuron-level explanations of "what was changed and why." The authors propose KECode, an editing benchmark for code translation based on functional equivalence, improving CodeLlama-7b's Java→D translation accuracy from 57.5% to 64.0%.

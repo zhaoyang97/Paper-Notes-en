@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21a4a9a9fd82c57c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Critical Distillation Network for Video-based Commonsense Captioning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Self-Critical_Distillation_Network_for_Video-based_Commonsense_Captioning_CVPR_2026_paper.html)  
 **Code**: https://github.com/yuan687198/scdnet  
 **Area**: Video Understanding / Video Commonsense Captioning  
-**Keywords**: Video Commonsense Captioning, Self-critical Reinforcement Learning, Knowledge Distillation, Cascaded Decoder, Visual Grounding
+**Keywords**: Video Commonsense Captioning, Self-critical Reinforcement Learning, Knowledge Distillation, Cascaded Decoder, Visual Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/)  
 
 ## TL;DR
 SCD-Net addresses two major problems caused by the "video → content description → commonsense" reasoning chain: the lack of visual grounding and the isolation of different commonsense categories. It employs self-critical reinforcement learning to strengthen visual reasoning and a joint reasoning distillation framework (cascaded teacher decoder + student + language adaptive wrapper distillation) to establish inter-class correlations. On the V2C dataset, it outperforms LLM-based methods without relying on Large Language Models.

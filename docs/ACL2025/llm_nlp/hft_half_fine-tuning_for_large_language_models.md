@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6eb40927a58f006c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/hft_half_fine-tuning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/hft_half_fine-tuning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HFT: Half Fine-Tuning for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2404.18466](https://arxiv.org/abs/2404.18466)  
 **Area**: LLM Fine-Tuning / Catastrophic Forgetting  
 **Keywords**: Half Fine-Tuning, Catastrophic Forgetting, Parameter Selection, Continual Learning, DPO  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/hft_half_fine-tuning_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/hft_half_fine-tuning_for_large_language_models/)  
 
 ## TL;DR
 

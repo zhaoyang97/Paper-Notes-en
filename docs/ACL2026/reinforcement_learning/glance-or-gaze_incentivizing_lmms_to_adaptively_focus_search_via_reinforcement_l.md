@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 57aa1c8cfca471b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Glance-or-Gaze: Incentivizing LMMs to Adaptively Focus Search via Reinforcement Learning
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 57aa1c8cfca471b1
 **Code**: https://github.com/TOM-ZHOUch/Glance-or-Gaze  
 **Area**: Reinforcement Learning / Multimodal Retrieval-Augmentation / Visual Question Answering  
 **Keywords**: Multimodal Large Language Models, Visual Search, Selective Gaze, GRPO, Complexity-Adaptive RL  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/](https://en.papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/)  
 
 ## TL;DR
 This paper proposes Glance-or-Gaze (GoG), which enables Multimodal Large Language Models (LMMs) to first scan the full image and then adaptively select high-value regions for intensive gaze when answering knowledge-intensive visual questions. Through SFT and complexity-adaptive GRPO, GoG significantly outperforms baselines such as direct answering, full-image search, and MMSearch-R1 across six visual Q&A and search benchmarks.

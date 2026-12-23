@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 92c7490041fc8f61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Aware Policy Imitation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 92c7490041fc8f61
 **Code**: [Project Page](https://yimingli1998.github.io/projects/GPI/)  
 **Area**: Robotics / Imitation Learning  
 **Keywords**: Imitation Learning, Distance Fields, Stream Control, Non-parametric Policy, Multimodal, Dynamical Systems  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/](https://en.papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/)  
 
 ## TL;DR
 GPI treats expert demonstrations as geometric curves in state space rather than sets of state-action samples. It derives two complementary control primitives—"propulsive flow + attractive flow"—from the distance field induced by these curves. These are combined into a non-parametric, interpretable vector field that directly drives the robot. While achieving higher success rates than diffusion policies, it is 20–100× faster in inference and requires two orders of magnitude less memory.

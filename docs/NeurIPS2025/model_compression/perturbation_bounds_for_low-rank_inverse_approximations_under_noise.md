@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f81d0610b0d37404
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/perturbation_bounds_for_low-rank_inverse_approximations_under_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/perturbation_bounds_for_low-rank_inverse_approximations_under_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perturbation Bounds for Low-Rank Inverse Approximations under Noise
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25571](https://arxiv.org/abs/2510.25571)  
 **Code**: None  
 **Area**: Signal & Communications / Numerical Linear Algebra
-**Keywords**: low-rank inverse approximation, matrix perturbation theory, spectral norm bounds, contour integration, eigengap
+**Keywords**: low-rank inverse approximation, matrix perturbation theory, spectral norm bounds, contour integration, eigengap  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/perturbation_bounds_for_low-rank_inverse_approximations_under_noise/](https://en.papernotes.org/NeurIPS2025/model_compression/perturbation_bounds_for_low-rank_inverse_approximations_under_noise/)  
 
 ## TL;DR
 

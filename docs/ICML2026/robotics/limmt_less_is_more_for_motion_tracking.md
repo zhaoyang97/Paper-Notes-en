@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3e1d647dfa50d9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIMMT: Less is More for Motion Tracking
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06953](https://arxiv.org/abs/2606.06953)  
 **Code**: https://giraffeguan.github.io/limmt/  
 **Area**: Robotics / Humanoid Robots / Data-centric  
-**Keywords**: Humanoid Robots, Motion Tracking, Data Pruning, Physical Feasibility, Less-is-More
+**Keywords**: Humanoid Robots, Motion Tracking, Data Pruning, Physical Feasibility, Less-is-More  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/](https://en.papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/)  
 
 ## TL;DR
 This paper investigates physics-based humanoid motion tracking from a "data-centric" perspective and proposes a three-stage filtering framework, GQS (Physical Feasibility Filtering → Semantic Motion Embedding → Complexity-Weighted Subset Sampling). It demonstrates that **training with less than 3% of the AMASS dataset achieves tracking performance superior to using the full dataset**, and this filtering approach can be migrated to various trackers like Any2Track and TWIST2 in a plug-and-play manner.

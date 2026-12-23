@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2182a33d50b1025
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Convergence Analysis of Adaptive Optimizers under Floating-Point Quantization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.21314](https://arxiv.org/abs/2510.21314)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Low-precision training, Adam, Muon, Floating-point quantization, Convergence analysis
+**Keywords**: Low-precision training, Adam, Muon, Floating-point quantization, Convergence analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/](https://en.papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/)  
 
 ## TL;DR
 This paper establishes the first theoretical framework for analyzing the convergence of adaptive optimizers under floating-point quantization. By applying a relative error quantization model simultaneously to gradients, weights, and optimizer states (momentum and second moments), it proves that quantized Adam and Muon maintain the same $\tilde{O}(T^{-1/4})$ convergence rate as full-precision versions when the mantissa length grows only logarithmically with the number of iterations. It further reveals the theoretical mechanism explaining why Adam is highly sensitive to weight and second-moment quantization while Muon is more robust.

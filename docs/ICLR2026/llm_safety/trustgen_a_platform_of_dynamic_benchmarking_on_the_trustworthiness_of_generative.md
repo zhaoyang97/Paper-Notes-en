@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7b7a4679eccc377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrustGen: A Dynamic Evaluation Platform for Generative Foundation Model Trustworthiness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Fcf5fLmaeG](https://openreview.net/forum?id=Fcf5fLmaeG)  
 **Dataset**: https://huggingface.co/datasets/TrustGen/Trustgen_dataset  
 **Area**: AI Safety / Trustworthy Evaluation / Multimodal  
-**Keywords**: Trustworthiness evaluation, dynamic benchmark, generative foundation models, Model-as-a-Judge, cross-modal
+**Keywords**: Trustworthiness evaluation, dynamic benchmark, generative foundation models, Model-as-a-Judge, cross-modal  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/](https://en.papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/)  
 
 ## TL;DR
 TrustGen reconstructs "trustworthiness evaluation" from a one-off, static, and modality-isolated task into a dynamic platform driven by three modules: "Metadata Curator + Test Case Builder + Contextual Variator." It consistently measures Text-to-Image (T2I), Large Language Models (LLM), and Vision-Language Models (VLM) across 7 unified dimensions (25+ sub-dimensions). Evaluating 39 models, it concludes that open-source models have caught up with closed-source ones, the gap among top-tier models is narrowing, and trustworthiness behaviors are interconnected.

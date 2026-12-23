@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c23f8cd49e766c2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # DexVLG: Dexterous Vision-Language-Grasp Model at Scale
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.02747](https://arxiv.org/abs/2507.02747)  
 **Code**: None  
 **Area**: Robotics / Dexterous Grasping
-**Keywords**: Dexterous grasping, vision-language model, Flow Matching, semantic part grasping, large-scale dataset
+**Keywords**: Dexterous grasping, vision-language model, Flow Matching, semantic part grasping, large-scale dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/](https://en.papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/)  
 
 ## TL;DR
 This paper presents DexVLG — the first large-scale vision-language-dexterous-grasp model. It introduces DexGraspNet 3.0, a dataset comprising 174K objects and 170M grasp poses with part-level semantic annotations. By combining a VLM encoder with a Flow Matching pose prediction head, DexVLG achieves over 76% zero-shot execution success in simulation and demonstrates semantically aligned dexterous grasping in the real world.

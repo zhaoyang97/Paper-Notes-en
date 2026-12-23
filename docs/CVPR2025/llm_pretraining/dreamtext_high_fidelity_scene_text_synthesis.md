@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0d2fa33a77fb278
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/dreamtext_high_fidelity_scene_text_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/dreamtext_high_fidelity_scene_text_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamText: High Fidelity Scene Text Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.14701](https://arxiv.org/abs/2405.14701)  
 **Code**: [https://github.com/OpenBMB/DreamText](https://github.com/OpenBMB/DreamText)  
 **Area**: Diffusion Models / Text Generation  
-**Keywords**: Scene Text Synthesis, Diffusion Models, Character Attention, Balanced Supervision, Alternate Optimization
+**Keywords**: Scene Text Synthesis, Diffusion Models, Character Attention, Balanced Supervision, Alternate Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/dreamtext_high_fidelity_scene_text_synthesis/](https://en.papernotes.org/CVPR2025/llm_pretraining/dreamtext_high_fidelity_scene_text_synthesis/)  
 
 ## TL;DR
 

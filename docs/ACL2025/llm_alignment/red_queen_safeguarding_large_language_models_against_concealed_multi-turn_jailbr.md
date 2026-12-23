@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3adb6e5d591f3431
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Red Queen: Safeguarding Large Language Models against Concealed Multi-Turn Jailbreaking
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.17458](https://arxiv.org/abs/2409.17458)  
 **Code**: [https://github.com/kriti-hippo/red_queen](https://github.com/kriti-hippo/red_queen)  
 **Area**: AI Safety / RLHF Alignment  
-**Keywords**: Jailbreak Attack, Multi-Turn, Theory of Mind, Intent Concealment, DPO Defense
+**Keywords**: Jailbreak Attack, Multi-Turn, Theory of Mind, Intent Concealment, DPO Defense  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/](https://en.papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/)  
 
 ## TL;DR
 This paper proposes Red Queen Attack, the first jailbreak attack method based on the Theory of Mind (ToM) that constructs multi-turn dialogue scenarios to conceal malicious intent, generating 56K multi-turn concealed attack data points and achieving an 87.6% ASR on GPT-4o. Concurrently, the Red Queen Guard defense strategy is introduced to reduce the ASR to <1% through multi-turn DPO data training, without compromising general benchmark performance.

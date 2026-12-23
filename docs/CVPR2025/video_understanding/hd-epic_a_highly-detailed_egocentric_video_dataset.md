@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c41bf77cebc06b3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/hd-epic_a_highly-detailed_egocentric_video_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/hd-epic_a_highly-detailed_egocentric_video_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # HD-EPIC: A Highly-Detailed Egocentric Video Dataset
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.04144](https://arxiv.org/abs/2502.04144)  
 **Code**: [https://hd-epic.github.io](https://hd-epic.github.io)  
 **Area**: Video Understanding  
-**Keywords**: Egocentric video dataset, video question answering, digital twin, fine-grained annotation, kitchen activity understanding
+**Keywords**: Egocentric video dataset, video question answering, digital twin, fine-grained annotation, kitchen activity understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/hd-epic_a_highly-detailed_egocentric_video_dataset/](https://en.papernotes.org/CVPR2025/video_understanding/hd-epic_a_highly-detailed_egocentric_video_dataset/)  
 
 ## TL;DR
 HD-EPIC provides 41 hours of unscripted egocentric kitchen videos with unprecedented annotation density (263 annotations per minute), covering recipe steps, fine-grained actions, nutritional information, 3D digital twins, object motion trajectories, and gaze directions. It also builds a VQA benchmark of 26K questions, on which the strongest Gemini Pro achieves only 37.6%.

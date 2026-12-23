@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b76521c70736615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # OccDriver: Future Occupancy Guided Dual-branch Trajectory Planner in Autonomous Driving
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=abJCjkIwi5](https://openreview.net/forum?id=abJCjkIwi5)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / Trajectory Planning  
-**Keywords**: Trajectory Planning, Occupancy Prediction, World Model, Dual-branch, Contingency Planning
+**Keywords**: Trajectory Planning, Occupancy Prediction, World Model, Dual-branch, Contingency Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/](https://en.papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/)  
 
 ## TL;DR
 OccDriver adopts a dual-branch coarse-to-fine framework: a vectorized branch generates coarse trajectories, a rasterized branch acts as an occupancy flow world model to predict future scene evolution conditioned on each trajectory, and the vectorized branch سپس refines the trajectories accordingly. Combined with cross-branch losses and a contingency planning strategy, it achieves SOTA performance on the nuPlan closed-loop benchmark.

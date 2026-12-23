@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d03c37770f51dd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/) for clean math rendering, diagrams, and cross-venue search.
+
 # T1: One-to-One Channel-Head Binding for Multivariate Time-Series Imputation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.21043](https://arxiv.org/abs/2602.21043)  
 **Code**: [GitHub](https://github.com/Oppenheimerdinger/T1)  
 **Area**: Time Series / Imputation  
-**Keywords**: Time-series Imputation, CNN-Transformer Hybrid, Channel-Head Binding, Selective Information Passing, Missing Pattern Generalization
+**Keywords**: Time-series Imputation, CNN-Transformer Hybrid, Channel-Head Binding, Selective Information Passing, Missing Pattern Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/](https://en.papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 945bacb60995398b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/panfoma_a_lightweight_foundation_model_and_benchmark_for_pan-cancer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/panfoma_a_lightweight_foundation_model_and_benchmark_for_pan-cancer/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanFoMa: A Lightweight Foundation Model and Benchmark for Pan-Cancer Pathology Image Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.03111](https://arxiv.org/abs/2512.03111)  
 **Code**: [GitHub](https://github.com/Xiaoshui-Huang/PanFoMa)  
 **Area**: Computational Biology / Single-cell Transcriptomics / Foundation Models
-**Keywords**: Single-cell RNA-seq, Pan-Cancer, Transformer-Mamba Hybrid, foundation model, benchmark
+**Keywords**: Single-cell RNA-seq, Pan-Cancer, Transformer-Mamba Hybrid, foundation model, benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/panfoma_a_lightweight_foundation_model_and_benchmark_for_pan-cancer/](https://en.papernotes.org/AAAI2026/medical_imaging/panfoma_a_lightweight_foundation_model_and_benchmark_for_pan-cancer/)  
 
 ## TL;DR
 

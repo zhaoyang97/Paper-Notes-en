@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a5b31fb802e5de2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_adaptive_text_embedding_for_texttoimage_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_adaptive_text_embedding_for_texttoimage_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Adaptive Text Embedding for Text-to-Image Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23974](https://arxiv.org/abs/2510.23974)  
 **Code**: [https://github.com/aailab-kaist/DATE](https://github.com/aailab-kaist/DATE)  
 **Area**: Image Generation
-**Keywords**: Text embedding optimization, diffusion model sampling, text-image alignment, test-time optimization, adaptive conditioning
+**Keywords**: Text embedding optimization, diffusion model sampling, text-image alignment, test-time optimization, adaptive conditioning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_adaptive_text_embedding_for_texttoimage_diffusion/](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_adaptive_text_embedding_for_texttoimage_diffusion/)  
 
 ## TL;DR
 

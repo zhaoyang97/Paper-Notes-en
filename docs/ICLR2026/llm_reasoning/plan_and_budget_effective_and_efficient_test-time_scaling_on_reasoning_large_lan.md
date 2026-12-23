@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b35fbd2d12f603d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/plan_and_budget_effective_and_efficient_test-time_scaling_on_reasoning_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/plan_and_budget_effective_and_efficient_test-time_scaling_on_reasoning_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.16122](https://arxiv.org/abs/2505.16122)  
 **Code**: [github.com/junhongmit/P-and-B](https://github.com/junhongmit/P-and-B)  
 **Area**: LLM Reasoning  
-**Keywords**: Test-time scaling, Reasoning Efficiency, Overthinking, Token Budget Allocation, Reasoning LLMs
+**Keywords**: Test-time scaling, Reasoning Efficiency, Overthinking, Token Budget Allocation, Reasoning LLMs  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/plan_and_budget_effective_and_efficient_test-time_scaling_on_reasoning_large_lan/](https://en.papernotes.org/ICLR2026/llm_reasoning/plan_and_budget_effective_and_efficient_test-time_scaling_on_reasoning_large_lan/)  
 
 ## TL;DR
 

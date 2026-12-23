@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be437585430f2f6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # BECAME: BayEsian Continual Learning with Adaptive Model MErging
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.02666](https://arxiv.org/abs/2504.02666)  
 **Code**: [https://github.com/limei0818/BECAME](https://github.com/limei0818/BECAME)  
 **Area**: Continual Learning  
-**Keywords**: Continual Learning, Model Merging, Bayesian Learning, Gradient Projection, Stability-Plasticity Trade-off
+**Keywords**: Continual Learning, Model Merging, Bayesian Learning, Gradient Projection, Stability-Plasticity Trade-off  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/](https://en.papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/)  
 
 ## TL;DR
 This paper proposes BECAME, which reformulates the model merging mechanism based on Bayesian continual learning principles. It derives a closed-form solution for the optimal merging coefficient using Laplace approximation. Combining gradient projection (stability) and unconstrained training (plasticity) into a two-stage framework, it significantly outperforms SOTA on multiple continual learning benchmarks.

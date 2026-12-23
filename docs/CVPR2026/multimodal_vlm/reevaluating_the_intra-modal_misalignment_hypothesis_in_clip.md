@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f0e0f491bdd76c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reevaluating the Intra-Modal Misalignment Hypothesis in CLIP
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Herzog_Reevaluating_the_Intra-Modal_Misalignment_Hypothesis_in_CLIP_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://vision-kek.github.io/IsCLIP-Really-Misaligned)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Intra-modal alignment, image retrieval, few-shot classification, representation geometry
+**Keywords**: CLIP, Intra-modal alignment, image retrieval, few-shot classification, representation geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/](https://en.papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/)  
 
 ## TL;DR
 This paper systematically refutes the popular "intra-modal misalignment in CLIP image embeddings" hypothesis. Theoretically, it proves that image-image similarity is fully determined by image-text similarity without additional degrees of freedom. Empirically, it reproduces the so-called "misalignment metrics" in non-CLIP models like DINO and SigLIP2, demonstrating that these metrics are artifacts of the measurement process rather than defects in CLIP's objectives. Finally, a minimal PCA projection method is shown to outperform complex methods specifically designed to "fix" misalignment in retrieval and few-shot classification tasks.

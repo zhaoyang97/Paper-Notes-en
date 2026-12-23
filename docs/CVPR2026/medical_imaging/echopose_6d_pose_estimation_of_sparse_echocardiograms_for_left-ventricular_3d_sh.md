@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 68e46e0c480906f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/echopose_6d_pose_estimation_of_sparse_echocardiograms_for_left-ventricular_3d_sh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/echopose_6d_pose_estimation_of_sparse_echocardiograms_for_left-ventricular_3d_sh/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoPOSE: 6D Pose Estimation of Sparse Echocardiograms for Left-Ventricular 3D Shape Reconstruction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 68e46e0c480906f1
 **Code**: None  
 **Area**: Medical Imaging  
 **Keywords**: Echocardiography, 6D Pose Estimation, Left Ventricular 3D Reconstruction, Transformer, Geometric Consistency Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/echopose_6d_pose_estimation_of_sparse_echocardiograms_for_left-ventricular_3d_sh/](https://en.papernotes.org/CVPR2026/medical_imaging/echopose_6d_pose_estimation_of_sparse_echocardiograms_for_left-ventricular_3d_sh/)  
 
 ## TL;DR
 This paper proposes EchoPOSE, a Transformer-based network that automatically regresses the 6D pose (3 translations + 3 rotations) of 5 sparse 2D ultrasound slices typically collected in clinical practice. By feeding the posed segmentation masks into a Graph Harmonic Deformation (GHD) algorithm, the 3D shape of the left ventricle (LV) is reconstructed across the cardiac cycle. On synthetic MITEA data, it achieves a pose error of 3.78 mm / 8.65°, 87.5% Dice, and 1.44% Ejection Fraction (EF) error, outperforming the clinical gold standard Simpson’s biplane method without any external tracking hardware.

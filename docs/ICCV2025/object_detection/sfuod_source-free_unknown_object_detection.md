@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94956b006f68ec8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/sfuod_source-free_unknown_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/sfuod_source-free_unknown_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SFUOD: Source-Free Unknown Object Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.17373](https://arxiv.org/abs/2507.17373)  
 **Code**: [https://github.com/SFUOD](https://github.com/SFUOD) (to be released)  
 **Area**: Object Detection
-**Keywords**: Source-free domain adaptation, unknown object detection, mean teacher, collaborative tuning, principal axis pseudo-labels
+**Keywords**: Source-free domain adaptation, unknown object detection, mean teacher, collaborative tuning, principal axis pseudo-labels  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/sfuod_source-free_unknown_object_detection/](https://en.papernotes.org/ICCV2025/object_detection/sfuod_source-free_unknown_object_detection/)  
 
 ## TL;DR
 

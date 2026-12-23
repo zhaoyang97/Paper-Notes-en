@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 23f4e4dd5218c121
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 23f4e4dd5218c121
 **Paper**: [https://arxiv.org/abs/2602.14209](https://arxiv.org/abs/2602.14209)  
 **Area**: LLM (Other)  
 **Keywords**: Block Diffusion LLM, Sparse Attention, Long-Context Inference, KV Cache, Asynchronous Dual-Stream  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/](https://en.papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 2603079800000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/onemillion-bench_how_far_are_language_agents_from_human_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/onemillion-bench_how_far_are_language_agents_from_human_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneMillion-Bench: How Far Are Language Agents from Human Experts?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2603079800000000
 **OpenReview**: [https://openreview.net/forum?id=2gAr3pMVHH](https://openreview.net/forum?id=2gAr3pMVHH)  
 **Code**: [https://github.com/humanlaya/OneMillion-Bench](https://github.com/humanlaya/OneMillion-Bench)  
 **Area**: Others  
-**Keywords**: language agents, economic value evaluation, professional workflows, rubric-based evaluation, benchmark
+**Keywords**: language agents, economic value evaluation, professional workflows, rubric-based evaluation, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/onemillion-bench_how_far_are_language_agents_from_human_experts/](https://en.papernotes.org/NeurIPS2026/llm_agent/onemillion-bench_how_far_are_language_agents_from_human_experts/)  
 
 ## TL;DR
 To bridge the gap between exam-style benchmarks and economically consequential demands, this paper introduces $OneMillion-Bench, a benchmark of 400 expert-curated tasks across 5 professional domains that directly evaluates agents via senior labor replacement costs and asymmetric negative penalty rubrics.

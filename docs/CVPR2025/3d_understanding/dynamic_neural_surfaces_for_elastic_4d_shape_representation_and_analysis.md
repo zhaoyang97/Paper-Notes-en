@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0b99dead02e65cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Neural Surfaces for Elastic 4D Shape Representation and Analysis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03132](https://arxiv.org/abs/2503.03132)  
 **Code**: [https://4d-dsns.github.io/DSNS/](https://4d-dsns.github.io/DSNS/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 4D shape analysis, neural surface representation, spatio-temporal registration, Riemannian geometry, elastic metric
+**Keywords**: 4D shape analysis, neural surface representation, spatio-temporal registration, Riemannian geometry, elastic metric  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/](https://en.papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/)  
 
 ## TL;DR
 This paper proposes Dynamic Spherical Neural Surfaces (D-SNS), which model genus-0 4D surfaces as spatio-temporal continuous functions using MLPs. Spatio-temporal registration, geodesic calculation, and mean estimation are directly performed in SRNF/SRVF spaces without discretization, outperforming 4D Atlas on 4D human and facial datasets.

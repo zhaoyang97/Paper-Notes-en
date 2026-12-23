@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8b608771e686e6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/) for clean math rendering, diagrams, and cross-venue search.
+
 # TransPixeler: Advancing Text-to-Video Generation with Transparency
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.03006](https://arxiv.org/abs/2501.03006)  
 **Code**: [https://wileewang.github.io/TransPixeler/](https://wileewang.github.io/TransPixeler/)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: RGBA Video Generation, Transparent Channel, Diffusion Transformer, LoRA Fine-tuning, Attention Mechanism
+**Keywords**: RGBA Video Generation, Transparent Channel, Diffusion Transformer, LoRA Fine-tuning, Attention Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/](https://en.papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/)  
 
 ## TL;DR
 TransPixeler proposes introducing alpha channel tokens into pre-trained DiT video generation models. Through shared positional encoding, domain embedding, partial LoRA fine-tuning, and attention mask design, it achieves high-quality joint generation of RGB and alpha channels under extremely scarce RGBA training data.

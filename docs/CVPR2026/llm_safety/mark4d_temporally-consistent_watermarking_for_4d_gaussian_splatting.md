@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab1dc6e4cd64c106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/mark4d_temporally-consistent_watermarking_for_4d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/mark4d_temporally-consistent_watermarking_for_4d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mark4D: Temporally-Consistent Watermarking for 4D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Mark4D_Temporally-Consistent_Watermarking_for_4D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: TBC  
 **Area**: Safety  
-**Keywords**: 4D Gaussian Splatting, Digital Watermarking, Temporal Consistency, Latent Space Decoding, Motion Adaptation
+**Keywords**: 4D Gaussian Splatting, Digital Watermarking, Temporal Consistency, Latent Space Decoding, Motion Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/mark4d_temporally-consistent_watermarking_for_4d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/llm_safety/mark4d_temporally-consistent_watermarking_for_4d_gaussian_splatting/)  
 
 ## TL;DR
 Mark4D is the first watermarking method specifically designed for dynamic 4D Gaussian Splatting (4DGS). Utilizing a trio of "X-CLIP video-text latent space decoder + offsets along Gaussian motion trajectories + motion-adaptive loss weighting," it embeds invisible, distortion-resistant, and temporally consistent watermarks into dynamic scenes. It significantly outperforms baselines that directly adapt 3DGS watermarking to 4D in both visual fidelity and bit accuracy.

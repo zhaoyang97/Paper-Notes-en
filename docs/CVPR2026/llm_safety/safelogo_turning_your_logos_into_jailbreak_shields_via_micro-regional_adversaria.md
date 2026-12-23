@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c46de810a0df821
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/safelogo_turning_your_logos_into_jailbreak_shields_via_micro-regional_adversaria/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/safelogo_turning_your_logos_into_jailbreak_shields_via_micro-regional_adversaria/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeLogo: Turning Your Logos into Jailbreak Shields via Micro-Regional Adversarial Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_SafeLogo_Turning_Your_Logos_into_Jailbreak_Shields_via_Micro-Regional_Adversarial_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: VLM Jailbreak Defense, Adversarial Training, Visual Defense Prompt, min-max optimization, Local Perturbation
+**Keywords**: VLM Jailbreak Defense, Adversarial Training, Visual Defense Prompt, min-max optimization, Local Perturbation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/safelogo_turning_your_logos_into_jailbreak_shields_via_micro-regional_adversaria/](https://en.papernotes.org/CVPR2026/llm_safety/safelogo_turning_your_logos_into_jailbreak_shields_via_micro-regional_adversaria/)  
 
 ## TL;DR
 SafeLogo optimizes a "logo-level" small patch, occupying ≤2% of image pixels, into a universal jailbreak shield via min–max adversarial training. The inner loop dynamically selects the strongest current jailbreak attack, while the outer loop updates this local patch to resist it. Without modifying the VLM backbone, it significantly reduces jailbreak success rates on MM-SafetyBench, VLGuard, and FigStep, while maintaining near-original performance on benign tasks.

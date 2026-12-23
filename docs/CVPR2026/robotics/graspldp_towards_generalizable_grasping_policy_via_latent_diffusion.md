@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c97b2e04f291eaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraspLDP: Towards Generalizable Grasping Policy via Latent Diffusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22862](https://arxiv.org/abs/2602.22862)  
 **Code**: Available (Project Page)  
 **Area**: Robotics  
-**Keywords**: Robotic Grasping, Latent Diffusion Policy, Grasp Prior, Imitation Learning, Generalization
+**Keywords**: Robotic Grasping, Latent Diffusion Policy, Grasp Prior, Imitation Learning, Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/](https://en.papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/)  
 
 ## TL;DR
 GraspLDP is proposed to inject grasp pose priors and graspness map visual cues from a pre-trained grasp detector into a latent diffusion policy framework. Through guidance in an action latent space encoded by a VAE and a self-supervised reconstruction objective, it significantly improves grasping precision and generalization.

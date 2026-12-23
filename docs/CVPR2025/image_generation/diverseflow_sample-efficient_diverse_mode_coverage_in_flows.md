@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fecb046cba0f4b47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiverseFlow: Sample-Efficient Diverse Mode Coverage in Flows
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.07894](https://arxiv.org/abs/2504.07894)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Flow Matching, Diverse Sampling, Determinant Point Process, Polysemy Generation, Mode Coverage
+**Keywords**: Flow Matching, Diverse Sampling, Determinant Point Process, Polysemy Generation, Mode Coverage  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/](https://en.papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/)  
 
 ## TL;DR
 This paper proposes DiverseFlow, a training-free inference-time method that introduces inter-sample coupled gradient constraints during the ODE solving process of flow models via Determinant Point Processes (DPP), significantly improving the diversity and mode coverage of generated samples under a fixed sampling budget.

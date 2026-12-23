@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca2536825c8f83eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamRelation: Bridging Customization and Relation Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.23280](https://arxiv.org/abs/2410.23280)  
 **Code**: [https://github.com/shi-qingyu/DreamRelation](https://github.com/shi-qingyu/DreamRelation)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Relation-Aware Customized Generation, Multi-Subject Customization, Keypoint Matching Loss, Local Feature Injection, LoRA Fine-Tuning
+**Keywords**: Relation-Aware Customized Generation, Multi-Subject Customization, Keypoint Matching Loss, Local Feature Injection, LoRA Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/](https://en.papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/)  
 
 ## TL;DR
 DreamRelation proposes a relation-aware customized image generation framework. Through three key designs—a decoupled data engine, Keypoint Matching Loss (KML), and local token injection—it maintains the identity consistency of multiple subjects while accurately generating textual relations (such as hugging, riding, etc.) between them, outperforming existing methods across the board on RelationBench.

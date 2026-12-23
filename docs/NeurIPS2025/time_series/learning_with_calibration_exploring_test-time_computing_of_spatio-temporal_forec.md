@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c68e0d9ae8f68d1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/learning_with_calibration_exploring_test-time_computing_of_spatio-temporal_forec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/learning_with_calibration_exploring_test-time_computing_of_spatio-temporal_forec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning with Calibration: Exploring Test-Time Computing of Spatio-Temporal Forecasting
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2506.00635](https://arxiv.org/abs/2506.00635)  
 **Code**: [https://github.com/Onedean/ST-TTC](https://github.com/Onedean/ST-TTC) (Open Source)  
 **Area**: Time Series
-**Keywords**: Spatio-temporal forecasting, test-time computing, frequency-domain calibration, non-stationarity, online adaptation
+**Keywords**: Spatio-temporal forecasting, test-time computing, frequency-domain calibration, non-stationarity, online adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/learning_with_calibration_exploring_test-time_computing_of_spatio-temporal_forec/](https://en.papernotes.org/NeurIPS2025/time_series/learning_with_calibration_exploring_test-time_computing_of_spatio-temporal_forec/)  
 
 ## TL;DR
 

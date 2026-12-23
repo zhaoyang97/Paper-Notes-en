@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 292437c21336f617
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/flexlinearattention_compiling_a_unified_abstraction_into_scalable_kernels_for_li/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/flexlinearattention_compiling_a_unified_abstraction_into_scalable_kernels_for_li/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexLinearAttention: Compiling a Unified Abstraction into Scalable Kernels for Linear Attention
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 292437c21336f617
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Operator Compilation / Linear Attention  
 **Keywords**: Linear Attention, Domain-Specific Compiler, Chunk-wise Parallelism, Computation-Communication Fusion, Sequence Parallelism, Triton  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/flexlinearattention_compiling_a_unified_abstraction_into_scalable_kernels_for_li/](https://en.papernotes.org/ICLR2026/llm_efficiency/flexlinearattention_compiling_a_unified_abstraction_into_scalable_kernels_for_li/)  
 
 ## TL;DR
 FlexLA unifies various linear attention variants into a three-stage abstraction: "intra-chunk computation / inter-chunk state propagation / output merging." This allows users to describe algorithms in dozens of lines of PyTorch. A domain-specific compiler then automatically generates high-performance Triton kernels fused with computation and communication, achieving or exceeding the expert-handwritten library FLA ($1.01\times \text{--} 4.9\times$) on a single GPU, and up to $7.2\times$ speedup over LASP2 on distributed systems, with near-linear scaling up to 128 GPUs and 16 million tokens.

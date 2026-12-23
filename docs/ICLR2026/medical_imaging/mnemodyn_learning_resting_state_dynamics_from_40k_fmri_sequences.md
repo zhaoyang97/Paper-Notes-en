@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b44a36f96f50466b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # MnemoDyn: Learning Resting State Dynamics from 40K fMRI Sequences
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: b44a36f96f50466b
 **Code**: [https://github.com/vsingh-group/mnemodyn](https://github.com/vsingh-group/mnemodyn)  
 **Area**: Medical Imaging / Computational Neuroscience / Foundation Models  
 **Keywords**: rs-fMRI, brain dynamics, operator learning, wavelets, pseudo-differential operators, controlled differential equations, foundation models  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/](https://en.papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/)  
 
 ## TL;DR
 MnemoDyn conceptualizes resting-state fMRI (rs-fMRI) as a trajectory in a latent space driven by a "learnable evolution operator." By replacing Transformer self-attention with wavelet-parameterized pseudo-differential operators, the authors pre-train a lightweight, long-sequence-friendly, and cross-dataset generalizable brain imaging foundation model on approximately 40K rs-fMRI sequences.

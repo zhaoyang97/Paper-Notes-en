@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3b993b9645d0a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # RayI2P: Learning Rays for Image-to-Point Cloud Registration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=arfeGsDWoq](https://openreview.net/forum?id=arfeGsDWoq)  
 **Code**: To be confirmed (authors promise open source after acceptance)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Image-to-point cloud registration, Camera pose estimation, Ray representation, Cross-modal, Differentiable pose regression
+**Keywords**: Image-to-point cloud registration, Camera pose estimation, Ray representation, Cross-modal, Differentiable pose regression  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/](https://en.papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/)  
 
 ## TL;DR
 This paper reformulates image-to-point cloud registration from "establishing 2D-3D correspondences" to "predicting a bundle of 3D rays for each image patch." A differentiable ray-guided regression module is then used to directly estimate the camera's 6-DoF pose, fundamentally bypassing projection ambiguity and scale inconsistency, setting new state-of-the-art accuracy on KITTI and nuScenes.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b64e54463521f762
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/enabling_true_global_perception_in_state_space_models_for_visual_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/enabling_true_global_perception_in_state_space_models_for_visual_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling True Global Perception in State Space Models for Visual Tasks
 
 **Conference**: ICLR 2026  
 **Code**: [Xinmu-Tantai/GMamba-GSSM](https://github.com/Xinmu-Tantai/GMamba-GSSM)  
 **Area**: Semantic Segmentation / Object Detection  
-**Keywords**: State Space Model, Mamba, Global Perception, Frequency Domain Modulation, Discrete Fourier Transform
+**Keywords**: State Space Model, Mamba, Global Perception, Frequency Domain Modulation, Discrete Fourier Transform  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/enabling_true_global_perception_in_state_space_models_for_visual_tasks/](https://en.papernotes.org/ICLR2026/segmentation/enabling_true_global_perception_in_state_space_models_for_visual_tasks/)  
 
 ## TL;DR
 

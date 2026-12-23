@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9090288affdd85fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factor Decorrelation Enhanced Data Removal from Deep Predictive Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23443](https://arxiv.org/abs/2509.23443)  
 **Code**: [GitHub](https://anonymous.4open.science/r/DecoRemoval-770220/)  
 **Area**: Safety  
-**Keywords**: machine unlearning, certified removal, factor decorrelation, OOD robustness, random Fourier features
+**Keywords**: machine unlearning, certified removal, factor decorrelation, OOD robustness, random Fourier features  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/](https://en.papernotes.org/NeurIPS2025/llm_safety/factor_decorrelation_enhanced_data_removal_from_deep_predictive_models/)  
 
 ## TL;DR
 This paper proposes DecoRemoval, a framework that achieves data removal without full retraining via two modules: discriminability-preserving factor decorrelation (RFF-based spatial mapping with adaptive weighting) and smoothed loss perturbation. The method significantly outperforms existing approaches, particularly under out-of-distribution (OOD) settings.

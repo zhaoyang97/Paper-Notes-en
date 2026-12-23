@@ -14,6 +14,9 @@ content_hash: 03b4f2ae10b5d388
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=q3ecauFvlI](https://openreview.net/forum?id=q3ecauFvlI)  
 **Code**: [https://github.com/valence-labs/trajectory_replay](https://github.com/valence-labs/trajectory_replay)  
 **Area**: Image Generation  
-**Keywords**: Continual Learning, Flow Matching, Trajectory Replay, Probability Path Mixture, Mean Velocity Distillation
+**Keywords**: Continual Learning, Flow Matching, Trajectory Replay, Probability Path Mixture, Mean Velocity Distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/](https://en.papernotes.org/ICLR2027/image_generation/trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode/)  
 
 ## TL;DR
 This paper introduces trajectory replay for continual learning of continuous-time generative models (flow matching and diffusion), regressing an updated velocity field directly against a frozen historical velocity at intermediate trajectory times rather than simulating full replay samples, proving it recovers the exact density-weighted mixture of probability paths and outperforming generative replay and diffusion distillation across class-incremental image generation and biological perturbation benchmarks.

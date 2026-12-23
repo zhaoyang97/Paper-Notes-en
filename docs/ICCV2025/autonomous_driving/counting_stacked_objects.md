@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62ac627a7baa8036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/counting_stacked_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/counting_stacked_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counting Stacked Objects
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.19149](https://arxiv.org/abs/2411.19149)  
 **Code**: [https://corentindumery.github.io/projects/stacks.html](https://corentindumery.github.io/projects/stacks.html)  
 **Area**: Autonomous Driving
-**Keywords**: 3D object counting, occupancy estimation, multi-view reconstruction, 3D Gaussian Splatting, depth estimation
+**Keywords**: 3D object counting, occupancy estimation, multi-view reconstruction, 3D Gaussian Splatting, depth estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/counting_stacked_objects/](https://en.papernotes.org/ICCV2025/autonomous_driving/counting_stacked_objects/)  
 
 ## TL;DR
 

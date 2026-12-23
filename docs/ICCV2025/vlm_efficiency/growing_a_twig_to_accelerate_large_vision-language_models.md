@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd6b39919f3f9284
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/growing_a_twig_to_accelerate_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/growing_a_twig_to_accelerate_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Growing a Twig to Accelerate Large Vision-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14075](https://arxiv.org/abs/2503.14075)  
 **Code**: [github.com/MILVLG/twigvlm](https://github.com/MILVLG/twigvlm)  
 **Area**: Multimodal VLM
-**Keywords**: VLM acceleration, visual token pruning, self-speculative decoding, lightweight module, inference efficiency
+**Keywords**: VLM acceleration, visual token pruning, self-speculative decoding, lightweight module, inference efficiency  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/growing_a_twig_to_accelerate_large_vision-language_models/](https://en.papernotes.org/ICCV2025/vlm_efficiency/growing_a_twig_to_accelerate_large_vision-language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c52895683dfbf4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Characterization and Mitigation of Sequential Knowledge Editing Collapse
 
 **Conference**: ACL2026  
 **arXiv**: [2601.11042](https://arxiv.org/abs/2601.11042)  
 **Code**: No public code  
 **Area**: LLM (Other)  
-**Keywords**: Sequential Knowledge Editing, Spectral Analysis, Singular Subspace, Model Collapse, REVIVE
+**Keywords**: Sequential Knowledge Editing, Spectral Analysis, Singular Subspace, Model Collapse, REVIVE  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/](https://en.papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/)  
 
 ## TL;DR
 The paper explains why sequential knowledge editing causes LLM general ability collapse from the perspective of SVD spectral structure and proposes REVIVE. By filtering update components that interfere with the dominant singular subspace within the singular vector basis of the original weights, REVIVE enables editors like MEMIT, RECT, and AlphaEdit to maintain both editing success rates and general capabilities under 10,000 to 20,000 continuous edits.

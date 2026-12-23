@@ -13,13 +13,17 @@ tags:
   - "Privileged Information"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.10674](https://arxiv.org/abs/2604.10674)  
 **Code**: [https://skill-sd.github.io](https://skill-sd.github.io)  
 **Area**: LLM Agent  
-**Keywords**: Multi-turn Agents, Self-Distillation, Reinforcement Learning, GRPO, Privileged Information
+**Keywords**: Multi-turn Agents, Self-Distillation, Reinforcement Learning, GRPO, Privileged Information  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/)  
 
 ## TL;DR
 Addressing the challenges of sparse rewards and non-unique solution paths in multi-turn LLM agents, Skill-SD abstracts the agent's historical trajectories into dynamic natural-language skills to condition a synchronized teacher model, leveraging an importance-weighted reverse-KL loss for gradient-correct per-token self-distillation while leaving the student free of retrieval dependence at inference.

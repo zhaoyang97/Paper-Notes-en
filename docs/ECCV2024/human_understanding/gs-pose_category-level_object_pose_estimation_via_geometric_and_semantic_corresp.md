@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5071157650a160d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/) for clean math rendering, diagrams, and cross-venue search.
+
 # GS-Pose: Category-Level Object Pose Estimation via Geometric and Semantic Correspondence
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.13777](https://arxiv.org/abs/2311.13777)  
 **Code**: None  
 **Area**: Object Pose Estimation / 3D Vision  
-**Keywords**: Category-Level Pose Estimation, Geometric-Semantic Features, DINOv2, Transformer Matching, Synthetic Data Training
+**Keywords**: Category-Level Pose Estimation, Geometric-Semantic Features, DINOv2, Transformer Matching, Synthetic Data Training  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/](https://en.papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/)  
 
 ## TL;DR
 

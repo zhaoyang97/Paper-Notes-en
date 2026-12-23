@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97426f3af9c0fb0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/image_super-resolution_with_guarantees_via_conformalized_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/image_super-resolution_with_guarantees_via_conformalized_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Super-Resolution with Guarantees via Conformalized Generative Models
 
 **Conference**: NEURIPS2025
 **arXiv**: [2502.09664](https://arxiv.org/abs/2502.09664)  
 **Code**: [adamesalles/experiments-conformal-superres](https://github.com/adamesalles/experiments-conformal-superres)  
 **Area**: Image Generation
-**Keywords**: Super-Resolution, Uncertainty Quantification, Conformal Prediction, Diffusion Models, Confidence Masks
+**Keywords**: Super-Resolution, Uncertainty Quantification, Conformal Prediction, Diffusion Models, Confidence Masks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/image_super-resolution_with_guarantees_via_conformalized_generative_models/](https://en.papernotes.org/NeurIPS2025/image_generation/image_super-resolution_with_guarantees_via_conformalized_generative_models/)  
 
 ## TL;DR
 

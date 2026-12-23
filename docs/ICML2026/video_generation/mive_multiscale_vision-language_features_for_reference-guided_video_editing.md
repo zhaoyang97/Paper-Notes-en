@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ee5c4ca05a85250
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MiVE: Multiscale Vision-language features for reference-guided video Editing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14664](https://arxiv.org/abs/2605.14664)  
 **Code**: https://mivepaper.github.io (Project page, code not explicitly open-sourced)  
 **Area**: Video Editing / Multimodal VLM / Diffusion Models  
-**Keywords**: Reference-guided, Video Editing, Multiscale VLM Features, Unified Self-Attention, DiT
+**Keywords**: Reference-guided, Video Editing, Multiscale VLM Features, Unified Self-Attention, DiT  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/](https://en.papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/)  
 
 ## TL;DR
 MiVE extracts both the **first and last layer** hidden states of Qwen3-VL as multi-scale condition tokens. These are concatenated with VAE visual latents into a long sequence for reference-guided video editing within a unified self-attention DiT. It ranks first in human preference and across 6 VLM automated metrics on a 60-video 720P benchmark, surpassing the open-source Wan-Animate and commercial Kling O1.

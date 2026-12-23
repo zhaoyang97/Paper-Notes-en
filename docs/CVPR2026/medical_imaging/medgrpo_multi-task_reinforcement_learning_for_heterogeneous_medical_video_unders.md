@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4730bc1842c1f1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/medgrpo_multi-task_reinforcement_learning_for_heterogeneous_medical_video_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/medgrpo_multi-task_reinforcement_learning_for_heterogeneous_medical_video_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedGRPO: Multi-Task Reinforcement Learning for Heterogeneous Medical Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.06581](https://arxiv.org/abs/2512.06581)  
 **Code**: [https://uii-america.github.io/MedGRPO/](https://uii-america.github.io/MedGRPO/)  
 **Area**: Medical Imaging / Video Understanding  
-**Keywords**: Medical video understanding, Reinforcement Learning, Cross-dataset reward normalization, VLM fine-tuning, Multi-task learning
+**Keywords**: Medical video understanding, Reinforcement Learning, Cross-dataset reward normalization, VLM fine-tuning, Multi-task learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/medgrpo_multi-task_reinforcement_learning_for_heterogeneous_medical_video_unders/](https://en.papernotes.org/CVPR2026/medical_imaging/medgrpo_multi-task_reinforcement_learning_for_heterogeneous_medical_video_unders/)  
 
 ## TL;DR
 

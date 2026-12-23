@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ee657ce42c454934
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRO-RAG: Gradient-aware Re-rank Optimization for Multi-source Retrieval-Augmented Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ee657ce42c454934
 **Code**: To be confirmed  
 **Area**: Information Retrieval / Retrieval-Augmented Generation (RAG)  
 **Keywords**: Multi-source RAG, Gradient-aware Re-ranking, Training-free, Source Combination Selection, Submodular Optimization, Generation Loss Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/](https://en.papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/)  
 
 ## TL;DR
 GRO-RAG proposes a completely training-free multi-source RAG framework: it first greedily selects complementary retrieval sources using a "relevance-redundancy" submodular objective, then lets a frozen LLM re-rank documents via the inner product of document representations and generation loss gradients obtained through a single forward-backward pass, directly aligning "what to retrieve" with "what the generation target actually needs."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cea0927d2f1d2c99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Activation Matters: Test-time Activated Negative Labels for OOD Detection with Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25250](https://arxiv.org/abs/2603.25250)  
 **Code**: [GitHub](https://github.com/YBZh/OpenOOD-VLM)  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: OOD Detection, Vision-Language Models, Negative Labels, Test-time Adaptation, Activation Metrics
+**Keywords**: OOD Detection, Vision-Language Models, Negative Labels, Test-time Adaptation, Activation Metrics  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/)  
 
 ## TL;DR
 This paper introduces TANL (Test-time Activated Negative Labels), which dynamically evaluates the "activation level" of negative labels on OOD samples during test-time to mine the most effective labels. Combined with an activation-aware scoring function, it significantly reduces FPR95 from 17.5% to 9.8% on ImageNet benchmarks while remaining training-free and computationally efficient at inference.

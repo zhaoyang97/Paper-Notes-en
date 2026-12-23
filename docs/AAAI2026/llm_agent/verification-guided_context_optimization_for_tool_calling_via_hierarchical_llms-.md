@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74c65c049f372f19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/verification-guided_context_optimization_for_tool_calling_via_hierarchical_llms-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/verification-guided_context_optimization_for_tool_calling_via_hierarchical_llms-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verification-Guided Context Optimization for Tool Calling via Hierarchical LLMs-as-editors
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.13860](https://arxiv.org/abs/2512.13860)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Tool Calling, Context Optimization, LLM Editor, Knowledge Base Retrieval, Document Optimization
+**Keywords**: Tool Calling, Context Optimization, LLM Editor, Knowledge Base Retrieval, Document Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/verification-guided_context_optimization_for_tool_calling_via_hierarchical_llms-/](https://en.papernotes.org/AAAI2026/llm_agent/verification-guided_context_optimization_for_tool_calling_via_hierarchical_llms-/)  
 
 ## TL;DR
 

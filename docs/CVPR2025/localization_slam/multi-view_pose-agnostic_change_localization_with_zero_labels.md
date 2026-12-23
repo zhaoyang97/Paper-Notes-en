@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: e6a1b05c78623cb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/multi-view_pose-agnostic_change_localization_with_zero_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/multi-view_pose-agnostic_change_localization_with_zero_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-View Pose-Agnostic Change Localization with Zero Labels
+
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/multi-view_pose-agnostic_change_localization_with_zero_labels/](https://en.papernotes.org/CVPR2025/localization_slam/multi-view_pose-agnostic_change_localization_with_zero_labels/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bccaf3c063b3d0eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/global_context-aware_representation_learning_for_spatially_resolved_transcriptom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/global_context-aware_representation_learning_for_spatially_resolved_transcriptom/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Context-aware Representation Learning for Spatially Resolved Transcriptomics
 
 **Conference**: ICML2025  
 **arXiv**: [2506.15698](https://arxiv.org/abs/2506.15698)  
 **Code**: [yunhak0/Spotscape](https://github.com/yunhak0/Spotscape)  
 **Area**: Spatially Resolved Transcriptomics / Graph Representation Learning  
-**Keywords**: Spatially Resolved Transcriptomics, Graph Neural Networks, Self-Supervised Learning, Global Similarity, Batch Effect Correction, Multi-slice Integration
+**Keywords**: Spatially Resolved Transcriptomics, Graph Neural Networks, Self-Supervised Learning, Global Similarity, Batch Effect Correction, Multi-slice Integration  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/global_context-aware_representation_learning_for_spatially_resolved_transcriptom/](https://en.papernotes.org/ICML2025/computational_biology/global_context-aware_representation_learning_for_spatially_resolved_transcriptom/)  
 
 ## TL;DR
 

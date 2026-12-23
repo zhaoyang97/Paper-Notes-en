@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 12d39ad690bbf745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Flat Language Labels to Typological Priors: Structured Language Conditioning for Multilingual Speech-to-Speech Translation
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 12d39ad690bbf745
 **Code**: No public code (repository not provided in cache)  
 **Area**: Speech Translation / Multilingual S2ST / SpeechLLM  
 **Keywords**: Speech-to-Speech Translation, Typological Priors, Multilingual Conditioning, Dual-CTC, Low-resource Adaptation  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/](https://en.papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/)  
 
 ## TL;DR
 This paper introduces S2ST-Omni 2, which replaces flat language labels in multilingual speech translation with structured typological priors. These priors are injected across three levels: representation, acoustic modulation, and LLM decoding. The approach achieves improvements in BLEU, ASR-BLEU, COMET, and BLASER 2.0 on CVSS-C, with significant gains for low-resource languages and those with high typological divergence.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 043bbb97e301363c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Dynamics Impact Post-Training Quantization Robustness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZXr3Xx7Z1O](https://openreview.net/forum?id=ZXr3Xx7Z1O)  
 **Area**: Model Compression  
-**Keywords**: Post-training quantization, learning rate scheduling, training dynamics, weight averaging, flat minima
+**Keywords**: Post-training quantization, learning rate scheduling, training dynamics, weight averaging, flat minima  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/](https://en.papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/)  
 
 ## TL;DR
 The authors systematically measured GPTQ post-training quantization (PTQ) errors across open-source large model training trajectories (up to 32B parameters and 15T tokens). They found that the surge in quantization error is driven by training dynamics, such as learning rate decay, rather than increased training data volume. Accordingly, they propose two types of interventions—maintaining a larger learning rate and performing weight averaging along the trajectory—which significantly improve quantization robustness without sacrificing precision. These findings are unified through an explanation based on loss surface flatness (curvature/Hessian).

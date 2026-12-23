@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f38b27136f1f52f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/translation_and_fusion_improves_cross-lingual_information_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/translation_and_fusion_improves_cross-lingual_information_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Translation and Fusion Improves Zero-shot Cross-lingual Information Extraction
 
 **Conference**: ACL 2025  
 **arXiv**: [2305.13582](https://arxiv.org/abs/2305.13582)  
 **Code**: [https://github.com/edchengg/gollie-transfusion](https://github.com/edchengg/gollie-transfusion)  
 **Area**: Multilingual Translation  
-**Keywords**: Cross-lingual Transfer, Information Extraction, Machine Translation, Low-resource Languages, Annotation Fusion
+**Keywords**: Cross-lingual Transfer, Information Extraction, Machine Translation, Low-resource Languages, Annotation Fusion  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/translation_and_fusion_improves_cross-lingual_information_extraction/](https://en.papernotes.org/ACL2025/multilingual_mt/translation_and_fusion_improves_cross-lingual_information_extraction/)  
 
 ## TL;DR
 

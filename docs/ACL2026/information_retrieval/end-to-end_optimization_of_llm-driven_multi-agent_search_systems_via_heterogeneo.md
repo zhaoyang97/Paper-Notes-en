@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57ee6fbbc318cfee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/end-to-end_optimization_of_llm-driven_multi-agent_search_systems_via_heterogeneo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/end-to-end_optimization_of_llm-driven_multi-agent_search_systems_via_heterogeneo/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Optimization of LLM-Driven Multi-Agent Search Systems via Heterogeneous-Group-Based Reinforcement Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.02718](https://arxiv.org/abs/2506.02718)  
 **Code**: None  
 **Area**: Information Retrieval / Multi-Agent RL  
-**Keywords**: Multi-Agent Search, MARL, Group Optimization, End-to-End Optimization, RAG
+**Keywords**: Multi-Agent Search, MARL, Group Optimization, End-to-End Optimization, RAG  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/end-to-end_optimization_of_llm-driven_multi-agent_search_systems_via_heterogeneo/](https://en.papernotes.org/ACL2026/information_retrieval/end-to-end_optimization_of_llm-driven_multi-agent_search_systems_via_heterogeneo/)  
 
 ## TL;DR
 

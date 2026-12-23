@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0adc648e412c5681
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interleaving One-Class and Weakly-Supervised Models with Adaptive Thresholding for Unsupervised Video Anomaly Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.13551](https://arxiv.org/abs/2401.13551)  
 **Code**: [github.com/benedictstar/Joint-VAD](https://github.com/benedictstar/Joint-VAD)  
 **Area**: Human Understanding  
-**Keywords**: Video Anomaly Detection, Unsupervised Learning, One-Class Classification, Weakly-Supervised Learning, Adaptive Thresholding
+**Keywords**: Video Anomaly Detection, Unsupervised Learning, One-Class Classification, Weakly-Supervised Learning, Adaptive Thresholding  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/](https://en.papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/)  
 
 ## TL;DR
 

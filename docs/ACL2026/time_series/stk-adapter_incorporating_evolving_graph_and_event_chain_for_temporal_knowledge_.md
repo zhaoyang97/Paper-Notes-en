@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6ccd0ec0640caa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/time_series/stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/time_series/stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/) for clean math rendering, diagrams, and cross-venue search.
+
 # STK-Adapter: Incorporating Evolving Graph and Event Chain for Temporal Knowledge Graph Extrapolation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19042](https://arxiv.org/abs/2604.19042)  
 **Code**: [GitHub](https://github.com/Zhaoshuyuan0246/STK-Adapter)  
 **Area**: Time Series  
-**Keywords**: Temporal Knowledge Graph Extrapolation, MoE Adapter, Cross-modal Alignment, Event Chain Modeling, Graph Structure Evolution
+**Keywords**: Temporal Knowledge Graph Extrapolation, MoE Adapter, Cross-modal Alignment, Event Chain Modeling, Graph Structure Evolution  
+**Web**: [https://en.papernotes.org/ACL2026/time_series/stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/](https://en.papernotes.org/ACL2026/time_series/stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/)  
 
 ## TL;DR
 

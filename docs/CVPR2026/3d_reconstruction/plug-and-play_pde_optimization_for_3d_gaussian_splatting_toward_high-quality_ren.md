@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cb68d72dfc359ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/plug-and-play_pde_optimization_for_3d_gaussian_splatting_toward_high-quality_ren/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/plug-and-play_pde_optimization_for_3d_gaussian_splatting_toward_high-quality_ren/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play PDE Optimization for 3D Gaussian Splatting: Toward High-Quality Rendering and Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mo_Plug-and-Play_PDE_Optimization_for_3D_Gaussian_Splatting_Toward_High-Quality_Rendering_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, PDE Optimization, Material Point Method (MPM), Novel View Synthesis, Surface Reconstruction
+**Keywords**: 3D Gaussian Splatting, PDE Optimization, Material Point Method (MPM), Novel View Synthesis, Surface Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/plug-and-play_pde_optimization_for_3d_gaussian_splatting_toward_high-quality_ren/](https://en.papernotes.org/CVPR2026/3d_reconstruction/plug-and-play_pde_optimization_for_3d_gaussian_splatting_toward_high-quality_ren/)  
 
 ## TL;DR
 The authors theoretically reformulate the optimization process of 3DGS as a partial differential equation (PDE) and introduce a "viscosity term" to suppress sudden changes in the positions of small Gaussians. This PDE is solved numerically on a voxel velocity field using the P2G/G2P transfers from the Material Point Method (MPM). Together with scale/confidence constraints and velocity-guided densification, they propose a plug-and-play optimization framework named PDEO. Integrating PDEO into various 3DGS-based pipelines simultaneously improves rendering and surface reconstruction quality while significantly reducing GPU memory footprint.

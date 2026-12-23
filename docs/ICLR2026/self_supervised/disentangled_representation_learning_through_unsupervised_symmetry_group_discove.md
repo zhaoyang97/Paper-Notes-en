@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d427a6d94f624ca7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangled representation learning through unsupervised symmetry group discovery
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I6xjMoLY3j](https://openreview.net/forum?id=I6xjMoLY3j)  
 **Code**: TBD  
 **Area**: Self-supervised / Representation Learning  
-**Keywords**: Disentangled Representation, Symmetry Groups, LSBD, Group Decomposition Discovery, Embodied Agents
+**Keywords**: Disentangled Representation, Symmetry Groups, LSBD, Group Decomposition Discovery, Embodied Agents  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/](https://en.papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/)  
 
 ## TL;DR
 This paper enables an embodied agent to automatically discover the underlying symmetry group decomposition of its action space through unsupervised interaction with the environment. It then learns "Linear Symmetry-Based Disentanglement" (LSBD) based on this discovered structure, overcoming the limitation of prior methods requiring manual pre-specification of group structures. The method outperforms existing LSBD approaches across three different group-structured environments.

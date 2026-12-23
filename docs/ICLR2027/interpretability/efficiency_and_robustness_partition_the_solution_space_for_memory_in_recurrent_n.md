@@ -15,13 +15,17 @@ content_hash: d161fc0a269dece1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficiency and robustness partition the solution space for memory in recurrent networks
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04697](https://arxiv.org/abs/2610.04697)  
 **OpenReview**: [https://openreview.net/forum?id=M9cjZO1K9C](https://openreview.net/forum?id=M9cjZO1K9C)  
 **Area**: Interpretability  
-**Keywords**: Recurrent Neural Networks, Working Memory, Activity Efficiency, Noise Robustness, Nonnormal Amplification, Misaligned Coding
+**Keywords**: Recurrent Neural Networks, Working Memory, Activity Efficiency, Noise Robustness, Nonnormal Amplification, Misaligned Coding  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/](https://en.papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/)  
 
 ## TL;DR
 This paper characterizes how weight efficiency, activity efficiency, and process-noise robustness partition the solution space of memory in recurrent neural networks (RNNs): weight efficiency favors low-rank persistent attractors, activity efficiency drives high-rank nonnormal transient amplification that dissociates high-variance modes from causally influential modes, and an uncertainty-like bound $E_x E_q \ge \tau^2$ forces activity efficiency and noise robustness into opposition—yet their intermediate combination recapitulates misaligned coding in premotor cortex (ALM).

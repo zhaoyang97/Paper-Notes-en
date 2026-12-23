@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57072281c38bb303
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic-dLLM: Dynamic Cache-Budget and Adaptive Parallel Decoding for Training-Free Acceleration of Diffusion LLM
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SdnkB5pGbq](https://openreview.net/forum?id=SdnkB5pGbq)  
 **Code**: https://github.com/TianyiWu233/DYNAMIC-DLLM  
 **Area**: LLM Efficiency / Diffusion Language Models / Inference Acceleration  
-**Keywords**: Diffusion LLM, Training-free Acceleration, Dynamic Cache, Parallel Decoding, Adaptive Threshold
+**Keywords**: Diffusion LLM, Training-free Acceleration, Dynamic Cache, Parallel Decoding, Adaptive Threshold  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/)  
 
 ## TL;DR
 Dynamic-dLLM is a training-free inference acceleration framework for Diffusion LLMs. Addressing the "dynamic" variations of tokens across different layers and decoding steps, it employs Dynamic Cache Update (DCU) to adaptively allocate cache update budgets per layer and Adaptive Parallel Decoding (APD) to dynamically calibrate decoding thresholds per token. It achieves an average speedup of over 3× (up to 4.48×) on models like LLaDA and Dream with negligible accuracy loss.

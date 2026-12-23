@@ -14,13 +14,17 @@ content_hash: 93a241e4a2fc7dc1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not Every Correction Helps: Gain-Guided Continual Test-Time Adaptation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36655](https://arxiv.org/abs/2609.36655)  
 **OpenReview**: [https://openreview.net/forum?id=JzjNi4rkcX](https://openreview.net/forum?id=JzjNi4rkcX)  
 **Area**: Others  
-**Keywords**: Continual Test-Time Adaptation, Backpropagation-Free Adaptation, Posterior-Predictive Gain, Calibration Stability, Online Statistical Estimation
+**Keywords**: Continual Test-Time Adaptation, Backpropagation-Free Adaptation, Posterior-Predictive Gain, Calibration Stability, Online Statistical Estimation  
+**Web**: [https://en.papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/](https://en.papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/)  
 
 ## TL;DR
 This paper introduces GAIN (Gain-Aware INtervention), a backpropagation-free continual test-time adaptation framework guided by the principle "history proposes, gain decides," which evaluates source-relative correction gain via an uncertainty-aware posterior-predictive evaluator and solves a concave 1D path objective for sample-wise intervention, achieving 61.9% accuracy and 6.0% ECE on ImageNet-C at 15.9× the speed of CoTTA.

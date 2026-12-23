@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c565ef5248a4c96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Buffer Layers for Test-Time Adaptation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21271](https://arxiv.org/abs/2510.21271)  
 **Code**: [hyeongyu-kim/Buffer_TTA](https://github.com/hyeongyu-kim/Buffer_TTA)  
 **Area**: Test-Time Adaptation / Domain Adaptation
-**Keywords**: Test-Time Adaptation, Buffer Layers, Batch Normalization, Domain Shift, Catastrophic Forgetting
+**Keywords**: Test-Time Adaptation, Buffer Layers, Batch Normalization, Domain Shift, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation/](https://en.papernotes.org/NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation/)  
 
 ## TL;DR
 

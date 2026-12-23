@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 409622fd700e83c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Influence-Guided Symbolic Regression: Scientific Discovery via LLM-Driven Equation Search with Granular Feedback
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29184](https://arxiv.org/abs/2605.29184)  
 **Code**: https://github.com/DrShushen/IGSR (Available)  
 **Area**: Computational Biology  
-**Keywords**: Symbolic Regression, Influence Score, LLM Equation Discovery, MCTS, Interpretable Modeling
+**Keywords**: Symbolic Regression, Influence Score, LLM Equation Discovery, MCTS, Interpretable Modeling  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/](https://en.papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/)  
 
 ## TL;DR
 IGSR decomposes symbolic regression into a two-step "LLM proposes basis functions $\psi_j$ + pruning via granular influence scores $\Delta_j$" cycle. This cycle is embedded into Monte Carlo Tree Search (MCTS) to explore the combinatorial space. It achieves state-of-the-art MSE and symbolic recall across six biomedical benchmarks and LLM-SRBench, while discovering a novel relationship between DNA methylation and RNA Pol II pausing validated via wet-lab experiments.

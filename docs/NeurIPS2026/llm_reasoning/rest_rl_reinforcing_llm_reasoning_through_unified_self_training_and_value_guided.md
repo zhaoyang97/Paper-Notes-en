@@ -13,13 +13,17 @@ tags:
   - "code reasoning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReST-RL: Reinforcing LLM Reasoning through Unified Self-Training and Value-Guided Search
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2508.19576](https://arxiv.org/abs/2508.19576)  
 **Code**: [https://github.com/THUDM/ReST-RL](https://github.com/THUDM/ReST-RL)  
 **Area**: LLM Reasoning  
-**Keywords**: reinforced self-training, GRPO, process value model, Monte-Carlo tree search, code reasoning
+**Keywords**: reinforced self-training, GRPO, process value model, Monte-Carlo tree search, code reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/)  
 
 ## TL;DR
 ReST-RL introduces a unified policy–value reinforced self-training framework that reconnects policy optimization and value-guided search, reshaping trajectory distributions via state-localized restarts in ReST-GRPO and performing test-time tree search using a line-level value model trained on self-collected MCTS targets.

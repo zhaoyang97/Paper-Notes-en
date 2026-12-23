@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04fdaf40a0aa1ad8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Multi-modal Transformers in Federated Learning
 
 **Conference**: ECCV2024  
 **arXiv**: [2404.12467](https://arxiv.org/abs/2404.12467)  
 **Code**: [imguangyu/FedCola](https://github.com/imguangyu/FedCola)  
 **Area**: Safety  
-**Keywords**: federated learning, Multi-modal Learning, Transformer, Vision-Language, Mixture of Experts
+**Keywords**: federated learning, Multi-modal Learning, Transformer, Vision-Language, Mixture of Experts  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/](https://en.papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/)  
 
 ## TL;DR
 

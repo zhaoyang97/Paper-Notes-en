@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 954d967b8cf6ee99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Temporal Logic Consistency in Video-Language Models through Cross-Modal Attention Discriminability
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.08138](https://arxiv.org/abs/2510.08138)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Temporal Logic Consistency, Video-Language Models, Attention Interpretability, Cross-Modal Attention, Video Temporal Grounding
+**Keywords**: Temporal Logic Consistency, Video-Language Models, Attention Interpretability, Cross-Modal Attention, Video Temporal Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/](https://en.papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/)  
 
 ## TL;DR
 This paper analyzes the root cause of temporal logic inconsistency in Video-LLMs from an interpretability perspective—specifically the inability of cross-modal attention heads to effectively distinguish video tokens at different timestamps—and proposes TCAS (Temporally Conditioned Attention Sharpening) to significantly improve temporal logic consistency and general temporal grounding performance by optimizing attention distribution.

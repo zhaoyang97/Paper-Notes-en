@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c66b4cef27084b18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/dexterous_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/dexterous_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dexterous World Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c66b4cef27084b18
 **Code**: https://snuvclab.github.io/dwm/ (Project Page)  
 **Area**: Robotics/Embodied AI  
 **Keywords**: World Models, Dexterous Manipulation, Video Diffusion, First-person, Residual Dynamics  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/dexterous_world_models/](https://en.papernotes.org/CVPR2026/robotics/dexterous_world_models/)  
 
 ## TL;DR
 Given a static 3D scene and a sequence of first-person dexterous hand movements, DWM utilizes a scene-action conditioned video diffusion model to generate only the residual visual changes (grasping, opening doors, moving objects) caused by hand manipulation. While maintaining camera motion and unaffected regions unchanged, it enables static digital twins to "move" for the first time and serves as a visual world model for evaluating candidate actions.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 735e60d30171f41a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAPO: End-to-end Slide-Enhanced Speech Recognition with Omni-modal Large Language Models
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 735e60d30171f41a
 **Code**: https://github.com/isruihu/SlideASR-Bench  
 **Area**: Reinforcement Learning  
 **Keywords**: Omni-modal Large Language Models, Slide-enhanced Speech Recognition, Reinforcement Learning, Visual Anchoring, Contextual ASR  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/](https://en.papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/)  
 
 ## TL;DR
 This paper discovers that end-to-end Omni-modal Large Language Models (OLLMs) tend to miscopy slide text as speech content when performing SlideASR. It proposes VAPO, which utilizes a "Look-then-Listen" structured reasoning chain and multi-objective reinforcement learning to transform slide text into semantic anchors for speech recognition rather than sources of interference.

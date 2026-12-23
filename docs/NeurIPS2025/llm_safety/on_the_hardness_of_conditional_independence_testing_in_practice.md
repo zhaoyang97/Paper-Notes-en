@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 09dc11220ec49594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_hardness_of_conditional_independence_testing_in_practice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_hardness_of_conditional_independence_testing_in_practice/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Hardness of Conditional Independence Testing In Practice
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: 09dc11220ec49594
 **Authors**: Zheng He (UBC), Roman Pogodin (McGill/Mila), Yazhe Li (Microsoft AI), Namrata Deka (CMU), Arthur Gretton (UCL Gatsby), Danica J. Sutherland (UBC/Amii)
 **Code**: Not released  
 **Area**: Safety  
-**Keywords**: conditional independence testing, kernel methods, KCI, GCM, Type-I error, conditional mean embedding, causal discovery
+**Keywords**: conditional independence testing, kernel methods, KCI, GCM, Type-I error, conditional mean embedding, causal discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_hardness_of_conditional_independence_testing_in_practice/](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_hardness_of_conditional_independence_testing_in_practice/)  
 
 ## TL;DR
 

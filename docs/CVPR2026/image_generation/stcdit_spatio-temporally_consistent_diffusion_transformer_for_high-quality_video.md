@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 446fd1d484b5bc8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/stcdit_spatio-temporally_consistent_diffusion_transformer_for_high-quality_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/stcdit_spatio-temporally_consistent_diffusion_transformer_for_high-quality_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # STCDiT: Spatio-Temporally Consistent Diffusion Transformer for High-Quality Video Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_STCDiT_Spatio-Temporally_Consistent_Diffusion_Transformer_for_High-Quality_Video_Super_Resolution_CVPR_2026_paper.html)  
-**Code**: https://jychen9811.github.io/STCDiT_page (Project Page)
+**Code**: https://jychen9811.github.io/STCDiT_page (Project Page)  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/stcdit_spatio-temporally_consistent_diffusion_transformer_for_high-quality_video/](https://en.papernotes.org/CVPR2026/image_generation/stcdit_spatio-temporally_consistent_diffusion_transformer_for_high-quality_video/)  
 
 **Area**: Image/Video Restoration (Video Super-Resolution)  
 **Keywords**: Video Super-Resolution, Video Diffusion Models, Motion-Aware VAE, Anchor-Frame Guidance, Parameter-Efficient Fine-Tuning

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 3504ee6c03fdd135
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/keep_it_frozen_domain-routed_conditional_residual_modulation_for_multi-domain_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/keep_it_frozen_domain-routed_conditional_residual_modulation_for_multi-domain_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Keep It Frozen: Domain-Routed Conditional Residual Modulation for Multi-Domain Vision Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Khan_Keep_It_Frozen_Domain-Routed_Conditional_Residual_Modulation_for_Multi-Domain_Vision_CVPR_2026_paper.html)  
 **Area**: Multi-domain Vision Transformer / Parameter-Efficient Fine-Tuning  
-**Keywords**: Frozen Backbone, Domain Routing, Residual Modulation, Hypernetwork, Bi-level Optimization
+**Keywords**: Frozen Backbone, Domain Routing, Residual Modulation, Hypernetwork, Bi-level Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/keep_it_frozen_domain-routed_conditional_residual_modulation_for_multi-domain_vi/](https://en.papernotes.org/CVPR2026/medical_imaging/keep_it_frozen_domain-routed_conditional_residual_modulation_for_multi-domain_vi/)  
 
 ## TL;DR
 A set of lightweight Residual Modulation Modules (RMB) is attached to a completely frozen ViT backbone. A Domain Router (DR) estimates the soft probability of a sample belonging to "medical/natural" domains in real-time. Subsequently, a Parameter Synthesis Network (PSN) generates low-rank correction parameters on-the-fly based on these probabilities to be injected into Q/V projections and attention biases. Combined with MAML-style bi-level optimization, this enables a single model to adapt to both medical (Ultrasound/CT/MRI) and natural images simultaneously without mutual performance degradation, using only approximately 3.5% trainable parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 238c8194cb7c7d56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Flexible Models of Genetic Variant Effects from Functional Annotations using Accelerated Linear Algebra
 
 **Conference**: ICML2025  
 **arXiv**: [2506.19598](https://arxiv.org/abs/2506.19598)  
 **Code**: [https://github.com/AlanNawzadAmin/DeepWAS](https://github.com/AlanNawzadAmin/DeepWAS)  
 **Area**: Medical Imaging / Computational Genomics  
-**Keywords**: GWAS, Deep Learning, Accelerated Linear Algebra, Genetic Variant Effect Prediction, Functional Annotation
+**Keywords**: GWAS, Deep Learning, Accelerated Linear Algebra, Genetic Variant Effect Prediction, Functional Annotation  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/](https://en.papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/)  
 
 ## TL;DR
 

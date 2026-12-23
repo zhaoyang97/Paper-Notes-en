@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 180dd23f938adaf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenFly: A Comprehensive Platform for Aerial Vision-Language Navigation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.18041](https://arxiv.org/abs/2502.18041)  
 **Code**: Yes (Open Source)  
 **Area**: Robotics  
-**Keywords**: Aerial VLN, UAV Navigation, Multi-Engine Rendering, Automatic Data Generation, Keyframe-Aware, 3D Gaussian Splatting
+**Keywords**: Aerial VLN, UAV Navigation, Multi-Engine Rendering, Automatic Data Generation, Keyframe-Aware, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/](https://en.papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/)  
 
 ## TL;DR
 

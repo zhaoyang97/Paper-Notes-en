@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0317d435b7470f69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Denoising Functional Maps: Diffusion Models for Shape Correspondence
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01845](https://arxiv.org/abs/2503.01845)  
 **Code**: [https://github.com/alekseizhuravlev/denoising-functional-maps/](https://github.com/alekseizhuravlev/denoising-functional-maps/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Functional maps, denoising diffusion models, shape correspondence, Laplace eigenvector sign ambiguity, template matching
+**Keywords**: Functional maps, denoising diffusion models, shape correspondence, Laplace eigenvector sign ambiguity, template matching  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/](https://en.papernotes.org/CVPR2025/localization_slam/denoising_functional_maps_diffusion_models_for_shape_correspondence/)  
 
 ## TL;DR
 This paper proposes DenoisFM, the first method to apply denoising diffusion models to directly predict functional maps between shapes. It reduces learning complexity through template matching and introduces an unsupervised approach to resolve the sign ambiguity of Laplace eigenvectors, achieving competitive performance on human and animal shape matching.

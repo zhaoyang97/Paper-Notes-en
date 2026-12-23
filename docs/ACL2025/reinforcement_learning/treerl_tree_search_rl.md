@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 63c38b42c2021e68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # TreeRL: LLM Reinforcement Learning with On-Policy Tree Search
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.11902](https://arxiv.org/abs/2506.11902)  
 **Code**: [https://github.com/THUDM/TreeRL](https://github.com/THUDM/TreeRL)  
 **Area**: Reinforcement Learning  
-**Keywords**: Tree Search, Reinforcement Learning, Process Supervision, Entropy-Guided Branching, LLM Reasoning
+**Keywords**: Tree Search, Reinforcement Learning, Process Supervision, Entropy-Guided Branching, LLM Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/](https://en.papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/)  
 
 ## TL;DR
 TreeRL is proposed to directly integrate Entropy-Guided Parallel Tree search (EPTree) into on-policy reinforcement learning training for LLMs. By branching at tokens with high uncertainty, it expands the diversity of reasoning paths and utilizes global and local advantages derived from the tree structure as process supervision signals, surpassing traditional multi-chain sampling RL on mathematics and code reasoning tasks.

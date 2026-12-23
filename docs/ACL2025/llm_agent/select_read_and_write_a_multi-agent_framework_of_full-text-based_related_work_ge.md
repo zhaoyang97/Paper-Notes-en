@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74f0fae36d15f514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Select, Read, and Write: A Multi-Agent Framework of Full-Text-based Related Work Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19647](https://arxiv.org/abs/2505.19647)  
 **Code**: [https://github.com/1190200817/Full_Text_RWG](https://github.com/1190200817/Full_Text_RWG)  
 **Area**: LLM Agent / Academic Writing  
-**Keywords**: Related Work Generation, Multi-Agent Framework, Full-Text Reading, Graph-Aware Selection, Working Memory
+**Keywords**: Related Work Generation, Multi-Agent Framework, Full-Text Reading, Graph-Aware Selection, Working Memory  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/](https://en.papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/)  
 
 ## TL;DR
 A collaborative three-agent framework, Select-Read-Write, is proposed. By employing graph-aware reading order decision-making and a shared working memory mechanism, it achieves automatic Related Work generation based on the full text of papers (rather than just abstracts). Consistent improvements are demonstrated across three base models (Llama3-8B, Claude-3-Haiku, and GPT-4o), with the Citation Graph strategy achieving the best performance.

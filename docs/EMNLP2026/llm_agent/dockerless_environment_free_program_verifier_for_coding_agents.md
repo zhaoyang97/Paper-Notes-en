@@ -14,12 +14,16 @@ date: 2026-11-09
 content_hash: b5fdb795374fbe05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dockerless: Environment-Free Program Verifier for Coding Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.640/)  
 **Area**: LLM Agent  
 **Keywords**: Coding Agents, Environment-Free Verifier, Post-Training RL, Codebase Exploration, Program Correctness Judgment  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents/](https://en.papernotes.org/EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents/)  
 
 ## TL;DR
 Dockerless eliminates heavy per-repository Docker containers and test runners by generating targeted verification questions and deploying parallel read-only sub-agents to gather codebase evidence, matching execution-based SFT filtering and RL rewards on SWE-bench without executing tests.

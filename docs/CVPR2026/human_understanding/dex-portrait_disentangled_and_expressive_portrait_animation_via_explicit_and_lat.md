@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf8eb3869d48db24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeX-Portrait: Disentangled and Expressive Portrait Animation via Explicit and Latent Motion Representations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_DeX-Portrait_Disentangled_and_Expressive_Portrait_Animation_via_Explicit_and_Latent_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://syx132.github.io/DeX-Portrait/) (Code status to be confirmed)  
 **Area**: Human-centric Understanding / Portrait Animation  
-**Keywords**: Portrait Animation, Pose-Expression Disentanglement, Diffusion Models, Explicit Motion Representation, Classifier-Free Guidance
+**Keywords**: Portrait Animation, Pose-Expression Disentanglement, Diffusion Models, Explicit Motion Representation, Classifier-Free Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/](https://en.papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/)  
 
 ## TL;DR
 By employing a hybrid motion representation—explicit global transformation for head pose and implicit latent code for facial expressions—alongside dual-branch pose injection and progressive blended CFG, this work achieves **high-fidelity disentangled control** of pose and expression in one-shot portrait animation for the first time, supporting fine-grained editing of pose or expression independently.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d91784b347a2f61d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blue Teaming Function-Calling Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.09292](https://arxiv.org/abs/2601.09292)  
 **Code**: None  
 **Area**: LLM/NLP
-**Keywords**: function-calling, prompt injection attack, tool poisoning, blue teaming defense, open-source LLM
+**Keywords**: function-calling, prompt injection attack, tool poisoning, blue teaming defense, open-source LLM  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/](https://en.papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/)  
 
 ## TL;DR
 

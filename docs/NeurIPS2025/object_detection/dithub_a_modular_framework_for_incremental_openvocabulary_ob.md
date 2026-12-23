@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9afe3264a371c2b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/dithub_a_modular_framework_for_incremental_openvocabulary_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/dithub_a_modular_framework_for_incremental_openvocabulary_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # DitHub: A Modular Framework for Incremental Open-Vocabulary Object Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.09271](https://arxiv.org/abs/2503.09271)  
 **Code**: [https://aimagelab.github.io/DitHub/](https://aimagelab.github.io/DitHub/)  
 **Area**: Object Detection
-**Keywords**: open-vocabulary detection, incremental learning, modular deep learning, LoRA, model merging, version control
+**Keywords**: open-vocabulary detection, incremental learning, modular deep learning, LoRA, model merging, version control  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/dithub_a_modular_framework_for_incremental_openvocabulary_ob/](https://en.papernotes.org/NeurIPS2025/object_detection/dithub_a_modular_framework_for_incremental_openvocabulary_ob/)  
 
 ## TL;DR
 

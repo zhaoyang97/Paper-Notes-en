@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 834cca3f0cc4b86a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/) for clean math rendering, diagrams, and cross-venue search.
+
 # SlideAgent: Hierarchical Agentic Framework for Multi-Page Visual Document Understanding
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.26615](https://arxiv.org/abs/2510.26615)  
 **Code**: [SlideAgent](https://SlideAgent.github.io/)  
 **Area**: Information Retrieval / Document Understanding  
-**Keywords**: Multi-page document understanding, hierarchical agents, visual document QA, slide understanding, element-level reasoning
+**Keywords**: Multi-page document understanding, hierarchical agents, visual document QA, slide understanding, element-level reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/](https://en.papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/)  
 
 ## TL;DR
 

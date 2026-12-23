@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 659dda4f9ff35b6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/putnam-axiom_a_functional_and_static_benchmark_for_measuring_higher_level_mathem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/putnam-axiom_a_functional_and_static_benchmark_for_measuring_higher_level_mathem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Putnam-AXIOM: A Functional & Static Benchmark for Measuring Higher Level Mathematical Reasoning in LLMs
 
 **Conference**: ICML2025  
 **arXiv**: [2508.08292](https://arxiv.org/abs/2508.08292)  
 **Code**: [brando90/putnam-axiom](https://github.com/brando90/putnam-axiom)  
 **Area**: LLM Evaluation / Mathematical Reasoning  
-**Keywords**: Mathematical Reasoning Benchmark, Data Contamination, Functional Variants, Teacher-Forced Accuracy, Putnam Competition
+**Keywords**: Mathematical Reasoning Benchmark, Data Contamination, Functional Variants, Teacher-Forced Accuracy, Putnam Competition  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/putnam-axiom_a_functional_and_static_benchmark_for_measuring_higher_level_mathem/](https://en.papernotes.org/ICML2025/llm_reasoning/putnam-axiom_a_functional_and_static_benchmark_for_measuring_higher_level_mathem/)  
 
 ## TL;DR
 

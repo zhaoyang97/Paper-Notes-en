@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: decbc9a3db341127
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/multi-layer_visual_feature_fusion_in_multimodal_llms_methods_analysis_and_best_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/multi-layer_visual_feature_fusion_in_multimodal_llms_methods_analysis_and_best_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Layer Visual Feature Fusion in Multimodal LLMs: Methods, Analysis, and Best Practices
+
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/multi-layer_visual_feature_fusion_in_multimodal_llms_methods_analysis_and_best_p/](https://en.papernotes.org/CVPR2025/multimodal_vlm/multi-layer_visual_feature_fusion_in_multimodal_llms_methods_analysis_and_best_p/)  
 
 | Information | Content |
 |------|------|

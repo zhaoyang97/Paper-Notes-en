@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: da31b95680cc1bf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/plug-and-play_clarifier_a_zero-shot_multimodal_framework_for_egocentric_intent_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/plug-and-play_clarifier_a_zero-shot_multimodal_framework_for_egocentric_intent_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Clarifier: A Zero-Shot Multimodal Framework for Egocentric Intent Disambiguation
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: da31b95680cc1bf5
 - **Code**: [GitHub](https://github.com/YoungSeng/plug-and-play-clarifier)
 - **Authors**: Sicheng Yang, Yukai Huang, Weitong Cai, Shitong Sun, You He, Jiankang Deng, Hang Zhang, Jifei Song, Zhensong Zhang
 - **Area**: Multimodal VLM
+- **Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/plug-and-play_clarifier_a_zero-shot_multimodal_framework_for_egocentric_intent_d/](https://en.papernotes.org/AAAI2026/multimodal_vlm/plug-and-play_clarifier_a_zero-shot_multimodal_framework_for_egocentric_intent_d/)
 
 ## TL;DR
 

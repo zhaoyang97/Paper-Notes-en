@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4bc0c92bb754380
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni4D: Unifying Visual Foundation Models for 4D Modeling from a Single Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21761](https://arxiv.org/abs/2503.21761)  
 **Code**: [https://davidyao99.github.io/uni4d](https://davidyao99.github.io/uni4d)  
 **Area**: 4D Scene Understanding / 3D Vision  
-**Keywords**: 4D Modeling, Visual Foundation Models, Dynamic Scene Reconstruction, Camera Pose Estimation, Structure-from-Motion
+**Keywords**: 4D Modeling, Visual Foundation Models, Dynamic Scene Reconstruction, Camera Pose Estimation, Structure-from-Motion  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/](https://en.papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/)  
 
 ## TL;DR
 

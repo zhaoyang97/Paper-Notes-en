@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 500b3f20d57d4ca0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniGenDet: A Unified Generative-Discriminative Framework for Co-evolutionary Generation and Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.21904](https://arxiv.org/abs/2604.21904)  
 **Code**: https://github.com/Zhangyr2022/UniGenDet (Available)  
 **Area**: Image Generation / Generated Image Detection / Unified Multimodal  
-**Keywords**: Generation-Detection Co-evolution, Unified Framework, Symbiotic Self-Attention, Detector-Guided Alignment, AIGI Detection
+**Keywords**: Generation-Detection Co-evolution, Unified Framework, Symbiotic Self-Attention, Detector-Guided Alignment, AIGI Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/](https://en.papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/)  
 
 ## TL;DR
 UniGenDet integrates "faking" (image generation) and "fake-detecting" (AI-generated image detection) into a single unified multi-modal model for two-stage joint training. By employing Symbiotic Multimodal Self-Attention to inject the generator's understanding of image distributions into the detector, and using a frozen detector as an "authenticity teacher" to reversely align generator features, the framework facilitates mutual advancement in a closed loop. Consequently, detection accuracy (98.0% Acc on FakeClue) and generation fidelity (FID 22.9 $\rightarrow$ 17.5) are simultaneously improved.

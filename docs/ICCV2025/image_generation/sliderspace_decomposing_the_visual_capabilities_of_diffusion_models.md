@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7f511ebbe2ebff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/sliderspace_decomposing_the_visual_capabilities_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/sliderspace_decomposing_the_visual_capabilities_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SliderSpace: Decomposing the Visual Capabilities of Diffusion Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.01639](https://arxiv.org/abs/2502.01639)  
 **Code**: [https://github.com/rohitgandikota/sliderspace](https://github.com/rohitgandikota/sliderspace)  
 **Area**: Diffusion Models
-**Keywords**: Controllable generation with diffusion models, semantic decomposition, LoRA adapters, latent space exploration, unsupervised discovery
+**Keywords**: Controllable generation with diffusion models, semantic decomposition, LoRA adapters, latent space exploration, unsupervised discovery  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/sliderspace_decomposing_the_visual_capabilities_of_diffusion_models/](https://en.papernotes.org/ICCV2025/image_generation/sliderspace_decomposing_the_visual_capabilities_of_diffusion_models/)  
 
 ## TL;DR
 

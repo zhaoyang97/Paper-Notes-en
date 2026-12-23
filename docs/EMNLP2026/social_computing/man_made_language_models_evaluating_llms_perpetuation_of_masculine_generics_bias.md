@@ -16,13 +16,17 @@ date: 2026-11-09
 content_hash: be35d8595520a11b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/social_computing/man_made_language_models_evaluating_llms_perpetuation_of_masculine_generics_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/social_computing/man_made_language_models_evaluating_llms_perpetuation_of_masculine_generics_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # Man-Made Language Models: Evaluating LLMs' Perpetuation of Masculine Generics Bias
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.111/)  
 **Code**: [https://github.com/spidersouris/llm_masc_gen](https://github.com/spidersouris/llm_masc_gen)  
 **Area**: Social Computing  
-**Keywords**: Masculine Generics, Language Model Bias, Gender-Fair Language, Pareto Frontier, Human Noun Classifier
+**Keywords**: Masculine Generics, Language Model Bias, Gender-Fair Language, Pareto Frontier, Human Noun Classifier  
+**Web**: [https://en.papernotes.org/EMNLP2026/social_computing/man_made_language_models_evaluating_llms_perpetuation_of_masculine_generics_bias/](https://en.papernotes.org/EMNLP2026/social_computing/man_made_language_models_evaluating_llms_perpetuation_of_masculine_generics_bias/)  
 
 ## TL;DR
 The paper constructs a 16k+ French human noun database using an HScorer three-classifier consensus system and conducts the first comprehensive benchmark evaluating masculine generics bias across 6 proprietary and local LLMs on unconstrained generic instructions, revealing via 3D Pareto analysis that LLMs exhibit 27.57% to 78.55% masculine generic bias and rarely use gender-fair language spontaneously.

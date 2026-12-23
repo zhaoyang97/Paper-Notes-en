@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1197feeb83127f38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiViBench: An Omnimodal Benchmark for Interactive Livestream Video Understanding
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.15016](https://arxiv.org/abs/2601.15016)  
 **Code**: [github](https://github.com/Wang-Xiaodong1899/LiViBench)  
 **Area**: Video Understanding  
-**Keywords**: livestream video understanding, multimodal benchmark, real-time comments, instruction tuning, omnimodal model
+**Keywords**: livestream video understanding, multimodal benchmark, real-time comments, instruction tuning, omnimodal model  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/](https://en.papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/)  
 
 ## TL;DR
 

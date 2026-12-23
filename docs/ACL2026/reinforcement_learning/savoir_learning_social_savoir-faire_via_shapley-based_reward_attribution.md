@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af475af7385c0bbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/savoir_learning_social_savoir-faire_via_shapley-based_reward_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/savoir_learning_social_savoir-faire_via_shapley-based_reward_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Savoir: Learning Social Savoir-Faire via Shapley-based Reward Attribution
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18982](https://arxiv.org/abs/2604.18982)  
 **Code**: None  
 **Area**: Social Intelligence / Reinforcement Learning  
-**Keywords**: Social Intelligence, Shapley Values, Credit Assignment, Cooperative Game Theory, Expected Utility
+**Keywords**: Social Intelligence, Shapley Values, Credit Assignment, Cooperative Game Theory, Expected Utility  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/savoir_learning_social_savoir-faire_via_shapley-based_reward_attribution/](https://en.papernotes.org/ACL2026/reinforcement_learning/savoir_learning_social_savoir-faire_via_shapley-based_reward_attribution/)  
 
 ## TL;DR
 

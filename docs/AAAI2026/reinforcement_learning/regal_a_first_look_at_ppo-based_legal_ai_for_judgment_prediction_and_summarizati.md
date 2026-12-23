@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc70661d740706c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/regal_a_first_look_at_ppo-based_legal_ai_for_judgment_prediction_and_summarizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/regal_a_first_look_at_ppo-based_legal_ai_for_judgment_prediction_and_summarizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReGal: A First Look at PPO-based Legal AI for Judgment Prediction and Summarization in India
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.18014](https://arxiv.org/abs/2512.18014)  
 **Code**: [github.com/ShubhamKumarNigam/ReGal](https://github.com/ShubhamKumarNigam/ReGal)  
 **Area**: Reinforcement Learning  
-**Keywords**: Legal AI, PPO, RLAIF, Judgment Prediction, Legal Document Summarization
+**Keywords**: Legal AI, PPO, RLAIF, Judgment Prediction, Legal Document Summarization  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/regal_a_first_look_at_ppo-based_legal_ai_for_judgment_prediction_and_summarizati/](https://en.papernotes.org/AAAI2026/reinforcement_learning/regal_a_first_look_at_ppo-based_legal_ai_for_judgment_prediction_and_summarizati/)  
 
 ## TL;DR
 

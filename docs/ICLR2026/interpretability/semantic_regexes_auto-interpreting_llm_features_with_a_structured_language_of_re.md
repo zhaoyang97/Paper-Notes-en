@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 431646d58272765c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Regexes: Auto-Interpreting LLM Features with a Structured Language
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 431646d58272765c
 **Code**: [apple/ml-semantic-regex](https://github.com/apple/ml-semantic-regex)  
 **Area**: LLM NLP / Mechanistic Interpretability  
 **Keywords**: mechanistic_interpretability, automated_interpretability, sparse_autoencoders, structured_language, feature_description  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re/](https://en.papernotes.org/ICLR2026/interpretability/semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re/)  
 
 ## TL;DR
 

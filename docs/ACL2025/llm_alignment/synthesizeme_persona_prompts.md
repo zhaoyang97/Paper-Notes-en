@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 494079628c15a020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/synthesizeme_persona_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/synthesizeme_persona_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynthesizeMe! Inducing Persona-Guided Prompts for Personalized Reward Models in LLMs
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/synthesizeme_persona_prompts/](https://en.papernotes.org/ACL2025/llm_alignment/synthesizeme_persona_prompts/)  
 
 | Info | Content |
 |------|------|

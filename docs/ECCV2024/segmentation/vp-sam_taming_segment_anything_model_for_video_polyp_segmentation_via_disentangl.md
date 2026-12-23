@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52f244102fd5ee18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/vp-sam_taming_segment_anything_model_for_video_polyp_segmentation_via_disentangl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/vp-sam_taming_segment_anything_model_for_video_polyp_segmentation_via_disentangl/) for clean math rendering, diagrams, and cross-venue search.
+
 # VP-SAM: Taming Segment Anything Model for Video Polyp Segmentation via Disentanglement and Spatio-Temporal Side Network
 
 **Conference**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03403.pdf)  
 **Code**: [https://github.com/zhixue-fang/VPSAM](https://github.com/zhixue-fang/VPSAM)  
 **Area**: Segmentation  
-**Keywords**: Video Polyp Segmentation, SAM Adaptation, Semantic Disentanglement, Spatio-Temporal Modeling, Frequency Domain Analysis
+**Keywords**: Video Polyp Segmentation, SAM Adaptation, Semantic Disentanglement, Spatio-Temporal Modeling, Frequency Domain Analysis  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/vp-sam_taming_segment_anything_model_for_video_polyp_segmentation_via_disentangl/](https://en.papernotes.org/ECCV2024/segmentation/vp-sam_taming_segment_anything_model_for_video_polyp_segmentation_via_disentangl/)  
 
 ## TL;DR
 

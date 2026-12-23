@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f6372888efc3bcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # TextOVSR: Text-Guided Real-World Opera Video Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_TextOVSR_Text-Guided_Real-World_Opera_Video_Super-Resolution_CVPR_2026_paper.html)  
 **Code**: https://github.com/ChangHua0/TextOVSR  
 **Area**: Image Restoration / Video Super-Resolution  
-**Keywords**: Real-world video super-resolution, opera video, text guidance, degradation modeling, cross-modal fusion
+**Keywords**: Real-world video super-resolution, opera video, text guidance, degradation modeling, cross-modal fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/](https://en.papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/)  
 
 ## TL;DR
 To address the issues of poor image quality and difficult-to-model real-world degradation in old opera videos, TextOVSR introduces two types of text prompts: "degradation description text" and "content description text" to construct a positive/negative dual-branch network. The negative branch uses degradation text to constrain the solution space, while the positive branch utilizes content text to supplement semantics. Equipped with a degradation-robust cross-modal fusion module (DRF) and a text-semantic-aware discriminator (TED), it achieves state-of-the-art (SOTA) performance on no-reference quality metrics on the self-built OperaLQ real-world degradation benchmark.

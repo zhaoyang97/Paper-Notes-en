@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d81115622baea69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSAQA: Time Series Analysis Question And Answering Benchmark
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.23204](https://arxiv.org/abs/2601.23204)  
 **Code**: https://huggingface.co/datasets/TSAQA/TSAQA-Benchmark (Dataset)  
 **Area**: Time Series / TSQA Benchmark / LLM Evaluation  
-**Keywords**: Time Series QA, Unified Benchmark, Analysis Capability Evaluation, Pushing Problems, Time Series Foundation Models
+**Keywords**: Time Series QA, Unified Benchmark, Analysis Capability Evaluation, Pushing Problems, Time Series Foundation Models  
+**Web**: [https://en.papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/](https://en.papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/)  
 
 ## TL;DR
 TSAQA is a unified time series question answering benchmark: it casts 6 types of temporal analysis tasks (anomaly detection, classification, representation, comparison, data transformation, and temporal relations) into 3 closed-form question types (true/false TF, multiple-choice MC, and the newly proposed puzzling PZ). Across 13 domains with 210k samples, LLMs and time series foundation models are evaluated under a unified zero-shot protocol—results indicate that even the strongest commercial model, Gemini-2.5-Flash, achieves an average accuracy of only 65.08%, leaving significant room for improvement.

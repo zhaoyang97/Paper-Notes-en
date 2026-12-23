@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47db143049c9940a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # IR3DE: A Linear Router for Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.06098](https://arxiv.org/abs/2606.06098)  
 **Code**: https://github.com/gensyn-ai/IR3DE  
 **Area**: LLM Efficiency / Inference Routing / Expert Model Selection  
-**Keywords**: LLM Routing, Ridge Regression, Domain Experts, Token-level Routing, Decentralized Training
+**Keywords**: LLM Routing, Ridge Regression, Domain Experts, Token-level Routing, Decentralized Training  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/](https://en.papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/)  
 
 ## TL;DR
 This paper proposes IR3DE—a linear LLM router constructed using the **closed-form solution of ridge regression**. It routes each prompt to the most suitable domain expert based solely on token embeddings, eliminating the need to train additional language models or centralize datasets. It allows experts to be added or removed dynamically without retraining the router. Despite its linear nature, it achieves 98.4% normalized performance on reasoning tasks, surpassing all baselines.

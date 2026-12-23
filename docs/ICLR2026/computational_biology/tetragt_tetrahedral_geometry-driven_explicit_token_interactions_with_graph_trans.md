@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a71ef1d5ce08f6f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # TetraGT: Tetrahedral Geometry-Driven Explicit Token Interactions with Graph Transformer for Molecular Representation Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3WVihbSW0i](https://openreview.net/forum?id=3WVihbSW0i)  
 **Code**: https://github.com/xkxxfyf/TetraGT  
 **Area**: Computational Biology / Molecular Representation Learning / Graph Transformer  
-**Keywords**: Molecular Geometry, Bond and Dihedral Angles, Tetrahedral Attention, Chirality Discrimination, Conformation Pre-training
+**Keywords**: Molecular Geometry, Bond and Dihedral Angles, Tetrahedral Attention, Chirality Discrimination, Conformation Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/](https://en.papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/)  
 
 ## TL;DR
 TetraGT is the first to feed molecular bond and dihedral angles as explicit tokens into a Graph Transformer. It employs "Spatial Tetrahedral Attention" constrained by tetrahedral geometry to allow direct communication between angle tokens. Combined with a Directed Cycle Angle Loss for chirality discrimination and hierarchical virtual nodes, it achieves SOTA on quantum chemistry benchmarks like PCQM4Mv2 and OC20 IS2RE, while leading in downstream transfer tasks such as QM9, PDBBind, Peptides, and LIT-PCBA.

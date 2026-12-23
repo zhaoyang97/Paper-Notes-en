@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66cdae4451bbfcc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-Talker: Chain Understanding and Rendering for Empathetic Conversational Speech Synthesis
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12597](https://arxiv.org/abs/2505.12597)  
 **Code**: [https://github.com/AI-S2-Lab/Chain-Talker](https://github.com/AI-S2-Lab/Chain-Talker)  
 **Area**: Speech  
-**Keywords**: Conversational Speech Synthesis, Empathetic Speech, Chain Modeling, Emotion Captioning, Semantic Encoding
+**Keywords**: Conversational Speech Synthesis, Empathetic Speech, Chain Modeling, Emotion Captioning, Semantic Encoding  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe/](https://en.papernotes.org/ACL2025/audio_speech/chain-talker_chain_understanding_and_rendering_for_empathetic_conversational_spe/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: adf0063aeb91458e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/permutation_equivariant_neural_networks_for_symmetric_tensors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/permutation_equivariant_neural_networks_for_symmetric_tensors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Permutation Equivariant Neural Networks for Symmetric Tensors
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.11276](https://arxiv.org/abs/2503.11276)  
 **Code**: None  
 **Area**: Equivariant Neural Networks / Representation Theory  
-**Keywords**: permutation equivariance, symmetric tensors, representation theory, data efficiency, neural networks
+**Keywords**: permutation equivariance, symmetric tensors, representation theory, data efficiency, neural networks  
+**Web**: [https://en.papernotes.org/ICML2025/others/permutation_equivariant_neural_networks_for_symmetric_tensors/](https://en.papernotes.org/ICML2025/others/permutation_equivariant_neural_networks_for_symmetric_tensors/)  
 
 ## TL;DR
 This work presents the first study on permutation equivariant neural networks with symmetric tensors as inputs. It provides two complete characterizations of all linear permutation equivariant functions between symmetric power spaces, and experimentally demonstrates that this method significantly outperforms standard MLPs in terms of data efficiency and generalization capability.

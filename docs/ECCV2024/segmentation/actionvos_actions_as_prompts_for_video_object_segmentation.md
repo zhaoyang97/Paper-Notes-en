@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01c36694a6d64cb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActionVOS: Actions as Prompts for Video Object Segmentation
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 01c36694a6d64cb5
 **Code**: [https://github.com/ut-vision/ActionVOS](https://github.com/ut-vision/ActionVOS)  
 **Area**: Video Understanding / Video Object Segmentation  
 **Keywords**: Referring Video Object Segmentation, Action Prompts, Active Object Segmentation, Egocentric Vision, Pseudo-labels  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)  
 
 ## TL;DR
 ActionVOS is proposed—a new setting for Referring Video Object Segmentation that uses human action narratives as additional linguistic prompts. It generates pseudo-labels via a parameter-free action-aware labeling module and designs an action-guided focal loss to suppress false positives, reducing the false segmentation of inactive objects by 35.6% mIoU on VISOR, while improving the segmentation of state-changing objects by 3.0% mIoU on VOST/VSCOS.

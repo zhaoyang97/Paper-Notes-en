@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 63da8cad216ad520
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/r-vlm_region-aware_vision_language_model_for_precise_gui_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/r-vlm_region-aware_vision_language_model_for_precise_gui_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # R-VLM: Region-Aware Vision Language Model for Precise GUI Grounding
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 63da8cad216ad520
 **Code**: Closed source  
 **Area**: Multimodal VLM  
 **Keywords**: GUI grounding, vision-language models, region-aware, IoU loss, two-stage zoom-in, GUI automation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/r-vlm_region-aware_vision_language_model_for_precise_gui_grounding/](https://en.papernotes.org/ACL2025/multimodal_vlm/r-vlm_region-aware_vision_language_model_for_precise_gui_grounding/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e09ee741416508e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieving Semantics from the Deep: an RAG Solution for Gesture Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06786](https://arxiv.org/abs/2412.06786)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Gesture Synthesis, Retrieval-Augmented Generation, Diffusion Models, Semantic Gestures, Language-driven
+**Keywords**: Gesture Synthesis, Retrieval-Augmented Generation, Diffusion Models, Semantic Gestures, Language-driven  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/](https://en.papernotes.org/CVPR2025/information_retrieval/retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/)  
 
 ## TL;DR
 

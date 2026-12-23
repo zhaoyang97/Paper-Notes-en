@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7a5b3952df38b22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/prompt_distill_teacher_student/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/prompt_distill_teacher_student/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt Candidates, then Distill: A Teacher-Student Framework for LLM-driven Data Annotation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03857](https://arxiv.org/abs/2506.03857)  
 **Code**: [Available](https://github.com/MingxuanXia/CanDist)  
 **Area**: Model Distillation / Data Annotation  
-**Keywords**: LLM Data Annotation, Candidate Annotation, Knowledge Distillation, Teacher-Student, Text Classification
+**Keywords**: LLM Data Annotation, Candidate Annotation, Knowledge Distillation, Teacher-Student, Text Classification  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/prompt_distill_teacher_student/](https://en.papernotes.org/ACL2025/model_compression/prompt_distill_teacher_student/)  
 
 ## TL;DR
 

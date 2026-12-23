@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f012935e077b85e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_Reasoning_Palette_Modulating_Reasoning_via_Latent_Contextualization_for_Controllable_Exploration_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: LLM Reasoning  
-**Keywords**: Latent Variable Modulation, Controllable Exploration, Reinforcement Learning, VAE, Prefix Injection
+**Keywords**: Latent Variable Modulation, Controllable Exploration, Reinforcement Learning, VAE, Prefix Injection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/](https://en.papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/)  
 
 ## TL;DR
 This paper utilizes a latent space learned via a VAE to inject a "reasoning palette" into (V)LMs. Each sampled latent variable is decoded into a learnable prefix prepended to the prompt, enabling the model to select a specific reasoning style before generating the first token. This approach upgrades "token-level random sampling" in RL to "strategy-level structured exploration," consistently outperforming standard GRPO/RLOO on multiple mathematical reasoning benchmarks.

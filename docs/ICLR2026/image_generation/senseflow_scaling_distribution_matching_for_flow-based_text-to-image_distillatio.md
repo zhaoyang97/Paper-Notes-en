@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6c8dac216bbfbaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/senseflow_scaling_distribution_matching_for_flow-based_text-to-image_distillatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/senseflow_scaling_distribution_matching_for_flow-based_text-to-image_distillatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # SenseFlow: Scaling Distribution Matching for Flow-based Text-to-Image Distillation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.00523](https://arxiv.org/abs/2506.00523)  
 **Code**: [GitHub](https://github.com/XingtongGe/SenseFlow)  
 **Area**: Image Generation / Diffusion Model Distillation  
-**Keywords**: distribution matching distillation, flow matching, text-to-image, few-step generation, FLUX
+**Keywords**: distribution matching distillation, flow matching, text-to-image, few-step generation, FLUX  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/senseflow_scaling_distribution_matching_for_flow-based_text-to-image_distillatio/](https://en.papernotes.org/ICLR2026/image_generation/senseflow_scaling_distribution_matching_for_flow-based_text-to-image_distillatio/)  
 
 ## TL;DR
 

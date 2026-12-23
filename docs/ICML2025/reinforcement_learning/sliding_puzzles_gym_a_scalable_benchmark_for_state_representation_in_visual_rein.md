@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 89d7edb016f56982
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/sliding_puzzles_gym_a_scalable_benchmark_for_state_representation_in_visual_rein/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/sliding_puzzles_gym_a_scalable_benchmark_for_state_representation_in_visual_rein/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sliding Puzzles Gym: A Scalable Benchmark for State Representation in Visual Reinforcement Learning
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 89d7edb016f56982
 **Code**: [bryanoliveira/sliding-puzzles-gym](https://github.com/bryanoliveira/sliding-puzzles-gym)  
 **Area**: Visual Reinforcement Learning / Representation Learning Benchmark  
 **Keywords**: Visual RL, Benchmark, Representation Learning, Sliding Puzzle, Generalization  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/sliding_puzzles_gym_a_scalable_benchmark_for_state_representation_in_visual_rein/](https://en.papernotes.org/ICML2025/reinforcement_learning/sliding_puzzles_gym_a_scalable_benchmark_for_state_representation_in_visual_rein/)  
 
 ## TL;DR
 

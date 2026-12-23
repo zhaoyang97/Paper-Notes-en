@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cda2651775f2d29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/optimas_optimizing_compound_ai_systems_with_globally_aligned_local_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/optimas_optimizing_compound_ai_systems_with_globally_aligned_local_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimas: Optimizing Compound AI Systems with Globally Aligned Local Rewards
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.03041](https://arxiv.org/abs/2507.03041)  
 **Code**: [https://optimas.stanford.edu/](https://optimas.stanford.edu/)  
 **Area**: LLM NLP / System Optimization  
-**Keywords**: Compound AI systems, Local Reward Functions, Global Alignment, Heterogeneous Parameter Optimization, Convergence Guarantees
+**Keywords**: Compound AI systems, Local Reward Functions, Global Alignment, Heterogeneous Parameter Optimization, Convergence Guarantees  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/optimas_optimizing_compound_ai_systems_with_globally_aligned_local_rewards/](https://en.papernotes.org/ICLR2026/llm_nlp/optimas_optimizing_compound_ai_systems_with_globally_aligned_local_rewards/)  
 
 ## TL;DR
 The Optimas framework is proposed to maintain a Local Reward Function (LRF) aligned with the global reward for each component within a compound AI system. This enables the independent optimization of heterogeneous components (prompts, model parameters, hyperparameters, model selection), achieving an average performance gain of 11.92% across five real-world systems.

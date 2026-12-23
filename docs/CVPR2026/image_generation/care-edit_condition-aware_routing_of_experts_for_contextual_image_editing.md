@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d22541176a39a05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/care-edit_condition-aware_routing_of_experts_for_contextual_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/care-edit_condition-aware_routing_of_experts_for_contextual_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARE-Edit: Condition-Aware Routing of Experts for Contextual Image Editing
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.08589](https://arxiv.org/abs/2603.08589)  
 **Code**: To be released  
 **Area**: Image Generation  
-**Keywords**: Image Editing, Mixture-of-Experts, Condition-Aware Routing, Diffusion Transformer, Multimodal Fusion
+**Keywords**: Image Editing, Mixture-of-Experts, Condition-Aware Routing, Diffusion Transformer, Multimodal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/care-edit_condition-aware_routing_of_experts_for_contextual_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/care-edit_condition-aware_routing_of_experts_for_contextual_image_editing/)  
 
 ## TL;DR
 

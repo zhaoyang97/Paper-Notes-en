@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d692da52057a499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/mind_the_data_gap_evaluating_vision_systems_in_small_data_applications/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/mind_the_data_gap_evaluating_vision_systems_in_small_data_applications/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the (Data) Gap: Evaluating Vision Systems in Small Data Applications
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.06486](https://arxiv.org/abs/2504.06486)  
 **Code**: Unavailable  
 **Area**: Medical Imaging / Computer Vision Evaluation
-**Keywords**: small data evaluation, multimodal large language models, vision encoders, SVM, pretraining strategies
+**Keywords**: small data evaluation, multimodal large language models, vision encoders, SVM, pretraining strategies  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/mind_the_data_gap_evaluating_vision_systems_in_small_data_applications/](https://en.papernotes.org/NeurIPS2025/medical_imaging/mind_the_data_gap_evaluating_vision_systems_in_small_data_applications/)  
 
 ## TL;DR
 

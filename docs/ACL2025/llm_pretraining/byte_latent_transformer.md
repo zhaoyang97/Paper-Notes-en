@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdd0f39501090eaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/byte_latent_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/byte_latent_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Byte Latent Transformer: Patches Scale Better Than Tokens
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.09871](https://arxiv.org/abs/2412.09871)  
 **Code**: [https://github.com/facebookresearch/blt](https://github.com/facebookresearch/blt)  
 **Area**: Others  
-**Keywords**: byte-level LLM, tokenizer-free, dynamic patching, entropy-based segmentation, scaling laws
+**Keywords**: byte-level LLM, tokenizer-free, dynamic patching, entropy-based segmentation, scaling laws  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/byte_latent_transformer/](https://en.papernotes.org/ACL2025/llm_pretraining/byte_latent_transformer/)  
 
 ## TL;DR
 

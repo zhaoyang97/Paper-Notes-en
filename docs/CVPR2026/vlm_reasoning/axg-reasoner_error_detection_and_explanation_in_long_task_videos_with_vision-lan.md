@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b9e5545d32a959d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/axg-reasoner_error_detection_and_explanation_in_long_task_videos_with_vision-lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/axg-reasoner_error_detection_and_explanation_in_long_task_videos_with_vision-lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # AXG-Reasoner: Error Detection and Explanation in Long Task Videos with Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b9e5545d32a959d4
 **Code**: https://github.com/robert80203/AXG-Reasoner  
 **Area**: Multimodal VLM / Video Understanding  
 **Keywords**: Error reasoning, long task videos, vision-language models, temporal action segmentation, sub-action graphs  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/axg-reasoner_error_detection_and_explanation_in_long_task_videos_with_vision-lan/](https://en.papernotes.org/CVPR2026/vlm_reasoning/axg-reasoner_error_detection_and_explanation_in_long_task_videos_with_vision-lan/)  
 
 ## TL;DR
 To address the challenge of "detecting and explaining user operation errors in long task videos," this paper utilizes a frozen VLM combined with an automatically constructed "Action Execution Graph (AXG)" and temporal action segmentation. By decomposing each action segment into fine-grained sub-actions and querying the VLM only on keyframes of these sub-actions, the model focuses on sparse spatial-temporal error clues. It achieves SOTA performance in error explanation and detection on EgoPER and CaptainCook4D, significantly surpassing VLM baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7eaeef9a4410fc8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReVSI: Rebuilding Visual Spatial Intelligence Evaluation for Accurate Assessment of VLM 3D Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.24300](https://arxiv.org/abs/2604.24300)  
 **Code**: Available (Project Page + GitHub + HuggingFace)  
 **Area**: Multimodal VLM / Evaluation Benchmark / Visual Spatial Intelligence  
-**Keywords**: VSI-Bench, Spatial Reasoning, Frame Budget, Dummy Video, Hallucination
+**Keywords**: VSI-Bench, Spatial Reasoning, Frame Budget, Dummy Video, Hallucination  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/](https://en.papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/)  
 
 ## TL;DR
 This paper systematically reveals structural failures in the widely used VSI-Bench due to 3D annotation drift and frame sampling inconsistency. By re-annotating 381 scenes and 5365 objects and designing frame-budget adaptive QA alongside "dummy video" stress tests (removing frames containing target objects), the authors construct ReVSI, a high-fidelity spatial intelligence benchmark. Evaluations show that open-source VLMs suffer performance drops of up to 40% on ReVSI while exhibiting high hallucination rates on dummy videos, exposing a systematic overestimation of current 3D reasoning capabilities in VSI-Bench.

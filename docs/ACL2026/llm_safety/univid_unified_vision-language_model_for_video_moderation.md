@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47e419a377c2e90e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/univid_unified_vision-language_model_for_video_moderation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/univid_unified_vision-language_model_for_video_moderation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVid: A Unified Vision-Language Model for Video Moderation
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.05748](https://arxiv.org/abs/2606.05748)  
 **Code**: N/A (not open-sourced by authors for safety reasons)  
 **Area**: Safety  
-**Keywords**: Video Moderation, Vision-Language Models, Policy Alignment, Content Understanding, Model Compression
+**Keywords**: Video Moderation, Vision-Language Models, Policy Alignment, Content Understanding, Model Compression  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/univid_unified_vision-language_model_for_video_moderation/](https://en.papernotes.org/ACL2026/llm_safety/univid_unified_vision-language_model_for_video_moderation/)  
 
 ## TL;DR
 

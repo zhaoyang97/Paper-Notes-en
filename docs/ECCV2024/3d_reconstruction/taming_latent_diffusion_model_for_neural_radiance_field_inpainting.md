@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebc7ce81d91bf904
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # MALD-NeRF: Taming Latent Diffusion Model for Neural Radiance Field Inpainting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.09995](https://arxiv.org/abs/2404.09995)  
 **Code**: [Project Page](https://hubert0527.github.io/MALD-NeRF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF Inpainting, Latent Diffusion Model, Adversarial Training, 3D Consistency, Object Removal
+**Keywords**: NeRF Inpainting, Latent Diffusion Model, Adversarial Training, 3D Consistency, Object Removal  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/](https://en.papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6a931e90d96a071
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Investigation of Neural ODEs and Symbolic Regression for Dynamical Systems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.20637](https://arxiv.org/abs/2601.20637)  
 **Code**: Available (based on JAX/Diffrax + PySR)  
 **Area**: Scientific Discovery / Dynamical Systems
-**Keywords**: Neural ODE, Symbolic Regression, Dynamical Systems, Extrapolation, Scientific Discovery
+**Keywords**: Neural ODE, Symbolic Regression, Dynamical Systems, Extrapolation, Scientific Discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 7ee52b7a3939e021
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training
 
 **Conference**: NeurIPS 2025 Oral  
@@ -24,7 +27,8 @@ content_hash: 7ee52b7a3939e021
 **Authors**: Tony Bonnaire, Raphaël Urfin, Giulio Biroli, Marc Mézard (LPENS/PSL Paris, Bocconi University)
 **Code**: Not released  
 **Area**: Image Generation
-**Keywords**: Diffusion models, memorization, generalization, implicit regularization, training dynamics, random features, early stopping
+**Keywords**: Diffusion models, memorization, generalization, implicit regularization, training dynamics, random features, early stopping  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/](https://en.papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/)  
 
 ## TL;DR
 

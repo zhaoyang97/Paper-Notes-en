@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e1f9ff8a622d71ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Learn Weight Generation via Local Consistency Diffusion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e1f9ff8a622d71ef
 **Code**: To be confirmed  
 **Area**: Optimization / Meta-learning / Diffusion Models  
 **Keywords**: Weight Generation, Diffusion Models, Meta-learning, Local Consistency, Gradient-free Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/](https://en.papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/)  
 
 ## TL;DR
 Mc-Di combines the bi-level optimization of meta-learning with diffusion-based weight generation and transforms the diffusion process from learning only "globally optimal weights" to "local consistency diffusion." By reconstructing weights segmentally along multiple intermediate points on the optimization trajectory, the model achieves higher accuracy and lower inference latency in tasks requiring frequent weight updates, such as transfer learning, few-shot learning, domain generalization, and language model fine-tuning.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 94966784d2cccb97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automata Learning and Identification of the Support of Language Models
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 94966784d2cccb97
 **Code**: To be confirmed  
 **Area**: Learning Theory / Automata Learning  
 **Keywords**: DFA Learning, Next Symbol Prediction, Support Identification, L* Algorithm, PAC Learning, Language Model Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/](https://en.papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/)  
 
 ## TL;DR
 This paper systematically characterizes the learnability of regular languages under "Next Symbol Prediction (NSP)" supervision. It proves that while NSP labels ensure identifiability, they cannot bypass computational hardness. Furthermore, it proposes the L*_nsp algorithm—leveraging a language model as a "teacher" to efficiently extract a DFA that approximately characterizes its generative support set.

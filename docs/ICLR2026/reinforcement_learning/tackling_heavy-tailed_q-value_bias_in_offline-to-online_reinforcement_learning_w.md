@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48d874ae7785911b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tackling Heavy-Tailed Q-Value Bias in Offline-to-Online Reinforcement Learning with Laplace-Robust Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I7UK5qHNBL](https://openreview.net/forum?id=I7UK5qHNBL)  
 **Code**: https://github.com/USTC-AI4EEE/LAROO  
 **Area**: Reinforcement Learning / Offline-to-Online RL  
-**Keywords**: Offline-to-Online RL, Q-value Bias, Heavy-tailed Distribution, Laplace-Robust Modeling, Ensemble Models
+**Keywords**: Offline-to-Online RL, Q-value Bias, Heavy-tailed Distribution, Laplace-Robust Modeling, Ensemble Models  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/](https://en.papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/)  
 
 ## TL;DR
 This paper reveals for the first time that the Q-value bias during the online fine-tuning stage of Offline-to-Online Reinforcement Learning (O2O RL) follows a **heavy-tailed distribution**. It proposes LAROO: using an adaptive Laplace noise to "absorb" the heavy-tailed nature of the bias into the noise, combined with a robust loss $D_b(x)$ to reduce estimation variance, and a conservative ensemble estimate to pull the bias mean back to zero. LAROO outperforms previous state-of-the-art O2O methods with an average improvement of +54.8% on D4RL.

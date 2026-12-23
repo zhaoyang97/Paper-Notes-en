@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f952e6cc7799bad3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAND-Math: Using LLMs to Generate Novel, Difficult and Useful Mathematics Questions and Answers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.20527](https://arxiv.org/abs/2507.20527)  
 **Code**: [HuggingFace Dataset](https://huggingface.co/datasets/amd/SAND-MATH)  
 **Area**: Audio/Speech (LLM Mathematical Reasoning)
-**Keywords**: Mathematical Reasoning, Synthetic Data, Difficulty Hiking, Data Quality, Post-Training
+**Keywords**: Mathematical Reasoning, Synthetic Data, Difficulty Hiking, Data Quality, Post-Training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/)  
 
 ## TL;DR
 

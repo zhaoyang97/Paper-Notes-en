@@ -15,13 +15,17 @@ content_hash: 5c42fbed26244fac
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARISE: Adapting to Evolving Capability Gaps in Agentic Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35532](https://arxiv.org/abs/2609.35532)  
 **OpenReview**: [https://openreview.net/forum?id=ALHjqZW9ak](https://openreview.net/forum?id=ALHjqZW9ak)  
 **Area**: LLM Agent  
-**Keywords**: Agentic RL, Rubric Evolution, Skill-Guided Exploration, Adaptive Task Sampling, Long-Horizon Tool Use
+**Keywords**: Agentic RL, Rubric Evolution, Skill-Guided Exploration, Adaptive Task Sampling, Long-Horizon Tool Use  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/](https://en.papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces ARISE (Adaptive Rubric-Skill Co-Evolution), an agentic reinforcement learning framework that continuously extracts paired evaluative rubrics and actionable skills from rollout trajectories while adaptively sampling weak task-type-capability pairs, lifting Qwen3.5-27B to 45.6% (+22.2pp) on SkillsBench v1.1 and 50.6% (+9.0pp) on Terminal-Bench v2.1.

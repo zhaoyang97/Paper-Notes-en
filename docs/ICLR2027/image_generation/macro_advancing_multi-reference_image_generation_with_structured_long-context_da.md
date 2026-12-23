@@ -14,13 +14,17 @@ content_hash: 639071d7e90b37b2
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # MACRO: Advancing Multi-Reference Image Generation with Structured Long-Context Data
 
 **Conference**: ICLR 2027  
 **arXiv**: [2603.25319](https://arxiv.org/abs/2603.25319)  
 **OpenReview**: [https://openreview.net/forum?id=7YfXUOMINd](https://openreview.net/forum?id=7YfXUOMINd)  
 **Area**: Image Generation  
-**Keywords**: multi-reference image generation, in-context generation, long-context data, benchmark evaluation, token selection
+**Keywords**: multi-reference image generation, in-context generation, long-context data, benchmark evaluation, token selection  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/](https://en.papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/)  
 
 ## TL;DR
 To address the severe performance degradation of open-source multi-reference image generation models beyond 3-5 input images, this paper introduces MacroData (400K structured samples with up to 10 references across Customization, Illustration, Spatial, and Temporal dimensions) and MacroBench (4,000 samples), raising fine-tuned Bagel from 3.03 to 5.71 on MacroBench and markedly narrowing the gap with closed-source models.

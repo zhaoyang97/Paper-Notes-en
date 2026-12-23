@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2baa44395db6fab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinRAG-12B: A Production-Validated Recipe for Grounded Question Answering in Banking
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.05482](https://arxiv.org/abs/2605.05482)  
 **Code**: Not open source (Stage 1 can be reproduced based on RAG-v1)  
 **Area**: RAG / Finance / Model Compression  
-**Keywords**: Financial QA, citation grounding, calibrated refusal, curriculum learning, W4A16 quantization
+**Keywords**: Financial QA, citation grounding, calibrated refusal, curriculum learning, W4A16 quantization  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/](https://en.papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/)  
 
 ## TL;DR
 The Kasisto team developed FinRAG-12B based on Gemma 3 12B-IT using an efficient 143M-token data recipe (LLM-as-Judge filtering + citation labeling + 22% unanswerable samples + two-stage curriculum). Compressed via W4A16 quantization to 8.4 GB for single-GPU deployment, it outperforms GPT-4.1 in both answer quality (JudgeLM 6.21) and citation quality (73.1). Its refusal rate of 12% balances the unsafe 4.3% of the base model and the 20.2% over-refusal of GPT-4.1. Following deployment across 40+ financial institutions, the query resolution rate increased significantly by +7.1pp ($p<0.001$), with latency and costs reduced by 3–5$\times$ and 20–50$\times$ respectively compared to GPT-4.1.

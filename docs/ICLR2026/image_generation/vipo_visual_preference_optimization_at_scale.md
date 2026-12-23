@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61e1b792f0eee6cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViPO: Visual Preference Optimization at Scale
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x5zP3k64Nl](https://openreview.net/forum?id=x5zP3k64Nl)  
 **Code**: https://github.com/liming-ai/ViPO (Available)  
 **Area**: Diffusion Models / Alignment RLHF / Preference Optimization  
-**Keywords**: Diffusion-DPO, Preference Optimization, Polynomial Loss, Large-scale Dataset, Visual Generation
+**Keywords**: Diffusion-DPO, Preference Optimization, Polynomial Loss, Large-scale Dataset, Visual Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/](https://en.papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/)  
 
 ## TL;DR
 Addressing the "scaling ceiling" of preference optimization in visual generation, this work advances both algorithms and data: it proposes Poly-DPO, requiring only two lines of code and one hyperparameter $\alpha$ to achieve "confidence-aware" training robust to noisy preferences, and constructs ViPO, a million-scale, category-balanced, 1024px preference dataset. The two components are mutually validating—Poly-DPO automatically degrades to standard DPO ($\alpha \to 0$) when data quality is high, while on noisy data, Poly-DPO achieves a 6.87-point improvement over Diffusion-DPO on GenEval.

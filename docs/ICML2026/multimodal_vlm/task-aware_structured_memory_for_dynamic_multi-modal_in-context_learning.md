@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8af181ae97afbff1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Aware Structured Memory for Dynamic Multi-modal In-Context Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11853](https://arxiv.org/abs/2606.11853)  
 **Code**: To be confirmed  
 **Area**: Multi-modal VLM / KV Cache Compression / Multi-modal In-Context Learning  
-**Keywords**: Multi-modal ICL, KV cache compression, Task vector, token merging, dynamic retrieval
+**Keywords**: Multi-modal ICL, KV cache compression, Task vector, token merging, dynamic retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/](https://en.papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/)  
 
 ## TL;DR
 To address the KV cache explosion in multi-modal many-shot in-context learning, TASM proposes a training-free framework: using "task vectors" instead of sample-specific attention for scoring (de-biasing), bipartite graph matching for semantic-aware token merging rather than hard pruning (topology preservation), and hierarchical dynamic retrieval triggered by JS divergence (allowing compressed details to be recalled when needed). It reduces VRAM usage by up to 80% while maintaining performance close to full-context.

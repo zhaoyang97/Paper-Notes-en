@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07e1b1a461a8def2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Military AI Needs Technically-Informed Regulation to Safeguard AI Research and its Applications
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18371](https://arxiv.org/abs/2505.18371)  
 **Code**: None  
 **Area**: AI Policy / AI Safety / Military AI Governance
-**Keywords**: Autonomous Weapons Systems, AI-LAWS, Military AI Regulation, Behavior-Oriented Definition, Technically-Informed Policy, AI Research Freedom
+**Keywords**: Autonomous Weapons Systems, AI-LAWS, Military AI Regulation, Behavior-Oriented Definition, Technically-Informed Policy, AI Research Freedom  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/](https://en.papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/)  
 
 ## TL;DR
 

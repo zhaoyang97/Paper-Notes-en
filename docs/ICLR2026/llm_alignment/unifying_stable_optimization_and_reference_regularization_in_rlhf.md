@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bd1d19a5a0aea2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Stable Optimization and Reference Regularization in RLHF (DAR)
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11523](https://arxiv.org/abs/2602.11523)  
 **Code**: [https://github.com/tmllab/2026_ICLR_DAR](https://github.com/tmllab/2026_ICLR_DAR)  
 **Area**: RLHF Alignment  
-**Keywords**: RLHF, Dual KL Regularization, Advantage Regression, Reference Policy Interpolation, Reward Hacking
+**Keywords**: RLHF, Dual KL Regularization, Advantage Regression, Reference Policy Interpolation, Reward Hacking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/](https://en.papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/)  
 
 ## TL;DR
 The authors propose DAR (Dual-regularized Advantage Regression). They observe that in standard RLHF, reference model regularization (to prevent reward hacking) and policy stability constraints (to prevent collapse) progressively conflict, leading to an overly restricted optimization space. By defining a dual KL objective that interpolates the reference policy in log-space and applying a regression transformation to eliminate policy-ratio instability, DAR achieves a 92.42% average win rate in direct AI alignment and standard RLHF settings, outperforming GRPO by 7.27%.

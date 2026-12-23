@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0789da42c7b68e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Space Synergy: A Unified Framework for Multimodal Emotion Recognition in Conversation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.03521](https://arxiv.org/abs/2512.03521)  
 **Code**: None  
 **Area**: Audio & Speech / Multimodal Emotion Recognition  
-**Keywords**: Multimodal Emotion Recognition, High-Order Fusion, Gradient Conflict, Pareto Optimization, Conversational Emotion
+**Keywords**: Multimodal Emotion Recognition, High-Order Fusion, Gradient Conflict, Pareto Optimization, Conversational Emotion  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/](https://en.papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/)  
 
 ## TL;DR
 

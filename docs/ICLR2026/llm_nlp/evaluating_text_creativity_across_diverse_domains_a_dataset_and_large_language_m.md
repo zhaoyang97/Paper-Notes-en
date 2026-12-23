@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 1952e9c2fc036266
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/evaluating_text_creativity_across_diverse_domains_a_dataset_and_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/evaluating_text_creativity_across_diverse_domains_a_dataset_and_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Text Creativity across Diverse Domains: A Dataset and Large Language Model Evaluator
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.19236](https://arxiv.org/abs/2505.19236)  
 **Code**: [Project Page](https://creval-creative-evaluation.github.io)  
 **Area**: LLM/NLP  
-**Keywords**: creativity evaluation, LLM-as-a-judge, pairwise comparison, text creativity, dataset construction, CrEval, cross-domain evaluation
+**Keywords**: creativity evaluation, LLM-as-a-judge, pairwise comparison, text creativity, dataset construction, CrEval, cross-domain evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/evaluating_text_creativity_across_diverse_domains_a_dataset_and_large_language_m/](https://en.papernotes.org/ICLR2026/llm_nlp/evaluating_text_creativity_across_diverse_domains_a_dataset_and_large_language_m/)  
 
 ## TL;DR
 

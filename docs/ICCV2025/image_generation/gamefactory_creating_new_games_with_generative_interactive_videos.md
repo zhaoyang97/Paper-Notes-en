@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 9fbe23a94b50f0db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/gamefactory_creating_new_games_with_generative_interactive_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/gamefactory_creating_new_games_with_generative_interactive_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # GameFactory: Creating New Games with Generative Interactive Videos
 
 **Conference**: ICCV 2025
 **Code**: [https://yujiwen.github.io/gamefactory/](https://yujiwen.github.io/gamefactory/) (project page)  
 **Area**: Image Generation
-**Keywords**: game generation, video diffusion models, action control, scene generalization, autoregressive video generation, Minecraft, world model
+**Keywords**: game generation, video diffusion models, action control, scene generalization, autoregressive video generation, Minecraft, world model  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/gamefactory_creating_new_games_with_generative_interactive_videos/](https://en.papernotes.org/ICCV2025/image_generation/gamefactory_creating_new_games_with_generative_interactive_videos/)  
 
 ## TL;DR
 

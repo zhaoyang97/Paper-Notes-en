@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7881681bb21c85f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias in the Mirror: Are LLMs' Opinions Robust to Their Own Adversarial Attacks
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.13517](https://arxiv.org/abs/2410.13517)  
 **Code**: None  
 **Area**: AI Safety  
-**Keywords**: LLM bias, self-debate, adversarial attacks, opinion robustness, multilingual
+**Keywords**: LLM bias, self-debate, adversarial attacks, opinion robustness, multilingual  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/](https://en.papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/)  
 
 ## TL;DR
 This paper proposes a novel "self-debate" paradigm where two instances of the same LLM play the proponent and opponent to debate each other, attempting to persuade a neutral version of the model. This setup is used to evaluate the robustness of LLMs' intrinsic bias—specifically, whether the bias is easily swayed and whether the model is susceptible to being misled by its own adversarial arguments.

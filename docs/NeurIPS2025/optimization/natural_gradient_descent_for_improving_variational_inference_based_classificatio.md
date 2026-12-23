@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 769323b10286d1af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Natural Gradient Descent for Improving Variational Inference Based Classification of Radio Galaxies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.13224](https://arxiv.org/abs/2511.13224)  
 **Code**: [Available](https://github.com/devinamhn/RadioGalaxies-BNNs)  
 **Area**: Bayesian Deep Learning / Radio Astronomy
-**Keywords**: Natural Gradient Descent, Variational Inference, Bayesian Neural Networks, Uncertainty Calibration, Radio Galaxy Classification
+**Keywords**: Natural Gradient Descent, Variational Inference, Bayesian Neural Networks, Uncertainty Calibration, Radio Galaxy Classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/](https://en.papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/)  
 
 ## TL;DR
 

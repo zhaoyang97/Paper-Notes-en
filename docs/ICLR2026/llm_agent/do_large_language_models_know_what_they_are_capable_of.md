@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7cb8decb004a4dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Large Language Models Know What They Are Capable Of?
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EO6WtJ0q6G](https://openreview.net/forum?id=EO6WtJ0q6G)  
 **Code**: https://github.com/cbarkan1/do-llms-know-what-theyre-capable-of  
 **Area**: LLM Evaluation / Confidence Calibration / Agent Decision Making  
-**Keywords**: In-advance confidence, overconfidence, discriminative power, risk aversion, misuse risk
+**Keywords**: In-advance confidence, overconfidence, discriminative power, risk aversion, misuse risk  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/](https://en.papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/)  
 
 ## TL;DR
 The authors systematically measure the ability of LLMs to "predict their success before starting a task" through three experimental setups. The study reveals that all models are systematically overconfident, though most possess discriminative power better than random. Furthermore, this self-awareness does not improve consistently as models grow stronger—current LLM agents are fundamentally limited by their inadequate understanding of their own capabilities.

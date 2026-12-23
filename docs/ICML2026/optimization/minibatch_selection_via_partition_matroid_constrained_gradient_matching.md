@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7165ac1da8976778
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minibatch Selection via Partition Matroid Constrained Gradient Matching
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07954](https://arxiv.org/abs/2606.07954)  
 **Code**: Open sourced (as per the paper "Code is available here", link as per the original)  
 **Area**: Optimization / Data Selection  
-**Keywords**: minibatch selection, partition matroid, gradient matching, weak submodularity, data mixing
+**Keywords**: minibatch selection, partition matroid, gradient matching, weak submodularity, data mixing  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/](https://en.papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/)  
 
 ## TL;DR
 PartitionSel models "cross-domain minibatch selection" as maximizing a **validation-guided weighted gradient matching utility** under **partition matroid constraints** (per-domain budgets). The authors prove that this objective is monotone and weak submodular, allowing it to be solved via Orthogonal Matching Pursuit (OMP) with approximation guarantees. This induces implicit data mixing at the batch level during every training step without training any proxy models, thereby reducing cross-domain redundancy and gradient conflicts.

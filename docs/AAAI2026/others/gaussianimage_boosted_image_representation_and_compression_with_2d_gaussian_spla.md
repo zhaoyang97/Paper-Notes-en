@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3098792caddf610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/gaussianimage_boosted_image_representation_and_compression_with_2d_gaussian_spla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/gaussianimage_boosted_image_representation_and_compression_with_2d_gaussian_spla/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianImage++: Boosted Image Representation and Compression with 2D Gaussian Splatting
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.19108](https://arxiv.org/abs/2512.19108)  
 **Code**: [https://github.com/Sweethyh/GaussianImage_plus](https://github.com/Sweethyh/GaussianImage_plus)  
 **Area**: Others  
-**Keywords**: 2D Gaussian Splatting, Image Compression, Implicit Neural Representation, Densification Mechanism, Quantization-Aware Training
+**Keywords**: 2D Gaussian Splatting, Image Compression, Implicit Neural Representation, Densification Mechanism, Quantization-Aware Training  
+**Web**: [https://en.papernotes.org/AAAI2026/others/gaussianimage_boosted_image_representation_and_compression_with_2d_gaussian_spla/](https://en.papernotes.org/AAAI2026/others/gaussianimage_boosted_image_representation_and_compression_with_2d_gaussian_spla/)  
 
 ## TL;DR
 

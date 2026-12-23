@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 344d8fd8d49a4a4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24010](https://arxiv.org/abs/2510.24010)  
 **Code**: [Available (GitHub)](https://github.com/kerner-lab/Mars-Bench)  
 **Area**: Image Segmentation
-**Keywords**: Mars science, benchmark, foundation model, remote sensing segmentation, planetary science
+**Keywords**: Mars science, benchmark, foundation model, remote sensing segmentation, planetary science  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/](https://en.papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/)  
 
 ## TL;DR
 This paper presents Mars-Bench — the first comprehensive benchmark for Mars science tasks, encompassing 20 datasets across three task types (classification, segmentation, and object detection). It systematically evaluates ImageNet-pretrained models, Earth observation foundation models, and vision-language models on Martian data, revealing significant gaps in current general-purpose models and calling for the development of Mars-specific foundation models.

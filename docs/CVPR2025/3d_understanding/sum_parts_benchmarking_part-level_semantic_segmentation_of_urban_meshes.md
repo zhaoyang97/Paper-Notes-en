@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89bb7488f1975eb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SUM Parts: Benchmarking Part-Level Semantic Segmentation of Urban Meshes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15300](https://arxiv.org/abs/2503.15300)  
 **Code**: [GitHub](https://tudelft3d.github.io/SUMParts/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Urban mesh semantic segmentation, part-level annotation, texture annotation, interactive annotation tool, benchmark dataset
+**Keywords**: Urban mesh semantic segmentation, part-level annotation, texture annotation, interactive annotation tool, benchmark dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes/](https://en.papernotes.org/CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes/)  
 
 ## TL;DR
 

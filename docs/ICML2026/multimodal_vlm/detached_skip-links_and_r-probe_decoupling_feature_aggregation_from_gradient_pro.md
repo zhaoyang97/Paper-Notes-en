@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4873523af21d56f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/detached_skip-links_and_r-probe_decoupling_feature_aggregation_from_gradient_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/detached_skip-links_and_r-probe_decoupling_feature_aggregation_from_gradient_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detached Skip-Links and $R$-Probe: Decoupling Feature Aggregation from Gradient Propagation for MLLM OCR
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4873523af21d56f9
 **Code**: None  
 **Area**: Multimodal VLM  
 **Keywords**: MLLM OCR, Multi-layer Feature Fusion, Stop-gradient, Reconstruction Probe, Training Stability  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/detached_skip-links_and_r-probe_decoupling_feature_aggregation_from_gradient_pro/](https://en.papernotes.org/ICML2026/multimodal_vlm/detached_skip-links_and_r-probe_decoupling_feature_aggregation_from_gradient_pro/)  
 
 ## TL;DR
 Addressing OCR scenarios in MLLMs, the authors apply stop-gradient (Detached Skip-Links) to shallow skip branches within a multi-layer ViT→LLM fusion architecture. Simultaneously, they propose $R$-Probe, a reconstruction probe initialized with the "first 1/4 layers of the LLM," to diagnose whether visual tokens effectively deliver fine-grained information to the language model.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4a94f65180b6bd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAWM-Mamba: A Unified Model for Infrared-Visible Image Fusion and Compound Adverse Weather Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.02560](https://arxiv.org/abs/2603.02560)  
 **Code**: [GitHub](https://github.com/Feecuin/CAWM-Mamba)  
 **Area**: Image Fusion / Adverse Weather Restoration  
-**Keywords**: Infrared-visible image fusion, compound adverse weather, wavelet-domain state space model, cross-modal interaction, Mamba
+**Keywords**: Infrared-visible image fusion, compound adverse weather, wavelet-domain state space model, cross-modal interaction, Mamba  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/](https://en.papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/)  
 
 ## TL;DR
 CAWM-Mamba proposes the first end-to-end unified framework that simultaneously addresses infrared-visible image fusion and compound adverse weather restoration (e.g., fog + rain, rain + snow). By featuring weather-aware preprocessing, cross-modal feature interaction, and wavelet-domain frequency-SSM decoupling multi-frequency degradations, it comprehensively outperforms SOTA models on the AWMM-100K and standard fusion datasets.

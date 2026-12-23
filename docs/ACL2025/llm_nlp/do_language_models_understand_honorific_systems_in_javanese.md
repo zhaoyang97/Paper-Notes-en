@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8b123e7e4ba0b06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Language Models Understand Honorific Systems in Javanese?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20864](https://arxiv.org/abs/2502.20864)  
 **Code**: [https://github.com/JavaneseHonorifics/Unggah-Ungguh](https://github.com/JavaneseHonorifics/Unggah-Ungguh)  
 **Area**: LLM/NLP - Low-Resource Language Evaluation  
-**Keywords**: honorifics, Javanese, low-resource, Unggah-Ungguh, linguistic evaluation
+**Keywords**: honorifics, Javanese, low-resource, Unggah-Ungguh, linguistic evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/)  
 
 ## TL;DR
 This work constructs the first Javanese honorific corpus, Unggah-Ungguh (4,024 sentences covering four honorific levels), and systematically evaluates the capability of LLMs to understand the Javanese honorific system across four tasks: classification, style transfer, cross-lingual translation, and dialogue generation. The results reveal that even the strongest closed-source model (GPT-4o) achieves a zero-shot classification accuracy of only 53.5% and shows a severe bias toward specific honorific levels.

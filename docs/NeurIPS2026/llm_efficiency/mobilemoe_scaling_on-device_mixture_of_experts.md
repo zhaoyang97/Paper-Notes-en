@@ -12,12 +12,16 @@ tags:
 date: 2026-12-01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileMoE: Scaling On-Device Mixture of Experts
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.27358](https://arxiv.org/abs/2605.27358)  
 **Area**: LLM Efficiency & Deployment  
-**Keywords**: Mixture of Experts, On-Device Deployment, Scaling Laws, Quantization-Aware Training, Mobile Inference Kernel
+**Keywords**: Mixture of Experts, On-Device Deployment, Scaling Laws, Quantization-Aware Training, Mobile Inference Kernel  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on-device_mixture_of_experts/)  
 
 ## TL;DR
 Addressing stringent mobile compute and DRAM constraints, Meta introduces MobileMoE, the first sub-billion-active on-device MoE family (0.3B–0.9B active / 1.3B–5.3B total parameters), featuring an on-device scaling law, a four-stage training recipe, and custom fused kernels that yield 1.8–3.8x faster prefill and 2.2–3.4x faster decode on flagship smartphones.

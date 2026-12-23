@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f2c68d8e2c21c8e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/active_target_discovery_under_uninformative_prior_the_power_of_permanent_and_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/active_target_discovery_under_uninformative_prior_the_power_of_permanent_and_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Target Discovery under Uninformative Prior: The Power of Permanent and Transient Memory
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.16676](https://arxiv.org/abs/2510.16676)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging
-**Keywords**: active target discovery, diffusion model, Doob's h-transform, dual memory, EM algorithm, uninformative prior
+**Keywords**: active target discovery, diffusion model, Doob's h-transform, dual memory, EM algorithm, uninformative prior  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/active_target_discovery_under_uninformative_prior_the_power_of_permanent_and_tra/](https://en.papernotes.org/NeurIPS2025/medical_imaging/active_target_discovery_under_uninformative_prior_the_power_of_permanent_and_tra/)  
 
 ## TL;DR
 

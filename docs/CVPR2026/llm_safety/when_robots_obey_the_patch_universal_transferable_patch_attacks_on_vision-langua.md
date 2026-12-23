@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab44a62bdf360714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/when_robots_obey_the_patch_universal_transferable_patch_attacks_on_vision-langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/when_robots_obey_the_patch_universal_transferable_patch_attacks_on_vision-langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.21192](https://arxiv.org/abs/2511.21192)  
 **Code**: [Available](https://github.com/yuyi-sd/UPA-RFAS)  
 **Area**: Safety  
-**Keywords**: Adversarial Attacks, VLA Models, Universal Adversarial Patches, Black-box Transfer Attacks, Robot Safety
+**Keywords**: Adversarial Attacks, VLA Models, Universal Adversarial Patches, Black-box Transfer Attacks, Robot Safety  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/when_robots_obey_the_patch_universal_transferable_patch_attacks_on_vision-langua/](https://en.papernotes.org/CVPR2026/llm_safety/when_robots_obey_the_patch_universal_transferable_patch_attacks_on_vision-langua/)  
 
 ## TL;DR
 

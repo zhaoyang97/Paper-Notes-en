@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af051a2d27819bdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Prompting: An Efficient Embedding Framework for Open-Domain Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01606](https://arxiv.org/abs/2503.01606)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: open-domain QA, embedding-level reranking, contrastive learning, exploratory embedding, entropy selection
+**Keywords**: open-domain QA, embedding-level reranking, contrastive learning, exploratory embedding, entropy selection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/](https://en.papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/)  
 
 ## TL;DR
 EmbQA proposes an embedding-level ODQA framework. It optimizes query representations using lightweight linear layers and unsupervised contrastive learning to achieve passage reranking. Furthermore, it introduces exploratory embeddings based on order statistics to expand candidate answer diversity, coupled with an entropy-based selection mechanism for automatic answer selection. EmbQA outperforms prompt-level methods like SuRe with significantly lower computational cost across four ODQA datasets.

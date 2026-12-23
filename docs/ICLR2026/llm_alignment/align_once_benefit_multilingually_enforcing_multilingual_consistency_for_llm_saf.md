@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 340fed5820e480cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align Once, Benefit Multilingually: Enforcing Multilingual Consistency for LLM Safety Alignment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.16660](https://arxiv.org/abs/2602.16660)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: multilingual safety, consistency alignment, singular value decomposition, cross-lingual transfer, DPO
+**Keywords**: multilingual safety, consistency alignment, singular value decomposition, cross-lingual transfer, DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/](https://en.papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/)  
 
 ## TL;DR
 The authors propose the Multi-Lingual Consistency (MLC) auxiliary loss. By using SVD to manipulate the singular values of the multilingual representation matrix toward rank-1 (i.e., making multilingual representations collinear), safety alignment effects from a single language can be consistently transferred to all languages using only multilingual prompt translations (without needing target language responses).

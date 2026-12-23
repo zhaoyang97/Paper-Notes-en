@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96f7e7aaa7634e2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stay in your Lane: Role Specific Queries with Overlap Suppression Loss for Dense Video Captioning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11439](https://arxiv.org/abs/2603.11439)  
 **Code**: [https://github.com/edwardback/ROS-DVC](https://github.com/edwardback/ROS-DVC)  
 **Area**: Video Understanding  
-**Keywords**: Dense Video Captioning, Role-Specific Queries, Overlap Suppression Loss, Contrastive Alignment, Concept Guidance
+**Keywords**: Dense Video Captioning, Role-Specific Queries, Overlap Suppression Loss, Contrastive Alignment, Concept Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/](https://en.papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/)  
 
 ## TL;DR
 This paper proposes ROS-DVC, which decouples shared queries in the DETR-based DVC framework into independent localization and caption queries. It introduces an Overlap Suppression Loss to penalize temporal overlaps between queries and a Cross-Task Contrastive Alignment to ensure cross-task semantic consistency, achieving SOTA captioning and localization performance on YouCook2 and ActivityNet Captions.

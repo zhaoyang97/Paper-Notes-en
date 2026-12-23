@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: c0c954cd89cf1bce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolForge: A Data Synthesis Pipeline for Multi-Hop Tool Interaction in LLM Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1250/)  
 **Code**: [https://github.com/Buycar-arb/ToolForge](https://github.com/Buycar-arb/ToolForge)  
 **Area**: LLM Agent  
-**Keywords**: tool learning, data synthesis, multi-hop reasoning, self-reflection, virtual tools
+**Keywords**: tool learning, data synthesis, multi-hop reasoning, self-reflection, virtual tools  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/](https://en.papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/)  
 
 ## TL;DR
 ToolForge introduces an efficient data synthesis pipeline that converts QA seed data into verified multi-hop, multi-turn, and self-reflective tool-use trajectories without executing large-scale real-world tool APIs. By combining 19 base virtual tools with dual-gated variants, four interaction paradigms, paired golden and noisy retrieval simulations, and a two-layer validation module (MLV), fine-tuning Qwen3-8B on just 4,250 synthetic samples achieves a 21.6% relative gain over the Tool-Integrated Reasoning (TIR) baseline across five out-of-domain QA benchmarks and outperforms models trained on 25k samples on BFCL.

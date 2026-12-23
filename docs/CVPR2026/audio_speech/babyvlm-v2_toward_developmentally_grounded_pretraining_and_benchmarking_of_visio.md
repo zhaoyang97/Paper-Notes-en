@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4308cb8b5f1c7f14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/babyvlm-v2_toward_developmentally_grounded_pretraining_and_benchmarking_of_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/babyvlm-v2_toward_developmentally_grounded_pretraining_and_benchmarking_of_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10932](https://arxiv.org/abs/2512.10932)  
 **Code**: [https://shawnking98.github.io/BabyVLM-v2/](https://shawnking98.github.io/BabyVLM-v2/)  
 **Area**: Audio and Speech  
-**Keywords**: Developmental cognition, infant vision, sample-efficient pretraining, NIH Baby Toolbox, DevCV Toolbox
+**Keywords**: Developmental cognition, infant vision, sample-efficient pretraining, NIH Baby Toolbox, DevCV Toolbox  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/babyvlm-v2_toward_developmentally_grounded_pretraining_and_benchmarking_of_visio/](https://en.papernotes.org/CVPR2026/audio_speech/babyvlm-v2_toward_developmentally_grounded_pretraining_and_benchmarking_of_visio/)  
 
 ## TL;DR
 The BabyVLM-V2 framework is proposed, which constructs three formats of pretraining data (768K image pairs + 181K video pairs + 63K interleaved sequences) from the SAYCam longitudinal corpus from an infant's first-person perspective. It designs the DevCV Toolbox (10 developmental cognitive tasks) based on the NIH Baby Toolbox®. A compact model trained from scratch surpasses GPT-4o on certain mathematical tasks, marking the first systematic exploration of Artificial Developmental Intelligence (ADI).

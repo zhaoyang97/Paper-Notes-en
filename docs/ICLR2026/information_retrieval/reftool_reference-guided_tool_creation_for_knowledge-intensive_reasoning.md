@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 4185c0c7ef1cb6ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/reftool_reference-guided_tool_creation_for_knowledge-intensive_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/reftool_reference-guided_tool_creation_for_knowledge-intensive_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefTool: Reference-Guided Tool Creation for Knowledge-Intensive Reasoning
 
 **Conference**: ICLR 2026  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/reftool_reference-guided_tool_creation_for_knowledge-intensive_reasoning/](https://en.papernotes.org/ICLR2026/information_retrieval/reftool_reference-guided_tool_creation_for_knowledge-intensive_reasoning/)  
 
 **arXiv**: [2505.21413](https://arxiv.org/abs/2505.21413)  
 **Code**: TBD  

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c5a3a9f01ca673a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-T2M: Event-level Conditioning for Complex Text-to-Motion Synthesis
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.04292](https://arxiv.org/abs/2602.04292)  
 **Code**: Yes (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Motion Generation, Event-level Conditioning, Diffusion Models, Compositional Motion, Conformer
+**Keywords**: Text-to-Motion Generation, Event-level Conditioning, Diffusion Models, Compositional Motion, Conformer  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/](https://en.papernotes.org/ICLR2026/human_understanding/event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/)  
 
 ## TL;DR
 

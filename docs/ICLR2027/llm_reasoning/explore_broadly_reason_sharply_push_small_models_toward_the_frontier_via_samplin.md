@@ -14,13 +14,17 @@ content_hash: 7a95cd734cc678fa
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explore Broadly, Reason Sharply: Push Small Models Toward the Frontier via Sampling
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38104](https://arxiv.org/abs/2609.38104)  
 **OpenReview**: [https://openreview.net/forum?id=SkFyGhpyIr](https://openreview.net/forum?id=SkFyGhpyIr)  
 **Area**: Reasoning  
-**Keywords**: Power-Sharpened Sampling, Parallel Tempering, Test-Time Compute, Inference-Time Reasoning, Markov Chain Monte Carlo
+**Keywords**: Power-Sharpened Sampling, Parallel Tempering, Test-Time Compute, Inference-Time Reasoning, Markov Chain Monte Carlo  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/](https://en.papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/)  
 
 ## TL;DR
 This paper introduces Parallel Power Tempering (PPT), a training-free inference-time sampler that runs interacting replicas across a ladder of sequence-level power-sharpened targets over a fixed horizon and couples them via cached-likelihood swaps, enabling frozen small models to surpass GRPO without rewards and pushing Qwen3.5-9B to frontier-comparable reasoning accuracy.

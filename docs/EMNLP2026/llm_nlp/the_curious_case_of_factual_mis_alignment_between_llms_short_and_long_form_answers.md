@@ -13,6 +13,9 @@ date: 2026-11-09
 content_hash: 12e21b02baa27be7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Curious Case of Factual (Mis)Alignment between LLMs’ Short- and Long-Form Answers
 
 **Conference**: EMNLP 2026  
@@ -20,6 +23,7 @@ content_hash: 12e21b02baa27be7
 **Code**: [https://github.com/WorldHellow/SLAQ](https://github.com/WorldHellow/SLAQ)  
 **Area**: LLM (Other)  
 **Keywords**: Factual consistency, Short- and long-form QA, Knowledge retrieval failure, Momentum dynamics, Mechanistic interpretability  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/](https://en.papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/)  
 
 ## TL;DR
 This paper investigates the factual consistency breakdown in large language models when answering identical factual queries in isolation versus embedded within complex long-form prompts, introducing the SLAQ benchmark across 16 models to reveal that high raw alignment is largely dominated by shared incorrect answers, while establishing that circuit similarity—specifically attention head rank correlation—can predict behavioral factual alignment with 80% accuracy (ROC-AUC 0.85).

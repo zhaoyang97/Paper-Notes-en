@@ -15,10 +15,14 @@ date: 2026-05-08
 content_hash: 0d22d87e347a9b7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/references_improve_llm_alignment_in_non-verifiable_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/references_improve_llm_alignment_in_non-verifiable_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # References Improve LLM Alignment in Non-Verifiable Domains
 
 **Conference**: ICLR 2026  
-**arXiv**: [2602.16802](https://arxiv.org/abs/2602.16802)
+**arXiv**: [2602.16802](https://arxiv.org/abs/2602.16802)  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/references_improve_llm_alignment_in_non-verifiable_domains/](https://en.papernotes.org/ICLR2026/reinforcement_learning/references_improve_llm_alignment_in_non-verifiable_domains/)  
 
 **Code**: [GitHub](https://github.com/yale-nlp/RLRR)
 

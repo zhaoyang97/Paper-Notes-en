@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 24f57cc2ec3dddb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/sr-ki_scalable_and_real-time_knowledge_integration_into_llms_via_supervised_atte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/sr-ki_scalable_and_real-time_knowledge_integration_into_llms_via_supervised_atte/) for clean math rendering, diagrams, and cross-venue search.
+
 # SR-KI: Scalable and Real-Time Knowledge Integration into LLMs via Supervised Attention
 
 **Conference**: AAAI 2026
@@ -24,7 +27,8 @@ content_hash: 24f57cc2ec3dddb9
 **Authors**: Bohan Yu, Wei Huang, Kang Liu (Baidu; Institute of Automation, Chinese Academy of Sciences)
 **Code**: To be released  
 **Area**: Information Retrieval
-**Keywords**: Knowledge injection, large language models, supervised attention, KV cache, retrieval layer, knowledge base compression, RAG alternative
+**Keywords**: Knowledge injection, large language models, supervised attention, KV cache, retrieval layer, knowledge base compression, RAG alternative  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/sr-ki_scalable_and_real-time_knowledge_integration_into_llms_via_supervised_atte/](https://en.papernotes.org/AAAI2026/information_retrieval/sr-ki_scalable_and_real-time_knowledge_integration_into_llms_via_supervised_atte/)  
 
 ## TL;DR
 

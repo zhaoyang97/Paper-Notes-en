@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce22c14ff0cbad0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: ce22c14ff0cbad0e
 **Code**: https://huggingface.co/ChatterjeeLab/TD3B (Available)  
 **Area**: Medicine & Drugs / Discrete Diffusion / Protein Generation  
 **Keywords**: Allosteric regulation, agonist/antagonist, masked discrete diffusion, direction Oracle, gated reward  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/](https://en.papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/)  
 
 ## TL;DR
 TD3B formalizes the design of agonists and antagonists as a generation task for "directional transition operators." By employing a framework consisting of a direction Oracle, affinity gating, and tree-search amortized fine-tuning of a masked discrete diffusion model, it enables pre-trained peptide generators to produce sequences that directionally shift transitions between active and inactive protein conformations.

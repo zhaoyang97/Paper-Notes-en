@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ea92cf5a1736e54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise-Assisted Prompt Learning for Image Forgery Detection and Localization
 
 **Conference**: ECCV 2024  
 **Authors**: Dong Li, Jiaying Zhu, Xueyang Fu, Xun Guo, Yidi Liu, Gang Yang, Jiawei Liu, Zheng-Jun Zha  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Image Forgery Detection, CLIP, Prompt Learning, Noise Adapter, Multi-domain Fusion
+**Keywords**: Image Forgery Detection, CLIP, Prompt Learning, Noise Adapter, Multi-domain Fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/](https://en.papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)  
 
 ## TL;DR
 

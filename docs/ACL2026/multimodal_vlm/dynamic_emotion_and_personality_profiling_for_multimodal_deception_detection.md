@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73fcaf32f89e1394
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Emotion and Personality Profiling for Multimodal Deception Detection
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17037](https://arxiv.org/abs/2604.17037)  
 **Code**: None  
 **Area**: Multimodal Analysis / Affective Computing  
-**Keywords**: Deception Detection, Dynamic Emotion Labeling, Personality Traits, Reliability-weighted Fusion, Multimodal
+**Keywords**: Deception Detection, Dynamic Emotion Labeling, Personality Traits, Reliability-weighted Fusion, Multimodal  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/](https://en.papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/)  
 
 ## TL;DR
 This paper highlights that existing deception detection datasets only provide participant-level emotion/personality labels (shared across all samples from the same person). It proposes a sample-level dynamic annotation scheme and a reliability-weighted multimodal fusion framework, Rel-DDEP. This approach achieves gains of 2.53% in deception detection F1, 2.66% in emotion detection, and 9.30% in personality detection.

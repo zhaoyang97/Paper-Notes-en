@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: ca2a9b1038f22a6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-Tamer: Provably Taming Trade-offs in ML Serving
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JFY9MZtWTu](https://openreview.net/forum?id=JFY9MZtWTu)  
 **Area**: Learning Theory / Model Serving / LLM Efficiency  
-**Keywords**: Cascaded Inference, Early Exit, Costly Exploration, Dynamic Indexing, Optimal Stopping
+**Keywords**: Cascaded Inference, Early Exit, Costly Exploration, Dynamic Indexing, Optimal Stopping  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/](https://en.papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/)  
 
 ## TL;DR
 The trade-offs in cascaded/early-exit inference—specifically "when to exit and which sub-model to invoke"—are unified as a costly exploration problem on a DAG. It is proven that "recall" (the ability to revisit and select a previously examined model) is a necessary and sufficient condition for provable optimality: recall-free strategies cannot achieve even a constant approximation ratio, whereas a dynamic indexing strategy with recall achieves online optimality in polynomial time.

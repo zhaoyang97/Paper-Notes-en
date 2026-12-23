@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 73ae75ecc4e96b85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.23008](https://arxiv.org/abs/2602.23008)  
 **Code**: [https://github.com/agent-lightning/empo2](https://github.com/agent-lightning/empo2)  
 **Area**: Agent  
-**Keywords**: LLM Agent, Reinforcement Learning, Exploration, External Memory, Hybrid Policy Optimization
+**Keywords**: LLM Agent, Reinforcement Learning, Exploration, External Memory, Hybrid Policy Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/](https://en.papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/)  
 
 ## TL;DR
 Ours proposes EMPO2, an RL framework combining an external memory module with hybrid on-policy/off-policy updates. By internalizing exploration gains into model parameters through memory-guided exploration and knowledge distillation, it achieves performance improvements of 128.6% and 11.3% over GRPO on ScienceWorld and WebShop, respectively.

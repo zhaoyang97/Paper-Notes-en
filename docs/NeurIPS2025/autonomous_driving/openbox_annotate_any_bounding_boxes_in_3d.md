@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 74af9b8e37a94321
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/openbox_annotate_any_bounding_boxes_in_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/openbox_annotate_any_bounding_boxes_in_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenBox: Annotate Any Bounding Boxes in 3D
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.01352](https://arxiv.org/abs/2512.01352)  
 **Code**: Available (to be released)  
 **Area**: Autonomous Driving / 3D Object Detection
-**Keywords**: 3D auto-annotation, open-vocabulary, visual foundation models, point cloud, autonomous driving
+**Keywords**: 3D auto-annotation, open-vocabulary, visual foundation models, point cloud, autonomous driving  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/openbox_annotate_any_bounding_boxes_in_3d/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/openbox_annotate_any_bounding_boxes_in_3d/)  
 
 ## TL;DR
 

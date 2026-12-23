@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ea92a378e62b5eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Optimization on Relaxed Indicator Matrix Manifold
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ERJd7dMN6U](https://openreview.net/forum?id=ERJd7dMN6U)  
 **Code**: See Appendix H of the paper  
 **Area**: Optimization Theory / Riemannian Optimization / Clustering  
-**Keywords**: Indicator Matrix, Riemannian Optimization, Manifold, Doubly Stochastic Matrix, Ratio Cut
+**Keywords**: Indicator Matrix, Riemannian Optimization, Manifold, Doubly Stochastic Matrix, Ratio Cut  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/](https://en.papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/)  
 
 ## TL;DR
 Ours proposes a new relaxation for indicator matrices by relaxing column sum constraints from "equal to a fixed value" to "falling within an interval $(l,u)$." It is proven that this relaxation set forms an $(n-1)c$-dimensional embedded submanifold (RIM manifold). A complete Riemannian optimization toolbox is provided, reducing the computational complexity of gradients and Hessians from $O(n^3)$ (required by doubly stochastic manifolds) to $O(n)$. On image denoising and Ratio Cut clustering with millions of variables, the method is 70–200 times faster and achieves superior results compared to doubly stochastic manifold methods.

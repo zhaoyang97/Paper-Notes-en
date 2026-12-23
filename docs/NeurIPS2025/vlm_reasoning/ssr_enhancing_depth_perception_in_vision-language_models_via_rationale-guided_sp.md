@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4f74e8e37817bdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/ssr_enhancing_depth_perception_in_vision-language_models_via_rationale-guided_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/ssr_enhancing_depth_perception_in_vision-language_models_via_rationale-guided_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSR: Enhancing Depth Perception in VLMs via Rationale-Guided Spatial Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12448](https://arxiv.org/abs/2505.12448)  
 **Code**: [https://yliu-cs.github.io/SSR](https://yliu-cs.github.io/SSR)  
 **Area**: Multimodal VLM
-**Keywords**: Spatial Reasoning, Depth Perception, Vision-Language Models, Chain-of-Thought, Knowledge Distillation
+**Keywords**: Spatial Reasoning, Depth Perception, Vision-Language Models, Chain-of-Thought, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/ssr_enhancing_depth_perception_in_vision-language_models_via_rationale-guided_sp/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/ssr_enhancing_depth_perception_in_vision-language_models_via_rationale-guided_sp/)  
 
 ## TL;DR
 

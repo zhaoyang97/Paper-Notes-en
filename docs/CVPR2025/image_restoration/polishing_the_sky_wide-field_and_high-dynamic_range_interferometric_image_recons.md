@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c1357373d7338acf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/) for clean math rendering, diagrams, and cross-venue search.
+
 # POLISH'ing the Sky: Wide-Field and High-Dynamic Range Interferometric Image Reconstruction with Application to Strong Lens Discovery
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.09162](https://arxiv.org/abs/2603.09162)  
 **Code**: To be confirmed  
 **Area**: Image Restoration  
-**Keywords**: radio interferometry, image reconstruction, super-resolution, deep learning, strong gravitational lensing, high dynamic range
+**Keywords**: radio interferometry, image reconstruction, super-resolution, deep learning, strong gravitational lensing, high dynamic range  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/](https://en.papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/)  
 
 ## TL;DR
 Based on the POLISH framework, POLISH+/++ is proposed with two key improvements—**patch-wise training + stitched inference** and **arcsinh non-linear transformation**—enabling deep learning methods to handle wide-field ($12,960 \times 12,960$ pixels) and high-dynamic-range ($\sim 10^6$) radio interferometric imaging for the first time, while demonstrating a $10\times$ potential increase in strong gravitational lensing discovery through super-resolution.

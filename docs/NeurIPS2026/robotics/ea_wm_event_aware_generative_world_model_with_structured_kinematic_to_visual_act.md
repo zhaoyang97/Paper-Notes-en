@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: e5afc3ab98ff7385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/) for clean math rendering, diagrams, and cross-venue search.
+
 # EA-WM: Event-Aware Generative World Model with Structured Kinematic-to-Visual Action Fields
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06192](https://arxiv.org/abs/2605.06192)  
 **Code**: [https://github.com/Shownx-c/EA-WM](https://github.com/Shownx-c/EA-WM)  
 **Area**: Robotics  
-**Keywords**: Embodied World Models, Video Diffusion Generation, Action-Conditioned Generation, Kinematic Geometry Projection, Event-Aware Bidirectional Fusion
+**Keywords**: Embodied World Models, Video Diffusion Generation, Action-Conditioned Generation, Kinematic Geometry Projection, Event-Aware Bidirectional Fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/](https://en.papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/)  
 
 ## TL;DR
 EA-WM projects low-dimensional robot kinematic states into target-view Structured Kinematic-to-Visual Action Fields (KVAFs) and leverages Event-Difference Latent Supervision (EDLS) to dynamically gate bidirectional cross-attention, resolving domain misalignment and accurately preserving physical interaction dynamics in generated robot rollouts.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 206dc22cf0458de8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Quantum-Classical Multi-Agent Pathfinding
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.14568](https://arxiv.org/abs/2501.14568)  
 **Area**: Autonomous Driving  
 **Keywords**: MAPF, QUBO, Quantum Computing, Column Generation, Branch-and-Cut-and-Price  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/](https://en.papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/)  
 
 ## TL;DR
 

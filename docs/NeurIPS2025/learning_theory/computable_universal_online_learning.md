@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c739f27ca911804d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/computable_universal_online_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/computable_universal_online_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computable Universal Online Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18352](https://arxiv.org/abs/2510.18352)  
 **Code**: None (purely theoretical work)  
 **Area**: Other
-**Keywords**: universal online learning, computability, online binary classification, Littlestone dimension, agnostic learning, proper learning
+**Keywords**: universal online learning, computability, online binary classification, Littlestone dimension, agnostic learning, proper learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/computable_universal_online_learning/](https://en.papernotes.org/NeurIPS2025/learning_theory/computable_universal_online_learning/)  
 
 ## TL;DR
 

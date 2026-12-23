@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d7fe6185baaa4c23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/multigranular_evaluation_for_brain_visual_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/multigranular_evaluation_for_brain_visual_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multigranular Evaluation for Brain Visual Decoding
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2507.07993](https://arxiv.org/abs/2507.07993)  
 **Code**: [GitHub](https://github.com/weihaox/BASIC)  
 **Area**: Image Segmentation
-**Keywords**: brain decoding, evaluation metric, segmentation, semantic matching, MLLM
+**Keywords**: brain decoding, evaluation metric, segmentation, semantic matching, MLLM  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/multigranular_evaluation_for_brain_visual_decoding/](https://en.papernotes.org/AAAI2026/segmentation/multigranular_evaluation_for_brain_visual_decoding/)  
 
 ## TL;DR
 

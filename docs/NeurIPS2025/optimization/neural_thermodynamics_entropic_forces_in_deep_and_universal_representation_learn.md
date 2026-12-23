@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 565d691d9bb5d7ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/neural_thermodynamics_entropic_forces_in_deep_and_universal_representation_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/neural_thermodynamics_entropic_forces_in_deep_and_universal_representation_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Thermodynamics: Entropic Forces in Deep and Universal Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12387](https://arxiv.org/abs/2505.12387)  
 **Code**: None  
 **Area**: Optimization Theory / Representation Learning
-**Keywords**: Entropic forces, SGD dynamics, parameter symmetry, Platonic representation hypothesis, gradient balance
+**Keywords**: Entropic forces, SGD dynamics, parameter symmetry, Platonic representation hypothesis, gradient balance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/neural_thermodynamics_entropic_forces_in_deep_and_universal_representation_learn/](https://en.papernotes.org/NeurIPS2025/optimization/neural_thermodynamics_entropic_forces_in_deep_and_universal_representation_learn/)  
 
 ## TL;DR
 

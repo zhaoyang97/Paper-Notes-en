@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e53cc2d623690d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/coral_disentangling_latent_representations_in_longtailed_dif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/coral_disentangling_latent_representations_in_longtailed_dif/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORAL: Disentangling Latent Representations in Long-Tailed Diffusion
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.15933](https://arxiv.org/abs/2506.15933)  
 **Code**: [https://github.com/SankarLab/coral-lt-diffusion](https://github.com/SankarLab/coral-lt-diffusion)  
 **Area**: Image Generation / Long-Tailed Learning  
-**Keywords**: diffusion model, long-tailed distribution, contrastive learning, latent space, representation entanglement
+**Keywords**: diffusion model, long-tailed distribution, contrastive learning, latent space, representation entanglement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/coral_disentangling_latent_representations_in_longtailed_dif/](https://en.papernotes.org/NeurIPS2025/image_generation/coral_disentangling_latent_representations_in_longtailed_dif/)  
 
 ## TL;DR
 

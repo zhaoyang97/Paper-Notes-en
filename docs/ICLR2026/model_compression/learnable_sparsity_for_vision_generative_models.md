@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c04b79f45678aee0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/learnable_sparsity_for_vision_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/learnable_sparsity_for_vision_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnable Sparsity for Vision Generative Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c04b79f45678aee0
 **Code**: To be confirmed  
 **Area**: Model Compression / Diffusion Model Pruning  
 **Keywords**: Structured Pruning, Differentiable Mask, Diffusion Model, Flow Matching, End-to-End Pruning, Gradient Checkpointing  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/learnable_sparsity_for_vision_generative_models/](https://en.papernotes.org/ICLR2026/model_compression/learnable_sparsity_for_vision_generative_models/)  
 
 ## TL;DR
 EcoDiff utilizes an end-to-end differentiable masking objective spanning the **entire denoising trajectory** to perform structured pruning on diffusion and flow matching models. Combined with "Timestep Gradient Checkpointing," it reduces memory consumption from $O(T)$ to $O(1)$, enabling the pruning of 20% of parameters in SDXL/FLUX with minimal quality loss using only 100 samples and 10 A100 GPU hours.

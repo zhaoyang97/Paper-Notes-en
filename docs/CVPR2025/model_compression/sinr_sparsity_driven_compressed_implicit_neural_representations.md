@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efd7f5c8c4b4d842
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # SiNR: Sparsity Driven Compressed Implicit Neural Representations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19576](https://arxiv.org/abs/2503.19576)  
 **Code**: [https://dsgrad.github.io/SINR](https://dsgrad.github.io/SINR)  
 **Area**: Model Compression  
-**Keywords**: Implicit Neural Representation, signal compression, sparse coding, compressed sensing, INR
+**Keywords**: Implicit Neural Representation, signal compression, sparse coding, compressed sensing, INR  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/](https://en.papernotes.org/CVPR2025/model_compression/sinr_sparsity_driven_compressed_implicit_neural_representations/)  
 
 ## TL;DR
 

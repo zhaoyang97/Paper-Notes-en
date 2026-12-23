@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35ff2b65281a20de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cascade: Token-Sharded Private LLM Inference
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.05228](https://arxiv.org/abs/2507.05228)  
 **Code**: None  
 **Area**: AI Safety  
-**Keywords**: Private Inference, Token Sharding, Multiparty Computation, LLM Privacy, Vocab-matching Attack
+**Keywords**: Private Inference, Token Sharding, Multiparty Computation, LLM Privacy, Vocab-matching Attack  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/](https://en.papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/)  
 
 ## TL;DR
 Proposes Cascade, a multiparty inference protocol based on token-dimension sharding. By distributing hidden states to different computation nodes along the token dimension, it avoids the high overhead of cryptographic primitives, achieving up to 100× faster inference than SMPC schemes while maintaining resilience against vocab-matching attacks.

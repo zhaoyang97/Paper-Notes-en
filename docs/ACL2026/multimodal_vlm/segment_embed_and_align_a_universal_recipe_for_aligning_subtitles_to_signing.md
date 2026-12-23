@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdfcd38a87e55aec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment, Embed, and Align: A Universal Recipe for Aligning Subtitles to Signing
 
 **Conference**: ACL2026  
 **arXiv**: [2512.08094](https://arxiv.org/abs/2512.08094)  
 **Code**: https://github.com/J22Melody/SEA  
 **Area**: Human Understanding / Sign Language Processing / Video-Text Alignment  
-**Keywords**: Sign-subtitle alignment, SignCLIP, Dynamic Programming, Cross-lingual Transfer, subtitle alignment
+**Keywords**: Sign-subtitle alignment, SignCLIP, Dynamic Programming, Cross-lingual Transfer, subtitle alignment  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/](https://en.papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/)  
 
 ## TL;DR
 SEA decomposes continuous sign language video subtitle alignment into sign segmentation, text-sign embedding, and episode-level dynamic programming. It achieves SOTA F1@0.50 on BOBSL, How2Sign, WMT-SLT SRF, and SwissSLi datasets, and can efficiently process long videos on CPUs.

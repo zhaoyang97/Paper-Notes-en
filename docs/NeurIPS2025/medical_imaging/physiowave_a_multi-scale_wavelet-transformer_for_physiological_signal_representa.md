@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9f53535eeff56c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/physiowave_a_multi-scale_wavelet-transformer_for_physiological_signal_representa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/physiowave_a_multi-scale_wavelet-transformer_for_physiological_signal_representa/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysioWave: A Multi-Scale Wavelet-Transformer for Physiological Signal Representation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10351](https://arxiv.org/abs/2506.10351)  
 **Code**: [Available](https://github.com/ForeverBlue816/PhysioWave)  
 **Area**: Medical Imaging / Biosignal Processing
-**Keywords**: Wavelet transform, physiological signals, self-supervised learning, multimodal fusion, foundation model
+**Keywords**: Wavelet transform, physiological signals, self-supervised learning, multimodal fusion, foundation model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/physiowave_a_multi-scale_wavelet-transformer_for_physiological_signal_representa/](https://en.papernotes.org/NeurIPS2025/medical_imaging/physiowave_a_multi-scale_wavelet-transformer_for_physiological_signal_representa/)  
 
 ## TL;DR
 

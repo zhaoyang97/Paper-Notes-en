@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7c6aca493d6be685
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReMatch: Boosting Representation through Matching for Multimodal Retrieval
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7c6aca493d6be685
 **Code**: https://github.com/FireRedTeam/ReMatch  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal retrieval, MLLM embedding, generative matching, learnable tokens, contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/)  
 
 ## TL;DR
 ReMatch fine-tunes Multi-modal Large Language Models (MLLMs) as embedding models by appending a "chat-style Yes/No matching" task and a "multi-learnable token" representation. This allows generative capabilities to provide instance-level discriminative signals for retrieval embeddings, achieving a new SOTA on MMEB with almost zero additional inference cost.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: def96538c23f88c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # DACoN: DINO for Anime Paint Bucket Colorization with Any Number of Reference Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.14685](https://arxiv.org/abs/2509.14685)  
 **Code**: [https://github.com/kzmngt/DACoN](https://github.com/kzmngt/DACoN)  
 **Area**: Video Generation
-**Keywords**: Anime colorization, DINOv2, line art coloring, multi-reference images, semantic correspondence
+**Keywords**: Anime colorization, DINOv2, line art coloring, multi-reference images, semantic correspondence  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/](https://en.papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/)  
 
 ## TL;DR
 

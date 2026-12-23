@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e07d0843808c097b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/towards_practical_real-time_neural_video_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/towards_practical_real-time_neural_video_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Practical Real-Time Neural Video Compression
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20762](https://arxiv.org/abs/2502.20762)  
 **Code**: [https://github.com/microsoft/DCVC](https://github.com/microsoft/DCVC)  
 **Area**: Model Compression/Video Compression  
-**Keywords**: Neural Video Coding, Real-time Coding, Operational Complexity, Implicit Temporal Modeling, Model Integerization
+**Keywords**: Neural Video Coding, Real-time Coding, Operational Complexity, Implicit Temporal Modeling, Model Integerization  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/towards_practical_real-time_neural_video_compression/](https://en.papernotes.org/CVPR2025/model_compression/towards_practical_real-time_neural_video_compression/)  
 
 ## TL;DR
 

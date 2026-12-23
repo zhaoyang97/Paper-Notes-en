@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f216ca761d9e3943
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/distilled_pretraining_a_modern_lens_of_data_in-context_learning_and_test-time_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/distilled_pretraining_a_modern_lens_of_data_in-context_learning_and_test-time_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilled Pretraining: A modern lens of Data, In-Context Learning and Test-Time Scaling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PNm2dl7HcY](https://openreview.net/forum?id=PNm2dl7HcY)  
 **Code**: To be confirmed  
 **Area**: LLM Pretraining / Knowledge Distillation  
-**Keywords**: Distilled Pretraining, Test-Time Scaling, In-Context Learning, Induction Heads, Bigram Sandbox
+**Keywords**: Distilled Pretraining, Test-Time Scaling, In-Context Learning, Induction Heads, Bigram Sandbox  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/distilled_pretraining_a_modern_lens_of_data_in-context_learning_and_test-time_sc/](https://en.papernotes.org/ICLR2026/llm_pretraining/distilled_pretraining_a_modern_lens_of_data_in-context_learning_and_test-time_sc/)  
 
 ## TL;DR
 This paper systematically deconstructs the gains and losses of "Distilled Pretraining (DPT)" under the modern LLM paradigm. It finds that distillation significantly enhances test-time scaling (pass@k diversity) but simultaneously impairs in-context learning (weakening induction heads). Using a bigram sandbox, the authors prove that these opposing effects stem from the same mechanism: distillation only benefits high-entropy distributions and is unhelpful or even harmful for low-entropy deterministic mappings. Finally, practical pretraining suggestions such as token routing are provided.

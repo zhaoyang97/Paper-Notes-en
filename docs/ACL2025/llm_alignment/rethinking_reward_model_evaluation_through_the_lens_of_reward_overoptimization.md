@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a05202734da0c1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/rethinking_reward_model_evaluation_through_the_lens_of_reward_overoptimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/rethinking_reward_model_evaluation_through_the_lens_of_reward_overoptimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Reward Model Evaluation Through the Lens of Reward Overoptimization
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12763](https://arxiv.org/abs/2505.12763)  
 **Code**: None  
 **Area**: RLHF Alignment  
-**Keywords**: Reward Model Evaluation, Reward Overoptimization, RLHF, Benchmark Design, Human Preference Alignment
+**Keywords**: Reward Model Evaluation, Reward Overoptimization, RLHF, Benchmark Design, Human Preference Alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/rethinking_reward_model_evaluation_through_the_lens_of_reward_overoptimization/](https://en.papernotes.org/ACL2025/llm_alignment/rethinking_reward_model_evaluation_through_the_lens_of_reward_overoptimization/)  
 
 ## TL;DR
 

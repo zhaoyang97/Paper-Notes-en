@@ -16,6 +16,9 @@ tags:
 - Coordinate Transformation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/allocentric_perceiver_disentangling_allocentric_reasoning_from_egocentric_visual/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/allocentric_perceiver_disentangling_allocentric_reasoning_from_egocentric_visual/) for clean math rendering, diagrams, and cross-venue search.
+
 # Allocentric Perceiver: Disentangling Allocentric Reasoning from Egocentric Visual Priors via Frame Instantiation
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=IchiIZiHVH](https://openreview.net/forum?id=IchiIZiHVH)  
 **Code**: To be released  
 **Area**: VLM Reasoning  
-**Keywords**: Spatial Reasoning, Vision-Language Models, Allocentric Reference Frame, 3D Geometric Perception, Coordinate Transformation
+**Keywords**: Spatial Reasoning, Vision-Language Models, Allocentric Reference Frame, 3D Geometric Perception, Coordinate Transformation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/allocentric_perceiver_disentangling_allocentric_reasoning_from_egocentric_visual/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/allocentric_perceiver_disentangling_allocentric_reasoning_from_egocentric_visual/)  
 
 ## TL;DR
 Allocentric Perceiver is a training-free, plug-and-play framework that leverages off-the-shelf 2D/3D geometric models to recover metric states, dynamically instantiates query-conditioned allocentric reference frames, and prompts VLMs with structured geometric text, successfully offloading mental rotation into explicit computation.

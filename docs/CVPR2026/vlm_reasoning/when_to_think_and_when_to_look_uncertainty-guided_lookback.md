@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59462de4cefce665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/) for clean math rendering, diagrams, and cross-venue search.
+
 # When to Think and When to Look: Uncertainty-Guided Lookback
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.15613](https://arxiv.org/abs/2511.15613)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Reasoning, Chain-of-Thought, Large Vision-Language Models, Adaptive Decoding, Uncertainty-Guided
+**Keywords**: Visual Reasoning, Chain-of-Thought, Large Vision-Language Models, Adaptive Decoding, Uncertainty-Guided  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/](https://en.papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/)  
 
 ## TL;DR
 This paper provides the first systematic analysis of the impact of test-time thinking on visual reasoning in LVLMs. It discovers that "thinking more is often inferior to looking more"—lengthy reasoning chains frequently overlook the image, leading to "long-wrong" trajectories. Based on this, the authors propose an uncertainty-guided lookback decoding strategy. By injecting visual lookback prompts when the reasoning chain drifts, the method improves performance on 6 benchmarks including MMMU by 2-6 points without modifying the model.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 681af4d1f329b4c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling-Aware Data Selection for End-to-End Autonomous Driving Systems
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08366](https://arxiv.org/abs/2604.08366)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Data Selection, Neural Scaling Laws, Data Mixture Optimization, End-to-End Autonomous Driving, EPDMS
+**Keywords**: Data Selection, Neural Scaling Laws, Data Mixture Optimization, End-to-End Autonomous Driving, EPDMS  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/](https://en.papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/)  
 
 ## TL;DR
 

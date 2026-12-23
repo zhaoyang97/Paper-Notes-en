@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f337979574231cd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flash-Searcher: Fast and Effective Web Agents via DAG-Based Parallel Execution
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f337979574231cd1
 **Code**: [https://github.com/OPPO-PersonalAI/Flash-Searcher](https://github.com/OPPO-PersonalAI/Flash-Searcher)  
 **Area**: LLM Agent / Web Agent / Deep Research  
 **Keywords**: Parallel Inference, DAG, Tool-augmented Agent, Deep Research, Workflow Optimization, Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/](https://en.papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/)  
 
 ## TL;DR
 This work rewrites the traditional "serial chain-of-thought" of web agents into a "DAG-based parallel execution graph." By allowing independent subtasks to perform retrieval and reasoning simultaneously, it achieves SOTA results on BrowseComp, xbench, GAIA, and HLE while reducing execution steps by 35% and end-to-end time by approximately 65%.

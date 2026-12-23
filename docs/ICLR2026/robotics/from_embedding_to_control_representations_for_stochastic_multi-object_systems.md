@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9c860606e456bf8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Embedding to Control: Representations for Stochastic Multi-Object Systems
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9c860606e456bf8c
 **Code**: Released with supplementary materials (no independent repository link provided in the paper)  
 **Area**: Robotics Control / Multi-body System Modeling / Representation Learning  
 **Keywords**: Controllable embedding, Reproducing Kernel Hilbert Space, Mean-field approximation, Graph Neural Networks, Stochastic dynamics, Linear control  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/](https://en.papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/)  
 
 ## TL;DR
 This paper proposes Graph Controllable Embeddings (GCE), which embeds the conditional distributions of stochastic multi-body systems into a Reproducing Kernel Hilbert Space (RKHS) to linearize non-linear dynamics. Combined with Graph Neural Networks and mean-field approximations for adaptive modeling of non-uniform interactions, it enables efficient control and few-shot generalization of stochastic, variable-topology multi-body systems using simple linear LQR controllers.

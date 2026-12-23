@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 300596477a6248ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Adversarial Transferability with Local Perturbation Augmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mi_Improving_Adversarial_Transferability_with_Local_Perturbation_Augmentation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Adversarial Transferability, Local Perturbation Augmentation, Subspace Sampling, Perturbation Initialization, Black-box Attack
+**Keywords**: Adversarial Transferability, Local Perturbation Augmentation, Subspace Sampling, Perturbation Initialization, Black-box Attack  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/](https://en.papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/)  
 
 ## TL;DR
 This paper points out that iterative adversarial attacks tend to "overfit" perturbations to the local gradient features of the proxy model, making it difficult to transfer to other models. It proposes LPAA: using random masks to construct multiple augmented local subspaces in each iteration, aggregating subspace gradients to push updates in a more generalized direction, and incorporating a transfer-oriented perturbation initialization strategy. LPAA significantly outperforms existing SOTA transfer attacks on both CNNs and ViTs.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6c599d85790a5a63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompMarkGS: Robust Watermarking for Compressed 3D Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NXQvejGBFx](https://openreview.net/forum?id=NXQvejGBFx)  
 **Area**: Safety  
 **Keywords**: 3DGS watermarking, copyright protection, anti-compression robustness, anchor-based 3DGS, Quantization Distortion Layer  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/)  
 
 ## TL;DR
 Aiming at the problem of existing 3DGS watermarks being destroyed after quantization compression, this paper embeds the watermark into the anchor features of anchor-based 3DGS. By using a "Quantization Distortion Layer" to simulate compression noise during training, the watermark maintains ~94% bit accuracy before and after HAC/ContextGS compression, while preserving rendering quality via Frequency-aware Anchor Growth and HSV loss.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 19c762943c515170
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving the Efficiency of Language Agent Teams with Adaptive Task Graphs
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 19c762943c515170
 **OpenReview**: [https://openreview.net/forum?id=sjSjyEGmnu](https://openreview.net/forum?id=sjSjyEGmnu)  
 **Code**: [https://github.com/emieczkowski/latte](https://github.com/emieczkowski/latte)  
 **Area**: LLM Agent  
-**Keywords**: Language Agent Teams, Adaptive Task Graphs, Multi-Agent Collaboration, Dynamic Scheduling, Fault Tolerance
+**Keywords**: Language Agent Teams, Adaptive Task Graphs, Multi-Agent Collaboration, Dynamic Scheduling, Fault Tolerance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/](https://en.papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/)  
 
 ## TL;DR
 Addressing the dichotomy between rigid static pipelines and chaotic decentralized agent groups, this paper introduces LATTE, a distributed-systems-inspired orchestration framework where LLM teams collaboratively maintain an evolving task graph via formal mutation operators, dramatically cutting token usage and wall-clock latency while boosting task accuracy and system interpretability.

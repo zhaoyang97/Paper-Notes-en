@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3d73eddbd2bd4cac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason via Mixture-of-Thought for Logical Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3d73eddbd2bd4cac
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Logical Reasoning  
 **Keywords**: Mixture-of-Thought, Logical Reasoning, Truth Table Reasoning, Self-Evolution Training, Multimodal Thought, Majority Voting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/)  
 
 ## TL;DR
 This paper proposes the Mixture-of-Thought (MoT) framework, allowing a single LLM to learn logical reasoning using three complementary paradigms: natural language, code, and the newly introduced "truth tables." Capabilities across modalities are jointly enhanced through self-evolution training, and fused via majority voting during inference, achieving a performance gain of up to +11.7pp over single Chain-of-Thought baselines on FOLIO/ProofWriter.

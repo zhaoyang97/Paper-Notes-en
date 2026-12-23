@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad88585202e6994f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Unrolled Networks for Large-Scale 3D Inverse Problems
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ad88585202e6994f
 **Code**: https://github.com/romainvo/efficientunrolling  
 **Area**: Image Reconstruction / Inverse Problems  
 **Keywords**: Unrolled networks, Inverse problems, Domain partitioning, Normal operator approximation, 3D reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/](https://en.papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/)  
 
 ## TL;DR
 Addressing the pain point where unrolled networks for 3D inverse problems cause memory explosion because "network steps must run on the full-resolution volume," this paper employs **domain partitioning** (reconstructing one patch while treating the rest as known context) and a **diagonal-circulant matrix approximation** for the normal operator $A^\top A$. This allows an unrolled network with a forward operator to be trained and deployed on a single GPU for $501^3$ voxel sparse-view CBCT and multi-coil accelerated MRI, achieving SOTA performance.

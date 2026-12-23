@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8127e207f5b54d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modular Monolingual Adaptation using Pretrained Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.06738](https://arxiv.org/abs/2606.06738)  
 **Code**: https://github.com/knalin55/MMA-PLM  
 **Area**: Multilingual / Low-resource language modeling  
-**Keywords**: Low-resource languages, monolingual adaptation, custom tokenizer, frozen embeddings, masked language modeling
+**Keywords**: Low-resource languages, monolingual adaptation, custom tokenizer, frozen embeddings, masked language modeling  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/](https://en.papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/)  
 
 ## TL;DR
 For adapting multilingual pretrained language models (PMLMs) to low-resource languages, the authors advocate a modular approach: "adopting a language-specific tokenizer + freezing input/output embeddings while training only the Transformer body." This method consistently outperforms full fine-tuning on Masked Language Modeling (MLM), NER, and POS tasks for Scottish Gaelic, Irish, and Quechua, while reducing trainable parameters by approximately 25% and nearly halving GPU memory and training time.

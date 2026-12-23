@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8a949a077593000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/) for clean math rendering, diagrams, and cross-venue search.
+
 # ControlFusion: A Controllable Image Fusion Framework with Language-Vision Degradation Prompts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.23356](https://arxiv.org/abs/2503.23356)  
 **Code**: [https://github.com/Linfeng-Tang/ControlFusion](https://github.com/Linfeng-Tang/ControlFusion)  
 **Area**: Remote Sensing  
-**Keywords**: Infrared-visible fusion, degradation restoration, language-vision prompts, CLIP, controllable fusion
+**Keywords**: Infrared-visible fusion, degradation restoration, language-vision prompts, CLIP, controllable fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/](https://en.papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/)  
 
 ## TL;DR
 This paper proposes ControlFusion, a controllable infrared-visible image fusion framework based on language-vision degradation prompts. It employs a physics-driven degradation imaging model to simulate compound degradations, and uses a prompt-modulated network to perform dynamic restoration and fusion, achieving comprehensive state-of-the-art performance under both real-world and compound degradation scenarios.

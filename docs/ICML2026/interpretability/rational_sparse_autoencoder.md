@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8ab58edce3db3c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/rational_sparse_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/rational_sparse_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rational Sparse Autoencoder
 
 **Conference**: ICML2026  
 **arXiv**: [2606.14990](https://arxiv.org/abs/2606.14990)  
 **Code**: To be confirmed  
 **Area**: Mechanistic Interpretability / Sparse Autoencoders  
-**Keywords**: Sparse Autoencoders, Trainable Activations, Rational Functions, Approximation Theory, Mechanistic Interpretability
+**Keywords**: Sparse Autoencoders, Trainable Activations, Rational Functions, Approximation Theory, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/rational_sparse_autoencoder/](https://en.papernotes.org/ICML2026/interpretability/rational_sparse_autoencoder/)  
 
 ## TL;DR
 The hardcoded ReLU/JumpReLU/TopK encoder gates in Sparse Autoencoders (SAEs) are replaced with an **element-wise trainable rational function** $r(t)=P(t)/Q(t)$. This is combined with a two-step upgrade process—"Copying teacher weights + Remez fitting coefficients → Unfreezing and fine-tuning"—allowing any pre-trained SAE to strictly improve reconstruction fidelity without sacrificing sparsity or interpretability, while adding only a few scalar parameters.

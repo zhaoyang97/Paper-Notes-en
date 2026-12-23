@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 759ae240c31a17fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25140](https://arxiv.org/abs/2509.25140)  
 **Code**: [google-research/reasoning-bank](https://github.com/google-research/reasoning-bank)  
 **Area**: Code Intelligence  
-**Keywords**: Agent Memory, Reasoning Strategy, Test-time Scaling, Self-evolution, Experiential Learning
+**Keywords**: Agent Memory, Reasoning Strategy, Test-time Scaling, Self-evolution, Experiential Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/](https://en.papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/)  
 
 ## TL;DR
 The paper proposes ReasoningBank, a memory framework that distills generalizable reasoning strategies from success and failure experiences judged by the agent itself. It also introduces memory-aware test-time scaling (MaTTS) to establish a synergy between memory and test-time expansion, consistently outperforming baselines on WebArena, Mind2Web, and SWE-Bench (up to 34.2% relative gain) while reducing interaction steps by 16%.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 78c5c05bd7aca692
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning AI Research with the Needs of Clinical Coding Workflows: Eight Recommendations Based on US Data Analysis and Critical Review
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 78c5c05bd7aca692
 **Code**: None  
 **Area**: Medical NLP  
 **Keywords**: clinical coding, ICD coding, automated coding, evaluation methodology, MIMIC  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/](https://en.papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/)  
 
 ## TL;DR
 Through an in-depth analysis of the MIMIC dataset and existing automated clinical coding research, this position paper points out that current evaluation methodologies (such as focusing only on the top-50 high-frequency codes and using inappropriate metrics) are severely disconnected from real clinical scenarios. It proposes eight specific recommendations to improve evaluation methods and research directions.

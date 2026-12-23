@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6eee6cde48572f70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # C2: Scalable Rubric-Augmented Reward Modeling from Binary Preferences
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.13618](https://arxiv.org/abs/2604.13618)  
 **Code**: https://github.com/asahi-research/C2 (Available)  
 **Area**: LLM Reasoning / RLHF / Reward Modeling  
-**Keywords**: Reward Model, Rubric, DPO, GRPO, Cooperative Communication
+**Keywords**: Reward Model, Rubric, DPO, GRPO, Cooperative Communication  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/](https://en.papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/)  
 
 ## TL;DR
 Addressing the double-edged sword where "self-generated rubrics often mislead reward models," the authors use language model (LM) likelihood margins to automatically label 16 self-sampled rubrics as "helpful/misleading" pairs. They then train a cooperative rubric generator via DPO and a "critical" verifier via GRPO, which assesses rubric reliability before making judgments. Using only binary preference data, C2 Improves reasoning RM performance by up to 6.5 points on RM-Bench and increases downstream DPO LC win rates by 6 points. Notably, an 8B model using self-generated rubrics matches the performance of using rubrics from a $4\times$ larger model (Qwen3-32B).

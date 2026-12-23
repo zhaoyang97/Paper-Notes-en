@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7f5d7d6812878594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPT-4 as a Homework Tutor can Improve Student Engagement and Learning Outcomes
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 7f5d7d6812878594
 **Authors**: Alessandro Vanzo, Sankalan Pal Chowdhury, Mrinmaya Sachan  
 **Institution**: ETH Zürich  
 **Area**: Other  
-**Keywords**: GPT-4, Homework Tutoring, Randomized Controlled Trial, Learning Gain, Student Engagement, ESL Instruction
+**Keywords**: GPT-4, Homework Tutoring, Randomized Controlled Trial, Learning Gain, Student Engagement, ESL Instruction  
+**Web**: [https://en.papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/](https://en.papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/)  
 
 ## TL;DR
 

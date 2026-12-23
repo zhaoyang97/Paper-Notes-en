@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c984704c6b6476d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PP-Brep: Few-Shot B-rep Classification with Hybrid Graph Representation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_PP-Brep_Few-Shot_B-rep_Classification_with_Hybrid_Graph_Representation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: B-rep Classification, Few-Shot Learning, Hybrid Graph Representation, Contrastive Pre-training, Graph Prompt
+**Keywords**: B-rep Classification, Few-Shot Learning, Hybrid Graph Representation, Contrastive Pre-training, Graph Prompt  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/](https://en.papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/)  
 
 ## TL;DR
 This paper deconstructs the B-rep model of CAD into a three-layer hybrid graph (local topology graph + global parallel graph + region correlation hypergraph), paired with a hierarchical heterogeneous GNN. It utilizes RL-adaptive perturbation for contrastive pre-training to learn general representations and structure-aware graph prompts for few-shot fine-tuning. It significantly outperforms general graph prompt methods at 1/3/5-shot on the TraceParts-11 and FabWave-31 part datasets.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e576034631f27620
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Signal in the Noise: Polysemantic Interference Transfers and Predicts Cross-Model Influence
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e576034631f27620
 **Code**: The authors state that the code and data have been released; refer to the paper page for the repository link.  
 **Area**: Interpretability / Mechanistic Interpretability  
 **Keywords**: polysemantic interference, Sparse Autoencoders (SAE), representation space, model intervention, cross-model transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/](https://en.papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/)  
 
 ## TL;DR
 This paper maps polysemantic interference structures in small language models using SAEs, discovering that certain features—semantically unrelated but mutually interfering in activation space—can consistently alter the next-token distribution of target semantics. Furthermore, these intervention signals transfer to larger instruction-tuned models, suggesting that polysemanticity is not mere random noise but likely contains latent structures shared across models.

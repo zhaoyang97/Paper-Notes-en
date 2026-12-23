@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e6566534016fd20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHARM3R: Towards Unseen Camera Height Robust Monocular 3D Detector
 
 **Conference**: ICCV 2025  
 **arXiv**: [2508.11185](https://arxiv.org/abs/2508.11185)  
 **Code**: [Available](https://github.com/abhi1kumar/CHARM3R)  
 **Area**: Autonomous Driving  
-**Keywords**: Monocular 3D detection, camera height robustness, depth estimation extrapolation, ground-plane depth, autonomous driving
+**Keywords**: Monocular 3D detection, camera height robustness, depth estimation extrapolation, ground-plane depth, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/](https://en.papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/)  
 
 ## TL;DR
 

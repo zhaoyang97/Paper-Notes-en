@@ -11,6 +11,10 @@ tags:
   - Task Recurrence
 content_hash: 067d06c7a13fb071
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/similarity_is_not_recurrence_self-normalized_occupancy_routing_for_continual_off/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/similarity_is_not_recurrence_self-normalized_occupancy_routing_for_continual_off/) for clean math rendering, diagrams, and cross-venue search.
+
 # Similarity Is Not Recurrence: Self-Normalized Occupancy Routing for Continual Offline Navigation
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 067d06c7a13fb071
 **Code**: [https://github.com/ChaofanSWUFE/OccRoute](https://github.com/ChaofanSWUFE/OccRoute)  
 **Area**: Reinforcement Learning  
 **Keywords**: continual offline reinforcement learning, spatial occupancy, task recurrence, policy routing, parameter masks  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/similarity_is_not_recurrence_self-normalized_occupancy_routing_for_continual_off/](https://en.papernotes.org/AAAI2027/reinforcement_learning/similarity_is_not_recurrence_self-normalized_occupancy_routing_for_continual_off/)  
 
 ## TL;DR
 

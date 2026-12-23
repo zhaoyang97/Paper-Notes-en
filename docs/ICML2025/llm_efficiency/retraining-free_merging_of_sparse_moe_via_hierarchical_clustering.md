@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b163ec0be1bb075
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/retraining-free_merging_of_sparse_moe_via_hierarchical_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/retraining-free_merging_of_sparse_moe_via_hierarchical_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retraining-Free Merging of Sparse MoE via Hierarchical Clustering
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.08589](https://arxiv.org/abs/2410.08589)  
 **Code**: [GitHub](https://github.com/wazenmai/HC-SMoE)  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Mixture-of-Experts, Expert Merging, Hierarchical Clustering, Model Compression, Retraining-Free
+**Keywords**: Sparse Mixture-of-Experts, Expert Merging, Hierarchical Clustering, Model Compression, Retraining-Free  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/retraining-free_merging_of_sparse_moe_via_hierarchical_clustering/](https://en.papernotes.org/ICML2025/llm_efficiency/retraining-free_merging_of_sparse_moe_via_hierarchical_clustering/)  
 
 ## TL;DR
 

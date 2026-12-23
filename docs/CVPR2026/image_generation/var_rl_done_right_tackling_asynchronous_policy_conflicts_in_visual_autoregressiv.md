@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c627c769615ed649
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAR RL Done Right: Tackling Asynchronous Policy Conflicts in Visual Autoregressive Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c627c769615ed649
 **Code**: https://github.com/ByteVisionLab/NextFlow  
 **Area**: Image Generation / Reinforcement Learning Alignment  
 **Keywords**: Visual Autoregressive (VAR), GRPO, Text Rendering, Credit Assignment, KL-regularized RL  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/](https://en.papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/)  
 
 ## TL;DR
 To address the issue where the number of query tokens per step fluctuates drastically during multi-scale generation in Visual Autoregressive (VAR) models—causing asynchronous policy conflicts when directly applying GRPO—this paper modifies GRPO with a three-component suite: Value as Middle Return (VMR), Per-Action Normalization Weighting (PANW), and Mask Propagation (MP). It boosts Nextflow's word accuracy from 0.55 to 0.78 in text rendering tasks and achieves SOTA on HPSv3 among diffusion-based baselines.

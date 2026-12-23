@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b79b70fb14e5858f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17978](https://arxiv.org/abs/2505.17978)  
 **Code**: [https://github.com/abril4416/AVerImaTeC](https://github.com/abril4416/AVerImaTeC)  
 **Area**: Fact-Checking / Multimodal
-**Keywords**: image-text verification, evidence retrieval, QA reasoning, multimodal verification, dataset
+**Keywords**: image-text verification, evidence retrieval, QA reasoning, multimodal verification, dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/](https://en.papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/)  
 
 ## TL;DR
 AVerImaTeC introduces the first image-text fact-checking dataset with complete evidence annotation — 1,297 real-world image-text claims, a 5-stage annotation pipeline (extraction → QA reasoning → sufficiency check → iterative refinement → second check), and temporally constrained evidence (to prevent temporal leakage). The baseline system achieves 82% accuracy with ground-truth evidence, but drops to 15–25% under automatic evidence retrieval, revealing the substantial challenges of image-text verification.

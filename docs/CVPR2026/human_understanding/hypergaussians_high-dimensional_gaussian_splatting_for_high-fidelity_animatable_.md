@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e96d2921f6799c62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/hypergaussians_high-dimensional_gaussian_splatting_for_high-fidelity_animatable_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/hypergaussians_high-dimensional_gaussian_splatting_for_high-fidelity_animatable_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperGaussians: High-Dimensional Gaussian Splatting for High-Fidelity Animatable Face Avatars
 
 **Conference**: CVPR 2026  
 **arXiv**: [2507.02803](https://arxiv.org/abs/2507.02803)  
 **Code**: [https://gserifi.github.io/HyperGaussians](https://gserifi.github.io/HyperGaussians)  
 **Area**: Human Understanding  
-**Keywords**: Gaussian Splatting, Face Avatar, High-Dimensional Gaussians, Facial Animation, Conditional Distribution
+**Keywords**: Gaussian Splatting, Face Avatar, High-Dimensional Gaussians, Facial Animation, Conditional Distribution  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/hypergaussians_high-dimensional_gaussian_splatting_for_high-fidelity_animatable_/](https://en.papernotes.org/CVPR2026/human_understanding/hypergaussians_high-dimensional_gaussian_splatting_for_high-fidelity_animatable_/)  
 
 ## TL;DR
 HyperGaussians is proposed to extend 3DGS to high-dimensional multivariate Gaussians. It models expression-dependent attribute variations through conditional distributions and utilizes an inverse covariance trick for efficient conditioning. As a plug-and-play module integrated into FlashAvatar and GaussianHeadAvatar, it significantly improves the quality of high-frequency details.

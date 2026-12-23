@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3dde38a5b9f812e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMGTex: One-stage Multi-style Facial Texture Reconstruction without Geometry Guidance
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.25778](https://arxiv.org/abs/2605.25778)  
 **Code**: https://github.com/xxx (To be released)  
 **Area**: Human Understanding  
-**Keywords**: Facial Texture Reconstruction, UV Texture, Geometry-free, Diffusion Transformer, Semantic Editing
+**Keywords**: Facial Texture Reconstruction, UV Texture, Geometry-free, Diffusion Transformer, Semantic Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/](https://en.papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/)  
 
 ## TL;DR
 OMGTex utilizes a DiT-based diffusion model to **directly** map facial images of any style to editable UV textures. It employs "gradient-guided alignment" during inference to correct UV structural misalignments and achieves partitioned editing through semantic attribution of attention blocks. The process remains **independent of 3D geometric priors** throughout, demonstrating robustness to occlusions and stylized inputs. It achieves SOTA performance on LPFF/CANVAS with a reconstruction time of 7 seconds per image.

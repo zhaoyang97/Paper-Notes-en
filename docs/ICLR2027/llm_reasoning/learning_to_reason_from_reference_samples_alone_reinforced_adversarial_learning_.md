@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 8aa3caaa5cdaffac
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason from Reference Samples Alone: Reinforced Adversarial Learning for Modern LLM Post-Training
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=IkNhrhBFe1](https://openreview.net/forum?id=IkNhrhBFe1)  
 **Code**: [https://github.com/EdisonScientific/prime-rl-adversarial-paper](https://github.com/EdisonScientific/prime-rl-adversarial-paper)  
 **Area**: Reasoning  
-**Keywords**: LLM Post-Training, Reinforced Adversarial Learning, Verifier-Free Reasoning, Co-Trained Judge, Inverse Reinforcement Learning
+**Keywords**: LLM Post-Training, Reinforced Adversarial Learning, Verifier-Free Reasoning, Co-Trained Judge, Inverse Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/](https://en.papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/)  
 
 ## TL;DR
 This paper introduces Reinforced Adversarial Learning (RAL), which co-trains an independently scalable LLM judge to turn reference final answers alone—without verifiers, rubrics, or reasoning traces—into a continuous RL reward, matching or surpassing RLVR on arithmetic, code, and chemistry tasks while outperforming frontier LLMs on NIH grant abstract generation.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7ac2ec8cf8bb4045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/kl_penalty_control_via_perturbation_for_direct_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/kl_penalty_control_via_perturbation_for_direct_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # KL Penalty Control via Perturbation for Direct Preference Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.13177](https://arxiv.org/abs/2502.13177)  
 **Code**: [GitHub](https://github.com/oddqueue/e-dpo)  
 **Area**: LLM (Other)  
-**Keywords**: DPO, KL penalty, preference optimization, instance-level adaptation, direct alignment, RLHF
+**Keywords**: DPO, KL penalty, preference optimization, instance-level adaptation, direct alignment, RLHF  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/kl_penalty_control_via_perturbation_for_direct_preference_optimization/](https://en.papernotes.org/NeurIPS2025/llm_nlp/kl_penalty_control_via_perturbation_for_direct_preference_optimization/)  
 
 ## TL;DR
 

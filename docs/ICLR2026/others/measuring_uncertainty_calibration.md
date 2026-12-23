@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8e08a95fa2c28b85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/measuring_uncertainty_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/measuring_uncertainty_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Uncertainty Calibration
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.13872](https://arxiv.org/abs/2512.13872)  
 **Code**: [GitHub](https://github.com/spotify-research/calibration)  
 **Area**: Machine Learning Theory / Calibration  
-**Keywords**: Calibration Error, Finite-sample Bound, Distribution-free, Bounded Variation, Kernel Estimation
+**Keywords**: Calibration Error, Finite-sample Bound, Distribution-free, Bounded Variation, Kernel Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/measuring_uncertainty_calibration/](https://en.papernotes.org/ICLR2026/others/measuring_uncertainty_calibration/)  
 
 ## TL;DR
 

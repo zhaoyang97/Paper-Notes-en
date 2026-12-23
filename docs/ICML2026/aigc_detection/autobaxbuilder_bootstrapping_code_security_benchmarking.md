@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d2b04aebead7da1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoBaxBuilder: Bootstrapping Code Security Benchmarking
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: d2b04aebead7da1f
 **Code**: https://github.com/eth-sri/autobaxbuilder  
 **Area**: Code Intelligence / Security Evaluation  
 **Keywords**: Code security evaluation, LLM-generated code, Automated benchmark construction, End-to-end security testing, BAXBENCH  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/](https://en.papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/)  
 
 ## TL;DR
 AUTOBAXBUILDER utilizes an LLM agent pipeline to automatically generate web backend security evaluation scenarios, functional tests, and end-to-end security tests. It reduces the cost of manually constructing BAXBENCH-style tasks by approximately 12x and constructs AUTOBAXBENCH, comprising 40 new scenarios, to evaluate the gap between functional correctness and security in contemporary code models.

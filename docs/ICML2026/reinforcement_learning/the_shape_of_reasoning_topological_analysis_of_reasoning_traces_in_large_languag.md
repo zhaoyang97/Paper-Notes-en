@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75d3b08647d5b022
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Shape of Reasoning: Topological Analysis of Reasoning Traces in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.20665](https://arxiv.org/abs/2510.20665)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Reasoning Evaluation / Explainability  
-**Keywords**: Reasoning Trace Evaluation, Topological Data Analysis, Persistent Homology, Smith-Waterman Alignment, AIME
+**Keywords**: Reasoning Trace Evaluation, Topological Data Analysis, Persistent Homology, Smith-Waterman Alignment, AIME  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/](https://en.papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/)  
 
 ## TL;DR
 This paper treats LLM chain-of-thought as a "point cloud" in embedding space. It uses Topological Data Analysis (TDA) to extract persistent homology features as an objective measure of reasoning quality. Experiments on the AIME dataset demonstrate that TDA features significantly outperform traditional graph statistics in predicting Smith-Waterman alignment scores (average $R^2=0.236$ vs. average $R^2=0.064$).

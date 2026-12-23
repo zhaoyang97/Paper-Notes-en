@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08aea3fbec56deed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clozing the Gap: Exploring Why Language Model Surprisal Outperforms Cloze Surprisal
 
 **Conference**: ACL2026  
 **arXiv**: [2601.09886](https://arxiv.org/abs/2601.09886)  
 **Code**: https://github.com/sathvikn/cloze-surprisal  
 **Area**: NLP Understanding / Psycholinguistics / LM surprisal  
-**Keywords**: cloze surprisal, LM surprisal, reading time, language prediction, cognitive modeling
+**Keywords**: cloze surprisal, LM surprisal, reading time, language prediction, cognitive modeling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/](https://en.papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/)  
 
 ## TL;DR
 The paper systematically compares cloze responses and GPT-2 surprisal regarding their explanatory power for human word-by-word reading times. Through three types of probabilistic interventions, it demonstrates that the advantage of LM surprisal primarily stems from higher probability resolution, the ability to distinguish semantically similar words, and the assignment of fine-grained probabilities to low-frequency words.

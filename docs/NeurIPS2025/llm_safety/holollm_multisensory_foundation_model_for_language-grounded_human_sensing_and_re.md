@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0ccfdf9da764377c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/holollm_multisensory_foundation_model_for_language-grounded_human_sensing_and_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/holollm_multisensory_foundation_model_for_language-grounded_human_sensing_and_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # HoloLLM: Multisensory Foundation Model for Language-Grounded Human Sensing and Reasoning
 
 **Conference**: NEURIPS2025  
@@ -23,6 +26,7 @@ content_hash: 0ccfdf9da764377c
 **Code**: [NTUMARS/HoloLLM](https://github.com/NTUMARS/HoloLLM)  
 **Area**: Autonomous Driving  
 **Keywords**: Multimodal LLM, Human Sensing, LiDAR, mmWave, WiFi, Modality Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/holollm_multisensory_foundation_model_for_language-grounded_human_sensing_and_re/](https://en.papernotes.org/NeurIPS2025/llm_safety/holollm_multisensory_foundation_model_for_language-grounded_human_sensing_and_re/)  
 
 ## TL;DR
 This paper proposes HoloLLM, the first framework to integrate rare sensing modalities — including LiDAR, infrared, mmWave radar, and WiFi — into a multimodal large language model (MLLM). Through a Universal Modality-Injection Projector (UMIP), HoloLLM achieves efficient alignment between sensing modalities and text under data-scarce conditions, improving human action QA and captioning by approximately 30% over existing MLLMs.

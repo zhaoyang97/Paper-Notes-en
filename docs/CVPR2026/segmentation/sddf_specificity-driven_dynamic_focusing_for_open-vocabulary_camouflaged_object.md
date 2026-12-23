@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c89644e3b211abb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/sddf_specificity-driven_dynamic_focusing_for_open-vocabulary_camouflaged_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/sddf_specificity-driven_dynamic_focusing_for_open-vocabulary_camouflaged_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDDF: Specificity-Driven Dynamic Focusing for Open-Vocabulary Camouflaged Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26109](https://arxiv.org/abs/2603.26109)  
 **Code**: [https://github.com/Zh1fen/SDDF](https://github.com/Zh1fen/SDDF)  
 **Area**: Image Segmentation  
-**Keywords**: Open-vocabulary object detection, Camouflaged object detection, Vision-language models, Fine-grained description, Dynamic focusing
+**Keywords**: Open-vocabulary object detection, Camouflaged object detection, Vision-language models, Fine-grained description, Dynamic focusing  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/sddf_specificity-driven_dynamic_focusing_for_open-vocabulary_camouflaged_object/](https://en.papernotes.org/CVPR2026/segmentation/sddf_specificity-driven_dynamic_focusing_for_open-vocabulary_camouflaged_object/)  
 
 ## TL;DR
 

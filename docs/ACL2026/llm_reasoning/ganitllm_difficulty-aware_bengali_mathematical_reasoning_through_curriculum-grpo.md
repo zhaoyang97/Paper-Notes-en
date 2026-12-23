@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 831dd597a859a509
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # GanitLLM: Difficulty-Aware Bengali Mathematical Reasoning through Curriculum-GRPO
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.06767](https://arxiv.org/abs/2601.06767)  
 **Code**: [Website](https://dipta007.github.io/GanitLLM/)  
 **Area**: Low-Resource Language Reasoning / Mathematical Reasoning  
-**Keywords**: Bengali Mathematical Reasoning, Curriculum Learning, GRPO Cold Start, Difficulty-Awareness, Low-Resource Languages
+**Keywords**: Bengali Mathematical Reasoning, Curriculum Learning, GRPO Cold Start, Difficulty-Awareness, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/](https://en.papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/)  
 
 ## TL;DR
 

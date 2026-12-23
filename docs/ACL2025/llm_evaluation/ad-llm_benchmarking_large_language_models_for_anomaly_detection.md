@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dae1e3a8a22a52a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/ad-llm_benchmarking_large_language_models_for_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/ad-llm_benchmarking_large_language_models_for_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # AD-LLM: Benchmarking Large Language Models for Anomaly Detection
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.11142](https://arxiv.org/abs/2412.11142)  
 **Code**: [GitHub](https://github.com/USC-FORTIS/AD-LLM)  
 **Area**: LLM Evaluation  
-**Keywords**: Anomaly Detection, LLM Benchmark, Zero-shot Detection, Data Augmentation, Model Selection
+**Keywords**: Anomaly Detection, LLM Benchmark, Zero-shot Detection, Data Augmentation, Model Selection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/ad-llm_benchmarking_large_language_models_for_anomaly_detection/](https://en.papernotes.org/ACL2025/llm_evaluation/ad-llm_benchmarking_large_language_models_for_anomaly_detection/)  
 
 ## TL;DR
 

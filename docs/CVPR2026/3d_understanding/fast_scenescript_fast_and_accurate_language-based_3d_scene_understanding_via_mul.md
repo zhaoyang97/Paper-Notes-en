@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb4196c415c300ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/fast_scenescript_fast_and_accurate_language-based_3d_scene_understanding_via_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/fast_scenescript_fast_and_accurate_language-based_3d_scene_understanding_via_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast SceneScript: Fast and Accurate Language-Based 3D Scene Understanding via Multi-Token Prediction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.05597](https://arxiv.org/abs/2512.05597)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D scene understanding, multi-token prediction, structured language models, inference acceleration, self-speculative decoding
+**Keywords**: 3D scene understanding, multi-token prediction, structured language models, inference acceleration, self-speculative decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/fast_scenescript_fast_and_accurate_language-based_3d_scene_understanding_via_mul/](https://en.papernotes.org/CVPR2026/3d_understanding/fast_scenescript_fast_and_accurate_language-based_3d_scene_understanding_via_mul/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: df282e0a633d7f4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tandem: Riding Together with Large and Small Language Models for Efficient Reasoning
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: df282e0a633d7f4f
 **Code**: https://github.com/Applied-Machine-Learning-Lab/ACL2026_Tandem  
 **Area**: LLM Reasoning / Model Collaboration / Reasoning Efficiency  
 **Keywords**: Large and small model collaboration, structured thought prompting, reasoning acceleration, uncertainty estimation, cost-aware routing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/](https://en.papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/)  
 
 ## TL;DR
 Tandem enables large models to generate only four types of short reasoning clues—Goal, Planning, Retrieval, and Action—while a small model uses perplexity and entropy to judge clue sufficiency and complete the answer. On MATH, GSM8K, and HumanEval, it achieves or exceeds the performance of standalone large models using approximately 60% of the computational cost.

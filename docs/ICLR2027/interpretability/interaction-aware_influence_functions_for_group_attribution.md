@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 0d603ec0fb9bd016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interaction-Aware Influence Functions for Group Attribution
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.15675](https://arxiv.org/abs/2605.15675)  
 **OpenReview**: [https://openreview.net/forum?id=aZ4BU8bGIL](https://openreview.net/forum?id=aZ4BU8bGIL)  
 **Area**: Interpretability  
-**Keywords**: Influence Functions, Group Attribution, Data Selection, Second-Order Expansion, Instruction Tuning
+**Keywords**: Influence Functions, Group Attribution, Data Selection, Second-Order Expansion, Instruction Tuning  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/](https://en.papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/)  
 
 ## TL;DR
 By expanding the target function to second order around the trained parameters, this paper augments standard additive influence functions with a pairwise target-curvature interaction term, improving leave-group-out retraining correlation by up to 0.67 across six small-scale benchmarks and raising Llama-3.1-8B instruction-tuning data selection to 66.85 average score across seven tasks (+9.54 over additive influence).

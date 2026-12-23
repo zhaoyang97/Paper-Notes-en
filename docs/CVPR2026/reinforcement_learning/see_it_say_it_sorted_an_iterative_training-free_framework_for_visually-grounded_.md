@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43625e0de62a59c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/see_it_say_it_sorted_an_iterative_training-free_framework_for_visually-grounded_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/see_it_say_it_sorted_an_iterative_training-free_framework_for_visually-grounded_/) for clean math rendering, diagrams, and cross-venue search.
+
 # See It, Say It, Sorted: An Iterative Training-Free Framework for Visually-Grounded Multimodal Reasoning in LVLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21497](https://arxiv.org/abs/2602.21497)  
 **Code**: [GitHub](https://github.com/uuuuZYC/See-It-Say-It-Sorted)  
 **Area**: Reinforcement Learning  
-**Keywords**: ECRD, visual grounding, hallucination mitigation, training-free, evidence pool
+**Keywords**: ECRD, visual grounding, hallucination mitigation, training-free, evidence pool  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/see_it_say_it_sorted_an_iterative_training-free_framework_for_visually-grounded_/](https://en.papernotes.org/CVPR2026/reinforcement_learning/see_it_say_it_sorted_an_iterative_training-free_framework_for_visually-grounded_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b85a035e7276a1cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Signals Are Not States: Neuro-Symbolic Safeguards for Culturally Aware Classroom AI
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.22793](https://arxiv.org/abs/2603.22793)  
 **Code**: None (Position/Method paper, implementation not open-sourced)  
 **Area**: Safety  
-**Keywords**: Classroom AI, Stereotypes, Neuro-symbolic, Cultural Scope, Deferral
+**Keywords**: Classroom AI, Stereotypes, Neuro-symbolic, Cultural Scope, Deferral  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/](https://en.papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/)  
 
 ## TL;DR
 The paper argues that classroom AI should not directly interpret culturally contextualized signals such as "silence, averted gaze, or code-switching" as educational judgments like "low engagement, inattention, or low ability." It proposes the NSCR neuro-symbolic framework: mapping multimodal signals into typed facts with uncertainty, provenance, and **cultural scope**, followed by executable reasoning and governance policies to generate evidence-based claims, while **actively deferring (DEFER)** when evidence is insufficient or stereotype risks are high.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ca7af66840c2038
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # UrbanFeel: A Comprehensive Benchmark for Temporal and Perceptual Understanding of City Scenes through Human Perspective
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OtLC2JNGZf](https://openreview.net/forum?id=OtLC2JNGZf)  
 **Code**: https://github.com/Hejun0915/UrbanFeel  
 **Area**: Multimodal VLM  
-**Keywords**: Urban street view understanding, Multimodal benchmark, Temporal changes, Human perception, Subjective environmental assessment
+**Keywords**: Urban street view understanding, Multimodal benchmark, Temporal changes, Human perception, Subjective environmental assessment  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/](https://en.papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/)  
 
 ## TL;DR
 UrbanFeel establishes a multimodal large model evaluation benchmark for urban street views. Using 11 tasks and 14.3K visual question-answering samples, it simultaneously examines static scene recognition, long-term temporal change understanding, and subjective perception consistency across dimensions like safety, aesthetics, wealth, and liveliness. The study finds that while current MLLMs approach human levels in single-frame subjective judgment, they significantly lag in cross-temporal sorting and urban evolution reasoning.

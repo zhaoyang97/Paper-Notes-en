@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86a3ddba1c8804c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChunQiuTR: Time-Keyed Temporal Retrieval in Classical Chinese Annals
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.06997](https://arxiv.org/abs/2604.06997)  
 **Code**: [https://github.com/xbdxwyh/ChunQiuTR](https://github.com/xbdxwyh/ChunQiuTR)  
 **Area**: Information Retrieval / Temporal Retrieval  
-**Keywords**: Temporal Retrieval, Classical Chinese, Calendar Encoding, Bi-Encoder, RAG
+**Keywords**: Temporal Retrieval, Classical Chinese, Calendar Encoding, Bi-Encoder, RAG  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/](https://en.papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/)  
 
 ## TL;DR
 This paper proposes ChunQiuTR, the first time-keyed retrieval benchmark based on non-Gregorian calendars, constructed from the *Spring and Autumn Annals* and its commentary tradition. It introduces the Calendar-Temporal Dual-Encoder (CTD), which achieves time-aware retrieval through Fourier absolute calendar contexts and relative offset biases, significantly outperforming pure semantic baselines.

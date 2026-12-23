@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f359c3b1aa7fe43a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeSliver: Symbolic-Linear Decomposition for Explainable Time Series Classification
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21289](https://arxiv.org/abs/2601.21289)  
 **Code**: [GitHub](https://github.com/pandeyakash23/TimeSliver)  
 **Area**: Time Series / Explainability  
-**Keywords**: Temporal Attribution, Symbolic Abstraction, Linear Combination, Explainable Classification, Positive/Negative Attribution
+**Keywords**: Temporal Attribution, Symbolic Abstraction, Linear Combination, Explainable Classification, Positive/Negative Attribution  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/](https://en.papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/)  
 
 ## TL;DR
 The authors propose TimeSliver, an interpretability-driven deep learning framework that jointly utilizes raw time series data and symbolic abstractions (binning) to construct representations aligned with the original temporal structure. Each element linearly encodes the contribution of the corresponding time interval to the final prediction, enabling the derivation of positive/negative attribution scores for each time point. The method exceeds other approaches by 11% in temporal attribution accuracy across 7 datasets while matching SOTA prediction performance on 26 UEA benchmarks.

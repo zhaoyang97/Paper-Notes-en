@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfab4501fb9b5dc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient DP-SGD for LLMs with Randomized Clipping
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24879](https://arxiv.org/abs/2605.24879)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: DP-SGD, Randomized Clipping, Stochastic Trace Estimation, Hutchinson, Long-context LLM
+**Keywords**: DP-SGD, Randomized Clipping, Stochastic Trace Estimation, Hutchinson, Long-context LLM  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/](https://en.papernotes.org/ICML2026/llm_safety/efficient_dp-sgd_for_llms_with_randomized_clipping/)  
 
 ## TL;DR
 This paper proposes DP-SGD-RC, which replaces the exact per-sample gradient norm computation in DP-SGD with Hutchinson / Hutch++ stochastic trace estimation. This reduces the clipping memory overhead for long-context LLM training from $O(B\min\{T^2,d^2\})$ to $O(BkT+kp)$. Accompanied by a tight $f$-DP analysis based on a chi-squared mixture envelope CDF, the method maintains accuracy in Llama-3.2-1B long-context fine-tuning while reducing peak memory of the largest linear layer by approximately 40% and saving about 2× FLOPs.

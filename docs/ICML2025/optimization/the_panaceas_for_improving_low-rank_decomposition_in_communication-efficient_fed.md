@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 913ed4bc6b38d5e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/the_panaceas_for_improving_low-rank_decomposition_in_communication-efficient_fed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/the_panaceas_for_improving_low-rank_decomposition_in_communication-efficient_fed/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Panaceas for Improving Low-Rank Decomposition in Communication-Efficient Federated Learning
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: 913ed4bc6b38d5e7
 **Authors**: Shiwei Li, Xiandi Luo, Haozhao Wang, Xing Tang, Shijie Xu, Weihong Luo, Yuhua Li, Xiuqiang He, Ruixuan Li  
 **Code**: [GitHub](https://github.com/Leopold1423/fedmud-icml25)  
 **Area**: Optimization  
-**Keywords**: federated learning, low-rank decomposition, communication efficiency, Kronecker decomposition, model aggregation
+**Keywords**: federated learning, low-rank decomposition, communication efficiency, Kronecker decomposition, model aggregation  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/the_panaceas_for_improving_low-rank_decomposition_in_communication-efficient_fed/](https://en.papernotes.org/ICML2025/optimization/the_panaceas_for_improving_low-rank_decomposition_in_communication-efficient_fed/)  
 
 ## TL;DR
 

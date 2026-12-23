@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b0410297086c41d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Stochastic Approximation Algorithms for Fairness-Constrained Training of Deep Neural Networks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JxmjzC6syB](https://openreview.net/forum?id=JxmjzC6syB)  
 **Code**: https://github.com/humancompatible/train  
 **Area**: Safety  
-**Keywords**: Fairness constraints, constrained ERM, stochastic approximation, augmented Lagrangian, benchmark
+**Keywords**: Fairness constraints, constrained ERM, stochastic approximation, augmented Lagrangian, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/)  
 
 ## TL;DR
 This paper formalizes the "training of fair deep networks" as a **stochastic optimization problem with inequality constraints** (specifically, loss differences between subgroups). It points out that no existing algorithm currently provides convergence guarantees across the full spectrum of "stochastic + inequality + non-convex + non-smooth" scenarios. Consequently, it selects three types of stochastic approximation algorithms from the literature that best fit this scenario but lacked implementation, integrates them into a Python toolbox, and provides the first systematic comparison of their optimization performance and fairness behavior on large-scale real-world US Census data (Folktables/ACSIncome).

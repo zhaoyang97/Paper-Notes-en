@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98e968ead6eaa191
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/m4-rag_a_massive-scale_multilingual_multi-cultural_multimodal_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/m4-rag_a_massive-scale_multilingual_multi-cultural_multimodal_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # M4-RAG: A Massive-Scale Multilingual Multi-Cultural Multimodal RAG
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.05959](https://arxiv.org/abs/2512.05959)  
 **Code**: [https://github.com/davidanugraha/M4-RAG](https://github.com/davidanugraha/M4-RAG)  
 **Area**: Information Retrieval  
-**Keywords**: Retrieval-Augmented Generation, Multilingual, Multicultural, Visual Question Answering, Multimodal Retrieval
+**Keywords**: Retrieval-Augmented Generation, Multilingual, Multicultural, Visual Question Answering, Multimodal Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/m4-rag_a_massive-scale_multilingual_multi-cultural_multimodal_rag/](https://en.papernotes.org/CVPR2026/multimodal_vlm/m4-rag_a_massive-scale_multilingual_multi-cultural_multimodal_rag/)  
 
 ## TL;DR
 

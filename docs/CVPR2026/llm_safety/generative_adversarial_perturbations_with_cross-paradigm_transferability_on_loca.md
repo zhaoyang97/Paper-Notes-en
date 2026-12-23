@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ea1364c0f80896a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Adversarial Perturbations with Cross-paradigm Transferability on Localized Crowd Counting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24821](https://arxiv.org/abs/2603.24821)  
 **Code**: [https://github.com/simurgh7/CrowdGen](https://github.com/simurgh7/CrowdGen)  
 **Area**: Safety  
-**Keywords**: Adversarial attack, Crowd counting, Cross-paradigm transferability, Generative adversarial perturbations, Black-box attack
+**Keywords**: Adversarial attack, Crowd counting, Cross-paradigm transferability, Generative adversarial perturbations, Black-box attack  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/](https://en.papernotes.org/CVPR2026/llm_safety/generative_adversarial_perturbations_with_cross-paradigm_transferability_on_loca/)  
 
 ## TL;DR
 The paper proposes CrowdGen, the first adversarial attack framework with cross-paradigm (density map + point regression) transferability. By utilizing a lightweight UNet generator and a multi-task loss (logit suppression + density suppression + GradCAM guidance + frequency domain constraints), it achieves high transferability (TR up to 1.69) across seven SOTA crowd counting models while maintaining visual stealthiness (~19dB PSNR), increasing the attack MAE by 7x on average.

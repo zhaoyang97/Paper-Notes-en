@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e96f11a0a1de2215
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Photo-Guided Tooth Segmentation on 3D Oral Scan Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Photo-Guided_Tooth_Segmentation_on_3D_Oral_Scan_Model_CVPR_2026_paper.html)  
 **Code**: To be confirmed (the paper states the dataset will be made public)  
 **Area**: Medical Imaging  
-**Keywords**: Tooth segmentation, intraoral scan, cross-modal fusion, multi-view, contrastive learning
+**Keywords**: Tooth segmentation, intraoral scan, cross-modal fusion, multi-view, contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/](https://en.papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/)  
 
 ## TL;DR
 PMTSeg, for the first time, feeds intraoral photos as "texture add-ons" to the tooth segmentation network of 3D intraoral scan (IOS) models. It aligns photos to the 3D mesh via a differentiable camera alignment module, adaptively fuses an arbitrary number of photos using a gated mechanism, and propagates semantics from visible to invisible regions via contrastive consistency. This approach achieves a new SOTA of 96.17 mIoU / 92.53 B-IoU, particularly excelling in geometrically challenging areas such as interproximal contacts and tooth-gingiva interfaces.

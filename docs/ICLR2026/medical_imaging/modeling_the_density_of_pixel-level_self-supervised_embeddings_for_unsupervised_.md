@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7e16a0a15648ad77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling the Density of Pixel-level Self-supervised Embeddings for Unsupervised Pathology Segmentation in Medical CT
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7e16a0a15648ad77
 **Code**: [https://github.com/mishgon/screener](https://github.com/mishgon/screener)  
 **Area**: Medical Imaging / Unsupervised Anomaly Segmentation / Self-supervised Representation Learning  
 **Keywords**: UVAS, Density Estimation, Dense Self-supervised Learning, 3D CT, Pathology Segmentation, Mask-invariant Condition  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/](https://en.papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/)  
 
 ## TL;DR
 This paper proposes Screener: replacing ImageNet pre-trained features with dense self-supervised learning and replacing manual sinusoidal positional encodings with "mask-invariant" learnable conditional variables. This approach renders the density-based Unsupervised Visual Anomaly Segmentation (UVAS) framework fully self-supervised. After training on 30,000 unlabeled CT scans, it significantly outperforms existing UVAS methods on a multi-pathology test set of 1,820 cases.

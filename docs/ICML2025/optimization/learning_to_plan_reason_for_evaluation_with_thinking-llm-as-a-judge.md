@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c88cc3fcfb24cdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/learning_to_plan_reason_for_evaluation_with_thinking-llm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/learning_to_plan_reason_for_evaluation_with_thinking-llm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Plan & Reason for Evaluation with Thinking-LLM-as-a-Judge
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18099](https://arxiv.org/abs/2501.18099)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: LLM-as-a-Judge, Preference Optimization, Chain-of-Thought, Evaluation Planning, Self-Training
+**Keywords**: LLM-as-a-Judge, Preference Optimization, Chain-of-Thought, Evaluation Planning, Self-Training  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/learning_to_plan_reason_for_evaluation_with_thinking-llm-as-a-judge/](https://en.papernotes.org/ICML2025/optimization/learning_to_plan_reason_for_evaluation_with_thinking-llm-as-a-judge/)  
 
 ## TL;DR
 

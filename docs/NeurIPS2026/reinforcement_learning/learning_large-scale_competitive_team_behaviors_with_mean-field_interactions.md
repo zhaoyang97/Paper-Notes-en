@@ -13,13 +13,17 @@ date: 2026-10-25
 content_hash: 5d67d2ea909b7f5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Large-Scale Competitive Team Behaviors with Mean-Field Interactions
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2504.21164](https://arxiv.org/abs/2504.21164)  
 **Code**: [https://github.com/bhavini-jeloka/mf-env](https://github.com/bhavini-jeloka/mf-env)  
 **Area**: Reinforcement Learning  
-**Keywords**: Mean-Field Games, Multi-Agent Reinforcement Learning, Zero-Sum Team Games, Partial Observability, Decentralized Consensus
+**Keywords**: Mean-Field Games, Multi-Agent Reinforcement Learning, Zero-Sum Team Games, Partial Observability, Decentralized Consensus  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/)  
 
 ## TL;DR
 To overcome the exponential scalability bottleneck in large-scale team competitions, this paper introduces MF-MAPPO, combining a minimally informed critic with shared team actors trained directly in finite-population simulators, and extends it to partially observable domains via gradient regularization and dynamic-projected consensus.

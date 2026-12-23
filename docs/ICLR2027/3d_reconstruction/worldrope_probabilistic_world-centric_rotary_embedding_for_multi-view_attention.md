@@ -14,6 +14,9 @@ date: 2026-12-19
 content_hash: 0ca29642b154a386
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldRoPE: Probabilistic World-Centric Rotary Embedding for Multi-View Attention
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: 0ca29642b154a386
 **OpenReview**: [https://openreview.net/forum?id=lDfs80UfAL](https://openreview.net/forum?id=lDfs80UfAL)  
 **Paper**: [Project Page](https://mjmjeong.github.io/WorldRoPE)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-View Attention, RoPE, 3D Gaussian Primitives, Novel View Synthesis, Feed-Forward 3D Reconstruction
+**Keywords**: Multi-View Attention, RoPE, 3D Gaussian Primitives, Novel View Synthesis, Feed-Forward 3D Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/](https://en.papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/)  
 
 ## TL;DR
 WorldRoPE back-projects each patch token at every Transformer layer into a mixture of world-space volumetric Gaussian primitives and integrates RoPE in closed form over their projections into the query view, achieving consistent gains across novel view synthesis (+0.49 dB PSNR on RE10K), stereo depth estimation, and feed-forward 3D reconstruction without rasterizing or warping token features.

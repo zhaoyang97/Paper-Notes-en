@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d0a02848bc6fb419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thompson Sampling via Fine-Tuning of LLMs
 
 - **Conference**: ICLR 2026
@@ -16,6 +19,7 @@ content_hash: d0a02848bc6fb419
 - **Code**: [GitHub](https://github.com/IBM/thompson-sampling-via-fine-tuning-of-llms)
 - **Area**: Medical Imaging
 - **Keywords**: Thompson Sampling, Bayesian Optimization, LLM Fine-Tuning, Probability of Maximality, VBOS
+- **Web**: [https://en.papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/](https://en.papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/)
 
 ## TL;DR
 

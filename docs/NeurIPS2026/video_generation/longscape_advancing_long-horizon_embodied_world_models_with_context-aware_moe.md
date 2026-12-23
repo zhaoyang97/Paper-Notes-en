@@ -14,6 +14,9 @@ date: 2026-10-26
 content_hash: 68b1f47792220ff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongScape: Advancing Long-Horizon Embodied World Models with Context-Aware MoE
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 68b1f47792220ff3
 **Code**: [https://github.com/tsinghua-fib-lab/Longscape](https://github.com/tsinghua-fib-lab/Longscape)  
 **Area**: Video Generation  
 **Keywords**: Embodied World Models / Long-Horizon Video Generation / Hybrid Diffusion-Autoregressive / Action-Guided Chunking / Context-Aware MoE (CMoE)  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/](https://en.papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/)  
 
 ## TL;DR
 LongScape proposes an embodied world model combining intra-chunk diffusion denoising with inter-chunk causal autoregression, introducing an action-prior-guided variable-length chunking mechanism and a Context-Aware Mixture-of-Experts (CMoE) framework to achieve visually coherent long-horizon generation across 15 iterative rollouts.

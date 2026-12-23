@@ -15,13 +15,17 @@ tags:
 - Q-Guided Sampling
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Flow Map Policies with Optimal $Q$-Guidance
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.12416](https://arxiv.org/abs/2605.12416)  
 **Paper**: [https://arxiv.org/abs/2605.12416](https://arxiv.org/abs/2605.12416)  
 **Area**: Reinforcement Learning  
-**Keywords**: Reinforcement Learning, Offline-to-Online RL, Flow Map Policies, Trust-Region Optimization, Q-Guided Sampling
+**Keywords**: Reinforcement Learning, Offline-to-Online RL, Flow Map Policies, Trust-Region Optimization, Q-Guided Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/)  
 
 ## TL;DR
 This paper introduces flow map policies and theoretically derives an analytically optimal closed-form learning target (FMQ) for online adaptation under critic trust-region guidance, alongside an inference-time search algorithm (QGBS), achieving state-of-the-art offline-to-online control with one-step action generation.

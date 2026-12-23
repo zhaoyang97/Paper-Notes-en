@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97b787d12fd372fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Raw Detection Scores: Markov-Informed Calibration for Boosting Machine-Generated Text Detection
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Lzwkeg2o2z](https://openreview.net/forum?id=Lzwkeg2o2z)  
 **Code**: https://github.com/tmlr-group/MRF_Calibration  
 **Area**: Machine-Generated Text Detection / AIGC Detection  
-**Keywords**: MGT Detection, Score Calibration, Markov Random Field, Mean-Field Approximation, Metric-based Detectors
+**Keywords**: MGT Detection, Score Calibration, Markov Random Field, Mean-Field Approximation, Metric-based Detectors  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/](https://en.papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/)  
 
 ## TL;DR
 This paper argues that token-level scores of mainstream "metric-based" machine-generated text (MGT) detectors are contaminated by the randomness of LLM sampling. It utilizes Markov Random Fields (MRF) to characterize two patterns: "neighbor similarity" and "initial instability." Through mean-field approximation, this is implemented as a lightweight iterative component with only 2x2 parameters that can be layered onto any existing detector. It significantly boosts the AUROC of various baseline detectors with almost no additional overhead (e.g., increasing DetectGPT's AUROC on the Essay dataset from 44% to 92%).

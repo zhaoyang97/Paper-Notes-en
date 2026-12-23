@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8702dbb08389f26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/occufly_a_3d_vision_benchmark_for_semantic_scene_completion_from_the_aerial_pers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/occufly_a_3d_vision_benchmark_for_semantic_scene_completion_from_the_aerial_pers/) for clean math rendering, diagrams, and cross-venue search.
+
 # OccuFly: A 3D Vision Benchmark for Semantic Scene Completion from the Aerial Perspective
 
 **Conference**: CVPR 2026 (Oral)  
 **arXiv**: [2512.20770](https://arxiv.org/abs/2512.20770)  
 **Code**: [https://github.com/markus-42/occufly](https://github.com/markus-42/occufly) (Available, code release pending)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: Semantic Scene Completion, Aerial Perspective, UAV, Benchmark Dataset, Depth Estimation
+**Keywords**: Semantic Scene Completion, Aerial Perspective, UAV, Benchmark Dataset, Depth Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/occufly_a_3d_vision_benchmark_for_semantic_scene_completion_from_the_aerial_pers/](https://en.papernotes.org/CVPR2026/autonomous_driving/occufly_a_3d_vision_benchmark_for_semantic_scene_completion_from_the_aerial_pers/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dab465f52c5e902b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAIR: Enabling Deep Learning for Protein-Ligand Interactions with a Synthetic Structural Dataset
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qgk2F6jxH4](https://openreview.net/forum?id=qgk2F6jxH4)  
 **Code**: Data will be released upon acceptance (link omitted for anonymous review)  
 **Area**: Computational Biology / Drug Discovery / Protein-Ligand Interactions / Structural Datasets  
-**Keywords**: Binding Affinity Prediction, Protein-Ligand Complexes, Synthetic Structural Data, cofolding, IC50
+**Keywords**: Binding Affinity Prediction, Protein-Ligand Complexes, Synthetic Structural Data, cofolding, IC50  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/](https://en.papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/)  
 
 ## TL;DR
 SAIR utilizes the Boltz-1x cofolding model to fold 1.049 million protein-ligand complexes curated from ChEMBL/BindingDB, constructing the largest 3D protein-ligand structural dataset to date with experimental activity labels (5.24 million structures). Based on this, a systematic evaluation of various binding affinity prediction methods reveals that existing models lack generalization capabilities on synthetic structures, highlighting an urgent need for targeted fine-tuning.

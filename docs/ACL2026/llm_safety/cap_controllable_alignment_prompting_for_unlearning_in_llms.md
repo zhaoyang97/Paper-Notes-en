@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d022fda23826cb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/cap_controllable_alignment_prompting_for_unlearning_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/cap_controllable_alignment_prompting_for_unlearning_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAP: Controllable Alignment Prompting for Unlearning in LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21251](https://arxiv.org/abs/2604.21251)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: LLM Unlearning, Prompt-driven, Reinforcement Learning, Controllable Alignment, Knowledge Elimination
+**Keywords**: LLM Unlearning, Prompt-driven, Reinforcement Learning, Controllable Alignment, Knowledge Elimination  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/cap_controllable_alignment_prompting_for_unlearning_in_llms/](https://en.papernotes.org/ACL2026/llm_safety/cap_controllable_alignment_prompting_for_unlearning_in_llms/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f06617531186fb3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PatientVLM Meets DocVLM: Pre-Consultation Dialogue Between Vision-Language Models for Efficient Diagnosis
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.10945](https://arxiv.org/abs/2601.10945)  
 **Code**: [https://vl2g.github.io/projects/pcdf](https://vl2g.github.io/projects/pcdf)  
 **Area**: Multimodal VLM
-**Keywords**: Medical Diagnosis, Vision-Language Models, Doctor-Patient Dialogue Simulation, Multi-turn Dialogue, Data Augmentation
+**Keywords**: Medical Diagnosis, Vision-Language Models, Doctor-Patient Dialogue Simulation, Multi-turn Dialogue, Data Augmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/](https://en.papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/)  
 
 ## TL;DR
 This paper proposes PCDF (Pre-Consultation Dialogue Framework), which simulates realistic doctor-patient dialogue through two VLMs in role-play — DocVLM asks questions and PatientVLM answers — to generate image-dialogue-diagnosis triplets for fine-tuning DocVLM. The framework achieves an average F1 improvement of 11.48 percentage points across four medical imaging benchmarks without relying on real clinical dialogue data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21091085cc0c2adf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iris: Integrating Language into Diffusion-based Monocular Depth Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Iris_Integrating_Language_into_Diffusion_based_Monocular_Depth_Estimation_CVPR_2026_paper.html)  
 **Code**: [Project Page Iris-website](https://adonis-galaxy.github.io/Iris-website/)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Diffusion Models, Language Conditioning, Vision-Language, Text-guidance
+**Keywords**: Monocular Depth Estimation, Diffusion Models, Language Conditioning, Vision-Language, Text-guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/](https://en.papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/)  
 
 ## TL;DR
 Iris systematically validates a naive hypothesis: feeding additional text descriptions of scene objects into a diffusion-based monocular depth estimator leverages the "text $\leftrightarrow$ 3D scene" conditional distribution learned during text-to-image pre-training. This reduces the depth solution space, leading to overall zero-shot accuracy improvements across three diffusion MDEs (Marigold, Lotus, and E2E-FT), particularly for small objects and blurry regions, while also accelerating training and inference convergence.

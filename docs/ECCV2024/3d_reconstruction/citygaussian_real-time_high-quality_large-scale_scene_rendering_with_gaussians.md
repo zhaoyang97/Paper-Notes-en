@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdcc7298108f4738
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # CityGaussian: Real-Time High-Quality Large-Scale Scene Rendering with Gaussians
 
 **Conference**: ECCV2024  
 **arXiv**: [2404.01133](https://arxiv.org/abs/2404.01133)  
 **Code**: [dekuliutesla/citygs](https://github.com/DekuLiuTesworworla/citygs)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Large-Scale Scene Reconstruction, Level-of-Detail, Divide-and-Conquer, novel view synthesis
+**Keywords**: 3D Gaussian Splatting, Large-Scale Scene Reconstruction, Level-of-Detail, Divide-and-Conquer, novel view synthesis  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/](https://en.papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/)  
 
 ## TL;DR
 

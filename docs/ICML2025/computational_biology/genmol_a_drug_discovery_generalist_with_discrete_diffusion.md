@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddd7bdb8be4fb5d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/genmol_a_drug_discovery_generalist_with_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/genmol_a_drug_discovery_generalist_with_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenMol: A Drug Discovery Generalist with Discrete Diffusion
 
 **Conference**: ICML2025  
 **arXiv**: [2501.06158](https://arxiv.org/abs/2501.06158)  
 **Code**: [NVIDIA-Digital-Bio/genmol](https://github.com/NVIDIA-Digital-Bio/genmol)  
 **Area**: Drug Discovery / Molecule Generation  
-**Keywords**: Discrete Diffusion Models, SAFE Molecular Representation, Fragment Remasking, Molecular Optimization, Drug Design
+**Keywords**: Discrete Diffusion Models, SAFE Molecular Representation, Fragment Remasking, Molecular Optimization, Drug Design  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/genmol_a_drug_discovery_generalist_with_discrete_diffusion/](https://en.papernotes.org/ICML2025/computational_biology/genmol_a_drug_discovery_generalist_with_discrete_diffusion/)  
 
 ## TL;DR
 This work proposes GenMol, a generalist molecular generation framework based on Masked Discrete Diffusion, which generates SAFE sequences via non-autoregressive bidirectional parallel decoding. By introducing fragment remasking and Molecular Context Guidance (MCG), it covers four major drug discovery scenarios: de novo generation, fragment-constrained generation, target-directed hit generation, and lead optimization, using a **single model** and comprehensively outperforming previous state-of-the-art methods.

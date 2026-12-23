@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8683aad059d99267
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Off-Policy Evaluation for Ranking Policies under Deterministic Logging Policies
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0ZkWWxcHKV](https://openreview.net/forum?id=0ZkWWxcHKV)  
 **Code**: Provided as supplementary material  
 **Area**: Recommender Systems / Off-Policy Evaluation (OPE) / Ranking  
-**Keywords**: Off-Policy Evaluation, Ranking Policies, Deterministic Logging Policies, Click Importance Weights, Doubly Robust
+**Keywords**: Off-Policy Evaluation, Ranking Policies, Deterministic Logging Policies, Click Importance Weights, Doubly Robust  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/](https://en.papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/)  
 
 ## TL;DR
 Addressing the issue where "completely deterministic" logging policies in industrial ranking systems cause severe bias in traditional IPS-based estimators, this paper proposes the CIPS estimator (and its doubly robust extension CDR). By replacing the "policy probability ratio" with the "user click probability ratio" as the importance weight, it relaxes the support condition required for unbiasedness from "stochastic logging policies" to "intrinsic randomness in click behavior," achieving low-bias or even unbiased evaluation under deterministic logging.

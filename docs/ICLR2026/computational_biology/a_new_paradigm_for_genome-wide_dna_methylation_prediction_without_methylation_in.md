@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9971d0335d1d74a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # A New Paradigm for Genome-wide DNA Methylation Prediction Without Methylation Input
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8wQ7Oc08vo](https://openreview.net/forum?id=8wQ7Oc08vo)  
 **Code**: TBD  
 **Area**: Computational Biology / Epigenetic Foundation Models  
-**Keywords**: DNA Methylation, Gene Expression Context, Transformer, Genome-wide Prediction, Foundation Models
+**Keywords**: DNA Methylation, Gene Expression Context, Transformer, Genome-wide Prediction, Foundation Models  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/](https://en.papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/)  
 
 ## TL;DR
 MethylProphet is a "gene context + DNA sequence" driven Transformer foundation model that **completely eliminates the need for any measured methylation values as input**. By utilizing only a single sample's gene expression profile and the local DNA sequence around each CpG site, it can infer genome-wide methylation levels (~28 million CpGs) and generalize to CpG sites and samples never seen during training.

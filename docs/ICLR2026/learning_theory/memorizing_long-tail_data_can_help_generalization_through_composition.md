@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 543b626f06751c0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memorizing Long-tail Data Can Help Generalization Through Composition
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 543b626f06751c0e
 **Code**: [https://github.com/mhy-666/long-tail-memorization-composition](https://github.com/mhy-666/long-tail-memorization-composition)  
 **Area**: Learning Theory / Generalization Theory  
 **Keywords**: Memorization, Long-tail Data, Compositional Generalization, Overparameterization, Minimum-norm Solution, OOD Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/](https://en.papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/)  
 
 ## TL;DR
 This paper proves in an overparameterized linear model that memorizing long-tail features appearing only once, combined with the model's inherent "compositional" ability, enables correct predictions on novel combinations of long-tail features never seen during training. This intuition is validated on modified MNIST/Omniglot datasets, showing that compositional capability depends on network architecture.

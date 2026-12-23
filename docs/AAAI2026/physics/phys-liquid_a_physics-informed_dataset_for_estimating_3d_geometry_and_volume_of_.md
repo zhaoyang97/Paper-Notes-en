@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c68a3118b2457428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11077](https://arxiv.org/abs/2511.11077)  
 **Code**: [https://dualtransparency.github.io/Phys-Liquid/](https://dualtransparency.github.io/Phys-Liquid/)  
 **Area**: 3D Vision / Scientific Computing
-**Keywords**: physics-informed dataset, transparent liquid, 3D reconstruction, liquid simulation, deformable objects
+**Keywords**: physics-informed dataset, transparent liquid, 3D reconstruction, liquid simulation, deformable objects  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/](https://en.papernotes.org/AAAI2026/physics/phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9143db046fde93b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Grid-Locked Voxels: Neural Response Functions for Continuous Brain Encoding
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wBKXuuLZbc](https://openreview.net/forum?id=wBKXuuLZbc)  
 **Code**: https://github.com/haomiao8/NRF  
 **Area**: Computational Neuroscience / Brain Encoding / Implicit Neural Representation  
-**Keywords**: fMRI encoding model, implicit neural representation, MNI anatomical coordinates, cross-subject transfer, data-efficient
+**Keywords**: fMRI encoding model, implicit neural representation, MNI anatomical coordinates, cross-subject transfer, data-efficient  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/](https://en.papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/)  
 
 ## TL;DR
 This paper proposes NRF (Neural Response Function), which transforms fMRI visual encoding from "regressing discrete voxel vectors for each subject" to "learning a continuous implicit function $\Phi(M,x)$ in standard MNI anatomical space." By taking an image $M$ and coordinates $x=(x,y,z)$ as input to directly predict the brain response at that location, the model leverages local smoothing of voxels and cross-subject anatomical alignment. This allows the model to significantly outperform traditional encoding models in low-data scenarios (with only a few hundred images) and supports fine-tuning and transferring a pre-trained model from one subject to new subjects.

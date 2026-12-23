@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ef21fff7bc1b2afc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/event-illumination_collaborative_low-light_image_enhancement_with_a_high-resolut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/event-illumination_collaborative_low-light_image_enhancement_with_a_high-resolut/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-Illumination Collaborative Low-light Image Enhancement with a High-resolution Real-world Dataset
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ef21fff7bc1b2afc
 **Code**: https://github.com/QUEAHREN/EIC-LIE  
 **Area**: Image Restoration / Low-light Image Enhancement  
 **Keywords**: Event Camera, Low-light Enhancement, Retinex, Bidirectional Interaction, Event Denoising  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/event-illumination_collaborative_low-light_image_enhancement_with_a_high-resolut/](https://en.papernotes.org/CVPR2026/image_restoration/event-illumination_collaborative_low-light_image_enhancement_with_a_high-resolut/)  
 
 ## TL;DR
 EIC-LIE enables event signals (providing HDR details) and image illumination priors (providing global brightness) to synergistically enhance through a bidirectional interaction module featuring "forward aggregation + backward injection with reused attention matrices." It employs image illumination statistics to drive a dynamic event filter for noise suppression and introduces RLE, the first $1024 \times 768$ high-resolution real-world event low-light dataset. It outperforms SOTA by over 1.24dB PSNR across five datasets.

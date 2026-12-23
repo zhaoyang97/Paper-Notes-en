@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b7cf321aefae3a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Kernel Design for Bayesian Optimization Is a Piece of CAKE with LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17998](https://arxiv.org/abs/2509.17998)  
 **Code**: [https://github.com/richardcsuwandi/cake](https://github.com/richardcsuwandi/cake)  
 **Area**: Bayesian Optimization / LLM Applications
-**Keywords**: Bayesian Optimization, Gaussian Process, Kernel Design, LLM, Genetic Algorithm
+**Keywords**: Bayesian Optimization, Gaussian Process, Kernel Design, LLM, Genetic Algorithm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/](https://en.papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/)  
 
 ## TL;DR
 This paper proposes CAKE (Context-Aware Kernel Evolution), which leverages LLMs as crossover and mutation operators within a genetic algorithm framework to adaptively generate and evolve GP kernel expressions during Bayesian optimization. Combined with the BAKER ranking mechanism that balances model fit (BIC) and expected improvement (EI), CAKE consistently outperforms both fixed-kernel and adaptive-kernel baselines on tasks including hyperparameter optimization, controller tuning, and photonic chip design.

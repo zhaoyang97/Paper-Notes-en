@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6e6be75b61d1878b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeMCP: Proactive Power Regulation for LLM Agent Defense via Environment-Grounded Look-Ahead Reasoning
 
 **Conference**: ACL2026  
 **arXiv**: [2606.01991](https://arxiv.org/abs/2606.01991)  
 **Code**: https://github.com/wlc2424762917/SafeMCP  
 **Area**: LLM Agent / Agent Security / MCP Tool Protection  
-**Keywords**: MCP, Agent Security, Power Seeking, Tool Filtering, World Model, RLVR
+**Keywords**: MCP, Agent Security, Power Seeking, Tool Filtering, World Model, RLVR  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/](https://en.papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/)  
 
 ## TL;DR
 SafeMCP is an agent defense plugin deployed on the MCP server side. It utilizes an environmental dynamics world model for look-ahead reasoning to first filter tools that might expand dangerous power boundaries, and kemudian performs real-time interception of initiated hazardous calls. It simultaneously enhances safety and preserves task utility across PowerSeeking Bench, ToolEmu, and AgentHarm.

@@ -14,7 +14,12 @@ date: 2026-05-08
 content_hash: 7d6987e56b9f58ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/limited-resource_adapters_are_regularizers_not_linguists/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/limited-resource_adapters_are_regularizers_not_linguists/) for clean math rendering, diagrams, and cross-venue search.
+
 # Limited-Resource Adapters Are Regularizers, Not Linguists
+
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/limited-resource_adapters_are_regularizers_not_linguists/](https://en.papernotes.org/ACL2025/model_compression/limited-resource_adapters_are_regularizers_not_linguists/)  
 
 | Conference | Area | arXiv | Code |
 |------|------|-------|------|

@@ -13,6 +13,9 @@ tags:
   - "self-consistency"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVIS: Adaptive Test-Time Scaling for Vision–Language Models
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ tags:
 **Code**: [https://avis-vlm.github.io/](https://avis-vlm.github.io/)  
 **Area**: VLM Reasoning  
 **Keywords**: vision-language models, test-time scaling, visual token pruning, adaptive inference, self-consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/)  
 
 ## TL;DR
 To tackle the severe memory and compute inflation caused by visual context prefilling and long chain-of-thought generation in vision-language models, AVIS introduces a training-free $O(N)$ Key Diversity Visual (KDV) pruning rule coupled with a lightweight difficulty predictor under shared-prefill inference, substantially cutting FLOPs and latency while outperforming the vanilla baseline across diverse multimodal benchmarks.

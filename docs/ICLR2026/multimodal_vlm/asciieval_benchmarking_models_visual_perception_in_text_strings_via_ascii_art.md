@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4bfa2e34671545a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/asciieval_benchmarking_models_visual_perception_in_text_strings_via_ascii_art/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/asciieval_benchmarking_models_visual_perception_in_text_strings_via_ascii_art/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASCIIEval: Benchmarking Models' Visual Perception in Text Strings via ASCII Art
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a4bfa2e34671545a
 **Code**: [https://github.com/JiaQiSJTU/VisionInText](https://github.com/JiaQiSJTU/VisionInText)  
 **Area**: Multimodal Evaluation / Visual Perception Benchmark  
 **Keywords**: ASCII art, visual perception, LLM/MLLM evaluation, cross-modal alignment, OCR trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/asciieval_benchmarking_models_visual_perception_in_text_strings_via_ascii_art/](https://en.papernotes.org/ICLR2026/multimodal_vlm/asciieval_benchmarking_models_visual_perception_in_text_strings_via_ascii_art/)  
 
 ## TL;DR
 Using human-artist-drawn ASCII art as a carrier, this paper constructs ASCIIEval, a recognition benchmark where content is strictly equivalent in both text and image modalities. It systematically reveals multiple diagnostic findings: LLMs can "see" visual semantics from pure strings, open-source MLLMs face a trade-off between OCR and global visual perception, and current models fail to benefit from "text + image" dual-modality inputs.

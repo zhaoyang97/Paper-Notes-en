@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd58971a3f7217b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniUGG: Unified 3D Understanding and Generation via Geometric-Semantic Encoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XbMp83tvK7](https://openreview.net/forum?id=XbMp83tvK7)  
 **Project Page**: [https://fudan-zvg.github.io/UniUGG](https://fudan-zvg.github.io/UniUGG)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Unified Understanding and Generation, 3D Scene Generation, Geometric-Semantic Encoding, Spatial-VAE, Spatial VQA
+**Keywords**: Unified Understanding and Generation, 3D Scene Generation, Geometric-Semantic Encoding, Spatial-VAE, Spatial VQA  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/](https://en.papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/)  
 
 ## TL;DR
 UniUGG is the first "Unified Understanding and Generation" framework for 3D modalities. It utilizes a jointly pre-trained geometric-semantic ViT to encode visual representations and enables an LLM, combined with a diffusion model, to "imagine" geometrically consistent 3D scenes from a reference image and target view transforms via conditional denoising on compressed latent tokens. It maintains superior spatial VQA capabilities, outperforming the second-best method by 17.9% on VSI-Bench.

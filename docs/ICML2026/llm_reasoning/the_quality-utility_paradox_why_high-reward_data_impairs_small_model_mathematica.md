@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80d9fc06e8f87c3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Quality-Utility Paradox: Why High-Reward Data Impairs Small Model Mathematical Reasoning
 
 **Conference**: ICML2026  
 **arXiv**: [2606.16152](https://arxiv.org/abs/2606.16152)  
 **Code**: https://github.com/Dracoqhl/Quality-Utility-Paradox  
 **Area**: LLM Reasoning / Knowledge Distillation  
-**Keywords**: Small Model Distillation, Reward Model, Distribution Shift, Rejection Sampling, Mathematical Reasoning
+**Keywords**: Small Model Distillation, Reward Model, Distribution Shift, Rejection Sampling, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/](https://en.papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/)  
 
 ## TL;DR
 This paper reveals the "Quality-Utility Paradox" in small language model (SLM) mathematical reasoning distillation: training data refined by strong Oracles, which receives higher reward model scores, actually results in inferior downstream fine-tuning compared to lower-scoring data sampled by the SLMs themselves. This is because Oracle refinement, while fixing logic, pushes reasoning traces away from the SLM's native distribution, raising the adaptation cost. The authors introduce "Style-Aligned Refinement" to decouple logic repair from stylistic drift, successfully reclaiming downstream gains.

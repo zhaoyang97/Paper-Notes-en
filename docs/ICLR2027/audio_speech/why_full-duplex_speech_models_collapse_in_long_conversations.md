@@ -15,13 +15,17 @@ date: 2026-12-19
 content_hash: 6ee610ca7897fc7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Full-Duplex Speech Models Collapse in Long Conversations
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.32349](https://arxiv.org/abs/2610.32349)  
 **OpenReview**: [https://openreview.net/forum?id=SbI8ap4e6o](https://openreview.net/forum?id=SbI8ap4e6o)  
 **Area**: Audio & Speech  
-**Keywords**: Full-Duplex Speech Models, Long-Horizon Collapse, KV Cache, Attention Sink, Repetition Penalty
+**Keywords**: Full-Duplex Speech Models, Long-Horizon Collapse, KV Cache, Attention Sink, Repetition Penalty  
+**Web**: [https://en.papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/](https://en.papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/)  
 
 ## TL;DR
 This paper introduces the Full-Duplex Long-Horizon Benchmark (FD-LHB) to reveal that five recent full-duplex speech models fail via repetition, prolonged silence, or gibberish over tens of minutes, diagnoses Initialization-Anchor Eviction and self-reinforcing repetition in sliding-window models, and validates two training-free fixes (IAP and DRP) that cut 60-minute gibberish from 100% to 0% while remaining faster than real time.

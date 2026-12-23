@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5c86b6fdddde0ec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenSR: Symbolic Regression based on Equation Generative Space
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5c86b6fdddde0ec7
 **Code**: [https://github.com/tokaka22/ICLR26-GENSR](https://github.com/tokaka22/ICLR26-GENSR)  
 **Area**: Symbolic Regression / AI for Science / Generative Latent Space Search  
 **Keywords**: Symbolic Regression, CVAE, Generative Latent Space, CMA-ES, ELBO, Bayesian Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/](https://en.papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/)  
 
 ## TL;DR
 GenSR utilizes a dual-branch CVAE to reparameterize the discrete equation space into a generative latent space (a "map" of the equation world) that is "globally symbolic-continuous and locally numerical-smooth." Following an "architecture of map construction $\rightarrow$ coarse localization $\rightarrow$ fine search," it employs a degenerate CMA-ES to efficiently find equations in the latent space, reformulating symbolic regression as an ELBO optimization to maximize $p(\text{Equ.}\mid\text{Num.})$ from a Bayesian perspective.

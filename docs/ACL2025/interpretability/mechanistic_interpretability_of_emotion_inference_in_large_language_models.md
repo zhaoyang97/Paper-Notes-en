@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e860ac4551f9956f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanistic Interpretability of Emotion Inference in Large Language Models
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: e860ac4551f9956f
 **Code**: GitHub (mentioned in the paper)  
 **Area**: Interpretability  
 **Keywords**: Mechanistic interpretability, emotion inference, activation patching, cognitive appraisal theory, generation steering  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/](https://en.papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/)  
 
 ## TL;DR
 

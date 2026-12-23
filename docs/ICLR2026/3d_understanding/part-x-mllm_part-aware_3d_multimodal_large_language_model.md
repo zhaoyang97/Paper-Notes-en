@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 417b4029c9193366
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Part-X-MLLM: Part-aware 3D Multimodal Large Language Model
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 417b4029c9193366
 **Project Page**: [https://chunshi.wang/Part-X-MLLM/](https://chunshi.wang/Part-X-MLLM/)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D MLLM, Part-level understanding, Structured planning language, Dual encoder, Part generation and editing
+**Keywords**: 3D MLLM, Part-level understanding, Structured planning language, Dual encoder, Part generation and editing  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/](https://en.papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/)  
 
 ## TL;DR
 Part-X-MLLM is a native 3D, part-aware multimodal large model that unifies heterogeneous 3D tasks—such as generation, editing, and QA—into "writing programs with a part-based grammar." Given an RGB point cloud and natural language, it autoregressively outputs a token sequence encoding part bounding boxes, semantic descriptions, and editing instructions. This sequence is then executed by off-the-shelf geometry engines, driving diverse 3D asset operations via a language-native frontend and achieving SOTA on 11 task types.

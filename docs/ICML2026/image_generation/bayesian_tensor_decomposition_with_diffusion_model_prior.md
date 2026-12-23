@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64512e846164e734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Tensor Decomposition with Diffusion Model Prior
 
 **Conference**: ICML2026  
 **arXiv**: [2606.03212](https://arxiv.org/abs/2606.03212)  
 **Code**: [GitHub](https://github.com/taozerui/DiffBCP)  
 **Area**: Image Restoration  
-**Keywords**: Tensor Decomposition, Diffusion Model Prior, Bayesian Inference, Image Inpainting, Automatic Rank Selection
+**Keywords**: Tensor Decomposition, Diffusion Model Prior, Bayesian Inference, Image Inpainting, Automatic Rank Selection  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/](https://en.papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/)  
 
 ## TL;DR
 

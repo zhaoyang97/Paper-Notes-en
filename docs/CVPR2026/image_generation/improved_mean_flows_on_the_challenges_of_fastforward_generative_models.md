@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a802956b5549d7ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Mean Flows: On the Challenges of Fastforward Generative Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_Improved_Mean_Flows_On_the_Challenges_of_Fastforward_Generative_Models_CVPR_2026_paper.html)  
 **Code**: Reused original MeanFlow public code (no new repository listed)  
 **Area**: Image Generation  
-**Keywords**: One-step generation, MeanFlow, flow matching, classifier-free guidance, 1-NFE
+**Keywords**: One-step generation, MeanFlow, flow matching, classifier-free guidance, 1-NFE  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/](https://en.papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/)  
 
 ## TL;DR
 The paper diagnoses two root causes of failures in MeanFlow (a one-step generation framework): the training objective's dependence on the network itself and the hard-coded CFG guidance scale before training. By rewriting the objective as a network-independent v-loss using the predicted marginal velocity as the JVP input, and treating the guidance scale as a variable condition injected via multi-token in-context conditioning, the proposed iMF achieves a 1.72 FID on ImageNet 256×256 with a single function evaluation (1-NFE) trained from scratch. This represents an approximately 50% relative improvement over the original MeanFlow, approaching the performance of multi-step methods without any distillation.

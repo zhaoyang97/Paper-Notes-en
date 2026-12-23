@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7fd06130e428958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/benchmarking_llms_for_political_science_a_united_nations_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/benchmarking_llms_for_political_science_a_united_nations_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking LLMs for Political Science: A United Nations Perspective
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2502.14122](https://arxiv.org/abs/2502.14122)  
 **Code**: [GitHub](https://github.com/yueqingliang1/UNBench)  
 **Area**: LLM Evaluation / Political Science
-**Keywords**: UN Security Council, political science benchmark, voting simulation, resolution prediction, diplomatic text generation
+**Keywords**: UN Security Council, political science benchmark, voting simulation, resolution prediction, diplomatic text generation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/benchmarking_llms_for_political_science_a_united_nations_perspective/](https://en.papernotes.org/AAAI2026/llm_evaluation/benchmarking_llms_for_political_science_a_united_nations_perspective/)  
 
 ## TL;DR
 

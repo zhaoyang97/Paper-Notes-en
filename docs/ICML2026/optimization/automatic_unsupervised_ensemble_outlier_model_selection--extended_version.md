@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: baf9bf2979eefef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Unsupervised Ensemble Outlier Model Selection–Extended Version
 
 **Conference**: ICML2026  
 **arXiv**: [2605.16567](https://arxiv.org/abs/2605.16567)  
 **Code**: To be confirmed  
 **Area**: Anomaly Detection  
-**Keywords**: Unsupervised Anomaly Detection, Ensemble Model Selection, Meta-learning, Submodular Optimization, Adaptive Stopping
+**Keywords**: Unsupervised Anomaly Detection, Ensemble Model Selection, Meta-learning, Submodular Optimization, Adaptive Stopping  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/](https://en.papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/)  
 
 ## TL;DR
 The MetaEns framework is proposed to adaptively and greedily construct compact, high-quality anomaly detection ensembles under unlabeled conditions. It works by predicting the marginal ensemble gain of candidate detectors through meta-learning, combined with a proxy objective function featuring diversity discounts and algorithm family risk regularization.

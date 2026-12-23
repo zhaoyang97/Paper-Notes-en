@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db59e736af502b1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/autonomous_driving/threshold-based_exclusive_batching_for_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/autonomous_driving/threshold-based_exclusive_batching_for_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Threshold-Based Exclusive Batching for LLM Inference
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00516](https://arxiv.org/abs/2606.00516)  
 **Code**: https://github.com/weifang231/eb-vllm  
 **Area**: LLM Efficiency / Inference Scheduling  
-**Keywords**: LLM Inference, batching scheduling, exclusive batching, mixed batching, memory bandwidth
+**Keywords**: LLM Inference, batching scheduling, exclusive batching, mixed batching, memory bandwidth  
+**Web**: [https://en.papernotes.org/ICML2026/autonomous_driving/threshold-based_exclusive_batching_for_llm_inference/](https://en.papernotes.org/ICML2026/autonomous_driving/threshold-based_exclusive_batching_for_llm_inference/)  
 
 ## TL;DR
 This paper systematically characterizes the performance crossover conditions between mixed batching (MB) and exclusive batching (EB) in LLM inference. It proves that on bandwidth-constrained GPUs, co-batching prefill and decode stages slows down Attention due to bandwidth contention. Consequently, the authors derive an optimal phase-switching threshold $\theta^*$ and a memory-safe batch size based on the hazard rate, designing an online adaptive scheduler EB+. This scheduler improves throughput by up to 41.9% on bandwidth-constrained hardware and up to 36.4% under non-stationary traffic compared to MB.

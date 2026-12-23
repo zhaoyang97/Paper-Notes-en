@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75ec81a92435c750
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # RouteJudge: An Open Platform for Reproducible and Preference-Aware LLM Routing
 
 **Conference**: ICML2026  
 **arXiv**: [2606.18774](https://arxiv.org/abs/2606.18774)  
 **Code**: https://github.com/AIGNLAI/LAMDA-ORBIT  
 **Area**: LLM Evaluation / LLM Routing / Preference Alignment  
-**Keywords**: LLM Routing, Online Preference Evaluation, Pairwise Comparison, Elo, Reproducible Toolbox
+**Keywords**: LLM Routing, Online Preference Evaluation, Pairwise Comparison, Elo, Reproducible Toolbox  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/](https://en.papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/)  
 
 ## TL;DR
 RouteJudge points out that current LLM router evaluations are confined to the "offline, ground-truth-based, and auto-scoring" paradigm, which ignores the diverse preferences of real users. Consequently, it proposes an **online pairwise preference evaluation platform**: for the same query, multiple routers select one model each from the same model pool and budget for an anonymous pairwise duel. User preferences are then attributed back to the router level. This is accompanied by a reproducible modular toolbox, ORBIT, serving as the entry point for routing method development and submission.

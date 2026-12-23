@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3244473323e696bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Level Hypergraph Generation for Addressing Feature Scarcity in Whole-Slide Image Classification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3244473323e696bf
 **Code**: https://github.com/YAOSL98/Dual-HG  
 **Area**: Medical Imaging  
 **Keywords**: Whole-slide pathology, hypergraph generation, category scarcity, lymph node metastasis, variational autoencoder  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/](https://en.papernotes.org/CVPR2026/medical_imaging/dual-level_hypergraph_generation_for_addressing_feature_scarcity_in_whole-slide_/)  
 
 ## TL;DR
 Addressing the dual scarcity of minority class samples (ITC, micrometastasis) and positive nodes in quaternary lymph node metastasis classification, this paper proposes Dual-HGNet. It uses a category-prompt-guided hierarchical hypergraph VAE at the **hypergraph level** to synthesize topologically consistent minority hypergraphs and employs anchor-diffusion mixup at the **node level** to enhance high-attention positive node features. This approach significantly improves minority class recognition (e.g., ITC F1 on NIMM increased from 52.7 to 57.1).

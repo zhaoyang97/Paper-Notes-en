@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca8d06cd416c7af4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/learning_latent_transmission_and_glare_maps_for_lens_veiling_glare_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/learning_latent_transmission_and_glare_maps_for_lens_veiling_glare_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.17353](https://arxiv.org/abs/2511.17353)  
 **Code**: [GitHub](https://github.com/XiaolongQian/DeVeiler)  
 **Area**: Image Generation  
-**Keywords**: veiling glare removal, simplified optical systems, Stable Diffusion, physical-guided generation, reversible restoration
+**Keywords**: veiling glare removal, simplified optical systems, Stable Diffusion, physical-guided generation, reversible restoration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/learning_latent_transmission_and_glare_maps_for_lens_veiling_glare_removal/](https://en.papernotes.org/CVPR2026/image_generation/learning_latent_transmission_and_glare_maps_for_lens_veiling_glare_removal/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 701347867bccec41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DocPTBench: Benchmarking End-to-End Photographed Document Parsing and Translation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.18434](https://arxiv.org/abs/2511.18434)  
 **Code**: [https://github.com/Topdu/DocPTBench](https://github.com/Topdu/DocPTBench)  
 **Area**: Multimodal VLM  
-**Keywords**: Document Parsing and Translation, Photographed Documents, Multimodal LLMs, Geometric Distortion & Photometric Degradation, End-to-End Benchmark
+**Keywords**: Document Parsing and Translation, Photographed Documents, Multimodal LLMs, Geometric Distortion & Photometric Degradation, End-to-End Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/)  
 
 ## TL;DR
 DocPTBench establishes the first end-to-end benchmarking suite for parsing and translating real-world photographed documents across 1,300+ high-resolution images and 8 translation directions, revealing that photographic degradation induces an 18%-25% accuracy collapse in parsing and a 12% BLEU score drop in translation across existing SOTA MLLMs and specialized systems.

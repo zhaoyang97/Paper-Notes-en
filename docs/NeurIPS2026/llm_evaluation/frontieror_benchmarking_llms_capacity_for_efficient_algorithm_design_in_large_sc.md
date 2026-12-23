@@ -15,13 +15,17 @@ date: 2026-10-30
 content_hash: 5720d552dfc7d078
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/frontieror_benchmarking_llms_capacity_for_efficient_algorithm_design_in_large_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/frontieror_benchmarking_llms_capacity_for_efficient_algorithm_design_in_large_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # FrontierOR: Benchmarking LLMs' Capacity for Efficient Algorithm Design in Large-Scale Optimization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.25246](https://arxiv.org/abs/2605.25246)  
 **Code**: [https://github.com/Minw913/FrontierOR](https://github.com/Minw913/FrontierOR)  
 **Area**: LLM Evaluation  
-**Keywords**: Operations Research Benchmarking, Algorithm Design, Large Language Models, Large-Scale Optimization, Quality-Time Efficiency
+**Keywords**: Operations Research Benchmarking, Algorithm Design, Large Language Models, Large-Scale Optimization, Quality-Time Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/frontieror_benchmarking_llms_capacity_for_efficient_algorithm_design_in_large_sc/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/frontieror_benchmarking_llms_capacity_for_efficient_algorithm_design_in_large_sc/)  
 
 ## TL;DR
 Addressing the gap where existing benchmarks only assess toy-scale modeling and direct solver calls, FrontierOR introduces 180 literature-grounded large-scale optimization tasks with up to $10^7$ variables and constraints, evaluating frontier LLMs and self-evolving agents on feasibility, solution quality, and quality-time efficiency against verified Gurobi baselines.

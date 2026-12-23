@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c65ee6144c817ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoSS: A Best-of-Strategies Selector as an Oracle for Deep Active Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13109](https://arxiv.org/abs/2603.13109)  
 **Code**: To be confirmed  
 **Area**: Active Learning / Data Selection  
-**Keywords**: Active Learning, Oracle Strategy, Strategy Ensemble, Batch Selection, Deep Learning
+**Keywords**: Active Learning, Oracle Strategy, Strategy Ensemble, Batch Selection, Deep Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/](https://en.papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/)  
 
 ## TL;DR
 Proposes BoSS—a scalable active learning oracle strategy that generates candidate batches by ensembling multiple selection strategies, evaluates performance gain by freezing the backbone and retraining only the last layer, and selects the optimal batch. It showcases oracle performance on large-scale datasets like ImageNet for the first time, revealing that SOTA active learning strategies still have significant room for improvement.

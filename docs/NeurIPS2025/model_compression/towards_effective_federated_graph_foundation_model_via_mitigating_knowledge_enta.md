@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: deab3035e4296c88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/towards_effective_federated_graph_foundation_model_via_mitigating_knowledge_enta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/towards_effective_federated_graph_foundation_model_via_mitigating_knowledge_enta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Effective Federated Graph Foundation Model via Mitigating Knowledge Entanglement
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12684](https://arxiv.org/abs/2505.12684)  
 **Code**: N/A  
 **Area**: Model Compression
-**Keywords**: Federated Graph Learning, Graph Foundation Model, Knowledge Entanglement, Vector Quantization, Prompt Learning
+**Keywords**: Federated Graph Learning, Graph Foundation Model, Knowledge Entanglement, Vector Quantization, Prompt Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/towards_effective_federated_graph_foundation_model_via_mitigating_knowledge_enta/](https://en.papernotes.org/NeurIPS2025/model_compression/towards_effective_federated_graph_foundation_model_via_mitigating_knowledge_enta/)  
 
 ## TL;DR
 

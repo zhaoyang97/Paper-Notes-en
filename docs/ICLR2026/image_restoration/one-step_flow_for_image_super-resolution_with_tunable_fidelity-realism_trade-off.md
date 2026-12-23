@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82f240673fb1fbeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Flow for Image Super-Resolution with Tunable Fidelity-Realism Trade-offs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5iaeagjfjK](https://openreview.net/forum?id=5iaeagjfjK)  
 **Code**: [https://github.com/yuanzhi-zhu/OFTSR](https://github.com/yuanzhi-zhu/OFTSR)  
 **Area**: Image Super-Resolution / Image Restoration / Diffusion & Flow Model Distillation  
-**Keywords**: One-step SR, rectified flow, diffusion distillation, perception-distortion trade-off, noise augmentation
+**Keywords**: One-step SR, rectified flow, diffusion distillation, perception-distortion trade-off, noise augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/](https://en.papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/)  
 
 ## TL;DR
 OFTSR distills a noise-augmented conditional rectified flow teacher into a one-step student model, requiring the student's predictions at various time points $t$ to fall on the same PF-ODE trajectory of the teacher. This allows the model to continuously slide between fidelity and realism by adjusting a single parameter $t$ in a **single forward pass**, achieving SOTA one-step SR performance on FFHQ, DIV2K, ImageNet, and real-world datasets.

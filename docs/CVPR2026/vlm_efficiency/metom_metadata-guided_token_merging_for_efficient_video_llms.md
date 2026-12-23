@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36683ca3c7881997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeToM: Metadata-Guided Token Merging for Efficient Video LLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MeToM_Metadata-Guided_Token_Merging_for_Efficient_Video_LLMs_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Model Compression / Video Multimodal  
-**Keywords**: Video Large Language Models, Visual Token Compression, Codec Metadata, Training-free, Inference Acceleration
+**Keywords**: Video Large Language Models, Visual Token Compression, Codec Metadata, Training-free, Inference Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/](https://en.papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/)  
 
 ## TL;DR
 MeToM utilizes "free" bitstream metadata from video codecs (residual energy, GoP packet size) as zero-cost proxies for spatio-temporal information density. It employs three modules—RPM, BTM, and MATM—to hierarchically merge visual tokens at "tokenization, pre-LLM, and intra-LLM" stages based on content complexity. Without any training, it achieves 2.65× end-to-end inference acceleration across multiple Video LLMs while maintaining or even improving accuracy.

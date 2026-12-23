@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 639daa4ce8b8e20d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/) for clean math rendering, diagrams, and cross-venue search.
+
 # G-reasoner: Foundation Models for Unified Reasoning over Graph-structured Knowledge
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24276](https://arxiv.org/abs/2509.24276)  
 **Code**: [Project Page](https://rmanluo.github.io/gfm-rag/)  
 **Area**: Self-supervised Learning / Graph Foundation Models / RAG  
-**Keywords**: graph foundation model, RAG, knowledge graph, GNN, LLM reasoning
+**Keywords**: graph foundation model, RAG, knowledge graph, GNN, LLM reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/](https://en.papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/)  
 
 ## TL;DR
 G-reasoner is proposed to standardize heterogeneous knowledge sources via a four-layer unified graph interface called QuadGraph. A 34M-parameter GNN Graph Foundation Model (GFM) is trained to jointly reason over graph topology and text semantics. Combined with LLMs, it outperforms state-of-the-art (SOTA) GraphRAG methods across six benchmarks.

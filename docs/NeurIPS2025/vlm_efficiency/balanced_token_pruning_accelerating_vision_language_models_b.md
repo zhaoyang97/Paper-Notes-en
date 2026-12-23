@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adb4a007f8764aec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/balanced_token_pruning_accelerating_vision_language_models_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/balanced_token_pruning_accelerating_vision_language_models_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balanced Token Pruning: Accelerating Vision Language Models Beyond Local Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22038](https://arxiv.org/abs/2505.22038)  
 **Code**: [https://github.com/EmbodiedCity/NeurIPS2025-Balanced-Token-Pruning](https://github.com/EmbodiedCity/NeurIPS2025-Balanced-Token-Pruning)  
 **Area**: Multimodal VLM / Model Acceleration
-**Keywords**: visual token pruning, local-global optimization, attention pruning, diversity pruning, LVLM inference acceleration
+**Keywords**: visual token pruning, local-global optimization, attention pruning, diversity pruning, LVLM inference acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_efficiency/balanced_token_pruning_accelerating_vision_language_models_b/](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/balanced_token_pruning_accelerating_vision_language_models_b/)  
 
 ## TL;DR
 

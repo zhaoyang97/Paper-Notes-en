@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f6409b283acaef01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVideo: Unified Understanding, Generation, and Editing for Videos
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EDCJTaR9bk](https://openreview.net/forum?id=EDCJTaR9bk)  
 **Code**: https://github.com/KlingTeam/UniVideo  
 **Area**: Video Generation / Video Editing / Unified Multimodal Understanding and Generation Model  
-**Keywords**: Unified Video Model, Video Generation, Video Editing, Multimodal Instructions, In-context Generation
+**Keywords**: Unified Video Model, Video Generation, Video Editing, Multimodal Instructions, In-context Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/](https://en.papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/)  
 
 ## TL;DR
 UniVideo utilizes a frozen MLLM for multimodal understanding and instruction parsing, and an MMDiT for high-fidelity image/video generation. It unifies video understanding, text-to-video, image-to-video, in-context video generation, and mask-free video editing into a single natural language instruction framework, achieving performance comparable to or better than specialized models across multiple video generation and editing tasks.

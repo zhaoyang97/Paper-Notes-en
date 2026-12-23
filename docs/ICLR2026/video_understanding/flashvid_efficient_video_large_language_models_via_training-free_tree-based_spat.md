@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb5ac1fb29eb34ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2602.08024](https://arxiv.org/abs/2602.08024)  
 **Code**: [https://github.com/Fanziyang-v/FlashVID](https://github.com/Fanziyang-v/FlashVID)  
 **Area**: Video Understanding / LLM Efficiency / Multimodal VLM  
-**Keywords**: Visual Token Compression, Spatiotemporal Redundancy, Token Merging, Video Large Language Models, Training-free Acceleration
+**Keywords**: Visual Token Compression, Spatiotemporal Redundancy, Token Merging, Video Large Language Models, Training-free Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/](https://en.papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/)  
 
 ## TL;DR
 FlashVID is proposed as a training-free inference acceleration framework for Video Large Language Models (VLLMs). By jointly modeling spatial and temporal redundancy through Tree-based Spatiotemporal Token Merging (TSTM), it maintains 99.1% of LLaVA-OneVision's performance while retaining only 10% of visual tokens. Furthermore, it enables a 10x increase in input frame capacity for Qwen2.5-VL.

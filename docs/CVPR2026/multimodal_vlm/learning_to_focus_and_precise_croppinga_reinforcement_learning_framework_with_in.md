@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64b04de11a019c8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_to_focus_and_precise_croppinga_reinforcement_learning_framework_with_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_to_focus_and_precise_croppinga_reinforcement_learning_framework_with_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Focus and Precise Cropping: A Reinforcement Learning Framework with Information Gaps and Grounding Loss for MLLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Learning_to_Focus_and_Precise_CroppingA_Reinforcement_Learning_Framework_with_CVPR_2026_paper.html)  
 **Code**: https://github.com/XuanPu-Z/LFPC  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Models, Agentic Cropping Tool, High-Resolution VQA, Reinforcement Learning, Information Gap Mechanism
+**Keywords**: Multimodal Large Models, Agentic Cropping Tool, High-Resolution VQA, Reinforcement Learning, Information Gap Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_to_focus_and_precise_croppinga_reinforcement_learning_framework_with_in/](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_to_focus_and_precise_croppinga_reinforcement_learning_framework_with_in/)  
 
 ## TL;DR
 To address the chronic issue of agentic MLLMs "knowing how to use cropping tools but not actually looking at the cropped regions," this paper proposes a trajectory-free, two-stage pure RL framework. The first stage employs an "information gap mechanism" that blurs the global image, forcing the model to rely on high-resolution cropped patches to answer correctly. The second stage utilizes hierarchical bbox annotations and a grounding reward to align the cropping boxes precisely. On high-resolution VQA benchmarks such as HR-Bench and V\*, this approach outperforms competitor models using 16,384 tokens with only 1,024 visual tokens while being 4–10 times faster during inference.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 06c4b4701eb2ecec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ovSDneawKY](https://openreview.net/forum?id=ovSDneawKY)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Automated Film Generation, Video Generation, Cinematic Language, Scene-level RAG, Audio-visual Rhythm
+**Keywords**: Automated Film Generation, Video Generation, Cinematic Language, Scene-level RAG, Audio-visual Rhythm  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/](https://en.papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/)  
 
 ## TL;DR
 FilMaster is an end-to-end system for automatically generating editable films from text and character/scene reference images. It explicitly introduces cinematic language and professional post-production workflows from real films into the generation pipeline, significantly outperforming Anim-Director, MovieAgent, and LTX-Studio in both camera language and cinematic rhythm.

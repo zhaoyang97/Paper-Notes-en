@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c2baa04027a4846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/smile_infusing_spatial_and_motion_semantics_in_masked_video_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/smile_infusing_spatial_and_motion_semantics_in_masked_video_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMILE: Infusing Spatial and Motion Semantics in Masked Video Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00527](https://arxiv.org/abs/2504.00527)  
 **Code**: [https://github.com/fmthoker/SMILE](https://github.com/fmthoker/SMILE)  
 **Area**: Self-Supervised Learning / Video Understanding  
-**Keywords**: Masked Video Modeling, Synthetic Motion Augmentation, CLIP Feature Target, Trajectory Masking, VideoMAE
+**Keywords**: Masked Video Modeling, Synthetic Motion Augmentation, CLIP Feature Target, Trajectory Masking, VideoMAE  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/smile_infusing_spatial_and_motion_semantics_in_masked_video_learning/](https://en.papernotes.org/CVPR2025/self_supervised/smile_infusing_spatial_and_motion_semantics_in_masked_video_learning/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 53f8601de77be042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/trajagent_an_llm-agent_framework_for_trajectory_modeling_via_large-and-small_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/trajagent_an_llm-agent_framework_for_trajectory_modeling_via_large-and-small_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrajAgent: An LLM-Agent Framework for Trajectory Modeling via Large-and-Small Model Collaboration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.20445](https://arxiv.org/abs/2410.20445)  
 **Code**: [GitHub](https://github.com/tsinghua-fib-lab/TrajAgent)  
 **Area**: LLM Agent
-**Keywords**: trajectory modeling, LLM agent, large-and-small model collaboration, automated machine learning, data augmentation
+**Keywords**: trajectory modeling, LLM agent, large-and-small model collaboration, automated machine learning, data augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/trajagent_an_llm-agent_framework_for_trajectory_modeling_via_large-and-small_mod/](https://en.papernotes.org/NeurIPS2025/llm_agent/trajagent_an_llm-agent_framework_for_trajectory_modeling_via_large-and-small_mod/)  
 
 ## TL;DR
 

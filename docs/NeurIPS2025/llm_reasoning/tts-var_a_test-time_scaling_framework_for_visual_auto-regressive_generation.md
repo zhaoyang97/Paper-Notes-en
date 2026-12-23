@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a08855aeda5bc376
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTS-VAR: A Test-Time Scaling Framework for Visual Auto-Regressive Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.18537](https://arxiv.org/abs/2507.18537)  
 **Code**: [GitHub](https://github.com/ali-vilab/TTS-VAR)  
 **Area**: LLM Inference
-**Keywords**: test-time scaling, visual auto-regressive, VAR, path searching, image generation
+**Keywords**: test-time scaling, visual auto-regressive, VAR, path searching, image generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/)  
 
 ## TL;DR
 This paper proposes TTS-VAR — the first test-time scaling framework specifically designed for Visual Auto-Regressive (VAR) models. It formulates image generation as a path searching problem and achieves an 8.7% improvement on GenEval (0.69 → 0.75) with Infinity 2B by combining adaptive descending batch sizes, early-stage clustering-based diversity search, and late-stage resampling-based potential selection. With $N=2$, TTS-VAR already surpasses Best-of-N at $N=8$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31cf7e8e91510655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/gt2-gs_geometry-aware_texture_transfer_for_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/gt2-gs_geometry-aware_texture_transfer_for_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # GT2-GS: Geometry-aware Texture Transfer for Gaussian Splatting
 
 **Conference**: AAAI 2026  
 **arXiv**: [2505.15208](https://arxiv.org/abs/2505.15208)  
 **Code**: [https://vpx-ecnu.github.io/GT2-GS-website](https://vpx-ecnu.github.io/GT2-GS-website)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Texture Transfer, Geometry-aware, Style Transfer, 3DGS Appearance Editing
+**Keywords**: 3D Gaussian Splatting, Texture Transfer, Geometry-aware, Style Transfer, 3DGS Appearance Editing  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/gt2-gs_geometry-aware_texture_transfer_for_gaussian_splatting/](https://en.papernotes.org/AAAI2026/3d_reconstruction/gt2-gs_geometry-aware_texture_transfer_for_gaussian_splatting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c252fe8fa57e35f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # How can we assess human-agent interactions? Case studies in software agent design
 
 **Conference**: ICML2026  
 **arXiv**: [2510.09801](https://arxiv.org/abs/2510.09801)  
 **Code**: To be confirmed (Authors committed to open-sourcing the PULSE framework code + anonymized feature-level datasets)  
 **Area**: Code Intelligence / Software Engineering Agents / Evaluation  
-**Keywords**: HCI Evaluation, Software Agents, Prediction-powered Inference, User Satisfaction, A/B Testing
+**Keywords**: HCI Evaluation, Software Agents, Prediction-powered Inference, User Satisfaction, A/B Testing  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/](https://en.papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/)  
 
 ## TL;DR
 The authors propose the PULSE framework—which collects user feedback, trains an ML model to predict user satisfaction, and employs Prediction-Powered Inference (PPI) to combine real human labels with model pseudo-labels for efficient estimation of agent design effects. Deployed on the open-source coding agent OpenHands across 15,000 users and 36,000 sessions, this work represents the first large-scale real-world evaluation of agent design. Results show that PULSE narrows confidence intervals by approximately 40% compared to standard A/B testing and reveals that benchmark performance can be anti-correlated with human preference (e.g., GPT-5 outperformed Claude-Sonnet-4 on 6/7 benchmarks, yet humans preferred Claude on 4/7 task subsets).

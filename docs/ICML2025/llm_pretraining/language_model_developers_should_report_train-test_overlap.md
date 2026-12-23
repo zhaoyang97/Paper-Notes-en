@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e931d4727a9df22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Model Developers Should Report Train-Test Overlap
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2410.08385](https://arxiv.org/abs/2410.08385)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Train-test overlap, data contamination, evaluation transparency, benchmark trustworthiness, model evaluation
+**Keywords**: Train-test overlap, data contamination, evaluation transparency, benchmark trustworthiness, model evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/](https://en.papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/)  
 
 ## TL;DR
 

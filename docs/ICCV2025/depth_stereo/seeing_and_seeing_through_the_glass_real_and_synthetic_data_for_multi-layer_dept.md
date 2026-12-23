@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d1f30b26ed46b03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/seeing_and_seeing_through_the_glass_real_and_synthetic_data_for_multi-layer_dept/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/seeing_and_seeing_through_the_glass_real_and_synthetic_data_for_multi-layer_dept/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing and Seeing Through the Glass: Real and Synthetic Data for Multi-Layer Depth Estimation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11633](https://arxiv.org/abs/2503.11633)  
 **Code**: [Project Page](https://layereddepth.cs.princeton.edu)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: multi-layer depth estimation, transparent objects, synthetic data, relative depth, benchmark dataset
+**Keywords**: multi-layer depth estimation, transparent objects, synthetic data, relative depth, benchmark dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/seeing_and_seeing_through_the_glass_real_and_synthetic_data_for_multi-layer_dept/](https://en.papernotes.org/ICCV2025/depth_stereo/seeing_and_seeing_through_the_glass_real_and_synthetic_data_for_multi-layer_dept/)  
 
 ## TL;DR
 

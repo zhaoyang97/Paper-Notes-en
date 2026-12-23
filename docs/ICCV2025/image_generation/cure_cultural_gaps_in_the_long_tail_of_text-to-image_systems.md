@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a5d89f4b6375c19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/cure_cultural_gaps_in_the_long_tail_of_text-to-image_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/cure_cultural_gaps_in_the_long_tail_of_text-to-image_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # CURE: Cultural Gaps in the Long Tail of Text-to-Image Systems
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.08071](https://arxiv.org/abs/2506.08071)  
 **Code**: [https://aniketrege.github.io/cure/](https://aniketrege.github.io/cure/)  
 **Area**: Image Generation / T2I Fairness
-**Keywords**: Text-to-image generation, cultural representation, benchmark evaluation, marginal information attribution, long-tail bias
+**Keywords**: Text-to-image generation, cultural representation, benchmark evaluation, marginal information attribution, long-tail bias  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/cure_cultural_gaps_in_the_long_tail_of_text-to-image_systems/](https://en.papernotes.org/ICCV2025/image_generation/cure_cultural_gaps_in_the_long_tail_of_text-to-image_systems/)  
 
 ## TL;DR
 

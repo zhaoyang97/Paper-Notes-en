@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6fbfee080dd1118
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking with Camera: A Unified Multimodal Model for Camera-Centric Understanding and Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5THcDkGGjt](https://openreview.net/forum?id=5THcDkGGjt)  
 **Code**: https://kangliao929.github.io/projects/puffin (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Camera Geometry, Unified Multimodal Model, Spatial Intelligence, Chain-of-Thought, Controllable Generation
+**Keywords**: Camera Geometry, Unified Multimodal Model, Spatial Intelligence, Chain-of-Thought, Controllable Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/](https://en.papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/)  
 
 ## TL;DR
 This paper proposes Puffin, which treats "camera parameters" as a language within a Large Multimodal Model (LMM). By utilizing a shared "thinking with camera" Chain-of-Thought (CoT), it simultaneously performs camera understanding (estimating roll/pitch/FoV from images) and camera-controllable generation (generating images from specific viewpoints), outperforming specialized models in both domains.

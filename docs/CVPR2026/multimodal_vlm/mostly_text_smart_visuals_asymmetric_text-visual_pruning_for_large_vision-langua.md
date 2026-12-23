@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccea997e1d4a57e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mostly Text, Smart Visuals: Asymmetric Text-Visual Pruning for Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16001](https://arxiv.org/abs/2603.16001)  
 **Code**: [https://github.com/LezJ/ATV-Pruning](https://github.com/LezJ/ATV-Pruning)  
 **Area**: Multimodal VLM  
-**Keywords**: Weight Pruning, LVLM, Modal Asymmetry, Calibration Strategy, Sparsification
+**Keywords**: Weight Pruning, LVLM, Modal Asymmetry, Calibration Strategy, Sparsification  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/)  
 
 ## TL;DR
 MoT probe experiments reveal asymmetric pruning sensitivity between text and visual pathways in LVLMs—text pathways are highly sensitive and must be calibrated with text tokens, while visual pathways are highly redundant and can withstand 60% sparsity. Based on this, ATV-Pruning is proposed using all text tokens + a small number of layer-wise adaptively selected visual tokens to construct the calibration pool.

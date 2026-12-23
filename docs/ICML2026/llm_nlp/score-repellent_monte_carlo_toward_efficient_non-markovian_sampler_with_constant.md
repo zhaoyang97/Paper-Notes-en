@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8445c61dc2049c18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Score-Repellent Monte Carlo: Toward Efficient Non-Markovian Sampler with Constant Memory in General State Spaces
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 8445c61dc2049c18
 **Code**: To be confirmed  
 **Area**: LLM (Other)  
 **Keywords**: MCMC, non-Markovian sampling, score-tilt, self-repulsion, stochastic approximation CLT  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/](https://en.papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/)  
 
 ## TL;DR
 SRMC utilizes a $d$-dimensional running score average (rather than an $|\mathcal{X}|$-dimensional empirical measure) to record history. This history is then incorporated into an exponential score-tilt to construct a surrogate target $\pi_\theta$ that "repels already visited regions." By wrapping this around any base MCMC kernel, the authors implement a non-Markovian, low-variance, normalization-free sampler with constant memory in general state spaces.

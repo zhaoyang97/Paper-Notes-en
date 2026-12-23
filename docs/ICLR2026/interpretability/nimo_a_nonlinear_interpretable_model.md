@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fb9e2eb38d65f94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/nimo_a_nonlinear_interpretable_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/nimo_a_nonlinear_interpretable_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # NIMO: a Nonlinear Interpretable MOdel
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.05059](https://arxiv.org/abs/2506.05059)  
 **Code**: None  
 **Area**: Interpretable Machine Learning  
-**Keywords**: interpretable model, marginal effects, linear regression, neural networks, feature effects
+**Keywords**: interpretable model, marginal effects, linear regression, neural networks, feature effects  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/nimo_a_nonlinear_interpretable_model/](https://en.papernotes.org/ICLR2026/interpretability/nimo_a_nonlinear_interpretable_model/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b8633064df665af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/assigning_distinct_roles_to_quantized_and_low-rank_matrices_toward_optimal_weigh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/assigning_distinct_roles_to_quantized_and_low-rank_matrices_toward_optimal_weigh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assigning Distinct Roles to Quantized and Low-Rank Matrices Toward Optimal Weight Decomposition
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02077](https://arxiv.org/abs/2506.02077)  
 **Code**: None (based on the CALDERA framework)  
 **Area**: Model Compression / LLM Quantization  
-**Keywords**: Weight Quantization, Low-Rank Decomposition, Activation Outliers, KV Cache, 2-bit Quantization
+**Keywords**: Weight Quantization, Low-Rank Decomposition, Activation Outliers, KV Cache, 2-bit Quantization  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/assigning_distinct_roles_to_quantized_and_low-rank_matrices_toward_optimal_weigh/](https://en.papernotes.org/ACL2025/model_compression/assigning_distinct_roles_to_quantized_and_low-rank_matrices_toward_optimal_weigh/)  
 
 ## TL;DR
 

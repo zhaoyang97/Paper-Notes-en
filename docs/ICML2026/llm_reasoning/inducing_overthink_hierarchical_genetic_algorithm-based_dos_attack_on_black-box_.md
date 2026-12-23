@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd58aef985559615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inducing Overthink: Hierarchical Genetic Algorithm-based DoS Attack on Black-Box Large Language Reasoning Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13338](https://arxiv.org/abs/2605.13338)  
 **Code**: None  
 **Area**: LLM Reasoning / AI Security / Adversarial Attacks  
-**Keywords**: Overthinking, DoS Attack, Genetic Algorithm, Reasoning Models, Black-box Attack
+**Keywords**: Overthinking, DoS Attack, Genetic Algorithm, Reasoning Models, Black-box Attack  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/](https://en.papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/)  
 
 ## TL;DR
 This paper targets the vulnerability of Large Reasoning Models (LRMs) to "logically incomplete inputs" that trigger overthinking. It proposes a Hierarchical Genetic Algorithm (HGA) that treats structured problem decompositions as genes under pure black-box conditions. Through sentence-level/question-level crossover and addition/deletion mutations, it searches for adversarial samples with logical fractures. This method amplifies response lengths by up to 26.1x on the MATH benchmark, enabling low-cost DoS attacks.

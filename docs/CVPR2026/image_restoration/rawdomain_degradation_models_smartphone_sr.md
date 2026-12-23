@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: def3f1680743db38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/rawdomain_degradation_models_smartphone_sr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/rawdomain_degradation_models_smartphone_sr/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAW-Domain Degradation Models for Realistic Smartphone Super-Resolution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12493](https://arxiv.org/abs/2603.12493)  
 **Code**: None  
 **Area**: Image Super-Resolution / Smartphone Photography  
-**Keywords**: super-resolution, RAW domain, degradation modeling, unprocessing, smartphone camera, device-specific calibration
+**Keywords**: super-resolution, RAW domain, degradation modeling, unprocessing, smartphone camera, device-specific calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/rawdomain_degradation_models_smartphone_sr/](https://en.papernotes.org/CVPR2026/image_restoration/rawdomain_degradation_models_smartphone_sr/)  
 
 ## TL;DR
 

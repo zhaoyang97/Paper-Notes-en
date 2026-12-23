@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 974c4dba5f112cf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/map_unleashing_hybrid_mamba-transformer_vision_backbones_potential_with_masked_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/map_unleashing_hybrid_mamba-transformer_vision_backbones_potential_with_masked_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAP: Unleashing Hybrid Mamba-Transformer Vision Backbone's Potential with Masked Autoregressive Pretraining
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.00871](https://arxiv.org/abs/2410.00871)  
 **Code**: [yunzeliu/MAP](https://github.com/yunzeliu/MAP)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Mamba-Transformer, hybrid backbone, masked autoregressive pretraining, self-supervised learning, vision backbone
+**Keywords**: Mamba-Transformer, hybrid backbone, masked autoregressive pretraining, self-supervised learning, vision backbone  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/map_unleashing_hybrid_mamba-transformer_vision_backbones_potential_with_masked_a/](https://en.papernotes.org/CVPR2025/self_supervised/map_unleashing_hybrid_mamba-transformer_vision_backbones_potential_with_masked_a/)  
 
 ## TL;DR
 

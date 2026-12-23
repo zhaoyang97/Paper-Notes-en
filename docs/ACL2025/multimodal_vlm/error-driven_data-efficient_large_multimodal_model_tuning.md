@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2299e69d02a83dac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/error-driven_data-efficient_large_multimodal_model_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/error-driven_data-efficient_large_multimodal_model_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Error-driven Data-efficient Large Multimodal Model Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.15652](https://arxiv.org/abs/2412.15652)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Data-efficient tuning, error-driven learning, teacher-student framework, skill analysis, multimodal models
+**Keywords**: Data-efficient tuning, error-driven learning, teacher-student framework, skill analysis, multimodal models  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/error-driven_data-efficient_large_multimodal_model_tuning/](https://en.papernotes.org/ACL2025/multimodal_vlm/error-driven_data-efficient_large_multimodal_model_tuning/)  
 
 ## TL;DR
 

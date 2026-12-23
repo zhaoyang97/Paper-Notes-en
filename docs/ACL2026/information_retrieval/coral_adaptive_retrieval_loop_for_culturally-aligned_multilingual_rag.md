@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8ea7975028588fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORAL: Adaptive Retrieval Loop for Culturally-Aligned Multilingual RAG
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.25676](https://arxiv.org/abs/2604.25676)  
 **Code**: Not explicitly open-sourced (Experimental details provided in appendix)  
 **Area**: Information Retrieval / Multilingual RAG / Agentic RAG  
-**Keywords**: Multicultural RAG, planner-critic loop, dynamic corpus selection, query rewriting, low-resource languages
+**Keywords**: Multicultural RAG, planner-critic loop, dynamic corpus selection, query rewriting, low-resource languages  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/](https://en.papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/)  
 
 ## TL;DR
 CORAL reframes multilingual RAG failures as "retrieval condition misalignment"—not just query reformulation, but the need to dynamically switch the retrieval corpus. Through a closed loop consisting of a planner and a critic agent performing "corpus selection → retrieval → scoring/filtering → sufficiency check → corpus/query adjustment," the method achieves a 3.58pp improvement over the strongest baseline for low-resource languages on two cultural benchmarks and a 3.91pp gain on CLIcK Korean cultural QA.

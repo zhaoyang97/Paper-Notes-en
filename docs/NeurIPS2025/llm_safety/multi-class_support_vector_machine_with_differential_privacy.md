@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 843f53dce8c34a6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/multi-class_support_vector_machine_with_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/multi-class_support_vector_machine_with_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Class Support Vector Machine with Differential Privacy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04027](https://arxiv.org/abs/2510.04027)  
 **Code**: [GitHub](https://github.com/JinseongP/private_multiclass_svm)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Multi-Class Classification, Support Vector Machine, Privacy-Preserving Machine Learning, Gradient Perturbation
+**Keywords**: Differential Privacy, Multi-Class Classification, Support Vector Machine, Privacy-Preserving Machine Learning, Gradient Perturbation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/multi-class_support_vector_machine_with_differential_privacy/](https://en.papernotes.org/NeurIPS2025/llm_safety/multi-class_support_vector_machine_with_differential_privacy/)  
 
 ## TL;DR
 

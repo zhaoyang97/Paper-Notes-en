@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 115cd4832cc064cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # RCPU: Rotation-Constrained Error Compensation for Structured Pruning of Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t6xiPRvynD](https://openreview.net/forum?id=t6xiPRvynD)  
 **Code**: https://github.com/harutaro/rcpu  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, Error Compensation, Orthogonal Procrustes, Rotation Constraint, Geometry Preservation
+**Keywords**: Structured Pruning, Error Compensation, Orthogonal Procrustes, Rotation Constraint, Geometry Preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/](https://en.papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/)  
 
 ## TL;DR
 RCPU applies a "rotation-constrained" closed-form parameter update (Orthogonal Procrustes problem) after structured column pruning to realign the pruned subspace with the original output. This compensates for errors without destroying the geometric structure of pre-trained representations using only a small amount of calibration data. Combined with a column importance score that considers input variance, RCPU consistently outperforms baselines such as WANDA-sp and FLAP in perplexity and downstream task accuracy on Llama-7B and Llama-2-13B.

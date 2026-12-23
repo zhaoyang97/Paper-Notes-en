@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b681fc31c43fbd78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rosetta Stone for Unified MLLMs: A Unified Tokenizer to Decipher Understanding and Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Rosetta_Stone_For_Unified_MLLMs_A_Unified_Tokenizer_to_Decipher_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Unified visual tokenizer, Understanding and generation unification, Discrete codebook, Attention-prioritized mapping, Hierarchical decoupling
+**Keywords**: Unified visual tokenizer, Understanding and generation unification, Discrete codebook, Attention-prioritized mapping, Hierarchical decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/)  
 
 ## TL;DR
 To address the long-standing conflict between reconstruction and semantic tasks in unified visual tokenizers, the authors employ **hierarchical decoupling in a single encoder** (shallow layers for pixel reconstruction, deep layers for semantic alignment) + **supervision from multiple foundation models** (CLIP/DINOv2/SAM) + **dual codebooks with attention-prioritized mapping** + **coarse-to-fine reconstruction guided by converged semantics**. This achieves an rFID of 0.33 and zero-shot accuracy of 80.9% on ImageNet, while the resulting 7B unified MLLM outperforms TokenFlow-13B by 3.1% in understanding.

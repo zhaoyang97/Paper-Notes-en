@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85a20144484bf5ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiasFreeBench: a Benchmark for Mitigating Bias in Large Language Model Responses
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00232](https://arxiv.org/abs/2510.00232)  
 **Code**: [https://github.com/xxupiano/BiasFreeBench](https://github.com/xxupiano/BiasFreeBench)  
 **Area**: Social Computing  
-**Keywords**: bias mitigation, debiasing, LLM fairness, benchmark, Bias-Free Score
+**Keywords**: bias mitigation, debiasing, LLM fairness, benchmark, Bias-Free Score  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/](https://en.papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/)  
 
 ## TL;DR
 This paper constructs the BiasFreeBench benchmark, which systematically compares eight mainstream debiasing methods (four prompting + four training) within a unified framework for the first time. Focusing on bias evaluation at the LLM response level, it proposes the Bias-Free Score metric and finds that prompting methods (especially CoT) generally outperform training methods, while DPO shows outstanding generalization across bias types.

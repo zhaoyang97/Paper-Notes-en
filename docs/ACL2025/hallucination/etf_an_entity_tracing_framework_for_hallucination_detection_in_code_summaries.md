@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fafde239ecf39206
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/etf_an_entity_tracing_framework_for_hallucination_detection_in_code_summaries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/etf_an_entity_tracing_framework_for_hallucination_detection_in_code_summaries/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETF: An Entity Tracing Framework for Hallucination Detection in Code Summaries
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.14748](https://arxiv.org/abs/2410.14748)  
 **Code**: Yes (GitHub)  
 **Area**: Hallucination Detection  
-**Keywords**: Code summarization, hallucination detection, entity tracing, program analysis, LLM evaluation
+**Keywords**: Code summarization, hallucination detection, entity tracing, program analysis, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/etf_an_entity_tracing_framework_for_hallucination_detection_in_code_summaries/](https://en.papernotes.org/ACL2025/hallucination/etf_an_entity_tracing_framework_for_hallucination_detection_in_code_summaries/)  
 
 ## TL;DR
 

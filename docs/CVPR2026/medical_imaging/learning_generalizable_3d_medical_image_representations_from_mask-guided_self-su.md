@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b0a550bcbe68ce0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Generalizable 3D Medical Image Representations from Mask-Guided Self-Supervision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.13660](https://arxiv.org/abs/2603.13660)  
 **Code**: Available (As mentioned in the paper: Code is available)  
 **Area**: Medical Imaging  
-**Keywords**: Self-supervised learning, 3D medical images, mask-guided pre-training, in-context segmentation, foundation models
+**Keywords**: Self-supervised learning, 3D medical images, mask-guided pre-training, in-context segmentation, foundation models  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/](https://en.papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/)  
 
 ## TL;DR
 

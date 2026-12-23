@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1a818cafdbcdcd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProofBridge: Auto-Formalization of Natural Language Proofs in Lean via Joint Embeddings
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U2jxHXuOX9](https://openreview.net/forum?id=U2jxHXuOX9)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Auto-formalization / Neuro-symbolic  
-**Keywords**: Proof Auto-formalization, Lean 4, Joint Embeddings, Cross-modal Retrieval, Iterative Repair
+**Keywords**: Proof Auto-formalization, Lean 4, Joint Embeddings, Cross-modal Retrieval, Iterative Repair  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/](https://en.papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/)  
 
 ## TL;DR
 ProofBridge unifies the "NL theorem+proof $\rightarrow$ Lean 4 theorem+proof" formalization task. It first trains a joint embedding model that aligns NL and Lean proofs (encoded via DAG structures) into a shared semantic space. This model performs cross-modal retrieval of similar Lean proofs as demonstrations for retrieval-augmented fine-tuning and inference. An iterative repair loop, driven by Lean type-checking and semantic equivalence judging, further refines the output. On the self-constructed MINIF2F-TEST-PF dataset, it achieves a +31.14% semantic accuracy improvement over the Kimina-Prover-RL-1.7B baseline.

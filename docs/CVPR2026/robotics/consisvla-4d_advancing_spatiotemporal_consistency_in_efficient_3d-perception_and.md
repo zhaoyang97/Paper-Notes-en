@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b7b7cea6bbeb300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConsisVLA-4D: Advancing Spatiotemporal Consistency in Efficient 3D-Perception and 4D-Reasoning for Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.05126](https://arxiv.org/abs/2605.05126)  
 **Code**: https://github.com/JiuTian-VL/ConsisVLA-4D (Available)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action Models, Spatiotemporal Consistency, 3D Perception, 4D Reasoning, Robotic Manipulation
+**Keywords**: Vision-Language-Action Models, Spatiotemporal Consistency, 3D Perception, 4D Reasoning, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/](https://en.papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/)  
 
 ## TL;DR
 ConsisVLA-4D utilizes three modules (CV-Aligner, CO-Fuser, CS-Thinker) to compress multi-view 2D observations into approximately 1/8 of the original tokens. It ensures "cross-view semantic consistency" and "cross-object geometric consistency" during the perception phase, and extends this to "cross-scene spatiotemporal consistency" during the reasoning phase. It improves success rates by 21.6% / 41.5% and accelerates inference by 2.3× / 2.4× on LIBERO and real-world robots compared to OpenVLA.

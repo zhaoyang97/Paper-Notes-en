@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74f7d2df0e4145e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Reinforcement Learning by Guiding World Models with Non-Curated Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oBXfPyi47m](https://openreview.net/forum?id=oBXfPyi47m)  
 **Code**: https://github.com/zhaoyi11/ncrl  
 **Area**: Reinforcement Learning / World Models  
-**Keywords**: Non-curated offline data, World models, Sample-efficient RL, Offline-to-online RL, Exploration guidance
+**Keywords**: Non-curated offline data, World models, Sample-efficient RL, Offline-to-online RL, Exploration guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/)  
 
 ## TL;DR
 NCRL first pre-trains a task-agnostic world model using reward-free, mixed-quality, multi-embodiment non-curated data, then guides exploration during online RL via retrieval-based experience replay and behavior cloning prior policies. This significantly mitigates the distribution mismatch between offline pre-training and online fine-tuning, achieving performance comparable to training from scratch with several times the sample budget across 72 visual-motor control tasks using only 150k interaction steps.

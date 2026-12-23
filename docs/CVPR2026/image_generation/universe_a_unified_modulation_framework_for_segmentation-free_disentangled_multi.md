@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25b87b03b4f6e191
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVerse: A Unified Modulation Framework for Segmentation-Free, Disentangled Multi-Concept Personalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Phung_UniVerse_A_Unified_Modulation_Framework_for_Segmentation-Free_Disentangled_Multi-Concept_Personalization_CVPR_2026_paper.html)  
 **Code**: To be confirmed (authors promised open-source code and pre-trained models)  
 **Area**: Image Generation / Multi-concept Personalization  
-**Keywords**: Subject-driven generation, Multi-concept personalization, Diffusion Transformer, Modulation, Segmentation-free
+**Keywords**: Subject-driven generation, Multi-concept personalization, Diffusion Transformer, Modulation, Segmentation-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/](https://en.papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/)  
 
 ## TL;DR
 UniVerse utilizes a unified "Reference Condition Extractor (RCE)" to simultaneously extract visual condition latent variables and text modulation offsets from **unsegmented in-the-wild photos** based on reference prompts. This achieves segmentation-free, disentangled, and composable multi-concept personalized generation on Diffusion Transformer, outperforming existing methods on XVerseBench and the newly proposed UniVerseBench.

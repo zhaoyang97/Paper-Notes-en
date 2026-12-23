@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b934fd1c57e14fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.23128](https://arxiv.org/abs/2512.23128)  
 **Code**: TBD (Paper promises an open-source extensible framework)  
 **Area**: LLM Agent / Prompt Injection Security / Social Engineering / Benchmarking  
-**Keywords**: Web Agent, Prompt Injection, Social Engineering, Persuasion Principles, Benchmark
+**Keywords**: Web Agent, Prompt Injection, Social Engineering, Persuasion Principles, Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/](https://en.papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/)  
 
 ## TL;DR
 TRAP is a "task-redirecting persuasion" benchmark for Web Agents. It decomposes prompt injection into 630 task-injection combinations across five modular dimensions of "Interface × Persuasion." Evaluated on six real-world website clones across six frontier models, it reveals that an average of 25% of tasks are hijacked (GPT-5 at 13%, while DeepSeek-R1 reaches 43%). Notably, button-based injections are over three times more effective than hyperlinks, and lightweight context clipping can increase the success rate by nearly sixfold.

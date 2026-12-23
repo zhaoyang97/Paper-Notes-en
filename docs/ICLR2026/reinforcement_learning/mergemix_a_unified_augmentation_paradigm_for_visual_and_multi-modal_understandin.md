@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bf9ead5cc75b5aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin/) for clean math rendering, diagrams, and cross-venue search.
+
 # MergeMix: A Unified Augmentation Paradigm for Visual and Multi-Modal Understanding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.23479](https://arxiv.org/abs/2510.23479)  
 **Code**: [https://github.com/JinXins/MergeMix](https://github.com/JinXins/MergeMix)  
 **Area**: Reinforcement Learning  
-**Keywords**: Mixup, Token Merging, Preference Alignment, MLLM, Data Augmentation
+**Keywords**: Mixup, Token Merging, Preference Alignment, MLLM, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin/)  
 
 ## TL;DR
 

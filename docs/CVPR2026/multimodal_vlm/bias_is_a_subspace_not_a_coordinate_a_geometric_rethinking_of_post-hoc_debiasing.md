@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f562ae7f8d64b9aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/bias_is_a_subspace_not_a_coordinate_a_geometric_rethinking_of_post-hoc_debiasing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/bias_is_a_subspace_not_a_coordinate_a_geometric_rethinking_of_post-hoc_debiasing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias Is a Subspace, Not a Coordinate: A Geometric Rethinking of Post-hoc Debiasing in Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f562ae7f8d64b9aa
 **Code**: https://github.com/zhendashen896/SPD  
 **Area**: Multimodal VLM  
 **Keywords**: Post-hoc debiasing, Subspace projection, INLP, Vision-Language Models, Fairness  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/bias_is_a_subspace_not_a_coordinate_a_geometric_rethinking_of_post-hoc_debiasing/](https://en.papernotes.org/CVPR2026/multimodal_vlm/bias_is_a_subspace_not_a_coordinate_a_geometric_rethinking_of_post-hoc_debiasing/)  
 
 ## TL;DR
 Authors find that demographic bias in VLM embeddings is not concentrated on a few coordinate dimensions but rather distributed across several linear subspaces. They propose SPD: iteratively learning the entire "bias subspace" that can linearly predict sensitive attributes using INLP, projecting embeddings onto its orthogonal complement (null space) to eliminate decodable attribute signals, and then reinjecting a neutral mean to preserve semantics. Across zero-shot classification, text-to-image retrieval, and image generation, four fairness metrics improved by an average of 18.5% with negligible accuracy loss.

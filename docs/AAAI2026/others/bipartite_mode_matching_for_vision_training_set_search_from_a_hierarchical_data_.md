@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 326b819fa42c0f1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/bipartite_mode_matching_for_vision_training_set_search_from_a_hierarchical_data_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/bipartite_mode_matching_for_vision_training_set_search_from_a_hierarchical_data_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bipartite Mode Matching for Vision Training Set Search from a Hierarchical Data Server
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.09531](https://arxiv.org/abs/2601.09531)  
 **Code**: [github.com/yorkeyao/BMM](https://github.com/yorkeyao/BMM)  
 **Area**: Other
-**Keywords**: training set search, domain adaptation, bipartite matching, hierarchical clustering, data-centric approach
+**Keywords**: training set search, domain adaptation, bipartite matching, hierarchical clustering, data-centric approach  
+**Web**: [https://en.papernotes.org/AAAI2026/others/bipartite_mode_matching_for_vision_training_set_search_from_a_hierarchical_data_/](https://en.papernotes.org/AAAI2026/others/bipartite_mode_matching_for_vision_training_set_search_from_a_hierarchical_data_/)  
 
 ## TL;DR
 

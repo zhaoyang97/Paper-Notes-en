@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 224ebd6887a93dba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpecBound: Adaptive Bounded Self-Speculation with Layer-wise Confidence Calibration
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.12247](https://arxiv.org/abs/2604.12247)  
 **Code**: [GitHub](https://github.com/ictnlp/SpecBound)  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative decoding, self-speculation, early exit mechanism, confidence calibration, inference acceleration
+**Keywords**: Speculative decoding, self-speculation, early exit mechanism, confidence calibration, inference acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/](https://en.papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/)  
 
 ## TL;DR
 The authors propose SpecBound, a self-speculative decoding framework that suppresses spurious high-confidence predictions in shallow layers through layer-wise temperature annealing. By designing a bounded speculation algorithm to adaptively control the depth and width of drafts, the framework achieves up to 2.33× inference acceleration while maintaining lossless output.

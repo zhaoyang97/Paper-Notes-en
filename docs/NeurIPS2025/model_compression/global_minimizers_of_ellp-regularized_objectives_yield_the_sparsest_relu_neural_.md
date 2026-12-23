@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d11c275beb94df6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/global_minimizers_of_ellp-regularized_objectives_yield_the_sparsest_relu_neural_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/global_minimizers_of_ellp-regularized_objectives_yield_the_sparsest_relu_neural_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Minimizers of ℓp-Regularized Objectives Yield the Sparsest ReLU Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21791](https://arxiv.org/abs/2505.21791)  
 **Code**: None  
 **Area**: Neural Network Sparsification / Optimization Theory
-**Keywords**: ℓp regularization, ReLU networks, sparsity, global minimizers, network pruning
+**Keywords**: ℓp regularization, ReLU networks, sparsity, global minimizers, network pruning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/global_minimizers_of_ellp-regularized_objectives_yield_the_sparsest_relu_neural_/](https://en.papernotes.org/NeurIPS2025/model_compression/global_minimizers_of_ellp-regularized_objectives_yield_the_sparsest_relu_neural_/)  
 
 ## TL;DR
 

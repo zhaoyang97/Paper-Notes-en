@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d817dfbbe3ef229
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/alebench_a_benchmark_for_longhorizon_objectivedriven_algorit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/alebench_a_benchmark_for_longhorizon_objectivedriven_algorit/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering
 
 **Conference**: NeurIPS 2025 (Datasets & Benchmarks Track)  
 **arXiv**: [2506.09050](https://arxiv.org/abs/2506.09050)  
 **Code**: [GitHub](https://github.com/SakanaAI/ALE-Bench)  
 **Area**: Image Generation  
-**Keywords**: Algorithm Engineering Benchmark, Long-Horizon Reasoning, Scored Programming Contests, Iterative Optimization, LLM Agent
+**Keywords**: Algorithm Engineering Benchmark, Long-Horizon Reasoning, Scored Programming Contests, Iterative Optimization, LLM Agent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/alebench_a_benchmark_for_longhorizon_objectivedriven_algorit/](https://en.papernotes.org/NeurIPS2025/image_generation/alebench_a_benchmark_for_longhorizon_objectivedriven_algorit/)  
 
 ## TL;DR
 

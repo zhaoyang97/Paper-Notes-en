@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8eba97797e9df1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Demographics: Fine-tuning Large Language Models to Predict Individuals' Subjective Text Perceptions
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20897](https://arxiv.org/abs/2502.20897)  
 **Code**: [https://github.com/morlikowski/beyond-demographics](https://github.com/morlikowski/beyond-demographics)  
 **Area**: LLM/NLP  
-**Keywords**: sociodemographic prompting, annotator modeling, subjective text perception, individual differences, LLM fine-tuning
+**Keywords**: sociodemographic prompting, annotator modeling, subjective text perception, individual differences, LLM fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/](https://en.papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/)  
 
 ## TL;DR
 This paper systematically investigates whether LLMs can predict individual annotators' subjective text perceptions using sociodemographic attributes (age, gender, education, race/ethnicity). The authors find that performance improvements after fine-tuning primarily result from learning individual annotator behaviors rather than sociodemographic patterns, raising doubts about the feasibility of using LLMs to simulate sociodemographic variations.

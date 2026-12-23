@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: 507658ac34a3d4af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScalePRM: Training Process Reward Models by Scaling Verification Compute Without Ground Truth
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1452/)  
 **Area**: LLM Reasoning  
-**Keywords**: Process Reward Models, Verification Compute Scaling, Self-Consistency, Meta-Critique, Reinforcement Learning
+**Keywords**: Process Reward Models, Verification Compute Scaling, Self-Consistency, Meta-Critique, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/](https://en.papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/)  
 
 ## TL;DR
 ScalePRM generates synthetic step-level process supervision by scaling inference-time verification compute (parallel step-level self-consistency and sequential meta-critique) without ground truth or human annotation; generative PRMs trained on this data achieve 67.5 F1 on ProcessBench (surpassing reference-guided models and GPT-4o) and reach 47.4% average accuracy when serving as RL rewards under GRPO, exceeding ground-truth RLVR (43.9%).

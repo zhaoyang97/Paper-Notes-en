@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 928433f6075de260
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIMIT: Self-Improving Vision-Language Models via Imagination at Test-Time
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=m4ccvE2AMl](https://openreview.net/forum?id=m4ccvE2AMl)  
 **Paper**: [Project Page](https://monurcan.github.io/simit)  
 **Area**: Multimodal VLM  
-**Keywords**: Test-Time Self-Improvement, Unified Multimodal Models, Synthetic Data, In-Context Learning, Test-Time Training
+**Keywords**: Test-Time Self-Improvement, Unified Multimodal Models, Synthetic Data, In-Context Learning, Test-Time Training  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/](https://en.papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/)  
 
 ## TL;DR
 SIMIT introduces a label-free, self-contained test-time self-improvement framework where a unified multimodal model imagines query-specific practice problems with pre-specified answers, realizes their images via native generation and a structured rendering skill library, and adapts via in-context learning or LoRA fine-tuning to achieve up to +7.20% mean relative gain over BAGEL-7B across 17 benchmarks.

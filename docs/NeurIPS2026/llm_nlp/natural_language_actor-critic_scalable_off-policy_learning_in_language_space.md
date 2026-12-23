@@ -14,12 +14,16 @@ date: 2026-10-26
 content_hash: faa2200d084b26cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Natural Language Actor-Critic: Scalable Off-Policy Learning in Language Space
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.04601](https://arxiv.org/abs/2512.04601)  
 **Area**: LLM / NLP  
-**Keywords**: Reinforcement Learning, Actor-Critic, Large Language Model Agents, Off-Policy Learning, Natural Language Value Functions
+**Keywords**: Reinforcement Learning, Actor-Critic, Large Language Model Agents, Off-Policy Learning, Natural Language Value Functions  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/](https://en.papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/)  
 
 ## TL;DR
 Natural Language Actor-Critic (NLAC) trains large language model policies via a generative natural language critic using a single-step language Bellman backup to learn compact future summaries off-policy, followed by self-refinement and distillation for scalable policy improvement without action enumeration.

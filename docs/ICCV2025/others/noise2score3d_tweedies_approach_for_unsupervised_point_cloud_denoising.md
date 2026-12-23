@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 027bb5caa2918ca6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/noise2score3d_tweedies_approach_for_unsupervised_point_cloud_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/noise2score3d_tweedies_approach_for_unsupervised_point_cloud_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise2Score3D: Tweedie's Approach for Unsupervised Point Cloud Denoising
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.09283](https://arxiv.org/abs/2503.09283)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: Others  
-**Keywords**: Point cloud denoising, unsupervised learning, Tweedie's formula, score function, total variation
+**Keywords**: Point cloud denoising, unsupervised learning, Tweedie's formula, score function, total variation  
+**Web**: [https://en.papernotes.org/ICCV2025/others/noise2score3d_tweedies_approach_for_unsupervised_point_cloud_denoising/](https://en.papernotes.org/ICCV2025/others/noise2score3d_tweedies_approach_for_unsupervised_point_cloud_denoising/)  
 
 ## TL;DR
 

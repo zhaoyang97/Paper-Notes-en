@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: ad4446f5c7b605e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/helios_harmonizing_early_fusion_late_fusion_and_llm_reasoning_for_multi-granular/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/helios_harmonizing_early_fusion_late_fusion_and_llm_reasoning_for_multi-granular/) for clean math rendering, diagrams, and cross-venue search.
+
 # HELIOS: Harmonizing Early Fusion, Late Fusion, and LLM Reasoning for Multi-Granular Table-Text Retrieval
 
 **Conference**: ACL 2025  
@@ -25,6 +28,7 @@ content_hash: ad4446f5c7b605e4
 **Code**: Not released  
 **Area**: Information Retrieval / Table-Text Retrieval  
 **Keywords**: Table-Text Retrieval, Bipartite Graph, Early Fusion, Late Fusion, LLM Reasoning, Multi-hop QA, ColBERT, Graph Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/helios_harmonizing_early_fusion_late_fusion_and_llm_reasoning_for_multi-granular/](https://en.papernotes.org/ACL2025/information_retrieval/helios_harmonizing_early_fusion_late_fusion_and_llm_reasoning_for_multi-granular/)  
 
 ## TL;DR
 

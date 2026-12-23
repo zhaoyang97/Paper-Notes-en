@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 320caf2253887fcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # BookCoref: Coreference Resolution at Book Scale
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.12075](https://arxiv.org/abs/2507.12075)  
 **Code**: [GitHub](https://github.com/sapienzanlp/bookcoref)  
 **Area**: LLM (Other)  
-**Keywords**: Coreference Resolution, Long Document, Book-Scale, Automatic Annotation Pipeline, Character Linking
+**Keywords**: Coreference Resolution, Long Document, Book-Scale, Automatic Annotation Pipeline, Character Linking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/](https://en.papernotes.org/ACL2025/llm_nlp/bookcoref_book_scale/)  
 
 ## TL;DR
 

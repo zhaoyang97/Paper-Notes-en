@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 78b85ca82a5791a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/metafind_scene-aware_3d_asset_retrieval_for_coherent_metaverse_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/metafind_scene-aware_3d_asset_retrieval_for_coherent_metaverse_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaFind: Scene-Aware 3D Asset Retrieval for Coherent Metaverse Scene Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04057](https://arxiv.org/abs/2510.04057)  
 **Code**: None  
 **Area**: Others
-**Keywords**: 3D asset retrieval, scene awareness, graph neural networks, SE(3) equivariance, multimodal fusion
+**Keywords**: 3D asset retrieval, scene awareness, graph neural networks, SE(3) equivariance, multimodal fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/metafind_scene-aware_3d_asset_retrieval_for_coherent_metaverse_scene_generation/](https://en.papernotes.org/NeurIPS2025/others/metafind_scene-aware_3d_asset_retrieval_for_coherent_metaverse_scene_generation/)  
 
 ## TL;DR
 

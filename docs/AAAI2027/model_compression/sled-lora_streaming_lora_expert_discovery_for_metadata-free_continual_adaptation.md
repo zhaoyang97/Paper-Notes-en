@@ -11,6 +11,10 @@ tags:
   - LoRA Experts
 content_hash: 3664cb98cc128530
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/sled-lora_streaming_lora_expert_discovery_for_metadata-free_continual_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/sled-lora_streaming_lora_expert_discovery_for_metadata-free_continual_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors in the preprint; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 3664cb98cc128530
 **Code**: [https://github.com/ManFenn/SLED-LoRA](https://github.com/ManFenn/SLED-LoRA)  
 **Area**: Model Compression  
 **Keywords**: parameter-efficient fine-tuning, continual adaptation, LoRA experts, streaming clustering, non-parametric routing  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/sled-lora_streaming_lora_expert_discovery_for_metadata-free_continual_adaptation/](https://en.papernotes.org/AAAI2027/model_compression/sled-lora_streaming_lora_expert_discovery_for_metadata-free_continual_adaptation/)  
 
 ## TL;DR
 

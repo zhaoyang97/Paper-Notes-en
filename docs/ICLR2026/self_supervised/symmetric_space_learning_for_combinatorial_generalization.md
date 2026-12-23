@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d6549676bb207fb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/symmetric_space_learning_for_combinatorial_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/symmetric_space_learning_for_combinatorial_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symmetric Space Learning for Combinatorial Generalization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d6549676bb207fb6
 **Code**: Not provided  
 **Area**: Self-Supervised Learning / Representation Learning / Combinatorial Generalization  
 **Keywords**: [Combinatorial Generalization, Symmetric Spaces, Lie Algebra, Geodesic Symmetry, Flow Matching]  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/symmetric_space_learning_for_combinatorial_generalization/](https://en.papernotes.org/ICLR2026/self_supervised/symmetric_space_learning_for_combinatorial_generalization/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: 5ae486a48d295b63
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PDMD: Projected Distribution Matching Distillation for Video Diffusion Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=qOH29wi5Iw](https://openreview.net/forum?id=qOH29wi5Iw)  
 **Code**: [https://pdmd2026.github.io/](https://pdmd2026.github.io/)  
 **Area**: Video Generation  
-**Keywords**: video diffusion models, distribution matching distillation, step distillation, error filtering, few-step generation
+**Keywords**: video diffusion models, distribution matching distillation, step distillation, error filtering, few-step generation  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/](https://en.papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/)  
 
 ## TL;DR
 Projected Distribution Matching Distillation (PDMD) adds a single-line orthogonal projection to DMD that removes the update component parallel to the student-critic endpoint residual, filtering critic estimation error with zero extra networks, losses, or forward passes and achieving 83.73 VBench on Wan2.1 and 83.17 VideoGen-Eval on MiniMax-H3 joint video-audio generation at 4 NFE.

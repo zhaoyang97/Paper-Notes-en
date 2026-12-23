@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba0a785297e68a06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # PatchAlign3D: Local Feature Alignment for Dense 3D Shape Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hadgi_PatchAlign3D_Local_Feature_Alignment_for_Dense_3D_Shape_Understanding_CVPR_2026_paper.html)  
 **Code**: None (Project page only: souhail-hadgi.github.io/patchalign3dsite)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Part Segmentation, Zero-shot, Point Cloud Transformer, Feature Distillation, Multi-positive Contrastive Learning
+**Keywords**: 3D Part Segmentation, Zero-shot, Point Cloud Transformer, Feature Distillation, Multi-positive Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/](https://en.papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/)  
 
 ## TL;DR
 PatchAlign3D is the first pure encoder 3D model that directly outputs "language-aligned patch-level features" on point clouds. Through a two-stage pre-training process involving "DINOv2 feature distillation + patch-text contrast," it performs zero-shot 3D part segmentation in a single feed-forward pass without multi-view rendering. On ShapeNetPart, it achieves an mIoU +31.3% higher than the previous strongest rendering-based method, COPS.

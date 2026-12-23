@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcbe0357d27ef784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vintix II: Decision Pre-Trained Transformer is a Scalable In-Context Reinforcement Learner
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t6roJiPN6Y](https://openreview.net/forum?id=t6roJiPN6Y)  
 **Code**: To be open-sourced (the paper promises to provide it to reviewers during the rebuttal phase and eventually open-source the data and code)  
 **Area**: Reinforcement Learning / In-Context RL  
-**Keywords**: In-Context Reinforcement Learning, Decision Pre-Trained Transformer, Flow Matching, Posterior Sampling, Generalist Agent
+**Keywords**: In-Context Reinforcement Learning, Decision Pre-Trained Transformer, Flow Matching, Posterior Sampling, Generalist Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/](https://en.papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/)  
 
 ## TL;DR
 This paper scales the Decision Pre-Trained Transformer (DPT) from simplified discrete environments to cross-domain continuous control scenarios involving 10 domains and 209 tasks. By replacing the Gaussian head with a rectified flow strategy head to model multimodal action distributions—while preserving the interpretation of DPT as "Bayesian posterior sampling"—the authors train a 928M-parameter universal Large Action Model capable of simultaneous online/offline operation. It significantly outperforms the previous Vintix and REGENT on 46 unseen tasks.

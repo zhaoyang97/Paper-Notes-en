@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fba9d570a97425e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/noir_neural_operator_mapping_for_implicit_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/noir_neural_operator_mapping_for_implicit_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # NOIR: Neural Operator Mapping for Implicit Representations
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13118](https://arxiv.org/abs/2603.13118)  
 **Code**: [GitHub](https://github.com/Sidaty1/NOIR-io)  
 **Area**: Medical Image  
-**Keywords**: Implicit Neural Representations, Neural Operator, Resolution-agnostic, Medical Image Segmentation, Image Translation
+**Keywords**: Implicit Neural Representations, Neural Operator, Resolution-agnostic, Medical Image Segmentation, Image Translation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/noir_neural_operator_mapping_for_implicit_representations/](https://en.papernotes.org/CVPR2025/medical_imaging/noir_neural_operator_mapping_for_implicit_representations/)  
 
 ## TL;DR
 

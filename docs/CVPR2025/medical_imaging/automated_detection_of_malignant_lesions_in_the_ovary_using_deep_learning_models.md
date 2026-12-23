@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 76aa6ef341fc3d4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/automated_detection_of_malignant_lesions_in_the_ovary_using_deep_learning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/automated_detection_of_malignant_lesions_in_the_ovary_using_deep_learning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Detection of Malignant Lesions in the Ovary Using Deep Learning Models and XAI
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.11818](https://arxiv.org/abs/2603.11818)  
 **Code**: Undisclosed  
 **Area**: Medical Imaging  
-**Keywords**: Ovarian Cancer, CNN, Explainable AI, LIME, SHAP, Integrated Gradients
+**Keywords**: Ovarian Cancer, CNN, Explainable AI, LIME, SHAP, Integrated Gradients  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/automated_detection_of_malignant_lesions_in_the_ovary_using_deep_learning_models/](https://en.papernotes.org/CVPR2025/medical_imaging/automated_detection_of_malignant_lesions_in_the_ovary_using_deep_learning_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b53bad8b29de81c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # BRAVE: Broadening the Visual Encoding of Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.07204](https://arxiv.org/abs/2404.07204)  
 **Code**: [Project Page](https://brave-vlms.epfl.ch)  
 **Area**: Multimodal VLMs  
-**Keywords**: Multi-encoder fusion, Q-Former, Visual encoding, VQA, Hallucination
+**Keywords**: Multi-encoder fusion, Q-Former, Visual encoding, VQA, Hallucination  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/](https://en.papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/)  
 
 ## TL;DR
 

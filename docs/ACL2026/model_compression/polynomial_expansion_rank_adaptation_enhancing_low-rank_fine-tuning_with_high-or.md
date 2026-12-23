@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 233293c25579349d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/polynomial_expansion_rank_adaptation_enhancing_low-rank_fine-tuning_with_high-or/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/polynomial_expansion_rank_adaptation_enhancing_low-rank_fine-tuning_with_high-or/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polynomial Expansion Rank Adaptation: Enhancing Low-Rank Fine-Tuning with High-Order Interactions
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11841](https://arxiv.org/abs/2604.11841)  
 **Code**: [https://github.com/zhangwenhao6/PERA](https://github.com/zhangwenhao6/PERA)  
 **Area**: Parameter-Efficient Fine-Tuning / Model Compression  
-**Keywords**: Low-Rank Adaptation, Polynomial Expansion, High-Order Feature Interaction, PEFT, LoRA Improvement
+**Keywords**: Low-Rank Adaptation, Polynomial Expansion, High-Order Feature Interaction, PEFT, LoRA Improvement  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/polynomial_expansion_rank_adaptation_enhancing_low-rank_fine-tuning_with_high-or/](https://en.papernotes.org/ACL2026/model_compression/polynomial_expansion_rank_adaptation_enhancing_low-rank_fine-tuning_with_high-or/)  
 
 ## TL;DR
 

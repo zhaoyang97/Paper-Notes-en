@@ -14,13 +14,17 @@ content_hash: 7105d983a5648602
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Path Laplacian Encodings for Directed Graphs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04657](https://arxiv.org/abs/2610.04657)  
 **OpenReview**: [https://openreview.net/forum?id=VqlLg2Hug1](https://openreview.net/forum?id=VqlLg2Hug1)  
 **Area**: Graph Learning  
-**Keywords**: directed graphs, path Laplacian, positional encoding, graph neural networks, spectral graph theory
+**Keywords**: directed graphs, path Laplacian, positional encoding, graph neural networks, spectral graph theory  
+**Web**: [https://en.papernotes.org/ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs/](https://en.papernotes.org/ICLR2027/graph_learning/path_laplacian_encodings_for_directed_graphs/)  
 
 ## TL;DR
 This paper introduces PathLapPE, a tuning-free real-valued spectral positional encoding derived from the path Laplacian of directed path complexes, together with EdgeSPE for sign- and basis-invariant edge encoding, consistently matching or outperforming magnetic Laplacian PEs across node- and graph-level directed graph benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ae239a9b0b4cee5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/domain-specific_data_generation_framework_for_rag_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/domain-specific_data_generation_framework_for_rag_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain-Specific Data Generation Framework for RAG Adaptation
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.11217](https://arxiv.org/abs/2510.11217)  
 **Code**: None  
 **Area**: Information Retrieval / RAG  
-**Keywords**: RAG Adaptation, Data Generation, Domain-Specific, Embedding Finetuning, Bloom's Taxonomy
+**Keywords**: RAG Adaptation, Data Generation, Domain-Specific, Embedding Finetuning, Bloom's Taxonomy  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/domain-specific_data_generation_framework_for_rag_adaptation/](https://en.papernotes.org/ACL2026/information_retrieval/domain-specific_data_generation_framework_for_rag_adaptation/)  
 
 ## TL;DR
 

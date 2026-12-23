@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 442a906b4caf4523
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolPRM: Fine-Grained Inference Scaling of Structured Outputs for Function Calling
 
 **Conference**: ACL2026  
 **arXiv**: [2510.14703](https://arxiv.org/abs/2510.14703)  
 **Code**: To be confirmed  
 **Area**: LLM Inference / Tool Calling  
-**Keywords**: Function Calling, Process Reward Model, Structured Output, Inference Scaling, Beam Search
+**Keywords**: Function Calling, Process Reward Model, Structured Output, Inference Scaling, Beam Search  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/](https://en.papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/)  
 
 ## TL;DR
 ToolPRM decomposes function calling into fine-grained decisions such as function name selection, parameter name selection, and parameter value assignment. It trains an intra-call process reward model to guide beam search and proposes an inference scaling principle for structured outputs: "explore more but retain less." This approach consistently improves the Hammer2.1 series tool-calling models on BFCL and ToolAlpaca.

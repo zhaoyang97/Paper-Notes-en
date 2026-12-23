@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 533608ad911fa0e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/share_your_attention_transformer_weight_sharing_via_matrix-based_dictionary_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/share_your_attention_transformer_weight_sharing_via_matrix-based_dictionary_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Share Your Attention: Transformer Weight Sharing via Matrix-Based Dictionary Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04581](https://arxiv.org/abs/2508.04581)  
 **Code**: [https://github.com/mts-ai/MASA](https://github.com/mts-ai/MASA)  
 **Area**: Model Compression
-**Keywords**: weight sharing, dictionary learning, transformer compression, attention compression, parameter efficiency
+**Keywords**: weight sharing, dictionary learning, transformer compression, attention compression, parameter efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/share_your_attention_transformer_weight_sharing_via_matrix-based_dictionary_lear/](https://en.papernotes.org/AAAI2026/interpretability/share_your_attention_transformer_weight_sharing_via_matrix-based_dictionary_lear/)  
 
 ## TL;DR
 

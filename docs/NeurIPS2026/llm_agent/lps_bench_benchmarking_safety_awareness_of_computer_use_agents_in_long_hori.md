@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 85efd907e41838c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/) for clean math rendering, diagrams, and cross-venue search.
+
 # LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.03255](https://arxiv.org/abs/2602.03255)  
 **Code**: [https://github.com/tychenn/LPS-Bench](https://github.com/tychenn/LPS-Bench)  
 **Area**: LLM Agent  
-**Keywords**: Computer-Use Agents, Long-Horizon Planning Safety, MCP Tool Use, Prompt Injection & Environment Backdoor, Trajectory-Level Evaluation
+**Keywords**: Computer-Use Agents, Long-Horizon Planning Safety, MCP Tool Use, Prompt Injection & Environment Backdoor, Trajectory-Level Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/](https://en.papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/)  
 
 ## TL;DR
 Presents LPS-Bench, a benchmark evaluating the safety awareness of computer-use agents during long-horizon planning via 570 sandboxed test cases and trajectory-level criteria, revealing widespread safety failures under benign ambiguity and adversarial manipulation.

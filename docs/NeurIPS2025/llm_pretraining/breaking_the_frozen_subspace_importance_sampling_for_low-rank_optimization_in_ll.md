@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e5328199df942ef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Frozen Subspace: Importance Sampling for Low-Rank Optimization in LLM Pretraining
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.05790](https://arxiv.org/abs/2502.05790)  
 **Code**: None  
 **Area**: LLM Pretraining
-**Keywords**: Low-rank optimization, GaLore, importance sampling, LLM pretraining, memory efficiency
+**Keywords**: Low-rank optimization, GaLore, importance sampling, LLM pretraining, memory efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/)  
 
 ## TL;DR
 This paper identifies that the dominant subspace in low-rank optimizers such as GaLore "freezes" during pretraining (cosine overlap between consecutive subspaces approaches 1), trapping weight updates within a fixed low-rank subspace. The authors propose SARA (Sampling-based Adaptive Rank Allocation), which constructs subspaces by sampling singular vectors according to singular value weights, provides convergence guarantees, and reduces the performance gap between low-rank optimizers and full-rank Adam by up to 46%.

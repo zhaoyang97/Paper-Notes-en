@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 79c58dba00d52e20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/codemenv_benchmarking_large_language_models_on_code_migration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/codemenv_benchmarking_large_language_models_on_code_migration/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeMEnv: Benchmarking Large Language Models on Code Migration
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00894](https://arxiv.org/abs/2506.00894)  
 **Code**: [GitHub](https://github.com/xdshen-ai/Benchmark-of-Code-Migration)  
 **Area**: LLM Evaluation  
-**Keywords**: code migration, benchmark, LLM evaluation, API versioning, software engineering
+**Keywords**: code migration, benchmark, LLM evaluation, API versioning, software engineering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/codemenv_benchmarking_large_language_models_on_code_migration/](https://en.papernotes.org/ACL2025/llm_evaluation/codemenv_benchmarking_large_language_models_on_code_migration/)  
 
 ## TL;DR
 

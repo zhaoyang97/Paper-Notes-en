@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4f6624fad14e308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/contextual_and_seasonal_lstms_for_time_series_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/contextual_and_seasonal_lstms_for_time_series_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual and Seasonal LSTMs for Time Series Anomaly Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.09690](https://arxiv.org/abs/2602.09690)  
 **Code**: [https://github.com/NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD](https://github.com/NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD)  
 **Area**: AI Safety / Time Series Anomaly Detection  
-**Keywords**: time series anomaly detection, LSTM, frequency domain, noise decomposition, univariate time series
+**Keywords**: time series anomaly detection, LSTM, frequency domain, noise decomposition, univariate time series  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/contextual_and_seasonal_lstms_for_time_series_anomaly_detection/](https://en.papernotes.org/ICLR2026/object_detection/contextual_and_seasonal_lstms_for_time_series_anomaly_detection/)  
 
 ## TL;DR
 Aiming at "minor point anomalies" and "slowly rising anomalies" that are difficult for existing methods to detect in univariate time series, this paper proposes the CS-LSTMs dual-branch architecture. S-LSTM models periodic evolution in the frequency domain, while C-LSTM captures local trends in the time domain. Combined with a wavelet noise decomposition strategy, it outperforms SOTA on four benchmarks with a 40% increase in inference speed.

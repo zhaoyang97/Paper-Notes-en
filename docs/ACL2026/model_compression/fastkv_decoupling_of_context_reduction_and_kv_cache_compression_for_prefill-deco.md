@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9aa2918d33f41f87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastKV: Decoupling of Context Reduction and KV Cache Compression for Prefill-Decoding Acceleration
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2502.01068](https://arxiv.org/abs/2502.01068)  
 **Code**: [GitHub](https://github.com/dongwonjo/FastKV)  
 **Area**: Model Compression / Inference Acceleration  
-**Keywords**: KV Cache Compression, Prefill Acceleration, Token-Selective Propagation, Inter-layer Context Dynamics, Decoding Acceleration
+**Keywords**: KV Cache Compression, Prefill Acceleration, Token-Selective Propagation, Inter-layer Context Dynamics, Decoding Acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/](https://en.papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/)  
 
 ## TL;DR
 

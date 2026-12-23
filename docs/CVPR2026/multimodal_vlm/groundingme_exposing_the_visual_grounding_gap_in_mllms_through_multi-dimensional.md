@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: afaf33d7c08c80a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/groundingme_exposing_the_visual_grounding_gap_in_mllms_through_multi-dimensional/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/groundingme_exposing_the_visual_grounding_gap_in_mllms_through_multi-dimensional/) for clean math rendering, diagrams, and cross-venue search.
+
 # GroundingME: Exposing the Visual Grounding Gap in MLLMs through Multi-Dimensional Evaluation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: afaf33d7c08c80a9
 **Code**: https://groundingme.github.io (Project Page)  
 **Area**: Multimodal VLM  
 **Keywords**: Visual Grounding, MLLM Benchmark, Referring Expression Comprehension, Rejection Ability, Test-time Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/groundingme_exposing_the_visual_grounding_gap_in_mllms_through_multi-dimensional/](https://en.papernotes.org/CVPR2026/multimodal_vlm/groundingme_exposing_the_visual_grounding_gap_in_mllms_through_multi-dimensional/)  
 
 ## TL;DR
 Addressing the issue where existing visual grounding benchmarks are saturated (90%+) by MLLMs despite failing to measure real capabilities, the authors construct GroundingME—a hard benchmark with 1005 samples covering four dimensions: "Fine-grained Discriminative / Complex Spatial / Limited Visibility / Rejection". The study finds that the strongest model achieves only 45.1% accuracy, most models score 0% on rejection tasks, and proposes two improvement paths: test-time scaling (+4.5%) and negative sample mixture training (rejection 0% → 27.9%).

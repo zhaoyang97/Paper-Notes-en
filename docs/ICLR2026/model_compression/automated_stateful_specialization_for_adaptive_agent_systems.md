@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca22c5928cb2cf95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Stateful Specialization for Adaptive Agent Systems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UESTP6dR1K](https://openreview.net/forum?id=UESTP6dR1K)  
 **Code**: https://github.com/myanvoos/ASpec  
 **Area**: Multi-Agent Systems / Automated Agent Design / Self-Evolving Agents  
-**Keywords**: Multi-Agent, Automated Design, Expert Agents, Evolutionary Search, Meta-Controller
+**Keywords**: Multi-Agent, Automated Design, Expert Agents, Evolutionary Search, Meta-Controller  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/](https://en.papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/)  
 
 ## TL;DR
 ASPEC proposes a fully automated lifecycle framework for "stateful expert agent teams": it first uses evolutionary search offline to discover a set of domain expert operators, then cultivates persistent memory through experience-based reflection, and finally utilizes a lightweight online "retain-then-escalate" meta-controller to decide whether to reuse the existing team or re-search the architecture for each query. It improved Gemini 2.0 Flash from 56.3% to 62.8% on the expert-level scientific benchmark GPQA, while maintaining significantly lower training and inference costs than similar automated frameworks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d9dc2e53a8969977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment-Level Diffusion: A Framework for Controllable Long-Form Generation with Diffusion Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d9dc2e53a8969977
 **Code**: [https://github.com/SpaceHunterInf/Segment_Level_Diffusion](https://github.com/SpaceHunterInf/Segment_Level_Diffusion)  
 **Area**: LLM/NLP  
 **Keywords**: Diffusion Models, Long-Form Text Generation, Segment-Level Diffusion, Contrastive Learning, Adversarial Training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/](https://en.papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/)  
 
 ## TL;DR
 This paper proposes Segment-Level Diffusion (SLD), which segments long-form text outputs into multiple segments (such as sentences or dialogue turns) and models the latent representations of each segment using diffusion. Combined with contrastive learning and adversarial training to enhance representation robustness, SLD achieves superior long-form generation quality compared to existing diffusion models on tasks such as summarization, story generation, and dialogue generation.

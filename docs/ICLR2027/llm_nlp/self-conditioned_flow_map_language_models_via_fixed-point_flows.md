@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: f920fc9e6efc2949
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/self-conditioned_flow_map_language_models_via_fixed-point_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/self-conditioned_flow_map_language_models_via_fixed-point_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Conditioned Flow Map Language Models via Fixed-Point Flows
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.00714](https://arxiv.org/abs/2607.00714)  
 **Code**: [https://github.com/Ugness/self-conditioned-fmlm](https://github.com/Ugness/self-conditioned-fmlm)  
 **Area**: LLM (Other)  
-**Keywords**: flow language models, self-conditioning, fixed-point iteration, flow map distillation, few-step text generation
+**Keywords**: flow language models, self-conditioning, fixed-point iteration, flow map distillation, few-step text generation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/self-conditioned_flow_map_language_models_via_fixed-point_flows/](https://en.papernotes.org/ICLR2027/llm_nlp/self-conditioned_flow_map_language_models_via_fixed-point_flows/)  
 
 ## TL;DR
 This paper interprets self-conditioning in continuous flow language models as a fixed-point iteration, formulates two-dimensional fixed-point flows whose associated ODEs admit valid flow maps, and distills both dimensions into $\text{FMLM}^\star$ for state-of-the-art one- and few-step text generation on OpenWebText.

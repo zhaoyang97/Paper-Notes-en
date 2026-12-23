@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2dbec1a6b69212e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Variance Reveals Failure Modes in Flow-Based Generative Models
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.18118](https://arxiv.org/abs/2510.18118)  
 **Code**: None  
 **Area**: Generative Models / Flow Matching Theory  
-**Keywords**: Rectified Flow, Gradient Variance, Memorization, Optimal Transport, Stochastic Interpolant, Conditional Flow Matching
+**Keywords**: Rectified Flow, Gradient Variance, Memorization, Optimal Transport, Stochastic Interpolant, Conditional Flow Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/](https://en.papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/)  
 
 ## TL;DR
 By analyzing the gradient variance of the CFM loss, this paper demonstrates that Rectified Flow inevitably memorizes training pairs under deterministic interpolation rather than learning an optimal transport map, and proves that introducing stochasticity (stochastic interpolants) breaks this memorization channel and restores generalization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b45e9ada95955d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/retrv-r1_a_reasoning-driven_mllm_framework_for_universal_and_efficient_multimoda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/retrv-r1_a_reasoning-driven_mllm_framework_for_universal_and_efficient_multimoda/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrv-R1: A Reasoning-Driven MLLM Framework for Universal and Efficient Multimodal Retrieval
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02745](https://arxiv.org/abs/2510.02745)  
 **Code**: Not available  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal Retrieval, Reinforcement Learning, Reasoning MLLM, Information Compression, DeepSeek-R1
+**Keywords**: Multimodal Retrieval, Reinforcement Learning, Reasoning MLLM, Information Compression, DeepSeek-R1  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/retrv-r1_a_reasoning-driven_mllm_framework_for_universal_and_efficient_multimoda/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/retrv-r1_a_reasoning-driven_mllm_framework_for_universal_and_efficient_multimoda/)  
 
 ## TL;DR
 

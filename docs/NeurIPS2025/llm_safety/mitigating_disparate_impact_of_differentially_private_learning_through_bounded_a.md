@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eef321193ea6f897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/mitigating_disparate_impact_of_differentially_private_learning_through_bounded_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/mitigating_disparate_impact_of_differentially_private_learning_through_bounded_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Disparate Impact of Differentially Private Learning through Bounded Adaptive Clipping
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01396](https://arxiv.org/abs/2506.01396)  
 **Code**: Expected to be released  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Fairness, Gradient Clipping, DP-SGD, Disparate Impact
+**Keywords**: Differential Privacy, Fairness, Gradient Clipping, DP-SGD, Disparate Impact  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/mitigating_disparate_impact_of_differentially_private_learning_through_bounded_a/](https://en.papernotes.org/NeurIPS2025/llm_safety/mitigating_disparate_impact_of_differentially_private_learning_through_bounded_a/)  
 
 ## TL;DR
 

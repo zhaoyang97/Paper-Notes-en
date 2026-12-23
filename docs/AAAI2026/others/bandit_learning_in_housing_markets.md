@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4a3bc47ea11ff819
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/bandit_learning_in_housing_markets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/bandit_learning_in_housing_markets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bandit Learning in Housing Markets
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.12629](https://arxiv.org/abs/2511.12629)  
 **Code**: None  
 **Area**: Other
-**Keywords**: multi-armed-bandit, housing-market, matching, online-learning, game-theory
+**Keywords**: multi-armed-bandit, housing-market, matching, online-learning, game-theory  
+**Web**: [https://en.papernotes.org/AAAI2026/others/bandit_learning_in_housing_markets/](https://en.papernotes.org/AAAI2026/others/bandit_learning_in_housing_markets/)  
 
 ## TL;DR
 

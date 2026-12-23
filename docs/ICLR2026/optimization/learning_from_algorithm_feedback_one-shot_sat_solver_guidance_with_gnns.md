@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f481ba5f1547360c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Algorithm Feedback: One-Shot SAT Solver Guidance with GNNs
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: f481ba5f1547360c
 **Code**: TBD  
 **Area**: combinatorial optimization / SAT solving / GNN + RL  
 **Keywords**: SAT solver, branching heuristic, GNN, reinforcement learning, GRPO, RLAF, one-shot guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/](https://en.papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/)  
 
 ## TL;DR
 A GNN is used in a single forward pass to generate "weights + polarities" for every variable in a SAT formula. These are multiplied into the solver's existing branching score function, and the GNN is trained end-to-end via policy gradient (GRPO) using the solver's own search cost as the reward—a paradigm the authors call RLAF (Reinforcement Learning from Algorithm Feedback). This approach accelerates base solvers by up to $2\times$ across various SAT distributions and outperforms supervised learning schemes based on human-defined heuristics (backbone / UNSAT core).

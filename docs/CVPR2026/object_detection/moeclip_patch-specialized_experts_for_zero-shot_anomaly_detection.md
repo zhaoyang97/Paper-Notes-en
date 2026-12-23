@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 970d540ba7475165
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/moeclip_patch-specialized_experts_for_zero-shot_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/moeclip_patch-specialized_experts_for_zero-shot_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoECLIP: Patch-Specialized Experts for Zero-shot Anomaly Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.03101](https://arxiv.org/abs/2603.03101)  
 **Code**: [Available](https://github.com/CoCoRessa/MoECLIP)  
 **Area**: Object Detection  
-**Keywords**: Zero-shot anomaly detection, Mixture-of-Experts, CLIP, LoRA, expert specialization
+**Keywords**: Zero-shot anomaly detection, Mixture-of-Experts, CLIP, LoRA, expert specialization  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/moeclip_patch-specialized_experts_for_zero-shot_anomaly_detection/](https://en.papernotes.org/CVPR2026/object_detection/moeclip_patch-specialized_experts_for_zero-shot_anomaly_detection/)  
 
 ## TL;DR
 

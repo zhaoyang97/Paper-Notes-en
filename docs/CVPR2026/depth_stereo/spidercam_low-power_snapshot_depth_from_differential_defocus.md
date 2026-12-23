@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96a4bf40787b9c64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/spidercam_low-power_snapshot_depth_from_differential_defocus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/spidercam_low-power_snapshot_depth_from_differential_defocus/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpiderCam: Low-Power Snapshot Depth from Differential Defocus
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ferreira_SpiderCam_Low-Power_Snapshot_Depth_from_Differential_Defocus_CVPR_2026_paper.html)  
 **Code**: None (Project page only: nubivlab.github.io/SpiderCam)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Depth from Defocus, Differential Depth from Defocus (DfDD), Low-power FPGA, Snapshot Imaging, Streaming Hardware
+**Keywords**: Depth from Defocus, Differential Depth from Defocus (DfDD), Low-power FPGA, Snapshot Imaging, Streaming Hardware  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/spidercam_low-power_snapshot_depth_from_differential_defocus/](https://en.papernotes.org/CVPR2026/depth_stereo/spidercam_low-power_snapshot_depth_from_differential_defocus/)  
 
 ## TL;DR
 SpiderCam utilizes a beam-splitting prism and two low-power image sensors to capture a pair of differential defocus images. It executes an optimized Differential Depth from Defocus (DfDD) algorithm in a streaming fashion on a low-power FPGA—one too small to store even a single pair of full frames. This represents the first passive 3D camera in literature with a total power consumption under 1 Watt (624 mW @ 32.5 FPS) and an operating range exceeding half a meter.

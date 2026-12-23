@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eea60d9b757b70be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/evlf_early_vision-language_fusion_for_generative_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/evlf_early_vision-language_fusion_for_generative_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVLF: Early Vision-Language Fusion for Generative Dataset Distillation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07476](https://arxiv.org/abs/2603.07476)  
 **Code**: [GitHub](https://github.com/wenqi-cai297/earlyfusion-for-dd/)  
 **Area**: Image Restoration  
-**Keywords**: Dataset Distillation, Diffusion Models, Vision-Language Fusion, Early Fusion, Plug-and-play
+**Keywords**: Dataset Distillation, Diffusion Models, Vision-Language Fusion, Early Fusion, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/evlf_early_vision-language_fusion_for_generative_dataset_distillation/](https://en.papernotes.org/CVPR2026/image_restoration/evlf_early_vision-language_fusion_for_generative_dataset_distillation/)  
 
 ## TL;DR
 

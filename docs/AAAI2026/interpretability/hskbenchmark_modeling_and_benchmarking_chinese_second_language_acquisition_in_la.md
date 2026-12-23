@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1095d785484e4eef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/hskbenchmark_modeling_and_benchmarking_chinese_second_language_acquisition_in_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/hskbenchmark_modeling_and_benchmarking_chinese_second_language_acquisition_in_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # HSKBenchmark: Modeling and Benchmarking Chinese Second Language Acquisition in Large Language Models through Curriculum Tuning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.15574](https://arxiv.org/abs/2511.15574)  
 **Code**: [GitHub](https://github.com/CharlesYang030/HSKB)  
 **Area**: Language Acquisition Modeling / LLM Evaluation
-**Keywords**: Chinese second language acquisition, curriculum tuning, HSK benchmark, writing assessment, linguistic complexity
+**Keywords**: Chinese second language acquisition, curriculum tuning, HSK benchmark, writing assessment, linguistic complexity  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/hskbenchmark_modeling_and_benchmarking_chinese_second_language_acquisition_in_la/](https://en.papernotes.org/AAAI2026/interpretability/hskbenchmark_modeling_and_benchmarking_chinese_second_language_acquisition_in_la/)  
 
 ## TL;DR
 

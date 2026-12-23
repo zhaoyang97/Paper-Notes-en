@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e56c84816137a91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying and Evaluating Inactive Heads in Pretrained LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.03889](https://arxiv.org/abs/2504.03889)  
 **Code**: [GitHub](https://github.com/psandovalsegura/inactive-heads)  
 **Area**: LLM Pre-training / Model Analysis  
-**Keywords**: Inactive Attention Head, Score Function, Attention Sink, Model Intervention, Head Output Norm
+**Keywords**: Inactive Attention Head, Score Function, Attention Sink, Model Intervention, Head Output Norm  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/](https://en.papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/)  
 
 ## TL;DR
 

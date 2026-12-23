@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 030525cea6669802
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/cinetrans_learning_to_generate_videos_with_cinematic_transitions_via_masked_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/cinetrans_learning_to_generate_videos_with_cinematic_transitions_via_masked_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # CineTrans: Learning to Generate Videos with Cinematic Transitions via Masked Diffusion Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=955hVLJdfP](https://openreview.net/forum?id=955hVLJdfP)  
 **Code**: [Project Page uknowsth.github.io/CineTrans](https://uknowsth.github.io/CineTrans/)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Multi-shot video generation, cinematic transitions, attention mask, video diffusion models, dataset construction
+**Keywords**: Multi-shot video generation, cinematic transitions, attention mask, video diffusion models, dataset construction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/cinetrans_learning_to_generate_videos_with_cinematic_transitions_via_masked_diff/](https://en.papernotes.org/ICLR2026/image_generation/cinetrans_learning_to_generate_videos_with_cinematic_transitions_via_masked_diff/)  
 
 ## TL;DR
 CineTrans observes that the attention maps of video diffusion models naturally exhibit a block-diagonal structure, characterized by "strong intra-shot and weak inter-shot correlation." By manipulating attention with a block-diagonal mask constructed directly from shot timestamps and fine-tuning on the self-constructed Cine250K multi-shot dataset, the model can generate cinematic multi-shot transitions at any specified position. This mechanism is also effective in a training-free manner by simply applying the mask.

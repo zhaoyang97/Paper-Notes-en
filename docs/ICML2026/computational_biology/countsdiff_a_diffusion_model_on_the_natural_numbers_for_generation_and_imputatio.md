@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c17165dc22b6ed3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/countsdiff_a_diffusion_model_on_the_natural_numbers_for_generation_and_imputatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/countsdiff_a_diffusion_model_on_the_natural_numbers_for_generation_and_imputatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CountsDiff: A Diffusion Model on the Natural Numbers for Generation and Imputation of Count-Based Data
 
 **Conference**: ICML2026  
 **arXiv**: [2604.03779](https://arxiv.org/abs/2604.03779)  
 **Code**: https://github.com/rsoatto/countsdiff  
 **Area**: Computational Biology / Diffusion Models / Single-cell RNA Sequencing  
-**Keywords**: Discrete Diffusion, Natural Number Generation, Single-cell Imputation, Blackout Diffusion, Non-monotonic Reverse Process
+**Keywords**: Discrete Diffusion, Natural Number Generation, Single-cell Imputation, Blackout Diffusion, Non-monotonic Reverse Process  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/countsdiff_a_diffusion_model_on_the_natural_numbers_for_generation_and_imputatio/](https://en.papernotes.org/ICML2026/computational_biology/countsdiff_a_diffusion_model_on_the_natural_numbers_for_generation_and_imputatio/)  
 
 ## TL;DR
 To address the issue that biological sequence counts (scRNA-seq, ATAC-seq, etc., which are inherently natural numbers) are unsuitable for either continuous or categorical diffusion, this paper proposes CountsDiff—a diffusion framework operating directly on the set of natural numbers $\mathbb{N}_0$. It reparameterizes Blackout diffusion using "survival probability scheduling $p(t)$ + explicit loss weighting" and integrates modern diffusion tools including continuous-time training, classifier-free guidance, churn/remasking (attrition) non-monotonic reverse trajectories, and stochastic rounding. Even with a minimal implementation, it matches or exceeds SOTA discrete generative models and specialized imputation methods on CIFAR-10/CelebA images and scRNA-seq imputation.

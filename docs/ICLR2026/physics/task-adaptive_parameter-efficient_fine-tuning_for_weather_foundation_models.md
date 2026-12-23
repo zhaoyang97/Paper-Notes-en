@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be42a0b260ad586f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Adaptive Parameter-Efficient Fine-Tuning for Weather Foundation Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eFExhM3tKr](https://openreview.net/forum?id=eFExhM3tKr)  
 **Code**: https://github.com/ShileiCao/WeatherPEFT  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Weather Foundation Models, PEFT, task-adaptive prompt, Fisher information, parameter selection
+**Keywords**: Weather Foundation Models, PEFT, task-adaptive prompt, Fisher information, parameter selection  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/](https://en.papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/)  
 
 ## TL;DR
 For Weather Foundation Model (WFM) fine-tuning, this paper proposes WeatherPEFT: the forward pass uses Task-Adaptive Dynamic Prompting (TADP) to extract "variable × resolution × spatiotemporal" task features from encoder embedding weights to generate soft prompts, while the backward pass employs Stochastic Fisher-Guided Adaptive Selection (SFAS) to update only a small subset of parameters with the highest Fisher information. It matches or exceeds Full-Tuning on three downstream tasks using only ~0.3%–4% trainable parameters.

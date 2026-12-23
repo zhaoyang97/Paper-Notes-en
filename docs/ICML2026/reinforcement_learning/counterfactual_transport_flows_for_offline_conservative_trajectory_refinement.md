@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33f42236789ee505
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/counterfactual_transport_flows_for_offline_conservative_trajectory_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/counterfactual_transport_flows_for_offline_conservative_trajectory_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Transport Flows for Offline Conservative Trajectory Refinement
 
 **Conference**: ICML2026  
 **arXiv**: [2606.09115](https://arxiv.org/abs/2606.09115)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Offline RL  
-**Keywords**: Offline Reinforcement Learning, Trajectory Refinement, Conditional Flow Matching, Counterfactual, Conservatism
+**Keywords**: Offline Reinforcement Learning, Trajectory Refinement, Conditional Flow Matching, Counterfactual, Conservatism  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/counterfactual_transport_flows_for_offline_conservative_trajectory_refinement/](https://en.papernotes.org/ICML2026/reinforcement_learning/counterfactual_transport_flows_for_offline_conservative_trajectory_refinement/)  
 
 ## TL;DR
 Given a "low-return" candidate trajectory, this paper avoids re-generating actions from scratch. Instead, it retrieves "better" neighbors in the latent trajectory space as weak supervision, learns an "instance-specific" refinement direction using source-conditioned flow matching, and controls the degree of modification via a refinement intensity parameter $\alpha$, enabling a continuous trade-off between "preserving original behavior" and "improving returns."

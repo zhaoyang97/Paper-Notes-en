@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 2219ef9fd29adbc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # GLACIER: Rethinking Mass Spectrum Prediction as an Object Detection Problem
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.29161](https://arxiv.org/abs/2606.29161)  
 **Code**: [https://github.com/coleygroup/ms-pred](https://github.com/coleygroup/ms-pred)  
 **Area**: Computational Biology  
-**Keywords**: Tandem Mass Spectrometry, Graph Object Detection, DETR, Breakpoint Prediction, Molecular Fragmentation
+**Keywords**: Tandem Mass Spectrometry, Graph Object Detection, DETR, Breakpoint Prediction, Molecular Fragmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/](https://en.papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/)  
 
 ## TL;DR
 GLACIER reformulates tandem mass spectrum (MS/MS) prediction as a single-stage object detection task on molecular graphs, replacing two-stage heuristic fragment enumeration with end-to-end differentiable breakpoint detection and dynamic subgraph pooling to achieve an 8× inference speedup and record retrieval accuracy on NIST'20 and MassSpecGym.

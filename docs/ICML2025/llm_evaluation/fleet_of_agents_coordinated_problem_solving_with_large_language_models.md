@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d54ecb962f0b48a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fleet of Agents: Coordinated Problem Solving with Large Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2405.06691](https://arxiv.org/abs/2405.06691)  
 **Code**: [GitHub - FoA](https://github.com/au-clan/FoA)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Reasoning, Genetic Particle Filtering, Tree Search, Cost-efficiency, Exploration-exploitation
+**Keywords**: LLM Reasoning, Genetic Particle Filtering, Tree Search, Cost-efficiency, Exploration-exploitation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/](https://en.papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/)  
 
 ## TL;DR
 Proposes Fleet of Agents (FoA), which coordinates LLM reasoning across multiple agents based on genetic particle filtering: independent exploration by multiple agents $\rightarrow$ resampling based on heuristic value functions $\rightarrow$ dynamic branching to adapt to discovered solutions. It improves quality by 5% on average compared to SOTA methods while requiring only 40% of the cost.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5433f2cb1379555
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAVEN: End-to-end Equivariant Robot Learning with RGB Cameras
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8BN7KyaPl](https://openreview.net/forum?id=z8BN7KyaPl)  
 **Code**: https://dmklee.github.io/raven (Project page, promised to be open-sourced after acceptance)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Equivariant Policy, SE(3) Equivariance, Imitation Learning, Ray Representation, Flow Matching
+**Keywords**: Equivariant Policy, SE(3) Equivariance, Imitation Learning, Ray Representation, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/](https://en.papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/)  
 
 ## TL;DR
 RAVEN treats each pixel patch of an RGB image as an oriented 3D ray. This allows for the construction of the first end-to-end SE(3) equivariant robot manipulation policy using only standard RGB cameras (without requiring point clouds, depth, or fixed top-down views). It significantly outperforms strong baselines like Diffusion Policy in MimicGen / DexMimicGen simulations and real-world experiments, while training 1.6× faster than existing equivariant methods.

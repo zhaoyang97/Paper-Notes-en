@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 682ebbb87d5de410
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShapBPT: Image Feature Attributions Using Data-Aware Binary Partition Trees
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.07047](https://arxiv.org/abs/2602.07047)  
 **Code**: [https://github.com/amparore/shap_bpt](https://github.com/amparore/shap_bpt)  
 **Area**: Explainable AI / Computer Vision
-**Keywords**: Shapley values, Binary Partition Tree, Interpretability, Feature Attribution, Image Classification
+**Keywords**: Shapley values, Binary Partition Tree, Interpretability, Feature Attribution, Image Classification  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/](https://en.papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa3179fbaeeffb34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # WGFormer: An SE(3)-Transformer Driven by Wasserstein Gradient Flows for Molecular Generation
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.09795](https://arxiv.org/abs/2410.09795)  
 **Code**: None  
 **Area**: Molecular Generation / Geometric Deep Learning  
-**Keywords**: molecular conformation, SE(3)-Transformer, Wasserstein gradient flow, ground-state conformation, autoencoder
+**Keywords**: molecular conformation, SE(3)-Transformer, Wasserstein gradient flow, ground-state conformation, autoencoder  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/](https://en.papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/)  
 
 ## TL;DR
 This paper proposes WGFormer, an SE(3)-Transformer driven by Wasserstein gradient flows. Operating within an autoencoder framework, WGFormer optimizes molecular conformations by minimizing energy functions on latent mixture models of atoms, consistently outperforming the state-of-the-art (SOTA) on ground-state conformation prediction tasks.

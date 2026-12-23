@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acf71a4fb6fccb97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quiet Feature Learning in Algorithmic Tasks
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2505.03997](https://arxiv.org/abs/2505.03997)  
 **Code**: [https://github.com/prudhvirajn/quiet-feature-learning-in-algorithmic-tasks](https://github.com/prudhvirajn/quiet-feature-learning-in-algorithmic-tasks)  
 **Area**: Deep Learning Theory / Emergence
-**Keywords**: Phase transition, implicit features, algorithmic tasks, loss plateau, Grokking
+**Keywords**: Phase transition, implicit features, algorithmic tasks, loss plateau, Grokking  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/](https://en.papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/)  
 
 ## TL;DR
 Across 10 algorithmic tasks (18,544 training runs, $10^9$–$10^{16}$ FLOPs), this work demonstrates that loss plateaus in Transformer training do not indicate stalled learning. During these plateaus, models quietly acquire "quiet features"—intermediate algorithmic subroutines that do not directly reduce output loss yet are causally necessary for final performance (ablating them reduces accuracy by 41–75%). This challenges the common practice of using loss curves to assess training progress.

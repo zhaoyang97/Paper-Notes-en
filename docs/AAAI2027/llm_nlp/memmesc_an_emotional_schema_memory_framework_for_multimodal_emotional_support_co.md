@@ -12,6 +12,9 @@ tags:
 content_hash: f29501e6d440a6da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: f29501e6d440a6da
 **Code**: [https://github.com/bj-jin/MemMESC](https://github.com/bj-jin/MemMESC)  
 **Area**: LLM (Other)  
 **Keywords**: multimodal emotional support conversation, emotional schema, long-term dialogue memory, skill evolution  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/](https://en.papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/)  
 
 ## TL;DR
 

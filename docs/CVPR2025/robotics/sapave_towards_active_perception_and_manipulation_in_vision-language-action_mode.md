@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87c1521652ae72de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/sapave_towards_active_perception_and_manipulation_in_vision-language-action_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/sapave_towards_active_perception_and_manipulation_in_vision-language-action_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12193](https://arxiv.org/abs/2603.12193)  
 **Code**: [https://lmzpai.github.io/SaPaVe](https://lmzpai.github.io/SaPaVe)  
 **Area**: Robotics  
-**Keywords**: VLA, active perception, active manipulation, camera control, humanoid robots
+**Keywords**: VLA, active perception, active manipulation, camera control, humanoid robots  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/sapave_towards_active_perception_and_manipulation_in_vision-language-action_mode/](https://en.papernotes.org/CVPR2025/robotics/sapave_towards_active_perception_and_manipulation_in_vision-language-action_mode/)  
 
 ## TL;DR
 SaPaVe proposes an end-to-end active manipulation framework. By decoupling the action space of camera movement and manipulation actions, it adopts a bottom-up, two-stage training strategy (learning semantic camera control first, followed by joint optimization) to train active perception priors on a 200K semantic camera movement dataset. Coupled with a 3D geometry-aware module to enhance execution robustness under viewpoint changes, it achieves 31.25% and 40% higher success rates than GR00T-N1 and $\pi_0$, respectively, in real-world tasks.

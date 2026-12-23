@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a413c906d296ddd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Metric Matching for Scalable Geometric Modeling of Distributions
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.14334](https://arxiv.org/abs/2606.14334)  
 **Code**: TBD  
 **Area**: Representation Learning / Manifold Geometry / Diffusion Geometry  
-**Keywords**: Riemannian Metric, carré du champ, Manifold Hypothesis, Denoising Loss, Amortized Inference
+**Keywords**: Riemannian Metric, carré du champ, Manifold Hypothesis, Denoising Loss, Amortized Inference  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/](https://en.papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/)  
 
 ## TL;DR
 The "Riemannian metric of the data manifold" is rewritten as a carré du champ operator, and a neural network is trained to learn this operator directly using a denoising-style conditional regression loss. This eliminates the need for kNN graph construction or computing large network Jacobians, allowing for the amortized estimation of intrinsic dimensionality, tangent spaces, and geodesic paths on high-dimensional data at a constant cost. Inference is up to 400x faster than kNN-based diffusion geometry estimation.

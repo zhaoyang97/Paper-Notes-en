@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13eeed058163e30f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplatSSC: Decoupled Depth-Guided Gaussian Splatting for Semantic Scene Completion
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.02261](https://arxiv.org/abs/2508.02261)  
 **Code**: [GitHub](https://github.com/Made-Gpt/SplatSSC)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Semantic Scene Completion, 3D Gaussian Splatting, Depth Guidance, Decoupled Aggregation, Indoor Scene Understanding
+**Keywords**: Semantic Scene Completion, 3D Gaussian Splatting, Depth Guidance, Decoupled Aggregation, Indoor Scene Understanding  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion/](https://en.papernotes.org/AAAI2026/3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion/)  
 
 ## TL;DR
 

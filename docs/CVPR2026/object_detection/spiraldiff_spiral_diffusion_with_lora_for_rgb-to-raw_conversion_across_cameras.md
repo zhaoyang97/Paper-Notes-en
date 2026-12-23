@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1c2726769430c9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/spiraldiff_spiral_diffusion_with_lora_for_rgb-to-raw_conversion_across_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/spiraldiff_spiral_diffusion_with_lora_for_rgb-to-raw_conversion_across_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpiralDiff: Spiral Diffusion with LoRA for RGB-to-RAW Conversion Across Cameras
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.14885](https://arxiv.org/abs/2603.14885)  
 **Code**: [Chuancy-TJU/SpiralDiff](https://github.com/Chuancy-TJU/SpiralDiff)  
 **Area**: Object Detection / Image Signal Processing  
-**Keywords**: RGB-to-RAW, Diffusion models, Signal-dependent noise, LoRA, Cross-camera adaptation, Object detection
+**Keywords**: RGB-to-RAW, Diffusion models, Signal-dependent noise, LoRA, Cross-camera adaptation, Object detection  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/spiraldiff_spiral_diffusion_with_lora_for_rgb-to-raw_conversion_across_cameras/](https://en.papernotes.org/CVPR2026/object_detection/spiraldiff_spiral_diffusion_with_lora_for_rgb-to-raw_conversion_across_cameras/)  
 
 ## TL;DR
 

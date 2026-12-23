@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc1d250b704dabb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Utilities from Demonstrations in Markov Decision Processes
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.17355](https://arxiv.org/abs/2409.17355)  
 **Code**: None  
 **Area**: Reinforcement Learning / Inverse RL  
-**Keywords**: Utility Learning, Risk-Sensitive Behavior, Inverse Reinforcement Learning, Utility Function, MDP
+**Keywords**: Utility Learning, Risk-Sensitive Behavior, Inverse Reinforcement Learning, Utility Function, MDP  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/)  
 
 ## TL;DR
 This paper introduces the Utility Learning (UL) problem to capture agents' risk attitudes by inferring their utility functions from demonstrations, proposes two provably efficient algorithms, and analyzes their sample complexity and identifiability.

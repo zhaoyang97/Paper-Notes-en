@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f690af5a977ab13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReflexSplit: Single Image Reflection Separation via Layer Fusion-Separation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.17468](https://arxiv.org/abs/2601.17468)  
 **Code**: [https://github.com/wuw2135/ReflexSplit](https://github.com/wuw2135/ReflexSplit)  
 **Area**: Image Restoration  
-**Keywords**: Single Image Reflection Separation, Differential Attention, Cross-scale Fusion, Curriculum Learning, Dual-stream Architecture
+**Keywords**: Single Image Reflection Separation, Differential Attention, Cross-scale Fusion, Curriculum Learning, Dual-stream Architecture  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/](https://en.papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/)  
 
 ## TL;DR
 ReflexSplit proposes an explicit layer fusion-separation framework. It adaptively aggregates multi-scale features through Cross-scale Gated Fusion (CrGF) and employs differential dual-dimensional attention $\mathbf{A}^t - \lambda_\ell \mathbf{A}^r$ within the Layer Fusion-Separation Block (LFSB) for cross-stream interference suppression. Combined with a curriculum training strategy utilizing depth-dependent initialization and epoch-wise warmup, it achieves SOTA performance on both synthetic and real-world reflection separation benchmarks.

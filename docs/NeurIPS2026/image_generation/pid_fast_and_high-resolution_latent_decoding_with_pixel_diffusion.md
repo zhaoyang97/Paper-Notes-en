@@ -13,6 +13,9 @@ tags:
   - "early termination decoding"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=tkGw4mDy71](https://openreview.net/forum?id=tkGw4mDy71)  
 **Paper**: [https://research.nvidia.com/labs/sil/projects/pid/](https://research.nvidia.com/labs/sil/projects/pid/)  
 **Area**: Image Generation  
-**Keywords**: latent diffusion models, pixel diffusion decoder, high-resolution image synthesis, DMD2 distillation, early termination decoding
+**Keywords**: latent diffusion models, pixel diffusion decoder, high-resolution image synthesis, DMD2 distillation, early termination decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/](https://en.papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/)  
 
 ## TL;DR
 PiD reformulates latent-to-pixel decoding as conditional pixel diffusion, unifying latent decoding and spatial upsampling into a single generative module, and leverages noise-aware gating and DMD2 distillation to achieve 4-step ultra-fast 2K/4K pixel-level high-quality image reconstruction.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e01c533d8d07a4a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-Driven Storytelling with Multiple Lifelike Humans in a 3D Scene
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19232](https://arxiv.org/abs/2507.19232)  
 **Code**: See project page  
 **Area**: Human Understanding  
-**Keywords**: Multi-Human Motion, LLM Planning, Event-Based, Scene-Aware, 3D Scene Graph
+**Keywords**: Multi-Human Motion, LLM Planning, Event-Based, Scene-Aware, 3D Scene Graph  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/](https://en.papernotes.org/ICCV2025/human_understanding/event-driven_storytelling_with_multiple_lifelike_humans_in_a_3d_scene/)  
 
 ## TL;DR
 This paper proposes an event-driven LLM framework that decomposes multi-character behavior planning in 3D scenes into two modules — a Narrator for event-by-event generation and an Event Parser for fine-grained spatial reasoning — achieving, for the first time, long-horizon natural interaction motion generation for 4–5+ characters in large-scale multi-room 3D scenes.

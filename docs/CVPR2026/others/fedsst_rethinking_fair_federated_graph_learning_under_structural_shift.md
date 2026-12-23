@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: da2d4e4aa1b02652
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedSST: Rethinking Fair Federated Graph Learning under Structural Shift
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: da2d4e4aa1b02652
 **Code**: Not disclosed  
 **Area**: Federated Optimization / Federated Graph Learning  
 **Keywords**: Federated Graph Learning, Generalization Fairness, Structural Heterogeneity, Adaptive Aggregation, Probe Graph  
+**Web**: [https://en.papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/](https://en.papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/)  
 
 ## TL;DR
 FedSST utilizes a shared "probe graph" to detect the structural preferences of GNNs across different clients, compresses this into a scalar signal mapped to fair weights that favor "intermediate clients," and uses these weights to drive both differentiated local training assignment (SLTA) and two-level adaptive aggregation (SSCA). This approach simultaneously improves average accuracy and reduces inter-client accuracy variance in cross-domain graph classification.

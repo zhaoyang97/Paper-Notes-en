@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: a6b33ca1a8deb17a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/flowtok_flowing_seamlessly_across_text_and_image_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/flowtok_flowing_seamlessly_across_text_and_image_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowTok: Flowing Seamlessly Across Text and Image Tokens
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: a6b33ca1a8deb17a
 - **Code**: [GitHub](https://github.com/TACJu/FlowTok)
 - **Area**: Image Generation / Cross-modal Generation
 - **Keywords**: Flow Matching, 1D Token, Text-to-Image Generation, Compact Representation, Cross-modal
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/flowtok_flowing_seamlessly_across_text_and_image_tokens/](https://en.papernotes.org/ICCV2025/image_generation/flowtok_flowing_seamlessly_across_text_and_image_tokens/)
 
 ## TL;DR
 

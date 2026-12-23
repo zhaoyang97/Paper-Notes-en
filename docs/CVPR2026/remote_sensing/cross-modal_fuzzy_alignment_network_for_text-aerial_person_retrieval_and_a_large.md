@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 280facdd8e2c580d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/cross-modal_fuzzy_alignment_network_for_text-aerial_person_retrieval_and_a_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/cross-modal_fuzzy_alignment_network_for_text-aerial_person_retrieval_and_a_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-modal Fuzzy Alignment Network for Text-Aerial Person Retrieval and A Large-scale Benchmark
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20721](https://arxiv.org/abs/2603.20721)  
 **Code**: [https://github.com/Yifei-AHU/AERI-PEDES](https://github.com/Yifei-AHU/AERI-PEDES)  
 **Area**: Remote Sensing / Person Retrieval  
-**Keywords**: Text-Aerial Person Retrieval, Fuzzy Logic, Cross-modal Alignment, UAV, Chain-of-Thought Annotation
+**Keywords**: Text-Aerial Person Retrieval, Fuzzy Logic, Cross-modal Alignment, UAV, Chain-of-Thought Annotation  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/cross-modal_fuzzy_alignment_network_for_text-aerial_person_retrieval_and_a_large/](https://en.papernotes.org/CVPR2026/remote_sensing/cross-modal_fuzzy_alignment_network_for_text-aerial_person_retrieval_and_a_large/)  
 
 ## TL;DR
 The Cross-modal Fuzzy Alignment Network (CFAN) is proposed, utilizing fuzzy logic to quantify token-level reliability for fine-grained alignment. It introduces the ground view as a bridging proxy to mitigate the semantic gap between aerial images and text, alongside the construction of a large-scale text-aerial person retrieval benchmark, AERI-PEDES.

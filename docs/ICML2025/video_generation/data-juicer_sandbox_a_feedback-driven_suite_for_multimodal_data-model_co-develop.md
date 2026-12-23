@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10d1e4523db98135
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_generation/data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_generation/data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-Juicer Sandbox: A Feedback-Driven Suite for Multimodal Data-Model Co-development
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2407.11784](https://arxiv.org/abs/2407.11784)  
 **Code**: [modelscope/data-juicer](https://modelscope.github.io/data-juicer/en/main/docs/Sandbox.html)  
 **Area**: Video Generation  
-**Keywords**: Data-Model Co-development, Multimodal Large Language Models, Data Processing Operators, Sandbox Experiments, Data Quality and Diversity
+**Keywords**: Data-Model Co-development, Multimodal Large Language Models, Data Processing Operators, Sandbox Experiments, Data Quality and Diversity  
+**Web**: [https://en.papernotes.org/ICML2025/video_generation/data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/](https://en.papernotes.org/ICML2025/video_generation/data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 354cd658a586e554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Vision-Language Alignment by Cauchy-Schwarz Divergence
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UUAjF4xL0e](https://openreview.net/forum?id=UUAjF4xL0e)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Vision-Language Alignment / Representation Learning  
-**Keywords**: Vision-language alignment, Cauchy-Schwarz divergence, distributional alignment, modality gap, InfoNCE
+**Keywords**: Vision-language alignment, Cauchy-Schwarz divergence, distributional alignment, modality gap, InfoNCE  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/](https://en.papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/)  
 
 ## TL;DR
 To address the residual "modality gap" when CLIP uses InfoNCE for vision-language alignment, this paper proposes CS-Aligner. Beyond maximizing mutual information, it introduces Cauchy-Schwarz (CS) divergence to bridge the **feature distributions** of images and text. This approach compensates for InfoNCE’s limitation of only aligning paired samples while neglecting the overall distribution, and naturally resolves the internal conflict between alignment and uniformity in InfoNCE. It significantly outperforms alignment methods such as Eclipse, Long-CLIP, and LLM2CLIP in text-to-image (FID) and image-text retrieval tasks.

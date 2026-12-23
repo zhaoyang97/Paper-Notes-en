@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: b626b57d69a202be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/dolphin_moving_towards_closed-loop_auto-research_through_thinking_practice_and_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/dolphin_moving_towards_closed-loop_auto-research_through_thinking_practice_and_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dolphin: Moving Towards Closed-loop Auto-research through Thinking, Practice, and Feedback
+
+**Web**: [https://en.papernotes.org/ACL2025/others/dolphin_moving_towards_closed-loop_auto-research_through_thinking_practice_and_f/](https://en.papernotes.org/ACL2025/others/dolphin_moving_towards_closed-loop_auto-research_through_thinking_practice_and_f/)  
 
 | Information | Content |
 |------|------|

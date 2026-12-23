@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2ac8c746090589b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/fine-grained_video_dubbing_duration_alignment_with_segment_supervised_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/fine-grained_video_dubbing_duration_alignment_with_segment_supervised_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-grained Video Dubbing Duration Alignment with Segment Supervised Preference Optimization
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 2ac8c746090589b3
 **Code**: [CcQunResearch/SSPO](https://github.com/CcQunResearch/SSPO)  
 **Institution**: Alibaba Digital Media and Entertainment Group / Huangzhong University of Science and Technology / Beijing Jiaotong University  
 **Area**: LLM Alignment  
-**Keywords**: Video Dubbing, Duration Alignment, Preference Optimization, DPO, Segment-level Supervision, Controllable Text Generation
+**Keywords**: Video Dubbing, Duration Alignment, Preference Optimization, DPO, Segment-level Supervision, Controllable Text Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/fine-grained_video_dubbing_duration_alignment_with_segment_supervised_preference/](https://en.papernotes.org/ACL2025/llm_alignment/fine-grained_video_dubbing_duration_alignment_with_segment_supervised_preference/)  
 
 ## TL;DR
 

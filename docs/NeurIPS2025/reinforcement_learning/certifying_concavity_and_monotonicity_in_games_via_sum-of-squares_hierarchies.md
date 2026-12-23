@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c07d71e270ef0c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/certifying_concavity_and_monotonicity_in_games_via_sum-of-squares_hierarchies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/certifying_concavity_and_monotonicity_in_games_via_sum-of-squares_hierarchies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certifying Concavity and Monotonicity in Games via Sum-of-Squares Hierarchies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.10292](https://arxiv.org/abs/2512.10292)  
 **Code**: None  
 **Area**: Game Theory / Multi-Agent Systems
-**Keywords**: Concave games, monotone games, sum-of-squares programming, Nash equilibrium, imperfect-recall games
+**Keywords**: Concave games, monotone games, sum-of-squares programming, Nash equilibrium, imperfect-recall games  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/certifying_concavity_and_monotonicity_in_games_via_sum-of-squares_hierarchies/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/certifying_concavity_and_monotonicity_in_games_via_sum-of-squares_hierarchies/)  
 
 ## TL;DR
 

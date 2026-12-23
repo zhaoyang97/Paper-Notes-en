@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 32ec217f3b3db4c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/the_expressive_limits_of_diagonal_ssms_for_state-tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/the_expressive_limits_of_diagonal_ssms_for_state-tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Expressive Limits of Diagonal SSMs for State-Tracking
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01959](https://arxiv.org/abs/2603.01959)  
 **Area**: Sequence Modeling / Theory  
-**Keywords**: State Space Models, Expressivity, Group State-Tracking, Diagonal SSM, Solvable Groups, Mamba
+**Keywords**: State Space Models, Expressivity, Group State-Tracking, Diagonal SSM, Solvable Groups, Mamba  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/the_expressive_limits_of_diagonal_ssms_for_state-tracking/](https://en.papernotes.org/ICLR2026/learning_theory/the_expressive_limits_of_diagonal_ssms_for_state-tracking/)  
 
 ## TL;DR
 

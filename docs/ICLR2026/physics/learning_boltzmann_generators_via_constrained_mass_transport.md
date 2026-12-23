@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 23788edacf06d3a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/learning_boltzmann_generators_via_constrained_mass_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/learning_boltzmann_generators_via_constrained_mass_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Boltzmann Generators via Constrained Mass Transport
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 23788edacf06d3a7
 **Code**: To be confirmed  
 **Area**: Probabilistic Methods / Sampling / Boltzmann Generators / Molecular Simulation  
 **Keywords**: Boltzmann generator, variational sampling, annealing path, trust-region constraint, entropy constraint, normalizing flows  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/learning_boltzmann_generators_via_constrained_mass_transport/](https://en.papernotes.org/ICLR2026/physics/learning_boltzmann_generators_via_constrained_mass_transport/)  
 
 ## TL;DR
 Addressing the common issues of "mass teleportation" and mode collapse in geometric annealing paths during Boltzmann generator training, this work proposes **Constrained Mass Transport (CMT)**. By decomposing direct reverse KL minimization into a sequence of sub-optimization problems that constrain both the KL divergence between adjacent distributions and the entropy decay rate, CMT automatically induces smoother annealing paths. This results in an effective sample size (ESS) over 2.5x higher than SOTA methods without mode collapse.

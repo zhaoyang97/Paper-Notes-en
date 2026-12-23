@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71b182bd299bc43a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # When to Retrain after Drift: A Data-Only Test of Post-Drift Data Size Sufficiency
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.09024](https://arxiv.org/abs/2603.09024)  
 **Code**: Not mentioned  
 **Area**: Others / Stream Data Learning  
-**Keywords**: Concept Drift, Retraining Timing, Data Sufficiency, Stream Learning, Weighted Local Regression, State Dependence
+**Keywords**: Concept Drift, Retraining Timing, Data Sufficiency, Stream Learning, Weighted Local Regression, State Dependence  
+**Web**: [https://en.papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/](https://en.papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/)  
 
 ## TL;DR
 CALIPER proposes a detector- and model-agnostic, data-only test that tracks the monotonicity of proxy errors from weighted local regression with respect to the locality parameter $\theta$. This method estimates the minimum data volume required for safe retraining after abrupt concept drift without the need to actually retrain downstream models.

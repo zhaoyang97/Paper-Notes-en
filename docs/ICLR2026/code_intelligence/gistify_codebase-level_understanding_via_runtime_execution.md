@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50a38aff4dc169cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gistify: Codebase-Level Understanding via Runtime Execution
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 50a38aff4dc169cc
 **Code**: [https://github.com/microsoft/gistify](https://github.com/microsoft/gistify)  
 **Area**: Code Intelligence / Evaluation of Programming Agents  
 **Keywords**: Codebase-level understanding, Runtime execution, Programming agents, Automated evaluation, Minimal reproducible file  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/](https://en.papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/)  
 
 ## TL;DR
 The GISTIFY task is proposed—requiring programming agents to compress the functionality of a specific command across an entire codebase into a **single-file, self-contained, minimal, and faithful reproduction of runtime behavior**. This task rigorously evaluates a model's understanding of codebase structure and execution flow, revealing that current SOTA models frequently fail on long execution trajectories.

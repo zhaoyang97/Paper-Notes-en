@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b77dfac0968e8888
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causality-Aware Contrastive Learning for Robust Multivariate Time-Series Anomaly Detection
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.03964](https://arxiv.org/abs/2506.03964)  
 **Code**: [https://github.com/kimanki/CAROTS](https://github.com/kimanki/CAROTS)  
 **Area**: Time Series  
-**Keywords**: Multivariate Anomaly Detection, Causality, Contrastive Learning, Data Augmentation, Causal Discovery
+**Keywords**: Multivariate Anomaly Detection, Causality, Contrastive Learning, Data Augmentation, Causal Discovery  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/](https://en.papernotes.org/ICML2025/object_detection/causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/)  
 
 ## TL;DR
 This paper proposes CAROTS—a multivariate time-series anomaly detection framework that integrates causal relationships into contrastive learning. It utilizes causality-preserving augmentation as positive samples (normal variations) and causality-violating augmentation as negative samples (simulated anomalies) to train encoders to distinguish normal from abnormal patterns based on causal structures.

@@ -19,6 +19,9 @@ description: '[NeurIPS 2026][Multimodal VLM][Agent Skill Security] This paper ex
   framework that recovers hidden directives and simulates runtime ac…'
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Is Not Screening: Multimodal Hidden Instruction Attacks on Agent Skill Scanners
 
 **Conference**: NeurIPS 2026  
@@ -26,6 +29,7 @@ description: '[NeurIPS 2026][Multimodal VLM][Agent Skill Security] This paper ex
 **OpenReview**: [https://openreview.net/forum?id=TU6XyrLcIu](https://openreview.net/forum?id=TU6XyrLcIu)  
 **Area**: Multimodal VLM  
 **Keywords**: Agent Skill Security, Multimodal Hidden Instruction Attack, Skill Scanner, Cross-Modal Prompt Injection, Execution-Grounded Security Audit  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/)  
 
 ## TL;DR
 This paper exposes a critical security blind spot where existing agent skill scanners rely almost exclusively on text and source code while ignoring bundled visual resources; it introduces SkillCamo, an attack that embeds operational malicious payloads into images with naturally rewritten documentation, and ExecScan, an execution-grounded multimodal scanning framework that recovers hidden directives and simulates runtime action chains to eliminate the threat.

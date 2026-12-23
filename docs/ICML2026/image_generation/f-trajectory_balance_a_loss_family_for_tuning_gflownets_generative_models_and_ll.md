@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4456b2b5e208fc77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # $f$-Trajectory Balance: A Loss Family for Tuning GFlowNets, Generative Models, and LLMs with Off- and On-Policy Data
 
 **Conference**: ICML2026  
 **arXiv**: [2605.15417](https://arxiv.org/abs/2605.15417)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / GFlowNets / Generative Model Fine-tuning  
-**Keywords**: f-divergence, Trajectory Balance, GFlowNets, off-policy, LLM RLHF
+**Keywords**: f-divergence, Trajectory Balance, GFlowNets, off-policy, LLM RLHF  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/](https://en.papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/)  
 
 ## TL;DR
 This work generalizes the $\mathbb{KL}_{sq}$ proxy loss—which computes the "squared difference of log-probabilities" as seen in GFlowNet and Kimi—to the entire family of $f$-divergences. This results in a tunable family of mode-seeking $\leftrightarrow$ mode-covering losses where on-policy gradients equal the true $f$-divergence gradients and off-policy optimality remains consistent. Validations are conducted on synthetic grids, SynFlowNet molecule generation, diffusion model conditional sampling, and asynchronous LLM RL (GSM8k / MATH).

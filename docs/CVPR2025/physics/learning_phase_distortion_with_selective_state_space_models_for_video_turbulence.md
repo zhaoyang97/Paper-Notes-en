@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98f8a1e2c3d41898
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Phase Distortion with Selective State Space Models for Video Turbulence Mitigation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02697](https://arxiv.org/abs/2504.02697)  
 **Code**: [https://xg416.github.io/MambaTM](https://xg416.github.io/MambaTM)  
 **Area**: Image/Video Restoration / Atmospheric Turbulence Mitigation  
-**Keywords**: Atmospheric Turbulence Mitigation, Mamba, State Space Models, Latent Phase Distortion, Degradation-Aware Restoration
+**Keywords**: Atmospheric Turbulence Mitigation, Mamba, State Space Models, Latent Phase Distortion, Degradation-Aware Restoration  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/](https://en.papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/)  
 
 ## TL;DR
 MambaTM is proposed as the first Mamba-based video atmospheric turbulence mitigation network. It reparameterizes the phase distortion traditionally represented by Zernike polynomials into Latent Phase Distortion (LPD) via a VAE, using LPD to guide the state transitions of SSMs. While maintaining linear complexity and a global receptive field, it achieves state-of-the-art restoration quality and nearly 2× inference speedup (55.4 FPS vs 32.7 FPS).

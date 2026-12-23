@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d551a88385c0f97a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConECT Dataset: Overcoming Data Scarcity in Context-Aware E-Commerce MT
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04929](https://arxiv.org/abs/2506.04929)  
 **Code**: [Yes (Dataset)](https://huggingface.co/datasets/allegro/ConECT)  
 **Area**: Others  
-**Keywords**: Multimodal Machine Translation, E-Commerce Translation, Context-Aware, Low-Resource Language Pairs, Dataset
+**Keywords**: Multimodal Machine Translation, E-Commerce Translation, Context-Aware, Low-Resource Language Pairs, Dataset  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/](https://en.papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/)  
 
 ## TL;DR
 

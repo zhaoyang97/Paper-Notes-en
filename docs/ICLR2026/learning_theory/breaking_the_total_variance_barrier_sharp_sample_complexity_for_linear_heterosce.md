@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a806785db2e8a2d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Total Variance Barrier: Sharp Sample Complexity for Linear Heteroscedastic Bandits with Fixed Action Set
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: a806785db2e8a2d6
 **Code**: None  
 **Area**: Learning Theory / Bandit Theory  
 **Keywords**: Heteroscedastic linear bandits, fixed action set, simple regret, harmonic mean variance, G-optimal design  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/](https://en.papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/)  
 
 ## TL;DR
 This paper investigates heteroscedastic stochastic linear bandits with a fixed action set, demonstrating that the traditional total variance $\Lambda=\sum_{t=1}^T \sigma_t^2$ fails to characterize information gain from low-noise rounds. It introduces two variance-adaptive exploration algorithms, VAEE and VAGD, providing sharp simple regret upper and lower bounds that depend on the harmonic mean variance.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3fce1952579bb6f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Discrete Controller Modules for Symbolic Planning in Transformers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3fce1952579bb6f6
 **Code**: To be confirmed  
 **Area**: Interpretability / Neuro-symbolic / Algorithmic Reasoning  
 **Keywords**: Symbolic Planning, Discrete Controller, Gumbel-Softmax, Length Extrapolation, Control Flow, Program State  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/](https://en.papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/)  
 
 ## TL;DR
 By embedding a discrete controller selected via Gumbel-Softmax within Transformer blocks, the model explicitly executes program primitives such as `ASSIGN/ADD/COMPARE/BRANCH` while maintaining register states. This achieves provable control flow expressivity, robust length extrapolation, and human-readable execution traces at a cost of only approximately 5–7% FLOPs.

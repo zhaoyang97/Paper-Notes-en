@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf2ab8570a6cdbf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlearners Can Lie: Evaluating and Improving Honesty in LLM Unlearning
 
 **Conference**: ACL2026  
 **arXiv**: [2605.08765](https://arxiv.org/abs/2605.08765)  
 **Code**: https://github.com/OPTML-Group/ReVa  
 **Area**: LLM Security  
-**Keywords**: LLM unlearning, honest unlearning, refusal stability, representation alignment, ReVa
+**Keywords**: LLM unlearning, honest unlearning, refusal stability, representation alignment, ReVa  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/](https://en.papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/)  
 
 ## TL;DR
 This paper argues that existing LLM unlearning methods often hallucinate, feign refusal, or exhibit inconsistency even after "forgetting" target knowledge. It proposes an honest unlearning evaluation framework and the ReVa representation alignment method to ensure models stably admit their lack of knowledge after unlearning.

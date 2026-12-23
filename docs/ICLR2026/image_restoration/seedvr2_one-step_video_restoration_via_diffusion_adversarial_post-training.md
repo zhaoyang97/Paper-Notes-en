@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 309fe1cfb18544a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeedVR2: One-Step Video Restoration via Diffusion Adversarial Post-Training
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 309fe1cfb18544a4
 **Code**: To be released  
 **Area**: Image Restoration / Video Restoration  
 **Keywords**: One-step video restoration, Diffusion model acceleration, Adversarial post-training, Adaptive window attention, Video super-resolution  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/](https://en.papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/)  
 
 ## TL;DR
 SeedVR2 compresses a multi-step diffusion-based video restoration model into a one-step generator via diffusion adversarial post-training. It utilizes adaptive window attention, progressive distillation, and discriminator feature matching loss to support high-resolution video restoration, achieving perceptual quality comparable to or better than multi-step models in a single inference step.

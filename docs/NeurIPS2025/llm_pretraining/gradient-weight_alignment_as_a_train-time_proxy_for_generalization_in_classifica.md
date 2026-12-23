@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9cb63e9b6d4079a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/gradient-weight_alignment_as_a_train-time_proxy_for_generalization_in_classifica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/gradient-weight_alignment_as_a_train-time_proxy_for_generalization_in_classifica/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Weight Alignment as a Train-Time Proxy for Generalization in Classification Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25480](https://arxiv.org/abs/2510.25480)  
 **Code**: [hlzl/gwa](https://github.com/hlzl/gwa)  
 **Area**: LLM Pre-training
-**Keywords**: generalization, gradient-weight alignment, early stopping, training dynamics, sample influence
+**Keywords**: generalization, gradient-weight alignment, early stopping, training dynamics, sample influence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/gradient-weight_alignment_as_a_train-time_proxy_for_generalization_in_classifica/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/gradient-weight_alignment_as_a_train-time_proxy_for_generalization_in_classifica/)  
 
 ## TL;DR
 

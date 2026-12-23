@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dcbbd38775f96ddb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Dimensional Analysis of Single-Layer Attention for Sparse-Token Classification
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: dcbbd38775f96ddb
 **Code**: To be confirmed  
 **Area**: learning theory  
 **Keywords**: Attention mechanism theory, sparse token classification, high-dimensional asymptotic analysis, gradient descent learnability, signal detection  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/](https://en.papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/)  
 
 ## TL;DR
 The authors provide a precise high-dimensional theory of single-layer attention on a "sparse-weak-rare" signal classification model: at the representation level, attention requires only $\theta=\Theta(\log L)$ signal strength for perfect classification (whereas linear classifiers require $\sqrt{L}$); at the learnability level, it is proven that **two gradient steps** are sufficient for the query weight $q$ to align with the hidden signal, providing exact asymptotic expressions for post-training test error and capacity.

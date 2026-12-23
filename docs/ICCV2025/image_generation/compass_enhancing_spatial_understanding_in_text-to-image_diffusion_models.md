@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0827ccac83029dd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/compass_enhancing_spatial_understanding_in_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/compass_enhancing_spatial_understanding_in_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMPaSS: Enhancing Spatial Understanding in Text-to-Image Diffusion Models
 
 **Conference**: ICCV 2025  
 **arXiv**: [2412.13195](https://arxiv.org/abs/2412.13195)  
 **Code**: [https://github.com/blurgyy/CoMPaSS](https://github.com/blurgyy/CoMPaSS)  
 **Area**: Image Generation  
-**Keywords**: Text-to-image generation, spatial understanding, diffusion models, data engine, token positional encoding
+**Keywords**: Text-to-image generation, spatial understanding, diffusion models, data engine, token positional encoding  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/compass_enhancing_spatial_understanding_in_text-to-image_diffusion_models/](https://en.papernotes.org/ICCV2025/image_generation/compass_enhancing_spatial_understanding_in_text-to-image_diffusion_models/)  
 
 ## TL;DR
 CoMPaSS leverages the SCOP data engine to curate spatially unambiguous training data and introduces the parameter-free TENOR module to inject token ordering information into the attention mechanism, substantially improving spatial relationship generation accuracy in T2I diffusion models (VISOR +98%, GenEval Position +131%).

@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2602022120000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.02212](https://arxiv.org/abs/2602.02212)  
 **Project Page**: [https://3a-vla.github.io/](https://3a-vla.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Embodied AI, Vision-Language-Action, Intention Abstraction, Environment Semantics Abstraction, Adaptive Loss Reweighting
+**Keywords**: Embodied AI, Vision-Language-Action, Intention Abstraction, Environment Semantics Abstraction, Adaptive Loss Reweighting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/)  
 
 ## TL;DR
 Addressing perceptual overload and verbose instruction ambiguity in highly dynamic 3D open worlds and competitive PvP gaming, 3A-VLA grounds action learning in dual auxiliary abstractions—intention keywords and a tactical-priority spatial affordance grid—and adaptively reweights imitation loss via an intention-environment alignment scorer, achieving state-of-the-art control performance and zero-shot cross-game combat transfer without inference overhead.

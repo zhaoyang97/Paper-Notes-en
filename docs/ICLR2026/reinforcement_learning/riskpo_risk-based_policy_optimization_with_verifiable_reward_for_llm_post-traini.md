@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d8ad4449c736db9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/) for clean math rendering, diagrams, and cross-venue search.
+
 # RiskPO: Risk-based Policy Optimization with Verifiable Reward for LLM Post-Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KjHB7rebQO](https://openreview.net/forum?id=KjHB7rebQO)  
 **Code**: https://github.com/RTkenny/RiskPO  
 **Area**: Reinforcement Learning / LLM Post-Training / RLVR  
-**Keywords**: RLVR, Risk metrics, Entropy collapse, Policy optimization, Reasoning capability
+**Keywords**: RLVR, Risk metrics, Entropy collapse, Policy optimization, Reasoning capability  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/](https://en.papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/)  
 
 ## TL;DR
 Addressing the issues of early entropy collapse and reasoning boundary stagnation in RLVR methods like GRPO that "optimize mean reward," this paper proposes RiskPO. It replaces the mean objective with a Mixed Value-at-Risk (MVaR) objective, focusing gradient signals on the left tail of the reward distribution (hard problems). Combined with problem bundling to transform binary feedback into a continuous distribution, RiskPO consistently outperforms GRPO and its variants in Pass@1 and Pass@k across mathematical, multimodal, and code reasoning tasks.

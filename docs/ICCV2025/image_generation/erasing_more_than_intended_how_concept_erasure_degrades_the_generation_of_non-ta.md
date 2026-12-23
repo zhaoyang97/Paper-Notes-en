@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c9ac64f3adf82a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/erasing_more_than_intended_how_concept_erasure_degrades_the_generation_of_non-ta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/erasing_more_than_intended_how_concept_erasure_degrades_the_generation_of_non-ta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Erasing More Than Intended? How Concept Erasure Degrades the Generation of Non-Target Concepts
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.09833](https://arxiv.org/abs/2501.09833)  
 **Code**: None  
 **Area**: Diffusion Models / Text-to-Image Generation Safety
-**Keywords**: Concept Erasure, EraseBench, Concept Entanglement, Spillover Degradation, Text-to-Image Safety
+**Keywords**: Concept Erasure, EraseBench, Concept Entanglement, Spillover Degradation, Text-to-Image Safety  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/erasing_more_than_intended_how_concept_erasure_degrades_the_generation_of_non-ta/](https://en.papernotes.org/ICCV2025/image_generation/erasing_more_than_intended_how_concept_erasure_degrades_the_generation_of_non-ta/)  
 
 ## TL;DR
 

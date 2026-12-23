@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c397cc3f3a5ca36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Omni-3DEdit_Generalized_Versatile_3D_Editing_in_One-Pass_CVPR_2026_paper.html)  
 **Code**: https://github.com/mt-cly/Omni3DEdit  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Editing, Multi-view Generation, LoRA, Data Synthesis, Diffusion Models
+**Keywords**: 3D Editing, Multi-view Generation, LoRA, Data Synthesis, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/](https://en.papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/)  
 
 ## TL;DR
 Omni-3DEdit shifts instructional 3D editing from "iterative optimization on explicit 3D representations" to a **single forward pass in multi-view latent space**. Using OmniNet, a network based on the pre-trained multi-view generation model SEVA, it simultaneously supports object removal, addition, and appearance editing. Equipped with a data synthesis pipeline to address paired data scarcity, it reduces the time for a single edit from dozens of minutes to approximately 2 minutes.

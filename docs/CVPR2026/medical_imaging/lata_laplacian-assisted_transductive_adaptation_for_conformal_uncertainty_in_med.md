@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22ef722c1a00f912
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/) for clean math rendering, diagrams, and cross-venue search.
+
 # LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bozorgtabar_LATA_Laplacian-Assisted_Transductive_Adaptation_for_Conformal_Uncertainty_in_Medical_VLMs_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Medical Images / Multimodal VLMs / Uncertainty and Conformal Prediction  
-**Keywords**: Conformal Prediction, Medical VLMs, Transductive Adaptation, Graph Laplacian, Zero-Shot Uncertainty
+**Keywords**: Conformal Prediction, Medical VLMs, Transductive Adaptation, Graph Laplacian, Zero-Shot Uncertainty  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/](https://en.papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/)  
 
 ## TL;DR
 Without updating the VLM, using labels, or performing backpropagation, LATA applies a few steps of CCCP mean-field smoothing to zero-shot probabilities along an image-to-image kNN graph, and then overlays a "failure-aware" conformal non-conformity score. This reduces the prediction set size of medical VLMs and balances class-conditioned coverage while maintaining the finite-sample coverage guarantee of split conformal prediction (SCP). It consistently outperforms existing transductive baselines across three medical VLMs and nine tasks with significantly lower computational overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9273f2553d6e522
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/rescene4d_temporally_consistent_semantic_instance_segmentation_of_evolving_indoo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/rescene4d_temporally_consistent_semantic_instance_segmentation_of_evolving_indoo/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReScene4D: Temporally Consistent Semantic Instance Segmentation of Evolving Indoor 3D Scenes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.11508](https://arxiv.org/abs/2601.11508)  
 **Code**: [Project Page](https://www.easteine.com/rescene4d/)  
 **Area**: Autonomous Driving / 3D Vision / Instance Segmentation  
-**Keywords**: 4D Semantic Instance Segmentation, Temporal Consistency, Indoor Scene Changes, Contrastive Learning, Spatio-Temporal Queries
+**Keywords**: 4D Semantic Instance Segmentation, Temporal Consistency, Indoor Scene Changes, Contrastive Learning, Spatio-Temporal Queries  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/rescene4d_temporally_consistent_semantic_instance_segmentation_of_evolving_indoo/](https://en.papernotes.org/CVPR2026/autonomous_driving/rescene4d_temporally_consistent_semantic_instance_segmentation_of_evolving_indoo/)  
 
 ## TL;DR
 

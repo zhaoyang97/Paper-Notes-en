@@ -14,13 +14,17 @@ content_hash: 97e17d8ae0b804fa
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.06784](https://arxiv.org/abs/2606.06784)  
 **OpenReview**: [https://openreview.net/forum?id=txswzldKOg](https://openreview.net/forum?id=txswzldKOg)  
 **Area**: LLM Safety  
-**Keywords**: Social Media Privacy Leakage, Cross-Post Privacy Inference, Abductive Reasoning Agent, Multimodal Benchmark, Privacy Exposure Metric
+**Keywords**: Social Media Privacy Leakage, Cross-Post Privacy Inference, Abductive Reasoning Agent, Multimodal Benchmark, Privacy Exposure Metric  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/](https://en.papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/)  
 
 ## TL;DR
 This paper introduces **SopriBench**, a controllable synthetic benchmark for user-level multimodal privacy leakage on social media, **PES**, a sensitivity-weighted value-granularity exposure metric, and **Argus**, a training-free abductive reasoning framework built on a Cross-Post Evidence Graph that reaches 0.55 PES (+25% relative over the strongest baseline, SingleAgent, and +0.17 PES on cross-post leakage).

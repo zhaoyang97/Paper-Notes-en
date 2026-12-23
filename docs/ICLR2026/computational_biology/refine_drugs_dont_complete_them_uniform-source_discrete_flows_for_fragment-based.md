@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 696a832cd2872f37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refine Drugs, Don't Complete Them: Uniform-Source Discrete Flows for Fragment-Based Drug Discovery
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qdu92a5DiM](https://openreview.net/forum?id=Qdu92a5DiM)  
 **Code**: https://github.com/invirtuolabs/InVirtuoGen_results  
 **Area**: Computational Biology / Drug Design / Molecular Generation / Discrete Flow  
-**Keywords**: Discrete Flow, Fragmented SMILES, Uniform Source, Molecular Optimization, PPO+Genetic Algorithm
+**Keywords**: Discrete Flow, Fragmented SMILES, Uniform Source, Molecular Optimization, PPO+Genetic Algorithm  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/](https://en.papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/)  
 
 ## TL;DR
 InVirtuoGen utilizes "uniform-source continuous-time discrete flow" on fragmented SMILES to transform the generation paradigm from "step-by-step completion" to "simultaneous refinement of all positions." This approach not only establishes a superior quality-diversity Pareto frontier in de novo generation but also achieves a new SOTA on the PMO benchmark and lead optimization through a hybrid optimization of Genetic Algorithms and PPO.

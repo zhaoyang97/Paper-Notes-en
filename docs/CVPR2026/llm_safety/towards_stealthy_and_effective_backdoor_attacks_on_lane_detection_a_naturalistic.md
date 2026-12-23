@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e5f4f8f961f3a6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/towards_stealthy_and_effective_backdoor_attacks_on_lane_detection_a_naturalistic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/towards_stealthy_and_effective_backdoor_attacks_on_lane_detection_a_naturalistic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Stealthy and Effective Backdoor Attacks on Lane Detection: A Naturalistic Data Poisoning Approach
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Towards_Stealthy_and_Effective_Backdoor_Attacks_on_Lane_Detection_A_CVPR_2026_paper.html)  
 **Code**: None (Only data and demo provided: https://sites.google.com/view/dbald)  
 **Area**: Safety  
-**Keywords**: Backdoor Attack, Lane Detection, Data Poisoning, Diffusion Inpainting, Trigger Stealthiness
+**Keywords**: Backdoor Attack, Lane Detection, Data Poisoning, Diffusion Inpainting, Trigger Stealthiness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/towards_stealthy_and_effective_backdoor_attacks_on_lane_detection_a_naturalistic/](https://en.papernotes.org/CVPR2026/llm_safety/towards_stealthy_and_effective_backdoor_attacks_on_lane_detection_a_naturalistic/)  
 
 ## TL;DR
 DBALD utilizes "gradient attention heatmaps to select the most sensitive locations + region-based diffusion inpainting to synthesize natural triggers," transforming lane detection backdoor triggers from conspicuous white blocks or mud-pattern noise into natural road objects like traffic cones or mud spots. Across four lane detection models, it improves the average attack success rate (ASR) by +10.87% while suppressing forensic detection rates to below 3%.

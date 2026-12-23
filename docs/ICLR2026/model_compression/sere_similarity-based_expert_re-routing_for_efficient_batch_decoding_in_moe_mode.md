@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 91ccb23b1db29a42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SERE: Similarity-based Expert Re-routing for Efficient Batch Decoding in MoE Models
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 91ccb23b1db29a42
 - **Code**: [GitHub](https://github.com/JL-Cheng/SERE)
 - **Area**: Model Compression / Efficient Inference
 - **Keywords**: Mixture-of-Experts, Batch Decoding, Expert Skipping, CUDA Kernel, vLLM
+- **Web**: [https://en.papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/](https://en.papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/)
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8ee742de52ff721e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_the_ropes_then_trust_the_wins_self-imitation_with_progressive_exploration_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_the_ropes_then_trust_the_wins_self-imitation_with_progressive_exploration_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn the Ropes, Then Trust the Wins: Self-imitation with Progressive Exploration for Agentic Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8ee742de52ff721e
 **Code**: Open-sourced (Tencent Youtu Lab, including Data & Checkpoints)  
 **Area**: Reinforcement Learning / Agentic RL / LLM Tool Use  
 **Keywords**: Self-imitation Learning, Progressive Exploration, Intrinsic Reward Shaping, Curriculum Scheduling, Multi-turn Tool Calling, Entropy Control  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_the_ropes_then_trust_the_wins_self-imitation_with_progressive_exploration_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_the_ropes_then_trust_the_wins_self-imitation_with_progressive_exploration_/)  
 
 ## TL;DR
 SPEAR employs "curriculum-scheduled self-imitation learning + intrinsic reward shaping" to enable agentic LLMs to explore boldly through tool interactions in early training and exploit successful experiences robustly in later stages. It achieves a progressive exploration-exploitation balance without relying on external expert demonstrations, adhering to the principle of "learning the ropes first, then trusting the results."

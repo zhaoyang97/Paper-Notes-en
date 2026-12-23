@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92d91d95d1037dce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/mka_memory-keyed_attention_for_efficient_long-context_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/mka_memory-keyed_attention_for_efficient_long-context_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MKA: Memory-Keyed Attention for Efficient Long-Context Reasoning
 
 **Conference**: ICML2025  
@@ -23,6 +26,7 @@ content_hash: 92d91d95d1037dce
 **Code**: Not released  
 **Area**: Model Compression  
 **Keywords**: KV cache compression, long-context attention, hierarchical memory, dynamic routing, efficient inference  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/mka_memory-keyed_attention_for_efficient_long-context_reasoning/](https://en.papernotes.org/ICML2025/model_compression/mka_memory-keyed_attention_for_efficient_long-context_reasoning/)  
 
 ## TL;DR
 

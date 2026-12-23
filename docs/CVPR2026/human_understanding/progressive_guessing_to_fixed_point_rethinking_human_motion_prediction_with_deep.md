@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85c13803bd9eb238
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Guessing to Fixed Point: Rethinking Human Motion Prediction with Deep Equilibrium Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Progressive_Guessing_to_Fixed_Point_Rethinking_Human_Motion_Prediction_with_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Human Motion Prediction  
-**Keywords**: Motion prediction, Deep Equilibrium Models, Fixed point, Equivariant modeling, Streaming prediction
+**Keywords**: Motion prediction, Deep Equilibrium Models, Fixed point, Equivariant modeling, Streaming prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/](https://en.papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/)  
 
 ## TL;DR
 MotionDEQ reformulates the cascaded framework of "multi-stage progressive guessing" in human motion prediction into a **fixed-point solving problem** within an implicit layer. This is equivalent to infinite refinement stages but requires only $O(1)$ training memory. By injecting Euclidean equivariance into this equilibrium process and utilizing the temporal coherence of adjacent predictions to reuse the previous fixed point as a "warm-start," it achieves SOTA accuracy (400ms@55.3mm on Human3.6M) with fewer than 300K parameters, saving more than 2x training memory compared to multi-stage competitors.

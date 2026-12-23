@@ -11,6 +11,10 @@ tags:
   - Task Signatures
 content_hash: bbd76606409db9b0
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/graph_learning/graph2hyper_on-the-fly_predictor_synthesis_with_one_hypernetwork_for_drifting_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/graph_learning/graph2hyper_on-the-fly_predictor_synthesis_with_one_hypernetwork_for_drifting_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph2Hyper: On-the-Fly Predictor Synthesis with One Hypernetwork for Drifting Graph Streams
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: bbd76606409db9b0
 **Code**: [https://github.com/name-is-what/Graph2Hyper](https://github.com/name-is-what/Graph2Hyper)  
 **Area**: Graph Learning  
 **Keywords**: continual graph learning, class-incremental learning, hypernetworks, task signatures, class anchors  
+**Web**: [https://en.papernotes.org/AAAI2027/graph_learning/graph2hyper_on-the-fly_predictor_synthesis_with_one_hypernetwork_for_drifting_gr/](https://en.papernotes.org/AAAI2027/graph_learning/graph2hyper_on-the-fly_predictor_synthesis_with_one_hypernetwork_for_drifting_gr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c74511cccc3892f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VeriRole: Verifiable Role-Awareness through Hint-Guided Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lW7kMpMj9K](https://openreview.net/forum?id=lW7kMpMj9K)  
 **Code**: https://github.com/FrontierLabs/VeriRole  
 **Area**: Alignment RLHF / Reinforcement Learning / Role-Playing  
-**Keywords**: Role-playing dialogue, verifiable rewards, Hint mechanism, GRPO, role-awareness
+**Keywords**: Role-playing dialogue, verifiable rewards, Hint mechanism, GRPO, role-awareness  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/)  
 
 ## TL;DR
 Focusing on the open-ended task of role-playing, which lacks standard answers and verifiable rewards, this paper introduces a **Hint mechanism** to extract deterministic cues from role profiles, dialogue history, and playing requirements. These cues serve as anchors for a designed **Verifiable Role-Awareness Reward (VRAR)** used in GRPO training. This approach improves Qwen2.5-32B's average score on RAIDEN by 18.9% and CharacterEval by 4.55%, while preserving the creativity and stylistic diversity of role-playing.

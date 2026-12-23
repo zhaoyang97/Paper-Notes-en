@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea5e47a3eeca1ae6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Every Camera Effect, Every Time, All at Once: 4D Gaussian Ray Tracing for Physics-based Camera Effect Data Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.10759](https://arxiv.org/abs/2509.10759)  
 **Code**: [Project Page](https://shigon255.github.io/4DGRT-project-page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Ray Tracing, Camera Effects, Dynamic Scene Reconstruction, Data Generation
+**Keywords**: 4D Gaussian Splatting, Ray Tracing, Camera Effects, Dynamic Scene Reconstruction, Data Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/)  
 
 ## TL;DR
 

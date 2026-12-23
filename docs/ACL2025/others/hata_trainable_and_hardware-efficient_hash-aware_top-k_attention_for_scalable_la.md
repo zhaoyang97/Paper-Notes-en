@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7bd751107cd7a884
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/hata_trainable_and_hardware-efficient_hash-aware_top-k_attention_for_scalable_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/hata_trainable_and_hardware-efficient_hash-aware_top-k_attention_for_scalable_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # HATA: Trainable and Hardware-Efficient Hash-Aware Top-k Attention for Scalable Large Model Inference
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02572](https://arxiv.org/abs/2506.02572)  
 **Code**: Yes ([https://github.com/gpzlx1/HATA](https://github.com/gpzlx1/HATA))  
 **Area**: Others  
-**Keywords**: Top-k Attention, Learning-to-Hash, KVCache, LLM Inference, Hardware-Efficient
+**Keywords**: Top-k Attention, Learning-to-Hash, KVCache, LLM Inference, Hardware-Efficient  
+**Web**: [https://en.papernotes.org/ACL2025/others/hata_trainable_and_hardware-efficient_hash-aware_top-k_attention_for_scalable_la/](https://en.papernotes.org/ACL2025/others/hata_trainable_and_hardware-efficient_hash-aware_top-k_attention_for_scalable_la/)  
 
 ## TL;DR
 

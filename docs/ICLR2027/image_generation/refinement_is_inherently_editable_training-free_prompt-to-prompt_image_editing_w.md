@@ -14,13 +14,17 @@ content_hash: cba2565ca1bd606a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refinement Is Inherently Editable: Training-Free Prompt-to-Prompt Image Editing with Generative Refinement Network
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.20633](https://arxiv.org/abs/2609.20633)  
 **Code**: [https://github.com/mura1n/RefineEdit](https://github.com/mura1n/RefineEdit)  
 **Area**: Image Generation  
-**Keywords**: Training-Free Image Editing, Generative Refinement Network, Prompt-to-Prompt Editing, Bit Routing, Mask Stabilization
+**Keywords**: Training-Free Image Editing, Generative Refinement Network, Prompt-to-Prompt Editing, Bit Routing, Mask Stabilization  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/](https://en.papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/)  
 
 ## TL;DR
 This paper introduces RefineEdit, the first training-free prompt-to-prompt image editing framework built on Generative Refinement Networks (GRNs), coupling edit localization with content generation via signed bit-probability differences, adaptive spatial freezing, and finite bit locking to achieve leading background preservation and CLIP alignment across nine PIE-Bench categories.

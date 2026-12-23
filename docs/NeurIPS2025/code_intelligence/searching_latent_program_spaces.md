@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed973f4bd6b97b72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/searching_latent_program_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/searching_latent_program_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Searching Latent Program Spaces
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2411.08706](https://arxiv.org/abs/2411.08706)  
 **Code**: Available (presumed open-source, trained on the re-ARC dataset)  
 **Area**: Program Synthesis / Few-Shot Learning / Test-Time Adaptation
-**Keywords**: Latent Program Network, Program Synthesis, Test-Time Search, ARC-AGI, Variational Inference
+**Keywords**: Latent Program Network, Program Synthesis, Test-Time Search, ARC-AGI, Variational Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/searching_latent_program_spaces/](https://en.papernotes.org/NeurIPS2025/code_intelligence/searching_latent_program_spaces/)  
 
 ## TL;DR
 

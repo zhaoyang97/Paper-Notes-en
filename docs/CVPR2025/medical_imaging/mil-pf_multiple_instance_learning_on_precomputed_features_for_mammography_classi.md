@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8492484d655d6f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/mil-pf_multiple_instance_learning_on_precomputed_features_for_mammography_classi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/mil-pf_multiple_instance_learning_on_precomputed_features_for_mammography_classi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIL-PF: Multiple Instance Learning on Precomputed Features for Mammography Classification
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.09374](https://arxiv.org/abs/2603.09374)  
 **Code**: Available  
 **Area**: Medical Imaging  
-**Keywords**: Multiple Instance Learning, mammography, foundation model, precomputed features, attention pooling
+**Keywords**: Multiple Instance Learning, mammography, foundation model, precomputed features, attention pooling  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/mil-pf_multiple_instance_learning_on_precomputed_features_for_mammography_classi/](https://en.papernotes.org/CVPR2025/medical_imaging/mil-pf_multiple_instance_learning_on_precomputed_features_for_mammography_classi/)  
 
 ## TL;DR
 

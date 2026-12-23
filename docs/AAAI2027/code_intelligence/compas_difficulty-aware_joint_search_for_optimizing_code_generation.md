@@ -12,6 +12,9 @@ tags:
 content_hash: bc589a3fdd43dc63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: bc589a3fdd43dc63
 **Code**: [https://github.com/gjz78910/COMPAS](https://github.com/gjz78910/COMPAS)  
 **Area**: Code Intelligence  
 **Keywords**: code generation, difficulty grouping, joint search, Pareto front, model routing  
+**Web**: [https://en.papernotes.org/AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation/](https://en.papernotes.org/AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation/)  
 
 ## TL;DR
 

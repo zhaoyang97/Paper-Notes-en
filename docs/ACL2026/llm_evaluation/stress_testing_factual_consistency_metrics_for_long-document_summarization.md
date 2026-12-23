@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 11f3b86a5ee82381
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stress Testing Factual Consistency Metrics for Long-Document Summarization
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 11f3b86a5ee82381
 **Code**: https://github.com/zainmujahid/metricEval-longSum  
 **Area**: Text Generation / Evaluation  
 **Keywords**: Factual Consistency, Long-Document Summarization, Robustness Evaluation, Retrieval-based Scoring, Metric Stress Testing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/](https://en.papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/)  
 
 ## TL;DR
 This paper stress-tests six commonly used reference-free factuality metrics in long-document summarization. It discovers that these metrics are significantly influenced by meaning-preserving paraphrasing, retrieval window sizes, and high-information-density claims, indicating that metrics designed for short summaries cannot be reliably transferred to long-document scenarios.

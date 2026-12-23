@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 919a9cd3e1760a70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instructing LLMs to Negotiate using Reinforcement Learning with Verifiable Rewards
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.09855](https://arxiv.org/abs/2604.09855)  
 **OpenReview**: [https://openreview.net/forum?id=DzsyxOSHOZ](https://openreview.net/forum?id=DzsyxOSHOZ)  
 **Area**: Reinforcement Learning  
-**Keywords**: bilateral negotiation, reinforcement learning from verifiable rewards, GRPO, strategic bargaining, LLM agents
+**Keywords**: bilateral negotiation, reinforcement learning from verifiable rewards, GRPO, strategic bargaining, LLM agents  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/)  
 
 ## TL;DR
 This paper introduces a Reinforcement Learning from Verifiable Rewards (RLVR) framework using GRPO for bilateral price negotiation, revealing an emergent four-phase strategic evolution that enables a 30B buyer model to substantially outperform frontier reasoning models over ten times its size.

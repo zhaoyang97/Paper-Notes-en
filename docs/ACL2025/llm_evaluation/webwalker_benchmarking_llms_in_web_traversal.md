@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3930ec7895498ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/webwalker_benchmarking_llms_in_web_traversal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/webwalker_benchmarking_llms_in_web_traversal/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebWalker: Benchmarking LLMs in Web Traversal
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.07572](https://arxiv.org/abs/2501.07572)  
 **Code**: [https://github.com/Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch)  
 **Area**: LLM Evaluation  
-**Keywords**: Web Traversal, Retrieval-Augmented Generation, Multi-Agent Framework, Deep Information Retrieval, Benchmark Evaluation
+**Keywords**: Web Traversal, Retrieval-Augmented Generation, Multi-Agent Framework, Deep Information Retrieval, Benchmark Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/webwalker_benchmarking_llms_in_web_traversal/](https://en.papernotes.org/ACL2025/llm_evaluation/webwalker_benchmarking_llms_in_web_traversal/)  
 
 ## TL;DR
 

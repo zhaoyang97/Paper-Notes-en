@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d91b426ef7b2794f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/scaling_generalist_data-analytic_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/scaling_generalist_data-analytic_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Generalist Data-Analytic Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25084](https://arxiv.org/abs/2509.25084)  
 **Code**: [GitHub](https://github.com/zjunlp/DataMind)  
 **Area**: LLM Reasoning  
-**Keywords**: Data Analysis Agent, Agent Training, Multi-turn Code Execution, Data Synthesis, SFT+RL
+**Keywords**: Data Analysis Agent, Agent Training, Multi-turn Code Execution, Data Synthesis, SFT+RL  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/scaling_generalist_data-analytic_agents/](https://en.papernotes.org/ICLR2026/llm_reasoning/scaling_generalist_data-analytic_agents/)  
 
 ## TL;DR
 

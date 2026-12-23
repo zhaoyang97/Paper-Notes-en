@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 119e640f535b2ab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/llama_see_llama_do_entrainment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/llama_see_llama_do_entrainment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Llama See, Llama Do: A Mechanistic Perspective on Contextual Entrainment and Distraction in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.09338](https://arxiv.org/abs/2505.09338)  
 **Code**: [https://github.com/frankniujc/entrainment](https://github.com/frankniujc/entrainment)  
 **Area**: LLM Interpretability / Mechanistic Analysis  
-**Keywords**: contextual entrainment, attention heads, LLM distraction, mechanistic interpretability, differentiable masking
+**Keywords**: contextual entrainment, attention heads, LLM distraction, mechanistic interpretability, differentiable masking  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/llama_see_llama_do_entrainment/](https://en.papernotes.org/ACL2025/interpretability/llama_see_llama_do_entrainment/)  
 
 ## TL;DR
 

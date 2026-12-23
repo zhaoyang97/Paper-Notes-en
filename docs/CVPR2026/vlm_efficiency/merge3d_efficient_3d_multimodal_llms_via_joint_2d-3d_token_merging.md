@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64df31bf197b583d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/merge3d_efficient_3d_multimodal_llms_via_joint_2d-3d_token_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/merge3d_efficient_3d_multimodal_llms_via_joint_2d-3d_token_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Merge3D: Efficient 3D Multimodal LLMs via Joint 2D-3D Token Merging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Merge3D_Efficient_3D_Multimodal_LLMs_via_Joint_2D-3D_Token_Merging_CVPR_2026_paper.html)  
 **Code**: https://tianbo-pan.github.io/merge3d/ (Project page, includes code/checkpoint)  
 **Area**: Model Compression / Multimodal VLM  
-**Keywords**: 3D Multimodal LLM, Visual Token Merging, Geometry-Aware Compression, Dual Encoder, Inference Acceleration
+**Keywords**: 3D Multimodal LLM, Visual Token Merging, Geometry-Aware Compression, Dual Encoder, Inference Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/merge3d_efficient_3d_multimodal_llms_via_joint_2d-3d_token_merging/](https://en.papernotes.org/CVPR2026/vlm_efficiency/merge3d_efficient_3d_multimodal_llms_via_joint_2d-3d_token_merging/)  
 
 ## TL;DR
 Merge3D introduces a semantic-geometric joint token merger (SemGeo Merger) for 3D video MLLMs with "2D semantic + 3D geometric" dual encoders. It uses 2D attention to select semantically salient main tokens and utilizes joint 2D×3D similarity to merge context tokens into spatial neighborhoods. While reducing visual tokens by up to 70% and achieving ~3× acceleration, it preserves performance in 3D grounding, description, and spatial reasoning.

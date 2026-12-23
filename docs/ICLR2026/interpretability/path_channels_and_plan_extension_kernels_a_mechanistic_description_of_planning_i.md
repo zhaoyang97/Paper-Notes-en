@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01b26d6390fd474c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Path Channels and Plan Extension Kernels: A Mechanistic Description of Planning in a Sokoban RNN
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aAshH4kQ1v](https://openreview.net/forum?id=aAshH4kQ1v)  
 **Code**: To be confirmed  
 **Area**: Mechanistic Interpretability  
-**Keywords**: Mechanistic Interpretability, Planning, Sokoban, ConvLSTM, Bidirectional Search
+**Keywords**: Mechanistic Interpretability, Planning, Sokoban, ConvLSTM, Bidirectional Search  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/](https://en.papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/)  
 
 ## TL;DR
 This paper reverse-engineers a Deep Recurrent Convolutional network (DRC) trained with model-free reinforcement learning to play Sokoban. It discovers that the internal "where to go" planning is directly stored in specific "path channels" of the hidden state. These plans are constructed via "plan extension kernels" that extend path segments forward from boxes and backward from targets. By utilizing negative activations for pruning and backtracking, and a winner-take-all mechanism to select a unique path, the network translates black-box planning behavior into a human-interpretable bidirectional search algorithm.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: aac77a2cabb03452
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAPO: Flawed-Aware Policy Optimization for Efficient and Reliable Reasoning
 
 **Conference**: ICLR2026  
 **arXiv**: [2510.22543](https://arxiv.org/abs/2510.22543)  
 **Code**: [fapo-rl.github.io](https://fapo-rl.github.io)  
 **Area**: Reinforcement Learning  
-**Keywords**: RLVR, flawed positives, reward shaping, generative reward model, process reward, GRPO
+**Keywords**: RLVR, flawed positives, reward shaping, generative reward model, process reward, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning/)  
 
 ## TL;DR
 Addressing the "flawed-positive rollout" problem (correct answer but flawed reasoning) in RLVR training, this paper proposes the FAPO algorithm. It utilizes a GenRM to detect flawed reasoning and implements a "first exploit, then suppress" natural learning trajectory through a parameter-free reward penalty mechanism, simultaneously improving result accuracy, process reliability, and training stability.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2d524dcc4cb9766
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Convergence Rate of LoRA Gradient Descent
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.18248](https://arxiv.org/abs/2512.18248)  
 **Code**: https://github.com/siqiaomu/lora  
 **Area**: Optimization Theory / Efficient Fine-tuning of LLMs / LoRA  
-**Keywords**: LoRA, Convergence Analysis, Non-Lipschitz Smoothness, Burer-Monteiro, Adaptive Learning Rate
+**Keywords**: LoRA, Convergence Analysis, Non-Lipschitz Smoothness, Burer-Monteiro, Adaptive Learning Rate  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/](https://en.papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/)  
 
 ## TL;DR
 This paper proves for the first time that the minimum gradient norm of original LoRA gradient descent converges at a rate of $O(1/\log T)$ without assuming bounded adapter matrices or requiring Lipschitz smoothness of the re-parameterized loss (recovering the classic $O(1/T)$ if parameter norms are bounded). Based on this, adaptive/normalized learning rates strictly corresponding to the theory are designed, with training acceleration and stability improvements validated on logistic regression, ResNet-18, and TinyLlama.

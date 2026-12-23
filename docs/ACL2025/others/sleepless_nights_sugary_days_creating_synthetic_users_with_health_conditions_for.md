@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fd229bedd1de429f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/sleepless_nights_sugary_days_creating_synthetic_users_with_health_conditions_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/sleepless_nights_sugary_days_creating_synthetic_users_with_health_conditions_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sleepless Nights, Sugary Days: Creating Synthetic Users with Health Conditions for Realistic Coaching Agent Interactions
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13135](https://arxiv.org/abs/2502.13135)  
 **Code**: [Yes](https://anonymous.4open.science/r/sleepless_nights)  
 **Area**: Other  
-**Keywords**: Synthetic users, health condition modeling, coaching conversational agents, user simulation, LLM evaluation
+**Keywords**: Synthetic users, health condition modeling, coaching conversational agents, user simulation, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/others/sleepless_nights_sugary_days_creating_synthetic_users_with_health_conditions_for/](https://en.papernotes.org/ACL2025/others/sleepless_nights_sugary_days_creating_synthetic_users_with_health_conditions_for/)  
 
 ## TL;DR
 

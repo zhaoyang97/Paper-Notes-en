@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9f364016c1cb7a9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/scalable_generation_of_spatial_transcriptomics_from_histology_images_via_whole-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/scalable_generation_of_spatial_transcriptomics_from_histology_images_via_whole-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching
 
 **Conference**: ICML2025  
 **arXiv**: [2506.05361](https://arxiv.org/abs/2506.05361)  
 **Code**: [GitHub](https://github.com/Graph-and-Geometric-Learning/STFlow)  
 **Area**: Spatial Transcriptomics / Computational Pathology  
-**Keywords**: Spatial Transcriptomics, Flow Matching, Whole-Slide Modeling, Inter-cellular Interactions, E(2)-Invariance, Generative Models
+**Keywords**: Spatial Transcriptomics, Flow Matching, Whole-Slide Modeling, Inter-cellular Interactions, E(2)-Invariance, Generative Models  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/scalable_generation_of_spatial_transcriptomics_from_histology_images_via_whole-s/](https://en.papernotes.org/ICML2025/computational_biology/scalable_generation_of_spatial_transcriptomics_from_histology_images_via_whole-s/)  
 
 ## TL;DR
 

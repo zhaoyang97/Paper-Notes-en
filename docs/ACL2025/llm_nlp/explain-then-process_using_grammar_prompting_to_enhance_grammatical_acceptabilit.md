@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb638ccbe74e3651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/explain-then-process_using_grammar_prompting_to_enhance_grammatical_acceptabilit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/explain-then-process_using_grammar_prompting_to_enhance_grammatical_acceptabilit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explain-then-Process: Using Grammar Prompting to Enhance Grammatical Acceptability Judgments
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02302](https://arxiv.org/abs/2506.02302)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: grammar prompting, grammatical acceptability, minimal pairs, explain-then-process, multilingual
+**Keywords**: grammar prompting, grammatical acceptability, minimal pairs, explain-then-process, multilingual  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/explain-then-process_using_grammar_prompting_to_enhance_grammatical_acceptabilit/](https://en.papernotes.org/ACL2025/llm_nlp/explain-then-process_using_grammar_prompting_to_enhance_grammatical_acceptabilit/)  
 
 ## TL;DR
 

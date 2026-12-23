@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87e4a320113bed5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning complete and explainable visual representations from itemized text supervision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Learning_complete_and_explainable_visual_representations_from_itemized_text_supervision_CVPR_2026_paper.html)  
 **Code**: https://github.com/MLNeurosurg/ItemizedCLIP  
 **Area**: Multimodal VLM / Explainability  
-**Keywords**: Itemized text supervision, CLIP, cross-attention, medical imaging, explainable representations
+**Keywords**: Itemized text supervision, CLIP, cross-attention, medical imaging, explainable representations  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/](https://en.papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/)  
 
 ## TL;DR
 Addressing supervision scenarios like medical imaging and remote sensing where "one image is paired with multiple non-overlapping independent text descriptions (itemized text)," this paper proposes ItemizedCLIP. It utilizes a masked cross-attention module to generate "text-item-modulated" visual representations, paired with four SigLIP-style objectives to enforce "item independence" and "representation completeness." Zero-shot performance and fine-grained explainability significantly outperform CLIP-family baselines across four real medical/remote sensing domains and one synthetic domain.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1afa226e27fe81d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning with Dual-level Noisy Correspondence for Multi-modal Entity Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mytIKuRsSE](https://openreview.net/forum?id=mytIKuRsSE)  
 **Code**: https://github.com/XLearning-SCU/2026-ICLR-RULE  
 **Area**: Multi-modal Knowledge Graphs / Entity Alignment / Robust Learning with Noisy Correspondence  
-**Keywords**: Multi-modal Entity Alignment, Noisy Correspondence, Uncertainty, Consensus, Test-time Inference
+**Keywords**: Multi-modal Entity Alignment, Noisy Correspondence, Uncertainty, Consensus, Test-time Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/](https://en.papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/)  
 
 ## TL;DR
 Addressing the prevalent "Dual-level Noisy Correspondence" (entity-attribute level + cross-graph level) in multi-modal entity alignment, this paper proposes the RULE framework. It estimates the reliability of each correspondence using "uncertainty + consensus" criteria to suppress noise during attribute fusion and cross-graph alignment. Additionally, it leverages MLLM reasoning during test-time to uncover implicit attribute associations, achieving an average H@1 improvement of over 5 points across five benchmarks compared to the runner-up.

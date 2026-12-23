@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 421bbbd0add8299b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/) for clean math rendering, diagrams, and cross-venue search.
+
 # HARPO: Hierarchical Agentic Reasoning for User-Aligned Conversational Recommendation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10048](https://arxiv.org/abs/2604.10048)  
 **Code**: [https://anonymous.4open.science/r/HARPO-D881](https://anonymous.4open.science/r/HARPO-D881)  
 **Area**: Recommender Systems  
-**Keywords**: Conversational Recommendation, Agentic Reasoning, Preference Optimization, Tree Search, Recommendation Quality
+**Keywords**: Conversational Recommendation, Agentic Reasoning, Preference Optimization, Tree Search, Recommendation Quality  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/](https://en.papernotes.org/ACL2026/recommender/harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/)  
 
 ## TL;DR
 Proposes the HARPO framework, which redefines conversational recommendation as a structured decision-making problem optimized for recommendation quality. Through four components—hierarchical preference learning, value-network-guided tree search reasoning, virtual tool operations, and multi-agent refinement—it significantly outperforms existing methods on the ReDial, INSPIRED, and MUSE benchmarks.

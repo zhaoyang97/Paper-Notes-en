@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2138230c9a65bc51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accurate Legal Reasoning at Scale: Neuro-Symbolic Offloading and Structural Auditability for Robust Legal Adjudication
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.02472](https://arxiv.org/abs/2605.02472)  
 **Code**: None (Industrial deployment system)  
 **Area**: LLM Reasoning / Neuro-Symbolic  
-**Keywords**: Neuro-Symbolic, Legal Reasoning, DACL, amortized intelligence, Auditability
+**Keywords**: Neuro-Symbolic, Legal Reasoning, DACL, amortized intelligence, Auditability  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/](https://en.papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/)  
 
 ## TL;DR
 This paper proposes the Amortized Intelligence paradigm: treating the LLM as a "one-time compiler" to compile legal contracts into a deterministic Directed Acyclic Graph (DAG) intermediate representation called DACL. At runtime, a lightweight agent schedules a symbolic engine for execution, achieving 99.5% accuracy across 400 real-world contract events. Compared to large reasoning models like GPT-5.2/Claude/Gemini, accuracy on complex contracts jumps from 22-46% to 98%, while token consumption is reduced by 9.9x.

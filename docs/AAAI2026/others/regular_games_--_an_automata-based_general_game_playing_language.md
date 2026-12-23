@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d5bbb6afef943885
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/regular_games_--_an_automata-based_general_game_playing_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/regular_games_--_an_automata-based_general_game_playing_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regular Games – an Automata-Based General Game Playing Language
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10593](https://arxiv.org/abs/2511.10593)  
 **Code**: [GitHub (RG)](https://github.com/radekmie/rg) / [GitHub (Compiler)](https://github.com/WoojtekP/RGcompiler)  
 **Area**: General Game Playing / Formal Languages / Artificial Intelligence
-**Keywords**: General Game Playing, Game Description Language, Finite Automata, Forward Model, Procedural Content Generation
+**Keywords**: General Game Playing, Game Description Language, Finite Automata, Forward Model, Procedural Content Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/regular_games_--_an_automata-based_general_game_playing_language/](https://en.papernotes.org/AAAI2026/others/regular_games_--_an_automata-based_general_game_playing_language/)  
 
 ## TL;DR
 

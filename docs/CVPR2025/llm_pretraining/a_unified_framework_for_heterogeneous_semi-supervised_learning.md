@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc308958be492447
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/a_unified_framework_for_heterogeneous_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/a_unified_framework_for_heterogeneous_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Heterogeneous Semi-supervised Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00286](https://arxiv.org/abs/2503.00286)  
 **Code**: None  
 **Area**: Semi-supervised Learning / Domain Adaptation  
-**Keywords**: Heterogeneous Semi-supervised Learning, Cross-Domain Pseudo-Labeling, Prototype Alignment, Progressive Mixup, 2C-Class Classification
+**Keywords**: Heterogeneous Semi-supervised Learning, Cross-Domain Pseudo-Labeling, Prototype Alignment, Progressive Mixup, 2C-Class Classification  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/a_unified_framework_for_heterogeneous_semi-supervised_learning/](https://en.papernotes.org/CVPR2025/llm_pretraining/a_unified_framework_for_heterogeneous_semi-supervised_learning/)  
 
 ## TL;DR
 

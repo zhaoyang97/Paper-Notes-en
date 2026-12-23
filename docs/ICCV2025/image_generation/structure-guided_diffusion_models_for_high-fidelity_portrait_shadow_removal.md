@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d64cd17cd045e04d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/structure-guided_diffusion_models_for_high-fidelity_portrait_shadow_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/structure-guided_diffusion_models_for_high-fidelity_portrait_shadow_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Guided Diffusion Models for High-Fidelity Portrait Shadow Removal
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04692](https://arxiv.org/abs/2507.04692)  
 **Code**: [https://github.com/wanchang-yu/Structure-Guided-Diffusion-for-Portrait-Shadow-Removal](https://github.com/wanchang-yu/Structure-Guided-Diffusion-for-Portrait-Shadow-Removal)  
 **Area**: Image Generation
-**Keywords**: Portrait Shadow Removal, Diffusion Inpainting, Structure Map Guidance, Detail Recovery, Relighting Data Synthesis
+**Keywords**: Portrait Shadow Removal, Diffusion Inpainting, Structure Map Guidance, Detail Recovery, Relighting Data Synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/structure-guided_diffusion_models_for_high-fidelity_portrait_shadow_removal/](https://en.papernotes.org/ICCV2025/image_generation/structure-guided_diffusion_models_for_high-fidelity_portrait_shadow_removal/)  
 
 ## TL;DR
 

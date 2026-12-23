@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92fc524eaae66e76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Structural Origin of Attention Sink: Variance Discrepancy, Super Neurons, and Dimension Disparity
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.06611](https://arxiv.org/abs/2605.06611)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: attention sink, variance discrepancy, super neurons, dimension collapse, head-wise RMSNorm
+**Keywords**: attention sink, variance discrepancy, super neurons, dimension collapse, head-wise RMSNorm  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/](https://en.papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/)  
 
 ## TL;DR
 This paper reveals the structural root of "attention sinking to the first token" in LLMs: the lack of value aggregation for the first token under causal masking leads to variance discrepancy, which is selectively amplified by super neurons in the FFN to form extreme dimensional disparity, eventually locking QK projections to force attention sinks. Based on this, head-wise RMSNorm is proposed to suppress sinks from the root during the pre-training stage.

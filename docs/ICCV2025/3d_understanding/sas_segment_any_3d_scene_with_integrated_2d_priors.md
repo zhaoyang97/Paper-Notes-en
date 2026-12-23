@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d729776d0d670c43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAS: Segment Any 3D Scene with Integrated 2D Priors
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08512](https://arxiv.org/abs/2503.08512)  
 **Code**: [Project Page](https://peoplelu.github.io/SAS.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary 3D segmentation, multi-model fusion, knowledge distillation, diffusion models, model capability construction
+**Keywords**: Open-vocabulary 3D segmentation, multi-model fusion, knowledge distillation, diffusion models, model capability construction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/](https://en.papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/)  
 
 ## TL;DR
 

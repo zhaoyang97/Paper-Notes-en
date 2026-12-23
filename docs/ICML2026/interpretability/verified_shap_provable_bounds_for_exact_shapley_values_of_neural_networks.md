@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cb1361ecf05837bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verified SHAP: Provable Bounds for Precise Shapley Values in Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24084](https://arxiv.org/abs/2605.24084)  
 **Code**: https://github.com/sen-uni-kn/verishap  
 **Area**: Interpretability / Neural Network Verification  
-**Keywords**: SHAP, Interpretability, Neural Network Verification, Branch-and-Bound, Provable Bounds
+**Keywords**: SHAP, Interpretability, Neural Network Verification, Branch-and-Bound, Provable Bounds  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/](https://en.papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/)  
 
 ## TL;DR
 VERISHAP provides the first provable bounds for SHAP value computation in neural networks by combining branch-and-bound with neural network verification techniques—scaling to feature search spaces orders of magnitude larger than existing exact methods.

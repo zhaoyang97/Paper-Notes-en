@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c63b58411dc6333
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/openhoi_open-world_hand-object_interaction_synthesis_with_multimodal_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/openhoi_open-world_hand-object_interaction_synthesis_with_multimodal_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenHOI: Open-World Hand-Object Interaction Synthesis with Multimodal Large Language Models
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2505.18947](https://arxiv.org/abs/2505.18947)  
 **Code**: Available  
 **Area**: Multimodal VLM / Hand-Object Interaction
-**Keywords**: hand-object interaction, open-world, MLLM, contact reasoning, grasp synthesis
+**Keywords**: hand-object interaction, open-world, MLLM, contact reasoning, grasp synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/openhoi_open-world_hand-object_interaction_synthesis_with_multimodal_large_langu/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/openhoi_open-world_hand-object_interaction_synthesis_with_multimodal_large_langu/)  
 
 ## TL;DR
 

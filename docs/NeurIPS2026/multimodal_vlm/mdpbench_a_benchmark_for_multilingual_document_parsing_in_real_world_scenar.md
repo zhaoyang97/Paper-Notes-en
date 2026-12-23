@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: aaaafb644a7b4c44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: aaaafb644a7b4c44
 **Code**: [https://github.com/Yuliang-Liu/MultimodalOCR](https://github.com/Yuliang-Liu/MultimodalOCR)  
 **Area**: Multimodal VLM  
 **Keywords**: Multilingual Document Parsing, Photographed Documents, Document Benchmark, Multimodal Large Language Models, Robustness Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/)  
 
 ## TL;DR
 

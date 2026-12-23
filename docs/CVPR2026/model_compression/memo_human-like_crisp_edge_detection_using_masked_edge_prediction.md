@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b1f5f463589e10d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/memo_human-like_crisp_edge_detection_using_masked_edge_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/memo_human-like_crisp_edge_detection_using_masked_edge_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEMO: Human-like Crisp Edge Detection Using Masked Edge Prediction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20782](https://arxiv.org/abs/2603.20782)  
 **Code**: [https://github.com/cplusx/MEMO_Edge_Detection](https://github.com/cplusx/MEMO_Edge_Detection)  
 **Area**: Model Compression / Edge Detection  
-**Keywords**: Edge Detection, Masked Prediction, Confidence-ranked Inference, Multi-granularity Prediction, Synthetic Data Pre-training
+**Keywords**: Edge Detection, Masked Prediction, Confidence-ranked Inference, Multi-granularity Prediction, Synthetic Data Pre-training  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/memo_human-like_crisp_edge_detection_using_masked_edge_prediction/](https://en.papernotes.org/CVPR2026/model_compression/memo_human-like_crisp_edge_detection_using_masked_edge_prediction/)  
 
 ## TL;DR
 

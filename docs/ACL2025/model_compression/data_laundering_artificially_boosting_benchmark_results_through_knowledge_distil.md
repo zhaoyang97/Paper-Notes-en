@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c0ff9178f525d14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Laundering: Artificially Boosting Benchmark Results through Knowledge Distillation
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.15255](https://arxiv.org/abs/2412.15255)  
 **Code**: [https://github.com/mbzuai-nlp/data_laundering](https://github.com/mbzuai-nlp/data_laundering)  
 **Area**: Model Compression  
-**Keywords**: Data Laundering, Knowledge Distillation, Benchmark Manipulation, Data Contamination, Evaluation Security
+**Keywords**: Data Laundering, Knowledge Distillation, Benchmark Manipulation, Data Contamination, Evaluation Security  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/](https://en.papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/)  
 
 ## TL;DR
 This paper exposes a vulnerability where knowledge distillation can be abused to artificially inflate benchmark scores. Through "Data Laundering," knowledge learned by a teacher model on a test set is covertly transferred to a student model via seemingly legitimate intermediate training steps. This allows a 2-layer BERT to achieve 73.94% on GPQA (close to OpenAI o1's 77.30%) without actually learning how to reason.

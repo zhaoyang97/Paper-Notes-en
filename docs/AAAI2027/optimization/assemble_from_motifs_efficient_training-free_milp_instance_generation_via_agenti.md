@@ -11,6 +11,10 @@ tags:
   - Agentic refinement
 content_hash: a991b23a89dc46b4
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement
 
 **Conference**: AAAI 2027 (acceptance as stated by the authors)  
@@ -18,6 +22,7 @@ content_hash: a991b23a89dc46b4
 **Code**: [https://github.com/thuiar/MIGAR](https://github.com/thuiar/MIGAR)  
 **Area**: Optimization  
 **Keywords**: mixed-integer linear programming, targeted instance generation, typed generators, agentic refinement  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti/](https://en.papernotes.org/AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti/)  
 
 ## TL;DR
 

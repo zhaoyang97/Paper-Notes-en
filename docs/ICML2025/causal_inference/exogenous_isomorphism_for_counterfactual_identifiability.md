@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f20ef0e839797346
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exogenous Isomorphism for Counterfactual Identifiability
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2505.02212](https://arxiv.org/abs/2505.02212)  
 **Code**: [cyisk/tmscm](https://github.com/cyisk/tmscm)  
 **Area**: Causal Inference  
-**Keywords**: Counterfactual Identifiability, Pearl's Causal Hierarchy, Exogenous Isomorphism, Structural Causal Model, Triangular Monotonic SCM
+**Keywords**: Counterfactual Identifiability, Pearl's Causal Hierarchy, Exogenous Isomorphism, Structural Causal Model, Triangular Monotonic SCM  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/](https://en.papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/)  
 
 ## TL;DR
 

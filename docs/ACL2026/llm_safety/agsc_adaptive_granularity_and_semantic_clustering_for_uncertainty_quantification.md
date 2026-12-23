@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d66c92f6f7c358a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/agsc_adaptive_granularity_and_semantic_clustering_for_uncertainty_quantification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/agsc_adaptive_granularity_and_semantic_clustering_for_uncertainty_quantification/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGSC: Adaptive Granularity and Semantic Clustering for Uncertainty Quantification in Long-text Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06812](https://arxiv.org/abs/2604.06812)  
 **Code**: None  
 **Area**: LLM Safety  
-**Keywords**: Uncertainty Quantification, Long-text Generation, Adaptive Granularity, Semantic Clustering, GMM
+**Keywords**: Uncertainty Quantification, Long-text Generation, Adaptive Granularity, Semantic Clustering, GMM  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/agsc_adaptive_granularity_and_semantic_clustering_for_uncertainty_quantification/](https://en.papernotes.org/ACL2026/llm_safety/agsc_adaptive_granularity_and_semantic_clustering_for_uncertainty_quantification/)  
 
 ## TL;DR
 

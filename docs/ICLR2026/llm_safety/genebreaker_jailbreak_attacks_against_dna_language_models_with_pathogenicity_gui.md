@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 669b283a2714408a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/genebreaker_jailbreak_attacks_against_dna_language_models_with_pathogenicity_gui/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/genebreaker_jailbreak_attacks_against_dna_language_models_with_pathogenicity_gui/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeneBreaker: Jailbreak Attacks Against DNA Language Models with Pathogenicity Guidance
+
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/genebreaker_jailbreak_attacks_against_dna_language_models_with_pathogenicity_gui/](https://en.papernotes.org/ICLR2026/llm_safety/genebreaker_jailbreak_attacks_against_dna_language_models_with_pathogenicity_gui/)  
 
 Conference: ICLR 2026  
 arXiv: None  

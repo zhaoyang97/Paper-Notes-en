@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd0b5792076c7be3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/mmlu-cf_a_contamination-free_multi-task_language_understanding_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/mmlu-cf_a_contamination-free_multi-task_language_understanding_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMLU-CF: A Contamination-free Multi-task Language Understanding Benchmark
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.15194](https://arxiv.org/abs/2412.15194)  
 **Code**: None (Test set is closed-source, validation set is open-source)  
 **Area**: LLM Evaluation  
-**Keywords**: Data Contamination, Benchmark Evaluation, MMLU, Multi-task Language Understanding, Decontamination
+**Keywords**: Data Contamination, Benchmark Evaluation, MMLU, Multi-task Language Understanding, Decontamination  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/mmlu-cf_a_contamination-free_multi-task_language_understanding_benchmark/](https://en.papernotes.org/ACL2025/llm_evaluation/mmlu-cf_a_contamination-free_multi-task_language_understanding_benchmark/)  
 
 ## TL;DR
 

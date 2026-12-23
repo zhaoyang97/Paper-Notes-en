@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc4785406c774a01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/) for clean math rendering, diagrams, and cross-venue search.
+
 # EffectErase: Joint Video Object Removal and Insertion for High-Quality Effect Erasing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19224](https://arxiv.org/abs/2603.19224)  
 **Code**: [Project Page](https://henghuiding.com/EffectErase/)  
 **Area**: Image Generation  
-**Keywords**: Video Object Removal, Visual Side Effects, Diffusion Models, Dual Learning, Dataset
+**Keywords**: Video Object Removal, Visual Side Effects, Diffusion Models, Dual Learning, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/](https://en.papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/)  
 
 ## TL;DR
 

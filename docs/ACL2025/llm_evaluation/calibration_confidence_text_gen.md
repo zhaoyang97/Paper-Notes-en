@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 80a64bf5a5175f29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving the Calibration of Confidence Scores in Text Generation Using the Output Distribution's Characteristics
 
 **Conference**: ACL 2025 (Short)  
@@ -22,6 +25,7 @@ content_hash: 80a64bf5a5175f29
 **Code**: [https://github.com/ljyflores/calibrated-confidence-for-nlg](https://github.com/ljyflores/calibrated-confidence-for-nlg)  
 **Area**: LLM Evaluation  
 **Keywords**: Confidence calibration, text generation, probability distribution, tail thinness, generation uncertainty  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/](https://en.papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/)  
 
 ## TL;DR
 To address the failure of traditional confidence metrics caused by multiple valid outputs in text generation, this work proposes two task-agnostic confidence measures: "Ratio" (probability ratio of head vs. middle) and "Tail Thinness" (the thickness of the distribution tail). Relying solely on the model's output probabilities, these measures improve the confidence calibration of BART/Flan-T5 on summarization, translation, and question-answering tasks.

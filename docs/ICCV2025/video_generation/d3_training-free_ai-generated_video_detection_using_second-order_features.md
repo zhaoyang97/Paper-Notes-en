@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 54b100fa2111078e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # D3: Training-Free AI-Generated Video Detection Using Second-Order Features
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00701](https://arxiv.org/abs/2508.00701)  
 **Code**: [https://github.com/Zig-HS/D3](https://github.com/Zig-HS/D3)  
 **Area**: Video Generation
-**Keywords**: AI-generated video detection, training-free, second-order features, temporal artifacts, Newtonian mechanics, optical flow
+**Keywords**: AI-generated video detection, training-free, second-order features, temporal artifacts, Newtonian mechanics, optical flow  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/](https://en.papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/)  
 
 ## TL;DR
 

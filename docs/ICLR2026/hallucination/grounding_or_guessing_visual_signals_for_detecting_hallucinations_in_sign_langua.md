@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: c8d150157dc94d9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: c8d150157dc94d9c
 **Code**: To be confirmed  
 **Area**: Multimodal Hallucination Detection / Sign Language Translation  
 **Keywords**: Sign Language Translation, Hallucination Detection, Visual Grounding, Counterfactual Perturbation, Reliability Score  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/](https://en.papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/)  
 
 ## TL;DR
 This paper investigates the problem of hallucination in Sign Language Translation (SLT) for the first time, proposing a token-level "reliability" score. By using feature sensitivity and counterfactual perturbations, it quantifies whether the decoder is "grounding on the video" or "guessing based on language priors," thereby predicting hallucination risk without reference translations and revealing why gloss-free models are more prone to hallucinations.

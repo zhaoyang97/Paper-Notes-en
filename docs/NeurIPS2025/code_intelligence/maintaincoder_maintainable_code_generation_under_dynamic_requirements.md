@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ccabeb16604355af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaintainCoder: Maintainable Code Generation Under Dynamic Requirements
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.24260](https://arxiv.org/abs/2503.24260)  
 **Code**: [https://github.com/IAAR-Shanghai/MaintainCoder](https://github.com/IAAR-Shanghai/MaintainCoder)  
 **Area**: LLM Agent / Code Generation / Software Engineering
-**Keywords**: maintainable code, design patterns, waterfall model, multi-agent, dynamic requirements, MaintainBench
+**Keywords**: maintainable code, design patterns, waterfall model, multi-agent, dynamic requirements, MaintainBench  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/](https://en.papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/)  
 
 ## TL;DR
 This work is the first to systematically define and address the **maintainability** problem in LLM-based code generation, contributing both a benchmark and a method. MaintainBench evaluates code maintainability under requirement evolution using 4 change patterns and dynamic metrics; MaintainCoder integrates the Waterfall model, design patterns, and 6 specialized agents, achieving 60%+ improvement on dynamic maintainability metrics while also improving initial code correctness.

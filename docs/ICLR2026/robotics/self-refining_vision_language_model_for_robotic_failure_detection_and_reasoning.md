@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: abfba543f17915a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/self-refining_vision_language_model_for_robotic_failure_detection_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/self-refining_vision_language_model_for_robotic_failure_detection_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Refining Vision Language Model for Robotic Failure Detection and Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: abfba543f17915a5
 **Paper**: [OpenReview](https://openreview.net/forum?id=jr9hGWQioP)  
 **Code**: Not provided in cache  
 **Area**: Robotics / VLM Reasoning  
-**Keywords**: Robotic Failure Detection, Vision-Language Model, Self-refinement, Heterogeneous Supervision, Open-ended Failure Explanation
+**Keywords**: Robotic Failure Detection, Vision-Language Model, Self-refinement, Heterogeneous Supervision, Open-ended Failure Explanation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/self-refining_vision_language_model_for_robotic_failure_detection_and_reasoning/](https://en.papernotes.org/ICLR2026/robotics/self-refining_vision_language_model_for_robotic_failure_detection_and_reasoning/)  
 
 ## TL;DR
 ARMOR decomposes robotic failure understanding into two collaborative tasks: binary detection and natural language explanation. By utilizing multi-round self-refinement, a hybrid of sparse/dense label training, and entropy-based trajectory selection, it simultaneously improves failure detection accuracy and explanation quality on both simulated and real-world warehouse robotic data.

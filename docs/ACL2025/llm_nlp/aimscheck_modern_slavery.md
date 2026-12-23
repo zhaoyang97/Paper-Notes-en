@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 72f6d246663d0f9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/aimscheck_modern_slavery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/aimscheck_modern_slavery/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIMSCheck: Leveraging LLMs for AI-Assisted Review of Modern Slavery Statements Across Jurisdictions
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01671](https://arxiv.org/abs/2506.01671)  
 **Area**: LLM/NLP, Legal Compliance  
-**Keywords**: Compliance Detection, Modern Slavery, Cross-Jurisdictional Generalization, Multi-Label Sentence Classification, SHAP Explainability, Evidence Tracking
+**Keywords**: Compliance Detection, Modern Slavery, Cross-Jurisdictional Generalization, Multi-Label Sentence Classification, SHAP Explainability, Evidence Tracking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/aimscheck_modern_slavery/](https://en.papernotes.org/ACL2025/llm_nlp/aimscheck_modern_slavery/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04adf879e2490d74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/forest_before_trees_latent_superposition_for_efficient_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/forest_before_trees_latent_superposition_for_efficient_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forest Before Trees: Latent Superposition for Efficient Visual Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.06803](https://arxiv.org/abs/2601.06803)  
 **Code**: [GitHub](https://github.com/Laser-VLM/Laser)  
 **Area**: Interpretability  
-**Keywords**: Latent reasoning, dynamic window alignment, semantic superposition, visual reasoning, token efficiency
+**Keywords**: Latent reasoning, dynamic window alignment, semantic superposition, visual reasoning, token efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/forest_before_trees_latent_superposition_for_efficient_visual_reasoning/](https://en.papernotes.org/ACL2026/vlm_reasoning/forest_before_trees_latent_superposition_for_efficient_visual_reasoning/)  
 
 ## TL;DR
 

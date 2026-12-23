@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5df38ff6bc5b622b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Tail Risks in Language Model Output Distributions
 
 **Conference**: ICML2026  
 **arXiv**: [2604.22167](https://arxiv.org/abs/2604.22167)  
 **Code**: Open-sourced (annotated as "Code available here" in the paper)  
 **Area**: LLM Safety Evaluation / Rare Event Estimation  
-**Keywords**: Tail Risk, Importance Sampling, Activation Steering, Deployment Risk, Extreme Value Theory
+**Keywords**: Tail Risk, Importance Sampling, Activation Steering, Deployment Risk, Extreme Value Theory  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/](https://en.papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/)  
 
 ## TL;DR
 Constructs an "unsafe proxy model" via activation steering combined with importance sampling to accurately estimate rare events like "the probability of a safe model outputting harmful content" (at the $10^{-4}$ level). This achieves accurate estimation with 10–20$\times$ fewer samples than brute-force sampling and enables worst-case deployment risk prediction.

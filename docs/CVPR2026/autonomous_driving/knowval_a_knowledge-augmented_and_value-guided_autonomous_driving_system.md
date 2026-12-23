@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d56d7bffe53276ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/knowval_a_knowledge-augmented_and_value-guided_autonomous_driving_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/knowval_a_knowledge-augmented_and_value-guided_autonomous_driving_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # KnowVal: A Knowledge-Augmented and Value-Guided Autonomous Driving System
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.20299](https://arxiv.org/abs/2512.20299)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / Knowledge-Augmented Planning  
-**Keywords**: end-to-end driving, knowledge graph, value model, world model, open-world perception, VLM, retrieval-augmented planning
+**Keywords**: end-to-end driving, knowledge graph, value model, world model, open-world perception, VLM, retrieval-augmented planning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/knowval_a_knowledge-augmented_and_value-guided_autonomous_driving_system/](https://en.papernotes.org/CVPR2026/autonomous_driving/knowval_a_knowledge-augmented_and_value-guided_autonomous_driving_system/)  
 
 ## TL;DR
 

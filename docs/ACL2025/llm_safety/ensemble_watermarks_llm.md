@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e66a8258537aa9ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/ensemble_watermarks_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/ensemble_watermarks_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ensemble Watermarks for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.19563](https://arxiv.org/abs/2411.19563)  
 **Code**: [GitHub](https://github.com/CommodoreEU/ensemble-watermark)  
 **Area**: AI Safety  
-**Keywords**: watermarking, LLM, stylometry, paraphrasing attack, acrostic
+**Keywords**: watermarking, LLM, stylometry, paraphrasing attack, acrostic  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/ensemble_watermarks_llm/](https://en.papernotes.org/ACL2025/llm_safety/ensemble_watermarks_llm/)  
 
 ## TL;DR
 Proposes an ensemble watermarking method that combines stylometric features (acrostics + sensorimotor norms) with existing red-green watermarks, achieving a 95% detection rate for the three-feature ensemble after paraphrasing attacks, compared to only 49% for the red-green watermark alone.

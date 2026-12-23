@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8403cb656d4e848
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/behavior_learning_bl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/behavior_learning_bl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Behavior Learning (BL)
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bbAN9PPcI1](https://openreview.net/forum?id=bbAN9PPcI1)  
 **Code**: https://github.com/MoonYLiang/Behavior-Learning (`pip install blnetwork`)  
 **Area**: Interpretable Machine Learning  
-**Keywords**: Intrinsic Interpretability, Identifiability, Utility Maximization, Inverse Optimization, Energy-based Models
+**Keywords**: Intrinsic Interpretability, Identifiability, Utility Maximization, Inverse Optimization, Energy-based Models  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/behavior_learning_bl/](https://en.papernotes.org/ICLR2026/interpretability/behavior_learning_bl/)  
 
 ## TL;DR
 Inspired by behavioral science, this paper directly incorporates the assumption that "observations are solutions to an optimization problem" as a learnable module. Each module is a Utility Maximization Problem (UMP) expressible in symbolic form. These are hierarchically stacked into a composite utility function that induces a Gibbs distribution for prediction/generation, simultaneously achieving strong predictive power, intrinsic interpretability, and (in the IBL variant) parameter identifiability.

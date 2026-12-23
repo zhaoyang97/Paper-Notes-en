@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c005ce912eb07f51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/vesmamba_3d_pulmonary_vessel_segmentation_from_ct_images_via_mamba_with_structur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/vesmamba_3d_pulmonary_vessel_segmentation_from_ct_images_via_mamba_with_structur/) for clean math rendering, diagrams, and cross-venue search.
+
 # VesMamba: 3D Pulmonary Vessel Segmentation from CT images via Mamba with Structural Perception and Scale-aware Filtering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_VesMamba_3D_Pulmonary_Vessel_Segmentation_from_CT_images_via_Mamba_CVPR_2026_paper.html)  
 **Code**: https://github.com/Lzpbright/VesMamba  
 **Area**: Medical Image  
-**Keywords**: 3D pulmonary vessel segmentation, Mamba, State Space Models, Multi-scale filtering, Deep supervision
+**Keywords**: 3D pulmonary vessel segmentation, Mamba, State Space Models, Multi-scale filtering, Deep supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/vesmamba_3d_pulmonary_vessel_segmentation_from_ct_images_via_mamba_with_structur/](https://en.papernotes.org/CVPR2026/medical_imaging/vesmamba_3d_pulmonary_vessel_segmentation_from_ct_images_via_mamba_with_structur/)  
 
 ## TL;DR
 VesMamba adapts Mamba into a segmentation backbone capable of perceiving 3D vascular spatial anisotropy. By utilizing dynamic directional convolutions to compensate for Mamba's lack of spatial awareness, bidirectional scale filtering to suppress noise across encoder layers, and high-level mask constraints for low-level decoders, it outperforms various CNN/Transformer/Mamba SOTAs on Parse22 and an in-house Lung79 dataset with approximately 1/4 of the computational cost.

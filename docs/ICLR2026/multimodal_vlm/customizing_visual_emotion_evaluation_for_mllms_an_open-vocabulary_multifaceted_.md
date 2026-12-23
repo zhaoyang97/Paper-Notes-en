@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11215fe28b41b192
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/customizing_visual_emotion_evaluation_for_mllms_an_open-vocabulary_multifaceted_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/customizing_visual_emotion_evaluation_for_mllms_an_open-vocabulary_multifaceted_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Customizing Visual Emotion Evaluation for MLLMs: An Open-vocabulary, Multifaceted, and Scalable Approach
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21950](https://arxiv.org/abs/2509.21950)  
 **Code**: [GitHub](https://github.com/wdqqdw/MVEI)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Emotion, MLLM Evaluation, Open-vocabulary, ESJ, MVEI Benchmark
+**Keywords**: Visual Emotion, MLLM Evaluation, Open-vocabulary, ESJ, MVEI Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/customizing_visual_emotion_evaluation_for_mllms_an_open-vocabulary_multifaceted_/](https://en.papernotes.org/ICLR2026/multimodal_vlm/customizing_visual_emotion_evaluation_for_mllms_an_open-vocabulary_multifaceted_/)  
 
 ## TL;DR
 

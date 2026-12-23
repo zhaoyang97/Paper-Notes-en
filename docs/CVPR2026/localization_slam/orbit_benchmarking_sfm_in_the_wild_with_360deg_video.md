@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff6035e9d763791c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORBIT: Benchmarking SfM in the Wild with 360° Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sabour_ORBIT_Benchmarking_SfM_in_the_Wild_with_360deg_Video_CVPR_2026_paper.html)  
 **Code**: None (Google Research / DeepMind)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: SfM benchmark, camera pose estimation, 360° panoramic video, real-world dynamics, failure mode diagnosis
+**Keywords**: SfM benchmark, camera pose estimation, 360° panoramic video, real-world dynamics, failure mode diagnosis  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/](https://en.papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/)  
 
 ## TL;DR
 ORBIT utilizes online 360° panoramic videos as "reliable sources of ground truth." Because panoramic cameras observe all directions, have known intrinsics, and "hide" no stable features, a custom rig-based SfM can yield credible trajectories. These panoramas are then cropped and reprojected into perspective videos that specifically target "difficult viewpoints," forming a benchmark of 100 real-world challenging cases. Results show that SOTA methods like COLMAP, MegaSaM, and VGGT fail significantly, revealing that SfM remains far from solved.

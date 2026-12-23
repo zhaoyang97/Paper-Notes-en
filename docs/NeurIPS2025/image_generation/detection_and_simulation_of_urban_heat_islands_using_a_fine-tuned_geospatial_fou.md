@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e2693bc945d0fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detection and Simulation of Urban Heat Islands Using a Fine-Tuned Geospatial Foundation Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18773](https://arxiv.org/abs/2510.18773)  
 **Code**: Based on the Granite-Geospatial-LST model (available on HuggingFace)  
 **Area**: Geospatial / Climate Science
-**Keywords**: Urban Heat Island, Geospatial Foundation Model, LST Prediction, Climate Extrapolation, Inpainting Simulation
+**Keywords**: Urban Heat Island, Geospatial Foundation Model, LST Prediction, Climate Extrapolation, Inpainting Simulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/](https://en.papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/)  
 
 ## TL;DR
 

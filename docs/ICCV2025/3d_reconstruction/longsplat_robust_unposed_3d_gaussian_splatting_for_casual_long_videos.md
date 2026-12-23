@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: cb02ba7990c13ab0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/longsplat_robust_unposed_3d_gaussian_splatting_for_casual_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/longsplat_robust_unposed_3d_gaussian_splatting_for_casual_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongSplat: Robust Unposed 3D Gaussian Splatting for Casual Long Videos
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: cb02ba7990c13ab0
 - **Code**: [Project Page](https://linjohnss.github.io/longsplat/)
 - **Area**: 3D Vision
 - **Keywords**: 3D Gaussian Splatting, unposed long video reconstruction, octree anchor, incremental joint optimization, pose estimation
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/longsplat_robust_unposed_3d_gaussian_splatting_for_casual_long_videos/](https://en.papernotes.org/ICCV2025/3d_reconstruction/longsplat_robust_unposed_3d_gaussian_splatting_for_casual_long_videos/)
 
 ## TL;DR
 LongSplat targets casually captured long videos without known camera poses. It proposes an incremental joint optimization framework that simultaneously optimizes camera poses and 3DGS, introduces a robust pose estimation module based on MASt3R priors, and designs an adaptive octree anchor formation mechanism, collectively addressing pose drift, inaccurate geometry initialization, and memory constraints.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93c8c28c3e445a8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/hg-i2p_bridging_modalities_for_generalizable_image-to-point-cloud_registration_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/hg-i2p_bridging_modalities_for_generalizable_image-to-point-cloud_registration_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hg-I2P: Bridging Modalities for Generalizable Image-to-Point-Cloud Registration via Heterogeneous Graphs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27969](https://arxiv.org/abs/2603.27969)  
 **Code**: [https://github.com/anpei96/hg-i2p-demo](https://github.com/anpei96/hg-i2p-demo)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Image-to-Point-Cloud Registration, Heterogeneous Graphs, Cross-modal Feature Adaptation, Correspondence Pruning, Cross-domain Generalization
+**Keywords**: Image-to-Point-Cloud Registration, Heterogeneous Graphs, Cross-modal Feature Adaptation, Correspondence Pruning, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/hg-i2p_bridging_modalities_for_generalizable_image-to-point-cloud_registration_v/](https://en.papernotes.org/CVPR2026/localization_slam/hg-i2p_bridging_modalities_for_generalizable_image-to-point-cloud_registration_v/)  
 
 ## TL;DR
 

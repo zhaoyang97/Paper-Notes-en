@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8019c537545e679a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/full-batch_gradient_descent_outperforms_one-pass_sgd_sample_complexity_separatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/full-batch_gradient_descent_outperforms_one-pass_sgd_sample_complexity_separatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Full-Batch Gradient Descent Outperforms One-Pass SGD: Sample Complexity Separation in Single-Index Learning
 
 **Conference**: ICML2026  
 **arXiv**: [2602.02431](https://arxiv.org/abs/2602.02431)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Optimization  
-**Keywords**: Single-Index Models, Sample Complexity, Full-Batch Gradient Descent, Phase Retrieval, BBP Phase Transition
+**Keywords**: Single-Index Models, Sample Complexity, Full-Batch Gradient Descent, Phase Retrieval, BBP Phase Transition  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/full-batch_gradient_descent_outperforms_one-pass_sgd_sample_complexity_separatio/](https://en.papernotes.org/ICML2026/optimization/full-batch_gradient_descent_outperforms_one-pass_sgd_sample_complexity_separatio/)  
 
 ## TL;DR
 This paper provides a rigorous proof in Gaussian single-index models with quadratic activation: while full-batch gradient descent (GD) "reusing all data" under naive quadratic activation is no more sample-efficient than one-pass SGD (both requiring $n\gtrsim d\log d$), simply **truncating** the activation allows full-batch GD to achieve weak or even strong recovery with $n\gtrsim d$ (linear sample size). This establishes a $\log d$ sample complexity separation from one-pass SGD, which still requires $d\log d$.

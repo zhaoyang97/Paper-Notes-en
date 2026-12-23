@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d76343d0e5d97ba4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/agentic_persona_control_and_task_state_tracking_for_realistic_user_simulation_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/agentic_persona_control_and_task_state_tracking_for_realistic_user_simulation_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Persona Control and Task State Tracking for Realistic User Simulation
 
 **Conference**: NeurIPS 2025 (Workshop on SEA)
 **arXiv**: [2601.15290](https://arxiv.org/abs/2601.15290)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Multi-agent framework, user simulation, persona control, state tracking, restaurant ordering
+**Keywords**: Multi-agent framework, user simulation, persona control, state tracking, restaurant ordering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/agentic_persona_control_and_task_state_tracking_for_realistic_user_simulation_in/](https://en.papernotes.org/NeurIPS2025/llm_nlp/agentic_persona_control_and_task_state_tracking_for_realistic_user_simulation_in/)  
 
 ## TL;DR
 A three-agent collaborative framework for realistic user simulation is proposed, comprising a User Agent (coordination), a State Tracking Agent (structured task state), and a Message Attributes Generation Agent (behavior attribute control conditioned on persona and state). On a restaurant ordering scenario, the framework achieves a 102.6% improvement in composite realism score (CRRS), +19.9% in persona adherence, and +284.5% in behavioral variability. A core finding is that behavior control without state awareness yields BVS = 0 (completely rigid behavior).

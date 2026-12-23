@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0b708054490096d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_vision-language_model_in_face_forensics_multi-modal_interpretable_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_vision-language_model_in_face_forensics_multi-modal_interpretable_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Vision-Language Model in Face Forensics: Multi-Modal Interpretable Forged Face Detector
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20188](https://arxiv.org/abs/2503.20188)  
 **Code**: Yes (Link provided in paper)  
 **Area**: Multimodal VLM  
-**Keywords**: Deepfake Detection, CLIP Adaptation, Prompt Learning, Interpretability, Multimodality
+**Keywords**: Deepfake Detection, CLIP Adaptation, Prompt Learning, Interpretability, Multimodality  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_vision-language_model_in_face_forensics_multi-modal_interpretable_for/](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_vision-language_model_in_face_forensics_multi-modal_interpretable_for/)  
 
 ## TL;DR
 

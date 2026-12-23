@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from an Update Perspective
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=jUrzOPgzZq](https://openreview.net/forum?id=jUrzOPgzZq)  
 **Code**: [https://github.com/walawalagoose/TTABC](https://github.com/walawalagoose/TTABC)  
 **Area**: Multimodal VLM  
-**Keywords**: test-time adaptation for CLIP, vision-language model, distribution shift, empirical benchmark, unsupervised proxy
+**Keywords**: test-time adaptation for CLIP, vision-language model, distribution shift, empirical benchmark, unsupervised proxy  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/)  
 
 ## TL;DR
 This paper introduces the TTABC benchmark and organizes 20+ TTA4CLIP methods into three unified paradigms based on what is updated at test time, empirically demonstrating that adaptation gains are predominantly driven by test-time evidence and reliable unsupervised proxies rather than heavy parameter optimization, with no universally optimal paradigm across different distribution shifts.

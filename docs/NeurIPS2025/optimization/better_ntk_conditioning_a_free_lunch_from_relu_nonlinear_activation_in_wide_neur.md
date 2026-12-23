@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d13d6e04b4a07629
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/) for clean math rendering, diagrams, and cross-venue search.
+
 # Better NTK Conditioning: A Free Lunch from ReLU Nonlinear Activation in Wide Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2305.08813](https://arxiv.org/abs/2305.08813)  
 **Code**: Available  
 **Area**: Optimization Theory / Deep Learning Theory
-**Keywords**: NTK condition number, ReLU activation, feature separation, wide networks, convergence acceleration
+**Keywords**: NTK condition number, ReLU activation, feature separation, wide networks, convergence acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/](https://en.papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/)  
 
 ## TL;DR
 This paper establishes a previously unnoticed "free" benefit of ReLU activation in wide neural networks: (a) it induces better data separation in the model's gradient feature space (angles between similar inputs are amplified in gradient space), and (b) this strictly reduces the condition number of the NTK matrix compared to linear networks. Depth further amplifies this effect — in the infinite-width-then-infinite-depth limit, all data pairs achieve equal angular separation in gradient space (~75.5°), and the NTK condition number converges to a fixed value $(n+4)/3$ that depends only on the number of training samples $n$.

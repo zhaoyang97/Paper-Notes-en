@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06c720f5c2baf95b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenMatter: Perceiving Physical Objects with Generative Matter Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.22160](https://arxiv.org/abs/2604.22160)  
 **Code**: Project page esli999.github.io/genmatter (Repository not explicitly open-sourced)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Generative Matter Models, Hierarchical Bayesian, Block Gibbs Sampling, Spelke Objects, Motion Grouping
+**Keywords**: Generative Matter Models, Hierarchical Bayesian, Block Gibbs Sampling, Spelke Objects, Motion Grouping  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/](https://en.papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/)  
 
 ## TL;DR
 GenMatter reformulates the task of "segmenting independently moving objects from motion" as online probabilistic inference under a two-level hierarchical generative model (cluster → particle → 3D point). By inverting this model using parallel block Gibbs sampling, the authors reproduce human perception across random dot kinematograms (RDK), camouflaged rotating objects, and natural RGB videos—scenarios where current CV systems often fail individually—using a single engine that requires no task-specific training and matches supervised trackers.

@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 4c90e3d2427a1795
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/) for clean math rendering, diagrams, and cross-venue search.
+
 # PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 4c90e3d2427a1795
 **OpenReview**: [https://openreview.net/forum?id=mjYg599A94](https://openreview.net/forum?id=mjYg599A94)  
 **Area**: Robotics & Embodied AI  
 **Keywords**: Action Chunking, Execution Horizon, Kinematic Speed Profile, Phase-Aware Replanning, Embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/](https://en.papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/)  
 
 ## TL;DR
 PACE introduces a training-free test-time execution method that identifies manipulation phase transitions from low-speed valleys in the predicted action chunk's kinematic profile, dynamically selecting execution horizons to consistently surpass fixed-horizon baselines on RoboTwin2.0 and real ALOHA/Franka robots.

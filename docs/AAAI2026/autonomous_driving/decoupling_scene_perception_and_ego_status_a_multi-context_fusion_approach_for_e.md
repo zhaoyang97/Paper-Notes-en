@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cb33df7a314d104
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/decoupling_scene_perception_and_ego_status_a_multi-context_fusion_approach_for_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/decoupling_scene_perception_and_ego_status_a_multi-context_fusion_approach_for_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaptiveAD: Decoupling Scene Perception and Ego Status for End-to-End Autonomous Driving
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13079](https://arxiv.org/abs/2511.13079)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: End-to-End Autonomous Driving, Causal Confusion, Ego-status Over-reliance, Dual-branch Architecture, Multi-context Fusion
+**Keywords**: End-to-End Autonomous Driving, Causal Confusion, Ego-status Over-reliance, Dual-branch Architecture, Multi-context Fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/decoupling_scene_perception_and_ego_status_a_multi-context_fusion_approach_for_e/](https://en.papernotes.org/AAAI2026/autonomous_driving/decoupling_scene_perception_and_ego_status_a_multi-context_fusion_approach_for_e/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5bcd63b23696eac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating the Promise and Pitfalls of LLMs in Hiring Decisions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.02087](https://arxiv.org/abs/2507.02087)  
 **Code**: None  
 **Area**: AI Safety / Fairness & Bias
-**Keywords**: LLM bias, hiring fairness, algorithmic auditing, disparate impact, EEOC four-fifths rule
+**Keywords**: LLM bias, hiring fairness, algorithmic auditing, disparate impact, EEOC four-fifths rule  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/](https://en.papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/)  
 
 ## TL;DR
 This paper systematically evaluates the hiring-match performance of mainstream LLMs—including GPT-4o/4.1, Claude 3.5, Gemini 2.5, Llama 3.1/4, and DeepSeek R1—on approximately 10,000 real-world candidate–job pairs. Results show that a domain-specialized model (Match Score) comprehensively outperforms general-purpose LLMs in both accuracy (AUC 0.85 vs. 0.77) and fairness (Race IR 0.957 vs. ≤0.809).

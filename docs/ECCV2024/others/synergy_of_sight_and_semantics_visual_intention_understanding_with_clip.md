@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bebc85a32b68c17c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergy of Sight and Semantics: Visual Intention Understanding with CLIP
 
 **Conference**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01721.pdf) / [Author Version](https://marswhu.github.io/publications/files/ECCV24_IntCLIP.pdf)
 **Code**: [https://github.com/yan9qu/IntCLIP](https://github.com/yan9qu/IntCLIP)  
 **Area**: Others  
-**Keywords**: Multi-label Intention Understanding, CLIP, dual-branch architecture, hierarchical class integration, visual-semantic fusion
+**Keywords**: Multi-label Intention Understanding, CLIP, dual-branch architecture, hierarchical class integration, visual-semantic fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/](https://en.papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)  
 
 ## TL;DR
 

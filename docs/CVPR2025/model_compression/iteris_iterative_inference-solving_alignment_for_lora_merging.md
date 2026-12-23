@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcfe72900a0350c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # IterIS: Iterative Inference-Solving Alignment for LoRA Merging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15231](https://arxiv.org/abs/2411.15231)  
 **Code**: [https://github.com/HKUST-LongGroup/IterIS-merging](https://github.com/HKUST-LongGroup/IterIS-merging)  
 **Area**: Diffusion Models  
-**Keywords**: LoRA Merging, Multi-task Models, Iterative Optimization, Parameter-Efficient Fine-Tuning, Multi-concept Customization
+**Keywords**: LoRA Merging, Multi-task Models, Iterative Optimization, Parameter-Efficient Fine-Tuning, Multi-concept Customization  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/](https://en.papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/)  
 
 ## TL;DR
 IterIS proposes an iterative inference-solving method for LoRA merging. By directly extracting the input features of the unified adapter (rather than using approximations) to establish a more accurate optimization objective, combined with regularization to reduce sample requirements to 1-5% of prior methods, and introducing adaptive weight balancing optimization, IterIS significantly outperforms baselines in LoRA merging across text-to-image diffusion models, vision-language models, and large language models.

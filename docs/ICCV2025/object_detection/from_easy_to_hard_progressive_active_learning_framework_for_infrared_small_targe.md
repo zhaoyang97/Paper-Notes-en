@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81595ce9712905b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/from_easy_to_hard_progressive_active_learning_framework_for_infrared_small_targe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/from_easy_to_hard_progressive_active_learning_framework_for_infrared_small_targe/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Easy to Hard: Progressive Active Learning Framework for Infrared Small Target Detection with Single Point Supervision
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.11154](https://arxiv.org/abs/2412.11154)  
 **Code**: [github.com/YuChuang1205/PAL](https://github.com/YuChuang1205/PAL)  
 **Area**: Other
-**Keywords**: Infrared small target detection, single point supervision, progressive active learning, curriculum learning, pseudo-label evolution
+**Keywords**: Infrared small target detection, single point supervision, progressive active learning, curriculum learning, pseudo-label evolution  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/from_easy_to_hard_progressive_active_learning_framework_for_infrared_small_targe/](https://en.papernotes.org/ICCV2025/object_detection/from_easy_to_hard_progressive_active_learning_framework_for_infrared_small_targe/)  
 
 ## TL;DR
 

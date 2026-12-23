@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33b15160b74b65dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/eet_experience-driven_early_termination_for_cost-efficient_software_engineering_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/eet_experience-driven_early_termination_for_cost-efficient_software_engineering_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EET: Experience-Driven Early Termination for Cost-Efficient Software Engineering Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.05777](https://arxiv.org/abs/2601.05777)  
 **Code**: [GitHub](https://github.com/IanWalls/EET)  
 **Area**: Code Intelligence  
-**Keywords**: Software Engineering Agents, Cost Optimization, Experience-Driven, Early Termination Strategy, SWE-bench
+**Keywords**: Software Engineering Agents, Cost Optimization, Experience-Driven, Early Termination Strategy, SWE-bench  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/eet_experience-driven_early_termination_for_cost-efficient_software_engineering_/](https://en.papernotes.org/ACL2026/code_intelligence/eet_experience-driven_early_termination_for_cost-efficient_software_engineering_/)  
 
 ## TL;DR
 

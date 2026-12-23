@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 9f84cbe24f4b5034
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Sharpness-Aware Minimization: A More Faithful and Effective Implementation
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 9f84cbe24f4b5034
 - **Code**: [https://github.com/Cccjl219/XSAM](https://github.com/Cccjl219/XSAM)
 - **Area**: Others
 - **Keywords**: sharpness-aware minimization, SAM, optimization, generalization, flat minima
+- **Web**: [https://en.papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/](https://en.papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/)
 
 ## TL;DR
 This paper proposes a new intuitive explanation for the underlying mechanism of SAM—interpreting the gradient at the perturbed point as an approximation of the direction toward the local maximum—and reveals its imprecision and the multi-step degradation issue. Consequently, XSAM is proposed to achieve more faithful and effective sharpness-aware minimization by explicitly searching for the maximum direction.

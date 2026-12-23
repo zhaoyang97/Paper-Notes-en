@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f16679b2fe97cfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/orida_object-centric_real-world_image_composition_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/orida_object-centric_real-world_image_composition_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORIDa: Object-Centric Real-World Image Composition Dataset
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.08964](https://arxiv.org/abs/2506.08964)  
 **Code**: [https://hello-jinwoo.github.io/orida](https://hello-jinwoo.github.io/orida)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Image Composition, Object Insertion, Dataset, Real-World Data, Diffusion Models
+**Keywords**: Image Composition, Object Insertion, Dataset, Real-World Data, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/orida_object-centric_real-world_image_composition_dataset/](https://en.papernotes.org/CVPR2025/image_generation/orida_object-centric_real-world_image_composition_dataset/)  
 
 ## TL;DR
 

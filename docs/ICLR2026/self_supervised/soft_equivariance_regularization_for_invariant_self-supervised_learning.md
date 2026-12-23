@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 796d723cd7e597ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Equivariance Regularization for Invariant Self-Supervised Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.06693](https://arxiv.org/abs/2603.06693)  
 **Code**: [https://github.com/aitrics-chris/SER](https://github.com/aitrics-chris/SER)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Self-supervised learning, equivariance, invariance, ViT, regularization
+**Keywords**: Self-supervised learning, equivariance, invariance, ViT, regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/](https://en.papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/)  
 
 ## TL;DR
 Proposes SER (Soft Equivariance Regularization), a layer-decoupling design that applies soft equivariance regularization to intermediate layers of ViT while maintaining the invariance objective at the final layer. It consistently improves classification accuracy and robustness for invariant SSL methods (MoCo-v3, DINO, Barlow Twins) without introducing additional modules.

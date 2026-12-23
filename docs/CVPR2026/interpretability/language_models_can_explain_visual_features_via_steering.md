@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 488ef74d1a8dbb68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models Can Explain Visual Features via Steering
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22593](https://arxiv.org/abs/2603.22593)  
 **Code**: [GitHub](https://github.com/HPAI-BSC/vision-interp)  
 **Area**: Interpretability  
-**Keywords**: Sparse Autoencoders (SAE), Visual Feature Interpretation, Causal Intervention, VLM, Automated Interpretability
+**Keywords**: Sparse Autoencoders (SAE), Visual Feature Interpretation, Causal Intervention, VLM, Automated Interpretability  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/](https://en.papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/)  
 
 ## TL;DR
 

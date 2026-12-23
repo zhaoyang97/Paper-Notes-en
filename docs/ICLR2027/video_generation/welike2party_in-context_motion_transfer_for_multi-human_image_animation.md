@@ -14,13 +14,17 @@ content_hash: 35af76c033c8a74e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36937](https://arxiv.org/abs/2609.36937)  
 **OpenReview**: [https://openreview.net/forum?id=Na7wmY7P95](https://openreview.net/forum?id=Na7wmY7P95)  
 **Area**: Video Generation  
-**Keywords**: Multi-Human Image Animation, In-Context Motion Transfer, Video Diffusion Transformer, Identity Binding Supervision, RoPE
+**Keywords**: Multi-Human Image Animation, In-Context Motion Transfer, Video Diffusion Transformer, Identity Binding Supervision, RoPE  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/](https://en.papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/)  
 
 ## TL;DR
 WeLike2Party (WL2P) is a multi-human image animation framework that conditions a video diffusion transformer directly on a reference image and a driving video without inference-time pose or mesh estimation, combining Reference Asymmetric RoPE Conditioning (RARC), Identity Binding Supervision (IBS), and a 14.4K-pair cross-identity synthetic dataset (MotionTwin) to substantially improve per-subject visual fidelity and identity-motion binding under heavy occlusion.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3124c87e9f58e71f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracking Meets LoRA: Faster Training, Larger Model, Stronger Performance
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.05231](https://arxiv.org/abs/2403.05231)  
 **Code**: [https://github.com/LitingLin/LoRAT](https://github.com/LitingLin/LoRAT)  
 **Area**: Video Understanding  
-**Keywords**: Visual Object Tracking, LoRA, Parameter-Efficient Fine-Tuning, Vision Transformer, Position Encoding
+**Keywords**: Visual Object Tracking, LoRA, Parameter-Efficient Fine-Tuning, Vision Transformer, Position Encoding  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/](https://en.papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)  
 
 ## TL;DR
 

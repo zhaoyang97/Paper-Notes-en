@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 10400bd9a320da3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Model Inversion Through the Lens of the Manifold Hypothesis
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 10400bd9a320da3f
 **Affiliations**: Hong Kong Baptist University, University of Sydney, University of Melbourne, University of Texas at Austin
 **Code**: [tmlr-group/AlignMI](https://github.com/tmlr-group/AlignMI)  
 **Area**: Image Generation
-**Keywords**: Model Inversion Attack, Manifold Hypothesis, Gradient-Manifold Alignment, GAN, Privacy & Security
+**Keywords**: Model Inversion Attack, Manifold Hypothesis, Gradient-Manifold Alignment, GAN, Privacy & Security  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/](https://en.papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/)  
 
 ## TL;DR
 

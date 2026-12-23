@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 416d50984a5ad26a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/seurat_from_moving_points_to_depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/seurat_from_moving_points_to_depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seurat: From Moving Points to Depth
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.14687](https://arxiv.org/abs/2504.14687)  
 **Code**: [https://seurat-cvpr.github.io](https://seurat-cvpr.github.io)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Point Trajectory Depth Estimation, Monocular Video Depth, Transformer, Zero-shot Generalization, Temporal Depth Ratio
+**Keywords**: Point Trajectory Depth Estimation, Monocular Video Depth, Transformer, Zero-shot Generalization, Temporal Depth Ratio  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/seurat_from_moving_points_to_depth/](https://en.papernotes.org/CVPR2025/depth_stereo/seurat_from_moving_points_to_depth/)  
 
 ## TL;DR
 

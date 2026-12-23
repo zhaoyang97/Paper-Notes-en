@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9a8871323f397a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-person Pose Forecasting with Individual Interaction Perceptron and Prior Learning
 
 **Conference**: ECCV 2024  
 **Authors**: Peng Xiao, Yi Xie, Xuemiao Xu, Weihong Chen, Huaidong Zhang  
 **Code**: [https://github.com/ArcticPole/IAFormer](https://github.com/ArcticPole/IAFormer)  
 **Area**: Multi-person Pose Forecasting / Time-Series Forecasting  
-**Keywords**: Multi-person pose forecasting, interaction-aware, Transformer, prior learning, event role modeling
+**Keywords**: Multi-person pose forecasting, interaction-aware, Transformer, prior learning, event role modeling  
+**Web**: [https://en.papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/](https://en.papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/)  
 
 ## TL;DR
 

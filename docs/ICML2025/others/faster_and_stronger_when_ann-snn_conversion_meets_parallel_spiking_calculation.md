@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 60d858ad7534c08a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster and Stronger: When ANN-SNN Conversion Meets Parallel Spiking Calculation
 
 **Conference**: ICML2025  
 **arXiv**: [2412.13610](https://arxiv.org/abs/2412.13610)  
 **Code**: [GitHub](https://github.com/hzc1208/Parallel_Conversion)  
 **Area**: SNN (Spiking Neural Network)  
-**Keywords**: ANN-SNN Conversion, Parallel Spiking Calculation, Low-latency Inference, Quantized Activation Function, Training-Free Conversion
+**Keywords**: ANN-SNN Conversion, Parallel Spiking Calculation, Low-latency Inference, Quantized Activation Function, Training-Free Conversion  
+**Web**: [https://en.papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/](https://en.papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/)  
 
 ## TL;DR
 

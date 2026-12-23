@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9f631aed8b381af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CURA: Clinical Uncertainty Risk Alignment for Language Model-Based Risk Prediction
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14651](https://arxiv.org/abs/2604.14651)  
 **Code**: [GitHub](https://github.com/sizhe04/CURA)  
 **Area**: Medical NLP  
-**Keywords**: Clinical Risk Prediction, Uncertainty Calibration, Dual-level Alignment, Cohort-aware, Clinical Language Models
+**Keywords**: Clinical Risk Prediction, Uncertainty Calibration, Dual-level Alignment, Cohort-aware, Clinical Language Models  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/](https://en.papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/)  
 
 ## TL;DR
 CURA proposes a dual-level uncertainty calibration framework: the individual level aligns prediction uncertainty with error probability, while the cohort level regularizes predictions via neighborhood risk rates in the embedding space. It consistently improves calibration metrics across five clinical risk prediction tasks on MIMIC-IV without sacrificing discriminative performance.

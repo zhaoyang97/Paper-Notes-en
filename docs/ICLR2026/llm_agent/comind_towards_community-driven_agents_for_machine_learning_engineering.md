@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cad1ef223b4a582d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/comind_towards_community-driven_agents_for_machine_learning_engineering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/comind_towards_community-driven_agents_for_machine_learning_engineering/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMind: Towards Community-Driven Agents for Machine Learning Engineering
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.20640](https://arxiv.org/abs/2506.20640)  
 **Code**: [https://github.com/comind-ml/CoMind](https://github.com/comind-ml/CoMind)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Machine Learning Engineering, Kaggle Competitions, Community Knowledge, Multi-agent Collaboration
+**Keywords**: LLM Agent, Machine Learning Engineering, Kaggle Competitions, Community Knowledge, Multi-agent Collaboration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/comind_towards_community-driven_agents_for_machine_learning_engineering/](https://en.papernotes.org/ICLR2026/llm_agent/comind_towards_community-driven_agents_for_machine_learning_engineering/)  
 
 ## TL;DR
 The authors propose MLE-Live—the first real-time evaluation framework simulating the Kaggle research community—and CoMind—a multi-agent ML engineering system capable of systematically leveraging collective community knowledge. CoMind achieved a 36% medal rate across 75 historical Kaggle competitions and surpassed an average of 79.2% of human participants (reaching 92.6% in updated versions) in 4 active competitions.

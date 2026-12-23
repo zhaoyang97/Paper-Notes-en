@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ee669a4b68bf177
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exoplanet Formation Inference Using Conditional Invertible Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.05751](https://arxiv.org/abs/2512.05751)  
 **Code**: None  
 **Area**: Physics / Planetary Science
-**Keywords**: exoplanets, conditional invertible neural networks, Bayesian inference, planet formation, surrogate model
+**Keywords**: exoplanets, conditional invertible neural networks, Bayesian inference, planet formation, surrogate model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/](https://en.papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/)  
 
 ## TL;DR
 A conditional invertible neural network (cINN) trained on 15,777 synthetic planets infers planet formation parameters (disk mass, turbulent $\alpha$, dust-to-gas ratio) from observables (planet mass, orbital distance), achieving probabilistic parameter retrieval ~10⁶× faster than physical simulations. Multi-planet system data is shown to yield more robust inference than single-planet data.

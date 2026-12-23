@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9dfb8effdc6aae4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoG: Controllable Graph Reasoning via Relational Blueprints and Failure-Aware Refinement over Knowledge Graphs
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.11047](https://arxiv.org/abs/2601.11047)  
 **Code**: https://github.com/zjukg/CoG (Yes)  
 **Area**: Graph Learning / KG Reasoning  
-**Keywords**: Knowledge Graph Question Answering, dual-process, relational blueprints, failure-aware backtracking, training-free agent
+**Keywords**: Knowledge Graph Question Answering, dual-process, relational blueprints, failure-aware backtracking, training-free agent  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/](https://en.papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/)  
 
 ## TL;DR
 CoG is a training-free KGQA framework that applies Kahneman's Dual-Process Theory to KG reasoning: System 1 distills SPARQL from the training set offline into a "Relational Blueprint" template library, which serves as a soft structural constraint online to guide the reranking and pruning of candidate relations; System 2 triggers evidence-conditioned reflection and targeted backtracking when search stalls, correcting early erroneous decisions. It achieves SOTA accuracy on three multi-hop KGQA benchmarks (GPT-4 backbone: CWQ 77.8, WebQSP 89.7, GrailQA 86.4) while maintaining lower costs (CWQ requires 13% fewer tokens and 12% fewer calls than PoG).

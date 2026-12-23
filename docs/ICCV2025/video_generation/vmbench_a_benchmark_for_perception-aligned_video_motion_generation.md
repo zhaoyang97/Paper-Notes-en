@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9eb542e535f1ef4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/vmbench_a_benchmark_for_perception-aligned_video_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/vmbench_a_benchmark_for_perception-aligned_video_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VMBench: A Benchmark for Perception-Aligned Video Motion Generation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.10076](https://arxiv.org/abs/2503.10076)  
 **Code**: [https://github.com/GD-AIGC/VMBench](https://github.com/GD-AIGC/VMBench)  
 **Area**: Video Generation  
-**Keywords**: Video Motion Evaluation, Human Perception Alignment, text-to-video, benchmark, Motion Quality
+**Keywords**: Video Motion Evaluation, Human Perception Alignment, text-to-video, benchmark, Motion Quality  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/vmbench_a_benchmark_for_perception-aligned_video_motion_generation/](https://en.papernotes.org/ICCV2025/video_generation/vmbench_a_benchmark_for_perception-aligned_video_motion_generation/)  
 
 ## TL;DR
 

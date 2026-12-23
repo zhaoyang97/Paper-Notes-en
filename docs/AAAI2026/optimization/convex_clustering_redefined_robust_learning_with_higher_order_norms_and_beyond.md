@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d887e69bc5a47e56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convex Clustering Redefined: Robust Learning with the Median of Means Estimator
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14784](https://arxiv.org/abs/2511.14784)  
 **Code**: [https://tinyurl.com/2v3dx75x](https://tinyurl.com/2v3dx75x)  
 **Area**: Clustering / Robust Optimization
-**Keywords**: Convex Clustering, Median of Means, Robust Clustering, Outlier Detection, Adam Optimization
+**Keywords**: Convex Clustering, Median of Means, Robust Clustering, Outlier Detection, Adam Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/](https://en.papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/)  
 
 ## TL;DR
 This paper integrates the Median of Means (MoM) estimator into the convex clustering framework, proposing the COMET algorithm. By combining random binning with median aggregation, COMET achieves robustness to noise and outliers without requiring prior knowledge of the number of clusters $k$. Weak consistency is established theoretically, and experiments on multiple real-world datasets demonstrate substantial improvements over six baselines, including k-means, MoM k-means, and convex clustering.

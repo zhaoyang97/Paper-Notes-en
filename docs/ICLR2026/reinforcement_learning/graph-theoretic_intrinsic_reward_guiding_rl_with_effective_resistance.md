@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 59ef9b27cf8e29ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-Theoretic Intrinsic Reward: Guiding RL with Effective Resistance
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 59ef9b27cf8e29ee
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Intrinsic Reward / Spectral Graph Theory  
 **Keywords**: Effective Resistance, Intrinsic Reward, Sparse Rewards, Goal-Conditioned RL, Spectral Graph Theory, Exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/](https://en.papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/)  
 
 ## TL;DR
 The agent's local perception is modeled as a time-evolving graph. The change in **Effective Resistance ($R_{eff}$)** between the "agent node" and "goal node" on this graph serves as a dense intrinsic reward. This provides a theoretically grounded, on-policy guiding signal for sparse reward exploration from a spectral graph theory perspective, without requiring pre-training.

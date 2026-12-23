@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed73d60ae61dde2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Training of Neural Networks at Arbitrary Precision and Sparsity
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e6nZrzSccj](https://openreview.net/forum?id=e6nZrzSccj)  
 **Code**: Not provided (Pseudo-code snippets in PyTorch/JAX provided in the paper)  
 **Area**: Model Compression  
-**Keywords**: Quantization-Aware Training, STE, Dequantization, Ridge Regression, Structured Sparsity
+**Keywords**: Quantization-Aware Training, STE, Dequantization, Ridge Regression, Structured Sparsity  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/](https://en.papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/)  
 
 ## TL;DR
 This paper argues that the instability in ultra-low-bit quantization training stems not from "non-differentiability" but from the fact that Straight-Through Estimator (STE) backpropagation is blind to quantization errors. By redefining quantization as additive noise and employing a denoising dequantization transform $g$ derived from ridge regression, the authors explicitly reintegrate errors into the gradient path, enabling stable training of A1W1 and even sub-1-bit networks under standard training recipes.

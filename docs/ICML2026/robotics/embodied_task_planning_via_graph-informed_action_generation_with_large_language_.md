@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7ed3aa7e2972f04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied Task Planning via Graph-Informed Action Generation with Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21841](https://arxiv.org/abs/2601.21841)  
 **Code**: TBD  
 **Area**: Embodied AI / LLM Agent / Task Planning  
-**Keywords**: Embodied Planning, Graph Memory, GNN Encoding, Bounded Lookahead, Experience Retrieval
+**Keywords**: Embodied Planning, Graph Memory, GNN Encoding, Bounded Lookahead, Experience Retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/](https://en.papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/)  
 
 ## TL;DR
 GiG equips the LLM planner with "graph-in-graph" dual-layer memory (Scene Graph + State Transition Graph) + GNN encoding + 1-step lookahead, improving Pass@1 by 6–37 percentage points over ReCAP on Robotouille (Sync/Async) and ALFWorld.

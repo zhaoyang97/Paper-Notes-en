@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd8f466d13d631e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/neural_entropy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/neural_entropy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Entropy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2409.03817](https://arxiv.org/abs/2409.03817)  
 **Code**: None  
 **Area**: Generative Models / Information Theory
-**Keywords**: Diffusion Models, Information Theory, Entropy, Data Compression, Neural Networks
+**Keywords**: Diffusion Models, Information Theory, Entropy, Data Compression, Neural Networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/neural_entropy/](https://en.papernotes.org/NeurIPS2025/image_generation/neural_entropy/)  
 
 ## TL;DR
 

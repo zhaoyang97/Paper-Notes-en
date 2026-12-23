@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cddd671878648f69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/) for clean math rendering, diagrams, and cross-venue search.
+
 # L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.07300](https://arxiv.org/abs/2505.07300)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Neural Architecture Search, Zero-Shot NAS, Vision Transformer, Proxy Metric, Metric Combination
+**Keywords**: Neural Architecture Search, Zero-Shot NAS, Vision Transformer, Proxy Metric, Metric Combination  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/](https://en.papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/)  
 
 ## TL;DR
 This paper proposes the L-SWAG metric, which characterizes the trainability and expressiveness of CNN and ViT networks through the product of layer-wise gradient variance and the cardinality of activation patterns. It further designs the LIBRA-NAS algorithm to combine complementary proxy metrics, achieving SOTA-level zero-shot NAS performance across ViT search spaces and 14 tasks.

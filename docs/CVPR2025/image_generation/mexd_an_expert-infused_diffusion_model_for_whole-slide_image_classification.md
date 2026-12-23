@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40b4811510ea2204
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # MExD: An Expert-Infused Diffusion Model for Whole-Slide Image Classification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12401](https://arxiv.org/abs/2503.12401)  
 **Code**: [https://github.com/JWZhao-uestc/MExD](https://github.com/JWZhao-uestc/MExD)  
 **Area**: Image Generation  
-**Keywords**: Whole-Slide Images, Multi-Instance Learning, Diffusion Classifier, Mixture of Experts, Data Imbalance
+**Keywords**: Whole-Slide Images, Multi-Instance Learning, Diffusion Classifier, Mixture of Experts, Data Imbalance  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/](https://en.papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/)  
 
 ## TL;DR
 MExD is the first to apply generative diffusion models to whole-slide image (WSI) classification. By utilizing a Dynamic Mixture-of-Experts (Dyn-MoE) aggregator to select key instances and provide conditional information, combined with a Diffusion Classifier (Diff-C) to iteratively reconstruct class labels from noise, it achieves state-of-the-art (SOTA) performance on three benchmarks: Camelyon16, TCGA-NSCLC, and BRACS.

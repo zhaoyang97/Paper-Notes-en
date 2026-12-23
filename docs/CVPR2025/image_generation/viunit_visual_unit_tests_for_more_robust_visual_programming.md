@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aead7ed5b04cc2f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/viunit_visual_unit_tests_for_more_robust_visual_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/viunit_visual_unit_tests_for_more_robust_visual_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViUniT: Visual Unit Tests for More Robust Visual Programming
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08859](https://arxiv.org/abs/2412.08859)  
 **Code**: [Project Page](https://artemisp.github.io/viunit/)  
 **Area**: Image Generation / Visual Reasoning  
-**Keywords**: Visual Programming, Unit Testing, Program Selection, Visual Question Answering, Reinforcement Learning
+**Keywords**: Visual Programming, Unit Testing, Program Selection, Visual Question Answering, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/viunit_visual_unit_tests_for_more_robust_visual_programming/](https://en.papernotes.org/CVPR2025/image_generation/viunit_visual_unit_tests_for_more_robust_visual_programming/)  
 
 ## TL;DR
 

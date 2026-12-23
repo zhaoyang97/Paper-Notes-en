@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 331f04dc1a9b7429
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders
 
 **Conference**: AAAI 2026  
 **arXiv**: [2509.05309](https://arxiv.org/abs/2509.05309)  
 **Code**: [nju-websoft/ProtSAE](https://github.com/nju-websoft/ProtSAE)  
 **Area**: Bioinformatics  
-**Keywords**: Protein language models, sparse autoencoders, semantic guidance, interpretability, feature disentanglement, ontology embeddings
+**Keywords**: Protein language models, sparse autoencoders, semantic guidance, interpretability, feature disentanglement, ontology embeddings  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/](https://en.papernotes.org/AAAI2026/computational_biology/protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/)  
 
 ## TL;DR
 

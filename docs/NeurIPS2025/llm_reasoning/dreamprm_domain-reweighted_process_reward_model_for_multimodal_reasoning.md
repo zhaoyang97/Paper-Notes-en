@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b716b8fe28c45940
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20241](https://arxiv.org/abs/2505.20241)  
 **Code**: [GitHub](https://github.com/coder-qicao/DreamPRM)  
 **Area**: LLM Reasoning
-**Keywords**: Process Reward Model, multimodal reasoning, domain reweighting, bi-level optimization, test-time scaling
+**Keywords**: Process Reward Model, multimodal reasoning, domain reweighting, bi-level optimization, test-time scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/)  
 
 ## TL;DR
 DreamPRM is proposed to automatically learn domain weights for multimodal reasoning datasets via bi-level optimization, addressing the data quality imbalance in PRM training. It achieves 85.2% top-1 accuracy on the MathVista leaderboard using the o4-mini model.

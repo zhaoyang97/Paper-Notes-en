@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e680b98138461e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense SAE Latents Are Features, Not Bugs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.15679](https://arxiv.org/abs/2506.15679)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: SAE, dense latents, antipodal pairs, mechanistic interpretability, Gemma 2
+**Keywords**: SAE, dense latents, antipodal pairs, mechanistic interpretability, Gemma 2  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/](https://en.papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/)  
 
 ## TL;DR
 This paper systematically investigates frequently activating "dense latents" in sparse autoencoders (SAEs), demonstrating that they are not training artifacts but rather reflections of intrinsically dense subspaces in language model residual streams. The authors propose a six-category taxonomy of dense latents encompassing position tracking, context binding, null space, alphabetic, part-of-speech, and PCA latents.

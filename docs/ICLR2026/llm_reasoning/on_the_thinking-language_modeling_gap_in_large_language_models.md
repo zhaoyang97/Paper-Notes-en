@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40d57fda08ece9da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Thinking-Language Modeling Gap in Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lSWIzMX2Ie](https://openreview.net/forum?id=lSWIzMX2Ie)  
 **Code**: https://causalcoat.github.io/lot  
 **Area**: LLM Reasoning  
-**Keywords**: Structural Causal Model, Implicit Expression, Language-of-Thought Gap, Prompt Intervention, Reasoning Bias
+**Keywords**: Structural Causal Model, Implicit Expression, Language-of-Thought Gap, Prompt Intervention, Reasoning Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/)  
 
 ## TL;DR
 This paper uses a Structural Causal Model (SCM) to characterize the process of "LLMs learning to think from human language," pointing out that language is merely a vehicle for knowledge rather than thought itself. Consequently, expression habits in training data inject biases into models—LLMs ignore critical information when it appears as "implicit expressions." A prompt-level intervention called LoT (observe / expand / echo) is proposed to mitigate this bias across 11 tasks and 4 representative LLMs.

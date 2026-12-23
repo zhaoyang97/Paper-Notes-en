@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8be93da886d2ad0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PiCa: Parameter-Efficient Fine-Tuning with Column Space Projection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=32G5SjCAMV](https://openreview.net/forum?id=32G5SjCAMV)  
 **Code**: https://github.com/hjunseoh/PiCa  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning (PEFT)  
-**Keywords**: PEFT, LoRA, SVD, Column Space Projection, Weight Sharing
+**Keywords**: PEFT, LoRA, SVD, Column Space Projection, Weight Sharing  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/](https://en.papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/)  
 
 ## TL;DR
 PiCa demonstrates that projecting the fine-tuning update $\Delta W$ onto the principal column space of pre-trained weights (the subspace spanned by top-$r$ left singular vectors) is a theoretically supported and effective inductive bias. Building on this, it enables layers within the same functional group to share a single trainable matrix, achieving stable performance gains over SOTA methods like SVFT while using fewer parameters than rank-1 LoRA across NLP and vision tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f40fa93a4d0a80de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/tidmad_time_series_dataset_for_discovering_dark_matter_with_ai_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/tidmad_time_series_dataset_for_discovering_dark_matter_with_ai_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIDMAD: Time Series Dataset for Discovering Dark Matter with AI Denoising
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2406.04378](https://arxiv.org/abs/2406.04378)  
 **Code**: [GitHub](https://github.com/jessicafry/TIDMAD)  
 **Area**: Dataset / Time Series Denoising
-**Keywords**: Dark matter detection, time series denoising, ABRACADABRA, benchmark dataset, signal recovery
+**Keywords**: Dark matter detection, time series denoising, ABRACADABRA, benchmark dataset, signal recovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/tidmad_time_series_dataset_for_discovering_dark_matter_with_ai_denoising/](https://en.papernotes.org/NeurIPS2025/image_generation/tidmad_time_series_dataset_for_discovering_dark_matter_with_ai_denoising/)  
 
 ## TL;DR
 

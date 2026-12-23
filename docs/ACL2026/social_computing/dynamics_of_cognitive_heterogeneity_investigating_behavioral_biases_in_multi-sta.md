@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f88b64709d7d180
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/dynamics_of_cognitive_heterogeneity_investigating_behavioral_biases_in_multi-sta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/dynamics_of_cognitive_heterogeneity_investigating_behavioral_biases_in_multi-sta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamics of Cognitive Heterogeneity: Investigating Behavioral Biases in Multi-Stage Supply Chains with LLM-Based Simulation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17220](https://arxiv.org/abs/2604.17220)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Supply Chain Simulation, Cognitive Heterogeneity, Bullwhip Effect, LLM Agents, Beer Distribution Game
+**Keywords**: Supply Chain Simulation, Cognitive Heterogeneity, Bullwhip Effect, LLM Agents, Beer Distribution Game  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/dynamics_of_cognitive_heterogeneity_investigating_behavioral_biases_in_multi-sta/](https://en.papernotes.org/ACL2026/social_computing/dynamics_of_cognitive_heterogeneity_investigating_behavioral_biases_in_multi-sta/)  
 
 ## TL;DR
 

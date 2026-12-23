@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23f784b8cdf729d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/multi-level_causal_llm-based_text-to-motion_generation_with_human_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/multi-level_causal_llm-based_text-to-motion_generation_with_human_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-level Causal LLM-based Text-to-Motion Generation with Human Alignment (MoTiGA)
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Multi-level_Causal_LLM-based_Text-to-Motion_Generation_with_Human_Alignment_CVPR_2026_paper.html)  
 **Code**: None (No repository specified in the paper)  
 **Area**: Human Understanding / Text-driven Motion Generation  
-**Keywords**: Text-to-motion, LLM, Causal Residual Quantization, Preference Alignment, Motion Generation
+**Keywords**: Text-to-motion, LLM, Causal Residual Quantization, Preference Alignment, Motion Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/multi-level_causal_llm-based_text-to-motion_generation_with_human_alignment/](https://en.papernotes.org/CVPR2026/human_understanding/multi-level_causal_llm-based_text-to-motion_generation_with_human_alignment/)  
 
 ## TL;DR
 MoTiGA addresses three primary shortcomings of LLM-based text-to-motion generation—fine-grained quantization errors, the representation mismatch between "causal LLMs" and "non-causal VQ-VAE," and the lack of human preference alignment. These are resolved through Causal Residual Quantization (Causal RVQ-VAE), time-lagged causal prediction, and Multi-level Hybrid weighted Preference Optimization (MHPO). This approach reduces the FID by 82.3% on HumanML3D and 64.7% on KIT-ML compared to other LLM-based methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8de23b9bbea27661
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/sharpdepth_sharpening_metric_depth_predictions_using_diffusion_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/sharpdepth_sharpening_metric_depth_predictions_using_diffusion_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SharpDepth: Sharpening Metric Depth Predictions Using Diffusion Distillation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18229](https://arxiv.org/abs/2411.18229)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Metric Depth, Diffusion Distillation, Edge Sharpening, Zero-shot Generalization
+**Keywords**: Monocular Depth Estimation, Metric Depth, Diffusion Distillation, Edge Sharpening, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/sharpdepth_sharpening_metric_depth_predictions_using_diffusion_distillation/](https://en.papernotes.org/CVPR2025/depth_stereo/sharpdepth_sharpening_metric_depth_predictions_using_diffusion_distillation/)  
 
 ## TL;DR
 

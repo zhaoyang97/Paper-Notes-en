@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c19aff31d212233
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/kaputt_a_large-scale_dataset_for_visual_defect_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/kaputt_a_large-scale_dataset_for_visual_defect_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kaputt: A Large-Scale Dataset for Visual Defect Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.05903](https://arxiv.org/abs/2510.05903)  
 **Code**: [Dataset](https://www.kaputt-dataset.com)  
 **Area**: Other
-**Keywords**: defect detection, anomaly detection, large-scale dataset, retail logistics, benchmark
+**Keywords**: defect detection, anomaly detection, large-scale dataset, retail logistics, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/kaputt_a_large-scale_dataset_for_visual_defect_detection/](https://en.papernotes.org/ICCV2025/object_detection/kaputt_a_large-scale_dataset_for_visual_defect_detection/)  
 
 ## TL;DR
 

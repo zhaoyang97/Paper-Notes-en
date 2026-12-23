@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f32951cb3b953a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's Not a Walk in the Park! Challenges of Idiom Translation in Speech-to-text Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02995](https://arxiv.org/abs/2506.02995)  
 **Code**: [Yes](https://github.com/IuliiaZaitova/idiom_s2t)  
 **Area**: Others  
-**Keywords**: Idiom translation, speech-to-text translation, DecoderLens, cascade systems, figurative language
+**Keywords**: Idiom translation, speech-to-text translation, DecoderLens, cascade systems, figurative language  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/](https://en.papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/)  
 
 ## TL;DR
 

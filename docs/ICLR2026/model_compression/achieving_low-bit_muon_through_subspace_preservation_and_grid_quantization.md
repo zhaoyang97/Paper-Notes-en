@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bb8d2d7c6863645
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Achieving low-bit Muon through subspace preservation and grid quantization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=g2l9bg9DWx](https://openreview.net/forum?id=g2l9bg9DWx)  
 **Code**: https://github.com/wuhuaijin/lowbit-Muon  
 **Area**: Model Compression / Optimizer Quantization / Efficient Training  
-**Keywords**: Muon Optimizer, Low-bit quantization, Singular subspace preservation, Grid quantization, Memory-efficient training
+**Keywords**: Muon Optimizer, Low-bit quantization, Singular subspace preservation, Grid quantization, Memory-efficient training  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/](https://en.papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/)  
 
 ## TL;DR
 This paper presents the first study on 4-bit compression of Muon optimizer states. It reveals that Newton-Schulz orthogonalization primarily amplifies quantization errors in the top singular subspace of the momentum matrix. Consequently, the authors propose 4-bit-Muon-GRASP: utilizing 8-bit to preserve the top subspace, 4-bit for the residual subspace, and grid quantization normalized along both rows and columns to suppress bi-dimensional outliers. This method achieves near-lossless accuracy in LLaMA 130M~1.1B pre-training and Qwen2.5-7B fine-tuning, reducing training memory by up to 28%.

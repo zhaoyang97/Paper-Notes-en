@@ -12,13 +12,17 @@ date: 2026-10-30
 content_hash: bd4bcc39194ff5c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Alignment without Functional Equivalence: A Layer-wise Analysis of the Speech–Text Modality Gap
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.01502](https://arxiv.org/abs/2603.01502)  
 **Code**: [https://github.com/mhhsu/speech-llm-modality-gap](https://github.com/mhhsu/speech-llm-modality-gap)  
 **Area**: Interpretability  
-**Keywords**: speech LLMs, modality gap, geometric alignment, functional equivalence, attention intervention
+**Keywords**: speech LLMs, modality gap, geometric alignment, functional equivalence, attention intervention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/](https://en.papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/)  
 
 ## TL;DR
 This paper demonstrates that the speech-text modality gap in end-to-end speech LLMs is not simply a representation alignment problem: even when speech and text representations attain high geometric alignment (CKA) in middle layers, late-layer candidate answer margins diverge, and late-layer attention dispersion exerts a causal effect on candidate separation.

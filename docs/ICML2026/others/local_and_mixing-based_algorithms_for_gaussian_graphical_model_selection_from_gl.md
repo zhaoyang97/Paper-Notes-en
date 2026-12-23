@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8f4905f15b1cabf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local and Mixing-Based Algorithms for Gaussian Graphical Model Selection from Glauber Dynamics
 
 **Conference**: ICML 2026  
 **arXiv**: [2412.18594](https://arxiv.org/abs/2412.18594)  
 **Code**: Not yet released  
 **Area**: Probabilistic Graphical Models / Structure Learning / Glauber Dynamics  
-**Keywords**: Gaussian Graphical Model, Glauber Dynamics, Dobrushin Condition, Burn-in/Thinning, Total Variation Mixing
+**Keywords**: Gaussian Graphical Model, Glauber Dynamics, Dobrushin Condition, Burn-in/Thinning, Total Variation Mixing  
+**Web**: [https://en.papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/](https://en.papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/)  
 
 ## TL;DR
 The authors provide the first study on learning Gaussian Graphical Model (GGM) structures from a single Gaussian Glauber dynamics trajectory. They propose two complementary algorithms: LET-GL (local edge detection based on $i,i,j,i$ windows, perfectly parallelizable) and BTR-GL (decorrelating the trajectory into approximate i.i.d. samples via burn-in/thinning under the Dobrushin condition for consumption by off-the-shelf i.i.d. learners). The work provides finite-sample recovery guarantees, information-theoretic lower bounds, and an independently useful TV mixing upper bound for random-scan Gaussian Gibbs samplers.

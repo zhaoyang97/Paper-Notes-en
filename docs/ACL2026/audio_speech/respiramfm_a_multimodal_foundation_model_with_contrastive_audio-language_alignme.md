@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5a9b1c266089b6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # RespiraMFM: A Multimodal Foundation Model for Respiratory Disease Recognition via Contrastive Audio-Language Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.09966](https://arxiv.org/abs/2606.09966)  
 **Code**: Yes (Original provides Project Page + GitHub, specific URL not provided in cache)  
 **Area**: Audio/Speech / Medical Multimodal / Contrastive Learning  
-**Keywords**: Respiratory Disease Recognition, Audio-Text Alignment, Contrastive Learning, Multimodal Fusion, Zero-shot
+**Keywords**: Respiratory Disease Recognition, Audio-Text Alignment, Contrastive Learning, Multimodal Fusion, Zero-shot  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/](https://en.papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/)  
 
 ## TL;DR
 RespiraMFM addresses the challenge where "non-linguistic acoustic biomarkers like coughing/wheezing are difficult to align with symptom text" by proposing a **two-stage decoupling** architecture: first, use contrastive learning to explicitly anchor audio embeddings into the LLM text semantic space, then freeze this aligner for instruction fine-tuning classification. This improves supervised AUROC by 9.15% and zero-shot performance by 20.98% across five respiratory diseases and nine tasks.

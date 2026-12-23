@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9696727066ede30e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterSyn: Interleaved Learning for Dynamic Motion Synthesis in the Wild
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.10297](https://arxiv.org/abs/2508.10297)  
 **Code**: Not released (open-source planned)  
 **Area**: Motion Generation
-**Keywords**: Text-to-motion generation, multi-person interaction, diffusion models, interleaved learning, motion coordination
+**Keywords**: Text-to-motion generation, multi-person interaction, diffusion models, interleaved learning, motion coordination  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/](https://en.papernotes.org/ICCV2025/llm_evaluation/intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/)  
 
 ## TL;DR
 

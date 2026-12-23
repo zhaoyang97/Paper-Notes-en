@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3718c7088c388b74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Model Predictive Control on the GPU
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bFYfV6c9zu](https://openreview.net/forum?id=bFYfV6c9zu)  
 **Code**: https://github.com/ToyotaResearchInstitute/diffmpc  
 **Area**: Optimization / Differentiable Optimization / Model Predictive Control  
-**Keywords**: Differentiable MPC, GPU Parallelism, Sequential Quadratic Programming, Preconditioned Conjugate Gradient, Implicit Function Theorem
+**Keywords**: Differentiable MPC, GPU Parallelism, Sequential Quadratic Programming, Preconditioned Conjugate Gradient, Implicit Function Theorem  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/](https://en.papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/)  
 
 ## TL;DR
 The authors propose DiffMPC, a solver that completely ports differentiable Model Predictive Control (MPC) to the GPU. By employing Sequential Quadratic Programming (SQP) for the forward pass, a Preconditioned Conjugate Gradient (PCG) with a "stair" preconditioner to solve the KKT linear system in parallel across the time dimension, and the Implicit Function Theorem (IFT) to reuse the same KKT matrix for gradient computation, the method achieves a $4$--$7\times$ speedup on GPU compared to baselines like mpc.pytorch, trajax, and Theseus. It was successfully used to automatically tune parameters via Reinforcement Learning, enabling a Toyota Supra to robustly drift through puddles.

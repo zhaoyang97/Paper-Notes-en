@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 3c1b8431eed91bfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapPFN: Learning Causal Perturbation Maps in Context
 
 **Conference**: NeurIPS 2026  
@@ -23,6 +26,7 @@ content_hash: 3c1b8431eed91bfd
 **Code**: [https://marvinsxtr.github.io/MapPFN](https://marvinsxtr.github.io/MapPFN)  
 **Area**: Causal Inference  
 **Keywords**: single-cell perturbation prediction, in-context learning, prior-data fitted network (PFN), causal interventions, conditional flow matching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/](https://en.papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/)  
 
 ## TL;DR
 

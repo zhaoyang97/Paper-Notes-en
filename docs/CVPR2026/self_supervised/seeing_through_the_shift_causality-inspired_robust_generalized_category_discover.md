@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4fc0b8335dd04cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Through the Shift: Causality-Inspired Robust Generalized Category Discovery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Seeing_Through_the_Shift_Causality-Inspired_Robust_Generalized_Category_Discovery_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Self-supervised / Representation Learning  
-**Keywords**: Generalized Category Discovery, Cross-domain Generalization, Causal Inference, Counterfactual Risk, Manifold Constraint
+**Keywords**: Generalized Category Discovery, Cross-domain Generalization, Causal Inference, Counterfactual Risk, Manifold Constraint  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/](https://en.papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/)  
 
 ## TL;DR
 CausalGCD remodels "Cross-Domain Generalized Category Discovery" as a structural causal problem: it suppresses domain-related spurious shortcuts using Causal Dependence Risk (CDR) and locks the cross-domain invariant geometric relationships between known and novel classes using Causal Geometric Manifold Constraint (CGMC). It consistently outperforms SOTA methods like FREE and HiLo by approximately 2 percentage points on SSB-C and DomainNet benchmarks containing domain shifts.

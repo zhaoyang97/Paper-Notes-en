@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6d22afe6b92451fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Kernel Function for Fast Angle Testing
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2505.20274](https://arxiv.org/abs/2505.20274)  
 **Code**: [GitHub](https://github.com/KejingLu-810/KS)  
 **Area**: Others  
-**Keywords**: Approximate Nearest Neighbor Search, Probabilistic Kernel Functions, Angle Testing, Random Projection, Similarity Search
+**Keywords**: Approximate Nearest Neighbor Search, Probabilistic Kernel Functions, Angle Testing, Random Projection, Similarity Search  
+**Web**: [https://en.papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/](https://en.papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/)  
 
 ## TL;DR
 

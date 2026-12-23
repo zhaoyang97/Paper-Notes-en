@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c76bafd9f6d8d55a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Bias and Loss of Plasticity in Matrix Completion: Depth Promotes Low-Rank
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.04703](https://arxiv.org/abs/2603.04703)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Matrix completion, Deep matrix factorization, Implicit bias, Low-rank preference, Loss of plasticity
+**Keywords**: Matrix completion, Deep matrix factorization, Implicit bias, Low-rank preference, Loss of plasticity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/](https://en.papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/)  
 
 ## TL;DR
 

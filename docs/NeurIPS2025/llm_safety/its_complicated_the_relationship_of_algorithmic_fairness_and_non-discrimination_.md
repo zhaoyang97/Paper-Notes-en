@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f48f7df4fb872ee5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's Complicated: The Relationship of Algorithmic Fairness and Non-Discrimination Provisions for High-Risk Systems in the EU AI Act
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.12962](https://arxiv.org/abs/2501.12962)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: EU AI Act, High-Risk AI Systems, Algorithmic Fairness, Anti-Discrimination Law, Standardization
+**Keywords**: EU AI Act, High-Risk AI Systems, Algorithmic Fairness, Anti-Discrimination Law, Standardization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/](https://en.papernotes.org/NeurIPS2025/llm_safety/its_complicated_the_relationship_of_algorithmic_fairness_and_non-discrimination_/)  
 
 ## TL;DR
 

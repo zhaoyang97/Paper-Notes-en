@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e09b66c53b8471c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/meter_evaluating_multi-level_contextual_causal_reasoning_in_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/meter_evaluating_multi-level_contextual_causal_reasoning_in_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # METER: Evaluating Multi-Level Contextual Causal Reasoning in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11502](https://arxiv.org/abs/2604.11502)  
 **Code**: https://github.com/SCUNLP/METER (Available)  
 **Area**: Causal Reasoning Evaluation / Mechanistic Interpretability  
-**Keywords**: Contextual Causal Reasoning, Causal Ladder, Information Flow Analysis, Saliency Score, LLM Evaluation
+**Keywords**: Contextual Causal Reasoning, Causal Ladder, Information Flow Analysis, Saliency Score, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/meter_evaluating_multi-level_contextual_causal_reasoning_in_large_language_model/](https://en.papernotes.org/ACL2026/interpretability/meter_evaluating_multi-level_contextual_causal_reasoning_in_large_language_model/)  
 
 ## TL;DR
 METER is the first benchmark to systematically evaluate LLMs' three-level causal reasoning (discovery / intervention / counterfactual) under a **unified context**. Utilizing 4,145 samples constructed via human-LLM collaboration, saliency-based information flow analysis reveals that LLM performance drops from 93% to 73% as they ascend the causal ladder. The root causes are interference from irrelevant facts during the discovery stage and a significant decline in faithfulness to the context at higher-level stages.

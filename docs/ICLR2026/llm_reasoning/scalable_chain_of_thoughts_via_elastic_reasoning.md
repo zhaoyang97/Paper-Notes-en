@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d6874afc871acc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/scalable_chain_of_thoughts_via_elastic_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/scalable_chain_of_thoughts_via_elastic_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elastic Reasoning: Scalable Chain-of-Thought via Elastic Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E0Qfhma53J](https://openreview.net/forum?id=E0Qfhma53J)  
 **Code**: https://github.com/SalesforceAIResearch/Elastic-Reasoning  
 **Area**: LLM Reasoning  
-**Keywords**: Length control, Test-time budget, Efficient reasoning, GRPO, Chain-of-Thought
+**Keywords**: Length control, Test-time budget, Efficient reasoning, GRPO, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/scalable_chain_of_thoughts_via_elastic_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/scalable_chain_of_thoughts_via_elastic_reasoning/)  
 
 ## TL;DR
 This paper proposes Elastic Reasoning: explicitly splitting reasoning outputs into a "thought segment" and a "solution segment" with separate token budgets, combined with a budget-constrained rollout (integrated into GRPO) that trains the model to "answer correctly even when thinking is truncated." This allows large reasoning models to provide complete solutions stably under strict token budgets—with training costs at a fraction of L1, while making reasoning shorter and more efficient even without budget limits.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3204e14d71a8b851
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArcLight: A Lightweight LLM Inference Architecture for Many-Core CPUs
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.07770](https://arxiv.org/abs/2603.07770)  
 **Code**: https://github.com/OpenBMB/ArcLight  
 **Area**: Model Compression / Inference Optimization / CPU Deployment  
-**Keywords**: Many-Core CPU, NUMA-aware, Tensor Parallelism, llama.cpp, LLM Inference Framework
+**Keywords**: Many-Core CPU, NUMA-aware, Tensor Parallelism, llama.cpp, LLM Inference Framework  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/](https://en.papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/)  
 
 ## TL;DR
 ArcLight is a lightweight LLM inference framework written from scratch (approximately 10 C++ files) designed for many-core CPUs with multiple NUMA nodes. By utilizing NUMA-local memory pools, multi-view thread pools, cross-NUMA tensor parallelism, and asynchronous subgraph synchronization, it breaks the "remote memory wall." On a 192-core ARM Kunpeng platform, it improves the decode throughput of Qwen3-4B Q4_0 by up to 46% compared to llama.cpp.

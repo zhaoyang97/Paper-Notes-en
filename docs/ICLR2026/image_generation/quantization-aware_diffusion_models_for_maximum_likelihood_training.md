@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa4968528668bc7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantization-Aware Diffusion Models for Maximum Likelihood Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ekhMkawuT](https://openreview.net/forum?id=5ekhMkawuT)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation / Density Estimation  
-**Keywords**: Diffusion Models, Data Quantization, Maximum Likelihood, Density Estimation, Reverse SDE
+**Keywords**: Diffusion Models, Data Quantization, Maximum Likelihood, Density Estimation, Reverse SDE  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/](https://en.papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/)  
 
 ## TL;DR
 Addressing the fundamental contradiction where digital images are discrete quantized values but diffusion models treat them as continuous signals, this paper introduces a "soft rounding + super-exponentially decaying residual" parameterization for the signal predictor. This ensures the reverse SDE converges to quantized points at $t\to0$, pushing density estimation to the limit—reducing CIFAR-10 NLL from the previous SOTA of 2.42 bpd to 0.27 bpd.

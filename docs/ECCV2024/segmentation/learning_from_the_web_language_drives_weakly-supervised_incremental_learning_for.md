@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e58207339c57f4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from the Web: Language Drives Weakly-Supervised Incremental Learning for Semantic Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13363](https://arxiv.org/abs/2407.13363)  
 **Code**: [https://github.com/dota-109/Web-WILSS](https://github.com/dota-109/Web-WILSS)  
 **Area**: Semantic Segmentation / Incremental Learning  
-**Keywords**: weakly-supervised, incremental learning, web images, vision-language model, catastrophic forgetting
+**Keywords**: weakly-supervised, incremental learning, web images, vision-language model, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/](https://en.papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)  
 
 ## TL;DR
 This work is the first to propose using entirely web images (rather than well-curated dataset images) for weakly-supervised incremental semantic segmentation. By filtering web images with a Fourier domain discriminator and using a caption-driven rehearsal strategy to preserve old class knowledge, it achieves 73.4% mIoU under the PASCAL VOC 15-5 setting.

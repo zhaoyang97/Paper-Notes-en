@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80e691b7d4c31ce7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Long-tailed Datasets
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.14506](https://arxiv.org/abs/2408.14506)  
 **Code**: [https://github.com/ichbill/LTDD](https://github.com/ichbill/LTDD)  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, Long-tailed Distribution, Trajectory Matching, Distribution-agnostic Matching, Expert Decoupling
+**Keywords**: Dataset Distillation, Long-tailed Distribution, Trajectory Matching, Distribution-agnostic Matching, Expert Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/](https://en.papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/)  
 
 ## TL;DR
 This work presents the first systematic study on long-tailed dataset distillation. It reveals that existing methods degrade severely in long-tailed scenarios (even underperforming random selection) and proposes two strategies: Distribution-agnostic Matching (DAM) and Expert Decoupling (ED). The proposed method significantly outperforms existing approaches on CIFAR-10/100-LT and Tiny-ImageNet-LT (e.g., surpassing DATM by 19.7% at an imbalance factor of 100).

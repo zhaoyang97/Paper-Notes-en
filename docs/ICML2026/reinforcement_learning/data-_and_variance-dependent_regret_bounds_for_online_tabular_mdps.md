@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 56a1b650c9afbb70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data- and Variance-dependent Regret Bounds for Online Tabular MDPs
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 56a1b650c9afbb70
 **Code**: None  
 **Area**: Reinforcement Learning / Online Learning / Bandit Theory  
 **Keywords**: Online MDP, best-of-both-worlds, OFTRL, log-barrier, data-dependent regret, variance-dependent regret  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/](https://en.papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/)  
 
 ## TL;DR
 For online episodic tabular MDPs with known transitions, this work designs a unified best-of-both-worlds algorithm based on optimistic follow-the-regularized-leader (OFTRL) with log-barrier. It provides first-order, second-order, and path-length data-dependent regret upper bounds in the adversarial regime, as well as variance-aware gap-independent and gap-dependent polylog bounds in the stochastic regime, complemented by matching lower bounds.

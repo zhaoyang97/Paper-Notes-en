@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 294327f0e65103dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DARC: Dual Adjustment Reasoning with Counterfactuals for Trustworthy Chest X-ray Classification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 294327f0e65103dc
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
 **Keywords**: Chest X-ray classification, Causal inference, Counterfactual reasoning, Backdoor adjustment, Multi-label classification  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/](https://en.papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/)  
 
 ## TL;DR
 DARC separately treats two types of spurious correlations in multi-label chest X-ray classification—shortcut learning from non-pathological visual confounders and feature entanglement caused by pathological co-occurrence—using a global stream for backdoor adjustment and a local stream for counterfactual reasoning. These are fused at the logit level, leading to superior classification performance, interpretability, and robustness.

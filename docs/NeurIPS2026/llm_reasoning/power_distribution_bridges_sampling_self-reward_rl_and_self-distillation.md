@@ -13,6 +13,9 @@ tags:
   - "distribution sharpening"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Power Distribution Bridges Sampling, Self-Reward RL, and Self-Distillation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.04542](https://arxiv.org/abs/2605.04542) [https://openreview.net/forum?id=AjW8i6kx9F](https://openreview.net/forum?id=AjW8i6kx9F)  
 **Code**: [https://github.com/tom4649/power-self-distillation](https://github.com/tom4649/power-self-distillation)  
 **Area**: Model Compression  
-**Keywords**: power distribution, self-reward RL, self-distillation, power sampling, distribution sharpening
+**Keywords**: power distribution, self-reward RL, self-distillation, power sampling, distribution sharpening  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/)  
 
 ## TL;DR
 Unifying power sampling, self-reward KL-regularized reinforcement learning, and self-distillation through the sequence-level power distribution, this paper proposes power self-distillation to amortize expensive inference-time sampling into offline supervised fine-tuning.

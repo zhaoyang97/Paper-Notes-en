@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a121a16036a7a6e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskControl: Spatio-Temporal Control for Masked Motion Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.10780](https://arxiv.org/abs/2410.10780)  
 **Code**: [Project Page](https://www.ekkasit.com/ControlMM-page/)  
 **Area**: Motion Generation / Controllable Generation
-**Keywords**: Masked Motion Model, Joint Control, Logits Optimization, Differentiable Sampling, Zero-Shot Goal Control
+**Keywords**: Masked Motion Model, Joint Control, Logits Optimization, Differentiable Sampling, Zero-Shot Goal Control  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/](https://en.papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bd11da46de79d08e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Diffusion Model for Simulation Ready Coronary Anatomy with Morpho-skeletal Control
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: bd11da46de79d08e
 **Code**: None  
 **Area**: Image Generation  
 **Keywords**: Coronary artery generation, Latent Diffusion Models, Topological regularization, Morpho-skeletal guidance, Virtual interventional simulation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/](https://en.papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)  
 
 ## TL;DR
 Controllable generation of 3D multi-tissue coronary artery segmentation maps is achieved using Latent Diffusion Models (LDM). Topological interaction loss ensures anatomical plausibility, and decoupled control over cross-sectional morphology and branch structure is obtained through dual-channel morpho-skeletal conditioning. Additionally, Adaptive Null Guidance (ANG) is proposed to efficiently enhance conditional fidelity using a non-differentiable regressor, ultimately supporting counterfactual anatomical editing for finite element simulation.

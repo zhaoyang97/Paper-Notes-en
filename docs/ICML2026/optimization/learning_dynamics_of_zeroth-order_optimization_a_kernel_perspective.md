@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8606655d3eac0584
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Dynamics of Zeroth-Order Optimization: A Kernel Perspective
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03373](https://arxiv.org/abs/2605.03373)  
 **Code**: Not mentioned  
 **Area**: Optimization Theory / LLM Fine-tuning / Learning Dynamics  
-**Keywords**: Zeroth-Order Optimization, eNTK, Johnson-Lindenstrauss, Perturbation Count, Dimension Independence
+**Keywords**: Zeroth-Order Optimization, eNTK, Johnson-Lindenstrauss, Perturbation Count, Dimension Independence  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/](https://en.papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/)  
 
 ## TL;DR
 This paper adopts empirical NTK (eNTK) as a unified perspective to prove that the eNTK induced by zeroth-order (ZO) SGD is equivalent to projecting the first-order (FO) eNTK onto a random subspace spanned by perturbations. Using the Johnson-Lindenstrauss (JL) Lemma, the authors explain why ZO methods remain effective for billion-parameter LLMs: the error depends only on the output dimension $V$ and the perturbation count $P$, and is independent of the model dimension $d$.

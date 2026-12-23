@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5b42cd6e68bc912
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instance-dependent Noisy-label Learning with Graphical Model Based Noise-rate Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2305.19486](https://arxiv.org/abs/2305.19486)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Noisy-label learning, Instance-dependent noise, Noise-rate estimation, Probabilistic graphical models, Sample selection
+**Keywords**: Noisy-label learning, Instance-dependent noise, Noise-rate estimation, Probabilistic graphical models, Sample selection  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/](https://en.papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)  
 
 ## TL;DR
 

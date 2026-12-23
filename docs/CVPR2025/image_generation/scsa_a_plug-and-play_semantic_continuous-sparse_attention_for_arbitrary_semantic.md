@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32ec395423125c51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/scsa_a_plug-and-play_semantic_continuous-sparse_attention_for_arbitrary_semantic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/scsa_a_plug-and-play_semantic_continuous-sparse_attention_for_arbitrary_semantic/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCSA: A Plug-and-Play Semantic Continuous-Sparse Attention for Arbitrary Semantic Style Transfer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04119](https://arxiv.org/abs/2503.04119)  
 **Code**: [GitHub](https://github.com/scn-00/SCSA)  
 **Area**: Image Generation/Style Transfer  
-**Keywords**: Semantic Style Transfer, Attention Mechanism, Plug-and-Play, Continuous-Sparse Attention, Arbitrary Style Transfer
+**Keywords**: Semantic Style Transfer, Attention Mechanism, Plug-and-Play, Continuous-Sparse Attention, Arbitrary Style Transfer  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/scsa_a_plug-and-play_semantic_continuous-sparse_attention_for_arbitrary_semantic/](https://en.papernotes.org/CVPR2025/image_generation/scsa_a_plug-and-play_semantic_continuous-sparse_attention_for_arbitrary_semantic/)  
 
 ## TL;DR
 

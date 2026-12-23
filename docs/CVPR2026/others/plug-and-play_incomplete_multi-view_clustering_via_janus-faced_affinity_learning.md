@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: cdc633a31210f72f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Incomplete Multi-View Clustering via Janus-Faced Affinity Learning with Topology Harmonization
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: cdc633a31210f72f
 **Code**: None  
 **Area**: Incomplete Multi-View Clustering  
 **Keywords**: Incomplete Multi-View Clustering, Anchor Graph, Janus-Faced Affinity Learning, Topology Calibration, Hyperparameter-free  
+**Web**: [https://en.papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/](https://en.papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/)  
 
 ## TL;DR
 PJFTH proposes a **hyperparameter-free** plug-and-play framework for incomplete multi-view clustering. It utilizes "Janus-faced affinity learning" to explicitly strip view-exclusive artifacts before fusing the consensus graph and "topology calibration" to align disordered anchor sequences across views. The objective is optimized via a six-step alternating process with linear complexity $n$ relative to the sample size, achieving competitive performance on six datasets with varying missing rates.

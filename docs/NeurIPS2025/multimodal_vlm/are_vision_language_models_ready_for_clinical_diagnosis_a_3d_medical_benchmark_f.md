@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0475d7a3408bd04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Vision Language Models Ready for Clinical Diagnosis? A 3D Medical Benchmark for Tumor-centric Visual Question Answering
 
 **Conference**: NeurIPS 2025 (Datasets & Benchmarks Track)  
 **arXiv**: [2505.18915](https://arxiv.org/abs/2505.18915)  
 **Code**: [GitHub](https://github.com/Schuture/DeepTumorVQA)  
 **Area**: Multimodal VLM  
-**Keywords**: VQA, 3D medical imaging, CT tumor, vision-language models, benchmark
+**Keywords**: VQA, 3D medical imaging, CT tumor, vision-language models, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/)  
 
 ## TL;DR
 

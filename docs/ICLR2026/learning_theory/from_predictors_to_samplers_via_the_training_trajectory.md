@@ -20,6 +20,9 @@ date: 2026-05-08
 content_hash: ee8c7bf94a550822
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Predictors to Samplers via the Training Trajectory
 
 **Conference**: ICLR 2026  
@@ -27,6 +30,7 @@ content_hash: ee8c7bf94a550822
 **Code**: TBD  
 **Area**: Learning Theory / Sampling / MCMC / Training Dynamics  
 **Keywords**: Training Trajectory Annealing, coarse-to-fine, Spectral Bias, NTK, Boolean Functions, GWG, Mixing Time  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/](https://en.papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/)  
 
 ## TL;DR
 Without training any additional generative models, this work directly reuses the **sequence of checkpoints** left by a trained predictor during its training process to perform "trajectory annealing" MCMC. Early checkpoints provide coarse-to-fine smoothing that enables fast mixing, while late checkpoints refine details, effectively reducing exponential MCMC mixing times on rugged/needle-type landscapes to near-linear.

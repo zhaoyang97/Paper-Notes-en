@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9df5b38a5221df3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/bfm-zero_a_promptable_behavioral_foundation_model_for_humanoid_control_using_uns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/bfm-zero_a_promptable_behavioral_foundation_model_for_humanoid_control_using_uns/) for clean math rendering, diagrams, and cross-venue search.
+
 # BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jkhl2oI0g5](https://openreview.net/forum?id=jkhl2oI0g5)  
 **Code**: Project Page https://lecar-lab.github.io/BFM-Zero/  
 **Area**: Robotics / Humanoid Control / Unsupervised Reinforcement Learning  
-**Keywords**: Behavioral Foundation Model, Humanoid Robot, Forward-Backward Representation, Unsupervised RL, sim-to-real
+**Keywords**: Behavioral Foundation Model, Humanoid Robot, Forward-Backward Representation, Unsupervised RL, sim-to-real  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/bfm-zero_a_promptable_behavioral_foundation_model_for_humanoid_control_using_uns/](https://en.papernotes.org/ICLR2026/robotics/bfm-zero_a_promptable_behavioral_foundation_model_for_humanoid_control_using_uns/)  
 
 ## TL;DR
 BFM-Zero employs online off-policy unsupervised RL (Forward-Backward CPR) to encode actions, goals, and rewards into a shared latent space. It trains a "promptable" humanoid whole-body control generalist policy, achieving zero-shot motion tracking, goal reaching, and reward optimization on the real Unitree G1 without retraining, while supporting fast few-shot adaptation.

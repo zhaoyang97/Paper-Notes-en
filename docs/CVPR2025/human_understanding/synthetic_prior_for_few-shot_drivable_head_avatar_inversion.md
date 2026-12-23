@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 395f5c9ed800ac8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Prior for Few-Shot Drivable Head Avatar Inversion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06903](https://arxiv.org/abs/2501.06903)  
 **Code**: [Project Page](https://zielon.github.io/synshot/)  
 **Area**: Human Understanding  
-**Keywords**: Head Avatar, Few-Shot Inversion, Synthetic Data Prior, 3DGS, VQ-VAE
+**Keywords**: Head Avatar, Few-Shot Inversion, Synthetic Data Prior, 3DGS, VQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/](https://en.papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/)  
 
 ## TL;DR
 

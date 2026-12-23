@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 513270dda7ec6376
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Slicing Wasserstein over Wasserstein via Functional Optimal Transport
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l3KtyVZde3](https://openreview.net/forum?id=l3KtyVZde3)  
 **Code**: https://github.com/MoePien/slicing_wasserstein_over_wasserstein  
 **Area**: Optimal Transport / Learning Theory  
-**Keywords**: Optimal Transport, Wasserstein over Wasserstein, Sliced Wasserstein, Meta-measure, Gaussian Process
+**Keywords**: Optimal Transport, Wasserstein over Wasserstein, Sliced Wasserstein, Meta-measure, Gaussian Process  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/](https://en.papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/)  
 
 ## TL;DR
 This paper proposes the **Double-Sliced Wasserstein (DSW)** distance, which efficiently approximates the costly Wasserstein over Wasserstein (WoW) distance using a two-layered slicing approach: "spherical domain slicing + $L^2$ Gaussian process slicing of quantile functions." It proves that minimizing DSW is equivalent to minimizing WoW on discrete meta-measures, avoiding the numerical instabilities of existing sliced methods that rely on high-order moments. It serves as a scalable alternative for WoW in comparing datasets, shapes, and images.

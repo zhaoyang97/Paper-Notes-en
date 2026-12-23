@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c681c85da7f76bcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # DICE-Bench: Evaluating the Tool-Use Capabilities of Large Language Models in Multi-Round, Multi-Party Dialogues
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: c681c85da7f76bcc
 **Code**: [snuhcc/DICE-Bench](https://github.com/snuhcc/DICE-Bench)  
 **Area**: LLM / NLP  
 **Keywords**: function-calling, benchmark, multi-party dialogue, multi-round, tool-use evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult/](https://en.papernotes.org/ACL2025/llm_nlp/dice-bench_evaluating_the_tool-use_capabilities_of_large_language_models_in_mult/)  
 
 ## TL;DR
 

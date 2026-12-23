@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c0c51757aaae18f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/robot-r1_reinforcement_learning_for_enhanced_embodied_reasoning_in_robotics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/robot-r1_reinforcement_learning_for_enhanced_embodied_reasoning_in_robotics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robot-R1: Reinforcement Learning for Enhanced Embodied Reasoning in Robotics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00070](https://arxiv.org/abs/2506.00070)  
 **Code**: [GitHub](https://github.com/hiyouga/EasyR1)  
 **Area**: Reinforcement Learning
-**Keywords**: Embodied Reasoning, Reinforcement Learning, Robot Control, GRPO, Large Vision-Language Models
+**Keywords**: Embodied Reasoning, Reinforcement Learning, Robot Control, GRPO, Large Vision-Language Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/robot-r1_reinforcement_learning_for_enhanced_embodied_reasoning_in_robotics/](https://en.papernotes.org/NeurIPS2025/robotics/robot-r1_reinforcement_learning_for_enhanced_embodied_reasoning_in_robotics/)  
 
 ## TL;DR
 

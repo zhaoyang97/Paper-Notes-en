@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0eff314da8a2a3f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alloc-MoE: Budget-Aware Expert Activation Allocation for Efficient Mixture-of-Experts Inference
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08133](https://arxiv.org/abs/2604.08133)  
 **Code**: None  
 **Area**: LLM Efficiency / MoE Inference  
-**Keywords**: Mixture-of-Experts, expert activation budget, dynamic programming, token-level redistribution, inference acceleration
+**Keywords**: Mixture-of-Experts, expert activation budget, dynamic programming, token-level redistribution, inference acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/](https://en.papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/)  
 
 ## TL;DR
 The "number of activated experts" in MoE inference is abstracted as a global budget $B$. Optimal Top-K allocation is performed across layers via dynamic programming (Alloc-L), followed by token-level redistribution using global Top-$(K \cdot T)$ selection (Alloc-T). This approach halves the activation budget of DeepSeek-V2-Lite while maintaining accuracy, achieving a 1.15× speedup in prefill and a 1.34× speedup in decode.

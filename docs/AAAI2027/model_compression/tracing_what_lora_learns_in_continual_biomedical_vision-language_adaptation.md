@@ -12,12 +12,16 @@ tags:
 content_hash: f623f194aad615eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/tracing_what_lora_learns_in_continual_biomedical_vision-language_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/tracing_what_lora_learns_in_continual_biomedical_vision-language_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracing What LoRA Learns in Continual Biomedical Vision-Language Adaptation
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.07248](https://arxiv.org/abs/2612.07248)  
 **Area**: Model Compression  
 **Keywords**: continual learning, low-rank adaptation, residual memory, vision-language models  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/tracing_what_lora_learns_in_continual_biomedical_vision-language_adaptation/](https://en.papernotes.org/AAAI2027/model_compression/tracing_what_lora_learns_in_continual_biomedical_vision-language_adaptation/)  
 
 ## TL;DR
 

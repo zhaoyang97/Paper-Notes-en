@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94a6533bda05d170
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Localizing Memorized Regions in Diffusion Models via Coordinate-Wise Curvature Differences
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26756](https://arxiv.org/abs/2605.26756)  
 **Code**: https://github.com/Gwangho99/mem-curv-diff  
 **Area**: AI Safety / Diffusion Model Memorization / Privacy & Copyright  
-**Keywords**: Diffusion Model Memorization, Local Memory Localization, Curvature Difference, Score Difference, Fisher Information
+**Keywords**: Diffusion Model Memorization, Local Memory Localization, Curvature Difference, Score Difference, Fisher Information  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/](https://en.papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/)  
 
 ## TL;DR
 This paper characterizes "local memory in diffusion models" as **variance collapse (high curvature)** of log-density on specific coordinates. By computing the **coordinate-wise curvature difference** between a conditional model and an underfitted baseline (unconditional model or early checkpoint), the method subtracts "pseudo-memory" caused by the inherent low variance of the data manifold. This isolates **overfitting-driven memorized regions**, improving localization IoU on Stable Diffusion ground-truth masks from 0.75 (BE) to approximately 0.92.

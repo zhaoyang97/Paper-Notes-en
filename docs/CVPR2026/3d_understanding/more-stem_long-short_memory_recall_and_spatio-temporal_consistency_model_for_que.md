@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42e746a02db1edea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/) for clean math rendering, diagrams, and cross-venue search.
+
 # MORE-STEM: Long-Short MemOry REcall and Spatio-TEmporal Consistency Model for Query-Driven 3D/4D Point Cloud Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MORE-STEM_Long-Short_MemOry_REcall_and_Spatio-TEmporal_Consistency_Model_for_Query-Driven_CVPR_2026_paper.html)  
 **Code**: None (Not released)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 4D Point Cloud Segmentation, Instruction Segmentation, Spatio-Temporal Consistency, Memory Mechanism, Cross-Modal Alignment
+**Keywords**: 4D Point Cloud Segmentation, Instruction Segmentation, Spatio-Temporal Consistency, Memory Mechanism, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/](https://en.papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/)  
 
 ## TL;DR
 Addressing the limitation that language-driven 3D segmentation only handles static single frames and fails to understand dynamic scenes, MORE-STEM extends query-driven segmentation from 3D to 4D point cloud sequences. It integrates cross-frame text-visual alignment, spatio-temporal consistency modeling (State Space Model + Sparse Transformer), and long-short term memory recall. Additionally, it introduces InstructKITTI, the first outdoor 3D/4D instruction segmentation benchmark, achieving new SOTA performance across instruction, referring, and semantic segmentation tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a345ea80f60b6de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edit-aware RAW Reconstruction
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.05859](https://arxiv.org/abs/2512.05859)  
 **Code**: To be confirmed  
 **Area**: Image Restoration / ISP / RAW Reconstruction  
-**Keywords**: RAW reconstruction, differentiable ISP, edit-aware loss, photo post-processing, plug-and-play loss
+**Keywords**: RAW reconstruction, differentiable ISP, edit-aware loss, photo post-processing, plug-and-play loss  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/](https://en.papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/)  
 
 ## TL;DR
 Addressing the mismatch where the true objective of RAW reconstruction is downstream post-editing while existing methods only optimize pixel-wise RAW fidelity, this paper proposes a plug-and-play **edit-aware loss**. By utilizing a differentiable, modular, and randomly parameterized simplified ISP to render both ground truth and reconstructed RAW to sRGB for error calculation, the reconstruction results become more robust under various rendering styles and edits, achieving an sRGB PSNR gain of up to 1.5–2 dB under multiple editing conditions.

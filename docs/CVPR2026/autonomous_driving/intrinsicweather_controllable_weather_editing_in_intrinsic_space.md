@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc780d682f59a2c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/intrinsicweather_controllable_weather_editing_in_intrinsic_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/intrinsicweather_controllable_weather_editing_in_intrinsic_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # IntrinsicWeather: Controllable Weather Editing in Intrinsic Space
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.06982](https://arxiv.org/abs/2508.06982)  
 **Code**: https://yixinzhu042.github.io/IntrinsicWeather/ (Project Page)  
 **Area**: Autonomous Driving / Diffusion Models / Inverse Rendering  
-**Keywords**: Weather Editing, Intrinsic space decomposition, Inverse rendering, Diffusion priors, Autonomous driving perception
+**Keywords**: Weather Editing, Intrinsic space decomposition, Inverse rendering, Diffusion priors, Autonomous driving perception  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/intrinsicweather_controllable_weather_editing_in_intrinsic_space/](https://en.papernotes.org/CVPR2026/autonomous_driving/intrinsicweather_controllable_weather_editing_in_intrinsic_space/)  
 
 ## TL;DR
 Diffusion models are utilized to decompose images into intrinsic maps consisting of "weather-invariant material/geometry + weather-dependent illumination." Target weather is then re-rendered in the intrinsic space using text prompts. This approach achieves fine-grained controllable weather editing while preserving scene material and geometry, outperforming SOTA in inverse rendering PSNR by over 10 dB and significantly enhancing the robustness of downstream detection/segmentation in adverse weather.

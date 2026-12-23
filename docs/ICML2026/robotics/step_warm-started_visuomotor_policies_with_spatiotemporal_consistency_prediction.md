@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: def0176d057f3656
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEP: Warm-Started Visuomotor Policies with Spatiotemporal Consistency Prediction
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: def0176d057f3656
 **Code**: <https://github.com/Kimho666/STEP>  
 **Area**: Robotics / Embodied AI / Diffusion Policy Acceleration  
 **Keywords**: diffusion policy, warm-start, spatiotemporal consistency, local contraction, velocity-aware perturbation  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/](https://en.papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/)  
 
 ## TL;DR
 STEP attaches a lightweight Transformer predictor ("previous action history + current observation → next action") to the diffusion policy. Its output serves as a denoising starting point (warm-start), compressing 100 denoising steps to 2. It also includes a "velocity-aware" execution deadlock defense mechanism that injects noise when action changes are too small. It outperforms BRIDGER/DDIM by an average of 21.6% / 27.5% in success rate across 9 simulation and 2 real-robot tasks.

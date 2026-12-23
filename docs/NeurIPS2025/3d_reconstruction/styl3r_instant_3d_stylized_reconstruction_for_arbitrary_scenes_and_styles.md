@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaf4e5e43b75585c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Styl3R: Instant 3D Stylized Reconstruction for Arbitrary Scenes and Styles
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.21060](https://arxiv.org/abs/2505.21060)  
 **Code**: [Project Page](https://styl3r.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D stylization, Gaussian splatting, feed-forward reconstruction, multi-view consistency, dual-branch architecture
+**Keywords**: 3D stylization, Gaussian splatting, feed-forward reconstruction, multi-view consistency, dual-branch architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/)  
 
 ## TL;DR
 

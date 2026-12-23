@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f08bcce2fc948b8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/) for clean math rendering, diagrams, and cross-venue search.
+
 # Globscope: Toward a Global View of the Loss Landscape
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f08bcce2fc948b8b
 **Code**: None (Not provided in the paper)  
 **Area**: Optimization / Loss Landscape Analysis / Visualization  
 **Keywords**: Loss landscape, global visualization, autoencoder, merge tree, mode connectivity  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/](https://en.papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/)  
 
 ## TL;DR
 This work utilizes a **reversible autoencoder** to compress a set of independently trained networks (each flattened into a parameter vector) into a 2D latent space. A topological analysis (merge tree) is then performed on this latent space by treating "loss" as a scalar field. This provides the first global loss landscape visualization capable of accommodating **multiple minima/basins and their connectivity**, successfully reproducing theoretical phenomena such as mode connectivity and permutation symmetry (re-basin).

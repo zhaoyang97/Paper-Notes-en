@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffdf5694dd461d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/cns-bench_benchmarking_image_classifier_robustness_under_continuous_nuisance_shi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/cns-bench_benchmarking_image_classifier_robustness_under_continuous_nuisance_shi/) for clean math rendering, diagrams, and cross-venue search.
+
 # CNS-Bench: Benchmarking Image Classifier Robustness Under Continuous Nuisance Shifts
 
 **Conference**: ICCV2025  
 **arXiv**: [2507.17651](https://arxiv.org/abs/2507.17651)  
 **Code**: [odunkel/CNS-Bench](https://github.com/odunkel/CNS-Bench)  
 **Area**: Image Generation  
-**Keywords**: OOD Robustness, Continuous Nuisance Shifts, LoRA Adapters, Diffusion Models, Image Classifier Benchmarking
+**Keywords**: OOD Robustness, Continuous Nuisance Shifts, LoRA Adapters, Diffusion Models, Image Classifier Benchmarking  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/cns-bench_benchmarking_image_classifier_robustness_under_continuous_nuisance_shi/](https://en.papernotes.org/ICCV2025/image_generation/cns-bench_benchmarking_image_classifier_robustness_under_continuous_nuisance_shi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14e0e8fb5db93e2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/autofigure_generating_and_refining_publication-ready_scientific_illustrations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/autofigure_generating_and_refining_publication-ready_scientific_illustrations/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoFigure: Generating and Refining Publication-Ready Scientific Illustrations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03828](https://arxiv.org/abs/2602.03828)  
 **Code**: [https://github.com/ResearAI/AutoFigure](https://github.com/ResearAI/AutoFigure)  
 **Area**: Audio and Speech  
-**Keywords**: Scientific illustration generation, multi-agent framework, long-text understanding, FigureBench, VLM evaluation
+**Keywords**: Scientific illustration generation, multi-agent framework, long-text understanding, FigureBench, VLM evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/autofigure_generating_and_refining_publication-ready_scientific_illustrations/](https://en.papernotes.org/ICLR2026/llm_agent/autofigure_generating_and_refining_publication-ready_scientific_illustrations/)  
 
 ## TL;DR
 This paper proposes AutoFigure—the first Agent framework based on the "Reasoned Rendering" paradigm. By decoupling structural layout planning and aesthetic rendering into two stages, it automatically generates publication-quality scientific illustrations from long scientific texts. Supported by FigureBench (3,300 pairs), the first large-scale benchmark for systematic evaluation, 66.7% of the generated results were deemed suitable for camera-ready versions by the original authors.

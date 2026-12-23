@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85045f2a188e8b79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/) for clean math rendering, diagrams, and cross-venue search.
+
 # MolEditRL: Structure-Preserving Molecular Editing via Discrete Diffusion and Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=40QphlZ9fY](https://openreview.net/forum?id=40QphlZ9fY)  
 **Code**: TBD  
 **Area**: Computational Biology / Molecular Editing  
-**Keywords**: Molecular Editing, Discrete Graph Diffusion, Reinforcement Learning, Drug Design, Structure Preservation
+**Keywords**: Molecular Editing, Discrete Graph Diffusion, Reinforcement Learning, Drug Design, Structure Preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/](https://en.papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/)  
 
 ## TL;DR
 MolEditRL performs molecular editing directly on discrete molecular graphs: it employs graph-text conditional diffusion to learn target molecule reconstruction from source molecules and natural language instructions, followed by property optimization via reinforcement learning with structural constraints. This approach simultaneously improves editing success rates, structural similarity, and chemical distribution quality using fewer parameters.

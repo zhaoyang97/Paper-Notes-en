@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d43b6717280d3c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/lost_in_the_prompt_order_revealing_the_limitations_of_causal_attention_in_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/lost_in_the_prompt_order_revealing_the_limitations_of_causal_attention_in_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in the Prompt Order: Revealing the Limitations of Causal Attention in Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.14152](https://arxiv.org/abs/2601.14152)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: causal attention, prompt order sensitivity, multiple-choice QA, information bottleneck, mechanistic explanation
+**Keywords**: causal attention, prompt order sensitivity, multiple-choice QA, information bottleneck, mechanistic explanation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/lost_in_the_prompt_order_revealing_the_limitations_of_causal_attention_in_langua/](https://en.papernotes.org/ACL2026/llm_nlp/lost_in_the_prompt_order_revealing_the_limitations_of_causal_attention_in_langua/)  
 
 ## TL;DR
 

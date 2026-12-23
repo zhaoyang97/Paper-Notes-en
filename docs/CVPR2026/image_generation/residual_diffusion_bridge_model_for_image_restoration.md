@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a475208c155e7248
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual Diffusion Bridge Model for Image Restoration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.23116](https://arxiv.org/abs/2510.23116)  
 **Code**: https://github.com/MiliLab/RDBM (Available)  
 **Area**: Diffusion Models / Image Restoration  
-**Keywords**: Diffusion Bridge, Residual Modulation, Universal Image Restoration, Doob h-transform, Adaptive Noise Perturbation
+**Keywords**: Diffusion Bridge, Residual Modulation, Universal Image Restoration, Doob h-transform, Adaptive Noise Perturbation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/](https://en.papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/)  
 
 ## TL;DR
 This paper re-derives diffusion bridges as stochastic interpolations unified by a "mean-reverting OU process + Doob h-transform." It uses the **residual $\boldsymbol{\pi}=\mathbf{x}_0-\boldsymbol{\mu}$ of paired images to modulate noise injection and removal**, ensuring that the model only applies perturbations to degraded regions while protecting clean areas from iterative reconstruction. This approach achieves an average gain of 1.55 dB PSNR across five universal restoration tasks (deraining, low-light enhancement, desnowing, dehazing, and deblurring) while proving existing bridge models to be special cases of this framework.

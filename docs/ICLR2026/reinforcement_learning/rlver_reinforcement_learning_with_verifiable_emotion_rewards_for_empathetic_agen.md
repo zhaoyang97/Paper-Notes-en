@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8de0f3f310e428ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P7wBg0vPTh](https://openreview.net/forum?id=P7wBg0vPTh)  
 **Code**: https://github.com/Tencent/DigitalHuman/tree/main/RLVER  
 **Area**: Alignment RLHF / Reinforcement Learning / Empathetic Conversation  
-**Keywords**: Verifiable rewards, emotion rewards, empathetic agents, user simulator, PPO/GRPO
+**Keywords**: Verifiable rewards, emotion rewards, empathetic agents, user simulator, PPO/GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/)  
 
 ## TL;DR
 RLVER treats a "sentient user simulator" with self-consistent emotion updates as an RL environment, using the emotion scores provided by the simulated user at the end of multi-turn dialogues as verifiable rewards to train LLMs end-to-end for empathy. This approach allows Qwen2.5-7B-Instruct to improve from 13.3 to 79.2 on the Sentient Benchmark, approaching top-tier closed-source models with almost no loss in math or coding abilities.

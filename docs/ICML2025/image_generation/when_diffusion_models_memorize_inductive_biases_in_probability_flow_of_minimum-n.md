@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 99fd4b4dc9f0c0a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Diffusion Models Memorize: Inductive Biases in Probability Flow of Minimum-Norm Shallow Neural Nets
 
 **Conference**: ICML2025  
 **arXiv**: [2506.19031](https://arxiv.org/abs/2506.19031)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Memorization, Probability Flow ODE, Minimum-Norm, Shallow ReLU Networks, Inductive Bias, Score Flow
+**Keywords**: Diffusion Models, Memorization, Probability Flow ODE, Minimum-Norm, Shallow ReLU Networks, Inductive Bias, Score Flow  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/](https://en.papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/)  
 
 ## TL;DR
 This work theoretically analyzes the convergence behavior of probability flows in diffusion models driven by minimum $\ell^2$-norm shallow ReLU denoisers. It proves that the probability flow can converge to training samples (memorization), sums of training samples ("virtual points"), or manifold points on the boundary of a hyperbox (generalization), with the "early stopping" effect of the diffusion time scheduler determining the convergence target.

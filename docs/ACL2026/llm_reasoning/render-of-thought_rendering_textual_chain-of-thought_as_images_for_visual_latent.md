@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4051541a57880efc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/render-of-thought_rendering_textual_chain-of-thought_as_images_for_visual_latent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/render-of-thought_rendering_textual_chain-of-thought_as_images_for_visual_latent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.14750](https://arxiv.org/abs/2601.14750)  
 **Code**: [TencentBAC/RoT](https://github.com/TencentBAC/RoT)  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought Compression, Visual Latent Space Reasoning, Text-to-Image Rendering, CoT Token Compression, Self-distillation
+**Keywords**: Chain-of-Thought Compression, Visual Latent Space Reasoning, Text-to-Image Rendering, CoT Token Compression, Self-distillation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/render-of-thought_rendering_textual_chain-of-thought_as_images_for_visual_latent/](https://en.papernotes.org/ACL2026/llm_reasoning/render-of-thought_rendering_textual_chain-of-thought_as_images_for_visual_latent/)  
 
 ## TL;DR
 

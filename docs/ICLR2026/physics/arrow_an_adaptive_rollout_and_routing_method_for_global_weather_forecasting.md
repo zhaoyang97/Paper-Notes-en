@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 456889c755993091
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARROW: An Adaptive Rollout and Routing Method for Global Weather Forecasting
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 456889c755993091
 **Code**: https://github.com/decisionintelligence/ARROW  
 **Area**: Physical Modeling / Global Weather Forecasting / Atmospheric Dynamics  
 **Keywords**: Global weather forecasting, adaptive rollout, multi-time scale modeling, Mixture-of-Experts, RL scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/](https://en.papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/)  
 
 ## TL;DR
 ARROW redesigns both the "next-step prediction model" and the "long-term autoregressive rollout strategy" in global weather forecasting: it unifies 6/12/24-hour scales using a multi-interval prediction model and employs a DQN scheduler to adaptively select the next jump based on current weather states, simultaneously reducing error accumulation and preserving fine-grained atmospheric variations in mid-to-long-term forecasts.

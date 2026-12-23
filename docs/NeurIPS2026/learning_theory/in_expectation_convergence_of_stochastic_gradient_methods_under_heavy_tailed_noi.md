@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: cb9e76ceebed070f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Expectation Convergence of Stochastic Gradient Methods under Heavy-Tailed Noise
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.00520](https://arxiv.org/abs/2606.00520)  
 **Area**: Learning Theory  
-**Keywords**: heavy-tailed noise, stochastic gradient descent, stochastic mirror descent, in-expectation convergence, nonconvex optimization
+**Keywords**: heavy-tailed noise, stochastic gradient descent, stochastic mirror descent, in-expectation convergence, nonconvex optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/](https://en.papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/)  
 
 ## TL;DR
 Addressing the long-standing theoretical dilemma where classical stochastic gradient methods are widely believed to diverge under heavy-tailed noise ($p$-th moment bounded for $p \in (1,2]$), this work introduces a novel three-step analysis framework that establishes optimal in-expectation convergence rates for SMD, ASMD, SGD, and SGDM in both convex and nonconvex settings without algorithmic modifications or domain compactness.

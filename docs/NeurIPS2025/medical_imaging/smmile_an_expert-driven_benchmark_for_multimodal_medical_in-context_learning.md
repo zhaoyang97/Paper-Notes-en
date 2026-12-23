@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60947d8351c2eea4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/smmile_an_expert-driven_benchmark_for_multimodal_medical_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/smmile_an_expert-driven_benchmark_for_multimodal_medical_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMMILE: An Expert-Driven Benchmark for Multimodal Medical In-Context Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.21355](https://arxiv.org/abs/2506.21355)  
 **Code**: [Project Page](https://smmile-benchmark.github.io)  
 **Area**: Medical Imaging / Multimodal Learning
-**Keywords**: Multimodal In-Context Learning, Medical Benchmark, Multimodal Large Language Models, In-Context Example Quality, Recency Bias
+**Keywords**: Multimodal In-Context Learning, Medical Benchmark, Multimodal Large Language Models, In-Context Example Quality, Recency Bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/smmile_an_expert-driven_benchmark_for_multimodal_medical_in-context_learning/](https://en.papernotes.org/NeurIPS2025/medical_imaging/smmile_an_expert-driven_benchmark_for_multimodal_medical_in-context_learning/)  
 
 ## TL;DR
 

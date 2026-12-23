@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 39b307519b109687
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Biologically Plausible Dense Associative Memory with Exponential Capacity
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mRZOayQL1i](https://openreview.net/forum?id=mRZOayQL1i)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Associative Memory / Computational Neuroscience  
-**Keywords**: Dense Associative Memory, Modern Hopfield Networks, Exponential Capacity, Distributed Representation, Biological Plausibility
+**Keywords**: Dense Associative Memory, Modern Hopfield Networks, Exponential Capacity, Distributed Representation, Biological Plausibility  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/](https://en.papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/)  
 
 ## TL;DR
 By replacing the "winner-take-all" activation in the hidden layer of a dual-layer associative memory with a thresholded step activation, hidden neurons can participate in multiple memories simultaneously (distributed representation). This increases storage capacity from "linear in the number of hidden neurons" to "exponential in the number of hidden neurons" ($2^{N_h}$). The model was validated on MNIST/CIFAR-10, demonstrating the ability to store tens of thousands of highly correlated images while maintaining biological plausibility.

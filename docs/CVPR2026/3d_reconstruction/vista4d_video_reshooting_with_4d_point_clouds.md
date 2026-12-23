@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6969b475d35468de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vista4D: Video Reshooting with 4D Point Clouds
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.21915](https://arxiv.org/abs/2604.21915)  
 **Code**: https://eyeline-labs.github.io/Vista4D (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Video Reshooting, 4D Point Clouds, Novel View Video Synthesis, Camera Control, Video Diffusion Models
+**Keywords**: Video Reshooting, 4D Point Clouds, Novel View Video Synthesis, Camera Control, Video Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/](https://en.papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/)  
 
 ## TL;DR
 Vista4D lifts input videos into "temporally persistent" 4D point clouds where static pixels are preserved across time. By rendering these clouds from a target camera and feeding them into a fine-tuned video diffusion model alongside the source video, it "reshoots" the scene from new angles while preserving dynamics. The model is trained on noisy multi-view data to ensure robustness against real-world 4D reconstruction artifacts.

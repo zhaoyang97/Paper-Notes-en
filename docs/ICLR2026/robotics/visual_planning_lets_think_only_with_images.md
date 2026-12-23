@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f36e11eb018e3761
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/visual_planning_lets_think_only_with_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/visual_planning_lets_think_only_with_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Planning: Let's Think Only with Images
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2505.11409](https://arxiv.org/abs/2505.11409)  
 **Code**: [GitHub](https://github.com/yix8/VisualPlanning)  
 **Area**: Robotics  
-**Keywords**: Visual Planning, Pure Visual Reasoning, Large Vision Model, GRPO, Reinforcement Learning, Navigation
+**Keywords**: Visual Planning, Pure Visual Reasoning, Large Vision Model, GRPO, Reinforcement Learning, Navigation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/visual_planning_lets_think_only_with_images/](https://en.papernotes.org/ICLR2026/robotics/visual_planning_lets_think_only_with_images/)  
 
 ## TL;DR
 

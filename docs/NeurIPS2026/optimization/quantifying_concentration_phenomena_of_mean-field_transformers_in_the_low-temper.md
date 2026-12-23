@@ -12,13 +12,17 @@ tags:
   - "Laplace Principle"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Concentration Phenomena of Mean-Field Transformers in the Low-Temperature Regime
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.10931](https://arxiv.org/abs/2605.10931)  
 **OpenReview**: [https://openreview.net/forum?id=tLcRuEazgY](https://openreview.net/forum?id=tLcRuEazgY)  
 **Area**: Optimization & Theory  
-**Keywords**: mean-field limit, self-attention dynamics, Wasserstein distance, low-temperature regime, Laplace principle
+**Keywords**: mean-field limit, self-attention dynamics, Wasserstein distance, low-temperature regime, Laplace principle  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/](https://en.papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/)  
 
 ## TL;DR
 This paper rigorously characterizes the inference dynamics of deep transformers via continuous-time mean-field continuity equations, establishing the first non-asymptotic Wasserstein convergence bound toward the push-forward projection $\Pi_\sharp \rho_0$ on the dominant eigenspace of $VB^\top$ within $t \lesssim \mathcal{O}(\log \beta)$, and uncovering a terminal phase transition governed by the spectrum of $V$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57e7296ee9a40438
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/v-attack_targeting_disentangled_value_features_for_controllable_adversarial_atta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/v-attack_targeting_disentangled_value_features_for_controllable_adversarial_atta/) for clean math rendering, diagrams, and cross-venue search.
+
 # V-Attack: Targeting Disentangled Value Features for Controllable Adversarial Attacks on LVLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.20223](https://arxiv.org/abs/2511.20223)  
 **Code**: [GitHub](https://github.com/Summu77/V-Attack)  
 **Area**: Safety  
-**Keywords**: Adversarial Attack, Large Vision-Language Models, Value Features, Semantic Manipulation, Controllable Attack
+**Keywords**: Adversarial Attack, Large Vision-Language Models, Value Features, Semantic Manipulation, Controllable Attack  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/v-attack_targeting_disentangled_value_features_for_controllable_adversarial_atta/](https://en.papernotes.org/CVPR2026/llm_safety/v-attack_targeting_disentangled_value_features_for_controllable_adversarial_atta/)  
 
 ## TL;DR
 

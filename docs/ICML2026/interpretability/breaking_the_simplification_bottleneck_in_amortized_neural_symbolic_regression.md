@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ec1eb8cd87d06544
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/breaking_the_simplification_bottleneck_in_amortized_neural_symbolic_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/breaking_the_simplification_bottleneck_in_amortized_neural_symbolic_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Simplification Bottleneck in Amortized Neural Symbolic Regression
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ec1eb8cd87d06544
 **Code**: https://github.com/psaegert/flash-ansr  
 **Area**: Interpretability  
 **Keywords**: Symbolic Regression, Expression Simplification, Transformer, Amortized Inference, Scientific Discovery  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/breaking_the_simplification_bottleneck_in_amortized_neural_symbolic_regression/](https://en.papernotes.org/ICML2026/interpretability/breaking_the_simplification_bottleneck_in_amortized_neural_symbolic_regression/)  
 
 ## TL;DR
 

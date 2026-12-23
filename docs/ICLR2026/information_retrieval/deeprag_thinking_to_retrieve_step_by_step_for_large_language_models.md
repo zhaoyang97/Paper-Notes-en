@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da184db3c173db39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/deeprag_thinking_to_retrieve_step_by_step_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/deeprag_thinking_to_retrieve_step_by_step_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepRAG: Thinking to Retrieve Step by Step for Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VI2YaggHIF](https://openreview.net/forum?id=VI2YaggHIF)  
 **Code**: https://github.com/icip-cas/DeepRAG  
 **Area**: Information Retrieval / Retrieval-Augmented Generation (RAG) / LLM Reasoning  
-**Keywords**: Adaptive Retrieval, Retrieval-Augmented Generation, Knowledge Boundaries, Markov Decision Process, Reinforcement Learning
+**Keywords**: Adaptive Retrieval, Retrieval-Augmented Generation, Knowledge Boundaries, Markov Decision Process, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/deeprag_thinking_to_retrieve_step_by_step_for_large_language_models/](https://en.papernotes.org/ICLR2026/information_retrieval/deeprag_thinking_to_retrieve_step_by_step_for_large_language_models/)  
 
 ## TL;DR
 DeepRAG formalizes the "reasoning while retrieving" process as a Markov Decision Process (MDP). It enables LLMs to autonomously decide whether to "use internal knowledge or perform external retrieval" for each sub-problem during step-by-step problem decomposition. Through a three-step pipeline—binary tree search for data synthesis, imitation learning, and calibration training—DeepRAG achieves a 25.41% relative improvement in answer accuracy across five QA datasets while significantly reducing retrieval frequency.

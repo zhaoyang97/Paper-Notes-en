@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5673cec05ff085ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiscoverLLM: From Executing Intents to Discovering Them
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03429](https://arxiv.org/abs/2602.03429)  
 **Code**: https://taesookim.com/discoverllm  
 **Area**: LLM (Other)  
-**Keywords**: Intent Discovery, Multi-turn Dialogue, User Simulator, RLHF, Collaborative Creation
+**Keywords**: Intent Discovery, Multi-turn Dialogue, User Simulator, RLHF, Collaborative Creation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/](https://en.papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/)  
 
 ## TL;DR
 DiscoverLLM formalizes the scenario where "the user has not clearly defined their goals" as a progressive discovery process within a hierarchical intent tree. By using a rewardable hierarchical user simulator, the model is trained to actively explore divergently when goals are unclear and converge for execution when they are clarified. On creative writing, technical writing, and SVG tasks, the method achieves a +10% improvement in satisfaction and a -40% reduction in dialogue length compared to baselines like CollabLLM.

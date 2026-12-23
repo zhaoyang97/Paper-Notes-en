@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70c665f57b0aec29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Coarse-to-Fine Robot Manipulation via Language-Aligned 3D Keypoints
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23575](https://arxiv.org/abs/2509.23575)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Robot Manipulation, Coarse-to-Fine Policy, 3D Keypoints, VLM Fine-tuning, Language Grounding
+**Keywords**: Robot Manipulation, Coarse-to-Fine Policy, 3D Keypoints, VLM Fine-tuning, Language Grounding  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/](https://en.papernotes.org/ICLR2026/robotics/generalizable_coarse-to-fine_robot_manipulation_via_language-aligned_3d_keypoint/)  
 
 ## TL;DR
 

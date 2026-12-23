@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7b70a425fc5b21cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/personalized_text_generation_with_contrastive_activation_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/personalized_text_generation_with_contrastive_activation_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Text Generation with Contrastive Activation Steering
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 7b70a425fc5b21cc
 **Affiliations**: Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences; Northeastern University; University of Science and Technology of China; National University of Singapore  
 **Area**: LLM (Other)  
 **Keywords**: Personalized Generation, Style Vector, Contrastive Activation Steering, Training-free Framework, LoRA Alternative  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/personalized_text_generation_with_contrastive_activation_steering/](https://en.papernotes.org/ACL2025/llm_nlp/personalized_text_generation_with_contrastive_activation_steering/)  
 
 ## TL;DR
 

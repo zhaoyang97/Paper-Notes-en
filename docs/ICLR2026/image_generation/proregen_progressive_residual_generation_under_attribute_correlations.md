@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e39776a64fc01cbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProReGen: Progressive Residual Generation under Attribute Correlations
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e39776a64fc01cbe
 **Code**: https://github.com/ruby-stha/ProReGen_ICLR2026  
 **Area**: Image Generation  
 **Keywords**: Attribute Correlations, Conditional Generation, Residual Generation, Counterfactual Images, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/](https://en.papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/)  
 
 ## TL;DR
 ProReGen reformulates correlated attribute conditions $x_1, x_2$ into orthogonal components $x_1, \gamma$. It first trains a backbone generator using abundant majority samples, then learns residual generation layers using sparse minority samples, thereby improving the generation accuracy of conditional VAEs, GANs, and Diffusion Models on rare attribute combinations.

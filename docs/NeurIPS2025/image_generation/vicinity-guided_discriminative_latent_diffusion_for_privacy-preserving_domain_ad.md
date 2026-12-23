@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d52b790d159e3e87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/vicinity-guided_discriminative_latent_diffusion_for_privacy-preserving_domain_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/vicinity-guided_discriminative_latent_diffusion_for_privacy-preserving_domain_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vicinity-Guided Discriminative Latent Diffusion for Privacy-Preserving Domain Adaptation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00478](https://arxiv.org/abs/2510.00478)  
 **Code**: None  
 **Area**: Domain Adaptation / Image Generation
-**Keywords**: Latent diffusion models, source-free domain adaptation, privacy preservation, discriminative transfer, vicinity guidance
+**Keywords**: Latent diffusion models, source-free domain adaptation, privacy preservation, discriminative transfer, vicinity guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/vicinity-guided_discriminative_latent_diffusion_for_privacy-preserving_domain_ad/](https://en.papernotes.org/NeurIPS2025/image_generation/vicinity-guided_discriminative_latent_diffusion_for_privacy-preserving_domain_ad/)  
 
 ## TL;DR
 

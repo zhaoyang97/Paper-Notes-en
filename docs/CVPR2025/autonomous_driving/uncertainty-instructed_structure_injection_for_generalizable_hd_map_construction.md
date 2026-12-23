@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d78d0e61030a0d5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/uncertainty-instructed_structure_injection_for_generalizable_hd_map_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/uncertainty-instructed_structure_injection_for_generalizable_hd_map_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Instructed Structure Injection for Generalizable HD Map Construction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23109](https://arxiv.org/abs/2503.23109)  
 **Code**: [https://github.com/xiaolul2/UIGenMap](https://github.com/xiaolul2/UIGenMap)  
 **Area**: Autonomous Driving  
-**Keywords**: HD Map Construction, Uncertainty Estimation, Perspective View Structure Injection, Generalization Ability, Distillation
+**Keywords**: HD Map Construction, Uncertainty Estimation, Perspective View Structure Injection, Generalization Ability, Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/uncertainty-instructed_structure_injection_for_generalizable_hd_map_construction/](https://en.papernotes.org/CVPR2025/autonomous_driving/uncertainty-instructed_structure_injection_for_generalizable_hd_map_construction/)  
 
 ## TL;DR
 

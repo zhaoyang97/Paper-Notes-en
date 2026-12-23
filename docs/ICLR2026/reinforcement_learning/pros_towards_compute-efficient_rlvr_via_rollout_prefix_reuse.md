@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 297f65e20ba33e0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/) for clean math rendering, diagrams, and cross-venue search.
+
 # PROS: Towards Compute-Efficient RLVR via Rollout Prefix Reuse
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lz1SRTcnUb](https://openreview.net/forum?id=lz1SRTcnUb)  
 **Code**: To be confirmed  
 **Area**: LLM Inference / Reinforcement Learning / RLVR Efficiency  
-**Keywords**: RLVR, Prefix Reuse, Augmented Query, Hierarchical Bayes, Training Efficiency
+**Keywords**: RLVR, Prefix Reuse, Augmented Query, Hierarchical Bayes, Training Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/](https://en.papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/)  
 
 ## TL;DR
 PROS identifies that multiple rollouts for the same query are highly redundant in early reasoning steps. It constructs "Augmented Queries" by concatenating original queries with "valuable prefixes" from historical rollouts for reuse in subsequent iterations. This eliminates redundant compute and employs a hierarchical Bayesian model to estimate pass rates, prioritizing samples with pass rates near 0.5. PROS achieves higher accuracy than PPO/GRPO on AIME24/AMC23 with less wall-clock time.

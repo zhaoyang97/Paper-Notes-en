@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ed7d6add4c87a0c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/continuous-time_value_iteration_for_multi-agent_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/continuous-time_value_iteration_for_multi-agent_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous-Time Value Iteration for Multi-Agent Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ed7d6add4c87a0c6
 **Code**: Available (GitHub link)  
 **Area**: Reinforcement Learning  
 **Keywords**: continuous-time RL, MARL, HJB equation, PINN, value gradient iteration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/continuous-time_value_iteration_for_multi-agent_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/continuous-time_value_iteration_for_multi-agent_reinforcement_learning/)  
 
 ## TL;DR
 The authors propose the VIP (Value Iteration via PINN) framework, which marks the first use of Physics-Informed Neural Networks (PINNs) to solve the HJB partial differential equations in continuous-time multi-agent reinforcement learning. By introducing a Value Gradient Iteration (VGI) module to iteratively refine value gradients, the method consistently outperforms both discrete-time and continuous-time baselines on continuous-time MPE and MuJoCo multi-agent tasks.

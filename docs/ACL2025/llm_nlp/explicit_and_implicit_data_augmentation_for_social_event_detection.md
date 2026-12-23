@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: e98ce3d51b491ce6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/explicit_and_implicit_data_augmentation_for_social_event_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/explicit_and_implicit_data_augmentation_for_social_event_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explicit and Implicit Data Augmentation for Social Event Detection
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/explicit_and_implicit_data_augmentation_for_social_event_detection/](https://en.papernotes.org/ACL2025/llm_nlp/explicit_and_implicit_data_augmentation_for_social_event_detection/)  
 
 | Property | Content |
 |------|------|

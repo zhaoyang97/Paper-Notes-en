@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3cd32e23a6451cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/cube_bspline_3d_faces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/cube_bspline_3d_faces/) for clean math rendering, diagrams, and cross-venue search.
+
 # CUBE: Representing 3D Faces with Learnable B-Spline Volumes
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.12894](https://arxiv.org/abs/2604.12894)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: B-spline Volumes, Face Representation, Scan Registration, Local Control, Geometric Editing
+**Keywords**: B-spline Volumes, Face Representation, Scan Registration, Local Control, Geometric Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/cube_bspline_3d_faces/](https://en.papernotes.org/CVPR2026/human_understanding/cube_bspline_3d_faces/)  
 
 ## TL;DR
 

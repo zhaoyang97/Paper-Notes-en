@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 95125622d9f7b638
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph of Records: Boosting Retrieval Augmented Generation for Long-context Summarization with Graphs
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 95125622d9f7b638
 **Code**: [https://github.com/ulab-uiuc/GoR](https://github.com/ulab-uiuc/GoR)  
 **Area**: Information Retrieval  
 **Keywords**: RAG, Graph Neural Networks, Long-Context Summarization, Historical Response Utilization, BERTScore Objective  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/](https://en.papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/)  
 
 ## TL;DR
 

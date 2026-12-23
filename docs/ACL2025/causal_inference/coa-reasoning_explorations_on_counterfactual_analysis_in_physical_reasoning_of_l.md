@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 30daf2f719586527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoA-Reasoning: Explorations on Counterfactual Analysis in Physical Reasoning of LVLMs
 
 **Conference**: ACL 2025  
 **Area**: Causal Reasoning  
-**Keywords**: Counterfactual Reasoning, Physical Reasoning, Large Vision-Language Models, Causal Analysis, Visual Commonsense
+**Keywords**: Counterfactual Reasoning, Physical Reasoning, Large Vision-Language Models, Causal Analysis, Visual Commonsense  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/](https://en.papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/)  
 
 ## TL;DR
 This paper proposes the CoA-Reasoning framework to systematically evaluate and enhance the causal understanding of Large Vision-Language Models (LVLMs) in physical world reasoning by constructing counterfactual scenarios, revealing significant limitations of existing models in counterfactual physical reasoning.

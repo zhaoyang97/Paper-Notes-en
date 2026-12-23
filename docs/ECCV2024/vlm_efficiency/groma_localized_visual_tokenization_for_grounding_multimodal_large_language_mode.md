@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23f3b4fa3310c11e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Groma: Localized Visual Tokenization for Grounding Multimodal Large Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.13013](https://arxiv.org/abs/2404.13013)  
 **Code**: [https://groma-mllm.github.io/](https://groma-mllm.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: visual grounding, Region Tokenization, Grounding, Referring, Multimodal Large Language Models
+**Keywords**: visual grounding, Region Tokenization, Grounding, Referring, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/](https://en.papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/)  
 
 ## TL;DR
 

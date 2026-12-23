@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f4f9f17187a6332
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.24171](https://arxiv.org/abs/2604.24171)  
 **Code**: None  
 **Area**: Image Generation / Visual Text Generation / Reinforcement Learning Alignment  
-**Keywords**: Visual Text Generation, GRPO, Pareto Optimality, Multi-Reward Alignment, Curriculum Learning
+**Keywords**: Visual Text Generation, GRPO, Pareto Optimality, Multi-Reward Alignment, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/](https://en.papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/)  
 
 ## TL;DR
 Addressing the conflict between "text accuracy" and "overall image harmony/aesthetics" in visual text generation, POCA reformulates GRPO multi-reward alignment as a multi-objective optimization problem. It utilizes bi-directional Pareto ranking in the joint reward space to select non-dominated (good) and dominated (poor) samples as positive and negative signals. Combined with an adaptive curriculum based on the ECDF of OCR rewards to arrange training data from "easy to difficult," it simultaneously improves Sen.ACC, CLIP, and HPS on the AnyText-benchmark.

@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 003344aa16a6a545
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Patient-Zero: Scaling Synthetic Patient Agents to Real-World Distributions without Real Patient Data
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1149/)  
 **Code**: [https://github.com/thu-unicorn/Patient-Zero](https://github.com/thu-unicorn/Patient-Zero)  
 **Area**: Medical NLP  
-**Keywords**: Virtual Patient Agents, Ab Initio EHR Synthesis, Dual-Track Cognitive Memory, NLI Logic Verification, Epidemiological Distribution Alignment
+**Keywords**: Virtual Patient Agents, Ab Initio EHR Synthesis, Dual-Track Cognitive Memory, NLI Logic Verification, Epidemiological Distribution Alignment  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/](https://en.papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_di/)  
 
 ## TL;DR
 Patient-Zero presents an ab initio patient simulation framework that generates clinically realistic and diverse patient agents entirely from medical knowledge without touching real patient data, resolving the privacy-diversity bottleneck and overcoming the Stability-Plasticity Dilemma in dynamic medical dialogue through a Dual-Track Cognitive Memory System with real-time NLI verification.

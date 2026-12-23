@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cefa44272a818a0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/anchormem_anchored_facts_with_associative_contexts_for_building_memory_in_large_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/anchormem_anchored_facts_with_associative_contexts_for_building_memory_in_large_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnchorMem: Anchored Facts with Associative Contexts for Building Memory in Large Language Models
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: cefa44272a818a0d
 **Code**: [https://github.com/RayNeo-AI-2025/AnchorMem](https://github.com/RayNeo-AI-2025/AnchorMem)  
 **Area**: LLM Evaluation  
 **Keywords**: LLM Memory, Atomic Facts, Associative Event Graph, Retrieval-Augmented Generation, Long-term Conversation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/anchormem_anchored_facts_with_associative_contexts_for_building_memory_in_large_/](https://en.papernotes.org/ACL2026/llm_agent/anchormem_anchored_facts_with_associative_contexts_for_building_memory_in_large_/)  
 
 ## TL;DR
 

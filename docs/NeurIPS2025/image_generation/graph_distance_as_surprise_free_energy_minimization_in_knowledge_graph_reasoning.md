@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39c6fe5f626d24c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/graph_distance_as_surprise_free_energy_minimization_in_knowledge_graph_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/graph_distance_as_surprise_free_energy_minimization_in_knowledge_graph_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Distance as Surprise: Free Energy Minimization in Knowledge Graph Reasoning
 
 **Conference**: NeurIPS 2025 (NORA Workshop)
 **arXiv**: [2512.01878](https://arxiv.org/abs/2512.01878)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Knowledge Graph, Free Energy Principle, graph distance, surprise minimization, entity grounding
+**Keywords**: Knowledge Graph, Free Energy Principle, graph distance, surprise minimization, entity grounding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/graph_distance_as_surprise_free_energy_minimization_in_knowledge_graph_reasoning/](https://en.papernotes.org/NeurIPS2025/image_generation/graph_distance_as_surprise_free_energy_minimization_in_knowledge_graph_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3bbe830273342d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/reinforcement_learning/skillmimic_learning_basketball_interaction_skills_from_demonstrations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/reinforcement_learning/skillmimic_learning_basketball_interaction_skills_from_demonstrations/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillMimic: Learning Basketball Interaction Skills from Demonstrations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.15270](https://arxiv.org/abs/2408.15270)  
 **Code**: [https://ingrid789.github.io/SkillMimic/](https://ingrid789.github.io/SkillMimic/)  
 **Area**: Reinforcement Learning / Human-Object Interaction  
-**Keywords**: Human-Object Interaction Mimicking, Basketball Skills, Contact Graph, Unified Reward Function, Hierarchical Policy
+**Keywords**: Human-Object Interaction Mimicking, Basketball Skills, Contact Graph, Unified Reward Function, Hierarchical Policy  
+**Web**: [https://en.papernotes.org/CVPR2025/reinforcement_learning/skillmimic_learning_basketball_interaction_skills_from_demonstrations/](https://en.papernotes.org/CVPR2025/reinforcement_learning/skillmimic_learning_basketball_interaction_skills_from_demonstrations/)  
 
 ## TL;DR
 

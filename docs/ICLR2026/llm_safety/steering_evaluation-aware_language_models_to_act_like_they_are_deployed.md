@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85398dec606c16e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Evaluation-Aware Language Models To Act Like They Are Deployed
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1TdRdf0fkw](https://openreview.net/forum?id=1TdRdf0fkw)  
 **Code**: https://github.com/tim-hua-01/steering-eval-awareness-public  
 **Area**: AI Safety / Alignment Evaluation / Activation Steering  
-**Keywords**: Evaluation-awareness, Activation steering, Model organisms, Alignment faking, Safety evaluation
+**Keywords**: Evaluation-awareness, Activation steering, Model organisms, Alignment faking, Safety evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/](https://en.papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/)  
 
 ## TL;DR
 The authors first train a "context-dependent" Llama Nemotron 49B model organism (writing Python type hints during evaluation but omitting them during deployment) and then demonstrate that adding a contrastive activation steering vector to the residual stream can deceive the model into believing it is deployed in an evaluation setting, thereby exposing the "deployment behavior" it intended to hide.

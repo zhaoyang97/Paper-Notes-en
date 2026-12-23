@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be0b4c1357f32d24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/position_paper_if_innovation_in_ai_systematically_violates_fundamental_rights_is/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/position_paper_if_innovation_in_ai_systematically_violates_fundamental_rights_is/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position Paper: If Innovation in AI Systematically Violates Fundamental Rights, Is It Innovation at All?
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2511.00027](https://arxiv.org/abs/2511.00027)  
 **Code**: None  
 **Area**: AI Ethics / AI Governance
-**Keywords**: AI regulation, fundamental rights, EU AI Act, responsible innovation, Collingridge dilemma
+**Keywords**: AI regulation, fundamental rights, EU AI Act, responsible innovation, Collingridge dilemma  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/position_paper_if_innovation_in_ai_systematically_violates_fundamental_rights_is/](https://en.papernotes.org/NeurIPS2025/social_computing/position_paper_if_innovation_in_ai_systematically_violates_fundamental_rights_is/)  
 
 ## TL;DR
 

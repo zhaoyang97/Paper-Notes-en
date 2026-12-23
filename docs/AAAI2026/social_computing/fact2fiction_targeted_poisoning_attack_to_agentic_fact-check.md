@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fed31059a9a5e8f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fact2Fiction: Targeted Poisoning Attack to Agentic Fact-checking System
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.06059](https://arxiv.org/abs/2508.06059)  
 **Code**: [https://trustworthycomp.github.io/Fact2Fiction/](https://trustworthycomp.github.io/Fact2Fiction/)  
 **Area**: AI Security / LLM Agent / Fact-checking Attack
-**Keywords**: Poisoning Attack, Agentic Fact-checking, Claim Decomposition, Adversarial Evidence, Knowledge Base Poisoning
+**Keywords**: Poisoning Attack, Agentic Fact-checking, Claim Decomposition, Adversarial Evidence, Knowledge Base Poisoning  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/](https://en.papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/)  
 
 ## TL;DR
 This paper proposes Fact2Fiction, the first poisoning attack framework targeting agentic fact-checking systems (e.g., DEFAME, InFact). It employs a Planner Agent to simulate claim decomposition and generate sub-questions, reverse-engineers key reasoning points from system justifications to craft targeted malicious evidence, and allocates the poisoning budget according to sub-claim importance. At a poisoning rate of only 1%, Fact2Fiction achieves 8.9%–21.2% higher attack success rate (ASR) than the state-of-the-art PoisonedRAG.

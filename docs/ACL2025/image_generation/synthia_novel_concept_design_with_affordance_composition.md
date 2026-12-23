@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f4e012f619e2626
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthia: Novel Concept Design with Affordance Composition
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17793](https://arxiv.org/abs/2502.17793)  
 **Code**: Yes ([https://github.com/HyeonjeongHa/SYNTHIA](https://github.com/HyeonjeongHa/SYNTHIA))  
 **Area**: Other  
-**Keywords**: affordance, concept design, curriculum learning, contrastive learning, T2I models
+**Keywords**: affordance, concept design, curriculum learning, contrastive learning, T2I models  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/](https://en.papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/)  
 
 ## TL;DR
 

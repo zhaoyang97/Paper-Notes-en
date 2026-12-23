@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f21670fc7dc0bd9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards More Diverse and Challenging Pre-training for Point Cloud Learning: Self-Supervised Cross Reconstruction with Decoupled Views
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.01250](https://arxiv.org/abs/2509.01250)  
 **Code**: [GitHub](https://github.com/aHapBean/Point-PQAE)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Point cloud self-supervised learning, cross-view reconstruction, decoupled views, positional query, pre-training
+**Keywords**: Point cloud self-supervised learning, cross-view reconstruction, decoupled views, positional query, pre-training  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-/](https://en.papernotes.org/ICCV2025/self_supervised/towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-/)  
 
 ## TL;DR
 

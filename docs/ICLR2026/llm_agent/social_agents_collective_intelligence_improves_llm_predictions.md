@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b85a5e8798b9dfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Social Agents: Collective Intelligence Improves LLM Predictions
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 3b85a5e8798b9dfc
 **Project Page**: [https://behavior-in-the-wild.github.io/social-agents](https://behavior-in-the-wild.github.io/social-agents)  
 **Code**: To be confirmed (Paper released persona prediction datasets)  
 **Area**: Agent / Multi-agent / Behavior Prediction  
-**Keywords**: Wisdom of Crowds, Persona Agents, Multi-agent Ensemble, Behavior Prediction, Collective Decision Making
+**Keywords**: Wisdom of Crowds, Persona Agents, Multi-agent Ensemble, Behavior Prediction, Collective Decision Making  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/](https://en.papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/)  
 
 ## TL;DR
 This paper proposes **Social Agents**, which use different demographic/psychological personas to conditionalize a single LLM into a group of independent evaluators in a "virtual society." Each agent scores and provides rationales for stimuli (ads/webpages/videos), and these scores are aggregated by mean to bring the "Wisdom of Crowds" into LLMs. On 11 behavior prediction tasks, it achieves improvements of up to 164% on low-level tasks and 24% on high-level tasks relative to single LLM baselines, with an average improvement of 21.5% across 9 models.

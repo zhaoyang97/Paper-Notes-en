@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9678428fd3a207a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Properties of Diffusion Models for Perceptual Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.08034](https://arxiv.org/abs/2411.08034)  
 **Code**: [https://scaling-diffusion-perception.github.io](https://scaling-diffusion-perception.github.io)  
 **Area**: Others  
-**Keywords**: Diffusion Model Scaling, Depth Estimation, Optical Flow Prediction, Perceptual Tasks, Test-Time Compute
+**Keywords**: Diffusion Model Scaling, Depth Estimation, Optical Flow Prediction, Perceptual Tasks, Test-Time Compute  
+**Web**: [https://en.papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/](https://en.papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/)  
 
 ## TL;DR
 

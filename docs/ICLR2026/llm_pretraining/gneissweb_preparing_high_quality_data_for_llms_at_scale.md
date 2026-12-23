@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4b2743c2f038527f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # GneissWeb: Preparing High Quality Data for LLMs at Scale
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4b2743c2f038527f
 **Code**: [IBM/data-prep-kit](https://github.com/IBM/data-prep-kit) · [Dataset ibm-granite/GneissWeb](https://huggingface.co/datasets/ibm-granite/GneissWeb)  
 **Area**: LLM Pre-training / Dataset Construction  
 **Keywords**: Pre-training datasets, data quality filtering, deduplication, readability scoring, ensemble filtering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/](https://en.papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/)  
 
 ## TL;DR
 GneissWeb distills approximately 10T high-quality tokens from the 15T FineWeb dataset using "sharded exact substring deduplication + an ensemble of novel complementary quality filters." This allows a 7B model to outperform the FineWeb-trained version by an average of 2.73 percentage points across 11 benchmarks, filling the gap between "small but refined" (<5T) and "large but coarse" (>15T) datasets.

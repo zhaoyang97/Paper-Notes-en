@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: bf59e8557ae1b2ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/reefknot_a_comprehensive_benchmark_for_relation_hallucination_evaluation_analysi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/reefknot_a_comprehensive_benchmark_for_relation_hallucination_evaluation_analysi/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReefKnot: A Comprehensive Benchmark for Relation Hallucination Evaluation, Analysis and Mitigation in Multimodal Large Language Models
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: bf59e8557ae1b2ad
 - **Code**: [JackChen-seu/Reefknot](https://github.com/JackChen-seu/Reefknot)
 - **Area**: Multimodal VLM
 - **Keywords**: Relation Hallucination, Multimodal Large Language Models, Hallucination Benchmark, Confidence Calibration, Scene Graph
+- **Web**: [https://en.papernotes.org/ACL2025/hallucination/reefknot_a_comprehensive_benchmark_for_relation_hallucination_evaluation_analysi/](https://en.papernotes.org/ACL2025/hallucination/reefknot_a_comprehensive_benchmark_for_relation_hallucination_evaluation_analysi/)
 
 ## TL;DR
 

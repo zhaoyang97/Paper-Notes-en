@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5d780e1a5bcadd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied Interpretability: Linking Causal Understanding to Generalization in Vision-Language-Action Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00321](https://arxiv.org/abs/2605.00321)  
 **Code**: None  
 **Area**: Embodied AI / VLA Interpretability / Causal Inference  
-**Keywords**: VLA Models, Intervention Saliency, Nuisance Mass Ratio, OOD Generalization, Markov Blanket
+**Keywords**: VLA Models, Intervention Saliency, Nuisance Mass Ratio, OOD Generalization, Markov Blanket  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/](https://en.papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/)  
 
 ## TL;DR
 This paper reformulates "vision-action attribution" as an intervention estimation problem. It proposes two metrics, ISS (Intervention Saliency Score) and NMR (Nuisance Mass Ratio), using Bernoulli masking + Gaussian blur perturbation + Action MSE as a proxy for KL divergence to quantify which visual regions VLA policies rely on. It demonstrates that NMR has a strong negative correlation of $r = -0.77$ with OOD task success rates, serving as a cost-effective diagnostic tool for predicting VLA generalization capabilities.

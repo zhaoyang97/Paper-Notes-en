@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d25f334971ce36b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/stola_self-adaptive_touch-language_framework_with_tactile_commonsense_reasoning_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/stola_self-adaptive_touch-language_framework_with_tactile_commonsense_reasoning_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SToLa: Self-Adaptive Touch-Language Framework with Tactile Commonsense Reasoning in Open-Ended Scenarios
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.04201](https://arxiv.org/abs/2505.04201)  
 **Code**: [Project Page](https://cocacola-lab.github.io/SToLa-Page/)  
 **Area**: Multimodal VLM
-**Keywords**: Tactile perception, multimodal reasoning, mixture of experts, touch-language model, commonsense reasoning
+**Keywords**: Tactile perception, multimodal reasoning, mixture of experts, touch-language model, commonsense reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/stola_self-adaptive_touch-language_framework_with_tactile_commonsense_reasoning_/](https://en.papernotes.org/AAAI2026/vlm_reasoning/stola_self-adaptive_touch-language_framework_with_tactile_commonsense_reasoning_/)  
 
 ## TL;DR
 

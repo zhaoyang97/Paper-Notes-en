@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea946ffd99d74b3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is this chart lying to me? Automating the detection of misleading visualizations
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.21675](https://arxiv.org/abs/2508.21675)  
 **Code**: [GitHub](https://github.com/UKPLab/acl2026-misviz)  
 **Area**: Visualization/Misinformation Detection  
-**Keywords**: Misleading visualizations, chart detection, multimodal large language models, data visualization, multi-label classification
+**Keywords**: Misleading visualizations, chart detection, multimodal large language models, data visualization, multi-label classification  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/](https://en.papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/)  
 
 ## TL;DR
 

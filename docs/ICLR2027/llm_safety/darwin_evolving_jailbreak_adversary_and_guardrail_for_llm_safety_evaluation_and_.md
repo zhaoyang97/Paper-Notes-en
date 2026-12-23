@@ -14,13 +14,17 @@ content_hash: da0429c01a4f26e1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.19829](https://arxiv.org/abs/2607.19829)  
 **Code**: [https://github.com/ZJU-LLM-Safety/DARWIN](https://github.com/ZJU-LLM-Safety/DARWIN)  
 **Area**: Safety  
-**Keywords**: jailbreak attack, safety guardrail, co-evolving attack-defense, online adversarial training, LLM safety
+**Keywords**: jailbreak attack, safety guardrail, co-evolving attack-defense, online adversarial training, LLM safety  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/](https://en.papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/)  
 
 ## TL;DR
 DARWIN introduces a coupled attack-defense evolution loop combining an explicit strategy-pool jailbreak adversary with Markovian composition (DARWIN-Attack) and an online adversarially trained external guardrail using symmetric harmful-and-benign disguising (DARWIN-Guard), achieving up to 99.7% ASR on frontier LLMs and guardrails while reaching 95.0% average unsafe recall and near-100% benign pass rate.

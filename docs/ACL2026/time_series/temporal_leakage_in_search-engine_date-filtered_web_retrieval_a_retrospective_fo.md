@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb044216c4cfb53e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Leakage in Search-Engine Date-Filtered Web Retrieval: A Retrospective Forecasting Case Study
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.00758](https://arxiv.org/abs/2602.00758)  
 **Code**: [GitHub](https://github.com/theolivecode/WebDataLeakageAudit)  
 **Area**: Time Series  
-**Keywords**: Temporal leakage, date filtering, retrospective forecasting, search engine audit, evaluation reliability
+**Keywords**: Temporal leakage, date filtering, retrospective forecasting, search engine audit, evaluation reliability  
+**Web**: [https://en.papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/](https://en.papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e43881768610eb25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/meshmamba_state_space_models_for_articulated_3d_mesh_generation_and_reconstructi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/meshmamba_state_space_models_for_articulated_3d_mesh_generation_and_reconstructi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshMamba: State Space Models for Articulated 3D Mesh Generation and Reconstruction
 
 **Conference**: ICCV2025  
@@ -22,6 +25,7 @@ content_hash: e43881768610eb25
 **Code**: -  
 **Area**: Human Understanding  
 **Keywords**: Mamba, state space model, 3D mesh generation, human mesh recovery, vertex serialization  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/meshmamba_state_space_models_for_articulated_3d_mesh_generation_and_reconstructi/](https://en.papernotes.org/ICCV2025/human_understanding/meshmamba_state_space_models_for_articulated_3d_mesh_generation_and_reconstructi/)  
 
 ## TL;DR
 

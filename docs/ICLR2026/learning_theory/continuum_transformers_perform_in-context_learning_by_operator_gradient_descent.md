@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3c4443abb06e7a51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuum Transformers Perform In-Context Learning by Operator Gradient Descent
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=X63V2CWjj3](https://openreview.net/forum?id=X63V2CWjj3)  
 **Code**: https://github.com/yashpatel5400/opicl  
 **Area**: Learning Theory / In-Context Learning / Neural Operators  
-**Keywords**: In-Context Learning, Continuum Transformer, Operator RKHS, Operator Gradient Descent, Bayesian Optimal Predictor
+**Keywords**: In-Context Learning, Continuum Transformer, Operator RKHS, Operator Gradient Descent, Bayesian Optimal Predictor  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/](https://en.papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/)  
 
 ## TL;DR
 This paper provides the first theoretical characterization of the In-Context Learning (ICL) phenomenon in "Continuum Transformers" (Transformer variants that handle infinite-dimensional function inputs for PDE surrogate modeling). It proves that forward propagation is equivalent to performing gradient descent in an **operator RKHS**. In the limit of infinite depth, the model recovers the Bayesian optimal predictor, and the parameters implementing this gradient descent are shown to be stationary points of the pre-training objective.

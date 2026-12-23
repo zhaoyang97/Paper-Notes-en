@@ -14,13 +14,17 @@ content_hash: d00a3d2733d6d6e8
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resource Consumption Threats in Large Language Models: A Survey
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1444/)  
 **Code**: [https://github.com/shuita2333/resource-consumption-threats-in-llms](https://github.com/shuita2333/resource-consumption-threats-in-llms)  
 **Area**: LLM Safety  
-**Keywords**: Resource Consumption Threats, Denial-of-Service, Overthinking, Unbounded Drift, Inference Security
+**Keywords**: Resource Consumption Threats, Denial-of-Service, Overthinking, Unbounded Drift, Inference Security  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/](https://en.papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/)  
 
 ## TL;DR
 

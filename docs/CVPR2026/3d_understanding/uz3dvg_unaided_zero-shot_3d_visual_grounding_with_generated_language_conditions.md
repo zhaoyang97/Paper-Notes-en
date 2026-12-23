@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b25fd2d0f88583b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/) for clean math rendering, diagrams, and cross-venue search.
+
 # UZ3DVG: Unaided Zero-Shot 3D Visual Grounding with Generated Language Conditions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_UZ3DVG_Unaided_Zero-Shot_3D_Visual_Grounding_with_Generated_Language_Conditions_CVPR_2026_paper.html)  
 **Code**: https://github.com/tanwb/UZ3DVG  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Zero-Shot 3D Visual Grounding, Point Cloud, Reasoning Chain Distillation, Pseudo-label, Geometry-aware
+**Keywords**: Zero-Shot 3D Visual Grounding, Point Cloud, Reasoning Chain Distillation, Pseudo-label, Geometry-aware  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/](https://en.papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/)  
 
 ## TL;DR
 UZ3DVG completely excludes the VLM from the inference pipeline. It leverages RGB-D scenes during training to automatically generate "3D spatial description pseudo-labels + reasoning chains," then distills this reasoning logic into a lightweight student network. This allows the inference stage to rely **solely on point clouds and text**—without any dependence on 2D images or LLM/VLM interaction. It achieves zero-shot SOTA on ScanRefer and NR3D while reaching an inference speed of 7.69 FPS (approximately 38x faster than existing methods).

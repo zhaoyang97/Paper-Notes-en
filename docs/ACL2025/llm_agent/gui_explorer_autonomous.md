@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2671f2dc54cf5163
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/gui_explorer_autonomous/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/gui_explorer_autonomous/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI-explorer: Autonomous Exploration and Mining of Transition-aware Knowledge for GUI Agent
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16827](https://arxiv.org/abs/2505.16827)  
 **Code**: [https://github.com/JiuTian-VL/GUI-explorer](https://github.com/JiuTian-VL/GUI-explorer)  
 **Area**: LLM Agent  
-**Keywords**: GUI agent, autonomous exploration, transition-aware knowledge, training-free, knowledge extraction
+**Keywords**: GUI agent, autonomous exploration, transition-aware knowledge, training-free, knowledge extraction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/gui_explorer_autonomous/](https://en.papernotes.org/ACL2025/llm_agent/gui_explorer_autonomous/)  
 
 ## TL;DR
 This paper proposes GUI-explorer, a training-free GUI agent that collects function-aware interaction trajectories through autonomous exploration and unsupervisedly mines transition-aware knowledge from state-transition triplets, achieving task success rates of 53.7% on SPA-Bench and 47.4% on AndroidWorld.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4c24e2ea8db77cb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Statistical Learning Perspective on Semi-dual Adversarial Neural Optimal Transport Solvers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FJTdyG8jeJ](https://openreview.net/forum?id=FJTdyG8jeJ)  
 **Code**: https://github.com/milenagazdieva/StatOT (Available)  
 **Area**: Learning Theory / Optimal Transport / Generative Models  
-**Keywords**: Optimal Transport, minimax solvers, generalization error, Rademacher complexity, semi-dual
+**Keywords**: Optimal Transport, minimax solvers, generalization error, Rademacher complexity, semi-dual  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/](https://en.papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/)  
 
 ## TL;DR
 This paper provides the missing statistical learning theory for a class of generative methods that use adversarial minimax solvers for quadratic optimal transport: it proves that the generalization error between the learned transport map and the true OT map can be decomposed into estimation error + approximation error. The estimation error is controlled solely by the Rademacher complexity of the network function classes, while the approximation error can be made arbitrarily small by choosing appropriate networks, thereby providing the first $O(1/\sqrt{N})$ convergence guarantee.

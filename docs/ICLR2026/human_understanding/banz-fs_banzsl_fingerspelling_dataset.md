@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f31ced8a99357f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # BANZ-FS: BANZSL Fingerspelling Dataset
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6f31ced8a99357f9
 **Code/Data**: [BANZ-FS (CC BY-NC-SA 4.0)](https://openreview.net/forum?id=GMR9BUsPbq)  
 **Area**: Sign Language Understanding / Datasets and Benchmarks  
 **Keywords**: Fingerspelling recognition, BANZSL, Two-handed fingerspelling, Sign language translation, Temporal detection  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/](https://en.papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/)  
 
 ## TL;DR
 This paper constructs BANZ-FS, the first large-scale dataset for **two-handed fingerspelling** in BANZSL (British, Australian, and New Zealand Sign Language). It aggregates over 35K multi-level aligned fingerspelling instances from broadcast news, laboratory recordings, and web vlogs, and systematically benchmarks SOTA models across detection, isolated recognition, and contextual recognition tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 497b890c12bde573
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # BaseCal: Unsupervised Confidence Calibration via Base Model Signals
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03042](https://arxiv.org/abs/2601.03042)  
 **Code**: https://github.com/Tan-Hexiang/BaseCal (Available)  
 **Area**: Model Calibration / LLM Reliability  
-**Keywords**: confidence calibration, post-trained LLM, base model, hidden state projection, unsupervised
+**Keywords**: confidence calibration, post-trained LLM, base model, hidden state projection, unsupervised  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/](https://en.papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/)  
 
 ## TL;DR
 Observing that base LLMs remain well-calibrated on free-form QA while post-trained LLMs (PoLLMs) are severely overconfident, BaseCal proposes two unsupervised schemes—feeding PoLLM's answers into the base LLM to use token probabilities as confidence (BaseCal-ReEval), or using a linear projection layer to map PoLLM's final hidden states back to the base LLM space and passing them through the base output layer (BaseCal-Proj). This achieves an average 42.9% relative reduction in ECE compared to the best unsupervised baseline across 5 datasets $\times$ 3 model families.

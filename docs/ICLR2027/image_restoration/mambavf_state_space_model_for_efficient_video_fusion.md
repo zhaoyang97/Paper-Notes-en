@@ -14,6 +14,9 @@ content_hash: 27a81f6fc6ba0496
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaVF: State Space Model for Efficient Video Fusion
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=QXTxI3zaeQ](https://openreview.net/forum?id=QXTxI3zaeQ)  
 **Paper**: [Project Page](https://mambavf.github.io)  
 **Area**: Image Restoration  
-**Keywords**: Video Fusion, State Space Model, Mamba, Spatio-Temporal Modeling, Flow-Free Alignment
+**Keywords**: Video Fusion, State Space Model, Mamba, Spatio-Temporal Modeling, Flow-Free Alignment  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/](https://en.papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/)  
 
 ## TL;DR
 MambaVF introduces the first state space model (SSM) framework for unified, flow-free video fusion, combining a Mutual State Fusion encoder with eight-direction spatio-temporal bidirectional scanning to match or surpass UniVF across all four VF-Bench tasks using only 5.7% of the parameters, 13.4% of the FLOPs, and a 2.1× speedup.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 756a272249273b86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/flowdrag_3d-aware_drag-based_image_editing_with_mesh-guided_deformation_vector_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/flowdrag_3d-aware_drag-based_image_editing_with_mesh-guided_deformation_vector_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowDrag: 3D-aware Drag-based Image Editing with Mesh-guided Deformation Vector Flow Fields
 
 **Conference**: ICML 2025 (Spotlight)  
 **arXiv**: [2507.08285](https://arxiv.org/abs/2507.08285)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: drag-based editing, 3D mesh deformation, SR-ARAP, vector flow field, geometric consistency
+**Keywords**: drag-based editing, 3D mesh deformation, SR-ARAP, vector flow field, geometric consistency  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/flowdrag_3d-aware_drag-based_image_editing_with_mesh-guided_deformation_vector_f/](https://en.papernotes.org/ICML2025/image_generation/flowdrag_3d-aware_drag-based_image_editing_with_mesh-guided_deformation_vector_f/)  
 
 ## TL;DR
 

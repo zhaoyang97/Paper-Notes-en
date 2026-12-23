@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f98622694600c9b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/m_rewardbench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/m_rewardbench/) for clean math rendering, diagrams, and cross-venue search.
+
 # M-RewardBench: Evaluating Reward Models in Multilingual Settings
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.15522](https://arxiv.org/abs/2410.15522)  
 **Code**: [https://github.com/for-ai/m-rewardbench](https://github.com/for-ai/m-rewardbench)  
 **Area**: LLM Alignment / Multilingual / Reward Model Evaluation  
-**Keywords**: reward model, Multilingual, RLHF, Preference Benchmark, preference drift
+**Keywords**: reward model, Multilingual, RLHF, Preference Benchmark, preference drift  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/m_rewardbench/](https://en.papernotes.org/ACL2025/multilingual_mt/m_rewardbench/)  
 
 ## TL;DR
 

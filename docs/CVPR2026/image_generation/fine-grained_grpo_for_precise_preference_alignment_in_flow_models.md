@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee09a77b744abb60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained GRPO for Precise Preference Alignment in Flow Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Fine-Grained_GRPO_for_Precise_Preference_Alignment_in_Flow_Models_CVPR_2026_paper.html)  
 **Code**: https://bujiazi.github.io/g2rpo.github.io/ (Project Page)  
 **Area**: Diffusion Models / Alignment RLHF  
-**Keywords**: GRPO, Flow Model Alignment, Sparse Reward, Credit Assignment, Multi-granularity Denoising
+**Keywords**: GRPO, Flow Model Alignment, Sparse Reward, Credit Assignment, Multi-granularity Denoising  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/](https://en.papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/)  
 
 ## TL;DR
 G²RPO (Granular-GRPO) transforms the sparse reward paradigm in flow-based GRPO training—where SDE noise is injected at every step and terminal rewards are averaged across the trajectory—into a "Singular Stochastic Sampling" approach where randomness is injected only at one step while others follow deterministic ODEs. By calculating and fusing advantages across multiple denoising granularities for the same direction, it provides precise and comprehensive reward signals. On Flux.1-dev, it outperforms DanceGRPO and MixGRPO across various in-/out-domain metrics including HPS, ImageReward, and Unified Reward.

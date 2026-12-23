@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c82c61283dd0d024
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/unlocking_the_essence_of_beauty_advanced_aesthetic_reasoning_with_relative-absol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/unlocking_the_essence_of_beauty_advanced_aesthetic_reasoning_with_relative-absol/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Essence of Beauty: Advanced Aesthetic Reasoning with Relative-Absolute Policy Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=or3ZukbrKw](https://openreview.net/forum?id=or3ZukbrKw)  
 **Code**: https://github.com/ssssmark/AesR1  
 **Area**: Multimodal VLM / Image Aesthetic Assessment / Reinforcement Learning  
-**Keywords**: Image Aesthetic Assessment, Multimodal Reasoning, Relative-Absolute Reward, Cold-start SFT, GRPO
+**Keywords**: Image Aesthetic Assessment, Multimodal Reasoning, Relative-Absolute Reward, Cold-start SFT, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/unlocking_the_essence_of_beauty_advanced_aesthetic_reasoning_with_relative-absol/](https://en.papernotes.org/ICLR2026/vlm_reasoning/unlocking_the_essence_of_beauty_advanced_aesthetic_reasoning_with_relative-absol/)  
 
 ## TL;DR
 This paper proposes the Aes-R1 framework, which utilizes an automated data pipeline, AesCoT, to distill aesthetic reasoning corpora across five dimensions for cold-start SFT. It then employs RAPO, a reinforcement learning algorithm that simultaneously optimizes "absolute score regression + relative ranking," allowing the MLLM to improve average PLCC/SRCC in image aesthetic assessment by 47.9%/34.8% relative to the backbone using only 15K training samples, surpassing SOTAs of the same scale.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8ce5e29c733f57df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Planned Diffusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8ce5e29c733f57df
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Text Generation / Diffusion Models  
 **Keywords**: Discrete Diffusion Language Models, Parallel Generation, Denoising Order, Semantic Parallelism, Quality-Latency Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/](https://en.papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/)  
 
 ## TL;DR
 The model first generates a "plan" autoregressively to partition the response into several semantically independent blocks, and then performs parallel diffusion denoising on all blocks. This allows the model to determine its own denoising order. On AlpacaEval, it achieves a $1.27\times$ to $1.81\times$ speedup relative to autoregressive models with only a $0.87\%$ to $5.4\%$ win rate drop, refreshing the quality-latency Pareto frontier for discrete diffusion parallel generation.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 54b22d2e6c267451
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoLaw: Information Scaling Laws for Large Language Models with Quality-Weighted Mixture Data and Repetition
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 54b22d2e6c267451
 **Code**: None  
 **Area**: LLM Pre-training / Scaling Law / Data Recipes  
 **Keywords**: scaling law, data quality, data repetition, data recipe, information volume  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/](https://en.papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/)  
 
 ## TL;DR
 The authors propose InfoLaw: redefining "pre-training" as a process of "accumulating information in buckets." The information volume per bucket equals "quality density $f_d \times$ unique tokens $M_d \times \log K$" multiplied by an exponential decay factor associated with repetition counts $R_d$. By fitting validation loss as $L = \alpha\cdot\text{info}^{-\beta}$ on 252M-1.2B models, the law extrapolates to 7B models and 425B tokens with an average error of 0.15% (max 0.96%) and directly enables searching for optimal data recipes.

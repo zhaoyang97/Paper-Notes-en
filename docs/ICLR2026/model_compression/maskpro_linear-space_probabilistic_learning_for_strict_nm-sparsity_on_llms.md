@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ef1fc1ce00f06ca0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskPro: Linear-Space Probabilistic Learning for Strict (N:M)-Sparsity on LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ef1fc1ce00f06ca0
 **Code**: [https://github.com/woodenchild95/Maskpro.git](https://github.com/woodenchild95/Maskpro.git)  
 **Area**: Model Compression / LLM Semi-structured Sparse Pruning  
 **Keywords**: (N:M)-sparsity, semi-structured pruning, policy gradient, LLM compression, variance reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/](https://en.papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/)  
 
 ## TL;DR
 MaskPro reduces the logit storage for learned (N:M) semi-structured sparsity from $O\!\left(\binom{M}{N}\frac{d}{M}\right)$ used in MaskLLM to linear $O(d)$. It employs a forward-only policy gradient (enhanced with loss-residual and a moving average tracker for variance reduction) to train masks. This achieves (2:4) sparse masks approximating the performance of MaskLLM with memory costs comparable to rule-based methods and significantly lower training overhead than MaskLLM.

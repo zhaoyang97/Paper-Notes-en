@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 603275215abb93b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisFocus: Prompt-Guided Vision Encoders for OCR-Free Dense Document Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12594](https://arxiv.org/abs/2407.12594)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: OCR-free, Document Understanding, Prompt-aware Vision Encoding, Swin Transformer, Vision-Language Interaction
+**Keywords**: OCR-free, Document Understanding, Prompt-aware Vision Encoding, Swin Transformer, Vision-Language Interaction  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/](https://en.papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/)  
 
 ## TL;DR
 VisFocus proposes a prompt-guided vision encoding method for OCR-free document understanding. By directly injecting the user prompt into the patch merging layers (ViLMA layers) of the vision encoder, combined with a local masked prompt modeling (LMPM) pre-training task, the vision encoder learns to focus on prompt-related text regions, achieving state-of-the-art results among similarly-sized models across multiple document VQA benchmarks.

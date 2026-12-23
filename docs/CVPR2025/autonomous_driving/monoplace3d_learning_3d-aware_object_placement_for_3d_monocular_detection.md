@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab7f079259073bea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/monoplace3d_learning_3d-aware_object_placement_for_3d_monocular_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/monoplace3d_learning_3d-aware_object_placement_for_3d_monocular_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonoPlace3D: Learning 3D-Aware Object Placement for 3D Monocular Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06801](https://arxiv.org/abs/2504.06801)  
 **Code**: [Project Page](https://monoplace3d.github.io/)  
 **Area**: Autonomous Driving  
-**Keywords**: Monocular 3D Detection, Data Augmentation, Object Placement, Scene-Awareness, Synthetic Data
+**Keywords**: Monocular 3D Detection, Data Augmentation, Object Placement, Scene-Awareness, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/monoplace3d_learning_3d-aware_object_placement_for_3d_monocular_detection/](https://en.papernotes.org/CVPR2025/autonomous_driving/monoplace3d_learning_3d-aware_object_placement_for_3d_monocular_detection/)  
 
 ## TL;DR
 

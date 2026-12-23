@@ -12,12 +12,16 @@ tags:
 content_hash: fe244cf58ac996c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/graph_learning/maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/graph_learning/maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
 **arXiv**: [2610.20238](https://arxiv.org/abs/2610.20238)  
 **Area**: Graph Learning  
 **Keywords**: class-incremental graph learning, node classification, recency bias, mixture of experts, replay-free distillation  
+**Web**: [https://en.papernotes.org/AAAI2027/graph_learning/maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu/](https://en.papernotes.org/AAAI2027/graph_learning/maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu/)  
 
 ## TL;DR
 

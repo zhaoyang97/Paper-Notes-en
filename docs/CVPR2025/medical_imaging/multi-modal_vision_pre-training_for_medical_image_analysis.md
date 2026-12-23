@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 771f02c131aa015a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/multi-modal_vision_pre-training_for_medical_image_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/multi-modal_vision_pre-training_for_medical_image_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-modal Vision Pre-training for Medical Image Analysis (BrainMVP)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.10604](https://arxiv.org/abs/2410.10604)  
 **Code**: [https://github.com/openmedlab/BrainMVP](https://github.com/openmedlab/BrainMVP)  
 **Area**: Medical Images / Self-Supervised Pre-training  
-**Keywords**: Multi-modal MRI Pre-training, Cross-modal Reconstruction, Modal Data Distillation, Modality-Aware Contrastive Learning, Brain MRI
+**Keywords**: Multi-modal MRI Pre-training, Cross-modal Reconstruction, Modal Data Distillation, Modality-Aware Contrastive Learning, Brain MRI  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/multi-modal_vision_pre-training_for_medical_image_analysis/](https://en.papernotes.org/CVPR2025/medical_imaging/multi-modal_vision_pre-training_for_medical_image_analysis/)  
 
 ## TL;DR
 BrainMVP proposes the first multi-modal vision pre-training paradigm. By using three pretext tasks—cross-modal masked reconstruction, modal template distillation, and modality-aware contrastive learning—it pre-trains a ViT on 16,022 multi-parametric brain MRI scans (over 2.4 million images). It outperforms SOTA methods on six segmentation and four classification downstream tasks, with an improvement in Dice Score of up to 14.47%.

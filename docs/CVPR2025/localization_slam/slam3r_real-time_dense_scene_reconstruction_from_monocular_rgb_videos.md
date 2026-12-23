@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7c9c9f951e14cda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09401](https://arxiv.org/abs/2412.09401)  
 **Code**: [GitHub](https://github.com/PKU-VCL-3DV/SLAM3R)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Real-Time Dense Reconstruction, End-to-End 3D Reconstruction, Feed-Forward Neural Network, Parameter-Free SLAM, Video Reconstruction
+**Keywords**: Real-Time Dense Reconstruction, End-to-End 3D Reconstruction, Feed-Forward Neural Network, Parameter-Free SLAM, Video Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/](https://en.papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/)  
 
 ## TL;DR
 

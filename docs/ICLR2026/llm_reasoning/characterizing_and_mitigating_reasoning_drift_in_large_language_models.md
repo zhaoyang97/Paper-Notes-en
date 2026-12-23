@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea24908b82996b73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing and Mitigating Reasoning Drift in Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OphrMOQCCY](https://openreview.net/forum?id=OphrMOQCCY)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Drift, Activation Steering, Chain-of-Thought Reliability, Functional State Transition, Inference-time Intervention
+**Keywords**: Reasoning Drift, Activation Steering, Chain-of-Thought Reliability, Functional State Transition, Inference-time Intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/)  
 
 ## TL;DR
 This paper diagnoses a failure mode in Large Language Models (LLMs) termed "Reasoning Drift" using thousands of mathematical reasoning trajectories. It finds that models once entering a pathological functional state during the early high-plasticity phase, become locked into incorrect paths. To address this, Reasoning-Aware Activation Steering (RAAS) is proposed, which uses a pre-computed library of contrastive steering vectors to nudge activations back to healthy paths in real-time during inference, consistently improving accuracy on GSM8K, AIME, and GPQA with out-of-distribution transferability.

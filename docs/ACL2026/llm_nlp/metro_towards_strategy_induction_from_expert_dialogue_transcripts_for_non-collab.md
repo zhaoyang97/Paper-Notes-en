@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6d4b782ea65cefc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metro: Towards Strategy Induction from Expert Dialogue Transcripts for Non-collaborative Dialogues
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11427](https://arxiv.org/abs/2604.11427)  
 **Code**: https://github.com/Humphrey-0125/METRO (Available)  
 **Area**: LLM (Other)  
-**Keywords**: strategy induction, Strategy Forest, negotiation, persuasion, planning logic
+**Keywords**: strategy induction, Strategy Forest, negotiation, persuasion, planning logic  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/](https://en.papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/)  
 
 ## TL;DR
 Metro automatically induces expert dialogue transcripts into a "Strategy Forest"—a collection of trees rooted in K-Means clustered dialogue states. Each node represents an LLM-expanded micro-principle action, and branches represent complete action trajectories pruned by Wilson confidence lower bounds and MCTS-style value backpropagation. During inference, it retrieves a specific tree to extract short-term (breadth) and long-term (depth) recommendations in parallel. Without any training, it outperforms baselines such as PRINCIPLES, PPDPP, and GDP-Zero by approximately 10% on P4G and CB non-collaborative dialogue tasks.

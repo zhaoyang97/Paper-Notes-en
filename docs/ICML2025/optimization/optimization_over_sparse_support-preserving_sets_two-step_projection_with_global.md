@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bd7597afecf0de2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimization over Sparse Support-Preserving Sets: Two-Step Projection with Global Optimality Guarantees
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08558](https://arxiv.org/abs/2506.08558)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: sparse optimization, IHT, l0 constraint, support-preserving, two-step projection
+**Keywords**: sparse optimization, IHT, l0 constraint, support-preserving, two-step projection  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/](https://en.papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/)  
 
 ## TL;DR
 An IHT algorithm with two-step projection (first hard thresholding, then convex projection) is proposed for sparse optimization problems with extra support-preserving constraints. Global objective value guarantees (without systematic error) are provided under RSC/RSS conditions, revealing a new trade-off between sparsity relaxation and suboptimality.

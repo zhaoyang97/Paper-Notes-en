@@ -14,13 +14,17 @@ tags:
 content_hash: e5930dd40268247b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predict, Don’t Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: https://aclanthology.org/2026.emnlp-main.1053/  
 **Code**: [https://github.com/Hsu1023/PILL](https://github.com/Hsu1023/PILL)  
 **Area**: LLM (Other)  
-**Keywords**: diffusion language models, text infilling, adaptive-length decoding, length probing, parallel decoding
+**Keywords**: diffusion language models, text infilling, adaptive-length decoding, length probing, parallel decoding  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/](https://en.papernotes.org/EMNLP2026/llm_nlp/predict_dont_iterate_efficient_adaptive_length_infilling_for_diffusion_language_/)  
 
 ## TL;DR
 Addressing the rigid fixed-length constraint and prohibitive search overhead of diffusion language models (DLMs) on text infilling, PILL decouples the task into single-pass length probing and single-pass post-hoc scoring alongside position-interpolated multi-slot parallel decoding, outperforming the strongest baseline by +4.8 pass rate on code and +6.0 BLEU-2 on text at 1.82× faster speed without requiring any preset initial length.

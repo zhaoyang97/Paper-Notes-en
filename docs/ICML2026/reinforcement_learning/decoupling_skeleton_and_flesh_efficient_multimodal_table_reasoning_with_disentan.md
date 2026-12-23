@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f7cf4e870fc549c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/decoupling_skeleton_and_flesh_efficient_multimodal_table_reasoning_with_disentan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/decoupling_skeleton_and_flesh_efficient_multimodal_table_reasoning_with_disentan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Skeleton and Flesh: Efficient Multimodal Table Reasoning with Disentangled Alignment and Structure-aware Guidance
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 6f7cf4e870fc549c
 **Code**: https://github.com/AAAndy-Zhu/TableVLM  
 **Area**: Multimodal VLM / Table Reasoning / Representation Disentanglement / Training-free Inference  
 **Keywords**: LVLM, Table image understanding, Structure-content decoupling, Global-to-local reasoning, Sub-table evidence  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/decoupling_skeleton_and_flesh_efficient_multimodal_table_reasoning_with_disentan/](https://en.papernotes.org/ICML2026/reinforcement_learning/decoupling_skeleton_and_flesh_efficient_multimodal_table_reasoning_with_disentan/)  
 
 ## TL;DR
 This paper proposes a dual-component suite for multimodal table reasoning: during training, DiSCo decouples "skeleton" and "flesh" alignment targets via structure anonymization, allowing LVLMs to learn layouts with only 10K table images; during inference, Table-GLS compresses full-image QA into the minimal verifiable sub-table through a "global structure exploration $\to$ self-refined sub-table extraction $\to$ evidence-grounded reasoning" pipeline. This approach requires no specialized SFT for reasoning or external tools, outperforming SFT/RL baselines that rely on 82K-97K annotations across 21 benchmarks.

@@ -11,12 +11,17 @@ tags:
   - Drift subspace
 content_hash: 96d2c04d72c578e3
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
 **arXiv**: [2612.07640](https://arxiv.org/abs/2612.07640)  
 **Area**: Interpretability  
 **Keywords**: attention head attribution, audio-pipeline degradation, text anchor, drift subspace  
+**Web**: [https://en.papernotes.org/AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi/](https://en.papernotes.org/AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a3b4bb0c20b1bca3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enough is as good as a feast: A Comprehensive Analysis of How Reinforcement Learning Mitigates Task Conflicts in LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=N4l4Jp50R4](https://openreview.net/forum?id=N4l4Jp50R4)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / LLM Post-training / Model Merging  
-**Keywords**: Model Merging, Task Conflicts, Reinforcement Learning, SFT, on-policy
+**Keywords**: Model Merging, Task Conflicts, Reinforcement Learning, SFT, on-policy  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn/](https://en.papernotes.org/ICLR2026/reinforcement_learning/enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn/)  
 
 ## TL;DR
 This paper systematically compares the impact of two post-training paradigms, SFT and RL, on "model merging." It discovers that RL-trained models experience significantly less performance degradation after merging compared to SFT-trained ones. Practical and theoretical explanations are provided from three perspectives: on-policy data, adaptive decay of RL optimization objectives, and the joint optimization of positive and negative samples.

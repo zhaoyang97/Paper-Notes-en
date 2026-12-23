@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 008c824d4af17760
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/) for clean math rendering, diagrams, and cross-venue search.
+
 # Muon in Associative Memory Learning: Training Dynamics and Scaling Laws
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 008c824d4af17760
 **Code**: Not disclosed  
 **Area**: Optimization  
 **Keywords**: Muon optimizer, associative memory, matrix sign operator, scaling laws, training dynamics  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/](https://en.papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/)  
 
 ## TL;DR
 This paper provides a theoretical characterization of convergence rates and scaling laws for Muon on a linear associative memory model with softmax retrieval and hierarchical spectra: compared to GD, Muon achieves exponential acceleration in the noiseless case and improves the loss scaling law from $\tilde{\Omega}(T^{-(1-1/\beta)})$ to $\tilde{\mathcal{O}}(T^{-2})$ in the power-law spectrum noise case, attributing this acceleration to the matrix sign operator acting as an adaptive task-aligned implicit preconditioner.

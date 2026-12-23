@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84ce694027893524
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/attention_to_the_burstiness_in_visual_prompt_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/attention_to_the_burstiness_in_visual_prompt_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention to the Burstiness in Visual Prompt Tuning!
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22908](https://arxiv.org/abs/2506.22908)  
 **Code**: [GitHub](https://github.com/WangYZ1608/BPT)  
 **Area**: Parameter-Efficient Fine-Tuning / Visual Prompt Learning
-**Keywords**: Visual Prompt Tuning, Burstiness, Data Whitening, Bilinear Model, parameter-efficient fine-tuning
+**Keywords**: Visual Prompt Tuning, Burstiness, Data Whitening, Bilinear Model, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/attention_to_the_burstiness_in_visual_prompt_tuning/](https://en.papernotes.org/ICCV2025/multimodal_vlm/attention_to_the_burstiness_in_visual_prompt_tuning/)  
 
 ## TL;DR
 This paper reveals the "burstiness" and non-Gaussian distribution of self-attention module data in Visual Prompt Tuning, and proposes learning "bursty prompts" via data whitening and a bilinear model. The approach substantially outperforms VPT and its variants across multiple benchmarks, e.g., improving accuracy on CUB-200 from 42.15% to 77.86%.

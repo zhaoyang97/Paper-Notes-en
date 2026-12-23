@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a9d2c07686703af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # MangaNinja: Line Art Colorization with Precise Reference Following
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.08332](https://arxiv.org/abs/2501.08332)  
 **Code**: Not yet released  
 **Area**: Image Generation / Anime Colorization  
-**Keywords**: Line Art Colorization, Diffusion Models, Reference Guidance, Point Control, Patch Shuffling
+**Keywords**: Line Art Colorization, Diffusion Models, Reference Guidance, Point Control, Patch Shuffling  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/](https://en.papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/)  
 
 ## TL;DR
 MangaNinja is a diffusion-based reference-guided line art colorization method. By training the model to learn local semantic matching capabilities via a progressive patch shuffling strategy and introducing a PointNet-driven point control mechanism for precise color correspondence, it significantly outperforms existing methods in challenging scenarios such as large pose variations, multi-reference inputs, and cross-character colorization.

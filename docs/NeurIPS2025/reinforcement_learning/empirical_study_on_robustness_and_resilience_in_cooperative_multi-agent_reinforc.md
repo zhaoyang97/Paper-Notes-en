@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 950e5274d14fab10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empirical Study on Robustness and Resilience in Cooperative Multi-Agent Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11824](https://arxiv.org/abs/2510.11824)  
 **Code**: [github.com/BUAA-TrustworthyMARL/adv_marl_benchmark](https://github.com/BUAA-TrustworthyMARL/adv_marl_benchmark)  
 **Area**: Reinforcement Learning
-**Keywords**: multi-agent RL, robustness, resilience, hyperparameter tuning, cooperative MARL
+**Keywords**: multi-agent RL, robustness, resilience, hyperparameter tuning, cooperative MARL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/)  
 
 ## TL;DR
 Through 82,620 large-scale experiments, this work systematically investigates robustness and resilience in cooperative multi-agent RL, demonstrating that hyperparameter tuning matters more than algorithm selection, and revealing that commonly adopted practices such as parameter sharing, GAE, and PopArt are harmful under uncertainty. A set of practical hyperparameter recommendations is proposed.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd146428df578929
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/latte_collaborative_test-time_adaptation_of_vision-language_models_in_federated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/latte_collaborative_test-time_adaptation_of_vision-language_models_in_federated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LATTE: Collaborative Test-Time Adaptation of Vision-Language Models in Federated Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.21494](https://arxiv.org/abs/2507.21494)  
 **Code**: [GitHub](https://github.com/baowenxuan/Latte)  
 **Area**: Multimodal VLM
-**Keywords**: Test-Time Adaptation, Federated Learning, Vision-Language Models, Memory Cache, CLIP
+**Keywords**: Test-Time Adaptation, Federated Learning, Vision-Language Models, Memory Cache, CLIP  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/latte_collaborative_test-time_adaptation_of_vision-language_models_in_federated_/](https://en.papernotes.org/ICCV2025/llm_safety/latte_collaborative_test-time_adaptation_of_vision-language_models_in_federated_/)  
 
 ## TL;DR
 

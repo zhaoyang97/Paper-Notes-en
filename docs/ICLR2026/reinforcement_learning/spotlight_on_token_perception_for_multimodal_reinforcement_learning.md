@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff2a55aa58b1500d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/spotlight_on_token_perception_for_multimodal_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/spotlight_on_token_perception_for_multimodal_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spotlight on Token Perception for Multimodal Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.09285](https://arxiv.org/abs/2510.09285)  
 **Code**: [https://github.com/huaixuheqing/VPPO-RL](https://github.com/huaixuheqing/VPPO-RL)  
 **Area**: Multimodal Reinforcement Learning / Vision-Language Models  
-**Keywords**: RLVR, Multimodal Reasoning, Token Perception, Vision Dependency, Policy Optimization
+**Keywords**: RLVR, Multimodal Reasoning, Token Perception, Vision Dependency, Policy Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/spotlight_on_token_perception_for_multimodal_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/spotlight_on_token_perception_for_multimodal_reinforcement_learning/)  
 
 ## TL;DR
 

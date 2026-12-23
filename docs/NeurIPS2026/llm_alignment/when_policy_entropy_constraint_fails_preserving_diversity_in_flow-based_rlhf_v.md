@@ -14,12 +14,16 @@ date: 2026-12-01
 content_hash: 612866186b701f3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Policy Entropy Constraint Fails: Preserving Diversity in Flow-based RLHF via Perceptual Entropy
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.12112](https://arxiv.org/abs/2605.12112)  
 **Area**: LLM Alignment  
-**Keywords**: Flow Matching, RLHF, Flow-GRPO, Diversity Collapse, Perceptual Entropy
+**Keywords**: Flow Matching, RLHF, Flow-GRPO, Diversity Collapse, Perceptual Entropy  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_v/](https://en.papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_v/)  
 
 ## TL;DR
 With a fixed noise schedule, reverse-transition policy entropy cannot detect visual diversity collapse during flow-based RLHF. PEC and PCVAE use a perceptual entropy proxy to improve the measured quality–diversity trade-off.

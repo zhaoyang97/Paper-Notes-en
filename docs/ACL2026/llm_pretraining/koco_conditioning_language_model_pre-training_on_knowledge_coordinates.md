@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72e55783f6aa52b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/) for clean math rendering, diagrams, and cross-venue search.
+
 # KoCo: Conditioning Language Model Pre-training on Knowledge Coordinates
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12397](https://arxiv.org/abs/2604.12397)  
 **Code**: None  
 **Area**: LLM Safety / Pre-training  
-**Keywords**: Knowledge Coordinates, Conditional Pre-training, Hallucination Mitigation, Data Contextualization, Pre-training Acceleration
+**Keywords**: Knowledge Coordinates, Conditional Pre-training, Hallucination Mitigation, Data Contextualization, Pre-training Acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/](https://en.papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/)  
 
 ## TL;DR
 

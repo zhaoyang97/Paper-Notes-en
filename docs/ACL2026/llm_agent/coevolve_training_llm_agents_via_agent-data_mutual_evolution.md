@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a97c418cb076def
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/coevolve_training_llm_agents_via_agent-data_mutual_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/coevolve_training_llm_agents_via_agent-data_mutual_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoEvolve: Training LLM Agents via Agent-Data Mutual Evolution
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15840](https://arxiv.org/abs/2604.15840)  
 **Code**: [https://github.com/AMAP-ML/CoEvolve](https://github.com/AMAP-ML/CoEvolve)  
 **Area**: LLM Agent  
-**Keywords**: Agent training, data synthesis, co-evolution, forgetting signals, reinforcement learning
+**Keywords**: Agent training, data synthesis, co-evolution, forgetting signals, reinforcement learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/coevolve_training_llm_agents_via_agent-data_mutual_evolution/](https://en.papernotes.org/ACL2026/llm_agent/coevolve_training_llm_agents_via_agent-data_mutual_evolution/)  
 
 ## TL;DR
 CoEvolve proposes an **agent-data mutual evolution framework** that extracts three types of weakness signals—forgetting, boundary, and rare patterns—from training trajectories to guide targeted environment re-exploration and task synthesis. This enables the training data distribution to dynamically adapt to agent capabilities, yielding absolute gains of 19-23% on AppWorld and BFCL.

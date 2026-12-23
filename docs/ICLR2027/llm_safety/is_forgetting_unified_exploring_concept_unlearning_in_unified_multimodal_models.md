@@ -14,13 +14,17 @@ content_hash: 611ed64305140a05
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.04467](https://arxiv.org/abs/2611.04467)  
 **OpenReview**: [https://openreview.net/forum?id=d5PLbOmiJM](https://openreview.net/forum?id=d5PLbOmiJM)  
 **Area**: Safety  
-**Keywords**: Unified Multimodal Models, Cross-Pathway Concept Unlearning, Machine Unlearning, UUBench, UniForget
+**Keywords**: Unified Multimodal Models, Cross-Pathway Concept Unlearning, Machine Unlearning, UUBench, UniForget  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/](https://en.papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/)  
 
 ## TL;DR
 This paper presents the first systematic study of cross-pathway concept unlearning across image generation and visual understanding in unified multimodal models (UMMs), introducing the paired diagnostic benchmark UUBench and the coordinated editing framework UniForget, which reaches 80.0% joint forgetting on BAGEL-7B-MoT and 92.7% on Janus-Pro-7B.

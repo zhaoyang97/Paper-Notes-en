@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff6a0124bb0991bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/stable_and_efficient_single-rollout_rl_for_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/stable_and_efficient_single-rollout_rl_for_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable and Efficient Single-Rollout RL for Multimodal Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Stable_and_Efficient_Single-Rollout_RL_for_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://mssr-proj.github.io (Project Page)  
 **Area**: Multimodal VLM / Alignment RLHF  
-**Keywords**: Multimodal reasoning, RLVR, single-rollout, entropy-shaped advantage, GRPO
+**Keywords**: Multimodal reasoning, RLVR, single-rollout, entropy-shaped advantage, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/stable_and_efficient_single-rollout_rl_for_multimodal_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/stable_and_efficient_single-rollout_rl_for_multimodal_reasoning/)  
 
 ## TL;DR
 Addressing the dilemma in multimodal RLVR where GRPO with multiple rollouts is computationally expensive while single-rollout methods suffer from entropy collapse, this paper proposes MSSR. By replacing group normalization with a Beta conjugate baseline and introducing an "entropy-based advantage shaping" mechanism, the framework maintains stable training with only one rollout per sample. MSSR matches GRPO performance in half the training steps and exceeds it by over 2 points on average across five benchmarks.

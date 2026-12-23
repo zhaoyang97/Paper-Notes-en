@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 850531daa46ae3dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/proood_prototype-guided_out-of-distribution_3d_occupancy_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/proood_prototype-guided_out-of-distribution_3d_occupancy_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProOOD: Prototype-Guided Out-of-Distribution 3D Occupancy Prediction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01081](https://arxiv.org/abs/2604.01081)  
 **Code**: [https://github.com/7uHeng/ProOOD](https://github.com/7uHeng/ProOOD)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: 3D Occupancy Prediction, Out-of-Distribution Detection, Prototype Learning, Long-tail Distribution, Semantic Completion
+**Keywords**: 3D Occupancy Prediction, Out-of-Distribution Detection, Prototype Learning, Long-tail Distribution, Semantic Completion  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/proood_prototype-guided_out-of-distribution_3d_occupancy_prediction/](https://en.papernotes.org/CVPR2026/autonomous_driving/proood_prototype-guided_out-of-distribution_3d_occupancy_prediction/)  
 
 ## TL;DR
 

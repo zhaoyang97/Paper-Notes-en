@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f0d0eb9dd3a0d53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/yolo-ulm_ultra-lightweight_models_for_real-time_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/yolo-ulm_ultra-lightweight_models_for_real-time_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # YOLO-ULM: Ultra-Lightweight Models for Real-Time Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_YOLO-ULM_Ultra-Lightweight_Models_for_Real-Time_Object_Detection_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Object Detection  
-**Keywords**: Real-Time Detection, Lightweight, Large-kernel Depthwise Convolution, Re-parameterized Downsampling, IoU Loss
+**Keywords**: Real-Time Detection, Lightweight, Large-kernel Depthwise Convolution, Re-parameterized Downsampling, IoU Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/yolo-ulm_ultra-lightweight_models_for_real-time_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/yolo-ulm_ultra-lightweight_models_for_real-time_object_detection/)  
 
 ## TL;DR
 By replacing two types of high-cost operators in the YOLOv12 framework (feature aggregation replaced by D3C2f based on cascaded large-kernel depthwise convolutions; downsampling replaced by re-parameterizable dual-path RepDown) and incorporating a hardness-aware FoCIoU loss, an ultra-lightweight real-time detector is developed that achieves higher accuracy than YOLOv11/12/13 and RT-DETR with fewer parameters and lower computational cost when trained from scratch.

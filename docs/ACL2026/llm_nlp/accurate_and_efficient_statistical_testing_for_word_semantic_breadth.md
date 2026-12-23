@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a74131e0a20ad1f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/accurate_and_efficient_statistical_testing_for_word_semantic_breadth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/accurate_and_efficient_statistical_testing_for_word_semantic_breadth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accurate and Efficient Statistical Testing for Word Semantic Breadth
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.08048](https://arxiv.org/abs/2605.08048)  
 **Code**: https://rebrand.ly/WordSemanticBreadth  
 **Area**: LLM (Other)  
-**Keywords**: Word semantic breadth, permutation test, Householder transformation, contextual embeddings, GPU acceleration
+**Keywords**: Word semantic breadth, permutation test, Householder transformation, contextual embeddings, GPU acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/accurate_and_efficient_statistical_testing_for_word_semantic_breadth/](https://en.papernotes.org/ACL2026/llm_nlp/accurate_and_efficient_statistical_testing_for_word_semantic_breadth/)  
 
 ## TL;DR
 This paper identifies that directly comparing the semantic breadth of two words using permutation tests in contextual embedding space severely inflates Type-I errors due to differences in mean directions. It proposes using Householder reflections to align mean directions before permutation, reducing Type-I errors by 32.5%, and provides a GPU batch implementation achieving a 23x speedup.

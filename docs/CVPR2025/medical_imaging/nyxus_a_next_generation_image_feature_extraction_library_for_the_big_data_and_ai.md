@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1c0c87f3ef0eeb1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/nyxus_a_next_generation_image_feature_extraction_library_for_the_big_data_and_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/nyxus_a_next_generation_image_feature_extraction_library_for_the_big_data_and_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nyxus: A Next Generation Image Feature Extraction Library for the Big Data and AI Era
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12016](https://arxiv.org/abs/2603.12016)  
 **Code**: [GitHub (MIT)](https://github.com/PolusAI/nyxus)  
 **Area**: Medical Image  
-**Keywords**: feature extraction, image analysis, scalability, radiomics, cell profiling, GPU acceleration
+**Keywords**: feature extraction, image analysis, scalability, radiomics, cell profiling, GPU acceleration  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/nyxus_a_next_generation_image_feature_extraction_library_for_the_big_data_and_ai/](https://en.papernotes.org/CVPR2025/medical_imaging/nyxus_a_next_generation_image_feature_extraction_library_for_the_big_data_and_ai/)  
 
 ## TL;DR
 

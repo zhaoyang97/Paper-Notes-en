@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d73410d37ff4f0cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Non-Verbatim Memorization in Large Language Models: The Role of Entity Surface Forms
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21882](https://arxiv.org/abs/2604.21882)  
 **Code**: [https://huggingface.co/datasets/naist-nlp/RedirectQA](https://huggingface.co/datasets/naist-nlp/RedirectQA) (Dataset)  
 **Area**: LLM/NLP  
-**Keywords**: Non-verbatim memorization, Entity surface forms, Factual QA, Frequency analysis, RedirectQA
+**Keywords**: Non-verbatim memorization, Entity surface forms, Factual QA, Frequency analysis, RedirectQA  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/](https://en.papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/)  
 
 ## TL;DR
 This paper systematically investigates how non-verbatim memorization in LLMs is affected by entity naming variations by constructing the RedirectQA dataset (leveraging Wikipedia redirect information to link the same entity to multiple surface forms). It finds that factual memory is neither purely dependent on specific surface forms nor completely surface-agnostic, and that entity-level frequency makes an independent contribution beyond surface-level frequency.

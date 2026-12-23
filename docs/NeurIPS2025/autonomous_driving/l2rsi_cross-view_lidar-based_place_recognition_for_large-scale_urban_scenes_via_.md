@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d70e723aa1531a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/l2rsi_cross-view_lidar-based_place_recognition_for_large-scale_urban_scenes_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/l2rsi_cross-view_lidar-based_place_recognition_for_large-scale_urban_scenes_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # L2RSI: Cross-View LiDAR-Based Place Recognition for Large-Scale Urban Scenes via Remote Sensing Imagery
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2503.11245](https://arxiv.org/abs/2503.11245)  
 **Code**: [Project Page](https://shizw695.github.io/L2RSI/)  
 **Area**: Autonomous Driving  
-**Keywords**: Place Recognition, LiDAR, Remote Sensing Imagery, Cross-View Retrieval, Particle Estimation
+**Keywords**: Place Recognition, LiDAR, Remote Sensing Imagery, Cross-View Retrieval, Particle Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/l2rsi_cross-view_lidar-based_place_recognition_for_large-scale_urban_scenes_via_/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/l2rsi_cross-view_lidar-based_place_recognition_for_large-scale_urban_scenes_via_/)  
 
 ## TL;DR
 

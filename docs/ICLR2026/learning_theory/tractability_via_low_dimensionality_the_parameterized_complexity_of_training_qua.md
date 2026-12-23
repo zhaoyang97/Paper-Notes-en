@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36e0ab7c3aed6a9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tractability via Low Dimensionality: The Parameterized Complexity of Training Quantized Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BAQNrsr987](https://openreview.net/forum?id=BAQNrsr987)  
 **Code**: None (Pure theoretical paper)  
 **Area**: Learning Theory / Parameterized Complexity  
-**Keywords**: Quantized Neural Networks, Training Complexity, Parameterized Complexity, Fixed-Parameter Tractable, treewidth
+**Keywords**: Quantized Neural Networks, Training Complexity, Parameterized Complexity, Fixed-Parameter Tractable, treewidth  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/](https://en.papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/)  
 
 ## TL;DR
 This paper systematically investigates the (parameterized) complexity of "training fully quantized ReLU networks" for the first time. It proves that training is NP-hard even under extremely simplified architectures such as binary quantization, single output, and no hidden layers. However, by treating the **input dimension $\alpha$** combined with network width (or more generally, treewidth) and either the output dimension $\omega$ or the error bound $\ell$ as parameters, the problem becomes Fixed-Parameter Tractable (FPT). The core conclusion is that "the hardness lies in high data dimensionality, rather than architectural complexity."

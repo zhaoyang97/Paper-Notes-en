@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d2de6540dd0f608
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoRefuse: Evaluating and Mitigating LLM Over-Refusal via Evolutionary Prompt Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23473](https://arxiv.org/abs/2505.23473)  
 **Code**: [https://github.com/FishT0ucher/EVOREFUSE](https://github.com/FishT0ucher/EVOREFUSE)  
 **Area**: LLM/NLP
-**Keywords**: over-refusal, safety alignment, evolutionary algorithms, prompt optimization, pseudo-malicious instructions
+**Keywords**: over-refusal, safety alignment, evolutionary algorithms, prompt optimization, pseudo-malicious instructions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/](https://en.papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/)  
 
 ## TL;DR
 

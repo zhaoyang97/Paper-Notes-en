@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 320d5f309ce5f6b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoNE: Replacing Redundant Experts with Lightweight Novices for Structured Pruning of MoE
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.00390](https://arxiv.org/abs/2507.00390)  
 **Code**: [GitHub](https://github.com/zxgx/mode-pd)  
 **Area**: Model Compression  
-**Keywords**: MoE Pruning, Expert Redundancy, Novice Replacement, Structured Compression, Access Frequency
+**Keywords**: MoE Pruning, Expert Redundancy, Novice Replacement, Structured Compression, Access Frequency  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/](https://en.papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/)  
 
 ## TL;DR
 This paper proposes MoNE (Mixture-of-Novices-and-Experts), which identifies redundant experts by jointly evaluating expert access frequency and output variance. These experts are replaced with their output mean (a "novice" constant vector). MoNE achieves more effective and robust compression across five MoE models compared to existing pruning methods, with an average accuracy drop of only 0.14 at a 25% pruning rate.

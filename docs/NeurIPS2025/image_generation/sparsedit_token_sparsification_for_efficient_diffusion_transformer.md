@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2add9c55586af4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/sparsedit_token_sparsification_for_efficient_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/sparsedit_token_sparsification_for_efficient_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseDiT: Token Sparsification for Efficient Diffusion Transformer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.06028](https://arxiv.org/abs/2412.06028)  
 **Code**: None  
 **Area**: Diffusion Models / Model Efficiency
-**Keywords**: Diffusion Transformer, token sparsification, inference acceleration, timestep-adaptive, architecture design
+**Keywords**: Diffusion Transformer, token sparsification, inference acceleration, timestep-adaptive, architecture design  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/sparsedit_token_sparsification_for_efficient_diffusion_transformer/](https://en.papernotes.org/NeurIPS2025/image_generation/sparsedit_token_sparsification_for_efficient_diffusion_transformer/)  
 
 ## TL;DR
 

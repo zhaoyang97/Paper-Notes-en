@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ac56a47cc72313c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal DeepResearcher: Generating Text-Chart Interleaved Reports From Scratch with Agentic Framework
 
 **Conference**: AAAI 2026 (Oral)
 **arXiv**: [2506.02454](https://arxiv.org/abs/2506.02454)  
 **Code**: [https://github.com/rickyang1114/multimodal-deepresearcher](https://github.com/rickyang1114/multimodal-deepresearcher)  
 **Area**: Information Retrieval
-**Keywords**: Deep Research Agent, Text-Chart Interleaved Reports, Formal Description of Visualization (FDV), D3.js Chart Generation, Actor-Critic Chart Refinement
+**Keywords**: Deep Research Agent, Text-Chart Interleaved Reports, Formal Description of Visualization (FDV), D3.js Chart Generation, Actor-Critic Chart Refinement  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/](https://en.papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/)  
 
 ## TL;DR
 This paper proposes Multimodal DeepResearcher, a four-stage agentic framework for generating text-chart interleaved research reports from scratch. It introduces Formal Description of Visualization (FDV) to enable LLMs to learn and produce diverse charts, and employs an Actor-Critic iterative refinement mechanism (LLM generates D3.js code → browser rendering → multimodal LLM review). The system achieves an 82% overall win rate (Claude 3.7) on the newly constructed MultimodalReportBench and a 100% win rate in human evaluation.

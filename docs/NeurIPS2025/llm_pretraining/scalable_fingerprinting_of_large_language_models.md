@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdb4c015fbb6e574
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/scalable_fingerprinting_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/scalable_fingerprinting_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Fingerprinting of Large Language Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.07760](https://arxiv.org/abs/2502.07760)  
 **Code**: [GitHub](https://github.com/SewoongLab/scalable-fingerprinting-of-llms)  
 **Area**: LLM Pretraining
-**Keywords**: model fingerprinting, LLM ownership, Perinucleus sampling, collusion attack, model security
+**Keywords**: model fingerprinting, LLM ownership, Perinucleus sampling, collusion attack, model security  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/scalable_fingerprinting_of_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/scalable_fingerprinting_of_large_language_models/)  
 
 ## TL;DR
 This paper proposes Perinucleus sampling to generate scalable LLM fingerprints, enabling the embedding of 24,576 fingerprints in Llama-3.1-8B—two orders of magnitude more than existing methods—without degrading model capability. Theoretical and empirical analyses demonstrate that large-scale fingerprinting is essential for defending against collusion attacks.

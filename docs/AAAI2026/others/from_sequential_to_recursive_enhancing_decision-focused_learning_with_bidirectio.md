@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 118e67ed6d5e2fba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/from_sequential_to_recursive_enhancing_decision-focused_learning_with_bidirectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/from_sequential_to_recursive_enhancing_decision-focused_learning_with_bidirectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Sequential to Recursive: Enhancing Decision-Focused Learning with Bidirectional Feedback
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08035](https://arxiv.org/abs/2511.08035)  
 **Code**: None  
 **Area**: Others
-**Keywords**: Decision-Focused Learning, Predict-then-Optimize, Recursive Learning, Implicit Differentiation, Bidirectional Feedback
+**Keywords**: Decision-Focused Learning, Predict-then-Optimize, Recursive Learning, Implicit Differentiation, Bidirectional Feedback  
+**Web**: [https://en.papernotes.org/AAAI2026/others/from_sequential_to_recursive_enhancing_decision-focused_learning_with_bidirectio/](https://en.papernotes.org/AAAI2026/others/from_sequential_to_recursive_enhancing_decision-focused_learning_with_bidirectio/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8db70ccc15199dbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tractable Weighted First-Order Model Counting with Bounded Treewidth Binary Evidence
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09174](https://arxiv.org/abs/2511.09174)  
 **Code**: None  
 **Area**: Artificial Intelligence / Logic & Reasoning
-**Keywords**: Weighted first-order model counting, binary evidence, treewidth, lifted inference, combinatorial counting
+**Keywords**: Weighted first-order model counting, binary evidence, treewidth, lifted inference, combinatorial counting  
+**Web**: [https://en.papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/](https://en.papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddc464ae24858c2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/sparsify_music_avqa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/sparsify_music_avqa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparsify: Learning Sparsity for Effective and Efficient Music Performance Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01319](https://arxiv.org/abs/2506.01319)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Music AVQA, sparse learning, multimodal QA, token merging, data efficiency
+**Keywords**: Music AVQA, sparse learning, multimodal QA, token merging, data efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/sparsify_music_avqa/](https://en.papernotes.org/ACL2025/audio_speech/sparsify_music_avqa/)  
 
 ## TL;DR
 Sparsify proposes a three-level sparsification strategy (sparse masking + adaptive sparse merging + key-subset selection) for Music Audio-Visual Question Answering (Music AVQA). It achieves SOTA on both MUSIC-AVQA and v2.0 benchmarks (81.75%/81.30%), reduces training time by 28.32%, and retains 74% of full-data performance using only 25% of the data.

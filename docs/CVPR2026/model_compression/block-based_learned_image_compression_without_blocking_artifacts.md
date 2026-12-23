@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 200a99a6cd1c5fb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Block-based Learned Image Compression without Blocking Artifacts
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 200a99a6cd1c5fb8
 **Code**: None  
 **Area**: Model Compression / Learned Image Compression  
 **Keywords**: Learned image compression, block-based encoding, overlapping propagation, peak memory, retraining-free  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/](https://en.papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/)  
 
 ## TL;DR
 This paper utilizes a set of analytical recurrence formulas to precisely calculate the **minimum overlap** required for each layer when a CNN-based image compression model is executed block-wise. This enables off-the-shelf models to run on a per-block basis without retraining, reducing peak memory to approximately 13% while achieving bit-to-bit consistency with full-image inference and completely eliminating block boundary artifacts.

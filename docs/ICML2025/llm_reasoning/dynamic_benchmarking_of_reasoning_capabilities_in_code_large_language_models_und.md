@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38329eb67caf6080
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/dynamic_benchmarking_of_reasoning_capabilities_in_code_large_language_models_und/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/dynamic_benchmarking_of_reasoning_capabilities_in_code_large_language_models_und/) for clean math rendering, diagrams, and cross-venue search.
+
 # DyCodeEval: Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.04149](https://arxiv.org/abs/2503.04149)  
 **Code**: [Project Page](https://codekaleidoscope.github.io/dycodeeval.html)  
 **Area**: Code Intelligence  
-**Keywords**: Code LLM benchmarking, data contamination, metamorphic testing, dynamic evaluation, DyPass
+**Keywords**: Code LLM benchmarking, data contamination, metamorphic testing, dynamic evaluation, DyPass  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/dynamic_benchmarking_of_reasoning_capabilities_in_code_large_language_models_und/](https://en.papernotes.org/ICML2025/llm_reasoning/dynamic_benchmarking_of_reasoning_capabilities_in_code_large_language_models_und/)  
 
 ## TL;DR
 

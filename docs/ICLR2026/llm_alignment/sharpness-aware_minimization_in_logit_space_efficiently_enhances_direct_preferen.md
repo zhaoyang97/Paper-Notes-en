@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4e2da4bb310d572
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharpness-Aware Minimization in Logit Space Efficiently Enhances Direct Preference Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4mE2FlL66E](https://openreview.net/forum?id=4mE2FlL66E)  
 **Code**: https://github.com/RitianLuo/logits-sam-dpo  
 **Area**: Alignment RLHF  
-**Keywords**: DPO, squeezing effect, Sharpness-Aware Minimization, logit space, curvature regularization
+**Keywords**: DPO, squeezing effect, Sharpness-Aware Minimization, logit space, curvature regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/](https://en.papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/)  
 
 ## TL;DR
 This paper explains the "squeezing effect" in DPO training (where the probability of preferred responses paradoxically decreases) from the perspective of logit space dynamics, identifying that negative gradients cause residuals to expand wildly along high-curvature directions. The authors prove that the curvature regularization of SAM effectively suppresses this expansion and implement a near-zero-overhead "logits-SAM" by perturbing only the output layer, providing consistent improvements for DPO and its variants on Pythia-2.8B, Mistral-7B, and Gemma-2B-IT.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c488ba4e8720eb93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeCoVec: Building Decoding Space based Task Vector for Large Language Models via In-Context Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11129](https://arxiv.org/abs/2604.11129)  
 **Code**: [GitHub](https://github.com/szu-tera/DeCoVec)  
 **Area**: Robotics  
-**Keywords**: Task Vector, Decoding Space, In-Context Learning, Training-free LLM Steering, logit manipulation
+**Keywords**: Task Vector, Decoding Space, In-Context Learning, Training-free LLM Steering, logit manipulation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/](https://en.papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/)  
 
 ## TL;DR
 This paper proposes DeCoVec (Decoding Space based Task Vector), a training-free and non-invasive framework that constructs task vectors in the decoding space by calculating the differences in output logit distributions between few-shot and zero-shot prompts. These vectors are injected into the decoding process to guide generation, achieving an average accuracy improvement of up to 5.50 over standard few-shot baselines on TruthfulQA, Math-500, and AQUA-RAT.

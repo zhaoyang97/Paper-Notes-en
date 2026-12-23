@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: b1dfea3529d34a3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Dueling Bandits to Episodic MDPs: Learning with Adversarial Preference Feedback
 
 **Conference**: ICLR 2027  
 **arXiv**: [2507.11706](https://arxiv.org/abs/2507.11706)  
 **OpenReview**: [https://openreview.net/forum?id=DTySOElXfw](https://openreview.net/forum?id=DTySOElXfw)  
 **Area**: Reinforcement Learning  
-**Keywords**: preference-based reinforcement learning, dueling bandits, adversarial MDPs, Borda score, minimax regret
+**Keywords**: preference-based reinforcement learning, dueling bandits, adversarial MDPs, Borda score, minimax regret  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/](https://en.papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/)  
 
 ## TL;DR
 This paper introduces state-wise preference-based episodic MDPs with adversarial pairwise feedback under Borda-score losses, providing a minimax-optimal occupancy-measure algorithm, a closed-form policy optimization algorithm, and a matching lower bound showing that pair-dependent transitions enlarge the $T^{2/3}$ regret by an exact $H^{1/3}$ factor.

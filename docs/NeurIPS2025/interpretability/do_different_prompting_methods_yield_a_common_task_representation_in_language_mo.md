@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ae9e63804b8d1986
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/do_different_prompting_methods_yield_a_common_task_representation_in_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/do_different_prompting_methods_yield_a_common_task_representation_in_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Different Prompting Methods Yield a Common Task Representation?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12075](https://arxiv.org/abs/2505.12075)  
 **Code**: None  
 **Area**: Interpretability / LLM Mechanisms
-**Keywords**: Task representation, function vectors, prompting methods, attention heads, interpretability
+**Keywords**: Task representation, function vectors, prompting methods, attention heads, interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/do_different_prompting_methods_yield_a_common_task_representation_in_language_mo/](https://en.papernotes.org/NeurIPS2025/interpretability/do_different_prompting_methods_yield_a_common_task_representation_in_language_mo/)  
 
 ## TL;DR
 

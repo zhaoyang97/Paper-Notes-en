@@ -13,13 +13,17 @@ date: 2026-10-31
 content_hash: 19eab4fd682d40f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniShotCut: Holistic Relational Shot Boundary Detection with Shot-Query Transformer
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.24762](https://arxiv.org/abs/2604.24762)  
 **Paper**: [https://Omni-Shot-Cut.github.io](https://Omni-Shot-Cut.github.io)  
 **Area**: Video Understanding  
-**Keywords**: Shot Boundary Detection, Shot Query Transformer, Relational Prediction, Sudden Jump, Synthetic Transition
+**Keywords**: Shot Boundary Detection, Shot Query Transformer, Relational Prediction, Sudden Jump, Synthetic Transition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/](https://en.papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/)  
 
 ## TL;DR
 OmniShotCut reformulates shot boundary detection as structured relational prediction, leveraging a shot query-based dense video Transformer to jointly estimate shot temporal boundaries, intra-shot transition classes, and inter-shot continuity relationships, supported by a scalable self-supervised synthetic transition pipeline.

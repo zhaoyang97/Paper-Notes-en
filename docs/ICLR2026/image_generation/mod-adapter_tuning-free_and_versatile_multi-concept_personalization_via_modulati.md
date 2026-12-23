@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2527f0de769d9431
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/mod-adapter_tuning-free_and_versatile_multi-concept_personalization_via_modulati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/mod-adapter_tuning-free_and_versatile_multi-concept_personalization_via_modulati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mod-Adapter: Tuning-Free and Versatile Multi-concept Personalization via Modulation Adapter
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2527f0de769d9431
 **Code**: [Project Page](https://weizhi-zhong.github.io/Mod-Adapter)  
 **Area**: Diffusion Models / Personalized Generation  
 **Keywords**: Multi-concept Personalization, Tuning-Free, DiT Modulation Space, Mixture-of-Experts, VLM Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/mod-adapter_tuning-free_and_versatile_multi-concept_personalization_via_modulati/](https://en.papernotes.org/ICLR2026/image_generation/mod-adapter_tuning-free_and_versatile_multi-concept_personalization_via_modulati/)  
 
 ## TL;DR
 

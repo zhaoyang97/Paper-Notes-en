@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c2c0f1e9fae23d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Matthew Effect of AI Programming Assistants: A Hidden Bias in Software Evolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QjkJdcbSDe](https://openreview.net/forum?id=QjkJdcbSDe)  
 **Code**: None  
 **Area**: Code Intelligence / Empirical Study / AI Programming Assistants  
-**Keywords**: Matthew Effect, AI Programming Assistants, Language Popularity, Framework Selection, Training Data Bias
+**Keywords**: Matthew Effect, AI Programming Assistants, Language Popularity, Framework Selection, Training Data Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/](https://en.papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/)  
 
 ## TL;DR
 This paper conducts a large-scale empirical study using 130,000+ code generation requests and hundreds of full-stack framework tasks. It quantifies how AI programming assistants yield significantly higher success rates for mainstream languages and frameworks compared to niche technologies. This reveals a feedback loop consistent with the "Matthew Effect"—ecosystems with abundant data receive superior AI support, further reinforcing their dominant status.

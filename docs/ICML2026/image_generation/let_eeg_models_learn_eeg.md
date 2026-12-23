@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7f3a2828c0bb7be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/let_eeg_models_learn_eeg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/let_eeg_models_learn_eeg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let EEG Models Learn EEG
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21280](https://arxiv.org/abs/2605.21280)  
 **Code**: https://y-research-sbu.github.io/JET/ (Project Page)  
 **Area**: Medical Imaging / Neural Signal Generation / Flow Matching  
-**Keywords**: EEG Generation, Conditional Flow Matching, Transformer, Spectral Fidelity, Structural Constraints
+**Keywords**: EEG Generation, Conditional Flow Matching, Transformer, Spectral Fidelity, Structural Constraints  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/let_eeg_models_learn_eeg/](https://en.papernotes.org/ICML2026/image_generation/let_eeg_models_learn_eeg/)  
 
 ## TL;DR
 JET redefines multi-channel EEG generation as a "continuous trajectory on the neural manifold," utilizing Conditional Flow Matching with a standard Transformer to directly model raw waveforms. Coupled with three structural constraints characterizing EEG spectra, stationarity, and statistics, JET reduces TS-FID by over 40% against strong baselines across three clinical TUH benchmarks.

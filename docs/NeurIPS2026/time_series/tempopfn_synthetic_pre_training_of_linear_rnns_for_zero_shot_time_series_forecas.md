@@ -21,6 +21,9 @@ tags:
 - Quantile Forecasting
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/tempopfn_synthetic_pre_training_of_linear_rnns_for_zero_shot_time_series_forecas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/tempopfn_synthetic_pre_training_of_linear_rnns_for_zero_shot_time_series_forecas/) for clean math rendering, diagrams, and cross-venue search.
+
 # TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting
 
 **Conference**: NeurIPS 2026  
@@ -28,6 +31,7 @@ tags:
 **Code**: [https://github.com/automl/TempoPFN](https://github.com/automl/TempoPFN)  
 **Area**: Time Series  
 **Keywords**: Time Series Forecasting, Linear RNN, Synthetic Pre-training, State-Weaving, Quantile Forecasting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/tempopfn_synthetic_pre_training_of_linear_rnns_for_zero_shot_time_series_forecas/](https://en.papernotes.org/NeurIPS2026/time_series/tempopfn_synthetic_pre_training_of_linear_rnns_for_zero_shot_time_series_forecas/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c039293adef7e0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/towards_reliable_evaluation_of_adversarial_robustness_for_spiking_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/towards_reliable_evaluation_of_adversarial_robustness_for_spiking_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable Evaluation of Adversarial Robustness for Spiking Neural Networks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Reliable_Evaluation_of_Adversarial_Robustness_for_Spiking_Neural_Networks_CVPR_2026_paper.html)  
 **Code**: https://github.com/craree/ASSG-SNNsRobustness-Evaluation  
 **Area**: Safety  
-**Keywords**: Spiking Neural Networks, Adversarial Robustness Evaluation, Surrogate Gradient, Gradient Vanishing, PGD Attack
+**Keywords**: Spiking Neural Networks, Adversarial Robustness Evaluation, Surrogate Gradient, Gradient Vanishing, PGD Attack  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/towards_reliable_evaluation_of_adversarial_robustness_for_spiking_neural_network/](https://en.papernotes.org/CVPR2026/llm_safety/towards_reliable_evaluation_of_adversarial_robustness_for_spiking_neural_network/)  
 
 ## TL;DR
 To address the "artificially high" adversarial robustness evaluation of Spiking Neural Networks (SNNs) caused by gradient vanishing—stemming from the binary and discontinuous nature of spike activations—this paper proposes **ASSG** (Adaptive-Sharpness Surrogate Gradient) and **SA-PGD** (Stable Adaptive PGD). By optimizing both gradient approximation and attack algorithms, this work significantly increases the Attack Success Rate (ASR), revealing that the adversarial robustness of current SNNs is severely overestimated.

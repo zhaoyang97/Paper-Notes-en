@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 89d5e6f25d4b05bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # floq: Training Critics via Flow-Matching for Scaling Compute in Value-Based RL
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 89d5e6f25d4b05bb
 **Code**: [https://github.com/CMU-AIRe/floq](https://github.com/CMU-AIRe/floq)  
 **Area**: reinforcement learning  
 **Keywords**: offline reinforcement learning, value function, TD-learning, flow-matching, iterative computation, scaling compute  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/](https://en.papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/)  
 
 ## TL;DR
 The Q-function is reframed from a "single network mapping to a scalar" to a "velocity field flowing toward a Q-value via multi-step numerical integration." By using flow-matching to introduce dense supervision into value learning, critic capacity can be scaled by increasing integration steps (rather than just depth or width), increasing success rates by approximately 1.8x on difficult offline RL tasks.

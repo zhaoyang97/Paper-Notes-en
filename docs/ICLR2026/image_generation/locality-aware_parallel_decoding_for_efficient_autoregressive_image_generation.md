@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bf45938b26f7f95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locality-aware Parallel Decoding for Efficient Autoregressive Image Generation
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2507.01957](https://arxiv.org/abs/2507.01957)  
 **Code**: [GitHub](https://github.com/mit-han-lab/lpd)  
 **Area**: Autoregressive Image Generation  
-**Keywords**: Parallel decoding, autoregressive modeling, spatial locality, position query, efficient inference
+**Keywords**: Parallel decoding, autoregressive modeling, spatial locality, position query, efficient inference  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/](https://en.papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/)  
 
 ## TL;DR
 The authors propose Locality-aware Parallel Decoding (LPD), which reduces the generation steps for $256 \times 256$ images from 256 to 20 by flexibly parallelizing the autoregressive modeling architecture and employing locality-aware generation order scheduling, achieving at least a $3.4\times$ reduction in latency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bec555a4ac53505a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.11818](https://arxiv.org/abs/2507.11818)  
 **Code**: [GitHub](https://github.com/andreirekesh/SynCoGen)  
 **Area**: Medical Image/Molecule Generation  
-**Keywords**: Synthesizable molecule generation, 3D conformation generation, masked graph diffusion, flow matching, drug discovery
+**Keywords**: Synthesizable molecule generation, 3D conformation generation, masked graph diffusion, flow matching, drug discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/](https://en.papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/)  
 
 ## TL;DR
 

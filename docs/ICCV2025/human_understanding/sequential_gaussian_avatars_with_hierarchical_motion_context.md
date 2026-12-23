@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ccfd2d15af5e5ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/sequential_gaussian_avatars_with_hierarchical_motion_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/sequential_gaussian_avatars_with_hierarchical_motion_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Gaussian Avatars with Hierarchical Motion Context
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.16768](https://arxiv.org/abs/2411.16768)  
 **Code**: [Project Page](https://zezeaaa.github.io/projects/SeqAvatar/)  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, Human Avatars, Non-Rigid Deformation, Motion Context, SMPL
+**Keywords**: 3D Gaussian Splatting, Human Avatars, Non-Rigid Deformation, Motion Context, SMPL  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/sequential_gaussian_avatars_with_hierarchical_motion_context/](https://en.papernotes.org/ICCV2025/human_understanding/sequential_gaussian_avatars_with_hierarchical_motion_context/)  
 
 ## TL;DR
 

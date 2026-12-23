@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c8f01e11c396751e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking General Long Chain-of-Thought Reasoning Capabilities of Large Language Models via Representation Engineering
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: c8f01e11c396751e
 **Code**: [https://github.com/txy77/GLoRE](https://github.com/txy77/GLoRE)  
 **Area**: LLM Reasoning  
 **Keywords**: Long Chain-of-Thought, Representation Engineering, Cross-Domain Reasoning, Training-Free Method, Slow Thinking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/](https://en.papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/)  
 
 ## TL;DR
 It is discovered from the perspective of representation space that LLMs encode long CoT reasoning as a general capability clearly distinct from vanilla CoT. This work proposes GLoRE (General Long CoT Reasoning via Representation Engineering)—which unlocks long CoT capabilities through contrastive reasoning pattern injection and domain-specific representation steering, outperforming SFT methods in both in-domain and cross-domain scenarios without training.

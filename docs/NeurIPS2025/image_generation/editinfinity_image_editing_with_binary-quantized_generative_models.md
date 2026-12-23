@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22db9297489d3904
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/editinfinity_image_editing_with_binary-quantized_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/editinfinity_image_editing_with_binary-quantized_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditInfinity: Image Editing with Binary-Quantized Generative Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20217](https://arxiv.org/abs/2510.20217)  
 **Code**: [Available](https://github.com/yx-chen-ust/EditInfinity)  
 **Area**: Image Generation / Image Editing / Autoregressive Models
-**Keywords**: Binary-quantized generative models, Infinity, image inversion, piecewise linear smoothing, multi-scale autoregressive editing
+**Keywords**: Binary-quantized generative models, Infinity, image inversion, piecewise linear smoothing, multi-scale autoregressive editing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/editinfinity_image_editing_with_binary-quantized_generative_models/](https://en.papernotes.org/NeurIPS2025/image_generation/editinfinity_image_editing_with_binary-quantized_generative_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5913aae6d382152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/) for clean math rendering, diagrams, and cross-venue search.
+
 # HarmoVid: Relightful Video Portrait Harmonization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.28811](https://arxiv.org/abs/2605.28811)  
 **Code**: https://chedgekorea.github.io/HarmoVid (Project Page)  
 **Area**: Video Generation / Diffusion Models / Video Harmonization  
-**Keywords**: Video Harmonization, Relighting, Temporal Consistency, Deflickering, Video Diffusion
+**Keywords**: Video Harmonization, Relighting, Temporal Consistency, Deflickering, Video Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/](https://en.papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/)  
 
 ## TL;DR
 HarmoVid adopts a two-stage data and model scheme consisting of "frame-wise harmonization → deflickering → dual-path training." In the absence of real paired data, it harmonizes the lighting, shadows, and tones of foreground portrait videos to match target backgrounds, achieving temporal stability, clean boundaries, and expressive relighting performance.

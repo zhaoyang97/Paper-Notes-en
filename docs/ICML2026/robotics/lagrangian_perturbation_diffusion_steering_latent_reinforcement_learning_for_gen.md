@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8db63bbc2fa7a6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lagrangian Perturbation Diffusion Steering: Latent Reinforcement Learning for Generative Policies
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01151](https://arxiv.org/abs/2606.01151)  
 **Code**: https://sites.google.com/view/lp-ds/home (project page)  
 **Area**: Reinforcement Learning / Generative Policies / Trust Region Methods  
-**Keywords**: Diffusion Policy, Latent RL, Trust Region, Lagrangian, Mode Collapse
+**Keywords**: Diffusion Policy, Latent RL, Trust Region, Lagrangian, Mode Collapse  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/](https://en.papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/)  
 
 ## TL;DR
 LP-DS treats a frozen diffusion/flow-matching policy as a black-box decoder $\Phi(s,w)$ and learns a state-conditional residual only on its initial noise $w=\epsilon+\Delta_\theta(s)$. By using a Lagrangian trust region $\mathbb{E}_s[\|\Delta_\theta(s)\|_2^2]\le\delta$ to constrain the perturbation magnitude, it achieves sample-efficient online RL fine-tuning while preserving multimodal priors. It is more stable than DSRL and DPPO on RoboMimic / Gym / Adroit / LIBERO, with reward gains up to +25%.

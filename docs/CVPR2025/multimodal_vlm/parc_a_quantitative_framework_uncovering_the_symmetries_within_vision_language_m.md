@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f12f5826a6f2e0ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # PARC: A Quantitative Framework Uncovering the Symmetries within Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.14808](https://arxiv.org/abs/2506.14808)  
 **Code**: [https://github.com/NVlabs/PARC](https://github.com/NVlabs/PARC)  
 **Area**: Multimodal VLM  
-**Keywords**: Prompt sensitivity, VLM robustness, Reliability score, Metric calibration, Prompt variation
+**Keywords**: Prompt sensitivity, VLM robustness, Reliability score, Metric calibration, Prompt variation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/](https://en.papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/)  
 
 ## TL;DR
 Proposes the PARC framework. Through the three pillars of **11 linguistic/visual prompt variations**, **reliability scoring**, and **metric calibration**, the framework systematically quantifies and analyzes the prompt sensitivity of 22 VLMs across 7 datasets for the first time. The findings show that VLMs inherit the linguistic sensitivity of LLMs and exhibit symmetric behavior in the visual domain, with the InternVL2 family being the most robust to prompt changes.

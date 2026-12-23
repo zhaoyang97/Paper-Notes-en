@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 994a59f5b6140081
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # M*: A Modular, Extensible, Serving System for Multimodal Models
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 994a59f5b6140081
 **OpenReview**: [https://openreview.net/forum?id=xwpS322agK](https://openreview.net/forum?id=xwpS322agK)  
 **Code**: [https://github.com/vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Serving System, Computational Graph Abstraction, Walk Graph, Cascaded Model Deployment, Heterogeneous Hardware Placement
+**Keywords**: Multimodal Serving System, Computational Graph Abstraction, Walk Graph, Cascaded Model Deployment, Heterogeneous Hardware Placement  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/)  
 
 ## TL;DR
 Addressing the architectural mismatch where traditional autoregressive serving engines struggle with the diverse computational topologies of composite multimodal models, M* formulates multimodal inference as traversal over a Walk Graph, decoupling model graph topology from physical cluster placement via composable primitives and an asynchronous runtime to achieve flexible loops, parallel branching, and dynamic streaming.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6e1758cc9cfb71a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/log-linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/log-linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Log-Linear Attention
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6e1758cc9cfb71a7
 **Code**: [https://github.com/HanGuo97/log-linear-attention](https://github.com/HanGuo97/log-linear-attention)  
 **Area**: Efficient LLM Architectures / Sequence Modeling  
 **Keywords**: Linear Attention, Sub-quadratic Attention, State Space Models, Hierarchical Matrices, Fenwick Tree, Long Context  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/log-linear_attention/](https://en.papernotes.org/ICLR2026/llm_efficiency/log-linear_attention/)  
 
 ## TL;DR
 The authors replace the "fixed-size hidden state" in linear attention with a set of multi-scale hidden states that grow **logarithmically with sequence length**. This maintains matrix-multiply-friendly parallel training ($O(T \log T)$ computation, $O(\log T)$ decoding memory) while pushing the expressivity of linear attention toward that of softmax attention.

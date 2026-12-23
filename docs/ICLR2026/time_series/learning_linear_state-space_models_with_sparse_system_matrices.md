@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c9f338fcdd8861ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Linear State-Space Models with Sparse System Matrices
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c9f338fcdd8861ad
 **Code**: [https://github.com/ArthinYS/Learning-Sparse-LSSM](https://github.com/ArthinYS/Learning-Sparse-LSSM)  
 **Area**: Time Series / Dynamical System Identification  
 **Keywords**: Linear State-Space Models, Sparse System Matrices, Sparse Bayesian Learning, EM Algorithm, Similarity Transformation, System Identification  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/](https://en.papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/)  
 
 ## TL;DR
 This paper introduces sparsity-inducing priors (Student's t-distribution) to the system matrices $A, B, C, D$ of Linear State-Space Models (LSSM). By employing EM combined with block coordinate descent for MAP estimation, the method bypasses the unidentifiability caused by "similarity transformations," **learning sparse system matrices that are both accurate and capable of preserving the true topology between variables.**

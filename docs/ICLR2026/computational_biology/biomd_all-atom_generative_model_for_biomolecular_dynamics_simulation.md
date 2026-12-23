@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6294baf46f7c53ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioMD: All-atom Generative Model for Biomolecular Dynamics Simulation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LQDeJk6NOr](https://openreview.net/forum?id=LQDeJk6NOr)  
 **Code**: To be confirmed  
 **Area**: Computational Biology / Molecular Dynamics / Generative Models / Flow Matching  
-**Keywords**: Molecular Dynamics, All-atom Generation, Flow Matching, Protein-Ligand, Dissociation Path
+**Keywords**: Molecular Dynamics, All-atom Generation, Flow Matching, Protein-Ligand, Dissociation Path  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/](https://en.papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/)  
 
 ## TL;DR
 BioMD is the first all-atom generative molecular dynamics model for protein-ligand systems. Using a hierarchical flow matching framework of "coarse-grained prediction + fine-grained interpolation," it compresses long-range trajectories (including ligand dissociation paths) that traditionally take hours of MD into tens of seconds, successfully reconstructing dissociation paths for 97.1% of systems in DD-13M.

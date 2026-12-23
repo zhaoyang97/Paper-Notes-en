@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4dc4e1d096130988
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/gaussianformer-2_probabilistic_gaussian_superposition_for_efficient_3d_occupancy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/gaussianformer-2_probabilistic_gaussian_superposition_for_efficient_3d_occupancy/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianFormer-2: Probabilistic Gaussian Superposition for Efficient 3D Occupancy Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04384](https://arxiv.org/abs/2412.04384)  
 **Code**: [huang-yh/GaussianFormer](https://github.com/huang-yh/GaussianFormer)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Occupancy Prediction, Gaussian Representation, Probabilistic Modeling, Sparse Scene Representation, Gaussian Mixture Models
+**Keywords**: 3D Occupancy Prediction, Gaussian Representation, Probabilistic Modeling, Sparse Scene Representation, Gaussian Mixture Models  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/gaussianformer-2_probabilistic_gaussian_superposition_for_efficient_3d_occupancy/](https://en.papernotes.org/CVPR2025/autonomous_driving/gaussianformer-2_probabilistic_gaussian_superposition_for_efficient_3d_occupancy/)  
 
 ## TL;DR
 

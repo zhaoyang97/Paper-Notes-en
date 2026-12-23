@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbdf2f7251adec61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Charge: A Comprehensive Novel View Synthesis Benchmark and Dataset to Bind Them All
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nazarczuk_Charge_A_Comprehensive_Novel_View_Synthesis_Benchmark_and_Dataset_to_CVPR_2026_paper.html)  
 **Code**: [charge-benchmark.github.io](https://charge-benchmark.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel view synthesis, dynamic scenes, 4D reconstruction, synthetic dataset, benchmark evaluation
+**Keywords**: Novel view synthesis, dynamic scenes, 4D reconstruction, synthetic dataset, benchmark evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/](https://en.papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/)  
 
 ## TL;DR
 The authors re-render the open-source Blender animated short movie *Charge* into a unified Novel View Synthesis (NVS) dataset that simultaneously provides three camera setups (Dense / Sparse / Mono), 6 pixel-level annotations (RGB, depth, normal, segmentation, optical flow, UV), and **perfect ground-truth camera poses** under the same set of scenes. This dataset is used to systematically benchmark state-of-the-art dynamic 3DGS methods and 3D foundation models (such as VGGT) under a unified standard, exposing their limitations in large motions, sparse views, and geometry-appearance coupling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b72dfe8683a9a07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAFE: Multitask Failure Detection for Vision-Language-Action Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09937](https://arxiv.org/abs/2506.09937)  
 **Code**: [https://vla-safe.github.io/](https://vla-safe.github.io/)  
 **Area**: Robot Learning / VLA Safety
-**Keywords**: Failure Detection, VLA Models, Multitask Generalization, Functional Conformal Prediction, MLP/LSTM Detector
+**Keywords**: Failure Detection, VLA Models, Multitask Generalization, Functional Conformal Prediction, MLP/LSTM Detector  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/](https://en.papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/)  
 
 ## TL;DR
 SAFE identifies consistent "failure regions" in the internal feature space of VLA models that generalize across tasks. Leveraging this observation, it trains lightweight MLP/LSTM failure detectors and applies Functional Conformal Prediction (FCP) for threshold calibration. The approach achieves 78% ROC-AUC on unseen tasks with less than 1% computational overhead, substantially outperforming token-uncertainty and action-consistency baselines.

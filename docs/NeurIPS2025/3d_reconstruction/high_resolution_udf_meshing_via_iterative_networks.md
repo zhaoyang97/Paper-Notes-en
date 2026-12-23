@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d742a994783c9f23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # High Resolution UDF Meshing via Iterative Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17212](https://arxiv.org/abs/2509.17212)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Unsigned Distance Field, Meshing, Iterative Network, Pseudo-sign Prediction, High-Resolution Surface Reconstruction
+**Keywords**: Unsigned Distance Field, Meshing, Iterative Network, Pseudo-sign Prediction, High-Resolution Surface Reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/)  
 
 ## TL;DR
 This paper proposes the first iterative meshing method for Unsigned Distance Fields (UDFs), which progressively propagates neighborhood information into local voxel pseudo-sign predictions through multiple forward passes. The approach effectively resolves surface holes and discontinuities caused by noisy neural UDFs at high resolutions, significantly outperforming existing single-pass methods across multiple datasets.

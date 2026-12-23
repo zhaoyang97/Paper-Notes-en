@@ -13,12 +13,16 @@ date: 2026-12-18
 content_hash: d23a8a51a4062790
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory Matching: Discrete Flow Matching with Structured Actions
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.32602](https://arxiv.org/abs/2610.32602)  
 **Area**: Graph Learning  
-**Keywords**: Discrete Flow Matching, Structured Action Spaces, Trajectory Matching, Graph Generation, Molecular Generation
+**Keywords**: Discrete Flow Matching, Structured Action Spaces, Trajectory Matching, Graph Generation, Molecular Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/](https://en.papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/)  
 
 ## TL;DR
 This paper introduces Trajectory Matching, a discrete flow matching framework that conditions training on full action trajectories rather than endpoint pairs alone, enabling simulation-free learning over variable-size, multi-component, and prerequisite-constrained action spaces and lifting MOSES molecular validity from 92.8% to 99.2% while guaranteeing 100% validity on trees.

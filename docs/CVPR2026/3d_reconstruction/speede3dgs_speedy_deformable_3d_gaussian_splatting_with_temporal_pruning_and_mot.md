@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e63905bede5d9e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeeDe3DGS: Speedy Deformable 3D Gaussian Splatting with Temporal Pruning and Motion Grouping
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_SpeeDe3DGS_Speedy_Deformable_3D_Gaussian_Splatting_with_Temporal_Pruning_and_CVPR_2026_paper.html)  
 **Code**: https://speede3dgs.github.io (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Gaussian Splatting, Temporal Pruning, Motion Field Distillation, Real-time Rendering, Deformation Field
+**Keywords**: Dynamic Gaussian Splatting, Temporal Pruning, Motion Field Distillation, Real-time Rendering, Deformation Field  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/](https://en.papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/)  
 
 ## TL;DR
 SpeeDe3DGS integrates three modules — Temporal Sensitivity Pruning (TSP), Temporal Sensitivity Sampling (TSS), and Grouped Rigid Motion Distillation (GroupFlow) — into DeformableGS. It accelerates dynamic Gaussian Splatting rendering by 13.71×, reduces training time by 2.53×, and cuts the number of Gaussians to 1/10 while maintaining the image quality of neural deformation fields.

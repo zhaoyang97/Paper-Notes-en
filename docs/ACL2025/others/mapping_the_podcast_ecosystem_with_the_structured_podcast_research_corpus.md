@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e8c49cac73d6682
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/mapping_the_podcast_ecosystem_with_the_structured_podcast_research_corpus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/mapping_the_podcast_ecosystem_with_the_structured_podcast_research_corpus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping the Podcast Ecosystem with the Structured Podcast Research Corpus
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 8e8c49cac73d6682
 **Authors**: Benjamin Litterer, David Jurgens, Dallas Card
 **Affiliation**: University of Michigan
 **Area**: Misc / Computational Social Science / NLP Resources  
-**Keywords**: Podcast Dataset, Speech Transcription, Topic Modeling, Social Network Analysis, Media Ecosystem, Collective Attention
+**Keywords**: Podcast Dataset, Speech Transcription, Topic Modeling, Social Network Analysis, Media Ecosystem, Collective Attention  
+**Web**: [https://en.papernotes.org/ACL2025/others/mapping_the_podcast_ecosystem_with_the_structured_podcast_research_corpus/](https://en.papernotes.org/ACL2025/others/mapping_the_podcast_ecosystem_with_the_structured_podcast_research_corpus/)  
 
 ## TL;DR
 

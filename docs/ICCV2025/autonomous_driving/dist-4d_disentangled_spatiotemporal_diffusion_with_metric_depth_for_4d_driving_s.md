@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c47556fbae42d565
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiST-4D: Disentangled Spatiotemporal Diffusion with Metric Depth for 4D Driving Scene Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.15208](https://arxiv.org/abs/2503.15208)  
 **Code**: [https://royalmelon0505.github.io/DiST-4D](https://royalmelon0505.github.io/DiST-4D)  
 **Area**: Autonomous Driving
-**Keywords**: 4D scene generation, spatiotemporal disentangled diffusion, metric depth, novel view synthesis, autonomous driving
+**Keywords**: 4D scene generation, spatiotemporal disentangled diffusion, metric depth, novel view synthesis, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/](https://en.papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/)  
 
 ## TL;DR
 This paper proposes DiST-4D, the first feed-forward 4D driving scene generation framework. By disentangling temporal prediction (DiST-T) and spatial novel view synthesis (DiST-S) into two separate diffusion processes, with metric depth serving as a geometric bridge, the method achieves state-of-the-art temporal video generation (FVD 22.67) and spatial NVS (FID 10.12) on nuScenes simultaneously, without any per-scene optimization.

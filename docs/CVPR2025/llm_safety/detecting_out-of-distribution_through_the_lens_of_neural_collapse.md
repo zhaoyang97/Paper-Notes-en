@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1756a8bb6e2e0fd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Out-of-Distribution through the Lens of Neural Collapse
 
 **Conference**: CVPR 2025  
 **arXiv**: [2311.01479](https://arxiv.org/abs/2311.01479)  
 **Code**: [https://github.com/litianliu/NCI-OOD](https://github.com/litianliu/NCI-OOD)  
 **Area**: Safety  
-**Keywords**: OOD detection, neural collapse, feature geometry, weight vector proximity, equiangular tight frame
+**Keywords**: OOD detection, neural collapse, feature geometry, weight vector proximity, equiangular tight frame  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/](https://en.papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/)  
 
 ## TL;DR
 Based on Neural Collapse theory, this paper discovers that centered in-distribution (ID) features cluster near the weight vectors of their predicted classes and far from the origin (forming a simplex ETF). Guided by this, the NCI detector is designed by combining the angular proximity (pScore) between features and weight vectors with a feature norm filter. NCI achieves the best overall OOD detection performance on CIFAR-10/100 and ImageNet across multiple architectures while maintaining inference latency on par with the softmax baseline.

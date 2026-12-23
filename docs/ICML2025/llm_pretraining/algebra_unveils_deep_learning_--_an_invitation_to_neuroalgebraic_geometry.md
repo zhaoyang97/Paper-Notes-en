@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23e68e909c693bd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Algebra Unveils Deep Learning -- An Invitation to Neuroalgebraic Geometry
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18915](https://arxiv.org/abs/2501.18915)  
 **Code**: None (theoretical position paper)  
 **Area**: LLM Pre-training  
-**Keywords**: Neuroalgebraic geometry, Neuromanifold, Algebraic geometry, Deep learning theory, Semi-algebraic variety
+**Keywords**: Neuroalgebraic geometry, Neuromanifold, Algebraic geometry, Deep learning theory, Semi-algebraic variety  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/](https://en.papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/)  
 
 ## TL;DR
 

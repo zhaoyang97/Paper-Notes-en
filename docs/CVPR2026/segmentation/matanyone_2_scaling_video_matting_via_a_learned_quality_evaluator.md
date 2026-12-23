@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e873e460fe311685
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/matanyone_2_scaling_video_matting_via_a_learned_quality_evaluator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/matanyone_2_scaling_video_matting_via_a_learned_quality_evaluator/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatAnyone 2: Scaling Video Matting via a Learned Quality Evaluator
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.11782](https://arxiv.org/abs/2512.11782)  
 **Code**: [Project Homepage](https://pq-yang.github.io/projects/MatAnyone2/)  
 **Area**: Semantic Segmentation / Video Matting  
-**Keywords**: video matting, quality evaluator, alpha matte, dataset curation, reference-frame strategy
+**Keywords**: video matting, quality evaluator, alpha matte, dataset curation, reference-frame strategy  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/matanyone_2_scaling_video_matting_via_a_learned_quality_evaluator/](https://en.papernotes.org/CVPR2026/segmentation/matanyone_2_scaling_video_matting_via_a_learned_quality_evaluator/)  
 
 ## TL;DR
 

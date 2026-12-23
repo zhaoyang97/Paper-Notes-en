@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2109f38883154285
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/multiple_object_tracking_as_id_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/multiple_object_tracking_as_id_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiple Object Tracking as ID Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.16848](https://arxiv.org/abs/2403.16848)  
 **Code**: [https://github.com/MCG-NJU/MOTIP](https://github.com/MCG-NJU/MOTIP)  
 **Area**: Object Detection / Multiple Object Tracking  
-**Keywords**: Multiple Object Tracking, ID Prediction, In-Context Learning, DETR, End-to-End
+**Keywords**: Multiple Object Tracking, ID Prediction, In-Context Learning, DETR, End-to-End  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/multiple_object_tracking_as_id_prediction/](https://en.papernotes.org/CVPR2025/object_detection/multiple_object_tracking_as_id_prediction/)  
 
 ## TL;DR
 

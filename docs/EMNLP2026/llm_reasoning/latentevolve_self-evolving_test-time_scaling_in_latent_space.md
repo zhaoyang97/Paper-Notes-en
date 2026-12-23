@@ -14,6 +14,9 @@ date: 2026-11-10
 content_hash: 54e4d12f47b7b676
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: 54e4d12f47b7b676
 **Code**: [https://github.com/jins7/LatentEvolve](https://github.com/jins7/LatentEvolve)  
 **Area**: Large Language Model Reasoning  
 **Keywords**: Test-Time Scaling, Latent Space Reasoning, Complementary Learning Systems, Self-Evolving LLMs, Experience Replay  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/](https://en.papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/)  
 
 ## TL;DR
 Inspired by Complementary Learning Systems (CLS) theory, LatentEvolve establishes a dual-phase latent test-time scaling framework that alternates between fast daytime episodic retrieval and slow nighttime parametric memory consolidation, empowering frozen large language models to continuously learn how to scale test-time compute in a fully unsupervised manner.

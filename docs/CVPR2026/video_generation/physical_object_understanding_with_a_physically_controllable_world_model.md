@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 029abbec785e0469
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physical Object Understanding with a Physically Controllable World Model
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.00439](https://arxiv.org/abs/2606.00439)  
 **Code**: https://neuroailab.github.io/psi-website/blog.html (Available)  
 **Area**: Video Generation / World Models / Physical Scene Understanding  
-**Keywords**: Probabilistic World Models, Autoregressive Sequence Modeling, Optical Flow Tokens, Movable Object Discovery, Visual Jenga
+**Keywords**: Probabilistic World Models, Autoregressive Sequence Modeling, Optical Flow Tokens, Movable Object Discovery, Visual Jenga  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/](https://en.papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/)  
 
 ## TL;DR
 This paper reformulates the "world model" as a Probabilistic Graphical Model (PGM) capable of querying conditional distributions of arbitrary visual variables. Utilizing GPT-style next-token prediction, the authors efficiently train a 7-billion-parameter physically controllable world model, PSI, which describes scenes using RGB, optical flow, and camera tokens. Once trained, without any task-specific heads, PSI achieves zero-shot movable object segmentation (SpelkeBench SOTA), articulated part discovery, 3D object manipulation, and physical reasoning tasks like Visual Jenga by simply "virtually poking" pixels to observe collective motion.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bf88320d0e646d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Patch to Caption Them All: A Unified Zero-Shot Captioning Framework
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bianchi_One_Patch_to_Caption_Them_All_A_Unified_Zero-Shot_Captioning_CVPR_2026_paper.html)  
 **Code**: https://paciosoft.com/Patch-ioner/  
 **Area**: Multimodal VLM  
-**Keywords**: Zero-shot captioning, region-level captioning, patch aggregation, DINOv2, modality gap
+**Keywords**: Zero-shot captioning, region-level captioning, patch aggregation, DINOv2, modality gap  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/](https://en.papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/)  
 
 ## TL;DR
 This work redefines zero-shot image captioning from "image-centric" to "patch-centric." It utilizes a frozen dense visual backbone (DINOv2 family) to extract patch features, applies non-parametric aggregation for specific regions, and feeds the result into a text-only trained decoder. This unified framework addresses multi-granularity tasks—including single patches, boxes, mouse traces, and whole images—without requiring any region-level annotations.

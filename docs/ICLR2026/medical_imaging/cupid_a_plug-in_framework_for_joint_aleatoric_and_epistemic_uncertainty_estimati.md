@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b8ea9f739af69ceb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/) for clean math rendering, diagrams, and cross-venue search.
+
 # CUPID: A Plug-in Framework for Joint Aleatoric and Epistemic Uncertainty Estimation with a Single Model
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b8ea9f739af69ceb
 **Code**: [https://github.com/a-Fomalhaut-a/CUPID](https://github.com/a-Fomalhaut-a/CUPID)  
 **Area**: Uncertainty Estimation / Trustworthy Deep Learning (Medical Imaging, OOD Detection)  
 **Keywords**: aleatoric uncertainty, epistemic uncertainty, plug-in module, OOD detection, misclassification detection  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/](https://en.papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/)  
 
 ## TL;DR
 CUPID is a plug-and-play module that can be inserted into any intermediate layer of a pre-trained network without structural changes or retraining. It jointly estimates both aleatoric (data noise) and epistemic (model ignorance) uncertainties in a single forward pass.

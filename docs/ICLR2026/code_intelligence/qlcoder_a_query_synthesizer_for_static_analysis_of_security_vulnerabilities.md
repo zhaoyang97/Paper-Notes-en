@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6d1a53f6181e8239
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # QLCoder: A Query Synthesizer For Static Analysis of Security Vulnerabilities
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J91IKwJrqv](https://openreview.net/forum?id=J91IKwJrqv)  
 **Code**: https://github.com/neuralprogram/qlcoder  
 **Area**: Code Intelligence / Agent / Program Static Analysis  
-**Keywords**: CodeQL, Vulnerability Detection, Query Synthesis, Agentic, MCP, Execution Feedback
+**Keywords**: CodeQL, Vulnerability Detection, Query Synthesis, Agentic, MCP, Execution Feedback  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/](https://en.papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/)  
 
 ## TL;DR
 QLCoder embeds an LLM-Agent into an iterative loop of "candidate query generation $\to$ CodeQL execution scoring $\to$ feedback-based patching." It constrains reasoning using a custom MCP toolkit (CodeQL Language Server for syntax consistency + RAG vector database for semantic grounding) to automatically synthesize CodeQL queries from CVE metadata that "alert on vulnerable versions and stay silent on fixed versions." It achieved a 53.4% success rate and an F1 score of 0.70 across 176 real-world Java CVEs, significantly outperforming vanilla Claude Code (10%) and existing IRIS/CodeQL query suites (F1 0.048 / 0.073).

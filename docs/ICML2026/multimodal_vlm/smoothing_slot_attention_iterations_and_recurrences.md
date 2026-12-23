@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5990aed855438cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/smoothing_slot_attention_iterations_and_recurrences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/smoothing_slot_attention_iterations_and_recurrences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smoothing Slot Attention Iterations and Recurrences
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.05417](https://arxiv.org/abs/2508.05417)  
 **Code**: https://github.com/Genera1Z/SmoothSA (Available)  
 **Area**: Multimodal VLM / Object-Centric Learning / Slot Attention  
-**Keywords**: Object-Centric Learning, Slot Attention, Query Warm-up, Video OCL, Self-distillation
+**Keywords**: Object-Centric Learning, Slot Attention, Query Warm-up, Video OCL, Self-distillation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/smoothing_slot_attention_iterations_and_recurrences/](https://en.papernotes.org/ICML2026/multimodal_vlm/smoothing_slot_attention_iterations_and_recurrences/)  
 
 ## TL;DR
 Addressing the long-neglected pain points in Slot Attention for image and video object-centric learning—specifically the "insufficient information in cold-start queries" and the "forced unification of aggregation transformations for first vs. non-first frames"—the authors propose SmoothSA. It utilizes a small self-distilled warm-up module to inject sample information into queries while allowing the first frame to run three iterations and non-first frames to run only one. This approach sets new SOTA results on both image and video OCL benchmarks.

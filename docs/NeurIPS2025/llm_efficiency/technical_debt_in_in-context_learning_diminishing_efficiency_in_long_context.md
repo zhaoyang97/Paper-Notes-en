@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd89d3c8e66a2663
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Technical Debt in In-Context Learning: Diminishing Efficiency in Long Context
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04580](https://arxiv.org/abs/2502.04580)  
 **Code**: [GitHub](https://github.com/tjoo512/technical-debt-in-icl)  
 **Area**: ICL Theory / Learning Theory
-**Keywords**: In-context learning, sample complexity, Bayes-optimal, technical debt, long-context efficiency
+**Keywords**: In-context learning, sample complexity, Bayes-optimal, technical debt, long-context efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/)  
 
 ## TL;DR
 Drawing on the methodology of optimization software benchmarking, this work precisely quantifies the sample efficiency of ICL relative to the Bayes-optimal estimator via performance ratios. A clear dichotomy is identified: in the few-shot regime (≤15 demonstrations), efficiency is near-optimal (only ~10% overhead), whereas in the many-shot regime (>40 demonstrations) it degrades sharply (>45% overhead). Information-theoretic analysis establishes that this phenomenon stems from a non-decreasing excess risk that is irreducible—an intrinsic limitation of the ICL mechanism.

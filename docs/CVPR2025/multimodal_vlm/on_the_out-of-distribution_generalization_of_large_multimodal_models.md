@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1922604d6ad96e14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/on_the_out-of-distribution_generalization_of_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/on_the_out-of-distribution_generalization_of_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Out-of-Distribution Generalization of Multimodal Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2402.06599](https://arxiv.org/abs/2402.06599)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Out-of-Distribution Generalization, In-Context Learning, Domain-Specific Tasks, Mapping Deficits
+**Keywords**: Multimodal Large Language Models, Out-of-Distribution Generalization, In-Context Learning, Domain-Specific Tasks, Mapping Deficits  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/on_the_out-of-distribution_generalization_of_large_multimodal_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/on_the_out-of-distribution_generalization_of_large_multimodal_models/)  
 
 ## TL;DR
 

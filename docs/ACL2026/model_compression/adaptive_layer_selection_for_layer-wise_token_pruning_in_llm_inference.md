@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96546825fcc97d4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/adaptive_layer_selection_for_layer-wise_token_pruning_in_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/adaptive_layer_selection_for_layer-wise_token_pruning_in_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Layer Selection for Layer-Wise Token Pruning in LLM Inference
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.07667](https://arxiv.org/abs/2601.07667)  
 **Code**: [GitHub](https://github.com/TANIGUCHIREI/ASL)  
 **Area**: Model Compression / KV Cache Optimization  
-**Keywords**: KV cache compression, adaptive layer selection, attention pruning, long-context inference, training-free method
+**Keywords**: KV cache compression, adaptive layer selection, attention pruning, long-context inference, training-free method  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/adaptive_layer_selection_for_layer-wise_token_pruning_in_llm_inference/](https://en.papernotes.org/ACL2026/model_compression/adaptive_layer_selection_for_layer-wise_token_pruning_in_llm_inference/)  
 
 ## TL;DR
 

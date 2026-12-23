@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddc7389c24acc3f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/vtinker_guided_flow_upsampling_and_texture_mapping_for_high-resolution_video_fra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/vtinker_guided_flow_upsampling_and_texture_mapping_for_high-resolution_video_fra/) for clean math rendering, diagrams, and cross-venue search.
+
 # VTinker: Guided Flow Upsampling and Texture Mapping for High-Resolution Video Frame Interpolation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.16124](https://arxiv.org/abs/2511.16124)  
 **Code**: [https://github.com/Wucy0519/VTinker](https://github.com/Wucy0519/VTinker)  
 **Area**: Video Understanding / Video Frame Interpolation  
-**Keywords**: Video Frame Interpolation, Optical Flow Upsampling, Texture Mapping, High-Resolution Video, Motion Estimation
+**Keywords**: Video Frame Interpolation, Optical Flow Upsampling, Texture Mapping, High-Resolution Video, Motion Estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/vtinker_guided_flow_upsampling_and_texture_mapping_for_high-resolution_video_fra/](https://en.papernotes.org/AAAI2026/video_understanding/vtinker_guided_flow_upsampling_and_texture_mapping_for_high-resolution_video_fra/)  
 
 ## TL;DR
 

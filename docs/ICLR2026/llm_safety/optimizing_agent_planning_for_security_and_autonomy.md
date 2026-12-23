@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a2194953d538351
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Agent Planning for Security and Autonomy
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g0aVCDY3gS](https://openreview.net/forum?id=g0aVCDY3gS)  
 **Code**: TBD  
 **Area**: Agent / AI Security / Alignment Security  
-**Keywords**: Indirect Prompt Injection, Information-Flow Control, Deterministic Defense, Human-in-the-loop, Agent Autonomy
+**Keywords**: Indirect Prompt Injection, Information-Flow Control, Deterministic Defense, Human-in-the-loop, Agent Autonomy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/](https://en.papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/)  
 
 ## TL;DR
 Addressing the bias that "deterministic security defenses make Agents appear expensive (low task completion rates, frequent human intervention)," this paper proposes an **autonomy** metric to redefine the benefits of defense. It designs PRUDENTIA, an Agent that is "policy-aware" during planning. Through policy awareness, prudent variable expansion, and "endorsement instead of per-action approval," it reduces the Human-in-the-loop (HITL) load by up to 1.9× compared to SOTA without sacrificing task completion rates.

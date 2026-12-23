@@ -15,13 +15,17 @@ content_hash: efeefe7385f2975f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equivariance Breaks the Learning Rate
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.08381](https://arxiv.org/abs/2609.08381)  
 **OpenReview**: [https://openreview.net/forum?id=nWCmIrlhFN](https://openreview.net/forum?id=nWCmIrlhFN)  
 **Area**: Optimization  
-**Keywords**: equivariant neural networks, block normalization, spectral norm, step-size mismatch, matrix optimizers
+**Keywords**: equivariant neural networks, block normalization, spectral norm, step-size mismatch, matrix optimizers  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/](https://en.papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/)  
 
 ## TL;DR
 This paper identifies a width-growing effective step-size mismatch across irreducible representation (irrep) blocks inside $O(3)$-equivariant layers under Adam, and proposes hyperparameter-free spectral and RMS block normalization that substantially improves Adam on molecular force fields, QM9, and particle dynamics without relaxing exact equivariance.

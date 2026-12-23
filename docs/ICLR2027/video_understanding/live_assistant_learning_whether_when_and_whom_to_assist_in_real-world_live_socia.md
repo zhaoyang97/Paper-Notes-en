@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: a8c2f9a099712fcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/) for clean math rendering, diagrams, and cross-venue search.
+
 # Live Assistant: Learning Whether, When, and Whom to Assist in Real-World Live Social Streams
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.27303](https://arxiv.org/abs/2609.27303)  
 **OpenReview**: [https://openreview.net/forum?id=LmDEPsjxJH](https://openreview.net/forum?id=LmDEPsjxJH)  
 **Area**: Video Understanding  
-**Keywords**: streaming video understanding, livestream assistant, mixed-initiative decision making, multimodal LLM, multi-turn reinforcement learning
+**Keywords**: streaming video understanding, livestream assistant, mixed-initiative decision making, multimodal LLM, multi-turn reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/](https://en.papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/)  
 
 ## TL;DR
 LiveAssistant formulates real-world livestream assistance as a mixed-initiative, role-conditioned decision problem over native audio, video, comments, gifts, and room metadata, using Marker-Aware Multiturn SFT (MA-MSFT) and Streaming Multiturn GSPO (SM-GSPO) to jointly decide whether, when, whom, and what to communicate, reaching 71.14% State All, 72.67% Recipient All, and 58.41% Task accuracy on a newly constructed real-world benchmark.

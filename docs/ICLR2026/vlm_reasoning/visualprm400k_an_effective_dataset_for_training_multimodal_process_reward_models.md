@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8904d3e618cb108b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/visualprm400k_an_effective_dataset_for_training_multimodal_process_reward_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/visualprm400k_an_effective_dataset_for_training_multimodal_process_reward_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisualPRM400K: An Effective Dataset for Training Multimodal Process Reward Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IHyY6vdYZw](https://openreview.net/forum?id=IHyY6vdYZw)  
 **Code**: Models, data, and benchmarks are promised to be open-source (declared as "will be released" in the paper)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Process Reward Model, Test-Time Scaling, Best-of-N, Monte Carlo Annotation, Process Supervision Benchmark
+**Keywords**: Multimodal Process Reward Model, Test-Time Scaling, Best-of-N, Monte Carlo Annotation, Process Supervision Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/visualprm400k_an_effective_dataset_for_training_multimodal_process_reward_models/](https://en.papernotes.org/ICLR2026/vlm_reasoning/visualprm400k_an_effective_dataset_for_training_multimodal_process_reward_models/)  
 
 ## TL;DR
 The authors constructed VisualPRM400K, the first multimodal process supervision dataset with approximately 400,000 samples, using a Monte Carlo automatic annotation pipeline. An 8B multimodal process reward model (PRM), named VisualPRM, was trained as a "judge" for Best-of-N evaluation. This model consistently improves the reasoning capabilities of various MLLM families and scales (e.g., a +5.9 point gain for a 78B model across seven reasoning benchmarks). Additionally, a manually annotated process evaluation benchmark, VisualProcessBench, was released.

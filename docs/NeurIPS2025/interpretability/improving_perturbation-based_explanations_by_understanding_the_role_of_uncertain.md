@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ac147cc290e49e27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Perturbation-based Explanations by Understanding the Role of Uncertainty Calibration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10439](https://arxiv.org/abs/2511.10439)  
 **Code**: [GitHub](https://github.com/thomdeck/recalx)  
 **Area**: Interpretability
-**Keywords**: Interpretability, Perturbation-based Explanations, Uncertainty Calibration, ReCalX, Shapley Values, LIME, Temperature Scaling
+**Keywords**: Interpretability, Perturbation-based Explanations, Uncertainty Calibration, ReCalX, Shapley Values, LIME, Temperature Scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/](https://en.papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/)  
 
 ## TL;DR
 

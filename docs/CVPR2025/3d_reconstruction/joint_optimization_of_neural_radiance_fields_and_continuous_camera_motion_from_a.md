@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 03550f8ba17ca472
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Optimization of Neural Radiance Fields and Continuous Camera Motion from a Monocular Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.19819](https://arxiv.org/abs/2504.19819)  
 **Code**: [HoangChuongNguyen/cope-nerf](https://github.com/HoangChuongNguyen/cope-nerf)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF, camera pose estimation, continuous motion, SDF, velocity integration, prior-free
+**Keywords**: NeRF, camera pose estimation, continuous motion, SDF, velocity integration, prior-free  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/](https://en.papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/)  
 
 ## TL;DR
 

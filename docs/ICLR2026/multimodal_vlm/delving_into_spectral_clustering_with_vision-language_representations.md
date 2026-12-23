@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 290f66528cc659f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Delving into Spectral Clustering with Vision-Language Representations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=s1ea8y8VUL](https://openreview.net/forum?id=s1ea8y8VUL)  
 **Code**: To be confirmed (Paper states source code is provided in supplementary materials)  
 **Area**: Multimodal VLM / Unsupervised Clustering  
-**Keywords**: Spectral Clustering, Neural Tangent Kernel, Vision-Language Models, Affinity Matrix, CLIP
+**Keywords**: Spectral Clustering, Neural Tangent Kernel, Vision-Language Models, Affinity Matrix, CLIP  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/](https://en.papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/)  
 
 ## TL;DR
 This paper advances spectral clustering from an image-only unimodal paradigm to a multimodal one: it utilizes "positive nouns" from the CLIP text end to anchor a Neural Tangent Kernel (NTK), making the affinity between two images a product of "visual proximity $\times$ semantic overlap." This naturally strengthens the block-diagonal structure. Furthermore, a regularized affinity diffusion mechanism is used to adaptively integrate affinity matrices from multiple prompts, significantly outperforming previous SOTA on 16 benchmarks (e.g., 98.3% ACC on STL-10, 84.9% ACC on ImageNet-Dogs).

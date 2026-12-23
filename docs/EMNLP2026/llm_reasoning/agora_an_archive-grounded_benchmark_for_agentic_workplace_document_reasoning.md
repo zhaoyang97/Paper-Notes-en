@@ -16,6 +16,9 @@ date: 2026-11-10
 content_hash: 17dc8d5525d3f99d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning
 
 **Conference**: EMNLP 2026  
@@ -23,6 +26,7 @@ content_hash: 17dc8d5525d3f99d
 **Code**: [https://github.com/KYLN24/Agora](https://github.com/KYLN24/Agora)  
 **Area**: LLM Reasoning  
 **Keywords**: Agentic Reasoning, Archive-Grounded Benchmark, Cross-Document Reasoning, Workplace Document Intelligence, Deterministic Evaluation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/](https://en.papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/)  
 
 ## TL;DR
 AGORA establishes an archive-grounded document reasoning benchmark spanning 8 professional domains, 9,664 authentic workplace documents, and 372M tokens; its 362 deterministic numeric tasks require active file exploration, unit and terminology reconciliation, and multi-hop arithmetic, on which leading frontier models reach only 59.4% accuracy.

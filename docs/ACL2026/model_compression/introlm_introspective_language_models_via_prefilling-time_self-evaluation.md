@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20ae49192c6858d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/introlm_introspective_language_models_via_prefilling-time_self-evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/introlm_introspective_language_models_via_prefilling-time_self-evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # IntroLM: Introspective Language Models via Prefilling-Time Self-Evaluation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.03511](https://arxiv.org/abs/2601.03511)  
 **Code**: https://github.com/hhosseini1377/LLM_routing (Available)  
 **Area**: LLM Inference / Model Routing / Introspective Self-Evaluation  
-**Keywords**: Self-evaluation, Complexity prediction, prefilling, token-conditional LoRA, LLM routing
+**Keywords**: Self-evaluation, Complexity prediction, prefilling, token-conditional LoRA, LLM routing  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/introlm_introspective_language_models_via_prefilling-time_self-evaluation/](https://en.papernotes.org/ACL2026/model_compression/introlm_introspective_language_models_via_prefilling-time_self-evaluation/)  
 
 ## TL;DR
 IntroLM appends special `[CPX]` introspective tokens to the end of a prompt and utilizes a "token-conditional LoRA" that is active only for these tokens. It calculates the probability of the model answering correctly during the prefilling stage. This self-evaluation does not enter the KV cache and does not affect generation. On long-context QA tasks like HotpotQA, it achieves a ROC-AUC 14 points higher than DeBERTa-v3-Large. When used for model routing, it saves up to 50% of large model calls and reduces end-to-end latency by 33%.

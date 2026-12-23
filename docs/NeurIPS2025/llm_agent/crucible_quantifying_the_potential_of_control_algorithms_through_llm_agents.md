@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ead41abd6bd750c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/crucible_quantifying_the_potential_of_control_algorithms_through_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/crucible_quantifying_the_potential_of_control_algorithms_through_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Crucible: Quantifying the Potential of Control Algorithms through LLM Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18491](https://arxiv.org/abs/2510.18491)  
 **Code**: [https://github.com/thu-media/Crucible](https://github.com/thu-media/Crucible)  
 **Area**: LLM Agent / Control Algorithm Evaluation
-**Keywords**: tuning potential, LLM agent, control algorithm, parameter optimization, Bayesian optimization
+**Keywords**: tuning potential, LLM agent, control algorithm, parameter optimization, Bayesian optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/crucible_quantifying_the_potential_of_control_algorithms_through_llm_agents/](https://en.papernotes.org/NeurIPS2025/llm_agent/crucible_quantifying_the_potential_of_control_algorithms_through_llm_agents/)  
 
 ## TL;DR
 

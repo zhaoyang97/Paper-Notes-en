@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e27b8a04c21390e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/mitigating_the_human-robot_domain_discrepancy_in_visual_pre-training_for_robotic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/mitigating_the_human-robot_domain_discrepancy_in_visual_pre-training_for_robotic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating the Human-Robot Domain Discrepancy in Visual Pre-training for Robotic Manipulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.14235](https://arxiv.org/abs/2406.14235)  
 **Code**: [Project Page](https://jiaming-zhou.github.io/projects/HumanRobotAlign)  
 **Area**: Robotics  
-**Keywords**: robotic manipulation, visual pre-training, human-robot domain gap, contrastive alignment, parameter-efficient adapter
+**Keywords**: robotic manipulation, visual pre-training, human-robot domain gap, contrastive alignment, parameter-efficient adapter  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/mitigating_the_human-robot_domain_discrepancy_in_visual_pre-training_for_robotic/](https://en.papernotes.org/CVPR2025/robotics/mitigating_the_human-robot_domain_discrepancy_in_visual_pre-training_for_robotic/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fae8bd9ace2d4316
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/e-bats_efficient_backpropagation-free_test-time_adaptation_for_speech_foundation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/e-bats_efficient_backpropagation-free_test-time_adaptation_for_speech_foundation/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-BATS: Efficient Backpropagation-Free Test-Time Adaptation for Speech Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07078](https://arxiv.org/abs/2506.07078)  
 **Code**: [JiahengDong/E-BATS](https://github.com/JiahengDong/E-BATS)  
 **Area**: Audio & Speech
-**Keywords**: test-time adaptation, speech foundation model, backpropagation-free, prompt tuning, CMA-ES
+**Keywords**: test-time adaptation, speech foundation model, backpropagation-free, prompt tuning, CMA-ES  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/e-bats_efficient_backpropagation-free_test-time_adaptation_for_speech_foundation/](https://en.papernotes.org/NeurIPS2025/audio_speech/e-bats_efficient_backpropagation-free_test-time_adaptation_for_speech_foundation/)  
 
 ## TL;DR
 

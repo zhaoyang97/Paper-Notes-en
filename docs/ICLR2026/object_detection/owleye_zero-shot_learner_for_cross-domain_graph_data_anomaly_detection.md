@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e36a377714ecf36e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/owleye_zero-shot_learner_for_cross-domain_graph_data_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/owleye_zero-shot_learner_for_cross-domain_graph_data_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # OwlEye: Zero-Shot Learner for Cross-Domain Graph Data Anomaly Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19102](https://arxiv.org/abs/2601.19102)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Graph Anomaly Detection, Zero-Shot Learning, Cross-Domain Feature Alignment, Dictionary Learning, Continual Learning
+**Keywords**: Graph Anomaly Detection, Zero-Shot Learning, Cross-Domain Feature Alignment, Dictionary Learning, Continual Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/owleye_zero-shot_learner_for_cross-domain_graph_data_anomaly_detection/](https://en.papernotes.org/ICLR2026/object_detection/owleye_zero-shot_learner_for_cross-domain_graph_data_anomaly_detection/)  
 
 ## TL;DR
 

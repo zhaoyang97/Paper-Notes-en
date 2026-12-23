@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24672475002e5da5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/neuro-symbolic_entity_alignment_via_variational_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/neuro-symbolic_entity_alignment_via_variational_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuSymEA: Neuro-symbolic Entity Alignment via Variational Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.04153](https://arxiv.org/abs/2410.04153)  
 **Code**: [GitHub](https://github.com/chensyCN/NeuSymEA-NeurIPS25)  
 **Area**: Optimization
-**Keywords**: Entity Alignment, Neuro-symbolic Reasoning, Variational Inference, Knowledge Graph, Markov Random Field
+**Keywords**: Entity Alignment, Neuro-symbolic Reasoning, Variational Inference, Knowledge Graph, Markov Random Field  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/neuro-symbolic_entity_alignment_via_variational_inference/](https://en.papernotes.org/NeurIPS2025/optimization/neuro-symbolic_entity_alignment_via_variational_inference/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46ed4a1a3226c155
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/) for clean math rendering, diagrams, and cross-venue search.
+
 # FALCON: An ML Framework for Fully Automated Layout-Constrained Analog Circuit Design
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21923](https://arxiv.org/abs/2505.21923)  
 **Code**: [https://github.com/AsalMehradfar/FALCON](https://github.com/AsalMehradfar/FALCON)  
 **Area**: Graph Learning
-**Keywords**: Analog Circuit Design, Graph Neural Networks, Inverse Design, Layout-Aware Optimization, Millimeter-Wave Circuits
+**Keywords**: Analog Circuit Design, Graph Neural Networks, Inverse Design, Layout-Aware Optimization, Millimeter-Wave Circuits  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/](https://en.papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/)  
 
 ## TL;DR
 FALCON proposes an end-to-end framework for automated analog/RF circuit design via a three-stage pipeline: MLP-based topology selection, edge-centric GNN performance prediction, and differentiable layout-constrained gradient inference. Trained on a million-scale Cadence simulation dataset, the framework achieves >99% topology selection accuracy, <10% performance prediction error, and sub-second per-instance inference.

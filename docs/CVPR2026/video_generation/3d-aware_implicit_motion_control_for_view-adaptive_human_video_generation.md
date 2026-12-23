@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8816036e524851e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-Aware Implicit Motion Control for View-Adaptive Human Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_3D-Aware_Implicit_Motion_Control_for_View_Adaptive_Human_Video_Generation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://hjrphoebus.github.io/3DiMo) (Repository not yet available)  
 **Area**: Video Generation / Diffusion Models / Human Animation  
-**Keywords**: Human Motion Control, Implicit Motion Representation, 3D Awareness, Video Diffusion, Text-to-Camera Control
+**Keywords**: Human Motion Control, Implicit Motion Representation, 3D Awareness, Video Diffusion, Text-to-Camera Control  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/)  
 
 ## TL;DR
 3DiMo shifts human motion control from "relying on external SMPL reconstruction" to "jointly learning a set of view-invariant implicit motion tokens end-to-end with the video generator." By leveraging cross-attention semantic injection and multi-view rich data supervision, the model recovers genuine 3D motion from 2D driving frames. This allows for faithful action reproduction while supporting free camera viewpoint control via text, with results significantly exceeding 2D pose and SMPL baselines in motion fidelity and image quality.

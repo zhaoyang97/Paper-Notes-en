@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1644c5c6b695c2ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Calibration of Large Vision-Language Adapters
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13588](https://arxiv.org/abs/2407.13588)  
 **Code**: [https://github.com/Bala93/CLIPCalib](https://github.com/Bala93/CLIPCalib)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP adaptation, model calibration, out-of-distribution generalization, logit range constraint, uncertainty estimation
+**Keywords**: CLIP adaptation, model calibration, out-of-distribution generalization, logit range constraint, uncertainty estimation  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/](https://en.papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/)  
 
 ## TL;DR
 This paper discovers that CLIP adaptation methods (Adapter/Prompt Learning/TTA) severely impair the calibration capability of the zero-shot baseline in OOD scenarios, reveals that increased logit range (rather than increased logit norm) is the root cause of miscalibration, and proposes three simple and model-agnostic logit range constraint schemes (ZS-Norm, Penalty, and SaLS) that effectively mitigate miscalibration while maintaining discriminative performance.

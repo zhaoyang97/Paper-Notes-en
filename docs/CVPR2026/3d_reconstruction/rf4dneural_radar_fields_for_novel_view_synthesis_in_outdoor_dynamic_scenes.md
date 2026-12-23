@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a918618a62b9f79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # RF4D: Neural Radar Fields for Novel View Synthesis in Outdoor Dynamic Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RF4DNeural_Radar_Fields_for_Novel_View_Synthesis_in_Outdoor_Dynamic_CVPR_2026_paper.html)  
 **Code**: https://zhan0618.github.io/RF4D  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Radar Neural Fields, Novel View Synthesis, Dynamic Scenes, Scene Flow, Occupancy Estimation
+**Keywords**: Radar Neural Fields, Novel View Synthesis, Dynamic Scenes, Scene Flow, Occupancy Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/](https://en.papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/)  
 
 ## TL;DR
 RF4D integrates mmWave radar into neural fields. By employing a "spatio-temporal radar field + scene flow temporal regularization + physics-informed power rendering," it achieves novel view synthesis (NVS) for radar in outdoor dynamic scenes for the first time. The synthesis and occupancy estimation accuracy significantly outperform Radar Fields on two public radar datasets.

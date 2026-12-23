@@ -13,6 +13,9 @@ date: 2026-11-10
 content_hash: 3ad1befa63466364
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # OptiSkill: A Hierarchical and Evolving SkillBank for LLM-Based Optimization Modeling
 
 **Conference**: EMNLP 2026  
@@ -20,6 +23,7 @@ content_hash: 3ad1befa63466364
 **Code**: [https://github.com/rachhhhing/OptiSkill](https://github.com/rachhhhing/OptiSkill)  
 **Area**: LLM Reasoning  
 **Keywords**: Operations Research Modeling, Hierarchical SkillBank, Trajectory-to-Skill Distillation, Batch-Level Test-Time Evolution, Reliability-Aware Retrieval  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/](https://en.papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/)  
 
 ## TL;DR
 OptiSkill establishes a hierarchical and evolving SkillBank for frozen LLMs—combining global formulation strategies with local step-level error-prevention experiences distilled from solver-verified trajectories and safely updated via batch-level admission checks—achieving superior formulation accuracy across eight diverse OR benchmarks.

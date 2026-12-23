@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 73bb293cc34f451d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/a_federated_generalized_expectation-maximization_algorithm_for_mixture_models_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/a_federated_generalized_expectation-maximization_algorithm_for_mixture_models_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Federated Generalized Expectation-Maximization Algorithm for Mixture Models with an Unknown Number of Components
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 73bb293cc34f451d
 **Code**: None  
 **Area**: Others  
 **Keywords**: Federated Clustering, Generalized EM Algorithm, Mixture Models, Unknown Cluster Number, Uncertainty Sets  
+**Web**: [https://en.papernotes.org/ICLR2026/others/a_federated_generalized_expectation-maximization_algorithm_for_mixture_models_wi/](https://en.papernotes.org/ICLR2026/others/a_federated_generalized_expectation-maximization_algorithm_for_mixture_models_wi/)  
 
 ## TL;DR
 The proposed FedGEM algorithm constructs uncertainty sets after local EM steps on clients, allowing the server to detect cluster overlaps via set intersections and infer the global cluster count. This marks the first federated clustering approach that operates without a predefined number of clusters while providing probabilistic convergence guarantees.

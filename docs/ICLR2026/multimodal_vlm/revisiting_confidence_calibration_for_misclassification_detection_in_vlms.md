@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cd2f467a1e425dcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Confidence Calibration for Misclassification Detection in VLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cd2f467a1e425dcc
 **Code**: [Code Link](https://openreview.net/forum?id=d8WMoi571f) (Anonymous link in supplementary material)  
 **Area**: Multimodal VLM / Confidence Calibration / Misclassification Detection  
 **Keywords**: VLM Confidence Calibration, Misclassification Detection, CLIP, Posterior Calibration, Temperature Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/)  
 
 ## TL;DR
 This work demonstrates that standard confidence calibration limits the misclassification detection capability of VLMs even under perfect calibration. It introduces MisD-oriented reliability curves, a differentiable surrogate loss, and a lightweight posterior meta network to learn instance-wise temperature coefficients, effectively separating correct predictions from incorrect ones.

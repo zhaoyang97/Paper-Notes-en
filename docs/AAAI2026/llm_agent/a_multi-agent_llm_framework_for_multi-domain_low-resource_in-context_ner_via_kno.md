@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 75a4dfb508451329
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/a_multi-agent_llm_framework_for_multi-domain_low-resource_in-context_ner_via_kno/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/a_multi-agent_llm_framework_for_multi-domain_low-resource_in-context_ner_via_kno/) for clean math rendering, diagrams, and cross-venue search.
+
 # KDR-Agent: A Multi-Agent LLM Framework for Multi-Domain Low-Resource In-Context NER via Knowledge Retrieval
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19083](https://arxiv.org/abs/2511.19083)  
 **Code**: [GitHub](https://github.com/MWXGOD/KDR-Agent)  
 **Area**: LLM Agent  
-**Keywords**: Named Entity Recognition, Multi-Agent Collaboration, Knowledge Retrieval, Low-Resource NER, Entity Disambiguation, Contrastive Demonstrations, Reflective Error Correction
+**Keywords**: Named Entity Recognition, Multi-Agent Collaboration, Knowledge Retrieval, Low-Resource NER, Entity Disambiguation, Contrastive Demonstrations, Reflective Error Correction  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/a_multi-agent_llm_framework_for_multi-domain_low-resource_in-context_ner_via_kno/](https://en.papernotes.org/AAAI2026/llm_agent/a_multi-agent_llm_framework_for_multi-domain_low-resource_in-context_ner_via_kno/)  
 
 ## TL;DR
 

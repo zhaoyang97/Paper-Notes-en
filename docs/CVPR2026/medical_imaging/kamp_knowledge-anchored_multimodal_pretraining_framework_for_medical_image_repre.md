@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0a1c7f0972c329c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/) for clean math rendering, diagrams, and cross-venue search.
+
 # KAMP: Knowledge-Anchored Multimodal Pretraining Framework for Medical Image Representation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_KAMP_Knowledge-Anchored_Multimodal_Pretraining_Framework_for_Medical_Image_Representation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Multimodal / Representation Learning  
-**Keywords**: Medical image pretraining, cross-modal alignment, LLM personalized knowledge, semantic anchor, GRPO, few-shot
+**Keywords**: Medical image pretraining, cross-modal alignment, LLM personalized knowledge, semantic anchor, GRPO, few-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/](https://en.papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/)  
 
 ## TL;DR
 KAMP utilizes LLM-generated "patient-personalized diagnostic knowledge" as a semantic anchor to align medical images with multimodal biomedical signals (pathological, genomic, etc.). Through a three-stage training process (alignment → GRPO-refined generator → retraining alignment), knowledge accuracy is iteratively improved. It outperforms unimodal, bimodal, and trimodal baselines in few-shot classification for brain, bladder, and liver cancers.

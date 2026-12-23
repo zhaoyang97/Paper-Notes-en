@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 213f00b5300d4c28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shape-Guided Configuration-Aware Learning for Endoscopic-Image-Based Pose Estimation of Flexible Robotic Instruments
 
 **Conference**: ECCV 2024  
 **Institution**: The Chinese University of Hong Kong / Agilis Robotics / The University of Hong Kong  
 **Code**: [https://github.com/Yiyao-Ma/PoseFlex](https://github.com/Yiyao-Ma/PoseFlex)  
 **Area**: Medical Images  
-**Keywords**: Flexible Robots, Pose Estimation, 3D Shape Prior, Endoscopic Surgery, Shape-guided Learning
+**Keywords**: Flexible Robots, Pose Estimation, 3D Shape Prior, Endoscopic Surgery, Shape-guided Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/](https://en.papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/)  
 
 ## TL;DR
 

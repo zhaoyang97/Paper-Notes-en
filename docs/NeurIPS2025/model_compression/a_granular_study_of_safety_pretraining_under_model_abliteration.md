@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f009b4cacbc1c15b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Granular Study of Safety Pretraining under Model Abliteration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02768](https://arxiv.org/abs/2510.02768)  
 **Code**: [GitHub](https://github.com/shashankskagnihotri/safety_pretraining)  
 **Area**: AI Safety / Model Compression
-**Keywords**: LLM safety, abliteration, safety pretraining, activation space editing, refusal behavior
+**Keywords**: LLM safety, abliteration, safety pretraining, activation space editing, refusal behavior  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/](https://en.papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/)  
 
 ## TL;DR
 This paper systematically investigates the effects of model abliteration—a inference-time activation space editing attack—on various data-driven safety pretraining stages. It finds that safety mechanisms relying solely on refusal training are highly vulnerable, whereas **combining multiple safety signals** (safe-only filtering + rephrasing + metatags + refusals) distributes safety behavior across a broader representational space, making it substantially more resistant to single-direction projection removal.

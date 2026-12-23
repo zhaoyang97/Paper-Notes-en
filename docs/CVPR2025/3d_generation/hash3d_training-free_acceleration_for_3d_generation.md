@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a2e08be051a5060
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hash3D: Training-free Acceleration for 3D Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2404.06091](https://arxiv.org/abs/2404.06091)  
 **Code**: [https://github.com/Adamdad/hash3D](https://github.com/Adamdad/hash3D)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation Acceleration, Score Distillation, Feature Reuse, Hash Table, Diffusion Models
+**Keywords**: 3D Generation Acceleration, Score Distillation, Feature Reuse, Hash Table, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/](https://en.papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/)  
 
 ## TL;DR
 Hash3D discovers that the features of diffusion models are highly redundant across adjacent camera poses and timesteps during SDS optimization. By caching and reusing intermediate features using an adaptive grid hash table, it accelerates various text-to-3D and image-to-3D methods by 1.3 to 4 times without training, while simultaneously enhancing multi-view consistency.

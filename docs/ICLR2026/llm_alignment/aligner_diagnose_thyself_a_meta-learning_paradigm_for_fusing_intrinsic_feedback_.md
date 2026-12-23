@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fcd8fea3af5bc7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligner, Diagnose Thyself: A Meta-Learning Paradigm for Fusing Intrinsic Feedback in Preference Alignment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oIAUP1K5Dq](https://openreview.net/forum?id=oIAUP1K5Dq)  
 **Code**: To be confirmed  
 **Area**: Alignment RLHF / Preference Optimization / Noise Robustness  
-**Keywords**: Preference Alignment, DPO, Noisy labels, Meta-learning, Sample reweighting
+**Keywords**: Preference Alignment, DPO, Noisy labels, Meta-learning, Sample reweighting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/](https://en.papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/)  
 
 ## TL;DR
 To address the issue where "mislabeled preference pairs" in preference datasets degrade DPO alignment, this paper moves beyond single heuristics like perplexity differences. It allows the model to "self-diagnose"—constructing a diagnostic vector from three intrinsic signals: consistency, learning difficulty, and generation confidence. A small network is then trained via meta-learning to fuse these signals and adaptively weight each sample, significantly outperforming existing robust alignment methods across various noise ratios.

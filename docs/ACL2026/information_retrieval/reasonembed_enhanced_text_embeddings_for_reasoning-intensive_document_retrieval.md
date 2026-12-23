@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e6c32e242208f89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/reasonembed_enhanced_text_embeddings_for_reasoning-intensive_document_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/reasonembed_enhanced_text_embeddings_for_reasoning-intensive_document_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReasonEmbed: Enhanced Text Embeddings for Reasoning-Intensive Document Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.08252](https://arxiv.org/abs/2510.08252)  
 **Code**: [https://github.com/VectorSpaceLab/agentic-search/tree/main/ReasonEmbed](https://github.com/VectorSpaceLab/agentic-search/tree/main/ReasonEmbed)  
 **Area**: Information Retrieval / Reasoning-Intensive Retrieval  
-**Keywords**: Text Embeddings, Reasoning-Intensive Retrieval, Synthetic Data, Adaptive Training, BRIGHT Benchmark
+**Keywords**: Text Embeddings, Reasoning-Intensive Retrieval, Synthetic Data, Adaptive Training, BRIGHT Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/reasonembed_enhanced_text_embeddings_for_reasoning-intensive_document_retrieval/](https://en.papernotes.org/ACL2026/information_retrieval/reasonembed_enhanced_text_embeddings_for_reasoning-intensive_document_retrieval/)  
 
 ## TL;DR
 

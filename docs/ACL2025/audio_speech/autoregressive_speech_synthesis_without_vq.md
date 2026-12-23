@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c20eba74bd6605d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoregressive Speech Synthesis without Vector Quantization
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.08551](https://arxiv.org/abs/2407.08551)  
 **Code**: [https://aka.ms/melle](https://aka.ms/melle) (Demo)  
 **Area**: Speech Synthesis / TTS  
-**Keywords**: Speech Synthesis, continuous tokens, mel-spectrogram, variational inference, autoregressive language model
+**Keywords**: Speech Synthesis, continuous tokens, mel-spectrogram, variational inference, autoregressive language model  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/](https://en.papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/)  
 
 ## TL;DR
 MELLE proposes an autoregressive language model for TTS based on continuous mel-spectrogram frames. By utilizing a regression loss, a variational inference sampling module, and a spectrogram flux loss, it directly predicts continuous spectrogram frames, thereby avoiding the fidelity loss and sampling robustness issues caused by vector quantization. This single-stage model achieves speech synthesis quality comparable to human levels.

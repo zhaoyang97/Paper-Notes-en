@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed40f4f1635b9ba6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curriculum Coarse-to-Fine Selection for High-IPC Dataset Distillation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18872](https://arxiv.org/abs/2503.18872)  
 **Code**: [https://github.com/CYDaaa30/CCFS](https://github.com/CYDaaa30/CCFS)  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, Curriculum Learning, High IPC, Real Data Selection, Coarse-to-Fine
+**Keywords**: Dataset Distillation, Curriculum Learning, High IPC, Real Data Selection, Coarse-to-Fine  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/](https://en.papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/)  
 
 ## TL;DR
 This work proposes CCFS, which progressively selects suitable real samples from the original dataset via a curriculum learning framework to supplement distilled data. This addresses the incompatibility between distilled and real data in high-IPC scenarios, outperforming state-of-the-art methods significantly on CIFAR-10/100 and Tiny-ImageNet (by up to +6.6%).

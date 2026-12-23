@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 799fa1e764b38cf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/goalladder_incremental_goal_discovery_with_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/goalladder_incremental_goal_discovery_with_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoalLadder: Incremental Goal Discovery with Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.16396](https://arxiv.org/abs/2506.16396)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Vision-Language Models, Reinforcement Learning, Goal Discovery, ELO Rating, Reward Function
+**Keywords**: Vision-Language Models, Reinforcement Learning, Goal Discovery, ELO Rating, Reward Function  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/goalladder_incremental_goal_discovery_with_vision-language_models/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/goalladder_incremental_goal_discovery_with_vision-language_models/)  
 
 ## TL;DR
 

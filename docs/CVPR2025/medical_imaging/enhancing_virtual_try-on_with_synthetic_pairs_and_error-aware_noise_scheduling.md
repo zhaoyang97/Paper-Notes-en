@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95b06c835319d070
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Virtual Try-On with Synthetic Pairs and Error-Aware Noise Scheduling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.04666](https://arxiv.org/abs/2501.04666)  
 **Code**: Yes (mentioned as available in the paper)  
 **Area**: Medical Imaging  
-**Keywords**: Virtual Try-On, Synthetic Data Augmentation, Schrödinger Bridge, Error-Aware Refinement, Diffusion Models
+**Keywords**: Virtual Try-On, Synthetic Data Augmentation, Schrödinger Bridge, Error-Aware Refinement, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/](https://en.papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/)  
 
 ## TL;DR
 This paper proposes enhancing training data for virtual try-on by extracting synthetic garment-person pairs backward from human images. It designs an Error-Aware Refinement Schrödinger Bridge (EARSB) model to perform local error correction on the generation results of existing try-on models, achieving SOTA performance on VITON-HD and DressCode with a high user preference (59%).

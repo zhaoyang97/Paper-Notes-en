@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33a56e66dd4a993f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Score-Based Error Correcting Code Decoder
 
 **Conference**: ICML2026  
 **arXiv**: [2605.28358](https://arxiv.org/abs/2605.28358)  
 **Code**: https://github.com/alonhelvits/SB-ECC  
 **Area**: Signal & Communications / Neural Decoding / Diffusion Models  
-**Keywords**: Error Correcting Codes, Score-based Models, Probability Flow ODE, Neural Decoding, DPM-Solver
+**Keywords**: Error Correcting Codes, Score-based Models, Probability Flow ODE, Neural Decoding, DPM-Solver  
+**Web**: [https://en.papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/](https://en.papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/)  
 
 ## TL;DR
 This paper proposes SB-ECC: reinterpreting the soft decoding of binary linear block codes as the reverse denoising of a Variance Exploding (VE) diffusion process. By using a **time-unconditional** score network that directly accepts **signed channel observations** $\mathbf{y}$ to solve a parity-constraint-guided Probability Flow ODE, it achieves the best BER in 39 out of 42 code-SNR configurations, with an average SNR gain of 0.17 dB and a maximum of 0.46 dB.

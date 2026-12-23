@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f54b813da739b06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/action-minimization_meets_generative_modeling_efficient_transition_path_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/action-minimization_meets_generative_modeling_efficient_transition_path_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action-Minimization Meets Generative Modeling: Efficient Transition Path Sampling with the Onsager-Machlup Functional
 
 **Conference**: ICML2025  
 **arXiv**: [2504.18506](https://arxiv.org/abs/2504.18506)  
 **Code**: [https://github.com/ASK-Berkeley/OM-TPS](https://github.com/ASK-Berkeley/OM-TPS)  
 **Area**: Diffusion Models / Molecular Dynamics / Generative Models  
-**Keywords**: Transition Path Sampling, Onsager-Machlup Action, Diffusion Models, Flow Matching, Molecular Dynamics
+**Keywords**: Transition Path Sampling, Onsager-Machlup Action, Diffusion Models, Flow Matching, Molecular Dynamics  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/action-minimization_meets_generative_modeling_efficient_transition_path_sampling/](https://en.papernotes.org/ICML2025/image_generation/action-minimization_meets_generative_modeling_efficient_transition_path_sampling/)  
 
 ## TL;DR
 This paper proposes interpreting the score functions of pretrained generative models (diffusion models and flow matching) as drift terms in stochastic dynamics. By minimizing the Onsager-Machlup (OM) action functional, the pretrained models are repurposed in a **zero-shot** manner for transition path sampling (TPS) in molecular systems. This achieves physically realistic transition paths at a fraction of the computational cost of traditional methods on systems like alanine dipeptide and fast-folding proteins.

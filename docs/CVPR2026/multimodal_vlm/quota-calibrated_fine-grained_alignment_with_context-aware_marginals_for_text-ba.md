@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dae6ca02460df841
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/quota-calibrated_fine-grained_alignment_with_context-aware_marginals_for_text-ba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/quota-calibrated_fine-grained_alignment_with_context-aware_marginals_for_text-ba/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quota-Calibrated Fine-Grained Alignment with Context-Aware Marginals for Text-based Person Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Quota-Calibrated_Fine-Grained_Alignment_with_Context-Aware_Marginals_for_Text-based_Person_Retrieval_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Text-based Person Retrieval, Fine-Grained Alignment, Optimal Transport, Marginal Constraints, Plug-and-Play Regularization
+**Keywords**: Text-based Person Retrieval, Fine-Grained Alignment, Optimal Transport, Marginal Constraints, Plug-and-Play Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/quota-calibrated_fine-grained_alignment_with_context-aware_marginals_for_text-ba/](https://en.papernotes.org/CVPR2026/multimodal_vlm/quota-calibrated_fine-grained_alignment_with_context-aware_marginals_for_text-ba/)  
 
 ## TL;DR
 To address the fine-grained alignment issue between words and image regions in text-based person retrieval, this paper proposes a parameter-free, plug-and-play training regularizer named QC-Align. It dynamically allocates a "matching quota" to each word/region using a parameter-free Context-Aware Marginal Estimator (CAME). Then, under the quota constraints, it solves for many-to-many correspondences using Quota-Calibrated optimal Transport (QCT, equipped with Sinkhorn divergence to prevent collapse), thereby suppressing over-concentration of attention and misallocation. It requires no fine-grained annotations, introduces no inference overhead, and consistently improves performance across three mainstream benchmarks, especially in low-data and cross-domain scenarios.

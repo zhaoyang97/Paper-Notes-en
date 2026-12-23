@@ -9,7 +9,13 @@ tags:
 date: 2024-12-06
 content_hash: 6e97b0fe87921e0f
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/closed-loop_supervised_fine-tuning_of_tokenized_traffic_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/closed-loop_supervised_fine-tuning_of_tokenized_traffic_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closed-Loop Supervised Fine-Tuning of Tokenized Traffic Models
+
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/closed-loop_supervised_fine-tuning_of_tokenized_traffic_models/](https://en.papernotes.org/CVPR2025/autonomous_driving/closed-loop_supervised_fine-tuning_of_tokenized_traffic_models/)  
 
 ## TL;DR
 

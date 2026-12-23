@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4ab795da1fb27080
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable and Reliable Knowledge-Intensive Task-Oriented Conversational Agents with Declarative Genie Worksheets
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 4ab795da1fb27080
 **Code**: [https://github.com/stanford-oval/genie-worksheets](https://github.com/stanford-oval/genie-worksheets)  
 **Area**: Information Retrieval  
 **Keywords**: Task-Oriented Dialogue, Declarative Specification, Controllable Agent, Knowledge-Intensive Dialogue, Dialogue State Management  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/](https://en.papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/)  
 
 ## TL;DR
 Genie proposes a programmable framework for knowledge-intensive task-oriented dialogues. It defines LLM agent policies through declarative Worksheet specifications, limiting the LLM to two roles—semantic parsing and response generation—while an algorithmic runtime system enforces the policies. This achieves a realistic task completion rate improvement from $21.8\%$ to $82.8\%$.

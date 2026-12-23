@@ -14,13 +14,17 @@ tags:
   - System Prompt
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/sepo_self-evolving_prompt_agent_for_system_prompt_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/sepo_self-evolving_prompt_agent_for_system_prompt_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SePO: Self-Evolving Prompt Agent for System Prompt Optimization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.04465](https://arxiv.org/abs/2606.04465)  
 **Code**: [https://github.com/taowangcheng/SePO](https://github.com/taowangcheng/SePO)  
 **Area**: LLM Agent  
-**Keywords**: System Prompt Optimization, Self-Evolving Agents, Open-Ended Evolution, Two-Stage Training, Self-Referential Closure
+**Keywords**: System Prompt Optimization, Self-Evolving Agents, Open-Ended Evolution, Two-Stage Training, Self-Referential Closure  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/sepo_self-evolving_prompt_agent_for_system_prompt_optimization/](https://en.papernotes.org/NeurIPS2026/llm_agent/sepo_self-evolving_prompt_agent_for_system_prompt_optimization/)  
 
 ## TL;DR
 SePO proposes a self-referential system prompt optimization framework where a single prompt agent evolves both task agents' system prompts and its own through open-ended evolutionary search, mastering cross-task prompt optimization skills across a two-stage pre-training and fine-tuning pipeline.

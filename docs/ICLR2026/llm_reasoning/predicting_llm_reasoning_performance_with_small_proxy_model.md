@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a5f22d09290a20a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting LLM Reasoning Performance with Small Proxy Model
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21013](https://arxiv.org/abs/2509.21013)  
 **Code**: Yes (Planned open source for datasets and code)  
 **Area**: LLM Evaluation  
-**Keywords**: scaling law, proxy model, reasoning, pre-training data selection, negative log-likelihood
+**Keywords**: scaling law, proxy model, reasoning, pre-training data selection, negative log-likelihood  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/](https://en.papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/)  
 
 ## TL;DR
 The paper proposes rBridge, which utilizes reasoning traces from frontier models as gold labels and performs token-level task-aligned weighted NLL. This enables small models ($\le$1B) to effectively predict the reasoning performance of large models (13B-32B), achieving over 100$\times$ computational savings in dataset ranking tasks.

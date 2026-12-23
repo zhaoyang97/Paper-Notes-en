@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 314579a7fd865edd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/gradient-based_diversity_optimization_with_differentiable_top-k_objective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/gradient-based_diversity_optimization_with_differentiable_top-k_objective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Based Diversity Optimization with Differentiable Top-$k$ Objective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cuzWopwoZG](https://openreview.net/forum?id=cuzWopwoZG)  
 **Code**: To be confirmed  
 **Area**: Optimization / Multi-objective Learning / Differentiable Ranking  
-**Keywords**: Differentiable Ranking, Top-k Diversity, Multi-objective Optimization, MGDA, Recommender Systems
+**Keywords**: Differentiable Ranking, Top-k Diversity, Multi-objective Optimization, MGDA, Recommender Systems  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/gradient-based_diversity_optimization_with_differentiable_top-k_objective/](https://en.papernotes.org/ICLR2026/optimization/gradient-based_diversity_optimization_with_differentiable_top-k_objective/)  
 
 ## TL;DR
 This work relaxes the inherently non-differentiable "top-$k$ set diversity" objective into a differentiable loss using soft-rank, enabling its integration into gradient-based training. By employing Multiple Gradient Descent Algorithm (MGDA) to adaptively balance the conflicting gradients of "relevance vs. diversity," the framework optimizes both objectives simultaneously without altering model architectures or requiring post-processing. It achieves significant diversity gains across five recommendation datasets with negligible loss in accuracy.

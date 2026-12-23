@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 314ef9707d5e25e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # qa-FLoRA: Data-free Query-Adaptive Fusion of LoRAs for LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11366](https://arxiv.org/abs/2512.11366)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: LoRA fusion, query-adaptive, training-free, KL divergence, multi-domain adaptation
+**Keywords**: LoRA fusion, query-adaptive, training-free, KL divergence, multi-domain adaptation  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/](https://en.papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/)  
 
 ## TL;DR
 

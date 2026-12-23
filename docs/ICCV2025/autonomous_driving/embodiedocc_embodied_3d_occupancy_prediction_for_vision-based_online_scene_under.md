@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 994c09c963985e42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/embodiedocc_embodied_3d_occupancy_prediction_for_vision-based_online_scene_under/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/embodiedocc_embodied_3d_occupancy_prediction_for_vision-based_online_scene_under/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmbodiedOcc: Embodied 3D Occupancy Prediction for Vision-based Online Scene Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.04380](https://arxiv.org/abs/2412.04380)  
 **Code**: [https://github.com/YkiWu/EmbodiedOcc](https://github.com/YkiWu/EmbodiedOcc)  
 **Area**: Autonomous Driving
-**Keywords**: 3D occupancy prediction, embodied perception, 3D Gaussian, online scene understanding, indoor scene
+**Keywords**: 3D occupancy prediction, embodied perception, 3D Gaussian, online scene understanding, indoor scene  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/embodiedocc_embodied_3d_occupancy_prediction_for_vision-based_online_scene_under/](https://en.papernotes.org/ICCV2025/autonomous_driving/embodiedocc_embodied_3d_occupancy_prediction_for_vision-based_online_scene_under/)  
 
 ## TL;DR
 

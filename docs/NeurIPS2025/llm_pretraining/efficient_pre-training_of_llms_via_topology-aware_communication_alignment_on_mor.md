@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4b22288e38d848f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/efficient_pre-training_of_llms_via_topology-aware_communication_alignment_on_mor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/efficient_pre-training_of_llms_via_topology-aware_communication_alignment_on_mor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Pre-Training of LLMs via Topology-Aware Communication Alignment on More Than 9600 GPUs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15940](https://arxiv.org/abs/2509.15940)  
 **Code**: To be confirmed  
 **Area**: LLM Pre-Training
-**Keywords**: distributed training, GPU scheduling, network topology, communication alignment, hybrid parallelism, MIP
+**Keywords**: distributed training, GPU scheduling, network topology, communication alignment, hybrid parallelism, MIP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/efficient_pre-training_of_llms_via_topology-aware_communication_alignment_on_mor/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/efficient_pre-training_of_llms_via_topology-aware_communication_alignment_on_mor/)  
 
 ## TL;DR
 This paper proposes Arnold, a scheduling system that aligns the communication patterns of LLM training (DP/PP groups) with the physical network topology of data centers. In simulation, Arnold reduces the maximum communication group span by 1.67×, and achieves a 10.6% end-to-end throughput improvement in production-scale training on 9,600+ GPUs.

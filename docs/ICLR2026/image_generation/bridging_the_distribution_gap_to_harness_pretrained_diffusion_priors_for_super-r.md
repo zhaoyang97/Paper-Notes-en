@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d240d6a54be61b6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Distribution Gap to Harness Pretrained Diffusion Priors for Super-Resolution
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=66Ad0i78lW](https://openreview.net/forum?id=66Ad0i78lW)  
 **Code**: To be confirmed  
 **Area**: Image Super-Resolution / Image Restoration / Diffusion Models  
-**Keywords**: Super-resolution, Pretrained diffusion priors, Distribution matching, One-step diffusion, Timestep estimation
+**Keywords**: Super-resolution, Pretrained diffusion priors, Distribution matching, One-step diffusion, Timestep estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/](https://en.papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/)  
 
 ## TL;DR
 DM-SR maintains the pretrained diffusion model entirely intact, training only an image encoder to "translate" the low-resolution (LR) image directly into the "noisy image" distribution familiar to the diffusion model. By using a fixed denoiser for single-step generation, it achieves current SOTA perceptual quality in one-step diffusion.

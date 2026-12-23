@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3938c2d7532abc1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # VidComposition: Can MLLMs Analyze Compositions in Compiled Videos?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.10979](https://arxiv.org/abs/2411.10979)  
 **Code**: [https://yunlong10.github.io/VidComposition/](https://yunlong10.github.io/VidComposition/)  
 **Area**: Multimodal VLM  
-**Keywords**: Video Understanding, Video Composition Analysis, MLLM Benchmark, Movie Analysis, Shot Language
+**Keywords**: Video Understanding, Video Composition Analysis, MLLM Benchmark, Movie Analysis, Shot Language  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/](https://en.papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/)  
 
 ## TL;DR
 This paper proposes the VidComposition benchmark, specifically designed to evaluate MLLMs' composition understanding capabilities on **compiled videos** (movies, animations, etc.). It encompasses **5 major categories and 15 subtasks** (shot motion, narrative structure, character understanding, etc.). Evaluation of 33 MLLMs reveals a huge gap between current models and humans in cinematic video understanding (the best model achieves $63.3\%$ vs. $86.3\%$ for humans).

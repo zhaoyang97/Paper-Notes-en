@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 68ee4535ff9ec1bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/maxsup_overcoming_representation_collapse_in_label_smoothing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/maxsup_overcoming_representation_collapse_in_label_smoothing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaxSup: Overcoming Representation Collapse in Label Smoothing
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2502.15798](https://arxiv.org/abs/2502.15798)  
 **Code**: [GitHub](https://github.com/ZhouYuxuanYX/Maximum-Suppression-Regularization)  
 **Area**: Deep Learning Regularization / Image Classification  
-**Keywords**: Label Smoothing, Regularization, Representation Collapse, Logit Penalty, Overconfidence
+**Keywords**: Label Smoothing, Regularization, Representation Collapse, Logit Penalty, Overconfidence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/maxsup_overcoming_representation_collapse_in_label_smoothing/](https://en.papernotes.org/NeurIPS2025/others/maxsup_overcoming_representation_collapse_in_label_smoothing/)  
 
 ## TL;DR
 

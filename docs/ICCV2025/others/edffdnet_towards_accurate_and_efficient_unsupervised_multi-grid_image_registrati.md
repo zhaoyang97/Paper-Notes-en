@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d7dbb2317fcf01cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDFFDNet: Towards Accurate and Efficient Unsupervised Multi-Grid Image Registration
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.07662](https://arxiv.org/abs/2509.07662)  
 **Code**: N/A  
 **Area**: Other (Image Registration)
-**Keywords**: image registration, free-form deformation, exponentially decaying basis function, sparse motion aggregation, unsupervised learning
+**Keywords**: image registration, free-form deformation, exponentially decaying basis function, sparse motion aggregation, unsupervised learning  
+**Web**: [https://en.papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/](https://en.papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/)  
 
 ## TL;DR
 

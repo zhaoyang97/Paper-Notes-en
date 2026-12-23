@@ -14,6 +14,9 @@ content_hash: c758b2c0c208871c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=zJtGycZulV](https://openreview.net/forum?id=zJtGycZulV)  
 **Code**: [https://github.com/JiajunLe/UltraMatch](https://github.com/JiajunLe/UltraMatch)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Image Feature Matching, Semi-Dense Matching, Transport Path Routing, Sparse Global Dual-Softmax, High-Resolution Inference
+**Keywords**: Image Feature Matching, Semi-Dense Matching, Transport Path Routing, Sparse Global Dual-Softmax, High-Resolution Inference  
+**Web**: [https://en.papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/](https://en.papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/)  
 
 ## TL;DR
 UltraMatch introduces block-level Transport Path Routing and Sparse Global Dual-Softmax to eliminate the quadratic dense token-to-token similarity matrix in semi-dense matchers, delivering competitive geometric accuracy at 32.26 ms latency and 0.44 GiB peak memory on MegaDepth-1500 while scaling up to 6K resolution on a single RTX 3090.

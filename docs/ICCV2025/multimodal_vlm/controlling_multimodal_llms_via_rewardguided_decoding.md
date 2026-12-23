@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ae935b3d2a68f83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controlling Multimodal LLMs via Reward-guided Decoding
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.11616](https://arxiv.org/abs/2508.11616)  
 **Code**: None  
 **Area**: Multimodal VLM / Hallucination Mitigation / Inference-time Alignment
-**Keywords**: reward-guided decoding, hallucination mitigation, visual grounding, controllable generation, multimodal reward model
+**Keywords**: reward-guided decoding, hallucination mitigation, visual grounding, controllable generation, multimodal reward model  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/](https://en.papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/)  
 
 ## TL;DR
 This paper proposes MRGD (Multimodal Reward-Guided Decoding), which trains a PaliGemma-based object hallucination reward model and an OWLv2-based object recall reward model. During MLLM inference, MRGD performs sentence-level beam search by scoring candidates with a linearly weighted combination of the two rewards. On CHAIR, it reduces LLaVA-1.5's CHAIRi from 15.05 to 4.53 (a 70% reduction) while enabling dynamic and controllable precision–recall trade-offs.

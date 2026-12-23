@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe58935ecefb8771
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Reasoning with LLMs for K-Anonymity Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.09674](https://arxiv.org/abs/2503.09674)  
 **Code**: None  
 **Area**: AI Safety / Privacy Protection
-**Keywords**: privacy risk estimation, k-anonymity, Bayesian networks, probabilistic reasoning, large language models
+**Keywords**: privacy risk estimation, k-anonymity, Bayesian networks, probabilistic reasoning, large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/](https://en.papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/)  
 
 ## TL;DR
 This paper proposes Branch, a framework that leverages large language models to model personal information disclosed in user-generated text as a joint probability distribution over a Bayesian network. By estimating conditional probabilities for individual attributes and composing them to compute k-anonymity values (i.e., the number of individuals globally matching a given profile), Branch achieves 73% accuracy on privacy risk estimation, outperforming o3-mini chain-of-thought reasoning by 13%.

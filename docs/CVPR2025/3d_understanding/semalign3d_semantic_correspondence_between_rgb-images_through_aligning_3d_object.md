@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0314effb9d17b44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/semalign3d_semantic_correspondence_between_rgb-images_through_aligning_3d_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/semalign3d_semantic_correspondence_between_rgb-images_through_aligning_3d_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemAlign3D: Semantic Correspondence Between RGB-Images Through Aligning 3D Object-Class Representations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22462](https://arxiv.org/abs/2503.22462)  
 **Code**: [https://dub.sh/semalign3d](https://dub.sh/semalign3d)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Semantic correspondence, 3D object representations, Monocular depth estimation, Point cloud alignment, Gradient optimization
+**Keywords**: Semantic correspondence, 3D object representations, Monocular depth estimation, Point cloud alignment, Gradient optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/semalign3d_semantic_correspondence_between_rgb-images_through_aligning_3d_object/](https://en.papernotes.org/CVPR2025/3d_understanding/semalign3d_semantic_correspondence_between_rgb-images_through_aligning_3d_object/)  
 
 ## TL;DR
 

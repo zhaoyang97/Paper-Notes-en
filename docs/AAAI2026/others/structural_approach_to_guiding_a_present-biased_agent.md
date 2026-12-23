@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6af5bbd6e2393e24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/structural_approach_to_guiding_a_present-biased_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/structural_approach_to_guiding_a_present-biased_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structural Approach to Guiding a Present-Biased Agent
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.07763](https://arxiv.org/abs/2601.07763)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Present Bias, Parameterized Complexity, Treewidth, Task Graph Modification, Principal-Agent Problem
+**Keywords**: Present Bias, Parameterized Complexity, Treewidth, Task Graph Modification, Principal-Agent Problem  
+**Web**: [https://en.papernotes.org/AAAI2026/others/structural_approach_to_guiding_a_present-biased_agent/](https://en.papernotes.org/AAAI2026/others/structural_approach_to_guiding_a_present-biased_agent/)  
 
 ## TL;DR
 

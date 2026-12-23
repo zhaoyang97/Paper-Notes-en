@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e17cf49a5efab04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/test-time_augmentation_improves_efficiency_in_conformal_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/test-time_augmentation_improves_efficiency_in_conformal_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Augmentation Improves Efficiency in Conformal Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.22764](https://arxiv.org/abs/2505.22764)  
 **Code**: To be released  
 **Area**: Other / Uncertainty Estimation  
-**Keywords**: Conformal Prediction, Test-Time Augmentation, Prediction Set Efficiency, Learnable Aggregation, Coverage Guarantee
+**Keywords**: Conformal Prediction, Test-Time Augmentation, Prediction Set Efficiency, Learnable Aggregation, Coverage Guarantee  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/test-time_augmentation_improves_efficiency_in_conformal_prediction/](https://en.papernotes.org/CVPR2025/optimization/test-time_augmentation_improves_efficiency_in_conformal_prediction/)  
 
 ## TL;DR
 

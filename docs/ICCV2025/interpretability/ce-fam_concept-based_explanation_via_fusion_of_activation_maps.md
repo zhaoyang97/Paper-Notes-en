@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c404348ccd691c52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/ce-fam_concept-based_explanation_via_fusion_of_activation_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/ce-fam_concept-based_explanation_via_fusion_of_activation_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # CE-FAM: Concept-Based Explanation via Fusion of Activation Maps
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.23849](https://arxiv.org/abs/2509.23849)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Concept explanation, activation map fusion, Grad-CAM, VLM knowledge transfer, interpretability
+**Keywords**: Concept explanation, activation map fusion, Grad-CAM, VLM knowledge transfer, interpretability  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/ce-fam_concept-based_explanation_via_fusion_of_activation_maps/](https://en.papernotes.org/ICCV2025/interpretability/ce-fam_concept-based_explanation_via_fusion_of_activation_maps/)  
 
 ## TL;DR
 

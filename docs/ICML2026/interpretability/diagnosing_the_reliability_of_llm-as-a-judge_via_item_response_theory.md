@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 327451591fe33853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing the Reliability of LLM-as-a-Judge via Item Response Theory
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 327451591fe33853
 **Code**: https://github.com/elu-lab/IRT-Judge  
 **Area**: LLM Evaluation / LLM-as-a-Judge / Reliability Diagnosis  
 **Keywords**: Item Response Theory, Graded Response Model, Judge Consistency, Human Alignment, Latent Quality  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/](https://en.papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/)  
 
 ## TL;DR
 This paper applies the Graded Response Model (GRM) from psychometric Item Response Theory (IRT) to LLM-as-a-Judge. It decomposes "judgment scores" into judge attributes $(\alpha, \beta)$ and latent sample quality $\theta$. Using four interpretable metrics, it systematically diagnoses whether 7 mainstream LLMs across 11 evaluation criteria act as "stable measurement instruments" through a two-stage process (intrinsic consistency + human alignment).

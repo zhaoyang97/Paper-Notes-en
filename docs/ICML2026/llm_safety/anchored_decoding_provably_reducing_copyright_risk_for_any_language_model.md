@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bc87f3683045b94b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchored Decoding: Provably Reducing Copyright Risk for Any Language Model
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: bc87f3683045b94b
 **Code**: No public code link available (not included in local cache)  
 **Area**: Safety  
 **Keywords**: Copyright Memorization, Inference-time Decoding, Safe Reference Model, KL Constraint, ByteSampler  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/](https://en.papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/)  
 
 ## TL;DR
 This paper proposes Anchored Decoding: an inference-time method that anchors a high-performance but potentially risky LM to a safe LM trained only on permissive data. It provides a formal guarantee on the trade-off between copyright duplication risk and generation quality using a tunable information budget.

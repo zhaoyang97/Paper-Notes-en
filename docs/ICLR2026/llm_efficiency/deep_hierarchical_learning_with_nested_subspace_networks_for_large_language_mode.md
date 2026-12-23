@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99158470713babd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.17874](https://arxiv.org/abs/2509.17874)  
 **Code**: [https://github.com/pauliusrauba/nested-subspace-networks](https://github.com/pauliusrauba/nested-subspace-networks)  
 **Area**: LLM Efficiency  
-**Keywords**: Nested subspaces, dynamic inference, low-rank decomposition, uncertainty-aware training, elastic computation
+**Keywords**: Nested subspaces, dynamic inference, low-rank decomposition, uncertainty-aware training, elastic computation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/](https://en.papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/)  
 
 ## TL;DR
 The paper proposes Nested Subspace Networks (NSN), which utilize low-rank decomposition to form strictly nested subspace hierarchies in linear layers. Combined with uncertainty-aware multi-rank training, a single model can adjust the trade-off between computation and performance on-the-fly during inference (50% FLOPs reduction with only 5% accuracy loss) and can be applied post-hoc to pretrained LLMs.

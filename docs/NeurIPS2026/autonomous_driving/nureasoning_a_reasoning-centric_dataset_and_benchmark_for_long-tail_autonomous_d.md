@@ -12,6 +12,9 @@ tags:
   - "Planning Evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.31572](https://arxiv.org/abs/2605.31572) [https://openreview.net/forum?id=WDTaPI01Fw](https://openreview.net/forum?id=WDTaPI01Fw)  
 **Code**: [https://nureasoning.github.io/](https://nureasoning.github.io/)  
 **Area**: Autonomous Driving
-**Keywords**: Autonomous Driving, Long-Tail Scenarios, Multimodal Reasoning, Vision-Language-Action Models (VLA), Planning Evaluation
+**Keywords**: Autonomous Driving, Long-Tail Scenarios, Multimodal Reasoning, Vision-Language-Action Models (VLA), Planning Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/)  
 
 ## TL;DR
 To resolve the vulnerability of end-to-end autonomous driving in rare and safety-critical cases, this paper presents nuReasoning, the first large-scale benchmark of 20,000 real-world long-tail driving clips with dense spatial-decision-counterfactual reasoning annotations, demonstrating that reasoning supervision significantly enhances downstream VLA trajectory planning safety.

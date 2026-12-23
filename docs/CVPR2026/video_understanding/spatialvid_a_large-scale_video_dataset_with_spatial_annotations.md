@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7c3277aa2042408
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialVID: A Large-Scale Video Dataset with Spatial Annotations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SpatialVID_A_Large-Scale_Video_Dataset_with_Spatial_Annotations_CVPR_2026_paper.html)  
 **Code**: https://nju3dv.github.io/projects/SpatialVID/ (Project Page)  
 **Area**: Video Understanding  
-**Keywords**: Video Dataset, Camera Pose, Depth Annotation, World Models, Controllable Video Generation
+**Keywords**: Video Dataset, Camera Pose, Depth Annotation, World Models, Controllable Video Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/](https://en.papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/)  
 
 ## TL;DR
 SpatialVID distills 2.71 million dynamic segments (7,089 hours in total) from 21,000 hours of in-the-wild web videos using a three-stage "hierarchical filtering + geometric/semantic annotation + balanced sampling" pipeline. Each segment includes per-frame camera poses, depth, dynamic masks, structured captions, and serialized motion instructions, representing the largest and most comprehensively annotated video dataset for "dynamic scenes + explicit geometry."

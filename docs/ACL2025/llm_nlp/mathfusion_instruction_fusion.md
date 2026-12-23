@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f9a020183bcc3f18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mathfusion_instruction_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mathfusion_instruction_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MathFusion: Enhancing Mathematical Problem-solving of LLM through Instruction Fusion
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: f9a020183bcc3f18
 **Code**: [QizhiPei/MathFusion](https://github.com/QizhiPei/MathFusion)  
 **Area**: LLM/NLP  
 **Keywords**: Mathematical Reasoning, Data Augmentation, Instruction Fusion, SFT, Math Problem Synthesis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mathfusion_instruction_fusion/](https://en.papernotes.org/ACL2025/llm_nlp/mathfusion_instruction_fusion/)  
 
 ## TL;DR
 

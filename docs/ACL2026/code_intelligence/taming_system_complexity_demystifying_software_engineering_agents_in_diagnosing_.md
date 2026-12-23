@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80f39236b7d8b4a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming System Complexity: Demystifying Software Engineering Agents in Diagnosing Linux Kernel Faults
 
 **Conference**: ACL2026  
 **arXiv**: [2505.19489](https://arxiv.org/abs/2505.19489)  
 **Code**: https://github.com/FudanSELab/LinuxFLBench  
 **Area**: Software Engineering Agent / Code Intelligence  
-**Keywords**: Fault Localization, Linux Kernel, LLM Agent, Code Localization, System Complexity
+**Keywords**: Fault Localization, Linux Kernel, LLM Agent, Code Localization, System Complexity  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/](https://en.papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/)  
 
 ## TL;DR
 By establishing LinuxFLBench, a large-scale Linux kernel fault localization benchmark, this study reveals the limitations of existing LLM Agents in complex systems and proposes the LinuxFL+ framework. Through two-dimensional expansion (directory-awareness and potential causes), LinuxFL+ significantly improves fault localization accuracy at a low cost.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43f77b0efe203510
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrap Your Own AV-Proxies: Adaptive Contrastive and Prototype Learning for Audio-Visual Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Bootstrap_Your_Own_AV_Proxies_Adaptive_Contrastive_and_Prototype_Learning_for_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Audio-Visual Segmentation / Multimodal  
-**Keywords**: Audio-Visual Segmentation, Self-supervised Contrastive Learning, Prototype Learning, Cross-modal Alignment, Intra-modal Denoising
+**Keywords**: Audio-Visual Segmentation, Self-supervised Contrastive Learning, Prototype Learning, Cross-modal Alignment, Intra-modal Denoising  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/](https://en.papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/)  
 
 ## TL;DR
 Addressing the "intra-modal noise + audio-visual semantic gap" in audio-visual segmentation (AVS), this paper proposes BYOAVP. It utilizes BYOL-style negative-free contrastive learning (SSAE) to allow high-level visual semantics to supervise audio, suppressing off-screen/background noise. Additionally, it employs momentum-updated dynamic prototypes (DPC) for pixel-level classification and cross-modal reinforcement of sounding regions. Without any priors like SAM or offline prototypes, it achieves SOTA performance across six sub-tasks on AVSBench and VPO datasets.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d1f88e3a57667f9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/johnson-lindenstrauss_lemma_beyond_euclidean_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/johnson-lindenstrauss_lemma_beyond_euclidean_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Johnson-Lindenstrauss Lemma Beyond Euclidean Geometry
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22401](https://arxiv.org/abs/2510.22401)  
 **Code**: [Anonymous GitHub](https://anonymous.4open.science/r/Non-Euclidean-Johnson-Lindenstrauss-1673)  
 **Area**: Others
-**Keywords**: Dimensionality Reduction, Johnson-Lindenstrauss Lemma, Non-Euclidean Geometry, Pseudo-Euclidean Space, Generalized Power Distance
+**Keywords**: Dimensionality Reduction, Johnson-Lindenstrauss Lemma, Non-Euclidean Geometry, Pseudo-Euclidean Space, Generalized Power Distance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/johnson-lindenstrauss_lemma_beyond_euclidean_geometry/](https://en.papernotes.org/NeurIPS2025/others/johnson-lindenstrauss_lemma_beyond_euclidean_geometry/)  
 
 ## TL;DR
 

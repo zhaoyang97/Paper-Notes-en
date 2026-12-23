@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d993fdf8e9777a29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/a_linguistics-aware_llm_watermarking_via_syntactic_predictability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/a_linguistics-aware_llm_watermarking_via_syntactic_predictability/) for clean math rendering, diagrams, and cross-venue search.
+
 # STELA: A Linguistics-Aware LLM Watermarking via Syntactic Predictability
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.13829](https://arxiv.org/abs/2510.13829)  
 **Code**: https://github.com/Shinwoo-Park/stela_watermark  
 **Area**: LLM Security / Watermarking / Publicly Verifiable Detection  
-**Keywords**: Watermarking, POS n-gram, Linguistic Indeterminacy, Publicly Verifiable, Cross-lingual
+**Keywords**: Watermarking, POS n-gram, Linguistic Indeterminacy, Publicly Verifiable, Cross-lingual  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/a_linguistics-aware_llm_watermarking_via_syntactic_predictability/](https://en.papernotes.org/ACL2026/llm_safety/a_linguistics-aware_llm_watermarking_via_syntactic_predictability/)  
 
 ## TL;DR
 STELA uses "linguistic indeterminacy" $\lambda(c_t)$ estimated from POS n-grams as a modulation signal for watermark strength. It weakens the watermark at positions with high syntactic constraints (preserving quality) and strengthens it at syntactically free positions (improving detectability). Similar to KGW, STELA remains publicly verifiable using only a POS tagger, without requiring access to model logits.

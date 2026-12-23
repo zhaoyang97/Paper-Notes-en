@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76a5b089497d894a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/motionpro_exploring_the_role_of_pressure_in_human_mocap_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/motionpro_exploring_the_role_of_pressure_in_human_mocap_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionPRO: Exploring the Role of Pressure in Human MoCap and Beyond
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05046](https://arxiv.org/abs/2504.05046)  
 **Code**: [Project Page](https://nju-cite-mocaphumanoid.github.io/MotionPRO/)  
 **Area**: Human Understanding  
-**Keywords**: human motion capture, pressure sensing, multi-modal fusion, global trajectory, humanoid robot
+**Keywords**: human motion capture, pressure sensing, multi-modal fusion, global trajectory, humanoid robot  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/motionpro_exploring_the_role_of_pressure_in_human_mocap_and_beyond/](https://en.papernotes.org/CVPR2025/human_understanding/motionpro_exploring_the_role_of_pressure_in_human_mocap_and_beyond/)  
 
 ## TL;DR
 

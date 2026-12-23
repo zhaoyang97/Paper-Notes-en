@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c5ddbbab83bff9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critique-Guided Distillation for Robust Reasoning via Refinement
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4c5ddbbab83bff9b
 **Code**: No public repository link provided  
 **Area**: Model Compression / Knowledge Distillation  
 **Keywords**: Knowledge Distillation, Mathematical Reasoning, Critique, Self-Correction, Supervised Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/](https://en.papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/)  
 
 ## TL;DR
 Enable the student to **consume** rather than **generate** the teacher's critique during training—predict the teacher's refined answer conditioned on (prompt, student draft, teacher critique). At inference, a single prompt pass generates longer and more accurate reasoning chains without compromising instruction-following capabilities, unlike CFT.

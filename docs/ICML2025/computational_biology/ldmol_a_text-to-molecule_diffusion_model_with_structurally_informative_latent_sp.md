@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c078f17acd4d5a1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/ldmol_a_text-to-molecule_diffusion_model_with_structurally_informative_latent_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/ldmol_a_text-to-molecule_diffusion_model_with_structurally_informative_latent_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # LDMol: A Text-to-Molecule Diffusion Model with Structurally Informative Latent Space Surpasses AR Models
 
 **Conference**: ICML2025  
 **arXiv**: [2405.17829](https://arxiv.org/abs/2405.17829)  
 **Code**: [jinhojsk515/LDMol](https://github.com/jinhojsk515/LDMol)  
 **Area**: Molecule Generation / Drug Discovery  
-**Keywords**: Latent Diffusion Models, Text-to-Molecule Generation, Contrastive Learning, SMILES, Structure-Aware Representation
+**Keywords**: Latent Diffusion Models, Text-to-Molecule Generation, Contrastive Learning, SMILES, Structure-Aware Representation  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/ldmol_a_text-to-molecule_diffusion_model_with_structurally_informative_latent_sp/](https://en.papernotes.org/ICML2025/computational_biology/ldmol_a_text-to-molecule_diffusion_model_with_structurally_informative_latent_sp/)  
 
 ## TL;DR
 

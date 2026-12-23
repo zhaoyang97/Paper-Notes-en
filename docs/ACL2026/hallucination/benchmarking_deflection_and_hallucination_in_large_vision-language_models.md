@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 162eb54b304b346b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Deflection and Hallucination in Large Vision-Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12033](https://arxiv.org/abs/2604.12033)  
 **Code**: Yes (Released after publication)  
 **Area**: Hallucination Detection  
-**Keywords**: Vision-Language Models, Hallucination Detection, Deflection Evaluation, Knowledge QA, Retrieval-Augmented Generation
+**Keywords**: Vision-Language Models, Hallucination Detection, Deflection Evaluation, Knowledge QA, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/](https://en.papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/)  
 
 ## TL;DR
 This paper proposes VLM-DeflectionBench, a multimodal benchmark with 2775 samples that systematically evaluates the deflection vs. hallucination behaviors of Large Vision-Language Models (LVLMs) when evidence is insufficient or misleading across four evaluation scenarios (Parametric/Oracle/Realistic/Adversarial). Experiments covering 20 SOTA LVLMs reveal that nearly all models fail to reliably deflect under noisy evidence.

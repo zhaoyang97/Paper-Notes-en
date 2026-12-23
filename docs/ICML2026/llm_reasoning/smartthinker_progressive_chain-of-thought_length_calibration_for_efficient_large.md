@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28ec23384713985c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # SmartThinker: Progressive Chain-of-Thought Length Calibration for Efficient Large Language Model Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.08000](https://arxiv.org/abs/2603.08000)  
 **Code**: https://github.com/SJTU-RTEAS/SmartThinker (Available)  
 **Area**: LLM Reasoning / RL Post-training / Efficiency Optimization  
-**Keywords**: GRPO, CoT Length Calibration, Dynamic Rewards, Overthinking, Optimal Reasoning Length
+**Keywords**: GRPO, CoT Length Calibration, Dynamic Rewards, Overthinking, Optimal Reasoning Length  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/](https://en.papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/)  
 
 ## TL;DR
 This paper proposes SmartThinker, an efficient reasoning post-training method based on GRPO. By Gaussian modeling of the "total trajectory length distribution" and "correct trajectory length distribution" for each prompt, the authors analytically derive the "optimal length $l^{\text{opt}}$ that maximizes accuracy." Combined with a dynamic length reward coefficient $\Lambda$ that ensures non-negative normalized advantage for correct trajectories, the method achieves up to 52.6% token compression while improving AIME25 accuracy by up to 16.6% relatively.

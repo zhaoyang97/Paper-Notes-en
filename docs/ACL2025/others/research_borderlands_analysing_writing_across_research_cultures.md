@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: af6035057740b186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/research_borderlands_analysing_writing_across_research_cultures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/research_borderlands_analysing_writing_across_research_cultures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Research Borderlands: Analysing Writing Across Research Cultures
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: af6035057740b186
 **Area**: Other  
 **Keywords**: research culture, cultural norms, scientific writing, LLM evaluation, interdisciplinary research, cultural competence  
 **Authors**: Shaily Bhatt (CMU), Tal August (UIUC), Maria Antoniak (Copenhagen)  
+**Web**: [https://en.papernotes.org/ACL2025/others/research_borderlands_analysing_writing_across_research_cultures/](https://en.papernotes.org/ACL2025/others/research_borderlands_analysing_writing_across_research_cultures/)  
 
 ## TL;DR
 

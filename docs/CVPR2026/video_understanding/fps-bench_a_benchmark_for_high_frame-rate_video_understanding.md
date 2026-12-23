@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d5fef2ff3dbca506
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # FPS-Bench: A Benchmark for High Frame-Rate Video Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d5fef2ff3dbca506
 **Code**: None (The paper states that data and code will be released; refer to the official repository for the exact URL)  
 **Area**: Video Understanding  
 **Keywords**: High frame-rate video understanding, video question answering benchmark, minFPS, temporal reasoning, VLM evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/)  
 
 ## TL;DR
 Addressing the blind spot where almost all current large video models violently downsample videos to <1 FPS, the authors construct FPS-Bench—a video question answering benchmark (1,000 questions / 554 video clips) composed entirely of questions that "require high-frame-rate viewing to answer correctly." They also propose the minFPS metric to quantify the minimum frame rate requirement for each question. The results show that SOTA VLMs achieve an accuracy of only about 30% (with a random baseline of 25%), whereas humans achieve over 70%, exposing fundamental deficiencies of models in perceiving fast temporal events.

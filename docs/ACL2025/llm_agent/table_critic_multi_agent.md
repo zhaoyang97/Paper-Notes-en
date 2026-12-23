@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adc7d1c391243b17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/table_critic_multi_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/table_critic_multi_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Table-Critic: A Multi-Agent Framework for Collaborative Criticism and Refinement in Table Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11799](https://arxiv.org/abs/2502.11799)  
 **Code**: [https://github.com/Peiying-Yu/Table-Critic](https://github.com/Peiying-Yu/Table-Critic)  
 **Area**: LLM Agent  
-**Keywords**: table reasoning, multi-agent framework, self-evolving template tree, collaborative criticism, iterative refinement
+**Keywords**: table reasoning, multi-agent framework, self-evolving template tree, collaborative criticism, iterative refinement  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/table_critic_multi_agent/](https://en.papernotes.org/ACL2025/llm_agent/table_critic_multi_agent/)  
 
 ## TL;DR
 This paper proposes the Table-Critic multi-agent framework. Through the collaborative criticism and iterative refinement of four specialized agents—Judge, Critic, Refiner, and Curator—coupled with a self-evolving template tree to accumulate criticism knowledge, it achieves 73.7% and 91.7% accuracy on WikiTQ and TabFact, respectively, significantly outperforming existing methods.

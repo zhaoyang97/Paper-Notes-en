@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 542b8cd68297d2ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimax-Optimal Aggregation for Density Ratio Estimation
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 542b8cd68297d2ff
 **Code**: To be confirmed  
 **Area**: Learning Theory / Density Ratio Estimation  
 **Keywords**: density ratio estimation, model aggregation, minimax-optimal rates, hyperparameter selection, RKHS, self-concordant loss, domain adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/](https://en.papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/)  
 
 ## TL;DR
 Addressing the extreme sensitivity of Density Ratio Estimation (DRE) to hyperparameters, this paper proposes an algorithm that **linearly aggregates** models trained with various hyperparameters. By minimizing an analytical upper bound of the Bregman divergence, the method achieves minimax-optimal convergence rates **without prior knowledge of the density ratio smoothness**, outperforming cross-validation and model averaging in DRE benchmarks and large-scale domain adaptation tasks.

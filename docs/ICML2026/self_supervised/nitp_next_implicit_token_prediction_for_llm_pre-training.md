@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b9c1dd50f0e06fb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # NITP: Next Implicit Token Prediction for LLM Pre-training
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24956](https://arxiv.org/abs/2605.24956)  
 **Code**: TBD  
 **Area**: LLM Pre-training / Representation Learning  
-**Keywords**: NTP Representation Degeneration, Implicit Target, Shallow Supervision, Cosine Similarity
+**Keywords**: NTP Representation Degeneration, Implicit Target, Shallow Supervision, Cosine Similarity  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/](https://en.papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/)  
 
 ## TL;DR
 NITP provides continuous representation-space supervision for the final hidden states by using **shallow representations as implicit targets**. This supplements standard NTP to prevent hidden representations from degenerating into low-dimensional anisotropic configurations, achieving a 5.7% improvement in MMLU-Pro on a 9B MoE and general gains of 4-6% in reasoning tasks with only ~2% additional computational overhead.

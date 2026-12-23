@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fa7481fdb29a1d84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/continual_learning_of_domain-invariant_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/continual_learning_of_domain-invariant_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Learning of Domain-Invariant Representations
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15775](https://arxiv.org/abs/2605.15775)  
 **Code**: None  
 **Area**: Continual Learning / Self-Supervised Representation Learning / Domain Generalization  
-**Keywords**: continual learning, domain-invariant representation, replay buffer, VREX, Fishr / CORAL / MMD / ANDMask
+**Keywords**: continual learning, domain-invariant representation, replay buffer, VREX, Fishr / CORAL / MMD / ANDMask  
+**Web**: [https://en.papernotes.org/ICML2026/others/continual_learning_of_domain-invariant_representations/](https://en.papernotes.org/ICML2026/others/continual_learning_of_domain-invariant_representations/)  
 
 ## TL;DR
 The authors explicitly inject "Domain-Invariant Representation Learning (DIRL)" into continual learning for the first time. Using the replay buffer as a carrier for multi-domain invariance computation and domain-conditioned alignment, they propose five methods—⋆-CL-{VREX, Fishr, CORAL, MMD, ANDMask}—pushing target domain accuracy to SOTA across six vision, medical, manufacturing, and ecology datasets.

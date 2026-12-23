@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8350d60b15835eb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/sketchy_bounding-box_supervision_for_3d_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/sketchy_bounding-box_supervision_for_3d_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketchy Bounding-Box Supervision for 3D Instance Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.16399](https://arxiv.org/abs/2505.16399)  
 **Code**: [https://github.com/dengq7/Sketchy-3DIS](https://github.com/dengq7/Sketchy-3DIS)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Weakly-supervised 3D instance segmentation, inaccurate bounding boxes, pseudo-labeling, coarse-to-fine segmentation, point cloud understanding
+**Keywords**: Weakly-supervised 3D instance segmentation, inaccurate bounding boxes, pseudo-labeling, coarse-to-fine segmentation, point cloud understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/sketchy_bounding-box_supervision_for_3d_instance_segmentation/](https://en.papernotes.org/CVPR2025/3d_understanding/sketchy_bounding-box_supervision_for_3d_instance_segmentation/)  
 
 ## TL;DR
 

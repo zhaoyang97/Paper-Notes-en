@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d382d65296f680d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/the_primacy_of_magnitude_in_low-rank_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/the_primacy_of_magnitude_in_low-rank_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Primacy of Magnitude in Low-Rank Adaptation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.06558](https://arxiv.org/abs/2507.06558)  
 **Code**: [GitHub](https://github.com/zhangzicheng-jd/LoRAM)  
 **Area**: Scientific Computing
-**Keywords**: LoRA, parameter-efficient fine-tuning, initialization strategy, weight update magnitude, low-rank adaptation
+**Keywords**: LoRA, parameter-efficient fine-tuning, initialization strategy, weight update magnitude, low-rank adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/the_primacy_of_magnitude_in_low-rank_adaptation/](https://en.papernotes.org/NeurIPS2025/physics/the_primacy_of_magnitude_in_low-rank_adaptation/)  
 
 ## TL;DR
 

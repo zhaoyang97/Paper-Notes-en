@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df567edb3c231501
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/softcot_soft_chain_of_thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/softcot_soft_chain_of_thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12134](https://arxiv.org/abs/2502.12134)  
 **Code**: [https://github.com/xuyige/SoftCoT](https://github.com/xuyige/SoftCoT)  
 **Area**: LLM Reasoning  
-**Keywords**: Continuous space reasoning, soft thought tokens, auxiliary small model, projection module, catastrophic forgetting mitigation
+**Keywords**: Continuous space reasoning, soft thought tokens, auxiliary small model, projection module, catastrophic forgetting mitigation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/softcot_soft_chain_of_thought/](https://en.papernotes.org/ACL2025/llm_reasoning/softcot_soft_chain_of_thought/)  
 
 ## TL;DR
 This paper proposes SoftCoT, which uses a frozen small auxiliary model (e.g., LLaMA-3.2-1B) to generate instance-specific "soft thought tokens" (continuous hidden states) that are mapped into the representation space of the primary LLM via a trainable projection module, serving as a reasoning prefix. This approach achieves parameter-efficient continuous-space CoT reasoning while avoiding the catastrophic forgetting problem caused by full-model fine-tuning.

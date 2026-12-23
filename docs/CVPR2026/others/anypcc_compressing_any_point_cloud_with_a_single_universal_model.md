@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b7bb7a5d24f9675
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/anypcc_compressing_any_point_cloud_with_a_single_universal_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/anypcc_compressing_any_point_cloud_with_a_single_universal_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyPcc: Compressing Any Point Cloud with a Single Universal Model
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.20331](https://arxiv.org/abs/2510.20331)  
 **Code**: [anypcc.github.io](https://anypcc.github.io)  
 **Area**: Others  
-**Keywords**: point cloud compression, universal context model, instance-adaptive fine-tuning, occupancy code, lossless/lossy compression
+**Keywords**: point cloud compression, universal context model, instance-adaptive fine-tuning, occupancy code, lossless/lossy compression  
+**Web**: [https://en.papernotes.org/CVPR2026/others/anypcc_compressing_any_point_cloud_with_a_single_universal_model/](https://en.papernotes.org/CVPR2026/others/anypcc_compressing_any_point_cloud_with_a_single_universal_model/)  
 
 ## TL;DR
 

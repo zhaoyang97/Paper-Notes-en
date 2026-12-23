@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8721073c1cfe2402
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoalRank: Group-Relative Optimization for a Large Ranking Model
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8721073c1cfe2402
 **Code**: None  
 **Area**: LLM Alignment / Recommendation Ranking  
 **Keywords**: ranking, generator-only, group-relative optimization, scaling law, recommendation  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/](https://en.papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/)  
 
 ## TL;DR
 It is theoretically proven that any Multi-Generator-Evaluator ranking system can be approximated with smaller error by a larger generator-only model that satisfies the scaling law. Accordingly, GoalRank is proposed—training a large generator-only ranking model by constructing group-relative reference policies with a reward model. It significantly outperforms SOTA in online A/B tests.

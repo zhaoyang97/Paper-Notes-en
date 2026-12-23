@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1b6145947def3494
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/safetyanalyst_interpretable_transparent_and_steerable_safety_moderation_for_ai_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/safetyanalyst_interpretable_transparent_and_steerable_safety_moderation_for_ai_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafetyAnalyst: Interpretable, Transparent, and Steerable Safety Moderation for AI Behavior
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.16665](https://arxiv.org/abs/2410.16665)  
 **Code**: [https://jl3676.github.io/SafetyAnalyst/](https://jl3676.github.io/SafetyAnalyst/)  
 **Area**: Interpretability  
-**Keywords**: AI safety moderation, interpretability, harm-benefit tree, knowledge distillation, steerability
+**Keywords**: AI safety moderation, interpretability, harm-benefit tree, knowledge distillation, steerability  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/safetyanalyst_interpretable_transparent_and_steerable_safety_moderation_for_ai_b/](https://en.papernotes.org/ICML2025/interpretability/safetyanalyst_interpretable_transparent_and_steerable_safety_moderation_for_ai_b/)  
 
 ## TL;DR
 

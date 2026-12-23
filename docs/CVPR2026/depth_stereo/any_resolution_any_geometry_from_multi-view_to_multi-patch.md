@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: facfa4a9efbc5f9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any Resolution Any Geometry: From Multi-View To Multi-Patch
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Any_Resolution_Any_Geometry_From_Multi_View_To_Multi_Patch_CVPR_2026_paper.html)  
 **Code**: https://dreamaker-mrc.github.io/Any-Resolution-Any-Geometry (Project Page)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: High-resolution depth estimation, surface normals, multi-patch Transformer, cross-patch attention, VGGT
+**Keywords**: High-resolution depth estimation, surface normals, multi-patch Transformer, cross-patch attention, VGGT  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/](https://en.papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/)  
 
 ## TL;DR
 A single ultra-high-definition image is decomposed into patches and treated as "virtual multi-views" within a VGGT-style framework for joint processing. Combined with cross-patch attention for global consistency reasoning, the model outputs sharp and globally coherent high-resolution depth maps and surface normals in a single forward pass, reducing AbsRel on UnrealStereo4K from 0.0582 to 0.0291.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 88db55f92104f777
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoWeaver: Multimodal Multi-View Video-to-Video Transfer for Embodied Agents
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Eskandar_VideoWeaver_Multimodal_Multi-View_Video-to-Video_Transfer_for_Embodied_Agents_CVPR_2026_paper.html)  
 **Area**: Video Generation / Embodied AI / Video-to-Video Transfer  
-**Keywords**: Multi-view V2V, Flow Models, 4D Point Clouds, Heterogeneous Timesteps, Domain Randomization
+**Keywords**: Multi-view V2V, Flow Models, 4D Point Clouds, Heterogeneous Timesteps, Domain Randomization  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/](https://en.papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/)  
 
 ## TL;DR
 VideoWeaver extends single-view video-to-video (V2V) style transfer to multiple synchronized cameras. By injecting 4D point cloud coordinates predicted by Pi3 into the latent space of a flow model, it unifies the appearance across views. Coupled with "heterogeneous timestep" training, the model learns both joint and conditional distributions, enabling consistent batch re-rendering of multi-view embodied demonstration videos while preserving the robot's action trajectories.

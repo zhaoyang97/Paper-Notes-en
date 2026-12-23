@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e62d3a7de95657c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustness in Text-Attributed Graph Learning: Insights, Trade-offs, and New Defenses
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CEJl0gN2gj](https://openreview.net/forum?id=CEJl0gN2gj)  
 **Code**: https://github.com/Leirunlin/TGRB (Available)  
 **Area**: Graph Learning / Adversarial Robustness / GraphLLM  
-**Keywords**: Text-Attributed Graph, Adversarial Robustness, GraphLLM, Text-Structure Trade-off, Attack Detection
+**Keywords**: Text-Attributed Graph, Adversarial Robustness, GraphLLM, Text-Structure Trade-off, Attack Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/](https://en.papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/)  
 
 ## TL;DR
 This paper provides the first horizontal comparison of classic GNNs, Robust GNNs (RGNNs), and GraphLLMs within a unified adversarial robustness evaluation framework for Text-Attributed Graphs (TAGs). It reveals a "text-structure trade-off"—where models can defend against either text or structural attacks but rarely both—and proposes SFT-auto, a defense framework that leverages LLM reasoning to integrate "attack detection + recovery + prediction" into a single model, achieving balanced and superior robustness across both attack types.

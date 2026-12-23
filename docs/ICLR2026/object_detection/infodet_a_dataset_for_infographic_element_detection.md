@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee53c201375de38a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoDet: A Dataset for Infographic Element Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.17473](https://arxiv.org/abs/2505.17473)  
 **Code**: [https://github.com/InfoDet2025/InfoDet](https://github.com/InfoDet2025/InfoDet)  
 **Area**: Object Detection / Document Understanding  
-**Keywords**: Infographic Detection, Chart Understanding, Dataset, Grounded CoT, VLM
+**Keywords**: Infographic Detection, Chart Understanding, Dataset, Grounded CoT, VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/](https://en.papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/)  
 
 ## TL;DR
 A large-scale infographic element detection dataset (101,264 infographics, 14.2M annotations) is constructed, covering two major categories: charts and human-recognizable objects. A Grounded CoT method is proposed to leverage detection results to enhance VLM chart understanding capabilities.

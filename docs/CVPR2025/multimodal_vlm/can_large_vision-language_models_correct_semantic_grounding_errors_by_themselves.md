@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ddc9a1774fed757c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Large Vision-Language Models Correct Semantic Grounding Errors By Themselves?
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: ddc9a1774fed757c
 **Authors**: Yuan-Hong Liao, Rafid Mahmood, Sanja Fidler, David Acuna  
 **Affiliations**: University of Toronto, Vector Institute, NVIDIA, University of Ottawa  
 **Area**: Multimodal VLMs  
-**Keywords**: VLM, semantic grounding, self-correction, visual prompting, iterative refinement
+**Keywords**: VLM, semantic grounding, self-correction, visual prompting, iterative refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/](https://en.papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/)  
 
 ## TL;DR
 This work systematically investigates the self-correction capabilities of VLMs in semantic grounding tasks. It reveals that intrinsic self-correction (without external feedback) actually degrades performance (by -7 to -17 points). However, iterative correction guided by feedback from the same VLM acting as a binary verifier can improve performance by up to 8.4 percentage points, highlighting that feedback quality is the critical bottleneck for self-correction.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9aedc486e51d47ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/machine_translation_models_are_zero-shot_detectors_of_translation_direction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/machine_translation_models_are_zero-shot_detectors_of_translation_direction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Machine Translation Models are Zero-Shot Detectors of Translation Direction
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 9aedc486e51d47ca
 **Code**: [GitHub](https://github.com/ZurichNLP/translation-direction-detection)  
 **Area**: Multilingual Translation  
 **Keywords**: Translation Direction Detection, Translationese, Unsupervised Methods, Machine Translation Probability, Forensic Linguistics  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/machine_translation_models_are_zero-shot_detectors_of_translation_direction/](https://en.papernotes.org/ACL2025/multilingual_mt/machine_translation_models_are_zero-shot_detectors_of_translation_direction/)  
 
 ## TL;DR
 

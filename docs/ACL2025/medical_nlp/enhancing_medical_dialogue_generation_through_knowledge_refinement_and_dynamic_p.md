@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1c4f2225bacb60c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/enhancing_medical_dialogue_generation_through_knowledge_refinement_and_dynamic_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/enhancing_medical_dialogue_generation_through_knowledge_refinement_and_dynamic_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Medical Dialogue Generation through Knowledge Refinement and Dynamic Prompt Adjustment
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.10877](https://arxiv.org/abs/2506.10877)  
 **Code**: [GitHub](https://github.com/simon-p-j-r/MedReF)  
 **Area**: Medical NLP  
-**Keywords**: medical dialogue system, knowledge refining, dynamic prompt, entity prediction, knowledge graph
+**Keywords**: medical dialogue system, knowledge refining, dynamic prompt, entity prediction, knowledge graph  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/enhancing_medical_dialogue_generation_through_knowledge_refinement_and_dynamic_p/](https://en.papernotes.org/ACL2025/medical_nlp/enhancing_medical_dialogue_generation_through_knowledge_refinement_and_dynamic_p/)  
 
 ## TL;DR
 

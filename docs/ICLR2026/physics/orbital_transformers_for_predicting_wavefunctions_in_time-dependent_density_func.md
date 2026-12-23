@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff9dedb589dcdb30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orbital Transformers for Predicting Wavefunctions in Time-Dependent Density Functional Theory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=06I7jcrkW2](https://openreview.net/forum?id=06I7jcrkW2)  
 **Code**: https://github.com/divelab/AIRS/ (as part of the AIRS library)  
 **Area**: AI4Science / Quantum Dynamics / Equivariant Graph Transformer  
-**Keywords**: TDDFT, Wavefunction Evolution, SO(2) Equivariance, Density Matrix, Autoregressive Rollout
+**Keywords**: TDDFT, Wavefunction Evolution, SO(2) Equivariance, Density Matrix, Autoregressive Rollout  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/](https://en.papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/)  
 
 ## TL;DR
 This paper proposes OrbEvo—an equivariant graph Transformer that learns the time evolution of Kohn-Sham wavefunctions (represented by coefficients of linear combinations of atomic orbitals) for all occupied states in real-time time-dependent density functional theory (RT-TDDFT). It replaces hours of numerical propagation with approximately 1 second of network inference while generalizing across QM9 and accurately recovering dipole moments and absorption spectra.

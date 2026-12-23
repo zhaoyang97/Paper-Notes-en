@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a2d2f61ee4ded79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable and Holistic Visual In-Context Learning Prompt Selection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25989](https://arxiv.org/abs/2509.25989)  
 **Code**: [github.com/Wu-Wenxiao/RH-Partial2Global](https://github.com/Wu-Wenxiao/RH-Partial2Global)  
 **Area**: Visual In-Context Learning / Prompt Selection
-**Keywords**: visual in-context learning, conformal prediction, covering design, prompt selection, global ranking
+**Keywords**: visual in-context learning, conformal prediction, covering design, prompt selection, global ranking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/](https://en.papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/)  
 
 ## TL;DR
 This paper proposes RH-Partial2Global, which for the first time employs Spearman rank correlation tests to demonstrate that the "similarity-first hypothesis" in VICL is statistically significant yet exhibits extremely weak correlation strength ($\bar{\rho} \approx 0.03\text{-}0.05$). By constructing reliable candidate sets via Jackknife conformal prediction and achieving comprehensive uniform pairwise preference sampling through covering designs, the method consistently outperforms state-of-the-art approaches across three visual tasks: segmentation, detection, and colorization.

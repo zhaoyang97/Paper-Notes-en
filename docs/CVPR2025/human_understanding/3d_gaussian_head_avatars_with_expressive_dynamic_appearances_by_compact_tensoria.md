@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 61f4ad5a32b0561f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Gaussian Head Avatars with Expressive Dynamic Appearances by Compact Tensorial Representations
 
 **Conference**: CVPR 2025  
@@ -23,6 +26,7 @@ content_hash: 61f4ad5a32b0561f
 **Code**: Not released  
 **Area**: Human Understanding  
 **Keywords**: Head Avatar, Tensorial, Tri-plane, Feature Lines, Dynamic Texture, Compact  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/](https://en.papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/)  
 
 ## TL;DR
 A 3D Gaussian head avatar method with compact tensorial representation is proposed, which stores the static neutral-expression appearance using canonical tri-planes and the dynamic texture (opacity offset) of each blendshape using lightweight 1D feature lines. It achieves 300 FPS real-time rendering and accurate capture of dynamic facial details with only **10MB of storage**, comprehensively outperforming GA, GBS, and GHA in PSNR and storage efficiency on the Nersemble dataset.

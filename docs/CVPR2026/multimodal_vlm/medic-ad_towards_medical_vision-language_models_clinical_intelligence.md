@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdcff13326c3b236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Medic-AD: Towards Medical Vision-Language Model's Clinical Intelligence
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27176](https://arxiv.org/abs/2603.27176)  
 **Code**: [https://github.com/AIDASLab/Medic-AD](https://github.com/AIDASLab/Medic-AD)  
 **Area**: Multimodal VLM  
-**Keywords**: Medical VLM, Anomaly Detection, Longitudinal Tracking, Explainability, Heatmap
+**Keywords**: Medical VLM, Anomaly Detection, Longitudinal Tracking, Explainability, Heatmap  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/](https://en.papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/)  
 
 ## TL;DR
 

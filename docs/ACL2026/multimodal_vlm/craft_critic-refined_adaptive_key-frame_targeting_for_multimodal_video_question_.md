@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b318e826b829e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRAFT: Critic-Refined Adaptive Key-Frame Targeting for Multimodal Video Question Answering
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 1b318e826b829e17
 **Code**: https://github.com/bhosalems/CRAFT  
 **Area**: Video Understanding / Multi-video QA  
 **Keywords**: Multi-video QA, evidence attribution, key-frame selection, ASR, critic refinement  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/](https://en.papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/)  
 
 ## TL;DR
 CRAFT is a claim-centric pipeline for multi-video question answering in news events. It combines dynamic key-frame selection, ASR transcription, iterative refinement via UNLI/MNLI/LLM critics, and citation consolidation, achieving 0.739 macro average, 0.810 reference recall, and 0.635 citation F1 on MAGMaR-Test.

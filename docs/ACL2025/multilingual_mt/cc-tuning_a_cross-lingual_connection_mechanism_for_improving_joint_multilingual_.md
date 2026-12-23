@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6086cbd0eed01236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/cc-tuning_a_cross-lingual_connection_mechanism_for_improving_joint_multilingual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/cc-tuning_a_cross-lingual_connection_mechanism_for_improving_joint_multilingual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CC-Tuning: A Cross-Lingual Connection Mechanism for Improving Joint Multilingual Supervised Fine-Tuning
 
 **Conference**: ACL 2025 Main Conference (Long Paper)  
 **arXiv**: [2506.00875](https://arxiv.org/abs/2506.00875)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Cross-Lingual Connection, Multilingual Fine-Tuning, Hidden Space Interaction, Decision Maker, Representation Transformation
+**Keywords**: Cross-Lingual Connection, Multilingual Fine-Tuning, Hidden Space Interaction, Decision Maker, Representation Transformation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/cc-tuning_a_cross-lingual_connection_mechanism_for_improving_joint_multilingual_/](https://en.papernotes.org/ACL2025/multilingual_mt/cc-tuning_a_cross-lingual_connection_mechanism_for_improving_joint_multilingual_/)  
 
 ## TL;DR
 

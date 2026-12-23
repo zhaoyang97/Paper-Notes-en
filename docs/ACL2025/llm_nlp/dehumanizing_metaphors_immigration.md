@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 816e27b5854e4b54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dehumanizing_metaphors_immigration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dehumanizing_metaphors_immigration/) for clean math rendering, diagrams, and cross-venue search.
+
 # When People are Floods: Analyzing Dehumanizing Metaphors in Immigration Discourse with Large Language Models
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 816e27b5854e4b54
 **Code**: [github.com/juliamendelsohn/when_people_are_floods](https://github.com/juliamendelsohn/when_people_are_floods)  
 **Area**: LLM/NLP  
 **Keywords**: Metaphor Detection, Dehumanizing Language, Immigration Discourse, Political Ideology, Social Media Analysis, LLMs, Document Embeddings  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dehumanizing_metaphors_immigration/](https://en.papernotes.org/ACL2025/llm_nlp/dehumanizing_metaphors_immigration/)  
 
 ## TL;DR
 

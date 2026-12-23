@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: cb109b01d11e1dd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/matchdiffusion_training-free_generation_of_match-cuts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/matchdiffusion_training-free_generation_of_match-cuts/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatchDiffusion: Training-free Generation of Match-Cuts
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: cb109b01d11e1dd5
 - **Code**: [Project Page](https://matchdiffusion.github.io)
 - **Area**: Image Generation
 - **Keywords**: Match-cut, Video Diffusion Models, Training-free, Joint Diffusion, Cinematic Transition
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/matchdiffusion_training-free_generation_of_match-cuts/](https://en.papernotes.org/ICCV2025/image_generation/matchdiffusion_training-free_generation_of_match-cuts/)
 
 ## TL;DR
 MatchDiffusion is proposed as a training-free two-stage pipeline that exploits the property of diffusion models—whereby early denoising steps establish the macroscopic scene structure and late steps add semantic details—to automatically generate match-cut video pairs via Joint Diffusion and Disjoint Diffusion.

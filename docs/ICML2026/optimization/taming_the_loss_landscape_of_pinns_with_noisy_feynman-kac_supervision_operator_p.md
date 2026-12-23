@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3fb8d8587f65df4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming the Loss Landscape of PINNs with Noisy Feynman-Kac Supervision: Operator Preconditioning and Non-Asymptotic Error Bounds
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3fb8d8587f65df4c
 **Code**: None  
 **Area**: Optimization Theory / Physics-Informed Neural Networks / Loss Landscapes  
 **Keywords**: PINN, Feynman-Kac, Operator Preconditioning, Condition Number, Loss Landscape  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/](https://en.papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/)  
 
 ## TL;DR
 Incorporating a small number of interior point pseudo-labels, obtained via Monte Carlo simulation of the Feynman–Kac formula, into the PINN loss essentially acts as operator preconditioning for the PDE operator. This work provides an operator-level proof that the condition number remains bounded with respect to the number of collocation points $N$, along with a non-asymptotic $L^2$ error bound for $\tanh$ activations. This approach enables PINNs to solve previously failed problems such as Schrödinger, Poisson, and committor equations.

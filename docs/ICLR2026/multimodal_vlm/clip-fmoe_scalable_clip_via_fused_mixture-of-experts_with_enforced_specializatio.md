@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63729dc5d5cfa8dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIP-FMoE: Scalable CLIP via Fused Mixture-of-Experts with Enforced Specialization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RErUA45pI9](https://openreview.net/forum?id=RErUA45pI9)  
 **Code**: To be released  
 **Area**: Multimodal VLM / CLIP Expansion / MoE  
-**Keywords**: CLIP, Mixture-of-Experts, Vision-Language Pre-training, Expert Specialization, Long-text Retrieval
+**Keywords**: CLIP, Mixture-of-Experts, Vision-Language Pre-training, Expert Specialization, Long-text Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/](https://en.papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/)  
 
 ## TL;DR
 CLIP-FMoE scales CLIP using a "Fused MoE" pipeline where specialized experts are pre-trained via two-level semantic clustering and subsequently frozen while training the router. By employing a Fusion Gate to fuse the pre-trained MLP with domain-specific experts per-token, the model enhances image-text retrieval and long-text understanding while preserving the original CLIP's zero-shot classification capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8394d6c2e1b25c47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/progait_a_multi-purpose_video_dataset_and_benchmark_for_transfemoral_prosthesis_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/progait_a_multi-purpose_video_dataset_and_benchmark_for_transfemoral_prosthesis_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProGait: A Multi-Purpose Video Dataset and Benchmark for Transfemoral Prosthesis Users
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.10223](https://arxiv.org/abs/2507.10223)  
 **Code**: [https://github.com/pittisl/ProGait](https://github.com/pittisl/ProGait)  
 **Area**: Medical Imaging
-**Keywords**: Gait Analysis, Prosthesis Detection, Video Dataset, Human Pose Estimation, Video Object Segmentation
+**Keywords**: Gait Analysis, Prosthesis Detection, Video Dataset, Human Pose Estimation, Video Object Segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/progait_a_multi-purpose_video_dataset_and_benchmark_for_transfemoral_prosthesis_/](https://en.papernotes.org/ICCV2025/medical_imaging/progait_a_multi-purpose_video_dataset_and_benchmark_for_transfemoral_prosthesis_/)  
 
 ## TL;DR
 

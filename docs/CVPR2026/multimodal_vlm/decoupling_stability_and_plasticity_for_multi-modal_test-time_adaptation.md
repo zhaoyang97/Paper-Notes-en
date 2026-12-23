@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8642087f6b433995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/decoupling_stability_and_plasticity_for_multi-modal_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/decoupling_stability_and_plasticity_for_multi-modal_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Stability and Plasticity for Multi-Modal Test-Time Adaptation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00574](https://arxiv.org/abs/2603.00574)  
 **Code**: [GitHub](https://github.com/he4cs/DASP)  
 **Area**: Multi-modal VLM  
-**Keywords**: Multi-modal Test-Time Adaptation, Stability-Plasticity Decoupling, Redundancy Score, Asymmetric Adaptation, Catastrophic Forgetting
+**Keywords**: Multi-modal Test-Time Adaptation, Stability-Plasticity Decoupling, Redundancy Score, Asymmetric Adaptation, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/decoupling_stability_and_plasticity_for_multi-modal_test-time_adaptation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/decoupling_stability_and_plasticity_for_multi-modal_test-time_adaptation/)  
 
 ## TL;DR
 

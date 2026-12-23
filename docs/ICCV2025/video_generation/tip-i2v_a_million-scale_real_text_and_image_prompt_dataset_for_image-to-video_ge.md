@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65c1e3b14fa5128d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/tip-i2v_a_million-scale_real_text_and_image_prompt_dataset_for_image-to-video_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/tip-i2v_a_million-scale_real_text_and_image_prompt_dataset_for_image-to-video_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIP-I2V: A Million-Scale Real Text and Image Prompt Dataset for Image-to-Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.04709](https://arxiv.org/abs/2411.04709)  
 **Code**: [GitHub](https://tip-i2v.github.io/)  
 **Area**: Video Generation / Dataset
-**Keywords**: Image-to-video, prompt dataset, user preference analysis, video generation evaluation, deepfake video detection
+**Keywords**: Image-to-video, prompt dataset, user preference analysis, video generation evaluation, deepfake video detection  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/tip-i2v_a_million-scale_real_text_and_image_prompt_dataset_for_image-to-video_ge/](https://en.papernotes.org/ICCV2025/video_generation/tip-i2v_a_million-scale_real_text_and_image_prompt_dataset_for_image-to-video_ge/)  
 
 ## TL;DR
 

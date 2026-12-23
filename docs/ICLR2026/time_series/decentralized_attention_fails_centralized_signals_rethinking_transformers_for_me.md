@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1926a473a033f37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2602.18473](https://arxiv.org/abs/2602.18473)  
 **Code**: [https://github.com/Levi-Ackman/TeCh](https://github.com/Levi-Ackman/TeCh)  
 **Area**: Time Series  
-**Keywords**: Medical Time Series, Transformer, Channel Dependency, Core Token, Linear Complexity
+**Keywords**: Medical Time Series, Transformer, Channel Dependency, Core Token, Linear Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me/](https://en.papernotes.org/ICLR2026/time_series/decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me/)  
 
 ## TL;DR
 The TeCh framework is proposed, utilizing a Core Token Aggregation-Redistribution (CoTAR) module to replace standard attention in Transformers for modeling channel dependencies in medical time series. By introducing a global "core token" as a proxy to aggregate and redistribute channel information, complexity is reduced from $O(n^2)$ to $O(n)$. It achieves 86.86% accuracy on the APAVA dataset (outperforming Medformer by 12.13%), using only 33% memory and 20% inference time.

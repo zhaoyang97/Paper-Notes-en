@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6193a62e637e200
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # QVGGT: Post-Training Quantized Visual Geometry Grounded Transformer
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.31124](https://arxiv.org/abs/2605.31124)  
 **Code**: https://ddsacu.github.io/QVGGT/ (Project Homepage)  
 **Area**: Model Compression / 3D Vision  
-**Keywords**: Post-Training Quantization, VGGT, Mixed Precision, Camera tokens, Geometric consistency
+**Keywords**: Post-Training Quantization, VGGT, Mixed Precision, Camera tokens, Geometric consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/](https://en.papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/)  
 
 ## TL;DR
 Targeting the 1.26B parameter feed-forward 3D reconstruction model VGGT, this paper proposes QVGGT, a geometry-aware post-training quantization framework. By utilizing "block-wise sensitivity mixed precision + camera token filtering compensation + task-aware scale search," it achieves nearly lossless performance under W4A16 (CO3Dv2 camera pose AUC@30 89.4 vs. FP16 89.5), while reducing memory by 3–4.9× and providing up to 2.8× hardware speedup.

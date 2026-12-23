@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cfc97dd6e97a105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_reward-free_viewpoint_on_multi-objective_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_reward-free_viewpoint_on_multi-objective_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Reward-Free Viewpoint on Multi-Objective Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IwiwmY3Mzz](https://openreview.net/forum?id=IwiwmY3Mzz)  
 **Code**: https://rl-bandits-lab.github.io/MORL-FB/  
 **Area**: Reinforcement Learning / Multi-Objective RL  
-**Keywords**: Multi-Objective Reinforcement Learning, Reward-Free Reinforcement Learning, Forward-Backward Representation, Preference-Guided Exploration, Auxiliary Tasks
+**Keywords**: Multi-Objective Reinforcement Learning, Reward-Free Reinforcement Learning, Forward-Backward Representation, Preference-Guided Exploration, Auxiliary Tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/a_reward-free_viewpoint_on_multi-objective_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/a_reward-free_viewpoint_on_multi-objective_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces the Forward-Backward (FB) framework from Reward-Free Reinforcement Learning (RFRL) into Multi-Objective Reinforcement Learning (MORL) for the first time. It proposes MORL-FB, which utilizes preference-guided exploration to construct latent vectors $z$ relevant to MORL tasks and incorporates an auxiliary Q-loss. This approach enables a preference-conditioned policy to significantly outperform SOTA methods like PD-MORL and Q-Pensieve on MO-Gymnasium with higher sample efficiency.

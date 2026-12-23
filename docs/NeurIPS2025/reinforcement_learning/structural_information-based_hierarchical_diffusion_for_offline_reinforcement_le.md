@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42b82429e4c4ca91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/structural_information-based_hierarchical_diffusion_for_offline_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/structural_information-based_hierarchical_diffusion_for_offline_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structural Information-based Hierarchical Diffusion for Offline Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.21942](https://arxiv.org/abs/2509.21942)  
 **Code**: [GitHub](https://github.com/SELGroup/SIHD.git)  
 **Area**: Reinforcement Learning
-**Keywords**: Offline Reinforcement Learning, Diffusion Models, Hierarchical Planning, Structural Entropy, Long-Horizon Decision Making
+**Keywords**: Offline Reinforcement Learning, Diffusion Models, Hierarchical Planning, Structural Entropy, Long-Horizon Decision Making  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/structural_information-based_hierarchical_diffusion_for_offline_reinforcement_le/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/structural_information-based_hierarchical_diffusion_for_offline_reinforcement_le/)  
 
 ## TL;DR
 

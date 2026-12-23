@@ -13,6 +13,9 @@ tags:
   - "robotic manipulation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # RotVLA: Rotational Latent Action for Vision-Language-Action Model
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **Code**: [https://qiweili00.github.io/rotvla-page/](https://qiweili00.github.io/rotvla-page/)  
 **Area**: Robotics & Embodied AI  
 **Keywords**: Vision-Language-Action model, Latent Action Model, continuous rotation group, flow matching, robotic manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/](https://en.papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/)  
 
 ## TL;DR
 RotVLA introduces a continuous $\mathrm{SO}(n)$ rotational latent action representation trained with a triplet temporal compositionality objective, which acts as a high-level latent planner within a unified flow-matching action expert to achieve state-of-the-art results on LIBERO, RoboTwin2.0, and real-world manipulation with only 1.7B parameters.

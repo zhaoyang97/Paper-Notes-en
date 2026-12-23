@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 932012e09d9cf3aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/dual_consolidation_for_pre-trained_model-based_domain-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/dual_consolidation_for_pre-trained_model-based_domain-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Consolidation for Pre-Trained Model-Based Domain-Incremental Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.00911](https://arxiv.org/abs/2410.00911)  
 **Code**: [https://github.com/Estrella-fugaz/CVPR25-Duct](https://github.com/Estrella-fugaz/CVPR25-Duct)  
 **Area**: LLM Evaluation  
-**Keywords**: Domain-Incremental Learning, Model Merging, Classifier Calibration, Task Vectors, Pre-Trained Models
+**Keywords**: Domain-Incremental Learning, Model Merging, Classifier Calibration, Task Vectors, Pre-Trained Models  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/dual_consolidation_for_pre-trained_model-based_domain-incremental_learning/](https://en.papernotes.org/CVPR2025/llm_safety/dual_consolidation_for_pre-trained_model-based_domain-incremental_learning/)  
 
 ## TL;DR
 This paper proposes the Duct method, which addresses exemplar-free domain-incremental learning on pre-trained models. Duct employs representation consolidation (accumulating task vectors to build a unified embedding space) and classifier consolidation (utilizing category semantic information via optimal transport to estimate the weights of classifiers for old domains). It outperforms state-of-the-art methods by 1% to 7% across four benchmark datasets.

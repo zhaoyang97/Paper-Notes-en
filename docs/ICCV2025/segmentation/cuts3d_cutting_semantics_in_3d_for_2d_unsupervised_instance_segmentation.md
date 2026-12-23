@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 09e0f754a9607053
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CutS3D: Cutting Semantics in 3D for 2D Unsupervised Instance Segmentation
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 09e0f754a9607053
 - **Code**: [leonsick.github.io/cuts3d](https://leonsick.github.io/cuts3d)
 - **Area**: 3D Vision / Unsupervised Instance Segmentation
 - **Keywords**: Unsupervised Instance Segmentation, 3D Semantic Segmentation, Normalized Cut, Depth Estimation, Pseudo Labels
+- **Web**: [https://en.papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/)
 
 ## TL;DR
 

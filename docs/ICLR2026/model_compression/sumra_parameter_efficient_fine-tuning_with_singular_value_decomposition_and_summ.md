@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c2cc10dc3d25f578
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/) for clean math rendering, diagrams, and cross-venue search.
+
 # SumRA: Parameter Efficient Fine-Tuning with Singular Value Decomposition and Summed Orthogonal Basis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v23Pqcm6qp](https://openreview.net/forum?id=v23Pqcm6qp)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
-**Keywords**: PEFT, LoRA, Singular Value Decomposition, Initialization Strategy, Multilingual ASR
+**Keywords**: PEFT, LoRA, Singular Value Decomposition, Initialization Strategy, Multilingual ASR  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/](https://en.papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/)  
 
 ## TL;DR
 SumRA compresses **all** singular vectors obtained from SVD of pre-trained weights into the LoRA down-projection matrix $A$ in a "disjoint and load-balanced" manner. By freezing $A$ and training only the up-projection matrix $B$, it halves the trainable parameters and enables cross-task sharing of $A$, reducing the WER of Whisper adapted to five new languages from 14.42% (LoRA) to 12.41%.

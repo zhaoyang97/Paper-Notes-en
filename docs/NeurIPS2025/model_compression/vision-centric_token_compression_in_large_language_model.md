@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70fa6064d39cf342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/vision-centric_token_compression_in_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/vision-centric_token_compression_in_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-centric Token Compression in Large Language Model
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.00791](https://arxiv.org/abs/2502.00791)  
 **Code**: [https://github.com/CSU-JPG/VIST](https://github.com/CSU-JPG/VIST)  
 **Area**: Model Compression / Token Compression  
-**Keywords**: token compression, vision encoder, long context, in-context learning, frequency-based masking
+**Keywords**: token compression, vision encoder, long context, in-context learning, frequency-based masking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/vision-centric_token_compression_in_large_language_model/](https://en.papernotes.org/NeurIPS2025/model_compression/vision-centric_token_compression_in_large_language_model/)  
 
 ## TL;DR
 

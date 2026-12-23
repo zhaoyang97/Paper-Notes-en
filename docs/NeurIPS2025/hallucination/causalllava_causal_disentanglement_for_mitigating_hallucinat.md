@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 87f04cd650af17f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/causalllava_causal_disentanglement_for_mitigating_hallucinat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/causalllava_causal_disentanglement_for_mitigating_hallucinat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal-LLaVA: Causal Disentanglement for Mitigating Hallucination in Multimodal Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19474](https://arxiv.org/abs/2505.19474)  
 **Code**: [https://github.com/IgniSavium/Causal-LLaVA](https://github.com/IgniSavium/Causal-LLaVA)  
 **Area**: Hallucination Detection
-**Keywords**: hallucination, causal inference, disentanglement, MLLM, co-occurrence bias, backdoor adjustment
+**Keywords**: hallucination, causal inference, disentanglement, MLLM, co-occurrence bias, backdoor adjustment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/causalllava_causal_disentanglement_for_mitigating_hallucinat/](https://en.papernotes.org/NeurIPS2025/hallucination/causalllava_causal_disentanglement_for_mitigating_hallucinat/)  
 
 ## TL;DR
 This paper identifies the root cause of object hallucination in MLLMs at the representation level—semantic entanglement induced by dataset co-occurrence bias—and proposes a dual-path causal disentanglement framework (Causal-Driven Projector + Causal Intervention Module). By applying backdoor adjustment at both the projector and the final Transformer layer to decouple co-occurring object representations, the method achieves a 22.6% improvement on MME-Perception.

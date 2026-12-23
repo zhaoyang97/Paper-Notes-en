@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b760eb702960bb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/task_singular_vectors_reducing_task_interference_in_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/task_singular_vectors_reducing_task_interference_in_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task Singular Vectors: Reducing Task Interference in Model Merging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00081](https://arxiv.org/abs/2412.00081)  
 **Code**: [GitHub](https://github.com/AntoAndGar/task_singular_vectors)  
 **Area**: Model Compression/Model Merging  
-**Keywords**: Model Merging, Task Vectors, Singular Value Decomposition, Task Interference, Multi-Task Learning
+**Keywords**: Model Merging, Task Vectors, Singular Value Decomposition, Task Interference, Multi-Task Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/task_singular_vectors_reducing_task_interference_in_model_merging/](https://en.papernotes.org/CVPR2025/model_compression/task_singular_vectors_reducing_task_interference_in_model_merging/)  
 
 ## TL;DR
 

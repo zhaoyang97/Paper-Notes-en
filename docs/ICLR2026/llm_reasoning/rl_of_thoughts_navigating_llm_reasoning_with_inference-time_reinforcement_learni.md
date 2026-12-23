@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4216abaa395edce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL of Thoughts: Navigating LLM Reasoning with Inference-Time Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dw034qKrP5](https://openreview.net/forum?id=Dw034qKrP5)  
 **Code**: https://github.com/tsinghua-fib-lab/RL-LLM-Reasoning  
 **Area**: LLM Reasoning  
-**Keywords**: Inference-time enhancement, logical structure, reinforcement learning, process reward model, transferability
+**Keywords**: Inference-time enhancement, logical structure, reinforcement learning, process reward model, transferability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/](https://en.papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/)  
 
 ## TL;DR
 RLoT models the multi-step reasoning of LLMs as a Markov Decision Process (MDP), training a "navigator" with fewer than $3\text{K}$ parameters using reinforcement learning. This navigator dynamically selects and concatenates five cognitively-inspired "basic logic blocks" based on the current state during inference to generate a task-specific logical structure on the fly. It achieves a maximum Gain of $13.4\%$ on benchmarks such as AIME, MATH, and GPQA, enabling sub-10B models to approach the performance of models $10\times$ their size.

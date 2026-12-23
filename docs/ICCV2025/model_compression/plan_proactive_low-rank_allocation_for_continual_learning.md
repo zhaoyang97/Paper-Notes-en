@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f8ec5fa7237efaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/plan_proactive_low-rank_allocation_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/plan_proactive_low-rank_allocation_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLAN: Proactive Low-Rank Allocation for Continual Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.21188](https://arxiv.org/abs/2510.21188)  
 **Code**: N/A  
 **Area**: Model Compression
-**Keywords**: Continual Learning, Low-Rank Adaptation, LoRA, Catastrophic Forgetting, Subspace Allocation
+**Keywords**: Continual Learning, Low-Rank Adaptation, LoRA, Catastrophic Forgetting, Subspace Allocation  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/plan_proactive_low-rank_allocation_for_continual_learning/](https://en.papernotes.org/ICCV2025/model_compression/plan_proactive_low-rank_allocation_for_continual_learning/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: eef79fcccf6e8049
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEGACY: A Lightweight Dynamic Gradient Compression Strategy for Distributed Deep Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: eef79fcccf6e8049
 **Code**: [https://github.com/LEGACY-compression/LEGACY](https://github.com/LEGACY-compression/LEGACY)  
 **Area**: optimization / distributed training / gradient compression  
 **Keywords**: gradient compression, communication bottleneck, Top-k sparsification, dynamic scheduler, distributed training, federated learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/](https://en.papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/)  
 
 ## TL;DR
 Moving away from parameter-heavy or computationally intensive adaptive compressors, LEGACY utilizes two cost-free signals—"layer size" and "training stage"—to equip any compressor (Top-k, QSGD, PowerSGD, etc.) with a lightweight dynamic scheduler, significantly improving accuracy under the same communication volume.

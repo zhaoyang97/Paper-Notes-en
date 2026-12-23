@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efcb6e3dad7f43e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/t2icount_enhancing_cross-modal_understanding_for_zero-shot_counting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/t2icount_enhancing_cross-modal_understanding_for_zero-shot_counting/) for clean math rendering, diagrams, and cross-venue search.
+
 # T2ICount: Enhancing Cross-modal Understanding for Zero-Shot Counting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20625](https://arxiv.org/abs/2502.20625)  
 **Code**: [https://github.com/cha15yq/T2ICount](https://github.com/cha15yq/T2ICount)  
 **Area**: Image Generation/Zero-Shot Counting  
-**Keywords**: Zero-Shot Object Counting, Diffusion Models, Text Sensitivity, Cross-Modal Alignment, Density Estimation
+**Keywords**: Zero-Shot Object Counting, Diffusion Models, Text Sensitivity, Cross-Modal Alignment, Density Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/t2icount_enhancing_cross-modal_understanding_for_zero-shot_counting/](https://en.papernotes.org/CVPR2025/object_detection/t2icount_enhancing_cross-modal_understanding_for_zero-shot_counting/)  
 
 ## TL;DR
 

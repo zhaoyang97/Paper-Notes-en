@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78f96ae9fc1db4cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Perturbation Tuning with Delayed Feedback for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zang_Test-Time_Perturbation_Tuning_with_Delayed_Feedback_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/zhoujiahuan1991/CVPR2026-PDF  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: Vision-Language-Action Models, Test-Time Adaptation, Trajectory Overfitting, Delayed Feedback, Data Augmentation
+**Keywords**: Vision-Language-Action Models, Test-Time Adaptation, Trajectory Overfitting, Delayed Feedback, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/](https://en.papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/)  
 
 ## TL;DR
 To address the "trajectory overfitting" problem where VLAs fail under minute object pose variations, this paper proposes PDF—a verifier-free test-time adaptation framework that keeps the backbone frozen. It employs uncertainty-driven adaptive data augmentation and multi-view voting to suppress spurious correlations, combined with a lightweight perturbation head trained via delayed feedback after episode completion to correct model overconfidence. PDF achieves a +7.4% success rate on LIBERO and +0.10 Human Normalized Score (HNS) on Atari.

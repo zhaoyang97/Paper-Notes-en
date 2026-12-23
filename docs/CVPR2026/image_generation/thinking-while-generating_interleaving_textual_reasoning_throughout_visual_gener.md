@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80bc21214a5d3526
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking-while-Generating: Interleaving Textual Reasoning throughout Visual Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Thinking-while-Generating_Interleaving_Textual_Reasoning_throughout_Visual_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZiyuGuo99/Thinking-while-Generating  
 **Area**: Image Generation / Multimodal Generation  
-**Keywords**: Interleaved Reasoning, Text-to-Image, Unified Multimodal Models, GRPO, On-the-fly Reflection
+**Keywords**: Interleaved Reasoning, Text-to-Image, Unified Multimodal Models, GRPO, On-the-fly Reflection  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/](https://en.papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/)  
 
 ## TL;DR
 This paper proposes TWIG (Thinking-while-Generating), the first text-to-image framework where textual reasoning "intervenes during generation." By inserting textual thoughts regionally during autoregressive image generation, it provides local guidance for the next segment and performs scoring/error correction for segments just completed. Evaluated via zero-shot, SFT, and RL routes, it improves color binding on T2I-CompBench from 63.6 to 82.5 using Janus-Pro-7B.

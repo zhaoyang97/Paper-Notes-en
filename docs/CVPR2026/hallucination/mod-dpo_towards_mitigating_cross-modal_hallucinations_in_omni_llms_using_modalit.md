@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b1523fd20180c2cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoD-DPO: Towards Mitigating Cross-modal Hallucinations in Omni LLMs using Modality Decoupled Preference Optimization
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.03192](https://arxiv.org/abs/2603.03192)  
 **Code**: TBD  
 **Area**: Hallucination Detection  
-**Keywords**: omni LLM, cross-modal hallucination, DPO, modality decoupling, audio-visual, preference optimization
+**Keywords**: omni LLM, cross-modal hallucination, DPO, modality decoupling, audio-visual, preference optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/](https://en.papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/)  
 
 ## TL;DR
 MoD-DPO (Modality-Decoupled DPO) is proposed to decouple the contributions of various modalities in Omni LLMs through three mechanisms: invariance regularization, sensitivity regularization, and language prior debiasing. It effectively mitigates cross-modal hallucinations (such as using auditory information to answer visual questions) and derives a closed-form optimal policy.

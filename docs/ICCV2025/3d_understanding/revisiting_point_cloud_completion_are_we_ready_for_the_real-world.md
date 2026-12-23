@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2280af9904f6120d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/revisiting_point_cloud_completion_are_we_ready_for_the_real-world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/revisiting_point_cloud_completion_are_we_ready_for_the_real-world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Point Cloud Completion: Are We Ready For The Real-World?
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.17580](https://arxiv.org/abs/2411.17580)  
 **Code**: Coming soon (RealPC dataset + BOSHNet code)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point cloud completion, real-world dataset, persistent homology, topological prior, industrial point cloud
+**Keywords**: Point cloud completion, real-world dataset, persistent homology, topological prior, industrial point cloud  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/revisiting_point_cloud_completion_are_we_ready_for_the_real-world/](https://en.papernotes.org/ICCV2025/3d_understanding/revisiting_point_cloud_completion_are_we_ready_for_the_real-world/)  
 
 ## TL;DR
 

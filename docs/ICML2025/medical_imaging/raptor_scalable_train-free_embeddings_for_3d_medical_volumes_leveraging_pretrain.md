@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d1c74f99d8e1e9c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/raptor_scalable_train-free_embeddings_for_3d_medical_volumes_leveraging_pretrain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/raptor_scalable_train-free_embeddings_for_3d_medical_volumes_leveraging_pretrain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Raptor: Scalable Train-Free Embeddings for 3D Medical Volumes Leveraging Pretrained 2D Foundation Models
 
 **Conference**: ICML2025  
 **arXiv**: [2507.08254](https://arxiv.org/abs/2507.08254)  
 **Code**: [github.com/sriramlab/raptor](https://github.com/sriramlab/raptor)  
 **Area**: 3D Medical Imaging  
-**Keywords**: 3D medical volumes, train-free embeddings, random projection, foundation models, DINOv2, dimension reduction
+**Keywords**: 3D medical volumes, train-free embeddings, random projection, foundation models, DINOv2, dimension reduction  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/raptor_scalable_train-free_embeddings_for_3d_medical_volumes_leveraging_pretrain/](https://en.papernotes.org/ICML2025/medical_imaging/raptor_scalable_train-free_embeddings_for_3d_medical_volumes_leveraging_pretrain/)  
 
 ## TL;DR
 

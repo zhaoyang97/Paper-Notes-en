@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15ba70ff7ee97beb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/bridging_successor_measure_and_online_policy_learning_with_flow_matching-based_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/bridging_successor_measure_and_online_policy_learning_with_flow_matching-based_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Successor Measure and Online Policy Learning with Flow Matching-Based Representations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jA3KmR18S7](https://openreview.net/forum?id=jA3KmR18S7)  
 **Code**: https://github.com/Shiien/successor-flow-representation-implementation  
 **Area**: Reinforcement Learning / Representation Learning  
-**Keywords**: Successor Measure, Flow Matching, Successor Features, Online RL, Representation Learning
+**Keywords**: Successor Measure, Flow Matching, Successor Features, Online RL, Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/bridging_successor_measure_and_online_policy_learning_with_flow_matching-based_r/](https://en.papernotes.org/ICLR2026/reinforcement_learning/bridging_successor_measure_and_online_policy_learning_with_flow_matching-based_r/)  
 
 ## TL;DR
 This paper proposes Successor Flow Features (SF2), which approximates the Successor Measure (SM) using flow matching generative models. By forcing the vector field to decompose into a linear structure of "time-invariant state-action embedding $\psi(s,a)$ + time-varying projection $\zeta(s',k)$," the authors bridge SM estimation with online policy optimization. When integrated into TD3/SAC across seven DeepMind Control continuous control tasks, SF2 demonstrates superior sample efficiency and training stability compared to strong successor feature baselines.

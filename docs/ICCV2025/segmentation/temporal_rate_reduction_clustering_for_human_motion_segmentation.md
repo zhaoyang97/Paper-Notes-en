@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c71d3e3cf8761565
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/temporal_rate_reduction_clustering_for_human_motion_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/temporal_rate_reduction_clustering_for_human_motion_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Rate Reduction Clustering for Human Motion Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21249](https://arxiv.org/abs/2506.21249)  
 **Code**: [GitHub](https://github.com/mengxianghan123/TR2C)  
 **Area**: Image Segmentation
-**Keywords**: human motion segmentation, subspace clustering, maximal coding rate reduction, temporal consistency, unsupervised temporal clustering
+**Keywords**: human motion segmentation, subspace clustering, maximal coding rate reduction, temporal consistency, unsupervised temporal clustering  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/temporal_rate_reduction_clustering_for_human_motion_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/temporal_rate_reduction_clustering_for_human_motion_segmentation/)  
 
 ## TL;DR
 

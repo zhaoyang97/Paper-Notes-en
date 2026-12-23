@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e37b3def23ffd69f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Isn't Relational Learning Taking Over the World?
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.13558](https://arxiv.org/abs/2507.13558)  
 **Code**: None  
 **Area**: Other (Relational Learning / Knowledge Graphs)
-**Keywords**: Relational Learning, Knowledge Graphs, Statistical Relational AI, Evaluation Methodology, Entity Prediction
+**Keywords**: Relational Learning, Knowledge Graphs, Statistical Relational AI, Evaluation Methodology, Entity Prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/](https://en.papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/)  
 
 ## TL;DR
 

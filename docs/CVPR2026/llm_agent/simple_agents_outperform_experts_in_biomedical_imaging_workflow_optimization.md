@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e3308f91c71b5ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simple Agents Outperform Experts in Biomedical Imaging Workflow Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Simple_Agents_Outperform_Experts_in_Biomedical_Imaging_Workflow_Optimization_CVPR_2026_paper.html)  
 **Code**: https://xuefei-wang.github.io/simpleagent-opt (Project page, framework open-sourced)  
 **Area**: LLM Agent  
-**Keywords**: Code Optimization Agents, Tool Adaptation, Biomedical Imaging, Agent Design Space, AutoML
+**Keywords**: Code Optimization Agents, Tool Adaptation, Biomedical Imaging, Agent Design Space, AutoML  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/](https://en.papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/)  
 
 ## TL;DR
 Addressing the "last mile" adaptation challenge of scientific tools, this paper utilizes a minimal "coding-execution" closed-loop agent. Using only a few dozen validation images, it automatically generates pre/post-processing code. Across three production-grade biomedical imaging pipelines (Polaris/Cellpose/MedSAM), it consistently outperforms expert-tuned code that originally took weeks or months to develop. The study systematically proves that complex components like tree search, function libraries, and AutoML are not universally beneficial.

@@ -13,13 +13,17 @@ date: 2026-10-25
 content_hash: 2545c52ec02871ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTCS: Test-Time Curriculum Synthesis for Self-Evolving
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.22628](https://arxiv.org/abs/2601.22628)  
 **Code**: [https://github.com/XMUDeepLIT/TTCS](https://github.com/XMUDeepLIT/TTCS)  
 **Area**: LLM Reasoning  
-**Keywords**: test-time training, self-evolving, curriculum synthesis, GRPO, reinforcement learning
+**Keywords**: test-time training, self-evolving, curriculum synthesis, GRPO, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test_time_curriculum_synthesis_for_self_evolving/)  
 
 ## TL;DR
 TTCS proposes a co-evolving test-time training framework that couples a synthesizer and a solver initialized from the same base model via iterative GRPO, dynamically synthesizing tractable curriculum variants aligned with the solver's capability frontier to turn noisy pseudo-labeling into stable self-evolution.

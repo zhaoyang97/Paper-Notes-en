@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f216739be6f311bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/global_motion_corresponder_for_3d_point-based_scene_interpolation_under_large_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/global_motion_corresponder_for_3d_point-based_scene_interpolation_under_large_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Motion Corresponder for 3D Point-Based Scene Interpolation under Large Motion
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.20136](https://arxiv.org/abs/2508.20136)  
 **Code**: [Project Page](https://junrul.github.io/gmc/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Scene interpolation, large motion, 3D Gaussian Splatting, SE(3) transformation, semantic correspondence
+**Keywords**: Scene interpolation, large motion, 3D Gaussian Splatting, SE(3) transformation, semantic correspondence  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/global_motion_corresponder_for_3d_point-based_scene_interpolation_under_large_mo/](https://en.papernotes.org/ICCV2025/localization_slam/global_motion_corresponder_for_3d_point-based_scene_interpolation_under_large_mo/)  
 
 ## TL;DR
 

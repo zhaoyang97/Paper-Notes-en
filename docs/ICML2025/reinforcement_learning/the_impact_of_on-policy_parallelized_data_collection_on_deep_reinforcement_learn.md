@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a8ad1ddbe21ba5ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Impact of On-Policy Parallelized Data Collection on Deep Reinforcement Learning Networks
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: a8ad1ddbe21ba5ff
 **Authors**: Walter Mayor, Johan Obando-Ceron, Aaron Courville, Pablo Samuel Castro  
 **Area**: Reinforcement Learning  
 **Keywords**: Parallel data collection, PPO, network plasticity, sample efficiency, bias-variance trade-off, Atari  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn/](https://en.papernotes.org/ICML2025/reinforcement_learning/the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn/)  
 
 ## TL;DR
 

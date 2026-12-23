@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d1df0d2cf18bd514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persona Dynamics: Unveiling the Impact of Personality Traits on Agents in Text-Based Games
 
 ## Basic Information
@@ -24,6 +27,7 @@ content_hash: d1df0d2cf18bd514
 **Model**: [mirlab/PersonalityClassifier](https://huggingface.co/mirlab/PersonalityClassifier)  
 **Area**: Others  
 **Keywords**: personality traits, text-based games, Big Five, Dark Triad, DRRN, reinforcement learning  
+**Web**: [https://en.papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/](https://en.papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/)  
 
 ## TL;DR
 

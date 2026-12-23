@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fc71bc24eccdc3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/fedqs_optimizing_gradient_and_model_aggregation_for_semi-asynchronous_federated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/fedqs_optimizing_gradient_and_model_aggregation_for_semi-asynchronous_federated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedQS: Optimizing Gradient and Model Aggregation for Semi-Asynchronous Federated Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07664](https://arxiv.org/abs/2510.07664)  
 **Code**: [GitHub](https://github.com/bkjod/FedQS_)  
 **Area**: Optimization
-**Keywords**: Federated Learning, Semi-Asynchronous, Gradient Aggregation, Model Aggregation, Divide-and-Conquer
+**Keywords**: Federated Learning, Semi-Asynchronous, Gradient Aggregation, Model Aggregation, Divide-and-Conquer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/fedqs_optimizing_gradient_and_model_aggregation_for_semi-asynchronous_federated_/](https://en.papernotes.org/NeurIPS2025/optimization/fedqs_optimizing_gradient_and_model_aggregation_for_semi-asynchronous_federated_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 780c1dd154adf27f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/agentmisalignment_measuring_the_propensity_for_misaligned_behaviour_in_llm-based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/agentmisalignment_measuring_the_propensity_for_misaligned_behaviour_in_llm-based/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentMisalignment: Measuring the Propensity for Misaligned Behaviour in LLM-Based Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04018](https://arxiv.org/abs/2506.04018)  
 **Code**: Available (implemented via InspectAI framework)  
 **Area**: Agent / AI Safety
-**Keywords**: Alignment, Agent Safety, Misalignment, Benchmark, Persona Prompting
+**Keywords**: Alignment, Agent Safety, Misalignment, Benchmark, Persona Prompting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/agentmisalignment_measuring_the_propensity_for_misaligned_behaviour_in_llm-based/](https://en.papernotes.org/NeurIPS2025/llm_agent/agentmisalignment_measuring_the_propensity_for_misaligned_behaviour_in_llm-based/)  
 
 ## TL;DR
 

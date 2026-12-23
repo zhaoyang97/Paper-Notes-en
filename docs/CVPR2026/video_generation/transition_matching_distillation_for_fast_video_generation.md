@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42ddcb2c5670914e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transition Matching Distillation for Fast Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nie_Transition_Matching_Distillation_for_Fast_Video_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Model Distillation  
-**Keywords**: Video Diffusion Distillation, Few-Step Generation, Transition Matching, MeanFlow, Distribution Matching Distillation
+**Keywords**: Video Diffusion Distillation, Few-Step Generation, Transition Matching, MeanFlow, Distribution Matching Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation/)  
 
 ## TL;DR
 TMD decouples a video diffusion teacher model into a student consisting of a "backbone (for semantic extraction) + lightweight flow head (for iterative detail refinement)". It then employs a two-stage training strategy: "TM-MeanFlow pre-training of the flow head + DMD2-v distribution matching distillation with flow head rollout." This approach distills Wan2.1 1.3B/14B into 1-to-4-step generators, outperforming existing distillation methods in both visual fidelity and text alignment at a comparable inference cost.

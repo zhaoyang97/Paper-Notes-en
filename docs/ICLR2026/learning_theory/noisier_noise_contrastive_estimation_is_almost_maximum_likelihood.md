@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c0449abbd06758e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/) for clean math rendering, diagrams, and cross-venue search.
+
 # "Noisier" Noise Contrastive Estimation is (Almost) Maximum Likelihood
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c0449abbd06758e1
 **Code**: [https://github.com/yuPeiyu98/Noisier-NCE](https://github.com/yuPeiyu98/Noisier-NCE)  
 **Area**: Learning Theory / Density Ratio Estimation / Energy-Based Models  
 **Keywords**: NCE, Density Ratio Estimation, Maximum Likelihood, Energy-Based Models, density-chasm, Diffusion Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/](https://en.papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/)  
 
 ## TL;DR
 By artificially magnifying the noise distribution by a factor $M$, the gradient of the NCE objective gradually converges to the Maximum Likelihood (MLE) gradient. This enables fast and stable density ratio estimation even under the classic "density-chasm" challenge—where the target and noise distributions differ significantly—with almost zero additional cost.

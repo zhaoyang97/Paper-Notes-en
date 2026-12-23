@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 11b6b67570d1f761
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/factorized_context_aggregation_for_robust_cancer_risk_estimation_via_soft_re-ran/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/factorized_context_aggregation_for_robust_cancer_risk_estimation_via_soft_re-ran/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factorized Context Aggregation for Robust Cancer Risk Estimation via Soft Re-Ranked Retrieval and Hierarchical Anchors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 11b6b67570d1f761
 **Code**: https://github.com/pazadimo/fca-robust-risk-estimation  
 **Area**: Medical Imaging  
 **Keywords**: Cancer Risk Prediction, Missing Modalities, Soft Re-ranked Retrieval, Factorized Context Aggregation, Teacher-Student Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/factorized_context_aggregation_for_robust_cancer_risk_estimation_via_soft_re-ran/](https://en.papernotes.org/CVPR2026/medical_imaging/factorized_context_aggregation_for_robust_cancer_risk_estimation_via_soft_re-ran/)  
 
 ## TL;DR
 This paper addresses the clinical scenario where multimodal data (e.g., genomics, pathology reports) is available during training, but only Whole Slide Images (WSI) are available during inference. It proposes using WSI as an anchor to retrieve multimodal features of similar patients from a memory bank with soft re-ranking, followed by factorized cross-attention to reconstruct proxy representations of missing modalities into three paths: "modality-specific," "shared with WSI," and "shared with other modalities." Finally, it employs a full-modality teacher for hierarchical anchor distillation. Across 24 missing modality scenarios in 8 cancer types, it improves the survival prediction C-index to 0.617, a relative gain of ~8.5% over histology-only baselines, lagging only ~1.4% behind the full-modality upper bound.

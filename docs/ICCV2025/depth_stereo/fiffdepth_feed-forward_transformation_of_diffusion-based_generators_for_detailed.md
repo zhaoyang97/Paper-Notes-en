@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf76399e1e62d531
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/fiffdepth_feed-forward_transformation_of_diffusion-based_generators_for_detailed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/fiffdepth_feed-forward_transformation_of_diffusion-based_generators_for_detailed/) for clean math rendering, diagrams, and cross-venue search.
+
 # FiffDepth: Feed-forward Transformation of Diffusion-Based Generators for Detailed Depth Estimation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.00671](https://arxiv.org/abs/2412.00671)  
 **Code**: [Project Page](https://yunpeng1998.github.io/FiffDepth/)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular depth estimation, diffusion models, feed-forward architecture, DINOv2 distillation, detail preservation
+**Keywords**: Monocular depth estimation, diffusion models, feed-forward architecture, DINOv2 distillation, detail preservation  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/fiffdepth_feed-forward_transformation_of_diffusion-based_generators_for_detailed/](https://en.papernotes.org/ICCV2025/depth_stereo/fiffdepth_feed-forward_transformation_of_diffusion-based_generators_for_detailed/)  
 
 ## TL;DR
 

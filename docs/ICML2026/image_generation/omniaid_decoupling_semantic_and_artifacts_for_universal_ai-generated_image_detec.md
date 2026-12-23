@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9972208b3dc29a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniAID: Decoupling Semantic and Artifacts for Universal AI-Generated Image Detection in the Wild
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.08423](https://arxiv.org/abs/2511.08423)  
 **Code**: https://github.com/yunncheng/OmniAID  
 **Area**: AI Security / AIGC Detection / Multi-Expert Models  
-**Keywords**: AIGI Detection, MoE, Semantic-Artifact Decoupling, SVD Residual Subspace, Mirage Dataset
+**Keywords**: AIGI Detection, MoE, Semantic-Artifact Decoupling, SVD Residual Subspace, Mirage Dataset  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/](https://en.papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/)  
 
 ## TL;DR
 OmniAID employs a decoupled MoE architecture consisting of "Semantic Experts + a Universal Artifact Expert" to learn two types of forgery cues—"content-related flaws" and "universal generation artifacts"—within a low-rank residual subspace derived from CLIP-ViT attention weight SVD. Coupled with the modern Mirage dataset, it achieves state-of-the-art average accuracies of 95.9%, 91.4%, and 88.4% on GenImage, Chameleon, and Mirage-Test benchmarks, respectively.

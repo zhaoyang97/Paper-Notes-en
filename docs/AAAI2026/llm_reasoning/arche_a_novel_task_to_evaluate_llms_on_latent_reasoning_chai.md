@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3045e4e7ee87ea3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARCHE: A Novel Task to Evaluate LLMs on Latent Reasoning Chain Extraction
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12485](https://arxiv.org/abs/2511.12485)  
 **Code**: [GitHub](https://github.com/Linsonng/ARCHEBenchmark/)  
 **Area**: LLM Evaluation / Scientific Reasoning
-**Keywords**: Latent reasoning chain extraction, Peircean reasoning paradigms, deduction/induction/abduction, reasoning logic tree, benchmark
+**Keywords**: Latent reasoning chain extraction, Peircean reasoning paradigms, deduction/induction/abduction, reasoning logic tree, benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/](https://en.papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/)  
 
 ## TL;DR
 

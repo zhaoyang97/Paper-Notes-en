@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 37779bbb6389f1e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chorus: Multi-Teacher Pretraining for Holistic 3D Gaussian Scene Encoding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 37779bbb6389f1e5
 **Code**: Available (Original text states code and models are open-sourced; refer to the CVF paper page for specific URLs ⚠️)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3D Gaussian Splatting, Multi-teacher Distillation, Scene Encoding Pre-training, Open-vocabulary Segmentation, Cross-modal Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/](https://en.papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/)  
 
 ## TL;DR
 Chorus utilizes three types of 2D foundation models—language-aligned (SigLIP2), general vision (DINOv3), and object-aware (PE-Spatial)—as teachers. By employing a "shared 3DGS encoder + independent projectors for each teacher," it distills a versatile feed-forward 3D Gaussian scene encoder in a single pass. It achieves SOTA performance across a wide range of tasks including semantic/instance segmentation, open-vocabulary tasks, and VQA, while requiring $8.32\times$ to $39.9\times$ fewer training scenes compared to point cloud pre-training baselines.

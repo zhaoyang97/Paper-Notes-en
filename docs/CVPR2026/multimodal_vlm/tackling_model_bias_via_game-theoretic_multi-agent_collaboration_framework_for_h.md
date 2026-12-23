@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9309df093dfe630
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tackling Model Bias via Game-theoretic Multi-agent Collaboration Framework for Hateful Meme Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Tackling_Model_Bias_via_Game-theoretic_Multi-agent_Collaboration_Framework_for_Hateful_CVPR_2026_paper.html)  
 **Code**: https://github.com/NagisaG/GECO  
 **Area**: Multimodal VLM / Multi-agent  
-**Keywords**: Hateful meme detection, multi-agent collaboration, game theory, model bias, Nash equilibrium
+**Keywords**: Hateful meme detection, multi-agent collaboration, game theory, model bias, Nash equilibrium  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/](https://en.papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/)  
 
 ## TL;DR
 GECO organizes three Large Multimodal Models (LMMs), one learnable agent, and one primary decision agent into a regularized game. Driven by a "hybrid reward" system to achieve consensus on correct labels, it suppresses both individual and inter-model cognitive biases, achieving new SOTA results on five hateful meme benchmarks.

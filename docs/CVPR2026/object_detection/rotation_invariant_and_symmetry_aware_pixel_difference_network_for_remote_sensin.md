@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5c9ca06794249c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rotation Invariant and Symmetry Aware Pixel Difference Network for Remote Sensing Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_Rotation_Invariant_and_Symmetry_Aware_Pixel_Difference_Network_for_Remote_CVPR_2026_paper.html)  
 **Code**: https://github.com/yuhua666/RIS-PiDiNet  
 **Area**: Remote Sensing Object Detection  
-**Keywords**: Rotation Invariance, Symmetry Modeling, Pixel Difference Convolution, SO(2) Group, Polar Harmonic Transform
+**Keywords**: Rotation Invariance, Symmetry Modeling, Pixel Difference Convolution, SO(2) Group, Polar Harmonic Transform  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/](https://en.papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/)  
 
 ## TL;DR
 This work integrates "continuous rotation invariance" and "structural symmetry" geometric priors directly into the convolutional kernel by proposing the RIS-PDC operator (Pixel Difference + Polar Harmonic Symmetry Kernel + SO(2) 8-direction kernel rotation averaging). As a plug-and-play replacement for convolutions in mainstream remote sensing detectors, it achieves 78.53% mAP on DOTA-v1.0 single-scale without increasing parameters.

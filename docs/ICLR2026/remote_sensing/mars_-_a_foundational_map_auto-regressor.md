@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: cec0d84ac32dce86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS - A Foundational Map Auto-Regressor
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: cec0d84ac32dce86
 **Code/Data**: [MAP-3M Dataset](https://huggingface.co/datasets/bag-lab/MAP-3M) / [Online Demo](https://huggingface.co/spaces/bag-lab/MARS)  
 **Area**: Remote Sensing / Vector Map Generation  
 **Keywords**: Map Generation, Auto-regressive, Vectorization, Road Extraction, Building Extraction, Foundation Model, Human-in-the-loop  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/](https://en.papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/)  
 
 ## TL;DR
 This work treats vector maps (points, polylines, polygons) as a "language," using a unified vision encoder and auto-regressive decoder for end-to-end generation of road networks and building outlines without any segmentation post-processing. It releases MAP-3M, the largest multi-class map dataset to date (approximately 3M images).

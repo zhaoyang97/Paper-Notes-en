@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e1e24ea706bf8b2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Simple Low-bit Quantization Framework for Video Snapshot Compressive Imaging
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: e1e24ea706bf8b2d
 **Code**: [https://github.com/mcao92/QuantizedSCI](https://github.com/mcao92/QuantizedSCI)  
 **Area**: Model Compression / Computational Imaging  
 **Keywords**: Network Quantization, Video Snapshot Compressive Imaging, Transformer Quantization, Low-bit Inference, Efficient Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/](https://en.papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/)  
 
 ## TL;DR
 

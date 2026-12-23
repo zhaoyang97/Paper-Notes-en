@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2a1fe3abb9061a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOTA: DistributiOnal Test-time Adaptation of Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2409.19375](https://arxiv.org/abs/2409.19375)  
 **Code**: Unavailable (authors indicate release is planned)  
 **Area**: Multimodal VLM
-**Keywords**: Test-time adaptation, CLIP, distribution estimation, Gaussian discriminant analysis, zero-shot classification
+**Keywords**: Test-time adaptation, CLIP, distribution estimation, Gaussian discriminant analysis, zero-shot classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/)  
 
 ## TL;DR
 DOTA proposes shifting test-time adaptation from a "caching sample instances" paradigm to a "continuously estimating test data distributions" paradigm. By combining online Gaussian discriminant analysis with zero-shot prediction probabilities to estimate per-class distributions, DOTA achieves gradient-free, forgetting-resistant, and efficient test-time adaptation, surpassing all baselines in average accuracy across 10 cross-domain benchmarks.

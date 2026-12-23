@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e10ccefa662a2759
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vivid4D: Improving 4D Reconstruction from Monocular Video by Video Inpainting
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.11092](https://arxiv.org/abs/2504.11092)  
 **Code**: [https://xdimlab.github.io/Vivid4D/](https://xdimlab.github.io/Vivid4D/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, monocular video, video inpainting, diffusion models, view augmentation
+**Keywords**: 4D reconstruction, monocular video, video inpainting, diffusion models, view augmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/](https://en.papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/)  
 
 ## TL;DR
 This paper proposes Vivid4D, which reformulates multi-view augmentation from monocular video as a video inpainting problem — warping the video to novel viewpoints using monocular depth priors, then employing a video diffusion model to inpaint occluded regions. Through an iterative view expansion strategy and a robust reconstruction loss, Vivid4D significantly improves 4D dynamic scene reconstruction quality from monocular video.

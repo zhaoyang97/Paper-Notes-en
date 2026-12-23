@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 03cda4b9065dfb9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/dexter_diffusion-guided_explanations_with_textual_reasoning_for_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/dexter_diffusion-guided_explanations_with_textual_reasoning_for_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEXTER: Diffusion-Guided EXplanations with TExtual Reasoning for Vision Models
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 03cda4b9065dfb9e
 - **Authors**: Simone Carnemolla, Matteo Pennisi, Sarinda Samarasinghe, Giovanni Bellitto, Simone Palazzo, Daniela Giordano, Mubarak Shah, Concetto Spampinato
 - **Institutions**: University of Catania, University of Central Florida
 - **Code**: https://github.com/perceivelab/dexter
+- **Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/dexter_diffusion-guided_explanations_with_textual_reasoning_for_vision_models/](https://en.papernotes.org/NeurIPS2025/image_generation/dexter_diffusion-guided_explanations_with_textual_reasoning_for_vision_models/)
 
 ## TL;DR
 This paper proposes DEXTER, a data-free framework that optimizes textual prompts to drive a diffusion model to generate images maximizing target classifier activations, then employs an LLM to reason over the synthesized samples and produce globally coherent, human-readable textual explanations, enabling bias discovery and global interpretation of model behavior.

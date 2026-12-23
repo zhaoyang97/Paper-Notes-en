@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0716394447c083d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debugging Concept Bottleneck Models through Removal and Retraining
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0716394447c083d7
 **Code**: https://github.com/ericenouen/cbdebug  
 **Area**: interpretability and explainable AI  
 **Keywords**: Concept Bottleneck Models, Interpretability Debugging, Spurious Correlation, Bias Mitigation, Human-in-the-loop  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/](https://en.papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/)  
 
 ## TL;DR
 To address the issue of Concept Bottleneck Models (CBMs) learning spurious concepts and systematic misalignment with expert reasoning, this paper proposes a "Removal + Retraining" two-step debugging framework. It introduces CBDebug, which converts expert concept-level feedback into sample-level auxiliary labels and uses permutation weighting and targeted augmentation to eliminate model dependence on spurious concepts. On benchmarks with known spurious correlations such as Waterbirds and MetaShift, it improves worst-group accuracy by up to 26%.

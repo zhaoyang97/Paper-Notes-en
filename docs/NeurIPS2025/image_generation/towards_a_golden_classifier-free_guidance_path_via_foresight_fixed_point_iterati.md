@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ffbe7411a488c77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/towards_a_golden_classifier-free_guidance_path_via_foresight_fixed_point_iterati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/towards_a_golden_classifier-free_guidance_path_via_foresight_fixed_point_iterati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Golden Classifier-Free Guidance Path via Foresight Fixed Point Iterations
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.21512](https://arxiv.org/abs/2510.21512)  
 **Code**: [GitHub](https://github.com/Ka1b0/Foresight-Guidance)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Classifier-Free Guidance, Fixed Point Iteration, Conditional Guidance, Golden Path, Inference-Time Optimization
+**Keywords**: Classifier-Free Guidance, Fixed Point Iteration, Conditional Guidance, Golden Path, Inference-Time Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/towards_a_golden_classifier-free_guidance_path_via_foresight_fixed_point_iterati/](https://en.papernotes.org/NeurIPS2025/image_generation/towards_a_golden_classifier-free_guidance_path_via_foresight_fixed_point_iterati/)  
 
 ## TL;DR
 

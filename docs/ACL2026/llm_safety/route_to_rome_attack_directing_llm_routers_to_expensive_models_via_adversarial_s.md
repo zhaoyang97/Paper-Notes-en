@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 837d6109292edc41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/route_to_rome_attack_directing_llm_routers_to_expensive_models_via_adversarial_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/route_to_rome_attack_directing_llm_routers_to_expensive_models_via_adversarial_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Route to Rome Attack: Directing LLM Routers to Expensive Models via Adversarial Suffixes
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15022](https://arxiv.org/abs/2604.15022)  
 **Code**: [GitHub](https://github.com/thcxiker/R2A-Attack)  
 **Area**: LLM/NLP  
-**Keywords**: LLM routing attack, adversarial suffixes, black-box attack, proxy router, inference cost
+**Keywords**: LLM routing attack, adversarial suffixes, black-box attack, proxy router, inference cost  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/route_to_rome_attack_directing_llm_routers_to_expensive_models_via_adversarial_s/](https://en.papernotes.org/ACL2026/llm_safety/route_to_rome_attack_directing_llm_routers_to_expensive_models_via_adversarial_s/)  
 
 ## TL;DR
 

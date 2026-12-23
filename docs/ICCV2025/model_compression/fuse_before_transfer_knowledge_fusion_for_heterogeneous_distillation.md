@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49cb50af703d8e29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/fuse_before_transfer_knowledge_fusion_for_heterogeneous_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/fuse_before_transfer_knowledge_fusion_for_heterogeneous_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fuse Before Transfer: Knowledge Fusion for Heterogeneous Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.12342](https://arxiv.org/abs/2410.12342)  
 **Code**: [https://github.com/liguopeng0923/FBT](https://github.com/liguopeng0923/FBT)  
 **Area**: Model Compression / Knowledge Distillation
-**Keywords**: Cross-architecture knowledge distillation, heterogeneous model fusion, CNN-ViT-MLP, InfoNCE loss, feature alignment
+**Keywords**: Cross-architecture knowledge distillation, heterogeneous model fusion, CNN-ViT-MLP, InfoNCE loss, feature alignment  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/fuse_before_transfer_knowledge_fusion_for_heterogeneous_distillation/](https://en.papernotes.org/ICCV2025/model_compression/fuse_before_transfer_knowledge_fusion_for_heterogeneous_distillation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89e497ac4a089668
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/g-ubs_towards_robust_understanding_of_implicit_feedback_via_group-aware_user_beh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/g-ubs_towards_robust_understanding_of_implicit_feedback_via_group-aware_user_beh/) for clean math rendering, diagrams, and cross-venue search.
+
 # G-UBS: Towards Robust Understanding of Implicit Feedback via Group-Aware User Behavior Simulation
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.05709](https://arxiv.org/abs/2508.05709)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: implicit feedback, user behavior simulation, group-awareness, reinforcement learning, recommender systems
+**Keywords**: implicit feedback, user behavior simulation, group-awareness, reinforcement learning, recommender systems  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/g-ubs_towards_robust_understanding_of_implicit_feedback_via_group-aware_user_beh/](https://en.papernotes.org/AAAI2026/reinforcement_learning/g-ubs_towards_robust_understanding_of_implicit_feedback_via_group-aware_user_beh/)  
 
 ## TL;DR
 

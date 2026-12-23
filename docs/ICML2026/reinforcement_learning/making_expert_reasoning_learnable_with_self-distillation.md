@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 576965b7c44446fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making Expert Reasoning Learnable with Self-Distillation
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02405](https://arxiv.org/abs/2602.02405)  
 **Code**: https://github.com/ethanm88/DAIL  
 **Area**: LLM Reasoning  
-**Keywords**: Expert Trajectories, Self-distillation, Contrastive Learning, Distribution Alignment, Mathematical Reasoning
+**Keywords**: Expert Trajectories, Self-distillation, Contrastive Learning, Distribution Alignment, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/](https://en.papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/)  
 
 ## TL;DR
 DAIL utilizes a hybrid strategy rollout where "Teacher = itself with the expert solution + Student = itself without the expert solution" to rewrite fewer than 1,000 expert trajectories into reasoning chains aligned with the student's policy distribution. It then employs a contrastive loss to suppress high-probability shortcut tokens from a "negative reference model that only sees intermediate answers," achieving up to a 31% improvement in pass@128 on Qwen2.5-Instruct / Qwen3 while reducing the required reasoning tokens by half.

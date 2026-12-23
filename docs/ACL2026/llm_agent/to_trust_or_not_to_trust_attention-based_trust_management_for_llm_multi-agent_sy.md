@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50762fb599c3d005
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/to_trust_or_not_to_trust_attention-based_trust_management_for_llm_multi-agent_sy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/to_trust_or_not_to_trust_attention-based_trust_management_for_llm_multi-agent_sy/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Trust or Not to Trust: Attention-Based Trust Management for LLM Multi-Agent Systems
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.02546](https://arxiv.org/abs/2506.02546)  
 **Code**: [GitHub](https://anonymous.4open.science/r/multi-com-1808)  
 **Area**: LLM Agent  
-**Keywords**: LLM Multi-Agent Trust Management, Attention Pattern Analysis, Trustworthiness Evaluation, Malicious Message Detection, Trusted Communication
+**Keywords**: LLM Multi-Agent Trust Management, Attention Pattern Analysis, Trustworthiness Evaluation, Malicious Message Detection, Trusted Communication  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/to_trust_or_not_to_trust_attention-based_trust_management_for_llm_multi-agent_sy/](https://en.papernotes.org/ACL2026/llm_agent/to_trust_or_not_to_trust_attention-based_trust_management_for_llm_multi-agent_sy/)  
 
 ## TL;DR
 

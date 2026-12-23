@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2504d990a36a6394
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Better Estimation of the Kullback-Leibler Divergence Between Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.10637](https://arxiv.org/abs/2504.10637)  
 **Code**: [https://github.com/rycolab/kl-rb](https://github.com/rycolab/kl-rb)  
 **Area**: Interpretability
-**Keywords**: KL divergence estimation, Rao-Blackwellization, RLHF, variance reduction, language models
+**Keywords**: KL divergence estimation, Rao-Blackwellization, RLHF, variance reduction, language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/](https://en.papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/)  
 
 ## TL;DR
 This paper proposes a Rao-Blackwellized Monte Carlo estimator for KL divergence—computing the exact KL over the next-token distribution at each position (rather than relying solely on the sampled token). The estimator is theoretically proven to be unbiased with variance strictly no greater than the standard MC estimator, incurs zero additional computational overhead, and yields more stable training in an RLHF sentiment-control task, with models appearing on the Pareto frontier 78% of the time.

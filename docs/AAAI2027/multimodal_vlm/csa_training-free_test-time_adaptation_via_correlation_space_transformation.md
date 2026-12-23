@@ -13,12 +13,16 @@ tags:
 content_hash: 5329b010ece895d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/csa_training-free_test-time_adaptation_via_correlation_space_transformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/csa_training-free_test-time_adaptation_via_correlation_space_transformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CSA: Training-Free Test-Time Adaptation via Correlation Space Transformation
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.04958](https://arxiv.org/abs/2612.04958)  
 **Area**: Multimodal VLM  
 **Keywords**: Test-time adaptation, vision-language models, canonical correlation analysis, cross-modal alignment  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/csa_training-free_test-time_adaptation_via_correlation_space_transformation/](https://en.papernotes.org/AAAI2027/multimodal_vlm/csa_training-free_test-time_adaptation_via_correlation_space_transformation/)  
 
 ## TL;DR
 

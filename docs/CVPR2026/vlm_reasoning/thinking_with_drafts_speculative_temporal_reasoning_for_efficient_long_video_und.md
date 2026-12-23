@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 71a368de32a8ba1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_drafts_speculative_temporal_reasoning_for_efficient_long_video_und/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_drafts_speculative_temporal_reasoning_for_efficient_long_video_und/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking with Drafts: Speculative Temporal Reasoning for Efficient Long Video Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 71a368de32a8ba1c
 **Code**: To be confirmed  
 **Area**: Video Understanding  
 **Keywords**: Long Video Understanding, Speculative Decoding, Dual-model Collaboration, Frame Selection, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_drafts_speculative_temporal_reasoning_for_efficient_long_video_und/](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_with_drafts_speculative_temporal_reasoning_for_efficient_long_video_und/)  
 
 ## TL;DR
 SpecTemp offloads the time-consuming frame magnification process in the "thinking-with-frames" paradigm to a lightweight 3B draft MLLM. This draft model performs dense sampling and selects sparse keyframes, allowing the 7B target MLLM to focus solely on temporal reasoning and verification. Through an iterative speculative-verification loop, it maintains or improves accuracy across 8 video benchmarks while reducing inference latency by approximately 20%.

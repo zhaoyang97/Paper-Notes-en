@@ -12,12 +12,16 @@ tags:
 content_hash: af56ec2e558e42ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_reasoning/skill-routed_agentic_delegation_for_tool-integrated_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_reasoning/skill-routed_agentic_delegation_for_tool-integrated_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.11154](https://arxiv.org/abs/2612.11154)  
 **Area**: VLM Reasoning  
 **Keywords**: tool-integrated visual reasoning, skill routing, agentic delegation, context isolation, visual evidence  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_reasoning/skill-routed_agentic_delegation_for_tool-integrated_visual_reasoning/](https://en.papernotes.org/AAAI2027/vlm_reasoning/skill-routed_agentic_delegation_for_tool-integrated_visual_reasoning/)  
 
 ## TL;DR
 

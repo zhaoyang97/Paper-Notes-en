@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 357055ea2c385339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/projq_project-and-quantize_for_adapter-aware_llm_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/projq_project-and-quantize_for_adapter-aware_llm_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProjQ: Project-and-Quantize for Adapter-Aware LLM Compression
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00494](https://arxiv.org/abs/2606.00494)  
 **Code**: https://github.com/yy9301/ProjQ  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Post-Training Quantization, LoRA, Subspace Projection, Activation-Aware, Low-Rank Noise Shaping
+**Keywords**: Post-Training Quantization, LoRA, Subspace Projection, Activation-Aware, Low-Rank Noise Shaping  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/projq_project-and-quantize_for_adapter-aware_llm_compression/](https://en.papernotes.org/ICML2026/model_compression/projq_project-and-quantize_for_adapter-aware_llm_compression/)  
 
 ## TL;DR
 ProjQ actively "shapes" the quantization noise of PTQ into a low-rank subspace and delegates this part to the subsequent LoRA adapter for elimination, thereby preserving LoRA capacity for learning downstream tasks. It achieves parity with standard 4-bit baselines using only 3 bits on LLaMA-2 / Qwen2.5 / Qwen3.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0b6afe38b42d07e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/truthsplit_operationalizing_conditional_validity_in_arguments_through_multi-pers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/truthsplit_operationalizing_conditional_validity_in_arguments_through_multi-pers/) for clean math rendering, diagrams, and cross-venue search.
+
 # TruthSplit: Operationalizing Conditional Validity in Arguments Through Multi-Perspective Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.09251](https://arxiv.org/abs/2606.09251)  
 **Code**: https://github.com/unisg-ics-dsnlp/truthsplit (Available)  
 **Area**: Reasoning  
-**Keywords**: Computational Argumentation, Conditional Validity, Worldview Personas, NLI Consistency, LLM Conditional Reasoning
+**Keywords**: Computational Argumentation, Conditional Validity, Worldview Personas, NLI Consistency, LLM Conditional Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/truthsplit_operationalizing_conditional_validity_in_arguments_through_multi-pers/](https://en.papernotes.org/ACL2026/llm_reasoning/truthsplit_operationalizing_conditional_validity_in_arguments_through_multi-pers/)  
 
 ## TL;DR
 TruthSplit is an interactive argument analysis system that formalizes the phenomenon where "the same argument leads to different conclusions under different worldviews" as **conditional validity**. It decomposes text into claims, premises, and assumptions, employs a three-layer NLI check for logic and intra-worldview consistency, and utilizes six structured worldview personas to **conditionalize** LLM reasoning. The system generates interpretations and visualizes sources of divergence for each stance—not by assigning "right/wrong" labels, but by revealing whether disagreements stem from value prioritizations or conceptual definitions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 706c534a60123a93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMMA: Extracting Multiple physical parameters from Multimodal Data
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.24047](https://arxiv.org/abs/2605.24047)  
 **Code**: https://github.com/ImpactLabASU/EMMA-CVPR2026 (Available)  
 **Area**: Multimodal VLM / Physical Parameter Identification / Digital Twin  
-**Keywords**: Inverse Modeling, Multimodal, Liquid Time-Constant Networks, Physics-Constrained Loss, Implicit Dynamics
+**Keywords**: Inverse Modeling, Multimodal, Liquid Time-Constant Networks, Physics-Constrained Loss, Implicit Dynamics  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/](https://en.papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/)  
 
 ## TL;DR
 EMMA aligns video, audio, and chart modalities into a Liquid Time-Constant (LTC) network, combined with differentiable physics simulation and physics-constrained losses. It performs **unsupervised** one-shot identification of all identifiable parameters in a dynamical system—including unobservable forced inputs in video, implicit dynamics terms not measurable by any modality, and calibration invariants such as coordinate origins and initial conditions. It significantly outperforms baselines using only video or equation discovery on 75 Delfys videos and real rover/drone platforms.

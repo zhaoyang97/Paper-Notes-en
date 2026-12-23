@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b86dee8da72e3c5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # I-Scene: 3D Instance Models are Implicit Generalizable Spatial Learners
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ling_I-Scene_3D_Instance_Models_are_Implicit_Generalizable_Spatial_Learners_CVPR_2026_paper.html)  
 **Code**: Publicly accessible via project page (per paper; specific URL not provided in the source ⚠️)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Scene Generation, Instance Prior, Reprogramming, View-centric Space, Feed-forward Generation
+**Keywords**: 3D Scene Generation, Instance Prior, Reprogramming, View-centric Space, Feed-forward Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/](https://en.papernotes.org/CVPR2026/3d_generation/i-scene_3d_instance_models_are_implicit_generalizable_spatial_learners/)  
 
 ## TL;DR
 I-Scene shifts away from using labeled scene datasets to teach models "where to place objects." Instead, it "reprograms" a pre-trained image-to-3D instance generator (TRELLIS) into a scene-level spatial learner. By utilizing Scene Context Attention and a View-centric Space, the model learns to infer spatial relationships such as adjacency, support, and symmetry in a single feed-forward pass. It can generalize to unseen layouts even when trained on non-semantic random scenes, outperforming SOTAs trained on 3D-FRONT.

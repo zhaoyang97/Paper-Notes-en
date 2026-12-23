@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 571a813fe8a7ff88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Re-TASK: Revisiting LLM Tasks from Capability, Skill, and Knowledge Perspectives
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 571a813fe8a7ff88
 **Authors**: Zhihu Wang (Huawei), Shiwan Zhao (Nankai Univ.), Yu Wang (Xi'an Jiaotong Univ.) et al.
 **Code**: [GitHub](https://github.com/Uylee/Re-TASK)  
 **Area**: LLM/NLP  
-**Keywords**: Chain-of-Thought, Capability Decomposition, Knowledge Injection, Skill Adaptation, Bloom's Taxonomy, Knowledge Space Theory, Domain Tasks
+**Keywords**: Chain-of-Thought, Capability Decomposition, Knowledge Injection, Skill Adaptation, Bloom's Taxonomy, Knowledge Space Theory, Domain Tasks  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/](https://en.papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/)  
 
 ## TL;DR
 

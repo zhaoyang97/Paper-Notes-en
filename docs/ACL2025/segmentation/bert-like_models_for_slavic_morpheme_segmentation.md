@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 93224f1c9ec5a356
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BERT-like Models for Slavic Morpheme Segmentation
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Word Segmentation/Morphological Analysis  
-**Keywords**: Morpheme Segmentation, Slavic Languages, BERT, Subword Models, Lexical Analysis
+**Keywords**: Morpheme Segmentation, Slavic Languages, BERT, Subword Models, Lexical Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/](https://en.papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/)  
 
 ## TL;DR
 This paper explores the use of BERT-like pretrained language models for morpheme segmentation tasks in Slavic languages. By modeling morpheme segmentation as a sequence labeling problem, the approach achieves results superior to traditional methods across multiple Slavic languages.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c5481776aa08bb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Token Reweighting for Robust Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.17132](https://arxiv.org/abs/2505.17132)  
 **Code**: [GitHub](https://github.com/TanqiuJiang/DTR)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM safety, jailbreak defense, KV cache optimization, token reweighting, refusal direction
+**Keywords**: VLM safety, jailbreak defense, KV cache optimization, token reweighting, refusal direction  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/](https://en.papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/)  
 
 ## TL;DR
 This paper proposes Dtr (Dynamic Token Reweighting), the first inference-time defense method that optimizes the VLM's KV cache to counter multimodal jailbreak attacks. By defining "Reverse Safety Shift" (RSS), Dtr identifies vision tokens that cause safety degradation and dynamically adjusts their weights to restore safety alignment while maintaining performance on benign tasks.

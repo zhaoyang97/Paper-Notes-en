@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7969d0a410e13435
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riesz Neural Operator for Solving Partial Differential Equations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7969d0a410e13435
 **Code**: Not disclosed  
 **Area**: Neural Operator / PDE Solving / Scientific Machine Learning  
 **Keywords**: Riesz Transform, Neural Operator, PDE Solving, Local Derivative, Spectral Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/](https://en.papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/)  
 
 ## TL;DR
 RNO introduces the Riesz transform into neural operators, utilizing directional derivative channels in the frequency domain to compensate for the inability of FNO/LNO to model local non-stationary details. It simultaneously improves accuracy, robustness, and efficiency across various PDEs, Navier-Stokes, and ERA5 weather data.

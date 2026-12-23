@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ad846b37220a274
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.23866](https://arxiv.org/abs/2602.23866)  
 **Code**: HuggingFace `nebius/SWE-rebench-V2` and `nebius/SWE-rebench-V2-PRs`  
 **Area**: Code Intelligence / SWE Agent Training Data / Multilingual Code Benchmark  
-**Keywords**: SWE Agent, Executable Training Environment, Multilingual, Automated Data Pipeline, Issue Quality Filtering
+**Keywords**: SWE Agent, Executable Training Environment, Multilingual, Automated Data Pipeline, Issue Quality Filtering  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/](https://en.papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/)  
 
 ## TL;DR
 The authors developed a "language-agnostic unified construction pipeline + interactive installation Agent + triple-model ensemble for issue clarity filtering" to automatically mine 32,079 executable SWE tasks across 20 languages and 3,617 repositories from GitHub (accompanied by 120,000+ PR-derived tasks). Each task includes pre-built Docker images, fail-to-pass tests, and instance-level diagnostic metadata, providing a stable, training-oriented substrate for large-scale reinforcement learning of SWE Agents rather than just evaluation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ff0351eccb181cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/self-refining_language_model_anonymizers_via_adversarial_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/self-refining_language_model_anonymizers_via_adversarial_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Refining Language Model Anonymizers via Adversarial Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01420](https://arxiv.org/abs/2506.01420)  
 **Code**: [GitHub](https://github.com/kykim0/SEAL)  
 **Area**: AI Safety
-**Keywords**: Privacy Protection, Text Anonymization, Knowledge Distillation, Adversarial Learning, Self-Refinement
+**Keywords**: Privacy Protection, Text Anonymization, Knowledge Distillation, Adversarial Learning, Self-Refinement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/self-refining_language_model_anonymizers_via_adversarial_distillation/](https://en.papernotes.org/NeurIPS2025/llm_safety/self-refining_language_model_anonymizers_via_adversarial_distillation/)  
 
 ## TL;DR
 

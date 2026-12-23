@@ -14,13 +14,17 @@ date: 2026-10-29
 content_hash: 32ce47a5705b1b78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Pessimism: Offline Learning in KL-regularized Games
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.06738](https://arxiv.org/abs/2604.06738)  
 **Paper**: [https://arxiv.org/abs/2604.06738](https://arxiv.org/abs/2604.06738)  
 **Area**: Learning Theory  
-**Keywords**: Offline Game Learning, KL Regularization, Zero-Sum Games, Pessimism-Free Algorithm, Fast Rate
+**Keywords**: Offline Game Learning, KL Regularization, Zero-Sum Games, Pessimism-Free Algorithm, Fast Rate  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/](https://en.papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/)  
 
 ## TL;DR
 This paper breaks away from the conventional reliance on pessimistic value estimation in offline game learning by exploiting the smoothness of KL-regularized best responses and the skew-symmetry of zero-sum game operators, establishing the first pessimism-free offline learning framework that improves sample complexity from $\widetilde{\mathcal{O}}(1/\sqrt{n})$ to a fast $\widetilde{\mathcal{O}}(1/n)$ rate under unilateral coverage alongside an efficient self-play algorithm with last-iterate convergence guarantees.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f4a05b929ae469a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/migs_multi-identity_gaussian_splatting_via_tensor_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/migs_multi-identity_gaussian_splatting_via_tensor_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIGS: Multi-Identity Gaussian Splatting via Tensor Decomposition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07284](https://arxiv.org/abs/2407.07284)  
 **Code**: [Project Page](https://aggelinacha.github.io/MIGS/)  
 **Area**: 3D Vision  
-**Keywords**: 3D Gaussian Splatting, Multi-identity Representation, Tensor Decomposition, Human Animation, Monocular Video
+**Keywords**: 3D Gaussian Splatting, Multi-identity Representation, Tensor Decomposition, Human Animation, Monocular Video  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/migs_multi-identity_gaussian_splatting_via_tensor_decomposition/](https://en.papernotes.org/ECCV2024/human_understanding/migs_multi-identity_gaussian_splatting_via_tensor_decomposition/)  
 
 ## TL;DR
 

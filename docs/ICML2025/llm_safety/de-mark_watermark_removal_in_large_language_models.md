@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43d9fc2a0b92a581
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/de-mark_watermark_removal_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/de-mark_watermark_removal_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # De-mark: Watermark Removal in Large Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2410.13808](https://arxiv.org/abs/2410.13808)  
 **Code**: [GitHub - De-mark](https://github.com/RayRuiboChen/De-mark)  
 **Area**: AI Safety  
-**Keywords**: Watermark Removal, LLM Watermarking, n-gram Watermark, Red-Green List, Watermark Spoofing
+**Keywords**: Watermark Removal, LLM Watermarking, n-gram Watermark, Red-Green List, Watermark Spoofing  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/de-mark_watermark_removal_in_large_language_models/](https://en.papernotes.org/ICML2025/llm_safety/de-mark_watermark_removal_in_large_language_models/)  
 
 ## TL;DR
 The De-mark framework is proposed, which estimates the n-gram watermark strength and reconstructs red-green lists through a random selection probing strategy. It enables watermark removal without requiring knowledge of the hash function, while providing theoretical guarantees on the distribution gap between the post-removal LM distribution and the original distribution.

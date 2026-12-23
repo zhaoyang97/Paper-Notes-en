@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30cfdd9243d4f45e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/hallucinate_less_by_thinking_more_aspect-based_causal_absten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/hallucinate_less_by_thinking_more_aspect-based_causal_absten/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucinate Less by Thinking More: Aspect-Based Causal Abstention for Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17170](https://arxiv.org/abs/2511.17170)  
 **Code**: [https://github.com/vnht/abca](https://github.com/vnht/abca)  
 **Area**: Hallucination Detection
-**Keywords**: Selective answering, causal abstention, aspect variables, knowledge conflict detection, AIPW estimation
+**Keywords**: Selective answering, causal abstention, aspect variables, knowledge conflict detection, AIPW estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/hallucinate_less_by_thinking_more_aspect-based_causal_absten/](https://en.papernotes.org/AAAI2026/hallucination/hallucinate_less_by_thinking_more_aspect-based_causal_absten/)  
 
 ## TL;DR
 This paper proposes ABCA (Aspect-Based Causal Abstention), a pre-generation abstention framework that employs dual-agent debate to identify "aspect variables" (e.g., discipline, legal context, temporal frame) for activating distinct knowledge branches within LLMs. It applies the AIPW doubly robust estimator to compute causal effects and uses Centroid Angular Deviation (CAD) to detect knowledge conflicts (Type-1) or knowledge insufficiency (Type-2), achieving 91.4% accuracy on TruthfulQA and 96.4% unanswerable question identification rate—far surpassing the baseline of 44%.

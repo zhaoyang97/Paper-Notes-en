@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c67948e608340fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARL2Grid-TR: A Multi-Agent RL Benchmark in Power Grid Operations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c67948e608340fdc
 **Code**: Open-sourced (released with the paper on OpenReview)  
 **Area**: Reinforcement Learning / Multi-Agent Reinforcement Learning / Power Grid Operations Benchmark  
 **Keywords**: Multi-Agent Reinforcement Learning, Power Grid Topology Optimization, Redispatching and Curtailment, Dec-POMDP, Constrained MARL, Grid2Op  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/](https://en.papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/)  
 
 ## TL;DR
 This paper introduces MARL2Grid-TR, the first multi-agent RL benchmark for "topology optimization + redispatching/curtailment" control in realistic transmission grids. Based on the high-fidelity Grid2Op simulation platform from a French TSO, it models power grid control as a multi-agent collaborative task. Experiments demonstrate that mainstream MARL methods fail significantly under realistic constraints, particularly in high-dimensional topology tasks.

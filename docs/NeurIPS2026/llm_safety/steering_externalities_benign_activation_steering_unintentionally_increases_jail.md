@@ -13,6 +13,9 @@ tags:
   - "Shallow Safety Alignment"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=0NZZS2IYP6](https://openreview.net/forum?id=0NZZS2IYP6)  
 **Code**: [https://anonymous.4open.science/r/SteeringExternality](https://anonymous.4open.science/r/SteeringExternality)  
 **Area**: Alignment & RLHF  
-**Keywords**: Activation Steering, Representation Engineering, Steering Externalities, Jailbreak Vulnerability, Shallow Safety Alignment
+**Keywords**: Activation Steering, Representation Engineering, Steering Externalities, Jailbreak Vulnerability, Shallow Safety Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/](https://en.papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/)  
 
 ## TL;DR
 Uncovering the phenomenon of "Steering Externalities," where developers deploying benign activation steering vectors at inference time to enhance compliance or formatting unintentionally erode safety margins and amplify jailbreak attack success rates, and proposing STEER-BIND to mitigate this vulnerability.

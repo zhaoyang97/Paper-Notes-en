@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba92e093805ac241
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRAP-ViT: Segregated Tokens with Randomized Transformations for Defense against Adversarial Patches in ViTs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12688](https://arxiv.org/abs/2603.12688)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Adversarial Patch Defense, Vision Transformer, Jensen-Shannon Divergence, Token Segregation, Randomized Transformation, Plug-and-Play Defense
+**Keywords**: Adversarial Patch Defense, Vision Transformer, Jensen-Shannon Divergence, Token Segregation, Randomized Transformation, Plug-and-Play Defense  
+**Web**: [https://en.papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/](https://en.papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/)  
 
 ## TL;DR
 

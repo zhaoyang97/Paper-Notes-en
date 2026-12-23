@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: aa4f77a3eef9d587
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bias_in_language_models_beyond_trick_tests_ruted_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bias_in_language_models_beyond_trick_tests_ruted_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias in Language Models: Beyond Trick Tests and Towards RUTEd Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.12649](https://arxiv.org/abs/2402.12649)  
 **Area**: LLM fairness and bias evaluation  
-**Keywords**: language model bias, fairness benchmarks, gender-occupation bias, RUTEd evaluation, decontextualized evaluation
+**Keywords**: language model bias, fairness benchmarks, gender-occupation bias, RUTEd evaluation, decontextualized evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bias_in_language_models_beyond_trick_tests_ruted_evaluation/](https://en.papernotes.org/ACL2025/llm_nlp/bias_in_language_models_beyond_trick_tests_ruted_evaluation/)  
 
 ## TL;DR
 

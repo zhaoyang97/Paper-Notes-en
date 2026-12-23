@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f957233dbb6db46c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/from_decision_trees_to_boolean_logic_a_fast_and_unified_shap_algorithm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/from_decision_trees_to_boolean_logic_a_fast_and_unified_shap_algorithm/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Decision Trees to Boolean Logic: A Fast and Unified SHAP Algorithm
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09376](https://arxiv.org/abs/2511.09376)  
 **Code**: [GitHub](https://github.com/ron-wettenstein/woodelf)  
 **Area**: Explainable AI / Feature Attribution / Game Theory
-**Keywords**: SHAP, Shapley Values, Decision Tree Ensembles, Boolean Logic, GPU Acceleration
+**Keywords**: SHAP, Shapley Values, Decision Tree Ensembles, Boolean Logic, GPU Acceleration  
+**Web**: [https://en.papernotes.org/AAAI2026/others/from_decision_trees_to_boolean_logic_a_fast_and_unified_shap_algorithm/](https://en.papernotes.org/AAAI2026/others/from_decision_trees_to_boolean_logic_a_fast_and_unified_shap_algorithm/)  
 
 ## TL;DR
 

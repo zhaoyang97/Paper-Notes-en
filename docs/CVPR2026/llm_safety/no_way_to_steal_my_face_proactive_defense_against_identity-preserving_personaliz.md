@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 21a2878f06d85a57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Way To Steal My Face: Proactive Defense Against Identity-Preserving Personalized Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_No_Way_To_Steal_My_Face_Proactive_Defense_Against_Identity-Preserving_CVPR_2026_paper.html)  
 **Area**: Safety  
-**Keywords**: Facial Privacy, Proactive Defense, Personalized Generation, Adversarial Perturbation, Diffusion Models
+**Keywords**: Facial Privacy, Proactive Defense, Personalized Generation, Adversarial Perturbation, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/](https://en.papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/)  
 
 ## TL;DR
 To address the misuse of "identity-preserving personalized generation" in diffusion models for face theft, this paper proposes IDGuardian. It abstracts the personalization process into two stages: "identity extraction" and "identity injection." By simultaneously disrupting both stages through cross-encoder identity field confusion and guided flow identity deflection, it achieves the first universal, model-agnostic facial identity protection effective against both **training-based** and **training-free** personalization methods.

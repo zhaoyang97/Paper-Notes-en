@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a3fbd41d7bbbe9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamView: Injecting View-specific Text Guidance into Text-to-3D Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.06119](https://arxiv.org/abs/2404.06119)  
 **Code**: [https://github.com/iSEE-Laboratory/DreamView](https://github.com/iSEE-Laboratory/DreamView)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D Generation, View Customization, Diffusion Models, Score Distillation Sampling, Multi-view Consistency
+**Keywords**: Text-to-3D Generation, View Customization, Diffusion Models, Score Distillation Sampling, Multi-view Consistency  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/](https://en.papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/)  
 
 ## TL;DR
 

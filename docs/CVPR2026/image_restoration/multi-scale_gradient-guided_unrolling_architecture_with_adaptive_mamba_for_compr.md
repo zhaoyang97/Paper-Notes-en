@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1349c46f4f2fac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Scale Gradient-Guided Unrolling Architecture with Adaptive Mamba for Compressive Sensing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Multi-Scale_Gradient-Guided_Unrolling_Architecture_with_Adaptive_Mamba_for_Compressive_Sensing_CVPR_2026_paper.html)  
 **Code**: https://github.com/ (The paper claims MambaCS is open-sourced; ⚠️ check the original text for the specific address)  
 **Area**: Image Restoration / Compressive Sensing Reconstruction  
-**Keywords**: Compressive Sensing, Deep Unrolling Network, Mamba, Gradient Guidance, Proximal Gradient Descent
+**Keywords**: Compressive Sensing, Deep Unrolling Network, Mamba, Gradient Guidance, Proximal Gradient Descent  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/](https://en.papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/)  
 
 ## TL;DR
 MambaCS unrolls the classic Proximal Gradient Descent (PGD) algorithm into a U-shaped deep network across multiple feature scales. It replaces traditional convolution/Transformer modules in unrolling networks with a customized Adaptive State-Space Block (A-SSB) and redesigns the High-Dimensional Gradient Fusion (HDGF) and Feature-Adaptive Proximal Operator (FAPO). It achieves SOTA PSNR/SSIM on multiple compressive sensing reconstruction datasets with comparable parameter counts.

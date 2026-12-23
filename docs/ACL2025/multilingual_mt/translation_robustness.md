@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 1048f14c5b4f26c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/translation_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/translation_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Did Translation Models Get More Robust Without Anyone Even Noticing?
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 1048f14c5b4f26c1
 - **Code**: [GitHub](https://github.com/utter-project/robust-mt)
 - **Area**: Multilingual / Machine Translation / Robustness
 - **Keywords**: Machine Translation Robustness, Character Noise, LLM Translation, Social Media Text, Source Correction
+- **Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/translation_robustness/](https://en.papernotes.org/ACL2025/multilingual_mt/translation_robustness/)
 
 ## TL;DR
 

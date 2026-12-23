@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28f0a1ba97dfce35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confounding Robust Deep Reinforcement Learning: A Causal Approach
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21110](https://arxiv.org/abs/2510.21110)  
 **Code**: Available (supplementary materials include gameplay videos)  
 **Area**: Reinforcement Learning / Causal Inference
-**Keywords**: confounded MDP, off-policy learning, partial identification, causal DQN, Atari
+**Keywords**: confounded MDP, off-policy learning, partial identification, causal DQN, Atari  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/)  
 
 ## TL;DR
 This paper extends DQN via partial identification theory, proposing Causal DQN to learn robust policies from offline data with unobserved confounders—by optimizing a worst-case lower bound on the value function to obtain safe policies—and consistently outperforms standard DQN across 12 confounded Atari games.

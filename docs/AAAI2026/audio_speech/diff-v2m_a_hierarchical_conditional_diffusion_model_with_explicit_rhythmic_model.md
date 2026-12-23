@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ae6d99224b4ee37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/diff-v2m_a_hierarchical_conditional_diffusion_model_with_explicit_rhythmic_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/diff-v2m_a_hierarchical_conditional_diffusion_model_with_explicit_rhythmic_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diff-V2M: A Hierarchical Conditional Diffusion Model with Explicit Rhythmic Modeling for Video-to-Music Generation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.09090](https://arxiv.org/abs/2511.09090)  
 **Code**: [Demo](https://Tayjsl97.github.io/Diff-V2M-Demo/)  
 **Area**: Image Generation  
-**Keywords**: Video-to-music generation, diffusion models, rhythmic modeling, hierarchical cross-attention, feature fusion
+**Keywords**: Video-to-music generation, diffusion models, rhythmic modeling, hierarchical cross-attention, feature fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/diff-v2m_a_hierarchical_conditional_diffusion_model_with_explicit_rhythmic_model/](https://en.papernotes.org/AAAI2026/audio_speech/diff-v2m_a_hierarchical_conditional_diffusion_model_with_explicit_rhythmic_model/)  
 
 ## TL;DR
 

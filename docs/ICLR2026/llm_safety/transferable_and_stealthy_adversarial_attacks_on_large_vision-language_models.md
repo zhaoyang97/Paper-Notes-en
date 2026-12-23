@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0027f7ff10ca8d58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferable and Stealthy Adversarial Attacks on Large Vision-Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=liQueBuFXi](https://openreview.net/forum?id=liQueBuFXi)  
 **Code**: To be released  
 **Area**: Multimodal Large Model Security / LVLM Adversarial Attacks  
-**Keywords**: Large Vision-Language Model Security, Black-box Transfer Attack, Stealthy Adversarial Examples, Diffusion Models, Progressive Semantic Infusion
+**Keywords**: Large Vision-Language Model Security, Black-box Transfer Attack, Stealthy Adversarial Examples, Diffusion Models, Progressive Semantic Infusion  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/](https://en.papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/)  
 
 ## TL;DR
 

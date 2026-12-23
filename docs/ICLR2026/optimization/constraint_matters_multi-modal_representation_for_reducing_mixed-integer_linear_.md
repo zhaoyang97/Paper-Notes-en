@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 235b6200514b6731
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constraint Matters: Multi-Modal Representation for Reducing Mixed-Integer Linear programming
 
 **Conference**: ICLR2026  
 **arXiv**: [2508.18742](https://arxiv.org/abs/2508.18742)  
 **Code**: [https://github.com/Liwow/Constraint_Matters](https://github.com/Liwow/Constraint_Matters)  
 **Area**: Optimization/Theory  
-**Keywords**: MILP, constraint reduction, tight constraint, multi-modal representation, GNN
+**Keywords**: MILP, constraint reduction, tight constraint, multi-modal representation, GNN  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_/](https://en.papernotes.org/ICLR2026/optimization/constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_/)  
 
 ## TL;DR
 

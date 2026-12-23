@@ -13,12 +13,16 @@ tags:
   - "Causal Probe"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Than Meets the Eye? Uncovering the Reasoning-Planning Disconnect in Training Vision-Language Driving Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.04532](https://arxiv.org/abs/2510.04532)  
 **Area**: Multimodal Reasoning  
-**Keywords**: Autonomous Driving, Vision-Language Models, Reasoning-Planning Disconnect, Shortcut Learning, Causal Probe
+**Keywords**: Autonomous Driving, Vision-Language Models, Reasoning-Planning Disconnect, Shortcut Learning, Causal Probe  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/)  
 
 ## TL;DR
 This paper exposes a pervasive "reasoning-planning disconnect" in vision-language driving agents, demonstrating that trajectory planning relies heavily on textual prior shortcuts rather than the generated chain-of-thought reasoning, and introduces a training-free causal probe to diagnose this shortcut reliance.

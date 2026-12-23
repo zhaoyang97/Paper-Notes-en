@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdd4a942d5eca8fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/) for clean math rendering, diagrams, and cross-venue search.
+
 # QSVD: Efficient Low-Rank Approximation for Unified Query-Key-Value Weight Compression
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.16292](https://arxiv.org/abs/2510.16292)  
 **Code**: [https://github.com/SAI-Lab-NYU/QSVD](https://github.com/SAI-Lab-NYU/QSVD)  
 **Area**: Multimodal VLM / Model Compression  
-**Keywords**: VLM compression, SVD, KV cache, quantization, low-rank approximation
+**Keywords**: VLM compression, SVD, KV cache, quantization, low-rank approximation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/](https://en.papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/)  
 
 ## TL;DR
 

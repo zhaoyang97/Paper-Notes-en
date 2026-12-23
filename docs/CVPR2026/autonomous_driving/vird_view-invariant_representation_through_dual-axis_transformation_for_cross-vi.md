@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8db5c2a08c3943c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIRD: View-Invariant Representation through Dual-Axis Transformation for Cross-View Pose Estimation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.12918](https://arxiv.org/abs/2603.12918)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving  
-**Keywords**: cross-view pose estimation, view-invariant representation, polar transformation, positional attention, autonomous driving localization
+**Keywords**: cross-view pose estimation, view-invariant representation, polar transformation, positional attention, autonomous driving localization  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/](https://en.papernotes.org/CVPR2026/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/)  
 
 ## TL;DR
 

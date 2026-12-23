@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63daa8a84157b4e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/clean_first_align_later_benchmarking_preference_data_cleaning_for_reliable_llm_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/clean_first_align_later_benchmarking_preference_data_cleaning_for_reliable_llm_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clean First, Align Later: Benchmarking Preference Data Cleaning for Reliable LLM Alignment
 
 **Conference**: NeurIPS 2025 (D&B Track)  
 **arXiv**: [2509.23564](https://arxiv.org/abs/2509.23564)  
 **Code**: [https://github.com/deeplearning-wisc/PrefCleanBench](https://github.com/deeplearning-wisc/PrefCleanBench)  
 **Area**: Optimization  
-**Keywords**: preference data cleaning, LLM alignment, RLHF, DPO, benchmark
+**Keywords**: preference data cleaning, LLM alignment, RLHF, DPO, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/clean_first_align_later_benchmarking_preference_data_cleaning_for_reliable_llm_a/](https://en.papernotes.org/NeurIPS2025/optimization/clean_first_align_later_benchmarking_preference_data_cleaning_for_reliable_llm_a/)  
 
 ## TL;DR
 

@@ -10,13 +10,18 @@ tags:
 date: 2026-05-08
 content_hash: b5c906ad83646344
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TLPO: Token-Level Policy Optimization for Mitigating Language Confusion in Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2604.26553](https://arxiv.org/abs/2604.26553)  
 **Code**: https://github.com/samsungsds-research-papers/TLPO  
 **Area**: Multilingual Generation / Machine Translation / LLM Alignment  
-**Keywords**: Language confusion, token-level optimization, multilingual alignment, PPO, local error correction
+**Keywords**: Language confusion, token-level optimization, multilingual alignment, PPO, local error correction  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/](https://en.papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/)  
 
 ## TL;DR
 TLPO targets the first token where an otherwise appropriate multilingual response switches into the wrong language. It optimizes a small set of alternatives at that position instead of applying the same correction to the whole response. In the English-Neutral setting, average response purity rose from 96.68 to 99.19, while average task accuracy moved from 58.35 to 58.08.

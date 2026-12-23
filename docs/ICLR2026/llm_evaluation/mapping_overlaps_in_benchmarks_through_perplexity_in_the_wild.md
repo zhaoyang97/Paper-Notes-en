@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cba6d726b26716bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping Overlaps in Benchmarks through Perplexity in the Wild
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cba6d726b26716bf
 **Code**: Open source (GitHub link provided in paper)  
 **Area**: LLM Evaluation / Benchmark Meta-evaluation  
 **Keywords**: benchmark overlap, perplexity, benchmark signature, meta-evaluation, in-the-wild corpora  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/](https://en.papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/)  
 
 ## TL;DR
 This paper proposes **benchmark signature**—extracting a set of "salient tokens" from large-scale real-world corpora and using the perplexity of LLMs on these tokens to predict their performance on a specific benchmark. This characterizes the capabilities actually tested by each benchmark and quantifies the true overlap structure among 89 benchmarks that is otherwise obscured by semantic similarity and performance correlation.

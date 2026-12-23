@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7fc0dc6a37c95828
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/interedit_navigating_text-guided_multi-human_3d_motion_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/interedit_navigating_text-guided_multi-human_3d_motion_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterEdit: Navigating Text-Guided Multi-Human 3D Motion Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13082](https://arxiv.org/abs/2603.13082)  
 **Code**: TBD  
 **Area**: Motion Generation / Multi-Human Interaction  
-**Keywords**: Multi-human motion editing, text-guided, diffusion model, interaction preservation, DCT frequency control, classifier-free guidance
+**Keywords**: Multi-human motion editing, text-guided, diffusion model, interaction preservation, DCT frequency control, classifier-free guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/interedit_navigating_text-guided_multi-human_3d_motion_editing/](https://en.papernotes.org/CVPR2025/image_generation/interedit_navigating_text-guided_multi-human_3d_motion_editing/)  
 
 ## TL;DR
 

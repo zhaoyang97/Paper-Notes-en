@@ -14,6 +14,9 @@ content_hash: 2f2add765c88c6bb
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArticulateArena: A Metric for Articulated Kinematics
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=uXMvBKVv3M](https://openreview.net/forum?id=uXMvBKVv3M)  
 **Paper**: [Project Page](https://heyumeng.com/ArticulateArena-web/)  
 **Area**: Robotics  
-**Keywords**: Articulated Objects, Kinematic Metric, Screw Theory, Lie Algebra, Tree Edit Distance
+**Keywords**: Articulated Objects, Kinematic Metric, Screw Theory, Lie Algebra, Tree Edit Distance  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/](https://en.papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/)  
 
 ## TL;DR
 This paper introduces ArticulateArena, a representation-invariant metric for articulated kinematics built on a Lie-algebra endpoint-twist quotient distance, radial compactification, and motion-aware tree edit distance, together with the 19,977-object ArticulateArena-20K benchmark, resolving metric-axiom violations and singularities of per-component protocols while re-ranking eight published reconstruction and generation methods.

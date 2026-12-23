@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1068c69dfbbe909b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/distance_between_relevant_information_pieces_causes_bias_in_long-context_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/distance_between_relevant_information_pieces_causes_bias_in_long-context_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distance between Relevant Information Pieces Causes Bias in Long-Context LLMs
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2410.14641](https://arxiv.org/abs/2410.14641)  
 **Code**: None  
 **Area**: LLM Efficiency / Long-Context Understanding  
-**Keywords**: Positional Bias, Long-Context LLMs, Multiple Information Pieces, LongPiBench, Information Spacing
+**Keywords**: Positional Bias, Long-Context LLMs, Multiple Information Pieces, LongPiBench, Information Spacing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/distance_between_relevant_information_pieces_causes_bias_in_long-context_llms/](https://en.papernotes.org/ACL2025/llm_efficiency/distance_between_relevant_information_pieces_causes_bias_in_long-context_llms/)  
 
 ## TL;DR
 

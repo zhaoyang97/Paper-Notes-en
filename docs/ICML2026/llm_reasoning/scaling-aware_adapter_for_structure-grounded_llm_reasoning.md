@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 008c8a79e953217e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/scaling-aware_adapter_for_structure-grounded_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/scaling-aware_adapter_for_structure-grounded_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling-Aware Adapter for Structure-Grounded LLM Reasoning
 
 **Conference**: ICML2026  
@@ -23,6 +26,7 @@ content_hash: 008c8a79e953217e
 **Code**: https://github.com/zihao-jing/Cuttlefish  
 **Area**: Multimodal VLM / Structure-Language Alignment / All-Atom LLM  
 **Keywords**: Cuttlefish, Scaling-Aware Patching, Geometry Grounding, Structural Hallucination, EGNN, Q-Former Alternative  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/scaling-aware_adapter_for_structure-grounded_llm_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/scaling-aware_adapter_for_structure-grounded_llm_reasoning/)  
 
 ## TL;DR
 Cuttlefish replaces the "fixed-length query tokens" typical of Q-Former with "instruction-conditioned patch tokens" that grow adaptively based on structural complexity. It utilizes cross-attention to inject geometric features extracted by an EGNN as modality tokens into the LLM, effectively reducing hallucinations and handling scaling across four all-atom modalities: molecules, proteins, DNA, and RNA, outperforming several modality-specific baselines.

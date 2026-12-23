@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c072d5b62a330dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/masfin_a_multi-agent_system_for_decomposed_financial_reasoning_and_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/masfin_a_multi-agent_system_for_decomposed_financial_reasoning_and_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASFIN: A Multi-Agent System for Decomposed Financial Reasoning and Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.21878](https://arxiv.org/abs/2512.21878)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: multi-agent system, financial reasoning, decomposed forecasting, LLM agent, time-series analysis
+**Keywords**: multi-agent system, financial reasoning, decomposed forecasting, LLM agent, time-series analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/masfin_a_multi-agent_system_for_decomposed_financial_reasoning_and_forecasting/](https://en.papernotes.org/NeurIPS2025/llm_agent/masfin_a_multi-agent_system_for_decomposed_financial_reasoning_and_forecasting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddd25986d120dbee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/splat_feature_solver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/splat_feature_solver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splat Feature Solver
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.12216](https://arxiv.org/abs/2508.12216)  
 **Code**: Available (GitHub)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Feature Lifting, 3D Gaussian Splatting, Linear Inverse Problem, Open-Vocabulary 3D Segmentation, Tikhonov Regularization
+**Keywords**: Feature Lifting, 3D Gaussian Splatting, Linear Inverse Problem, Open-Vocabulary 3D Segmentation, Tikhonov Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/splat_feature_solver/](https://en.papernotes.org/ICLR2026/3d_understanding/splat_feature_solver/)  
 
 ## TL;DR
 

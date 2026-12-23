@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7aa5a3bf08d42880
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/pixperfect_seamless_latent_diffusion_local_editing_with_discriminative_pixel-spa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/pixperfect_seamless_latent_diffusion_local_editing_with_discriminative_pixel-spa/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixPerfect: Seamless Latent Diffusion Local Editing with Discriminative Pixel-Space Refinement
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03247](https://arxiv.org/abs/2512.03247)  
 **Code**: None  
 **Area**: Image Editing / Diffusion Models
-**Keywords**: Image inpainting, pixel-level refinement, discriminative pixel space, artifact simulation, local editing
+**Keywords**: Image inpainting, pixel-level refinement, discriminative pixel space, artifact simulation, local editing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/pixperfect_seamless_latent_diffusion_local_editing_with_discriminative_pixel-spa/](https://en.papernotes.org/NeurIPS2025/image_generation/pixperfect_seamless_latent_diffusion_local_editing_with_discriminative_pixel-spa/)  
 
 ## TL;DR
 

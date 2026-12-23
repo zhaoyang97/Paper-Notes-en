@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32d328349846659c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConsisDrive: Identity-Preserving Driving World Models for Video Generation by Instance Mask
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zgqFQM8VNe](https://openreview.net/forum?id=zgqFQM8VNe)  
 **Code**: Project Page https://shanpoyang654.github.io/ConsisDrive/page.html  
 **Area**: Video Generation / Autonomous Driving World Models  
-**Keywords**: Driving world models, Identity consistency, Instance mask attention, Temporal consistency, nuScenes
+**Keywords**: Driving world models, Identity consistency, Instance mask attention, Temporal consistency, nuScenes  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/](https://en.papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/)  
 
 ## TL;DR
 ConsisDrive utilizes "instance masks" within a diffusion-based driving world model to constrain both attention and loss to individual objects. This ensures each visual token interacts only with its own instance's identity and trajectory tokens (preventing a bus from transforming into a truck or a red car into a black one) while shifting supervision focus toward the foreground. Consequently, it achieves a record FVD of 37.23 and FID of 3.88 on nuScenes, significantly enhancing downstream perception and tracking metrics.

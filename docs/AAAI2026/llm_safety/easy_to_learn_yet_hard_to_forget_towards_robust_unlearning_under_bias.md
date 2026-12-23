@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40d368ddbb158937
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/easy_to_learn_yet_hard_to_forget_towards_robust_unlearning_under_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/easy_to_learn_yet_hard_to_forget_towards_robust_unlearning_under_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # Easy to Learn, Yet Hard to Forget: Towards Robust Unlearning Under Bias
 
 **Conference**: AAAI2026  
 **arXiv**: [2602.21773](https://arxiv.org/abs/2602.21773)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: machine unlearning, shortcut learning, data bias, loss landscape, causal pathway
+**Keywords**: machine unlearning, shortcut learning, data bias, loss landscape, causal pathway  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/easy_to_learn_yet_hard_to_forget_towards_robust_unlearning_under_bias/](https://en.papernotes.org/AAAI2026/llm_safety/easy_to_learn_yet_hard_to_forget_towards_robust_unlearning_under_bias/)  
 
 ## TL;DR
 

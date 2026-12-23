@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: b01b07f71dc3b335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interaction-as-a-Judge
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.17895](https://arxiv.org/abs/2610.17895)  
 **OpenReview**: [https://openreview.net/forum?id=OCyBrCgtPE](https://openreview.net/forum?id=OCyBrCgtPE)  
 **Area**: LLM Evaluation  
-**Keywords**: Interactive Evaluation, Computer-Use Agent, Human Preference Alignment, Reward Modeling, Interactive Application Generation
+**Keywords**: Interactive Evaluation, Computer-Use Agent, Human Preference Alignment, Reward Modeling, Interactive Application Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/](https://en.papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/)  
 
 ## TL;DR
 This paper introduces and systematically studies Interaction-as-a-Judge, where computer-use agents (CUAs) actively operate web apps and games to collect multimodal interaction traces for judging, outperforming static code and screenshot judges across human preference alignment, requirement verification, inference-time repair, and code-free RL post-training.

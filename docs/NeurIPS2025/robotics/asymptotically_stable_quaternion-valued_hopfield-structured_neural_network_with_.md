@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5751e08eb327ea7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymptotically Stable Quaternionic Hopfield Structured Neural Network with Supervised Projection-based Manifold Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16607](https://arxiv.org/abs/2510.16607)  
 **Code**: None  
 **Area**: Neural Networks / Robotic Control / Optimization
-**Keywords**: quaternion neural network, Hopfield network, asymptotic stability, manifold learning, robotic path planning
+**Keywords**: quaternion neural network, Hopfield network, asymptotic stability, manifold learning, robotic path planning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/](https://en.papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/)  
 
 ## TL;DR
 This paper proposes a Quaternion-valued Supervised Hopfield-structured Neural Network (QSHNN) that employs a periodic projection strategy to maintain the quaternionic structural consistency of the weight matrix. The existence and uniqueness of fixed points and their asymptotic stability are established via Lyapunov theory, while bounded trajectory curvature guarantees path smoothness for robotic path planning.

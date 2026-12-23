@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 575f660ae35a542c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/global_convergence_and_rich_feature_learning_in_l-layer_infinite-width_neural_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/global_convergence_and_rich_feature_learning_in_l-layer_infinite-width_neural_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Convergence and Rich Feature Learning in $L$-Layer Infinite-Width Neural Networks under $\mu$P Parametrization
 
 **Conference**: ICML2025  
 **arXiv**: [2503.09565](https://arxiv.org/abs/2503.09565)  
 **Code**: None  
 **Area**: Optimization Theory / Neural Network Theory  
-**Keywords**: $\mu$P parametrization, infinite-width networks, feature learning, global convergence, Gaussian process, Tensor Programs, linear independence
+**Keywords**: $\mu$P parametrization, infinite-width networks, feature learning, global convergence, Gaussian process, Tensor Programs, linear independence  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/global_convergence_and_rich_feature_learning_in_l-layer_infinite-width_neural_ne/](https://en.papernotes.org/ICML2025/optimization/global_convergence_and_rich_feature_learning_in_l-layer_infinite-width_neural_ne/)  
 
 ## TL;DR
 

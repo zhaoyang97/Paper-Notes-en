@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: be435092555967b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing through boxes: Non-Line-of-Sight 3D Reconstruction from Radar Signals
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: be435092555967b9
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Non-line-of-sight reconstruction, RF/Radar imaging, Neural implicit surfaces, Signed Distance Field (SDF), Visual priors  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/](https://en.papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/)  
 
 ## TL;DR
 Addressing the issues of high reconstruction noise, training instability, and surface position ambiguity when millimeter-wave (mmWave) radar "sees through boxes to reconstruct interior objects," this paper proposes GeRaF 2.0. It unifies line-of-sight (LoS) geometry outside the box and non-line-of-sight (NLoS) geometry inside into a Unified LoS (ULoS) Signed Distance Field. By using a visually pre-trained SDF for stable initialization and employing two-stage training with Relative SDF alignment to lock the surface precisely on the zero-isosurface, it achieves a new Prev. SOTA in RF-based 3D reconstruction.

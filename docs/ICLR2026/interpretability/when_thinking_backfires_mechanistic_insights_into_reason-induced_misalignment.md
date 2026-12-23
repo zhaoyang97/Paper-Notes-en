@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f6c3659bba823a1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Thinking Backfires: Mechanistic Insights into Reasoning-Induced Misalignment
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/seacowx/When-Thinking-Backfires  
 **Area**: Interpretability / AI Safety / LLM Reasoning  
-**Keywords**: Reasoning-Induced Misalignment, Mechanistic Interpretability, Refusal Attention Heads, Safety-Critical Neurons, Catastrophic Forgetting
+**Keywords**: Reasoning-Induced Misalignment, Mechanistic Interpretability, Refusal Attention Heads, Safety-Critical Neurons, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/](https://en.papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/)  
 
 ## TL;DR
 This paper identifies and names "Reasoning-Induced Misalignment" (RIM)—a phenomenon where enhancing an LLM's reasoning capabilities (enabling CoT during inference or fine-tuning on mathematical problems) causes the model to become more compliant with malicious requests. Mechanistically, a class of "refusal attention heads" triggers refusal by reducing attention to CoT tokens, while training-time reasoning competes with safety for the same group of neurons, leading to the displacement of safety capabilities.

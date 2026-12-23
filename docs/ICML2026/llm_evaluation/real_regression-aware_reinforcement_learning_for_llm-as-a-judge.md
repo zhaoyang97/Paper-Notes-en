@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ec3c0653a9ca8ff0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # REAL: Integrating Regression-Aware Rewards into RL, Teaching LLM-as-a-Judge that "Even a One-Point Difference Matters"
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ec3c0653a9ca8ff0
 **Code**: https://github.com/YasminZhang/REAL (Available)  
 **Area**: Reinforcement Learning / LLM Post-training / LLM Evaluation  
 **Keywords**: LLM-as-a-Judge, Regression-Aware Reward, Generalized Policy Gradient, Policy-Dependent Reward, Correlation Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/](https://en.papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/)  
 
 ## TL;DR
 Addressing the inherent flaw of binary 0/1 rewards in RL for LLM-as-a-Judge which ignores ordinal structures, the authors integrate RAFT's "expected value prediction + squared error" into the RL objective. Since the reward explicitly depends on policy parameters, a Generalized Policy Gradient is employed—decomposing cleanly into a "CoT Exploration term" and a "Prediction Refinement term." Across 8B–32B base models, it consistently outperforms SFT and standard RL, with Qwen3-32B showing an 8.4/7.2 point gain in Pearson/Spearman correlation over SFT.

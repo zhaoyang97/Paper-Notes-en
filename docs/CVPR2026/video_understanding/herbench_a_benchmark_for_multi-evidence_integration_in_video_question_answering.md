@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9eedfc86884e79d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/herbench_a_benchmark_for_multi-evidence_integration_in_video_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/herbench_a_benchmark_for_multi-evidence_integration_in_video_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # HERBench: A Benchmark for Multi-Evidence Integration in Video Question Answering
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.14870](https://arxiv.org/abs/2512.14870)  
 **Code**: None  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: VideoQA Benchmark, Multi-evidence Integration, Frame Selection, Long Video Understanding, Temporal Reasoning
+**Keywords**: VideoQA Benchmark, Multi-evidence Integration, Frame Selection, Long Video Understanding, Temporal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/herbench_a_benchmark_for_multi-evidence_integration_in_video_question_answering/](https://en.papernotes.org/CVPR2026/video_understanding/herbench_a_benchmark_for_multi-evidence_integration_in_video_question_answering/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7024ef72fa1dc043
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAB: Transformer Attention Bottlenecks enable User Intervention and Debugging in Vision-Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.18675](https://arxiv.org/abs/2412.18675)  
 **Code**: [GitHub](https://github.com/visual-xai-for-vlm/TAB)  
 **Area**: Multimodal VLM / Interpretability / Attention Intervention
-**Keywords**: attention bottleneck, interpretability, change captioning, co-attention, user intervention, debugging
+**Keywords**: attention bottleneck, interpretability, change captioning, co-attention, user intervention, debugging  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/](https://en.papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/)  
 
 ## TL;DR
 This paper proposes TAB (Transformer Attention Bottleneck), a single-head co-attention bottleneck layer inserted after standard MHSA. By removing the skip connection and constraining attention values to $[0,1]$, TAB enables precise attention visualization, ground-truth-supervised training, and test-time user editing intervention in VLMs. On change captioning tasks, it establishes for the first time a causal relationship between attention values and VLM outputs.

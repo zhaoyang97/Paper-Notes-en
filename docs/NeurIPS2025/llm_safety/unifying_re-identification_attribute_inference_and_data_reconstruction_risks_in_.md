@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95d73a05441a81e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/unifying_re-identification_attribute_inference_and_data_reconstruction_risks_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/unifying_re-identification_attribute_inference_and_data_reconstruction_risks_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Re-Identification, Attribute Inference, and Data Reconstruction Risks in Differential Privacy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.06969](https://arxiv.org/abs/2507.06969)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Re-identification, Attribute Inference, Data Reconstruction, f-DP
+**Keywords**: Differential Privacy, Re-identification, Attribute Inference, Data Reconstruction, f-DP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/unifying_re-identification_attribute_inference_and_data_reconstruction_risks_in_/](https://en.papernotes.org/NeurIPS2025/llm_safety/unifying_re-identification_attribute_inference_and_data_reconstruction_risks_in_/)  
 
 ## TL;DR
 

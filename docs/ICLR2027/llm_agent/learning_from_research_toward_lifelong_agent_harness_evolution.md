@@ -14,6 +14,9 @@ content_hash: 2aefa158df5fadc7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Research: Toward Lifelong Agent Harness Evolution
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=2OlT5tjxRq](https://openreview.net/forum?id=2OlT5tjxRq)  
 **Code**: [https://github.com/UCSB-NLP-Chang/ScholarEvolve](https://github.com/UCSB-NLP-Chang/ScholarEvolve)  
 **Area**: LLM Agent  
-**Keywords**: Agent Harness Evolution, Literature-Guided Exploration, Topic Modeling, Modular Crossover, Lifelong Evolution
+**Keywords**: Agent Harness Evolution, Literature-Guided Exploration, Topic Modeling, Modular Crossover, Lifelong Evolution  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/](https://en.papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/)  
 
 ## TL;DR
 ScholarEvolve evolves the execution harness around a fixed LLM backbone by decomposing it into five standard modules, mining orthogonal mechanisms from academic literature via failure auditing and topic modeling, and composing validated module mutations, boosting Qwen3.5-27B TGC from 49.6% to 63.6% on AppWorld Challenge and GPT-5.4-mini pass@1 from 72.7% to 81.9% on $\tau^2$-Bench Telecom.

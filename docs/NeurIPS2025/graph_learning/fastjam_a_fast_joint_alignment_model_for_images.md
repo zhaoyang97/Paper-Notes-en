@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 378551bd8a806f66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/fastjam_a_fast_joint_alignment_model_for_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/fastjam_a_fast_joint_alignment_model_for_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastJAM: a Fast Joint Alignment Model for Images
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22842](https://arxiv.org/abs/2510.22842)  
 **Code**: [https://github.com/BGU-CS-VIL/FastJAM](https://github.com/BGU-CS-VIL/FastJAM)  
 **Area**: Graph Learning / Image Alignment
-**Keywords**: Joint image alignment, graph neural networks, homography estimation, non-parametric clustering, inverse-compositional loss
+**Keywords**: Joint image alignment, graph neural networks, homography estimation, non-parametric clustering, inverse-compositional loss  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/fastjam_a_fast_joint_alignment_model_for_images/](https://en.papernotes.org/NeurIPS2025/graph_learning/fastjam_a_fast_joint_alignment_model_for_images/)  
 
 ## TL;DR
 

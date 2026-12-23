@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de3525c287b904b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # villa-X: Enhancing Latent Action Modeling in Vision-Language-Action Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y5CaJb17Fn](https://openreview.net/forum?id=y5CaJb17Fn)  
 **Code**: None (Source code included in supplementary materials)  
 **Area**: Robotics / Embodied AI / Vision-Language-Action  
-**Keywords**: Latent Action, VLA Pre-training, Proprioceptive Grounding, Joint Diffusion, Cross-Embodiment Generalization
+**Keywords**: Latent Action, VLA Pre-training, Proprioceptive Grounding, Joint Diffusion, Cross-Embodiment Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/](https://en.papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/)  
 
 ## TL;DR
 villa-X introduces two upgrades to "latent action" modeling: grounding latent actions to the robot's physical state via a proprioceptive forward dynamics model (proprio-FDM), and feeding latent actions to low-level control through joint diffusion of "latent experts + robot experts." The model achieves SOTA performance in SIMPLER simulations and on two real-world platforms (gripper + dexterous hand), demonstrating zero-shot transfer to unseen embodiments and open-vocabulary symbols.

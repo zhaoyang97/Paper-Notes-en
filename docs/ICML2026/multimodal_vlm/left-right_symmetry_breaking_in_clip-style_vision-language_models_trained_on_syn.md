@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15dbb1f64178eeed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Left-Right Symmetry Breaking in CLIP-style Vision-Language Models Trained on Synthetic Spatial-Relation Data
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.12809](https://arxiv.org/abs/2601.12809)  
 **Code**: None (Modified from OpenAI CLIP and Sea-Snell/grokking public code)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, spatial reasoning, mechanistic interpretability, attention decomposition, positional embeddings
+**Keywords**: CLIP, spatial reasoning, mechanistic interpretability, attention decomposition, positional embeddings  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/](https://en.papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/)  
 
 ## TL;DR
 The authors train a CLIP-style Transformer on a 1D synthetic image-text testbed and find that these models learn "left/right" relations and generalize to unseen object pairs. The mechanism is identified as the cross-term of token and positional embeddings $EW_{QK}P^T$ inducing a horizontal gradient in the vision encoder's attention logits, breaking symmetry; ablating this term drops spatial discrimination accuracy to chance levels.

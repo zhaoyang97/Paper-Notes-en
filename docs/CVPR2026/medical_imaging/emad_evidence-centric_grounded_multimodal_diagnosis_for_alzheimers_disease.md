@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b516f0f1eb248a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/emad_evidence-centric_grounded_multimodal_diagnosis_for_alzheimers_disease/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/emad_evidence-centric_grounded_multimodal_diagnosis_for_alzheimers_disease/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMAD: Evidence-Centric Grounded Multimodal Diagnosis for Alzheimer's Disease
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19178](https://arxiv.org/abs/2602.19178)  
 **Code**: Coming soon (including grounding annotations)  
 **Area**: Medical Imaging  
-**Keywords**: Alzheimer's Disease diagnosis, Multimodal Vision-Language Models, Evidence Alignment, Reinforced Fine-Tuning, 3D Brain Segmentation
+**Keywords**: Alzheimer's Disease diagnosis, Multimodal Vision-Language Models, Evidence Alignment, Reinforced Fine-Tuning, 3D Brain Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/emad_evidence-centric_grounded_multimodal_diagnosis_for_alzheimers_disease/](https://en.papernotes.org/CVPR2026/medical_imaging/emad_evidence-centric_grounded_multimodal_diagnosis_for_alzheimers_disease/)  
 
 ## TL;DR
 

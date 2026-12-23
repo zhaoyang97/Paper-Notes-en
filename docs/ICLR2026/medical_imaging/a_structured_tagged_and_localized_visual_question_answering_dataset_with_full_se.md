@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2f7603238802045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Structured, Tagged, and Localized Visual Question Answering Dataset with Full Sentence Answers and Scene Graphs for Chest X-ray Images
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LrmyW9JLYq](https://openreview.net/forum?id=LrmyW9JLYq)  
 **Code**: https://github.com/philip-mueller/mimic-ext-cxr-qba/  
 **Area**: Medical Imaging / Multimodal VQA Datasets  
-**Keywords**: Chest X-ray VQA, Scene Graphs, Report Information Extraction, Bounding Box Localization, Structured Annotation
+**Keywords**: Chest X-ray VQA, Scene Graphs, Report Information Extraction, Bounding Box Localization, Structured Annotation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/](https://en.papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/)  
 
 ## TL;DR
 This paper automatically constructs CXR-QBA from MIMIC-CXR radiology reports—a large-scale chest X-ray VQA dataset featuring 42.2 million QA pairs. Each answer includes full sentences, bounding boxes, and structured labels (findings, regions, certainty, etc.). Produced via a three-stage pipeline ("Scene Graph Construction → Templated QA Generation → LLM-based Quality Assurance"), the dataset provides two subsets—a 31.2 million pre-training level and a 7.5 million fine-tuning level—along with a baseline model and evaluation metrics.

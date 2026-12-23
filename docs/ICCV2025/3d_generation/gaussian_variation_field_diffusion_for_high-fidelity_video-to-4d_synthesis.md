@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2fe2660f4df4355
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/gaussian_variation_field_diffusion_for_high-fidelity_video-to-4d_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/gaussian_variation_field_diffusion_for_high-fidelity_video-to-4d_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Variation Field Diffusion for High-fidelity Video-to-4D Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23785](https://arxiv.org/abs/2507.23785)  
 **Code**: [GVFDiffusion.github.io](https://GVFDiffusion.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D generation, video-to-4D, Gaussian variation field, diffusion model, 3D Gaussian Splatting
+**Keywords**: 4D generation, video-to-4D, Gaussian variation field, diffusion model, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/gaussian_variation_field_diffusion_for_high-fidelity_video-to-4d_synthesis/](https://en.papernotes.org/ICCV2025/3d_generation/gaussian_variation_field_diffusion_for_high-fidelity_video-to-4d_synthesis/)  
 
 ## TL;DR
 

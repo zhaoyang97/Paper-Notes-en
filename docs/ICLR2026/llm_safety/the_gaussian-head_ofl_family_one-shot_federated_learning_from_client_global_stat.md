@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10615ba6dcc44fe0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Gaussian-Head OFL Family: One-Shot Federated Learning from Client Global Statistics
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qqoQKCulZt](https://openreview.net/forum?id=qqoQKCulZt)  
 **Code**: See Appendix E of the paper (GH-OFL implementation repository link)  
 **Area**: Safety  
-**Keywords**: One-Shot Federated Learning, Gaussian Discriminant Head, Sufficient Statistics, Fisher Subspace, Data-Free Synthesis
+**Keywords**: One-Shot Federated Learning, Gaussian Discriminant Head, Sufficient Statistics, Fisher Subspace, Data-Free Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/](https://en.papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/)  
 
 ## TL;DR
 GH-OFL allows clients to upload "class-conditional sufficient statistics" (counts, first/second moments) only once. The server then directly constructs closed-form Gaussian discriminant heads (NB/LDA/QDA) and synthesizes data-free samples in a Fisher subspace to train two lightweight heads (FisherMix, Proto-Hyper). It achieves OFL SOTA accuracy under strong non-IID conditions with a single communication round, without ever touching raw data.

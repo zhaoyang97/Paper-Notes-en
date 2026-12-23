@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bef1d994e263de3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/unveiling_the_spatial-temporal_effective_receptive_fields_of_spiking_neural_netw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/unveiling_the_spatial-temporal_effective_receptive_fields_of_spiking_neural_netw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Spatial-Temporal Effective Receptive Fields of Spiking Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21403](https://arxiv.org/abs/2510.21403)  
 **Code**: [https://github.com/EricZhang1412/Spatial-temporal-ERF](https://github.com/EricZhang1412/Spatial-temporal-ERF)  
 **Area**: Image Segmentation
-**Keywords**: spiking neural networks, effective receptive field, Transformer, channel mixer, visual long-sequence modeling
+**Keywords**: spiking neural networks, effective receptive field, Transformer, channel mixer, visual long-sequence modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/unveiling_the_spatial-temporal_effective_receptive_fields_of_spiking_neural_netw/](https://en.papernotes.org/NeurIPS2025/segmentation/unveiling_the_spatial-temporal_effective_receptive_fields_of_spiking_neural_netw/)  
 
 ## TL;DR
 

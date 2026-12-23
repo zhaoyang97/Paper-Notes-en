@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9c0f220e31d0e4f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9c0f220e31d0e4f5
 **Code**: [https://github.com/RickySkywalker/GAR-Official](https://github.com/RickySkywalker/GAR-Official)  
 **Area**: Reinforcement Learning / Formal Theorem Proving / LLM Reasoning  
 **Keywords**: Formal Theorem Proving, Lean4, Adversarial Reinforcement Learning, Curriculum Learning, GRPO, Auto-formalization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/](https://en.papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/)  
 
 ## TL;DR
 GAR integrates a "statement fuser" and a "prover" into a joint adversarial RL closed-loop. The fuser is rewarded for synthesizing "harder but solvable" theorems, while the prover is rewarded for solving them. This automatically forms an implicit curriculum where the problem difficulty continuously scales with the prover's current capabilities.

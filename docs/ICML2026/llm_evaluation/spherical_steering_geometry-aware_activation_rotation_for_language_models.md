@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ed3ab9785998a6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/spherical_steering_geometry-aware_activation_rotation_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/spherical_steering_geometry-aware_activation_rotation_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spherical Steering: Geometry-Aware Activation Rotation for Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.08169](https://arxiv.org/abs/2602.08169)  
 **Code**: https://github.com/chili-lab/Spherical-Steering (Available)  
 **Area**: Interpretability / Activation Editing / Inference-time Intervention / LLM Alignment  
-**Keywords**: Activation Steering, Hyperspherical Geometry, Slerp Geodesics, vMF Confidence Gating, Norm Preservation
+**Keywords**: Activation Steering, Hyperspherical Geometry, Slerp Geodesics, vMF Confidence Gating, Norm Preservation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/spherical_steering_geometry-aware_activation_rotation_for_language_models/](https://en.papernotes.org/ICML2026/llm_evaluation/spherical_steering_geometry-aware_activation_rotation_for_language_models/)  
 
 ## TL;DR
 This paper proposes Spherical Steering: rotating activation vectors along geodesics on the unit hypersphere of LLM hidden states toward a "truthfulness direction" estimated from contrastive samples. Unlike traditional additive activation steering, this approach maintains activation magnitudes (norms) while significantly improving multiple-choice accuracy on benchmarks such as TruthfulQA, COPA, and StoryCloze (+10% range) without degrading open-ended generation quality.

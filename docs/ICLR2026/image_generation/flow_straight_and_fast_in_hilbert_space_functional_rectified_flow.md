@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fa0d02d2488958b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Straight and Fast in Hilbert Space: Functional Rectified Flow
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fa0d02d2488958b6
 **Code**: Rewritten based on open-source repositories from Franzese et al. (2023) and Kerrigan et al. (2024) (JAX)  
 **Area**: Generative Models / Functional Generative Models / Rectified Flow  
 **Keywords**: Rectified Flow, Hilbert Space, Functional Generative Models, Flow Matching, Superposition Principle, Neural Operators  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/](https://en.papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/)  
 
 ## TL;DR
 This paper rigorously extends rectified flow to infinite-dimensional separable Hilbert spaces, proving that its "marginal-preserving" property remains valid in functional spaces. It unifies functional flow matching and functional probability flow ODEs as nonlinear special cases within this framework while removing unverifiable measure-theoretic assumptions present in existing theories.

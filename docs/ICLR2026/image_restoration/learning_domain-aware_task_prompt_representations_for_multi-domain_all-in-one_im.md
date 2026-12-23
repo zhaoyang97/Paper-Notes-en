@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11b36203d5d93863
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Domain-Aware Task Prompt Representations for Multi-Domain All-in-One Image Restoration
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01725](https://arxiv.org/abs/2603.01725)  
 **Code**: [GitHub](https://github.com/GuangluDong0728/DATPRL-IR)  
 **Area**: Image Restoration  
-**Keywords**: All-in-One Image Restoration, Multi-Domain Restoration, Prompt Learning, Dual Prompt Pool, Cross-Modal Alignment
+**Keywords**: All-in-One Image Restoration, Multi-Domain Restoration, Prompt Learning, Dual Prompt Pool, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/](https://en.papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/)  
 
 ## TL;DR
 This work proposes DATPRL-IR, the first multi-domain all-in-one image restoration method. It learns domain-aware task prompt representations via a dual prompt pool (Task Prompt Pool + Domain Prompt Pool), distills domain priors from MLLMs, and guides restoration through adaptive gating fusion, significantly surpassing SOTA across 9 tasks in natural, medical, and remote sensing domains.

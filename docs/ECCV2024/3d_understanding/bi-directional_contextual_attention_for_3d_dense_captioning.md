@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a35ad3707ded85b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-directional Contextual Attention for 3D Dense Captioning
 
 **Conference**: ECCV2024 (Oral)  
@@ -23,7 +26,8 @@ content_hash: a35ad3707ded85b8
 **Institutions**: Princeton University, LG AI Research, Seoul National University  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Dense Captioning, Transformer, Contextual Attention, Point Cloud, Scene Understanding
+**Keywords**: 3D Dense Captioning, Transformer, Contextual Attention, Point Cloud, Scene Understanding  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/](https://en.papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/)  
 
 ## TL;DR
 

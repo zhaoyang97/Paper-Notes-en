@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ba8c69b7a92b402
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/fast-mia_efficient_and_scalable_membership_inference_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/fast-mia_efficient_and_scalable_membership_inference_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-MIA: Efficient and Scalable Membership Inference for LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.23074](https://arxiv.org/abs/2510.23074)  
 **Code**: https://github.com/Nikkei/fast-mia (Available)  
 **Area**: LLM Security / Privacy / Membership Inference Attacks / Evaluation Tools  
-**Keywords**: Membership Inference, vLLM, Cross-method Caching, WikiMIA, MIMIR
+**Keywords**: Membership Inference, vLLM, Cross-method Caching, WikiMIA, MIMIR  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/fast-mia_efficient_and_scalable_membership_inference_for_llms/](https://en.papernotes.org/ACL2026/llm_safety/fast-mia_efficient_and_scalable_membership_inference_for_llms/)  
 
 ## TL;DR
 Fast-MIA integrates 9 mainstream LLM Membership Inference Attack (MIA) methods into a single vLLM batch inference engine with a cross-method log-prob cache layer. This setup accelerates evaluation by approximately $5\times$ overall (with SaMIA alone achieving $19.5\times$) on LLaMA-30B / WikiMIA while maintaining nearly identical AUC, making large-scale MIA auditing computationally feasible for the first time.

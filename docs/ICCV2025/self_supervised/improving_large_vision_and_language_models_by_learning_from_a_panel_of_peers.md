@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d672d759c0f381b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Large Vision and Language Models by Learning from a Panel of Peers
 
 **Conference**: ICCV2025
 **arXiv**: [2509.01610](https://arxiv.org/abs/2509.01610)  
 **Code**: -  
 **Area**: Self-Supervised Learning
-**Keywords**: Self-improvement, Preference Alignment, Peer Learning, LVLM, Reward Modeling
+**Keywords**: Self-improvement, Preference Alignment, Peer Learning, LVLM, Reward Modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/](https://en.papernotes.org/ICCV2025/self_supervised/improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/)  
 
 ## TL;DR
 

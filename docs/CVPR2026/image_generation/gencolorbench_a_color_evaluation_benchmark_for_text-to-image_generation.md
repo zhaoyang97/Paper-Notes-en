@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 02ed7af2d8f8e0b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 02ed7af2d8f8e0b1
 **Code**: https://moatifbutt.github.io/gencolorbench/ (Project Page)  
 **Area**: Diffusion Models / T2I Image Evaluation  
 **Keywords**: Color Generation Evaluation, T2I Benchmark, ISCC-NBS, Dominant Color, Color Science  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/](https://en.papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/)  
 
 ## TL;DR
 GenColorBench is the first benchmark to systematically evaluate the "color accuracy" of text-to-image (T2I) models. It constructs 44,000 prompts across five color tasks using ISCC-NBS / CSS3-X11 color systems and RGB/hex values. By employing an evaluation pipeline based on "Color Science dominant colors + $\Delta E$" that does not rely on VLMs, the study reveals that current SOTA models are generally weak in precise color control (failing to exceed 50% accuracy in most tasks).

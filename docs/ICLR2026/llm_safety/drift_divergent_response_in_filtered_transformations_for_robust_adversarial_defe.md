@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42b3e80a00db16a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRIFT: Divergent Response in Filtered Transformations for Robust Adversarial Defense
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AYH7uBK1Gg](https://openreview.net/forum?id=AYH7uBK1Gg)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Adversarial Defense, Gradient Consensus, Learnable Filters, Adaptive Attacks, Robust Accuracy
+**Keywords**: Adversarial Defense, Gradient Consensus, Learnable Filters, Adaptive Attacks, Robust Accuracy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/](https://en.papernotes.org/ICLR2026/llm_safety/drift_divergent_response_in_filtered_transformations_for_robust_adversarial_defe/)  
 
 ## TL;DR
 DRIFT prepends a set of lightweight learnable filters to a frozen classifier and employs a "consensus divergence" loss to actively scatter the gradient directions of different filters. This effectively disrupts the "gradient consensus" that adversarial perturbations rely on for transferability. On ImageNet, for both CNNs and ViTs, DRIFT achieves state-of-the-art robust accuracy against strong adaptive attacks such as PGD-EoT, AutoAttack, and BPDA, with almost no increase in inference overhead.

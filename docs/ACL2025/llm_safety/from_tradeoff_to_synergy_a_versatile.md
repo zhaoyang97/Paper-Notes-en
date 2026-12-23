@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 315c720eb4d32af6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/from_tradeoff_to_synergy_a_versatile/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/from_tradeoff_to_synergy_a_versatile/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Trade-off to Synergy: A Versatile Symbiotic Watermarking Framework for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.09924](https://arxiv.org/abs/2505.09924)  
 **Code**: [https://github.com/redwyd/SymMark](https://github.com/redwyd/SymMark)  
 **Area**: AI Safety  
-**Keywords**: LLM watermarking, symbiotic watermark, token entropy, semantic entropy, text traceability
+**Keywords**: LLM watermarking, symbiotic watermark, token entropy, semantic entropy, text traceability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/from_tradeoff_to_synergy_a_versatile/](https://en.papernotes.org/ACL2025/llm_safety/from_tradeoff_to_synergy_a_versatile/)  
 
 ## TL;DR
 

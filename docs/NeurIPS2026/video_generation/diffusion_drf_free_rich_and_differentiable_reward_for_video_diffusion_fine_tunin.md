@@ -13,13 +13,17 @@ tags:
   - "Dense Visual Question Answering"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-DRF: Free, Rich, and Differentiable Reward for Video Diffusion Fine-Tuning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.04153](https://arxiv.org/abs/2601.04153)  
 **Paper**: [https://snap-research.github.io/diffusion-drf/](https://snap-research.github.io/diffusion-drf/)  
 **Area**: Video Generation  
-**Keywords**: Video Diffusion Models, Human Preference Alignment, Differentiable Reward Flow, Vision-Language Models, Dense Visual Question Answering
+**Keywords**: Video Diffusion Models, Human Preference Alignment, Differentiable Reward Flow, Vision-Language Models, Dense Visual Question Answering  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/](https://en.papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/)  
 
 ## TL;DR
 Diffusion-DRF introduces a preference-data-free and reward-model-training-free alignment framework that uses a frozen off-the-shelf VLM to supply multi-dimensional structured queries and dense free-form explanations, optimizing video diffusion models via end-to-end differentiable backpropagation to overcome reward hacking and optimization collapse.

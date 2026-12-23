@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca106a2fb263e7d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/learning_flow_fields_in_attention_for_controllable_person_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/learning_flow_fields_in_attention_for_controllable_person_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Flow Fields in Attention for Controllable Person Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08486](https://arxiv.org/abs/2412.08486)  
 **Code**: TBD (Meta AI)  
 **Area**: Image Generation  
-**Keywords**: virtual try-on, pose transfer, diffusion model, flow field, attention regularization
+**Keywords**: virtual try-on, pose transfer, diffusion model, flow field, attention regularization  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/learning_flow_fields_in_attention_for_controllable_person_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/learning_flow_fields_in_attention_for_controllable_person_image_generation/)  
 
 ## TL;DR
 

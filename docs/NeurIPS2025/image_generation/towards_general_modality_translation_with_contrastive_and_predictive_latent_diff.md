@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ee6d8a5eafa190d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/towards_general_modality_translation_with_contrastive_and_predictive_latent_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/towards_general_modality_translation_with_contrastive_and_predictive_latent_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards General Modality Translation with Contrastive and Predictive Latent Diffusion Bridge
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20819](https://arxiv.org/abs/2510.20819)  
 **Code**: [Project Page](https://sites.google.com/view/lddbm/home)  
 **Area**: Diffusion Models / Cross-Modal Translation
-**Keywords**: Diffusion Bridge Models, Modality Translation, Contrastive Learning, Latent Space, Transformer
+**Keywords**: Diffusion Bridge Models, Modality Translation, Contrastive Learning, Latent Space, Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/towards_general_modality_translation_with_contrastive_and_predictive_latent_diff/](https://en.papernotes.org/NeurIPS2025/image_generation/towards_general_modality_translation_with_contrastive_and_predictive_latent_diff/)  
 
 ## TL;DR
 

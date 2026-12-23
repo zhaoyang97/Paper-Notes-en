@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5bdee0fa588db57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/perspective-aware_teaching_adapting_knowledge_for_heterogeneous_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/perspective-aware_teaching_adapting_knowledge_for_heterogeneous_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perspective-Aware Teaching: Adapting Knowledge for Heterogeneous Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.08885](https://arxiv.org/abs/2501.08885)  
 **Code**: [https://github.com/jimmylin0979/PAT.git](https://github.com/jimmylin0979/PAT.git)  
 **Area**: Model Compression
-**Keywords**: Knowledge Distillation, Heterogeneous Distillation, Perspective Alignment, Adaptive Teacher, Feature Distillation
+**Keywords**: Knowledge Distillation, Heterogeneous Distillation, Perspective Alignment, Adaptive Teacher, Feature Distillation  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/perspective-aware_teaching_adapting_knowledge_for_heterogeneous_distillation/](https://en.papernotes.org/ICCV2025/model_compression/perspective-aware_teaching_adapting_knowledge_for_heterogeneous_distillation/)  
 
 ## TL;DR
 

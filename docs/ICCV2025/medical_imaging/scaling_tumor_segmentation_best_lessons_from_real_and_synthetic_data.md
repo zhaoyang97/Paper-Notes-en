@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96cc853fc914a5d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/scaling_tumor_segmentation_best_lessons_from_real_and_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/scaling_tumor_segmentation_best_lessons_from_real_and_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Tumor Segmentation: Best Lessons from Real and Synthetic Data
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.14831](https://arxiv.org/abs/2510.14831)  
 **Code**: [https://github.com/BodyMaps/AbdomenAtlas2.0](https://github.com/BodyMaps/AbdomenAtlas2.0)  
 **Area**: Medical Imaging / Tumor Segmentation
-**Keywords**: Data scaling laws, tumor segmentation, synthetic data, AbdomenAtlas, CT segmentation
+**Keywords**: Data scaling laws, tumor segmentation, synthetic data, AbdomenAtlas, CT segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/scaling_tumor_segmentation_best_lessons_from_real_and_synthetic_data/](https://en.papernotes.org/ICCV2025/medical_imaging/scaling_tumor_segmentation_best_lessons_from_real_and_synthetic_data/)  
 
 ## TL;DR
 

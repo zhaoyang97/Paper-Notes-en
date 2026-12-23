@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 77572735f1034ad8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaplacianFormer: Rethinking Linear Attention with Laplacian Kernels
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 77572735f1034ad8
 **Code**: The paper states it is open-sourced (LaplacianFormer, see original text for link)  
 **Area**: Efficient Attention / Vision Transformer Backbones  
 **Keywords**: Linear Attention, Laplacian Kernel, Nyström Approximation, Newton–Schulz Iteration, Injective Feature Mapping, CUDA Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/](https://en.papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/)  
 
 ## TL;DR
 LaplacianFormer argues that existing linear attention mechanisms lack a theoretical basis for defaulting to Gaussian kernels, which excessively suppress moderately correlated tokens. By substituting the Gaussian kernel with a slower-decaying, non-vanishing gradient Laplacian kernel (based on the $\ell_1$ distance) and combining it with injective normalization, Nyström low-rank approximation, and Newton–Schulz inversion, the model achieves a superior accuracy-efficiency trade-off on ImageNet with linear complexity.

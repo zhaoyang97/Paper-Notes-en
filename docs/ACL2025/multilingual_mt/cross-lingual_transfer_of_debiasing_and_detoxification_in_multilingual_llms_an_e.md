@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f3caf82a205cc311
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Lingual Transfer of Debiasing and Detoxification in Multilingual LLMs: An Extensive Investigation
 
 **Conference**: ACL2025  
 **arXiv**: [2412.14050](https://arxiv.org/abs/2412.14050)  
 **Code**: [GitHub](https://github.com/Veranep/crosslingualdetoxdebias)  
 **Area**: Multilingual Translation  
-**Keywords**: Cross-lingual Transfer, Debiasing, Detoxification, Multilingual LLMs, DPO, Supervised Fine-Tuning
+**Keywords**: Cross-lingual Transfer, Debiasing, Detoxification, Multilingual LLMs, DPO, Supervised Fine-Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/)  
 
 ## TL;DR
 

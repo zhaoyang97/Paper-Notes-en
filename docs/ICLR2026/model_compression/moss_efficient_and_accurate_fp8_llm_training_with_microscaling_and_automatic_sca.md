@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ed89c16c1179fc04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOSS: Efficient and Accurate FP8 LLM Training with Microscaling and Automatic Scaling
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ed89c16c1179fc04
 **Code**: To be confirmed  
 **Area**: Model Compression / FP8 Low-precision Training  
 **Keywords**: FP8 Training, Microscaling, MXFP8, Automatic Scaling, Quantization, LLM Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/](https://en.papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/)  
 
 ## TL;DR
 MOSS employs "two-level microscaling" to quantize sensitive activations and "automatic scaling" to predict weight scaling factors. This allows FP8 training of 7B models to match BF16 accuracy while increasing throughput to 1.34×.

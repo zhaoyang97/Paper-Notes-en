@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 709f4b67138e170b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asynchronous Event Error-Minimizing Noise for Safeguarding Event Dataset
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.05728](https://arxiv.org/abs/2507.05728)  
 **Code**: [https://github.com/rfww/uevs](https://github.com/rfww/uevs)  
 **Area**: Data Security / Event Cameras
-**Keywords**: Unlearnable Examples, Event Camera, Dataset Protection, Error-Minimizing Noise, Asynchronous Event Stream
+**Keywords**: Unlearnable Examples, Event Camera, Dataset Protection, Error-Minimizing Noise, Asynchronous Event Stream  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/](https://en.papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/)  
 
 ## TL;DR
 

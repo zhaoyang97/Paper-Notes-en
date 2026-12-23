@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0902c7afe8e7c5a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Less, Achieve More: Do We Need Every-Step Optimization for RL Fine-tuning of Diffusion Models?
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0902c7afe8e7c5a3
 **Code**: None  
 **Area**: Diffusion Models / RLHF Alignment  
 **Keywords**: Diffusion RL Fine-tuning, Adaptive Timesteps, Reward Backfilling, Reward Hacking, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/](https://en.papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/)  
 
 ## TL;DR
 Addressing high variance and reward hacking in diffusion RL fine-tuning caused by "uniformly backfilling the final reward to every denoising step," this paper proposes AdaScope. By sensing semantic structural evolution and reward gain trends during denoising, it adaptively performs RL only on middle timesteps where "structure is formed but rewards are still increasing," achieving a 66% performance gain over SOTA while cutting computational costs by 59%.

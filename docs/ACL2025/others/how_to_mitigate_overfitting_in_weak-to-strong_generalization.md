@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 462d919c63cc62a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Mitigate Overfitting in Weak-to-Strong Generalization?
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.04249](https://arxiv.org/abs/2503.04249)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Weak-to-strong generalization, superalignment, overfitting, data filtering, self-consistency
+**Keywords**: Weak-to-strong generalization, superalignment, overfitting, data filtering, self-consistency  
+**Web**: [https://en.papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/](https://en.papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/)  
 
 ## TL;DR
 A two-stage training framework is proposed to address the overfitting issue in weak-to-strong generalization. The first stage enhances the quality of weak supervision signals through uncertainty-based filtering, while the second stage utilizes the fine-tuned strong model to regenerate answers for discarded hard problems to restore problem quality. This approach improves the PGR from 7.19% to 120.50% on GSM8k and MATH.

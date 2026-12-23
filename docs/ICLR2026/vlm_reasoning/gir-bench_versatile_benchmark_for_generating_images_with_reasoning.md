@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b9aaa8bede0653c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/gir-bench_versatile_benchmark_for_generating_images_with_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/gir-bench_versatile_benchmark_for_generating_images_with_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIR-Bench: Versatile Benchmark for Generating Images with Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2b9aaa8bede0653c
 **Code**: [https://github.com/HKUST-LongGroup/GIR-Bench](https://github.com/HKUST-LongGroup/GIR-Bench)  
 **Area**: Multimodal Reasoning / Image Generation Evaluation / Unified Multimodal Models  
 **Keywords**: Reasoning-driven image generation, Unified multimodal models, Understanding-generation consistency, Interpretable evaluation, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/gir-bench_versatile_benchmark_for_generating_images_with_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/gir-bench_versatile_benchmark_for_generating_images_with_reasoning/)  
 
 ## TL;DR
 GIR-Bench systematically quantifies the understanding-generation gap in unified multimodal models—where models "can reason but cannot draw"—using three complementary subsets (UGC, T2I, Edit) and a **task-specific, programmable verification pipeline**, effectively bypassing the biases of MLLM-as-a-Judge.

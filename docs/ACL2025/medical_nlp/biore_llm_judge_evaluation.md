@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4b781a146462e36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/biore_llm_judge_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/biore_llm_judge_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Automatic Evaluation of LLMs in Biomedical Relation Extraction via LLMs-as-the-Judge
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00777](https://arxiv.org/abs/2506.00777)  
 **Code**: [https://github.com/tahmedge/llm_judge_biomedical_re](https://github.com/tahmedge/llm_judge_biomedical_re)  
 **Area**: Biomedical NLP  
-**Keywords**: LLM-as-Judge, biomedical relation extraction, structured output, domain adaptation, evaluation
+**Keywords**: LLM-as-Judge, biomedical relation extraction, structured output, domain adaptation, evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/biore_llm_judge_evaluation/](https://en.papernotes.org/ACL2025/medical_nlp/biore_llm_judge_evaluation/)  
 
 ## TL;DR
 This paper presents the first systematic study of LLM-as-the-Judge in evaluating biomedical relation extraction. The authors find that its accuracy is typically below 50%, and propose structured output formatting (JSON) and domain adaptation techniques to improve evaluation accuracy by approximately 15%.

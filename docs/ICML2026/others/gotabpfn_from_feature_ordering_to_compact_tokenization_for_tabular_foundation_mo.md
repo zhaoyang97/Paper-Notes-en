@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6b3ff6659cfb4245
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOTabPFN: From Feature Ordering to Compact Tokenization for Tabular Foundation Models on High-Dimensional Data
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.05441](https://arxiv.org/abs/2606.05441)  
 **Code**: TBD  
 **Area**: Tabular Foundation Models / High-Dimensional Data / Feature Ordering / Compact Tokenization  
-**Keywords**: TabPFN, HDLSS, Feature Ordering, MinLA, Subunit Compression
+**Keywords**: TabPFN, HDLSS, Feature Ordering, MinLA, Subunit Compression  
+**Web**: [https://en.papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/](https://en.papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/)  
 
 ## TL;DR
 Addressing High-Dimension Low-Sample-Size (HDLSS) tabular tasks where features far outnumber samples, this paper keeps the TabPFN backbone frozen and introduces Graph-Guided Feature Ordering (GO-LR) to arrange related features adjacently, followed by Neuro-inspired Subunit Compression (NSC) to pool adjacent segments into a few meta-features. This allows thousands of features to fit into TabPFN's feature budget, achieving the top average rank across 8 genomic/image HDLSS datasets.

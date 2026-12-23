@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e8fd43135dabee09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/fb-clip_fine-grained_zero-shot_anomaly_detection_with_foreground-background_dise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/fb-clip_fine-grained_zero-shot_anomaly_detection_with_foreground-background_dise/) for clean math rendering, diagrams, and cross-venue search.
+
 # FB-CLIP: Fine-Grained Zero-Shot Anomaly Detection with Foreground-Background Disentanglement
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e8fd43135dabee09
 **Code**: https://github.com/Xi-Mu-Yu/FB-CLIP  
 **Area**: Zero-Shot Anomaly Detection / Multimodal VLM  
 **Keywords**: Zero-Shot Anomaly Detection, CLIP, Foreground-Background Disentanglement, Text Feature Fusion, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/fb-clip_fine-grained_zero-shot_anomaly_detection_with_foreground-background_dise/](https://en.papernotes.org/CVPR2026/object_detection/fb-clip_fine-grained_zero-shot_anomaly_detection_with_foreground-background_dise/)  
 
 ## TL;DR
 FB-CLIP addresses the "foreground-background feature entanglement" problem in CLIP-based fine-grained zero-shot anomaly detection by treating text and vision paths simultaneously: the text side fuses EOT, global pooling, and attention tokens for richer semantic prompts, while the vision side softly separates foreground from background via identity, semantic, and spatial perspectives, applying background subtraction to suppress residual interference. Combined with semantic consistency regularization, it achieves SOTA AUPRO across 16 industrial and medical datasets.

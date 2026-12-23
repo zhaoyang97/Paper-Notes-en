@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e305fa2f90be51f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/sceneassistant_a_visual_feedback_agent_for_open-vocabulary_3d_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/sceneassistant_a_visual_feedback_agent_for_open-vocabulary_3d_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneAssistant: A Visual Feedback Agent for Open-Vocabulary 3D Scene Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12238](https://arxiv.org/abs/2603.12238)  
 **Code**: [https://github.com/ROUJINN/SceneAssistant](https://github.com/ROUJINN/SceneAssistant)  
 **Area**: LLM Agent  
-**Keywords**: 3D Scene Generation, VLM Agent, Visual Feedback, Action API, Open-Vocabulary
+**Keywords**: 3D Scene Generation, VLM Agent, Visual Feedback, Action API, Open-Vocabulary  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/sceneassistant_a_visual_feedback_agent_for_open-vocabulary_3d_scene_generation/](https://en.papernotes.org/CVPR2025/llm_agent/sceneassistant_a_visual_feedback_agent_for_open-vocabulary_3d_scene_generation/)  
 
 ## TL;DR
 Proposes SceneAssistant, a closed-loop agentic framework based on visual feedback. By designing a fully functioning suite of Action APIs (13 atomic operations spanning object search, deletion, 6DoF spatial operations, and camera control) for VLMs, this approach enables iterative, open-vocabulary 3D scene generation using the ReAct paradigm. It significantly outperforms Holodeck and SceneWeaver in both indoor (preference rate of 61.25%) and open-domain (preference rate of 65.00%) scenarios.

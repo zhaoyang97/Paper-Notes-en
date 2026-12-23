@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a83f89246f04da1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Audio Language Modeling with Continuous-Valued Tokens and Masked Next-Token Prediction
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.09834](https://arxiv.org/abs/2507.09834)  
 **Code**: Yes (Project Page)  
 **Area**: Image Generation (Audio Generation)  
-**Keywords**: Audio Generation, Continuous-Valued Tokens, Language Modeling, Token-wise Diffusion, Masked Next-Token Prediction
+**Keywords**: Audio Generation, Continuous-Valued Tokens, Language Modeling, Token-wise Diffusion, Masked Next-Token Prediction  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/](https://en.papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/)  
 
 ## TL;DR
 This paper studies causal language models for audio generation without using discrete tokens, leveraging token-wise diffusion to model the distribution of continuous-valued next-tokens, and proposes a masked next-token prediction task. With 193M parameters, it achieves performance comparable to SOTA diffusion models on AudioCaps.

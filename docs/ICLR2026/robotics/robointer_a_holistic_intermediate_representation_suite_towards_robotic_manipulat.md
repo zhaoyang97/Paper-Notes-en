@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0212cd3c7fa0c8d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/robointer_a_holistic_intermediate_representation_suite_towards_robotic_manipulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/robointer_a_holistic_intermediate_representation_suite_towards_robotic_manipulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboInter: A Holistic Intermediate Representation Suite Towards Robotic Manipulation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.09973](https://arxiv.org/abs/2602.09973)  
 **Code**: [GitHub](https://github.com/RoboInter)  
 **Area**: Robotic Learning / Datasets  
-**Keywords**: Intermediate Representation, VLA, Manipulation Dataset, Embodied VQA, plan-then-execute
+**Keywords**: Intermediate Representation, VLA, Manipulation Dataset, Embodied VQA, plan-then-execute  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/robointer_a_holistic_intermediate_representation_suite_towards_robotic_manipulat/](https://en.papernotes.org/ICLR2026/robotics/robointer_a_holistic_intermediate_representation_suite_towards_robotic_manipulat/)  
 
 ## TL;DR
 

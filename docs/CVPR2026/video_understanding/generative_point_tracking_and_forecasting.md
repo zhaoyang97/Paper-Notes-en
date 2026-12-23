@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60f573338f6d5591
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Point Tracking and Forecasting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Generative_Point_Tracking_and_Forecasting_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Point Tracking, Trajectory Forecasting, Flow Matching, Diffusion Transformer, Unified Modeling
+**Keywords**: Point Tracking, Trajectory Forecasting, Flow Matching, Diffusion Transformer, Unified Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/](https://en.papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/)  
 
 ## TL;DR
 Unifies "point tracking" (predicting where points are now) and "trajectory forecasting" (predicting where points go in the future) into a single task of **video-conditioned point generation**. By training a causal Flow Matching Diffusion Transformer conditioned on video features, the model tracks when visual conditions are present, and naturally transitions to forecasting when visual conditions are removed. It outperforms all previous methods on point forecasting benchmarks, while achieving tracking accuracy close to highly-tuned regression-based SOTA methods.

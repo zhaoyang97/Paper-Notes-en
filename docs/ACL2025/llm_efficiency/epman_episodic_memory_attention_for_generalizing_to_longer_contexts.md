@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a1bb7ce6cbf8ca02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/epman_episodic_memory_attention_for_generalizing_to_longer_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/epman_episodic_memory_attention_for_generalizing_to_longer_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # EpMAN: Episodic Memory AttentioN for Generalizing to Longer Contexts
 
 **Conference**: ACL 2025  
 **Code**: -  
 **Area**: Others  
 **Keywords**: long context, episodic memory, attention, context length extension, retrieval-augmented generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/epman_episodic_memory_attention_for_generalizing_to_longer_contexts/](https://en.papernotes.org/ACL2025/llm_efficiency/epman_episodic_memory_attention_for_generalizing_to_longer_contexts/)  
 
 ## TL;DR
 

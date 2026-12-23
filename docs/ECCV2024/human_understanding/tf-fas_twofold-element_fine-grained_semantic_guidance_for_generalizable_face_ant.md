@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ffc614a91b8076b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/) for clean math rendering, diagrams, and cross-venue search.
+
 # TF-FAS: Twofold-Element Fine-Grained Semantic Guidance for Generalizable Face Anti-Spoofing
 
 **Conference**: ECCV 2024  
 **Paper Link**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1098_ECCV_2024_paper.php)
 **Code**: [GitHub](https://github.com/xudongww/TF-FAS) (Code to be released)  
 **Area**: Face Understanding / Face Security / Face Anti-Spoofing  
-**Keywords**: Face Anti-Spoofing, Vision-Language Models, Fine-Grained Semantic Guidance, Generalization, CLIP
+**Keywords**: Face Anti-Spoofing, Vision-Language Models, Fine-Grained Semantic Guidance, Generalization, CLIP  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/](https://en.papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/)  
 
 ## TL;DR
 

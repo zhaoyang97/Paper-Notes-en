@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ab81b4c1baf2d048
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/grokformer_graph_fourier_kolmogorov-arnold_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/grokformer_graph_fourier_kolmogorov-arnold_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # GrokFormer: Graph Fourier Kolmogorov-Arnold Transformers
 
 **Conference**: ICML2025  
 **arXiv**: [2411.17296](https://arxiv.org/abs/2411.17296)  
 **Code**: [https://github.com/GGA23/GrokFormer](https://github.com/GGA23/GrokFormer)  
 **Area**: Graph Transformer / Spectral Graph Neural Networks  
-**Keywords**: Graph Transformer, Kolmogorov-Arnold Network, Fourier Series, Spectral Graph Filters, Node Classification, Graph Classification
+**Keywords**: Graph Transformer, Kolmogorov-Arnold Network, Fourier Series, Spectral Graph Filters, Node Classification, Graph Classification  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/grokformer_graph_fourier_kolmogorov-arnold_transformers/](https://en.papernotes.org/ICML2025/graph_learning/grokformer_graph_fourier_kolmogorov-arnold_transformers/)  
 
 ## TL;DR
 

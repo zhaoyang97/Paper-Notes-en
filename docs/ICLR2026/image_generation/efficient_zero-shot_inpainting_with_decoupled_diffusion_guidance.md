@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c44897ecee4cabf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Zero-shot Inpainting with Decoupled Diffusion Guidance
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4c44897ecee4cabf
 **Code**: https://github.com/YazidJanati/ding (Available)  
 **Area**: image generation / diffusion inpainting  
 **Keywords**: zero-shot inpainting, diffusion models, posterior sampling, decoupled guidance, low-NFE inference  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/](https://en.papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/)  
 
 ## TL;DR
 This paper proposes DING (Decoupled INpainting Guidance), which decouples denoiser inputs from state variables in likelihood guidance to construct precisely samplable Gaussian posterior transitions, achieving faster, memory-efficient, and higher-quality zero-shot image inpainting without any task-specific fine-tuning.

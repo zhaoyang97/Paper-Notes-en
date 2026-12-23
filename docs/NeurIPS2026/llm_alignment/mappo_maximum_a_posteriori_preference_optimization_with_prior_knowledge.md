@@ -13,12 +13,16 @@ tags:
   - "Direct Preference Optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaPPO: Maximum a Posteriori Preference Optimization with Prior Knowledge
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2507.21183](https://arxiv.org/abs/2507.21183)  
 **Area**: LLM Alignment  
 **Keywords**: Preference Optimization, Maximum a Posteriori, Prior Reward, Squeezing Effect, Direct Preference Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/](https://en.papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/)  
 
 ## TL;DR
 MaPPO extends Maximum Likelihood Estimation in Direct Preference Optimization to a principled Maximum a Posteriori (MAP) framework by incorporating prior reward differentials, curbing the probability squeezing effect and negative over-penalization with zero extra hyperparameters.

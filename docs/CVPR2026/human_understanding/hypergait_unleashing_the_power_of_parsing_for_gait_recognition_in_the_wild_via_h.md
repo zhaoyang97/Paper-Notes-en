@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ced5955414277857
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperGait: Unleashing the Power of Parsing for Gait Recognition in the Wild via Hypergraph
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_HyperGait_Unleashing_the_Power_of_Parsing_for_Gait_Recognition_in_CVPR_2026_paper.html)  
 **Code**: None (Not publicly available)  
 **Area**: Human Understanding / Gait Recognition  
-**Keywords**: Gait Recognition, Human Parsing, Hypergraph Convolution, High-order Correlation, Unimodal
+**Keywords**: Gait Recognition, Human Parsing, Hypergraph Convolution, High-order Correlation, Unimodal  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/](https://en.papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/)  
 
 ## TL;DR
 HyperGait utilizes **hypergraph convolution** to extract "high-order nonlinear correlations" among body parts and across temporal frame segments within gait parsing sequences (GPS). Using only the single parsing modality as input, it achieves a 80.5% Rank-1 accuracy on the real-world Gait3D dataset, surpassing the previous parsing-based SOTA (MultiGaitP) by 4.1 percentage points.

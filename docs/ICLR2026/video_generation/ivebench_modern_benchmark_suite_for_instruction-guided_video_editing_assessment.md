@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 83e523fa3625ffa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # IVEBench: Modern Benchmark Suite for Instruction-Guided Video Editing Assessment
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 83e523fa3625ffa4
 **Code**: To be released  
 **Area**: Video Generation / Instruction-Guided Video Editing Evaluation  
 **Keywords**: Instruction-guided video editing, Video editing evaluation, MLLM evaluation, Video fidelity, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/](https://en.papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/)  
 
 ## TL;DR
 IVEBench constructs a modern evaluation suite specifically for instruction-guided video editing (IVE), utilizing 600 high-quality source videos, 35 subcategories across 8 major editing instruction types, and a three-dimensional metric system (Video Quality, Instruction Compliance, and Video Fidelity) to systematically expose the weaknesses of existing models in complex instruction following and high-fidelity editing.

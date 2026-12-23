@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d9a49073e4cd8c85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # S3OD: Towards Generalizable Salient Object Detection with Synthetic Data
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: d9a49073e4cd8c85
 **Paper**: [Project Page](https://s3odproject.github.io)  
 **Code**: https://s3odproject.github.io (Project Page)  
 **Area**: Salient Object Detection / Synthetic Data / Diffusion Models / Semantic Segmentation  
-**Keywords**: Salient Object Detection, Multimodal Diffusion Labeling, Iterative Data Generation, Multi-mask Ambiguity Modeling, Cross-dataset Generalization
+**Keywords**: Salient Object Detection, Multimodal Diffusion Labeling, Iterative Data Generation, Multi-mask Ambiguity Modeling, Cross-dataset Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/](https://en.papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/)  
 
 ## TL;DR
 To address the issues of expensive labeling, data scarcity, and fragmented sub-tasks (DIS / HR-SOD) in Salient Object Detection (SOD), this paper proposes a multimodal diffusion pipeline to simultaneously generate images and pixel-level masks. By incorporating iterative generation with hard-example feedback, the authors create S3OD, a high-resolution synthetic dataset of 139,000 images. Coupled with an ambiguity-aware multi-mask decoder, models trained solely on synthetic data reduce cross-dataset errors by 20–50% and achieve SOTA results on DIS and HR-SOD after fine-tuning.

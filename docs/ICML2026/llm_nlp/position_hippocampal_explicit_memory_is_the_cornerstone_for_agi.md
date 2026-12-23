@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bb30a8e84fa7360
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Hippocampal Explicit Memory Is the Cornerstone for AGI
 
 **Conference**: ICML2026  
 **arXiv**: [2606.11245](https://arxiv.org/abs/2606.11245)  
 **Code**: None (Position paper, no code)  
 **Area**: LLM / NLP (NeuroAI · AGI · Cognitive Science)  
-**Keywords**: Explicit Memory, Implicit Memory, Hippocampus, AGI, Neuroscience
+**Keywords**: Explicit Memory, Implicit Memory, Hippocampus, AGI, Neuroscience  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/](https://en.papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/)  
 
 ## TL;DR
 This position paper leverages neuroscientific evidence to argue that the underlying learning mechanism of LLMs corresponds to "implicit memory" in the human brain (habitual/procedural learning in the basal ganglia). However, higher-order cognition essential for AGI—such as long-range planning, metacognition, and symbolic reasoning—depends on hippocampal "explicit memory" and cannot emerge from purely statistical implicit learning. Consequently, **supplementing LLMs with an explicit memory system is the cornerstone of the transition to AGI**. The authors further propose eight computational requirements for an artificial explicit memory system.

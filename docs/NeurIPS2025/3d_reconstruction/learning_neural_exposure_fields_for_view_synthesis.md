@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34d300feb7c80709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/learning_neural_exposure_fields_for_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/learning_neural_exposure_fields_for_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Neural Exposure Fields for View Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08279](https://arxiv.org/abs/2510.08279)  
 **Code**: [https://m-niemeyer.github.io/nexf](https://m-niemeyer.github.io/nexf)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural Radiance Fields, View Synthesis, Exposure Compensation, 3D Consistency, High Dynamic Range
+**Keywords**: Neural Radiance Fields, View Synthesis, Exposure Compensation, 3D Consistency, High Dynamic Range  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/learning_neural_exposure_fields_for_view_synthesis/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/learning_neural_exposure_fields_for_view_synthesis/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 6ac8eb037988432a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/) for clean math rendering, diagrams, and cross-venue search.
+
 # Birch SGD: A Tree Graph Framework for Local and Asynchronous SGD Methods
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 6ac8eb037988432a
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Distributed optimization, Asynchronous SGD, Local SGD, Federated Learning, Convergence analysis, Computation tree, Time complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/](https://en.papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/)  
 
 ## TL;DR
 The paper represents every distributed/asynchronous SGD method as a weighted directed "computation tree" and reduces convergence analysis to "measuring distances on the tree" via a geometric master theorem. This framework provides a unified explanation for existing methods and facilitates the batch design of 8 new methods (at least 6 of which achieve optimal computational time complexity).

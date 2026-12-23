@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b7ce154bda0b148
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoLM: In Search of Lost Language Model Training Dynamics
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2506.16029](https://arxiv.org/abs/2506.16029)  
 **Code**: Yes (models, data, training, and evaluation pipelines are fully open-sourced)  
 **Area**: Reinforcement Learning  
-**Keywords**: training dynamics, scaling law, continued pre-training, reinforcement-learning, SFT
+**Keywords**: training dynamics, scaling law, continued pre-training, reinforcement-learning, SFT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/)  
 
 ## TL;DR
 

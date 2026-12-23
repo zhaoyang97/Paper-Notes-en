@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffe4eabab42f989b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy-informed Decoding: Adaptive Information-Driven Branching
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09745](https://arxiv.org/abs/2605.09745)  
 **Code**: None  
 **Area**: LLM Decoding / Adaptive Inference / Information Theory  
-**Keywords**: Entropy-adaptive, branching factor, beam search, inference compute allocation, regret bound
+**Keywords**: Entropy-adaptive, branching factor, beam search, inference compute allocation, regret bound  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/](https://en.papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/)  
 
 ## TL;DR
 EDEN (Entropy-informed DEcodiNg) sets the step-wise beam width $B_t$ to be monotonically proportional to the normalized entropy $\bar H_t$—branching more at high-entropy forks and behaving almost greedily during low-entropy steps. This approximates wider beam search with fewer total expansions. The authors theoretically prove that entropy-monotonic branching factors are strictly superior to any fixed beam width in terms of expected cumulative regret, providing an explicit regret rate of $\mathbb{E}[R_T] \leq G P_\max \sum_t \exp(-c m_t \Delta_\min^2)$.

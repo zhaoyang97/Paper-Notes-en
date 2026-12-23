@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 57e1e24a3af06173
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # INO-SGD: Addressing Utility Imbalance under Individualized Differential Privacy
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 57e1e24a3af06173
 **Code**: [https://github.com/snoidetx/ino-sgd](https://github.com/snoidetx/ino-sgd)  
 **Area**: Safety  
 **Keywords**: Individualized DP, DP-SGD, Utility Imbalance, Gradient Reweighting, Order Statistics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/](https://en.papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/)  
 
 ## TL;DR
 This paper identifies that "Individualized Differential Privacy" (IDP) creates utility imbalances even when the training set itself is balanced—data with stricter privacy requirements becomes severely underrepresented. The authors propose INO-SGD: sorting gradients by loss within each batch and applying "continuous" down-weighting to unimportant gradients. This compensates the utility of more private groups while strictly satisfying the IDP budget of every data owner.

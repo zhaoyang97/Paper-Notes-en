@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3322d5388b2cda8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/spectral_super-resolution_via_adversarial_unfolding_and_data-driven_spectrum_reg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/spectral_super-resolution_via_adversarial_unfolding_and_data-driven_spectrum_reg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Super-Resolution via Adversarial Unfolding and Data-Driven Spectrum Regularization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00920](https://arxiv.org/abs/2603.00920)  
 **Code**: [IHCLab/UALNet](https://github.com/IHCLab/UALNet)  
 **Area**: Image Restoration  
-**Keywords**: Spectral Super-Resolution, Deep Unfolding, Adversarial Learning, Hyperspectral Reconstruction, Remote Sensing, Sentinel-2, AVIRIS
+**Keywords**: Spectral Super-Resolution, Deep Unfolding, Adversarial Learning, Hyperspectral Reconstruction, Remote Sensing, Sentinel-2, AVIRIS  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/spectral_super-resolution_via_adversarial_unfolding_and_data-driven_spectrum_reg/](https://en.papernotes.org/CVPR2026/image_restoration/spectral_super-resolution_via_adversarial_unfolding_and_data-driven_spectrum_reg/)  
 
 ## TL;DR
 

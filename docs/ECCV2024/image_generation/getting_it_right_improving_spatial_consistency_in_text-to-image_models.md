@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 420de31df3e611f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Getting it Right: Improving Spatial Consistency in Text-to-Image Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.01197](https://arxiv.org/abs/2404.01197)  
 **Code**: [Yes](https://spright-t2i.github.io/)  
 **Area**: Image Generation / Text-to-Image  
-**Keywords**: Text-to-Image, Spatial Consistency, Dataset Construction, Synthetic Captioning, Efficient Fine-Tuning
+**Keywords**: Text-to-Image, Spatial Consistency, Dataset Construction, Synthetic Captioning, Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/](https://en.papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/)  
 
 ## TL;DR
 

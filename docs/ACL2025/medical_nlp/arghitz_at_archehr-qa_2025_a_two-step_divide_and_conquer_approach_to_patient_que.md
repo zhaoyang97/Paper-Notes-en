@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b40df090519ebb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArgHiTZ at ArchEHR-QA 2025: A Two-Step Divide and Conquer Approach to Patient Question Answering for Top Factuality
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12886](https://arxiv.org/abs/2506.12886)  
 **Code**: [https://github.com/hitz-zentroa/ArchEHR-ArgHiTZ](https://github.com/hitz-zentroa/ArchEHR-ArgHiTZ)  
 **Area**: Medical NLP  
-**Keywords**: Patient Question Answering, Electronic Health Records, Shared Task, Two-Step Method, Factuality
+**Keywords**: Patient Question Answering, Electronic Health Records, Shared Task, Two-Step Method, Factuality  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/](https://en.papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/)  
 
 ## TL;DR
 A two-step "divide and conquer" approach was proposed for the ArchEHR-QA 2025 shared task: first, key sentences are extracted from electronic health records using a re-ranking model, and then a small medical LLM generates the response. This approach achieved first place in factuality and 8th/30 in overall score without using any external knowledge.

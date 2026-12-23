@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 564af2eb74774222
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/cymbadiff_structured_spatial_diffusion_for_sketch-based_3d_semantic_urban_scene_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/cymbadiff_structured_spatial_diffusion_for_sketch-based_3d_semantic_urban_scene_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CymbaDiff: Structured Spatial Diffusion for Sketch-based 3D Semantic Urban Scene Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13245](https://arxiv.org/abs/2510.13245)  
 **Code**: [https://github.com/Lillian-research-hub/CymbaDiff](https://github.com/Lillian-research-hub/CymbaDiff)  
 **Area**: Autonomous Driving
-**Keywords**: 3D semantic scene generation, sketch-guided, diffusion model, state space model, cylindrical coordinate Mamba
+**Keywords**: 3D semantic scene generation, sketch-guided, diffusion model, state space model, cylindrical coordinate Mamba  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/cymbadiff_structured_spatial_diffusion_for_sketch-based_3d_semantic_urban_scene_/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/cymbadiff_structured_spatial_diffusion_for_sketch-based_3d_semantic_urban_scene_/)  
 
 ## TL;DR
 This work introduces the first sketch-to-3D outdoor semantic scene generation task along with a benchmark dataset, SketchSem3D, and proposes CymbaDiff (Cylinder Mamba Diffusion), a denoising network that achieves structured spatial modeling via dual-path Mamba blocks combining cylindrical and Cartesian scanning. CymbaDiff reduces FID by 75% over 3D Latent Diffusion and 71% over 3D DiT.

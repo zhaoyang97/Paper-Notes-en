@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8d19139230533b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ctrl&Shift: High-Quality Geometry-Aware Object Manipulation in Visual Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11440](https://arxiv.org/abs/2602.11440)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: Object Manipulation, Diffusion Models, Geometric Consistency, Camera Pose Control, Image Editing
+**Keywords**: Object Manipulation, Diffusion Models, Geometric Consistency, Camera Pose Control, Image Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/](https://en.papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/)  
 
 ## TL;DR
 Ctrl&Shift is an end-to-end diffusion framework that achieves geometrically consistent, fine-grained object manipulation without explicit 3D reconstruction by decomposing the task into object removal and reference-guided inpainting, while injecting relative camera pose control.

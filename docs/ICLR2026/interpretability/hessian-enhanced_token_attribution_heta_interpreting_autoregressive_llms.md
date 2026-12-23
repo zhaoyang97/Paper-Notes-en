@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2271cca4ff52b0e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/hessian-enhanced_token_attribution_heta_interpreting_autoregressive_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/hessian-enhanced_token_attribution_heta_interpreting_autoregressive_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hessian-Enhanced Token Attribution (HETA): Interpreting Autoregressive LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2271cca4ff52b0e1
 **Code**: [https://github.com/VishalPramanik/HETA](https://github.com/VishalPramanik/HETA)  
 **Area**: Interpretability / Token Attribution  
 **Keywords**: token attribution, decoder-only LLM, Hessian, second-order sensitivity, KL divergence, faithfulness  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/hessian-enhanced_token_attribution_heta_interpreting_autoregressive_llms/](https://en.papernotes.org/ICLR2026/interpretability/hessian-enhanced_token_attribution_heta_interpreting_autoregressive_llms/)  
 
 ## TL;DR
 HETA integrates "causal semantic flow gating + Hessian second-order curvature sensitivity + KL information loss" into a unified token attribution score. Specially designed for decoder-only autoregressive LLMs, it significantly outperforms existing methods in faithfulness and robustness to decoding hyperparameters and syntactic paraphrasing.

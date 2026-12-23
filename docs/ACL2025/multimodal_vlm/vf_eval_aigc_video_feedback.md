@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0eb8f1f8871bcf6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # VF-Eval: Evaluating Multimodal LLMs for Generating Feedback on AIGC Videos
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23693](https://arxiv.org/abs/2505.23693)  
 **Code**: [https://github.com/SighingSnow/VF-Eval](https://github.com/SighingSnow/VF-Eval)  
 **Area**: Multimodal VLM  
-**Keywords**: AIGC video evaluation, video generation feedback, error detection, reasoning evaluation, benchmark
+**Keywords**: AIGC video evaluation, video generation feedback, error detection, reasoning evaluation, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/](https://en.papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/)  
 
 ## TL;DR
 This paper proposes the VF-Eval benchmark to systematically evaluate the capability of 13 MLLMs in providing feedback on AIGC videos across four tasks: consistency verification, error perception, error type detection, and reasoning evaluation. The evaluation reveals that even GPT-4.1 struggles to perform consistently across all tasks, highlighting the challenges of AIGC video understanding.

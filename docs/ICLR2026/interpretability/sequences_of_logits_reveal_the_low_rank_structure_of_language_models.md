@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f0c3d83c84d08ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequences of Logits Reveal the Low Rank Structure of Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gdZ6J5hZzF](https://openreview.net/forum?id=gdZ6J5hZzF)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Theory of Language Models  
-**Keywords**: Low-rank structure, extended logit matrix, linear representation, ISAN, model interpretability
+**Keywords**: Low-rank structure, extended logit matrix, linear representation, ISAN, model interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/](https://en.papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/)  
 
 ## TL;DR
 This paper proposes the "extended logit matrix" as a model-agnostic object of study. It empirically finds that the logit matrices of modern autoregressive LLMs remain approximately low-rank on long sequence scales (with a singular value power law exponent $\alpha$ slightly greater than $1/2$). Based on this, the authors design the LINGEN program, which generates target continuations using linear combinations of irrelevant or nonsense histories. Finally, a provable learning theory equivalent to this low-rankness is provided via "time-varying ISAN."

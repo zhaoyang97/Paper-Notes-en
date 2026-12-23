@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aca517c85a0e51a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReGATE: Learning Faster and Better with Fewer Tokens in MLLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2507.21420](https://arxiv.org/abs/2507.21420)  
 **Code**: https://people-robots.github.io/regate (Project Page)  
 **Area**: Multimodal VLM / Training Acceleration / Token Pruning  
-**Keywords**: Multimodal Large Language Models, Training Acceleration, Token Elision, Teacher-Student, Sparse Computation
+**Keywords**: Multimodal Large Language Models, Training Acceleration, Token Elision, Teacher-Student, Sparse Computation  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/](https://en.papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/)  
 
 ## TL;DR
 ReGATE utilizes a frozen text-only teacher to estimate which output tokens require visual information, combined with the student's historical learning difficulty to dynamically select training tokens. This allows MLLMs to train faster with fewer tokens without changing architecture or adding parameters, achieving or exceeding standard fine-tuning performance on multiple image and video benchmarks.

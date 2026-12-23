@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98ffde5312fb5999
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # BOLT: Decision‑Aligned Distillation and Budget-Aware Routing for Constrained Multimodal QA on Robots
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vsy3nAnaX6](https://openreview.net/forum?id=Vsy3nAnaX6)
 **Code**: https://github.com/A-leyenda/BOLT  
 **Area**: VLM Efficiency / Knowledge Distillation / Adaptive Inference / Robotic Multimodal QA  
-**Keywords**: Decision-aligned Distillation, Budget-aware Routing, Constrained Decoding, Compact VLM, Calibration
+**Keywords**: Decision-aligned Distillation, Budget-aware Routing, Constrained Decoding, Compact VLM, Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/](https://en.papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/)  
 
 ## TL;DR
 BOLT decomposes "constrained multiple-choice QA on robots" into **option-level decision distillation** during training (aligning a 2B student directly with a 13B teacher's preferences over option sets) and **budget-aware routing** during inference (triggering expensive signals like high-resolution re-evaluation, retrieval, or question decomposition only when cheap signals predict positive gains). Using a 2B student, it achieves 50.50% accuracy on Robo2VLM-1, surpassing the 36.74% of the 13B teacher while reducing VRAM from 26.9GB to 3.8GB and energy consumption by 82.5%.

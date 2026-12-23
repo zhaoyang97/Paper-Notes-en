@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a8ee44956d0df90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Mitigating Memorization in Diffusion Models for Tabular Data
 
 **Conference**: ICML2025  
 **arXiv**: [2412.11044](https://arxiv.org/abs/2412.11044)  
 **Code**: [GitHub - TabCutMix](https://github.com/fangzy96/TabCutMix)  
 **Area**: LLM (Other)  
-**Keywords**: Tabular data generation, Diffusion models, Memorization, Data augmentation, Privacy protection
+**Keywords**: Tabular data generation, Diffusion models, Memorization, Data augmentation, Privacy protection  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/](https://en.papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/)  
 
 ## TL;DR
 This work presents the first systematic study of the memorization phenomenon in tabular diffusion models, finding that memorization intensifies as training epochs increase and is strongly correlated with dataset size. It proposes TabCutMix/TabCutMixPlus to mitigate memorization via feature-segment swapping while maintaining generation quality.

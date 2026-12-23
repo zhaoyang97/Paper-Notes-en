@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e03011c3e0ba29b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/from_lists_to_emojis_how_format_bias_affects_model_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/from_lists_to_emojis_how_format_bias_affects_model_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Lists to Emojis: How Format Bias Affects Model Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.11704](https://arxiv.org/abs/2409.11704)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: RLHF, format bias, reward model, preference learning, alignment
+**Keywords**: RLHF, format bias, reward model, preference learning, alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/from_lists_to_emojis_how_format_bias_affects_model_alignment/](https://en.papernotes.org/ACL2025/llm_alignment/from_lists_to_emojis_how_format_bias_affects_model_alignment/)  
 
 ## TL;DR
 

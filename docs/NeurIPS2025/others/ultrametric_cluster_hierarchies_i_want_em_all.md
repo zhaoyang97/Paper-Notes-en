@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 989c17d4ab30c8b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/ultrametric_cluster_hierarchies_i_want_em_all/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/ultrametric_cluster_hierarchies_i_want_em_all/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ultrametric Cluster Hierarchies: I Want 'em All!
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.14018](https://arxiv.org/abs/2502.14018)  
 **Code**: None  
 **Area**: Clustering / Machine Learning Theory
-**Keywords**: hierarchical clustering, ultrametric, k-means, optimal partition, dendrogram
+**Keywords**: hierarchical clustering, ultrametric, k-means, optimal partition, dendrogram  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/ultrametric_cluster_hierarchies_i_want_em_all/](https://en.papernotes.org/NeurIPS2025/others/ultrametric_cluster_hierarchies_i_want_em_all/)  
 
 ## TL;DR
 

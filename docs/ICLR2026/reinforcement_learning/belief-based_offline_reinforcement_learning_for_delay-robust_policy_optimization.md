@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 239430db47338f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Belief-Based Offline Reinforcement Learning for Delay-Robust Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 239430db47338f99
 **Code**: https://github.com/SimonZhan-code/DT-CORL  
 **Area**: Reinforcement Learning  
 **Keywords**: Offline Reinforcement Learning, Delay-Robust Control, belief state, Transformer, D4RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/)  
 
 ## TL;DR
 DT-CORL utilizes a Transformer belief model to predict the current latent state from delayed observations and historical actions. By embedding this belief representation directly into conservative offline policy iteration, the policy trained on delay-free offline data maintains stable control performance during deployment under both deterministic and stochastic delays.

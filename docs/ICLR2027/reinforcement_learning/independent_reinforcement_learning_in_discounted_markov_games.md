@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 260d3e218a4a7778
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Independent Reinforcement Learning in Discounted Markov Games
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.00504](https://arxiv.org/abs/2609.00504)  
 **OpenReview**: [https://openreview.net/forum?id=vgtizm0RIC](https://openreview.net/forum?id=vgtizm0RIC)  
 **Area**: Reinforcement Learning  
-**Keywords**: Independent Reinforcement Learning, Discounted Markov Games, Coarse Correlated Equilibrium, Optimistic Online Mirror Descent, Computational Lower Bound
+**Keywords**: Independent Reinforcement Learning, Discounted Markov Games, Coarse Correlated Equilibrium, Optimistic Online Mirror Descent, Computational Lower Bound  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/](https://en.papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/)  
 
 ## TL;DR
 For radically uncoupled learning in discounted general-sum Markov games, this paper proves under ETH for PPAD that no polynomial-time algorithm can compute inverse-polynomially accurate sparse coarse correlated equilibria (CCE), and complements this lower bound with Layered Optimistic Online Mirror Descent (Layered OOMD), the first structure-free independent algorithm achieving quasi-polynomial time and sample complexity under both full and trajectory-level partial feedback.

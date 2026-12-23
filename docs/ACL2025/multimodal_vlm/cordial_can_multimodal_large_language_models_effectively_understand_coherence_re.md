@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62c3472ee98ce279
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORDIAL: Can Multimodal Large Language Models Effectively Understand Coherence Relations?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11300](https://arxiv.org/abs/2502.11300)  
 **Code**: [aashish2000/CORDIAL](https://aashish2000.github.io/CORDIAL/)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Discourse Analysis, Coherence Relations, Image-Text Relations, Pragmatic Inference, MLLM Evaluation
+**Keywords**: Multimodal Discourse Analysis, Coherence Relations, Image-Text Relations, Pragmatic Inference, MLLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/](https://en.papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/)  
 
 ## TL;DR
 This paper introduces CORDIAL, the first benchmark designed to evaluate the multimodal discourse analysis capabilities of MLLMs using Coherence Relations. Spanning three discourse domains (disaster management, social media, and online articles), CORDIAL includes coherence relations of varying granularity. Experiments reveal that even Gemini 1.5 Pro and GPT-4o fail to match a simple CLIP-based classifier baseline, highlighting a fundamental deficiency of MLLMs in pragmatic understanding.

@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 81da2c1b5ebc2d34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mass Producing Training Data with Surprising Side Effects
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 81da2c1b5ebc2d34
 **OpenReview**: [https://openreview.net/forum?id=2tazO2bYY3](https://openreview.net/forum?id=2tazO2bYY3)  
 **Paper**: [DSSE Project & Explorer](https://dsse.transluce.org)  
 **Area**: LLM Safety  
-**Keywords**: training data side effects, unexpected generalization, post-training safety auditing, data evolution, dataset policy gradient
+**Keywords**: training data side effects, unexpected generalization, post-training safety auditing, data evolution, dataset policy gradient  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects/](https://en.papernotes.org/ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects/)  
 
 ## TL;DR
 This paper introduces an automated two-stage pipeline (proxy search followed by held-out frontier auditing) to discover datasets with surprising side effects (DSSEs) at scale, yielding 6,575 SFT datasets across 8 behaviors (DSSE-1) of which 72% transfer across model families and sizes while ML researchers predict their side effects at only 63% accuracy (50% chance).

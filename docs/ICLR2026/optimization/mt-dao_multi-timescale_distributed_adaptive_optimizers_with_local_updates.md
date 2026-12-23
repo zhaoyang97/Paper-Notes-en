@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 085b6c54bf2ede5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates/) for clean math rendering, diagrams, and cross-venue search.
+
 # MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.05361](https://arxiv.org/abs/2510.05361)  
 **Code**: None  
 **Area**: Distributed Optimization / LLM Pre-training  
-**Keywords**: Distributed Training, Adaptive Optimizer, Multi-timescale Momentum, Communication Efficiency, Local SGD
+**Keywords**: Distributed Training, Adaptive Optimizer, Multi-timescale Momentum, Communication Efficiency, Local SGD  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates/](https://en.papernotes.org/ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates/)  
 
 ## TL;DR
 

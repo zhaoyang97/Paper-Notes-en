@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0d51d047116d33d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/timeviper_a_hybrid_mamba-transformer_vision-language_model_for_efficient_long_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/timeviper_a_hybrid_mamba-transformer_vision-language_model_for_efficient_long_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeViper: A Hybrid Mamba-Transformer Vision-Language Model for Efficient Long Video Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_TimeViper_A_Hybrid_Mamba-Transformer_Vision-Language_Model_for_Efficient_Long_Video_CVPR_2026_paper.html)  
 **Code**: Project Page https://xuboshen.github.io/TimeViper/  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Long video understanding, Mamba-Transformer hybrid architecture, visual token compression, visual-to-text information aggregation, State Space Models
+**Keywords**: Long video understanding, Mamba-Transformer hybrid architecture, visual token compression, visual-to-text information aggregation, State Space Models  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/timeviper_a_hybrid_mamba-transformer_vision-language_model_for_efficient_long_vi/](https://en.papernotes.org/CVPR2026/vlm_efficiency/timeviper_a_hybrid_mamba-transformer_vision-language_model_for_efficient_long_vi/)  
 
 ## TL;DR
 TimeViper utilizes a 9B large model backbone hybridizing Mamba-2 and self-attention. Leveraging the newly discovered "visual information converges into instruction tokens layer-by-layer" phenomenon, the authors propose the TransV module within the LLM to transfer and compress redundant visual tokens into instruction tokens via gated cross-attention. This enables the processing of hour-long videos with tens of thousands of frames on a single GPU, achieving performance comparable to Transformer-based MLLMs.

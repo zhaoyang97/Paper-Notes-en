@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b14d0118b685639e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # V-DPM: 4D Video Reconstruction with Dynamic Point Maps
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sucar_V-DPM_4D_Video_Reconstruction_with_Dynamic_Point_Maps_CVPR_2026_paper.html)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Dynamic Point Maps, Feed-forward 4D Reconstruction, Scene Flow, VGGT, Video Depth  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/](https://en.papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/)  
 
 ## TL;DR
 V-DPM extends "Dynamic Point Maps (DPM)," which previously only handled image pairs, to entire videos. Through a two-stage "time-varying + time-invariant" point map decomposition and a time-conditioned decoder, the model fine-tunes the pre-trained static reconstructor VGGT using a small amount of synthetic data. It achieves single-pass feed-forward 4D reconstruction—simultaneously recovering 3D shapes, camera parameters, and the motion of every point in the scene—with 2-view errors approximately 5 times lower than previous SOTA.

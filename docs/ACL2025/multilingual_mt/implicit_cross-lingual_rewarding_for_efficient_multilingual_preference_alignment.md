@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f90160ab23b84d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/implicit_cross-lingual_rewarding_for_efficient_multilingual_preference_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/implicit_cross-lingual_rewarding_for_efficient_multilingual_preference_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Cross-Lingual Rewarding for Efficient Multilingual Preference Alignment
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2503.04647](https://arxiv.org/abs/2503.04647)  
 **Code**: [GitHub](https://github.com/ZNLP/Implicit-Cross-Lingual-Rewarding)  
 **Area**: Alignment RLHF / Multilingual  
-**Keywords**: Multilingual preference alignment, implicit reward model, cross-lingual transfer, DPO, iterative training
+**Keywords**: Multilingual preference alignment, implicit reward model, cross-lingual transfer, DPO, iterative training  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/implicit_cross-lingual_rewarding_for_efficient_multilingual_preference_alignment/](https://en.papernotes.org/ACL2025/multilingual_mt/implicit_cross-lingual_rewarding_for_efficient_multilingual_preference_alignment/)  
 
 ## TL;DR
 

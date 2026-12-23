@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55dd61bf1d382572
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pallatom-Ligand: an All-Atom Diffusion Model for Designing Ligand-Binding Proteins
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uMD75SDTTA](https://openreview.net/forum?id=uMD75SDTTA)  
 **Code**: https://github.com/levinthal/Pallatom-Ligand  
 **Area**: Computational Biology / Protein Design / Diffusion Models  
-**Keywords**: Ligand-binding proteins, all-atom diffusion, de novo protein design, conditional generation, AlphaFold3 evaluation
+**Keywords**: Ligand-binding proteins, all-atom diffusion, de novo protein design, conditional generation, AlphaFold3 evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/](https://en.papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/)  
 
 ## TL;DR
 Pallatom-Ligand utilizes an all-atom diffusion transformer to directly learn the joint distribution of all atoms in "protein + small molecule ligand" complexes. It simultaneously generates the protein backbone, side chains, and ligand pockets end-to-end, supporting programmable control over global protein folding ($\alpha/\beta$ ratio) and ligand solvent accessibility, achieving the highest in silico success rate across a comprehensive benchmark of eight ligands.

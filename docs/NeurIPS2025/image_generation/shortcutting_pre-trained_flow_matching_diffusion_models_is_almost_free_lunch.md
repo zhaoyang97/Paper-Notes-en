@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b72dd39643af054
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/shortcutting_pre-trained_flow_matching_diffusion_models_is_almost_free_lunch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/shortcutting_pre-trained_flow_matching_diffusion_models_is_almost_free_lunch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shortcutting Pre-trained Flow Matching Diffusion Models is Almost Free Lunch
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17858](https://arxiv.org/abs/2510.17858)  
 **Code**: [Project Page](https://shortcutfm.github.io)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: flow matching, distillation, few-step sampling, velocity field consistency, LoRA
+**Keywords**: flow matching, distillation, few-step sampling, velocity field consistency, LoRA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/shortcutting_pre-trained_flow_matching_diffusion_models_is_almost_free_lunch/](https://en.papernotes.org/NeurIPS2025/image_generation/shortcutting_pre-trained_flow_matching_diffusion_models_is_almost_free_lunch/)  
 
 ## TL;DR
 

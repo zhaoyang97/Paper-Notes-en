@@ -13,12 +13,16 @@ tags:
   - "Nash equilibria"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/mirror_descent-ascent_for_mean-field_min-max_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/mirror_descent-ascent_for_mean-field_min-max_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mirror Descent-Ascent for mean-field min-max problems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2402.08106](https://arxiv.org/abs/2402.08106)  
 **Area**: Optimization  
-**Keywords**: mirror descent-ascent, mean-field games, min-max optimization, measure spaces, Nash equilibria
+**Keywords**: mirror descent-ascent, mean-field games, min-max optimization, measure spaces, Nash equilibria  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/mirror_descent-ascent_for_mean-field_min-max_problems/](https://en.papernotes.org/NeurIPS2026/optimization/mirror_descent-ascent_for_mean-field_min-max_problems/)  
 
 ## TL;DR
 This paper studies mirror descent-ascent (MDA) over the space of probability measures and proves via infinite-dimensional dual space analysis that alternating play strictly accelerates the convergence rate to $\mathcal{O}(N^{-2/3})$ compared to the $\mathcal{O}(N^{-1/2})$ rate of simultaneous play.

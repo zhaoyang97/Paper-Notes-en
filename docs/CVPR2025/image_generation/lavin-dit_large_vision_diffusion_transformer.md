@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22f5f36e9de45011
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/lavin-dit_large_vision_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/lavin-dit_large_vision_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaVin-DiT: Large Vision Diffusion Transformer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11505](https://arxiv.org/abs/2411.11505)  
 **Code**: [https://derrickwang005.github.io/LaVin-DiT/](https://derrickwang005.github.io/LaVin-DiT/)  
 **Area**: Diffusion Models / Multimodal VLM  
-**Keywords**: Large Vision Models, Diffusion Transformer, In-Context Learning, Unified Vision Framework, Multi-task Learning
+**Keywords**: Large Vision Models, Diffusion Transformer, In-Context Learning, Unified Vision Framework, Multi-task Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/lavin-dit_large_vision_diffusion_transformer/](https://en.papernotes.org/CVPR2025/image_generation/lavin-dit_large_vision_diffusion_transformer/)  
 
 ## TL;DR
 LaVin-DiT proposes a large vision foundation model based on the Diffusion Transformer. Through spatio-temporal VAE encoding, joint diffusion Transformer denoising, and in-context learning, it achieves unified processing of over 20 vision tasks. Scaling from 0.1B to 3.4B parameters, it significantly outperforms the autoregressive large vision model LVM on multiple tasks.

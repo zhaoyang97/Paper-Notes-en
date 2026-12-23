@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fba12c73de534e1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/characterizing_the_expressivity_of_fixed-precision_transformer_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/characterizing_the_expressivity_of_fixed-precision_transformer_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing the Expressivity of Fixed-Precision Transformer Language Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23623](https://arxiv.org/abs/2505.23623)  
 **Code**: [GitHub](https://github.com/jiaoda-li/LTL-P-Transformer)  
 **Area**: LLM Theory
-**Keywords**: transformer expressivity, formal language theory, linear temporal logic, fixed precision, length generalization
+**Keywords**: transformer expressivity, formal language theory, linear temporal logic, fixed precision, length generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/characterizing_the_expressivity_of_fixed-precision_transformer_language_models/](https://en.papernotes.org/NeurIPS2025/llm_nlp/characterizing_the_expressivity_of_fixed-precision_transformer_language_models/)  
 
 ## TL;DR
 This work precisely characterizes the expressive power of fixed-precision, strictly causal, soft-attention, NoPE Transformers — showing it is exactly equivalent to linear temporal logic restricted to past operators, LTL[P] — and unifies this characterization with partially ordered deterministic finite automata (PODFA) and $\mathcal{R}$-trivial monoids.

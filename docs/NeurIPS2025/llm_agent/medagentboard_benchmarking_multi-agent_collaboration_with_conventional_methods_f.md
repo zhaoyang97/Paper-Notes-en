@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 6256ddf974a9badc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/medagentboard_benchmarking_multi-agent_collaboration_with_conventional_methods_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/medagentboard_benchmarking_multi-agent_collaboration_with_conventional_methods_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedAgentBoard: Benchmarking Multi-Agent Collaboration with Conventional Methods for Diverse Medical Tasks
 
-**Conference**: NeurIPS 2025 (Datasets & Benchmarks Track)
+**Conference**: NeurIPS 2025 (Datasets & Benchmarks Track)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/medagentboard_benchmarking_multi-agent_collaboration_with_conventional_methods_f/](https://en.papernotes.org/NeurIPS2025/llm_agent/medagentboard_benchmarking_multi-agent_collaboration_with_conventional_methods_f/)  
 
 **arXiv**: [2505.12371](https://arxiv.org/abs/2505.12371)
 

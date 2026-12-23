@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 18aa9ac1eb253778
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_discrete_diffusion_models_via_importance_weighting_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_discrete_diffusion_models_via_importance_weighting_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Scaling of Discrete Diffusion Models via Importance Weighting and Optimal Proposal Design
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 18aa9ac1eb253778
 **Code**: Not publicly available  
 **Area**: Diffusion Models / Inference-Time Scaling / Controllable Generation  
 **Keywords**: Discrete Diffusion Models, Sequential Monte Carlo, Importance Weighting, Optimal Proposal, Inference-Time Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_discrete_diffusion_models_via_importance_weighting_and/](https://en.papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_discrete_diffusion_models_via_importance_weighting_and/)  
 
 ## TL;DR
 This paper introduces Sequential Monte Carlo (SMC) into the inference stage of discrete diffusion models. Through computable importance weights and near-optimal proposal designs, it enhances reward alignment, CFG sampling, and controllable generation for cross-modal, biological, and image tasks without retraining the base model.

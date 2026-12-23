@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce8d4d7b2aa6d8ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/) for clean math rendering, diagrams, and cross-venue search.
+
 # P-Check: Advancing Personalized Reward Model via Learning to Generate Dynamic Checklist
 
 **Conference**: ACL2026  
 **arXiv**: [2601.02986](https://arxiv.org/abs/2601.02986)  
 **Code**: Marked as CODE on the paper page, specific URL not parsed in cache  
 **Area**: Interpretability / Personalized Reward Model  
-**Keywords**: Personalized Reward Model, Dynamic Checklist, LLM-as-a-Judge, Preference Contrastive Learning, Interpretable Alignment
+**Keywords**: Personalized Reward Model, Dynamic Checklist, LLM-as-a-Judge, Preference Contrastive Learning, Interpretable Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/](https://en.papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/)  
 
 ## TL;DR
 P-Check transforms personalized reward modeling from "cramming user history into the judge" to "first generating a weighted dynamic evaluation checklist for the current user and current query, then using it to guide reward scoring." It significantly outperforms persona, memory retrieval, and fine-tuned reward model baselines on personalized preference prediction and downstream generation tasks in PRISM, Arena, and BESPOKE.

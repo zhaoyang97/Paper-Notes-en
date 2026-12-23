@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7892d8231410b3c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detect, Decide, Unlearn: A Transfer-Aware Framework for Continual Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lej4WvdpFE](https://openreview.net/forum?id=Lej4WvdpFE)  
 **Code**: None  
 **Area**: Continual Learning / Self-supervised Representation Learning  
-**Keywords**: Continual Learning, Negative Transfer, Machine Unlearning, Gradient Conflict, Transferability Bound
+**Keywords**: Continual Learning, Negative Transfer, Machine Unlearning, Gradient Conflict, Transferability Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/](https://en.papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/)  
 
 ## TL;DR
 To address the negative transfer issue in continual learning where "remembering outdated knowledge hinders new tasks," this paper proposes the DEDUCE framework. It **detects** negative transfer using transferability bounds or gradient conflict analysis, **decides** whether to trigger unlearning, and finally **selectively erases interfering old knowledge** using batch-level Local Unlearning (LUM) and network-level Global Unlearning (GUM). As a plug-and-play enhancement, it can be integrated into 9 CL baselines, achieving a maximum average performance gain of 4.55%.

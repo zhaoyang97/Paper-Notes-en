@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8f15ace44a46e613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/understanding_cross-domain_adaptation_in_low-resource_topic_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/understanding_cross-domain_adaptation_in_low-resource_topic_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Cross-Domain Adaptation in Low-Resource Topic Modeling
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.07453](https://arxiv.org/abs/2506.07453)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Topic Modeling, Domain Adaptation, Low-Resource, Adversarial Training, Generalization Upper Bound
+**Keywords**: Topic Modeling, Domain Adaptation, Low-Resource, Adversarial Training, Generalization Upper Bound  
+**Web**: [https://en.papernotes.org/ACL2025/others/understanding_cross-domain_adaptation_in_low-resource_topic_modeling/](https://en.papernotes.org/ACL2025/others/understanding_cross-domain_adaptation_in_low-resource_topic_modeling/)  
 
 ## TL;DR
 

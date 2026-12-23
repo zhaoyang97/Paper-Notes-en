@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5d358fa337833fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/drag_data_reconstruction_attack_using_guided_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/drag_data_reconstruction_attack_using_guided_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRAG: Data Reconstruction Attack using Guided Diffusion
 
 **Conference**: ICML 2025  
 **arXiv**: [2509.11724](https://arxiv.org/abs/2509.11724)  
 **Code**: [ntuaislab/DRAG](https://github.com/ntuaislab/DRAG)  
 **Area**: Image Generation  
-**Keywords**: Data Reconstruction Attack, Guided Diffusion, Split Inference Privacy, Vision Foundation Models, Latent Diffusion Models
+**Keywords**: Data Reconstruction Attack, Guided Diffusion, Split Inference Privacy, Vision Foundation Models, Latent Diffusion Models  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/drag_data_reconstruction_attack_using_guided_diffusion/](https://en.papernotes.org/ICML2025/image_generation/drag_data_reconstruction_attack_using_guided_diffusion/)  
 
 ## TL;DR
 

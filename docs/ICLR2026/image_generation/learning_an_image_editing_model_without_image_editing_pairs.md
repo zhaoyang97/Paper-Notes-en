@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e35b204014071b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning an Image Editing Model without Image Editing Pairs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OHqZ61ZqNO](https://openreview.net/forum?id=OHqZ61ZqNO)  
 **Code**: None  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Image editing, unpaired training, VLM feedback, distribution matching distillation, few-step diffusion
+**Keywords**: Image editing, unpaired training, VLM feedback, distribution matching distillation, few-step diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/](https://en.papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/)  
 
 ## TL;DR
 Ours proposes NP-Edit (No-Pair Edit), a training paradigm that **requires no "before-after" image pairs**. It unrolls a few-step diffusion generator during training, utilizes differentiable gradient feedback from a Vision-Language Model (VLM) to judge instruction following and content preservation, and employs Distribution Matching Distillation (DMD) to pull outputs back to the real image manifold. Under a 4-step sampling setting, it matches models trained on large-scale paired data and outperforms RL-based methods like Flow-GRPO that also use VLM rewards.

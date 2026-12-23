@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2f259eea482092a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/openmarcie_dataset_for_multimodal_action_recognition_in_industrial_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/openmarcie_dataset_for_multimodal_action_recognition_in_industrial_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenMarcie: Dataset for Multimodal Action Recognition in Industrial Environments
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02390](https://arxiv.org/abs/2603.02390)  
 **Code**: Available (Dataset and code provided on the OpenMarcie official website)  
 **Area**: Video Understanding  
-**Keywords**: Multimodal dataset, Human action recognition, Industrial manufacturing, Wearable sensors, Cross-modal alignment
+**Keywords**: Multimodal dataset, Human action recognition, Industrial manufacturing, Wearable sensors, Cross-modal alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/openmarcie_dataset_for_multimodal_action_recognition_in_industrial_environments/](https://en.papernotes.org/CVPR2026/video_understanding/openmarcie_dataset_for_multimodal_action_recognition_in_industrial_environments/)  
 
 ## TL;DR
 

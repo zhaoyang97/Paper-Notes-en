@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00e902225b8de1bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # NAMI: Efficient Image Generation via Bridged Progressive Rectified Flow Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_NAMI_Efficient_Image_Generation_via_Bridged_Progressive_Rectified_Flow_Transformers_CVPR_2026_paper.html)  
 **Code**: Not mentioned  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Rectified Flow, Progressive Generation, Multi-resolution Training, Inference Acceleration, DiT
+**Keywords**: Rectified Flow, Progressive Generation, Multi-resolution Training, Inference Acceleration, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/](https://en.papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/)  
 
 ## TL;DR
 NAMI partitions the rectified flow of text-to-image generation into multiple time windows based on resolution. Low-resolution stages utilize fewer Transformer layers to rapidly construct layouts, while high-resolution stages gradually stack layers for detail refinement. A learnable BridgeFlow module aligns distributions between adjacent stages. At a 2B parameter scale, it reduces inference time for $1024 \times 1024$ images by 64% while maintaining quality comparable to state-of-the-art models.

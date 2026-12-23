@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39706feaf052a48c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proof-of-Perception: Certified Tool-Using Multimodal Reasoning with Compositional Conformal Guarantees
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00324](https://arxiv.org/abs/2603.00324)  
 **Code**: [https://github.com/AryaFayyazi/PoP](https://github.com/AryaFayyazi/PoP)  
 **Area**: Multimodal Reasoning / Reliable AI  
-**Keywords**: Conformal Prediction, Tool Use, Multimodal Reasoning, Uncertainty Quantization, Adaptive Computation
+**Keywords**: Conformal Prediction, Tool Use, Multimodal Reasoning, Uncertainty Quantization, Adaptive Computation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/)  
 
 ## TL;DR
 The authors propose Proof-of-Perception (PoP), which models multimodal reasoning as an executable directed acyclic graph (DAG). Each perception/logic node outputs set-values with conformal prediction certificates to provide step-by-step reliability guarantees. A lightweight controller adaptively allocates computing power within a budget based on these certificates, outperforming CoT, ReAct, and PoT baselines on document, chart, and multi-image QA benchmarks.

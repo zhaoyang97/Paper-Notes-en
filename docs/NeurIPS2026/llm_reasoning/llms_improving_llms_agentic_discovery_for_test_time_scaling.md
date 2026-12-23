@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 62ac604543e5873e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 62ac604543e5873e
 **OpenReview**: [https://openreview.net/forum?id=oH6xObXkeJ](https://openreview.net/forum?id=oH6xObXkeJ)  
 **Code**: [https://github.com/zhengkid/AutoTTS](https://github.com/zhengkid/AutoTTS)  
 **Area**: Reasoning  
-**Keywords**: test-time compute scaling, agentic discovery, offline replay environment, policy search, width-depth control
+**Keywords**: test-time compute scaling, agentic discovery, offline replay environment, policy search, width-depth control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/)  
 
 ## TL;DR
 AutoTTS introduces an environment-driven framework that casts test-time scaling strategy design into code-level controller synthesis over an offline replay MDP, utilizing scalar beta parameterization and execution trace feedback to automatically discover inference allocation algorithms that outperform strong handcrafted baselines at minimal search cost.

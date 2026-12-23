@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cfc44b440fe0253
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatPedia: A Universal Generative Foundation for High-Fidelity Material Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_MatPedia_A_Universal_Generative_Foundation_for_High-Fidelity_Material_Synthesis_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Models / PBR Material Synthesis  
-**Keywords**: PBR Materials, Joint Representation, Video Diffusion, Intrinsic Decomposition, Foundation Model
+**Keywords**: PBR Materials, Joint Representation, Video Diffusion, Intrinsic Decomposition, Foundation Model  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/](https://en.papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/)  
 
 ## TL;DR
 MatPedia encodes "RGB texture + four PBR maps" into a 5-frame sequence and applies a video diffusion architecture for joint modeling. This unified model handles text-to-material, image-to-material, and intrinsic decomposition tasks. By leveraging massive pure RGB images during training, it outperforms previous specialized methods at a native 1024×1024 resolution.

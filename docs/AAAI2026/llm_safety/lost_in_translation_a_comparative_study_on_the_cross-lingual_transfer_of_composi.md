@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8bbf7fb45b03396c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Translation? A Comparative Study on the Cross-Lingual Transfer of Composite Harms
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.07963](https://arxiv.org/abs/2602.07963)  
 **Code**: N/A (dataset available upon request from the corresponding author)  
 **Area**: AI Safety
-**Keywords**: LLM Safety, Multilingual Evaluation, Adversarial Attacks, Cross-Lingual Transfer, Indic Languages
+**Keywords**: LLM Safety, Multilingual Evaluation, Adversarial Attacks, Cross-Lingual Transfer, Indic Languages  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/](https://en.papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/)  
 
 ## TL;DR
 

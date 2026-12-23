@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0888412724bc0370
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/manipulating_3d_molecules_in_a_fixed-dimensional_e3-equivariant_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/manipulating_3d_molecules_in_a_fixed-dimensional_e3-equivariant_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manipulating 3D Molecules in a Fixed-Dimensional E(3)-Equivariant Latent Space
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00771](https://arxiv.org/abs/2506.00771)  
 **Code**: [GitHub](https://github.com/MuZhao2333/MolFLAE)  
 **Area**: Medical Imaging
-**Keywords**: Molecular Generation, VAE, E(3)-Equivariance, Latent Space Manipulation, Bayesian Flow Networks
+**Keywords**: Molecular Generation, VAE, E(3)-Equivariance, Latent Space Manipulation, Bayesian Flow Networks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/manipulating_3d_molecules_in_a_fixed-dimensional_e3-equivariant_latent_space/](https://en.papernotes.org/NeurIPS2025/computational_biology/manipulating_3d_molecules_in_a_fixed-dimensional_e3-equivariant_latent_space/)  
 
 ## TL;DR
 

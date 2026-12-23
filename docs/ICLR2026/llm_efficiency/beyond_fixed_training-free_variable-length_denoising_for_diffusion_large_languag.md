@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3bf355bac317e73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Fixed: Training-Free Variable-Length Denoising for Diffusion Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Ic2A2gCseC](https://openreview.net/forum?id=Ic2A2gCseC)  
 **Code**: https://github.com/Li-Jinsong/DAEDAL  
 **Area**: LLM Efficiency / Diffusion Language Models / Inference Decoding  
-**Keywords**: Diffusion Large Language Models, Variable-Length Denoising, Training-Free, EOS Confidence, Inference Efficiency
+**Keywords**: Diffusion Large Language Models, Variable-Length Denoising, Training-Free, EOS Confidence, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/](https://en.papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/)  
 
 ## TL;DR
 DAEDAL utilizes the internal signal of EOS token prediction confidence in Diffusion Large Language Models (DLLMs) during denoising. Without training, it coarse-tunes the sequence length from a short uniform initial value to a task-appropriate length prior to denoising, and locally inserts masks for expansion at low-confidence regions during the denoising process. This overcomes the constraint of "manually presetting generation length," achieving or exceeding the accuracy of fine-tuned fixed-length baselines across four math/code benchmarks while significantly increasing the proportion of effective tokens.

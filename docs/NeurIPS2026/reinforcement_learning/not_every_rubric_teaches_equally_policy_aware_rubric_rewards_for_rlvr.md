@@ -13,12 +13,16 @@ tags:
 content_hash: 634f1ce56be128c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/not_every_rubric_teaches_equally_policy_aware_rubric_rewards_for_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/not_every_rubric_teaches_equally_policy_aware_rubric_rewards_for_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not Every Rubric Teaches Equally: Policy-Aware Rubric Rewards for RLVR
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.20164](https://arxiv.org/abs/2605.20164)  
 **Area**: Reinforcement Learning  
 **Keywords**: Reinforcement Learning, RLVR, GRPO, Rubric Rewards, Policy-Aware Rewards  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/not_every_rubric_teaches_equally_policy_aware_rubric_rewards_for_rlvr/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/not_every_rubric_teaches_equally_policy_aware_rubric_rewards_for_rlvr/)  
 
 ## TL;DR
 

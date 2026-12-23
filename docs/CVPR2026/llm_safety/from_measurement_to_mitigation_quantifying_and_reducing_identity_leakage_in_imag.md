@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eba295ede2162e84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/from_measurement_to_mitigation_quantifying_and_reducing_identity_leakage_in_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/from_measurement_to_mitigation_quantifying_and_reducing_identity_leakage_in_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Measurement to Mitigation: Quantifying and Reducing Identity Leakage in Image Representation Encoders with Linear Subspace Removal
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/George_From_Measurement_to_Mitigation_Quantifying_and_Reducing_Identity_Leakage_in_CVPR_2026_paper.html)  
 **Code**: N/A (Authors declare that the projector and evaluation toolkit will be open-sourced)  
 **Area**: Safety  
-**Keywords**: Identity Leakage, Face Privacy, Representation Encoder, Subspace Removal, Open-Set Verification
+**Keywords**: Identity Leakage, Face Privacy, Representation Encoder, Subspace Removal, Open-Set Verification  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/from_measurement_to_mitigation_quantifying_and_reducing_identity_leakage_in_imag/](https://en.papernotes.org/CVPR2026/llm_safety/from_measurement_to_mitigation_quantifying_and_reducing_identity_leakage_in_imag/)  
 
 ## TL;DR
 This work systematically quantifies identity leakage in frozen vision encoders like CLIP / DINOv2/v3 / SSCD on facial data from an attacker's perspective (open-set low-FAR verification + template inversion + face-background attribution). It proposes ISP, a one-time closed-form projection that linearly removes the identity subspace from embeddings, reducing linear probes to near-random performance with almost no loss in retrieval or classification utility.

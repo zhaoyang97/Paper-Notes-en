@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ce14e65f956c08e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Self-Guidance for Training-Free Enhancement of Diffusion Models
 
 **Conference**: ICLR2026  
 **arXiv**: [2508.12880](https://arxiv.org/abs/2508.12880)  
 **Code**: [Project Page](https://s2guidance.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Classifier-Free Guidance, Sub-networks, Stochastic block-dropping, Self-guidance, Text-to-Image, Text-to-Video
+**Keywords**: Diffusion Models, Classifier-Free Guidance, Sub-networks, Stochastic block-dropping, Self-guidance, Text-to-Image, Text-to-Video  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/)  
 
 ## TL;DR
 

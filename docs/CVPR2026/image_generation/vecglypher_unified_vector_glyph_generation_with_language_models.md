@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf43c49bf0ff2dc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VecGlypher: Unified Vector Glyph Generation with Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21461](https://arxiv.org/abs/2602.21461)  
 **Code**: [https://xk-huang.github.io/VecGlypher](https://xk-huang.github.io/VecGlypher)  
 **Area**: Image Generation  
-**Keywords**: Font Generation, Vector Graphics, SVG, Multimodal Language Models, Typography
+**Keywords**: Font Generation, Vector Graphics, SVG, Multimodal Language Models, Typography  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/](https://en.papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/)  
 
 ## TL;DR
 VecGlypher is proposed as the first unified language model for both text- and image-guided vector glyph generation. Through two-stage training (large-scale SVG syntax learning + expert label alignment), it directly generates editable SVG paths autoregressively without intermediate raster steps or vectorization post-processing.

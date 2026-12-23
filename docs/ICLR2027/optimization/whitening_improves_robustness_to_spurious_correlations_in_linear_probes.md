@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: eb8abf47a59f89b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Whitening Improves Robustness to Spurious Correlations in Linear Probes
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.39177](https://arxiv.org/abs/2609.39177)  
 **OpenReview**: [https://openreview.net/forum?id=jyS8W0bWJR](https://openreview.net/forum?id=jyS8W0bWJR)  
 **Area**: Optimization & Theory  
-**Keywords**: Linear Probes, Whitening, Spurious Correlations, Simplicity Bias, Max-Margin Classifier
+**Keywords**: Linear Probes, Whitening, Spurious Correlations, Simplicity Bias, Max-Margin Classifier  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/](https://en.papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/)  
 
 ## TL;DR
 This paper proves that max-margin and $\ell_2$-regularized linear probes inherently favor directions associated with large eigenvalues of the representation covariance matrix, and demonstrates that preprocessing representations with Ledoit-Wolf nonlinear-shrinkage whitening removes this simplicity bias and substantially improves worst-group robustness without requiring group labels or prior knowledge of spurious correlations.

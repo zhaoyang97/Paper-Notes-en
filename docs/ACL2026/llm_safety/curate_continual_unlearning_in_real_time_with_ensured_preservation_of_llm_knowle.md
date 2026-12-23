@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b4bb5e63562ffb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/) for clean math rendering, diagrams, and cross-venue search.
+
 # CURaTE: Continual Unlearning in Real Time with Ensured Preservation of LLM Knowledge
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14644](https://arxiv.org/abs/2604.14644)  
 **Code**: [GitHub](https://github.com/bsu1313/CURaTE)  
 **Area**: Information Retrieval  
-**Keywords**: Continual unlearning, real-time unlearning, behavioral unlearning, sentence embedding, knowledge preservation
+**Keywords**: Continual unlearning, real-time unlearning, behavioral unlearning, sentence embedding, knowledge preservation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/](https://en.papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/)  
 
 ## TL;DR
 CURaTE proposes a behavioral unlearning framework based on sentence embedding matching: it trains a general unlearning embedder during pre-deployment (without using any forget set), stores new unlearning requests as embeddings in a database in real-time post-deployment, and determines whether to answer or refuse via cosine similarity during inference, achieving near-perfect knowledge preservation by avoiding any modification to LLM weights.

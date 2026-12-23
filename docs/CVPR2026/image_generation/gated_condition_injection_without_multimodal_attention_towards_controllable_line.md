@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 589534d15f141f82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gated Condition Injection without Multimodal Attention: Towards Controllable Linear-Attention Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 589534d15f141f82
 **Code**: None  
 **Area**: Diffusion Models / Controllable Image Generation  
 **Keywords**: Controllable Generation, Linear Attention, Gating Mechanism, On-device Deployment, SANA  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/](https://en.papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/)  
 
 ## TL;DR
 Aiming at the issues where ControlNet fails to adapt to non-aligned conditions and OminiControl converges extremely slowly on spatially aligned tasks when applied to linear-attention diffusion models (e.g., SANA), this paper proposes GateControl. By utilizing a "shared backbone + unified intra-block interaction + a 0.09M parameter token-level gate," the method speeds up the convergence of spatial tasks by over 10× while adding only approximately 1.18% trainable parameters. It provides unified support for both spatially aligned (Canny/Depth/Colorization) and non-aligned (Subject-driven) conditions.

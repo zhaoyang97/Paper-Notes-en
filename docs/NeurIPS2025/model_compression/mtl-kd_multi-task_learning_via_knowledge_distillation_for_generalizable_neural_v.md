@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f95fdc46ff05f0ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/mtl-kd_multi-task_learning_via_knowledge_distillation_for_generalizable_neural_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/mtl-kd_multi-task_learning_via_knowledge_distillation_for_generalizable_neural_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTL-KD: Multi-Task Learning Via Knowledge Distillation for Generalizable Neural Vehicle Routing Solver
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02935](https://arxiv.org/abs/2506.02935)  
 **Code**: [GitHub](https://github.com/CIAM-Group/MTLKD)  
 **Area**: Reinforcement Learning
-**Keywords**: Vehicle Routing Problem, Multi-Task Learning, Knowledge Distillation, Neural Combinatorial Optimization, Scale Generalization
+**Keywords**: Vehicle Routing Problem, Multi-Task Learning, Knowledge Distillation, Neural Combinatorial Optimization, Scale Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/mtl-kd_multi-task_learning_via_knowledge_distillation_for_generalizable_neural_v/](https://en.papernotes.org/NeurIPS2025/model_compression/mtl-kd_multi-task_learning_via_knowledge_distillation_for_generalizable_neural_v/)  
 
 ## TL;DR
 

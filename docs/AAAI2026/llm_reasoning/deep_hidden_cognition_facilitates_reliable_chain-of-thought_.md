@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11983567bf0d1bbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Hidden Cognition Facilitates Reliable Chain-of-Thought Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.10007](https://arxiv.org/abs/2507.10007)  
 **Code**: [https://github.com/hfutml/cog-cot](https://github.com/hfutml/cog-cot)  
 **Area**: LLM Reasoning / Interpretability
-**Keywords**: CoT reasoning reliability, internal cognition, attention head probing, confidence predictor, beam search guidance
+**Keywords**: CoT reasoning reliability, internal cognition, attention head probing, confidence predictor, beam search guidance  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/](https://en.papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/)  
 
 ## TL;DR
 This paper demonstrates that attention head activations in intermediate layers of LLMs implicitly encode truthfulness information about reasoning steps during CoT inference (probing accuracy up to 85%). Based on this finding, confidence predictors are trained to guide beam search in dynamically selecting high-confidence reasoning paths, surpassing Self-Consistency and PRM Guided Search on mathematical, symbolic, and commonsense reasoning tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9002bc139dc338fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Bias, Aligning Distributions: Synergistic Fairness Optimization for Deepfake Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Decoupling_Bias_Aligning_Distributions_Synergistic_Fairness_Optimization_for_Deepfake_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/ywh1093/Fairness-Optimization  
 **Area**: Safety  
-**Keywords**: Fairness optimization, Deepfake detection, Channel decoupling, Distribution alignment, Optimal transport
+**Keywords**: Fairness optimization, Deepfake detection, Channel decoupling, Distribution alignment, Optimal transport  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/](https://en.papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/)  
 
 ## TL;DR
 To address biases in Deepfake detectors across demographic groups (e.g., gender, race), this paper proposes a synergistic dual-mechanism framework: "Structural Fairness Decoupling + Global Distribution Alignment." It first prunes convolutional channels most sensitive to demographic attributes using a channel sensitivity metric and then aligns the prediction distributions of subgroups to a global distribution via entropy-regularized optimal transport. This approach improves both inter-group and intra-group fairness across multiple datasets without sacrificing (and sometimes even improving) detection AUC.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 04fb47794f1aa876
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/doc_level_mbr_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/doc_level_mbr_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Document-Level Text Generation with Minimum Bayes Risk Decoding using Optimal Transport
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 04fb47794f1aa876
 **Code**: [https://github.com/jinnaiyuu/mbr-optimal-transport](https://github.com/jinnaiyuu/mbr-optimal-transport)  
 **Area**: LLM (Other)  
 **Keywords**: MBR Decoding, Optimal Transport, Document-Level Generation, Wasserstein Distance, Machine Translation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/doc_level_mbr_optimal_transport/](https://en.papernotes.org/ACL2025/llm_nlp/doc_level_mbr_optimal_transport/)  
 
 ## TL;DR
 

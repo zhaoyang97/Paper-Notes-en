@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 293e1d09cbec8dfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/ethicmind_a_risk-aware_framework_for_ethical-emotional_alignment_in_multi-turn_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/ethicmind_a_risk-aware_framework_for_ethical-emotional_alignment_in_multi-turn_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETHICMIND: A Risk-Aware Framework for Ethical-Emotional Alignment in Multi-Turn Dialogue
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.09265](https://arxiv.org/abs/2604.09265)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Ethical-Emotional Alignment, Multi-turn Dialogue, Risk-Awareness, Strategy Planning, Inference-time Alignment
+**Keywords**: Ethical-Emotional Alignment, Multi-turn Dialogue, Risk-Awareness, Strategy Planning, Inference-time Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/ethicmind_a_risk-aware_framework_for_ethical-emotional_alignment_in_multi-turn_d/](https://en.papernotes.org/ACL2026/llm_nlp/ethicmind_a_risk-aware_framework_for_ethical-emotional_alignment_in_multi-turn_d/)  
 
 ## TL;DR
 

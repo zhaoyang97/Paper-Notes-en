@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56ea319f04169ddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Cocoercive Conservative Denoisers via Helmholtz Decomposition for Poisson Inverse Problems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.08909](https://arxiv.org/abs/2505.08909)  
 **Code**: [https://github.com/FizzzFizzz/CoCo-PnP](https://github.com/FizzzFizzz/CoCo-PnP)  
 **Area**: Image Restoration
-**Keywords**: Plug-and-Play, Poisson inverse problems, cocoercive denoiser, Helmholtz decomposition, convergence guarantees
+**Keywords**: Plug-and-Play, Poisson inverse problems, cocoercive denoiser, Helmholtz decomposition, convergence guarantees  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/](https://en.papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/)  
 
 ## TL;DR
 This paper introduces the concept of Cocoercive Conservative (CoCo) denoisers and proposes a novel training strategy via generalized Helmholtz decomposition — Hamiltonian regularization to promote conservativeness and spectral regularization to promote cocoerciveness — enabling denoisers to serve as proximal operators of implicit weakly convex priors, thereby achieving convergence-guaranteed and high-performance PnP methods for Poisson inverse problems (photon-limited deconvolution, low-dose CT, etc.).

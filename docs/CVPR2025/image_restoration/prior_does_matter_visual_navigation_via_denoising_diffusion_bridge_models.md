@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 281a8f241cfe2ae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/prior_does_matter_visual_navigation_via_denoising_diffusion_bridge_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/prior_does_matter_visual_navigation_via_denoising_diffusion_bridge_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prior Does Matter: Visual Navigation via Denoising Diffusion Bridge Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.10041](https://arxiv.org/abs/2504.10041)  
 **Code**: [https://github.com/hren20/NaiviBridger](https://github.com/hren20/NaiviBridger)  
 **Area**: Image Restoration  
-**Keywords**: Denoising Diffusion Bridge Models, Visual Navigation, Imitation Learning, Prior Action, Denoising
+**Keywords**: Denoising Diffusion Bridge Models, Visual Navigation, Imitation Learning, Prior Action, Denoising  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/prior_does_matter_visual_navigation_via_denoising_diffusion_bridge_models/](https://en.papernotes.org/CVPR2025/image_restoration/prior_does_matter_visual_navigation_via_denoising_diffusion_bridge_models/)  
 
 ## TL;DR
 

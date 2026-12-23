@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09faf6c62bff1434
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flat-Pack Bench: Evaluating Spatio-Temporal Understanding in Large Vision-Language Models through Furniture Assembly
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.21625](https://arxiv.org/abs/2605.21625)  
 **Code**: flat-pack-bench.github.io (Project page with viewer/samples)  
 **Area**: Multimodal VLM / Video Understanding / Evaluation Benchmark  
-**Keywords**: VideoQA, Spatio-temporal Understanding, Furniture Assembly, Visual Prompting, Fine-grained Tracking
+**Keywords**: VideoQA, Spatio-temporal Understanding, Furniture Assembly, Visual Prompting, Fine-grained Tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/](https://en.papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/)  
 
 ## TL;DR
 Using "IKEA furniture assembly videos" as a sandbox, a video QA benchmark named Flat-Pack Bench (602 multiple-choice questions, 4 task categories) was constructed to specifically test the **fine-grained spatio-temporal understanding** of Large Vision-Language Models (LVLMs). It was found that the strongest models, such as GPT-5, achieve only ~38% accuracy, significantly lower than the human performance of 94.18%. The study identifies "tracking, contact judgment, and region grounding" as the primary bottlenecks.

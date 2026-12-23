@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6bdb64dfcc03596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMUSE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chowdhury_AMusE_Audio-Visual_Benchmark_and_Alignment_Framework_for_Agentic_Multi-Speaker_Understanding_CVPR_2026_paper.html)  
 **Code**: None (Paper not yet public)  
 **Area**: Audio-Visual Multimodal / Benchmark / Agent / Alignment RLHF  
-**Keywords**: Multi-speaker understanding, Audio-Visual Benchmark, Agentic evaluation, Reflective reward, Data-efficient alignment
+**Keywords**: Multi-speaker understanding, Audio-Visual Benchmark, Agentic evaluation, Reflective reward, Data-efficient alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/](https://en.papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/)  
 
 ## TL;DR
 This paper introduces AMUSE—an audio-visual benchmark for "multi-speaker, dialogue-dense" scenarios (6 agentic tasks × Zero-shot/Guided/Agentic evaluation modes), revealing systematic weaknesses in mainstream MLLMs like GPT-4o and Qwen3-Omni regarding "who is speaking, when, and cross-scene causality." It also proposes the RAFT alignment framework (Reflective Reward + Selective Reasoning Adaptation), which improves the accuracy of open-source models on this benchmark by up to 39.52% (relative) using minimal annotations.

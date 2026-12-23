@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddd9b1f871663f0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/plenoptic_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/plenoptic_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plenoptic Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_Plenoptic_Video_Generation_CVPR_2026_paper.html)  
 **Code**: None (Project page: research.nvidia.com/labs/dir/plenopticdreamer)  
 **Area**: Video Generation  
-**Keywords**: Camera-controllable video generation, Video re-rendering, Autoregressive, Spatiotemporal memory, Plücker raymap
+**Keywords**: Camera-controllable video generation, Video re-rendering, Autoregressive, Spatiotemporal memory, Plücker raymap  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/plenoptic_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/plenoptic_video_generation/)  
 
 ## TL;DR
 PlenopticDreamer formulates "re-rendering input videos along arbitrary camera trajectories" as an **autoregressive, multi-in-single-out** diffusion model. During the generation of each new viewpoint, the model retrieves the most relevant historical video segments from a memory bank based on 3D frustum visibility to serve as conditions. Combined with progressive context expansion and self-conditioning training, it ensures spatiotemporal consistency in "hallucinated" occluded regions across different trajectories, significantly outperforming single-view methods like ReCamMaster on view synchronization metrics in the Basic and Agibot benchmarks.

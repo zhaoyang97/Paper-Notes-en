@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5ce15e25320053f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/enhancing_image_restoration_transformer_via_adaptive_translation_equivariance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/enhancing_image_restoration_transformer_via_adaptive_translation_equivariance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Image Restoration Transformer via Adaptive Translation Equivariance
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.18520](https://arxiv.org/abs/2506.18520)  
 **Code**: Unavailable  
 **Area**: Image Restoration
-**Keywords**: Translation Equivariance, Image Restoration, Transformer, Adaptive Attention, Super-Resolution
+**Keywords**: Translation Equivariance, Image Restoration, Transformer, Adaptive Attention, Super-Resolution  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/enhancing_image_restoration_transformer_via_adaptive_translation_equivariance/](https://en.papernotes.org/ICCV2025/image_restoration/enhancing_image_restoration_transformer_via_adaptive_translation_equivariance/)  
 
 ## TL;DR
 

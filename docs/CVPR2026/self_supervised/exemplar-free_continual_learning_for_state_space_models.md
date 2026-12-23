@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 937711ab22401c90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exemplar-Free Continual Learning for State Space Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.18604](https://arxiv.org/abs/2505.18604)  
 **Code**: TBD  
 **Area**: Continual Learning / State Space Models (Mamba/SSM) / Vision Mamba  
-**Keywords**: Continual Learning, Catastrophic Forgetting, State Space Models, Extended Observability Subspace, Infinite-dimensional Grassmann Manifold
+**Keywords**: Continual Learning, Catastrophic Forgetting, State Space Models, Extended Observability Subspace, Infinite-dimensional Grassmann Manifold  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/](https://en.papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/)  
 
 ## TL;DR
 This paper proposes Inf-SSM—a geometric-aware, exemplar-free regularization method that encodes the "infinite-time behavior" of SSMs (e.g., Vim/Mamba) as a point on an extended observability subspace. By constraining the distance between subspaces of new and old tasks on an infinite-dimensional Grassmann manifold and reducing the computational cost from $\mathcal{O}(n^3)$ to $\mathcal{O}(n^2)$, this method serves as a plug-and-play module that improves average AA by 8.31% and reduces forgetting (FM) by 9.36% for existing continual learning methods.

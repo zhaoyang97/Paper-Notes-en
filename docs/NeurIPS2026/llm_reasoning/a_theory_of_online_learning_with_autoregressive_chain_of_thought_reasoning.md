@@ -16,13 +16,17 @@ tags:
 - Mistake Bounds
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/a_theory_of_online_learning_with_autoregressive_chain_of_thought_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/a_theory_of_online_learning_with_autoregressive_chain_of_thought_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theory of Online Learning with Autoregressive Chain-of-Thought Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06819](https://arxiv.org/abs/2605.06819)  
 **OpenReview**: [https://openreview.net/forum?id=CfGmJlnoFa](https://openreview.net/forum?id=CfGmJlnoFa)  
 **Area**: Reasoning  
-**Keywords**: Online Learning, Chain-of-Thought Reasoning, Autoregressive Generation, Littlestone Dimension, Mistake Bounds
+**Keywords**: Online Learning, Chain-of-Thought Reasoning, Autoregressive Generation, Littlestone Dimension, Mistake Bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/a_theory_of_online_learning_with_autoregressive_chain_of_thought_reasoning/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/a_theory_of_online_learning_with_autoregressive_chain_of_thought_reasoning/)  
 
 ## TL;DR
 This paper develops the theoretical foundations of online learning with autoregressive chain-of-thought reasoning, establishing an exact taxonomy of end-to-end mistake bound growth from constant to logarithmic $\Theta(L(F)\log M)$ in generation horizon $M$, while proving that full chain-of-thought feedback completely eliminates any dependence on $M$.

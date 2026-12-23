@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ddedd722443de8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/capacity-aware_inference_mitigating_the_straggler_effect_in_mixture_of_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/capacity-aware_inference_mitigating_the_straggler_effect_in_mixture_of_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Capacity-Aware Inference: Mitigating the Straggler Effect in Mixture of Experts
 
 **Conference**: ICLR2026  
 **arXiv**: [2503.05066](https://arxiv.org/abs/2503.05066)  
 **Code**: [https://github.com/CASE-Lab-UMD/Capacity-Aware-MoE](https://github.com/CASE-Lab-UMD/Capacity-Aware-MoE)  
 **Area**: Multimodal VLM  
-**Keywords**: Mixture of Experts, reasoning efficiency, straggler effect, token drop, expert parallelism
+**Keywords**: Mixture of Experts, reasoning efficiency, straggler effect, token drop, expert parallelism  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/capacity-aware_inference_mitigating_the_straggler_effect_in_mixture_of_experts/](https://en.papernotes.org/ICLR2026/multimodal_vlm/capacity-aware_inference_mitigating_the_straggler_effect_in_mixture_of_experts/)  
 
 ## TL;DR
 To address the Straggler Effect during MoE inference caused by uneven token distribution (where the expert with the heaviest load determines overall latency), this paper proposes Capacity-Aware Token Drop (discarding lower-scoring tokens from overloaded experts) and Expanded Drop (rerouting overflow tokens to local low-load experts), achieving a 1.85× speedup and a 0.2% performance improvement on Mixtral-8×7B.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db158d52b21d4d84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Denoising, Fast and Slow: Difficulty-Aware Adaptive Sampling for Image Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.19141](https://arxiv.org/abs/2604.19141)  
 **Code**: https://github.com/CompVis/patch-forcing (Included)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Patch-level denoising, Diffusion Forcing, uncertainty prediction, adaptive sampling, Flow Matching
+**Keywords**: Patch-level denoising, Diffusion Forcing, uncertainty prediction, adaptive sampling, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/)  
 
 ## TL;DR
 Diffusion/flow matching models typically use a single timestep for all patches and distribute computation uniformly. This paper proposes **Patch Forcing (PF)**: assign independent noise levels to each patch during training and learn a lightweight "patch difficulty head." This allows confident (easy) regions to denoise first, providing "future" context for uncertain (difficult) regions. Combined with two difficulty-aware samplers, it reduces the FID of SiT on ImageNet 256² from 17.2 to 9.8 (XL/2, fixed computation).

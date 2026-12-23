@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8f2854594ee7931
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Multimodal Challenges in Toxic Chinese Detection: Taxonomy, Benchmark, and Findings
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24341](https://arxiv.org/abs/2505.24341)  
 **Code**: [https://github.com/thomasyyyoung/ToxiBenchCN](https://github.com/thomasyyyoung/ToxiBenchCN)  
 **Area**: Social Computing  
-**Keywords**: Chinese toxicity detection, multimodal perturbation, robustness evaluation, LLM safety, benchmark dataset
+**Keywords**: Chinese toxicity detection, multimodal perturbation, robustness evaluation, LLM safety, benchmark dataset  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/](https://en.papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/)  
 
 ## TL;DR
 

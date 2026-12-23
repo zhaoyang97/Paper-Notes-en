@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be2876b3ed8c251c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_nlp/shadowhack_hacking_shadows_via_luminance-color_divide_and_conquer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_nlp/shadowhack_hacking_shadows_via_luminance-color_divide_and_conquer/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShadowHack: Hacking Shadows via Luminance-Color Divide and Conquer
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.02545](https://arxiv.org/abs/2412.02545)  
 **Code**: Coming soon  
 **Area**: LLM/NLP
-**Keywords**: shadow removal, luminance-color decomposition, Transformer, attention mechanism, divide-and-conquer strategy
+**Keywords**: shadow removal, luminance-color decomposition, Transformer, attention mechanism, divide-and-conquer strategy  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_nlp/shadowhack_hacking_shadows_via_luminance-color_divide_and_conquer/](https://en.papernotes.org/ICCV2025/llm_nlp/shadowhack_hacking_shadows_via_luminance-color_divide_and_conquer/)  
 
 ## TL;DR
 

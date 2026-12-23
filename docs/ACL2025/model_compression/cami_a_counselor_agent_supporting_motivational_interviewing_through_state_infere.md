@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b29cb0cd12ad18e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/cami_a_counselor_agent_supporting_motivational_interviewing_through_state_infere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/cami_a_counselor_agent_supporting_motivational_interviewing_through_state_infere/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAMI: A Counselor Agent Supporting Motivational Interviewing through State Inference and Topic Exploration
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.02807](https://arxiv.org/abs/2502.02807)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Motivational Interviewing, Counseling Agent, State Inference, Topic Exploration, Behavior Change
+**Keywords**: Motivational Interviewing, Counseling Agent, State Inference, Topic Exploration, Behavior Change  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/cami_a_counselor_agent_supporting_motivational_interviewing_through_state_infere/](https://en.papernotes.org/ACL2025/model_compression/cami_a_counselor_agent_supporting_motivational_interviewing_through_state_infere/)  
 
 ## TL;DR
 

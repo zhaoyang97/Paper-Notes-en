@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b43d0b35c60bc9bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharp Asymptotic Theory for Q-Learning with LD2Z Learning Rate and Its Generalization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WjEAMyLDoh](https://openreview.net/forum?id=WjEAMyLDoh)  
 **Code**: The paper mentions a GitHub repository (specific URL not provided)  
 **Area**: Learning Theory / Reinforcement Learning Theory  
-**Keywords**: Q-learning, Learning Rate Scheduling, LD2Z, Non-asymptotic Error Bounds, Strong Invariance Principle
+**Keywords**: Q-learning, Learning Rate Scheduling, LD2Z, Non-asymptotic Error Bounds, Strong Invariance Principle  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/](https://en.papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/)  
 
 ## TL;DR
 This paper provides the first complete set of asymptotic theories for Q-learning using "Linear Decay to Zero" (LD2Z, $\eta_{t,n}=\eta(1-t/n)$) and its power-law generalization (PD2Z-$\nu$, $\eta_{t,n}=\eta(1-t/n)^\nu$). This includes sharp non-asymptotic error bounds, a Central Limit Theorem (CLT) for tail Polyak-Ruppert averaging estimators, and a strong invariance principle (time-consistent Gaussian approximation) for partial sum processes. It theoretically explains why this "two-stage" step size enjoys both the fast forgetting of initial values from constant step sizes and the asymptotic convergence guarantees of polynomial step sizes.

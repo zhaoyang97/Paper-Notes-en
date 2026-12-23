@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d29dc35ec221ee6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/diffusion_generative_modeling_on_lie_group_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/diffusion_generative_modeling_on_lie_group_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Generative Modeling on Lie Group Representations
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.02513](https://arxiv.org/abs/2502.02513)  
 **Code**: None  
 **Area**: Image Generation / Diffusion Models / Lie Groups
-**Keywords**: Lie group representations, generalized score matching, stochastic differential equations, molecular conformation generation, manifold diffusion
+**Keywords**: Lie group representations, generalized score matching, stochastic differential equations, molecular conformation generation, manifold diffusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/diffusion_generative_modeling_on_lie_group_representations/](https://en.papernotes.org/NeurIPS2025/computational_biology/diffusion_generative_modeling_on_lie_group_representations/)  
 
 ## TL;DR
 

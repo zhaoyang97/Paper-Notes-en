@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5b597dfc08b4fa5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/counselbench_llm_mental_health_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/counselbench_llm_mental_health_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of LLMs in Mental Health QA
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2506.08584](https://arxiv.org/abs/2506.08584)  
 **Code**: [GitHub](https://github.com/llm-eval-mental-health/CounselBench)  
 **Area**: Medical NLP  
-**Keywords**: mental health QA, expert annotation, adversarial benchmark, LLM-as-Judge, safety evaluation
+**Keywords**: mental health QA, expert annotation, adversarial benchmark, LLM-as-Judge, safety evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/counselbench_llm_mental_health_qa/](https://en.papernotes.org/ICLR2026/medical_nlp/counselbench_llm_mental_health_qa/)  
 
 ## TL;DR
 

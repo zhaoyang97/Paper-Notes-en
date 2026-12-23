@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a19c00cd1c735855
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/panst3r_multi-view_consistent_panoptic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/panst3r_multi-view_consistent_panoptic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanSt3R: Multi-view Consistent Panoptic Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21348](https://arxiv.org/abs/2506.21348)  
 **Code**: Available (NAVER LABS Europe)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Panoptic Segmentation, 3D Reconstruction, MUSt3R, Multi-view, Mask Prediction
+**Keywords**: Panoptic Segmentation, 3D Reconstruction, MUSt3R, Multi-view, Mask Prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/panst3r_multi-view_consistent_panoptic_segmentation/](https://en.papernotes.org/ICCV2025/3d_understanding/panst3r_multi-view_consistent_panoptic_segmentation/)  
 
 ## TL;DR
 

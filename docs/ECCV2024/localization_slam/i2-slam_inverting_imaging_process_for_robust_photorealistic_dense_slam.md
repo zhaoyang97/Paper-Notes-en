@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e70dc6d0ce03d08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # I²-SLAM: Inverting Imaging Process for Robust Photorealistic Dense SLAM
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11347](https://arxiv.org/abs/2407.11347)  
 **Code**: [https://3d.snu.ac.kr/publications/I2SLAM](https://3d.snu.ac.kr/publications/I2SLAM) (Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: SLAM, Motion Blur, HDR Reconstruction, 3D Gaussian Splatting, Neural Radiance Fields
+**Keywords**: SLAM, Motion Blur, HDR Reconstruction, 3D Gaussian Splatting, Neural Radiance Fields  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/](https://en.papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)  
 
 ## TL;DR
 Proposed I²-SLAM, which integrates the physical imaging process (motion blur modeling + tone mapping) into a visual SLAM system. Through the joint optimization of an HDR radiance field map, multi-virtual-camera motion blur simulation, and differentiable tone mapping, it reconstructs sharp HDR 3D maps and more accurate camera trajectories from degraded hand-held casual videos.

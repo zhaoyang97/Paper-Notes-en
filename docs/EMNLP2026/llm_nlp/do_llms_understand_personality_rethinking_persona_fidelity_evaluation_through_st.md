@@ -14,13 +14,17 @@ tags:
 content_hash: 59e5d1f6353d2546
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLMs Understand Personality? Rethinking Persona Fidelity Evaluation through Structured Behavioral Inference
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.952/)  
 **Code**: [https://github.com/CGCL-codes/prism-persona](https://github.com/CGCL-codes/prism-persona)  
 **Area**: LLM (Other)  
-**Keywords**: Role-Playing Agents, Persona Fidelity Evaluation, Systemic Functional Linguistics, Inverse Structured Inference, Evaluation Bias
+**Keywords**: Role-Playing Agents, Persona Fidelity Evaluation, Systemic Functional Linguistics, Inverse Structured Inference, Evaluation Bias  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/](https://en.papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/)  
 
 ## TL;DR
 To overcome the "holistic appraisal hallucination" and surface-fluency bias of conventional LLM judges, this paper grounds persona fidelity in Systemic Functional Linguistics (SFL) by decomposing it into task framing, interpersonal stance, and linguistic style, introducing PRISM—a framework that formulates evaluation as inverse structured inference over constrained latent state spaces, achieving superior diagnostic power, robustness, and accuracy.

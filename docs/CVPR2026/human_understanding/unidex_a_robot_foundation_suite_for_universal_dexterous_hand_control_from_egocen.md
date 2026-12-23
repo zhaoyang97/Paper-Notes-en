@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7073e86f595aa5b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control from Egocentric Human Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22264](https://arxiv.org/abs/2603.22264)  
 **Code**: [https://unidex-ai.github.io/](https://unidex-ai.github.io/)  
 **Area**: Human Understanding  
-**Keywords**: Dexterous manipulation, VLA foundation model, unified action space, learning from human videos, cross-hand transfer
+**Keywords**: Dexterous manipulation, VLA foundation model, unified action space, learning from human videos, cross-hand transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/](https://en.papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/)  
 
 ## TL;DR
 The authors propose the UniDex robot foundation suite—comprising a large-scale dataset across 8 dexterous hands (50K+ trajectories/9M frames), a Function-Actuator Aligned Space (FAAS), and a 3D VLA policy (UniDex-VLA). It achieves an 81% average task progress (vs. 38% for π₀) on real-world tool-use tasks and demonstrates spatial, object, and zero-shot cross-hand generalization capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28a1e8aa5e292fcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing and Bridging Geometry–Interaction Cues for Affordance Reasoning in Vision Foundation Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20501](https://arxiv.org/abs/2602.20501)  
 **Code**: [https://github.com/Probing-and-Bridging-Affordance](https://github.com/Probing-and-Bridging-Affordance) (To be released)  
 **Area**: Image Generation  
-**Keywords**: Affordance Reasoning, Vision Foundation Models, Geometry Awareness, Interaction Priors, Zero-shot Fusion
+**Keywords**: Affordance Reasoning, Vision Foundation Models, Geometry Awareness, Interaction Priors, Zero-shot Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/](https://en.papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/)  
 
 ## TL;DR
 This work systematically probes affordance capabilities within Vision Foundation Models (VFMs). It discovers that DINO encodes part-level geometric structures while Flux encodes verb-conditioned interaction priors. By fusing both in a training-free manner, the authors achieve zero-shot affordance estimation competitive with weakly supervised methods.

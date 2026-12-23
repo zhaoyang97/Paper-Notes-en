@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d179219d4ad0daa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/) for clean math rendering, diagrams, and cross-venue search.
+
 # NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vargas_NOWA_Null-space_Optical_Watermark_for_Invisible_Capture_Fingerprinting_and_Tamper_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: AIGC Detection / Image Forensics / Tamper Localization / Optical Watermarking / Computational Photography  
-**Keywords**: Optical Watermarking, Null-space, Tamper Localization, Phase Mask, End-to-end Joint Optimization
+**Keywords**: Optical Watermarking, Null-space, Tamper Localization, Phase Mask, End-to-end Joint Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/](https://en.papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/)  
 
 ## TL;DR
 A learnable phase mask is inserted at the camera aperture to encode the authentication signal into the **null-space** of the imaging operator (rendering it completely invisible during capture). A measurement-consistent Null-Space Network (NSN) is then utilized to reconstruct high-quality images and anchor this watermark. Tampering disrupts the statistical structure in the null-space projection, allowing the detector to localize the changes at the pixel level. Under AIGC editing, the F1 score exceeds EditGuard (0.993 vs 0.97), and the system is inherently unforgeable to unknown counterfeiters.

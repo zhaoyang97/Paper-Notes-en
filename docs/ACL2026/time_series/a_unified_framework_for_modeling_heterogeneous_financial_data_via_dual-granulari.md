@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90a74f650d5bd319
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/time_series/a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/time_series/a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Modeling Heterogeneous Financial Data via Dual-Granularity Prompting
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2404.13004](https://arxiv.org/abs/2404.13004)  
 **Code**: [GitHub](https://github.com/didiglobal-fintech-credit-risk/FinLangNet)  
 **Area**: Time Series / Financial NLP  
-**Keywords**: Credit Risk Prediction, Heterogeneous Financial Data, Dual-Granularity Prompting, Multi-scale Prediction, Industrial Deployment
+**Keywords**: Credit Risk Prediction, Heterogeneous Financial Data, Dual-Granularity Prompting, Multi-scale Prediction, Industrial Deployment  
+**Web**: [https://en.papernotes.org/ACL2026/time_series/a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/](https://en.papernotes.org/ACL2026/time_series/a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d413a8aa7e664fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recurrent Action Transformer with Memory
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kByN4v0M3e](https://openreview.net/forum?id=kByN4v0M3e)  
 **Code**: https://sites.google.com/view/rate-model/  
 **Area**: Reinforcement Learning / Offline RL  
-**Keywords**: Offline Reinforcement Learning, Decision Transformer, Memory Mechanism, Segment-level Recurrence, POMDP
+**Keywords**: Offline Reinforcement Learning, Decision Transformer, Memory Mechanism, Segment-level Recurrence, POMDP  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory/](https://en.papernotes.org/ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory/)  
 
 ## TL;DR
 RATE (Recurrent Action Transformer with Memory) partitions trajectories into fixed-length segments and uses a set of learnable memory embeddings to pass historical information across segments. It introduces a cross-attention-based "Memory Retention Valve" (MRV) to control whether to retain or overwrite memories. This approach significantly outperforms Decision Transformer on memory-intensive offline RL tasks such as ViZDoom, T-Maze, Memory Maze, and POPGym, while remaining competitive on standard Atari/MuJoCo benchmarks.

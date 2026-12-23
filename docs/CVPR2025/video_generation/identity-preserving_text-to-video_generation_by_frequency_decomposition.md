@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90d41ddfcb8fa5ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/identity-preserving_text-to-video_generation_by_frequency_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/identity-preserving_text-to-video_generation_by_frequency_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identity-Preserving Text-to-Video Generation by Frequency Decomposition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17440](https://arxiv.org/abs/2411.17440)  
 **Code**: [https://github.com/PKU-YuanGroup/ConsisID](https://github.com/PKU-YuanGroup/ConsisID)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Identity-preserving video generation, frequency decomposition, DiT, facial consistency, tuning-free
+**Keywords**: Identity-preserving video generation, frequency decomposition, DiT, facial consistency, tuning-free  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/identity-preserving_text-to-video_generation_by_frequency_decomposition/](https://en.papernotes.org/CVPR2025/video_generation/identity-preserving_text-to-video_generation_by_frequency_decomposition/)  
 
 ## TL;DR
 

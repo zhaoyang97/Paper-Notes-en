@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae852703a7c23d1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficiently Learning Drifting Halfspaces with Massart Noise
 
 **Conference**: ICML2026  
 **arXiv**: [2606.11149](https://arxiv.org/abs/2606.11149)  
 **Code**: None (Purely theoretical)  
 **Area**: Learning Theory  
-**Keywords**: Distribution Drift, Halfspace Learning, Massart Noise, Information-Computation Gap, Low-degree Polynomial Lower Bounds
+**Keywords**: Distribution Drift, Halfspace Learning, Massart Noise, Information-Computation Gap, Low-degree Polynomial Lower Bounds  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/](https://en.papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/)  
 
 ## TL;DR
 In online learning scenarios where the distribution drifts over time and labels are corrupted by Massart noise, this paper provides the first **polynomial-time** algorithm for learning $\gamma$-margin halfspaces with an error of $\eta+\tilde{O}(\Delta^{1/3}/\gamma)$. Using low-degree polynomial lower bounds, it further demonstrates that the $\Delta^{1/3}$ exponent is unavoidable for efficient algorithms, thereby revealing an information-computation gap.

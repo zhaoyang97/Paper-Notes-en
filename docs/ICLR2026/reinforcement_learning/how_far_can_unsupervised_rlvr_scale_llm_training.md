@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d79829830bb146e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far Can Unsupervised RLVR Scale LLM Training?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.08660](https://arxiv.org/abs/2603.08660)  
 **Code**: [PRIME-RL/TTRL](https://github.com/PRIME-RL/TTRL)  
 **Area**: Reinforcement Learning  
-**Keywords**: unsupervised RLVR, model collapse, intrinsic rewards, sharpening mechanism, test-time training
+**Keywords**: unsupervised RLVR, model collapse, intrinsic rewards, sharpening mechanism, test-time training  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/](https://en.papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/)  
 
 ## TL;DR
 

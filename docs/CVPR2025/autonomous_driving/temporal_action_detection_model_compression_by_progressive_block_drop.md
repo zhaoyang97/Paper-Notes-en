@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d599cdf420b46f03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/temporal_action_detection_model_compression_by_progressive_block_drop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/temporal_action_detection_model_compression_by_progressive_block_drop/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Action Detection Model Compression by Progressive Block Drop
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16916](https://arxiv.org/abs/2503.16916)  
 **Code**: None  
 **Area**: Autonomous Driving/Video Understanding  
-**Keywords**: Temporal Action Detection, Model Compression, Progressive Block Drop, Depth Pruning, LoRA
+**Keywords**: Temporal Action Detection, Model Compression, Progressive Block Drop, Depth Pruning, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/temporal_action_detection_model_compression_by_progressive_block_drop/](https://en.papernotes.org/CVPR2025/autonomous_driving/temporal_action_detection_model_compression_by_progressive_block_drop/)  
 
 ## TL;DR
 

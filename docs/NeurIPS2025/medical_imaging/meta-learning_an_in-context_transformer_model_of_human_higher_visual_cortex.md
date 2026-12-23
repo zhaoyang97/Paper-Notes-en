@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c2721eb900bf981
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Learning an In-Context Transformer Model of Human Higher Visual Cortex
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15813](https://arxiv.org/abs/2505.15813)  
 **Code**: [GitHub](https://github.com/leomqyu/BraInCoRL)  
 **Area**: 3D Vision
-**Keywords**: fMRI encoding models, meta-learning, in-context learning, higher visual cortex, hypernetworks
+**Keywords**: fMRI encoding models, meta-learning, in-context learning, higher visual cortex, hypernetworks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/](https://en.papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/)  
 
 ## TL;DR
 

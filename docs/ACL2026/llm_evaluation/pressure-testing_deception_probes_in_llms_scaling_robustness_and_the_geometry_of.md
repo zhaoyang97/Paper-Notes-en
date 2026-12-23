@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 71a80f7a82c1ef34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/pressure-testing_deception_probes_in_llms_scaling_robustness_and_the_geometry_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/pressure-testing_deception_probes_in_llms_scaling_robustness_and_the_geometry_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pressure-Testing Deception Probes in LLMs: Scaling, Robustness, and the Geometry of Deceptive Representations
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 71a80f7a82c1ef34
 **Code**: https://github.com/techsachinkr/llm-deception-probe-stress-test  
 **Area**: LLM Evaluation / AI Safety  
 **Keywords**: Deception detection, activation probes, representation geometry, style robustness, Gemma 3  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/pressure-testing_deception_probes_in_llms_scaling_robustness_and_the_geometry_of/](https://en.papernotes.org/ACL2026/llm_evaluation/pressure-testing_deception_probes_in_llms_scaling_robustness_and_the_geometry_of/)  
 
 ## TL;DR
 This paper conducts systematic pressure tests on deception probes using internal activations of LLMs, finding that near-perfect AUROC on clean data does not equate to deployable robustness: single-direction and entropy proxy explanations are untenable; instead, deceptive signals appear dispersed across multi-dimensional weak features. Style-augmented training can restore probes on 27B models from near-random performance to a held-out style AUROC of 0.983.

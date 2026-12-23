@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e9d11ed9f581f885
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/improving_factuality_with_explicit_working_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/improving_factuality_with_explicit_working_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ewe: Improving Factuality with Explicit Working Memory
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.18069](https://arxiv.org/abs/2412.18069)  
 **Code**: None (Meta FAIR)  
 **Area**: LLM Safety  
-**Keywords**: factuality, working memory, RAG, fact-checking, hallucination, KV cache
+**Keywords**: factuality, working memory, RAG, fact-checking, hallucination, KV cache  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/improving_factuality_with_explicit_working_memory/](https://en.papernotes.org/ACL2025/llm_safety/improving_factuality_with_explicit_working_memory/)  
 
 ## TL;DR
 

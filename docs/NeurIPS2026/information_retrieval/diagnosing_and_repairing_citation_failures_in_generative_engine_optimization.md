@@ -14,6 +14,9 @@ date: 2026-10-29
 content_hash: 8c842ebb237d4a5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing and Repairing Citation Failures in Generative Engine Optimization
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 8c842ebb237d4a5a
 **Code**: [https://github.com/zhihuat/agentgeo](https://github.com/zhihuat/agentgeo)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: generative engine optimization, citation attribution, agentic systems, failure taxonomy, structured benchmarking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/](https://en.papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/)  
 
 ## TL;DR
 This paper reframes Generative Engine Optimization (GEO) from generic text rewriting into a diagnostic repair paradigm, proposing a full-pipeline taxonomy of citation failures alongside AgentGEO, an agentic framework that achieves over 40% relative citation rate improvement while modifying merely 5% of webpage content.

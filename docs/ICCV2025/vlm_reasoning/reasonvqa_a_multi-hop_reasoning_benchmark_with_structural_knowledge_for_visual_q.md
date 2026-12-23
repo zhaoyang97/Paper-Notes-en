@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 369487908926bfe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReasonVQA: A Multi-hop Reasoning Benchmark with Structural Knowledge for Visual Question Answering
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.16403](https://arxiv.org/abs/2507.16403)  
 **Code**: [ReasonVQA](https://duong-tr.github.io/ReasonVQA)  
 **Area**: Multimodal VLM
-**Keywords**: VQA, Multi-hop Reasoning, Knowledge Graph, Wikidata, Benchmark Dataset
+**Keywords**: VQA, Multi-hop Reasoning, Knowledge Graph, Wikidata, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/](https://en.papernotes.org/ICCV2025/vlm_reasoning/reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/)  
 
 ## TL;DR
 

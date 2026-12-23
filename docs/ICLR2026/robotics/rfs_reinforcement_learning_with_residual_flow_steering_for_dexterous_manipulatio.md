@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9caed19c99f0e667
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # RFS: Reinforcement Learning with Residual Flow Steering for Dexterous Manipulation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 9caed19c99f0e667
 **Paper**: [Project Website](https://weirdlabuw.github.io/rfs/)  
 **Code**: See project homepage  
 **Area**: Robotics / Dexterous Manipulation / Reinforcement Learning  
-**Keywords**: Residual Reinforcement Learning, Flow Matching Policy, Noise Steering, Dexterous Grasping, Sim-to-Real
+**Keywords**: Residual Reinforcement Learning, Flow Matching Policy, Noise Steering, Dexterous Grasping, Sim-to-Real  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/](https://en.papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/)  
 
 ## TL;DR
 RFS unifies "residual reinforcement learning" and "diffusion/flow steering" into a single policy modulation framework. For a pre-trained flow matching policy, it simultaneously learns a latent space noise distribution (for global exploration) and a residual action correction (for local refinement). Without modifying the base policy parameters, it enables efficient fine-tuning, increasing the average success rate from 0.25 (base policy) to 0.87 in simulation and real-world dexterous manipulation.

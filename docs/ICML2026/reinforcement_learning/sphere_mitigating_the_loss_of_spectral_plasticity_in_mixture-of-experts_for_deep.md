@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c94b7d026b5ce74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPHERE: Mitigating the Loss of Spectral Plasticity in Mixture-of-Experts for Deep Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04712](https://arxiv.org/abs/2605.04712)  
 **Code**: Not publicly available  
 **Area**: Reinforcement Learning / Mixture-of-Experts / Continual Learning  
-**Keywords**: Loss of Plasticity, MoE Policy, NTK Spectrum, Effective Rank, Parseval Regularization
+**Keywords**: Loss of Plasticity, MoE Policy, NTK Spectrum, Effective Rank, Parseval Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/](https://en.papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/)  
 
 ## TL;DR
 This paper formalizes the loss of plasticity in Mixture-of-Experts (MoE) policies during continual reinforcement learning (CRL) as the decline of the spectral entropy effective rank of the empirical NTK matrix. It employs Gauss-Newton and Kronecker factorization to reduce this to a computable proxy based on the "expert feature Gram matrix." Finally, a one-line Parseval penalty (SPHERE) is used to increase this proxy, improving task success rates by 133% and 50% in MetaWorld and HumanoidBench CRL settings, respectively.

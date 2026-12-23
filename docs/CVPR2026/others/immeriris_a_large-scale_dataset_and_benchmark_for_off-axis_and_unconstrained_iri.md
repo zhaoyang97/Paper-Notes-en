@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 072a9abf10d9ab25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImmerIris: A Large-Scale Dataset and Benchmark for Off-Axis and Unconstrained Iris Recognition in Immersive Applications
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.10113](https://arxiv.org/abs/2510.10113)  
 **Code**: To be confirmed (Paper promises to release the dataset)  
 **Area**: Biometric Recognition / Dataset and Benchmark / Iris Recognition  
-**Keywords**: Iris recognition, immersive applications, off-axis imaging, normalization-free, face recognition paradigm
+**Keywords**: Iris recognition, immersive applications, off-axis imaging, normalization-free, face recognition paradigm  
+**Web**: [https://en.papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/](https://en.papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/)  
 
 ## TL;DR
 The authors created ImmerIris, a large-scale dataset for "off-axis and unconstrained" iris recognition in XR/VR HMD scenarios, containing 499,800 eye images from 546 subjects. They established 8 evaluation protocols of increasing difficulty and demonstrated that traditional two-stage methods are bottlenecked by "normalization." They propose a NormFree paradigm that directly processes cropped eye images using face recognition backbones, which is simple yet outperforms normalization-based SOTA methods on most protocols.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 931a841571489f8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/diablo_diagonal_blocks_are_sufficient_for_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/diablo_diagonal_blocks_are_sufficient_for_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiaBlo: Diagonal Blocks Are Sufficient For Finetuning
 
 **Conference**: ICLR2026  
 **arXiv**: [2506.03230](https://arxiv.org/abs/2506.03230)  
 **Code**: [ziyangjoy/DiaBlo](https://github.com/ziyangjoy/DiaBlo)  
 **Area**: Code Intelligence  
-**Keywords**: PEFT, diagonal blocks, LoRA alternative, LLM fine-tuning, parameter efficiency
+**Keywords**: PEFT, diagonal blocks, LoRA alternative, LLM fine-tuning, parameter efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/diablo_diagonal_blocks_are_sufficient_for_finetuning/](https://en.papernotes.org/ICLR2026/code_intelligence/diablo_diagonal_blocks_are_sufficient_for_finetuning/)  
 
 ## TL;DR
 

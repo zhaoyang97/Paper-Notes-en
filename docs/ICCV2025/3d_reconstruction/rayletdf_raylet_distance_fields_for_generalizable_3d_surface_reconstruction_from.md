@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57f98707bd332cce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/) for clean math rendering, diagrams, and cross-venue search.
+
 # RayletDF: Raylet Distance Fields for Generalizable 3D Surface Reconstruction from Point Clouds or Gaussians
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.09830](https://arxiv.org/abs/2508.09830)  
 **Code**: [https://github.com/vLAR-group/RayletDF](https://github.com/vLAR-group/RayletDF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Raylet Distance Field, Surface Reconstruction, Point Cloud, 3DGS, Generalization
+**Keywords**: Raylet Distance Field, Surface Reconstruction, Point Cloud, 3DGS, Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/](https://en.papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/)  
 
 ## TL;DR
 This paper proposes RayletDF, a generalizable 3D surface reconstruction method based on a "raylet" (ray segment) distance field. Through three modules — a raylet feature extractor, a distance field predictor, and a multi-raylet mixer — RayletDF directly predicts surface points from point clouds or 3D Gaussians, achieving high-accuracy cross-dataset generalization via a single forward pass on unseen datasets.

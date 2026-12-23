@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3edd724e863924a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/cost-minimized_label-flipping_poisoning_attack_to_llm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/cost-minimized_label-flipping_poisoning_attack_to_llm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cost-Minimized Label-Flipping Poisoning Attack to LLM Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09105](https://arxiv.org/abs/2511.09105)  
 **Code**: [https://github.com/akimotolab/PoisoningCostMinimization](https://github.com/akimotolab/PoisoningCostMinimization)  
 **Area**: Optimization
-**Keywords**: Data poisoning attack, RLHF/DPO, label flipping, convex optimization, LLM alignment security
+**Keywords**: Data poisoning attack, RLHF/DPO, label flipping, convex optimization, LLM alignment security  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/cost-minimized_label-flipping_poisoning_attack_to_llm_alignment/](https://en.papernotes.org/AAAI2026/optimization/cost-minimized_label-flipping_poisoning_attack_to_llm_alignment/)  
 
 ## TL;DR
 

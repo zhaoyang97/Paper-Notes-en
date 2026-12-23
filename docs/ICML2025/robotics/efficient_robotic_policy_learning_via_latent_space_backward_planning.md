@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83b54705b5c24a44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/efficient_robotic_policy_learning_via_latent_space_backward_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/efficient_robotic_policy_learning_via_latent_space_backward_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Robotic Policy Learning via Latent Space Backward Planning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.06861](https://arxiv.org/abs/2505.06861)  
 **Code**: [Project Page](https://lbp-authors.github.io)  
 **Area**: Robotics  
-**Keywords**: Robot planning, latent space, backward planning, subgoal prediction, long-horizon manipulation
+**Keywords**: Robot planning, latent space, backward planning, subgoal prediction, long-horizon manipulation  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/efficient_robotic_policy_learning_via_latent_space_backward_planning/](https://en.papernotes.org/ICML2025/robotics/efficient_robotic_policy_learning_via_latent_space_backward_planning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee884b6dba94051a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mind_the_belief_gap_group_identity_in_the_world_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mind_the_belief_gap_group_identity_in_the_world_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the (Belief) Gap: Group Identity in the World of LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.02016](https://arxiv.org/abs/2503.02016)  
 **Code**: [GitHub](https://github.com/MichiganNLP/BeliefCongruenceSim)  
 **Area**: LLM/NLP  
-**Keywords**: Belief congruence, multi-agent systems, social bias, misinformation propagation, group psychology
+**Keywords**: Belief congruence, multi-agent systems, social bias, misinformation propagation, group psychology  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mind_the_belief_gap_group_identity_in_the_world_of_llms/](https://en.papernotes.org/ACL2025/llm_nlp/mind_the_belief_gap_group_identity_in_the_world_of_llms/)  
 
 ## TL;DR
 

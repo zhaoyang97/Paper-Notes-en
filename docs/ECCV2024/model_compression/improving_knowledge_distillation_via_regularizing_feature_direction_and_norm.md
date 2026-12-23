@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d81ec85a07ac3cbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/improving_knowledge_distillation_via_regularizing_feature_direction_and_norm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/improving_knowledge_distillation_via_regularizing_feature_direction_and_norm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Knowledge Distillation via Regularizing Feature Direction and Norm
 
 **Conference**: ECCV 2024  
 **arXiv**: [2305.17007](https://arxiv.org/abs/2305.17007)  
 **Code**: [GitHub](https://github.com/WangYZ1608/Knowledge-Distillation-via-ND)  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, Feature Direction, Feature Norm, Class Mean Alignment, ND Loss
+**Keywords**: Knowledge Distillation, Feature Direction, Feature Norm, Class Mean Alignment, ND Loss  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/improving_knowledge_distillation_via_regularizing_feature_direction_and_norm/](https://en.papernotes.org/ECCV2024/model_compression/improving_knowledge_distillation_via_regularizing_feature_direction_and_norm/)  
 
 ## TL;DR
 

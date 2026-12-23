@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd6acfd1938151de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/enhancing_3d_gaze_estimation_in_the_wild_using_weak_supervision_with_gaze_follow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/enhancing_3d_gaze_estimation_in_the_wild_using_weak_supervision_with_gaze_follow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing 3D Gaze Estimation in the Wild Using Weak Supervision with Gaze Following Labels
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20249](https://arxiv.org/abs/2502.20249)  
 **Code**: Coming soon  
 **Area**: LLM Evaluation  
-**Keywords**: Gaze estimation, weakly supervised learning, self-training, gaze following, video understanding
+**Keywords**: Gaze estimation, weakly supervised learning, self-training, gaze following, video understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/enhancing_3d_gaze_estimation_in_the_wild_using_weak_supervision_with_gaze_follow/](https://en.papernotes.org/CVPR2025/human_understanding/enhancing_3d_gaze_estimation_in_the_wild_using_weak_supervision_with_gaze_follow/)  
 
 ## TL;DR
 

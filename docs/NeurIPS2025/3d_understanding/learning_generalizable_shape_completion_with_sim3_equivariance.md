@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8dbb702383f7226
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Generalizable Shape Completion with SIM(3) Equivariance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26631](https://arxiv.org/abs/2509.26631)  
 **Code**: [Project Page](https://sime-completion.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: shape completion, SIM(3) equivariance, vector neurons, point cloud, cross-domain generalization
+**Keywords**: shape completion, SIM(3) equivariance, vector neurons, point cloud, cross-domain generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/](https://en.papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/)  
 
 ## TL;DR
 This paper proposes SIMECO, the first SIM(3)-equivariant shape completion network. Through a three-stage modular design — feature canonicalization → similarity-invariant geometric reasoning → transformation recovery — SIMECO outperforms all augmentation-based and equivariant baselines under an unbiased evaluation protocol, achieving a 17% MMD reduction on KITTI and a 14% CD-$\ell_1$ reduction on OmniObject3D. Notably, SIMECO under the stricter protocol still surpasses competing methods evaluated under their own biased settings.

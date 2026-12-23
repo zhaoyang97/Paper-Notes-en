@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f953cffe0a5120fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering Ordinary Differential Equations with LLM-Based Qualitative and Quantitative Evaluation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07323](https://arxiv.org/abs/2605.07323)  
 **Code**: https://github.com/Bon99yun/DoLQ  
 **Area**: Scientific Discovery / Symbolic Regression / LLM Multi-Agent  
-**Keywords**: Symbolic Regression, Ordinary Differential Equations, LLM Agent, Physical Interpretability, Hypothesis Search
+**Keywords**: Symbolic Regression, Ordinary Differential Equations, LLM Agent, Physical Interpretability, Hypothesis Search  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/](https://en.papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/)  
 
 ## TL;DR
 DoLQ inserts a "Scientist Agent" into the search loop of LLM-based symbolic regression. This agent performs simultaneous qualitative (physical plausibility) and quantitative (ablation-based MSE contribution) evaluations, pushing LLM-SR from "low-error but bloated and physically absurd" candidates toward equations that are both numerically accurate and structurally compact.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f98bef07d8bd28e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.01014](https://arxiv.org/abs/2606.01014)  
 **Code**: None  
 **Area**: Diffusion Models / 3D Vision / Human Motion Editing  
-**Keywords**: Text-driven motion editing, Axis-anchored Transformer, Cross-axis fusion, Soft-DTW, Joint-level supervision
+**Keywords**: Text-driven motion editing, Axis-anchored Transformer, Cross-axis fusion, Soft-DTW, Joint-level supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/](https://en.papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/)  
 
 ## TL;DR
 Addressing text-driven 3D human motion editing, this paper utilizes "joint-anchored" and "time-anchored" Transformers to model the joint and time axes separately, integrating them via cross-axis fusion blocks. It incorporates an auxiliary task of regressing the Soft-DTW distance of source/target rotation trajectories, enabling the model to learn not only "when" to edit but also "which joints" to edit, achieving SOTA on MotionFix.

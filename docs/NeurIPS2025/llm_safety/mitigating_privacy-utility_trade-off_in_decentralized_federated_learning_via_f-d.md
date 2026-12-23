@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90cc5795effd27c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Privacy-Utility Trade-off in Decentralized Federated Learning via f-Differential Privacy
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.19934](https://arxiv.org/abs/2510.19934)  
 **Code**: [https://github.com/lx10077/PN-f-DP](https://github.com/lx10077/PN-f-DP)  
 **Area**: Safety  
-**Keywords**: Decentralized Federated Learning, f-Differential Privacy, Privacy Amplification, Random Walk, Correlated Noise
+**Keywords**: Decentralized Federated Learning, f-Differential Privacy, Privacy Amplification, Random Walk, Correlated Noise  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/](https://en.papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/)  
 
 ## TL;DR
 This paper proposes two privacy accounting methods for decentralized federated learning under the f-DP framework—PN-f-DP and Sec-f-LDP—which leverage hypothesis-testing-based privacy measures to consistently yield tighter privacy bounds than Rényi DP, thereby reducing noise injection and improving model utility under equivalent privacy guarantees.

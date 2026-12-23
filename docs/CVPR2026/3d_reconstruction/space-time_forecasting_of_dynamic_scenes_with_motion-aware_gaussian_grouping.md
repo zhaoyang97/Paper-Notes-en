@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 887a57f30f625b54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Space-Time Forecasting of Dynamic Scenes with Motion-aware Gaussian Grouping
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Space-Time_Forecasting_of_Dynamic_Scenes_with_Motion-aware_Gaussian_Grouping_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Dynamic Scene Prediction, Motion Grouping, Long-term Extrapolation, Rigid/Non-rigid Constraints
+**Keywords**: 4D Gaussian Splatting, Dynamic Scene Prediction, Motion Grouping, Long-term Extrapolation, Rigid/Non-rigid Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/](https://en.papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/)  
 
 ## TL;DR
 MoGaF advances 4D Gaussian Splatting from "interpolation of observed frames" to physically consistent long-term scene forecasting. It accomplishes this by grouping Gaussians into object-level units labeled as rigid or non-rigid, applying typed motion constraints during optimization, and utilizing a lightweight Transformer per group for autoregressive motion extrapolation.

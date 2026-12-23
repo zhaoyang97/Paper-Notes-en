@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 1f24e797acf4d815
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SALIENT: Frequency-Aware Paired Diffusion for Controllable Long-Tail CT Detection
 
 **Conference**: CVPR2025  
 **arXiv**: [2602.23447](https://arxiv.org/abs/2602.23447)  
 **Code**: Planned release (Non-commercial academic research license)  
 **Area**: Medical Image  
-**Keywords**: Diffusion models, wavelet domain, long-tail detection, CT augmentation, synthetic data, class imbalance, dose-response
+**Keywords**: Diffusion models, wavelet domain, long-tail detection, CT augmentation, synthetic data, class imbalance, dose-response  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/](https://en.papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/)  
 
 ## TL;DR
 

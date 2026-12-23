@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 11d40a5fd5c54b15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Covariate-Guided Clusterwise Linear Regression for Generalization to Unseen Data
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1XowCDuqSM](https://openreview.net/forum?id=1XowCDuqSM)  
 **Code**: TBD  
 **Area**: Learning Theory / Tabular Regression / Clusterwise Linear Regression  
-**Keywords**: clusterwise regression, covariate-guided routing, vector quantization, convergence analysis, PAC generalization bounds
+**Keywords**: clusterwise regression, covariate-guided routing, vector quantization, convergence analysis, PAC generalization bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/](https://en.papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/)  
 
 ## TL;DR
 Targeting regression tasks where tabular data is only locally linear, this paper proposes CG-CLR: it uses a proxy network to generate local coefficients for each sample, then routes them via **hard vector quantization** to one of $K$ shared linear regressors. This allows **simultaneous learning of "how to allocate new samples" and "linear models for each cluster"** within a single gradient loop, supported by convergence proofs, PAC generalization bounds, and an F-test method for selecting the number of clusters $K$.

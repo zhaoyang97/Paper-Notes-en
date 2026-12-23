@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6d8f696aaf4514de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/improve_language_model_and_brain_alignment_via_associative_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/improve_language_model_and_brain_alignment_via_associative_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improve Language Model and Brain Alignment via Associative Memory
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 6d8f696aaf4514de
 **Code**: [GitHub](https://github.com/lemonsis/Association)  
 **Area**: Cognitive Neuroscience / Language Models  
 **Keywords**: brain alignment, associative memory, fMRI, instruction tuning, GPT-2, LLaMA-2  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/improve_language_model_and_brain_alignment_via_associative_memory/](https://en.papernotes.org/ACL2025/llm_nlp/improve_language_model_and_brain_alignment_via_associative_memory/)  
 
 ## TL;DR
 

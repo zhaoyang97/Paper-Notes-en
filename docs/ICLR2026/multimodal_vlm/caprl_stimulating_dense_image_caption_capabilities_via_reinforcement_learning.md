@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 184b6acde053216f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CapRL: Stimulating Dense Image Capabilities via Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLelnhqXaC](https://openreview.net/forum?id=JLelnhqXaC)  
 **Code**: https://github.com/xxx (CapRL Github Repository provided by authors; refer to the OpenReview page for the specific address)  
 **Area**: Multimodal VLM / Image Captioning / Reinforcement Learning  
-**Keywords**: Dense Image Captioning, RLVR, GRPO, Verifiable Reward, Multimodal Pre-training
+**Keywords**: Dense Image Captioning, RLVR, GRPO, Verifiable Reward, Multimodal Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/)  
 
 ## TL;DR
 CapRL reformulates subjective image caption quality into a verifiable reward defined as "whether a text-only LLM can correctly answer image-related multiple-choice questions based solely on the caption." Using GRPO, Qwen2.5-VL-3B is trained to generate denser and more accurate captions, further yielding the CapRL-5M dataset. This approach significantly outperforms SFT-based caption data in both multimodal pre-training and Prism caption evaluations.

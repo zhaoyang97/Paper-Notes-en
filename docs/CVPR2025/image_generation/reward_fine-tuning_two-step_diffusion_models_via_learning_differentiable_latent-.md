@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9ff39c8f6cdd7f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/reward_fine-tuning_two-step_diffusion_models_via_learning_differentiable_latent-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/reward_fine-tuning_two-step_diffusion_models_via_learning_differentiable_latent-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Fine-Tuning Two-Step Diffusion Models via Learning Differentiable Latent-Space Surrogate Reward
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15247](https://arxiv.org/abs/2411.15247)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Reward Fine-Tuning, Step-Distilled Diffusion Models, Surrogate Reward, Latent-Space Optimization, Reinforcement Learning
+**Keywords**: Reward Fine-Tuning, Step-Distilled Diffusion Models, Surrogate Reward, Latent-Space Optimization, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/reward_fine-tuning_two-step_diffusion_models_via_learning_differentiable_latent-/](https://en.papernotes.org/CVPR2025/image_generation/reward_fine-tuning_two-step_diffusion_models_via_learning_differentiable_latent-/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e0b71c15efe97cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # MODA: MOdular Duplex Attention for Multimodal Perception, Cognition, and Emotion Understanding
 
 **Conference**: ICML 2025 (Spotlight, Top 2.6%)  
@@ -23,6 +26,7 @@ content_hash: 8e0b71c15efe97cb
 **Code**: [https://zzcheng.top/MODA](https://zzcheng.top/MODA)  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal Large Language Models, Attention Mechanism, Cross-Modal Alignment, Emotion Understanding, Cognitive Understanding  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/](https://en.papernotes.org/ICML2025/multimodal_vlm/moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/)  
 
 ## TL;DR
 

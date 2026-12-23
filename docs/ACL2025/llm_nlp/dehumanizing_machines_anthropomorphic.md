@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7372a644ac620b20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dehumanizing_machines_anthropomorphic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dehumanizing_machines_anthropomorphic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dehumanizing Machines: Mitigating Anthropomorphic Behaviors in Text Generation Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14019](https://arxiv.org/abs/2502.14019)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: anthropomorphism, text generation, intervention inventory, human-like behaviors, deanthropomorphization
+**Keywords**: anthropomorphism, text generation, intervention inventory, human-like behaviors, deanthropomorphization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dehumanizing_machines_anthropomorphic/](https://en.papernotes.org/ACL2025/llm_nlp/dehumanizing_machines_anthropomorphic/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 383dca3bd53967c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoBind: Motion Binding for Fine-Grained IMU-Video Pose Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_MoBind_Motion_Binding_for_Fine-Grained_IMU_Video_Pose_Alignment_CVPR_2026_paper.html)  
 **Code**: https://github.com/bbvisual/MoBind  
 **Area**: Human Understanding / Multimodal Contrastive Learning / IMU-Video Alignment  
-**Keywords**: IMU, Skeleton Motion, Hierarchical Contrastive Learning, Temporal Synchronization, Cross-modal Retrieval, Human Action Recognition
+**Keywords**: IMU, Skeleton Motion, Hierarchical Contrastive Learning, Temporal Synchronization, Cross-modal Retrieval, Human Action Recognition  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/](https://en.papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/)  
 
 ## TL;DR
 MoBind utilizes hierarchical contrastive learning to align wearable IMU signals with 2D skeleton motion extracted from video. By aligning IMUs with "skeleton motion" instead of raw pixels to filter out irrelevant backgrounds, decomposing the body into parts for specific IMU pairing, and employing a three-level (token/local/global) contrastive strategy with a masked token prediction task, MoBind significantly outperforms strong baselines in cross-modal retrieval, sub-second temporal synchronization, person/part localization, and action recognition.

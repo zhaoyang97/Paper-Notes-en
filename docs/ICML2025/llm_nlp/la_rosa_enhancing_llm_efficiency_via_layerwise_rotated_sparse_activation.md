@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: c45edf5820ed3c02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/la_rosa_enhancing_llm_efficiency_via_layerwise_rotated_sparse_activation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/la_rosa_enhancing_llm_efficiency_via_layerwise_rotated_sparse_activation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaRoSA: Enhancing LLM Efficiency via Layerwise Rotated Sparse Activation
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.01299](https://arxiv.org/abs/2507.01299)  
 **Area**: LLM/NLP  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/la_rosa_enhancing_llm_efficiency_via_layerwise_rotated_sparse_activation/](https://en.papernotes.org/ICML2025/llm_nlp/la_rosa_enhancing_llm_efficiency_via_layerwise_rotated_sparse_activation/)  
 
 ## TL;DR
 

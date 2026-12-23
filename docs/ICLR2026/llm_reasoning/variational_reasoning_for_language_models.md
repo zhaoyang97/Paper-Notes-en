@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c3c41742ac3492c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/variational_reasoning_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/variational_reasoning_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Reasoning for Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fGGcovg6oW](https://openreview.net/forum?id=fGGcovg6oW)  
 **Code**: Available (Link provided in paper)  
 **Area**: LLM Reasoning  
-**Keywords**: Variational Inference, Latent CoT, ELBO, IWAE, Forward-KL
+**Keywords**: Variational Inference, Latent CoT, ELBO, IWAE, Forward-KL  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/variational_reasoning_for_language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/variational_reasoning_for_language_models/)  
 
 ## TL;DR
 This paper treats the "Chain-of-Thought" (CoT) as a latent variable and "correct answer" as an observation, deriving a training objective from ELBO using variational inference. It introduces a variational posterior with an "answer hint" to sample CoT trajectories more likely to be correct. The model is updated using the IWAE multi-trajectory tight bound with accuracy-based weights, while the posterior is updated using forward-KL to prevent collapse. The authors further prove that RFT and GRPO are "accuracy-weighted local forward-KL," revealing an implicit bias toward easy problems. The method consistently outperforms strong baselines across multiple scales of Qwen2.5/Qwen3.

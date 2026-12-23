@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5a636b18f5592d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # GM-R²: Generative Matching Learning for Unsupervised Geometric Representation and Registration
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e5a636b18f5592d0
 **Code**: None  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Point cloud registration, Unsupervised geometric descriptor, Generative supervision, ControlNet, Cross-view generation  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/](https://en.papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/)  
 
 ## TL;DR
 Ours reformulates "learning geometric descriptors" as a proxy task of "generating cross-view images conditioned on geometry"—only when the geometric features of two point clouds are consistent can the generator conditioned on them synthesize consistent cross-view images. GM-R² uses this generative consistency as implicit supervision to train a ControlNet encoder, achieving unsupervised registration SOTA on 3DMatch / ScanNet, even surpassing some fully supervised methods.

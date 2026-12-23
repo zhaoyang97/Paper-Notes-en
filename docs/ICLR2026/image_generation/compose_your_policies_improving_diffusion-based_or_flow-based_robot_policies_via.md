@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0448c358cbba438b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compose Your Policies! Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01068](https://arxiv.org/abs/2510.01068)  
 **Code**: [https://sagecao1125.github.io/GPC-Site/](https://sagecao1125.github.io/GPC-Site/)  
 **Area**: Image Generation  
-**Keywords**: Policy Composition, Diffusion Policy, Distribution-level Composition, Test-time Search, Robot Manipulation
+**Keywords**: Policy Composition, Diffusion Policy, Distribution-level Composition, Test-time Search, Robot Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/](https://en.papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/)  
 
 ## TL;DR
 This paper proposes General Policy Composition (GPC), which performs a convex combination of distribution scores from multiple pre-trained diffusion or flow policies at test time. This approach yields a stronger policy surpassing any single parent without extra training. It theoretically proves that convex combinations can improve single-step score errors, which propagate to the entire trajectory via Grönwall bounds.

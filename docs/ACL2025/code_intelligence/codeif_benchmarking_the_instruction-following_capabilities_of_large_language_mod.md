@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e3a216a15e47c06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeIF: Benchmarking the Instruction-Following Capabilities of Large Language Models for Code Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19166](https://arxiv.org/abs/2502.19166)  
 **Code**: [https://github.com/lin-rany/codeIF](https://github.com/lin-rany/codeIF)  
 **Area**: Code Intelligence  
-**Keywords**: Code Generation, Instruction Following, Evaluation Benchmark, Constraint Satisfaction, LLM Evaluation
+**Keywords**: Code Generation, Instruction Following, Evaluation Benchmark, Constraint Satisfaction, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod/](https://en.papernotes.org/ACL2025/code_intelligence/codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod/)  
 
 ## TL;DR
 

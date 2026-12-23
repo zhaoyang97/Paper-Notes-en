@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bd1e00100095757
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/donate_or_create_comparing_data_collection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/donate_or_create_comparing_data_collection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Donate or Create? Comparing Data Collection Strategies for Emotion-labeled Multimodal Social Media Posts
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24427](https://arxiv.org/abs/2505.24427)  
 **Code**: [https://www.uni-bamberg.de/en/nlproc/projects/item/](https://www.uni-bamberg.de/en/nlproc/projects/item/)  
 **Area**: Multimodal VLM  
-**Keywords**: emotion detection, data collection, multimodal, social media, author annotation
+**Keywords**: emotion detection, data collection, multimodal, social media, author annotation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/donate_or_create_comparing_data_collection/](https://en.papernotes.org/ACL2025/multimodal_vlm/donate_or_create_comparing_data_collection/)  
 
 ## TL;DR
 This paper systematically compares three strategies for collecting author-annotated emotion data (creation, donation, recent posts). It reveals that research-created data exhibits significant differences from real-world data in text length, emotional prototypicality, and image-text relations. However, created data remains effective for training generalizable models, whereas real-world data is indispensable for accurate model evaluation.

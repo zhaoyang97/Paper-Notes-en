@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fdbced007e1c86f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chart Deep Research in LVLMs via Parallel Relative Policy Optimization
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.06677](https://arxiv.org/abs/2603.06677)  
 **Code**: To be confirmed  
 **Area**: Others  
-**Keywords**: chart understanding, deep research, RLHF, policy optimization, benchmark
+**Keywords**: chart understanding, deep research, RLHF, policy optimization, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/](https://en.papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/)  
 
 ## TL;DR
 Proposes PRPO (Parallel Relative Policy Optimization) to resolve training bottlenecks in GRPO caused by multi-dimensional reward signal interference and heterogeneous data gradient conflicts through parallel decoupling at both reward and data levels. Simultaneously, constructs MCDR-Bench to transform subjective generation evaluation into objective error identification based on the "Principle of Error Uniqueness," enabling quantitative assessment of chart deep research capabilities.

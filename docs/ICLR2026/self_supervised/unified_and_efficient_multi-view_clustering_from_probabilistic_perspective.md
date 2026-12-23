@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: da6260a09486a3c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified and Efficient Multi-view Clustering from Probabilistic Perspective
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: da6260a09486a3c8
 **Code**: Not provided  
 **Area**: Self-Supervised / Representation Learning / Multi-view Clustering  
 **Keywords**: Multi-view clustering, anchor graph learning, probabilistic transition matrix, large-scale clustering, unsupervised learning  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/](https://en.papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/)  
 
 ## TL;DR
 UEMCP reinterprets anchor-based multi-view clustering as "data point $\rightarrow$ anchor $\rightarrow$ category" probabilistic transition learning. It simultaneously learns consensus anchors, view weights, anchor graphs, and category assignments within a unified objective, achieving superior clustering performance and near-linear complexity on several large-scale multi-view datasets.

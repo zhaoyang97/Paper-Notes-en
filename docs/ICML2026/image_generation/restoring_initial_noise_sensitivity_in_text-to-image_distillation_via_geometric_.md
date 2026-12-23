@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87ece068678806fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Restoring Initial Noise Sensitivity in Text-to-Image Distillation via Geometric Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01651](https://arxiv.org/abs/2606.01651)  
 **Code**: https://github.com/Hannah1102/GAD (Available)  
 **Area**: Diffusion Models / T2I Distillation  
-**Keywords**: Diffusion Distillation, Initial Noise Sensitivity, Jacobian-Vector Product, Geometric Alignment, T2I
+**Keywords**: Diffusion Distillation, Initial Noise Sensitivity, Jacobian-Vector Product, Geometric Alignment, T2I  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/](https://en.papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/)  
 
 ## TL;DR
 This paper points out that existing T2I diffusion distillation methods, which focus only on "pointwise output alignment," lead to the collapse of the student model's sensitivity to initial noise. It proposes GAD: using a finite-difference approximation of the Jacobian-Vector Product (JVP) under a pair of perturbed inputs to force the student to match the teacher's directional response to noise perturbations, thereby restoring layout controllability and generation diversity without sacrificing fidelity.

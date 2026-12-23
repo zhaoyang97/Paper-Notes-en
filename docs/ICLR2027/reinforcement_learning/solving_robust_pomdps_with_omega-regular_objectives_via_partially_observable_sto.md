@@ -14,13 +14,17 @@ content_hash: ac7df0a7332afb5c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Robust POMDPs with Omega-regular Objectives via Partially Observable Stochastic Games
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.24986](https://arxiv.org/abs/2608.24986)  
 **OpenReview**: [https://openreview.net/forum?id=PMq14jTY5H](https://openreview.net/forum?id=PMq14jTY5H)  
 **Area**: Reinforcement Learning  
-**Keywords**: Robust POMDPs, Omega-regular Objectives, Partially Observable Stochastic Games, Computational Complexity, Parity Games
+**Keywords**: Robust POMDPs, Omega-regular Objectives, Partially Observable Stochastic Games, Computational Complexity, Parity Games  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/](https://en.papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/)  
 
 ## TL;DR
 This paper proves for the first time a polynomial-time bidirectional semantic equivalence between $(s,a)$-rectangular polytopic Robust POMDPs (RPOMDPs) and Partially Observable Stochastic Games (POSGs) under general $\omega$-regular objectives, deriving a comprehensive computational complexity landscape for RMDPs, one-sided RPOMDPs, and two-sided RPOMDPs across four standard analysis problems.

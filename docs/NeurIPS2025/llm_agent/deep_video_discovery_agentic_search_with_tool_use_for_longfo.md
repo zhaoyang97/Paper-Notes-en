@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3a562ada36fef009
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Video Discovery: Agentic Search with Tool Use for Long-form Video Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18079](https://arxiv.org/abs/2505.18079)  
 **Code**: [https://github.com/microsoft/DeepVideoDiscovery](https://github.com/microsoft/DeepVideoDiscovery)  
 **Area**: LLM Agent / Video Understanding
-**Keywords**: video understanding, agentic search, tool use, long-form video, multi-granular database, adaptive workflow
+**Keywords**: video understanding, agentic search, tool use, long-form video, multi-granular database, adaptive workflow  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/](https://en.papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/)  
 
 ## TL;DR
 This paper proposes DVD (Deep Video Discovery), an agent that frames long-form video understanding as a multi-step information search problem. It first constructs a multi-granular structured database from a long video (global summary + clip-level caption embeddings + frame-level pixels), then provides three search tools (Global Browse / Clip Search / Frame Inspect). A reasoning LLM autonomously orchestrates the search trajectory via an observe-reason-act loop. DVD achieves 74.2% on LVBench (surpassing the previous SOTA MR.Video by 13.4 pp), and 76.0% with subtitles.

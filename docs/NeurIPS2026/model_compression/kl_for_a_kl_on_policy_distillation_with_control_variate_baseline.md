@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 02864052d4836243
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/) for clean math rendering, diagrams, and cross-venue search.
+
 # KL for a KL: On-Policy Distillation with Control Variate Baseline
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07865](https://arxiv.org/abs/2605.07865)  
 **Code**: [https://github.com/holi-lab/vOPD](https://github.com/holi-lab/vOPD)  
 **Area**: Model Compression  
-**Keywords**: on-policy distillation, control variate baseline, policy gradient, variance reduction, LLM reasoning
+**Keywords**: on-policy distillation, control variate baseline, policy gradient, variance reduction, LLM reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/](https://en.papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/)  
 
 ## TL;DR
 Addressing the severe training instability in On-Policy Distillation (OPD) caused by high gradient variance in single-sample Monte Carlo estimation, this paper casts OPD into policy-gradient RL, proves that its value function admits a closed form as the per-token negative reverse KL divergence, and introduces vOPD—an unbiased, critic-free control variate baseline with an efficient top-$k$ approximation that matches full-vocabulary performance while slashing computational overhead.

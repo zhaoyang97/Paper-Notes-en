@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69cd73938328fc54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/infocom_kilobyte-scale_communication-efficient_collaborative_perception_with_inf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/infocom_kilobyte-scale_communication-efficient_collaborative_perception_with_inf/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoCom: Kilobyte-Scale Communication-Efficient Collaborative Perception with Information-Aware Feature Compression
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.10305](https://arxiv.org/abs/2512.10305)  
 **Code**: [GitHub](https://weiquanmin.github.io/infocom)  
 **Area**: Model Compression
-**Keywords**: Collaborative Perception, Communication Efficiency, Information Bottleneck, Feature Compression, 3D Object Detection
+**Keywords**: Collaborative Perception, Communication Efficiency, Information Bottleneck, Feature Compression, 3D Object Detection  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/infocom_kilobyte-scale_communication-efficient_collaborative_perception_with_inf/](https://en.papernotes.org/AAAI2026/model_compression/infocom_kilobyte-scale_communication-efficient_collaborative_perception_with_inf/)  
 
 ## TL;DR
 

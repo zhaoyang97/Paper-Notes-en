@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 364f139c2d9bfd2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Path Knowledge-Augmented Contrastive Alignment Network for Spatially Resolved Transcriptomics
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.17685](https://arxiv.org/abs/2511.17685)  
 **Code**: [coffeeNtv/DKAN](https://github.com/coffeeNtv/DKAN)  
 **Area**: Medical Imaging / Spatial Transcriptomics
-**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Contrastive Learning, Multimodal Alignment, Knowledge Augmentation, Pathology Images
+**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Contrastive Learning, Multimodal Alignment, Knowledge Augmentation, Pathology Images  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/](https://en.papernotes.org/AAAI2026/computational_biology/dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/)  
 
 ## TL;DR
 

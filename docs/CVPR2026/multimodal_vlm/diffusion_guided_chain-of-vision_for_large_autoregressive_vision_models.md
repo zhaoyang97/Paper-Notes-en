@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bb3eb290380f198
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Guided Chain-of-Vision for Large Autoregressive Vision Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Diffusion_Guided_Chain-of-Vision_for_Large_Autoregressive_Vision_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/wxy1006/CoV (Yes, marked as Code will be released)  
 **Area**: Multimodal VLM  
-**Keywords**: Chain-of-Vision, Visual In-context Learning, Autoregressive Vision Models, Diffusion-guided Interpolation, Multi-step Generation
+**Keywords**: Chain-of-Vision, Visual In-context Learning, Autoregressive Vision Models, Diffusion-guided Interpolation, Multi-step Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models/)  
 
 ## TL;DR
 This paper transfers the Chain-of-Thought concept from language models to pure visual Large Autoregressive Models (LVM). By using a pre-trained diffusion model to generate a sequence of visually coherent intermediate frames in the image space as a "task-agnostic reasoning process" inserted into the input sequence, it transforms LVM downstream tasks (segmentation, depth, pose, etc.) from "single-step direct output" to "multi-step progressive generation," achieving stable performance gains across seven visual tasks and three model scales.

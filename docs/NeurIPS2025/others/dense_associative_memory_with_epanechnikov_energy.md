@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd8374ea841f7b0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense Associative Memory with Epanechnikov Energy
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.10801](https://arxiv.org/abs/2506.10801)  
 **Code**: None  
 **Area**: Other
-**Keywords**: associative memory, Hopfield network, energy function, Epanechnikov kernel, emergent memory, ReLU
+**Keywords**: associative memory, Hopfield network, energy function, Epanechnikov kernel, emergent memory, ReLU  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/](https://en.papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/)  
 
 ## TL;DR
 This paper proposes a log-sum-ReLU (LSR) energy function based on the Epanechnikov kernel as a replacement for the conventional log-sum-exp (LSE) energy in Dense Associative Memory. For the first time, it achieves the coexistence of exact retrieval of all stored patterns and the emergence of novel creative local minima, while preserving exponential memory capacity.

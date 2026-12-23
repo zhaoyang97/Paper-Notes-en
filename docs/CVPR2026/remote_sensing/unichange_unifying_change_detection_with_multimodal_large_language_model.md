@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a951b9da08e8199
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/unichange_unifying_change_detection_with_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/unichange_unifying_change_detection_with_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniChange: Unifying Change Detection with Multimodal Large Language Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniChange_Unifying_Change_Detection_with_Multimodal_Large_Language_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/NKU-HLT/UniChange  
 **Area**: Remote Sensing / Multimodal VLM  
-**Keywords**: Change Detection, Multimodal Large Language Model, Special Tokens, Multi-source Joint Training, Semantic Change Detection
+**Keywords**: Change Detection, Multimodal Large Language Model, Special Tokens, Multi-source Joint Training, Semantic Change Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/unichange_unifying_change_detection_with_multimodal_large_language_model/](https://en.papernotes.org/CVPR2026/remote_sensing/unichange_unifying_change_detection_with_multimodal_large_language_model/)  
 
 ## TL;DR
 UniChange unifies Binary Change Detection (BCD) and Semantic Change Detection (SCD) into a single MLLM-based framework. By utilizing the embeddings of three special tokens—`[T1]`, `[T2]`, and `[CHANGE]`—as "queries" to drive a segmentation decoder and replacing fixed classification heads with text prompts, it allows joint training on multi-source remote sensing datasets with conflicting category definitions. It achieves new SOTA performance on WHU-CD, S2Looking, LEVIR-CD+, and SECOND, with IoUs of 90.41, 53.04, 78.87, and 57.62 respectively.

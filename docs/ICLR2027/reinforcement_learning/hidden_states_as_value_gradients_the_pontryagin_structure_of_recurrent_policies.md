@@ -14,6 +14,9 @@ content_hash: 12196de8f876c3e6
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden States as Value Gradients: The Pontryagin Structure of Recurrent Policies
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=LZRD6K72HI](https://openreview.net/forum?id=LZRD6K72HI)  
 **Code**: [https://github.com/DavidLeeftink/anonymousfornow](https://github.com/DavidLeeftink/anonymousfornow)  
 **Area**: Reinforcement Learning  
-**Keywords**: recurrent policies, Pontryagin minimum principle, co-state, value gradient, partially observable RL
+**Keywords**: recurrent policies, Pontryagin minimum principle, co-state, value gradient, partially observable RL  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/](https://en.papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/)  
 
 ## TL;DR
 This paper interprets the hidden state of a recurrent policy as the co-state (optimal value function gradient) in Pontryagin's minimum principle, formalizes a class of co-state policies that encompasses modern state space models and linear RNNs, and introduces an actor-critic co-state supervision loss that boosts both co-state decodability and return on nonlinear stabilization and humanoid locomotion tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5d826806dc077f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/context-aware_hierarchical_merging_for_long_document_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/context-aware_hierarchical_merging_for_long_document_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Aware Hierarchical Merging for Long Document Summarization
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.00977](https://arxiv.org/abs/2502.00977)  
 **Code**: [https://github.com/Leonard907/CAHM](https://github.com/Leonard907/CAHM)  
 **Area**: LLM (Other)  
-**Keywords**: Long Document Summarization, Hierarchical Merging, Context Enhancement, Hallucination Mitigation, Faithfulness
+**Keywords**: Long Document Summarization, Hierarchical Merging, Context Enhancement, Hallucination Mitigation, Faithfulness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/context-aware_hierarchical_merging_for_long_document_summarization/](https://en.papernotes.org/ACL2025/llm_nlp/context-aware_hierarchical_merging_for_long_document_summarization/)  
 
 ## TL;DR
 

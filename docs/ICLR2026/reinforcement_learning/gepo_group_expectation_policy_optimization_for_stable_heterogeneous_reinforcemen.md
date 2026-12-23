@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f63fc609d4fef163
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEPO: Group Expectation Policy Optimization for Stable Heterogeneous Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f63fc609d4fef163
 **Code**: [https://github.com/HanlardResearch/Hetero-RL](https://github.com/HanlardResearch/Hetero-RL)  
 **Area**: Reinforcement Learning / LLM Post-training  
 **Keywords**: Asynchronous RL, Importance Sampling, Variance Reduction, Decentralized Training, Policy Staleness  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/](https://en.papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/)  
 
 ## TL;DR
 Addressing the training instability of LLM reinforcement learning in decentralized environments with high network latency, this paper proposes coarsening importance weight granularity from the token/sequence level to the **group level** (using group-wise expected probabilities as the denominator). Theoretically, this exponentially reduces importance weight variance against high KL divergence, maintaining performance with only a 3% drop under 1800s latency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f8cf9bc027fe691
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q&C: When Quantization Meets Cache in Efficient Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AH7hbA7Zkk](https://openreview.net/forum?id=AH7hbA7Zkk)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Diffusion Model Acceleration  
-**Keywords**: Post-Training Quantization, Feature Cache, Diffusion Models, Calibration Dataset, Exposure Bias
+**Keywords**: Post-Training Quantization, Feature Cache, Diffusion Models, Calibration Dataset, Exposure Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/](https://en.papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/)  
 
 ## TL;DR
 This paper presents the first systematic study of the joint effects of "quantization + cache" acceleration mechanisms. It identifies that the superposition of these two techniques compromises the sample effectiveness of PTQ calibration sets and amplifies exposure bias in the sampling distribution. It proposes Temperature-Aware Parallel Clustering (TAP) to re-select calibration samples and training-free Variance Compensation (VC) to correct distribution variance, achieving up to a $12.7\times$ speedup on DiT with almost no loss in generation quality.

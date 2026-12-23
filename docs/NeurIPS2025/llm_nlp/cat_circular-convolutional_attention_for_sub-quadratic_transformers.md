@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70d46d48da474270
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAT: Circular-Convolutional Attention for Sub-Quadratic Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.06704](https://arxiv.org/abs/2504.06704)  
 **Code**: Unavailable (not released by authors)  
 **Area**: LLM/NLP / Transformer Efficiency
-**Keywords**: Circulant convolution, FFT attention, sub-quadratic complexity, softmax preservation, EIT framework
+**Keywords**: Circulant convolution, FFT attention, sub-quadratic complexity, softmax preservation, EIT framework  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/](https://en.papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/)  
 
 ## TL;DR
 

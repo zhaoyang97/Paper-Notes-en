@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d2cf3827b31bf871
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/flowdc_flow-based_decoupling-decay_for_complex_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/flowdc_flow-based_decoupling-decay_for_complex_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowDC: Flow-Based Decoupling-Decay for Complex Image Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d2cf3827b31bf871
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Editing  
 **Keywords**: Complex Image Editing, Flow Matching, Velocity Decoupling, Orthogonal Decay, Rectified Flow  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/flowdc_flow-based_decoupling-decay_for_complex_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/flowdc_flow-based_decoupling-decay_for_complex_image_editing/)  
 
 ## TL;DR
 FlowDC decomposes complex target prompts with multiple editing goals into a sequence of progressive sub-prompts. It calculates "editing directions" for each goal along parallel trajectories and orthogonalizes them into a basis. By projecting the original editing velocity onto this basis, it **retains components within the subspace and decays components orthogonal to the editing directions**, achieving multi-target semantic alignment and source image consistency in a **single round**.

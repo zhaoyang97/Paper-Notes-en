@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c059e94b1fabe597
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/realizable_bayes-consistency_for_general_metric_losses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/realizable_bayes-consistency_for_general_metric_losses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Realizable Bayes-Consistency for General Metric Losses
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03823](https://arxiv.org/abs/2605.03823)  
 **Code**: None  
 **Area**: Learning Theory / Metric Losses / Bayes Consistency  
-**Keywords**: Learnability, Metric loss, Littlestone tree, Universal consistency, Gale-Stewart game
+**Keywords**: Learnability, Metric loss, Littlestone tree, Universal consistency, Gale-Stewart game  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/realizable_bayes-consistency_for_general_metric_losses/](https://en.papernotes.org/ICML2026/learning_theory/realizable_bayes-consistency_for_general_metric_losses/)  
 
 ## TL;DR
 This paper provides a sharp characterization of the open problem regarding when a hypothesis class $\mathcal{H}$ admits a distribution-free strong universal Bayes-consistent learning algorithm under general (possibly unbounded) metric losses in the realizable setting. The necessary and sufficient condition is that $\mathcal{H}$ does not contain a new combinatorial obstacle called an "unbounded-gap Littlestone tree."

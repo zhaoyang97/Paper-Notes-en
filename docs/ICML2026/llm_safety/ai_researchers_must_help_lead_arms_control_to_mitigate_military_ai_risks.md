@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afb92845bab67ffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: AI Researchers Must Help Lead Arms Control to Mitigate Military AI Risks
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11533](https://arxiv.org/abs/2606.11533)  
 **Code**: None (Position paper)  
 **Area**: Safety  
-**Keywords**: Military AI, Arms Control, Nuclear Deterrence Analogy, Escalation Risk, Responsibility of AI Researchers
+**Keywords**: Military AI, Arms Control, Nuclear Deterrence Analogy, Escalation Risk, Responsibility of AI Researchers  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/](https://en.papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/)  
 
 ## TL;DR
 This is a position paper arguing that **AI researchers must look beyond distant superintelligence risks and proactively lead technical research into "arms control" for military AI**. Using historical precedents from nuclear arms control as a template, the authors demonstrate that integrating frontier models into military systems introduces risks with extremely poor verifiability—such as escalation, alignment faking, and gradual human disempowerment—for which current diplomatic tools are unprepared. They call for a formal collaboration mechanism between AI researchers and arms control experts to solve technical challenges regarding verification, trust, and transparency.

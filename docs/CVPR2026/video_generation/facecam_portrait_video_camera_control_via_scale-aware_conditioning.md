@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 460b2438badd0365
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/facecam_portrait_video_camera_control_via_scale-aware_conditioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/facecam_portrait_video_camera_control_via_scale-aware_conditioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaceCam: Portrait Video Camera Control via Scale-Aware Conditioning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.05506](https://arxiv.org/abs/2603.05506)  
 **Code**: [Available](https://weijielyu.github.io/FaceCam)  
 **Area**: Video Generation
-**Keywords**: Camera Control, Portrait Video Generation, Scale-Aware, Facial Landmarks, Video Diffusion Model
+**Keywords**: Camera Control, Portrait Video Generation, Scale-Aware, Facial Landmarks, Video Diffusion Model  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/facecam_portrait_video_camera_control_via_scale-aware_conditioning/](https://en.papernotes.org/CVPR2026/video_generation/facecam_portrait_video_camera_control_via_scale-aware_conditioning/)  
 
 ## TL;DR
 

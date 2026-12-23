@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47576815f87da6c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Failures to Surface Harmful Contents in Video Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.10974](https://arxiv.org/abs/2508.10974)  
 **Code**: [https://github.com/yuxincao22/VideoLLM-Failures](https://github.com/yuxincao22/VideoLLM-Failures)  
 **Area**: Model Compression
-**Keywords**: VideoLLM, Harmful Content Detection, Security Vulnerabilities, Black-box Attack, Multimodal Safety
+**Keywords**: VideoLLM, Harmful Content Detection, Security Vulnerabilities, Black-box Attack, Multimodal Safety  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/](https://en.papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/)  
 
 ## TL;DR
 This paper presents the first systematic security analysis of VideoLLMs, identifying three structural design flaws — sparse temporal sampling, spatial token downsampling, and modality fusion imbalance — that cause clearly visible harmful content in videos to be omitted from model-generated textual summaries (omission rate exceeding 90%). Three zero-query black-box attacks are designed to empirically validate the severity of these vulnerabilities.

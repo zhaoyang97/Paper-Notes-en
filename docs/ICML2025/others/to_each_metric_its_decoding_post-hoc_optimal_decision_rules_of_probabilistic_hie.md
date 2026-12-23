@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d95270a2cb9b587c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Each Metric Its Decoding: Post-Hoc Optimal Decision Rules of Probabilistic Hierarchical Classifiers
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.01552](https://arxiv.org/abs/2506.01552)  
 **Code**: [https://github.com/RomanPlaud/hierarchical_decision_rules](https://github.com/RomanPlaud/hierarchical_decision_rules)  
 **Area**: Classification / Hierarchical Classification  
-**Keywords**: hierarchical classification, decision rules, optimal decoding, F-beta score, probabilistic classifiers
+**Keywords**: hierarchical classification, decision rules, optimal decoding, F-beta score, probabilistic classifiers  
+**Web**: [https://en.papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/](https://en.papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/)  
 
 ## TL;DR
 This paper proposes a post-hoc optimal decoding framework for probabilistic hierarchical classifiers. It derives optimal decision rules for various evaluation metrics (such as hierarchical $F_\beta$) and provides general algorithms when the prediction candidate set is restricted to the node set. Furthermore, it derives a dedicated optimal strategy for hierarchical $hF_\beta$ in subset prediction.

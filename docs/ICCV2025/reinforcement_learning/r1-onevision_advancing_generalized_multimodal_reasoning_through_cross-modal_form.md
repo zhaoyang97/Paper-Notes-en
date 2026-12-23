@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e6a18b6a9557d849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/reinforcement_learning/r1-onevision_advancing_generalized_multimodal_reasoning_through_cross-modal_form/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/reinforcement_learning/r1-onevision_advancing_generalized_multimodal_reasoning_through_cross-modal_form/) for clean math rendering, diagrams, and cross-venue search.
+
 # R1-Onevision: Advancing Generalized Multimodal Reasoning through Cross-Modal Formalization
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10615](https://arxiv.org/abs/2503.10615)  
 **Code**: None  
 **Area**: Reinforcement Learning / Multimodal Reasoning
-**Keywords**: multimodal reasoning, cross-modal formalization, reinforcement learning, vision-language model, reasoning benchmark
+**Keywords**: multimodal reasoning, cross-modal formalization, reinforcement learning, vision-language model, reasoning benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/reinforcement_learning/r1-onevision_advancing_generalized_multimodal_reasoning_through_cross-modal_form/](https://en.papernotes.org/ICCV2025/reinforcement_learning/r1-onevision_advancing_generalized_multimodal_reasoning_through_cross-modal_form/)  
 
 ## TL;DR
 

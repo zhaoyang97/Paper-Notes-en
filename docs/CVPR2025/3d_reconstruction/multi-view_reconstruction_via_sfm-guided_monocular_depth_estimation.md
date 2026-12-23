@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: cf3bb2676b1ace6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/multi-view_reconstruction_via_sfm-guided_monocular_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/multi-view_reconstruction_via_sfm-guided_monocular_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-view Reconstruction via SfM-guided Monocular Depth Estimation
+
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/multi-view_reconstruction_via_sfm-guided_monocular_depth_estimation/](https://en.papernotes.org/CVPR2025/3d_reconstruction/multi-view_reconstruction_via_sfm-guided_monocular_depth_estimation/)  
 
 ## TL;DR
 

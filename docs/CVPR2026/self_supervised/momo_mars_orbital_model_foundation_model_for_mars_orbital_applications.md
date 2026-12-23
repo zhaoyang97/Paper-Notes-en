@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a249eb3077472df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOMO: Mars Orbital Model — Foundation Model for Mars Orbital Applications
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02719](https://arxiv.org/abs/2604.02719)  
 **Code**: [https://github.com/kerner-lab/MOMO](https://github.com/kerner-lab/MOMO)  
 **Area**: Self-supervised  
-**Keywords**: Mars remote sensing, Foundation model, Model fusion, Checkpoint selection strategy, Multi-sensor
+**Keywords**: Mars remote sensing, Foundation model, Model fusion, Checkpoint selection strategy, Multi-sensor  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/](https://en.papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/)  
 
 ## TL;DR
 

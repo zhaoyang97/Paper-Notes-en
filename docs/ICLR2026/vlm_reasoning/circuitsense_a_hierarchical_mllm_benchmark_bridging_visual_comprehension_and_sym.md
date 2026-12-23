@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ea6eca3d66f7b66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/) for clean math rendering, diagrams, and cross-venue search.
+
 # CircuitSense: A Hierarchical MLLM Benchmark Bridging Visual Comprehension and Symbolic Reasoning in Engineering Design Process
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WEuJlEJmX8](https://openreview.net/forum?id=WEuJlEJmX8)  
 **Code**: [Project Page](https://circuitsense-benchmark.github.io)  
 **Area**: Multimodal VLM / Visual Reasoning / Datasets & Benchmarks  
-**Keywords**: Circuit Understanding, Visual-to-Symbolic Reasoning, MLLM Evaluation, Hierarchical Benchmark, Synthetic Data Generation
+**Keywords**: Circuit Understanding, Visual-to-Symbolic Reasoning, MLLM Evaluation, Hierarchical Benchmark, Synthetic Data Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/](https://en.papernotes.org/ICLR2026/vlm_reasoning/circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/)  
 
 ## TL;DR
 CircuitSense establishes the first MLLM benchmark organized by engineering abstraction levels, emphasizing the derivation of symbolic equations from circuit schematics. Using 8,006 problems (human-curated + synthetically generated), it systematically evaluates 8 MLLMs, revealing a fundamental gap where closed-source models exceed 85% in perception tasks but plummet below 19% in symbolic derivation.

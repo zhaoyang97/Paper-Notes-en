@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a3ff82e918b90b3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning
 
 **Conference**: ICLR 2026 (Oral)  
@@ -22,6 +25,7 @@ content_hash: a3ff82e918b90b3d
 **Code**: [https://github.com/gepa-ai/gepa](https://github.com/gepa-ai/gepa)  
 **Area**: Interpretability  
 **Keywords**: Prompt Optimization, Evolutionary Search, Natural Language Reflection, Pareto Frontier, GRPO Alternative  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/](https://en.papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/)  
 
 ## TL;DR
 The study proposes GEPA (Genetic-Pareto), a prompt optimizer that diagnoses issues and iteratively optimizes prompts through natural language reflection based on a small number of execution trajectories. It outperforms GRPO by an average of 6% (up to 20%) across six tasks while using only 1/35 of the sampling volume.

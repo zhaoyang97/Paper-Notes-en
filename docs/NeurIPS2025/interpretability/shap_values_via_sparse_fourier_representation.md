@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9fecee6b1107c3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHAP Values via Sparse Fourier Representation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.06300](https://arxiv.org/abs/2410.06300)  
 **Code**: Not available  
 **Area**: Explainable AI / Shapley Value Computation
-**Keywords**: SHAP values, Fourier representation, sparse Walsh-Hadamard transform, feature attribution, accelerated computation
+**Keywords**: SHAP values, Fourier representation, sparse Walsh-Hadamard transform, feature attribution, accelerated computation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/](https://en.papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/)  
 
 ## TL;DR
 

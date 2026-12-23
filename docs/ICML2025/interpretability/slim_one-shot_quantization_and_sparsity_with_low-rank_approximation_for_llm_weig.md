@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 73e2bd007e2f3a86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/slim_one-shot_quantization_and_sparsity_with_low-rank_approximation_for_llm_weig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/slim_one-shot_quantization_and_sparsity_with_low-rank_approximation_for_llm_weig/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLiM: One-shot Quantization and Sparsity with Low-rank Approximation for LLM Weight Compression
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: 73e2bd007e2f3a86
 **Code**: [GitHub](https://github.com/Mohammad-Mozaffari/slim)  
 **Area**: Interpretability  
 **Keywords**: one-shot compression, quantization, sparsity, low-rank adapter, SLiM-Quant, SLiM-LoRA  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/slim_one-shot_quantization_and_sparsity_with_low-rank_approximation_for_llm_weig/](https://en.papernotes.org/ICML2025/interpretability/slim_one-shot_quantization_and_sparsity_with_low-rank_approximation_for_llm_weig/)  
 
 ## TL;DR
 

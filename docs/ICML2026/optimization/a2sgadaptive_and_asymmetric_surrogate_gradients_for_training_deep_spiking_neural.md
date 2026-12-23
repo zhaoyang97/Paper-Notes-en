@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90809d4c712a1d15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/a2sgadaptive_and_asymmetric_surrogate_gradients_for_training_deep_spiking_neural/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/a2sgadaptive_and_asymmetric_surrogate_gradients_for_training_deep_spiking_neural/) for clean math rendering, diagrams, and cross-venue search.
+
 # A2SG: Adaptive and Asymmetric Surrogate Gradients for Training Deep Spiking Neural Networks
 
 **Conference**: ICML2026  
 **arXiv**: [2606.11236](https://arxiv.org/abs/2606.11236)  
 **Code**: https://github.com/KIST-NCL/A2SG.git  
 **Area**: Optimization / Spiking Neural Networks / Surrogate Gradient Training  
-**Keywords**: Spiking Neural Networks, Surrogate Gradient, Flat Minima, Loss Curvature, Temporal Gradient Consistency
+**Keywords**: Spiking Neural Networks, Surrogate Gradient, Flat Minima, Loss Curvature, Temporal Gradient Consistency  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/a2sgadaptive_and_asymmetric_surrogate_gradients_for_training_deep_spiking_neural/](https://en.papernotes.org/ICML2026/optimization/a2sgadaptive_and_asymmetric_surrogate_gradients_for_training_deep_spiking_neural/)  
 
 ## TL;DR
 To address the dual issues of "sharp loss landscapes" and "conflicting gradients across timesteps" in deep Spiking Neural Networks (SNNs) trained with surrogate gradients, this paper proposes a unified framework, A2SG. On one hand, it employs an adaptive effective window width (automatically adjusting $\beta$ based on Spatial Gradient Variation (SGV) and Temporal Gradient Consistency (TGC)) to suppress gradient variation and align directions across timesteps. On the other hand, it replaces symmetric surrogate functions with an asymmetric shape that allocates gradients based on membrane potential levels. It theoretically proves that asymmetric shapes exhibit lower variation than symmetric ones and that smaller local gradient variation leads to flatter loss landscapes, consistently improving accuracy and energy efficiency across CNN and Transformer-based SNNs.

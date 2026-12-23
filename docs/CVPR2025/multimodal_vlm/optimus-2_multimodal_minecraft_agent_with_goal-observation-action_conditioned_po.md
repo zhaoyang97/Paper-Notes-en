@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9fa26a84d5e6d9d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/optimus-2_multimodal_minecraft_agent_with_goal-observation-action_conditioned_po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/optimus-2_multimodal_minecraft_agent_with_goal-observation-action_conditioned_po/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimus-2: Multimodal Minecraft Agent with Goal-Observation-Action Conditioned Policy
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19902](https://arxiv.org/abs/2502.19902)  
 **Code**: [https://cybertronagent.github.io/Optimus-2.github.io/](https://cybertronagent.github.io/Optimus-2.github.io/)  
 **Area**: Multimodal Large Models / Embodied AI  
-**Keywords**: Minecraft Agent, Multimodal Large Language Model, Behavior Cloning, Goal-Conditioned Policy, Observation-Action Causal Modeling, GOAP, MGOA Dataset
+**Keywords**: Minecraft Agent, Multimodal Large Language Model, Behavior Cloning, Goal-Conditioned Policy, Observation-Action Causal Modeling, GOAP, MGOA Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/optimus-2_multimodal_minecraft_agent_with_goal-observation-action_conditioned_po/](https://en.papernotes.org/CVPR2025/multimodal_vlm/optimus-2_multimodal_minecraft_agent_with_goal-observation-action_conditioned_po/)  
 
 ## TL;DR
 

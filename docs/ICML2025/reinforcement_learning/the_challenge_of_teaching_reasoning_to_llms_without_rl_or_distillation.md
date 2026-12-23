@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76c00485792e9dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Challenge of Teaching Reasoning to LLMs Without RL or Distillation
 
 **Conference**: ICML 2025 (AI for Math Workshop)  
 **arXiv**: [2507.09850](https://arxiv.org/abs/2507.09850)  
 **Code**: None (Dataset released: nvidia/Nemotron-Math-HumanReasoning)  
 **Area**: Reinforcement Learning  
-**Keywords**: Chain-of-Thought, Reasoning Ability, Fine-tuning, Long CoT, Human Annotation
+**Keywords**: Chain-of-Thought, Reasoning Ability, Fine-tuning, Long CoT, Human Annotation  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/](https://en.papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4650b29207839acc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/deep_learning_is_not_so_mysterious_or_different/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/deep_learning_is_not_so_mysterious_or_different/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Learning is Not So Mysterious or Different
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.02113](https://arxiv.org/abs/2503.02113)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: Generalization theory, Soft inductive biases, PAC-Bayes, Benign overfitting, Double descent
+**Keywords**: Generalization theory, Soft inductive biases, PAC-Bayes, Benign overfitting, Double descent  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/deep_learning_is_not_so_mysterious_or_different/](https://en.papernotes.org/ICML2025/self_supervised/deep_learning_is_not_so_mysterious_or_different/)  
 
 ## TL;DR
 

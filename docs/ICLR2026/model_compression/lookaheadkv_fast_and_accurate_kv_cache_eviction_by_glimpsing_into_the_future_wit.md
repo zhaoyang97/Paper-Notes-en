@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35419ba4e99db005
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # LookaheadKV: Fast and Accurate KV Cache Eviction by Glimpsing into the Future without Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.10899](https://arxiv.org/abs/2603.10899)  
 **Code**: [GitHub](https://github.com/SamsungLabs/LookaheadKV)  
 **Area**: Model Compression  
-**Keywords**: KV cache compression, attention importance prediction, LoRA, lookahead tokens, long-context inference
+**Keywords**: KV cache compression, attention importance prediction, LoRA, lookahead tokens, long-context inference  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/](https://en.papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/)  
 
 ## TL;DR
 Proposes LookaheadKV, which utilizes learnable lookahead tokens and selectively activated LoRA modules to predict the attention importance scores of actual responses. This achieves fast and accurate KV cache eviction without draft generation, outperforming existing methods on multiple long-context benchmarks while reducing eviction overhead by up to 14.5x.

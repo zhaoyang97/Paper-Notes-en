@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4044121d6bcd0ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PROGRESSLM: Towards Progress Reasoning in Vision-Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2601.15224](https://arxiv.org/abs/2601.15224)  
 **Code**: Website / Code / Model / Dataset are noted in markers, but specific URLs are not expanded  
 **Area**: Multimodal VLM / Embodied Task Progress Reasoning  
-**Keywords**: Progress Reasoning, VLM Evaluation, Embodied AI, Two-Stage Reasoning, RL Fine-tuning
+**Keywords**: Progress Reasoning, VLM Evaluation, Embodied AI, Two-Stage Reasoning, RL Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/](https://en.papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/)  
 
 ## TL;DR
 This paper defines the ability to "judge task completion stages from a single-frame observation" as the VLM's progress reasoning capability. It constructs Progress-Bench and ProgressLM-45K, demonstrating that explicit learning of "episodic retrieval + mental simulation" is more stable than simple prompt-based reasoning.

@@ -12,12 +12,16 @@ tags:
 content_hash: b3cb122b16a74249
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/autonomous_driving/robust_advisory_autonomy_for_traffic_optimization_via_hierarchical_adversarial_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/autonomous_driving/robust_advisory_autonomy_for_traffic_optimization_via_hierarchical_adversarial_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2612.08707](https://arxiv.org/abs/2612.08707)  
 **Area**: Autonomous Driving  
 **Keywords**: advisory autonomy, traffic coordination, coarse-grained speed guidance, reinforcement learning, robustness  
+**Web**: [https://en.papernotes.org/AAAI2027/autonomous_driving/robust_advisory_autonomy_for_traffic_optimization_via_hierarchical_adversarial_r/](https://en.papernotes.org/AAAI2027/autonomous_driving/robust_advisory_autonomy_for_traffic_optimization_via_hierarchical_adversarial_r/)  
 
 ## TL;DR
 

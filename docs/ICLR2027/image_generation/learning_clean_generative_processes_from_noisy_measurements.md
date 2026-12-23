@@ -12,13 +12,18 @@ tags:
 date: 2026-12-19
 content_hash: 3fd10795cc3d3aab
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Clean Generative Processes from Noisy Measurements
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.42036](https://arxiv.org/abs/2610.42036)  
 **OpenReview**: [https://openreview.net/forum?id=9N6imeDiHG](https://openreview.net/forum?id=9N6imeDiHG)  
 **Area**: Image Generation  
-**Keywords**: Non-Gaussian Generative Processes, Noise2Noise, Consistency Loss, Stochastic Localization, Jump Processes
+**Keywords**: Non-Gaussian Generative Processes, Noise2Noise, Consistency Loss, Stochastic Localization, Jump Processes  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/](https://en.papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/)  
 
 ## TL;DR
 This paper constructs forward information-accumulating generative processes directly from known physical measurement laws (Gaussian, Poisson, binomial, Gamma, and negative binomial), pairing generalized Noise2Noise regression below the training information level with a self-simulated consistency loss above it to learn clean image generation from noisy observations alone, cutting CIFAR-10 continuation FID by 5.3x–14.7x and outperforming GAP on photon-counting microscopy.

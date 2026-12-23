@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57a966017bf61ba1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foresee-to-Ground: From Predictive Temporal Perception to Evidence-Driven Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21973](https://arxiv.org/abs/2605.21973)  
 **Code**: TBD  
 **Area**: Video Understanding / Multimodal VLM / Video Temporal Grounding  
-**Keywords**: Video Temporal Grounding (VTG), Video-LLM, Evidence Pool, Identify-then-Measure, Boundary Detection
+**Keywords**: Video Temporal Grounding (VTG), Video-LLM, Evidence Pool, Identify-then-Measure, Boundary Detection  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/](https://en.papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/)  
 
 ## TL;DR
 Foresee-to-Ground (F2G) reformulates Video Temporal Grounding (VTG) from direct timestamp regression into an "identify-then-measure" two-stage problem. By utilizing predictive temporal perception and a span evidence encoder to build a candidate event evidence pool, the LLM generates precise boundaries constrained by selected events. This approach improves R@0.7 by 4.1 points on Charades-STA and 6.7 points on ActivityNet.

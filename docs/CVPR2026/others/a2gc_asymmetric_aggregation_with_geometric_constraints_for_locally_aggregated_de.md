@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 93ef210d5960894e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/a2gc_asymmetric_aggregation_with_geometric_constraints_for_locally_aggregated_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/a2gc_asymmetric_aggregation_with_geometric_constraints_for_locally_aggregated_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # A2GC: Asymmetric Aggregation with Geometric Constraints for Locally Aggregated Descriptors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_A2GC_Asymmetric_Aggregation_with_Geometric_Constraints_for_Locally_Aggregated_Descriptors_CVPR_2026_paper.html)  
 **Code**: https://github.com/CV4RA/A2GC  
 **Area**: Visual Place Recognition / Image Retrieval  
-**Keywords**: Visual Place Recognition, Optimal Transport, Feature Aggregation, Asymmetric Sinkhorn, Geometric Constraints
+**Keywords**: Visual Place Recognition, Optimal Transport, Feature Aggregation, Asymmetric Sinkhorn, Geometric Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/others/a2gc_asymmetric_aggregation_with_geometric_constraints_for_locally_aggregated_de/](https://en.papernotes.org/CVPR2026/others/a2gc_asymmetric_aggregation_with_geometric_constraints_for_locally_aggregated_de/)  
 
 ## TL;DR
 Addressing the failure of the "symmetric Sinkhorn" assumption in feature aggregation for Visual Place Recognition (VPR), A2GC reformulates the Optimal Transport solver into an **asymmetric** version (averaging row/column normalization + independent source/target marginal calibration) and overlays a **geometric constraint branch** (using learnable coordinate embeddings to bias spatially adjacent features towards the same cluster), achieving 95.6% Recall@1 on Pitts30k.

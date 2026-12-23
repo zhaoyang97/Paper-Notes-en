@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d1f7479927af3a65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Physically Sound Designs from Text and a Set of Physical Constraints
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: d1f7479927af3a65
 **Authors**: Gregory Barber, Todd C. Henry, Mulugeta A. Haile (DEVCOM Army Research Laboratory)
 **Code**: None  
 **Area**: Generative Design / Topology Optimization / Text-Guided Design
-**Keywords**: topology optimization, CLIP, differentiable physics, text-informed design, structural optimization, 3D printing
+**Keywords**: topology optimization, CLIP, differentiable physics, text-informed design, structural optimization, 3D printing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef06d5732022ceb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/visionzip_longer_is_better_but_not_necessary_in_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/visionzip_longer_is_better_but_not_necessary_in_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionZip: Longer is Better but Not Necessary in Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04467](https://arxiv.org/abs/2412.04467)  
 **Code**: [https://github.com/dvlab-research/VisionZip](https://github.com/dvlab-research/VisionZip)  
 **Area**: Multimodal VLMs  
-**Keywords**: Vision Token Compression, Attention Redundancy, Token Selection and Merging, Efficient Inference, Multi-turn Dialogue
+**Keywords**: Vision Token Compression, Attention Redundancy, Token Selection and Merging, Efficient Inference, Multi-turn Dialogue  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/visionzip_longer_is_better_but_not_necessary_in_vision_language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/visionzip_longer_is_better_but_not_necessary_in_vision_language_models/)  
 
 ## TL;DR
 

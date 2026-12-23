@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d880d9167895cdaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/adaptive_theory_of_mind_for_llm-based_multi-agent_coordination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/adaptive_theory_of_mind_for_llm-based_multi-agent_coordination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Theory of Mind for LLM-based Multi-Agent Coordination
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.16264](https://arxiv.org/abs/2603.16264)  
 **Code**: [https://github.com/ChunjiangMonkey/Adaptive-ToM](https://github.com/ChunjiangMonkey/Adaptive-ToM)  
 **Area**: LLM Agent  
-**Keywords**: Theory of Mind, LLM Multi-Agent, Zero-Shot Coordination, Online Learning, Expert Advice
+**Keywords**: Theory of Mind, LLM Multi-Agent, Zero-Shot Coordination, Online Learning, Expert Advice  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/adaptive_theory_of_mind_for_llm-based_multi-agent_coordination/](https://en.papernotes.org/AAAI2026/llm_agent/adaptive_theory_of_mind_for_llm-based_multi-agent_coordination/)  
 
 ## TL;DR
 

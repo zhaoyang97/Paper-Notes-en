@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 428fa916f6b8d484
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/impara-ged_grammatical_error_detection_is_boosting_reference-free_grammatical_er/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/impara-ged_grammatical_error_detection_is_boosting_reference-free_grammatical_er/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMPARA-GED: Grammatical Error Detection is Boosting Reference-free Grammatical Error Quality Estimator
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02899](https://arxiv.org/abs/2506.02899)  
 **Code**: [HuggingFace](https://huggingface.co/naist-nlp/IMPARA-GED)  
 **Area**: LLM (Other)  
-**Keywords**: Grammatical Error Correction Evaluation, Grammatical Error Detection, Reference-free Evaluation, Quality Estimation, SEEDA
+**Keywords**: Grammatical Error Correction Evaluation, Grammatical Error Detection, Reference-free Evaluation, Quality Estimation, SEEDA  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/impara-ged_grammatical_error_detection_is_boosting_reference-free_grammatical_er/](https://en.papernotes.org/ACL2025/llm_nlp/impara-ged_grammatical_error_detection_is_boosting_reference-free_grammatical_er/)  
 
 ## TL;DR
 

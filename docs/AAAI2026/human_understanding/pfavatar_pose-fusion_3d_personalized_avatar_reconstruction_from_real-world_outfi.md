@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e604b7d99f75f10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/pfavatar_pose-fusion_3d_personalized_avatar_reconstruction_from_real-world_outfi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/pfavatar_pose-fusion_3d_personalized_avatar_reconstruction_from_real-world_outfi/) for clean math rendering, diagrams, and cross-venue search.
+
 # PFAvatar: Pose-Fusion 3D Personalized Avatar Reconstruction from Real-World Outfit-of-the-Day Photos
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12935](https://arxiv.org/abs/2511.12935)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: 3D Avatar Reconstruction, OOTD Photos, Diffusion Models, NeRF, Score Distillation Sampling
+**Keywords**: 3D Avatar Reconstruction, OOTD Photos, Diffusion Models, NeRF, Score Distillation Sampling  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/pfavatar_pose-fusion_3d_personalized_avatar_reconstruction_from_real-world_outfi/](https://en.papernotes.org/AAAI2026/human_understanding/pfavatar_pose-fusion_3d_personalized_avatar_reconstruction_from_real-world_outfi/)  
 
 ## TL;DR
 

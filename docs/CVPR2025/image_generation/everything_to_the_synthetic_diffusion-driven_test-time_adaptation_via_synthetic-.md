@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d20dd9f5fb9fd95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/everything_to_the_synthetic_diffusion-driven_test-time_adaptation_via_synthetic-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/everything_to_the_synthetic_diffusion-driven_test-time_adaptation_via_synthetic-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Everything to the Synthetic: Diffusion-driven Test-time Adaptation via Synthetic-Domain Alignment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.04295](https://arxiv.org/abs/2406.04295)  
 **Code**: [https://github.com/SHI-Labs/Diffusion-Driven-Test-Time-Adaptation-via-Synthetic-Domain-Alignment](https://github.com/SHI-Labs/Diffusion-Driven-Test-Time-Adaptation-via-Synthetic-Domain-Alignment)  
 **Area**: Diffusion Models  
-**Keywords**: Test-Time Adaptation, Diffusion Models, Domain Alignment, Synthetic Domain, Data Adaptation
+**Keywords**: Test-Time Adaptation, Diffusion Models, Domain Alignment, Synthetic Domain, Data Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/everything_to_the_synthetic_diffusion-driven_test-time_adaptation_via_synthetic-/](https://en.papernotes.org/CVPR2025/image_generation/everything_to_the_synthetic_diffusion-driven_test-time_adaptation_via_synthetic-/)  
 
 ## TL;DR
 

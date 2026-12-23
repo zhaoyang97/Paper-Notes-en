@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3becf8941b05b783
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Multi-objective Prompt Optimization via Pure-exploration Bandits
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3becf8941b05b783
 **Code**: None (Paper not open-sourced)  
 **Area**: LLM NLP / Prompt Optimization  
 **Keywords**: Multi-objective prompt optimization, Pure-exploration Bandit, Constrained optimal prompt, Pareto frontier, Fixed budget  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/](https://en.papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/)  
 
 ## TL;DR
 This paper extends prompt selection from single-metric optimization to multi-objective fixed-budget optimization. It proposes two types of algorithms, GENSEC and GENPSI, based on pure-exploration bandits. These methods significantly outperform uniform sampling baselines in summarization tasks and provide theoretical error upper bounds under linear structures.

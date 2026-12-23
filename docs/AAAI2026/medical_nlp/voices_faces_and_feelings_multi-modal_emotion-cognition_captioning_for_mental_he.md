@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86df047b64111605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/) for clean math rendering, diagrams, and cross-venue search.
+
 # Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.01816](https://arxiv.org/abs/2603.01816)  
 **Code**: [github](https://github.com/zhouzyhfut/ECMC)  
 **Area**: Medical Imaging
-**Keywords**: Emotion-cognition captioning, multimodal, mental health, large language models, depression detection
+**Keywords**: Emotion-cognition captioning, multimodal, mental health, large language models, depression detection  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/](https://en.papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/)  
 
 ## TL;DR
 This paper proposes the Emotion-Cognition cooperative Multi-modal Captioning (ECMC) task and framework. A dual-stream BridgeNet extracts emotion and cognition features from video, audio, and text, and a LLaMA decoder generates natural language descriptions. The system provides interpretable emotion-cognition profiles for mental health assessment, substantially improving both diagnostic accuracy and explainability.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0503e02c7c51e321
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/utility-diversity_aware_online_batch_selection_for_llm_supervised_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/utility-diversity_aware_online_batch_selection_for_llm_supervised_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Utility-Diversity Aware Online Batch Selection for LLM Supervised Fine-tuning
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.16882](https://arxiv.org/abs/2510.16882)  
 **Code**: https://github.com/gfyddha/UDS  
 **Area**: Online Batch Selection / Data Pruning / Efficient SFT  
-**Keywords**: Online Batch Selection, Supervised Fine-tuning, Logits Nuclear Norm, Diversity, Memory Buffer
+**Keywords**: Online Batch Selection, Supervised Fine-tuning, Logits Nuclear Norm, Diversity, Memory Buffer  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/utility-diversity_aware_online_batch_selection_for_llm_supervised_fine-tuning/](https://en.papernotes.org/ICML2026/optimization/utility-diversity_aware_online_batch_selection_for_llm_supervised_fine-tuning/)  
 
 ## TL;DR
 UDS proposes an efficient online batch selection framework for LLM Supervised Fine-tuning (SFT): it leverages the **nuclear norm of the logits matrix** obtained solely from forward passes to simultaneously characterize "optimization utility + intra-sentence diversity." It then uses **low-dimensional bilinear random projection** of logits to measure similarity matching against a historical sample memory buffer for "inter-sentence diversity." By selecting top-K samples based on a weighted sum of these metrics, UDS avoids reliance on external resources like reference models or validation sets and performs no additional backpropagation. Consequently, it is faster than full SFT and consistently outperforms existing SOTA online batch selection methods across several benchmarks.

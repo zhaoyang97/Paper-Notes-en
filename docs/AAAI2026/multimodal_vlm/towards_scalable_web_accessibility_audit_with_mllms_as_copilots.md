@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63a4bb9f7960e4b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Scalable Web Accessibility Audit with MLLMs as Copilots
 
 **Conference**: AAAI2026
 **arXiv**: [2511.03471](https://arxiv.org/abs/2511.03471)  
 **Code**: [eaglelab-zju/AAA](https://github.com/eaglelab-zju/AAA)  
 **Area**: Multimodal VLM
-**Keywords**: web accessibility, WCAG-EM, multimodal LLM, graph neural network, page sampling
+**Keywords**: web accessibility, WCAG-EM, multimodal LLM, graph neural network, page sampling  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/](https://en.papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/)  
 
 ## TL;DR
 This paper proposes the AAA framework, which operationalizes the WCAG-EM standard through two key innovations—GRASP (Graph-based multimodal page sampling) and MaC (MLLM as Copilot)—enabling scalable end-to-end web accessibility auditing.

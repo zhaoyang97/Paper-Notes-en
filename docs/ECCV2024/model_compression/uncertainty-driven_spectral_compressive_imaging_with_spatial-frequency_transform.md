@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e6564c52fa863253
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Driven Spectral Compressive Imaging with Spatial-Frequency Transformer
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/bianlab/Specformer](https://github.com/bianlab/Specformer)  
 **Area**: Model Compression / Spectral Imaging  
-**Keywords**: Hyperspectral Image Reconstruction, Coded Aperture Snapshot Spectral Imaging, Spatial-Frequency Transformer, Uncertainty-Driven, Self-Attention
+**Keywords**: Hyperspectral Image Reconstruction, Coded Aperture Snapshot Spectral Imaging, Spatial-Frequency Transformer, Uncertainty-Driven, Self-Attention  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/](https://en.papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)  
 
 ## TL;DR
 This paper proposes Specformer, which fully captures the spatial sparsity and inter-spectral similarity priors of hyperspectral images (HSIs) through parallel local window self-attention (LWSA) and frequency-domain self-attention (FWSA) modules. It also introduces an uncertainty-driven loss function to enhance the network's reconstruction capability for texture-rich and boundary regions, outperforming the state-of-the-art (SOTA) with lower computational cost on both simulated and real-world HSI datasets.

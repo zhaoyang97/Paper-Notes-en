@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14e86434365b0b5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RigMo: Unifying Rig and Motion Learning for Generative Animation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RigMo_Unifying_Rig_and_Motion_Learning_for_Generative_Animation_CVPR_2026_paper.html)  
 **Code**: None (Project page only RigMoPage.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D Generation, Auto-rigging, Skinning Weights, Gaussian Bones, Motion Diffusion
+**Keywords**: 4D Generation, Auto-rigging, Skinning Weights, Gaussian Bones, Motion Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/](https://en.papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/)  
 
 ## TL;DR
 RigMo unifies "rig" and "motion" into a single feed-forward VAE: it learns a set of Gaussian bones, skinning weights, and per-frame SE(3) transformations directly from raw mesh sequences through self-supervision, eliminating the need for manual skeletal annotations. Coupled with a Motion-DiT operating in its latent space for controllable motion generation, it significantly outperforms existing auto-rigging and deformation baselines in reconstruction accuracy, cross-motion generalization, and inference speed.

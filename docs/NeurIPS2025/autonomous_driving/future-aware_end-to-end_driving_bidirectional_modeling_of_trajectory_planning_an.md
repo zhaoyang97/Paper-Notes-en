@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5eec7d69c33c7106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Future-Aware End-to-End Driving: Bidirectional Modeling of Trajectory Planning and Scene Evolution
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.11092](https://arxiv.org/abs/2510.11092)  
 **Code**: [LogosRoboticsGroup/SeerDrive](https://github.com/LogosRoboticsGroup/SeerDrive)  
 **Area**: Autonomous Driving
-**Keywords**: end-to-end driving, world model, BEV, trajectory planning, iterative refinement
+**Keywords**: end-to-end driving, world model, BEV, trajectory planning, iterative refinement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/)  
 
 ## TL;DR
 Proposes SeerDrive, which achieves SOTA on NAVSIM and nuScenes through bidirectional modeling of scene evolution and trajectory planning (future-aware planning + iterative interaction).

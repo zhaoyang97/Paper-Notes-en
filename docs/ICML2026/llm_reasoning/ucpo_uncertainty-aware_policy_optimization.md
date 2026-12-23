@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 443367f4b3f61479
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # UCPO: Uncertainty-Aware Policy Optimization
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 443367f4b3f61479
 **Code**: https://github.com/xzhouzeng/ucpo  
 **Area**: LLM Reasoning  
 **Keywords**: Uncertainty Expression, Reinforcement Learning, Policy Optimization, Trustworthy AI, Overconfidence Mitigation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/](https://en.papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/)  
 
 ## TL;DR
 UCPO addresses the advantage bias caused by fixed uncertainty rewards in existing RL paradigms through two mechanisms: Tri-Advantage Decoupling (TAD) and Dynamic Uncertainty Reward Adjustment (DURA). This allows LLMs to reliably express uncertainty at knowledge boundaries, achieving a PAQ of 79.63% in mathematical reasoning on Qwen3-8B.

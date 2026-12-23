@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc13c7feeedb5ad1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAFormer: Scene Text Segmentation with Edge-Aware Transformers
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.17020](https://arxiv.org/abs/2407.17020)  
 **Code**: [https://hyangyu.github.io/EAFormer/](https://hyangyu.github.io/EAFormer/)  
 **Area**: Image Segmentation  
-**Keywords**: Scene Text Segmentation, Edge-Aware, Transformer, Symmetric Cross-Attention, Dataset Re-annotation
+**Keywords**: Scene Text Segmentation, Edge-Aware, Transformer, Symmetric Cross-Attention, Dataset Re-annotation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/](https://en.papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)  
 
 ## TL;DR
 Proposes Edge-Aware Transformer (EAFormer), which filters non-text region edges using a Text Edge Extractor, and fuses text edge information in the encoder using symmetric cross-attention. This significantly improves the segmentation accuracy of text edge regions. Furthermore, the COCO_TS and MLT_S datasets are re-annotated for fairer evaluation.

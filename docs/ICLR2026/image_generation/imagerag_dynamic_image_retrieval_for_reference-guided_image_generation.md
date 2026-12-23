@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6274c56d2c155651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImageRAG: Dynamic Image Retrieval for Reference-Guided Image Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6274c56d2c155651
 **Code**: [https://rotem-shalev.github.io/ImageRAG](https://rotem-shalev.github.io/ImageRAG)  
 **Area**: Image Generation / Retrieval-Augmented Generation (RAG)  
 **Keywords**: Retrieval-Augmented Generation, Rare Concept Generation, Vision-Language Model, Training-free, Reference-guided Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/](https://en.papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/)  
 
 ## TL;DR
 ImageRAG translates the RAG concept from LLMs to image generation: it first produces a draft using a T2I model, then uses a VLM's guided Chain-of-Thought to identify "incorrectly drawn or missing" concepts, retrieves reference images as needed, and feeds them back into the model. This process significantly improves the generation of rare and fine-grained concepts without requiring any additional training.

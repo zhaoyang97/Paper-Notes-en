@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b215a05d7a38faab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/mapqator_an_extensible_framework_for_efficient_annotation_of_map-based_qa_datase/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/mapqator_an_extensible_framework_for_efficient_annotation_of_map-based_qa_datase/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapQaTor: An Extensible Framework for Efficient Annotation of Map-Based QA Datasets
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.21015](https://arxiv.org/abs/2412.21015)  
 **Code**: [Available](https://github.com/mapqator/)  
 **Area**: Others  
-**Keywords**: Geospatial Reasoning, QA Dataset Annotation, Map APIs, LLM Evaluation, Tool Augmentation
+**Keywords**: Geospatial Reasoning, QA Dataset Annotation, Map APIs, LLM Evaluation, Tool Augmentation  
+**Web**: [https://en.papernotes.org/ACL2025/others/mapqator_an_extensible_framework_for_efficient_annotation_of_map-based_qa_datase/](https://en.papernotes.org/ACL2025/others/mapqator_an_extensible_framework_for_efficient_annotation_of_map-based_qa_datase/)  
 
 ## TL;DR
 

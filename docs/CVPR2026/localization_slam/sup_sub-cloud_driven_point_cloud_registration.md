@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee07e4fbeece3460
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuP: Sub-cloud Driven Point Cloud Registration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fung_SuP_Sub-cloud_Driven_Point_Cloud_Registration_CVPR_2026_paper.html)  
 **Code**: https://github.com/SheldonFung98/SuP  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Point cloud registration, low overlap, sub-cloud anchor pair mining, feature consistency, plug-and-play
+**Keywords**: Point cloud registration, low overlap, sub-cloud anchor pair mining, feature consistency, plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/](https://en.papernotes.org/CVPR2026/localization_slam/sup_sub-cloud_driven_point_cloud_registration/)  
 
 ## TL;DR
 To address the persistent challenge in low-overlap point cloud registration—where geometric and semantic similarities in non-overlapping regions lead to mismatches—SuP reformulates the problem as "mining high-overlap anchor pairs within sub-clouds." By employing a dual-phase mining process (prior weighting for candidate screening + posterior network for consistency verification) followed by merged matching, it establishes new SOTA results on Color3DMatch/3DLoMatch and can serve as a plug-and-play module to enhance existing methods.

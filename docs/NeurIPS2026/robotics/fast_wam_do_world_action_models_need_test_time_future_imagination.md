@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 08703f032b183212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-WAM: Do World Action Models Need Test-Time Future Imagination?
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.16666](https://arxiv.org/abs/2603.16666)  
 **Code**: [https://yuantianyuan01.github.io/FastWAM/](https://yuantianyuan01.github.io/FastWAM/)  
 **Area**: Robotics  
-**Keywords**: World Action Models, Embodied AI, Video Diffusion Transformer, Test-Time Compute, Flow Matching
+**Keywords**: World Action Models, Embodied AI, Video Diffusion Transformer, Test-Time Compute, Flow Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/](https://en.papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/)  
 
 ## TL;DR
 Fast-WAM trains on both action and future-video prediction. At inference it encodes the current observation once, then iteratively denoises actions without generating future video. In the reported tasks, removing video co-training lowered success rates more than omitting future video generation at inference.

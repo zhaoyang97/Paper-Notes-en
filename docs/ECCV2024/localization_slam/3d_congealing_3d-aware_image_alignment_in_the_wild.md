@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 75dc6972162be2e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Congealing: 3D-Aware Image Alignment in the Wild
 
 **Conference**: ECCV 2024  
@@ -23,6 +26,7 @@ content_hash: 75dc6972162be2e0
 **Code**: [https://ai.stanford.edu/~yzzhang/projects/3d-congealing/](https://ai.stanford.edu/~yzzhang/projects/3d-congealing/) (Project Page)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Image Alignment, 3D Canonical Space, NeRF, Score Distillation, Semantic Correspondence, DINO Features  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/](https://en.papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/)  
 
 ## TL;DR
 3D Congealing aligns a set of unannotated, semantically similar internet images into a shared 3D canonical space. By combining SDS guidance from a pre-trained diffusion model to obtain the 3D shape and DINO semantic feature matching to estimate poses and coordinate mappings, it requires no templates, pose annotations, or camera parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0ebf72a1f95c864
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/etr_entropy_trend_reward_for_efficient_chain-of-thought_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/etr_entropy_trend_reward_for_efficient_chain-of-thought_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETR: Entropy Trend Reward for Efficient Chain-of-Thought Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05355](https://arxiv.org/abs/2604.05355)  
 **Code**: https://github.com/Xuan1030/ETR  
 **Area**: LLM Reasoning / RL / CoT Compression / GRPO  
-**Keywords**: Chain-of-thought efficiency, entropy trend reward, GRPO, momentum, adaptive early exit
+**Keywords**: Chain-of-thought efficiency, entropy trend reward, GRPO, momentum, adaptive early exit  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/etr_entropy_trend_reward_for_efficient_chain-of-thought_reasoning/](https://en.papernotes.org/ACL2026/llm_reasoning/etr_entropy_trend_reward_for_efficient_chain-of-thought_reasoning/)  
 
 ## TL;DR
 The authors propose ETR (Entropy Trend Reward), which incorporates momentum-weighted stepwise entropy reduction as a reward shaping term in GRPO. This constraint forces the LLM's CoT to converge adaptively under a "global entropy decay" objective, reducing average CoT length by 35–65% with maintained accuracy. On DeepSeek-R1-Distill-7B, it achieves a +9.9% accuracy gain while reducing tokens by 67%.

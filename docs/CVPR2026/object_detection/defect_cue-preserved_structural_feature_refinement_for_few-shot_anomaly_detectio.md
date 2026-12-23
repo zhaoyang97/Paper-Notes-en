@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 172218084cd75b4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defect Cue-Preserved Structural Feature Refinement for Few-Shot Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Defect_Cue-Preserved_Structural_Feature_Refinement_for_Few-Shot_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Few-Shot Anomaly Detection, Defect Cue Fading, Anomaly Cue Amplification, Reconstruction-based Localization, Edge Alignment
+**Keywords**: Few-Shot Anomaly Detection, Defect Cue Fading, Anomaly Cue Amplification, Reconstruction-based Localization, Edge Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/](https://en.papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/)  
 
 ## TL;DR
 This paper identifies that the core difficulty in few-shot anomaly detection (FSAD) lies in the "dilution" of subtle defect cues layer-by-layer within deep feature extraction pipelines. It proposes DCP-SFR: first using learnable prompts to "amplify" early weak signals into high-contrast anomaly cue maps, then using these maps to guide reconstruction-based localization, and finally performing structural-aware boundary refinement. It achieves an image-level AUROC of 97.3% and a pixel-level AUROC of 98.2% on MVTec AD and VisA.

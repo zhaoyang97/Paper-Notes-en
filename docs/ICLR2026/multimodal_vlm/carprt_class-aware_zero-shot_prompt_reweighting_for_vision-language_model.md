@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a4c2fd64925479d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARPRT: Class-Aware Zero-Shot Prompt Reweighting for Vision-Language Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AScQDQqVXY](https://openreview.net/forum?id=AScQDQqVXY)  
 **Code**: https://github.com/tmlr-group/CARPRT  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Prompt Ensembling, Zero-Shot Classification, Black-Box Inference, Prompt Reweighting
+**Keywords**: Vision-Language Models, Prompt Ensembling, Zero-Shot Classification, Black-Box Inference, Prompt Reweighting  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/](https://en.papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/)  
 
 ## TL;DR
 CARPRT points out that existing VLM prompt ensembling methods assign weights to each prompt template that are "shared across all classes," which contradicts the fact that "different prompts have different affinities for different classes." It employs a training-free, purely black-box (score-only) two-stage pipeline to estimate a set of prompt weights for each class individually, consistently outperforming MPE / WPE and even human-selected prompts across 11 zero-shot classification benchmarks.

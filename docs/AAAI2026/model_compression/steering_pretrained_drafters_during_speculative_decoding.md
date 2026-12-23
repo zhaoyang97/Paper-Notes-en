@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfbf8ed50ed6e6ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/steering_pretrained_drafters_during_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/steering_pretrained_drafters_during_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Pretrained Drafters during Speculative Decoding
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09844](https://arxiv.org/abs/2511.09844)  
 **Code**: [github.com/ETH-DISCO/SD-square](https://github.com/ETH-DISCO/SD-square)  
 **Area**: Model Compression
-**Keywords**: Speculative Decoding, Dynamic Alignment, Steering Vector, LLM Inference Acceleration, Pretrained Drafter
+**Keywords**: Speculative Decoding, Dynamic Alignment, Steering Vector, LLM Inference Acceleration, Pretrained Drafter  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/steering_pretrained_drafters_during_speculative_decoding/](https://en.papernotes.org/AAAI2026/model_compression/steering_pretrained_drafters_during_speculative_decoding/)  
 
 ## TL;DR
 

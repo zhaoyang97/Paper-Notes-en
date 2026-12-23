@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2052fafad6e09863
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/flownar_scalable_streaming_narration_for_long-form_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/flownar_scalable_streaming_narration_for_long-form_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowNar: Scalable Streaming Narration for Long-Form Videos
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00620](https://arxiv.org/abs/2606.00620)  
 **Code**: https://github.com/zeyun-zhong/FlowNar (Available)  
 **Area**: Video Understanding / Multimodal VLM / Streaming Video  
-**Keywords**: Streaming Video Narration, KV Cache Pruning, Linear Attention, Long-form Video Understanding, Self-conditioned Evaluation
+**Keywords**: Streaming Video Narration, KV Cache Pruning, Linear Attention, Long-form Video Understanding, Self-conditioned Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/flownar_scalable_streaming_narration_for_long-form_videos/](https://en.papernotes.org/ICML2026/multimodal_vlm/flownar_scalable_streaming_narration_for_long-form_videos/)  
 
 ## TL;DR
 FlowNar employs a combination of "segment-end visual KV cache clearing + compressing historical visual information into fixed-length memory tokens via gated linear attention." This allows the streaming video narration model to maintain constant memory and computational overhead, enabling the processing of $10\times$ longer videos with $3\times$ throughput. Simultaneously, the introduction of a self-conditioned evaluation protocol reveals that baseline methods are significantly overestimated under real-world deployment scenarios.

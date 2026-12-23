@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16bf0b5e3a66b44d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/) for clean math rendering, diagrams, and cross-venue search.
+
 # VenusX: Unlocking Fine-Grained Functional Understanding of Proteins
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zcmL592XRG](https://openreview.net/forum?id=zcmL592XRG)  
 **Code**: https://github.com/ (VenusX GitHub / HuggingFace Dataset / Leaderboard provided in the paper)  
 **Area**: Computational Biology / Protein Representation Learning / Benchmarking  
-**Keywords**: Protein functional understanding, fine-grained benchmark, residue-level prediction, cross-family generalization, representation learning
+**Keywords**: Protein functional understanding, fine-grained benchmark, residue-level prediction, cross-family generalization, representation learning  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/](https://en.papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/)  
 
 ## TL;DR
 VenusX is the first large-scale benchmark for **fine-grained functional understanding within proteins**. It organizes residue-level annotations (active sites, binding sites, conserved sites, motifs, domains, and epitopes) into three tasks: residue-level binary classification, segment-level multi-classification, and pairwise functional similarity scoring (totaling 56 datasets and 878k samples). By evaluating mainstream protein models using mixed-family and cross-family splitting protocols, it reveals that "strong global protein-level performance does not guarantee strong fine-grained functional understanding."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a48ff6ee210ad76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/mosaicdiff_training-free_structural_pruning_for_diffusion_model_acceleration_ref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/mosaicdiff_training-free_structural_pruning_for_diffusion_model_acceleration_ref/) for clean math rendering, diagrams, and cross-venue search.
+
 # MosaicDiff: Training-free Structural Pruning for Diffusion Model Acceleration Reflecting Pretraining Dynamics
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.11962](https://arxiv.org/abs/2510.11962)  
 **Code**: [https://github.com/bwguo105/MosaicDiff](https://github.com/bwguo105/MosaicDiff)  
 **Area**: Diffusion Models / Model Acceleration
-**Keywords**: Structural Pruning, Training-free Acceleration, Pretraining Dynamics, SNR-aware, Second-order Pruning
+**Keywords**: Structural Pruning, Training-free Acceleration, Pretraining Dynamics, SNR-aware, Second-order Pruning  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/mosaicdiff_training-free_structural_pruning_for_diffusion_model_acceleration_ref/](https://en.papernotes.org/ICCV2025/image_generation/mosaicdiff_training-free_structural_pruning_for_diffusion_model_acceleration_ref/)  
 
 ## TL;DR
 

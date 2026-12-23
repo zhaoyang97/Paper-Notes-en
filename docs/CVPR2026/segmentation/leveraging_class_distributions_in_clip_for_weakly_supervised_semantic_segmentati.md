@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb2d99d776b0384d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/leveraging_class_distributions_in_clip_for_weakly_supervised_semantic_segmentati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/leveraging_class_distributions_in_clip_for_weakly_supervised_semantic_segmentati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Class Distributions in CLIP for Weakly Supervised Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Leveraging_Class_Distributions_in_CLIP_for_Weakly_Supervised_Semantic_Segmentation_CVPR_2026_paper.html)  
 **Code**: Available (The paper states "Code is available here", but no specific URL is provided)  
 **Area**: Semantic Segmentation / Weakly Supervised / CLIP  
-**Keywords**: Weakly Supervised Semantic Segmentation, CLIP, CAM, Class Distribution, JS Divergence
+**Keywords**: Weakly Supervised Semantic Segmentation, CLIP, CAM, Class Distribution, JS Divergence  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/leveraging_class_distributions_in_clip_for_weakly_supervised_semantic_segmentati/](https://en.papernotes.org/CVPR2026/segmentation/leveraging_class_distributions_in_clip_for_weakly_supervised_semantic_segmentati/)  
 
 ## TL;DR
 Addressing the "under-activation" issue in CLIP-generated CAMs caused by inaccurate MHSA affinity, CD-CLIP identifies that "patches of the same class exhibit highly similar probability distributions across all classes." It constructs Class Distribution-Aware (CDA) affinity using JS divergence to complete the foreground. Furthermore, it introduces Super-class Boundary Exploration (SBE) using DINO-based super-class prototype CAMs to suppress over-activation through boundary supervision. This single-stage approach achieves 82.5% mIoU on PASCAL VOC and 54.1% mIoU on MS COCO.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7aadc143156d5936
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-XL: Extra-Long Vision Language Model for Hour-Scale Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.14485](https://arxiv.org/abs/2409.14485)  
 **Code**: [https://github.com/VectorSpaceLab/Video-XL](https://github.com/VectorSpaceLab/Video-XL)  
 **Area**: Multimodal VLM  
-**Keywords**: Long video understanding, KV cache compression, visual summarization token, curriculum learning, hour-scale video
+**Keywords**: Long video understanding, KV cache compression, visual summarization token, curriculum learning, hour-scale video  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/](https://en.papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/)  
 
 ## TL;DR
 Leveraging the internal KV sparsification capability of LLMs for long video token compression by introducing Visual Summarization Tokens (VST) to compress the visual information of each video segment into its KV and offloading the original visual KV. Combined with dynamic compression and curriculum learning, it processes 2048 frames on a single A100 and outperforms GPT-4o on MLVU Dev.

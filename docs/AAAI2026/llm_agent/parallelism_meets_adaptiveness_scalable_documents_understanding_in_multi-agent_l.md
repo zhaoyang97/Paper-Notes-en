@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ed0224842c58f268
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/parallelism_meets_adaptiveness_scalable_documents_understanding_in_multi-agent_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/parallelism_meets_adaptiveness_scalable_documents_understanding_in_multi-agent_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallelism Meets Adaptiveness: Scalable Documents Understanding in Multi-Agent LLM Systems
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.17061](https://arxiv.org/abs/2507.17061)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Parallel Processing, Document Understanding, Adaptive Scheduling, Financial Analysis, Competitive Evaluation
+**Keywords**: Multi-Agent Systems, Parallel Processing, Document Understanding, Adaptive Scheduling, Financial Analysis, Competitive Evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/parallelism_meets_adaptiveness_scalable_documents_understanding_in_multi-agent_l/](https://en.papernotes.org/AAAI2026/llm_agent/parallelism_meets_adaptiveness_scalable_documents_understanding_in_multi-agent_l/)  
 
 ## TL;DR
 

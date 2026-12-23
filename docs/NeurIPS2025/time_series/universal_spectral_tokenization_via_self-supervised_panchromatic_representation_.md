@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb2172ad612109e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Spectral Tokenization via Self-Supervised Panchromatic Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17959](https://arxiv.org/abs/2510.17959)  
 **Code**: N/A  
 **Area**: Astronomical Spectroscopy, Foundation Models, Self-Supervised Learning
-**Keywords**: Spectral Tokenizer, Heterogeneous Data Unification, Vision Transformer, Self-Supervised Pretraining, Astronomy
+**Keywords**: Spectral Tokenizer, Heterogeneous Data Unification, Vision Transformer, Self-Supervised Pretraining, Astronomy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/](https://en.papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/)  
 
 ## TL;DR
 This paper proposes the first universal spectral tokenizer that jointly trains on heterogeneous astronomical spectra (SDSS/DESI/GALAH/APOGEE) on their native wavelength grids via continuous wavelength embeddings and self-supervised reconstruction objectives, producing aligned, uniform, and physically meaningful representations.

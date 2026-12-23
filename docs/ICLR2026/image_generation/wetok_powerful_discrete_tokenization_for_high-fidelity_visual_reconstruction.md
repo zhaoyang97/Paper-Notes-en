@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28809fa52ae358e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeTok: Powerful Discrete Tokenization for High-Fidelity Visual Reconstruction
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/forum?id=wetok) (⚠️ Subject to the original text)  
 **Code**: https://github.com/zhuangshaobin/WeTok  
 **Area**: Diffusion Models / Image Generation / Visual Tokenizer  
-**Keywords**: Discrete Visual Tokenizer, Lookup-free Quantization, Grouped Quantization, Generative Decoder, High-fidelity Reconstruction
+**Keywords**: Discrete Visual Tokenizer, Lookup-free Quantization, Grouped Quantization, Generative Decoder, High-fidelity Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/](https://en.papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/)  
 
 ## TL;DR
 WeTok is a discrete visual tokenizer that employs "Grouped Lookup-free Quantization (GQ)" to bypass the memory explosion of entropy loss by partitioning large codebooks into smaller groups. It further utilizes a "Generative Decoder (GD)" to transform the decoder from a deterministic regression model into a noise-conditioned GAN generator, enabling the reconstruction of fine details even at high compression ratios. On ImageNet 50k with 400% compression, it achieves a zero-shot rFID of 0.12, surpassing continuous tokenizers such as FLUX-VAE (0.18) and SD-VAE 3.5 (0.19).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ac7c20bcc55248a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/rmit-adms_at_the_mmu-rag_neurips_2025_competition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/rmit-adms_at_the_mmu-rag_neurips_2025_competition/) for clean math rendering, diagrams, and cross-venue search.
+
 # RMIT-ADM+S at the MMU-RAG NeurIPS 2025 Competition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.20735](https://arxiv.org/abs/2602.20735)  
 **Code**: [GitHub](https://github.com/rmit-ir/NeurIPS-MMU-RAG)  
 **Area**: Information Retrieval / RAG
-**Keywords**: Retrieval-Augmented Generation, Query Classification, Adaptive Retrieval, Lightweight RAG, Dynamic Evaluation
+**Keywords**: Retrieval-Augmented Generation, Query Classification, Adaptive Retrieval, Lightweight RAG, Dynamic Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/rmit-adms_at_the_mmu-rag_neurips_2025_competition/](https://en.papernotes.org/NeurIPS2025/information_retrieval/rmit-adms_at_the_mmu-rag_neurips_2025_competition/)  
 
 ## TL;DR
 

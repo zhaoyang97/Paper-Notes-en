@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82bfe1a5e3902152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProxyTransformation: Preshaping Point Cloud Manifold with Proxy Attention for 3D Visual Grounding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19247](https://arxiv.org/abs/2502.19247)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Visual Grounding, Point Cloud Enhancement, Deformable Clustering, Proxy Attention, Manifold Transformation
+**Keywords**: 3D Visual Grounding, Point Cloud Enhancement, Deformable Clustering, Proxy Attention, Manifold Transformation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/](https://en.papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/)  
 
 ## TL;DR
 

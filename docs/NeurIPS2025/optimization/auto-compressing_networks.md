@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88b5b6d5fa50a615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/auto-compressing_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/auto-compressing_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-Compressing Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09714](https://arxiv.org/abs/2506.09714)  
 **Code**: Available (declared in paper)  
 **Area**: Network Architecture / Model Compression
-**Keywords**: Auto-compression, residual connections, layer redundancy, forward connections, continual learning
+**Keywords**: Auto-compression, residual connections, layer redundancy, forward connections, continual learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/auto-compressing_networks/](https://en.papernotes.org/NeurIPS2025/optimization/auto-compressing_networks/)  
 
 ## TL;DR
 Auto-Compressing Networks (ACN) replace short residual connections with long-range forward connections (aggregating all layer outputs directly into the final output), making the Direct Gradient (DG) component significantly stronger than the Forward Gradient (FG), thereby implicitly compressing information into earlier layers. A ViT with only 6 layers matches standard 12-layer performance; BERT saves 75% of its layers; additional benefits include noise robustness (+6.4%) and reduced catastrophic forgetting in continual learning (−18%).

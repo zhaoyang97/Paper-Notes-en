@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e10a6e6aba2139a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/rt-splatting_joint_reflection-transmission_modeling_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/rt-splatting_joint_reflection-transmission_modeling_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # RT-Splatting: Joint Reflection-Transmission Modeling with Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.18263](https://arxiv.org/abs/2605.18263)  
 **Code**: https://sjj118.github.io/RT-Splatting (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Semi-transparent surfaces, Reflection-transmission decomposition, Deferred Shading, Gradient Gating
+**Keywords**: Gaussian Splatting, Semi-transparent surfaces, Reflection-transmission decomposition, Deferred Shading, Gradient Gating  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/rt-splatting_joint_reflection-transmission_modeling_with_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/rt-splatting_joint_reflection-transmission_modeling_with_gaussian_splatting/)  
 
 ## TL;DR
 RT-Splatting decouples the "geometric occupancy" and "optical opacity" of each Gaussian primitive into two independent attributes. This allows a single set of Gaussians to serve as both a reflective surface (performing deferred shading for high-frequency specular effects) and a transmissive volume (performing forward integration for clear backgrounds). A "specular-aware gradient gating" mechanism is utilized to suppress floaters caused by reflection residuals leaking into the transmission branch, achieving SOTA results on real-world scenes with simultaneous reflection and transmission, such as car windows and plastic films.

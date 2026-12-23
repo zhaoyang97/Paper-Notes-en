@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2da7fc3099ff8dad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comprehensive Benchmarking of Long-Form Speech Generation in Diverse Scenarios
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 2da7fc3099ff8dad
 **Code**: https://swanaigc.github.io/#bench  
 **Area**: Audio & Speech / Long-form Speech Generation Evaluation  
 **Keywords**: Long-form speech generation, Speech evaluation benchmark, Expressiveness evaluation, Prosodic consistency, Multi-scenario TTS  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/](https://en.papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/)  
 
 ## TL;DR
 This paper proposes SwanBench-Speech, which systematically evaluates long-form speech generation using 1,101 samples across 17 real-world downstream scenarios and 7 automatic evaluation dimensions. The study concludes that while current models approach usability in content accuracy, they still significantly lag behind real recordings in reverb consistency, long-range prosody, and expressive hierarchy.

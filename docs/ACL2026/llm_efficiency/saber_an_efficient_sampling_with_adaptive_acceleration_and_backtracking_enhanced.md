@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f09fd9884559d09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/saber_an_efficient_sampling_with_adaptive_acceleration_and_backtracking_enhanced/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/saber_an_efficient_sampling_with_adaptive_acceleration_and_backtracking_enhanced/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saber: Efficient Sampling with Adaptive Acceleration and Backtracking Enhanced Remasking for DLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.18165](https://arxiv.org/abs/2510.18165)  
 **Code**: [GitHub](https://github.com/zhaoyMa/Saber)  
 **Area**: LLM Efficiency  
-**Keywords**: Diffusion Language Models, Adaptive Sampling, Backtracking Remasking, Code Generation Acceleration, Speed-Quality Trade-off
+**Keywords**: Diffusion Language Models, Adaptive Sampling, Backtracking Remasking, Code Generation Acceleration, Speed-Quality Trade-off  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/saber_an_efficient_sampling_with_adaptive_acceleration_and_backtracking_enhanced/](https://en.papernotes.org/ACL2026/llm_efficiency/saber_an_efficient_sampling_with_adaptive_acceleration_and_backtracking_enhanced/)  
 
 ## TL;DR
 

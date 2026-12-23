@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86468589a41b5b0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Few-Shot Examples Add Up: A Causal Decomposition of Function Vectors in In-Context Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.16591](https://arxiv.org/abs/2605.16591)  
 **Code**: None  
 **Area**: Interpretability / In-Context Learning Mechanism / Function Vector  
-**Keywords**: function vector, in-context learning, linear superposition, attention reweighting, QK/V causal decomposition
+**Keywords**: function vector, in-context learning, linear superposition, attention reweighting, QK/V causal decomposition  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/](https://en.papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/)  
 
 ## TL;DR
 This paper performs a prompt-granularity causal analysis of the formation mechanism of the function vector (FV) for n-shot prompts. It demonstrates that the FV can be linearly superimposed as a weighted sum of sub-FVs from individual examples, where the weights are determined by FV-head attention. Through 2×2 QK/V causal intervention, the study shows that contextualization primarily improves FV quality via the QK path (rather than V) by concentrating the model's attention on unambiguous demonstrations.

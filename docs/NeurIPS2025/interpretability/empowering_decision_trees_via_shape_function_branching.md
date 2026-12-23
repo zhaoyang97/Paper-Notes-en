@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 092a9f994bbeeeac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empowering Decision Trees via Shape Function Branching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19040](https://arxiv.org/abs/2510.19040)  
 **Code**: Not provided  
 **Area**: Interpretable Machine Learning / Decision Trees
-**Keywords**: Decision Trees, Shape Functions, Interpretability, Tabular Data, Nonlinear Splitting
+**Keywords**: Decision Trees, Shape Functions, Interpretability, Tabular Data, Nonlinear Splitting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/](https://en.papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87cc2ef24214464a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/pcokg_personality-aware_commonsense_reasoning_with_debate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/pcokg_personality-aware_commonsense_reasoning_with_debate/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCoKG: Personality-aware Commonsense Reasoning with Debate
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.06234](https://arxiv.org/abs/2601.06234)  
 **Code**: [https://github.com/silverbeats/pcs_v2](https://github.com/silverbeats/pcs_v2)  
 **Area**: Graph Learning / Commonsense Reasoning
-**Keywords**: Commonsense knowledge graph, personality-aware reasoning, MBTI, LLM role-playing, multi-agent debate
+**Keywords**: Commonsense knowledge graph, personality-aware reasoning, MBTI, LLM role-playing, multi-agent debate  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/pcokg_personality-aware_commonsense_reasoning_with_debate/](https://en.papernotes.org/AAAI2026/graph_learning/pcokg_personality-aware_commonsense_reasoning_with_debate/)  
 
 ## TL;DR
 

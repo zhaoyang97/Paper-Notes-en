@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 001bed930719a0cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/) for clean math rendering, diagrams, and cross-venue search.
+
 # EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07948](https://arxiv.org/abs/2606.07948)  
 **Code**: Project Page https://edumirror.net  
 **Area**: LLM Agent  
-**Keywords**: Educational Social Dynamics, Value-driven Agents, Multi-agent Simulation, Psychological Needs, Counterfactual Intervention
+**Keywords**: Educational Social Dynamics, Value-driven Agents, Multi-agent Simulation, Psychological Needs, Counterfactual Intervention  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/](https://en.papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/)  
 
 ## TL;DR
 EduMirror simulates educational social phenomena like "campus bullying" and "peer cooperation" in an LLM-driven multi-agent sandbox. It employs "value-driven agents" based on Maslow's hierarchy of needs and Social Value Orientation (SVO) to play students and teachers, coupled with a "dual-track measurement" protocol that quantifies both observable behaviors and latent psychological states. This allows for ethically safe "what-if" counterfactual experiments in a digital environment.

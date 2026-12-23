@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24fd54efc9dfb192
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Versatile Incremental Learning: Towards Class and Domain-Agnostic Incremental Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.10956](https://arxiv.org/abs/2409.10956)  
 **Code**: [KHU-AGI/VIL](https://github.com/KHU-AGI/VIL)  
 **Area**: LLM Evaluation  
-**Keywords**: Incremental Learning, Catastrophic Forgetting, Class-Domain Joint Incremental, Adaptation Shift Control, Incremental Classifier
+**Keywords**: Incremental Learning, Catastrophic Forgetting, Class-Domain Joint Incremental, Adaptation Shift Control, Incremental Classifier  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/](https://en.papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9295895a56980293
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Internalizing Safety Understanding in Large Reasoning Models via Verification
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 9295895a56980293
 **Code**: https://github.com/AlphaLab-USTC/SInternal (Available)  
 **Area**: LLM Reasoning / Safety Alignment  
 **Keywords**: Safety alignment, reasoning models, self-verification, jailbreak defense, SFT initialization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/](https://en.papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/)  
 
 ## TL;DR
 This paper demonstrates that "generating safe answers" $\neq$ "understanding safety" and proposes the SInternal framework: training large reasoning models (LRMs) solely to verify the safety of their own generated answers. The resulting emergent internal safety understanding significantly suppresses jailbreak attacks (StrongREJECT ASR drops from 41% to 0.6%) and provides a superior starting point for subsequent RL.

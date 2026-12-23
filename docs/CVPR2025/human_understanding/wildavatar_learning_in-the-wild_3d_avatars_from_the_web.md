@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f6beb31ad83dc13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildAvatar: Learning In-the-Wild 3D Avatars from the Web
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.02165](https://arxiv.org/abs/2407.02165)  
 **Code**: [https://wildavatar.github.io/](https://wildavatar.github.io/)  
 **Area**: Human Understanding / 3D Human Reconstruction  
-**Keywords**: 3D human avatar, in-the-wild dataset, automatic annotation, SMPL estimation, large-scale data
+**Keywords**: 3D human avatar, in-the-wild dataset, automatic annotation, SMPL estimation, large-scale data  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/](https://en.papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/)  
 
 ## TL;DR
 Proposes an automated annotation pipeline and filtering protocols to construct WildAvatar—a large-scale, in-the-wild 3D avatar creation dataset containing over 10,000 human subjects, which is over 10 times larger than previous datasets and outperforms existing SMPL annotation methods on the EMDB benchmark.

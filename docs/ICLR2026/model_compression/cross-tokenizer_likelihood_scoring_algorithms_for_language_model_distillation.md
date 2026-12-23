@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0a55d74267f7386
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Tokenizer Likelihood Scoring Algorithms for Language Model Distillation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hD69qj15Os](https://openreview.net/forum?id=hD69qj15Os)  
 **Code**: https://github.com/truongbuu/cross-tokenizer-scoring  
 **Area**: Model Compression / Knowledge Distillation  
-**Keywords**: Cross-tokenizer distillation, BPE, Likelihood scoring, Vocabulary pruning, Relative alphabet
+**Keywords**: Cross-tokenizer distillation, BPE, Likelihood scoring, Vocabulary pruning, Relative alphabet  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/](https://en.papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/)  
 
 ## TL;DR
 This paper explores the recursive merge structure of BPE tokenization and proposes a "relative alphabet" framework. This allows teacher models to calculate exact sequence likelihoods on student vocabularies that differ from their own, enabling the direct application of classic KL distillation to cross-tokenizer scenarios. It achieves a 2%+ improvement over SOTA on GSM8K distillation and saves 12% VRAM during vocabulary pruning while simultaneously improving performance.

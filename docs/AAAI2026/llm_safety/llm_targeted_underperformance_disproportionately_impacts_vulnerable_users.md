@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dad9235914c860a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/llm_targeted_underperformance_disproportionately_impacts_vulnerable_users/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/llm_targeted_underperformance_disproportionately_impacts_vulnerable_users/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Targeted Underperformance Disproportionately Impacts Vulnerable Users
 
 **Conference**: AAAI 2026
 **arXiv**: [2406.17737](https://arxiv.org/abs/2406.17737)  
 **Code**: None  
 **Area**: LLM Safety
-**Keywords**: user bias, information accuracy, vulnerable populations, sycophancy, targeted underperformance
+**Keywords**: user bias, information accuracy, vulnerable populations, sycophancy, targeted underperformance  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/llm_targeted_underperformance_disproportionately_impacts_vulnerable_users/](https://en.papernotes.org/AAAI2026/llm_safety/llm_targeted_underperformance_disproportionately_impacts_vulnerable_users/)  
 
 ## TL;DR
 

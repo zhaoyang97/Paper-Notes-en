@@ -13,13 +13,17 @@ date: 2026-10-31
 content_hash: 7d4f9c1b8a2e503a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Ansatz-Free Hamiltonian Learning in Situ
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.19486](https://arxiv.org/abs/2606.19486)  
 **OpenReview**: [https://openreview.net/forum?id=ZYCtg2pJYn](https://openreview.net/forum?id=ZYCtg2pJYn)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Hamiltonian Learning, Standard Quantum Limit, Ansatz-Free, In Situ Characterization, Band-Limited Kernel
+**Keywords**: Hamiltonian Learning, Standard Quantum Limit, Ansatz-Free, In Situ Characterization, Band-Limited Kernel  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/](https://en.papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/)  
 
 ## TL;DR
 Addressing the hardware bottleneck of lacking coherent control and ancillary qubits on near-term quantum platforms, this paper proposes the first control-free, ancilla-free ansatz-free Hamiltonian learning algorithm that uses only Pauli product state preparation and measurement, achieving the optimal SQL total evolution time $\Theta(\frac{\Lambda}{\varepsilon^2}\log\frac{\Lambda}{\varepsilon})$.

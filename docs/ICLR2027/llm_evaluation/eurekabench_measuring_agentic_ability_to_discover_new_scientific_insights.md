@@ -13,12 +13,16 @@ date: 2026-12-19
 content_hash: 9dc4bcb6e2d241a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/) for clean math rendering, diagrams, and cross-venue search.
+
 # EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.00492](https://arxiv.org/abs/2610.00492)  
 **Area**: LLM Evaluation  
-**Keywords**: Scientific Discovery Benchmark, Agent Evaluation, Mechanism Discovery, Scientific Insights, Long-Horizon Experimentation
+**Keywords**: Scientific Discovery Benchmark, Agent Evaluation, Mechanism Discovery, Scientific Insights, Long-Horizon Experimentation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/](https://en.papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/)  
 
 ## TL;DR
 EurekaBench introduces a cross-domain benchmark of 26 long-horizon experimental tasks and 306 expert-verified insight questions across six scientific fields, showing that frontier AI agents nearly match human scientists in predictive accuracy (47.4% vs. 48.8%) yet fall far short on scientific constraints and deriving extrapolatable scientific insights (top conditioned score 29.8% vs. 63.7% for humans).

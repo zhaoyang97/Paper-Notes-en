@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ed844a7c92f195dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # GS-ASM: 2DGS-Supervised Active Stereo Matching
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ed844a7c92f195dc
 **Code**: To be released (Code and dataset will be open-sourced)  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Active Stereo Matching, Depth Estimation, 2D Gaussian Splatting, Proxy Labels, Hybrid Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/](https://en.papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/)  
 
 ## TL;DR
 Addressing the accuracy limitations in active stereo matching caused by the lack of ground truth (GT) and reliance on self-supervision, this paper utilizes 2D Gaussian Splatting (2DGS) to reconstruct geometry from real scenes and render high-quality disparity "proxy labels." This transforms unsupervised active stereo networks into "supervised" training, complemented by a hybrid supervision regularization strategy that dynamically balances proxy supervision and self-supervision. The method achieves SOTA performance across multiple backbones, surpassing commercial RealSense D435 depth cameras.

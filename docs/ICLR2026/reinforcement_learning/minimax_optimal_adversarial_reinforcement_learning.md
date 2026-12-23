@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b9617a15647c04ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimax Optimal Adversarial Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b9617a15647c04ef
 **Code**: Not provided (Theoretical paper)  
 **Area**: Reinforcement Learning / Online Learning / Adversarial MDPs  
 **Keywords**: Adversarial transition kernels, history-dependent policies, FTRL, trajectory occupancy measures, minimax optimal, sublinear regret  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/)  
 
 ## TL;DR
 This paper provides the first proof that sublinear regret remains achievable in episodic MDPs where transition kernels are chosen arbitrarily by an adversary (fully adversarial). It proposes the AD-FTRL algorithm, which reduces regret to $\tilde{O}(\sqrt{(|S||A|)^K T})$, and establishes minimax optimality by constructing a matching lower bound.

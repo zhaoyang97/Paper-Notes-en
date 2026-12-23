@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b65fcc2cc32dcb87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Prediction as Bayesian Quadrature
 
 **Conference**: ICML 2025 Oral  
 **arXiv**: [2502.13228](https://arxiv.org/abs/2502.13228)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Conformal prediction, Bayesian quadrature, uncertainty quantification, probabilistic numerical methods, distribution-free
+**Keywords**: Conformal prediction, Bayesian quadrature, uncertainty quantification, probabilistic numerical methods, distribution-free  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/](https://en.papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/)  
 
 ## TL;DR
 Revisiting conformal prediction from a Bayesian perspective—proving that both split conformal prediction and conformal risk control are special cases of the Bayesian Quadrature framework, proposing practical Bayesian alternatives, and providing interpretable guarantees as well as a richer representation of future loss ranges.

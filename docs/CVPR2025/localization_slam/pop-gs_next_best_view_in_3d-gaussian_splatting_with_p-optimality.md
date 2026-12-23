@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c44bc34283fd9b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/pop-gs_next_best_view_in_3d-gaussian_splatting_with_p-optimality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/pop-gs_next_best_view_in_3d-gaussian_splatting_with_p-optimality/) for clean math rendering, diagrams, and cross-venue search.
+
 # POp-GS: Next Best View in 3D-Gaussian Splatting with P-Optimality
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.07819](https://arxiv.org/abs/2503.07819)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, uncertainty quantification, optimal experimental design, next best view, Fisher information
+**Keywords**: 3D Gaussian Splatting, uncertainty quantification, optimal experimental design, next best view, Fisher information  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/pop-gs_next_best_view_in_3d-gaussian_splatting_with_p-optimality/](https://en.papernotes.org/CVPR2025/localization_slam/pop-gs_next_best_view_in_3d-gaussian_splatting_with_p-optimality/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 6dbeab1d05a9dfdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/where_am_i_cross-view_geo-localization_with_natural_language_descriptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/where_am_i_cross-view_geo-localization_with_natural_language_descriptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where am I? Cross-View Geo-localization with Natural Language Descriptions
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.17007](https://arxiv.org/abs/2412.17007)  
 **Code**: [yejy53.github.io/CVG-Text](https://yejy53.github.io/CVG-Text/)  
 **Area**: Autonomous Driving / Cross-View Geo-localization
-**Keywords**: Cross-View Geo-localization, Natural Language, Text-to-Image Retrieval, Satellite, OSM, LMM, Explainable Retrieval
+**Keywords**: Cross-View Geo-localization, Natural Language, Text-to-Image Retrieval, Satellite, OSM, LMM, Explainable Retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/where_am_i_cross-view_geo-localization_with_natural_language_descriptions/](https://en.papernotes.org/ICCV2025/autonomous_driving/where_am_i_cross-view_geo-localization_with_natural_language_descriptions/)  
 
 ## TL;DR
 

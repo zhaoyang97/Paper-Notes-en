@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1a0ffe9d6e7e88c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/reward-augmented_data_enhances_direct_preference_alignment_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/reward-augmented_data_enhances_direct_preference_alignment_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward-Augmented Data Enhances Direct Preference Alignment of LLMs
 
 **Conference**: ICML2025  
 **arXiv**: [2410.08067](https://arxiv.org/abs/2410.08067)  
 **Code**: [shenao-zhang/reward-augmented-preference](https://github.com/shenao-zhang/reward-augmented-preference)  
 **Area**: Signal Communication  
-**Keywords**: DPO, preference alignment, reward conditioning, data augmentation, RLHF, LLM alignment
+**Keywords**: DPO, preference alignment, reward conditioning, data augmentation, RLHF, LLM alignment  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/reward-augmented_data_enhances_direct_preference_alignment_of_llms/](https://en.papernotes.org/ICML2025/llm_safety/reward-augmented_data_enhances_direct_preference_alignment_of_llms/)  
 
 ## TL;DR
 

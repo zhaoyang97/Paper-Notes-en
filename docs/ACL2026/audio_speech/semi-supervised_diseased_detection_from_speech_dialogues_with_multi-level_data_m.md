@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4809089ee66e6a79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/semi-supervised_diseased_detection_from_speech_dialogues_with_multi-level_data_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/semi-supervised_diseased_detection_from_speech_dialogues_with_multi-level_data_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Supervised Diseased Detection from Speech Dialogues with Multi-Level Data Modeling
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.04744](https://arxiv.org/abs/2601.04744)  
 **Code**: [GitHub](https://github.com/fispresent/semi_pathological)  
 **Area**: Audio & Speech  
-**Keywords**: Semi-supervised learning, pathological speech detection, multi-granularity modeling, pseudo-labeling, clinical dialogues
+**Keywords**: Semi-supervised learning, pathological speech detection, multi-granularity modeling, pseudo-labeling, clinical dialogues  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/semi-supervised_diseased_detection_from_speech_dialogues_with_multi-level_data_m/](https://en.papernotes.org/ACL2026/audio_speech/semi-supervised_diseased_detection_from_speech_dialogues_with_multi-level_data_m/)  
 
 ## TL;DR
 

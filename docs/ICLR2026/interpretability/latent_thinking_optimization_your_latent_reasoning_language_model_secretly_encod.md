@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f26c9ec8b5e519d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Thinking Optimization: Your Latent Reasoning Language Model Secretly Encodes Reward Signals in Its Latent Thoughts
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2f26c9ec8b5e519d
 **Code**: To be confirmed  
 **Area**: Interpretability / Latent Reasoning / Test-time Optimization  
 **Keywords**: latent reasoning, Huginn-3.5B, reward model, test-time scaling, interpretability, process reward  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/](https://en.papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/)  
 
 ## TL;DR
 This paper systematically dissects the "latent thinking" process of the latent reasoning language model Huginn-3.5B. It discovers that correct and incorrect latent thinking trajectories are highly separable in the latent space. Consequently, the authors train a lightweight classifier as a "Latent Reward Model (LRM)" and propose Latent Thinking Optimization (LTO)—a probabilistic algorithm using acceptance-rejection sampling to select high-reward trajectories in the latent space, directly bringing reward modeling and test-time scaling into the latent domain.

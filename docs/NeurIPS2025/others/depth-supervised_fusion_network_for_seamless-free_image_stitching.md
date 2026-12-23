@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 01013532c457178f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/depth-supervised_fusion_network_for_seamless-free_image_stitching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/depth-supervised_fusion_network_for_seamless-free_image_stitching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth-Supervised Fusion Network for Seamless-Free Image Stitching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21396](https://arxiv.org/abs/2510.21396)  
 **Code**: [GitHub](https://github.com/DLUT-YRH/DSFN)  
 **Area**: Others (Computer Vision / Image Stitching)
-**Keywords**: image stitching, depth supervision, large-parallax alignment, soft-seam fusion, re-parameterization
+**Keywords**: image stitching, depth supervision, large-parallax alignment, soft-seam fusion, re-parameterization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/depth-supervised_fusion_network_for_seamless-free_image_stitching/](https://en.papernotes.org/NeurIPS2025/others/depth-supervised_fusion_network_for_seamless-free_image_stitching/)  
 
 ## TL;DR
 DSFN proposes a seamless image stitching method with depth consistency constraints: a depth-aware two-stage transformation estimation addresses large-parallax alignment, soft-seam region diffusion enables natural blending, and a re-parameterization strategy improves efficiency. The method comprehensively surpasses the state of the art on the UDIS-D and IVSD datasets.

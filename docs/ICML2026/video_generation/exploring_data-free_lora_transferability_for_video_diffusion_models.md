@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8623ae89205114da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/exploring_data-free_lora_transferability_for_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/exploring_data-free_lora_transferability_for_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Data-Free LoRA Transferability for Video Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01929](https://arxiv.org/abs/2605.01929)  
 **Code**: https://github.com/Noahwangyuchen/CASA  
 **Area**: Video Diffusion Models / LoRA / Parameter-Efficient Transfer  
-**Keywords**: Video Diffusion, LoRA Transfer, SVD Singular Subspace, Spectral Routing, Data-Free
+**Keywords**: Video Diffusion, LoRA Transfer, SVD Singular Subspace, Spectral Routing, Data-Free  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/exploring_data-free_lora_transferability_for_video_diffusion_models/](https://en.papernotes.org/ICML2026/video_generation/exploring_data-free_lora_transferability_for_video_diffusion_models/)  
 
 ## TL;DR
 This paper presents the first weight-space analysis of Full Fine-Tuning (FFT) and LoRA for Video Diffusion Models (VDMs). It discovers that both "preserve the singular spectrum and only rotate the singular subspaces," but exhibit conflicting routing directions on head clusters. Based on this, the authors propose CASA—a data-free "spectral arbitration by clustering" LoRA transfer method that allows LoRA trained on base models like Wan2.1 to be directly transferred to distilled variants like FastWan without requiring user data or retraining.

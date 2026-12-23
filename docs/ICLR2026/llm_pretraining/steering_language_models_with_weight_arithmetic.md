@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c0684fb767ab081c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/steering_language_models_with_weight_arithmetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/steering_language_models_with_weight_arithmetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Language Models with Weight Arithmetic
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.05408](https://arxiv.org/abs/2511.05408)  
 **Code**: [GitHub](https://github.com/safety-research/weight-steering)  
 **Area**: LLM Pre-training  
-**Keywords**: weight steering, activation steering, sycophancy, alignment, task vector, model safety
+**Keywords**: weight steering, activation steering, sycophancy, alignment, task vector, model safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/steering_language_models_with_weight_arithmetic/](https://en.papernotes.org/ICLR2026/llm_pretraining/steering_language_models_with_weight_arithmetic/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 519b998927716914
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # WAFT: Warping-Alone Field Transforms for Optical Flow
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HTqGE0KcuF](https://openreview.net/forum?id=HTqGE0KcuF)  
 **Code**: https://github.com/princeton-vl/WAFT  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Optical Flow Estimation, Feature Warping, Cost Volume, Iterative Update, Meta-architecture
+**Keywords**: Optical Flow Estimation, Feature Warping, Cost Volume, Iterative Update, Meta-architecture  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow/](https://en.papernotes.org/ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow/)  
 
 ## TL;DR
 WAFT completely replaces the standard cost volume in optical flow methods with high-resolution feature warping. By utilizing a DPT/ViT iterative update module to implicitly handle large displacements, it achieves top-tier accuracy on Spring, Sintel, and KITTI while consuming only 1/3 of the VRAM and being 1.3–4.1 times faster than comparable methods.

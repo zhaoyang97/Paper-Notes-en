@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 922e0154487c0210
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/nestor_a_nested_moe-based_neural_operator_for_large-scale_pde_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/nestor_a_nested_moe-based_neural_operator_for_large-scale_pde_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # NESTOR: A Nested MOE-based Neural Operator for Large-Scale PDE Pre-Training
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 922e0154487c0210
 **Code**: [Yes](https://github.com/Event-AHU/OpenFusion)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Neural Operator, Mixture of Experts (MoE), PDE Solving, Large-Scale Pre-training, Fourier Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/nestor_a_nested_moe-based_neural_operator_for_large-scale_pde_pre-training/](https://en.papernotes.org/CVPR2026/physics/nestor_a_nested_moe-based_neural_operator_for_large-scale_pde_pre-training/)  
 
 ## TL;DR
 

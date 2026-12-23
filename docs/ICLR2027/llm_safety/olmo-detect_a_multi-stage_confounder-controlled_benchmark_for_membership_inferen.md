@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 239585843e252eec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/) for clean math rendering, diagrams, and cross-venue search.
+
 # OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 239585843e252eec
 **OpenReview**: [https://openreview.net/forum?id=YD3P9EI37h](https://openreview.net/forum?id=YD3P9EI37h)  
 **Code**: [https://github.com/LuckyDaydreamer/OLMo-Detect](https://github.com/LuckyDaydreamer/OLMo-Detect)  
 **Area**: LLM Safety  
-**Keywords**: Membership Inference Attack, LLM Privacy, Benchmark, Confounder Control, OLMo 2
+**Keywords**: Membership Inference Attack, LLM Privacy, Benchmark, Confounder Control, OLMo 2  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/](https://en.papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/)  
 
 ## TL;DR
 Built on the fully open OLMo 2 pipeline, OLMo-Detect introduces the first membership inference benchmark spanning pre-training, mid-training, and post-training with explicit three-axis distributional alignment and strict 13-gram filtering, revealing that existing attacks top out at 0.68 AUC, detectability is driven by curated math data rather than training stage, and no unsupervised attack is robust to distribution shifts.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b1f87ac4a3132ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # SFT Overtraining Predicts Rank Inversion via Entropy Collapse Under RLVR
 
 **Conference**: ICML2026  
 **arXiv**: [2606.18487](https://arxiv.org/abs/2606.18487)  
 **Code**: https://github.com/siddharthaphale/entropy-collapse-rlvr  
 **Area**: Alignment RLHF / RLVR Post-training  
-**Keywords**: Entropy Collapse, GRPO, RLVR, Checkpoint Selection, Rank Inversion
+**Keywords**: Entropy Collapse, GRPO, RLVR, Checkpoint Selection, Rank Inversion  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/](https://en.papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/)  
 
 ## TL;DR
 The authors discover that the industry default rule of "selecting the SFT checkpoint with the highest pass@1 for GRPO" systematically fails in code generation. Longer SFT leads to higher pass@1, but the pass@10 after GRPO descends monotonically (0.806 → 0.481). The root cause is that over-SFT flattens the output distribution, causing within-group advantage variance to zero out and gradients to vanish. The authors identify high-risk checkpoints using a closed-form threshold $p^*(g)$ and a two-stage diagnosis: "pre-training entropy screening + early entropy monitoring."

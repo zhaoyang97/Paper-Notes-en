@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 7f927b877abc8ad2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1051/)  
 **Code**: [https://github.com/simon-sxx/PIVOT](https://github.com/simon-sxx/PIVOT)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Reasoning, Reinforcement Learning, RLVR, Experience Replay, Advantage Allocation
+**Keywords**: Multimodal Reasoning, Reinforcement Learning, RLVR, Experience Replay, Advantage Allocation  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_m/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_m/)  
 
 ## TL;DR
 Addressing the dual-level optimization bottleneck in multimodal RLVR—where valuable visually-grounded trajectories are discarded and uniform token advantage allocation dilutes critical perceptual and logical steps—PIVOT introduces self-calibrated experience replay as retrospective anchors alongside vision-guided advantage allocation based on counterfactual support and entropy-gated future impact, delivering strong empirical gains on multimodal reasoning benchmarks.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b9a12eaac73dac8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_generation/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_generation/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # DANCE: Density-Agnostic and Class-Aware Network for Point Cloud Completion
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.07978](https://arxiv.org/abs/2511.07978)  
 **Code**: [ayeong0909/DANCE](https://github.com/ayeong0909/DANCE)  
 **Area**: 3D Generation & Editing  
-**Keywords**: point cloud completion, density-agnostic, class-aware, transformer, ray-based sampling, opacity prediction
+**Keywords**: point cloud completion, density-agnostic, class-aware, transformer, ray-based sampling, opacity prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_generation/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion/](https://en.papernotes.org/AAAI2026/3d_generation/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion/)  
 
 ## TL;DR
 

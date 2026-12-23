@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 78e137014ecb3f69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaithFusion: Harmonizing Reconstruction and Generation via Pixel-wise Information Gain
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 78e137014ecb3f69
 **Code**: To be released (the original paper states "code will be released soon")  
 **Area**: Image Generation / Diffusion Models / 3D Vision / Autonomous Driving  
 **Keywords**: 3DGS-Diffusion Fusion, Expected Information Gain (EIG), Driving Scene Reconstruction, Large View Synthesis, Pixel-wise Editing Strategy  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/](https://en.papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/)  
 
 ## TL;DR
 FaithFusion reformulates the pixel-level decision of "whether and how much to edit" as **Expected Information Gain (EIG)**. The same EIG signal serves both to guide diffusion models—restricting generation to high-uncertainty regions—and as pixel-wise loss weights to distill generated content back into 3DGS. This maintains geometric fidelity and appearance controllability under large perspective shifts, such as lane changes. Ours achieves SOTA results on Waymo for NTA-IoU, NTL-IoU, and FID (retaining an FID of 107.47 even during a 6-meter lane change).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f881de3a734b697
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/exposing_the_cracks_vulnerabilities_of_retrieval-augmented_llm-based_machine_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/exposing_the_cracks_vulnerabilities_of_retrieval-augmented_llm-based_machine_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing the Cracks: Vulnerabilities of Retrieval-Augmented LLM-Based Machine Translation
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.00829](https://arxiv.org/abs/2510.00829)  
 **Code**: [GitHub](https://github.com/ymsunny/REAL-MT-Vuln)  
 **Area**: Information Retrieval
-**Keywords**: Retrieval-Augmented Translation, Noise Robustness, Context Over-Reliance, Calibration, Multilingual
+**Keywords**: Retrieval-Augmented Translation, Noise Robustness, Context Over-Reliance, Calibration, Multilingual  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/exposing_the_cracks_vulnerabilities_of_retrieval-augmented_llm-based_machine_tra/](https://en.papernotes.org/AAAI2026/information_retrieval/exposing_the_cracks_vulnerabilities_of_retrieval-augmented_llm-based_machine_tra/)  
 
 ## TL;DR
 This work develops a controlled noise injection framework to systematically evaluate retrieval-augmented machine translation (REAL-MT), introduces two new metrics—Fidelity and CAR—and reveals across 10 language pairs × 4 noise types that models blindly adopt retrieved context even when it is contradictory (CAR remains 65–78%). Large reasoning models (LRMs) are found to be even more vulnerable by "rationalizing" erroneous context, and a fundamental trade-off exists between noise robustness and clean-context utilization.

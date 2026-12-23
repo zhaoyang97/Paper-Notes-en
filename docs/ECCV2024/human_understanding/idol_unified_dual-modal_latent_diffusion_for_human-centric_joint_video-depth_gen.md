@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd6e890f0bf7b1c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDOL: Unified Dual-Modal Latent Diffusion for Human-Centric Joint Video-Depth Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10937](https://arxiv.org/abs/2407.10937)  
 **Code**: [https://yhzhai.github.io/idol/](https://yhzhai.github.io/idol/) (project page available)  
 **Area**: Human Understanding  
-**Keywords**: Video Generation, Depth Estimation, Dual-Modal Diffusion, Human Animation, Video-Depth Alignment
+**Keywords**: Video Generation, Depth Estimation, Dual-Modal Diffusion, Human Animation, Video-Depth Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/](https://en.papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)  
 
 ## TL;DR
 

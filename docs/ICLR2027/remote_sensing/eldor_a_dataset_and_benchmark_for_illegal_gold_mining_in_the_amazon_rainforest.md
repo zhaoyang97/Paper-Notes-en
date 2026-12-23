@@ -14,6 +14,9 @@ content_hash: 7b3091b8c994091d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=5PY8CijJHO](https://openreview.net/forum?id=5PY8CijJHO)  
 **Code**: [https://github.com/ckn3/GoldMiningMDD](https://github.com/ckn3/GoldMiningMDD)  
 **Area**: Remote Sensing  
-**Keywords**: UAV remote sensing, illegal gold mining monitoring, semantic segmentation, multi-label classification, remote sensing benchmark
+**Keywords**: UAV remote sensing, illegal gold mining monitoring, semantic segmentation, multi-label classification, remote sensing benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/](https://en.papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/)  
 
 ## TL;DR
 This paper introduces ELDOR, the first large-scale centimeter-resolution UAV benchmark for monitoring illegal gold mining disturbance in the Amazon rainforest (over 2,500 hectares, 14 fine-grained semantic classes, and 8.1+ billion labeled pixels), defines four complementary tasks from a unified annotation source alongside an interactive geospatial explorer, and demonstrates that current segmentation models, multi-label classifiers, and zero-shot VLMs still struggle on rare small-scale mining structures and fine-grained ecological recovery classes.

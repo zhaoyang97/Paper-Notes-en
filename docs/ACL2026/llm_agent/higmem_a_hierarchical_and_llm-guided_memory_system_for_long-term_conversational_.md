@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05988f8a7a607169
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18349](https://arxiv.org/abs/2604.18349)  
 **Code**: [https://github.com/ZeroLoss-Lab/HiGMem](https://github.com/ZeroLoss-Lab/HiGMem)  
 **Area**: LLM Evaluation  
-**Keywords**: Long-term conversational memory, hierarchical memory system, LLM-guided retrieval, evidence streamlining, event-turn architecture
+**Keywords**: Long-term conversational memory, hierarchical memory system, LLM-guided retrieval, evidence streamlining, event-turn architecture  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/](https://en.papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/)  
 
 ## TL;DR
 This paper proposes HiGMem, a two-layer event-turn memory system. By enabling the LLM to browse event summaries first before predicting which fine-grained dialogue turns are worth reading, it achieves state-of-the-art F1 scores in four out of five categories on the LoCoMo10 benchmark with an order of magnitude lower retrieval volume.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 425caacf31b3f621
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.21457](https://arxiv.org/abs/2505.21457)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Active Perception / Reinforcement Learning  
-**Keywords**: Active Perception, MLLM, GRPO, Region Selection, Small Object Detection
+**Keywords**: Active Perception, MLLM, GRPO, Region Selection, Small Object Detection  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/](https://en.papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/)  
 
 ## TL;DR
 ACTIVE-o3 delegates the decision of "where and how to look" to an MLLM for autonomous learning. Using pure reinforcement learning (GRPO), the model is trained to parallelly select up to 3 sub-regions most worthy of magnification. A dual-form reward mechanism (task reward + heuristic reward) is employed to solve the sparsity of pure task rewards. The method consistently outperforms baselines in small/dense object detection, remote sensing, autonomous driving, and interactive segmentation, while simultaneously enhancing general understanding capabilities such as RealWorldQA and MME.

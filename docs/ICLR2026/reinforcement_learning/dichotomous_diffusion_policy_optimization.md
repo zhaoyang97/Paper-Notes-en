@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 57e02e30df44305b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dichotomous Diffusion Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 57e02e30df44305b
 **Code**: [https://lrmbbj.github.io/DIPOLE/](https://lrmbbj.github.io/DIPOLE/)  
 **Area**: Reinforcement Learning / Diffusion Policy Optimization  
 **Keywords**: Diffusion Policy, KL-regularized RL, Weighted Regression, Dichotomous Policy Decomposition, classifier-free guidance, Offline/Offline-to-Online RL, VLA Autonomous Driving  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/)  
 
 ## TL;DR
 DIPOLE decomposes the exponential weight of the optimal policy in KL-regularized RL into a pair of bounded "dichotomous policies" (one pursuing high returns, the other low returns), stabilizes training using sigmoid weighting, and linearly combines their scores at inference—similar to classifier-free guidance—to achieve stable diffusion policy optimization with controllable greediness.

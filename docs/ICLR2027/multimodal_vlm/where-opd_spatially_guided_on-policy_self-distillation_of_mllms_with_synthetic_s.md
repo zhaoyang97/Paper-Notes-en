@@ -14,13 +14,17 @@ content_hash: 15acd1e7b49f1c42
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.02117](https://arxiv.org/abs/2610.02117)  
 **OpenReview**: [https://openreview.net/forum?id=FYCUwYTT6g](https://openreview.net/forum?id=FYCUwYTT6g)  
 **Area**: Multimodal VLM  
-**Keywords**: on-policy self-distillation, spatial guidance, synthetic scenes, multimodal large language models, visual perception
+**Keywords**: on-policy self-distillation, spatial guidance, synthetic scenes, multimodal large language models, visual perception  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/](https://en.papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/)  
 
 ## TL;DR
 Where-OPD introduces spatially grounded textual hints on 3,000 procedurally generated synthetic counting scenes as privileged information for a frozen teacher in on-policy self-distillation, lifting Qwen3.5-4B by +4.45 percentage points on average across 15 real-world visual perception and understanding benchmarks without human annotations.

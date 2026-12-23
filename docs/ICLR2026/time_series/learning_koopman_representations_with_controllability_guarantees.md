@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f46dd2c12b5130e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Koopman Representations with Controllability Guarantees
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f46dd2c12b5130e8
 **Code**: [https://github.com/KYMiao/Controllable-Koopman](https://github.com/KYMiao/Controllable-Koopman)  
 **Area**: Time Series / Dynamical Systems Learning (System Identification and Control)  
 **Keywords**: Koopman Operator, Controllability, Neural ODE, System Identification, Model Predictive Control (MPC), Data Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/](https://en.papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/)  
 
 ## TL;DR
 This work encodes "controllability" as a **structural prior** directly into Koopman representation learning. By parameterizing latent linear operators with a new controllable canonical form, the learned Neural ODE model is **controllable by construction**, enabling accurate fitting and direct MPC application even under data scarcity.

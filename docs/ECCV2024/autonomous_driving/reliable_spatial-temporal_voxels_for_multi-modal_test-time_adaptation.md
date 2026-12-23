@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b7b4a8b57f681be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Spatial-Temporal Voxels For Multi-Modal Test-Time Adaptation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.06461](https://arxiv.org/abs/2403.06461)  
 **Code**: [https://sites.google.com/view/eccv24-latte](https://sites.google.com/view/eccv24-latte) (Project Page)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-Modal Test-Time Adaptation, 3D Semantic Segmentation, Spatial-Temporal Voxels, Cross-Modal Learning, Online Adaptation
+**Keywords**: Multi-Modal Test-Time Adaptation, 3D Semantic Segmentation, Spatial-Temporal Voxels, Cross-Modal Learning, Online Adaptation  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/](https://en.papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/)  
 
 ## TL;DR
 

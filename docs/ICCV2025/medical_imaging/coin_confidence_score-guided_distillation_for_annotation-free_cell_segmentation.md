@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59683857e6d50aba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/coin_confidence_score-guided_distillation_for_annotation-free_cell_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/coin_confidence_score-guided_distillation_for_annotation-free_cell_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # COIN: Confidence Score-Guided Distillation for Annotation-Free Cell Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11439](https://arxiv.org/abs/2503.11439)  
 **Code**: [https://shjo-april.github.io/COIN/](https://shjo-april.github.io/COIN/)  
 **Area**: Medical Imaging
-**Keywords**: Cell Instance Segmentation, Annotation-Free, Confidence Score, Self-Distillation, Optimal Transport
+**Keywords**: Cell Instance Segmentation, Annotation-Free, Confidence Score, Self-Distillation, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/coin_confidence_score-guided_distillation_for_annotation-free_cell_segmentation/](https://en.papernotes.org/ICCV2025/medical_imaging/coin_confidence_score-guided_distillation_for_annotation-free_cell_segmentation/)  
 
 ## TL;DR
 

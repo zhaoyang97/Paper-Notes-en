@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 417bcacfc69dbaf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Semantic Collapse in Generative Personalization with Test-Time Embedding Adjustment
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 417bcacfc69dbaf6
 **Code**: [https://github.com/tuananhbui89/Embedding-Adjustment](https://github.com/tuananhbui89/Embedding-Adjustment)  
 **Area**: Image Generation / Generative Personalization  
 **Keywords**: Text-to-Image Diffusion Models, Generative Personalization, Semantic Collapse, Test-Time Adjustment, Text Embedding, Textual Inversion, DreamBooth  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/](https://en.papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/)  
 
 ## TL;DR
 This paper identifies and characterizes the "Semantic Collapsing Problem" (SCP) in generative personalization—where the learned personalized token $V^*$ expands in magnitude and shifts in direction within the embedding space, eventually overpowering all context in complex prompts. The authors propose a training-free Test-time Embedding Adjustment (TEA) to pull the magnitude and direction of $V^*$ back toward the original semantic concept $c$, significantly improving text-image alignment.

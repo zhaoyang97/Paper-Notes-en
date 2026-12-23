@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 47da33e17d46b55b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mix-ECom: Towards Mixed-Type E-Commerce Dialogues with Complex Domain Rules
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ECTv9t8kTJ](https://openreview.net/forum?id=ECTv9t8kTJ)  
 **Code**: Dataset promised to be public (link pending)  
 **Area**: LLM Agent / E-commerce customer service dialogue / Benchmark  
-**Keywords**: E-commerce Agent, Mixed-type dialogues, Complex domain rules, ReAct, Plan-and-Solve, Tool invocation, Hallucination suppression
+**Keywords**: E-commerce Agent, Mixed-type dialogues, Complex domain rules, ReAct, Plan-and-Solve, Tool invocation, Hallucination suppression  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules/](https://en.papernotes.org/ICLR2026/llm_agent/mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules/)  
 
 ## TL;DR
 This paper constructs the first customer service benchmark **Mix-ECom**, which features "four dialogue types mixed in a single conversation + 82 real-world e-commerce domain rules." It proposes a **dynamic rule filtering module** placed before ReAct/Plan-and-Solve to suppress hallucinations caused by complex rules, revealing that the current strongest multimodal LLM Agents still achieve a total score of only 62% on real e-commerce service tasks.

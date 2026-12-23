@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 909d792758264382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Approximation Algorithms for Chromatic and Pseudometric-Weighted Correlation Clustering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21939](https://arxiv.org/abs/2505.21939)  
 **Code**: None  
 **Area**: Theoretical Computer Science / Combinatorial Optimization
-**Keywords**: Correlation Clustering, Approximation Algorithms, LP Rounding, Chromatic CC, Pseudometric
+**Keywords**: Correlation Clustering, Approximation Algorithms, LP Rounding, Chromatic CC, Pseudometric  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/](https://en.papernotes.org/NeurIPS2025/learning_theory/improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/)  
 
 ## TL;DR
 

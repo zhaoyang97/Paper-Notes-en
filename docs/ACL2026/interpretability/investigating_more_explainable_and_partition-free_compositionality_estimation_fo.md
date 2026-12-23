@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6e667df3266c75e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/investigating_more_explainable_and_partition-free_compositionality_estimation_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/investigating_more_explainable_and_partition-free_compositionality_estimation_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating More Explainable and Partition-Free Compositionality Estimation for LLMs: A Rule-Generation Perspective
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.27340](https://arxiv.org/abs/2604.27340)  
 **Code**: https://github.com/xzy-xzy/RGP (Available)  
 **Area**: Interpretability / Compositionality Evaluation / LLM Benchmarking  
-**Keywords**: Compositional Generalization, Kolmogorov Complexity, Rule Generation, Program Length, LLM Evaluation
+**Keywords**: Compositional Generalization, Kolmogorov Complexity, Rule Generation, Program Length, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/investigating_more_explainable_and_partition-free_compositionality_estimation_fo/](https://en.papernotes.org/ACL2026/interpretability/investigating_more_explainable_and_partition-free_compositionality_estimation_fo/)  
 
 ## TL;DR
 The paper moves beyond the traditional paradigm of "constructing test sets for compositional generalization testing." Instead, it requires LLMs to generate a Python program as a mapping rule for an entire dataset. By using $\mathcal{C}(\text{P})$ based on the upper bound of Kolmogorov complexity, the "program compactness + accuracy" is converted into a compositionality score of 0–100. This shifts the focus from "checking output correctness" to "measuring rule compression," bypassing data contamination from pre-training while providing an explainable, introspective evaluation.

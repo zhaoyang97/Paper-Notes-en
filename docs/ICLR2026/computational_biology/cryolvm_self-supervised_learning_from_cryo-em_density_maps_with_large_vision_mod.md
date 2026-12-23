@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7881d82c256a4ea7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/cryolvm_self-supervised_learning_from_cryo-em_density_maps_with_large_vision_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/cryolvm_self-supervised_learning_from_cryo-em_density_maps_with_large_vision_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # CryoLVM: Self-supervised Learning from Cryo-EM Density Maps with Large Vision Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9xcvEF2BRi](https://openreview.net/forum?id=9xcvEF2BRi)  
 **Code**: To be confirmed  
 **Area**: Computational Biology / Self-supervised Learning / Foundation Models / cryo-EM  
-**Keywords**: cryo-EM density maps, JEPA, SCUNet, self-supervised pre-training, histogram distribution alignment loss
+**Keywords**: cryo-EM density maps, JEPA, SCUNet, self-supervised pre-training, histogram distribution alignment loss  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/cryolvm_self-supervised_learning_from_cryo-em_density_maps_with_large_vision_mod/](https://en.papernotes.org/ICLR2026/computational_biology/cryolvm_self-supervised_learning_from_cryo-em_density_maps_with_large_vision_mod/)  
 
 ## TL;DR
 CryoLVM introduces the Joint-Embedding Predictive Architecture (JEPA) and a SCUNet backbone to the domain of 3D cryo-EM density maps. It performs self-supervised pre-training in representation space using 7,302 real experimental maps from EMDB, combined with a novel histogram distribution alignment loss for fine-tuning. It consistently outperforms specialized methods like DeepEMhancer, EMReady, EM-GAN, and IsoNet across three downstream tasks: sharpening, super-resolution, and missing wedge completion.

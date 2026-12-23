@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8759a38e8f3fc653
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/handling_imbalanced_pseudolabels_for_vision-language_models_with_concept_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/handling_imbalanced_pseudolabels_for_vision-language_models_with_concept_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Handling Imbalanced Pseudolabels for Vision-Language Models with Concept Alignment and Confusion-Aware Calibrated Margin
 
 **Conference**: ICML2025  
 **arXiv**: [2505.02056](https://arxiv.org/abs/2505.02056)  
 **Code**: [GitHub](https://anonymous.4open.science/r/CAP-C642/)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM Pseudolabels, CLIP Fine-tuning, Imbalanced Pseudolabels, Concept Alignment, Calibrated Margin, Unsupervised/Semi-supervised Learning
+**Keywords**: VLM Pseudolabels, CLIP Fine-tuning, Imbalanced Pseudolabels, Concept Alignment, Calibrated Margin, Unsupervised/Semi-supervised Learning  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/handling_imbalanced_pseudolabels_for_vision-language_models_with_concept_alignme/](https://en.papernotes.org/ICML2025/multimodal_vlm/handling_imbalanced_pseudolabels_for_vision-language_models_with_concept_alignme/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef159db06e2435f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/entropy-aware_on-policy_distillation_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/entropy-aware_on-policy_distillation_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy-Aware On-Policy Distillation of Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.07079](https://arxiv.org/abs/2603.07079)  
 **Code**: TBC  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, On-Policy Distillation, KL Divergence, Entropy-Aware, Language Models
+**Keywords**: Knowledge Distillation, On-Policy Distillation, KL Divergence, Entropy-Aware, Language Models  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/entropy-aware_on-policy_distillation_of_language_models/](https://en.papernotes.org/ICML2026/model_compression/entropy-aware_on-policy_distillation_of_language_models/)  
 
 ## TL;DR
 Addressing the issues of diversity collapse and gradient instability caused by reverse KL in high-entropy teacher regions during on-policy distillation, this paper proposes an adaptive strategy that mixes forward and reverse KL based on token-level teacher entropy, achieving up to a +5.05 improvement in Pass@8 across six mathematical reasoning benchmarks.

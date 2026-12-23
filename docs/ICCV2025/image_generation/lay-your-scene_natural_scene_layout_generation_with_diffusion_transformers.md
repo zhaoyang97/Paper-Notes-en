@@ -9,12 +9,16 @@ date: 2026-05-08
 content_hash: 170aec4b20fb374c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/lay-your-scene_natural_scene_layout_generation_with_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/lay-your-scene_natural_scene_layout_generation_with_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lay-Your-Scene: Natural Scene Layout Generation with Diffusion Transformers
 
 > **Conference**: ICCV 2025
 > **arXiv**: [2505.04718](https://arxiv.org/abs/2505.04718)
 > **Area**: Layout Generation · Diffusion Models · Controllable Image Generation
-> **Keywords**: scene layout generation, diffusion transformer, open-vocabulary, spatial reasoning, text-to-layout
+> **Keywords**: scene layout generation, diffusion transformer, open-vocabulary, spatial reasoning, text-to-layout  
+> **Web**: [https://en.papernotes.org/ICCV2025/image_generation/lay-your-scene_natural_scene_layout_generation_with_diffusion_transformers/](https://en.papernotes.org/ICCV2025/image_generation/lay-your-scene_natural_scene_layout_generation_with_diffusion_transformers/)  
 
 ## TL;DR
 

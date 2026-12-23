@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5a1f793eb0c5d343
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dance Across Shifts: Forward-Facilitation Continual Test-Time Adaptation through Dynamic Style Bridging
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.18608](https://arxiv.org/abs/2605.18608)  
 **Code**: https://github.com/z1358/DAS (Available)  
 **Area**: Test-Time Adaptation / Continual Learning / Domain Generalization  
-**Keywords**: Continual Test-Time Adaptation (CTTA), Forward-Facilitation, Synthetic Knowledge Base, Style Bridging, Diffusion Models
+**Keywords**: Continual Test-Time Adaptation (CTTA), Forward-Facilitation, Synthetic Knowledge Base, Style Bridging, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/](https://en.papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/)  
 
 ## TL;DR
 To address the long-standing issue of "sparse and unreliable supervision" in Continual Test-Time Adaptation (CTTA), this paper pivots from the traditional "backward-alignment" (forcing shifting test data toward static source anchors). Instead, it proposes a "forward-facilitation" approach: generating semantically pure category exemplars offline via diffusion models and dynamically "coloring" them with the current target domain style online (via input/statistics/representation bridging). This produces reliable on-demand supervision with ground-truth labels aligned to the current distribution, reducing average error rates on ImageNet-C / CIFAR100-C / CIFAR10-C to 44.1% / 29.8% / 9.1%, with significantly lower memory and latency compared to diffusion-based TTA methods.

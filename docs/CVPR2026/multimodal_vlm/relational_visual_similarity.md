@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9899b2cdc7901a55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/relational_visual_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/relational_visual_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relational Visual Similarity
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.07833](https://arxiv.org/abs/2512.07833)  
 **Code**: [https://thaoshibe.github.io/relsim](https://thaoshibe.github.io/relsim)  
 **Area**: Multimodal VLM  
-**Keywords**: Relational Similarity, Visual Analogy, Anonymous Descriptions, Cognitive Science, Image Retrieval
+**Keywords**: Relational Similarity, Visual Analogy, Anonymous Descriptions, Cognitive Science, Image Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/relational_visual_similarity/](https://en.papernotes.org/CVPR2026/multimodal_vlm/relational_visual_similarity/)  
 
 ## TL;DR
 This paper formally defines the problem of relational visual similarity—logical or functional correspondence between two images rather than surface attribute similarity. It constructs a dataset of 114K anonymous descriptions and trains the `relsim` model, revealing fundamental flaws in existing similarity metrics (e.g., CLIP, DINO) in capturing relational structures.

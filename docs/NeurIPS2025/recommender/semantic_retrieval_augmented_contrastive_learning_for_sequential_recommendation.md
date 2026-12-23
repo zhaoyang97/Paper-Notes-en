@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d58ccd59603460b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Retrieval Augmented Contrastive Learning for Sequential Recommendation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.04162](https://arxiv.org/abs/2503.04162)  
 **Code**: [GitHub](https://github.com/ziqiangcui/SRA-CL)  
 **Area**: Recommender Systems
-**Keywords**: Sequential Recommendation, Contrastive Learning, Large Language Models, Semantic Retrieval, Data Augmentation
+**Keywords**: Sequential Recommendation, Contrastive Learning, Large Language Models, Semantic Retrieval, Data Augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/](https://en.papernotes.org/NeurIPS2025/recommender/semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/)  
 
 ## TL;DR
 

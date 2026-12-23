@@ -14,13 +14,17 @@ content_hash: ca89258d8f93ad5a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brain-Conditioned Action Policies for Neural Motor Decoding
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34561](https://arxiv.org/abs/2609.34561)  
 **OpenReview**: [https://openreview.net/forum?id=2rS4h4KlVA](https://openreview.net/forum?id=2rS4h4KlVA)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Neural Motor Decoding, Brain-Computer Interface, Vision-Language-Action Models, Neural-Language Alignment, Causal Rollout Decoding
+**Keywords**: Neural Motor Decoding, Brain-Computer Interface, Vision-Language-Action Models, Neural-Language Alignment, Causal Rollout Decoding  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/](https://en.papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/)  
 
 ## TL;DR
 BrainVLA connects spiking neural activity to a task-adapted pretrained vision-language-action (VLA) policy (OpenVLA-OFT) through language-mediated contrastive alignment, reaching 0.65 / 0.46 $R^2$ and 77% / 100% task success rates in zero-shot cross-session causal rollouts on 7-DoF human robotic-arm (D1) and 2-DoF primate finger-control (D2) benchmarks, substantially outperforming POYO, NDT3, and NoMAD.

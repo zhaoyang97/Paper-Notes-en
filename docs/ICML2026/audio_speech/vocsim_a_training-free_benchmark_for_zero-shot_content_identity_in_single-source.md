@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d92fe5159c34833e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/) for clean math rendering, diagrams, and cross-venue search.
+
 # VocSim: A Training-Free Benchmark for Zero-Shot Content Identity Recognition for Single-Source Audio
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.10120](https://arxiv.org/abs/2512.10120)  
 **Code**: TBD  
 **Area**: Audio/Speech Processing  
-**Keywords**: Audio Representation Learning, Zero-shot, Benchmarking, Content Identity, Unsupervised Evaluation
+**Keywords**: Audio Representation Learning, Zero-shot, Benchmarking, Content Identity, Unsupervised Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/](https://en.papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/)  
 
 ## TL;DR
 VocSim is a training-free benchmark covering 125k single-source audio clips that diagnoses the intrinsic geometry of frozen audio foundation models through label-agnostic PCA whitening—revealing severe generalization defects in current models on low-resource cross-lingual speech.

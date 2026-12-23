@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31912075be34330e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/barcodemamba_advancing_state-space_models_for_fungal_biodiversity_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/barcodemamba_advancing_state-space_models_for_fungal_biodiversity_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # BarcodeMamba+: Advancing State-Space Models for Fungal Biodiversity Research
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.15931](https://arxiv.org/abs/2512.15931)  
 **Code**: [GitHub](https://github.com/bioscan-ml/BarcodeMamba)  
 **Area**: Bioinformatics / Genomics
-**Keywords**: DNA barcoding, fungal taxonomy, state-space models, foundation models, hierarchical classification
+**Keywords**: DNA barcoding, fungal taxonomy, state-space models, foundation models, hierarchical classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/barcodemamba_advancing_state-space_models_for_fungal_biodiversity_research/](https://en.papernotes.org/NeurIPS2025/computational_biology/barcodemamba_advancing_state-space_models_for_fungal_biodiversity_research/)  
 
 ## TL;DR
 

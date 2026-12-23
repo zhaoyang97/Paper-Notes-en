@@ -13,6 +13,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point4D: Long-Range 4D Motion Reconstruction
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=3L4DUaI1nh](https://openreview.net/forum?id=3L4DUaI1nh)  
 **Code**: [https://point-4d.github.io](https://point-4d.github.io)  
 **Area**: Others  
-**Keywords**: 4D reconstruction, motion trajectory estimation, long-video tracking, 3D query decoding, cross-chunk chaining
+**Keywords**: 4D reconstruction, motion trajectory estimation, long-video tracking, 3D query decoding, cross-chunk chaining  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/)  
 
 ## TL;DR
 Point4D uses 3D coordinate queries and appearance patches from visible frames to chain feed-forward motion predictions across chunks without reprojection, achieving the highest Survival on all three long-video benchmarks in the paper.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66a18e1b11a6ef10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeHDR: Single-Exposure HDR Novel View Synthesis via 3D Gaussian Bracketing
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.20400](https://arxiv.org/abs/2509.20400)  
 **Code**: [https://github.com/yiyulics/SeHDR](https://github.com/yiyulics/SeHDR)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: HDR novel view synthesis, 3D Gaussian splatting, exposure bracketing, single exposure, differentiable rendering
+**Keywords**: HDR novel view synthesis, 3D Gaussian splatting, exposure bracketing, single exposure, differentiable rendering  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/](https://en.papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/)  
 
 ## TL;DR
 SeHDR is proposed as the first framework for synthesizing HDR novel views from single-exposure multi-view LDR images. It generates bracketed exposures in 3D Gaussian space (Bracketed 3D Gaussians) and merges them into an HDR scene representation via differentiable Neural Exposure Fusion (NeEF).

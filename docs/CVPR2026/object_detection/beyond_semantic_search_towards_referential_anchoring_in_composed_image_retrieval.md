@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46728d6c268f502e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Semantic Search: Towards Referential Anchoring in Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.05393](https://arxiv.org/abs/2604.05393)  
 **Code**: [Project Page](https://hahajun1101.github.io/OACIR/)  
 **Area**: Object Detection / Image Retrieval  
-**Keywords**: Composed Image Retrieval, Instance-level Consistency, Attention Modulation, Fine-grained Retrieval, Visual Anchoring
+**Keywords**: Composed Image Retrieval, Instance-level Consistency, Attention Modulation, Fine-grained Retrieval, Visual Anchoring  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/](https://en.papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/)  
 
 ## TL;DR
 This paper proposes the Object-Anchored Composed Image Retrieval (OACIR) task, the OACIRR large-scale benchmark (160K+ quadruplets), and the AdaFocal framework. AdaFocal adaptively enhances focus on anchored instance regions through a Context-Aware Attention Modulator, significantly outperforming existing methods in instance-level retrieval fidelity.

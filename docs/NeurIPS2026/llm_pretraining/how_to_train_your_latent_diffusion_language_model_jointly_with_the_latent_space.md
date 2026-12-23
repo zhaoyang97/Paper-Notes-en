@@ -16,12 +16,16 @@ content_hash: 55f229bd726542ab
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Train Your Latent Diffusion Language Model Jointly with the Latent Space
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07933](https://arxiv.org/abs/2605.07933)  
 **Area**: LLM Pretraining  
-**Keywords**: latent diffusion models, continuous text diffusion, joint training, non-autoregressive generation, adaptive timestep sampling
+**Keywords**: latent diffusion models, continuous text diffusion, joint training, non-autoregressive generation, adaptive timestep sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/)  
 
 ## TL;DR
 Addressing the limitation of frozen or suboptimal continuous spaces in text diffusion, this paper presents LDLM, a latent diffusion language model where the latent encoder, continuous denoiser, and decoder are trained end-to-end via hidden-state MSE reconstruction, diffusion-to-encoder warmup, adaptive timestep sampling, and decoder-input noise, achieving superior generation quality with a 2-13x sampling speedup over prior discrete and continuous diffusion language models.

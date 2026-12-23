@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30f110363658845c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisPlay: Self-Evolving Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_VisPlay_Self-Evolving_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/bruno686/VisPlay (Yes)  
 **Area**: Multimodal VLM  
-**Keywords**: Self-evolution, Vision-Language Models, Reinforcement Learning, GRPO, Self-play
+**Keywords**: Self-evolution, Vision-Language Models, Reinforcement Learning, GRPO, Self-play  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/)  
 
 ## TL;DR
 VisPlay enables a single base VLM to simultaneously act as both a "Questioner" and a "Responder." Using only unlabeled images, the system automatically scores questions based on the responder's answer uncertainty and generates pseudo-labels via majority voting. The two roles evolve alternately through self-play using GRPO. VisPlay achieves consistent performance gains across 8 visual reasoning benchmarks, nearly matching the performance of models trained with manual annotations using GRPO.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f170d0e3fe5c478a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # RADAR: Learning to Route with Asymmetry-aware Distance Representations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lWdxX5s9T1](https://openreview.net/forum?id=lWdxX5s9T1)  
 **Code**: https://github.com/yihang0410/RADAR  
 **Area**: Neural Combinatorial Optimization / Vehicle Routing Problem  
-**Keywords**: Asymmetric VRP, Neural Solver, SVD Initialization, Sinkhorn Normalization, Generalization
+**Keywords**: Asymmetric VRP, Neural Solver, SVD Initialization, Sinkhorn Normalization, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/](https://en.papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/)  
 
 ## TL;DR
 RADAR equips existing neural VRP solvers with a pair of "asymmetry-aware" components—using truncated SVD to decompose asymmetric distance matrices into "departure/arrival" dual-role node embeddings for initialization, and replacing the softmax in the encoder's attention with Sinkhorn normalization (balancing rows and columns). This allows solvers originally limited to symmetric Euclidean distances to generalize stably on real-world asymmetric road networks (e.g., one-way streets, directional congestion), consistently outperforming strong baselines like MatNet, ICAM, and RRNCO across 17 synthetic and 3 real-world VRP variants.

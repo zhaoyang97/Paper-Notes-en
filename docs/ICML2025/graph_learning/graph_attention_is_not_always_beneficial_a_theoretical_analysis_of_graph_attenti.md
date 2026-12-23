@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc7555c8c87f1714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/graph_attention_is_not_always_beneficial_a_theoretical_analysis_of_graph_attenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/graph_attention_is_not_always_beneficial_a_theoretical_analysis_of_graph_attenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Attention is Not Always Beneficial: A Theoretical Analysis of Graph Attention Mechanisms via Contextual Stochastic Block Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.15496](https://arxiv.org/abs/2412.15496)  
 **Code**: [https://github.com/mztmzt/GAT_CSBM](https://github.com/mztmzt/GAT_CSBM)  
 **Area**: Graph Learning  
-**Keywords**: graph attention network, contextual stochastic block model, over-smoothing, node classification, graph neural network
+**Keywords**: graph attention network, contextual stochastic block model, over-smoothing, node classification, graph neural network  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/graph_attention_is_not_always_beneficial_a_theoretical_analysis_of_graph_attenti/](https://en.papernotes.org/ICML2025/graph_learning/graph_attention_is_not_always_beneficial_a_theoretical_analysis_of_graph_attenti/)  
 
 ## TL;DR
 

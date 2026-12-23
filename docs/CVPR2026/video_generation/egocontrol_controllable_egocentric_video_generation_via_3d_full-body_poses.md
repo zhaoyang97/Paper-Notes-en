@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f10515dcec02e26d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoControl: Controllable Egocentric Video Generation via 3D Full-Body Poses
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f10515dcec02e26d
 **Code**: https://cvg-bonn.github.io/EgoControl (Project Page)  
 **Area**: Video Generation / Diffusion Models / Embodied AI  
 **Keywords**: Egocentric video generation, 3D full-body pose control, video diffusion, relative pose representation, AdaLN modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/](https://en.papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/)  
 
 ## TL;DR
 EgoControl utilizes a compact representation of "relative head pose + pelvis-rooted joint poses" on the pretrained video diffusion model Cosmos. By injecting control signals through a twin-pathway of AdaLN modulation and pose token cross-attention, it achieves precise future frame prediction driven by the 3D full-body pose of an egocentric wearer, aligning both camera perspective and visible limb movements with the control pose.

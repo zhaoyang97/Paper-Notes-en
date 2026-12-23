@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c051572a9fdc549
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/lost_in_translation_do_lvlm_judges_generalize_across_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/lost_in_translation_do_lvlm_judges_generalize_across_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Translation: Do LVLM Judges Generalize Across Languages?
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19405](https://arxiv.org/abs/2604.19405)  
 **Code**: [https://github.com/tahmedge/mm-judgebench](https://github.com/tahmedge/mm-judgebench)  
 **Area**: Multilingual / Model Evaluation  
-**Keywords**: Multilingual Evaluation, LVLM Judging, Reward Model, Cross-lingual Generalization, Vision-Language Benchmark
+**Keywords**: Multilingual Evaluation, LVLM Judging, Reward Model, Cross-lingual Generalization, Vision-Language Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/lost_in_translation_do_lvlm_judges_generalize_across_languages/](https://en.papernotes.org/ACL2026/multimodal_vlm/lost_in_translation_do_lvlm_judges_generalize_across_languages/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e130e66d7b0365c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIMU: Selective Influence Machine Unlearning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07822](https://arxiv.org/abs/2510.07822)  
 **Code**: Not released  
 **Area**: LLM Safety
-**Keywords**: Machine Unlearning, LLM Safety, Second-Order Optimization, Neuron Localization, Influence Functions
+**Keywords**: Machine Unlearning, LLM Safety, Second-Order Optimization, Neuron Localization, Influence Functions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/](https://en.papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/)  
 
 ## TL;DR
 

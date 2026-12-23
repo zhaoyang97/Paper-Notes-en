@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e60a8d61d52330d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRe: Motion-aware Feed-forward 4D Reconstruction Transformer
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05078](https://arxiv.org/abs/2603.05078)  
 **Code**: [Project Page](https://hellexf.github.io/MoRe/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Reconstruction, Dynamic Scenes, Attention Forcing, Streaming Inference, Motion Decoupling
+**Keywords**: 4D Reconstruction, Dynamic Scenes, Attention Forcing, Streaming Inference, Motion Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/](https://en.papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/)  
 
 ## TL;DR
 

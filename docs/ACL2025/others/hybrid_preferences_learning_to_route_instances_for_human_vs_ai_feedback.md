@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0df1b59c782cef04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/hybrid_preferences_learning_to_route_instances_for_human_vs_ai_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/hybrid_preferences_learning_to_route_instances_for_human_vs_ai_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Preferences: Learning to Route Instances for Human vs. AI Feedback
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.19133](https://arxiv.org/abs/2410.19133)  
 **Code**: Yes  
 **Area**: Other  
-**Keywords**: Preference Learning, Human Feedback, AI Feedback, Routing Strategy, Reward Model
+**Keywords**: Preference Learning, Human Feedback, AI Feedback, Routing Strategy, Reward Model  
+**Web**: [https://en.papernotes.org/ACL2025/others/hybrid_preferences_learning_to_route_instances_for_human_vs_ai_feedback/](https://en.papernotes.org/ACL2025/others/hybrid_preferences_learning_to_route_instances_for_human_vs_ai_feedback/)  
 
 ## TL;DR
 

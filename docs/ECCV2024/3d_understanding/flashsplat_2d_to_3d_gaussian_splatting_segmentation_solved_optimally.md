@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cda3913b1c9bdd55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashSplat: 2D to 3D Gaussian Splatting Segmentation Solved Optimally
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.08270](https://arxiv.org/abs/2409.08270)  
 **Code**: [https://github.com/florinshen/FlashSplat](https://github.com/florinshen/FlashSplat)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, 3D Segmentation, Linear Programming, Optimal Solution, Object Removal
+**Keywords**: 3D Gaussian Splatting, 3D Segmentation, Linear Programming, Optimal Solution, Object Removal  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally/](https://en.papernotes.org/ECCV2024/3d_understanding/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally/)  
 
 ## TL;DR
 

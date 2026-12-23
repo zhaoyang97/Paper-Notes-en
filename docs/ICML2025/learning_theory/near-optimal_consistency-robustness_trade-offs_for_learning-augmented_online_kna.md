@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d33aa6df86799dcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/near-optimal_consistency-robustness_trade-offs_for_learning-augmented_online_kna/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/near-optimal_consistency-robustness_trade-offs_for_learning-augmented_online_kna/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near-Optimal Consistency-Robustness Trade-Offs for Learning-Augmented Online Knapsack Problems
 
 **Conference**: ICML2025  
 **arXiv**: [2406.18752](https://arxiv.org/abs/2406.18752)  
 **Code**: None  
 **Area**: Others/Online Algorithms  
-**Keywords**: Online Knapsack Problem, learning-augmented algorithms, competitive ratio, consistency-robustness trade-off, prediction-augmented
+**Keywords**: Online Knapsack Problem, learning-augmented algorithms, competitive ratio, consistency-robustness trade-off, prediction-augmented  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/near-optimal_consistency-robustness_trade-offs_for_learning-augmented_online_kna/](https://en.papernotes.org/ICML2025/learning_theory/near-optimal_consistency-robustness_trade-offs_for_learning-augmented_online_kna/)  
 
 ## TL;DR
 

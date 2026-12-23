@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ee2d5bebaa9886ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseSOR: Human Pose Can Guide Our Attention
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/guanhuankang/ECCV24PoseSOR](https://github.com/guanhuankang/ECCV24PoseSOR)  
 **Area**: Human Understanding / Saliency Detection  
-**Keywords**: Salient Object Ranking, Human Pose, Attention Guidance, High-Level Interaction, Pose-Awareness
+**Keywords**: Salient Object Ranking, Human Pose, Attention Guidance, High-Level Interaction, Pose-Awareness  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/](https://en.papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)  
 
 ## TL;DR
 This paper introduces human pose information to the Salient Object Ranking (SOR) task for the first time. By proposing a Pose-Aware Interaction (PAI) module and a Pose-Driven Ranking (PDR) module, it models the relationship between human activities and attention shifts, significantly improving SOR performance in complex scenes and achieving SOTA results.

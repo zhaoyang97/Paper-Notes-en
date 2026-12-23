@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 56a11a611f2c81e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 56a11a611f2c81e3
 **Paper**: OpenReview  
 **Code**: None  
 **Area**: LLM Security  
-**Keywords**: Universal Jailbreak Defense, Constitutional Classifiers, exchange classifier, Linear Probes, Classifier Cascades
+**Keywords**: Universal Jailbreak Defense, Constitutional Classifiers, exchange classifier, Linear Probes, Classifier Cascades  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/](https://en.papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/)  
 
 ## TL;DR
 This paper advances Constitutional Classifiers from "robust but expensive" safety filters to a production-grade version: by combining an exchange classifier with context awareness, a two-stage cascade, and an activation-based linear probe, it enhances robustness in universal jailbreak red-teaming while reducing computational overhead to approximately $1/40$ of a single exchange classifier.

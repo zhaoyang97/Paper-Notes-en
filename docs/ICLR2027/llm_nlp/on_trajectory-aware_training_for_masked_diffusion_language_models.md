@@ -14,13 +14,17 @@ content_hash: 51826621d56dbdc4
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Trajectory-Aware Training for Masked Diffusion Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.37974](https://arxiv.org/abs/2609.37974)  
 **OpenReview**: [https://openreview.net/forum?id=QrfmwA02ec](https://openreview.net/forum?id=QrfmwA02ec)  
 **Area**: LLM (Other)  
-**Keywords**: Masked Diffusion Language Models, Trajectory-Aware Training, Progressive Unmasking, Truncated BPTT, Block Diffusion
+**Keywords**: Masked Diffusion Language Models, Trajectory-Aware Training, Progressive Unmasking, Truncated BPTT, Block Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/](https://en.papernotes.org/ICLR2027/llm_nlp/on_trajectory-aware_training_for_masked_diffusion_language_models/)  
 
 ## TL;DR
 This paper introduces PUMBA, a unified trajectory-aware training framework that combines progressive unmasking, continuous hidden-state carry, and truncated BPTT across steps, matching a same-size autoregressive model on TinyGSM while decoding multiple tokens per step and advancing the quality–NFE Pareto frontier on LLaDA-8B SFT under both full-canvas and block diffusion.

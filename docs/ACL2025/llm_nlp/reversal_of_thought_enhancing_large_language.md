@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 366b97e1c74f4655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reversal of Thought: Enhancing Large Language Models with Preference-Guided Reverse Reasoning Warm-up
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.12323](https://arxiv.org/abs/2410.12323)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: reverse reasoning, cognitive preference, meta-cognition, prompt optimization, knowledge boundary
+**Keywords**: reverse reasoning, cognitive preference, meta-cognition, prompt optimization, knowledge boundary  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/](https://en.papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/)  
 
 ## TL;DR
 Proposes Reversal of Thought (RoT), a plug-and-play reasoning framework. Through a preference-guided reverse reasoning warm-up strategy, RoT enables LLMs to back-generate "LLM-flavored" optimal prompts from examples, and utilizes a Cognitive Preference Manager to automatically distinguish between known and unknown tasks, outperforming baselines like CoT, ToT, and GoT on multiple reasoning tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83982a2d550e12b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaDecode: Accelerating LLM Decoding with Adaptive Layer Parallelism
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.03700](https://arxiv.org/abs/2506.03700)  
 **Code**: [https://github.com/weizhepei/AdaDecode](https://github.com/weizhepei/AdaDecode)  
 **Area**: LLM Inference Acceleration / Efficient Decoding  
-**Keywords**: Adaptive Layer Parallelism, Early Exit, Lightweight LM Head, Speculative Decoding, Decoding Acceleration
+**Keywords**: Adaptive Layer Parallelism, Early Exit, Lightweight LM Head, Speculative Decoding, Decoding Acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/](https://en.papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/)  
 
 ## TL;DR
 AdaDecode achieves high-confidence early token prediction by training lightweight LM heads at middle layers, and defers the KV cache computation of subsequent layers to be processed in parallel. While maintaining identical output with standard autoregressive decoding, it achieves up to 1.73× decoding throughput acceleration.

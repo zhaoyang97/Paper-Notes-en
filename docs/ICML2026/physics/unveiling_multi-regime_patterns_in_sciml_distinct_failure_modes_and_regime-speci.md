@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a50d38959debe68e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Multi-Regime Patterns in SciML: Diverse Failure Modes and Domain-Specific Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29153](https://arxiv.org/abs/2605.29153)  
 **Code**: https://github.com/leastima/sciml_multi_regime  
 **Area**: Scientific Computing / Neural Network Optimization / Loss Landscape Analysis  
-**Keywords**: SciML, multi-domain analysis, PINN, failure modes, loss landscape
+**Keywords**: SciML, multi-domain analysis, PINN, failure modes, loss landscape  
+**Web**: [https://en.papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/](https://en.papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/)  
 
 ## TL;DR
 Reveals three consistent failure modes in SciML models (PINNs, neural operators, etc.) through a systematic multi-domain diagnostic framework—and analyzes their loss landscape specificities to provide guidance for optimization method selection.

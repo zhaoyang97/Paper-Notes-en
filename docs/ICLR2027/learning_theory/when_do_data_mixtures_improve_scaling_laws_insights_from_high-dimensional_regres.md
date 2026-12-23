@@ -14,13 +14,17 @@ content_hash: 301ba131497ed699
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/) for clean math rendering, diagrams, and cross-venue search.
+
 # When do data mixtures improve scaling laws? Insights from high-dimensional regression.
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38011](https://arxiv.org/abs/2609.38011)  
 **OpenReview**: [https://openreview.net/forum?id=B7gpcboEWu](https://openreview.net/forum?id=B7gpcboEWu)  
 **Area**: Learning Theory  
-**Keywords**: data mixtures, scaling laws, high-dimensional ridge regression, minimax risk, deterministic equivalent
+**Keywords**: data mixtures, scaling laws, high-dimensional ridge regression, minimax risk, deterministic equivalent  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/](https://en.papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/)  
 
 ## TL;DR
 This paper establishes minimax risk bounds and deterministic equivalents for mixed ridge regression under heterogeneous high-dimensional covariances, proving that an auxiliary domain strictly accelerates the scaling exponent over either dataset alone if and only if its spectrum is sufficiently heavier-tailed ($\delta > 1$) and its sample growth lies in an intermediate window ($\gamma_{\rm c} < \gamma_2 < 1$), with qualitatively matching evidence from 81.5M language model pretraining.

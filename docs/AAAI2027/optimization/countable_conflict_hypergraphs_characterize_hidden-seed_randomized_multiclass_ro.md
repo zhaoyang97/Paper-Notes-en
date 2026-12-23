@@ -12,12 +12,16 @@ tags:
 content_hash: b1fec9736b2d5adc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/countable_conflict_hypergraphs_characterize_hidden-seed_randomized_multiclass_ro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/countable_conflict_hypergraphs_characterize_hidden-seed_randomized_multiclass_ro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Countable Conflict Hypergraphs Characterize Hidden-Seed Randomized Multiclass Robustness
 
 **Conference**: AAAI 2027 (acceptance reported by the authors)  
 **arXiv**: [2612.11274](https://arxiv.org/abs/2612.11274)  
 **Area**: Optimization  
 **Keywords**: multiclass robustness, hidden random seeds, conflict hypergraphs, fractional packing, tail mass  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/countable_conflict_hypergraphs_characterize_hidden-seed_randomized_multiclass_ro/](https://en.papernotes.org/AAAI2027/optimization/countable_conflict_hypergraphs_characterize_hidden-seed_randomized_multiclass_ro/)  
 
 ## TL;DR
 

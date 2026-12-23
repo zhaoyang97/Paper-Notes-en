@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8162aa8bb8d91c76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchically Robust Zero-shot Vision-language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Hierarchically_Robust_Zero-shot_Vision-language_Models_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Adversarial Fine-tuning, CLIP Robustness, Hyperbolic Embedding, Category Hierarchy, Zero-shot Classification
+**Keywords**: Adversarial Fine-tuning, CLIP Robustness, Hyperbolic Embedding, Category Hierarchy, Zero-shot Classification  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/](https://en.papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/)  
 
 ## TL;DR
 Transforms CLIP adversarial fine-tuning from a "flat scheme aligning only leaf/base classes" into a hierarchical scheme aligning across multiple layers of a WordNet category tree. Leveraging hyperbolic (Poincaré ball) geometry, which naturally provides different margins for different hierarchy levels, it generates more universal adversarial perturbations, improving both clean accuracy ($62.5\%$) and robust accuracy ($45.4\%$) across 15 datasets simultaneously.

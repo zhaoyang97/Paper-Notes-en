@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e48e54e3a88260c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiPPO Zoo: Explicit Memory Mechanisms for Interpretable State Space Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.21340](https://arxiv.org/abs/2602.21340)  
 **Code**: To be confirmed  
 **Area**: Time Series / Interpretability / State Space Models  
-**Keywords**: HiPPO, State Space Models, Interpretable Memory, Polynomial Bases
+**Keywords**: HiPPO, State Space Models, Interpretable Memory, Polynomial Bases  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/](https://en.papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/)  
 
 ## TL;DR
 This work **explicates** the implicit memory mechanisms in modern SSMs (such as Mamba) by extending the HiPPO framework into the "HiPPO Zoo" (consisting of 5 variants). Each variant implements specific modern SSM capabilities—non-linearity, adaptive memory, associative memory, multiscale representation, and predictive target constraints—using interpretable polynomial representations, achieving 100% accuracy on selective copying and associative recall tasks.

@@ -14,6 +14,9 @@ tags:
 content_hash: be4333cc79c246d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPADER: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: be4333cc79c246d2
 **Code**: [https://github.com/KhanCold/spader](https://github.com/KhanCold/spader)  
 **Area**: LLM (Other)  
 **Keywords**: Multi-Answer QA, Reinforcement Learning, Step-Level Credit Assignment, Exploration Reward, Tool-Augmented Agent  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/](https://en.papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/)  
 
 ## TL;DR
 To tackle premature stopping on head entities and inaccurate credit assignment in multi-hop search for Multi-Answer QA, SPADER introduces a critic-free Step-wise Peer Advantage (SPA) mechanism alongside a dual-axis exploration reward combining horizontal information gain and vertical novelty premium, substantially boosting sustained exploration and long-tail answer recall.

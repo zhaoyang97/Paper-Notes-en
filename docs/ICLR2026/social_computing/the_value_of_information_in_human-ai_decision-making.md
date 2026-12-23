@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfc8a228bc6fb54d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Value of Information in Human-AI Decision-Making
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rp2RDBRA0Y](https://openreview.net/forum?id=rp2RDBRA0Y)  
 **Code**: https://github.com/Guoziyang27/decision_infovalue  
 **Area**: Human-AI Collaborative Decision-Making / Explainability / Decision Theory  
-**Keywords**: Value of Information, Human-AI Complementarity, Bayesian Decision Theory, SHAP Explanations, Decision Evaluation
+**Keywords**: Value of Information, Human-AI Complementarity, Bayesian Decision Theory, SHAP Explanations, Decision Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/](https://en.papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/)  
 
 ## TL;DR
 This paper proposes a framework based on Bayesian decision theory that uses "Value of Information" to quantify the maximum expected utility gain brought by each signal (AI predictions, human judgments, instance features) relative to existing decisions. Based on this, it designs a new explanation method, ILIV-SHAP, which highlights "human-complementary information." Experiments in house price prediction demonstrate that it improves human-AI team decision accuracy more effectively than standard SHAP.

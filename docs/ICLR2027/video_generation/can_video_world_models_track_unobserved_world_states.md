@@ -14,13 +14,17 @@ content_hash: 9f1215759226fe3f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Video World Models Track Unobserved World States?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.30692](https://arxiv.org/abs/2608.30692)  
 **OpenReview**: [https://openreview.net/forum?id=10hgMQcDFl](https://openreview.net/forum?id=10hgMQcDFl)  
 **Area**: Video Generation  
-**Keywords**: video world models, hidden state tracking, length extrapolation, linear attention, test-time training
+**Keywords**: video world models, hidden state tracking, length extrapolation, linear attention, test-time training  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/](https://en.papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/)  
 
 ## TL;DR
 By rendering the $S_5$ permutation word problem as an action-conditioned visual Shell Game, this paper shows that standard pixel-supervised video backbones fail to extrapolate unobserved world-state tracking, and identifies two mechanisms with a revisable carried state and expressive updates that succeed: negative-eigenvalue linear attention (GDN-neg reaching 95% accuracy at 30 swaps) and nonlinear test-time training fast weights (LaCT8 reaching 98% at 20 swaps).

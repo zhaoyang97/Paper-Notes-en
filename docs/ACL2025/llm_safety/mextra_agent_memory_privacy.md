@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: baea489b86600058
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Privacy Risks in LLM Agent Memory
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: baea489b86600058
 **Code**: [https://github.com/wangbo9719/MEXTRA](https://github.com/wangbo9719/MEXTRA)  
 **Area**: LLM Agent  
 **Keywords**: Agent Privacy, Memory Module Attack, Black-box Attack, Privacy Extraction, Agent Security  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/](https://en.papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/)  
 
 ## TL;DR
 This paper systematically investigates the privacy risks of LLM Agent memory modules and proposes MEXTRA, a black-box memory extraction attack. Utilizing carefully designed locator-aligner attack prompts and an automated diverse prompt generation method, the authors successfully extract large volumes of private query histories from both medical and online shopping Agents.

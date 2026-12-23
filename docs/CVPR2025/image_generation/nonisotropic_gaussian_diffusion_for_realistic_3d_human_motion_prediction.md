@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fa3a3a9121f9b60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/nonisotropic_gaussian_diffusion_for_realistic_3d_human_motion_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/nonisotropic_gaussian_diffusion_for_realistic_3d_human_motion_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonisotropic Gaussian Diffusion for Realistic 3D Human Motion Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06035](https://arxiv.org/abs/2501.06035)  
 **Code**: Project Page  
 **Area**: Image Generation  
-**Keywords**: Motion Prediction, Nonisotropic Diffusion, Skeletal Structure Prior, GCN, Limb Jitter
+**Keywords**: Motion Prediction, Nonisotropic Diffusion, Skeletal Structure Prior, GCN, Limb Jitter  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/nonisotropic_gaussian_diffusion_for_realistic_3d_human_motion_prediction/](https://en.papernotes.org/CVPR2025/image_generation/nonisotropic_gaussian_diffusion_for_realistic_3d_human_motion_prediction/)  
 
 ## TL;DR
 

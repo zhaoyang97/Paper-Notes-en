@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ee2facdd021079bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexiVoice: Enabling Flexible Style Control in Zero-Shot TTS with Natural Language Instructions
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ee2facdd021079bb
 **Code**: [https://flexi-voice.github.io/](https://flexi-voice.github.io/) (Audio samples page)  
 **Area**: Speech Synthesis / Controllable TTS  
 **Keywords**: Zero-shot TTS, Natural Language Instruction Control, Style-Timbre Decoupling, DPO, GRPO, Progressive Post-Training  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/](https://en.papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/)  
 
 ## TL;DR
 FlexiVoice utilizes an LLM backbone to simultaneously process text, style instructions, and timbre reference speech. Through a three-stage progressive post-training process comprising "DPO → Decoupling GRPO → Instruction GRPO," it specifically addresses the challenge of style-timbre-content entanglement, enabling zero-shot TTS to accurately follow natural language style instructions while maintaining stable timbre cloning.

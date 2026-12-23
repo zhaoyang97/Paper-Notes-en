@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6dadfdf93b2775e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/rethink_sparse_signals_for_pose-guided_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/rethink_sparse_signals_for_pose-guided_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethink Sparse Signals for Pose-guided Text-to-Image Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.20983](https://arxiv.org/abs/2506.20983)  
 **Code**: [GitHub](https://github.com/WenjieXuan/SP-Ctrl) (noted as "Codes are available" in the paper)  
 **Area**: Image Generation / Pose-guided Generation / Spatially Controllable Generation
-**Keywords**: ControlNet, OpenPose, Sparse Signal, Keypoint Concept Learning, Pose-guided Generation
+**Keywords**: ControlNet, OpenPose, Sparse Signal, Keypoint Concept Learning, Pose-guided Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/rethink_sparse_signals_for_pose-guided_text-to-image_generation/](https://en.papernotes.org/ICCV2025/image_generation/rethink_sparse_signals_for_pose-guided_text-to-image_generation/)  
 
 ## TL;DR
 This paper proposes SP-Ctrl (Spatial-Pose ControlNet), which replaces the fixed RGB encoding of OpenPose with learnable Spatial-Pose Representations (SPR) and introduces a Keypoint Concept Learning (KCL) strategy that leverages cross-attention heatmap constraints to improve keypoint alignment. The method enables sparse pose signals to achieve pose control accuracy comparable to dense signals (depth maps / DensePose), while preserving image diversity and cross-species generation capability.

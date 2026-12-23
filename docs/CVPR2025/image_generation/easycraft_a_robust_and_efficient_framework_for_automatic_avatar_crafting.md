@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: c3e68639eb69d60a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/easycraft_a_robust_and_efficient_framework_for_automatic_avatar_crafting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/easycraft_a_robust_and_efficient_framework_for_automatic_avatar_crafting/) for clean math rendering, diagrams, and cross-venue search.
+
 # EasyCraft: A Robust and Efficient Framework for Automatic Avatar Crafting
+
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/easycraft_a_robust_and_efficient_framework_for_automatic_avatar_crafting/](https://en.papernotes.org/CVPR2025/image_generation/easycraft_a_robust_and_efficient_framework_for_automatic_avatar_crafting/)  
 
 ## TL;DR
 

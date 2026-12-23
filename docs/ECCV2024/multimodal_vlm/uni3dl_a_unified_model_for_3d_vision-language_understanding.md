@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f8d5d4ee78f35bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni3DL: Unified Model for 3D and Language Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.03026](https://arxiv.org/abs/2312.03026)  
 **Code**: [https://uni3dl.github.io/](https://uni3dl.github.io/)  
 **Area**: Multimodal VLM / 3D Vision  
-**Keywords**: 3D Vision-Language Unified Model, Point Cloud Understanding, Query Transformer, Multi-Task Learning, Functional Unification
+**Keywords**: 3D Vision-Language Unified Model, Point Cloud Understanding, Query Transformer, Multi-Task Learning, Functional Unification  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/](https://en.papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/)  
 
 ## TL;DR
 

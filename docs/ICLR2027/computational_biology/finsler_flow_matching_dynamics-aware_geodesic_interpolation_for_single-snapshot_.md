@@ -14,6 +14,9 @@ content_hash: 325f51a3dea3681c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=CvdXzwOP6G](https://openreview.net/forum?id=CvdXzwOP6G)  
 **Code**: [https://github.com/mlbelab/FinslerFlowMatching](https://github.com/mlbelab/FinslerFlowMatching)  
 **Area**: Computational Biology  
-**Keywords**: Single-Cell Trajectory Inference, Finsler Geometry, Flow Matching, Optimal Transport, Markov Transition Kernel
+**Keywords**: Single-Cell Trajectory Inference, Finsler Geometry, Flow Matching, Optimal Transport, Markov Transition Kernel  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/](https://en.papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/)  
 
 ## TL;DR
 Finsler Flow Matching (FFM) converts the first and second local spatial moments of a discrete cell-cell Markov transition kernel into a Freidlin-Wentzell-motivated Randers geometry, guiding neural directed geodesics, asymmetric optimal transport couplings, and anisotropic stochastic flow matching to substantially improve withheld intermediate-state recovery across synthetic and high-dimensional single-cell benchmarks.

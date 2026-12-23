@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdf4c882f39d75ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/unleashing_vision-language_semantics_for_deepfake_video_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/unleashing_vision-language_semantics_for_deepfake_video_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Vision-Language Semantics for Deepfake Video Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24454](https://arxiv.org/abs/2603.24454)  
 **Code**: [https://github.com/mala-lab/VLAForge](https://github.com/mala-lab/VLAForge)  
 **Area**: Face Understanding / Deepfake Detection  
-**Keywords**: Deepfake Detection, Vision-Language Alignment, CLIP, Attention Module, Identity-Aware
+**Keywords**: Deepfake Detection, Vision-Language Alignment, CLIP, Attention Module, Identity-Aware  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/unleashing_vision-language_semantics_for_deepfake_video_detection/](https://en.papernotes.org/CVPR2026/human_understanding/unleashing_vision-language_semantics_for_deepfake_video_detection/)  
 
 ## TL;DR
 

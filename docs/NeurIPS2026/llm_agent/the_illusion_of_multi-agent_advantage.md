@@ -13,6 +13,9 @@ tags:
   - "test-time compute"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/the_illusion_of_multi-agent_advantage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/the_illusion_of_multi-agent_advantage/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Illusion of Multi-Agent Advantage
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2TcjzzhWse](https://openreview.net/forum?id=2TcjzzhWse)  
 **Code**: [https://multi-agent-eval.github.io/](https://multi-agent-eval.github.io/)  
 **Area**: Others  
-**Keywords**: multi-agent systems, architectural bloat, functional collapse, automated workflow orchestration, test-time compute
+**Keywords**: multi-agent systems, architectural bloat, functional collapse, automated workflow orchestration, test-time compute  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/the_illusion_of_multi-agent_advantage/](https://en.papernotes.org/NeurIPS2026/llm_agent/the_illusion_of_multi-agent_advantage/)  
 
 ## TL;DR
 Through rigorous benchmarking across traditional reasoning and dynamic agentic benchmarks comparing six automated multi-agent frameworks against budget-matched Chain-of-Thought with Self-Consistency (CoT-SC), alongside a diagnostic synthetic benchmark (SMFR) and an Expert-MAS upper bound, this paper uncovers widespread "architectural bloat" and "functional collapse" in current automated multi-agent systems despite incurring up to 10× higher inference costs.

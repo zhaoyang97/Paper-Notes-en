@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c17d8598cbf0f7c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Entropy Search over Descent Sequences for Bayesian Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c17d8598cbf0f7c2
 **Code**: [https://github.com/Data-Science-in-Mechanical-Engineering/local-entropy-search](https://github.com/Data-Science-in-Mechanical-Engineering/local-entropy-search)  
 **Area**: Bayesian Optimization / Probabilistic Methods / Information-theoretic Acquisition Functions  
 **Keywords**: Bayesian Optimization, Entropy Search, Local Optimization, Descent Sequence, Gaussian Process, Mutual Information  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/](https://en.papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/)  
 
 ## TL;DR
 The "information gain" objective of entropy search is shifted from the **global optimum** to the **local optimum reachable by an iterative optimizer (e.g., gradient descent)** starting from an initial point. By propagating the GP posterior through the optimizer to obtain a distribution of "descent sequences," the next query point is selected to maximize information gain for this distribution, resulting in higher sample efficiency for high-dimensional and complex black-box optimization.

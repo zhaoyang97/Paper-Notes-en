@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3277c22b9af93c52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Distillation by Influence Matching
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Dataset_Distillation_by_Influence_Matching_CVPR_2026_paper.html)  
 **Code**: https://github.com/hrtan/infmatch (To be released)  
 **Area**: Model Compression / Dataset Distillation  
-**Keywords**: Dataset Distillation, Influence Function, Outcome Alignment, Differentiable Influence Estimation, Soft Labels
+**Keywords**: Dataset Distillation, Influence Function, Outcome Alignment, Differentiable Influence Estimation, Soft Labels  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/](https://en.papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/)  
 
 ## TL;DR
 Instead of forcing synthetic data to mimic the training process of real data (gradients/trajectories), this work directly aligns the "training outcome." By utilizing a linear-time, inverse-Hessian-free differentiable influence estimator, the authors reformulate dataset distillation as "influence of the synthetic set on parameters $\approx$ influence of the real set on parameters." This approach consistently outperforms process-matching SOTA on CIFAR, Tiny-ImageNet, and Flickr30K (e.g., reaching 31.5% on Tiny-ImageNet IPC=10, a 4.7% gain over NCFM).

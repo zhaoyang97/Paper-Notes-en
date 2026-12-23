@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a71535b32794f229
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # ColorCtrl: Training-Free Text-Guided Color Editing Based on Multi-Modal Diffusion Transformer
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N1DfzTVuUY](https://openreview.net/forum?id=N1DfzTVuUY)  
 **Code**: See paper (project page available)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Training-free Editing, Color Editing, MM-DiT, Attention Control, Consistency Preservation
+**Keywords**: Training-free Editing, Color Editing, MM-DiT, Attention Control, Consistency Preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/](https://en.papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/)  
 
 ## TL;DR
 ColorCtrl is a training-free text-guided color editing method that decouples "structure" and "color" by directly manipulating MM-DiT attention maps and value tokens. It achieves precise color editing with virtually zero damage to geometry, material, and lighting consistency across various models (SD3, FLUX.1-dev, CogVideoX), while supporting word-level intensity adjustment.

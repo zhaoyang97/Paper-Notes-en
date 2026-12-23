@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 469a22ba4f8c7e1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/endobench_a_comprehensive_evaluation_of_multi-modal_large_language_models_for_en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/endobench_a_comprehensive_evaluation_of_multi-modal_large_language_models_for_en/) for clean math rendering, diagrams, and cross-venue search.
+
 # EndoBench: A Comprehensive Evaluation of Multi-Modal Large Language Models for Endoscopy Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23601](https://arxiv.org/abs/2505.23601)  
 **Code**: Public (benchmark + code)  
 **Area**: Medical Imaging
-**Keywords**: Endoscopy, MLLM Evaluation, Benchmark, VQA, Clinical Workflow
+**Keywords**: Endoscopy, MLLM Evaluation, Benchmark, VQA, Clinical Workflow  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/endobench_a_comprehensive_evaluation_of_multi-modal_large_language_models_for_en/](https://en.papernotes.org/NeurIPS2025/medical_imaging/endobench_a_comprehensive_evaluation_of_multi-modal_large_language_models_for_en/)  
 
 ## TL;DR
 

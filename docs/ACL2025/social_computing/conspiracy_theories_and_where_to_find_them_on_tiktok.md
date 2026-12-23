@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8399f6fb430b3403
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conspiracy Theories and Where to Find Them on TikTok
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 8399f6fb430b3403
 **Authors**: Francesco Corso, Francesco Pierri, Gianmarco de Francisci Morales
 **Institutions**: Politecnico Di Milano, CENTAI
 **Area**: Social Media Analysis / Content Safety  
-**Keywords**: Conspiracy theories, TikTok, LLM content moderation, hashtag enrichment, distant supervision, Creator Rewards Program
+**Keywords**: Conspiracy theories, TikTok, LLM content moderation, hashtag enrichment, distant supervision, Creator Rewards Program  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/](https://en.papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/)  
 
 ## TL;DR
 

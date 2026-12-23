@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bfd9d08008ef86e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Exposure Mapping Functions for Inferring Heterogeneous Peer Effects
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bfd9d08008ef86e5
 **Code**: TBD  
 **Area**: Causal Inference / Network Interference / Graph Neural Networks  
 **Keywords**: Peer effects, exposure mapping function, network interference, heterogeneous causal effects, causal network motifs, GNN  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/](https://en.papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/)  
 
 ## TL;DR
 This paper proposes **EGONETGNN**, which uses Graph Neural Networks to **automatically learn** the "exposure mapping function" in network peer effects. It eliminates the need to manually specify counts of treated neighbors, enabling robust estimation of heterogeneous peer effects even when influence mechanisms are unknown or depend on local structures (triangles, clustering coefficients, attribute similarity).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7ea2fce6bb97ad5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relational Graph Transformer
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.10960](https://arxiv.org/abs/2505.10960)  
 **Code**: [GitHub](https://github.com/snap-stanford/relgt)  
 **Area**: Graph Learning  
-**Keywords**: Graph Transformer, Relational Deep Learning, Multi-element Tokenization, Heterogeneous Temporal Graphs, Positional Encoding
+**Keywords**: Graph Transformer, Relational Deep Learning, Multi-element Tokenization, Heterogeneous Temporal Graphs, Positional Encoding  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/](https://en.papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/)  
 
 ## TL;DR
 

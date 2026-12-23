@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ed402c4e705abf9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/all-day_multi-scenes_lifelong_vision-and-language_navigation_with_tucker_adaptat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/all-day_multi-scenes_lifelong_vision-and-language_navigation_with_tucker_adaptat/) for clean math rendering, diagrams, and cross-venue search.
+
 # All-day Multi-scenes Lifelong Vision-and-Language Navigation with Tucker Adaptation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ed402c4e705abf9d
 **Code**: [https://ganvin-li.github.io/AlldayWalker/](https://ganvin-li.github.io/AlldayWalker/)  
 **Area**: Robotics  
 **Keywords**: Lifelong Vision-and-Language Navigation, Tucker Decomposition, Parameter-Efficient Fine-Tuning, Catastrophic Forgetting, Multi-level Knowledge Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/all-day_multi-scenes_lifelong_vision-and-language_navigation_with_tucker_adaptat/](https://en.papernotes.org/ICLR2026/robotics/all-day_multi-scenes_lifelong_vision-and-language_navigation_with_tucker_adaptat/)  
 
 ## TL;DR
 The authors propose Tucker Adaptation (TuKA), which represents multi-level navigation knowledge across various scenes and environments as high-order tensors. Using Tucker decomposition, the method decouples navigation knowledge into a shared subspace (core tensor + encoders/decoders) and scene/environment-specific expert vectors. Combined with a Decoupled Knowledge Incremental Learning strategy, TuKA achieves all-day multi-scene lifelong VLN, outperforming LoRA variants in SR and forgetting rates across 24 navigation scenarios.

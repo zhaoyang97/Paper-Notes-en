@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b45bb46d46a0313e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScoreHOI: Physically Plausible Reconstruction of Human-Object Interaction via Score-Guided Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.07920](https://arxiv.org/abs/2509.07920)  
 **Code**: [https://github.com/RammusLeo/ScoreHOI.git](https://github.com/RammusLeo/ScoreHOI.git)  
 **Area**: Image Generation
-**Keywords**: human-object interaction reconstruction, diffusion models, score-guided sampling, physical constraints, contact prediction
+**Keywords**: human-object interaction reconstruction, diffusion models, score-guided sampling, physical constraints, contact prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/](https://en.papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/)  
 
 ## TL;DR
 ScoreHOI employs a score-based diffusion model as an optimizer, integrating DDIM inversion–forward sampling with physical constraints (contact, penetration, ground contact) to guide the denoising process. Combined with a contact-driven iterative refinement strategy, it achieves physically plausible 3D reconstruction of human-object interactions from monocular images, improving contact F-Score by 9% on BEHAVE.

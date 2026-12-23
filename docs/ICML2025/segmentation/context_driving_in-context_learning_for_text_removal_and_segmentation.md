@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffef857f8efa65ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/context_driving_in-context_learning_for_text_removal_and_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/context_driving_in-context_learning_for_text_removal_and_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConText: Driving In-context Learning for Text Removal and Segmentation
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.03799](https://arxiv.org/abs/2506.03799)  
 **Code**: [https://github.com/Ferenas/ConText](https://github.com/Ferenas/ConText)  
 **Area**: Segmentation  
-**Keywords**: Visual In-context Learning, Text Segmentation, Text Removal, Task-chaining Reasoning, MAE
+**Keywords**: Visual In-context Learning, Text Segmentation, Text Removal, Task-chaining Reasoning, MAE  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/context_driving_in-context_learning_for_text_removal_and_segmentation/](https://en.papernotes.org/ICML2025/segmentation/context_driving_in-context_learning_for_text_removal_and_segmentation/)  
 
 ## TL;DR
 

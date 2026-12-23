@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b7d85c90c932bc8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/how_to_marginalize_in_causal_structure_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/how_to_marginalize_in_causal_structure_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Marginalize in Causal Structure Learning?
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14001](https://arxiv.org/abs/2511.14001)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Bayesian structure learning, probabilistic circuits, marginalization, directed acyclic graphs, causal discovery
+**Keywords**: Bayesian structure learning, probabilistic circuits, marginalization, directed acyclic graphs, causal discovery  
+**Web**: [https://en.papernotes.org/AAAI2026/others/how_to_marginalize_in_causal_structure_learning/](https://en.papernotes.org/AAAI2026/others/how_to_marginalize_in_causal_structure_learning/)  
 
 ## TL;DR
 

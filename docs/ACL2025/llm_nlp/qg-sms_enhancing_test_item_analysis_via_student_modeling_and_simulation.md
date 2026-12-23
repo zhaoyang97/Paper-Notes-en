@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55d6518771d69e31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # QG-SMS: Enhancing Test Item Analysis via Student Modeling and Simulation
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.05888](https://arxiv.org/abs/2503.05888)  
 **Code**: [Yes](https://github.com/bnguyen5/qg-sms)  
 **Area**: Other  
-**Keywords**: Question Generation Evaluation, Test Item Analysis, Student Modeling and Simulation, LLM Evaluator, Item Difficulty and Discrimination
+**Keywords**: Question Generation Evaluation, Test Item Analysis, Student Modeling and Simulation, LLM Evaluator, Item Difficulty and Discrimination  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/](https://en.papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/)  
 
 ## TL;DR
 

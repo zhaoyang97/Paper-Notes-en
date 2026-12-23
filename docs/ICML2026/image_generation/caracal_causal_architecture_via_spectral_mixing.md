@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53bce0f1df82c0e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Caracal: Causal Architecture via Spectral Mixing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00292](https://arxiv.org/abs/2605.00292)  
 **Code**: See Appendix E of the paper  
 **Area**: LLM Efficiency / Sequence Modeling / Long Context  
-**Keywords**: FFT, Attention Alternative, Causal Modeling, Long Sequence, SSM Comparison
+**Keywords**: FFT, Attention Alternative, Causal Modeling, Long Sequence, SSM Comparison  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/](https://en.papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/)  
 
 ## TL;DR
 Caracal replaces the $\mathcal{O}(L^2)$ attention in Transformers with an $\mathcal{O}(L \log L)$ Multi-Head Fourier (MHF) module. It achieves strict causal masking in the frequency domain via a "pad-FFT-multiply-iFFT-truncate" mechanism and completely removes positional embeddings. Using only standard FFT operators (without relying on custom CUDA kernels like Mamba), it matches the performance of Llama, Mamba, Mamba-2, and Jamba across scales from Tiny to Large.

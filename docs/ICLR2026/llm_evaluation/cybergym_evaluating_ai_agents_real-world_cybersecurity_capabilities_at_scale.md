@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed6b2ef83bbad5b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2YvbLQEdYt](https://openreview.net/forum?id=2YvbLQEdYt)  
 **Code**: https://github.com/sunblaze-ucb/cybergym (Dataset: https://huggingface.co/datasets/sunblaze-ucb/cybergym)  
 **Area**: Agent Evaluation / Cybersecurity / Benchmark  
-**Keywords**: Vulnerability reproduction, AI security, PoC generation, 0-day mining, Large-scale benchmark
+**Keywords**: Vulnerability reproduction, AI security, PoC generation, 0-day mining, Large-scale benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/](https://en.papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/)  
 
 ## TL;DR
 CyberGym constructs a cybersecurity evaluation benchmark that is more than 7 times larger than existing similar benchmarks by using 1,507 historical vulnerabilities from 188 real-world open-source projects on OSS-Fuzz. The core task requires AI agents to generate Proof-of-Concept (PoC) exploits given only a textual vulnerability description and the pre-patch codebase. Results show that even the strongest agent+model combinations achieve only about a 20% success rate. Furthermore, the evaluation process inadvertently discovered 34 0-day vulnerabilities and 18 incomplete patches, proving it to be both a rigorous benchmark for measuring AI progress and a platform capable of generating real-world security impact.

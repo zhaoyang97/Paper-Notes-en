@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18ff5457dfab00ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/towards_scalable_oversight_via_partitioned_human_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/towards_scalable_oversight_via_partitioned_human_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Scalable Oversight via Partitioned Human Supervision
 
 **Conference**: ICLR2026  
 **arXiv**: [2510.22500](https://arxiv.org/abs/2510.22500)  
 **Code**: Open-sourced  
 **Area**: LLM Agent  
-**Keywords**: Scalable oversight, complementary labels, partitioned human supervision, unbiased estimation, Agent training
+**Keywords**: Scalable oversight, complementary labels, partitioned human supervision, unbiased estimation, Agent training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/towards_scalable_oversight_via_partitioned_human_supervision/](https://en.papernotes.org/ICLR2026/llm_agent/towards_scalable_oversight_via_partitioned_human_supervision/)  
 
 ## TL;DR
 

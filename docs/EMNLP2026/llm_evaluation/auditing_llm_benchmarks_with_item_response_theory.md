@@ -14,6 +14,9 @@ tags:
 content_hash: bfa571400bbc86c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auditing LLM Benchmarks with Item Response Theory
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: bfa571400bbc86c8
 **Code**: [https://huggingface.co/datasets/Writer/IRT-mislabeled-items](https://huggingface.co/datasets/Writer/IRT-mislabeled-items)  
 **Area**: LLM Evaluation  
 **Keywords**: benchmark auditing, item response theory (IRT), 4PL model, mislabel detection, reward model contamination  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/](https://en.papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/)  
 
 ## TL;DR
 Adapting four-parameter logistic (4PL) Item Response Theory from psychometrics to LLM evaluation, this paper introduces a forced-ceiling likelihood-ratio indicator ($\Delta \ell_i$) that detects benchmark mislabels with 95% precision across 114 models on 7 major preference and multiple-choice benchmarks, while exposing anomalous reward model contamination.

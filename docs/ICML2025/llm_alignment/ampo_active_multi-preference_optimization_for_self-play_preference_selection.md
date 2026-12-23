@@ -16,9 +16,13 @@ date: 2026-05-08
 content_hash: 919284fcf27d3834
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/ampo_active_multi-preference_optimization_for_self-play_preference_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/ampo_active_multi-preference_optimization_for_self-play_preference_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMPO: Active Multi-Preference Optimization for Self-play Preference Selection
 
-**Conference**: ICML 2025
+**Conference**: ICML 2025  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/ampo_active_multi-preference_optimization_for_self-play_preference_selection/](https://en.papernotes.org/ICML2025/llm_alignment/ampo_active_multi-preference_optimization_for_self-play_preference_selection/)  
 
 **arXiv**: [2502.18293](https://arxiv.org/abs/2502.18293)
 

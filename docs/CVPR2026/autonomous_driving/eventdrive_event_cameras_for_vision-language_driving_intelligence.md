@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19d1de28c78d4c28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # EventDrive: Event Cameras for Vision-Language Driving Intelligence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Autonomous Driving  
-**Keywords**: Event Cameras, Vision-Language Driving, Multimodal Benchmark, Multi-scale Temporal Encoding, Q-Former Alignment
+**Keywords**: Event Cameras, Vision-Language Driving, Multimodal Benchmark, Multi-scale Temporal Encoding, Q-Former Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/](https://en.papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/)  
 
 ## TL;DR
 EventDrive establishes the first benchmark that integrates event streams, RGB frames, and language supervision across the entire driving chain (Perception → Understanding → Prediction → Planning, featuring 4 levels, 17 sub-tasks, and 470,000 samples). It introduces EventDrive-VLM—utilizing "multi-scale voxelization + MoE-gated dynamic temporal encoders" and an "Event Q-Former" to align asynchronous events into the LLM semantic space. Event-frame fusion consistently outperforms frame-only and event-only models across all task families, reducing L2 planning error from 4.54m to 3.66m.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad36c9a76b6f68b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRAM: A Generative Foundation Reward Model for Reward Generalization
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.14175](https://arxiv.org/abs/2506.14175)  
 **Code**: None  
 **Area**: Image Generation (LLM Alignment)  
-**Keywords**: Reward Model, Generative Model, Foundation Model, RLHF, Generalization
+**Keywords**: Reward Model, Generative Model, Foundation Model, RLHF, Generalization  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization/](https://en.papernotes.org/ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization/)  
 
 ## TL;DR
 GRAM proposes training reward models using a generative (rather than discriminative) approach. It pre-trains a generative reward model through large-scale unsupervised learning, fine-tunes it with supervised data, and proves that label smoothing is mathematically equivalent to a regularized pairwise ranking loss, thereby achieving reward generalization across tasks.

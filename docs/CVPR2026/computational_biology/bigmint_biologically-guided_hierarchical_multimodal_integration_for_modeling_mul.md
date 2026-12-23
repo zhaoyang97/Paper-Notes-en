@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4ed622cf5f7ab420
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/bigmint_biologically-guided_hierarchical_multimodal_integration_for_modeling_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/bigmint_biologically-guided_hierarchical_multimodal_integration_for_modeling_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiGMINT: Biologically-guided Hierarchical Multimodal Integration for Modeling Multiple Compound Activities in Drug Discovery
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4ed622cf5f7ab420
 **Code**: None  
 **Area**: Multimodal Omics Fusion / Drug Discovery / Computational Biology  
 **Keywords**: Compound activity prediction, High-content imaging, Chemoproteomics, Multimodal fusion, PPI prior  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/bigmint_biologically-guided_hierarchical_multimodal_integration_for_modeling_mul/](https://en.papernotes.org/CVPR2026/computational_biology/bigmint_biologically-guided_hierarchical_multimodal_integration_for_modeling_mul/)  
 
 ## TL;DR
 BiGMINT utilizes a three-stage hierarchical fusion—"chemoproteomics-guided high-content imaging (HCI) feature aggregation + outer product cross-modal fusion + protein-protein interaction (PPI) prior-based task-level information sharing"—to unify molecular mechanism signals and cellular phenotypic signals for compound activity prediction. On two large private datasets (~99K / ~40K compound-image pairs), it improves average AUCROC over state-of-the-art single-modal/multimodal baselines by up to 10.0% / 4.2%, with the coverage of high-performance tasks nearly doubling.

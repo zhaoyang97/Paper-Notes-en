@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c78221c5321c5ebd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PathCTM: Thinking in Scales — Accelerating Gigapixel Pathology Image Analysis via Adaptive Continuous Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.19491](https://arxiv.org/abs/2605.19491)  
 **Code**: https://github.com/JSGe-AI/PathCTM  
 **Area**: Medical Imaging / Pathology / WSI Analysis Efficiency  
-**Keywords**: Whole Slide Image, MIL Acceleration, Continuous Thought Machine, Multi-scale Reasoning, Confidence-Aware Early Stopping
+**Keywords**: Whole Slide Image, MIL Acceleration, Continuous Thought Machine, Multi-scale Reasoning, Confidence-Aware Early Stopping  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/](https://en.papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/)  
 
 ## TL;DR
 PathCTM reframes Whole Slide Image (WSI) analysis from "exhaustive high-magnification patching" to "low-magnification global to high-magnification local" continuous multi-scale reasoning. Based on the Continuous Thought Machine, it introduces a "thinking-in-scales" paradigm combined with attention-guided region pruning and confidence-aware early stopping, reducing patch counts by 95.95% and inference time by 95.62% while maintaining or even improving AUC.

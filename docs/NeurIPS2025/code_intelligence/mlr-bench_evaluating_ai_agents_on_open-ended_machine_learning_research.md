@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a36186215ac3a20e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19955](https://arxiv.org/abs/2505.19955)  
 **Code**: [https://github.com/chchenhui/mlrbench](https://github.com/chchenhui/mlrbench)  
 **Area**: Code Intelligence
-**Keywords**: AI research agents, benchmark, LLM-as-judge, automated scientific discovery, experimental result hallucination
+**Keywords**: AI research agents, benchmark, LLM-as-judge, automated scientific discovery, experimental result hallucination  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/](https://en.papernotes.org/NeurIPS2025/code_intelligence/mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/)  
 
 ## TL;DR
 

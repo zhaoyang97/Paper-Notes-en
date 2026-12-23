@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45dc3e804419d3e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Improving Continuous Adversarial Training for LLMs via In-Context Learning Theory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7zztxcmlyZ](https://openreview.net/forum?id=7zztxcmlyZ)  
 **Code**: https://github.com/fshp971/continuous-adv-icl  
 **Area**: LLM Security / Adversarial Training / Jailbreak Defense  
-**Keywords**: Continuous Adversarial Training, Jailbreak Attacks, In-Context Learning Theory, Robust Generalization Bound, Singular Values of Embedding Matrix
+**Keywords**: Continuous Adversarial Training, Jailbreak Attacks, In-Context Learning Theory, Robust Generalization Bound, Singular Values of Embedding Matrix  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/](https://en.papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/)  
 
 ## TL;DR
 This paper provides the first theoretical explanation for "why Continuous Adversarial Training (CAT) is effective" using In-Context Learning (ICL) theory. It proves that imposing perturbations in the embedding space reduces the upper bound of robust risk for jailbreak attacks in the token space. Consequently, it discovers that robustness is closely related to the singular values of the embedding matrix, leading to the proposal of ER-CAT—which adds a "singular value variance regularization" term to the CAT objective—achieving a better robustness-utility trade-off across six real-world LLMs.

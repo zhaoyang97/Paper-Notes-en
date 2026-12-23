@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f74a4ea4b78f93aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alternate Diverse Teaching for Semi-supervised Medical Image Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.17325](https://arxiv.org/abs/2311.17325)  
 **Code**: [https://github.com/zhenzhao/AD-MT](https://github.com/zhenzhao/AD-MT)  
 **Area**: Medical Image Segmentation / Semi-supervised Learning  
-**Keywords**: Semi-supervised Segmentation, Mean Teacher, Confirmation Bias, Pseudo Label, Conflict-Combating
+**Keywords**: Semi-supervised Segmentation, Mean Teacher, Confirmation Bias, Pseudo Label, Conflict-Combating  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/](https://en.papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)  
 
 ## TL;DR
 Proposes AD-MT (Alternate Diverse Mean Teacher), which addresses the confirmation bias problem in semi-supervised medical image segmentation through random periodic alternate updating of two teacher models and an entropy-based conflict-combating strategy, comprehensively outperforming SOTA methods on ACDC, LA, and Pancreas datasets.

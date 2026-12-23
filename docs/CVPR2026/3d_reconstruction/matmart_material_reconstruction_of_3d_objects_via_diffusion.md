@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2127c430125f9aa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatMart: Material Reconstruction of 3D Objects via Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MatMart_Material_Reconstruction_of_3D_Objects_via_Diffusion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Material Reconstruction, PBR Materials, Diffusion Models, Inverse Rendering, Multi-view Consistency
+**Keywords**: Material Reconstruction, PBR Materials, Diffusion Models, Inverse Rendering, Multi-view Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/](https://en.papernotes.org/CVPR2026/3d_reconstruction/matmart_material_reconstruction_of_3d_objects_via_diffusion/)  
 
 ## TL;DR
 MatMart unifies "accurate PBR material prediction from input images" and "material generation for unobserved regions" into a single, end-to-end framework using a single diffusion model. Combined with progressive inference and View-Material Cross-Attention (VMCA), it achieves high-fidelity, scalable material reconstruction for any number of inputs at arbitrary resolutions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fa532e2647768ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # HouseLayout3D: A Benchmark and Training-Free Baseline for 3D Layout Estimation in the Wild
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.02450](https://arxiv.org/abs/2512.02450)  
 **Code**: [https://houselayout3d.github.io](https://houselayout3d.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D layout estimation, multi-floor buildings, benchmark, training-free, scene graph
+**Keywords**: 3D layout estimation, multi-floor buildings, benchmark, training-free, scene graph  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/](https://en.papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/)  
 
 ## TL;DR
 

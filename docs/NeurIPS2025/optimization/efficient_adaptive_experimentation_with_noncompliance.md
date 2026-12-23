@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8583a6c3f133ae96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/efficient_adaptive_experimentation_with_noncompliance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/efficient_adaptive_experimentation_with_noncompliance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Adaptive Experimentation with Noncompliance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17468](https://arxiv.org/abs/2505.17468)  
 **Code**: [GitHub](https://github.com/CausalML/Adaptive-IV)  
 **Area**: Optimization
-**Keywords**: adaptive experimentation, instrumental variables, noncompliance, semiparametric efficiency, causal inference
+**Keywords**: adaptive experimentation, instrumental variables, noncompliance, semiparametric efficiency, causal inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/efficient_adaptive_experimentation_with_noncompliance/](https://en.papernotes.org/NeurIPS2025/optimization/efficient_adaptive_experimentation_with_noncompliance/)  
 
 ## TL;DR
 

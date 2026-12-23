@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7a75b8fabe21d001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # FALCON: False-Negative Aware Learning of Contrastive Negatives in Vision-Language Alignment
 
 **Conference**: CVPR2026  
 **arXiv**: [2505.11192](https://arxiv.org/abs/2505.11192)  
 **Code**: TBD  
 **Area**: Object Detection / Vision-Language Pre-training  
-**Keywords**: False Negatives, Contrastive Learning, Vision-Language Pre-training, Negative Mining, Mini-batch Construction, Scheduler
+**Keywords**: False Negatives, Contrastive Learning, Vision-Language Pre-training, Negative Mining, Mini-batch Construction, Scheduler  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/](https://en.papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/)  
 
 ## TL;DR
 

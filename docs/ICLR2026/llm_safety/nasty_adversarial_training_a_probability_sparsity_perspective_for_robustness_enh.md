@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 60a13f6c23574306
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nasty Adversarial Training: A Probability Sparsity Perspective for Robustness Enhancement
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 60a13f6c23574306
 **Code**: TBD  
 **Area**: Safety  
 **Keywords**: Adversarial Training, Robustness, Probability Sparsity, Nasty Training, Intellectual Property Protection, Inter-class Margin  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/](https://en.papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/)  
 
 ## TL;DR
 This paper leverages Nasty Training, originally designed to "prevent model distillation," to enhance adversarial robustness. By utilizing a vanilla-trained "adversary model" for divergence regularization, the target model is forced to output a **sparse probability distribution**. This widens inter-class margins and increases decision boundary margins, achieving SOTA robustness on CIFAR / ImageNet with minimal overhead, while providing an interpretable spatial metric perspective.

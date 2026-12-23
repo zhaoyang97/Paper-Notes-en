@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: b60f660a0eadb82d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # HELIX: Hybrid Encoding with Learnable Identity and Cross-dimensional Synthesis for Time Series Imputation
 
 **Conference**: ICML 2026 Spotlight  
@@ -21,6 +24,7 @@ content_hash: b60f660a0eadb82d
 **Code**: https://github.com/milaogou/HELIX (Integrated into PyPOTS)  
 **Area**: Time Series / Missing Value Imputation / Transformer  
 **Keywords**: Feature Identity Embedding, Time Series Imputation, Spatio-Temporal Transformer, Double Helix Encoding  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/](https://en.papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/)  
 
 ## TL;DR
 Ours learns a "feature identity embedding" for each feature as a persistent semantic anchor. Combined with time-feature double helix attention, it achieved first place across all 21 missing scenarios in 5 public multivariate time series datasets, with an MAE reduction of over 25% compared to the runner-up ImputeFormer on datasets such as ETT-h1.

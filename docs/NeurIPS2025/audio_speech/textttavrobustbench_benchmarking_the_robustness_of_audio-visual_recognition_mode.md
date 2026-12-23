@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e13dc35090449910
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/textttavrobustbench_benchmarking_the_robustness_of_audio-visual_recognition_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/textttavrobustbench_benchmarking_the_robustness_of_audio-visual_recognition_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVRobustBench: Benchmarking the Robustness of Audio-Visual Recognition Models at Test-Time
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00358](https://arxiv.org/abs/2506.00358)  
 **Code**: Available (mentioned in the paper)  
 **Area**: Audio/Speech (Multimodal Robustness)
-**Keywords**: audio-visual robustness, distribution shift, test-time adaptation, multimodal benchmark, co-occurring corruptions
+**Keywords**: audio-visual robustness, distribution shift, test-time adaptation, multimodal benchmark, co-occurring corruptions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/textttavrobustbench_benchmarking_the_robustness_of_audio-visual_recognition_mode/](https://en.papernotes.org/NeurIPS2025/audio_speech/textttavrobustbench_benchmarking_the_robustness_of_audio-visual_recognition_mode/)  
 
 ## TL;DR
 

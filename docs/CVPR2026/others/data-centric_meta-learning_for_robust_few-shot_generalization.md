@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: a9d39c91a8239748
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-Centric Meta-Learning for Robust Few-Shot Generalization
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: a9d39c91a8239748
 **Code**: None  
 **Area**: Few-Shot Meta-Learning  
 **Keywords**: Optimization-based meta-learning, few-shot cross-domain generalization, visual prompt, gradient conflict, bi-level optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/](https://en.papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/)  
 
 ## TL;DR
 Addressing the generalization collapse of optimization-based meta-learning in cross-domain few-shot scenarios, this work elevates "learnable visual prompts" from test-time auxiliaries to a core mechanism throughout the meta-training process. By aligning task inputs in the data space to reduce gradient direction conflicts, Ours learns more universal prior knowledge and enables efficient adaptation by updating only the prompts and classification heads during inference.

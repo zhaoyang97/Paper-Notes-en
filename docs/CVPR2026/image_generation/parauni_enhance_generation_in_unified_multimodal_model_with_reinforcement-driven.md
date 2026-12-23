@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1addf99bb31e28d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParaUni: Enhance Generation in Unified Multimodal Model with Reinforcement-driven Hierarchical Parallel Information Interaction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_ParaUni_Enhance_Generation_in_Unified_Multimodal_Model_with_Reinforcement-driven_Hierarchical_CVPR_2026_paper.html)  
 **Code**: https://github.com/JosephTiTan/ParaUni  
 **Area**: Image Generation / Multimodal VLM  
-**Keywords**: Unified Multimodal Model, Text-to-Image, Diffusion Model, VLM Hierarchical Features, Reinforcement Learning
+**Keywords**: Unified Multimodal Model, Text-to-Image, Diffusion Model, VLM Hierarchical Features, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/](https://en.papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/)  
 
 ## TL;DR
 In "understanding-generation unified" multimodal models, ParaUni shifts from using only the final layer of VLM as the diffusion condition to a parallel integration of all VLM layer visual features through a Layer Integration Module (LIM). During the RL stage, a Layer-wise Dynamic Adjustment Mechanism (LDAM) is employed to specifically perturb different layers based on distinct rewards, thereby enhancing both fine details and semantic alignment. It achieves a GenEval of 0.87 and a DPG-Bench score of 83.45.

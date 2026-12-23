@@ -14,6 +14,9 @@ content_hash: a4b423527b96b9e3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Rf3L7Jkvg7](https://openreview.net/forum?id=Rf3L7Jkvg7)  
 **Paper**: [Project Page](https://cvlab-kaist.github.io/L3G-World/)  
 **Area**: Video Generation  
-**Keywords**: Interactive World Models, Latent 3D Gaussian Memory, Autoregressive Video Diffusion, Long-Horizon Spatial Consistency, Real-Time Generation
+**Keywords**: Interactive World Models, Latent 3D Gaussian Memory, Autoregressive Video Diffusion, Long-Horizon Spatial Consistency, Real-Time Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/](https://en.papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/)  
 
 ## TL;DR
 This paper introduces Latent 3D Gaussian Memory (L3G) and the L3G-World framework, where a feed-forward updater selectively spawns and residually refines Gaussians carrying VAE latent features so that memory scales with scene extent and renders directly into a distilled video DiT's latent space for real-time, spatially consistent world generation at 9.02 FPS on one H100 GPU.

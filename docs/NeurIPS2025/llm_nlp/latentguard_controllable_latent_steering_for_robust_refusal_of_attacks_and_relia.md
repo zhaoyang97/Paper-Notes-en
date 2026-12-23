@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 417fa294bd82a5dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/latentguard_controllable_latent_steering_for_robust_refusal_of_attacks_and_relia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/latentguard_controllable_latent_steering_for_robust_refusal_of_attacks_and_relia/) for clean math rendering, diagrams, and cross-venue search.
+
 # LatentGuard: Controllable Latent Steering for Robust Refusal of Attacks and Reliable Response Generation
 
 **Conference**: NEURIPS2025
 **arXiv**: [2509.19839](https://arxiv.org/abs/2509.19839)  
 **Code**: Not released  
 **Area**: LLM (Other)  
-**Keywords**: LLM safety, Latent Space Steering, VAE, Refusal Alignment, Jailbreak Defense
+**Keywords**: LLM safety, Latent Space Steering, VAE, Refusal Alignment, Jailbreak Defense  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/latentguard_controllable_latent_steering_for_robust_refusal_of_attacks_and_relia/](https://en.papernotes.org/NeurIPS2025/llm_nlp/latentguard_controllable_latent_steering_for_robust_refusal_of_attacks_and_relia/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e6be7c2b36bf568e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Bandit Algorithms for Contextual Matching Markets
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e6be7c2b36bf568e
 **Code**: None  
 **Area**: Reinforcement Learning / Contextual Bandit  
 **Keywords**: contextual bandit, matching market, stable matching, regret bound, adaptive exploration  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/](https://en.papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/)  
 
 ## TL;DR
 This paper studies online matching markets with contexts, treating players' linear preferences for dynamic arm contexts as the bandit learning objective. It proposes BARB for stochastic contexts and AdECO for adversarial contexts, providing adaptive upper bounds for player-optimal stable regret and tight $\tilde O(T^{2/3})$ theoretical results.

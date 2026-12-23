@@ -10,13 +10,18 @@ tags:
 date: 2026-05-08
 content_hash: e2989cb98a14b7b5
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/map_the_flow_revealing_hidden_pathways_of_information_in_videollms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/map_the_flow_revealing_hidden_pathways_of_information_in_videollms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13251](https://arxiv.org/abs/2510.13251)  
 **Code**: [Project Page](https://map-the-flow.github.io)  
 **Area**: Video Understanding / Explainable AI  
-**Keywords**: VideoLLM, Information Flow Analysis, Mechanistic Interpretability, Attention Pruning, Temporal Reasoning
+**Keywords**: VideoLLM, Information Flow Analysis, Mechanistic Interpretability, Attention Pruning, Temporal Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/map_the_flow_revealing_hidden_pathways_of_information_in_videollms/](https://en.papernotes.org/ICLR2026/video_understanding/map_the_flow_revealing_hidden_pathways_of_information_in_videollms/)  
 
 ## TL;DR
 

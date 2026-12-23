@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9942754582cd9b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToaSt: Token Channel Selection and Structured Pruning for Efficient ViT
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.15720](https://arxiv.org/abs/2602.15720)  
 **Code**: https://github.com/SHANNonLab-HUFS/ToaSt  
 **Area**: Model Compression / Efficient ViT  
-**Keywords**: ViT compression, structured pruning, channel selection, training-free, layer-independent compression
+**Keywords**: ViT compression, structured pruning, channel selection, training-free, layer-independent compression  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/](https://en.papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/)  
 
 ## TL;DR
 ToaSt "decouples" ViT compression into two targeted strategies: for Multi-Head Self-Attention (MHSA), which accounts for less than 40% of FLOPs, it employs coupled per-head structured weight pruning to preserve the mathematical integrity of attention; for the Feed-Forward Network (FFN), which accounts for over 60% of FLOPs, it uses a training-free, plug-and-play "Token Channel Selection (TCS)" during inference to filter redundant noisy channels. This achieves a superior accuracy–efficiency trade-off across nine ViT models, such as 88.52% Top-1 (+1.64%p) on ViT-MAE-Huge while reducing FLOPs by 39.4%.

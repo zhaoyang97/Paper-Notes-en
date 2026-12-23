@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4759c9b4bc1d5c3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/comrecgc_global_graph_counterfactual_explainer_through_common_recourse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/comrecgc_global_graph_counterfactual_explainer_through_common_recourse/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComRecGC: Global Graph Counterfactual Explainer through Common Recourse
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.07081](https://arxiv.org/abs/2505.07081)  
 **Code**: [GitHub](https://github.com/ssggreg/COMRECGC)  
 **Area**: Computational Biology  
-**Keywords**: Counterfactual Explanation, Graph Neural Networks, Common Recourse, Global Explanation, Submodular Optimization
+**Keywords**: Counterfactual Explanation, Graph Neural Networks, Common Recourse, Global Explanation, Submodular Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/comrecgc_global_graph_counterfactual_explainer_through_common_recourse/](https://en.papernotes.org/ICML2025/computational_biology/comrecgc_global_graph_counterfactual_explainer_through_common_recourse/)  
 
 ## TL;DR
 

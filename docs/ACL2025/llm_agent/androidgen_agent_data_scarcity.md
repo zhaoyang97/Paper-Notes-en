@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: d9a81801840287d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/androidgen_agent_data_scarcity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/androidgen_agent_data_scarcity/) for clean math rendering, diagrams, and cross-venue search.
+
 # AndroidGen: Building an Android Language Agent under Data Scarcity
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/androidgen_agent_data_scarcity/](https://en.papernotes.org/ACL2025/llm_agent/androidgen_agent_data_scarcity/)  
 
 | Information | Content |
 |------|------|

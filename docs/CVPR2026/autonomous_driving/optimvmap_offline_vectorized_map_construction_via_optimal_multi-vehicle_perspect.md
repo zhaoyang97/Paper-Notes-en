@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 000521dda12c6a0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/) for clean math rendering, diagrams, and cross-venue search.
+
 # OptiMVMap: Offline Vectorized Map Construction via Optimal Multi-vehicle Perspectives
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dan_OptiMVMap_Offline_Vectorized_Map_Construction_via_Optimal_Multi_vehicle_Perspectives_CVPR_2026_paper.html)  
 **Code**: https://github.com/DanZeDong/OptiMVMap  
 **Area**: Autonomous Driving / Vectorized Map Construction  
-**Keywords**: Offline vectorized map, multi-vehicle perspectives, vehicle selection, BEV fusion, uncertainty guidance
+**Keywords**: Offline vectorized map, multi-vehicle perspectives, vehicle selection, BEV fusion, uncertainty guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/](https://en.papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/)  
 
 ## TL;DR
 OptiMVMap extends offline vectorized HD map construction from "single-vehicle trajectories" to "multi-vehicle collaboration." It proposes a plug-and-play "select-then-fuse" framework: an uncertainty-guided OVS module selects the 2–5 most complementary helper vehicles, which are then fused at the BEV level after pose-tolerant alignment (CVA) and semantic noise filtering (SNF). It improves MapTRv2 by +10.5 and +9.3 mAP on nuScenes and Argoverse2, respectively.

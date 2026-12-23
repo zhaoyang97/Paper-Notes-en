@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cf879900afcfd9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embedding Hybrid Systems into Continuous Latent Vector Fields
 
 **Conference**: ICML2026  
 **arXiv**: [2606.10596](https://arxiv.org/abs/2606.10596)  
 **Code**: https://github.com/SangliTeng/Continuous-Hybrid-System-Learning  
 **Area**: Time Series / Learning Dynamical Systems  
-**Keywords**: Hybrid Systems, Neural ODE, Latent Space Embedding, Whitney Embedding Theorem, Transversality
+**Keywords**: Hybrid Systems, Neural ODE, Latent Space Embedding, Whitney Embedding Theorem, Transversality  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/](https://en.papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/)  
 
 ## TL;DR
 This paper first proves an existence theorem—stating that as long as the latent space dimension $m>2n$, an essentially **discontinuous** $n$-dimensional hybrid system can be embedded into $m$-dimensional Euclidean space with a **continuous** vector field on its image. Based on this, it designs the latent Neural ODE framework CHyLL++, which recovers hybrid system flows across various geometries and topologies with high precision from time series data alone.

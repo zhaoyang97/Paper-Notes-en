@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63ce7bf73e5a0fb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Silence is Golden: Can LLMs Learn to Abstain in Temporal QA and Beyond?
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/) (⚠️ Subject to the original text)  
 **Code**: https://github.com/Blackzxy/AbstentionTemporalQA  
 **Area**: LLM Reasoning / Reliability & Abstention  
-**Keywords**: Abstention, Temporal QA, CoT Cold-start, GRPO, Reward Design
+**Keywords**: Abstention, Temporal QA, CoT Cold-start, GRPO, Reward Design  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/](https://en.papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/)  
 
 ## TL;DR
 This paper systematically investigates "how to teach LLMs to abstain when they don't know the answer in temporal QA," proposing a pipeline involving **CoT-SFT cold-start + GRPO reinforcement learning (with abstention-aware rewards)**. This allows a 1.5B small model to outperform GPT-4o in Exact-Match (EM) on TimeQA (+3.46% on Easy / +5.80% on Hard). It also reveals the trade-offs where SFT causes overconfidence and RL improves accuracy but degrades abstention behavior on difficult problems.

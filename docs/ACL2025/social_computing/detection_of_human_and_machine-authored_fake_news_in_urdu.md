@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c251d469f48d04c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detection of Human and Machine-Authored Fake News in Urdu
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.19517](https://arxiv.org/abs/2410.19517)  
 **Code**: [GitHub](https://github.com/zainali93/UrduHMFND2024)  
 **Area**: Fake News Detection / Low-Resource NLP  
-**Keywords**: Fake News Detection, Urdu, Machine-Generated Text, Hierarchical Classification, Low-Resource Languages
+**Keywords**: Fake News Detection, Urdu, Machine-Generated Text, Hierarchical Classification, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/](https://en.papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/)  
 
 ## TL;DR
 

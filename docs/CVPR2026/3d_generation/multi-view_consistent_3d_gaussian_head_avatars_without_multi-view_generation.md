@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 56f2f75cfb964ed5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-view Consistent 3D Gaussian Head Avatars 'without' Multi-view Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 56f2f75cfb964ed5
 **Code**: https://humansensinglab.github.io/MVCHead/ (Project page + code available)  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D Gaussian head avatar, multi-view consistency, State Space Model, Mamba, zero multi-view supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/](https://en.papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/)  
 
 ## TL;DR
 MVCHead achieves SOTA perceptual quality and texture/geometry consistency by directly regressing 240,000 3D Gaussians from randomly sampled 2D face images (without multi-view data, 3D supervision, or intermediate view generation). It leverages a single-forward State Space Model (SSM) featuring "Hierarchical Bi-directional State Scanning" aligned with multi-view drift axes and an "SE(3) multi-view evaluator" to bake consistency directly into the architecture.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aba23c8ada738130
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-depth Research Impact Summarization through Fine-Grained Temporal Citation Analysis
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: aba23c8ada738130
 **Code**: https://ukplab.github.io/acl2026-generating-impact-summaries  
 **Area**: LLM (Other)  
 **Keywords**: Scientific Impact Summarization, Citation Intent, Time-aware Summarization, citation context, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/](https://en.papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/)  
 
 ## TL;DR
 This paper proposes the "Scientific Impact Summarization" task: first identifying fine-grained intents that truly reveal impact from the citation contexts of a paper, and then generating an impact narrative that evolves over time. This approach better illustrates how a paper is adopted, criticized, and transformed by subsequent work compared to simple citation counts.

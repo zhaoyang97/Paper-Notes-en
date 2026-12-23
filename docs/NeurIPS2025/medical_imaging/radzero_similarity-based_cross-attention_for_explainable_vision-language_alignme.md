@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 0077ad64c16f728b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/radzero_similarity-based_cross-attention_for_explainable_vision-language_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/radzero_similarity-based_cross-attention_for_explainable_vision-language_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # RadZero: Similarity-Based Cross-Attention for Explainable Vision-Language Alignment in Chest X-ray
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/radzero_similarity-based_cross-attention_for_explainable_vision-language_alignme/](https://en.papernotes.org/NeurIPS2025/medical_imaging/radzero_similarity-based_cross-attention_for_explainable_vision-language_alignme/)  
 
 **arXiv**: [2504.07416](https://arxiv.org/abs/2504.07416)
 

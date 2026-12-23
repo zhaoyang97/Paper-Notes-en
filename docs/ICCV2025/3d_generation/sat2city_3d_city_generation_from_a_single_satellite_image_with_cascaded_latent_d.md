@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 936913f5f779b331
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sat2City: 3D City Generation from A Single Satellite Image with Cascaded Latent Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04403](https://arxiv.org/abs/2507.04403)  
 **Code**: [ai4city-hkust/Sat2City](https://ai4city-hkust.github.io/Sat2City/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: City-scale 3D generation, satellite imagery, sparse voxel grids, cascaded latent diffusion, appearance modeling
+**Keywords**: City-scale 3D generation, satellite imagery, sparse voxel grids, cascaded latent diffusion, appearance modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/](https://en.papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/)  
 
 ## TL;DR
 

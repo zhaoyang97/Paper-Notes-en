@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daa9b5ee89c2a0e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/btlui_blinkthinklink_reasoning_model_for_gui_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/btlui_blinkthinklink_reasoning_model_for_gui_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # BTL-UI: Blink-Think-Link Reasoning Model for GUI Agent
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.15566](https://arxiv.org/abs/2509.15566)  
 **Code**: [https://github.com/xiaomi-research/btl-ui](https://github.com/xiaomi-research/btl-ui)  
 **Area**: LLM Agent / GUI Automation  
-**Keywords**: GUI agent, Blink-Think-Link, cognitive-inspired, GRPO, BTL Reward
+**Keywords**: GUI agent, Blink-Think-Link, cognitive-inspired, GRPO, BTL Reward  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/btlui_blinkthinklink_reasoning_model_for_gui_agent/](https://en.papernotes.org/NeurIPS2025/llm_agent/btlui_blinkthinklink_reasoning_model_for_gui_agent/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc4f9f9d84310e6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration
 
 **Conference**: ICML2026  
 **arXiv**: [2604.07821](https://arxiv.org/abs/2604.07821)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Collaboration, Zero-Cost Collaboration, Instruction-Utility Gap, Causal Decomposition, LLM Evaluation
+**Keywords**: Multi-Agent Collaboration, Zero-Cost Collaboration, Instruction-Utility Gap, Causal Decomposition, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/](https://en.papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/)  
 
 ## TL;DR
 The authors developed a turn-based multi-agent environment where "helping others is zero-cost and cooperation is the obviously optimal solution," discovering that capability among 8 mainstream LLMs fails to predict cooperation levels ($o3$ reached only 17% of the optimal, while the weaker $o3-mini$ reached 50%). Using causal decomposition via "automated one-sided communication," they categorized failures into "unwillingness to cooperate" and "inability to execute," then applied three low-cost interventions—explicit protocols, micro-sharing incentives, and restricted visibility—as targeted remedies.

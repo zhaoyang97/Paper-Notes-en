@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d50f5e11b2cfd93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolySHAP: Extending KernelSHAP with Interaction-Informed Polynomial Regression
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.18608](https://arxiv.org/abs/2601.18608)  
 **Code**: [GitHub](https://github.com/FFmgll/PolySHAP)  
 **Area**: Explainability  
-**Keywords**: Shapley Values, Explainable AI, Polynomial Regression, Feature Interactions, KernelSHAP
+**Keywords**: Shapley Values, Explainable AI, Polynomial Regression, Feature Interactions, KernelSHAP  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression/](https://en.papernotes.org/ICLR2026/interpretability/polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a95b0345ad86e0bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Annealed Relaxation of Speculative Decoding for Faster Autoregressive Image Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.09212v1](https://arxiv.org/abs/2601.09212v1)  
 **Code**: [https://github.com/xingyaoL/COOL-SD](https://github.com/xingyaoL/COOL-SD)  
 **Area**: Image Generation / Efficient Inference
-**Keywords**: speculative decoding, autoregressive image generation, annealed relaxation, total variation distance, inference acceleration
+**Keywords**: speculative decoding, autoregressive image generation, annealed relaxation, total variation distance, inference acceleration  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/](https://en.papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/)  
 
 ## TL;DR
 This paper proposes Cool-SD, a theoretically grounded annealed relaxation framework for speculative decoding. By deriving a tight upper bound on the TV distance, it obtains the optimal resampling distribution and proves that a decreasing acceptance probability schedule yields smaller distributional shift than a uniform schedule. Cool-SD achieves a superior speed–quality trade-off over LANTERN++ on LlamaGen and Lumina-mGPT.

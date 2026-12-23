@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5124eba6ee8dd77d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Text Compression: Evaluating Tokenizers Across Scales
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03101](https://arxiv.org/abs/2506.03101)  
 **Code**: None  
 **Area**: LLM Efficiency / Model Compression / Tokenizer Evaluation  
-**Keywords**: tokenizer evaluation, scaling consistency, Zipf's law, multilingual, text compression
+**Keywords**: tokenizer evaluation, scaling consistency, Zipf's law, multilingual, text compression  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/](https://en.papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/)  
 
 ## TL;DR
 This paper systematically evaluates the impact of 6 tokenizers on 350M and 2.7B parameter models. It finds that tokenizer selection has an extremely minor impact on English tasks but has a significant and scale-consistent impact on multilingual tasks (such as machine translation). The paper also proposes a novel family of intrinsic evaluation metrics based on Zipf's law, which predict downstream performance in multilingual scenarios significantly better than text compression rates.

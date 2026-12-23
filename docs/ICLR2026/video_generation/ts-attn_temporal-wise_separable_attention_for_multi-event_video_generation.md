@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6a6543c066e460ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TS-Attn: Temporal-wise Separable Attention for Multi-Event Video Generation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 6a6543c066e460ec
 **Code**: https://github.com/Hong-yu-Zhang/TS-Attn  
 **Area**: Video Generation / Multi-Event Video Generation  
 **Keywords**: Multi-Event Video Generation, Temporal Alignment, Cross-Attention, Training-Free Control, Text-to-Video  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/)  
 
 ## TL;DR
 TS-Attn proposes a training-free temporal-wise separable cross-attention mechanism that redistributes attention between motion regions and event-specific words during the early denoising stage of pre-trained video generation models, simultaneously improving multi-event completion, temporal order, and video consistency within a single complex prompt inference.

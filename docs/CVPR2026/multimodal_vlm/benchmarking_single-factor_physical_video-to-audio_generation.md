@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1e9fb721469183a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Single-Factor Physical Video-to-Audio Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.30339](https://arxiv.org/abs/2605.30339)  
 **Code**: https://research.nvidia.com/labs/cosmos-lab/flatsounds/ (Project Homepage)  
 **Area**: Multimodal / Audio Generation / Benchmark  
-**Keywords**: Video-to-audio generation, Physical correctness, Counterfactual evaluation, Temporal alignment, Acoustic metrics
+**Keywords**: Video-to-audio generation, Physical correctness, Counterfactual evaluation, Temporal alignment, Acoustic metrics  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/)  
 
 ## TL;DR
 This paper introduces FlatSounds—a benchmark that audits the **physical reasoning capabilities** of video-to-audio (V2A) models using "single-factor counterfactual intervention + single-video pattern testing." It reveals that current SOTA models actually "copy" physics and semantics from text captions rather than learning them from pixels, and stronger captions lead to poorer temporal alignment.

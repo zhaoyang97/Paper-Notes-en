@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 93f1cc8baac8de75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/) for clean math rendering, diagrams, and cross-venue search.
+
 # Performative Privacy: When Differential Privacy Maximizes Utility
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 93f1cc8baac8de75
 **OpenReview**: [https://openreview.net/forum?id=OBaXUJDxsu](https://openreview.net/forum?id=OBaXUJDxsu)  
 **Code**: [https://anonymous.4open.science/r/performative-privacy-70F1/](https://anonymous.4open.science/r/performative-privacy-70F1/)  
 **Area**: Optimization & Theory  
-**Keywords**: Performative Privacy, Differential Privacy, Membership Inference Attack, Long-Term Utility, Population Dynamics
+**Keywords**: Performative Privacy, Differential Privacy, Membership Inference Attack, Long-Term Utility, Population Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/](https://en.papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/)  
 
 ## TL;DR
 This paper introduces *performative privacy*, formalizing a repeated-deployment feedback loop in which data leakage causes users to leave while unleaked users recruit new participants, and proves across Bernoulli estimation, $d$-dimensional mean estimation, and DP ridge regression that a finite differential privacy budget maximizes long-term utility.

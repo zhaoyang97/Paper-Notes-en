@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ff7f09307d868fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/collie_guiding_skill_discovery_in_semantically_coherent_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/collie_guiding_skill_discovery_in_semantically_coherent_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # COLLIE: Guiding Skill Discovery in Semantically Coherent Latent Space
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00950](https://arxiv.org/abs/2606.00950)  
 **Code**: https://github.com/iiiiii11/COLLIE  
 **Area**: Reinforcement Learning / Skill Discovery  
-**Keywords**: Unsupervised Skill Discovery, Guided Skill Discovery, Semantically Coherent Latent Space, Training-free Guidance Signal, Human-in-the-Loop
+**Keywords**: Unsupervised Skill Discovery, Guided Skill Discovery, Semantically Coherent Latent Space, Training-free Guidance Signal, Human-in-the-Loop  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/collie_guiding_skill_discovery_in_semantically_coherent_latent_space/](https://en.papernotes.org/ICML2026/reinforcement_learning/collie_guiding_skill_discovery_in_semantically_coherent_latent_space/)  
 
 ## TL;DR
 This paper proposes **COLLIE**, a Guided Skill Discovery (GSD) framework that constructs a "semantically coherent" skill latent space (where close states share similar human desirability) using large-scale unlabeled data. This allows for the **training-free** propagation of a dense guidance signal $w(s)$ from sparse human "good/bad" labels, directing unsupervised exploration towards safe and task-relevant regions without the need for additional guidance networks.

@@ -14,13 +14,17 @@ content_hash: 5582bc5cceb3cd93
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphVec: Cross-Domain Graph Vectorization for Graph-Level Representation Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.04244](https://arxiv.org/abs/2602.04244)  
 **OpenReview**: [https://openreview.net/forum?id=2lFqeLZcwb](https://openreview.net/forum?id=2lFqeLZcwb)  
 **Area**: Graph Learning  
-**Keywords**: Cross-Domain Graph Representation, Graph Vectorization, Spectral Embedding Alignment, Reference Distribution Learning, Graph Foundation Models
+**Keywords**: Cross-Domain Graph Representation, Graph Vectorization, Spectral Embedding Alignment, Reference Distribution Learning, Graph Foundation Models  
+**Web**: [https://en.papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/](https://en.papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/)  
 
 ## TL;DR
 This paper proposes GraphVec, a language-model-free cross-domain graph vectorization model that combines multi-scale global relational spectral features, density-maximization orthogonal mean alignment, and hierarchical reference distribution encoding to map heterogeneous graphs into transferable fixed-dimensional vectors, consistently outperforming strong graph pretraining and graph foundation model baselines on cross-domain few-shot graph classification and graph clustering.

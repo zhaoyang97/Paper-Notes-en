@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: fb10ed18c004f692
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mastering Atari 2600 Games With Discovered Options
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.03604](https://arxiv.org/abs/2610.03604)  
 **OpenReview**: [https://openreview.net/forum?id=MUlcXzyThE](https://openreview.net/forum?id=MUlcXzyThE)  
 **Area**: Reinforcement Learning  
-**Keywords**: Option Discovery, Laplacian Representation Learning, Hierarchical RL, Sparse-Reward Exploration, Atari 2600
+**Keywords**: Option Discovery, Laplacian Representation Learning, Hierarchical RL, Sparse-Reward Exploration, Atari 2600  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options/](https://en.papernotes.org/ICLR2027/reinforcement_learning/mastering_atari_2600_games_with_discovered_options/)  
 
 ## TL;DR
 Wayfarer is a domain-agnostic, single-stream online deep RL agent that couples agent-centric Laplacian representation learning, parallel eigenoption discovery, and option-value control in one closed loop, setting a new single-stream model-free state of the art on the Atari 2600 challenging set with major gains on Montezuma's Revenge and Private Eye.

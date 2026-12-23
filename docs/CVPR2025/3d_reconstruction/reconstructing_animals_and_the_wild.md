@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00fac60067d847b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing Animals and the Wild
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18807](https://arxiv.org/abs/2411.18807)  
 **Code**: [https://raw.is.tue.mpg.de/](https://raw.is.tue.mpg.de/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D Reconstruction, Animal Pose, Natural Scenes, Inverse Graphics with LLMs, Synthetic Data
+**Keywords**: Single-image 3D Reconstruction, Animal Pose, Natural Scenes, Inverse Graphics with LLMs, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/](https://en.papernotes.org/CVPR2025/3d_reconstruction/reconstructing_animals_and_the_wild/)  
 
 ## TL;DR
 This paper proposes the RAW method, which uses an LLM to autoregressively decode CLIP image embeddings into structured compositional 3D scene representations (animals + natural environments). It innovatively introduces a CLIP projection head to replace discrete asset name predictions, enabling the model to generalize across larger-scale asset collections. This achieves the first simultaneous reconstruction of both animals and their environment from a single natural image.

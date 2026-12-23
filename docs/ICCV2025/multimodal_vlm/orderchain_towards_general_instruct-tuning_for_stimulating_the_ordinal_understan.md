@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 33af641a9a22b037
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrderChain: Towards General Instruct-Tuning for Stimulating the Ordinal Understanding Ability of MLLM
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 33af641a9a22b037
 - **Code**: [Project Page](https://order-chain.github.io/)
 - **Area**: Multimodal VLM
 - **Keywords**: Ordinal Regression, Multimodal Large Language Models, Chain-of-Thought, Progressive Reasoning, Unified Model
+- **Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/](https://en.papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/)
 
 ## TL;DR
 

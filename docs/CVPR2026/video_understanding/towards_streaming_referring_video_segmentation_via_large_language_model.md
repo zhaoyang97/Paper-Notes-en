@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d18e69ade19db353
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/towards_streaming_referring_video_segmentation_via_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/towards_streaming_referring_video_segmentation_via_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Streaming Referring Video Segmentation via Large Language Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Towards_Streaming_Referring_Video_Segmentation_via_Large_Language_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/wkzhang636/StreamingRVOS  
 **Area**: Video Understanding / Referring Segmentation / Multi-modal VLM  
-**Keywords**: Referring Video Segmentation, Streaming Inference, MLLM, Semantic Embedding Reuse, Adaptive Invocation
+**Keywords**: Referring Video Segmentation, Streaming Inference, MLLM, Semantic Embedding Reuse, Adaptive Invocation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/towards_streaming_referring_video_segmentation_via_large_language_model/](https://en.papernotes.org/CVPR2026/video_understanding/towards_streaming_referring_video_segmentation_via_large_language_model/)  
 
 ## TL;DR
 StreamingRVOS transforms MLLM-based referring image segmentation into a "frame-by-frame streaming" referring video segmentation paradigm. It utilizes **Semantic Embedding Reuse (SER)** to feed the previous frame's `[SEG]` token back into the MLLM as temporal context, and employs **Online Mask Consistency Perception (OMCP)** to determine whether to re-invoke the MLLM for the current frame. Without adding any parameters, the 1B variant achieves a 19.2% improvement over Sa2VA on MeViS, while streaming inference reaches 7 FPS on a single A800 GPU.

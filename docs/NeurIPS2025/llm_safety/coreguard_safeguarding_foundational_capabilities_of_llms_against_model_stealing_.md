@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcfc46882d374784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/coreguard_safeguarding_foundational_capabilities_of_llms_against_model_stealing_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/coreguard_safeguarding_foundational_capabilities_of_llms_against_model_stealing_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoreGuard: Safeguarding Foundational Capabilities of LLMs Against Model Stealing in Edge Deployment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.13903](https://arxiv.org/abs/2410.13903)  
 **Code**: Not released  
 **Area**: AI Security
-**Keywords**: model protection, edge deployment, TEE, permutation, LLM safety, model stealing
+**Keywords**: model protection, edge deployment, TEE, permutation, LLM safety, model stealing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/coreguard_safeguarding_foundational_capabilities_of_llms_against_model_stealing_/](https://en.papernotes.org/NeurIPS2025/llm_safety/coreguard_safeguarding_foundational_capabilities_of_llms_against_model_stealing_/)  
 
 ## TL;DR
 

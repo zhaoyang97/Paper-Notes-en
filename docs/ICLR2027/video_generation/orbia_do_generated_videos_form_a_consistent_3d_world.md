@@ -14,6 +14,9 @@ content_hash: b241e3fa14cd5415
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orbia: Do Generated Videos Form a Consistent 3D World?
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **Paper**: [https://orbia-bench.github.io](https://orbia-bench.github.io)  
 **Code**: [https://github.com/worldbench/Orbia](https://github.com/worldbench/Orbia)  
 **Area**: Video Generation  
-**Keywords**: video world models, 3D consistency evaluation, exploration and revisit, benchmark dataset, long-horizon stability
+**Keywords**: video world models, 3D consistency evaluation, exploration and revisit, benchmark dataset, long-horizon stability  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/](https://en.papernotes.org/ICLR2027/video_generation/orbia_do_generated_videos_form_a_consistent_3d_world/)  
 
 ## TL;DR
 This paper introduces Orbia, a systematic benchmark of 720 exploration-and-revisit cases across indoor and outdoor scenes that decomposes 3D consistency into input preservation, generated-content persistence, and 3D self-consistency, evaluating 27 interactive world models and TI2V generators over short and minute-long horizons.

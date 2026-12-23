@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3c4d15b543ddc4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # MRT: Masked Region Transformer for Layered Image Generation and Editing at Scale
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.27235](https://arxiv.org/abs/2605.27235)  
 **Code**: None (Canva Research, closed source)  
 **Area**: Diffusion Models / Image Generation / Layered Image Editing  
-**Keywords**: Layered Image Generation, Transparent Layers, Masked Region Diffusion, Overflow Layer, Diffusion Distillation
+**Keywords**: Layered Image Generation, Transparent Layers, Masked Region Diffusion, Overflow Layer, Diffusion Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/](https://en.papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/)  
 
 ## TL;DR
 MRT unifies three layered image tasks—Text-to-Layer (T2L), Image-to-Layer (I2L), and Layer-to-Layer (L2L)—into a single 20B masked region diffusion Transformer. It utilizes "adaptive masking" to determine whether each layer originates from clean latents or noise, and incorporates an "overflow-aware canvas layer" to generate full, reusable RGBA layers that extend beyond canvas boundaries. Trained on 10M design samples, its layering quality surpasses ART and the concurrent Qwen-Image-Layered, with $10\sim100\times$ faster inference and $50\%\sim90\%$ lower activation memory.

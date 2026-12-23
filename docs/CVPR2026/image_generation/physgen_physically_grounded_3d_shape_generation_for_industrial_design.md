@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d787e469429b995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/physgen_physically_grounded_3d_shape_generation_for_industrial_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/physgen_physically_grounded_3d_shape_generation_for_industrial_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysGen: Physically Grounded 3D Shape Generation for Industrial Design
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.00422](https://arxiv.org/abs/2512.00422)  
 **Code**: [https://github.com/kasvii/PhysGen](https://github.com/kasvii/PhysGen)  
 **Area**: Diffusion Models / 3D Generation  
-**Keywords**: Physical Guidance, 3D Shape Generation, Flow Matching, Aerodynamic Optimization, Industrial Design
+**Keywords**: Physical Guidance, 3D Shape Generation, Flow Matching, Aerodynamic Optimization, Industrial Design  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/physgen_physically_grounded_3d_shape_generation_for_industrial_design/](https://en.papernotes.org/CVPR2026/image_generation/physgen_physically_grounded_3d_shape_generation_for_industrial_design/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2b0847a7bf1434d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Perceptual Shortcuts: Causal-Inspired Debiasing Optimization for Generalizable Video Reasoning in Lightweight MLLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01324](https://arxiv.org/abs/2605.01324)  
 **Code**: https://github.com/falonss703/VideoThinker (Available)  
 **Area**: Multimodal VLM / Video Reasoning / Reinforcement Learning  
-**Keywords**: Lightweight MLLM, Perceptual Shortcuts, Causal Debiasing, RL Fine-tuning, Repulsive KL
+**Keywords**: Lightweight MLLM, Perceptual Shortcuts, Causal Debiasing, RL Fine-tuning, Repulsive KL  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/)  
 
 ## TL;DR
 This paper discovers that RL (GRPO) fine-tuning forces lightweight (3B) video MLLMs to take "perceptual shortcuts" instead of genuine reasoning. By first training a "bias model" specialized in shortcuts and then using a repulsive objective (CDPO) with a reversed KL divergence sign to push the main model away from the bias model, it achieves a 14.2% improvement on CLEVRER over GRPO using only 1% of the data.

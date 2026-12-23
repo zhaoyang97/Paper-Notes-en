@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3af21f89b2448d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Personalization of Quantized Diffusion Model without Backpropagation (ZOODiP)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14868](https://arxiv.org/abs/2503.14868)  
 **Code**: [https://github.com/ignoww/ZOODiP_project](https://github.com/ignoww/ZOODiP_project)  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion Model Personalization, Quantized Models, Zeroth-Order Optimization, Memory-Efficient Fine-Tuning, Edge Devices
+**Keywords**: Diffusion Model Personalization, Quantized Models, Zeroth-Order Optimization, Memory-Efficient Fine-Tuning, Edge Devices  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/](https://en.papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/)  
 
 ## TL;DR
 

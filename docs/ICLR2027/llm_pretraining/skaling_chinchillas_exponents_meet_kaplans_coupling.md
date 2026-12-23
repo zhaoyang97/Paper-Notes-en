@@ -14,13 +14,17 @@ content_hash: 5f8968ac96784ab6
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skaling: Chinchilla's Exponents Meet Kaplan's Coupling
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.07222](https://arxiv.org/abs/2608.07222)  
 **Paper**: [OpenReview](https://openreview.net/forum?id=AIy7MvmZLA)  
 **Area**: Pretraining  
-**Keywords**: Scaling Laws, LLM Pretraining, Coupling Exponent, Compute-Optimal Allocation, L-Shape Profiling
+**Keywords**: Scaling Laws, LLM Pretraining, Coupling Exponent, Compute-Optimal Allocation, L-Shape Profiling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/](https://en.papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/)  
 
 ## TL;DR
 This paper introduces the Skaling law, which adds a single outer coupling exponent $k$ to Chinchilla's independent power-law terms to eliminate systematic boundary bias, reduce extrapolation MAPE by $1.5$–$3\times$ while preserving closed-form compute-optimal allocation, and enable L-shape sparse profiling with roughly $10\times$ less compute.

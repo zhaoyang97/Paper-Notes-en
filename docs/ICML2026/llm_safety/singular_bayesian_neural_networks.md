@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b3451a171e80572
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/singular_bayesian_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/singular_bayesian_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Singular Bayesian Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.00387](https://arxiv.org/abs/2602.00387)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Low-rank decomposition, singular posterior, PAC-Bayes, OOD detection, mean-field variational inference
+**Keywords**: Low-rank decomposition, singular posterior, PAC-Bayes, OOD detection, mean-field variational inference  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/singular_bayesian_neural_networks/](https://en.papernotes.org/ICML2026/llm_safety/singular_bayesian_neural_networks/)  
 
 ## TL;DR
 This paper parameterizes the weight matrix directly as $W=AB^\top$ instead of applying mean-field distributions to $W$ itself, thereby inducing a **low-rank posterior singular with respect to the Lebesgue measure**. This reduces parameter complexity from $O(mn)$ to $O(r(m+n))$ and PAC-Bayes complexity from $\sqrt{mn}$ to $\sqrt{r(m+n)}$. Across MLP, LSTM, and Transformer architectures, it achieves OOD detection performance surpassing a 5-member Deep Ensemble while using $33\times$ fewer parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b550f3ddfccc72d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # ⊘ Source Models Leak What They Shouldn't ↛: Unlearning Zero-Shot Transfer in Domain Adaptation Through Adversarial Optimization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08238](https://arxiv.org/abs/2604.08238)  
 **Code**: [https://github.com/D-Arnav/SCADA](https://github.com/D-Arnav/SCADA)  
 **Area**: Machine Unlearning / Domain Adaptation / Privacy  
-**Keywords**: Machine Unlearning, Source Privacy Leakage, Source-Free Domain Adaptation (SFDA), Adversarial Optimization, Zero-Shot Transfer
+**Keywords**: Machine Unlearning, Source Privacy Leakage, Source-Free Domain Adaptation (SFDA), Adversarial Optimization, Zero-Shot Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/](https://en.papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/)  
 
 ## TL;DR
 

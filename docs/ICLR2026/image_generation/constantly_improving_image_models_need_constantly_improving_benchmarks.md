@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ec7ca6260ae01d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/constantly_improving_image_models_need_constantly_improving_benchmarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/constantly_improving_image_models_need_constantly_improving_benchmarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constantly Improving Image Models Need Constantly Improving Benchmarks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nOcy5NvNI1](https://openreview.net/forum?id=nOcy5NvNI1)  
 **Code**: [echo-bench.github.io](https://echo-bench.github.io)  
 **Area**: Image Generation Evaluation / Benchmark Construction  
-**Keywords**: Image generation evaluation, benchmark construction, social media crowdsourcing, VLM-as-judge, GPT-4o Image Gen
+**Keywords**: Image generation evaluation, benchmark construction, social media crowdsourcing, VLM-as-judge, GPT-4o Image Gen  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/constantly_improving_image_models_need_constantly_improving_benchmarks/](https://en.papernotes.org/ICLR2026/image_generation/constantly_improving_image_models_need_constantly_improving_benchmarks/)  
 
 ## TL;DR
 This paper proposes the ECHO framework, which automatically distills real user discussions from social media (creative prompts + qualitative feedback) into structured benchmarks. By extracting over 31,000 in-the-wild prompts regarding GPT-4o Image Gen, it uncovers new tasks not covered by existing benchmarks, increases the performance gap between SOTA and other models by 3.2x, and converts community complaints into quantifiable fine-grained metrics.

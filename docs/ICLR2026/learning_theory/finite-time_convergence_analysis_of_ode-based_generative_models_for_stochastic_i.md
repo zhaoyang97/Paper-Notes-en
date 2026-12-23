@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 94d8b2dd9226137f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finite-Time Convergence Analysis of ODE-based Generative Models for Stochastic Interpolants
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 94d8b2dd9226137f
 **Code**: To be confirmed  
 **Area**: Learning Theory / Convergence Analysis of Generative Sampling  
 **Keywords**: Stochastic interpolants, ODE sampling, finite-time convergence, iteration complexity, Heun method, diffusion model theory  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/](https://en.papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/)  
 
 ## TL;DR
 This paper presents the first finite-time convergence analysis for numerical ODE solvers within the stochastic interpolant framework. It establishes discrete-time TV error bounds and iteration complexities ($O(\varepsilon^{-1}d^2)$ and $O(\varepsilon^{-1/2}d^{3/2})$) for first-order forward Euler and second-order Heun methods. When reduced to diffusion models, the results surpass existing literature in terms of smoothness assumptions and dimensionality dependence.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93861599d47acfc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Premier: Personalized Preference Modulation with Learnable User Embedding in Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Premier_Personalized_Preference_Modulation_with_Learnable_User_Embedding_in_Text-to-Image_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Diffusion Models / Personalized Image Generation  
-**Keywords**: Personalized Text-to-Image, Learnable User Embedding, Preference Modulation, MM-DiT, Dispersion Loss
+**Keywords**: Personalized Text-to-Image, Learnable User Embedding, Preference Modulation, MM-DiT, Dispersion Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/](https://en.papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/)  
 
 ## TL;DR
 Premier represents each user's preference as a **learnable embedding**. A preference adapter fuses this embedding with text prompts to output per-token modulation directions injected into the MM-DiT modulation mechanism. A dispersion loss is employed to separate preference directions among different users. To address the cold-start problem for new users with scarce data, the model uses a "linear combination of existing user embeddings," enabling the generation of personalized images based on preference images without any textual preference descriptions.

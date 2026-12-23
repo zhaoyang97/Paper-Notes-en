@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: b8a3e742c19f5d60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVOCHAMBER: Test-Time Co-evolution of Multi-Agent System at Individual, Team, and Population Scales
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: b8a3e742c19f5d60
 **OpenReview**: [https://openreview.net/forum?id=jNJFL5PPGJ](https://openreview.net/forum?id=jNJFL5PPGJ)  
 **Code**: [https://github.com/Mercury7353/EvoChamber](https://github.com/Mercury7353/EvoChamber)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent system, test-time evolution, collaborative dreaming, asymmetric transfer, emergent specialization
+**Keywords**: multi-agent system, test-time evolution, collaborative dreaming, asymmetric transfer, emergent specialization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/](https://en.papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/)  
 
 ## TL;DR
 EvoChamber is a training-free test-time multi-agent co-evolution framework that decomposes evolvable state across individual, team, and population levels, leveraging Collaborative Dreaming (CoDream) for asymmetric knowledge transfer to spontaneously induce stable niche specialists across heterogeneous task streams.

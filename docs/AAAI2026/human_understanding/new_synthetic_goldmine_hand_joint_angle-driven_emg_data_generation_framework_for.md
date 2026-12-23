@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6a4f7282f649841
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # New Synthetic Goldmine: Hand Joint Angle-Driven EMG Data Generation Framework for Micro-Gesture Recognition
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.23359](https://arxiv.org/abs/2509.23359)  
 **Code**: None  
 **Area**: Human Understanding
-**Keywords**: EMG signal generation, gesture recognition, conditional GAN, joint angle-driven, data augmentation
+**Keywords**: EMG signal generation, gesture recognition, conditional GAN, joint angle-driven, data augmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/](https://en.papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/)  
 
 ## TL;DR
 

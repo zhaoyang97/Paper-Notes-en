@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1406a4842d44be5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/) for clean math rendering, diagrams, and cross-venue search.
+
 # Influence without Confounding: Causal Discovery from Temporal Data with Long-term Carry-over Effects
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1406a4842d44be5b
 **Code**: To be confirmed  
 **Area**: Causal Discovery / Temporal Causal / Reinforcement Learning  
 **Keywords**: Temporal causal discovery, long-term carry-over effects, QR decomposition, topological order, Deep Q-Network, structural Hamming distance  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/](https://en.papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/)  
 
 ## TL;DR
 To address spurious causality caused by "ancient historical values directly influencing the present" (long-term carry-over confounding), this paper proves the equivalence between the "OLS score" and the "diagonal of the R matrix from QR decomposition" to identify the true topological order. It eliminates long-term confounding using residuals from limited-step historical regression and proposes the LEVER method, which utilizes a DQN to efficiently search for the optimal variable order using the R matrix as the state.

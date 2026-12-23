@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 5916f57da1ecec7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaDiR: Latent Diffusion Enhances LLMs for Text Reasoning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 5916f57da1ecec7b
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Latent Diffusion Reasoning  
 **Keywords**: Latent Space Reasoning, Diffusion Models, Flow Matching, VAE, Thought Tokens, Diversity Guidance, Test-time Compute  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/)  
 
 ## TL;DR
 LaDiR utilizes a VAE to compress each reasoning step into a "block" of continuous thought tokens, then applies block-level latent diffusion (flow matching) to iteratively denoise and refine these tokens. This allows LLMs to perform iterative correction and parallel diverse exploration at a semantic level, consistently outperforming autoregressive, discrete diffusion, and latent reasoning baselines across math, code, and planning tasks.

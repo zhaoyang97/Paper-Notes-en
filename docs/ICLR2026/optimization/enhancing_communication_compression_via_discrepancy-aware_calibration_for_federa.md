@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0cced0b4979e42f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/enhancing_communication_compression_via_discrepancy-aware_calibration_for_federa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/enhancing_communication_compression_via_discrepancy-aware_calibration_for_federa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Communication Compression via Discrepancy-aware Calibration for Federated Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hude2v2AEX](https://openreview.net/forum?id=Hude2v2AEX)  
 **Code**: [https://github.com/wzy1026wzy/Discrepancy-aware-Compression-for-FL](https://github.com/wzy1026wzy/Discrepancy-aware-Compression-for-FL)  
 **Area**: optimization / federated learning  
-**Keywords**: Federated Learning, Communication Compression, Sparsification, Low-rank Decomposition, Calibration Data, Output Discrepancy
+**Keywords**: Federated Learning, Communication Compression, Sparsification, Low-rank Decomposition, Calibration Data, Output Discrepancy  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/enhancing_communication_compression_via_discrepancy-aware_calibration_for_federa/](https://en.papernotes.org/ICLR2026/optimization/enhancing_communication_compression_via_discrepancy-aware_calibration_for_federa/)  
 
 ## TL;DR
 Existing communication compression methods in Federated Learning (e.g., Top-k, ATOMO) decide which parameters to discard based on "magnitude." This paper proposes using a small set of local calibration data to directly measure "how much dropping a specific compression unit changes the layer output." By sorting based on this output discrepancy, the method provides a plug-and-play enhancement for mainstream compression schemes, achieving an 18.9% relative accuracy improvement at a compression ratio of 0.1.

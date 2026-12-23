@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7fb1a824dbcbd14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Target-Aware Invertible Encoder with Reconstruction Guidance for Infrared Small Target Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Target-Aware_Invertible_Encoder_with_Reconstruction_Guidance_for_Infrared_Small_Target_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Object Detection / Infrared Small Target Detection  
-**Keywords**: Infrared Small Target Detection, Invertible Encoder, Reconstruction Guidance, Information Preservation, Gradient Decoupling
+**Keywords**: Infrared Small Target Detection, Invertible Encoder, Reconstruction Guidance, Information Preservation, Gradient Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/](https://en.papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/)  
 
 ## TL;DR
 InvDet utilizes an invertible encoder to transform the "information loss of infrared small targets caused by downsampling" into an observable and optimizable quantity. It employs a forward path for detection and a backward path for input reconstruction. By using TARM to focus reconstruction on the target and GCTM as a pixel-level weight map (replacing IoU) to supervise the reconstruction, it achieves competitive accuracy on five infrared benchmarks and demonstrates strong cross-dataset generalization.

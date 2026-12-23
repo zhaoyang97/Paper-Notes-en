@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0ca461c3d30dbe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Mathematical Reasoning in LLMs by Stepwise Correction
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.12934](https://arxiv.org/abs/2410.12934)  
 **Code**: [https://github.com/wzy6642/StepCo](https://github.com/wzy6642/StepCo)  
 **Area**: LLM Reasoning  
-**Keywords**: Mathematical Reasoning, Stepwise Correction, Process Supervised Verifier, Iterative Verification, Error Propagation
+**Keywords**: Mathematical Reasoning, Stepwise Correction, Process Supervised Verifier, Iterative Verification, Error Propagation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/)  
 
 ## TL;DR
 This paper proposes StepCo (Stepwise Correction), an iterative "verify-and-correct" framework. It leverages a Process Supervised Verifier (PSV) to sequentially locate the first erroneous step in an LLM's reasoning path and trigger corrections by the LLM. Using GPT-4o as the backbone, StepCo achieves an average accuracy of 94.1% across 8 mathematical reasoning benchmarks, outperforming the Best-of-10 method by +2.4 percentage points while reducing token consumption by 77.8%.

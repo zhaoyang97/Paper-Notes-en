@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c6af15d4666cdc93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/enhancing_stability_of_physics-informed_neural_network_training_through_saddle-p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/enhancing_stability_of_physics-informed_neural_network_training_through_saddle-p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Stability of Physics-Informed Neural Network Training Through Saddle-Point Reformulation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c6af15d4666cdc93
 **Code**: https://anonymous.4open.science/r/pinns-bgda-00D6  
 **Area**: PINN Training / Scientific ML  
 **Keywords**: Physics-Informed Neural Networks, Saddle-Point Optimization, Loss Reweighting, Bregman Divergence, Scientific Machine Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/enhancing_stability_of_physics-informed_neural_network_training_through_saddle-p/](https://en.papernotes.org/ICLR2026/physics/enhancing_stability_of_physics-informed_neural_network_training_through_saddle-p/)  
 
 ## TL;DR
 

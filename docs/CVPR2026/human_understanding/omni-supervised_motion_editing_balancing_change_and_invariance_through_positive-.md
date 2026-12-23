@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6a2490571b535f11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Supervised Motion Editing: Balancing Change and Invariance through Positive-Negative Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6a2490571b535f11
 **Code**: https://github.com/rocket-ycyer/OmniME  
 **Area**: Human Understanding / Text-driven Motion Editing / Diffusion Models  
 **Keywords**: Motion editing, Positive-negative supervision, Retrospective feature supervision, Motion preservation, Triplet alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/](https://en.papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/)  
 
 ## TL;DR
 OmniME addresses text-driven human motion editing by decomposing supervision into two complementary branches: "positive supervision" (retrospective intermediate feature supervision + similarity-based motion preservation) and "negative supervision" (triplet semantic alignment). Within a diffusion framework, it simultaneously constrains "what to change" and "what to keep," reducing the Average Rank (AvgR) from 20.88 to 13.06 on MotionFix and from 29.05 to 22.77 on STANCE Adjustment.

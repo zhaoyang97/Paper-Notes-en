@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 051191704bfa3e20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rXN5knHKW](https://openreview.net/forum?id=5rXN5knHKW)  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: RLVR, Curiosity-driven exploration, Perplexity, Multi-head critic, Calibration
+**Keywords**: RLVR, Curiosity-driven exploration, Perplexity, Multi-head critic, Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/](https://en.papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/)  
 
 ## TL;DR
 To address the issues of insufficient exploration, premature convergence, and entropy collapse in RLVR (Reinforcement Learning from Verifiable Rewards) training for LLMs, CDE guides exploration using the model's own "curiosity." It utilizes the perplexity (PPL) of generated responses at the actor side and the variance of value estimates from a multi-head critic at the critic side as exploration rewards. Without training additional representation modules, CDE achieves stable improvements of approximately $+3$ points over standard GRPO/PPO on mathematical reasoning benchmarks such as AIME, while simultaneously fixing a training failure mode termed "calibration collapse."

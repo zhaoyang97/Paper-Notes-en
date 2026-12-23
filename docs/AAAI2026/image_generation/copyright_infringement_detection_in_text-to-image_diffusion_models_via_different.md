@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c36bb6ef961a4a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/copyright_infringement_detection_in_text-to-image_diffusion_models_via_different/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/copyright_infringement_detection_in_text-to-image_diffusion_models_via_different/) for clean math rendering, diagrams, and cross-venue search.
+
 # Copyright Infringement Detection in Text-to-Image Diffusion Models via Differential Privacy
 
 **Conference**: AAAI2026 Oral  
 **arXiv**: [2509.23022](https://arxiv.org/abs/2509.23022)  
 **Code**: [Project Page](https://leo-xfm.github.io/pubs/dpm)  
 **Area**: Image Generation
-**Keywords**: copyright infringement detection, differential privacy, diffusion models, machine unlearning, text-to-image generation
+**Keywords**: copyright infringement detection, differential privacy, diffusion models, machine unlearning, text-to-image generation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/copyright_infringement_detection_in_text-to-image_diffusion_models_via_different/](https://en.papernotes.org/AAAI2026/image_generation/copyright_infringement_detection_in_text-to-image_diffusion_models_via_different/)  
 
 ## TL;DR
 

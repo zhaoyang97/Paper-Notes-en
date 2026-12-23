@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3d8456f9ce486ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/learning_dense_hand_contact_estimation_from_imbalanced_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/learning_dense_hand_contact_estimation_from_imbalanced_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Dense Hand Contact Estimation from Imbalanced Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11152](https://arxiv.org/abs/2505.11152)  
 **Code**: [Available](https://github.com/dqj5182/HACO_RELEASE)  
 **Area**: Other
-**Keywords**: hand contact estimation, data imbalance, class-balanced loss, large-scale training, ViT
+**Keywords**: hand contact estimation, data imbalance, class-balanced loss, large-scale training, ViT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/learning_dense_hand_contact_estimation_from_imbalanced_data/](https://en.papernotes.org/NeurIPS2025/human_understanding/learning_dense_hand_contact_estimation_from_imbalanced_data/)  
 
 ## TL;DR
 

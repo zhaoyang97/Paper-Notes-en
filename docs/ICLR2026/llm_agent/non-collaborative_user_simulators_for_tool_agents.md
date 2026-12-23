@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaf92d4c08c87dca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Collaborative User Simulators for Tool Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23124](https://arxiv.org/abs/2509.23124)  
 **Code**: [https://github.com/holi-lab/NCUser](https://github.com/holi-lab/NCUser)  
 **Area**: LLM Agent  
-**Keywords**: Non-collaborative user simulation, tool agent robustness, dialogue system stress testing, user behavior modeling, multi-turn dialogue evaluation
+**Keywords**: Non-collaborative user simulation, tool agent robustness, dialogue system stress testing, user behavior modeling, multi-turn dialogue evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/](https://en.papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/)  
 
 ## TL;DR
 Based on marketing research, this paper defines four types of non-collaborative user behaviors (unavailable service, tangential chat, impatience, and incomplete utterances) and constructs a simulation framework that maintains goal-alignment. Evaluations on MultiWOZ and $\tau$-bench systematically expose behavior-specific failure mechanisms in SOTA tool agents—tangential chat leads to an average SR drop of 29.1%, with different models exhibiting distinct collapse paths (the GPT series falls into repetitive helper API calls, while the Qwen series tends to hallucinate API results).

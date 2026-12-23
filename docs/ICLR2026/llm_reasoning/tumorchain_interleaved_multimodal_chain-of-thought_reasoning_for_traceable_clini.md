@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e9835e4bdcc8a65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/tumorchain_interleaved_multimodal_chain-of-thought_reasoning_for_traceable_clini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/tumorchain_interleaved_multimodal_chain-of-thought_reasoning_for_traceable_clini/) for clean math rendering, diagrams, and cross-venue search.
+
 # TumorChain: Interleaved Multimodal Chain-of-Thought Reasoning for Traceable Clinical Tumor Analysis
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.05867](https://arxiv.org/abs/2603.05867)  
 **Code**: [GitHub](https://github.com/ZJU4HealthCare/TumorChain)  
 **Area**: LLM Reasoning  
-**Keywords**: Tumor Analysis, Multimodal CoT Reasoning, Interleaved Reasoning, 3D CT, TNM Staging
+**Keywords**: Tumor Analysis, Multimodal CoT Reasoning, Interleaved Reasoning, 3D CT, TNM Staging  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/tumorchain_interleaved_multimodal_chain-of-thought_reasoning_for_traceable_clini/](https://en.papernotes.org/ICLR2026/llm_reasoning/tumorchain_interleaved_multimodal_chain-of-thought_reasoning_for_traceable_clini/)  
 
 ## TL;DR
 

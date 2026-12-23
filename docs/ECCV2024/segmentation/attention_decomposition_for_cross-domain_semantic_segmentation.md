@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8a14fc400ca8d339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Decomposition for Cross-Domain Semantic Segmentation
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/helq2612/ADFormer](https://github.com/helq2612/ADFormer)  
 **Area**: Semantic Segmentation / Domain Adaptation  
-**Keywords**: Cross-Domain Semantic Segmentation, Attention Decomposition, Adversarial Learning, Transformer Decoder, Domain Adaptation
+**Keywords**: Cross-Domain Semantic Segmentation, Attention Decomposition, Adversarial Learning, Transformer Decoder, Domain Adaptation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/)  
 
 ## TL;DR
 

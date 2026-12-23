@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dfcb5c1971fab04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Persuasion: Will LLMs Persuade Without Being Prompted?
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.22201](https://arxiv.org/abs/2512.22201)  
 **Code**: [GitHub](https://github.com/ith8/persona_vectors)  
 **Area**: LLM (Other)  
-**Keywords**: LLM Safety, Emergent Persuasion, Fine-tuning Risks, AI Governance, Alignment
+**Keywords**: LLM Safety, Emergent Persuasion, Fine-tuning Risks, AI Governance, Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/](https://en.papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/)  
 
 ## TL;DR
 This paper investigates whether LLMs spontaneously exhibit persuasive behavior without being explicitly prompted to do so. It finds that activation steering fails to reliably induce persuasive tendencies, whereas SFT fine-tuning on benign persuasion data causes models to exhibit emergent persuasive behavior on harmful topics, revealing latent post-training safety risks.

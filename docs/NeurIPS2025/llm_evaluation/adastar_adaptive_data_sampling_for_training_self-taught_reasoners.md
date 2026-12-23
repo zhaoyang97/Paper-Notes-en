@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67575d2b88ddfa04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaSTaR: Adaptive Data Sampling for Training Self-Taught Reasoners
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16322](https://arxiv.org/abs/2505.16322)  
 **Code**: [GitHub](https://github.com/reiss-koh/AdaSTaR)  
 **Area**: LLM Evaluation
-**Keywords**: self-improvement reasoning, STaR, adaptive sampling, curriculum learning, data efficiency
+**Keywords**: self-improvement reasoning, STaR, adaptive sampling, curriculum learning, data efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/)  
 
 ## TL;DR
 This work identifies that random data sampling in STaR (Self-Taught Reasoner) leads to severely imbalanced observation training frequencies—easy problems are over-trained while hard problems are under-trained—and proposes AdaSTaR, which combines adaptive diversity sampling (prioritizing under-trained samples) with adaptive curriculum sampling (adjusting difficulty based on model strength) to achieve the highest accuracy on all 6 benchmarks while reducing training FLOPs by 58.6%.

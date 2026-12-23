@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e1c4eac64e72465
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2S-Arena: Evaluating Paralinguistic Instruction Following in Speech-to-Speech Models
 
 **Conference**: ACL2026  
 **arXiv**: [2503.05085](https://arxiv.org/abs/2503.05085)  
 **Code**: https://github.com/FreedomIntelligence/S2S-Arena  
 **Area**: Speech Interaction / Speech-to-Speech Models / Evaluation Benchmark  
-**Keywords**: Speech-to-Speech, Paralinguistic Information, Arena Evaluation, Elo, Instruction Following
+**Keywords**: Speech-to-Speech, Paralinguistic Information, Arena Evaluation, Elo, Instruction Following  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/](https://en.papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/)  
 
 ## TL;DR
 S2S-Arena proposes a benchmark to evaluate S2S models directly in the speech modality. Using a four-level paralinguistic interaction protocol, 1,243 speech samples, and 1,001 pairwise comparisons, it reveals significant performance gaps in current systems regarding complex tone, emotion, speaking style, and expressive control.

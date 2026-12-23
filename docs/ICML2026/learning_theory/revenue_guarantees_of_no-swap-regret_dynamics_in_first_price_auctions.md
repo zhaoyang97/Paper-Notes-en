@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 7619522c14c03680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revenue Guarantees of No-Swap-Regret Dynamics in First Price Auctions
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06085](https://arxiv.org/abs/2606.06085)  
 **Code**: None (Theoretical paper)  
 **Area**: Learning Theory / Online Learning / Algorithmic Game Theory  
-**Keywords**: First Price Auctions, No-Swap-Regret, Correlated Equilibrium, Convergence Rate, Dual Fitting
+**Keywords**: First Price Auctions, No-Swap-Regret, Correlated Equilibrium, Convergence Rate, Dual Fitting  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/](https://en.papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/)  
 
 ## TL;DR
 This paper proves that in discrete first-price auctions, the revenue of any $\epsilon$-approximate correlated equilibrium is at least $v_2-\Theta(1/k)-\Theta(\epsilon k^2)$ (where $v_2$ is the second-highest valuation). This provides the first **polynomial convergence rate** for the revenue of no-swap-regret bidders in first-price auctions—by using an optimal $O(\sqrt{kT})$ swap-regret algorithm, only $O(k^5/\epsilon^2)$ rounds are required for the time-average revenue to approach the second-highest valuation, significantly improving upon the previous quasi-polynomial bound of $k^{O(\log k)}$.

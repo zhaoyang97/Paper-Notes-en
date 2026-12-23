@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0b14bd573da3088
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/end-to-end_dialog_neural_coreference_resolution_balancing_efficiency_and_accurac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/end-to-end_dialog_neural_coreference_resolution_balancing_efficiency_and_accurac/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Dialog Neural Coreference Resolution: Balancing Efficiency and Accuracy in Large-Scale Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.05824](https://arxiv.org/abs/2504.05824)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Coreference Resolution, End-to-End Systems, Attention Mechanism, Contextual Embeddings, Large-Scale Systems
+**Keywords**: Coreference Resolution, End-to-End Systems, Attention Mechanism, Contextual Embeddings, Large-Scale Systems  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/end-to-end_dialog_neural_coreference_resolution_balancing_efficiency_and_accurac/](https://en.papernotes.org/ACL2025/llm_nlp/end-to-end_dialog_neural_coreference_resolution_balancing_efficiency_and_accurac/)  
 
 ## TL;DR
 

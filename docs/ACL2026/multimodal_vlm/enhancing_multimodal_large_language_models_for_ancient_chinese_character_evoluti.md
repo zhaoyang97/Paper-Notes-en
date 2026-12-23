@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed76ad8553a6b2f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Multimodal Large Language Models for Ancient Chinese Character Evolution Analysis via Glyph-Driven Fine-Tuning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11299](https://arxiv.org/abs/2604.11299)  
 **Code**: [https://github.com/songruiecho/GEVO](https://github.com/songruiecho/GEVO)  
 **Area**: Multimodal VLM / Digital Humanities  
-**Keywords**: Ancient Chinese Character Evolution, MLLMs, Glyph Contrastive Fine-Tuning, Oracle Bone Script, Curriculum Learning
+**Keywords**: Ancient Chinese Character Evolution, MLLMs, Glyph Contrastive Fine-Tuning, Oracle Bone Script, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/](https://en.papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/)  
 
 ## TL;DR
 This paper constructs a benchmark for ancient Chinese character evolution analysis containing 11 tasks and over 130,000 instances. After evaluating 19 MLLMs, it is observed that existing models have limited capabilities in glyph-level recognition and evolutionary reasoning. Consequently, the authors propose GEVO, a glyph-driven contrastive fine-tuning framework, achieving full-task improvements on a 2B model.

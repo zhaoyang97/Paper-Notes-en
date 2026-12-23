@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: feef6e5b10db2d72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stabilizing Policy Gradients for Sample-Efficient Reinforcement Learning in LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: feef6e5b10db2d72
 **Code**: [https://github.com/luckeciano/stable-pg-llm](https://github.com/luckeciano/stable-pg-llm)  
 **Area**: LLM Reasoning  
 **Keywords**: Policy Gradient, Curvature-Aware, Sample Efficiency, GRPO, Second-order Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/](https://en.papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/)  
 
 ## TL;DR
 This paper proposes CAPO (Curvature-Aware Policy Optimization), which stabilizes training under aggressive hyperparameters (5× learning rate, 1/12 batch size) by modeling second-order geometry in the final LM head layer to predict and filter token updates that lead to policy collapse. It achieves a 30× improvement in sample efficiency on MATH compared to standard GRPO.

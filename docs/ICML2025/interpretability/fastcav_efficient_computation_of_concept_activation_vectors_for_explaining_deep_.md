@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9fc82b47d2d525fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/fastcav_efficient_computation_of_concept_activation_vectors_for_explaining_deep_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/fastcav_efficient_computation_of_concept_activation_vectors_for_explaining_deep_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastCAV: Efficient Computation of Concept Activation Vectors for Explaining Deep Neural Networks
 
 **Conference**: ICML2025  
@@ -23,6 +26,7 @@ content_hash: 9fc82b47d2d525fc
 **Code**: [fastcav.github.io](https://fastcav.github.io/)  
 **Area**: Video Understanding  
 **Keywords**: Concept Activation Vectors, Explainability, CAV, TCAV, Model Explainability, Acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/fastcav_efficient_computation_of_concept_activation_vectors_for_explaining_deep_/](https://en.papernotes.org/ICML2025/interpretability/fastcav_efficient_computation_of_concept_activation_vectors_for_explaining_deep_/)  
 
 ## TL;DR
 

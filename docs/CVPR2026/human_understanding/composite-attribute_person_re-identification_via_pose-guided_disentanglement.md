@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddfe93209bc0d1ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/composite-attribute_person_re-identification_via_pose-guided_disentanglement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/composite-attribute_person_re-identification_via_pose-guided_disentanglement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composite-Attribute Person Re-Identification via Pose-Guided Disentanglement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Patwari_Composite-Attribute_Person_Re-Identification_via_Pose-Guided_Disentanglement_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Person Re-Identification  
-**Keywords**: Person Re-ID, Composite Attribute Retrieval, Pose-Guided Disentanglement, Part-Aware Representation, Multi-Modal Retrieval
+**Keywords**: Person Re-ID, Composite Attribute Retrieval, Pose-Guided Disentanglement, Part-Aware Representation, Multi-Modal Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/composite-attribute_person_re-identification_via_pose-guided_disentanglement/](https://en.papernotes.org/CVPR2026/human_understanding/composite-attribute_person_re-identification_via_pose-guided_disentanglement/)  
 
 ## TL;DR
 Aiming at the natural but ambiguous query of "reference image + short keyword attributes," this paper proposes the CA-ReID task. It utilizes pose-guided "Part-Aware Representation (PAR)" to bind textual attributes to corresponding body regions and employs "Dense Disentanglement Loss (DDL)" to separate identity and attribute dimensions. This approach improves Recall@1 for Hard queries by up to +17% on the self-built composite attribute benchmark.

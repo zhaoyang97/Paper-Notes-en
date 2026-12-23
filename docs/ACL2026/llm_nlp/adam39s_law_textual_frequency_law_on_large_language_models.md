@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0a6dac3d5bb1ac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adam's Law: Textual Frequency Law on Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.02176](https://arxiv.org/abs/2604.02176)  
 **Code**: [https://github.com/HongyuanLuke/frequencylaw](https://github.com/HongyuanLuke/frequencylaw)  
 **Area**: LLM/NLP  
-**Keywords**: Text frequency, paraphrase selection, curriculum learning, prompt optimization, fine-tuning strategy
+**Keywords**: Text frequency, paraphrase selection, curriculum learning, prompt optimization, fine-tuning strategy  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/](https://en.papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/)  
 
 ## TL;DR
 This paper proposes the "Textual Frequency Law" (TFL), revealing that for identical semantics, utilizing higher-frequency textual expressions to prompt or fine-tune LLMs yields superior performance. It further introduces frequency distillation and curriculum training strategies to leverage this law.

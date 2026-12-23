@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffbdfb5768a26466
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/learning_invariant_causal_mechanism_from_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/learning_invariant_causal_mechanism_from_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Invariant Causal Mechanism from Vision-Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2405.15289](https://arxiv.org/abs/2405.15289)  
 **Code**: [GitHub](https://github.com/ZeenSong/CLIP-ICM)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, OOD generalization, causal inference, invariant representation, linear projection
+**Keywords**: CLIP, OOD generalization, causal inference, invariant representation, linear projection  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/learning_invariant_causal_mechanism_from_vision-language_models/](https://en.papernotes.org/ICML2025/multimodal_vlm/learning_invariant_causal_mechanism_from_vision-language_models/)  
 
 ## TL;DR
 It is proved through causal analysis that CLIP embeddings are linear transformations of true invariant/variant factors. The CLIP-ICM framework is proposed to estimate a linear projection matrix using intervention data, restricting predictions to the invariant subspace for consistent predictions across environments.

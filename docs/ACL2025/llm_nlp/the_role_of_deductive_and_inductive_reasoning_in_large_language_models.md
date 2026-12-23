@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a18209a8f2ef40d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/the_role_of_deductive_and_inductive_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/the_role_of_deductive_and_inductive_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Role of Deductive and Inductive Reasoning in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.02892](https://arxiv.org/abs/2410.02892)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Deductive reasoning, inductive reasoning, prompt engineering, complexity evaluation, cognitive science
+**Keywords**: Deductive reasoning, inductive reasoning, prompt engineering, complexity evaluation, cognitive science  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/the_role_of_deductive_and_inductive_reasoning_in_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/the_role_of_deductive_and_inductive_reasoning_in_large_language_models/)  
 
 ## TL;DR
 

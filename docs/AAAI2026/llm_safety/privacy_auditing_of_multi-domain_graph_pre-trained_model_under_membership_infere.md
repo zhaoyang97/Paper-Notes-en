@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: f42e4d5fba77e1c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy Auditing of Multi-Domain Graph Pre-Trained Model under Membership Inference Attack
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: f42e4d5fba77e1c5
 - **Code**: [RingBDStack/MGP-MIA](https://github.com/RingBDStack/MGP-MIA)
 - **Area**: AI Security
 - **Keywords**: Membership Inference Attack, Multi-Domain Graph Pre-training, Privacy Auditing, Machine Unlearning, Graph Neural Networks
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/](https://en.papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/)
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 3e8baec6484922a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning under Quantization for High-Dimensional Linear Regression
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 3e8baec6484922a6
 **Code**: To be confirmed  
 **Area**: Learning Theory / Quantized Training  
 **Keywords**: Low-bit quantization, high-dimensional linear regression, SGD, excess risk bound, additive quantization, multiplicative quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/](https://en.papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/)  
 
 ## TL;DR
 This paper provides the first systematic theoretical framework characterizing "how quantization affects learning performance." Under high-dimensional linear regression and finite-step SGD, the authors derive precise excess risk upper bounds for five quantization targets: data, labels, parameters, activations, and gradients. They demonstrate that additive quantization (corresponding to INT) contaminates the data spectrum, whereas multiplicative quantization (corresponding to FP) preserves spectral structure, thus performing better in high-dimensional settings.

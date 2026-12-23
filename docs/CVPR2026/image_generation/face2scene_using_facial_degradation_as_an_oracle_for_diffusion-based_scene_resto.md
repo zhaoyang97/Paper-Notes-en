@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7e0e8d43f411d082
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/face2scene_using_facial_degradation_as_an_oracle_for_diffusion-based_scene_resto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/face2scene_using_facial_degradation_as_an_oracle_for_diffusion-based_scene_resto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Face2Scene: Using Facial Degradation as an Oracle for Diffusion-Based Scene Restoration
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.16570](https://arxiv.org/abs/2603.16570)  
 **Code**: [Project Page](https://amirhossein-kz.github.io/face2scene/)  
 **Area**: Image Generation  
-**Keywords**: Image Restoration, Diffusion Models, Facial Reference, Degradation Estimation, Full Scene Restoration, Single-step Inference
+**Keywords**: Image Restoration, Diffusion Models, Facial Reference, Degradation Estimation, Full Scene Restoration, Single-step Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/face2scene_using_facial_degradation_as_an_oracle_for_diffusion-based_scene_resto/](https://en.papernotes.org/CVPR2026/image_generation/face2scene_using_facial_degradation_as_an_oracle_for_diffusion-based_scene_resto/)  
 
 ## TL;DR
 

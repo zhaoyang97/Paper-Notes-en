@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c72e59d0a0a6c8e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07988](https://arxiv.org/abs/2603.07988)  
 **Code**: [Project Page](https://splionar.github.io/TeamHOI)  
 **Area**: Others  
-**Keywords**: Multi-agent cooperation, Physics-based humanoid control, Human-object interaction, Transformer policy network, Adversarial motion priors
+**Keywords**: Multi-agent cooperation, Physics-based humanoid control, Human-object interaction, Transformer policy network, Adversarial motion priors  
+**Web**: [https://en.papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/](https://en.papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/)  
 
 ## TL;DR
 

@@ -12,6 +12,9 @@ tags:
 content_hash: 8b5420b57e1cf251
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/) for clean math rendering, diagrams, and cross-venue search.
+
 # QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 8b5420b57e1cf251
 **Code**: [https://github.com/nguyenngocbaocmt02/QUILL](https://github.com/nguyenngocbaocmt02/QUILL)  
 **Area**: LLM Efficiency  
 **Keywords**: KV cache, long context, cache eviction, ridge leverage score, random features  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/](https://en.papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/)  
 
 ## TL;DR
 

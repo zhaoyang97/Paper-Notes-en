@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ca427b58ce0c831
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # MegaSaM: Accurate, Fast and Robust Structure and Motion from Casual Dynamic Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04463](https://arxiv.org/abs/2412.04463)  
 **Code**: [https://mega-sam.github.io](https://mega-sam.github.io) (Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Dynamic videos, visual SLAM, camera tracking, depth estimation, uncertainty-aware
+**Keywords**: Dynamic videos, visual SLAM, camera tracking, depth estimation, uncertainty-aware  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/](https://en.papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/)  
 
 ## TL;DR
 MegaSaM achieves accurate, fast, and robust estimation of camera parameters and depth maps from casually captured dynamic videos by integrating monocular depth priors, motion probability maps, and uncertainty-aware global BA into a deep visual SLAM framework, significantly outperforming existing methods on both synthetic and real-world datasets.

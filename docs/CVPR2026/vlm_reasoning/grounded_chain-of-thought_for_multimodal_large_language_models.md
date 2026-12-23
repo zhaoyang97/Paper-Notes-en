@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2af32fa07c973619
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounded Chain-of-Thought for Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Grounded_Chain-of-Thought_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/DoubtedSteam/MM-GCoT  
 **Area**: Multimodal VLM / Visual Hallucination / Evaluation Benchmark  
-**Keywords**: Multimodal Large Models, Visual Hallucination, Grounded Reasoning, Chain-of-Thought, Evaluation Benchmark
+**Keywords**: Multimodal Large Models, Visual Hallucination, Grounded Reasoning, Chain-of-Thought, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/](https://en.papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/)  
 
 ## TL;DR
 This paper proposes the "Grounded Chain-of-Thought (GCoT)" task and the MM-GCoT benchmark. It requires Multimodal Large Language Models (MLLMs) to provide step-by-step reasoning with coordinate-based grounding before answering. By introducing the "Answer-Grounding Consistency" metric to quantify visual hallucinations, the study reveals that 12 state-of-the-art MLLMs commonly "answer correctly but look at the wrong place," and hallucinations are independent of model scale.

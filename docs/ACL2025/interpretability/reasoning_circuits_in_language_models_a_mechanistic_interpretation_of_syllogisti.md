@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7be52f0d3e80d940
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Circuits in Language Models: A Mechanistic Interpretation of Syllogistic Inference
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 7be52f0d3e80d940
 **Code**: [https://github.com/neuro-symbolic-ai/Mechanistic-Interpretation-Syllogism](https://github.com/neuro-symbolic-ai/Mechanistic-Interpretation-Syllogism)  
 **Area**: LLM Interpretability / Logical Reasoning  
 **Keywords**: Mechanistic Interpretability, Syllogistic Reasoning, Attention Circuits, Activation Patching, Middle-Term Suppression  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/](https://en.papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/)  
 
 ## TL;DR
 The complete circuit for syllogistic reasoning in language models is discovered using mechanistic interpretability techniques (Activation Patching + Logit Lens + Circuit Ablation). The circuit operates via a three-stage mechanism: long induction bias $\rightarrow$ middle-term suppression (h11.10) $\rightarrow$ transitive term movement. This circuit is both sufficient and necessary on symbolic inputs, generalizes to natural language inputs, and exhibits compatible patterns across four architectures: GPT-2, Pythia, LLaMA, and Qwen.

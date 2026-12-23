@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b82af88773f7cfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # CMT: A Cascade MAR with Topology Predictor for Multimodal Conditional CAD Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.20830](https://arxiv.org/abs/2504.20830)  
 **Code**: N/A (dataset mmABC is publicly available)  
 **Area**: 3D Generation & Editing  
-**Keywords**: CAD generation, B-Rep, cascade autoregression, topology prediction, multimodal conditional generation
+**Keywords**: CAD generation, B-Rep, cascade autoregression, topology prediction, multimodal conditional generation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/](https://en.papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/)  
 
 ## TL;DR
 

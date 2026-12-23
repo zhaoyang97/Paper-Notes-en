@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f295fe364d7b0066
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/) for clean math rendering, diagrams, and cross-venue search.
+
 # Handling the Non-smooth Challenge in Tensor SVD: A Multi-objective Tensor Recovery Framework
 
 **Conference**: ECCV2024  
 **arXiv**: [2311.13958](https://arxiv.org/abs/2311.13958)  
 **Code**: [jzheng20/MOTC](https://github.com/jzheng20/MOTC)  
 **Area**: Optimization  
-**Keywords**: tensor completion, tensor SVD, multi-objective optimization, learnable tensor nuclear norm, non-smooth tensor recovery
+**Keywords**: tensor completion, tensor SVD, multi-objective optimization, learnable tensor nuclear norm, non-smooth tensor recovery  
+**Web**: [https://en.papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/](https://en.papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/)  
 
 ## TL;DR
 

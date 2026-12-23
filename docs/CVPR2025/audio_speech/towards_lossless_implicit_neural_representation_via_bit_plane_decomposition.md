@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 496c36c806f42821
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/towards_lossless_implicit_neural_representation_via_bit_plane_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/towards_lossless_implicit_neural_representation_via_bit_plane_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Lossless Implicit Neural Representation via Bit Plane Decomposition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.21001](https://arxiv.org/abs/2502.21001)  
 **Code**: [https://github.com/WooKyoungHan/LosslessINR](https://github.com/WooKyoungHan/LosslessINR)  
 **Area**: Audio & Speech / Neural Representation  
-**Keywords**: Implicit Neural Representation, Lossless Representation, Bit-plane Decomposition, Bit Bias, High-precision Signals
+**Keywords**: Implicit Neural Representation, Lossless Representation, Bit-plane Decomposition, Bit Bias, High-precision Signals  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/towards_lossless_implicit_neural_representation_via_bit_plane_decomposition/](https://en.papernotes.org/CVPR2025/audio_speech/towards_lossless_implicit_neural_representation_via_bit_plane_decomposition/)  
 
 ## TL;DR
 

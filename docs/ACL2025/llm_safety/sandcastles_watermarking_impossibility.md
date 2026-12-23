@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 699f7992d60777cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sandcastles in the Storm: Revisiting Watermarking Impossibility
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 699f7992d60777cb
 **Code**: None  
 **Institution**: University of California, Los Angeles (UCLA)
 **Area**: Safety  
-**Keywords**: watermarking, impossibility result, random walk attack, mixing time, quality oracle, robustness, WITS
+**Keywords**: watermarking, impossibility result, random walk attack, mixing time, quality oracle, robustness, WITS  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/](https://en.papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/)  
 
 ## TL;DR
 

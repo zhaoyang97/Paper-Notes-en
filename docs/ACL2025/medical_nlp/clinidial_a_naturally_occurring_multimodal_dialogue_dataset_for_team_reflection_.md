@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bb5e2bdec54c715c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/clinidial_a_naturally_occurring_multimodal_dialogue_dataset_for_team_reflection_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/clinidial_a_naturally_occurring_multimodal_dialogue_dataset_for_team_reflection_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CliniDial: A Naturally Occurring Multimodal Dialogue Dataset for Team Reflection in Action During Clinical Operation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: bb5e2bdec54c715c
 **Code**: [https://github.com/MichiganNLP/CliniDial](https://github.com/MichiganNLP/CliniDial)  
 **Area**: Medical NLP  
 **Keywords**: Clinical dialogue dataset, multimodal dialogue, team collaboration analysis, action coding, medical NLP  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/clinidial_a_naturally_occurring_multimodal_dialogue_dataset_for_team_reflection_/](https://en.papernotes.org/ACL2025/medical_nlp/clinidial_a_naturally_occurring_multimodal_dialogue_dataset_for_team_reflection_/)  
 
 ## TL;DR
 

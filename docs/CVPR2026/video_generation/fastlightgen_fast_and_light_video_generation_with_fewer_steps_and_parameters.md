@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 082859e8e4faeb8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/fastlightgen_fast_and_light_video_generation_with_fewer_steps_and_parameters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/fastlightgen_fast_and_light_video_generation_with_fewer_steps_and_parameters/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastLightGen: Fast and Light Video Generation with Fewer Steps and Parameters
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01685](https://arxiv.org/abs/2603.01685)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Video generation acceleration, Step distillation, Model pruning, Distribution matching, DiT compression
+**Keywords**: Video generation acceleration, Step distillation, Model pruning, Distribution matching, DiT compression  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/fastlightgen_fast_and_light_video_generation_with_fewer_steps_and_parameters/](https://en.papernotes.org/CVPR2026/video_generation/fastlightgen_fast_and_light_video_generation_with_fewer_steps_and_parameters/)  
 
 ## TL;DR
 

@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 84b8c528adf817fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cross-modal_alignment_for_llm-enhanced_spoken_language_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cross-modal_alignment_for_llm-enhanced_spoken_language_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Modal Alignment for LLM-Enhanced Spoken Language Understanding
 
 **Conference**: ACL 2025  
 **Area**: LLM/NLP  
-**Keywords**: Cross-modal alignment, large language models, spoken language understanding, speech-to-text alignment, SLU
+**Keywords**: Cross-modal alignment, large language models, spoken language understanding, speech-to-text alignment, SLU  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cross-modal_alignment_for_llm-enhanced_spoken_language_understanding/](https://en.papernotes.org/ACL2025/llm_nlp/cross-modal_alignment_for_llm-enhanced_spoken_language_understanding/)  
 
 ## TL;DR
 

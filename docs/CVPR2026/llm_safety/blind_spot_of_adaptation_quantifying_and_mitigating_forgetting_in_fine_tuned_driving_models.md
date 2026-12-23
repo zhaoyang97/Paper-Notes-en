@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edc283ede6a0756c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/blind_spot_of_adaptation_quantifying_and_mitigating_forgetting_in_fine_tuned_driving_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/blind_spot_of_adaptation_quantifying_and_mitigating_forgetting_in_fine_tuned_driving_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Blind Spot of Adaptation: Quantifying and Mitigating Forgetting in Fine-tuned Driving Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04857](https://arxiv.org/abs/2604.04857)  
 **Code**: [FidelityDrivingBench](https://github.com/FidelityDrivingBench)  
 **Area**: LLM Security  
-**Keywords**: catastrophic forgetting, VLM, autonomous driving, benchmark, expert adapter
+**Keywords**: catastrophic forgetting, VLM, autonomous driving, benchmark, expert adapter  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/blind_spot_of_adaptation_quantifying_and_mitigating_forgetting_in_fine_tuned_driving_models/](https://en.papernotes.org/CVPR2026/llm_safety/blind_spot_of_adaptation_quantifying_and_mitigating_forgetting_in_fine_tuned_driving_models/)  
 
 ## TL;DR
 

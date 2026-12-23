@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95eba7a55277f50a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/one2any_one-reference_6d_pose_estimation_for_any_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/one2any_one-reference_6d_pose_estimation_for_any_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # One2Any: One-Reference 6D Pose Estimation for Any Object
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.04109](https://arxiv.org/abs/2505.04109)  
 **Code**: [https://github.com/lmy1001/One2Any](https://github.com/lmy1001/One2Any)  
 **Area**: Human Understanding / 6D Pose Estimation  
-**Keywords**: Single-Reference, 6D Pose, Conditional Generation, Reference Object Coordinates, VQVAE
+**Keywords**: Single-Reference, 6D Pose, Conditional Generation, Reference Object Coordinates, VQVAE  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/one2any_one-reference_6d_pose_estimation_for_any_object/](https://en.papernotes.org/CVPR2025/human_understanding/one2any_one-reference_6d_pose_estimation_for_any_object/)  
 
 ## TL;DR
 

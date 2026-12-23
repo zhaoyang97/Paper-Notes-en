@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c87979d423325e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curvature-Guided Task Synergy for Skeleton based Temporal Action Segmentation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vgh30npuN3](https://openreview.net/forum?id=Vgh30npuN3)  
 **Code**: TBD  
 **Area**: Human Understanding / Skeleton Action Segmentation / Temporal Action Segmentation  
-**Keywords**: Skeleton Action Segmentation, Curvature Geometric Prior, Task Synergy, Mixture-of-Experts, Boundary Localization
+**Keywords**: Skeleton Action Segmentation, Curvature Geometric Prior, Task Synergy, Mixture-of-Experts, Boundary Localization  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/](https://en.papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/)  
 
 ## TL;DR
 CurvSeg addresses the inherent conflict between "temporal invariance for classification" and "temporal sensitivity for boundary localization" in skeleton-based temporal action segmentation. It proposes using the **geometric curvature of classification feature trajectories** as a boundary prior—where curvature is high within action segments and low at transitions. This establishes a bidirectional closed-loop synergy between classification and localization, complemented by a dual-expert MoE to distill task-specific features, serving as a plug-and-play module that enhances the segmentation accuracy of baselines like DeST/LaSA across four datasets.

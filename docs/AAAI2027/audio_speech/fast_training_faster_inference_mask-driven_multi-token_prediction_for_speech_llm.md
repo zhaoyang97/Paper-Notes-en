@@ -14,12 +14,16 @@ date: 2026-12-10
 content_hash: 17fd9e0804b74d50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/fast_training_faster_inference_mask-driven_multi-token_prediction_for_speech_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/fast_training_faster_inference_mask-driven_multi-token_prediction_for_speech_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.06192](https://arxiv.org/abs/2612.06192)  
 **Area**: Audio & Speech  
 **Keywords**: multi-token prediction, speech synthesis, in-place masking, KV cache  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/fast_training_faster_inference_mask-driven_multi-token_prediction_for_speech_llm/](https://en.papernotes.org/AAAI2027/audio_speech/fast_training_faster_inference_mask-driven_multi-token_prediction_for_speech_llm/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 466d2a7c3aa1fd3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lifelong Domain Adaptive 3D Human Pose Estimation
 
 **Conference**: AAAI2026
 **arXiv**: [2512.23860](https://arxiv.org/abs/2512.23860)  
 **Code**: [davidpengucf/lifelongpose](https://github.com/davidpengucf/lifelongpose)  
 **Area**: Video Understanding
-**Keywords**: 3D human pose estimation, lifelong domain adaptation, catastrophic forgetting, GAN, diffusion model
+**Keywords**: 3D human pose estimation, lifelong domain adaptation, catastrophic forgetting, GAN, diffusion model  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/](https://en.papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/)  
 
 ## TL;DR
 This paper introduces a new task of lifelong domain adaptive 3D HPE, and proposes a GAN framework incorporating pose-aware, temporal-aware, and domain-aware encodings. A diffusion sampler is employed to generate domain-aware priors to mitigate catastrophic forgetting, achieving significant improvements over existing methods across multiple cross-scene/cross-dataset adaptation tasks.

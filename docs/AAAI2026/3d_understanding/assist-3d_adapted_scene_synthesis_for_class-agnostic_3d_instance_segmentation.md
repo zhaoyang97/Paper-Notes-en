@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95debbb83969fe7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/assist-3d_adapted_scene_synthesis_for_class-agnostic_3d_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/assist-3d_adapted_scene_synthesis_for_class-agnostic_3d_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASSIST-3D: Adapted Scene Synthesis for Class-Agnostic 3D Instance Segmentation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.09364](https://arxiv.org/abs/2512.09364)  
 **Code**: Not open-sourced  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: class-agnostic 3D instance segmentation, 3D scene synthesis, synthetic data, point cloud, LLM-guided layout
+**Keywords**: class-agnostic 3D instance segmentation, 3D scene synthesis, synthetic data, point cloud, LLM-guided layout  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/assist-3d_adapted_scene_synthesis_for_class-agnostic_3d_instance_segmentation/](https://en.papernotes.org/AAAI2026/3d_understanding/assist-3d_adapted_scene_synthesis_for_class-agnostic_3d_instance_segmentation/)  
 
 ## TL;DR
 

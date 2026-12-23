@@ -14,13 +14,17 @@ content_hash: 8922568c7f13965e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.00831](https://arxiv.org/abs/2606.00831)  
 **OpenReview**: [https://openreview.net/forum?id=9ZuIeQQvE1](https://openreview.net/forum?id=9ZuIeQQvE1)  
 **Area**: Interpretability  
-**Keywords**: Subliminal Learning, Mechanism Reuse, Mechanistic Interpretability, Activation Patching, Dynamic Weight Grafting
+**Keywords**: Subliminal Learning, Mechanism Reuse, Mechanistic Interpretability, Activation Patching, Dynamic Weight Grafting  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/](https://en.papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/)  
 
 ## TL;DR
 Using activation patching, low-dimensional attention-write subspace projection, and dynamic weight grafting, this paper localizes subliminal learning in open-weight LLMs to a shared-context early-FFN → shared attention scratchpad → SwiGLU gate pathway, and demonstrates in an unconstrained single-layer transformer that cross-task mechanism reuse alone is sufficient for subliminal transfer.

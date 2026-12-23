@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b65c9523900b9075
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-based_electromagnetic_inverse_design_of_scattering_structured_media/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-based_electromagnetic_inverse_design_of_scattering_structured_media/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-Based Electromagnetic Inverse Design of Scattering Structured Media
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05357](https://arxiv.org/abs/2511.05357)  
 **Code**: Available ([https://github.com/mikzuker/inverse_design_metasurface_generation](https://github.com/mikzuker/inverse_design_metasurface_generation))  
 **Area**: Image Generation / Diffusion Models / Electromagnetic Inverse Design
-**Keywords**: Conditional Diffusion Model, Metasurface Inverse Design, Electromagnetic Scattering, FiLM Conditioning, Meta-structure Generation
+**Keywords**: Conditional Diffusion Model, Metasurface Inverse Design, Electromagnetic Scattering, FiLM Conditioning, Meta-structure Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-based_electromagnetic_inverse_design_of_scattering_structured_media/](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-based_electromagnetic_inverse_design_of_scattering_structured_media/)  
 
 ## TL;DR
 

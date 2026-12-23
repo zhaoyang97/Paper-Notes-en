@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fe79e78522ce328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Prompt Fits All: Universal Graph Adaptation for Pretrained Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.22416](https://arxiv.org/abs/2509.22416)  
 **Code**: [GitHub](https://github.com/hedongxiao-tju/UniPrompt)  
 **Area**: LLM Pretraining
-**Keywords**: graph prompt learning, pretrained GNN, few-shot, graph topology, kNN graph
+**Keywords**: graph prompt learning, pretrained GNN, few-shot, graph topology, kNN graph  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/)  
 
 ## TL;DR
 This paper theoretically proves that representation-level graph prompts are essentially equivalent to linear probes, and on this basis proposes UniPrompt—an input-level method based on a learnable kNN topological prompt graph. By fusing the prompt graph with the original graph via a bootstrapping strategy, UniPrompt consistently outperforms existing graph prompt learning methods on both in-domain and cross-domain few-shot node classification.

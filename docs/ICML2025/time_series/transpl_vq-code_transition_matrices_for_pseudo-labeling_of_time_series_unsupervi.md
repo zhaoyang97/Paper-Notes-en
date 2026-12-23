@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8e600d0d7b0aeff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/) for clean math rendering, diagrams, and cross-venue search.
+
 # TransPL: VQ-Code Transition Matrices for Pseudo-Labeling of Time Series Unsupervised Domain Adaptation
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.09955](https://arxiv.org/abs/2505.09955)  
 **Code**: [Available](https://github.com/eai-lab/TransPL)  
 **Area**: Time Series  
-**Keywords**: Unsupervised Domain Adaptation, Pseudo-Labeling, Vector Quantization, Transition Matrices, Optimal Transport
+**Keywords**: Unsupervised Domain Adaptation, Pseudo-Labeling, Vector Quantization, Transition Matrices, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/](https://en.papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/)  
 
 ## TL;DR
 

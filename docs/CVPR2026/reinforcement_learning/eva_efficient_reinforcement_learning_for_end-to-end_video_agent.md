@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: ade8c9ad3ec04e85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVA: Efficient Reinforcement Learning for End-to-End Video Agent
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: ade8c9ad3ec04e85
 **Code**: Yes (SenseTime Research, link provided in the paper)  
 **Area**: Reinforcement Learning / Video Understanding / Multimodal VLM  
 **Keywords**: Video agent, reinforcement learning, GRPO, KTO, planning-before-perception  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/](https://en.papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/)  
 
 ## TL;DR
 EVA models long video understanding as a "planning-before-perception" Markov Decision Process (MDP), enabling the MLLM agent to decide "which segment to watch, how many frames to sample, and at what resolution" based solely on the text question. Through a three-stage training pipeline (SFT Cold Start $\rightarrow$ KTO Offline Correction $\rightarrow$ Data-Enhanced GRPO), the model evolves from a format imitator to an active video explorer. It achieves a 6–12% accuracy improvement over general MLLMs and a 1–3% gain over existing adaptive agents using approximately 1/10 of the visual tokens across six video benchmarks.

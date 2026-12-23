@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e90c3384c8add565
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/sphereuformer_a_u-shaped_transformer_for_spherical_360_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/sphereuformer_a_u-shaped_transformer_for_spherical_360_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # SphereUFormer: A U-Shaped Transformer for Spherical 360 Perception
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06968](https://arxiv.org/abs/2412.06968)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: 360-degree Perception, Spherical Representation, Transformer, Depth Estimation, Semantic Segmentation
+**Keywords**: 360-degree Perception, Spherical Representation, Transformer, Depth Estimation, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/sphereuformer_a_u-shaped_transformer_for_spherical_360_perception/](https://en.papernotes.org/CVPR2025/depth_stereo/sphereuformer_a_u-shaped_transformer_for_spherical_360_perception/)  
 
 ## TL;DR
 

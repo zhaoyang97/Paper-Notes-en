@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 140da9555f6f35cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowCast: Trajectory Forecasting for Scalable Zero-Cost Speculative Flow Matching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01329](https://arxiv.org/abs/2602.01329)  
 **Code**: None  
 **Area**: Diffusion Models / Inference Acceleration  
-**Keywords**: Flow Matching, Speculative Decoding, Zero-cost Acceleration, Inference Optimization, Trajectory Forecasting
+**Keywords**: Flow Matching, Speculative Decoding, Zero-cost Acceleration, Inference Optimization, Trajectory Forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/](https://en.papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/)  
 
 ## TL;DR
 The FlowCast framework is proposed to introduce speculative decoding into Flow Matching models. By leveraging the local smoothness of the velocity field, current velocity predictions are used as zero-cost drafts to extrapolate future states. Selective skipping of redundant steps via MSE verification achieves >2.5× acceleration without quality loss.

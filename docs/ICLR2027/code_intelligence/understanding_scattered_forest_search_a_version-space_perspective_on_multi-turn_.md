@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 5206ba4a99d244d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Scattered Forest Search: A Version-Space Perspective on Multi-Turn Program Correction
 
 **Conference**: ICLR 2027  
 **arXiv**: [2604.23989](https://arxiv.org/abs/2604.23989)  
 **OpenReview**: [https://openreview.net/forum?id=4VMmxO5eLl](https://openreview.net/forum?id=4VMmxO5eLl)  
 **Area**: Code Intelligence  
-**Keywords**: Multi-Turn Program Correction, Version Space, Test-Time Scaling, Monte Carlo Tree Search, Repair Instruction Refinement
+**Keywords**: Multi-Turn Program Correction, Version Space, Test-Time Scaling, Monte Carlo Tree Search, Repair Instruction Refinement  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/](https://en.papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/)  
 
 ## TL;DR
 Using version-space theory, this paper proves that Scattered Forest Search (SFS) behaves much closer to width-wise iterative repair-instruction refinement (IRRI) than to depth-wise sequential self-correction (Line), showing that the simpler, MCTS-free IRRI matches SFS in Pass@k scaling while consuming fewer LLM calls and tokens.

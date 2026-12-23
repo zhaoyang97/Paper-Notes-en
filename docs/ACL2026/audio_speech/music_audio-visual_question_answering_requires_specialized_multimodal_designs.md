@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdca57cff4801fdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/music_audio-visual_question_answering_requires_specialized_multimodal_designs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/music_audio-visual_question_answering_requires_specialized_multimodal_designs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Music Audio-Visual Question Answering Requires Specialized Multimodal Designs
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.20638](https://arxiv.org/abs/2505.20638)  
 **Code**: [https://github.com/WenhaoYou1/Survey4MusicAVQA](https://github.com/WenhaoYou1/Survey4MusicAVQA)  
 **Area**: Multimodal / Music Understanding  
-**Keywords**: Music Audio-Visual Question Answering, Spatio-temporal Reasoning, Multimodal Design, Domain Specialization, Survey
+**Keywords**: Music Audio-Visual Question Answering, Spatio-temporal Reasoning, Multimodal Design, Domain Specialization, Survey  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/music_audio-visual_question_answering_requires_specialized_multimodal_designs/](https://en.papernotes.org/ACL2026/audio_speech/music_audio-visual_question_answering_requires_specialized_multimodal_designs/)  
 
 ## TL;DR
 

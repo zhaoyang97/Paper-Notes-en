@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4e389b02cf5338a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/wegen_a_unified_model_for_interactive_multimodal_generation_as_we_chat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/wegen_a_unified_model_for_interactive_multimodal_generation_as_we_chat/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeGen: A Unified Model for Interactive Multimodal Generation as We Chat
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01115](https://arxiv.org/abs/2503.01115)  
 **Code**: [GitHub](https://github.com/hzphzp/WeGen)  
 **Area**: Image Generation  
-**Keywords**: Unified Multimodal Model, Interactive Generation, Instance Consistency, Generative Diversity, Design Assistant
+**Keywords**: Unified Multimodal Model, Interactive Generation, Instance Consistency, Generative Diversity, Design Assistant  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/wegen_a_unified_model_for_interactive_multimodal_generation_as_we_chat/](https://en.papernotes.org/CVPR2025/image_generation/wegen_a_unified_model_for_interactive_multimodal_generation_as_we_chat/)  
 
 ## TL;DR
 

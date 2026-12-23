@@ -13,6 +13,9 @@ tags:
   - "weather forecasting acceleration"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # diffusion fine-tuning with rewarded moment matching distillation
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **Code**: [https://github.com/google-deepmind/graphcast](https://github.com/google-deepmind/graphcast)  
 **Area**: Model Compression  
 **Keywords**: diffusion distillation, reward fine-tuning, moment matching distillation, on-policy alignment, weather forecasting acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/](https://en.papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/)  
 
 ## TL;DR
 The paper introduces Rewarded Moment Matching Distillation (RMMD), a two-stage post-training framework that repurposes intermediate moment-matching distillation loss as an on-policy integral regularizer with single-step gradient backpropagation, achieving a 7.5× inference speedup on the GenCast weather model while outperforming the teacher across 93% of physical variables.

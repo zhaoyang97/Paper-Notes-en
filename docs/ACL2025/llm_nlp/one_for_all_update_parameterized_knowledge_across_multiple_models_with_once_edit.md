@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69c3f62ef0b54223
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/one_for_all_update_parameterized_knowledge_across_multiple_models_with_once_edit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/one_for_all_update_parameterized_knowledge_across_multiple_models_with_once_edit/) for clean math rendering, diagrams, and cross-venue search.
+
 # One for All: Update Parameterized Knowledge Across Multiple Models with Once Edit
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00817](https://arxiv.org/abs/2506.00817)  
 **Code**: Yes (to be released soon)  
 **Area**: Others  
-**Keywords**: Knowledge Editing, Model Ensemble, Multi-Model Update, Parameterized Knowledge, LLM
+**Keywords**: Knowledge Editing, Model Ensemble, Multi-Model Update, Parameterized Knowledge, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/one_for_all_update_parameterized_knowledge_across_multiple_models_with_once_edit/](https://en.papernotes.org/ACL2025/llm_nlp/one_for_all_update_parameterized_knowledge_across_multiple_models_with_once_edit/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cb9671a805603b87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/structbreak_structural_cognitive_overload-induced_safety_failures_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/structbreak_structural_cognitive_overload-induced_safety_failures_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # StructBreak: Structural Cognitive Overload-Induced Safety Failures in MLLMs
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.25534](https://arxiv.org/abs/2605.25534)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM Safety, Jailbreak Attack, Cognitive Overload, Visual Knowledge Graph, Attention Dissipation, Alignment Failure
+**Keywords**: MLLM Safety, Jailbreak Attack, Cognitive Overload, Visual Knowledge Graph, Attention Dissipation, Alignment Failure  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/structbreak_structural_cognitive_overload-induced_safety_failures_in_mllms/](https://en.papernotes.org/ACL2026/multimodal_vlm/structbreak_structural_cognitive_overload-induced_safety_failures_in_mllms/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9e7fdf376fbfbde3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/align_when_they_want_complement_when_they_need_human-centere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/align_when_they_want_complement_when_they_need_human-centere/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align When They Want, Complement When They Need! Human-Centered Ensembles for Adaptive Human-AI Collaboration
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.20104v1](https://arxiv.org/abs/2602.20104v1)  
 **Code**: [GitHub](https://github.com/shasanamin/aaai26-adaptive-ai)  
 **Area**: Other
-**Keywords**: human-AI collaboration, complementarity-alignment trade-off, adaptive ensemble, trust modeling, behavior-aware AI
+**Keywords**: human-AI collaboration, complementarity-alignment trade-off, adaptive ensemble, trust modeling, behavior-aware AI  
+**Web**: [https://en.papernotes.org/AAAI2026/others/align_when_they_want_complement_when_they_need_human-centere/](https://en.papernotes.org/AAAI2026/others/align_when_they_want_complement_when_they_need_human-centere/)  
 
 ## TL;DR
 

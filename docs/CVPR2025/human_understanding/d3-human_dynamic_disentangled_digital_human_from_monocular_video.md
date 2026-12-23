@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f873970887fc5ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/d3-human_dynamic_disentangled_digital_human_from_monocular_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/d3-human_dynamic_disentangled_digital_human_from_monocular_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # D3-Human: Dynamic Disentangled Digital Human from Monocular Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.01589](https://arxiv.org/abs/2501.01589)  
 **Code**: [https://ustc3dv.github.io/D3Human/](https://ustc3dv.github.io/D3Human/)  
 **Area**: Human Understanding / 3D Reconstruction  
-**Keywords**: Digital Human Reconstruction, Garment Disentangled, Monocular Video, Implicit-Explicit Hybrid Representation, hmSDF
+**Keywords**: Digital Human Reconstruction, Garment Disentangled, Monocular Video, Implicit-Explicit Hybrid Representation, hmSDF  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/d3-human_dynamic_disentangled_digital_human_from_monocular_video/](https://en.papernotes.org/CVPR2025/human_understanding/d3-human_dynamic_disentangled_digital_human_from_monocular_video/)  
 
 ## TL;DR
 

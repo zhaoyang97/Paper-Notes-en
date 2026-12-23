@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45ad9f2bf87d7769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS: A Malignity-Aware Backdoor Defense in Federated Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20383](https://arxiv.org/abs/2509.20383)  
 **Code**: [GitHub](https://github.com/yunming181920/MARS)  
 **Area**: Safety  
-**Keywords**: backdoor attack defense, federated learning, Wasserstein distance, backdoor energy, clustering-based detection
+**Keywords**: backdoor attack defense, federated learning, Wasserstein distance, backdoor energy, clustering-based detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/](https://en.papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64378f23882d69b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/) for clean math rendering, diagrams, and cross-venue search.
+
 # BaRISTA: Brain-Scale Informed Spatiotemporal Representation of Human Intracranial EEG
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.12135](https://arxiv.org/abs/2512.12135)  
 **Code**: [https://github.com/ShanechiLab/BaRISTA](https://github.com/ShanechiLab/BaRISTA)  
 **Area**: Neuroscience / Foundation Models
-**Keywords**: Intracranial EEG, Spatiotemporal Transformer, Spatial Encoding Scale, Masked Reconstruction, Pretraining
+**Keywords**: Intracranial EEG, Spatiotemporal Transformer, Spatial Encoding Scale, Masked Reconstruction, Pretraining  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/](https://en.papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/)  
 
 ## TL;DR
 BaRISTA systematically investigates spatial encoding scales (electrode/parcel/lobe) for iEEG Transformers, finding that atlas parcel-level encoding combined with spatial masked reconstruction achieves 86.2% AUC on language task decoding (vs. PopT 79.5%). The choice of encoding scale has greater impact than masking strategy, and the model generalizes well across subjects.

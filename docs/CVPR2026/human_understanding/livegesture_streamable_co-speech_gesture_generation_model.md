@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b5b6d8589d1f3d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveGesture: Streamable Co-Speech Gesture Generation Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Saleem_LiveGesture_Streamable_Co-Speech_Gesture_Generation_Model_CVPR_2026_paper.html)  
 **Code**: TBD (Project page: m-usamasaleem.github.io)  
 **Area**: Human Understanding / Co-speech Gesture Generation / Streaming Autoregression  
-**Keywords**: Streaming generation, Zero look-ahead, Co-speech gestures, Autoregression, Region experts
+**Keywords**: Streaming generation, Zero look-ahead, Co-speech gestures, Autoregression, Region experts  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/](https://en.papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/)  
 
 ## TL;DR
 This paper proposes LiveGesture—the first **fully streamable, zero look-ahead** speech-driven full-body gesture generation framework. It employs a streaming vector quantized motion tokenizer (SVQ, featuring asymmetric bidirectional encoding + causal decoding) to discretize each body region into causal motion tokens. A Hierarchical Autoregressive Transformer (region experts xAR + causal spatio-temporal fusion xAR-Fuse) then generates SMPL-X full-body gestures frame-by-frame while receiving audio, achieving or exceeding offline SOTA performance on BEAT2 under strict streaming constraints.

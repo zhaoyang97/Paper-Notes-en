@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: d09f7ad9b6898302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning-Driven Multimodal LLM for Domain Generalization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.23777](https://arxiv.org/abs/2602.23777)  
 **Unit**: Xidian University / Microsoft Research Asia  
-**Area**: Domain Generalization / Multimodal Reasoning
+**Area**: Domain Generalization / Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/](https://en.papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/)  
 
 ## TL;DR
 

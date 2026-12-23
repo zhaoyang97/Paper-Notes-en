@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2430f86722629356
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/gazexplain_learning_to_predict_natural_language_explanations_of_visual_scanpaths/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/gazexplain_learning_to_predict_natural_language_explanations_of_visual_scanpaths/) for clean math rendering, diagrams, and cross-venue search.
+
 # GazeXplain: Learning to Predict Natural Language Explanations of Visual Scanpaths
 
 **Conference**: ECCV 2024  
 **arXiv**: https://arxiv.org/abs/2408.02788  
 **Code**: None  
 **Area**: Visual Attention / Explainable AI  
-**Keywords**: Visual scanpaths, natural language explanations, gaze prediction, semantic alignment, cross-dataset co-training
+**Keywords**: Visual scanpaths, natural language explanations, gaze prediction, semantic alignment, cross-dataset co-training  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/gazexplain_learning_to_predict_natural_language_explanations_of_visual_scanpaths/](https://en.papernotes.org/ECCV2024/human_understanding/gazexplain_learning_to_predict_natural_language_explanations_of_visual_scanpaths/)  
 
 ## TL;DR
 

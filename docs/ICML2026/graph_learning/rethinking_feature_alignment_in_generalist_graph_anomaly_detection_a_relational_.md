@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d6a5e72b526dfb09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/rethinking_feature_alignment_in_generalist_graph_anomaly_detection_a_relational_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/rethinking_feature_alignment_in_generalist_graph_anomaly_detection_a_relational_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Feature Alignment in Generalist Graph Anomaly Detection: A Relational Fingerprint-based Approach
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d6a5e72b526dfb09
 **Code**: https://github.com/Yujingcn/REFI-GAD-code (Available)  
 **Area**: Graph Learning / Graph Anomaly Detection  
 **Keywords**: Generalist Graph Anomaly Detection, Relational Fingerprint, Cross-domain Alignment, SNR Recalibration, Few-shot  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/rethinking_feature_alignment_in_generalist_graph_anomaly_detection_a_relational_/](https://en.papernotes.org/ICML2026/graph_learning/rethinking_feature_alignment_in_generalist_graph_anomaly_detection_a_relational_/)  
 
 ## TL;DR
 Addressing the negative transfer problem in generalist graph anomaly detection where "PCA alignment only unifies dimensions but not semantics," this paper proposes a 5-dimensional "Relational Fingerprint" (neighborhood position/direction/global direction consistency + degree + clustering coefficient) to explicitly extract anomaly-indicative clues as cross-domain universal features. Combined with a domain-shared Transformer encoder and an SNR-guided domain-adaptive recalibration module, it achieves SOTA with "universal positive transfer" across 14 datasets.

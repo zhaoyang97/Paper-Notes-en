@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06f8eda1c2e1e6a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/unlocking_transfer_learning_for_open-world_few-shot_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/unlocking_transfer_learning_for_open-world_few-shot_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Transfer Learning for Open-World Few-Shot Recognition
 
 **Conference**: NeurIPS 2025 (Workshop)
 **arXiv**: [2411.09986](https://arxiv.org/abs/2411.09986)  
 **Code**: N/A  
 **Area**: Safety  
-**Keywords**: Few-shot open-set recognition, transfer learning, meta-learning, open world, pseudo open-set samples
+**Keywords**: Few-shot open-set recognition, transfer learning, meta-learning, open world, pseudo open-set samples  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/unlocking_transfer_learning_for_open-world_few-shot_recognition/](https://en.papernotes.org/NeurIPS2025/llm_safety/unlocking_transfer_learning_for_open-world_few-shot_recognition/)  
 
 ## TL;DR
 

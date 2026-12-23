@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 0132e339ba7e65e4
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Single-Loop, Constant-Batch First-Order Penalty Method for Stochastic Bilevel Optimization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.07290](https://arxiv.org/abs/2610.07290)  
 **OpenReview**: [https://openreview.net/forum?id=Z8CJon2kYe](https://openreview.net/forum?id=Z8CJon2kYe)  
 **Area**: Optimization & Theory  
-**Keywords**: Stochastic Bilevel Optimization, First-Order Penalty Method, Single-Loop Algorithm, Constant Batch Size, Convergence Analysis
+**Keywords**: Stochastic Bilevel Optimization, First-Order Penalty Method, Single-Loop Algorithm, Constant Batch Size, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/](https://en.papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/)  
 
 ## TL;DR
 This paper introduces SICO, a single-loop, constant-batch fully first-order penalty method for nonconvex-strongly convex stochastic bilevel optimization that pairs per-iteration projected lower-level coupling with an exponential moving average upper-level gradient estimator, achieving $O(\kappa^{11}\epsilon^{-6})$ sample complexity under bounded variance and $O(\kappa^9\epsilon^{-4})$ under lower-level mean-square smoothness.

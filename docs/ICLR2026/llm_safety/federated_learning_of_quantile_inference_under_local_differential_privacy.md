@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5ce33a4d042da8f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Learning of Quantile Inference under Local Differential Privacy
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5ce33a4d042da8f2
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Local Differential Privacy, Quantile Inference, Federated Learning, Local SGD, Self-normalization, Functional Central Limit Theorem  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/](https://en.papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/)  
 
 ## TL;DR
 This paper proposes a Local SGD algorithm for federated quantile **inference** (not just point estimation) under Local Differential Privacy (LDP). By utilizing a privacy mechanism that transforms the LDP problem into an equivalent non-private one, the authors establish the first weak convergence theory for Local SGD under non-smooth quantile loss and employ self-normalization to construct valid confidence intervals without estimating asymptotic variance.

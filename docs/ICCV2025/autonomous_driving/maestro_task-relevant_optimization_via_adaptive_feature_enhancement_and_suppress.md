@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9d66000c8989345
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/maestro_task-relevant_optimization_via_adaptive_feature_enhancement_and_suppress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/maestro_task-relevant_optimization_via_adaptive_feature_enhancement_and_suppress/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAESTRO: Task-Relevant Optimization via Adaptive Feature Enhancement and Suppression for Multi-task 3D Perception
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.17462](https://arxiv.org/abs/2509.17462)  
 **Code**: To be released  
 **Area**: Autonomous Driving
-**Keywords**: Multi-task Learning, 3D Perception, BEV Segmentation, 3D Object Detection, Occupancy Prediction
+**Keywords**: Multi-task Learning, 3D Perception, BEV Segmentation, 3D Object Detection, Occupancy Prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/maestro_task-relevant_optimization_via_adaptive_feature_enhancement_and_suppress/](https://en.papernotes.org/ICCV2025/autonomous_driving/maestro_task-relevant_optimization_via_adaptive_feature_enhancement_and_suppress/)  
 
 ## TL;DR
 

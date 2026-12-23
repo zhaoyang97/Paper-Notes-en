@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04ee2cec0f600a53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/multibanana_a_challenging_benchmark_for_multi_reference_text_to_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/multibanana_a_challenging_benchmark_for_multi_reference_text_to_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiBanana: A Challenging Benchmark for Multi-Reference Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22989](https://arxiv.org/abs/2511.22989)  
 **Code**: [GitHub](https://github.com/matsuolab/multibanana)  
 **Area**: Image Generation  
-**Keywords**: Multi-reference image generation, benchmarking, cross-domain mixing, rare concepts, multilingual
+**Keywords**: Multi-reference image generation, benchmarking, cross-domain mixing, rare concepts, multilingual  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/multibanana_a_challenging_benchmark_for_multi_reference_text_to_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/multibanana_a_challenging_benchmark_for_multi_reference_text_to_image_generation/)  
 
 ## TL;DR
 

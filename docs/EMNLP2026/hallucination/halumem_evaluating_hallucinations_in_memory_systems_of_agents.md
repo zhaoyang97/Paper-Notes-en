@@ -14,12 +14,16 @@ date: 2026-11-08
 content_hash: 0da13c37bb4cb846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # HaluMem: Evaluating Hallucinations in Memory Systems of Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.220/)  
 **Area**: Hallucination Detection  
 **Keywords**: Agent Memory, Memory Hallucination, Operation-Level Benchmark, Long Context, Dynamic Updating  
+**Web**: [https://en.papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/](https://en.papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/)  
 
 ## TL;DR
 HaluMem establishes the first operation-level hallucination evaluation benchmark for LLM agent memory systems, decoupling traditional black-box QA into memory extraction, updating, and question answering stages across dialogues reaching one million tokens, revealing how upstream extraction omissions cascade into downstream updating and QA failures.

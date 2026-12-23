@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9caddece33b1ba8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theory of Scaling Laws for In-Context Regression: Depth, Width, Context and Time
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qA42mWsnbl](https://openreview.net/forum?id=qA42mWsnbl)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / In-Context Learning / Scaling Law  
-**Keywords**: In-context learning, linear attention, neural scaling laws, depth and width, solvable models
+**Keywords**: In-context learning, linear attention, neural scaling laws, depth and width, solvable models  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/](https://en.papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/)  
 
 ## TL;DR
 This paper provides a **solvable theoretical model** for deep linear self-attention in in-context linear regression (ICL). By analyzing the joint limit where data dimension, context length, and residual stream width scale proportionally, the authors precisely determine the asymptotic behavior of risk. They reveal that "when depth is useful" depends entirely on the covariance structure of pre-training tasks, deriving a Chinchilla-style scaling law encompassing width, depth, time, and context length with a compute-optimal shape of $L \propto N^\nu$.

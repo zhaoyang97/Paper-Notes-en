@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 765f8855fd017cc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edit2Perceive: Image Editing Diffusion Models Are Strong Dense Perceivers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Edit2Perceive_Image_Editing_Diffusion_Models_Are_Strong_Dense_Perceivers_CVPR_2026_paper.html)  
 **Code**: https://github.com/showlab/Edit2Perceive  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Surface Normal Estimation, Interactive Matting, Image-to-Image Diffusion, Flow Matching Single-step Inference
+**Keywords**: Monocular Depth Estimation, Surface Normal Estimation, Interactive Matting, Image-to-Image Diffusion, Flow Matching Single-step Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/](https://en.papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/)  
 
 ## TL;DR
 The authors discover that "Image-scale Editing (I2I) diffusion models" are inherently deterministic image-to-image mappings, making them better suited for dense perception than the commonly used "Text-to-Image (T2I)" models. They perform full-parameter fine-tuning on the FLUX.1 Kontext editor to create a unified depth/normal/matting perceiver. By incorporating a pixel-space consistency loss and a theoretically optimal square-root depth mapping, the model achieves SOTA results across three tasks with single-step inference using only ~74,000 training images.

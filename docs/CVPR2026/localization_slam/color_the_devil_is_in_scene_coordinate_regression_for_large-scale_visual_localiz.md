@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bbe762ed504d3541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLoR: The Devil is in Scene Coordinate Regression for Large-Scale Visual Localization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bbe762ed504d3541
 **Code**: None (repository not yet public)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Visual localization, scene coordinate regression, multi-view/single-view partitioning, pseudo-depth bootstrapping, retrieval feature consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/](https://en.papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/)  
 
 ## TL;DR
 CoLoR diagnoses the primary "culprits" behind the failure of large-scale Scene Coordinate Regression (SCR) as unsupervised single-view points and inconsistency between global and local features. By adopting an "explicit multi-view/single-view partitioning + two-stage strong supervision (multi-view reprojection + pseudo-depth bootstrapping)" strategy, it provides supervision for **every point** in the scene. Additionally, it utilizes MoCo-style contrastive learning to retrain local features into pixel-level retrieval features. CoLoR pushes SCR to SOTA performance on large-scale datasets like Aachen and Department Store, significantly narrowing the accuracy gap with Feature Matching (FM) methods while maintaining a map size of only a few dozen MBs.

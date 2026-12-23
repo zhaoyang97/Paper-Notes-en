@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1485100d82cfec5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/bayesian_social_deduction_with_graph-informed_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/bayesian_social_deduction_with_graph-informed_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Social Deduction with Graph-Informed Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.17788](https://arxiv.org/abs/2506.17788)  
 **Code**: [Project Page](https://camp-lab-purdue.github.io/bayesian-social-deduction)  
 **Area**: LLM Agent / Social Reasoning  
-**Keywords**: Social Reasoning, Probabilistic Graphical Models, Theory of Mind, Game Agents, Human-Computer Interaction
+**Keywords**: Social Reasoning, Probabilistic Graphical Models, Theory of Mind, Game Agents, Human-Computer Interaction  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/bayesian_social_deduction_with_graph-informed_language_models/](https://en.papernotes.org/ACL2026/social_computing/bayesian_social_deduction_with_graph-informed_language_models/)  
 
 ## TL;DR
 

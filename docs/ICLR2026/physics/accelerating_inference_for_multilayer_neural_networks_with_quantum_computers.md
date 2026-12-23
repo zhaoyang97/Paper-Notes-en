@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a43681b3b01c93e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Inference for Multilayer Neural Networks with Quantum Computers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QcRto0GjxC](https://openreview.net/forum?id=QcRto0GjxC)  
 **Code**: To be confirmed  
 **Area**: Quantum Machine Learning / Quantum Algorithms  
-**Keywords**: Quantum computing, Neural network inference, Block encoding, Residual networks, Complexity proof
+**Keywords**: Quantum computing, Neural network inference, Block encoding, Residual networks, Complexity proof  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/](https://en.papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/)  
 
 ## TL;DR
 This paper presents the **first fully-coherent** quantum implementation of multilayer neural networks—transferring ResNet-style multi-filter 2D convolutions, non-linear activations, skip connections, and layer normalization entirely onto quantum circuits without intermediate measurements. Under three quantum data access assumptions, it proves end-to-end inference complexities ranging from quadratic and quartic speedups to $O(\mathrm{polylog}(N/\epsilon)^k)$ relative to input dimension $N$.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5f1761528b2bc85f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/lidas_lighting-driven_dynamic_active_sensing_for_nighttime_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/lidas_lighting-driven_dynamic_active_sensing_for_nighttime_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiDAS: Lighting-driven Dynamic Active Sensing for Nighttime Perception
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5f1761528b2bc85f
 **Code**: Project Page https://simondemoreau.github.io/LiDAS/  
 **Area**: Autonomous Driving / Nighttime Perception  
 **Keywords**: Active Lighting, Nighttime Perception, Closed-loop Control, Differentiable Relighting, HD Headlights  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/lidas_lighting-driven_dynamic_active_sensing_for_nighttime_perception/](https://en.papernotes.org/CVPR2026/autonomous_driving/lidas_lighting-driven_dynamic_active_sensing_for_nighttime_perception/)  
 
 ## TL;DR
 LiDAS treats High-Definition (HD) headlights as "visual actuators," utilizing a learned lighting policy network to dynamically determine where to project light in a closed loop. This enables day-trained detection/segmentation models to achieve zero-shot nighttime availability—improving performance by +10.4% mAP50 / +6.8% mIoU in synthetic scenes and +18.7% mAP50 / +5.0% mIoU in real-world closed-loop tests—while saving up to 40% power without retraining downstream models.

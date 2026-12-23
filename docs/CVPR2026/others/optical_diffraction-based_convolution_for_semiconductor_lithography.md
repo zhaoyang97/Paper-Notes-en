@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 81f2bb038f39c9d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optical Diffraction-based Convolution for Semiconductor Lithography
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Son_Optical_Diffraction-based_Convolution_for_Semiconductor_Lithography_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Optical Computing / Computational Lithography / Physics-Informed Networks  
-**Keywords**: Semiconductor Lithography, Mask Optimization, Optical Diffraction, Complex Convolution, Phase Modulation
+**Keywords**: Semiconductor Lithography, Mask Optimization, Optical Diffraction, Complex Convolution, Phase Modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/](https://en.papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/)  
 
 ## TL;DR
 OptiCo derives the Rayleigh-Sommerfeld diffraction integral into a "complex convolution," constructing **Optical Phase (OP) kernels** that encode light wave phase variations. These kernels are directly embedded into a CNN, allowing the network to explicitly adhere to diffraction physics during lithography mask optimization. This approach reduces the Edge Placement Error (EPE) from double-digit levels seen in peer models to near zero on the OOD subset of LithoBench.

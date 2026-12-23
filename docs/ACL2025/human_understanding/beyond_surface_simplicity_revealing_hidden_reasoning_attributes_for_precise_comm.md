@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 930f7685e623fc20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Commonsense Reasoning Diagnosis, Hidden Reasoning Attributes, Reasoning Difficulty Analysis, Precise Diagnosis, Fine-grained Evaluation
+**Keywords**: Commonsense Reasoning Diagnosis, Hidden Reasoning Attributes, Reasoning Difficulty Analysis, Precise Diagnosis, Fine-grained Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/](https://en.papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/)  
 
 ## TL;DR
 This paper reveals that commonsense reasoning benchmarks contain issues that appear simple on the surface but actually imply complex hidden reasoning attributes, and proposes a fine-grained diagnostic framework based on hidden reasoning attributes, enabling a more precise analysis and evaluation of models' commonsense reasoning capabilities.

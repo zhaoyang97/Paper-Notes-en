@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ebb81064dbf06640
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11481](https://arxiv.org/abs/2403.11481)  
 **Code**: [https://github.com/YueFan1014/VideoAgent](https://github.com/YueFan1014/VideoAgent)  
 **Area**: LLM Agent / Video Understanding  
-**Keywords**: Video understanding Agent, structured memory, multimodal tool-use, long video understanding, LLM Agent
+**Keywords**: Video understanding Agent, structured memory, multimodal tool-use, long video understanding, LLM Agent  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/](https://en.papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/)  
 
 ## TL;DR
 

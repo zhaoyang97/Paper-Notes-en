@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ad60ef6601d10ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/v-stylist_video_stylization_via_collaboration_and_reflection_of_mllm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/v-stylist_video_stylization_via_collaboration_and_reflection_of_mllm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # V-Stylist: Video Stylization via Collaboration and Reflection of MLLM Agents
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12077](https://arxiv.org/abs/2503.12077)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Video Stylization, Multi-Agent Collaboration, MLLM Self-Reflection, Style Tree Search, AnimateDiff+ControlNet
+**Keywords**: Video Stylization, Multi-Agent Collaboration, MLLM Self-Reflection, Style Tree Search, AnimateDiff+ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/v-stylist_video_stylization_via_collaboration_and_reflection_of_mllm_agents/](https://en.papernotes.org/CVPR2025/multimodal_vlm/v-stylist_video_stylization_via_collaboration_and_reflection_of_mllm_agents/)  
 
 ## TL;DR
 This work introduces V-Stylist, a video stylization system based on multi-agent collaboration and reflection of MLLMs. By coordinating three agent roles—Video Parser (video shot segmentation), Style Parser (style tree search), and Style Artist (multi-round self-reflective rendering)—V-Stylist achieves state-of-the-art performance on complex transition videos and open-domain style descriptions, outperforming FRESCO by 6.05% on overall metrics.

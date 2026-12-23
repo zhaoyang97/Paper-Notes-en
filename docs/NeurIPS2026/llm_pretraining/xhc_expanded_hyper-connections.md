@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d8c9a0b1e2f3456
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/xhc_expanded_hyper-connections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/xhc_expanded_hyper-connections/) for clean math rendering, diagrams, and cross-venue search.
+
 # xHC: Expanded Hyper-Connections
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7d8c9a0b1e2f3456
 **Paper**: [https://arxiv.org/abs/2607.14530](https://arxiv.org/abs/2607.14530)  
 **Code**: [https://github.com/aHapBean/xHC](https://github.com/aHapBean/xHC)  
 **Area**: LLM Pretraining  
-**Keywords**: Hyper-Connections, Residual Stream Expansion, Sparse Residual Update, Temporal Feature Augmentation, LLM Architecture
+**Keywords**: Hyper-Connections, Residual Stream Expansion, Sparse Residual Update, Temporal Feature Augmentation, LLM Architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/xhc_expanded_hyper-connections/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/xhc_expanded_hyper-connections/)  
 
 ## TL;DR
 Addressing the diminishing returns and cubic compute explosion when scaling Hyper-Connections beyond 4 streams, xHC introduces causal convolution temporal feature augmentation for enriched write-back signals alongside a fixed-plus-routed sparse residual update with dense read, enabling effective scaling to $N=16$ residual streams and achieving substantial downstream gains on 18B/28B MoE models at modest FLOPs.

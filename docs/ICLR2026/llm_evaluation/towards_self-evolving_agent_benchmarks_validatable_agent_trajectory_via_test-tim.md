@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1e8cd3771cd0ee1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Self-Evolving Agent Benchmarks: Validatable Agent Trajectory via Test-Time Exploration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2H03gm4Rq6](https://openreview.net/forum?id=2H03gm4Rq6)  
 **Code**: https://github.com/titanwings/trace-benchmark-evolving  
 **Area**: Agent / Evaluation Benchmark  
-**Keywords**: Self-evolving benchmark, agent evaluation, execution trajectory validation, test-time exploration, task evolution
+**Keywords**: Self-evolving benchmark, agent evaluation, execution trajectory validation, test-time exploration, task evolution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/](https://en.papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/)  
 
 ## TL;DR
 The TRACE framework is proposed to allow agents to "freely explore and self-evolve" seed tasks from existing benchmarks into more difficult new tasks. Execution trajectories generated during evolution are treated as first-class citizens, recorded, and subjected to multi-level validation. This transforms static, manually annotated evaluation sets into dynamic evaluation systems capable of sustainable self-upgrading.

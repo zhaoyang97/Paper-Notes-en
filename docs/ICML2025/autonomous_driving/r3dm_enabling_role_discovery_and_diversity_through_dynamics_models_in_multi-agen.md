@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b7a893c878a6290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/r3dm_enabling_role_discovery_and_diversity_through_dynamics_models_in_multi-agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/r3dm_enabling_role_discovery_and_diversity_through_dynamics_models_in_multi-agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # R3DM: Enabling Role Discovery and Diversity Through Dynamics Models in Multi-agent Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.24265](https://arxiv.org/abs/2505.24265)  
 **Code**: [Yes](https://github.com/UTAustin-SwarmLab/R3DM)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-Agent Reinforcement Learning, Role Discovery, Dynamics Models, Contrastive Learning, Intrinsic Reward
+**Keywords**: Multi-Agent Reinforcement Learning, Role Discovery, Dynamics Models, Contrastive Learning, Intrinsic Reward  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/r3dm_enabling_role_discovery_and_diversity_through_dynamics_models_in_multi-agen/](https://en.papernotes.org/ICML2025/autonomous_driving/r3dm_enabling_role_discovery_and_diversity_through_dynamics_models_in_multi-agen/)  
 
 ## TL;DR
 

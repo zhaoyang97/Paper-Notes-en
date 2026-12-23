@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be111c99f7be3825
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/among_us_language_of_conspiracy_theorists_on_mainstream_reddit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/among_us_language_of_conspiracy_theorists_on_mainstream_reddit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Among Us: Language of Conspiracy Theorists on Mainstream Reddit
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.05086](https://arxiv.org/abs/2506.05086)  
 **Code**: None  
 **Area**: Social Computing / Computational Linguistics  
-**Keywords**: Conspiracy theories, Linguistic features, Reddit analysis, Psycholinguistics, Community adaptation
+**Keywords**: Conspiracy theories, Linguistic features, Reddit analysis, Psycholinguistics, Community adaptation  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/among_us_language_of_conspiracy_theorists_on_mainstream_reddit/](https://en.papernotes.org/ACL2026/social_computing/among_us_language_of_conspiracy_theorists_on_mainstream_reddit/)  
 
 ## TL;DR
 

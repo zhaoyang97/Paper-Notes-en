@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d93a40724d8f613f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/) for clean math rendering, diagrams, and cross-venue search.
+
 # ANGEL: Learning from Negative Samples in Biomedical Generative Entity Linking
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.16493](https://arxiv.org/abs/2408.16493)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: biomedical entity linking, generative model, negative sampling, preference optimization, DPO
+**Keywords**: biomedical entity linking, generative model, negative sampling, preference optimization, DPO  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/](https://en.papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/)  
 
 ## TL;DR
 

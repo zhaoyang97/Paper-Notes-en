@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 52e90cc625f6c3f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fresh in Memory: Training-order Recency is Linearly Encoded in Language Model Activations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 52e90cc625f6c3f2
 **Code**: TBD  
 **Area**: Interpretability / Internal Model Mechanisms  
 **Keywords**: Training order, Linear probe, Activation direction, Temporal encoding, Knowledge recency, Sequential fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/](https://en.papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/)  
 
 ## TL;DR
 By sequentially fine-tuning Llama-3.2-1B on six disjoint entity datasets, the authors discovered a **linear direction in the language model's activation space that sorts the centroids of data from different stages according to their training order**. This suggests that models implicitly "timestamp" learned information. This temporal signal can be extracted by linear probes (>90% accuracy in distinguishing early vs. late entities), explicitly reported by the model itself (~80% accuracy), and remains resilient even after 30 epochs of shuffled mixed-data training.

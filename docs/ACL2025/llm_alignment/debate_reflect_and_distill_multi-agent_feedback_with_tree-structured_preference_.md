@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff48ab511390e2b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debate, Reflect, and Distill: Multi-Agent Feedback with Tree-Structured Preference Optimization for Efficient Language Model Enhancement
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03541](https://arxiv.org/abs/2506.03541)  
 **Code**: [https://github.com/zhouxiaofengshelf/D-R](https://github.com/zhouxiaofengshelf/D-R)  
 **Area**: LLM Alignment  
-**Keywords**: Multi-Agent Debate, Knowledge Distillation, Preference Optimization, Self-Reflection, Tree-Structured DPO
+**Keywords**: Multi-Agent Debate, Knowledge Distillation, Preference Optimization, Self-Reflection, Tree-Structured DPO  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/](https://en.papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/)  
 
 ## TL;DR
 This paper proposes the D&R framework, which allows a small model (student) to engage in multi-round debates with multiple large models (teachers) to collect self-reflections and teacher feedback. The debate logs are organized into preference trees for distillation using Tree-structured DPO (T-DPO). This achieves an average improvement of 14.18 points on MMLU Pro and MATH, with better inference efficiency than baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bddd819fe13b99ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/robust_federated_finetuning_of_llms_via_alternating_optimization_of_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/robust_federated_finetuning_of_llms_via_alternating_optimization_of_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Federated Finetuning of LLMs via Alternating Optimization of LoRA
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01755](https://arxiv.org/abs/2502.01755)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: federated learning, LoRA, parameter-efficient fine-tuning, alternating optimization, LLM
+**Keywords**: federated learning, LoRA, parameter-efficient fine-tuning, alternating optimization, LLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/robust_federated_finetuning_of_llms_via_alternating_optimization_of_lora/](https://en.papernotes.org/NeurIPS2025/model_compression/robust_federated_finetuning_of_llms_via_alternating_optimization_of_lora/)  
 
 ## TL;DR
 

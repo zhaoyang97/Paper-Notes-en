@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bd80da899d03cac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.07791](https://arxiv.org/abs/2510.07791)  
 **Code**: [GitHub](https://github.com/X-Luffy/GTR-Bench)  
 **Area**: Spatio-Temporal Intelligence / Vision-Language Model Evaluation  
-**Keywords**: Geo-Temporal Reasoning, Vision-Language Models, Multi-Camera Networks, Benchmark, Spatio-Temporal Intelligence
+**Keywords**: Geo-Temporal Reasoning, Vision-Language Models, Multi-Camera Networks, Benchmark, Spatio-Temporal Intelligence  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/](https://en.papernotes.org/ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/)  
 
 ## TL;DR
 

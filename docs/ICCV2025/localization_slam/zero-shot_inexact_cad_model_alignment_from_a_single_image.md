@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1eeb9fccf982c7f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/zero-shot_inexact_cad_model_alignment_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/zero-shot_inexact_cad_model_alignment_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Inexact CAD Model Alignment from a Single Image
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03292](https://arxiv.org/abs/2507.03292)  
 **Code**: [https://zerocad9d.github.io/](https://zerocad9d.github.io/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: CAD alignment, zero-shot, 9-DoF pose estimation, foundation models, NOC
+**Keywords**: CAD alignment, zero-shot, 9-DoF pose estimation, foundation models, NOC  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/zero-shot_inexact_cad_model_alignment_from_a_single_image/](https://en.papernotes.org/ICCV2025/localization_slam/zero-shot_inexact_cad_model_alignment_from_a_single_image/)  
 
 ## TL;DR
 

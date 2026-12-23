@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5efad4cc5d59177
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protecting Bystander Privacy via Selective Hearing in Audio LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.06380](https://arxiv.org/abs/2512.06380)  
 **Code**: [GitHub](https://github.com/Elocinacademia/SelectiveHearing-Bench)  
 **Area**: AI Safety / Audio Privacy  
-**Keywords**: Bystander Privacy, Selective Hearing, Audio LLM, Multi-speaker, Privacy-preserving Fine-tuning
+**Keywords**: Bystander Privacy, Selective Hearing, Audio LLM, Multi-speaker, Privacy-preserving Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/](https://en.papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/)  
 
 ## TL;DR
 This paper proposes the first bystander privacy benchmark, SH-Bench, and a Bystander Privacy Fine-Tuning (BPFT) method to evaluate and enhance the capability of audio LLMs to focus solely on the primary speaker and refuse to leak bystander information in multi-speaker environments. After BPFT, the SE metric improves by 16% compared to Gemini 2.5 Pro.

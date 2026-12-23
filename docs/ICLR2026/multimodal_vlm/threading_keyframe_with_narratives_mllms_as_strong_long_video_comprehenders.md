@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 173c27c7b3844801
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Threading Keyframe with Narratives: MLLMs as Strong Long Video Comprehenders
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kyLS9EhPhY](https://openreview.net/forum?id=kyLS9EhPhY)  
 **Code**: https://github.com/bofang98/Nar-KFC  
 **Area**: Multimodal VLM / Long Video Understanding  
-**Keywords**: Long Video Understanding, Keyframe Selection, MLLM, VideoQA, Training-free Inference
+**Keywords**: Long Video Understanding, Keyframe Selection, MLLM, VideoQA, Training-free Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/](https://en.papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/)  
 
 ## TL;DR
 Nar-KFC compresses long video inputs into "query-relevant and diverse keyframes + non-keyframe narratives inserted in real-time order," significantly enhancing performance in various long-video question-answering and open-ended generation tasks without retraining the MLLM.

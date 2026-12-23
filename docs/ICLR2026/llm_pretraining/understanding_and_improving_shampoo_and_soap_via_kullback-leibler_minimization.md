@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 514eff2ba41a5065
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/understanding_and_improving_shampoo_and_soap_via_kullback-leibler_minimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/understanding_and_improving_shampoo_and_soap_via_kullback-leibler_minimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Improving Shampoo and SOAP via Kullback-Leibler Minimization
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 514eff2ba41a5065
 - **Code**: [https://github.com/yorkerlin/KL-Methods](https://github.com/yorkerlin/KL-Methods)
 - **Area**: LLM Pre-training
 - **Keywords**: Shampoo, SOAP, KL Divergence, Kronecker Structure, Second-order Optimization, Covariance Estimation
+- **Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/understanding_and_improving_shampoo_and_soap_via_kullback-leibler_minimization/](https://en.papernotes.org/ICLR2026/llm_pretraining/understanding_and_improving_shampoo_and_soap_via_kullback-leibler_minimization/)
 
 ## TL;DR
 This paper reinterprets the structured second-moment estimation of Shampoo and SOAP from the perspective of KL divergence minimization, revealing inherent limitations and proposing two practical solutions—KL-Shampoo and KL-SOAP—that match or exceed the original methods without requiring Adam grafting.

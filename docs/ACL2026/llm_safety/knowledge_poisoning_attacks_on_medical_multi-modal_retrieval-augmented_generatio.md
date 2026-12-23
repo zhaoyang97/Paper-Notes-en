@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd3dfaec3bdc7f50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/knowledge_poisoning_attacks_on_medical_multi-modal_retrieval-augmented_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/knowledge_poisoning_attacks_on_medical_multi-modal_retrieval-augmented_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Poisoning Attacks on Medical Multi-Modal Retrieval-Augmented Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.10253](https://arxiv.org/abs/2605.10253)  
 **Code**: https://github.com/ypr17/M3Att  
 **Area**: LLM Security  
-**Keywords**: Knowledge Poisoning, Medical RAG, PGD Perturbation, Clinical Ambiguity, Query-agnostic Attack
+**Keywords**: Knowledge Poisoning, Medical RAG, PGD Perturbation, Clinical Ambiguity, Query-agnostic Attack  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/knowledge_poisoning_attacks_on_medical_multi-modal_retrieval-augmented_generatio/](https://en.papernotes.org/ACL2026/llm_safety/knowledge_poisoning_attacks_on_medical_multi-modal_retrieval-augmented_generatio/)  
 
 ## TL;DR
 The authors propose M3Att—the first **query-agnostic** knowledge poisoning framework for medical multi-modal RAG. It utilizes "distribution-guided visual PGD triggers" for retrieval hijacking and "clinical ambiguity-guided text rewriting" to bypass LVLM self-correction. With a poisoning rate of <1% (without querying knowledge, visual perturbation $\epsilon=16/255$), it reduces downstream utility by an average of 8.78% across 5 LVLMs × 5 datasets × 4 medical tasks, while remaining robust to three types of pre-retrieval defenses: image clustering, text clustering, and image-text consistency.

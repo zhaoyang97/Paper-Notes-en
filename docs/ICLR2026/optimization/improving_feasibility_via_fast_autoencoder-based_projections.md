@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a3f1a0ead2c90990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/improving_feasibility_via_fast_autoencoder-based_projections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/improving_feasibility_via_fast_autoencoder-based_projections/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Feasibility via Fast Autoencoder-Based Projections
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a3f1a0ead2c90990
 **Code**: [https://github.com/MOSSLab-MIT/Fast-Autoencoder-Based-Projections](https://github.com/MOSSLab-MIT/Fast-Autoencoder-Based-Projections)  
 **Area**: optimization  
 **Keywords**: Constrained optimization, Feasibility projection, Amortized optimization, Autoencoder, Adversarial training, Safe Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/improving_feasibility_via_fast_autoencoder-based_projections/](https://en.papernotes.org/ICLR2026/optimization/improving_feasibility_via_fast_autoencoder-based_projections/)  
 
 ## TL;DR
 Training an autoencoder to "straighten" complex (non-convex) feasible sets into a simple convex latent space (a ball) allows a single forward decoding pass to rapidly correct infeasible neural network outputs back into the feasible region. This achieves near 100% feasibility in sub-millisecond time, serving as a low-latency alternative to traditional projections or solvers.

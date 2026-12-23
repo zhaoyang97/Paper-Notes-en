@@ -15,6 +15,9 @@ tags:
 content_hash: 12be665f7fe4a7a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Déjà View: Looping Transformers for Multi-View 3D Reconstruction
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 12be665f7fe4a7a6
 **OpenReview**: [https://openreview.net/forum?id=Eidz3t6qmk](https://openreview.net/forum?id=Eidz3t6qmk)  
 **Code**: [https://research.nvidia.com/labs/dvl/projects/dvlt/](https://research.nvidia.com/labs/dvl/projects/dvlt/)  
 **Area**: 3D Reconstruction & Rendering
-**Keywords**: Multi-View 3D Reconstruction, Looping Transformer, Weight Sharing, Inference-Time Compute Knob, Pose and Depth Estimation
+**Keywords**: Multi-View 3D Reconstruction, Looping Transformer, Weight Sharing, Inference-Time Compute Knob, Pose and Depth Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction/)  
 
 ## TL;DR
 DéjàView introduces an explicit looping transformer architecture for multi-view 3D reconstruction that iteratively refines per-view representations using a single shared block; with only 117M parameters, it leads the listed larger models on mean IR and AUC@30 across five benchmarks while offering a choice of inference step count.

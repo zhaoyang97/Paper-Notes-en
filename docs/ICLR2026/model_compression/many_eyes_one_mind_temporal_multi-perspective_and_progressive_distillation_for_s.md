@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0931d174918774a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Many Eyes, One Mind: Temporal Multi-Perspective and Progressive Distillation for Spiking Neural Networks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0931d174918774a0
 **Code**: [https://github.com/KaiSUN1/MEOM](https://github.com/KaiSUN1/MEOM)  
 **Area**: Model Compression / Knowledge Distillation / Spiking Neural Networks  
 **Keywords**: Spiking Neural Network, Knowledge Distillation, Temporal Dynamics, Truncated Inference, Multi-Teacher  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/](https://en.papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/)  
 
 ## TL;DR
 To address two major pain points in Spiking Neural Network (SNN) distillation—"using a fixed ANN output to supervise all timesteps" and "information loss during truncated inference"—this paper proposes **masked re-weighting to generate diverse temporal teacher signals (Many Eyes)** and **cumulative average predictions to progressively align with full-length predictions (One Mind)**. It achieves SOTA on CIFAR/ImageNet and supports reliable inference at any timestep.

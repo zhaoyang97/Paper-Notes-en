@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aee0b694bc38242a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/joppo_hierarchical_photography_assessment_via_contrastive_joint_conditional_prob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/joppo_hierarchical_photography_assessment_via_contrastive_joint_conditional_prob/) for clean math rendering, diagrams, and cross-venue search.
+
 # JoPPO: Hierarchical Photography Assessment via Contrastive Joint Conditional Probabilistic Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_JoPPO_Hierarchical_Photography_Assessment_via_Contrastive_Joint_Conditional_Probabilistic_Reinforcement_CVPR_2026_paper.html)  
 **Code**: https://github.com/SpatialVision-Research/JoPPO_CVPR2026  
 **Area**: Reinforcement Learning / VLM-as-a-Judge / Image Aesthetic Assessment  
-**Keywords**: Image Aesthetic Assessment, GRPO, Conditional Gaussian, Pairwise Win Rate, VLM Judge
+**Keywords**: Image Aesthetic Assessment, GRPO, Conditional Gaussian, Pairwise Win Rate, VLM Judge  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/joppo_hierarchical_photography_assessment_via_contrastive_joint_conditional_prob/](https://en.papernotes.org/CVPR2026/reinforcement_learning/joppo_hierarchical_photography_assessment_via_contrastive_joint_conditional_prob/)  
 
 ## TL;DR
 JoPPO upgrades "using VLMs to score image aesthetics" from regressing a single global score to modeling the joint Gaussian distribution of attribute scores and total scores across a batch. By deriving attribute-conditional pairwise win rates and utilizing them as rewards in GRPO to train the judge, the model provides interpretable multi-attribute sub-scores while significantly exceeding GPT-4o in ranking consistency.

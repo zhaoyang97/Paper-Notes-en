@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6eff107476a5f35b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Fair Bayesian Inference through Matched Gibbs Posterior
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sIjFXzEOOH](https://openreview.net/forum?id=sIjFXzEOOH)  
 **Code**: https://github.com/JihuLee/MatchedGibbs  
 **Area**: Safety  
-**Keywords**: Group Fairness, Bayesian Inference, Gibbs Posterior, Uncertainty Quantification, Matched Deviation
+**Keywords**: Group Fairness, Bayesian Inference, Gibbs Posterior, Uncertainty Quantification, Matched Deviation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/](https://en.papernotes.org/ICLR2026/llm_safety/a_fair_bayesian_inference_through_matched_gibbs_posterior/)  
 
 ## TL;DR
 Targeting the limitation that "fair models only provide point estimates and fail to quantify predictive uncertainty," this paper integrates group fairness constraints into a Bayesian framework. It proposes the **matched Gibbs posterior** with **matched deviation** as a penalty term and treats the matching function $T$ as a learnable parameter to avoid adversarial training. This allows an $O(n)$ Gibbs sampler to simultaneously produce "calibrated" posterior distributions that satisfy demographic parity constraints.

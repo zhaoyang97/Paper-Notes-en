@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1782594a3d41cf08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Universality and Complexity of GNN for Solving Second-order Cone Programs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wFttcDu6Fr](https://openreview.net/forum?id=wFttcDu6Fr)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / Learning-to-Optimize  
-**Keywords**: Graph Neural Networks, Second-order Cone Program, Universal Approximation, Sample Complexity, Weisfeiler-Lehman
+**Keywords**: Graph Neural Networks, Second-order Cone Program, Universal Approximation, Sample Complexity, Weisfeiler-Lehman  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/](https://en.papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/)  
 
 ## TL;DR
 Ours designs a graph representation that decomposes nonlinear cone constraints into four types of nodes and a supporting three-sublayer message-passing GNN for Second-Order Cone Programming (SOCP). It proves universal approximation capability for SOCP feasibility and optimal solutions, and provides the first Rademacher-based sample complexity bound for WL-type L2O-GNNs. Experiments achieve higher prediction accuracy with significantly fewer parameters than fully connected networks (e.g., 0.35Mb vs. 110Mb on a 500-dimensional problem, ~300× compression).

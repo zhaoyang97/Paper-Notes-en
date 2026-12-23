@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1be9ebb9a3ea8771
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeltaFlow: An Efficient Multi-frame Scene Flow Estimation Method
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2508.17054](https://arxiv.org/abs/2508.17054)  
 **Code**: [https://github.com/Kin-Zhang/DeltaFlow](https://github.com/Kin-Zhang/DeltaFlow)  
 **Area**: Model Compression
-**Keywords**: scene flow, multi-frame, delta scheme, autonomous driving, computational efficiency
+**Keywords**: scene flow, multi-frame, delta scheme, autonomous driving, computational efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/](https://en.papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/)  
 
 ## TL;DR
 This paper proposes DeltaFlow (ΔFlow), which extracts motion cues via inter-frame voxel differences (Δ scheme) to enable multi-frame scene flow estimation with feature sizes that remain constant regardless of the number of input frames. The method achieves state-of-the-art performance on Argoverse 2, Waymo, and nuScenes while running 2× faster than the second-best multi-frame approach.

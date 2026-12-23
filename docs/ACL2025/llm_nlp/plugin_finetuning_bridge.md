@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f42f90733f8ff3d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/plugin_finetuning_bridge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/plugin_finetuning_bridge/) for clean math rendering, diagrams, and cross-venue search.
+
 # PiFi: Plug-in and Fine-tuning: Bridging the Gap between Small Language Models and Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: f42f90733f8ff3d3
 **Code**: Not released  
 **Area**: LLM/NLP  
 **Keywords**: Knowledge Distillation, Small Language Models, Large Language Models, Model Compression, Transfer Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/plugin_finetuning_bridge/](https://en.papernotes.org/ACL2025/llm_nlp/plugin_finetuning_bridge/)  
 
 ## TL;DR
 

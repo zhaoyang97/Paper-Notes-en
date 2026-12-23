@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 18055beb59b83f80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cascaded Flow Matching for Heterogeneous Tabular Data with Mixed-Type Features
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22816](https://arxiv.org/abs/2601.22816)  
 **Code**: https://github.com/muellermarkus/tabcascade  
 **Area**: Diffusion Models / Tabular Data Generation / Generative Modeling  
-**Keywords**: Flow matching, Cascaded diffusion, Tabular data, Mixed-type features, Missing value generation
+**Keywords**: Flow matching, Cascaded diffusion, Tabular data, Mixed-type features, Missing value generation  
+**Web**: [https://en.papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/](https://en.papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/)  
 
 ## TL;DR
 TabCascade decomposes tabular rows into two cascaded segments: "low-resolution (categorical + discretized version of numerical)" and "high-resolution (continuous numerical)". It first learns the low-resolution joint distribution using CDTD and then generates numerical details using flow matching guided by the low-resolution information. Transport costs are tightened through data-dependent coupling and learnable non-linear time schedules. It natively supports the generation of "mixed-type features" (e.g., missing values, zero-inflation), achieving a 51.9% Gain in detection scores over SOTA across 12 datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 340b4c66c074cfb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLARITree: Cholesky and Lookahead Accelerations for Regression with Interpretable Piecewise Linear Trees
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12840](https://arxiv.org/abs/2606.12840)  
 **Code**: https://github.com/Yixiao-Wang-Stats/CLARITree  
 **Area**: Interpretability / Decision Tree Regression  
-**Keywords**: Regression Trees, Piecewise Linear, Lookahead Search, Rank-one Cholesky Update, Near-optimal Trees
+**Keywords**: Regression Trees, Piecewise Linear, Lookahead Search, Rank-one Cholesky Update, Near-optimal Trees  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/](https://en.papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/)  
 
 ## TL;DR
 Addressing the dilemma where "greedy regression trees are fast but inaccurate, while optimal regression trees are accurate but computationally prohibitive," CLARITree combines one-step lookahead search with rank-one Cholesky updates of the Ridge Regression Gram matrix. It learns near-optimal, sparse regression trees with linear models at the leaves, achieving accuracy close to optimal solutions while scaling an order of magnitude better than existing state-of-the-art methods.

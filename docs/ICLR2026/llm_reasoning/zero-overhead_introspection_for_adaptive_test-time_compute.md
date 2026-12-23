@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ffb5523b1b51e47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Overhead Introspection for Adaptive Test-Time Compute
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GqZYGOYuF2](https://openreview.net/forum?id=GqZYGOYuF2)  
 **Code**: TBD  
 **Area**: LLM Inference / Test-Time Compute  
-**Keywords**: Introspective Prediction, Reward-Cost Joint Distribution, Adaptive Test-Time Compute, Best-of-N, Sampling Utility
+**Keywords**: Introspective Prediction, Reward-Cost Joint Distribution, Adaptive Test-Time Compute, Best-of-N, Sampling Utility  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/](https://en.papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/)  
 
 ## TL;DR
 ZIP-RC enables LLMs to **reuse unused reserved logits in the output head** during each decoding step to predict the joint distribution of "final reward × remaining length" with zero extra overhead. This distribution is used to optimize a "sampling utility" that balances quality, compute, and latency online, adaptively deciding when to sample more, prune, or stop—improving accuracy by up to 12% at equal or lower costs on mixed-difficulty math benchmarks.

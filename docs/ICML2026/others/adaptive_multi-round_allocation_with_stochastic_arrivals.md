@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 918cac80cb53ec2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Multi-Round Allocation with Stochastic Arrivals
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12111](https://arxiv.org/abs/2605.12111)  
 **Code**: Publicly available  
 **Area**: Sequential Decision Making / Budget-Constrained Optimization / Stochastic Control  
-**Keywords**: Adaptive recruitment, multi-round allocation, stochastic arrivals, dynamic programming, population-level surrogate value function
+**Keywords**: Adaptive recruitment, multi-round allocation, stochastic arrivals, dynamic programming, population-level surrogate value function  
+**Web**: [https://en.papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/](https://en.papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/)  
 
 ## TL;DR
 This paper formalizes network recruitment as a budget-constrained sequential control problem and proves that single-round optimal allocation is greedy. By introducing a population-level surrogate value function, the complexity of multi-round planning is reduced to $O(b^5\log b)$. Furthermore, a robustness guarantee is provided, decomposing model errors into frontier-level, population-level, and approximation errors.

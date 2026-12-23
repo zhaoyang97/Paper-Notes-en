@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: c4544e48293f69ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Better Evaluation for Generated Patent Claims
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: c4544e48293f69ca
 **Code**: [https://github.com/scylj1/PatClaimEval](https://github.com/scylj1/PatClaimEval)  
 **Area**: Others  
 **Keywords**: Patent claims, evaluation benchmark, automatic evaluation, contrastive learning, legal text  
+**Web**: [https://en.papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/](https://en.papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/)  
 
 ## TL;DR
 This paper proposes the first evaluation benchmark for patent claims, Patent-CE (comprising 1,228 expert-annotated comparative evaluation data points), and a dedicated evaluation method, PatClaimEval (based on Longformer + a variant of contrastive learning). Across five dimensions—feature completeness, conceptual clarity, terminological consistency, logical connection, and overall quality—the proposed method consistently outperforms 13 existing baselines (including G-Eval-4) in correlation with human expert evaluation, achieving a 58% Spearman correlation improvement in the overall quality dimension.

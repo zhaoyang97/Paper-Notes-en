@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d59588897aeb0bad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/generate_transduct_adapt_iterative_transduction_with_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/generate_transduct_adapt_iterative_transduction_with_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTA-CLIP: Generate, Transduct, Adapt — Iterative Transduction with VLMs
 
 **Conference**: ICCV 2025  
 **arXiv**: [2501.06031](https://arxiv.org/abs/2501.06031)  
 **Code**: [https://github.com/cvl-umass/GTA-CLIP](https://github.com/cvl-umass/GTA-CLIP)  
 **Area**: Multimodal VLM  
-**Keywords**: Transductive Learning, Zero-shot Classification, CLIP, Attribute Generation, VLM
+**Keywords**: Transductive Learning, Zero-shot Classification, CLIP, Attribute Generation, VLM  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/generate_transduct_adapt_iterative_transduction_with_vlms/](https://en.papernotes.org/ICCV2025/multimodal_vlm/generate_transduct_adapt_iterative_transduction_with_vlms/)  
 
 ## TL;DR
 

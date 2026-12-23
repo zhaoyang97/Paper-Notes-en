@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 08f6f4cc2d22cc47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/fmri-lm_towards_a_universal_foundation_model_for_language-aligned_fmri_understan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/fmri-lm_towards_a_universal_foundation_model_for_language-aligned_fmri_understan/) for clean math rendering, diagrams, and cross-venue search.
+
 # fMRI-LM: Towards a Universal Foundation Model for Language-Aligned fMRI Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 08f6f4cc2d22cc47
 **Code**: None  
 **Area**: Medical Imaging  
 **Keywords**: fMRI foundation model, brain-language alignment, neural tokenizer, instruction tuning, multi-task generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/fmri-lm_towards_a_universal_foundation_model_for_language-aligned_fmri_understan/](https://en.papernotes.org/CVPR2026/medical_imaging/fmri-lm_towards_a_universal_foundation_model_for_language-aligned_fmri_understan/)  
 
 ## TL;DR
 fMRI-LM utilizes a three-stage framework that first discretizes brain signals into tokens aligned with the text embedding space, and then enables a pre-trained LLM to model brain activity as a predictable and describable "language." By complementing the lack of natural pairs with a synthetic fMRI-to-text description corpus, it achieves zero-shot/few-shot performance on diverse tasks including sex, age, fluid intelligence, and AD/ADHD/ASD diagnosis using a single model. Furthermore, LoRA fine-tuning achieves or even surpasses the performance of full fine-tuning.

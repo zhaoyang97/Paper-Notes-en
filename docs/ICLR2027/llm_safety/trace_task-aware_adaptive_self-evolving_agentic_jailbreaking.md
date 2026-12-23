@@ -14,13 +14,17 @@ content_hash: 477345aa4ce4c8bc
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.30883](https://arxiv.org/abs/2605.30883)  
 **Code**: [https://github.com/ZJU-LLM-Safety/TRACE](https://github.com/ZJU-LLM-Safety/TRACE)  
 **Area**: Safety  
-**Keywords**: Agentic Jailbreaking, Task Decomposition, Multi-Turn Interaction Strategy, Self-Evolving Strategy Library, LLM Safety Evaluation
+**Keywords**: Agentic Jailbreaking, Task Decomposition, Multi-Turn Interaction Strategy, Self-Evolving Strategy Library, LLM Safety Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/](https://en.papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/)  
 
 ## TL;DR
 TRACE is an execution-oriented agentic jailbreaking framework that decomposes complex harmful tasks via procedural schemes, induces refused subtasks through profile-matched multi-turn strategies with state-preserving recovery, and continuously evolves its strategy library from feedback, improving attack success rate by over 100% on Codex and Claude Code.

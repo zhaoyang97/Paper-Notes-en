@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b22ce8d9b62190f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyncTrack: Rhythmic Stability and Synchronization in Multi-Track Music Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01101](https://arxiv.org/abs/2603.01101)  
 **Code**: [https://synctrack-v1.github.io](https://synctrack-v1.github.io)  
 **Area**: Music Generation / Audio  
-**Keywords**: Multi-track music generation, rhythmic synchronization, diffusion models, cross-track attention, evaluation metrics
+**Keywords**: Multi-track music generation, rhythmic synchronization, diffusion models, cross-track attention, evaluation metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/](https://en.papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/)  
 
 ## TL;DR
 SyncTrack is proposed with a unified architecture featuring track-shared modules (dual cross-track attention to ensure rhythmic synchronization) and track-specific modules (learnable instrument priors to preserve timbre differences). Together with three new rhythmic consistency evaluation metrics (IRS/CBS/CBD), it significantly improves multi-track music generation quality (FAD from 6.55 → 1.26, subjective MOS 3.42 vs. 1.57).

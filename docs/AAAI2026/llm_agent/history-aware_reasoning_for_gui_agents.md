@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6e1c748e7cd8826
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/history-aware_reasoning_for_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/history-aware_reasoning_for_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # History-Aware Reasoning for GUI Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09127](https://arxiv.org/abs/2511.09127)  
 **Code**: [https://github.com/BigTaige/HAR-GUI](https://github.com/BigTaige/HAR-GUI)  
 **Area**: Agent / GUI Automation
-**Keywords**: GUI Agent, Short-term Memory, Reinforcement Learning, Reflective Learning, History-Aware Reasoning
+**Keywords**: GUI Agent, Short-term Memory, Reinforcement Learning, Reflective Learning, History-Aware Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/history-aware_reasoning_for_gui_agents/](https://en.papernotes.org/AAAI2026/llm_agent/history-aware_reasoning_for_gui_agents/)  
 
 ## TL;DR
 This paper proposes the HAR framework, which transforms the reasoning paradigm of GUI agents from "history-unaware" to "history-aware" by constructing reflective learning scenarios, synthesizing error-correction guidelines, and designing a hybrid RL reward function incorporating a Memory-Augmented Reward (MAR). A 3B model trained under this framework surpasses larger models on multiple benchmarks including AITW, Mind2Web, and GUI-Odyssey.

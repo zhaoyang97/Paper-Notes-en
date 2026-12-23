@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f24562bcde9dd7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Proxy Presumption: From Semantic Embeddings to Valid Social Measures
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 8f24562bcde9dd7a
 **Code**: None  
 **Area**: Causal Inference / Computational Social Science / Representation Measurement  
 **Keywords**: Construct Validity, Semantic Embeddings, Causal Representation, Counterfactual Neutralization, Social Measurement  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/](https://en.papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/)  
 
 ## TL;DR
 This paper identifies "Proxy Presumption" in NLP—the practice of naming geometric distances in embeddings as social constructs like "creativity" or "bias"—and proposes a Construct Validity Protocol and Counterfactual Neutralization to transform heuristic proxies into verifiable measurement instruments.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1af476aef95b98b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Highlight Audio by Watching Movies
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.12154](https://arxiv.org/abs/2505.12154)  
 **Code**: [https://wikichao.github.io/VisAH/](https://wikichao.github.io/VisAH/) (Project Page)  
 **Area**: Audio/Multimodal  
-**Keywords**: Visually-guided audio enhancement, acoustic highlighting, multimodal fusion, audio mixing, movie audio
+**Keywords**: Visually-guided audio enhancement, acoustic highlighting, multimodal fusion, audio mixing, movie audio  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/](https://en.papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/)  
 
 ## TL;DR
 A novel task of visually-guided acoustic highlighting is proposed, leveraging well-crafted audiovisual data from movies as free supervision. Through a Transformer-based multimodal framework, VisAH, poorly mixed audio is converted into visually and semantically aligned highlighted audio, significantly outperforming baseline methods across all metrics.

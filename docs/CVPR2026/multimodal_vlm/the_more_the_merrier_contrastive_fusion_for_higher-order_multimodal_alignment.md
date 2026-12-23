@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8838604fbee578f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/the_more_the_merrier_contrastive_fusion_for_higher-order_multimodal_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/the_more_the_merrier_contrastive_fusion_for_higher-order_multimodal_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # The More, the Merrier: Contrastive Fusion for Higher-Order Multimodal Alignment
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.21331](https://arxiv.org/abs/2511.21331)  
 **Code**: [github.com/estafons/confu](https://github.com/estafons/confu)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal alignment, higher-order dependencies, contrastive learning, total correlation, tri-modal fusion
+**Keywords**: Multimodal alignment, higher-order dependencies, contrastive learning, total correlation, tri-modal fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/the_more_the_merrier_contrastive_fusion_for_higher-order_multimodal_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/the_more_the_merrier_contrastive_fusion_for_higher-order_multimodal_alignment/)  
 
 ## TL;DR
 The authors propose the Contrastive Fusion (ConFu) framework, which extends CLIP-style pairwise contrastive learning to tri-modal higher-order alignment. By learning both paired and fused representations within a unified objective, it supports both 1→1 and 2→1 retrieval.

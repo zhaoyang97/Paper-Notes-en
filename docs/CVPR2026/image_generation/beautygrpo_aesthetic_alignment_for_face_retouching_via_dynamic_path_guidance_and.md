@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 075ceced61708c08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # BeautyGRPO: Aesthetic Alignment for Face Retouching via Dynamic Path Guidance and Fine-Grained Preference Modeling
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.01163](https://arxiv.org/abs/2603.01163)  
 **Code**: TBD (Project Page Available)  
 **Area**: Image Generation/Face Restoration  
-**Keywords**: Face Retouching, Reinforcement Learning, Aesthetic Alignment, Flow Matching, Preference Modeling, GRPO, Dynamic Path Guidance
+**Keywords**: Face Retouching, Reinforcement Learning, Aesthetic Alignment, Flow Matching, Preference Modeling, GRPO, Dynamic Path Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/](https://en.papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/)  
 
 ## TL;DR
 

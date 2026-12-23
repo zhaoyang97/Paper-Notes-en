@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b868b504f199e15a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/asymmetric_duos_sidekicks_improve_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/asymmetric_duos_sidekicks_improve_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymmetric Duos: Sidekicks Improve Uncertainty
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18636](https://arxiv.org/abs/2505.18636)  
 **Code**: [https://github.com/timgzhou/asymmetric-duos](https://github.com/timgzhou/asymmetric-duos)  
 **Area**: Uncertainty Estimation
-**Keywords**: Uncertainty Quantification, Deep Ensembles, Asymmetric Pairing, Temperature Scaling, FLOPs Efficiency
+**Keywords**: Uncertainty Quantification, Deep Ensembles, Asymmetric Pairing, Temperature Scaling, FLOPs Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/asymmetric_duos_sidekicks_improve_uncertainty/](https://en.papernotes.org/NeurIPS2025/others/asymmetric_duos_sidekicks_improve_uncertainty/)  
 
 ## TL;DR
 Asymmetric Duos (AD) pairs a large model with a small "sidekick"—combining their predictions via temperature-weighted logit averaging—achieving near-5× deep ensemble uncertainty estimation quality at only 10–20% additional FLOPs. RN50 AD (5% FLOPs overhead) approaches an $m=5$ deep ensemble (400% FLOPs overhead) on AUROC/AURC/SAC@98.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 02e49e8625c896b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/token_recycling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/token_recycling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turning Trash into Treasure: Accelerating Inference of Large Language Models with Token Recycling
 
 **Conference**: ACL 2025 (Outstanding Paper)  
@@ -22,6 +25,7 @@ content_hash: 02e49e8625c896b2
 **Code**: None  
 **Area**: LLM/NLP  
 **Keywords**: Token Recycling, Speculative Decoding, Adjacency Matrix, BFS Tree Construction, Training-Free Acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/token_recycling/](https://en.papernotes.org/ACL2025/llm_nlp/token_recycling/)  
 
 ## TL;DR
 

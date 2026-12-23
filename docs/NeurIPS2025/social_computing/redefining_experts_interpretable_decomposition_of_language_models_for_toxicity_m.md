@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e188bb8784761ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/redefining_experts_interpretable_decomposition_of_language_models_for_toxicity_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/redefining_experts_interpretable_decomposition_of_language_models_for_toxicity_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Redefining Experts: Interpretable Decomposition of Language Models for Toxicity Mitigation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16660](https://arxiv.org/abs/2509.16660)  
 **Code**: [GitHub](https://github.com/flamenlp/EigenShift)  
 **Area**: Robotics
-**Keywords**: toxicity mitigation, eigenvalue decomposition, interpretability, language model safety, neuron experts
+**Keywords**: toxicity mitigation, eigenvalue decomposition, interpretability, language model safety, neuron experts  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/redefining_experts_interpretable_decomposition_of_language_models_for_toxicity_m/](https://en.papernotes.org/NeurIPS2025/social_computing/redefining_experts_interpretable_decomposition_of_language_models_for_toxicity_m/)  
 
 ## TL;DR
 

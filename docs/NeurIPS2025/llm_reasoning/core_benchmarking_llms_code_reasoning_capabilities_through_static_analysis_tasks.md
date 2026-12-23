@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f8cab1d46e4bcee5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/core_benchmarking_llms_code_reasoning_capabilities_through_static_analysis_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/core_benchmarking_llms_code_reasoning_capabilities_through_static_analysis_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRe: Benchmarking LLMs' Code Reasoning Capabilities through Static Analysis Tasks
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.05269](https://arxiv.org/abs/2507.05269)  
 **Code**: [corebench.github.io](https://corebench.github.io/) (Apache-2.0)  
 **Area**: Code Intelligence  
-**Keywords**: code reasoning, static analysis, benchmark, data dependency, control dependency, information flow
+**Keywords**: code reasoning, static analysis, benchmark, data dependency, control dependency, information flow  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/core_benchmarking_llms_code_reasoning_capabilities_through_static_analysis_tasks/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/core_benchmarking_llms_code_reasoning_capabilities_through_static_analysis_tasks/)  
 
 ## TL;DR
 

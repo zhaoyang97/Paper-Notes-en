@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 7d2e8b4f1c9a3e50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RePO-VLA: Recovery-Driven Policy Optimization for Vision-Language-Action Models
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 7d2e8b4f1c9a3e50
 **OpenReview**: [https://openreview.net/forum?id=Nux3SaJlm7](https://openreview.net/forum?id=Nux3SaJlm7)  
 **Paper**: [https://arxiv.org/abs/2605.09410](https://arxiv.org/abs/2605.09410)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Vision-Language-Action Models, Failure Recovery, Policy Optimization, Value Function, Bimanual Manipulation
+**Keywords**: Vision-Language-Action Models, Failure Recovery, Policy Optimization, Value Function, Bimanual Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/](https://en.papernotes.org/NeurIPS2026/robotics/repo-vla_recovery-driven_policy_optimization_for_vision-language-action_models/)  
 
 ## TL;DR
 RePO-VLA introduces a recovery-driven policy optimization framework that eliminates causal confusion via history-reset trajectory slicing, assigns dense progress labels via a self-referential semantic value function, and conditions policy inference on a constant high value ($v=1.0$) to enable autonomous recovery onto the success manifold without external failure detectors.

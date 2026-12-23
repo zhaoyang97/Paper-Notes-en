@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3790d7bb68a00cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/decompose_and_recompose_reasoning_new_skills_from_existing_abilities_for_cross-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/decompose_and_recompose_reasoning_new_skills_from_existing_abilities_for_cross-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decompose and Recompose: Reasoning New Skills from Existing Abilities for Cross-Task Robotic Manipulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01448](https://arxiv.org/abs/2605.01448)  
 **Code**: None (Not declared in paper)  
 **Area**: Robotics / Cross-Task Generalization / Vision-Language-Action Models  
-**Keywords**: Atomic Skills, In-Context Learning, Zero-Shot Cross-Task, Dynamic/Static Dual-Library, Skill Coverage
+**Keywords**: Atomic Skills, In-Context Learning, Zero-Shot Cross-Task, Dynamic/Static Dual-Library, Skill Coverage  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/decompose_and_recompose_reasoning_new_skills_from_existing_abilities_for_cross-t/](https://en.papernotes.org/ICML2026/robotics/decompose_and_recompose_reasoning_new_skills_from_existing_abilities_for_cross-t/)  
 
 ## TL;DR
 For zero-shot robotic manipulation transferring from trained tasks to entirely new tasks, the authors decompose demonstrations into "atomic skill-action" pairs as intermediate representations. They utilize a dual-library (dynamic library retrieving by visual/planning similarity + static library completing missing skill tokens via IDF weighting) to provide LLMs with skill-comprehensive in-context demonstrations, upgrading "trajectory imitation" to "compositional skill reasoning."

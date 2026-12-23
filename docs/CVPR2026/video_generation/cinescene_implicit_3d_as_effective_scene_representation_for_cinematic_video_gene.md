@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2cb28328ec888221
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # CineScene: Implicit 3D as Effective Scene Representation for Cinematic Video Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2cb28328ec888221
 **Code**: None (Project page only, not open-sourced)  
 **Area**: Video Generation  
 **Keywords**: Cinematic Video Generation, Implicit 3D, VGGT, Context Conditioning, Scene Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/](https://en.papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/)  
 
 ## TL;DR
 Given a set of static scene images, a text prompt, and a user-specified camera trajectory, CineScene injects "implicit 3D features" extracted by VGGT as context conditions into a pre-trained T2V diffusion model. This enables the generation of scene-consistent cinematic videos with novel dynamic subjects under significant viewpoint changes, achieving SOTA in both scene consistency and camera precision.

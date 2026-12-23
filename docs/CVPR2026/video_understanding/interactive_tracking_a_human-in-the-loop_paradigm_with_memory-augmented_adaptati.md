@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8f3a2768a0b327c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive Tracking: A Human-in-the-Loop Paradigm with Memory-Augmented Adaptation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Interactive_Tracking_A_Human-in-the-Loop_Paradigm_with_Memory_Augmented_Adaptation_CVPR_2026_paper.html)  
 **Code**: Benchmark/Results/Analysis available on the paper URL (subject to the original text ⚠️)  
 **Area**: Video Understanding / Visual Object Tracking / Human-in-the-Loop  
-**Keywords**: Interactive Tracking, Human-in-the-Loop, Natural Language Instructions, Memory Augmentation, InteractTrack Benchmark
+**Keywords**: Interactive Tracking, Human-in-the-Loop, Natural Language Instructions, Memory Augmentation, InteractTrack Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/](https://en.papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/)  
 
 ## TL;DR
 This paper proposes a new paradigm of "Interactive Tracking," where users can guide or correct the tracker using natural language instructions at any time. The authors release InteractTrack, the first large-scale interactive tracking benchmark (150 videos, 140,000 frames, 4D evaluation protocol), showing that 25 SOTA trackers fail in this setting. Finally, a strong baseline IMAT is introduced, featuring positive and negative memory banks.

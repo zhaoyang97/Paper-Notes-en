@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20c4ca5e9bc314d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Skill-Attributes for Transferable Assessment in Video
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.13993](https://arxiv.org/abs/2511.13993)  
 **Code**: [https://vision.cs.utexas.edu/projects/CrossTrainer/](https://vision.cs.utexas.edu/projects/CrossTrainer/)  
 **Area**: Multimodal VLM
-**Keywords**: Skill assessment, cross-sport transfer, video understanding, multimodal LLM, actionable feedback
+**Keywords**: Skill assessment, cross-sport transfer, video understanding, multimodal LLM, actionable feedback  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/)  
 
 ## TL;DR
 This paper proposes CrossTrainer, a method that discovers sport-agnostic skill attributes (e.g., balance, control, hand positioning) as intermediate representations to train a multimodal language model for generating actionable feedback and proficiency assessments from video. CrossTrainer achieves up to 60% relative improvement over the state of the art in zero-shot cross-sport transfer.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18f0d01ee11726a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseCrafter: Extreme Pose Estimation with Hybrid Video Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19527](https://arxiv.org/abs/2510.19527)  
 **Code**: [https://github.com/maoqingsunny/PoseCrafter](https://github.com/maoqingsunny/PoseCrafter)  
 **Area**: Video Generation
-**Keywords**: Extreme Pose Estimation, Video Diffusion, Hybrid Video Generation, Feature Matching Selection, Sparse Overlap
+**Keywords**: Extreme Pose Estimation, Video Diffusion, Hybrid Video Generation, Feature Matching Selection, Sparse Overlap  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/](https://en.papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/)  
 
 ## TL;DR
 This paper proposes PoseCrafter, a training-free framework for extreme pose estimation. It synthesizes high-fidelity intermediate frames via Hybrid Video Generation (HVG, a two-stage pipeline combining DynamiCrafter and ViewCrafter) to address pose estimation for image pairs with minimal or no overlap, and employs a Feature Matching Selector (FMS) to efficiently identify the most informative intermediate frames. The method achieves significant improvements in extreme pose estimation accuracy across four datasets.

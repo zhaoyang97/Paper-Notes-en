@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 71aa88b08322bb22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LANG: Reinforcement Learning for Multilingual Reasoning with Language-Adaptive Hint Guidance
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 71aa88b08322bb22
 **Code**: https://github.com/fmm170/LANG  
 **Area**: Reinforcement Learning / Multilingual Reasoning  
 **Keywords**: Multilingual Reasoning, GRPO, hint-guided RL, language consistency, reward sparsity  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/](https://en.papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/)  
 
 ## TL;DR
 LANG bootstraps multilingual mathematical reasoning RL with same-language reasoning hints, then utilizes cosine decay and language-difficulty-based adaptive hint termination to improve non-English reasoning accuracy while maintaining language consistency.

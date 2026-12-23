@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cc2298e3e0b51c09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/uaqfact_evaluating_factual_knowledge_utilization_of_llms_on_unanswerable_questio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/uaqfact_evaluating_factual_knowledge_utilization_of_llms_on_unanswerable_questio/) for clean math rendering, diagrams, and cross-venue search.
+
 # UAQFact: Evaluating Factual Knowledge Utilization of LLMs on Unanswerable Questions
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: cc2298e3e0b51c09
 **Code**: [github.com/cytan17726/UAQ_Fact](https://github.com/cytan17726/UAQ_Fact)  
 **Area**: LLM/NLP  
 **Keywords**: Unanswerable Questions, Factual Knowledge, Knowledge Graphs, LLM Evaluation, Bilingual Benchmark, Refusal Rate  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/uaqfact_evaluating_factual_knowledge_utilization_of_llms_on_unanswerable_questio/](https://en.papernotes.org/ACL2025/llm_nlp/uaqfact_evaluating_factual_knowledge_utilization_of_llms_on_unanswerable_questio/)  
 
 ## TL;DR
 

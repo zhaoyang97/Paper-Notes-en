@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd91c7c783ffeea9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wear-Any-Way: Manipulable Virtual Try-on via Sparse Correspondence Alignment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12965](https://arxiv.org/abs/2403.12965)  
 **Code**: Unreleased (Project Page: mengtingchen.github.io/wear-any-way-page)  
 **Area**: Human Understanding  
-**Keywords**: Virtual Try-on, Diffusion Models, Point Control, Sparse Correspondence Alignment, Customizable Generation
+**Keywords**: Virtual Try-on, Diffusion Models, Point Control, Sparse Correspondence Alignment, Customizable Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/](https://en.papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/)  
 
 ## TL;DR
 

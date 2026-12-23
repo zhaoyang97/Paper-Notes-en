@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5c597a01d00efb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeRA: Rethinking Text-guided Realistic 3D Avatar Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.02466](https://arxiv.org/abs/2509.02466)  
 **Code**: [Available](https://yanwen-w.github.io/TeRA-Page/)  
 **Area**: Image Generation / 3D Avatar Generation
-**Keywords**: 3D Avatar, Latent Diffusion, Text-to-3D, SMPL-X, UV Gaussian
+**Keywords**: 3D Avatar, Latent Diffusion, Text-to-3D, SMPL-X, UV Gaussian  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/](https://en.papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/)  
 
 ## TL;DR
 

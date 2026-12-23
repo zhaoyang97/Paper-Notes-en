@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79acaba07f17b325
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coverage Optimization for Camera View Selection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Coverage_Optimization_for_Camera_View_Selection_CVPR_2026_paper.html)  
 **Code**: Yes (Nerfstudio package, see project page; ⚠️ Github link not provided in paper)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Active view selection, Radiance field reconstruction, Fisher information gain, Geometric coverage, 3D Gaussian Splatting
+**Keywords**: Active view selection, Radiance field reconstruction, Fisher information gain, Geometric coverage, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/](https://en.papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/)  
 
 ## TL;DR
 Starting from Fisher Information Gain (FIG), this paper performs a series of analytical approximations to prove that "selecting the most informative next view" is mathematically equivalent to "selecting a view observing geometry worst covered by existing cameras." This yields CONVERGE, a lightweight, visualizable metric requiring no custom CUDA kernels. On 15 real scenes, it consistently outperforms FisherRF and random baselines in reconstruction quality, with a single scan being ~7x faster than FisherRF.

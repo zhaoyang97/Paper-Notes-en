@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 814f258dd0c1987d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/space_your_genomic_profile_predictor_is_a_powerful_dna_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/space_your_genomic_profile_predictor_is_a_powerful_dna_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPACE: Your Genomic Profile Predictor is a Powerful DNA Foundation Model
 
 **Conference**: ICML2025  
 **arXiv**: [2506.01833](https://arxiv.org/abs/2506.01833)  
 **Code**: [ZhuJiwei111/SPACE](https://github.com/ZhuJiwei111/SPACE)  
 **Area**: Genomics / DNA Foundation Models  
-**Keywords**: DNA Foundation Models, Genomic Profile Prediction, Mixture of Experts, Cross-species Modeling, Supervised Pre-training
+**Keywords**: DNA Foundation Models, Genomic Profile Prediction, Mixture of Experts, Cross-species Modeling, Supervised Pre-training  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/space_your_genomic_profile_predictor_is_a_powerful_dna_foundation_model/](https://en.papernotes.org/ICML2025/computational_biology/space_your_genomic_profile_predictor_is_a_powerful_dna_foundation_model/)  
 
 ## TL;DR
 

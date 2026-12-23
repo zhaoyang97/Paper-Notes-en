@@ -13,6 +13,9 @@ date: 2026-11-08
 content_hash: 60e43bfeeab53b32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiSessionCollab: Learning User Preferences with Memory to Improve Long-Term Collaboration
 
 **Conference**: EMNLP 2026  
@@ -20,6 +23,7 @@ content_hash: 60e43bfeeab53b32
 **Code**: [https://github.com/Shuhaibm/multisessioncollab](https://github.com/Shuhaibm/multisessioncollab)  
 **Area**: LLM Agent  
 **Keywords**: long-term memory, user preference learning, multi-session collaboration, reinforcement learning, GRPO  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/](https://en.papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/)  
 
 ## TL;DR
 This paper introduces MultiSessionCollab, a multi-session collaborative problem-solving benchmark and a user-centric long-term memory architecture that leverages user preference enforcement signals to train agents via GRPO, significantly enhancing multi-session task success rates while reducing user interaction effort.

@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 66680409d8297d28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chinese Grammatical Error Correction With Pre-trained Models and Linguistic Clues
 
 **Conference**: ACL 2025  
 **Area**: LLM Pre-training  
-**Keywords**: Chinese Grammatical Error Correction, Pre-trained Models, Linguistic Clues, GEC, Multi-granularity Features
+**Keywords**: Chinese Grammatical Error Correction, Pre-trained Models, Linguistic Clues, GEC, Multi-granularity Features  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/](https://en.papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/)  
 
 ## TL;DR
 This paper proposes a Chinese grammatical error correction method that integrates pre-trained language models with multi-level linguistic clues (pinyin, glyphs, and dependency syntax). By explicitly injecting linguistic prior knowledge, it enhances the correction model's ability to identify and amend Chinese-specific error types.

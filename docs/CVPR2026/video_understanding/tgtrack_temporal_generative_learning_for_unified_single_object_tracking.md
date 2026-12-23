@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21290194c6bde81f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/tgtrack_temporal_generative_learning_for_unified_single_object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/tgtrack_temporal_generative_learning_for_unified_single_object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # TGTrack: Temporal Generative Learning for Unified Single Object Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_TGTrack_Temporal_Generative_Learning_for_Unified_Single_Object_Tracking_CVPR_2026_paper.html)  
 **Code**: https://github.com/wtg1/TGTrack  
 **Area**: Video Understanding / Single Object Tracking  
-**Keywords**: Single Object Tracking, Temporal Modeling, Generative Learning, Autoregressive Prediction, Unified Multi-modal Tracking
+**Keywords**: Single Object Tracking, Temporal Modeling, Generative Learning, Autoregressive Prediction, Unified Multi-modal Tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/tgtrack_temporal_generative_learning_for_unified_single_object_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/tgtrack_temporal_generative_learning_for_unified_single_object_tracking/)  
 
 ## TL;DR
 TGTrack introduces a parallel generative supervision task of "predicting the next frame" into a unified single object tracking framework. By utilizing an autoregressive generative decoder with gated fusion and polar temporal tokens, it converts traditional implicit and passive temporal modeling into explicit and active temporal learning, achieving SOTA results across 11 benchmarks in 5 modalities (e.g., 75.3% AUC on LaSOT).

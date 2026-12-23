@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b5297a48d4a16e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Stable is the Next Token? A Geometric View of LLM Prediction Stability
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3b5297a48d4a16e0
 **Code**: TBD  
 **Area**: Interpretability / LLM Prediction Robustness  
 **Keywords**: Prediction Stability, Output Embedding Geometry, Jacobian, Contextual Robustness, Prompt Engineering  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/](https://en.papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/)  
 
 ## TL;DR
 This paper proposes **Token Constraint Bound ($\delta$TCB)**—a geometric metric that quantifies how much the internal hidden state $h$ of an LLM can be perturbed before the next-token prediction changes significantly. It demonstrates that this bound is determined by the "probability-weighted dispersion" of the output embedding space relative to the current prediction distribution, revealing local prediction robustness invisible to perplexity or accuracy.

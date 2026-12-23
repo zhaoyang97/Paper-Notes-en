@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7def295dbed27bc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.00696](https://arxiv.org/abs/2411.00696)  
 **Code**: [https://github.com/HKU-MedAI/CTPD](https://github.com/HKU-MedAI/CTPD)  
 **Area**: Medical Informatics / Time Series  
-**Keywords**: Electronic Health Records, Cross-Modal Temporal Patterns, Slot Attention, Contrastive Learning, Clinical Prediction
+**Keywords**: Electronic Health Records, Cross-Modal Temporal Patterns, Slot Attention, Contrastive Learning, Clinical Prediction  
+**Web**: [https://en.papernotes.org/ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/](https://en.papernotes.org/ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/)  
 
 ## TL;DR
 A CTPD framework is proposed, which utilizes Slot Attention to discover cross-modality shared temporal prototype patterns from multimodal EHR data (irregular time series and clinical notes). Temporal semantics of both modalities are aligned via a TP-NCE contrastive loss, achieving SOTA performance on mortality prediction and phenotype classification tasks on MIMIC-III.

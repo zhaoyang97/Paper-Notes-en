@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e865b7f16e218851
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/mechanisms_of_prompt-induced_hallucination_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/mechanisms_of_prompt-induced_hallucination_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanisms of Prompt-Induced Hallucination in Vision–Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05201](https://arxiv.org/abs/2601.05201)  
 **Code**: https://github.com/michalg04/prompt-induced_hallucinations.git  
 **Area**: Hallucination Detection  
-**Keywords**: prompt-induced hallucination, attention head knockout, mean ablation, object counting, modality conflict
+**Keywords**: prompt-induced hallucination, attention head knockout, mean ablation, object counting, modality conflict  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/mechanisms_of_prompt-induced_hallucination_in_vision-language_models/](https://en.papernotes.org/ACL2026/hallucination/mechanisms_of_prompt-induced_hallucination_in_vision-language_models/)  
 
 ## TL;DR
 In controlled object counting tasks, prompt-induced hallucination (PIH)—where the model follows the prompt rather than the image—is localized to 3–10 attention heads in the **early layers** ($L0-1$) of LLaVA-OneVision, Qwen-VL, and Janus-Pro. Mean ablation of these heads, requiring no retraining, reduces prompt-following from 42–64% to <11% and restores true counting rates to 70–78%, while zero-shot transferring to color identification (PIH suppression of 40–95%).

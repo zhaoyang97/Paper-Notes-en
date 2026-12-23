@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a25793d5c48aba2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/weave_unleashing_and_benchmarking_the_in-context_interleaved_comprehension_and_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/weave_unleashing_and_benchmarking_the_in-context_interleaved_comprehension_and_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # WEAVE: Unleashing and Benchmarking the In-context Interleaved Comprehension and Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chow_WEAVE_Unleashing_and_Benchmarking_the_In-context_Interleaved_Comprehension_and_Generation_CVPR_2026_paper.html)  
 **Code**: https://weichow23.github.io/weave (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: Unified Multimodal Model, Interleaved Comprehension and Generation, Multi-turn Image Editing, Visual Memory, Benchmark
+**Keywords**: Unified Multimodal Model, Interleaved Comprehension and Generation, Multi-turn Image Editing, Visual Memory, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/weave_unleashing_and_benchmarking_the_in-context_interleaved_comprehension_and_g/](https://en.papernotes.org/CVPR2026/multimodal_vlm/weave_unleashing_and_benchmarking_the_in-context_interleaved_comprehension_and_g/)  
 
 ## TL;DR
 WEAVE constructs the first interleaved cross-modal comprehension and generation data suite for "multi-turn with historical context." It includes a 100k multi-turn dialogue training set (WEAVE-100k), a 100-question manually annotated benchmark (WEAVEBench), and a hybrid VLM evaluation framework. The study reveals that current unified multimodal models collectively fail at multi-turn image editing/generation requiring "visual memory," whereas fine-tuning with WEAVE-100k enables the emergence of visual memory capabilities.

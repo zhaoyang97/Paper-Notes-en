@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0c2d01adf03fabc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/incremental_object_keypoint_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/incremental_object_keypoint_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incremental Object Keypoint Learning (KAMP)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20248](https://arxiv.org/abs/2503.20248)  
 **Code**: None  
 **Area**: Model Compression / Incremental Learning  
-**Keywords**: Incremental keypoints, continual learning, spatial distillation, knowledge association, triangulation constraints
+**Keywords**: Incremental keypoints, continual learning, spatial distillation, knowledge association, triangulation constraints  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/incremental_object_keypoint_learning/](https://en.papernotes.org/CVPR2025/model_compression/incremental_object_keypoint_learning/)  
 
 ## TL;DR
 

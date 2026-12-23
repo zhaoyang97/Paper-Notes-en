@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 519461670d3ee3bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/tm-bsn_triangular-masked_blind-spot_network_for_real-world_self-supervised_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/tm-bsn_triangular-masked_blind-spot_network_for_real-world_self-supervised_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # TM-BSN: Triangular-Masked Blind-Spot Network for Real-World Self-Supervised Image Denoising
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04484](https://arxiv.org/abs/2604.04484)  
 **Code**: [https://github.com/parkjun210/TM-BSN](https://github.com/parkjun210/TM-BSN)  
 **Area**: Image Restoration / Self-Supervised Denoising  
-**Keywords**: Blind-Spot Network, Self-Supervised Denoising, Triangular-Masked Convolution, Spatially Correlated Noise, Knowledge Distillation
+**Keywords**: Blind-Spot Network, Self-Supervised Denoising, Triangular-Masked Convolution, Spatially Correlated Noise, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/tm-bsn_triangular-masked_blind-spot_network_for_real-world_self-supervised_image/](https://en.papernotes.org/CVPR2026/image_restoration/tm-bsn_triangular-masked_blind-spot_network_for_real-world_self-supervised_image/)  
 
 ## TL;DR
 

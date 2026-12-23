@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7b71f96638a184a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_efficiency/clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_efficiency/clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large Vision-Language Models
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 7b71f96638a184a3
 **Code**: https://github.com/sejong-rcv/LiteLVLM  
 **Area**: Multimodal VLM  
 **Keywords**: Visual Token Pruning, CLIP Similarity Reversal, Pixel-level Grounding, Training-free Inference Acceleration, Large Vision-Language Models  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_efficiency/clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/](https://en.papernotes.org/ICML2026/vlm_efficiency/clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/)  
 
 ## TL;DR
 

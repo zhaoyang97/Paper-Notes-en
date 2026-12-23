@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3a724a8037661998
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/beyond_success_refining_elegant_robot_manipulation_from_mixed-quality_data_via_j/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/beyond_success_refining_elegant_robot_manipulation_from_mixed-quality_data_via_j/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Success: Refining Elegant Robot Manipulation from Mixed-Quality Data via Just-in-Time Intervention
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3a724a8037661998
 **Code**: The paper claims to open-source code and benchmarks on GitHub, no explicit link provided (⚠️ refer to the original text)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: VLA, Robot Manipulation, Offline Reinforcement Learning, Mixed-Quality Data, Inference-time Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/beyond_success_refining_elegant_robot_manipulation_from_mixed-quality_data_via_j/](https://en.papernotes.org/CVPR2026/robotics/beyond_success_refining_elegant_robot_manipulation_from_mixed-quality_data_via_j/)  
 
 ## TL;DR
 Addressing the problem where Vision-Language-Action (VLA) policies learn "successful but non-elegant" behaviors from mixed-quality human demonstrations, this work avoids retraining the base policy. Instead, it trains an Elegance Critic offline (using Cal-QL to estimate the "elegance value" of actions) and triggers multi-candidate re-selection only during critical decision moments by monitoring Q-value fluctuations. This improves the Elegant Success Rate from approximately 50% to 67% in LIBERO-Elegant and real-world experiments (+23.7 pts on hardware).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea4297096279cb55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenHOI: Towards Object-Consistent Hand-Object Interaction with Temporally Balanced and Spatially Selective Object Injection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_GenHOI_Towards_Object-Consistent_Hand-Object_Interaction_with_Temporally_Balanced_and_Spatially_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://xuanhuang0.github.io/GenHOI/) (Code not open sourced)  
 **Area**: Video Generation / Digital Human / Hand-Object Interaction  
-**Keywords**: Hand-Object Interaction, Video Re-enactment, Head-Sliding RoPE, Spatial Attention Gating, Object Consistency
+**Keywords**: Hand-Object Interaction, Video Re-enactment, Head-Sliding RoPE, Spatial Attention Gating, Object Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/](https://en.papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/)  
 
 ## TL;DR
 GenHOI attaches a lightweight module of only 157M parameters (approx. 0.95%) to a pre-trained large video generation model (Wan-14B-I2V). By employing **Head-Sliding RoPE** (balancing the influence of reference object tokens across frames temporally) and **Spatial Attention Gating** (focusing object-conditioned attention on interaction zones spatially), it achieves natural hand-object interaction videos with consistent object appearance across frames in in-the-wild scenarios without damaging the base model's generalization. It significantly outperforms SOTA models like VACE and HOI-Swap in both self-re-enactment and cross-re-enactment metrics.

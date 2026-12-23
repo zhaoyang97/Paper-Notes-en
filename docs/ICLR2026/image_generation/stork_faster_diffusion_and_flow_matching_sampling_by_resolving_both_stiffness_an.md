@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a0fc7784f8960d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # STORK: Accelerating Diffusion and Flow Matching Sampling by Simultaneously Solving Stiffness and Structural Dependency
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CeOIVXMl4r](https://openreview.net/forum?id=CeOIVXMl4r)  
 **Code**: https://github.com/ZT220501/STORK  
 **Area**: Diffusion Models / Fast Sampling / Numerical Solvers  
-**Keywords**: Diffusion Models, Flow Matching, Training-free Sampling, Stabilized Runge-Kutta, Stiff ODE
+**Keywords**: Diffusion Models, Flow Matching, Training-free Sampling, Stabilized Runge-Kutta, Stiff ODE  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/](https://en.papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/)  
 
 ## TL;DR
 STORK introduces Stabilized Runge-Kutta (SRK) methods from numerical analysis—designed specifically for "stiff ODEs"—into diffusion and flow matching sampling. By utilizing Taylor expansion to compress the high Number of Function Evaluations (NFE) typical of SRK into "virtual NFEs," it yields a training-free solver that handles stiffness without structural dependence. At ultra-low budgets of 7–20 NFE, it consistently outperforms DPM-Solver++ and UniPC in FID.

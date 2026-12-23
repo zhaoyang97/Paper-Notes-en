@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2c9edd127022bf14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/correcting_hallucinations_in_news_summaries_exploration_of_self-correcting_llm_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/correcting_hallucinations_in_news_summaries_exploration_of_self-correcting_llm_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correcting Hallucinations in News Summaries: Exploration of Self-Correcting LLM Methods with External Knowledge
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 2c9edd127022bf14
 **Code**: [GitHub](https://github.com/jvladika/HalluCorrect)  
 **Area**: Hallucination Detection  
 **Keywords**: Hallucination Correction, Self-Correction, News Summarization, Search Engines, LLM Post-processing  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/correcting_hallucinations_in_news_summaries_exploration_of_self-correcting_llm_m/](https://en.papernotes.org/ACL2025/hallucination/correcting_hallucinations_in_news_summaries_exploration_of_self-correcting_llm_m/)  
 
 ## TL;DR
 

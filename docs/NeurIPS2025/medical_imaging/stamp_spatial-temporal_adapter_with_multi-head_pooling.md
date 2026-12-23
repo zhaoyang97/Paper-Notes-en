@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4d639e59220ce76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAMP: Spatial-Temporal Adapter with Multi-Head Pooling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10848](https://arxiv.org/abs/2511.10848)  
 **Code**: [https://github.com/autonlab/STAMP](https://github.com/autonlab/STAMP)  
 **Area**: EEG Signals / Foundation Model Adaptation
-**Keywords**: EEG Classification, TSFM Adapter, Spatial-Temporal Encoding, Multi-Head Pooling, Parameter Efficiency
+**Keywords**: EEG Classification, TSFM Adapter, Spatial-Temporal Encoding, Multi-Head Pooling, Parameter Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/](https://en.papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/)  
 
 ## TL;DR
 STAMP introduces a lightweight spatial-temporal adapter with only 750K parameters for Time Series Foundation Models (TSFMs). Through three sets of positional encodings (token/spatial/temporal), cross-gated MLP mixing, and multi-head attention pooling, it enables a frozen TSFM (e.g., MOMENT 385M) to compete with or surpass EEG-specific models with 29M parameters (CBraMod) across 8 EEG datasets, achieving 193% higher Kappa than CBraMod on BCIC-IV-2a.

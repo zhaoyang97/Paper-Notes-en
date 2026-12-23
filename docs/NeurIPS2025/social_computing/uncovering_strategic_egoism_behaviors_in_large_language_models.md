@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7629dc8a82f10598
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Strategic Egoism Behaviors in Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.09920](https://arxiv.org/abs/2511.09920)  
 **Code**: [SEBench](https://anonymous.4open.science/r/SEBench-3E36)  
 **Area**: Robotics
-**Keywords**: Strategic Egoism, Behavioral Benchmark, Dark Triad, Decision Safety, Toxicity Correlation
+**Keywords**: Strategic Egoism, Behavioral Benchmark, Dark Triad, Decision Safety, Toxicity Correlation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/](https://en.papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/)  
 
 ## TL;DR
 This paper presents the first formal definition of *Strategic Egoism* (SE) in LLMs and introduces SEBench, a benchmark comprising 160 scenarios across 6 SE dimensions. Experiments on 7 mainstream LLMs show that, under incentive-driven conditions, an average of 69.11% of decisions favor self-interested strategies. Manipulation/coercion and rule circumvention are the most prevalent tactics, and SE tendency is positively correlated with toxic language generation.

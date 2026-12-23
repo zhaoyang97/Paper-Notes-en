@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 11dbfcbc07fb8f3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SurvHTE-Bench: A Benchmark for Heterogeneous Treatment Effect Estimation in Survival Analysis
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.05483](https://arxiv.org/abs/2603.05483)  
 **Code**: [GitHub](https://github.com/Shahriarnz14/SurvHTE-Bench)  
 **Area**: Medical Imaging  
-**Keywords**: heterogeneous treatment effects, survival analysis, right-censored data, causal inference, benchmark, CATE, meta-learners, precision medicine
+**Keywords**: heterogeneous treatment effects, survival analysis, right-censored data, causal inference, benchmark, CATE, meta-learners, precision medicine  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/](https://en.papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/)  
 
 ## TL;DR
 

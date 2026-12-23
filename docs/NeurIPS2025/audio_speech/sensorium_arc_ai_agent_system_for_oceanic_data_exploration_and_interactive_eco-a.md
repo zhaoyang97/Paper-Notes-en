@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 63da8ffe28b3f980
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/sensorium_arc_ai_agent_system_for_oceanic_data_exploration_and_interactive_eco-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/sensorium_arc_ai_agent_system_for_oceanic_data_exploration_and_interactive_eco-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sensorium Arc: AI Agent System for Oceanic Data Exploration and Interactive Eco-Art
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.15997](https://arxiv.org/abs/2511.15997)  
 **Code**: None  
 **Area**: Human-Computer Interaction / Eco-Art / Multi-Agent Systems
-**Keywords**: Ocean data visualization, RAG, multi-agent LLM, interactive eco-art, conversational AI, immersive media
+**Keywords**: Ocean data visualization, RAG, multi-agent LLM, interactive eco-art, conversational AI, immersive media  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/sensorium_arc_ai_agent_system_for_oceanic_data_exploration_and_interactive_eco-a/](https://en.papernotes.org/NeurIPS2025/audio_speech/sensorium_arc_ai_agent_system_for_oceanic_data_exploration_and_interactive_eco-a/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f3a614fd6ce2159
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # FakeRadar: Probing Forgery Outliers to Detect Unknown Deepfake Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2512.14601](https://arxiv.org/abs/2512.14601)  
 **Code**: N/A  
 **Area**: Safety  
-**Keywords**: Deepfake Detection, Cross-Domain Generalization, Outlier Probing, Contrastive Learning, CLIP
+**Keywords**: Deepfake Detection, Cross-Domain Generalization, Outlier Probing, Contrastive Learning, CLIP  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/](https://en.papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/)  
 
 ## TL;DR
 This paper proposes FakeRadar, a deepfake video detection framework that actively generates outlier samples simulating unknown forgeries in the feature space via Forgery Outlier Probing, and designs an Outlier-Guided Tri-Training strategy with three-class optimization (Real/Fake/Outlier). FakeRadar significantly outperforms existing methods on cross-dataset and cross-manipulation evaluations.

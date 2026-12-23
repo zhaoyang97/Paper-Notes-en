@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0914e778ef55f01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeDance: A Dynamic Tool-integrated MLLM for Executable Visual Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.17312](https://arxiv.org/abs/2512.17312)  
 **Code**: [https://CodeDance-VL.github.io](https://CodeDance-VL.github.io)  
 **Area**: Multimodal VLM / Tool Use  
-**Keywords**: Executable Visual Reasoning, Tool Integration, Code Generation, Reinforcement Learning, Emergent Behavior
+**Keywords**: Executable Visual Reasoning, Tool Integration, Code Generation, Reinforcement Learning, Emergent Behavior  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/)  
 
 ## TL;DR
 CodeDance is proposed to utilize executable code as a universal solver for visual reasoning. The MLLM generates code to define, combine, and execute multiple tools, rendering intermediate visual results (bboxes, lines, and charts) to support a verifiable reasoning chain. Through RL training with a tool-call reward that balances exploration and efficiency, emergent behaviors—such as unseen tool combinations and cross-task transfer—are observed. The 7B model outperforms GPT-4o on benchmarks for counting, visual search, and chart QA.

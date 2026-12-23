@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f88c95ad98b3b40c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layered Image Vectorization via Semantic Simplification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.05404](https://arxiv.org/abs/2406.05404)  
 **Code**: None (implemented based on PyTorch + DiffVG)  
 **Area**: Image Generation / Model Compression  
-**Keywords**: Image Vectorization, Semantic Simplification, SDS Distillation, Layered Representation, SVG Generation
+**Keywords**: Image Vectorization, Semantic Simplification, SDS Distillation, Layered Representation, SVG Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/](https://en.papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/)  
 
 ## TL;DR
 This paper proposes a progressive image vectorization method that utilizes the feature-average effect of Score Distillation Sampling (SDS) to generate a sequence of step-by-step simplified images. This sequence guides the layered reconstruction of vectors from macro semantic structures to fine details, outperforming existing methods significantly in visual fidelity, semantic alignment, and compact layered representation.

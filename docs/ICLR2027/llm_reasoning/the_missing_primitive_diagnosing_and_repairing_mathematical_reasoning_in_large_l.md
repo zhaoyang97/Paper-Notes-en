@@ -14,6 +14,9 @@ content_hash: 2b7656e34c1bc92e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Missing Primitive: Diagnosing and Repairing Mathematical Reasoning in Large Language Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=PFjdmSCPA4](https://openreview.net/forum?id=PFjdmSCPA4)  
 **Code**: [https://taco-group.github.io/Math-Primitive/](https://taco-group.github.io/Math-Primitive/)  
 **Area**: LLM Reasoning  
-**Keywords**: Mathematical Reasoning, Mathematical Primitive, Structural Understanding Diagnosis, On-Policy Self-Distillation, Bounded Override
+**Keywords**: Mathematical Reasoning, Mathematical Primitive, Structural Understanding Diagnosis, On-Policy Self-Distillation, Bounded Override  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l/](https://en.papernotes.org/ICLR2027/llm_reasoning/the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l/)  
 
 ## TL;DR
 This paper introduces the Mathematical Primitive and the four-dimensional diagnostic benchmark Prim to show that independent structural discovery is the primary bottleneck in LLM mathematical reasoning, and proposes Absorb, a primitive-privileged on-policy self-distillation method with bounded override that improves average math benchmark accuracy by 2.42 to 4.48 points across Qwen3.5 scales.

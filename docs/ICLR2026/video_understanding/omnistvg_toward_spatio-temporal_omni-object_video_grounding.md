@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cdf6f094e043a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSTVG: Toward Spatio-Temporal Omni-Object Video Grounding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=azcQJtcYTE](https://openreview.net/forum?id=azcQJtcYTE)  
 **Code**: https://jellyyao3000.github.io/OmniSTVG/ (Project Page)  
 **Area**: Video Understanding / Multimodal Video Grounding  
-**Keywords**: Spatio-Temporal Video Grounding, Multi-Object Grounding, BOSTVG, OmniTube, Transformer
+**Keywords**: Spatio-Temporal Video Grounding, Multi-Object Grounding, BOSTVG, OmniTube, Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/](https://en.papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/)  
 
 ## TL;DR
 This paper extends the classic task of "Spatio-Temporal Video Grounding (STVG) grounding only a single target" to OmniSTVG—grounding **all** targets (including interacting objects) mentioned in a text query. It proposes the first large-scale benchmark BOSTVG (10,018 videos, 287 categories, 1–10 targets) and a DETR-based method, OmniTube, which outperforms existing STVG methods adapted for this task across all metrics.

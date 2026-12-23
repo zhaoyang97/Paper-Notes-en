@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ea82a5677808aca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/torch-uncertainty_a_deep_learning_framework_for_uncertainty_quantification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/torch-uncertainty_a_deep_learning_framework_for_uncertainty_quantification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Torch-Uncertainty: A Deep Learning Framework for Uncertainty Quantification
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.10282](https://arxiv.org/abs/2511.10282)  
 **Code**: [GitHub](https://github.com/ENSTA-U2IS-AI/Torch-Uncertainty)  
 **Area**: Image Segmentation
-**Keywords**: Uncertainty Quantification, PyTorch Framework, Deep Ensembles, Semantic Segmentation, Calibration
+**Keywords**: Uncertainty Quantification, PyTorch Framework, Deep Ensembles, Semantic Segmentation, Calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/torch-uncertainty_a_deep_learning_framework_for_uncertainty_quantification/](https://en.papernotes.org/NeurIPS2025/segmentation/torch-uncertainty_a_deep_learning_framework_for_uncertainty_quantification/)  
 
 ## TL;DR
 

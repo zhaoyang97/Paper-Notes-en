@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58c20afcea9ac30e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-guided Feature Disentanglement for Cross-modal Gait Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Text-guided_Feature_Disentanglement_for_Cross-modal_Gait_Recognition_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding / Cross-modal Gait Recognition  
-**Keywords**: Gait Recognition, LiDAR-Camera Cross-modal, Feature Disentanglement, CLIP, Text Prior
+**Keywords**: Gait Recognition, LiDAR-Camera Cross-modal, Feature Disentanglement, CLIP, Text Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/](https://en.papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/)  
 
 ## TL;DR
 This work generates a "modality+view"-aware gait text dictionary using LLMs and leverages CLIP to use text as semantic anchors for guiding visual feature disentanglement. It decomposes gait features from LiDAR and camera modalities into "modality-specific" and "modality-shared" components, performing retrieval using only the shared features. This approach achieves new SOTA results on the SUSTech1K and FreeGait benchmarks (e.g., FreeGait 3D→2D Rank-1 increases from 43.3 to 57.9).

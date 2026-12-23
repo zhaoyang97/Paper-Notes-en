@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90bb009412761ee0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/labelany3d_label_any_object_3d_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/labelany3d_label_any_object_3d_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # LabelAny3D: Label Any Object 3D in the Wild
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.01676](https://arxiv.org/abs/2601.01676)  
 **Code**: [Project Page](https://uva-computer-vision-lab.github.io/LabelAny3D/)  
 **Area**: Autonomous Driving
-**Keywords**: 3D annotation, monocular 3D detection, open-vocabulary, automatic annotation, foundation models
+**Keywords**: 3D annotation, monocular 3D detection, open-vocabulary, automatic annotation, foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/labelany3d_label_any_object_3d_in_the_wild/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/labelany3d_label_any_object_3d_in_the_wild/)  
 
 ## TL;DR
 

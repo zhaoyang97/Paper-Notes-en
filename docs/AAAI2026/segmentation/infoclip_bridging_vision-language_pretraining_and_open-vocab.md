@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f050400da8c88d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoCLIP: Bridging Vision-Language Pretraining and Open-Vocabulary Semantic Segmentation via Information-Theoretic Alignment Transfer
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.15967](https://arxiv.org/abs/2511.15967)  
 **Code**: [https://muyaoyuan.github.io/InfoCLIP-Page](https://muyaoyuan.github.io/InfoCLIP-Page)  
 **Area**: Semantic Segmentation / Multimodal VLM
-**Keywords**: Open-vocabulary semantic segmentation, CLIP fine-tuning, information bottleneck, mutual information distillation, modality alignment
+**Keywords**: Open-vocabulary semantic segmentation, CLIP fine-tuning, information bottleneck, mutual information distillation, modality alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/](https://en.papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/)  
 
 ## TL;DR
 This paper proposes InfoCLIP, which adopts an information-theoretic perspective to design two objectives—information bottleneck compression and mutual information distillation—to remove noise in pretrained pixel-text alignment and preserve semantic alignment knowledge during CLIP fine-tuning. InfoCLIP achieves state-of-the-art results across six open-vocabulary semantic segmentation benchmarks (A-847: 16.6, A-150: 38.5, PC-59: 63.5 mIoU) while introducing only 0.53M additional parameters and negligible computational overhead.

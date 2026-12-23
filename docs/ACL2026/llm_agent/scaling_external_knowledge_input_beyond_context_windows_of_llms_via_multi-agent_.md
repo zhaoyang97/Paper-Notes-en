@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8307bf0cd3e9cda3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling External Knowledge Input Beyond Context Windows of LLMs via Multi-Agent Collaboration
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.21471](https://arxiv.org/abs/2505.21471)  
 **Code**: [GitHub](https://github.com/THUNLP-MT/ExtAgents)  
 **Area**: LLM Agent  
-**Keywords**: Context Window Extension, Multi-Agent Collaboration, External Knowledge Scaling, Multi-hop QA, Knowledge Synchronization
+**Keywords**: Context Window Extension, Multi-Agent Collaboration, External Knowledge Scaling, Multi-hop QA, Knowledge Synchronization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/](https://en.papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/)  
 
 ## TL;DR
 

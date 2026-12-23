@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a60d1894054d61a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/groce_graph-guided_online_concept_erasure_for_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/groce_graph-guided_online_concept_erasure_for_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GrOCE: Graph-Guided Online Concept Erasure for Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2511.12968](https://arxiv.org/abs/2511.12968)  
 **Code**: Available  
 **Area**: Image Generation  
-**Keywords**: Concept Erasure, Diffusion Models, Semantic Graph, Training-free, Online Inference
+**Keywords**: Concept Erasure, Diffusion Models, Semantic Graph, Training-free, Online Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/groce_graph-guided_online_concept_erasure_for_text-to-image_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/groce_graph-guided_online_concept_erasure_for_text-to-image_diffusion_models/)  
 
 ## TL;DR
 GrOCE introduces a training-free concept erasure framework based on dynamic semantic graphs. By integrating three synergistic components—semantic graph construction, adaptive cluster identification, and selective severance—it achieves precise, context-aware online removal of target concepts within text-to-image diffusion models.

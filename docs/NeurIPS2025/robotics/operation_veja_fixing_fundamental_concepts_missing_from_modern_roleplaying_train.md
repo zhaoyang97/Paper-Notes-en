@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f99a5501edf2646
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/operation_veja_fixing_fundamental_concepts_missing_from_modern_roleplaying_train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/operation_veja_fixing_fundamental_concepts_missing_from_modern_roleplaying_train/) for clean math rendering, diagrams, and cross-venue search.
+
 # Operation Veja: Fixing Fundamental Concepts Missing from Modern Roleplaying Training Paradigms
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.06039](https://arxiv.org/abs/2601.06039)  
 **Code**: [GitHub](https://github.com/HyouinKyoumaIRL/Operation-Veja)  
 **Area**: Robotics
-**Keywords**: Role-playing, VEJA framework, value-conflicted reasoning, data curation, character consistency
+**Keywords**: Role-playing, VEJA framework, value-conflicted reasoning, data curation, character consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/operation_veja_fixing_fundamental_concepts_missing_from_modern_roleplaying_train/](https://en.papernotes.org/NeurIPS2025/robotics/operation_veja_fixing_fundamental_concepts_missing_from_modern_roleplaying_train/)  
 
 ## TL;DR
 

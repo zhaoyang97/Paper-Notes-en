@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f99ac503ebf34cfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnCLe: Towards Scalable Dynamic Causal Discovery in Non-Linear Temporal Systems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03168](https://arxiv.org/abs/2511.03168)  
 **Code**: [GitHub](https://github.com/etigerstudio/uncle-causal-discovery)  
 **Area**: Causal Discovery / Time Series Analysis
-**Keywords**: dynamic causal discovery, time series, Granger causality, temporal perturbation, nonlinear systems
+**Keywords**: dynamic causal discovery, time series, Granger causality, temporal perturbation, nonlinear systems  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/](https://en.papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/)  
 
 ## TL;DR
 

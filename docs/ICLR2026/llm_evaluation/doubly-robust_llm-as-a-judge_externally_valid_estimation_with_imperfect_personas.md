@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3e22fef86bc4e4ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doubly-Robust LLM-as-a-Judge: Externally Valid Estimation with Imperfect Personas
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3e22fef86bc4e4ea
 **Code**: [lguerdan/doubly-robust-llm-judge](https://github.com/lguerdan/doubly-robust-llm-judge)  
 **Area**: LLM Evaluation  
 **Keywords**: LLM-as-a-Judge, Doubly-Robust Estimation, External Validity, Persona Prompting, Evaluation Sampling Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/](https://en.papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/)  
 
 ## TL;DR
 Proposes a doubly-robust estimation framework that combines imperfect LLM persona ratings with biased human ratings to produce statistically valid quality estimates of GenAI systems even when covariate shift and selection bias coexist.

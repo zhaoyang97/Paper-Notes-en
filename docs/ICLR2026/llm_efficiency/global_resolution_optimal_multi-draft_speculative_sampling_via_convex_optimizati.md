@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 40d17f56a4a5ab68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 40d17f56a4a5ab68
 **Code**: To be confirmed  
 **Area**: LLM Inference Acceleration / Speculative Sampling  
 **Keywords**: Speculative sampling, multi-draft, optimal transport, convex optimization, polymatroid, max-flow  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/](https://en.papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/)  
 
 ## TL;DR
 This paper provides the first efficient algorithm for the **exact solution of the Optimal Transport (OT) verification criterion** in multi-draft speculative sampling. It simplifies the exponential-scale Optimal Transport Linear Programming (OTLP) into a convex minimization problem with at most $V$ variables, achieving a 90% acceptance rate with a per-token overhead under 100 ms under the i.i.d. draft setting.

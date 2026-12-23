@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 04c9a536334ce5e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImageDoctor: Diagnosing Text-to-Image Generation via Grounded Image Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 04c9a536334ce5e0
 **Project Page**: [https://image-doctor.github.io/](https://image-doctor.github.io/)  
 **Area**: Image Generation / T2I Evaluation / Preference Modeling  
 **Keywords**: Text-to-Image Evaluation, Human Preference Model, Multi-dimensional Scoring, Defect Heatmap, GRPO, Dense Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/](https://en.papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/)  
 
 ## TL;DR
 ImageDoctor upgrades text-to-image (T2I) quality evaluation from "providing a single score" to "clinical diagnosis." Built on a Multimodal Large Language Model (MLLM), it follows a "look-think-predict" workflow to locate defect regions, perform reasoning, and output four-dimensional scores (alignment, aesthetics, plausibility, overall) along with pixel-level defect heatmaps. This dense feedback is integrated into DenseFlow-GRPO as a reward, improving T2I model preference alignment by approximately 10% compared to scalar rewards.

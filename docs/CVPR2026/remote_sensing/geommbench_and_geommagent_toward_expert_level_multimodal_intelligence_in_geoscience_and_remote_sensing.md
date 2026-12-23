@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ad7c5c9157bc24a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/geommbench_and_geommagent_toward_expert_level_multimodal_intelligence_in_geoscience_and_remote_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/geommbench_and_geommagent_toward_expert_level_multimodal_intelligence_in_geoscience_and_remote_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.08896](https://arxiv.org/abs/2604.08896)  
 **Code**: [https://geo-mm-agi.github.io](https://geo-mm-agi.github.io)  
 **Area**: Remote Sensing / Multimodal Benchmark  
-**Keywords**: geoscience, remote sensing, benchmark, multi-agent, MLLM evaluation
+**Keywords**: geoscience, remote sensing, benchmark, multi-agent, MLLM evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/geommbench_and_geommagent_toward_expert_level_multimodal_intelligence_in_geoscience_and_remote_sensing/](https://en.papernotes.org/CVPR2026/remote_sensing/geommbench_and_geommagent_toward_expert_level_multimodal_intelligence_in_geoscience_and_remote_sensing/)  
 
 ## TL;DR
 

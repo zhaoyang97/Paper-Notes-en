@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 906aefbcafa2284e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/) for clean math rendering, diagrams, and cross-venue search.
+
 # SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 906aefbcafa2284e
 **Code**: To be released  
 **Area**: Remote Sensing Cross-view Generation / Satellite-to-Ground Scene Generation  
 **Keywords**: Satellite-to-ground generation, multiview consistency, panorama generation, triplane representation, epipolar-constrained attention  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/](https://en.papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/)  
 
 ## TL;DR
 Starting from a single satellite image and predefined ground camera trajectories, SatDreamer360 utilizes triplane scene representations, ray-guided pixel attention, and panoramic epipolar-constrained temporal attention to generate geometrically aligned and cross-frame consistent 360° ground panorama sequences within a diffusion model, outperforming Sat2Density, ControlS2S, and EscherNet on the newly constructed VIGOR++ benchmark.

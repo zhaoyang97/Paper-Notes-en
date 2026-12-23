@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f40f16450eebead6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expectation Consistency Loss: Rethink Confidence Calibration under Covariate Shift
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: f40f16450eebead6
 **Code**: https://github.com/NeuroDong/ECL (Available)  
 **Area**: AI Safety / Confidence Calibration / Covariate Shift  
 **Keywords**: Confidence calibration, covariate shift, expectation consistency, unsupervised domain adaptation, mini-batch trainable  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/](https://en.papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/)  
 
 ## TL;DR
 ECL demonstrates that full alignment of input distributions $P_s(X) = P_t(X)$ is not a necessary condition for calibration under covariate shift. Instead, it is sufficient that the "conditional expectation of $P(Y_k=1|X)$ on each confidence level set is consistent across domains." Based on this, the authors construct ECL, a differentiable loss with unbiased mini-batch gradients that is universal for canonical, class-wise, and top-label calibration.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0e1ae78b8935ffa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/layer-wise_quantization_for_quantized_optimistic_dual_averaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/layer-wise_quantization_for_quantized_optimistic_dual_averaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layer-wise Quantization for Quantized Optimistic Dual Averaging
 
 **Conference**: ICML2025  
 **arXiv**: [2505.14371](https://arxiv.org/abs/2505.14371)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Layer-wise quantization, variational inequality, optimistic dual averaging, GAN training, communication efficiency
+**Keywords**: Layer-wise quantization, variational inequality, optimistic dual averaging, GAN training, communication efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/layer-wise_quantization_for_quantized_optimistic_dual_averaging/](https://en.papernotes.org/ICML2025/optimization/layer-wise_quantization_for_quantized_optimistic_dual_averaging/)  
 
 ## TL;DR
 Applying layer-wise quantization (assigning different quantization schemes to different layers) and the Quantized Optimistic Dual Averaging (QODA) algorithm achieves competitive convergence rates on monotone variational inequalities, yielding a 150% end-to-end acceleration in distributed WGAN training.

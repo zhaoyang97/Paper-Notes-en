@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c9b1093ede70b9be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c9b1093ede70b9be
 **Code**: https://github.com/1mocat/RedCodeAgent  
 **Area**: Agent / LLM Security  
 **Keywords**: Code agent, automated red-teaming, jailbreak attack, memory module, sandbox evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/](https://en.papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/)  
 
 ## TL;DR
 RedCodeAgent is the first fully automated red-teaming agent designed specifically for "code agents." It utilizes a memory module to accumulate successful experiences, a toolbox combining general jailbreak and code-substitution tools, and real execution evaluations within Docker sandboxes. By adaptively selecting and combining tools, it achieves higher attack success rates and lower refusal rates than single-method approaches across multiple benchmarks, programming languages, and commercial agents (e.g., Cursor, Codeium).

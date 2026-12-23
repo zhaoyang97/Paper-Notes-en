@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af4bf0c395fc706a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-Guided One-Step Diffusion Model for Nighttime Flare Removal
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_Language-Guided_One-Step_Diffusion_Model_for_Nighttime_Flare_Removal_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Restoration / Nighttime Flare Removal  
-**Keywords**: Nighttime Flare Removal, One-step Diffusion, Vision-Language Model, Semantic Distillation, Data Synthesis
+**Keywords**: Nighttime Flare Removal, One-step Diffusion, Vision-Language Model, Semantic Distillation, Data Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/](https://en.papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/)  
 
 ## TL;DR
 Addressing the issue where nighttime flares from strong light sources occlude local areas and existing methods lack semantic priors for these regions—leading to artifacts or lost details—this paper introduces Flare-VLM, the first flare-specific Vision-Language Model. Flare-VLM outputs structured descriptions to guide a one-step diffusion model for reconstruction in a single forward pass. Furthermore, it proposes Semantic-Aware Distribution Distillation (SADD) to concentrate noise in flare regions and an instruction-driven data synthesis pipeline for realistic training data. This approach outperforms existing methods in both restoration quality and downstream detection.

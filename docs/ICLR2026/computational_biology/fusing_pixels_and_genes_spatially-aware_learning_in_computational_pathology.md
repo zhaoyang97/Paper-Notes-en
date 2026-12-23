@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b06111e239d8ce6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fusing Pixels and Genes: Spatially-Aware Learning in Computational Pathology
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.13944](https://arxiv.org/abs/2602.13944)  
 **Code**: [https://github.com/Hanminghao/STAMP](https://github.com/Hanminghao/STAMP)  
 **Area**: Computational Biology  
-**Keywords**: Spatial Transcriptomics, Computational Pathology, Multimodal Pretraining, Gene Expression, Contrastive Learning
+**Keywords**: Spatial Transcriptomics, Computational Pathology, Multimodal Pretraining, Gene Expression, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology/](https://en.papernotes.org/ICLR2026/computational_biology/fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 73f77dd7326ae4f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_weak_supervision_mllms-guided_graded_knowledge_distillation_for_unsupervi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_weak_supervision_mllms-guided_graded_knowledge_distillation_for_unsupervi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Weak Supervision: MLLMs-Guided Graded Knowledge Distillation for Unsupervised Camouflaged Object Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 73f77dd7326ae4f1
 **Code**: None (Paper claims it will be released)  
 **Area**: Multimodal VLM / Camouflaged Object Detection / Knowledge Distillation  
 **Keywords**: Unsupervised Camouflaged Object Detection, MLLM, SAM, Chain-of-Thought, Graded Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_weak_supervision_mllms-guided_graded_knowledge_distillation_for_unsupervi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_weak_supervision_mllms-guided_graded_knowledge_distillation_for_unsupervi/)  
 
 ## TL;DR
 Addressing the two major pain points of Unsupervised Camouflaged Object Detection (UCOD)—"weak supervision signals" and "poor utilization of pseudo-labels"—this paper employs a frozen teacher model composed of MLLM and SAM to generate high-quality pseudo-labels. Through a trio of designs—Camouflage-Aware Chain-of-Thought (CA-CoT), Graded Mask Evaluator (GME), and Graded Knowledge Distillation (GKD)—it ensures pseudo-label quality and distills knowledge based on quality differences to a student network. This approach significantly outperforms existing UCOD methods and demonstrates strong performance in zero-shot settings.

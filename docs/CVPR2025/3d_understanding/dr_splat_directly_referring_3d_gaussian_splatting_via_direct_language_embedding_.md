@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ceb60381b47ac7bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/dr_splat_directly_referring_3d_gaussian_splatting_via_direct_language_embedding_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/dr_splat_directly_referring_3d_gaussian_splatting_via_direct_language_embedding_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dr. Splat: Directly Referring 3D Gaussian Splatting via Direct Language Embedding Registration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.16652](https://arxiv.org/abs/2502.16652)  
 **Code**: [https://drsplat.github.io/](https://drsplat.github.io/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary 3D understanding, 3D Gaussian Splatting, CLIP embeddings, Product Quantization, Feature registration, Semantic segmentation, 3D grounding
+**Keywords**: Open-vocabulary 3D understanding, 3D Gaussian Splatting, CLIP embeddings, Product Quantization, Feature registration, Semantic segmentation, 3D grounding  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/dr_splat_directly_referring_3d_gaussian_splatting_via_direct_language_embedding_/](https://en.papernotes.org/CVPR2025/3d_understanding/dr_splat_directly_referring_3d_gaussian_splatting_via_direct_language_embedding_/)  
 
 ## TL;DR
 

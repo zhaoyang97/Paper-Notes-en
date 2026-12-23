@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cfba3b02125dfbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/diagnosing_and_addressing_pitfalls_in_kg-rag_datasets_toward_more_reliable_bench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/diagnosing_and_addressing_pitfalls_in_kg-rag_datasets_toward_more_reliable_bench/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing and Addressing Pitfalls in KG-RAG Datasets: Toward More Reliable Benchmarking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23495](https://arxiv.org/abs/2505.23495)  
 **Code**: [https://github.com/liangliang6v6/KGQAGen](https://github.com/liangliang6v6/KGQAGen)  
 **Area**: NLP Understanding / Knowledge Graphs
-**Keywords**: KG-RAG, KGQA Benchmarking, Dataset Quality Auditing, SPARQL Validation, Multi-hop Reasoning
+**Keywords**: KG-RAG, KGQA Benchmarking, Dataset Quality Auditing, SPARQL Validation, Multi-hop Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/diagnosing_and_addressing_pitfalls_in_kg-rag_datasets_toward_more_reliable_bench/](https://en.papernotes.org/NeurIPS2025/graph_learning/diagnosing_and_addressing_pitfalls_in_kg-rag_datasets_toward_more_reliable_bench/)  
 
 ## TL;DR
 A systematic audit of 16 KGQA datasets reveals an average factual correctness of only 57% (WebQSP: 52%, MetaQA: 20%). The paper proposes KGQAGen, a framework that constructs high-quality multi-hop QA datasets via LLM-guided subgraph expansion and automatic SPARQL validation, yielding KGQAGen-10k with 96.3% accuracy. The study further demonstrates that the primary bottleneck in KG-RAG lies in retrieval rather than reasoning.

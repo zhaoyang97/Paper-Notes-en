@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45bd6b476358e040
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Vision-Language Models Get Lost in Attention
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05668](https://arxiv.org/abs/2605.05668)  
 **Code**: Public  
 **Area**: Multimodal VLM / Interpretability  
-**Keywords**: LVLM Interpretability, Attention Redundancy, Information Theory, Subspace Analysis, Attention Replacement
+**Keywords**: LVLM Interpretability, Attention Redundancy, Information Theory, Subspace Analysis, Attention Replacement  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/](https://en.papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/)  
 
 ## TL;DR
 This paper quantitatively diagnoses the residual streams of LVLMs using a geometric information theory framework of "Information Complexity (eRank) + Subspace Support." It finds that Attention primarily performs intra-subspace reconfiguration while FFN injects new semantic dimensions. More surprisingly, replacing learned attention weights with Gaussian noise maintains or even improves performance on most vision tasks, revealing severe mismatch and redundancy in contemporary LVLM visual attention.

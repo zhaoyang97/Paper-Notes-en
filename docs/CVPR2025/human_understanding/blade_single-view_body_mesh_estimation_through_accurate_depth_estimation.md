@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0a69e2d6e0bbfdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BLADE: Single-view Body Mesh Learning through Accurate Depth Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08640](https://arxiv.org/abs/2412.08640)  
 **Code**: [Project Page](https://research.nvidia.com/labs/amri/projects/blade/)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Perspective Projection Parameter Estimation, Depth Estimation, Close-range Human Reconstruction, SMPL-X
+**Keywords**: Human Mesh Recovery, Perspective Projection Parameter Estimation, Depth Estimation, Close-range Human Reconstruction, SMPL-X  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/)  
 
 ## TL;DR
 

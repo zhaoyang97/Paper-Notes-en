@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 2859b45d219a3961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal VC Dimension of Contrastive Learning With Margin
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38834](https://arxiv.org/abs/2609.38834)  
 **OpenReview**: [https://openreview.net/forum?id=cRvwvthrBO](https://openreview.net/forum?id=cRvwvthrBO)  
 **Area**: Learning Theory  
-**Keywords**: contrastive learning, VC dimension, margin generalization, random projection, sample complexity
+**Keywords**: contrastive learning, VC dimension, margin generalization, random projection, sample complexity  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/](https://en.papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/)  
 
 ## TL;DR
 By pairing a 1D random Gaussian projection rounding argument with a 1D Rademacher complexity anti-fitting bound, this paper resolves an open problem of Alon et al. (2024) and proves that the VC dimension of contrastive learning with margin $\alpha$ is tightly $\Theta(\max\{n/\alpha^2, n\})$, removing both the $\log n$ factor and any dependence on the embedding dimension $d$.

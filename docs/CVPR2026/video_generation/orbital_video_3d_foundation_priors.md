@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be489ab8e78b2aa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Realistic and Consistent Orbital Video Generation via 3D Foundation Priors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.12309](https://arxiv.org/abs/2604.12309)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Orbital Video Generation, 3D Priors, Video Diffusion, Multi-view Consistency, Shape Realism
+**Keywords**: Orbital Video Generation, 3D Priors, Video Diffusion, Multi-view Consistency, Shape Realism  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/](https://en.papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/)  
 
 ## TL;DR
 

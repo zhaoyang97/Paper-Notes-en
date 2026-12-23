@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1309d806a5926d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-aware MoILE: Hierarchical-Task-Aware Multi-modal Mixture of Incremental LoRA Experts for Embodied Continual Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04595](https://arxiv.org/abs/2506.04595)  
 **Code**: None  
 **Area**: Robotics / Continual Learning  
-**Keywords**: Embodied Continual Learning, MoE-LoRA, SVD Orthogonal Training, Task Clustering, Catastrophic Forgetting
+**Keywords**: Embodied Continual Learning, MoE-LoRA, SVD Orthogonal Training, Task Clustering, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/](https://en.papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/)  
 
 ## TL;DR
 This paper proposes a Hierarchical Embodied Continual Learning (HEC) setting, which divides agent learning into high-level instructions and low-level actions. It designs the Task-aware MoILE method—which automatically identifies tasks through cross-modal clustering, selects LoRA experts using dual routers, and retains past knowledge via SVD orthogonal training. It reduces the forgetting rate to 3.37% across 5 incremental learning scenarios (vs. 7.44% for the previous SOTA).

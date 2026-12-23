@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58223c31fe51a45f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_chain-of-thought_reasoning_with_critical_representation_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_chain-of-thought_reasoning_with_critical_representation_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Chain-of-Thought Reasoning with Critical Representation Fine-tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.10085](https://arxiv.org/abs/2507.10085)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Representation Fine-tuning, Chain-of-Thought, Parameter-Efficient Fine-Tuning, Information Flow Analysis, Critical Representation
+**Keywords**: Representation Fine-tuning, Chain-of-Thought, Parameter-Efficient Fine-Tuning, Information Flow Analysis, Critical Representation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_chain-of-thought_reasoning_with_critical_representation_fine-tuning/](https://en.papernotes.org/ACL2025/llm_reasoning/enhancing_chain-of-thought_reasoning_with_critical_representation_fine-tuning/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c071fb5bab710393
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # A New Approach to Controlling Linear Dynamical Systems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BQIzu1T6F0](https://openreview.net/forum?id=BQIzu1T6F0)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Online Control  
-**Keywords**: Online nonstochastic control, spectral filtering, Hankel matrix, regret bound, convex relaxation
+**Keywords**: Online nonstochastic control, spectral filtering, Hankel matrix, regret bound, convex relaxation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/](https://en.papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/)  
 
 ## TL;DR
 This paper proposes Online Spectral Control (OSC): the control problem of linear dynamical systems under adversarial perturbations is transformed via convex relaxation using a set of system-independent "spectral filters" (eigenvectors of a specific Hankel matrix). While maintaining an optimal regret of $\tilde O(\gamma^{-4}\sqrt T)$, it reduces the per-step runtime dependency on the stability margin $\gamma$ from polynomial $O(\gamma^{-1})$ to logarithmic $O(\mathrm{polylog}(1/\gamma))$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d481d2e222f7f7f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/language_model_behavioral_phases_are_consistent_across_archi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/language_model_behavioral_phases_are_consistent_across_archi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Model Behavioral Phases are Consistent Across Architecture, Training Data, and Scale
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24963](https://arxiv.org/abs/2510.24963)  
 **Code**: [https://github.com/jmichaelov/lm-behavioral-phases](https://github.com/jmichaelov/lm-behavioral-phases)  
 **Area**: LLM Pre-training
-**Keywords**: language model training dynamics, n-gram behavioral phases, cross-architecture consistency, pre-training analysis, semantic similarity
+**Keywords**: language model training dynamics, n-gram behavioral phases, cross-architecture consistency, pre-training analysis, semantic similarity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/language_model_behavioral_phases_are_consistent_across_archi/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/language_model_behavioral_phases_are_consistent_across_archi/)  
 
 ## TL;DR
 

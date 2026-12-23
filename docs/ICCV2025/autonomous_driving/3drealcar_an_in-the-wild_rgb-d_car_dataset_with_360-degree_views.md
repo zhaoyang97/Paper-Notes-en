@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3b7c939bef41e333
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DRealCar: An In-the-wild RGB-D Car Dataset with 360-degree Views
 
 **Conference**: ICCV 2025
 **arXiv**: [2406.04875](https://arxiv.org/abs/2406.04875)  
 **Code**: N/A (dataset project)  
 **Area**: Autonomous Driving
-**Keywords**: 3D vehicle dataset, RGB-D, 360-degree views, 3D reconstruction, autonomous driving
+**Keywords**: 3D vehicle dataset, RGB-D, 360-degree views, 3D reconstruction, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/](https://en.papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/)  
 
 ## TL;DR
 This paper presents 3DRealCar, the first large-scale real-world 3D vehicle dataset comprising 2,500 vehicles from 100+ brands, each with approximately 200 high-resolution 360-degree RGB-D views captured under three lighting conditions (standard, reflective, and low-light), along with 13-category vehicle parsing annotations, supporting tasks including 3D reconstruction, detection, and generation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2163ddbaba07478d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.21051](https://arxiv.org/abs/2505.21051)  
 **Code**: [GitHub](https://github.com/liyan2015/SHE-LoRA)  
 **Area**: AI Security/Privacy Protection  
-**Keywords**: Federated Learning, Homomorphic Encryption, LoRA, Privacy Protection, Heterogeneous Devices
+**Keywords**: Federated Learning, Homomorphic Encryption, LoRA, Privacy Protection, Heterogeneous Devices  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/](https://en.papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/)  
 
 ## TL;DR
 SHE-LoRA is proposed to combine Selective Homomorphic Encryption (SHE) with LoRA for cross-device federated LLM fine-tuning. It employs column-level encryption subset negotiation based on parameter sensitivity, column-swapping for parameter obfuscation, and column-aware adaptive aggregation. While maintaining model performance comparable to non-private baselines, it reduces communication overhead by 99.71% and encryption time by 99.87%, completely resisting the SOTA gradient inversion attack DAGER.

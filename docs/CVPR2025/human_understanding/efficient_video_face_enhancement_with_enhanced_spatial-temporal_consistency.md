@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5446c22bd7babcdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/efficient_video_face_enhancement_with_enhanced_spatial-temporal_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/efficient_video_face_enhancement_with_enhanced_spatial-temporal_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Video Face Enhancement with Enhanced Spatial-Temporal Consistency
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16468](https://arxiv.org/abs/2411.16468)  
 **Code**: [https://github.com/Dixin-Lab/BFVR-STC](https://github.com/Dixin-Lab/BFVR-STC)  
 **Area**: Human Understanding / Video Understanding  
-**Keywords**: Blind Face Video Restoration, Spatial-Temporal Codebook, 3D-VQGAN, Deflickering, Video Enhancement
+**Keywords**: Blind Face Video Restoration, Spatial-Temporal Codebook, 3D-VQGAN, Deflickering, Video Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/efficient_video_face_enhancement_with_enhanced_spatial-temporal_consistency/](https://en.papernotes.org/CVPR2025/human_understanding/efficient_video_face_enhancement_with_enhanced_spatial-temporal_consistency/)  
 
 ## TL;DR
 

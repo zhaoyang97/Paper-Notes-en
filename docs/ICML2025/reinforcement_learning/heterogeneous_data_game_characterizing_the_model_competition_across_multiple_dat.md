@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ead8fb51af2949f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Data Game: Characterizing the Model Competition Across Multiple Data Sources
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.07688](https://arxiv.org/abs/2505.07688)  
 **Code**: None  
 **Area**: Reinforcement Learning / Game Theory  
-**Keywords**: Data Heterogeneity, Nash Equilibrium, Game Theory, ML Market Competition, Choice Models
+**Keywords**: Data Heterogeneity, Nash Equilibrium, Game Theory, ML Market Competition, Choice Models  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/](https://en.papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/)  
 
 ## TL;DR
 This paper proposes the Heterogeneous Data Game (HD-Game) framework, applying game theory to analyze the competitive behavior of multiple ML model providers over heterogeneous data sources. It uncovers three pure strategy Nash equilibrium (PNE) patterns—non-existence, homogenization, and heterogenization—and provides sufficient/necessary conditions for the existence of each type.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 423808ac5b1a28f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/healsplit_towards_self-healing_through_adversarial_distillation_in_split_federat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/healsplit_towards_self-healing_through_adversarial_distillation_in_split_federat/) for clean math rendering, diagrams, and cross-venue search.
+
 # HealSplit: Towards Self-Healing through Adversarial Distillation in Split Federated Learning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.11240](https://arxiv.org/abs/2511.11240)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Split Federated Learning, Data Poisoning Attacks, Topology Anomaly Detection, Adversarial Distillation, Self-Healing Defense
+**Keywords**: Split Federated Learning, Data Poisoning Attacks, Topology Anomaly Detection, Adversarial Distillation, Self-Healing Defense  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/healsplit_towards_self-healing_through_adversarial_distillation_in_split_federat/](https://en.papernotes.org/AAAI2026/llm_safety/healsplit_towards_self-healing_through_adversarial_distillation_in_split_federat/)  
 
 ## TL;DR
 

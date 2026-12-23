@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 469576c49b358ecf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/revisiting_group_relative_policy_optimization_insights_into_on-policy_and_off-po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/revisiting_group_relative_policy_optimization_insights_into_on-policy_and_off-po/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Group Relative Policy Optimization: Insights into On-Policy and Off-Policy Training
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XXfOf22o3K](https://openreview.net/forum?id=XXfOf22o3K)  
 **Code**: To be confirmed (modified based on the TRL implementation of GRPO)  
 **Area**: Reinforcement Learning / RL with Verifiable Rewards (RLVR) / LLM Post-training  
-**Keywords**: GRPO, Off-policy, Verifiable Rewards, Policy Improvement Lower Bound, Clipped Surrogate Objective
+**Keywords**: GRPO, Off-policy, Verifiable Rewards, Policy Improvement Lower Bound, Clipped Surrogate Objective  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/revisiting_group_relative_policy_optimization_insights_into_on-policy_and_off-po/](https://en.papernotes.org/ICLR2026/reinforcement_learning/revisiting_group_relative_policy_optimization_insights_into_on-policy_and_off-po/)  
 
 ## TL;DR
 This paper generalizes DeepSeek's GRPO from on-policy to off-policy by utilizing a lagged policy $\alpha=\pi_{k-v}$ to whiten rewards and estimate advantages. It proves that both on-policy and off-policy objectives provide a lower bound for expected reward improvement, leading to a clipped surrogate objective consistent with off-policy PPO. Experiments demonstrate that off-policy GRPO (updating the inference server every $v$ steps) performs as well or better than its on-policy counterpart in mathematical reasoning tasks while increasing training throughput for a 7B model by approximately 1.35×.

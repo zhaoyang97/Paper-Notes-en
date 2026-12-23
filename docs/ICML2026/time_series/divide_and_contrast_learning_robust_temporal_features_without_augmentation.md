@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a903d4f4a2283b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/divide_and_contrast_learning_robust_temporal_features_without_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/divide_and_contrast_learning_robust_temporal_features_without_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide and Contrast: Learning Robust Temporal Features Without Augmentation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21241](https://arxiv.org/abs/2605.21241)  
 **Code**: To be confirmed  
 **Area**: Time Series / Self-Supervised Learning  
-**Keywords**: Time Series Representation Learning, Contrastive Learning, Self-Supervised, Augmentation-Free, Sub-block Partitioning
+**Keywords**: Time Series Representation Learning, Contrastive Learning, Self-Supervised, Augmentation-Free, Sub-block Partitioning  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/divide_and_contrast_learning_robust_temporal_features_without_augmentation/](https://en.papernotes.org/ICML2026/time_series/divide_and_contrast_learning_robust_temporal_features_without_augmentation/)  
 
 ## TL;DR
 Di-COT efficiently learns robust time series representations without data augmentation by **randomly partitioning sequences into overlapping sub-blocks** for contrastive learning. Compared to existing methods, it is 2.5 times faster with higher accuracy, validated comprehensively across 6 large-scale datasets + 124 UCR + 28 UEA.

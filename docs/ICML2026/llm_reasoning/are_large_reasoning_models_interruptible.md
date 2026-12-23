@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3f537493ca0e4dd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Large Reasoning Models Interruptible?
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3f537493ca0e4dd9
 **Code**: The authors have released code and data; see the project page in the paper.  
 **Area**: LLM Reasoning  
 **Keywords**: Interruptible Reasoning, Dynamic Context, Long Reasoning Models, Reasoning Robustness, Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/](https://en.papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/)  
 
 ## TL;DR
 This paper shifts the evaluation of large reasoning models from static problem-solving to dynamic environments where models may be interrupted or receive mid-generation updates. The authors construct evaluation protocols for mathematics and programming and identify three consistent failure modes: reasoning leakage, panic answering, and self-doubt.

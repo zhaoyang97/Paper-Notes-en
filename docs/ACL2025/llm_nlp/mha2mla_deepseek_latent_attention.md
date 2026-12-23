@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71d69a8ebac2afb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # MHA2MLA: Towards Economical Inference by Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14837](https://arxiv.org/abs/2502.14837)  
 **Code**: [https://github.com/JT-Ushio/MHA2MLA](https://github.com/JT-Ushio/MHA2MLA)  
 **Area**: LLM/NLP  
-**Keywords**: Multi-Head Latent Attention, KV cache compression, partial RoPE, SVD, reasoning efficiency
+**Keywords**: Multi-Head Latent Attention, KV cache compression, partial RoPE, SVD, reasoning efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/](https://en.papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/)  
 
 ## TL;DR
 MHA2MLA proposes the first method to efficiently migrate pre-trained MHA models to DeepSeek's MLA architecture. By utilizing contribution-aware partial-RoPE removal and joint SVD low-rank approximation, the performance can be restored with only 0.6%-1% of training data, compressing the KV cache of Llama2-7B by 92.19% with only a 1% drop in LongBench performance.

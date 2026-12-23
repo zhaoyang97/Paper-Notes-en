@@ -14,13 +14,17 @@ content_hash: 502e0a9a9de1f28d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrating LLM Explanations to Human Decisions with Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.17306](https://arxiv.org/abs/2610.17306)  
 **OpenReview**: [https://openreview.net/forum?id=m9ha86BKg6](https://openreview.net/forum?id=m9ha86BKg6)  
 **Area**: LLM Alignment  
-**Keywords**: LLM Alignment, Decision-Theoretic RL, Human Decision Simulator, Explanation Calibration, GRPO
+**Keywords**: LLM Alignment, Decision-Theoretic RL, Human Decision Simulator, Explanation Calibration, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/](https://en.papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces HD-RL, a decision-theoretic reinforcement learning framework that trains a human decision simulator on observed human choices and uses it as a proxy reward model with GRPO to optimize LLM explanations directly for human decision utility, reaching 63.8% human accuracy on AI text detection and 61.7% on political speech identification (+8 to +13 percentage points over RLHF, RLVR, and prompting baselines).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb88152713455747
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/bridge_bootstrapping_text_to_control_time-series_generation_via_multi-agent_iter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/bridge_bootstrapping_text_to_control_time-series_generation_via_multi-agent_iter/) for clean math rendering, diagrams, and cross-venue search.
+
 # BRIDGE: Bootstrapping Text to Control Time-Series Generation via Multi-Agent Iterative Optimization and Diffusion Modeling
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.02445](https://arxiv.org/abs/2503.02445)  
 **Code**: [Microsoft/TimeCraft](https://github.com/Microsoft/TimeCraft)  
 **Area**: Time-Series Generation  
-**Keywords**: Text-controlled time-series generation, multi-agent, diffusion models, semantic prototype, cross-domain generalization
+**Keywords**: Text-controlled time-series generation, multi-agent, diffusion models, semantic prototype, cross-domain generalization  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/bridge_bootstrapping_text_to_control_time-series_generation_via_multi-agent_iter/](https://en.papernotes.org/ICML2025/image_generation/bridge_bootstrapping_text_to_control_time-series_generation_via_multi-agent_iter/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 500c7a74296d2b6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/) for clean math rendering, diagrams, and cross-venue search.
+
 # BESSTIE: A Benchmark for Sentiment and Sarcasm Classification for Varieties of English
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.04726](https://arxiv.org/abs/2412.04726)  
 **Code**: [https://huggingface.co/datasets/unswnlporg/BESSTIE](https://huggingface.co/datasets/unswnlporg/BESSTIE)  
 **Area**: LLM Evaluation  
-**Keywords**: Varieties of English, sentiment analysis, sarcasm detection, linguistic fairness, benchmark
+**Keywords**: Varieties of English, sentiment analysis, sarcasm detection, linguistic fairness, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/](https://en.papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/)  
 
 ## TL;DR
 BESSTIE is constructed as the first annotated benchmark for sentiment analysis and sarcasm detection tailored to varieties of English (Australian, Indian, and British English). Evaluations using nine fine-tuned LLMs reveal that performance on Indian English (an outer-circle variety) is significantly worse than on inner-circle varieties, and cross-variety generalization remains limited.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fdf2593eb8c8eceb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/) for clean math rendering, diagrams, and cross-venue search.
+
 # 2S-ODIS: Two-Stage Omni-Directional Image Synthesis by Geometric Distortion Correction
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: fdf2593eb8c8eceb
 **Code**: No public repository (core network architecture source code is provided in the appendix of the paper)  
 **Area**: Image Generation  
 **Keywords**: Panoramic Image Generation, VQGAN, MaskGIT, Equirectangular Projection, Geometric Distortion Correction  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/](https://en.papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)  
 
 ## TL;DR
 2S-ODIS utilizes a pre-trained VQGAN (without fine-tuning) to synthesize panoramic images via a two-stage architecture: the first stage generates a low-resolution coarse ERP image, and the second stage corrects geometric distortions by generating and fusing 26 NFoV perspective images. This reduces training time from 14 days to 4 days while achieving superior image quality.

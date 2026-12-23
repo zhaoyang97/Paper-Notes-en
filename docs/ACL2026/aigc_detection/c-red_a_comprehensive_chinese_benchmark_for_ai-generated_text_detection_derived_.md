@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a36beb127b52bc91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-ReD: A Comprehensive Chinese Benchmark for AI-Generated Text Detection Derived from Real-World Prompts
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.11796](https://arxiv.org/abs/2604.11796)  
 **Code**: https://github.com/HeraldofLight/C-ReD  
 **Area**: AI-Generated Content (AIGC) Detection / Chinese Text Detection  
-**Keywords**: AI-generated text detection, Chinese benchmark, real-world prompts, generator generalization, AUROC
+**Keywords**: AI-generated text detection, Chinese benchmark, real-world prompts, generator generalization, AUROC  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_/](https://en.papernotes.org/ACL2026/aigc_detection/c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_/)  
 
 ## TL;DR
 C-ReD constructs a Chinese AI-generated text detection benchmark covering five writing scenarios, nine LLM generators, and real-world prompts. It demonstrates that detection difficulty depends heavily on the domain, generator, and prompt, while fine-tuning on C-ReD significantly enhances generalization to unseen models and external Chinese data.

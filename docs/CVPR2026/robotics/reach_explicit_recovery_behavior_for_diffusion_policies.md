@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5fa5d424c66dc03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # REACH: Explicit Recovery Behavior for Diffusion Policies
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ke_REACH_Explicit_Recovery_Behavior_for_Diffusion_Policies_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotics / Embodied AI / Diffusion Policies  
-**Keywords**: Diffusion Policy, Negative Prompting, OOD Detection, Error Recovery, Robotic Manipulation
+**Keywords**: Diffusion Policy, Negative Prompting, OOD Detection, Error Recovery, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/](https://en.papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/)  
 
 ## TL;DR
 REACH equips diffusion policies with "self-correction" capabilities: an autoencoder-based error detector monitors the execution process. Once it detects that the robot has entered an OOD (failure-prone) state, the robot rolls back along the action buffer to the last safe state. It then feeds the failed action sequence as a **negative prompt** into the diffusion sampler, forcing the policy to sample a "distinctly different" and more robust action at the same decision point, thereby consistently boosting success rates in both simulation and real-robot manipulation.

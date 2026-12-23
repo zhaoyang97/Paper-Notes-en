@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: aa87cc20c5d6d811
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Linear N-Point Solver for Structure and Motion from Asynchronous Tracks
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22733](https://arxiv.org/abs/2507.22733)  
 **Code**: [GitHub](https://github.com/suhang99/AsyncTrack-Motion-Solver)  
 **Area**: Geometric Computer Vision
-**Keywords**: Motion Estimation, Asynchronous Feature Tracks, Linear Solver, Event Camera, Rolling Shutter
+**Keywords**: Motion Estimation, Asynchronous Feature Tracks, Linear Solver, Event Camera, Rolling Shutter  
+**Web**: [https://en.papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/](https://en.papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/)  
 
 ## TL;DR
 This paper proposes a unified linear N-point solver that recovers camera linear velocity and 3D point structure from 2D point correspondences with arbitrary timestamps, supporting global shutter, rolling shutter, and event camera sensor modalities.

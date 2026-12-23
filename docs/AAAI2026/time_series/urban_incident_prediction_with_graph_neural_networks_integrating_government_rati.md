@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9df2bfc27b48e2dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Urban Incident Prediction with Graph Neural Networks: Integrating Government Ratings and Crowdsourced Reports
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.08740](https://arxiv.org/abs/2506.08740)  
 **Code**: [GitHub](https://github.com/sidhikabalachandar/nyc_urban_incident_model)  
 **Area**: Time Series / Graph Neural Networks
-**Keywords**: Urban incident prediction, GNN, crowdsourced data bias, multi-view learning, latent state estimation
+**Keywords**: Urban incident prediction, GNN, crowdsourced data bias, multi-view learning, latent state estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/](https://en.papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/)  
 
 ## TL;DR
 This paper proposes URBAN, a multi-view multi-output GNN model that jointly leverages sparse but unbiased government inspection rating data and dense but biased crowdsourced report data to predict the true latent state of urban incidents. Validated on 9.6M+ reports and 1M+ inspections in New York City, the model achieves a 5.3× higher prediction correlation than using report data alone.

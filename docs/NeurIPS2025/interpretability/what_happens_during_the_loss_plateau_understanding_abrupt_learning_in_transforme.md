@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 296f9114df55e620
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/what_happens_during_the_loss_plateau_understanding_abrupt_learning_in_transforme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/what_happens_during_the_loss_plateau_understanding_abrupt_learning_in_transforme/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Happens During the Loss Plateau? Understanding Abrupt Learning in Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13688](https://arxiv.org/abs/2506.13688)  
 **Code**: [github.com/pulkitgopalani/tf-loss-plateau](https://github.com/pulkitgopalani/tf-loss-plateau)  
 **Area**: Interpretability
-**Keywords**: abrupt learning, loss plateau, Transformer training dynamics, representation collapse, repetition bias, attention map
+**Keywords**: abrupt learning, loss plateau, Transformer training dynamics, representation collapse, repetition bias, attention map  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/what_happens_during_the_loss_plateau_understanding_abrupt_learning_in_transforme/](https://en.papernotes.org/NeurIPS2025/interpretability/what_happens_during_the_loss_plateau_understanding_abrupt_learning_in_transforme/)  
 
 ## TL;DR
 

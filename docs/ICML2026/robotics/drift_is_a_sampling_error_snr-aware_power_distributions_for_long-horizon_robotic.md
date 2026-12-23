@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 39cb253146c94111
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/drift_is_a_sampling_error_snr-aware_power_distributions_for_long-horizon_robotic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/drift_is_a_sampling_error_snr-aware_power_distributions_for_long-horizon_robotic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drift is a Sampling Error: SNR-Aware Power Distributions for Long-Horizon Robotic Planning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09537](https://arxiv.org/abs/2605.09537)  
 **Code**: None  
 **Area**: Robotics / VLA / Inference-time Compute  
-**Keywords**: Vision-Language-Action, Long-horizon planning, Instruction drift, Power distribution sampling, MCMC, Metacognitive control
+**Keywords**: Vision-Language-Action, Long-horizon planning, Instruction drift, Power distribution sampling, MCMC, Metacognitive control  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/drift_is_a_sampling_error_snr-aware_power_distributions_for_long-horizon_robotic/](https://en.papernotes.org/ICML2026/robotics/drift_is_a_sampling_error_snr-aware_power_distributions_for_long-horizon_robotic/)  
 
 ## TL;DR
 This paper proposes CAPS: reinterpreting "instruction drift" as a systematic sampling error. It uses SNR ($= \log|\mathcal{A}|-\mathcal{H}$) as a metacognitive switch to trigger Metropolis-Hastings iterative refinement based on a power distribution $\pi \propto p^\alpha$ only during high-entropy "Pivotal Windows." It outperforms OpenVLA and TACO training-free on RoboTwin, Simpler-WindowX, and Libero-long.

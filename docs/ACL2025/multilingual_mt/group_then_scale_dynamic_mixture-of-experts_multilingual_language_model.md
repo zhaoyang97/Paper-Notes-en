@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b22281c0988336f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group then Scale: Dynamic Mixture-of-Experts Multilingual Language Model
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12388](https://arxiv.org/abs/2506.12388)  
 **Code**: [GitHub](https://github.com/ZNLP/DMoE)  
 **Area**: LLM Efficiency/Multilingual  
-**Keywords**: multilingual LLM, mixture of experts, curse of multilinguality, language grouping, parameter deviation
+**Keywords**: multilingual LLM, mixture of experts, curse of multilinguality, language grouping, parameter deviation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/](https://en.papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/)  
 
 ## TL;DR
 DMoE is proposed—a method combining parameter deviation-based dynamic language grouping with selective MoE layer expansion. By quantifying language similarity through only 10 steps of fine-tuning, similar languages are grouped to share the same expert. MoE expansion is applied only to layers with large parameter deviations (language-specific layers). It reduces PPL by 11.4% compared to continual pre-training across 18–128 languages, and outperforms X-ELM by 9.6% with 3.6x fewer parameters.

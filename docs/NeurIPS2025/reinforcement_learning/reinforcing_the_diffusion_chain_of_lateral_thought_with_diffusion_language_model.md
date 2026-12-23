@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 32c4a0c0ffc2c522
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcing_the_diffusion_chain_of_lateral_thought_with_diffusion_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcing_the_diffusion_chain_of_lateral_thought_with_diffusion_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.10446](https://arxiv.org/abs/2505.10446)  
 **Code**: [GitHub](https://github.com/maple-research-lab/LLaDOU)  
 **Area**: Image Generation
-**Keywords**: Diffusion Language Models, Lateral Thinking, Reinforcement Learning, GRPO, Plackett-Luce
+**Keywords**: Diffusion Language Models, Lateral Thinking, Reinforcement Learning, GRPO, Plackett-Luce  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcing_the_diffusion_chain_of_lateral_thought_with_diffusion_language_model/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcing_the_diffusion_chain_of_lateral_thought_with_diffusion_language_model/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7a92d8f1e5698f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAMMA: Markerless Accurate Multi-person Motion Acquisition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Velasquez_MAMMA_Markerless_Accurate_Multi-person_Motion_Acquisition_CVPR_2026_paper.html)  
 **Code**: https://mamma.is.tue.mpg.de/ (Project Page)  
 **Area**: Human Understanding / Multi-person Motion Capture  
-**Keywords**: Markerless MoCap, SMPL-X, Dense Surface Landmarks, Multi-view Correspondence, Close-range Interaction
+**Keywords**: Markerless MoCap, SMPL-X, Dense Surface Landmarks, Multi-view Correspondence, Close-range Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/](https://en.papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/)  
 
 ## TL;DR
 MAMMA is a markerless multi-person motion capture pipeline: starting from multi-view videos, it uses a Transformer (MammaNet) with independent queries for each landmark to predict 512 contact-aware and visibility-aware dense 2D surface landmarks. By fitting SMPL-X to these landmarks, it achieves an accuracy within 0.862mm of commercial marker-based systems (Vicon) in close-range two-person interaction scenarios, while eliminating the need for tedious marking and manual data cleaning.

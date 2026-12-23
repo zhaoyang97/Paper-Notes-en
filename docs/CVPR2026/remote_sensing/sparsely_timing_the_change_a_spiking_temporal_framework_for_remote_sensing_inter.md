@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83fd41b9bf8a98d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparsely Timing the Change: A Spiking Temporal Framework for Remote Sensing Interpretation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Sparsely_Timing_the_Change_A_Spiking_Temporal_Framework_for_Remote_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Remote Sensing Change Detection  
-**Keywords**: Change Detection, Spiking Neural Networks, Time-to-First-Spike, Bitemporal, Spatiotemporal Fusion
+**Keywords**: Change Detection, Spiking Neural Networks, Time-to-First-Spike, Bitemporal, Spatiotemporal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/](https://en.papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/)  
 
 ## TL;DR
 Addressing the pain point in remote sensing change detection where "only two temporal images are available, making it difficult to model sparse temporal evolution," this paper proposes SpikeAdapter. It utilizes a brain-inspired "Time-to-First-Spike" mechanism to encode bitemporal radiation differences into sparse spike sequences (GSI-P). It then uses a Spiking Neural Network (SNN) to extract temporal cues and STSpikeFuse to adaptively fuse them with semantic features from an ANN backbone. On LEVIR-CD, CLCD, and SYSU-CD, it outperforms CNN, Transformer, Mamba, and pseudo-video methods in F1/IoU metrics.

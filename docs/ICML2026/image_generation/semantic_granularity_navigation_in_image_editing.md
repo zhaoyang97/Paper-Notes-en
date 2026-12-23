@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbfce495e65ade49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Granularity Navigation in Image Editing
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21190](https://arxiv.org/abs/2605.21190)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Real Image Editing, Flow Matching, Training-free Inference Controller, Scale-Progress Decoupling, Semantic Granularity
+**Keywords**: Real Image Editing, Flow Matching, Training-free Inference Controller, Scale-Progress Decoupling, Semantic Granularity  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/](https://en.papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/)  
 
 ## TL;DR
 NaviEdit decouples the implicit coupling where "model scale coordinate = editing progress clock" in diffusion/flow editors. Under a fixed step budget, it uses a training-free inference-time controller to concentrate computational effort on the density within an effective scale window rather than expanding the range into high-noise regions, improving both background fidelity and semantic consistency across PIE-Bench / ImgEdit-Bench and multiple flow backbones.

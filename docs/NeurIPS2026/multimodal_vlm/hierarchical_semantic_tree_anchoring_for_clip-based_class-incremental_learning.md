@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 0f6d5d947dc61996
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Semantic Tree Anchoring for CLIP-based Class-Incremental Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2511.15633](https://arxiv.org/abs/2511.15633)  
 **Code**: [https://github.com/LAMDA-CL/NeurIPS2026-HASTEN](https://github.com/LAMDA-CL/NeurIPS2026-HASTEN)  
 **Area**: Multimodal VLM  
-**Keywords**: Class-Incremental Learning, Vision-Language Models, Hyperbolic Space, Semantic Tree, Null Space Projection
+**Keywords**: Class-Incremental Learning, Vision-Language Models, Hyperbolic Space, Semantic Tree, Null Space Projection  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/)  
 
 ## TL;DR
 Addressing catastrophic forgetting and fine-grained feature drift caused by flat class assumptions in CLIP-based class-incremental learning, Hasten anchors multimodal features in hyperbolic Lorentz space via an incrementally grown semantic tree with partial-order cone constraints and contrastive learning, while stabilizing the shared mapper using covariance null space gradient projection.

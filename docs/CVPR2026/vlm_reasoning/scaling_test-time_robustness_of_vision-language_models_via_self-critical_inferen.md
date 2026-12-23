@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcdfade3420aa809
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Test-Time Robustness of Vision-Language Models via Self-Critical Inference Framework
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07659](https://arxiv.org/abs/2603.07659)  
 **Code**: [https://github.com/KaihuaTang/Self-Critical-Inference-Framework](https://github.com/KaihuaTang/Self-Critical-Inference-Framework)  
 **Area**: Multimodal VLM  
-**Keywords**: LVLM Robustness, Counterfactual Reasoning, Language Bias, Language Sensitivity, Test-time Scaling
+**Keywords**: LVLM Robustness, Counterfactual Reasoning, Language Bias, Language Sensitivity, Test-time Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/](https://en.papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/)  
 
 ## TL;DR
 This paper proposes the Self-Critical Inference (SCI) framework, which addresses both language bias and language sensitivity in LVLMs through logit aggregation of multi-round textual and visual counterfactual reasoning. It also introduces DRBench, a dynamic robustness benchmark for model-specific evaluation. Increasing counterfactual reasoning rounds consistently improves robustness, opening a new direction for test-time scaling.

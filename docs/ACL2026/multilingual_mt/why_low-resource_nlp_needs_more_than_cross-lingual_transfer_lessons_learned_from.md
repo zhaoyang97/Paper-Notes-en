@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c106de43ccacef61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Low-Resource NLP Needs More Than Cross-Lingual Transfer: Lessons Learned from Luxembourgish
 
 **Conference**: ACL2026  
 **arXiv**: [2605.10714](https://arxiv.org/abs/2605.10714)  
 **Code**: No public code (Synthesis of perspectives and cases)  
 **Area**: Low-resource multilingual NLP / Cross-lingual transfer  
-**Keywords**: Low-resource languages, cross-lingual transfer, Luxembourgish, data quality, language-specific resources
+**Keywords**: Low-resource languages, cross-lingual transfer, Luxembourgish, data quality, language-specific resources  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/](https://en.papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/)  
 
 ## TL;DR
 Using Luxembourgish—theoretically an ideal case for cross-lingual transfer—as a "best-case" scenario, this paper argues that low-resource NLP cannot rely solely on the spontaneous transfer of multilingual models. Instead, it must integrate cross-lingual scaffolding with target-language-specific data cleaning, resource construction, and task design.

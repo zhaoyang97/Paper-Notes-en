@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c0142a4026d0671d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/ggbench_a_geometric_generative_reasoning_benchmark_for_unified_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/ggbench_a_geometric_generative_reasoning_benchmark_for_unified_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GGBench: A Geometric Generative Reasoning Benchmark for Unified Multimodal Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c0142a4026d0671d
 **Code**: Official repository link not public (TBD)  
 **Area**: Multimodal VLM  
 **Keywords**: Geometric generative reasoning, unified multimodal models, GeoGebra, tri-modal alignment, verifiable evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/ggbench_a_geometric_generative_reasoning_benchmark_for_unified_multimodal_models/](https://en.papernotes.org/CVPR2026/vlm_reasoning/ggbench_a_geometric_generative_reasoning_benchmark_for_unified_multimodal_models/)  
 
 ## TL;DR
 GGBench introduces a "geometric generative reasoning" benchmark for Unified Multimodal Models (UMMs): 1,411 geometric construction problems, each strictly aligned with "natural language steps + executable GeoGebra code + rendered images." Combined with a four-stage evaluation protocol, experiments reveal that "end-to-end image generation" UMMs significantly lag behind "code-then-render" LLMs, highlighting a gap where models "can solve problems but cannot construct diagrams."

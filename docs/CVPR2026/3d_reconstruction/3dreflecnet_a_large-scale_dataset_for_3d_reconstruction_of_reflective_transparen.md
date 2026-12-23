@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a3b8d6bc3b0f3a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DReflecNet: A Large-Scale Dataset for 3D Reconstruction of Reflective, Transparent, and Low-Texture Objects
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.10204](https://arxiv.org/abs/2605.10204)  
 **Code**: None (The paper states it will be released with the dataset and benchmarks; the repository address is not provided in the text)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Reconstruction, Reflective and Transparent Objects, Physical Rendering, Multi-view Benchmark, Dataset
+**Keywords**: 3D Reconstruction, Reflective and Transparent Objects, Physical Rendering, Multi-view Benchmark, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/](https://en.papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/)  
 
 ## TL;DR
 3DReflecNet constructs a hybrid dataset exceeding 22 TB, containing over 120k synthetic instances and 1,000+ real scans with a total of 7M+ multi-view frames. It specifically targets three challenging material categories that "break photometric consistency assumptions"—reflective, transparent, and low-texture—and provides benchmarks for five major tasks. Experiments systematically expose the catastrophic failure of current SOTA reconstruction methods on these materials.

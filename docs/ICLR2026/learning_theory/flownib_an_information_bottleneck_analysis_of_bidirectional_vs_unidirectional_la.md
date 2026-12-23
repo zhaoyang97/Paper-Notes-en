@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 5ed5ae981f48557d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowNIB: An Information Bottleneck Analysis of Bidirectional vs. Unidirectional Language Models
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 5ed5ae981f48557d
 **Code**: [https://github.com/Kowsher/BidiVsUniLM](https://github.com/Kowsher/BidiVsUniLM)  
 **Area**: Learning Theory / Information Bottleneck / Language Model Representation Analysis  
 **Keywords**: Information Bottleneck, Mutual Information, MINE, Bidirectional vs. Unidirectional, Representation Quality, Effective Dimension  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/](https://en.papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/)  
 
 ## TL;DR
 This paper explains "why bidirectional language models understand context better than unidirectional models" through the lens of the Information Bottleneck—bidirectional layers retain more mutual information on both the input and label sides. It proposes FlowNIB, a lightweight posterior framework that aligns two mutual information estimations onto a single optimization trajectory, making layer-wise and cross-model mutual information comparable to empirically validate this theoretical judgment.

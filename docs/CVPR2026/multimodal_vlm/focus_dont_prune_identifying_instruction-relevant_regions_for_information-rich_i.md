@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd5bbc56dc31919c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/focus_dont_prune_identifying_instruction-relevant_regions_for_information-rich_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/focus_dont_prune_identifying_instruction-relevant_regions_for_information-rich_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # PinPoint: Focus, Don't Prune — Identifying Instruction-Relevant Regions for Information-Rich Image Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22815](https://arxiv.org/abs/2603.22815)  
 **Code**: [GitHub](https://github.com/minckwon/PinPoint)  
 **Area**: Multimodal / VLM  
-**Keywords**: Large Vision Language Models, Token Efficiency, Region Selection, Contrastive Learning, Document Understanding
+**Keywords**: Large Vision Language Models, Token Efficiency, Region Selection, Contrastive Learning, Document Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/focus_dont_prune_identifying_instruction-relevant_regions_for_information-rich_i/](https://en.papernotes.org/CVPR2026/multimodal_vlm/focus_dont_prune_identifying_instruction-relevant_regions_for_information-rich_i/)  
 
 ## TL;DR
 

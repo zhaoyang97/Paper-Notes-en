@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c862bc2fab194b64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALM-MTA: Front-Door Causal Multi-Touch Attribution Method for Creator-Ecosystem Optimization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3r68a6GOpg](https://openreview.net/forum?id=3r68a6GOpg)  
 **Code**: TBD  
 **Area**: Causal Inference / Multi-Touch Attribution  
-**Keywords**: Multi-touch attribution, front-door criterion, adversarial mediation, contrastive learning, recommendation system de-confounding
+**Keywords**: Multi-touch attribution, front-door criterion, adversarial mediation, contrastive learning, recommendation system de-confounding  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/](https://en.papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/)  
 
 ## TL;DR
 Addressing the challenge of missing ground truth labels and systemic latent confounding in "consumption-driven production" (CDP) scenarios on short-video platforms, this paper identifies the causal uplift of each consumption touchpoint on "whether the user uploads" using the **front-door criterion + an adversarially learned proxy mediator**. Contrastive learning is employed to ensure overlap in large action spaces. Evaluated on Kuaishou's production system with 400M DAU, the method improves upload AUC to 0.907 (a relative +40% gain over SOTA) and increases per-exposure efficiency by 670%.

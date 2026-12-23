@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4ea0edfefedd734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/clewr_curriculum_learning_with_restarts_for_machine_translation_preference_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/clewr_curriculum_learning_with_restarts_for_machine_translation_preference_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLewR: Curriculum Learning with Restarts for Machine Translation Preference Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05858](https://arxiv.org/abs/2601.05858)  
 **Code**: [https://github.com/alexandra-dragomir/CLewR](https://github.com/alexandra-dragomir/CLewR)  
 **Area**: Optimization  
-**Keywords**: Curriculum Learning, Preference Optimization, Machine Translation, Catastrophic Forgetting, DPO
+**Keywords**: Curriculum Learning, Preference Optimization, Machine Translation, Catastrophic Forgetting, DPO  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/clewr_curriculum_learning_with_restarts_for_machine_translation_preference_learn/](https://en.papernotes.org/ACL2026/multilingual_mt/clewr_curriculum_learning_with_restarts_for_machine_translation_preference_learn/)  
 
 ## TL;DR
 

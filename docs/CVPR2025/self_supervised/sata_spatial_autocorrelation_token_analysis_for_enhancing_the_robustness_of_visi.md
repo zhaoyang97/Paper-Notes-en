@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4a6e6032d233e3bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/sata_spatial_autocorrelation_token_analysis_for_enhancing_the_robustness_of_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/sata_spatial_autocorrelation_token_analysis_for_enhancing_the_robustness_of_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SATA: Spatial Autocorrelation Token Analysis for Enhancing the Robustness of Vision Transformers
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: ViT Robustness  
-**Keywords**: Vision Transformer, spatial autocorrelation, token analysis, robustness, training-free
+**Keywords**: Vision Transformer, spatial autocorrelation, token analysis, robustness, training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/sata_spatial_autocorrelation_token_analysis_for_enhancing_the_robustness_of_visi/](https://en.papernotes.org/CVPR2025/self_supervised/sata_spatial_autocorrelation_token_analysis_for_enhancing_the_robustness_of_visi/)  
 
 ## TL;DR
 

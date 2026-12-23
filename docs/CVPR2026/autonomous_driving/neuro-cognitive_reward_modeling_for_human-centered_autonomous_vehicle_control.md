@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54e26fdce02887c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neuro-Cognitive Reward Modeling for Human-Centered Autonomous Vehicle Control
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Neuro-Cognitive_Reward_Modeling_for_Human-Centered_Autonomous_Vehicle_Control_CVPR_2026_paper.html)  
 **Code**: Project page https://alex95gogo.github.io/Cognitive-Reward/  
 **Area**: Autonomous Driving / Reinforcement Learning / Human Feedback Alignment  
-**Keywords**: EEG, Event-Related Potential (ERP), Cognitive Reward, RLHF, Collision Avoidance
+**Keywords**: EEG, Event-Related Potential (ERP), Cognitive Reward, RLHF, Collision Avoidance  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/](https://en.papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/)  
 
 ## TL;DR
 This paper uses event-related potentials (ERPs) in electroencephalogram (EEG) signals as "human cognitive feedback." By training a lightweight CNN that directly predicts ERP intensity from scene images and using its output as a reward term in Reinforcement Learning (TD3), the autonomous driving agent learns safer and more human-like collision avoidance behaviors in two highly challenging scenarios (emergency braking and left turns). Crucially, EEG data acquisition is completely unnecessary during inference.

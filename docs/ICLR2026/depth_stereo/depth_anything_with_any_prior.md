@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 811cb93c634742f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth Anything with Any Prior
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 811cb93c634742f0
 **Project Page**: https://prior-depth-anything.github.io/  
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular depth estimation, metric depth, depth completion, depth super-resolution, depth prior
+**Keywords**: Monocular depth estimation, metric depth, depth completion, depth super-resolution, depth prior  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/](https://en.papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/)  
 
 ## TL;DR
 Prior Depth Anything employs a two-stage "coarse-to-fine" pipeline to fuse **precise but sparse** metric depth priors measured by sensors with **complete but relative** geometric structures predicted by monocular depth models. A single model unifies three tasks—depth completion, super-resolution, and inpainting—in a zero-shot manner, matching or even exceeding the performance of specialized SOTAs across 7 real-world datasets.

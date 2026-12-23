@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 6959684300bd8040
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/filmcomposer_llm-driven_music_production_for_silent_film_clips/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/filmcomposer_llm-driven_music_production_for_silent_film_clips/) for clean math rendering, diagrams, and cross-venue search.
+
 # FilmComposer: LLM-Driven Music Production for Silent Film Clips
+
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/filmcomposer_llm-driven_music_production_for_silent_film_clips/](https://en.papernotes.org/CVPR2025/image_generation/filmcomposer_llm-driven_music_production_for_silent_film_clips/)  
 
 ## TL;DR
 

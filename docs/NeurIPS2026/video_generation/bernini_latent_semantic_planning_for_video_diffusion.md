@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 3c05741e16ee7723
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bernini: Latent Semantic Planning for Video Diffusion
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 3c05741e16ee7723
 **OpenReview**: [https://openreview.net/forum?id=GDdIbzbPVF](https://openreview.net/forum?id=GDdIbzbPVF)  
 **Code**: [https://bernini-ai.github.io](https://bernini-ai.github.io)  
 **Area**: Video Generation  
-**Keywords**: video generation and editing, multimodal LLM planning, Diffusion Transformer, ViT latent space, segment-aware 3D RoPE
+**Keywords**: video generation and editing, multimodal LLM planning, Diffusion Transformer, ViT latent space, segment-aware 3D RoPE  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/](https://en.papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/)  
 
 ## TL;DR
 Bernini unifies video generation and editing by decoupling high-level semantic planning in the MLLM's native ViT embedding space from pixel rendering in a DiT, augmented by Segment-Aware 3D RoPE and Chain-of-Thought reasoning.

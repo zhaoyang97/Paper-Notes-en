@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 815a11cca61dba3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/holistic_tokenizer_for_autoregressive_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/holistic_tokenizer_for_autoregressive_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Holistic Tokenizer for Autoregressive Image Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.02358](https://arxiv.org/abs/2507.02358)  
 **Code**: [https://github.com/CVMI-Lab/Hita](https://github.com/CVMI-Lab/Hita)  
 **Area**: Image Generation / Autoregressive Models / Image Tokenization
-**Keywords**: Image Tokenizer, Autoregressive Generation, Holistic Tokens, VQGAN, LlamaGen
+**Keywords**: Image Tokenizer, Autoregressive Generation, Holistic Tokens, VQGAN, LlamaGen  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/holistic_tokenizer_for_autoregressive_image_generation/](https://en.papernotes.org/ICCV2025/image_generation/holistic_tokenizer_for_autoregressive_image_generation/)  
 
 ## TL;DR
 This paper proposes Hita, a holistic-to-local image tokenizer that captures global attributes such as texture, material, and shape via learnable global queries, and integrates dual codebooks with a causal-attention fusion module. Without modifying the AR model architecture, Hita reduces ImageNet 256×256 generation FID to 2.59, accelerates training convergence by 2.1×, and supports zero-shot style transfer and image completion.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 397315fb60dbb49c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # TROPHIES: Temporal Reconstruction of Places, Humans, and Cameras from Multi-view Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TROPHIES_Temporal_Reconstruction_of_Places_Humans_and_Cameras_from_Multi-view_CVPR_2026_paper.html)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-view video, Human-scene joint reconstruction, 4D reconstruction, Camera pose, Contact constraints
+**Keywords**: Multi-view video, Human-scene joint reconstruction, 4D reconstruction, Camera pose, Contact constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/](https://en.papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/)  
 
 ## TL;DR
 TROPHIES proposes the new task of "unified reconstruction of humans, scenes, and cameras from multi-view videos." Using a decoupled human branch + a plug-and-play scene branch + a global alignment optimization module, it integrates dynamic humans, static geometry, and camera trajectories into a single metric-consistent 4D world coordinate system, reducing W-MPJPE by more than half on EgoHumans / EgoExo4D.

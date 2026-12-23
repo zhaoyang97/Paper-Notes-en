@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a022eca0af2fbc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selecting Samples on Graphs: A Unified Dataset Pruning Framework for Lossless Training Acceleration
 
 **Conference**: ICML2026  
 **arXiv**: [2606.12913](https://arxiv.org/abs/2606.12913)  
 **Code**: TBD  
 **Area**: Dataset Pruning / Subset Selection / Optimization  
-**Keywords**: Dataset Pruning, Maximum Weight Clique, Submodular Optimization, Greedy Algorithm, Training Acceleration
+**Keywords**: Dataset Pruning, Maximum Weight Clique, Submodular Optimization, Greedy Algorithm, Training Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/](https://en.papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/)  
 
 ## TL;DR
 Dataset pruning is reformulated as a "Maximum Weight Clique Problem" on a weighted graph, where node weights represent the intrinsic value of samples and edge weights represent redundancy/diversity relationships. Under mild conditions, this unified objective is proven to be submodular, allowing for a greedy solution with approximation guarantees. This approach reduces training time by over 40% on ImageNet-1k with ResNet-50 without sacrificing accuracy.

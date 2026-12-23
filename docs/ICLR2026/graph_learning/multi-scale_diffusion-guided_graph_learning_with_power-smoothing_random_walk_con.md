@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 85dc187a61a7cb87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Scale Diffusion-Guided Graph Learning with Power-Smoothing Random Walk Contrast for Multi-View Clustering
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 85dc187a61a7cb87
 **Code**: To be confirmed  
 **Area**: Graph Learning / Multi-view Clustering / Contrastive Learning  
 **Keywords**: Multi-View Clustering, Graph Diffusion, Contrastive Learning, Random Walk, False Negatives  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/](https://en.papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/)  
 
 ## TL;DR
 The proposed MANGO framework uses "entropy-guided multi-scale graph diffusion" to dynamically fuse similarity matrices of different step lengths, balancing local and global structures. It further employs "random walk + $\beta$ power-smoothing" to correct false negatives in contrastive learning and mitigates the contradiction between consistency and specificity through a shared structural embedding module, achieving new SOTA results across 12 datasets.

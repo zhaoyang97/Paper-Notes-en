@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52ca6db945ec7d7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLM2-Bench: A Closer Look at How Well VLMs Implicitly Link Explicit Matching Visual Cues
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12084](https://arxiv.org/abs/2502.12084)  
 **Code**: [VLM2-Bench Project Page](https://vlm2-bench.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual cue matching, Visual-Language Models, Multi-image understanding, benchmark, Cross-image association
+**Keywords**: Visual cue matching, Visual-Language Models, Multi-image understanding, benchmark, Cross-image association  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/](https://en.papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/)  
 
 ## TL;DR
 This paper proposes VLM2-Bench, a benchmark designed to evaluate the capability of visual-language models (VLMs) in cross-image/frame "visual cue association". It covers 9 subtasks divided into 3 major categories (general, object-centric, and person-centric cues) with a total of 3000+ test samples. The study reveals that even state-of-the-art commercial models lag behind humans by over $30\%$ on this task, highlighting a significant gap in foundational visual matching capabilities.

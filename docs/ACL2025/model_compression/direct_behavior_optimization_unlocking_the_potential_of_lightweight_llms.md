@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7b8bb2ebb17aebb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/direct_behavior_optimization_unlocking_the_potential_of_lightweight_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/direct_behavior_optimization_unlocking_the_potential_of_lightweight_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direct Behavior Optimization: Unlocking the Potential of Lightweight LLMs
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 7b8bb2ebb17aebb6
 **Code**: [GitHub](https://github.com/VastOcean-Yang/DeBoP.git)  
 **Area**: Model Compression  
 **Keywords**: Lightweight LLMs, behavior optimization, Monte Carlo Tree Search, prompt optimization, CoT  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/direct_behavior_optimization_unlocking_the_potential_of_lightweight_llms/](https://en.papernotes.org/ACL2025/model_compression/direct_behavior_optimization_unlocking_the_potential_of_lightweight_llms/)  
 
 ## TL;DR
 

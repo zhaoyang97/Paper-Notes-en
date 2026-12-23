@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c83c4efb3a97b7f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/injongo_a_multicultural_intent_detection_and_slot-filling_dataset_for_16_african/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/injongo_a_multicultural_intent_detection_and_slot-filling_dataset_for_16_african/) for clean math rendering, diagrams, and cross-venue search.
+
 # INJONGO: A Multicultural Intent Detection and Slot-filling Dataset for 16 African Languages
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: c83c4efb3a97b7f9
 **Code**: None  
 **Area**: Others  
 **Keywords**: Low-resource languages, intent detection, slot filling, African languages, multicultural dataset  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/injongo_a_multicultural_intent_detection_and_slot-filling_dataset_for_16_african/](https://en.papernotes.org/ACL2025/llm_nlp/injongo_a_multicultural_intent_detection_and_slot-filling_dataset_for_16_african/)  
 
 ## TL;DR
 

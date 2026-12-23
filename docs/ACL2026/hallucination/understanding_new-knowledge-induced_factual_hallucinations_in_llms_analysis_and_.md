@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2027dff2bb6f42bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/understanding_new-knowledge-induced_factual_hallucinations_in_llms_analysis_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/understanding_new-knowledge-induced_factual_hallucinations_in_llms_analysis_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding New-Knowledge-Induced Factual Hallucinations in LLMs: Analysis and Interpretation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2511.02626](https://arxiv.org/abs/2511.02626)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Factual hallucination, new knowledge acquisition, attention mechanism, SFT, KnownPatch
+**Keywords**: Factual hallucination, new knowledge acquisition, attention mechanism, SFT, KnownPatch  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/understanding_new-knowledge-induced_factual_hallucinations_in_llms_analysis_and_/](https://en.papernotes.org/ACL2026/hallucination/understanding_new-knowledge-induced_factual_hallucinations_in_llms_analysis_and_/)  
 
 ## TL;DR
 

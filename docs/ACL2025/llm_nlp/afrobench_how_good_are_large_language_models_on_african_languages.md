@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3325751efbbc8b10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/afrobench_how_good_are_large_language_models_on_african_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/afrobench_how_good_are_large_language_models_on_african_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # AfroBench: How Good are Large Language Models on African Languages?
 
 **Conference**: ACL 2025  
 **arXiv**: [2311.07978](https://arxiv.org/abs/2311.07978)  
 **Code**: [GitHub](https://mcgill-nlp.github.io/AfroBench/)  
 **Area**: Multilingual NLP / LLM Evaluation  
-**Keywords**: African languages, low-resource languages, multilingual benchmarks, LLM evaluation, fairness
+**Keywords**: African languages, low-resource languages, multilingual benchmarks, LLM evaluation, fairness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/afrobench_how_good_are_large_language_models_on_african_languages/](https://en.papernotes.org/ACL2025/llm_nlp/afrobench_how_good_are_large_language_models_on_african_languages/)  
 
 ## TL;DR
 

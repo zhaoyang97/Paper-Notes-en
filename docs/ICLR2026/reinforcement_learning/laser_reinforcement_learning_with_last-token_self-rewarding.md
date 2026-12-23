@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49a00589ac5376f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaSeR: Reinforcement Learning with Last-Token Self-Rewarding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1OhgEmix20](https://openreview.net/forum?id=1OhgEmix20)  
 **Code**: https://github.com/RUCBM/LaSeR  
 **Area**: Reinforcement Learning / LLM Post-training / Self-rewarding  
-**Keywords**: [RLVR, Self-rewarding, Self-verification, GRPO, Test-time scaling]
+**Keywords**: [RLVR, Self-rewarding, Self-verification, GRPO, Test-time scaling]  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/](https://en.papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/)  
 
 ## TL;DR
 LaSeR compresses the LLM's judgment of its answer correctness into the log-prob of a special token following the last answer token. By aligning this last-token self-rewarding score to verifier rewards using an MSE auxiliary loss, it simultaneously enhances RLVR reasoning capabilities and test-time self-verification with minimal additional inference cost.

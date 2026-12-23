@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a90c06a189a0b7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/leveraging_multispectral_sensors_for_color_correction_in_mobile_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/leveraging_multispectral_sensors_for_color_correction_in_mobile_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Multispectral Sensors for Color Correction in Mobile Cameras
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.08441](https://arxiv.org/abs/2512.08441)  
 **Code**: [Project Page](https://lucacogo.github.io/Mobile-Spectral-CC/)  
 **Area**: Image Generation/Image Processing  
-**Keywords**: Multispectral Sensors, Color Correction, Auto White Balance, Sensor Fusion, Mobile Cameras
+**Keywords**: Multispectral Sensors, Color Correction, Auto White Balance, Sensor Fusion, Mobile Cameras  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/leveraging_multispectral_sensors_for_color_correction_in_mobile_cameras/](https://en.papernotes.org/CVPR2026/image_generation/leveraging_multispectral_sensors_for_color_correction_in_mobile_cameras/)  
 
 ## TL;DR
 

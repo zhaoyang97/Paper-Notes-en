@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ea0d59531113d15a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/scalable_exploration_for_high-dimensional_continuous_control_via_value-guided_fl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/scalable_exploration_for_high-dimensional_continuous_control_via_value-guided_fl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Exploration for High-Dimensional Continuous Control via Value-Guided Flow
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19707](https://arxiv.org/abs/2601.19707)  
 **Area**: Reinforcement Learning/High-Dimensional Control  
-**Keywords**: High-dimensional control, value-guided flow, probability flow exploration, musculoskeletal models, actor-critic
+**Keywords**: High-dimensional control, value-guided flow, probability flow exploration, musculoskeletal models, actor-critic  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/scalable_exploration_for_high-dimensional_continuous_control_via_value-guided_fl/](https://en.papernotes.org/ICLR2026/robotics/scalable_exploration_for_high-dimensional_continuous_control_via_value-guided_fl/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c6ba72b2681f45c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributed Image Compression with Multimodal Side Information at Extremely Low Bitrates
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c6ba72b2681f45c5
 **Code**: None (Not publicly available)  
 **Area**: Model Compression / Image Compression / Diffusion Models  
 **Keywords**: Distributed Image Compression, Side Information, Latent Diffusion Model, Multimodal Alignment, Extremely Low Bitrate  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/](https://en.papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/)  
 
 ## TL;DR
 To address the issues of blurred reconstruction and loss of detail in multi-view distributed image compression at extremely low bitrates (<0.1 bpp), this paper proposes MDIC. It is the first to feed side information into a pre-trained text-to-image diffusion model in a "text + visual" multimodal format, using a text-supervised visual mask to gate the restoration of category information and object-level details lost during quantization, achieving SOTA perceptual quality on KITTI Stereo and Cityscapes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2144bafa3d589ad8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoadSceneBench: A Lightweight Benchmark for Mid-Level Road Scene Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RoadSceneBench_A_Lightweight_Benchmark_for_Mid-Level_Road_Scene_Understanding_CVPR_2026_paper.html)  
 **Code**: https://github.com/XiyanLiu/RoadSceneBench  
 **Area**: Autonomous Driving / Multimodal VLM  
-**Keywords**: Road Scene Understanding, Mid-Level Semantics, VLM, Temporal Consistency, Reinforcement Learning Reward
+**Keywords**: Road Scene Understanding, Mid-Level Semantics, VLM, Temporal Consistency, Reinforcement Learning Reward  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/](https://en.papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/)  
 
 ## TL;DR
 Addressing the long-neglected **mid-level road semantics** in autonomous driving (e.g., lane count, ego-lane index, lane-change feasibility, ramps, congestion) wedged between "pixel-level perception" and "high-level planning," this paper introduces a lightweight yet densely annotated benchmark, **RoadSceneBench** (11,705 images / 2,341 5-frame short video clips / 160k annotations). Furthermore, the authors propose **MapVLM**: first Supervised Fine-Tuning (SFT) on Qwen2.5-VL-7B, followed by reinforcement learning with Group Relative Policy Optimization (GRPO) using a Hierarchical Relational Reward with Temporal Consistency (**HRRP-T**) (frame-level three-tier reward + temporal smoothness/plausibility reward). This elevates the overall Precision/Recall from 60.6/52.7% of the strongest baseline Gemini-2.5-Pro to 75.8/72.2%.

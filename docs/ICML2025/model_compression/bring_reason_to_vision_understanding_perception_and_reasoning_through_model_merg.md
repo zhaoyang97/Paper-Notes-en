@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b973af221fc98b22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05464](https://arxiv.org/abs/2505.05464)  
 **Code**: [https://github.com/shiqichen17/VLM_Merging](https://github.com/shiqichen17/VLM_Merging)  
 **Area**: Multimodal VLM  
-**Keywords**: Model Merging, VLM Reasoning, Perception and Reasoning Decoupling, Cross-modal Transfer, Layer-wise Analysis
+**Keywords**: Model Merging, VLM Reasoning, Perception and Reasoning Decoupling, Cross-modal Transfer, Layer-wise Analysis  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/](https://en.papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/)  
 
 ## TL;DR
 By directly perform weighted averaging of the parameters of a mathematical reasoning LLM and the text components of a VLM (model merging), reasoning capability is transferred to the VLM without any training. Furthermore, a layer-wise distribution pattern is discovered where perception capabilities are concentrated in the early layers, while reasoning capabilities are concentrated in the middle and late layers.

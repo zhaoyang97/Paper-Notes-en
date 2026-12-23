@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c360b8d90568448
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARGenSeg: Image Segmentation with Autoregressive Image Generation Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20803](https://arxiv.org/abs/2510.20803)  
 **Code**: None  
 **Area**: Image Segmentation / Multimodal Large Language Models
-**Keywords**: Autoregressive image generation, VQ-VAE segmentation, MLLM unified framework, Next-Scale Prediction, unified understanding and generation
+**Keywords**: Autoregressive image generation, VQ-VAE segmentation, MLLM unified framework, Next-Scale Prediction, unified understanding and generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/](https://en.papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/)  
 
 ## TL;DR
 This paper proposes ARGenSeg — the first unified MLLM framework that leverages the autoregressive image generation paradigm for image segmentation. The model directly outputs visual tokens decoded by a VQ-VAE into segmentation masks, requiring no additional segmentation head. A next-scale prediction parallel generation strategy enables 4× inference speedup, and the method surpasses state-of-the-art on RefCOCO/+/g with significantly less training data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a46d1b9c5046dac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Pretraining Code in LLMs: A Syntax-Aware Attribution Approach
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07033](https://arxiv.org/abs/2511.07033)  
 **Code**: None  
 **Area**: LLM Pretraining
-**Keywords**: Membership Inference Attack, Code Copyright, Syntax-Aware, Pretraining Data Detection, Python
+**Keywords**: Membership Inference Attack, Code Copyright, Syntax-Aware, Pretraining Data Detection, Python  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/](https://en.papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/)  
 
 ## TL;DR
 This paper proposes SynPrune — the first syntax-aware membership inference attack (MIA) method for code. By identifying 47 Python syntactic conventions and pruning syntactically determined tokens (retaining only tokens that reflect authorial style) when computing MIA scores, SynPrune achieves an average AUROC improvement of 15.4%, enabling effective detection of pretraining data attribution in code LLMs.

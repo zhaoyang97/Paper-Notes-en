@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4db72ca8e8e45a9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Estimate Cognitive Complexity of Reading Comprehension Items?
 
 **Conference**: ACL2026  
 **arXiv**: [2510.25064](https://arxiv.org/abs/2510.25064)  
 **Code**: https://github.com/SeonjeongHwang/ReCo  
 **Area**: LLM (Other)  
-**Keywords**: Reading Comprehension Difficulty, Cognitive Complexity, Evidence Scope, Transformation Levels, Metacognitive Analysis
+**Keywords**: Reading Comprehension Difficulty, Cognitive Complexity, Evidence Scope, Transformation Levels, Metacognitive Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/](https://en.papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/)  
 
 ## TL;DR
 This paper constructs the ReCo reading comprehension cognitive complexity dataset and systematically evaluates whether 8 LLMs can automatically determine the required evidence scope and transformation levels for items. Results indicate that strong models approach but remain significantly lower than experts, particularly in identifying complete evidence sets and fine-grained word-order transformations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69ee117a68e13f2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/geometric_representation_condition_improves_equivariant_molecule_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/geometric_representation_condition_improves_equivariant_molecule_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Representation Condition Improves Equivariant Molecule Generation
 
 **Conference**: ICML 2025 (Spotlight)  
 **arXiv**: [2410.03655](https://arxiv.org/abs/2410.03655)  
 **Code**: [https://github.com/GraphPKU/GeoRCG](https://github.com/GraphPKU/GeoRCG)  
 **Area**: Computational Biology  
-**Keywords**: Molecule Generation, Equivariant Diffusion, Geometric Representation Condition, Two-Stage Generation, Conditional Molecule Generation
+**Keywords**: Molecule Generation, Equivariant Diffusion, Geometric Representation Condition, Two-Stage Generation, Conditional Molecule Generation  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/geometric_representation_condition_improves_equivariant_molecule_generation/](https://en.papernotes.org/ICML2025/computational_biology/geometric_representation_condition_improves_equivariant_molecule_generation/)  
 
 ## TL;DR
 GeoRCG proposes a two-stage molecule generation framework: first generating a low-dimensional geometric representation (informative representation), and then generating the complete molecule conditioned on this representation. This achieves an average improvement of 50% on conditional molecule generation tasks, while reducing the number of diffusion steps from 1000 to 100.

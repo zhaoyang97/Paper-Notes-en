@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe3fe9837afc07f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCI-Verifier: Scientific Verifier with Thinking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kBzqPE8FTE](https://openreview.net/forum?id=kBzqPE8FTE)  
 **Code**: None (Project Page: SCI-Verifier)  
 **Area**: LLM Reasoning / Answer Verification / Scientific Reasoning  
-**Keywords**: Answer Verifier, Equivalence Judgment, Chain-of-Thought, Interdisciplinary Benchmark, Post-training
+**Keywords**: Answer Verifier, Equivalence Judgment, Chain-of-Thought, Interdisciplinary Benchmark, Post-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/](https://en.papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/)  
 
 ## TL;DR
 Addressing the pain point where scientific reasoning answers possess diverse forms making equivalence judgment difficult, this work tackles the problem from both data and modeling sides: constructing SCI-VerifyBench, an interdisciplinary verification benchmark with equivalent transformations covering five subjects (Math, Physics, Chemistry, Biology, and General QA), and post-training a verifier SCI-Verifier with "concise thinking" via SFT+RL. The 8B version matches the performance of the closed-source SOTA model GPT-5 on scientific verification tasks.

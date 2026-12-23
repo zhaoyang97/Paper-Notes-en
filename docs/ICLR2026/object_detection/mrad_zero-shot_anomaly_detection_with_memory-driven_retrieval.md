@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a9b3bba0ec63f0fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # MRAD: Zero-Shot Anomaly Detection with Memory-Driven Retrieval
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a9b3bba0ec63f0fe
 **Code**: [https://github.com/CROVO1026/MRAD](https://github.com/CROVO1026/MRAD)  
 **Area**: Object Detection  
 **Keywords**: Zero-Shot Anomaly Detection, Memory Bank, Feature Retrieval, CLIP, Prompt Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/](https://en.papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/)  
 
 ## TL;DR
 MRAD replaces the parametric fitting of $p(y|x)$ in mainstream ZSAD with "similarity retrieval from a feature-label memory bank." The training-free version suppresses WinCLIP, and combined with two linear fine-tuning layers and dynamic prompts injected with regional priors, it achieves SOTA across 16 industrial and medical datasets.

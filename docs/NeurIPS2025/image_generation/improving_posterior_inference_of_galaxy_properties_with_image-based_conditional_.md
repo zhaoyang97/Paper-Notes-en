@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 148072f6c5fd4971
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/improving_posterior_inference_of_galaxy_properties_with_image-based_conditional_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/improving_posterior_inference_of_galaxy_properties_with_image-based_conditional_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Posterior Inference of Galaxy Properties with Image-Based Conditional Flow Matching
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.05078](https://arxiv.org/abs/2512.05078)  
 **Code**: Not released  
 **Area**: Image Generation
-**Keywords**: conditional flow matching, galaxy property estimation, simulation-based inference, morphology, posterior inference
+**Keywords**: conditional flow matching, galaxy property estimation, simulation-based inference, morphology, posterior inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/improving_posterior_inference_of_galaxy_properties_with_image-based_conditional_/](https://en.papernotes.org/NeurIPS2025/image_generation/improving_posterior_inference_of_galaxy_properties_with_image-based_conditional_/)  
 
 ## TL;DR
 

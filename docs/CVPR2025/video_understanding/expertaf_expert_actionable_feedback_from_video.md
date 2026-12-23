@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78b85152180ae01d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpertAF: Expert Actionable Feedback from Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.00672](https://arxiv.org/abs/2408.00672)  
 **Code**: Coming soon  
 **Area**: Video Understanding  
-**Keywords**: Skill Assessment, Actionable Feedback, Multimodal Video-Language Model, Coaching Feedback, 3D Human Pose
+**Keywords**: Skill Assessment, Actionable Feedback, Multimodal Video-Language Model, Coaching Feedback, 3D Human Pose  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/](https://en.papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/)  
 
 ## TL;DR
 

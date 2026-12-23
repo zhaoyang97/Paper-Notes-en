@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff37a64609c45de6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiple Token Divergence: Measuring and Steering In-Context Computation Density
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ff37a64609c45de6
 **Code**: [github.com/vincentherrmann/multiple-token-divergence](https://github.com/vincentherrmann/multiple-token-divergence)  
 **Area**: Interpretability / Analysis of In-Context Computation in Language Models  
 **Keywords**: in-context computation, multiple token prediction, KL divergence, reasoning complexity, decoding steering  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/](https://en.papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/)  
 
 ## TL;DR
 This paper proposes **Multiple Token Divergence (MTD)**—a training-free metric that measures the "computational effort" of a language model at each step via the KL divergence between the full model's output distribution and a shallow auxiliary prediction head's distribution. Based on this, a decoding method called **Divergence Steering** is derived to regulate the "computation density" of generated text.

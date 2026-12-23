@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0410952149d13d33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/geometry-as-context_modulating_explicit_3d_in_scene-consistent_video_generation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/geometry-as-context_modulating_explicit_3d_in_scene-consistent_video_generation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-as-context: Modulating Explicit 3D in Scene-consistent Video Generation to Geometry Context
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21929](https://arxiv.org/abs/2602.21929)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Scene-consistent Video Generation, Geometry Context, Autoregressive Generation, Camera Control, 3D Reconstruction
+**Keywords**: Scene-consistent Video Generation, Geometry Context, Autoregressive Generation, Camera Control, 3D Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/geometry-as-context_modulating_explicit_3d_in_scene-consistent_video_generation_/](https://en.papernotes.org/CVPR2026/video_generation/geometry-as-context_modulating_explicit_3d_in_scene-consistent_video_generation_/)  
 
 ## TL;DR
 

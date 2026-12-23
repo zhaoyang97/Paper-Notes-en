@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 628ae5a4f2c6c007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BadScientist: Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 628ae5a4f2c6c007
 **Code**: [Project Homepage bad-scientist.github.io](https://bad-scientist.github.io)  
 **Area**: LLM Evaluation / AI Safety  
 **Keywords**: LLM Review, Paper Fraud, Research Integrity, Agent Adversaries, Threshold Calibration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/](https://en.papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/)  
 
 ## TL;DR
 The authors developed a "BadScientist" pipeline: a generation agent that conducts no real experiments uses five "performative fraud" strategies to write seemingly rigorous but fundamentally unsound papers. These are then fed to a multi-model reviewer agent composed of o3 / o4-mini / GPT-4.1. Results show that the acceptance rate for fraudulent papers reaches up to **82%**. Furthermore, reviewers often point out integrity issues in their text comments while still assigning acceptance scores (concern-acceptance conflict), and existing mitigation methods perform barely better than random guessing.

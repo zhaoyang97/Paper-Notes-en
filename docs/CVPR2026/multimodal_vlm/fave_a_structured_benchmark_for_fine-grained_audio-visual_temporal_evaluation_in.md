@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 67a3929ac9a80bd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/fave_a_structured_benchmark_for_fine-grained_audio-visual_temporal_evaluation_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/fave_a_structured_benchmark_for_fine-grained_audio-visual_temporal_evaluation_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAVE: A Structured Benchmark for Fine-Grained Audio-Visual Temporal Evaluation in Multimodal LLMs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 67a3929ac9a80bd0
 **Code**: None  
 **Area**: Multimodal VLM / Audio-Visual Understanding  
 **Keywords**: Audio-visual large models, fine-grained temporal reasoning, cross-modal alignment, multimodal benchmark, AVLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/fave_a_structured_benchmark_for_fine-grained_audio-visual_temporal_evaluation_in/](https://en.papernotes.org/CVPR2026/multimodal_vlm/fave_a_structured_benchmark_for_fine-grained_audio-visual_temporal_evaluation_in/)  
 
 ## TL;DR
 FAVE is a three-layer benchmark specifically designed to evaluate whether Audio-Visual Large Language Models (AVLLMs) can align audio and video streams within the same time window and perform fine-grained temporal reasoning. Using a scalable pipeline involving shot segmentation, dual-modal captioning, GPT synthesis, and human verification, it constructs nearly 10,000 timestamped QA pairs based on QVHighlights. Evaluations of 13 SoTA models show that even the strongest model, Gemini 1.5, performs significantly below human levels, while open-source models suffer near-total failure, indicating that joint cross-modal temporal understanding remains an open problem.

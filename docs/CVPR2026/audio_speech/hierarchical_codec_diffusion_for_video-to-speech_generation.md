@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b1795832d961dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Codec Diffusion for Video-to-Speech Generation
 
 **Conference**: CVPR2026  
 **arXiv**: [2604.15923](https://arxiv.org/abs/2604.15923)  
 **Code**: https://github.com/Jiaxin-Ye/HiCoDiT (Available)  
 **Area**: Multimodal Generation / Speech Synthesis / Discrete Diffusion  
-**Keywords**: Video-to-Speech (VTS), RVQ Codec, Discrete Diffusion, Speech Hierarchy Prior, AdaLN
+**Keywords**: Video-to-Speech (VTS), RVQ Codec, Discrete Diffusion, Speech Hierarchy Prior, AdaLN  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/](https://en.papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/)  
 
 ## TL;DR
 HiCoDiT reframes "silent video to speech" generation as a masked diffusion task that proceeds **layer-by-layer along the RVQ discrete token hierarchy**. Lower-level tokens handle content and timbre under lip-motion and identity guidance, while higher-level tokens manage prosody via dual-scale AdaLN modulation of expressions. This approach achieves leading performance in naturalness, intelligibility, and lip-sync on LRS2/LRS3 through zero-shot cross-dataset evaluation.

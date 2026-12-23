@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d7a8ab22aa415dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MineDraft: A Framework for Batch Parallel Speculative Decoding
 
 **Conference**: ICML2026  
 **arXiv**: [2603.18016](https://arxiv.org/abs/2603.18016)  
 **Code**: Available (MineDraft GitHub repository, detailed URL not provided in paper, released as a vLLM plugin)  
 **Area**: LLM Efficiency / Inference Acceleration  
-**Keywords**: Speculative Decoding, Parallel Speculative Decoding, Batch Parallelism, vLLM, GPU Overlap
+**Keywords**: Speculative Decoding, Parallel Speculative Decoding, Batch Parallelism, vLLM, GPU Overlap  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/](https://en.papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/)  
 
 ## TL;DR
 MineDraft maintains two batches of requests and **overlaps the execution** of drafting for one batch with the verification of another on two independent sets of GPUs. This transforms the sequential "draft-verify" pipeline of speculative decoding into batch-parallel PSD. At the cost of only one additional GPU, it increases throughput by up to 75% and reduces end-to-end latency by up to 39% compared to standard SD, and is implemented as a plug-and-play vLLM plugin.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fadd337bd9fe759c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ensembling Sparse Autoencoders
 
 **Conference**: ICML2026  
 **arXiv**: [2505.16077](https://arxiv.org/abs/2505.16077)  
 **Code**: Submitted with supplementary material (as noted in paper footnotes)  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Sparse Autoencoders, Ensemble Learning, Bagging, Boosting, Feature Interpretability
+**Keywords**: Sparse Autoencoders, Ensemble Learning, Bagging, Boosting, Feature Interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/](https://en.papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/)  
 
 ## TL;DR
 A single Sparse Autoencoder (SAE) only captures a limited subset of features in the activation space. This paper adapts bagging and boosting from supervised learning to SAEs, demonstrating that "ensembling multiple SAE reconstructions" is mathematically equivalent to "concatenating their feature dictionaries." Using naive bagging and boosting implementations, the authors simultaneously improve reconstruction quality, feature stability, and downstream task performance.

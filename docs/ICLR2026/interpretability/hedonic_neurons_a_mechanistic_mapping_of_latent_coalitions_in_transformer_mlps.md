@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 0e59b9a29d9f936d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hedonic Neurons: A Mechanistic Mapping of Latent Coalitions in Transformer MLPs
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 0e59b9a29d9f936d
 **Code**: [https://github.com/TaKneeAa/hedonicNeurons](https://github.com/TaKneeAa/hedonicNeurons)  
 **Area**: Mechanistic Interpretability / Cooperative Game Theory / LLM Internal Representations  
 **Keywords**: hedonic game, neuron coalition, PAC-stable, LoRA, MLP, synergy, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/](https://en.papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/)  
 
 ## TL;DR
 By treating neurons in Transformer MLPs as "rational players" in a cooperative game, this work employs hedonic games and the PAC-Top-Cover algorithm to identify neuron coalitions where "joint ablation effects superimpose non-linearly." This reveals how LoRA fine-tuning encodes task features within synergistic neuron groups.

@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 39cf30600c428569
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Motion Matters: A Deconstruct-Recompose Paradigm for Reinforcement Learning Pre-training from Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Local_Motion_Matters_A_Deconstruct_Recompose_Paradigm_for_Reinforcement_Learning_Pre-training_CVPR_2026_paper.html)  
 **Area**: Reinforcement Learning / Video Pre-training  
-**Keywords**: Video Pre-training, Reinforcement Learning, Local Motion, World Models, Cross-morphology Transfer
+**Keywords**: Video Pre-training, Reinforcement Learning, Local Motion, World Models, Cross-morphology Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/](https://en.papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/)  
 
 ## TL;DR
 This work deconstructs complex "global motion" in videos into morphology-agnostic "atomic actions" (local optical flow patches). A dual-attention encoder learns transferable local motion representations, which are recomposed into a world model via a learnable aggregation token. This paradigm significantly enhances RL sample efficiency and final performance on downstream robotic control tasks such as DMControl Remastered and Meta-World.

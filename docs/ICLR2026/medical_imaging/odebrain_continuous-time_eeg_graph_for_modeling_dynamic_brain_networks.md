@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c599721420d4d11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODEBRAIN: Continuous-Time EEG Graph for Modeling Dynamic Brain Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9EjZGs8ube](https://openreview.net/forum?id=9EjZGs8ube)  
 **Code**: https://github.com/HHJIAnmo/ODEBRAIN (Available)  
 **Area**: Medical Signals / EEG / Dynamic Brain Network Modeling  
-**Keywords**: Neural ODE, Brain Network, Continuous-time Modeling, Temporal Graph, Epilepsy Detection
+**Keywords**: Neural ODE, Brain Network, Continuous-time Modeling, Temporal Graph, Epilepsy Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/](https://en.papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/)  
 
 ## TL;DR
 ODEBRAIN utilizes Neural Ordinary Differential Equations (NODE) to explicitly model multi-channel EEG as a "continuous-time dynamic system." By constructing noise-resistant initial states through a dual encoder, solving latent space trajectories via an adaptive spatio-temporal vector field, and employing a graph-structured multi-step prediction loss, it significantly outperforms discrete recurrent baselines on TUSZ/TUAB epilepsy and abnormal EEG tasks (F1 gain of 6.0%, ACC gain of 8.1%).

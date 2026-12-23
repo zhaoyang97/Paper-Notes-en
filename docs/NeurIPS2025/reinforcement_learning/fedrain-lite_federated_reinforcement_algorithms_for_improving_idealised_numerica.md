@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dcb193f782a602e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedRAIN-Lite: Federated Reinforcement Algorithms for Improving Idealised Numerical Weather and Climate Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.14315](https://arxiv.org/abs/2508.14315)  
 **Code**: [GitHub](https://github.com/p3jitnath/climate-rl-fedrl)  
 **Area**: Reinforcement Learning
-**Keywords**: Federated Reinforcement Learning, Climate Modeling, Parameterization, Energy Balance Model, DDPG
+**Keywords**: Federated Reinforcement Learning, Climate Modeling, Parameterization, Energy Balance Model, DDPG  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/)  
 
 ## TL;DR
 This paper proposes FedRAIN-Lite, a federated reinforcement learning framework that assigns RL agents to individual latitude bands to learn local climate parameterization policies with periodic global aggregation. Evaluated on a hierarchical idealized energy balance model (EBM), DDPG with this framework reduces area-weighted RMSE by over 50% in tropical and mid-latitude regions, providing a viable pathway for scaling RL to full-scale GCMs.

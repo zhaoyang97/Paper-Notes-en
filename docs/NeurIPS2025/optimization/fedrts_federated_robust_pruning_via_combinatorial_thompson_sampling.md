@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cea2788342052bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedRTS: Federated Robust Pruning via Combinatorial Thompson Sampling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.19122](https://arxiv.org/abs/2501.19122)  
 **Code**: [GitHub](https://github.com/Little0o0/FedRTS)  
 **Area**: Optimization
-**Keywords**: Federated Learning, Dynamic Pruning, Thompson Sampling, Combinatorial Multi-Armed Bandit, Sparse Training
+**Keywords**: Federated Learning, Dynamic Pruning, Thompson Sampling, Combinatorial Multi-Armed Bandit, Sparse Training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/](https://en.papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/)  
 
 ## TL;DR
 This paper reformulates federated dynamic pruning as a Combinatorial Multi-Armed Bandit (CMAB) problem and proposes TSAdj, a Thompson Sampling-based topology adjustment mechanism. By replacing deterministic decisions with probabilistic ones, the method obtains more robust sparse model topologies while significantly reducing communication overhead.

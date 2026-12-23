@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f3e8a24ab11bcf3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Uniqueness and Novelty Metrics for Generative Modeling of Inorganic Crystals
 
 **Conference**: NeurIPS 2025 (AI4Mat Workshop)
 **arXiv**: [2510.12405](https://arxiv.org/abs/2510.12405)  
 **Code**: [GitHub](https://github.com/WMD-group/xtalmet)  
 **Area**: Generative Models / Materials Science / Evaluation Metrics
-**Keywords**: crystal generation, uniqueness, novelty, distance function, AMD, Magpie, StructureMatcher
+**Keywords**: crystal generation, uniqueness, novelty, distance function, AMD, Magpie, StructureMatcher  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/](https://en.papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/)  
 
 ## TL;DR
 This paper identifies four critical flaws in the widely adopted discrete distance function (StructureMatcher) used to evaluate inorganic crystal generative models, and proposes continuous distance functions based on Magpie fingerprints (composition) and AMD vectors (structure) to achieve more reliable uniqueness and novelty metrics.

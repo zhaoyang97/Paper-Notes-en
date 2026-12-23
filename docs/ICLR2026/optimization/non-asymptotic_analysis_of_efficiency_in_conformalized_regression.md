@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 947acc40319b163d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/non-asymptotic_analysis_of_efficiency_in_conformalized_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/non-asymptotic_analysis_of_efficiency_in_conformalized_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Asymptotic Analysis of Efficiency in Conformalized Regression
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.07093](https://arxiv.org/abs/2510.07093)  
 **Code**: None  
 **Area**: Optimization / Statistical Learning Theory  
-**Keywords**: Conformal Prediction, Quantile Regression, Non-asymptotic Analysis, Prediction Set Efficiency, Uncertainty Quantification
+**Keywords**: Conformal Prediction, Quantile Regression, Non-asymptotic Analysis, Prediction Set Efficiency, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/non-asymptotic_analysis_of_efficiency_in_conformalized_regression/](https://en.papernotes.org/ICLR2026/optimization/non-asymptotic_analysis_of_efficiency_in_conformalized_regression/)  
 
 ## TL;DR
 

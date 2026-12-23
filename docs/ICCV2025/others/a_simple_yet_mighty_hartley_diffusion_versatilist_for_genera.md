@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: a09f6f341cad97d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Simple yet Mighty Hartley Diffusion Versatilist for Generalizable Dense Vision Tasks
 
 **Conference**: ICCV 2025
 **Code**: No public information  
 **Area**: Others  
-**Keywords**: Diffusion Models, Discrete Hartley Transform, Domain Generalization, Semantic Segmentation, Depth Estimation, Dehazing
+**Keywords**: Diffusion Models, Discrete Hartley Transform, Domain Generalization, Semantic Segmentation, Depth Estimation, Dehazing  
+**Web**: [https://en.papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/](https://en.papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/)  
 
 ## TL;DR
 This paper proposes HarDiff — a frequency-domain learning strategy based on the Discrete Hartley Transform (DHT) — that enhances the cross-domain generalization capability of diffusion models on dense vision tasks through low-frequency training (extracting structural priors from the source domain) and high-frequency sampling (leveraging target-domain detail guidance). HarDiff achieves state-of-the-art results across 12 benchmarks spanning semantic segmentation, depth estimation, and image dehazing.

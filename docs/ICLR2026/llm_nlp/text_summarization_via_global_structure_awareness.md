@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c29c742be47d8443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text Summarization via Global Structure Awareness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uNaXiGL5uo](https://openreview.net/forum?id=uNaXiGL5uo)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Text Summarization, Topological Data Analysis, Persistent Homology, Long Document Compression, Unsupervised Extraction
+**Keywords**: Text Summarization, Topological Data Analysis, Persistent Homology, Long Document Compression, Unsupervised Extraction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/](https://en.papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/)  
 
 ## TL;DR
 GloSA-sum introduces Topological Data Analysis (TDA) to text summarization for the first time. It utilizes persistent homology to identify the document's semantic skeleton and logical loops, storing them in a "protection pool." A lightweight proxy metric is then used to iteratively delete sentences, achieving fast and accurate compression without losing core logic chains, while effectively shortening contexts for downstream LLM tasks.

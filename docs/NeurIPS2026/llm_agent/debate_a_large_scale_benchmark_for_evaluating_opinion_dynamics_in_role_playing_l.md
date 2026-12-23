@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 72db8b63984d254b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEBATE: A Large-Scale Benchmark for Evaluating Opinion Dynamics in Role-Playing LLM Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.25110](https://arxiv.org/abs/2510.25110)  
 **Code**: [https://github.com/seantw/DEBATE_LLM](https://github.com/seantw/DEBATE_LLM)  
 **Area**: LLM Agent  
-**Keywords**: opinion dynamics, role-playing agents, multi-agent simulation, supervised fine-tuning, consensus convergence
+**Keywords**: opinion dynamics, role-playing agents, multi-agent simulation, supervised fine-tuning, consensus convergence  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/](https://en.papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/)  
 
 ## TL;DR
 Introduces DEBATE, the first large-scale empirical benchmark grounded in 2,788 human participants across 107 controversial topics to evaluate the fidelity of opinion dynamics in multi-agent role-playing LLMs, diagnosing persistent premature consensus convergence and showing that supervised fine-tuning partially restores human-like resistance to conformity.

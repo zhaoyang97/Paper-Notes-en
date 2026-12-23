@@ -17,6 +17,9 @@ tags:
 - Dynamic Token Routing
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/) for clean math rendering, diagrams, and cross-venue search.
+
 # TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=WY14vlL5DB](https://openreview.net/forum?id=WY14vlL5DB)  
 **Code**: [https://turbovggt.github.io/](https://turbovggt.github.io/)  
 **Area**: 3D Reconstruction & Rendering
-**Keywords**: 3D Reconstruction, Visual Geometry Transformer, Adaptive Sparse Attention, Feed-forward Geometry Estimation, Dynamic Token Routing
+**Keywords**: 3D Reconstruction, Visual Geometry Transformer, Adaptive Sparse Attention, Feed-forward Geometry Estimation, Dynamic Token Routing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/)  
 
 ## TL;DR
 Addressing the quadratic complexity explosion of dense global attention in visual geometry transformers for multi-view 3D reconstruction, TurboVGGT introduces an adaptive alternating attention mechanism that dynamically routes sparsity budgets across layers and frames via a gating network while learning representative tokens for cross-view cross-attention, achieving up to 18× speedup and lower peak GPU memory while matching or surpassing baseline reconstruction accuracy.

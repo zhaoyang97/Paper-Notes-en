@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: da6d109ea9e34365
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Domains through Subspace-Aware Model Merging
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: da6d109ea9e34365
 **Code**: https://github.com/VirtualSpaceman/score_cvpr26 (Available)  
 **Area**: Model Compression / Model Merging  
 **Keywords**: Model Merging, Domain Generalization, Singular Value Decomposition, Subspace Conflict, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/](https://en.papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/)  
 
 ## TL;DR
 This paper discovers that merging models fine-tuned on different domains to generalize to unseen domains produces much stronger singular subspace conflicts than conventional multi-task merging. It proposes SCORE: a method that performs a change-of-basis using a shared orthogonal basis constructed from the concatenated principal singular vectors of all models. By retaining diagonal elements (consistent directions) and trimming off-diagonal outliers (conflicted directions), SCORE outperforms existing merging methods across 8 domain generalization benchmarks and 3 model scales.

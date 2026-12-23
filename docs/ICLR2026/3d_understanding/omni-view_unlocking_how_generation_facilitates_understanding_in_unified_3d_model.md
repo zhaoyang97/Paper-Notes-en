@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 136c7d06f161f388
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 136c7d06f161f388
 **Code**: [https://github.com/AIDC-AI/Omni-View](https://github.com/AIDC-AI/Omni-View)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Unified Understanding and Generation, 3D Scene Understanding, Novel View Synthesis, Spatial Reasoning, Multi-view  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/](https://en.papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/)  
 
 ## TL;DR
 Omni-View is a unified 3D scene understanding and generation model that enhances understanding performance through the generative capabilities of a texture module (novel view synthesis) and a geometry module (depth/pose estimation), achieving a score of 55.4 on VSI-Bench and surpassing all existing specialized 3D understanding models.

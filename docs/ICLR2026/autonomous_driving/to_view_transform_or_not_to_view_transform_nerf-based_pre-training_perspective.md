@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7d1085df363f9ce9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/to_view_transform_or_not_to_view_transform_nerf-based_pre-training_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/to_view_transform_or_not_to_view_transform_nerf-based_pre-training_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # To View Transform or Not to View Transform: NeRF-based Pre-training Perspective
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 7d1085df363f9ce9
 **Code**: No public code available yet  
 **Area**: Autonomous Driving / 3D Perception / NeRF Pre-training  
 **Keywords**: NeRF Pre-training, View Transformation, 3D Object Detection, Occupancy Prediction, Continuous Point Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/to_view_transform_or_not_to_view_transform_nerf-based_pre-training_perspective/](https://en.papernotes.org/ICLR2026/autonomous_driving/to_view_transform_or_not_to_view_transform_nerf-based_pre-training_perspective/)  
 
 ## TL;DR
 NeRP3D argues that hard-linking NeRF pre-training to discrete BEV/voxel view transformation backbones compromises the advantages of continuous radiance fields. Thus, it directly utilizes NeRF-like continuous point queries to unify reconstruction pre-training and autonomous driving 3D perception. It outperforms existing NeRF pre-training methods in reconstruction, detection, occupancy prediction, and HD mapping tasks on nuScenes.

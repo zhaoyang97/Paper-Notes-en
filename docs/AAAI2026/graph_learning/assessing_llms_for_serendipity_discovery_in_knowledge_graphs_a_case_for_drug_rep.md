@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3a28ae3d0ea7716
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assessing LLMs for Serendipity Discovery in Knowledge Graphs: A Case for Drug Repurposing
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12472](https://arxiv.org/abs/2511.12472)  
 **Code**: [cwru-db-group/serenQA](https://cwru-db-group.github.io/serenQA)  
 **Area**: Graph Learning
-**Keywords**: Serendipity, Knowledge Graph Question Answering, LLM Evaluation, Drug Repurposing, information theory
+**Keywords**: Serendipity, Knowledge Graph Question Answering, LLM Evaluation, Drug Repurposing, information theory  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep/](https://en.papernotes.org/AAAI2026/graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/) for clean math rendering, diagrams, and cross-venue search.
+
 # E3-Rewrite: Learning to Rewrite SQL for Executability, Equivalence, and Efficiency
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1493/)  
 **Area**: LLM Reasoning  
-**Keywords**: SQL Query Rewriting, Reinforcement Learning, GRPO, Execution-Aware Context, Hybrid Demonstration Retrieval
+**Keywords**: SQL Query Rewriting, Reinforcement Learning, GRPO, Execution-Aware Context, Hybrid Demonstration Retrieval  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/](https://en.papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/)  
 
 ## TL;DR
 E3-Rewrite is an end-to-end LLM-based SQL rewriting framework that breaks free from rigid rule-based paradigms by incorporating execution plan hints into context and optimizing executability, equivalence, and latency through a two-stage curriculum-guided GRPO framework, reducing query execution time by up to 25.6% over strong baselines.

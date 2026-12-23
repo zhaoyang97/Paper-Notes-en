@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39c75a8b774fb442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/ferretnet_efficient_synthetic_image_detection_via_local_pixel_dependencies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/ferretnet_efficient_synthetic_image_detection_via_local_pixel_dependencies/) for clean math rendering, diagrams, and cross-venue search.
+
 # FerretNet: Efficient Synthetic Image Detection via Local Pixel Dependencies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20890](https://arxiv.org/abs/2509.20890)  
 **Code**: [https://github.com/xigua7105/FerretNet](https://github.com/xigua7105/FerretNet)  
 **Area**: Image Generation
-**Keywords**: Synthetic image detection, local pixel dependency, Markov random field, lightweight network, cross-model generalization
+**Keywords**: Synthetic image detection, local pixel dependency, Markov random field, lightweight network, cross-model generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/ferretnet_efficient_synthetic_image_detection_via_local_pixel_dependencies/](https://en.papernotes.org/NeurIPS2025/image_generation/ferretnet_efficient_synthetic_image_detection_via_local_pixel_dependencies/)  
 
 ## TL;DR
 

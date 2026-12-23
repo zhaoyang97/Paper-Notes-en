@@ -15,6 +15,9 @@ content_hash: eb137a953a44b6a7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/debiased_neural_operators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/debiased_neural_operators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debiased Neural Operators
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=mQdVK1aZXM](https://openreview.net/forum?id=mQdVK1aZXM)  
 **Code**: [https://anonymous.4open.science/r/1C71](https://anonymous.4open.science/r/1C71)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Neural Operators, Debiased Machine Learning, Neyman Orthogonality, Riesz Regression, PDE Functional Inference
+**Keywords**: Neural Operators, Debiased Machine Learning, Neyman Orthogonality, Riesz Regression, PDE Functional Inference  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/debiased_neural_operators/](https://en.papernotes.org/ICLR2027/physics/debiased_neural_operators/)  
 
 ## TL;DR
 This paper introduces DOPE, a model-agnostic semiparametric framework for estimating scalar functionals of neural operator solution trajectories from sparse, irregular observations by treating the neural operator as an operator-valued nuisance and learning a Neyman-orthogonal Riesz correction via automatic differentiation, eliminating first-order plug-in bias and reducing RMSE by up to 35.4%–90.8% across pharmacokinetics, 2D Darcy flow, and real-world ETTh1 data.

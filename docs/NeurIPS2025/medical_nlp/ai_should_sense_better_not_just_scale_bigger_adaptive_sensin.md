@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25b43386bd6d1c0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI Should Sense Better, Not Just Scale Bigger: Adaptive Sensing as a Paradigm Shift
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.07820](https://arxiv.org/abs/2507.07820)  
 **Code**: None (Position Paper)  
 **Area**: Perception Systems / Embodied AI
-**Keywords**: Adaptive Sensing, Paradigm Shift, Sensor Optimization, Closed-Loop Perception, Embodied AI
+**Keywords**: Adaptive Sensing, Paradigm Shift, Sensor Optimization, Closed-Loop Perception, Embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/](https://en.papernotes.org/NeurIPS2025/medical_nlp/ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/)  
 
 ## TL;DR
 

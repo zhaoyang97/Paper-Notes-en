@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ba203a2bdbe6212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # GLUS: Global-Local Reasoning Unified into A Single Large Language Model for Video Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.07962](https://arxiv.org/abs/2504.07962)  
 **Code**: [https://glus-video.github.io/](https://glus-video.github.io/) (Project Page)  
 **Area**: Segmentation  
-**Keywords**: Video Object Segmentation, Multimodal Large Language Model, Global-Local Reasoning, Memory Bank, Referring Video Object Segmentation
+**Keywords**: Video Object Segmentation, Multimodal Large Language Model, Global-Local Reasoning, Memory Bank, Referring Video Object Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/](https://en.papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/)  
 
 ## TL;DR
 This paper proposes the GLUS framework, which unifies global understanding and local temporal consistency into a single MLLM through a frame partition strategy of "context frames (global reasoning) + query frames (local tracking)". Combined with an end-to-end trained VOS memory bank module, it significantly outperforms all MLLM-based methods on MeViS (J&F 51.3%).

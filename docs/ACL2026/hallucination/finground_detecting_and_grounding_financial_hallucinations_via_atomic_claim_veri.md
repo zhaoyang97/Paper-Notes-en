@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 495635d222b13e09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinGround: Detecting and Grounding Financial Hallucinations via Atomic Claim Verification
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23588](https://arxiv.org/abs/2604.23588)  
 **Code**: Undisclosed  
 **Area**: Hallucination Detection  
-**Keywords**: Financial QA, Atomic Claim Verification, Formula Reconstruction, Table Attribution, Knowledge Distillation
+**Keywords**: Financial QA, Atomic Claim Verification, Formula Reconstruction, Table Attribution, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/](https://en.papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/)  
 
 ## TL;DR
 FinGround is a three-stage "verify-then-ground" pipeline for financial document QA: (1) finance-aware hybrid retrieval; (2) decomposing answers into atomic claims and verifying them using a type-routed strategy across a six-category taxonomy (Numerical, Temporal, Entity Property, Comparative, Regulatory, Computational—where computational claims use formula reconstruction and arithmetic re-verification); (3) grounded rewriting of unsupported claims with paragraph/cell-level citations. By distilling GPT-4o into an 8B detector, it achieves a 91.4% F1 score with 18× acceleration, reducing the hallucination rate by 78% compared to GPT-4o+CoT.

@@ -13,6 +13,9 @@ tags:
   - "open web navigation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ZNrLliM4V4](https://openreview.net/forum?id=ZNrLliM4V4)  
 **Code**: [https://openwebrl.github.io](https://openwebrl.github.io)  
 **Area**: LLM Agent  
-**Keywords**: web agents, online reinforcement learning, visual web agents, multi-turn GRPO, open web navigation
+**Keywords**: web agents, online reinforcement learning, visual web agents, multi-turn GRPO, open web navigation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/](https://en.papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/)  
 
 ## TL;DR
 Presents OpenWebRL, the first open framework for training visual web agents via online multi-turn reinforcement learning directly on live websites, achieving open-source SOTA on three live-web benchmarks with a 4B model using only 412 demonstration trajectories and 2.2K online tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76a6ab6037e4b946
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Single Images: Retrieval Self-Augmented Unsupervised Camouflaged Object Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.18437](https://arxiv.org/abs/2510.18437)  
 **Code**: [https://github.com/xiaohainku/RISE](https://github.com/xiaohainku/RISE)  
 **Area**: Segmentation / Camouflaged Object Detection / Unsupervised
-**Keywords**: camouflaged object detection, unsupervised segmentation, retrieval-augmented, KNN, prototype library
+**Keywords**: camouflaged object detection, unsupervised segmentation, retrieval-augmented, KNN, prototype library  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/](https://en.papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/)  
 
 ## TL;DR
 

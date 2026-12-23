@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 3fa51b762da29dd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeMorph: Tuning-Free Generalized Image Morphing with Diffusion Model
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 3fa51b762da29dd4
 - **Code**: [GitHub](https://yukangcao.github.io/FreeMorph/)
 - **Area**: Image Generation / Image Transformation
 - **Keywords**: Image Morphing, Diffusion Model, Tuning-Free, Self-Attention, Spherical Interpolation
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/](https://en.papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/)
 
 ## TL;DR
 

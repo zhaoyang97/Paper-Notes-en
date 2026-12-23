@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5052c8fb9c6f11c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PicoSAM3: Real-Time In-Sensor Region-of-Interest Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11917](https://arxiv.org/abs/2603.11917)  
 **Code**: [GitHub](https://github.com/pbonazzi/picosam3)  
 **Area**: Segmentation / Edge Deployment  
-**Keywords**: In-sensor computing, SAM distillation, INT8 quantization, lightweight segmentation, Sony IMX500, ROI prompts
+**Keywords**: In-sensor computing, SAM distillation, INT8 quantization, lightweight segmentation, Sony IMX500, ROI prompts  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/)  
 
 ## TL;DR
 PicoSAM3 is an ultra-lightweight promptable segmentation model with 1.3M parameters. Through implicit ROI prompt encoding, a dense CNN architecture (transformer-free), SAM3 knowledge distillation, and INT8 quantization, it achieves 65.45% mIoU on COCO and real-time inference within 11.82ms on the Sony IMX500 vision sensor.

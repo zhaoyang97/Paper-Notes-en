@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 4c3d2e1a8f9b7c6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/) for clean math rendering, diagrams, and cross-venue search.
+
 # RamanBench: A Large-Scale Benchmark for Machine Learning on Raman Spectroscopy
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 4c3d2e1a8f9b7c6d
 **OpenReview**: [https://openreview.net/forum?id=7sQ3RroZKg](https://openreview.net/forum?id=7sQ3RroZKg)  
 **Code**: [https://github.com/ml-lab-htw/RamanBench](https://github.com/ml-lab-htw/RamanBench)  
 **Area**: Others  
-**Keywords**: Raman spectroscopy, machine learning benchmark, tabular foundation models, time series classification, interdisciplinary benchmark
+**Keywords**: Raman spectroscopy, machine learning benchmark, tabular foundation models, time series classification, interdisciplinary benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/](https://en.papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/)  
 
 ## TL;DR
 This paper introduces RamanBench, the first large-scale, fully reproducible benchmark unifying 77 datasets, 169 prediction targets, and over 325k spectra across four domains, showing under standardized evaluation of 28 models that tabular foundation models consistently outperform domain-specific architectures while significant headroom remains.

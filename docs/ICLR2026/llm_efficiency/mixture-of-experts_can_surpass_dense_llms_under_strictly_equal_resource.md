@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4dd7289be7ad97c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4dd7289be7ad97c8
 **Code**: [https://huggingface.co/kamanphoebe/moe_surpass_dense](https://huggingface.co/kamanphoebe/moe_surpass_dense)  
 **Area**: LLM Efficiency / MoE Architecture  
 **Keywords**: Mixture-of-Experts, Activation Rate, Equal Resource Comparison, Data Reuse, Architecture Search  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/](https://en.papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/)  
 
 ## TL;DR
 Under the premise of **strictly equal total parameters N, training compute C, and data volume D**, the authors optimize the MoE backbone and control the activation rate within an optimal range of approximately 20%. This demonstrates for the first time that MoE can consistently surpass dense models of equivalent resources. A data reuse strategy is employed to eliminate MoE's additional data requirements.

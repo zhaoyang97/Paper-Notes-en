@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f1256fcc075c35f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/a_statistical_and_multi-perspective_revisiting_of_the_membership_inference_attac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/a_statistical_and_multi-perspective_revisiting_of_the_membership_inference_attac/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Statistical and Multi-Perspective Revisiting of the Membership Inference Attack in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13475](https://arxiv.org/abs/2412.13475)  
 **Code**: None  
 **Area**: LLM / NLP Security  
-**Keywords**: Membership Inference Attack, Large Language Models, Data Privacy, Statistical Analysis, Decoding Dynamics
+**Keywords**: Membership Inference Attack, Large Language Models, Data Privacy, Statistical Analysis, Decoding Dynamics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/a_statistical_and_multi-perspective_revisiting_of_the_membership_inference_attac/](https://en.papernotes.org/ACL2025/llm_safety/a_statistical_and_multi-perspective_revisiting_of_the_membership_inference_attac/)  
 
 ## TL;DR
 This paper comprehensively revisits Membership Inference Attacks (MIA) in LLMs from a statistical perspective through thousands of experiments. It analyzes the inconsistency of MIA performance across six dimensions: data splitting methods, model size, domain characteristics, text features, embedding separability, and decoding dynamics. It reveals previously overlooked findings such as threshold generalization, the impact of text length/similarity, and emergent changes in the embedding layers.

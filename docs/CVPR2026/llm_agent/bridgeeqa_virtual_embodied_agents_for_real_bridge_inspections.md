@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fd874af499d75be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/) for clean math rendering, diagrams, and cross-venue search.
+
 # BridgeEQA: Virtual Embodied Agents for Real Bridge Inspections
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Varghese_BridgeEQA_Virtual_Embodied_Agents_for_Real_Bridge_Inspections_CVPR_2026_paper.html)  
 **Code**: https://drags99.github.io/bridge-eqa/  
 **Area**: Embodied Agents / Multimodal VLMs / Embodied QA  
-**Keywords**: Embodied Question Answering, Bridge Inspection, Image Scene Graphs, MDP Agents, Long-Context Position Bias
+**Keywords**: Embodied Question Answering, Bridge Inspection, Image Scene Graphs, MDP Agents, Long-Context Position Bias  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/](https://en.papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/)  
 
 ## TL;DR
 This paper abstracts infrastructure inspection into a new class of Embodied Question Answering tasks (Inspection EQA), releases BridgeEQA (a benchmark of 2,200 expert-annotated bridge inspection QA pairs), and proposes EMVR—a method that reformulates "one-shot feeding of all images" long-context QA as an agent actively navigating and gathering evidence on an image-node scene graph via an MDP. This mitigates "lost-in-the-middle" in long contexts, significantly outperforming non-navigational baselines in condition rating accuracy, image citation relevance, and answer correctness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e068b4e4a76bfd36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaGuard: A Dynamic Guardian Model With User-Defined Policies
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gc8Ylt0lbm](https://openreview.net/forum?id=gc8Ylt0lbm)  
 **Code**: To be confirmed  
 **Area**: LLM Security / Guardian Models / Content Moderation  
-**Keywords**: Guardian model, user-defined policy, compliance detection, chain-of-thought, GRPO
+**Keywords**: Guardian model, user-defined policy, compliance detection, chain-of-thought, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/](https://en.papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/)  
 
 ## TL;DR
 DynaGuard upgrades guardian models from "static category classifiers" to dynamic models capable of "understanding arbitrary user-defined policies to judge compliance." By synthesizing the DynaBench dataset comprising over 60,000 multi-turn dialogues and 40,000 policies, and training Qwen3 via SFT+GRPO, the 8B model outperforms GPT-4o-mini in custom rule violation detection. It supports a dual-mode output—"instant answer" or "reasoning with explanation"—where explanations can further guide the target LLM to self-correct.

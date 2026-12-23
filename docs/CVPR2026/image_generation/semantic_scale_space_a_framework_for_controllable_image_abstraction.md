@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 676d38af365ba7e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Scale Space: A Framework for Controllable Image Abstraction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mishiba_Semantic_Scale_Space_A_Framework_for_Controllable_Image_Abstraction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Non-Photorealistic Rendering (NPR)  
-**Keywords**: Image Abstraction, Controllable Smoothing, Semantic Boundaries, Anisotropic Diffusion, Stylization
+**Keywords**: Image Abstraction, Controllable Smoothing, Semantic Boundaries, Anisotropic Diffusion, Stylization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/](https://en.papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/)  
 
 ## TL;DR
 This paper reformulates "image abstraction" as a two-dimensional space spanned by **smoothing intensity** $t$ and **semantic granularity** $g$ (Semantic Scale Space, SSS). By **externalizing** the decision of "which structures to preserve" from the smoothing process via a controllable boundary detector, it introduces a specific traversal strategy called AGSS (unidirectional donor-gated diffusion + fine-to-coarse scheduling). Under equivalent smoothing levels, AGSS retains significantly more semantic boundaries with lower geometric drift compared to classic baselines, and its downstream NPR stylization results are strongly preferred by users.

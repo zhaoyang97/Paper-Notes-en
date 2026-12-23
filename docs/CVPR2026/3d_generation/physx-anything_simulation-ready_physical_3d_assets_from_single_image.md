@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a924ff67b1133a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_PhysX-Anything_Simulation-Ready_Physical_3D_Assets_from_Single_Image_CVPR_2026_paper.html)  
 **Code**: None (Project page: https://physx-anything.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Simulation-Ready 3D Generation, VLM, Voxel Representation, Articulated Objects, URDF
+**Keywords**: Simulation-Ready 3D Generation, VLM, Voxel Representation, Articulated Objects, URDF  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/](https://en.papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/)  
 
 ## TL;DR
 Given a single real-world photo, PhysX-Anything utilizes a fine-tuned VLM through multi-round dialogues to directly generate geometry, joint structures, and physical properties. It employs a voxel representation that compresses geometry tokens by 193×, eventually exporting URDF/XML assets ready for immediate use in physics engines.

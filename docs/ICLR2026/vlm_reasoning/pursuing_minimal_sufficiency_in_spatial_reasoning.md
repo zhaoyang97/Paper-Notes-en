@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6ddb767b3bbbfa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pursuing Minimal Sufficiency in Spatial Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bZAKJwyn1n](https://openreview.net/forum?id=bZAKJwyn1n)  
 **Code**: https://github.com/gyj155/mssr  
 **Area**: Multimodal VLM / Spatial Reasoning / Agent  
-**Keywords**: Spatial Reasoning, Minimal Sufficient Set, Dual-Agent, Visual Programming, Orientation Grounding
+**Keywords**: Spatial Reasoning, Minimal Sufficient Set, Dual-Agent, Visual Programming, Orientation Grounding  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/)  
 
 ## TL;DR
 Addressing the dual bottlenecks where VLMs "perceive inaccurately" and are "distracted by redundant information" in 3D spatial reasoning, this paper proposes MSSR: a zero-shot dual-agent framework. A Perception Agent actively queries the 3D scene via visual programming, while a Reasoning Agent iteratively prunes and completes information as needed to construct a "Minimal Sufficient Set (MSS)" before answering. It achieves +19.2 and +16.8 percentage point improvements over the GPT-4o backbone on MMSI-Bench and ViewSpatial-Bench, respectively.

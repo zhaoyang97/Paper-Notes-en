@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 75272afb040b9ff2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/seqgrowgraph_learning_lane_topology_as_a_chain_of_graph_expansions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/seqgrowgraph_learning_lane_topology_as_a_chain_of_graph_expansions/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeqGrowGraph: Learning Lane Topology as a Chain of Graph Expansions
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 75272afb040b9ff2
 - **Code**: Not released
 - **Area**: Autonomous Driving
 - **Keywords**: Lane topology, graph generation, sequential modeling, autoregressive, incremental adjacency matrix expansion
+- **Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/seqgrowgraph_learning_lane_topology_as_a_chain_of_graph_expansions/](https://en.papernotes.org/ICCV2025/autonomous_driving/seqgrowgraph_learning_lane_topology_as_a_chain_of_graph_expansions/)
 
 ## TL;DR
 

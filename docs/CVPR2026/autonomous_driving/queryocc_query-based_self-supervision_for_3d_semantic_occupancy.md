@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef8b6b20e89f0708
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/queryocc_query-based_self-supervision_for_3d_semantic_occupancy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/queryocc_query-based_self-supervision_for_3d_semantic_occupancy/) for clean math rendering, diagrams, and cross-venue search.
+
 # QueryOcc: Query-based Self-Supervision for 3D Semantic Occupancy
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lilja_QueryOcc_Query-based_Self-Supervision_for_3D_Semantic_Occupancy_CVPR_2026_paper.html)  
 **Code**: None (Project page only)  
 **Area**: Autonomous Driving / 3D Semantic Occupancy / Self-Supervised  
-**Keywords**: 3D Semantic Occupancy, Self-Supervised, 4D Query Supervision, Contracted BEV, Autonomous Driving Perception
+**Keywords**: 3D Semantic Occupancy, Self-Supervised, 4D Query Supervision, Contracted BEV, Autonomous Driving Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/queryocc_query-based_self-supervision_for_3d_semantic_occupancy/](https://en.papernotes.org/CVPR2026/autonomous_driving/queryocc_query-based_self-supervision_for_3d_semantic_occupancy/)  
 
 ## TL;DR
 QueryOcc directly supervises geometry and semantics in continuous 3D space using independent 4D spatio-temporal queries sampled from adjacent frames. Combined with a contracted BEV representation capable of handling unbounded scenes, it improves semantic RayIoU by 26% on the self-supervised Occ3D-nuScenes dataset while maintaining real-time inference at 11.6 FPS.

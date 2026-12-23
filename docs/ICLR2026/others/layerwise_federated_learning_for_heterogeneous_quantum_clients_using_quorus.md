@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0954527c4b13ac29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layerwise Federated Learning for Heterogeneous Quantum Clients using Quorus
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0954527c4b13ac29
 **Code**: To be confirmed  
 **Area**: Quantum Machine Learning / Federated Learning  
 **Keywords**: Quantum Federated Learning, Heterogeneous Clients, Layerwise Loss, Reverse Distillation, Parameterized Quantum Circuits, Barren Plateaus  
+**Web**: [https://en.papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/](https://en.papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/)  
 
 ## TL;DR
 Targeting Quantum Federated Learning (QFL) scenarios where different clients can only support different circuit depths, Quorus employs layerwise loss and reverse distillation to enable collaborative training across quantum models of varying depths. It proposes four quantum classifier designs (Layerwise/Ancilla/Blocking/Funnel) with distinct trade-offs in shots, qubits, mid-circuit measurement, and Hilbert space, achieving an average test accuracy improvement of 12.4% over the SOTA.

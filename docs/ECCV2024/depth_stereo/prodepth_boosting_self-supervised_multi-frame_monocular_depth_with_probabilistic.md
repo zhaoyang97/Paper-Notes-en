@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 04b3f0d13998ed26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProDepth: Boosting Self-Supervised Multi-Frame Monocular Depth with Probabilistic Fusion
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 04b3f0d13998ed26
 **Code**: [sungmin-woo.github.io/prodepth](https://sungmin-woo.github.io/prodepth/)  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Self-Supervised Depth Estimation, Multi-Frame Monocular Depth, Probabilistic Fusion, Cost Volume Modulation, Dynamic Object Handling  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/](https://en.papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/)  
 
 ## TL;DR
 

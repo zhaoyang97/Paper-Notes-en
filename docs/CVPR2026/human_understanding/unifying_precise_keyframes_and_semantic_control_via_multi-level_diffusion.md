@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76ae42c5524b07b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Precise Keyframes and Semantic Control via Multi-level Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unifying_Precise_Keyframes_and_Semantic_Control_via_Multi-level_Diffusion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Motion Generation / Diffusion Models  
-**Keywords**: Text-guided Motion In-betweening, Keyframe Constraints, Multi-level Diffusion Guidance, Trajectory Refinement, Semantic-preserving Editing
+**Keywords**: Text-guided Motion In-betweening, Keyframe Constraints, Multi-level Diffusion Guidance, Trajectory Refinement, Semantic-preserving Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/](https://en.papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/)  
 
 ## TL;DR
 Addressing the pain point that "text only provides high-level semantics, while keyframes provide precise spatial-temporal constraints but are difficult to coordinate with text," this paper proposes a multi-level diffusion framework: local guidance uses individual keyframes to refine local transitions around them, while global guidance merges text with the implicit temporal cues of the entire keyframe sequence into a unified representation to control global dynamics; during inference, a velocity-ratio-preserving trajectory refinement combined with diffusion imputation-based pose refinement is proposed to convert keyframe constraints from "soft approximations" to "strictly satisfied zero-error constraints," which also naturally supports training-free, semantic-preserving motion editing, reducing Keyframe Error to 0 cm on HumanML3D.

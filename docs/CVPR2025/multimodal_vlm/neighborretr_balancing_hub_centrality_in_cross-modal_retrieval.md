@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b279098ed4961bb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/neighborretr_balancing_hub_centrality_in_cross-modal_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/neighborretr_balancing_hub_centrality_in_cross-modal_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeighborRetr: Balancing Hub Centrality in Cross-Modal Retrieval
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10526](https://arxiv.org/abs/2503.10526)  
 **Code**: [https://github.com/zzezze/NeighborRetr](https://github.com/zzezze/NeighborRetr)  
 **Area**: Information Retrieval  
-**Keywords**: Cross-Modal Retrieval, Hubness Problem, Centrality Weighting, Neighborhood Adjustment, Uniform Regularization
+**Keywords**: Cross-Modal Retrieval, Hubness Problem, Centrality Weighting, Neighborhood Adjustment, Uniform Regularization  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/neighborretr_balancing_hub_centrality_in_cross-modal_retrieval/](https://en.papernotes.org/CVPR2025/multimodal_vlm/neighborretr_balancing_hub_centrality_in_cross-modal_retrieval/)  
 
 ## TL;DR
 

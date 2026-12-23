@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5dd97af228fdd94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rare Event Analysis of Large Language Models
 
 **Conference**: ICML2026 Oral Spotlight  
 **arXiv**: [2602.06791](https://arxiv.org/abs/2602.06791)  
 **Code**: Available (Minimal implementation provided in paper appendix)  
 **Area**: LLM Analysis / Rare Event Sampling / Statistical Physics Methods  
-**Keywords**: Rare Event Analysis, Importance Sampling, MBAR, Transition Path Sampling, LLM Safety
+**Keywords**: Rare Event Analysis, Importance Sampling, MBAR, Transition Path Sampling, LLM Safety  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/](https://en.papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/)  
 
 ## TL;DR
 This paper introduces mature Rare Event Analysis (REA) methods from statistical physics to LLMs, utilizing a "Exponential Tilting + Transition Path Sampling + MBAR" trio. On TinyStories, it estimates rare completion probabilities several orders of magnitude smaller than direct sampling with affordable compute, and identifies cheap runtime proxies (consecutive token repeats) via EDA to pre-screen high ARI anomalous outputs.

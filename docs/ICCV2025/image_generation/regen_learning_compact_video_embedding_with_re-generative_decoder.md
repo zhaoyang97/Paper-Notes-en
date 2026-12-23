@@ -9,13 +9,17 @@ date: 2026-05-08
 content_hash: 4713577a86879074
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/regen_learning_compact_video_embedding_with_re-generative_decoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/regen_learning_compact_video_embedding_with_re-generative_decoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # REGEN: Learning Compact Video Embedding with (Re-)Generative Decoder
 
 > **Conference**: ICCV 2025
 > **arXiv**: [2503.08665](https://arxiv.org/abs/2503.08665)
 > **Code**: [Project Page](https://bespontaneous.github.io/REGEN/)
 > **Area**: Image Generation
-> **Keywords**: video embedder, diffusion transformer, temporal compression, latent diffusion, video generation
+> **Keywords**: video embedder, diffusion transformer, temporal compression, latent diffusion, video generation  
+> **Web**: [https://en.papernotes.org/ICCV2025/image_generation/regen_learning_compact_video_embedding_with_re-generative_decoder/](https://en.papernotes.org/ICCV2025/image_generation/regen_learning_compact_video_embedding_with_re-generative_decoder/)  
 
 ## TL;DR
 

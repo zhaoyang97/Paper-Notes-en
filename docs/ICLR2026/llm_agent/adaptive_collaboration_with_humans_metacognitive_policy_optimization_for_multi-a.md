@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6e307dbb18b5c58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IKVUB9Exuc](https://openreview.net/forum?id=IKVUB9Exuc)  
 **Code**: https://github.com/USC-Melady/HILA.git  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, human-in-the-loop, metacognitive policies, GRPO, continual learning
+**Keywords**: Multi-agent systems, human-in-the-loop, metacognitive policies, GRPO, continual learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/](https://en.papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/)  
 
 ## TL;DR
 The HILA framework is proposed to enable multi-agent LLMs to learn a set of "metacognitive policies"—judging when to solve problems independently and when to defer to human experts. By using Dual-Loop Policy Optimization, it decouples the optimization of "when to ask" (inner-loop reinforcement learning) from "how to gain capability from assistance" (outer-loop continual learning), consistently outperforming existing autonomous multi-agent systems on benchmarks such as mathematical reasoning.

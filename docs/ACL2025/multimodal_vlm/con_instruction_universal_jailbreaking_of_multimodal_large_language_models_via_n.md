@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c986fefaa8861e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/con_instruction_universal_jailbreaking_of_multimodal_large_language_models_via_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/con_instruction_universal_jailbreaking_of_multimodal_large_language_models_via_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Con Instruction: Universal Jailbreaking of Multimodal Large Language Models via Non-Textual Modalities
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00548](https://arxiv.org/abs/2506.00548)  
 **Code**: Yes (mentioned as public in the paper)  
 **Area**: AI Safety / Multimodal VLMs  
-**Keywords**: Multimodal Jailbreaking, Adversarial Attacks, Non-Textual Instructions, Embedding Space Alignment, Safety Mechanism Bypassing
+**Keywords**: Multimodal Jailbreaking, Adversarial Attacks, Non-Textual Instructions, Embedding Space Alignment, Safety Mechanism Bypassing  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/con_instruction_universal_jailbreaking_of_multimodal_large_language_models_via_n/](https://en.papernotes.org/ACL2025/multimodal_vlm/con_instruction_universal_jailbreaking_of_multimodal_large_language_models_via_n/)  
 
 ## TL;DR
 

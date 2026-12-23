@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: defa7d6fbd1c0274
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlanarSplatting: Accurate Planar Surface Reconstruction in 3 Minutes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03451](https://arxiv.org/abs/2412.03451)  
 **Code**: None (CUDA implementation will be released)  
 **Area**: Video Understanding  
-**Keywords**: Planar Reconstruction, Differentiable Rendering, 3D Plane Primitives, Indoor Scenes, Gaussian Splatting
+**Keywords**: Planar Reconstruction, Differentiable Rendering, 3D Plane Primitives, Indoor Scenes, Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/](https://en.papernotes.org/CVPR2025/llm_pretraining/planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/)  
 
 ## TL;DR
 

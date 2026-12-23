@@ -13,13 +13,17 @@ date: 2026-10-27
 content_hash: fc87f3aabcb66ab3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Horizon-Stream: Long-Horizon Attention for Streaming 3D Reconstruction
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.23889](https://arxiv.org/abs/2605.23889)  
 **Code**: [https://3dagentworld.github.io/horizonstream/](https://3dagentworld.github.io/horizonstream/)  
 **Area**: 3D Reconstruction & Rendering
-**Keywords**: streaming 3D reconstruction, geometric attention mechanism, long-horizon generalization, linear attention, metric scale estimation
+**Keywords**: streaming 3D reconstruction, geometric attention mechanism, long-horizon generalization, linear attention, metric scale estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/)  
 
 ## TL;DR
 Addressing the long-sequence drift and collapse in streaming 3D reconstruction caused by uniform temporal decay of history, HorizonStream factorizes geometric propagation into a spatio-temporal evidence influence kernel, using channel-wise decaying geometric linear attention to sustain an $O(1)$ recurrent state that enables stable generalization up to 10,000+ frames from 48-frame training clips.

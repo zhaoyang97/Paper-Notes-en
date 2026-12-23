@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12e775543ef8388b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiAssemble: Learning Collaborative Affordance for Bimanual Geometric Assembly
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.06221](https://arxiv.org/abs/2506.06221)  
 **Code**: [https://sites.google.com/view/biassembly/](https://sites.google.com/view/biassembly/)  
 **Area**: Robotics  
-**Keywords**: Bimanual collaboration, geometric assembly, point-level affordance, fragment reassembly, long-horizon planning
+**Keywords**: Bimanual collaboration, geometric assembly, point-level affordance, fragment reassembly, long-horizon planning  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/](https://en.papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/)  
 
 ## TL;DR
 The BiAssemble framework is proposed to decompose the geometric assembly task into three steps (pick-up -> alignment -> assembly) by learning collaboration-aware point-level affordances. It outperforms existing affordance and imitation learning methods in fractured object reassembly tasks and is validated on a real-world benchmark.

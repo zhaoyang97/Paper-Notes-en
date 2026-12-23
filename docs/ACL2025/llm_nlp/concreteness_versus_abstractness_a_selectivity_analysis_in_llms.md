@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b858b4ac7595d249
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/concreteness_versus_abstractness_a_selectivity_analysis_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/concreteness_versus_abstractness_a_selectivity_analysis_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concreteness Versus Abstractness: A Selectivity Analysis in LLMs
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Concreteness, Abstractness, Semantic Selectivity, Neuronal Analysis, Conceptual Representation
+**Keywords**: Concreteness, Abstractness, Semantic Selectivity, Neuronal Analysis, Conceptual Representation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/concreteness_versus_abstractness_a_selectivity_analysis_in_llms/](https://en.papernotes.org/ACL2025/llm_nlp/concreteness_versus_abstractness_a_selectivity_analysis_in_llms/)  
 
 ## TL;DR
 This paper investigates the difference in how Large Language Models (LLMs) process concrete concepts (e.g., "apple") and abstract concepts (e.g., "freedom"). Through selectivity analysis, the authors discover that subpopulations of neurons in LLMs selectively respond to concreteness or abstractness, revealing an intriguing correspondence between the semantic representations of LLMs and the "concreteness effect" in human cognitive theories.

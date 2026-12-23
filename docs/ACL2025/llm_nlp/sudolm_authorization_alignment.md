@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: da2b94c827e39616
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # SudoLM: Learning Access Control of Parametric Knowledge with Authorization Alignment
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: da2b94c827e39616
 **Code**: [https://github.com/luka-group/SudoLM](https://github.com/luka-group/SudoLM)  
 **Area**: Others  
 **Keywords**: access control, authorization alignment, SUDO key, parametric knowledge, backdoor trigger  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/](https://en.papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/)  
 
 ## TL;DR
 SudoLM proposes an LLM parametric knowledge access control framework. Through a "SUDO key" mechanism, it allows authorized users to unlock restricted knowledge (e.g., medical domain knowledge) while unauthorized users can only access public knowledge. By utilizing authorization alignment via DPO, it achieves hierarchical access control within a single model—a task that traditionally required multiple model versions.

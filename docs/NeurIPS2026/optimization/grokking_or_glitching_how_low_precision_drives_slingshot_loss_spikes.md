@@ -13,13 +13,17 @@ tags:
   - "Numerical Feature Inflation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grokking or Glitching? How Low-Precision Drives Slingshot Loss Spikes
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06152](https://arxiv.org/abs/2605.06152)  
 **Code**: [https://github.com/google-deepmind/nanodo](https://github.com/google-deepmind/nanodo)  
 **Area**: Optimization  
-**Keywords**: Slingshot Mechanism, Floating-Point Precision, Absorption Error, Neural Collapse, Numerical Feature Inflation
+**Keywords**: Slingshot Mechanism, Floating-Point Precision, Absorption Error, Neural Collapse, Numerical Feature Inflation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/](https://en.papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/)  
 
 ## TL;DR
 The paper proves that periodic slingshot loss spikes in unregularized long-term training stem from floating-point absorption errors breaking the cross-entropy gradient zero-sum constraint, triggering an anti-parallel exponential explosion of classifier and feature means (Numerical Feature Inflation) that ultimately erupts under amplified Adam step sizes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 733c6a4320c16776
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Caption, No Problem: Caption-Free Membership Inference via Model-Fitted Embeddings
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.22689](https://arxiv.org/abs/2602.22689)  
 **Code**: [GitHub](https://github.com/JoonsungJeon/MoFit)  
 **Area**: AI Safety / Privacy Attacks  
-**Keywords**: Membership Inference Attack, Diffusion Models, Caption-free setting, Model-fitted embeddings, Privacy auditing
+**Keywords**: Membership Inference Attack, Diffusion Models, Caption-free setting, Model-fitted embeddings, Privacy auditing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/](https://en.papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/)  
 
 ## TL;DR
 

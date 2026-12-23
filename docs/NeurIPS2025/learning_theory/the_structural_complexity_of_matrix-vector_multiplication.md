@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0f62c6ff94185787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/the_structural_complexity_of_matrix-vector_multiplication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/the_structural_complexity_of_matrix-vector_multiplication/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Structural Complexity of Matrix-Vector Multiplication
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.21240](https://arxiv.org/abs/2502.21240)  
 **Code**: Unavailable  
 **Area**: Theoretical Computer Science / Algorithm Complexity
-**Keywords**: matrix-vector multiplication, VC dimension, structured matrices, dynamic algorithms, minimum spanning tree
+**Keywords**: matrix-vector multiplication, VC dimension, structured matrices, dynamic algorithms, minimum spanning tree  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/the_structural_complexity_of_matrix-vector_multiplication/](https://en.papernotes.org/NeurIPS2025/learning_theory/the_structural_complexity_of_matrix-vector_multiplication/)  
 
 ## TL;DR
 

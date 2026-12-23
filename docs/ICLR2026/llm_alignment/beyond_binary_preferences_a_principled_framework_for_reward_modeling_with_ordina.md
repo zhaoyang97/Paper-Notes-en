@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c85ecf9be44c8c1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Binary Preferences: A Principled Framework for Reward Modeling with Ordinal Feedback
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mteZOi0xyu](https://openreview.net/forum?id=mteZOi0xyu)  
 **Code**: To be confirmed (authors claim extension based on TRL library, to be open-sourced after acceptance)  
 **Area**: Alignment RLHF / Reward Modeling  
-**Keywords**: Reward Model, Ordinal Regression, Likert Preferences, Threshold Learning, RLHF
+**Keywords**: Reward Model, Ordinal Regression, Likert Preferences, Threshold Learning, RLHF  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/)  
 
 ## TL;DR
 This paper points out that existing reward models (RMs) only utilize binary preferences ("A is better than B"). When faced with human Likert-scale feedback ("significantly better/better/slightly better"), they rely on ad-hoc heuristic patches like manual margins or weighting factors. The authors reformulate reward modeling as a **discrete ordinal regression** problem. From the ordered logit model, they naturally derive two principled losses (NLL and All-Threshold), allowing "thresholds" that separate preference levels to be learned directly from data. This approach consistently matches or outperforms heuristic baselines on RewardBench / RM-Bench and reduces error severity by 87%.

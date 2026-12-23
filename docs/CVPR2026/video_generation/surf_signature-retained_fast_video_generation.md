@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f7ff61f83e5ba74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/surf_signature-retained_fast_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/surf_signature-retained_fast_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SURF: Signature-Retained Fast Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_SURF_Signature-Retained_Fast_Video_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Model Acceleration  
-**Keywords**: Video Generation Acceleration, Resolution Dynamics, Noise Reshifting, Super-resolution Refiner, Signature Retention
+**Keywords**: Video Generation Acceleration, Resolution Dynamics, Noise Reshifting, Super-resolution Refiner, Signature Retention  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/surf_signature-retained_fast_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/surf_signature-retained_fast_video_generation/)  
 
 ## TL;DR
 SURF decomposes high-resolution video generation into two stages: "low-resolution preview from a pre-trained large model + lightweight Refiner upsampling." By using training-free noise reshifting, it enables large models to maintain their layout/semantic/motion "signatures" even at low resolutions. For Wan 2.1, it achieves a 12.5× speedup for 720p video generation with almost no loss in quality.

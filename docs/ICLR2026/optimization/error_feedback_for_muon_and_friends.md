@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb76751f698603ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/) for clean math rendering, diagrams, and cross-venue search.
+
 # Error Feedback for Muon and Friends
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rex7s82Iav](https://openreview.net/forum?id=rex7s82Iav)  
 **Code**: To be confirmed  
 **Area**: Optimization  
-**Keywords**: Distributed Optimization, Communication Compression, Error Feedback, Muon, Non-Euclidean LMO
+**Keywords**: Distributed Optimization, Communication Compression, Error Feedback, Muon, Non-Euclidean LMO  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/](https://en.papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/)  
 
 ## TL;DR
 The paper proposes **EF21-Muon**, the first communication-efficient distributed LMO optimizer that generalizes error feedback to non-Euclidean geometry with rigorous convergence guarantees. It reduces to Muon/Scion/Gluon when compression is disabled and achieves up to 7× communication savings on NanoGPT without accuracy loss.

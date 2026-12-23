@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9ad7e7cf8167554e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/sign-sgd_via_parameter-free_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/sign-sgd_via_parameter-free_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sign-SGD via Parameter-Free Optimization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 9ad7e7cf8167554e
 **Code**: https://github.com/brain-lab-research/ALIAS  
 **Area**: optimization  
 **Keywords**: Parameter-free optimization, Sign-SGD, Adaptive stepsize, LLM training, Gradient compression  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/sign-sgd_via_parameter-free_optimization/](https://en.papernotes.org/ICLR2026/optimization/sign-sgd_via_parameter-free_optimization/)  
 
 ## TL;DR
 

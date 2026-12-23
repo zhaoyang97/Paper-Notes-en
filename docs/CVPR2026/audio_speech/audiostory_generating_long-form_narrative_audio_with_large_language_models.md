@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c23803ca3b018802
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/audiostory_generating_long-form_narrative_audio_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/audiostory_generating_long-form_narrative_audio_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AudioStory: Generating Long-Form Narrative Audio with Large Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c23803ca3b018802
 **Code**: https://github.com/TencentARC/AudioStory  
 **Area**: Audio/Speech Generation  
 **Keywords**: Long-Form Narrative Audio, LLM+Diffusion, Bridging Tokens, Interleaved Reasoning-Generation, End-to-End Training  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/audiostory_generating_long-form_narrative_audio_with_large_language_models/](https://en.papernotes.org/CVPR2026/audio_speech/audiostory_generating_long-form_narrative_audio_with_large_language_models/)  
 
 ## TL;DR
 AudioStory integrates LLM narrative reasoning with a DiT diffusion audio generator into an end-to-end framework. The LLM first decomposes complex instructions into timestamped sub-events, then generates short audio segments sequentially to form long-form narrative audio. Decoupled bridging via "semantic tokens + residual tokens" ensures intra-segment alignment and cross-segment coherence, enabling stable generation of multi-scene audio stories up to 150 seconds.

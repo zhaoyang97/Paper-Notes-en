@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61af3ebdae00fb34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/large_language_and_reasoning_models_are_shallow_disjunctive_reasoners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/large_language_and_reasoning_models_are_shallow_disjunctive_reasoners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language and Reasoning Models are Shallow Disjunctive Reasoners
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.23487](https://arxiv.org/abs/2503.23487)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Systematic Reasoning, Disjunctive Rules, Spatial-Temporal Reasoning, Large Reasoning Models, OOD Generalization
+**Keywords**: Systematic Reasoning, Disjunctive Rules, Spatial-Temporal Reasoning, Large Reasoning Models, OOD Generalization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/large_language_and_reasoning_models_are_shallow_disjunctive_reasoners/](https://en.papernotes.org/ACL2025/llm_reasoning/large_language_and_reasoning_models_are_shallow_disjunctive_reasoners/)  
 
 ## TL;DR
 

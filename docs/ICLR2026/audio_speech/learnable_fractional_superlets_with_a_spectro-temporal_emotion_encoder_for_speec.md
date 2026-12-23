@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3e3f5b7bd39c8bb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnable Fractional Superlets with a Spectro-Temporal Emotion Encoder for Speech Emotion Recognition
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3e3f5b7bd39c8bb0
 **Code**: [https://github.com/alaaNfissi/LFST-for-SER](https://github.com/alaaNfissi/LFST-for-SER)  
 **Area**: Speech Emotion Recognition / Learnable Time-Frequency Front-end  
 **Keywords**: speech emotion recognition, learnable front-end, fractional superlet, time-frequency analysis, phase congruency  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/](https://en.papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/)  
 
 ## TL;DR
 The classic "super-resolution wavelet" (superlet) is transformed into a fully differentiable, end-to-end learnable time-frequency front-end called LFST. It allows the frequency grid, the number of cycles per band, and the fractional mixture weights to be learned from data. Paired with a lightweight STEE encoder, it achieves SOTA results on three speech emotion datasets with minimal parameter counts.

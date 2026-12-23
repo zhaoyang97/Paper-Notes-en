@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 7a609c5b2ed1fee8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models Use Lookbacks to Track Beliefs
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 7a609c5b2ed1fee8
 **Code**: [https://belief.baulab.info](https://belief.baulab.info)  
 **Area**: Mechanistic Interpretability / Theory of Mind  
 **Keywords**: Belief Tracking, Theory of Mind, Mechanistic Interpretability, Causal Mediation Analysis, Causal Abstraction, Variable Binding, Lookback Mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs/](https://en.papernotes.org/ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs/)  
 
 ## TL;DR
 Using causal mediation and causal abstraction, this paper reverse-engineers a universal "lookback mechanism" that large language models (LLMs) rely on to track character beliefs (Theory of Mind). The model copies reference information into "pointers" and "addresses" at different tokens, retrieving "payloads" via QK-attention lookbacks to achieve character-object-state binding, belief retrieval, and visibility updates.

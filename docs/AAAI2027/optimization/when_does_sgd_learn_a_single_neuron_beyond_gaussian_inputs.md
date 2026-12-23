@@ -12,12 +12,16 @@ tags:
 content_hash: 2675a396e655072a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Does SGD Learn a Single Neuron beyond Gaussian Inputs?
 
 **Conference**: AAAI 2027 (acceptance reported by the author, not independently verified)  
 **arXiv**: [2612.11027](https://arxiv.org/abs/2612.11027)  
 **Area**: Optimization  
 **Keywords**: stochastic gradient descent, single neuron, sample complexity, product distributions, zero-bias transform  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs/](https://en.papernotes.org/AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee567972a8d6eb27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoLink: Empowering Remote Sensing Foundation Model with OpenStreetMap Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26016](https://arxiv.org/abs/2509.26016)  
 **Code**: [GitHub](https://github.com/bailubin/GeoLink_NeurIPS2025)  
 **Area**: Remote Sensing
-**Keywords**: Remote sensing foundation model, OpenStreetMap, multimodal pretraining, heterogeneous graph neural network, cross-modal alignment
+**Keywords**: Remote sensing foundation model, OpenStreetMap, multimodal pretraining, heterogeneous graph neural network, cross-modal alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/](https://en.papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/)  
 
 ## TL;DR
 

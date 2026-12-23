@@ -12,12 +12,16 @@ tags:
 content_hash: fdbf6ed0be27f4cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Binary: Reframing GUI Critique as Continuous Semantic Alignment
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2605.14311](https://arxiv.org/abs/2605.14311)  
 **Area**: LLM Agent  
 **Keywords**: GUI agents, action reranking, metric learning, contrastive learning, test-time scaling  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment/](https://en.papernotes.org/AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment/)  
 
 ## TL;DR
 

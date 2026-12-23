@@ -14,13 +14,17 @@ tags:
 content_hash: cf0f80a0c56a9065
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyHand: A Large-Scale Synthetic Dataset for RGB(-D) Hand Pose Estimation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.25726](https://arxiv.org/abs/2603.25726)  
 **Paper**: [https://chen-si-cs.github.io/projects/AnyHand](https://chen-si-cs.github.io/projects/AnyHand)  
 **Area**: Human Understanding  
-**Keywords**: 3D Hand Pose Estimation, Hand-Object Interaction, Synthetic RGB-D Dataset, Sim-to-Real Transfer, Cross-Modal Depth Fusion
+**Keywords**: 3D Hand Pose Estimation, Hand-Object Interaction, Synthetic RGB-D Dataset, Sim-to-Real Transfer, Cross-Modal Depth Fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/](https://en.papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/)  
 
 ## TL;DR
 This paper introduces AnyHand, a large-scale synthetic RGB-D dataset comprising 2.5M single-hand and 4.1M hand-object interaction images equipped with diffusion pose priors, physics-simulated grasps, full 3D forearm context, and aligned depth maps, which consistently improves state-of-the-art RGB models (HaMeR and WiLoR) on both in-domain and zero-shot cross-domain benchmarks without architectural modifications and sets a new RGB-D SOTA via a lightweight bidirectional depth-fusion module.

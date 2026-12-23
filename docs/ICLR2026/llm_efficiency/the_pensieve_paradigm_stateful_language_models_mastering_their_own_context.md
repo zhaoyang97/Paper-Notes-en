@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a89f8adb828ed518
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Pensieve Paradigm: Stateful Language Models Mastering Their Own Context
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GymjF88oGQ](https://openreview.net/forum?id=GymjF88oGQ)  
 **Area**: LLM Efficiency  
-**Keywords**: Long Context, Autonomous Context Engineering, Memory Management, Tool Use, Stateful Reasoning
+**Keywords**: Long Context, Autonomous Context Engineering, Memory Management, Tool Use, Stateful Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/](https://en.papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/)  
 
 ## TL;DR
 This paper proposes StateLM—a class of foundation models endowed with the ability to "edit their own context." By utilizing a set of memory tools (deleting context, indexing, note-taking), the model reads, records key points, and deletes original text during multi-turn reasoning. This maintains a "sawtooth" context length rather than monotonic accumulation, allowing StateLM to significantly outperform standard LLMs on long-document QA, dialogue memory, and deep retrieval tasks while using only 1/4 of the active context.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5e94fd0e3d9fc22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriDi: Trilateral Diffusion of 3D Humans, Objects, and Interactions
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.06334](https://arxiv.org/abs/2412.06334)  
 **Code**: [https://virtualhumans.mpi-inf.mpg.de/tridi/](https://virtualhumans.mpi-inf.mpg.de/tridi/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D human-object interaction, joint probability modeling, trilateral diffusion, contact maps, multimodal generation
+**Keywords**: 3D human-object interaction, joint probability modeling, trilateral diffusion, contact maps, multimodal generation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/](https://en.papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/)  
 
 ## TL;DR
 

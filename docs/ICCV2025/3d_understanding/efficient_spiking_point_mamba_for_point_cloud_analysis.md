@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: edf9248e85d2c38b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/efficient_spiking_point_mamba_for_point_cloud_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/efficient_spiking_point_mamba_for_point_cloud_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Spiking Point Mamba for Point Cloud Analysis
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: edf9248e85d2c38b
 - **Code**: Not released
 - **Area**: 3D Vision / Point Cloud Analysis
 - **Keywords**: SNN, Mamba, point cloud analysis, spiking neural network, energy efficiency
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/efficient_spiking_point_mamba_for_point_cloud_analysis/](https://en.papernotes.org/ICCV2025/3d_understanding/efficient_spiking_point_mamba_for_point_cloud_analysis/)
 
 ## TL;DR
 

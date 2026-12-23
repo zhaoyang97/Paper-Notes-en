@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5c386f4e7b51475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrowseNet: Graph-Based Associative Memory for Contextual Information Retrieval
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2q5CugVPoK](https://openreview.net/forum?id=2q5CugVPoK)  
 **Code**: https://github.com/bisect-group/BrowseNet  
 **Area**: Information Retrieval / RAG / Multi-hop QA  
-**Keywords**: Associative memory, graph-of-chunks, multi-hop QA, subgraph traversal, retrieval-augmented generation
+**Keywords**: Associative memory, graph-of-chunks, multi-hop QA, subgraph traversal, retrieval-augmented generation  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/](https://en.papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/)  
 
 ## TL;DR
 BrowseNet organizes the corpus into a "graph-of-chunks" using named entities as edges and text chunks as nodes. By decomposing multi-hop questions into directed acyclic query-subgraphs and performing beam-search-like subgraph traversal along the graph to retrieve evidence, it achieves SOTA Exact Match and recall on HotpotQA, 2WikiMQA, and MuSiQue with only a single LLM call.

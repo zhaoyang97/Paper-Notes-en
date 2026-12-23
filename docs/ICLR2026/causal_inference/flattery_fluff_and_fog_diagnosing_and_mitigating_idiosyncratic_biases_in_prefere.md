@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edbbbcb8c193ea4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.05339](https://arxiv.org/abs/2506.05339)  
 **Code**: [GitHub](https://github.com/anirudhb123/preference-model-biases)  
 **Area**: Causal Inference  
-**Keywords**: preference model, reward model bias, RLHF, counterfactual data augmentation, LLM alignment
+**Keywords**: preference model, reward model bias, RLHF, counterfactual data augmentation, LLM alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/](https://en.papernotes.org/ICLR2026/causal_inference/flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4b05ecbd7f70da6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScanReason: Empowering 3D Visual Grounding with Reasoning Capabilities
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.01525](https://arxiv.org/abs/2407.01525)  
 **Code**: [https://github.com/ZCMax/ScanReason](https://github.com/ZCMax/ScanReason)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D visual grounding, reasoning, MLLM, chain-of-grounding, 3D scene understanding
+**Keywords**: 3D visual grounding, reasoning, MLLM, chain-of-grounding, 3D scene understanding  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/](https://en.papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)  
 
 ## TL;DR
 This paper proposes a new task of 3D reasoning grounding and introduces the ScanReason benchmark (10K+ QA-location pairs, 5 reasoning types). It designs the ReGround3D framework to collaborate MLLM reasoning with a 3D grounding module via a Chain-of-Grounding mechanism, achieving accurate 3D object localization under implicit instructions.

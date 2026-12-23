@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8d9fc019d14db90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Similarity-Guided Layer-Adaptive Vision Transformer for UAV Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06625](https://arxiv.org/abs/2503.06625)  
 **Code**: [GitHub](https://github.com/GXNU-ZhongLab/SGLATrack)  
 **Area**: Video Understanding  
-**Keywords**: UAV tracking, ViT acceleration, layer redundancy, dynamic layer selection, real-time inference
+**Keywords**: UAV tracking, ViT acceleration, layer redundancy, dynamic layer selection, real-time inference  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/](https://en.papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 379e1fba25ad65c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptStereo: Zero-Shot Stereo Matching via Structure and Motion Prompts
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01650](https://arxiv.org/abs/2603.01650)  
 **Code**: [GitHub](https://github.com/Windsrain/PromptStereo)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Zero-shot Stereo Matching, Monocular Depth Priors, Prompt Iterative Refinement, DPT Decoder, Affine-Invariant Fusion
+**Keywords**: Zero-shot Stereo Matching, Monocular Depth Priors, Prompt Iterative Refinement, DPT Decoder, Affine-Invariant Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/](https://en.papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/)  
 
 ## TL;DR
 This paper proposes the Prompt Recurrent Unit (PRU), which utilizes the DPT decoder of monocular depth foundation models as an iterative refinement module (replacing GRU). By injecting monocular structural cues and stereo motion cues through Structure and Motion Prompts via residual addition, it achieves state-of-the-art (SOTA) zero-shot stereo matching performance without destroying monocular priors, reducing error by nearly 50% on Middlebury 2021.

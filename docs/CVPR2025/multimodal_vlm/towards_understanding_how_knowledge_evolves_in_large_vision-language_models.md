@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7f8eb90bd6e2e35d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding How Knowledge Evolves in Large Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02862](https://arxiv.org/abs/2504.02862)  
 **Code**: [https://github.com/XIAO4579/Vlm-interpretability](https://github.com/XIAO4579/Vlm-interpretability)  
 **Area**: Multimodal VLMs  
-**Keywords**: LVLM interpretability, Knowledge evolution, early exit, Hallucination analysis, Layer-wise analysis, Model compression
+**Keywords**: LVLM interpretability, Knowledge evolution, early exit, Hallucination analysis, Layer-wise analysis, Model compression  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/)  
 
 ## TL;DR
 This study presents the first systematic analysis of the multimodal knowledge evolution process within LVLMs. It reveals a "critical layer-mutation layer" dual-node pattern of knowledge evolution across three levels: **single-token probability**, **token probability distribution**, and **feature encoding**. The evolution process is categorized into three stages: **rapid evolution $\rightarrow$ stabilization $\rightarrow$ mutation**, and deep-layer mutations are shown to be closely associated with hallucinations.

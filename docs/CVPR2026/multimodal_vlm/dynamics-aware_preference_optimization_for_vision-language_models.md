@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1933972ccfa244a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamics-aware_preference_optimization_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamics-aware_preference_optimization_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamics-Aware Preference Optimization for Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Dynamics-Aware_Preference_Optimization_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/jushengzhang/Dynamics-Aware-Preference-Optimization  
 **Area**: Multimodal VLM / Alignment RLHF  
-**Keywords**: VLM Alignment, Preference Optimization, DPO, Learning Dynamics, Calibration
+**Keywords**: VLM Alignment, Preference Optimization, DPO, Learning Dynamics, Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamics-aware_preference_optimization_for_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dynamics-aware_preference_optimization_for_vision-language_models/)  
 
 ## TL;DR
 This paper diagnoses the root cause of instability in VLM preference fine-tuning from the perspective of "learning dynamics"—the "squeezing effect" (where easy negatives produce near-zero loss but still exert large, misdirected gradients). It proposes the two-stage CW-DPO: first, a constrained smooth SFT "flattens" the distribution, followed by a "cooling weight" that adaptively scales negative sample gradients based on model confidence to suppress uninformative updates. It achieves SOTA across COCO/Flickr30k/NoCaps/MMMU/MMBench (COCO CIDEr 142.6, +3.4 over PPO; MMMU +2.4% absolute accuracy) while improving calibration and halving convergence steps.

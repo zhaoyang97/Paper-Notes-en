@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf68194ef110b507
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.07176](https://arxiv.org/abs/2410.07176)  
 **Code**: None (Google Cloud AI Research)  
 **Area**: LLM Agent / RAG  
-**Keywords**: RAG robustness, knowledge conflict, internal knowledge, source-aware consolidation, imperfect retrieval
+**Keywords**: RAG robustness, knowledge conflict, internal knowledge, source-aware consolidation, imperfect retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/](https://en.papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/)  
 
 ## TL;DR
 Astute RAG proposes a robust RAG approach against imperfect retrieval. By executing three steps—adaptive generation of internal LLM knowledge as a supplement, source-aware knowledge consolidation, and reliability-based answer generation—it significantly outperforms existing robust RAG methods on Gemini and Claude. Furthermore, it is the only method that does not perform worse than the No-RAG baseline in the worst-case scenario (where all retrieved documents are irrelevant).

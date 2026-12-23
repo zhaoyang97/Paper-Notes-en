@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8a91c46d8e537367
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sublinear Spectral Clustering Oracle with Little Memory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0GpolO2auw](https://openreview.net/forum?id=0GpolO2auw)  
 **Area**: Learning Theory / Sublinear Algorithms  
-**Keywords**: Spectral Clustering Oracle, Sublinear Algorithms, Space-Time Trade-off, Random Walk, Collision Probability
+**Keywords**: Spectral Clustering Oracle, Sublinear Algorithms, Space-Time Trade-off, Random Walk, Collision Probability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/](https://en.papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/)  
 
 ## TL;DR
 This paper designs the first "small-memory" sublinear spectral clustering oracle for clusterable graphs. By using a new subroutine that estimates random walk collision probabilities in batches, it reduces the space required to construct the data structure from the previous $\Omega(\sqrt{n})$ to potentially below $n^{0.01}$. This achieves a space-time trade-off curve of $S \cdot T = \tilde{O}(n)$ and proves that this curve is nearly optimal for a natural class of methods.

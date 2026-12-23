@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7fae0c578af15307
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGA: Empowering Aerial-Ground Localization by Visual Geometry Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_VGA_Empowering_Aerial-Ground_Localization_by_Visual_Geometry_Alignment_CVPR_2026_paper.html)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Aerial-ground localization, relative size estimation, gravity prior, BEV alignment, test-time optimization
+**Keywords**: Aerial-ground localization, relative size estimation, gravity prior, BEV alignment, test-time optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/](https://en.papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/)  
 
 ## TL;DR
 VGA addresses extreme wide-baseline 6-DoF relative pose estimation between uncalibrated aerial drone views and ground views. It learns two additional physical priors on top of a MASt3R backbone—a gravity alignment prior derived from perspective fields and a planar orientation prior from Procrustes alignment of views projected onto a shared top-down plane. These are used as geometric constraints in test-time joint optimization to refine the pose, improving AUC@30° by approximately 11% over the second-best method on MatrixCity / ACC-NVS1 / ULTRRA.

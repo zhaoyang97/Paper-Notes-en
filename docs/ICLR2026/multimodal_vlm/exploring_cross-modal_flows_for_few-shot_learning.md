@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a7faa4c91f588711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Cross-Modal Flows for Few-Shot Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a7faa4c91f588711
 **Code**: [HKUST-LongGroup/FMA](https://github.com/HKUST-LongGroup/FMA)  
 **Area**: Multimodal Vision-Language Models / Few-Shot Learning  
 **Keywords**: Few-Shot Learning, CLIP, PEFT, Flow Matching, Cross-Modal Alignment, Velocity Field  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/)  
 
 ## TL;DR
 This work reformulates image-to-text alignment from the "one-step adjustment" characteristic of existing PEFT methods into a "multi-step iterative correction" via Flow Matching. By employing a plug-and-play velocity field, it gradually aligns entangled cross-modal distributions on difficult datasets, significantly improving few-shot classification.

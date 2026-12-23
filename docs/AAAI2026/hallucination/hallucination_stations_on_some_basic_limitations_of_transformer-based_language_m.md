@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: ecfc60445b41d608
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/hallucination_stations_on_some_basic_limitations_of_transformer-based_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/hallucination_stations_on_some_basic_limitations_of_transformer-based_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucination Stations: On Some Basic Limitations of Transformer-Based Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.07505](https://arxiv.org/abs/2507.07505)  
 **Area**: Hallucination Detection
-**Keywords**: Hallucination, Computational Complexity, Time Hierarchy Theorem, Transformer, Agentic AI, Verification Impossibility
+**Keywords**: Hallucination, Computational Complexity, Time Hierarchy Theorem, Transformer, Agentic AI, Verification Impossibility  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/hallucination_stations_on_some_basic_limitations_of_transformer-based_language_m/](https://en.papernotes.org/AAAI2026/hallucination/hallucination_stations_on_some_basic_limitations_of_transformer-based_language_m/)  
 
 ## TL;DR
 

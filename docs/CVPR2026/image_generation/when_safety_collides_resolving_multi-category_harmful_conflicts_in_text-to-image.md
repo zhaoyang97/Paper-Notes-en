@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 014977190a305f86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/when_safety_collides_resolving_multi-category_harmful_conflicts_in_text-to-image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/when_safety_collides_resolving_multi-category_harmful_conflicts_in_text-to-image/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Safety Collides: Resolving Multi-Category Harmful Conflicts in Text-to-Image Diffusion via Adaptive Safety Guidance
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 014977190a305f86
 - **Code**: [GitHub](https://github.com/tmllab/2026_CVPR_CASG)
 - **Area**: Image Generation / T2I Safety
 - **Keywords**: Diffusion Model Safety, Harmful Content Mitigation, Safety Guidance, Multi-category Conflict, Training-free Framework
+- **Web**: [https://en.papernotes.org/CVPR2026/image_generation/when_safety_collides_resolving_multi-category_harmful_conflicts_in_text-to-image/](https://en.papernotes.org/CVPR2026/image_generation/when_safety_collides_resolving_multi-category_harmful_conflicts_in_text-to-image/)
 
 ## TL;DR
 

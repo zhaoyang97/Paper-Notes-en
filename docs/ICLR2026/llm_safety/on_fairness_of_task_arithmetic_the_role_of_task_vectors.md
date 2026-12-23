@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f79f99c27e77249
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Fairness of Task Arithmetic: The Role of Task Vectors
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B19MBDrvlM](https://openreview.net/forum?id=B19MBDrvlM)  
 **Code**: https://github.com/LauraGomezjurado/fairness_task_vector_deploy  
 **Area**: Alignment & Fairness / Model Editing / Task Vectors  
-**Keywords**: Task Arithmetic, Task Vectors, Group Fairness, Model Merging, Fairness-Accuracy Trade-off
+**Keywords**: Task Arithmetic, Task Vectors, Group Fairness, Model Merging, Fairness-Accuracy Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors/](https://en.papernotes.org/ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors/)  
 
 ## TL;DR
 This is the first systematic work investigating the impact of task arithmetic on group fairness: the authors merge task vectors, obtained by fine-tuning on demographic subgroups, using a global scalar $\lambda$. They find that tuning a single $\lambda$ significantly reduces Demographic Parity Difference (DPD) and Equalized Odds Difference (EOD) while maintaining accuracy, providing a theoretical upper bound linking $\lambda$ scaling to fairness metrics.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 001a29b60425636c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # LMGame-Bench: How Good are LLMs at Playing Games?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 001a29b60425636c
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Game Agent Benchmark  
 **Keywords**: Game Benchmark, LLM/VLM Evaluation, Agent Harness, Data Contamination, Capability Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/](https://en.papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/)  
 
 ## TL;DR
 LMGame-Bench converts six classic games into a **pluggable and modular** evaluation benchmark using a unified Gym-style API. By enabling or disabling three types of harnesses (perception/memory/reasoning), it **individually probes** capabilities such as visual perception, long-range planning, and reflection. Combined with data contamination detection and prompt standardization, it allows for the clear differentiation of 13 frontier models under unsaturated conditions.

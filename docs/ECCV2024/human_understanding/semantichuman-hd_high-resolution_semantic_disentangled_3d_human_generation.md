@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a719f2afb2b0e8f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemanticHuman-HD: High-Resolution Semantic Disentangled 3D Human Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.10166](https://arxiv.org/abs/2403.10166)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: 3D Human Generation, Semantic Disentangling, Neural Radiance Fields, Super-Resolution, GAN
+**Keywords**: 3D Human Generation, Semantic Disentangling, Neural Radiance Fields, Super-Resolution, GAN  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/](https://en.papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/)  
 
 ## TL;DR
 

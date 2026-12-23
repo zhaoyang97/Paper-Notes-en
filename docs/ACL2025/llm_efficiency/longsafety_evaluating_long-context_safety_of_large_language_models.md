@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbe8b647e7ddccc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/longsafety_evaluating_long-context_safety_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/longsafety_evaluating_long-context_safety_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongSafety: Evaluating Long-Context Safety of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16971](https://arxiv.org/abs/2502.16971)  
 **Code**: [github.com/thu-coai/LongSafety](https://github.com/thu-coai/LongSafety)  
 **Area**: LLM Efficiency  
-**Keywords**: Long-context safety, safety evaluation benchmark, multi-agent evaluation, LLM safety, long text
+**Keywords**: Long-context safety, safety evaluation benchmark, multi-agent evaluation, LLM safety, long text  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/longsafety_evaluating_long-context_safety_of_large_language_models/](https://en.papernotes.org/ACL2025/llm_efficiency/longsafety_evaluating_long-context_safety_of_large_language_models/)  
 
 ## TL;DR
 

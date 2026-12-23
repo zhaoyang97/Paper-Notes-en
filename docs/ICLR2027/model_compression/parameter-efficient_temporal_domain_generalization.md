@@ -14,13 +14,17 @@ content_hash: 1c9efd6ee32cbe64
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-Efficient Temporal Domain Generalization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.11965](https://arxiv.org/abs/2602.11965)  
 **OpenReview**: [https://openreview.net/forum?id=kByjN4RT5F](https://openreview.net/forum?id=kByjN4RT5F)  
 **Area**: Domain Adaptation  
-**Keywords**: temporal domain generalization, parameter-efficient fine-tuning, LoRA, parameter dynamics, low-rank factorization
+**Keywords**: temporal domain generalization, parameter-efficient fine-tuning, LoRA, parameter dynamics, low-rank factorization  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/](https://en.papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/)  
 
 ## TL;DR
 This paper proposes Low-rank Time-varying Core (LoTiC), which factorizes temporal weight updates into shared low-rank bases and a compact $r \times r$ evolving core, decoupling parameter dynamics from adapter size to rank first in 14 of 15 settings across 66M–8B backbones while adding only 0.13%–0.51% trainable parameters over LoRA and training 1.8–7.1$\times$ faster than parameter-dynamics baselines.

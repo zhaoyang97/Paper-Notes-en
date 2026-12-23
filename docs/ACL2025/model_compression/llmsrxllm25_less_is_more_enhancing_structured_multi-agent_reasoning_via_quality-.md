@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91711527987fa1df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMSR@XLLM25: Less is More: Enhancing Structured Multi-Agent Reasoning via Quality-Guided Distillation
 
 **Conference**: ACL 2025 (XLLM Workshop)  
 **arXiv**: [2504.16408](https://arxiv.org/abs/2504.16408)  
 **Code**: [GitHub](https://github.com/JhCircle/Less-is-More)  
 **Area**: Model Compression / LLM Reasoning  
-**Keywords**: Structured Reasoning, Multi-agent Framework, Knowledge Distillation, Low-resource Learning, Quality-guided Filtering
+**Keywords**: Structured Reasoning, Multi-agent Framework, Knowledge Distillation, Low-resource Learning, Quality-guided Filtering  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/](https://en.papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/)  
 
 ## TL;DR
 

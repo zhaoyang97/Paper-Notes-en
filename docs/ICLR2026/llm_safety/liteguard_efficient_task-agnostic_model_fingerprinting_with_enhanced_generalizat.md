@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 579374725bbc5025
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/liteguard_efficient_task-agnostic_model_fingerprinting_with_enhanced_generalizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/liteguard_efficient_task-agnostic_model_fingerprinting_with_enhanced_generalizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiteGuard: Efficient Task-Agnostic Model Fingerprinting with Enhanced Generalization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 579374725bbc5025
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Model Fingerprinting, Intellectual Property Protection, Task-Agnostic, Generalization, Computational Efficiency, Overfitting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/liteguard_efficient_task-agnostic_model_fingerprinting_with_enhanced_generalizat/](https://en.papernotes.org/ICLR2026/llm_safety/liteguard_efficient_task-agnostic_model_fingerprinting_with_enhanced_generalizat/)  
 
 ## TL;DR
 LiteGuard employs two strategies—expanding model sets using training checkpoints and assigning a lightweight local verifier to each fingerprint—to minimize the training requirement for task-agnostic model fingerprinting (requiring as few as 1 real model per set). It outperforms the SOTA MetaV in AUC across five categories of tasks while reducing training costs by 5 to 10 times.

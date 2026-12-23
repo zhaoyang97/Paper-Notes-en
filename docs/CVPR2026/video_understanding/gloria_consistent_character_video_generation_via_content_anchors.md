@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82acfe0b53086726
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/gloria_consistent_character_video_generation_via_content_anchors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/gloria_consistent_character_video_generation_via_content_anchors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gloria: Consistent Character Video Generation via Content Anchors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29931](https://arxiv.org/abs/2603.29931)  
 **Code**: [https://yyvhang.github.io/Gloria_Page/](https://yyvhang.github.io/Gloria_Page/)  
 **Area**: Video Understanding / Video Generation  
-**Keywords**: Character Video Generation, Consistency, Content Anchors, Diffusion Models, Long Video
+**Keywords**: Character Video Generation, Consistency, Content Anchors, Diffusion Models, Long Video  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/gloria_consistent_character_video_generation_via_content_anchors/](https://en.papernotes.org/CVPR2026/video_understanding/gloria_consistent_character_video_generation_via_content_anchors/)  
 
 ## TL;DR
 

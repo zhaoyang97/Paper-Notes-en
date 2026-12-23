@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba525fbd99c51c7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/reliabilityrag_effective_and_provably_robust_defense_for_rag-based_web-search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/reliabilityrag_effective_and_provably_robust_defense_for_rag-based_web-search/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReliabilityRAG: Effective and Provably Robust Defense for RAG-based Web-Search
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23519](https://arxiv.org/abs/2509.23519)  
 **Code**: None  
 **Area**: AI Security / RAG Defense
-**Keywords**: RAG security, adversarial robustness, maximum independent set, provable defense, document reliability
+**Keywords**: RAG security, adversarial robustness, maximum independent set, provable defense, document reliability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/reliabilityrag_effective_and_provably_robust_defense_for_rag-based_web-search/](https://en.papernotes.org/NeurIPS2025/llm_safety/reliabilityrag_effective_and_provably_robust_defense_for_rag-based_web-search/)  
 
 ## TL;DR
 

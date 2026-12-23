@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb663211d15f4279
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/selfreflect_can_llms_communicate_their_internal_answer_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/selfreflect_can_llms_communicate_their_internal_answer_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # SelfReflect: Can LLMs Communicate Their Internal Answer Distribution?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.20295](https://arxiv.org/abs/2505.20295)  
 **Code**: [apple/ml-selfreflect](https://github.com/apple/ml-selfreflect)  
 **Area**: Causal Reasoning  
-**Keywords**: LLM uncertainty, internal distribution, information-theoretic distance, faithfulness metric, uncertainty communication
+**Keywords**: LLM uncertainty, internal distribution, information-theoretic distance, faithfulness metric, uncertainty communication  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/selfreflect_can_llms_communicate_their_internal_answer_distribution/](https://en.papernotes.org/ICLR2026/causal_inference/selfreflect_can_llms_communicate_their_internal_answer_distribution/)  
 
 ## TL;DR
 The study proposes the SelfReflect metric—an information-theoretic distance measuring the discrepancy between an LLM's self-stated uncertainty summary and its true internal answer distribution. It discovers that modern LLMs generally fail to autonomously reflect their internal uncertainty, but can generate faithful uncertainty summaries by sampling multiple outputs and feeding them back into the context.

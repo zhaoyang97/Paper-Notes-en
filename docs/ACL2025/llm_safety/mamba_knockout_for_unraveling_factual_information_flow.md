@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 259f0181d77b0f64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/mamba_knockout_for_unraveling_factual_information_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/mamba_knockout_for_unraveling_factual_information_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mamba Knockout for Unraveling Factual Information Flow
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24244](https://arxiv.org/abs/2505.24244)  
 **Code**: [Yes](https://github.com/nirendy/mamba-knockout)  
 **Area**: LLM Safety  
-**Keywords**: Mamba, SSM, Attention Knockout, Factual Information Flow, Interpretability
+**Keywords**: Mamba, SSM, Attention Knockout, Factual Information Flow, Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/mamba_knockout_for_unraveling_factual_information_flow/](https://en.papernotes.org/ACL2025/llm_safety/mamba_knockout_for_unraveling_factual_information_flow/)  
 
 ## TL;DR
 

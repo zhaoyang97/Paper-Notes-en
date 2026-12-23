@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4ebdfb56a15116b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/resolving_the_identity_crisis_in_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/resolving_the_identity_crisis_in_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resolving the Identity Crisis in Text-to-Image Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4ebdfb56a15116b4
 **Code**: [https://qualcomm-ai-research.github.io/disco/](https://qualcomm-ai-research.github.io/disco/)  
 **Area**: Diffusion Models  
 **Keywords**: Identity Diversity, Multi-person Image Generation, Reinforcement Learning, GRPO, Text-to-Image  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/resolving_the_identity_crisis_in_text-to-image_generation/](https://en.papernotes.org/CVPR2026/image_generation/resolving_the_identity_crisis_in_text-to-image_generation/)  
 
 ## TL;DR
 This paper reveals the "identity crisis" (duplicated faces, identity merging) in text-to-image models during multi-person generation. It proposes the DisCo framework, which utilizes compositional reward functions and Group Relative Policy Optimization (GRPO) to fine-tune flow-matching models. DisCo achieves a 98.6% unique face accuracy, surpassing closed-source models including GPT-Image-1.

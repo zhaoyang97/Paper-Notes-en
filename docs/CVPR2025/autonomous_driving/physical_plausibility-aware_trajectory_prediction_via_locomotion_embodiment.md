@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9eccd01a92214f9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/physical_plausibility-aware_trajectory_prediction_via_locomotion_embodiment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/physical_plausibility-aware_trajectory_prediction_via_locomotion_embodiment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physical Plausibility-aware Trajectory Prediction via Locomotion Embodiment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17267](https://arxiv.org/abs/2503.17267)  
 **Code**: [GitHub](https://github.com/ImIntheMiddle/EmLoco)  
 **Area**: Autonomous Driving  
-**Keywords**: Trajectory Prediction, Physical Plausibility, Locomotion Generation, Physical Simulator, Differentiable Proxy
+**Keywords**: Trajectory Prediction, Physical Plausibility, Locomotion Generation, Physical Simulator, Differentiable Proxy  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/physical_plausibility-aware_trajectory_prediction_via_locomotion_embodiment/](https://en.papernotes.org/CVPR2025/autonomous_driving/physical_plausibility-aware_trajectory_prediction_via_locomotion_embodiment/)  
 
 ## TL;DR
 

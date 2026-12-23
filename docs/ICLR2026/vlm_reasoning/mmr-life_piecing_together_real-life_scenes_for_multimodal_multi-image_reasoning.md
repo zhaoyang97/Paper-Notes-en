@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b54ebfdd494fb1de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.02024](https://arxiv.org/abs/2603.02024)  
 **Code**: [Project Page](https://mmr-life-bench.github.io/)  
 **Area**: Multimodal Evaluation Benchmarks  
-**Keywords**: Multimodal Reasoning, Multi-image Reasoning, Real-life Scenes, Reasoning Types, Benchmark Evaluation
+**Keywords**: Multimodal Reasoning, Multi-image Reasoning, Real-life Scenes, Reasoning Types, Benchmark Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2befe599a993c547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Modeling from Black-Box Corruptions via Self-Consistent Stochastic Interpolants
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 2befe599a993c547
 **Code**: https://github.com/modichirag/SCSI  
 **Area**: Generative Modeling / Stochastic Interpolants / Image Inverse Problems  
 **Keywords**: Black-box corruption, Stochastic Interpolants, Inverse Generative Modeling, Self-consistent training, Image restoration  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/](https://en.papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/)  
 
 ## TL;DR
 This paper introduces Self-Consistent Stochastic Interpolants (SCSI), which recovers clean data distributions and enables training of generative models by iteratively learning a self-consistent transport of "observation distribution $\to$ latent clean distribution $\to$ re-corruption back to observation distribution," requiring only corrupted samples and a black-box simulator without clean samples or explicit likelihoods.

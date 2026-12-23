@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 665f0e9d200e70b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/how_language_models_process_negation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/how_language_models_process_negation/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Language Models Process Negation
 
 **Conference**: ICML2026  
 **arXiv**: [2605.03052](https://arxiv.org/abs/2605.03052)  
 **Code**: https://github.com/Ja1Zhou/LM_Negation  
 **Area**: Interpretability  
-**Keywords**: Negation understanding, Mechanistic Interpretability, Attention shortcut, Construction and Suppression, LogitLens
+**Keywords**: Negation understanding, Mechanistic Interpretability, Attention shortcut, Construction and Suppression, LogitLens  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/how_language_models_process_negation/](https://en.papernotes.org/ICML2026/interpretability/how_language_models_process_negation/)  
 
 ## TL;DR
 This paper employs mechanistic interpretability to dissect the internal circuits of Llama-3.1-8B and Mistral-7B when processing negation sentences like "X that is not Y is __". It discovers that models can actually "perform" negation (middle-layer attention constructs the $\bar Y$ representation directly at the final position, e.g., "not gas" → solid). However, this is suppressed by "shortcut" attention heads in later layers. Ablating these heads via "attention sinking" achieves an absolute accuracy improvement of up to 17% on negation tasks.

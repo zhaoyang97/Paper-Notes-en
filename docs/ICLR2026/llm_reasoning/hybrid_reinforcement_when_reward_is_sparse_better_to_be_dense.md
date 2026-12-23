@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 02eb63662c77a346
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Reinforcement: When Reward Is Sparse, Better to Be Dense
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 02eb63662c77a346
 **Code**: TBD  
 **Area**: LLM Reasoning / RLVR Post-training  
 **Keywords**: Verifiable Reward, Reward Model, Hybrid Reward, GRPO, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/](https://en.papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/)  
 
 ## TL;DR
 HERO uses rule verifiers as "gates" to hierarchically normalize continuous Reward Model (RM) scores (scaling the correct and incorrect groups separately) and applies variance-adaptive weighting to amplify difficult prompts. By fusing sparse binary verification rewards with dense RM rewards into a stable and fine-grained hybrid reward, it out-performs both "verifier-only" and "RM-only" baselines in mathematical reasoning.

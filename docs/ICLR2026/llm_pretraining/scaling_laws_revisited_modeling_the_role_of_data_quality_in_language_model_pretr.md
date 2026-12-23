@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f2684f4a57bc4ed8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws Revisited: Modeling the Role of Data Quality in Language Model Pretraining
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x54wwB6QvL](https://openreview.net/forum?id=x54wwB6QvL)  
 **Area**: LLM Pretraining / Scaling Law  
-**Keywords**: Data Quality, Scaling Laws, Effective Sample Size, Chinchilla, Pretraining
+**Keywords**: Data Quality, Scaling Laws, Effective Sample Size, Chinchilla, Pretraining  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/](https://en.papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/)  
 
 ## TL;DR
 This paper introduces a dimensionless data quality parameter $Q \in (0,1]$ into the classic Chinchilla scaling law, obtaining $L(N,D,Q)=A/N^\alpha + B/(D^\beta Q^\gamma) + E$. Through systematic controlled experiments involving noise injection in machine translation and causal language modeling, the authors demonstrate that loss decreases predictably with improved data quality, and high-quality data can compensate for smaller model sizes and lower computational costs.

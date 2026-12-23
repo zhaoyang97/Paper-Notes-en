@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3229ffafe0fc8906
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/templaterl_structured_template-guided_reinforcement_learning_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/templaterl_structured_template-guided_reinforcement_learning_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TemplateRL: Structured Template-Guided Reinforcement Learning for LLM Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.15692](https://arxiv.org/abs/2505.15692)  
 **Code**: https://github.com/THU-KEG/TemplateRL  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Reinforcement Learning, Template-Guided, Reasoning Path, LLM Optimization, GRPO
+**Keywords**: Reinforcement Learning, Template-Guided, Reasoning Path, LLM Optimization, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/templaterl_structured_template-guided_reinforcement_learning_for_llm_reasoning/](https://en.papernotes.org/ACL2026/llm_reasoning/templaterl_structured_template-guided_reinforcement_learning_for_llm_reasoning/)  
 
 ## TL;DR
 

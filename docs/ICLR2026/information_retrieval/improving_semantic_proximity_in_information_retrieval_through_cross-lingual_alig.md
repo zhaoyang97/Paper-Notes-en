@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93e64d7dbd0d3b87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Semantic Proximity in Information Retrieval through Cross-Lingual Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NvKvW5k6Kk](https://openreview.net/forum?id=NvKvW5k6Kk)  
 **Code**: TBD  
 **Area**: Information Retrieval / Cross-Lingual Retrieval / Multilingual Representation  
-**Keywords**: Cross-Lingual Retrieval, Semantic Alignment, Jensen-Shannon Divergence, English Bias, Max@R
+**Keywords**: Cross-Lingual Retrieval, Semantic Alignment, Jensen-Shannon Divergence, English Bias, Max@R  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/](https://en.papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/)  
 
 ## TL;DR
 Targeting real-world retrieval scenarios where "documents in two languages coexist," this paper reveals that mainstream multilingual embeddings blindly rank irrelevant English documents ahead of relevant documents in the target language. It proposes a new evaluation scenario and the Max@R metric to quantify this bias, while utilizing JSD distribution-level alignment and InfoNCE retrieval losses to significantly improve cross-lingual alignment and flatten performance gaps across languages using only 2.8k samples, without harming monolingual retrieval.

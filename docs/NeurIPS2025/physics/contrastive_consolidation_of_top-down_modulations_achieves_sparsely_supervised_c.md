@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 853ed00b51016b4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Consolidation of Top-Down Modulations Achieves Sparsely Supervised Continual Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.14125](https://arxiv.org/abs/2505.14125)  
 **Code**: [Available](https://arxiv.org/abs/2505.14125) (see paper link)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: continual learning, contrastive learning, top-down modulation, catastrophic forgetting, sparse supervision, predictive coding
+**Keywords**: continual learning, contrastive learning, top-down modulation, catastrophic forgetting, sparse supervision, predictive coding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/](https://en.papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/)  
 
 ## TL;DR
 This paper proposes Task-Modulated Contrastive Learning (TMCL), inspired by top-down modulations in the neocortex. TMCL integrates sparse label information (as few as 1% labels) via affine modulation during continual learning, then consolidates the modulation information into feedforward weights through contrastive learning, surpassing both unsupervised and supervised baselines on class-incremental and transfer learning benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 872b5fc3b0f2b6b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/) for clean math rendering, diagrams, and cross-venue search.
+
 # SANER: Switchable Adapter with Non-parametric Enhanced Routing for Person De-Reidentification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SANER_Switchable_Adapter_with_Non-parametric_Enhanced_Routing_for_Person_De-Reidentification_CVPR_2026_paper.html)  
 **Code**: https://github.com/Yimin-Liu/SANER  
 **Area**: AI Security (Privacy Protection / Machine Unlearning)  
-**Keywords**: Person De-Reidentification, Machine Unlearning, Privacy Protection, LoRA Adapter, Test-time Routing
+**Keywords**: Person De-Reidentification, Machine Unlearning, Privacy Protection, LoRA Adapter, Test-time Routing  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/](https://en.papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/)  
 
 ## TL;DR
 SANER decouples the task of "selectively forgetting specific pedestrians" (De-ReID) from contradictory optimization in a single feature space into two independent low-rank adapters (forgetting / retention). It then utilizes a non-parametric test-time routing algorithm to determine the processing branch based on the similarity between queries and prototypes, effectively "forgetting" target identities with minimal impact on the identification accuracy of others.

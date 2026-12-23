@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f99c905001e6554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Command-V: Training-Free Representation Finetuning Transfer
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oRYzpI3cmJ](https://openreview.net/forum?id=oRYzpI3cmJ)  
 **Code**: https://github.com/ippolito-cmu/Command-V/  
 **Area**: LLM Efficiency / Parameter-Efficient Fine-Tuning / Behavior Transfer  
-**Keywords**: Training-Free Transfer, ReFT, Representation Finetuning, Activation Profiling, Model Editing
+**Keywords**: Training-Free Transfer, ReFT, Representation Finetuning, Activation Profiling, Model Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/](https://en.papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/)  
 
 ## TL;DR
 Command-V (⌘V) transfers a Representation Finetuning (ReFT) adapter trained on one model to another model with a different architecture through a pair of linear "translators" without any backpropagation or original training data. This allows the recipient to "freely" acquire new behaviors from the donor (e.g., refusal enhancement, jailbreaking, auto-CoT) with performance close to direct fine-tuning while reducing computational costs by several orders of magnitude.

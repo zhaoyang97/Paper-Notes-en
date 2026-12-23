@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b64327d517bdcd9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/secp-tuning_efficient_privacy-preserving_prompt_tuning_for_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/secp-tuning_efficient_privacy-preserving_prompt_tuning_for_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SecP-Tuning: Efficient Privacy-Preserving Prompt Tuning for Large Language Models via MPC
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b64327d517bdcd9c
 **Code**: None  
 **Area**: AI Security  
 **Keywords**: Privacy-Preserving, Secure Multi-Party Computation, Prompt Tuning, Forward-only Tuning, Random Feature Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/secp-tuning_efficient_privacy-preserving_prompt_tuning_for_large_language_mode/](https://en.papernotes.org/ICLR2026/llm_safety/secp-tuning_efficient_privacy-preserving_prompt_tuning_for_large_language_mode/)  
 
 ## TL;DR
 

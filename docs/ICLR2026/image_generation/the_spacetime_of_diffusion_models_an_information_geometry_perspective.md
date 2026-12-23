@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0feb60dad905f90d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Spacetime of Diffusion Models: An Information Geometry Perspective
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2505.17517](https://arxiv.org/abs/2505.17517)  
 **Code**: [GitHub](https://github.com/rafalkarczewski/spacetime-geometry)  
 **Area**: Diffusion Models / Information Geometry / Theoretical Analysis  
-**Keywords**: Spacetime Geometry, Fisher-Rao Metric, Pullback Geometry, Diffusion Edited Distance, Transition Path Sampling
+**Keywords**: Spacetime Geometry, Fisher-Rao Metric, Pullback Geometry, Diffusion Edited Distance, Transition Path Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/](https://en.papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/)  
 
 ## TL;DR
 

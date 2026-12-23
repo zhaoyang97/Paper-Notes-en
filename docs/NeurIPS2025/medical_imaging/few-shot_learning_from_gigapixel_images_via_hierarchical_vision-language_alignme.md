@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b3f2f894277dd4be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/few-shot_learning_from_gigapixel_images_via_hierarchical_vision-language_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/few-shot_learning_from_gigapixel_images_via_hierarchical_vision-language_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Learning from Gigapixel Images via Hierarchical Vision-Language Alignment and Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17982](https://arxiv.org/abs/2505.17982)  
 **Code**: [GitHub](https://github.com/bryanwong17/HiVE-MIL)  
 **Area**: Computational Pathology / Few-Shot Learning
-**Keywords**: Multiple Instance Learning, Vision-Language Models, Hierarchical Graph, Whole Slide Images, Few-Shot Classification, Pathology
+**Keywords**: Multiple Instance Learning, Vision-Language Models, Hierarchical Graph, Whole Slide Images, Few-Shot Classification, Pathology  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/few-shot_learning_from_gigapixel_images_via_hierarchical_vision-language_alignme/](https://en.papernotes.org/NeurIPS2025/medical_imaging/few-shot_learning_from_gigapixel_images_via_hierarchical_vision-language_alignme/)  
 
 ## TL;DR
 

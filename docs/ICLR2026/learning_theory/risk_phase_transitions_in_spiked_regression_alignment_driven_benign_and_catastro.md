@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 51f300d9822da5f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk Phase Transitions in Spiked Regression: Alignment Driven Benign and Catastrophic Overfitting
 
 **Conference**: ICLR2026  
@@ -23,7 +26,8 @@ content_hash: 51f300d9822da5f5
 **Paper**: OpenReview conference paper  
 **Code**: anonymous GitHub repository  
 **Area**: Statistical Learning Theory / Overparameterized Generalization  
-**Keywords**: Spiked covariance, Benign overfitting, Catastrophic overfitting, Target alignment, Minimum-norm interpolation
+**Keywords**: Spiked covariance, Benign overfitting, Catastrophic overfitting, Target alignment, Minimum-norm interpolation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/](https://en.papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/)  
 
 ## TL;DR
 This paper provides a closed-form generalization risk formula for the minimum-norm interpolation solution in rank-one spiked covariance linear regression. It demonstrates that spike intensity, alignment between the target and spike direction, model misspecification, and covariate shift collectively trigger phase transitions from benign to catastrophic overfitting.

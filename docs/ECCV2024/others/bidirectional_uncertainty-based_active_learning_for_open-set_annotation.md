@@ -13,13 +13,17 @@ date: 2026-05-08
 content_hash: 024799eaf513bd33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Uncertainty-Based Active Learning for Open-Set Annotation
 
 **Conference**: ECCV2024  
 **arXiv**: [2402.15198](https://arxiv.org/abs/2402.15198)  
 **Code**: [GitHub](https://github.com/zongcc/BUAL)  
 **Area**: Others  
-**Keywords**: active learning, Open-Set Annotation, Negative Learning, uncertainty estimation
+**Keywords**: active learning, Open-Set Annotation, Negative Learning, uncertainty estimation  
+**Web**: [https://en.papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/](https://en.papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a83d04c7caf0c396
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Distillation for Large Language Models through Residual Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a83d04c7caf0c396
 **Code**: TBD  
 **Area**: Model Compression / Knowledge Distillation  
 **Keywords**: Knowledge Distillation, Residual Learning, White-box Distillation, Cross-tokenizer Distillation, MoE Distillation, LLM Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/](https://en.papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/)  
 
 ## TL;DR
 Addressing the issue where "the teacher itself can be wrong" in white-box distillation, this paper proposes residual learning: allowing the student to learn the difference between its own representation and the teacher's only at positions where the teacher makes incorrect predictions. By incorporating low-dimensional projection, MoE expert fusion, and cross-tokenizer attention, the method consistently outperforms existing white-box approaches in both same- and cross-tokenizer distillation.

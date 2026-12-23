@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2296f3ce8a9b997f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient and Versatile Robust Fine-Tuning of Zero-shot Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.05749](https://arxiv.org/abs/2408.05749)  
 **Code**: Yes (cvlab.postech.ac.kr/research/R-Adapter)  
 **Area**: Image Segmentation / Vision-Language Model Fine-Tuning  
-**Keywords**: Robust Fine-Tuning, Parameter-Efficient Fine-Tuning, Self-Ensemble, CLIP, Out-of-Distribution Generalization
+**Keywords**: Robust Fine-Tuning, Parameter-Efficient Fine-Tuning, Self-Ensemble, CLIP, Out-of-Distribution Generalization  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/](https://en.papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/)  
 
 ## TL;DR
 

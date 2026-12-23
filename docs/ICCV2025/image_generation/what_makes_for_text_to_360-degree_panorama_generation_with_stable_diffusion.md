@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: a5867302ad5c2910
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes for Text to 360-degree Panorama Generation with Stable Diffusion?
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: a5867302ad5c2910
 - **Code**: [GitHub](https://github.com/jinhong-ni/UniPano)
 - **Area**: Diffusion Models · Panorama Generation
 - **Keywords**: Panorama Generation, LoRA Fine-tuning, Attention Mechanism Analysis, Stable Diffusion, Spherical Distortion
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/](https://en.papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/)
 
 ## TL;DR
 Through systematic analysis of the behavior of $W_{\{q,k,v,o\}}$ components during LoRA fine-tuning, this work reveals that $W_v$ and $W_o$ are responsible for learning panoramic spherical structure while $W_q$ and $W_k$ retain perspective-domain shared knowledge. Based on this finding, the paper proposes UniPano, an efficient single-branch panorama generation framework.

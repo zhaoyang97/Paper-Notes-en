@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 5f9ceb3cda31d745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/universal_beta_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/universal_beta_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Beta Splatting
 
 - **Conference**: ICLR 2026
@@ -16,6 +19,7 @@ content_hash: 5f9ceb3cda31d745
 - **Code**: [Project Page](https://rongliu-leo.github.io/universal-beta-splatting/)
 - **Area**: 3D Vision / Neural Rendering
 - **Keywords**: 3D Gaussian Splatting, Beta Kernel, N-Dimensional, View-Dependent, Dynamic Scene, Real-Time Rendering
+- **Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/universal_beta_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/universal_beta_splatting/)
 
 ## TL;DR
 

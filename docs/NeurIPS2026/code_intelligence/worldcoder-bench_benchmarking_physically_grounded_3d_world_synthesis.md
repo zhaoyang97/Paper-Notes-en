@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 58a9134bc293d04e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.01869](https://arxiv.org/abs/2606.01869)  
 **Code**: [https://anonymous.4open.science/r/WorldCoder-Bench/](https://anonymous.4open.science/r/WorldCoder-Bench/)  
 **Area**: Code Intelligence  
-**Keywords**: 3D world synthesis, physical grounding, Three.js code generation, execution verification, hidden behavioral contracts
+**Keywords**: 3D world synthesis, physical grounding, Three.js code generation, execution verification, hidden behavioral contracts  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/](https://en.papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/)  
 
 ## TL;DR
 Introduces WorldCoder-Bench, the first benchmark for executable and physically grounded browser-native 3D world synthesis comprising 2,026 expert-curated Three.js tasks, and proposes StateProbe, an execution-based verification protocol with mutation-hardened behavioral contracts revealing frontier LLMs' critical shortcomings in dynamic transitions and state synchronization.

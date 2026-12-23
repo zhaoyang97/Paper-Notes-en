@@ -13,7 +13,12 @@ date: 2026-10-30
 content_hash: 0272dfb5adb96ace
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Spec Midtraining: Improving How Alignment Training Generalizes
+
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/](https://en.papernotes.org/NeurIPS2026/llm_safety/model_spec_midtraining_improving_how_alignment_training_generalizes/)  
 
 > English edition. Translated from the original Chinese review, standardized against the project glossary, and reviewed for technical clarity.
 

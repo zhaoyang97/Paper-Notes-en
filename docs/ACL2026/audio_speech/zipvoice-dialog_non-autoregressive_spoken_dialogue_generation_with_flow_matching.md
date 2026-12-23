@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc2378191e28de68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZipVoice-Dialog: Non-Autoregressive Spoken Dialogue Generation with Flow Matching
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.09318](https://arxiv.org/abs/2507.09318)  
 **Code**: [https://github.com/k2-fsa/ZipVoice](https://github.com/k2-fsa/ZipVoice)  
 **Area**: Image generation  
-**Keywords**: Dialogue speech generation, non-autoregressive, flow matching, speaker turns, curriculum learning
+**Keywords**: Dialogue speech generation, non-autoregressive, flow matching, speaker turns, curriculum learning  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/](https://en.papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/)  
 
 ## TL;DR
 

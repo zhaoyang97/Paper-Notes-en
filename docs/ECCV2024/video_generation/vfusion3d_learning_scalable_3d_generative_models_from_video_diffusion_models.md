@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: da5655222cf2d838
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VFusion3D: Learning Scalable 3D Generative Models from Video Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12034](https://arxiv.org/abs/2403.12034)  
-**Area**: Video Generation
+**Area**: Video Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/](https://en.papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3920936b9785283
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaboration of Fusion and Independence: Hypercomplex-driven Robust Multi-Modal Knowledge Graph Completion
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.23714](https://arxiv.org/abs/2509.23714)  
 **Code**: https://github.com/zjukg/M-Hyper (Available)  
 **Area**: Multi-modal Fusion / Knowledge Graph Completion / Representation Learning  
-**Keywords**: Multi-modal Knowledge Graphs, Hypercomplex Space, Biquaternion, Modal Fusion, Link Prediction
+**Keywords**: Multi-modal Knowledge Graphs, Hypercomplex Space, Biquaternion, Modal Fusion, Link Prediction  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/](https://en.papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/)  
 
 ## TL;DR
 M-Hyper encodes multi-modal knowledge graph entities into four orthogonal bases of a biquaternion, carrying three independent modalities (Structure/Visual/Textual) and one fused modality respectively. Through the Hamilton product, it simultaneously achieves "modal independence preservation" and "pairwise sufficient interaction," outperforming 18 baselines on DB15K, MKG-W, and MKG-Y datasets with minimal memory usage and training time.

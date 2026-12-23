@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 5995d1218d68f1a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/tokenize_once_recommend_anywhere_unified_item_tokenization_for_multi-domain_llm-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/tokenize_once_recommend_anywhere_unified_item_tokenization_for_multi-domain_llm-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokenize Once, Recommend Anywhere: Unified Item Tokenization for Multi-domain LLM-based Recommendation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12922](https://arxiv.org/abs/2511.12922)  
-**Code**: [github.com/jackfrost168/UniTok](https://github.com/jackfrost168/UniTok)
+**Code**: [github.com/jackfrost168/UniTok](https://github.com/jackfrost168/UniTok)  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/tokenize_once_recommend_anywhere_unified_item_tokenization_for_multi-domain_llm-/](https://en.papernotes.org/AAAI2026/recommender/tokenize_once_recommend_anywhere_unified_item_tokenization_for_multi-domain_llm-/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f90b9bddb75de6d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/) for clean math rendering, diagrams, and cross-venue search.
+
 # DGS-Net: Distillation-Guided Gradient Surgery for CLIP Fine-Tuning in AI-Generated Image Detection
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2511.13108](https://arxiv.org/abs/2511.13108)  
 **Code**: https://horizontel.github.io/DGS-Net/  
 **Area**: AI-Generated Image Detection / CLIP Fine-Tuning / Gradient Manipulation  
-**Keywords**: AIGI Detection, CLIP LoRA, Catastrophic Forgetting, Orthogonal Gradient Projection, Distillation Alignment
+**Keywords**: AIGI Detection, CLIP LoRA, Catastrophic Forgetting, Orthogonal Gradient Projection, Distillation Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/](https://en.papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/)  
 
 ## TL;DR
 To address the issue where "fine-tuning CLIP for AI-generated image detection causes catastrophic forgetting that destroys transferable priors," this paper proposes DGS-Net. It decomposes the classification loss gradient by coordinates into harmful positive components $g^+$ and beneficial negative components $g^-$. The image gradients of the training network are first orthogonally projected onto the complement space of the **harmful directions of frozen CLIP text gradients** (Orthogonal Suppression, removing task-irrelevant semantics), and then aligned with the **beneficial directions of frozen CLIP image gradients** (Prior Alignment, preserving pre-trained priors). This achieves an average detection accuracy 6.6% higher than the SOTA across 50 generative models.

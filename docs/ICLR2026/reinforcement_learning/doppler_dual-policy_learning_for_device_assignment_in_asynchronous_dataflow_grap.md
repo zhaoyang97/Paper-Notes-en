@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 734ce41e3f5bae8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOPPLER: Dual-Policy Learning for Device Assignment in Asynchronous Dataflow Graphs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OQQK8gMC5H](https://openreview.net/forum?id=OQQK8gMC5H)  
 **Code**: https://github.com/xinyuyao/Doppler  
 **Area**: Reinforcement Learning / Device Placement / Graph Scheduling  
-**Keywords**: Device Assignment, Work-Conserving Scheduling, Dual-Policy Reinforcement Learning, Graph Neural Networks, Dataflow Graphs
+**Keywords**: Device Assignment, Work-Conserving Scheduling, Dual-Policy Reinforcement Learning, Graph Neural Networks, Dataflow Graphs  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/](https://en.papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/)  
 
 ## TL;DR
 DOPPLER models the problem of assigning dataflow graph operators across multiple GPUs to minimize execution time as a sequential decision-making problem. By utilizing a pair of policies (SEL to select the next operator and PLC to assign it a device) combined with a three-stage training pipeline (Imitation Learning → Simulator RL → Online Real-Device RL), it reduces execution time by up to 52.7% compared to the strongest baselines in asynchronous, work-conserving (WC) execution environments.

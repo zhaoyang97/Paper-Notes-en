@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac3e5721e364513a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LASER: Learning Active Sensing for Continuum Field Reconstruction
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2604.19355](https://arxiv.org/abs/2604.19355)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / World Models / Active Sensing  
-**Keywords**: Active Sensing, World Models, GRPO, POMDP, Continuum Field Reconstruction
+**Keywords**: Active Sensing, World Models, GRPO, POMDP, Continuum Field Reconstruction  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/](https://en.papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/)  
 
 ## TL;DR
 This work models the problem of "where to place sparse sensors" as a POMDP. It employs a "continuum field latent world model" (comprising an encoder, GRU, diffusion dynamics predictor, and implicit neural field decoder) to provide imagined next-step latent states as policy conditions. The cross-attention policy is trained using GRPO with dynamic group filtering and multi-step lookahead rewards. LASER consistently outperforms fixed layouts and offline-optimized layouts on sparse sensing reconstruction tasks across Navier-Stokes, Shallow-Water Equations, and real Sea Surface Temperature (SST) datasets.

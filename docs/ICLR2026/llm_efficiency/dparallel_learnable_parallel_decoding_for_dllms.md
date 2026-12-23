@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 22bc2ebdd11efe97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dparallel_learnable_parallel_decoding_for_dllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dparallel_learnable_parallel_decoding_for_dllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # dParallel: Learnable Parallel Decoding for dLLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 22bc2ebdd11efe97
 **Code**: [https://github.com/czg1225/dParallel](https://github.com/czg1225/dParallel)  
 **Area**: LLM Inference Acceleration / Diffusion Language Models / Parallel Decoding  
 **Keywords**: diffusion LLM, parallel decoding, certainty-forcing distillation, self-distillation, LLaDA, Dream  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dparallel_learnable_parallel_decoding_for_dllms/](https://en.papernotes.org/ICLR2026/llm_efficiency/dparallel_learnable_parallel_decoding_for_dllms/)  
 
 ## TL;DR
 By reshaping the "serial certainty convergence" (predicting token-by-token) of diffusion language models (dLLMs) into "parallel simultaneous convergence" through "Certainty-Forcing Distillation," LLaDA-8B achieves an 8.5× acceleration on GSM8K, reducing decoding steps from 256 to 30 without accuracy loss.

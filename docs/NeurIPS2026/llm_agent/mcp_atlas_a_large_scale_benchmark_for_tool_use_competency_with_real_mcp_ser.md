@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: cfc78d1f58e193e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.00933](https://arxiv.org/abs/2602.00933)  
 **Code**: [https://github.com/scaleapi/mcp-atlas](https://github.com/scaleapi/mcp-atlas)  
 **Area**: LLM Agent  
-**Keywords**: Model Context Protocol, Tool-Use Evaluation, Agent Benchmark, Real-Server Sandbox, Fine-Grained Failure Diagnostics
+**Keywords**: Model Context Protocol, Tool-Use Evaluation, Agent Benchmark, Real-Server Sandbox, Fine-Grained Failure Diagnostics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/](https://en.papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/)  
 
 ## TL;DR
 Addressing the lack of cross-server orchestration, realistic server complexities, and objective grading in existing tool benchmarks, MCP-Atlas introduces 1,000 expert-crafted tasks across 36 production MCP servers and 220 tools, using trajectory-decoupled atomic claim-level scoring alongside an 11-category diagnostic taxonomy to show that 63.3% of frontier agent failures stem from cognitive breakdowns rather than tool mechanics.

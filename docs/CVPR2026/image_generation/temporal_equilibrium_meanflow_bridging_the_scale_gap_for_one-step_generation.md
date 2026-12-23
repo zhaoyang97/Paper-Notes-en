@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 16fa86c72931f16d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Equilibrium MeanFlow: Bridging the Scale Gap for One-Step Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 16fa86c72931f16d
 **Code**: None (Project page: https://temf.github.io)  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: One-step generation, MeanFlow, Flow Matching, Gradient variance equilibrium, Boundary scheduling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/](https://en.papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/)  
 
 ## TL;DR
 Addressing the training collapse of MeanFlow in one-step generation when increasing the proportion of "trajectory samples," this paper identifies the root cause as a severe imbalance in gradient variance across different temporal scales. It proposes two modifications with zero additional inference overhead: "Temporal Equilibrium Weighting" and "Dynamic Boundary Scheduling," pushing the 1-NFE FID on ImageNet 256×256 to 2.62, outperforming all diffusion-based or flow-based one-step methods.

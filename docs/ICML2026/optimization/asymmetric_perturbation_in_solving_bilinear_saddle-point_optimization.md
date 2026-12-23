@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14593724f70c4209
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymmetric Perturbation in Solving Bilinear Saddle-Point Optimization
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 14593724f70c4209
 **Code**: https://github.com/CyberAgentAILab/asymmetrically-perturbed-gda  
 **Area**: Optimization / Game Learning  
 **Keywords**: Bilinear saddle-point optimization, asymmetric perturbation, last-iterate convergence, zero-sum games, NashConv  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/](https://en.papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/)  
 
 ## TL;DR
 This paper demonstrates that perturbing the payoff of only one player in a bilinear zero-sum game preserves the original equilibrium under a sufficiently small perturbation. Based on this, the authors construct AsymP-GDA, which theoretically achieves linear last-iterate convergence and approaches the original equilibrium faster and more accurately than symmetric perturbation in normal-form and extensive-form game experiments.

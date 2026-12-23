@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d8f3192a0e41b85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pion: A Spectrum-Preserving Optimizer via Orthogonal Equivalence Transformation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7d8f3192a0e41b85
 **OpenReview**: [https://openreview.net/forum?id=xFbqlwBtwM](https://openreview.net/forum?id=xFbqlwBtwM)  
 **Code**: [https://spherelab.ai/pion](https://spherelab.ai/pion)  
 **Area**: Optimization & Theory  
-**Keywords**: spectrum-preserving optimizer, orthogonal equivalence transformation, training stability, Lie algebra momentum, LLM pretraining
+**Keywords**: spectrum-preserving optimizer, orthogonal equivalence transformation, training stability, Lie algebra momentum, LLM pretraining  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/](https://en.papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/)  
 
 ## TL;DR
 To resolve weight spectrum drift and activation explosion in large language model training, this paper proposes Pion, an optimizer derived from orthogonal equivalence transformations that modulates weight geometry via left and right orthogonal Lie group rotations while strictly preserving singular values, achieving stable and efficient training even in normalization-free and 200-layer ultra-deep networks.

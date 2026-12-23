@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8ebc5d2273ed099
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01517](https://arxiv.org/abs/2605.01517)  
 **Code**: None (Project page only)  
 **Area**: Generative Models / Vector Animation / Multimodal LLM  
-**Keywords**: SVG Animation, Sparse State Update, Identification-First CoT, GRPO, Rendering-Aware RL
+**Keywords**: SVG Animation, Sparse State Update, Identification-First CoT, GRPO, Rendering-Aware RL  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/](https://en.papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/)  
 
 ## TL;DR
 VAnim models open-domain text-to-SVG animation as "sparse state updates on a persistent DOM tree" + "Identification-First motion planning" + "GRPO rendering-aware reinforcement learning." This approach compresses sequence lengths by $9.86\times$ while maintaining topological consistency, significantly outperforming GPT-5.2, Gemini 3 Pro, and LiveSketch.

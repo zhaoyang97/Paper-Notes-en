@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8ff39294cef8eda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/crossearth-gate_fisher-guided_adaptive_tuning_engine_for_efficient_adaptation_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/crossearth-gate_fisher-guided_adaptive_tuning_engine_for_efficient_adaptation_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossEarth-Gate: Fisher-Guided Adaptive Tuning Engine for Efficient Adaptation of Cross-Domain Remote Sensing Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.html)  
 **Code**: None (No repository link provided in the paper)  
 **Area**: Remote Sensing / Cross-Domain Semantic Segmentation / Parameter-Efficient Fine-Tuning  
-**Keywords**: RS Segmentation, Parameter-Efficient Fine-Tuning (PEFT), Domain Generalization/Adaptation, Fisher Information, Dynamic Module Selection
+**Keywords**: RS Segmentation, Parameter-Efficient Fine-Tuning (PEFT), Domain Generalization/Adaptation, Fisher Information, Dynamic Module Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/crossearth-gate_fisher-guided_adaptive_tuning_engine_for_efficient_adaptation_of/](https://en.papernotes.org/CVPR2026/remote_sensing/crossearth-gate_fisher-guided_adaptive_tuning_engine_for_efficient_adaptation_of/)  
 
 ## TL;DR
 To address the concurrent spatial, semantic, and frequency domain shifts in remote sensing (RS) imagery, CrossEarth-Gate integrates three types of PEFT modules (LoRA / Adapter / Earth-Adapter) as a "toolbox" into every backbone layer. By periodically measuring the contribution of each module to the task's gradient flow using Fisher information and activating only the Top-k most critical ones, it achieves 16 SOTAs across 18 RS cross-domain benchmarks with only 3-4M trainable parameters.

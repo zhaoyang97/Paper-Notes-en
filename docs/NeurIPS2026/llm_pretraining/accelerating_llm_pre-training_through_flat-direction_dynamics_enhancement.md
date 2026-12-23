@@ -16,6 +16,9 @@ tags:
 - Hessian damping
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating LLM Pre-Training through Flat-Direction Dynamics Enhancement
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=lKebtNgu8P](https://openreview.net/forum?id=lKebtNgu8P)  
 **Code**: [https://github.com/SHUCHENZHU/LITE](https://github.com/SHUCHENZHU/LITE)  
 **Area**: LLM Pretraining  
-**Keywords**: LLM pre-training, Adaptive optimizers, Riemannian ODE dynamics, Flat-direction enhancement, Hessian damping
+**Keywords**: LLM pre-training, Adaptive optimizers, Riemannian ODE dynamics, Flat-direction enhancement, Hessian damping  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/)  
 
 ## TL;DR
 Based on a Riemannian Inertial System with Hessian Damping (RISHD), this paper introduces LITE, a generalized acceleration strategy that selectively amplifies learning rates and Hessian damping coefficients along flat directions via stateless fast subspace filtering, significantly speeding up Muon and SOAP in LLM pre-training.

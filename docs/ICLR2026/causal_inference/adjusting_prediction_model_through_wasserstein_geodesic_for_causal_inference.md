@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6821531adaf4b764
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adjusting Prediction Model Through Wasserstein Geodesic for Causal Inference
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pYLoHuLV45](https://openreview.net/forum?id=pYLoHuLV45)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Counterfactual Prediction  
-**Keywords**: Causal Inference, Optimal Transport, Wasserstein Geodesic, Gradual Self-training, Counterfactual Prediction
+**Keywords**: Causal Inference, Optimal Transport, Wasserstein Geodesic, Gradual Self-training, Counterfactual Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/](https://en.papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/)  
 
 ## TL;DR
 To address the issue where distributional imbalance between treated and control groups prevents prediction models from generalizing across groups, this paper proposes G-learner. Instead of aligning covariates (which leads to information loss and over-balancing), G-learner generates a sequence of intermediate populations along the Wasserstein geodesic between the two distributions. It then uses gradual self-training to step-by-step migrate the prediction model from one group to the other. On News/Twins/Jobs and synthetic datasets, it reduces PEHE/ATE errors to State-of-the-Art (SOTA) or competitive levels.

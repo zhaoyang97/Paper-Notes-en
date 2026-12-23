@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: adbb63c306c96700
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/spatiotemporal_skip_guidance_for_enhanced_video_diffusion_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/spatiotemporal_skip_guidance_for_enhanced_video_diffusion_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatiotemporal Skip Guidance for Enhanced Video Diffusion Sampling
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: adbb63c306c96700
 **Code**: [https://github.com/junhahyung/STGuidance](https://github.com/junhahyung/STGuidance)  
 **Area**: Diffusion Models / Video Generation  
 **Keywords**: Video Diffusion Models, Sampling Guidance, Layer Skipping, Training-Free, CFG Alternative  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/spatiotemporal_skip_guidance_for_enhanced_video_diffusion_sampling/](https://en.papernotes.org/CVPR2025/video_generation/spatiotemporal_skip_guidance_for_enhanced_video_diffusion_sampling/)  
 
 ## TL;DR
 STG (Spatiotemporal Skip Guidance) proposes to construct an implicit weak model as a degraded version of the original model by selectively skipping spatiotemporal layers of the Transformer for self-perturbed guidance. This improves the generation quality of video diffusion models without additional training, while maintaining sample diversity and motion dynamics, overcoming the fundamental flaw of CFG which causes drop in diversity and dynamics in video generation.

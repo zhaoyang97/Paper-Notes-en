@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9ee60432da14013
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/omni-iml_towards_unified_interpretable_image_manipulation_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/omni-iml_towards_unified_interpretable_image_manipulation_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-IML: Towards Unified Interpretable Image Manipulation Localization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jBJkP5Fv0m](https://openreview.net/forum?id=jBJkP5Fv0m)  
 **Code**: https://github.com/qcf-568/OmniIML  
 **Area**: Image Forensics / Manipulation Localization / Multimodal VLM  
-**Keywords**: Image Manipulation Localization, Universal Model, Modal Gating, Dynamic Weights, Interpretable Forensics
+**Keywords**: Image Manipulation Localization, Universal Model, Modal Gating, Dynamic Weights, Interpretable Forensics  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/omni-iml_towards_unified_interpretable_image_manipulation_localization/](https://en.papernotes.org/ICLR2026/aigc_detection/omni-iml_towards_unified_interpretable_image_manipulation_localization/)  
 
 ## TL;DR
 This paper proposes Omni-IML—the first universal model capable of achieving SOTA performance across four major Image Manipulation Localization (IML) tasks (natural images, documents, faces, and scene text) using a **single model**. It addresses the performance degradation in joint training via three sample-adaptive modules: the Modal Gated Encoder, Dynamic Weight Decoder, and Anomaly Enhancement. Additionally, it constructs the Omni-273k dataset and an interpretability module to provide natural language descriptions of manipulation traces.

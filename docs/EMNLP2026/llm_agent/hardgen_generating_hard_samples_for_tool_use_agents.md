@@ -14,6 +14,9 @@ date: 2026-11-08
 content_hash: 2891083322d05904
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # HardGen: Generating Hard Samples for Tool-use Agents
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: 2891083322d05904
 **Code**: [https://github.com/xxx](https://github.com/xxx)  
 **Area**: LLM Agent  
 **Keywords**: Tool Use, Autonomous Agents, Hard Sample Synthesis, API Dependency Graph, Closed-loop Verification  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/](https://en.papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/)  
 
 ## TL;DR
 Addressing the issue where current tool-use data generation adheres to shallow random sampling along simple happy paths, HardGen proposes a three-phase pipeline—failure-driven dependency graph sampling, reverse advanced tool abstraction for implicit hard query generation, and feedback-guided closed-loop CoT refinement—synthesizing 27k challenging trajectories that elevate a 4B model to 79.14% overall accuracy on BFCLv3, surpassing frontier proprietary models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07e49cdd792023ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/learning_interpretable_features_in_audio_latent_spaces_via_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/learning_interpretable_features_in_audio_latent_spaces_via_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Interpretable Features in Audio Latent Spaces via Sparse Autoencoders
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23802](https://arxiv.org/abs/2510.23802)  
 **Code**: None (anonymous audio samples available: [https://anonymous.4open.science/r/audio_samples-A301/](https://anonymous.4open.science/r/audio_samples-A301/))  
 **Area**: Image Generation
-**Keywords**: Sparse Autoencoders, Audio Latent Space, Interpretability, Music Generation, Control Vectors
+**Keywords**: Sparse Autoencoders, Audio Latent Space, Interpretability, Music Generation, Control Vectors  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/learning_interpretable_features_in_audio_latent_spaces_via_sparse_autoencoders/](https://en.papernotes.org/NeurIPS2025/image_generation/learning_interpretable_features_in_audio_latent_spaces_via_sparse_autoencoders/)  
 
 ## TL;DR
 

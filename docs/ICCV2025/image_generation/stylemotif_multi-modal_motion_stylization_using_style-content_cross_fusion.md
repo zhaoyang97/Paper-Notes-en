@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e1d0260ee3d3a019
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/stylemotif_multi-modal_motion_stylization_using_style-content_cross_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/stylemotif_multi-modal_motion_stylization_using_style-content_cross_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleMotif: Multi-Modal Motion Stylization using Style-Content Cross Fusion
 
 **Conference**: ICCV 2025
 **Code**: [https://stylemotif.github.io](https://stylemotif.github.io)  
 **Area**: Image Generation
-**Keywords**: motion stylization, multi-modal, diffusion model, style-content fusion, motion generation
+**Keywords**: motion stylization, multi-modal, diffusion model, style-content fusion, motion generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/stylemotif_multi-modal_motion_stylization_using_style-content_cross_fusion/](https://en.papernotes.org/ICCV2025/image_generation/stylemotif_multi-modal_motion_stylization_using_style-content_cross_fusion/)  
 
 ## TL;DR
 

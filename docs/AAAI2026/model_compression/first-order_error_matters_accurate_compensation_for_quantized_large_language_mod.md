@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15ad34ec227f6f98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # First-Order Error Matters: Accurate Compensation for Quantized Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.11017](https://arxiv.org/abs/2507.11017)  
 **Code**: [https://github.com/Xingyu-Zheng/FOEM](https://github.com/Xingyu-Zheng/FOEM)  
 **Area**: Model Compression
-**Keywords**: Post-training quantization, large language models, first-order error compensation, GPTQ, weight quantization
+**Keywords**: Post-training quantization, large language models, first-order error compensation, GPTQ, weight quantization  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/](https://en.papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/)  
 
 ## TL;DR
 

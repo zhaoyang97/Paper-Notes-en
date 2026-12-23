@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9be4c7a34185ef4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Priors in Time: Missing Inductive Biases for Language Model Interpretability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4J2e3nWiC8](https://openreview.net/forum?id=4J2e3nWiC8)  
 **Code**: Pending  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Sparse Autoencoders, Temporal Structure, Inductive Bias, Bayesian Priors, Non-stationarity
+**Keywords**: Sparse Autoencoders, Temporal Structure, Inductive Bias, Bayesian Priors, Non-stationarity  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/](https://en.papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/)  
 
 ## TL;DR
 From a Bayesian perspective, this work reveals that standard Sparse Autoencoders (SAEs) imply a prior that "concepts are independent in time," which severely mismatches the highly non-stationary nature of LLM activations that accumulate dimensionality with context. The authors propose the Temporal SAE, which decomposes activations into a "predictable component" (from context) and a "novel component" (residual). By applying sparsity priors only to the novel component, it correctly parses garden-path sentences and identifies narrative event boundaries, successfully separating slow-varying and fast-varying information.

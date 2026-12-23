@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49007d789630a208
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/beyondbench_contamination-resistant_evaluation_of_reasoning_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/beyondbench_contamination-resistant_evaluation_of_reasoning_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # BeyondBench: Contamination-Resistant Evaluation of Reasoning in Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24210](https://arxiv.org/abs/2509.24210)  
 **Code**: [GitHub](https://github.com/ctrl-gaurav/BeyondBench) / [PyPI](https://pypi.org/project/beyondbench/) / [Leaderboard](https://ctrl-gaurav.github.io/BeyondBench/)  
 **Area**: LLM Evaluation / Model Compression  
-**Keywords**: Benchmark Evaluation, Data Contamination, Reasoning Ability, Algorithmic Task Generation, NP-Complete Problems
+**Keywords**: Benchmark Evaluation, Data Contamination, Reasoning Ability, Algorithmic Task Generation, NP-Complete Problems  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/beyondbench_contamination-resistant_evaluation_of_reasoning_in_language_models/](https://en.papernotes.org/ICLR2026/model_compression/beyondbench_contamination-resistant_evaluation_of_reasoning_in_language_models/)  
 
 ## TL;DR
 The authors propose BeyondBench, an evaluation framework that algorithmically and dynamically generates mathematical problems (44 tasks / 117 variants / 3 difficulty levels). This ensures each test is free from training data contamination. After evaluating 101 language models (0.5B to 141B parameters), it was found that even the strongest models only achieve a 56% accuracy rate on the Hard Suite, and performance drops significantly when tools are not utilized.

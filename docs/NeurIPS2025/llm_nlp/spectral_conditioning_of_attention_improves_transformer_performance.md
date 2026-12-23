@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d332b8d489162600
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/spectral_conditioning_of_attention_improves_transformer_performance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/spectral_conditioning_of_attention_improves_transformer_performance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Conditioning of Attention Improves Transformer Performance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2603.07162](https://arxiv.org/abs/2603.07162)  
 **Code**: Not released  
 **Area**: LLM/NLP
-**Keywords**: Transformer, attention mechanism, condition number, spectral conditioning, Jacobian
+**Keywords**: Transformer, attention mechanism, condition number, spectral conditioning, Jacobian  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/spectral_conditioning_of_attention_improves_transformer_performance/](https://en.papernotes.org/NeurIPS2025/llm_nlp/spectral_conditioning_of_attention_improves_transformer_performance/)  
 
 ## TL;DR
 

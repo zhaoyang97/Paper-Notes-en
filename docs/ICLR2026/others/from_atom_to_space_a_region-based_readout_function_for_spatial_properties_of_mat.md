@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7ac7e0f239ce860f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/) for clean math rendering, diagrams, and cross-venue search.
+
 # From atom to space: SpatialRead, a Regionalized Readout Function for Spatial Properties of Materials
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7ac7e0f239ce860f
 **Code**: [https://github.com/nankusa/SpatialRead](https://github.com/nankusa/SpatialRead)  
 **Area**: AI for Science / Material Property Prediction / Graph Neural Networks  
 **Keywords**: Readout functions, spatial properties, heterogeneous graphs, porous materials, MOF, gas adsorption, inductive bias  
+**Web**: [https://en.papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/](https://en.papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/)  
 
 ## TL;DR
 Focusing on material properties like gas adsorption that "decompose by spatial region rather than by atom," this paper proposes SpatialRead. It inserts "spatial nodes" into voxelized space, transforms the atomic graph into an atom-spatial heterogeneous graph, and adaptively fuses atomic and spatial inductive biases using multi-modal attention. This allows small models trained from scratch to surpass foundation models pre-trained on 120 million samples for these tasks.

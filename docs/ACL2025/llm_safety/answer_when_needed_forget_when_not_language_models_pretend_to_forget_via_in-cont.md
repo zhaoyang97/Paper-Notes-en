@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6647677e9dbc56b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/answer_when_needed_forget_when_not_language_models_pretend_to_forget_via_in-cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/answer_when_needed_forget_when_not_language_models_pretend_to_forget_via_in-cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # Answer When Needed, Forget When Not: Language Models Pretend to Forget via In-Context Knowledge Unlearning
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.00382](https://arxiv.org/abs/2410.00382)  
 **Code**: [GitHub](https://github.com/seele1917/test-time-in-context-unlearning)  
 **Area**: LLM Security  
-**Keywords**: in-context unlearning, test-time forgetting, unlearning tokens, selective forgetting, LLM internal mechanism
+**Keywords**: in-context unlearning, test-time forgetting, unlearning tokens, selective forgetting, LLM internal mechanism  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/answer_when_needed_forget_when_not_language_models_pretend_to_forget_via_in-cont/](https://en.papernotes.org/ACL2025/llm_safety/answer_when_needed_forget_when_not_language_models_pretend_to_forget_via_in-cont/)  
 
 ## TL;DR
 

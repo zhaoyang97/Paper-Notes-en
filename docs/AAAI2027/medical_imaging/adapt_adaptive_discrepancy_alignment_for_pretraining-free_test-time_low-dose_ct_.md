@@ -13,12 +13,16 @@ date: 2026-12-09
 content_hash: e8c691ace4e7f745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/medical_imaging/adapt_adaptive_discrepancy_alignment_for_pretraining-free_test-time_low-dose_ct_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/medical_imaging/adapt_adaptive_discrepancy_alignment_for_pretraining-free_test-time_low-dose_ct_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration
 
 **Conference**: AAAI 2027 (acceptance as stated by the authors)  
 **arXiv**: [2612.08723](https://arxiv.org/abs/2612.08723)  
 **Area**: Medical Imaging  
 **Keywords**: low-dose CT, test-time optimization, slice registration, sparse residuals, self-supervised learning  
+**Web**: [https://en.papernotes.org/AAAI2027/medical_imaging/adapt_adaptive_discrepancy_alignment_for_pretraining-free_test-time_low-dose_ct_/](https://en.papernotes.org/AAAI2027/medical_imaging/adapt_adaptive_discrepancy_alignment_for_pretraining-free_test-time_low-dose_ct_/)  
 
 ## TL;DR
 

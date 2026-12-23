@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 117e879ea944d90e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/cwnet_causal_wavelet_network_for_low-light_image_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/cwnet_causal_wavelet_network_for_low-light_image_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # CWNet: Causal Wavelet Network for Low-Light Image Enhancement
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.10689](https://arxiv.org/abs/2507.10689)  
 **Code**: CWNet (mentioned in the paper; specific link not provided)  
 **Area**: Image Restoration / Low-Light Enhancement
-**Keywords**: Low-light image enhancement, causal inference, wavelet transform, state space model, CLIP semantic consistency
+**Keywords**: Low-light image enhancement, causal inference, wavelet transform, state space model, CLIP semantic consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/cwnet_causal_wavelet_network_for_low-light_image_enhancement/](https://en.papernotes.org/ICCV2025/image_restoration/cwnet_causal_wavelet_network_for_low-light_image_enhancement/)  
 
 ## TL;DR
 

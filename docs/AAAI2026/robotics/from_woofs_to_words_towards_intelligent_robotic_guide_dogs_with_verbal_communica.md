@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ad1954f1ebfc860
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/from_woofs_to_words_towards_intelligent_robotic_guide_dogs_with_verbal_communica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/from_woofs_to_words_towards_intelligent_robotic_guide_dogs_with_verbal_communica/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Woofs to Words: Towards Intelligent Robotic Guide Dogs with Verbal Communication
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.12574](https://arxiv.org/abs/2603.12574)  
 **Code**: [Project Page](https://sites.google.com/view/woofs-words)  
 **Area**: Robotics
-**Keywords**: Robotic Guide Dog, Dialogue System, LLM, Task Planning, Scene Verbalization
+**Keywords**: Robotic Guide Dog, Dialogue System, LLM, Task Planning, Scene Verbalization  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/from_woofs_to_words_towards_intelligent_robotic_guide_dogs_with_verbal_communica/](https://en.papernotes.org/AAAI2026/robotics/from_woofs_to_words_towards_intelligent_robotic_guide_dogs_with_verbal_communica/)  
 
 ## TL;DR
 

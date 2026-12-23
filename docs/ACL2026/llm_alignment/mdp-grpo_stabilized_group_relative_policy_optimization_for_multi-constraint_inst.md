@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59e9b3a881cbb57c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDP-GRPO: Stabilized Group Relative Policy Optimization for Multi-Constraint Instruction Following
 
 **Conference**: ACL2026  
 **arXiv**: [2606.06058](https://arxiv.org/abs/2606.06058)  
 **Code**: https://github.com/m-salmani78/MDP-GRPO  
 **Area**: LLM Alignment / RLVR / Multi-Constraint Instruction Following  
-**Keywords**: GRPO, Verifiable Rewards, Multi-Constraint Instructions, Advantage Stabilization, Prospect Theory
+**Keywords**: GRPO, Verifiable Rewards, Multi-Constraint Instructions, Advantage Stabilization, Prospect Theory  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/](https://en.papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/)  
 
 ## TL;DR
 MDP-GRPO addresses the instability of GRPO under discrete low-variance rewards in multi-constraint instruction following. By combining multi-temperature sampling, dual-anchor advantage, prospect-theoretic shaping, and asymmetric KL, it achieves more stable soft/hard constraint satisfaction rates for small models on IFEval, FollowBench, and a custom multi-constraint test set.

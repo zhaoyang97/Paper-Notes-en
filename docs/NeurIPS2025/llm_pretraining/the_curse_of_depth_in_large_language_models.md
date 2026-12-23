@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1998fc0949b01891
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/the_curse_of_depth_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/the_curse_of_depth_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Curse of Depth in Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.05795](https://arxiv.org/abs/2502.05795)  
 **Code**: [https://github.com/wenfang-sun/LayerNorm-Scaling](https://github.com/wenfang-sun/LayerNorm-Scaling)  
 **Area**: LLM Pre-training
-**Keywords**: Pre-Layer Normalization, Curse of Depth, Variance Control, LayerNorm Scaling, Transformer
+**Keywords**: Pre-Layer Normalization, Curse of Depth, Variance Control, LayerNorm Scaling, Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/the_curse_of_depth_in_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/the_curse_of_depth_in_large_language_models/)  
 
 ## TL;DR
 This paper identifies the root cause of deep-layer degradation in Pre-LN Transformers—exponential growth of output variance causing deep layers to collapse into identity mappings—and proposes a parameter-free LayerNorm Scaling (LNS) strategy that multiplies the LayerNorm output by $1/\sqrt{\ell}$, compressing variance growth from exponential to polynomial. LNS consistently improves perplexity by 5–8% across scales from 130M to 7B parameters.

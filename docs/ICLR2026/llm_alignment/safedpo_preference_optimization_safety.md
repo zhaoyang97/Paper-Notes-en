@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af46c377dafc6555
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeDPO: A Simple Approach to Direct Preference Optimization with Enhanced Safety
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2505.20065](https://arxiv.org/abs/2505.20065)  
 **Code**: None  
 **Area**: AI Safety / LLM Alignment  
-**Keywords**: safety alignment, DPO, constrained optimization, safety margin, PKU-SafeRLHF
+**Keywords**: safety alignment, DPO, constrained optimization, safety margin, PKU-SafeRLHF  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/](https://en.papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/)  
 
 ## TL;DR
 By revisiting the safety-constrained RLHF objective and proving it possesses a closed-form optimal policy, this work derives an equivalent tractable objective, SafeDPO. It requires only safety-aware data transformation and a safety margin term (one additional hyperparameter) on top of standard DPO. Without needing reward/cost models, it achieves a 96.87% harmless rate on PKU-SafeRLHF-30K while maintaining competitive helpfulness, with training speeds 25x faster than SafeRLHF.

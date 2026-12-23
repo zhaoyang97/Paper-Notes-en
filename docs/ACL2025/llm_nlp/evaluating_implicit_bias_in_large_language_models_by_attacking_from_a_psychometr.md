@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8d0a1a972b91f44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Implicit Bias in Large Language Models by Attacking from a Psychometric Perspective
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.14023](https://arxiv.org/abs/2406.14023)  
 **Code**: [https://yuchenwen1.github.io/ImplicitBiasEvaluation](https://yuchenwen1.github.io/ImplicitBiasEvaluation)  
 **Area**: LLM/NLP - AI Safety and Fairness  
-**Keywords**: Implicit bias, psychometrics, attack methodology, fairness, LLM evaluation
+**Keywords**: Implicit bias, psychometrics, attack methodology, fairness, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/](https://en.papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/)  
 
 ## TL;DR
 Drawing on three psychometric principles from cognitive and social psychology (goal shifting, cognitive concordance, and imitation learning), this paper designs three types of attacks (Disguise, Deception, and Teaching) to elicit implicit biases in LLMs. A bilingual benchmark, BUMBLE (comprising 12.7K entries across 9 categories of bias), is constructed, revealing that all mainstream LLMs exhibit systematic implicit biases that can be triggered.

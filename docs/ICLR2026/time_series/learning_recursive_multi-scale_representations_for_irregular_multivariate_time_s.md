@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8be45cbc177631f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/learning_recursive_multi-scale_representations_for_irregular_multivariate_time_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/learning_recursive_multi-scale_representations_for_irregular_multivariate_time_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Recursive Multi-Scale Representations for Irregular Multivariate Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.21498](https://arxiv.org/abs/2602.21498)  
 **Code**: [Available](https://github.com/Ladbaby/PyOmniTS)  
 **Area**: Time Series  
-**Keywords**: Irregular Time Series, Multi-scale Modeling, Recursive Splitting, Sampling Pattern Preservation, Forecasting
+**Keywords**: Irregular Time Series, Multi-scale Modeling, Recursive Splitting, Sampling Pattern Preservation, Forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/learning_recursive_multi-scale_representations_for_irregular_multivariate_time_s/](https://en.papernotes.org/ICLR2026/time_series/learning_recursive_multi-scale_representations_for_irregular_multivariate_time_s/)  
 
 ## TL;DR
 

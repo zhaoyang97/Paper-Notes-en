@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eaf3031b1f27d6d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/realvlg-r1_a_large-scale_real-world_visual-language_grounding_benchmark_for_robo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/realvlg-r1_a_large-scale_real-world_visual-language_grounding_benchmark_for_robo/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealVLG-R1: A Large-Scale Real-World Visual-Language Grounding Benchmark for Robotic Perception and Manipulation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.14880](https://arxiv.org/abs/2603.14880)  
 **Code**: [lif314/RealVLG-R1](https://github.com/lif314/RealVLG-R1)  
 **Area**: Semantic Segmentation  
-**Keywords**: Visual-Language Grounding, Robotic Grasping, Reinforcement Learning Fine-tuning, Multi-granular Annotation, Zero-shot Generalization, Large-scale Vision-Language Models
+**Keywords**: Visual-Language Grounding, Robotic Grasping, Reinforcement Learning Fine-tuning, Multi-granular Annotation, Zero-shot Generalization, Large-scale Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/realvlg-r1_a_large-scale_real-world_visual-language_grounding_benchmark_for_robo/](https://en.papernotes.org/CVPR2026/segmentation/realvlg-r1_a_large-scale_real-world_visual-language_grounding_benchmark_for_robo/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cdae9008bb41095
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/event-boosted_deformable_3d_gaussians_for_dynamic_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/event-boosted_deformable_3d_gaussians_for_dynamic_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-boosted Deformable 3D Gaussians for Dynamic Scene Reconstruction
 
 **Conference**: ICCV 2025  
 **arXiv**: [2411.16180](https://arxiv.org/abs/2411.16180)  
 **Code**: Coming soon  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, event camera, dynamic scene reconstruction, threshold modeling, dynamic-static decomposition
+**Keywords**: 3D Gaussian Splatting, event camera, dynamic scene reconstruction, threshold modeling, dynamic-static decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/event-boosted_deformable_3d_gaussians_for_dynamic_scene_reconstruction/](https://en.papernotes.org/ICCV2025/3d_reconstruction/event-boosted_deformable_3d_gaussians_for_dynamic_scene_reconstruction/)  
 
 ## TL;DR
 

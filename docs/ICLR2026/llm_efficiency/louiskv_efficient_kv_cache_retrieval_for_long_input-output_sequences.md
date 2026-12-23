@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e3894f8b9c7df40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # LouisKV: Efficient KV Cache Retrieval for Long Input-Output Sequences
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8e3894f8b9c7df40
 **Code**: TBD  
 **Area**: LLM Inference Acceleration / KV Cache Optimization  
 **Keywords**: KV Cache Retrieval, Long-sequence Inference, Temporal Locality, Semantic Clustering, Long-output Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/](https://en.papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/)  
 
 ## TL;DR
 LouisKV observes that key KVs exhibit strong temporal locality during decoding and distinct distribution patterns across input and output sequences. By replacing "per-token retrieval + page-level management" with "semantic boundary-triggered retrieval + decoupled fine-grained management (input clustering/output segmenting)," it achieves up to a 4.7× speedup over SOTA retrieval methods on various long-sequence tasks with near-zero accuracy loss.

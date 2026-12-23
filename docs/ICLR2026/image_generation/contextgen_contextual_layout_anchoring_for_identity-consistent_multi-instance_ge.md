@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 097080b3a070cc4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # ContextGen: Contextual Layout Anchoring for Identity-Consistent Multi-Instance Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wEuWyQnLY5](https://openreview.net/forum?id=wEuWyQnLY5)  
 **Code**: https://github.com/nenhang/ContextGen  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Multi-instance Generation, Layout Control, Identity Consistency, Diffusion Transformer, Attention Masking
+**Keywords**: Multi-instance Generation, Layout Control, Identity Consistency, Diffusion Transformer, Attention Masking  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/](https://en.papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/)  
 
 ## TL;DR
 ContextGen builds upon the FLUX.1-Kontext Diffusion Transformer by "inserting composite layout maps and reference images together into a single context token sequence." Combined with hierarchical attention masking (Contextual Layout Anchoring (CLA) in the initial/final layers for global structure and Identity Consistency Attention (ICA) in middle layers for instance-level injection) and non-overlapping position indices, it achieves SOTA performance in both layout accuracy and identity fidelity for multi-subject controllable generation, even surpassing GPT-4o in identity preservation.

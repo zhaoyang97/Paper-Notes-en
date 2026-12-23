@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 127192b67ed56fcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/active_continual_learning_with_metaplastic_binary_bayesian_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/active_continual_learning_with_metaplastic_binary_bayesian_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Continual Learning with Metaplastic Binary Bayesian Neural Networks
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 127192b67ed56fcf
 **Code**: https://github.com/kellian-cottart/active-continual-learning-bayesianbinn  
 **Area**: Safety  
 **Keywords**: Binary Bayesian Neural Networks, Continual Learning, Active Learning, Posterior Uncertainty, Edge AI  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/active_continual_learning_with_metaplastic_binary_bayesian_neural_networks/](https://en.papernotes.org/ICML2026/llm_safety/active_continual_learning_with_metaplastic_binary_bayesian_neural_networks/)  
 
 ## TL;DR
 BiMU designs bounded-memory and uncertainty-aware metaplastic updates for binary Bayesian neural networks to prevent Bernoulli posterior saturation in long-range non-stationary streams. It utilizes Monte Carlo disagreement for buffer-free one-pass active querying, significantly reducing label requirements and backpropagation updates.

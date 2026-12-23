@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da3ee820ce8c1052
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/it3_idempotent_test-time_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/it3_idempotent_test-time_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # IT³: Idempotent Test-Time Training
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.04201](https://arxiv.org/abs/2410.04201)  
 **Code**: None  
 **Area**: Segmentation / Test-Time Training  
-**Keywords**: Test-Time Training, Idempotence, Out-of-Distribution Generalization, Self-Supervised Adaptation, Domain Adaptation
+**Keywords**: Test-Time Training, Idempotence, Out-of-Distribution Generalization, Self-Supervised Adaptation, Domain Adaptation  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/it3_idempotent_test-time_training/](https://en.papernotes.org/ICML2025/segmentation/it3_idempotent_test-time_training/)  
 
 ## TL;DR
 Proposes IT³, a general test-time training method based on idempotence. It adapts to out-of-distribution samples by minimizing the deviation between recursive network calls without requiring domain-specific auxiliary tasks, making it applicable to any task and architecture.

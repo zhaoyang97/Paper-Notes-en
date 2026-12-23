@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f1c14edd9dcd9d34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriverGaze360: OmniDirectional Driver Attention with Object-Level Guidance
 
 **Conference**: CVPR2026  
@@ -23,7 +26,8 @@ content_hash: f1c14edd9dcd9d34
 **Code**: [dfki-av/drivergaze360](https://github.com/dfki-av/drivergaze360)  
 **Dataset**: [HuggingFace](https://huggingface.co/datasets/dfki-av/drivergaze360)
 **Area**: Autonomous Driving / Driver Attention Prediction  
-**Keywords**: Driver Attention, Panoramic View, Gaze Prediction, Semantic Segmentation, 360° Field of View, Video Swin Transformer
+**Keywords**: Driver Attention, Panoramic View, Gaze Prediction, Semantic Segmentation, 360° Field of View, Video Swin Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/](https://en.papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/)  
 
 ## TL;DR
 

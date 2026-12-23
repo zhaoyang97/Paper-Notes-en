@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 41c49308b63cfda8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizing Fair Clustering to Multiple Groups: Algorithms and Applications
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.11539](https://arxiv.org/abs/2511.11539)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Fair Clustering, Multi-Group Fairness, Approximation Algorithms, Correlation Clustering, Consensus Clustering, NP-hard
+**Keywords**: Fair Clustering, Multi-Group Fairness, Approximation Algorithms, Correlation Clustering, Consensus Clustering, NP-hard  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/](https://en.papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/)  
 
 ## TL;DR
 

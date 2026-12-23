@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d7debb355a5466f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Granularity Memory for Efficient Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Dual-Granularity_Memory_for_Efficient_Video_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Models / Efficient Architecture  
-**Keywords**: Linear Recurrence, Chunk Isolation, Attention Sink, Latent Memory, Knowledge Distillation
+**Keywords**: Linear Recurrence, Chunk Isolation, Attention Sink, Latent Memory, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/)  
 
 ## TL;DR
 Tackling the "chunk isolation" issue in linear recurrent video generators caused by chunk-wise parallelism, this paper stacks two complementary memories on the GSTPN backbone: intra-chunk Context Memory (sink columns + boundary buffers, adding only +150K parameters) and cross-segment LCaM (latent memory bank + content retrieval + cross-attention). This achieves a 1.54× inference speedup while maintaining visual quality comparable to full attention.

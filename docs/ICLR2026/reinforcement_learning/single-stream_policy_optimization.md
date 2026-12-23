@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e96fd41d9bd0c137
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single-stream Policy Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b61UW62K7W](https://openreview.net/forum?id=b61UW62K7W)  
 **Code**: https://github.com/verl-project/verl-recipe/tree/main/spo  
 **Area**: Reinforcement Learning / LLM Reasoning / Policy Optimization  
-**Keywords**: Policy Gradient, GRPO, Baseline Estimation, Bayesian Value Tracking, RLVR
+**Keywords**: Policy Gradient, GRPO, Baseline Estimation, Bayesian Value Tracking, RLVR  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/)  
 
 ## TL;DR
 SPO (Single-stream Policy Optimization) completely abandons the "collect a group per prompt and calculate relative advantages within the group" approach used in GRPO. It returns to the classic single-stream policy gradient: employing a lightweight KL-adaptive Bayesian value tracker to maintain a persistent success rate baseline for each prompt, performing global advantage normalization across the entire batch, and utilizing this baseline for an adaptive curriculum via priority sampling. On Qwen3-8B, it achieves an average maj@32 improvement of +3.4 pp across five math competition benchmarks compared to GRPO. Simultaneously, its "group-free" design leads to a 4.35× throughput acceleration in variable-length agentic scenarios.

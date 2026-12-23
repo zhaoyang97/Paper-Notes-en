@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 080d60bcdb0a766a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond One-Hot Labels: Semantic Mixing for Model Calibration
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.13548](https://arxiv.org/abs/2504.13548)  
 **Code**: Yes (GitHub)  
 **Area**: Image Generation / Model Calibration  
-**Keywords**: Model Calibration, Data Augmentation, Diffusion Models, Semantic Mixing, Confidence Annotation
+**Keywords**: Model Calibration, Data Augmentation, Diffusion Models, Semantic Mixing, Confidence Annotation  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/](https://en.papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/)  
 
 ## TL;DR
 Proposes CSM (Calibration-aware Semantic Mixing), which leverages pre-trained diffusion models to generate high-fidelity semantically mixed samples (e.g., cat-dog hybrids) and accurately re-annotates soft label confidence using CLIP. Training with an $L_2$ loss achieves superior model confidence calibration compared to existing calibration methods.

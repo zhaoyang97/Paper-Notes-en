@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b69faa94346caa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-crit_benchmarking_multimodal_judges_on_pluralistic_criteria-following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-crit_benchmarking_multimodal_judges_on_pluralistic_criteria-following/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Crit: Benchmarking Multimodal Judges on Pluralistic Criteria-Following
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.21662](https://arxiv.org/abs/2511.21662)  
 **Code**: [https://multi-crit.github.io](https://multi-crit.github.io)  
 **Area**: Multimodal VLM  
-**Keywords**: LMM-as-Judge, multi-criteria evaluation, benchmark, preference conflict, evaluation reliability
+**Keywords**: LMM-as-Judge, multi-criteria evaluation, benchmark, preference conflict, evaluation reliability  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-crit_benchmarking_multimodal_judges_on_pluralistic_criteria-following/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-crit_benchmarking_multimodal_judges_on_pluralistic_criteria-following/)  
 
 ## TL;DR
 

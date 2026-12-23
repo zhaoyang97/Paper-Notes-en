@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff08828ba252e6ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/cg-mllm_captioning_and_generating_3d_content_via_multi-modal_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/cg-mllm_captioning_and_generating_3d_content_via_multi-modal_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # CG-MLLM: Captioning and Generating 3D Content via Multi-modal Large Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ff08828ba252e6ba
 **Code**: To be confirmed  
 **Area**: Multi-modal VLM / 3D Vision  
 **Keywords**: 3D Generation, Multi-modal Large Language Model, Mixture-of-Transformer, Spatial Intelligence, 3D Understanding  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/cg-mllm_captioning_and_generating_3d_content_via_multi-modal_large_language_mode/](https://en.papernotes.org/ICML2026/multimodal_vlm/cg-mllm_captioning_and_generating_3d_content_via_multi-modal_large_language_mode/)  
 
 ## TL;DR
 CG-MLLM proposes a Mixture-of-Transformer-based multi-modal large language model that combines a pre-trained VLM backbone with a 3D VAE latent space via a dual Transformer architecture consisting of TokenAR (token-level autoregressive) and BlockAR (block-level parallel). It achieves end-to-end high-resolution 3D content generation and 3D captioning within a single MLLM framework for the first time, reaching SOTA among MLLM-based 3D generation methods.

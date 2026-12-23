@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc4fc67b17a80bbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/learning_precise_affordances_from_egocentric_videos_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/learning_precise_affordances_from_egocentric_videos_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Precise Affordances from Egocentric Videos for Robotic Manipulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2408.10123](https://arxiv.org/abs/2408.10123)  
 **Code**: [https://reagan1311.github.io/affgrasp](https://reagan1311.github.io/affgrasp)  
 **Area**: Image Segmentation
-**Keywords**: Affordance Learning, Egocentric Video, Robotic Manipulation, Affordance Segmentation, Tool Grasping
+**Keywords**: Affordance Learning, Egocentric Video, Robotic Manipulation, Affordance Segmentation, Tool Grasping  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/learning_precise_affordances_from_egocentric_videos_for_robotic_manipulation/](https://en.papernotes.org/ICCV2025/segmentation/learning_precise_affordances_from_egocentric_videos_for_robotic_manipulation/)  
 
 ## TL;DR
 

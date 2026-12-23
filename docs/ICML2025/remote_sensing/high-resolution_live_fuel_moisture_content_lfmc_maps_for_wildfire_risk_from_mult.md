@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 858223676b53bf94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/remote_sensing/high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/remote_sensing/high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Resolution Live Fuel Moisture Content (LFMC) Maps for Wildfire Risk from Multimodal Earth Observation Data
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.20132](https://arxiv.org/abs/2506.20132)  
 **Code**: [github.com/allenai/lfmc](https://github.com/allenai/lfmc)  
 **Area**: Remote Sensing  
-**Keywords**: LFMC, Wildfire Risk, foundation model, Remote Sensing, Galileo
+**Keywords**: LFMC, Wildfire Risk, foundation model, Remote Sensing, Galileo  
+**Web**: [https://en.papernotes.org/ICML2025/remote_sensing/high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/](https://en.papernotes.org/ICML2025/remote_sensing/high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/)  
 
 ## TL;DR
 

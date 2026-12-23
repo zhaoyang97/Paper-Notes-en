@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2549ba2af367fa8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking LLM Watermark Detection in Black-Box Settings: A Non-Intrusive Third-Party Framework
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.14968](https://arxiv.org/abs/2603.14968)  
 **Code**: None  
 **Area**: AI Safety / Watermark Detection  
-**Keywords**: LLM watermarking, black-box detection, third-party auditing, hypothesis testing, proxy models
+**Keywords**: LLM watermarking, black-box detection, third-party auditing, hypothesis testing, proxy models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/](https://en.papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/)  
 
 ## TL;DR
 The authors propose TTP-Detect, the first black-box third-party watermark verification framework that decouples detection from injection. By magnifying watermark signals through a proxy model and combining three complementary metrics—local consistency, global geometry, and adaptive rank testing—it achieves high-precision detection across various watermarking schemes without accessing secret keys or internal model states.

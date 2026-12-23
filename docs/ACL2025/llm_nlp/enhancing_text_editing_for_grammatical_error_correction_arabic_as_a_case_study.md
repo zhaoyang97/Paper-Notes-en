@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5ee755ee8ae37284
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Text Editing for Grammatical Error Correction: Arabic as a Case Study
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.00985](https://arxiv.org/abs/2503.00985)  
 **Area**: LLM (Other)  
 **Keywords**: Grammatical Error Correction, Text Editing, Arabic, Edit Tags, Sequence Labeling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study/](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_text_editing_for_grammatical_error_correction_arabic_as_a_case_study/)  
 
 ## TL;DR
 

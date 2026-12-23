@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 504b23efbd38ffce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guardians of the Hair: Rescuing Soft Boundaries in Depth, Stereo, and Novel Views
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 504b23efbd38ffce
 **Code**: Not released  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Soft boundaries, Monocular depth estimation, Stereo conversion, Novel view synthesis, Image matting  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/](https://en.papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/)  
 
 ## TL;DR
 HairGuard leverages image matting datasets to construct fine-grained depth supervision for soft boundaries (e.g., hair). It employs a "depth fixer + scene painter + color fuser" trio as a plug-and-play solution to correct depth, repair occlusions, and fuse textures, achieving SOTA performance on soft boundary details in monocular depth, stereo conversion, and novel view synthesis.

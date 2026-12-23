@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 752d83c49ce8c022
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/latent_variable_causal_discovery_under_selection_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/latent_variable_causal_discovery_under_selection_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Variable Causal Discovery under Selection Bias
 
 **Conference**: ICML 2025  
 **arXiv**: [2512.11219](https://arxiv.org/abs/2512.11219)  
 **Code**: [https://github.com/MarkDana/Latent-Selection](https://github.com/MarkDana/Latent-Selection)  
 **Area**: Causal Inference  
-**Keywords**: Latent Causal Discovery, Selection Bias, Rank Constraints, Linear Gaussian Models, One-Factor Models
+**Keywords**: Latent Causal Discovery, Selection Bias, Rank Constraints, Linear Gaussian Models, One-Factor Models  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/latent_variable_causal_discovery_under_selection_bias/](https://en.papernotes.org/ICML2025/causal_inference/latent_variable_causal_discovery_under_selection_bias/)  
 
 ## TL;DR
 

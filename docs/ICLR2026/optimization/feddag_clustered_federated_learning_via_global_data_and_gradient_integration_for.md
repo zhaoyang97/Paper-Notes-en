@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddec4a1dbf8ea1b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedDAG: Clustered Federated Learning via Global Data and Gradient Integration for Heterogeneous Environments
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.23504](https://arxiv.org/abs/2602.23504)  
 **Code**: [https://tinyurl.com/2rbkb3zu](https://tinyurl.com/2rbkb3zu)  
 **Area**: Optimization / Federated Learning  
-**Keywords**: Clustered Federated Learning, data heterogeneity, dual-encoder architecture, cross-cluster knowledge sharing, adaptive clustering
+**Keywords**: Clustered Federated Learning, data heterogeneity, dual-encoder architecture, cross-cluster knowledge sharing, adaptive clustering  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/](https://en.papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/)  
 
 ## TL;DR
 A Clustered Federated Learning (CFL) framework named FedDAG is proposed. It integrates data and gradient signals to compute weighted class-wise similarities for more accurate client clustering and utilizes a dual-encoder architecture for cross-cluster feature transfer, consistently outperforming existing baselines under various heterogeneity settings.

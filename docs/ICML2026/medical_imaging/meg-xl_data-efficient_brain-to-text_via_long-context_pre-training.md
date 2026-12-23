@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 717da4aa8e56f694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEG-XL: Data-Efficient Brain-to-Text via Long-Context Pre-Training
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02494](https://arxiv.org/abs/2602.02494)  
 **Code**: Open-sourced (Release of code + weights declared in the paper)  
 **Area**: Brain-Computer Interface / Neural Decoding / Foundation Models  
-**Keywords**: Brain-to-Text, Long-Context Pre-Training, MEG, criss-cross attention, masked token prediction
+**Keywords**: Brain-to-Text, Long-Context Pre-Training, MEG, criss-cross attention, masked token prediction  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/](https://en.papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/)  
 
 ## TL;DR
 MEG-XL utilizes a 2.5-minute (191k tokens) MEG context for masked token pre-training (5–300× longer than previous methods) and fine-tunes on a 50-word brain-to-text task. With only 1 hour of data, it achieves the decoding accuracy of SOTA supervised methods trained on 50 hours of data, significantly outperforming all existing brain foundation models.

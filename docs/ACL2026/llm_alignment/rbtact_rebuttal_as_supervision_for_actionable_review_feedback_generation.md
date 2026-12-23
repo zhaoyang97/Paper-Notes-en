@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 476e757c7c3222c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RbtAct: Rebuttal as Supervision for Actionable Review Feedback Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.09723](https://arxiv.org/abs/2603.09723)  
 **Code**: arXiv page mentions RbtAct; public repository URL not resolved in cache  
 **Area**: LLM Alignment / Academic Peer Review / Feedback Generation  
-**Keywords**: Author rebuttal, actionable review feedback, preference optimization, DPO, peer review dataset
+**Keywords**: Author rebuttal, actionable review feedback, preference optimization, DPO, peer review dataset  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/](https://en.papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/)  
 
 ## TL;DR
 RbtAct treats author rebuttals as implicit supervision for "which review comments actually prompt modifications," constructs a dataset of 75,000 review-rebuttal segment-level mappings, and employs SFT+DPO to train an 8B model to generate more specific and actionable paper review feedback.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b310c12d7f0530f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/dot-moe_differentiable_optimal_transport_for_moefication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/dot-moe_differentiable_optimal_transport_for_moefication/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOT-MoE: Transforming Dense LLMs into MoE with Differentiable Optimal Transport
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01666](https://arxiv.org/abs/2606.01666)  
 **Code**: Paper not provided  
 **Area**: Model Compression / MoE / Optimal Transport  
-**Keywords**: MoEfication, Neuron Allocation, Sinkhorn-Knopp, Straight-Through Estimator, dense-to-MoE
+**Keywords**: MoEfication, Neuron Allocation, Sinkhorn-Knopp, Straight-Through Estimator, dense-to-MoE  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/dot-moe_differentiable_optimal_transport_for_moefication/](https://en.papernotes.org/ICML2026/llm_efficiency/dot-moe_differentiable_optimal_transport_for_moefication/)  
 
 ## TL;DR
 DOT-MoE models the "allocation of neurons to experts when converting a dense FFN to an MoE" as a differentiable optimal transport problem. It employs Sinkhorn-Knopp iterations to solve entropic-regularized balanced transport combined with a Straight-Through Estimator, allowing joint end-to-end learning of neuron-to-expert assignment and the router. It retains 90% of dense performance under 50% active parameters on LLaMA-2/3 and Qwen2.5, outperforming all baselines including structured pruning, random allocation, and clustering.

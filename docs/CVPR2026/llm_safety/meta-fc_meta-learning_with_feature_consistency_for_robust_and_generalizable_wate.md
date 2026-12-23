@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f7c7f639147ffa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-FC: Meta-Learning with Feature Consistency for Robust and Generalizable Watermarking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Meta-FC_Meta-Learning_with_Feature_Consistency_for_Robust_and_Generalizable_Watermarking_CVPR_2026_paper.html)  
 **Code**: Open-sourced (claimed in the paper; ⚠️ check the original text for the specific address)  
 **Area**: Safety  
-**Keywords**: Robust Watermarking, Meta-Learning, Feature Consistency, Distortion-Invariant Representation, Plug-and-play Training
+**Keywords**: Robust Watermarking, Meta-Learning, Feature Consistency, Distortion-Invariant Representation, Plug-and-play Training  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/](https://en.papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/)  
 
 ## TL;DR
 Meta-FC replaces the conventional "Single Random Distortion" (SRD) strategy in deep watermarking—which randomly selects one distortion per batch—with meta-learning. Each batch samples multiple distortions for meta-train and reserves one as an "unseen distortion" for meta-test, combined with a feature consistency loss to align decoder features. This allows the model to learn distortion-invariant representations. As a plug-and-play strategy applied to five existing models, it improves average accuracy by 1.59%, 4.71%, and 2.38% under high-intensity, combined, and unseen distortions, respectively.

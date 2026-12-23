@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5913f346d7350439
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/learning_to_tell_apart_weakly_supervised_video_anomaly_detection_via_disentangle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/learning_to_tell_apart_weakly_supervised_video_anomaly_detection_via_disentangle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Tell Apart: Weakly Supervised Video Anomaly Detection via Disentangled Semantic Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10334](https://arxiv.org/abs/2511.10334)  
 **Code**: [https://github.com/lessiYin/DSANet](https://github.com/lessiYin/DSANet)  
 **Area**: Multimodal VLM
-**Keywords**: Weakly supervised video anomaly detection, semantic disentanglement, normal pattern modeling, contrastive alignment, CLIP
+**Keywords**: Weakly supervised video anomaly detection, semantic disentanglement, normal pattern modeling, contrastive alignment, CLIP  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/learning_to_tell_apart_weakly_supervised_video_anomaly_detection_via_disentangle/](https://en.papernotes.org/AAAI2026/video_understanding/learning_to_tell_apart_weakly_supervised_video_anomaly_detection_via_disentangle/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3719e74680f2a49f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private 2D Human Pose Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sivangi_Differentially_Private_2D_Human_Pose_Estimation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://bhairava2898.github.io/DP2DHPE/)  
 **Area**: Human Understanding  
-**Keywords**: Differential Privacy, 2D Human Pose Estimation, DP-SGD, Subspace Projection, Feature-level Privacy
+**Keywords**: Differential Privacy, 2D Human Pose Estimation, DP-SGD, Subspace Projection, Feature-level Privacy  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/](https://en.papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/)  
 
 ## TL;DR
 The first unified differential privacy framework for 2D human pose estimation: it combines two denoising mechanisms, "Gradient Subspace Projection" and "Feature-level Differential Privacy (adding noise only to private features of the raw image)," into Feature-Projective DP. Under formal privacy guarantees, it significantly narrows the accuracy gap with non-private models (achieving 82.61% PCKh@0.5 on MPII at $\varepsilon=0.8$, recovering 73% of the privacy-induced loss).

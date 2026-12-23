@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2d56e1089789e942
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCTdiff: Intriguing Properties of Image Generative Modeling in the DCT Space
 
 **Conference**: ICML2025  
 **arXiv**: [2412.15032](https://arxiv.org/abs/2412.15032)  
 **Code**: [forever208/DCTdiff](https://github.com/forever208/DCTdiff)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, DCT, Frequency-domain Modeling, Image Generation, Spectral Autoregression
+**Keywords**: Diffusion Models, DCT, Frequency-domain Modeling, Image Generation, Spectral Autoregression  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/](https://en.papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/)  
 
 ## TL;DR
 Proposes DCTdiff, which performs end-to-end diffusion image generation directly in the Discrete Cosine Transform (DCT) frequency domain for the first time, seamlessly scaling to $512 \times 512$ resolution without a VAE and outperforming pixel-space diffusion models in both generation quality and training efficiency.

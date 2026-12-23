@@ -13,13 +13,17 @@ date: 2026-10-31
 content_hash: 260205846optimal
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Scaling Laws in Learning Hierarchical Multi-Index Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.05846](https://arxiv.org/abs/2602.05846)  
 **OpenReview**: [https://openreview.net/forum?id=odXDV3exT8](https://openreview.net/forum?id=odXDV3exT8)  
 **Area**: Pretraining  
-**Keywords**: neural scaling laws, hierarchical multi-index models, representation learning, Bayes-optimal bounds, spectral estimator
+**Keywords**: neural scaling laws, hierarchical multi-index models, representation learning, Bayes-optimal bounds, spectral estimator  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/)  
 
 ## TL;DR
 In a genuinely representation-limited regime for hierarchical multi-index targets, this paper establishes exact Bayes-optimal scaling laws for subspace recovery and prediction error, proving that a target-agnostic spectral estimator and shallow neural networks achieve the information-theoretic optimal rates while explaining sequential concept emergence and error plateaus.

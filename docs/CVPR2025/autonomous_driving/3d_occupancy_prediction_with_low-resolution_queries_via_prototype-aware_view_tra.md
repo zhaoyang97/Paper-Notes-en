@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e4e32464321ad3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProtoOcc: 3D Occupancy Prediction with Low-Resolution Queries via Prototype-aware View Transformation
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 0e4e32464321ad3e
 **Code**: [https://kuai-lab.github.io/cvpr2025protoocc](https://kuai-lab.github.io/cvpr2025protoocc)  
 **Area**: Autonomous Driving / 3D Occupancy Prediction / View Transformation  
 **Keywords**: Occupancy Prediction, Prototype, View Transformation, Low-Resolution, Multi-Perspective Decoding  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/](https://en.papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/)  
 
 ## TL;DR
 This paper proposes ProtoOcc, which enhances the contextual information of low-resolution voxels by mapping 2D image clustering prototypes into the 3D voxel query space via **prototype-aware view transformation**. Together with a **multi-perspective occupancy decoding** strategy, it reconstructs high-resolution 3D occupancy scenes from the enhanced voxels. It achieves competitive performance compared to high-resolution methods (Occ3D mIoU 37.80 vs. PanoOcc 38.11) while using a 75% smaller voxel resolution.

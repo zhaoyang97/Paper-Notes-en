@@ -13,6 +13,9 @@ tags:
   - "predictor-corrector sampling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spherical Flows for Sampling Categorical Data
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.05629](https://arxiv.org/abs/2605.05629) [https://openreview.net/forum?id=uVMZotQcJ7](https://openreview.net/forum?id=uVMZotQcJ7)  
 **Code**: [https://github.com/jannis-chemseddine/spherical-flows](https://github.com/jannis-chemseddine/spherical-flows)  
 **Area**: Image Generation  
-**Keywords**: continuous diffusion models, flow matching, von Mises-Fisher distribution, categorical data generation, predictor-corrector sampling
+**Keywords**: continuous diffusion models, flow matching, von Mises-Fisher distribution, categorical data generation, predictor-corrector sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/](https://en.papernotes.org/NeurIPS2026/image_generation/spherical_flows_for_sampling_categorical_data/)  
 
 ## TL;DR
 To overcome norm drift and dimension scaling issues in Euclidean continuous flows for discrete sequences, this paper formulates continuous flows on the unit sphere $\mathbb{S}^{d-1}$ via von Mises-Fisher (vMF) conditional paths, reducing the continuity equation to a 1D scalar ODE via radial symmetry and enabling unified ODE, SDE, and predictor-corrector sampling with a single posterior model.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 944b830a3864702a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Setting Up for Failure: Automatic Discovery of the Neural Mechanisms of Cognitive Errors
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NGThArVrD3](https://openreview.net/forum?id=NGThArVrD3)  
 **Area**: Computational Neuroscience / Interpretability  
-**Keywords**: Recurrent Neural Networks, Working Memory, Diffusion Models, swap error, neural mechanism discovery
+**Keywords**: Recurrent Neural Networks, Working Memory, Diffusion Models, swap error, neural mechanism discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/](https://en.papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/)  
 
 ## TL;DR
 Instead of training RNNs to perform cognitive tasks "correctly," this paper trains them to "make human-like errors." By using a non-parametric generative model (BNS) to create synthetic behavioral data with swap errors and a diffusion model (DDPM) objective to treat the second delay period as a denoising process, the authors automatically discover neural dynamics underlying visual working memory. The resulting neural geometry aligns highly with recordings from the macaque lateral prefrontal cortex.

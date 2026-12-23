@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a38687c58c34c772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/2ndmatch_finetuning_pruned_diffusion_models_via_second-order_jacobian_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/2ndmatch_finetuning_pruned_diffusion_models_via_second-order_jacobian_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # 2ndMatch: Finetuning Pruned Diffusion Models via Second-Order Jacobian Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.05398](https://arxiv.org/abs/2506.05398)  
 **Code**: None  
 **Area**: Diffusion Models / Model Compression  
-**Keywords**: Diffusion Models, Model Pruning, Jacobian Matching, Finite-Time Lyapunov Exponent, Knowledge Distillation
+**Keywords**: Diffusion Models, Model Pruning, Jacobian Matching, Finite-Time Lyapunov Exponent, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/2ndmatch_finetuning_pruned_diffusion_models_via_second-order_jacobian_matching/](https://en.papernotes.org/CVPR2026/image_generation/2ndmatch_finetuning_pruned_diffusion_models_via_second-order_jacobian_matching/)  
 
 ## TL;DR
 A fine-tuning framework named 2ndMatch is proposed. By aligning the second-order Jacobian matrix $J^\top J$ (inspired by Finite-Time Lyapunov Exponents) of the pruned model with the original model, it matches the temporal sensitivity to input perturbations, significantly narrowing the generation quality gap.

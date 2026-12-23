@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c86f376ddc77b48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refracting Reality: Generating Images with Realistic Transparent Objects
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.17340](https://arxiv.org/abs/2511.17340)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Transparent Object Generation, Refraction, Snell's Law, Cross-view Synchronization, Training-free
+**Keywords**: Transparent Object Generation, Refraction, Snell's Law, Cross-view Synchronization, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/](https://en.papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/)  
 
 ## TL;DR
 Addressing the long-standing failure of text-to-image models in generating realistic refraction for transparent objects, this paper proposes the training-free Snellcaster. It applies Snell's Law to perform "refraction self-warping" at each step of the FLUX generation trajectory. By utilizing an auxiliary panoramic image centered at the transparent object to fill in surfaces not visible to the camera, it strictly constrains refraction and reflection to physical correctness. Masked PSNR is improved from ~12.7 to 16.5, and LPIPS is reduced from 0.47 to 0.24.

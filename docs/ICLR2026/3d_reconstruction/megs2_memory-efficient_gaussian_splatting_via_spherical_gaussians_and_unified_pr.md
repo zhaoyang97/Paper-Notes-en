@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99110fab20e6cef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEGS2: Memory-Efficient Gaussian Splatting via Spherical Gaussians and Unified Pruning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.07021](https://arxiv.org/abs/2509.07021)  
 **Code**: To be released  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Memory Compression, Spherical Harmonics Replacement, Spherical Gaussians, Unified Pruning
+**Keywords**: 3D Gaussian Splatting, Memory Compression, Spherical Harmonics Replacement, Spherical Gaussians, Unified Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/](https://en.papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/)  
 
 ## TL;DR
 MEGS2 is proposed to compress 3DGS from the perspective of rendering VRAM: using prunable arbitrary-direction Spherical Gaussians (SG) to completely replace Spherical Harmonics (SH) to reduce parameters per primitive, and a unified soft-pruning framework to model primitive and lobe count pruning as a single memory-constrained optimization problem. It achieves 8x static VRAM and 6x rendering VRAM compression while maintaining rendering quality, enabling 3DGS to run in real-time on mobile devices for the first time.

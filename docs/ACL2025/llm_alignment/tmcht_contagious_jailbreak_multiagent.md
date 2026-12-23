@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b465db08cf8ba01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Troublemaker with Contagious Jailbreak Makes Chaos in Honest Towns
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.16155](https://arxiv.org/abs/2410.16155)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: Multi-agent attack, contagious jailbreak, memory attack, toxicity dissipation, ARCJ
+**Keywords**: Multi-agent attack, contagious jailbreak, memory attack, toxicity dissipation, ARCJ  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/](https://en.papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/)  
 
 ## TL;DR
 

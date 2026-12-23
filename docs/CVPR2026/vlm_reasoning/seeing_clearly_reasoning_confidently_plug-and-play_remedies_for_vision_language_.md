@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa59656043c58d61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Clearly, Reasoning Confidently: Plug-and-Play Remedies for Vision Language Model Blindness
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19615](https://arxiv.org/abs/2602.19615)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Rare object recognition, visual token enhancement, multi-modal class embedding, plug-and-play, VLM robustness
+**Keywords**: Rare object recognition, visual token enhancement, multi-modal class embedding, plug-and-play, VLM robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/)  
 
 ## TL;DR
 Proposes an efficient plug-and-play module to enhance the recognition and reasoning capabilities of VLMs for rare objects by learning multi-modal class embeddings: a cross-attention adapter refines visual tokens on the vision side, and object detection prompts are injected on the text side, achieving a significant improvement from 72.8 to 75.4 on CODA-LM without fine-tuning the VLM.

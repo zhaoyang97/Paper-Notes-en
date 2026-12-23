@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: c1f690570c37c22e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/) for clean math rendering, diagrams, and cross-venue search.
+
 # MENTOR: Reinforcement Learning via Flexible Teacher-Optimized Rewards for Tool-Use Distillation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1286/)  
 **Code**: [https://github.com/choics2623/MENTOR-RL](https://github.com/choics2623/MENTOR-RL)  
 **Area**: LLM Reasoning  
-**Keywords**: tool-integrated reasoning, knowledge distillation, reinforcement learning, flexible process rewards, policy alignment
+**Keywords**: tool-integrated reasoning, knowledge distillation, reinforcement learning, flexible process rewards, policy alignment  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/](https://en.papernotes.org/EMNLP2026/llm_reasoning/mentor_reinforcement_learning_via_flexible_teacher-optimized_rewards_for_tool-us/)  
 
 ## TL;DR
 MENTOR resolves the exploration dilemma in distilling tool-use capabilities to small language models by replacing rigid trajectory imitation with a flexible process-aware reward (correctness, unordered set-level teacher alignment, and runtime validation) under GRPO, substantially boosting out-of-domain and unseen-tool reasoning performance.

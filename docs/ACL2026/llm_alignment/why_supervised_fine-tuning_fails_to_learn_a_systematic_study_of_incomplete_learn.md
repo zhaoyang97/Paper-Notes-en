@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e28b9a77a8d9220e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/why_supervised_fine-tuning_fails_to_learn_a_systematic_study_of_incomplete_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/why_supervised_fine-tuning_fails_to_learn_a_systematic_study_of_incomplete_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Supervised Fine-Tuning Fails to Learn: A Systematic Study of Incomplete Learning in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10079](https://arxiv.org/abs/2604.10079)  
 **Code**: None  
 **Area**: LLM Safety  
-**Keywords**: Incomplete Learning, SFT Diagnosis, Knowledge Conflict, Forgetting, Fine-tuning failure modes
+**Keywords**: Incomplete Learning, SFT Diagnosis, Knowledge Conflict, Forgetting, Fine-tuning failure modes  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/why_supervised_fine-tuning_fails_to_learn_a_systematic_study_of_incomplete_learn/](https://en.papernotes.org/ACL2026/llm_alignment/why_supervised_fine-tuning_fails_to_learn_a_systematic_study_of_incomplete_learn/)  
 
 ## TL;DR
 

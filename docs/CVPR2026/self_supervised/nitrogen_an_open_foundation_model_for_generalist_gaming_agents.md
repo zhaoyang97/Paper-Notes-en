@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cef992671715abe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # NitroGen: An Open Foundation Model for Generalist Gaming Agents
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Magne_NitroGen_An_Open_Foundation_Model_for_Generalist_Gaming_Agents_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (Project page https://nitrogen.minedojo.org; the paper promises to release the dataset / simulator / weights after acceptance)  
 **Area**: Generalist Gaming Agents / Embodied Foundation Models / Vision-Action Policy  
-**Keywords**: Gaming Agent, Vision-Action Model, Behavior Cloning, flow matching, internet-scale data
+**Keywords**: Gaming Agent, Vision-Action Model, Behavior Cloning, flow matching, internet-scale data  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/](https://en.papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/)  
 
 ## TL;DR
 NitroGen treats "controller input overlays used by players in livestreams" as natural action labels. It automatically extracts (frame, action) pairs from 40,000 hours of public videos covering 1,000+ games. By training a single vision-action Transformer using flow-matching, the model can directly play various 2D/3D games. Pre-trained weights provide a maximum relative success rate improvement of 52% when fine-tuned on unseen games.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c896506d99310594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Know Their Vulnerabilities: Uncover Safety Gaps through Natural Distribution Shifts
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.10700](https://arxiv.org/abs/2410.10700)  
 **Code**: [https://github.com/AI45Lab/ActorAttack](https://github.com/AI45Lab/ActorAttack)  
 **Area**: LLM/NLP  
-**Keywords**: jailbreak, actor-network theory, multi-turn attack, safety alignment, natural distribution shift
+**Keywords**: jailbreak, actor-network theory, multi-turn attack, safety alignment, natural distribution shift  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/](https://en.papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/)  
 
 ## TL;DR
 Proposes ActorBreaker, a multi-turn attack method based on Latour's Actor-Network Theory. By leveraging benign prompts semantically related to harmful content (natural distribution shifts) to bypass safety mechanisms, it achieves state-of-the-art (SOTA) attack success rates on HarmBench, revealing the semantic coverage gap between pre-training and safety training data.

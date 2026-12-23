@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d54fb429f6568d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy-Guided Dynamic Tokens for Graph-LLM Alignment in Molecular Understanding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.02742](https://arxiv.org/abs/2602.02742)  
 **Code**: None  
 **Area**: Graph Learning / Molecular Understanding  
-**Keywords**: Graph-LLM Alignment, Dynamic Tokens, Molecular Graphs, Q-Former, Entropy-guided
+**Keywords**: Graph-LLM Alignment, Dynamic Tokens, Molecular Graphs, Q-Former, Entropy-guided  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/](https://en.papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/)  
 
 ## TL;DR
 The authors propose EDT-Former (Entropy-guided Dynamic Token Transformer), which establishes efficient alignment between a frozen graph encoder and an LLM through an entropy-guided dynamic token generation mechanism. It achieves SOTA performance on benchmarks including molecular QA, molecular instructions, and property prediction without fine-tuning the LLM backbone.

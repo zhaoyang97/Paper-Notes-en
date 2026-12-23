@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff2def6c50e1c499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scientific Logicality Enriched Methodology for LLM Reasoning: A Practice in Physics
 
 **Conference**: ICML2026  
 **arXiv**: [2605.17104](https://arxiv.org/abs/2605.17104)  
 **Code**: https://github.com/ScienceOne-AI/PhysLogic  
 **Area**: LLM Reasoning / Scientific Reasoning / Physics QA  
-**Keywords**: Scientific Logicality, Logicality Evaluation, SFT Data Filtering, Physics Reasoning, PhysLogic
+**Keywords**: Scientific Logicality, Logicality Evaluation, SFT Data Filtering, Physics Reasoning, PhysLogic  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/](https://en.papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/)  
 
 ## TL;DR
 This paper introduces the first systematic study of "logicality" in LLM scientific reasoning. It proposes a three-dimensional evaluation metric—"Logical Fidelity / Causal Connection / Inferential Progress"—and constructs two SFT data sampling methods based on these metrics: Style Transfer (RST) and Logic Distillation (Logic-Distill). These methods significantly improve both logicality and answer accuracy for 7B models on the self-built PhysLogic benchmark and three public physics benchmarks.

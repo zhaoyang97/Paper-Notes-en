@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c46a64409cb2759
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transductive Visual Programming: Evolving Tool Libraries from Experience for Spatial Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XCW1l9qcxy](https://openreview.net/forum?id=XCW1l9qcxy)  
 **Code**: https://transductive-visualprogram.github.io/  
 **Area**: Multimodal VLM / Visual Programming / Spatial Reasoning  
-**Keywords**: Visual Programming, Spatial Reasoning, Tool Abstraction, Self-Evolving Agents, Dual-Library System
+**Keywords**: Visual Programming, Spatial Reasoning, Tool Abstraction, Self-Evolving Agents, Dual-Library System  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/](https://en.papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/)  
 
 ## TL;DR
 TVP enables visual programming agents to solve problems using basic tools and store high-quality programs in an "Experience Library." It then clusters and abstracts reusable high-level tools from these **successfully executed** programs into a "Tool Library," forming a "Program → Tool → Better Program" closed loop. It outperforms GPT-4o by 22% and previous visual programming systems by 11% on Omni3D-Bench, with the abstracted tools demonstrating zero-shot transferability to unseen spatial reasoning benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ea79616b80eea6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seq vs Seq: An Open Suite of Paired Encoders and Decoders
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z5Mn8Rxi3l](https://openreview.net/forum?id=z5Mn8Rxi3l)  
 **Code**: https://github.com/JHU-CLSP/ettin-encoder-vs-decoder (Available)  
 **Area**: LLM Pre-training / Representation Learning  
-**Keywords**: encoder-only, decoder-only, paired models, MLM vs CLM, cross-objective training
+**Keywords**: encoder-only, decoder-only, paired models, MLM vs CLM, cross-objective training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/](https://en.papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/)  
 
 ## TL;DR
 The authors develop a suite of paired encoder-only and decoder-only models (the ETTIN suite) ranging from 17M to 1B parameters. Using **identical** data, architectures, and training recipes—varying only in the objective function and attention direction—they achieve SOTA performance on open-data benchmarks for both types. They demonstrate that encoders significantly outperform decoders in classification and retrieval tasks, while the reverse is true for generation, and **converting one model type to another via continued training (cross-objective) cannot bridge this performance gap**.

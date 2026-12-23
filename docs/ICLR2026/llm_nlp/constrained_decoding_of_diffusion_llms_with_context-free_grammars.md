@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90b5fee958e9c91b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Decoding of Diffusion LLMs with Context-Free Grammars
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7Sph4KyeYO](https://openreview.net/forum?id=7Sph4KyeYO)  
 **Code**: https://github.com/eth-sri/constrained-diffusion  
 **Area**: LLM / NLP (Constrained Decoding, Formal Languages)  
-**Keywords**: Constrained Decoding, Diffusion Language Models, Context-Free Grammars, Multi-Region Infilling, Formal Languages
+**Keywords**: Constrained Decoding, Diffusion Language Models, Context-Free Grammars, Multi-Region Infilling, Formal Languages  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/](https://en.papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/)  
 
 ## TL;DR
 This paper proposes the first constrained decoding method to enforce **Context-Free Grammar (CFG)** constraints on **Diffusion Language Models (DLMs)**. It abstracts the question of "whether a partial text with holes in any order can be completed into a legal string" as an **additive infilling decision problem**, reduces it to checking whether the intersection of the target CFG and the regular language of all possible completions is empty, and utilizes highly optimized emptiness checking algorithms to bring the theoretical cubic complexity into a practical range. It increases syntactic correctness to nearly 100% on C++, JSON, and SMILES while slightly improving functional correctness.

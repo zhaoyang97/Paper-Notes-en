@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a919b3c8ec8cf00f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/clustered_self-assessment_a_simple_yet_effective_method_for_uncertainty_quantifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/clustered_self-assessment_a_simple_yet_effective_method_for_uncertainty_quantifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clustered Self-Assessment: A Simple yet Effective Method for Uncertainty Quantification in Large Language Models
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2606.03846](https://arxiv.org/abs/2606.03846)  
 **Code**: https://github.com/ccqq77/clustered_self_assessment  
 **Area**: LLM Uncertainty Estimation / NLP Understanding  
-**Keywords**: LLM Calibration, Uncertainty Quantification, Semantic Clustering, Self-Assessment, MCQ Reformulation
+**Keywords**: LLM Calibration, Uncertainty Quantification, Semantic Clustering, Self-Assessment, MCQ Reformulation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/clustered_self-assessment_a_simple_yet_effective_method_for_uncertainty_quantifi/](https://en.papernotes.org/ACL2026/llm_nlp/clustered_self-assessment_a_simple_yet_effective_method_for_uncertainty_quantifi/)  
 
 ## TL;DR
 This paper proposes Clustered Self-Assessment: a method that first clusters multiple sampled LLM responses into mutually exclusive semantic options, and then prompts the same LLM to assign confidence scores to original answers via multiple-choice question (MCQ) probabilities. This approach yields superior AUROC and Brier calibration performance over baselines like semantic entropy and $P(\text{True})$ on TQA, NQ, and XSum.

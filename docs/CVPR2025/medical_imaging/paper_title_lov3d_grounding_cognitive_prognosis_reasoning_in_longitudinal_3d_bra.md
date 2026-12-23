@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f6715f66119b59d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/paper_title_lov3d_grounding_cognitive_prognosis_reasoning_in_longitudinal_3d_bra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/paper_title_lov3d_grounding_cognitive_prognosis_reasoning_in_longitudinal_3d_bra/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoV3D: Grounding Cognitive Prognosis Reasoning in Longitudinal 3D Brain MRI via Regional Volume Assessments
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12071](https://arxiv.org/abs/2603.12071)  
 **Code**: [GitHub](https://github.com/Anonymous-TEVC/LoV-3D)  
 **Area**: Medical Imaging  
-**Keywords**: Alzheimer's disease, 3D VLM, longitudinal MRI, structured reasoning, DPO, normative Z-score
+**Keywords**: Alzheimer's disease, 3D VLM, longitudinal MRI, structured reasoning, DPO, normative Z-score  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/paper_title_lov3d_grounding_cognitive_prognosis_reasoning_in_longitudinal_3d_bra/](https://en.papernotes.org/CVPR2025/medical_imaging/paper_title_lov3d_grounding_cognitive_prognosis_reasoning_in_longitudinal_3d_bra/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 7d6c5e8f1b2a4c90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOLARIS: Building a Multiplayer Video World Model in Minecraft
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.22208](https://arxiv.org/abs/2602.22208)  
 **Code**: [https://github.com/solaris-wm/solaris](https://github.com/solaris-wm/solaris)  
 **Area**: Video Generation  
-**Keywords**: video world model, multi-agent simulation, video diffusion transformer, self-forcing, Minecraft
+**Keywords**: video world model, multi-agent simulation, video diffusion transformer, self-forcing, Minecraft  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/](https://en.papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/)  
 
 ## TL;DR
 Solaris uses synchronized two-player data, interleaved self-attention, and Checkpointed Self Forcing to generate action-conditioned Minecraft video for two players, attaining lower FID than the tested baselines on all five tasks without leading on every semantic accuracy measure.

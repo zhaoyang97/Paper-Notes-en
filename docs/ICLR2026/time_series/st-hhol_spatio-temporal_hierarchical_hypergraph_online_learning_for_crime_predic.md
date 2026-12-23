@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e57a00f2951aa833
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/) for clean math rendering, diagrams, and cross-venue search.
+
 # ST-HHOL: Spatio-Temporal Hierarchical Hypergraph Online Learning for Crime Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e57a00f2951aa833
 **Code**: https://github.com/777Rebecca/ST-HHOL  
 **Area**: Spatio-Temporal Prediction / Time Series / Hypergraph Neural Networks  
 **Keywords**: Crime Prediction, Hierarchical Hypergraph, Concept Drift, Online Learning, Partially Frozen LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/](https://en.papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/)  
 
 ## TL;DR
 ST-HHOL utilizes "Heterogeneous Hypergraph Modeling for Crime Patterns + Homogeneous Hypergraph Modeling for Co-occurrence Relations" to characterize high-order contextual factors behind sparse crime data. Combined with an online learning strategy featuring "frequent fine-tuning for short-term fluctuations + periodic retraining for long-term drift" and a partially frozen GPT-2, it consistently outperforms all offline and online baselines in MAE/MAPE across four real-world city crime datasets.

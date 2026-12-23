@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bec77f67ec1b8bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanNOVA: Photorealistic, Universal and Rapid 3D Human Avatar Modeling from a Single Image
 
 **Conference**: CVPR2026  
 **arXiv**: [2606.02573](https://arxiv.org/abs/2606.02573)  
 **Code**: Project Page https://HumanNOVA.github.io (Open source not confirmed)  
 **Area**: Human Understanding  
-**Keywords**: Single-image human reconstruction, feed-forward LRM, tri-plane representation, SMPL prior, large-scale data generation
+**Keywords**: Single-image human reconstruction, feed-forward LRM, tri-plane representation, SMPL prior, large-scale data generation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/](https://en.papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/)  
 
 ## TL;DR
 HumanNOVA transfers the Large Reconstruction Model (LRM) paradigm for general objects to the human domain. Utilizing a "dual-modal token conditioning + tri-plane" feed-forward architecture, it reconstructs photorealistic 3D humans from a single image in under 1 second. The study also introduces a scalable data generation pipeline that expands training assets to 100,000 (roughly a 20x increase), achieving a 40%+ relative improvement in LPIPS across three benchmarks.

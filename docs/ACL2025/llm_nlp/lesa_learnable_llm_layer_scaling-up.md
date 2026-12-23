@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2a88b5d41c82e0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/lesa_learnable_llm_layer_scaling-up/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/lesa_learnable_llm_layer_scaling-up/) for clean math rendering, diagrams, and cross-venue search.
+
 # LESA: Learnable LLM Layer Scaling-Up
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13794](https://arxiv.org/abs/2502.13794)  
 **Code**: [github.com/yangyifei729/LESA](https://github.com/yangyifei729/LESA)  
 **Area**: LLM/NLP  
-**Keywords**: Model Scaling-Up, Depth Scaling-Up, SVD, Inter-layer Patterns, Continual Pre-training
+**Keywords**: Model Scaling-Up, Depth Scaling-Up, SVD, Inter-layer Patterns, Continual Pre-training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/lesa_learnable_llm_layer_scaling-up/](https://en.papernotes.org/ACL2025/llm_nlp/lesa_learnable_llm_layer_scaling-up/)  
 
 ## TL;DR
 

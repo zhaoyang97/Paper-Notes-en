@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5994590097391d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/zoomldm_latent_diffusion_model_for_multi-scale_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/zoomldm_latent_diffusion_model_for_multi-scale_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZoomLDM: Latent Diffusion Model for Multi-Scale Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16969](https://arxiv.org/abs/2411.16969)  
 **Code**: [https://github.com/cvlab-stonybrook/ZoomLDM](https://github.com/cvlab-stonybrook/ZoomLDM)  
 **Area**: Medical Images/Diffusion Models  
-**Keywords**: Multi-scale generation, Latent Diffusion Models, Pathology images, Self-supervised learning, Large image synthesis
+**Keywords**: Multi-scale generation, Latent Diffusion Models, Pathology images, Self-supervised learning, Large image synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/zoomldm_latent_diffusion_model_for_multi-scale_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/zoomldm_latent_diffusion_model_for_multi-scale_image_generation/)  
 
 ## TL;DR
 

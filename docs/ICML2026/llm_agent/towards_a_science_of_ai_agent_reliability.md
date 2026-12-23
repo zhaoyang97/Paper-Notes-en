@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e3279a684fc139d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Science of AI Agent Reliability
 
 **Conference**: ICML2026  
@@ -23,6 +26,7 @@ content_hash: e3279a684fc139d7
 **Code**: https://hal.cs.princeton.edu/reliability/ (interactive dashboard)  
 **Area**: LLM Agent / Evaluation  
 **Keywords**: AI agent, reliability evaluation, consistency, robustness, calibration, safety-critical engineering  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/](https://en.papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/)  
 
 ## TL;DR
 Drawing on established practices from safety-critical engineering (aviation, nuclear power, and automotive), this paper decomposes AI agent "reliability" into 12 accuracy-independent metrics across four dimensions: consistency, robustness, predictability, and safety. Systematic evaluation of 15 frontier models on GAIA and $\tau$-bench reveals an industry-wide trend: while accuracy has skyrocketed over the past 24 months, reliability remains largely stagnant.

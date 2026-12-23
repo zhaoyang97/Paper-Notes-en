@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60438db180809bbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/the_acute_protocol_operationalizing_language_model_activations_for_better_calibr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/the_acute_protocol_operationalizing_language_model_activations_for_better_calibr/) for clean math rendering, diagrams, and cross-venue search.
+
 # The ACUTE Protocol: Operationalizing Language Model Activations for Better Calibration, Utility, and Trust
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07822](https://arxiv.org/abs/2606.07822)  
 **Code**: TBD  
 **Area**: LLM Evaluation / Confidence Calibration  
-**Keywords**: Confidence estimation, Calibration, Decision utility, Activation probing, Trustworthiness
+**Keywords**: Confidence estimation, Calibration, Decision utility, Activation probing, Trustworthiness  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/the_acute_protocol_operationalizing_language_model_activations_for_better_calibr/](https://en.papernotes.org/ICML2026/llm_evaluation/the_acute_protocol_operationalizing_language_model_activations_for_better_calibr/)  
 
 ## TL;DR
 This paper identifies two critical flaws in "Expected Calibration Error (ECE)" as a trust metric: its inability to distinguish between an oracle and an uninformative "base-rate" estimator, and its insensitivity to task risk. To address this, the authors propose a new metric, `euro` (Oracle-normalized Expected Utility), which links calibration with decision utility. They further introduce the `acute` protocol, which uses layer-wise activations during generation as features for a Random Forest classifier to estimate confidence. Across 6 models and 3 task types, `acute` maintains low calibration error while significantly outperforming strong baselines on `euro`.

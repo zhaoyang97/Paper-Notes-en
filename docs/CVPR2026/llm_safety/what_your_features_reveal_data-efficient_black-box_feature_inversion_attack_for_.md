@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d3c9a56d8c596e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_What_Your_Features_Reveal_Data-Efficient_Black-Box_Feature_Inversion_Attack_for_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Feature Inversion Attack, Split DNN, Black-box Attack, Flow Matching, Privacy Leakage
+**Keywords**: Feature Inversion Attack, Split DNN, Black-box Attack, Flow Matching, Privacy Leakage  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/](https://en.papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/)  
 
 ## TL;DR
 Addressing the intermediate features transmitted in Split DNNs (edge-side head, cloud-side tail), a black-box, data-efficient feature inversion framework called FIA-Flow is proposed. It first uses LFSAM to align task features with the VAE latent space, then utilizes Deterministic Flow Matching (DIFM) to pull "off-manifold" latent codes back to the natural image manifold in a single step. High-fidelity original private images are reconstructed from intermediate features using fewer than 4096 training samples.

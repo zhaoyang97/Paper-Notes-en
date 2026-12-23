@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc7d595942cba30a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/agint_agentic_graph_compilation_for_software_engineering_age/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/agint_agentic_graph_compilation_for_software_engineering_age/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agint: Agentic Graph Compilation for Software Engineering Agents
 
 **Conference**: NeurIPS 2025 (DL4C Workshop)  
 **arXiv**: [2511.19635](https://arxiv.org/abs/2511.19635)  
 **Code**: None (commercial system, online Demo: [https://flow.AgintAI.com](https://flow.AgintAI.com))  
 **Area**: LLM Agent / Software Engineering / Programming Languages  
-**Keywords**: agentic graph compiler, DAG compilation, type system, code generation, workflow orchestration
+**Keywords**: agentic graph compiler, DAG compilation, type system, code generation, workflow orchestration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/agint_agentic_graph_compilation_for_software_engineering_age/](https://en.papernotes.org/NeurIPS2025/graph_learning/agint_agentic_graph_compilation_for_software_engineering_age/)  
 
 ## TL;DR
 This paper proposes Agint, an agentic graph compiler that compiles natural language intent into typed, effect-aware DAGs (directed acyclic graphs) through a six-level type floor (TEXT→TYPED→SPEC→STUB→SHIM→PURE), progressively refining natural language into executable code while supporting executable intermediate representations, a hybrid JIT runtime, and a Unix-style composable toolchain.

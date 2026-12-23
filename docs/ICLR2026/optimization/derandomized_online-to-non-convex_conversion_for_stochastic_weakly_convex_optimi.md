@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 09125aa0591d5816
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Derandomized Online-to-Non-convex Conversion for Stochastic Weakly Convex Optimization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 09125aa0591d5816
 **Code**: None  
 **Area**: Stochastic Weakly Convex Optimization / Non-smooth Non-convex Optimization  
 **Keywords**: Weakly convex optimization, Goldstein stationarity, O2NC, SGDM, Momentum restart  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/](https://en.papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/)  
 
 ## TL;DR
 This paper demonstrates that in stochastic weakly convex optimization, the randomized interpolation or scaling required by O2NC can be removed. By taking stochastic subgradients directly at the current iterate and using online incremental learning with quadratic regularization, the optimal Goldstein stationarity complexity is achieved. This further derives an SGDM variant that is nearly equivalent to periodic momentum restart.

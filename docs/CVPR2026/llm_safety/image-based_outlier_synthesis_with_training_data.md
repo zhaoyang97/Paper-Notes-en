@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65f0fca38fda3a0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/image-based_outlier_synthesis_with_training_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/image-based_outlier_synthesis_with_training_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image-based Outlier Synthesis With Training Data
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Regmi_Image-based_Outlier_Synthesis_With_Training_Data_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Out-of-Distribution Detection, Virtual Outlier Synthesis, Gradient Attribution, Outlier Exposure, z-score Normalization
+**Keywords**: Out-of-Distribution Detection, Virtual Outlier Synthesis, Gradient Attribution, Outlier Exposure, z-score Normalization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/image-based_outlier_synthesis_with_training_data/](https://en.papernotes.org/CVPR2026/llm_safety/image-based_outlier_synthesis_with_training_data/)  
 
 ## TL;DR
 Without relying on external data, near-manifold virtual outliers are synthesized from training images by using "gradient attribution perturbation" to destroy invariant features while preserving environmental features. Through joint training with outlier exposure and z-score normalized features, the method provides a unified solution for spurious, fine-grained, and conventional OOD detection.

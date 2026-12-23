@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1fd9041ef4009c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.04541](https://arxiv.org/abs/2602.04541)  
 **Code**: [https://github.com/(code repository mentioned in paper)](https://github.com/(code repository mentioned in paper))  
 **Area**: LLM Efficiency  
-**Keywords**: Long-Context Inference, Sparse Attention, Attention Head Specialization, KV Cache Optimization, HardKuma Distribution
+**Keywords**: Long-Context Inference, Sparse Attention, Attention Head Specialization, KV Cache Optimization, HardKuma Distribution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/](https://en.papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/)  
 
 ## TL;DR
 Ours proposes LycheeDecode, which fine-grains attention heads into a few retrieval heads (responsible for full attention to select key tokens) and numerous sparse heads (reusing selected tokens for sparse computation). Using the HardKuma distribution for end-to-end head type learning, it achieves a 2.7× speedup on 128K contexts without performance degradation.

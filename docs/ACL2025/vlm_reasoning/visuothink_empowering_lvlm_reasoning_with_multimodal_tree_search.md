@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7276246a0fd0a164
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisuoThink: Empowering LVLM Reasoning with Multimodal Tree Search
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.09130](https://arxiv.org/abs/2504.09130)  
 **Code**: [GitHub](https://github.com/ekonwang/VisuoThink)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Reasoning, Tree Search, Vision-Language Interleaved Thinking, Test-Time Scaling, Geometric Reasoning
+**Keywords**: Multimodal Reasoning, Tree Search, Vision-Language Interleaved Thinking, Test-Time Scaling, Geometric Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search/](https://en.papernotes.org/ACL2025/vlm_reasoning/visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search/)  
 
 ## TL;DR
 

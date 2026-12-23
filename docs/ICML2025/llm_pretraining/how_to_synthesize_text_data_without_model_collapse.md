@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8aadca0d14d516a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/how_to_synthesize_text_data_without_model_collapse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/how_to_synthesize_text_data_without_model_collapse/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Synthesize Text Data without Model Collapse?
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.14689](https://arxiv.org/abs/2412.14689)  
 **Code**: [GitHub](https://github.com/Xuekai-Zhu/toedit)  
 **Area**: LLM Pre-training  
-**Keywords**: Model Collapse, Synthetic Data, Token Editing, Data Distribution, Semi-synthetic Data
+**Keywords**: Model Collapse, Synthetic Data, Token Editing, Data Distribution, Semi-synthetic Data  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/how_to_synthesize_text_data_without_model_collapse/](https://en.papernotes.org/ICML2025/llm_pretraining/how_to_synthesize_text_data_without_model_collapse/)  
 
 ## TL;DR
 

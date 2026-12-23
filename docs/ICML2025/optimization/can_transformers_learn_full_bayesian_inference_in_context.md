@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 088ae4216f01bb5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Transformers Learn Full Bayesian Inference In Context?
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.16825](https://arxiv.org/abs/2501.16825)  
 **Code**: [https://github.com/ArikReuter/ICL_for_Full_Bayesian_Inference](https://github.com/ArikReuter/ICL_for_Full_Bayesian_Inference)  
 **Area**: Optimization/Bayesian Inference  
-**Keywords**: In-Context Learning, Bayesian Inference, Posterior Sampling, Diffusion Transformer, Normalizing Flows
+**Keywords**: In-Context Learning, Bayesian Inference, Posterior Sampling, Diffusion Transformer, Normalizing Flows  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/](https://en.papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/)  
 
 ## TL;DR
 This paper demonstrates that Transformers can perform full Bayesian inference in context. By pre-training an encoder-decoder architecture (TabPFN encoder + diffusion Transformer decoder) on synthetic data, the model can generate posterior samples of comparable quality to HMC for statistical models like GLMs and Gaussian mixture models during deployment, without requiring any parameter updates.

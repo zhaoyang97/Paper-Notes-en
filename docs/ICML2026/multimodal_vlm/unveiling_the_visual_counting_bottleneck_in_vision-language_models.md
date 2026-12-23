@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61a6fa133d204fcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Visual Counting Bottlenecks in Vision-Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30170](https://arxiv.org/abs/2605.30170)  
 **Code**: https://github.com/Russellpang/semproj  
 **Area**: Multimodal VLM  
-**Keywords**: Visual counting, systematic generalization, symbolic mapping, VLM, out-of-distribution generalization
+**Keywords**: Visual counting, systematic generalization, symbolic mapping, VLM, out-of-distribution generalization  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/](https://en.papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/)  
 
 ## TL;DR
 By decomposing visual counting into three cognitive stages, this study discovers that the root cause of VLM counting failure lies not in visual perception or numerical understanding, but in the symbolic mapping stage where visual representations fail to project to the correct text tokens, reflecting the lack of a unified cross-modal numerical representation space.

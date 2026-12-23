@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b3110cfac43f3846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # MangoBench: A Benchmark for Multi-Agent Goal-Conditioned Offline Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MangoBench_A_Benchmark_for_Multi-Agent_Goal-Conditioned_Offline_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Area**: Reinforcement Learning / Multi-Agent / Offline RL  
-**Keywords**: Offline Multi-Agent RL, Goal-Conditioned RL, Sparse Rewards, Benchmarking, CTDE
+**Keywords**: Offline Multi-Agent RL, Goal-Conditioned RL, Sparse Rewards, Benchmarking, CTDE  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/](https://en.papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/)  
 
 ## TL;DR
 This paper extends single-agent "Offline Goal-Conditioned RL (OGCRL)" to multi-agent collaborative scenarios for the first time. It proposes a goal-conditioned offline MARL framework based on goal relabeling and robot structural decomposition, alongside MangoBench—the first fully collaborative multi-goal benchmark for this setting (3 environments, 4 agent types, 47 tasks, 6 baselines). Experiments demonstrate that hierarchical IHIQL generalizes best under sparse rewards, though no single method dominates all tasks.

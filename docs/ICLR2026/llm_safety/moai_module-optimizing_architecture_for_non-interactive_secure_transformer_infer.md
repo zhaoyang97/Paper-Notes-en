@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6a4682ea1a9b9879
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOAI: Module-Optimizing Architecture for Non-Interactive Secure Transformer Inference
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6a4682ea1a9b9879
 **Code**: [https://github.com/dtc2025ag/MOAI](https://github.com/dtc2025ag/MOAI) (CPU) / [https://github.com/dtc2025ag/MOAI_GPU](https://github.com/dtc2025ag/MOAI_GPU) (GPU)  
 **Area**: Privacy Computing / HE Inference / Secure Transformer Inference  
 **Keywords**: Fully Homomorphic Encryption (FHE), CKKS, Non-interactive Secure Inference, Matrix Packing, rotation-free, BERT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/](https://en.papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/)  
 
 ## TL;DR
 MOAI utilizes a "column packing + diagonal packing inter-layer consistency" evaluation flow and rotation-free Softmax/LayerNorm algorithms to minimize expensive HE rotation operations in pure FHE non-interactive Transformer inference. In a BERT-base model, MOAI reduces the total matrix multiplication rotations to 9648 and eliminates Softmax/LayerNorm rotations entirely, achieving a 52.8% end-to-end speedup over the state-of-the-art THOR and an amortized 2.36 minutes per input on a single GPU.

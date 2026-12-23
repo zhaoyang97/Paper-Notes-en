@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df4ae5e6b4b8d8ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/) for clean math rendering, diagrams, and cross-venue search.
+
 # Echoes of Humanity: Exploring the Perceived Humanness of AI Music
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25601](https://arxiv.org/abs/2509.25601)  
 **Code**: [GitHub](https://github.com/uai-ufmg/hp-study)  
 **Area**: Audio & Speech
-**Keywords**: AI music perception, Turing test, randomized controlled crossover trial, mixed-methods content analysis, human perception
+**Keywords**: AI music perception, Turing test, randomized controlled crossover trial, mixed-methods content analysis, human perception  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/](https://en.papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/)  
 
 ## TL;DR
 Through a randomized controlled crossover trial (RCCT) and mixed-methods content analysis, this paper systematically investigates listeners' ability to distinguish AI-generated music (AIM) from human-created music. Results show that listeners perform at chance level under random pairing (accuracy ≈ random guessing), but accuracy rises significantly to 66% under similar pairing. Vocal, sound, and technical cues are identified as the key factors enabling successful discrimination.

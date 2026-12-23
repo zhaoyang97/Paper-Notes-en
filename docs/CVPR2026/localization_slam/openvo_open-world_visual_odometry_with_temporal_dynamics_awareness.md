@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b41c610040662aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.19035](https://arxiv.org/abs/2602.19035)  
 **Code**: [openvo.github.io](https://openvo.github.io/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual Odometry, Temporal Dynamics Awareness, Uncalibrated Camera, 3D Flow Field, Autonomous Driving
+**Keywords**: Visual Odometry, Temporal Dynamics Awareness, Uncalibrated Camera, 3D Flow Field, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/](https://en.papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/)  
 
 ## TL;DR
 

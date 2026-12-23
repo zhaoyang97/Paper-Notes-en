@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6c4d5b8083c147ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdvMark: Decoupling Defense Strategies for Robust Image Watermarking
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.20053](https://arxiv.org/abs/2602.20053)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Image watermarking, Adversarial robustness, Diffusion regeneration attack, Decoupled training, Adversarial training, Image quality
+**Keywords**: Image watermarking, Adversarial robustness, Diffusion regeneration attack, Decoupled training, Adversarial training, Image quality  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/](https://en.papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/)  
 
 ## TL;DR
 AdvMark is proposed as a two-stage decoupled defense framework: Stage 1 Encoder Adversarial Training (EAT) shifts watermarked images into non-attackable regions to resist adversarial attacks; Stage 2 utilizes direct image optimization to counter distortion and regeneration attacks while preserving adversarial robustness. Across 9 watermarking methods and 10 attack types, AdvMark improves distortion/regeneration/adversarial accuracy by 29%/33%/46% respectively, achieving optimal image quality.

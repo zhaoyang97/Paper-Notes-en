@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4f0d7f9cf4ea747
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/a_multitask_benchmark_for_abusive_language_detection_in_lowr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/a_multitask_benchmark_for_abusive_language_detection_in_lowr/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multi-Task Benchmark for Abusive Language Detection in Low-Resource Settings
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12116](https://arxiv.org/abs/2505.12116)  
 **Code**: [https://github.com/fgaim/TiALD](https://github.com/fgaim/TiALD)  
 **Area**: Audio & Speech
-**Keywords**: abusive language detection, low-resource languages, multi-task learning, Tigrinya, benchmark dataset
+**Keywords**: abusive language detection, low-resource languages, multi-task learning, Tigrinya, benchmark dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/a_multitask_benchmark_for_abusive_language_detection_in_lowr/](https://en.papernotes.org/NeurIPS2025/audio_speech/a_multitask_benchmark_for_abusive_language_detection_in_lowr/)  
 
 ## TL;DR
 

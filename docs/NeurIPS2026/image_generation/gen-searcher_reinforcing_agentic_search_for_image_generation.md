@@ -15,6 +15,9 @@ date: 2026-10-28
 content_hash: 9bd1372c24b06a3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gen-Searcher: Reinforcing Agentic Search for Image Generation
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 9bd1372c24b06a3d
 **Paper**: [https://arxiv.org/abs/2603.28767](https://arxiv.org/abs/2603.28767) [https://openreview.net/forum?id=M0ZcmOLHIp](https://openreview.net/forum?id=M0ZcmOLHIp)  
 **Code**: [https://gen-searcher.vercel.app/](https://gen-searcher.vercel.app/)  
 **Area**: Image Generation  
-**Keywords**: Image Generation, Multimodal Agent, Agentic Reinforcement Learning, GRPO, Knowledge Retrieval Augmentation
+**Keywords**: Image Generation, Multimodal Agent, Agentic Reinforcement Learning, GRPO, Knowledge Retrieval Augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/](https://en.papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/)  
 
 ## TL;DR
 Presents Gen-Searcher as the first multimodal deep search agent trained via agentic reinforcement learning for knowledge-intensive image generation, introducing a dedicated data curation pipeline, the KnowGen benchmark, and a dual-reward GRPO objective combining text and image feedback to improve Qwen-Image by 16.54 points on KnowGen.

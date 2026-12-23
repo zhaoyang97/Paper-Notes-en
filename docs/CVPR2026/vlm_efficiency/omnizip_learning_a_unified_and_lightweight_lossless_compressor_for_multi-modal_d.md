@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d35131440a0d9691
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniZip: Learning a Unified and Lightweight Lossless Compressor for Multi-Modal Data
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_OmniZip_Learning_a_Unified_and_Lightweight_Lossless_Compressor_for_Multi-Modal_CVPR_2026_paper.html)  
 **Code**: https://github.com/adminasmi/OmniZip-CVPR2026  
 **Area**: Multimodal VLM / Lossless Compression  
-**Keywords**: Lossless compression, Multimodal, RWKV, Mixture of Experts (MoE), Lightweight
+**Keywords**: Lossless compression, Multimodal, RWKV, Mixture of Experts (MoE), Lightweight  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/](https://en.papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/)  
 
 ## TL;DR
 OmniZip utilizes a lightweight RWKV backbone (ranging from several MB to 152M parameters) combined with "unified modality tokenization + modality-routed MoE." It achieves lossless compression for seven modalities (image, text, speech, tactile, gene, and database) within a single model. It improves compression rates by 42%–62% over gzip and achieves near real-time speeds of approximately 1MB/s on MacBook CPUs and iPhone NPUs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6522f1231cf92974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_conversational_agents_with_theory_of_mind_aligning_beliefs_desires_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_conversational_agents_with_theory_of_mind_aligning_beliefs_desires_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Conversational Agents with Theory of Mind: Aligning Beliefs, Desires, and Intentions for Human-Like Interaction
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2502.14171](https://arxiv.org/abs/2502.14171)  
 **Code**: Yes (code repository mentioned in the paper)  
 **Area**: Other  
-**Keywords**: Theory of Mind, BDI framework, dialogue alignment, LLM interpretability, LatentQA
+**Keywords**: Theory of Mind, BDI framework, dialogue alignment, LLM interpretability, LatentQA  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enhancing_conversational_agents_with_theory_of_mind_aligning_beliefs_desires_and/](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_conversational_agents_with_theory_of_mind_aligning_beliefs_desires_and/)  
 
 ## TL;DR
 

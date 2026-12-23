@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: f9b3e62e41bc44c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Path Samplers via Sequential Monte Carlo
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.21951](https://arxiv.org/abs/2601.21951)  
 **Paper**: [https://arxiv.org/abs/2601.21951](https://arxiv.org/abs/2601.21951)  
 **Area**: Optimization  
-**Keywords**: Diffusion path samplers, Sequential Monte Carlo, Score matching, Control variates, Stochastic interpolants
+**Keywords**: Diffusion path samplers, Sequential Monte Carlo, Score matching, Control variates, Stochastic interpolants  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/](https://en.papernotes.org/NeurIPS2026/optimization/diffusion_path_samplers_via_sequential_monte_carlo/)  
 
 ## TL;DR
 Addressing the challenge of sampling from unnormalized target densities, this paper introduces Diffusion Path Sequential Monte Carlo (DPSMC), which leverages SMC to track auxiliary conditional posteriors along diffusion paths, producing unbiased marginal density and variance-reduced score estimates.

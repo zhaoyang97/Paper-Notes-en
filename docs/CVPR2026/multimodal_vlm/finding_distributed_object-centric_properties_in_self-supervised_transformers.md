@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 912c47576206b5af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/finding_distributed_object-centric_properties_in_self-supervised_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/finding_distributed_object-centric_properties_in_self-supervised_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding Distributed Object-Centric Properties in Self-Supervised Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 912c47576206b5af
 **Code**: Not provided (No code link in the paper)  
 **Area**: Self-Supervised Representation Analysis / Unsupervised Object Discovery  
 **Keywords**: Self-Supervised ViT, DINO, Attention Head Analysis, Unsupervised Object Discovery, MLLM Hallucination Mitigation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/finding_distributed_object-centric_properties_in_self-supervised_transformers/](https://en.papernotes.org/CVPR2026/multimodal_vlm/finding_distributed_object-centric_properties_in_self-supervised_transformers/)  
 
 ## TL;DR
 The paper provides a systematic analysis of "where object information is hidden" within self-supervised ViTs like DINO. It finds that such information is distributed across all layers and encoded simultaneously in Query, Key, and Value patch similarities (rather than only in the last layer's [CLS] or key features). Based on this, the authors propose a training-free method, **Object-DINO**, which identifies "object heads" via cross-layer clustering. This method improves unsupervised object discovery (CorLoc) by +3.6 to +12.4 and provides visual evidence to mitigate object hallucinations in MLLMs.

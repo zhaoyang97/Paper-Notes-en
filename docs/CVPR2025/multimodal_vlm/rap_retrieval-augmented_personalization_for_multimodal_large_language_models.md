@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afd70d2dcf338072
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/rap_retrieval-augmented_personalization_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/rap_retrieval-augmented_personalization_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAP: Retrieval-Augmented Personalization for Multimodal Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.13360](https://arxiv.org/abs/2410.13360)  
 **Code**: [https://hoar012.github.io/RAP-Project/](https://hoar012.github.io/RAP-Project/)  
 **Area**: Multimodal VLM  
-**Keywords**: Personalized Multimodal Large Language Models, Retrieval-Augmented Generation, User Concept Memory, Personalized Dialogue, Data Construction
+**Keywords**: Personalized Multimodal Large Language Models, Retrieval-Augmented Generation, User Concept Memory, Personalized Dialogue, Data Construction  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/rap_retrieval-augmented_personalization_for_multimodal_large_language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/rap_retrieval-augmented_personalization_for_multimodal_large_language_models/)  
 
 ## TL;DR
 

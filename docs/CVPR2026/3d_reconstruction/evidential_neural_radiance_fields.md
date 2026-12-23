@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c5ea5e61c60b55f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/evidential_neural_radiance_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/evidential_neural_radiance_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evidential Neural Radiance Fields
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c5ea5e61c60b55f4
 **Code**: https://github.com/KerryDRX/EvidentialNeRF  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: NeRF, Uncertainty Quantification, Evidential Deep Learning, Aleatoric Uncertainty, Epistemic Uncertainty  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/evidential_neural_radiance_fields/](https://en.papernotes.org/CVPR2026/3d_reconstruction/evidential_neural_radiance_fields/)  
 
 ## TL;DR
 This paper adapts Evidential Deep Learning (EDL) to the NeRF volume rendering pipeline, allowing the model to directly predict and disentangle aleatoric uncertainty (data noise) and epistemic uncertainty (model ignorance) in a single forward pass. Without sacrificing rendering quality or increasing inference cost, it achieves both leading reconstruction fidelity and competitive uncertainty quality across three standardized benchmarks.

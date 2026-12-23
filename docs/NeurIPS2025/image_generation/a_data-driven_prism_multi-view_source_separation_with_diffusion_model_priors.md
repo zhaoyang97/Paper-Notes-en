@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b0a8ecf18666ee7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Data-Driven Prism: Multi-View Source Separation with Diffusion Model Priors
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.05205](https://arxiv.org/abs/2510.05205)  
 **Code**: [GitHub](https://github.com/swagnercarena/DDPRISM)  
 **Area**: Diffusion Models / Scientific Computing / Signal Separation
-**Keywords**: source separation, diffusion model, multi-view, expectation-maximization, Bayesian inverse problem
+**Keywords**: source separation, diffusion model, multi-view, expectation-maximization, Bayesian inverse problem  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/](https://en.papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/)  
 
 ## TL;DR
 This paper proposes DDPRISM, a method that exploits structural differences among linear transformations across multi-view observations. Within an EM framework, it learns an independent diffusion model prior for each unknown source without requiring any isolated source samples, enabling source separation and posterior sampling. DDPRISM outperforms existing methods on both synthetic benchmarks and real galaxy observations.

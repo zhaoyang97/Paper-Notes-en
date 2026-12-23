@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e116083a5f0dae76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/) for clean math rendering, diagrams, and cross-venue search.
+
 # PluRule: A Benchmark for Moderating Pluralistic Communities on Social Media
 
 **Conference**: ACL2026  
 **arXiv**: [2605.17187](https://arxiv.org/abs/2605.17187)  
 **Code**: https://github.com/osome-iu/PluRule  
 **Area**: Multilingual Content Governance / Social Media Moderation  
-**Keywords**: Content Moderation, Community Rules, Multilingual Benchmark, Multimodal VLM, Reddit
+**Keywords**: Content Moderation, Community Rules, Multilingual Benchmark, Multimodal VLM, Reddit  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/](https://en.papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/)  
 
 ## TL;DR
 PluRule models Reddit community moderation as a multiple-choice task: "Given a comment and its context, select which community rule was violated or if no violation occurred." The authors construct a benchmark covering 1,989 communities, 2,885 rules, and 9 languages, showing that even GPT-5.2 high reasoning achieves only approximately 57.6% accuracy with full context.

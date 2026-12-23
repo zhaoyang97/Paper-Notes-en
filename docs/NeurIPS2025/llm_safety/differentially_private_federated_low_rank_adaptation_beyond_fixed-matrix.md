@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c972e43473c012b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_federated_low_rank_adaptation_beyond_fixed-matrix/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_federated_low_rank_adaptation_beyond_fixed-matrix/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Federated Low Rank Adaptation Beyond Fixed-Matrix
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.09990](https://arxiv.org/abs/2507.09990)  
 **Code**: [GitHub](https://github.com/FLEECERmw/PrivacyFedLLM)  
 **Area**: AI Security
-**Keywords**: Differential Privacy, Federated Learning, LoRA, Low-Rank Adaptation, LLM Fine-Tuning
+**Keywords**: Differential Privacy, Federated Learning, LoRA, Low-Rank Adaptation, LLM Fine-Tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_federated_low_rank_adaptation_beyond_fixed-matrix/](https://en.papernotes.org/NeurIPS2025/llm_safety/differentially_private_federated_low_rank_adaptation_beyond_fixed-matrix/)  
 
 ## TL;DR
 

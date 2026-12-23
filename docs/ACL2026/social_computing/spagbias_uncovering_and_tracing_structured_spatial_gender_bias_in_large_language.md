@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b8ccf90de057a2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/spagbias_uncovering_and_tracing_structured_spatial_gender_bias_in_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/spagbias_uncovering_and_tracing_structured_spatial_gender_bias_in_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPAGBias: Uncovering and Tracing Structured Spatial Gender Bias in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14672](https://arxiv.org/abs/2604.14672)  
 **Code**: None  
 **Area**: Social Computing / AI Safety  
-**Keywords**: Spatial Gender Bias, LLM Fairness, Urban Space, Bias Measurement Framework, Narrative Analysis
+**Keywords**: Spatial Gender Bias, LLM Fairness, Urban Space, Bias Measurement Framework, Narrative Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/spagbias_uncovering_and_tracing_structured_spatial_gender_bias_in_large_language/](https://en.papernotes.org/ACL2026/social_computing/spagbias_uncovering_and_tracing_structured_spatial_gender_bias_in_large_language/)  
 
 ## TL;DR
 

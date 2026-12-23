@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8262712c55ec0e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMSU: A Massive Multi-task Spoken Language Understanding and Reasoning Benchmark
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.04779](https://arxiv.org/abs/2506.04779)  
 **Code**: [https://huggingface.co/datasets/ddwang2000/MMSU](https://huggingface.co/datasets/ddwang2000/MMSU)  
 **Area**: Audio & Speech  
-**Keywords**: Speech Understanding, SpeechLLM, Linguistic Benchmark, Multi-task Evaluation, Perception & Reasoning
+**Keywords**: Speech Understanding, SpeechLLM, Linguistic Benchmark, Multi-task Evaluation, Perception & Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/](https://en.papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/)  
 
 ## TL;DR
 The authors propose MMSU (5,000 audio QAs, 47 tasks), the first speech understanding and reasoning benchmark to systematically integrate linguistic theories. Evaluating 22 SpeechLLMs reveals that existing models still exhibit significant performance gaps in phonological perception and complex reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ae85f22108ff6e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebSeer: Training Deeper Search Agents through Reinforcement Learning with Self-Reflection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YCXWIfVakj](https://openreview.net/forum?id=YCXWIfVakj)  
 **Code**: https://github.com/ (Paper refers to Github/WebSeer, link subject to original text)  
 **Area**: Agent / Tool Use / Reinforcement Learning  
-**Keywords**: Search agent, self-reflection, multi-turn retrieval, RL, rejection sampling
+**Keywords**: Search agent, self-reflection, multi-turn retrieval, RL, rejection sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/](https://en.papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/)  
 
 ## TL;DR
 WebSeer trains a 14B search agent using a two-stage process: "rejection sampling to construct cold-start data with reflection trajectories" and "Self-Reflection Reinforcement Learning (SRRL) allowing multiple answer submissions per turn." This enables the model to actively extend tool chains and backtrack or rewrite queries when uncertain, achieving SOTA results of 72.3% and 90.0% on HotpotQA and SimpleQA, respectively.

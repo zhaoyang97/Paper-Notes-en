@@ -12,6 +12,9 @@ tags:
 content_hash: c78ef4fffc821d01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: c78ef4fffc821d01
 **Code**: [https://github.com/jayaylee/ReCaP](https://github.com/jayaylee/ReCaP)  
 **Area**: Multimodal Efficiency  
 **Keywords**: visual token pruning, query relevance, reliability calibration, visual saliency, determinantal point process  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/](https://en.papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/)  
 
 ## TL;DR
 

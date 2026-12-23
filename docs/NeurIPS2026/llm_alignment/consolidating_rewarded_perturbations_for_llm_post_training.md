@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 8433f688f38a9a2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consolidating Rewarded Perturbations for LLM Post-Training
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.31494](https://arxiv.org/abs/2605.31494)  
 **Code**: [https://github.com/oooranz/CoRP](https://github.com/oooranz/CoRP)  
 **Area**: LLM Alignment  
-**Keywords**: LLM post-training, gradient-free optimization, weight perturbation consolidation, compatibility-aware reweighting, validation gate
+**Keywords**: LLM post-training, gradient-free optimization, weight perturbation consolidation, compatibility-aware reweighting, validation gate  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training/](https://en.papernotes.org/NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training/)  
 
 ## TL;DR
 Addressing the prohibitive test-time compute of prediction-level ensembling in weight-space post-training (e.g., RandOpt), CoRP introduces a gradient-free consolidation operator that uncovers the reproducible low-rank geometry of rewarded Gaussian perturbations, combines compatibility-aware reweighting with held-out validation gating, and deploys a single consolidated model that achieves over half of the 50-pass ensemble gain at one forward pass per test example using 1/10th the perturbation budget.

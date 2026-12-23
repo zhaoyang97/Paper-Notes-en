@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af3b8e574ec9e6f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stretching Each Dollar: Diffusion Training from Scratch on a Micro-Budget
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.15811](https://arxiv.org/abs/2407.15811)  
 **Code**: None (authors promise to open-source the training pipeline)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Low-cost training, patch masking, deferred masking, Mixture of Experts (MoE), synthetic data
+**Keywords**: Low-cost training, patch masking, deferred masking, Mixture of Experts (MoE), synthetic data  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/](https://en.papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/)  
 
 ## TL;DR
 MicroDiT proposes a deferred masking strategy—pre-processing all patches with a lightweight patch-mixer before masking $75\%$ of them—along with layer-wise width scaling, Mixture-of-Experts (MoE), and synthetic data. With a cost of only $1,890, it trains a 1.16B-parameter sparse Transformer from scratch in 2.6 days, achieving a 12.7 FID on COCO, which is only 1/118 of the training cost of Stable Diffusion.

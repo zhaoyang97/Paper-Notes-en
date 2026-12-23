@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34068fa63f25cb23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Parameter to Representation: A Closed-Form Approach for Controllable Model Merging
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10943](https://arxiv.org/abs/2511.10943)  
 **Code**: None  
 **Area**: Recommender Systems
-**Keywords**: model merging, controllable merging, Pareto front, representation correction, multi-objective optimization
+**Keywords**: model merging, controllable merging, Pareto front, representation correction, multi-objective optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/](https://en.papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/)  
 
 ## TL;DR
 This paper proposes ReACT, which shifts controllable model merging from parameter-space optimization to representation-space correction. By deriving a closed-form solution, ReACT enables instant generation of Pareto-optimal models under arbitrary user preferences, achieving 36–208× speedup over existing methods while delivering superior performance.

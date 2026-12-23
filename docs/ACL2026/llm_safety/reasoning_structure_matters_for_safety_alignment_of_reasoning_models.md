@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4919b7d371eff8e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Structure Matters for Safety Alignment of Reasoning Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18946](https://arxiv.org/abs/2604.18946)  
 **Code**: https://github.com/yeonjun-in/R1-Alt  
 **Area**: LLM Reasoning / LLM Safety Alignment / Post-training  
-**Keywords**: Large Reasoning Models, Safety Alignment, Reasoning Structure, AltTrain, SFT
+**Keywords**: Large Reasoning Models, Safety Alignment, Reasoning Structure, AltTrain, SFT  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/](https://en.papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/)  
 
 ## TL;DR
 The paper identifies that the safety issues in large reasoning models (LRMs) stem from a reasoning structure of "understanding the problem first, then solving with full effort." It proposes AltTrain, which uses 1K SFT data samples to reshape the reasoning structure into "problem understanding → harmfulness assessment → conditional reasoning," significantly reducing harmful responses while largely preserving reasoning capabilities.

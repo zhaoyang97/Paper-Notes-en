@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8d8486c5d3d76d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intra-class Distribution-guided Generative Hashing with Neighbor Refinement for Cross-modal Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Intra-class_Distribution-guided_Generative_Hashing_with_Neighbor_Refinement_for_Cross-modal_Retrieval_CVPR_2026_paper.html)  
 **Code**: https://github.com/QinLab-WFU/IDGH  
 **Area**: Information Retrieval / Cross-modal Hashing / Sample Generation  
-**Keywords**: Cross-modal Retrieval, Deep Hashing, Intra-class Distribution Estimation, Sample Generation, Covariance Refinement
+**Keywords**: Cross-modal Retrieval, Deep Hashing, Intra-class Distribution Estimation, Sample Generation, Covariance Refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/)  
 
 ## TL;DR
 Instead of utilizing complex generators or simple interpolation to augment training samples for cross-modal hashing, IDGH directly estimates the "intra-class feature distribution" (mean + covariance) of each category. It then refines poorly estimated covariances using neighboring class information, and finally translates features along these distribution directions to generate semantically rich synthetic samples. This plug-and-play module enhances the discriminative power of hash codes with almost zero extra computational overhead.

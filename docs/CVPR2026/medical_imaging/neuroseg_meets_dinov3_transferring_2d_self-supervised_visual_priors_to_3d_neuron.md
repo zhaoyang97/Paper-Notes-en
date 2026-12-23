@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f57c0c60b10e9853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/neuroseg_meets_dinov3_transferring_2d_self-supervised_visual_priors_to_3d_neuron/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/neuroseg_meets_dinov3_transferring_2d_self-supervised_visual_priors_to_3d_neuron/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuroSeg Meets DINOv3: Transferring 2D Self-Supervised Visual Priors to 3D Neuron Segmentation via DINOv3 Initialization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23104](https://arxiv.org/abs/2603.23104)  
 **Code**: [https://github.com/yy0007/NeurINO](https://github.com/yy0007/NeurINO)  
 **Area**: Medical Imaging / 3D Segmentation  
-**Keywords**: Neuron Segmentation, DINOv3, 2D-3D Transfer, Topology-Aware Loss, Data-Efficient Learning
+**Keywords**: Neuron Segmentation, DINOv3, 2D-3D Transfer, Topology-Aware Loss, Data-Efficient Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/neuroseg_meets_dinov3_transferring_2d_self-supervised_visual_priors_to_3d_neuron/](https://en.papernotes.org/CVPR2026/medical_imaging/neuroseg_meets_dinov3_transferring_2d_self-supervised_visual_priors_to_3d_neuron/)  
 
 ## TL;DR
 

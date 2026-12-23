@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 7e9b28a1f4c3d8e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Symmetries of Three-Layer ReLU Networks
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 7e9b28a1f4c3d8e0
 **OpenReview**: [https://openreview.net/forum?id=jEWygfjB4I](https://openreview.net/forum?id=jEWygfjB4I)  
 **Paper**: [https://arxiv.org/abs/2605.18319](https://arxiv.org/abs/2605.18319)  
 **Area**: Others  
-**Keywords**: ReLU networks, parameter symmetries, parameter fibers, identifiability, tropical polyhedral geometry
+**Keywords**: ReLU networks, parameter symmetries, parameter fibers, identifiability, tropical polyhedral geometry  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks/](https://en.papernotes.org/NeurIPS2026/optimization/the_symmetries_of_three-layer_relu_networks/)  
 
 ## TL;DR
 The paper uses breakpoint geometry to characterize generic parameter fibers of three-layer bottleneck ReLU networks, identifies cross-layer symmetries beyond permutation and positive rescaling, gives a polynomial-time test for functional equivalence, and distinguishes which symmetries yield local invariants under gradient flow.

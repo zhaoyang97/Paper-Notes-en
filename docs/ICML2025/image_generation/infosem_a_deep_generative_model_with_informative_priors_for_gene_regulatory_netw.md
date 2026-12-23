@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2114999d0fed0bc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoSEM: A Deep Generative Model with Informative Priors for Gene Regulatory Network Inference
 
 **Conference**: ICML2025  
 **arXiv**: [2503.04483](https://arxiv.org/abs/2503.04483)  
 **Area**: Image Generation  
-**Keywords**: Gene Regulatory Networks, Unsupervised Generative Models, Text Embedding Priors, Variational Inference, Biomarker Discovery
+**Keywords**: Gene Regulatory Networks, Unsupervised Generative Models, Text Embedding Priors, Variational Inference, Biomarker Discovery  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/](https://en.papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/)  
 
 ## TL;DR
 InfoSEM is proposed, an unsupervised generative framework that leverages textual gene embeddings as informative priors for gene regulatory network (GRN) inference. Without GT labels, it outperforms supervised methods by 38.5%, and improves by an additional 11.1% when using labels as an auxiliary prior, while revealing that existing supervised methods learn gene-specific biases rather than genuine regulatory mechanisms.

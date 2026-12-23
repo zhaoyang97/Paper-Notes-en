@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bb4f533d7acb2769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Primary-Fine Decoupling for Action Generation in Robotic Imitation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: bb4f533d7acb2769
 **Project Page**: [https://xiaohanlei.github.io/projects/PF-DAG](https://xiaohanlei.github.io/projects/PF-DAG)  
 **Code**: None  
 **Area**: Robotics / Imitation Learning / Generative Policy  
-**Keywords**: Imitation Learning, Multi-modal Actions, Vector Quantization, MeanFlow, Closed-loop Control
+**Keywords**: Imitation Learning, Multi-modal Actions, Vector Quantization, MeanFlow, Closed-loop Control  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/](https://en.papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/)  
 
 ## TL;DR
 PF-DAG decouples action generation in robotic imitation learning into a two-stage process: first selecting a coarse mode from discrete prototypes using a lightweight classifier, and then filling in continuous intra-modal details with a single-step MeanFlow generator. This approach avoids the precision loss of discretization while eliminating the mode bouncing issues typical of single-stage generative policies. It outperforms diffusion and flow baselines across 56 tasks in Adroit/DexArt/MetaWorld and real-world dexterous manipulation tasks with tactile feedback.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0adee54c69ac3b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/comet_metaphor-driven_covert_communication_for_multi-agent_language_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/comet_metaphor-driven_covert_communication_for_multi-agent_language_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games
 
 **Conference**: ACL 2025 (Main)  
 **arXiv**: [2505.18218](https://arxiv.org/abs/2505.18218)  
 **Code**: [https://github.com/Yeswolo/CoMet](https://github.com/Yeswolo/CoMet)  
 **Area**: LLM Agent  
-**Keywords**: Metaphorical Reasoning, Covert Communication, Multi-Agent Games, Language Games, Strategic Planning
+**Keywords**: Metaphorical Reasoning, Covert Communication, Multi-Agent Games, Language Games, Strategic Planning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/comet_metaphor-driven_covert_communication_for_multi-agent_language_games/](https://en.papernotes.org/ACL2025/llm_agent/comet_metaphor-driven_covert_communication_for_multi-agent_language_games/)  
 
 ## TL;DR
 

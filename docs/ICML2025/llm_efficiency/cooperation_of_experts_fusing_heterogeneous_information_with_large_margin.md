@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c8854185360b7e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/cooperation_of_experts_fusing_heterogeneous_information_with_large_margin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/cooperation_of_experts_fusing_heterogeneous_information_with_large_margin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cooperation of Experts: Fusing Heterogeneous Information with Large Margin
 
 **Conference**: ICML2025  
 **arXiv**: [2505.20853](https://arxiv.org/abs/2505.20853)  
 **Code**: [strangeAlan/CoE](https://github.com/strangeAlan/CoE)  
 **Area**: Ensemble Learning / Graph Neural Networks  
-**Keywords**: Expert Cooperation, Heterogeneous Multiplex Networks, Large Margin Optimization, Mutual Information Maximization, Graph Structure Learning
+**Keywords**: Expert Cooperation, Heterogeneous Multiplex Networks, Large Margin Optimization, Mutual Information Maximization, Graph Structure Learning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/cooperation_of_experts_fusing_heterogeneous_information_with_large_margin/](https://en.papernotes.org/ICML2025/llm_efficiency/cooperation_of_experts_fusing_heterogeneous_information_with_large_margin/)  
 
 ## TL;DR
 

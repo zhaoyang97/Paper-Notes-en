@@ -13,6 +13,9 @@ tags:
   - "Generative World Modeling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/) for clean math rendering, diagrams, and cross-venue search.
+
 # What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=GHb5Ym3aMu](https://openreview.net/forum?id=GHb5Ym3aMu)  
 **Paper**: [https://arxiv.org/abs/2602.11499](https://arxiv.org/abs/2602.11499)  
 **Area**: Human Understanding  
-**Keywords**: Open-Vocabulary Human-Object Interaction, Multimodal Large Language Models, Agentic Reinforcement Learning, Cognitive Mapping, Generative World Modeling
+**Keywords**: Open-Vocabulary Human-Object Interaction, Multimodal Large Language Models, Agentic Reinforcement Learning, Cognitive Mapping, Generative World Modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/)  
 
 ## TL;DR
 ImagineAgent introduces an agentic framework that conducts supervised fine-tuning using the newly constructed hicodet-6K chain-of-thought dataset, equips the agent with a multimodal tool library (retrieval, cropping, and generative viewpoint transformation/outpainting), and applies GRPO reinforcement learning with a composite Hungarian F1 reward to significantly boost open-vocabulary HOI comprehension.

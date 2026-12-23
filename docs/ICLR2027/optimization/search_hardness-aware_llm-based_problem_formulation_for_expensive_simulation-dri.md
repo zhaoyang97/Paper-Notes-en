@@ -14,12 +14,16 @@ content_hash: fb2a1c8e61b8934a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Search Hardness-Aware LLM-Based Problem Formulation for Expensive Simulation-Driven Design
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.21220](https://arxiv.org/abs/2607.21220)  
 **Area**: Optimization & Theory  
 **Keywords**: expensive simulation-driven design, automated problem formulation, search hardness, evolutionary refinement, large language models  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/](https://en.papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/)  
 
 ## TL;DR
 This paper proposes SHA-PF, a search hardness-aware LLM-based problem formulation framework that identifies rare yet high-potential anchor states solely from initial simulation data and offline evolves repaired executable formulations, drastically cutting high-fidelity simulations on hydrological calibration and five expensive antenna design benchmarks.

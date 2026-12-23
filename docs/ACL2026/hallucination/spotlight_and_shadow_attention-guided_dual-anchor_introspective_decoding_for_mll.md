@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe09946adf38a6ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spotlight and Shadow: Attention-Guided Dual-Anchor Introspective Decoding for MLLM Hallucination Mitigation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.10071](https://arxiv.org/abs/2604.10071)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Multimodal Hallucination, Contrastive Decoding, Layer-wise Analysis, Visual Attention, Training-free
+**Keywords**: Multimodal Hallucination, Contrastive Decoding, Layer-wise Analysis, Visual Attention, Training-free  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/](https://en.papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/)  
 
 ## TL;DR
 

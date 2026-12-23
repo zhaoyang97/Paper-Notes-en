@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8be75dd0db03512e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Generic Event Boundary Detection
 
 **Conference**: ICCV2025
 **arXiv**: [2510.06855](https://arxiv.org/abs/2510.06855)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Event Segmentation
-**Keywords**: Online event boundary detection, Event Segmentation Theory, streaming video, dynamic thresholding, Transformer decoder
+**Keywords**: Online event boundary detection, Event Segmentation Theory, streaming video, dynamic thresholding, Transformer decoder  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/](https://en.papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/)  
 
 ## TL;DR
 This paper proposes Online Generic Event Boundary Detection (On-GEBD) as a new task—detecting event boundaries in real time from streaming video—and introduces the ESTimator framework inspired by the cognitive science Event Segmentation Theory (EST). Through the collaboration of a Consistent Event Anticipator (CEA) and an Online Boundary Discriminator (OBD), ESTimator achieves an Avg F1 of 0.748 on Kinetics-GEBD, surpassing all online baselines and approaching the performance of offline methods.

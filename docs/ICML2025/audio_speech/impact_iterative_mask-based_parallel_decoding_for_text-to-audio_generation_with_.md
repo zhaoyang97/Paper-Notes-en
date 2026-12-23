@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 332d3490fdc5229d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # IMPACT: Iterative Mask-based Parallel Decoding for Text-to-Audio Generation with Diffusion Modeling
 
 **Conference**: ICML2025  
 **arXiv**: [2506.00736](https://arxiv.org/abs/2506.00736)  
 **Code**: [audio-impact.github.io](https://audio-impact.github.io/)  
 **Area**: Image Generation  
-**Keywords**: text-to-audio, diffusion models, mask-based generative modeling, iterative parallel decoding, continuous latent space
+**Keywords**: text-to-audio, diffusion models, mask-based generative modeling, iterative parallel decoding, continuous latent space  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/](https://en.papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/)  
 
 ## TL;DR
 This paper proposes the IMPACT framework, which combines iterative mask-based parallel decoding (MGM) with latent diffusion models (LDMs) for text-to-audio generation in a continuous latent space. It replaces heavy attention layers with a lightweight MLP diffusion head and introduces an unconditional pre-training stage, achieving state-of-the-art (SOTA) FD/FAD metrics on AudioCaps while maintaining an inference speed comparable to the fastest MAGNET-S model.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 12351a957a2cee6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/enhancing_certified_robustness_via_block_reflector_orthogonal_layers_and_logit_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/enhancing_certified_robustness_via_block_reflector_orthogonal_layers_and_logit_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Certified Robustness via Block Reflector Orthogonal Layers and Logit Annealing Loss
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2505.15174](https://arxiv.org/abs/2505.15174)  
 **Code**: [https://github.com/](https://github.com/)  
 **Area**: Safety  
-**Keywords**: Lipschitz Neural Networks, Certified Robustness, Orthogonal Layers, Logit Annealing
+**Keywords**: Lipschitz Neural Networks, Certified Robustness, Orthogonal Layers, Logit Annealing  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/enhancing_certified_robustness_via_block_reflector_orthogonal_layers_and_logit_a/](https://en.papernotes.org/ICML2025/llm_safety/enhancing_certified_robustness_via_block_reflector_orthogonal_layers_and_logit_a/)  
 
 ## TL;DR
 This paper proposes an efficient low-rank orthogonal layer parameterization method (BRO Layer) and an annealing-based loss function (Logit Annealing Loss) to construct BRONet, a Lipschitz neural network with stronger certified robustness, achieving SOTA on CIFAR-10/100, Tiny-ImageNet, and ImageNet.

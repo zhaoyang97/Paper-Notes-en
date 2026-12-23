@@ -11,12 +11,17 @@ tags:
   - Verifiable Rewards
 content_hash: dd583a088bfdc54d
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_reasoning/enhancing_visually_grounded_reasoning_through_counterfactual_cross-view_policy_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_reasoning/enhancing_visually_grounded_reasoning_through_counterfactual_cross-view_policy_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Visually Grounded Reasoning Through Counterfactual Cross-View Policy Optimization
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.10549](https://arxiv.org/abs/2612.10549)  
 **Area**: VLM Reasoning  
 **Keywords**: visual evidence, counterfactual image pairs, language priors, verifiable rewards, cross-view perceptual divergence  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_reasoning/enhancing_visually_grounded_reasoning_through_counterfactual_cross-view_policy_o/](https://en.papernotes.org/AAAI2027/vlm_reasoning/enhancing_visually_grounded_reasoning_through_counterfactual_cross-view_policy_o/)  
 
 ## TL;DR
 

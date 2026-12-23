@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b66428bce9f413fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIAM: Modality Imbalance-Aware Masking for Multimodal Ecological Applications
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/zbirobin/MIAM](https://github.com/zbirobin/MIAM)  
 **Area**: Multimodal Learning / Data Masking / Ecological Applications  
 **Keywords**: Modality Imbalance, Dynamic Masking, Missing Modalities, Multimodal Fusion, Species Distribution Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/](https://en.papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/)  
 
 ## TL;DR
 The authors formalize the masking strategy as a probability distribution on a unit hypercube and propose MIAM—a hybrid product-beta distribution featuring full support and corner prioritization. It dynamically increases the masking probability for dominant modalities based on relative performance and learning speed, providing a unified mechanism to resolve robustness to missing data, modality imbalance, and fine-grained contribution analysis in multimodal ecological data.

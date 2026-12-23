@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 15912019482a6f69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Continuous and Discrete Text Diffusion with Non-simultaneous Diffusion Processes
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22165](https://arxiv.org/abs/2505.22165)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Text diffusion models, Poisson diffusion process, non-simultaneous denoising, time predictor, continuous-discrete unification
+**Keywords**: Text diffusion models, Poisson diffusion process, non-simultaneous denoising, time predictor, continuous-discrete unification  
+**Web**: [https://en.papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/](https://en.papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/)  
 
 ## TL;DR
 This paper proposes NeoDiff, which unifies the theoretical framework of discrete and continuous text diffusion models. By introducing a dual-time framework consisting of "extrinsic time" (sentence-level diffusion progress) and "intrinsic time" (token-level diffusion progress), NeoDiff utilizes a Poisson process to independently allocate fine-grained noise levels to each token and adaptively adjusts denoising progress with a context-aware time predictor. NeoDiff outperforms existing diffusion baselines across multiple tasks, including machine translation, paraphrasing, and text simplification.

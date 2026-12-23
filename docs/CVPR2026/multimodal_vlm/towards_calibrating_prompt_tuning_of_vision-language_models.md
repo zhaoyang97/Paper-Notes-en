@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2a7e20a29f8e0c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Calibrating Prompt Tuning of Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19024](https://arxiv.org/abs/2602.19024)  
 **Code**: [https://github.com/ashshaksharifdeen/TCPT](https://github.com/ashshaksharifdeen/TCPT)  
 **Area**: Multimodal VLM  
-**Keywords**: prompt tuning, calibration, CLIP, confidence estimation, pretrained semantic preservation
+**Keywords**: prompt tuning, calibration, CLIP, confidence estimation, pretrained semantic preservation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/)  
 
 ## TL;DR
 Addressing the "dual miscalibration" issue (base class under-confidence + novel class over-confidence) in prompt-tuned CLIP, this work proposes mean-variance margin regularization and text moment matching loss. These complementary regularization terms serve as plug-and-play modules that significantly reduce ECE across 7 prompt tuning methods and 11 datasets.

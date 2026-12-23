@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96c41687c87c2da0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAD-Logic: Multi-Agent Debate Enhances Symbolic Translation and Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 96c41687c87c2da0
 **Code**: [https://github.com/yhc-666/MAD-Logic](https://github.com/yhc-666/MAD-Logic)  
 **Area**: LLM Agent  
 **Keywords**: Logical Reasoning, Symbolic Translation, Multi-Agent Debate, Sparse Communication, Majority Voting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/](https://en.papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/)  
 
 ## TL;DR
 The proposed method enables multiple agents to translate a single logic problem into three symbolic languages (LP/FOL/SAT), followed by a multi-round debate between the "Solver group" and the "Natural Language group" with majority voting. Use of sparse communication based on confidence and information gain prunes redundant interactions, achieving superior reasoning strength and robustness in logical QA while reducing token expenditure.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02165671aac7506c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeanFlow Transformers with Representation Autoencoders
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_MeanFlow_Transformers_with_Representation_Autoencoders_CVPR_2026_paper.html)  
 **Code**: https://github.com/sony/mf-rae  
 **Area**: Diffusion Models / Few-step Generation  
-**Keywords**: MeanFlow, Representation Autoencoder, Flow Matching Distillation, Consistency Mid-training, Few-step Sampling
+**Keywords**: MeanFlow, Representation Autoencoder, Flow Matching Distillation, Consistency Mid-training, Few-step Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/](https://en.papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/)  
 
 ## TL;DR
 MeanFlow-RAE migrates the few-step generation model MeanFlow from the traditional SD-VAE latent space to the semantic latent space of a "Representation Autoencoder (RAE)". It utilizes Consistency Mid-training (CMT) for trajectory-aware initialization to stabilize gradient explosions, replaces training-from-scratch with Flow Matching Distillation (MFD), and substitutes JVP with finite differences. Ultimately, it achieves an ImageNet 256 single-step FID of 2.03 (vs. 3.43 for vanilla MF) while reducing sampling GFLOPS by 38% and total training costs by approximately 83%.

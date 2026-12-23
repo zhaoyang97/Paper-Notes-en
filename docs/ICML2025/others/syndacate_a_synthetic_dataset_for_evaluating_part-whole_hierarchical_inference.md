@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1dccca01310f96db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynDaCaTE: A Synthetic Dataset for Evaluating Part-Whole Hierarchical Inference
 
 **Conference**: ICML 2025 (MOSS Workshop)  
 **arXiv**: [2506.17558](https://arxiv.org/abs/2506.17558)  
 **Code**: [GitHub](https://github.com/jakelevi1996/syndacate-public)  
 **Area**: Computer Vision / Inductive Biases  
-**Keywords**: Capsule Networks, Part-Whole Hierarchy, Synthetic Dataset, SetTransformer, Inductive Biases
+**Keywords**: Capsule Networks, Part-Whole Hierarchy, Synthetic Dataset, SetTransformer, Inductive Biases  
+**Web**: [https://en.papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/](https://en.papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/)  
 
 ## TL;DR
 This paper proposes the SynDaCaTE synthetic dataset and the Mereological Inference framework, decomposing part-whole hierarchical inference into two independently evaluable sub-tasks: Image-to-Parts and Parts-to-Wholes. Through carefully designed control experiments, it demonstrates that the bottleneck of CapsNets lies in extracting parts from images rather than inferring wholes from parts. Additionally, the permutation-equivariant SetTransformer is found to significantly outperform all baselines in part-to-whole inference (with over a 10x precision advantage).

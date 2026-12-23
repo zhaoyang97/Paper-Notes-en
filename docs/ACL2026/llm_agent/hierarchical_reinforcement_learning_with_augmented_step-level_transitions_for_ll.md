@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94113cc9c0e07cee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/hierarchical_reinforcement_learning_with_augmented_step-level_transitions_for_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/hierarchical_reinforcement_learning_with_augmented_step-level_transitions_for_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Reinforcement Learning with Augmented Step-Level Transitions for LLM Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05808](https://arxiv.org/abs/2604.05808)  
 **Code**: [GitHub](https://github.com/TonyStark042/STEP-HRL)  
 **Area**: LLM Agent / Hierarchical Reinforcement Learning  
-**Keywords**: Hierarchical Reinforcement Learning, Step-Level Transitions, Local Progress, Token Efficiency, Offline RL
+**Keywords**: Hierarchical Reinforcement Learning, Step-Level Transitions, Local Progress, Token Efficiency, Offline RL  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/hierarchical_reinforcement_learning_with_augmented_step-level_transitions_for_ll/](https://en.papernotes.org/ACL2026/llm_agent/hierarchical_reinforcement_learning_with_augmented_step-level_transitions_for_ll/)  
 
 ## TL;DR
 

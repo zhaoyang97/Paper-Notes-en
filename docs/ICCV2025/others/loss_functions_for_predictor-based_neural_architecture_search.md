@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b94eed4c8b830b3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/loss_functions_for_predictor-based_neural_architecture_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/loss_functions_for_predictor-based_neural_architecture_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Loss Functions for Predictor-based Neural Architecture Search
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.05869](https://arxiv.org/abs/2506.05869)  
 **Code**: N/A  
 **Area**: Neural Architecture Search
-**Keywords**: Neural Architecture Search, Performance Predictor, Loss Functions, Learning to Rank, Weighted Loss
+**Keywords**: Neural Architecture Search, Performance Predictor, Loss Functions, Learning to Rank, Weighted Loss  
+**Web**: [https://en.papernotes.org/ICCV2025/others/loss_functions_for_predictor-based_neural_architecture_search/](https://en.papernotes.org/ICCV2025/others/loss_functions_for_predictor-based_neural_architecture_search/)  
 
 ## TL;DR
 

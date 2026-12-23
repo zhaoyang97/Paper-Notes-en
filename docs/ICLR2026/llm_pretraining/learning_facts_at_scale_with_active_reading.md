@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 30b013a7db321524
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Facts at Scale with Active Reading
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 30b013a7db321524
 **Code**: Open-sourced WikiExpert-8B model and 1T-token synthetic dataset  
 **Area**: LLM Pre-training / Knowledge Injection / Synthetic Data  
 **Keywords**: Active Reading, Synthetic Data Generation, Fact Recall, Knowledge Injection, Continued Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/](https://en.papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/)  
 
 ## TL;DR
 The model is allowed to generate a set of "learning strategies" (paraphrasing, self-testing, knowledge association, analogy, etc.) for each document, which are then used to synthesize diverse training data to efficiently embed closed-form knowledge into parameters. The 8B WikiExpert outperforms 405B Llama and 236B DeepSeekV2 on SimpleQA.

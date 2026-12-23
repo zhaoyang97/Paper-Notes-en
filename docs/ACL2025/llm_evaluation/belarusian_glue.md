@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bcafa05378d31c9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/belarusian_glue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/belarusian_glue/) for clean math rendering, diagrams, and cross-venue search.
+
 # BelarusianGLUE: Towards a Natural Language Understanding Benchmark for Belarusian
 
 **Conference**: ACL 2025 (Long Paper, acl-long.25)  
@@ -22,6 +25,7 @@ content_hash: bcafa05378d31c9f
 **Data**: https://hf.co/datasets/maaxap/BelarusianGLUE
 **Area**: NLU Benchmark / Low-Resource Languages / Multilingual Evaluation  
 **Keywords**: Belarusian, NLU Benchmark, Low-Resource Language, GLUE, Multilingual Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/belarusian_glue/](https://en.papernotes.org/ACL2025/llm_evaluation/belarusian_glue/)  
 
 ## TL;DR
 This paper introduces BelarusianGLUE, the first NLU benchmark for the Belarusian language (East Slavic branch), containing approximately 15K instances across 5 tasks. It systematically evaluates the performance of BERT models and LLMs, finding that while simple tasks like sentiment analysis approach human-level performance, difficult tasks like the Winograd Schema Challenge still exhibit a significant gap, and the optimal model type varies by task.

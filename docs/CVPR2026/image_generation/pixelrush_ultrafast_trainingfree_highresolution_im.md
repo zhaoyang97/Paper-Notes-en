@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e9333d6f17a23f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/pixelrush_ultrafast_trainingfree_highresolution_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/pixelrush_ultrafast_trainingfree_highresolution_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixelRush: Ultra-Fast, Training-Free High-Resolution Image Generation via One-step Diffusion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7e9333d6f17a23f6
 **Code**: None  
 **Area**: Image Generation / Diffusion Model Acceleration  
 **Keywords**: Training-free high-resolution generation, patch-based inference, partial inversion, few-step diffusion, Gaussian mixture  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/pixelrush_ultrafast_trainingfree_highresolution_im/](https://en.papernotes.org/CVPR2026/image_generation/pixelrush_ultrafast_trainingfree_highresolution_im/)  
 
 ## TL;DR
 

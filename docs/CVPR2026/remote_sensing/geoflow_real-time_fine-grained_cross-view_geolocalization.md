@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b253623874b4cff8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/geoflow_real-time_fine-grained_cross-view_geolocalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/geoflow_real-time_fine-grained_cross-view_geolocalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoFlow: Real-Time Fine-Grained Cross-View Geolocalization via Iterative Flow Prediction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21943](https://arxiv.org/abs/2603.21943)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: Remote Sensing / Cross-View Geolocalization  
-**Keywords**: Cross-View Geolocalization, Flow Field Regression, Iterative Refinement Sampling, Real-Time Inference, Probabilistic Displacement Prediction
+**Keywords**: Cross-View Geolocalization, Flow Field Regression, Iterative Refinement Sampling, Real-Time Inference, Probabilistic Displacement Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/geoflow_real-time_fine-grained_cross-view_geolocalization/](https://en.papernotes.org/CVPR2026/remote_sensing/geoflow_real-time_fine-grained_cross-view_geolocalization/)  
 
 ## TL;DR
 

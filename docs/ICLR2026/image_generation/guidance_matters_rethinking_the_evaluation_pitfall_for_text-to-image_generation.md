@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f02d7c9758ecd999
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guidance Matters: Rethinking the Evaluation Pitfall for Text-to-Image Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f02d7c9758ecd999
 **Code**: [https://github.com/Maxwells-Demons/Guidance-Matters](https://github.com/Maxwells-Demons/Guidance-Matters)  
 **Area**: image_generation / diffusion guidance / evaluation methodology  
 **Keywords**: Classifier-Free Guidance, human preference models, evaluation bias, effective guidance scale, diffusion sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/](https://en.papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/)  
 
 ## TL;DR
 This paper exposes a neglected evaluation pitfall: human preference metrics such as HPSv2 and ImageReward exhibit a strong preference for large guidance scales, allowing scores to be inflated by simply increasing CFG. The authors propose the GA-Eval framework with "effective guidance scale calibration" for fair comparisons, revealing that the "improvements" claimed by eight recent diffusion guidance methods are largely dividends of increased effective guidance scales.

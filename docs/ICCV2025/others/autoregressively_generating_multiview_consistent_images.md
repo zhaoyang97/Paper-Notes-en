@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4dfff5b0050aafd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/autoregressively_generating_multiview_consistent_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/autoregressively_generating_multiview_consistent_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-Regressively Generating Multi-View Consistent Images (MV-AR)
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.18527](https://arxiv.org/abs/2506.18527)  
 **Code**: [https://github.com/MILab-PKU/MVAR](https://github.com/MILab-PKU/MVAR)  
 **Area**: Other
-**Keywords**: autoregressive generation, multi-view consistency, condition injection, data augmentation, unified multimodal
+**Keywords**: autoregressive generation, multi-view consistency, condition injection, data augmentation, unified multimodal  
+**Web**: [https://en.papernotes.org/ICCV2025/others/autoregressively_generating_multiview_consistent_images/](https://en.papernotes.org/ICCV2025/others/autoregressively_generating_multiview_consistent_images/)  
 
 ## TL;DR
 

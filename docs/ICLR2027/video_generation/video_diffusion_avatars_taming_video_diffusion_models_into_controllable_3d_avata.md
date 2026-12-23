@@ -14,6 +14,9 @@ content_hash: 8963861003a3da18
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Diffusion Avatars: Taming Video Diffusion Models into Controllable 3D Avatars
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **Paper**: [Project Page](https://simongiebenhain.github.io/video-diffusion-avatars/)  
 **Code**: [https://github.com/SimonGiebenhain/video-diffusion-avatars](https://github.com/SimonGiebenhain/video-diffusion-avatars)  
 **Area**: Video Generation  
-**Keywords**: Video Diffusion Model, 3D Avatars, Expression Disentanglement, Camera and Pose Control, Novel-View Reenactment
+**Keywords**: Video Diffusion Model, 3D Avatars, Expression Disentanglement, Camera and Pose Control, Novel-View Reenactment  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/](https://en.papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/)  
 
 ## TL;DR
 This paper introduces Video Diffusion Avatars (VDAs), which forego explicit 3DGS assets and 3DMM expression parameters by fine-tuning WAN-Animate-14B with disentangled expression codes, a Plucker-ray-colored proxy mesh, and public multi-view camera triplets, turning the video diffusion model itself into a single-image controllable 3D avatar that reduces face LPIPS by 29% and improves JOD by 66% on BecomingLit.

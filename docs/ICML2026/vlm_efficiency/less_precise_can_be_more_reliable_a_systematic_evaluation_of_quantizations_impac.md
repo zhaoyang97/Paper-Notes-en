@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed8e92e58769c0a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less Precise Can Be More Reliable: A Systematic Evaluation of Quantization's Impact on VLMs Beyond Accuracy
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.21173](https://arxiv.org/abs/2509.21173)  
 **Code**: None  
 **Area**: Multimodal VLM / Model Quantization / Reliability Evaluation  
-**Keywords**: CLIP, W8A8, Calibration, OOD, Spectral Filtering
+**Keywords**: CLIP, W8A8, Calibration, OOD, Spectral Filtering  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/](https://en.papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/)  
 
 ## TL;DR
 This study evaluates 16 quantization methods across 10 VLMs and multiple reliability metrics through 700,000 experiments. It finds that quantization is not a simple disruptor—it improves calibration, OOD detection, and noise robustness by suppressing high-rank low-variance spectral components, while simultaneously amplifying reliance on covariate shifts and spurious correlations.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5244e5162601c7c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoGA: Mixture-of-Groups Attention for End-to-End Long Video Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5244e5162601c7c8
 **Code**: [Project Page](https://jiawn-creator.github.io/mixture-of-groups-attention/)  
 **Area**: Video Generation / Long Video Generation / Sparse Attention  
 **Keywords**: Long Video Generation, Sparse Attention, Diffusion Transformer, Token Routing, Multi-Shot  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/)  
 
 ## TL;DR
 MoGA employs a lightweight learnable token router to group tokens semantically and perform full attention within these groups. This eliminates the "coarse block score estimation" step found in block-sparse attention, enabling the end-to-end generation of minute-level, multi-shot, 480p/24fps long videos with a context length of approximately 580,000 tokens.

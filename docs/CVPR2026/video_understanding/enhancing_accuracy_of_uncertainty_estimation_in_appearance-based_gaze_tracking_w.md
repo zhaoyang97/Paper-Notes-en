@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bff9b66b0ee3654
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Accuracy of Uncertainty Estimation in Appearance-based Gaze Tracking with Probabilistic Evaluation and Calibration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2501.14894](https://arxiv.org/abs/2501.14894)  
 **Code**: Available (provided on project homepage)  
 **Area**: Video Understanding  
-**Keywords**: Gaze tracking, uncertainty estimation, post-hoc calibration, domain shift, coverage probability error
+**Keywords**: Gaze tracking, uncertainty estimation, post-hoc calibration, domain shift, coverage probability error  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/](https://en.papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/)  
 
 ## TL;DR
 This paper proposes a data-efficient post-hoc calibration method that aligns the predicted distribution of uncertainty-aware gaze tracking models with the true observed distribution using isotonic regression. It introduces the Coverage Probability Error (CPE) metric to replace the unreliable Error-Uncertainty Correlation (EUC) for evaluating uncertainty quality.

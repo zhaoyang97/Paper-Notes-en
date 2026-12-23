@@ -15,6 +15,9 @@ content_hash: 2b816d740d58e08c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reason Through the Latent! Making Latent Visual Reasoning Necessary
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=BP4NLWzSMg](https://openreview.net/forum?id=BP4NLWzSMg)  
 **Code**: [https://github.com/dmis-lab/CVRR](https://github.com/dmis-lab/CVRR)  
 **Area**: VLM Reasoning  
-**Keywords**: latent visual reasoning, causal path necessity, recurrent transformer, activation patching, vision-language models
+**Keywords**: latent visual reasoning, causal path necessity, recurrent transformer, activation patching, vision-language models  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/](https://en.papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/)  
 
 ## TL;DR
 Causal Visual Recurrent Reasoning (CVRR) initializes a shared LoRA-adapted recurrent layer from the native multimodal question hidden state at a causally localized visual-read boundary, repeatedly re-reads fixed visual evidence, and discards all visual rows and multimodal KV caches before decoding—retaining 81.2% on V*, 52.7% MMVP pair accuracy, and 55.2% on BLINK under a strict no-bypass interface where compatible latent visual reasoners collapse even after retraining.

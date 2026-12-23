@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22c2fbf3b7179fd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoV-Eval: Can You Really Trust Code Copilots? Evaluating Large Language Models from a Code Security Perspective
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10494](https://arxiv.org/abs/2505.10494)  
 **Code**: [https://github.com/MurrayTom/CoV-Eval](https://github.com/MurrayTom/CoV-Eval)  
 **Area**: LLM Evaluation  
-**Keywords**: Code Security, Vulnerability Evaluation, LLM Code Generation, Automated Evaluation, Multi-Task Benchmark
+**Keywords**: Code Security, Vulnerability Evaluation, LLM Code Generation, Automated Evaluation, Multi-Task Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/](https://en.papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/)  
 
 ## TL;DR
 

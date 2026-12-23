@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54968122e56db3e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/improving_code_localization_with_repository_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/improving_code_localization_with_repository_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Code Localization with Repository Memory
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01003](https://arxiv.org/abs/2510.01003)  
 **Code**: None  
 **Area**: Software Engineering / LLM Agent  
-**Keywords**: Code Localization, Repository Memory, Commit History, Language Agents, SWE-bench
+**Keywords**: Code Localization, Repository Memory, Commit History, Language Agents, SWE-bench  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/improving_code_localization_with_repository_memory/](https://en.papernotes.org/ICLR2026/code_intelligence/improving_code_localization_with_repository_memory/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 511a7bf3c79c8792
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Secure Outlier-Aware Large Language Model Inference
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tmrjxq4d7w](https://openreview.net/forum?id=Tmrjxq4d7w)  
 **Area**: Safety  
 **Keywords**: Secure Multi-Party Computation, MPC, LLM Inference, Outliers, Nonlinear Protocols  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/](https://en.papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/)  
 
 ## TL;DR
 This paper proposes the SOAL framework, identifying that "outlier activations" are prevalent in the nonlinear layers (Normalization, Activation, Softmax) of LLMs. By prefixing special tokens to the input to "confine" outliers to fixed positions and redesigning MPC nonlinear protocols for the narrowed input domains, the framework accelerates RMSNorm by ~2×, SiLU by ~2×, and Softmax by over 3×, achieving a nearly 2× overall speedup without model fine-tuning.

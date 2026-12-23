@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c33ed1b03fdbea07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/balanced_image_stylization_with_style_matching_score/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/balanced_image_stylization_with_style_matching_score/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balanced Image Stylization with Style Matching Score
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07601](https://arxiv.org/abs/2503.07601)  
 **Code**: [https://github.com/showlab/SMS](https://github.com/showlab/SMS)  
 **Area**: Image Generation / Style Transfer
-**Keywords**: Style Transfer, Score Distillation, diffusion model, LoRA, Frequency Domain Regularization
+**Keywords**: Style Transfer, Score Distillation, diffusion model, LoRA, Frequency Domain Regularization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/balanced_image_stylization_with_style_matching_score/](https://en.papernotes.org/ICCV2025/image_generation/balanced_image_stylization_with_style_matching_score/)  
 
 ## TL;DR
 

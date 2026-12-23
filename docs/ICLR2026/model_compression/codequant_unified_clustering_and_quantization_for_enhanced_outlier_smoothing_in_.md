@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f1d0cf51e668c2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeQuant: Unified Clustering and Quantization for Enhanced Outlier Smoothing in Low-Precision Mixture-of-Experts
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ATpchFiBQi](https://openreview.net/forum?id=ATpchFiBQi)  
 **Code**: https://github.com/SAI-Lab-NYU/CodeQuant  
 **Area**: Model Compression / Quantization  
-**Keywords**: MoE Quantization, Outlier Smoothing, Weight Clustering, Learnable Rotation, LUT Kernel
+**Keywords**: MoE Quantization, Outlier Smoothing, Weight Clustering, Learnable Rotation, LUT Kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/](https://en.papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/)  
 
 ## TL;DR
 CodeQuant unifies "learnable rotation to move activation outliers to the weight side" and "using clustering centroids to absorb weight outliers" into a post-training quantization (PTQ) framework designed specifically for MoE. Accompanied by a Look-Up Table (LUT) kernel for implementation, it improves the average accuracy of Qwen3-30B-A3B by 11.3% compared to QuaRot under A4W4 settings and achieves up to a 4.15× inference speedup.

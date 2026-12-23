@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c45671f10612771
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strategic Scaling of Test-Time Compute: A Bandit Learning Approach
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0mNnINd2z5](https://openreview.net/forum?id=0mNnINd2z5)  
 **Code**: None  
 **Area**: LLM Inference  
-**Keywords**: Test-time compute, Adaptive allocation, Bandit learning, Pure exploration, Best-of-N
+**Keywords**: Test-time compute, Adaptive allocation, Bandit learning, Pure exploration, Best-of-N  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/](https://en.papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/)  
 
 ## TL;DR
 The authors model "allocating test-time compute budget across a batch of queries" as a fully adaptive pure exploration bandit problem. They propose an elimination algorithm that "estimates difficulty while sampling and eliminates once correct," prioritizing compute for hard problems under a fixed budget. They theoretically prove this is more efficient than uniform allocation, with empirical accuracy gains up to 11% on MATH-500, AIME25, and LiveCodeBench.

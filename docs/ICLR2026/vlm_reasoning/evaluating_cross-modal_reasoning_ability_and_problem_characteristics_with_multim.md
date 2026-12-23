@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 29da6efc0408211b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory
 
 **Conference**: ICLR 2026  
 **Code**: [CyberAgentAILab/M3IRT](https://github.com/CyberAgentAILab/M3IRT)  
 **Area**: Multimodal Evaluation / VLM Cross-modal Reasoning / Item Response Theory  
 **Keywords**: Item Response Theory, Cross-modal Reasoning, Benchmark Refinement, Computerized Adaptive Testing, shortcut problems  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/](https://en.papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/)  
 
 ## TL;DR
 Classic Item Response Theory (IRT) is extended into "modality-decomposed" versions (M2IRT / M3IRT), where model ability and item difficulty are decomposed into "image-only / text-only / cross-modal integration" components. This enables the identification of tasks requiring genuine cross-modal reasoning, the elimination of shortcut items solvable via single modalities, and the restoration of model rankings using only 1%–10% of the original benchmark size.

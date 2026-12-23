@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 776d683a8bb43800
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.09403](https://arxiv.org/abs/2410.09403)  
 **Code**: [https://github.com/open-sciencelab/Virtual-Scientists](https://github.com/open-sciencelab/Virtual-Scientists)  
 **Area**: LLM / NLP  
-**Keywords**: Scientific discovery, multi-agent system, idea generation, scientific collaboration, LLM Agent
+**Keywords**: Scientific discovery, multi-agent system, idea generation, scientific collaboration, LLM Agent  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/](https://en.papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/)  
 
 ## TL;DR
 Proposed the VirSci multi-agent system, which constructs a virtual research ecosystem using real scientist data, generating scientific ideas through a 5-step collaborative workflow and an innovative inter- & intra-team discussion mechanism, significantly outperforming single-agent systems in novelty and potential impact.

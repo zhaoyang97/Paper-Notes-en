@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 211ec783462b9e48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/tracking_equivalent_mechanistic_interpretations_across_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/tracking_equivalent_mechanistic_interpretations_across_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracking Equivalent Mechanistic Interpretations Across Neural Networks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9lycwRxAOI](https://openreview.net/forum?id=9lycwRxAOI)  
 **Code**: https://github.com/alansun17904/interp-equiv  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: Mechanistic interpretability, interpretive equivalence, representation similarity, causal abstraction, Transformer circuits
+**Keywords**: Mechanistic interpretability, interpretive equivalence, representation similarity, causal abstraction, Transformer circuits  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/tracking_equivalent_mechanistic_interpretations_across_neural_networks/](https://en.papernotes.org/ICLR2026/interpretability/tracking_equivalent_mechanistic_interpretations_across_neural_networks/)  
 
 ## TL;DR
 This paper formalizes "whether two neural networks implement the same mechanistic interpretation" as an equivalence problem between interpretation implementation sets. It proposes a method that generates co-interpretive implementations via intervention and estimates Congruity using representation similarity. Experiments on synthetic Transformers, IOI circuits, and POS/next-token tasks demonstrate its ability to track mechanistic equivalence across models and tasks.

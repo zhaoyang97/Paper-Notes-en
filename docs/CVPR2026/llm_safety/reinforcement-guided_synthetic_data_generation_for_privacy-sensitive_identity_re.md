@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a33c66ede7ccd95a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Reinforcement-Guided_Synthetic_Data_Generation_for_Privacy-Sensitive_Identity_Recognition_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Synthetic Data Generation, Reinforcement Learning Finetuning, Diffusion Models, Person Re-Identification, Privacy-constrained scenarios
+**Keywords**: Synthetic Data Generation, Reinforcement Learning Finetuning, Diffusion Models, Person Re-Identification, Privacy-constrained scenarios  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/](https://en.papernotes.org/CVPR2026/llm_safety/reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re/)  
 
 ## TL;DR
 Addressing the vicious cycle of "real data scarcity $\rightarrow$ poor generative models $\rightarrow$ useless synthetic data" in privacy-constrained scenarios, this paper models the synthesis process of diffusion models as a reinforcement learning (RL) problem. It utilizes a DiT pre-trained on generic domains for cold-start alignment, followed by policy fine-tuning using a triple reward—"semantic consistency + distribution coverage + expression diversity." Finally, lookahead dynamic sampling selects high-utility samples, simultaneously enhancing generative fidelity and downstream classification accuracy for person re-identification and face recognition tasks.

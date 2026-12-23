@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63cef838029bc66f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMHBench: Benchmarking Balanced and Grounded Omni-Modal Multi-Hop Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2508.16198](https://arxiv.org/abs/2508.16198)  
 **Code**: No public code (Dataset: https://huggingface.co/datasets/HYU-NLP/OMHBench)  
 **Area**: Multi-modal VLM  
-**Keywords**: Omni-modal reasoning, multi-hop QA, speech understanding, path balance, Benchmark
+**Keywords**: Omni-modal reasoning, multi-hop QA, speech understanding, path balance, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/](https://en.papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/)  
 
 ## TL;DR
 OMHBench constructs an omni-modal three-hop reasoning benchmark with 6,144 questions covering text, image, and speech contexts. Through entity-attribute chains and 6 balanced reasoning paths, it exposes systematic shortcomings of current MLLMs in speech grounding, path robustness, and cross-modal grounding.

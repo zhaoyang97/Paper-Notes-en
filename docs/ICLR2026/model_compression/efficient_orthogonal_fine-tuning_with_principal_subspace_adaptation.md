@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c0263168c2be2512
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/efficient_orthogonal_fine-tuning_with_principal_subspace_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/efficient_orthogonal_fine-tuning_with_principal_subspace_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Orthogonal Fine-Tuning with Principal Subspace Adaptation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c0263168c2be2512
 **Code**: [https://github.com/fei407/PSOFT](https://github.com/fei407/PSOFT)  
 **Area**: Parameter-Efficient Fine-Tuning / Model Compression  
 **Keywords**: PEFT, Orthogonal Fine-Tuning (OFT), Principal Subspace, Low-rank, Semantic Preservation, Cayley Parameterization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/efficient_orthogonal_fine-tuning_with_principal_subspace_adaptation/](https://en.papernotes.org/ICLR2026/model_compression/efficient_orthogonal_fine-tuning_with_principal_subspace_adaptation/)  
 
 ## TL;DR
 PSOFT migrates orthogonal fine-tuning from the "full parameter space" to the "low-rank principal subspace of pre-trained weights." By utilizing SVD to construct dimension-compatible projections and providing a theoretical condition that strictly preserves subspace geometry (angles and norms), while adding two tunable vectors to relax orthogonality, PSOFT—for the first time—matches or exceeds LoRA across three dimensions: parameter count, VRAM usage, and computational overhead.

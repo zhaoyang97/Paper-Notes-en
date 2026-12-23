@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ee6d8b01efb12cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSeg: Dynamic Semantic Guidance for LLM-Conditioned Segmentation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29461](https://arxiv.org/abs/2605.29461)  
 **Code**: https://zkzhang98.github.io/FlowSeg_page  
 **Area**: Segmentation / LLM-conditioned segmentation / Vision-language alignment  
-**Keywords**: LLM-conditioned segmentation, bidirectional semantic flow, referring expression segmentation, reasoning segmentation, boundary refinement
+**Keywords**: LLM-conditioned segmentation, bidirectional semantic flow, referring expression segmentation, reasoning segmentation, boundary refinement  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/](https://en.papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/)  
 
 ## TL;DR
 This paper points out that current query-based LLM-conditioned segmentation follows a "propose-then-select" paradigm—candidate masks are often accurate enough, but errors occur due to incorrect selection. To address this, FlowSeg is proposed, where LLM conditional embeddings participate in query refinement at every decoder layer and are continuously updated by new visual evidence. Combined with a lightweight boundary refinement module, it achieves consistent performance gains on RefCOCO/+/g and ReasonSeg.

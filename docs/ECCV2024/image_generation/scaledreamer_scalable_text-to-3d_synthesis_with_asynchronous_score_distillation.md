@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 029728298ae6a943
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.02040](https://arxiv.org/abs/2407.02040)  
 **Code**: [https://github.com/theEricMa/ScaleDreamer](https://github.com/theEricMa/ScaleDreamer)  
 **Area**: Image Generation  
-**Keywords**: Text-to-3D, Score Distillation, Diffusion Models, Asynchronous Timesteps, Large-Scale 3D Generation
+**Keywords**: Text-to-3D, Score Distillation, Diffusion Models, Asynchronous Timesteps, Large-Scale 3D Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/](https://en.papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)  
 
 ## TL;DR
 This paper proposes Asynchronous Score Distillation (ASD), which reduces noise prediction error and aligns the distribution of rendered images by shifting diffusion timesteps forward (rather than fine-tuning the diffusion model). This addresses the issue of VSD fine-tuning destroying text comprehension capabilities, thereby achieving stable training and prompt-amortized 3D generator training scalable to 100,000 text prompts.

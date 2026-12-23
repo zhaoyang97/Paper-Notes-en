@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8652aa14f94c77e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phantom Menace: Exploring and Enhancing the Robustness of VLA Models Against Physical Sensor Attacks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10008](https://arxiv.org/abs/2511.10008)  
 **Code**: [https://github.com/ZJUshine/Phantom-Menace](https://github.com/ZJUshine/Phantom-Menace)  
 **Area**: Multimodal VLM
-**Keywords**: VLA model security, physical sensor attacks, robustness evaluation, adversarial training, robot safety
+**Keywords**: VLA model security, physical sensor attacks, robustness evaluation, adversarial training, robot safety  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/](https://en.papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/)  
 
 ## TL;DR
 This paper presents the first systematic study of the security of Vision-Language-Action (VLA) models under physical sensor attacks. It proposes a "Real-Sim-Real" framework to evaluate six camera attacks and two microphone attacks against four VLA models, reveals critical vulnerabilities across all evaluated models, and introduces an adversarial training defense that improves performance under moderate-strength attacks by up to 60%.

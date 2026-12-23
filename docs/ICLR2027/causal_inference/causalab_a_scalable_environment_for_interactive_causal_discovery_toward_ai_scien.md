@@ -14,6 +14,9 @@ content_hash: a7bb790bf25a4ba7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=9IGzOUlbcS](https://openreview.net/forum?id=9IGzOUlbcS)  
 **Code**: [https://github.com/DylanZSZ/CausaLab](https://github.com/DylanZSZ/CausaLab)  
 **Area**: Causal Inference  
-**Keywords**: interactive causal discovery, structural causal model, shift intervention, LLM agent, mechanism recovery
+**Keywords**: interactive causal discovery, structural causal model, shift intervention, LLM agent, mechanism recovery  
+**Web**: [https://en.papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/](https://en.papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/)  
 
 ## TL;DR
 CausaLab introduces a scalable synthetic laboratory environment powered by per-episode hidden structural causal models (SCMs) and trajectory-level DSL parsing, revealing a persistent gap between LLM agents' predictive accuracy and their ability to faithfully recover underlying causal mechanisms.

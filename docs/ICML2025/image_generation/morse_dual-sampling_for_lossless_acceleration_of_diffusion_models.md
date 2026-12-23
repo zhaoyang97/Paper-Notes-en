@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7dace04f16fcaf58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Morse: Dual-Sampling for Lossless Acceleration of Diffusion Models
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: 7dace04f16fcaf58
 **Code**: [deep-optimization/Morse](https://github.com/deep-optimization/Morse)  
 **Authors**: Chao Li, Jiawei Fan, Anbang Yao  
 **Area**: Image Generation  
-**Keywords**: Diffusion model acceleration, dual-sampling framework, residual feedback, jump sampling, lossless acceleration
+**Keywords**: Diffusion model acceleration, dual-sampling framework, residual feedback, jump sampling, lossless acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/](https://en.papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/)  
 
 ## TL;DR
 

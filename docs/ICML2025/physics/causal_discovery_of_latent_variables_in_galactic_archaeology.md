@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9172fe8104ec1997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/causal_discovery_of_latent_variables_in_galactic_archaeology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/causal_discovery_of_latent_variables_in_galactic_archaeology/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Discovery of Latent Variables in Galactic Archaeology
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.00134](https://arxiv.org/abs/2507.00134)  
 **Code**: None  
 **Area**: Causal Inference  
-**Keywords**: Causal Discovery, Latent Variables, Galactic Archaeology, Structural Causal Models, Stellar Migration
+**Keywords**: Causal Discovery, Latent Variables, Galactic Archaeology, Structural Causal Models, Stellar Migration  
+**Web**: [https://en.papernotes.org/ICML2025/physics/causal_discovery_of_latent_variables_in_galactic_archaeology/](https://en.papernotes.org/ICML2025/physics/causal_discovery_of_latent_variables_in_galactic_archaeology/)  
 
 ## TL;DR
 

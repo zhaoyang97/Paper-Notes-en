@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 70fd7d6b926d34fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 70fd7d6b926d34fc
 **Code**: https://github.com/vpastorino/FIFO  
 **Area**: AIGC Detection / Summary Evaluation / Media Bias  
 **Keywords**: Framing bias, News summarization, LLM evaluation, XSum, Expert calibration  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/](https://en.papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/)  
 
 ## TL;DR
 This paper proposes FIFO, a method that uses an LLM jury with expert calibration to measure whether LLM news summaries introduce framing bias on XSum at scale. It finds that several high-capacity models exhibit higher proportions of framed expressions compared to human summary baselines.

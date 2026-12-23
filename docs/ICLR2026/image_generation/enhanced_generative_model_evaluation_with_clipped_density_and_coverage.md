@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93ac4cf35aaf122f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhanced Generative Model Evaluation with Clipped Density and Coverage
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cwOSdyuNh6](https://openreview.net/forum?id=cwOSdyuNh6)  
 **Code**: https://github.com/nicolassalvy/ClippedDensityCoverage  
 **Area**: Generative Model Evaluation / Image Generation  
-**Keywords**: Generative model evaluation, Fidelity, Coverage, Outlier robustness, Absolute interpretable metrics
+**Keywords**: Generative model evaluation, Fidelity, Coverage, Outlier robustness, Absolute interpretable metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/](https://en.papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/)  
 
 ## TL;DR
 This paper proposes Clipped Density and Clipped Coverage metrics for evaluating generative models. By clipping single-sample contributions, limiting the radius of outlier nearest-neighbor spheres, and performing linear calibration, fidelity and coverage scores are made robust against outliers and interpretable as the "equivalent proportion of good samples."

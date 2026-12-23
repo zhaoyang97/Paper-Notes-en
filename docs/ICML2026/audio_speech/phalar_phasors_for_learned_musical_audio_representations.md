@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 766e3f7d92c6cbf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhaLar: Phasors for Learned Musical Audio Representations
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03929](https://arxiv.org/abs/2605.03929)  
 **Code**: TBD  
 **Area**: Audio / Music Information Retrieval  
-**Keywords**: Phase Equivariance, Complex-valued Neural Networks, Audio Coherence, Stem Retrieval, Contrastive Learning
+**Keywords**: Phase Equivariance, Complex-valued Neural Networks, Audio Coherence, Stem Retrieval, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/](https://en.papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/)  
 
 ## TL;DR
 PhaLar achieves a 70% relative improvement over SOTA on musical stem retrieval tasks by projecting audio features onto the complex plane and leveraging phase equivariance—encoding temporal alignment as phase rotations via FFT. It uses only 44% of the competitor's parameters and achieves 7× training acceleration; it represents a fundamental paradigm shift from "phase invariance" to "phase equivariance."

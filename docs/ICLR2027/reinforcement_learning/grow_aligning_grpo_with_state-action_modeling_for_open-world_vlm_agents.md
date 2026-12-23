@@ -14,13 +14,17 @@ content_hash: d15b9d91d0f676bb
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.20246](https://arxiv.org/abs/2605.20246)  
 **OpenReview**: [https://openreview.net/forum?id=UTxsBmHmKL](https://openreview.net/forum?id=UTxsBmHmKL)  
 **Area**: Reinforcement Learning  
-**Keywords**: VLM agents, open-world reinforcement learning, GRPO, state-action decomposition, Minecraft
+**Keywords**: VLM agents, open-world reinforcement learning, GRPO, state-action decomposition, Minecraft  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/](https://en.papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/)  
 
 ## TL;DR
 GROW adapts Group Relative Policy Optimization (GRPO) to open-world vision-language model (VLM) agents by decomposing multi-turn rollout trajectories into discounted state-action samples and normalizing advantages within each rollout group, achieving SOTA success rates and step efficiency across over 800 Minecraft tasks and simulated Language Table manipulation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa7568ed392890ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/casl_curvature-augmented_self-supervised_learning_for_3d_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/casl_curvature-augmented_self-supervised_learning_for_3d_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # CASL: Curvature-Augmented Self-supervised Learning for 3D Anomaly Detection
 
 **Conference**: AAAI2026
 **arXiv**: [2511.12909](https://arxiv.org/abs/2511.12909)  
 **Code**: [GitHub](https://github.com/zyh16143998882/CASL)  
 **Area**: Others
-**Keywords**: 3D anomaly detection, self-supervised learning, curvature, point cloud, U-Net
+**Keywords**: 3D anomaly detection, self-supervised learning, curvature, point cloud, U-Net  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/casl_curvature-augmented_self-supervised_learning_for_3d_anomaly_detection/](https://en.papernotes.org/AAAI2026/object_detection/casl_curvature-augmented_self-supervised_learning_for_3d_anomaly_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3591e0bb407fa37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/scan_self-denoising_monte_carlo_annotation_for_robust_process_reward_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/scan_self-denoising_monte_carlo_annotation_for_robust_process_reward_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCAN: Self-Denoising Monte Carlo Annotation for Robust Process Reward Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16548](https://arxiv.org/abs/2509.16548)  
 **Code**: [Available](https://scan-prm.github.io)  
 **Area**: Image Restoration
-**Keywords**: Process Reward Model, Monte Carlo Estimation, Noisy Labels, Self-Denoising, Mathematical Reasoning
+**Keywords**: Process Reward Model, Monte Carlo Estimation, Noisy Labels, Self-Denoising, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/scan_self-denoising_monte_carlo_annotation_for_robust_process_reward_learning/](https://en.papernotes.org/NeurIPS2025/model_compression/scan_self-denoising_monte_carlo_annotation_for_robust_process_reward_learning/)  
 
 ## TL;DR
 

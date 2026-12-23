@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4da726291b785ab7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/deep_learning_based_estimation_of_blood_glucose_levels_from_multidirectional_scl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/deep_learning_based_estimation_of_blood_glucose_levels_from_multidirectional_scl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Learning Based Estimation of Blood Glucose Levels from Multidirectional Scleral Blood Vessel Imaging
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12715](https://arxiv.org/abs/2603.12715)  
 **Code**: Not open-sourced  
 **Area**: Medical Imaging  
-**Keywords**: Non-invasive blood glucose estimation, scleral blood vessel imaging, multi-view learning, Transformer fusion, MRFO feature optimization
+**Keywords**: Non-invasive blood glucose estimation, scleral blood vessel imaging, multi-view learning, Transformer fusion, MRFO feature optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/deep_learning_based_estimation_of_blood_glucose_levels_from_multidirectional_scl/](https://en.papernotes.org/CVPR2025/medical_imaging/deep_learning_based_estimation_of_blood_glucose_levels_from_multidirectional_scl/)  
 
 ## TL;DR
 

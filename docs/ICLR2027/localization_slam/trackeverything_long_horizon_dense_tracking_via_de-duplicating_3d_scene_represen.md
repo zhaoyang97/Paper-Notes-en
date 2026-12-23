@@ -14,6 +14,9 @@ content_hash: dc77130eab2325b7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=DmqCKGPSvS](https://openreview.net/forum?id=DmqCKGPSvS)  
 **Paper**: [Project Page](https://trackeverything.github.io/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Point Tracking, Dense Long-Horizon Tracking, Voxel De-Duplication, 3D WAFT, Dynamic Scene Representation
+**Keywords**: 3D Point Tracking, Dense Long-Horizon Tracking, Voxel De-Duplication, 3D WAFT, Dynamic Scene Representation  
+**Web**: [https://en.papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/](https://en.papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/)  
 
 ## TL;DR
 TrackEverything represents videos as persistent, voxel-de-duplicated 3D scene tracks in world coordinates—combining boundary voxel de-duplication, endpoint-before-trajectory static/dynamic decomposition, and 3D WAFT feature sampling—to become the first tracker capable of all-frame dense 3D tracking over 1000+ frames within 40 GB of GPU memory, outperforming all open-source all-frame dense baselines on TAPVid-3D short clips by over 20% APD-P while matching sparse SOTA on full-length videos.

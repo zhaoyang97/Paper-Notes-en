@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce8a94cc6b23c80a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/regionroute_regional_style_transfer_with_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/regionroute_regional_style_transfer_with_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegionRoute: Regional Style Transfer with Diffusion Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_RegionRoute_Regional_Style_Transfer_with_Diffusion_Model_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Image Editing / Style Transfer  
-**Keywords**: Regional Style Transfer, Attention Supervision, LoRA-MoE, Regional Style Editing Score, Diffusion Models
+**Keywords**: Regional Style Transfer, Attention Supervision, LoRA-MoE, Regional Style Editing Score, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/regionroute_regional_style_transfer_with_diffusion_model/](https://en.papernotes.org/CVPR2026/image_generation/regionroute_regional_style_transfer_with_diffusion_model/)  
 
 ## TL;DR
 RegionRoute supervises the attention map corresponding to "style words" in the diffusion model using binary masks of target objects during the training stage, binding style tokens with specific object regions. Consequently, it applies style only to a single object **without requiring any masks during inference**, achieving true regional style transfer. Additionally, it proposes the RSE-Score to simultaneously measure "whether the style inside the region is correct" and "whether the area outside the region is preserved."

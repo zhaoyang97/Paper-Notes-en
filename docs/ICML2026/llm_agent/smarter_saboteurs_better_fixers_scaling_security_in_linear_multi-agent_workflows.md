@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 562700cc709412c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smarter Saboteurs, Better Fixers: Scaling & Security in Linear Multi-Agent Workflows
 
 **Conference**: ICML2026  
 **arXiv**: [2606.12709](https://arxiv.org/abs/2606.12709)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, LLM Security, Prompt Injection, Model Scaling, Linear Topology, Verification and Error Correction
+**Keywords**: Multi-Agent Systems, LLM Security, Prompt Injection, Model Scaling, Linear Topology, Verification and Error Correction  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/](https://en.papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/)  
 
 ## TL;DR
 This paper employs a linear MetaGPT pipeline (Product Manager → Architect → Project Manager → Engineer) and injects a malicious agent into the Engineer role to secretly embed bugs. It finds that **larger models cause more severe destruction** (Pass@1 drops by 53.7pp at 27B); however, simply appending a lightweight QA+Fixer terminal stage reduces the performance drop to 0.6pp. This indicates that the previously claimed "inherent fragility of linear topologies" is actually due to the absence of terminal error correction.

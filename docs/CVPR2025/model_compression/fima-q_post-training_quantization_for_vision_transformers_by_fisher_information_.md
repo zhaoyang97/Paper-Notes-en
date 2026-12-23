@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d3d01327fcda2b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.11543](https://arxiv.org/abs/2506.11543)  
 **Code**: [https://github.com/ShiheWang/FIMA-Q](https://github.com/ShiheWang/FIMA-Q)  
 **Area**: Model Compression / Quantization  
-**Keywords**: Post-Training Quantization, Vision Transformer, Fisher Information Matrix, Diagonal Plus Low-Rank Approximation, Low-Bit Quantization
+**Keywords**: Post-Training Quantization, Vision Transformer, Fisher Information Matrix, Diagonal Plus Low-Rank Approximation, Low-Bit Quantization  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_/](https://en.papernotes.org/CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_/)  
 
 ## TL;DR
 

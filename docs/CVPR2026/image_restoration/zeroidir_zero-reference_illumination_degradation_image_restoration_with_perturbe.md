@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d75bb72e15293dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeroIDIR: Zero-Reference Illumination Degradation Image Restoration with Perturbed Consistency Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.11435](https://arxiv.org/abs/2605.11435)  
 **Code**: https://github.com/JianghaiSCU/ZeroIDIR (Available)  
 **Area**: Image Restoration / Low-light Enhancement / Diffusion Models  
-**Keywords**: Zero-reference, Illumination degradation restoration, Adaptive Gamma correction, Perturbed consistency diffusion, Retinex
+**Keywords**: Zero-reference, Illumination degradation restoration, Adaptive Gamma correction, Perturbed consistency diffusion, Retinex  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/](https://en.papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/)  
 
 ## TL;DR
 ZeroIDIR decomposes illumination degradation image restoration into two steps: "Adaptive Illumination Correction + Diffusion Reconstruction." **It is trained exclusively on degraded images without any reference images or paired data**. First, the Adaptive Gamma Correction Module (AGCM) shifts the exposure to a natural distribution. Then, this corrected result is treated as an intermediate noise state and fed into the Perturbed Consistency Diffusion Model (PCDM) for detail refinement and denoising. It achieves leading performance among unsupervised methods and shows generalization to unseen scenes that even surpasses supervised methods.

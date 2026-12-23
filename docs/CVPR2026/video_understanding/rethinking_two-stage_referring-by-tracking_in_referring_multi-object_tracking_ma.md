@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 422886439ed2979c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexHook: Rethinking Two-Stage Referring-by-Tracking in RMOT
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.07516](https://arxiv.org/abs/2503.07516)  
 **Code**: [GitHub](https://github.com/buptLwz/FlexHook)  
 **Area**: Video Understanding  
-**Keywords**: Referring Multi-Object Tracking, Two-Stage RBT, Sampling-based Feature Construction, Pairwise Correspondence Decoding, Language Conditioning Enhancement
+**Keywords**: Referring Multi-Object Tracking, Two-Stage RBT, Sampling-based Feature Construction, Pairwise Correspondence Decoding, Language Conditioning Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/](https://en.papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/)  
 
 ## TL;DR
 Ours proposes FlexHook, a novel two-stage Referring-by-Tracking framework that redefines feature construction through a sampling-based Conditioning Hook (C-Hook) and replaces CLIP cosine similarity matching with a Pairwise Correspondence Decoder (PCD), making a two-stage method fully surpass current state-of-the-art (SOTA) one-stage methods for the first time.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ac56ce6b9e2b0f76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kevin: Multi-Turn RL for Generating CUDA Kernels
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ac56ce6b9e2b0f76
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / LLM Code Generation  
 **Keywords**: Multi-turn RL, CUDA Kernel Generation, GRPO, Verifiable Rewards, Test-time Scaling, Reward Hacking  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/](https://en.papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/)  
 
 ## TL;DR
 This work models the inherently iterative engineering task of "writing GPU kernels" as a multi-turn RL problem. It enables credit assignment within each generation-execution-refinement cycle. Kevin, the first model optimized for CUDA kernels via multi-turn RL, improves accuracy from 56% to 82% and average speedup from 0.53x to 1.10x, surpassing frontier models such as o4-mini.

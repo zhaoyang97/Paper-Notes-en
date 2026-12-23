@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0845582e795786de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Write Where It Matters: Policy-Guided Watermarks for 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Write_Where_It_Matters_Policy-Guided_Watermarks_for_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: 3D Gaussian Splatting, Digital Watermarking, Reinforcement Learning, Copyright Protection, Scaffold-GS
+**Keywords**: 3D Gaussian Splatting, Digital Watermarking, Reinforcement Learning, Copyright Protection, Scaffold-GS  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 This work reformulates "embedding copyright watermarks into 3D Gaussian scenes" as a Markov Decision Process (MDP). A lightweight policy network determines "where to write and how much to update" on a per-anchor basis. The policy is trained using a joint reward based on rendering invisibility and distortion-resistant decoding. At a cost of approximately 9 minutes per scene, this method achieves state-of-the-art (SOTA) bit accuracy and rendering fidelity across three datasets: Blender, LLFF, and Mip-NeRF 360.

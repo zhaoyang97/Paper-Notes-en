@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25efb6905efe243e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/interchangeable_token_embeddings_for_extendable_vocabulary_and_alpha-equivalence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/interchangeable_token_embeddings_for_extendable_vocabulary_and_alpha-equivalence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interchangeable Token Embeddings for Extendable Vocabulary and Alpha-Equivalence
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.17161](https://arxiv.org/abs/2410.17161)  
 **Code**: [necrashter.github.io/interchangeable-token-embeddings](https://necrashter.github.io/interchangeable-token-embeddings)  
 **Area**: LLM/NLP  
-**Keywords**: Interchangeable token embeddings, vocabulary expansion, Alpha-equivalence, formal reasoning, Transformer
+**Keywords**: Interchangeable token embeddings, vocabulary expansion, Alpha-equivalence, formal reasoning, Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/interchangeable_token_embeddings_for_extendable_vocabulary_and_alpha-equivalence/](https://en.papernotes.org/ICML2025/llm_nlp/interchangeable_token_embeddings_for_extendable_vocabulary_and_alpha-equivalence/)  
 
 ## TL;DR
 

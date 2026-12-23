@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c5f19c79c6258bfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # HPFF: Hierarchical Locally Supervised Learning with Patch Feature Fusion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05638](https://arxiv.org/abs/2407.05638)  
 **Code**: [https://github.com/Zeudfish/HPFF](https://github.com/Zeudfish/HPFF)  
 **Area**: Other  
-**Keywords**: Local learning, gradient isolation, hierarchical supervision, Patch Feature Fusion, biological plausibility
+**Keywords**: Local learning, gradient isolation, hierarchical supervision, Patch Feature Fusion, biological plausibility  
+**Web**: [https://en.papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/](https://en.papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/)  
 
 ## TL;DR
 

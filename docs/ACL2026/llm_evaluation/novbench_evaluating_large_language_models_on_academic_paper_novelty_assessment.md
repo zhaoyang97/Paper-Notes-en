@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8968a883f3a0cb41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment
 
 **Conference**: ACL2026  
 **arXiv**: [2604.11543](https://arxiv.org/abs/2604.11543)  
 **Code**: https://github.com/njust-winchy/llm4novelty  
 **Area**: AIGC Detection / Automated Peer Review / Academic Text Evaluation  
-**Keywords**: Academic Novelty Assessment, Automated Peer Review, LLM Evaluation, Review Text Generation, Semantic Evaluation Metrics
+**Keywords**: Academic Novelty Assessment, Automated Peer Review, LLM Evaluation, Review Text Generation, Semantic Evaluation Metrics  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/](https://en.papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/)  
 
 ## TL;DR
 NovBench pairs "novelty claims in paper introductions" with "textual novelty evaluations from reviewers" to create a benchmark of 1,684 samples. Using four dimensions—Relevance, Correctness, Coverage, and Clarity—it systematically reveals that while current general-purpose and specialized LLMs can generate fluent evaluations, they still struggle to truly understand and comprehensively judge academic novelty.

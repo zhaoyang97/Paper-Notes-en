@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a25a76a5d2824330
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/finrpt_dataset_evaluation_system_and_llm-based_multi-agent_framework_for_equity_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/finrpt_dataset_evaluation_system_and_llm-based_multi-agent_framework_for_equity_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinRpt: Dataset, Evaluation System and LLM-based Multi-agent Framework for Equity Research Report Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07322](https://arxiv.org/abs/2511.07322)  
 **Code**: [https://github.com/jinsong8/FinRpt](https://github.com/jinsong8/FinRpt)  
 **Area**: LLM Agent  
-**Keywords**: Equity research report generation, multi-agent framework, financial dataset, evaluation system, report enhancement
+**Keywords**: Equity research report generation, multi-agent framework, financial dataset, evaluation system, report enhancement  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/finrpt_dataset_evaluation_system_and_llm-based_multi-agent_framework_for_equity_/](https://en.papernotes.org/AAAI2026/llm_agent/finrpt_dataset_evaluation_system_and_llm-based_multi-agent_framework_for_equity_/)  
 
 ## TL;DR
 This paper is the first to systematically define the task of automated Equity Research Report (ERR) generation. It constructs the FinRpt dataset (6,825 high-quality bilingual reports integrating 7 categories of financial data), proposes an 11-metric evaluation framework, and designs the FinRpt-Gen generation framework with 9 collaborative agents featuring a three-stage enhancement pipeline (rating correction / expert review / language polishing). Human evaluation shows that generated reports approach expert-written quality.

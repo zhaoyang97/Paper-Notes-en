@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bcf470b4d6ad335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseSplat: Towards Applicable Feed-Forward 3D Gaussian Splatting with Pixel-Unaligned Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SparseSplat_Towards_Applicable_Feed-Forward_3D_Gaussian_Splatting_with_Pixel-Unaligned_Prediction_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://victkk.github.io/SparseSplat-page/) (Public GitHub not yet available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward 3DGS, novel view synthesis, adaptive sampling, information entropy, point cloud network
+**Keywords**: Feed-forward 3DGS, novel view synthesis, adaptive sampling, information entropy, point cloud network  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/)  
 
 ## TL;DR
 SparseSplat is the first feed-forward 3DGS model capable of **adaptively allocating Gaussian density** based on scene structure and local informational richness. It replaces the "one Gaussian per pixel" paradigm with Shannon entropy-based probabilistic sampling to generate sparse anchors, and then utilizes a KNN prediction head operating on 3D local neighborhoods to regress Gaussian attributes. Ultimately, it achieves comparable rendering quality using only 22% of the Gaussians of DepthSplat (150k vs. 688k), while enabling seamless adjustability of sparsity between 10k and 150k Gaussians with a single model.

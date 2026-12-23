@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eae08e73ffb69d52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/) for clean math rendering, diagrams, and cross-venue search.
+
 # DVLO: Deep Visual-LiDAR Odometry with Local-to-Global Feature Fusion and Bi-directional Structure Alignment
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.18274](https://arxiv.org/abs/2403.18274)  
 **Code**: [IRMVLab/DVLO](https://github.com/IRMVLab/DVLO)  
 **Area**: Autonomous Driving  
-**Keywords**: Visual-LiDAR Odometry, Multi-Modal Fusion, Clustering-based Fusion, Bi-Directional Structure Alignment, Scene Flow
+**Keywords**: Visual-LiDAR Odometry, Multi-Modal Fusion, Clustering-based Fusion, Bi-Directional Structure Alignment, Scene Flow  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/](https://en.papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/)  
 
 ## TL;DR
 

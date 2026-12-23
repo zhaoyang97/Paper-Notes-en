@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30ab0450eabbd53c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/maestro_adaptive_sparse_attention_and_robust_learning_for_multimodal_dynamic_tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/maestro_adaptive_sparse_attention_and_robust_learning_for_multimodal_dynamic_tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAESTRO: Adaptive Sparse Attention and Robust Learning for Multimodal Dynamic Time Series
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.25278](https://arxiv.org/abs/2509.25278)  
 **Code**: [GitHub](https://github.com/payalmohapatra/MAESTRO)  
 **Area**: Time Series
-**Keywords**: Multimodal time series, sparse attention, mixture of experts, missing modality, sensor fusion
+**Keywords**: Multimodal time series, sparse attention, mixture of experts, missing modality, sensor fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/maestro_adaptive_sparse_attention_and_robust_learning_for_multimodal_dynamic_tim/](https://en.papernotes.org/NeurIPS2025/time_series/maestro_adaptive_sparse_attention_and_robust_learning_for_multimodal_dynamic_tim/)  
 
 ## TL;DR
 

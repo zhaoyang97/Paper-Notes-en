@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 49963841f0e0278f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/graphnarrator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/graphnarrator/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphNarrator: Generating Textual Explanations for Graph Neural Networks
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 49963841f0e0278f
 **Code**: None  
 **Area**: Graph Learning  
 **Keywords**: GNN Explainability, Natural Language Explanation, Text-Attributed Graphs, Expert Iteration, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/graphnarrator/](https://en.papernotes.org/ACL2025/graph_learning/graphnarrator/)  
 
 ## TL;DR
 

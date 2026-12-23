@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 484b3ff26b07fa6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Constrained Flow Matching: Sampling Generative Models with Hard Constraints
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04171](https://arxiv.org/abs/2506.04171)  
 **Code**: [Python](https://github.com/cpfpengfei/PCFM) / [Julia](https://github.com/utkarsh530/PCFM.jl)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Flow Matching, Physical Constraints, Hard Constraint Satisfaction, PDE Solving, Zero-Shot Inference
+**Keywords**: Flow Matching, Physical Constraints, Hard Constraint Satisfaction, PDE Solving, Zero-Shot Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/](https://en.papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/)  
 
 ## TL;DR
 This paper proposes Physics-Constrained Flow Matching (PCFM), a zero-shot inference framework that enforces arbitrary nonlinear equality constraints to machine precision during sampling from pretrained flow matching models. The framework alternates among forward shooting with projection, OT-interpolation backward updates, and relaxed penalty correction at each sub-step, achieving up to 99.5% improvement over baselines on PDE problems involving shocks and discontinuities.

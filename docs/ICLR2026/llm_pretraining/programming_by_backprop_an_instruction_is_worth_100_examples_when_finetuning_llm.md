@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3ae1ffda0737d78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Programming by Backprop: An Instruction is Worth 100 Examples when Finetuning LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y1OWj26FCo](https://openreview.net/forum?id=y1OWj26FCo)  
 **Code**: https://github.com/jonathan-cook235/Programming-by-Backprop  
 **Area**: LLM Training / Continual Pre-training / Implicit Learning  
-**Keywords**: Declarative knowledge, procedural knowledge, training curriculum, sample efficiency, data safety
+**Keywords**: Declarative knowledge, procedural knowledge, training curriculum, sample efficiency, data safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/](https://en.papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/)  
 
 ## TL;DR
 The paper proposes Programming by Backprop (PBB)—a two-stage training curriculum that allows LLMs to "compile" corresponding executable behaviors into weights using only "declarative instructions" (such as a Python source code snippet or a set of grammar rules) in the training data, without providing execution examples. Experiments demonstrate that a single instruction can be worth up to 100 execution samples, and this phenomenon has direct implications for data governance and safety.

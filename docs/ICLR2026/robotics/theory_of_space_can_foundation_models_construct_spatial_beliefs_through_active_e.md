@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 81153650b611e728
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/theory_of_space_can_foundation_models_construct_spatial_beliefs_through_active_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/theory_of_space_can_foundation_models_construct_spatial_beliefs_through_active_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07055](https://arxiv.org/abs/2602.07055)  
 **Code**: [GitHub](https://github.com/mll-lab-nu/Theory-of-Space)  
 **Area**: Spatial Intelligence / Embodied AI  
-**Keywords**: Theory of Space, active exploration, spatial belief, cognitive map, partial observability, belief inertia
+**Keywords**: Theory of Space, active exploration, spatial belief, cognitive map, partial observability, belief inertia  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/theory_of_space_can_foundation_models_construct_spatial_beliefs_through_active_e/](https://en.papernotes.org/ICLR2026/robotics/theory_of_space_can_foundation_models_construct_spatial_beliefs_through_active_e/)  
 
 ## TL;DR
 

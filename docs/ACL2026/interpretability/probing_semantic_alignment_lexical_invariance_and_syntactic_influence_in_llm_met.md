@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4dc41c2600f06f71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Semantic Alignment, Lexical Invariance, and Syntactic Influence in LLM Metaphor Processing
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 4dc41c2600f06f71
 **Code**: None (Diagnostic analysis paper)  
 **Area**: Interpretability / Probing Analysis / Metaphor Processing  
 **Keywords**: Metaphor processing, geometric probing, lexical invariance, syntactic perturbation, diagnostic analysis  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/](https://en.papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/)  
 
 ## TL;DR
 This is a diagnostic analysis paper: instead of competing for performance, the authors probe LLM metaphor processing from three complementary dimensions—**semantic property alignment, lexical invariance, and syntactic influence**. They find that "high scores on metaphor benchmarks" may stem from heterogeneous shallow signals (semantic drift + stable lexical anchors + heuristic sensitivity to syntactic irregularities) rather than robust integrated semantic understanding.

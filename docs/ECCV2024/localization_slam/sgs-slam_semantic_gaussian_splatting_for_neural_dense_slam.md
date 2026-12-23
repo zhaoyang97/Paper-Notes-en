@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4435e5b5585f5efc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGS-SLAM: Semantic Gaussian Splatting for Neural Dense SLAM
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.03246](https://arxiv.org/abs/2402.03246)  
 **Code**: [GitHub](https://github.com/ShuhongLL/SGS-SLAM)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: SLAM, 3D Gaussian Splatting, Semantic Segmentation, Dense Reconstruction, Real-time Rendering
+**Keywords**: SLAM, 3D Gaussian Splatting, Semantic Segmentation, Dense Reconstruction, Real-time Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/](https://en.papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/)  
 
 ## TL;DR
 

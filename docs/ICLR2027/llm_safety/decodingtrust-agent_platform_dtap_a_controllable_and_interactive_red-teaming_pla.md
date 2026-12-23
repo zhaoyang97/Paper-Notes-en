@@ -14,6 +14,9 @@ date: 2026-12-18
 content_hash: de9ac72ab7a68179
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/) for clean math rendering, diagrams, and cross-venue search.
+
 # DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: de9ac72ab7a68179
 **OpenReview**: [https://openreview.net/forum?id=q1jd5DsPfx](https://openreview.net/forum?id=q1jd5DsPfx)  
 **Code**: [https://decodingtrust-agent.com](https://decodingtrust-agent.com)  
 **Area**: LLM Safety  
-**Keywords**: Agent Red-Teaming, Prompt Injection, Tool Poisoning, Controllable Simulation Platform, Safety Benchmark
+**Keywords**: Agent Red-Teaming, Prompt Injection, Tool Poisoning, Controllable Simulation Platform, Safety Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/](https://en.papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/)  
 
 ## TL;DR
 This paper introduces DTap, a controllable and interactive full-stack red-teaming simulation platform spanning 14 high-stakes domains and 50+ real-world applications, together with an autonomous red-teaming agent (DTap-Red) and a 6,682-task policy-grounded benchmark (DTap-Bench), revealing high vulnerability across frontier agent frameworks (up to 55.7% indirect ASR and 59.6% direct ASR) and showing that harness engineering is a primary bottleneck in agent security.

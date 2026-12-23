@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cd8e90b0b50bb6fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/targeted_exploration_via_unified_entropy_control_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/targeted_exploration_via_unified_entropy_control_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Targeted Exploration via Unified Entropy Control for Reinforcement Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14646](https://arxiv.org/abs/2604.14646)  
 **Code**: [GitHub](https://github.com/597358816/UEC-RL)  
 **Area**: Multimodal VLM  
-**Keywords**: Entropy Control, GRPO, Exploration Strategy, Reinforcement Learning, Reasoning Enhancement
+**Keywords**: Entropy Control, GRPO, Exploration Strategy, Reinforcement Learning, Reasoning Enhancement  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/targeted_exploration_via_unified_entropy_control_for_reinforcement_learning/](https://en.papernotes.org/ACL2026/reinforcement_learning/targeted_exploration_via_unified_entropy_control_for_reinforcement_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a151f14472949e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Frame: Generating 360° Panoramic Videos from Perspective Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.07940](https://arxiv.org/abs/2504.07940)  
 **Code**: None (project page available)  
 **Area**: Video Understanding / Video Generation
-**Keywords**: 360° video generation, video outpainting, diffusion model, panoramic video, view synthesis
+**Keywords**: 360° video generation, video outpainting, diffusion model, panoramic video, view synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/](https://en.papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/)  
 
 ## TL;DR
 

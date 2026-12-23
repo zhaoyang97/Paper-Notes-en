@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0603369c740f5ca5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyEdit++: Adaptive Long-Form Knowledge Editing via Bayesian Surprise
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 0603369c740f5ca5
 **Code**: The paper claims GitHub availability, though the local cache does not include a specific URL  
 **Area**: LLM (Other)  
 **Keywords**: Bayesian Surprise, Adaptive Chunking, Long-form Knowledge Editing, Structural Independence, Causal Locality  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/](https://en.papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/)  
 
 ## TL;DR
 AnyEdit++ utilizes token-level Bayesian Surprise to identify semantic transition points in long-form text, replacing the fixed-window segmentation of AnyEdit with structure-aware Bayes-Chunk. It achieves stable improvements in BLEU and BERT Score across long-form knowledge editing tasks such as mathematics, code, news, and poetry.

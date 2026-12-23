@@ -12,6 +12,9 @@ tags:
   - "Mixed Degradation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPERA: An Agent for Image Restoration with End-to-End Joint Planning–Execution Optimization
 
 **Conference**: NeurIPS 2026  
@@ -19,6 +22,7 @@ tags:
 **Code**: [https://github.com/xsyshuishui/Opera](https://github.com/xsyshuishui/Opera)  
 **Area**: Image Restoration  
 **Keywords**: Image Restoration, Agentic Systems, Joint Planning-Execution Optimization, Reinforcement Learning, Mixed Degradation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/](https://en.papernotes.org/NeurIPS2026/image_restoration/opera_an_agent_for_image_restoration_with_end-to-end_joint_planningexecution_opt/)  
 
 ## TL;DR
 OPERA overcomes the limitations of existing restoration agents that rely on constrained greedy planning and static tools by jointly optimizing global plan generation via GRPO reinforcement learning and end-to-end co-training of cascaded restoration tools, significantly outperforming all-in-one models and agent baselines across complex mixed degradations.

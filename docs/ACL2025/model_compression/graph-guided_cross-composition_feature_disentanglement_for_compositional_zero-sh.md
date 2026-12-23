@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee513cd9d7459555
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/graph-guided_cross-composition_feature_disentanglement_for_compositional_zero-sh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/graph-guided_cross-composition_feature_disentanglement_for_compositional_zero-sh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-guided Cross-composition Feature Disentanglement for Compositional Zero-shot Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.09786](https://arxiv.org/abs/2408.09786)  
 **Code**: [Available](https://github.com/zhurunkai/DCDA)  
 **Area**: Other  
-**Keywords**: compositional zero-shot learning, CLIP adapter, feature disentanglement, graph neural network, cross-attention
+**Keywords**: compositional zero-shot learning, CLIP adapter, feature disentanglement, graph neural network, cross-attention  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/graph-guided_cross-composition_feature_disentanglement_for_compositional_zero-sh/](https://en.papernotes.org/ACL2025/model_compression/graph-guided_cross-composition_feature_disentanglement_for_compositional_zero-sh/)  
 
 ## TL;DR
 

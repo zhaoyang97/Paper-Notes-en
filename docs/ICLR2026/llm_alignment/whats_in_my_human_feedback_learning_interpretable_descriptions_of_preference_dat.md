@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61f0e69ad45e3acc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # What's In My Human Feedback? Learning Interpretable Descriptions of Preference Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sC6A1bFDUt](https://openreview.net/forum?id=sC6A1bFDUt)  
 **Code**: https://github.com/rmovva/wimhf (Available)  
 **Area**: Alignment RLHF / Interpretability / Preference Data Analysis  
-**Keywords**: Preference Data, Sparse Autoencoders, RLHF, Interpretable Features, Data Sanitation
+**Keywords**: Preference Data, Sparse Autoencoders, RLHF, Interpretable Features, Data Sanitation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/](https://en.papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/)  
 
 ## TL;DR
 WIMHF uses Sparse Autoencoders (SAEs) on the "embedding difference between two candidate responses" to learn a small set of human-readable features. It then quantifies the impact of each feature on preference labels using logistic regression. This process automatically characterizes what a preference dataset "can measure" and what "annotators actually prefer" without pre-defined hypotheses, providing controllable levers for data sanitation and personalization.

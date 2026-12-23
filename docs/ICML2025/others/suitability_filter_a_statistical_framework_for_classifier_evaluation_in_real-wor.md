@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cf8bc8dde306cca9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Suitability Filter: A Statistical Framework for Classifier Evaluation in Real-World Settings
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22356](https://arxiv.org/abs/2505.22356)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: classifier evaluation, covariate shift, deployment safety, hypothesis testing, suitability signals
+**Keywords**: classifier evaluation, covariate shift, deployment safety, hypothesis testing, suitability signals  
+**Web**: [https://en.papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/](https://en.papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/)  
 
 ## TL;DR
 This paper proposes the Suitability Filter framework, which leverages "suitability signals" from model outputs to detect classifier performance degradation on unlabeled user data, determining whether the accuracy has dropped significantly compared to the test set via statistical hypothesis testing.

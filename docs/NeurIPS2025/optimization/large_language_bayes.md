@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e76ea5a96478fb9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/large_language_bayes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/large_language_bayes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Bayes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.14025](https://arxiv.org/abs/2504.14025)  
 **Code**: To be confirmed  
 **Area**: Optimization
-**Keywords**: LLM, Bayesian inference, probabilistic programming, model averaging, Stan, joint distribution
+**Keywords**: LLM, Bayesian inference, probabilistic programming, model averaging, Stan, joint distribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/large_language_bayes/](https://en.papernotes.org/NeurIPS2025/optimization/large_language_bayes/)  
 
 ## TL;DR
 This work mathematically "glues" an LLM and a probabilistic programming language (PPL/Stan) into a joint distribution $p(z,x,m|t) = p(m|t)_{\text{LLM}} \cdot p(z,x|m)_{\text{PPL}}$. Given only an informal problem description and data, the system automatically samples candidate formal models from the LLM, performs Bayesian inference within each model, and produces a marginal-likelihood-weighted model average — requiring no user-written probabilistic model.

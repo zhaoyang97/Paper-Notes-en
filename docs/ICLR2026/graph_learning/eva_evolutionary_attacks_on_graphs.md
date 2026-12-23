@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: a96206aa342dbdb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvA: Evolutionary Attacks on Graphs
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: a96206aa342dbdb3
 **Code**: [github.com/UoC-tail/EvA](https://github.com/UoC-tail/EvA)  
 **Area**: Graph Learning / Graph Adversarial Attack / Evolutionary Algorithms  
 **Keywords**: GNN, Adversarial Attack, Evolutionary Algorithms, Combinatorial Optimization, Black-box Attack, Conformal Prediction, Robustness Certificates  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/](https://en.papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/)  
 
 ## TL;DR
 Ours utilizes a carefully designed genetic algorithm to search for adversarial perturbations directly in the discrete edge-flip space, bypassing gradient relaxation and differentiable proxy losses. It achieves an average accuracy drop of ~11% more than the SOTA PRBCD in node classification attacks and implements the first graph structural attacks on conformal prediction and robustness certificates.

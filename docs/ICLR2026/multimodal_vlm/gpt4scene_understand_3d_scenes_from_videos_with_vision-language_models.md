@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 46dcf61f32a98ef7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/gpt4scene_understand_3d_scenes_from_videos_with_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/gpt4scene_understand_3d_scenes_from_videos_with_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPT4Scene: Understand 3D Scenes from Videos with Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 46dcf61f32a98ef7
 **Code**: TBD  
 **Area**: Multimodal Vision-Language Models / 3D Scene Understanding  
 **Keywords**: VLM, 3D Scene Understanding, Visual Prompting, Bird's Eye View (BEV), Spatio-Temporal Object Markers, ScanNet  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/gpt4scene_understand_3d_scenes_from_videos_with_vision-language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/gpt4scene_understand_3d_scenes_from_videos_with_vision-language_models/)  
 
 ## TL;DR
 Without modifying the VLM architecture or introducing point cloud modalities, this work augments 2D vision-language models with 3D indoor scene understanding capabilities using only a visual prompting paradigm consisting of "videos + reconstructed Bird’s Eye Views (BEV) + cross-frame consistent object ID markers." It achieves SOTA performance in both zero-shot and fine-tuning settings.

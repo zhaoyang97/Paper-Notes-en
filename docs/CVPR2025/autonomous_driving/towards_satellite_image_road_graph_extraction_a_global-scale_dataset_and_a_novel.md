@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 845de602e18e6ef8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/towards_satellite_image_road_graph_extraction_a_global-scale_dataset_and_a_novel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/towards_satellite_image_road_graph_extraction_a_global-scale_dataset_and_a_novel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Satellite Image Road Graph Extraction: A Global-Scale Dataset and A Novel Method
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16733](https://arxiv.org/abs/2411.16733)  
 **Code**: [https://github.com/earth-insights/samroadplus](https://github.com/earth-insights/samroadplus)  
 **Area**: Autonomous Driving/Remote Sensing  
-**Keywords**: Road Graph Extraction, Satellite Imagery, Global-Scale Dataset, Graph Connection Prediction, SAM
+**Keywords**: Road Graph Extraction, Satellite Imagery, Global-Scale Dataset, Graph Connection Prediction, SAM  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/towards_satellite_image_road_graph_extraction_a_global-scale_dataset_and_a_novel/](https://en.papernotes.org/CVPR2025/autonomous_driving/towards_satellite_image_road_graph_extraction_a_global-scale_dataset_and_a_novel/)  
 
 ## TL;DR
 

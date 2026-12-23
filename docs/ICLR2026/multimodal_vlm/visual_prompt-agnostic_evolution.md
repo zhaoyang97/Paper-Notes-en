@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d5abb541d73c4f7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Prompt-Agnostic Evolution
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: d5abb541d73c4f7b
 **Code**: [reeive/PAE](https://github.com/reeive/PAE)  
 **Area**: Multimodal VLM  
 **Keywords**: Visual Prompt Tuning, Vision Transformer, Parameter-Efficient Fine-Tuning, Koopman Operator, Frequency Domain Initialization, Lyapunov Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/)  
 
 ## TL;DR
 The authors propose Prompt-Agnostic Evolution (PAE), which accelerates VPT convergence (average 1.41× speedup) and improves accuracy by 1–3% across 25 datasets through frequency-aware task initialization (MPA) and cross-layer prompt correlation via the Koopman-Lyapunov discrete dynamical system (KLD). It is plug-and-play for various VPT variants with zero inference overhead.

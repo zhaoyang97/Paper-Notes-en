@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d9d34e06fc1d24ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical and Structural Identifiability in Representation Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wa3cfE3Iay](https://openreview.net/forum?id=Wa3cfE3Iay)  
 **Area**: Representation Learning Theory / Identifiability  
-**Keywords**: Identifiability, Representation Learning, ICA, Disentanglement, Near-Isometry
+**Keywords**: Identifiability, Representation Learning, ICA, Disentanglement, Near-Isometry  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/](https://en.papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/)  
 
 ## TL;DR
 This paper decomposes "representation stability" into two independent concepts: statistical identifiability (consistent representations across multiple retraining sessions) and structural identifiability (representations aligned to true generative factors). It proposes a "near-identifiability" definition with error tolerance $\epsilon$ and proves statistical $\epsilon$-near-identifiability for a class of models with non-linear decoders (e.g., MAE, supervised learners, GPT intermediate layers). It indicates that using linear ICA to post-process the latent space eliminates residual linear uncertainty, yielding a minimalist "recipe" for disentanglement. This approach achieves SOTA on synthetic disentanglement benchmarks using a vanilla autoencoder and separates biological variation from batch effects in biological foundation models.

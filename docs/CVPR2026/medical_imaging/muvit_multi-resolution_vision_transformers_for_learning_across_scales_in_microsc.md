@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b8458f76dca6e55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuViT: Multi-Resolution Vision Transformers for Learning Across Scales in Microscopy
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.24222](https://arxiv.org/abs/2602.24222)  
 **Code**: [github.com/weigertlab/muvit](https://github.com/weigertlab/muvit)  
 **Area**: Medical Imaging  
-**Keywords**: Multi-resolution, Vision Transformer, RoPE, Microscopy images, Semantic segmentation
+**Keywords**: Multi-resolution, Vision Transformer, RoPE, Microscopy images, Semantic segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/](https://en.papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/)  
 
 ## TL;DR
 

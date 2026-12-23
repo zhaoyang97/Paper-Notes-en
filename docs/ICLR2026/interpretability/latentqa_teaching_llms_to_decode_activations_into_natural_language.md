@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cbacebf38e9eafac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # LatentQA: Teaching LLMs to Decode Activations Into Natural Language
 
 **Conference**: ICLR 2026  
 **Code**: https://latentqa.github.io  
 **Area**: Interpretability / Representation Probing  
 **Keywords**: LatentQA, Activation Decoding, Representation Probing, Model Steering, Interpretability, instruction tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/](https://en.papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/)  
 
 ## TL;DR
 This paper reframes "understanding model activations" as an open-ended question-answering task, LatentQA. Given an activation and a natural language question, a fine-tuned decoder LLM answers directly in natural language. This enables both "reading" activations (monitoring) and "writing" to activations (steering) using gradients backpropagated from natural language-described losses.

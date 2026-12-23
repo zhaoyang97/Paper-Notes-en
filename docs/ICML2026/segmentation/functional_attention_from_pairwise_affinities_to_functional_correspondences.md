@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac72ad66e840f81b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Functional Attention: From Pairwise Affinities to Functional Correspondences
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31559](https://arxiv.org/abs/2605.31559)  
 **Code**: https://github.com/xjffff/FUNCATTN  
 **Area**: Scientific Computing / Operator Learning / Attention Mechanism  
-**Keywords**: Operator learning, functional mapping, spectral attention, PDE solving, geometric correspondence
+**Keywords**: Operator learning, functional mapping, spectral attention, PDE solving, geometric correspondence  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/](https://en.papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/)  
 
 ## TL;DR
 This paper reinterprets softmax attention in Transformers as a "least-squares linear operator between two learned functional bases." Borrowing the idea of functional maps from shape matching, it compresses the $n \times n$ pairwise affinity matrix into a $k \times k$ compact spectral operator, achieving SOTA performance in PDE solving, 3D point cloud segmentation, and OOD generalization simultaneously.

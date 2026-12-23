@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44e6c20dc870edf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # GigaChat Family: Efficient Russian Language Modeling Through Mixture of Experts Architecture
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.09440](https://arxiv.org/abs/2506.09440)  
 **Code**: [https://huggingface.co/ai-sage](https://huggingface.co/ai-sage) (Available, open-source model)  
 **Area**: LLM Efficiency  
-**Keywords**: Mixture of Experts, Russian LLM, Pre-training, Tokenizer Optimization, DPO
+**Keywords**: Mixture of Experts, Russian LLM, Pre-training, Tokenizer Optimization, DPO  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/](https://en.papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/)  
 
 ## TL;DR
 Introduces the GigaChat family—the first MoE-architecture LLM family designed and pre-trained from scratch for the Russian language. It includes base and instruction-tuned models with 20B total and 3.3B active parameters, achieving SOTA performance among models of the same scale on Russian benchmarks, with a training speed $2\times$ faster than dense models of equivalent capacity and a 40% reduction in inference latency.

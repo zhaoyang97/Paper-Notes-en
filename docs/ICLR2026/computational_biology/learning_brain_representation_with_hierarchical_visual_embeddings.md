@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5c5655e01f3487a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/learning_brain_representation_with_hierarchical_visual_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/learning_brain_representation_with_hierarchical_visual_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Brain Representation with Hierarchical Visual Embeddings
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5c5655e01f3487a6
 **Code**: TBD  
 **Area**: Neuroscience / Visual Brain Decoding / Cross-modal Alignment  
 **Keywords**: Brain signal decoding, EEG/MEG, Hierarchical visual representation, Contrastive learning, Fusion Prior, Diffusion reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/learning_brain_representation_with_hierarchical_visual_embeddings/](https://en.papernotes.org/ICLR2026/computational_biology/learning_brain_representation_with_hierarchical_visual_embeddings/)  
 
 ## TL;DR
 This work constructs a "hierarchical visual representation" as an alignment target by combining multiple pre-trained visual encoders with different inductive biases (CLIP semantics + VAE pixels). A Fusion Prior, pre-trained on large-scale images, is employed to stably map fused features to diffusion conditions. This allows EEG/MEG brain signals to align with both high-level semantics and low-level pixels, balancing zero-shot retrieval accuracy and reconstruction fidelity.

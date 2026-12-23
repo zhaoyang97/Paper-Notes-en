@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1654b8503285cc6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/gamba_mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/gamba_mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gamba: Mamba-based Graph Convolutional Network with Dynamic Graph Topology Learning for Action Recognition
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1654b8503285cc6d
 **Code**: https://github.com/RCEricZhou/Gamba  
 **Area**: Video Understanding  
 **Keywords**: Skeleton action recognition, Mamba, Graph Convolutional Network, Dynamic graph topology, State Space Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/gamba_mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learni/](https://en.papernotes.org/CVPR2026/video_understanding/gamba_mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learni/)  
 
 ## TL;DR
 To address the issue where directly stacking GCN and Mamba causes Mamba to scan along physically non-adjacent joint sequences, Gamba uses a node classification module to rearrange joints into Mamba-friendly sequences based on motion categories. It then employs a unidirectional State Space Model (SSM) to simultaneously model intra-class local and inter-class global relationships, paired with Mamba-TCN for temporal modeling, achieving SOTA on NTU RGB+D 60/120 and NW-UCLA with lower self-attention overhead.

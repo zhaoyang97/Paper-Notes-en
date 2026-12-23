@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8fdfee04d11bed79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/) for clean math rendering, diagrams, and cross-venue search.
+
 # DC-Solver: Improving Predictor-Corrector Diffusion Sampler via Dynamic Compensation
 
 **Conference**: ECCV2024  
 **arXiv**: [2409.03755](https://arxiv.org/abs/2409.03755)  
 **Code**: [wl-zhao/DC-Solver](https://github.com/wl-zhao/DC-Solver)  
 **Area**: Others  
-**Keywords**: diffusion model, Fast Sampling, ODE Solver, Predictor-Corrector, Dynamic Compensation
+**Keywords**: diffusion model, Fast Sampling, ODE Solver, Predictor-Corrector, Dynamic Compensation  
+**Web**: [https://en.papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/](https://en.papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/)  
 
 ## TL;DR
 

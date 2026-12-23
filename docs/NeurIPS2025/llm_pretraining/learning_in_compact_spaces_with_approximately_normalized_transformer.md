@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ced9b821dae2869
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/learning_in_compact_spaces_with_approximately_normalized_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/learning_in_compact_spaces_with_approximately_normalized_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning in Compact Spaces with Approximately Normalized Transformer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22014](https://arxiv.org/abs/2505.22014)  
 **Code**: [github.com/automl/anGPT](https://github.com/automl/anGPT)  
 **Area**: LLM Pretraining
-**Keywords**: approximate normalization, concentration of measure, compact space, weight-decay-free, convergence acceleration
+**Keywords**: approximate normalization, concentration of measure, compact space, weight-decay-free, convergence acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/learning_in_compact_spaces_with_approximately_normalized_transformer/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/learning_in_compact_spaces_with_approximately_normalized_transformer/)  
 
 ## TL;DR
 

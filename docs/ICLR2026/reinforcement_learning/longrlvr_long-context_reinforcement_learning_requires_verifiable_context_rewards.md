@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cbf31157696ebde0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongRLVR: Long-Context Reinforcement Learning Requires Verifiable Context Rewards
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cbf31157696ebde0
 **Code**: [real-absolute-AI/LongRLVR](https://github.com/real-absolute-AI/LongRLVR)  
 **Area**: Reinforcement Learning  
 **Keywords**: RLVR, long-context reasoning, context localization, verifiable rewards, gradient vanishing, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards/](https://en.papernotes.org/ICLR2026/reinforcement_learning/longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a336c858070b6347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Single Solution: Multi-Hypothesis Collaborative Deep Unfolding Network for Image Compressive Sensing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a336c858070b6347
 **Code**: None (Not provided in the paper)  
 **Area**: Image Compressive Sensing / Deep Unfolding Networks / Image Reconstruction  
 **Keywords**: Compressive Sensing, Deep Unfolding, Multi-Hypothesis, Proximal Gradient Descent, Collaborative Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/](https://en.papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/)  
 
 ## TL;DR
 Addressing the "underdetermined and non-unique" nature of the Compressive Sensing (CS) problem, this paper proposes MHC-DUN: a paradigm shift from reconstructing a single solution in traditional Deep Unfolding Networks (DUNs) to "reconstructing $T$ hypothesis solutions simultaneously with collaborative optimization." Specifically, AlphaNet predicts pixel-adaptive step sizes for each hypothesis in the gradient descent step, while MHCB captures inter-hypothesis correlations for fusion in the proximal mapping step. The method consistently outperforms current SOTA on Set11/Urban100/CS-MRI (e.g., achieving a 0.45 dB average PSNR gain over USB-Net on Set11).

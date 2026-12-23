@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c75b403d4ca376e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/a_closedform_solution_for_debiasing_visionlanguage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/a_closedform_solution_for_debiasing_visionlanguage/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12998](https://arxiv.org/abs/2603.12998)  
 **Code**: [Yes](https://github.com/Supltz/Debias_VLM)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM Debiasing, Closed-form Solution, Pareto Optimal Fairness, Training-free & Label-free, Cross-modal Embedding Space
+**Keywords**: VLM Debiasing, Closed-form Solution, Pareto Optimal Fairness, Training-free & Label-free, Cross-modal Embedding Space  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/a_closedform_solution_for_debiasing_visionlanguage/](https://en.papernotes.org/CVPR2026/multimodal_vlm/a_closedform_solution_for_debiasing_visionlanguage/)  
 
 ## TL;DR
 

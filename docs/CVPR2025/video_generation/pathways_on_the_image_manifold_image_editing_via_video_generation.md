@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ab6acb0872dbc8af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/pathways_on_the_image_manifold_image_editing_via_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/pathways_on_the_image_manifold_image_editing_via_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pathways on the Image Manifold: Image Editing via Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16819](https://arxiv.org/abs/2411.16819)  
 **Code**: None (available on the project page)  
 **Area**: Video Generation  
-**Keywords**: Image Editing, Video Generation, Image Manifold, CogVideoX, Temporal Consistency
+**Keywords**: Image Editing, Video Generation, Image Manifold, CogVideoX, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/pathways_on_the_image_manifold_image_editing_via_video_generation/](https://en.papernotes.org/CVPR2025/video_generation/pathways_on_the_image_manifold_image_editing_via_video_generation/)  
 
 ## TL;DR
 

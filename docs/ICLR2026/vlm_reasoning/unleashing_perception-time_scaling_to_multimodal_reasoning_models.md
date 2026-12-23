@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fe43cfd9ea7522f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Perception-Time Scaling to Multimodal Reasoning Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WGIcXH9rk9](https://openreview.net/forum?id=WGIcXH9rk9)  
 **Code**: https://github.com/RUCAIBox/PTS  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Perception-time scaling, visual estimation, RLVR, symbolic tokens, GRPO
+**Keywords**: Perception-time scaling, visual estimation, RLVR, symbolic tokens, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/](https://en.papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/)  
 
 ## TL;DR
 Addressing the phenomenon where "inference-time scaling makes Large Vision-Language Models (LVLMs) think longer but not see more accurately," this paper proposes **Perception-Time Scaling (PTS)**. By rewriting perception as a token-dense, decomposable explicit process (symbolic distance + segment-wise accumulation) and employing SFT cold-start followed by GRPO reinforcement, the authors improve high-precision accuracy on their self-built perception benchmark, DisTANCE, from 8.0% to 64.7%, with the ability to generalize to out-of-distribution geometry and real-world multimodal tasks.

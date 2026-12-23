@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53b9824180fe73ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/w-edit_a_wavelet-based_frequency-aware_framework_for_text-driven_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/w-edit_a_wavelet-based_frequency-aware_framework_for_text-driven_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # W-Edit: A Wavelet-based Frequency-aware Framework for Text-driven Image Editing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jIcfQb66us](https://openreview.net/forum?id=jIcfQb66us)  
 **Code**: None  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Text-driven Image Editing, Wavelet Transform, Frequency-aware Modulation, Diffusion Transformer, Training-free
+**Keywords**: Text-driven Image Editing, Wavelet Transform, Frequency-aware Modulation, Diffusion Transformer, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/w-edit_a_wavelet-based_frequency-aware_framework_for_text-driven_image_editing/](https://en.papernotes.org/ICLR2026/image_generation/w-edit_a_wavelet-based_frequency-aware_framework_for_text-driven_image_editing/)  
 
 ## TL;DR
 W-Edit decomposes diffusion features into multi-scale frequency bands using wavelet transforms, injecting the "low-frequency for structure, high-frequency for detail" prior into the attention K/V of pre-trained DiTs. This achieves a training-free balance between structure preservation and local modification, reducing FID to 65.44 and increasing CLIP score to 31.84 on PIE-Bench, outperforming previous training-free editing methods.

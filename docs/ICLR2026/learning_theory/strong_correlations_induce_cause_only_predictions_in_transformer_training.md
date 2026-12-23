@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 6f548a1ba1bcfb01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strong Correlations Induce Cause Only Predictions in Transformer Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8xjWmyQSZ](https://openreview.net/forum?id=z8xjWmyQSZ)  
 **Area**: Learning Theory / Training Dynamics Analysis  
-**Keywords**: Causal Learning, Spurious Correlation, Implicit Regularization, Attention Mechanism, Training Dynamics
+**Keywords**: Causal Learning, Spurious Correlation, Implicit Regularization, Attention Mechanism, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/](https://en.papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/)  
 
 ## TL;DR
 This paper identifies and characterizes a new phenomenon in Transformer training termed **Correlation Crowding-Out (CCO)**: when a causal feature in the data has a correlation with the target strong enough to dominate all spurious features, gradient descent (GD) spontaneously filters out spurious cues without any invariance regularization or multi-environment labels. The model converges to a predictor relying almost exclusively on causal features. This is supported by theoretical proofs of a "Occupation-Crowding-Out" two-stage mechanism and validated through vision and language experiments.

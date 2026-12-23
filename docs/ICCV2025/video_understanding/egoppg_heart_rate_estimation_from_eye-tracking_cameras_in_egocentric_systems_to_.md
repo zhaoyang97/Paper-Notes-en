@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc3005d91c7d5a59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/) for clean math rendering, diagrams, and cross-venue search.
+
 # egoPPG: Heart Rate Estimation from Eye-Tracking Cameras in Egocentric Systems to Benefit Downstream Vision Tasks
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.20879](https://arxiv.org/abs/2502.20879)  
 **Code**: [https://siplab.org/projects/egoPPG](https://siplab.org/projects/egoPPG)  
 **Area**: Video Understanding
-**Keywords**: egocentric vision, heart rate estimation, rPPG, eye tracking, physiological sensing
+**Keywords**: egocentric vision, heart rate estimation, rPPG, eye tracking, physiological sensing  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/](https://en.papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/)  
 
 ## TL;DR
 This paper introduces egoPPG as a new egocentric vision task, proposes PulseFormer to estimate heart rate (MAE=7.67 bpm) from the eye-tracking cameras of unmodified egocentric head-mounted devices, and demonstrates that heart rate estimation improves skill assessment accuracy on EgoExo4D by 14.1%.

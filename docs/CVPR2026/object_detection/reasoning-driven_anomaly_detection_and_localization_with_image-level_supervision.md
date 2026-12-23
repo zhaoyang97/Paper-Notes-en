@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d49a4f394e54935
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning-Driven Anomaly Detection and Localization with Image-Level Supervision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27179](https://arxiv.org/abs/2603.27179)  
 **Code**: [GitHub](https://github.com/YizhouJin313/ReADL)  
 **Area**: Object Detection
-**Keywords**: Anomaly Detection and Localization, Reasoning-Driven, Image-level Supervision, MLLM Attention, Reinforcement Learning
+**Keywords**: Anomaly Detection and Localization, Reasoning-Driven, Image-level Supervision, MLLM Attention, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/](https://en.papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/)  
 
 ## TL;DR
 

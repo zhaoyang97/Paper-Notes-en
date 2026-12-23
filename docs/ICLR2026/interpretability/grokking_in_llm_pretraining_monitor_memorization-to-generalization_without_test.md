@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba915d86500df608
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grokking in LLM Pretraining? Monitor Memorization-to-Generalization without Test
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.21551](https://arxiv.org/abs/2506.21551)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: grokking, memorization, generalization, MoE pathway, pretraining dynamics
+**Keywords**: grokking, memorization, generalization, MoE pathway, pretraining dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/](https://en.papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/)  
 
 ## TL;DR
 This paper validates the grokking phenomenon—characterized by asynchronous memorization across different data groups and delayed generalization—for the first time in near-single-pass pretraining of actual-scale LLMs (7B MoE). By analyzing the evolution of MoE routing pathways (from instance-specific to structured/shared), the authors propose two zero-cost metrics to monitor generalization progress without the need for instruction tuning or benchmark evaluation.

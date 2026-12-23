@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7395f7c89cfe53f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Pixel-Wise Metrics Reliable for Sparse-View Computed Tomography Reconstruction?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02093](https://arxiv.org/abs/2506.02093)  
 **Code**: [GitHub](https://github.com/MrGiovanni/CARE)  
 **Area**: Other
-**Keywords**: sparse-view CT, anatomy-aware metrics, structural completeness, diffusion model
+**Keywords**: sparse-view CT, anatomy-aware metrics, structural completeness, diffusion model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/](https://en.papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/)  
 
 ## TL;DR
 This paper reveals that pixel-level metrics such as PSNR and SSIM fail to capture anatomical structural completeness in sparse-view CT reconstruction (correlation only 0.16–0.30), and proposes anatomy-aware metrics (NSD/clDice) based on automated segmentation alongside the CARE framework—which incorporates segmentation-guided loss into diffusion model training—achieving 32% improvement in structural completeness for large organs and 36% for vessels.

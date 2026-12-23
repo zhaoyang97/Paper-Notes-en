@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db6b08fc3f46fae3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_via_latent_space_regula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_via_latent_space_regula/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Harmony: Synergistic Unified UHD Image Restoration via Latent Space Regularization and Controllable Refinement
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07961](https://arxiv.org/abs/2510.07961)  
 **Code**: [GitHub](https://github.com/lyd-2022/Latent-Harmony)  
 **Area**: Image Restoration / Ultra-High-Definition Image Processing
-**Keywords**: UHD Image Restoration, VAE Regularization, High-Frequency LoRA, Fidelity-Perceptual Quality Trade-off, All-in-One
+**Keywords**: UHD Image Restoration, VAE Regularization, High-Frequency LoRA, Fidelity-Perceptual Quality Trade-off, All-in-One  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_via_latent_space_regula/](https://en.papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_via_latent_space_regula/)  
 
 ## TL;DR
 

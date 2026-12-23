@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39b493f9819c5dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-DFL: Decision-focused Diffusion Models for Stochastic Optimization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=uhv3f80jmG](https://openreview.net/forum?id=uhv3f80jmG)  
 **Code**: https://github.com/GT-KOALA/Diffusion_DFL  
 **Area**: Decision-focused Learning / Stochastic Optimization  
-**Keywords**: Decision-focused learning, diffusion models, stochastic optimization, score function estimation, reparameterization
+**Keywords**: Decision-focused learning, diffusion models, stochastic optimization, score function estimation, reparameterization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/](https://en.papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/)  
 
 ## TL;DR
 This paper integrates diffusion models into the Decision-focused Learning (DFL) framework for the first time. It uses conditional diffusion models to characterize the full distribution of uncertain parameters and solves stochastic optimization using samples from this distribution. Two end-to-end gradient algorithms are proposed: an exact but memory-intensive reparameterization estimator, and a lightweight score function estimator that approximates the score function using the gradient of the ELBO, reducing memory usage from 60.75 GB to 0.13 GB. Decision quality consistently outperforms all baselines across three real-world optimization tasks.

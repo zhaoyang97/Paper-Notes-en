@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 156d80ed98388ca9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyTouch 2: General Optical Tactile Representation Learning For Dynamic Tactile Perception
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.09617](https://arxiv.org/abs/2602.09617)  
 **Code**: [https://github.com/GeWu-Lab/AnyTouch2](https://github.com/GeWu-Lab/AnyTouch2)  
 **Area**: Tactile Perception / Robotics  
-**Keywords**: Tactile Representation Learning, Dynamic Perception, Optical Tactile Sensors, Force Sensing, Tactile Datasets
+**Keywords**: Tactile Representation Learning, Dynamic Perception, Optical Tactile Sensors, Force Sensing, Tactile Datasets  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/](https://en.papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/)  
 
 ## TL;DR
 AnyTouch 2 proposes a tactile dynamic pyramid framework and constructs the ToucHD hierarchical dataset containing 2.426 million contact samples (covering atomic actions, real-world manipulation, and touch-force pairs). It designs a unified representation learning framework for triple-layer dynamic perception—pixel-level, semantic-level, and physical-level—outperforming existing methods across static property recognition, dynamic physical prediction, and real-world manipulation tasks.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: be5661549c0f4eb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # InternSVG: Towards Unified SVG Tasks with Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: be5661549c0f4eb8
 **Project Page**: [https://hmwang2002.github.io/release/internsvg](https://hmwang2002.github.io/release/internsvg)  
 **Area**: Multimodal Large Language Models / SVG Understanding-Editing-Generation  
 **Keywords**: SVG, MLLM, Unified Modeling, Vector Graphics, Special Tokens, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/)  
 
 ## TL;DR
 InternSVG introduces a "triad" of resources—dataset SAgoge, benchmark SArena, and model InternSVG—to unify SVG understanding, editing, and generation tasks within a single MLLM. By utilizing specialized SVG tokens, subword-mean initialization, and two-stage curriculum training, it outperforms both open-source and closed-source models across self-built and existing benchmarks.

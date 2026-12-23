@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 75ffa85e8f343cfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShortFT: Diffusion Model Alignment via Shortcut-based Fine-Tuning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22604](https://arxiv.org/abs/2507.22604)  
 **Code**: [https://xiefan-guo.github.io/shortft](https://xiefan-guo.github.io/shortft)  
 **Area**: Image Generation
-**Keywords**: Diffusion model alignment, reward fine-tuning, denoising shortcut, trajectory-preserving distillation, timestep-aware LoRA, backpropagation
+**Keywords**: Diffusion model alignment, reward fine-tuning, denoising shortcut, trajectory-preserving distillation, timestep-aware LoRA, backpropagation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/](https://en.papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/)  
 
 ## TL;DR
 

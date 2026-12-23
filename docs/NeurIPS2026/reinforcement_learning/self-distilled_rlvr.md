@@ -13,6 +13,9 @@ tags:
   - "Privileged Information Leakage"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Distilled RLVR
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TAt6jrbMb8](https://openreview.net/forum?id=TAt6jrbMb8)  
 **Paper**: [https://arxiv.org/abs/2604.03128](https://arxiv.org/abs/2604.03128)  
 **Area**: Reinforcement Learning  
-**Keywords**: Reinforcement Learning, Self-Distillation, Credit Assignment, Verifiable Rewards, Privileged Information Leakage
+**Keywords**: Reinforcement Learning, Self-Distillation, Credit Assignment, Verifiable Rewards, Privileged Information Leakage  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/)  
 
 ## TL;DR
 RLSD preserves the sign of GRPO's group-relative advantage and uses reference-conditioned self-distillation to adjust token advantage magnitudes, outperforming GRPO by 2.32 percentage points on average across five multimodal reasoning benchmarks.

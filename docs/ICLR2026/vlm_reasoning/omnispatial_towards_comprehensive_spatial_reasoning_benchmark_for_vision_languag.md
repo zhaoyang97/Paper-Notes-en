@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3224e08dd1a6a4a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.03135](https://arxiv.org/abs/2506.03135)  
 **Code**: [Project Page](https://github.com/omnispatial)  
 **Area**: Multimodal VLM/Benchmarking  
-**Keywords**: Spatial Reasoning, VLM Benchmark, Cognitive Psychology, Dynamic Reasoning, Perspective Transformation
+**Keywords**: Spatial Reasoning, VLM Benchmark, Cognitive Psychology, Dynamic Reasoning, Perspective Transformation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/](https://en.papernotes.org/ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/)  
 
 ## TL;DR
 

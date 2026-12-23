@@ -17,13 +17,17 @@ tags:
 - Temporal Group Pruning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSelect: Dynamic Modality-Aware Token Compression for Efficient Omni-modal Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18041](https://arxiv.org/abs/2605.18041)  
 **Code**: [https://github.com/Yangmrl-nlp/OmniSelect](https://github.com/Yangmrl-nlp/OmniSelect)  
 **Area**: Multimodal Efficiency  
-**Keywords**: Omni-modal Large Language Models, Training-free Token Pruning, Dynamic Modality-Aware Compression, Cross-modal Relevance, Temporal Group Pruning
+**Keywords**: Omni-modal Large Language Models, Training-free Token Pruning, Dynamic Modality-Aware Compression, Cross-modal Relevance, Temporal Group Pruning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/](https://en.papernotes.org/NeurIPS2026/vlm_efficiency/omniselect_dynamic_modality_aware_token_compression_for_efficient_omni_modal/)  
 
 ## TL;DR
 Addressing the issues of audio-video token explosion and static modality-guided pruning failures in Omni-LLMs, OmniSelect employs a lightweight AudioCLIP to dynamically evaluate query relevance and switch compression regimes, combining fine-grained temporal group pruning to achieve 1.19×–1.33× inference speedup while preserving 94%–99% of full-token accuracy in a training-free manner.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72039f77b268ba7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/drive_distributional_and_retrieval-augmented_bidding_with_value_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/drive_distributional_and_retrieval-augmented_bidding_with_value_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRIVE: Distributional and Retrieval-Augmented Bidding with Value Evaluation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.14192](https://arxiv.org/abs/2606.14192)  
 **Code**: Not disclosed  
 **Area**: Reinforcement Learning / Offline RL / Auto-bidding  
-**Keywords**: Auto-bidding, Offline Reinforcement Learning, Decision Transformer, Retrieval-Augmented, Value Evaluation
+**Keywords**: Auto-bidding, Offline Reinforcement Learning, Decision Transformer, Retrieval-Augmented, Value Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/drive_distributional_and_retrieval-augmented_bidding_with_value_evaluation/](https://en.papernotes.org/ICML2026/reinforcement_learning/drive_distributional_and_retrieval-augmented_bidding_with_value_evaluation/)  
 
 ## TL;DR
 Addressing the issues of Decision Transformer (DT) methods in real-time bidding, specifically the "Average Action trap" (collapsing effective strategies into a mediocre action) and "erratic bidding in sparse long-tail traffic," DRIVE decouples **candidate action generation** from **final decision-making**. It employs a Gaussian Mixture Model (GMM) head to generate multimodal candidates, retrieves candidates from high-quality historical decisions, and uses an IQL value critic to score all candidates to select the optimal bid. DRIVE improves the average score on AuctionNet from 378.4 (strongest baseline) to 386.6 and can be integrated as a plug-and-play module into various DT-based methods.

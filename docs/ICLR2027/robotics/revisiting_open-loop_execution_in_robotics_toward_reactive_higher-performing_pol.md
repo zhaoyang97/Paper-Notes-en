@@ -16,6 +16,9 @@ content_hash: 15f8a30e6eb47393
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies
 
 **Conference**: ICLR 2027  
@@ -23,7 +26,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=E8kCaahqbf](https://openreview.net/forum?id=E8kCaahqbf)  
 **Paper**: [Project Page](https://revisiting-open-loop-action-chunking.github.io/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Action Chunking, Imitation Learning, Diffusion Policy, Long-Context Policy, Reactive Closed-Loop Control
+**Keywords**: Action Chunking, Imitation Learning, Diffusion Policy, Long-Context Policy, Reactive Closed-Loop Control  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/](https://en.papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/)  
 
 ## TL;DR
 Through controlled empirical studies, this paper demonstrates that long open-loop action chunking primarily compensates for hidden-state aliasing when short-context policies imitate non-Markovian human demonstrations, and introduces a double-encoder long-context Diffusion Policy that restores optimal high-frequency reactive control across four simulation benchmarks and two dexterous real-world bimanual tasks (reaching 90% and 85% success, outperforming short-context open-loop baselines).

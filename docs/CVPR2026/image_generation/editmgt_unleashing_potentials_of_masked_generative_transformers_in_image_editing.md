@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bcf1f30dc2cc14cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditMGT: Unleashing Potentials of Masked Generative Transformers in Image Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bcf1f30dc2cc14cc
 **Code**: https://weichow23.github.io/EditMGT (Project Page / Code / Dataset)  
 **Area**: Image Generation / Image Editing  
 **Keywords**: Instruct Image Editing, Masked Generative Transformer (MGT), Attention Injection, Region-Preserving Sampling, Editing Leakage  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/)  
 
 ## TL;DR
 EditMGT is the first instruction-based image editing model built on Masked Generative Transformers (MGT). By leveraging the "token-by-token flipping" local decoding characteristic of MGT, it employs multi-layer attention aggregation to localize editing regions and uses region-preserving sampling to revert tokens in low-attention areas back to the original image. This mechanism inherently eliminates "editing leakage" common in diffusion models. With only 960M parameters, it achieves SOTA image similarity across four benchmarks and is 6× faster than comparable models.

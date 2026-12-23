@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 0ed06be4c8c375eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 0ed06be4c8c375eb
 **OpenReview**: [https://openreview.net/forum?id=fUzRdnKBK4](https://openreview.net/forum?id=fUzRdnKBK4)  
 **Code**: [https://github.com/nealchen2003/LangFlow](https://github.com/nealchen2003/LangFlow)  
 **Area**: LLM (Other)  
-**Keywords**: Continuous Diffusion, Flow Matching, Language Modeling, Noise Scheduling, Self-Conditioning
+**Keywords**: Continuous Diffusion, Flow Matching, Language Modeling, Noise Scheduling, Self-Conditioning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/](https://en.papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/)  
 
 ## TL;DR
 LangFlow bridges embedding-space continuous diffusion with Flow Matching via Bregman divergence, deriving a rigorous ODE-based perplexity bound and introducing an information-uniform Gumbel noise schedule alongside self-conditioning to rival and surpass state-of-the-art discrete diffusion language models.

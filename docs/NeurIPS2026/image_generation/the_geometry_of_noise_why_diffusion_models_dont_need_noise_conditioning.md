@@ -13,13 +13,17 @@ date: 2026-10-28
 content_hash: 4beb460f6ea34e2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Geometry of Noise: Why Diffusion Models Don't Need Noise Conditioning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.18428](https://arxiv.org/abs/2602.18428)  
 **OpenReview**: [https://openreview.net/forum?id=YLJPbabQTH](https://openreview.net/forum?id=YLJPbabQTH)  
 **Area**: Image Generation  
-**Keywords**: Autonomous Generative Models, Diffusion Models, Marginal Energy, Riemannian Gradient Flow, Flow Matching
+**Keywords**: Autonomous Generative Models, Diffusion Models, Marginal Energy, Riemannian Gradient Flow, Flow Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/](https://en.papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/)  
 
 ## TL;DR
 This paper resolves the fundamental paradox of noise-agnostic diffusion models by showing they implicitly execute Riemannian gradient flow on a marginal energy landscape, proving that velocity-based parameterization guarantees sampling stability via bounded gain while noise-prediction models suffer catastrophic divergence through an amplified Jensen Gap.

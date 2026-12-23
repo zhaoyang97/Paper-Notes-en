@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 376a0ff9ee924804
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BookWorld: From Novels to Interactive Agent Societies for Story Creation
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.14538](https://arxiv.org/abs/2504.14538)  
 **Code**: [https://bookworld2025.github.io/](https://bookworld2025.github.io/)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, novel simulation, story generation, role-playing, virtual worlds
+**Keywords**: Multi-agent systems, novel simulation, story generation, role-playing, virtual worlds  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/](https://en.papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/)  
 
 ## TL;DR
 BookWorld is the first multi-agent social simulation system based on novels. It constructs interactive virtual worlds by extracting character data and worldview specifications from source books, allowing novel characters to act and interact autonomously to generate creative stories, outperforming previous story generation methods in 75.36% of pairwise comparisons.

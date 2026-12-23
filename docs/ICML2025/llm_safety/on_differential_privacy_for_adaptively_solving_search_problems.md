@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8df4444773a69e5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/on_differential_privacy_for_adaptively_solving_search_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/on_differential_privacy_for_adaptively_solving_search_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Differential Privacy for Adaptively Solving Search Problems via Sketching
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05503](https://arxiv.org/abs/2506.05503)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: differential privacy, adaptive queries, approximate nearest neighbor, regression, sketching
+**Keywords**: differential privacy, adaptive queries, approximate nearest neighbor, regression, sketching  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/on_differential_privacy_for_adaptively_solving_search_problems/](https://en.papernotes.org/ICML2025/llm_safety/on_differential_privacy_for_adaptively_solving_search_problems/)  
 
 ## TL;DR
 

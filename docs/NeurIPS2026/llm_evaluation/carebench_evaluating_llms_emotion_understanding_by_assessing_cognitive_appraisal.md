@@ -16,6 +16,9 @@ date: 2026-10-29
 content_hash: 0a27c7627cf3b0ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAREBench: Evaluating LLMs' Emotion Understanding by Assessing Cognitive Appraisal Reasoning
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ content_hash: 0a27c7627cf3b0ce
 **OpenReview**: [https://openreview.net/forum?id=WwTZWhjAvk](https://openreview.net/forum?id=WwTZWhjAvk)  
 **Code**: [https://github.com/ZhaoyueSun/CAREBench](https://github.com/ZhaoyueSun/CAREBench)  
 **Area**: LLM Evaluation  
-**Keywords**: cognitive appraisal theory, emotion understanding evaluation, process-level causal inference, theory of mind, subjective heterogeneity
+**Keywords**: cognitive appraisal theory, emotion understanding evaluation, process-level causal inference, theory of mind, subjective heterogeneity  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/)  
 
 ## TL;DR
 CAREBench establishes the first benchmark grounded in cognitive appraisal theory that captures complete inferential chains—spanning situations, open-ended appraisal reasoning, multi-dimensional rating vectors, and multi-label emotions—from both first- and third-person perspectives, revealing that LLMs' strong downstream emotion label prediction masks severe deficits in appraisal reasoning and subjective heterogeneity modeling.

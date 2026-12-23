@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 1bcffbfff8ca4d29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/learning_semantic_latent_directions_for_accurate_and_controllable_human_motion_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/learning_semantic_latent_directions_for_accurate_and_controllable_human_motion_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Semantic Latent Directions for Accurate and Controllable Human Motion Prediction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11494](https://arxiv.org/abs/2407.11494)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/learning_semantic_latent_directions_for_accurate_and_controllable_human_motion_p/](https://en.papernotes.org/ECCV2024/image_generation/learning_semantic_latent_directions_for_accurate_and_controllable_human_motion_p/)  
 
 ## TL;DR
 

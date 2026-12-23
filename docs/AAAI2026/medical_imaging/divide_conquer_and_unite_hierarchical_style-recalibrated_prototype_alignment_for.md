@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de4c1b41268a8d27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/divide_conquer_and_unite_hierarchical_style-recalibrated_prototype_alignment_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/divide_conquer_and_unite_hierarchical_style-recalibrated_prototype_alignment_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide, Conquer and Unite: Hierarchical Style-Recalibrated Prototype Alignment for Federated Medical Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10945](https://arxiv.org/abs/2511.10945)  
 **Code**: [https://github.com/zxy1234321/FedBCS](https://github.com/zxy1234321/FedBCS)  
 **Area**: Medical Imaging / Federated Learning
-**Keywords**: Federated Learning, Medical Image Segmentation, Prototype Alignment, Frequency-domain Style Calibration, Feature Heterogeneity
+**Keywords**: Federated Learning, Medical Image Segmentation, Prototype Alignment, Frequency-domain Style Calibration, Feature Heterogeneity  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/divide_conquer_and_unite_hierarchical_style-recalibrated_prototype_alignment_for/](https://en.papernotes.org/AAAI2026/medical_imaging/divide_conquer_and_unite_hierarchical_style-recalibrated_prototype_alignment_for/)  
 
 ## TL;DR
 

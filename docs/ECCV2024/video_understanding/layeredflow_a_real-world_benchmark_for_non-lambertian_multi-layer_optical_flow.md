@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49c8d62e127d79b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayeredFlow: A Real-World Benchmark for Non-Lambertian Multi-Layer Optical Flow
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.05688](https://arxiv.org/abs/2409.05688)  
 **Code**: Yes ([https://layeredflow.cs.princeton.edu](https://layeredflow.cs.princeton.edu))  
 **Area**: Video Understanding / Optical Flow Estimation  
-**Keywords**: non-Lambertian, multi-layer optical flow, real-world benchmark, transparent objects, synthetic dataset
+**Keywords**: non-Lambertian, multi-layer optical flow, real-world benchmark, transparent objects, synthetic dataset  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/](https://en.papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)  
 
 ## TL;DR
 

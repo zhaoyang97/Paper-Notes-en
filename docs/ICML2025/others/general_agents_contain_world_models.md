@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 55ab28f826342c45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/general_agents_contain_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/general_agents_contain_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # General Agents Contain World Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.01622](https://arxiv.org/abs/2506.01622)  
 **Code**: No public code  
 **Area**: AI Theory / Reinforcement Learning / Agents  
-**Keywords**: World Models, Goal-Conditioned Agents, Reinforcement Learning Theory, Kolmogorov-Arnold Theorem, Interpretability
+**Keywords**: World Models, Goal-Conditioned Agents, Reinforcement Learning Theory, Kolmogorov-Arnold Theorem, Interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/others/general_agents_contain_world_models/](https://en.papernotes.org/ICML2025/others/general_agents_contain_world_models/)  
 
 ## TL;DR
 This work theoretically proves that any agent capable of generalizing across multi-step goal-conditioned tasks must implicitly learn a predictive model of its environment (a world model), and this model can be extracted from the agent's policy—the stronger the agent and the more complex the goals, the more accurate its implicit world model.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 168efa1e17b6a2b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Multi-View Indoor 3D Object Detection via Adaptive 3D Volume Construction
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.18331](https://arxiv.org/abs/2507.18331)  
 **Code**: [https://github.com/RM-Zhang/SGCDet](https://github.com/RM-Zhang/SGCDet)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: multi-view 3D object detection, indoor scene, sparse voxel construction, deformable attention, occupancy prediction
+**Keywords**: multi-view 3D object detection, indoor scene, sparse voxel construction, deformable attention, occupancy prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/](https://en.papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/)  
 
 ## TL;DR
 

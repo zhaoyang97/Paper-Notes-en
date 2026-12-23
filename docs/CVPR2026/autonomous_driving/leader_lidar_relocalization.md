@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97ccd2b7aa43a4d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEADER: Learning Reliable Local-to-Global Correspondences for LiDAR Relocalization
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.11355](https://arxiv.org/abs/2604.11355)  
 **Code**: [https://github.com/JiansW/LEADER](https://github.com/JiansW/LEADER)  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR relocalization, Scene Coordinate Regression, Yaw-invariant, Reliability estimation, Point cloud
+**Keywords**: LiDAR relocalization, Scene Coordinate Regression, Yaw-invariant, Reliability estimation, Point cloud  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/](https://en.papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/)  
 
 ## TL;DR
 LEADER achieves 24.1% and 73.9% relative reductions in positioning error on LiDAR relocalization tasks by utilizing a robust projective geometric encoder (yaw-invariant) and a truncated relative reliability loss (to suppress unreliable points).

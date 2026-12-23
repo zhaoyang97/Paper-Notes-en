@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97a818ae01ac0a91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnCommon Objects in 3D
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.07574](https://arxiv.org/abs/2501.07574)  
 **Code**: [https://github.com/facebookresearch/uco3d](https://github.com/facebookresearch/uco3d)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Dataset, Object-Centric, Gaussian Splatting, Novel View Synthesis, 3D Generation
+**Keywords**: 3D Dataset, Object-Centric, Gaussian Splatting, Novel View Synthesis, 3D Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/](https://en.papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/)  
 
 ## TL;DR
 Meta introduces uCO3D—currently the largest public object-centric 3D dataset, containing high-resolution videos of over 1,000 object categories with complete 360° 3D annotations (camera poses, depth maps, point clouds, 3D Gaussian Splatting reconstructions, and text descriptions). Training on this dataset yields significantly better performance on multiple 3D learning tasks compared to MVImgNet and CO3Dv2.

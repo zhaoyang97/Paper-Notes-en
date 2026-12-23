@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30d5378d58cbca7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/parametric_pareto_set_learning_for_expensive_multi-objective_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/parametric_pareto_set_learning_for_expensive_multi-objective_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parametric Pareto Set Learning for Expensive Multi-Objective Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.05815](https://arxiv.org/abs/2511.05815)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Pareto Set Learning, Multi-Objective Bayesian Optimization, Hypernetwork, LoRA, Parametric Multi-Objective Optimization
+**Keywords**: Pareto Set Learning, Multi-Objective Bayesian Optimization, Hypernetwork, LoRA, Parametric Multi-Objective Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/parametric_pareto_set_learning_for_expensive_multi-objective_optimization/](https://en.papernotes.org/AAAI2026/model_compression/parametric_pareto_set_learning_for_expensive_multi-objective_optimization/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: fb64003537654069
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # AffineTok: Semantic Affine Consistency for Diffusion-Friendly Visual Tokenizer
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Z61ILDDhQ1](https://openreview.net/forum?id=Z61ILDDhQ1)  
 **Paper**: [Project Page](https://michaelyu781.github.io/AffineTok-site/)  
 **Area**: Image Generation  
-**Keywords**: visual tokenizer, latent diffusion model, semantic affine consistency, representation alignment, posterior-mean estimation
+**Keywords**: visual tokenizer, latent diffusion model, semantic affine consistency, representation alignment, posterior-mean estimation  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer/](https://en.papernotes.org/ICLR2027/image_generation/affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer/)  
 
 ## TL;DR
 This paper identifies Semantic Affine Consistency (SAC) as a missing condition for diffusion-friendly visual tokenizers, introduces a tokenizer-side proxy metric $\mathcal{M}_{\mathrm{SAC}}$ with 0.960 Pearson correlation to SiT-XL gFID, and proposes training-only GSCT and PMSA modules in AffineTok to cut 20-epoch ImageNet 256×256 gFID by 26% and reach state-of-the-art 1.21 unguided and 1.10 guided gFID.

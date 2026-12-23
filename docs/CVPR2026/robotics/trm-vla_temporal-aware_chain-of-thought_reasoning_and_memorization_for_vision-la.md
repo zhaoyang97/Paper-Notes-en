@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56875705cc888677
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/trm-vla_temporal-aware_chain-of-thought_reasoning_and_memorization_for_vision-la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/trm-vla_temporal-aware_chain-of-thought_reasoning_and_memorization_for_vision-la/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRM-VLA: Temporal-Aware Chain-of-Thought Reasoning and Memorization for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TRM-VLA_Temporal-Aware_Chain-of-Thought_Reasoning_and_Memorization_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Robotics / VLA / Embodied AI  
-**Keywords**: VLA, Chain-of-Thought reasoning, Keyframe triggering, Contextual memory, Temporal consistency
+**Keywords**: VLA, Chain-of-Thought reasoning, Keyframe triggering, Contextual memory, Temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/trm-vla_temporal-aware_chain-of-thought_reasoning_and_memorization_for_vision-la/](https://en.papernotes.org/CVPR2026/robotics/trm-vla_temporal-aware_chain-of-thought_reasoning_and_memorization_for_vision-la/)  
 
 ## TL;DR
 TRM-VLA enables VLA models to perform hierarchical Chain-of-Thought (CoT) reasoning only at "keyframes" and utilizes a granularity-adaptive memory buffer to retrieve historical reasoning across frames. This achieves a new state-of-the-art success rate (72.9% on SIMPLER) while reducing the CoT token count per step by approximately 4× across SIMPLER, LIBERO-90, and four real-world robot tasks.

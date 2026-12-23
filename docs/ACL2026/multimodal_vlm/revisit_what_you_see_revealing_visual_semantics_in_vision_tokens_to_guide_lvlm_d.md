@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2131ca648580f506
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisit What You See: Revealing Visual Semantics in Vision Tokens to Guide LVLM Decoding
 
 **Conference**: ACL2026 Oral  
 **arXiv**: [2506.09522](https://arxiv.org/abs/2506.09522)  
 **Code**: https://github.com/bscho333/ReVisiT  
 **Area**: Multimodal VLM  
-**Keywords**: Large Vision-Language Models, Hallucination Mitigation, Decoding Strategy, Vision tokens, Training-free method
+**Keywords**: Large Vision-Language Models, Hallucination Mitigation, Decoding Strategy, Vision tokens, Training-free method  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/](https://en.papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/)  
 
 ## TL;DR
 ReVisiT discovers that visual tokens in LVLMs already encode interpretable object semantics. By utilizing contextually constrained vocabularies, visual token selection, and logit fusion, it enhances visual grounding and reduces hallucinations without retraining or additional forward passes.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: af09bf807fb44313
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMS-IO-Bench and AMS-IO-Agent: Benchmarking and Structured Reasoning for Analog and Mixed-Signal Integrated Circuit Input/Output Design
 
 **Conference**: AAAI 2026  
@@ -21,6 +24,7 @@ content_hash: af09bf807fb44313
 **Code**: [https://github.com/Arcadia-1/AMS-IO-Agent](https://github.com/Arcadia-1/AMS-IO-Agent) / [https://github.com/Arcadia-1/AMS-IO-Bench](https://github.com/Arcadia-1/AMS-IO-Bench)  
 **Area**: Other  
 **Keywords**: LLM Agent, AMS IC, I/O Ring, EDA Automation, Structured Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/](https://en.papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/)  
 
 ## TL;DR
 This paper proposes AMS-IO-Agent, a domain-specific LLM-based agent that transforms natural language design intent into production-ready analog and mixed-signal IC I/O ring designs via a structured Intent Graph and a domain knowledge base. It also introduces AMS-IO-Bench, the first benchmark for AMS I/O ring automation. The agent-generated I/O ring is validated in a 28nm CMOS tape-out and demonstrated to be directly applicable to real chip fabrication.

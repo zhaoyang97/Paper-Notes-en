@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9de039459b055e9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/subspace_alignment_for_clip-based_continual_learning_via_canonical_correlation_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/subspace_alignment_for_clip-based_continual_learning_via_canonical_correlation_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subspace Alignment for CLIP-based Continual Learning via Canonical Correlation Analysis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Subspace_Alignment_for_CLIP-based_Continual_Learning_via_Canonical_Correlation_Analysis_CVPR_2026_paper.html)  
 **Code**: https://github.com/zhwhu/CCA-CL  
 **Area**: Continual Learning / Multi-modal VLM  
-**Keywords**: CLIP, Continual Learning, Asymmetric Drift, Canonical Correlation Analysis, Subspace Alignment
+**Keywords**: CLIP, Continual Learning, Asymmetric Drift, Canonical Correlation Analysis, Subspace Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/subspace_alignment_for_clip-based_continual_learning_via_canonical_correlation_a/](https://en.papernotes.org/CVPR2026/self_supervised/subspace_alignment_for_clip-based_continual_learning_via_canonical_correlation_a/)  
 
 ## TL;DR
 Addressing the issue where the "visual encoder drift is significantly greater than the text encoder drift" in CLIP-based continual learning (termed Asymmetric Drift by the authors), this paper proposes CCA-CL. It accumulates visual-text covariance statistics across tasks and employs closed-form Canonical Correlation Analysis (CCA) to solve for a shared subspace that maximizes cross-modal correlation. This pulls both modalities back into alignment without modifying CLIP parameters or storing exemplars. By incorporating Random Fourier Projections (RFP) for non-linearity, it achieves SOTA accuracy across four benchmarks with the fastest training speed (5.8 minutes on CIFAR-100).

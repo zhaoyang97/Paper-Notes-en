@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98e4e597c490f005
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # VASA-3D: Lifelike Audio-Driven Gaussian Head Avatars from a Single Image
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.14677](https://arxiv.org/abs/2512.14677)  
 **Code**: [Project Page](https://www.microsoft.com/en-us/research/project/vasa-3d/)  
 **Area**: Human Understanding
-**Keywords**: 3D head avatars, audio-driven, Gaussian splatting, VASA motion latent space, single-image reconstruction
+**Keywords**: 3D head avatars, audio-driven, Gaussian splatting, VASA motion latent space, single-image reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/](https://en.papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/)  
 
 ## TL;DR
 

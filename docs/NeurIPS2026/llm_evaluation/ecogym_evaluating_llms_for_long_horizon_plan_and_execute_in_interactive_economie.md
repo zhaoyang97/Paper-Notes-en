@@ -13,13 +13,17 @@ tags:
   - "Latent Mechanism Discovery"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/) for clean math rendering, diagrams, and cross-venue search.
+
 # EcoGym: Evaluating LLMs for Long-Horizon Plan-and-Execute in Interactive Economies
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.09514](https://arxiv.org/abs/2602.09514)  
 **Code**: [https://github.com/OPPO-PersonalAI/EcoGym](https://github.com/OPPO-PersonalAI/EcoGym)  
 **Area**: LLM Evaluation  
-**Keywords**: Large Language Model Agents, Long-Horizon Planning, Interactive Economies, Evaluation Benchmark, Latent Mechanism Discovery
+**Keywords**: Large Language Model Agents, Long-Horizon Planning, Interactive Economies, Evaluation Benchmark, Latent Mechanism Discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/)  
 
 ## TL;DR
 Presents EcoGym, an open-source benchmark for long-horizon plan-and-execute decision making across three interactive economic environments (Vending, Freelance, Operation) over an unbounded horizon, uncovering systematic disconnects between high-level macro strategies and fine-grained action execution across frontier LLMs.

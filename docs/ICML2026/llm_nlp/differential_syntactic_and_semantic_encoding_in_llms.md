@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7bac69c824a1e28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/differential_syntactic_and_semantic_encoding_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/differential_syntactic_and_semantic_encoding_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differential Syntactic and Semantic Encoding in LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.04765](https://arxiv.org/abs/2601.04765)  
 **Code**: https://github.com/acevedo-s/syn-sem  
 **Area**: LLM Interpretability / Representation Learning / Computational Linguistics  
-**Keywords**: Syntactic-Semantic Decoupling, Linear Encoding, Centroid Ablation, DeepSeek-V3, Representation Geometry
+**Keywords**: Syntactic-Semantic Decoupling, Linear Encoding, Centroid Ablation, DeepSeek-V3, Representation Geometry  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/differential_syntactic_and_semantic_encoding_in_llms/](https://en.papernotes.org/ICML2026/llm_nlp/differential_syntactic_and_semantic_encoding_in_llms/)  
 
 ## TL;DR
 By averaging hidden representations of sentences sharing the same syntactic structure or the same meaning to obtain "syntactic centroids" and "semantic centroids," the authors demonstrate that a significant portion of syntactic/semantic information in LLMs like DeepSeek-V3 is encoded via **linear superposition**. Moreover, these two types of information exhibit clear separability in layer-wise distribution and orthogonal ablation—supporting the linguistic hypothesis of "syntactic autonomy."

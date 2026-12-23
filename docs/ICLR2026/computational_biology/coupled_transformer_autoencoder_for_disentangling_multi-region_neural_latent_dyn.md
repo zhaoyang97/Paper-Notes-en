@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cfb0d442a10026d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coupled Transformer Autoencoder for Disentangling Multi-Region Neural Latent Dynamics
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oeoCgcYIyf](https://openreview.net/forum?id=oeoCgcYIyf)  
 **Code**: https://github.com/Mishne-Lab/ctae-multiregion (Available)  
 **Area**: Computational Neuroscience / Neural Latent Dynamics / Representation Disentanglement  
-**Keywords**: Multi-region neural recordings, Shared-private disentanglement, Transformer Autoencoder, Communication subspace, Latent dynamics
+**Keywords**: Multi-region neural recordings, Shared-private disentanglement, Transformer Autoencoder, Communication subspace, Latent dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/](https://en.papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/)  
 
 ## TL;DR
 CTAE employs a pair of (or multiple) coupled causal Transformer autoencoders to simultaneously model neural population activity across multiple brain regions. It explicitly partitions the latent space of each region into orthogonal "cross-region shared" and "region-private" subspaces. By utilizing four loss functions to force inter-regional signals into the shared block and retain region-specific signals in the private block, it cleanly separates shared and private components while preserving non-stationary, non-linear temporal dynamics. Downstream linear decoders achieve higher accuracy in decoding behavioral variables compared to linear methods like DLAG/mDLAG.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8bc9dcb708265f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CatalystBench: A Comprehensive Multi-Task Benchmark for Advancing Language Models in Catalysis Science
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tCFYwPdmT4](https://openreview.net/forum?id=tCFYwPdmT4)  
 **Code**: To be confirmed (The paper commits to open-sourcing CatalystBench and CatalystLLM)  
 **Area**: LLM Evaluation / Science LLMs / Catalytic Materials  
-**Keywords**: Catalysis Science, Multi-task benchmark, Domain fine-tuning, Multi-head architecture, Structure-activity relationship
+**Keywords**: Catalysis Science, Multi-task benchmark, Domain fine-tuning, Multi-head architecture, Structure-activity relationship  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/](https://en.papernotes.org/ICLR2026/llm_evaluation/catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/)  
 
 ## TL;DR
 This paper constructs the first multi-task benchmark for catalysis science, CatalystBench, which unifies theoretical computational data and experimental literature into 8 tasks covering the "full process of catalyst design." It proposes Multi-head Full-task Fine-tuning (MFT) to decouple classification, regression, and generation heads. The resulting CatalystLLM outperforms strong baselines like GPT-4.1 on most tasks, achieving an average improvement of 12.44% over single-task baselines.

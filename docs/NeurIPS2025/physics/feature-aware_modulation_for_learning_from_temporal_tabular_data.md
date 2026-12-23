@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e80265d4faa2abb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/feature-aware_modulation_for_learning_from_temporal_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/feature-aware_modulation_for_learning_from_temporal_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feature-aware Modulation for Learning from Temporal Tabular Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03678](https://arxiv.org/abs/2512.03678)  
 **Code**: [https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation](https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: temporal shift, feature modulation, concept drift, Yeo-Johnson, tabular deep learning
+**Keywords**: temporal shift, feature modulation, concept drift, Yeo-Johnson, tabular deep learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/feature-aware_modulation_for_learning_from_temporal_tabular_data/](https://en.papernotes.org/NeurIPS2025/physics/feature-aware_modulation_for_learning_from_temporal_tabular_data/)  
 
 ## TL;DR
 

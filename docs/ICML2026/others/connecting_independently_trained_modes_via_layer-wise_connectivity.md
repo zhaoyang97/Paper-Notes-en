@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0b91b34d0c7257af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Connecting Independently Trained Modes via Layer-Wise Connectivity
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: 0b91b34d0c7257af
 **Code**: https://github.com/twoentartian/DFL_torch  
 **Area**: Optimization Theory  
 **Keywords**: Mode Connectivity, Loss Landscape, Variance Sphere, Layer-wise Connectivity, Low-loss Path  
+**Web**: [https://en.papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/](https://en.papernotes.org/ICML2026/others/connecting_independently_trained_modes_via_layer-wise_connectivity/)  
 
 ## TL;DR
 

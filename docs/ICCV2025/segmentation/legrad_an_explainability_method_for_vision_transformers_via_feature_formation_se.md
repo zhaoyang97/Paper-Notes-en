@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b79f66179e32b3c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/legrad_an_explainability_method_for_vision_transformers_via_feature_formation_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/legrad_an_explainability_method_for_vision_transformers_via_feature_formation_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeGrad: An Explainability Method for Vision Transformers via Feature Formation Sensitivity
 
 **Conference**: ICCV 2025
 **arXiv**: [2404.03214](https://arxiv.org/abs/2404.03214)  
 **Code**: None  
 **Area**: Image Segmentation
-**Keywords**: Explainability, Vision Transformer, Attention Gradient, Open-Vocabulary Segmentation, CLIP
+**Keywords**: Explainability, Vision Transformer, Attention Gradient, Open-Vocabulary Segmentation, CLIP  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/legrad_an_explainability_method_for_vision_transformers_via_feature_formation_se/](https://en.papernotes.org/ICCV2025/segmentation/legrad_an_explainability_method_for_vision_transformers_via_feature_formation_se/)  
 
 ## TL;DR
 

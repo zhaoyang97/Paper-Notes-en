@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 366cf9f32735aa9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/) for clean math rendering, diagrams, and cross-venue search.
+
 # MajutsuCity: Language-driven Aesthetic-adaptive City Generation with Controllable 3D Assets and Layouts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MajutsuCity_Language-driven_Aesthetic-adaptive_City_Generation_with_Controllable_3D_Assets_and_CVPR_2026_paper.html)  
 **Code**: Project Page https://longhz140516.github.io/MajutsuCity/  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D City Generation, Language-driven, Controllable Layout, Explicit Mesh, Interactive Editing
+**Keywords**: 3D City Generation, Language-driven, Controllable Layout, Explicit Mesh, Interactive Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/](https://en.papernotes.org/CVPR2026/3d_generation/majutsucity_language-driven_aesthetic-adaptive_city_generation_with_controllable/)  
 
 ## TL;DR
 MajutsuCity utilizes a four-stage pipeline—"Text → Scene Design → Layout/Heightmap → Assets & Materials → Scene Assembly"—to transform natural language directly into explicit 3D cities with structural consistency, adjustable styles, and object-level editability. It introduces the MajutsuDataset, the MajutsuAgent editing agent, and a set of VLM evaluation metrics (AQS/RDR), achieving an 83.7% reduction in layout FID compared to CityDreamer and a 20.1% reduction compared to CityCraft.

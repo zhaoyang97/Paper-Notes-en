@@ -12,13 +12,17 @@ tags:
 date: 2026-12-01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.02240](https://arxiv.org/abs/2605.02240)  
 **Code**: [https://healthrex.github.io/PhysicianBench/](https://healthrex.github.io/PhysicianBench/)  
 **Area**: Medical LLM  
-**Keywords**: Clinical Agent, Electronic Health Records, Interactive Benchmark, FHIR Environment, Long-Horizon Workflow
+**Keywords**: Clinical Agent, Electronic Health Records, Interactive Benchmark, FHIR Environment, Long-Horizon Workflow  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/](https://en.papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/)  
 
 ## TL;DR
 Stanford researchers introduce PhysicianBench, a verifiable execution benchmark comprising 100 long-horizon clinical tasks and 670 structured checkpoints grounded in real-world consultation cases and standard FHIR EHR environments, revealing substantial gaps in current LLM agents for clinical decision-making.

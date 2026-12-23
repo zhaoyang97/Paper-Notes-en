@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b0ede16d8bb1c39a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b0ede16d8bb1c39a
 **Code**: [https://github.com/xjzzzzzzzz/MCPSafety](https://github.com/xjzzzzzzzz/MCPSafety)  
 **Area**: LLM Safety / Agent Safety / Evaluation Benchmark  
 **Keywords**: Model Context Protocol, MCP Safety, LLM Agent, Tool Poisoning, Safety Evaluation Benchmark, ReAct  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/](https://en.papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/)  
 
 ## TL;DR
 A safety evaluation benchmark built on real-world MCP servers, utilizing a unified 20-category attack taxonomy (covering server/host/user sides) and multi-turn ReAct tasks across 5 real domains. It systematically reveals that current mainstream LLM agents are generally vulnerable in MCP environments and exhibit a "safety-utility trade-off" where stronger capabilities often correlate with lower safety.

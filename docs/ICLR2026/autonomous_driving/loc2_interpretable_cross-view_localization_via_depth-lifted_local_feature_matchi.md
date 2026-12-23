@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c087937c2eb59436
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Loc²: Interpretable Cross-View Localization via Depth-Lifted Local Feature Matching
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c087937c2eb59436
 **Code**: [https://github.com/vita-epfl/Loc2](https://github.com/vita-epfl/Loc2)  
 **Area**: Autonomous Driving / Cross-View Visual Localization  
 **Keywords**: Cross-view Localization, Local Feature Matching, Monocular Depth, Procrustes Alignment, Weak Supervision, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/](https://en.papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/)  
 
 ## TL;DR
 Loc² directly learns local feature correspondences on the **pixel planes of ground and aerial images**, lifts matched points to BEV using monocular depth, and analytically solves for 3-DoF pose and depth scale via **scale-aware Procrustes alignment**. Supervised only by weak camera poses without pixel-level labels, it achieves SOTA results in challenging scenarios such as cross-area and unknown orientation, while matched points themselves serve as visual explanations for localization quality.

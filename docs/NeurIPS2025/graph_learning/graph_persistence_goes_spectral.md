@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3f74eb788658a02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Persistence goes Spectral
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06571](https://arxiv.org/abs/2506.06571)  
 **Code**: [GitHub](https://github.com/Aalto-QuML/SpectRe/)  
 **Area**: Graph Learning / Topological Data Analysis / Graph Representation Learning
-**Keywords**: Persistent Homology, Graph Laplacian Spectrum, GNN Expressivity, SpectRe, Weisfeiler-Leman
+**Keywords**: Persistent Homology, Graph Laplacian Spectrum, GNN Expressivity, SpectRe, Weisfeiler-Leman  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/)  
 
 ## TL;DR
 This paper proposes SpectRe — a novel topological descriptor that incorporates graph Laplacian spectral information into persistent homology (PH) graphs. It proves that SpectRe is strictly more expressive than either PH or spectral methods alone, establishes a local stability theory, and demonstrates improved GNN graph classification performance on both synthetic and real-world datasets.

@@ -14,6 +14,9 @@ content_hash: 72bb74ccb9eeee18
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/) for clean math rendering, diagrams, and cross-venue search.
+
 # HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for Open-Ended RL
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=8d1C6Gf5cl](https://openreview.net/forum?id=8d1C6Gf5cl)  
 **Code**: [https://github.com/Tongyi-ConvAI/Qwen-Character/tree/main/HarnessRL](https://github.com/Tongyi-ConvAI/Qwen-Character/tree/main/HarnessRL)  
 **Area**: LLM Alignment  
-**Keywords**: Rubric-Based RL, Training-Time Harness, Failure Attribution, Just-in-Time Critic, Open-Ended Generation
+**Keywords**: Rubric-Based RL, Training-Time Harness, Failure Attribution, Just-in-Time Critic, Open-Ended Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/](https://en.papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/)  
 
 ## TL;DR
 HarnessRL unifies task sampling, rollout guidance, and rubric criteria into a training-time harness that co-evolves with the policy via memory-backed failure attribution and a just-in-time critic measured on the frozen policy, outperforming the strongest baselines by 2.8-3.1 points on Rubric-Mix-10k while nearly halving the steps to the best OOD checkpoint.

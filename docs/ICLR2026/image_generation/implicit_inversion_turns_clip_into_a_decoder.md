@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: a124cc2fd33f969b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Inversion turns CLIP into a Decoder
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/OmnAI-Lab/implicit-inversion](https://github.com/OmnAI-Lab/implicit-inversion)  
 **Area**: Image Generation / Text-to-Image  
 **Keywords**: CLIP Inversion, Implicit Neural Representation (INR), Text-to-Image, Modality Gap, Frequency-Aware, Generative Capability of Discriminative Models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/](https://en.papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/)  
 
 ## TL;DR
 Without training any generative decoder or fine-tuning CLIP, this work achieves text-to-image generation, style transfer, and image reconstruction by "inverting" a **frozen CLIP image encoder**. By utilizing frequency-aware Implicit Neural Representations (INR) to back-project images from text embeddings, the authors reveal significant untapped generative capabilities within discriminative models.

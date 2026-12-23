@@ -14,13 +14,17 @@ content_hash: 3a515cad06f8af45
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Procedura: Agentic 3D Modeling with Procedural Control
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.26238](https://arxiv.org/abs/2608.26238)  
 **OpenReview**: [https://openreview.net/forum?id=vYtczQfbP9](https://openreview.net/forum?id=vYtczQfbP9)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Procedural 3D Modeling, Agentic 3D Generation, Constructive Solid Geometry (CSG), Typed Mates, Editable Assemblies
+**Keywords**: Procedural 3D Modeling, Agentic 3D Generation, Constructive Solid Geometry (CSG), Typed Mates, Editable Assemblies  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/](https://en.papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/)  
 
 ## TL;DR
 Procedura enables a frozen large language model (LLM) to author 3D objects as parametric constructive solid geometry (CSG) assembly programs joined by typed, machine-checkable mates—combining solved part placement, deterministic verification, and a decoupled vision critic—outperforming native 3D generators and prior 3D-code agents on MechBench-36 and P3D-Bench without any 3D training while directly outputting editable, per-part textured, and Isaac Sim–validated articulated assets.

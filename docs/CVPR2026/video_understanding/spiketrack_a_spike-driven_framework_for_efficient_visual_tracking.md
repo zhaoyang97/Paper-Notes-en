@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdda07ebd72e017c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/spiketrack_a_spike-driven_framework_for_efficient_visual_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/spiketrack_a_spike-driven_framework_for_efficient_visual_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpikeTrack: A Spike-driven Framework for Efficient Visual Tracking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23963](https://arxiv.org/abs/2602.23963)  
 **Code**: Yes (mentioned in paper)  
 **Area**: Video Understanding  
-**Keywords**: Spiking Neural Networks, Visual Tracking, Energy Efficiency, Asymmetric Architecture, Memory Retrieval
+**Keywords**: Spiking Neural Networks, Visual Tracking, Energy Efficiency, Asymmetric Architecture, Memory Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/spiketrack_a_spike-driven_framework_for_efficient_visual_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/spiketrack_a_spike-driven_framework_for_efficient_visual_tracking/)  
 
 ## TL;DR
 Propose SpikeTrack, the first RGB visual tracking framework fully compliant with the spike-driven paradigm. By utilizing asymmetric timestep expansion, unidirectional information flow, and a brain-inspired Memory Retrieval Module (MRM), it achieves SOTA performance among SNN trackers and performs on par with ANN trackers, while consuming only 1/26 the energy of TransT.

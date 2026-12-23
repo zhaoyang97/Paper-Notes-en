@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d05cf4ce10fefbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/remote_sensing_image_super-resolution_for_imbalanced_textures_a_texture-aware_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/remote_sensing_image_super-resolution_for_imbalanced_textures_a_texture-aware_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Remote Sensing Image Super-Resolution for Imbalanced Textures: A Texture-Aware Diffusion Framework
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Remote_Sensing_Image_Super-Resolution_for_Imbalanced_Textures_A_Texture_Aware_Diffusion_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZezFuture/TexAdiff  
 **Area**: Remote Sensing / Super-Resolution / Diffusion Models  
-**Keywords**: RSISR, Imbalanced Textures, Diffusion Prior, RTDM, Texture-Aware Sampling
+**Keywords**: RSISR, Imbalanced Textures, Diffusion Prior, RTDM, Texture-Aware Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/remote_sensing_image_super-resolution_for_imbalanced_textures_a_texture-aware_di/](https://en.papernotes.org/CVPR2026/remote_sensing/remote_sensing_image_super-resolution_for_imbalanced_textures_a_texture-aware_di/)  
 
 ## TL;DR
 To address the "globally random but locally clustered" nature of textures in remote sensing images—which leads to extreme texture imbalance compared to natural images—this paper proposes TexADiff. The framework estimates a Relative Texture Density Map (RTDM) to characterize texture distribution and injects it into the diffusion super-resolution process via a threefold strategy: "spatial condition + loss modulation + sampling schedule." This ensures the model generates realistic high-frequency details in texture-rich regions while suppressing hallucinations in texture-sparse regions, achieving superior perceptual metrics across multiple remote sensing benchmarks.

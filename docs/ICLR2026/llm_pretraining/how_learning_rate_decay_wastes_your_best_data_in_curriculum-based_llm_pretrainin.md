@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f51df1d5834b541e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Learning Rate Decay Wastes Your Best Data in Curriculum-Based LLM Pretraining
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T5wkZJqzkz](https://openreview.net/forum?id=T5wkZJqzkz)  
 **Area**: LLM Pretraining / Curriculum Learning / Optimization  
-**Keywords**: Data Curriculum, Learning Rate Decay, Model Averaging, Pretraining, High-Quality Data
+**Keywords**: Data Curriculum, Learning Rate Decay, Model Averaging, Pretraining, High-Quality Data  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/](https://en.papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/)  
 
 ## TL;DR
 The authors identify a natural conflict between "ascending quality data curriculum" and "learning rate (LR) decay." High-quality data is intentionally placed at the end of training but coincides with the stage where the LR is decayed to its minimum, resulting in minimal update steps and wasted data. By utilizing "gentle decay + replacing decay with model averaging," the study improves average benchmark scores by 1.64% relative to random shuffling on a 1.5B model / 30B tokens by simply rearranging the data.

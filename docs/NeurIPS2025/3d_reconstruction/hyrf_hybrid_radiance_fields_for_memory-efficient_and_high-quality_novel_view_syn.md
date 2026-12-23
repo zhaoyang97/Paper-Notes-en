@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88fe4b249311d7ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyRF: Hybrid Radiance Fields for Memory-efficient and High-quality Novel View Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17083](https://arxiv.org/abs/2509.17083)  
 **Code**: [Project Page](https://wzpscott.github.io/hyrf/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Neural Radiance Fields, Hybrid Representation, Model Compression, Real-time Rendering
+**Keywords**: 3D Gaussian Splatting, Neural Radiance Fields, Hybrid Representation, Model Compression, Real-time Rendering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/)  
 
 ## TL;DR
 

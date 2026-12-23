@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf35fbdb5d9483ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Class-Partitioned VQ-VAE and Latent Flow Matching for Point Cloud Scene Generation
 
 **Conference**: AAAI2026  
 **arXiv**: [2601.12391](https://arxiv.org/abs/2601.12391)  
 **Code**: [ddsediri/CPVQ-VAE-LFMM](https://github.com/ddsediri/CPVQ-VAE-LFMM)  
 **Area**: 3D Generation & Editing  
-**Keywords**: point cloud generation, scene generation, VQ-VAE, flow matching, codebook partitioning
+**Keywords**: point cloud generation, scene generation, VQ-VAE, flow matching, codebook partitioning  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/](https://en.papernotes.org/AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati/)  
 
 ## TL;DR
 

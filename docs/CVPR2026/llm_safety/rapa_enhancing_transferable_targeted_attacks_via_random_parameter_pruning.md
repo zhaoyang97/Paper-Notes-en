@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe96a8f4bd455243
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/rapa_enhancing_transferable_targeted_attacks_via_random_parameter_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/rapa_enhancing_transferable_targeted_attacks_via_random_parameter_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RaPA: Enhancing Transferable Targeted Attacks via Random Parameter Pruning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_RaPA_Enhancing_Transferable_Targeted_Attacks_via_Random_Parameter_Pruning_CVPR_2026_paper.html)  
 **Code**: [https://github.com/molarsu/RaPA](https://github.com/molarsu/RaPA)  
 **Area**: Safety  
-**Keywords**: Targeted Transferable Attacks, Adversarial Examples, Random Parameter Pruning, Self-Ensemble, Importance Regularization
+**Keywords**: Targeted Transferable Attacks, Adversarial Examples, Random Parameter Pruning, Self-Ensemble, Importance Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/rapa_enhancing_transferable_targeted_attacks_via_random_parameter_pruning/](https://en.papernotes.org/CVPR2026/llm_safety/rapa_enhancing_transferable_targeted_attacks_via_random_parameter_pruning/)  
 
 ## TL;DR
 RaPA discovers that adversarial perturbations in existing targeted transfer attacks over-rely on a few key parameters in the surrogate model. By applying random parameter pruning (DropConnect) at each optimization step, it implicitly adds an "importance equalization regularization" to the loss. This disperses the dependency and significantly improves targeted attack success rates across architectures (especially CNN $\rightarrow$ Transformer).

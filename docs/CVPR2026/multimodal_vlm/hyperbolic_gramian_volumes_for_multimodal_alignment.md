@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73065fe99207760e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Gramian Volumes for Multimodal Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Na_Hyperbolic_Gramian_Volumes_for_Multimodal_Alignment_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Cross-modal Alignment / Hyperbolic Geometry  
-**Keywords**: Gramian Volume, Hyperbolic Geometry, Video-Text Retrieval, Contrastive Learning, Mixed Geometry
+**Keywords**: Gramian Volume, Hyperbolic Geometry, Video-Text Retrieval, Contrastive Learning, Mixed Geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/)  
 
 ## TL;DR
 To address the "volume collapse" issue (where $\det \approx 1$ and variance is near 0) of Euclidean Gramian volumes under L2 normalization, this paper translates Gramian volume alignment to hyperbolic (Lorentz model) space to preserve variance. By using a learnable scalar $\alpha$ to perform a convex combination of Euclidean and hyperbolic volumes, the proposed HyperGRAM achieves a zero-shot T2V Recall@1 improvement of +1.8% to +2.9% over Euclidean GRAM across four video-text retrieval benchmarks.

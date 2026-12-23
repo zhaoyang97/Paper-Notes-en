@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 5ee96f9c56fc7e25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Diffusion Models Memorize
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.25705](https://arxiv.org/abs/2509.25705)  
 **Paper**: [https://arxiv.org/abs/2509.25705](https://arxiv.org/abs/2509.25705)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Data Memorization, Classifier-Free Guidance, Early Overestimation, Latent Space Dynamics
+**Keywords**: Diffusion Models, Data Memorization, Classifier-Free Guidance, Early Overestimation, Latent Space Dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/](https://en.papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/)  
 
 ## TL;DR
 Revealing that memorization in diffusion models is fundamentally driven by early overestimation of training samples amplified by classifier-free guidance, which prematurely suppresses initial noise variance and forces latent trajectories to collapse onto the memorized image.

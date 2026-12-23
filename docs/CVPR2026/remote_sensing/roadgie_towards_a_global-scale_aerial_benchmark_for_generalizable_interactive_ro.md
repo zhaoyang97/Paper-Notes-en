@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e36fd62dd73b4ae8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoadGIE: Towards A Global-Scale Aerial Benchmark for Generalizable Interactive Road Extraction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_RoadGIE_Towards_A_Global-Scale_Aerial_Benchmark_for_Generalizable_Interactive_Road_CVPR_2026_paper.html)  
 **Code**: https://github.com/chaineypung/RoadGIE  
 **Area**: Remote Sensing  
-**Keywords**: Road Network Extraction, Interactive Segmentation, Remote Sensing Benchmark, Topological Connectivity, Scribble Prompt
+**Keywords**: Road Network Extraction, Interactive Segmentation, Remote Sensing Benchmark, Topological Connectivity, Scribble Prompt  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/](https://en.papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/)  
 
 ## TL;DR
 Ours first constructs WorldRoadSeg-360K—a global aerial road network segmentation benchmark covering 223 cities in 38 countries with 367,000 pixel-level annotations. Based on this, RoadGIE is proposed: a real-time road extraction framework with only 3.7M parameters that supports "connectivity-aware" interaction (clicks/scribbles), achieving Prev. SOTA in segmentation accuracy and topological consistency while reducing manual annotation time by approximately 79%.

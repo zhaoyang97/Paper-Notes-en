@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 271a9e005988827a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthesizing Near-Boundary OOD Samples for Out-of-Distribution Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.10225](https://arxiv.org/abs/2507.10225)  
 **Code**: [https://github.com/Jarvisgivemeasuit/SynOOD](https://github.com/Jarvisgivemeasuit/SynOOD)  
 **Area**: Image Generation
-**Keywords**: Out-of-distribution detection, near-boundary sample synthesis, CLIP fine-tuning, diffusion model generation, negative labels
+**Keywords**: Out-of-distribution detection, near-boundary sample synthesis, CLIP fine-tuning, diffusion model generation, negative labels  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/](https://en.papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b31da2ec52ab2227
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b31da2ec52ab2227
 **Code**: [https://github.com/galilai-group/llm-jepa](https://github.com/galilai-group/llm-jepa)  
 **Area**: LLM Pre-training / Representation Learning / Self-supervised  
 **Keywords**: JEPA, latent space training, joint embedding prediction, multi-view, LLM fine-tuning and pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/](https://en.papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/)  
 
 ## TL;DR
 The successful Joint Embedding Predictive Architecture (JEPA) from computer vision is adapted for LLMs for the first time. By adding a latent space objective—"predicting Code embeddings from Text embeddings"—alongside the standard next-token reconstruction loss, this method significantly outperforms standard fine-tuning and pre-training across four model families and four datasets without sacrificing generative capabilities or suffering from overfitting.

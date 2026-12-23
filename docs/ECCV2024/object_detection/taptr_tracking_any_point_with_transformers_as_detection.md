@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9158a25b25882363
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPTR: Tracking Any Point with Transformers as Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.13042](https://arxiv.org/abs/2403.13042)  
 **Code**: [https://taptr.github.io](https://taptr.github.io)  
 **Area**: Video Understanding  
-**Keywords**: Point tracking, Transformer, DETR, optical flow, TAP
+**Keywords**: Point tracking, Transformer, DETR, optical flow, TAP  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/](https://en.papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)  
 
 ## TL;DR
 

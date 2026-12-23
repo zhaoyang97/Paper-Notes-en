@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: deead33364f71017
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuoGen: Towards Autonomous Interleaved Multimodal Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_DuoGen_Towards_Autonomous_Interleaved_Multimodal_Generation_CVPR_2026_paper.html)  
 **Code**: https://research.nvidia.com/labs/dir/duogen (Project page, paper claims data & code released)  
 **Area**: Multimodal VLM  
-**Keywords**: Interleaved multimodal generation, unified multimodal model, decoupled training, video DiT, instruction tuning data
+**Keywords**: Interleaved multimodal generation, unified multimodal model, decoupled training, video DiT, instruction tuning data  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation/)  
 
 ## TL;DR
 DuoGen combines a pre-trained MLLM with a video-pre-trained DiT. Using a special `<BOV>` token, the MLLM autonomously decides when to generate images, while all preceding images in the sequence serve as conditioning frames for the DiT to continue generation. Combined with a two-stage decoupled training strategy and a high-quality dataset of 298k interleaved instructions synthesized from cleaned web data, it outperforms open-source unified models across interleaved generation, text-to-image (T2I), and image editing tasks.

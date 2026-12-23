@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 020b67811f88318a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/editable_image_elements_for_controllable_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/editable_image_elements_for_controllable_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Editable Image Elements for Controllable Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.16029](https://arxiv.org/abs/2404.16029)  
 **Code**: [Yes](https://jitengmu.github.io/Editable_Image_Elements/)  
 **Area**: Image Generation / Image Editing  
-**Keywords**: Image Editing, Diffusion Models, Editable Representation, Superpixel Decomposition, Spatial Control
+**Keywords**: Image Editing, Diffusion Models, Editable Representation, Superpixel Decomposition, Spatial Control  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/editable_image_elements_for_controllable_synthesis/](https://en.papernotes.org/ECCV2024/image_generation/editable_image_elements_for_controllable_synthesis/)  
 
 ## TL;DR
 

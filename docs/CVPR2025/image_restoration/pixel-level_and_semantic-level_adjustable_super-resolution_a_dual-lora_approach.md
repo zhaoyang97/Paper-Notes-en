@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d4c0a93ed915446
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/pixel-level_and_semantic-level_adjustable_super-resolution_a_dual-lora_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/pixel-level_and_semantic-level_adjustable_super-resolution_a_dual-lora_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel-level and Semantic-level Adjustable Super-resolution: A Dual-LoRA Approach
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03017](https://arxiv.org/abs/2412.03017)  
 **Code**: [GitHub](https://github.com/csslc/PiSA-SR)  
 **Area**: Image Restoration  
-**Keywords**: Image Super-Resolution, Dual LoRA, Adjustable Super-Resolution, Diffusion Models, Fidelity-Perception Trade-off
+**Keywords**: Image Super-Resolution, Dual LoRA, Adjustable Super-Resolution, Diffusion Models, Fidelity-Perception Trade-off  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/pixel-level_and_semantic-level_adjustable_super-resolution_a_dual-lora_approach/](https://en.papernotes.org/CVPR2025/image_restoration/pixel-level_and_semantic-level_adjustable_super-resolution_a_dual-lora_approach/)  
 
 ## TL;DR
 

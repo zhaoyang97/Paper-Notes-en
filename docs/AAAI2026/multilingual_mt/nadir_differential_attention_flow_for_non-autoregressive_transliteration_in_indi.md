@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 157bd34855f0dc96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multilingual_mt/nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multilingual_mt/nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/) for clean math rendering, diagrams, and cross-venue search.
+
 # NADIR: Differential Attention Flow for Non-Autoregressive Transliteration in Indic Languages
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.12389](https://arxiv.org/abs/2601.12389)  
 **Code**: None  
 **Area**: Natural Language Processing / Multilingual Transliteration
-**Keywords**: Non-autoregressive models, differential attention mechanism, mixture of experts, transliteration, Indic languages
+**Keywords**: Non-autoregressive models, differential attention mechanism, mixture of experts, transliteration, Indic languages  
+**Web**: [https://en.papernotes.org/AAAI2026/multilingual_mt/nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/](https://en.papernotes.org/AAAI2026/multilingual_mt/nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/)  
 
 ## TL;DR
 

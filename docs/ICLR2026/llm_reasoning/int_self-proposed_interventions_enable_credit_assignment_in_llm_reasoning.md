@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4066dad7920bbcbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # InT: Self-Proposed Interventions Enable Credit Assignment in LLM Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YAhTj2VgBw](https://openreview.net/forum?id=YAhTj2VgBw)  
 **Area**: LLM Reasoning  
-**Keywords**: Credit Assignment, Reinforcement Learning, Self-verification, One-step Intervention, Mathematical Reasoning
+**Keywords**: Credit Assignment, Reinforcement Learning, Self-verification, One-step Intervention, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/)  
 
 ## TL;DR
 Addressing the credit assignment challenge in outcome-reward RL where "entire trajectories are rewarded or punished together, failing to distinguish correct from incorrect steps," this paper has the model self-verify against a reference answer to propose a **single-step corrective intervention** for the first error in a failed trajectory. By "patching" these interventions into the base model via SFT followed by RL, the 4B model's accuracy on IMO-AnswerBench increased by nearly 14%, surpassing gpt-oss-20b.

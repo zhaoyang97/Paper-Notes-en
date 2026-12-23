@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e973849a70f72275
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manzano: A Simple and Scalable Unified Multimodal Model with a Hybrid Vision Tokenizer
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e973849a70f72275
 **Code**: TBD  
 **Area**: Multimodal / Unified Understanding and Generation  
 **Keywords**: Unified multimodal model, hybrid vision tokenizer, autoregressive, diffusion decoder, task conflict, model scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/](https://en.papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/)  
 
 ## TL;DR
 Manzano utilizes a hybrid tokenizer consisting of a shared vision encoder and two lightweight adapters (continuous tokens for understanding, discrete tokens for generation). This allows a unified autoregressive LLM to learn both understanding and generation within the same semantic space, while delegating pixel rendering to an external diffusion decoder. This approach nearly eliminates task conflict between understanding and generation and validates scalability from 300M to 30B parameters.

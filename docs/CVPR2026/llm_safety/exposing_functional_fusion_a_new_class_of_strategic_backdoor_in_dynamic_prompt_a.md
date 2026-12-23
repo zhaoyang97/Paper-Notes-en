@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8dbc94f7cbc623f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/exposing_functional_fusion_a_new_class_of_strategic_backdoor_in_dynamic_prompt_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/exposing_functional_fusion_a_new_class_of_strategic_backdoor_in_dynamic_prompt_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing Functional Fusion: A New Class of Strategic Backdoor in Dynamic Prompt Architectures
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8dbc94f7cbc623f0
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Backdoor Attack, Visual Prompt Tuning, Dynamic Prompt Generation, Parameter-Efficient Fine-Tuning, ViT Security  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/exposing_functional_fusion_a_new_class_of_strategic_backdoor_in_dynamic_prompt_a/](https://en.papernotes.org/CVPR2026/llm_safety/exposing_functional_fusion_a_new_class_of_strategic_backdoor_in_dynamic_prompt_a/)  
 
 ## TL;DR
 This paper proposes VIPER—the first ViT backdoor attack framework built on a dynamic Visual Prompt Generator (VPG). Through the joint optimization of triggers and prompts, it induces a new phenomenon called "Functional Fusion," where malicious logic and benign utility are compressed into the same sparse, high-amplitude parameter core. This creates a "hostage dilemma" for defenders: removing the attack via pruning inevitably destroys benign accuracy. VIPER maintains nearly 100% ASR, superior clean accuracy, and negligible inference overhead (+0.06ms).

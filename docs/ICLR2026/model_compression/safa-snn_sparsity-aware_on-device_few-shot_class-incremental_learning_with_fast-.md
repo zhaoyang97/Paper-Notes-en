@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b727dd9be202731
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAFA-SNN: Sparse-aware Fast Adaptive Spiking Neural Network for On-device Few-Shot Class-Incremental Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9jcB40wjk3](https://openreview.net/forum?id=9jcB40wjk3)  
 **Code**: https://github.com/ZhangHuiJing2020/SAFA-SNN  
 **Area**: Model Compression / On-device Learning / Spiking Neural Networks / Class-Incremental Learning  
-**Keywords**: Spiking Neural Networks, Few-Shot Class-Incremental Learning, On-device Learning, Dynamic Threshold, Zero-order Optimization
+**Keywords**: Spiking Neural Networks, Few-Shot Class-Incremental Learning, On-device Learning, Dynamic Threshold, Zero-order Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/](https://en.papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/)  
 
 ## TL;DR
 This paper proposes SAFA-SNN, which utilizes a "sparse-aware dynamic threshold + zero-order optimization + prototype orthogonal subspace projection" toolkit to enable Spiking Neural Networks (SNNs) to perform Few-Shot Class-Incremental Learning (FSCIL) on resource-constrained edge devices. It achieves a 4.01% higher accuracy than the second-best method in the final session of Mini-ImageNet and reduces training energy consumption by approximately 20% on CIFAR-100.

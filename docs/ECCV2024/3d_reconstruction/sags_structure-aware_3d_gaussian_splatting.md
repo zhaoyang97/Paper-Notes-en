@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 162e77cf737fc103
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGS: Structure-Aware 3D Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.19149](https://arxiv.org/abs/2404.19149)  
 **Code**: [Available](https://eververas.github.io/SAGS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, graph neural network, structure-aware, novel view synthesis, model compression
+**Keywords**: 3D Gaussian Splatting, graph neural network, structure-aware, novel view synthesis, model compression  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/](https://en.papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/)  
 
 ## TL;DR
 

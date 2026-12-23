@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbdc76d8ccf93a6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expert Divergence Learning for MoE-based Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00054](https://arxiv.org/abs/2603.00054)  
 **Code**: Not released  
 **Area**: LLM Efficiency / MoE  
-**Keywords**: Mixture-of-Experts, Expert Homogenization, Routing Diversity, Jensen-Shannon Divergence, Domain Specialization
+**Keywords**: Mixture-of-Experts, Expert Homogenization, Routing Diversity, Jensen-Shannon Divergence, Domain Specialization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/)  
 
 ## TL;DR
 This work addresses the expert homogenization problem in MoE training by maximizing the Jensen-Shannon divergence of routing distributions across different data domains. This encourages different domains to activate distinct subsets of experts, improving expert specialization and language modeling performance on models ranging from 3B to 15B parameters.

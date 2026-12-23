@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92d5fa5a7062ac00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Destructive Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ERNpUGr8M5](https://openreview.net/forum?id=ERNpUGr8M5)  
 **Code**: https://github.com/ZJUWYH/seam  
 **Area**: AI Safety / Alignment / Defense against Harmful Fine-tuning  
-**Keywords**: Harmful Fine-tuning Attacks, Self-destructive Models, Gradient Coupling, Alignment Enhancement, Hessian-free Estimation
+**Keywords**: Harmful Fine-tuning Attacks, Self-destructive Models, Gradient Coupling, Alignment Enhancement, Hessian-free Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/)  
 
 ## TL;DR
 This paper proposes SEAM, an alignment-stage defense method that transforms LLMs into "self-destructive models" by forcing the gradient directions of benign and harmful tasks to be opposite. Normal tasks function as usual, but any attempt at harmful fine-tuning causes significant degradation or complete collapse, placing attackers in a dilemma where "weak attacks fail to break through, while strong attacks trigger model self-destruction."

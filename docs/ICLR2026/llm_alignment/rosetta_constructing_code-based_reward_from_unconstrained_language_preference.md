@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e85953630529568
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROSETTA: Constructing Code-Based Reward from Unconstrained Language Preference
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 9e85953630529568
 **Paper**: [OpenReview](https://openreview.net/forum?id=Ig6goVdtjb)  
 **Code**: None  
 **Area**: Alignment RLHF / Language Preference Reward Construction / Embodied AI  
-**Keywords**: Language Preference Alignment, Code Reward, Reinforcement Learning, Embodied AI, Human Feedback
+**Keywords**: Language Preference Alignment, Code Reward, Reinforcement Learning, Embodied AI, Human Feedback  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/](https://en.papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/)  
 
 ## TL;DR
 ROSETTA decomposes spontaneous, time-varying natural language preferences in robot interactions into three steps: "preference grounding, reward staging, and code generation/verification," generating online trainable code reward functions that achieve an 87% success rate and 86% human satisfaction across 116 preferences.

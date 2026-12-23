@@ -14,13 +14,17 @@ content_hash: 1ceef62d4bbeed63
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counter-GEO-Bench: Evaluating Defenses Against Information-Distorting Generative Engine Optimization
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1472/)  
 **Code**: [https://huggingface.co/datasets/counter-geo/counter-geo-bench](https://huggingface.co/datasets/counter-geo/counter-geo-bench)  
 **Area**: LLM Safety  
-**Keywords**: Generative Engine Optimization, Retrieval-Augmented Generation, Information Distortion, Safety Benchmark, Contrastive Detection
+**Keywords**: Generative Engine Optimization, Retrieval-Augmented Generation, Information Distortion, Safety Benchmark, Contrastive Detection  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/](https://en.papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/)  
 
 ## TL;DR
 This paper introduces COUNTER-GEO-BENCH, the first defense benchmark targeting information-distorting Generative Engine Optimization (GEO) in search-augmented LLMs, revealing that commercial safety guardrails fail completely against fluent misinformation, and proposes C-GEO Guard, a lightweight 184M contrastive detector reducing Attack Success Rate by 47.6% relative with zero utility loss.

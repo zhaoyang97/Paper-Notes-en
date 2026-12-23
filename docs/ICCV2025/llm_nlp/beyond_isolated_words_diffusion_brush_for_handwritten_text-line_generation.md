@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b16f6460aab0db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_nlp/beyond_isolated_words_diffusion_brush_for_handwritten_text-line_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_nlp/beyond_isolated_words_diffusion_brush_for_handwritten_text-line_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Isolated Words: Diffusion Brush for Handwritten Text-Line Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.03256](https://arxiv.org/abs/2508.03256)  
 **Code**: [https://github.com/dailenson/DiffBrush](https://github.com/dailenson/DiffBrush)  
 **Area**: LLM (Other)  
-**Keywords**: Handwritten text generation, diffusion model, text-line generation, style imitation, content accuracy
+**Keywords**: Handwritten text generation, diffusion model, text-line generation, style imitation, content accuracy  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_nlp/beyond_isolated_words_diffusion_brush_for_handwritten_text-line_generation/](https://en.papernotes.org/ICCV2025/llm_nlp/beyond_isolated_words_diffusion_brush_for_handwritten_text-line_generation/)  
 
 ## TL;DR
 

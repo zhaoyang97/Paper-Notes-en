@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 811bbef705fbbc86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/flipsketch_sketch_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/flipsketch_sketch_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlipSketch: Flipping Static Drawings to Text-Guided Sketch Animations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.10818](https://arxiv.org/abs/2411.10818)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Sketch Animation, Text-guided, Video Diffusion Models, Flipbook Animation, DDIM Inversion
+**Keywords**: Sketch Animation, Text-guided, Video Diffusion Models, Flipbook Animation, DDIM Inversion  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/flipsketch_sketch_animation/](https://en.papernotes.org/CVPR2025/image_generation/flipsketch_sketch_animation/)  
 
 ## TL;DR
 

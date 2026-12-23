@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fcfc89b7b95535d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/) for clean math rendering, diagrams, and cross-venue search.
+
 # BootComp: Controllable Human Image Generation with Personalized Multi-Garments
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16801](https://arxiv.org/abs/2411.16801)  
 **Code**: [https://omnious.github.io/BootComp](https://omnious.github.io/BootComp)  
 **Area**: Controllable Image Generation / Virtual Try-On  
-**Keywords**: Multi-Garment Human Generation, Synthetic Data Pipeline, Decomposition Network, Diffusion Model Composition, Virtual Try-On
+**Keywords**: Multi-Garment Human Generation, Synthetic Data Pipeline, Decomposition Network, Diffusion Model Composition, Virtual Try-On  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/](https://en.papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/)  
 
 ## TL;DR
 This paper proposes BootComp, which trains a decomposition network to extract product-view garment images from human images to construct a large-scale synthetic paired dataset. It then trains a dual-path diffusion model to generate controllable human images conditioned on multiple reference garments, achieving a 30% improvement in MP-LPIPS over the state-of-the-art (SOTA).

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 64454b3af0c27f74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Spurious Correlation via Distributionally Robust Learning with Hierarchical Ambiguity Sets
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02818](https://arxiv.org/abs/2510.02818)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Spurious Correlation, Distributionally Robust Optimization, Hierarchical Ambiguity Sets, Wasserstein Distance, Minority Shift
+**Keywords**: Spurious Correlation, Distributionally Robust Optimization, Hierarchical Ambiguity Sets, Wasserstein Distance, Minority Shift  
+**Web**: [https://en.papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/](https://en.papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/)  
 
 ## TL;DR
 A hierarchical DRO framework is proposed to capture both group proportion shifts and intra-group distributional shifts. By defining intra-group ambiguity sets using the $W_\infty$ distance in semantic space, the method achieves SOTA performance on standard benchmarks. Furthermore, it maintains strong robustness in newly designed minority distribution shift settings where existing methods fail.

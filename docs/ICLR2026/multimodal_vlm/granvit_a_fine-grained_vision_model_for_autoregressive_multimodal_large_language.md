@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 35c6cb59ad18e4ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # GranViT: A Fine-Grained Vision Model For Autoregressive Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 35c6cb59ad18e4ac
 **Code**: TBD  
 **Area**: Multimodal Vision Encoder / Fine-grained Perception  
 **Keywords**: Vision Encoder, MLLM, Fine-grained Perception, Autoregressive Pre-training, Region-level Annotation, Self-distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/](https://en.papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/)  
 
 ## TL;DR
 By constructing the Gran-29M dataset with 29.51 million images and 183 million region-level annotations, and pre-training a vision encoder using bidirectional "Bbox→Caption / Caption→Bbox" autoregressive tasks along with local self-distillation, GranViT enables a ViT to possess fine-grained local perception capabilities aligned with the LLM semantic space for the first time, achieving new SOTAs in visual grounding and OCR understanding.

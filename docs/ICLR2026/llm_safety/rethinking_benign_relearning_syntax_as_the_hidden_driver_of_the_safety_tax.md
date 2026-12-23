@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: ed644f693c3567e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Benign Relearning: Syntax as the Hidden Driver of Unlearning Failures
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: ed644f693c3567e9
 **Code**: Not released  
 **Area**: LLM Evaluation  
 **Keywords**: machine_unlearning, LLM_safety, syntactic_similarity, benign_relearning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/](https://en.papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/)  
 
 ## TL;DR
 

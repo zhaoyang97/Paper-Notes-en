@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3898ce762d39a7bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/expressive_temporal_specifications_for_reward_monitoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/expressive_temporal_specifications_for_reward_monitoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expressive Temporal Specifications for Reward Monitoring
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12808](https://arxiv.org/abs/2511.12808)  
 **Code**: [github](https://github.com/nightly/quantitative-reward-monitoring)  
 **Area**: Other
-**Keywords**: Temporal Logic, Reward Monitor, Quantitative Semantics, Sparse Reward, Reinforcement Learning
+**Keywords**: Temporal Logic, Reward Monitor, Quantitative Semantics, Sparse Reward, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/expressive_temporal_specifications_for_reward_monitoring/](https://en.papernotes.org/AAAI2026/others/expressive_temporal_specifications_for_reward_monitoring/)  
 
 ## TL;DR
 

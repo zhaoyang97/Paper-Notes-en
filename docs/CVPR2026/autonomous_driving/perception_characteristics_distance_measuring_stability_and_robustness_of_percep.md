@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d41671c9293cebe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/perception_characteristics_distance_measuring_stability_and_robustness_of_percep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/perception_characteristics_distance_measuring_stability_and_robustness_of_percep/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perception Characteristics Distance: Measuring Stability and Robustness of Perception System in Dynamic Conditions under a Certain Decision Rule
 
 **Conference**: CVPR2026  
 **arXiv**: [2506.09217](https://arxiv.org/abs/2506.09217)  
 **Code**: [datadrivenwheels/PCD_Python](https://github.com/datadrivenwheels/PCD_Python)  
 **Area**: Autonomous Driving / Perception Evaluation  
-**Keywords**: Perception evaluation metrics, distance reliability, uncertainty modeling, variance change-point detection, autonomous driving safety
+**Keywords**: Perception evaluation metrics, distance reliability, uncertainty modeling, variance change-point detection, autonomous driving safety  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/perception_characteristics_distance_measuring_stability_and_robustness_of_percep/](https://en.papernotes.org/CVPR2026/autonomous_driving/perception_characteristics_distance_measuring_stability_and_robustness_of_percep/)  
 
 ## TL;DR
 

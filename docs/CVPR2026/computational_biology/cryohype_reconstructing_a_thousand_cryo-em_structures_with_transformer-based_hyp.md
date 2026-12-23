@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd641a55acd5be99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/) for clean math rendering, diagrams, and cross-venue search.
+
 # CryoHype: Reconstructing a Thousand Cryo-EM Structures with Transformer-Based Hypernetworks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.06332](https://arxiv.org/abs/2512.06332)  
 **Code**: [https://cryohype.cs.princeton.edu/](https://cryohype.cs.princeton.edu/)  
 **Area**: Computational Biology  
-**Keywords**: Cryo-EM, heterogeneous reconstruction, Hypernetwork, Transformer, Implicit Neural Representation
+**Keywords**: Cryo-EM, heterogeneous reconstruction, Hypernetwork, Transformer, Implicit Neural Representation  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/](https://en.papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/)  
 
 ## TL;DR
 Ours proposes CryoHype, a Cryo-EM reconstruction method based on a Transformer hypernetwork, which reduces parameter sharing by dynamically adjusting the weights of Implicit Neural Representations (INR), achieving simultaneous reconstruction of 1000 different protein structures from unlabeled Cryo-EM images for the first time.

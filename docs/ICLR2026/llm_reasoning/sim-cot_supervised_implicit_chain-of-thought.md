@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f850abe42747520b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/sim-cot_supervised_implicit_chain-of-thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/sim-cot_supervised_implicit_chain-of-thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIM-CoT: Supervised Implicit Chain-of-Thought
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6YRJ4jmVQl](https://openreview.net/forum?id=6YRJ4jmVQl)  
 **Code**: https://github.com/InternLM/SIM-CoT  
 **Area**: LLM Reasoning  
-**Keywords**: Implicit Chain-of-Thought, Step-level Supervision, Latent Representation Collapse, Token Efficiency, Auxiliary Decoder
+**Keywords**: Implicit Chain-of-Thought, Step-level Supervision, Latent Representation Collapse, Token Efficiency, Auxiliary Decoder  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/sim-cot_supervised_implicit_chain-of-thought/](https://en.papernotes.org/ICLR2026/llm_reasoning/sim-cot_supervised_implicit_chain-of-thought/)  
 
 ## TL;DR
 SIM-CoT identifies that implicit Chain-of-Thought (CoT) suffers from latent representation collapse when increasing reasoning tokens due to a lack of fine-grained supervision. It introduces a "disposable" auxiliary decoder during training to align each implicit latent with its corresponding explicit reasoning step. This stabilizes training and enriches semantics, improving Coconut by +8.2% on GPT-2 and allowing implicit CoT to outperform explicit CoT for the first time, all while adding zero overhead during inference.

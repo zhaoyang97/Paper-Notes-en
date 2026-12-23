@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 65ad4cbe2e1d2165
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Can Learn Tokenization End-to-End with Reinforcement Learning
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 65ad4cbe2e1d2165
 **Code**: https://github.com/SamD770/bitter-lesson-tokenization  
 **Area**: LLM Pre-training / End-to-End Tokenization / Byte-level Language Modeling  
 **Keywords**: End-to-end tokenization, score function estimator, REINFORCE, autoregressive U-Net, byte-level LLM  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/)  
 
 ## TL;DR
 This paper models the decision of "where to draw token boundaries" in byte-level LLMs as a discrete stochastic process. By using a score function estimator equipped with early-exit relative rewards, time discounting, and batch-relative advantage, it achieves end-to-end learning of tokenization. The method outperforms straight-through estimators on a 147M natural language model and a 90M code model, approaching the performance of BPE-guided downsampling.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2ce7b7256f43a5ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified In-Context Video Editing
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 2ce7b7256f43a5ea
 **Code**: Project Page https://zixuan-ye.github.io/UNIC  
 **Area**: Video Generation / Video Editing / Diffusion Models  
 **Keywords**: in-context video editing, video editing, multi-task unification, DiT, conditional control  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/](https://en.papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/)  
 
 ## TL;DR
 UNIC represents the source video, multimodal editing conditions, and target video noise latents as a single token sequence. This allows the video DiT to perform ID insertion/replacement/deletion, stylization, first-frame propagation, and re-camera control using native full attention within the context, while mitigating multi-task confusion through Task-aware RoPE and Condition Bias.

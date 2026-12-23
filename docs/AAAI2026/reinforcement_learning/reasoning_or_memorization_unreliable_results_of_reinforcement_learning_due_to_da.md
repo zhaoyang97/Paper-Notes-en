@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f298c66e43dd6c0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/reasoning_or_memorization_unreliable_results_of_reinforcement_learning_due_to_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/reasoning_or_memorization_unreliable_results_of_reinforcement_learning_due_to_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning or Memorization? Unreliable Results of Reinforcement Learning Due to Data Contamination
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.10532](https://arxiv.org/abs/2507.10532)  
 **Code**: [github](https://github.com/wumingqi/LLM-Math-Evaluation)  
 **Area**: Reinforcement Learning
-**Keywords**: Data Contamination, LLM Reasoning, Spurious Rewards, RLVR, Math Reasoning Evaluation
+**Keywords**: Data Contamination, LLM Reasoning, Spurious Rewards, RLVR, Math Reasoning Evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/reasoning_or_memorization_unreliable_results_of_reinforcement_learning_due_to_da/](https://en.papernotes.org/AAAI2026/reinforcement_learning/reasoning_or_memorization_unreliable_results_of_reinforcement_learning_due_to_da/)  
 
 ## TL;DR
 

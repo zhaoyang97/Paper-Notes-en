@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 46b036152d351fc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/ai-based_traffic_modeling_for_network_security_and_privacy_challenges_ahead/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/ai-based_traffic_modeling_for_network_security_and_privacy_challenges_ahead/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI-based Traffic Modeling for Network Security and Privacy: Challenges Ahead
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.22161](https://arxiv.org/abs/2503.22161)  
 **Code**: None (survey/position paper)  
 **Area**: Autonomous Driving
-**Keywords**: network traffic analysis, network security, privacy, deep learning, foundation models, explainability, anomaly detection, website fingerprinting
+**Keywords**: network traffic analysis, network security, privacy, deep learning, foundation models, explainability, anomaly detection, website fingerprinting  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/ai-based_traffic_modeling_for_network_security_and_privacy_challenges_ahead/](https://en.papernotes.org/AAAI2026/autonomous_driving/ai-based_traffic_modeling_for_network_security_and_privacy_challenges_ahead/)  
 
 ## TL;DR
 

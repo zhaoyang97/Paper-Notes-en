@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2627e21997c47b60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Drift Kernel: Why Diffusion Models Change Even When Told Not To
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ram_The_Drift_Kernel_Why_Diffusion_Models_Change_Even_When_Told_CVPR_2026_paper.html)  
 **Code**: Yes (NoOp-Bench, authors commit to release with the paper)  
 **Area**: Diffusion Models  
-**Keywords**: No-Op Drift, Drift Kernel, Identity Preservation, Decoder Jacobian, Diffusion Stability
+**Keywords**: No-Op Drift, Drift Kernel, Identity Preservation, Decoder Jacobian, Diffusion Stability  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/](https://en.papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/)  
 
 ## TL;DR
 When a diffusion model is instructed to "change nothing," it still subtly modifies the input. This paper quantifies this "no-op drift" as a **Drift Kernel** $K_M(\sigma)\approx k_M\sigma^2+c_M$, which grows quadratically with noise strength $\sigma$. Based on the first-order Taylor expansion of the decoder Jacobian and verified on 120,000 image pairs, the study proves that drift is a structural property of the decoder rather than an issue with prompt phrasing.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c794cf19e5a4d820
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealUID: Supervising the Distillation of All Matching Models with Real Data (Without GAN)
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8NuN5UzXLC](https://openreview.net/forum?id=8NuN5UzXLC)  
 **Code**: https://github.com/David-cripto/RealUID  
 **Area**: Diffusion Models / One-step Generation / Model Distillation  
-**Keywords**: matching models, one-step distillation, real data supervision, inverse optimization, flow matching
+**Keywords**: matching models, one-step distillation, real data supervision, inverse optimization, flow matching  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/](https://en.papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/)  
 
 ## TL;DR
 RealUID unifies one-step distillation methods specifically designed for single frameworks (such as SiD, FGM, and IBMD) into a single min-max loss through a "linearization + inverse optimization" perspective. It designs a loss that injects real data directly into the distillation objective **without relying on GANs or extra discriminators**. On CIFAR-10, it reduces the FID of flow distillation from 2.58 to 1.98 (unconditional) and from 2.21 to 1.87 (conditional), with a convergence speed approximately 3 times faster.

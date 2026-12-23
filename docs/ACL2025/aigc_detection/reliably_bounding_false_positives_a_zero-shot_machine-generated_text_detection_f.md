@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 881d0511bac2281f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/reliably_bounding_false_positives_a_zero-shot_machine-generated_text_detection_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/reliably_bounding_false_positives_a_zero-shot_machine-generated_text_detection_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliably Bounding False Positives: A Zero-Shot Machine-Generated Text Detection Framework via Multiscaled Conformal Prediction
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.05084](https://arxiv.org/abs/2505.05084)  
 **Code**: None  
 **Area**: AIGC Detection  
-**Keywords**: Machine-generated text detection, conformal prediction, false positive rate control, zero-shot detection, multiscaled quantiles
+**Keywords**: Machine-generated text detection, conformal prediction, false positive rate control, zero-shot detection, multiscaled quantiles  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/reliably_bounding_false_positives_a_zero-shot_machine-generated_text_detection_f/](https://en.papernotes.org/ACL2025/aigc_detection/reliably_bounding_false_positives_a_zero-shot_machine-generated_text_detection_f/)  
 
 ## TL;DR
 

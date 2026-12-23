@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f09dd716070ae2f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/attention_as_binding_a_vector-symbolic_perspective_on_transformer_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/attention_as_binding_a_vector-symbolic_perspective_on_transformer_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention as Binding: A Vector-Symbolic Perspective on Transformer Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.14709](https://arxiv.org/abs/2512.14709)  
 **Code**: None  
 **Area**: Transformer Theory / Neuro-Symbolic Reasoning
-**Keywords**: Vector Symbolic Architecture (VSA), attention mechanism, binding/unbinding, symbolic reasoning, hyperdimensional computing, Transformer interpretability
+**Keywords**: Vector Symbolic Architecture (VSA), attention mechanism, binding/unbinding, symbolic reasoning, hyperdimensional computing, Transformer interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/attention_as_binding_a_vector-symbolic_perspective_on_transformer_reasoning/](https://en.papernotes.org/AAAI2026/interpretability/attention_as_binding_a_vector-symbolic_perspective_on_transformer_reasoning/)  
 
 ## TL;DR
 

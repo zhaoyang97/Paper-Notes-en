@@ -13,13 +13,17 @@ tags:
   - "Schrödinger Bridge"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplineFlow: Flow Matching for Dynamical Systems with B-Spline Interpolants
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.23072](https://arxiv.org/abs/2601.23072)  
 **Code**: [https://github.com/santanurathod/SplineFlow](https://github.com/santanurathod/SplineFlow)  
 **Area**: Optimization  
-**Keywords**: Continuous Normalizing Flows, Flow Matching, Dynamical Systems, B-Spline Interpolation, Schrödinger Bridge
+**Keywords**: Continuous Normalizing Flows, Flow Matching, Dynamical Systems, B-Spline Interpolation, Schrödinger Bridge  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/](https://en.papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/)  
 
 ## TL;DR
 SplineFlow constructs smooth, locally stable conditional probability paths via Cox-de Boor B-spline interpolation, eliminating the trajectory curvature distortion of linear flow matching while achieving over 100x speedup over adjoint-based Neural ODEs with provable derivative error bounds.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8ef773541a16a8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/biases_in_the_blind_spot_detecting_what_llms_fail_to_mention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/biases_in_the_blind_spot_detecting_what_llms_fail_to_mention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Biases in the Blind Spot: Detecting What LLMs Fail to Mention
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: d8ef773541a16a8a
 **Code**: https://github.com/FlyingPumba/biases-in-the-blind-spot/  
 **Area**: AI Safety  
 **Keywords**: Bias Detection, Chain-of-Thought Faithfulness, Counterfactual Testing, Black-box Auditing, LLM Fairness  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/biases_in_the_blind_spot_detecting_what_llms_fail_to_mention/](https://en.papernotes.org/ICML2026/llm_reasoning/biases_in_the_blind_spot_detecting_what_llms_fail_to_mention/)  
 
 ## TL;DR
 This paper proposes a fully automated black-box pipeline to detect "unverbalized biases"—implicit factors that systematically influence model decisions but are never mentioned in Chain-of-Thought (CoT) reasoning. By utilizing LLMs to automatically generate conceptual hypotheses, counterfactual input variants, and sequential statistical tests, the method discovered known biases such as gender and race across three decision-making tasks, as well as novel biases like Spanish fluency, English proficiency, and writing formality.

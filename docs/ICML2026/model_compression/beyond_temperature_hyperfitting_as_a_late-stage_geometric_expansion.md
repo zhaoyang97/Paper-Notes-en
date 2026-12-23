@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d4e96ac203879da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Temperature: Hyperfitting as a Late-Stage Geometric Expansion
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2d4e96ac203879da
 **Code**: None  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
 **Keywords**: Hyperfitting, Rank Reordering, Terminal Geometric Expansion, Late-Stage LoRA, Greedy Decoding Degradation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/](https://en.papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/)  
 
 ## TL;DR
 This paper demonstrates through controlled experiments that Hyperfitting (training LLMs to near-zero loss on small datasets) is not a temperature-scaling-style distribution sharpening, but a dynamic, context-dependent token Rank Reordering mechanism. This mechanism concentratedly occurs in the final layer of the Transformer as a "Terminal Geometric Expansion" ($\Delta \text{Dim} \approx +80.8$). Based on this, Late-Stage LoRA is proposed—fine-tuning only the last 5 layers—maintaining generation diversity while reducing trainable parameters by approximately 80%.

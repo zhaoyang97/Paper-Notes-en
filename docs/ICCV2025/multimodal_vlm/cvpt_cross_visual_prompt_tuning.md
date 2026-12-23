@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f98cbfb2842e9aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CVPT: Cross Visual Prompt Tuning
 
 **Conference**: ICCV2025
 **arXiv**: [2408.14961](https://arxiv.org/abs/2408.14961)  
 **Code**: [https://github.com/Lingyun0419/CVPT](https://github.com/Lingyun0419/CVPT)  
 **Area**: Multimodal VLM / Parameter-Efficient Fine-Tuning
-**Keywords**: Visual Prompt Tuning, Cross-Attention, PEFT, parameter-efficient fine-tuning, Weight Sharing
+**Keywords**: Visual Prompt Tuning, Cross-Attention, PEFT, parameter-efficient fine-tuning, Weight Sharing  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/](https://en.papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/)  
 
 ## TL;DR
 To address the computational redundancy and attention disruption caused by prompt tokens participating in self-attention in Visual Prompt Tuning (VPT), this paper proposes CVPT, which decouples the interaction between prompt and image tokens via cross-attention and leverages a weight-sharing mechanism to initialize the cross-attention module. CVPT significantly outperforms VPT across 25 datasets and achieves performance comparable to mainstream adapter-based methods.

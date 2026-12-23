@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e820566d7576eb96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/dp-geng_differentially_private_dataset_distillation_guided_by_dp-generated_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/dp-geng_differentially_private_dataset_distillation_guided_by_dp-generated_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # DP-GenG: Differentially Private Dataset Distillation Guided by DP-Generated Data
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.09876](https://arxiv.org/abs/2511.09876)  
 **Code**: [shuoshiss/DP-GENG](https://github.com/shuoshiss/DP-GENG)  
 **Area**: Model Compression  
-**Keywords**: differential privacy, Dataset Distillation, DP-Generated Data, Feature Matching, Privacy Budget Allocation
+**Keywords**: differential privacy, Dataset Distillation, DP-Generated Data, Feature Matching, Privacy Budget Allocation  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/dp-geng_differentially_private_dataset_distillation_guided_by_dp-generated_data/](https://en.papernotes.org/AAAI2026/model_compression/dp-geng_differentially_private_dataset_distillation_guided_by_dp-generated_data/)  
 
 ## TL;DR
 

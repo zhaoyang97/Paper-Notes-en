@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86937ce4ecbc92cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/difflocks_generating_3d_hair_from_a_single_image_using_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/difflocks_generating_3d_hair_from_a_single_image_using_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffLocks: Generating 3D Hair from a Single Image using Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.06166](https://arxiv.org/abs/2505.06166)  
 **Code**: [Project Page](https://radualexandru.github.io/difflocks/)  
 **Area**: Image Generation  
-**Keywords**: 3D Hair Reconstruction, Diffusion Models, Synthetic Data, Scalp Texture, Strand-Level Reconstruction
+**Keywords**: 3D Hair Reconstruction, Diffusion Models, Synthetic Data, Scalp Texture, Strand-Level Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/difflocks_generating_3d_hair_from_a_single_image_using_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/difflocks_generating_3d_hair_from_a_single_image_using_diffusion_models/)  
 
 ## TL;DR
 By automatically creating the largest 3D synthetic hair dataset to date (40K styles), this paper trains a diffusion-Transformer-based scalp texture generation model. It is the first to directly predict the latent texture map of individual hair strands (rather than guide strands) conditioned on an image, achieving diverse 3D hair reconstruction including afros and bald patterns from a single image.

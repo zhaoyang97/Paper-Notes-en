@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79ba50a9243eec10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Bayesian Network for Robust Assessment of Casualties in Autonomous Triage
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.18908](https://arxiv.org/abs/2512.18908)  
 **Code**: None  
 **Area**: Medical AI / Probabilistic Graphical Models / Autonomous Triage
-**Keywords**: Bayesian Network, Mass Casualty Incidents, Multimodal Fusion, Autonomous Triage, DARPA Triage Challenge
+**Keywords**: Bayesian Network, Mass Casualty Incidents, Multimodal Fusion, Autonomous Triage, DARPA Triage Challenge  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/](https://en.papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/)  
 
 ## TL;DR
 

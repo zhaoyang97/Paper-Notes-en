@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4201438566cbec07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forget to Know, Remember to Use: Context-Aware Unlearning for Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.17620](https://arxiv.org/abs/2510.17620)  
 **Code**: Not disclosed  
 **Area**: Safety  
-**Keywords**: LLM unlearning, contextual utility, KL regularization, TOFU, RAG-friendly unlearning
+**Keywords**: LLM unlearning, contextual utility, KL regularization, TOFU, RAG-friendly unlearning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/](https://en.papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/)  
 
 ## TL;DR
 This paper points out that existing LLM unlearning methods, while "erasing knowledge from parameters," also destroy the "contextual utility"—the ability of the model to correctly utilize that knowledge when it is re-provided in the prompt. The authors propose adding a KL regularization term to existing unlearning losses—aligning the distribution of the unlearned model on "question + context" inputs with the original model—effectively restoring Contextual QA LLM-Judge scores from 0.00–0.84 back to 0.95+ with almost no loss in forgetting effectiveness or retain set utility.

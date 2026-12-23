@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2aa02531307e4f9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTSQL-R1: Towards Long-Horizon Multi-Turn Text-to-SQL via Agentic Training
 
 **Conference**: ACL2026  
 **arXiv**: [2510.12831](https://arxiv.org/abs/2510.12831)  
 **Code**: https://github.com/taichengguo/MTSQL-R1  
 **Area**: LLM (Other)  
-**Keywords**: Multi-Turn Text-to-SQL, Long-Horizon Reasoning, Database Execution Feedback, Dialogue Memory, Reinforcement Learning
+**Keywords**: Multi-Turn Text-to-SQL, Long-Horizon Reasoning, Database Execution Feedback, Dialogue Memory, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/](https://en.papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/)  
 
 ## TL;DR
 MTSQL-R1 transforms multi-turn Text-to-SQL from "one-shot translation" into a long-horizon agent training problem that interacts with databases and dialogue memory. Through self-teaching warm-start SFT and multi-level GRPO rewards, small-scale Qwen3 models outperform strong closed-source prompting baselines and short-horizon SFT/RL baselines on CoSQL and SParC.

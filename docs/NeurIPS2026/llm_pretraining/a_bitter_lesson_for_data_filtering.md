@@ -16,6 +16,9 @@ tags:
 - Common Crawl
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Bitter Lesson for Data Filtering
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=1bGfOCtPWO](https://openreview.net/forum?id=1bGfOCtPWO)  
 **Code**: [https://github.com/chrismohrii/bitter-lesson-data-filtering](https://github.com/chrismohrii/bitter-lesson-data-filtering)  
 **Area**: LLM Pretraining  
-**Keywords**: Data Filtering, Pretraining Scaling Laws, The Bitter Lesson, Noise Robustness, Common Crawl
+**Keywords**: Data Filtering, Pretraining Scaling Laws, The Bitter Lesson, Noise Robustness, Common Crawl  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/)  
 
 ## TL;DR
 In pretraining experiments on text extracted from Common Crawl, keeping the whole sampled pool did not win at low compute, but it reached lower validation loss than five tested filters with sufficiently large models and long training runs.

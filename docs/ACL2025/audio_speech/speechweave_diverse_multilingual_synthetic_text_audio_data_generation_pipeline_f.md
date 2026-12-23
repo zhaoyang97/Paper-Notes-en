@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f060b5878587d3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeechWeave: Diverse Multilingual Synthetic Text & Audio Data Generation Pipeline for Training Text to Speech Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2509.14270](https://arxiv.org/abs/2509.14270)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Text-to-Speech, Synthetic Data, Multilingual, Text Normalization, Voice Cloning
+**Keywords**: Text-to-Speech, Synthetic Data, Multilingual, Text Normalization, Voice Cloning  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f/](https://en.papernotes.org/ACL2025/audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f/)  
 
 ## TL;DR
 

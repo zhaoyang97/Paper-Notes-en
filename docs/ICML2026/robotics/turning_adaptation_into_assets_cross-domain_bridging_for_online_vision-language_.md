@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cc4acb9a3404617
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23257](https://arxiv.org/abs/2605.23257)  
 **Code**: None  
 **Area**: Multimodal VLM / Vision-Language Navigation / Test-Time Adaptation  
-**Keywords**: VLN, Test-Time Adaptation, Soft Prompt, Fisher Information, Convex Hull Projection
+**Keywords**: VLN, Test-Time Adaptation, Soft Prompt, Fisher Information, Convex Hull Projection  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/](https://en.papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/)  
 
 ## TL;DR
 To address the continuous environment distribution drift in online vision-language navigation, this paper proposes the IDEA framework. It encapsulates soft prompts learned during each test-time adaptation, along with domain coordinates and uncertainty, into reusable "assets." By utilizing Wasserstein convex hull projection to map the target domain onto a combination of historical assets, a training-free cross-domain bridge is achieved, resulting in an average improvement of +2.5% SR and +1.9% SPL on REVERIE / R2R.

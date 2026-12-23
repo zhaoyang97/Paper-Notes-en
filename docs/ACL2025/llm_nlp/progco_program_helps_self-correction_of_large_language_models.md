@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea544ef2efd964a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/progco_program_helps_self-correction_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/progco_program_helps_self-correction_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProgCo: Program Helps Self-Correction of Large Language Models
 
 **Conference**: ACL 2025 Main  
 **arXiv**: [2501.01264](https://arxiv.org/abs/2501.01264)  
 **Code**: [https://github.com/songxiaoshuai/progco](https://github.com/songxiaoshuai/progco)  
 **Area**: LLM/NLP  
-**Keywords**: Self-correction, program-driven verification, pseudoprogram, dual reflection, LLM reasoning
+**Keywords**: Self-correction, program-driven verification, pseudoprogram, dual reflection, LLM reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/progco_program_helps_self-correction_of_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/progco_program_helps_self-correction_of_large_language_models/)  
 
 ## TL;DR
 

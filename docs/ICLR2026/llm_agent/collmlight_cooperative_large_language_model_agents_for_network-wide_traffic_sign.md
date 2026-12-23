@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b97636f3bbe46dfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLLMLight: Cooperative Large Language Model Agents for Network-Wide Traffic Signal Control
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KeJqoEVOeY](https://openreview.net/forum?id=KeJqoEVOeY)  
 **Code**: To be confirmed  
 **Area**: Multi-Agent / LLM Agent / Traffic Signal Control / Reinforcement Learning  
-**Keywords**: Cooperative LLM Agents, Traffic Signal Control (TSC), Spatio-temporal Reasoning, Asynchronous Decision-making, Cost-aware Optimization
+**Keywords**: Cooperative LLM Agents, Traffic Signal Control (TSC), Spatio-temporal Reasoning, Asynchronous Decision-making, Cost-aware Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/](https://en.papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/)  
 
 ## TL;DR
 CoLLMLight assigns an LLM agent to each intersection in a road network, enabling cooperation through a dual-module "Asynchronous Spatio-temporal Reasoning + Real-time Decision-making" architecture (rather than controlling intersections in isolation). By employing "Cost-aware Optimization" (Adaptive Reasoning-chain SFT + PPO), reasoning depth automatically scales with traffic complexity. In zero-shot evaluations across four real-world networks, it surpasses all traditional, RL, and single-agent LLM baselines while keeping decision latency within the duration of a yellow light.

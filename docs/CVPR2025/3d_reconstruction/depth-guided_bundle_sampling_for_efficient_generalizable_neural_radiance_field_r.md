@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3fec13c3eea9ce9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth-Guided Bundle Sampling for Efficient Generalizable Neural Radiance Field Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.19793](https://arxiv.org/abs/2505.19793)  
 **Code**: [https://github.com/KLMAV-CUC/GDB-NeRF](https://github.com/KLMAV-CUC/GDB-NeRF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Generalizable NeRF, Bundle Sampling, Depth Guidance, Efficient Rendering
+**Keywords**: Novel View Synthesis, Generalizable NeRF, Bundle Sampling, Depth Guidance, Efficient Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/](https://en.papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/)  
 
 ## TL;DR
 

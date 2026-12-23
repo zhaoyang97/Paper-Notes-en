@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8492a80c911eda0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/ranked_from_within_ranking_large_multimodal_models_without_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/ranked_from_within_ranking_large_multimodal_models_without_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ranked from Within: Ranking Large Multimodal Models Without Labels
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.06461](https://arxiv.org/abs/2412.06461)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Unsupervised Model Ranking, Uncertainty Estimation, VQA, Model Selection, LMM Evaluation
+**Keywords**: Unsupervised Model Ranking, Uncertainty Estimation, VQA, Model Selection, LMM Evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/ranked_from_within_ranking_large_multimodal_models_without_labels/](https://en.papernotes.org/ICML2025/multimodal_vlm/ranked_from_within_ranking_large_multimodal_models_without_labels/)  
 
 ## TL;DR
 

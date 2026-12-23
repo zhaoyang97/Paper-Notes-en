@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 973cecc615ebf28f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/bandits_with_single-peaked_preferences_and_limited_resources/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/bandits_with_single-peaked_preferences_and_limited_resources/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bandits with Single-Peaked Preferences and Limited Resources
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 973cecc615ebf28f
 **Code**: [https://github.com/GurKeinan/code-for-Bandits-with-Single-Peaked-Preferences-and-Limited-Resources-paper](https://github.com/GurKeinan/code-for-Bandits-with-Single-Peaked-Preferences-and-Limited-Resources-paper)  
 **Area**: Combinatorial Multi-Armed Bandits / Online Learning Theory  
 **Keywords**: Single-peaked preferences, Budget-constrained matching, Combinatorial bandit, PQ tree, Regret bounds, NP-hard  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/bandits_with_single-peaked_preferences_and_limited_resources/](https://en.papernotes.org/ICLR2026/learning_theory/bandits_with_single-peaked_preferences_and_limited_resources/)  
 
 ## TL;DR
 The paper introduces the "single-peaked preference" structure from social choice theory into online matching bandits with budget constraints. By bypassing the NP-hardness of the general case, it provides polynomial-time efficient algorithms with regrets of $\tilde{O}(UK T^{2/3})$ (unknown structure) or $\tilde{O}(U\sqrt{TK})$ (known structure).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaa6f768d35202f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/event-aware_sentiment_factors_from_llm-augmented_financial_tweets_a_transparent_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/event-aware_sentiment_factors_from_llm-augmented_financial_tweets_a_transparent_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-Aware Sentiment Factors from LLM-Augmented Financial Tweets: A Transparent Framework for Interpretable Quant Trading
 
 **Conference**: ICML 2025  
 **arXiv**: [2508.07408](https://arxiv.org/abs/2508.07408)  
 **Code**: Yes (The paper promises to open-source all code and methodology)  
 **Area**: Time Series Analysis  
-**Keywords**: Financial Sentiment Analysis, Large Language Models, Event-Driven Factors, Alpha Signal Discovery, Quantitative Trading
+**Keywords**: Financial Sentiment Analysis, Large Language Models, Event-Driven Factors, Alpha Signal Discovery, Quantitative Trading  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/event-aware_sentiment_factors_from_llm-augmented_financial_tweets_a_transparent_/](https://en.papernotes.org/ICML2025/time_series/event-aware_sentiment_factors_from_llm-augmented_financial_tweets_a_transparent_/)  
 
 ## TL;DR
 

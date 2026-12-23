@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93794b7038be9453
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/measuring_the_unfaithfulness_of_concept-based_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/measuring_the_unfaithfulness_of_concept-based_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring the (Un)Faithfulness of Concept-Based Explanations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2504.10833](https://arxiv.org/abs/2504.10833)  
 **Code**: Yes (The paper states that the code has been released)  
 **Area**: Explainable AI / Model Interpretability  
-**Keywords**: Concept explanations, faithfulness metrics, unsupervised concept methods, surrogate models, interpretability evaluation
+**Keywords**: Concept explanations, faithfulness metrics, unsupervised concept methods, surrogate models, interpretability evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/measuring_the_unfaithfulness_of_concept-based_explanations/](https://en.papernotes.org/CVPR2026/interpretability/measuring_the_unfaithfulness_of_concept-based_explanations/)  
 
 ## TL;DR
 

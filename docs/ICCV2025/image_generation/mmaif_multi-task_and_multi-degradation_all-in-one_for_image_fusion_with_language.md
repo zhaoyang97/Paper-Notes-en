@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 92da5e5ea3202904
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMAIF: Multi-task and Multi-degradation All-in-One for Image Fusion with Language Guidance
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14944](https://arxiv.org/abs/2503.14944)  
 **Code**: [GitHub](https://github.com/294coder/MMAIF)  
 **Area**: Diffusion Models · Image Fusion
-**Keywords**: Image Fusion, Diffusion Transformer, Multi-task, Multi-degradation, Language Guidance, Flow Matching, MoE
+**Keywords**: Image Fusion, Diffusion Transformer, Multi-task, Multi-degradation, Language Guidance, Flow Matching, MoE  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/](https://en.papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/)  
 
 ## TL;DR
 

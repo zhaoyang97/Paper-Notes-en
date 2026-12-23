@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 727d7218446b8ffc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/towards_highly-constrained_human_motion_generation_with_retrieval-guided_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/towards_highly-constrained_human_motion_generation_with_retrieval-guided_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Highly-Constrained Human Motion Generation with Retrieval-Guided Diffusion Noise Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Towards_Highly-Constrained_Human_Motion_Generation_with_Retrieval_Guided_Diffusion_Noise_Optimization_CVPR_2026_paper.html)  
 **Code**: Project Page https://hanchaoliu.github.io/RetrievalGuidedDNO/  
 **Area**: Human Motion Generation / Diffusion Models  
-**Keywords**: Human motion generation, diffusion noise optimization, retrieval-augmented, constrained generation, training-free
+**Keywords**: Human motion generation, diffusion noise optimization, retrieval-augmented, constrained generation, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/towards_highly-constrained_human_motion_generation_with_retrieval-guided_diffusi/](https://en.papernotes.org/CVPR2026/human_understanding/towards_highly-constrained_human_motion_generation_with_retrieval-guided_diffusi/)  
 
 ## TL;DR
 Addressing extremely difficult spatial-temporal/numerical constraints (e.g., "passing through a 0.4m narrow gap," "walking 4 meters in exactly 6 steps"), this paper introduces a retrieval channel into the training-free Diffusion Noise Optimization (DNO) framework. It first parses the most difficult constraints via relational task analysis, retrieves reference motions from a dataset to invert them into reference noise, and finally blends random and retrieved noise using a reward-guided mask as a superior initialization. This significantly reduces constraint errors compared to vanilla DNO.

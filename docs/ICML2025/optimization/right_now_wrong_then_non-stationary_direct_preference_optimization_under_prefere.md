@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a930cc816477ade0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/) for clean math rendering, diagrams, and cross-venue search.
+
 # Right Now, Wrong Then: Non-Stationary Direct Preference Optimization under Preference Drift
 
 **Conference**: ICML 2025  
 **arXiv**: [2407.18676](https://arxiv.org/abs/2407.18676)  
 **Code**: Yes (mentioned in the paper, specific links in paper footnotes)  
 **Area**: LLM Alignment / RLHF  
-**Keywords**: Preference Drift, Non-Stationary Optimization, DPO, Bradley-Terry Model, Preference Alignment
+**Keywords**: Preference Drift, Non-Stationary Optimization, DPO, Bradley-Terry Model, Preference Alignment  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/](https://en.papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/)  
 
 ## TL;DR
 

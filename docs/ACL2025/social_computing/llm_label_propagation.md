@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7ec42e222b00b939
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/llm_label_propagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/llm_label_propagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergizing LLMs with Global Label Propagation for Multimodal Fake News Detection
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 7ec42e222b00b939
 **Code**: [https://github.com/TSCenter/GLPN-LLM](https://github.com/TSCenter/GLPN-LLM)  
 **Area**: Social Computing  
 **Keywords**: Fake News Detection, Label Propagation, LLM Pseudo Labels, Multimodal Learning, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/llm_label_propagation/](https://en.papernotes.org/ACL2025/social_computing/llm_label_propagation/)  
 
 ## TL;DR
 

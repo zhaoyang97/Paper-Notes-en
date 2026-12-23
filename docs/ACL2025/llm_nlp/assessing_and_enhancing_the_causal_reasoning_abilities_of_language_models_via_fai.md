@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 316982b9e073a455
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assessing and Enhancing the Causal Reasoning Abilities of Language Models via Faithful Textual Interpretation
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Causal reasoning, language models, faithful textual interpretation, causal graphs, counterfactual reasoning
+**Keywords**: Causal reasoning, language models, faithful textual interpretation, causal graphs, counterfactual reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/](https://en.papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/)  
 
 ## TL;DR
 This paper proposes a framework based on Faithful Textual Interpretation (FTI), which evaluates and enhances the causal reasoning abilities of LLMs by faithfully translating variable relationships in causal reasoning tasks into natural language descriptions, achieving significant improvements across multiple causal reasoning benchmarks.

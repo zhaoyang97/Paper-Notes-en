@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9d15ba7ca6950a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multinex: Lightweight Low-light Image Enhancement via Multi-prior Retinex
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Brateanu_Multinex_Lightweight_Low-light_Image_Enhancement_via_Multi-prior_Retinex_CVPR_2026_paper.html)  
 **Code**: https://albrateanu.github.io/multinex (Project Page)  
 **Area**: Image Restoration / Low-light Enhancement  
-**Keywords**: Low-light Enhancement, Retinex, Lightweight Network, Multi-prior Fusion, Edge Deployment
+**Keywords**: Low-light Enhancement, Retinex, Lightweight Network, Multi-prior Fusion, Edge Deployment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/](https://en.papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/)  
 
 ## TL;DR
 Multinex reformulates Retinex decomposition from a "reconstruction target" into an "additive residual prior." By feeding a set of analytically computed multi-view luminance/chrominance priors into two ultra-lightweight fusion networks, it outperforms SOTA lightweight models and approaches million-parameter models using only 45K (or even 0.7K) parameters across seven low-light benchmarks.

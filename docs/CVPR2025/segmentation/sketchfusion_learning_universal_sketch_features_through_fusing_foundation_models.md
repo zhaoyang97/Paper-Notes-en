@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 544fcba4b0c8b45f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/sketchfusion_learning_universal_sketch_features_through_fusing_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/sketchfusion_learning_universal_sketch_features_through_fusing_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchFusion: Learning Universal Sketch Features through Fusing Foundation Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14129](https://arxiv.org/abs/2503.14129)  
 **Code**: None (Project page to be released)  
 **Area**: Segmentation/Sketch Understanding  
-**Keywords**: Sketch Feature Representation, Foundation Model Fusion, Stable Diffusion, CLIP, Frequency Domain Analysis
+**Keywords**: Sketch Feature Representation, Foundation Model Fusion, Stable Diffusion, CLIP, Frequency Domain Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/sketchfusion_learning_universal_sketch_features_through_fusing_foundation_models/](https://en.papernotes.org/CVPR2025/segmentation/sketchfusion_learning_universal_sketch_features_through_fusing_foundation_models/)  
 
 ## TL;DR
 

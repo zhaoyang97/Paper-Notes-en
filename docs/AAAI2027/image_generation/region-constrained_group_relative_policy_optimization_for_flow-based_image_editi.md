@@ -12,6 +12,9 @@ tags:
 content_hash: c5fdccf152998873
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Region-Constrained Group Relative Policy Optimization for Flow-Based Image Editing
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: c5fdccf152998873
 **Code**: [https://github.com/ouyyyyang/RC-GRPO-Editing](https://github.com/ouyyyyang/RC-GRPO-Editing)  
 **Area**: Image Generation  
 **Keywords**: instruction-guided image editing, flow matching, group relative policy optimization, region constraints, attention reward  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/](https://en.papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/)  
 
 ## TL;DR
 

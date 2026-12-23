@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a45bfbf80c42fe0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Statistical Theory of Overfitting for Imbalanced Classification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cKthi6QfUr](https://openreview.net/forum?id=cKthi6QfUr)  
 **Code**: https://github.com/jlyu55/Imbalanced_Classification_iclr  
 **Area**: Statistical Learning Theory  
-**Keywords**: Imbalanced Classification, Overfitting, High-dimensional Asymptotics, Rectified Gaussian, margin rebalancing
+**Keywords**: Imbalanced Classification, Overfitting, High-dimensional Asymptotics, Rectified Gaussian, margin rebalancing  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification/](https://en.papernotes.org/ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification/)  
 
 ## TL;DR
 This paper establishes a statistical theory for high-dimensional imbalanced linear classification: under a two-class Gaussian Mixture Model (2-GMM), test logits follow $N(0,1)$, while training logits converge to $\max\{\kappa, N(0,1)\}$ (rectified Gaussian). A variational problem characterizes how this "truncation" occurs as a function of dimensionality, rigorously explaining why minority classes suffer more from overfitting, why margin rebalancing is effective, and how overfitting exacerbates confidence calibration.

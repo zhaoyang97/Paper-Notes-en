@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9a85df24cf234b82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Hyper-Relational Information Extraction for Engineering Diagrams via Dynamically Tokenized Relation Transformer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9a85df24cf234b82
 **Code**: https://github.com/Tianyou-Bai/DTRT-Diagram-Parsing-in-Scene-Graph  
 **Area**: Document Understanding / Scene Graph Generation  
 **Keywords**: Engineering diagram parsing, Hyper-relational knowledge graph, One-stage scene graph generation, Dynamic token pruning, P&ID  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/](https://en.papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/)  
 
 ## TL;DR
 This work reframes the parsing of engineering diagrams (P&ID, Electrical Diagrams) from a multi-model workflow of detecting symbols, lines, and text separately into a one-time scene graph generation task. By employing a vision backbone with dynamic token pruning and a one-stage Relation Transformer (DTRT), the system end-to-end outputs a Hyper-Relational Knowledge Graph (HKG) containing "entities + connectivity + text qualifiers." On P&ID datasets, it achieves 94.84% SGDET R@2000 with approximately 1/8 the computational cost of two-stage methods.

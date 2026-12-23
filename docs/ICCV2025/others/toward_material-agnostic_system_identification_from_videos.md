@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bd147d90ceb9ea81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Material-Agnostic System Identification from Videos
 
 **Conference**: ICCV2025
 **arXiv**: [2508.01112](https://arxiv.org/abs/2508.01112)  
 **Code**: [Skaldak/MASIV](https://github.com/Skaldak/MASIV)  
 **Area**: Physical Simulation / System Identification / Differentiable Rendering
-**Keywords**: system identification, neural constitutive model, material point method, 3D Gaussian splatting, differentiable simulation
+**Keywords**: system identification, neural constitutive model, material point method, 3D Gaussian splatting, differentiable simulation  
+**Web**: [https://en.papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/](https://en.papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/)  
 
 ## TL;DR
 

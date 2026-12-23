@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6afdbd77502dfa73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Neural TSP Representations for Prescriptive Decision Support
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07216](https://arxiv.org/abs/2602.07216)  
 **Code**: https://github.com/ReubenNarad/tsp_prescriptive_probe  
 **Area**: Neural Combinatorial Optimization / Representation Probing / Decision Support  
-**Keywords**: TSP, neural CO, probing, sensitivity analysis, transfer learning
+**Keywords**: TSP, neural CO, probing, sensitivity analysis, transfer learning  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/](https://en.papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/)  
 
 ## TL;DR
 The authors treat trained TSP neural solvers as "transferable encoders," using frozen representations and lightweight probes to predict two types of expensive operational sensitivity queries (node removal and edge forbidding). They systematically demonstrate that probe accuracy improves monotonically with solver quality and achieves Prev. SOTA through integration with traditional heuristics.

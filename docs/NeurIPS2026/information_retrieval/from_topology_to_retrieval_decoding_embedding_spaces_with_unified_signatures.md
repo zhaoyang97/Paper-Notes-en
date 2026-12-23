@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: 7bf21b41e10e9995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Topology to Retrieval: Decoding Embedding Spaces with Unified Signatures
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 7bf21b41e10e9995
 **Code**: [https://github.com/Boehringer-Ingelheim/unified-topological-signatures](https://github.com/Boehringer-Ingelheim/unified-topological-signatures)  
 **Area**: Information Retrieval  
 **Keywords**: Unified Topological Signatures, Dense Retrieval, Embedding Space Geometry, Retrievability Bias, Platonic Representation Hypothesis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/](https://en.papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/)  
 
 ## TL;DR
 This paper introduces Unified Topological Signatures (UTS), a multidimensional geometric framework aggregating persistent homology, intrinsic dimensionality, diversity, isotropy, and clustering descriptors to comprehensively characterize text embedding spaces, accurately predict downstream dense retrieval effectiveness and document retrievability bias without ground-truth labels, and refute scale-driven representation convergence claimed by the Platonic Representation Hypothesis.

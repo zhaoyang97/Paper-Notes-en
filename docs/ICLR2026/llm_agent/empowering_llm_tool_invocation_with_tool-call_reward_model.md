@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 86660fbba3912945
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/empowering_llm_tool_invocation_with_tool-call_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/empowering_llm_tool_invocation_with_tool-call_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empowering LLM Tool Invocation with Tool-call Reward Model
 
 **Conference**: ICLR 2026  
 **Code**: [OpenDFM/TRM](https://github.com/OpenDFM/TRM)  
 **Area**: LLM Agents / Reinforcement Learning for Tool Use  
-**Keywords**: Tool-call Reward Model, Process Reward Model, Reinforcement Learning, PPO/GRPO, Gradient Conflict
+**Keywords**: Tool-call Reward Model, Process Reward Model, Reinforcement Learning, PPO/GRPO, Gradient Conflict  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/empowering_llm_tool_invocation_with_tool-call_reward_model/](https://en.papernotes.org/ICLR2026/llm_agent/empowering_llm_tool_invocation_with_tool-call_reward_model/)  
 
 ## TL;DR
 

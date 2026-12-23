@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8159b9e14775785b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SALMUBench: A Benchmark for Sensitive Association-Level Multimodal Unlearning
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.26316](https://arxiv.org/abs/2603.26316)  
 **Code**: [cvc-mmu.github.io/salmubench](http://cvc-mmu.github.io/salmubench)  
 **Area**: Multimodal VLM  
-**Keywords**: machine unlearning, CLIP, privacy protection, association-level unlearning, benchmark
+**Keywords**: machine unlearning, CLIP, privacy protection, association-level unlearning, benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/)  
 
 ## TL;DR
 The authors propose SALMUBench—the first benchmark for association-level machine unlearning in CLIP-like models. It consists of a $60\text{K}$ synthetic dataset of person-sensitive attribute pairs, a pair of Compromised/Clean models trained from scratch, and a structured holdout evaluation protocol. The study systematically reveals three failure modes in existing unlearning methods: catastrophic collapse, over-generalized unlearning, and ineffective unlearning.

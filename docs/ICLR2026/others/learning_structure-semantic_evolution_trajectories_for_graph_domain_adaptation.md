@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: eb9e3c3d00f717c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/learning_structure-semantic_evolution_trajectories_for_graph_domain_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/learning_structure-semantic_evolution_trajectories_for_graph_domain_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Structure-Semantic Evolution Trajectories for Graph Domain Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.10506](https://arxiv.org/abs/2602.10506)  
 **Code**: [DiffGDA](https://github.com/chenwei23/DiffGDA)  
 **Area**: Other  
-**Keywords**: Graph Domain Adaptation, Diffusion Model, SDE, Continuous Evolution, Domain-Aware Guidance
+**Keywords**: Graph Domain Adaptation, Diffusion Model, SDE, Continuous Evolution, Domain-Aware Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/others/learning_structure-semantic_evolution_trajectories_for_graph_domain_adaptation/](https://en.papernotes.org/ICLR2026/others/learning_structure-semantic_evolution_trajectories_for_graph_domain_adaptation/)  
 
 ## TL;DR
 

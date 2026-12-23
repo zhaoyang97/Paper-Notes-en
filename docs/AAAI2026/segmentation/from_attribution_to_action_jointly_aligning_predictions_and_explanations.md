@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fad60b8231e359f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Attribution to Action: Jointly ALIGNing Predictions and Explanations
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06944](https://arxiv.org/abs/2511.06944)  
 **Code**: None  
 **Area**: Segmentation
-**Keywords**: Explanation-Guided Learning, Domain Generalization, Interpretability, Grad-CAM, Mask Learning
+**Keywords**: Explanation-Guided Learning, Domain Generalization, Interpretability, Grad-CAM, Mask Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/](https://en.papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/)  
 
 ## TL;DR
 

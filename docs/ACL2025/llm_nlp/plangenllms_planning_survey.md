@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: ffdb99cce3da91d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/plangenllms_planning_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/plangenllms_planning_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlanGenLLMs: A Modern Survey of LLM Planning Capabilities
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/plangenllms_planning_survey/](https://en.papernotes.org/ACL2025/llm_nlp/plangenllms_planning_survey/)  
 
 | Conference | arXiv | Code | Area | Keywords |
 |------------|-------|------|------|----------|

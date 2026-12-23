@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f9175f1aebb9c43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/cleandift_diffusion_features_without_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/cleandift_diffusion_features_without_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # CleanDIFT: Diffusion Features without Noise
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03439](https://arxiv.org/abs/2412.03439)  
 **Code**: [https://compvis.github.io/cleandift](https://compvis.github.io/cleandift)  
 **Area**: Diffusion Models / Self-Supervised Learning  
-**Keywords**: Diffusion Features, Noise-Free Feature Extraction, Semantic Correspondence, Knowledge Distillation, Timestep-Agnostic
+**Keywords**: Diffusion Features, Noise-Free Feature Extraction, Semantic Correspondence, Knowledge Distillation, Timestep-Agnostic  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/cleandift_diffusion_features_without_noise/](https://en.papernotes.org/CVPR2025/image_generation/cleandift_diffusion_features_without_noise/)  
 
 ## TL;DR
 Proposes CleanDIFT, which enables diffusion models to directly extract high-quality semantic features on clean images through lightweight unsupervised fine-tuning (only 30 minutes on a single A100 GPU). This eliminates the limitations of traditional methods requiring noise addition and timestep tuning, significantly outperforming standard diffusion features on multi-tasks such as semantic correspondence, depth estimation, and segmentation.

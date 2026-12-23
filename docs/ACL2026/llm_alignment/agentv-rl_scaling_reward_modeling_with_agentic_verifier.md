@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe3a4418a59c5bef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentV-RL: Scaling Reward Modeling with Agentic Verifier
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16004](https://arxiv.org/abs/2604.16004)  
 **Code**: Yes (GitHub)  
 **Area**: LLM Agent / Reward Modeling  
-**Keywords**: Agentic Verifier, Reward Model, Test-Time Scaling, Tool-Augmented Reasoning, GRPO
+**Keywords**: Agentic Verifier, Reward Model, Test-Time Scaling, Tool-Augmented Reasoning, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/](https://en.papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/)  
 
 ## TL;DR
 The reward model is reshaped from a "single-turn scoring" mechanism into a multi-turn deliberation process featuring "forward + backward dual agents + tool calls." Through SFT+GRPO, these multi-agent capabilities are distilled into a single 4B model, which outperforms 70B-scale ORMs by 25.2% in Best-of-N (BoN) selection.

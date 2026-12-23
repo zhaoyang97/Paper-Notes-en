@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aa042d72beb5eaed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/align_images_before_you_generate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/align_images_before_you_generate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align Images Before You Generate
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: aa042d72beb5eaed
 **Code**: https://github.com/SuhZhang/CorrAdapter  
 **Area**: Diffusion Models  
 **Keywords**: Multi-image Diffusion, Spatio-temporal Consistency, Native Correspondence, Plug-and-play Adapter, Multi-view Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/align_images_before_you_generate/](https://en.papernotes.org/CVPR2026/image_generation/align_images_before_you_generate/)  
 
 ## TL;DR
 The authors discover that the intermediate noisy features of multi-image diffusion models "natively" encode cross-image correspondences. Consequently, they propose CorrAdapter—a training-free, plug-and-play bypass branch that requires no external geometric or semantic priors. It utilizes these native correspondences to align matching regions before the images are fully generated, significantly enhancing spatio-temporal consistency in multi-view and video generation.

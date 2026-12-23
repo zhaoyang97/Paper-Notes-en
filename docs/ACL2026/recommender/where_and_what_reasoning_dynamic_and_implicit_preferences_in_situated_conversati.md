@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5faabd9e1046a95a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/where_and_what_reasoning_dynamic_and_implicit_preferences_in_situated_conversati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/where_and_what_reasoning_dynamic_and_implicit_preferences_in_situated_conversati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where and What: Reasoning Dynamic and Implicit Preferences in Situated Conversational Recommendation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20749](https://arxiv.org/abs/2604.20749)  
 **Code**: [https://github.com/DongdingLin/SiPeR](https://github.com/DongdingLin/SiPeR)  
 **Area**: Recommendation Systems / Conversational Recommendation  
-**Keywords**: Situated Conversational Recommendation, Scene Transition, Bayesian Inverse Reasoning, Implicit Preferences, Multimodal
+**Keywords**: Situated Conversational Recommendation, Scene Transition, Bayesian Inverse Reasoning, Implicit Preferences, Multimodal  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/where_and_what_reasoning_dynamic_and_implicit_preferences_in_situated_conversati/](https://en.papernotes.org/ACL2026/recommender/where_and_what_reasoning_dynamic_and_implicit_preferences_in_situated_conversati/)  
 
 ## TL;DR
 

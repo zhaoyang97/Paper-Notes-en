@@ -13,13 +13,17 @@ tags:
   - "Maximum Markov Decision Process"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Absolute State-wise Constrained Policy Optimization: High-Probability State-wise Constraints Satisfaction
 
 **Conference**: NeurIPS 2024 / 2026  
 **arXiv**: [2410.01212](https://arxiv.org/abs/2410.01212)  
 **Code**: [https://github.com/intelligent-control-lab/Absolute-State-wise-Constrained-Policy-Optimization](https://github.com/intelligent-control-lab/Absolute-State-wise-Constrained-Policy-Optimization)  
 **Area**: Reinforcement Learning  
-**Keywords**: Safe Reinforcement Learning, State-wise Constraints, High-Probability Constraint Satisfaction, Trust Region Policy Optimization, Maximum Markov Decision Process
+**Keywords**: Safe Reinforcement Learning, State-wise Constraints, High-Probability Constraint Satisfaction, Trust Region Policy Optimization, Maximum Markov Decision Process  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/)  
 
 ## TL;DR
 Addressing the vulnerability of traditional safe RL methods that only enforce constraints in expectation and fail under long-tail violations, this paper proposes Absolute State-wise Constrained Policy Optimization (ASCPO)—the first model-free policy search algorithm that guarantees high-probability state-wise safety constraint satisfaction without assuming known system dynamics, achieved via rigorous non-discounted upper bounds on both the expectation and variance of maximum state-wise costs.

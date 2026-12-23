@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2a2ddc6604ddf59d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Semantic Boundaries: Distribution-Guided Semantic Exploration for Creative Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2a2ddc6604ddf59d
 **Code**: Not disclosed  
 **Area**: Diffusion Models / Creative Image Generation  
 **Keywords**: Creative generation, Distribution-conditional generation, Concept fusion, Semantic exploration, Encoder-decoder  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/](https://en.papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/)  
 
 ## TL;DR
 This paper reformulates "generating new concepts" as "image synthesis conditioned on class distributions." Using a lightweight encoder–decoder (DisTok), any class distribution or random latent vector is decoded into "creative tokens" that can be embedded into prompts. This approach unifies controllable conditional exploration and open-ended unconditional exploration, achieving SOTA in text-to-image alignment and human preference for creative generation while being 13–40 times faster than existing methods.

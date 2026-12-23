@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 93dd250efb3e9a95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # CADC: Content Adaptive Diffusion-Based Generative Image Compression
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 93dd250efb3e9a95
 **Code**: Not publicly available (not provided in the paper)  
 **Area**: Model Compression / Diffusion Models / Generative Image Compression  
 **Keywords**: Generative image compression, Diffusion codec, Adaptive quantization, Ultra-low bitrate, Text conditioning  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/](https://en.papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/)  
 
 ## TL;DR
 CADC makes the "encoding-side representation" and "decoding-side generation prior" of diffusion-based image compression content-adaptive throughout the process. It uses an uncertainty map to drive spatially varying quantization, a lightweight auxiliary decoder to force semantic information into the first 4 channels actually utilized by the diffusion decoder, and derives content-related text conditions bit-free from the auxiliary reconstructed image. It achieves SOTA perceptual quality at ultra-low bitrates (approximately 0.005–0.01 bpp).

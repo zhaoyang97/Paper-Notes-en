@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d17995968bd8b6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classifier-guided CLIP Distillation for Unsupervised Multi-label Classification
 
 **Conference**: CVPR 2025  
@@ -23,7 +26,8 @@ content_hash: 2d17995968bd8b6b
 **Authors**: Dongseob Kim, Hyunjung Shim  
 **Institutions**: Samsung Electronics, KAIST  
 **Area**: Social Computing  
-**Keywords**: CLIP, unsupervised multi-label classification, CAM, debiasing, pseudo-labels
+**Keywords**: CLIP, unsupervised multi-label classification, CAM, debiasing, pseudo-labels  
+**Web**: [https://en.papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/](https://en.papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/)  
 
 ## TL;DR
 This paper proposes Classifier-guided CLIP Distillation (CCD), which achieves unsupervised multi-label classification performance on par with fully supervised methods (90.1% mAP on VOC12) without any manual annotations by leveraging two core techniques: CAM-guided local view label aggregation and CLIP prediction debiasing.

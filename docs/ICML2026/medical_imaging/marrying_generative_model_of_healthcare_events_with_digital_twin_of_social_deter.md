@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4ab8f47cdc60544c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Marrying Generative Model of Healthcare Events with Digital Twin of Social Determinants of Health for Disease Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09771](https://arxiv.org/abs/2605.09771)  
 **Code**: None  
 **Area**: Medical Imaging / Generative Models / Digital Twin / Disease Prediction  
-**Keywords**: digital twin, ICD autoregressive, latent diffusion, SPD manifold, Cholesky decomposition, multi-organ biomarkers
+**Keywords**: digital twin, ICD autoregressive, latent diffusion, SPD manifold, Cholesky decomposition, multi-organ biomarkers  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/](https://en.papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/)  
 
 ## TL;DR
 This paper proposes DiffDT: a conditional Latent Diffusion framework connecting electronic health records (ICD-coded event sequences) with multi-organ biomarker digital twins (tabular features derived from brain/heart/liver/kidney imaging and brain functional connectivity SPD matrices). The key innovation is an SPD-VQVAE based on Cholesky decomposition that reduces $\mathcal{O}(N^3)$ SPD manifold diffusion to a manifold-preserving and efficient latent space. An AR model performs multi-pathway disease reasoning via the intermediary path "Generate Digital Twin $\to$ Predict next ICD." On UKB data, it achieves a next-event prediction AUC of 0.91 for 1,944 disease categories, setting a new SOTA.

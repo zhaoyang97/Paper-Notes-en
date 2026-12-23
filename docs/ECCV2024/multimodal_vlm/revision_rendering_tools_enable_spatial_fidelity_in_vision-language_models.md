@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cff69372002c5202
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # REVISION: Rendering Tools Enable Spatial Fidelity in Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.02231](https://arxiv.org/abs/2408.02231)  
 **Code**: [https://github.com/AgneetchatterjeeASU/REVISION](https://github.com/AgneetchatterjeeASU/REVISION)  
 **Area**: Multimodal VLM  
-**Keywords**: Spatial relationship reasoning, text-to-image generation, 3D rendering, multimodal large language model, benchmark
+**Keywords**: Spatial relationship reasoning, text-to-image generation, 3D rendering, multimodal large language model, benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/](https://en.papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)  
 
 ## TL;DR
 The REVISION framework is proposed to leverage Blender 3D rendering to generate spatially accurate synthetic images. These images guide text-to-image (T2I) models in a training-free manner to generate spatially consistent images. It also implements the RevQA benchmark to evaluate the spatial reasoning capabilities of MLLMs.

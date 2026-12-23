@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 539e2d9c09a4e474
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0sCyk9Tr5J](https://openreview.net/forum?id=0sCyk9Tr5J)  
 **Code**: None  
 **Area**: Learning Theory / Calibration / LLM Uncertainty  
-**Keywords**: Semantic Calibration, Confidence, Local Loss Optimality, B-calibration, Emergence
+**Keywords**: Semantic Calibration, Confidence, Local Loss Optimality, B-calibration, Emergence  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/](https://en.papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/)  
 
 ## TL;DR
 This paper discovers that base LLMs trained solely on next-token prediction are also well-calibrated at the **semantic level** (the confidence in the "meaning" of their answers matches the actual accuracy). It provides a theoretical mechanism based on the equivalence between "calibration and local loss optimality" to explain this emergence, predicting that instruction-tuning and chain-of-thought (CoT) disrupt this calibration—all three predictions are empirically verified.

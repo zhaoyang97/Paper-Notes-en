@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daf50e19bbd03535
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/futuresightdrive_thinking_visually_with_spatiotemporal_cot_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/futuresightdrive_thinking_visually_with_spatiotemporal_cot_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # FutureSightDrive: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.17685](https://arxiv.org/abs/2505.17685)  
 **Code**: [GitHub](https://github.com/MIV-XJTU/FSDrive)  
 **Area**: Autonomous Driving / VLA
-**Keywords**: Visual CoT, Trajectory Planning, World Model, VLA, Future Frame Prediction
+**Keywords**: Visual CoT, Trajectory Planning, World Model, VLA, Future Frame Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/futuresightdrive_thinking_visually_with_spatiotemporal_cot_f/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/futuresightdrive_thinking_visually_with_spatiotemporal_cot_f/)  
 
 ## TL;DR
 

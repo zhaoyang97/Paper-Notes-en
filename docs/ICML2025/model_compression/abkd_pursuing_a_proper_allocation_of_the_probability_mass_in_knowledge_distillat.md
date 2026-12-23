@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0315c69bcf4756ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/) for clean math rendering, diagrams, and cross-venue search.
+
 # ABKD: Pursuing a Proper Allocation of the Probability Mass in Knowledge Distillation via α-β-Divergence
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2505.04560](https://arxiv.org/abs/2505.04560)  
 **Code**: [ghwang-s/abkd](https://github.com/ghwang-s/abkd)  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, α-β-Divergence, Probability Mass Allocation, Distribution Matching, Divergence Function
+**Keywords**: Knowledge Distillation, α-β-Divergence, Probability Mass Allocation, Distribution Matching, Divergence Function  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/](https://en.papernotes.org/ICML2025/model_compression/abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/)  
 
 ## TL;DR
 

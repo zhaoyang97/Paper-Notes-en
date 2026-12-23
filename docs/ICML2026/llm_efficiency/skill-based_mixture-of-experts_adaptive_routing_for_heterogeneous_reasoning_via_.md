@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5ac5a38ebddf9c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skill-Based Mixture-of-Experts: Adaptive Routing for Heterogeneous Reasoning via Inferred Skills
 
 **Conference**: ICML2026  
 **arXiv**: [2503.05641](https://arxiv.org/abs/2503.05641)  
 **Code**: https://github.com/dinobby/Skill-MoE (Available)  
 **Area**: LLM Efficiency / Mixture-of-Experts / Multi-agent Reasoning  
-**Keywords**: Symbolic MoE, Skill Routing, Instance-level Expert Selection, Aggregator Selection, Batch Inference
+**Keywords**: Symbolic MoE, Skill Routing, Instance-level Expert Selection, Aggregator Selection, Batch Inference  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/](https://en.papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/)  
 
 ## TL;DR
 SKILL-MOE proposes a training-free symbolic MoE framework that uses "skills" as routing signals. It extracts required skills for each problem, dynamically recruits $k$ experts from 16 pre-trained LLMs based on skill-model profiles, and fuses multiple CoT responses via a task-level optimal aggregator. Combined with expert-batched inference, it runs 16 7-8B models on a single GPU, outperforming the strongest multi-agent baseline by 8.15% on average.

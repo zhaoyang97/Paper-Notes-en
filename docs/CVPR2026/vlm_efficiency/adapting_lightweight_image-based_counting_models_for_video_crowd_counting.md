@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8748c2b92c719cf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting Lightweight Image-based Counting Models for Video Crowd Counting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_Adapting_Lightweight_Image-based_Counting_Models_for_Video_Crowd_Counting_CVPR_2026_paper.html)  
 **Code**: https://github.com/wbshu/SR (Paper states "will be available", ⚠️ subject to official release)  
 **Area**: Model Compression / Efficient Inference  
-**Keywords**: Video Crowd Counting, Lightweight, Statistical Regulator, Characteristic Function, Spatiotemporal Consistency
+**Keywords**: Video Crowd Counting, Lightweight, Statistical Regulator, Characteristic Function, Spatiotemporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/](https://en.papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/)  
 
 ## TL;DR
 This paper avoids adding any temporal modules to Video Crowd Counting (VCC). Instead, it analytically formulates the spatiotemporal prior—that "crowd count changes between adjacent frames should be bounded"—as a frequency-domain statistical regulator based on the Characteristic Function (ChF). This regulator constrains a lightweight Image Crowd Counting (ICC) model only during training, while inference remains single-frame. It achieves SOTA accuracy across six datasets while reaching an inference frame rate of 99.5 fps.

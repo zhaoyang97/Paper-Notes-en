@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 91a59c3c5c8afcc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Landing with the Score: Riemannian Optimization through Denoising
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 91a59c3c5c8afcc3
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Riemannian optimization, diffusion models, score function, data manifold, denoising, data-driven control  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/](https://en.papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/)  
 
 ## TL;DR
 When a manifold is only implicitly provided via data samples, this paper utilizes the score function and its Jacobian learned by diffusion models to approximate the "nearest point projection" and "tangent space projection" on the manifold. This translates classical Riemannian optimization to scenarios with only data and no explicit geometry, providing two inference-time algorithms (DLF / DRGD) with non-asymptotic convergence guarantees.

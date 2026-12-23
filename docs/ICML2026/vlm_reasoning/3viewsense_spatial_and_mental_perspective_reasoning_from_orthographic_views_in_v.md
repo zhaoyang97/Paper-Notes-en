@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39a7ecf11818d67f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/3viewsense_spatial_and_mental_perspective_reasoning_from_orthographic_views_in_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/3viewsense_spatial_and_mental_perspective_reasoning_from_orthographic_views_in_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.07751](https://arxiv.org/abs/2603.07751)  
 **Code**: https://github.com/Jasaxion/3ViewSense  
 **Area**: Multi-modal VLM / Spatial Reasoning  
-**Keywords**: Orthographic views, Spatial reasoning, Mental simulation, VLM, GRPO
+**Keywords**: Orthographic views, Spatial reasoning, Mental simulation, VLM, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/3viewsense_spatial_and_mental_perspective_reasoning_from_orthographic_views_in_v/](https://en.papernotes.org/ICML2026/vlm_reasoning/3viewsense_spatial_and_mental_perspective_reasoning_from_orthographic_views_in_v/)  
 
 ## TL;DR
 3ViewSense argues that the bottleneck of VLM spatial reasoning is not insufficient visual features or weak linguistic reasoning, but the lack of a stable 3D intermediate representation. Consequently, it requires the model to first induce front, left, and top views from a single image before reasoning based on these orthographic views, significantly outperforming same-scale VLMs in occlusion counting and view-consistent spatial reasoning.

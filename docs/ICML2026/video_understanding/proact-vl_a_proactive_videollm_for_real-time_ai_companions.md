@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c62de09d908457c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProAct-VL: A Proactive VideoLLM for Real-Time AI Companions
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.03447](https://arxiv.org/abs/2603.03447)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Real-Time Multimodal Interaction  
-**Keywords**: Video Large Language Model, Streaming Inference, Proactive Response, Real-Time Interaction, Game Commentary
+**Keywords**: Video Large Language Model, Streaming Inference, Proactive Response, Real-Time Interaction, Game Commentary  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/](https://en.papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/)  
 
 ## TL;DR
 ProAct-VL enables VideoLLMs to autonomously decide **when to respond** and generate short-segment commentary under streaming input via a chunk-level I/O paradigm, a lightweight FLAG decision head, and transition-aware loss functions. It achieves ~1s low latency and strong proactivity—obtaining a TimeDiff of only 1.20s and a trigger F1 of 63.25% in game commentary tasks, significantly outperforming offline models like GPT-4o.

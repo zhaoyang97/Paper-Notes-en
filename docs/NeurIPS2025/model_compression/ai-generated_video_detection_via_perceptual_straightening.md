@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a019bca13fd48741
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/ai-generated_video_detection_via_perceptual_straightening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/ai-generated_video_detection_via_perceptual_straightening/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI-Generated Video Detection via Perceptual Straightening
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.00583](https://arxiv.org/abs/2507.00583)  
 **Code**: [GitHub](https://github.com/ChristianInterno/ReStraV)  
 **Area**: Model Compression
-**Keywords**: AI-generated video detection, perceptual straightening, DINOv2, temporal curvature, representation geometry
+**Keywords**: AI-generated video detection, perceptual straightening, DINOv2, temporal curvature, representation geometry  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/ai-generated_video_detection_via_perceptual_straightening/](https://en.papernotes.org/NeurIPS2025/model_compression/ai-generated_video_detection_via_perceptual_straightening/)  
 
 ## TL;DR
 This paper proposes ReStraV, a method grounded in the perceptual straightening hypothesis—which posits that real videos form straighter trajectories in neural representation space—to detect AI-generated videos. Using temporal curvature and step-size statistics extracted from DINOv2 feature space, a lightweight classifier is trained to distinguish real from generated content, achieving 97.17% accuracy and 98.63% AUROC on VidProM with only ~48ms inference time.

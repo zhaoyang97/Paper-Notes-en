@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 0d546187c9223ef3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/on_understanding_attention-based_in-context_learning_for_categorical_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/on_understanding_attention-based_in-context_learning_for_categorical_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Understanding Attention-Based In-Context Learning for Categorical Data
 
 **Conference**: ICML2025  
 **arXiv**: [2405.17248](https://arxiv.org/abs/2405.17248)  
 **Code**: Not open-sourced  
 **Area**: Optimization / ICL Theory  
-**Keywords**: in-context learning, functional gradient descent, categorical data, attention mechanism, cross-attention, softmax, reproducing kernel Hilbert space
+**Keywords**: in-context learning, functional gradient descent, categorical data, attention mechanism, cross-attention, softmax, reproducing kernel Hilbert space  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/on_understanding_attention-based_in-context_learning_for_categorical_data/](https://en.papernotes.org/ICML2025/optimization/on_understanding_attention-based_in-context_learning_for_categorical_data/)  
 
 ## TL;DR
 

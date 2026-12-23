@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d39acb1407556c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fish2Mesh Transformer: 3D Human Mesh Recovery from Egocentric Vision
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06089](https://arxiv.org/abs/2503.06089)  
 **Code**: Available (project website)  
 **Area**: Human Understanding  
-**Keywords**: Egocentric vision, fisheye undistortion, human mesh recovery, SMPL, positional encoding
+**Keywords**: Egocentric vision, fisheye undistortion, human mesh recovery, SMPL, positional encoding  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/](https://en.papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/)  
 
 ## TL;DR
 This paper proposes Fish2Mesh, a fisheye-aware Transformer model that embeds the spherical geometry of fisheye images into a Swin Transformer via an Egocentric Positional Encoding (EPE) based on equirectangular projection, enabling accurate 3D human mesh recovery from a head-mounted fisheye camera in egocentric perspective.

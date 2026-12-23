@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 39ee9e6da638727e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # IWR-Bench: Can LVLMs Reconstruct Interactive Webpage from a User Interaction Video?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 39ee9e6da638727e
 **Code**: To be open-sourced (The paper promises to release the benchmark and evaluation code)  
 **Area**: Multimodal / Vision-Language Model Evaluation (Video-to-Code)  
 **Keywords**: LVLM Evaluation, Webpage Reconstruction, Video Understanding, Interactive Code Generation, Agent-as-a-Judge  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/](https://en.papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/)  
 
 ## TL;DR
 This paper introduces IWR-Bench, the first benchmark for Large Vision-Language Models (LVLMs) to reconstruct **interactive** webpages from "user interaction videos + complete static assets." Using an agent-as-a-judge protocol to evaluate both functional correctness and visual fidelity, experiments on 28 models reveal that even the strongest model scores only 36.35, with functionality scores (IFS 24.39%) significantly lagging behind visual scores (VFS 64.25%).

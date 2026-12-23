@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b9b7e380a0d98d8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATA: Adaptive Transformation Agent for Text-Guided Subject-Position Variable Background Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01603](https://arxiv.org/abs/2504.01603)  
 **Code**: None  
 **Area**: LLM Agent / Image Generation  
-**Keywords**: text-guided generation, subject-position control, adaptive transformation, background generation
+**Keywords**: text-guided generation, subject-position control, adaptive transformation, background generation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/](https://en.papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/)  
 
 ## TL;DR
 Proposes the ATA (Adaptive Transformation Agent) framework to achieve precise control over subject position and pose in text-guided background generation, dynamically adjusting the subject's placement in the background via an adaptive transformation module while balancing visual consistency and semantic plausibility.

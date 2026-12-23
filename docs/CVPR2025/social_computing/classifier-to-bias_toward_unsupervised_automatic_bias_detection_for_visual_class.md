@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 405501e02f09c729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/social_computing/classifier-to-bias_toward_unsupervised_automatic_bias_detection_for_visual_class/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/social_computing/classifier-to-bias_toward_unsupervised_automatic_bias_detection_for_visual_class/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classifier-to-Bias: Toward Unsupervised Automatic Bias Detection for Visual Classifiers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.20902](https://arxiv.org/abs/2504.20902)  
 **Code**: [https://github.com/mardgui/C2B](https://github.com/mardgui/C2B)  
 **Area**: Social Computing  
-**Keywords**: Bias Detection, Unsupervised, LLM, Retrieval Augmentation, Model Fairness
+**Keywords**: Bias Detection, Unsupervised, LLM, Retrieval Augmentation, Model Fairness  
+**Web**: [https://en.papernotes.org/CVPR2025/social_computing/classifier-to-bias_toward_unsupervised_automatic_bias_detection_for_visual_class/](https://en.papernotes.org/CVPR2025/social_computing/classifier-to-bias_toward_unsupervised_automatic_bias_detection_for_visual_class/)  
 
 ## TL;DR
 

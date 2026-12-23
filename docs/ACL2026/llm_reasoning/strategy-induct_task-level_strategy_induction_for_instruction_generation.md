@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b1adb99714cdd9ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strategy-Induct: Task-Level Strategy Induction for Instruction Generation
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.20924](https://arxiv.org/abs/2605.20924)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Instruction Induction, Reasoning Strategy, Prompt Engineering, Question-only, Task-level Instructions, Cross-model Generalization
+**Keywords**: Instruction Induction, Reasoning Strategy, Prompt Engineering, Question-only, Task-level Instructions, Cross-model Generalization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/](https://en.papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/)  
 
 ## TL;DR
 

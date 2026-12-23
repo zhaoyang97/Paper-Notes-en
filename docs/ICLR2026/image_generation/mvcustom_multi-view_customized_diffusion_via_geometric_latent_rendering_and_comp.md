@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4d183cc62ee63b06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/mvcustom_multi-view_customized_diffusion_via_geometric_latent_rendering_and_comp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/mvcustom_multi-view_customized_diffusion_via_geometric_latent_rendering_and_comp/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVCustom: Multi-View Customized Diffusion via Geometric Latent Rendering and Completion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4d183cc62ee63b06
 **Code**: [Project Page](https://minjung-s.github.io/mvcustom/)  
 **Area**: Diffusion Models / Personalized Generation  
 **Keywords**: Multi-view customized generation, camera pose control, feature field rendering, video diffusion, geometric consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/mvcustom_multi-view_customized_diffusion_via_geometric_latent_rendering_and_comp/](https://en.papernotes.org/ICLR2026/image_generation/mvcustom_multi-view_customized_diffusion_via_geometric_latent_rendering_and_comp/)  
 
 ## TL;DR
 

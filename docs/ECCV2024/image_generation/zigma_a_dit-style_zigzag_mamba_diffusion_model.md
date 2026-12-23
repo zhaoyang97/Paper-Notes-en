@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: f6bd90c520491247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/zigma_a_dit-style_zigzag_mamba_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/zigma_a_dit-style_zigzag_mamba_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZigMa: A DiT-style Zigzag Mamba Diffusion Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.13802](https://arxiv.org/abs/2403.13802)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/zigma_a_dit-style_zigzag_mamba_diffusion_model/](https://en.papernotes.org/ECCV2024/image_generation/zigma_a_dit-style_zigzag_mamba_diffusion_model/)  
 
 ## TL;DR
 

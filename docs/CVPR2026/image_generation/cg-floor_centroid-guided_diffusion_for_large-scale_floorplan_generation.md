@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3431df36bd4f3864
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CG-Floor: Centroid-Guided Diffusion for Large-Scale Floorplan Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3431df36bd4f3864
 **Code**: https://cic.tju.edu.cn/faculty/likun/projects/CG-Floor (Project page, code open)  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Floorplan generation, centroid-guided diffusion, VQ-VAE codebook, topology-geometry decoupling, large-scale layout  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/](https://en.papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/)  
 
 ## TL;DR
 CG-Floor employs a "locate-then-draw" hierarchical framework for large-scale floorplan generation: first, a Graph Transformer predicts centroids and sizes of all rooms simultaneously, encoded as a "Size-Aware Semantic Centroid Heatmap" (SASCH) to anchor the global topology; then, a VQ-VAE codebook and a Vector Quantized Diffusion Transformer draw non-Manhattan (non-rectangular) room shapes guided by the SASCH. It reduces the FID from 79.7 to 16.0 on the large-scale MSD dataset.

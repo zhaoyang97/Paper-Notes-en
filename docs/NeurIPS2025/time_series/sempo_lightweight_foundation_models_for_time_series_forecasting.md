@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d42d7a9afe386a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/sempo_lightweight_foundation_models_for_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/sempo_lightweight_foundation_models_for_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEMPO: Lightweight Foundation Models for Time Series Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19710](https://arxiv.org/abs/2510.19710)  
 **Code**: [https://github.com/mala-lab/SEMPO](https://github.com/mala-lab/SEMPO)  
 **Area**: Time Series Forecasting
-**Keywords**: Time series foundation models, lightweight, spectral decomposition, mixture of prompts, zero-shot/few-shot forecasting
+**Keywords**: Time series foundation models, lightweight, spectral decomposition, mixture of prompts, zero-shot/few-shot forecasting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/sempo_lightweight_foundation_models_for_time_series_forecasting/](https://en.papernotes.org/NeurIPS2025/time_series/sempo_lightweight_foundation_models_for_time_series_forecasting/)  
 
 ## TL;DR
 

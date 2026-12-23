@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c105652fed1094f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAAT: Heterogeneous Partial Observation State Reconstruction Based on Knowledge-Guided Kernel Regression
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22328](https://arxiv.org/abs/2601.22328)  
 **Code**: Not released  
 **Area**: Scientific Computing / Dynamical System Modeling / Symbolic Regression  
-**Keywords**: Kernel State Reconstruction, RKHS, Heterogeneous Observation Operators, Symbolic Regression, Physical Priors
+**Keywords**: Kernel State Reconstruction, RKHS, Heterogeneous Observation Operators, Symbolic Regression, Physical Priors  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/](https://en.papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/)  
 
 ## TL;DR
 MAAT reformulates the problem of "recovering a physically consistent latent state trajectory from sparse, heterogeneous, and noisy observations" as a constrained kernel ridge regression problem in Reproducing Kernel Hilbert Space (RKHS). It integrates observation operators, smoothness, and physical priors (e.g., non-negativity, conservation, monotonicity) into a unified objective function. This provides high-quality trajectories with analytical time derivatives for downstream symbolic regression (SINDy / PySR), reducing reconstruction MSE by 1–3 orders of magnitude across 9 synthetic benchmarks and real COVID-19 data.

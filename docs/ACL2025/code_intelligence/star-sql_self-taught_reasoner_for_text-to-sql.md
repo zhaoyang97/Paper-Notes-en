@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db4c311ccb620b54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/star-sql_self-taught_reasoner_for_text-to-sql/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/star-sql_self-taught_reasoner_for_text-to-sql/) for clean math rendering, diagrams, and cross-venue search.
+
 # STaR-SQL: Self-Taught Reasoner for Text-to-SQL
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13550](https://arxiv.org/abs/2502.13550)  
 **Code**: None  
 **Area**: Text-to-SQL / NLP  
-**Keywords**: Text-to-SQL, Chain-of-Thought, Self-Taught Reasoner, Test-time verification, Inference scaling
+**Keywords**: Text-to-SQL, Chain-of-Thought, Self-Taught Reasoner, Test-time verification, Inference scaling  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/star-sql_self-taught_reasoner_for_text-to-sql/](https://en.papernotes.org/ACL2025/code_intelligence/star-sql_self-taught_reasoner_for_text-to-sql/)  
 
 ## TL;DR
 

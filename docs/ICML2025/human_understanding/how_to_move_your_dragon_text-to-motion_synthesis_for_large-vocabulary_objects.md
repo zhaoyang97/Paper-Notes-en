@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5414a16ff9fbea2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Move Your Dragon: Text-to-Motion Synthesis for Large-Vocabulary Objects
 
 **Conference**: ICML2025  
 **arXiv**: [2503.04257](https://arxiv.org/abs/2503.04257)  
 **Code**: Planned to be open-source (including data pipeline, model code, and annotated captions)  
 **Area**: Image Generation  
-**Keywords**: motion synthesis, text-to-motion, skeletal rig, diffusion model, 3D animation
+**Keywords**: motion synthesis, text-to-motion, skeletal rig, diffusion model, 3D animation  
+**Web**: [https://en.papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/](https://en.papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/)  
 
 ## TL;DR
 

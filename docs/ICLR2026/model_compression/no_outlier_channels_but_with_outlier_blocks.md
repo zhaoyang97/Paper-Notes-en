@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ab59fd1fdcb2bdf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Outlier Channels but with Outlier Blocks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ab59fd1fdcb2bdf8
 **Code**: [https://github.com/maoshanwen/NuBitQ-OCP](https://github.com/maoshanwen/NuBitQ-OCP)  
 **Area**: Model Compression / LLM Quantization  
 **Keywords**: Non-uniform quantization, Vector quantization, Outlier compensation, Arbitrary bit-width, LLM compression, Codebook  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/](https://en.papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/)  
 
 ## TL;DR
 This paper points out that outliers in non-uniform quantization are no longer concentrated in "outlier channels" as in uniform quantization, but appear scattered as "outlier blocks." Accordingly, it proposes NuBitQ, a flexible arbitrary bit-width quantization framework, with an external Hessian-free and fine-tuning-free Outlier Compensation Plug-in (OCP). It achieves near-lossless 4-bit quantization and significantly outperforms existing non-uniform quantization methods at 2-bit.

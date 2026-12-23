@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 567705452989c127
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/) for clean math rendering, diagrams, and cross-venue search.
+
 # R2PS: Worst-Case Robust Real-Time Pursuit Strategies under Partial Observability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zqA7Q9Q21L](https://openreview.net/forum?id=zqA7Q9Q21L)  
 **Code**: https://github.com/Cahemgco/EPG_code  
 **Area**: Reinforcement Learning / Game Theory / Pursuit-Evasion Games  
-**Keywords**: Pursuit-evasion games, partial observability, belief maintenance, cross-graph generalization, worst-case robustness
+**Keywords**: Pursuit-evasion games, partial observability, belief maintenance, cross-graph generalization, worst-case robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/](https://en.papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/)  
 
 ## TL;DR
 This paper addresses Pursuit-Evasion Games (PEG) on graphs in the most challenging scenario where the evader predicts pursuer moves (asynchronous movement) and the pursuer has only partial observability. By extending optimal strategies from dynamic programming (DP) through a belief maintenance mechanism and cross-graph adversarial reinforcement learning, a GNN-based pursuit strategy is trained. It achieves real-time (sub-second) zero-shot generalization to unseen real city maps, significantly outperforming PSRO baselines trained directly on test graphs in worst-case scenarios.

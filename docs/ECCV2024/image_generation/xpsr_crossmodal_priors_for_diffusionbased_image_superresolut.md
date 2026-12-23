@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c5ae9790e9e946c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/) for clean math rendering, diagrams, and cross-venue search.
+
 # XPSR: Cross-modal Priors for Diffusion-based Image Super-Resolution
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.05049](https://arxiv.org/abs/2403.05049)  
 **Code**: [https://github.com/qyp2000/XPSR](https://github.com/qyp2000/XPSR)  
 **Area**: Image Restoration  
-**Keywords**: Image Super-Resolution, Diffusion Models, Multimodal Large Language Models (MLLMs), Cross-modal Semantic Priors, ControlNet
+**Keywords**: Image Super-Resolution, Diffusion Models, Multimodal Large Language Models (MLLMs), Cross-modal Semantic Priors, ControlNet  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/](https://en.papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)  
 
 ## TL;DR
 

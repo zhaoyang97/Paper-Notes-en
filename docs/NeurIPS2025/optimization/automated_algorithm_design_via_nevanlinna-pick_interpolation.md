@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ee8a9ff5d7e4fd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Algorithm Design via Nevanlinna-Pick Interpolation
 
 **Conference**: NeurIPS 2025 (DynaFront Workshop)  
 **arXiv**: [2509.21416](https://arxiv.org/abs/2509.21416)  
 **Code**: None  
 **Area**: Optimization & Control  
-**Keywords**: Automated algorithm design, Nevanlinna-Pick interpolation, robust control, equality-constrained optimization, convergence rate
+**Keywords**: Automated algorithm design, Nevanlinna-Pick interpolation, robust control, equality-constrained optimization, convergence rate  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation/](https://en.papernotes.org/NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation/)  
 
 ## TL;DR
 

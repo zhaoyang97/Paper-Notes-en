@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 284bc50128e27b92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/multimorph_on-demand_atlas_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/multimorph_on-demand_atlas_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiMorph: On-demand Atlas Construction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00247](https://arxiv.org/abs/2504.00247)  
 **Code**: [https://github.com/mabulnaga/multimorph](https://github.com/mabulnaga/multimorph)  
 **Area**: Medical Imaging / Brain Atlas Construction  
-**Keywords**: atlas construction, group registration, feed-forward network, synthetic data, brain MRI
+**Keywords**: atlas construction, group registration, feed-forward network, synthetic data, brain MRI  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/multimorph_on-demand_atlas_construction/](https://en.papernotes.org/CVPR2025/medical_imaging/multimorph_on-demand_atlas_construction/)  
 
 ## TL;DR
 

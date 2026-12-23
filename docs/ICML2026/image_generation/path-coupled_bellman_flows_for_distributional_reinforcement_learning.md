@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 037f88fecde1e801
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Path-Coupled Bellman Flows for Distributional Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08253](https://arxiv.org/abs/2605.08253)  
 **Code**: None  
 **Area**: Reinforcement Learning / Distributional RL / Flow Matching  
-**Keywords**: Distributional Reinforcement Learning, Flow Matching, Bellman Equation, Control Variates, Offline RL
+**Keywords**: Distributional Reinforcement Learning, Flow Matching, Bellman Equation, Control Variates, Offline RL  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/](https://en.papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/)  
 
 ## TL;DR
 The geometric "affine transport" property of the distributional Bellman equation is explicitly woven into the flow matching path: a shared base noise drives the paths of both the current and successor states simultaneously, while a $\lambda$ control variate balances bias and variance. This results in a stable distributional critic that is consistent with both the source distribution and the Bellman endpoints.

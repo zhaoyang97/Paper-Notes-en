@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7316af9199942c18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neuron-Level Analysis of Cultural Understanding in Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7316af9199942c18
 **Code**: [https://github.com/ynklab/CULNIG](https://github.com/ynklab/CULNIG)  
 **Area**: Mechanistic Interpretability / Neuron Analysis  
 **Keywords**: Cultural Understanding, Neuron Attribution, Gradient Attribution, MLP Memory, Cultural Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/](https://en.papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/)  
 
 ## TL;DR
 This paper proposes CULNIG—a neuron identification pipeline based on gradient attribution and dual-contrast filtering. It accurately locates "culture-general neurons" and "culture-specific neurons" in LLMs, finding that they constitute less than 1% of all neurons and are concentrated in shallow-to-middle MLP layers. Inhibiting them drops performance on cultural benchmarks by up to 30% while barely affecting general NLU.

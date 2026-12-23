@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2c4e8cca4b5dd32b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/leveraging_robust_optimization_for_llm_alignment_under_distribution_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/leveraging_robust_optimization_for_llm_alignment_under_distribution_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Robust Optimization for LLM Alignment under Distribution Shifts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.05831](https://arxiv.org/abs/2504.05831)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation
-**Keywords**: LLM alignment, distributionally robust optimization, distribution shift, synthetic data, preference optimization, calibration
+**Keywords**: LLM alignment, distributionally robust optimization, distribution shift, synthetic data, preference optimization, calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/leveraging_robust_optimization_for_llm_alignment_under_distribution_shifts/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/leveraging_robust_optimization_for_llm_alignment_under_distribution_shifts/)  
 
 ## TL;DR
 

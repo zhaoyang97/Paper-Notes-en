@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5dc8cc938c8c80c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoDV: An End-to-End Deep Learning Model for High-Dimensional Data Visualization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vaflHrZhlY](https://openreview.net/forum?id=vaflHrZhlY)  
 **Code**: https://github.com/DryDew/AutoDV (Available)  
 **Area**: Self-Supervised / Representation Learning (Dimensionality Reduction and High-Dimensional Data Visualization)  
-**Keywords**: High-dimensional data visualization, dimensionality reduction, Graph Transformer, end-to-end, affine invariant loss
+**Keywords**: High-dimensional data visualization, dimensionality reduction, Graph Transformer, end-to-end, affine invariant loss  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/](https://en.papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/)  
 
 ## TL;DR
 AutoDV transforms traditional visualization (t-SNE / UMAP), which requires "per-dataset parameter tuning + iterative optimization," into a one-time trained, plug-and-play end-to-end model. It first converts datasets of arbitrary dimensions into multi-scale similarity graphs, then utilizes a multi-graph GNN + Graph Transformer to directly output 2D/3D embeddings, trained with an affine invariant loss. It achieves 89.37% relative accuracy to t-SNE and 91.05% to UMAP on unseen CIFAR-10 data, and even outperforms t-SNE/UMAP themselves on genomics and UCI tabular data.

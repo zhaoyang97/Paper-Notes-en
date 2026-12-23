@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7858766dcf1cbfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoDiff4D: Geometry-Aware Diffusion for 4D Head Avatar Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_GeoDiff4D_Geometry-Aware_Diffusion_for_4D_Head_Avatar_Reconstruction_CVPR_2026_paper.html)  
 **Code**: Project Page https://lyxcc127.github.io/geodiff4d/ (No official repository found)  
 **Area**: Human Understanding  
-**Keywords**: 4D Head Avatar Reconstruction, Geometry-Aware Diffusion, Surface Normals, 3D Gaussian Splatting, Single-image Driven
+**Keywords**: 4D Head Avatar Reconstruction, Geometry-Aware Diffusion, Surface Normals, 3D Gaussian Splatting, Single-image Driven  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/](https://en.papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/)  
 
 ## TL;DR
 Starting from a single portrait, GeoDiff4D enables a diffusion model to jointly generate portrait frames and corresponding surface normals. These "Images + Normals + Expression Latents" are then fed into a 3D Gaussian reconstruction to distill the implicit 3D geometric priors from the diffusion model into an animatable 4D avatar. This approach significantly outperforms existing methods in identity preservation, expression recovery, and cross-view consistency.

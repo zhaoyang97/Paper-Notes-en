@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43501d56a33d9bc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # EBDM: Exemplar-guided Image Translation with Brownian-bridge Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2410.09802](https://arxiv.org/abs/2410.09802)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Exemplar-guided image translation, Brownian-bridge diffusion models, texture transfer, conditional image generation, style control
+**Keywords**: Exemplar-guided image translation, Brownian-bridge diffusion models, texture transfer, conditional image generation, style control  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/](https://en.papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)  
 
 ## TL;DR
 

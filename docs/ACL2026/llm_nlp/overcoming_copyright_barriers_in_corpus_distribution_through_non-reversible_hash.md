@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3a0a7fc07736b38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/overcoming_copyright_barriers_in_corpus_distribution_through_non-reversible_hash/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/overcoming_copyright_barriers_in_corpus_distribution_through_non-reversible_hash/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overcoming Copyright Barriers in Corpus Distribution Through Non-Reversible Hashing
 
 **Conference**: ACL2026  
 **arXiv**: [2604.23412](https://arxiv.org/abs/2604.23412)  
 **Code**: https://github.com/CompNet/novelshare  
 **Area**: NLP Corpus Sharing / Literary Text Processing / Copyright-Compliant Data Release  
-**Keywords**: Non-reversible hashing, Copyrighted text, Corpus distribution, Sequence alignment, Annotation sharing
+**Keywords**: Non-reversible hashing, Copyrighted text, Corpus distribution, Sequence alignment, Annotation sharing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/overcoming_copyright_barriers_in_corpus_distribution_through_non-reversible_hash/](https://en.papernotes.org/ACL2026/llm_nlp/overcoming_copyright_barriers_in_corpus_distribution_through_non-reversible_hash/)  
 
 ## TL;DR
 This paper proposes **novelshare**: it transforms tokens of copyrighted text into truncated, non-reversible hashes and publishes only the hash sequences along with the researcher's own annotations. This allows users who legally possess the original text to re-align the annotations under slight version differences, achieving a token alignment accuracy of 98.7% to 99.79% on close-edition novels.

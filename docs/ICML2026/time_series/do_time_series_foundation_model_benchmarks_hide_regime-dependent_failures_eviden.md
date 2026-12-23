@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d8252fbc6120c4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Time Series Foundation Model Benchmarks Hide Regime-Dependent Failures? Evidence from Traffic Speed Forecasting
 
 **Conference**: ICML2026  
 **arXiv**: [2606.18367](https://arxiv.org/abs/2606.18367)  
 **Code**: To be confirmed  
 **Area**: Time Series / Foundation Model Evaluation  
-**Keywords**: Time Series Foundation Models, Probabilistic Forecasting, Regime Switching, Benchmarking, Calibration
+**Keywords**: Time Series Foundation Models, Probabilistic Forecasting, Regime Switching, Benchmarking, Calibration  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/](https://en.papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/)  
 
 ## TL;DR
 This paper argues that Time Series Foundation Models (TSFMs) exhibit a phenomenon of "good average metrics but failure at critical moments" in traffic speed forecasting. By employing regime-stratified evaluation based on traffic states, the authors expose catastrophic failures masked by aggregate metrics and propose BMA (Bimodal Mixture Augmentation), a post-processing method that requires no retraining, to bring prediction interval coverage in "transition regimes" back to levels near historical baselines.

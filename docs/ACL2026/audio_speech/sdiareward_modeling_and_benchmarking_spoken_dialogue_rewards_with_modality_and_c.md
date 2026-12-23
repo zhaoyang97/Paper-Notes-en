@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3378e8d69facd31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDiaReward: Modeling and Benchmarking Spoken Dialogue Rewards with Modality and Colloquialness
 
 **Conference**: ACL2026  
 **arXiv**: [2603.14889](https://arxiv.org/abs/2603.14889)  
 **Code**: https://github.com/MM-Speech/SDiaReward/  
 **Area**: Spoken Dialogue / Reward Model  
-**Keywords**: Spoken Dialogue Evaluation, Preference Learning, Prosodic Naturalness, Colloquialness, Reward Model
+**Keywords**: Spoken Dialogue Evaluation, Preference Learning, Prosodic Naturalness, Colloquialness, Reward Model  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/](https://en.papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/)  
 
 ## TL;DR
 SDiaReward constructs a pairwise preference dataset and ESDR-Bench for multi-turn spoken dialogue, training an end-to-end speech reward model. This allows evaluation to transcend text semantics, simultaneously assessing the modality gap (prosody/emotion) and the colloquialness gap (natural spoken style).

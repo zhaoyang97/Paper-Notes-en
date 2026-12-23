@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ef2f783aaedf435
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/generating_attribution_reports_for_manipulated_facial_images_a_dataset_and_basel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/generating_attribution_reports_for_manipulated_facial_images_a_dataset_and_basel/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForgeryTalker: Generating Attribution Reports for Manipulated Facial Images
 
 **Conference**: ACL 2026  
 **arXiv**: [2412.19685](https://arxiv.org/abs/2412.19685)  
 **Code**: [https://github.com/NattyLianJc/Generating-Attribution-Reports](https://github.com/NattyLianJc/Generating-Attribution-Reports)  
 **Area**: Human Understanding  
-**Keywords**: Facial forgery detection, attribution report generation, multimodal forensics, image manipulation localization, explainable AI
+**Keywords**: Facial forgery detection, attribution report generation, multimodal forensics, image manipulation localization, explainable AI  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/generating_attribution_reports_for_manipulated_facial_images_a_dataset_and_basel/](https://en.papernotes.org/ACL2026/llm_safety/generating_attribution_reports_for_manipulated_facial_images_a_dataset_and_basel/)  
 
 ## TL;DR
 

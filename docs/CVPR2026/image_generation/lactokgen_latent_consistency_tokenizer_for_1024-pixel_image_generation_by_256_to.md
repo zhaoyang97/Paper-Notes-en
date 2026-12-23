@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26d49689432542fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # LacTokGen: Latent Consistency Tokenizer for 1024-pixel Image Generation by 256 Tokens
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_LacTokGen_Latent_Consistency_Tokenizer_for_1024-pixel_Image_Generation_by_256_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Image Tokenizer  
-**Keywords**: Discrete Tokenizer, Latent Consistency, Autoregressive Generation, High Resolution, 1024-pixel
+**Keywords**: Discrete Tokenizer, Latent Consistency, Autoregressive Generation, High Resolution, 1024-pixel  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/](https://en.papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/)  
 
 ## TL;DR
 The authors propose the LacTok tokenizer, which aligns discrete visual tokens with the compact latent space of a pretrained LDM. By utilizing consistency models to compress LDM decoder multi-step sampling into 1-2 steps for pixel-level supervision, it reconstructs or generates 1024×1024 images using only 256 tokens (16× more compression than VQGAN). An autoregressive transformer is then integrated to form the text-to-image model, LacTokGen.

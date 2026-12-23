@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 82814b1232cad3f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling the Factors of Convergence between Brains and DINOv3
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i99ccgfad8](https://openreview.net/forum?id=i99ccgfad8)  
 **Code**: None (Based on open-source DINOv3, THINGS-MEG, and Natural Scenes Dataset)  
 **Area**: Self-supervised Representation / Neuroscience Alignment / Vision Transformer  
-**Keywords**: Brain-model alignment, DINOv3, Self-supervised learning, fMRI/MEG, Representational developmental timing
+**Keywords**: Brain-model alignment, DINOv3, Self-supervised learning, fMRI/MEG, Representational developmental timing  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/](https://en.papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/)  
 
 ## TL;DR
 The authors train a series of DINOv3 self-supervised vision models with systematically controlled variables from scratch. Using three complementary metrics—"Encoding Score / Spatial Score / Temporal Score"—they align model representations with human fMRI and MEG data. This approach quantitatively disentangles how "model scale, training amount, and image type" independently and interactively drive models to become "brain-like," revealing that the emergence of this similarity follows a timeline highly consistent with human cortical development.

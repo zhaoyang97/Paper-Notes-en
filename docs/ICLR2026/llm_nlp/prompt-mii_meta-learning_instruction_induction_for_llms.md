@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbb455feed283070
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-MII: Meta-Learning Instruction Induction for LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zD9fjEj4Oz](https://openreview.net/forum?id=zD9fjEj4Oz)  
 **Code**: https://github.com/millix19/promptmii  
 **Area**: NLP Understanding / Prompt Optimization / Meta-Learning  
-**Keywords**: Instruction Induction, Prompt Optimization, Meta-Learning, Reinforcement Learning, In-Context Learning
+**Keywords**: Instruction Induction, Prompt Optimization, Meta-Learning, Reinforcement Learning, In-Context Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/](https://en.papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/)  
 
 ## TL;DR
 This paper transforms the task of "writing a high-quality task instruction from a set of examples" into a learnable policy. By meta-training an instruction generator on 3,000+ classification datasets using reinforcement learning, the generator can output a refined instruction for any new task in a single forward pass. The performance matches 100-shot In-Context Learning (ICL) while utilizing 3-13x fewer tokens.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 818d11161f77242b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Multi-Objective Combinatorial Optimization for Flexible Job Shop Scheduling Problems
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 818d11161f77242b
 **Code**: [https://github.com/ai-for-decision-making-tue/Neural_Multi-Objective_CO_for_FJSP](https://github.com/ai-for-decision-making-tue/Neural_Multi-Objective_CO_for_FJSP)  
 **Area**: optimization  
 **Keywords**: Neural Combinatorial Optimization, Flexible Job Shop Scheduling, Multi-Objective Optimization, Decomposition Strategy, Preference-Conditioned Attention, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/](https://en.papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/)  
 
 ## TL;DR
 Using a **single** preference-conditioned attention network combined with decomposition-based PPO, this work generates an entire Pareto front covering various trade-offs for Multi-Objective Flexible Job Shop Scheduling (MOFJSP) in a single training session, significantly outperforming evolutionary algorithms in both effectiveness and speed.

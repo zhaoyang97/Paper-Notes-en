@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e047289e1ba059ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning for Machine Learning Engineering Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mfIbSouoaZ](https://openreview.net/forum?id=mfIbSouoaZ)  
 **Code**: https://github.com/sherryy/rl4mle  
 **Area**: Reinforcement Learning / Agent  
-**Keywords**: ML Engineering Agent, Asynchronous RL, Duration-Aware Gradient, Environment Instrumentation, Partial Reward
+**Keywords**: ML Engineering Agent, Asynchronous RL, Duration-Aware Gradient, Environment Instrumentation, Partial Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/)  
 
 ## TL;DR
 This paper identifies that in Machine Learning Engineering (MLE) tasks with reliable verifiers, updating the parameters of a small model (Qwen2.5-3B) via RL is more effective than repeatedly prompting a frozen large model. Given sufficient compute, the RL-adapted small model outperforms Claude-3.5-Sonnet driven by a SOTA scaffold (AIDE) by an average of 22% across 12 Kaggle tasks. To achieve this, the authors address two pain points in asynchronous RL: using "duration-aware gradients" to correct fast-action bias and "environment instrumentation" to convert sparse rewards into verifiable partial rewards.

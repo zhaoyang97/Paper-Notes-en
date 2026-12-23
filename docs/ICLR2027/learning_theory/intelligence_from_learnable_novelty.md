@@ -14,6 +14,9 @@ content_hash: afe74352d822a484
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intelligence from Learnable Novelty
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=gXNJmkvOLi](https://openreview.net/forum?id=gXNJmkvOLi)  
 **Code**: [https://github.com/Zhangyanbo/learnable-novelty](https://github.com/Zhangyanbo/learnable-novelty)  
 **Area**: Learning Theory  
-**Keywords**: Learnable Novelty, Epiplexity, Minimum Description Length, Reservoir Computing, Neural Cellular Automata
+**Keywords**: Learnable Novelty, Epiplexity, Minimum Description Length, Reservoir Computing, Neural Cellular Automata  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/](https://en.papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/)  
 
 ## TL;DR
 This paper turns epiplexity into a closed-form, differentiable optimization objective ("learnable novelty") using a frozen random reservoir and ridge regression, demonstrating that maximizing this single scalar unifies Turing-complete dynamics (ranking Rule 110 first and growing solitons in NCAs), unsupervised MNIST representation clustering (0.89 linear-probe accuracy), and intrinsic RL exploration (improving over task baselines in 9 of 10 environments without collapse).

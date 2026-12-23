@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fdb4323b7268232
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/feature-augmented_transformers_for_robust_ai-text_detection_across_domains_and_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/feature-augmented_transformers_for_robust_ai-text_detection_across_domains_and_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feature-Augmented Transformers for Robust AI-Text Detection Across Domains and Generators
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03969](https://arxiv.org/abs/2605.03969)  
 **Code**: No public link  
 **Area**: AI-Generated Content Detection / NLP / Robustness Evaluation  
-**Keywords**: AI text detection, DeBERTa-v3, feature attention, distribution shift, fixed threshold protocol
+**Keywords**: AI text detection, DeBERTa-v3, feature attention, distribution shift, fixed threshold protocol  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/feature-augmented_transformers_for_robust_ai-text_detection_across_domains_and_g/](https://en.papernotes.org/ICML2026/aigc_detection/feature-augmented_transformers_for_robust_ai-text_detection_across_domains_and_g/)  
 
 ## TL;DR
 This paper systematically exposes the vulnerability of AI text detectors under cross-dataset and cross-generator shifts using a "single-threshold fixed protocol." It proposes fusing hand-crafted linguistic features—weighted by learnable dynamic attention—with transformer [CLS] representations. Built on a DeBERTa-v3 backbone, the method achieves 85.9% balanced accuracy on the M4 multi-domain multi-generator benchmark, outperforming strong zero-shot baselines (Fast-DetectGPT, RADAR, Log-Rank) by up to +7.22.

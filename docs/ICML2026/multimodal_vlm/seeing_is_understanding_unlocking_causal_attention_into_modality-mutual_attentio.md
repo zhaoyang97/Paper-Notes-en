@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b1b9df87dd394153
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/seeing_is_understanding_unlocking_causal_attention_into_modality-mutual_attentio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/seeing_is_understanding_unlocking_causal_attention_into_modality-mutual_attentio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing is Understanding: Unlocking Causal Attention into Modality-Mutual Attention for Multimodal LLMs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b1b9df87dd394153
 **Code**: https://github.com/sony/aki  
 **Area**: Multimodal VLM  
 **Keywords**: MLLM, Attention Mechanism, Cross-modality Alignment, Hallucination Mitigation, Causal Mask  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/seeing_is_understanding_unlocking_causal_attention_into_modality-mutual_attentio/](https://en.papernotes.org/ICML2026/multimodal_vlm/seeing_is_understanding_unlocking_causal_attention_into_modality-mutual_attentio/)  
 
 ## TL;DR
 The authors modify the causal attention mask in decoder-only MLLMs by "digging a hole" that allows preceding image tokens to retrospectively attend to subsequent text question tokens. This single-line mask modification requires no extra parameters or training data changes, achieving an average improvement of 6.2 points across 3 LLM backbones and 12 multimodal benchmarks.

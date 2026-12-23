@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 47cc13c54337441a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaVoiceCloning: Efficient and Expressive Text-to-Speech via State-Space Modeling and Diffusion Control
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 47cc13c54337441a
 **Code**: [https://github.com/sahilkumar15/MVC](https://github.com/sahilkumar15/MVC)  
 **Area**: Speech Synthesis / State-Space Models / Diffusion TTS  
 **Keywords**: Mamba, State-Space Model, Text-to-Speech, Diffusion, StyleTTS2, Streaming Synthesis, Long-form Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/](https://en.papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/)  
 
 ## TL;DR
 MVC transforms the entire **conditioning path (text/tempo/prosody) of diffusion TTS into pure SSM (Mamba) at inference**, eliminating all attention and explicit recurrences. By utilizing a lightweight training-only aligner and maintaining a fixed StyleTTS2 decoder/vocoder, it achieves modest but statistically significant quality gains over StyleTTS2, VITS, and hybrid Mamba-Attention models, while compressing the encoder to 21M parameters and increasing throughput by 1.6×.

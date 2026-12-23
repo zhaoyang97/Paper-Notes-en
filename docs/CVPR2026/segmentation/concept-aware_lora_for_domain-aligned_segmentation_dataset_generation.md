@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 38ed31fd94e8be48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-Aware LoRA for Domain-Aligned Segmentation Dataset Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 38ed31fd94e8be48
 **Code**: None  
 **Area**: Segmentation Dataset Generation / Diffusion Models / Semantic Segmentation  
 **Keywords**: Dataset Generation, Selective LoRA Fine-tuning, Text-to-Image Diffusion, Domain Alignment, Urban Scene Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/](https://en.papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/)  
 
 ## TL;DR
 To address the dilemma in synthetic segmentation data generation where "fine-tuning leads to overfitting, yet not fine-tuning leads to domain misalignment," this paper proposes Concept-Aware LoRA (CA-LoRA). It first identifies the projection layers in a T2I model most sensitive to a specific target concept (viewpoint or style) using a "concept loss," and then applies LoRA fine-tuning only to these top-$k$% layers. This approach learns only the desired concepts while preserving pre-trained knowledge, generating image-label pairs that are both domain-aligned and diverse. It achieves a +2.30% mIoU improvement on Cityscapes few-shot and an average +1.53% mIoU gain in domain generalization.

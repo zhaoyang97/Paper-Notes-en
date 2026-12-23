@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9540738d694860ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/) for clean math rendering, diagrams, and cross-venue search.
+
 # ULF-Loc: Unbiased Landmark Feature for Robust Visual Localization with 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_ULF-Loc_Unbiased_Landmark_Feature_for_Robust_Visual_Localization_with_3D_CVPR_2026_paper.html)  
 **Code**: Available (Open sourced per paper, link on CVF page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual Localization, 3D Gaussian Splatting, Feature Bias, Geometric Weighted Fusion, Pose Estimation
+**Keywords**: Visual Localization, 3D Gaussian Splatting, Feature Bias, Geometric Weighted Fusion, Pose Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/](https://en.papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/)  
 
 ## TL;DR
 This paper theoretically proves that optimizing 3DGS feature fields via $\alpha$-blending introduces inherent bias to 3D point features. It proposes ULF-Loc, which replaces biased feature optimization with "Geometric Weighted Multi-view Feature Fusion," selects reliable landmarks through "Keypoint Consensus Sampling," and eliminates mismatches caused by rendering artifacts using "Local Geometric Consistency Verification." On Cambridge Landmarks, it reduces the average median translation error by 17% compared to SOTA, while requiring only 1/10 of the training time and 1/6 of the VRAM of STDLoc.

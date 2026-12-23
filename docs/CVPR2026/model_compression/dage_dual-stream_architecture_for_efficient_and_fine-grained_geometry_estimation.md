@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4740c70bf95e8479
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/dage_dual-stream_architecture_for_efficient_and_fine-grained_geometry_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/dage_dual-stream_architecture_for_efficient_and_fine-grained_geometry_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAGE: Dual-Stream Architecture for Efficient and Fine-Grained Geometry Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.03744](https://arxiv.org/abs/2603.03744)  
 **Code**: [https://github.com/dage-site](https://github.com/dage-site)  
 **Area**: Model Compression  
-**Keywords**: Multi-view Geometry Estimation, Dual-Stream Transformer, Depth Estimation, Knowledge Distillation, High-Resolution Inference
+**Keywords**: Multi-view Geometry Estimation, Dual-Stream Transformer, Depth Estimation, Knowledge Distillation, High-Resolution Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/dage_dual-stream_architecture_for_efficient_and_fine-grained_geometry_estimation/](https://en.papernotes.org/CVPR2026/model_compression/dage_dual-stream_architecture_for_efficient_and_fine-grained_geometry_estimation/)  
 
 ## TL;DR
 

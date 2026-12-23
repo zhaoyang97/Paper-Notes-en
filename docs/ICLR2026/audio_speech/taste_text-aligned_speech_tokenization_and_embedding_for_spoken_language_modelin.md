@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a72869e3d042105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/taste_text-aligned_speech_tokenization_and_embedding_for_spoken_language_modelin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/taste_text-aligned_speech_tokenization_and_embedding_for_spoken_language_modelin/) for clean math rendering, diagrams, and cross-venue search.
+
 # TASTE: Text-Aligned Speech Tokenization and Embedding for Spoken Language Modeling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.07053](https://arxiv.org/abs/2504.07053)  
 **Code**: [GitHub](https://mtkresearch.github.io/TASTE-SpokenLM.github.io)  
 **Area**: LLM Pre-training  
-**Keywords**: speech tokenization, spoken language model, text-speech alignment, joint modeling, speech reconstruction
+**Keywords**: speech tokenization, spoken language model, text-speech alignment, joint modeling, speech reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/taste_text-aligned_speech_tokenization_and_embedding_for_spoken_language_modelin/](https://en.papernotes.org/ICLR2026/audio_speech/taste_text-aligned_speech_tokenization_and_embedding_for_spoken_language_modelin/)  
 
 ## TL;DR
 

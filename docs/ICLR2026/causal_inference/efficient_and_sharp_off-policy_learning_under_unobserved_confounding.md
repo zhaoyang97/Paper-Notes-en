@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 76f2ca54d6837934
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient and Sharp Off-Policy Learning under Unobserved Confounding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 76f2ca54d6837934
 **Code**: [https://github.com/konstantinhess/Efficient_sharp_policy_learning](https://github.com/konstantinhess/Efficient_sharp_policy_learning)  
 **Area**: Causal Inference / Off-Policy Learning / Sensitivity Analysis  
 **Keywords**: Unobserved Confounding, Marginal Sensitivity Model (MSM), Semiparametric Efficiency, Sharp Bound, Robust Policy Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/](https://en.papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/)  
 
 ## TL;DR
 This work derives a **closed-form expression + semiparametrically efficient estimator** for the sharp bounds of the value function in personalized off-policy learning under unobserved confounding. It simplifies the originally unstable minimax optimization into a standard minimization problem and proves that minimizing this estimator yields the optimal confounding-robust policy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88a177fc3147fe89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergistic Weak-Strong Collaboration by Aligning Preferences
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.15188](https://arxiv.org/abs/2504.15188)  
 **Code**: Publicly available (as stated in the paper)  
 **Area**: Others  
-**Keywords**: Weak-strong model collaboration, preference alignment, DPO, knowledge complementarity, LLM collaboration
+**Keywords**: Weak-strong model collaboration, preference alignment, DPO, knowledge complementarity, LLM collaboration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/](https://en.papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5be695ffe41d0a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Surg-R1: A Hierarchical Reasoning Foundation Model for Scalable and Interpretable Surgical Decision Support
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12430](https://arxiv.org/abs/2603.12430)  
 **Code**: [https://jianjiangkcl.github.io/Surg-R1/](https://jianjiangkcl.github.io/Surg-R1/)  
 **Area**: Medical Image  
-**Keywords**: Surgical Scene Understanding, Visual-Language Models, Chain-of-Thought, Hierarchical Reasoning, Reinforcement Learning
+**Keywords**: Surgical Scene Understanding, Visual-Language Models, Chain-of-Thought, Hierarchical Reasoning, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/](https://en.papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/)  
 
 ## TL;DR
 Surg-R1 proposes a hierarchical reasoning visual-language model (VLM) for surgical scenes. Through a three-level reasoning hierarchy (Perception-Relationship-Context) and a four-stage training pipeline (SFT $\rightarrow$ GRPO $\rightarrow$ self-iteration), trained on the largest surgical CoT dataset containing 320K reasoning pairs, it achieves a 64.9% Arena Score on SurgBench, significantly outperforming Gemini 3.0 Pro (46.1%) and GPT-5.1 (37.9%).

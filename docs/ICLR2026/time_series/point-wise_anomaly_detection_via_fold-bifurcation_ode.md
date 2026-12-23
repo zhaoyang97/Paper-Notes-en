@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 059f62bca4c8fd1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point-wise Anomaly Detection via Fold-bifurcation ODE
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6dOGGKK0p6](https://openreview.net/forum?id=6dOGGKK0p6)  
 **Code**: To be confirmed  
 **Area**: Time Series Anomaly Detection / Dynamical Systems  
-**Keywords**: Point-wise anomaly detection, Fold-bifurcation, ODE, Stress signals, Critical transitions
+**Keywords**: Point-wise anomaly detection, Fold-bifurcation, ODE, Stress signals, Critical transitions  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/](https://en.papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/)  
 
 ## TL;DR
 FOLD reformulates time series anomaly detection as "tracking how far the system is from a critical transition." It extracts "sensitivity + uncertainty" stress signals from a frozen prediction model and injects them into an ODE inspired by fold-bifurcation to evolve a risk state $z(t)$. An anomaly is detected when $z(t)$ crosses a threshold calibrated only on normal data. The entire process requires no anomaly labels or detector training. FOLD achieves the best average ranking under strict point-wise evaluation across 40 benchmarks compared to 34 SOTAs.

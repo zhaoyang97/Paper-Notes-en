@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: fa49a8d3d3c3b1a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Action Self-Improvement for Neural Combinatorial Optimization
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: fa49a8d3d3c3b1a3
 **Code**: [https://github.com/LTluttmann/macsim](https://github.com/LTluttmann/macsim)  
 **Area**: Combinatorial Optimization / Neural Combinatorial Optimization / Multi-Agent Self-Improvement  
 **Keywords**: Neural Combinatorial Optimization, Self-Improvement, Multi-Agent, Set Prediction Loss, Agent Permutation Symmetry, Scheduling, Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/](https://en.papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/)  
 
 ## TL;DR
 MACSIM extends the self-improvement paradigm of neural combinatorial optimization (NCO) from "single-step actions" to "multi-agent joint actions." By predicting all agent-task assignments in parallel and using a permutation-invariant set prediction loss, it explicitly leverages agent permutation symmetry to improve sample efficiency and coordination while significantly compressing solution generation latency in the self-improvement loop.

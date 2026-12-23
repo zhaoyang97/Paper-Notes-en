@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4808c804291e7f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Straight Flows: Variational Flow Matching for Efficient Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Learning_Straight_Flows_Variational_Flow_Matching_for_Efficient_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Diffusion and Flow Matching  
-**Keywords**: Flow Matching, Straight Trajectories, Variational Latent Code, Few-step Generation, ODE Sampling
+**Keywords**: Flow Matching, Straight Trajectories, Variational Latent Code, Few-step Generation, ODE Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/](https://en.papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/)  
 
 ## TL;DR
 To address the issue where Flow Matching (FM) suffers from intersections of interpolation trajectories due to independent coupling, leading to curved generation paths and requiring many ODE integration steps, this paper proposes **Straight Variational Flow Matching (S-VFM)**. By injecting a VAE-coded variational latent code $z$ ("global generation perspective") into the velocity field to resolve directional ambiguity at intersection points, and leveraging a "straightness objective" that penalizes the temporal derivative of the velocity field along the trajectory, S-VFM learns approximately straight paths in an end-to-end manner. This achieves competitive or even superior FID scores with significantly fewer NFEs on CIFAR-10 and ImageNet 256.

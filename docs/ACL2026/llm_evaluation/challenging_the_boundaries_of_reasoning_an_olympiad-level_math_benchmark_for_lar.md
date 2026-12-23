@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86ef2c6dbaea3d5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Challenging the Boundaries of Reasoning: An Olympiad-Level Math Benchmark for Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2503.21380](https://arxiv.org/abs/2503.21380)  
 **Code**: [GitHub](https://github.com/RUCAIBox/OlymMATH)  
 **Area**: LLM Mathematical Reasoning  
-**Keywords**: Mathematical reasoning benchmark, Olympiad math, Formal verification, Lean4, Bilingual evaluation
+**Keywords**: Mathematical reasoning benchmark, Olympiad math, Formal verification, Lean4, Bilingual evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/](https://en.papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/)  
 
 ## TL;DR
 

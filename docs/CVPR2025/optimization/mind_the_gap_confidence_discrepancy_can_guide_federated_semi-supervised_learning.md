@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0023d6ebc79344f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/mind_the_gap_confidence_discrepancy_can_guide_federated_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/mind_the_gap_confidence_discrepancy_can_guide_federated_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: Confidence Discrepancy Can Guide Federated Semi-Supervised Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13227](https://arxiv.org/abs/2503.13227)  
 **Code**: [https://github.com/Wakings/TABASCO](https://github.com/Wakings/TABASCO)  
 **Area**: Optimization / Federated Semi-Supervised Learning  
-**Keywords**: Federated Semi-Supervised Learning, Noisy Labels, Long-Tailed Distribution, WJSD, Adaptive Centroid
+**Keywords**: Federated Semi-Supervised Learning, Noisy Labels, Long-Tailed Distribution, WJSD, Adaptive Centroid  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/mind_the_gap_confidence_discrepancy_can_guide_federated_semi-supervised_learning/](https://en.papernotes.org/CVPR2025/optimization/mind_the_gap_confidence_discrepancy_can_guide_federated_semi-supervised_learning/)  
 
 ## TL;DR
 

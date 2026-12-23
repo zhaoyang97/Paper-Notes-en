@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 454b8daffe96ba5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Profile: From Surface-Level Facts to Deep Persona Simulation in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12988](https://arxiv.org/abs/2502.12988)  
 **Code**: [https://github.com/CharacterBot](https://github.com/CharacterBot)  
 **Area**: LLM / Role-Playing  
-**Keywords**: Deep Persona Simulation, CharLoRA, Lu Xun, Style Transfer, Multi-Task Fine-Tuning
+**Keywords**: Deep Persona Simulation, CharLoRA, Lu Xun, Style Transfer, Multi-Task Fine-Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/](https://en.papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/)  
 
 ## TL;DR
 This paper proposes CharacterBot, which learns the linguistic style and deep cognitive patterns of Lu Xun from his 17 essay collections through four training tasks (Author Perspective Reconstruction pre-training + multiple-choice/generative QA/style transfer fine-tuning) paired with the CharLoRA parameter update mechanism, significantly outperforming various baselines in linguistic accuracy and viewpoint understanding.

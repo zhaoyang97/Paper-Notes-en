@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51c6e50ca56df6ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reference-guided Policy Optimization for Molecular Optimization via LLM Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m4nvqQkm4X](https://openreview.net/forum?id=m4nvqQkm4X)  
 **Code**: https://github.com/tmlr-group/RePO  
 **Area**: LLM Reasoning / Reinforcement Learning / Molecular Optimization  
-**Keywords**: Molecular Optimization, RLVR, GRPO, Reference-guided, Verifiable Reward
+**Keywords**: Molecular Optimization, RLVR, GRPO, Reference-guided, Verifiable Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/](https://en.papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/)  
 
 ## TL;DR
 For instructional molecular optimization tasks where "each data point provides only one optimized reference molecule without intermediate reasoning trajectories," this paper proposes RePO. Based on GRPO-style reinforcement learning with verifiable rewards, it prepends a "reference-guided term" that acts only on answer tokens. This anchors the output to the reference molecule while allowing the model to freely explore the chemical editing space, thereby alleviating early reward sparsity and significantly improving the "Success Rate × Similarity" metric.

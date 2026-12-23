@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0c52a5c06ed6419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/bf-stvsr_b-splines_and_fourier---best_friends_for_high_fidelity_spatia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/bf-stvsr_b-splines_and_fourier---best_friends_for_high_fidelity_spatia/) for clean math rendering, diagrams, and cross-venue search.
+
 # BF-STVSR: B-Splines and Fourier—Best Friends for High Fidelity Spatial-Temporal Video Super-Resolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.11043](https://arxiv.org/abs/2501.11043)  
 **Code**: Yes (mentioned in paper)  
 **Area**: Video Generation  
-**Keywords**: Video Super-Resolution, B-spline, Fourier, Continuous Spatial-Temporal Super-Resolution, Motion Interpolation
+**Keywords**: Video Super-Resolution, B-spline, Fourier, Continuous Spatial-Temporal Super-Resolution, Motion Interpolation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/bf-stvsr_b-splines_and_fourier---best_friends_for_high_fidelity_spatia/](https://en.papernotes.org/CVPR2025/video_generation/bf-stvsr_b-splines_and_fourier---best_friends_for_high_fidelity_spatia/)  
 
 ## TL;DR
 

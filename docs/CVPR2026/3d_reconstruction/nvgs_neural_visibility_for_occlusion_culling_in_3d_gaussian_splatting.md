@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6af278f9dbf051b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # NVGS: Neural Visibility for Occlusion Culling in 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zoomers_NVGS_Neural_Visibility_for_Occlusion_Culling_in_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: https://brent-zoomers.github.io/nvgs/ (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Occlusion Culling, Neural Visibility, Instanced Rasterization, Large-scale Rendering
+**Keywords**: 3D Gaussian Splatting, Occlusion Culling, Neural Visibility, Instanced Rasterization, Large-scale Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/nvgs_neural_visibility_for_occlusion_culling_in_3d_gaussian_splatting/)  
 
 ## TL;DR
 NVGS distills the viewpoint-dependent visibility of all Gaussians within a 3DGS asset into a shared small MLP. This MLP is queried prior to rasterization to discard occluded Gaussians. Coupled with an instantiation-based rasterizer that only processes surviving Gaussians, the system enables real-time rendering of complex scenes composed of hundreds of millions of Gaussians while reducing VRAM usage to approximately one-fourth of V3DG with higher image quality.

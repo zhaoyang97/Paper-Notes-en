@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19286f9251d467ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detoxification for LLM from Dataset Itself
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19124](https://arxiv.org/abs/2604.19124)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: LLM/NLP  
-**Keywords**: Data-level Detoxification, Contrastive Decoding, Semantic Preservation, Pre-training Corpus Cleaning, Toxicity Mitigation
+**Keywords**: Data-level Detoxification, Contrastive Decoding, Semantic Preservation, Pre-training Corpus Cleaning, Toxicity Mitigation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/](https://en.papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/)  
 
 ## TL;DR
 

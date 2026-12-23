@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eedc0d4899616592
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steerable Cultural Preference Optimization of Reward Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.18606](https://arxiv.org/abs/2606.18606)  
 **Code**: https://github.com/minsik-ai/Steerable-Cultural-Preference  
 **Area**: Alignment RLHF / Reward Models  
-**Keywords**: Cultural alignment, Reward model, Diverse alignment, Preference filtering, Preference weighting
+**Keywords**: Cultural alignment, Reward model, Diverse alignment, Preference filtering, Preference weighting  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/](https://en.papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/)  
 
 ## TL;DR
 SCPO uses a "global reward model" as a reference frame. It first **filters** out general preferences in minority groups that align with global consensus, leaving only preferences with genuine cultural differences. It then applies **inverse divergence weighting** to reduce the influence of extreme outlier preferences. This approach trains steerable reward models that represent specific minority perspectives without being excessively biased—improving minority reward models by up to ~7 points across 7 countries in PRISM and GlobalOpinionQA datasets, while achieving 170%–280% higher data efficiency compared to full fine-tuning.

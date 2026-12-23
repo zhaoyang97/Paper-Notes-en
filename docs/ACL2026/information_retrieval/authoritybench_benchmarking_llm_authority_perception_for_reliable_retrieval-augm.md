@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb554b1ec83d3342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/) for clean math rendering, diagrams, and cross-venue search.
+
 # AuthorityBench: Benchmarking LLM Authority Perception for Reliable Retrieval-Augmented Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.25092](https://arxiv.org/abs/2603.25092)  
 **Code**: [Trustworthy-Information-Access/AuthorityBench](https://github.com/Trustworthy-Information-Access/AuthorityBench)  
 **Area**: Information Retrieval / RAG / Trustworthy AI  
-**Keywords**: Authority Perception, RAG Filtering, PageRank, Entity Popularity, LLM-as-a-Judge
+**Keywords**: Authority Perception, RAG Filtering, PageRank, Entity Popularity, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/](https://en.papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/)  
 
 ## TL;DR
 AuthorityBench constructs the first LLM "authority perception" benchmark using 10K web domains (PageRank ground truth) + 22K entities (Wikipedia cross-lingual sitelink ground truth) + 120 RAG questions. The study finds that ListJudge / PairJudge + PointScore yields the most accurate outputs, adding web text can degrade performance, and utilizing authority signals for RAG filtering improves answer accuracy by up to 14 percentage points.

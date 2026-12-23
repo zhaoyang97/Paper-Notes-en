@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 761a3419c530a510
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/) for clean math rendering, diagrams, and cross-venue search.
+
 # SyncDreamer: Controllable and Expressive Avatar Generation Beyond the Talking Head
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nazarieh_SyncDreamer_Controllable_and_Expressive_Avatar_Generation_Beyond_the_Talking_Head_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://fnazarieh.github.io/SyncDreamerWeb/)  
 **Area**: Digital Human Generation / Diffusion Models / Multi-modal  
-**Keywords**: Audio-driven talking head, Diffusion Transformer, Identity preservation, Text-controlled movement, GRPO
+**Keywords**: Audio-driven talking head, Diffusion Transformer, Identity preservation, Text-controlled movement, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/](https://en.papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/)  
 
 ## TL;DR
 SyncDreamer utilizes a Diffusion Transformer framework to generate identity-preserving, emotionally expressive avatar videos with fine-grained text control over gestures and gaze, using only a single reference image, audio, and text prompts. It locks identity through a visual adapter (with attention localization loss), converts speech rhythm/energy into expression drivers via an audio dynamics encoder, and transforms short text into actionable movement instructions through a GRPO-trained cross-modal prompt enhancer, achieving SOTA on both portrait and full-body benchmarks.

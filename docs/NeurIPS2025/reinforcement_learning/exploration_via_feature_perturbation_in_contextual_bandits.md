@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b313a3ddfbdaa914
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/exploration_via_feature_perturbation_in_contextual_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/exploration_via_feature_perturbation_in_contextual_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploration via Feature Perturbation in Contextual Bandits
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.17390](https://arxiv.org/abs/2510.17390)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: contextual bandits, feature perturbation, generalized linear bandits, regret bound, exploration
+**Keywords**: contextual bandits, feature perturbation, generalized linear bandits, regret bound, exploration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/exploration_via_feature_perturbation_in_contextual_bandits/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/exploration_via_feature_perturbation_in_contextual_bandits/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46a0c02cfeb7903b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # SERUM: Simple, Efficient, Robust, and Unifying Marking for Diffusion-based Image Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.13396](https://arxiv.org/abs/2603.13396)  
 **Code**: [GitHub](https://github.com/Hubizon/SERUM)  
 **Area**: Image Generation  
-**Keywords**: Diffusion model watermarking, lightweight detector, noise injection, robustness, multi-user
+**Keywords**: Diffusion model watermarking, lightweight detector, noise injection, robustness, multi-user  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/](https://en.papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/)  
 
 ## TL;DR
 The SERUM watermarking method is proposed, adding unique watermark noise to the initial noise of diffusion models and training a lightweight detector to identify watermarks directly from generated images (bypassing expensive DDIM inversion). It achieves the highest detection rates under various attacks with extremely fast injection and detection, supporting multi-user scenarios.

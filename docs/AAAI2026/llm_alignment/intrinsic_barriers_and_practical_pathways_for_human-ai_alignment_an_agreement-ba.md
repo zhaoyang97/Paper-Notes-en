@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c169bb4de1772f28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/intrinsic_barriers_and_practical_pathways_for_human-ai_alignment_an_agreement-ba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/intrinsic_barriers_and_practical_pathways_for_human-ai_alignment_an_agreement-ba/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Barriers and Practical Pathways for Human-AI Alignment: An Agreement-Based Complexity Analysis
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2502.05934](https://arxiv.org/abs/2502.05934)  
 **Code**: None  
 **Area**: Other
-**Keywords**: AI alignment, communication complexity, agreement framework, No-Free-Lunch, reward hacking
+**Keywords**: AI alignment, communication complexity, agreement framework, No-Free-Lunch, reward hacking  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/intrinsic_barriers_and_practical_pathways_for_human-ai_alignment_an_agreement-ba/](https://en.papernotes.org/AAAI2026/llm_alignment/intrinsic_barriers_and_practical_pathways_for_human-ai_alignment_an_agreement-ba/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260205548grae0001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Implicit Advantage Symmetry: Why GRPO Struggles with Exploration and Difficulty Adaptation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260205548grae0001
 **OpenReview**: [https://openreview.net/forum?id=L7H48b3yB6](https://openreview.net/forum?id=L7H48b3yB6)  
 **Code**: [https://github.com/HKU-HealthAI/A-GRAE](https://github.com/HKU-HealthAI/A-GRAE)  
 **Area**: Alignment & RLHF  
-**Keywords**: GRPO, implicit advantage symmetry, reinforcement learning, exploration bottleneck, difficulty adaptation
+**Keywords**: GRPO, implicit advantage symmetry, reinforcement learning, exploration bottleneck, difficulty adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/](https://en.papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/)  
 
 ## TL;DR
 This paper reveals an implicit advantage symmetry inherent in Group Relative Advantage Estimation (GRAE) in GRPO at both group and sample levels, explains why it hinders unseen solution exploration and freezes difficulty allocation, and proposes Asymmetric GRAE (A-GRAE) to dynamically break this symmetry, consistently improving accuracy and Pass@k across LLMs and VLMs.

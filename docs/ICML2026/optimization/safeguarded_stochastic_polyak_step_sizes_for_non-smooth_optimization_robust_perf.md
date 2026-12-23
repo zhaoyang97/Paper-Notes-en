@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98c8ca6df48670d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/safeguarded_stochastic_polyak_step_sizes_for_non-smooth_optimization_robust_perf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/safeguarded_stochastic_polyak_step_sizes_for_non-smooth_optimization_robust_perf/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPSsafe: Safeguarded Stochastic Polyak Step Sizes for Non-smooth Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.02342](https://arxiv.org/abs/2512.02342)  
 **Code**: TBD  
 **Area**: Optimization / Adaptive Step Sizes / Non-smooth Optimization  
-**Keywords**: Stochastic Polyak step size, Non-smooth optimization, Stochastic subgradient, Momentum, Robust training
+**Keywords**: Stochastic Polyak step size, Non-smooth optimization, Stochastic subgradient, Momentum, Robust training  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/safeguarded_stochastic_polyak_step_sizes_for_non-smooth_optimization_robust_perf/](https://en.papernotes.org/ICML2026/optimization/safeguarded_stochastic_polyak_step_sizes_for_non-smooth_optimization_robust_perf/)  
 
 ## TL;DR
 SPSsafe extends Stochastic Polyak Step Size (SPS) to non-smooth stochastic optimization without requiring interpolation assumptions or knowledge of optimal values. Combined with momentum (IMA = SHB equivalent form), it maintains rigorous convergence guarantees. It is more robust than existing adaptive methods (AdaGrad, Adam, DecSPS, etc.) for DNN training and avoids gradient norm collapse (anti-gradient vanishing).

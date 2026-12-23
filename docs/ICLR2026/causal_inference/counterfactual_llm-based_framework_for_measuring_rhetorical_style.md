@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ca003aa3834189b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_llm-based_framework_for_measuring_rhetorical_style/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_llm-based_framework_for_measuring_rhetorical_style/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual LLM-based Framework for Measuring Rhetorical Style
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ca003aa3834189b0
 **Code**: None  
 **Area**: Causal Inference / Scientometrics / LLM Evaluation  
 **Keywords**: Counterfactual measurement, rhetorical style, Bradley-Terry model, LLM Judge, scientific writing  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_llm-based_framework_for_measuring_rhetorical_style/](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_llm-based_framework_for_measuring_rhetorical_style/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ab96e9535a5f5e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/echomind_an_interrelated_multi-level_benchmark_for_evaluating_empathetic_speech_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/echomind_an_interrelated_multi-level_benchmark_for_evaluating_empathetic_speech_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoMind: An Interrelated Multi-level Benchmark for Evaluating Empathetic Speech Language Models
 
 **Conference**: ICLR2026  
 **arXiv**: [2510.22758](https://arxiv.org/abs/2510.22758)  
 **Code**: [Project Homepage](https://hlt-cuhksz.github.io/EchoMind/)  
 **Area**: Audio & Speech  
-**Keywords**: Speech Language Model, Empathetic Dialogue, benchmark, Vocal Cue, Evaluation
+**Keywords**: Speech Language Model, Empathetic Dialogue, benchmark, Vocal Cue, Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/echomind_an_interrelated_multi-level_benchmark_for_evaluating_empathetic_speech_/](https://en.papernotes.org/ICLR2026/audio_speech/echomind_an_interrelated_multi-level_benchmark_for_evaluating_empathetic_speech_/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cb7fefd7f40770f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL Tango: Reinforcing Generator and Verifier Together for Language Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15034](https://arxiv.org/abs/2505.15034)  
 **Code**: [github.com/kaiwenzha/rl-tango](https://github.com/kaiwenzha/rl-tango)  
 **Area**: Reinforcement Learning
-**Keywords**: generator-verifier co-training, process reward, reinforcement learning, co-evolution, generative verifier
+**Keywords**: generator-verifier co-training, process reward, reinforcement learning, co-evolution, generative verifier  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/)  
 
 ## TL;DR
 Tango proposes a framework that alternately trains a generator and a verifier via RL — the verifier is a generative process-level LLM that evaluates reasoning step by step in natural language, trained solely with outcome-level correctness rewards (no step-level annotations), and mutually reinforced through co-evolution with the generator. On 7B/8B-scale models, Tango achieves SOTA, with a 100% relative improvement over vanilla GRPO on AIME 2025.

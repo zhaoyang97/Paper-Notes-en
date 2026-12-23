@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ca6a558794a5adf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/stabilizing_self-consuming_diffusion_models_with_latent_space_filtering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/stabilizing_self-consuming_diffusion_models_with_latent_space_filtering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stabilizing Self-Consuming Diffusion Models with Latent Space Filtering
 
 **Conference**: AAAI2026  
@@ -23,6 +26,7 @@ content_hash: ca6a558794a5adf5
 **Code**: [GitHub](https://github.com/osu-srml/Latent-Space-Filtering)  
 **Area**: Image Generation  
 **Keywords**: self-consuming training, model collapse, diffusion models, latent space filtering, data quality  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/stabilizing_self-consuming_diffusion_models_with_latent_space_filtering/](https://en.papernotes.org/AAAI2026/image_generation/stabilizing_self-consuming_diffusion_models_with_latent_space_filtering/)  
 
 ## TL;DR
 

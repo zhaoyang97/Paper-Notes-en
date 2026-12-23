@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 769964795b388f9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/foveated_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/foveated_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foveated Instance Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21854](https://arxiv.org/abs/2503.21854)  
 **Code**: None  
 **Area**: Segmentation  
-**Keywords**: Foveated vision, Instance segmentation, Gaze guidance, Saliency sampling, Computational efficiency
+**Keywords**: Foveated vision, Instance segmentation, Gaze guidance, Saliency sampling, Computational efficiency  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/foveated_instance_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/foveated_instance_segmentation/)  
 
 ## TL;DR
 

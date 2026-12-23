@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 4ef206f25fd54c71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph/) for clean math rendering, diagrams, and cross-venue search.
+
 # HYPER: A Foundation Model for Inductive Link Prediction with Knowledge Hypergraphs
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/HxyScotthuang/HYPER](https://github.com/HxyScotthuang/HYPER)  
 **Area**: Graph Learning / Knowledge Hypergraphs / Foundation Models  
 **Keywords**: Knowledge Hypergraphs, Inductive Link Prediction, Foundation Models, Arbitrary-arity Relations, Positional Interaction Encoding, Conditional Message Passing  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph/](https://en.papernotes.org/ICLR2026/graph_learning/hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph/)  
 
 ## TL;DR
 HYPER is the first foundation model for link prediction on knowledge hypergraphs. By encoding "positional interactions between relations" into transferable base relations, the model achieves zero-shot generalization to hypergraphs containing entirely new entities, new relations, and arbitrary arities.

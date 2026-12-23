@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5fbc5356fb79172
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/krause_synchronization_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/krause_synchronization_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Krause Synchronization Transformers
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11534](https://arxiv.org/abs/2602.11534)  
 **Code**: https://jingkun-liu.github.io/krause-sync-transformers/  
 **Area**: Transformer Architecture / Attention Mechanisms / Vision & Generative Models  
-**Keywords**: Attention Mechanism, Bounded Confidence Dynamics, Local Sparse Attention, Attention Sink, Multi-cluster Synchronization
+**Keywords**: Attention Mechanism, Bounded Confidence Dynamics, Local Sparse Attention, Attention Sink, Multi-cluster Synchronization  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/krause_synchronization_transformers/](https://en.papernotes.org/ICML2026/image_generation/krause_synchronization_transformers/)  
 
 ## TL;DR
 The authors incorporate the Krause bounded confidence consensus model into Transformers, replacing global softmax similarity with "distance-RBF + local window + top-k sparsity." They theoretically prove that this encourages multi-cluster synchronization rather than global collapse, achieving superior performance and 30%+ computational savings across ViT, autoregressive image generation, and LLMs.

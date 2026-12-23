@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3af43ccb0868fe6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/contact_wasserstein_geodesics_for_non-conservative_schrödinger_bridges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/contact_wasserstein_geodesics_for_non-conservative_schrödinger_bridges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contact Wasserstein Geodesics for Non-Conservative Schrödinger Bridges
 
 **Conference**: ICLR2026  
 **arXiv**: [2511.06856](https://arxiv.org/abs/2511.06856)  
 **Code**: [Project Homepage](https://sites.google.com/view/c-w-g)  
 **Area**: Image Generation  
-**Keywords**: Schrödinger bridge, contact Hamiltonian, Wasserstein geodesic, non-conservative dynamics, guided generation
+**Keywords**: Schrödinger bridge, contact Hamiltonian, Wasserstein geodesic, non-conservative dynamics, guided generation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/contact_wasserstein_geodesics_for_non-conservative_schrödinger_bridges/](https://en.papernotes.org/ICLR2026/physics/contact_wasserstein_geodesics_for_non-conservative_schrödinger_bridges/)  
 
 ## TL;DR
 Proposes Non-Conservative Generalized Schrödinger Bridges (NCGSB)—based on contact Hamiltonian mechanics, which allows energy to change over time. It transforms the bridge problem into geodesic computation on a finite-dimensional Jacobi metric via Contact Wasserstein Geodesic (CWG). Parametrized with ResNet, it achieves near-linear complexity and supports guided generation, significantly outperforming iterative SB solvers on tasks such as manifold navigation, molecular dynamics, and image generation.

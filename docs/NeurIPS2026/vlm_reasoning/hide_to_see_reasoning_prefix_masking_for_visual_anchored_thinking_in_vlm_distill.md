@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 1c98363b849cfcd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/hide_to_see_reasoning_prefix_masking_for_visual_anchored_thinking_in_vlm_distill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/hide_to_see_reasoning_prefix_masking_for_visual_anchored_thinking_in_vlm_distill/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hide to See: Reasoning-Prefix Masking for Visual-Anchored Thinking in VLM Distillation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11651](https://arxiv.org/abs/2605.11651)  
 **Code**: [https://seonghoon-yu.github.io/Masking-KD-Page](https://seonghoon-yu.github.io/Masking-KD-Page)  
 **Area**: VLM Reasoning  
-**Keywords**: VLM Knowledge Distillation, Visual-Anchored Thinking, Reasoning-Prefix Masking, Visual Forgetting, Self-Paced Distillation Scheduling
+**Keywords**: VLM Knowledge Distillation, Visual-Anchored Thinking, Reasoning-Prefix Masking, Visual Forgetting, Self-Paced Distillation Scheduling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/hide_to_see_reasoning_prefix_masking_for_visual_anchored_thinking_in_vlm_distill/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/hide_to_see_reasoning_prefix_masking_for_visual_anchored_thinking_in_vlm_distill/)  
 
 ## TL;DR
 Addressing the visual forgetting issue where compact VLMs over-rely on accumulated textual prefixes during long think-answer distillation, Masking-KD selectively masks salient reasoning prefixes and adaptively schedules the masking budget, forcing the student to exploit visual evidence and establishing new state-of-the-art multimodal reasoning across 2B, 4B, and 8B scales.

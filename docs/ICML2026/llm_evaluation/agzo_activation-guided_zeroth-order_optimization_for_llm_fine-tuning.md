@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: beb25997e11f24db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/agzo_activation-guided_zeroth-order_optimization_for_llm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/agzo_activation-guided_zeroth-order_optimization_for_llm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGZO: Activation-Guided Zeroth-Order Optimization for LLM Fine-Tuning
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: beb25997e11f24db
 **Code**: None  
 **Area**: LLM Efficiency / Zeroth-Order Optimization  
 **Keywords**: Zeroth-Order Fine-tuning, Activation Subspace, Low-Rank Perturbation, Memory-Efficient Training, LLM Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/agzo_activation-guided_zeroth-order_optimization_for_llm_fine-tuning/](https://en.papernotes.org/ICML2026/llm_evaluation/agzo_activation-guided_zeroth-order_optimization_for_llm_fine-tuning/)  
 
 ## TL;DR
 AGZO discovers that the row space of linear layer gradients is constrained by the forward activation subspace. Based on this, it perturbs parameters only along activation-guided low-rank directions during zeroth-order fine-tuning, thereby improving gradient alignment and downstream task performance while maintaining memory usage levels nearly identical to MeZO.

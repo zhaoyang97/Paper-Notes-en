@@ -15,13 +15,17 @@ tags:
 content_hash: 498d0d6ffc01b4ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Interventions on Continuous Variables: A Case Study on Verb Bias in Steering LLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.989/)  
 **Code**: [https://github.com/herbert-zhou/contVar_intervention_ICL.git](https://github.com/herbert-zhou/contVar_intervention_ICL.git)  
 **Area**: Interpretability  
-**Keywords**: Causal Interventions, Continuous Variables, Steering Vectors, Verb Bias, In-Context Learning
+**Keywords**: Causal Interventions, Continuous Variables, Steering Vectors, Verb Bias, In-Context Learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/](https://en.papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/)  
 
 ## TL;DR
 This paper introduces a general framework for performing causal interventions on continuous variables in language model representations, showing that steering vectors causally encode continuous verb bias to modulate downstream syntactic preferences while highlighting the limitations of additive steering vectors in capturing the dynamic error-driven updates of in-context learning.

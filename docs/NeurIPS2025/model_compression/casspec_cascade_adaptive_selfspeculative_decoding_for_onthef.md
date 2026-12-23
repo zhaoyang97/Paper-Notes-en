@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 52e177f3fc0014b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAS-Spec: Cascade Adaptive Self-Speculative Decoding for On-the-Fly Lossless Inference Acceleration of LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26843](https://arxiv.org/abs/2510.26843)  
 **Code**: Submitted (open-source)  
 **Area**: Model Compression
-**Keywords**: speculative decoding, self-speculative, cascade, layer sparsity, training-free, DyTC
+**Keywords**: speculative decoding, self-speculative, cascade, layer sparsity, training-free, DyTC  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/](https://en.papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/)  
 
 ## TL;DR
 CAS-Spec constructs a multi-level draft model hierarchy from the target model itself via Dynamically Switchable Inference Acceleration (DSIA) strategies (e.g., layer sparsity at varying degrees), and employs the Dynamic Tree Cascade (DyTC) algorithm to adaptively route among draft models and allocate draft lengths based on online acceptance rates and latency predictions. The approach achieves lossless inference acceleration of 1.1×–2.3× in a fully training-free manner, with DyTC yielding gains of 47% and 48% over cascade and tree baselines, respectively.

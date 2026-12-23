@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce636c6b9bd918bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # FunREC: Reconstructing Functional 3D Scenes from Egocentric Interaction Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.05621](https://arxiv.org/abs/2604.05621)  
 **Code**: [https://functionalscenes.github.io/](https://functionalscenes.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Functional 3D Reconstruction, Egocentric Video, Articulated Object Reconstruction, Digital Twin, Motion Estimation
+**Keywords**: Functional 3D Reconstruction, Egocentric Video, Articulated Object Reconstruction, Digital Twin, Motion Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/](https://en.papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/)  
 
 ## TL;DR
 This paper proposes FunREC, a training-free optimization-based method that reconstructs functional articulated 3D digital twins directly from egocentric RGB-D interaction videos. It automatically discovers articulated parts, estimates kinematic parameters, tracks 3D motion, and reconstructs both static and moving geometries. It significantly outperforms prior methods across all benchmarks (part segmentation mIoU increased by over 50, joint angle error reduced by 5-10 times) and supports simulation export and robotic interaction.

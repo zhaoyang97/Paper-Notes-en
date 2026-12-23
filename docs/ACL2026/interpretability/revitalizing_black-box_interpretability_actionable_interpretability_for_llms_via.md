@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39d093237036fa14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/revitalizing_black-box_interpretability_actionable_interpretability_for_llms_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/revitalizing_black-box_interpretability_actionable_interpretability_for_llms_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revitalizing Black-Box Interpretability: Actionable Interpretability for LLMs via Proxy Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.12509](https://arxiv.org/abs/2505.12509)  
 **Code**: [https://github.com/outerform/Large-Model-Explanation-Benchmark](https://github.com/outerform/Large-Model-Explanation-Benchmark)  
 **Area**: Interpretability / LLM Optimization  
-**Keywords**: Model-agnostic explanation, Proxy models, Black-box interpretability, Prompt compression, Feature attribution
+**Keywords**: Model-agnostic explanation, Proxy models, Black-box interpretability, Prompt compression, Feature attribution  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/revitalizing_black-box_interpretability_actionable_interpretability_for_llms_via/](https://en.papernotes.org/ACL2026/interpretability/revitalizing_black-box_interpretability_actionable_interpretability_for_llms_via/)  
 
 ## TL;DR
 

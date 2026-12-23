@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1a83f54637ae93ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Forcing: Implicit Spatial Representation Alignment for Vision-language-action Model
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 1a83f54637ae93ee
 **Code**: No public repository  
 **Area**: Robotics / VLA / Spatial Representation Alignment  
 **Keywords**: VLA, Spatial Awareness, Robotic Manipulation, Representation Alignment, 3D Foundation Models  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/](https://en.papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/)  
 
 ## TL;DR
 Spatial Forcing utilizes geometric latents from a pre-trained 3D foundation model (VGGT) to supervise the intermediate visual tokens of a VLA. This enables robotic policies to acquire stronger spatial understanding without requiring additional depth maps or point clouds during inference, leading to improved success rates, convergence speed, and data efficiency on LIBERO, RoboTwin, and real-robot tasks.

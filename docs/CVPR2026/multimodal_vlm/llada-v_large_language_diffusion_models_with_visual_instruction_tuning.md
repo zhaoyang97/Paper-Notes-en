@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6ece775a059bbdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaDA-V: Large Language Diffusion Models with Visual Instruction Tuning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_LLaDA-V_Large_Language_Diffusion_Models_with_Visual_Instruction_Tuning_CVPR_2026_paper.html)  
 **Code**: https://github.com/ML-GSAI/LLaDA-V  
 **Area**: Multimodal VLM / Diffusion Models  
-**Keywords**: Diffusion Language Models, Multimodal Large Language Models, Visual Instruction Tuning, Masked Diffusion, Bidirectional Attention
+**Keywords**: Diffusion Language Models, Multimodal Large Language Models, Visual Instruction Tuning, Masked Diffusion, Bidirectional Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/)  
 
 ## TL;DR
 Addressing the gap where "current Multimodal Large Language Models (MLLMs) almost exclusively follow the autoregressive paradigm and the diffusion path remains unverified," this paper grafts visual instruction tuning onto the masked diffusion language model LLaDA to create a pure diffusion MLLM—LLaDA-V. By leveraging bidirectional attention to better capture visual-spatial relationships, it refreshes the SOTA for pure diffusion MLLMs across 18 benchmarks and outperforms the autoregressive baseline LLaMA3-V on 11 tasks using the same training data.

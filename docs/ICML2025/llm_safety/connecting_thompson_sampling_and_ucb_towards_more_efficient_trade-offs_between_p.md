@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c6f4ab4004f070f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/connecting_thompson_sampling_and_ucb_towards_more_efficient_trade-offs_between_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/connecting_thompson_sampling_and_ucb_towards_more_efficient_trade-offs_between_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Connecting Thompson Sampling and UCB: Towards More Efficient Trade-offs Between Privacy and Regret
 
 **Conference**: ICML2025  
 **arXiv**: [2505.02383](https://arxiv.org/abs/2505.02383)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Thompson Sampling, UCB, Differential Privacy, Gaussian Differential Privacy (GDP), Stochastic Multi-Armed Bandits, Privacy-Regret Tradeoff, anti-concentration bounds
+**Keywords**: Thompson Sampling, UCB, Differential Privacy, Gaussian Differential Privacy (GDP), Stochastic Multi-Armed Bandits, Privacy-Regret Tradeoff, anti-concentration bounds  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/connecting_thompson_sampling_and_ucb_towards_more_efficient_trade-offs_between_p/](https://en.papernotes.org/ICML2025/llm_safety/connecting_thompson_sampling_and_ucb_towards_more_efficient_trade-offs_between_p/)  
 
 ## TL;DR
 

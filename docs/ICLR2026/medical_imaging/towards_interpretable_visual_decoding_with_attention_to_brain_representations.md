@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0f1751398122fea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Interpretable Visual Decoding with Attention to Brain Representations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23566](https://arxiv.org/abs/2509.23566)  
 **Code**: [GitHub](https://github.com/kriegeskorte-lab/NeuroAdapter)  
 **Area**: Brain-Computer Interface / Visual Decoding / Medical Imaging  
-**Keywords**: fMRI visual decoding, end-to-end brain-to-image reconstruction, cross-attention conditioning, bi-directional interpretability, brain region tokens
+**Keywords**: fMRI visual decoding, end-to-end brain-to-image reconstruction, cross-attention conditioning, bi-directional interpretability, brain region tokens  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/](https://en.papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/)  
 
 ## TL;DR
 

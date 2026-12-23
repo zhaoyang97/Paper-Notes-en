@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c4e12f41aa9aff1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/clearair_a_human-visual-perception-inspired_all-in-one_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/clearair_a_human-visual-perception-inspired_all-in-one_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClearAIR: A Human-Visual-Perception-Inspired All-in-One Image Restoration
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.02763](https://arxiv.org/abs/2601.02763)  
 **Code**: Not released  
 **Area**: Image Restoration
-**Keywords**: All-in-One Image Restoration, Human Visual Perception, MLLM-based IQA, Semantic Guidance, Self-supervised Learning
+**Keywords**: All-in-One Image Restoration, Human Visual Perception, MLLM-based IQA, Semantic Guidance, Self-supervised Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/clearair_a_human-visual-perception-inspired_all-in-one_image_restoration/](https://en.papernotes.org/AAAI2026/multimodal_vlm/clearair_a_human-visual-perception-inspired_all-in-one_image_restoration/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6f0edae19b9662c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Scene Language: Representing Scenes with Programs, Words, and Embeddings
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.16770](https://arxiv.org/abs/2410.16770)  
 **Code**: TBD  
 **Area**: 3D Scene Generation / Scene Representation  
-**Keywords**: Scene Representation, Program Synthesis, 3D Scene Generation, CLIP Embeddings, training-free
+**Keywords**: Scene Representation, Program Synthesis, 3D Scene Generation, CLIP Embeddings, training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/](https://en.papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/)  
 
 ## TL;DR
 Introduces Scene Language—a new paradigm representing visual scenes using a triplet $\Phi(s)=(W,P,Z)$ of programs ($P$, encoding hierarchical structure), words ($W$, semantic categories), and embeddings ($Z$, visual identity). It generates scene representations from text/image inputs via training-free inference using Claude 3.5 Sonnet, supports traditional/neural/hybrid rendering, and outperforms existing representations such as scene graphs in 3D/4D scene generation quality and controllable editing.

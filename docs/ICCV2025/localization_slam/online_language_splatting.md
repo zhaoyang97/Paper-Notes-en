@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3a0f8fee46acfb81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/online_language_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/online_language_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Language Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.09447](https://arxiv.org/abs/2503.09447)  
 **Code**: [https://saimouli.github.io/onlineLang](https://saimouli.github.io/onlineLang)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, SLAM, Open-Vocabulary, Language Feature Embedding, CLIP, Real-Time Semantic Mapping
+**Keywords**: 3D Gaussian Splatting, SLAM, Open-Vocabulary, Language Feature Embedding, CLIP, Real-Time Semantic Mapping  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/online_language_splatting/](https://en.papernotes.org/ICCV2025/localization_slam/online_language_splatting/)  
 
 ## TL;DR
 

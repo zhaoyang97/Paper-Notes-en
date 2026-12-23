@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8bf19c39ab18a13b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Diffusion Model for Regular Time Series Generation from Irregular Data with Completion and Masking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.06699](https://arxiv.org/abs/2510.06699)  
 **Code**: [GitHub](https://github.com/azencot-group/ImagenI2R)  
 **Area**: Diffusion Models / Time Series Generation
-**Keywords**: irregular time series, diffusion model, image representation, completion, masking, ImagenTime
+**Keywords**: irregular time series, diffusion model, image representation, completion, masking, ImagenTime  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/](https://en.papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/)  
 
 ## TL;DR
 This paper proposes a two-stage framework for generating regular time series from irregularly sampled data: (1) a TST autoencoder completes missing values to construct a "natural neighborhood," and (2) a masking strategy applied during visual diffusion model training computes loss only on observed pixels, avoiding over-reliance on completed values. The approach achieves an average 70% improvement in discriminative score and a 6.5× training speedup.

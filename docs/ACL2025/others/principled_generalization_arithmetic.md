@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0ef4e7e4826b23a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/principled_generalization_arithmetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/principled_generalization_arithmetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled Understanding of Generalization for Generative Transformer Models in Arithmetic Reasoning Tasks
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 0ef4e7e4826b23a1
 **Code**: [https://github.com/xingchengxu/ArithmeticLLM](https://github.com/xingchengxu/ArithmeticLLM)  
 **Area**: Other  
 **Keywords**: Transformer generalization, Arithmetic reasoning, Length generalization, Position encoding, Theoretical analysis  
+**Web**: [https://en.papernotes.org/ACL2025/others/principled_generalization_arithmetic/](https://en.papernotes.org/ACL2025/others/principled_generalization_arithmetic/)  
 
 ## TL;DR
 Establishes the first unified theoretical framework to understand the generalization behavior of Transformers on arithmetic tasks (addition/multiplication/modular arithmetic). Starting from the interaction between task properties (translation invariance) and position encoding types (APE/RPE), it explains several previous generalization puzzles that perplexed the field (e.g., addition generalizes but multiplication does not, mod 100 generalizes but mod 101 does not). These theoretical predictions are validated by experiments.

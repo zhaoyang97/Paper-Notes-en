@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba3810d4f387de82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # P-DRUM: Post-hoc Descriptor-based Residual Uncertainty Modeling for Machine Learning Potentials
 
 **Conference**: NeurIPS 2025 (Workshop: ML4PS)  
 **arXiv**: [2509.02927](https://arxiv.org/abs/2509.02927)  
 **Code**: None  
 **Area**: Graph Neural Networks / Computational Chemistry  
-**Keywords**: Uncertainty Quantification, Machine Learning Interatomic Potentials, Residual Modeling, MACE, Out-of-Distribution Detection
+**Keywords**: Uncertainty Quantification, Machine Learning Interatomic Potentials, Residual Modeling, MACE, Out-of-Distribution Detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/](https://en.papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e5238fe219341c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # MFogHub: Bridging Multi-Regional and Multi-Satellite Data for Global Marine Fog Detection and Forecasting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.10281](https://arxiv.org/abs/2505.10281)  
 **Code**: [https://github.com/kaka0910/MFogHub](https://github.com/kaka0910/MFogHub)  
 **Area**: Remote Sensing  
-**Keywords**: Marine Fog Detection, Marine Fog Forecasting, Multi-Regional and Multi-Satellite, Remote Sensing Dataset, Generalization Evaluation
+**Keywords**: Marine Fog Detection, Marine Fog Forecasting, Multi-Regional and Multi-Satellite, Remote Sensing Dataset, Generalization Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/](https://en.papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/)  
 
 ## TL;DR
 MFogHub constructs the first multi-regional (15 coastal regions) and multi-satellite (6 geostationary satellites) global marine fog detection and forecasting dataset, containing over 68,000 high-resolution samples and 11,600+ pixel-level annotations. Extensive experiments on 16 baseline models reveal the influence of regional differences and satellite variations on model generalization.

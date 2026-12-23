@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a4a33bc0c36dee5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/chronosense_exploring_temporal_understanding_in_large_language_models_with_time_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/chronosense_exploring_temporal_understanding_in_large_language_models_with_time_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChronoSense: Exploring Temporal Understanding in Large Language Models with Time Intervals of Events
 
 **Conference**: ACL2025  
 **arXiv**: [2501.03040](https://arxiv.org/abs/2501.03040)  
 **Code**: [duyguislakoglu/chronosense](https://github.com/duyguislakoglu/chronosense)  
 **Area**: LLM/NLP  
-**Keywords**: Temporal Reasoning, Allen's Interval Relations, Benchmark, Temporal Arithmetic, LLM Evaluation
+**Keywords**: Temporal Reasoning, Allen's Interval Relations, Benchmark, Temporal Arithmetic, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/chronosense_exploring_temporal_understanding_in_large_language_models_with_time_/](https://en.papernotes.org/ACL2025/llm_nlp/chronosense_exploring_temporal_understanding_in_large_language_models_with_time_/)  
 
 ## TL;DR
 

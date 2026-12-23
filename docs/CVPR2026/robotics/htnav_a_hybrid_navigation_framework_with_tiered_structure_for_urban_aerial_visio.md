@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 76c1bc2871cfd4bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/htnav_a_hybrid_navigation_framework_with_tiered_structure_for_urban_aerial_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/htnav_a_hybrid_navigation_framework_with_tiered_structure_for_urban_aerial_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # HTNav: A Hybrid Navigation Framework with Tiered Structure for Urban Aerial Vision-and-Language Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_HTNav_A_Hybrid_Navigation_Framework_with_Tiered_Structure_for_Urban_CVPR_2026_paper.html)  
 **Area**: Robotics / Embodied Navigation (Aerial Vision-and-Language Navigation)  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/htnav_a_hybrid_navigation_framework_with_tiered_structure_for_urban_aerial_visio/](https://en.papernotes.org/CVPR2026/robotics/htnav_a_hybrid_navigation_framework_with_tiered_structure_for_urban_aerial_visio/)  
 
 **Keywords**: Aerial VLN, UAV Navigation, Imitation Learning + Reinforcement Learning, Tiered Decision-making, Map Representation Learning
 

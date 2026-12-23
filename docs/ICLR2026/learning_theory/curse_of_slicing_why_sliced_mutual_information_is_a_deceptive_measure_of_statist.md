@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d66209f9e4b128a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curse of Slicing: Why Sliced Mutual Information is a Deceptive Measure of Statistical Dependence
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KxeBgh1zWr](https://openreview.net/forum?id=KxeBgh1zWr)  
 **Code**: TBD  
 **Area**: Learning Theory / Information Theory / Representation Learning  
-**Keywords**: Sliced Mutual Information, Mutual Information Estimation, Statistical Dependence Measures, Redundancy Bias, Curse of Dimensionality
+**Keywords**: Sliced Mutual Information, Mutual Information Estimation, Statistical Dependence Measures, Redundancy Bias, Curse of Dimensionality  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/](https://en.papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/)  
 
 ## TL;DR
 This paper systematically deconstructs the reliability of Sliced Mutual Information (SMI) as a scalable alternative to Mutual Information (MI). Through closed-form solutions, counter-examples, and extensive synthetic experiments, it demonstrates that SMI saturates prematurely, favors information redundancy over information content, and decays to zero in high dimensions. In some cases, it performs worse than simple correlation coefficients, leading to systematically misleading conclusions when used to measure statistical dependence.

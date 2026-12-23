@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a61ae54dd0ed5589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # RESTORE: Improving Visual Token Reduction via Distortion Correction for Enhanced MLLM Inference Efficiency
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a61ae54dd0ed5589
 **Code**: https://cvlab.yonsei.ac.kr/projects/RESTORE (Project Page)  
 **Area**: Multimodal VLM / LLM Efficiency  
 **Keywords**: Visual Token Reduction, MLLM Acceleration, RoPE Attention Calibration, Anchor Token Selection, LLaVA  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/](https://en.papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/)  
 
 ## TL;DR
 RESTORE highlights two overlooked issues in existing Visual Token Reduction (VTR): "position distortion" and "attention decay." By introducing a distance-aware reverse compensation term for RoPE decay and improving token merging with an anchor selection strategy balancing representativeness and discriminativeness, it enables LLaVA-1.5-7B to approach full-token performance even at 64 tokens (~11% retention).

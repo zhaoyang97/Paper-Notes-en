@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b096348aa1436961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Can RL Bring to VLA Generalization? An Empirical Study
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19789](https://arxiv.org/abs/2505.19789)  
 **Code**: [Project Page](https://rlvla.github.io)  
 **Area**: Multimodal VLM
-**Keywords**: VLA models, reinforcement learning, PPO, generalization, robot manipulation
+**Keywords**: VLA models, reinforcement learning, PPO, generalization, robot manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/)  
 
 ## TL;DR
 This paper systematically investigates the effect of RL fine-tuning on the generalization capabilities of Vision-Language-Action (VLA) models. The study finds that PPO is the most effective RL algorithm, significantly outperforming DPO and GRPO; RL yields substantially greater OOD generalization than SFT in semantic understanding and execution robustness, while achieving comparable visual robustness.

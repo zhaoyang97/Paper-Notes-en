@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6cd42eeddae973f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/) for clean math rendering, diagrams, and cross-venue search.
+
 # BecomingLit: Relightable Gaussian Avatars with Hybrid Neural Shading
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06271](https://arxiv.org/abs/2506.06271)  
 **Code**: [jonathsch.github.io/becominglit](https://jonathsch.github.io/becominglit)  
 **Area**: Human Understanding  
-**Keywords**: relightable avatar, 3D Gaussian Splatting, hybrid neural shading, light stage, BRDF, face reconstruction
+**Keywords**: relightable avatar, 3D Gaussian Splatting, hybrid neural shading, light stage, BRDF, face reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/](https://en.papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/)  
 
 ## TL;DR
 

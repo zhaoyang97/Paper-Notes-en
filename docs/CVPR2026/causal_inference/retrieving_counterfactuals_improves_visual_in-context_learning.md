@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47c79145fd0b3394
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/causal_inference/retrieving_counterfactuals_improves_visual_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/causal_inference/retrieving_counterfactuals_improves_visual_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieving Counterfactuals Improves Visual In-Context Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16737](https://arxiv.org/abs/2603.16737)  
 **Code**: [github.com/gzxiong/CIRCLES](https://github.com/gzxiong/CIRCLES)  
 **Area**: Causal Inference  
-**Keywords**: visual in-context learning, counterfactual reasoning, composed image retrieval, vision-language models, demonstration selection
+**Keywords**: visual in-context learning, counterfactual reasoning, composed image retrieval, vision-language models, demonstration selection  
+**Web**: [https://en.papernotes.org/CVPR2026/causal_inference/retrieving_counterfactuals_improves_visual_in-context_learning/](https://en.papernotes.org/CVPR2026/causal_inference/retrieving_counterfactuals_improves_visual_in-context_learning/)  
 
 ## TL;DR
 

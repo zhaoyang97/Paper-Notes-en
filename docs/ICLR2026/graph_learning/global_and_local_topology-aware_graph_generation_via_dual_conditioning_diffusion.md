@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21dfa8335a5573b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global and Local Topology-Aware Graph Generation via Dual Conditioning Diffusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 21dfa8335a5573b8
 **Code**: To be confirmed  
 **Area**: Graph Generation / Latent Diffusion Models  
 **Keywords**: Graph Generation, Latent Diffusion, Global-Local Dependencies, Bidirectional Conditioning, Molecule Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/](https://en.papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/)  
 
 ## TL;DR
 DualDiff decomposes graphs into node-level (local) and cluster-level (global) diffusion branches. By employing a "bidirectional conditioning" mechanism, global and local information alternately serve as conditions during the denoising process. This joint modeling of $p(Z_l, Z_g)$ in a unified latent space significantly improves the generation quality of both general and molecular graphs.

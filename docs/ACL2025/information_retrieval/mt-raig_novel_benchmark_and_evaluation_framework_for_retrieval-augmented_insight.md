@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 527e47dd8514f1fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/mt-raig_novel_benchmark_and_evaluation_framework_for_retrieval-augmented_insight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/mt-raig_novel_benchmark_and_evaluation_framework_for_retrieval-augmented_insight/) for clean math rendering, diagrams, and cross-venue search.
+
 # MT-RAIG: Novel Benchmark and Evaluation Framework for Retrieval-Augmented Insight Generation over Multiple Tables
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 527e47dd8514f1fa
 **Code**: [https://kwondu.github.io/mt-raig](https://kwondu.github.io/mt-raig)  
 **Area**: Information Retrieval  
 **Keywords**: Multi-Table Reasoning, Retrieval-Augmented Generation, Table Question Answering, Insight Generation, Automated Evaluation Framework  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/mt-raig_novel_benchmark_and_evaluation_framework_for_retrieval-augmented_insight/](https://en.papernotes.org/ACL2025/information_retrieval/mt-raig_novel_benchmark_and_evaluation_framework_for_retrieval-augmented_insight/)  
 
 ## TL;DR
 

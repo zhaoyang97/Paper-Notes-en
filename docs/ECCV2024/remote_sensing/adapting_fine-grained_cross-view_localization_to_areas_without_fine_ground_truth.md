@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be4dc22e0a2094cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting Fine-Grained Cross-View Localization to Areas without Fine Ground Truth
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.00474](https://arxiv.org/abs/2406.00474)  
 **Code**: No public code  
 **Area**: Visual Localization / Cross-View Geo-localization / Unsupervised Domain Adaptation  
-**Keywords**: cross-view localization, knowledge self-distillation, pseudo ground truth, domain adaptation, weakly-supervised learning
+**Keywords**: cross-view localization, knowledge self-distillation, pseudo ground truth, domain adaptation, weakly-supervised learning  
+**Web**: [https://en.papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/](https://en.papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/)  
 
 ## TL;DR
 To address the performance degradation of fine-grained cross-view localization models when deployed in new areas, a weakly-supervised learning method based on knowledge self-distillation is proposed. Employing three strategies—mode-based pseudo GT generation, coarse-level supervision, and outlier filtering—it reduces localization errors by 12% to 20% on VIGOR and KITTI using only ground-to-aerial image pairs from the target area (without requiring precise GT).

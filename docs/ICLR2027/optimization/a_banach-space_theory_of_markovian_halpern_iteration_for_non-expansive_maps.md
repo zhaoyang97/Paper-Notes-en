@@ -15,13 +15,17 @@ content_hash: 7611a9027d78512c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Banach-Space Theory of Markovian Halpern Iteration for Non-Expansive Maps
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.15966](https://arxiv.org/abs/2608.15966)  
 **OpenReview**: [https://openreview.net/forum?id=yDXgQtI0tf](https://openreview.net/forum?id=yDXgQtI0tf)  
 **Area**: Optimization  
-**Keywords**: Halpern iteration, non-expansive maps, Markovian stochastic approximation, Banach spaces, variance reduction
+**Keywords**: Halpern iteration, non-expansive maps, Markovian stochastic approximation, Banach spaces, variance reduction  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/](https://en.papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/)  
 
 ## TL;DR
 This paper develops Markovian PAGE-Halpern for approximating fixed points of non-expansive operators along a single continuing Markov trajectory, reducing sample complexity from $\tilde{O}(\epsilon^{-5})$ for a direct block baseline to $O(\epsilon^{-3})$ in Hilbert spaces and $\tilde{O}(\epsilon^{-3})$ in general finite-dimensional Banach spaces, alongside matching high-probability guarantees via an auxiliary smooth norm.

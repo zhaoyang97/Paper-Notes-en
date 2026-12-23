@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 926fb65a3a1f9254
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/filmcomposer_llm_music_production/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/filmcomposer_llm_music_production/) for clean math rendering, diagrams, and cross-venue search.
+
 # FilmComposer: LLM-Driven Music Production for Silent Film Clips
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08147](https://arxiv.org/abs/2503.08147)  
 **Code**: [https://apple-jun.github.io/FilmComposer.github.io/](https://apple-jun.github.io/FilmComposer.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Film Scoring, LLM Multi-Agent, Rhythm Control, MusicGen, Digital Audio Workstation
+**Keywords**: Film Scoring, LLM Multi-Agent, Rhythm Control, MusicGen, Digital Audio Workstation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/filmcomposer_llm_music_production/](https://en.papernotes.org/CVPR2025/image_generation/filmcomposer_llm_music_production/)  
 
 ## TL;DR
 

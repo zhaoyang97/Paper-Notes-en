@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a153ce69e2f3b19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.02813](https://arxiv.org/abs/2409.02813)  
 **Code**: [https://mmmu-benchmark.github.io/#leaderboard](https://mmmu-benchmark.github.io/#leaderboard)  
 **Area**: Multimodal VLM / Benchmark  
-**Keywords**: multimodal benchmark, MMMU, vision-only evaluation, shortcut exploitation, robust evaluation
+**Keywords**: multimodal benchmark, MMMU, vision-only evaluation, shortcut exploitation, robust evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/](https://en.papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/)  
 
 ## TL;DR
 A more robust MMMU-Pro benchmark is constructed based on MMMU through a three-step hardening process (filtering text-only solvable questions, expanding options to 10, and introducing vision-only input). Performance across all models drops by $16.8\%$ to $26.9\%$, revealing that current multimodal models are far from achieving true cross-modal understanding.

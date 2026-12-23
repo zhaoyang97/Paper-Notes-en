@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bec2a0de60ef749
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/) for clean math rendering, diagrams, and cross-venue search.
+
 # RTCFake: Speech Deepfake Detection in Real-Time Communication
 
 **Conference**: ACL2026  
 **arXiv**: [2604.23742](https://arxiv.org/abs/2604.23742)  
 **Code**: https://huggingface.co/datasets/JunXueTech/RTCFake  
 **Area**: AI Security / Speech Deepfake Detection / Real-Time Communication Security  
-**Keywords**: Audio Deepfake Detection, Real-Time Communication, Cross-platform Generalization, Phoneme Consistency, EER
+**Keywords**: Audio Deepfake Detection, Real-Time Communication, Cross-platform Generalization, Phoneme Consistency, EER  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/](https://en.papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/)  
 
 ## TL;DR
 RTCFake constructs a ~600-hour speech deepfake detection dataset targeting real-world Real-Time Communication (RTC) platforms and proposes Phoneme-guided Consistency Learning (PCL). This method reduces the average EER of XLSR+AASIST from 7.33% (mixed training) to 5.81% across offline, online, cross-platform, and unseen noise scenarios.

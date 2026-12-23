@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0648c231b8b9326
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/nested_spatio-temporal_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/nested_spatio-temporal_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nested Spatio-Temporal Time Series Forecasting
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b0648c231b8b9326
 **Code**: Not publicly available  
 **Area**: Time Series  
 **Keywords**: Spatio-temporal forecasting, spectral clustering, macro guidance, cross-scale attention, autoregressive rollout  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/nested_spatio-temporal_time_series_forecasting/](https://en.papernotes.org/ICML2026/time_series/nested_spatio-temporal_time_series_forecasting/)  
 
 ## TL;DR
 NeST treats "future macro-region trends" as top-down guidance. Combined with semantic regions constructed via spectral clustering and bidirectional cross-scale cross-attention, it achieves comprehensive improvements in accuracy, long-range stability, and near-linear complexity for node-level spatio-temporal forecasting on large-scale traffic networks.

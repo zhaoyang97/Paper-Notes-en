@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12f7bc173c6091fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiCaP: Distribution-Calibrated Pseudo-labeling for Semi-Supervised Multi-Label Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.20225](https://arxiv.org/abs/2511.20225)  
 **Code**: [github.com/hb-studying/DiCaP](https://github.com/hb-studying/DiCaP)  
 **Area**: LLM Evaluation
-**Keywords**: Semi-supervised learning, multi-label learning, pseudo-labeling, calibrated weighting, contrastive learning
+**Keywords**: Semi-supervised learning, multi-label learning, pseudo-labeling, calibrated weighting, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/](https://en.papernotes.org/AAAI2026/llm_evaluation/dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/)  
 
 ## TL;DR
 

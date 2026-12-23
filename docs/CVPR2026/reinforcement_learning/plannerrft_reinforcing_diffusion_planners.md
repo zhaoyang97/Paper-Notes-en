@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3656befb0e5526ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlannerRFT: Reinforcing Diffusion Planners through Closed-Loop and Sample-Efficient Fine-Tuning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PlannerRFT_Reinforcing_Diffusion_Planners_through_Closed-Loop_and_Sample-Efficient_Fine-Tuning_CVPR_2026_paper.html)  
 **Code**: Project Page https://opendrivelab.com/PlannerRFT  
 **Area**: Reinforcement Learning / Autonomous Driving / Diffusion Planners  
-**Keywords**: Diffusion Planner, Reinforcement Fine-Tuning, Guided Denoising, GRPO, Closed-Loop Simulation
+**Keywords**: Diffusion Planner, Reinforcement Fine-Tuning, Guided Denoising, GRPO, Closed-Loop Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners/](https://en.papernotes.org/CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners/)  
 
 ## TL;DR
 PlannerRFT performs reinforcement fine-tuning for diffusion-based autonomous driving planners: it uses "policy-guided denoising" to transform modal-collapsed diffusion sampling into diverse and scene-adaptive trajectory groups, then applies a dual-branch closed-loop optimization with GRPO + PPO, supported by the self-developed 10× accelerated simulator nuMax, achieving SOTA closed-loop planning performance on nuPlan.

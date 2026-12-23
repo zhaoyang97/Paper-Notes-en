@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc76b1962b062186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/prompting_depth_anything_for_4k_resolution_accurate_metric_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/prompting_depth_anything_for_4k_resolution_accurate_metric_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompting Depth Anything for 4K Resolution Accurate Metric Depth Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14015](https://arxiv.org/abs/2412.14015)  
 **Code**: [https://PromptDA.github.io/](https://PromptDA.github.io/)  
 **Area**: Autonomous Driving  
-**Keywords**: Depth Foundation Models, Metric Depth Estimation, LiDAR Prompts, Depth Completion, 4K Resolution
+**Keywords**: Depth Foundation Models, Metric Depth Estimation, LiDAR Prompts, Depth Completion, 4K Resolution  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/prompting_depth_anything_for_4k_resolution_accurate_metric_depth_estimation/](https://en.papernotes.org/CVPR2025/autonomous_driving/prompting_depth_anything_for_4k_resolution_accurate_metric_depth_estimation/)  
 
 ## TL;DR
 

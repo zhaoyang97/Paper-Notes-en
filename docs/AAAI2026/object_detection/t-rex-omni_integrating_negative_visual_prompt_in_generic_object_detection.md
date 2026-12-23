@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b91bb6074d8b2a40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/t-rex-omni_integrating_negative_visual_prompt_in_generic_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/t-rex-omni_integrating_negative_visual_prompt_in_generic_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-Rex-Omni: Integrating Negative Visual Prompt in Generic Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08997](https://arxiv.org/abs/2511.08997)  
 **Code**: None (built on T-Rex2 architecture)  
 **Area**: Object Detection
-**Keywords**: Open-set detection, negative visual prompts, long-tail recognition, visual prompting, zero-shot detection
+**Keywords**: Open-set detection, negative visual prompts, long-tail recognition, visual prompting, zero-shot detection  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/t-rex-omni_integrating_negative_visual_prompt_in_generic_object_detection/](https://en.papernotes.org/AAAI2026/object_detection/t-rex-omni_integrating_negative_visual_prompt_in_generic_object_detection/)  
 
 ## TL;DR
 

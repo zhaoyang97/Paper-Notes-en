@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8504bd16359250f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/postalign_multimodal_grounding_as_a_corrective_lens_for_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/postalign_multimodal_grounding_as_a_corrective_lens_for_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PostAlign: Multimodal Grounding as a Corrective Lens for MLLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zJnPyb2xrp](https://openreview.net/forum?id=zJnPyb2xrp)  
 **Code**: None  
 **Area**: Multimodal VLM / Hallucination Mitigation  
-**Keywords**: Multimodal Alignment, Hallucination Mitigation, Visual Grounding, Negative Sample Rejection, Selective Reasoning
+**Keywords**: Multimodal Alignment, Hallucination Mitigation, Visual Grounding, Negative Sample Rejection, Selective Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/postalign_multimodal_grounding_as_a_corrective_lens_for_mllms/](https://en.papernotes.org/ICLR2026/hallucination/postalign_multimodal_grounding_as_a_corrective_lens_for_mllms/)  
 
 ## TL;DR
 PostAlign treats "visual grounding (localization boxes/masks) + textual grounding (reasoning rationale)" as a **corrective lens** post-positioned on MLLMs. It uses a `<REJ>` rejection token to empower the model to reject non-existent objects and employs `<SIMPLE>/<COMPLEX>` routing signals to decide whether to generate intermediate reasoning based on question difficulty, significantly reducing hallucinations on benchmarks like POPE and HaloQuest while preserving general reasoning capabilities.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3f9ac88f846e1bba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_made_simple_by_prototype-guided_data_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_made_simple_by_prototype-guided_data_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Dataset Distillation Made Simple by Prototype-Guided Data Synthesis
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3f9ac88f846e1bba
 **Code**: [GitHub](https://github.com/junhyeok9712/PDS)  
 **Area**: Information Retrieval  
 **Keywords**: Multimodal distillation, CLIP, unCLIP, Prototype learning, training-free distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_made_simple_by_prototype-guided_data_synthesis/](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_made_simple_by_prototype-guided_data_synthesis/)  
 
 ## TL;DR
 

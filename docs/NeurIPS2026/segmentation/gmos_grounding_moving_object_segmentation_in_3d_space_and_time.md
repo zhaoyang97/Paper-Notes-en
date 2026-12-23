@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: d922e29f87efbbfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # GMOS: Grounding Moving Object Segmentation in 3D Space and Time
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.30352](https://arxiv.org/abs/2605.30352)  
 **Code**: [https://www.robots.ox.ac.uk/vgg/research/gmos/](https://www.robots.ox.ac.uk/vgg/research/gmos/)  
 **Area**: Segmentation  
-**Keywords**: Moving Object Segmentation, 3D-aware, Instantaneous Motion, Proposer-Propagator Framework, Video Object Segmentation
+**Keywords**: Moving Object Segmentation, 3D-aware, Instantaneous Motion, Proposer-Propagator Framework, Video Object Segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/](https://en.papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/)  
 
 ## TL;DR
 Addressing the heavy reliance of conventional moving object segmentation on pre-computed 2D optical flow/trajectories and coarse sequence-level motion assumptions, GMOS grounds segmentation directly in 3D space and time from raw RGB video, achieving new state-of-the-art results across MOS and fine-grained MOS-I benchmarks while running significantly faster.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d63362a3434ac6bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.09780](https://arxiv.org/abs/2503.09780)  
 **Code**: [https://github.com/facebookresearch/ai-agent-privacy](https://github.com/facebookresearch/ai-agent-privacy)  
 **Area**: AI Security / LLM Agent
-**Keywords**: AI agent privacy, data minimization, web navigation, privacy benchmark, inference-time leakage
+**Keywords**: AI agent privacy, data minimization, web navigation, privacy benchmark, inference-time leakage  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/](https://en.papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/)  
 
 ## TL;DR
 This paper proposes AgentDAM, the first benchmark for end-to-end evaluation of data minimization compliance by AI agents in real web environments. It comprises 246 tasks spanning Reddit, GitLab, and Shopping platforms, and finds that leading models such as GPT-4o exhibit privacy leakage rates of 36–46% without mitigation, while a CoT-based privacy prompt reduces leakage rates to 6–8%.

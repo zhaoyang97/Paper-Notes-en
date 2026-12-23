@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2cbf722294e2d17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/vcworld_a_biological_world_model_for_virtual_cell_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/vcworld_a_biological_world_model_for_virtual_cell_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VCWorld: A Biological World Model for Virtual Cell Simulation
 
 **Conference**: ICLR2026  
 **arXiv**: [2512.00306](https://arxiv.org/abs/2512.00306)  
 **Code**: None  
 **Area**: Computational Biology  
-**Keywords**: Virtual Cell, world model, LLM Reasoning, Signaling Cascade, Drug Perturbation
+**Keywords**: Virtual Cell, world model, LLM Reasoning, Signaling Cascade, Drug Perturbation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/vcworld_a_biological_world_model_for_virtual_cell_simulation/](https://en.papernotes.org/ICLR2026/computational_biology/vcworld_a_biological_world_model_for_virtual_cell_simulation/)  
 
 ## TL;DR
 

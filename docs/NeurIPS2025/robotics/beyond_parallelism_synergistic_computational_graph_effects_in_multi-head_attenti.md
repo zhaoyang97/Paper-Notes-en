@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 788f29ccc5200b34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Parallelism: Synergistic Computational Graph Effects in Multi-Head Attention
 
 **Conference**: NeurIPS 2025 (Workshop: Symmetry and Geometry in Neural Representations)  
@@ -23,6 +26,7 @@ content_hash: 788f29ccc5200b34
 **Code**: [https://github.com/haitzsaezdeocariz/beyondparallelism](https://github.com/haitzsaezdeocariz/beyondparallelism)  
 **Area**: Robotics  
 **Keywords**: multi-head attention, computational graph, DAG, mixing time, minimax fidelity, synergistic effects  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/](https://en.papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/)  
 
 ## TL;DR
 This paper reframes multi-head attention as a system of multiple feedforward DAGs sharing a common sink node, and theoretically demonstrates that multiple heads can achieve synergistic effects through cross-head paths—reducing mixing time and amplifying minimax fidelity—with empirical validation on sequential operation tasks.

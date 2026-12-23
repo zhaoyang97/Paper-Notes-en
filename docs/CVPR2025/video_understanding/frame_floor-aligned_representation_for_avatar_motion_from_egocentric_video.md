@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 608269737154f282
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/frame_floor-aligned_representation_for_avatar_motion_from_egocentric_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/frame_floor-aligned_representation_for_avatar_motion_from_egocentric_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # FRAME: Floor-aligned Representation for Avatar Motion from Egocentric Video
 
 **Conference**: CVPR 2025 (Highlight)  
 **arXiv**: [2503.23094](https://arxiv.org/abs/2503.23094)  
 **Code**: [https://github.com/abcamiletto/frame](https://github.com/abcamiletto/frame)  
 **Area**: Video Understanding / Human Motion Capture  
-**Keywords**: Egocentric Motion Capture, Whole-Body Pose Estimation, VR/AR, Multimodal Fusion, Floor-Aligned Representation
+**Keywords**: Egocentric Motion Capture, Whole-Body Pose Estimation, VR/AR, Multimodal Fusion, Floor-Aligned Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/frame_floor-aligned_representation_for_avatar_motion_from_egocentric_video/](https://en.papernotes.org/CVPR2025/video_understanding/frame_floor-aligned_representation_for_avatar_motion_from_egocentric_video/)  
 
 ## TL;DR
 FRAME proposes an egocentric motion capture method based on a floor-aligned coordinate system. By establishing a lightweight VR data acquisition system, it collects a large-scale real-world dataset. A geometry-aware multimodal fusion architecture is designed to effectively combine device 6D poses with camera images, achieving state-of-the-art whole-body pose prediction at 300 FPS.

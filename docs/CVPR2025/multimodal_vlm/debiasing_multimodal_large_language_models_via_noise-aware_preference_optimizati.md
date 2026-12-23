@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d689eb8daf80bdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/debiasing_multimodal_large_language_models_via_noise-aware_preference_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/debiasing_multimodal_large_language_models_via_noise-aware_preference_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debiasing Multimodal Large Language Models via Noise-Aware Preference Optimization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17928](https://arxiv.org/abs/2503.17928)  
 **Code**: [https://github.com/zhangzef/NaPO](https://github.com/zhangzef/NaPO)  
 **Area**: Alignment RLHF  
-**Keywords**: Modality Bias, Noise-Aware Optimization, Preference Learning, MLLM Debiasing, Hallucination Mitigation
+**Keywords**: Modality Bias, Noise-Aware Optimization, Preference Learning, MLLM Debiasing, Hallucination Mitigation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/debiasing_multimodal_large_language_models_via_noise-aware_preference_optimizati/](https://en.papernotes.org/CVPR2025/multimodal_vlm/debiasing_multimodal_large_language_models_via_noise-aware_preference_optimizati/)  
 
 ## TL;DR
 

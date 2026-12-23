@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffad4dc25a07ae8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaShield: Safeguarding Multimodal Large Language Models from Structure-based Attack via Adaptive Shield Prompting
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.09513](https://arxiv.org/abs/2403.09513)  
 **Code**: [https://github.com/rain305f/AdaShield](https://github.com/rain305f/AdaShield)  
 **Area**: AI Security / Multimodal Large Language Model Defense  
-**Keywords**: [MLLM Security, Jailbreak Attack Defense, Adaptive Prompting, Structure-based Attack, Black-box Defense]
+**Keywords**: [MLLM Security, Jailbreak Attack Defense, Adaptive Prompting, Structure-based Attack, Black-box Defense]  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/](https://en.papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/)  
 
 ## TL;DR
 

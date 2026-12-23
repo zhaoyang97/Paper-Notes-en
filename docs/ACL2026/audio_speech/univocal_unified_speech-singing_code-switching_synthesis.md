@@ -13,13 +13,17 @@ date: 2026-05-08
 content_hash: 8b13c1845c028794
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/univocal_unified_speech-singing_code-switching_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/univocal_unified_speech-singing_code-switching_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVocal: Unified Speech-Singing Code-Mixed Synthesis
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.01677](https://arxiv.org/abs/2606.01677)  
 **Code**: https://github.com/FunAudioLLM/FunResearch/tree/main/UniVocal  
 **Area**: Speech-Singing Synthesis / Multi-modal Audio Generation  
-**Keywords**: Speech-Singing Code-Mixing, Chain-of-Thought Generation, Fine-grained Pitch Representation
+**Keywords**: Speech-Singing Code-Mixing, Chain-of-Thought Generation, Fine-grained Pitch Representation  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/univocal_unified_speech-singing_code-switching_synthesis/](https://en.papernotes.org/ACL2026/audio_speech/univocal_unified_speech-singing_code-switching_synthesis/)  
 
 ## TL;DR
 UniVocal achieves SOTA performance on the newly constructed SCSBench benchmark by utilizing fine-grained cent tokens and two-stage curriculum learning, enabling the model to automatically infer speech/singing switching points from raw text semantics without explicit labels.

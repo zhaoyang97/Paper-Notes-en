@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 180a35cc7975a7c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Style-Content Separation using B-LoRA
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14572](https://arxiv.org/abs/2403.14572)  
 **Code**: [Project Page](https://B-LoRA.github.io/B-LoRA/)  
 **Area**: Model Compression  
-**Keywords**: Style Transfer, LoRA, Style-Content Separation, SDXL, Image Stylization
+**Keywords**: Style Transfer, LoRA, Style-Content Separation, SDXL, Image Stylization  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/](https://en.papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/)  
 
 ## TL;DR
 

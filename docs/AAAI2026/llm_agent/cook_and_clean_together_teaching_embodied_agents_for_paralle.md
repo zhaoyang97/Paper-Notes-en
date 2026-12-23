@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 607896160ce3faae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cook and Clean Together: Teaching Embodied Agents for Parallel Task Execution
 
 **Conference**: AAAI 2026 (Oral)  
@@ -22,6 +25,7 @@ content_hash: 607896160ce3faae
 **Code**: [https://github.com/H-EmbodVis/GRANT](https://github.com/H-EmbodVis/GRANT)  
 **Area**: Embodied AI / 3D Scene Understanding / Task Planning  
 **Keywords**: Operations Research, Task Scheduling, 3D Grounding, Embodied Agents, MLLM  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/](https://en.papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/)  
 
 ## TL;DR
 This paper introduces ORS3D, a novel task that incorporates operations research (OR) knowledge into embodied AI task scheduling. Agents are required to exploit the waiting time of parallelizable sub-tasks to execute other tasks, thereby minimizing total completion time, while simultaneously localizing target objects in 3D scenes. The authors construct a 60K-scale dataset ORS3D-60K and propose the GRANT model, which connects to an external dynamic programming solver via a scheduling token mechanism, achieving a 30.53% improvement in time efficiency over baselines.

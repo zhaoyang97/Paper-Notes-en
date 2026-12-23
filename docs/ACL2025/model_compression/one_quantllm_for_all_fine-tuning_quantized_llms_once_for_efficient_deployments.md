@@ -11,6 +11,10 @@ tags:
 date: 2026-05-08
 content_hash: f28c226ba8c6264f
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/) for clean math rendering, diagrams, and cross-venue search.
+
 # One QuantLLM for ALL: Fine-tuning Quantized LLMs Once for Efficient Deployments
 
 ## Basic Information
@@ -21,6 +25,7 @@ content_hash: f28c226ba8c6264f
 - **Area**: Model Compression
 - **Keywords**: LLM Quantization, Once-for-All, Mixed Precision, LoRA, Quantization-Aware Fine-Tuning
 - **TL;DR**: Proposes the LLM-QFA framework, which eliminates weight-sharing interference by assigning independent LoRA adapters to each quantization bit-width. It also introduces a non-parametric resource-balanced sampling scheduler, enabling one-time training to derive optimal mixed-precision quantized subnetworks for diverse deployment scenarios.
+- **Web**: [https://en.papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/](https://en.papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/)
 
 ## TL;DR
 

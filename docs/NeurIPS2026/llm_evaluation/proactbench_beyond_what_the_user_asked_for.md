@@ -14,6 +14,9 @@ content_hash: a1b2c3d4e5f67890
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProactBench: Beyond What The User Asked For
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: a1b2c3d4e5f67890
 **OpenReview**: [https://openreview.net/forum?id=n38rkZrrzQ](https://openreview.net/forum?id=n38rkZrrzQ)  
 **Code**: [https://anonymous.4open.science/r/ProactBench-81A3/README.md](https://anonymous.4open.science/r/ProactBench-81A3/README.md)  
 **Area**: LLM Evaluation  
-**Keywords**: conversational proactivity, LLM evaluation, phase-tied triggers, recovery assistance, multi-agent evaluation
+**Keywords**: conversational proactivity, LLM evaluation, phase-tied triggers, recovery assistance, multi-agent evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/proactbench_beyond_what_the_user_asked_for/)  
 
 ## TL;DR
 ProactBench introduces the first benchmark to decompose conversational proactivity into three phase-tied trigger types (Emergent inference, Critical synthesis, and post-completion Recovery) across an asymmetric three-agent architecture, uncovering that post-task Recovery is severely decorrelated from existing benchmarks and reveals a cross-model policy bottleneck.

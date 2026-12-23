@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d40d75e08cb7189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSA: Efficient Inference For Video Generation Models via Distributed Sparse Attention
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1ZmdfDzGE1](https://openreview.net/forum?id=1ZmdfDzGE1)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Model Inference Acceleration / Distributed Systems  
-**Keywords**: Video Diffusion Transformer, Sparse Attention, Sequence Parallelism, Distributed Inference, Super-linear Scaling
+**Keywords**: Video Diffusion Transformer, Sparse Attention, Sequence Parallelism, Distributed Inference, Super-linear Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/](https://en.papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/)  
 
 ## TL;DR
 DSA intertwines "sparse attention" and "sequence parallelism," two previously independent acceleration paths. By matching spatial and temporal sparse attention patterns in video diffusion models with partial-ring and Ulysses parallelism respectively, and hiding communication within computation via dynamic scheduling, it achieves a $10.79 \times$ speedup for 720p/5s video generation on 8x H100 compared to single-card dense attention ($1.43 \times$ faster than USP) with negligible quality loss.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fb8ff699d8af95b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_with_unpaired_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_with_unpaired_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-Based Motion Deblurring Using Task-Oriented 3D Gaussian Event Representations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_Event-based_Motion_Deblurring_with_Unpaired_Data_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Event-based Camera Deblurring  
-**Keywords**: Motion Deblurring, Event Camera, 3D Gaussian Event Representation, Adaptive Sampling, Bidirectional Attention Fusion
+**Keywords**: Motion Deblurring, Event Camera, 3D Gaussian Event Representation, Adaptive Sampling, Bidirectional Attention Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_with_unpaired_data/](https://en.papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_with_unpaired_data/)  
 
 > ⚠️ This note is drafted based on the cached full text. The cached main title is *"Event-Based Motion Deblurring Using Task-Oriented 3D Gaussian Event Representations"* (authors from Beijing University of Technology / Southeast University / Nankai University), which does not match "with Unpaired Data" in the stub filename/CVF link, and the full text does not involve the theme of "unpaired data". **The actual content of the main text shall prevail**; if the CVF link corresponds to another paper, it needs to be verified separately.
 

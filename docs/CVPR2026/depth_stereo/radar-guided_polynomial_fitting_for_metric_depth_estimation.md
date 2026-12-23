@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cba37abf327d8f3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radar-Guided Polynomial Fitting for Metric Depth Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.17182](https://arxiv.org/abs/2503.17182)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Radar-Camera Depth Estimation, Metric Depth, Polynomial Fitting, Monocular Depth Prior, Monotonicity Regularization
+**Keywords**: Radar-Camera Depth Estimation, Metric Depth, Polynomial Fitting, Monocular Depth Prior, Monotonicity Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/](https://en.papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/)  
 
 ## TL;DR
 POLAR reformulates the task of "transforming scale-invariant monocular depth estimation (MDE) into metric depth using sparse radar points" as a **polynomial fitting** problem. It utilizes radar features to predict a set of polynomial coefficients to apply non-uniform, depth-dependent corrections to MDE depth (instead of traditional global scale-and-shift affine transforms). This approach reduces MAE/RMSE by 24.9%/33.2% on average across three datasets while achieving real-time performance (40 fps) with minimal computational overhead.

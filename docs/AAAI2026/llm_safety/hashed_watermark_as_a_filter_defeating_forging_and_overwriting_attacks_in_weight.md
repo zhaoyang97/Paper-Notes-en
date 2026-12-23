@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b65ab47e1d0c06e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hashed Watermark as a Filter: A Unified Defense Against Forging and Overwriting Attacks in Neural Network Watermarking
 
 **Conference**: AAAI 2026  
 **arXiv**: [2507.11137](https://arxiv.org/abs/2507.11137)  
 **Code**: [GitHub](https://github.com/AIResearch-Group/NeuralMark)  
 **Area**: Safety  
-**Keywords**: Neural Network Watermarking, Model IP Protection, Forgery Attacks, Overwriting Attacks, Hash Functions, White-box Watermarking
+**Keywords**: Neural Network Watermarking, Model IP Protection, Forgery Attacks, Overwriting Attacks, Hash Functions, White-box Watermarking  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/](https://en.papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/)  
 
 ## TL;DR
 

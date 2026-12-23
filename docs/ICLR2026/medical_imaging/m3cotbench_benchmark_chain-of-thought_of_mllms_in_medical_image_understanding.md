@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8313874b70b60c67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3CoTBench: Benchmark Chain-of-Thought of MLLMs in Medical Image Understanding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8313874b70b60c67
 **Code/Homepage**: [https://juntaojianggavin.github.io/projects/M3CoTBench/](https://juntaojianggavin.github.io/projects/M3CoTBench/)  
 **Area**: Medical Image Understanding / Multimodal Large Language Models / CoT Evaluation Benchmark  
 **Keywords**: Medical MLLM, Chain-of-Thought, Benchmark, Medical VQA, Reasoning Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/](https://en.papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/)  
 
 ## TL;DR
 M3CoTBench is the first benchmark specifically designed to evaluate the quality of Chain-of-Thought (CoT) in MLLMs for medical image understanding. It goes beyond final answer accuracy by quantifying the reasoning paths across four dimensions: correctness, efficiency, impact, and consistency. The study reveals that current MLLMs are neither reliable nor interpretable in clinical reasoning, and accuracy often decreases when CoT is applied.

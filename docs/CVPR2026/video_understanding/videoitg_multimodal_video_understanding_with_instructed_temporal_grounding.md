@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f1f61c6e43e2485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoITG: Multimodal Video Understanding with Instructed Temporal Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VideoITG_Multimodal_Video_Understanding_with_Instructed_Temporal_Grounding_CVPR_2026_paper.html)  
 **Code**: https://nvlabs.github.io/VideoITG/ (Project Page)  
 **Area**: Video Understanding  
-**Keywords**: Video-LLM, Frame Sampling, Instructed Temporal Grounding, Data Annotation Pipeline, Plug-and-play
+**Keywords**: Video-LLM, Frame Sampling, Instructed Temporal Grounding, Data Annotation Pipeline, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/](https://en.papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/)  
 
 ## TL;DR
 VideoITG reformulates "selecting frames based on user instructions" as a standalone temporal grounding task. By utilizing a GPT-4o-driven three-stage pipeline (VidThinker), it automatically annotates "which frames are relevant to an instruction" across 40K videos, generating 500K instruction-aligned annotations. A plug-and-play frame selector is then trained and prepended to various Video-LLMs, achieving or exceeding the performance of 64-frame uniform sampling using only 16–32 frames.

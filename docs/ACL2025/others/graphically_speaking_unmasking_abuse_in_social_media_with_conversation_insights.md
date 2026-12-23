@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: ab992a091b04afee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graphically Speaking: Unmasking Abuse in Social Media with Conversation Insights
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: ab992a091b04afee
 **Institution**: INRIA ALMAnaCH, Sciences Po médialab, Télécom Paris  
 **Area**: Other  
 **Keywords**: Abusive Language Detection, Graph Attention Networks, Conversation Context, Reddit, Context-Aware Classification  
+**Web**: [https://en.papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/](https://en.papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/)  
 
 ## TL;DR
 

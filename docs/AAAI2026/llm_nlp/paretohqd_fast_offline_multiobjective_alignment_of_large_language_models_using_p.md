@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2362c3193dc6f07e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/paretohqd_fast_offline_multiobjective_alignment_of_large_language_models_using_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/paretohqd_fast_offline_multiobjective_alignment_of_large_language_models_using_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParetoHqD: Fast Offline Multiobjective Alignment of Large Language Models Using Pareto High-Quality Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.16628](https://arxiv.org/abs/2504.16628)  
 **Code**: None  
 **Area**: LLM/NLP
-**Keywords**: multi-objective alignment, Pareto optimality, SFT, preference direction, data selection
+**Keywords**: multi-objective alignment, Pareto optimality, SFT, preference direction, data selection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/paretohqd_fast_offline_multiobjective_alignment_of_large_language_models_using_p/](https://en.papernotes.org/AAAI2026/llm_nlp/paretohqd_fast_offline_multiobjective_alignment_of_large_language_models_using_p/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae6df10b1598a784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Power Variable Projection for Initialization-Free Large-Scale Bundle Adjustment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.05079](https://arxiv.org/abs/2405.05079)  
 **Code**: [GitHub](https://github.com/tum-vision/povar)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Bundle Adjustment, Initialization-Free Optimization, Variable Projection, Power Series Expansion, Riemannian Manifold Optimization
+**Keywords**: Bundle Adjustment, Initialization-Free Optimization, Variable Projection, Power Series Expansion, Riemannian Manifold Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/](https://en.papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/)  
 
 ## TL;DR
 

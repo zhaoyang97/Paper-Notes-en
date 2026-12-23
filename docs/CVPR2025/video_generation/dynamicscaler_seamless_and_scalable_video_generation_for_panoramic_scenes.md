@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 6e431e18dfa3939a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/dynamicscaler_seamless_and_scalable_video_generation_for_panoramic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/dynamicscaler_seamless_and_scalable_video_generation_for_panoramic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicScaler: Seamless and Scalable Video Generation for Panoramic Scenes
+
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/dynamicscaler_seamless_and_scalable_video_generation_for_panoramic_scenes/](https://en.papernotes.org/CVPR2025/video_generation/dynamicscaler_seamless_and_scalable_video_generation_for_panoramic_scenes/)  
 
 ## TL;DR
 

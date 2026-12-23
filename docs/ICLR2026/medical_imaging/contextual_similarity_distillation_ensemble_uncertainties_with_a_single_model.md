@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5212ecef85aadbfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual Similarity Distillation: Ensemble Uncertainties with a Single Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=arms7s9dDK](https://openreview.net/forum?id=arms7s9dDK)  
 **Code**: https://github.com/anyboby/contextual-similarity-distillation (Available, includes VizDoom reproduction repository)  
 **Area**: Reinforcement Learning / Uncertainty Quantization  
-**Keywords**: Epistemic Uncertainty, Deep Ensembles, Neural Tangent Kernel, Single-model Estimation, Sparse Reward Exploration
+**Keywords**: Epistemic Uncertainty, Deep Ensembles, Neural Tangent Kernel, Single-model Estimation, Sparse Reward Exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/](https://en.papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/)  
 
 ## TL;DR
 Estimates the predictive variance of an "infinite randomly initialized ensemble" using a single model and a single forward pass. By reformulating the ensemble variance as a supervised regression problem with kernel similarity labels, the method avoids training actual ensembles or inverting the Gram matrix. It provides uncertainty estimates comparable to or better than Deep Ensembles, validated on OOD detection and sparse reward RL exploration.

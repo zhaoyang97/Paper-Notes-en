@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bde69ee3551c8a97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskInversion: Localized Embeddings via Optimization of Explainability Maps
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bde69ee3551c8a97
 **Code**: [https://walidbousselham.com/MaskInversion](https://walidbousselham.com/MaskInversion)  
 **Area**: Multimodal / Vision-Language Models  
 **Keywords**: CLIP, Region-level Representation, Explainability Maps, Test-time Optimization, Textual Inversion, Zero-shot  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/](https://en.papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/)  
 
 ## TL;DR
 Without fine-tuning any weights, by treating the alignment of a frozen CLIP's explainability map with a query mask as an optimization objective at test-time, iteratively optimizing a single token can learn a localized embedding for any image region that can directly replace the [CLS] token.

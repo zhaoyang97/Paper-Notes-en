@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95aafcacba0c9e19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/diffusion_reconstruction-based_data_likelihood_estimation_for_core-set_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/diffusion_reconstruction-based_data_likelihood_estimation_for_core-set_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Reconstruction-Based Data Likelihood Estimation for Core-Set Selection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19274](https://arxiv.org/abs/2511.19274)  
 **Code**: [GitHub](https://github.com/mchen725/DRD)  
 **Area**: Image Generation
-**Keywords**: Core-set selection, diffusion models, data likelihood, reconstruction bias, information bottleneck
+**Keywords**: Core-set selection, diffusion models, data likelihood, reconstruction bias, information bottleneck  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/diffusion_reconstruction-based_data_likelihood_estimation_for_core-set_selection/](https://en.papernotes.org/AAAI2026/image_generation/diffusion_reconstruction-based_data_likelihood_estimation_for_core-set_selection/)  
 
 ## TL;DR
 

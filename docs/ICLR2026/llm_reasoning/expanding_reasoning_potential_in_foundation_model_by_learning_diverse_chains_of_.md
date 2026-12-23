@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 5bb0f2f098690766
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expanding Reasoning Potential in Foundation Model by Learning Diverse Chains of Thought Patterns
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 5bb0f2f098690766
 **Code**: [rc314159-creator/CoTP](https://github.com/rc314159-creator/CoTP)  
 **Area**: LLM Reasoning / Mid-training Data Selection  
 **Keywords**: Chain-of-Thought, Reasoning Potential, Mid-training, Data Selection, Reasoning Patterns, Dynamic Time Warping, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/](https://en.papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/)  
 
 ## TL;DR
 This paper formalizes the "reasoning potential" of foundation models as "the reciprocal of the expected number of independent attempts required to solve a problem." It proposes the CoTP framework, which abstracts atomic reasoning patterns from CoT sequences and utilizes a dual-granularity weighted DTW distance (Reasoning Pattern Chain + Token Entropy Chain) to select long CoT data aligned with a high-value core set from massive data pools. Using only 10B tokens, it improves an 85A6B MoE model by 9.58% on AIME and lifts the downstream RL performance ceiling by 7.81%.

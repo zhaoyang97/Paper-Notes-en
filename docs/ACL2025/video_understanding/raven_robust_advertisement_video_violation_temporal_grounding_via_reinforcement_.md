@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb3172ea8b30b6a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_understanding/raven_robust_advertisement_video_violation_temporal_grounding_via_reinforcement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_understanding/raven_robust_advertisement_video_violation_temporal_grounding_via_reinforcement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAVEN: Robust Advertisement Video Violation Temporal Grounding via Reinforcement Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2510.16455](https://arxiv.org/abs/2510.16455)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Advertisement violation detection, temporal grounding, curriculum reinforcement learning, GRPO, multimodal large language models
+**Keywords**: Advertisement violation detection, temporal grounding, curriculum reinforcement learning, GRPO, multimodal large language models  
+**Web**: [https://en.papernotes.org/ACL2025/video_understanding/raven_robust_advertisement_video_violation_temporal_grounding_via_reinforcement_/](https://en.papernotes.org/ACL2025/video_understanding/raven_robust_advertisement_video_violation_temporal_grounding_via_reinforcement_/)  
 
 ## TL;DR
 

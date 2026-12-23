@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe8b46dd781dcd91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeechIQ: Speech-Agentic Intelligence Quotient Across Cognitive Levels in Voice Understanding by Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.19361](https://arxiv.org/abs/2507.19361)  
 **Code**: [https://huggingface.co/spaces/nvidia/Speech-IQ-leaderboard](https://huggingface.co/spaces/nvidia/Speech-IQ-leaderboard)  
 **Area**: Audio & Speech  
-**Keywords**: speech understanding, LLM evaluation, Bloom's Taxonomy, SpeechIQ, voice understanding
+**Keywords**: speech understanding, LLM evaluation, Bloom's Taxonomy, SpeechIQ, voice understanding  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/](https://en.papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/)  
 
 ## TL;DR
 Proposes SpeechIQ, a hierarchical speech understanding evaluation framework based on Bloom's Taxonomy. It comprehensively assesses the intelligence of speech LLMs across three levels: Remember (WER), Understand (semantic similarity), and Apply (QA accuracy). The study reveals that cascaded ASR+LLM systems outperform end-to-end multimodal models at equivalent scales.

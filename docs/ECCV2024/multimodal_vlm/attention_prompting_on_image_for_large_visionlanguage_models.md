@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04624f80ddd0d35a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Prompting on Image for Large Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.17143](https://arxiv.org/abs/2409.17143)  
 **Code**: [GitHub](https://github.com/yu-rp/apiprompting)  
 **Area**: Large Vision-Language Models / Visual Prompting  
-**Keywords**: visual prompting, attention heatmap, LVLM, self-reflection, model ensemble
+**Keywords**: visual prompting, attention heatmap, LVLM, self-reflection, model ensemble  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/](https://en.papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)  
 
 ## TL;DR
 

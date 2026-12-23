@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a51ed9acf56591e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Short Steps in Frank-Wolfe Algorithms
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HBmZlcD8Ue](https://openreview.net/forum?id=HBmZlcD8Ue)  
 **Code**: To be confirmed (Authors promise public release based on FrankWolfe.jl after publication)  
 **Area**: optimization  
-**Keywords**: Frank-Wolfe, primal-dual analysis, optimistic online learning, short step, convergence rate
+**Keywords**: Frank-Wolfe, primal-dual analysis, optimistic online learning, short step, convergence rate  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/](https://en.papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/)  
 
 ## TL;DR
 This work upgrades the analysis of the Frank-Wolfe (FW) algorithm from "short steps considering only primal progress" to a "unified primal-dual gap framework." Based on this, it proposes an Optimistic FW algorithm borrowing the "optimism" concept from online learning (featuring an $O(LD^2/t)$ primal-dual convergence bound and a computable stopping criterion). Furthermore, it derives a class of "primal-dual short steps" that generalize short steps to the dual gap and are transferable to gradient descent. Experimentally, the optimistic variant significantly outperforms heavy-ball FW, vanilla FW, and even adaptive line search in convergence order.

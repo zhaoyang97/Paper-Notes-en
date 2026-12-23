@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06a3051f1dafc9e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards One-Step Causal Video Generation via Adversarial Self-Distillation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P3O0fNmnWa](https://openreview.net/forum?id=P3O0fNmnWa)  
 **Code**: https://github.com/BigAandSmallq/SAD.git (Available)  
 **Area**: Video Generation / Diffusion Models / Distillation Acceleration  
-**Keywords**: Causal video generation, Distillation, Adversarial Self-Distillation, Few-step inference, First-frame enhancement
+**Keywords**: Causal video generation, Distillation, Adversarial Self-Distillation, Few-step inference, First-frame enhancement  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/](https://en.papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/)  
 
 ## TL;DR
 Addressing the quality collapse of causal video diffusion models during 1~2 step few-step generation, this paper proposes Adversarial Self-Distillation (ASD) within the DMD distillation framework. By using a discriminator to align the distributions of $n$-step and $n+1$-step outputs from the student model, and combining this with a First Frame Enhancement (FFE) strategy during inference, a single distilled model maintains high quality across 1/2/4-step settings, surpassing Prev. SOTA on VBench.

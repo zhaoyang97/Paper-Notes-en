@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6504d7a1e9bf73cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # MExGen: Multi-Level Explanations for Generative Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2403.14459](https://arxiv.org/abs/2403.14459)  
 **Code**: [GitHub (ICX360)](https://github.com/IBM/ICX360)  
 **Area**: LLM / NLP  
-**Keywords**: Explainability, input attribution, LIME, SHAP, scalarizer, multi-level explanations
+**Keywords**: Explainability, input attribution, LIME, SHAP, scalarizer, multi-level explanations  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/](https://en.papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 3e82527b5ae39b63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Multi-modal Models Can Interpret Features in Large Multi-modal Models
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 3e82527b5ae39b63
 - **Code**: [GitHub](https://github.com/EvolvingLMMs-Lab/multimodal-sae)
 - **Area**: Multimodal Vision-Language Models (Multimodal VLM)
 - **Keywords**: Interpretability, Sparse Autoencoder, Feature Explanation, Model Steering, Hallucination Mitigation
+- **Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/](https://en.papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/)
 
 ## TL;DR
 

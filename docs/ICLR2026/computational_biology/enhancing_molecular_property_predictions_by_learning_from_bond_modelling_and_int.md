@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 887a53b53f5aec39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00568](https://arxiv.org/abs/2603.00568)  
 **Code**: Available  
 **Area**: Self-Supervised Learning / Molecular Representation Learning / Graph Neural Networks  
-**Keywords**: molecular representation, dual-graph, bond modeling, GNN, property prediction
+**Keywords**: molecular representation, dual-graph, bond modeling, GNN, property prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/](https://en.papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/)  
 
 ## TL;DR
 The authors propose DeMol, a dual-graph enhanced multi-scale interaction framework. By utilizing parallel atom-centric and bond-centric graph channels along with Double-Helix Blocks, the model explicitly accounts for atom-atom, atom-bond, and bond-bond interactions, achieving SOTA results on benchmarks including PCQM4Mv2, OC20, and QM9.

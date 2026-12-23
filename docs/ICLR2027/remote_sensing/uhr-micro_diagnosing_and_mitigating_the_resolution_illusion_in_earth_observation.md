@@ -14,13 +14,17 @@ content_hash: ab078695a89d5602
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UHR-Micro: Diagnosing and Mitigating the Resolution Illusion in Earth Observation VLMs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.12237](https://arxiv.org/abs/2605.12237)  
 **OpenReview**: [https://openreview.net/forum?id=f7PFD39fL5](https://openreview.net/forum?id=f7PFD39fL5)  
 **Area**: Remote Sensing  
-**Keywords**: Ultra-High-Resolution Remote Sensing, Micro-Target Perception, Vision-Language Models, Active Perception, Diagnostic Benchmark
+**Keywords**: Ultra-High-Resolution Remote Sensing, Micro-Target Perception, Vision-Language Models, Active Perception, Diagnostic Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/](https://en.papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/)  
 
 ## TL;DR
 This paper introduces UHR-Micro, a diagnostic benchmark of 1,212 native 4K+ Earth observation images and 11,072 deterministic instructions whose targets occupy under 0.01% of the image area, reveals a pervasive "resolution illusion" across modern VLMs, and proposes Micro-evidence Active Perception (MAP), a training-free framework that boosts two 8B backbones by 8.65 percentage points on average and surpasses 235B open-source and closed-source frontier models.

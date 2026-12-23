@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19e238d55e37a4ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/) for clean math rendering, diagrams, and cross-venue search.
+
 # On The Expressive Power of GNN Derivatives
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tvat33IDmK](https://openreview.net/forum?id=Tvat33IDmK)  
 **Code**: None  
 **Area**: Graph Learning / GNN Expressivity Theory  
-**Keywords**: GNN Expressivity, Node Derivatives, Weisfeiler-Lehman Hierarchy, Subgraph GNNs, Message Passing
+**Keywords**: GNN Expressivity, Node Derivatives, Weisfeiler-Lehman Hierarchy, Subgraph GNNs, Message Passing  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/](https://en.papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/)  
 
 ## TL;DR
 This paper discovers that feeding high-order derivatives of a base MPNN with respect to input node features as additional structural features into a downstream GNN strictly enhances expressivity. The proposed HOD-GNN is theoretically aligned with the WL hierarchy and shown to be depth-equivalent to subgraph GNNs and Random Walk Structural Encodings. By utilizing a differentiable message-passing-style derivative computation algorithm that exploits graph sparsity, the model consistently ranks in the top two across seven to eight graph benchmarks and scales to large graphs where traditional subgraph GNNs struggle.

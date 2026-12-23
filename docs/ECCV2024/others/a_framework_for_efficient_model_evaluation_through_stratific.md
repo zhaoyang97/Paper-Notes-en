@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8ff0b4fe23e82957
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Framework for Efficient Model Evaluation through Stratification, Sampling, and Estimation
 
 **Conference**: ECCV 2024  
@@ -21,6 +24,7 @@ content_hash: 8ff0b4fe23e82957
 **Code**: [https://github.com/amazon-science/ssepy](https://github.com/amazon-science/ssepy)  
 **Area**: Other  
 **Keywords**: Stratified Sampling, Horvitz-Thompson Estimation, Difference Estimator, k-means Clustering, Annotation Cost  
+**Web**: [https://en.papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/](https://en.papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)  
 
 ## TL;DR
 A statistical framework is proposed that synergistically designs three components—stratification, sampling design, and estimation—to accurately estimate Computer Vision (CV) model accuracy with only a small number of annotated test samples, achieving up to a 10x efficiency gain (i.e., reaching equivalent accuracy with 1/10 of the annotations).

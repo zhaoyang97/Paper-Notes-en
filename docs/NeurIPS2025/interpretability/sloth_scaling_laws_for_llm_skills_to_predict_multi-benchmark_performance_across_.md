@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 527612213c1bbeef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sloth: Scaling Laws for LLM Skills to Predict Multi-Benchmark Performance Across Families
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.06540](https://arxiv.org/abs/2412.06540)  
 **Code**: [https://github.com/felipemaiapolo/sloth](https://github.com/felipemaiapolo/sloth)  
 **Area**: Interpretability
-**Keywords**: scaling laws, LLM benchmarks, latent skills, factor analysis, performance prediction
+**Keywords**: scaling laws, LLM benchmarks, latent skills, factor analysis, performance prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/](https://en.papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/)  
 
 ## TL;DR
 This paper proposes Skills Scaling Laws (Sloth), which assumes that LLM performance is driven by low-dimensional latent skills (e.g., reasoning, instruction following). By exploiting inter-benchmark correlations, Sloth constructs scaling laws that generalize across model families, enabling prediction of large-model performance on multiple benchmarks using only a small amount of family-specific data.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 04128dcf40899101
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 04128dcf40899101
 **Code**: https://github.com/Hcnaeg/utility-mrag  
 **Area**: Information Retrieval  
 **Keywords**: Multimodal RAG, Visual Evidence Selection, Information Gain, Lightweight Surrogate Models, Retrieval Reranking  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/](https://en.papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/)  
 
 ## TL;DR
 This paper shifts multimodal RAG image selection from "semantic similarity ranking" to "utility estimation of helpfulness for final answers." By utilizing lightweight multimodal surrogate models to efficiently predict evidence helpfulness, it simultaneously improves response quality and inference efficiency on MRAG-Bench and Visual-RAG.

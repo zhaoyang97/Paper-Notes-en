@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00b8028781aaeeab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/his-gpt_towards_3d_human-in-scene_multimodal_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/his-gpt_towards_3d_human-in-scene_multimodal_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # HIS-GPT: Towards 3D Human-In-Scene Multimodal Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12955](https://arxiv.org/abs/2503.12955)  
 **Code**: [ZJHTerry18/HumanInScene](https://github.com/ZJHTerry18/HumanInScene)  
 **Area**: Human Understanding  
-**Keywords**: human-in-scene understanding, 3D multimodal, large language models, human motion, QA benchmark
+**Keywords**: human-in-scene understanding, 3D multimodal, large language models, human motion, QA benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/his-gpt_towards_3d_human-in-scene_multimodal_understanding/](https://en.papernotes.org/ICCV2025/human_understanding/his-gpt_towards_3d_human-in-scene_multimodal_understanding/)  
 
 ## TL;DR
 

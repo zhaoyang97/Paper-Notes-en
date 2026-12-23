@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fd5c1a53774350fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/flashmesh_faster_and_better_autoregressive_mesh_synthesis_via_structured_specula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/flashmesh_faster_and_better_autoregressive_mesh_synthesis_via_structured_specula/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashMesh: Faster and Better Autoregressive Mesh Synthesis via Structured Speculation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fd5c1a53774350fc
 **Code**: Not open-sourced (No repository link provided in the paper)  
 **Area**: 3D Generation & Editing  
 **Keywords**: Autoregressive mesh synthesis, speculative decoding, Hourglass Transformer, parallel decoding, geometric consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/flashmesh_faster_and_better_autoregressive_mesh_synthesis_via_structured_specula/](https://en.papernotes.org/CVPR2026/3d_generation/flashmesh_faster_and_better_autoregressive_mesh_synthesis_via_structured_specula/)  
 
 ## TL;DR
 FlashMesh adapts "speculative decoding" from large language models to autoregressive mesh generation. By designing a predict–correct–verify framework tailored for the hierarchical structure of the Hourglass Transformer, the model predicts multiple tokens in parallel per step with geometric error correction. It achieves approximately 2× inference speedup on Meshtron-2B while reducing the Chamfer Distance from 0.092 to 0.089.

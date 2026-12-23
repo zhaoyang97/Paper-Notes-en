@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f987a0d39a04b00e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldEdit: Towards Open-World Image Editing with a Knowledge-Informed Benchmark
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview / Project Page](https://arxiv.org/abs/2026.worldedit) (Note: No arXiv ID in cache, refer to project page)  
 **Code**: Available on Project Page  
 **Area**: Diffusion Models / Image Editing / Multimodal VLM  
-**Keywords**: Open-world editing, Implicit instructions, Causal reasoning, Dataset and benchmark, Reinforcement learning rewards
+**Keywords**: Open-world editing, Implicit instructions, Causal reasoning, Dataset and benchmark, Reinforcement learning rewards  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/](https://en.papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/)  
 
 ## TL;DR
 Addressing implicit editing instructions that provide causes without results (e.g., "throw a ball at a cactus"), this paper constructs WorldEdit, an 11k high-quality dataset emphasizing real-world causal transformations, along with the WorldEdit-Test benchmark. By employing a two-stage fine-tuning of Bagel via "CoT Supervised Fine-Tuning + Flow-GRPO Reinforcement Learning (including inverse causal verification reward)," the authors elevate open-source causal editing performance to levels near GPT-4o and Nano-Banana.

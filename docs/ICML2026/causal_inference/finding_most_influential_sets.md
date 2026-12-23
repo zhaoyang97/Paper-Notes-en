@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 115e56699b4e1746
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding Most Influential Sets
 
 **Conference**: ICML2026  
@@ -23,6 +26,7 @@ content_hash: 115e56699b4e1746
 **Code**: https://github.com/nk027/findingMIS  
 **Area**: Causal Inference / Data Attribution / Influence Diagnostics / Combinatorial Optimization  
 **Keywords**: Most Influential Sets (MIS), Leave-set-out, Linear-fractional Optimization, Dinkelbach’s Method, Partially Linear Models, Neyman Orthogonality  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/](https://en.papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/)  
 
 ## TL;DR
 Finding the size-$k$ subset whose removal maximizes the change in a specific estimator (Most Influential Set, MIS) originally required exhaustive search over $\binom{n}{k}$ subsets, which is computationally intractable. This paper proves that as long as the leave-set-out effect can be expressed in a **linear-fractional** form, MIS selection collapses into a sequence of "top-$k$ selection" subproblems. Utilizing Dinkelbach’s method, the approach achieves $\mathcal{O}(n)$ per iteration with finite-step termination, providing full theoretical guarantees ranging from "exact optimality for fixed inputs" to "statistical recovery of the oracle set" within partially linear models.

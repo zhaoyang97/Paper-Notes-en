@@ -17,6 +17,9 @@ tags:
 - Predictor-Corrector Sampling
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uniform Diffusion Models revisited: Leave-One-Out Denoiser and Absorbing State Reformulation
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=JJGRXH8cyk](https://openreview.net/forum?id=JJGRXH8cyk)  
 **Code**: [https://github.com/samsongourevitch/rev_udm](https://github.com/samsongourevitch/rev_udm)  
 **Area**: Image Generation  
-**Keywords**: Discrete Diffusion Models, Uniform Diffusion Models, Leave-One-Out Denoiser, Absorbing State Reformulation, Predictor-Corrector Sampling
+**Keywords**: Discrete Diffusion Models, Uniform Diffusion Models, Leave-One-Out Denoiser, Absorbing State Reformulation, Predictor-Corrector Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/](https://en.papernotes.org/NeurIPS2026/image_generation/uniform_diffusion_models_revisited_leave-one-out_denoiser_and_absorbing_state_re/)  
 
 ## TL;DR
 This paper demonstrates that the standard bridge plug-in parameterization of Uniform Diffusion Models (UDMs) minimizes the ELBO towards a leave-one-out posterior rather than the conventional denoising posterior, establishes exact closed-form bidirectional conversions to decouple parameterization from training losses, and introduces an absorbing state reformulation (AUDM/ReAUDM) that achieves MDM-level generative quality while preserving UDM joint laws.

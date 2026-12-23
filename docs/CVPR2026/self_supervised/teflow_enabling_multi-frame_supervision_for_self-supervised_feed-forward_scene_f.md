@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f482f216ada78f6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeFlow: Enabling Multi-frame Supervision for Self-Supervised Feed-forward Scene Flow Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19053](https://arxiv.org/abs/2602.19053)  
 **Code**: [github.com/KTH-RPL/OpenSceneFlow](https://github.com/KTH-RPL/OpenSceneFlow)  
 **Area**: Self-supervised learning / Autonomous driving  
-**Keywords**: Scene flow, self-supervised, multi-frame supervision, temporal ensemble, feed-forward network, point cloud
+**Keywords**: Scene flow, self-supervised, multi-frame supervision, temporal ensemble, feed-forward network, point cloud  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/](https://en.papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/)  
 
 ## TL;DR
 

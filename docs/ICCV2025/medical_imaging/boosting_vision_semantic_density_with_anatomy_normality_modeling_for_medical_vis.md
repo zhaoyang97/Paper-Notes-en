@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18e01fe2b43b2a43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/boosting_vision_semantic_density_with_anatomy_normality_modeling_for_medical_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/boosting_vision_semantic_density_with_anatomy_normality_modeling_for_medical_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Vision Semantic Density with Anatomy Normality Modeling for Medical Vision-language Pre-training
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.03742](https://arxiv.org/abs/2508.03742)  
 **Code**: [alibaba-damo-academy/ViSD-Boost](https://github.com/alibaba-damo-academy/ViSD-Boost)  
 **Area**: Medical Imaging / Vision-Language Pre-training
-**Keywords**: vision-language pre-training, semantic density, anatomy normality, VQ-VAE, zero-shot diagnosis
+**Keywords**: vision-language pre-training, semantic density, anatomy normality, VQ-VAE, zero-shot diagnosis  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/boosting_vision_semantic_density_with_anatomy_normality_modeling_for_medical_vis/](https://en.papernotes.org/ICCV2025/medical_imaging/boosting_vision_semantic_density_with_anatomy_normality_modeling_for_medical_vis/)  
 
 ## TL;DR
 

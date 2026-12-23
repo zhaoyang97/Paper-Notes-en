@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a5742be79245dd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhanced Contrastive Learning with Multi-view Longitudinal Data for Chest X-ray Report Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20056](https://arxiv.org/abs/2502.20056)  
 **Code**: [https://github.com/mk-runner/MLRG](https://github.com/mk-runner/MLRG)  
 **Area**: Medical Image  
-**Keywords**: Radiology Report Generation, Multi-view Longitudinal Data, Contrastive Learning, Missing Data Handling, Chest X-ray
+**Keywords**: Radiology Report Generation, Multi-view Longitudinal Data, Contrastive Learning, Missing Data Handling, Chest X-ray  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/](https://en.papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/)  
 
 ## TL;DR
 This paper proposes MLRG, a two-stage framework that integrates the spatial information of current multi-view images and the temporal information of historical longitudinal data during vision-language pre-training via multi-view longitudinal contrastive learning. It flexibly handles missing patient prior knowledge using tokenized absence encoding, achieving a 2.3% improvement in BLEU-4 on MIMIC-CXR and a 5.5% improvement in F1 on MIMIC-ABN.

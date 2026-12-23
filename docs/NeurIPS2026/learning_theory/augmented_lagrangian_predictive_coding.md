@@ -16,6 +16,9 @@ tags:
 - credit assignment
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Augmented Lagrangian Predictive Coding
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=CBiJrxWtct](https://openreview.net/forum?id=CBiJrxWtct)  
 **Paper**: [https://arxiv.org/abs/2605.31022](https://arxiv.org/abs/2605.31022)  
 **Area**: Learning Theory  
-**Keywords**: predictive coding, augmented Lagrangian, method of multipliers, local learning, credit assignment
+**Keywords**: predictive coding, augmented Lagrangian, method of multipliers, local learning, credit assignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/](https://en.papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/)  
 
 ## TL;DR
 By framing predictive coding within the augmented Lagrangian method of multipliers and accumulating prediction errors into layer-local dual variables, PC-ALM enables ballistic credit propagation that matches backpropagation across all depth-width regimes under a matched inference budget.

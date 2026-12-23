@@ -15,10 +15,14 @@ date: 2026-05-08
 content_hash: 2c4cc95f3ac03dbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Clashing Teaching in Graphs: Algorithms, Complexity, and Bounds
 
 **Conference**: ICLR 2026  
-**arXiv**: [2602.00657](https://arxiv.org/abs/2602.00657)
+**arXiv**: [2602.00657](https://arxiv.org/abs/2602.00657)  
+**Web**: [https://en.papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/](https://en.papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/)  
 
 **Area**: Learning Theory/Machine Teaching  
 **Keywords**: Non-Clashing Teaching, Graph Concept Classes, FPT Algorithms, Teaching Dimension, Combinatorial Complexity, Parameterized Complexity

@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 549ea96342b3d2f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Functional Transform-Based Low-Rank Tensor Factorization for Multi-Dimensional Data Recovery
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Low-level vision / Data recovery  
-**Keywords**: Low-rank tensor factorization, Implicit Neural Representation, Video frame interpolation, Multispectral image super-resolution, Continuous transform
+**Keywords**: Low-rank tensor factorization, Implicit Neural Representation, Video frame interpolation, Multispectral image super-resolution, Continuous transform  
+**Web**: [https://en.papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/](https://en.papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/)  
 
 ## TL;DR
 

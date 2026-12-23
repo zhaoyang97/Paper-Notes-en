@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bd633f5dc635cbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/core_conflict-oriented_reasoning_for_general_multimodal_manipulation_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/core_conflict-oriented_reasoning_for_general_multimodal_manipulation_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORE: Conflict-Oriented Reasoning for General Multimodal Manipulation Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03066](https://arxiv.org/abs/2606.03066)  
 **Code**: https://github.com/shen8424/CORE  
 **Area**: AIGC Detection / Multimodal Misinformation / MLLM Reasoning  
-**Keywords**: Conflict reasoning, Multimodal forgery detection, MLLM fine-tuning, Conceptual boundary, Few-shot generalization
+**Keywords**: Conflict reasoning, Multimodal forgery detection, MLLM fine-tuning, Conceptual boundary, Few-shot generalization  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/core_conflict-oriented_reasoning_for_general_multimodal_manipulation_detection/](https://en.papernotes.org/ICML2026/aigc_detection/core_conflict-oriented_reasoning_for_general_multimodal_manipulation_detection/)  
 
 ## TL;DR
 This work redefines "multimodal fake news detection" as a task of "explicitly capturing conflicts between modalities or with world knowledge." The authors construct CAC, a corpus of 14k samples with fine-grained conflict annotations, and propose the CORE framework. CORE reshapes the conceptual boundaries of MLLMs through Conflict-Perception Training (CPT), enabling the model to significantly outperform dedicated SOTA methods on four datasets (DGM4, MDSM, MMFakeBench, NewsCLIPpings) using only 100–750 samples.

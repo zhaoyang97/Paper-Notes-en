@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b9f00fbb24aad118
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/dgprm_dynamic_process_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/dgprm_dynamic_process_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic and Generalizable Process Reward Modeling (DG-PRM)
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: b9f00fbb24aad118
 **Code**: Not publicly available  
 **Area**: LLM Reasoning/Reward Modeling  
 **Keywords**: process reward model, reward tree, Pareto dominance, LLM-as-judge, dynamic evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/dgprm_dynamic_process_reward/](https://en.papernotes.org/ACL2025/llm_reasoning/dgprm_dynamic_process_reward/)  
 
 ## TL;DR
 

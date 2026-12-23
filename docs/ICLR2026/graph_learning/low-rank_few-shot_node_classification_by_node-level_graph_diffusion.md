@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4461415873ff561d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Rank Few-Shot Node Classification by Node-Level Graph Diffusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4461415873ff561d
 **Code**: [https://github.com/Statistical-Deep-Learning/LR-FGDM](https://github.com/Statistical-Deep-Learning/LR-FGDM)  
 **Area**: Graph Learning / Few-Shot Node Classification / Graph Diffusion Generation  
 **Keywords**: Few-Shot Node Classification, Graph Diffusion Model, Latent Diffusion, Low-Rank Regularization, Transductive Classifier  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/](https://en.papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/)  
 
 ## TL;DR
 This work utilizes a node-level graph diffusion model, FGDM, to synthesize "realistic" support set nodes and their edges for augmenting few-shot tasks. It further incorporates a low-rank transductive classifier—inspired by the Low-Frequency Property (LFP) and backed by generalization bounds—to resist diffusion noise, achieving SOTA performance in few-shot node classification.

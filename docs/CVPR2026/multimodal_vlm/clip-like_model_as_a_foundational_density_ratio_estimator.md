@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45145a839a8440ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIP-like Model as a Foundational Density Ratio Estimator
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.22881](https://arxiv.org/abs/2506.22881)  
 **Code**: https://github.com/fumiyauchiyama/CLIP_Density_Ratio (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Density Ratio Estimation, Contrastive Learning, Importance Weighting, KL Divergence, Data Selection
+**Keywords**: Density Ratio Estimation, Contrastive Learning, Importance Weighting, KL Divergence, Data Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/](https://en.papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/)  
 
 ## TL;DR
 This paper reinterprets contrastively trained vision-language models like CLIP/SigLIP as "off-the-shelf density ratio estimators." The similarity scores implicitly optimized by contrastive objectives are shown to be proportional to log-density ratios. This enables two training-free capabilities: single-prompt importance-weighted pre-training (F1 gain up to +7 points) and image-text KL divergence estimation (measuring semantic diversity for data filtering, achieving results comparable to LAION2B filtering).

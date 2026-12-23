@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a87b16ed3d6383a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nemotron-Research-Tool-N1: Exploring Tool-Using Language Models with Reinforced Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a87b16ed3d6383a0
 **Code**: Open-sourced (NVIDIA)  
 **Area**: LLM Agent / Tool Use / Reinforcement Learning  
 **Keywords**: Tool calling, Rule-based RL, GRPO, Reasoning, Binary reward, BFCL  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/](https://en.papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/)  
 
 ## TL;DR
 By using a binary reward that only checks "format compliance + precise tool-calling match" for R1-style GRPO training, the authors trained Qwen2.5-7B/14B into tool-calling reasoning models that outperform GPT-4o without any distilled reasoning trajectories.

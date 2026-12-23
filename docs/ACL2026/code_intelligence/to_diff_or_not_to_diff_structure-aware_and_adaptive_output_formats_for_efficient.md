@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4085de429fcc297f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/to_diff_or_not_to_diff_structure-aware_and_adaptive_output_formats_for_efficient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/to_diff_or_not_to_diff_structure-aware_and_adaptive_output_formats_for_efficient/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Diff or Not to Diff? Structure-Aware and Adaptive Output Formats for Efficient LLM-based Code Editing
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.27296](https://arxiv.org/abs/2604.27296)  
 **Code**: https://github.com/nju-websoft/AdaEdit  
 **Area**: Code Intelligence / LLM Code Editing / Edit Format Learning  
-**Keywords**: Code editing, structural diff, AdaEdit, AST, low-latency generation
+**Keywords**: Code editing, structural diff, AdaEdit, AST, low-latency generation  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/to_diff_or_not_to_diff_structure-aware_and_adaptive_output_formats_for_efficient/](https://en.papernotes.org/ACL2026/code_intelligence/to_diff_or_not_to_diff_structure-aware_and_adaptive_output_formats_for_efficient/)  
 
 ## TL;DR
 This paper treats the "output format" of LLM code editing as a training objective. It proposes BlockDiff, FuncDiff, and an adaptive format selection strategy, AdaEdit. The approach achieves accuracy close to full-code generation while reducing latency and output token costs by over 30% in long-code editing scenarios.

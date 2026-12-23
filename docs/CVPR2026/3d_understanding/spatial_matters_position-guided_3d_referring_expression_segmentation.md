@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bdef93d92717e54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/spatial_matters_position-guided_3d_referring_expression_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/spatial_matters_position-guided_3d_referring_expression_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Matters: Position-Guided 3D Referring Expression Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Spatial_Matters_Position-Guided_3D_Referring_Expression_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/LiJiaBei-7/Position3D  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Referring Expression Segmentation, Spatial Relationship Modeling, Deformable Attention, Point Clouds, Query Generation
+**Keywords**: 3D Referring Expression Segmentation, Spatial Relationship Modeling, Deformable Attention, Point Clouds, Query Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/spatial_matters_position-guided_3d_referring_expression_segmentation/](https://en.papernotes.org/CVPR2026/3d_understanding/spatial_matters_position-guided_3d_referring_expression_segmentation/)  
 
 
 ## TL;DR

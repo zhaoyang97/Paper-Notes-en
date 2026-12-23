@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 936060813a64b579
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/dynamicvggt_learning_dynamic_point_maps_for_4d_scene_reconstruction_in_autonomou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/dynamicvggt_learning_dynamic_point_maps_for_4d_scene_reconstruction_in_autonomou/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynamicVGGT: Learning Dynamic Point Maps for 4D Scene Reconstruction in Autonomous Driving
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 936060813a64b579
 **Code**: None  
 **Area**: Autonomous Driving  
 **Keywords**: 4D Scene Reconstruction, Dynamic Point Maps, Feed-forward 3D Foundation Models, Temporal Attention, Dynamic Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/dynamicvggt_learning_dynamic_point_maps_for_4d_scene_reconstruction_in_autonomou/](https://en.papernotes.org/CVPR2026/autonomous_driving/dynamicvggt_learning_dynamic_point_maps_for_4d_scene_reconstruction_in_autonomou/)  
 
 ## TL;DR
 DynamicVGGT extends the static feed-forward 3D model VGGT to dynamic 4D reconstruction. By utilizing "Dynamic Point Maps" to predict point clouds for current and future frames within a unified learned coordinate system, combined with a parallel motion-aware temporal attention branch and a velocity-supervised dynamic 3D Gaussian head, it reconstructs temporally consistent dynamic driving scenes on Waymo and KITTI using only image inputs without camera parameters or dense annotations.

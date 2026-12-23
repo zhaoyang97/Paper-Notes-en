@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 78d062db27d6e8c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3-Model Speculative Decoding (PyramidSD)
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12966](https://arxiv.org/abs/2510.12966)  
 **Code**: None  
 **Area**: LLM Efficiency
-**Keywords**: speculative decoding, multi-model cascade, fuzzy acceptance criterion, LLM inference optimization
+**Keywords**: speculative decoding, multi-model cascade, fuzzy acceptance criterion, LLM inference optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/)  
 
 ## TL;DR
 PyramidSD introduces a three-tier pyramid decoding architecture by inserting an intermediate "qualifier" model between the draft model ($M_D$) and target model ($M_T$) in standard speculative decoding. The method exploits the natural entropy gradient across model scales within a model family to hierarchically filter tokens, and employs a fuzzy acceptance criterion to relax the matching threshold, achieving up to 1.91× speedup (reaching 124 tok/s on an RTX 4090).

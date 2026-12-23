@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39b0db4564c33b33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/explain_the_flag_contextualizing_hate_speech_beyond_censorship/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/explain_the_flag_contextualizing_hate_speech_beyond_censorship/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explain the Flag: Contextualizing Hate Speech Beyond Censorship
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14970](https://arxiv.org/abs/2604.14970)  
 **Code**: [GitHub](https://github.com/ails-lab/detoex)  
 **Area**: Social Computing / Hate Speech  
-**Keywords**: Hate speech detection, explainability, multilingual vocabulary, contextualized explanation, hybrid systems
+**Keywords**: Hate speech detection, explainability, multilingual vocabulary, contextualized explanation, hybrid systems  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/explain_the_flag_contextualizing_hate_speech_beyond_censorship/](https://en.papernotes.org/ACL2026/social_computing/explain_the_flag_contextualizing_hate_speech_beyond_censorship/)  
 
 ## TL;DR
 This paper proposes a hybrid approach combining LLMs with manually curated vocabularies in three languages (English, French, and Greek) to detect and explain hate speech. The "term pipeline" identifies inherently derogatory terms through vocabulary matching and LLM semantic disambiguation, while the "no-term pipeline" employs LLMs to detect group-targeted content; both are integrated to generate evidence-based explanations.

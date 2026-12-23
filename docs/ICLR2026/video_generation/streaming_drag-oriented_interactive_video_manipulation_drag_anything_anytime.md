@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b65a74919c9f5c4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Drag-Oriented Interactive Video Manipulation: Drag Anything, Anytime!
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UtL0hIjENO](https://openreview.net/forum?id=UtL0hIjENO)  
 **Code**: https://github.com/junbao-zhou/DragStream  
 **Area**: Video Generation / Interactive Video Editing / Diffusion Models  
-**Keywords**: Streaming Video Generation, Dragging Operations, Autoregressive Diffusion, Training-free, Latent Space Drift
+**Keywords**: Streaming Video Generation, Dragging Operations, Autoregressive Diffusion, Training-free, Latent Space Drift  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/](https://en.papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/)  
 
 ## TL;DR
 This paper introduces the REVEL task—allowing users to "drag anything, anytime" during the streaming generation of autoregressive video diffusion models—and proposes DragStream, a training-free method that suppresses latent space drift caused by dragging accumulation via "Adaptive Distribution Self-Rectification" and mitigates context frame interference via "Spatio-Frequency Selective Optimization."

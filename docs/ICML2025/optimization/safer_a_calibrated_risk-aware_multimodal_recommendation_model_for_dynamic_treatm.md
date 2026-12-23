@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e4003d4e0197052d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/safer_a_calibrated_risk-aware_multimodal_recommendation_model_for_dynamic_treatm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/safer_a_calibrated_risk-aware_multimodal_recommendation_model_for_dynamic_treatm/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAFER: A Calibrated Risk-Aware Multimodal Recommendation Model for Dynamic Treatment Regimes
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06649](https://arxiv.org/abs/2506.06649)  
 **Code**: [yishanssss/SAFER](https://github.com/yishanssss/SAFER)  
 **Area**: Medical Imaging  
-**Keywords**: Dynamic Treatment Regimes (DTR), Multimodal Fusion, Uncertainty Quantification, Conformal Prediction, Sepsis, EHR
+**Keywords**: Dynamic Treatment Regimes (DTR), Multimodal Fusion, Uncertainty Quantification, Conformal Prediction, Sepsis, EHR  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/safer_a_calibrated_risk-aware_multimodal_recommendation_model_for_dynamic_treatm/](https://en.papernotes.org/ICML2025/optimization/safer_a_calibrated_risk-aware_multimodal_recommendation_model_for_dynamic_treatm/)  
 
 ## TL;DR
 

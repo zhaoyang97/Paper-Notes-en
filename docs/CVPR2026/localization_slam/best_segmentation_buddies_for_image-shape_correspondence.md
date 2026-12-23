@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7a4fa0c7fd84b49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Best Segmentation Buddies for Image-Shape Correspondence
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.18193](https://arxiv.org/abs/2605.18193)  
 **Code**: https://threedle.github.io/bsb/ (Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Image-shape correspondence, cross-modal matching, feature distillation, zero-shot segmentation, Best Buddies
+**Keywords**: Image-shape correspondence, cross-modal matching, feature distillation, zero-shot segmentation, Best Buddies  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/](https://en.papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/)  
 
 ## TL;DR
 This paper proposes Best Segmentation Buddies (BSB), which relaxes the hard "pixel-vertex mutual nearest neighbor" constraint—almost impossible to satisfy between images and 3D meshes—into a "segment-level mutual nearest neighbor." This allows matching a clicked semantic part from an in-the-wild image to its corresponding part on an untextured 3D mesh in an unannotated, zero-training manner.

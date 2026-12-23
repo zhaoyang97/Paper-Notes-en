@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48d5a0a00d072bc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structuring The Future: Diffusion LLM Speculative Decoding via Calibrated Draft Graphs
 
 **Conference**: ICML2026  
 **arXiv**: [2509.18085](https://arxiv.org/abs/2509.18085)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency  
-**Keywords**: Diffusion Language Models, Speculative Decoding, Directed Draft Graphs, Lossless Acceleration, Offline Calibration
+**Keywords**: Diffusion Language Models, Speculative Decoding, Directed Draft Graphs, Lossless Acceleration, Offline Calibration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/](https://en.papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/)  
 
 ## TL;DR
 Spiffy adapts speculative decoding for Diffusion Language Models (dLLMs): instead of training a separate draft model, it utilizes the target model's own distribution for "auto-speculation." It organizes multi-step denoising states into a **Directed Draft Graph** and maximizes the acceptance rate using an offline-calibrated graph structure. This achieves up to a 8.6× reduction in model forward passes and a 6.3× speedup in token throughput on LLaDA / Dream / SDAR, while provably maintaining lossless output distributions.

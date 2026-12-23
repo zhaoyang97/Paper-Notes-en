@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ba5056a0c26cea5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/) for clean math rendering, diagrams, and cross-venue search.
+
 # HSEmotion Team at ABAW-10 Competition: Facial Expression Recognition, Valence-Arousal Estimation, Action Unit Detection and Fine-Grained Violence Classification
 
 **Conference**: CVPR 2025 (Workshop)  
 **arXiv**: [2603.12693](https://arxiv.org/abs/2603.12693)  
 **Code**: [EmotiEffLib](https://github.com/sb-ai-lab/EmotiEffLib) / [VD](https://github.com/kdtsypliakova/ABAW-10-Violence-Detection)  
 **Area**: Facial Expression Recognition / Affective Computing  
-**Keywords**: Facial Expression Recognition, Valence-Arousal Estimation, Action Unit Detection, Violence Detection, EfficientNet, MLP
+**Keywords**: Facial Expression Recognition, Valence-Arousal Estimation, Action Unit Detection, Violence Detection, EfficientNet, MLP  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/](https://en.papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/)  
 
 ## TL;DR
 The HSEmotion team proposed a lightweight pipeline for the ABAW-10 competition: using pre-trained EfficientNet to extract facial embeddings, combined with MLP + GLA (Generalized Logit Adjustment) + sliding window smoothing. It significantly outperformed the official baselines on all four tasks (EXPR/VA/AU/VD), among which the violence detection task achieved a macro F1 of 0.783 using ConvNeXt-T + TCN.

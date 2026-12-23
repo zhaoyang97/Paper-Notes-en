@@ -14,12 +14,16 @@ tags:
 content_hash: 1f129f2199047be8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/regmi_refreshable_gradient-matched_distilled_images_for_class-incremental_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/regmi_refreshable_gradient-matched_distilled_images_for_class-incremental_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReGMI: Refreshable Gradient-Matched Distilled Images for Class-Incremental Learning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.06853](https://arxiv.org/abs/2612.06853)  
 **Area**: Model Compression  
 **Keywords**: class-incremental learning, dataset distillation, gradient matching, LoRA, exemplar replay  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/regmi_refreshable_gradient-matched_distilled_images_for_class-incremental_learni/](https://en.papernotes.org/AAAI2027/model_compression/regmi_refreshable_gradient-matched_distilled_images_for_class-incremental_learni/)  
 
 ## TL;DR
 

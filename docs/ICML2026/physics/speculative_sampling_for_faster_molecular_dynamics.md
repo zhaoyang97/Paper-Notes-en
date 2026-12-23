@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a648978ea2c7afbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speculative Sampling for Faster Molecular Dynamics
 
 **Conference**: ICML2026  
 **arXiv**: [2606.02455](https://arxiv.org/abs/2606.02455)  
 **Code**: https://github.com/facebookresearch/LSD  
 **Area**: Scientific Computing / Molecular Dynamics / Machine Learning Interatomic Potentials (MLIP)  
-**Keywords**: Speculative Sampling, Langevin Dynamics, MLIP Acceleration, Reflection-Maximal Coupling, Parallel Verification
+**Keywords**: Speculative Sampling, Langevin Dynamics, MLIP Acceleration, Reflection-Maximal Coupling, Parallel Verification  
+**Web**: [https://en.papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/](https://en.papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/)  
 
 ## TL;DR
 This paper transfers speculative sampling from language models to second-order Langevin molecular dynamics, proposing LSD: serial extrapolation using a fast draft potential and parallel verification using a slow target potential. By ensuring trajectory distributions strictly match the target model through reflection-maximal coupling, it achieves 3–9× lossless speedup on systems such as FCC copper.

@@ -15,6 +15,9 @@ date: 2026-10-27
 content_hash: 72a8958ad878f1dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Training Targets, Architectures and Data Quality for Universal Speech Enhancement
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 72a8958ad878f1dd
 **OpenReview**: [https://openreview.net/forum?id=RvRtBJQkGQ](https://openreview.net/forum?id=RvRtBJQkGQ)  
 **Code**: [https://huggingface.co/nvidia/RE-USE](https://huggingface.co/nvidia/RE-USE)  
 **Area**: Audio & Speech
-**Keywords**: universal speech enhancement, dereverberation target, distortion-perception tradeoff, data quality curation, Mamba
+**Keywords**: universal speech enhancement, dereverberation target, distortion-perception tradeoff, data quality curation, Mamba  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/](https://en.papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/)  
 
 ## TL;DR
 

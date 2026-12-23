@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8aa517f80d0f8136
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computer Agent Arena: Toward Human-Centric Evaluation and Analysis of Computer-Use Agents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8aa517f80d0f8136
 **Code**: [https://github.com/xlang-ai/computer-agent-arena](https://github.com/xlang-ai/computer-agent-arena)  
 **Area**: LLM Evaluation / Computer-Use Agent  
 **Keywords**: Computer-Use Agent, Human Preference Evaluation, Elo Leaderboard, Bradley-Terry, Error Analysis, OSWorld  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/](https://en.papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/)  
 
 ## TL;DR
 The "human blind voting + Elo ranking" paradigm from Chatbot Arena is ported to Computer-Use Agents (CUA): two anonymous CUAs execute user-provided tasks in parallel within real cloud desktop environments. Users provide pairwise preference votes on execution trajectories, revealing ranking flips and behavioral-level errors that static benchmarks (e.g., OSWorld) fail to detect.

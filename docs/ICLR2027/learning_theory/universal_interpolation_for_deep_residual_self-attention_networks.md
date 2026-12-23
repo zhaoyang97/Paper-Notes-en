@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 627516301348e780
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal interpolation for deep residual self-attention networks
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 627516301348e780
 **OpenReview**: [https://openreview.net/forum?id=u02SERBXpM](https://openreview.net/forum?id=u02SERBXpM)  
 **Code**: [https://github.com/sibyllema/attention_universality](https://github.com/sibyllema/attention_universality)  
 **Area**: Learning Theory  
-**Keywords**: universal interpolation, residual self-attention, Lie algebra rank, looped transformers, geometric control theory
+**Keywords**: universal interpolation, residual self-attention, Lie algebra rank, looped transformers, geometric control theory  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/](https://en.papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/)  
 
 ## TL;DR
 Using geometric control theory and Lie-algebra rank conditions, this paper proves that only two frozen Gaussian-initialized single-head noncausal residual softmax self-attention blocks suffice for universal interpolation across arbitrary batch sizes and sequence lengths at both continuous and finite depth, while establishing an exact first-token linear obstruction for causal attention whenever batch size exceeds token dimension.

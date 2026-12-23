@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f490e1a0eeaec54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/beyond_caption-based_queries_for_video_moment_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/beyond_caption-based_queries_for_video_moment_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Caption-Based Queries for Video Moment Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02363](https://arxiv.org/abs/2603.02363)  
 **Code**: Yes (Project page provides code, models, and data)  
 **Area**: Object Detection  
-**Keywords**: Video Moment Retrieval, Search Query Generalization, DETR Decoder Query Collapse, Multi-moment Retrieval, Query Under-specification
+**Keywords**: Video Moment Retrieval, Search Query Generalization, DETR Decoder Query Collapse, Multi-moment Retrieval, Query Under-specification  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/beyond_caption-based_queries_for_video_moment_retrieval/](https://en.papernotes.org/CVPR2026/object_detection/beyond_caption-based_queries_for_video_moment_retrieval/)  
 
 ## TL;DR
 

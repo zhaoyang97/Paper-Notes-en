@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae716ee50620b5ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/expseek_self-triggered_experience_seeking_for_web_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/expseek_self-triggered_experience_seeking_for_web_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpSeek: Self-Triggered Experience Seeking for Web Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.08605](https://arxiv.org/abs/2601.08605)  
 **Code**: [https://github.com/WYRipple/ExpSeek](https://github.com/WYRipple/ExpSeek)  
 **Area**: LLM Agent  
-**Keywords**: Web Agent, Experience Intervention, Entropy Trigger, Proactive Guidance Seeking, Multi-turn Interaction
+**Keywords**: Web Agent, Experience Intervention, Entropy Trigger, Proactive Guidance Seeking, Multi-turn Interaction  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/expseek_self-triggered_experience_seeking_for_web_agents/](https://en.papernotes.org/ACL2026/llm_agent/expseek_self-triggered_experience_seeking_for_web_agents/)  
 
 ## TL;DR
 

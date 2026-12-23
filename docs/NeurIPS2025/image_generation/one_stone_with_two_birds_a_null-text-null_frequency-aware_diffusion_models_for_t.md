@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2729782ce5368285
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Stone with Two Birds: A Null-Text-Null Frequency-Aware Diffusion Models for Text-Guided Image Inpainting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08273](https://arxiv.org/abs/2510.08273)  
 **Code**: [GitHub](https://github.com/htyjers/NTN-Diff)  
 **Area**: Diffusion Models / Image Inpainting
-**Keywords**: Text-guided image inpainting, frequency-aware, null-text denoising, diffusion models, semantic consistency
+**Keywords**: Text-guided image inpainting, frequency-aware, null-text denoising, diffusion models, semantic consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/](https://en.papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/)  
 
 ## TL;DR
 

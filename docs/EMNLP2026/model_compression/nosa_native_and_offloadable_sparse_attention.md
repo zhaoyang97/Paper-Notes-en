@@ -14,13 +14,17 @@ tags:
 content_hash: c20753a96bf036e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # NOSA: Native and Offloadable Sparse Attention
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.279.pdf)  
 **Code**: [https://github.com/thunlp/NOSA](https://github.com/thunlp/NOSA)  
 **Area**: Model Compression  
-**Keywords**: Sparse Attention, KV Cache Offloading, Locality Constraint, Algorithm-System Co-Design, Long-Context Inference
+**Keywords**: Sparse Attention, KV Cache Offloading, Locality Constraint, Algorithm-System Co-Design, Long-Context Inference  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/](https://en.papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/)  
 
 ## TL;DR
 Addressing the severe training-inference mismatch of training-free KV offloading and the communication-bound PCIe bottleneck of unconstrained trainable sparse attention, NOSA introduces a natively offloadable sparse attention mechanism with a theoretical locality lower bound alongside a co-designed inference system NOSI, achieving up to 5.04× decoding throughput speedup while maintaining lossless long-generation quality.

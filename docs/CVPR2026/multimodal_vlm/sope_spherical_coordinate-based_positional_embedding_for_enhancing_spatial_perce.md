@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4f7e437fcf719e67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sope_spherical_coordinate-based_positional_embedding_for_enhancing_spatial_perce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sope_spherical_coordinate-based_positional_embedding_for_enhancing_spatial_perce/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoPE: Spherical Coordinate-Based Positional Embedding for Enhancing Spatial Perception of 3D LVLMs
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.22716](https://arxiv.org/abs/2602.22716)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: positional embedding, 3D LVLM, spherical coordinates, RoPE, point cloud, spatial perception
+**Keywords**: positional embedding, 3D LVLM, spherical coordinates, RoPE, point cloud, spatial perception  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sope_spherical_coordinate-based_positional_embedding_for_enhancing_spatial_perce/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sope_spherical_coordinate-based_positional_embedding_for_enhancing_spatial_perce/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 80e6111045d9b404
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/one_model_many_budgets_elastic_latent_interfaces_for_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/one_model_many_budgets_elastic_latent_interfaces_for_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Model, Many Budgets: Elastic Latent Interfaces for Diffusion Transformers
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.12245](https://arxiv.org/abs/2603.12245)  
 **Code**: [snap-research/elit](https://snap-research.github.io/elit)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Transformer, Elastic Inference, Latent Interface, Adaptive Computation, Multi-budget Model, Cross-attention
+**Keywords**: Diffusion Transformer, Elastic Inference, Latent Interface, Adaptive Computation, Multi-budget Model, Cross-attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/one_model_many_budgets_elastic_latent_interfaces_for_diffusion_transformers/](https://en.papernotes.org/CVPR2026/image_generation/one_model_many_budgets_elastic_latent_interfaces_for_diffusion_transformers/)  
 
 ## TL;DR
 

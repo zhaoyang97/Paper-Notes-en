@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85571151be08bb74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/tvc_mitigating_visual_forgetting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/tvc_mitigating_visual_forgetting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Visual Forgetting via Take-along Visual Conditioning for Multi-modal Long CoT Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.13360](https://arxiv.org/abs/2503.13360)  
 **Code**: [TVC Project Page](https://sun-hailong.github.io/projects/TVC)  
 **Area**: Multimodal Reasoning  
-**Keywords**: Visual Forgetting, Take-along Visual Conditioning, Long CoT Reasoning, Dynamic Visual Reaffirmation, Periodic Visual Calibration
+**Keywords**: Visual Forgetting, Take-along Visual Conditioning, Long CoT Reasoning, Dynamic Visual Reaffirmation, Periodic Visual Calibration  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/tvc_mitigating_visual_forgetting/](https://en.papernotes.org/ACL2025/vlm_reasoning/tvc_mitigating_visual_forgetting/)  
 
 ## TL;DR
 

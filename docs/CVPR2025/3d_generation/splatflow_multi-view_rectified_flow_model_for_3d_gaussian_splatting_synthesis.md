@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8398c978ceee56c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/splatflow_multi-view_rectified_flow_model_for_3d_gaussian_splatting_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/splatflow_multi-view_rectified_flow_model_for_3d_gaussian_splatting_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplatFlow: Multi-View Rectified Flow Model for 3D Gaussian Splatting Synthesis
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 8398c978ceee56c1
 **Code**: [Project Page](https://gohyojun15.github.io/SplatFlow/)  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D Gaussian Splatting, Rectified Flow Model, Text-to-3D Generation, 3D Editing, Multi-View Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/splatflow_multi-view_rectified_flow_model_for_3d_gaussian_splatting_synthesis/](https://en.papernotes.org/CVPR2025/3d_generation/splatflow_multi-view_rectified_flow_model_for_3d_gaussian_splatting_synthesis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8684ad98bdd867a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/reading_recognition_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/reading_recognition_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reading Recognition in the Wild
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24848](https://arxiv.org/abs/2505.24848)  
 **Code**: [Project Aria](https://www.projectaria.com/datasets/reading-in-the-wild/)  
 **Area**: Multimodal VLM
-**Keywords**: Reading recognition, wearable devices, multimodal fusion, eye tracking, egocentric vision
+**Keywords**: Reading recognition, wearable devices, multimodal fusion, eye tracking, egocentric vision  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/reading_recognition_in_the_wild/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/reading_recognition_in_the_wild/)  
 
 ## TL;DR
 

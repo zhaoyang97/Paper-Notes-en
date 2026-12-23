@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 94f4988052078c73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/safe_delta_consistently_preserving_safety_when_fine-tuning_llms_on_diverse_datas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/safe_delta_consistently_preserving_safety_when_fine-tuning_llms_on_diverse_datas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe Delta: Consistently Preserving Safety when Fine-Tuning LLMs on Diverse Datasets
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.12038](https://arxiv.org/abs/2505.12038)  
 **Area**: LLM/NLP  
-**Keywords**: LLM safety, fine-tuning safety, alignment preservation, post-training defense, delta parameters, safety compensation vector
+**Keywords**: LLM safety, fine-tuning safety, alignment preservation, post-training defense, delta parameters, safety compensation vector  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/safe_delta_consistently_preserving_safety_when_fine-tuning_llms_on_diverse_datas/](https://en.papernotes.org/ICML2025/llm_nlp/safe_delta_consistently_preserving_safety_when_fine-tuning_llms_on_diverse_datas/)  
 
 ## TL;DR
 Safe Delta proposes a safety-aware post-training defense method that consistently preserves LLM safety across diverse fine-tuning datasets (of varying scales and task types) without sacrificing utility. This is achieved by estimating safety degradation, selectively retaining delta parameters to maximize utility while limiting safety loss, and applying a safety compensation vector to mitigate residual safety loss.

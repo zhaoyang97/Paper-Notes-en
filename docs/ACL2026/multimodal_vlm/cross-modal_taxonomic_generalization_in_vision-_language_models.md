@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd600739baa2e994
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-modal_taxonomic_generalization_in_vision-_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-modal_taxonomic_generalization_in_vision-_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Modal Taxonomic Generalization in (Vision-) Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.07474](https://arxiv.org/abs/2603.07474)  
 **Code**: [https://github.com/sally-xu-42/cross-modal-taxonomic-gen](https://github.com/sally-xu-42/cross-modal-taxonomic-gen)  
 **Area**: Causal Inference  
-**Keywords**: Cross-modal generalization, taxonomic knowledge, hypernyms, vision-language models, visual coherence
+**Keywords**: Cross-modal generalization, taxonomic knowledge, hypernyms, vision-language models, visual coherence  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/cross-modal_taxonomic_generalization_in_vision-_language_models/](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-modal_taxonomic_generalization_in_vision-_language_models/)  
 
 ## TL;DR
 This paper systematically investigates whether language models in VLMs can generalize taxonomic knowledge (hypernym relations) learned from text to visual inputs. It finds that even without hypernym labels during training, pretrained LMs recognize hypernym categories in images, provided there is visual coherence among category members.

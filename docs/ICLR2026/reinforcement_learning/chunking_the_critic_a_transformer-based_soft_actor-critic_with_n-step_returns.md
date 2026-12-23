@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b2ef8f7d30dd136e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chunking the Critic: A Transformer-based Soft Actor-Critic with N-Step Returns
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b2ef8f7d30dd136e
 **Code**: Yes (GitHub + Weights & Biases logs mentioned in the paper)  
 **Area**: reinforcement learning  
 **Keywords**: Soft Actor-Critic, Transformer Critic, N-step Returns, Sequence Modeling, Long-range Credit Assignment, Target-free Training  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/](https://en.papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/)  
 
 ## TL;DR
 The MLP critic in SAC is replaced with a lightweight causal Transformer, allowing the critic to evaluate all prefixes of a "state + short action sequence" simultaneously. By using multi-horizon N-step returns for supervision without requiring importance sampling, the method maintains a strictly single-step policy while significantly outperforming standard SAC and episodic baselines on long-range, sparse-reward tasks.

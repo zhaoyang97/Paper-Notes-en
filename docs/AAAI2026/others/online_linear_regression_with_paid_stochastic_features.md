@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f124007e12c2b879
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Linear Regression with Paid Stochastic Features
 
 **Conference**: AAAI2026
 **arXiv**: [2511.08073](https://arxiv.org/abs/2511.08073)  
 **Code**: None  
 **Area**: Online Learning / Linear Regression
-**Keywords**: online linear regression, noisy features, paid features, regret bounds, covariance estimation, matrix martingale concentration
+**Keywords**: online linear regression, noisy features, paid features, regret bounds, covariance estimation, matrix martingale concentration  
+**Web**: [https://en.papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/](https://en.papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/)  
 
 ## TL;DR
 

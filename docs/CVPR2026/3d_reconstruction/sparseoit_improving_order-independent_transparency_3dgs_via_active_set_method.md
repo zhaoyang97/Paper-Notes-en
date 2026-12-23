@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25a5c191d7a88828
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseOIT: Improving Order-Independent Transparency 3DGS via Active Set Method
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SparseOIT_Improving_Order-Independent_Transparency_3DGS_via_Active_Set_Method_CVPR_2026_paper.html)  
 **Code**: https://wentaoyang19.github.io/SparseOIT.github.io/ (Project Homepage)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Order-Independent Transparency, Active Set Method, Training Acceleration, Sparse Optimization
+**Keywords**: 3D Gaussian Splatting, Order-Independent Transparency, Active Set Method, Training Acceleration, Sparse Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/)  
 
 ## TL;DR
 This work identifies that after removing depth sorting from the Order-Independent Transparency (OIT) rendering equation, the dependency between Gaussians becomes significantly decoupled and highly sparse. Consequently, an "active set method" is employed to optimize only a small subset of Gaussians that are truly undergoing updates. Combined with a redesigned CUDA backpropagation mechanism, this approach accelerates the training of OIT-based methods by 4–6×, achieving a quality close to 3DGS / Taming-3DGS.

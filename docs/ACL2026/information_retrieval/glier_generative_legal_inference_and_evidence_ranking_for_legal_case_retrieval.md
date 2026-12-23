@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7b951b7739d933f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # GLIER: Generative Legal Inference and Evidence Ranking for Legal Case Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23779](https://arxiv.org/abs/2604.23779)  
 **Code**: TBD  
 **Area**: Information Retrieval / Legal NLP  
-**Keywords**: Legal Case Retrieval, Generative Inference, Charge-Element, Multi-view Evidence Fusion, Knowledge Distillation
+**Keywords**: Legal Case Retrieval, Generative Inference, Charge-Element, Multi-view Evidence Fusion, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/](https://en.papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/)  
 
 ## TL;DR
 This paper proposes **GLIER**: a two-stage framework that reframes Legal Case Retrieval (LCR) from "direct text similarity matching" to "jointly generating latent variables of *Charge + Constitutive Elements* via seq2seq, then fusing them through multi-view (generation confidence + structural matching + lexical BM25) MLP." It outperforms SAILER and KELLER on LeCaRD/LeCaRDv2 and beats strong full-data baselines using only 10% of the training data.

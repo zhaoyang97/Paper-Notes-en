@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5aed4cefc9098ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-ACT: Learn from Multimodal Parallel Generation to Act
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_MM-ACT_Learn_from_Multimodal_Parallel_Generation_to_Act_CVPR_2026_paper.html)  
 **Code**: Available (https://github.com/HHYHRHY/MM-ACT)  
 **Area**: Robotics / Embodied AI (VLA)  
-**Keywords**: VLA, Unified Discrete Tokens, Parallel Decoding, Discrete Diffusion, Cross-modal Joint Training
+**Keywords**: VLA, Unified Discrete Tokens, Parallel Decoding, Discrete Diffusion, Cross-modal Joint Training  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/](https://en.papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/)  
 
 ## TL;DR
 MM-ACT represents text, images, and actions within a unified set of discrete tokens, utilizing a masked token predictor with bidirectional attention for unified parallel decoding (multi-step re-masking for text/images, and one-step generation for actions). Through Context-Shared multimodal learning, task planning and future image prediction enhance action generation. It achieves 96.3% on LIBERO, 52.38% on eight tasks in RoboTwin2.0 (with a +9.25% gain from cross-modal training), and 72.0% on Franka real-world robots.

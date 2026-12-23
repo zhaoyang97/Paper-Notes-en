@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b7f8fcdbdbc8b934
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/) for clean math rendering, diagrams, and cross-venue search.
+
 # R²-Bench: Benchmarking the Robustness of Referring Perception Models under Perturbations
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Referring Perception, Robustness Evaluation, Perturbation Benchmark, Multimodal, LLM Agent
+**Keywords**: Referring Perception, Robustness Evaluation, Perturbation Benchmark, Multimodal, LLM Agent  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/](https://en.papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/)  
 
 ## TL;DR
 

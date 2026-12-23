@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 5029e8b6a3c9dae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diving into the Fusion of Monocular Priors for Generalized Stereo Matching
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 5029e8b6a3c9dae9
 - **Code**: Not released (based on RAFT-Stereo architecture)
 - **Area**: 3D Vision / Stereo Matching
 - **Keywords**: stereo matching, monocular prior, vision foundation model, depth estimation, generalization
+- **Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/](https://en.papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/)
 
 ## TL;DR
 

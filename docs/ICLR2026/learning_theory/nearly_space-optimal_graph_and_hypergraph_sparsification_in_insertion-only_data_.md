@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: ad20fa2b6fd3f484
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams
+
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/](https://en.papernotes.org/ICLR2026/learning_theory/nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/)  
 
 Conference: ICLR 2026  
 Code: Not released  

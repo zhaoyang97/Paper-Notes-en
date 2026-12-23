@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c4ada91f315e739
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # OVID: Open-Vocabulary Intrusion Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=msFFC14G9i](https://openreview.net/forum?id=msFFC14G9i)  
 **Code**: TBD  
 **Area**: Object Detection / Open-Vocabulary / Visual Intrusion Detection  
-**Keywords**: Intrusion Detection, Open-Vocabulary, Multi-modal Alignment, Detection+Segmentation, Memory Gating
+**Keywords**: Intrusion Detection, Open-Vocabulary, Multi-modal Alignment, Detection+Segmentation, Memory Gating  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/](https://en.papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/)  
 
 ## TL;DR
 This paper proposes the "Open-Vocabulary Intrusion Detection (OVID)" task for the first time, constructs the Cityintrusion-OpenV dataset with 8 intrusion categories, and designs an end-to-end multi-modal framework, OVIDNet. By leveraging text-image feature alignment to identify intrusion categories unseen during training and incorporating two plug-and-play strategies (multi-distribution noise mixing and dynamic memory gating) to enhance generalization, OVIDNet outperforms strong baselines like OpenSeeD in zero-shot and task transfer settings.

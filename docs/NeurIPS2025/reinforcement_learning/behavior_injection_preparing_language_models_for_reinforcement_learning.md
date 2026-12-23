@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4aa52dd694cdda6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Behavior Injection: Preparing Language Models for Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18917](https://arxiv.org/abs/2505.18917)  
 **Code**: [Project](https://bridge-llm-reasoning.github.io/)  
 **Area**: LLM / Reinforcement Learning
-**Keywords**: RL fine-tuning, behavior injection, data augmentation, GRPO, per-step influence, reasoning
+**Keywords**: RL fine-tuning, behavior injection, data augmentation, GRPO, per-step influence, reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/)  
 
 ## TL;DR
 This paper identifies the root cause of inconsistent LLM responses to RL fine-tuning. Through per-step influence analysis, it reveals that RL effectiveness depends on (1) the distribution of rollout accuracy (moderate is optimal) and (2) data co-influence magnitude. The proposed BRIDGE method injects exploration/exploitation behaviors during SFT, boosting subsequent RL gains from 6% to 46.6%.

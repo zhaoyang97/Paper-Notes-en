@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 707b9615b262d4dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Reasoning is Not a Free Lunch: A Controlled Study on LLaVA
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12545](https://arxiv.org/abs/2603.12545)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Spatial Reasoning, VLM, Image Encoder, 2D Position Embedding, LLaVA
+**Keywords**: Spatial Reasoning, VLM, Image Encoder, 2D Position Embedding, LLaVA  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/](https://en.papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f402f47f40f8e3da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mmlandmarks_a_cross-view_instance-level_benchmark_for_geo-spatial_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mmlandmarks_a_cross-view_instance-level_benchmark_for_geo-spatial_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMLandmarks: a Cross-View Instance-Level Benchmark for Geo-Spatial Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.17492](https://arxiv.org/abs/2512.17492)  
 **Code**: https://mmlandmarks.compute.dtu.dk (Project Page)  
 **Area**: Multimodal VLM / Remote Sensing Geospatial / Cross-View Retrieval / Benchmark Datasets  
-**Keywords**: Geospatial Understanding, Cross-View Retrieval, Instance-Level Benchmark, Multimodal Alignment, Geolocalization
+**Keywords**: Geospatial Understanding, Cross-View Retrieval, Instance-Level Benchmark, Multimodal Alignment, Geolocalization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mmlandmarks_a_cross-view_instance-level_benchmark_for_geo-spatial_understanding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mmlandmarks_a_cross-view_instance-level_benchmark_for_geo-spatial_understanding/)  
 
 ## TL;DR
 MMLandmarks constructs the first large-scale instance-level geospatial benchmark with **one-to-one correspondence for every landmark** across four modalities: ground images, aerial images, text, and GPS (18,557 landmarks in the US, with 329k ground and 197k aerial images). It demonstrates that neither existing specialized models nor general foundation models solve it effectively, and provides a simple CLIP-style four-modal contrastive learning baseline (MMCLIP) to show that "training on this data allows a single model to sweep multiple tasks."

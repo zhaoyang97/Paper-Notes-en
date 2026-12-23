@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 59a80ea6e509c9f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/event-based_head_pose_estimation_benchmark_and_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/event-based_head_pose_estimation_benchmark_and_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-based Head Pose Estimation: Benchmark and Method
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/Jiahui-Yuan-1/EVHPE](https://github.com/Jiahui-Yuan-1/EVHPE)  
 **Area**: Human Understanding  
-**Keywords**: Event Camera, Head Pose Estimation, Benchmark Dataset, Spatial-Temporal Fusion, Motion Perceptual Attention
+**Keywords**: Event Camera, Head Pose Estimation, Benchmark Dataset, Spatial-Temporal Fusion, Motion Perceptual Attention  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/event-based_head_pose_estimation_benchmark_and_method/](https://en.papernotes.org/ECCV2024/human_understanding/event-based_head_pose_estimation_benchmark_and_method/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e78490c788acd3f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # ID-Patch: Robust ID Association for Group Photo Personalization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.13632](https://arxiv.org/abs/2411.13632)  
 **Code**: [https://github.com/bytedance/ID-Patch](https://github.com/bytedance/ID-Patch)  
 **Area**: Image Segmentation  
-**Keywords**: Identity Association, Multi-person Photo Generation, ID Leakage, Diffusion Models, Personalized Generation
+**Keywords**: Identity Association, Multi-person Photo Generation, ID Leakage, Diffusion Models, Personalized Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/](https://en.papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/)  
 
 ## TL;DR
 ID-Patch addresses the identity leakage problem in multi-identity image generation by feeding the same facial features into both an ID patch (for spatial control) and an ID embedding (for identity similarity preservation) simultaneously, comprehensively outperforming baseline models in facial similarity, ID-position association accuracy, and generation efficiency.

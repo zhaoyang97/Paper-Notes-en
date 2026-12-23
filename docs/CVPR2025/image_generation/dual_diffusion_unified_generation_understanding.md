@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12c0a9cffc25f5c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dual_diffusion_unified_generation_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dual_diffusion_unified_generation_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Diffusion for Unified Image Generation and Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.00289](https://arxiv.org/abs/2501.00289)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: multimodal diffusion, unified image-text models, discrete diffusion, flow matching, visual question answering
+**Keywords**: multimodal diffusion, unified image-text models, discrete diffusion, flow matching, visual question answering  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dual_diffusion_unified_generation_understanding/](https://en.papernotes.org/CVPR2025/image_generation/dual_diffusion_unified_generation_understanding/)  
 
 ## TL;DR
 

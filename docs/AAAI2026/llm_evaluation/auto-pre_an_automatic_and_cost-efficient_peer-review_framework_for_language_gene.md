@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b58c5c9600b40b2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-PRE: An Automatic and Cost-Efficient Peer-Review Framework for Language Generation Evaluation
 
 **Conference**: AAAI 2026
 **arXiv**: [2410.12265](https://arxiv.org/abs/2410.12265)  
 **Code**: [cjj826/Auto-PRE](https://github.com/cjj826/Auto-PRE)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM evaluation, peer review, evaluator selection, automatic qualification exam, LLM-as-judge
+**Keywords**: LLM evaluation, peer review, evaluator selection, automatic qualification exam, LLM-as-judge  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene/](https://en.papernotes.org/AAAI2026/llm_evaluation/auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene/)  
 
 ## TL;DR
 

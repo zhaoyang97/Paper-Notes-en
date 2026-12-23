@@ -14,6 +14,9 @@ content_hash: c43e4479b034c13b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCA: Criterion-Aware Credit Assignment for Rubric-Based Reinforcement Learning
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=BzSjz4MgZ3](https://openreview.net/forum?id=BzSjz4MgZ3)  
 **Code**: [https://github.com/gczhu/CoCA](https://github.com/gczhu/CoCA)  
 **Area**: LLM Alignment  
-**Keywords**: rubric-based reinforcement learning, credit assignment, GRPO, LLM post-training, open-ended QA
+**Keywords**: rubric-based reinforcement learning, credit assignment, GRPO, LLM post-training, open-ended QA  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/](https://en.papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/)  
 
 ## TL;DR
 To resolve the mismatch between fine-grained rubric evaluation and coarse response-level updates in open-ended RL, CoCA decomposes group-relative outcomes into signed criterion-level credit budgets and allocates them across tokens using criterion-induced next-token Jensen-Shannon divergence (JSD), achieving a +4.2% average gain over standard rubric-based RL across seven medicine and science benchmarks.

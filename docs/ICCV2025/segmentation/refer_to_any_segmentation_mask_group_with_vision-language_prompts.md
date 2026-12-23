@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ce61c86bf40b99f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/refer_to_any_segmentation_mask_group_with_vision-language_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/refer_to_any_segmentation_mask_group_with_vision-language_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refer to Any Segmentation Mask Group With Vision-Language Prompts
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.05342](https://arxiv.org/abs/2506.05342)  
 **Code**: [Ref2Any](https://Ref2Any.github.io)  
 **Area**: Image Segmentation
-**Keywords**: Omni-modal referring segmentation, mask grouping, vision-language prompts, large multimodal models, non-autoregressive decoding
+**Keywords**: Omni-modal referring segmentation, mask grouping, vision-language prompts, large multimodal models, non-autoregressive decoding  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/refer_to_any_segmentation_mask_group_with_vision-language_prompts/](https://en.papernotes.org/ICCV2025/segmentation/refer_to_any_segmentation_mask_group_with_vision-language_prompts/)  
 
 ## TL;DR
 

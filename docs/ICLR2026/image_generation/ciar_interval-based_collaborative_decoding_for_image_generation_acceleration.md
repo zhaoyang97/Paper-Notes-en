@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc8ca2340e944f6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # CIAR: Interval-based Collaborative Decoding for Image Generation Acceleration
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YzZ4pSAwZy](https://openreview.net/forum?id=YzZ4pSAwZy)  
 **Code**: TBD  
 **Area**: Image Generation / Autoregressive Image / Edge-Cloud Collaborative Inference Acceleration  
-**Keywords**: Autoregressive image generation, speculative decoding, edge-cloud collaboration, uncertainty quantization, probability intervals
+**Keywords**: Autoregressive image generation, speculative decoding, edge-cloud collaboration, uncertainty quantization, probability intervals  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/](https://en.papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/)  
 
 ## TL;DR
 CIAR introduces speculative decoding for autoregressive image generation into an edge-cloud collaborative framework. It employs an on-device "Inter-Head" to output continuous probability intervals for each visual token to quantify uncertainty. This allows low-uncertainty regions to be generated locally on the device, while only high-uncertainty boundary detail tokens and their interval features are uploaded to the cloud for verification. Combined with Inter-DRO alignment training, it achieves a 2.18× speedup and reduces cloud request volume by 70% with negligible impact on image quality.

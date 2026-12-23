@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cc1c6f78b89dbaa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Out-of-Distribution Detection to Hallucination Detection: A Geometric View
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07253](https://arxiv.org/abs/2602.07253)  
 **Code**: To be confirmed  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, OOD Detection, Geometric Uncertainty, Decision Boundary, Training-free Single-sample
+**Keywords**: Hallucination Detection, OOD Detection, Geometric Uncertainty, Decision Boundary, Training-free Single-sample  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/](https://en.papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/)  
 
 ## TL;DR
 This paper treats LLM next-token prediction as a classification task on a massive vocabulary. By migrating two lightweight OOD detectors—NCI (proximity of features to weight vectors) and fDBD (distance from features to decision boundaries)—with two adaptations ("analytical proxy $\mu_G$ for training feature means" and "calculating boundary distance only on top-$k$ candidate tokens"), it derives a **training-free, single-sample** inference-time hallucination detector. It consistently outperforms baselines such as Perplexity, Semantic Entropy, and SelfCheckGPT on CSQA, GSM8K, and AQuA.

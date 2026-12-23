@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaa14439d233f5d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/log_probability_tracking_of_llm_apis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/log_probability_tracking_of_llm_apis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Log Probability Tracking of LLM APIs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.03816](https://arxiv.org/abs/2512.03816)  
 **Code**: [Yes](https://github.com/timothee-chauvin/track-llm-apis)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM API monitoring, log probabilities, model change detection, hypothesis testing, non-determinism
+**Keywords**: LLM API monitoring, log probabilities, model change detection, hypothesis testing, non-determinism  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/log_probability_tracking_of_llm_apis/](https://en.papernotes.org/ICLR2026/llm_evaluation/log_probability_tracking_of_llm_apis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 665ae3f2600ce92b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constructing Interpretable Features from Compositional Neuron Groups
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.10920](https://arxiv.org/abs/2506.10920)  
 **Code**: <https://github.com/ordavid-s/snmf-mlp-decomposition>  
 **Area**: Interpretability / Mechanistic Interpretability / LLM Internal Representations  
-**Keywords**: SNMF, MLP Decomposition, Concept Steering, Sparse Autoencoders, Concept Hierarchy
+**Keywords**: SNMF, MLP Decomposition, Concept Steering, Sparse Autoencoders, Concept Hierarchy  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/](https://en.papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/)  
 
 ## TL;DR
 The authors utilize Semi-Nonnegative Matrix Factorization (SNMF) to directly decompose MLP activations into "sparse neuron groups × non-negative coefficients," yielding interpretable features that map back to activation contexts and combine across layers. Evaluations of concept steering on Llama-3.1-8B / Gemma-2-2B / GPT-2 comprehensively outperform the latest SAEs (Llamascope / Gemmascope) and the strongly supervised baseline, DiffMeans.

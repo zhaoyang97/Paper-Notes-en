@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 761faadadc2b48e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/all_languages_matter_understanding_and_mitigating_language_bias_in_multilingual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/all_languages_matter_understanding_and_mitigating_language_bias_in_multilingual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # All Languages Matter: Understanding and Mitigating Language Bias in Multilingual RAG
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20199](https://arxiv.org/abs/2604.20199)  
 **Code**: None  
 **Area**: Information Retrieval / Multilingual NLP  
-**Keywords**: Multilingual RAG, Reranking Bias, Language Fairness, Evidence Selection, Cross-lingual Retrieval
+**Keywords**: Multilingual RAG, Reranking Bias, Language Fairness, Evidence Selection, Cross-lingual Retrieval  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/all_languages_matter_understanding_and_mitigating_language_bias_in_multilingual_/](https://en.papernotes.org/ACL2026/information_retrieval/all_languages_matter_understanding_and_mitigating_language_bias_in_multilingual_/)  
 
 ## TL;DR
 The study systematically reveals that multilingual RAG systems exhibit severe language bias (preference for English and query languages) during the reranking stage. It proposes the LAURA framework, which aligns the reranker via supervised signals driven by downstream generation quality, effectively mitigating bias and improving generation performance.

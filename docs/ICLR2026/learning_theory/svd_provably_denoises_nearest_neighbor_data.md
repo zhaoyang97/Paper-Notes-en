@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 6985367d8263c104
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/svd_provably_denoises_nearest_neighbor_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/svd_provably_denoises_nearest_neighbor_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVD Provably Denoises Nearest Neighbor Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N1kiOll2EN](https://openreview.net/forum?id=N1kiOll2EN)  
 **Code**: None  
 **Area**: Learning Theory / High-dimensional Statistics / Spectral Methods  
-**Keywords**: Nearest Neighbor Search, SVD Denoising, Subspace Perturbation, Semi-random Models, Information-theoretic Lower Bounds
+**Keywords**: Nearest Neighbor Search, SVD Denoising, Subspace Perturbation, Semi-random Models, Information-theoretic Lower Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/svd_provably_denoises_nearest_neighbor_data/](https://en.papernotes.org/ICLR2026/learning_theory/svd_provably_denoises_nearest_neighbor_data/)  
 
 ## TL;DR
 Under the semi-random model of "low-dimensional signal + high-dimensional Gaussian noise," this paper proves that performing SVD twice on noisy data and projecting points onto the top-$k$ singular subspace allows for accurate recovery of the noise-free nearest neighbors within a noise level $\sigma = O(1/k^{1/4})$, an interval **significantly wider** than previous work. It also provides a matching information-theoretic impossibility lower bound of $\sigma \gg 1/k^{1/4}$.

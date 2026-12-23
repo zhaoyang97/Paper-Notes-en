@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 66595001524a6e1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composing Global Solutions to Reasoning Tasks via Algebraic Objects in Neural Nets
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.01779](https://arxiv.org/abs/2410.01779)  
 **Code**: [facebookresearch/luckmatters](https://github.com/facebookresearch/luckmatters/tree/yuandong3/ssl/real-dataset)  
 **Area**: Optimization
-**Keywords**: Algebraic structure, modular arithmetic reasoning, two-layer networks, grokking, weight-space semiring, global optimal solution construction
+**Keywords**: Algebraic structure, modular arithmetic reasoning, two-layer networks, grokking, weight-space semiring, global optimal solution construction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/](https://en.papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7604ec749495a88c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weakly Supervised 3D Object Detection via Multi-Level Visual Guidance
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.07530](https://arxiv.org/abs/2312.07530)  
 **Code**: [https://github.com/kuanchihhuang/VG-W3D](https://github.com/kuanchihhuang/VG-W3D)  
 **Area**: 3D Vision  
-**Keywords**: Weakly supervised 3D detection, visual guidance, pseudo-labels, 2D-3D constraints, feature alignment
+**Keywords**: Weakly supervised 3D detection, visual guidance, pseudo-labels, 2D-3D constraints, feature alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/](https://en.papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/)  
 
 ## TL;DR
 

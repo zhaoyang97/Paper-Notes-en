@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c77f69767f5e5f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/thucy_an_llm-based_multi-agent_system_for_claim_verification_across_relational_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/thucy_an_llm-based_multi-agent_system_for_claim_verification_across_relational_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thucy: An LLM-based Multi-Agent System for Claim Verification across Relational Databases
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.03278](https://arxiv.org/abs/2512.03278)  
 **Code**: [GitHub](https://github.com/michaeltheologitis/thucy)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent System, Claim Verification, Relational Databases, SQL Evidence Generation, Cross-Database Reasoning
+**Keywords**: Multi-Agent System, Claim Verification, Relational Databases, SQL Evidence Generation, Cross-Database Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/thucy_an_llm-based_multi-agent_system_for_claim_verification_across_relational_d/](https://en.papernotes.org/AAAI2026/llm_agent/thucy_an_llm-based_multi-agent_system_for_claim_verification_across_relational_d/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8f626232982da32e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # VMDiff: Visual Mixing Diffusion for Limitless Cross-Object Synthesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrXxoH2jgF](https://openreview.net/forum?id=rrXxoH2jgF)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Visual Mixing, Cross-Object Fusion, Diffusion Models, Noise Inversion, Spherical Interpolation
+**Keywords**: Visual Mixing, Cross-Object Fusion, Diffusion Models, Noise Inversion, Spherical Interpolation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/](https://en.papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/)  
 
 ## TL;DR
 Addressing the task of "fusing two object images into a brand-new hybrid object," this paper proposes VMDiff. It constructs semantic noise carrying dual-object information via guided denoising and inversion at the noise level (concatenation rather than interpolation), fuses two embeddings into a single coherent representation using spherical interpolation at the latent level, and automatically tunes parameters through a similarity-score-driven zero-order search. This simultaneously resolves the chronic issues of "objects appearing side-by-side without true fusion" and "one object overpowering the other."

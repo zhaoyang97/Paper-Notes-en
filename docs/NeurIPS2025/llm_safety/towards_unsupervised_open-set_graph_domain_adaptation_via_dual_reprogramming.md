@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea71629cc2eaaa23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Unsupervised Open-Set Graph Domain Adaptation via Dual Reprogramming
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18363](https://arxiv.org/abs/2510.18363)  
 **Code**: [Available](https://github.com/cszhangzhen/GraphRTA)  
 **Area**: Safety  
-**Keywords**: Graph Domain Adaptation, Open-Set Recognition, Model Reprogramming, Graph Reprogramming, Adversarial Learning
+**Keywords**: Graph Domain Adaptation, Open-Set Recognition, Model Reprogramming, Graph Reprogramming, Adversarial Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/](https://en.papernotes.org/NeurIPS2025/llm_safety/towards_unsupervised_open-set_graph_domain_adaptation_via_dual_reprogramming/)  
 
 ## TL;DR
 

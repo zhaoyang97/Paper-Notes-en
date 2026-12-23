@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 5e17330b57247181
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/apple_toward_general_active_perception_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/apple_toward_general_active_perception_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # APPLE: Toward General Active Perception via Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.06182](https://arxiv.org/abs/2505.06182)  
 **Area**: Active Perception / Reinforcement Learning  
-**Keywords**: active perception, reinforcement-learning, POMDP, supervised learning, off-policy, ViViT, CrossQ
+**Keywords**: active perception, reinforcement-learning, POMDP, supervised learning, off-policy, ViViT, CrossQ  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/apple_toward_general_active_perception_via_reinforcement_learning/](https://en.papernotes.org/ICLR2026/robotics/apple_toward_general_active_perception_via_reinforcement_learning/)  
 
 ## TL;DR
 

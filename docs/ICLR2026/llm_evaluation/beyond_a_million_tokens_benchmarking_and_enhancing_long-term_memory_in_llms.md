@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c1d4f154b0b74a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=y59hf5lrMn](https://openreview.net/forum?id=y59hf5lrMn)  
 **Code**: https://github.com/mohammadtavakoli78/BEAM  
 **Area**: LLM Evaluation / Long-term Memory / Long Context  
-**Keywords**: Long-term Memory, Dialogue Evaluation, Synthetic Data, Memory Enhancement, RAG
+**Keywords**: Long-term Memory, Dialogue Evaluation, Synthetic Data, Memory Enhancement, RAG  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/](https://en.papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/)  
 
 ## TL;DR
 Addressing the three major flaws of existing long-dialogue memory evaluations—topic fragmentation, narrow domains, and simple recall—this paper first utilizes a recursive plot planning synthesis pipeline to create BEAM (100 dialogues up to 10M tokens + 2,000 probes covering 10 memory capabilities). It then proposes the LIGHT framework, inspired by human cognition, which integrates "Episodic Memory + Working Memory + Scratchpad" systems, achieving an average improvement of 3.5%–12.69% over the strongest baselines on BEAM.

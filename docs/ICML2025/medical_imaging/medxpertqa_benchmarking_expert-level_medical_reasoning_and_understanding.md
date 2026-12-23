@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee962a0deecb5752
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18362](https://arxiv.org/abs/2501.18362)  
 **Code**: [https://github.com/TsinghuaC3I/MedXpertQA](https://github.com/TsinghuaC3I/MedXpertQA)  
 **Area**: Medical NLP  
-**Keywords**: Medical QA benchmark, expert-level reasoning, multimodal evaluation, data leakage prevention, o1 reasoning evaluation
+**Keywords**: Medical QA benchmark, expert-level reasoning, multimodal evaluation, data leakage prevention, o1 reasoning evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/](https://en.papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/)  
 
 ## TL;DR
 MedXpertQA constructs an expert-level medical QA benchmark comprising 4,460 questions across 17 specialties and 11 organ systems. Utilizing rigorous filtering enhancement and data synthesis for leakage prevention, it evaluates 18 mainstream models and introduces a specialized reasoning subset designed specifically for assessing o1-like reasoning models.

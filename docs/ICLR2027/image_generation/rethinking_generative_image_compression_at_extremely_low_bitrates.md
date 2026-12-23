@@ -14,6 +14,9 @@ content_hash: 9e2e631e3f968849
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Generative Image Compression at Extremely Low Bitrates
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=FoWmPowLwj](https://openreview.net/forum?id=FoWmPowLwj)  
 **Code**: [https://github.com/LuizScarlet/RAE-CoD](https://github.com/LuizScarlet/RAE-CoD)  
 **Area**: Image Generation  
-**Keywords**: generative image compression, extremely low bitrates, representation autoencoders, diffusion models, semantic collapse
+**Keywords**: generative image compression, extremely low bitrates, representation autoencoders, diffusion models, semantic collapse  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/](https://en.papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/)  
 
 ## TL;DR
 This paper identifies and diagnoses "semantic collapse" in generative image codecs pushed toward zero bits, and introduces RAE-CoD—a compression-oriented diffusion model operating in a frozen DINOv3 representation autoencoder (RAE) space with direct semantic condition alignment—reducing five-VFM relative feature MSE and Fréchet Distance ratio by at least 25.7% and 69.1% on MSCOCO-30K (0.001–0.008 bpp) while preserving coherent, recognizable imagery down to 16 bits.

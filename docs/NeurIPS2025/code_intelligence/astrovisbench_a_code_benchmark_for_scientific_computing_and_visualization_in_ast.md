@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d28267daa71697d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/) for clean math rendering, diagrams, and cross-venue search.
+
 # AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20538](https://arxiv.org/abs/2505.20538)  
 **Code**: [https://astrovisbench.github.io](https://astrovisbench.github.io)  
 **Area**: LLM Code Generation / Astronomy
-**Keywords**: Scientific Visualization, Astronomical Code Generation, Domain-Specific Benchmark, VLM Evaluation, Jupyter Notebook
+**Keywords**: Scientific Visualization, Astronomical Code Generation, Domain-Specific Benchmark, VLM Evaluation, Jupyter Notebook  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/](https://en.papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/)  
 
 ## TL;DR
 AstroVisBench introduces the first code benchmark for evaluating LLMs on astronomical scientific computing and visualization. It extracts 864 tasks (processing + visualization) from 110 Jupyter Notebooks, and designs a dual evaluation pipeline (execution-based variable inspection + VLM-as-Judge visualization scoring, achieving Spearman ρ=0.822 with expert ratings). Evaluation of 8 state-of-the-art models reveals that Gemini 2.5 Pro performs best, yet attains only a 15.7% error-free rate, with FileNotFoundError accounting for 43% of all errors.

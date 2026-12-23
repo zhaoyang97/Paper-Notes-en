@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7770f2735f8338c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAC-Bayes Bounds for Multivariate Linear Regression and Linear Autoencoders
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.12905](https://arxiv.org/abs/2512.12905)  
 **Code**: None  
 **Area**: Statistical Learning Theory / Recommender Systems
-**Keywords**: PAC-Bayes, generalization bounds, linear autoencoder, multivariate linear regression, recommender systems
+**Keywords**: PAC-Bayes, generalization bounds, linear autoencoder, multivariate linear regression, recommender systems  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/](https://en.papernotes.org/NeurIPS2025/recommender/pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/)  
 
 ## TL;DR
 

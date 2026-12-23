@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27c2e13a067eed3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/streamready_learning_what_to_answer_and_when_in_long_streaming_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/streamready_learning_what_to_answer_and_when_in_long_streaming_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamReady: Learning What to Answer and When in Long Streaming Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.08620](https://arxiv.org/abs/2603.08620)  
 **Code**: [Project Page](https://sacrcv.github.io/StreamReady-website/)  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video Understanding, Answer Readiness, Temporal Reasoning, Multimodal Large Language Models (MLLMs), Proactive Question Answering
+**Keywords**: Streaming Video Understanding, Answer Readiness, Temporal Reasoning, Multimodal Large Language Models (MLLMs), Proactive Question Answering  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/streamready_learning_what_to_answer_and_when_in_long_streaming_videos/](https://en.papernotes.org/CVPR2026/video_understanding/streamready_learning_what_to_answer_and_when_in_long_streaming_videos/)  
 
 ## TL;DR
 

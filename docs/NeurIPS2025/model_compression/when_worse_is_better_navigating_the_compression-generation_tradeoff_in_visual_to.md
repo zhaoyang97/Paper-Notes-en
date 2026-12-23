@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8449e7c47492e08f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Worse is Better: Navigating the Compression-Generation Trade-off in Visual Tokenization
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2412.16326](https://arxiv.org/abs/2412.16326)  
 **Code**: None  
 **Area**: Model Compression / Image Generation
-**Keywords**: Visual Tokenizer, Compression-Generation Trade-off, Causal Regularization, Scaling Law, Autoregressive Generation
+**Keywords**: Visual Tokenizer, Compression-Generation Trade-off, Causal Regularization, Scaling Law, Autoregressive Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/](https://en.papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/)  
 
 ## TL;DR
 

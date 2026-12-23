@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b603feb0bd7216c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing and Defending the Achilles' Heel of Video Mixture-of-Experts
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b603feb0bd7216c7
 **Code**: [https://github.com/DeepSota/J-TLAT](https://github.com/DeepSota/J-TLAT)  
 **Area**: Video Understanding / MoE Adversarial Robustness  
 **Keywords**: Video MoE, Adversarial Attack, Adversarial Training, Lipschitz Constraint, Router Attack, Component-level Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/](https://en.papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/)  
 
 ## TL;DR
 This paper systematically deconstructs the component-level adversarial vulnerabilities of Video MoE for the first time. It proposes the J-TLGA attack, which exposes the "Achilles' Heel" by first directing the router toward the weakest experts and then jointly perturbing both the router and experts. Accompanying this is J-TLAT, a hierarchical adversarial training method that repairs these weaknesses layer by layer, significantly enhancing robustness while maintaining over 60% inference computational savings.

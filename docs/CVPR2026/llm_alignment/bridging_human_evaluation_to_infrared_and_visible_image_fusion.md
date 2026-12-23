@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87ebdf34b3d362e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Human Evaluation to Infrared and Visible Image Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Bridging_Human_Evaluation_to_Infrared_and_Visible_Image_Fusion_CVPR_2026_paper.html)  
 **Code**: https://github.com/ALKA-Wind/EVAFusion  
 **Area**: Image Fusion / Image Restoration  
-**Keywords**: Infrared and Visible Image Fusion, RLHF, Human Preference, Reward Model, GRPO
+**Keywords**: Infrared and Visible Image Fusion, RLHF, Human Preference, Reward Model, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/](https://en.papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/)  
 
 ## TL;DR
 To address the long-standing issue of Infrared and Visible Image Fusion (IVIF) optimizing only handcrafted metrics and disconnecting from human aesthetics, this paper constructs the first large-scale IVIF human feedback dataset. It trains a "fusion-oriented reward model" to quantify perceptual quality and utilizes SAM-assisted GRPO to align the fusion network with human preferences, achieving SOTA performance on mainstream benchmarks with more visually pleasing fusion results.

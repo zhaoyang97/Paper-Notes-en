@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6e0eb11f1ef2479
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # T3S: Training Trajectory-Aware Token Selection, Breaking the "Imitation Shock" in Reasoning Distillation
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.10348](https://arxiv.org/abs/2601.10348)  
 **Code**: Not listed  
 **Area**: LLM Distillation / Inference Compression / Training Dynamics  
-**Keywords**: Reasoning Distillation, Imitation Shock, anchor token, training trajectory, AR + dLLM
+**Keywords**: Reasoning Distillation, Imitation Shock, anchor token, training trajectory, AR + dLLM  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/](https://en.papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/)  
 
 ## TL;DR
 This paper discovers a universal "Imitation Shock" when a strong student (e.g., Qwen3-8B) is distilled from DeepSeek-R1—where loss decreases monotonically, but accuracy first plunges before recovering. The root cause is that "Imitation-Anchor Tokens" dominate optimization in early stages, suppressing the tokens truly responsible for reasoning. T3S identifies anchor tokens via training trajectories and masks them, allowing yet-to-learn reasoning tokens to be learned earlier. This achieves performance gains in both AR and dLLM settings (Qwen3-8B surpasses DeepSeek-R1, Qwen3-32B approaches Qwen3-235B, and LLaDA-2.0-Mini achieves a 16B no-think SOTA by surpassing AR baselines).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1c7e311dd761296
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Off-Policy Safe Reinforcement Learning with Constrained Optimistic Exploration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EHs3tSukHC](https://openreview.net/forum?id=EHs3tSukHC)  
 **Code**: https://github.com/RomainLITUD/COXQ  
 **Area**: Reinforcement Learning / Safe Reinforcement Learning  
-**Keywords**: Safe RL, off-policy, optimistic exploration, gradient conflict, quantile critics
+**Keywords**: Safe RL, off-policy, optimistic exploration, gradient conflict, quantile critics  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/](https://en.papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/)  
 
 ## TL;DR
 This paper proposes COX-Q, an off-policy safe reinforcement learning algorithm. In the online exploration phase, it utilizes Policy-MGDA to resolve gradient conflicts between rewards and costs in the action space and employs an adaptive step size to keep data collection costs within thresholds. In the offline learning phase, it uses Truncated Quantile Critics (TQC) to stabilize cost value estimation and quantify epistemic uncertainty, achieving high sample efficiency while ensuring cost constraints are met during both training and testing phases.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 53388cfdaf7b386a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Epistemic Perspective on Agent Awareness
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.05977v1](https://arxiv.org/abs/2511.05977v1)  
 **Code**: None  
 **Area**: Other
-**Keywords**: epistemic logic, agent awareness, de re/de dicto, 2D semantics, completeness proof
+**Keywords**: epistemic logic, agent awareness, de re/de dicto, 2D semantics, completeness proof  
+**Web**: [https://en.papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/](https://en.papernotes.org/AAAI2026/others/an_epistemic_perspective_on_agent_awareness/)  
 
 ## TL;DR
 

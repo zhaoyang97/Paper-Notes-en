@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5d43143ba819f03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LRHDR: Learning Representation-enhanced HDR Video Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_LRHDR_Learning_Representation-enhanced_HDR_Video_Reconstruction_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Restoration / HDR Video Reconstruction  
-**Keywords**: HDR video, multi-exposure fusion, cross-exposure representation, sparse weighted fusion, ghosting suppression
+**Keywords**: HDR video, multi-exposure fusion, cross-exposure representation, sparse weighted fusion, ghosting suppression  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/](https://en.papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/)  
 
 ## TL;DR
 LRHDR reconstructs HDR video from LDR video frames with alternating exposures. It replaces the traditional "align-then-fuse" paradigm with a "map-to-unified-representation and vote-to-fuse" approach: it uses the ACCR network to align features from different exposures into an exposure-agnostic unified representation domain via pixel-wise affine modulation, while the APSWF reformulates fusion as pixel-wise sparse candidate selection. It achieves State-of-the-Art (SOTA) in PSNR/SSIM for both two-exposure and three-exposure settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8427f40192f0d7d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/more_than_generation_unifying_generation_and_depth_estimation_via_text-to-image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/more_than_generation_unifying_generation_and_depth_estimation_via_text-to-image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Than Generation: Unifying Generation and Depth Estimation via Text-to-Image Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23574](https://arxiv.org/abs/2510.23574)  
 **Code**: [GitHub](https://github.com/H-EmbodVis/MERGE)  
 **Area**: 3D Vision
-**Keywords**: depth estimation, text-to-image diffusion models, parameter-efficient fine-tuning, unified model, generative depth estimation
+**Keywords**: depth estimation, text-to-image diffusion models, parameter-efficient fine-tuning, unified model, generative depth estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/more_than_generation_unifying_generation_and_depth_estimation_via_text-to-image_/](https://en.papernotes.org/NeurIPS2025/image_generation/more_than_generation_unifying_generation_and_depth_estimation_via_text-to-image_/)  
 
 ## TL;DR
 

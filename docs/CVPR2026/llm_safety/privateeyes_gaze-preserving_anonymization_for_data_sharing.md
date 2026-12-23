@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85b723f46deb773c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrivateEyes: Gaze-Preserving Anonymization for Data Sharing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gupta_PrivateEyes_Gaze-Preserving_Anonymization_for_Data_Sharing_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Eye image anonymization, gaze preservation, iris privacy, conditional diffusion, ControlNet
+**Keywords**: Eye image anonymization, gaze preservation, iris privacy, conditional diffusion, ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/](https://en.papernotes.org/CVPR2026/llm_safety/privateeyes_gaze-preserving_anonymization_for_data_sharing/)  
 
 ## TL;DR
 PrivateEyes utilizes a three-stage pipeline consisting of "segmentation + 3D eye pose estimation + ControlNet conditional diffusion" to re-synthesize eye images. By removing identifiable iris biometric features (reducing iris recognition rates by approximately 50%) while preserving gaze direction (achieving >10% higher gaze estimation accuracy than SOTA anonymization methods), it enables the compliant sharing of eye-tracking datasets.

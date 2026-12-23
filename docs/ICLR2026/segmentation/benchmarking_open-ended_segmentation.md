@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c95d2729c292f37f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Open-ended Segmentation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QSmwRnw8GP](https://openreview.net/forum?id=QSmwRnw8GP)  
 **Code**: https://github.com/BCV-Uniandes/open-ended_segmentation_benchmark  
 **Area**: Semantic Segmentation / Open-ended Recognition / Benchmarking  
-**Keywords**: Open-ended Segmentation, Evaluation Protocols, Lexical Alignment, Panoptic Segmentation, Contrastive Learning
+**Keywords**: Open-ended Segmentation, Evaluation Protocols, Lexical Alignment, Panoptic Segmentation, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/](https://en.papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/)  
 
 ## TL;DR
 Focusing on the evaluation loophole in "open-ended segmentation" where model-generated free-form text is forcibly mapped back to a fixed vocabulary via embedding similarity, this paper introduces a mapping function based on lexical relationships (exact/synonym/hyponym/meronym) and a Lexical Alignment Curve (LAC) protocol. This shifts evaluation accuracy from a 37.7% deviation from human judgement to over 90% alignment. Furthermore, the first open-ended segmentation MLLM with contrastive loss (OPAL) is trained, achieving a new SOTA on open-ended panoptic segmentation.

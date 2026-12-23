@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2541c864c379c979
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoRL: Reinforcement Learning via Rollout Echoing
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2541c864c379c979
 **Code**: Mentioned in the paper but the repository link is not explicitly provided  
 **Area**: Reinforcement Learning / LLM Reasoning / RLVR / GRPO  
 **Keywords**: RLVR, Advantage Degeneration, EchoClip, Step-Level Entropy, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/](https://en.papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/)  
 
 ## TL;DR
 This paper identifies that in the late stages of RLVR training, GRPO-style methods suffer from "advantage degeneration"—where vanishing gradients occur because a group of rollouts all achieve success. The authors propose EchoRL: it identifies the "hardest yet successful" prefix, termed EchoClip, based on **step-level entropy peaks** from verified-success rollouts. This is added to the loss as an auxiliary SFT term, consistently delivering improvements of up to 5.6% ID and 5.0% OOD across 4 RLVR frameworks, 5 backbones, and 10 benchmarks.

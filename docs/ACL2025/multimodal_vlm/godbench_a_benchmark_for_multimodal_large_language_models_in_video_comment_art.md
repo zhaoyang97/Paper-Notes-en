@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae63e1aa62a2d34a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/) for clean math rendering, diagrams, and cross-venue search.
+
 # GODBench: A Benchmark for Multimodal Large Language Models in Video Comment Art
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.11436](https://arxiv.org/abs/2505.11436)  
 **Code**: [https://github.com/stan-lei/GODBench-ACL2025](https://github.com/stan-lei/GODBench-ACL2025)  
 **Area**: Multimodal VLM / Creative Generation  
-**Keywords**: Video Comment Art, Multimodal Large Language Models, Creative Evaluation Benchmark, Ripple of Thought, Video Understanding
+**Keywords**: Video Comment Art, Multimodal Large Language Models, Creative Evaluation Benchmark, Ripple of Thought, Video Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/](https://en.papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/)  
 
 ## TL;DR
 

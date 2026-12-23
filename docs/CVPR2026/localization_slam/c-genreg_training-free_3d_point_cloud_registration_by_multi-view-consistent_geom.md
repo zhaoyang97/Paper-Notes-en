@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1f17cfd50b5cae1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-GenReg: Training-Free 3D Point Cloud Registration by Multi-View-Consistent Geometry-to-Image Generation with Probabilistic Modalities Fusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.16680](https://arxiv.org/abs/2604.16680)  
 **Code**: https://github.com/yuvalH9/CGenReg (Available)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Point Cloud Registration, Training-Free, World Foundation Model, Vision Foundation Model, Probabilistic Fusion
+**Keywords**: Point Cloud Registration, Training-Free, World Foundation Model, Vision Foundation Model, Probabilistic Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/](https://en.papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/)  
 
 ## TL;DR
 C-GenReg utilizes a pretrained World Foundation Model (Cosmos-Transfer) to render the geometry of input point clouds into "multi-view consistent RGB views." It then extracts correspondences using a Vision Foundation Model (VFM) pretrained for dense matching (MASt3R) and merges the correspondence posteriors from the image and original geometric branches via a Noisy-AND probabilistic fusion. This zero-training, plug-and-play framework is the first generative registration method to successfully operate on real-world outdoor LiDAR.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b95d19b6ea59b735
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleLong: A Multi-Timescale Benchmark for Long Video Understanding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=95sD6KKq51](https://openreview.net/forum?id=95sD6KKq51)  
 **Code**: https://github.com/multimodal-art-projection/ScaleLong  
 **Area**: Video Understanding  
-**Keywords**: Long Video Understanding, Multi-Timescale, MLLM Evaluation, Intra-video QA, U-shaped Curve
+**Keywords**: Long Video Understanding, Multi-Timescale, MLLM Evaluation, Intra-video QA, U-shaped Curve  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/](https://en.papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/)  
 
 ## TL;DR
 ScaleLong proposes the first benchmark that embeds questions across four timescales—Clip, Shot, Event, and Story—**into the same long video**. This allows for a direct comparison of MLLM capabilities across different temporal granularities while keeping content fixed, revealing a consistent U-shaped performance curve (high at both ends, collapsed in the middle) across 23 models.

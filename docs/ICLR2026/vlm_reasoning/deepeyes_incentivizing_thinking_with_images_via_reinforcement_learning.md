@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1e5cfa84302da86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepEyes: Incentivizing "Thinking with Images" via Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xUyMXkI958](https://openreview.net/forum?id=xUyMXkI958)  
 **Code**: https://github.com/Visual-Agent/DeepEyes  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Visual Language Models, Reinforcement Learning, Active Perception, Interleaved Multimodal Chain-of-Thought, Visual Grounding
+**Keywords**: Visual Language Models, Reinforcement Learning, Active Perception, Interleaved Multimodal Chain-of-Thought, Visual Grounding  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/)  
 
 ## TL;DR
 DeepEyes enables Visual Language Models (VLM) to internalize "zooming into images" as an inherent action within the reasoning chain. Without relying on SFT cold-start or external tools, end-to-end reinforcement learning allows the model to learn to actively crop and zoom into key regions during reasoning. This elevates a 7B model from 71.2% to 90.1% on the V* high-resolution benchmark.

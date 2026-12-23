@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c632163a0db7431
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Limited Preference Data? Learning Better Reward Model with Latent Space Synthesis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26074](https://arxiv.org/abs/2509.26074)  
 **Code**: [https://github.com/deeplearning-wisc/lens](https://github.com/deeplearning-wisc/lens)  
 **Area**: LLM Alignment
-**Keywords**: reward modeling, latent space synthesis, VAE, preference data augmentation, RLHF
+**Keywords**: reward modeling, latent space synthesis, VAE, preference data augmentation, RLHF  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/](https://en.papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/)  
 
 ## TL;DR
 This paper proposes LENS, a framework that synthesizes preference data pairs in the latent space of LLM embeddings via a VAE, bypassing costly text generation and achieving substantial improvements in reward model performance at dramatically reduced computational cost (16,000× smaller model, 18× faster generation).

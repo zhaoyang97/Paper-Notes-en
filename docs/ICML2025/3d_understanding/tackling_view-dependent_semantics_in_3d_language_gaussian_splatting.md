@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42cb24d6b70708e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/3d_understanding/tackling_view-dependent_semantics_in_3d_language_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/3d_understanding/tackling_view-dependent_semantics_in_3d_language_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaGa: Tackling View-Dependent Semantics in 3D Language Gaussian Splatting
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.24746](https://arxiv.org/abs/2505.24746)  
 **Code**: [GitHub](https://github.com/SJTU-DeepVisionLab/LaGa)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, open-vocabulary segmentation, view-dependent semantics, scene decomposition, CLIP
+**Keywords**: 3D Gaussian Splatting, open-vocabulary segmentation, view-dependent semantics, scene decomposition, CLIP  
+**Web**: [https://en.papernotes.org/ICML2025/3d_understanding/tackling_view-dependent_semantics_in_3d_language_gaussian_splatting/](https://en.papernotes.org/ICML2025/3d_understanding/tackling_view-dependent_semantics_in_3d_language_gaussian_splatting/)  
 
 ## TL;DR
 

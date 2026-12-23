@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 080314cd2fd38f69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/refta_breaking_the_weight_reconstruction_bottleneck_in_tensorized_parameter-effi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/refta_breaking_the_weight_reconstruction_bottleneck_in_tensorized_parameter-effi/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFTA: Breaking the Weight Reconstruction Bottleneck in Tensorized Parameter-Efficient Fine-Tuning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_ReFTA_Breaking_the_Weight_Reconstruction_Bottleneck_in_Tensorized_Parameter_Efficient_Fine-Tuning_CVPR_2026_paper.html)  
 **Code**: https://github.com/jzheng20/ReFTA  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
-**Keywords**: Parameter-Efficient Fine-Tuning, Tensor Decomposition, T-SVD, Low-Rank Adaptation, Quantization Error
+**Keywords**: Parameter-Efficient Fine-Tuning, Tensor Decomposition, T-SVD, Low-Rank Adaptation, Quantization Error  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/refta_breaking_the_weight_reconstruction_bottleneck_in_tensorized_parameter-effi/](https://en.papernotes.org/CVPR2026/model_compression/refta_breaking_the_weight_reconstruction_bottleneck_in_tensorized_parameter-effi/)  
 
 ## TL;DR
 ReFTA stacks cross-layer weights into a third-order tensor and utilizes T-SVD to extract and fine-tune only the principal components. By leveraging the operator commutativity of tensor algebra, it swaps the order of "multiplication by $U_0^\top$" and "multiplication by input $X$." This entirely eliminates the redundant reconstruction of tensorized weights during forward and backward passes, achieving higher average accuracy in image classification and NLU with 96% fewer trainable parameters than LoRA.

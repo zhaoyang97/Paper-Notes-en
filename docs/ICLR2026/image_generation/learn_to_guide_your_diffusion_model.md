@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 58b25b03bdb85f34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn to Guide Your Diffusion Model
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 58b25b03bdb85f34
 **Code**: Not released  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: classifier-free guidance, adaptive guidance, self-consistency, MMD, text-to-image generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/](https://en.papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/)  
 
 ## TL;DR
 This paper learns the manually set fixed guidance scale in Classifier-Free Guidance (CFG) as a function of the condition and the denoising time interval. The function is trained using self-consistency distribution matching. It achieves a better trade-off between sample quality, distribution matching, and prompt alignment in ImageNet, CelebA, and text-to-image generation compared to fixed CFG or limited interval guidance.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 8656188e44b50074
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAViS: Text-bridged Audio-Visual Segmentation with Foundation Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.11436](https://arxiv.org/abs/2506.11436)  
 **Code**: Not released  
 **Area**: Image Segmentation
-**Keywords**: Audio-visual segmentation, foundation models, SAM2, ImageBind, text bridging, cross-modal alignment, zero-shot segmentation
+**Keywords**: Audio-visual segmentation, foundation models, SAM2, ImageBind, text bridging, cross-modal alignment, zero-shot segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/](https://en.papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/)  
 
 ## TL;DR
 

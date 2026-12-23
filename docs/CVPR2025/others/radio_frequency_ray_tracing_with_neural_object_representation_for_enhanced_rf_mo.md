@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ae2c6923568c0390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/radio_frequency_ray_tracing_with_neural_object_representation_for_enhanced_rf_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/radio_frequency_ray_tracing_with_neural_object_representation_for_enhanced_rf_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radio Frequency Ray Tracing with Neural Object Representation for Enhanced RF Modeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18635](https://arxiv.org/abs/2411.18635)  
 **Code**: None  
 **Area**: Signal Communication / 3D Vision  
-**Keywords**: RF Propagation Modeling, Neural Object Representation, Ray Tracing, Electromagnetic Simulation, Millimeter Wave
+**Keywords**: RF Propagation Modeling, Neural Object Representation, Ray Tracing, Electromagnetic Simulation, Millimeter Wave  
+**Web**: [https://en.papernotes.org/CVPR2025/others/radio_frequency_ray_tracing_with_neural_object_representation_for_enhanced_rf_mo/](https://en.papernotes.org/CVPR2025/others/radio_frequency_ray_tracing_with_neural_object_representation_for_enhanced_rf_mo/)  
 
 ## TL;DR
 

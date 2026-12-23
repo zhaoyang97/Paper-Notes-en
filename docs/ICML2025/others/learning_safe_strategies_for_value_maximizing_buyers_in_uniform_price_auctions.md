@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e7aaba6921be9cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Safe Strategies for Value Maximizing Buyers in Uniform Price Auctions
 
 **Conference**: ICML2025  
 **arXiv**: [2406.03674](https://arxiv.org/abs/2406.03674)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Uniform Price Auctions, Safe Bidding Strategies, Value Maximization, RoI Constraint, Online Learning, Regret Bound
+**Keywords**: Uniform Price Auctions, Safe Bidding Strategies, Value Maximization, RoI Constraint, Online Learning, Regret Bound  
+**Web**: [https://en.papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/](https://en.papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/)  
 
 ## TL;DR
 For value-maximizing buyers with RoI constraints in repeated uniform-price multi-unit auctions, this work introduces the concept of "safe bidding strategies," proves that they only need to satisfy mild no-overbidding conditions, and designs a polynomial-time online learning algorithm that achieves a regret bound of $\widetilde{O}(M\sqrt{mT})$.

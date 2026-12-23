@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 87606f39deb67b99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # InputDSA: Demixing, then comparing recurrent and externally driven dynamics
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: 87606f39deb67b99
 **Code**: To be confirmed  
 **Area**: Neural Dynamics / Representation and Dynamical Similarity  
 **Keywords**: Dynamical Similarity, DSA, Koopman, DMDc, Subspace Identification, Input-driven dynamics, RNN, Neural Data  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/](https://en.papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/)  
 
 ## TL;DR
 The authors extend the Dynamical Similarity Analysis (DSA) method from autonomous to non-autonomous systems. By utilizing Subspace Dynamic Mode Decomposition with control (SubspaceDMDc) to simultaneously estimate the intrinsic operator $A$ and the input operator $B$, InputDSA enables the separate comparison of "intrinsic dynamics" and "input-driven dynamics" under partial observation, noise, or when only proxy inputs are available.

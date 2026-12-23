@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51420eb37a06595c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptCCD: Learning Gaussian Mixture Prompt Pool for Continual Category Discovery
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.19001](https://arxiv.org/abs/2407.19001)  
 **Code**: Yes (Project Page)  
 **Area**: Self-supervised Learning  
-**Keywords**: Continual Category Discovery, Gaussian Mixture Models, Prompt Learning, Catastrophic Forgetting, Unlabeled Categories
+**Keywords**: Continual Category Discovery, Gaussian Mixture Models, Prompt Learning, Catastrophic Forgetting, Unlabeled Categories  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/](https://en.papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/)  
 
 ## TL;DR
 

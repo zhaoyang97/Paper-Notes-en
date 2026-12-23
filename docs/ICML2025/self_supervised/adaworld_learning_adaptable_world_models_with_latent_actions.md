@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cea4b5002d8c69bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaWorld: Learning Adaptable World Models with Latent Actions
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.18938](https://arxiv.org/abs/2503.18938)  
 **Code**: [https://adaptable-world-model.github.io](https://adaptable-world-model.github.io)  
 **Area**: Self-Supervised Learning  
-**Keywords**: World Models, Latent Actions, Self-Supervised, Video Pre-training, Action Transfer
+**Keywords**: World Models, Latent Actions, Self-Supervised, Video Pre-training, Action Transfer  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions/](https://en.papernotes.org/ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions/)  
 
 ## TL;DR
 AdaWorld is proposed, which builds highly adaptable world models by performing action-aware pre-training through self-supervised extraction of latent actions from videos, supporting zero-shot action transfer and fast adaptation to new environments with few interactions.

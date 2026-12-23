@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4a9800376c44ce0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/monitoring_decoding_mitigating_hallucination_via_evaluating_the_factuality_of_pa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/monitoring_decoding_mitigating_hallucination_via_evaluating_the_factuality_of_pa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monitoring Decoding: Mitigating Hallucination via Evaluating the Factuality of Partial Response during Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.03106](https://arxiv.org/abs/2503.03106)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, Decoding Strategy, Monitor Function, Tree Search, Partial Response Evaluation
+**Keywords**: Hallucination Mitigation, Decoding Strategy, Monitor Function, Tree Search, Partial Response Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/monitoring_decoding_mitigating_hallucination_via_evaluating_the_factuality_of_pa/](https://en.papernotes.org/ACL2025/hallucination/monitoring_decoding_mitigating_hallucination_via_evaluating_the_factuality_of_pa/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f274f1006fd5dea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying the Role of OpenFold Components in Protein Structure Prediction
 
 **Conference**: NeurIPS 2025 (Workshop)  
 **arXiv**: [2511.14781](https://arxiv.org/abs/2511.14781)  
 **Code**: None (based on the OpenFold open-source implementation)  
 **Area**: Protein Structure Prediction / Interpretability  
-**Keywords**: OpenFold, AlphaFold2, Evoformer, Component Ablation, Protein Length
+**Keywords**: OpenFold, AlphaFold2, Evoformer, Component Ablation, Protein Length  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/](https://en.papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/)  
 
 ## TL;DR
 

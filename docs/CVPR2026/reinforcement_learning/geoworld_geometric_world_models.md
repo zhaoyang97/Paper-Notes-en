@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 25297498e7a547df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoWorld: Geometric World Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23058](https://arxiv.org/abs/2602.23058)  
 **Code**: [https://steve-zeyu-zhang.github.io/GeoWorld](https://steve-zeyu-zhang.github.io/GeoWorld)  
 **Area**: Reinforcement Learning  
-**Keywords**: Geometric World Models, Hyperbolic Space, JEPA, Reinforcement Learning, Long-term Planning
+**Keywords**: Geometric World Models, Hyperbolic Space, JEPA, Reinforcement Learning, Long-term Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/](https://en.papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/)  
 
 ## TL;DR
 GeoWorld maps the latent representations of predictive world models from Euclidean space onto hyperbolic manifolds. By maintaining geometric structures and hierarchical relationships through Hyperbolic JEPA and employing Geometric Reinforcement Learning to optimize multi-step planning, it achieves improvements of approximately 3% SR (3 steps) and 2% SR (4 steps) on CrossTask and COIN.

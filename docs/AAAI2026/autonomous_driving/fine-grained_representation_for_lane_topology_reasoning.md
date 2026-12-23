@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f7e31dd763334798
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/fine-grained_representation_for_lane_topology_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/fine-grained_representation_for_lane_topology_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Representation for Lane Topology Reasoning
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: f7e31dd763334798
 **Authors**: Guoqing Xu, Yiheng Li, Yang Yang (Beijing Institute of Technology)
 **Code**: [GitHub](https://github.com/GXmmm18/TopoFG)  
 **Area**: Autonomous Driving
-**Keywords**: Lane topology reasoning, fine-grained queries, BEV perception, boundary point topology, denoising training
+**Keywords**: Lane topology reasoning, fine-grained queries, BEV perception, boundary point topology, denoising training  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/fine-grained_representation_for_lane_topology_reasoning/](https://en.papernotes.org/AAAI2026/autonomous_driving/fine-grained_representation_for_lane_topology_reasoning/)  
 
 ## TL;DR
 

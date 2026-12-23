@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c17bda2138a98533
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/reinforcement_learning/octopus_embodied_vision-language_programmer_from_environmental_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/reinforcement_learning/octopus_embodied_vision-language_programmer_from_environmental_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Octopus: Embodied Vision-Language Programmer from Environmental Feedback
 
 **Conference**: ECCV2024  
 **arXiv**: [2310.08588](https://arxiv.org/abs/2310.08588)  
 **Code**: [GitHub](https://github.com/dongyh20/Octopus)  
 **Area**: Robotics  
-**Keywords**: Embodied AI, vision-language model, code generation, reinforcement learning, environmental feedback
+**Keywords**: Embodied AI, vision-language model, code generation, reinforcement learning, environmental feedback  
+**Web**: [https://en.papernotes.org/ECCV2024/reinforcement_learning/octopus_embodied_vision-language_programmer_from_environmental_feedback/](https://en.papernotes.org/ECCV2024/reinforcement_learning/octopus_embodied_vision-language_programmer_from_environmental_feedback/)  
 
 ## TL;DR
 

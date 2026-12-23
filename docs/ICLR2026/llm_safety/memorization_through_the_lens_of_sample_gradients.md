@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9dd4264f10eed1c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memorization Through the Lens of Sample Gradients
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9dd4264f10eed1c1
 **Code**: [https://github.com/DeepakTatachar/Sample-Gradient-Memorization](https://github.com/DeepakTatachar/Sample-Gradient-Memorization)  
 **Area**: Safety  
 **Keywords**: memorization, sample gradient, generalization, privacy, double descent, early stopping  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/](https://en.papernotes.org/ICLR2026/llm_safety/memorization_through_the_lens_of_sample_gradients/)  
 
 ## TL;DR
 This paper proposes **Cumulative Sample Gradient (CSG)**—the accumulation of the "loss gradient with respect to the input" throughout the training process—as an efficient proxy for Feldman's memorization score. Theoretically, it proves that CSG is linearly bounded by both the degree of memorization and the learning time. This leads to the discovery of an early stopping criterion at the peak of the weight norm, which requires no validation set and accelerates memorization estimation by up to 5 orders of magnitude.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1340f38712fb9b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Push-and-Step: From RL-Based Balance Recovery to Physical Simulation of Dense Crowds
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jensen_Push-and-Step_From_RL-Based_Balance_Recovery_to_Physical_Simulation_of_Dense_CVPR_2026_paper.html)  
 **Code**: https://github.com/alexis-jensen/Push-and-Step  
 **Area**: Human Understanding / Physical Simulation / Reinforcement Learning  
-**Keywords**: Dense Crowd Simulation, Balance Recovery, Physical Humanoid Simulation, Two-stage Reinforcement Learning, Social-aware Contact
+**Keywords**: Dense Crowd Simulation, Balance Recovery, Physical Humanoid Simulation, Two-stage Reinforcement Learning, Social-aware Contact  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/](https://en.papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/)  
 
 ## TL;DR
 A two-stage deep reinforcement learning (RL) framework is used to train full-body physical humanoid agents. In the first stage, agents learn "stepping to recover balance" after being pushed through motion imitation and physical balance rewards. In the second stage, the policy is fine-tuned using AdaptNet with a "hand-to-shoulder contact" heuristic. This allows agents in dense crowds to socially dissipate impact by pushing or leaning on neighbors, successfully reproducing phenomena such as force propagation, falls, and crowd crushes in a purely physical simulation.

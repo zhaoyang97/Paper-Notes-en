@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc4f7687aed18709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Resource-Constrained Training of Transformers via Subspace Optimization
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.09160](https://arxiv.org/abs/2510.09160)  
 **Code**: [https://github.com/Le-TrungNguyen/ICLR2026-WASI.git](https://github.com/Le-TrungNguyen/ICLR2026-WASI.git)  
 **Area**: AI Security  
-**Keywords**: subspace optimization, transformer compression, SVD, activation compression, edge deployment
+**Keywords**: subspace optimization, transformer compression, SVD, activation compression, edge deployment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/](https://en.papernotes.org/ICLR2026/llm_efficiency/efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/)  
 
 ## TL;DR
 

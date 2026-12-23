@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 750db7dbf693793e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Robustly Reconstruct Dynamic Scenes from Low-Light Spike Streams
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 750db7dbf693793e
 **Code**: [GitHub](https://github.com/Acnext/Learning-to-Robustly-Reconstruct-Dynamic-Scenes-from-Low-light-Spike-Streams/)  
 **Area**: Image Reconstruction / Neuromorphic Vision  
 **Keywords**: Spike Camera, Low-Light Reconstruction, Bidirectional Recurrent Network, Light-Robust Representation, High-Speed Scenes  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/](https://en.papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)  
 
 ## TL;DR
 

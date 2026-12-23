@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c10e7d58bb7568b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/remindrag_low-cost_llm-guided_knowledge_graph_traversal_for_efficient_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/remindrag_low-cost_llm-guided_knowledge_graph_traversal_for_efficient_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReMindRAG: Low-Cost LLM-Guided Knowledge Graph Traversal for Efficient RAG
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13193](https://arxiv.org/abs/2510.13193)  
 **Code**: [Available](https://github.com/kilgrims/ReMindRAG)  
 **Area**: Graph Learning / RAG
-**Keywords**: Knowledge Graph, RAG, LLM-Guided Graph Traversal, Memory Replay, Training-Free Memory
+**Keywords**: Knowledge Graph, RAG, LLM-Guided Graph Traversal, Memory Replay, Training-Free Memory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/remindrag_low-cost_llm-guided_knowledge_graph_traversal_for_efficient_rag/](https://en.papernotes.org/NeurIPS2025/graph_learning/remindrag_low-cost_llm-guided_knowledge_graph_traversal_for_efficient_rag/)  
 
 ## TL;DR
 

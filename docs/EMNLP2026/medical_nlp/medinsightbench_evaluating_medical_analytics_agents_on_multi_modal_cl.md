@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: e8e3854bffc082bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedInsightBench: Evaluating Medical Analytics Agents on Multi-Modal Clinical Records
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1272/)  
 **Area**: Medical LLM  
-**Keywords**: Medical agent benchmark, Digital pathology, Clinical insight discovery, Whole slide imaging, Multi-agent orchestration
+**Keywords**: Medical agent benchmark, Digital pathology, Clinical insight discovery, Whole slide imaging, Multi-agent orchestration  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/](https://en.papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/)  
 
 ## TL;DR
 This paper introduces MedInsightBench, the first benchmark evaluating medical analytics agents on goal-driven, multi-step insight discovery from paired whole-slide pathology images and clinical reports, and proposes MedInsightAgent, an agentic framework that synergizes visual root finding, specialized pathology tool inspection, and iterative question composition to substantially surpass baseline multi-modal models and generic agents.

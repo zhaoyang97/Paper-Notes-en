@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 099f7d50d2b4085a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elevating All Zero-Shot Sketch-Based Image Retrieval Through Multimodal Prompt Learning
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.04207](https://arxiv.org/abs/2407.04207)  
 **Code**: [Project Page](https://mainaksingha01.github.io/SpLIP/)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Sketch-Based Image Retrieval (SBIR), Multimodal Prompt Learning, Zero-Shot Learning, Cross-Modal Alignment
+**Keywords**: CLIP, Sketch-Based Image Retrieval (SBIR), Multimodal Prompt Learning, Zero-Shot Learning, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/](https://en.papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)  
 
 ## TL;DR
 

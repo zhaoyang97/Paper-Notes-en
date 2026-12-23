@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 77c218405a2668a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_interpret_and_leverage_structured_linguistic_representations_a_case_stu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_interpret_and_leverage_structured_linguistic_representations_a_case_stu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Interpret and Leverage Structured Linguistic Representations? A Case Study with AMRs
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM / NLP  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_llms_interpret_and_leverage_structured_linguistic_representations_a_case_stu/](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_interpret_and_leverage_structured_linguistic_representations_a_case_stu/)  
 
 ## TL;DR
 

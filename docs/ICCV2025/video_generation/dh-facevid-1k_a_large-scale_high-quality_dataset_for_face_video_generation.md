@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e906d575bbc3b749
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/dh-facevid-1k_a_large-scale_high-quality_dataset_for_face_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/dh-facevid-1k_a_large-scale_high-quality_dataset_for_face_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DH-FaceVid-1K: A Large-Scale High-Quality Dataset for Face Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.07151](https://arxiv.org/abs/2410.07151)  
 **Code**: [Project Page](https://luna-ai-lab.github.io/DH-FaceVid-1K/)  
 **Area**: Image Generation / Face Video Generation
-**Keywords**: face video dataset, video generation, text-to-video, image-to-video, diffusion models
+**Keywords**: face video dataset, video generation, text-to-video, image-to-video, diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/dh-facevid-1k_a_large-scale_high-quality_dataset_for_face_video_generation/](https://en.papernotes.org/ICCV2025/video_generation/dh-facevid-1k_a_large-scale_high-quality_dataset_for_face_video_generation/)  
 
 ## TL;DR
 

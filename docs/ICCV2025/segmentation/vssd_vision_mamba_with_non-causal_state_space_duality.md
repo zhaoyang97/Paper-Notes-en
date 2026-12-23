@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea0b90465d79cf46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/vssd_vision_mamba_with_non-causal_state_space_duality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/vssd_vision_mamba_with_non-causal_state_space_duality/) for clean math rendering, diagrams, and cross-venue search.
+
 # VSSD: Vision Mamba with Non-Causal State Space Duality
 
 **Conference**: ICCV 2025
 **arXiv**: [2407.18559](https://arxiv.org/abs/2407.18559)  
 **Code**: [GitHub](https://github.com/YuHengsss/VSSD)  
 **Area**: Image Segmentation
-**Keywords**: State Space Models, Mamba2, Non-Causal SSD, Visual Backbone, Linear Complexity
+**Keywords**: State Space Models, Mamba2, Non-Causal SSD, Visual Backbone, Linear Complexity  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/vssd_vision_mamba_with_non-causal_state_space_duality/](https://en.papernotes.org/ICCV2025/segmentation/vssd_vision_mamba_with_non-causal_state_space_duality/)  
 
 ## TL;DR
 

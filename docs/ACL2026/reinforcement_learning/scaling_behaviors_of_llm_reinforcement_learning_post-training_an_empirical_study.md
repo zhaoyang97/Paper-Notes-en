@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45ec3498bcf4dfd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/scaling_behaviors_of_llm_reinforcement_learning_post-training_an_empirical_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/scaling_behaviors_of_llm_reinforcement_learning_post-training_an_empirical_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Behaviors of LLM Reinforcement Learning Post-Training: An Empirical Study
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.25300](https://arxiv.org/abs/2509.25300)  
 **Code**: [GitHub](https://github.com/reasoning360/rl-scaling)  
 **Area**: Reinforcement Learning / Scaling Laws  
-**Keywords**: Reinforcement Learning Post-Training, Scaling Laws, Mathematical Reasoning, Learning Efficiency, Data Reuse
+**Keywords**: Reinforcement Learning Post-Training, Scaling Laws, Mathematical Reasoning, Learning Efficiency, Data Reuse  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/scaling_behaviors_of_llm_reinforcement_learning_post-training_an_empirical_study/](https://en.papernotes.org/ACL2026/reinforcement_learning/scaling_behaviors_of_llm_reinforcement_learning_post-training_an_empirical_study/)  
 
 ## TL;DR
 

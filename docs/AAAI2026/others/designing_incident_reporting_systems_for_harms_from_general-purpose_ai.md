@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 10a09df306d1befe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Incident Reporting Systems for Harms from General-Purpose AI
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.05914](https://arxiv.org/abs/2511.05914)  
 **Code**: None  
 **Area**: AI Safety & Governance
-**Keywords**: AI Incident Reporting, AI Governance, Safety-Critical Systems, Policy Design, General-Purpose AI
+**Keywords**: AI Incident Reporting, AI Governance, Safety-Critical Systems, Policy Design, General-Purpose AI  
+**Web**: [https://en.papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/](https://en.papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/)  
 
 ## TL;DR
 Through a literature review and case studies of nine safety-critical industries (nuclear energy, aviation, healthcare, etc.), this paper proposes a seven-dimensional institutional design framework for AI incident reporting systems, providing systematic guidance for policy design of general-purpose AI incident reporting in the United States.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e2fae932871163b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/) for clean math rendering, diagrams, and cross-venue search.
+
 # CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CREval_An_Automated_Interpretable_Evaluation_for_Creative_Image_Manipulation_under_CVPR_2026_paper.html)  
 **Code**: https://github.com/ChonghuinanWang/CREval  
 **Area**: Image Generation / Evaluation Benchmarks  
-**Keywords**: Instruct-based Image Editing, Creative Editing Evaluation, VQA Scoring, MLLM Evaluation, Benchmark Construction
+**Keywords**: Instruct-based Image Editing, Creative Editing Evaluation, VQA Scoring, MLLM Evaluation, Benchmark Construction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/](https://en.papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/)  
 
 ## TL;DR
 CREval replaces the "black-box scoring" of MLLMs with a VQA paradigm—generating truth-grounded binary questions and awarding points only for correct answers. Accompanied by CREval-Bench (874 samples across 3 categories and 9 dimensions), it decomposes evaluation into three interpretable metrics: Instruction Following (IF), Visual Consistency (VC), and Visual Quality (VQ). It reveals that current models still struggle with "free-form creative editing," particularly in preserving identity-defining elements of the original image.

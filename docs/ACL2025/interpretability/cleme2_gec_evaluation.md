@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d0e6a808e35594fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLEME2.0: Towards Interpretable Evaluation by Disentangling Edits for Grammatical Error Correction
 
 **Conference**: ACL 2025 (Long Paper)  
 **arXiv**: [2407.00934](https://arxiv.org/abs/2407.00934)  
 **Code**: [https://github.com/THUKElab/CLEME](https://github.com/THUKElab/CLEME)  
 **Area**: Natural Language Processing / Grammatical Error Correction Evaluation  
-**Keywords**: Grammatical Error Correction, evaluation metric, interpretability, Edit Disentangling, Reference-based Metric
+**Keywords**: Grammatical Error Correction, evaluation metric, interpretability, Edit Disentangling, Reference-based Metric  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/](https://en.papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/)  
 
 ## TL;DR
 This paper proposes CLEME2.0, an interpretable reference-based GEC evaluation metric. By disentangling edits into four categories (correct correction TP, wrong correction FPne, under-correction FN, and over-correction FPun) and combining them with edit weighting techniques, it achieves state-of-the-art correlation with human judgments on both GJG15 and SEEDA datasets.

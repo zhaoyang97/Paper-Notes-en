@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4863953207be93c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # QPrompt-R1: Real-Time Reasoning for Domain-Generalized Semantic Segmentation via Group-Relative Query Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vttn6pCwut](https://openreview.net/forum?id=Vttn6pCwut)  
 **Code**: https://github.com/ (Paper labeled "QPrompt-R1", official address pending ⚠️)  
 **Area**: Semantic Segmentation / Domain Generalization / Real-Time Inference  
-**Keywords**: Domain Generalized Segmentation, Real-Time Segmentation, Visual Foundation Models, Query Prompt, Group-Relative Optimization
+**Keywords**: Domain Generalized Segmentation, Real-Time Segmentation, Visual Foundation Models, Query Prompt, Group-Relative Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/](https://en.papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/)  
 
 ## TL;DR
 Addressing the challenge of achieving both real-time performance and cross-domain robustness in semantic segmentation, this paper identifies that the bottleneck of slow DGSS lies in the heavy segmentation head rather than the VFM backbone. By injecting learnable queries only into the final layer of the VFM (QPrompt), the authors achieve a lightweight architecture approximating query-decoding. Combined with Group-Relative Query Alignment (GRQA) active only during training, the method unlocks generalization capabilities and approaches heavy DGSS performance at 54 FPS.

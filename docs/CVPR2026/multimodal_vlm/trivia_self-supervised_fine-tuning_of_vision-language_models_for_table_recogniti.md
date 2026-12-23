@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47f192d9482780bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRivia: Self-supervised Fine-tuning of Vision-Language Models for Table Recognition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.01248](https://arxiv.org/abs/2512.01248)  
 **Code**: [https://github.com/HKU-TASR/TRivia](https://github.com/HKU-TASR/TRivia)  
 **Area**: Multimodal VLM  
-**Keywords**: Table recognition, self-supervised fine-tuning, GRPO, vision-language models, reinforcement learning
+**Keywords**: Table recognition, self-supervised fine-tuning, GRPO, vision-language models, reinforcement learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/](https://en.papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/)  
 
 ## TL;DR
 The TRivia self-supervised fine-tuning framework is proposed, which enables VLMs to learn table recognition directly from unlabeled table images through table Question Answering (QA)-driven GRPO reinforcement learning. With 3B parameters, TRivia-3B outperforms proprietary models such as Gemini 2.5 Pro and GPT-5 across multiple benchmarks.

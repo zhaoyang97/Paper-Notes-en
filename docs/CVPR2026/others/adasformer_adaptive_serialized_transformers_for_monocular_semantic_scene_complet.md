@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6f6f9a82bec84c1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/adasformer_adaptive_serialized_transformers_for_monocular_semantic_scene_complet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/adasformer_adaptive_serialized_transformers_for_monocular_semantic_scene_complet/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaSFormer: Adaptive Serialized Transformers for Monocular Semantic Scene Completion from Indoor Environments
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25494](https://arxiv.org/abs/2603.25494)  
 **Code**: [https://github.com/alanWXZ/AdaSFormer](https://github.com/alanWXZ/AdaSFormer)  
 **Area**: Others  
-**Keywords**: Semantic Scene Completion, Serialized Transformer, Adaptive Attention, Indoor Scenes, Monocular RGB
+**Keywords**: Semantic Scene Completion, Serialized Transformer, Adaptive Attention, Indoor Scenes, Monocular RGB  
+**Web**: [https://en.papernotes.org/CVPR2026/others/adasformer_adaptive_serialized_transformers_for_monocular_semantic_scene_complet/](https://en.papernotes.org/CVPR2026/others/adasformer_adaptive_serialized_transformers_for_monocular_semantic_scene_complet/)  
 
 ## TL;DR
 This paper proposes AdaSFormer, a serialized Transformer framework for indoor Monocular Semantic Scene Completion (MSSC). By introducing three core designs—Adaptive Serialized Attention (with learnable offsets), Center Relative Position Encoding, and Convolution-Modulated Layer Normalization—it achieves SOTA performance on NYUv2 and Occ-ScanNet.

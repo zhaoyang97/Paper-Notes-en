@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 17bc51a3c16e8a47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/rethinking_residual_distribution_in_locate-then-edit_model_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/rethinking_residual_distribution_in_locate-then-edit_model_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Residual Distribution in Locate-then-Edit Model Editing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.03748](https://arxiv.org/abs/2502.03748)  
 **Code**: [GitHub](https://github.com/xpq-tech/BLUE)  
 **Area**: Interpretability  
-**Keywords**: model editing, locate-then-edit, residual distribution, knowledge editing, MEMIT
+**Keywords**: model editing, locate-then-edit, residual distribution, knowledge editing, MEMIT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/rethinking_residual_distribution_in_locate-then-edit_model_editing/](https://en.papernotes.org/NeurIPS2025/interpretability/rethinking_residual_distribution_in_locate-then-edit_model_editing/)  
 
 ## TL;DR
 

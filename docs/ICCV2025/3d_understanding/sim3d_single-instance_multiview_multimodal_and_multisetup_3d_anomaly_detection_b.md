@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ad1860e9e153f48f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/sim3d_single-instance_multiview_multimodal_and_multisetup_3d_anomaly_detection_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/sim3d_single-instance_multiview_multimodal_and_multisetup_3d_anomaly_detection_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # SiM3D: Single-Instance Multiview Multimodal and Multisetup 3D Anomaly Detection Benchmark
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21549](https://arxiv.org/abs/2506.21549)  
 **Code**: [alex-costanzino/SiM3D](https://alex-costanzino.github.io/SiM3D/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D anomaly detection, multiview, multimodal, single-instance, anomaly volume, synthetic-to-real
+**Keywords**: 3D anomaly detection, multiview, multimodal, single-instance, anomaly volume, synthetic-to-real  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/sim3d_single-instance_multiview_multimodal_and_multisetup_3d_anomaly_detection_b/](https://en.papernotes.org/ICCV2025/3d_understanding/sim3d_single-instance_multiview_multimodal_and_multisetup_3d_anomaly_detection_b/)  
 
 ## TL;DR
 

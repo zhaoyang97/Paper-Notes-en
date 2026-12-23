@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc6f75b6f5477d43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PairFlow: Closed-Form Source-Target Coupling for Few-Step Generation in Discrete Flow Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=awEvtKliMC](https://openreview.net/forum?id=awEvtKliMC)  
 **Code**: Project Page https://pair-flow.github.io  
 **Area**: Diffusion Models / Discrete Diffusion / Few-step Generation  
-**Keywords**: Discrete Flow Models, Few-step sampling, Closed-form velocity field, Source-target pairing, Teacher-free
+**Keywords**: Discrete Flow Models, Few-step sampling, Closed-form velocity field, Source-target pairing, Teacher-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/](https://en.papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/)  
 
 ## TL;DR
 PairFlow utilizes a closed-form discrete flow velocity field (determined by Hamming distance) to invert source samples from data. With preprocessing costs less than 1.7% of training time, it enables discrete flow models to achieve few-step generation performance that matches or exceeds distillation methods requiring pretrained teachers and fine-tuning.

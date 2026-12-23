@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d231177ca04a94a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/star_strategy-driven_automatic_jailbreak_red-teaming_for_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/star_strategy-driven_automatic_jailbreak_red-teaming_for_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAR: Strategy-driven Automatic Jailbreak Red-teaming for Large Language Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c2BygWVqag](https://openreview.net/forum?id=c2BygWVqag)  
 **Code**: None  
 **Area**: Alignment RLHF / LLM Safety  
-**Keywords**: Jailbreak Attack, Automated Red-teaming, Activation Space, Strategy Diversity, GRPO
+**Keywords**: Jailbreak Attack, Automated Red-teaming, Activation Space, Strategy Diversity, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/star_strategy-driven_automatic_jailbreak_red-teaming_for_large_language_model/](https://en.papernotes.org/ICLR2026/llm_safety/star_strategy-driven_automatic_jailbreak_red-teaming_for_large_language_model/)  
 
 ## TL;DR
 STAR shifts the exploration of jailbreak "strategies" from text space to the model's activation space. By representing known strategies as steering vectors, extracting orthogonal "strategy primitives" via PCA, and sampling new, semantically distinct strategies through random linear combinations, it then utilizes GRPO to train an open-source LLM as a "compiler" to translate abstract strategies into high-success jailbreak prompts. This approach significantly outperforms SOTAs like AutoDAN-Turbo in both attack success rate and strategy diversity.

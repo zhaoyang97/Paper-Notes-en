@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55f0a7b3d0c9f29f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Opti-NeuS: Neural Reconstruction for Dual-Layered Transparent and Opaque Objects
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Opti-NeuS_Neural_Reconstruction_for_Dual-Layered_Transparent_and_Opaque_Objects_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Transparent object reconstruction, neural implicit surfaces, refractive ray tracing, SDF, multi-view reconstruction
+**Keywords**: Transparent object reconstruction, neural implicit surfaces, refractive ray tracing, SDF, multi-view reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/](https://en.papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/)  
 
 ## TL;DR
 Opti-NeuS utilizes "two-stage layered reconstruction + a learnable Index of Refraction network (IoRNetwork)" to decouple and reconstruct dual-layered objects consisting of a transparent shell and an opaque core without controlled environments or extra inputs. By first suppressing refraction to reconstruct the outer surface and then using Snell's Law to trace refractive rays for the interior, it achieves lower Chamfer Distance than Alpha-NeuS, NeTO, and NU-NeRF.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e8c98e81ccfc77e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/making_mllms_blind_adversarial_smuggling_attacks_in_mllm_content_moderation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/making_mllms_blind_adversarial_smuggling_attacks_in_mllm_content_moderation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making MLLMs Blind: Adversarial Smuggling Attacks in MLLM Content Moderation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06950](https://arxiv.org/abs/2604.06950)  
 **Code**: [https://github.com/lizhiheng2025/SmuggleBench](https://github.com/lizhiheng2025/SmuggleBench)  
 **Area**: Multimodal VLM  
-**Keywords**: Adversarial Attacks, Content Moderation, Multimodal Large Language Models, Perceptual Blindness, Reasoning Blockade
+**Keywords**: Adversarial Attacks, Content Moderation, Multimodal Large Language Models, Perceptual Blindness, Reasoning Blockade  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/making_mllms_blind_adversarial_smuggling_attacks_in_mllm_content_moderation/](https://en.papernotes.org/ACL2026/llm_safety/making_mllms_blind_adversarial_smuggling_attacks_in_mllm_content_moderation/)  
 
 ## TL;DR
 

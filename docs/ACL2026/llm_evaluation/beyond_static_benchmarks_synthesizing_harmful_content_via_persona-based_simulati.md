@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e014fb3615ca7e3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_static_benchmarks_synthesizing_harmful_content_via_persona-based_simulati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_static_benchmarks_synthesizing_harmful_content_via_persona-based_simulati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Static Benchmarks: Synthesizing Harmful Content via Persona-based Simulation for Robust Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17020](https://arxiv.org/abs/2604.17020)  
 **Code**: https://github.com/huijelee/synthesizing_harmful_content (Available)  
 **Area**: LLM Safety Evaluation / Harmful Content Detection  
-**Keywords**: persona simulation, harmful content synthesis, safety classifier evaluation, Reddit data, diversity metrics
+**Keywords**: persona simulation, harmful content synthesis, safety classifier evaluation, Reddit data, diversity metrics  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/beyond_static_benchmarks_synthesizing_harmful_content_via_persona-based_simulati/](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_static_benchmarks_synthesizing_harmful_content_via_persona-based_simulati/)  
 
 ## TL;DR
 The authors drive LLM agents to act as users writing harmful comments on real Reddit posts using a "2D persona" (intrinsic identity + extrinsic strategy). This synthesizes a harmful content evaluation set that is more challenging, diverse, and comprehensive than traditional static benchmarks. It reduces the accuracy of four mainstream safety classifiers to 13–31% (vs. 60–94% on static sets), exposing the fact that existing benchmarks have been "over-saturated."

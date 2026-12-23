@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fa3e1024a3a95a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Models Meet Contextual Bandits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2402.10028](https://arxiv.org/abs/2402.10028)  
 **Code**: Available (GitHub)  
 **Area**: Image Generation / Diffusion Models / Online Learning
-**Keywords**: Diffusion Models, Contextual Bandits, Thompson Sampling, Bayesian Prior, Posterior Approximation
+**Keywords**: Diffusion Models, Contextual Bandits, Thompson Sampling, Bayesian Prior, Posterior Approximation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/)  
 
 ## TL;DR
 

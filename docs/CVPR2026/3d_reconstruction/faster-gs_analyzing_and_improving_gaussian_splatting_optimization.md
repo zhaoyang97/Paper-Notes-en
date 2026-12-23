@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d91278445f9a9395
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster-GS: Analyzing and Improving Gaussian Splatting Optimization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d91278445f9a9395
 **Code**: https://github.com/nerficgproject/faster-gaussian-splatting  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Training Acceleration, GPU Memory Optimization, Kernel Fusion, z-order Densification  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/](https://en.papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/)  
 
 ## TL;DR
 This paper systematically organizes, aligns, and integrates training acceleration techniques scattered across multiple 3DGS follow-up works into a clean baseline. By introducing "memory-coalescence-friendly z-order densification" and "backward-propagation-optimizer fusion + custom Adam," it accelerates 3DGS training by up to 5× and reduces VRAM by 30% without changing reconstruction quality or Gaussian count, compressing single-scene reconstruction to under 2 minutes.

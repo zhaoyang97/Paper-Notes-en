@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e892d4cda978e9fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLM Watermarks Robustly Prevent Unauthorized Knowledge Distillation?
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: e892d4cda978e9fc
 **Code**: None  
 **Area**: AI Safety  
 **Keywords**: LLM Watermarking, Knowledge Distillation, Watermark Radioactivity, Watermark Removal, Adversarial Attacks  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/](https://en.papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/)  
 
 ## TL;DR
 This paper presents the first systematic study on the robustness of LLM watermarks in preventing unauthorized knowledge distillation. It proposes three watermark removal attacks (Untargeted/Targeted Paraphrasing and Inference-Time Watermark Neutralization). The study reveals that Targeted Paraphrasing and Watermark Neutralization can thoroughly remove inherited watermarks, with Watermark Neutralization achieving zero extra training overhead while maintaining knowledge transfer efficiency.

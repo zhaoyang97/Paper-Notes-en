@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b404db19b588147
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Abstain Mask Retain Core: Time Series Prediction by Adaptive Masking Loss with Representation Consistency
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2510.19980](https://arxiv.org/abs/2510.19980)  
 **Code**: [GitHub](https://github.com/MazelTovy/AMRC)  
 **Area**: Time Series Forecasting / Information Bottleneck
-**Keywords**: time series forecasting, information bottleneck, adaptive masking, representation consistency, redundant features
+**Keywords**: time series forecasting, information bottleneck, adaptive masking, representation consistency, redundant features  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/](https://en.papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/)  
 
 ## TL;DR
 This paper reveals a counter-intuitive phenomenon in time series forecasting — that appropriately truncating historical inputs can improve prediction accuracy (termed the redundant feature learning problem) — and proposes AMRC based on information bottleneck theory. AMRC suppresses redundant feature learning via adaptive masking loss and representation consistency constraints, serving as a model-agnostic training framework that consistently improves performance across diverse architectures.

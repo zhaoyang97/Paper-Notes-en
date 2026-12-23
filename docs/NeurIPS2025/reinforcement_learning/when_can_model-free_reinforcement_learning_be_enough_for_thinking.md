@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18e255d93a9675bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Can Model-Free Reinforcement Learning be Enough for Thinking?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.17124](https://arxiv.org/abs/2506.17124)  
 **Code**: [https://github.com/prediction-action-lab/thinking-as-control](https://github.com/prediction-action-lab/thinking-as-control)  
 **Area**: Reinforcement Learning
-**Keywords**: Thought MDP, model-free RL, emergence of thinking behavior, policy initialization, dual-process theory
+**Keywords**: Thought MDP, model-free RL, emergence of thinking behavior, policy initialization, dual-process theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/)  
 
 ## TL;DR
 This paper proposes the Thought MDP formalism to characterize the conditions under which "thinking" behavior emerges under model-free RL: policy initialization is the decisive factor; thinking actions are equivalent to the agent performing one step of policy improvement before acting; and open-source LLMs satisfy the necessary conditions for thinking to emerge.

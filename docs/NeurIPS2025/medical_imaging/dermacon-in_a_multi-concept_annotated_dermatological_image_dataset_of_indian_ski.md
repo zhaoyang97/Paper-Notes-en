@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30c6203418ea360f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/) for clean math rendering, diagrams, and cross-venue search.
+
 # DermaCon-IN: A Multi-concept Annotated Dermatological Image Dataset of Indian Skin Disorders
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06099](https://arxiv.org/abs/2506.06099)  
 **Code**: [GitHub](https://github.com/) / [Harvard Dataverse](https://dataverse.harvard.edu/)  
 **Area**: Medical Imaging
-**Keywords**: dermatology dataset, Indian skin tone, concept bottleneck model, hierarchical classification, explainable AI
+**Keywords**: dermatology dataset, Indian skin tone, concept bottleneck model, hierarchical classification, explainable AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/](https://en.papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/)  
 
 ## TL;DR
 This work introduces DermaCon-IN—the first densely annotated dermatological image dataset predominantly featuring Indian skin tones (5,450 images / 3,002 patients / 245 diagnoses)—providing three-level hierarchical diagnostic labels, 47 lesion descriptors, and 49 anatomical site annotations, with benchmark evaluations using CNN, ViT, and concept bottleneck model architectures.

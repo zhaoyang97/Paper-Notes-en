@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 766a3898117fa189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Poly-attention: a general scheme for higher-order self-attention
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=amivrmQyvQ](https://openreview.net/forum?id=amivrmQyvQ)  
 **Code**: TBD  
 **Area**: Learning Theory / Attention Mechanisms / Computational Complexity  
-**Keywords**: Higher-order attention, Function composition, Fine-grained complexity, Expressivity, tree-attention
+**Keywords**: Higher-order attention, Function composition, Fine-grained complexity, Expressivity, tree-attention  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/](https://en.papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/)  
 
 ## TL;DR
 This paper proposes poly-attention—a class of higher-order self-attention mechanisms unified by an "attention polynomial" $h$ (where self-attention, tensor attention, and Strassen attention are special cases). It provides tight characterizations of the time complexity for exact/approximate computation and the expressivity of each mechanism. Consequently, it identifies a new mechanism, tree-attention, which performs arbitrary $r$-fold function composition in quadratic time, whereas all previous mechanisms capable of composition required super-quadratic time.

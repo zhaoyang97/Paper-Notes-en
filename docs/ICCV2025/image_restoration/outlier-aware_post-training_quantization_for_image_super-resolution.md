@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2058510e1396a6b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/outlier-aware_post-training_quantization_for_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/outlier-aware_post-training_quantization_for_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Outlier-Aware Post-Training Quantization for Image Super-Resolution
 
 **Conference**: ICCV 2025
 **arXiv**: [2511.00682](https://arxiv.org/abs/2511.00682)  
 **Code**: N/A  
 **Area**: Image Super-Resolution / Model Quantization
-**Keywords**: Post-training quantization, image super-resolution, activation outliers, piecewise linear quantization, sensitivity-aware
+**Keywords**: Post-training quantization, image super-resolution, activation outliers, piecewise linear quantization, sensitivity-aware  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/outlier-aware_post-training_quantization_for_image_super-resolution/](https://en.papernotes.org/ICCV2025/image_restoration/outlier-aware_post-training_quantization_for_image_super-resolution/)  
 
 ## TL;DR
 

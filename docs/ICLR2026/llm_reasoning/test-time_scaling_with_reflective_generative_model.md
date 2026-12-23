@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 492bd73e81177f91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_with_reflective_generative_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_with_reflective_generative_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Scaling with Reflective Generative Model
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tF56uyxdDy](https://openreview.net/forum?id=tF56uyxdDy)  
 **Code**: https://github.com/MetaStone-AI/XBai-o4/  
 **Area**: LLM Inference  
-**Keywords**: Test-Time Scaling, Process Reward Model, Self-supervised, Reasoning Trajectory Selection, Reflective Generation
+**Keywords**: Test-Time Scaling, Process Reward Model, Self-supervised, Reasoning Trajectory Selection, Reflective Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_with_reflective_generative_model/](https://en.papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_with_reflective_generative_model/)  
 
 ## TL;DR
 This paper proposes the Reflective Generative Model (RGM), which enables a single network to serve as both a policy model for generating reasoning trajectories and a process reward model for scoring them. By adding only a 50M parameter SPRM head and utilizing a self-supervised SPR Loss to bypass process-level annotations, a 32B model outperforms OpenAI o3-mini on AIME24 (84.2 vs. 79.6), with scoring performance exceeding 72B-class reward models.

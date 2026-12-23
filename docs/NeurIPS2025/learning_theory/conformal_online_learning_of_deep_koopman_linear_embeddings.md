@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1e7363c506748af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Online Learning of Deep Koopman Linear Embeddings
 
 **Conference**: NEURIPS2025  
 **arXiv**: [2511.12760](https://arxiv.org/abs/2511.12760)  
 **Code**: [ben2022lo/COLoKe](https://github.com/ben2022lo/COLoKe)  
 **Area**: LLM Evaluation  
-**Keywords**: Koopman operator, online learning, conformal prediction, dynamical systems, deep learning
+**Keywords**: Koopman operator, online learning, conformal prediction, dynamical systems, deep learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/](https://en.papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/)  
 
 ## TL;DR
 This paper proposes the COLoKe framework, which reinterprets conformal prediction as a model consistency diagnostic tool. Parameter updates are triggered only when the Koopman model's prediction error exceeds a dynamically calibrated threshold, enabling efficient online Koopman linear embedding learning for nonlinear dynamical systems.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78e4e675248ea557
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/scale_space_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/scale_space_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scale Space Diffusion: Integrating Scale Space into the Diffusion Process
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mukhopadhyay_Scale_Space_Diffusion_CVPR_2026_paper.html)  
 **Code**: None (Project page: prateksha.github.io/projects/scale-space-diffusion)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Scale Space, Pixel Diffusion, Generalized Linear Degradation, Multi-resolution Generation, Flexi-UNet
+**Keywords**: Scale Space, Pixel Diffusion, Generalized Linear Degradation, Multi-resolution Generation, Flexi-UNet  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/scale_space_diffusion/](https://en.papernotes.org/CVPR2026/image_generation/scale_space_diffusion/)  
 
 ## TL;DR
 This paper argues that "diffusion noising" and "scale-space downsampling" are nearly equivalent in terms of information degradation—high-noise states carry no more information than a small image. By treating "progressive downsampling" as the degradation operator in the diffusion process, the authors derive a family of Scale Space Diffusion (SSD) based on generalized linear degradation. This allows the model to perform high-noise steps at low resolutions and low-noise steps at high resolutions. Accompanied by a Flexi-UNet that activates only relevant network layers, the method reduces training time and FLOPs by more than half on CelebA / ImageNet at the cost of a slight FID increase.

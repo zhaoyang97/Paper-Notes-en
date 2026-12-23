@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc638451beb76e96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActiveGrasp: Information-Guided Active Grasping with Calibrated Energy-based Model
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.12795](https://arxiv.org/abs/2511.12795)  
 **Code**: https://rpfey.github.io/activegrasp/ (Project Page)  
 **Area**: Robotics / Active Perception / Grasping  
-**Keywords**: Active Grasping, Next-Best-View, Energy-based Models, SE(3) Manifold, Model Calibration
+**Keywords**: Active Grasping, Next-Best-View, Energy-based Models, SE(3) Manifold, Model Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/](https://en.papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/)  
 
 ## TL;DR
 Addressing the challenge of grasping targets in cluttered scenes with limited viewpoints, ActiveGrasp employs a **calibrated energy-based model** to directly model grasp distributions on the SE(3) manifold. It defines the information gain of the "Next-Best-View" (NBV) as the **reduction in grasp success entropy**, guiding the robot to regions of highest uncertainty. This approach achieves superior success rates with fewer view budgets in both simulation (79% SR) and real-world experiments.

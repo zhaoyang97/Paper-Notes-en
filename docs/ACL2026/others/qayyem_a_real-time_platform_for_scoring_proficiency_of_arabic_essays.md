@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e29b0685baaeee28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/) for clean math rendering, diagrams, and cross-venue search.
+
 # Qayyem: A Real-time Platform for Scoring Proficiency of Arabic Essays
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.01009](https://arxiv.org/abs/2603.01009)  
 **Code**: [https://qayyem.qu.edu.qa/](https://qayyem.qu.edu.qa/)  
 **Area**: Others  
-**Keywords**: Automated Essay Scoring, Arabic NLP, Multi-trait scoring, Cross-prompt generalization, Educational Technology
+**Keywords**: Automated Essay Scoring, Arabic NLP, Multi-trait scoring, Cross-prompt generalization, Educational Technology  
+**Web**: [https://en.papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/](https://en.papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/)  
 
 ## TL;DR
 Qayyem is the first web platform supporting cross-prompt multi-trait automated essay scoring for Arabic. It integrates various scoring schemes ranging from feature engineering to SOTA neural models, supporting end-to-end academic writing assessment workflows.

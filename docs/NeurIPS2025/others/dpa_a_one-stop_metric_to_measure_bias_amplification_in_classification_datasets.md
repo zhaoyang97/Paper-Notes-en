@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f10f42d1ee0ba341
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPA: A One-Stop Metric to Measure Bias Amplification in Classification Datasets
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.11060](https://arxiv.org/abs/2412.11060)  
 **Code**: Available  
 **Area**: Other
-**Keywords**: bias amplification, fairness metric, predictability, directional bias, classification fairness
+**Keywords**: bias amplification, fairness metric, predictability, directional bias, classification fairness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/](https://en.papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/)  
 
 ## TL;DR
 This paper proposes Directional Predictability Amplification (DPA), a predictability-based metric for measuring bias amplification. It is the only one-stop metric that simultaneously satisfies directionality, applicability to both balanced and imbalanced datasets, and correct identification of positive and negative bias amplification, by measuring the relative change between model bias and dataset bias.

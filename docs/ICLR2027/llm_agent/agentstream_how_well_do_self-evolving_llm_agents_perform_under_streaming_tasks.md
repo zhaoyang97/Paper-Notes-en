@@ -14,13 +14,17 @@ content_hash: ff08fb2407b34330
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.00155](https://arxiv.org/abs/2608.00155)  
 **OpenReview**: [https://openreview.net/forum?id=GGUmZybpbd](https://openreview.net/forum?id=GGUmZybpbd)  
 **Area**: LLM Agent  
-**Keywords**: self-evolving agents, streaming evaluation, test-time learning, cross-domain transfer, agentic benchmarks
+**Keywords**: self-evolving agents, streaming evaluation, test-time learning, cross-domain transfer, agentic benchmarks  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/](https://en.papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/)  
 
 ## TL;DR
 AgentStream introduces a unified test-time streaming evaluation framework that combinatorially benchmarks five self-evolving methods across three frontier models and six agentic benchmarks under Isolated, Sequential, and Interleaved streams, showing that self-evolution gains are capability-gated, non-monotonic in model strength, and governed by how each method couples experience to execution context.

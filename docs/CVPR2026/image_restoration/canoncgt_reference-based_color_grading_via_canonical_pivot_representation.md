@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f10a30a786363048
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/canoncgt_reference-based_color_grading_via_canonical_pivot_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/canoncgt_reference-based_color_grading_via_canonical_pivot_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CanonCGT: Reference-Based Color Grading via Canonical Pivot Representation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.01638](https://arxiv.org/abs/2606.01638)  
 **Code**: https://github.com/Jinwon-Ko/CanonCGT (Available)  
 **Area**: Image Restoration / Color Grading / Style Transfer  
-**Keywords**: Reference-based color grading, 3D LUT, style neutralization, self-supervised, FiLM modulation
+**Keywords**: Reference-based color grading, 3D LUT, style neutralization, self-supervised, FiLM modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/canoncgt_reference-based_color_grading_via_canonical_pivot_representation/](https://en.papernotes.org/CVPR2026/image_restoration/canoncgt_reference-based_color_grading_via_canonical_pivot_representation/)  
 
 ## TL;DR
 CanonCGT decomposes "reference-based color grading" into two steps—first using a canonicalizer to "wash" the input image into a style-neutral "canonical pivot," and then using a grader to apply the tone of the reference image. Combined with a two-phase supervised and self-supervised training strategy (DP-CGT), PSNR on 6 datasets improved from the second-best 18.62 to 28.99, resulting in significantly more stable and natural results.

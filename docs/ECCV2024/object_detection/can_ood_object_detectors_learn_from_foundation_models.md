@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 630e01c5bf1882d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can OOD Object Detectors Learn from Foundation Models?
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.05162](https://arxiv.org/abs/2409.05162)  
 **Code**: [GitHub](https://github.com/CVMI-Lab/SyncOOD)  
 **Area**: Object Detection  
-**Keywords**: OOD Object Detection, Synthetic Data, Foundation Models, Stable Diffusion, Scene-Level Editing
+**Keywords**: OOD Object Detection, Synthetic Data, Foundation Models, Stable Diffusion, Scene-Level Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/](https://en.papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/)  
 
 ## TL;DR
 

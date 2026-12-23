@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2365238e6882a0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeakDojo: Decoding the Leakage Threats of RAG Systems
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.05818](https://arxiv.org/abs/2605.05818)  
 **Code**: Open-sourced (GitHub link in the paper)  
 **Area**: RAG / Information Retrieval / LLM Security  
-**Keywords**: RAG Leakage Attacks, prompt injection, Red-teaming framework, Instruction-following safety, Steganographic attacks
+**Keywords**: RAG Leakage Attacks, prompt injection, Red-teaming framework, Instruction-following safety, Steganographic attacks  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/](https://en.papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/)  
 
 ## TL;DR
 This paper introduces LeakDojo, the first configurable evaluation framework that modularly decouples RAG systems, attacks, and defenses. By systematically quantifying RAG leakage risks across 6 attacks, 14 LLMs, 4 datasets, and multiple enhancement modules, it discovers that "stronger instruction-following capability leads to higher leakage risk" and "RAG faithfulness is positively correlated with leakage risk."

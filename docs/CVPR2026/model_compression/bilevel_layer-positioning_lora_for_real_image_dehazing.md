@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bb40fe60ebab25e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/bilevel_layer-positioning_lora_for_real_image_dehazing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/bilevel_layer-positioning_lora_for_real_image_dehazing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilevel Layer-Positioning LoRA for Real Image Dehazing
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.10872](https://arxiv.org/abs/2603.10872)  
 **Code**: [GitHub](https://github.com/YanZhang-zy/BiLaLoRA)  
 **Area**: Model Compression  
-**Keywords**: image dehazing, LoRA, bilevel optimization, CLIP, unsupervised adaptation, parameter-efficient fine-tuning
+**Keywords**: image dehazing, LoRA, bilevel optimization, CLIP, unsupervised adaptation, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/bilevel_layer-positioning_lora_for_real_image_dehazing/](https://en.papernotes.org/CVPR2026/model_compression/bilevel_layer-positioning_lora_for_real_image_dehazing/)  
 
 ## TL;DR
 

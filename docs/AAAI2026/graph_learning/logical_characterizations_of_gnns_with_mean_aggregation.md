@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 498ef3d181af696a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/logical_characterizations_of_gnns_with_mean_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/logical_characterizations_of_gnns_with_mean_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logical Characterizations of GNNs with Mean Aggregation
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.18145](https://arxiv.org/abs/2507.18145)  
 **Area**: Graph Learning / Graph Neural Network Theory
-**Keywords**: GNN expressiveness, mean aggregation, modal logic, ratio modal logic, alternation-free modal logic, non-uniform/uniform setting
+**Keywords**: GNN expressiveness, mean aggregation, modal logic, ratio modal logic, alternation-free modal logic, non-uniform/uniform setting  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/logical_characterizations_of_gnns_with_mean_aggregation/](https://en.papernotes.org/AAAI2026/graph_learning/logical_characterizations_of_gnns_with_mean_aggregation/)  
 
 ## TL;DR
 

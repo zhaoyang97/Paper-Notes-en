@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e333847c572d77f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/trajectory_balance_with_asynchrony_decoupling_exploration_and_learning_for_fast_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/trajectory_balance_with_asynchrony_decoupling_exploration_and_learning_for_fast_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory Balance with Asynchrony: Decoupling Exploration and Learning for Fast, Scalable LLM Post-Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.18929](https://arxiv.org/abs/2503.18929)  
 **Code**: [GitHub](https://github.com/bbartoldson/TBA)  
 **Area**: LLM Alignment
-**Keywords**: RL post-training, asynchronous RL, trajectory balance, off-policy learning, GFlowNet
+**Keywords**: RL post-training, asynchronous RL, trajectory balance, off-policy learning, GFlowNet  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/trajectory_balance_with_asynchrony_decoupling_exploration_and_learning_for_fast_/](https://en.papernotes.org/NeurIPS2025/llm_alignment/trajectory_balance_with_asynchrony_decoupling_exploration_and_learning_for_fast_/)  
 
 ## TL;DR
 

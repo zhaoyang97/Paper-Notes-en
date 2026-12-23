@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b470b38de3dfcc19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Start Over: A Cost-Effective Framework for Migrating Personalized Prompts Between LLMs
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2601.12034](https://arxiv.org/abs/2601.12034)  
 **Code**: [github](https://github.com/Kimagure7/Dont-Start-Over)  
 **Area**: Model Compression
-**Keywords**: Soft Prompt Transfer, Personalization, LLM, Parameter-Efficient Adapter, User Selection Strategy
+**Keywords**: Soft Prompt Transfer, Personalization, LLM, Parameter-Efficient Adapter, User Selection Strategy  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/](https://en.papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/)  
 
 ## TL;DR
 This paper proposes PUMA, a framework that leverages lightweight adapters and a grouped user selection strategy to efficiently migrate personalized soft prompts from a source LLM to a target LLM with a different architecture. PUMA matches or surpasses from-scratch training on three large-scale datasets while reducing computational cost by up to 98%.

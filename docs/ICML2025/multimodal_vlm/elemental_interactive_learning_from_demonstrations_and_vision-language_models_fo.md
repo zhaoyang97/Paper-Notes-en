@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acea3476221cf347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELEMENTAL: Interactive Learning from Demonstrations and Vision-Language Models for Reward Design in Robotics
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.18825](https://arxiv.org/abs/2411.18825)  
 **Code**: None  
 **Area**: Multimodal / VLM  
-**Keywords**: Reward Design, VLM, Inverse Reinforcement Learning, Learning from Demonstrations, Robotics
+**Keywords**: Reward Design, VLM, Inverse Reinforcement Learning, Learning from Demonstrations, Robotics  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/](https://en.papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/)  
 
 ## TL;DR
 ELEMENTAL integrates vision-language models (VLMs) with inverse reinforcement learning (IRL) to extract feature functions via VLMs, optimize weights via IRL, and iteratively improve via self-reflection, achieving a 42.3% improvement over EUREKA across 9 IsaacGym tasks.

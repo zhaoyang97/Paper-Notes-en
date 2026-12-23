@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: caae68ad705d80d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding Structure in Continual Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.04555](https://arxiv.org/abs/2602.04555)  
 **Code**: To be confirmed  
 **Area**: LLM Safety
-**Keywords**: Continual Learning, Catastrophic Forgetting, Douglas-Rachford Splitting, Rényi Divergence, Bayesian Inference, Proximal Operator
+**Keywords**: Continual Learning, Catastrophic Forgetting, Douglas-Rachford Splitting, Rényi Divergence, Bayesian Inference, Proximal Operator  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/](https://en.papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/)  
 
 ## TL;DR
 This paper proposes a continual learning optimization framework based on Douglas-Rachford Splitting (DRS), which decouples stability and plasticity into two independent proximal subproblems, and replaces KL divergence with Rényi divergence for more robust prior alignment, thereby effectively alleviating catastrophic forgetting without replay buffers or additional modules.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59ca7248717827a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Score-Based Denoisers in ADMM: A Convergent Plug-and-Play Framework
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BiXwSIIMIq](https://openreview.net/forum?id=BiXwSIIMIq)  
 **Code**: https://github.com/rajeshshrestha/ACDC.git  
 **Area**: Image Restoration / Inverse Problems / Diffusion Priors  
-**Keywords**: Plug-and-Play, ADMM, score-based denoising, manifold mismatch, convergence analysis
+**Keywords**: Plug-and-Play, ADMM, score-based denoising, manifold mismatch, convergence analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/](https://en.papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
 
 ## TL;DR
 This paper proposes the ADMM-PnP + AC-DC triple-stage denoiser. It employs "Auto-Correction (adding noise) + Directional Correction (Langevin-based)" to pull ADMM iterates back to the noise manifold where the score function was trained, before performing score-based denoising. This stabilizes the embedding of diffusion priors into ADMM with dual variables and provides the first fixed-point convergence proof for this combination, consistently outperforming baselines such as DPS, DiffPIR, and DDRM across various image inverse problems.

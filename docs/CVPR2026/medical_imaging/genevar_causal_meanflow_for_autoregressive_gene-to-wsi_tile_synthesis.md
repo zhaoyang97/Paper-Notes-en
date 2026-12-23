@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37c9761c6e10a1fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/genevar_causal_meanflow_for_autoregressive_gene-to-wsi_tile_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/genevar_causal_meanflow_for_autoregressive_gene-to-wsi_tile_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeneVAR: Causal MeanFlow for Autoregressive Gene-to-WSI Tile Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_GeneVAR_Causal_MeanFlow_for_Autoregressive_Gene-to-WSI_Tile_Synthesis_CVPR_2026_paper.html)  
 **Code**: https://github.com/JWZhao-uestc/GeneVAR (Available)  
 **Area**: Medical Imaging / Diffusion & Autoregressive Generation / Computational Pathology  
-**Keywords**: Gene-to-Pathology Image Synthesis, Autoregressive Generation, Causal Modeling, MeanFlow, Counterfactual Regularization
+**Keywords**: Gene-to-Pathology Image Synthesis, Autoregressive Generation, Causal Modeling, MeanFlow, Counterfactual Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/genevar_causal_meanflow_for_autoregressive_gene-to-wsi_tile_synthesis/](https://en.papernotes.org/CVPR2026/medical_imaging/genevar_causal_meanflow_for_autoregressive_gene-to-wsi_tile_synthesis/)  
 
 ## TL;DR
 GeneVAR reformulates the synthesis of H&E pathology tiles from RNA-Seq expression profiles into a multi-scale coarse-to-fine autoregressive process. By embedding an RNA-conditioned Causal MeanFlow module within the autoregressive trajectory, it utilizes average velocity fields and counterfactual interventions to disentangle genuine gene-driven morphology from non-biological confounders like staining and contrast. It achieves SOTA performance in FID and downstream classification across five TCGA cohorts.

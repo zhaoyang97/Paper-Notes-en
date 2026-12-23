@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 794c354bc45ccd9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIMO: Controllable Character Video Synthesis with Spatial Decomposed Modeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.16160](https://arxiv.org/abs/2409.16160)  
 **Code**: [https://menyifang.github.io/projects/MIMO/index.html](https://menyifang.github.io/projects/MIMO/index.html)  
 **Area**: Video Generation / 3D Vision  
-**Keywords**: Character Video Synthesis, Spatial Decomposed Modeling, Diffusion Models, Human Motion Transfer, Scene Interaction
+**Keywords**: Character Video Synthesis, Spatial Decomposed Modeling, Diffusion Models, Human Motion Transfer, Scene Interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/](https://en.papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/)  
 
 ## TL;DR
 MIMO proposes a character video synthesis framework based on spatial decomposed modeling, which decomposes 2D videos into three spatial components (human, scene, and occluder) along 3D depth. Through decoupled encoding and compositional decoding, it achieves flexible control over character identity, 3D motion, and interactive scenes, significantly outperforming prior methods on complex motions and scene interactions.

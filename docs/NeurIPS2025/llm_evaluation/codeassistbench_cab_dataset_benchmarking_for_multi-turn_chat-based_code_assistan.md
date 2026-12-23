@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5f76899e9d65e7ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/codeassistbench_cab_dataset_benchmarking_for_multi-turn_chat-based_code_assistan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/codeassistbench_cab_dataset_benchmarking_for_multi-turn_chat-based_code_assistan/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeAssistBench (CAB): Dataset & Benchmarking for Multi-turn Chat-Based Code Assistance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.10646](https://arxiv.org/abs/2507.10646)  
 **Code**: [amazon-science/CodeAssistBench](https://github.com/amazon-science/CodeAssistBench/)  
 **Area**: LLM Evaluation
-**Keywords**: code assistant, multi-turn dialogue, benchmark, programming assistance, GitHub Issues, repository-level evaluation, LLM Agent
+**Keywords**: code assistant, multi-turn dialogue, benchmark, programming assistance, GitHub Issues, repository-level evaluation, LLM Agent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/codeassistbench_cab_dataset_benchmarking_for_multi-turn_chat-based_code_assistan/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/codeassistbench_cab_dataset_benchmarking_for_multi-turn_chat-based_code_assistan/)  
 
 ## TL;DR
 

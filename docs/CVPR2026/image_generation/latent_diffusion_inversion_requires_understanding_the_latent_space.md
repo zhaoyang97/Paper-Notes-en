@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f3cc07503cc809f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Diffusion Inversion Requires Understanding the Latent Space
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rao_Latent_Diffusion_Inversion_Requires_Understanding_the_Latent_Space_CVPR_2026_paper.html)  
 **Code**: https://github.com/mx-ethan-rao/VAE2Diffusion.git  
 **Area**: Image Generation / Diffusion Model Privacy  
-**Keywords**: Latent Diffusion, Membership Inference Attack, Memorization, Riemannian Geometry, VAE Decoder
+**Keywords**: Latent Diffusion, Membership Inference Attack, Memorization, Riemannian Geometry, VAE Decoder  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/](https://en.papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/)  
 
 ## TL;DR
 This paper identifies that memorization in Latent Diffusion Models (LDM) is **spatially non-uniform** within the latent space—samples or dimensions where the VAE decoder's pullback metric exhibits larger local distortion are memorized more strongly. Accordingly, a filtering method is proposed that ranks dimensions and masks "low-memorization" ones based solely on VAE geometry. This approach consistently improves AUROC by 1–4% and TPR@1%FPR by 1–32% across six datasets and four types of Membership Inference Attacks (MIA).

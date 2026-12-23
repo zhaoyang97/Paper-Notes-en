@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f60b0db372d64e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Models Can be Accurately Pruned Via Chain-of-Thought Reconstruction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tyGfwG6xTh](https://openreview.net/forum?id=tyGfwG6xTh)  
 **Code**: https://github.com/RyanLucas3/Reasoning-Aware-Compression  
 **Area**: Model Compression  
-**Keywords**: Model Pruning, Reasoning Models, Chain-of-Thought, Calibration Data, One-shot Pruning
+**Keywords**: Model Pruning, Reasoning Models, Chain-of-Thought, Calibration Data, One-shot Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/](https://en.papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/)  
 
 ## TL;DR
 The authors observe that applying standard LLM pruning methods (e.g., SparseGPT) directly to long Chain-of-Thought (CoT) reasoning models like DeepSeek-R1 leads to significant performance degradation and even slower inference. The root cause is that these methods only use "input prompts" for calibration, whereas reasoning is a "decode-dominated" task. They propose RAC (Reasoning-Aware Compression), which enables the model to self-generate CoTs during calibration and incorporates these on-policy activations into the reconstruction objective. As a plug-and-play patch, RAC allows SparseGPT to maintain approximately 95% of dense model accuracy at 50% sparsity.

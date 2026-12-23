@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b50deb0f56025b77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models
 
 **Conference**: ICLR 2026 (Oral)  
 **arXiv**: [2603.04780](https://arxiv.org/abs/2603.04780)  
 **Code**: [MarkDana/Equiv-LiNG-Latent](https://github.com/MarkDana/Equiv-LiNG-Latent) / [Live Demo](https://equiv.cc/)  
 **Area**: Causal Inference / Causal Discovery  
-**Keywords**: Causal Discovery, Latent Variables, Cyclic Causal Models, Distributional Equivalence, Edge Rank Constraints, Non-Gaussian Models
+**Keywords**: Causal Discovery, Latent Variables, Cyclic Causal Models, Distributional Equivalence, Edge Rank Constraints, Non-Gaussian Models  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/](https://en.papernotes.org/ICLR2026/causal_inference/distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/)  
 
 ## TL;DR
 

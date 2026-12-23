@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d00774c5b0b3120
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/a_unified_stability_analysis_of_sam_vs_sgd_role_of_data_cohe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/a_unified_stability_analysis_of_sam_vs_sgd_role_of_data_cohe/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Stability Analysis of SAM vs SGD: Role of Data Coherence and Emergence of Simplicity Bias
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.17378](https://arxiv.org/abs/2511.17378)  
 **Code**: [https://github.com/changwk1001/Stability_Analysis_and_Simplicity-Bias.git](https://github.com/changwk1001/Stability_Analysis_and_Simplicity-Bias.git)  
 **Area**: Optimization Theory
-**Keywords**: SAM, SGD, linear stability, data coherence, simplicity bias
+**Keywords**: SAM, SGD, linear stability, data coherence, simplicity bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/a_unified_stability_analysis_of_sam_vs_sgd_role_of_data_cohe/](https://en.papernotes.org/NeurIPS2025/optimization/a_unified_stability_analysis_of_sam_vs_sgd_role_of_data_cohe/)  
 
 ## TL;DR
 Through a linear stability analysis framework, this paper demonstrates that "flat minima ⇒ better generalization" and "SGD prefers simple functions" are two sides of the same coin — data coherence simultaneously governs both phenomena, and SAM amplifies the simplicity bias further by imposing stricter stability conditions.

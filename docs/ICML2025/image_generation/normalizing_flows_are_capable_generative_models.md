@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 794b525fdaefeed0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/normalizing_flows_are_capable_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/normalizing_flows_are_capable_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Normalizing Flows are Capable Generative Models
 
 **Conference**: ICML2025  
@@ -21,7 +24,8 @@ content_hash: 794b525fdaefeed0
 **Code**: [apple/ml-tarflow](https://github.com/apple/ml-tarflow)  
 **Area**: Image Generation  
 **Keywords**: Normalizing Flows, Transformer, Autoregressive Flows, Image Generation, Density Estimation  
-**Authors**: Shuangfei Zhai, Ruixiang Zhang, Preetum Nakkiran, David Berthelot, Jiatao Gu et al. (Apple)
+**Authors**: Shuangfei Zhai, Ruixiang Zhang, Preetum Nakkiran, David Berthelot, Jiatao Gu et al. (Apple)  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/normalizing_flows_are_capable_generative_models/](https://en.papernotes.org/ICML2025/image_generation/normalizing_flows_are_capable_generative_models/)  
 
 ## TL;DR
 

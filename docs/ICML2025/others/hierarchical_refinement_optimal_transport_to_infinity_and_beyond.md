@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 509c0ad50606b90d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Refinement: Optimal Transport to Infinity and Beyond
 
 **Conference**: ICML 2025 Oral  
 **arXiv**: [2503.03025](https://arxiv.org/abs/2503.03025)  
 **Code**: None  
 **Area**: Optimal Transport / Algorithm Optimization  
-**Keywords**: Optimal Transport, Low-Rank Factorization, Hierarchical Refinement, Monge Map, Large-Scale Alignment
+**Keywords**: Optimal Transport, Low-Rank Factorization, Hierarchical Refinement, Monge Map, Large-Scale Alignment  
+**Web**: [https://en.papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/](https://en.papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/)  
 
 ## TL;DR
 Proposes the Hierarchical Refinement (HiRef) algorithm, which dynamically constructs multi-scale data partitions by recursively solving low-rank optimal transport subproblems to obtain a full bijective Monge map in log-linear time and linear space complexity, scaling optimal transport to million-scale datasets.

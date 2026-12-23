@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54204f3959f6773c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/scalable_multi-objective_and_meta_reinforcement_learning_via_gradient_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/scalable_multi-objective_and_meta_reinforcement_learning_via_gradient_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Multi-Objective and Meta Reinforcement Learning via Gradient Estimation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12779](https://arxiv.org/abs/2511.12779)  
 **Code**: [github.com/VirtuosoResearch/PolicyGradEx](https://github.com/VirtuosoResearch/PolicyGradEx)  
 **Area**: Reinforcement Learning
-**Keywords**: Multi-Objective Reinforcement Learning, Meta Reinforcement Learning, Gradient Estimation, Task Affinity, Task Grouping
+**Keywords**: Multi-Objective Reinforcement Learning, Meta Reinforcement Learning, Gradient Estimation, Task Affinity, Task Grouping  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/scalable_multi-objective_and_meta_reinforcement_learning_via_gradient_estimation/](https://en.papernotes.org/AAAI2026/robotics/scalable_multi-objective_and_meta_reinforcement_learning_via_gradient_estimation/)  
 
 ## TL;DR
 

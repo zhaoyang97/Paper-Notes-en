@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fe7f52d0de18df3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/setr_set_selection_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/setr_set_selection_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # SetR: Shifting from Ranking to Set Selection for Retrieval Augmented Generation
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: fe7f52d0de18df3a
 **Code**: [LGAI-Research/SetR](https://github.com/LGAI-Research/SetR)  
 **Area**: Information Retrieval / RAG  
 **Keywords**: RAG, Set Selection, Reranking, Chain-of-Thought, Multi-hop QA, Information Need Identification  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/setr_set_selection_rag/](https://en.papernotes.org/ACL2025/information_retrieval/setr_set_selection_rag/)  
 
 ## TL;DR
 

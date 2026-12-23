@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6270e56ddc711f1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow-Equivariant World Models: Memory for Partially Observed Dynamic Environments
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.01075](https://arxiv.org/abs/2601.01075)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / World Models / Representation Learning  
-**Keywords**: World Models, Partially Observable, Flow-Equivariant, Structured Memory, Dynamic Environment Prediction
+**Keywords**: World Models, Partially Observable, Flow-Equivariant, Structured Memory, Dynamic Environment Prediction  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/](https://en.papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/)  
 
 ## TL;DR
 FloWM maintains structured dynamic memory in latent space by leveraging **time-parameterized symmetries** (flow equivariance). This solves the problem of objects "disappearing" after moving out of bounds in partially observed environments, achieving long-horizon prediction accuracy far exceeding diffusion and recurrent baselines (SSIM 0.9525 vs. DFoT 0.8885 in 3D Block World 210-step prediction).

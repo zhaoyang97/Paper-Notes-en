@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: ea79a3baa169f036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Narrative Long Video Generation via Training-Free Identity-Aware Memory
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18733](https://arxiv.org/abs/2605.18733)  
 **Code**: [https://github.com/Eddie0521/IAMFlow](https://github.com/Eddie0521/IAMFlow)  
 **Area**: Video Generation  
-**Keywords**: Narrative Long Video Generation, Autoregressive Video Generation, Identity-Aware Memory, Streaming Prompt Transition, Training-Free Acceleration
+**Keywords**: Narrative Long Video Generation, Autoregressive Video Generation, Identity-Aware Memory, Streaming Prompt Transition, Training-Free Acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/](https://en.papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/)  
 
 ## TL;DR
 IAMFlow introduces a training-free autoregressive long video generation framework that constructs an explicit global entity registry to track persistent character identities across evolving multi-prompt streams, combining attention-key greedy retrieval, adaptive prompt transitions, and asynchronous visual verification to achieve superior consistency while accelerating inference by 1.69×.

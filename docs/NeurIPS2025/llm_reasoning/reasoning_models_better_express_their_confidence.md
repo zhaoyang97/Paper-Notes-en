@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9f8bf56e16936699
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Models Better Express Their Confidence
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.14489](https://arxiv.org/abs/2505.14489)  
 **Code**: [GitHub](https://github.com/MattYoon/reasoning-models-confidence)  
 **Area**: LLM Reasoning
-**Keywords**: confidence calibration, reasoning models, chain-of-thought, slow thinking, verbalized confidence, ECE, Brier Score
+**Keywords**: confidence calibration, reasoning models, chain-of-thought, slow thinking, verbalized confidence, ECE, Brier Score  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/)  
 
 ## TL;DR
 This paper systematically demonstrates that reasoning models (with extended CoT) exhibit significantly better confidence calibration than non-reasoning models, and identifies "slow-thinking" behaviors—exploring alternatives, backtracking, and verification—as the fundamental source of this calibration improvement.

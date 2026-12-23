@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bc0315180104973
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-band Radar Non-Line-of-Sight Imaging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_X-band_Radar_Non-Line-of-Sight_Imaging_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Remote Sensing  
-**Keywords**: Non-Line-of-Sight Imaging, X-band Radar, Specular Reflection, Geometric-aware Reconstruction, Autonomous Driving Perception
+**Keywords**: Non-Line-of-Sight Imaging, X-band Radar, Specular Reflection, Geometric-aware Reconstruction, Autonomous Driving Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/](https://en.papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/)  
 
 ## TL;DR
 This work replaces optical and millimeter-wave (mmWave) sensors with 10 GHz X-band radar for non-line-of-sight (NLOS) imaging. By leveraging longer wavelengths, it transforms "diffuse reflection" on rough walls into "specular reflection." A neural network utilizing "dense prediction + geometric-aware residual reconstruction" is employed to counter the low angular resolution inherent in long wavelengths, extending the effective "corner imaging" distance from a few meters (optical) to 40 m in real-world scenarios.

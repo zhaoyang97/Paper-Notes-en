@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5363f9954fcbcf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking-Free Policy Initialization Makes Distilled Reasoning Models More Effective and Efficient Reasoners
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RKYO6R8Jgb](https://openreview.net/forum?id=RKYO6R8Jgb)  
 **Code**: Available (GitHub repository and HuggingFace model links provided in the paper)  
 **Area**: LLM Reasoning  
-**Keywords**: RLVR, Long CoT, Efficient Reasoning, Policy Initialization, Token Efficiency
+**Keywords**: RLVR, Long CoT, Efficient Reasoning, Policy Initialization, Token Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/](https://en.papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/)  
 
 ## TL;DR
 Inserting a cheap initialization stage called TFPI between SFT-distilled long CoT models and standard RLVR—by simply appending `</think>` during rollouts to skip explicit thinking and using multi-stage RL with short contexts—enables models to be both more accurate and token-efficient in slow-thinking mode. This also improves the convergence speed and performance ceiling of subsequent standard RLVR (a 4B model achieves 89.0% on AIME24 using less than 4K H20 hours).

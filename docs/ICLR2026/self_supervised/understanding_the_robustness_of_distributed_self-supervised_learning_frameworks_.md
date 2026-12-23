@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48ee666fdf458a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Robustness of Distributed Self-Supervised Learning Frameworks Against Non-IID Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c3yt5VSZPQ](https://openreview.net/forum?id=c3yt5VSZPQ)  
 **Code**: https://github.com/xuanyuLawrence/FedMAR-DecMAR  
 **Area**: Self-Supervised Learning / Distributed Learning  
-**Keywords**: Distributed Self-Supervised Learning, Non-IID, Masked Image Modeling, Contrastive Learning, Federated Learning
+**Keywords**: Distributed Self-Supervised Learning, Non-IID, Masked Image Modeling, Contrastive Learning, Federated Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/](https://en.papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/)  
 
 ## TL;DR
 This paper provides a rigorous theoretical analysis of the robustness of different distributed self-supervised learning (D-SSL) frameworks under non-IID data. It proves that Masked Image Modeling (MIM) is inherently more resistant to heterogeneity than Contrastive Learning (CL), and that robustness increases with the average network connectivity (Federated Learning is at least as robust as Decentralized Learning). Based on these insights, the authors design MAR loss with local-global alignment regularization as a practical exemplar.

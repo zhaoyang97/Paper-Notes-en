@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 78df06b2c3ea50b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/how_much_can_we_forget_about_data_contamination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/how_much_can_we_forget_about_data_contamination/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Much Can We Forget about Data Contamination?
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.03249](https://arxiv.org/abs/2410.03249)  
 **Code**: [GitHub](https://github.com/tml-tuebingen/forgetting-contamination/)  
 **Area**: LLM Evaluation  
-**Keywords**: Data contamination, forgetting, benchmark overfitting, Chinchilla scaling, weight decay, AdamW, LLM evaluation
+**Keywords**: Data contamination, forgetting, benchmark overfitting, Chinchilla scaling, weight decay, AdamW, LLM evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/how_much_can_we_forget_about_data_contamination/](https://en.papernotes.org/ICML2025/llm_evaluation/how_much_can_we_forget_about_data_contamination/)  
 
 ## TL;DR
 

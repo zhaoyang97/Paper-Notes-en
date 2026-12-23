@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71438f266ce8aedf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/inductive_transfer_learning_for_graph-based_recommenders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/inductive_transfer_learning_for_graph-based_recommenders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inductive Transfer Learning for Graph-Based Recommenders
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22799](https://arxiv.org/abs/2510.22799)  
 **Code**: None  
 **Area**: Audio & Speech
-**Keywords**: Graph Neural Networks, Transfer Learning, Recommender Systems, Inductive Inference, Zero-Shot Recommendation
+**Keywords**: Graph Neural Networks, Transfer Learning, Recommender Systems, Inductive Inference, Zero-Shot Recommendation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/inductive_transfer_learning_for_graph-based_recommenders/](https://en.papernotes.org/NeurIPS2025/audio_speech/inductive_transfer_learning_for_graph-based_recommenders/)  
 
 ## TL;DR
 

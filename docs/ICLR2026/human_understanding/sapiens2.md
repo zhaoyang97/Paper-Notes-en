@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 704c6bd6362de07f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/sapiens2/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/sapiens2/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sapiens2: High-Resolution Foundation Models for Human-Centric Vision
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVAlYCqdvW](https://openreview.net/forum?id=IVAlYCqdvW)  
 **Code**: https://github.com/facebookresearch/sapiens2 (Available)  
 **Area**: Human-Centric Vision / Self-Supervised Representation Learning / Vision Foundation Models  
-**Keywords**: Human-centric vision, masked reconstruction, contrastive learning, high resolution, dense prediction
+**Keywords**: Human-centric vision, masked reconstruction, contrastive learning, high resolution, dense prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/sapiens2/](https://en.papernotes.org/ICLR2026/human_understanding/sapiens2/)  
 
 ## TL;DR
 Sapiens2 employs a unified pre-training objective of "mask reconstruction + self-distillation contrastive learning" to train 0.4B–5B high-resolution Transformers on 1 billion curated human images. Supporting 4K hierarchical backbones, it sets new SOTA benchmarks across multiple human dense tasks including pose estimation, body part segmentation, surface normals, point clouds, and albedo.

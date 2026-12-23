@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caa5590695104ef5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShaplEIG: Bayesian Experimental Design for Shapley Value Estimation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02247](https://arxiv.org/abs/2606.02247)  
 **Code**: Available (public repository in Appendix D.1.5)  
 **Area**: Interpretable Machine Learning / Shapley Value Estimation / Bayesian Experimental Design  
-**Keywords**: Shapley Value, Bayesian Experimental Design, EIG, Gaussian Process, Hamming Kernel
+**Keywords**: Shapley Value, Bayesian Experimental Design, EIG, Gaussian Process, Hamming Kernel  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/](https://en.papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/)  
 
 ## TL;DR
 For expensive games where evaluation budgets are extremely limited (e.g., requiring model retraining), this work utilizes a Gaussian Process (GP) with a Hamming kernel as a surrogate for the value function. It adaptively selects the next coalition based on the "Expected Information Gain (EIG) for the Shapley values" and reduces the EIG computation complexity from $O(4^p t)$ to $O(p^4 + t^3)$.

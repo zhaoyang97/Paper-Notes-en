@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 4bbb90ae3b4c12c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamGaze: Gaze-Guided Temporal Reasoning and Proactive Understanding in Streaming Videos
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.01707](https://arxiv.org/abs/2512.01707)  
 **Code**: [https://github.com/daeunlee98/StreamGaze](https://github.com/daeunlee98/StreamGaze)  
 **Area**: VLM Reasoning  
-**Keywords**: Streaming Video Understanding, Gaze-Guided Reasoning, Temporal Causal Inference, Proactive Understanding, Multimodal LLMs
+**Keywords**: Streaming Video Understanding, Gaze-Guided Reasoning, Temporal Causal Inference, Proactive Understanding, Multimodal LLMs  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/)  
 
 ## TL;DR
 StreamGaze is the first benchmark designed to evaluate how multimodal large language models leverage human gaze dynamics for online streaming video understanding across past reflection, present perception, and proactive future alerts, revealing a major capability gap between state-of-the-art MLLMs and human performance (0.535 vs. 0.827).

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e354423b185764fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/limopro_reasoning_refinement_for_efficient_and_effective_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/limopro_reasoning_refinement_for_efficient_and_effective_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIMOPro: Reasoning Refinement for Efficient and Effective Test-time Scaling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19187](https://arxiv.org/abs/2505.19187)  
 **Code**: [LIMOPro](https://github.com/) (mentioned in the paper)  
 **Area**: LLM Reasoning / Efficient Inference
-**Keywords**: reasoning refinement, chain-of-thought, perplexity-based pruning, test-time scaling, efficient reasoning, PIR
+**Keywords**: reasoning refinement, chain-of-thought, perplexity-based pruning, test-time scaling, efficient reasoning, PIR  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/limopro_reasoning_refinement_for_efficient_and_effective_test-time_scaling/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/limopro_reasoning_refinement_for_efficient_and_effective_test-time_scaling/)  
 
 ## TL;DR
 This paper proposes PIR (Perplexity-based Importance Refinement), a framework that categorizes reasoning chains distilled from LRMs into "progressive reasoning" and "functional steps" (verification / multi-method validation / error correction), and prunes only functional steps with low PIR scores while preserving the progressive reasoning backbone intact. Fine-tuning on the refined data improves accuracy by 0.9%–6.6% on AIME/AMC/GPQA while reducing token usage by 3%–41%, yielding up to 71% efficiency gain.

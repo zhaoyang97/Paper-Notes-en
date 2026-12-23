@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c779c53cd867a154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near-Optimal Second-Order Guarantees for Model-Based Adversarial Imitation Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.09487](https://arxiv.org/abs/2510.09487)  
 **Code**: None  
 **Area**: Reinforcement Learning / Imitation Learning  
-**Keywords**: Adversarial Imitation Learning, Model-Based Methods, Second-Order Bounds, Sample Complexity, Information-Theoretic Lower Bounds
+**Keywords**: Adversarial Imitation Learning, Model-Based Methods, Second-Order Bounds, Sample Complexity, Information-Theoretic Lower Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn/](https://en.papernotes.org/ICLR2026/reinforcement_learning/near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn/)  
 
 ## TL;DR
 

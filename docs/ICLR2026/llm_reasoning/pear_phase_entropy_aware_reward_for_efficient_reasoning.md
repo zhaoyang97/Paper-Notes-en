@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a81d9768d2f8c9e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PEAR: Phase Entropy Aware Reward for Efficient Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HLc2igXEA3](https://openreview.net/forum?id=HLc2igXEA3)  
 **Code**: https://github.com/iNLP-Lab/PEAR  
 **Area**: LLM Reasoning  
-**Keywords**: Efficient Reasoning, Entropy Reward, GRPO, Thinking Phase, Length Compression
+**Keywords**: Efficient Reasoning, Entropy Reward, GRPO, Thinking Phase, Length Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/)  
 
 ## TL;DR
 This paper discovers that token entropy in Large Reasoning Models (LRMs) positively correlates with response length, and entropy during the "thinking phase" is significantly higher than in the "final answer phase." Based on this, PEAR is proposed—a reward mechanism that incorporates phase-aware entropy into Group Relative Policy Optimization (GRPO). By penalizing excessive entropy in the thinking phase while maintaining adequate exploration in the answer phase, PEAR reduces response length by 32%–57% across six benchmarks with negligible accuracy loss (<1%) and strong robustness to out-of-distribution (OOD) tasks.

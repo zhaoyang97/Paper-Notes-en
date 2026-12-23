@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3b2b61f1b625fa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # RADS: Reinforcement Learning-Based Sample Selection Improves Transfer Learning in Low-resource and Imbalanced Clinical Settings
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.20256](https://arxiv.org/abs/2604.20256)  
 **Code**: [https://github.com/Wei-0808/RADS](https://github.com/Wei-0808/RADS)  
 **Area**: Medical NLP  
-**Keywords**: Reinforcement Learning, Sample Selection, Transfer Learning, Class Imbalance, Clinical NLP
+**Keywords**: Reinforcement Learning, Sample Selection, Transfer Learning, Class Imbalance, Clinical NLP  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/](https://en.papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/)  
 
 ## TL;DR
 Ours proposes RADS (Reinforcement Adaptive Domain Sampling), an RL-based sample selection strategy that significantly improves cross-domain disease detection in extreme low-resource and imbalanced clinical scenarios by intelligently selecting a few target domain samples for annotation and joint fine-tuning.

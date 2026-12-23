@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fdab841c6bcfa74c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/inconsistency_biases_in_dynamic_data_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/inconsistency_biases_in_dynamic_data_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inconsistency Biases in Dynamic Data Pruning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fdab841c6bcfa74c
 **Code**: [https://github.com/mrazhou/RePB](https://github.com/mrazhou/RePB)  
 **Area**: Efficient Training / Dynamic Data Pruning  
 **Keywords**: Dynamic Data Pruning, Score Context Drift, Temporal Gradient Bias, Local Window Pruning, Cumulative Temporal Reweighting  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/inconsistency_biases_in_dynamic_data_pruning/](https://en.papernotes.org/ICLR2026/model_compression/inconsistency_biases_in_dynamic_data_pruning/)  
 
 ## TL;DR
 This paper identifies that dynamic data pruning is hindered by two types of "inconsistency biases": **Score Context Drift**, caused by comparing importance scores across different model states, and **Temporal Gradient Bias**, resulting from non-uniform sampling across epochs. The proposed RePB framework (Local Window Pruning + Uniform Resampling + Cumulative Temporal Reweighting) structurally eliminates these biases, achieving or exceeding full training accuracy with an approximately 30% pruning rate across 16 datasets, 17 models, and 13 tasks.

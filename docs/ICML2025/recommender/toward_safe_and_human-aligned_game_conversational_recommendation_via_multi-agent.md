@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a46fdf960373f561
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.20094](https://arxiv.org/abs/2504.20094)  
 **Code**: None (Roblox internal system)  
 **Area**: Recommender Systems  
-**Keywords**: Conversational Recommendation, Multi-Agent, Game Recommendation, Safety Control, Explainable Recommendation
+**Keywords**: Conversational Recommendation, Multi-Agent, Game Recommendation, Safety Control, Explainable Recommendation  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/](https://en.papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2576e031be29b694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreaking on Text-to-Video Models via Scene Splitting Strategy
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2576e031be29b694
 **Code**: Not open sourced  
 **Area**: Safety  
 **Keywords**: Text-to-Video Generation, Jailbreak Attack, Black-box Attack, Safety Filters, Narrative Splitting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/)  
 
 ## TL;DR
 SceneSplit decomposes a single harmful prompt into multiple "individually harmless" storyboards. By leveraging the temporal combination of these scenes, it constrains the video generation output space into unsafe regions and iteratively rewrites the most influential scenes to bypass visual safety filters, achieving Attack Success Rates (ASR) of 68.6%–84.1% across five commercial T2V models.

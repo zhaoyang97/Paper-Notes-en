@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a0b44191338b588
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring What Matters!! Assessing Therapeutic Principles in Mental-Health Conversation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05795](https://arxiv.org/abs/2604.05795)  
 **Code**: [https://github.com/](https://github.com/)  
 **Area**: Medical NLP  
-**Keywords**: Mental health conversation assessment, therapeutic principle alignment, ordinal classification, knowledge distillation, chain-of-thought
+**Keywords**: Mental health conversation assessment, therapeutic principle alignment, ordinal classification, knowledge distillation, chain-of-thought  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/](https://en.papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/)  
 
 ## TL;DR
 This paper proposes the CARE framework and the FAITH-M benchmark dataset. By integrating local dialogue context encoding with contrastive exemplar retrieval and Knowledge Distillation Chain-of-Thought (KD-CoT), it performs fine-grained ordinal assessment of AI-generated psychotherapy dialogues across six therapeutic principles. The framework achieves a weighted F1 of 63.34, representing a 64.26% Gain over the strongest baseline, Qwen3.

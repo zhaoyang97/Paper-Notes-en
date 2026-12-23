@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b9da612af4e37b86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # DenseGRPO: From Sparse to Dense Reward for Flow Matching Model Alignment
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b9da612af4e37b86
 **Code**: None  
 **Area**: Diffusion Models / RLHF Alignment  
 **Keywords**: GRPO, dense reward, flow matching, human preference alignment, exploration calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/](https://en.papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/)  
 
 ## TL;DR
 Addressing the sparse reward problem in Flow Matching + GRPO alignment: this work proposes using step-wise reward gains from ODE denoising predictions of intermediate latents as dense rewards. It adaptively adjusts the time-step-specific noise injection of the SDE sampler based on these dense rewards to calibrate the exploration space, outperforming Flow-GRPO in human preference alignment, compositional generation, and text rendering tasks.

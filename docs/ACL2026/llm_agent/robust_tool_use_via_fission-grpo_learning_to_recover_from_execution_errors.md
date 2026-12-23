@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9982a0900e4a558
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/robust_tool_use_via_fission-grpo_learning_to_recover_from_execution_errors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/robust_tool_use_via_fission-grpo_learning_to_recover_from_execution_errors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Tool Use via Fission-GRPO: Learning to Recover from Execution Errors
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.15625](https://arxiv.org/abs/2601.15625)  
 **Code**: [GitHub](https://github.com/zxzadm/Fission-GRPO)  
 **Area**: LLM Alignment  
-**Keywords**: Tool Use, Error Recovery, Reinforcement Learning, GRPO, Error Simulator
+**Keywords**: Tool Use, Error Recovery, Reinforcement Learning, GRPO, Error Simulator  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/robust_tool_use_via_fission-grpo_learning_to_recover_from_execution_errors/](https://en.papernotes.org/ACL2026/llm_agent/robust_tool_use_via_fission-grpo_learning_to_recover_from_execution_errors/)  
 
 ## TL;DR
 

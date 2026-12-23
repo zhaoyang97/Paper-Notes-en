@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c98a8d73d442b31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Best Subset Selection: Optimal Pursuit for Feature Selection and Elimination
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.16815](https://arxiv.org/abs/2501.16815)  
 **Code**: [https://github.com/ZhihanZhu-math/Optimal_Pursuit_public](https://github.com/ZhihanZhu-math/Optimal_Pursuit_public)  
 **Area**: Model Compression / Feature Selection / Sparse Optimization  
-**Keywords**: Best Subset Selection, Optimal Pursuit, Feature Selection, Compressed Sensing, Sparse Regression
+**Keywords**: Best Subset Selection, Optimal Pursuit, Feature Selection, Compressed Sensing, Sparse Regression  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/](https://en.papernotes.org/ICML2025/model_compression/best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/)  
 
 ## TL;DR
 

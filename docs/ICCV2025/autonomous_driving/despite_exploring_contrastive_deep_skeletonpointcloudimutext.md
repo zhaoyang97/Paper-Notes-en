@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 156fedb3e6ce86b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/despite_exploring_contrastive_deep_skeletonpointcloudimutext/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/despite_exploring_contrastive_deep_skeletonpointcloudimutext/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeSPITE: Exploring Contrastive Deep Skeleton-Pointcloud-IMU-Text Embeddings for Advanced Point Cloud Human Activity Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.13897](https://arxiv.org/abs/2506.13897)  
 **Code**: None (the paper states that pretrained encoders, code, and data will be released publicly)  
 **Area**: Other
-**Keywords**: multimodal contrastive learning, LiDAR point cloud, human activity recognition, cross-modal retrieval, privacy preservation
+**Keywords**: multimodal contrastive learning, LiDAR point cloud, human activity recognition, cross-modal retrieval, privacy preservation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/despite_exploring_contrastive_deep_skeletonpointcloudimutext/](https://en.papernotes.org/ICCV2025/autonomous_driving/despite_exploring_contrastive_deep_skeletonpointcloudimutext/)  
 
 ## TL;DR
 

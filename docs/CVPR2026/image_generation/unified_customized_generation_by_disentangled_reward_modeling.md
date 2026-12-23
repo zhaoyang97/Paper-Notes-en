@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 717f841720c74c0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/unified_customized_generation_by_disentangled_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/unified_customized_generation_by_disentangled_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Customized Generation by Disentangled Reward Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unified_Customized_Generation_by_Disentangled_Reward_Modeling_CVPR_2026_paper.html)  
 **Code**: https://github.com/bytedance/USO  
 **Area**: Diffusion Models / Customized Generation  
-**Keywords**: Subject Customization, Style Customization, Cross-task Disentanglement, Reward Learning, Diffusion Transformer
+**Keywords**: Subject Customization, Style Customization, Cross-task Disentanglement, Reward Learning, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/unified_customized_generation_by_disentangled_reward_modeling/](https://en.papernotes.org/CVPR2026/image_generation/unified_customized_generation_by_disentangled_reward_modeling/)  
 
 ## TL;DR
 USO (Unified Simultaneous Optimization) unifies "subject-driven generation" and "style-driven generation" as complementary tasks within a single DiT model. By constructing cross-task triplet data via two expert models, followed by joint training with disentangled encoding, random condition dropout, and Auxiliary Style Reward (ASR), it achieves open-source SOTA performance in subject consistency, style similarity, and text controllability simultaneously.

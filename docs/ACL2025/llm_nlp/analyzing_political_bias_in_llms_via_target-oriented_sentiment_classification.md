@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3311fde448a6cc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing Political Bias in LLMs via Target-Oriented Sentiment Classification
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19776](https://arxiv.org/abs/2505.19776)  
 **Code**: Yes (coming soon)  
 **Area**: LLM (Other)  
-**Keywords**: Political Bias, Target-Oriented Sentiment Classification, LLM Bias, Multilingual Analysis, Bias Mitigation
+**Keywords**: Political Bias, Target-Oriented Sentiment Classification, LLM Bias, Multilingual Analysis, Bias Mitigation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/](https://en.papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/)  
 
 ## TL;DR
 

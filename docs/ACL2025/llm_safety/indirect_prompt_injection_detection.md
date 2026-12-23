@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 5f881c78bcb4cb33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Indirect Prompt Injection Attacks Be Detected and Removed?
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 5f881c78bcb4cb33
 **Code**: [GitHub](https://github.com/LukeChen-go/indirect-pia-detection)  
 **Institution**: NUS & HKUST  
 **Area**: LLM Security  
-**Keywords**: indirect prompt injection, detection, removal, filtering, segmentation, extraction, over-defense
+**Keywords**: indirect prompt injection, detection, removal, filtering, segmentation, extraction, over-defense  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/](https://en.papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/)  
 
 ## TL;DR
 

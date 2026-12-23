@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ecc8213134bd026
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Singular: Revealing the Value of Multiple Generations in Benchmark Evaluation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2502.08943](https://arxiv.org/abs/2502.08943)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Statistical Inference / Benchmark Methodology  
-**Keywords**: Multi-sampling, Hierarchical models, prompt difficulty, Mislabel detection, data map
+**Keywords**: Multi-sampling, Hierarchical models, prompt difficulty, Mislabel detection, data map  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
 
 ## TL;DR
 The authors formalize LLM benchmarking as a **hierarchical Bayesian estimation problem**—prompt difficulty $p_i \sim \mathbb{P}(\mu,\sigma)$, and the accuracy of $k$ generations per prompt follows Bernoulli$(p_i)$. It is theoretically proven that using $k>1$ samples reduces within-prompt variance to $\frac{1}{nk}$, and this leads to the derivation of prompt-level difficulty scores $\mathbb{P}(\text{correct})$ and a "data map" capable of detecting mislabeled instances (with a 44.4% hit rate on GSM8K).

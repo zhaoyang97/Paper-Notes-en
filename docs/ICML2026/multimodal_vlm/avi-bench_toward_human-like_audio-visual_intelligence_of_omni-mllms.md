@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 638214cd57fa6eba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/avi-bench_toward_human-like_audio-visual_intelligence_of_omni-mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/avi-bench_toward_human-like_audio-visual_intelligence_of_omni-mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVI-Bench: Toward Human-like Audio-Visual Intelligence of Omni-MLLMs
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07643](https://arxiv.org/abs/2606.07643)  
 **Code**: [Project Homepage](https://fudancvl.github.io/AVI-Bench/)  
 **Area**: Multimodal VLM / Audio-Visual Benchmark  
-**Keywords**: Audio-Visual Intelligence, Omni-MLLM, Cognitive Hierarchical Benchmark, Cross-modal grounding, Primitive Sensation
+**Keywords**: Audio-Visual Intelligence, Omni-MLLM, Cognitive Hierarchical Benchmark, Cross-modal grounding, Primitive Sensation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/avi-bench_toward_human-like_audio-visual_intelligence_of_omni-mllms/](https://en.papernotes.org/ICML2026/multimodal_vlm/avi-bench_toward_human-like_audio-visual_intelligence_of_omni-mllms/)  
 
 ## TL;DR
 AVI-Bench is an audio-visual benchmark inspired by human cognition. It organizes the evaluation of Omni-MLLMs into three stages: "Perception → Understanding → Reasoning," supplemented by a "Primitive Sensation" (PriSe) extension. Using 14 tasks, 5,864 samples, and 9 metrics, it systematically diagnoses the Audio-Visual Intelligence (AVI) of 28 open-source/closed-source Omni-MLLMs and proposes a four-level AVI taxonomy.

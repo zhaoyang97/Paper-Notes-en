@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0525f6d1dcd3ed58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReasonX: MLLM-Guided Intrinsic Image Decomposition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dirik_ReasonX_MLLM-Guided_Intrinsic_Image_Decomposition_CVPR_2026_paper.html)  
 **Code**: https://github.com/alaradirik/reasonx  
 **Area**: Image Restoration / Intrinsic Image Decomposition / Inverse Rendering  
-**Keywords**: Intrinsic Image Decomposition, MLLM Referee, Relative Comparison Supervision, GRPO, Unlabeled Fine-Tuning
+**Keywords**: Intrinsic Image Decomposition, MLLM Referee, Relative Comparison Supervision, GRPO, Unlabeled Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/](https://en.papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/)  
 
 ## TL;DR
 ReasonX leverages a fine-tuned Multimodal Large Language Model (MLLM) as a "perceptual referee" to make relative intrinsic judgments (which point is closer, which is brighter, or whether they share the same material) on point pairs in RGB images. It then uses the consistency between the referee's judgment and the model's predicted analytical relation as a GRPO reward to fine-tune intrinsic decomposition models on real-world images **without any intrinsic ground-truth annotations**. This allows models like PRISM and Marigold to reduce the IIW albedo WHDR by 9–25% in the wild and improve the ETH3D depth accuracy by up to 46%.

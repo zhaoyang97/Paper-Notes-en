@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e305c658f8e0209
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thicker and Quicker: A Jumbo Token for Fast Plain Vision Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nxcevynv08](https://openreview.net/forum?id=nxcevynv08)  
 **Code**: https://github.com/antofuller/jumbo  
 **Area**: Model Compression / Efficient ViT / Vision Backbone  
-**Keywords**: Efficient ViT, Jumbo token, Asymmetric token width, Parameter-shared FFN, Plain ViT compatibility
+**Keywords**: Efficient ViT, Jumbo token, Asymmetric token width, Parameter-shared FFN, Plain ViT compatibility  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/](https://en.papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/)  
 
 ## TL;DR
 To make small-scale plain ViTs both fast and accurate, this paper replaces the original CLS token with a "Jumbo token" that is $J$ times wider than patch tokens and equips it with a cross-layer shared, dedicated wide FFN. This supplements global representation capacity with almost no added computation or memory overhead—achieving a 13% improvement over ViT+Registers at the ImageNet-1K Nano scale while maintaining full compatibility with the plain ViT ecosystem (MAE, SAR, segmentation heads, multi-modality, and time series).

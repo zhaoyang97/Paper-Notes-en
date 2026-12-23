@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 979d4c21b0192f7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReconViaGen: Towards Accurate Multi-view 3D Object Reconstruction via Generation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 979d4c21b0192f7f
 **Paper**: [Project Page](https://jiahao620.github.io/reconviagen)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-view reconstruction, 3D generative prior, Diffusion models, Reconstruction prior, Pose-agnostic
+**Keywords**: Multi-view reconstruction, 3D generative prior, Diffusion models, Reconstruction prior, Pose-agnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/](https://en.papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/)  
 
 ## TL;DR
 ReconViaGen integrates strong reconstruction priors (VGGT) as multi-view perceptual conditions into a diffusion-based 3D generator (TRELLIS). During inference, it employs rendering-aligned velocity compensation to constrain the denoising trajectory. This approach maintains the capability to "complete unobserved parts" while ensuring global structure and local details are highly consistent with input views, achieving SOTA results on Dora-bench and OmniObject3D.

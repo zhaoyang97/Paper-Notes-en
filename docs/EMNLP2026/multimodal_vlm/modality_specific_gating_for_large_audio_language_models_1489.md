@@ -15,12 +15,16 @@ date: "2026-11-10"
 content_hash: "0000000000000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modality-Specific Gating for Large Audio-Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1489/)  
 **Area**: Multimodal VLM  
 **Keywords**: Large Audio-Language Models, Modality-Specific Gating, Modality Bias, Cross-Modal Conflict, Robustness  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/)  
 
 ## TL;DR
 To alleviate the persistent problem where Large Audio-Language Models (LALMs) over-rely on textual prompts and ignore acoustic evidence during autoregressive decoding, this work introduces Modality-Specific Gating (MSG), a parameter-efficient mechanism that injects query-conditioned dynamic biases into audio attention logits before softmax to substantially improve acoustic grounding under adversarial text prompts.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 81220f94dc19c784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/long-context_modeling_with_dynamic_hierarchical_sparse_attention_for_on-device_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/long-context_modeling_with_dynamic_hierarchical_sparse_attention_for_on-device_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Context Modeling with Dynamic Hierarchical Sparse Attention for On-Device LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24606](https://arxiv.org/abs/2510.24606)  
 **Code**: [GitHub](https://github.com/xiongsiheng/DHSA)  
 **Area**: LLM Efficiency / Sparse Attention / On-Device Deployment
-**Keywords**: sparse attention, dynamic chunking, hierarchical sparsity prediction, on-device LLM, long context, chunk representation, boundary detection
+**Keywords**: sparse attention, dynamic chunking, hierarchical sparsity prediction, on-device LLM, long context, chunk representation, boundary detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/long-context_modeling_with_dynamic_hierarchical_sparse_attention_for_on-device_l/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/long-context_modeling_with_dynamic_hierarchical_sparse_attention_for_on-device_l/)  
 
 ## TL;DR
 

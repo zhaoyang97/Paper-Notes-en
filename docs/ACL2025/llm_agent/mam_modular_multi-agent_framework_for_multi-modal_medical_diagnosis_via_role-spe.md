@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c367d9960a6f4ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAM: Modular Multi-Agent Framework for Multi-Modal Medical Diagnosis via Role-Specialized Collaboration
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2506.19835](https://arxiv.org/abs/2506.19835)  
 **Code**: [https://github.com/yczhou001/MAM](https://github.com/yczhou001/MAM)  
 **Area**: LLM Agent / Medical AI  
-**Keywords**: Multi-Agent Collaboration, Multi-Modal Medical Diagnosis, Role Specialization, Knowledge Retrieval, Large Language Models
+**Keywords**: Multi-Agent Collaboration, Multi-Modal Medical Diagnosis, Role Specialization, Knowledge Retrieval, Large Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/](https://en.papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/)  
 
 ## TL;DR
 

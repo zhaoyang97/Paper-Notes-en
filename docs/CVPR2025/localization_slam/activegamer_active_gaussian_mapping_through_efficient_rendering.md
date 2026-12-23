@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 770e199c74777975
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActiveGAMER: Active GAussian Mapping through Efficient Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06897](https://arxiv.org/abs/2501.06897)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, Active Mapping, Next-Best-View, Real-time Rendering, SLAM
+**Keywords**: 3D Gaussian Splatting, Active Mapping, Next-Best-View, Real-time Rendering, SLAM  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/](https://en.papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/)  
 
 ## TL;DR
 

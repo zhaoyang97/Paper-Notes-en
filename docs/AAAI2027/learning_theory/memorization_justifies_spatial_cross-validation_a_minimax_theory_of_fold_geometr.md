@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: e309571f179b3d4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memorization Justifies Spatial Cross-Validation: A Minimax Theory of Fold Geometry Under Dependence
 
 **Conference**: AAAI 2027 (acceptance reported by the author only; not independently verified)  
 **arXiv**: [2612.07170](https://arxiv.org/abs/2612.07170)  
 **Area**: Learning Theory  
 **Keywords**: spatial cross-validation, fold geometry, minimax risk estimation, memorization, extrapolation stability  
+**Web**: [https://en.papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/](https://en.papernotes.org/AAAI2027/learning_theory/memorization_justifies_spatial_cross-validation_a_minimax_theory_of_fold_geometr/)  
 
 ## TL;DR
 

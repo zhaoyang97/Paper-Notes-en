@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0f5aa22b49553da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/chebyshev_policies_and_the_mountain_car_problem_reinforcement_learning_for_low-d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/chebyshev_policies_and_the_mountain_car_problem_reinforcement_learning_for_low-d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chebyshev Policies and the Mountain Car Problem: Reinforcement Learning for Low-Dimensional Control Tasks
 
 **Conference**: ICML2026 Oral  
@@ -22,6 +25,7 @@ content_hash: b0f5aa22b49553da
 **Code**: [GitHub](https://github.com/2oo1/chebyshev-policies) (Yes)  
 **Area**: Reinforcement Learning  
 **Keywords**: Chebyshev polynomials, Mountain Car, low-dimensional control, optimal control, policy approximation  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/chebyshev_policies_and_the_mountain_car_problem_reinforcement_learning_for_low-d/](https://en.papernotes.org/ICML2026/reinforcement_learning/chebyshev_policies_and_the_mountain_car_problem_reinforcement_learning_for_low-d/)  
 
 ## TL;DR
 

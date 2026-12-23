@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 689b4d6b083de15b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # S$^2$-MLLM: Boosting Spatial Reasoning Capability of MLLMs for 3D Visual Grounding with Structural Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_S2-MLLM_Boosting_Spatial_Reasoning_Capability_of_MLLMs_for_3D_Visual_CVPR_2026_paper.html)  
 **Code**: https://github.com/IRMVLab/S2-MLLM.git  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Visual Grounding, MLLM, Spatial Reasoning, Feed-forward 3D Reconstruction, Implicit Spatial Reasoning
+**Keywords**: 3D Visual Grounding, MLLM, Spatial Reasoning, Feed-forward 3D Reconstruction, Implicit Spatial Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/](https://en.papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/)  
 
 ## TL;DR
 S²-MLLM enables Multimodal Large Language Models (MLLMs) to perform 3D Visual Grounding (3DVG) **without relying on expensive point cloud reconstruction and multi-view rendering during the inference phase**. Instead, it treats feed-forward 3D reconstruction as "spatial guidance" for joint optimization during training, paired with a structural enhancement module that injects 3D coordinates and camera rays into visual features. This allows the model to perform **implicit** 3D spatial reasoning in the latent space, achieving state-of-the-art performance on ScanRefer / Nr3D / Sr3D with only 25% of the training overhead and zero additional inference latency.

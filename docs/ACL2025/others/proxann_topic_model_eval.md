@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: aa9569615753f074
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/proxann_topic_model_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/proxann_topic_model_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProxAnn: Use-Oriented Evaluations of Topic Models and Document Clustering
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: aa9569615753f074
 **Code**: [github.com/ahoho/proxann](https://github.com/ahoho/proxann)  
 **Area**: Other  
 **Keywords**: topic model evaluation, proxy annotator, LLM evaluation, document clustering, qualitative content analysis  
+**Web**: [https://en.papernotes.org/ACL2025/others/proxann_topic_model_eval/](https://en.papernotes.org/ACL2025/others/proxann_topic_model_eval/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: edb3fe038a5269b9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Common Measure of Communication for Speech Brain-Computer Interfaces
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ttj5xR0Agb](https://openreview.net/forum?id=ttj5xR0Agb)  
 **Code**: [https://github.com/neural-processing-lab/OVMI](https://github.com/neural-processing-lab/OVMI)  
 **Area**: Medical Imaging  
-**Keywords**: Speech BCI, Open-Vocabulary Mutual Information, Information-Theoretic Evaluation, Neural Speech Decoding, Vocabulary Selection
+**Keywords**: Speech BCI, Open-Vocabulary Mutual Information, Information-Theoretic Evaluation, Neural Speech Decoding, Vocabulary Selection  
+**Web**: [https://en.papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/](https://en.papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/)  
 
 ## TL;DR
 This paper derives **open-vocabulary mutual information (OVMI)**, an information-theoretic metric that weights in-vocabulary mutual information by lexical coverage under an explicit reference distribution, placing heterogeneous speech brain–computer interfaces (speech BCIs) on a single communication scale and guiding inference-time vocabulary selection for up to 16.3% relative accuracy improvement across three speech domains.

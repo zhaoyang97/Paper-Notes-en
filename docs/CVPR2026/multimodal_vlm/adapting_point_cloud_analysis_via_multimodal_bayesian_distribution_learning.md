@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77a54ce546645361
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting Point Cloud Analysis via Multimodal Bayesian Distribution Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22070](https://arxiv.org/abs/2603.22070)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Test-time adaptation, Point cloud recognition, Bayesian inference, Multimodal distribution learning, Zero-shot generalization
+**Keywords**: Test-time adaptation, Point cloud recognition, Bayesian inference, Multimodal distribution learning, Zero-shot generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/)  
 
 ## TL;DR
 BayesMM proposes a training-free dynamic Bayesian distribution learning framework that models text and geometric modalities as Gaussian distributions and automatically adjusts modality weights through Bayesian Model Averaging. It achieves robust test-time adaptation across multiple point cloud benchmarks with an average gain of over 4%.

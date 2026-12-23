@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55a90c94906ef7c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/jointdiff_bridging_continuous_and_discrete_in_multi-agent_trajectory_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/jointdiff_bridging_continuous_and_discrete_in_multi-agent_trajectory_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # JointDiff: Bridging Continuous and Discrete in Multi-Agent Trajectory Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22522](https://arxiv.org/abs/2509.22522)  
 **Code**: [GitHub](https://github.com/kognia/JointDiff) (Mentioned on project page)  
 **Area**: Diffusion Models / Multi-Agent Trajectory Generation  
-**Keywords**: Joint Diffusion, Continuous-Discrete Unification, Multi-Agent, Trajectory Generation, Controllable Generation
+**Keywords**: Joint Diffusion, Continuous-Discrete Unification, Multi-Agent, Trajectory Generation, Controllable Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/jointdiff_bridging_continuous_and_discrete_in_multi-agent_trajectory_generation/](https://en.papernotes.org/ICLR2026/image_generation/jointdiff_bridging_continuous_and_discrete_in_multi-agent_trajectory_generation/)  
 
 ## TL;DR
 

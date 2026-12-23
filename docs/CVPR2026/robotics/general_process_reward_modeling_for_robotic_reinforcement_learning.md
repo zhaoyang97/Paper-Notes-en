@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e443b794fd7a6437
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/general_process_reward_modeling_for_robotic_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/general_process_reward_modeling_for_robotic_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # General Process Reward Modeling for Robotic Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_General_Process_Reward_Modeling_for_Robotic_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Code**: https://robo-dopamine.github.io (Project Page)  
 **Area**: Robotics / Reinforcement Learning / Reward Modeling  
-**Keywords**: Process Reward Model, Robot Manipulation, Reinforcement Learning, Reward Shaping, Multi-view
+**Keywords**: Process Reward Model, Robot Manipulation, Reinforcement Learning, Reward Shaping, Multi-view  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/general_process_reward_modeling_for_robotic_reinforcement_learning/](https://en.papernotes.org/CVPR2026/robotics/general_process_reward_modeling_for_robotic_reinforcement_learning/)  
 
 ## TL;DR
 Ours proposes Robo-Dopamine: first training a "step-wise, cross-task" general process reward model (GRM) using 3,400 hours of multi-view video, then feeding dense signals to RL through a theoretically guaranteed "policy-invariant reward shaping" mechanism. This enables real-robot policies to improve from near 0% to a 95% success rate with a single demonstration and approximately 150 online rollouts (~1 hour).

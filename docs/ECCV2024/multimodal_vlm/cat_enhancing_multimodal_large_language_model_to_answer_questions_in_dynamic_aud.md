@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1d1fcdd0424734e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAT: Enhancing Multimodal Large Language Model to Answer Questions in Dynamic Audio-Visual Scenarios
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.04640](https://arxiv.org/abs/2403.04640)  
 **Code**: [GitHub](https://github.com/rikeilong/Bay-CAT)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Audio-Visual Question Answering, Clue Aggregator, Preference Optimization, Vagueness Elimination
+**Keywords**: Multimodal Large Language Models, Audio-Visual Question Answering, Clue Aggregator, Preference Optimization, Vagueness Elimination  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/](https://en.papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/)  
 
 ## TL;DR
 

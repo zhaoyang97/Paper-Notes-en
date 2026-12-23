@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1ed21d395bd0bd8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/taclr_a_scalable_and_efficient_retrieval-based_method_for_industrial_product_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/taclr_a_scalable_and_efficient_retrieval-based_method_for_industrial_product_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # TACLR: A Scalable and Efficient Retrieval-Based Method for Industrial Product Attribute Value Identification
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.03835](https://arxiv.org/abs/2501.03835)  
 **Code**: Yes ([https://github.com/SuYindu/TACLR](https://github.com/SuYindu/TACLR))  
 **Area**: Other  
-**Keywords**: Product Attribute Value Identification, Contrastive Learning, Taxonomy-Aware Negative Sampling, Retrieval Paradigm, Industrial Deployment
+**Keywords**: Product Attribute Value Identification, Contrastive Learning, Taxonomy-Aware Negative Sampling, Retrieval Paradigm, Industrial Deployment  
+**Web**: [https://en.papernotes.org/ACL2025/others/taclr_a_scalable_and_efficient_retrieval-based_method_for_industrial_product_att/](https://en.papernotes.org/ACL2025/others/taclr_a_scalable_and_efficient_retrieval-based_method_for_industrial_product_att/)  
 
 ## TL;DR
 

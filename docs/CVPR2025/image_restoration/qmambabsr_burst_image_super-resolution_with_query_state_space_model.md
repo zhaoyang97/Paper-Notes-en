@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9efde5c45d4af16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/qmambabsr_burst_image_super-resolution_with_query_state_space_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/qmambabsr_burst_image_super-resolution_with_query_state_space_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # QMambaBSR: Burst Image Super-Resolution with Query State Space Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.08665](https://arxiv.org/abs/2408.08665)  
 **Code**: None  
 **Area**: Image Super-Resolution / Multi-Frame Fusion  
-**Keywords**: Burst Image Super-Resolution, State Space Models, Sub-pixel Extraction, Adaptive Upsampling, Multi-frame Denoising
+**Keywords**: Burst Image Super-Resolution, State Space Models, Sub-pixel Extraction, Adaptive Upsampling, Multi-frame Denoising  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/qmambabsr_burst_image_super-resolution_with_query_state_space_model/](https://en.papernotes.org/CVPR2025/image_restoration/qmambabsr_burst_image_super-resolution_with_query_state_space_model/)  
 
 ## TL;DR
 

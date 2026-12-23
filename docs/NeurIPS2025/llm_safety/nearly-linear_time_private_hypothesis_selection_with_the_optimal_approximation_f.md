@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 587ef9c578d63476
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nearly-Linear Time Private Hypothesis Selection with the Optimal Approximation Factor
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01162](https://arxiv.org/abs/2506.01162)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Hypothesis Selection, Differential Privacy, Nearly-Linear Time, Optimal Approximation Factor, Exponential Mechanism
+**Keywords**: Hypothesis Selection, Differential Privacy, Nearly-Linear Time, Optimal Approximation Factor, Exponential Mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/](https://en.papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/)  
 
 ## TL;DR
 

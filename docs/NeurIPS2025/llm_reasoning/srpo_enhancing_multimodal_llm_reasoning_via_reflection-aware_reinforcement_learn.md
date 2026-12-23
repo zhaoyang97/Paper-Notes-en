@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62c1a2debeddf418
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/srpo_enhancing_multimodal_llm_reasoning_via_reflection-aware_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/srpo_enhancing_multimodal_llm_reasoning_via_reflection-aware_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRPO: Enhancing Multimodal LLM Reasoning via Reflection-Aware Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01713](https://arxiv.org/abs/2506.01713)  
 **Code**: [https://srpo.pages.dev/](https://srpo.pages.dev/)  
 **Area**: Multimodal VLM / LLM Reasoning
-**Keywords**: Multimodal Reasoning, Self-Reflection, Reinforcement Learning, GRPO, Reflection-Aware RL
+**Keywords**: Multimodal Reasoning, Self-Reflection, Reinforcement Learning, GRPO, Reflection-Aware RL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/srpo_enhancing_multimodal_llm_reasoning_via_reflection-aware_reinforcement_learn/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/srpo_enhancing_multimodal_llm_reasoning_via_reflection-aware_reinforcement_learn/)  
 
 ## TL;DR
 

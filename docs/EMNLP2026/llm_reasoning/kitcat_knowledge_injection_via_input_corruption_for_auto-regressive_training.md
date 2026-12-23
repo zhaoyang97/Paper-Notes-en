@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 72a8bce144d24215
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/kitcat_knowledge_injection_via_input_corruption_for_auto-regressive_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/kitcat_knowledge_injection_via_input_corruption_for_auto-regressive_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # KItCAT: Knowledge Injection via Input Corruption for Auto-regressive Training
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1278/)  
 **Code**: [https://github.com/meghanadhpulivarthi/KItCAT](https://github.com/meghanadhpulivarthi/KItCAT)  
 **Area**: LLM Reasoning  
-**Keywords**: Knowledge Injection, Continued Pre-training, Auto-regressive Training, Input Corruption, Regularization
+**Keywords**: Knowledge Injection, Continued Pre-training, Auto-regressive Training, Input Corruption, Regularization  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/kitcat_knowledge_injection_via_input_corruption_for_auto-regressive_training/](https://en.papernotes.org/EMNLP2026/llm_reasoning/kitcat_knowledge_injection_via_input_corruption_for_auto-regressive_training/)  
 
 ## TL;DR
 

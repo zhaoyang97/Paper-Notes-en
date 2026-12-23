@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7cdadc0809e64d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Negative Preference Optimization Made Simple
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CU5EHe1KUt](https://openreview.net/forum?id=CU5EHe1KUt)  
 **Code**: https://github.com/JoshuaTTJ/DiffSNPO  
 **Area**: Diffusion Models / Preference Alignment  
-**Keywords**: Diffusion Model Alignment, Negative Preference Optimization, Classifier-Free Guidance, Bounded DPO, Single Network
+**Keywords**: Diffusion Model Alignment, Negative Preference Optimization, Classifier-Free Guidance, Bounded DPO, Single Network  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/](https://en.papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/)  
 
 ## TL;DR
 Addressing the cumbersome practice of "training two models + weight merging" for explicit negative preference modeling in diffusion alignment, this paper proposes Diff-SNPO. It utilizes the inherent conditional/unconditional branches of CFG as outlets for positive/negative preferences within a **single network**. By adapting a bounded objective from Bounded DPO, it resolves the "progressive blurring" issue of naive approaches, outperforming dual-model Diff-NPO on Pick-a-Pic v2 with half the computational cost.

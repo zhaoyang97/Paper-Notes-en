@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ef57d1a6b247eda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/explaining_is_harder_than_predicting_alone_evaluating_concept-based_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/explaining_is_harder_than_predicting_alone_evaluating_concept-based_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining Is Harder than Predicting Alone: Evaluating Concept-Based Explanations of MLLMs as ICL Visual Classifiers
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28215](https://arxiv.org/abs/2605.28215)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Multimodal VLM / In-Context Learning  
-**Keywords**: Concept Explanation, Description Logic, LLM-as-a-judge, Few-shot ICL, XAI Evaluation
+**Keywords**: Concept Explanation, Description Logic, LLM-as-a-judge, Few-shot ICL, XAI Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/explaining_is_harder_than_predicting_alone_evaluating_concept-based_explanations/](https://en.papernotes.org/ICML2026/multimodal_vlm/explaining_is_harder_than_predicting_alone_evaluating_concept-based_explanations/)  
 
 ## TL;DR
 The authors utilize a five-level formalization ladder of explanation conditions (classification only → natural language explanation → feature list → IF-THEN knowledge base → DL axioms) and an LLM-as-a-judge pipeline evaluating 9 XAI metrics to conduct 2,080 ICL classification experiments on four SOTA MLLMs. They find that "forcing models to generate more formal concept explanations leads to a monotonic decline in classification accuracy (93.8% → 90.1%)," yet "Local Discriminativeness" is the only explanation quality dimension significantly correlated with accuracy.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 36dec701cf949fa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeoAMT: Neologism-Aware Agentic Machine Translation with Reinforcement Learning
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 36dec701cf949fa3
 **Code**: https://github.com/gpgg/neoamt  
 **Area**: Multilingual Machine Translation / Agent / Reinforcement Learning  
 **Keywords**: Neologism Translation, Machine Translation, Retrieval-Augmented Generation, Reinforcement Learning, Wiktionary  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/](https://en.papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/)  
 
 ## TL;DR
 NeoAMT transforms neologism translation from a problem purely dependent on model parametric knowledge into an agentic MT task characterized by "reasoning, then dictionary lookup, then translation." By using GRPO training sessions targeting neologism hit rates, overall translation quality, and translation difficulty, an 8B model significantly outperforms SFT, retrieval-free RL, and various general/translation-specific LLMs on the Neko neologism translation benchmark.

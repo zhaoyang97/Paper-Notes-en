@@ -9,12 +9,16 @@ date: 2026-05-08
 content_hash: ab05202d7f23d5fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/mm-ifengine_towards_multimodal_instruction_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/mm-ifengine_towards_multimodal_instruction_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-IFEngine: Towards Multimodal Instruction Following
 
 - **Conference**: ICCV 2025
 - **arXiv**: [2504.07957](https://arxiv.org/abs/2504.07957)
 - **Area**: Multimodal VLM
 - **Keywords**: Instruction Following, MLLM, SFT, DPO, Benchmark, Constrained Generation, Multimodal Evaluation
+- **Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/mm-ifengine_towards_multimodal_instruction_following/](https://en.papernotes.org/ICCV2025/multimodal_vlm/mm-ifengine_towards_multimodal_instruction_following/)
 
 ## TL;DR
 

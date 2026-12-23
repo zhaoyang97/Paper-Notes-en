@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4900bac87131ff83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/freqpolicy_efficient_flow-based_visuomotor_policy_via_frequency_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/freqpolicy_efficient_flow-based_visuomotor_policy_via_frequency_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08822](https://arxiv.org/abs/2506.08822)  
 **Code**: Not released  
 **Area**: Image Generation
-**Keywords**: flow matching, visuomotor policy, one-step generation, frequency consistency, robotic manipulation
+**Keywords**: flow matching, visuomotor policy, one-step generation, frequency consistency, robotic manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/freqpolicy_efficient_flow-based_visuomotor_policy_via_frequency_consistency/](https://en.papernotes.org/NeurIPS2025/image_generation/freqpolicy_efficient_flow-based_visuomotor_policy_via_frequency_consistency/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7ca05b5248595748
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/genre_a_french_gender-neutral_rewriting_system_using_collective_nouns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/genre_a_french_gender-neutral_rewriting_system_using_collective_nouns/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeNRe: A French Gender-Neutral Rewriting System Using Collective Nouns
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23630](https://arxiv.org/abs/2505.23630)  
 **Code**: [Available](https://github.com/spidersouris/GeNRe)  
 **Area**: Other  
-**Keywords**: gender-neutral rewriting, collective nouns, French NLP, gender bias, rule-based system
+**Keywords**: gender-neutral rewriting, collective nouns, French NLP, gender bias, rule-based system  
+**Web**: [https://en.papernotes.org/ACL2025/others/genre_a_french_gender-neutral_rewriting_system_using_collective_nouns/](https://en.papernotes.org/ACL2025/others/genre_a_french_gender-neutral_rewriting_system_using_collective_nouns/)  
 
 ## TL;DR
 

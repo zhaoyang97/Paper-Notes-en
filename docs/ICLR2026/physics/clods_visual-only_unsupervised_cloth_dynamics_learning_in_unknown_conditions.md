@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 257202a2690c4712
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/) for clean math rendering, diagrams, and cross-venue search.
+
 # CloDS: Visual-Only Unsupervised Cloth Dynamics Learning in Unknown Conditions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01844](https://arxiv.org/abs/2602.01844)  
 **Code**: [https://github.com/whynot-zyl/CloDS](https://github.com/whynot-zyl/CloDS)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Cloth Dynamics, Unsupervised Learning, Gaussian Splatting, Differentiable Rendering, Intuitive Physics
+**Keywords**: Cloth Dynamics, Unsupervised Learning, Gaussian Splatting, Differentiable Rendering, Intuitive Physics  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/](https://en.papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/)  
 
 ## TL;DR
 CloDS introduces the first framework for unsupervised learning of cloth dynamics from multi-view videos. By establishing a differentiable mapping from 2D images to 3D meshes via Spatial Mapping Gaussian Splatting and resolving self-occlusion with dual-position opacity modulation, the GNN learns cloth dynamics near the level of full supervision without physical parameter labels.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f6833d3d7c2ef55d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/) for clean math rendering, diagrams, and cross-venue search.
+
 # GVIS: Generative Vector Image Steganography
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f6833d3d7c2ef55d
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Generative Steganography, Vector Image Steganography, Bézier Curve, Diffusion Models, SVG  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/](https://en.papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/)  
 
 ## TL;DR
 GVIS treats "deterministically generating a raster image via a diffusion model and then vectorizing it into an SVG" as the steganographic cover. It embeds ciphertext by perturbing the control points of cubic Bézier curves. Without requiring training, it can embed approximately 88,000 bits into a single $256 \times 256$ image with 100% lossless extraction while maintaining file size and statistical distribution. It is the first generative steganography framework for vector images.

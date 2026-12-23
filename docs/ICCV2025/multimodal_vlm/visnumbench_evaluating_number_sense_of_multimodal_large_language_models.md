@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3466be466b7f0ca6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisNumBench: Evaluating Number Sense of Multimodal Large Language Models
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.14939](https://arxiv.org/abs/2503.14939)  
 **Code**: [https://wwwtttjjj.github.io/VisNumBench/](https://wwwtttjjj.github.io/VisNumBench/)  
 **Area**: Multimodal VLMs  
-**Keywords**: Number sense, visual numerical estimation, MLLM evaluation benchmark, quantity perception, multimodal reasoning
+**Keywords**: Number sense, visual numerical estimation, MLLM evaluation benchmark, quantity perception, multimodal reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/](https://en.papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/)  
 
 ## TL;DR
 

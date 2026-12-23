@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6193c3fd772c9f53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/recon-gs_continuum-preserved_gaussian_streaming_for_fast_and_compact_reconstruct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/recon-gs_continuum-preserved_gaussian_streaming_for_fast_and_compact_reconstruct/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCon-GS: Continuum-Preserved Gaussian Streaming for Fast and Compact Reconstruction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24325](https://arxiv.org/abs/2509.24325)  
 **Code**: Available  
 **Area**: Object Detection / 3D Reconstruction
-**Keywords**: 3D Gaussian Splatting, streaming reconstruction, continuum preservation, incremental learning, real-time rendering
+**Keywords**: 3D Gaussian Splatting, streaming reconstruction, continuum preservation, incremental learning, real-time rendering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/recon-gs_continuum-preserved_gaussian_streaming_for_fast_and_compact_reconstruct/](https://en.papernotes.org/NeurIPS2025/object_detection/recon-gs_continuum-preserved_gaussian_streaming_for_fast_and_compact_reconstruct/)  
 
 ## TL;DR
 

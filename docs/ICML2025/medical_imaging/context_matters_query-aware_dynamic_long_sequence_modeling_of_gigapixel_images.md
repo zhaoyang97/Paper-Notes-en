@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc2c74e364200b38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Matters: Query-aware Dynamic Long Sequence Modeling of Gigapixel Images
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18984](https://arxiv.org/abs/2501.18984)  
 **Code**: Yes (GitHub)  
 **Area**: Medical Imaging  
-**Keywords**: Whole Slide Images, Multiple Instance Learning, Dynamic Attention, Computational Pathology, Long Sequence Modeling
+**Keywords**: Whole Slide Images, Multiple Instance Learning, Dynamic Attention, Computational Pathology, Long Sequence Modeling  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/](https://en.papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/)  
 
 ## TL;DR
 This paper proposes the Querent framework, which achieves efficient long-range context modeling in gigapixel Whole Slide Images (WSIs) through query-aware dynamic region importance evaluation. It theoretically achieves a bounded approximation of full self-attention and outperforms state-of-the-art (SOTA) methods in biomarker prediction, gene mutation prediction, cancer subtyping, and survival analysis across 10+ WSI datasets.

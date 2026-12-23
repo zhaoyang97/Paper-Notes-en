@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f4261cb1916ca1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/proximal_supervised_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/proximal_supervised_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proximal Supervised Fine-Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hQtwQqYikp](https://openreview.net/forum?id=hQtwQqYikp)  
 **Code**: Implemented based on the open-source verl framework (provided with supplementary materials)  
 **Area**: Alignment RLHF / LLM Post-training / Supervised Fine-Tuning  
-**Keywords**: Supervised Fine-Tuning, Trust Region, PPO Clipping, Entropy Collapse, Generalization
+**Keywords**: Supervised Fine-Tuning, Trust Region, PPO Clipping, Entropy Collapse, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/proximal_supervised_fine-tuning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/proximal_supervised_fine-tuning/)  
 
 ## TL;DR
 PSFT reinterprets standard SFT as "policy gradient with strictly positive advantages" and borrows the clipped trust region mechanism from PPO to impose a soft constraint on SFT updates. This preserves target task performance while significantly mitigating entropy collapse, maintaining general capabilities, and providing greater optimization space for subsequent RL/DPO stages.

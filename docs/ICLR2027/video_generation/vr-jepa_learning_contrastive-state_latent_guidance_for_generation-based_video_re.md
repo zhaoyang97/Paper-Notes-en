@@ -14,12 +14,16 @@ content_hash: 1b508fff857f974a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # VR-JEPA: Learning Contrastive-State Latent Guidance for Generation-based Video Reasoning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.40129](https://arxiv.org/abs/2609.40129)  
 **Area**: Video Generation  
-**Keywords**: generation-based video reasoning, V-JEPA, localized contrastive-state learning, skill-routed mixture of experts, latent trajectory guidance
+**Keywords**: generation-based video reasoning, V-JEPA, localized contrastive-state learning, skill-routed mixture of experts, latent trajectory guidance  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/](https://en.papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/)  
 
 ## TL;DR
 VR-JEPA aligns a V-JEPA latent predictor with visual reasoning logic through localized contrastive-state learning (LCL) and a skill-routed mixture of experts (SR-MoE), then uses its predicted latent rollouts to guide a Wan2.2 video generator, raising VBVR-Pro-Bench task success from 50.3% to 56.0% (+11.33% relative).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cad02230db054155
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/a_mathematical_framework_for_ai-human_integration_in_work/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/a_mathematical_framework_for_ai-human_integration_in_work/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Mathematical Framework for AI-Human Integration in Work
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23432](https://arxiv.org/abs/2505.23432)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: AI-human collaboration, mathematical framework, skill decomposition, phase transition effect, productivity compression
+**Keywords**: AI-human collaboration, mathematical framework, skill decomposition, phase transition effect, productivity compression  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/a_mathematical_framework_for_ai-human_integration_in_work/](https://en.papernotes.org/ICML2025/model_compression/a_mathematical_framework_for_ai-human_integration_in_work/)  
 
 ## TL;DR
 

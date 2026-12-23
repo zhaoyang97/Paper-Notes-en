@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0a48b9069cd03ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/native_reasoning_models_training_language_models_to_reason_on_unverifiable_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/native_reasoning_models_training_language_models_to_reason_on_unverifiable_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Native Reasoning Models: Training Language Models to Reason on Unverifiable Data
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.11549](https://arxiv.org/abs/2602.11549)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Training, Verifier-free RL, Latent Variable Reasoning, GRPO, Reward Design
+**Keywords**: Reasoning Training, Verifier-free RL, Latent Variable Reasoning, GRPO, Reward Design  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/native_reasoning_models_training_language_models_to_reason_on_unverifiable_data/](https://en.papernotes.org/ICLR2026/llm_reasoning/native_reasoning_models_training_language_models_to_reason_on_unverifiable_data/)  
 
 ## TL;DR
 The NRT (Native Reasoning Training) framework is proposed, treating reasoning chains as latent variables. It trains LLM reasoning capabilities using the model's own prediction confidence for reference answers as an intrinsic reward signal, without requiring external verifiers or expert reasoning demonstrations. On Llama-3.1-8B, it achieves an average improvement of 10.2 points across 9 benchmarks (46.0 $\rightarrow$ 56.2), outperforming RLPR, which requires a verifier, by +5.4 points.

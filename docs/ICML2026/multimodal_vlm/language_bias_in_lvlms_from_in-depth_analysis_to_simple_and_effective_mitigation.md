@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c380db9276eb46e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LBR/LBP: Language Bias in LVLMs — From In-Depth Analysis to Simple and Effective Mitigation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25036](https://arxiv.org/abs/2605.25036)  
 **Code**: https://github.com/lab-klc/LVLM-Language-Bias  
 **Area**: Multimodal VLM / Training Objectives / Hallucination Mitigation  
-**Keywords**: Language Bias, VIT, DPO, Modality Misalignment, Plug-and-play Training
+**Keywords**: Language Bias, VIT, DPO, Modality Misalignment, Plug-and-play Training  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/](https://en.papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/)  
 
 ## TL;DR
 This paper systematically quantifies language bias in LVLM training—discovering that both VIT and DPO stages cause the text-only likelihood $\pi(y|x)$ to increase nearly as much as the multimodal likelihood $\pi(y|x,v)$, proving that LVLMs systematically undervalue visual input. The authors propose Language Bias Regularization (using $|\mathcal{B}|$ to anchor the language path to a reference level during VIT) and Language Bias Penalty (using a sigmoid penalty to actively suppress existing bias during DPO). Without any additional data or auxiliary models, these methods significantly improve performance on 10+ benchmarks and reduce hallucinations.

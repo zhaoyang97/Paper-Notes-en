@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41b87cb5452b2e08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Activating Distributed Visual Region within LLMs for Efficient and Effective Vision-Language Training and Inference
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12785](https://arxiv.org/abs/2412.12785)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Region, Efficient Training, Layer Selection, Vision-Language Models, Layer Pruning
+**Keywords**: Visual Region, Efficient Training, Layer Selection, Vision-Language Models, Layer Pruning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/](https://en.papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/)  
 
 ## TL;DR
 

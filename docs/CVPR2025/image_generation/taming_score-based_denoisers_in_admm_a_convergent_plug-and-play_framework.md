@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c801c803b514d6fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Score-Based Denoisers in ADMM: A Convergent Plug-and-Play Framework
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10281](https://arxiv.org/abs/2603.10281)  
 **Code**: Provided in supplementary materials  
 **Area**: Inverse Problem Solving / Diffusion Priors  
-**Keywords**: ADMM-PnP, Diffusion Models, score function, manifold alignment, convergence analysis, AC-DC denoiser
+**Keywords**: ADMM-PnP, Diffusion Models, score function, manifold alignment, convergence analysis, AC-DC denoiser  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/](https://en.papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
 
 ## TL;DR
 

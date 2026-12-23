@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6d66fd1b9076f05e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/pategail_utility_optimized_private_trajectory_generation_with_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/pategail_utility_optimized_private_trajectory_generation_with_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PateGAIL++: Utility Optimized Private Trajectory Generation with Imitation Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6d66fd1b9076f05e
 **Code**: TBD  
 **Area**: Safety  
 **Keywords**: Differential Privacy, Trajectory Generation, Imitation Learning, Federated Learning, Membership Inference Attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/pategail_utility_optimized_private_trajectory_generation_with_imitation_learning/](https://en.papernotes.org/ICLR2026/llm_safety/pategail_utility_optimized_private_trajectory_generation_with_imitation_learning/)  
 
 ## TL;DR
 PateGAIL++ dynamically allocates the privacy budget based on "per-sample privacy sensitivity" within a federated differential privacy imitation learning framework, injects adaptive Laplace noise, and utilizes WGAN-GP to stabilize policy training under discrete trajectories. This significantly improves the "privacy-utility" tradeoff of synthetic mobility trajectories under the same privacy budget and renders membership inference attacks nearly equivalent to random guessing.

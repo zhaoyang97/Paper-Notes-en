@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89e854b84fe889d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feed-Forward One-Shot Animatable Textured Mesh Avatar Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Feed-Forward_One-Shot_Animatable_Textured_Mesh_Avatar_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://meshlam.github.io (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Single-image reconstruction, Animatable head avatar, Mesh avatar, FLAME, Feed-forward Transformer
+**Keywords**: Single-image reconstruction, Animatable head avatar, Mesh avatar, FLAME, Feed-forward Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/](https://en.papernotes.org/CVPR2026/human_understanding/feed-forward_one-shot_animatable_textured_mesh_avatar_reconstruction/)  
 
 ## TL;DR
 MeshLAM utilizes a feed-forward Transformer to reconstruct a 3D head mesh avatar with high-fidelity textures and direct animatability from a single image in one pass. By employing a "dual shape/texture branch + GRU iterative decoding + input-to-UV back-projection guidance," it avoids test-time optimization and mesh collapse while surpassing Gaussian-based LAM in both quality and speed.

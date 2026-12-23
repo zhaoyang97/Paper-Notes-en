@@ -14,13 +14,17 @@ content_hash: 87e26044e2c16eaa
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Generative Modeling via Unbalanced Optimal Transport
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.32708](https://arxiv.org/abs/2609.32708)  
 **OpenReview**: [https://openreview.net/forum?id=MfjkNRJYDT](https://openreview.net/forum?id=MfjkNRJYDT)  
 **Area**: Image Generation  
-**Keywords**: One-Step Generation, Unbalanced Optimal Transport, Wasserstein Gradient Flow, Drifting Models, Sinkhorn Divergence
+**Keywords**: One-Step Generation, Unbalanced Optimal Transport, Wasserstein Gradient Flow, Drifting Models, Sinkhorn Divergence  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/](https://en.papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/)  
 
 ## TL;DR
 This paper proposes Unbalanced Optimal Transport Gradient Flow (UOT-GF), which replaces balanced mini-batch optimal transport in one-step drifting models with a symmetrized source-fixed UOT velocity field, achieving a 1-NFE FID of 1.22 on ImageNet 256x256 (DiT-XL/2) alongside a unified Vlasov-Fokker-Planck kinetic theory.

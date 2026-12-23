@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 977ada8fc4c0f57f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.21071](https://arxiv.org/abs/2507.21071)  
 **Code**: [https://github.com/tsinghua-fib-lab/FingerTip-20K](https://github.com/tsinghua-fib-lab/FingerTip-20K)  
 **Area**: Agent  
-**Keywords**: mobile agent, proactive suggestion, personalized execution, GUI agent, benchmark
+**Keywords**: mobile agent, proactive suggestion, personalized execution, GUI agent, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/](https://en.papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/)  
 
 ## TL;DR
 FingerTip 20K collects 21,437 interaction records (including user personas, time, location, and historical intents) from 95 users in real-world daily mobile usage. It proposes two new tracks: Proactive Task Suggestion (predicting user intent) and Personalized Task Execution (adapting to action preferences). The strongest model, Qwen-QVQ-Max, achieves a proactive suggestion success rate of only 12.8% (vs. 30.3% for humans), while UI-TARS reaches an execution success rate of only 38.5%.

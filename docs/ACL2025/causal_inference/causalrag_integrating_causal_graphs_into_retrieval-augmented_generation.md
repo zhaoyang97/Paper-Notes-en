@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1477190a20def759
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausalRAG: Integrating Causal Graphs into Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.19878](https://arxiv.org/abs/2503.19878)  
 **Code**: [https://github.com/Pwnb/CausalRAG](https://github.com/Pwnb/CausalRAG)  
 **Area**: RAG / Causal Reasoning  
-**Keywords**: Retrieval-Augmented Generation, Causal Graphs, Knowledge Graphs, Document QA, Graph Indexing
+**Keywords**: Retrieval-Augmented Generation, Causal Graphs, Knowledge Graphs, Document QA, Graph Indexing  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/](https://en.papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/)  
 
 ## TL;DR
 Proposes CausalRAG, which integrates causal graphs into the retrieval process of RAG. It builds a text graph from documents and identifies causal relationships. During querying, it retrieves context through causal path discovery and causal summary generation, significantly improving context precision (92.86%) and retrieval recall in document question answering.

@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 1b155fb02cfe966b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 1b155fb02cfe966b
 **Code**: [https://github.com/chengez/Tool-Cognition-Action](https://github.com/chengez/Tool-Cognition-Action)  
 **Area**: LLM Agent
 **Keywords**: tool use, adaptive decision making, knowing-doing gap, linear probing, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/](https://en.papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/)  
 
 ## TL;DR
 This paper introduces an empirical, model-adaptive definition of tool necessity and demonstrates via hidden-state linear probing that tool-calling failure predominantly originates from a geometric knowing-doing gap where internal recognition of necessity collapses into near-orthogonality with action execution at the readout token.

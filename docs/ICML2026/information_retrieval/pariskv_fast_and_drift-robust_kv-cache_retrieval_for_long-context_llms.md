@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c7e9291fca23538
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07721](https://arxiv.org/abs/2602.07721)  
 **Code**: https://github.com/amy-77/ParisKV/tree/main  
 **Area**: LLM Efficiency / Long-Context Inference / KV-Cache Retrieval  
-**Keywords**: KV-Cache Retrieval, Long Context, Drift-Robust, GPU-Native, UVA Offloading
+**Keywords**: KV-Cache Retrieval, Long Context, Drift-Robust, GPU-Native, UVA Offloading  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/](https://en.papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/)  
 
 ## TL;DR
 ParisKV reduces Top-$k$ KV retrieval decoding latency by 17–44× compared to MagicPIG/PQCache on million-token contexts by normalizing and randomly rotating keys/queries onto a unit hypersphere and replacing prefill-learned centroids with "data-independent analytical centroids." Combined with a two-stage GPU-native "collision voting + 4-bit quantized reranking" pipeline and UVA-based on-demand KV fetching, it achieves or exceeds full attention accuracy in 7 out of 9 long-generation tasks.

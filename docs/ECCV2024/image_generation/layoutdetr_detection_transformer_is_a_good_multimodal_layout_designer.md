@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: debd390c58bd53bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayoutDETR: Detection Transformer Is a Good Multimodal Layout Designer
 
 **Conference**: ECCV 2024  
 **arXiv**: [2212.09877](https://arxiv.org/abs/2212.09877)  
 **Code**: [Available (GitHub)](https://github.com/salesforce/LayoutDETR)  
 **Area**: Multimodal VLM  
-**Keywords**: Layout Generation, DETR, Multimodal Conditional Generation, GAN, Ad Banner Design
+**Keywords**: Layout Generation, DETR, Multimodal Conditional Generation, GAN, Ad Banner Design  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/](https://en.papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/)  
 
 ## TL;DR
 

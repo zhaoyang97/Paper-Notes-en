@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b2e5b27f0a95519
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think, Then Verify: A Hypothesis-Verification Multi-Agent Framework for Long Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04977](https://arxiv.org/abs/2603.04977)  
 **Code**: [GitHub](https://github.com/Haorane/VideoHV-Agent)  
 **Area**: LLM Agent  
-**Keywords**: Long Video Understanding, Multi-Agent, Hypothesis Verification, VideoQA, Evidential Reasoning
+**Keywords**: Long Video Understanding, Multi-Agent, Hypothesis Verification, VideoQA, Evidential Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/](https://en.papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/)  
 
 ## TL;DR
 VideoHV-Agent is proposed to refactor long video question answering into a "hypothesis-verification" process: the Thinker rewrites answer options into testable hypotheses, the Judge extracts discriminative clues, the Verifier localizes evidence within the video for validation, and the Answerer synthesizes evidence to provide the final result. It achieves SOTA on EgoSchema, NextQA, and IntentQA while maintaining higher inference efficiency than existing agent-based methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41f7513444bb78fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/position_towards_responsible_evaluation_for_text-to-speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/position_towards_responsible_evaluation_for_text-to-speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Towards Responsible Evaluation for Text-to-Speech
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.06927](https://arxiv.org/abs/2510.06927)  
 **Code**: None (Position paper)  
 **Area**: Speech Synthesis / TTS Evaluation / Responsible AI  
-**Keywords**: TTS evaluation, Responsible AI, MOS, Fairness, Traceability
+**Keywords**: TTS evaluation, Responsible AI, MOS, Fairness, Traceability  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/position_towards_responsible_evaluation_for_text-to-speech/](https://en.papernotes.org/ICML2026/audio_speech/position_towards_responsible_evaluation_for_text-to-speech/)  
 
 ## TL;DR
 This is a position paper proposing that TTS evaluation should evolve from "technical metrics only" to a three-layer hierarchical **Responsible Evaluation** framework—Fidelity & Accuracy, Comparability & Standardization, and Governance-Fairness-Security. It systematically diagnoses the failure modes of current metrics such as WER, SIM, MOS, and RTF, and provides 13 actionable recommendations.

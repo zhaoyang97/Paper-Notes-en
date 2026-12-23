@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 03ee3947ffa56a8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalization of Large Foundation Models for Health Interventions
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.03482](https://arxiv.org/abs/2601.03482)  
 **Code**: None  
 **Area**: Medical AI / Personalized Medicine
-**Keywords**: Large Foundation Models, Personalized Medicine, N-of-1 Trials, Causal Inference, Health Interventions, Digital Twins
+**Keywords**: Large Foundation Models, Personalized Medicine, N-of-1 Trials, Causal Inference, Health Interventions, Digital Twins  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/](https://en.papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/)  
 
 ## TL;DR
 

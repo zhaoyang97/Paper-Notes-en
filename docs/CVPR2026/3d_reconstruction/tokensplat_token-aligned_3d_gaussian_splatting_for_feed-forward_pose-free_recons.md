@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64b2bf1e3802b7a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/) for clean math rendering, diagrams, and cross-venue search.
+
 # TokenSplat: Token-aligned 3D Gaussian Splatting for Feed-forward Pose-free Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TokenSplat_Token-aligned_3D_Gaussian_Splatting_for_Feed-forward_Pose-free_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://kidleyh.github.io/tokensplat/ (project page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Feed-forward Reconstruction, Pose-free, Multi-view Fusion, Camera Pose Estimation
+**Keywords**: 3D Gaussian Splatting, Feed-forward Reconstruction, Pose-free, Multi-view Fusion, Camera Pose Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/](https://en.papernotes.org/CVPR2026/3d_reconstruction/tokensplat_token-aligned_3d_gaussian_splatting_for_feed-forward_pose-free_recons/)  
 
 ## TL;DR
 TokenSplat is a feed-forward framework that jointly predicts dense 3D Gaussians and camera poses in a single forward pass from arbitrary pose-free multi-view images. Its core is performing token-level cross-view fusion (**Token-aligned Gaussian Prediction**) in the **feature space** instead of pixel/3D space, and decoupling camera pose cues and scene semantics using an **asymmetric dual-stream decoder**, achieving higher reconstruction fidelity and more accurate poses under pose-free settings without iterative optimization.

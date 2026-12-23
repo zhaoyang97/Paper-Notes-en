@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1af5dcb5fd7abec1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/planu_large_language_model_reasoning_through_planning_under_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/planu_large_language_model_reasoning_through_planning_under_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlanU: Large Language Model Reasoning through Planning under Uncertainty
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 1af5dcb5fd7abec1
 **Authors**: Ziwei Deng, Mian Deng (Xiamen University), Chenjing Liang, Zeming Gao, Chennan Ma, Chenxing Lin, Haipeng Zhang, Songzhu Mei (National University of Defense Technology), Cheng Wang, Siqi Shen (Xiamen University)
 **Code**: [GitHub](https://github.com/Ber666/llm-reasoners)  
 **Area**: Time Series
-**Keywords**: LLM decision-making, uncertainty, Monte Carlo tree search, quantile distribution, exploration and exploitation
+**Keywords**: LLM decision-making, uncertainty, Monte Carlo tree search, quantile distribution, exploration and exploitation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/planu_large_language_model_reasoning_through_planning_under_uncertainty/](https://en.papernotes.org/NeurIPS2025/time_series/planu_large_language_model_reasoning_through_planning_under_uncertainty/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 04cdf1271c498d68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/) for clean math rendering, diagrams, and cross-venue search.
+
 # Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 04cdf1271c498d68
 **Code**: [INK-USC/function-induction](https://github.com/INK-USC/function-induction)  
 **Area**: LLM/NLP  
 **Keywords**: mechanistic interpretability, in-context learning, induction heads, function vectors, task generalization, path patching  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/](https://en.papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/)  
 
 ## TL;DR
 

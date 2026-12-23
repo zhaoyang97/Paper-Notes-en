@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d4e607be8f9bc7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/semitooth_a_generalizable_semi-supervised_framework_for_multi-source_tooth_segme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/semitooth_a_generalizable_semi-supervised_framework_for_multi-source_tooth_segme/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemiTooth: a Generalizable Semi-supervised Framework for Multi-Source Tooth Segmentation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.11616](https://arxiv.org/abs/2603.11616)  
 **Code**: To be confirmed  
 **Area**: Medical Image  
-**Keywords**: semi-supervised learning, multi-source, tooth segmentation, CBCT, multi-teacher-student
+**Keywords**: semi-supervised learning, multi-source, tooth segmentation, CBCT, multi-teacher-student  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/semitooth_a_generalizable_semi-supervised_framework_for_multi-source_tooth_segme/](https://en.papernotes.org/CVPR2025/medical_imaging/semitooth_a_generalizable_semi-supervised_framework_for_multi-source_tooth_segme/)  
 
 ## TL;DR
 

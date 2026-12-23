@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ad30a5ed2509063
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/lawdis_language-window-based_controllable_dichotomous_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/lawdis_language-window-based_controllable_dichotomous_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LawDIS: Language-Window-based Controllable Dichotomous Image Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01152](https://arxiv.org/abs/2508.01152)  
 **Code**: [GitHub](https://github.com/XinyuYanTJU/LawDIS)  
 **Area**: Image Segmentation
-**Keywords**: Dichotomous image segmentation, latent diffusion model, language control, window refinement, high-precision segmentation
+**Keywords**: Dichotomous image segmentation, latent diffusion model, language control, window refinement, high-precision segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/lawdis_language-window-based_controllable_dichotomous_image_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/lawdis_language-window-based_controllable_dichotomous_image_segmentation/)  
 
 ## TL;DR
 

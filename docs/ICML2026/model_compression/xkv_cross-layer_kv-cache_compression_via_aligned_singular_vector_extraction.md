@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3cc444d84db15fab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/xkv_cross-layer_kv-cache_compression_via_aligned_singular_vector_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/xkv_cross-layer_kv-cache_compression_via_aligned_singular_vector_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # xKV: Cross-Layer KV-Cache Compression via Aligned Singular Vector Extraction
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3cc444d84db15fab
 **Code**: https://github.com/abdelfattah-lab/xKV  
 **Area**: Model Compression / LLM Inference Acceleration  
 **Keywords**: KV-cache Compression, Long-Context Inference, Cross-Layer Low-Rank Decomposition, Selective Reconstruction, CKA  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/xkv_cross-layer_kv-cache_compression_via_aligned_singular_vector_extraction/](https://en.papernotes.org/ICML2026/model_compression/xkv_cross-layer_kv-cache_compression_via_aligned_singular_vector_extraction/)  
 
 ## TL;DR
 xKV discovers that while the per-token cosine similarity of KV-caches across different LLM layers is low, their principal singular vectors are highly aligned. Consequently, xKV utilizes a cross-layer shared low-rank basis to compress multiple layers of KV-cache simultaneously. Combined with selective reconstruction, it achieves up to 8x compression and a 4.23x increase in end-to-end throughput for long-context inference.

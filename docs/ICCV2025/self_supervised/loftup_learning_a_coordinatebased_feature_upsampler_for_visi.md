@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2a673a5373ac5a8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoftUp: Learning a Coordinate-Based Feature Upsampler for Vision Foundation Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.14032](https://arxiv.org/abs/2504.14032)  
 **Code**: [https://github.com/andrehuang/loftup](https://github.com/andrehuang/loftup)  
 **Area**: Self-Supervised Learning / Vision Foundation Models / Feature Upsampling
-**Keywords**: feature upsampling, vision foundation models, coordinate-based, self-distillation, DINOv2, dense prediction
+**Keywords**: feature upsampling, vision foundation models, coordinate-based, self-distillation, DINOv2, dense prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/](https://en.papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/)  
 
 ## TL;DR
 LoftUp is proposed to map low-resolution VFM features to arbitrary high resolutions via a coordinate-cross-attention architecture, with class-agnostic mask refinement and self-distillation to construct full-resolution pseudo-GT for training, achieving average improvements of 10–20% across 6 downstream tasks and nearly 50% on video object segmentation.

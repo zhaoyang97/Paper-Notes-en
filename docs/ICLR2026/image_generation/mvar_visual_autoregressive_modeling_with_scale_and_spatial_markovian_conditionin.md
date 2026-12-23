@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d01e4547007c37b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVAR: Visual Autoregressive Modeling with Scale and Spatial Markovian Conditioning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.12742](https://arxiv.org/abs/2505.12742)  
 **Code**: [Project Page](https://nuanbaobao.github.io/MVAR)  
 **Area**: LLM Efficiency  
-**Keywords**: Visual Autoregressive, Next-Scale Prediction, Markov Assumption, Attention Optimization, Image Generation, Memory Efficiency
+**Keywords**: Visual Autoregressive, Next-Scale Prediction, Markov Assumption, Attention Optimization, Image Generation, Memory Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/](https://en.papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/)  
 
 ## TL;DR
 

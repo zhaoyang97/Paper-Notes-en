@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dea9a279528397a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy Repair
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2603.23129](https://arxiv.org/abs/2603.23129)  
 **Code**: No public repository provided in the paper cache  
 **Area**: LLM Agent  
-**Keywords**: Gödel Agent, Small Language Models, Self-improvement, Experience Abstraction, Policy Repair
+**Keywords**: Gödel Agent, Small Language Models, Self-improvement, Experience Abstraction, Policy Repair  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/](https://en.papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/)  
 
 ## TL;DR
 Polaris transforms the recursive self-improvement of Gödel Agents into a "failure analysis → experience abstraction → minimal code patch → execution validation" policy repair loop tailored for 7B/8B small models. This achieves interpretable, persistently reusable policy-level improvements on MGSM, DROP, GPQA, and LitBench.

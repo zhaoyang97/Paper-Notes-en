@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 329eb8c795c00eac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/aigc_detection/optimized_algorithms_for_text_clustering_with_llm-generated_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/aigc_detection/optimized_algorithms_for_text_clustering_with_llm-generated_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimized Algorithms for Text Clustering with LLM-Generated Constraints
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.11118](https://arxiv.org/abs/2601.11118)  
 **Code**: [https://github.com/weihong-wu/LSCK-HC](https://github.com/weihong-wu/LSCK-HC)  
 **Area**: AIGC Detection / Text Clustering  
-**Keywords**: Text Clustering, LLM constraint generation, k-means, semi-supervised clustering, local search
+**Keywords**: Text Clustering, LLM constraint generation, k-means, semi-supervised clustering, local search  
+**Web**: [https://en.papernotes.org/AAAI2026/aigc_detection/optimized_algorithms_for_text_clustering_with_llm-generated_constraints/](https://en.papernotes.org/AAAI2026/aigc_detection/optimized_algorithms_for_text_clustering_with_llm-generated_constraints/)  
 
 ## TL;DR
 Proposes the LSCK-HC framework, which utilizes LLMs to generate must-link/cannot-link constraints in set formats (rather than traditional pairwise constraints), and integrates with a penalized local search clustering algorithm. It achieves clustering accuracy comparable to SOTA on 5 short text datasets while reducing the number of LLM queries by over 20 times.

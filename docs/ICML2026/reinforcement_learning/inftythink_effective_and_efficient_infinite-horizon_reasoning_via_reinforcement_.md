@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13c4bd63361354c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # InftyThink+: Effective and Efficient Infinite-Horizon Reasoning via Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.06960](https://arxiv.org/abs/2602.06960)  
 **Code**: https://zju-real.github.io/InftyThink-Plus  
 **Area**: LLM Reasoning / Reinforcement Learning / Efficient Inference  
-**Keywords**: Iterative Reasoning, Trajectory-level RL, GRPO, Summarized CoT, Efficiency Measurement
+**Keywords**: Iterative Reasoning, Trajectory-level RL, GRPO, Summarized CoT, Efficiency Measurement  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/](https://en.papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/)  
 
 ## TL;DR
 This paper upgrades the "iterative reasoning + explicit summary" paradigm from pure SFT to end-to-end RL, proposing InftyThink+. By using trajectory-level GRPO to simultaneously optimize three decisions—"when to summarize, what to retain, and how to continue"—and incorporating an efficiency reward, it achieves a 21% increase in AIME24 accuracy and a 32.8% reduction in latency on DeepSeek-R1-Distill-Qwen-1.5B.

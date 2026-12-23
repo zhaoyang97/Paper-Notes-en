@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65cfe70c68e82b09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Trajectory Physics-Informed Neural Networks for HJB Equations with Hard-Zero Terminal Inventory: Optimal Execution on Synthetic & SPY Data
 
 **Conference**: NeurIPS 2025 (Workshop on Generative AI in Finance)
 **arXiv**: [2512.12708](https://arxiv.org/abs/2512.12708)  
 **Code**: [GitHub](https://github.com/anthimevalin/Multi-Trajectory-PINNs-Zero-Terminal-HJB)  
 **Area**: Scientific Computing
-**Keywords**: Physics-Informed Neural Networks, Hamilton-Jacobi-Bellman, Optimal Execution, Terminal Inventory Constraint, Quantitative Finance
+**Keywords**: Physics-Informed Neural Networks, Hamilton-Jacobi-Bellman, Optimal Execution, Terminal Inventory Constraint, Quantitative Finance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/](https://en.papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/)  
 
 ## TL;DR
 To address the hard-zero terminal inventory constraint ($X_T=0$) in HJB equations arising from optimal trade execution, this paper proposes Multi-Trajectory PINN (MT-PINN). Through a rollout-based terminal loss and a $\lambda$-curriculum training strategy, MT-PINN significantly outperforms vanilla PINN on both synthetic benchmarks and live SPY backtesting, achieving a substantial reduction in terminal inventory violation rates.

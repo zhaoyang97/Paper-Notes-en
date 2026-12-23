@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2d4f10cf0f22735
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sample-efficient_human_evaluation_of_large_language_models_via_maximum_discrepan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sample-efficient_human_evaluation_of_large_language_models_via_maximum_discrepan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample-Efficient Human Evaluation of Large Language Models via Maximum Discrepancy Competition
 
 **Conference**: ACL 2025  
 **arXiv**: [2404.08008](https://arxiv.org/abs/2404.08008)  
 **Code**: [https://github.com/weiji-Feng/MAD-Eval](https://github.com/weiji-Feng/MAD-Eval)  
 **Area**: LLM/NLP  
-**Keywords**: LLM Evaluation, Human Evaluation, Maximum Discrepancy Competition, Sample-Efficient, Elo Rating
+**Keywords**: LLM Evaluation, Human Evaluation, Maximum Discrepancy Competition, Sample-Efficient, Elo Rating  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sample-efficient_human_evaluation_of_large_language_models_via_maximum_discrepan/](https://en.papernotes.org/ACL2025/llm_nlp/sample-efficient_human_evaluation_of_large_language_models_via_maximum_discrepan/)  
 
 ## TL;DR
 

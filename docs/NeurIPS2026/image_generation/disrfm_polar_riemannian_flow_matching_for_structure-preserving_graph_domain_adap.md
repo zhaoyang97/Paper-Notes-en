@@ -16,13 +16,17 @@ tags:
 - Structure-Preserving Alignment
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.00656](https://arxiv.org/abs/2602.00656)  
 **OpenReview**: [https://openreview.net/forum?id=mhAWnLhyoC](https://openreview.net/forum?id=mhAWnLhyoC)  
 **Area**: Graph Learning  
-**Keywords**: Graph Domain Adaptation, Riemannian Flow Matching, Geodesic Polar Coordinates, Constant-Curvature Manifold, Structure-Preserving Alignment
+**Keywords**: Graph Domain Adaptation, Riemannian Flow Matching, Geodesic Polar Coordinates, Constant-Curvature Manifold, Structure-Preserving Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/](https://en.papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap/)  
 
 ## TL;DR
 DisRFM introduces a geometry-aware graph domain adaptation framework that decomposes graph embeddings on a constant-curvature Riemannian manifold into geodesic polar coordinates—calibrating topology-sensitive radial scales via 1D Wasserstein alignment, preserving scale-normalized angular class semantics via confidence-gated radially weighted prototypes, and replacing adversarial domain confusion with metric-corrected polar Riemannian flow matching—consistently outperforming 20 baselines across node-density, edge-density, and feature shifts.

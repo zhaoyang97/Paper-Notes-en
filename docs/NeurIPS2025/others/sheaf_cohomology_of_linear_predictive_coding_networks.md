@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 620e421c129018a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/sheaf_cohomology_of_linear_predictive_coding_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/sheaf_cohomology_of_linear_predictive_coding_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sheaf Cohomology of Linear Predictive Coding Networks
 
 **Conference**: NeurIPS 2025 (Workshop: Symmetry and Geometry in Neural Representations)  
 **arXiv**: [2511.11092](https://arxiv.org/abs/2511.11092)  
 **Code**: None  
 **Area**: Theoretical Deep Learning / Algebraic Topology / Predictive Coding  
-**Keywords**: Predictive Coding, Cellular Sheaf, Cohomology, Hodge Theory, Sheaf Laplacian
+**Keywords**: Predictive Coding, Cellular Sheaf, Cohomology, Hodge Theory, Sheaf Laplacian  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/sheaf_cohomology_of_linear_predictive_coding_networks/](https://en.papernotes.org/NeurIPS2025/others/sheaf_cohomology_of_linear_predictive_coding_networks/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b84b27dc38367bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAQ: Stabilizer-Aware Quantum Error Correction Decoder
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ySp8faVj6k](https://openreview.net/forum?id=ySp8faVj6k)  
 **Code**: https://github.com/DavidZenati/SAQ-Decoder/tree/main  
 **Area**: Quantum Error Correction / Physics  
-**Keywords**: Quantum Error Correction, Stabilizer Codes, Neural Decoder, Transformer, Logical Error Rate
+**Keywords**: Quantum Error Correction, Stabilizer Codes, Neural Decoder, Transformer, Logical Error Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/](https://en.papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/)  
 
 ## TL;DR
 SAQ-Decoder utilizes a stabilizer-aware dual-stream Transformer to learn the mapping from syndromes to logical error classes and physical correction operations. By incorporating Constraint-Projected Nullspace Descent (CPND) post-processing to ensure syndrome consistency, it pushes the thresholds for independent and depolarizing noise on toric codes to 10.99% and 18.6%, respectively, approaching the maximum likelihood decoding upper bound.

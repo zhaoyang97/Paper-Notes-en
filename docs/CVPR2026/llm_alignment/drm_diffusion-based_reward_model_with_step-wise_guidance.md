@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c96cd33cd210a71d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRM: Diffusion-based Reward Model With Step-wise Guidance
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c96cd33cd210a71d
 **Code**: https://github.com/jjaxonx/DRM  
 **Area**: Alignment RLHF / Diffusion Models  
 **Keywords**: Diffusion Reward Model, Human Preference Alignment, Step-wise GRPO, Intermediate Noisy Latents, credit assignment  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/](https://en.papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/)  
 
 ## TL;DR
 This paper utilizes the pre-trained diffusion model itself as the reward model backbone (DRM). By leveraging its unique ability to score noise latents at any denoising step, the authors design Step-GRPO for training with dense step-wise rewards and Step-wise Sampling for "explore-and-select" during inference. This approach significantly improves the generation quality of SD3.5-Medium without adding parameters and achieves 2.5–3.5 times faster convergence.

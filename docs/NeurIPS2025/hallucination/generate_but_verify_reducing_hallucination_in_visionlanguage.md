@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4e38e7c9fc9cb7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/generate_but_verify_reducing_hallucination_in_visionlanguage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/generate_but_verify_reducing_hallucination_in_visionlanguage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generate, but Verify: Reducing Hallucination in Vision-Language Models with Retrospective Resampling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.13169](https://arxiv.org/abs/2504.13169)  
 **Code**: [GitHub](https://github.com/tsunghan-wu/REVERSE)  
 **Area**: Hallucination Detection
-**Keywords**: VLM, Visual Hallucination, Self-Correction, Retrospective Resampling, Confidence Token
+**Keywords**: VLM, Visual Hallucination, Self-Correction, Retrospective Resampling, Confidence Token  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/generate_but_verify_reducing_hallucination_in_visionlanguage/](https://en.papernotes.org/NeurIPS2025/hallucination/generate_but_verify_reducing_hallucination_in_visionlanguage/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 94a84f3e31b127ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 94a84f3e31b127ee
 **OpenReview**: [https://openreview.net/forum?id=zQnQL2xLJ9](https://openreview.net/forum?id=zQnQL2xLJ9)  
 **Code**: [https://github.com/yuukiizayoi/continual-reasoning-experiments](https://github.com/yuukiizayoi/continual-reasoning-experiments)  
 **Area**: Optimization & Theory  
-**Keywords**: On-Policy Self-Distillation, Supervised Fine-Tuning, Continual Reasoning, Catastrophic Forgetting, Reasoning Graph Theory
+**Keywords**: On-Policy Self-Distillation, Supervised Fine-Tuning, Continual Reasoning, Catastrophic Forgetting, Reasoning Graph Theory  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/](https://en.papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/)  
 
 ## TL;DR
 This paper models chain-of-thought (CoT) reasoning as Markov search over a clustered directed acyclic graph (DAG) to prove that on-policy self-distillation (OPSD) achieves continual learning without forgetting through hint-induced sparse boundary updates, whereas supervised fine-tuning (SFT) suffers catastrophic forgetting via dense overwriting along demonstration paths, while showing that pre-training diversity is necessary for reliable reasoning from intermediate states.

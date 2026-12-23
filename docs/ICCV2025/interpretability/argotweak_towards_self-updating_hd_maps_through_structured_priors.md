@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78dfbbe3fd491604
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/argotweak_towards_self-updating_hd_maps_through_structured_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/argotweak_towards_self-updating_hd_maps_through_structured_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArgoTweak: Towards Self-Updating HD Maps through Structured Priors
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.08764](https://arxiv.org/abs/2509.08764)  
 **Code**: [https://KTH-RPL.github.io/ArgoTweak/](https://KTH-RPL.github.io/ArgoTweak/)  
 **Area**: Interpretability
-**Keywords**: HD Map, Map Updating, Change Detection, Dataset, Autonomous Driving
+**Keywords**: HD Map, Map Updating, Change Detection, Dataset, Autonomous Driving  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/argotweak_towards_self-updating_hd_maps_through_structured_priors/](https://en.papernotes.org/ICCV2025/interpretability/argotweak_towards_self-updating_hd_maps_through_structured_priors/)  
 
 ## TL;DR
 

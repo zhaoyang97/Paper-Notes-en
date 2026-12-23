@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a6d24d6ecdf2bba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAWAII: Hierarchical Visual Knowledge Transfer for Efficient VLM
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.19072](https://arxiv.org/abs/2506.19072)  
 **Code**: [Available](https://github.com/yimuwangcs/wise-hawaii)  
 **Area**: Multimodal VLM  
-**Keywords**: Knowledge Distillation, Visual Encoder, LoRA, MoE, Multi-Teacher Distillation
+**Keywords**: Knowledge Distillation, Visual Encoder, LoRA, MoE, Multi-Teacher Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_efficiency/hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/)  
 
 ## TL;DR
 

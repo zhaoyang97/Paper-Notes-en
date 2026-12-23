@@ -10,13 +10,18 @@ tags:
 date: 2026-05-08
 content_hash: 0a2b4002022a6d36
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Poisoned Sample Detection against Backdoor Attacks Enhanced by Sharpness-Aware Minimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q5ePtZc9N7](https://openreview.net/forum?id=q5ePtZc9N7)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Backdoor Attacks, Poisoned Sample Detection, Sharpness-Aware Minimization, Trigger Activation Change, Feature Separability
+**Keywords**: Backdoor Attacks, Poisoned Sample Detection, Sharpness-Aware Minimization, Trigger Activation Change, Feature Separability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/](https://en.papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/)  
 
 ## TL;DR
 This paper discovers that the root cause of the severe degradation of Poisoned Sample Detection (PSD) methods under weak backdoor attacks is that the "backdoor effect" is too weak. Consequently, it proposes using Sharpness-Aware Minimization (SAM) to train the feature extraction model to **amplify** the backdoor effect, thereby enhancing various existing PSD methods in a plug-and-play manner, achieving an average True Positive Rate (TPR) improvement of +34.3%.

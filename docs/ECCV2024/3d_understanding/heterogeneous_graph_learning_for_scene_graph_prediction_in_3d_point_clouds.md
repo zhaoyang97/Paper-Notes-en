@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: bf2c4eef5f6a7c31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Graph Learning for Scene Graph Prediction in 3D Point Clouds
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Graph, Heterogeneous Graph Learning, Point Cloud Understanding, Relation Prediction, Graph Structure Learning
+**Keywords**: 3D Scene Graph, Heterogeneous Graph Learning, Point Cloud Understanding, Relation Prediction, Graph Structure Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/](https://en.papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/)  
 
 ## TL;DR
 

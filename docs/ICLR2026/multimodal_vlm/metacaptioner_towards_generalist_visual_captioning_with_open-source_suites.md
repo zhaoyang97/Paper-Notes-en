@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 81691fe39f09b864
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaCaptioner: Towards Generalist Visual Captioning with Open-source Suites
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 81691fe39f09b864
 **Code**: https://github.com/OpenGVLab/MetaCaptioner  
 **Area**: Multimodal VLM  
 **Keywords**: Generalist visual captioning, multi-agent annotation, caption data synthesis, multimodal LLM, open-source VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/](https://en.papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/)  
 
 ## TL;DR
 MetaCaptioner proposes CapFlow, a multi-agent pipeline using open-source models to generate high-quality long captions across image and video domains. Through rigorous rejection sampling, a 4.1M training dataset was constructed to fine-tune an 8B multimodal model into a generalist visual captioner that approaches the description quality of commercial models while maintaining strong downstream capabilities.

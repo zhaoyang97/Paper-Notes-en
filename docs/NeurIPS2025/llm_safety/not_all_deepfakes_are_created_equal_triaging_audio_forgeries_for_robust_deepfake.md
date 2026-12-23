@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba2a121dc20df715
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/not_all_deepfakes_are_created_equal_triaging_audio_forgeries_for_robust_deepfake/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/not_all_deepfakes_are_created_equal_triaging_audio_forgeries_for_robust_deepfake/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Deepfakes Are Created Equal: Triaging Audio Forgeries for Robust Deepfake Singer Identification
 
 **Conference**: NeurIPS 2025 Workshop (Generative and Protective AI for Content Creation)
 **arXiv**: [2510.17474](https://arxiv.org/abs/2510.17474)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: deepfake detection, singer identification, voice forgery, two-stage pipeline, audio forensics
+**Keywords**: deepfake detection, singer identification, voice forgery, two-stage pipeline, audio forensics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/not_all_deepfakes_are_created_equal_triaging_audio_forgeries_for_robust_deepfake/](https://en.papernotes.org/NeurIPS2025/llm_safety/not_all_deepfakes_are_created_equal_triaging_audio_forgeries_for_robust_deepfake/)  
 
 ## TL;DR
 

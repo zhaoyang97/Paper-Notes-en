@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4386d610a9fe151a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Implicit Function Generation via Equivariance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.01601](https://arxiv.org/abs/2501.01601)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: few-shot, implicit function, equivariance, NeRF, SDF
+**Keywords**: few-shot, implicit function, equivariance, NeRF, SDF  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/](https://en.papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/)  
 
 ## TL;DR
 Generates implicit functions (NeRF/SDF) from few-shot samples using equivariance constraints, leveraging symmetry priors to reduce data requirements.

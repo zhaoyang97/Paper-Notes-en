@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2d8b2e3f3642f6b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Music Flamingo: Scaling Music Understanding in Audio Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2d8b2e3f3642f6b1
 **Code / Project Page**: [https://research.nvidia.com/labs/adlr/MF/](https://research.nvidia.com/labs/adlr/MF/)  
 **Area**: Audio Language Models / Music Understanding / Multimodal  
 **Keywords**: Large Audio-Language Model, Music Understanding, Chain-of-Thought, GRPO, MF-Skills, MF-Think  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/](https://en.papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/)  
 
 ## TL;DR
 By constructing a 5-million-scale multi-cultural, full-length, hierarchically-annotated music dataset (MF-Skills + MF-Think) and applying a "SFT → CoT Cold Start → GRPO Reinforcement Learning" training recipe onto an enhanced Audio Flamingo 3 backbone, Music Flamingo elevates audio language models from "identifying surface attributes" to "performing hierarchical, theory-aware music reasoning like a trained musician," achieving new SOTA results on 12+ music understanding and reasoning benchmarks.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0ec6de223efe4af9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/neural_emulator_superiority_when_machine_learning_for_pdes_surpasses_its_trainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/neural_emulator_superiority_when_machine_learning_for_pdes_surpasses_its_trainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Emulator Superiority: When Machine Learning for PDEs Surpasses its Training Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23111](https://arxiv.org/abs/2510.23111)  
 **Code**: [tum-pbs.github.io/emulator-superiority](https://tum-pbs.github.io/emulator-superiority)  
 **Area**: Scientific Computing / Neural PDE Solvers
-**Keywords**: PDE emulator, numerical solver, emulator superiority, Fourier analysis, autoregressive rollout, inductive bias
+**Keywords**: PDE emulator, numerical solver, emulator superiority, Fourier analysis, autoregressive rollout, inductive bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/neural_emulator_superiority_when_machine_learning_for_pdes_surpasses_its_trainin/](https://en.papernotes.org/NeurIPS2025/physics/neural_emulator_superiority_when_machine_learning_for_pdes_surpasses_its_trainin/)  
 
 ## TL;DR
 

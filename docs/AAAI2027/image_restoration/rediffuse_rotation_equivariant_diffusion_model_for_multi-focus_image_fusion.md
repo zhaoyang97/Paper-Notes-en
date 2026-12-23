@@ -12,6 +12,9 @@ tags:
 content_hash: 57eb44b6373fe5a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_restoration/rediffuse_rotation_equivariant_diffusion_model_for_multi-focus_image_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_restoration/rediffuse_rotation_equivariant_diffusion_model_for_multi-focus_image_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReDiffuse: Rotation Equivariant Diffusion Model for Multi-focus Image Fusion
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 57eb44b6373fe5a7
 **Code**: [https://github.com/MorvanLi/ReDiffuse](https://github.com/MorvanLi/ReDiffuse)  
 **Area**: Image Restoration  
 **Keywords**: multi-focus image fusion, rotation equivariance, conditional diffusion, group convolution  
+**Web**: [https://en.papernotes.org/AAAI2027/image_restoration/rediffuse_rotation_equivariant_diffusion_model_for_multi-focus_image_fusion/](https://en.papernotes.org/AAAI2027/image_restoration/rediffuse_rotation_equivariant_diffusion_model_for_multi-focus_image_fusion/)  
 
 ## TL;DR
 

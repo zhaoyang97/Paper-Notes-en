@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8f654e98843b196
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Block-Sample MAC-Bayes Generalization Bounds
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.12605](https://arxiv.org/abs/2602.12605)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: PAC-Bayes, MAC-Bayes, Generalization bounds, Information theory, Block-samples
+**Keywords**: PAC-Bayes, MAC-Bayes, Generalization bounds, Information theory, Block-samples  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/](https://en.papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/)  
 
 ## TL;DR
 This paper proposes block-sample MAC-Bayes (mean approximately correct) generalization bounds. By partitioning training data into $J$ blocks and replacing the global KL divergence with the sum of KL divergences conditioned on each block, the framework provides finite, meaningful generalization error bounds in scenarios where traditional PAC-Bayes bounds are vacuous (e.g., deterministic learning algorithms like mean estimation). It also demonstrates that high-probability versions of this bound are generally infeasible.

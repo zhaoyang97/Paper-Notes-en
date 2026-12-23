@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ee07c6d37ebafff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hint2Gen: Bridging Understanding and Generation via Code-structured Hints
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_Hint2Gen_Bridging_Understanding_and_Generation_via_Code-structured_Hints_CVPR_2026_paper.html)  
 **Code**: https://hint2gen.github.io  
 **Area**: Image Generation / Multimodal Reasoning  
-**Keywords**: Reasoning-aware Generation, Code-structured Hints, SVG/HTML, Unified Model, FLUX.1 Kontext
+**Keywords**: Reasoning-aware Generation, Code-structured Hints, SVG/HTML, Unified Model, FLUX.1 Kontext  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/](https://en.papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/)  
 
 ## TL;DR
 Unified vision-language models fail to solve reasoning tasks like maze navigation and tangram puzzles, whereas VLMs/LLMs actually "know how to reason but do not know how to draw." This paper converts the reasoning results of VLMs/LLMs into SVG/HTML code and renders them as "hint images" overlaid on top of the original images. This serves as an executable bridge linking understanding and generation. It can either be fed into off-the-shelf models in a training-free (zero-shot) manner to improve performance, or used to fine-tune a specialized Hint2Gen model that natively processes such hints. Additionally, the authors introduce the Reason2Gen benchmark (3300 samples / 22 categories / 7 dimensions), outperforming open- and closed-source systems like GPT-Image and Nano Banana Pro across all dimensions.

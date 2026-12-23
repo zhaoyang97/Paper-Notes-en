@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5293463748d8d33c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # OBCache: Optimal Brain KV Cache Pruning for Efficient Long-Context LLM Inference
 
 **Conference**: ICML2026  
 **arXiv**: [2510.07651](https://arxiv.org/abs/2510.07651)  
 **Code**: https://github.com/DreamSoul-AI/OBCache  
 **Area**: LLM Efficiency / KV Cache Compression  
-**Keywords**: KV cache eviction, Optimal Brain Damage, long-context inference, second-order Taylor approximation, output-aware saliency
+**Keywords**: KV cache eviction, Optimal Brain Damage, long-context inference, second-order Taylor approximation, output-aware saliency  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/](https://en.papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/)  
 
 ## TL;DR
 This paper reformulates KV cache eviction as a "layer-wise structural pruning" problem. By leveraging the second-order Taylor approximation from Optimal Brain Damage, it derives closed-form saliency scores for independent value pruning, independent key pruning, and joint key-value pruning units. These serve as plug-and-play "score replacements" for existing attention-only eviction frameworks such as H2O, TOVA, SnapKV, and AdaKV, achieving consistent improvements on LLaMA-3.1 and Qwen-2.5 across RULER and LongBench (e.g., AdaKV's performance increases by nearly 15% on query-agnostic RULER-4K with a 30% budget).

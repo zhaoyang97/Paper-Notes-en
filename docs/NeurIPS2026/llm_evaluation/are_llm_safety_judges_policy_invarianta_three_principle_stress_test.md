@@ -7,13 +7,17 @@ date: "2026-12-01"
 content_hash: "2605061610000000"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06161](https://arxiv.org/abs/2605.06161)  
 **Code**: [https://github.com/wengshihao/policy-invariance-judge](https://github.com/wengshihao/policy-invariance-judge)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM evaluation, agent safety, LLM-as-a-Judge, policy invariance, stress testing
+**Keywords**: LLM evaluation, agent safety, LLM-as-a-Judge, policy invariance, stress testing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/)  
 
 ## TL;DR
 Exposing the critical vulnerability where LLM safety judges conflate cosmetic policy phrasing with agent behavior, this work introduces a three-principle stress-test framework and the Policy Invariance Score (PIS), revealing that 18%–43% of observed verdict flips occur on unambiguous cases under content-preserving rewrites.

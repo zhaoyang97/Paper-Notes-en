@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a6130473b9906c46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # LS-Merge: Merging Language Models in Latent Space
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a6130473b9906c46
 **Code**: TBD  
 **Area**: Model Merging / Weight-space Learning / Model Compression  
 **Keywords**: model merging, latent space, weight-space VAE, heterogeneous merging, optimal transport  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/](https://en.papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/)  
 
 ## TL;DR
 LS-Merge encodes LLM weight tensors into a smooth latent space, performs interpolation in the latent space, and decodes them back into weights. This supports "single-model self-merging" and "heterogeneous merging across architectures (different widths/depths/model families)," which are either impossible or fragile in traditional weight-space merging.

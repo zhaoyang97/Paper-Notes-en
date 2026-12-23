@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 475ffa80073c25b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Subspace Optimization for Continual Learning (CoSO)
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.11816](https://arxiv.org/abs/2505.11816)  
 **Authors**: Quan Cheng, Yuanyu Wan, Lingyu Wu, Chenping Hou, Lijun Zhang (Nanjing University, Zhejiang University, National University of Defense Technology)  
 **Area**: Continual Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: continual learning, catastrophic forgetting, Dynamic Subspace, Orthogonal Projection, Frequent Directions, LoRA, GaLore
+**Keywords**: continual learning, catastrophic forgetting, Dynamic Subspace, Orthogonal Projection, Frequent Directions, LoRA, GaLore  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/](https://en.papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/)  
 
 ## TL;DR
 

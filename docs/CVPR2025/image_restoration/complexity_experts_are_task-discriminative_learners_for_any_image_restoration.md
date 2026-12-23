@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1bca508a5aee504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complexity Experts are Task-Discriminative Learners for Any Image Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18466](https://arxiv.org/abs/2411.18466)  
 **Code**: [https://eduardzamfir.github.io/MoCE-IR/](https://eduardzamfir.github.io/MoCE-IR/)  
 **Area**: Image Restoration / Model Compression  
-**Keywords**: All-in-One Image Restoration, Mixture-of-Experts, Complexity-aware Routing, Task-Discriminative Learning, Sparse Computation
+**Keywords**: All-in-One Image Restoration, Mixture-of-Experts, Complexity-aware Routing, Task-Discriminative Learning, Sparse Computation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration/](https://en.papernotes.org/CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration/)  
 
 ## TL;DR
 MoCE-IR is proposed to replace the uniform architecture of traditional MoEs with "complexity experts" possessing varying computational complexities and receptive field sizes. Complemented by a spring-like routing mechanism biased towards low complexity, it unexpectedly achieves task-discriminative allocation—different degradation types are automatically routed to experts of appropriate complexity, allowing irrelevant experts to be bypassed during inference.

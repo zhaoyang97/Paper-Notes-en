@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9960217282fadd38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9960217282fadd38
 **Code**: [https://github.com/huzr1999/CoFact](https://github.com/huzr1999/CoFact)  
 **Area**: Hallucination Mitigation / Conformal Prediction / Online Learning  
 **Keywords**: Conformal Prediction, Factuality Guarantee, Covariate Shift, Density Ratio Estimation, Online Learning, Hallucination  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/](https://en.papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/)  
 
 ## TL;DR
 CoFact replaces the fixed "conformal threshold" in LLM factuality control with an adaptive threshold that adjusts to online test distribution drifts. By using online density ratio estimation to dynamically reweight the calibration set, the method ensures that the hallucination rate does not exceed a user-defined $\alpha$, even in realistic scenarios with continuous covariate shift in prompt streams and unavailable test labels.

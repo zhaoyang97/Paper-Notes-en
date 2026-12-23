@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ba98014d8f3aa15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/fluidgaussian_propagating_simulation-based_uncertainty_toward_functionally-intel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/fluidgaussian_propagating_simulation-based_uncertainty_toward_functionally-intel/) for clean math rendering, diagrams, and cross-venue search.
+
 # FluidGaussian: Propagating Simulation-Based Uncertainty Toward Functionally-Intelligent 3D Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21356](https://arxiv.org/abs/2603.21356)  
 **Code**: [GitHub](https://github.com/delta-lab-ai/FluidGaussian)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Physics-aware Reconstruction, Fluid Simulation, Active View Selection, Uncertainty Quantification
+**Keywords**: 3D Gaussian Splatting, Physics-aware Reconstruction, Fluid Simulation, Active View Selection, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/fluidgaussian_propagating_simulation-based_uncertainty_toward_functionally-intel/](https://en.papernotes.org/CVPR2026/3d_reconstruction/fluidgaussian_propagating_simulation-based_uncertainty_toward_functionally-intel/)  
 
 ## TL;DR
 

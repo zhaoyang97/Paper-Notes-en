@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1ed5515f3cd4ba3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplitLoRA: Balancing Stability and Plasticity in Continual Learning Through Gradient Space Splitting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zm1hjXxRQV](https://openreview.net/forum?id=Zm1hjXxRQV)  
 **Code**: https://github.com/qhmiao/SplitLoRA  
 **Area**: Continual Learning / Parameter-Efficient Fine-Tuning / Representation Learning  
-**Keywords**: Continual Learning, Gradient Projection, LoRA, Stability-Plasticity, Minor Subspace
+**Keywords**: Continual Learning, Gradient Projection, LoRA, Stability-Plasticity, Minor Subspace  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/](https://en.papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/)  
 
 ## TL;DR
 SplitLoRA transforms the long-standing challenge of "determining the minor subspace dimension" in continual learning from a heuristic threshold into a solvable optimization problem. It derives a theoretical upper bound for "Stability Loss + Plasticity Loss" as a function of the subspace dimension $k$, solves for the module-specific optimal $k^*$ for each LoRA module, and fixes the LoRA down-projection matrix $A$ to this subspace while training only $B$. It outperforms existing methods by 2%–5% on ImageNet-R, CIFAR-100, and DomainNet.

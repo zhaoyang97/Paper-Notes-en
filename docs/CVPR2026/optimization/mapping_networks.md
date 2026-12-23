@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2b618f4f6264a91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/mapping_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/mapping_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping Networks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sen_Mapping_Networks_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Optimization / Parameter-Efficient Training  
-**Keywords**: Hypernetworks, meta-parameterization, weight manifold, latent vector, overfitting suppression
+**Keywords**: Hypernetworks, meta-parameterization, weight manifold, latent vector, overfitting suppression  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/mapping_networks/](https://en.papernotes.org/CVPR2026/optimization/mapping_networks/)  
 
 ## TL;DR
 This paper proposes Mapping Networks—a "meta-parameterization" method that utilizes a low-dimensional trainable latent vector $z$ (coupled with fixed mapping weights modulated by $z$) to generate all parameters of a target network. By shifting the training process from a high-dimensional weight space to a low-dimensional latent space, the method achieves or exceeds the accuracy of the original network on tasks such as image classification, deepfake detection, and segmentation with approximately 500× fewer trainable parameters, while significantly suppressing overfitting.

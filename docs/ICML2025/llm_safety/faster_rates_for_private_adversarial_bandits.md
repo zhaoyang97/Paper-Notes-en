@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1923b0330410be0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster Rates for Private Adversarial Bandits
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.21790](https://arxiv.org/abs/2505.21790)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Adversarial Bandits, Bandits with Expert Advice, Online Learning, Laplace Mechanism
+**Keywords**: Differential Privacy, Adversarial Bandits, Bandits with Expert Advice, Online Learning, Laplace Mechanism  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/](https://en.papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/)  
 
 ## TL;DR
 

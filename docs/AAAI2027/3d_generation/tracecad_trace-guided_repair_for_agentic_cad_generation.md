@@ -11,12 +11,17 @@ tags:
   - Local Repair
 content_hash: c11ee44508480ffc
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TraceCAD: Trace-Guided Repair for Agentic CAD Generation
 
 **Conference**: AAAI 2027 (acceptance author-reported only)  
 **arXiv**: [2608.03062](https://arxiv.org/abs/2608.03062)  
 **Area**: 3D Generation & Editing  
 **Keywords**: parametric CAD, execution traces, local repair, geometry preservation, repair skills  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation/](https://en.papernotes.org/AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b2818e61d5ba9a76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/cosmo-inr_complex_sinusoidal_modulation_for_implicit_neural_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/cosmo-inr_complex_sinusoidal_modulation_for_implicit_neural_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # COSMO-INR: Complex Sinusoidal Modulation for Implicit Neural Representations
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b2818e61d5ba9a76
 **Code**: To be confirmed  
 **Area**: Image Generation  
 **Keywords**: Implicit Neural Representations, Activation Function Design, Spectral Bias, Chebyshev Polynomials, Complex Sinusoidal Modulation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/cosmo-inr_complex_sinusoidal_modulation_for_implicit_neural_representations/](https://en.papernotes.org/ICLR2026/image_generation/cosmo-inr_complex_sinusoidal_modulation_for_implicit_neural_representations/)  
 
 ## TL;DR
 

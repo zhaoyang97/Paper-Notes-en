@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b788c3f00817af66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/culture_matters_in_toxic_language_detection_in_persian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/culture_matters_in_toxic_language_detection_in_persian/) for clean math rendering, diagrams, and cross-venue search.
+
 # Culture Matters in Toxic Language Detection in Persian
 
 **Conference**: ACL 2025 (Main Track)  
 **arXiv**: [2506.03458](https://arxiv.org/abs/2506.03458)  
 **Code**: None  
 **Area**: Social Computing  
-**Keywords**: Toxic language detection, Persian, cultural factors, cross-lingual transfer learning, low-resource languages
+**Keywords**: Toxic language detection, Persian, cultural factors, cross-lingual transfer learning, low-resource languages  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/culture_matters_in_toxic_language_detection_in_persian/](https://en.papernotes.org/ACL2025/social_computing/culture_matters_in_toxic_language_detection_in_persian/)  
 
 ## TL;DR
 

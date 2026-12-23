@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d98afebe5694a9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiTFlow: Video Motion Transfer with Diffusion Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07776](https://arxiv.org/abs/2412.07776)  
 **Code**: [ditflow.github.io](https://ditflow.github.io)  
 **Area**: Image Restoration / Video Motion Transfer  
-**Keywords**: Motion Transfer, Diffusion Transformer, Attention Motion Flow, Position Embedding Optimization, Zero-shot
+**Keywords**: Motion Transfer, Diffusion Transformer, Attention Motion Flow, Position Embedding Optimization, Zero-shot  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/](https://en.papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/)  
 
 ## TL;DR
 

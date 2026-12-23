@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 85c440ab4f244961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/orthorank_token_selection_via_sink_token_orthogonality_for_efficient_llm_inferen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/orthorank_token_selection_via_sink_token_orthogonality_for_efficient_llm_inferen/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM Inference
 
 **Conference**: ICML2025  
@@ -23,6 +26,7 @@ content_hash: 85c440ab4f244961
 **Code**: To be confirmed  
 **Area**: Model Compression  
 **Keywords**: LLM Inference Acceleration, Attention Sink, Token Selection, Orthogonality, Dynamic Pruning  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/orthorank_token_selection_via_sink_token_orthogonality_for_efficient_llm_inferen/](https://en.papernotes.org/ICML2025/model_compression/orthorank_token_selection_via_sink_token_orthogonality_for_efficient_llm_inferen/)  
 
 ## TL;DR
 

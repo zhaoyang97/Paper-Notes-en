@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4eb284d3ceeb0f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPIN: Hierarchical Segmentation with Subpart Granularity in Natural Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.09686](https://arxiv.org/abs/2407.09686)  
 **Code**: [https://joshmyersdean.github.io/spin/index.html](https://joshmyersdean.github.io/spin/index.html) (Yes, dataset is public)  
 **Area**: Segmentation  
-**Keywords**: Hierarchical Segmentation, Subpart Segmentation, Dataset Benchmark, Evaluation Metrics, Fine-grained Visual Understanding
+**Keywords**: Hierarchical Segmentation, Subpart Segmentation, Dataset Benchmark, Evaluation Metrics, Fine-grained Visual Understanding  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/](https://en.papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/)  
 
 ## TL;DR
 

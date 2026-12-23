@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 279d00b54401a0bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/gear_graph-enhanced_agent_for_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/gear_graph-enhanced_agent_for_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeAR: Graph-enhanced Agent for Retrieval-augmented Generation
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2412.18431](https://arxiv.org/abs/2412.18431)  
 **Code**: [https://gear-rag.github.io/](https://gear-rag.github.io/)  
 **Area**: Agent / Retrieval-Augmented Generation  
-**Keywords**: Graph-enhanced retrieval, multi-hop question answering, RAG agent, knowledge graph expansion, Gist memory
+**Keywords**: Graph-enhanced retrieval, multi-hop question answering, RAG agent, knowledge graph expansion, Gist memory  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/gear_graph-enhanced_agent_for_retrieval-augmented_generation/](https://en.papernotes.org/ACL2025/llm_agent/gear_graph-enhanced_agent_for_retrieval-augmented_generation/)  
 
 ## TL;DR
 

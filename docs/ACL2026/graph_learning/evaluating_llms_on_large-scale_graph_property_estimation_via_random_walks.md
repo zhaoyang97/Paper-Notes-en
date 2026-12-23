@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6549ab2a9d538625
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating LLMs on Large-Scale Graph Property Estimation via Random Walks
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.01484](https://arxiv.org/abs/2605.01484)  
 **Code**: https://zenodo.org/records/19632942  
 **Area**: Graph Learning / LLM Evaluation / Estimation Algorithms  
-**Keywords**: large graph reasoning, random walk, LLM benchmark, graph property estimation, partial access
+**Keywords**: large graph reasoning, random walk, LLM benchmark, graph property estimation, partial access  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/](https://en.papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/)  
 
 ## TL;DR
 Existing LLM graph reasoning benchmarks are limited to small graphs (20–50 nodes) and assume full visibility. This paper compresses real-world graphs (up to 2.39M nodes) into prompts using "random walk statistics." It proposes EstGraph to evaluate LLMs on four estimation tasks: node/edge count, community count, graph structure, and influential nodes. Findings show that LLMs achieve $< 20\%$ relative error on medium-scale graphs and effectively identify graph structures.

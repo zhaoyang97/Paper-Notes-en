@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ab3dbfbb159bfc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/token_warping_helps_mllms_look_from_nearby_viewpoints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/token_warping_helps_mllms_look_from_nearby_viewpoints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Warping Helps MLLMs Look from Nearby Viewpoints
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02870](https://arxiv.org/abs/2604.02870)  
 **Code**: [https://token-warping-mllm.github.io/](https://token-warping-mllm.github.io/) (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: Viewpoint transformation, token warping, spatial reasoning, mental imagery, MLLM
+**Keywords**: Viewpoint transformation, token warping, spatial reasoning, mental imagery, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/token_warping_helps_mllms_look_from_nearby_viewpoints/](https://en.papernotes.org/CVPR2026/multimodal_vlm/token_warping_helps_mllms_look_from_nearby_viewpoints/)  
 
 ## TL;DR
 This paper proposes performing spatial warping on ViT image tokens of MLLMs (rather than traditional pixel-level warping) to simulate viewpoint changes. Backward token warping is found to maintain semantic consistency while remaining robust to depth estimation noise, significantly outperforming pixel-level warping, specialized spatial reasoning MLLMs, and generative warping methods on the self-constructed ViewBench.

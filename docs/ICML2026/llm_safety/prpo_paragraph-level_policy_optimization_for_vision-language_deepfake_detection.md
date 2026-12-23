@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f32ad7cd43fcdf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRPO: Paragraph-level Policy Optimization for Vision-Language Deepfake Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.26272](https://arxiv.org/abs/2509.26272)  
 **Code**: https://github.com/tuanrpt/PRPO (Yes)  
 **Area**: Safety  
-**Keywords**: deepfake detection, GRPO, paragraph-level reward, visual grounding, MLLM reasoning
+**Keywords**: deepfake detection, GRPO, paragraph-level reward, visual grounding, MLLM reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/](https://en.papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/)  
 
 ## TL;DR
 The authors utilize the DF-R5 dataset containing 115k reasoning-labeled samples and the DX-LLaVA architecture, which replaces CLIP ViT with ConvNeXT. They propose PRPO, a paragraph-level variant of GRPO, where each paragraph is rewarded based on CLIP Image-Text Similarity (Visual Consistency Reward, VCR) and Reasoning-Conclusion Majority Vote Consistency (Prediction Consistency Reward, PCR). This approach improves cross-domain deepfake detection F1 from a SOTA of 75.26% to 89.91% and reasoning quality from 4.2/5 to 4.55/5.

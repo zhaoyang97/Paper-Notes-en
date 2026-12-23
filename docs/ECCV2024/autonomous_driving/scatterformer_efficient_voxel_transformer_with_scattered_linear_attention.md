@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a609e8a04ea42e91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/scatterformer_efficient_voxel_transformer_with_scattered_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/scatterformer_efficient_voxel_transformer_with_scattered_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScatterFormer: Efficient Voxel Transformer with Scattered Linear Attention
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.00912](https://arxiv.org/abs/2401.00912)  
 **Code**: [https://github.com/skyhehe123/ScatterFormer](https://github.com/skyhehe123/ScatterFormer)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Object Detection, Voxel Transformer, Linear Attention, Point Cloud Processing, LiDAR Perception
+**Keywords**: 3D Object Detection, Voxel Transformer, Linear Attention, Point Cloud Processing, LiDAR Perception  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/scatterformer_efficient_voxel_transformer_with_scattered_linear_attention/](https://en.papernotes.org/ECCV2024/autonomous_driving/scatterformer_efficient_voxel_transformer_with_scattered_linear_attention/)  
 
 ## TL;DR
 

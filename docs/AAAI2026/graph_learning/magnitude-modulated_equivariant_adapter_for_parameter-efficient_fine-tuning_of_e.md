@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 336b59d98b431abc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/magnitude-modulated_equivariant_adapter_for_parameter-efficient_fine-tuning_of_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/magnitude-modulated_equivariant_adapter_for_parameter-efficient_fine-tuning_of_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Magnitude-Modulated Equivariant Adapter for Parameter-Efficient Fine-Tuning of Equivariant Graph Neural Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06696](https://arxiv.org/abs/2511.06696)  
 **Code**: [https://github.com/CLaSLoVe/MMEA](https://github.com/CLaSLoVe/MMEA)  
 **Area**: Graph Learning
-**Keywords**: Equivariant Graph Neural Networks, Parameter-Efficient Fine-Tuning, Molecular Potential Energy Prediction, Spherical Harmonics, PEFT
+**Keywords**: Equivariant Graph Neural Networks, Parameter-Efficient Fine-Tuning, Molecular Potential Energy Prediction, Spherical Harmonics, PEFT  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/magnitude-modulated_equivariant_adapter_for_parameter-efficient_fine-tuning_of_e/](https://en.papernotes.org/AAAI2026/graph_learning/magnitude-modulated_equivariant_adapter_for_parameter-efficient_fine-tuning_of_e/)  
 
 ## TL;DR
 

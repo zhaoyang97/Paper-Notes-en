@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 20b842633c5c6330
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuardTrace-VL: Detecting Unsafe Multimodel Reasoning via Iterative Safety Supervision
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 20b842633c5c6330
 **Code**: https://github.com/xiangyx2020/GuardTrace-VL  
 **Area**: Safety  
 **Keywords**: Multimodal safety guardrails, reasoning trace auditing, QTA detection, preference optimization, jailbreak defense  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/](https://en.papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/)  
 
 ## TL;DR
 Addressing the blind spot where multimodal reasoning models provide safe final answers while leaking dangerous content in intermediate steps, this paper constructs the first image-text Question–Thinking–Answer (QTA) safety dataset, GuardTrace. Using a three-stage progressive training pipeline (SFT → DPO → Oracle-Guided Refined DPO), a 3B visual safety auditor is trained, achieving a 93.1% F1 score in unsafe reasoning detection on the self-built test set, outperforming the strongest multimodal guardrails by 13.5 percentage points.

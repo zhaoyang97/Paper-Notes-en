@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 79ed96945897d382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Upsample Anything: A Simple and Hard to Beat Baseline for Feature Upsampling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seo_Upsample_Anything_A_Simple_and_Hard_to_Beat_Baseline_for_CVPR_2026_paper.html)  
 **Code**: https://seominseok0429.github.io/Upsample-Anything/ (Project Page)  
 **Area**: General Vision / Feature Upsampling  
-**Keywords**: Feature Upsampling, Test-Time Optimization, Joint Bilateral Upsampling, Gaussian Splatting, Visual Foundation Models
+**Keywords**: Feature Upsampling, Test-Time Optimization, Joint Bilateral Upsampling, Gaussian Splatting, Visual Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/](https://en.papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/)  
 
 ## TL;DR
 Upsample Anything unifies classical Joint Bilateral Upsampling (JBU) and 2D Gaussian Splatting into a per-pixel anisotropic Gaussian kernel. These kernels are learned via a 50-step "RGB self-reconstruction" test-time optimization for each image, then directly transferred to the low-resolution features of foundation models for pure mixture upsampling. It requires no dataset-level training, takes approximately 0.419 seconds for a 224×224 image, and achieves or approaches SOTA across segmentation, depth estimation, and depth/probability map upsampling.

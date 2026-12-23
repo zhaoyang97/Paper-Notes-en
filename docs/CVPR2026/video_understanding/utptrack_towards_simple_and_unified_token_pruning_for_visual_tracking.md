@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: efbf5a348e90bfeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/utptrack_towards_simple_and_unified_token_pruning_for_visual_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/utptrack_towards_simple_and_unified_token_pruning_for_visual_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # UTPTrack: Towards Simple and Unified Token Pruning for Visual Tracking
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.23734](https://arxiv.org/abs/2602.23734)  
 **Code**: [EIT-NLP/UTPTrack](https://github.com/EIT-NLP/UTPTrack)  
 **Area**: Video Understanding / Visual Object Tracking  
-**Keywords**: token pruning, visual object tracking, one-stream transformer, multimodal tracking, unified tracking, attention-guided pruning
+**Keywords**: token pruning, visual object tracking, one-stream transformer, multimodal tracking, unified tracking, attention-guided pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/utptrack_towards_simple_and_unified_token_pruning_for_visual_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/utptrack_towards_simple_and_unified_token_pruning_for_visual_tracking/)  
 
 ## TL;DR
 

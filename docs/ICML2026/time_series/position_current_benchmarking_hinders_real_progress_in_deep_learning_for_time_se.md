@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abaaa83e87cc02de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/position_current_benchmarking_hinders_real_progress_in_deep_learning_for_time_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/position_current_benchmarking_hinders_real_progress_in_deep_learning_for_time_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Current Benchmarking Hinders Real Progress in Deep Learning for Time Series
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.22702](https://arxiv.org/abs/2512.22702)  
 **Code**: TBD  
 **Area**: Time Series / Benchmarking Methodology  
-**Keywords**: Time series forecasting, benchmarking, design dimensions, model comparison, evaluation methodology
+**Keywords**: Time series forecasting, benchmarking, design dimensions, model comparison, evaluation methodology  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/position_current_benchmarking_hinders_real_progress_in_deep_learning_for_time_se/](https://en.papernotes.org/ICML2026/time_series/position_current_benchmarking_hinders_real_progress_in_deep_learning_for_time_se/)  
 
 ## TL;DR
 This position paper systematically reveals the core issue of current time series forecasting benchmarks—**discrepancies in design choices** (global/local parameters, preprocessing, exogenous variables, temporal and spatial processing) are often overlooked as "implementation details," leading to unfair comparisons between papers. Through controlled experiments across 44 datasets, 7 SOTAs, and multiple reference architectures, it demonstrates that the impact of these differences (5-15%) often **exceeds the contribution of specific sequence modeling layers** (1-3%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5828fcc2ec1d5b94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/let_the_model_learn_to_feel_mode-guided_tonality_injection_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/let_the_model_learn_to_feel_mode-guided_tonality_injection_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let the Model Learn to Feel: Mode-Guided Tonality Injection for Symbolic Music Emotion Recognition
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.17946](https://arxiv.org/abs/2512.17946)  
 **Code**: [https://github.com/ZoeyHuang-paper/MoFi](https://github.com/ZoeyHuang-paper/MoFi)  
 **Area**: Music Emotion Recognition / Symbolic Music Understanding  
-**Keywords**: symbolic music emotion recognition, MIDIBERT, mode injection, FiLM, music psychology
+**Keywords**: symbolic music emotion recognition, MIDIBERT, mode injection, FiLM, music psychology  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/let_the_model_learn_to_feel_mode-guided_tonality_injection_f/](https://en.papernotes.org/AAAI2026/audio_speech/let_the_model_learn_to_feel_mode-guided_tonality_injection_f/)  
 
 ## TL;DR
 

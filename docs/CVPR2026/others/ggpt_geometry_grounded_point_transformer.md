@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6af37e52868fa3e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/ggpt_geometry_grounded_point_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/ggpt_geometry_grounded_point_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # GGPT: Geometry-Grounded Point Transformer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6af37e52868fa3e3
 **Code**: [Available](https://chenyutongthu.github.io/research/ggpt)  
 **Area**: Others  
 **Keywords**: sparse-view 3D reconstruction, Point Transformer, SfM, feed-forward, multi-view geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/others/ggpt_geometry_grounded_point_transformer/](https://en.papernotes.org/CVPR2026/others/ggpt_geometry_grounded_point_transformer/)  
 
 ## TL;DR
 

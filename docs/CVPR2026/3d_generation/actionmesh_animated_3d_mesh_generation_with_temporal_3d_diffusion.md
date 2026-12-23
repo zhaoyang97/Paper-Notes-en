@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8645b50f606d1c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.16148](https://arxiv.org/abs/2601.16148)  
 **Code**: [Project Page](https://remysabathier.github.io/actionmesh/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Animated 3D Mesh Generation, Temporal 3D Diffusion, Topology Consistency, Rigging-free, Feed-forward
+**Keywords**: Animated 3D Mesh Generation, Temporal 3D Diffusion, Topology Consistency, Rigging-free, Feed-forward  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/](https://en.papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/)  
 
 ## TL;DR
 ActionMesh is proposed to add a temporal axis to pre-trained 3D diffusion models through minimal extension (temporal 3D diffusion), and then utilizes a temporal 3D autoencoder to convert independent shape sequences into topology-consistent animated meshes. Generating production-grade animated 3D meshes from various inputs such as video, text, or 3D meshes in only 2 minutes, it achieves SOTA in both geometric accuracy and temporal consistency.

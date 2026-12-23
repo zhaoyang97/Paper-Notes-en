@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd7d62c137a91bd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/recommender/cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/recommender/cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoVE: Compressed Vocabulary Expansion Makes Better LLM-based Recommender Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.19993](https://arxiv.org/abs/2506.19993)  
 **Code**: [GitHub](https://github.com/HaochenZhang717/CoVE-official-Repo)  
 **Area**: Recommender Systems  
-**Keywords**: LLM-based Recommender Systems, Vocabulary Expansion, Embedding Compression, Sequential Recommendation, Hashed Compression
+**Keywords**: LLM-based Recommender Systems, Vocabulary Expansion, Embedding Compression, Sequential Recommendation, Hashed Compression  
+**Web**: [https://en.papernotes.org/ACL2025/recommender/cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems/](https://en.papernotes.org/ACL2025/recommender/cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems/)  
 
 ## TL;DR
 

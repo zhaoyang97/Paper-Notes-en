@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21d5bd8e2d04c11b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiDRA: Hierarchical Degradation Representation and Adaptation with Generative Priors for Enhancing Infrared Vision
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 21d5bd8e2d04c11b
 **Code**: https://github.com/ZihangChen/HiDRA  
 **Area**: Image Restoration / Thermal Infrared Enhancement  
 **Keywords**: Thermal infrared enhancement, degradation representation, generative priors, LoRA fine-tuning, bi-level optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/](https://en.papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/)  
 
 ## TL;DR
 HiDRA decomposes thermal infrared (TIR) image enhancement into a bi-level task consisting of "degradation representation estimation + generative model fine-tuning". Specifically, a degradation estimation module (DEM) extracts TIR-specific degradation vectors from degraded images, which are then used to modulate the LoRA parameters of a one-step Stable Diffusion model. The system is jointly trained across multiple degradation levels using bi-level optimization, significantly outperforming existing State-of-the-Art (SOTA) methods on FPN noise correction, blind super-resolution, composite degradations, and real-world cross-device degradations.

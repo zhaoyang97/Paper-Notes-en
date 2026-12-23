@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1178aa20f0883030
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/self-destructive_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/self-destructive_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Destructive Language Model
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.12186](https://arxiv.org/abs/2505.12186)  
 **Code**: [https://github.com/ZJUWYH/seam](https://github.com/ZJUWYH/seam)  
 **Area**: LLM Safety  
-**Keywords**: Harmful Fine-tuning Defense, Self-Destructive Model, Gradient Coupling, Alignment Safety, Hessian-free Optimization
+**Keywords**: Harmful Fine-tuning Defense, Self-Destructive Model, Gradient Coupling, Alignment Safety, Hessian-free Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/self-destructive_language_model/](https://en.papernotes.org/ICLR2026/llm_safety/self-destructive_language_model/)  
 
 ## TL;DR
 Ours proposes Seam, which converts LLMs into "self-destructive models" by coupling the optimization trajectories of benign and harmful data (making their gradient directions opposite). This triggers catastrophic performance collapse during harmful fine-tuning, creating an attacker's dilemma: low-intensity attacks are ineffective, while high-intensity attacks lead to model failure.

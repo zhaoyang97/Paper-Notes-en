@@ -10,13 +10,17 @@ date: 2026-05-08
 content_hash: 6efe22348e18cea0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/zero-shot_belief_a_hard_problem_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/zero-shot_belief_a_hard_problem_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Belief: A Hard Problem for LLMs
 
 **Conference**: ACL 2025  
 **Author**: John Murzaku, Owen Rambow (Stony Brook University)
 **arXiv**: [2502.08777](https://arxiv.org/abs/2502.08777)  
 **Code**: Planned to be open-sourced  
-**Area**: LLM / NLP
+**Area**: LLM / NLP  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/zero-shot_belief_a_hard_problem_for_llms/](https://en.papernotes.org/ACL2025/llm_nlp/zero-shot_belief_a_hard_problem_for_llms/)  
 
 ## TL;DR
 

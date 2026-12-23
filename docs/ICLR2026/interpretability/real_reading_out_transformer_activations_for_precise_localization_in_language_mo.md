@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d6ac82f9ba90351
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P38RYdkFLI](https://openreview.net/forum?id=P38RYdkFLI)  
 **Code**: https://github.com/liam0949/REAL_ICLR  
 **Area**: Interpretability / Activation Localization / Inference-time Steering  
-**Keywords**: Activation Steering, Module Localization, Vector Quantized Autoencoder, Attention Head Selection, Truthfulness
+**Keywords**: Activation Steering, Module Localization, Vector Quantized Autoencoder, Attention Head Selection, Truthfulness  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo/](https://en.papernotes.org/ICLR2026/interpretability/real_reading_out_transformer_activations_for_precise_localization_in_language_mo/)  
 
 ## TL;DR
 REAL trains a Vector Quantized Autoencoder (VQ-AE) for each attention head (or layer) of a Transformer to map highly entangled hidden activations into a separable discrete code space. It then uses the log-likelihood ratio of two autoregressive priors + AUC scoring to determine "how relevant this module is to the target behavior," thereby precisely selecting modules for intervention and adaptively adjusting steering strength based on relevance. This achieves an average improvement of 20% (up to 81.5%) in truthfulness steering compared to ITI.

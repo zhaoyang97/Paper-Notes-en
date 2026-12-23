@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 772bb2a70acf00d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking on the Fly: Test-Time Reasoning Enhancement via Latent Thought Policy Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04182](https://arxiv.org/abs/2510.04182)  
 **Code**: None  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: Latent Reasoning, Test-time Optimization, Policy Gradient, Confidence Reward, Chain-of-Thought
+**Keywords**: Latent Reasoning, Test-time Optimization, Policy Gradient, Confidence Reward, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op/](https://en.papernotes.org/ICLR2026/reinforcement_learning/thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op/)  
 
 ## TL;DR
 

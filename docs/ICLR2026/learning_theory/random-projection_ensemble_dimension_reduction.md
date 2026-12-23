@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 190d431db1b622c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random-Projection Ensemble Dimension Reduction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Cl84lwpdv](https://openreview.net/forum?id=1Cl84lwpdv)  
 **Area**: Learning Theory / Sufficient Dimension Reduction  
-**Keywords**: Random Projection Ensemble, Sufficient Dimension Reduction, Central Mean Subspace, SVD Aggregation, Convergence Rate
+**Keywords**: Random Projection Ensemble, Sufficient Dimension Reduction, Central Mean Subspace, SVD Aggregation, Convergence Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/](https://en.papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/)  
 
 ## TL;DR
 This paper proposes RPEDR—a high-dimensional regression dimension reduction framework based on random projection ensembles. It divides a large number of low-dimensional random projections into disjoint groups, retains the best projection per group based on empirical regression error, and then aggregates these selected projections via SVD. Theoretically, the estimation error decreases with the number of groups $L$ at a rate no slower than $L^{-1/2}$. Experimentally, it achieves the best performance in 15 out of 18 simulation settings.

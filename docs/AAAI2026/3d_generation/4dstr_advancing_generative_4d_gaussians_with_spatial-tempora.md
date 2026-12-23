@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 36d1a801110174f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_generation/4dstr_advancing_generative_4d_gaussians_with_spatial-tempora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_generation/4dstr_advancing_generative_4d_gaussians_with_spatial-tempora/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DSTR: Advancing Generative 4D Gaussians with Spatial-Temporal Rectification for High-Quality and Consistent 4D Generation
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: 36d1a801110174f6
 **Code**: None  
 **Area**: 3D Generation & Editing  
 **Keywords**: 4D Gaussian Splatting, Spatial-Temporal Consistency, Video-to-4D, Mamba, Adaptive Densification  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_generation/4dstr_advancing_generative_4d_gaussians_with_spatial-tempora/](https://en.papernotes.org/AAAI2026/3d_generation/4dstr_advancing_generative_4d_gaussians_with_spatial-tempora/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ tags:
 - unified interfaces
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- English edition: Terminology standardized via glossary, reviewed for quality. -->
 
 # Nautilus: From One Prompt to Plug-and-Play Robot Learning
@@ -23,7 +26,8 @@ tags:
 **arXiv**: [2605.11665](https://arxiv.org/abs/2605.11665)  
 **Code**: [https://yufengjin.github.io/nautilus/](https://yufengjin.github.io/nautilus/)  
 **Area**: Robotics  
-**Keywords**: robot learning, evaluation benchmarks, agent harness, cross-policy evaluation, unified interfaces
+**Keywords**: robot learning, evaluation benchmarks, agent harness, cross-policy evaluation, unified interfaces  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/](https://en.papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/)  
 
 ## TL;DR
 Nautilus proposes a domain-specific agent harness for robot learning research that leverages typed interface contracts, chambered execution, and a uniform two-tier transport substrate to turn natural language prompts into reproducible, plug-and-play evaluation and deployment workflows across diverse policy families, benchmarks, and real robots.

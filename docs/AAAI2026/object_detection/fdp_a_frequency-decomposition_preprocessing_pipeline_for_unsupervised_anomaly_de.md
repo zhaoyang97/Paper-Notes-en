@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5a9c95afe0dc5cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # FDP: A Frequency-Decomposition Preprocessing Pipeline for Unsupervised Anomaly Detection in Brain MRI
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12899](https://arxiv.org/abs/2511.12899)  
 **Code**: [github](https://github.com/ls1rius/MRI_FDP)  
 **Area**: Medical Imaging
-**Keywords**: Unsupervised Anomaly Detection, Brain MRI, Frequency Domain Analysis, Frequency Decomposition, Diffusion Models
+**Keywords**: Unsupervised Anomaly Detection, Brain MRI, Frequency Domain Analysis, Frequency Decomposition, Diffusion Models  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/](https://en.papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/)  
 
 ## TL;DR
 

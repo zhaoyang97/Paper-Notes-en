@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6be9cda9c877da11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/gnnxemplar_exemplars_to_explanations_--_natural_language_rules_for_global_gnn_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/gnnxemplar_exemplars_to_explanations_--_natural_language_rules_for_global_gnn_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # GnnXemplar: Exemplars to Explanations -- Natural Language Rules for Global GNN Interpretability
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2509.18376](https://arxiv.org/abs/2509.18376)  
 **Code**: [GitHub](https://github.com/idea-iitd/GnnXemplar.git)  
 **Area**: Graph Learning / GNN Interpretability
-**Keywords**: graph neural network interpretability, global explanation, exemplar theory, natural language rules, coverage maximization
+**Keywords**: graph neural network interpretability, global explanation, exemplar theory, natural language rules, coverage maximization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/gnnxemplar_exemplars_to_explanations_--_natural_language_rules_for_global_gnn_in/](https://en.papernotes.org/NeurIPS2025/graph_learning/gnnxemplar_exemplars_to_explanations_--_natural_language_rules_for_global_gnn_in/)  
 
 ## TL;DR
 

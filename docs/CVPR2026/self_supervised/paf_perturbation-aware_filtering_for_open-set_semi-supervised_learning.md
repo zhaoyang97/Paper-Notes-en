@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 51c4478bd7ed34b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/paf_perturbation-aware_filtering_for_open-set_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/paf_perturbation-aware_filtering_for_open-set_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAF: Perturbation-Aware Filtering for Open-Set Semi-Supervised Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 51c4478bd7ed34b0
 **Code**: https://github.com/njustkmg/CVPR26-PAF  
 **Area**: Self-Supervised / Semi-Supervised Learning  
 **Keywords**: Open-Set Semi-Supervised Learning, OOD Detection, Representation Instability, Consistency Regularization, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/paf_perturbation-aware_filtering_for_open-set_semi-supervised_learning/](https://en.papernotes.org/CVPR2026/self_supervised/paf_perturbation-aware_filtering_for_open-set_semi-supervised_learning/)  
 
 ## TL;DR
 PAF distills the phenomenon that "OOD samples exhibit more unstable representations under semantic-preserving perturbations" into a representation-level filtering signal. It employs Otsu's adaptive thresholding to dynamically exclude open-set (OOD) samples from unlabeled data. Combined with a two-stage training framework, it achieves SOTA performance in both seen-class classification accuracy and OOD detection AUC on benchmarks like MNIST, CIFAR, and TinyImageNet.

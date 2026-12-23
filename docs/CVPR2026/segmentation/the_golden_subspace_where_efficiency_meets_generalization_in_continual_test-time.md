@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4be1cb00d8406d94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Golden Subspace: Where Efficiency Meets Generalization in Continual Test-Time Adaptation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21928](https://arxiv.org/abs/2603.21928)  
 **Code**: [https://github.com/AIGNLAI/GOLD](https://github.com/AIGNLAI/GOLD)  
 **Area**: Continual Test-Time Adaptation / Domain Adaptation  
-**Keywords**: Continual Test-Time Adaptation, Golden Subspace, AGOP, Low-Rank Adaptation, Classifier Row Space
+**Keywords**: Continual Test-Time Adaptation, Golden Subspace, AGOP, Low-Rank Adaptation, Classifier Row Space  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/](https://en.papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/)  
 
 ## TL;DR
 

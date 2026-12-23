@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ccd63b35dac5d0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniTrack: Differentiable Graph Representation Learning for Multi-Object Tracking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XpddZpGck9](https://openreview.net/forum?id=XpddZpGck9)  
 **Code**: https://github.com/ostadabbas/UniTrack  
 **Area**: Video Understanding / Multi-Object Tracking  
-**Keywords**: Multi-Object Tracking, Graph Representation Learning, Differentiable Loss, Flow Conservation, Laplacian Adaptive Weighting
+**Keywords**: Multi-Object Tracking, Graph Representation Learning, Differentiable Loss, Flow Conservation, Laplacian Adaptive Weighting  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/](https://en.papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/)  
 
 ## TL;DR
 UniTrack models multi-object tracking as a differentiable "graph flow network" and proposes a plug-and-play graph-theoretic loss function. It unifies detection accuracy, identity preservation, and spatiotemporal consistency into an end-to-end trainable objective. Without modifying any model architecture, it can be integrated into 7 existing trackers, reducing ID switches by up to 53% and increasing IDF1 by up to 12% across multiple benchmarks.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4753bee62c4955df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/adaptive_multi-task_learning_for_few-shot_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/adaptive_multi-task_learning_for_few-shot_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Multi-task Learning for Few-Shot Object Detection
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/RY-Paper/MTL-FSOD](https://github.com/RY-Paper/MTL-FSOD)  
 **Area**: Object Detection  
-**Keywords**: Few-Shot Object Detection, Multi-Task Learning, Gradient Balancing, Knowledge Distillation, CLIP
+**Keywords**: Few-Shot Object Detection, Multi-Task Learning, Gradient Balancing, Knowledge Distillation, CLIP  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/adaptive_multi-task_learning_for_few-shot_object_detection/](https://en.papernotes.org/ECCV2024/object_detection/adaptive_multi-task_learning_for_few-shot_object_detection/)  
 
 ## TL;DR
 

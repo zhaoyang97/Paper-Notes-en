@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74e7c2a61da1fc52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/mutdet_mutually_optimizing_pre-training_for_remote_sensing_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/mutdet_mutually_optimizing_pre-training_for_remote_sensing_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.09920](https://arxiv.org/abs/2407.09920)  
 **Code**: [Available](https://github.com/floatingstarZ/MutDet)  
 **Area**: Object Detection (Remote Sensing Oriented Object Detection)  
-**Keywords**: Detection Pre-training, Oriented Object Detection, Remote Sensing, DETR, Contrastive Learning
+**Keywords**: Detection Pre-training, Oriented Object Detection, Remote Sensing, DETR, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/mutdet_mutually_optimizing_pre-training_for_remote_sensing_object_detection/](https://en.papernotes.org/ECCV2024/object_detection/mutdet_mutually_optimizing_pre-training_for_remote_sensing_object_detection/)  
 
 ## TL;DR
 

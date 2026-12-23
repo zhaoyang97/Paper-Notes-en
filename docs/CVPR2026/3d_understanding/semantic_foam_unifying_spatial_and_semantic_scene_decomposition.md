@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28e03c83017883e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/semantic_foam_unifying_spatial_and_semantic_scene_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/semantic_foam_unifying_spatial_and_semantic_scene_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Foam: Unifying Spatial and Semantic Scene Decomposition
 
 **Conference**: CVPR 2026 (Highlight)  
 **arXiv**: [2604.26262](https://arxiv.org/abs/2604.26262)  
 **Code**: None (Project page only)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Radiant Foam, Voronoi Grids, 3D Gaussian Splatting, Semantic Feature Fields, Scene Decomposition
+**Keywords**: Radiant Foam, Voronoi Grids, 3D Gaussian Splatting, Semantic Feature Fields, Scene Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/semantic_foam_unifying_spatial_and_semantic_scene_decomposition/](https://en.papernotes.org/CVPR2026/3d_understanding/semantic_foam_unifying_spatial_and_semantic_scene_decomposition/)  
 
 > ⚠️ This paper is a CVPR 2026 Highlight. As of the time of writing, the arXiv cache only provides the abstract (HTML full text not rendered, 16MB PDF not downloaded). Specific mechanisms in the "Method" section beyond the abstract (source of supervision, form of regularization, losses, etc.) are reasonable inferences based on Radiant Foam / 3DGS segmentation literature and have been marked accordingly with **⚠️ Subject to the original text**.
 

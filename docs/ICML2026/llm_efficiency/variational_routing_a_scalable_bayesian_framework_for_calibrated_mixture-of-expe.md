@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b25418b0afc0a5da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Routing: A Scalable Bayesian Framework for Calibrated MoE Transformers
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.09453](https://arxiv.org/abs/2603.09453)  
 **Code**: TBD  
 **Area**: Model Compression / LLM Efficiency / AI Safety  
-**Keywords**: Mixture-of-Experts, Bayesian Inference, Calibration, Uncertainty Quantification, Sparse Routing
+**Keywords**: Mixture-of-Experts, Bayesian Inference, Calibration, Uncertainty Quantification, Sparse Routing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/](https://en.papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/)  
 
 ## TL;DR
 This paper proposes VMoER, a variational routing framework that achieves efficient Bayesian uncertainty modeling by performing variational inference on MoE routing decisions rather than weights. It reduces calibration error by 94% and improves routing stability by 38% while maintaining <1% extra FLOPs overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cd28280b46777d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/) for clean math rendering, diagrams, and cross-venue search.
+
 # Draw-In-Mind: Rebalancing Designer-Painter Roles in Unified Multimodal Models Benefits Image Editing
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.01986](https://arxiv.org/abs/2509.01986)  
 **Code**: [GitHub](https://github.com/showlab/DIM)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Unified Multimodal Model, Chain-of-Thought, image editing, Designer-Painter, Data-Centric
+**Keywords**: Unified Multimodal Model, Chain-of-Thought, image editing, Designer-Painter, Data-Centric  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/](https://en.papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/)  
 
 ## TL;DR
 This paper identifies a responsibility imbalance in current unified multimodal models where the understanding module acts merely as a translator, forcing the generative module to simultaneously serve as both "designer" and "painter." By constructing the DIM dataset (14M long-context image-text pairs + 233K CoT editing blueprints), the design responsibility is shifted to the understanding module, allowing a 4.6B parameter model to outperform models five times its size.

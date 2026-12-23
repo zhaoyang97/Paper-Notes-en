@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c8e56238603760e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/vggt_visual_geometry_grounded_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/vggt_visual_geometry_grounded_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGGT: Visual Geometry Grounded Transformer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.11651](https://arxiv.org/abs/2503.11651)  
 **Code**: [github.com/facebookresearch/vggt](https://github.com/facebookresearch/vggt)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Reconstruction, Feed-Forward Transformer, Multi-Task Learning, Depth Estimation, Point Cloud Tracking
+**Keywords**: 3D Reconstruction, Feed-Forward Transformer, Multi-Task Learning, Depth Estimation, Point Cloud Tracking  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/vggt_visual_geometry_grounded_transformer/](https://en.papernotes.org/CVPR2025/localization_slam/vggt_visual_geometry_grounded_transformer/)  
 
 ## TL;DR
 

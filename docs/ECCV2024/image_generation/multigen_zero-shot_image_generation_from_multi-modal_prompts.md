@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b593e244f02f34a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiGen: Zero-Shot Image Generation from Multi-modal Prompts
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: b593e244f02f34a6
 **Code**: None  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Multi-modal prompts, Zero-shot image generation, Augmented token, Diffusion models, Multi-object controllable generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/](https://en.papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/)  
 
 ## TL;DR
 

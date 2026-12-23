@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b25d48d1d8bcee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/rainygs_efficient_rain_synthesis_with_physically-based_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/rainygs_efficient_rain_synthesis_with_physically-based_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # RainyGS: Efficient Rain Synthesis with Physically-Based Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21442](https://arxiv.org/abs/2503.21442)  
 **Code**: [https://pku-vcl-geometry.github.io/RainyGS/](https://pku-vcl-geometry.github.io/RainyGS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Rain Effect Synthesis, Physical Simulation, Shallow Water Equations, Screen Space Ray Tracing
+**Keywords**: 3D Gaussian Splatting, Rain Effect Synthesis, Physical Simulation, Shallow Water Equations, Screen Space Ray Tracing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/rainygs_efficient_rain_synthesis_with_physically-based_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/rainygs_efficient_rain_synthesis_with_physically-based_gaussian_splatting/)  
 
 ## TL;DR
 

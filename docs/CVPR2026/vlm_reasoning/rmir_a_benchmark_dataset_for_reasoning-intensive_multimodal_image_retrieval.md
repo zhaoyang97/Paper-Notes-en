@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dedb08a361578b9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # RMIR: A Benchmark Dataset for Reasoning-Intensive Multimodal Image Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_RMIR_A_Benchmark_Dataset_for_Reasoning-Intensive_Multimodal_Image_Retrieval_CVPR_2026_paper.html)  
 **Code**: https://github.com/amazon-science/rmir  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Retrieval, Reasoning Retrieval, Benchmark, Automated Data Generation, Generative Embedding
+**Keywords**: Multimodal Retrieval, Reasoning Retrieval, Benchmark, Automated Data Generation, Generative Embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/](https://en.papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/)  
 
 ## TL;DR
 RMIR introduces a multimodal image retrieval benchmark requiring 1-2 steps of logical reasoning to find the target image (1,634 test queries across functional, temporal, and causal reasoning), accompanied by a fully automated and scalable data generation pipeline. Evaluations indicate that even the strongest models achieve only 46.53% R@20, with generative embeddings utilizing explicit reasoning significantly outperforming discriminative encoders.

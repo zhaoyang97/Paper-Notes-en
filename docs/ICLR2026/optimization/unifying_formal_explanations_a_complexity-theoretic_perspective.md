@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4b7648784620fa1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/unifying_formal_explanations_a_complexity-theoretic_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/unifying_formal_explanations_a_complexity-theoretic_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Formal Explanations: A Complexity-Theoretic Perspective
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.18160](https://arxiv.org/abs/2602.18160)  
 **Area**: Optimization  
-**Keywords**: Explainable AI, Computational Complexity, Sufficient Reasons, Contrastive Reasons, Submodular/Supermodular Functions
+**Keywords**: Explainable AI, Computational Complexity, Sufficient Reasons, Contrastive Reasons, Submodular/Supermodular Functions  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/unifying_formal_explanations_a_complexity-theoretic_perspective/](https://en.papernotes.org/ICLR2026/optimization/unifying_formal_explanations_a_complexity-theoretic_perspective/)  
 
 ## TL;DR
 

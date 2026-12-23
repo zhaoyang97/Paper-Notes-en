@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 952023f7fe0a7d74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/evatok_adaptive_length_video_tokenization_for_eff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/evatok_adaptive_length_video_tokenization_for_eff/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVATok: Adaptive Length Video Tokenization for Efficient Visual Autoregressive Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12267](https://arxiv.org/abs/2603.12267)  
 **Code**: [Project Page](https://silentview.github.io/EVATok/)  
 **Area**: Video Understanding / Video Generation / Model Compression  
-**Keywords**: video tokenizer, adaptive token, autoregressive generation, efficiency, VQ-VAE
+**Keywords**: video tokenizer, adaptive token, autoregressive generation, efficiency, VQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/evatok_adaptive_length_video_tokenization_for_eff/](https://en.papernotes.org/CVPR2026/video_understanding/evatok_adaptive_length_video_tokenization_for_eff/)  
 
 ## TL;DR
 The EVATok framework is proposed, featuring a three-step pipeline—optimal token allocation estimation, a lightweight router, and adaptive tokenizer training. This allows the video tokenizer to adaptively allocate token lengths based on clip complexity, saving over 24.4% of tokens while achieving SOTA generation quality on UCF-101.

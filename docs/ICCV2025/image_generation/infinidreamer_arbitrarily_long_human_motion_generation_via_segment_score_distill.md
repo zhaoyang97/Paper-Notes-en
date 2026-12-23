@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73bf1a0a22cf3e41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfiniDreamer: Arbitrarily Long Human Motion Generation via Segment Score Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.18303](https://arxiv.org/abs/2411.18303)  
 **Code**: To be confirmed  
 **Area**: Human Motion Generation / Diffusion Models
-**Keywords**: Long-sequence motion generation, Score Distillation, sliding window, training-free, motion diffusion model
+**Keywords**: Long-sequence motion generation, Score Distillation, sliding window, training-free, motion diffusion model  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/](https://en.papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/)  
 
 ## TL;DR
 InfiniDreamer leverages a pretrained short-sequence motion diffusion model as a prior and proposes Segment Score Distillation (SSD), an optimization method that iteratively refines overlapping short segments within a coarsely initialized long motion sequence, enabling arbitrarily long human motion generation without requiring additional long-sequence training data.

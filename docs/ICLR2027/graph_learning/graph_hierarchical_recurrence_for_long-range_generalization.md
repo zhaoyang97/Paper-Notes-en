@@ -14,13 +14,17 @@ content_hash: 70456322870edf8e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Hierarchical Recurrence for Long-Range Generalization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.18387](https://arxiv.org/abs/2605.18387)  
 **OpenReview**: [https://openreview.net/forum?id=JZVaMaxglU](https://openreview.net/forum?id=JZVaMaxglU)  
 **Area**: Graph Learning  
-**Keywords**: Graph Hierarchical Recurrence, Long-Range Dependencies, Out-of-Range Generalization, Graph Neural Networks, Graph Pooling
+**Keywords**: Graph Hierarchical Recurrence, Long-Range Dependencies, Out-of-Range Generalization, Graph Neural Networks, Graph Pooling  
+**Web**: [https://en.papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/](https://en.papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/)  
 
 ## TL;DR
 This paper proposes Graph Hierarchical Recurrence (GHR), a linear-complexity framework that interleaves nested weight-shared recurrent message passing on the original graph and a static quotient coarsening, consistently boosting message-passing backbones across long-range benchmarks and out-of-range interaction distances.

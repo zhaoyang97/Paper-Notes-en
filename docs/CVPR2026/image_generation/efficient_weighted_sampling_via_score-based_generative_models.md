@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85a2c93d7bad939a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/efficient_weighted_sampling_via_score-based_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/efficient_weighted_sampling_via_score-based_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Weighted Sampling via Score-based Generative Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Efficient_Weighted_Sampling_via_Score-based_Generative_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/Heasung-Kim/efficient-weighted-sampling-via-score-based-generative-models  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Weighted sampling, score-based generative models, training-free guidance, uncertainty-adaptive scheduling, diffusion sampling acceleration
+**Keywords**: Weighted sampling, score-based generative models, training-free guidance, uncertainty-adaptive scheduling, diffusion sampling acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/efficient_weighted_sampling_via_score-based_generative_models/](https://en.papernotes.org/CVPR2026/image_generation/efficient_weighted_sampling_via_score-based_generative_models/)  
 
 ## TL;DR
 To address the requirement of "sampling from weighted distributions such as $w(x)p(x)$," this paper proposes LAGS: a first-order guidance approximation **without second-order derivatives or Hessians** added to the score of a pre-trained diffusion model, combined with a **single-parameter time scheduler** derived from error theory to dynamically adjust guidance strength. Achieving a completely training-free approach, it is 1.2–4.7× faster than SOTA resampling methods on SDXL while achieving higher PickScore.

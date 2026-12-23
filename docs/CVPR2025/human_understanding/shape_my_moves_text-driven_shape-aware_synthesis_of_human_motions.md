@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acfe8721dc8b625d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/shape_my_moves_text-driven_shape-aware_synthesis_of_human_motions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/shape_my_moves_text-driven_shape-aware_synthesis_of_human_motions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shape My Moves: Text-Driven Shape-Aware Synthesis of Human Motions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.03639](https://arxiv.org/abs/2504.03639)  
 **Code**: [https://shape-move.github.io/](https://shape-move.github.io/)  
 **Area**: Human Understanding  
-**Keywords**: Human Motion Generation, Shape-Aware, Text-Driven, Quantized Autoencoder, Large Language Model
+**Keywords**: Human Motion Generation, Shape-Aware, Text-Driven, Quantized Autoencoder, Large Language Model  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/shape_my_moves_text-driven_shape-aware_synthesis_of_human_motions/](https://en.papernotes.org/CVPR2025/human_understanding/shape_my_moves_text-driven_shape-aware_synthesis_of_human_motions/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7d9aa5870a9180c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Solver: A Generalized ODE Solver for Diffusion Models with Dual Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7d9aa5870a9180c9
 **Code**: None  
 **Area**: Diffusion Models / Sampling Acceleration  
 **Keywords**: ODE solver, learnable sampler, prediction interpolation, domain selection, low-NFE  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/](https://en.papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/)  
 
 ## TL;DR
 The paper proposes Dual-Solver, which generalizes diffusion model multi-step samplers through three sets of learnable parameters (prediction type interpolation $\gamma$, integration domain selection $\tau$, and residual adjustment $\kappa$). By using the classification loss of a frozen pretrained classifier (MobileNet/CLIP) to learn parameters without requiring teacher trajectories, it outperforms methods like DPM-Solver++ in the low NFE range of 3-9.

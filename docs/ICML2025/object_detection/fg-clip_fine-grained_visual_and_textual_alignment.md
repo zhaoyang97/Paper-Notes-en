@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 35563e1705d61d86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # FG-CLIP: Fine-Grained Visual and Textual Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05071](https://arxiv.org/abs/2505.05071)  
 **Code**: [https://github.com/360CVGroup/FG-CLIP](https://github.com/360CVGroup/FG-CLIP)  
 **Area**: Object Detection  
-**Keywords**: CLIP, Fine-Grained Understanding, Long Captions, Regional Alignment, Hard Negatives, Open-Vocabulary Detection
+**Keywords**: CLIP, Fine-Grained Understanding, Long Captions, Regional Alignment, Hard Negatives, Open-Vocabulary Detection  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/](https://en.papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/)  
 
 ## TL;DR
 

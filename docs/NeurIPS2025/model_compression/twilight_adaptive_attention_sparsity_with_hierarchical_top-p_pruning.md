@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a97c405a62aec21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Twilight: Adaptive Attention Sparsity with Hierarchical Top-p Pruning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.02770](https://arxiv.org/abs/2502.02770)  
 **Code**: [https://github.com/tsinghua-ideal/Twilight](https://github.com/tsinghua-ideal/Twilight)  
 **Area**: Model Compression
-**Keywords**: Attention Sparsity, Adaptive Budget, Top-p Sampling, Long-Context Acceleration, KV Cache Compression
+**Keywords**: Attention Sparsity, Adaptive Budget, Top-p Sampling, Long-Context Acceleration, KV Cache Compression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/](https://en.papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/)  
 
 ## TL;DR
 This paper proposes Twilight, which replaces fixed-budget top-k attention sparsity with a top-p (nucleus sampling) inspired approach — dynamically selecting the minimum set of tokens whose cumulative attention weights reach p%, adapting to the distribution characteristics of different attention heads. Twilight achieves up to 1.4× additional speedup over state-of-the-art sparse attention methods while maintaining accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 413bfec610b95ede
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # All Patches Matter, More Patches Better: Enhance AI-Generated Image Detection via Panoptic Patch Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ob7PJs8kPU](https://openreview.net/forum?id=ob7PJs8kPU)  
 **Code**: To be confirmed  
 **Area**: AIGC Detection / AI-Generated Image Identification  
-**Keywords**: AIGI Detection, Patch-level Learning, Contrastive Learning, Diffusion Reconstruction, Generalizability
+**Keywords**: AIGI Detection, Patch-level Learning, Contrastive Learning, Diffusion Reconstruction, Generalizability  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/](https://en.papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/)  
 
 ## TL;DR
 This paper proposes the detection principles "All Patches Matter, More Patches Better," identifying that existing AI-generated image (AIGI) detectors suffer from a "Few-Patch Bias"—focusing only on a minimal set of patches. A Panoptic Patch Learning (PPL) framework is designed, using Randomized Patch Reconstruction (RPR) and Patch-wise Contrastive Learning (PCL) to spread discriminative power across all patches. This significantly improves cross-generator generalizability and robustness on GenImage, DRCT-2M, AIGCDetectBenchmark, and real-world Chameleon datasets (e.g., CLIP backbone achieves 97.2% mAcc on GenImage with a std of only 1.7).

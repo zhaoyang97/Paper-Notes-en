@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b9c90a896a2b8f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # MGAudio: Model-Guided Dual-Role Alignment for High-Fidelity Open-Domain Video-to-Audio Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24103](https://arxiv.org/abs/2510.24103)  
 **Code**: [GitHub](https://github.com/pantheon5100/mgaudio)  
 **Area**: Image Generation
-**Keywords**: Video-to-Audio, Model Guidance, Flow Matching, Dual-Role Alignment, CFG Alternative
+**Keywords**: Video-to-Audio, Model Guidance, Flow Matching, Dual-Role Alignment, CFG Alternative  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/](https://en.papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/)  
 
 ## TL;DR
 

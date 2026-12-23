@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a8860c0247404cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # TCD-Arena: Assessing Robustness of Time Series Causal Discovery Methods Against Assumption Violations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MtdrOCLAGY](https://openreview.net/forum?id=MtdrOCLAGY)  
 **Code**: https://github.com/TCD-Arena  
 **Area**: Causal Inference / Time Series Causal Discovery  
-**Keywords**: Time Series Causal Discovery, Causal Discovery Benchmark, Assumption Violations, Robustness Evaluation, Model Ensemble
+**Keywords**: Time Series Causal Discovery, Causal Discovery Benchmark, Assumption Violations, Robustness Evaluation, Model Ensemble  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/](https://en.papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/)  
 
 ## TL;DR
 TCD-Arena proposes an extensible robustness testing suite for time series causal discovery, systematically evaluating 10 categories of methods through 33 types of progressively intensified real-world assumption violations and approximately 36 million causal discovery attempts. The study finds that different algorithms exhibit vastly different robustness profiles, and simple ensembles can further improve stability on both lag and summary graphs.

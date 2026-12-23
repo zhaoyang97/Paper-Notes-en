@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 062d05e743930156
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/h-gar_a_hierarchical_interaction_framework_via_goal-driven_observation-action_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/h-gar_a_hierarchical_interaction_framework_via_goal-driven_observation-action_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # H-GAR: A Hierarchical Interaction Framework via Goal-Driven Observation-Action Refinement for Robotic Manipulation
 
 **Conference**: AAAI2026 Oral  
 **arXiv**: [2511.17079](https://arxiv.org/abs/2511.17079)  
 **Code**: To be confirmed  
 **Area**: Robotics
-**Keywords**: robotic manipulation, goal-conditioned planning, observation-action interaction, diffusion policy, coarse-to-fine refinement
+**Keywords**: robotic manipulation, goal-conditioned planning, observation-action interaction, diffusion policy, coarse-to-fine refinement  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/h-gar_a_hierarchical_interaction_framework_via_goal-driven_observation-action_re/](https://en.papernotes.org/AAAI2026/robotics/h-gar_a_hierarchical_interaction_framework_via_goal-driven_observation-action_re/)  
 
 ## TL;DR
 

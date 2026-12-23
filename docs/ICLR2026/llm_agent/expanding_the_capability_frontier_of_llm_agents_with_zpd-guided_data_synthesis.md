@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4bc0a1307eb9b007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expanding the Capability Frontier of LLM Agents with ZPD-Guided Data Synthesis
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4bc0a1307eb9b007
 **Code**: To be confirmed  
 **Area**: LLM Agent / Data Synthesis  
 **Keywords**: Agent training data, Zone of Proximal Development (ZPD), Knowledge fusion, Self-evolving benchmark, Continued pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/](https://en.papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/)  
 
 ## TL;DR
 By adopting the "Zone of Proximal Development (ZPD)" theory from educational psychology, this work develops a data synthesis engine that precisely calibrates task difficulty to the model's capability boundary. It generates high-value agent data for continued pre-training and post-training, pushing a small 30B-A3B model to 28.6% on HLE, surpassing several closed-source deep-research agents.

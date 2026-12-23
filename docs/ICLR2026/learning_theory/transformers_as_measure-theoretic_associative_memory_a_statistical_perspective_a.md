@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4b025286754f39ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers as Measure-Theoretic Associative Memory: A Statistical Perspective and Minimax Optimality
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2JilrTRyhh](https://openreview.net/forum?id=2JilrTRyhh)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Transformer Theory  
-**Keywords**: Associative Memory, Measure Theory, Softmax Attention, Minimax Optimality, Generalization Bounds
+**Keywords**: Associative Memory, Measure Theory, Softmax Attention, Minimax Optimality, Generalization Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/](https://en.papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/)  
 
 ## TL;DR
 This paper re-models the "associative memory" of Transformers at the level of probability measures—where the context is a mixture of token distributions and attention is an integral operator acting on measures. It proves that a shallow (depth 2) "Measure-theoretic Transformer + MLP" trained via Empirical Risk Minimization (ERM) can learn the mapping of "recalling the distribution of relevant components and then predicting scalars." The generalization error converges at a sub-polynomial rate of $\exp(-\Theta((\log n)^{\alpha/(\alpha+1)}))$, and a minimax lower bound with a matching exponential term is provided, demonstrating that this convergence order is optimal.

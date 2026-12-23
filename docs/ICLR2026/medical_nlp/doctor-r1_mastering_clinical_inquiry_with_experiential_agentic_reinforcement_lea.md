@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9084ace2dceacdbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/doctor-r1_mastering_clinical_inquiry_with_experiential_agentic_reinforcement_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/doctor-r1_mastering_clinical_inquiry_with_experiential_agentic_reinforcement_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doctor-R1: Mastering Clinical Inquiry with Experiential Agentic Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vQGHTyL0Jw](https://openreview.net/forum?id=vQGHTyL0Jw)  
 **Code**: https://github.com/thu-unicorn/Doctor-R1  
 **Area**: Medical NLP / Agent / Reinforcement Learning  
-**Keywords**: Clinical Inquiry, Agentic RL, Multi-objective Reward, Experience Memory, GRPO
+**Keywords**: Clinical Inquiry, Agentic RL, Multi-objective Reward, Experience Memory, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/doctor-r1_mastering_clinical_inquiry_with_experiential_agentic_reinforcement_lea/](https://en.papernotes.org/ICLR2026/medical_nlp/doctor-r1_mastering_clinical_inquiry_with_experiential_agentic_reinforcement_lea/)  
 
 ## TL;DR
 Doctor-R1 models outpatient inquiry as a partially observable multi-turn decision-making process. By utilizing a "multi-agent interaction environment + two-level reward architecture + experience memory" for experiential agentic reinforcement learning, an 8B doctor agent learns to ask questions strategically and empathetically while maintaining diagnostic accuracy. It outperforms 32B open-source models and closed-source models like GPT-4.1 on HealthBench and MAQuE.

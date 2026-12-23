@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bd42c5f910f03395
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/how_many_different_outputs_can_a_transformer_generate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/how_many_different_outputs_can_a_transformer_generate/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Many Different Outputs Can a Transformer Generate?
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: bd42c5f910f03395
 **Code**: https://github.com/mario-michelessa/transformers_accessibility (Available)  
 **Area**: LLM / NLP Theoretical Analysis  
 **Keywords**: accessible sequences, packing number, embedding space geometry, copying / cramming, finite precision  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/how_many_different_outputs_can_a_transformer_generate/](https://en.papernotes.org/ICML2026/llm_nlp/how_many_different_outputs_can_a_transformer_generate/)  
 
 ## TL;DR
 Starting from two fundamental architectural facts—finite precision and bounded embedding support—this paper proves that any Transformer can only generate a finite number of "accessible sequences." It provides a tight upper bound where the length of accessible sequences grows linearly with prompt length, after which the proportion of accessible sequences decays exponentially at a rate of $1/|V|^n$. Experiments on Pythia, Qwen, Llama, and Gemma verify that the theoretical slope differs from the measured value by only 5–10x.

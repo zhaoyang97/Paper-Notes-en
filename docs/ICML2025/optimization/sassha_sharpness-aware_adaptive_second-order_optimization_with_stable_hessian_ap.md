@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 642a38d3caa66c55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/sassha_sharpness-aware_adaptive_second-order_optimization_with_stable_hessian_ap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/sassha_sharpness-aware_adaptive_second-order_optimization_with_stable_hessian_ap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sassha: Sharpness-aware Adaptive Second-order Optimization with Stable Hessian Approximation
 
 **Conference**: ICML2025  
 **arXiv**: [2502.18153](https://arxiv.org/abs/2502.18153)  
 **Code**: [GitHub](https://github.com/LOG-postech/Sassha)  
 **Area**: Optimization  
-**Keywords**: Second-order optimization, sharpness-aware minimization, Hessian approximation, generalization, loss landscape
+**Keywords**: Second-order optimization, sharpness-aware minimization, Hessian approximation, generalization, loss landscape  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/sassha_sharpness-aware_adaptive_second-order_optimization_with_stable_hessian_ap/](https://en.papernotes.org/ICML2025/optimization/sassha_sharpness-aware_adaptive_second-order_optimization_with_stable_hessian_ap/)  
 
 ## TL;DR
 

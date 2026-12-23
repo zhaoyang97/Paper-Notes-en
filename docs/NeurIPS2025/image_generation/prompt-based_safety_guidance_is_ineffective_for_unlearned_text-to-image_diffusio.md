@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8393019d20cd41a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/prompt-based_safety_guidance_is_ineffective_for_unlearned_text-to-image_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/prompt-based_safety_guidance_is_ineffective_for_unlearned_text-to-image_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-Based Safety Guidance Is Ineffective for Unlearned Text-to-Image Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04834](https://arxiv.org/abs/2511.04834)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Concept Unlearning, Safety Guidance, Negative Prompt, Concept Inversion, Text-to-Image Safety
+**Keywords**: Concept Unlearning, Safety Guidance, Negative Prompt, Concept Inversion, Text-to-Image Safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/prompt-based_safety_guidance_is_ineffective_for_unlearned_text-to-image_diffusio/](https://en.papernotes.org/NeurIPS2025/image_generation/prompt-based_safety_guidance_is_ineffective_for_unlearned_text-to-image_diffusio/)  
 
 ## TL;DR
 

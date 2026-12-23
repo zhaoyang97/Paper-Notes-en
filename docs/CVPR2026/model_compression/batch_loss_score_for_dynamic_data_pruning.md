@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 982d90fb09fcb094
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/batch_loss_score_for_dynamic_data_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/batch_loss_score_for_dynamic_data_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Batch Loss Score for Dynamic Data Pruning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04681](https://arxiv.org/abs/2604.04681)  
 **Code**: [https://github.com/mrazhou/BLS](https://github.com/mrazhou/BLS)  
 **Area**: Training Efficiency / Data Pruning  
-**Keywords**: dynamic data pruning, batch loss, EMA, training efficiency, sample importance
+**Keywords**: dynamic data pruning, batch loss, EMA, training efficiency, sample importance  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/batch_loss_score_for_dynamic_data_pruning/](https://en.papernotes.org/CVPR2026/model_compression/batch_loss_score_for_dynamic_data_pruning/)  
 
 ## TL;DR
 

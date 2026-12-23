@@ -15,6 +15,9 @@ content_hash: 4bae1ebeb5bfca27
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale
 
 **Conference**: ICLR 2027  
@@ -22,6 +25,7 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Ty1kT3NAss](https://openreview.net/forum?id=Ty1kT3NAss)  
 **Area**: Reasoning  
 **Keywords**: Multi-Token Prediction, Latent Multi-Hop Reasoning, Graph Search, Structural Annotation, Tokenization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/](https://en.papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/)  
 
 ## TL;DR
 This paper diagnoses two orthogonal root causes behind the ~50-node scaling wall when language models learn latent multi-hop shortest-path search on unseen graphs—supervision degradation under next-token prediction (NTP) and flaws in sequential graph tokenization—and combines Plackett-Luce multi-token prediction (PL-RITF) with a node-list suffix (+N) and structural annotation (STAN) to scale stable learning to 125 nodes (2.5x) in roughly 1/3 as many training steps without enlarging models or adding scratchpads.

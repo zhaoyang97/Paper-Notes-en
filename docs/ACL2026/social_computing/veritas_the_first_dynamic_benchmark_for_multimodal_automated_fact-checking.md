@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54adbd6a4bb1d3ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/veritas_the_first_dynamic_benchmark_for_multimodal_automated_fact-checking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/veritas_the_first_dynamic_benchmark_for_multimodal_automated_fact-checking/) for clean math rendering, diagrams, and cross-venue search.
+
 # VeriTaS: The First Dynamic Benchmark for Multimodal Automated Fact-Checking
 
 **Conference**: ACL2026 Oral  
 **arXiv**: [2601.08611](https://arxiv.org/abs/2601.08611)  
 **Code**: https://veritas.mai.informatik.tu-darmstadt.de  
 **Area**: Audio & Speech  
-**Keywords**: Multimodal Fact-Checking, Dynamic Benchmark, Data Leakage, ClaimReview, Fact-Checking Evaluation
+**Keywords**: Multimodal Fact-Checking, Dynamic Benchmark, Data Leakage, ClaimReview, Fact-Checking Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/veritas_the_first_dynamic_benchmark_for_multimodal_automated_fact-checking/](https://en.papernotes.org/ACL2026/social_computing/veritas_the_first_dynamic_benchmark_for_multimodal_automated_fact-checking/)  
 
 ## TL;DR
 VeriTaS utilizes a quarterly updated seven-stage automated pipeline to transform real-world multilingual image-text-video claims from professional fact-checking organizations into a standardized, interpretable, and evaluable multimodal fact-checking benchmark. It demonstrates that the strongest current multimodal models still fall significantly short of reliable AFC.

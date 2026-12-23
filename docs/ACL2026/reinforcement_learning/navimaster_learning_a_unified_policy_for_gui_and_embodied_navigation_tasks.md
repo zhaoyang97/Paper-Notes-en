@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84cc527de57d33f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # NaviMaster: Learning a Unified Policy for GUI and Embodied Navigation Tasks
 
 **Conference**: ACL2026  
 **arXiv**: [2508.02046](https://arxiv.org/abs/2508.02046)  
 **Code**: https://iron-boyy.github.io/navimaster-page/  
 **Area**: Reinforcement Learning / Multimodal Agents / GUI Navigation / Embodied Navigation  
-**Keywords**: Unified Navigation Policy, GUI Agent, Embodied Navigation, GRPO, Dense Reward
+**Keywords**: Unified Navigation Policy, GUI Agent, Embodied Navigation, GRPO, Dense Reward  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/](https://en.papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/)  
 
 ## TL;DR
 NaviMaster reformulates both GUI operations and embodied navigation into a unified MDP of "visual target localization + action execution." It trains a Qwen2.5-VL-7B policy using GRPO on mixed trajectories with distance-aware dense rewards, outperforming single-domain training and mainstream baselines in OOD GUI tasks, spatial affordance prediction, and ObjectNav.

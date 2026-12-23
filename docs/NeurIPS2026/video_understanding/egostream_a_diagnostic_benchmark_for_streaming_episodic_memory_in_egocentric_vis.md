@@ -13,13 +13,17 @@ tags:
   - "Answer Validity Window"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/egostream_a_diagnostic_benchmark_for_streaming_episodic_memory_in_egocentric_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/egostream_a_diagnostic_benchmark_for_streaming_episodic_memory_in_egocentric_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoStream: A Diagnostic Benchmark for Streaming Episodic Memory in Egocentric Vision
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.31557](https://arxiv.org/abs/2605.31557)  
 **Code**: [https://saroo25.github.io/Egostream/](https://saroo25.github.io/Egostream/)  
 **Area**: Video Understanding  
-**Keywords**: Egocentric Vision, Streaming Episodic Memory, Diagnostic Benchmark, KV-Cache Compression, Answer Validity Window
+**Keywords**: Egocentric Vision, Streaming Episodic Memory, Diagnostic Benchmark, KV-Cache Compression, Answer Validity Window  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/egostream_a_diagnostic_benchmark_for_streaming_episodic_memory_in_egocentric_vis/](https://en.papernotes.org/NeurIPS2026/video_understanding/egostream_a_diagnostic_benchmark_for_streaming_episodic_memory_in_egocentric_vis/)  
 
 ## TL;DR
 EgoStream introduces a diagnostic benchmark for streaming episodic memory in egocentric vision with an Answer Validity Window (AVW) to isolate genuine model forgetting from world-state changes, accompanied by a unified streaming MLLM framework evaluating key KV-cache memory policies across seven cognitive dimensions.

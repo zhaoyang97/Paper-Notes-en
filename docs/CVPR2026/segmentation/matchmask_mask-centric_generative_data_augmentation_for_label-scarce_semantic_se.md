@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d2cae05576550b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/matchmask_mask-centric_generative_data_augmentation_for_label-scarce_semantic_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/matchmask_mask-centric_generative_data_augmentation_for_label-scarce_semantic_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatchMask: Mask-Centric Generative Data Augmentation for Label-Scarce Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_MatchMask_Mask-Centric_Generative_Data_Augmentation_for_Label-Scarce_Semantic_Segmentation_CVPR_2026_paper.html)  
 **Code**: Available (The paper claims it has been open-sourced; see the original text for the link)  
 **Area**: Semantic Segmentation / Semi-supervised  
-**Keywords**: Generative Data Augmentation, mask-to-image, label scarcity, Diffusion Models, LoRA
+**Keywords**: Generative Data Augmentation, mask-to-image, label scarcity, Diffusion Models, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/matchmask_mask-centric_generative_data_augmentation_for_label-scarce_semantic_se/](https://en.papernotes.org/CVPR2026/segmentation/matchmask_mask-centric_generative_data_augmentation_for_label-scarce_semantic_se/)  
 
 ## TL;DR
 MatchMask utilizes only a tiny amount of labeled masks by first identifying a few key layers in the diffusion model responsible for spatial control via a "gradient probe." It then attaches a 0.7M parameter LoRA adapter to these layers for mask-to-image synthesis and employs "relative filtering" to eliminate misaligned noisy regions in the synthesized images. This significantly enhances semantic segmentation performance in label-scarce scenarios (e.g., +6.8% mIoU under VOC 1/8 labels).

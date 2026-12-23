@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00a3606f9dd7d407
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSR-Merge: Subspace Signal Routing for Training-Free LoRA Merging in Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.10617](https://arxiv.org/abs/2606.10617)  
 **Code**: https://github.com/nagara214/SSR-Merge  
 **Area**: Model Compression / LoRA Merging / Diffusion Models  
-**Keywords**: LoRA Merging, Training-free, Signal Routing, Subspace, Least Squares
+**Keywords**: LoRA Merging, Training-free, Signal Routing, Subspace, Least Squares  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/](https://en.papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/)  
 
 ## TL;DR
 The authors reconceptualize LoRA merging from "arithmetic in parameter space" to "routing internal signals within a unified subspace." By concatenating LoRAs along the rank dimension and inserting a router $R=\mathbf{Q}\mathbf{G}^{-1}$ constructed via second-order statistics (de-correlation + directional guidance), they achieve a solution theoretically equivalent to the Ordinary Least Squares (OLS) optimum. This method is training-free, supports streaming updates, has zero inference overhead, and significantly outperforms SOTA methods like TIES/DARE on FLUX.1-dev.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ba1f384d84f31474
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeanCache: From Instantaneous to Average Velocity for Accelerating Flow Matching Inference
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ba1f384d84f31474
 **Code**: [UnicomAI/MeanCache](https://github.com/UnicomAI/MeanCache)  
 **Area**: Image Generation / Diffusion Acceleration  
 **Keywords**: Flow Matching, Training-free Caching, Average Velocity, JVP, Trajectory Stable Scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/](https://en.papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/)  
 
 ## TL;DR
 MeanCache shifts the feature caching of diffusion/Flow Matching from an "instantaneous velocity" perspective to an "average interval velocity" perspective. It reconstructs smoother average velocities from instantaneous ones using cached Jacobian-Vector Products (JVP) and determines when to cache and how long to reuse via a budget-constrained "peak-suppression shortest path" scheduler. It achieves speedups of 4.12× on FLUX.1, 4.56× on Qwen-Image, and 3.59× on HunyuanVideo, with image quality superior to existing caching methods.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7654d724015ac7e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ecosplat_efficiency-controllable_feed-forward_3d_gaussian_splatting_from_multi-v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ecosplat_efficiency-controllable_feed-forward_3d_gaussian_splatting_from_multi-v/) for clean math rendering, diagrams, and cross-venue search.
+
 # EcoSplat: Efficiency-controllable Feed-forward 3D Gaussian Splatting from Multi-view Images
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7654d724015ac7e1
 **Code**: [Project Page](https://kaist-viclab.github.io/ecosplat-site/) (Code to be released)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Feed-forward 3DGS, Novel View Synthesis, Controllable Gaussian Count, Importance Ranking, Multi-view Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ecosplat_efficiency-controllable_feed-forward_3d_gaussian_splatting_from_multi-v/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ecosplat_efficiency-controllable_feed-forward_3d_gaussian_splatting_from_multi-v/)  
 
 ## TL;DR
 EcoSplat is the first "count-controllable" feed-forward 3D Gaussian Splatting framework. Given an arbitrary target primitive count $K$ at inference, it selects the $K$ most significant Gaussians via a single feed-forward pass. Under extreme constraints (RE10K 24-view, compressed to 5% primitives), it achieves a PSNR of 24.7, significantly outperforming existing feed-forward methods that rely on threshold-based pruning.

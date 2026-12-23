@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58f523cd4a04b149
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mimictalker_a_multimodal_interactive_and_memory-enhanced_framework_for_real-time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mimictalker_a_multimodal_interactive_and_memory-enhanced_framework_for_real-time/) for clean math rendering, diagrams, and cross-venue search.
+
 # MimicTalker: A Multimodal Interactive and Memory-Enhanced Framework for Real-Time Dyadic 3D Head Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MimicTalker_A_Multimodal_Interactive_and_Memory-Enhanced_Framework_for_Real-Time_Dyadic_CVPR_2026_paper.html)  
 **Code**: Project Page https://nuo1wang.github.io/MimicTalker (Code TBD)  
 **Area**: Human Understanding / Digital Humans / 3D Talking Head Generation  
-**Keywords**: Dyadic interactive head generation, Real-time, Multimodal, Semantic memory, Motion style consistency
+**Keywords**: Dyadic interactive head generation, Real-time, Multimodal, Semantic memory, Motion style consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mimictalker_a_multimodal_interactive_and_memory-enhanced_framework_for_real-time/](https://en.papernotes.org/CVPR2026/human_understanding/mimictalker_a_multimodal_interactive_and_memory-enhanced_framework_for_real-time/)  
 
 ## TL;DR
 MimicTalker focuses on 3D head motion generation for "real-time dyadic conversations." It employs frame-by-frame causal processing combined with Gated Multi-scale Memory (MICE) to achieve zero-latency perception of the interloutor. Intent and topic semantics extracted by an LLM are used for Semantics-augmented Dynamic Interaction (SDI) to modulate speaker features. Furthermore, a Semantics-guided Motion Style Memory (MSM), utilizing an "intent-as-key, style-as-value" external memory bank, maintains motion style consistency during long conversations. This allows for the generation of natural, coherent, and style-consistent real-time reactions across both 25-second short clips and 6-minute long dialogues, achieving 10%–30% improvements over methods like DualTalk on most metrics.

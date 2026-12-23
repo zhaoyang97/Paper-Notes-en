@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c7e19274ffcca48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Skill Token Training for Hierarchical Off-Dynamics Transfer
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=K4ngUOra9m](https://openreview.net/forum?id=K4ngUOra9m)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Offline Hierarchical RL / Cross-Dynamics Transfer  
-**Keywords**: off-dynamics transfer, offline hierarchical RL, skill tokens, masked Bellman, diffusion policy
+**Keywords**: off-dynamics transfer, offline hierarchical RL, skill tokens, masked Bellman, diffusion policy  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/](https://en.papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/)  
 
 ## TL;DR
 MSTT abstracts the condition where "structural changes in the environment render certain skills unexecutable" into a binary skill mask. It utilizes VQ-VAE to segment trajectories into discrete skill tokens, trains a "feasibility-aware" critic by simulating dynamics drift with random masks, and employs a diffusion trajectory generator for feasibility filtering. This allows for zero-shot transfer to new environments with structural changes using only a **single observation-only demonstration (without action labels)** from the target environment.

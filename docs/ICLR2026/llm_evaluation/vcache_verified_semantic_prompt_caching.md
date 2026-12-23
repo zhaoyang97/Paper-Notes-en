@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 173c6f506749d66d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/vcache_verified_semantic_prompt_caching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/vcache_verified_semantic_prompt_caching/) for clean math rendering, diagrams, and cross-venue search.
+
 # vCache: Verified Semantic Prompt Caching
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 173c6f506749d66d
 **Code**: [GitHub](https://github.com/vcache-project/vCache) | [Benchmarks](https://huggingface.co/vCache)  
 **Area**: LLM Evaluation  
 **Keywords**: Semantic Caching, LLM Inference Optimization, Error-Rate Guarantee, online learning, Per-Embedding Threshold  
-**Authors**: Luis Gaspar Schroeder, Aditya Desai, Alejandro Cuadron, Kyle Chu, Shu Liu, Mark Zhao, Stephan Krusche, Alfons Kemper, Matei Zaharia, Joseph E. Gonzalez (UC Berkeley, TU Munich, ETH Zurich, Stanford)
+**Authors**: Luis Gaspar Schroeder, Aditya Desai, Alejandro Cuadron, Kyle Chu, Shu Liu, Mark Zhao, Stephan Krusche, Alfons Kemper, Matei Zaharia, Joseph E. Gonzalez (UC Berkeley, TU Munich, ETH Zurich, Stanford)  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/vcache_verified_semantic_prompt_caching/](https://en.papernotes.org/ICLR2026/llm_evaluation/vcache_verified_semantic_prompt_caching/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cecd9f6fc8b14ae7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Artiverse: A Diverse and Physically Grounded Dataset for Articulated Objects
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Iliash_Artiverse_A_Diverse_and_Physically_Grounded_Dataset_for_Articulated_Objects_CVPR_2026_paper.html)  
 **Code**: Project Page https://3dlg-hcvc.github.io/artiverse/ (Data/Code to be released)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Articulated objects, 3D dataset, Semi-automatic annotation, Physical properties, Kinematic modeling
+**Keywords**: Articulated objects, 3D dataset, Semi-automatic annotation, Physical properties, Kinematic modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/](https://en.papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/)  
 
 ## TL;DR
 Artiverse employs a semi-automatic annotation pipeline—integrating few-shot segmentation, geometric reasoning, and multi-stage human verification—to filter 5,402 high-quality articulated objects (88 categories, 24,607 parts) from 10 static 3D repositories. It provides part-level annotations for functional semantics, articulated joints (including multi-DoF), and physical properties (material, mass, metric scale), reducing manual annotation time by over 30% while demonstrating significant value in part motion analysis, articulated object generation, and physical simulation tasks.

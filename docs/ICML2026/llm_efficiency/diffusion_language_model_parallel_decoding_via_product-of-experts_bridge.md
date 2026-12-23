@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2732746ba25ef8e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Language Model Parallel Decoding via Product-of-Experts Bridge
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08048](https://arxiv.org/abs/2606.08048)  
 **Code**: https://github.com/juntongshi48/poe-bridge  
 **Area**: LLM Efficiency / Diffusion Language Model Parallel Decoding  
-**Keywords**: Diffusion Language Models, Parallel Decoding, Product-of-Experts, Speculative Sampling, Importance Sampling
+**Keywords**: Diffusion Language Models, Parallel Decoding, Product-of-Experts, Speculative Sampling, Importance Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/](https://en.papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/)  
 
 ## TL;DR
 Diffusion Language Models (DLMs) enable parallel decoding but suffer from poor quality. Directly using Monte Carlo methods to correct DLM drafts toward an Autoregressive (AR) target is computationally expensive due to the massive distribution gap. This paper proposes PoE-Bridge, which inserts a Product-of-Experts intermediate bridge distribution between the DLM and AR models. This decomposes the difficult "DLM $\to$ AR" correction into two easier "DLM $\to$ PoE $\to$ AR" steps. Combined with mixed-temperature sampling and elastic rejection windows, it accelerates standard DLM decoding by up to 5$\times$ on mathematical reasoning and coding tasks while recovering at least 95% of AR accuracy.

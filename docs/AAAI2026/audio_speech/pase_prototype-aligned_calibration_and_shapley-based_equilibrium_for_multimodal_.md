@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ccf655a34787a221
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/pase_prototype-aligned_calibration_and_shapley-based_equilibrium_for_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/pase_prototype-aligned_calibration_and_shapley-based_equilibrium_for_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaSE: Prototype-aligned Calibration and Shapley-based Equilibrium for Multimodal Sentiment Analysis
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.17585](https://arxiv.org/abs/2511.17585)  
 **Code**: To be confirmed  
 **Area**: Audio & Speech  
-**Keywords**: multimodal sentiment analysis, modality competition, prototype alignment, Shapley value, optimal transport, gradient modulation
+**Keywords**: multimodal sentiment analysis, modality competition, prototype alignment, Shapley value, optimal transport, gradient modulation  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/pase_prototype-aligned_calibration_and_shapley-based_equilibrium_for_multimodal_/](https://en.papernotes.org/AAAI2026/audio_speech/pase_prototype-aligned_calibration_and_shapley-based_equilibrium_for_multimodal_/)  
 
 ## TL;DR
 

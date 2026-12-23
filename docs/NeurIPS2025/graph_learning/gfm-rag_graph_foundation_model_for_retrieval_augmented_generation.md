@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8e704107a352f7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/gfm-rag_graph_foundation_model_for_retrieval_augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/gfm-rag_graph_foundation_model_for_retrieval_augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01113](https://arxiv.org/abs/2502.01113)  
 **Code**: [https://github.com/rmanluo/gfm-rag](https://github.com/rmanluo/gfm-rag)  
 **Area**: Graph Learning / RAG / Knowledge Graphs
-**Keywords**: Graph Foundation Model, RAG, Knowledge Graph, Multi-hop Reasoning, GNN
+**Keywords**: Graph Foundation Model, RAG, Knowledge Graph, Multi-hop Reasoning, GNN  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/gfm-rag_graph_foundation_model_for_retrieval_augmented_generation/](https://en.papernotes.org/NeurIPS2025/graph_learning/gfm-rag_graph_foundation_model_for_retrieval_augmented_generation/)  
 
 ## TL;DR
 This paper proposes GFM-RAG, the first graph foundation model-driven retrieval-augmented generation framework, which performs single-pass multi-hop reasoning over knowledge graphs via a query-dependent GNN. With only 8M parameters, GFM-RAG achieves zero-shot generalization to unseen datasets and substantially outperforms state-of-the-art methods on multi-hop QA retrieval benchmarks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fb9945555ef79329
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/sensejudge_human-centric_preference-driven_judgment_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/sensejudge_human-centric_preference-driven_judgment_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # SenseJudge: Human-Centric Preference-Driven Judgment Framework
 
@@ -22,7 +25,8 @@ content_hash: fb9945555ef79329
 **arXiv**: [2606.03189](https://arxiv.org/abs/2606.03189)  
 **Code**: [GitHub](https://github.com/qiongrenpiqida/SenseJudge)  
 **Area**: Recommender Systems  
-**Keywords**: LLM Evaluation, Personalized Judgment, Preference-Driven, Multi-turn Conversation, Model Ranking
+**Keywords**: LLM Evaluation, Personalized Judgment, Preference-Driven, Multi-turn Conversation, Model Ranking  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/sensejudge_human-centric_preference-driven_judgment_framework/](https://en.papernotes.org/ACL2026/recommender/sensejudge_human-centric_preference-driven_judgment_framework/)  
 
 ## TL;DR
 This paper proposes SenseJudge, a customizable LLM judgment framework based on explicit human preferences, along with SenseBench, a real-world multi-turn conversation benchmark. In personalized judgment tasks, the framework achieves an average accuracy 16.08% higher than baselines, with model rankings consistent with real human rankings.

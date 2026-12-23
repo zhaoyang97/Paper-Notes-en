@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8a9529f9ef46f9f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/contrastive_prompting_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/contrastive_prompting_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Prompting Enhances Sentence Embeddings in LLMs through Inference-Time Steering
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 8a9529f9ef46f9f0
 **Code**: [GitHub](https://github.com/zifengcheng/CP)  
 **Area**: LLM/NLP  
 **Keywords**: sentence embedding, contrastive prompting, activation steering, inference-time, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/contrastive_prompting_embeddings/](https://en.papernotes.org/ACL2025/llm_nlp/contrastive_prompting_embeddings/)  
 
 ## TL;DR
 

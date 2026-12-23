@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0748c111579d4dde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/in-context_adaptation_to_concept_drift_for_learned_database_operations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/in-context_adaptation_to_concept_drift_for_learned_database_operations/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Adaptation to Concept Drift for Learned Database Operations
 
 **Conference**: ICML2025  
@@ -23,7 +26,8 @@ content_hash: 0748c111579d4dde
 **Affiliations**: Beijing Institute of Technology, National University of Singapore, Shanghai Jiao Tong University, Zhejiang University  
 **Code**: To be confirmed  
 **Area**: LLM Pre-training  
-**Keywords**: Concept Drift, in-context learning, Learned Database Operations, Online Adaptation, Bayesian Meta-Training
+**Keywords**: Concept Drift, in-context learning, Learned Database Operations, Online Adaptation, Bayesian Meta-Training  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/in-context_adaptation_to_concept_drift_for_learned_database_operations/](https://en.papernotes.org/ICML2025/llm_pretraining/in-context_adaptation_to_concept_drift_for_learned_database_operations/)  
 
 ## TL;DR
 

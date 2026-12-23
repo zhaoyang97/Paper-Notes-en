@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13757a593702c7fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Efficient Inference Attacks: Shadow Model Sharing via Mixture-of-Experts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13451](https://arxiv.org/abs/2510.13451)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Inference attacks, shadow models, mixture-of-experts, membership inference attack, privacy and security
+**Keywords**: Inference attacks, shadow models, mixture-of-experts, membership inference attack, privacy and security  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/](https://en.papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/)  
 
 ## TL;DR
 This paper proposes a Mixture-of-Experts (MoE)-based shadow model sharing framework that reduces the overall training cost of shadow models by sharing feature extraction layers across multiple inference attack tasks while training only lightweight task-specific expert modules, maintaining or improving attack performance.

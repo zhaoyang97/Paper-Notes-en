@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9abba5ba0ae7c3a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/active_measurement_efficient_estimation_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/active_measurement_efficient_estimation_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Measurement: Efficient Estimation at Scale
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.01372](https://arxiv.org/abs/2507.01372)  
 **Code**: [GitHub](https://github.com/cvl-umass/active-measurement)  
 **Area**: Scientific Measurement / Statistical Estimation
-**Keywords**: [Active Measurement, Adaptive Importance Sampling, Unbiased Estimation, Confidence Intervals, Human-AI Collaboration]
+**Keywords**: [Active Measurement, Adaptive Importance Sampling, Unbiased Estimation, Confidence Intervals, Human-AI Collaboration]  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/active_measurement_efficient_estimation_at_scale/](https://en.papernotes.org/NeurIPS2025/others/active_measurement_efficient_estimation_at_scale/)  
 
 ## TL;DR
 

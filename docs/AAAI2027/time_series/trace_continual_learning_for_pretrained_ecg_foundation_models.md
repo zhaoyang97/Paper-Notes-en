@@ -12,6 +12,9 @@ tags:
 content_hash: db01dd40c3d2af96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/trace_continual_learning_for_pretrained_ecg_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/trace_continual_learning_for_pretrained_ecg_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Continual Learning for Pretrained ECG Foundation Models
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: db01dd40c3d2af96
 **Code**: [https://github.com/IMLfsv/TRACE](https://github.com/IMLfsv/TRACE)  
 **Area**: Time Series  
 **Keywords**: ECG time series, multi-label classification, continual learning, analytic readout, multiscale waveforms  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/trace_continual_learning_for_pretrained_ecg_foundation_models/](https://en.papernotes.org/AAAI2027/time_series/trace_continual_learning_for_pretrained_ecg_foundation_models/)  
 
 ## TL;DR
 

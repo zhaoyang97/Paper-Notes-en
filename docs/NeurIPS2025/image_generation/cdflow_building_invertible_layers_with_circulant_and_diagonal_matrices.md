@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4da4a2680a52704c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/cdflow_building_invertible_layers_with_circulant_and_diagonal_matrices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/cdflow_building_invertible_layers_with_circulant_and_diagonal_matrices/) for clean math rendering, diagrams, and cross-venue search.
+
 # CDFlow: Building Invertible Layers with Circulant and Diagonal Matrices
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25323](https://arxiv.org/abs/2510.25323)  
 **Code**: To be confirmed  
 **Area**: Image Generation
-**Keywords**: Normalizing flows, circulant matrices, diagonal matrices, invertible linear layers, fast Fourier transform, density estimation
+**Keywords**: Normalizing flows, circulant matrices, diagonal matrices, invertible linear layers, fast Fourier transform, density estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/cdflow_building_invertible_layers_with_circulant_and_diagonal_matrices/](https://en.papernotes.org/NeurIPS2025/image_generation/cdflow_building_invertible_layers_with_circulant_and_diagonal_matrices/)  
 
 ## TL;DR
 

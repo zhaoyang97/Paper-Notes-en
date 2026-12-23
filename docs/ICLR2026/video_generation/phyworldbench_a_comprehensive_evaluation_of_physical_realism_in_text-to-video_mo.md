@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1ee7dd48c9da5c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # $PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rlZeILv3fm](https://openreview.net/forum?id=rlZeILv3fm)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Physical Realism Evaluation  
-**Keywords**: Text-to-Video Generation, Physical Realism, Benchmark, Multimodal Evaluation, Anti-Physics Scenes
+**Keywords**: Text-to-Video Generation, Physical Realism, Benchmark, Multimodal Evaluation, Anti-Physics Scenes  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/](https://en.papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/)  
 
 ## TL;DR
 PhyWorldBench constructs a large-scale benchmark covering 50 physical sub-phenomena, 1,050 prompts, and 12 mainstream text-to-video models. Using human evaluation and a context-aware MLLM evaluator system, it reveals significant shortcomings of current video generation models in realistic physics, complex interactions, and anti-physics instruction following.

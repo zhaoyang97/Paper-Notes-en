@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9a70e47a5fc33142
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # AQuA: Toward Strategic Response Generation for Ambiguous Visual Questions
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 9a70e47a5fc33142
 **Code**: [https://aqua-iclr2026.github.io/](https://aqua-iclr2026.github.io/)  
 **Area**: LLM (Other)  
 **Keywords**: ambiguity, VQA, response strategy, uncertainty handling, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/](https://en.papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/)  
 
 ## TL;DR
 The authors propose AQuA, the first VQA dataset (7.2K samples) with fine-grained ambiguity levels (4 levels), defining optimal response strategies for each level (Direct Answer/Inference/Enumeration/Request Clarification). The study finds that GPT-5 and Gemini are overconfident, consistently providing direct answers to ambiguous questions. Conversely, a 3B model trained via SFT+GRPO can surpass the strategy adaptation capabilities of closed-source large models.

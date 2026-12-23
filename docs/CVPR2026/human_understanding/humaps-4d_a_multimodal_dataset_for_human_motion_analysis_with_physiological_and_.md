@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78080e0ab7996f18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HUMAPS-4D: A Multimodal Dataset for HUman Motion Analysis with Physiological and Semantic informations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dabrowski_HUMAPS-4D_A_Multimodal_Dataset_for_HUman_Motion_Analysis_with_Physiological_CVPR_2026_paper.html)  
 **Code**: Dataset Homepage https://humaps4d.wp.imt.fr/ (Controlled access)  
 **Area**: Human Understanding / Multimodal Datasets  
-**Keywords**: Human Motion Analysis, Plantar Pressure, Wearable Sensing, Privacy Protection, Multimodal Dataset
+**Keywords**: Human Motion Analysis, Plantar Pressure, Wearable Sensing, Privacy Protection, Multimodal Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/](https://en.papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/)  
 
 ## TL;DR
 HUMAPS-4D is a large-scale human motion dataset that synchronizes optical motion capture, multi-view RGB, IMU, instrumented pressure insoles, surface electromyography (sEMG), anthropometry, and three-layer semantic annotations under a unified protocol (32 participants × 30 actions × 10 repetitions × 14 hours = 5.76 million frames). Its goal is to establish a rigorous benchmark for inferring full-body 3D poses/actions from physiological signals like plantar pressure without relying on cameras.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6f1df5b532ce668e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments
 
 **Conference**: ICLR 2026 (Oral)  
 **arXiv**: [2602.11964](https://arxiv.org/abs/2602.11964)  
 **Code**: Based on Agents Research Environments (ARE) platform, open source  
 **Area**: LLM Agent Evaluation  
-**Keywords**: LLM Agent, Dynamic Environment, Asynchronous Interaction, benchmark, Reinforcement Learning
+**Keywords**: LLM Agent, Dynamic Environment, Asynchronous Interaction, benchmark, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/](https://en.papernotes.org/ICLR2026/llm_agent/gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9541bac50d2a03b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Gaussian Transformer with Anisotropy-aware Sampling for Open Vocabulary Occupancy Prediction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mHFaflQv93](https://openreview.net/forum?id=mHFaflQv93)  
 **Code**: https://yanchi-3dv.github.io/PG-Occ  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Occupancy Prediction, Open Vocabulary, Gaussian Representation, Progressive Densification, Anisotropic Sampling
+**Keywords**: 3D Occupancy Prediction, Open Vocabulary, Gaussian Representation, Progressive Densification, Anisotropic Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/](https://en.papernotes.org/ICLR2026/autonomous_driving/progressive_gaussian_transformer_with_anisotropy-aware_sampling_for_open_vocabul/)  
 
 ## TL;DR
 PG-Occ represents driving scenes using a set of sparse 3D Gaussians with text-aligned features. It employs "Progressive Online Densification" to supplement Gaussians in under-reconstructed areas during inference, paired with "Anisotropy-aware Sampling" to adaptively extract features according to Gaussian shapes. This achieves a 14.3% mIoU improvement over the previous SOTA on the Occ3D-nuScenes open vocabulary occupancy prediction task.

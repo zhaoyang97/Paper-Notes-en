@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa878040c4ef639a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/on_discriminative_vs_generative_classifiers_rethinking_mllms_for_action_understa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/on_discriminative_vs_generative_classifiers_rethinking_mllms_for_action_understa/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Discriminative vs. Generative Classifiers: Rethinking MLLMs for Action Understanding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ppceQOZrAX](https://openreview.net/forum?id=ppceQOZrAX)  
 **Code**: https://github.com/pangzhan27/GAD  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: MLLM, Temporal Action Understanding, Discriminative Classifier, Generative Classifier, Semantic Overlap
+**Keywords**: MLLM, Temporal Action Understanding, Discriminative Classifier, Generative Classifier, Semantic Overlap  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/on_discriminative_vs_generative_classifiers_rethinking_mllms_for_action_understa/](https://en.papernotes.org/ICLR2026/multimodal_vlm/on_discriminative_vs_generative_classifiers_rethinking_mllms_for_action_understa/)  
 
 ## TL;DR
 The authors revisit the mainstream practice of treating MLLMs as generative classifiers that autoregressively output action labels. They identify semantic overlap caused by shared subwords in action labels as the root cause of low accuracy. Consequently, they transform MLLMs into discriminative classifiers using a learnable [CLS] token and introduce generative modeling as an auxiliary regularization. The proposed GAD (Generation-Assisted Discriminative) framework achieves higher accuracy across 5 datasets and 4 types of temporal action understanding tasks, with up to 3× inference acceleration.

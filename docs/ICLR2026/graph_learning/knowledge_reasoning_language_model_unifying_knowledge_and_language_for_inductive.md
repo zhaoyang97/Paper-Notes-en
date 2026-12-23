@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0d3dd30d7eb00956
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Reasoning Language Model: Unifying Knowledge and Language for Inductive Knowledge Graph Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0d3dd30d7eb00956
 **Code**: [https://github.com/lazyloafer/KRLM](https://github.com/lazyloafer/KRLM)  
 **Area**: Graph Learning / Knowledge Graph Reasoning / LLM  
 **Keywords**: Inductive Knowledge Graph Reasoning, Knowledge Graph Foundation Models, LLM, Knowledge Distortion, Knowledge Mutual Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/](https://en.papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/)  
 
 ## TL;DR
 KRLM unifies Knowledge Graph (KG) structural representations and LLM internal knowledge into a "Knowledge Reasoning Language" (KRL). Through a KRL tokenizer, a KRL attention layer with knowledge memory, and a structure-aware next-entity predictor, it suppresses "knowledge distortion" caused by sparse KG contexts and out-of-scope hallucinations in inductive KGR tasks.

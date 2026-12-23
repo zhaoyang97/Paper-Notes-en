@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b64f9ce98c508b8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.02533](https://arxiv.org/abs/2502.02533)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, prompt optimization, topology search, LLM Agent, automated design
+**Keywords**: Multi-agent systems, prompt optimization, topology search, LLM Agent, automated design  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_design_optimizing_agents_with_better_prompts_and_topologies/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: 2f07535c144a0850
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.473/)  
 **Code**: [https://github.com/cjj826/LongJudgeBench](https://github.com/cjj826/LongJudgeBench)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-a-Judge, Long-Form Output Evaluation, Meta-Evaluation Benchmark, LongJudgeBench, Evaluator Alignment
+**Keywords**: LLM-as-a-Judge, Long-Form Output Evaluation, Meta-Evaluation Benchmark, LongJudgeBench, Evaluator Alignment  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/](https://en.papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/)  
 
 ## TL;DR
 Tsinghua University and collaborating institutions introduce LongJudgeBench, the first meta-evaluation benchmark tailored for LLM-as-a-judge on long-form outputs averaging 9,249.7 tokens across five realistic scenarios, exposing a severe reliability gap, position biases, and superficial coverage illusions in current judges.

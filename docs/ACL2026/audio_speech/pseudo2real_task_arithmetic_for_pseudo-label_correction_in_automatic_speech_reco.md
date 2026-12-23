@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a53d34129f72d50b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/pseudo2real_task_arithmetic_for_pseudo-label_correction_in_automatic_speech_reco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/pseudo2real_task_arithmetic_for_pseudo-label_correction_in_automatic_speech_reco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pseudo2Real: Task Arithmetic for Pseudo-Label Correction in Automatic Speech Recognition
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.08047](https://arxiv.org/abs/2510.08047)  
 **Code**: None  
 **Area**: Speech Processing / Domain Adaptation  
-**Keywords**: Pseudo-Label Correction, Task Arithmetic, Parameter Space Correction, Accent Adaptation, Whisper
+**Keywords**: Pseudo-Label Correction, Task Arithmetic, Parameter Space Correction, Accent Adaptation, Whisper  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/pseudo2real_task_arithmetic_for_pseudo-label_correction_in_automatic_speech_reco/](https://en.papernotes.org/ACL2026/audio_speech/pseudo2real_task_arithmetic_for_pseudo-label_correction_in_automatic_speech_reco/)  
 
 ## TL;DR
 

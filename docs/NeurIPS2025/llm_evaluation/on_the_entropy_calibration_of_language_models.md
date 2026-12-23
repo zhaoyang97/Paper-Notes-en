@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b6c905fba216eb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Entropy Calibration of Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.11966](https://arxiv.org/abs/2511.11966)  
 **Code**: [GitHub](https://github.com/stevenxcao/entropy-calibration)  
 **Area**: LLM Evaluation
-**Keywords**: entropy calibration, error accumulation, scaling laws, distribution truncation, diversity-quality tradeoff
+**Keywords**: entropy calibration, error accumulation, scaling laws, distribution truncation, diversity-quality tradeoff  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/)  
 
 ## TL;DR
 This paper systematically investigates the entropy calibration of language models — whether the entropy of generated text matches the log loss on human text — and finds that due to the power-law nature of data distributions ($\alpha \approx 1$), error accumulation improves extremely slowly with model scale (scaling exponent $\approx -0.05$). The paper further provides a theoretical proof that entropy can be calibrated in polynomial time without sacrificing diversity.

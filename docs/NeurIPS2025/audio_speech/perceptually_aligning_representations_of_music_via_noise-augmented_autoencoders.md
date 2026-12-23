@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3b85f59f63de671
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/perceptually_aligning_representations_of_music_via_noise-augmented_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/perceptually_aligning_representations_of_music_via_noise-augmented_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceptually Aligning Representations of Music via Noise-Augmented Autoencoders
 
 **Conference**: NeurIPS 2025 (AI for Music Workshop)
 **arXiv**: [2511.05350](https://arxiv.org/abs/2511.05350)  
 **Code**: [https://github.com/CPJKU/pa-audioic](https://github.com/CPJKU/pa-audioic)  
 **Area**: Audio / Music Representation Learning
-**Keywords**: Perceptual Alignment, Noise-Augmented Autoencoder, Latent Diffusion, Music Surprisal, EEG Prediction
+**Keywords**: Perceptual Alignment, Noise-Augmented Autoencoder, Latent Diffusion, Music Surprisal, EEG Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/perceptually_aligning_representations_of_music_via_noise-augmented_autoencoders/](https://en.papernotes.org/NeurIPS2025/audio_speech/perceptually_aligning_representations_of_music_via_noise-augmented_autoencoders/)  
 
 ## TL;DR
 This paper demonstrates that applying noise augmentation to latent variables during autoencoder training, combined with a perceptual loss, induces a "perceptual hierarchy" in the encoding space — the most perceptually salient musical features (e.g., pitch) are encoded in the coarsest latent structures, while secondary features (e.g., timbral details) are encoded in finer structures. This alignment improves music surprisal estimation under latent diffusion decoding and enhances EEG brain response prediction.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ea71f8e9cfa184ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/craft_aligning_diffusion_models_with_finetuning_is_easier_than_you_think/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/craft_aligning_diffusion_models_with_finetuning_is_easier_than_you_think/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRAFT: Aligning Diffusion Models with Fine-Tuning Is Easier Than You Think
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ea71f8e9cfa184ab
 **Code**: None  
 **Area**: Image Generation / Diffusion Model Alignment  
 **Keywords**: Diffusion model alignment, Human preference, Combined Reward Filtering, Supervised Fine-Tuning, Data-efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/craft_aligning_diffusion_models_with_finetuning_is_easier_than_you_think/](https://en.papernotes.org/CVPR2026/image_generation/craft_aligning_diffusion_models_with_finetuning_is_easier_than_you_think/)  
 
 ## TL;DR
 

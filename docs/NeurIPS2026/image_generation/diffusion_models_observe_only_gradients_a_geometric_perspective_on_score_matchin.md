@@ -14,13 +14,17 @@ tags:
 content_hash: 4247f2d60d35a962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Models Observe Only Gradients: A Geometric Perspective on Score Matching Errors
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.06179](https://arxiv.org/abs/2606.06179)  
 **OpenReview**: [https://openreview.net/forum?id=ZfRxNzTSSZ](https://openreview.net/forum?id=ZfRxNzTSSZ)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Score Matching Errors, Helmholtz-Hodge Decomposition, Fokker-Planck Equation, KL Divergence Bound
+**Keywords**: Diffusion Models, Score Matching Errors, Helmholtz-Hodge Decomposition, Fokker-Planck Equation, KL Divergence Bound  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/)  
 
 ## TL;DR
 By applying a weighted Helmholtz-Hodge decomposition to score matching errors, this paper proves that only the gradient component affects reverse marginal Fokker-Planck dynamics while the solenoidal component is structurally invisible, thereby deriving a strictly tighter KL divergence upper bound and a sample-free dual Sobolev estimator that correlates substantially better with image generation quality (FID).

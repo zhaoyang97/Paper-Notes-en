@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8791a3286dfd9b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws for Diffusion Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T985gm4sDA](https://openreview.net/forum?id=T985gm4sDA)  
 **Code**: None  
 **Area**: Diffusion Models / Text-to-Image Generation / Scaling Law  
-**Keywords**: Diffusion Transformer, Scaling Law, Compute-optimal, isoFLOP, FID Prediction
+**Keywords**: Diffusion Transformer, Scaling Law, Compute-optimal, isoFLOP, FID Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/](https://en.papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/)  
 
 ## TL;DR
 This paper systematically trains Diffusion Transformers (DiT) within a compute budget range of 1e17 to 6e18 FLOPs, fitting the first explicit scaling laws for DiT—where pre-training loss follows a power law relationship with compute. This enables precise prediction of optimal model size, data volume, and final generation quality (FID) for a given compute budget, and demonstrates that these power laws can extrapolate to 1.5e21 FLOPs and transfer across datasets.

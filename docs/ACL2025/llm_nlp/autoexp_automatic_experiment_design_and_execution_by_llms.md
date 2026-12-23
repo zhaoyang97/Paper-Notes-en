@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 259ccba795798d7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/autoexp_automatic_experiment_design_and_execution_by_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/autoexp_automatic_experiment_design_and_execution_by_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoExp: Automatic Experiment Design and Execution by LLMs
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Automatic experiment design, LLM Agent, Experiment execution, Scientific research automation, Code generation
+**Keywords**: Automatic experiment design, LLM Agent, Experiment execution, Scientific research automation, Code generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/autoexp_automatic_experiment_design_and_execution_by_llms/](https://en.papernotes.org/ACL2025/llm_nlp/autoexp_automatic_experiment_design_and_execution_by_llms/)  
 
 ## TL;DR
 This paper proposes the AutoExp framework, which leverages LLMs as intelligent agents to automatically complete the entire workflow of NLP experiments—from research question analysis, experimental design, and code generation/execution to result analysis and interpretation. It demonstrates the feasibility and limitations of LLM-based automated scientific experimentation across multiple standard NLP research scenarios.

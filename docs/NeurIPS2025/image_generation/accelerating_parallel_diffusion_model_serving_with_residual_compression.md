@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a16978aa47d06664
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Parallel Diffusion Model Serving with Residual Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.17511](https://arxiv.org/abs/2507.17511)  
 **Code**: [GitHub](https://github.com/Cobalt-27/CompactFusion)  
 **Area**: Diffusion Models / System Optimization / Model Serving
-**Keywords**: parallel inference, communication compression, residual compression, diffusion model serving, sequence parallelism
+**Keywords**: parallel inference, communication compression, residual compression, diffusion model serving, sequence parallelism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/](https://en.papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/)  
 
 ## TL;DR
 This paper proposes CompactFusion, a framework that eliminates communication redundancy in parallel diffusion inference via residual compression—transmitting only the activation differences between adjacent denoising steps rather than full activations. It achieves a 3.0× speedup on 4×L20 GPUs with generation quality significantly superior to DistriFusion, a 6.7× speedup under simulated Ethernet bandwidth, and maintains better quality than DistriFusion even at 100× compression.

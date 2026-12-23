@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 85448d8356290732
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expert Merging in Sparse Mixture of Experts with Nash Bargaining
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 85448d8356290732
 **Code**: [https://github.com/anh147/NAMEx](https://github.com/anh147/NAMEx)  
 **Area**: LLM Efficiency / Sparse MoE / Expert Merging  
 **Keywords**: Sparse MoE, Expert Merging, Nash Bargaining, Game Theory, Complex Momentum, CAMEx  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/](https://en.papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/)  
 
 ## TL;DR
 The authors reinterpret "expert merging" in Sparse MoE as a cooperative-competitive game between experts. They derive the merging coefficients for each expert from first principles using the Nash Bargaining Solution (NBS) and incorporate complex momentum to accelerate cross-layer propagation. This results in NAMEx, a unified framework that replaces the heuristic weighting used in CAMEx.

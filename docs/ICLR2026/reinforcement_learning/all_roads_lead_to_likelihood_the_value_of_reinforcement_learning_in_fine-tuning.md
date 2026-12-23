@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 852011d7d2ab3a3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 852011d7d2ab3a3a
 **Code**: To be released  
 **Area**: Reinforcement Learning / Language Model Preference Tuning  
 **Keywords**: RLHF, Preference Optimization, DPO, Reward Model, Generation-Verification Gap  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/)  
 
 ## TL;DR
 This paper explains why the "two-stage reward model + online RL" approach in language model fine-tuning often outperforms direct offline maximum likelihood from the perspectives of information geometry, controlled experiments, and complexity intuition. The core conclusion is that the value of RL lies not in creating new information, but in using an easier-to-learn verifier to constrain policy search to a small class of generators induced by simple rewards.

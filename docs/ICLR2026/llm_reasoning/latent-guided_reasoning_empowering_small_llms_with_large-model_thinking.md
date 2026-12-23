@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5177d48a8567f6e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent-Guided Reasoning: Empowering Small LLMs with Large-Model Thinking
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5177d48a8567f6e8
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Reasoning Distillation / Efficient Inference  
 **Keywords**: Latent Guidance, Cognitive Distillation, Decoupled Cognitive Planning, Small Model Reasoning, Information-Theoretic Training Objectives  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/](https://en.papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/)  
 
 ## TL;DR
 The proposed method allows a large model to handle "cognitive planning" by compressing problem-solving strategies into a few latent guidance vectors. These vectors are then passed to a small model responsible for "linguistic realization" to generate reasoning chains. This approach outfits small models with the thinking capabilities of large models, pushing the reasoning performance-cost trade-off to a new equilibrium.

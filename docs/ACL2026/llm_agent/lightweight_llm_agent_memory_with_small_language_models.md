@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 935b40e5b6c89128
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/lightweight_llm_agent_memory_with_small_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/lightweight_llm_agent_memory_with_small_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lightweight LLM Agent Memory with Small Language Models
 
 **Conference**: ACL 2024 (Assuming 2026 is a typo in source or futuristic placeholder)
 **arXiv**: [2604.07798](https://arxiv.org/abs/2604.07798)  
 **Code**: None  
 **Area**: LLM Agent / Memory Systems  
-**Keywords**: Agent Memory, Small Language Models, Lightweight Retrieval, Online-Offline Decoupling, Long-term Dialogue
+**Keywords**: Agent Memory, Small Language Models, Lightweight Retrieval, Online-Offline Decoupling, Long-term Dialogue  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/lightweight_llm_agent_memory_with_small_language_models/](https://en.papernotes.org/ACL2026/llm_agent/lightweight_llm_agent_memory_with_small_language_models/)  
 
 ## TL;DR
 

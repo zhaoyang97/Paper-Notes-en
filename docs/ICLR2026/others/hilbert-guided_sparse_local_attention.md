@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6d0b37175ecdd241
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hilbert-Guided Sparse Local Attention
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.05832](https://arxiv.org/abs/2511.05832)  
 **Code**: [GitHub](https://github.com/Yunge6666/Hilbert-Local-Attention)  
 **Area**: Efficient Transformer/Attention Mechanisms  
-**Keywords**: Hilbert curve, Local attention, Block sparsity, FlexAttention, Vision Transformer
+**Keywords**: Hilbert curve, Local attention, Block sparsity, FlexAttention, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/](https://en.papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/)  
 
 ## TL;DR
 Hilbert space-filling curves are utilized to reorder 2D image tokens into 1D sequences that preserve spatial proximity. This significantly increases the block sparsity ratio of local attention (improving the empty block ratio from 87.5% to 96.9%). Combined with FlexAttention, it achieves a 4x speedup for window attention and an 18x speedup for sliding attention with minimal accuracy loss.

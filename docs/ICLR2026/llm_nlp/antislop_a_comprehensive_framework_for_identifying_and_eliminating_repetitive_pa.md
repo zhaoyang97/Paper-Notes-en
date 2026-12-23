@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61bb6808989be9b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Antislop: A Comprehensive Framework for Identifying and Eliminating Repetitive Patterns in Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gLcyM1khyp](https://openreview.net/forum?id=gLcyM1khyp)  
 **Code**: https://github.com/sam-paech/auto-antislop (MIT)  
 **Area**: LLM (Other)  
-**Keywords**: Slop suppression, Backtracking sampling, Preference optimization, Creative writing, Lexical diversity
+**Keywords**: Slop suppression, Backtracking sampling, Preference optimization, Creative writing, Lexical diversity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/](https://en.papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/)  
 
 ## TL;DR
 Antislop treats "AI-typical repetitive phrases (slop) in LLM generation" as quantifiable, locatable, and erasable objects. It first maps model-specific "slop fingerprints" using frequency ratio statistics, then utilizes an inference-time backtracking sampler to precisely suppress these patterns. Finally, it automatically converts the sampler's interception records into preference data for the newly proposed FTPO fine-tuning, permanently welding the suppression capability into the weights—achieving a 90% reduction in slop with almost no performance degradation on GSM8K/MMLU/Creative Writing.

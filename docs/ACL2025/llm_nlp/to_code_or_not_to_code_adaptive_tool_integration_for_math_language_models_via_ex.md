@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cf5d974c6e09bb4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Code or not to Code? Adaptive Tool Integration for Math Language Models via Expectation-Maximization
 
 **Conference**: ACL2025  
 **arXiv**: [2502.00691](https://arxiv.org/abs/2502.00691)  
 **Code**: [HaozheH3/AutoCode](https://github.com/HaozheH3/AutoCode)  
 **Area**: LLM/NLP  
-**Keywords**: Mathematical Reasoning, Tool Integration, Metacognition, EM Algorithm, Reinforcement Learning, Code Generation
+**Keywords**: Mathematical Reasoning, Tool Integration, Metacognition, EM Algorithm, Reinforcement Learning, Code Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/](https://en.papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/)  
 
 ## TL;DR
 This work proposes AutoCode, an EM-framework-based method that enables mathematical LLMs to autonomously decide when to use code tools to assist reasoning. By guiding the exploration of high-potential code-triggering decisions in the E-step and optimizing via offline RL in the M-step, a 7B model achieves an $11\%+$ improvement on MATH500.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d114d9ee6dda90e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/motionshot_adaptive_motion_transfer_across_arbitrary_objects_for_text-to-video_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/motionshot_adaptive_motion_transfer_across_arbitrary_objects_for_text-to-video_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionShot: Adaptive Motion Transfer across Arbitrary Objects for Text-to-Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.16310](https://arxiv.org/abs/2507.16310)  
 **Code**: [Project Page](https://motionshot.github.io/)  
 **Area**: Video Generation
-**Keywords**: motion transfer, text-to-video, training-free, TPS warping, temporal attention guidance
+**Keywords**: motion transfer, text-to-video, training-free, TPS warping, temporal attention guidance  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/motionshot_adaptive_motion_transfer_across_arbitrary_objects_for_text-to-video_g/](https://en.papernotes.org/ICCV2025/video_generation/motionshot_adaptive_motion_transfer_across_arbitrary_objects_for_text-to-video_g/)  
 
 ## TL;DR
 

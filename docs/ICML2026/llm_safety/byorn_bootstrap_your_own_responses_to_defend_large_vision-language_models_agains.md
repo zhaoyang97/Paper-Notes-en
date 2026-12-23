@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60d70083817512ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/byorn_bootstrap_your_own_responses_to_defend_large_vision-language_models_agains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/byorn_bootstrap_your_own_responses_to_defend_large_vision-language_models_agains/) for clean math rendering, diagrams, and cross-venue search.
+
 # BYORn: Bootstrap Your Own Responses to Defend Large Vision-Language Models Against Backdoor Attacks
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02947](https://arxiv.org/abs/2606.02947)  
 **Code**: https://github.com/ivansabolic/BYORn  
 **Area**: Safety  
-**Keywords**: Backdoor Defense, Vision-Language Models, Robust Fine-tuning, Response Bootstrapping, Data Poisoning
+**Keywords**: Backdoor Defense, Vision-Language Models, Robust Fine-tuning, Response Bootstrapping, Data Poisoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/byorn_bootstrap_your_own_responses_to_defend_large_vision-language_models_agains/](https://en.papernotes.org/ICML2026/llm_safety/byorn_bootstrap_your_own_responses_to_defend_large_vision-language_models_agains/)  
 
 ## TL;DR
 

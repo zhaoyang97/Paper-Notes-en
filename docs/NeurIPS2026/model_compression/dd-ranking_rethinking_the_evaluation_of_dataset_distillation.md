@@ -14,13 +14,17 @@ tags:
   - "Intrinsic Informativeness"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DD-Ranking: Rethinking the Evaluation of Dataset Distillation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.13300](https://arxiv.org/abs/2505.13300)  
 **Code**: [https://github.com/NUS-HPC-AI-Lab/DD-Ranking.git](https://github.com/NUS-HPC-AI-Lab/DD-Ranking.git)  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, Evaluation Benchmark, Soft Labels, Data Augmentation, Intrinsic Informativeness
+**Keywords**: Dataset Distillation, Evaluation Benchmark, Soft Labels, Data Augmentation, Intrinsic Informativeness  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/](https://en.papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/)  
 
 ## TL;DR
 Uncovering how soft labels and aggressive data augmentations inflate test accuracy in dataset distillation (DD), DD-Ranking establishes a unified evaluation benchmark with Label-Robust Score (LRS) and Augmentation-Robust Score (ARS) to reveal that synthetic images often underperform naive random sampling.

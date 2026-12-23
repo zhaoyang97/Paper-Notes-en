@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e781cb23177c4eb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconsidering LLM Uncertainty Estimation Methods in the Wild
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: e781cb23177c4eb0
 **Code**: [GitHub](https://github.com/duygunuryldz/uncertainty_in_the_wild)  
 **Area**: LLM/NLP  
 **Keywords**: Uncertainty Estimation, Hallucination Detection, Threshold Sensitivity, Adversarial Robustness, Long-form Text Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/](https://en.papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/)  
 
 ## TL;DR
 This paper systematically investigates four major challenges (threshold selection sensitivity, query transformation robustness, applicability to long-form text generation, and multi-score ensemble strategies) faced by 19 LLM uncertainty estimation methods during practical deployment, revealing significant limitations of existing methods in real-world scenarios and proposing ensemble strategies as a practical direction for improvement.

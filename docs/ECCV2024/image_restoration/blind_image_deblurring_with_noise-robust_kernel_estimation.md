@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 60dda3cc30cc36e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blind Image Deblurring with Noise-Robust Kernel Estimation
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/csleemooo/BD_noise_robust_kernel_estimation](https://github.com/csleemooo/BD_noise_robust_kernel_estimation)  
 **Area**: Image Restoration / Image Deblurring  
-**Keywords**: Blind Deblurring, Noise-Robust, Kernel Estimation, Deep Image Prior, Inverse Problems
+**Keywords**: Blind Deblurring, Noise-Robust, Kernel Estimation, Deep Image Prior, Inverse Problems  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/](https://en.papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/)  
 
 ## TL;DR
 

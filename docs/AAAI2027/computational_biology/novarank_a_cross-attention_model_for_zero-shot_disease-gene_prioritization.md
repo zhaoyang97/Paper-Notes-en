@@ -12,12 +12,16 @@ tags:
 content_hash: d789dab0308886d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/) for clean math rendering, diagrams, and cross-venue search.
+
 # NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
 **arXiv**: [2612.06905](https://arxiv.org/abs/2612.06905)  
 **Area**: Computational Biology  
 **Keywords**: gene prioritization, zero-shot, cross-attention, positive-unlabeled learning  
+**Web**: [https://en.papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/](https://en.papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/)  
 
 ## TL;DR
 

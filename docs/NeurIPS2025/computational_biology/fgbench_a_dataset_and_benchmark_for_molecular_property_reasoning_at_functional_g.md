@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5eeb0269f8c623d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/fgbench_a_dataset_and_benchmark_for_molecular_property_reasoning_at_functional_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/fgbench_a_dataset_and_benchmark_for_molecular_property_reasoning_at_functional_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # FGBench: A Dataset and Benchmark for Molecular Property Reasoning at Functional Group-Level in Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.01055](https://arxiv.org/abs/2508.01055)  
 **Code**: [https://github.com/xuanliugit/FGBench](https://github.com/xuanliugit/FGBench)  
 **Area**: Medical Imaging
-**Keywords**: Functional Groups, Molecular Property Reasoning, Chemistry Benchmark, Structure-Activity Relationship, LLM Reasoning
+**Keywords**: Functional Groups, Molecular Property Reasoning, Chemistry Benchmark, Structure-Activity Relationship, LLM Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/fgbench_a_dataset_and_benchmark_for_molecular_property_reasoning_at_functional_g/](https://en.papernotes.org/NeurIPS2025/computational_biology/fgbench_a_dataset_and_benchmark_for_molecular_property_reasoning_at_functional_g/)  
 
 ## TL;DR
 

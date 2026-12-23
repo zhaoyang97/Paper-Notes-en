@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8378ee6463d6f4c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-speaker Attention Alignment for Multimodal Social Interaction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_Multi-speaker_Attention_Alignment_for_Multimodal_Social_Interaction_CVPR_2026_paper.html)  
 **Code**: https://github.com/ut-vision/SocialInteraction  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Multi-party Social Understanding, Cross-modal Attention, Speaker Alignment, Training-free Intervention, MLLM
+**Keywords**: Multi-party Social Understanding, Cross-modal Attention, Speaker Alignment, Training-free Intervention, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/)  
 
 ## TL;DR
 This paper discovers that Multimodal Large Language Models (MLLMs) suffer from severe cross-modal attention misalignment between "speaker text tokens and their corresponding visual regions" in multi-speaker dialogue scenarios. It proposes a **parameter-free and architecture-agnostic** attention alignment method: first, dynamically selecting attention heads responsible for visual grounding, then injecting an adaptive bias calculated from speaker positions into these heads to "weld" the visual features and dialogue of the same speaker together. This achieves an average improvement of 2~3% across three MLLMs and three datasets, setting new SOTA records.

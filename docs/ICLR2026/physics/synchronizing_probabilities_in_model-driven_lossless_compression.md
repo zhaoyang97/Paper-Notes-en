@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdf93b95d3535c7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synchronizing Probabilities in Model-Driven Lossless Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nGzYkW4FSB](https://openreview.net/forum?id=nGzYkW4FSB)  
 **Code**: None  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Lossless compression, Arithmetic coding, Model-driven compression, Prediction mismatch, Non-determinism
+**Keywords**: Lossless compression, Arithmetic coding, Model-driven compression, Prediction mismatch, Non-determinism  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/](https://en.papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/)  
 
 ## TL;DR
 To address the fatal issue in LLM-driven lossless compression where prediction probabilities must be bit-level identical across encoder and decoder to avoid "cascading collapse," this paper proposes PMATIC—an alternative to arithmetic coding that quantizes bit probabilities into bins and uses low-entropy helper bits to synchronize both ends on the same quantized probability. PMATIC tolerates bounded prediction mismatches, theoretically guarantees correct decoding, and achieves perfect restoration under real-world cross-machine non-determinism while maintaining compression rates significantly superior to traditional tools like gzip and cmix.

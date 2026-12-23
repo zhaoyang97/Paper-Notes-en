@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2050eedc15c0553
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/pay_attention_to_ctc_fast_and_robust_pseudo-labelling_for_unified_speech_recogni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/pay_attention_to_ctc_fast_and_robust_pseudo-labelling_for_unified_speech_recogni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pay Attention to CTC: Fast and Robust Pseudo-Labelling for Unified Speech Recognition
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.19316](https://arxiv.org/abs/2602.19316)  
 **Code**: None (Extended based on USR framework)  
 **Area**: Audio and Speech  
-**Keywords**: Unified Speech Recognition, CTC, Pseudo-labelling, AVSR, Out-of-Distribution Robustness
+**Keywords**: Unified Speech Recognition, CTC, Pseudo-labelling, AVSR, Out-of-Distribution Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/pay_attention_to_ctc_fast_and_robust_pseudo-labelling_for_unified_speech_recogni/](https://en.papernotes.org/ICLR2026/audio_speech/pay_attention_to_ctc_fast_and_robust_pseudo-labelling_for_unified_speech_recogni/)  
 
 ## TL;DR
 

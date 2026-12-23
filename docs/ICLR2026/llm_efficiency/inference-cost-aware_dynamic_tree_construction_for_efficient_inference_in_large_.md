@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 507d4f14388e600f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Cost-Aware Dynamic Tree Construction for Efficient Inference in Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 507d4f14388e600f
 **Code**: [https://github.com/EAGLE-Research/sglang-eagle4](https://github.com/EAGLE-Research/sglang-eagle4)  
 **Area**: LLM Efficient Inference / Speculative Decoding  
 **Keywords**: Speculative Decoding, Dynamic Draft Tree, Inference-Cost-Aware, EAGLE, Batch Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/](https://en.papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/)  
 
 ## TL;DR
 CAST introduces the overlooked system variable of "inference cost" (GPU model, batch size) into the dynamic draft tree construction of EAGLE-2/3. By modeling tree width, depth, and the number of verification tokens as a utility maximization problem of "acceptance gain vs. inference cost," it achieves slight improvements in single-sample scenarios and significant gains in batch scenarios over existing SOTA, reaching up to 5.2× acceleration.

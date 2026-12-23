@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2a6896baa3458bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/image_generation_diversity_issues_and_how_to_tame_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/image_generation_diversity_issues_and_how_to_tame_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Generation Diversity Issues and How to Tame Them
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16171](https://arxiv.org/abs/2411.16171)  
 **Code**: [https://github.com/MischaD/beyondfid](https://github.com/MischaD/beyondfid)  
 **Area**: Diffusion Models / Image Generation Evaluation  
-**Keywords**: Generation Diversity, Image Retrieval Score, Diffusion Model Evaluation, Diversity-Aware Generation, Feature Extractor Evaluation
+**Keywords**: Generation Diversity, Image Retrieval Score, Diffusion Model Evaluation, Diversity-Aware Generation, Feature Extractor Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/image_generation_diversity_issues_and_how_to_tame_them/](https://en.papernotes.org/CVPR2025/image_generation/image_generation_diversity_issues_and_how_to_tame_them/)  
 
 ## TL;DR
 

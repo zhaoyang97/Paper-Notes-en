@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13a1411e5d192379
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/when_vision-language_models_judge_without_seeing_exposing_informativeness_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/when_vision-language_models_judge_without_seeing_exposing_informativeness_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Vision-Language Models Judge Without Seeing: Exposing Informativeness Bias
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17768](https://arxiv.org/abs/2604.17768)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: VLM-as-a-Judge, Informativeness Bias, Image Anchoring, Evaluation Reliability, Multimodal Evaluation
+**Keywords**: VLM-as-a-Judge, Informativeness Bias, Image Anchoring, Evaluation Reliability, Multimodal Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/when_vision-language_models_judge_without_seeing_exposing_informativeness_bias/](https://en.papernotes.org/ACL2026/llm_evaluation/when_vision-language_models_judge_without_seeing_exposing_informativeness_bias/)  
 
 ## TL;DR
 

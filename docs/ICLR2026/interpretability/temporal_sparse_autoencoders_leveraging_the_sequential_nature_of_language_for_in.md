@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: aa7e5f21d3a0e510
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Sparse Autoencoders: Leveraging the Sequential Nature of Language for Interpretability
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2511.05541](https://arxiv.org/abs/2511.05541)  
 **Code**: [github.com/AI4LIFE-GROUP/temporal-saes](https://github.com/AI4LIFE-GROUP/temporal-saes)  
 **Area**: Model Compression / Interpretability  
-**Keywords**: Sparse Autoencoders, Temporal Consistency, Semantic Disentanglement, Contrastive Learning, Interpretability
+**Keywords**: Sparse Autoencoders, Temporal Consistency, Semantic Disentanglement, Contrastive Learning, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/](https://en.papernotes.org/ICLR2026/interpretability/temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/)  
 
 ## TL;DR
 

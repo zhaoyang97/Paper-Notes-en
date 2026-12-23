@@ -14,6 +14,9 @@ tags:
 content_hash: 6879ce38403aa9bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/) for clean math rendering, diagrams, and cross-venue search.
+
 # Amortized Linear-time Exact Shapley Value for Product-Kernel Methods
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 6879ce38403aa9bd
 **Code**: [https://anonymous.4open.science/r/PKeX-Shapley-B1C0/](https://anonymous.4open.science/r/PKeX-Shapley-B1C0/)  
 **Area**: Interpretability  
 **Keywords**: Shapley values, product-kernel methods, elementary symmetric polynomials, interpretability, statistical discrepancy attribution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/](https://en.papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/)  
 
 ## TL;DR
 

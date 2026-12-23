@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd4f51142213c61f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/parallax_to_align_them_all_an_omniparallax_attention_mechanism_for_distributed_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/parallax_to_align_them_all_an_omniparallax_attention_mechanism_for_distributed_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallax to Align Them All: An OmniParallax Attention Mechanism for Distributed Multi-View Image Compression
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.03615](https://arxiv.org/abs/2603.03615)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Multi-view image compression, distributed coding, parallax attention, feature fusion, entropy model
+**Keywords**: Multi-view image compression, distributed coding, parallax attention, feature fusion, entropy model  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/parallax_to_align_them_all_an_omniparallax_attention_mechanism_for_distributed_m/](https://en.papernotes.org/CVPR2026/model_compression/parallax_to_align_them_all_an_omniparallax_attention_mechanism_for_distributed_m/)  
 
 ## TL;DR
 

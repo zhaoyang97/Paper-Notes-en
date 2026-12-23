@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 07109b3bc1ab3b22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmotiCrafter: Text-to-Emotional-Image Generation based on Valence-Arousal Model
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 07109b3bc1ab3b22
 - **Code**: [https://github.com/idvxlab/EmotiCrafter](https://github.com/idvxlab/EmotiCrafter)
 - **Area**: Image Generation / Affective Computing
 - **Keywords**: emotional image generation, valence-arousal, SDXL, continuous emotion, cross-attention injection
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/](https://en.papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/)
 
 ## TL;DR
 

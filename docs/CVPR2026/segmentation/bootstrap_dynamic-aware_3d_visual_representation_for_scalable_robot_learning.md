@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 63105549409f9fe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AFRO: Bootstrap Dynamic-Aware 3D Visual Representation for Scalable Robot Learning
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: 63105549409f9fe2
 **Code**: [Project Page](https://kolakivy.github.io/AFRO/)  
 **Area**: Image Segmentation  
 **Keywords**: 3D representation learning, dynamic-aware, inverse dynamics model, forward dynamics model, diffusion Transformer, robot manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/](https://en.papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/)  
 
 ## TL;DR
 This paper proposes AFRO, a self-supervised 3D visual pre-training framework. By employing an Inverse Dynamics Model (IDM) to infer latent actions, a Forward Dynamics Model (FDM) based on Diffusion Transformers to predict future features, and an inverse consistency constraint to ensure temporal symmetry, the method achieves an average success rate of 76.0% on MetaWorld 14 tasks after pre-training on the large-scale RH20T dataset (vs. 64.9% for DynaMo-3D and 63.9% for PointMAE). It also achieves state-of-the-art results on four real-world tasks.

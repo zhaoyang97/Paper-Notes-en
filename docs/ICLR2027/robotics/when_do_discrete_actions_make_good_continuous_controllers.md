@@ -16,13 +16,17 @@ content_hash: 964830d41fe748c0
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Do Discrete Actions Make Good Continuous Controllers?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.20429](https://arxiv.org/abs/2610.20429)  
 **OpenReview**: [https://openreview.net/forum?id=c62T490HwA](https://openreview.net/forum?id=c62T490HwA)  
 **Area**: Robotics  
-**Keywords**: Discrete Action Representation, Vision-Language-Action Models, Discrete Flow Matching, Factorization Error, Classifier-Free Guidance
+**Keywords**: Discrete Action Representation, Vision-Language-Action Models, Discrete Flow Matching, Factorization Error, Classifier-Free Guidance  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/](https://en.papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/)  
 
 ## TL;DR
 Through an architecture-matched study spanning single-task policies and multi-task VLA models, this paper shows that simple uniform-bin discrete action prediction matches or outperforms continuous flow matching and regression once factorization error is mitigated via discrete flow iterative refinement or classifier-free guidance.

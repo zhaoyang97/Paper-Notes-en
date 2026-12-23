@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92b43cd43966cd5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multilingual Retrieval Augmented Generation for Culturally-Sensitive Tasks: A Benchmark for Cross-lingual Robustness
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.01171](https://arxiv.org/abs/2410.01171)  
 **Code**: Yes (Both dataset and code are released)  
 **Area**: Information Retrieval  
-**Keywords**: Multilingual RAG, Cross-lingual Robustness, Territorial Disputes, Geopolitical Bias, Culturally-Sensitive Tasks
+**Keywords**: Multilingual RAG, Cross-lingual Robustness, Territorial Disputes, Geopolitical Bias, Culturally-Sensitive Tasks  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/](https://en.papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2fc11cef9bafaea5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fishers for Free? Approximating the Fisher Information Matrix by Recycling the Squared Gradient Accumulator
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2507.18807](https://arxiv.org/abs/2507.18807)  
 **Code**: Yes  
 **Area**: Other  
-**Keywords**: Fisher Information Matrix, Adam Optimizer, Squared Gradient Accumulator, Model Merging, Parameter Sensitivity
+**Keywords**: Fisher Information Matrix, Adam Optimizer, Squared Gradient Accumulator, Model Merging, Parameter Sensitivity  
+**Web**: [https://en.papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/](https://en.papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/)  
 
 ## TL;DR
 This paper systematically analyzes the theoretical connection between the squared gradient accumulator (Squisher) of the Adam optimizer and the diagonal of the Fisher Information Matrix. It demonstrates that Squisher can serve as a zero-cost approximation of the Fisher diagonal, performing comparably to Fisher across five major applications, including model merging, continual learning, and sparsification.

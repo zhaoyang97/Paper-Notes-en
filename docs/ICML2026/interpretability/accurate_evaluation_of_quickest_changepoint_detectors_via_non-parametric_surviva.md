@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9d3ed945d960da96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accurate Evaluation of Quickest Changepoint Detectors via Non-parametric Survival Analysis
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 9d3ed945d960da96
 **Code**: https://github.com/TaikiMiyagawa/Kaplan-Meier-Average-Run-Length  
 **Area**: Time Series / Changepoint Detection / Evaluation Metrics  
 **Keywords**: Online Changepoint Detection, Survival Analysis, Kaplan-Meier Estimation, ARL, ADD  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/](https://en.papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/)  
 
 ## TL;DR
 This work reformulates the ARL/ADD evaluation in online quickest changepoint detection (QCD) as a right-censored survival analysis problem. By using Kaplan-Meier curves to estimate detection time and delay under finite and irregular sequence lengths, the proposed method provides more robust and less biased estimators compared to traditional methods that only count triggered samples.

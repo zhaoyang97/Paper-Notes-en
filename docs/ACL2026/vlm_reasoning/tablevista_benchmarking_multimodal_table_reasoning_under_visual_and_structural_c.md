@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57f996ac16e673d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # TableVista: Benchmarking Multimodal Table Reasoning under Visual and Structural Complexity
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.05955](https://arxiv.org/abs/2605.05955)  
 **Code**: https://github.com/FlowRays/TableVista  
 **Area**: Multimodal VLM / Table Reasoning  
-**Keywords**: Multimodal Table Reasoning, Visual Robustness, Structural Complexity, Vision-only, CoT
+**Keywords**: Multimodal Table Reasoning, Visual Robustness, Structural Complexity, Vision-only, CoT  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/](https://en.papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/)  
 
 ## TL;DR
 TableVista constructs a multimodal table benchmark with 3,000 high-quality reasoning questions expanded into 30,000 visual samples. Systematic evaluation of 29 foundation models reveals that while models are relatively stable across style changes, they suffer significant degradation under complex structures, multi-table reasoning, visual fragmentation, and vision-only inputs.

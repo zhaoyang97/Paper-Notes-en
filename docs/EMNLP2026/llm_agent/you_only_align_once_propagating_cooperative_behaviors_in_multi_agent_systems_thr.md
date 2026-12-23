@@ -12,13 +12,18 @@ tags:
 date: 2026-11-08
 content_hash: f4af520575b66fe6
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Only Align Once: Propagating Cooperative Behaviors in Multi-Agent Systems through Seed Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.218/)  
 **Code**: [https://github.com/arcarae/YOAO](https://github.com/arcarae/YOAO)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Alignment Propagation, Cooperative Reasoning, Seed Agents, Social Dilemmas
+**Keywords**: Multi-Agent Systems, Alignment Propagation, Cooperative Reasoning, Seed Agents, Social Dilemmas  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/](https://en.papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/)  
 
 ## TL;DR
 This paper introduces Alignment Propagation, showing that distilling principled cooperative reasoning into a single 14B open-weight seed agent via SFT more than doubles group cooperation in unmodified collectives purely through natural-language dialogue, while generalizing zero-shot across environments and model families.

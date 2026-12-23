@@ -9,7 +9,13 @@ tags:
 date: 2024-12-17
 content_hash: 02e01bffb558ba30
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/3dgut_enabling_distorted_cameras_and_secondary_rays_in_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/3dgut_enabling_distorted_cameras_and_secondary_rays_in_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting
+
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/3dgut_enabling_distorted_cameras_and_secondary_rays_in_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/3dgut_enabling_distorted_cameras_and_secondary_rays_in_gaussian_splatting/)  
 
 ## TL;DR
 

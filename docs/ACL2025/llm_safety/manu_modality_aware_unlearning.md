@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fdd23b661dfab4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modality-Aware Neuron Pruning for Unlearning in Multimodal Large Language Models
 
 **Conference**: ACL 2025 (Long Paper)  
 **arXiv**: [2502.15910](https://arxiv.org/abs/2502.15910)  
 **Code**: [GitHub](https://github.com/franciscoliu/MANU)  
 **Area**: AI Safety / Multimodal VLM  
-**Keywords**: Machine Unlearning, MLLM, Neuron Pruning, Modality-Aware, Privacy Protection
+**Keywords**: Machine Unlearning, MLLM, Neuron Pruning, Modality-Aware, Privacy Protection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/](https://en.papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/)  
 
 ## TL;DR
 

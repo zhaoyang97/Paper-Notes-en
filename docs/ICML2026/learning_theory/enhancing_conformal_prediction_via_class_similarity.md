@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3f6d627c1fd4f8a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Conformal Prediction via Class Similarity
 
 **Conference**: ICML2026  
 **arXiv**: [2511.19359](https://arxiv.org/abs/2511.19359)  
 **Code**: No public repository link provided in the paper  
 **Area**: Learning Theory / Uncertainty Quantification / Conformal Prediction  
-**Keywords**: Conformal Prediction, Prediction Set Size, Class Similarity, Coverage Guarantee, Neural Collapse
+**Keywords**: Conformal Prediction, Prediction Set Size, Class Similarity, Coverage Guarantee, Neural Collapse  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/](https://en.papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/)  
 
 ## TL;DR
 This paper incorporates an "out-of-group penalty" into any arbitrary Conformal Prediction (CP) scoring function, penalizing candidate labels that belong to different semantic groups than the top-1 predicted class. It theoretically demonstrates that this penalty reduces the number of semantic groups in the prediction set while maintaining coverage and **unexpectedly shrinking the average prediction set size**. Furthermore, a model-adaptive variant is proposed that constructs the class similarity matrix directly from model features without requiring manual semantic partitions.

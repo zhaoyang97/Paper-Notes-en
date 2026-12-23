@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3738af07e5279596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geo-Expert: Fine-Tuning an 8B Model into an Expert-Level Geological Reasoning LLM via LoRA
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24844](https://arxiv.org/abs/2605.24844)  
 **Code**: Not provided in the paper  
 **Area**: Domain Adaptation / Scientific LLM / Geological Reasoning  
-**Keywords**: Geological LLM, LoRA, Instruction Synthesis, CoT, AI for Science
+**Keywords**: Geological LLM, LoRA, Instruction Synthesis, CoT, AI for Science  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/](https://en.papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/)  
 
 ## TL;DR
 Geo-Expert utilizes 11,518 CoT-enhanced instruction data points distilled from five classic geology textbooks to fine-tune Qwen3-8B/32B and Gemma-3-27B models via LoRA. On Geo-Eval (comprising 387 hard boundary problems), Qwen3-8B-geo achieves an average score of 6.27, surpassing Llama-3.1-70B-Instruct (4.12) and GPT-4o (5.93), while Qwen3-32B-geo reaches 6.82, approaching GPT-5.4 (7.15). This demonstrates that high-quality domain alignment is more critical than scaling.

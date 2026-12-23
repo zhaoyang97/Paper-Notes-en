@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 804f1c0d08c3b647
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/synergistic_prompting_for_robust_visual_recognition_with_missing_modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/synergistic_prompting_for_robust_visual_recognition_with_missing_modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergistic Prompting for Robust Visual Recognition with Missing Modalities
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07802](https://arxiv.org/abs/2507.07802)  
 **Code**: N/A  
 **Area**: Multimodal VLM / Missing Modality Learning / Prompt Learning
-**Keywords**: missing modality, dynamic prompt, synergistic prompting, CLIP, multi-modal learning
+**Keywords**: missing modality, dynamic prompt, synergistic prompting, CLIP, multi-modal learning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/synergistic_prompting_for_robust_visual_recognition_with_missing_modalities/](https://en.papernotes.org/ICCV2025/multimodal_vlm/synergistic_prompting_for_robust_visual_recognition_with_missing_modalities/)  
 
 ## TL;DR
 This paper proposes the Synergistic Prompting (SyP) framework, which employs a dynamic adapter to generate input-adaptive scaling factors that modulate a base prompt (dynamic prompt), synergizing with a static prompt that captures shared cross-modal features. SyP achieves robust visual recognition under missing-modality conditions and consistently outperforms SOTA methods such as DCP on MM-IMDb, Food101, and Hateful Memes.

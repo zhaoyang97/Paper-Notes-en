@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bbf7e66481fa034
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/procedural_mistake_detection_via_action_effect_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/procedural_mistake_detection_via_action_effect_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Procedural Mistake Detection via Action Effect Modeling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.03474](https://arxiv.org/abs/2512.03474)  
 **Code**: [https://wenliangguo.github.io/Mistake_Detection](https://wenliangguo.github.io/Mistake_Detection) (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: Procedural mistake detection, action effect modeling, first-person video, scene graphs, multimodal supervision
+**Keywords**: Procedural mistake detection, action effect modeling, first-person video, scene graphs, multimodal supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/procedural_mistake_detection_via_action_effect_modeling/](https://en.papernotes.org/ICLR2026/multimodal_vlm/procedural_mistake_detection_via_action_effect_modeling/)  
 
 ## TL;DR
 This paper proposes a dual-branch multimodal supervised action effect modeling framework. It combines a visual branch (extracting object states and spatial relationship features) with a text branch (utilizing GPT-4o generated scene graphs) to distill external supervision signals into learnable effect tokens, achieving SOTA mistake detection performance in egocentric procedural videos.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0db1c46a5c94893a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/estimating_privacy_leakage_of_augmented_contextual_knowledge_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/estimating_privacy_leakage_of_augmented_contextual_knowledge_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Privacy Leakage of Augmented Contextual Knowledge in Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.03026](https://arxiv.org/abs/2410.03026)  
 **Code**: [james-flemings/context_influence](https://github.com/james-flemings/context_influence)  
 **Area**: AI Safety  
-**Keywords**: Privacy Leakage, Contextual Knowledge, Differential Privacy, Language Models, RAG Security
+**Keywords**: Privacy Leakage, Contextual Knowledge, Differential Privacy, Language Models, RAG Security  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/estimating_privacy_leakage_of_augmented_contextual_knowledge_in_language_models/](https://en.papernotes.org/ACL2025/llm_safety/estimating_privacy_leakage_of_augmented_contextual_knowledge_in_language_models/)  
 
 ## TL;DR
 This paper proposes the context influence metric to quantify the degree of privacy leakage of augmented contextual knowledge in language models during decoding based on a differential privacy framework, and systematically analyzes the effects of model size, context size, generation location, and other factors on privacy leakage.

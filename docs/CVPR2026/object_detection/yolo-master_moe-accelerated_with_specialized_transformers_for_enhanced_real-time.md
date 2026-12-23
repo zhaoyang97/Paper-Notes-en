@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7034dc98290018f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/yolo-master_moe-accelerated_with_specialized_transformers_for_enhanced_real-time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/yolo-master_moe-accelerated_with_specialized_transformers_for_enhanced_real-time/) for clean math rendering, diagrams, and cross-venue search.
+
 # YOLO-Master: MOE-Accelerated with Specialized Transformers for Enhanced Real-time Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_YOLO-Master_MOE-Accelerated_with_Specialized_Transformers_for_Enhanced_Real-time_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/Tencent/YOLO-Master  
 **Area**: Object Detection  
-**Keywords**: Real-time Detection, Sparse Mixture-of-Experts (MoE), Conditional Computation, Dynamic Routing, YOLO
+**Keywords**: Real-time Detection, Sparse Mixture-of-Experts (MoE), Conditional Computation, Dynamic Routing, YOLO  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/yolo-master_moe-accelerated_with_specialized_transformers_for_enhanced_real-time/](https://en.papernotes.org/CVPR2026/object_detection/yolo-master_moe-accelerated_with_specialized_transformers_for_enhanced_real-time/)  
 
 ## TL;DR
 YOLO-Master integrates sparse MoE (ES-MoE blocks) into the YOLO backbone, enabling the network to dynamically activate different experts according to image complexity. It achieves 42.4% AP with a 1.62ms latency on MS COCO, surpassing YOLOv13-N by 0.8% mAP while being 18% faster.

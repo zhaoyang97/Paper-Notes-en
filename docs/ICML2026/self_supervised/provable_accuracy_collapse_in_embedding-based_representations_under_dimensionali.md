@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 820da83b6f25285f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/provable_accuracy_collapse_in_embedding-based_representations_under_dimensionali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/provable_accuracy_collapse_in_embedding-based_representations_under_dimensionali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Accuracy Collapse in Embedding-Based Representations under Dimensionality Mismatch
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.03346](https://arxiv.org/abs/2605.03346)  
 **Code**: None  
 **Area**: Representation Learning Theory / Contrastive Learning / Embedding Dimension  
-**Keywords**: triplet embedding, dimensionality collapse, VC dimension, Unique Games Conjecture, inapproximability
+**Keywords**: triplet embedding, dimensionality collapse, VC dimension, Unique Games Conjecture, inapproximability  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/provable_accuracy_collapse_in_embedding-based_representations_under_dimensionali/](https://en.papernotes.org/ICML2026/self_supervised/provable_accuracy_collapse_in_embedding-based_representations_under_dimensionali/)  
 
 ## TL;DR
 The authors prove that in typical triplet tasks within contrastive learning, if the embedding dimension $d$ is less than a certain constant multiple of the true dimension $D$, the accuracy "collapses" to the 50% baseline (equivalent to a 1D random embedding) regardless of the optimizer. Furthermore, this phenomenon is shown to be hard to approximate in polynomial time under the Unique Games Conjecture.

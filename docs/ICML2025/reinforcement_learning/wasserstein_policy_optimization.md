@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae03bd05b2a64d7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/wasserstein_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/wasserstein_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wasserstein Policy Optimization
 
 **Conference**: ICML2025  
 **arXiv**: [2505.00663](https://arxiv.org/abs/2505.00663)  
 **Code**: [google-deepmind/acme](https://github.com/google-deepmind/acme)  
 **Area**: Policy Optimization / Reinforcement Learning / Continuous Control  
-**Keywords**: Wasserstein Gradient Flow, Policy Gradient, Optimal Transport, Actor-Critic, Continuous Action Spaces
+**Keywords**: Wasserstein Gradient Flow, Policy Gradient, Optimal Transport, Actor-Critic, Continuous Action Spaces  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/wasserstein_policy_optimization/](https://en.papernotes.org/ICML2025/reinforcement_learning/wasserstein_policy_optimization/)  
 
 ## TL;DR
 

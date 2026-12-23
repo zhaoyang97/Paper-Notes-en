@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cf7549e88324238e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # FMPose3D: monocular 3D pose estimation via flow matching
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: cf7549e88324238e
 **Code**: https://github.com/AdaptiveMotorControlLab/FMPose3D  
 **Area**: Human Understanding / 3D Vision  
 **Keywords**: Monocular 3D Pose Estimation, Flow Matching, Multi-hypothesis Generation, Bayesian Posterior Aggregation, 2D-to-3D lifting  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/](https://en.papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/)  
 
 ## TL;DR
 The authors reformulate monocular 2D-to-3D pose lifting as a "conditional distribution transport" problem. By utilizing Flow Matching to learn an ODE velocity field, the method transports Gaussian noise to valid 3D pose distributions in only 3 integration steps. A Reprojection Error-based Expectation Aggregation (RPEA) module merges multiple hypotheses into a single estimate. This approach outperforms diffusion-based methods on Human3.6M, MPI-INF-3DHP, and animal datasets while being approximately 5 times faster during inference.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23b2d547e50c8457
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust LLM Alignment via Distributionally Robust Direct Preference Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01930](https://arxiv.org/abs/2502.01930)  
 **Code**: [https://github.com/TheBlackCat22/distributionally_robust_dpo](https://github.com/TheBlackCat22/distributionally_robust_dpo)  
 **Area**: Alignment / RLHF
-**Keywords**: DRO, DPO, distributionally robust optimization, preference shift, LLM alignment
+**Keywords**: DRO, DPO, distributionally robust optimization, preference shift, LLM alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/](https://en.papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/)  
 
 ## TL;DR
 This paper proposes two robust DPO variants—WDPO (Wasserstein) and KLDPO (KL divergence)—under a distributionally robust optimization (DRO) framework to address alignment failures caused by shifts in user preference distributions. The approach provides $O(n^{-1/4})$ convergence guarantees and achieves significant improvements over standard DPO on multi-dimensional alignment tasks and the OpenLLM leaderboard.

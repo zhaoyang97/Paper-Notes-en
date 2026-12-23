@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9946e228ffde4909
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # BubbleFormer: Forecasting Boiling with Transformers
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2507.21244](https://arxiv.org/abs/2507.21244)  
 **Code**: Available  
 **Area**: Time Series  
-**Keywords**: Boiling prediction, Transformer, BubbleML, spatiotemporal decomposed attention, spontaneous nucleation
+**Keywords**: Boiling prediction, Transformer, BubbleML, spatiotemporal decomposed attention, spontaneous nucleation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/](https://en.papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/)  
 
 ## TL;DR
 This paper proposes BubbleFormer, a Transformer architecture based on decomposed spatiotemporal attention for forecasting boiling dynamics—including the notoriously difficult spontaneous bubble nucleation events—accompanied by the BubbleML 2.0 dataset (160+ high-fidelity simulations), achieving accurate spatiotemporal boiling predictions across diverse fluids, geometries, and wall conditions.

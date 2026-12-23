@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracing Agentic Failure from the Flow of Success
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=dPFKov09YE](https://openreview.net/forum?id=dPFKov09YE)  
 **Code**: [https://github.com/deeplearning-wisc/OAT](https://github.com/deeplearning-wisc/OAT)  
 **Area**: LLM Agent  
-**Keywords**: failure attribution, agentic systems, one-class learning, neural controlled differential equations, anomaly detection
+**Keywords**: failure attribution, agentic systems, one-class learning, neural controlled differential equations, anomaly detection  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/](https://en.papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/)  
 
 ## TL;DR
 To tackle the long-horizon diagnostic bottleneck in LLM-based agentic systems, this paper introduces Oat, an unsupervised failure attribution method based on Neural Controlled Differential Equations (Neural CDEs) that trains exclusively on successful trajectories to characterize normal latent dynamics, localizing failure-contributing steps at inference time in milliseconds without frontier LLM queries.

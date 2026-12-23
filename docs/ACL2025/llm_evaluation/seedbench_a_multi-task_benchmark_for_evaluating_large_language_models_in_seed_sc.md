@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b086f2fddab58c7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeedBench: A Multi-task Benchmark for Evaluating Large Language Models in Seed Science
 
 **Conference**: ACL2025  
 **arXiv**: [2505.13220](https://arxiv.org/abs/2505.13220)  
 **Code**: [open-sciencelab/SeedBench](https://github.com/open-sciencelab/SeedBench)  
 **Area**: LLM Evaluation  
-**Keywords**: benchmark, seed science, agriculture, LLM evaluation, domain-specific
+**Keywords**: benchmark, seed science, agriculture, LLM evaluation, domain-specific  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/](https://en.papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 742007081dfc64b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/frictional_agent_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/frictional_agent_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frictional Agent Alignment Framework: Slow Down and Don't Break Things
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19428](https://arxiv.org/abs/2505.19428)  
 **Code**: [https://github.com/csu-signal/FAAF_ACL](https://github.com/csu-signal/FAAF_ACL)  
 **Area**: Others  
-**Keywords**: friction alignment, collaborative dialogue, belief misalignment, preference optimization, human-AI collaboration
+**Keywords**: friction alignment, collaborative dialogue, belief misalignment, preference optimization, human-AI collaboration  
+**Web**: [https://en.papernotes.org/ACL2025/others/frictional_agent_alignment/](https://en.papernotes.org/ACL2025/others/frictional_agent_alignment/)  
 
 ## TL;DR
 Proposes the Frictional Agent Alignment Framework (FAAF). By employing a two-player (frictive state policy + intervention policy) objective function, FAAF trains LLMs to detect belief conflicts in collaborative dialogues and generate "frictive" interventions that encourage reflection and deliberation, outperforming alignment methods such as DPO, IPO, and PPO.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b76ed7dfaff348e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Concept Discovery for Interpretable Few-Shot Text Classification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UZBQ7iZzYz](https://openreview.net/forum?id=UZBQ7iZzYz)  
 **Code**: https://github.com/alexiszlf/StructCBM  
 **Area**: Interpretability / Concept Bottleneck Models / Few-shot Text Classification  
-**Keywords**: Concept Bottleneck Models, Few-shot Learning, Text Classification, Interpretability, LLM Concept Generation
+**Keywords**: Concept Bottleneck Models, Few-shot Learning, Text Classification, Interpretability, LLM Concept Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/](https://en.papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/)  
 
 ## TL;DR
 StructCBM transforms the Concept Bottleneck Model (CBM) into a paradigm that relies solely on sample-concept similarity for prediction without training a classification head. It uses an LLM to generate a dual-layer concept library—consisting of "Prototype Concepts + Discriminative Concepts"—from a minimal set of samples. It produces interpretable predictions through two-stage similarity matching (recalling candidate labels followed by discriminative contrast) and employs a closed-loop "misclassification feedback to LLM for concept refinement" mechanism. At 10-shot, it outperforms all existing CBMs, approaches the black-box performance of direct LLM calls on semantically dense datasets, and eliminates the need for LLMs during inference.

@@ -13,13 +13,17 @@ tags:
   - "Adjoint Sensitivities"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Nonlinear Model Predictive Control
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.01353](https://arxiv.org/abs/2505.01353)  
 **Code**: [https://github.com/acados/acados](https://github.com/acados/acados)  
 **Area**: Robotics  
-**Keywords**: Differentiable MPC, Nonlinear Model Predictive Control, Interior-Point Methods, Implicit Function Theorem, Adjoint Sensitivities
+**Keywords**: Differentiable MPC, Nonlinear Model Predictive Control, Interior-Point Methods, Implicit Function Theorem, Adjoint Sensitivities  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/](https://en.papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/)  
 
 ## TL;DR
 This paper presents an efficient framework for computing forward and adjoint solution sensitivities of general nonlinear optimal control problems using the implicit function theorem and interior-point smoothing, featuring a two-solver architecture implemented in acados that outperforms state-of-the-art differentiable solvers by over 3x on CPU.

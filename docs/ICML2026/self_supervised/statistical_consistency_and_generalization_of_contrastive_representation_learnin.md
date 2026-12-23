@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4014c67c718608e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Consistency and Generalization of Contrastive Representation Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02116](https://arxiv.org/abs/2605.02116)  
 **Code**: None  
 **Area**: Self-Supervised / Representation Learning / Learning Theory  
-**Keywords**: Contrastive Learning, Statistical Consistency, Calibration Inequalities, Generalization Bounds, Number of Negative Samples
+**Keywords**: Contrastive Learning, Statistical Consistency, Calibration Inequalities, Generalization Bounds, Number of Negative Samples  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/](https://en.papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/)  
 
 ## TL;DR
 This paper establishes the Fisher/statistical consistency for Contrastive Representation Learning (CRL) for the first time, proving that minimizing upstream contrastive loss is equivalent to optimizing downstream AUC-type retrieval performance. It provides refined generalization bounds of $O(1/m+1/\sqrt n)$ (supervised) and $O(1/\sqrt m+1/\sqrt n)$ (self-supervised) depending on the number of positive samples $n$ and negative samples $m$, theoretically explaining why CLIP/SimCLR continue to benefit from tens of thousands of negative samples.

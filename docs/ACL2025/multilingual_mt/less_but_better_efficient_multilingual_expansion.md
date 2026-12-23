@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93e78f326bf134d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less, but Better: Efficient Multilingual Expansion for LLMs via Layer-wise Mixture-of-Experts
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22582](https://arxiv.org/abs/2505.22582)  
 **Code**: [https://github.com/XZhang00/LayerMoE](https://github.com/XZhang00/LayerMoE)  
 **Area**: Multilingual Translation  
-**Keywords**: multilingual expansion, MoE, layer-wise expert allocation, catastrophic forgetting, continual learning
+**Keywords**: multilingual expansion, MoE, layer-wise expert allocation, catastrophic forgetting, continual learning  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/](https://en.papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/)  
 
 ## TL;DR
 By analyzing the cross-lingual representation similarity across different layers of LLMs, this paper proposes LayerMoE, which dynamically allocates different numbers of experts for new languages on a layer-wise basis (fewer for high-similarity layers, more for low-similarity layers). It outperforms SOTA with 60% fewer expert parameters and further mitigates catastrophic forgetting by introducing routing classifiers in high-similarity layers.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 23b69aa365a28d44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionPulse: Dynamic Visual Sparsification in Multimodal Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31457](https://arxiv.org/abs/2605.31457)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Token Pruning, Inference Efficiency, Dynamic Budget Allocation, Multimodal Reasoning
+**Keywords**: Visual Token Pruning, Inference Efficiency, Dynamic Budget Allocation, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/](https://en.papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/)  
 
 ## TL;DR
 VisionPulse proposes a training-free, step-level dynamic visual token pruning framework. By adaptively adjusting the number of retained tokens based on changing visual dependencies at each decoding step, it maintains inference accuracy while retaining only 5% of visual tokens, reducing inference length by 11.2%.

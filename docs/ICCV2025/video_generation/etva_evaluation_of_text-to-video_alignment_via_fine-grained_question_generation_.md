@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9802e916cb576226
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ETVA: Evaluation of Text-to-Video Alignment via Fine-Grained Question Generation and Answering
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16867](https://arxiv.org/abs/2503.16867)  
 **Code**: [eftv-eval.github.io/etva-eval](https://eftv-eval.github.io/etva-eval)  
 **Area**: Video Generation
-**Keywords**: Text-video alignment evaluation, question-answering framework, scene graph, multi-agent, knowledge-augmented reasoning
+**Keywords**: Text-video alignment evaluation, question-answering framework, scene graph, multi-agent, knowledge-augmented reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/](https://en.papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/)  
 
 ## TL;DR
 

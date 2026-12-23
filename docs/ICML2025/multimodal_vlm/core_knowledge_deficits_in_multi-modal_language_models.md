@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86dd38ed25488c28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/core_knowledge_deficits_in_multi-modal_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/core_knowledge_deficits_in_multi-modal_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Core Knowledge Deficits in Multi-Modal Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.10855](https://arxiv.org/abs/2410.10855)  
 **Code**: None  
 **Area**: Multimodal VLMs  
-**Keywords**: Core knowledge, multimodal LLM evaluation, cognitive science, shortcut learning, benchmark
+**Keywords**: Core knowledge, multimodal LLM evaluation, cognitive science, shortcut learning, benchmark  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/core_knowledge_deficits_in_multi-modal_language_models/](https://en.papernotes.org/ICML2025/multimodal_vlm/core_knowledge_deficits_in_multi-modal_language_models/)  
 
 ## TL;DR
 

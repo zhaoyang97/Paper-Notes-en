@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34d35f673646421d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/) for clean math rendering, diagrams, and cross-venue search.
+
 # FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_FEAST_Fully_Connected_Expressive_Attention_for_Spatial_Transcriptomics_CVPR_2026_paper.html)  
 **Code**: https://github.com/starforTJ/FEAST  
 **Area**: Computational Biology / Medical Imaging  
-**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Attention Mechanism, Fully Connected Graph, Negative Attention
+**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Attention Mechanism, Fully Connected Graph, Negative Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/](https://en.papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/)  
 
 ## TL;DR
 FEAST transforms the task of "predicting spatial gene expression from large H&E pathology images" from a GNN paradigm relying on predefined sparse graphs into a fully connected attention framework. It utilizes self-attention to naturally model pairwise interactions between all spots, supplemented by negative attention to express "inhibitory relationships" and off-grid sampling to complete information in grid gaps. It achieves SOTA on 7 out of 9 metrics across three public ST datasets.

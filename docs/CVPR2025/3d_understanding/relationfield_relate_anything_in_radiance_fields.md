@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd8cafeec9fb3f32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/relationfield_relate_anything_in_radiance_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/relationfield_relate_anything_in_radiance_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # RelationField: Relate Anything in Radiance Fields
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.13652](https://arxiv.org/abs/2412.13652)  
 **Code**: [https://relationfield.github.io/](https://relationfield.github.io/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Neural Radiance Fields, relationship understanding, 3D scene graphs, open-vocabulary, knowledge distillation
+**Keywords**: Neural Radiance Fields, relationship understanding, 3D scene graphs, open-vocabulary, knowledge distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/relationfield_relate_anything_in_radiance_fields/](https://en.papernotes.org/CVPR2025/3d_understanding/relationfield_relate_anything_in_radiance_fields/)  
 
 ## TL;DR
 

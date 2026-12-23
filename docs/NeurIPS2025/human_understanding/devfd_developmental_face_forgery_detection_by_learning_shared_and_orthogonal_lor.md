@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c95e733b20481079
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/) for clean math rendering, diagrams, and cross-venue search.
+
 # DevFD: Developmental Face Forgery Detection by Learning Shared and Orthogonal LoRA Subspaces
 
 **Conference**: NEURIPS2025
 **arXiv**: [2509.19230](https://arxiv.org/abs/2509.19230)  
 **Code**: To be confirmed  
 **Area**: Human Understanding
-**Keywords**: face forgery detection, continual learning, mixture of experts, LoRA, orthogonal subspace
+**Keywords**: face forgery detection, continual learning, mixture of experts, LoRA, orthogonal subspace  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/](https://en.papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/)  
 
 ## TL;DR
 This paper proposes DevFD—a developmental MoE architecture that models the common characteristics of real faces via a shared Real-LoRA, incrementally captures new forgery types via a sequence of orthogonal Fake-LoRAs, and mitigates catastrophic forgetting by integrating orthogonal gradient constraints into an orthogonal loss. DevFD achieves state-of-the-art accuracy and the lowest forgetting rate in continual learning for face forgery detection.

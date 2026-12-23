@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd823459f0c1e5f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tools Are Under-Documented: Simple Document Expansion Boosts Tool Retrieval
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g9D9MgG7iW](https://openreview.net/forum?id=g9D9MgG7iW)  
 **Code**: https://github.com/EIT-NLP/Tool-REX  
 **Area**: Information Retrieval / Tool Retrieval / LLM Agent  
-**Keywords**: Tool Retrieval, Document Expansion, Dense Retrieval, Reranker, OOD Generalization
+**Keywords**: Tool Retrieval, Document Expansion, Dense Retrieval, Reranker, OOD Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/](https://en.papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/)  
 
 ## TL;DR
 This paper identifies that the primary bottleneck in tool retrieval is the poor quality of existing tool documentation. It proposes a low-cost LLM pipeline to systematically supplement original tool documents into structured profiles containing specific fields (`function_description`, `when_to_use`, `limitations`, `tags`). The authors construct the TOOL-REX benchmark along with a large-scale training corpus, and train Tool-Embed (dense retriever) and Tool-Rank (reranker), achieving a new SOTA by pushing $N@10$ to 52.23 and 56.44 on ToolRet and TOOL-REX respectively.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e0ef51611fc796f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved and Oracle-Efficient Online $\ell_1$-Multicalibration
 
 **Conference**: ICML2025  
 **arXiv**: [2505.17365](https://arxiv.org/abs/2505.17365)  
 **Code**: To be confirmed  
 **Area**: Fairness/Online Learning  
-**Keywords**: multicalibration, online learning, fairness, oracle-efficient, calibration, omniprediction
+**Keywords**: multicalibration, online learning, fairness, oracle-efficient, calibration, omniprediction  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/](https://en.papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/)  
 
 ## TL;DR
 Proposes to reduce online $\ell_1$-multicalibration to a newly defined Online Linear-Product Optimization (OLPO) problem, achieving improved and oracle-efficient online multicalibration error bounds of $\widetilde{O}(T^{-1/3})$ and $\widetilde{O}(T^{-1/4})$, respectively.

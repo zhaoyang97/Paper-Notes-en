@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 764e98a1fe5e58e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/dynamic_gaussian_splatting_from_defocused_and_motion-blurred_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/dynamic_gaussian_splatting_from_defocused_and_motion-blurred_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Gaussian Splatting from Defocused and Motion-blurred Monocular Videos
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10691](https://arxiv.org/abs/2510.10691)  
 **Code**: [hhhddddddd/dydeblur](https://github.com/hhhddddddd/dydeblur)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, dynamic scene reconstruction, defocus blur, motion blur, novel view synthesis
+**Keywords**: 3D Gaussian Splatting, dynamic scene reconstruction, defocus blur, motion blur, novel view synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/dynamic_gaussian_splatting_from_defocused_and_motion-blurred_monocular_videos/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/dynamic_gaussian_splatting_from_defocused_and_motion-blurred_monocular_videos/)  
 
 ## TL;DR
 

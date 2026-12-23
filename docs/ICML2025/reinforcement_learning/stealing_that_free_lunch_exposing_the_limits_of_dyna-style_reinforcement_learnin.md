@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e6e58ed5e89183b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stealing That Free Lunch: Exposing the Limits of Dyna-Style Reinforcement Learning
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: e6e58ed5e89183b3
 **Code**: [CLeARoboticsLab/STFL](https://github.com/CLeARoboticsLab/STFL)  
 **Area**: Reinforcement Learning / Model-Based RL  
 **Keywords**: Dyna, Model-Based RL, MBPO, ALM, Benchmark, DeepMind Control  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/](https://en.papernotes.org/ICML2025/reinforcement_learning/stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/)  
 
 ## TL;DR
 

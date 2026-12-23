@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39ca11ef27624378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildRayZer: Self-supervised Large View Synthesis in Dynamic Environments
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_WildRayZer_Self-supervised_Large_View_Synthesis_in_Dynamic_Environments_CVPR_2026_paper.html)  
 **Code**: Project Page https://wild-rayzer.cs.virginia.edu/ (Dataset and code committed to being open-source)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Self-supervised Novel View Synthesis, Dynamic Scenes, Motion Masks, Feed-forward Rendering, Residual Analysis
+**Keywords**: Self-supervised Novel View Synthesis, Dynamic Scenes, Motion Masks, Feed-forward Rendering, Residual Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/](https://en.papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/)  
 
 ## TL;DR
 WildRayZer extends RayZer, a self-supervised pose-free large view synthesis model, to real-world "moving camera and moving objects" scenarios. By utilizing a static renderer that only captures rigid structures, the model automatically discovers dynamic objects through rendering residuals, distills a motion mask estimator to discard dynamic tokens before scene encoding, and gates dynamic pixels in the rendering loss. This enables the synthesis of clean "transient-free" novel views in a single feed-forward pass without any pose or mask annotations.

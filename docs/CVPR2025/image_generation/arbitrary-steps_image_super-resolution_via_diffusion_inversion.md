@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5fb9156eb64ad32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Arbitrary-Steps Image Super-Resolution via Diffusion Inversion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09013](https://arxiv.org/abs/2412.09013)  
 **Code**: [https://github.com/zsyOAOA/InvSR](https://github.com/zsyOAOA/InvSR)  
 **Area**: Diffusion Models / Image Super-Resolution  
-**Keywords**: Diffusion Inversion, Image Super-Resolution, Noise Prediction, Partial Noise Prediction, Arbitrary-Step Sampling
+**Keywords**: Diffusion Inversion, Image Super-Resolution, Noise Prediction, Partial Noise Prediction, Arbitrary-Step Sampling  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/](https://en.papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/)  
 
 ## TL;DR
 

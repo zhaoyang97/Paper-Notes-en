@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29df0d2f16535836
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/anti-i2v_safeguarding_your_photos_from_malicious_image-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/anti-i2v_safeguarding_your_photos_from_malicious_image-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anti-I2V: Safeguarding your photos from malicious image-to-video generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24570](https://arxiv.org/abs/2603.24570)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Adversarial Attack, Video Diffusion Model, Image Protection, Dual-space Perturbation, Deep Feature Collapse
+**Keywords**: Adversarial Attack, Video Diffusion Model, Image Protection, Dual-space Perturbation, Deep Feature Collapse  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/anti-i2v_safeguarding_your_photos_from_malicious_image-to-video_generation/](https://en.papernotes.org/CVPR2026/video_generation/anti-i2v_safeguarding_your_photos_from_malicious_image-to-video_generation/)  
 
 ## TL;DR
 Anti-I2V proposes a defense method against malicious image-to-video generation by optimizing perturbations in the L\*a\*b\* and frequency dual-spaces and designing Internal Representation Collapse (IRC) and Anchoring (IRA) losses to disrupt semantic feature propagation in denoising networks, achieving SOTA protection across CogVideoX, DynamiCrafter, and Open-Sora.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bccc7a7c3ecadbfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supporting High-Stakes Decision Making Through Interactive Preference Elicitation in the Latent Space
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bccc7a7c3ecadbfb
 **Code**: Not provided  
 **Area**: Recommender Systems / Interactive Preference Elicitation / Decision Support  
 **Keywords**: Preference Elicitation, Decision Support, Preferential Bayesian Optimization, Latent Space Optimization, LLM Priors  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/](https://en.papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/)  
 
 ## TL;DR
 This paper addresses high-stakes, low-frequency, and sparse-feedback decision-making scenarios such as apartment hunting. It combines LLM preference priors obtained from user interviews, Autoencoder latent space compression, and Preferential Bayesian Optimization (PBO). By learning user utility functions with fewer pairwise comparisons, it achieves higher ranking accuracy on real housing data compared to vanilla PBO.

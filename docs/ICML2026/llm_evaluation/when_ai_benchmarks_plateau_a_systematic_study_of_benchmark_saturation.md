@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 916130361dfa21e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/) for clean math rendering, diagrams, and cross-venue search.
+
 # When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation
 
 **Conference**: ICML2026  
 **arXiv**: [2602.16763](https://arxiv.org/abs/2602.16763)  
 **Code**: The paper states it provides data and code; however, the URL is not explicitly given in the cache.  
 **Area**: LLM Evaluation  
-**Keywords**: Benchmark Saturation, LLM Evaluation, Leaderboard, Uncertainty, Benchmark Lifecycle
+**Keywords**: Benchmark Saturation, LLM Evaluation, Leaderboard, Uncertainty, Benchmark Lifecycle  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/](https://en.papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/)  
 
 ## TL;DR
 This paper defines AI benchmark saturation as the loss of reliable discriminative power between frontier models. It proposes an uncertainty-aware saturation index based on leaderboard metrics and analyzes 60 text LLM benchmarks. The study finds that nearly half are highly saturated, and that benchmark age and test set size are more significant predictors of saturation than private test sets, open-ended outputs, or template diversity.

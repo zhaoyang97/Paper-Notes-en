@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29184b7726f6731f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_of_echocardiographic_video_representations_via_online_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_of_echocardiographic_video_representations_via_online_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-supervised Learning of Echocardiographic Video Representations via Online Cluster Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.11777](https://arxiv.org/abs/2506.11777)  
 **Code**: [GitHub](https://github.com/mdivyanshu97/DISCOVR)  
 **Area**: Medical Imaging
-**Keywords**: Self-supervised learning, echocardiography, video representation learning, cross-modal distillation, semantic clustering
+**Keywords**: Self-supervised learning, echocardiography, video representation learning, cross-modal distillation, semantic clustering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_of_echocardiographic_video_representations_via_online_c/](https://en.papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_of_echocardiographic_video_representations_via_online_c/)  
 
 ## TL;DR
 

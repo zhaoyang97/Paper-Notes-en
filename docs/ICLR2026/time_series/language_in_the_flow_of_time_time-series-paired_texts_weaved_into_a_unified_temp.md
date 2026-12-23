@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0e04de5770c7010b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language in the Flow of Time: Time-Series-Paired Texts Weaved into a Unified Temporal Narrative
 
 **Conference**: ICLR2026  
@@ -21,6 +24,7 @@ content_hash: 0e04de5770c7010b
 **Code**: [iDEA-iSAIL-Lab-UIUC/TaTS](https://github.com/iDEA-iSAIL-Lab-UIUC/TaTS)  
 **Area**: Time Series  
 **Keywords**: multimodal time series, text-augmented forecasting, Chronological Textual Resonance, plug-and-play framework  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/](https://en.papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/)  
 
 ## TL;DR
 This work discovers that text paired with time series exhibits a periodicity similar to the time series itself (Chronological Textual Resonance). It proposes the TaTS framework, which transforms textual representations into auxiliary variables to enhance the forecasting and imputation performance of any existing time series model in a plug-and-play manner.

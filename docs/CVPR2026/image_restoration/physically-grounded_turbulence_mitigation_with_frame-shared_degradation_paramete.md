@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c719bceb60e5c3da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physically-Grounded Turbulence Mitigation with Frame-Shared Degradation Parameters
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Physically-Grounded_Turbulence_Mitigation_with_Frame-Shared_Degradation_Parameters_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Atmospheric Turbulence Mitigation  
-**Keywords**: Atmospheric Turbulence Restoration, Unsupervised Optimization, Physical Degradation Model, Inter-frame Correlated Stochastic Process, Implicit Neural Representation
+**Keywords**: Atmospheric Turbulence Restoration, Unsupervised Optimization, Physical Degradation Model, Inter-frame Correlated Stochastic Process, Implicit Neural Representation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/](https://en.papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/)  
 
 ## TL;DR
 TMFS is an unsupervised, optimization-based multi-frame atmospheric turbulence restoration method. It decomposes the distortion field and blur parameters of each frame in the physically-grounded "tilt-then-blur" degradation model into a **scene-shared correlation function + per-frame noise maps**. By leveraging the statistical correlation of turbulence across multiple frames of the same scene, it constrains the highly ill-posed per-frame estimation, achieving better generalization on real-world turbulence data than supervised methods trained on synthetic datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1705b743fc61fded
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Depth Lightweight RGB-T Tracking with Holistic Token Routing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Adaptive_Depth_Lightweight_RGB-T_Tracking_with_Holistic_Token_Routing_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: RGB-T Tracking, Adaptive Early-Exit, Lightweight, Cross-modal Fusion, Dynamic Inference
+**Keywords**: RGB-T Tracking, Adaptive Early-Exit, Lightweight, Cross-modal Fusion, Dynamic Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/](https://en.papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/)  
 
 ## TL;DR
 ADTrack treats network depth as a dynamically allocatable computational budget. By equipping a frozen dual-stream ViT-T backbone with multi-layer "anytime" prediction heads and a confidence-calibrated early-exit strategy, and employing a minimalist Holistic-Token-Guided Interaction (HTGI) module with only 37.3K parameters for low-cost cross-modal fusion, it achieves 70.2% PR / 56.3% SR on LasHeR. It runs at 148.3 FPS on GPU, 50.2 FPS on CPU, and 28.7 FPS on edge devices.

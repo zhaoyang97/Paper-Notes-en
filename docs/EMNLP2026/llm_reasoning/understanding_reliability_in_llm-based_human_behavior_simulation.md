@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 03cfe7aafcd56cc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Reliability in LLM-based Human Behavior Simulation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1269/)  
 **Code**: [Project Page](https://yupei-wang.github.io/understand_reliability/)  
 **Area**: LLM Reasoning  
-**Keywords**: Human Behavior Simulation, Reliability Evaluation, Profile Conditioning, Population Distribution Alignment, Decoupling Phenomenon
+**Keywords**: Human Behavior Simulation, Reliability Evaluation, Profile Conditioning, Population Distribution Alignment, Decoupling Phenomenon  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/](https://en.papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/)  
 
 ## TL;DR
 This paper introduces ReliMap, a structured diagnostic framework that decomposes LLM-based human behavior simulation into three generative layers (Base Distribution, Profile Conditioning, and Population Aggregation) and evaluates reliability at both the individual level ($R_1$, Accuracy) and population level ($R_2$, Total Variation Distance) across model capacity, profile completeness, and population coverage, uncovering a fundamental decoupling where individual accuracy gains do not reliably translate to population-level alignment.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c85443430e084701
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL4RLA: Teaching ML to Discover Randomized Linear Algebra Algorithms Through Curriculum Design and Graph-Based Search
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c85443430e084701
 **Code**: https://github.com/Tim-Xiong/RL4RLA  
 **Area**: Reinforcement Learning / Algorithm Discovery / Randomized Numerical Linear Algebra  
 **Keywords**: Curriculum Learning, Monte Carlo Graph Search, Symbolic Program Synthesis, Sketching Algorithms, Preconditioners  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/](https://en.papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/)  
 
 ## TL;DR
 RL4RLA utilizes a "numerical curriculum of increasing difficulty + Monte Carlo Graph Search (MCGS)" to drive an RL agent to compose interpretable Randomized Numerical Linear Algebra (RLA) algorithms from linear algebra primitives, successfully reproducing classic methods such as Sketch-and-Precondition, Randomized Kaczmarz, and Newton Sketch.

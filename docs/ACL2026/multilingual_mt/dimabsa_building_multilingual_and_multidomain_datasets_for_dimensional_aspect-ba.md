@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98b6eb813d740387
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/) for clean math rendering, diagrams, and cross-venue search.
+
 # DimABSA: Building Multilingual and Multidomain Datasets for Dimensional Aspect-Based Sentiment Analysis
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.23022](https://arxiv.org/abs/2601.23022)  
 **Code**: https://github.com/DimABSA/DimABSA2026 (Available)  
 **Area**: Multilingual & Machine Translation  
-**Keywords**: ABSA, Dimensional Sentiment, Valence-Arousal, Multilingual, cF1
+**Keywords**: ABSA, Dimensional Sentiment, Valence-Arousal, Multilingual, cF1  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/](https://en.papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/)  
 
 ## TL;DR
 The authors constructed DimABSA, the first multilingual (6 languages) and multi-domain (4 domains) dimensional aspect-based sentiment analysis dataset (76,958 aspect instances / 42,590 sentences). It replaces traditional "positive/negative/neutral" tri-classification with continuous valence–arousal scores, designs three new subtasks and a unified metric cF1, and evaluates 6 open/closed-source LLMs systematically.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f184c197f3e7d78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/freecloth_free-form_generation_enhances_challenging_clothed_human_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/freecloth_free-form_generation_enhances_challenging_clothed_human_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeCloth: Free-Form Generation Enhances Challenging Clothed Human Modeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19942](https://arxiv.org/abs/2411.19942)  
 **Code**: [https://alvinyh.github.io/FreeCloth](https://alvinyh.github.io/FreeCloth)  
 **Area**: Human Understanding  
-**Keywords**: Clothed Human Modeling, Free-Form Generation, Linear Blend Skinning, Point Cloud, Loose Clothing
+**Keywords**: Clothed Human Modeling, Free-Form Generation, Linear Blend Skinning, Point Cloud, Loose Clothing  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/freecloth_free-form_generation_enhances_challenging_clothed_human_modeling/](https://en.papernotes.org/CVPR2025/human_understanding/freecloth_free-form_generation_enhances_challenging_clothed_human_modeling/)  
 
 ## TL;DR
 

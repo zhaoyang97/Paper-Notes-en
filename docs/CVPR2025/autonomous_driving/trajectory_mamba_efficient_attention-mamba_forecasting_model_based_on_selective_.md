@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f3580a2d7923110a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/trajectory_mamba_efficient_attention-mamba_forecasting_model_based_on_selective_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/trajectory_mamba_efficient_attention-mamba_forecasting_model_based_on_selective_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trajectory Mamba: Efficient Attention-Mamba Forecasting Model Based on Selective SSM
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10898](https://arxiv.org/abs/2503.10898)  
 **Code**: [GitHub](https://github.com/YiZhou-H/Trajectory-Mamba-CVPR)  
 **Area**: Autonomous Driving  
-**Keywords**: Trajectory Prediction, State Space Model, Mamba, Attention Mechanism, Autonomous Driving
+**Keywords**: Trajectory Prediction, State Space Model, Mamba, Attention Mechanism, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/trajectory_mamba_efficient_attention-mamba_forecasting_model_based_on_selective_/](https://en.papernotes.org/CVPR2025/autonomous_driving/trajectory_mamba_efficient_attention-mamba_forecasting_model_based_on_selective_/)  
 
 ## TL;DR
 

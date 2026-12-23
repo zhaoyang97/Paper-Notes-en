@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b4a62b6b552b355
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVA: Attentive VLM Agent for Mastering StarCraft II
 
 **Conference**: ACL 2026  
 **arXiv**: [2503.05383](https://arxiv.org/abs/2503.05383)  
 **Code**: https://github.com/camel-ai/VLM-Play-StarCraft2  
 **Area**: LLM Agent / Multimodal Game / VLM Decision Making  
-**Keywords**: StarCraft II, Multimodal RL, Zero-shot VLM, Cross-paradigm benchmark, Priority Reasoning
+**Keywords**: StarCraft II, Multimodal RL, Zero-shot VLM, Cross-paradigm benchmark, Priority Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/](https://en.papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/)  
 
 ## TL;DR
 This paper proposes AVACraft—the first StarCraft II multimodal benchmark supporting both MARL and VLM decision-making paradigms (21 scenarios / RGB + Text + Structured State). It introduces the VLM baseline AVA (Multimodal Priority Reasoning + RAG + Dynamic Role Assignment). Experiments demonstrate that while MARL achieves only a 19–27% win rate after 5M training steps in base 3m scenarios, zero-shot VLM reaches 75–90%.

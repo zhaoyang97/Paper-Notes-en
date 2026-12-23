@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afa8cf218cb44dfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/) for clean math rendering, diagrams, and cross-venue search.
+
 # MME-VideoOCR: Evaluating OCR-Based Capabilities of Multimodal LLMs in Video Scenarios
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21333](https://arxiv.org/abs/2505.21333)  
 **Code**: [https://mme-videoocr.github.io/](https://mme-videoocr.github.io/)  
 **Area**: Multimodal VLM / Video Understanding / OCR Evaluation
-**Keywords**: video OCR, benchmark, cross-frame understanding, language prior bias, multimodal LLM evaluation
+**Keywords**: video OCR, benchmark, cross-frame understanding, language prior bias, multimodal LLM evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/)  
 
 ## TL;DR
 This paper introduces MME-VideoOCR, a comprehensive video OCR evaluation benchmark comprising 25 tasks, 44 scenarios, 1,464 videos, and 2,000 manually annotated QA pairs, spanning three levels of text recognition, understanding, and reasoning. Evaluation of 18 state-of-the-art MLLMs reveals that the strongest model (Gemini-2.5 Pro) achieves only 73.7% overall, with cross-frame understanding tasks falling below 25%.

@@ -14,13 +14,17 @@ content_hash: d279640687f43dcf
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Active Cross-View Object Geo-Localization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.19662](https://arxiv.org/abs/2609.19662)  
 **OpenReview**: [https://openreview.net/forum?id=AMxZBBqCXB](https://openreview.net/forum?id=AMxZBBqCXB)  
 **Area**: Remote Sensing  
-**Keywords**: Cross-View Object Geo-Localization, Active Perception, UAV Vision, Reinforcement Learning, GRPO
+**Keywords**: Cross-View Object Geo-Localization, Active Perception, UAV Vision, Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/](https://en.papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/)  
 
 ## TL;DR
 This paper introduces Active Cross-View Object Geo-Localization (ActiveGeo) and the three-stage ActiveMoPT framework, enabling a UAV agent to reuse the initial target prompt, sequentially select informative unseen viewpoints, and adaptively decide when to stop—achieving state-of-the-art accuracy on MoP-UAV with only 1.45 query views on average and strong zero-shot gains on ActiveGeo-858.

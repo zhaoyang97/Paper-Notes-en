@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 26efeecd624d4caf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Study of Posterior Stability in Time-Series Latent Diffusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 26efeecd624d4caf
 **Code**: To be confirmed  
 **Area**: Time-Series Generation / Latent Diffusion Models  
 **Keywords**: Latent Diffusion, Posterior Collapse, Time-Series Generation, Variational Inference, Dependence Metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/](https://en.papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/)  
 
 ## TL;DR
 This paper systematically analyzes the posterior collapse issue in latent diffusion for time series—proving that collapse causes the model to degenerate into a weakened version of a VAE—and proposes the "Posterior-Stable Latent Diffusion" framework. It reinterprets the diffusion process as variational inference to eliminate the dangerous KL regularization and utilizes the diffusion process to simulate collapse to penalize decoder insensitivity toward latent variables.

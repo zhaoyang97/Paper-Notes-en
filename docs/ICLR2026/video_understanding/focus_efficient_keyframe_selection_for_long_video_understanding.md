@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7697bfdbda8551c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOCUS: Efficient Keyframe Selection for Long Video Understanding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7697bfdbda8551c0
 **Code**: To be confirmed  
 **Area**: Video Understanding / Multimodal Large Language Models  
 **Keywords**: Keyframe Selection, Long Video Understanding, Multi-Armed Bandits, Pure Exploration, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/](https://en.papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/)  
 
 ## TL;DR
 FOCUS reformulates the task of "selecting the most query-relevant video frames under a strict token budget" as a Combinatorial Pure Exploration (CPE) problem in multi-armed bandits. By treating short video segments as arms and adaptively allocating the scoring budget using empirical means and Bernstein confidence radii, it significantly improves long video QA accuracy while viewing less than 2% of total frames.

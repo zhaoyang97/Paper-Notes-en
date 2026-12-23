@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8a1b125365dd33bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Time Series Reasoning via Segment Selection
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 8a1b125365dd33bd
 **Code**: https://github.com/mims-harvard/ARTIST  
 **Area**: Time Series  
 **Keywords**: Time Series Reasoning, segment selection, controller-reasoner, self-play RL, hierarchical policy optimization  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/](https://en.papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/)  
 
 ## TL;DR
 This paper proposes ARTIST, which frames time series question answering (TSQA) as a sequential decision-making problem of "reasoning while selecting segments." Through a controller-reasoner architecture and hierarchical self-play RL, the model selectively reads task-relevant temporal segments, thereby improving reasoning accuracy.

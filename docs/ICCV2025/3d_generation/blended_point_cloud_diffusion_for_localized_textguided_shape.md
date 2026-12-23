@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 787136f6362ed771
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/blended_point_cloud_diffusion_for_localized_textguided_shape/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/blended_point_cloud_diffusion_for_localized_textguided_shape/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blended Point Cloud Diffusion for Localized Text-guided Shape Editing
 
 **Conference**: ICCV 2025 (Highlight)
 **arXiv**: [2507.15399](https://arxiv.org/abs/2507.15399)  
 **Code**: [https://github.com/TAU-VAILab/BlendedPC](https://github.com/TAU-VAILab/BlendedPC) (Available, MIT License)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point cloud editing, text-guided 3D editing, diffusion model inpainting, coordinate blending, localized shape editing
+**Keywords**: Point cloud editing, text-guided 3D editing, diffusion model inpainting, coordinate blending, localized shape editing  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/blended_point_cloud_diffusion_for_localized_textguided_shape/](https://en.papernotes.org/ICCV2025/3d_generation/blended_point_cloud_diffusion_for_localized_textguided_shape/)  
 
 ## TL;DR
 

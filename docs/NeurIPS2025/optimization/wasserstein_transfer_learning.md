@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f700bb983c9a3f05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/wasserstein_transfer_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/wasserstein_transfer_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wasserstein Transfer Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17404](https://arxiv.org/abs/2505.17404)  
 **Code**: [GitHub](https://github.com/h7nian/WaTL)  
 **Area**: Optimization
-**Keywords**: Transfer Learning, Wasserstein Space, Fréchet Regression, Optimal Transport, Distributional Data Analysis
+**Keywords**: Transfer Learning, Wasserstein Space, Fréchet Regression, Optimal Transport, Distributional Data Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/wasserstein_transfer_learning/](https://en.papernotes.org/NeurIPS2025/optimization/wasserstein_transfer_learning/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: 0ea5cf8f4c659ef1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tail-Likelihood Reinforcement Learning
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=TEw9rDyXY7](https://openreview.net/forum?id=TEw9rDyXY7)  
 **Code**: [https://zanette-labs.github.io/TailRL-website/](https://zanette-labs.github.io/TailRL-website/)  
 **Area**: Reinforcement Learning  
-**Keywords**: tail likelihood, continuous-reward RL, Best-of-k, test-time compute, policy gradient
+**Keywords**: tail likelihood, continuous-reward RL, Best-of-k, test-time compute, policy gradient  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning/](https://en.papernotes.org/ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning/)  
 
 ## TL;DR
 To counter the loss of upper-tail coverage in expected-reward RL, this paper introduces Tail-Likelihood Reinforcement Learning (TailRL), which maximizes the log-probability of exceeding a uniformly drawn reward threshold, decomposes harmonically over all Best-of-k gradients, and acts as a drop-in advantage replacement that improves test-time scaling and prevents shortcut collapse across localization, maze navigation, GUI grounding, and code optimization.

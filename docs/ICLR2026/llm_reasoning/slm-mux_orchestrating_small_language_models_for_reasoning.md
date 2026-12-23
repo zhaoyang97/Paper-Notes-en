@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceeba23ec3a300bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLM-MUX: Orchestrating Small Language Models for Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=317bcKF4zv](https://openreview.net/forum?id=317bcKF4zv)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Small Language Models, Multi-model Orchestration, Confidence Selection, Model Selection Search, Test-time Scaling
+**Keywords**: Small Language Models, Multi-model Orchestration, Confidence Selection, Model Selection Search, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/)  
 
 ## TL;DR
 This paper finds that "discussion-based" orchestration methods are ineffective and even detrimental for Small Language Models (SLMs). Instead, it proposes SLM-MUX, a training-free orchestration framework without text interaction. Each SLM samples independently, and final answers are selected based on self-consistency confidence. Combined with model selection search and test-time scaling strategies, SLM-MUX outperforms Qwen2.5-72B on GPQA/GSM8K using only two SLMs.

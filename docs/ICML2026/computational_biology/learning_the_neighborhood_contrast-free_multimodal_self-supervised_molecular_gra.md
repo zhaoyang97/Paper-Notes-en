@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c96e9037234b3d98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/learning_the_neighborhood_contrast-free_multimodal_self-supervised_molecular_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/learning_the_neighborhood_contrast-free_multimodal_self-supervised_molecular_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning the Neighborhood: Contrast-Free Multimodal Self-Supervised Molecular Graph Pretraining
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.22468](https://arxiv.org/abs/2509.22468)  
 **Code**: https://github.com/ariguiba/C-FREE  
 **Area**: Molecular Representation / Self-Supervised Pretraining / Graph Neural Networks  
-**Keywords**: Multimodal Molecular Graphs, Ego-Net, JEPA, Contrast-Free, 3D Conformations
+**Keywords**: Multimodal Molecular Graphs, Ego-Net, JEPA, Contrast-Free, 3D Conformations  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/learning_the_neighborhood_contrast-free_multimodal_self-supervised_molecular_gra/](https://en.papernotes.org/ICML2026/computational_biology/learning_the_neighborhood_contrast-free_multimodal_self-supervised_molecular_gra/)  
 
 ## TL;DR
 C-FREE decomposes molecules into $k$-EgoNet subgraphs with fixed radii. It encodes 2D topology and multiple 3D conformations using GINE, PaiNN, and Transformer architectures, followed by pretraining via JEPA-style latent space prediction. Without negative samples, data augmentation, or positional encodings, it outperforms multimodal baselines like UniMol and MolFM (trained on 19M–77M molecules) on 8 MoleculeNet tasks using only 0.33M molecules (GEOM).

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d9a3d7309f42efd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Underground Plant Exploration: Non-Destructive 3D Root Assessment with GPR Based on Point Graph Neural Network
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Underground_Plant_Exploration_Non-Destructive_3D_Root_Assessment_with_GPR_Based_CVPR_2026_paper.html)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Ground Penetrating Radar (GPR), 3D Root Reconstruction, Point Graph Neural Network, Hyperbola Detection, Point Cloud Upsampling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/](https://en.papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/)  
 
 ## TL;DR
 This paper reconstructs underground plant root systems as 3D point clouds non-destructively using Ground Penetrating Radar (GPR). The method first detects hyperbolas formed by root reflections on GPR B-scans and regresses their geometric parameters to obtain sparse 3D points. These points are then completed into a dense root system using a Point Graph Neural Network (Point GNN) featuring residual graph convolutions and dual-pooling attention, followed by an upsampling module. On simulated data, it achieves a detection AP of 0.857 and a reconstruction EMD of 5.03%, outperforming existing methods with the smallest parameter count of 20.98M.

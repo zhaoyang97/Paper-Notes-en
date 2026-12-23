@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0ad22e88c30874a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mean-Shift PCA by Knockoff Mean
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25460](https://arxiv.org/abs/2605.25460)  
 **Code**: None  
 **Area**: High-dimensional Statistics / Robust PCA / Random Matrix Theory  
-**Keywords**: Principal Component Analysis, Mean-shift Contamination, Knockoff, Random Matrix Theory, Spectral Invariance
+**Keywords**: Principal Component Analysis, Mean-shift Contamination, Knockoff, Random Matrix Theory, Spectral Invariance  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/](https://en.papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/)  
 
 ## TL;DR
 This paper utilizes Random Matrix Theory to prove that "mean-shift contamination" is asymptotically independent of true covariance spikes in the spectrum of the sample covariance matrix. Based on this, the authors propose MS-PCA, a two-stage algorithm: by intentionally injecting a "knockoff mean" (decoy mean-shift) and performing a second PCA, it identifies "decoy-driven" eigenvalues as contamination and removes them, thereby recovering true principal components using only standard PCA operations in high dimensions.

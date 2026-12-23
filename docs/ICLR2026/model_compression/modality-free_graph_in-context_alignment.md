@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1014b8c547edeea9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/modality-free_graph_in-context_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/modality-free_graph_in-context_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modality-free Graph In-context Alignment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.13434](https://arxiv.org/abs/2603.13434)  
 **Code**: [GitHub](https://github.com/JhuoW/MF-GIA)  
 **Area**: Model Compression  
-**Keywords**: Graph Foundation Models, In-context Learning, Cross-domain Alignment, Gradient Fingerprints, Meta-learning
+**Keywords**: Graph Foundation Models, In-context Learning, Cross-domain Alignment, Gradient Fingerprints, Meta-learning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/modality-free_graph_in-context_alignment/](https://en.papernotes.org/ICLR2026/model_compression/modality-free_graph_in-context_alignment/)  
 
 ## TL;DR
 The authors propose MF-GIA, the first graph in-context learning framework that simultaneously satisfies tuning-free inference, cross-domain alignment, and modality-free requirements. By capturing domain features via gradient fingerprints and aligning features and labels through FiLM-conditioned transformations, MF-GIA achieves SOTA performance on few-shot tasks across multiple graph domains.

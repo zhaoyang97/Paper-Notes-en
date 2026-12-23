@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e57799911bf81e5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/preference_is_more_than_comparisons_rethinking_dueling_bandits_with_augmented_hu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/preference_is_more_than_comparisons_rethinking_dueling_bandits_with_augmented_hu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference is More Than Comparisons: Rethinking Dueling Bandits with Augmented Human Feedback
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09047](https://arxiv.org/abs/2511.09047)  
 **Code**: [COLA-Laboratory/IPEA-HF](https://github.com/COLA-Laboratory/IPEA-HF)  
 **Area**: Recommender Systems / Preference Learning
-**Keywords**: Dueling Bandits, Preference Elicitation, Augmented Human Feedback, Confidence Bounds, Multi-Objective Optimization
+**Keywords**: Dueling Bandits, Preference Elicitation, Augmented Human Feedback, Confidence Bounds, Multi-Objective Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/preference_is_more_than_comparisons_rethinking_dueling_bandits_with_augmented_hu/](https://en.papernotes.org/AAAI2026/recommender/preference_is_more_than_comparisons_rethinking_dueling_bandits_with_augmented_hu/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3868cc5260bb95d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/wdt-md_wavelet_diffusion_transformers_for_microaneurysm_detection_in_fundus_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/wdt-md_wavelet_diffusion_transformers_for_microaneurysm_detection_in_fundus_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # WDT-MD: Wavelet Diffusion Transformers for Microaneurysm Detection in Fundus Images
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.08987](https://arxiv.org/abs/2511.08987)  
 **Code**: [GitHub](https://github.com/diaoquesang/WDT-MD)  
 **Area**: Medical Imaging  
-**Keywords**: Microaneurysm Detection, Diffusion Models, Wavelet Transform, Anomaly Detection, Diabetic Retinopathy
+**Keywords**: Microaneurysm Detection, Diffusion Models, Wavelet Transform, Anomaly Detection, Diabetic Retinopathy  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/wdt-md_wavelet_diffusion_transformers_for_microaneurysm_detection_in_fundus_imag/](https://en.papernotes.org/AAAI2026/medical_imaging/wdt-md_wavelet_diffusion_transformers_for_microaneurysm_detection_in_fundus_imag/)  
 
 ## TL;DR
 

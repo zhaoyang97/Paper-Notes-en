@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: c4e5f4c66e4928fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Reasoning Meets Its Laws
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.17901](https://arxiv.org/abs/2512.17901)  
 **Code**: [https://github.com/ASTRAL-Group/LoRe](https://github.com/ASTRAL-Group/LoRe)  
 **Area**: LLM Reasoning  
-**Keywords**: Large Reasoning Models, Laws of Reasoning, Compute Law, Compositionality, Supervised Fine-Tuning
+**Keywords**: Large Reasoning Models, Laws of Reasoning, Compute Law, Compositionality, Supervised Fine-Tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/)  
 
 ## TL;DR
 This paper introduces the Laws of Reasoning (LoRe) framework, theoretically formalizing linear compute scaling and exponential accuracy decay with respect to problem complexity, evaluates models via LoRe-Bench, and introduces SFT-Compo to enforce compute compositionality, substantially improving general reasoning performance.

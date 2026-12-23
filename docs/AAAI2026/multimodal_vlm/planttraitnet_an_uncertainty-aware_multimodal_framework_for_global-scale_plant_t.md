@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 670160da73cc859b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/planttraitnet_an_uncertainty-aware_multimodal_framework_for_global-scale_plant_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/planttraitnet_an_uncertainty-aware_multimodal_framework_for_global-scale_plant_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlantTraitNet: An Uncertainty-Aware Multimodal Framework for Global-Scale Plant Trait Inference from Citizen Science Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06943](https://arxiv.org/abs/2511.06943)  
 **Code**: [https://github.com/GeoSense-Freiburg/PlantTraitNet](https://github.com/GeoSense-Freiburg/PlantTraitNet)  
 **Area**: Multimodal VLM
-**Keywords**: Plant trait prediction, multimodal fusion, uncertainty estimation, citizen science, global-scale mapping
+**Keywords**: Plant trait prediction, multimodal fusion, uncertainty estimation, citizen science, global-scale mapping  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/planttraitnet_an_uncertainty-aware_multimodal_framework_for_global-scale_plant_t/](https://en.papernotes.org/AAAI2026/multimodal_vlm/planttraitnet_an_uncertainty-aware_multimodal_framework_for_global-scale_plant_t/)  
 
 ## TL;DR
 

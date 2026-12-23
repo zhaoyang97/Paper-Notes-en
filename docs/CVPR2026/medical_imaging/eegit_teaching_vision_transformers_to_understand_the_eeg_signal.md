@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 543f40dd00897702
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/eegit_teaching_vision_transformers_to_understand_the_eeg_signal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/eegit_teaching_vision_transformers_to_understand_the_eeg_signal/) for clean math rendering, diagrams, and cross-venue search.
+
 # EEGiT: Teaching Vision Transformers to Understand the EEG signal
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 543f40dd00897702
 **Code**: Not disclosed  
 **Area**: Brain Signal Decoding / Medical Imaging  
 **Keywords**: EEG Decoding, Vision Transformer, Cross-modal Alignment, Visual Prior Transfer, Brain-Computer Interface  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/eegit_teaching_vision_transformers_to_understand_the_eeg_signal/](https://en.papernotes.org/CVPR2026/medical_imaging/eegit_teaching_vision_transformers_to_understand_the_eeg_signal/)  
 
 ## TL;DR
 EEGiT "paints" 1D EEG time-series signals into 2D EEG patches similar to image patches. This allows a ViT pre-trained on ImageNet-21K to be directly used as an EEG encoder, leveraging visual priors from the image domain to alleviate EEG data scarcity. It achieves SOTA performance in both THINGS-EEG retrieval and EEG-3D classification.

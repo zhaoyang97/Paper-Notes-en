@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfdac9c4e825eef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoSMo3D: Open-World Promptable 3D Semantic Segmentation through LLM-Guided Canonical Spatial Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_CoSMo3D_Open-World_Promptable_3D_Semantic_Segmentation_through_LLM-Guided_Canonical_Spatial_CVPR_2026_paper.html)  
 **Code**: https://github.com/JinLi998/CoSMo3D  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-world segmentation, 3D semantic segmentation, canonical space, LLM-guided, cross-category alignment
+**Keywords**: Open-world segmentation, 3D semantic segmentation, canonical space, LLM-guided, cross-category alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/](https://en.papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/)  
 
 ## TL;DR
 CoSMo3D reformulates "open-world promptable 3D semantic segmentation" from "geometry-text matching in the input sensor coordinate system" into "reasoning about part semantics within an implicit canonical space learned from data". Guided by an LLM-guided cross-category canonicalized dataset and a training-only canonical branch (anchored by canonical map and canonical box calibration losses), the method forces the same functional parts under arbitrary poses, symmetries, and categories to converge into the same canonical embedding, significantly establishing a new state-of-the-art on multiple benchmarks.

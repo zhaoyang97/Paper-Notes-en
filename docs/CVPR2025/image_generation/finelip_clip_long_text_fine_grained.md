@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1acad222345999d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/finelip_clip_long_text_fine_grained/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/finelip_clip_long_text_fine_grained/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineLIP: Extending CLIP's Reach via Fine-Grained Alignment with Longer Text Inputs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01916](https://arxiv.org/abs/2504.01916)  
 **Code**: [https://github.com/tiiuae/FineLIP](https://github.com/tiiuae/FineLIP)  
 **Area**: Image Generation  
-**Keywords**: CLIP Extension, Long Text, Fine-Grained Alignment, Token-level Contrastive, Retrieval
+**Keywords**: CLIP Extension, Long Text, Fine-Grained Alignment, Token-level Contrastive, Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/finelip_clip_long_text_fine_grained/](https://en.papernotes.org/CVPR2025/image_generation/finelip_clip_long_text_fine_grained/)  
 
 ## TL;DR
 

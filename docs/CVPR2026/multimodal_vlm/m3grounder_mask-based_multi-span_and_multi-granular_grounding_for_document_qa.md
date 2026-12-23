@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 524217a76335e819
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3Grounder: Mask-Based Multi-Span and Multi-Granular Grounding for Document QA
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Venna_M3Grounder_Mask-Based_Multi-Span_and_Multi_Granular_Grounding_for_Document_QA_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Paper states code / data / models will be open-sourced)  
 **Area**: Multimodal VLM  
-**Keywords**: Document QA, pixel-level grounding, segmentation, multi-granularity, data engine
+**Keywords**: Document QA, pixel-level grounding, segmentation, multi-granularity, data engine  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/](https://en.papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/)  
 
 ## TL;DR
 M3Grounder transforms "answer localization" in Document QA from coarse bounding boxes to pixel-level segmentation. While the VLM generates answers, it emits `[GROUND]` tokens. Each token drives a promptable segmentation module via three MLP heads (phrase, line, and block levels) to produce nested multi-granular evidence masks, achieving SOTA results across four benchmarks.

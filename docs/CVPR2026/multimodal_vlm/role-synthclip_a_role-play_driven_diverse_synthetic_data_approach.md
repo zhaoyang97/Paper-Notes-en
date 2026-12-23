@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2287e91790976a85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Role-SynthCLIP: A Role-Play Driven Diverse Synthetic Data Approach
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2287e91790976a85
 **Code**: https://github.com/huangfu170/Role-SynthCLIP  
 **Area**: Multimodal VLM  
 **Keywords**: CLIP Pre-training, Synthetic Data, Role-Play Prompting, Multi-view Captioning, Data-efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/](https://en.papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/)  
 
 ## TL;DR
 Using "multi-expert role-play prompting" to drive MLLMs to generate multiple complementary captions from cognitive perspectives such as composition, narrative, and emotion. After denoising with a distilled role-aware filter, the approach achieves 64.1% Recall@1 on MS-COCO for CLIP-B/16 using only 1M images, surpassing the strongest synthetic data baseline trained on 5M pairs.

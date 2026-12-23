@@ -15,13 +15,17 @@ content_hash: 745e8d6124a7c19e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Limitations on Autoregressive Token Generation via Sequential Sampling
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.14615](https://arxiv.org/abs/2610.14615)  
 **OpenReview**: [https://openreview.net/forum?id=uMSfj7qk4w](https://openreview.net/forum?id=uMSfj7qk4w)  
 **Area**: Learning Theory  
-**Keywords**: autoregressive generation, sequential samplers, insertional sampling, pseudoentropy, cryptographic lower bounds
+**Keywords**: autoregressive generation, sequential samplers, insertional sampling, pseudoentropy, cryptographic lower bounds  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/](https://en.papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/)  
 
 ## TL;DR
 This paper models autoregressive and insertion-based token generation as randomized Boolean circuit samplers, proving that $k$ bits of private state can be eliminated at $O(2^k)$ circuit overhead, that stateless insertional sampling is strictly more expressive than fixed-order sequential sampling (even sampling a PRG), and that small-state sequential samplers cannot execute PRGs, public-key encryption, or public-key steganography.

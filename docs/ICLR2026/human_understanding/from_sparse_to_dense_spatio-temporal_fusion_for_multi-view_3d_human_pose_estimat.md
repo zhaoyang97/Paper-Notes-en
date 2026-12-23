@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 985077a73fbba7ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Sparse to Dense: Spatio-Temporal Fusion for Multi-View 3D Human Pose Estimation with DenseWarper
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 985077a73fbba7ba
 **Code**: [https://github.com/lingli1724/DenseWarper-ICLR2026](https://github.com/lingli1724/DenseWarper-ICLR2026)  
 **Area**: Multi-View 3D Human Pose Estimation / Spatio-Temporal Fusion  
 **Keywords**: Multi-view 3D Pose Estimation, Sparse Interleaved Input, Epipolar Geometry, Heatmap Fusion, Deformable Convolution, Temporal Completion  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/](https://en.papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/)  
 
 ## TL;DR
 This paper proposes a new paradigm called "Sparse Interleaved Input"—where $N$ cameras each capture one frame at different time steps instead of synchronous full-frame sampling. The DenseWarper framework (epipolar spatial fusion + deformable convolution temporal completion) is then used to restore sparse interleaved heatmaps into dense, spatio-temporally consistent pose sequences. It outperforms traditional synchronous multi-view inputs with only $1/N$ of the data and improves the effective output frame rate by $N$ times.

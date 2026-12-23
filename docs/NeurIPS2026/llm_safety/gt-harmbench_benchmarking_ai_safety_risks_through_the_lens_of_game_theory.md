@@ -14,6 +14,9 @@ tags:
 content_hash: 6936c3cbaab1d7e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory
 
 **Conference**: NeurIPS2026 (task-queue label, not independently verified acceptance)  
@@ -21,6 +24,7 @@ content_hash: 6936c3cbaab1d7e8
 **Code**: [https://github.com/causalNLP/gt-harmbench](https://github.com/causalNLP/gt-harmbench)  
 **Area**: Safety  
 **Keywords**: Strategic coordination, social welfare, game structure, institutional interventions, evaluation validity  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/](https://en.papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/)  
 
 ## TL;DR
 

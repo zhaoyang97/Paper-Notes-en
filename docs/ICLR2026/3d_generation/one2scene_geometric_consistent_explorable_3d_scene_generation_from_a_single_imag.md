@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4762e9138b2d8839
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # One2Scene: Geometric Consistent Explorable 3D Scene Generation from a Single Image
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.19766](https://arxiv.org/abs/2602.19766)  
 **Code**: [Project Page](https://one2scene5406.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Single-image 3D scene generation, panoramic depth estimation, 3D Gaussian Splatting, geometric scaffold, novel view synthesis
+**Keywords**: Single-image 3D scene generation, panoramic depth estimation, 3D Gaussian Splatting, geometric scaffold, novel view synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/](https://en.papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/)  
 
 ## TL;DR
 One2Scene is proposed to decompose the ill-posed problem of single-image to explorable 3D scene generation into three sub-tasks: (1) panoramic image generation to extend visual coverage, (2) a feed-forward 3DGS network to construct an explicit 3D geometric scaffold from sparse anchor views, and (3) scaffold-guided novel view synthesis. By fusing high-quality anchor views and geometric priors via Dual-LoRA, the method achieves geometrically consistent and realistic scene generation under large viewpoint changes, significantly outperforming SOTA.

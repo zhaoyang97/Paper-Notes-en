@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d25b004a2d31b42a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/ponderlm_pretraining_language_models_to_ponder_in_continuous_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/ponderlm_pretraining_language_models_to_ponder_in_continuous_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # PonderLM: Pretraining Language Models to Ponder in Continuous Space
 
 **Conference**: ICLR2026  
 **arXiv**: [2505.20674](https://arxiv.org/abs/2505.20674)  
 **Code**: To be confirmed  
 **Area**: Self-supervised learning  
-**Keywords**: pondering, language model, continuous space, test-time compute, pretraining
+**Keywords**: pondering, language model, continuous space, test-time compute, pretraining  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/ponderlm_pretraining_language_models_to_ponder_in_continuous_space/](https://en.papernotes.org/ICLR2026/self_supervised/ponderlm_pretraining_language_models_to_ponder_in_continuous_space/)  
 
 ## TL;DR
 PonderLM is proposed, which introduces a "pondering" mechanism during the pre-training phase. It transforms predicted probability distributions into continuous embeddings via weighted sums and performs repeated forward passes. Without requiring annotated data or reinforcement learning, a 2.8B model outperforms a 6.9B model across 9 downstream tasks.

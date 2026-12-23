@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1fead87cae156441
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/) for clean math rendering, diagrams, and cross-venue search.
+
 # A tale of two tails: Preferred and anti-preferred natural stimuli in visual cortex
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1fead87cae156441
 **Code**: https://github.com/cowleygroup/Gondur_et_al_2026.git; ImageBeagle: https://github.com/cowleygroup/ImageBeagle.git  
 **Area**: Computational Neuroscience / Visual Cortex  
 **Keywords**: V4 Visual Cortex, Anti-preferred Stimuli, Neural Tuning, Two-tailed Response Distribution, ImageBeagle  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/](https://en.papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/)  
 
 ## TL;DR
 This paper discovers that primate visual cortex V4 neurons do not just possess a "preferred stimulus" end; instead, they simultaneously exhibit preferred images that enhance firing and anti-preferred images that suppress baseline firing. Through electrophysiological validation, encoding models, psychophysical experiments, and the ImageBeagle search tool, the authors demonstrate that anti-preferred stimuli are an indispensable half for understanding V4 tuning.

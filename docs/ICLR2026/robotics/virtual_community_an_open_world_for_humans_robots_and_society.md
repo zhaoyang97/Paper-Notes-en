@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ab6e958908915183
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/) for clean math rendering, diagrams, and cross-venue search.
+
 # Virtual Community: An Open World for Humans, Robots, and Society
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: ab6e958908915183
 **Paper**: [Project Page](https://virtual-community-ai.github.io/)  
 **Code**: Open source (see project page)  
 **Area**: Robotics / Embodied AI / Multi-agent Simulation  
-**Keywords**: Open-world simulation, Embodied multi-agent, Human-robot coexistence, Physics engine, Scene generation
+**Keywords**: Open-world simulation, Embodied multi-agent, Human-robot coexistence, Physics engine, Scene generation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/](https://en.papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/)  
 
 ## TL;DR
 This paper constructs Virtual Community—an embodied multi-agent simulation platform based on the Genesis physics engine. It automatically generates open-world scenes and agent societies using real geospatial data, allowing humanoid avatars and various robots to coexist and interact within the same physical world. The platform includes two benchmarks, the "Community Planning Challenge" and the "Community Robot Challenge," to evaluate high-level multi-agent planning and low-level physical coordination.

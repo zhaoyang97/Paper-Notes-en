@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0691a2e1d314e99a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Graph Thumbnail: Robust Representation Learning with Global Evolutionary Skeleton
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a4e0zoaiD8](https://openreview.net/forum?id=a4e0zoaiD8)  
 **Code**: https://github.com/shiwning/TGT  
 **Area**: Graph Representation Learning / Temporal Graphs  
-**Keywords**: Temporal graphs, representation robustness, von Neumann graph entropy, information bottleneck, global evolution
+**Keywords**: Temporal graphs, representation robustness, von Neumann graph entropy, information bottleneck, global evolution  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/](https://en.papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/)  
 
 ## TL;DR
 TGT distills an entire temporal graph sequence into a static "thumbnail" (global evolutionary skeleton). It characterizes structural evolution via von Neumann graph entropy and feature evolution via the Donsker-Varadhan mutual information estimator. This thumbnail then serves as an Information Bottleneck (IB) constraint to guide representation learning. On Bitcoin, MathOverflow, and MOOC datasets, it significantly outperforms SOTA in link prediction under both clean and various noisy perturbations, particularly in fast-evolving and heavy-noise scenarios.

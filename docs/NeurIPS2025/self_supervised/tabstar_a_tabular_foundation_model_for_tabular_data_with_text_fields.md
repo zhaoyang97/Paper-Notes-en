@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a50c69fe43263303
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabSTAR: A Tabular Foundation Model for Tabular Data with Text Fields
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18125](https://arxiv.org/abs/2505.18125)  
 **Code**: [https://github.com/alanarazi7/TabSTAR](https://github.com/alanarazi7/TabSTAR)  
 **Area**: Tabular Learning / Foundation Models
-**Keywords**: tabular foundation model, text fields, target-aware tokens, cross-dataset learning, transfer learning
+**Keywords**: tabular foundation model, text fields, target-aware tokens, cross-dataset learning, transfer learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/](https://en.papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/)  
 
 ## TL;DR
 TabSTAR is a foundation model designed specifically for tabular data with text fields. It achieves target-aware text representations through end-to-end optimization with an unfrozen text encoder (e5-small-v2), injects target semantics via target-aware tokens, and enables cross-dataset transfer learning through a dataset-parameter-free architecture. After pre-training on 350 datasets, TabSTAR surpasses CatBoost-Tuned (4h tuning) on 12 out of 14 classification datasets and outperforms TabPFN-v2 on 8 out of 11 datasets.

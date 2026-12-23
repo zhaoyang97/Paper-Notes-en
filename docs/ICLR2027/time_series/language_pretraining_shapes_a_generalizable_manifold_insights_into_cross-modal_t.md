@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 508d609051f973d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/language_pretraining_shapes_a_generalizable_manifold_insights_into_cross-modal_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/language_pretraining_shapes_a_generalizable_manifold_insights_into_cross-modal_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.20449](https://arxiv.org/abs/2605.20449)  
 **OpenReview**: [https://openreview.net/forum?id=4C7KaZ5JSA](https://openreview.net/forum?id=4C7KaZ5JSA)  
 **Area**: Time Series  
-**Keywords**: cross-modal transfer, representation geometry, time series forecasting, language pretraining, mechanistic interpretability
+**Keywords**: cross-modal transfer, representation geometry, time series forecasting, language pretraining, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/language_pretraining_shapes_a_generalizable_manifold_insights_into_cross-modal_t/](https://en.papernotes.org/ICLR2027/time_series/language_pretraining_shapes_a_generalizable_manifold_insights_into_cross-modal_t/)  
 
 ## TL;DR
 This paper demonstrates that language-pretrained transformers transfer to time-series forecasting through representational geometry rather than semantics: autoregressive language pretraining already carves a reusable temporal manifold that yields coherent gradients and allows low-rank alignment to converge far faster than training from scratch.

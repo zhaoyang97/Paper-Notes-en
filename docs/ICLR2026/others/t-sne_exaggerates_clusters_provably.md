@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5876870f7d2c6889
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/t-sne_exaggerates_clusters_provably/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/t-sne_exaggerates_clusters_provably/) for clean math rendering, diagrams, and cross-venue search.
+
 # t-SNE Exaggerates Clusters, Provably
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.07746](https://arxiv.org/abs/2510.07746)  
 **Code**: [https://github.com/njbergam/tsne-exaggerates-clusters](https://github.com/njbergam/tsne-exaggerates-clusters)  
 **Area**: Data Visualization / Theoretical Analysis  
-**Keywords**: t-SNE, Cluster Exaggeration, Dimensionality Reduction, Misleading Visualization, Outliers
+**Keywords**: t-SNE, Cluster Exaggeration, Dimensionality Reduction, Misleading Visualization, Outliers  
+**Web**: [https://en.papernotes.org/ICLR2026/others/t-sne_exaggerates_clusters_provably/](https://en.papernotes.org/ICLR2026/others/t-sne_exaggerates_clusters_provably/)  
 
 ## TL;DR
 

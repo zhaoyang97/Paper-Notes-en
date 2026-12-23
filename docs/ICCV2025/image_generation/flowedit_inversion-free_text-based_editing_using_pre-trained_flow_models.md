@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a92450440ec77e99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/flowedit_inversion-free_text-based_editing_using_pre-trained_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/flowedit_inversion-free_text-based_editing_using_pre-trained_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowEdit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.08629](https://arxiv.org/abs/2412.08629)  
 **Code**: [https://github.com/fallenshock/FlowEdit](https://github.com/fallenshock/FlowEdit)  
 **Area**: Image Editing / Flow Models
-**Keywords**: Image Editing, Flow Models, Rectified Flow, Inversion-Free Editing, FLUX
+**Keywords**: Image Editing, Flow Models, Rectified Flow, Inversion-Free Editing, FLUX  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/flowedit_inversion-free_text-based_editing_using_pre-trained_flow_models/](https://en.papernotes.org/ICCV2025/image_generation/flowedit_inversion-free_text-based_editing_using_pre-trained_flow_models/)  
 
 ## TL;DR
 

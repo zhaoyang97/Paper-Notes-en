@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0470970c48851fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Material Magic Wand: Material-Aware Grouping of 3D Parts in Untextured Meshes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jain_Material_Magic_Wand_Material-Aware_Grouping_of_3D_Parts_in_Untextured_CVPR_2026_paper.html)  
 **Code**: Project Page https://umangi-jain.github.io/material-magic-wand (Code not explicitly open-sourced ⚠️)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Material-aware grouping, 3D part retrieval, Contrastive learning, Untextured meshes, Interactive modeling
+**Keywords**: Material-aware grouping, 3D part retrieval, Contrastive learning, Untextured meshes, Interactive modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/](https://en.papernotes.org/CVPR2026/3d_understanding/material_magic_wand_material-aware_grouping_of_3d_parts_in_untextured_meshes/)  
 
 ## TL;DR
 Addressing the challenge where "repetitive but geometrically distinct components should share the same material" in untextured meshes, this work proposes Material Magic Wand. By utilizing a part encoder that learns material-aware embeddings, each 3D part is encoded into a vector. Clicking a single part allows for automatic selection of all parts with the same material via nearest neighbor retrieval. On a self-constructed benchmark of 100 shapes and 241 queries, it outperforms the strongest baseline by 8.6% in retrieval AUC and 16.6% in grouping F1.

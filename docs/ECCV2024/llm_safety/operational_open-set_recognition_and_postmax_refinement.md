@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 13522cf6f7b35405
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/operational_open-set_recognition_and_postmax_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/operational_open-set_recognition_and_postmax_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Operational Open-Set Recognition and PostMax Refinement
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Open-Set Recognition, PostMax, OOSA metric, Extreme Value Distribution, Logit Normalization
+**Keywords**: Open-Set Recognition, PostMax, OOSA metric, Extreme Value Distribution, Logit Normalization  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/operational_open-set_recognition_and_postmax_refinement/](https://en.papernotes.org/ECCV2024/llm_safety/operational_open-set_recognition_and_postmax_refinement/)  
 
 ## TL;DR
 This paper proposes OOSA (Operational Open-Set Accuracy), an evaluation metric for practical deployment scenarios, and PostMax, a post-processing algorithm. By normalizing the maximum class logit with deep feature magnitude and mapping it through a Generalized Pareto Distribution (GPD), logits are converted into reasonable probability estimates, achieving statistically significant SOTA performance in large-scale evaluations.

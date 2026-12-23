@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64c491ccc09be39f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/nautilus_a_large_multimodal_model_for_underwater_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/nautilus_a_large_multimodal_model_for_underwater_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nautilus: A Large Multimodal Model for Underwater Scene Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27481](https://arxiv.org/abs/2510.27481)  
 **Code**: [GitHub](https://github.com/H-EmbodVis/NAUTILUS)  
 **Area**: Multimodal Vision-Language Models (Multimodal VLM)
-**Keywords**: underwater scene understanding, large multimodal model, visual feature enhancement, underwater imaging model, instruction tuning
+**Keywords**: underwater scene understanding, large multimodal model, visual feature enhancement, underwater imaging model, instruction tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/nautilus_a_large_multimodal_model_for_underwater_scene_understanding/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/nautilus_a_large_multimodal_model_for_underwater_scene_understanding/)  
 
 ## TL;DR
 

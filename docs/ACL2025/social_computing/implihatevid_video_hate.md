@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3025dc7a1b9b451e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/implihatevid_video_hate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/implihatevid_video_hate/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImpliHateVid: Implicit Hate Speech Detection in Videos
 
 **Conference**: ACL 2025  
 **arXiv**: [2508.06570](https://arxiv.org/abs/2508.06570)  
 **Code**: [GitHub](https://github.com/videohatespeech/Implicit_Video_Hate)  
 **Area**: Social Computing  
-**Keywords**: Implicit hate speech, video content moderation, multimodal, contrastive learning, dataset
+**Keywords**: Implicit hate speech, video content moderation, multimodal, contrastive learning, dataset  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/implihatevid_video_hate/](https://en.papernotes.org/ACL2025/social_computing/implihatevid_video_hate/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6a3a9e309fc27b49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # g3D-LF: Generalizable 3D-Language Feature Fields for Embodied Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17030](https://arxiv.org/abs/2411.17030)  
 **Code**: [MrZihan/g3D-LF](https://github.com/MrZihan/g3D-LF)  
 **Area**: Autonomous Driving / Embodied AI  
-**Keywords**: 3D Feature Fields, Vision-Language Navigation, Contrastive Learning, BEV Maps, Zero-Shot Object Navigation, Situated Question Answering
+**Keywords**: 3D Feature Fields, Vision-Language Navigation, Contrastive Learning, BEV Maps, Zero-Shot Object Navigation, Situated Question Answering  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/](https://en.papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 62a7b752b3fd5585
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/learning_auxiliary_tasks_improves_reference-free_hallucination_detection_in_open/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/learning_auxiliary_tasks_improves_reference-free_hallucination_detection_in_open/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Auxiliary Tasks Improves Reference-Free Hallucination Detection in Open-Domain Long-Form Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12265](https://arxiv.org/abs/2505.12265)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, Long-Form Generation, Auxiliary Tasks, Fine-Tuning, Reference-Free Detection
+**Keywords**: Hallucination Detection, Long-Form Generation, Auxiliary Tasks, Fine-Tuning, Reference-Free Detection  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/learning_auxiliary_tasks_improves_reference-free_hallucination_detection_in_open/](https://en.papernotes.org/ACL2025/hallucination/learning_auxiliary_tasks_improves_reference-free_hallucination_detection_in_open/)  
 
 ## TL;DR
 

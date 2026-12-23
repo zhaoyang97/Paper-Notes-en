@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d93d1e353d434e89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting AI-Generated Forgeries via Iterative Manifold Deviation Amplification
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.18842](https://arxiv.org/abs/2602.18842)  
 **Code**: To be confirmed  
 **Area**: Image Segmentation / AI Forgery Detection  
-**Keywords**: AI-generated image detection, Manifold deviation, MAE reconstruction, Iterative amplification, Image forgery localization
+**Keywords**: AI-generated image detection, Manifold deviation, MAE reconstruction, Iterative amplification, Image forgery localization  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/](https://en.papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/)  
 
 ## TL;DR
 The authors propose IFA-Net, which detects AI forgeries from the perspective of "modeling what is real" rather than "learning what is fake". By utilizing a frozen MAE to reconstruct inputs, the method produces residuals that expose regions deviating from the natural image manifold. Through a two-stage closed loop—coarse detection → task-adaptive prior injection → residual amplification → refinement—manifold deviations are iteratively amplified. The model achieves SOTA performance on both diffusion inpainting and traditional tampering detection.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a513d092c7de859b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # M2S: Multi-turn to Single-turn jailbreak in Red Teaming for LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.04856](https://arxiv.org/abs/2503.04856)  
 **Code**: [https://github.com/Junuha/M2S_DATA](https://github.com/Junuha/M2S_DATA)  
 **Area**: LLM Alignment  
-**Keywords**: jailbreak, red teaming, multi-turn, single-turn conversion, contextual blindness
+**Keywords**: jailbreak, red teaming, multi-turn, single-turn conversion, contextual blindness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/](https://en.papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/)  
 
 ## TL;DR
 This paper proposes the M2S framework, which compresses multi-turn human jailbreak conversations into single-turn prompts using three simple format conversion methods (Hyphenize/Numberize/Pythonize). This approach not only maintains but even exceeds the original multi-turn attack effectiveness (achieving an ASR up to 95.9%, improving by up to 17.5% over multi-turn attacks) while reducing token usage by more than half.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 547fe3cd0c1b86d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth Any Panoramas: A Foundation Model for Panoramic Depth Estimation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 547fe3cd0c1b86d6
 **Code**: https://insta360-researchteam.github.io/DAP_website/ (Project Page)  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Panoramic Depth Estimation, Metric Depth, Foundation Model, Pseudo-label, Equirectangular Distortion  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/](https://en.papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/)  
 
 ## TL;DR
 This paper proposes DAP (Depth Any Panoramas), a foundation model for panoramic **metric** depth estimation. Utilizing a "data-in-the-loop" approach, it feeds 2M indoor/outdoor and synthetic/real panoramic images into a three-stage pseudo-label distillation pipeline. Combined with a DINOv3 backbone, a plug-and-play distance mask head, and a set of distortion-aware geometric/sharpness losses, DAP achieves zero-shot SOTA on multiple benchmarks including Stanford2D3D, Matterport3D, and Deep360, providing particularly stable absolute scale predictions for outdoor long-range and sky regions.

@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 0658770e962cbb56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIND: An Evidence-State Decision Interface for Criteria-Grounded Psychiatric Inquiry and Diagnosis
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1417/)  
 **Code**: [https://github.com/Lingxi-mental-health/MIND](https://github.com/Lingxi-mental-health/MIND)  
 **Area**: LLM Reasoning  
-**Keywords**: Psychiatric Consultation, Evidence-State Decision Interface, Criteria Grounding, Process Supervision, Reinforcement Learning
+**Keywords**: Psychiatric Consultation, Evidence-State Decision Interface, Criteria Grounding, Process Supervision, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/](https://en.papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/)  
 
 ## TL;DR
 Addressing unsupported assertions and inquiry goal drift caused by unstructured text in multi-turn psychiatric consultation, MIND constructs a typed evidence state $E_t$ encompassing observed evidence, unresolved criterion checks, active differentials, and reliability-gated clinical supports, sharing this interface across policy decisions, 3D clinical process rewards, information-gain scoring, and trajectory rectification to achieve up to 8.8-point diagnostic gains under EMR-grounded simulation.

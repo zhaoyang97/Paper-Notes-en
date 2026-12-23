@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 671a8f59d36fd46a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Guidance Is a Controllable Policy Improvement Operator
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.23458](https://arxiv.org/abs/2505.23458)  
 **Code**: [https://github.com/kvfrans/cfgrl](https://github.com/kvfrans/cfgrl)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Guidance, Policy Improvement Operator, Classifier-Free Guidance, Offline Reinforcement Learning, Goal-Conditioned Behavioral Cloning
+**Keywords**: Diffusion Guidance, Policy Improvement Operator, Classifier-Free Guidance, Offline Reinforcement Learning, Goal-Conditioned Behavioral Cloning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/)  
 
 ## TL;DR
 This paper rigorously proves that classifier-free guidance in diffusion and flow-matching models is mathematically equivalent to a reinforcement learning policy improvement operator, introducing CFGRL to dynamically tune the exploration-optimality tradeoff at test time without retraining, and dramatically enhancing goal-conditioned behavioral cloning without learning any value function.

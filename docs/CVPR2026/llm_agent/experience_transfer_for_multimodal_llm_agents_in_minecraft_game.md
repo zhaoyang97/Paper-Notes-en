@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 87933db1feee0bea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/experience_transfer_for_multimodal_llm_agents_in_minecraft_game/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/experience_transfer_for_multimodal_llm_agents_in_minecraft_game/) for clean math rendering, diagrams, and cross-venue search.
+
 # Experience Transfer for Multimodal LLM Agents in Minecraft Game
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 87933db1feee0bea
 **Code**: None  
 **Area**: Agent / Multimodal VLM  
 **Keywords**: Experience Transfer, Multimodal Embodied Agent, In-Context Analogical Learning, Structured Memory, Minecraft  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/experience_transfer_for_multimodal_llm_agents_in_minecraft_game/](https://en.papernotes.org/CVPR2026/llm_agent/experience_transfer_for_multimodal_llm_agents_in_minecraft_game/)  
 
 ## TL;DR
 This paper proposes Echo—a "transfer-oriented" memory framework that explicitly decomposes reusable knowledge into five transfer dimensions: structure, attribute, process, function, and interaction. These are encapsulated into a unified Contextual State Descriptor (CSD). Using In-Context Analogical Learning (ICAL), the agent actively infers and verifies new tasks from the memory bank. In Minecraft "from-scratch" scenarios, this increases item unlocking speed by 1.3×–1.7× and leads to a "chain burst unlocking" phenomenon.

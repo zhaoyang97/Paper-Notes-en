@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 968ab6bb52199670
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # C-LoRA: Continual Low-Rank Adaptation for Pre-trained Visual Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2502.17920](https://arxiv.org/abs/2502.17920)  
 **Code**: [https://github.com/lambor9973/C-LoRA](https://github.com/lambor9973/C-LoRA)  
 **Area**: Model Compression  
-**Keywords**: Continual Learning, Low-Rank Adaptation, Vision Transformer, Catastrophic Forgetting, Routing Matrix
+**Keywords**: Continual Learning, Low-Rank Adaptation, Vision Transformer, Catastrophic Forgetting, Routing Matrix  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/](https://en.papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/)  
 
 ## TL;DR
 C-LoRA identifies that catastrophic forgetting in sequential LoRA fine-tuning is driven by coupled gradient amplification on critical rank-one subspaces rather than capacity bottlenecks, and resolves it via a decoupled routing matrix with stop-gradient base retention and importance gating in a single fixed-budget adapter.

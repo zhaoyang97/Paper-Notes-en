@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a07f3dcf7a06820
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenVidBench: A 6-Million Benchmark for AI-Generated Video Detection
 
 **Conference**: AAAI 2026  
 **arXiv**: [2501.11340](https://arxiv.org/abs/2501.11340)  
 **Code**: [Project Page](https://genvidbench.github.io/)  
 **Area**: Video Generation  
-**Keywords**: AI-generated video detection, benchmark dataset, cross-source cross-generator, video forensics, deepfake detection
+**Keywords**: AI-generated video detection, benchmark dataset, cross-source cross-generator, video forensics, deepfake detection  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/](https://en.papernotes.org/AAAI2026/video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/)  
 
 ## TL;DR
 

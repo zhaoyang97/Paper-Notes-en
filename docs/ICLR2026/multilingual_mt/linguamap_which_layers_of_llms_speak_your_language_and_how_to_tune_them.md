@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f2321296d24b0bfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinguaMap: Which Layers of LLMs Speak Your Language and How to Tune Them?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f2321296d24b0bfe
 **Code**: To be confirmed  
 **Area**: Multilingual / Machine Translation · Interpretability  
 **Keywords**: Multilingual LLM, Language Consistency, logit lens, Selective Fine-tuning, Layer Localization  
+**Web**: [https://en.papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/](https://en.papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/)  
 
 ## TL;DR
 By utilizing logit lens and hidden state similarity analysis, this work localizes the final few layers responsible for "language control" in mLLMs. Fine-tuning only these 3-5% of parameters increases language consistency across six languages from <20% to over 98%, achieving performance nearly equivalent to full fine-tuning.

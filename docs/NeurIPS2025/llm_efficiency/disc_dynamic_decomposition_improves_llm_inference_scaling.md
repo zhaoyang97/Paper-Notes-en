@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39ce218bde36138e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/disc_dynamic_decomposition_improves_llm_inference_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/disc_dynamic_decomposition_improves_llm_inference_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISC: Dynamic Decomposition Improves LLM Inference Scaling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.16706](https://arxiv.org/abs/2502.16706)  
 **Code**: [disc-search.github.io](https://disc-search.github.io/)  
 **Area**: LLM Efficiency
-**Keywords**: Test-time compute, dynamic decomposition, search algorithms, inference-time scaling, reasoning efficiency
+**Keywords**: Test-time compute, dynamic decomposition, search algorithms, inference-time scaling, reasoning efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/disc_dynamic_decomposition_improves_llm_inference_scaling/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/disc_dynamic_decomposition_improves_llm_inference_scaling/)  
 
 ## TL;DR
 DISC proposes a dynamic decomposition algorithm that automatically and recursively adjusts the granularity of reasoning steps at inference time based on the z-score (normalized maximum of sampled rewards) at each step — decomposing difficult steps more finely while taking larger strides over easy ones. It can be plugged into greedy search, Beam Search, and MCTS, achieving higher pass@k with fewer token budgets on APPS, MATH, and LiveCodeBench.

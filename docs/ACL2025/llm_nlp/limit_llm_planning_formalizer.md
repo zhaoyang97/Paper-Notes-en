@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d84039ce980dd6df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/limit_llm_planning_formalizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/limit_llm_planning_formalizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Limit of Language Models as Planning Formalizers
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d84039ce980dd6df
 **Code**: [https://github.com/CassieHuang22/llm-as-pddl-formalizer](https://github.com/CassieHuang22/llm-as-pddl-formalizer)  
 **Area**: LLM/NLP  
 **Keywords**: PDDL, planning formalization, LLM reasoning, neuro-symbolic, natural language to formal language  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/limit_llm_planning_formalizer/](https://en.papernotes.org/ACL2025/llm_nlp/limit_llm_planning_formalizer/)  
 
 ## TL;DR
 This study systematically evaluates the limits of the "LLM-as-Formalizer" methodology. For the first time, LLMs are required to generate complete PDDL representations (rather than partial ones) to formalize planning domains from textual descriptions of varying levels of naturalness. The strongest models (GPT-4o/o3-mini/DeepSeek-R1) can effectively formalize, outperforming direct planning, but performance decreases as descriptions become more natural. Weak models struggle with syntax errors, whereas strong models face semantic errors.

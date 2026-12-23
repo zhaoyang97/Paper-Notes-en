@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f8158764a234b47a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iterative Distillation for Reward-Guided Fine-Tuning of Diffusion Models in Biomolecular Design
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: f8158764a234b47a
 **Code**: [https://divelab.github.io/VIDD/](https://divelab.github.io/VIDD/)  
 **Area**: Computational Biology / Diffusion Model Fine-tuning / Reinforcement Learning  
 **Keywords**: Diffusion Models, Reward-guided Fine-tuning, Policy Distillation, Non-differentiable Rewards, Protein Design, Molecular Generation, Soft-optimal Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/](https://en.papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/)  
 
 ## TL;DR
 VIDD reformulates "fine-tuning diffusion models with rewards" as **offline policy distillation**: using a soft-optimal policy as a teacher, it is distilled into a student model by minimizing forward KL (value-weighted MLE). This achieves more stable and efficient reward optimization than PPO-based RL methods for biomolecular design tasks (proteins, DNA, small molecules) involving **non-differentiable rewards**.

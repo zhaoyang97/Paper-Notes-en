@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8af6e2681fd4ef9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # UPose3D: Uncertainty-Aware 3D Human Pose Estimation with Cross-View and Temporal Cues
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.14634](https://arxiv.org/abs/2404.14634)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Multi-view 3D Pose Estimation, Uncertainty Modeling, Cross-view Fusion, Temporal Modeling, Synthetic Data
+**Keywords**: Multi-view 3D Pose Estimation, Uncertainty Modeling, Cross-view Fusion, Temporal Modeling, Synthetic Data  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/](https://en.papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)  
 
 ## TL;DR
 Proposes UPose3D, an uncertainty-aware multi-view 3D human pose estimation method. By modeling 2D keypoint uncertainty with Normalizing Flow, utilizing a scalable cross-view point cloud projection fusion strategy, and employing a Pose Compiler module trained on synthetic data, it achieves state-of-the-art performance in Out-of-Distribution (OoD) scenarios without requiring 3D annotations, while remaining competitive with 3D-supervised methods in In-Distribution (InD) scenarios.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 154db3f397d93807
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/) for clean math rendering, diagrams, and cross-venue search.
+
 # M³E: Continual Vision-and-Language Navigation via Mixture of Macro and Micro Experts
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 154db3f397d93807
 **Code**: [https://yongliangliang.top/m3e](https://yongliangliang.top/m3e)  
 **Area**: Vision-and-Language Navigation / Continual Learning / Embodied AI  
 **Keywords**: VLN, Continual Learning, Mixture-of-Experts, Replay-free, Catastrophic Forgetting, MoE-LoRA  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/](https://en.papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/)  
 
 ## TL;DR
 M³E replaces the FFN layers of an LLM navigation agent with "Macro + Micro" dual-routed MoE-LoRA layers. The macro-router employs a GNN on a cognitive map for topology-aware scene-level expert selection, while the micro-router performs instruction-level expert selection based on token hidden states. Combined with a dynamic momentum update strategy that freezes or aggressively updates different experts, this approach achieves cross-environment continual learning under a **replay-free** constraint, improving both navigation success rates and anti-forgetting capabilities on R2R and REVERIE.

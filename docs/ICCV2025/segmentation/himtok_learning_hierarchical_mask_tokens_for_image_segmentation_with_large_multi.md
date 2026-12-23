@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7253c87830547447
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/himtok_learning_hierarchical_mask_tokens_for_image_segmentation_with_large_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/himtok_learning_hierarchical_mask_tokens_for_image_segmentation_with_large_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiMTok: Learning Hierarchical Mask Tokens for Image Segmentation with Large Multimodal Model
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.13026](https://arxiv.org/abs/2503.13026)  
 **Code**: [github.com/yayafengzi/LMM-HiMTok](https://github.com/yayafengzi/LMM-HiMTok)  
 **Area**: Image Segmentation / Large Multimodal Models
-**Keywords**: Hierarchical Mask Tokenization, Large Multimodal Model, Segmentation, Vector Quantization, Visual Grounding
+**Keywords**: Hierarchical Mask Tokenization, Large Multimodal Model, Segmentation, Vector Quantization, Visual Grounding  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/himtok_learning_hierarchical_mask_tokens_for_image_segmentation_with_large_multi/](https://en.papernotes.org/ICCV2025/segmentation/himtok_learning_hierarchical_mask_tokens_for_image_segmentation_with_large_multi/)  
 
 ## TL;DR
 

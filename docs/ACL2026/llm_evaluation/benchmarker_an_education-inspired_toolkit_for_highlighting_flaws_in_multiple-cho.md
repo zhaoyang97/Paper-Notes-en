@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5268ad70bea10337
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/benchmarker_an_education-inspired_toolkit_for_highlighting_flaws_in_multiple-cho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/benchmarker_an_education-inspired_toolkit_for_highlighting_flaws_in_multiple-cho/) for clean math rendering, diagrams, and cross-venue search.
+
 # BenchMarker: An Education-Inspired Toolkit for Highlighting Flaws in Multiple-Choice Benchmarks
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.06221](https://arxiv.org/abs/2602.06221)  
 **Code**: https://github.com/nbalepur/BenchMarker  
 **Area**: LLM Evaluation / Benchmark Quality Control  
-**Keywords**: MCQA, benchmark auditing, LLM-as-judge, writing errors, data contamination, shortcut detection
+**Keywords**: MCQA, benchmark auditing, LLM-as-judge, writing errors, data contamination, shortcut detection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/benchmarker_an_education-inspired_toolkit_for_highlighting_flaws_in_multiple-cho/](https://en.papernotes.org/ACL2026/llm_evaluation/benchmarker_an_education-inspired_toolkit_for_highlighting_flaws_in_multiple-cho/)  
 
 ## TL;DR
 Drawing on mature quality control frameworks for multiple-choice questions (MCQs) from the field of education, this work constructs BenchMarker. This tool uses LLM-as-judge to audit 12 mainstream NLP MCQA benchmarks across three dimensions: "contamination + shortcuts + writing errors." The study finds that 47% of TruthfulQA questions can be found directly online, while 100% of HellaSwag questions violate multiple writing rules. It empirically demonstrates that these flaws significantly inflate or deflate LLM accuracy and even alter model rankings.

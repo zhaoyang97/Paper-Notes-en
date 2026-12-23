@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72265278c0eacf92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entailment-Preserving First-order Logic Representations in Natural Language Entailment
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16757](https://arxiv.org/abs/2502.16757)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: First-order logic, natural language entailment, semantic parsing, Learning-to-rank, theorem proving
+**Keywords**: First-order logic, natural language entailment, semantic parsing, Learning-to-rank, theorem proving  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/](https://en.papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/)  
 
 ## TL;DR
 This paper formally defines the Entailment-Preserving First-Order Logic Representation (EPF) task and a set of reference-free evaluation metrics (EPR family). It proposes an iterative learning-to-rank training method that optimizes the NL→FOL translation of T5 models via the BRIO loss, enabling the generated FOL representations to be verified for entailment relations by automated theorem provers. It improves EPR by 1.8–2.7% and EPR@16 by 17.4–20.6% across three datasets.

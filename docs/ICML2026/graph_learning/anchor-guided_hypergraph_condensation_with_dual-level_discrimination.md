@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1a4f500b4698871
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchor-guided Hypergraph Condensation with Dual-level Discrimination
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10001](https://arxiv.org/abs/2605.10001)  
 **Code**: Not publicly available  
 **Area**: Graph Learning / Hypergraph Neural Networks / Dataset Distillation (Graph/Hypergraph Condensation)  
-**Keywords**: hypergraph condensation, HKPR diffusion, anchor-guided hyperedge, dual-level discrimination, MMD
+**Keywords**: hypergraph condensation, HKPR diffusion, anchor-guided hyperedge, dual-level discrimination, MMD  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/](https://en.papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/)  
 
 ## TL;DR
 AHGCDD reformulates hypergraph condensation (HGC) from a decoupled paradigm of "training a structure generator then matching trajectories" into an end-to-end framework. It embeds structural information into initial features using Heat-Kernel-PageRank, synthesizes sparse learnable hyperedges via an anchor-guided approach based on feature distances, and replaces expensive HNN retraining with a dual-level discrimination loss (prototype MMD + instance-level contrastive). It achieves ≥SOTA across 5 hypergraph benchmarks with up to a 144× speedup.

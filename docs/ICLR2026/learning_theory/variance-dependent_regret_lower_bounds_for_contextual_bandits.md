@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ac3b8009aeddc239
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/variance-dependent_regret_lower_bounds_for_contextual_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/variance-dependent_regret_lower_bounds_for_contextual_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variance-Dependent Regret Lower Bounds for Contextual Bandits
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zM23kMEt5q](https://openreview.net/forum?id=zM23kMEt5q)  
 **Code**: None (Pure theory)  
 **Area**: Learning Theory / Online Learning  
-**Keywords**: Contextual bandits, Variance-dependent regret, Lower bounds, Peeling technique, High-probability lower bounds
+**Keywords**: Contextual bandits, Variance-dependent regret, Lower bounds, Peeling technique, High-probability lower bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/variance-dependent_regret_lower_bounds_for_contextual_bandits/](https://en.papernotes.org/ICLR2026/learning_theory/variance-dependent_regret_lower_bounds_for_contextual_bandits/)  
 
 ## TL;DR
 This paper establishes the first lower bound for "variance-dependent regret" in linear contextual bandits that matches the upper bound (up to logarithmic factors) at $\Omega\!\big(d\sqrt{\sum_k \sigma_k^2}\big)$. This result covers any pre-determined variance sequence as well as adaptive weak adversary sequences. Furthermore, it demonstrates through a counter-example that such lower bounds cannot hold once an adversary can select variances after observing the decision sets.

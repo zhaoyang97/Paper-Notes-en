@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d103930df80ec299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # VL-SAE: Interpreting and Enhancing Vision-Language Alignment with a Unified Concept Set
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21323](https://arxiv.org/abs/2510.21323)  
 **Code**: [https://github.com/ssfgunner/VL-SAE](https://github.com/ssfgunner/VL-SAE)  
 **Area**: Multimodal VLM / Interpretability / Representation Alignment
-**Keywords**: Sparse Autoencoder, vision-language alignment, unified concept set, interpretability, hallucination mitigation
+**Keywords**: Sparse Autoencoder, vision-language alignment, unified concept set, interpretability, hallucination mitigation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/](https://en.papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/)  
 
 ## TL;DR
 This paper proposes VL-SAE, a sparse autoencoder with a distance-based encoder and modality-specific decoders that maps the semantics of both visual and linguistic representations onto a unified concept set, thereby interpreting and enhancing the vision-language alignment mechanism of VLMs. The approach yields an average improvement of 0.6–0.9% on zero-shot classification and outperforms the dedicated method VCD on POPE hallucination mitigation.

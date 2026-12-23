@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d9e30bd82183d01c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/) for clean math rendering, diagrams, and cross-venue search.
+
 # FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d9e30bd82183d01c
 **Code**: [https://github.com/lcqysl/FrameThinker](https://github.com/lcqysl/FrameThinker)  
 **Area**: Multimodal / Long Video Reasoning / Reinforcement Learning  
 **Keywords**: Long Video Reasoning, LVLM, Multi-turn Interaction, Active Frame Selection, GRPO, Reward Design  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/](https://en.papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/)  
 
 ## TL;DR
 FrameThinker enables visual language models to "think while watching long videos" like a detective—initially performing a sparse scan, then "zooming in" to key segments for multi-turn frame selection based on reasoning needs. Using SFT for action syntax and RL for decision strategy, it achieves a new SOTA of 76.1% on LongVideo-Reason with an average of 20.6 frames (compared to 512 frames used by competitors).

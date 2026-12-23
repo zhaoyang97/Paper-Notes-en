@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2040fb66ec88e3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/prosody_as_supervision_bridging_the_non-verbal--verbal_for_multilingual_speech_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/prosody_as_supervision_bridging_the_non-verbal--verbal_for_multilingual_speech_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prosody as Supervision: Bridging the Non-Verbal–Verbal for Multilingual Speech Emotion Recognition
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17647](https://arxiv.org/abs/2604.17647)  
 **Code**: [Project Page](https://helixometry.github.io/NOVA-ARC---ACL26/)  
 **Area**: Multilingual Translation  
-**Keywords**: Non-verbal speech supervision, hyperbolic representation learning, optimal transport alignment, prosodic codebook, cross-lingual emotion transfer
+**Keywords**: Non-verbal speech supervision, hyperbolic representation learning, optimal transport alignment, prosodic codebook, cross-lingual emotion transfer  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/prosody_as_supervision_bridging_the_non-verbal--verbal_for_multilingual_speech_e/](https://en.papernotes.org/ACL2026/multilingual_mt/prosody_as_supervision_bridging_the_non-verbal--verbal_for_multilingual_speech_e/)  
 
 ## TL;DR
 

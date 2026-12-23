@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: dbf5c1ad7b94f75e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEM: Generating LiDAR World Model via Deformable Mamba
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: dbf5c1ad7b94f75e
 **Code**: https://github.com/wuyang98/GEM  
 **Area**: Autonomous Driving / LiDAR World Model / Diffusion Models  
 **Keywords**: LiDAR World Model, Deformable Mamba, Dynamic-Static Decoupling, Latent Diffusion, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/](https://en.papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/)  
 
 ## TL;DR
 GEM aligns LiDAR scan sequences with Mamba's step-by-step scanning mechanism. It utilizes a Mamba scene tokenizer to compress unordered point clouds into ordered latents, followed by unsupervised decoupling of dynamic objects and static environments modeled by a triple-path deformable Mamba. Ultimately, it establishes a new SOTA for 1s/3s future prediction on nuScenes/KITTI (reducing Chamfer Distance by 81% compared to the runner-up at 1s), while supporting autonomous rollout and BEV-controllable "what-if" generation.

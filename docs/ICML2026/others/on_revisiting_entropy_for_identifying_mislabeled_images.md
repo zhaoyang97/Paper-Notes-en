@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f08ffe578e5a5f62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/on_revisiting_entropy_for_identifying_mislabeled_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/on_revisiting_entropy_for_identifying_mislabeled_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Revisiting Entropy for Identifying Mislabeled Images
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31090](https://arxiv.org/abs/2605.31090)  
 **Code**: https://github.com/MedAITech/SEI  
 **Area**: Noisy Labels / Robust Learning / Representation Learning / Training Dynamics  
-**Keywords**: Mislabeled Image Detection, Training Dynamics, Signed Entropy, CLIP, Medical Imaging
+**Keywords**: Mislabeled Image Detection, Training Dynamics, Signed Entropy, CLIP, Medical Imaging  
+**Web**: [https://en.papernotes.org/ICML2026/others/on_revisiting_entropy_for_identifying_mislabeled_images/](https://en.papernotes.org/ICML2026/others/on_revisiting_entropy_for_identifying_mislabeled_images/)  
 
 ## TL;DR
 It is observed that the phenomenon where "mislabeled samples maintain high predictive entropy throughout training" is insufficient to distinguish them from hard clean samples. This work introduces **signed entropy** by multiplying entropy with a sign bit indicating "whether the prediction aligns with the given label." By accumulating this over training epochs into the **SEI** statistic, the method achieves a new SOTA in mislabeled detection (up to 11%+ improvement) on medical datasets (ISIC/DeepDRiD/PANDA/CheXpert) and CIFAR-100N in a plug-and-play manner.

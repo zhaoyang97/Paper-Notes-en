@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f7bd47b54a6112d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Alignment via Birkhoff Relaxation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.05323](https://arxiv.org/abs/2503.05323)  
 **Code**: [smv30/convex_rel_for_graph_alignment](https://github.com/smv30/convex_rel_for_graph_alignment)  
 **Area**: Graph Algorithms / Combinatorial Optimization
-**Keywords**: graph alignment, quadratic assignment, Birkhoff polytope, convex relaxation, phase transition, Gaussian Wigner Model
+**Keywords**: graph alignment, quadratic assignment, Birkhoff polytope, convex relaxation, phase transition, Gaussian Wigner Model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/](https://en.papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/)  
 
 ## TL;DR
 

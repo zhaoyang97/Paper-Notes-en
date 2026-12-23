@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6e9e8c60668816ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # DirMoE: Dirichlet-Routed Mixture of Experts
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 6e9e8c60668816ff
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / MoE Routing  
 **Keywords**: Mixture-of-Experts, Differentiable Routing, Dirichlet Variational, Gumbel-Sigmoid, Sparsity Control, Expert Specialization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/](https://en.papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/)  
 
 ## TL;DR
 DirMoE decouples MoE routing into two separate decisions: "which experts to select (Bernoulli/Gumbel-Sigmoid)" and "how to distribute weights among selected experts (Dirichlet)." Using a Dirichlet Variational Autoencoder framework, it achieves end-to-end differentiability and introduces a mathematically guaranteed "sparsity knob" $\lambda$ for direct calibration, enhancing expert specialization without the need for auxiliary load-balancing losses.

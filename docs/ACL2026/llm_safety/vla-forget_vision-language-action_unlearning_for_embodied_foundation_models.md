@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5674d04399bbb676
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.03956](https://arxiv.org/abs/2604.03956)  
 **Code**: [GitHub](https://github.com/raviranjan-ai/VLA-Forget)  
 **Area**: Multimodal VLM  
-**Keywords**: Machine Unlearning, VLA Models, Embodied Intelligence, Multimodal Unlearning, Selective Editing
+**Keywords**: Machine Unlearning, VLA Models, Embodied Intelligence, Multimodal Unlearning, Selective Editing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/](https://en.papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/)  
 
 ## TL;DR
 Ours proposes VLA-Forget, the first hybrid unlearning framework for Vision-Language-Action (VLA) models. By employing ratio-aware selective editing for perception/cross-modal layers and significance-based selective editing for reasoning/action layers, it achieves target behavior removal while maintaining perception accuracy (+22%) and task success rate (+9%).

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 076d4623c2d8306a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Optimal Algorithms Still Optimal? Rethinking Sorting in LLM-Based Pairwise Ranking with Batching and Caching
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24643](https://arxiv.org/abs/2505.24643)  
 **Area**: LLM / Information Retrieval  
 **Keywords**: Pairwise Ranking, Sorting Algorithms, LLM Inference Cost, Batching, Caching Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/](https://en.papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/)  
 
 ## TL;DR
 This paper re-examines the choice of sorting algorithms in LLM-based Pairwise Ranking Prompting (PRP). It proposes a core cost model based on the number of LLM inference calls rather than the number of comparisons. It is found that the classical optimal algorithm, Heapsort, is no longer optimal when batching and caching optimizations are introduced. Quicksort reduces the number of inference calls by 44% when the batch size $\ge 2$, providing a new optimal choice for PRP sorting.

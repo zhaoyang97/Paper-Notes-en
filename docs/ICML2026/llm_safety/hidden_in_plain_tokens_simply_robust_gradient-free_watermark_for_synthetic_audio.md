@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 116c94f058ebbcd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden in Plain Tokens: Simply Robust, Gradient-Free Watermark for Synthetic Audio
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25967](https://arxiv.org/abs/2605.25967)  
 **Code**: https://g-milis.github.io/projects/nograd-audio-wm.html (Project Page + Partial Code)  
 **Area**: Safety  
-**Keywords**: Autoregressive Audio Watermarking, KGW, Re-encoding Robustness, Vocabulary Community Detection, Gradient-Free
+**Keywords**: Autoregressive Audio Watermarking, KGW, Re-encoding Robustness, Vocabulary Community Detection, Gradient-Free  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/](https://en.papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/)  
 
 ## TL;DR
 To address the exponential decay of watermark signals caused by "decoding → re-encoding non-idempotency" in autoregressive audio generation under KGW-style token watermarking, the authors perform Leiden community detection on the codec's confusion matrix to derive a contracted "cluster vocabulary." By defining green/red sets on clusters rather than individual tokens, this gradient-free, black-box approach raises the exponential base of the $z$-score from $r$ to $r_{cl} > r$. Detectability is improved by several orders of magnitude compared to baselines and WMAR (which requires fine-tuning), demonstrating inherent robustness to perturbations like MP3 compression, denoising, and cropping.

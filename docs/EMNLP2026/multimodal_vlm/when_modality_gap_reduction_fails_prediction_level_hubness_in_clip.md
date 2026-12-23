@@ -14,12 +14,16 @@ tags:
 content_hash: d1f6a8a466c79b8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_hubness_in_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_hubness_in_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Modality Gap Reduction Fails: Prediction-Level Hubness in CLIP
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1002/)  
 **Area**: Multimodal VLM  
-**Keywords**: Modality Gap, CLIP, Prediction-Level Hubness, Zero-Shot Classification, Decision Boundaries
+**Keywords**: Modality Gap, CLIP, Prediction-Level Hubness, Zero-Shot Classification, Decision Boundaries  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_hubness_in_clip/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_hubness_in_clip/)  
 
 ## TL;DR
 This paper reveals why reducing the average image–text modality gap in CLIP often fails to improve zero-shot accuracy: geometric displacement introduces asymmetric class-wise score shifts, inducing "prediction-level hubness" in the output space where predictions collapse onto a small subset of erroneous class prototypes.

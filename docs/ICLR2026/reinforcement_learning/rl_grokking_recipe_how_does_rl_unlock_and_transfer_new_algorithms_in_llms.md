@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c95eb044c118f1b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL Grokking Recipe: How Does RL Unlock and Transfer New Algorithms in LLMs?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CJJ8VxOWbG](https://openreview.net/forum?id=CJJ8VxOWbG)  
 **Code**: https://github.com/sunblaze-ucb/rl-grok-recipe  
 **Area**: Reinforcement Learning / LLM Reasoning / Code Generation  
-**Keywords**: RLVR, grokking, learnability, generalization, controlled synthetic benchmarks
+**Keywords**: RLVR, grokking, learnability, generalization, controlled synthetic benchmarks  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/)  
 
 ## TL;DR
 The authors developed a controlled synthetic programming benchmark, DELTA, demonstrating that on "hard problem families" where base models fail to sample any correct solution ($pass@K=0$), a staged RL recipe—initial dense per-test reward warmup followed by a switch to binary full-pass reward—enables models to undergo a grokking phase transition after a near-zero reward plateau, jumping to near-perfect scores. This process unlocks entirely new algorithmic strategies unavailable to the base model and systematically characterizes generalization boundaries along three axes: exploration, composition, and transformation.

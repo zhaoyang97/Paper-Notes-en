@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7e2acaa9420af82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLFTSim: Realistic and Controllable Multi-Agent Traffic Simulation via Reinforcement Learning Fine-Tuning
 
 **Conference**: CVPR2026  
@@ -22,6 +25,7 @@ content_hash: d7e2acaa9420af82
 **Code**: [Project Homepage](https://ehsan-ami.github.io/rlftsim)  
 **Area**: Autonomous Driving / Traffic Simulation  
 **Keywords**: Multi-agent traffic simulation, Reinforcement Learning Fine-Tuning, Realism Meta-metric, Goal-conditioned control, Hindsight Experience Replay  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/](https://en.papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/)  
 
 ## TL;DR
 A pre-trained imitation learning traffic simulation model (SMART) is fine-tuned in a closed-loop setting using Reinforcement Learning. By utilizing Waymo's Realism Meta-metric (RMM) as the reward and transforming it into a low-variance, dense per-rollout reward via a Leave-One-Out modification (MLOO), the method achieves SOTA realism on WOMD. Furthermore, the ability to "controllably generate specific scenarios" is distilled using goal-conditioning and Hindsight Experience Replay (HER).

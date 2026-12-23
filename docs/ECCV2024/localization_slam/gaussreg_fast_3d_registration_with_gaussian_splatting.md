@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bacc061ad9aca84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussReg: Fast 3D Registration with Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05254](https://arxiv.org/abs/2407.05254)  
 **Code**: [https://jiahao620.github.io/gaussreg](https://jiahao620.github.io/gaussreg)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Gaussian Splatting, 3D Registration, Coarse-to-Fine, Image-Guided, Scene Reconstruction
+**Keywords**: Gaussian Splatting, 3D Registration, Coarse-to-Fine, Image-Guided, Scene Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/](https://en.papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/)  
 
 ## TL;DR
 

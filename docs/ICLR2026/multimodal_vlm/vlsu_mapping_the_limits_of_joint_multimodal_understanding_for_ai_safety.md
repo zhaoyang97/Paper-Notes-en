@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf9bbb86a354c110
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLSU: Mapping the Limits of Joint Multimodal Understanding for AI Safety
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OzPAI04hi5](https://openreview.net/forum?id=OzPAI04hi5)  
 **Code**: https://github.com/apple/ml-vlsu  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: Multimodal Safety, Joint Understanding, Safety Benchmark, borderline severity, Compositional Reasoning
+**Keywords**: Multimodal Safety, Joint Understanding, Safety Benchmark, borderline severity, Compositional Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/](https://en.papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/)  
 
 ## TL;DR
 The authors construct VLSU—a multimodal safety benchmark containing 8,187 real image-text pairs, covering 15 harm categories and 17 safety combination patterns. The study systematically reveals a fundamental defect in mainstream VLMs: while maintaining 90%+ accuracy in unimodal safety scenarios, performance plummets to 20–55% in "jointly harmful" scenarios where individual modalities are safe but their combination requires cross-modal joint reasoning.

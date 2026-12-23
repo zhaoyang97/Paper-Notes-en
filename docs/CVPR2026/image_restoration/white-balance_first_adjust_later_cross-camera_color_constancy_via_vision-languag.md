@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2dbf66e327db2135
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # White-Balance First, Adjust Later: Cross-Camera Color Constancy via Vision-Language Evaluation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.19613](https://arxiv.org/abs/2605.19613)  
 **Code**: https://github.com/NothingIknow/VLM-CC (Available)  
 **Area**: Image Restoration / Color Constancy (Low-level Vision)  
-**Keywords**: Color Constancy, Auto White Balance, Cross-camera Generalization, Vision-Language Models, Iterative Feedback
+**Keywords**: Color Constancy, Auto White Balance, Cross-camera Generalization, Vision-Language Models, Iterative Feedback  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/](https://en.papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/)  
 
 ## TL;DR
 This work reformulates color constancy (light source estimation) from "direct RGB regression" into a closed-loop process of "white-balance first, then let VLM provide feedback for iterative correction." In each round, the current estimate is used to white-balance the image and convert it into a pseudo-sRGB format. A LoRA-finetuned VLM judges whether the image remains red/green/blue-tinted, driving the rotation of the light source direction toward the corresponding axis until convergence. Without requiring target camera calibration or retraining, it achieves SOTA performance on four cross-camera benchmarks, significantly reducing errors in the most difficult 25% of samples.

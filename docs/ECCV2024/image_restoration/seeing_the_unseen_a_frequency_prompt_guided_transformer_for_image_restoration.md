@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1d8dcf9ef556c233
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing the Unseen: A Frequency Prompt Guided Transformer for Image Restoration
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.00288](https://arxiv.org/abs/2404.00288)  
 **Code**: [https://github.com/joshyZhou/FPro](https://github.com/joshyZhou/FPro)  
 **Area**: Image Restoration / Low-level Vision  
-**Keywords**: image restoration, Frequency Prompt, Dual Prompt Block, Gated Dynamic Decoupler, Transformer
+**Keywords**: image restoration, Frequency Prompt, Dual Prompt Block, Gated Dynamic Decoupler, Transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/](https://en.papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/)  
 
 ## TL;DR
 

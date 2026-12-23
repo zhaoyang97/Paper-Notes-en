@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f96571d662f095de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Point-based Crowd Counting and Localization Based on Auxiliary Point Guidance
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.10589](https://arxiv.org/abs/2405.10589)  
 **Code**: Mentioned in the paper that it will be released  
 **Area**: Human Understanding  
-**Keywords**: Crowd Counting, Crowd Localization, Point Supervision, Matching Instability, Implicit Feature Interpolation
+**Keywords**: Crowd Counting, Crowd Localization, Point Supervision, Matching Instability, Implicit Feature Interpolation  
+**Web**: [https://en.papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/](https://en.papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/)  
 
 ## TL;DR
 

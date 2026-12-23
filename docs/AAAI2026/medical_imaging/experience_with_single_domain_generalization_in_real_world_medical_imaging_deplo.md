@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f5f2117e7a0f6944
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/experience_with_single_domain_generalization_in_real_world_medical_imaging_deplo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/experience_with_single_domain_generalization_in_real_world_medical_imaging_deplo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Experience with Single Domain Generalization in Real World Medical Imaging Deployments
 
 **Conference**: AAAI2026
@@ -24,7 +27,8 @@ content_hash: f5f2117e7a0f6944
 **Authors**: Ayan Banerjee (ASU), Komandoor Srivathsan, Sandeep K.S. Gupta (ASU)
 **Code**: Not released  
 **Area**: Medical Imaging
-**Keywords**: Single domain generalization, rare class detection, expert knowledge integration, medical imaging deployment, diabetic retinopathy, epileptic focus localization, coronary artery disease
+**Keywords**: Single domain generalization, rare class detection, expert knowledge integration, medical imaging deployment, diabetic retinopathy, epileptic focus localization, coronary artery disease  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/experience_with_single_domain_generalization_in_real_world_medical_imaging_deplo/](https://en.papernotes.org/AAAI2026/medical_imaging/experience_with_single_domain_generalization_in_real_world_medical_imaging_deplo/)  
 
 ## TL;DR
 

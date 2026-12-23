@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6a8afba7ea00f4d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks
 
 **Conference**: CVPR 2025  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency  
-**Keywords**: MoE, ViT, Model Compression, Expert Extraction, Sparse Activation
+**Keywords**: MoE, ViT, Model Compression, Expert Extraction, Sparse Activation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/](https://en.papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/)  
 
 ## TL;DR
 A method is proposed to automatically extract MoE (Mixture-of-Experts) variants from pre-trained ViTs. By first clustering the output activation patterns of MLP layers and then extracting corresponding subnetworks as experts, this approach avoids training MoEs from scratch. It recovers 98% of the original performance on ImageNet-1k with only minimal fine-tuning, while reducing FLOPs and model size by 36% and 32%, respectively.

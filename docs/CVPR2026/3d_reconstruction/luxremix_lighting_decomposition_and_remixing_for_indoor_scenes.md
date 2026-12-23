@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d48a99eec121f1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # LuxRemix: Lighting Decomposition and Remixing for Indoor Scenes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.15283](https://arxiv.org/abs/2601.15283)  
 **Code**: https://luxremix.github.io (Project page, including video/interactive demos)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Indoor scene relighting, lighting decomposition, OLAT, multi-view consistency, 3D Gaussian Splatting
+**Keywords**: Indoor scene relighting, lighting decomposition, OLAT, multi-view consistency, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/](https://en.papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/)  
 
 ## TL;DR
 LuxRemix utilizes a generative single-image lighting decomposition model to break down complex indoor illumination into "One-Light-At-a-Time" (OLAT) components. These results are consistently propagated across all viewpoints via multi-view lighting harmonization and encoded into a relightable 3D Gaussian Splatting representation, enabling users to independently toggle, recolor, or adjust the brightness of each light source in real-time from any perspective.

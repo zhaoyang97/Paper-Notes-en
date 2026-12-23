@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afdcd7647afd8f57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selective Amnesia using Contrastive Subnet Erasure for Class Level Unlearning in Vision Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pramanik_Selective_Amnesia_using_Contrastive_Subnet_Erasure_for_Class_Level_Unlearning_CVPR_2026_paper.html)  
 **Code**: https://github.com/VishalPramanik/CSE  
 **Area**: Safety  
-**Keywords**: Concept Unlearning, Class-level unlearning, Channel editing, Generalized eigenvalue analysis, Cross-dataset evaluation
+**Keywords**: Concept Unlearning, Class-level unlearning, Channel editing, Generalized eigenvalue analysis, Cross-dataset evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/](https://en.papernotes.org/CVPR2026/llm_safety/selective_amnesia_using_contrastive_subnet_erasure_for_class_level_unlearning_in/)  
 
 ## TL;DR
 CSE addresses "class-level concept unlearning" for pre-trained vision models—making the model completely unable to recognize an entire semantic category (rather than just forgetting specific training samples). It avoids training and does not modify task heads; instead, it employs contrastive subnet discovery to identify a small subset of channels responsible for the target class, applies calibrated attenuation, and algebraically folds the changes into the next layer to achieve zero inference overhead, stability, and reduced collateral damage to non-target classes.

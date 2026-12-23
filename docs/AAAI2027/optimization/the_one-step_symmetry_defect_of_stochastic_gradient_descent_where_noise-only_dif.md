@@ -12,12 +12,16 @@ tags:
 content_hash: 363b052bb032d1f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif/) for clean math rendering, diagrams, and cross-venue search.
+
 # The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads
 
 **Conference**: AAAI 2027 (acceptance self-reported by the author; not officially verified)  
 **arXiv**: [2612.06810](https://arxiv.org/abs/2612.06810)  
 **Area**: Optimization  
 **Keywords**: stochastic gradient descent, rescaling symmetry, one-step symmetry defect, Markov operator, drift feedback  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif/](https://en.papernotes.org/AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif/)  
 
 ## TL;DR
 

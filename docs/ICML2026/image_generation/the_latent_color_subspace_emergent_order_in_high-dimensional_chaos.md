@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0d13fb87b6939f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Latent Color Subspace: Emergent Order in High-Dimensional Chaos
 
 **Conference**: ICML2026  
 **arXiv**: [2603.12261](https://arxiv.org/abs/2603.12261)  
 **Code**: https://github.com/ExplainableML/LCS  
 **Area**: Diffusion Models / Image Generation / Mechanistic Interpretability  
-**Keywords**: Flow Matching, FLUX, VAE Latent Space, Color Control, Training-free Intervention
+**Keywords**: Flow Matching, FLUX, VAE Latent Space, Color Control, Training-free Intervention  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/](https://en.papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/)  
 
 ## TL;DR
 The authors discover that "color" occupies only a three-dimensional subspace (Latent Color Subspace, LCS) within the VAE latent space of FLUX.1. Its geometry closely mirrors the bicone of the HSL color model. Based on this, they propose a **completely training-free, pure closed-form latent space transformation** method that can both "read out" the emergent colors during generation and precisely modify specific objects to a target color.

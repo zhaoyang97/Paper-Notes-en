@@ -17,9 +17,13 @@ date: 2026-05-08
 content_hash: 44878e87700dab35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Don't Use the CLT in LLM Evals with Fewer Than a Few Hundred Datapoints
 
-**Conference**: ICML 2025 (Spotlight Position Paper)
+**Conference**: ICML 2025 (Spotlight Position Paper)  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/](https://en.papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/)  
 
 **arXiv**: [2503.01747](https://arxiv.org/abs/2503.01747)
 

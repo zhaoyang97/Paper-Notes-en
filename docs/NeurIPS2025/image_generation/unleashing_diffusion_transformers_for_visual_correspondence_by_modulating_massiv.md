@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7f14db33ae67fbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Diffusion Transformers for Visual Correspondence by Modulating Massive Activations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18584](https://arxiv.org/abs/2505.18584)  
 **Code**: [GitHub](https://github.com/ganchaofan0000/DiTF)  
 **Area**: Visual Correspondence, Diffusion Models, Feature Extraction
-**Keywords**: Diffusion Transformer, Massive Activations, AdaLN, Visual Correspondence, Feature Extraction
+**Keywords**: Diffusion Transformer, Massive Activations, AdaLN, Visual Correspondence, Feature Extraction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/](https://en.papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/)  
 
 ## TL;DR
 This paper identifies the massive activations phenomenon in Diffusion Transformers (DiTs) that renders features indiscriminable, reveals its intrinsic connection to AdaLN, and proposes a training-free framework DiTF for extracting semantically discriminative features, surpassing DINO and SD models on visual correspondence tasks.

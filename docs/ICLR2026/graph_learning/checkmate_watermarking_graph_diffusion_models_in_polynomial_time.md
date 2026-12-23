@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acbc51eb78cf12cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # CheckMate! Watermarking Graph Diffusion Models in Polynomial Time
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=92fliNrbxY](https://openreview.net/forum?id=92fliNrbxY)  
 **Code**: https://github.com/r-gheda/checkwate  
 **Area**: Graph Learning / Graph Diffusion Models / Synthetic Data Watermarking  
-**Keywords**: Graph Diffusion Models, Generative Watermarking, Graph Isomorphism, Spectral Methods, Checkerboard Random Matrices
+**Keywords**: Graph Diffusion Models, Generative Watermarking, Graph Isomorphism, Spectral Methods, Checkerboard Random Matrices  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/](https://en.papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/)  
 
 > Note: The paper title is "CheckMate!", but the method is consistently referred to as **CheckWate** (CHE C K WA T E) in the body. This post follows that convention.
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 33cf1a354f54f268
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 33cf1a354f54f268
 **Code**: [https://github.com/DKmiyan/FZOO](https://github.com/DKmiyan/FZOO)  
 **Area**: Optimization / Zeroth-Order Optimization / LLM Efficient Fine-Tuning  
 **Keywords**: Zeroth-Order Optimization, ZO, MeZO, normalized-SGD, Rademacher perturbation, Memory-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/](https://en.papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/)  
 
 ## TL;DR
 FZOO utilizes "batched one-sided estimation + Rademacher (±1) perturbation" to bring zeroth-order optimizers close to Adam's convergence speed. By adopting adaptive step sizes based on the standard deviation of batch losses, it reduces the required forward passes by an order of magnitude. Simultaneously, ±1 perturbations allow multiple forward passes to be merged into a single batched matrix multiplication, making full-parameter LLM fine-tuning on consumer-grade memory realistic.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e84e3030e2eec1eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/unisite_the_first_cross-structure_dataset_and_learning_framework_for_end-to-end_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/unisite_the_first_cross-structure_dataset_and_learning_framework_for_end-to-end_/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSite: The First Cross-Structure Dataset and Learning Framework for End-to-End Ligand Binding Site Detection
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03237](https://arxiv.org/abs/2506.03237)  
 **Code**: [GitHub](https://github.com/quanlin-wu/unisite)  
 **Area**: Medical Imaging / Structural Biology
-**Keywords**: protein binding site detection, end-to-end set prediction, UniProt-centric dataset, Hungarian matching, IoU evaluation metric
+**Keywords**: protein binding site detection, end-to-end set prediction, UniProt-centric dataset, Hungarian matching, IoU evaluation metric  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/unisite_the_first_cross-structure_dataset_and_learning_framework_for_end-to-end_/](https://en.papernotes.org/NeurIPS2025/computational_biology/unisite_the_first_cross-structure_dataset_and_learning_framework_for_end-to-end_/)  
 
 ## TL;DR
 

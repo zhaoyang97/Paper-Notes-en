@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 470c00facb14b43c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Generative Models through Post-hoc Concept Bottlenecks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19377](https://arxiv.org/abs/2503.19377)  
 **Code**: [https://github.com/Trustworthy-ML-Lab/posthoc-generative-cbm](https://github.com/Trustworthy-ML-Lab/posthoc-generative-cbm)  
 **Area**: Diffusion Models  
-**Keywords**: Concept Bottleneck Models, Interpretable Generative Models, Post-hoc Training, Generative Control, Concept Intervention
+**Keywords**: Concept Bottleneck Models, Interpretable Generative Models, Post-hoc Training, Generative Control, Concept Intervention  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/](https://en.papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/)  
 
 ## TL;DR
 This paper proposes two low-cost post-hoc methods—Concept Bottleneck Autoencoders (CB-AE) and Concept Controllers (CC)—to convert pre-trained generative models into interpretable and controllable models without retraining from scratch or requiring ground-truth annotations. They outperform prior CBGM methods in steerability by an average of approximately 25% on CelebA/CelebA-HQ/CUB datasets, while being 4–15x faster to train.

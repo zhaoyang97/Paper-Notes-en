@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8f0ff46648d16521
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Evidential Deep Learning for Online Action Detection
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Video Understanding / Action Detection  
-**Keywords**: Online Action Detection, Bayesian Neural Network, Evidential Deep Learning, Uncertainty Quantization, Teacher-Student Architecture
+**Keywords**: Online Action Detection, Bayesian Neural Network, Evidential Deep Learning, Uncertainty Quantization, Teacher-Student Architecture  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/](https://en.papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/)  
 
 ## TL;DR
 

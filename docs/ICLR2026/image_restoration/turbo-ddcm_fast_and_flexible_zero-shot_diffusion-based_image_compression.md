@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 043dd98b492d82bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turbo-DDCM: Fast and Flexible Zero-Shot Diffusion-Based Image Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eIF1QvC94Z](https://openreview.net/forum?id=eIF1QvC94Z)  
 **Code**: Available on the project homepage  
 **Area**: Diffusion Models / Image Compression  
-**Keywords**: Zero-shot Compression, Diffusion Models, DDCM, Sparse Least Squares, Priority-aware
+**Keywords**: Zero-shot Compression, Diffusion Models, DDCM, Sparse Least Squares, Priority-aware  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/](https://en.papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/)  
 
 ## TL;DR
 This paper replaces the stepwise "Greedy Matching Pursuit" of the zero-shot diffusion compression method DDCM with a closed-form sparse least squares selection rule. By combining hundreds of noise atoms simultaneously in each step, the diffusion steps are reduced by 92%, cutting the round-trip compression-decompression time per image from 65 seconds to 1.8 seconds while maintaining SOTA-level quality and supporting flexible variants such as region-priority and target-PSNR compression.

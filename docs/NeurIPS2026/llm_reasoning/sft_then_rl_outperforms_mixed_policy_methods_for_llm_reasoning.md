@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260423747sftrl26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SFT-then-RL Outperforms Mixed-Policy Methods for LLM Reasoning
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260423747sftrl26
 **OpenReview**: [https://openreview.net/forum?id=pWkCETOQnA](https://openreview.net/forum?id=pWkCETOQnA)  
 **Code**: [https://github.com/alek6kun/sft_then_rl](https://github.com/alek6kun/sft_then_rl)  
 **Area**: LLM Reasoning  
-**Keywords**: Reinforcement Learning, Supervised Fine-Tuning, Mathematical Reasoning, Mixed-Policy Optimization, Baseline Rectification
+**Keywords**: Reinforcement Learning, Supervised Fine-Tuning, Mathematical Reasoning, Mixed-Policy Optimization, Baseline Rectification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/)  
 
 ## TL;DR
 Reveals that numerous recent mixed-policy LLM reasoning methods rely on severely deflated baselines caused by two silent bugs in distributed training frameworks (DeepSpeed CPU-offload optimizer and OpenRLHF loss aggregation), and proves that the corrected classic SFT-then-RL pipeline decisively outperforms all published mixed-policy alternatives with far fewer FLOPs.

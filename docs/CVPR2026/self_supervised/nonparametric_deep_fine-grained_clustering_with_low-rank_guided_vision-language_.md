@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cff94d13226975be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonparametric Deep Fine-grained Clustering with Low-Rank Guided Vision-Language Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Nonparametric_Deep_Fine-grained_Clustering_with_Low_Rank_Guided_Vision-Language_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/HenryWells02/VLMFine-Clustering  
 **Area**: Self-Supervised / Deep Clustering / Multimodal VLM  
-**Keywords**: Fine-grained Clustering, Low-Rank Guidance, VLM Teacher, Orthogonal Constraint, Dirichlet Process
+**Keywords**: Fine-grained Clustering, Low-Rank Guidance, VLM Teacher, Orthogonal Constraint, Dirichlet Process  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/](https://en.papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/)  
 
 ## TL;DR
 A frozen VLM is utilized as a "teacher" to reformulate low-rank compression in unsupervised fine-grained clustering as a top-k selection task. Combined with perturbed instance contrast and cluster centroid orthogonal constraints, these elements are integrated into a Dirichlet Process Variational Inference framework. This approach simultaneously learns representations and automatically infers the number of clusters, achieving SOTA results on fine-grained benchmarks such as CUB, Dogs, Flower, and Pet.

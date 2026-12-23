@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f55ee9ed02ad82eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADIEE: Automatic Dataset Creation and Scorer for Instruction-Guided Image Editing Evaluation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2507.07317](https://arxiv.org/abs/2507.07317)  
 **Code**: [https://github.com/SherryXTChen/ADIEE.git](https://github.com/SherryXTChen/ADIEE.git)  
 **Area**: Image Generation/Editing  
-**Keywords**: Image editing evaluation, automatic dataset construction, VLM scorer, reward model, instruction-guided editing
+**Keywords**: Image editing evaluation, automatic dataset construction, VLM scorer, reward model, instruction-guided editing  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/](https://en.papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/)  
 
 ## TL;DR
 This paper proposes ADIEE, an automated pipeline for constructing training datasets for instruction-guided image editing evaluation. A LLaVA-NeXT-8B model is fine-tuned on over 100K samples as a scorer, surpassing all open-source VLMs and Gemini-Pro 1.5 on multiple benchmarks. The trained scorer can further serve as a reward model to improve image editing models.

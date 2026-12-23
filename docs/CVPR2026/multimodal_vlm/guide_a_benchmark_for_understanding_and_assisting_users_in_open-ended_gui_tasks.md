@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b56725f299dfc36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUIDE: A Benchmark for Understanding and Assisting Users in Open-Ended GUI Tasks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25864](https://arxiv.org/abs/2603.25864)  
 **Code**: [https://guide-bench.github.io/](https://guide-bench.github.io/)  
 **Area**: Multimodal VLM / Human-Computer Interaction / GUI Agents  
-**Keywords**: GUI Understanding, User Behavior Detection, Intent Prediction, Assistance Prediction, Novice Users
+**Keywords**: GUI Understanding, User Behavior Detection, Intent Prediction, Assistance Prediction, Novice Users  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/](https://en.papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/)  
 
 ## TL;DR
 This paper introduces the GUIDE benchmark, containing 67.5 hours of screen recordings and think-aloud annotations from 120 novice users across 10 software applications. It defines three hierarchical tasks: behavioral state detection, intent prediction, and assistance prediction. Evaluations reveal that current state-of-the-art multimodal models show limited performance in understanding user behavior and judging assistance needs (behavior detection accuracy at only 44.6%), but providing structured user context significantly improves performance (up to a 50.2pp gain in assistance prediction).

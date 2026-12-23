@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5eb809db582f410d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/unseen_enhancing_dataset_pruning_from_a_generalization_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/unseen_enhancing_dataset_pruning_from_a_generalization_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNSEEN: Enhancing Dataset Pruning from a Generalization Perspective
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12988](https://arxiv.org/abs/2511.12988)  
 **Code**: N/A  
 **Area**: Image Generation / Dataset Optimization
-**Keywords**: Dataset Pruning, Generalization, Training Efficiency, Sample Selection, Coreset
+**Keywords**: Dataset Pruning, Generalization, Training Efficiency, Sample Selection, Coreset  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/unseen_enhancing_dataset_pruning_from_a_generalization_perspective/](https://en.papernotes.org/AAAI2026/image_generation/unseen_enhancing_dataset_pruning_from_a_generalization_perspective/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ tags:
   - "kernel ridge regression"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Benchmarking Is Just Feature Selection and Multiple Regression
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.25773](https://arxiv.org/abs/2605.25773)  
 **Code**: [https://github.com/sambowyer/mrmr_eval](https://github.com/sambowyer/mrmr_eval)  
 **Area**: LLM Evaluation  
-**Keywords**: efficient benchmarking, coreset selection, feature selection, mRMR, kernel ridge regression
+**Keywords**: efficient benchmarking, coreset selection, feature selection, mRMR, kernel ridge regression  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/)  
 
 ## TL;DR
 This paper reframes efficient LLM benchmarking as a classic two-stage problem of statistical feature selection and multiple regression, using minimum redundancy maximum relevance (mRMR) to extract informative question subsets and polynomial kernel ridge regression to model non-linear score interactions, substantially cutting prediction error and boosting ranking fidelity.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 93792b10a672b6ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeroGS: Hierarchical Guidance for Robust 3D Gaussian Splatting under Sparse Views
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 93792b10a672b6ad
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Sparse View Reconstruction, 3D Gaussian Splatting, Frame Interpolation Pseudo-labels, Adaptive Densification, Geometric Consistency Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/](https://en.papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/)  
 
 ## TL;DR
 HeroGS decomposes the overfitting problem of 3DGS under sparse views into three levels of hierarchical constraints: image-level (pseudo-dense supervision via frame interpolation), feature-level (adaptive Gaussian addition/deletion based on edges and tiling), and parameter-level (synergistic pruning of geometrically inconsistent Gaussians across multiple fields). It comprehensively outperforms SOTAs like FSGS and DropGaussian on LLFF 2/3/6-view benchmarks.

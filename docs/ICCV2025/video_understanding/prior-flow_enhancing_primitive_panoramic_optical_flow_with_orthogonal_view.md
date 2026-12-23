@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3fe57f1cc4e64ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/prior-flow_enhancing_primitive_panoramic_optical_flow_with_orthogonal_view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/prior-flow_enhancing_primitive_panoramic_optical_flow_with_orthogonal_view/) for clean math rendering, diagrams, and cross-venue search.
+
 # PriOr-Flow: Enhancing Primitive Panoramic Optical Flow with Orthogonal View
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23897](https://arxiv.org/abs/2506.23897)  
 **Code**: [GitHub](https://github.com/longliangLiu/PriOr-Flow)  
 **Area**: Video Understanding / Optical Flow Estimation / Panoramic Vision
-**Keywords**: panoramic optical flow, equirectangular projection, dual-branch, distortion compensation, orthogonal view
+**Keywords**: panoramic optical flow, equirectangular projection, dual-branch, distortion compensation, orthogonal view  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/prior-flow_enhancing_primitive_panoramic_optical_flow_with_orthogonal_view/](https://en.papernotes.org/ICCV2025/video_understanding/prior-flow_enhancing_primitive_panoramic_optical_flow_with_orthogonal_view/)  
 
 ## TL;DR
 

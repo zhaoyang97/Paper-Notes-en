@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8ab6f5504db23279
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhancing_geometric_perception_in_vlms_via_translator-guided_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhancing_geometric_perception_in_vlms_via_translator-guided_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Geometric Perception in VLMs via Translator-Guided Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/Longin-Yu/GeoPerceive  
 **Area**: multimodal_vlm  
-**Keywords**: Geometric Perception, Visual Language Models, Domain-Specific Language, Reinforcement Learning, DPO
+**Keywords**: Geometric Perception, Visual Language Models, Domain-Specific Language, Reinforcement Learning, DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/enhancing_geometric_perception_in_vlms_via_translator-guided_reinforcement_learn/](https://en.papernotes.org/ICLR2026/multimodal_vlm/enhancing_geometric_perception_in_vlms_via_translator-guided_reinforcement_learn/)  
 
 ## TL;DR
 

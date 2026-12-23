@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2eafe148a92a18a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Angle Domain Guidance: Latent Diffusion Requires Rotation Rather Than Extrapolation
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.11039](https://arxiv.org/abs/2506.11039)  
 **Code**: [https://github.com/jinc7461/ADG](https://github.com/jinc7461/ADG)  
 **Area**: Image Generation  
-**Keywords**: Classifier-Free Guidance, Diffusion Models, Color Distortion, Angle Domain, Latent Space
+**Keywords**: Classifier-Free Guidance, Diffusion Models, Color Distortion, Angle Domain, Latent Space  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/](https://en.papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/)  
 
 ## TL;DR
 It is discovered that the root cause of color distortion in Classifier-Free Guidance (CFG) is the amplification of sample norms in the latent space. To address this, the Angle Domain Guidance (ADG) algorithm is proposed, which enhances guidance in the angle domain rather than the amplitude domain. By constraining norm variation while optimizing angular alignment, ADG eliminates abnormal color saturation under high guidance weights while maintaining or even improving text-image alignment.

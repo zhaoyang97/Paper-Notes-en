@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec68268faec6aa04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAC-AMP: A Closed-Loop Multi-Agent Collaboration System for Multi-Objective Antimicrobial Peptide Design
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.14926](https://arxiv.org/abs/2602.14926)  
 **Code**: [GitHub](https://github.com/CLMFAP/MAC-AMP_v1/)  
 **Area**: LLM Agent  
-**Keywords**: Antimicrobial Peptide Design, Multi-Agent Collaboration, Closed-Loop Reinforcement Learning, Multi-Objective Optimization, LLM agent
+**Keywords**: Antimicrobial Peptide Design, Multi-Agent Collaboration, Closed-Loop Reinforcement Learning, Multi-Objective Optimization, LLM agent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim/](https://en.papernotes.org/ICLR2026/llm_agent/mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim/)  
 
 ## TL;DR
 

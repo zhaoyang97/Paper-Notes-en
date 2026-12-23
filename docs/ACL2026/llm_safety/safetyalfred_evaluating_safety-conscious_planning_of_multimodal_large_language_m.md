@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec2ee92899a14f08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/safetyalfred_evaluating_safety-conscious_planning_of_multimodal_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/safetyalfred_evaluating_safety-conscious_planning_of_multimodal_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafetyALFRED: Evaluating Safety-Conscious Planning of Multimodal Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19638](https://arxiv.org/abs/2604.19638)  
 **Code**: [https://github.com/sled-group/SafetyALFRED](https://github.com/sled-group/SafetyALFRED)  
 **Area**: Multimodal VLM  
-**Keywords**: Embodied Safety, Hazard Mitigation, Multimodal Evaluation, Safety Planning, ALFRED
+**Keywords**: Embodied Safety, Hazard Mitigation, Multimodal Evaluation, Safety Planning, ALFRED  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/safetyalfred_evaluating_safety-conscious_planning_of_multimodal_large_language_m/](https://en.papernotes.org/ACL2026/llm_safety/safetyalfred_evaluating_safety-conscious_planning_of_multimodal_large_language_m/)  
 
 ## TL;DR
 This paper introduces the SafetyALFRED benchmark, incorporating six categories of kitchen safety hazards into ALFRED embodied tasks. It reveals a severe alignment gap where Multimodal Large Language Models (MLLMs) can identify hazards in static QA (up to 92%) but fail to actively mitigate them in embodied planning (<60%), advocating for a shift from QA evaluation paradigms to embodied safety evaluation.

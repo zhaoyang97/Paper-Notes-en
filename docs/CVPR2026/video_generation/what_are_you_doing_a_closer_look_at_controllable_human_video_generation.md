@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc4f16a95569ec96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Are You Doing? A Closer Look at Controllable Human Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bugliarello_What_Are_You_Doing_A_Closer_Look_at_Controllable_Human_CVPR_2026_paper.html)  
 **Code**: https://github.com/google-deepmind/wyd-benchmark  
 **Area**: Video Generation  
-**Keywords**: Controllable Human Video Generation, Evaluation Benchmark, Fine-grained Annotation, Human Consistency, Pose Following
+**Keywords**: Controllable Human Video Generation, Evaluation Benchmark, Fine-grained Annotation, Human Consistency, Pose Following  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/)  
 
 ## TL;DR
 The authors observe that existing benchmarks for controllable human video generation (TikTok, TED-Talks, HumanVid) are overly small and narrow. They construct the WYD benchmark consisting of 1,544 meticulously annotated clips (across 9 major and 56 sub-categories) and introduce two human-centric metrics, pICD and pAPE. Systematic evaluation of 8 SOTA open-source models quantitatively exposes systematic performance gaps in multi-person scenarios, human-object interactions, complex environments, and intense motions.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 12281c6914caff2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evidential Deep Partial Label Learning to Quantify Disambiguation Uncertainty
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 12281c6914caff2c
 **Code**: TBD  
 **Area**: Weakly Supervised Learning  
 **Keywords**: Partial Label Learning, Evidential Deep Learning, Disambiguation Uncertainty, Dirichlet Distribution, Conflict-aware Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/](https://en.papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/)  
 
 ## TL;DR
 This work introduces Evidential Deep Learning (EDL) into Partial Label Learning (PLL) by using a Dirichlet distribution to model candidate label sets as "evidence" for disambiguation trustworthiness. Equipped with non-candidate label suppression and intra-class conflict-aware regularization, the proposed approach identifies ground-truth labels from ambiguous candidates while providing uncertainty estimates for each prediction. It serves as a plug-and-play loss function for various deep networks.

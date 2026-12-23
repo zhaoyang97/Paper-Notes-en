@@ -12,6 +12,9 @@ tags:
   - "Declarative Knowledge"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/evolutionary_system_prompt_learning_for_reinforcement_learning_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/evolutionary_system_prompt_learning_for_reinforcement_learning_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolutionary System Prompt Learning for Reinforcement Learning in LLMs
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=r7HI4UDi9z](https://openreview.net/forum?id=r7HI4UDi9z)  
 **Code**: [https://github.com/LunjunZhang/E-SPL](https://github.com/LunjunZhang/E-SPL)  
 **Area**: Reinforcement Learning  
-**Keywords**: Reinforcement Learning, System Prompt Evolution, Evolutionary Algorithms, Self-Reflection, Declarative Knowledge
+**Keywords**: Reinforcement Learning, System Prompt Evolution, Evolutionary Algorithms, Self-Reflection, Declarative Knowledge  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/evolutionary_system_prompt_learning_for_reinforcement_learning_in_llms/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/evolutionary_system_prompt_learning_for_reinforcement_learning_in_llms/)  
 
 ## TL;DR
 Evolutionary System Prompt Learning (E-SPL) unites large language model weight updates via reinforcement learning with self-reflection-driven prompt population evolution in a single training loop, decoupling declarative rules into prompts and procedural skills into weights.

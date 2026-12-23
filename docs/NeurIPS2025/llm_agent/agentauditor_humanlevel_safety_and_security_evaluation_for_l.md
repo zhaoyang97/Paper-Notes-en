@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0774157c2ec1af99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/agentauditor_humanlevel_safety_and_security_evaluation_for_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/agentauditor_humanlevel_safety_and_security_evaluation_for_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentAuditor: Human-Level Safety and Security Evaluation for LLM Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00641](https://arxiv.org/abs/2506.00641)  
 **Code**: [GitHub](https://github.com/Astarojth/AgentAuditor-ASSEBench)  
 **Area**: LLM Agent / AI Safety
-**Keywords**: Agent Safety Evaluation, LLM-as-Judge, Memory-Augmented Reasoning, RAG, Safety Benchmark, ASSEBench
+**Keywords**: Agent Safety Evaluation, LLM-as-Judge, Memory-Augmented Reasoning, RAG, Safety Benchmark, ASSEBench  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/agentauditor_humanlevel_safety_and_security_evaluation_for_l/](https://en.papernotes.org/NeurIPS2025/llm_agent/agentauditor_humanlevel_safety_and_security_evaluation_for_l/)  
 
 ## TL;DR
 

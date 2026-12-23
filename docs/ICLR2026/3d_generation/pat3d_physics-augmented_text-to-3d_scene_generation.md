@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a529a08b5b06c852
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAT3D: Physics-Augmented Text-to-3D Scene Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iIRxFkeCuY](https://openreview.net/forum?id=iIRxFkeCuY)  
 **Code**: https://github.com/Simulation-Intelligence/PAT3D  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D scene generation, physical simulation, differentiable rigid-body simulation, scene tree, layout optimization
+**Keywords**: Text-to-3D scene generation, physical simulation, differentiable rigid-body simulation, scene tree, layout optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/](https://en.papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/)  
 
 ## TL;DR
 PAT3D integrates vision-language model (VLM) reasoning and differentiable rigid-body contact simulation into the text-to-3D scene generation pipeline. By extracting support dependencies from a reference image to build a scene tree and generating an interpenetration-free initial layout, the method utilizes "simulation-in-the-loop" differentiable optimization. This allows the scene to converge under gravity to a static equilibrium that is stable, non-interpenetrating, and semantically aligned, making it the first "simulation-ready" scene generation method suitable for editing and robotic manipulation.

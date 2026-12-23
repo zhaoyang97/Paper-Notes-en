@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3dc708802254602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/) for clean math rendering, diagrams, and cross-venue search.
+
 # When LoRA Betrays: Backdooring Text-to-Image Models by Masquerading as Benign Adapters
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21977](https://arxiv.org/abs/2602.21977)  
 **Code**: https://github.com/spectre-init/MasqLora (To be released)  
 **Area**: Safety  
-**Keywords**: LoRA Backdoor, Supply Chain Attack, T2I Diffusion, Contrastive Learning, Semantic Conflict
+**Keywords**: LoRA Backdoor, Supply Chain Attack, T2I Diffusion, Contrastive Learning, Semantic Conflict  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/](https://en.papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/)  
 
 ## TL;DR
 The study packages malicious backdoors into benign-looking LoRA adapters (freezing the base model, training only low-rank weights). By performing "semantic surgery" with contrastive loss, trigger word embeddings are aligned to attack targets without disrupting normal functions, enabling stable generation of specified content from semantically similar triggers like "cool car" with up to 99.8% ASR.

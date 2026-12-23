@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5dd0c526bc77dcc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/robust_hallucination_detection_in_llms_via_adaptive_token_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/robust_hallucination_detection_in_llms_via_adaptive_token_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Hallucination Detection in LLMs via Adaptive Token Selection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.07863](https://arxiv.org/abs/2504.07863)  
 **Code**: [https://github.com/mala-lab/HaMI](https://github.com/mala-lab/HaMI)  
 **Area**: Hallucination Detection
-**Keywords**: hallucination detection, multiple instance learning, adaptive token selection, internal representation, predictive uncertainty
+**Keywords**: hallucination detection, multiple instance learning, adaptive token selection, internal representation, predictive uncertainty  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/robust_hallucination_detection_in_llms_via_adaptive_token_selection/](https://en.papernotes.org/NeurIPS2025/hallucination/robust_hallucination_detection_in_llms_via_adaptive_token_selection/)  
 
 ## TL;DR
 

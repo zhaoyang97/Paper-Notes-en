@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4aaf6c5a9a318995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Player to Master: Enhancing Test-Time Learning of LLM Agents via Reinforcement Learning over Memory
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08656](https://arxiv.org/abs/2606.08656)  
 **Code**: Publicly available (as stated in the paper)  
 **Area**: LLM Agent / Test-time Learning / Multi-turn Reinforcement Learning  
-**Keywords**: Test-time Learning, Memory Update, multi-turn GRPO, Credit Assignment, Plug-and-play Memory
+**Keywords**: Test-time Learning, Memory Update, multi-turn GRPO, Credit Assignment, Plug-and-play Memory  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/](https://en.papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/)  
 
 ## TL;DR
 MemoPilot is a plug-and-play "memory co-pilot"—it keeps the player LLM frozen but trains a separate memory model. It treats "how to update memory after each interaction" as an end-to-end optimizable multi-turn decision problem using multi-turn GRPO. With turn-level rewards and turn-level normalized advantage estimation, a frozen player truly becomes "stronger through play" in repetitive games. It achieves the highest Elo on both Rock-Paper-Scissors and Limit Hold'em testbeds, outperforming all memory baselines and proprietary models including DeepSeek-V3.2.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4b3d132a6b7508b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeSTD: LLM Compression via Learning-based Sparse Tensor Decomposition
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a4b3d132a6b7508b
 **Code**: TBD  
 **Area**: Model Compression / Tensor Decomposition / LLM  
 **Keywords**: Tucker Decomposition, Sparse Core Tensor, Data-free Compression, Multi-Head Attention, Post-Training Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/](https://en.papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/)  
 
 ## TL;DR
 LeSTD packages the Q/K/V/O weight matrices of a Multi-Head Attention (MHA) layer into a 4th-order tensor to perform a "cross-head shared" Tucker decomposition. It then sparsifies the dense core tensor using pruning supported by closed-form importance scores, breaking the "dense core bottleneck" of tensor decomposition methods to maintain accuracy at higher compression rates while enabling direct inference in the compressed domain.

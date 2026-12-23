@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0de0e1b93407eb6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Action Chunking at Inference-time for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04161](https://arxiv.org/abs/2604.04161)  
 **Code**: [https://lance-lot.github.io/adaptive-chunking.github.io/](https://lance-lot.github.io/adaptive-chunking.github.io/)  
 **Area**: Robotics / VLA Models  
-**Keywords**: Action Chunking, VLA Models, Adaptive Inference, Action Entropy, Robotic Manipulation
+**Keywords**: Action Chunking, VLA Models, Adaptive Inference, Action Entropy, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/](https://en.papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/)  
 
 ## TL;DR
 The paper proposes Adaptive Action Chunking (AAC), which utilizes action entropy as a cue to dynamically determine the optimal chunk size during inference without additional training or architectural modifications. It consistently improves success rates for GR00T N1.5 and π0.5 on benchmarks such as RoboCasa and LIBERO.

@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 42915cb6e5af95b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # $R^3$: 3D Reconstruction via Relative Regression
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 42915cb6e5af95b7
 **Code**: [https://kevinxu02.github.io/r3-site](https://kevinxu02.github.io/r3-site)  
 **Area**: 3D Reconstruction & Rendering
 **Keywords**: 3D reconstruction, relative pose regression, feed-forward geometry models, streaming reconstruction, decoupled confidence  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/)  
 
 ## TL;DR
 $R^3$ reformulates feed-forward 3D reconstruction as pairwise relative pose regression and downstream confidence-weighted aggregation, predicting decoupled rotation and translation confidences via a lightweight MLP to govern loss weighting, streaming pose fusion, and bounded keyframe management with a compact 372M backbone.

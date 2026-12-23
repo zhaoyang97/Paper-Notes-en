@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1ca1daa6f4d2039c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/deadline-aware_energy-efficient_control_of_domestic_immersion_hot_water_heater/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/deadline-aware_energy-efficient_control_of_domestic_immersion_hot_water_heater/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deadline-Aware, Energy-Efficient Control of Domestic Immersion Hot Water Heaters
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.18123](https://arxiv.org/abs/2601.18123)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Energy Efficiency, Reinforcement Learning, Water Heater Control, PPO, MCTS
+**Keywords**: Energy Efficiency, Reinforcement Learning, Water Heater Control, PPO, MCTS  
+**Web**: [https://en.papernotes.org/AAAI2026/others/deadline-aware_energy-efficient_control_of_domestic_immersion_hot_water_heater/](https://en.papernotes.org/AAAI2026/others/deadline-aware_energy-efficient_control_of_domestic_immersion_hot_water_heater/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 278345fd2a187f3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Expressive Power of Permutation-Equivariant Weight-Space Networks
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2602.01083](https://arxiv.org/abs/2602.01083)  
 **Code**: https://github.com/dayanadir/capacity_increase_inr_editing_experiment  
 **Area**: Weight-space learning / Expressive power theory / Equivariant neural networks  
-**Keywords**: weight-space learning, permutation equivariance, universality, INR editing, OCE
+**Keywords**: weight-space learning, permutation equivariance, universality, INR editing, OCE  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/](https://en.papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/)  
 
 ## TL;DR
 This paper establishes the first systematic theory of expressive power for permutation-equivariant weight-space networks (e.g., DWS, NFN, GMN, NG-GNN) operating on MLP weights. It proves these architectures are nearly equivalent in expressivity and characterizes their universality across four approximation scenarios (function-space functionals/operators, permutation-invariant functionals, and permutation-equivariant operators) under the "general position" assumption. A theoretically derived modification, OCE (Output Capacity Expansion via ensembling multiple MLPs), achieves a 34% improvement over SOTA on INR editing benchmarks.

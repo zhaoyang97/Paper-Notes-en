@@ -11,6 +11,10 @@ tags:
   - State Abstraction
 content_hash: 1309bb5850cd5f01
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/zero-shot_control_from_latent_world_models_via_compiled_transition_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/zero-shot_control_from_latent_world_models_via_compiled_transition_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Control from Latent World Models via Compiled Transition Memory
 
 **Conference**: AAAI2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 1309bb5850cd5f01
 **Code**: [https://github.com/fndrkanlayte/jepa_cts](https://github.com/fndrkanlayte/jepa_cts)  
 **Area**: Reinforcement Learning  
 **Keywords**: zero-shot control, latent world models, state abstraction, offline reinforcement learning, value iteration  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/zero-shot_control_from_latent_world_models_via_compiled_transition_memory/](https://en.papernotes.org/AAAI2027/reinforcement_learning/zero-shot_control_from_latent_world_models_via_compiled_transition_memory/)  
 
 ## TL;DR
 

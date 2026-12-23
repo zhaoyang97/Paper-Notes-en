@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b57bf26ce766c1b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Back on Track: Bundle Adjustment for Dynamic Scene Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.14516](https://arxiv.org/abs/2504.14516)  
 **Code**: [https://wrchen530.github.io/projects/batrack](https://wrchen530.github.io/projects/batrack)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Bundle Adjustment, Dynamic Scene, Motion Decoupling, 3D Tracking, Depth Refinement
+**Keywords**: Bundle Adjustment, Dynamic Scene, Motion Decoupling, 3D Tracking, Depth Refinement  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction/](https://en.papernotes.org/ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a6f030fa1fc37ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scheduling Your LLM Reinforcement Learning with Reasoning Trees
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V4zln7XiJj](https://openreview.net/forum?id=V4zln7XiJj)  
 **Code**: https://github.com/zz-haooo/Re-Schedule  
 **Area**: LLM Reasoning / Reinforcement Learning / Curriculum Learning  
-**Keywords**: RLVR, Reasoning Tree, Data Scheduling, Curriculum Learning, GRPO
+**Keywords**: RLVR, Reasoning Tree, Data Scheduling, Curriculum Learning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/](https://en.papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/)  
 
 ## TL;DR
 This paper proposes using "reasoning tree structure" rather than "answer accuracy" to measure the true learning difficulty of a problem for LLMs. It defines a new metric, Reasoning Score (r-score), and designs "Re-Schedule," a curriculum-based data scheduling algorithm, which improves average accuracy on six mathematical reasoning benchmarks by up to 3.2%.

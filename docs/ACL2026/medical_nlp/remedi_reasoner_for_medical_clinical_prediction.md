@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f40bd8fb325f99b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReMedi: Reasoner for Medical Clinical Prediction
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.01474](https://arxiv.org/abs/2605.01474)  
 **Code**: No public code found  
 **Area**: Medical Clinical Prediction / EHR Modeling / Medical LLMs  
-**Keywords**: Electronic Health Records, Clinical Prediction, Reasoning Fine-tuning, Preference Optimization, Hard Sample Regeneration
+**Keywords**: Electronic Health Records, Clinical Prediction, Reasoning Fine-tuning, Preference Optimization, Hard Sample Regeneration  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/](https://en.papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/)  
 
 ## TL;DR
 ReMedi reformulates EHR clinical prediction as a "rationale-prediction" generation and preference learning task. By utilizing hard sample regeneration with ground-truth outcome hints, SFT, and DPO, it teaches medical LLMs to provide fine-grained explanations for patient risks. It achieves up to a 19.9 F1 point improvement over KARE across three clinical prediction tasks on MIMIC-IV.

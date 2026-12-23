@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 520c7826d0a91c2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VERINA: Benchmarking Verifiable Code Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0A4Uf88pog](https://openreview.net/forum?id=0A4Uf88pog)  
 **Code**: https://github.com/sunblaze-ucb/verina (including HuggingFace dataset)  
 **Area**: Code Intelligence / Verifiable Code Generation / Benchmark  
-**Keywords**: Verifiable code generation, Lean, formal specification, theorem proving, Benchmark
+**Keywords**: Verifiable code generation, Lean, formal specification, theorem proving, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/](https://en.papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/)  
 
 ## TL;DR
 VERINA uses 189 manually refined Lean programming tasks to decompose "verifiable code generation" into three independent yet combinable base tasks: CodeGen, SpecGen, and ProofGen. It provides a multi-stage specification evaluator combining "theorem proving + full coverage testing." Results show that even the strongest o3 achieves only 72.6% code correctness and 52.3% specification success, while the proof success rate is as low as 4.9%.

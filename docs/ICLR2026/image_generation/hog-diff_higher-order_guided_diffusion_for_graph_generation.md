@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3ca948e32a063bdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/hog-diff_higher-order_guided_diffusion_for_graph_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/hog-diff_higher-order_guided_diffusion_for_graph_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOG-Diff: Higher-Order Guided Diffusion for Graph Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3ca948e32a063bdd
 **Code**: None  
 **Area**: Image Generation  
 **Keywords**: Graph generation, diffusion models, higher-order topology, cell complexes, diffusion bridges  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/hog-diff_higher-order_guided_diffusion_for_graph_generation/](https://en.papernotes.org/ICLR2026/image_generation/hog-diff_higher-order_guided_diffusion_for_graph_generation/)  
 
 ## TL;DR
 

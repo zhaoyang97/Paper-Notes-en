@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b14bc3c01bf45b3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/hq-svc_towards_high-quality_zero-shot_singing_voice_conversion_in_low-resource_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/hq-svc_towards_high-quality_zero-shot_singing_voice_conversion_in_low-resource_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # HQ-SVC: Towards High-Quality Zero-Shot Singing Voice Conversion in Low-Resource Scenarios
 
 **Conference**: AAAI 2026  
@@ -23,6 +26,7 @@ content_hash: b14bc3c01bf45b3c
 **Code**: [ShawnPi233/HQ-SVC](https://github.com/ShawnPi233/HQ-SVC)  
 **Area**: Image Restoration  
 **Keywords**: Singing Voice Conversion, Zero-shot, Low-resource, Diffusion Model, DDSP, Audio Codecs  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/hq-svc_towards_high-quality_zero-shot_singing_voice_conversion_in_low-resource_s/](https://en.papernotes.org/AAAI2026/audio_speech/hq-svc_towards_high-quality_zero-shot_singing_voice_conversion_in_low-resource_s/)  
 
 ## TL;DR
 

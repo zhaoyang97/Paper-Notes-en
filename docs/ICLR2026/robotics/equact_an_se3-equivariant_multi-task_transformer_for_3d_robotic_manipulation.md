@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfe6ca9af204291a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EquAct: An SE(3)-Equivariant Multi-Task Transformer for 3D Robotic Manipulation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d1wuA8oIH0](https://openreview.net/forum?id=d1wuA8oIH0)  
 **Code**: [github.com/ZXP-S-works/EquAct](https://github.com/ZXP-S-works/EquAct)  
 **Area**: robotics (robotic manipulation / equivariant policy learning)  
-**Keywords**: SE(3)-equivariant, multi-task policy, keyframe actions, spherical harmonic Fourier features, language conditioning
+**Keywords**: SE(3)-equivariant, multi-task policy, keyframe actions, spherical harmonic Fourier features, language conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/](https://en.papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/)  
 
 ## TL;DR
 EquAct proposes the first multi-task, language-conditioned keyframe manipulation policy that achieves continuous SE(3) equivariance (rotation + translation) within a single unified model. By utilizing an equivariant point Transformer U-Net, spherical harmonic Fourier features, and an SE(3)-invariant iFiLM language modulation layer, it achieves SOTA performance across 18 RLBench tasks (including SE(3) perturbations) and 4 real-world tasks.

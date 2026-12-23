@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6ce327698b68e85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Transformers Need Three Projections? A Systematic Study of QKV Sharing Systems
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04032](https://arxiv.org/abs/2606.04032)  
 **Code**: https://github.com/anushamadan02/Do-Transformers-Need-3-Projections  
 **Area**: Efficient LLM Inference / Attention Architecture / KV Cache Optimization  
-**Keywords**: QKV Sharing, KV cache, GQA/MQA, Attention Sharing, Weight Tying
+**Keywords**: QKV Sharing, KV cache, GQA/MQA, Attention Sharing, Weight Tying  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/](https://en.papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/)  
 
 ## TL;DR
 The paper systematically compares three QKV projection sharing schemes: Q=K-V (shared query and key), Q-K=V (shared key and value), and Q=K=V (all three shared). It finds that for Language Modeling (LM), Q-K=V increases Perplexity (PPL) by only 3.1% while reducing the KV cache by 50%. This approach is orthogonal to GQA/MQA, enabling a total cache reduction of 87.5%–96.9%, providing quantifiable memory benefits for edge inference.

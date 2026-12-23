@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4aa180678d386328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy Matching: Unifying Flow Matching and Energy-Based Models for Generative Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.10612](https://arxiv.org/abs/2504.10612)  
 **Code**: [GitHub](https://github.com/m1balcerak/EnergyMatching)  
 **Area**: Medical Imaging
-**Keywords**: Energy-Based Models, Flow Matching, Optimal Transport, Boltzmann Distribution, Inverse Problems, Local Intrinsic Dimensionality
+**Keywords**: Energy-Based Models, Flow Matching, Optimal Transport, Boltzmann Distribution, Inverse Problems, Local Intrinsic Dimensionality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/](https://en.papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/)  
 
 ## TL;DR
 

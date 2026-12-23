@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cbf8c2aec32ab627
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/learning_for_highly_faithful_explainability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/learning_for_highly_faithful_explainability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning for Highly Faithful Explainability
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cbf8c2aec32ab627
 **Code**: Open sourced (Paper GitHub Repository)  
 **Area**: Explainable AI / Faithful Explanations  
 **Keywords**: Learning to Explain, Amortized Explainer, Faithfulness, Self-supervised, Dynamic Joint Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/learning_for_highly_faithful_explainability/](https://en.papernotes.org/ICLR2026/interpretability/learning_for_highly_faithful_explainability/)  
 
 ## TL;DR
 This paper proposes DeepFaith: a self-supervised objective derived from ten faithfulness metrics that makes no assumptions about the target model or task. It aggregates multiple prior explanation methods into high-quality supervision signals through "deduplication + faithfulness filtering" and employs dynamic weighting for joint optimization. This trains an amortized explainer capable of generating more faithful explanations than all prior methods in a single forward pass.

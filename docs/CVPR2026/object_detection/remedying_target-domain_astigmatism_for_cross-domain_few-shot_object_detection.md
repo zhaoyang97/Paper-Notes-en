@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc998ff2ceaf2eff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/remedying_target-domain_astigmatism_for_cross-domain_few-shot_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/remedying_target-domain_astigmatism_for_cross-domain_few-shot_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Remedying Target-Domain Astigmatism for Cross-Domain Few-Shot Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.18541](https://arxiv.org/abs/2603.18541)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Cross-domain few-shot detection, attention astigmatism, biomimetic foveal vision, prototype learning, negative context modeling
+**Keywords**: Cross-domain few-shot detection, attention astigmatism, biomimetic foveal vision, prototype learning, negative context modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/remedying_target-domain_astigmatism_for_cross-domain_few-shot_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/remedying_target-domain_astigmatism_for_cross-domain_few-shot_object_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec759649087873ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lifting Traces to Logic: Programmatic Skill Induction with Neuro-Symbolic Learning for Long-Horizon Agentic Tasks
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01293](https://arxiv.org/abs/2605.01293)  
 **Code**: None  
 **Area**: LLM Agent / Neuro-Symbolic / Long-Horizon Planning  
-**Keywords**: Skill Induction, First-Order Logic, Workflow Graph, Reflective Planning, ALFWorld
+**Keywords**: Skill Induction, First-Order Logic, Workflow Graph, Reflective Planning, ALFWorld  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin/](https://en.papernotes.org/ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin/)  
 
 ## TL;DR
 NSI "lifts" interaction traces of LLM agents into neuro-symbolic workflow graphs with explicit conditional branching and dynamic variable binding. This evolves skills from stateless scripts into state-aware logical programs, achieving success rates of 98.0 / 76.5 / 95.2 on ALFWorld / WebShop / TextCraft, significantly outperforming programmatic skill baselines like ASI and AWM.

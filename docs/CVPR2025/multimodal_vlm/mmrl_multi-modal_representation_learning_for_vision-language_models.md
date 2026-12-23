@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94fe2980dfeb0ac4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMRL: Multi-Modal Representation Learning for Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08497](https://arxiv.org/abs/2503.08497)  
 **Code**: [https://github.com/yunncheng/MMRL](https://github.com/yunncheng/MMRL)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP transfer learning, multi-modal representation, few-shot learning, prompt learning, generalization preservation
+**Keywords**: CLIP transfer learning, multi-modal representation, few-shot learning, prompt learning, generalization preservation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/)  
 
 ## TL;DR
 MMRL proposes a shared, modality-agnostic learnable representation space that projects representation tokens into high-level layers of image and text encoders (preserving low-level generalization knowledge). Through a decoupled inference strategy (utilizing representation + class features for base classes, and only class features for novel classes), MMRL achieves an optimal balance between few-shot adaptation and generalization across 15 datasets, establishing a new SOTA in base-to-novel generalization.

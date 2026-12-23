@@ -13,12 +13,16 @@ date: 2026-10-29
 content_hash: 5eb624e227850b47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Identification and Generation in the Limit
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06211](https://arxiv.org/abs/2605.06211)  
 **Area**: Learning Theory  
-**Keywords**: learning theory, contrastive learning, identification in the limit, generation in the limit, adversarial robustness
+**Keywords**: learning theory, contrastive learning, identification in the limit, generation in the limit, adversarial robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit/](https://en.papernotes.org/NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit/)  
 
 ## TL;DR
 This paper extends Gold's classical identification in the limit and Kleinberg–Mullainathan's generation in the limit to undirected XOR contrastive pair streams, establishes an exact geometric characterization and a combinatorial closure dimension via common crossing graphs, reveals a strict diamond hierarchy, and demonstrates a sharp robustness reversal under adversarial corruption where contrastive data outperform positive examples.

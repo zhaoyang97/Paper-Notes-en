@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc0bcab404605666
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/speculate_deep_and_accurate_lossless_and_training-free_acceleration_for_offloade/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/speculate_deep_and_accurate_lossless_and_training-free_acceleration_for_offloade/) for clean math rendering, diagrams, and cross-venue search.
+
 # SubSpec: Speculate Deep and Accurate — Lossless and Training-Free Acceleration for Offloaded LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18344](https://arxiv.org/abs/2509.18344)  
 **Code**: None  
 **Area**: LLM/NLP
-**Keywords**: Speculative Decoding, Parameter Offloading, Training-Free Acceleration, Quantization, KV-Cache Sharing
+**Keywords**: Speculative Decoding, Parameter Offloading, Training-Free Acceleration, Quantization, KV-Cache Sharing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/speculate_deep_and_accurate_lossless_and_training-free_acceleration_for_offloade/](https://en.papernotes.org/NeurIPS2025/llm_nlp/speculate_deep_and_accurate_lossless_and_training-free_acceleration_for_offloade/)  
 
 ## TL;DR
 

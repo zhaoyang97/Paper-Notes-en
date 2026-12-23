@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3d1b332fd787a22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/suturebot_a_precision_framework_benchmark_for_autonomous_end-to-end_suturing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/suturebot_a_precision_framework_benchmark_for_autonomous_end-to-end_suturing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SutureBot: A Precision Framework & Benchmark for Autonomous End-to-End Suturing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20965](https://arxiv.org/abs/2510.20965)  
 **Code**: [Hugging Face Dataset](https://huggingface.co/)  
 **Area**: Robotics
-**Keywords**: Surgical Robotics, Suturing Autonomy, Imitation Learning, Goal-Conditioned Control, VLA Benchmark
+**Keywords**: Surgical Robotics, Suturing Autonomy, Imitation Learning, Goal-Conditioned Control, VLA Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/suturebot_a_precision_framework_benchmark_for_autonomous_end-to-end_suturing/](https://en.papernotes.org/NeurIPS2025/robotics/suturebot_a_precision_framework_benchmark_for_autonomous_end-to-end_suturing/)  
 
 ## TL;DR
 

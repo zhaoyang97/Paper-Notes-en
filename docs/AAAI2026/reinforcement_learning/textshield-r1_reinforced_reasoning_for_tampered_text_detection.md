@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3944bd618ac68d00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # TextShield-R1: Reinforced Reasoning for Tampered Text Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.19828](https://arxiv.org/abs/2602.19828)  
 **Code**: [github.com/qcf-568/TextShield](https://github.com/qcf-568/TextShield)  
 **Area**: Reinforcement Learning
-**Keywords**: Tampered Text Detection, Multimodal Large Language Models, GRPO, Continual Pre-training, Text Forensics
+**Keywords**: Tampered Text Detection, Multimodal Large Language Models, GRPO, Continual Pre-training, Text Forensics  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/](https://en.papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/)  
 
 ## TL;DR
 

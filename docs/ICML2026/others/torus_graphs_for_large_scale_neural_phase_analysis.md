@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ea136a6c31036de0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Torus Graphs for Large-Scale Neural Phase Analysis
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00496](https://arxiv.org/abs/2606.00496)  
 **Code**: https://github.com/jackgoffinet/torus-graphs  
 **Area**: Neuroscience / Probabilistic Graphical Models / Directional Statistics  
-**Keywords**: torus graph, score matching, phase coupling, hidden Markov model, transfer entropy
+**Keywords**: torus graph, score matching, phase coupling, hidden Markov model, transfer entropy  
+**Web**: [https://en.papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/](https://en.papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/)  
 
 ## TL;DR
 The authors introduce the Torus Graph (TG)—an exponential family phase graph model defined on the $d$-torus $\mathbb{T}^d$. By leveraging stochastic score matching, they reduce the per-step inference complexity from $\mathcal{O}(d^6)$ to $\mathcal{O}(d^2)$, enabling support for thousands of phase variables for the first time. They further develop TG-HMM and autoregressive TG (AR-TG) extensions, which revealed frequency-specific phase reorganization between wakefulness and NREM sleep in mouse LFP data.

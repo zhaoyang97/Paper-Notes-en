@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e336e95689ca3a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mmwalk_towards_multi-modal_multi-view_walking_assistance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mmwalk_towards_multi-modal_multi-view_walking_assistance/) for clean math rendering, diagrams, and cross-venue search.
+
 # mmWalk: Towards Multi-modal Multi-view Walking Assistance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11520](https://arxiv.org/abs/2510.11520)  
 **Code**: [https://github.com/KediYing/mmWalk](https://github.com/KediYing/mmWalk)  
 **Area**: Robotics
-**Keywords**: blind and low-vision assistance, VQA benchmark, multi-modal, multi-view, CARLA simulation
+**Keywords**: blind and low-vision assistance, VQA benchmark, multi-modal, multi-view, CARLA simulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mmwalk_towards_multi-modal_multi-view_walking_assistance/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/mmwalk_towards_multi-modal_multi-view_walking_assistance/)  
 
 ## TL;DR
 mmWalk constructs the first multi-modal multi-view dataset for walking assistance targeting blind and low-vision (BLV) individuals (62K frames / 559K panoramic images generated via the CARLA simulator, plus 69K VQA pairs), and benchmarks reveal that state-of-the-art VLMs perform inadequately on safety-critical tasks such as risk assessment and navigation landmark recognition (best accuracy only 55.21%); fine-tuning yields a 16.7% generalization improvement on real-world datasets.

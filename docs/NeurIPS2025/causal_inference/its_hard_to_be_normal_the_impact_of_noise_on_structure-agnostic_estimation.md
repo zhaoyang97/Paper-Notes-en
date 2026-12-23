@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 10385b8766c0a5b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/its_hard_to_be_normal_the_impact_of_noise_on_structure-agnostic_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/its_hard_to_be_normal_the_impact_of_noise_on_structure-agnostic_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's Hard to Be Normal: The Impact of Noise on Structure-agnostic Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.02275](https://arxiv.org/abs/2507.02275)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Statistical Theory
-**Keywords**: DML, minimax optimality, Gaussian barrier, cumulant estimator, ACE, partially linear model
+**Keywords**: DML, minimax optimality, Gaussian barrier, cumulant estimator, ACE, partially linear model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/its_hard_to_be_normal_the_impact_of_noise_on_structure-agnostic_estimation/](https://en.papernotes.org/NeurIPS2025/causal_inference/its_hard_to_be_normal_the_impact_of_noise_on_structure-agnostic_estimation/)  
 
 ## TL;DR
 This paper proves that Double Machine Learning (DML) is minimax optimal under Gaussian treatment noise ($O(\epsilon^2 + n^{-1/2})$), but becomes suboptimal under non-Gaussian noise. It proposes Agnostic Cumulant-based Estimation (ACE), which exploits higher-order cumulants to achieve $r$-th order insensitivity $O(\epsilon^r + n^{-1/2})$.

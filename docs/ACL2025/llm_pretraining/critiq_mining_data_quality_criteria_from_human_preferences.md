@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e469ece3293e7dc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/critiq_mining_data_quality_criteria_from_human_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/critiq_mining_data_quality_criteria_from_human_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # CritiQ: Mining Data Quality Criteria from Human Preferences
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19279](https://arxiv.org/abs/2502.19279)  
 **Code**: [https://github.com/KYLN24/CritiQ](https://github.com/KYLN24/CritiQ)  
 **Area**: Data Quality / LLM Training  
-**Keywords**: Data Selection, Quality Criteria Mining, Human Preferences, Agent Collaboration, Interpretability
+**Keywords**: Data Selection, Quality Criteria Mining, Human Preferences, Agent Collaboration, Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/critiq_mining_data_quality_criteria_from_human_preferences/](https://en.papernotes.org/ACL2025/llm_pretraining/critiq_mining_data_quality_criteria_from_human_preferences/)  
 
 ## TL;DR
 

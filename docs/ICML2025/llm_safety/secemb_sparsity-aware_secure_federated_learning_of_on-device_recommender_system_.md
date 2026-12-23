@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f69de82040a3423a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SecEmb: Sparsity-Aware Secure Federated Learning of On-Device Recommender System with Large Embedding
 
 **Conference**: ICML2025  
 **arXiv**: [2505.12453](https://arxiv.org/abs/2505.12453)  
 **Code**: [NusIoraPrivacy/SecEmb](https://github.com/NusIoraPrivacy/SecEmb)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Recommender Systems, Secure Aggregation, Sparse Embeddings, Function Secret Sharing, Privacy Protection
+**Keywords**: Federated Learning, Recommender Systems, Secure Aggregation, Sparse Embeddings, Function Secret Sharing, Privacy Protection  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/](https://en.papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/)  
 
 ## TL;DR
 

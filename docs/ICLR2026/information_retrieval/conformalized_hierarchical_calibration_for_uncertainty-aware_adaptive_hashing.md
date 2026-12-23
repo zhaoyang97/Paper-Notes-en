@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fe9e599cd76a1bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformalized Hierarchical Calibration for Uncertainty-Aware Adaptive Hashing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fBmRLVAw4T](https://openreview.net/forum?id=fBmRLVAw4T)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval / Cross-domain Hashing  
-**Keywords**: Deep Hashing, Unsupervised Domain Adaptation, Conformal Prediction, Uncertainty Quantification, Approximate Nearest Neighbor Search
+**Keywords**: Deep Hashing, Unsupervised Domain Adaptation, Conformal Prediction, Uncertainty Quantification, Approximate Nearest Neighbor Search  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/](https://en.papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/)  
 
 ## TL;DR
 To address the persistent issues of pseudo-label noise and blind domain alignment in Unsupervised Domain Adaptive Hashing (UDAH), COLA introduces a "conformal hierarchical calibration" framework. It quantifies sample reliability at the semantic level using the size of conformal prediction sets and predicts the stability of each hash bit at the representation level. By upgrading uncertainty from heuristic thresholds to continuous weights with statistical guarantees, and utilizing a self-regulating closed loop for dynamic multi-objective loss scheduling, COLA achieves new SOTA mAP results on Office-Home, Office-31, and Digits datasets.

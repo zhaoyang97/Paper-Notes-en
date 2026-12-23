@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d07dc60fadd0f9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Shift the Trigger: Robust Gradient Ascent for Backdoor Unlearning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=voqtsqYS6j](https://openreview.net/forum?id=voqtsqYS6j)  
 **Code**: https://github.com/xingyizhao/RGA  
 **Area**: Safety  
-**Keywords**: Backdoor Unlearning, Gradient Ascent, Machine Unlearning, Trigger Drift, Text Classification
+**Keywords**: Backdoor Unlearning, Gradient Ascent, Machine Unlearning, Trigger Drift, Text Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/)  
 
 ## TL;DR
 The authors discover that using Gradient Ascent (GA) for backdoor unlearning does not truly "erase" the trigger but instead shifts its influence to **another class** (termed "Trigger Drift"). They propose Robust Gradient Ascent (RGA), which utilizes an adaptive weight based on KL divergence to automatically shut down GA once the backdoor is neutralized, combined with $L_2$ anchoring regularization to stabilize optimization, thereby removing the backdoor without introducing new misclassifications.

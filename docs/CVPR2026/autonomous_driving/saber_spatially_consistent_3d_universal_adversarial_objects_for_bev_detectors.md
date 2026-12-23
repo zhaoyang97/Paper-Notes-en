@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e1c512d2fd3226a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/saber_spatially_consistent_3d_universal_adversarial_objects_for_bev_detectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/saber_spatially_consistent_3d_universal_adversarial_objects_for_bev_detectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # SABER: Spatially Consistent 3D Universal Adversarial Objects for BEV Detectors
 
 **Conference**: CVPR2026  
 **arXiv**: [2505.22499](https://arxiv.org/abs/2505.22499)  
 **Code**: [Project Page](https://npucvr.github.io/SABER)  
 **Area**: Autonomous Driving  
-**Keywords**: Adversarial Attack, BEV 3D detection, non-intrusive attack, differentiable rendering, universal adversarial object, multi-view consistency
+**Keywords**: Adversarial Attack, BEV 3D detection, non-intrusive attack, differentiable rendering, universal adversarial object, multi-view consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/saber_spatially_consistent_3d_universal_adversarial_objects_for_bev_detectors/](https://en.papernotes.org/CVPR2026/autonomous_driving/saber_spatially_consistent_3d_universal_adversarial_objects_for_bev_detectors/)  
 
 ## TL;DR
 

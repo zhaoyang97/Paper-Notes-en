@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1c84c34609a0f329
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are They Lovers or Friends? Evaluating LLMs' Social Reasoning in English and Korean Dialogues
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.19028](https://arxiv.org/abs/2510.19028)  
 **Code**: [https://github.com/rladmstn1714/SCRIPTS](https://github.com/rladmstn1714/SCRIPTS)  
 **Area**: LLM Evaluation  
-**Keywords**: Social relation reasoning, LLM evaluation, cross-lingual analysis, movie dialogues, cultural dependency
+**Keywords**: Social relation reasoning, LLM evaluation, cross-lingual analysis, movie dialogues, cultural dependency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/](https://en.papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/)  
 
 ## TL;DR
 

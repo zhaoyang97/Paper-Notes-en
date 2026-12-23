@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 025aa11196fca5a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/a_dual-mind_framework_for_strategic_and_expressive_negotiation_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/a_dual-mind_framework_for_strategic_and_expressive_negotiation_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Dual-Mind Framework for Strategic and Expressive Negotiation Agent
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Negotiation Agent, Dual-Process Theory, Strategic Planning, Expression Optimization, MCTS
+**Keywords**: Negotiation Agent, Dual-Process Theory, Strategic Planning, Expression Optimization, MCTS  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/a_dual-mind_framework_for_strategic_and_expressive_negotiation_agent/](https://en.papernotes.org/ACL2025/llm_alignment/a_dual-mind_framework_for_strategic_and_expressive_negotiation_agent/)  
 
 ## TL;DR
 

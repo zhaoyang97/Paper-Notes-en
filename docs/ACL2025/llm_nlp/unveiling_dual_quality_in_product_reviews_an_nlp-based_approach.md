@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0fd0d78bd72297cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Dual Quality in Product Reviews: An NLP-Based Approach
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 0fd0d78bd72297cf
 **Code**: Not publicly available  
 **Area**: NLP Applications/Consumer Protection  
 **Keywords**: dual quality, product review classification, SetFit, transformer, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/](https://en.papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/)  
 
 ## TL;DR
 

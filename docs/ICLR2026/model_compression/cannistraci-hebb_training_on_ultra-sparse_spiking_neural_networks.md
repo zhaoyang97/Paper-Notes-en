@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f1d93d736d85a6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cannistraci-Hebb Training on Ultra-Sparse Spiking Neural Networks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qDLVgr8ESB](https://openreview.net/forum?id=qDLVgr8ESB)  
 **Code**: https://github.com/HuaGuaiGuai/CH-SNN  
 **Area**: Model Compression / Sparse Training / Spiking Neural Networks  
-**Keywords**: Dynamic Sparse Training, Spiking Neural Networks, Cannistraci-Hebb Theory, Structural Connectivity Sparsity, Neuromorphic Computing
+**Keywords**: Dynamic Sparse Training, Spiking Neural Networks, Cannistraci-Hebb Theory, Structural Connectivity Sparsity, Neuromorphic Computing  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/](https://en.papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/)  
 
 ## TL;DR
 CH-SNN integrates the Cannistraci-Hebb link prediction theory from brain science into the sparse training of Spiking Neural Networks (SNNs). Utilizing a four-stage pipeline—"Correlation-based Topological Initialization + Spike-aware Weight Initialization + Hybrid Scoring Pruning + CH3-L3 Topological Regrowth"—it achieves 97.75% structural sparsity across all linear layers while outperforming fully connected networks by 0.16% in accuracy. When deployed on edge neuromorphic chips, it reaches 98.84% sparsity, reduces synaptic operations by 97.5$\times$, and lowers average energy consumption by 55$\times$.

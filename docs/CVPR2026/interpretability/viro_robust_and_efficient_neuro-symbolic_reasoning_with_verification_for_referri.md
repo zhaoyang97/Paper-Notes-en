@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9f1de5d249ff5f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIRO: Robust and Efficient Neuro-Symbolic Reasoning with Verification for Referring Expression Comprehension
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.12781](https://arxiv.org/abs/2601.12781)  
 **Code**: [https://github.com/ml-postech/VIRO-neuro-symbolic-reasoning-with-verification](https://github.com/ml-postech/VIRO-neuro-symbolic-reasoning-with-verification)  
 **Area**: Interpretability  
-**Keywords**: Referring Expression Comprehension, Neuro-Symbolic Reasoning, Operator-level Verification, Zero-shot Learning, Object-free Detection
+**Keywords**: Referring Expression Comprehension, Neuro-Symbolic Reasoning, Operator-level Verification, Zero-shot Learning, Object-free Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/](https://en.papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/)  
 
 ## TL;DR
 VIRO embeds a lightweight operator-level verification mechanism (CLIP uncertainty verification + spatial logic verification) into a neuro-symbolic REC pipeline. This enables each reasoning step to self-verify and terminate early when no target is present. In zero-shot settings, it significantly outperforms compositional reasoning baselines with a balanced accuracy of 61.1%, while maintaining a program failure rate below 0.3% and high inference efficiency.

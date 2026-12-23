@@ -14,13 +14,17 @@ content_hash: d3d06c7c225d36dc
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Play Pretraining with Zero Data
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.30063](https://arxiv.org/abs/2609.30063)  
 **OpenReview**: [https://openreview.net/forum?id=dUI1uFVvNt](https://openreview.net/forum?id=dUI1uFVvNt)  
 **Area**: LLM Pretraining  
-**Keywords**: Zero-Data Pretraining, Self-Play, Universal Turing Machine, Scaling Laws, In-Context Learning
+**Keywords**: Zero-Data Pretraining, Self-Play, Universal Turing Machine, Scaling Laws, In-Context Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/](https://en.papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/)  
 
 ## TL;DR
 This paper introduces a tabula rasa, zero-data self-play pretraining framework in which a generator uses a learning-progress reward to search over universal Turing machine programs whose byte outputs train a next-byte learner, yielding predictable zero-shot compute scaling laws and emergent in-context learning across text, images, audio, music, DNA, and code.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c1ac5bcd9223fe84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can MLLMs Understand the Deep Implication Behind Chinese Images?
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: c1ac5bcd9223fe84
 **Institutions**: Huazhong University of Science and Technology, Shenzhen Institute of Advanced Technology (CAS), University of Science and Technology of China, M-A-P, 01.ai, et al.  
 **Area**: Multimodal VLM  
 **Keywords**: MLLM Evaluation, Chinese Image Implication, Traditional Chinese Culture, CII-Bench, High-Level Perception  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/](https://en.papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/)  
 
 ## TL;DR
 

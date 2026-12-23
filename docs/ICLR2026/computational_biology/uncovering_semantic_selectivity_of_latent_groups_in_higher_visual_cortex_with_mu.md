@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3f00b8a99bd67d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Semantic Selectivity of Latent Groups in Higher Visual Cortex with Mutual Information-Guided Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pWX9PUbqPj](https://openreview.net/forum?id=pWX9PUbqPj)  
 **Code**: https://github.com/BRAINML-GT/MIG-Vis  
 **Area**: Computational Neuroscience / Interpretability / Diffusion Models  
-**Keywords**: Higher Visual Cortex, Semantic Selectivity, Group Disentanglement, Mutual Information-Guided Diffusion, IT Cortex
+**Keywords**: Higher Visual Cortex, Semantic Selectivity, Group Disentanglement, Mutual Information-Guided Diffusion, IT Cortex  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/](https://en.papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/)  
 
 ## TL;DR
 This paper proposes MIG-Vis: first, a "group-disentangled VAE" encodes macaque IT cortex neural spikes into multiple low-dimensional latent groups; then, "mutual information-guided deterministic DDIM editing" visualizes perturbations of each latent group as image changes, allowing researchers to **directly see** which neural clusters in the higher visual cortex are responsible for pose, category, or intra-class details.

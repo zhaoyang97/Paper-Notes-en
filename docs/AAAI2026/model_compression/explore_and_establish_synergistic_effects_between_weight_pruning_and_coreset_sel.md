@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9f10e702f5ae1bdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/explore_and_establish_synergistic_effects_between_weight_pruning_and_coreset_sel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/explore_and_establish_synergistic_effects_between_weight_pruning_and_coreset_sel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explore and Establish Synergistic Effects between Weight Pruning and Coreset Selection
 
 **Conference**: AAAI 2026  
@@ -22,7 +25,8 @@ content_hash: 9f10e702f5ae1bdd
 **Authors**: Weilin Wan, Fan Yi, Weizhong Zhang, Quan Zhou, Cheng Jin (Fudan University)
 **Code**: Not available  
 **Area**: Model Compression  
-**Keywords**: Weight Pruning, Coreset Selection, Synergistic Effects, Training Acceleration, State Preservation Mechanism
+**Keywords**: Weight Pruning, Coreset Selection, Synergistic Effects, Training Acceleration, State Preservation Mechanism  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/explore_and_establish_synergistic_effects_between_weight_pruning_and_coreset_sel/](https://en.papernotes.org/AAAI2026/model_compression/explore_and_establish_synergistic_effects_between_weight_pruning_and_coreset_sel/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: b1725f08b3648550
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.26288](https://arxiv.org/abs/2608.26288)  
 **OpenReview**: [https://openreview.net/forum?id=afc0DiW11W](https://openreview.net/forum?id=afc0DiW11W)  
 **Area**: Optimization  
-**Keywords**: Muon Optimizer, Newton–Schulz Iteration, Nonsmooth Nonconvex Optimization, Online-to-Nonconvex Conversion, FTRL Regularization
+**Keywords**: Muon Optimizer, Newton–Schulz Iteration, Nonsmooth Nonconvex Optimization, Online-to-Nonconvex Conversion, FTRL Regularization  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/](https://en.papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/)  
 
 ## TL;DR
 Using the discounted online-to-nonconvex conversion framework, this paper proves that the finite Newton–Schulz iteration in Muon acts as a Lipschitz smoothing mechanism rather than an approximation error, enabling momentum-based Muon to achieve optimal-order $O(\rho^{-1}\varepsilon^{-3}+\varepsilon^{-2})$ sample complexity in nonsmooth nonconvex optimization with only $O(\log(1/\varepsilon))$ steps, whereas exact-polar Muon may fail to converge.

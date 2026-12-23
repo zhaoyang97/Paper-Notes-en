@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d5b31f1c2039bcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selective Rotary Position Embedding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AQo1SEElNb](https://openreview.net/forum?id=AQo1SEElNb)  
 **Code**: Available (Paper open-sourced, integrated into flash-linear-attention)  
 **Area**: LLM Pre-training / Sequence Model Architecture  
-**Keywords**: Rotary Position Embedding, Linear Attention, Gated Linear Attention, State Space Models, Complex Recurrence
+**Keywords**: Rotary Position Embedding, Linear Attention, Gated Linear Attention, State Space Models, Complex Recurrence  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/](https://en.papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/)  
 
 ## TL;DR
 This paper theoretically demonstrates that "strong recall = rotation + decay" is indispensable. It notes that linear attention lacks the "rotation" implicitly performed by softmax. Consequently, it proposes **Selective RoPE**—an input-dependent, learnable rotary position embedding capable of rotating at arbitrary angles and seamlessly compounding with decay gates. Efficiently implemented as a layer of complex gated linear attention using the RoPE trick, it improves recall, expressivity, and perplexity on synthetic recall tasks and 370M/1.3B language modeling with minimal cost.

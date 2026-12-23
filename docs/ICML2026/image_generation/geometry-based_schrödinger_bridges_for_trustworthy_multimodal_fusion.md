@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 630fa9bb1e6500fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/geometry-based_schrödinger_bridges_for_trustworthy_multimodal_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/geometry-based_schrödinger_bridges_for_trustworthy_multimodal_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-based Schrödinger Bridges for Trustworthy Multimodal Fusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31193](https://arxiv.org/abs/2605.31193)  
 **Code**: None yet  
 **Area**: Multimodal VLM / Trustworthy Fusion / Generative Geometry  
-**Keywords**: Trustworthy Multimodal Fusion, Schrödinger Bridge, Rectified Flow, Transport Energy, Evidential Learning
+**Keywords**: Trustworthy Multimodal Fusion, Schrödinger Bridge, Rectified Flow, Transport Energy, Evidential Learning  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/geometry-based_schrödinger_bridges_for_trustworthy_multimodal_fusion/](https://en.papernotes.org/ICML2026/image_generation/geometry-based_schrödinger_bridges_for_trustworthy_multimodal_fusion/)  
 
 ## TL;DR
 Ours proposes GMF: using Diffusion Schrödinger Bridge + Rectified Flow in latent space to estimate the "transport correction cost" for each modality (the squared initial velocity $\|v_\theta(z,0)\|^2$). This serves as a geometric reliability signal **decoupled from classifier confidence** to dynamically weight multimodal fusion, thereby breaking the circular dependency of "the model judging itself." It significantly outperforms confidence-based trustworthy fusion baselines under sensor noise and semantic conflict.

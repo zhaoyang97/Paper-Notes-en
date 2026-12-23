@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73a57dd902dd72c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling and Integrating Relational and Sensory Information in Transformer Architectures
 
 **Conference**: ICML 2025  
 **arXiv**: [2405.16727](https://arxiv.org/abs/2405.16727)  
 **Code**: [https://github.com/Awni00/dual-attention](https://github.com/Awni00/dual-attention)  
 **Area**: LLM Evaluation  
-**Keywords**: Dual Attention, Relational Reasoning, Transformer Architecture, Inductive Bias, Relational Attention
+**Keywords**: Dual Attention, Relational Reasoning, Transformer Architecture, Inductive Bias, Relational Attention  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/](https://en.papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/)  
 
 ## TL;DR
 This paper proposes the Dual Attention Transformer (DAT). By introducing "relational attention" heads into the standard attention mechanism, it decouples and parallelly processes sensory and relational information before integrating them. DAT exhibits significant improvements in data and parameter efficiency across relational reasoning benchmarks, mathematical problem solving, image recognition, and language modeling.

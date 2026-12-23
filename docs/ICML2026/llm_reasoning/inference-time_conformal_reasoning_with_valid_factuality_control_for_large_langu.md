@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92acb0aea275625f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/inference-time_conformal_reasoning_with_valid_factuality_control_for_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/inference-time_conformal_reasoning_with_valid_factuality_control_for_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Conformal Reasoning with Valid Factuality Control for Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08831](https://arxiv.org/abs/2606.08831)  
 **Code**: https://github.com/tinattw/ITCR  
 **Area**: LLM Reasoning / Uncertainty Quantization / Conformal Prediction  
-**Keywords**: Conformal Prediction, Reasoning Graph, Factuality Control, Inference-time Intervention, Coverage Guarantee
+**Keywords**: Conformal Prediction, Reasoning Graph, Factuality Control, Inference-time Intervention, Coverage Guarantee  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/inference-time_conformal_reasoning_with_valid_factuality_control_for_large_langu/](https://en.papernotes.org/ICML2026/llm_reasoning/inference-time_conformal_reasoning_with_valid_factuality_control_for_large_langu/)  
 
 ## TL;DR
 ITCR transforms conformal prediction from a post-hoc "generate-then-prune" approach into an inference-time mechanism. It learns a graph-level factuality uncertainty function on the LLM reasoning graph and constructs a non-conformity score that increases monotonically with subgraph expansion. By stopping expansion immediately once a calibrated threshold is crossed, it provides valid $1-\alpha$ coverage guarantees for "no-false steps" or "no-missed correct steps," improving downstream reasoning accuracy by an average of 18.77%.

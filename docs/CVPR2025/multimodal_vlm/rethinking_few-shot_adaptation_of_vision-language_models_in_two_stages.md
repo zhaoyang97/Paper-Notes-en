@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84fea95b4037ca8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_few-shot_adaptation_of_vision-language_models_in_two_stages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_few-shot_adaptation_of_vision-language_models_in_two_stages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Few-Shot Adaptation of Vision-Language Models in Two Stages
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.11609](https://arxiv.org/abs/2503.11609)  
 **Code**: [https://github.com/FarinaMatteo/rethinking_fewshot_vlms](https://github.com/FarinaMatteo/rethinking_fewshot_vlms)  
 **Area**: Multimodal VLMs  
-**Keywords**: Few-Shot Adaptation, CLIP, Parameter-Efficient Fine-Tuning, Two-Stage Learning, Vision-Language Models
+**Keywords**: Few-Shot Adaptation, CLIP, Parameter-Efficient Fine-Tuning, Two-Stage Learning, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_few-shot_adaptation_of_vision-language_models_in_two_stages/](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_few-shot_adaptation_of_vision-language_models_in_two_stages/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5af278fd37b146e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Call to Lagrangian Action: Learning Population Mechanics from Temporal Snapshots
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.08550](https://arxiv.org/abs/2605.08550)  
 **Code**: https://github.com/guanton/WLM  
 **Area**: Diffusion Models / Dynamics Learning  
-**Keywords**: Population Dynamics, Wasserstein Mechanics, Principle of Least Action, Second-order Dynamics, Neural Potentials
+**Keywords**: Population Dynamics, Wasserstein Mechanics, Principle of Least Action, Second-order Dynamics, Neural Potentials  
+**Web**: [https://en.papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/](https://en.papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/)  
 
 ## TL;DR
 Starting from the principle of least action, this paper proposes the Wasserstein Lagrangian Mechanics (WLM) framework to learn second-order population dynamics rather than traditional first-order gradient flow dynamics. This enables capturing richer collective phenomena such as periodicity and rotation, and allows for interpolation and future forecasting without requiring a reference process.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea7b987596517ed1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Improving Loops for Visual Robotic Planning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.06658](https://arxiv.org/abs/2506.06658)  
 **Code**: [https://diffusion-supervision.github.io/silvr/](https://diffusion-supervision.github.io/silvr/)  
 **Area**: Image Generation  
-**Keywords**: Visual Planning, Self-Improvement, Video Generation Models, Inverse Dynamics Model, Online Experience
+**Keywords**: Visual Planning, Self-Improvement, Video Generation Models, Inverse Dynamics Model, Online Experience  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/](https://en.papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/)  
 
 ## TL;DR
 

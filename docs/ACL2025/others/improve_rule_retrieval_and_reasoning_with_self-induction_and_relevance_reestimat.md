@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 22def8b3e47ff67f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improve Rule Retrieval and Reasoning with Self-Induction and Relevance ReEstimate
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10870](https://arxiv.org/abs/2505.10870)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Rule Retrieval, Semantic Alignment, Self-Induction, Reranking, LLM Reasoning
+**Keywords**: Rule Retrieval, Semantic Alignment, Self-Induction, Reranking, LLM Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/](https://en.papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/)  
 
 ## TL;DR
 

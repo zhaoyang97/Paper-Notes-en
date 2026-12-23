@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfa1b9f1079325b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/universalrag_retrieval-augmented_generation_over_corpora_of_diverse_modalities_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/universalrag_retrieval-augmented_generation_over_corpora_of_diverse_modalities_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniversalRAG: Retrieval-Augmented Generation for Multimodal Corpora
 
 **Conference**: ACL 2026  
 **arXiv**: [2504.20734](https://arxiv.org/abs/2504.20734)  
 **Code**: https://github.com/universalrag  
 **Area**: Multimodal VLM / Retrieval-Augmented Generation  
-**Keywords**: Retrieval-Augmented Generation, Multimodal, Routing Mechanism, Modality Gap, Granularity-Aware Retrieval
+**Keywords**: Retrieval-Augmented Generation, Multimodal, Routing Mechanism, Modality Gap, Granularity-Aware Retrieval  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/universalrag_retrieval-augmented_generation_over_corpora_of_diverse_modalities_a/](https://en.papernotes.org/ACL2026/multimodal_vlm/universalrag_retrieval-augmented_generation_over_corpora_of_diverse_modalities_a/)  
 
 ## TL;DR
 

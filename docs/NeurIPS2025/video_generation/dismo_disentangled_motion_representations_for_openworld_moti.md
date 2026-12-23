@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e3f1741b12bb1fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisMo: Disentangled Motion Representations for Open-World Motion Transfer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.23428](https://arxiv.org/abs/2511.23428)  
 **Code**: [https://compvis.github.io/DisMo](https://compvis.github.io/DisMo) (project page)  
 **Area**: Video Generation / Motion Transfer / Representation Learning
-**Keywords**: motion disentanglement, open-world motion transfer, flow matching, abstract motion representation, action classification
+**Keywords**: motion disentanglement, open-world motion transfer, flow matching, abstract motion representation, action classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/](https://en.papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/)  
 
 ## TL;DR
 DisMo learns abstract motion representations that are agnostic to appearance, pose, and category from raw videos via a dual-stream architecture (motion extractor + frame generator) and an image-space reconstruction objective. It enables open-world motion transfer across categories and viewpoints, and significantly outperforms video representation models such as V-JEPA on zero-shot action classification.

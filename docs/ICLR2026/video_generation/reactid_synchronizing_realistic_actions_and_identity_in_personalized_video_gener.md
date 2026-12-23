@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db99eaeea4e3951c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReactID: Synchronizing Realistic Actions and Identity in Personalized Video Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yn0Wu7NsTa](https://openreview.net/forum?id=yn0Wu7NsTa)  
 **Code**: None  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Personalized Video Generation, Identity Preservation, Timeline Conditioning, Curriculum Learning, RoPE
+**Keywords**: Personalized Video Generation, Identity Preservation, Timeline Conditioning, Curriculum Learning, RoPE  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/](https://en.papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/)  
 
 ## TL;DR
 ReactID employs a three-pronged approach—high-precision data construction, difficulty-aware curriculum learning, and timeline-structured conditioning (incorporating subject-aware cross-attention and time-adaptive RoPE)—to simultaneously enhance subject identity consistency and action realism in personalized video generation, mitigating the long-standing trade-off between the two.

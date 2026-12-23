@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ad0d6a185b342bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/safnet_selective_alignment_fusion_network_for_efficient_hdr_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/safnet_selective_alignment_fusion_network_for_efficient_hdr_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAFNet: Selective Alignment Fusion Network for Efficient HDR Imaging
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.16308](https://arxiv.org/abs/2407.16308)  
 **Code**: [https://github.com/ltkong218/SAFNet](https://github.com/ltkong218/SAFNet)  
 **Area**: Video Understanding  
-**Keywords**: HDR Imaging, Selective Alignment, Optical Flow Estimation, Multi-Exposure Fusion, Efficient Network
+**Keywords**: HDR Imaging, Selective Alignment, Optical Flow Estimation, Multi-Exposure Fusion, Efficient Network  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/safnet_selective_alignment_fusion_network_for_efficient_hdr_imaging/](https://en.papernotes.org/ECCV2024/video_understanding/safnet_selective_alignment_fusion_network_for_efficient_hdr_imaging/)  
 
 ## TL;DR
 

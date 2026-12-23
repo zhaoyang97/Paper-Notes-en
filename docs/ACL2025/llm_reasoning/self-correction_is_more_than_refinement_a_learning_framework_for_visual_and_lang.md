@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c20cbe68be392b74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/self-correction_is_more_than_refinement_a_learning_framework_for_visual_and_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/self-correction_is_more_than_refinement_a_learning_framework_for_visual_and_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Correction is More than Refinement: A Learning Framework for Visual and Language Reasoning Tasks
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.04055](https://arxiv.org/abs/2410.04055)  
 **Code**: [Available](https://github.com/ivy3h/SCL)  
 **Area**: Multimodal / VLM  
-**Keywords**: Self-Correction, VLM, DPO, Preference Optimization, Multimodal Reasoning
+**Keywords**: Self-Correction, VLM, DPO, Preference Optimization, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/self-correction_is_more_than_refinement_a_learning_framework_for_visual_and_lang/](https://en.papernotes.org/ACL2025/llm_reasoning/self-correction_is_more_than_refinement_a_learning_framework_for_visual_and_lang/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09c3a5b2bcab6109
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sparse_autoencoders_learn_monosemantic_features_in_visionlan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sparse_autoencoders_learn_monosemantic_features_in_visionlan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Autoencoders Learn Monosemantic Features in Vision-Language Models
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2504.02821](https://arxiv.org/abs/2504.02821)  
 **Code**: [https://github.com/ExplainableML/sae-for-vlm](https://github.com/ExplainableML/sae-for-vlm)  
 **Area**: Multimodal VLM  
-**Keywords**: Sparse Autoencoders, Monosemanticity, CLIP, Interpretability, Model Steering
+**Keywords**: Sparse Autoencoders, Monosemanticity, CLIP, Interpretability, Model Steering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sparse_autoencoders_learn_monosemantic_features_in_visionlan/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sparse_autoencoders_learn_monosemantic_features_in_visionlan/)  
 
 ## TL;DR
 

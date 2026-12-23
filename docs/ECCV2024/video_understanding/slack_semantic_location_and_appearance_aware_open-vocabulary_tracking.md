@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97845a2f820a951a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLAck: Semantic, Location, and Appearance Aware Open-Vocabulary Tracking
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.11235](https://arxiv.org/abs/2409.11235)  
 **Code**: [https://github.com/siyuanliii/SLAck](https://github.com/siyuanliii/SLAck)  
 **Area**: Video Understanding  
-**Keywords**: Open-vocabulary tracking, multi-object tracking, semantic-aware association, spatial-temporal object graph, feature fusion
+**Keywords**: Open-vocabulary tracking, multi-object tracking, semantic-aware association, spatial-temporal object graph, feature fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/](https://en.papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/)  
 
 ## TL;DR
 

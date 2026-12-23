@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5bb21a8193cccf3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Uncertainty-Aware Data Selection and Automatic Labeling in Visual Question Answering
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5bb21a8193cccf3a
 **Code**: [https://github.com/emsuno/hadola](https://github.com/emsuno/hadola)  
 **Area**: Multimodal Vision-Language Models / VQA / Data Selection & Labeling  
 **Keywords**: Human Uncertainty (HU), Visual Question Answering, Supervised Fine-Tuning, Data Efficiency, Model Calibration, Automatic Labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/](https://en.papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/)  
 
 ## TL;DR
 This paper systematically reveals the impact of Human Uncertainty (HU) on Supervised Fine-Tuning (SFT) in VQA—demonstrating that high HU samples are ineffective or even harmful. It proposes the HaDola framework, a four-stage pipeline of "Discriminate-Self Annotate-Error Trigger-Training," which matches or exceeds strong baselines fine-tuned on 100% data using only 5% seed annotations in both accuracy and calibration.

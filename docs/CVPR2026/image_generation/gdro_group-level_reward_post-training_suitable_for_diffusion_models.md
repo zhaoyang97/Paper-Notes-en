@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0def3e71fd7a0e8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDRO: Group-level Reward Post-training Suitable for Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0def3e71fd7a0e8c
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Alignment RLHF  
 **Keywords**: Diffusion Model Post-training, Group Reward, Offline Alignment, reward hacking, rectified flow  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/)  
 
 ## TL;DR
 GDRO adapts the Group Relative Policy Optimization (GRPO) alignment strategy from LLMs to rectified flow diffusion models. By utilizing a DPO-style "implicit reward function" to calculate rewards directly at arbitrary noise timesteps, it achieves **fully offline training** (eliminating the need for iterative online sampling) and remains **sampler-agnostic** (avoiding ODE-to-SDE approximations). GDRO approaches or exceeds Flow-GRPO in OCR and GenEval text-to-image tasks with 2–3.7× higher efficiency while significantly mitigating reward hacking.

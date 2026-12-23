@@ -14,6 +14,9 @@ date: 2026-12-19
 content_hash: 54197e02eab94f63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asking the World: Generalist Physical Reasoning through Agentic World Modeling and Probing
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: 54197e02eab94f63
 **OpenReview**: [https://openreview.net/forum?id=68GxE5Vrso](https://openreview.net/forum?id=68GxE5Vrso)  
 **Paper**: [Project Page](https://asking-the-world.github.io/)  
 **Area**: VLM Reasoning  
-**Keywords**: physical reasoning, agentic world modeling, multiphysics simulation, system identification, counterfactual reasoning
+**Keywords**: physical reasoning, agentic world modeling, multiphysics simulation, system identification, counterfactual reasoning  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an/](https://en.papernotes.org/ICLR2027/vlm_reasoning/asking_the_world_generalist_physical_reasoning_through_agentic_world_modeling_an/)  
 
 ## TL;DR
 Asking the World (ATW) is a training-free generalist physical reasoning agent that decouples World Modeling and World Probing over a Warp-based multiphysics simulator (PolyWorld Engine) with CEM system identification, reaching 80.82% on CLEVRER, 70.56% on ContPhy, and 71.67% across three real-world video scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ed9236a742523d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/quality_over_clicks_intrinsic_quality-driven_iterative_reinforcement_learning_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/quality_over_clicks_intrinsic_quality-driven_iterative_reinforcement_learning_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quality Over Clicks: Intrinsic Quality-Driven Iterative RL for Cold-Start E-Commerce Query Suggestion
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.22922](https://arxiv.org/abs/2603.22922)  
 **Code**: [GitHub](https://github.com/QiSun123/Cold-EQS)  
 **Area**: E-Commerce / Reinforcement Learning  
-**Keywords**: Cold-start, Query Suggestion, Quality-driven reward, Uncertainty sampling, E-commerce dialogue
+**Keywords**: Cold-start, Query Suggestion, Quality-driven reward, Uncertainty sampling, E-commerce dialogue  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/quality_over_clicks_intrinsic_quality-driven_iterative_reinforcement_learning_fo/](https://en.papernotes.org/ACL2026/recommender/quality_over_clicks_intrinsic_quality-driven_iterative_reinforcement_learning_fo/)  
 
 ## TL;DR
 

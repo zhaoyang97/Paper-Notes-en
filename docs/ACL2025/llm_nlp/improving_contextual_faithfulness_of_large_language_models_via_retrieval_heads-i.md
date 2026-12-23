@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad6c6e24b1b79b9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/improving_contextual_faithfulness_of_large_language_models_via_retrieval_heads-i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/improving_contextual_faithfulness_of_large_language_models_via_retrieval_heads-i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Contextual Faithfulness of Large Language Models via Retrieval Heads-Induced Optimization
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.13573](https://arxiv.org/abs/2501.13573)  
 **Code**: [github](https://github.com/LuckyyySTA/faithful-LFQA)  
 **Area**: LLM/NLP  
-**Keywords**: Retrieval-Augmented Generation, Contextual Faithfulness, Attention Heads, Contrastive Decoding, Long-Form Question Answering
+**Keywords**: Retrieval-Augmented Generation, Contextual Faithfulness, Attention Heads, Contrastive Decoding, Long-Form Question Answering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/improving_contextual_faithfulness_of_large_language_models_via_retrieval_heads-i/](https://en.papernotes.org/ACL2025/llm_nlp/improving_contextual_faithfulness_of_large_language_models_via_retrieval_heads-i/)  
 
 ## TL;DR
 

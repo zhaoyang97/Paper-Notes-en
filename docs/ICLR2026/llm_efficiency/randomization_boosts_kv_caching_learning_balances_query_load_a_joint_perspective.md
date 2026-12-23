@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e5ee3b629e29a54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1e5ee3b629e29a54
 **Code**: [GitHub](https://github.com/fzwark/KVRouting)  
 **Area**: LLM Serving / KV Cache / Load Balancing  
 **Keywords**: KV Cache Eviction Policy, Randomized Algorithms, Load Balancing Routing, Multi-LLM Serving, Competitive Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/](https://en.papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/)  
 
 ## TL;DR
 The authors propose the first unified mathematical model for KV cache-aware load balancing, designing the Randomized Leaf-node Token eviction algorithm (RLT) with an $O(\log n)$ competitive ratio and the Learning-Based Greedy Routing (LBGR). This approach reduces latency by up to 11.96× and TTFT by 14.06× in multi-LLM serving scenarios.

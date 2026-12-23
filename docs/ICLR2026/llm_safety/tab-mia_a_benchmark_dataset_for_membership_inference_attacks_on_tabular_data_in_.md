@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 921c4ab9dab53511
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tab-MIA: A Benchmark Dataset for Membership Inference Attacks on Tabular Data in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ioYdy7aghG](https://openreview.net/forum?id=ioYdy7aghG)  
 **Area**: AI Security / LLM Privacy  
-**Keywords**: Membership Inference Attack, Tabular Data, Memorization, Encoding Format, Privacy Leakage
+**Keywords**: Membership Inference Attack, Tabular Data, Memorization, Encoding Format, Privacy Leakage  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/](https://en.papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/)  
 
 ## TL;DR
 This paper proposes Tab-MIA, the first benchmark for Membership Inference Attacks (MIA) on Large Language Models (LLMs) fine-tuned on tabular data. By unifying 5 real-world tabular datasets and serializing them into 6 encoding formats, the study systematically evaluates how encoding formats, fine-tuning epochs, and model scales affect privacy leakage—finding that with only 3 epochs of fine-tuning, the maximum AUROC approaches 97.7%, and "flat-row" encodings like Line-Separated and Key-Value are the most vulnerable.

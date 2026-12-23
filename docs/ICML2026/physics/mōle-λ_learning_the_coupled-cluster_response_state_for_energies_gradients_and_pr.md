@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 10b70241f96248e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # MōLe-Λ: Learning the Coupled-Cluster Response State for Energies, Gradients, and Properties
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 10b70241f96248e6
 **Code**: None  
 **Area**: Physics / Quantum Chemistry / Equivariant Neural Networks  
 **Keywords**: Coupled Cluster Theory, CCSD, $\Lambda$ Amplitudes, Equivariant Neural Networks, Molecular Orbitals, Response Properties  
+**Web**: [https://en.papernotes.org/ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr/](https://en.papernotes.org/ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr/)  
 
 ## TL;DR
 MōLe-Λ extends molecular orbital learning from predicting only Coupled-Cluster right-state $T$ amplitudes to simultaneously predicting left-state $\Lambda$ amplitudes. Using a single equivariant network to read out $(T_1, T_2, \Lambda_1, \Lambda_2)$ directly from localized Hartree–Fock orbitals, it achieves MAEs for energy and force of only 0.10 mHa and 0.12 mHa/Bohr on QM7. It derives response properties including dipole, quadrupole, polarizability, electron density, and pair density from the same learned "response state," accelerating calculations by over two orders of magnitude compared to CCSD+$\Lambda$ solvers.

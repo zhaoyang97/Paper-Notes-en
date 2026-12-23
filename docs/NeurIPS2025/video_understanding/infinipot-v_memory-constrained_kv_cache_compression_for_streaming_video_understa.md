@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 544171937bba5657
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/infinipot-v_memory-constrained_kv_cache_compression_for_streaming_video_understa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/infinipot-v_memory-constrained_kv_cache_compression_for_streaming_video_understa/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfiniPot-V: Memory-Constrained KV Cache Compression for Streaming Video Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.15745](https://arxiv.org/abs/2506.15745)  
 **Code**: [GitHub](https://github.com/aiha-lab/InfiniPot-V)  
 **Area**: Video Understanding / Model Efficiency
-**Keywords**: KV Cache Compression, Streaming Video Understanding, Multimodal Large Language Models, Temporal Redundancy, Edge Deployment
+**Keywords**: KV Cache Compression, Streaming Video Understanding, Multimodal Large Language Models, Temporal Redundancy, Edge Deployment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/infinipot-v_memory-constrained_kv_cache_compression_for_streaming_video_understa/](https://en.papernotes.org/NeurIPS2025/video_understanding/infinipot-v_memory-constrained_kv_cache_compression_for_streaming_video_understa/)  
 
 ## TL;DR
 

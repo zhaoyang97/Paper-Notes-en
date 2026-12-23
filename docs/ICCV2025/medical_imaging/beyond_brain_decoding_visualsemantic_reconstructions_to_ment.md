@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a641c51cf18af7da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Brain Decoding: Visual-Semantic Reconstructions to Mental Creation Extension Based on fMRI
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: a641c51cf18af7da
 **Code**: No public code  
 **Authors**: Haodong Jing, Dongyao Jiang, Yongqiang Ma, Haibo Hua, Bo Huang, Nanning Zheng (Xi'an Jiaotong University)
 **Area**: Medical Imaging / Brain Science
-**Keywords**: fMRI brain decoding, visual-semantic reconstruction, mental creation, large language models, multimodal brain architecture
+**Keywords**: fMRI brain decoding, visual-semantic reconstruction, mental creation, large language models, multimodal brain architecture  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/](https://en.papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/)  
 
 ## TL;DR
 This paper proposes NeuroCreat — a multimodal brain architecture that integrates the visual and textual capabilities of LLMs — extending fMRI decoding from single-task visual stimulus reconstruction to three levels: **image reconstruction + text captioning + mental creation**. A Prompt Variant Alignment (PVA) module is introduced to effectively bridge the gap between low-resolution fMRI signals and high-level semantic representations.

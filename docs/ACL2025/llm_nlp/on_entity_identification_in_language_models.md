@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6aac1174b4bde625
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/on_entity_identification_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/on_entity_identification_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Entity Identification in Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02701](https://arxiv.org/abs/2506.02701)  
 **Code**: [https://github.com/masaki-sakata/entity-identification](https://github.com/masaki-sakata/entity-identification)  
 **Area**: LLM/NLP  
-**Keywords**: Entity Identification, Internal Representations, Linear Separability, Clustering Evaluation, Cross-Model Isomorphism
+**Keywords**: Entity Identification, Internal Representations, Linear Separability, Clustering Evaluation, Cross-Model Isomorphism  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/on_entity_identification_in_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/on_entity_identification_in_language_models/)  
 
 ## TL;DR
 This paper proposes a clustering-based evaluation framework (Purity/Inverse Purity) to analyze the entity identification capabilities in LLM internal representations. It finds that entity information becomes linearly separable ($F_1 \approx 0.9$) within a 20-dimensional subspace in early layers (~ normalized position 0.2), and different LLMs converge to structurally isomorphic entity encodings. This provides systematic evidence for the "emergence of discrete knowledge structures in LLMs from raw text training."

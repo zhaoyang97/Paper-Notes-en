@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 69853819816acf34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tiny but Mighty: A Software-Hardware Co-Design Approach for Efficient Multimodal Inference on Battery-Powered Small Devices
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ql30VWGyda](https://openreview.net/forum?id=ql30VWGyda)  
 **Area**: Multimodal VLM / Edge Inference Efficiency  
-**Keywords**: Software-Hardware Co-design, Heterogeneous Accelerators, Zero-copy, Edge Multimodal, Low-bit Quantization
+**Keywords**: Software-Hardware Co-design, Heterogeneous Accelerators, Zero-copy, Edge Multimodal, Low-bit Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/](https://en.papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/)  
 
 ## TL;DR
 This paper proposes NANOMIND, which decomposes Large Multimodal Models (LMM) into four independent "building blocks": vision, projection, language, and audio. These blocks are scheduled across heterogeneous accelerators (NPU/GPU/CPU) based on their strengths. A Token-Aware Buffer Manager (TABM) facilitates zero-copy embedding transfer on unified memory. Combined with custom hardware, low-bit fused GEMM kernels, and battery-aware scheduling, the system enables a 2000 mAh battery-powered device to perform fully offline multimodal inference. The end-to-end energy consumption is reduced by 42.3% compared to mainstream edge frameworks, achieving nearly 18.8 hours of battery life in low-power mode.

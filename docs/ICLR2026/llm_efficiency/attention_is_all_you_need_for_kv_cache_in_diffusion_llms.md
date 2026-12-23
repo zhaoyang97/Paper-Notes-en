@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4b253306746c8b16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Is All You Need for KV Cache in Diffusion LLMs
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 4b253306746c8b16
 **Project Page**: [https://vila-lab.github.io/elastic-cache-webpage/](https://vila-lab.github.io/elastic-cache-webpage/)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Diffusion Language Models / KV Cache  
-**Keywords**: Diffusion Language Models, KV Cache, Adaptive Caching, Attention Drift, Inference Acceleration
+**Keywords**: Diffusion Language Models, KV Cache, Adaptive Caching, Attention Drift, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/](https://en.papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/)  
 
 ## TL;DR
 To address the redundancy in Diffusion Language Models (DLMs) where all tokens and layer KV pairs are recalculated at every step, this paper proposes Elastic-Cache—a training-free and architecture-agnostic method. It uses the "attention drift of the most-attended tokens" to determine **when** to refresh the cache, leverages the "deep-layers-change-first" pattern to decide **from which layer** to refresh, and applies block-level caching for distant MASK tokens outside a sliding window. It achieves up to 45.1× decoding acceleration on models like LLaDA and Dream-7B with almost no drop in performance.

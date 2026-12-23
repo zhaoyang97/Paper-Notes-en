@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f27417aed4759ce5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let LLMs Speak Embedding Languages: Generative Text Embeddings via Iterative Contrastive Refinement
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f27417aed4759ce5
 **Code**: [https://github.com/Roytsai27/GIRCSE](https://github.com/Roytsai27/GIRCSE)  
 **Area**: Information Retrieval / Text Representation Learning  
 **Keywords**: Text embeddings, generative embeddings, contrastive learning, soft tokens, test-time scaling, MTEB  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/](https://en.papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/)  
 
 ## TL;DR
 GIRCSE allows LLMs to autoregressively generate a sequence of "soft tokens" at inference time to iteratively refine sentence embeddings, supervised by step-wise contrastive losses. This marks the first effective utilization of LLM generative capabilities for embedding tasks, surprisingly unlocking "test-time scaling" where generating more tokens leads to higher vector quality.

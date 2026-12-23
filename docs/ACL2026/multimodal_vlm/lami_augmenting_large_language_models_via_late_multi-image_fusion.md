@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f15403d0af9552c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/lami_augmenting_large_language_models_via_late_multi-image_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/lami_augmenting_large_language_models_via_late_multi-image_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaMI: Augmenting Large Language Models via Late Multi-Image Fusion
 
 **Conference**: ACL 2026  
 **arXiv**: [2406.13621](https://arxiv.org/abs/2406.13621)  
 **Code**: [Project Homepage](https://guyyariv.github.io/LaMI/)  
 **Area**: Multimodal VLM  
-**Keywords**: Late Fusion, Multi-image Generation, Visual Common Sense Reasoning, Vision-Augmented LLM, Inference-time Visual Injection
+**Keywords**: Late Fusion, Multi-image Generation, Visual Common Sense Reasoning, Vision-Augmented LLM, Inference-time Visual Injection  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/lami_augmenting_large_language_models_via_late_multi-image_fusion/](https://en.papernotes.org/ACL2026/multimodal_vlm/lami_augmenting_large_language_models_via_late_multi-image_fusion/)  
 
 ## TL;DR
 

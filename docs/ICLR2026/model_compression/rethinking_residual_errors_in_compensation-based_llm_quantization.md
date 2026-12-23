@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afe3277577527cfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Residual Errors in Compensation-based LLM Quantization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LWYZ1nNkJl](https://openreview.net/forum?id=LWYZ1nNkJl)  
 **Code**: https://github.com/list0830/ResComp  
 **Area**: Model Compression  
-**Keywords**: Post-training quantization, weight compensation, GPTQ, residual error, compensation-aware error
+**Keywords**: Post-training quantization, weight compensation, GPTQ, residual error, compensation-aware error  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/](https://en.papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/)  
 
 ## TL;DR
 This paper revisits the column-level calibration objectives of "column-wise quantization + compensated residual weights" methods like GPTQ / GPTAQ. It points out that these methods erroneously treat the "output of compensated weights" as the alignment baseline. Consequently, it derives a missing residual term—Compensation-aware Error (CAE)—and integrates it efficiently into weight update formulas using the neuron decomposition from GPTAQ. This modification, which requires almost zero structural changes to GPTQ / GPTAQ, consistently improves perplexity and downstream accuracy in 2~3 bit quantization.

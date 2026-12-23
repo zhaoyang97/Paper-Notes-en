@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b0709d0c82ac75a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/grpo-guard_mitigating_implicit_over-optimization_in_flow_matching_via_regulated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/grpo-guard_mitigating_implicit_over-optimization_in_flow_matching_via_regulated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRPO-Guard: Mitigating Implicit Over-Optimization in Flow Matching via Regulated Clipping
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1b0709d0c82ac75a
 **Code**: Not released (Paper mentions a Project Page, no GitHub link)  
 **Area**: Diffusion Models / Alignment RLHF  
 **Keywords**: GRPO, Flow Matching, Reward Over-optimization, Importance Ratio Clipping, RLHF  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/grpo-guard_mitigating_implicit_over-optimization_in_flow_matching_via_regulated_/](https://en.papernotes.org/CVPR2026/image_generation/grpo-guard_mitigating_implicit_over-optimization_in_flow_matching_via_regulated_/)  
 
 ## TL;DR
 This paper discovers that FlowGRPO exhibits a systematic left-shift in importance ratio distributions and inconsistent variance across denoising steps when fine-tuning flow matching models. This causes PPO clipping to fail completely for "overconfident positive samples," leading the model into implicit reward hacking. GRPO-Guard introduces RatioNorm to standardize the ratio back to a mean of 1 and uses $1/dt$ gradient reweighting to balance step-wise gradients. Without relying on heavy KL regularization, it significantly mitigates over-optimization and preserves generation quality.

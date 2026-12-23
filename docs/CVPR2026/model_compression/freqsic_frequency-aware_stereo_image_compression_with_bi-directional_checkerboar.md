@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f6ea4675238f1579
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/freqsic_frequency-aware_stereo_image_compression_with_bi-directional_checkerboar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/freqsic_frequency-aware_stereo_image_compression_with_bi-directional_checkerboar/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreqSIC: Frequency-aware Stereo Image Compression with Bi-directional Checkerboard Context Model
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f6ea4675238f1579
 **Code**: None  
 **Area**: Model Compression / Image Compression / Stereo Vision  
 **Keywords**: Stereo Image Compression, Frequency Domain Decomposition, Cross-view Attention, Checkerboard Context, Entropy Coding  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/freqsic_frequency-aware_stereo_image_compression_with_bi-directional_checkerboar/](https://en.papernotes.org/CVPR2026/model_compression/freqsic_frequency-aware_stereo_image_compression_with_bi-directional_checkerboar/)  
 
 ## TL;DR
 Addressing the two pain points of learned stereo image compression—"loss of high-frequency details" and "slow autoregressive entropy models"—FreqSIC introduces the Frequency-aware Stereo Context Transfer (FSCT) module. This module models left-right view redundancy separately on high and low-frequency components with adaptive weighting. Furthermore, it replaces the cumbersome spatial autoregressive entropy model with a bi-directional checkerboard context model embedded with FSCT. FreqSIC achieves SOTA rate-distortion performance on InStereo2K and Cityscapes while reducing codec latency to 1.62s (approximately 48 times faster than BiSIC's 78.6s).

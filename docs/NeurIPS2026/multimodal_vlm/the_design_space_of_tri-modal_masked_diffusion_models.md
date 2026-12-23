@@ -14,13 +14,17 @@ date: 2026-10-28
 content_hash: e94f2c28f904b8cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Design Space of Tri-Modal Masked Diffusion Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.21472](https://arxiv.org/abs/2602.21472)  
 **OpenReview**: [https://openreview.net/forum?id=NBUCuy2uaq](https://openreview.net/forum?id=NBUCuy2uaq)  
 **Area**: Multimodal VLM  
-**Keywords**: Masked Diffusion Models, Tri-Modal Pretraining, SDE Reparameterization, Multimodal Scaling Laws, Anti-Masking
+**Keywords**: Masked Diffusion Models, Tri-Modal Pretraining, SDE Reparameterization, Multimodal Scaling Laws, Anti-Masking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/)  
 
 ## TL;DR
 The paper pretrains a unified discrete masked diffusion model for text, images, and audio from scratch, uses SDE reparameterization to make physical batch size more flexible in the tested regime, and quantifies compute-optimal scaling and sampling trade-offs across modalities.

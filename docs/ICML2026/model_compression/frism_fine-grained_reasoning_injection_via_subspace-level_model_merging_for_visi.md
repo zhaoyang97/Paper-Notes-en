@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac65795f3e969fdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # FRISM: Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision–Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21187](https://arxiv.org/abs/2601.21187)  
 **Code**: None  
 **Area**: Multimodal VLM / Model Merging / Reasoning Injection  
-**Keywords**: Model Merging, SVD Subspace, Reasoning Injection, Vision Preservation, Unlabeled Self-Distillation
+**Keywords**: Model Merging, SVD Subspace, Reasoning Injection, Vision Preservation, Unlabeled Self-Distillation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/](https://en.papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/)  
 
 ## TL;DR
 FRISM refines "VLM × LRM merging" from layer-wise granularity to SVD subspace granularity. It utilizes the SVD subspaces of LRM task vectors as reasoning priors and employs an unlabeled self-distillation process (using KL divergence to preserve vision and spectral magnitude maximization to absorb reasoning) with learnable gates to find the optimal injection intensity. This significantly enhances VL reasoning performance without a substantial drop in vision capabilities.

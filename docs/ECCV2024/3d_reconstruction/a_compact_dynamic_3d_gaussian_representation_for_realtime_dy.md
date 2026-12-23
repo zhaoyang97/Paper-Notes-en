@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 06b4e50d370abd3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Compact Dynamic 3D Gaussian Representation for Real-Time Dynamic View Synthesis
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 06b4e50d370abd3d
 **Code**: [https://github.com/seoha-kim/Compact3D](https://github.com/seoha-kim/Compact3D)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Dynamic Scenes, Fourier Approximation, Real-time Rendering, Compact Representation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/](https://en.papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)  
 
 ## TL;DR
 This work models the position and rotation parameters in 3DGS as continuous functions of time (Fourier approximation for position, linear approximation for rotation), reducing the storage complexity of dynamic scenes from $O(TN)$ to $O(LN)$. It achieves rendering quality comparable to NeRF-based methods on the D-NeRF, DyNeRF, and HyperNeRF datasets while maintaining real-time rendering speeds over 118 FPS.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 87e897028d893f48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Age Estimation Models Do Not Process Biometric Data
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 87e897028d893f48
 **Code**: None  
 **Area**: AI Safety / AI Governance / Face Analysis  
 **Keywords**: Biometric Data, Age Estimation, GDPR, Face Verification, AI Regulation  
+**Web**: [https://en.papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/](https://en.papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/)  
 
 ## TL;DR
 This is a position paper providing empirical evidence across 14 models and 3 face verification benchmarks to argue that face age estimation models possess identity discrimination capabilities two orders of magnitude lower than regulatory thresholds. Therefore, they should not be automatically classified as "processing of biometric data" under GDPR, BIPA, or the EU AI Act.

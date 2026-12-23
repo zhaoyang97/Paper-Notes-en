@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 42fce8f41a243522
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoReproduce: Automatic AI Experiment Reproduction with Paper Lineage
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.20662](https://arxiv.org/abs/2505.20662)  
 **Code**: [https://github.com/AI9Stars/AutoReproduce](https://github.com/AI9Stars/AutoReproduce)  
 **Area**: LLM Agent  
-**Keywords**: Paper Reproduction, Paper Lineage, Multi-agent, Code Generation, Scientific Automation
+**Keywords**: Paper Reproduction, Paper Lineage, Multi-agent, Code Generation, Scientific Automation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/](https://en.papernotes.org/ACL2026/llm_agent/autoreproduce_automatic_ai_experiment_reproduction_with_paper_lineage/)  
 
 ## TL;DR
 

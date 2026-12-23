@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a0db330d7b331cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Few Shot CLIP Benchmarks: A Critical Analysis in the Inductive Setting
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20834](https://arxiv.org/abs/2507.20834)  
 **Code**: None  
 **Area**: LLM Evaluation
-**Keywords**: CLIP, few-shot learning, inductive setting, machine unlearning, benchmark evaluation
+**Keywords**: CLIP, few-shot learning, inductive setting, machine unlearning, benchmark evaluation  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/](https://en.papernotes.org/ICCV2025/llm_evaluation/rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/)  
 
 ## TL;DR
 

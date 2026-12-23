@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4799b5ad0d53e97c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/) for clean math rendering, diagrams, and cross-venue search.
+
 # MILCO: Learned Sparse Retrieval Across Languages via a Multilingual Connector
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z6dVYEqurT](https://openreview.net/forum?id=Z6dVYEqurT)  
 **Code**: [https://github.com/thongnt99/milco](https://github.com/thongnt99/milco)  
 **Area**: Information Retrieval / Learned Sparse Retrieval / Multilingual and Cross-Lingual Retrieval  
-**Keywords**: Learned Sparse Retrieval, Multilingual Connector, English Vocabulary Pivot, Sparse Alignment Pre-training, LexEcho Dual-View
+**Keywords**: Learned Sparse Retrieval, Multilingual Connector, English Vocabulary Pivot, Sparse Alignment Pre-training, LexEcho Dual-View  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/](https://en.papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/)  
 
 ## TL;DR
 MILCO employs a "multilingual connector + English MLM head" to project text from 39+ languages into a shared English vocabulary sparse space. Combined with "Sparse Alignment Pre-training" to prevent semantic collapse and a "LexEcho dual-view" to recover rare entities lost during translation, a single 560M sparse model outperforms dense, sparse, and multi-vector baselines such as BGE-M3 and Qwen3-Embed in both multilingual and cross-lingual retrieval tasks.

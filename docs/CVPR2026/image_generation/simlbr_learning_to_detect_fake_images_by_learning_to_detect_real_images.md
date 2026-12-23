@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85e3ca8042c20272
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimLBR: Learning to Detect Fake Images by Learning to Detect Real Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20412](https://arxiv.org/abs/2602.20412)  
 **Code**: Yes (To be released on HuggingFace and GitHub)  
 **Area**: Image Generation  
-**Keywords**: Fake Image Detection, AI-Generated Images, Latent-space Blending Regularization, Cross-Generator Generalization, DINOv3
+**Keywords**: Fake Image Detection, AI-Generated Images, Latent-space Blending Regularization, Cross-Generator Generalization, DINOv3  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/](https://en.papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/)  
 
 ## TL;DR
 This paper proposes SimLBR, which uses Latent-space Blending Regularization (LBR) to mix sparse fake image information into real image embeddings within the DINOv3 latent space. This forces the detector to learn a compact decision boundary around the real image distribution, achieving strong generalization to unseen generators. It reaches an average accuracy of 94.54% on GenImage and improves accuracy by 25% and recall by 70% over AIDE on the difficult Chameleon test set.

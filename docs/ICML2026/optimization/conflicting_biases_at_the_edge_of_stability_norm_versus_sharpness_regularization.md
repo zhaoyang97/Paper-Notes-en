@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e44db95c172babe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conflicting Biases at the Edge of Stability: Norm versus Sharpness Regularization
 
 **Conference**: ICML2026  
 **arXiv**: [2505.21423](https://arxiv.org/abs/2505.21423)  
 **Code**: Research code accompanying the paper (no independent repository link provided)  
 **Area**: Optimization Theory / Implicit Bias / Generalization  
-**Keywords**: Gradient Descent, Implicit Bias, Edge of Stability, Sharpness Regularization, Parameter Norm
+**Keywords**: Gradient Descent, Implicit Bias, Edge of Stability, Sharpness Regularization, Parameter Norm  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/](https://en.papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/)  
 
 ## TL;DR
 This is an analytical paper: the authors point out that Gradient Descent (GD) simultaneously exhibits two **conflicting** implicit biases—small learning rates (LR) tend to suppress the parameter norm, while large learning rates (Edge of Stability) tend to suppress the loss sharpness. The learning rate interpolates between the two, and the authors observe a phase transition divided by a critical learning rate $\eta_c$. They further use a theoretical counter-example of a diagonal linear network to prove that "any single implicit bias is insufficient to explain generalization."

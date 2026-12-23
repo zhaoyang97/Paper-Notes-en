@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8de8e1387e1a5c2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/forensics_adapter_adapting_clip_for_generalizable_face_forgery_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/forensics_adapter_adapting_clip_for_generalizable_face_forgery_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forensics Adapter: Adapting CLIP for Generalizable Face Forgery Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19715](https://arxiv.org/abs/2411.19715)  
 **Code**: [https://github.com/OUC-VAS/ForensicsAdapter](https://github.com/OUC-VAS/ForensicsAdapter)  
 **Area**: Safety  
-**Keywords**: Face forgery detection, CLIP adaptation, blending boundary, contrastive learning, cross-dataset generalization
+**Keywords**: Face forgery detection, CLIP adaptation, blending boundary, contrastive learning, cross-dataset generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/forensics_adapter_adapting_clip_for_generalizable_face_forgery_detection/](https://en.papernotes.org/CVPR2025/llm_safety/forensics_adapter_adapting_clip_for_generalizable_face_forgery_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7771bb413e2097f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt and Parameter Co-Optimization for Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24245](https://arxiv.org/abs/2509.24245)  
 **Code**: [https://github.com/BoXiaohe/MetaTuner](https://github.com/BoXiaohe/MetaTuner)  
 **Area**: LLM Evaluation  
-**Keywords**: prompt optimization, fine-tuning, joint optimization, LoRA, discrete-continuous optimization
+**Keywords**: prompt optimization, fine-tuning, joint optimization, LoRA, discrete-continuous optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/)  
 
 ## TL;DR
 The paper proposes MetaTuner, a framework that simultaneously generates prompts and LoRA parameters via a shared meta encoder. It unifies discrete prompt optimization and continuous parameter fine-tuning into an end-to-end optimizable joint framework, significantly surpassing methods that optimize them independently on mathematical reasoning and question-answering tasks.

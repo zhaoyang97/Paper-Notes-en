@@ -13,13 +13,17 @@ tags:
 content_hash: 4d63f0429e02fb57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACES: Proactive Safety Auditing for Multi-Turn LLM Agents via Trajectory-State Modeling
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.723/)  
 **Code**: [https://github.com/lab-flair/TRACES](https://github.com/lab-flair/TRACES)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Safety Auditing, Trajectory State Modeling, Representation Mechanism Bank, Proactive Early Warning
+**Keywords**: LLM Agent, Safety Auditing, Trajectory State Modeling, Representation Mechanism Bank, Proactive Early Warning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/](https://en.papernotes.org/EMNLP2026/llm_agent/traces_proactive_safety_auditing_for_multi_turn_llm_agents_via_trajectory_state_/)  
 
 ## TL;DR
 Addressing the hidden accumulation of safety hazards in multi-turn tool-use LLM agents, TRACES extracts structured latent mechanism features from the hidden states of an external observer LLM and models their temporal dynamics under prefix-aware weak supervision, achieving high-fidelity proactive early risk warnings and full-trajectory safety prediction without requiring step-level annotations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eecff350a2d02759
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Spectral LoRA: Routed Experts for Medical VLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nejatimanzari_Sparse_Spectral_LoRA_Routed_Experts_for_Medical_VLMs_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Medical VLM, LoRA-MoE, SVD Spectral Initialization, Scaling Factor, Catastrophic Forgetting
+**Keywords**: Medical VLM, LoRA-MoE, SVD Spectral Initialization, Scaling Factor, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/)  
 
 ## TL;DR
 Ours proposes MedQwen, which partitions SVD spectral segments of pre-trained weights into non-overlapping experts and utilizes a top-k router to select spectral priors based on inputs. Accompanied by theoretically grounded residual compensation and scaling rules, it aligns the training dynamics of low-rank MoE with full-rank full-parameter fine-tuning. MedQwen approaches the performance of full fine-tuning across 23 medical datasets (with 339× fewer parameters) and suppresses catastrophic forgetting in sequential training from $>20\text{--}50\%$ to approximately $5\%$.

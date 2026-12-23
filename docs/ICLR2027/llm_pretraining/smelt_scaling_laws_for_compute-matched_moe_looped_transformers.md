@@ -12,13 +12,18 @@ tags:
 date: 2026-12-18
 content_hash: c5f9b035f0367082
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.01343](https://arxiv.org/abs/2609.01343)  
 **OpenReview**: [https://openreview.net/forum?id=RFvMxqnGL9](https://openreview.net/forum?id=RFvMxqnGL9)  
 **Area**: Pretraining  
-**Keywords**: Looped Transformer, Mixture-of-Experts, Scaling Laws, Compute-Matched Evaluation, Attention Sink
+**Keywords**: Looped Transformer, Mixture-of-Experts, Scaling Laws, Compute-Matched Evaluation, Attention Sink  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/](https://en.papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/)  
 
 ## TL;DR
 Under joint matching of per-token FLOPs, total non-embedding parameters, and KV cache, this paper introduces SMELT—a Sparse MoE Transformer whose middle 50% of layers loop twice—and fits separate scaling laws up to 54B parameters, showing 6.8–18.0% training FLOPs savings on the compute-optimal frontier and downstream gains that exceed validation-loss predictions.

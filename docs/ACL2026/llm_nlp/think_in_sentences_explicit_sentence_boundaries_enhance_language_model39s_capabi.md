@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d5a15fd48cd9cf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think in Sentences: Explicit Sentence Boundaries Enhance Language Model's Capabilities
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10135](https://arxiv.org/abs/2604.10135)  
 **Code**: [GitHub](https://github.com/CLCS-SUSTech/think-in-sentence)  
 **Area**: LLM/NLP  
-**Keywords**: Sentence Boundaries, Delimiters, In-context Learning, SFT, Free Lunch
+**Keywords**: Sentence Boundaries, Delimiters, In-context Learning, SFT, Free Lunch  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/](https://en.papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/)  
 
 ## TL;DR
 

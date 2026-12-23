@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5881a7e831dc5618
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/lineas_end-to-end_learning_of_activation_steering_with_a_distributional_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/lineas_end-to-end_learning_of_activation_steering_with_a_distributional_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinEAS: End-to-end Learning of Activation Steering with a Distributional Loss
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2503.10679](https://arxiv.org/abs/2503.10679)  
 **Code**: [github.com/apple/ml-lineas](https://github.com/apple/ml-lineas)  
 **Area**: Image Generation  
-**Keywords**: Activation Steering, optimal transport, Toxicity Mitigation, text-to-image, Sparse Regularization
+**Keywords**: Activation Steering, optimal transport, Toxicity Mitigation, text-to-image, Sparse Regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/lineas_end-to-end_learning_of_activation_steering_with_a_distributional_loss/](https://en.papernotes.org/NeurIPS2025/image_generation/lineas_end-to-end_learning_of_activation_steering_with_a_distributional_loss/)  
 
 ## TL;DR
 

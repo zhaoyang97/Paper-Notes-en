@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d47a4727ce1d066e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlcheMinT: Fine-grained Temporal Control for Multi-Reference Consistent Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Girish_AlcheMinT_Fine-grained_Temporal_Control_for_Multi-Reference_Consistent_Video_Generation_CVPR_2026_paper.html)  
 **Code**: None (Project page https://snap-research.github.io/Video-AlcheMinT)  
 **Area**: Video Generation / Subject-driven Personalization  
-**Keywords**: Subject-to-Video Generation, Timestamp Control, RoPE, Multi-reference Consistency, DiT
+**Keywords**: Subject-to-Video Generation, Timestamp Control, RoPE, Multi-reference Consistency, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/](https://en.papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/)  
 
 ## TL;DR
 AlcheMinT introduces "temporal dimension" control to subject-driven video generation. It utilizes the same VAE to directly encode reference images into tokens and appends them to the video token stream (without any extra cross-attention). It then employs a weighted mixture of RoPE frequency positional encoding (WeRoPE) to ensure each reference subject is strongly attended to by video tokens only within user-specified time intervals. This allows precise control over when multiple subjects appear and disappear in the video while maintaining a video quality on par with existing state-of-the-art personalization methods.

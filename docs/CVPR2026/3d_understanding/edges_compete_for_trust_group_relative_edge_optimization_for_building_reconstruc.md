@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 38b3168e2492c862
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/edges_compete_for_trust_group_relative_edge_optimization_for_building_reconstruc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/edges_compete_for_trust_group_relative_edge_optimization_for_building_reconstruc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edges Compete for Trust: Group Relative Edge Optimization for Building Reconstruction from Point Clouds
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 38b3168e2492c862
 **Code**: None (Paper not yet public)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Building wireframe reconstruction, point clouds, group relative optimization, dense supervision, RL-style training  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/edges_compete_for_trust_group_relative_edge_optimization_for_building_reconstruc/](https://en.papernotes.org/CVPR2026/3d_understanding/edges_compete_for_trust_group_relative_edge_optimization_for_building_reconstruc/)  
 
 ## TL;DR
 To address the issue where edge-based methods rely on one-to-one Hungarian matching—leaving most edge proposals "unsupervised"—this paper introduces the "intra-group relative advantage" concept from GRPO into wireframe reconstruction. The proposed GREO calculates a continuous reward for every edge based on geometric alignment quality, normalizes it within the group to form a target confidence distribution, and applies dense discriminative supervision via cross-entropy and entropy regularization. As a plug-and-play training strategy, it pushes PBWR / EdgeDiff to SOTA on Building3D with zero inference overhead.

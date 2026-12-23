@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7c8c4242a5fc04b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.22165](https://arxiv.org/abs/2503.22165)  
 **Code**: [GitHub](https://github.com/tmlr-group/landscape-of-thoughts)  
 **Area**: Model Compression  
-**Keywords**: LLM Reasoning Visualization, Reasoning Trajectory Analysis, t-SNE, Test-time Scaling, Lightweight Verifier
+**Keywords**: LLM Reasoning Visualization, Reasoning Trajectory Analysis, t-SNE, Test-time Scaling, Lightweight Verifier  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/](https://en.papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/)  
 
 ## TL;DR
 The authors propose Landscape of Thoughts (LoT), the first tool to visualize LLM reasoning trajectories as 2D topographic maps. By using perplexity-based features and t-SNE projections, LoT reveals behavioral patterns in reasoning and can be adapted into a lightweight verifier to improve reasoning accuracy and test-time scaling effects.

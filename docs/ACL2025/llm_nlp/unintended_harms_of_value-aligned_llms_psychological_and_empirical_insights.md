@@ -10,13 +10,17 @@ date: 2026-05-08
 content_hash: 78bc340497f468fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unintended Harms of Value-Aligned LLMs: Psychological and Empirical Insights
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.06404](https://arxiv.org/abs/2506.06404)  
 **Authors**: Sooyung Choi, Jaehyeok Lee, Xiaoyuan Yi, Jing Yao, Xing Xie, JinYeong Bak (Sungkyunkwan University & Microsoft Research Asia)  
 **Code**: [GitHub](https://github.com/Human-Language-Intelligence/Unintended-Harms-LLM)  
-**Area**: LLM Safety, Value Alignment, Personalized LLMs
+**Area**: LLM Safety, Value Alignment, Personalized LLMs  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/](https://en.papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/)  
 
 ---
 

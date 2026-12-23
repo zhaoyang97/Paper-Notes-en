@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4e2cb5a554213cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Si-GT: Fast Interconnect Signal Integrity Analysis for Integrated Circuit Design via Graph Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=orO5727bSh](https://openreview.net/forum?id=orO5727bSh)  
 **Code**: https://github.com/xlab-ub/Si-GT  
 **Area**: Graph Learning / Graph Transformer / EDA  
-**Keywords**: Signal Integrity, Crosstalk, Interconnect Modeling, Graph Transformer, EDA
+**Keywords**: Signal Integrity, Crosstalk, Interconnect Modeling, Graph Transformer, EDA  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/](https://en.papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/)  
 
 ## TL;DR
 Si-GT models chip interconnects as coupled RC circuit graphs. It utilizes a graph Transformer customized for crosstalk effects (mesh structural encoding + virtual NET tokens + intra/inter-net attention bias) to directly predict crosstalk delay and glitches. The accuracy surpasses existing GNNs and graph Transformers, with an inference time of only 4ms, which is two orders of magnitude faster than SPICE simulation.

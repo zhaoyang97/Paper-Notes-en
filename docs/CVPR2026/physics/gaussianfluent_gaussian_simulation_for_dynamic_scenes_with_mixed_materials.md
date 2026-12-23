@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a89e157ea3914ca8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianFluent: Gaussian Simulation for Dynamic Scenes with Mixed Materials
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a89e157ea3914ca8
 **Code**: None (Project Page only <https://hb-pencil-zero.github.io/GaussianFluent/>)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: 3D Gaussian Splatting, Physical Simulation, Brittle Fracture, CD-MPM, Internal Texture Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/](https://en.papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/)  
 
 ## TL;DR
 GaussianFluent supplements surface-only 3DGS by filling interiors with realistic textured Gaussians using generative models. It integrates a stabilized, parallelized Continuous Damage Material Point Method (CD-MPM) into the simulation, enabling 3DGS to realistically simulate brittle fracture, cutting, and bullet penetration in mixed materials at real-time speeds with exposed internal structures.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f3ed0fb1f3ed05c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/) for clean math rendering, diagrams, and cross-venue search.
+
 # InclusiveVidPose: Bridging the Pose Estimation Gap for Individuals with Limb Deficiencies in Videos
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f3ed0fb1f3ed05c3
 **Code/Data**: Project page InclusiveVidPose (Dataset CC BY-NC-SA 4.0)  
 **Area**: Human Understanding / Pose Estimation / Datasets & Benchmarks  
 **Keywords**: Human Pose Estimation, Limb Deficiencies, Residual Limb Keypoints, Video Datasets, Fairness, Confidence Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/](https://en.papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/)  
 
 ## TL;DR
 This paper constructs the first large-scale video human pose estimation dataset specifically for **individuals with limb deficiencies** (amputation, congenital limb differences, prosthetic users), named InclusiveVidPose. Building on the COCO 17-point schema, it adds 8 new residual limb keypoints and proposes the LiCC metric to quantify a model's ability to distinguish between "actual residual limbs/missing limbs" and "complete limbs," revealing systematic failures of existing SOTA models for this population.

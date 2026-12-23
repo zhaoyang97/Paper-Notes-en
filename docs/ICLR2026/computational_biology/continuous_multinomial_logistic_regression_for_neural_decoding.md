@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a782aafde231a74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Multinomial Logistic Regression for Neural Decoding
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=theeeNBSTG](https://openreview.net/forum?id=theeeNBSTG)  
 **Code**: To be confirmed  
 **Area**: Computational Neuroscience / Neural Decoding / Conditional Density Estimation  
-**Keywords**: Neural decoding, multinomial logistic regression, Gaussian processes, conditional density estimation, variational inference
+**Keywords**: Neural decoding, multinomial logistic regression, Gaussian processes, conditional density estimation, variational inference  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/](https://en.papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/)  
 
 ## TL;DR
 This paper extends the classical multinomial logistic regression (MLR) from "finite discrete categories" to a "continuous output space," proposing CMLR: replacing discrete category weights with a set of smooth weight functions $w_d(y)$ under Gaussian process priors. This maps neural population activity into a complete conditional probability density over continuous variables (orientation, position, velocity, etc.). Combined with stochastic variational inference in the Fourier domain, the model can be efficiently trained on a scale of tens of thousands of neurons, generally outperforming DNN, XGBoost, and FlexCode on data from mouse/monkey visual cortex, hippocampus, and motor cortex.

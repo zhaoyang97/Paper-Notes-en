@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e1a4009e8b05287
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Satisficing and Optimal Generalised Planning via Goal Regression (Extended Version)
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11095](https://arxiv.org/abs/2511.11095)  
 **Code**: [https://github.com/dillonzchen/moose](https://github.com/dillonzchen/moose)  
 **Area**: Model Compression
-**Keywords**: generalised planning, goal regression, policy synthesis, search pruning, planning domains
+**Keywords**: generalised planning, goal regression, policy synthesis, search pruning, planning domains  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/](https://en.papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/)  
 
 ## TL;DR
 

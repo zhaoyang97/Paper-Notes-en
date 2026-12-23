@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 80aff6379d6974f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Train on Validation (ToV): Fast Data Selection with Applications to Fine-Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fWHd3yYicX](https://openreview.net/forum?id=fWHd3yYicX)  
 **Area**: LLM Pre-training / Data Selection  
-**Keywords**: Data selection, Instruction tuning, Influence functions, Train-validation symmetry, Forward loss
+**Keywords**: Data selection, Instruction tuning, Influence functions, Train-validation symmetry, Forward loss  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/](https://en.papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/)  
 
 ## TL;DR
 ToV **reverses** the process of "estimating the impact of each sample on validation loss" by leveraging train-validation symmetry revealed through first-order Taylor expansion. It fine-tunes on a small validation set for one step and identifies samples in the training pool with the largest loss reduction—using only forward loss evaluations without requiring per-sample gradients or Hessians. This achieves 2–6× speedups over LESS while selecting higher-quality data for instruction tuning and NER.

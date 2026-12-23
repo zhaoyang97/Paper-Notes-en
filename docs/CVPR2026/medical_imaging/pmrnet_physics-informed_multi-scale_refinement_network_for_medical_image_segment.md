@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b1017085751941c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/pmrnet_physics-informed_multi-scale_refinement_network_for_medical_image_segment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/pmrnet_physics-informed_multi-scale_refinement_network_for_medical_image_segment/) for clean math rendering, diagrams, and cross-venue search.
+
 # PMRNet: Physics-informed Multi-scale Refinement Network for Medical Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_PMRNet_Physics-informed_Multi-scale_Refinement_Network_for_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/KangBoce/PMRNet  
 **Area**: Medical Imaging  
-**Keywords**: Medical Image Segmentation, Lightweight Network, Physics Priors, Boundary Awareness, Symplectic Geometry
+**Keywords**: Medical Image Segmentation, Lightweight Network, Physics Priors, Boundary Awareness, Symplectic Geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/pmrnet_physics-informed_multi-scale_refinement_network_for_medical_image_segment/](https://en.papernotes.org/CVPR2026/medical_imaging/pmrnet_physics-informed_multi-scale_refinement_network_for_medical_image_segment/)  
 
 ## TL;DR
 PMRNet does not rely on parameter stacking. Instead, it embeds three physics priors—symplectic geometry, renormalization group, and heat diffusion—into the network architecture. With only 0.87M parameters and 3.43 GFLOPs, it outperforms SOTA models with 10–100 times more parameters across 12 medical segmentation datasets, while maintaining real-time inference at 152 FPS.

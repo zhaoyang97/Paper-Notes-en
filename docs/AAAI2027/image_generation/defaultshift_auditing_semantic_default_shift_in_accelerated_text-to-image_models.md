@@ -12,6 +12,9 @@ tags:
 content_hash: c5c5273e4db8732b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DefaultShift: Auditing Semantic Default Shift in Accelerated Text-to-Image Models
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: c5c5273e4db8732b
 **Code**: [https://github.com/xuanhuayin/DefaultShift](https://github.com/xuanhuayin/DefaultShift)  
 **Area**: Image Generation  
 **Keywords**: text-to-image, few-step generation, semantic default shift, cross-fitting, offline selection  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models/](https://en.papernotes.org/AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa3cbcddc5242434
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/explaining_fast_and_slow_abstraction_and_refinement_of_provable_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/explaining_fast_and_slow_abstraction_and_refinement_of_provable_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining, Fast and Slow: Abstraction and Refinement of Provable Explanations
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08505](https://arxiv.org/abs/2506.08505)  
 **Code**: None  
 **Area**: Explainability / Neural Network Verification  
-**Keywords**: provable explanations, abstraction-refinement, neural network verification, sufficient explanations, scalability
+**Keywords**: provable explanations, abstraction-refinement, neural network verification, sufficient explanations, scalability  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/explaining_fast_and_slow_abstraction_and_refinement_of_provable_explanations/](https://en.papernotes.org/ICML2025/interpretability/explaining_fast_and_slow_abstraction_and_refinement_of_provable_explanations/)  
 
 ## TL;DR
 This paper proposes an abstraction-refinement-based method to efficiently compute provably sufficient explanations for neural network predictions, accelerating the verification process by abstracting large networks into small ones with formal guarantees on explanation quality.

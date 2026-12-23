@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2bec1360e16d45e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/) for clean math rendering, diagrams, and cross-venue search.
+
 # SG-NLF: Spectral-Geometric Neural Fields for Pose-Free LiDAR View Synthesis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2bec1360e16d45e8
 **Code**: None  
 **Area**: Autonomous Driving  
 **Keywords**: Pose-free LiDAR, NeRF, Spectral Embedding, Confidence-aware Graph Optimization, Adversarial Cross-frame Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/](https://en.papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/)  
 
 ## TL;DR
 SG-NLF proposes a LiDAR NeRF framework that does not require precise poses. It solves geometric holes caused by sparse LiDAR data through a hybrid spectral-geometric representation, achieves global pose optimization via a confidence-aware graph, and strengthens cross-frame consistency using adversarial learning. Reconstruction quality and pose accuracy improve by 35.8% and 68.8% respectively compared to SOTA on nuScenes.

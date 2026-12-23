@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 035583b21919e590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/tars_traffic-aware_radar_scene_flow_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/tars_traffic-aware_radar_scene_flow_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TARS: Traffic-Aware Radar Scene Flow Estimation
 
 **Conference**: ICCV2025
 **arXiv**: [2503.10210](https://arxiv.org/abs/2503.10210)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving
-**Keywords**: Radar scene flow, traffic vector field, point cloud motion estimation, multi-task learning, autonomous driving perception
+**Keywords**: Radar scene flow, traffic vector field, point cloud motion estimation, multi-task learning, autonomous driving perception  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/tars_traffic-aware_radar_scene_flow_estimation/](https://en.papernotes.org/ICCV2025/autonomous_driving/tars_traffic-aware_radar_scene_flow_estimation/)  
 
 ## TL;DR
 

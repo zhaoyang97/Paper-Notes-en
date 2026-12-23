@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e7229721f62cd6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Multimodal Time Series Anomaly Detection with Semantic Alignment and Condensed Interaction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fNFbGqu6Rg](https://openreview.net/forum?id=fNFbGqu6Rg)  
 **Code**: https://github.com/decisionintelligence/MindTS  
 **Area**: Time Series / Multimodal / Anomaly Detection  
-**Keywords**: Time Series Anomaly Detection, Multimodal Alignment, Contrastive Learning, Information Bottleneck, Endogenous/Exogenous Text
+**Keywords**: Time Series Anomaly Detection, Multimodal Alignment, Contrastive Learning, Information Bottleneck, Endogenous/Exogenous Text  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/](https://en.papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/)  
 
 ## TL;DR
 MindTS advances time series anomaly detection from unimodal numerical data to "Time Series + Text" multimodality. It aligns endogenous text (statistical descriptions generated from the sequence itself) and exogenous text (external background knowledge) with time series representations via cross-view fusion. A content condenser based on the Information Bottleneck (IB) filters redundant text and utilizes the condensed information to reconstruct masked time series. The method outperforms 17 unimodal and multimodal baselines across 6 real-world datasets.

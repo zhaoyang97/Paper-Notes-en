@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bc712377aa0ca97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/cvfusion_cross-view_fusion_of_4d_radar_and_camera_for_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/cvfusion_cross-view_fusion_of_4d_radar_and_camera_for_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # CVFusion: Cross-View Fusion of 4D Radar and Camera for 3D Object Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04587](https://arxiv.org/abs/2507.04587)  
 **Code**: [https://github.com/zhzhzhzhzhz/CVFusion](https://github.com/zhzhzhzhzhz/CVFusion)  
 **Area**: Autonomous Driving
-**Keywords**: 4D millimeter-wave radar, camera fusion, 3D object detection, two-stage detection, BEV fusion
+**Keywords**: 4D millimeter-wave radar, camera fusion, 3D object detection, two-stage detection, BEV fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/cvfusion_cross-view_fusion_of_4d_radar_and_camera_for_3d_object_detection/](https://en.papernotes.org/ICCV2025/autonomous_driving/cvfusion_cross-view_fusion_of_4d_radar_and_camera_for_3d_object_detection/)  
 
 ## TL;DR
 

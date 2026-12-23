@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: eaedc7d8a2d5b0a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: eaedc7d8a2d5b0a2
 **Code**: [Hugging Face dataset: GDPval](https://huggingface.co/datasets/openai/gdpval); Automated scoring service: evals.openai.com  
 **Area**: LLM Evaluation / Real-World Economic Value Task Benchmarking  
 **Keywords**: Economic value tasks, knowledge work, human expert comparison, win rate, O*NET, multimodal deliverable, automated evaluator  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/](https://en.papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/)  
 
 ## TL;DR
 GDPval is a benchmark proposed by OpenAI for "real economic value digital knowledge work": covering 9 industries with the largest contributions to US GDP, 44 occupations, and 1,320 real tasks constructed by professionals with 14 years of experience. Using "model vs. human expert blind win rate" as the core metric, the study finds that the delivery quality of frontier models is linearly approaching industry experts year by year.

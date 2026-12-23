@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd59c88a4b7c6740
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/inserter_speech_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/inserter_speech_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # InSerter: Speech Instruction Following with Unsupervised Interleaved Pre-training
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.02769](https://arxiv.org/abs/2503.02769)  
 **Code**: [SpeechInstructBench](https://huggingface.co/datasets/ddwang2000/SpeechInstructBench)  
 **Area**: LLM Pre-training  
-**Keywords**: SpeechLLM, Speech Instruction Following, Interleaved Pre-training, Speech-Text Alignment, Benchmark
+**Keywords**: SpeechLLM, Speech Instruction Following, Interleaved Pre-training, Speech-Text Alignment, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/inserter_speech_instruction/](https://en.papernotes.org/ACL2025/llm_pretraining/inserter_speech_instruction/)  
 
 ## TL;DR
 

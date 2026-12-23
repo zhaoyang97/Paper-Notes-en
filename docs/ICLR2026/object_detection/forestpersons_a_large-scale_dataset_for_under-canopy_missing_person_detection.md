@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 567e2bb2e043e3ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/forestpersons_a_large-scale_dataset_for_under-canopy_missing_person_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/forestpersons_a_large-scale_dataset_for_under-canopy_missing_person_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.02541](https://arxiv.org/abs/2603.02541)  
 **Code**: [https://huggingface.co/datasets/etri/ForestPersons](https://huggingface.co/datasets/etri/ForestPersons)  
 **Area**: Object Detection  
-**Keywords**: Person Detection, Forest Search and Rescue, UAV, Occlusion-aware, Dataset
+**Keywords**: Person Detection, Forest Search and Rescue, UAV, Occlusion-aware, Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/forestpersons_a_large-scale_dataset_for_under-canopy_missing_person_detection/](https://en.papernotes.org/ICLR2026/object_detection/forestpersons_a_large-scale_dataset_for_under-canopy_missing_person_detection/)  
 
 ## TL;DR
 

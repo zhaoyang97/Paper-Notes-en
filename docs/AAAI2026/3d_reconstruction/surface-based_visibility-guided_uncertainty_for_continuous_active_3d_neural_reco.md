@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47f1b5c90b14b8fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Surface-Based Visibility-Guided Uncertainty for Continuous Active 3D Neural Reconstruction
 
 **Conference**: AAAI 2026  
 **arXiv**: [2405.02568](https://arxiv.org/abs/2405.02568)  
 **Code**: [https://github.com/hskAlena/Surface-Based-Visibility](https://github.com/hskAlena/Surface-Based-Visibility)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Active 3D reconstruction, neural implicit surface, uncertainty estimation, Next-Best View, visibility reasoning
+**Keywords**: Active 3D reconstruction, neural implicit surface, uncertainty estimation, Next-Best View, visibility reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/](https://en.papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/)  
 
 ## TL;DR
 Proposes Surface-Based Visibility (SBV), which utilizes SDF-derived surface confidence and a voxel grid update mechanism to accurately estimate visibility of uncertainty during continuous active learning. Guided by SBV, Next-Best View selection achieves an image rendering quality improvement of up to 11.6% across four benchmarks: DTU, Blender, TanksAndTemples, and BlendedMVS.

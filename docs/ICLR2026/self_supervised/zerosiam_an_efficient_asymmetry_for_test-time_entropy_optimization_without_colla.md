@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10c0db3f1b856d06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeroSiam: An Efficient Asymmetry for Test-Time Entropy Optimization without Collapse
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x6jHZYhnhL](https://openreview.net/forum?id=x6jHZYhnhL)  
 **Code**: https://github.com/Cascol-Chen/ZeroSiam  
 **Area**: Test-Time Adaptation / Self-Supervised Representation Learning  
-**Keywords**: Test-Time Entropy Minimization, Model Collapse, Asymmetric Siamese, stop-gradient, Test-Time Adaptation
+**Keywords**: Test-Time Entropy Minimization, Model Collapse, Asymmetric Siamese, stop-gradient, Test-Time Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/](https://en.papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/)  
 
 ## TL;DR
 To address the issue where test-time entropy minimization easily collapses into degenerate solutions (predicting the same class for all samples), this paper transfers the "asymmetric structure" from negative-free SSL. By inserting a learnable predictor before the classifier and applying a stop-gradient, it creates asymmetric online/target branches within a single forward pass. Alignment regularization excludes constant one-hot solutions from the optimal set. With almost zero extra overhead, it achieves greater stability and performance across vision TTA and LLM reasoning tasks, especially on collapse-prone small models.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e1a6e30970537d98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/) for clean math rendering, diagrams, and cross-venue search.
+
 # KGOT: Unified Knowledge Graph and Optimal Transport Pseudo-Labeling for Molecule-Protein Interaction Prediction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e1a6e30970537d98
 **Code**: To be confirmed (anonymous repository mentioned in paper)  
 **Area**: Computational Biology / Drug Discovery  
 **Keywords**: Molecule-Protein Interaction, Optimal Transport, Pseudo-Labeling, Knowledge Graph, Virtual Screening, Semi-Supervised Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/](https://en.papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/)  
 
 ## TL;DR
 KGOT models "pseudo-labeling unannotated molecule-protein pairs" as an Optimal Transport (OT) matching problem. The generated transport plan is then written back as a new relation into a large-scale biological Knowledge Graph (KG) for joint training. This closed loop of OT + KG effectively mitigates label scarcity in MPI tasks, comprehensively outperforming docking and DrugCLIP in both virtual screening and link prediction.

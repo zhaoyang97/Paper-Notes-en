@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1fb77ad22430706c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/shelfocc_native_3d_supervision_beyond_lidar_for_vision-based_occupancy_estimatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/shelfocc_native_3d_supervision_beyond_lidar_for_vision-based_occupancy_estimatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShelfOcc: Native 3D Supervision beyond LiDAR for Vision-Based Occupancy Estimation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1fb77ad22430706c
 **Code**: https://github.com/boschresearch/ShelfOcc  
 **Area**: Autonomous Driving / 3D Vision  
 **Keywords**: Occupancy Estimation, Weakly Supervised, Geometric Foundation Models, Pseudo-labels, LiDAR-free  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/shelfocc_native_3d_supervision_beyond_lidar_for_vision-based_occupancy_estimatio/](https://en.papernotes.org/CVPR2026/autonomous_driving/shelfocc_native_3d_supervision_beyond_lidar_for_vision-based_occupancy_estimatio/)  
 
 ## TL;DR
 ShelfOcc departs from using 2D rendering losses to supervise occupancy networks. Instead, it utilizes geometric foundation models (MapAnything) and semantic segmentation foundation models (GroundedSAM) to generate metric-consistent 3D semantic voxel pseudo-labels from pure multi-view video as "native 3D supervision." This achieves up to a 34% relative improvement in weakly/shelf-supervised occupancy estimation on Occ3D-nuScenes without any reliance on LiDAR.

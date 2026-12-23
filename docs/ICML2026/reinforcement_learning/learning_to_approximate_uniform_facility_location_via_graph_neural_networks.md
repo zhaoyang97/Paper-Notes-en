@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ffac3749dea4aa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Approximate Uniform Facility Location via Graph Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.13155](https://arxiv.org/abs/2602.13155)  
 **Code**: Not mentioned  
 **Area**: Neural Combinatorial Optimization / MPNN / Learned Approximation Algorithms  
-**Keywords**: Uniform Facility Location, MPNN, approximation guarantee, unsupervised, JL-style analysis
+**Keywords**: Uniform Facility Location, MPNN, approximation guarantee, unsupervised, JL-style analysis  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/)  
 
 ## TL;DR
 This paper designs an MPNN that neuralizes the classic approximation algorithm SimpleUniformFL for Uniform Facility Location. **The model can be trained end-to-end using an unsupervised expected cost loss and possesses provable approximation bounds of $\mathcal{O}(\log n)$ (reducible to $\mathcal{O}(1)$ with the recursive version).** Empirically, it outperforms the classic SimpleUniformFL algorithm and approaches ILP optimality.

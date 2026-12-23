@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b75a082628a0c578
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/generative_active_learning_for_long-tail_trajectory_prediction_via_controllable_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/generative_active_learning_for_long-tail_trajectory_prediction_via_controllable_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Active Learning for Long-tail Trajectory Prediction via Controllable Diffusion Model
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22615](https://arxiv.org/abs/2507.22615)  
 **Code**: N/A  
 **Area**: Autonomous Driving
-**Keywords**: long-tail trajectory prediction, generative active learning, controllable diffusion model, traffic simulator, data augmentation
+**Keywords**: long-tail trajectory prediction, generative active learning, controllable diffusion model, traffic simulator, data augmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/generative_active_learning_for_long-tail_trajectory_prediction_via_controllable_/](https://en.papernotes.org/ICCV2025/autonomous_driving/generative_active_learning_for_long-tail_trajectory_prediction_via_controllable_/)  
 
 ## TL;DR
 

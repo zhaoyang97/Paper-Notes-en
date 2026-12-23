@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 76cbbf4ed6deb6cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/on_the_impact_of_the_utility_in_semivalue-based_data_valuation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/on_the_impact_of_the_utility_in_semivalue-based_data_valuation/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Impact of the Utility in Semivalue-based Data Valuation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.06574](https://arxiv.org/abs/2502.06574)  
 **Code**: [https://github.com/taminemelissa/utility-impact](https://github.com/taminemelissa/utility-impact)  
 **Area**: Data Valuation / AI Theory  
-**Keywords**: Data Valuation, Semivalue, Shapley Value, Banzhaf Value, Robustness
+**Keywords**: Data Valuation, Semivalue, Shapley Value, Banzhaf Value, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/others/on_the_impact_of_the_utility_in_semivalue-based_data_valuation/](https://en.papernotes.org/ICLR2026/others/on_the_impact_of_the_utility_in_semivalue-based_data_valuation/)  
 
 ## TL;DR
 

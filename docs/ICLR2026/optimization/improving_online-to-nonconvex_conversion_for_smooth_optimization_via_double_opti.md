@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7311d6607e8cf87e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Online-to-Nonconvex Conversion for Smooth Optimization via Double Optimism
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7311d6607e8cf87e
 **Code**: None (Theoretical paper)  
 **Area**: optimization  
 **Keywords**: Non-convex optimization, online-to-nonconvex, optimistic online learning, first-order methods, stochastic optimization, complexity lower bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/](https://en.papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/)  
 
 ## TL;DR
 Based on the online-to-nonconvex (O2NC) framework by Cutkosky et al., this paper replaces the complex fixed-point inner loop with a "double optimism" hint function. This results in a unified first-order algorithm reaching $O(\varepsilon^{-1.75}+\sigma^2\varepsilon^{-3.5})$ complexity, achieving both the optimal deterministic rate (removing the logarithmic factor) and the optimal stochastic rate.

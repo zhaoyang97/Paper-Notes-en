@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52a1e24967bb558c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dancing in Chains: Strategic Persuasion in Academic Rebuttal via Theory of Mind
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zkCZDdeS9s](https://openreview.net/forum?id=zkCZDdeS9s)  
 **Code**: https://github.com/Zhitao-He/RebuttalAgent  
 **Area**: LLM Agent / Persuasion & Theory of Mind / RLHF  
-**Keywords**: Academic rebuttal, Theory of Mind (ToM), Strategic persuasion, Self-rewarding RL, Reward model
+**Keywords**: Academic rebuttal, Theory of Mind (ToM), Strategic persuasion, Self-rewarding RL, Reward model  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/](https://en.papernotes.org/ICLR2026/llm_agent/dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/)  
 
 ## TL;DR
 This paper proposes RebuttalAgent, which treats academic rebuttal as "strategic gaming under asymmetric information" rather than simple technical debate. By modeling reviewers' psychological states using Theory of Mind (ToM), it generates evidence-based responses through a three-stage "ToM→Strategy→Response" (TSR) framework. Trained with SFT + self-rewarding RL, it achieves an average improvement of 18.3% over base models, outperforming closed-source models such as GPT-4.1 and o3.

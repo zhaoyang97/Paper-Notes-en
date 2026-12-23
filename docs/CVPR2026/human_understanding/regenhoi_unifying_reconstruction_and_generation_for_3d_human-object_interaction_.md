@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb093f42cd113086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReGenHOI: Unifying Reconstruction and Generation for 3D Human-Object Interaction Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_ReGenHOI_Unifying_Reconstruction_and_Generation_for_3D_Human-Object_Interaction_Understanding_CVPR_2026_paper.html)  
 **Code**: https://github.com/xumiao66/ReGenHOI  
 **Area**: Human Understanding  
-**Keywords**: Human-Object Interaction, Contact Reasoning, Unified Reconstruction and Generation, Diffusion Bridge, Shared Latent Space
+**Keywords**: Human-Object Interaction, Contact Reasoning, Unified Reconstruction and Generation, Diffusion Bridge, Shared Latent Space  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/](https://en.papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/)  
 
 ## TL;DR
 ReGenHOI unifies the "reconstruction" (restoring observed contacts from images) and "generation" (synthesizing future interactions from linguistic instructions) of 3D Human-Object Interaction (HOI) into a shared semantic-geometric latent space. By integrating direct 3D point cloud contact reasoning, iterative reasoning trajectories, and a gravitational field diffusion bridge for contact refinement, it simultaneously outperforms SOTA in contact estimation, reconstruction accuracy, and motion generation quality.

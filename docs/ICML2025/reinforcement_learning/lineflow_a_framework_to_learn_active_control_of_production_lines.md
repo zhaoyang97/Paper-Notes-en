@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e1c9ca02a10c37ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/) for clean math rendering, diagrams, and cross-venue search.
+
 # LineFlow: A Framework to Learn Active Control of Production Lines
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: e1c9ca02a10c37ac
 **Code**: [hs-kempten/lineflow](https://github.com/hs-kempten/lineflow)  
 **Author**: Kai Müller, Martin Wenzel, Tobias Windisch
 **Area**: Reinforcement Learning  
-**Keywords**: production line control, reinforcement-learning, discrete-event simulation, manufacturing optimization, open-source framework
+**Keywords**: production line control, reinforcement-learning, discrete-event simulation, manufacturing optimization, open-source framework  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/](https://en.papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/)  
 
 ## TL;DR
 

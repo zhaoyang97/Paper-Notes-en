@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee2cca43e49cc039
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoViG: Goal-Conditioned Visual Navigation Instruction Generation via Multimodal Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2508.09547](https://arxiv.org/abs/2508.09547)  
 **Code**: https://github.com/F1y1113/GoViG (Available)  
 **Area**: Robotics / Vision-Language Navigation (VLN)  
-**Keywords**: Navigation Instruction Generation, Egocentric, World Model, Multimodal Reasoning, Anole-7B
+**Keywords**: Navigation Instruction Generation, Egocentric, World Model, Multimodal Reasoning, Anole-7B  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/](https://en.papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/)  
 
 ## TL;DR
 GoViG proposes a new task of generating navigation instructions based only on initial and goal egocentric observations. It decomposes the task into two steps: "imagining intermediate frames then writing instructions." By jointly training Anole-7B with a dual objective of token-level MSE and label-smoothing CE, and employing one-pass or interleaved multimodal reasoning strategies, the method improves the BLEU-4 score from a baseline of 0.08 to 0.32, maintaining 0.27 on cross-domain real-world videos.

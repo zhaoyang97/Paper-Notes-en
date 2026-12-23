@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 9c89c3f24922b268
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Multimodal Dictionary Decompositions with Group-Sparse Autoencoders
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 9c89c3f24922b268
 **Code**: To be confirmed  
 **Area**: Interpretability / Multimodal Representations / Sparse Dictionary Learning  
 **Keywords**: Sparse Autoencoders, Multimodal Alignment, Dictionary Learning, Group Sparsity, CLIP, CLAP, Conceptual Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/](https://en.papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/)  
 
 ## TL;DR
 Standard Sparse Autoencoders (SAEs) learned on aligned multimodal embeddings (like CLIP/CLAP) produce "split dictionaries"—where most concepts activate for only a single modality. This paper uses **cross-modal random masking + group-sparse regularization** to force paired samples to share a sparse support, learning truly multimodal concept dictionaries while reducing dead neurons and improving semanticity and cross-modal zero-shot performance.

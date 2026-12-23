@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e309bb9b788d5dc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/vlm_efficiency/corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/vlm_efficiency/corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoreMatching: A Co-adaptive Sparse Inference Framework with Token and Neuron Pruning for Comprehensive Acceleration of Vision-Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.19235](https://arxiv.org/abs/2505.19235)  
 **Code**: [GitHub](https://github.com/wangqinsi1/2025-ICML-CoreMatching/tree/main)  
 **Area**: Multimodal VLM  
-**Keywords**: Inference Acceleration, Token Pruning, Neuron Sparsity, Vision-Language Models, Co-adaptive Sparsity
+**Keywords**: Inference Acceleration, Token Pruning, Neuron Sparsity, Vision-Language Models, Co-adaptive Sparsity  
+**Web**: [https://en.papernotes.org/ICML2025/vlm_efficiency/corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/](https://en.papernotes.org/ICML2025/vlm_efficiency/corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/)  
 
 ## TL;DR
 

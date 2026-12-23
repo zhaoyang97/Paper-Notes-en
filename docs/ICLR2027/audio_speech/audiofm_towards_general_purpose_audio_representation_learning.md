@@ -14,13 +14,17 @@ content_hash: 15f15879299b74b5
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AudioFM: Towards General Purpose Audio Representation Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.34183](https://arxiv.org/abs/2610.34183)  
 **OpenReview**: [https://openreview.net/forum?id=7RpZD4ii4y](https://openreview.net/forum?id=7RpZD4ii4y)  
 **Area**: Audio & Speech  
-**Keywords**: Audio Self-Supervised Learning, Audio Foundation Models, Masked Latent Discrimination, Cross-Domain Transfer, Sound Event Detection
+**Keywords**: Audio Self-Supervised Learning, Audio Foundation Models, Masked Latent Discrimination, Cross-Domain Transfer, Sound Event Detection  
+**Web**: [https://en.papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/](https://en.papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/)  
 
 ## TL;DR
 AudioFM pairs recording-level contrast across complementary time- and frequency-masked views with cross-recording, same-coordinate masked latent discrimination (MLD) and mask-aware temporal neighborhood supervision, achieving state-of-the-art performance across general audio, bioacoustics, medical acoustics, speech emotion, and frame-level sound event detection despite pretraining on ~13% fewer AudioSet clips.

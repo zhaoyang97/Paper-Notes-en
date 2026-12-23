@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cef7edbe2d447c9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce/) for clean math rendering, diagrams, and cross-venue search.
+
 # CellStream: Dynamical Optimal Transport Informed Embeddings for Reconstructing Cellular Trajectories from Snapshots Data
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13786](https://arxiv.org/abs/2511.13786)  
 **Code**: [github.com/PQ-Zhang/CellStream](https://github.com/PQ-Zhang/CellStream)  
 **Area**: Other
-**Keywords**: single-cell RNA sequencing, optimal transport, cellular trajectory inference, dimensionality reduction embedding, autoencoder
+**Keywords**: single-cell RNA sequencing, optimal transport, cellular trajectory inference, dimensionality reduction embedding, autoencoder  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce/](https://en.papernotes.org/AAAI2026/computational_biology/cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce/)  
 
 ## TL;DR
 

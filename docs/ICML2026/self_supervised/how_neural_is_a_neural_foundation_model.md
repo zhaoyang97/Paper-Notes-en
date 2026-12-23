@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c571b1de28faae2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/how_neural_is_a_neural_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/how_neural_is_a_neural_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # How 'Neural' is a Neural Foundation Model?
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21508](https://arxiv.org/abs/2601.21508)  
 **Code**: None (Based on public FNN + reuse of public manifolds pipeline)  
 **Area**: Neural Foundation Models / Interpretability / Representation Learning  
-**Keywords**: Neural Foundation Model, Decoding Manifold, Encoding Manifold, tubularity metric, Digital Twin
+**Keywords**: Neural Foundation Model, Decoding Manifold, Encoding Manifold, tubularity metric, Digital Twin  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/how_neural_is_a_neural_foundation_model/](https://en.papernotes.org/ICML2026/self_supervised/how_neural_is_a_neural_foundation_model/)  
 
 ## TL;DR
 The authors treat a "SOTA foundation model of mouse visual cortex (FNN)" as a physiological experimental subject. By analyzing its encoder, recurrent, and readout modules using a trinity of decoding manifolds, encoding manifolds, and decoding trajectories, they discovered that FNN's fitting accuracy is primarily sustained by a large number of homogeneous feature maps in the readout, while only the recurrent module is truly "brain-like." Using a newly proposed tubularity metric, they quantitatively show that "early encoding layers lack biological-grade temporal structure," providing explicit suggestions for future neural foundation models to "add recurrence early and reduce feature dimensions in the readout."

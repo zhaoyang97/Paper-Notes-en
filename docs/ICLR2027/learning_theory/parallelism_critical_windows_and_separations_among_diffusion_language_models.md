@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: a0c1a378333f1317
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/parallelism_critical_windows_and_separations_among_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/parallelism_critical_windows_and_separations_among_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallelism, critical windows, and separations among diffusion language models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.20539](https://arxiv.org/abs/2609.20539)  
 **OpenReview**: [https://openreview.net/forum?id=oH5aAnTAvR](https://openreview.net/forum?id=oH5aAnTAvR)  
 **Area**: Learning Theory  
-**Keywords**: diffusion language models, parallel sampling, dual total correlation, critical windows, query complexity
+**Keywords**: diffusion language models, parallel sampling, dual total correlation, critical windows, query complexity  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/parallelism_critical_windows_and_separations_among_diffusion_language_models/](https://en.papernotes.org/ICLR2027/learning_theory/parallelism_critical_windows_and_separations_among_diffusion_language_models/)  
 
 ## TL;DR
 Within a unified approximate score-oracle query model, this paper proves that uniform and Gaussian diffusion match masked diffusion's dual-total-correlation (DTC) adaptive sampling complexity, and establishes the first provable parallelism separation among the three paradigms on random empirical measures ($\widetilde{\Theta}(\sqrt{d})$ queries for uniform/Gaussian vs. $\widetilde{\Omega}(d)$ for masked) driven by critical window width rather than token commitment.

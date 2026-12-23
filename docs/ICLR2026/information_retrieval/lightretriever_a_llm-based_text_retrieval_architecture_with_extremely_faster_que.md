@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc9b569e22fbe085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightRetriever: A LLM-based Text Retrieval Architecture with Extremely Faster Query Inference
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.12260](https://arxiv.org/abs/2505.12260)  
 **Code**: [GitHub](https://github.com/caskcsg/lightretriever)  
 **Area**: Information Retrieval  
-**Keywords**: LLM Retrieval, Asymmetric Encoder, Fast Query Inference, Hybrid Retrieval, Embedding Cache
+**Keywords**: LLM Retrieval, Asymmetric Encoder, Fast Query Inference, Hybrid Retrieval, Embedding Cache  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/](https://en.papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/)  
 
 ## TL;DR
 LightRetriever is proposed as an extremely asymmetric LLM retrieval architecture: while the document side retains the full LLM encoder, the query side completely removes deep modeling—dense retrieval requires only embedding lookup plus averaging, and sparse retrieval requires only token counting. This achieves a $1000 \times$ speedup in query encoding and a $10 \times$ improvement in end-to-end throughput while maintaining $95\%$ of retrieval performance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12321e6d946df654
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/evolutionary_prediction_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/evolutionary_prediction_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolutionary Prediction Games
 
 **Conference**: NEURIPS2025
 **arXiv**: [2503.03401](https://arxiv.org/abs/2503.03401)  
 **Code**: To be confirmed  
 **Area**: Other
-**Keywords**: evolutionary game theory, prediction algorithms, user feedback loops, competitive exclusion, coexistence mechanisms, fairness
+**Keywords**: evolutionary game theory, prediction algorithms, user feedback loops, competitive exclusion, coexistence mechanisms, fairness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/evolutionary_prediction_games/](https://en.papernotes.org/NeurIPS2025/others/evolutionary_prediction_games/)  
 
 ## TL;DR
 This paper proposes the "Evolutionary Prediction Games" framework, applying evolutionary game theory to analyze feedback loops between prediction algorithms and user populations. It shows that ideal learners lead to competitive exclusion (survival of the fittest), whereas practical learners (with finite data, surrogate losses, or overparameterization) can instead foster stable coexistence and mutualism among groups.

@@ -11,12 +11,17 @@ tags:
   - Representation Balancing
 content_hash: ae394d9c22ead578
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/causal_inference/barycentric_fused_gromov-wasserstein_balancing_for_causal_inference_under_multip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/causal_inference/barycentric_fused_gromov-wasserstein_balancing_for_causal_inference_under_multip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Barycentric Fused Gromov-Wasserstein Balancing for Causal Inference under Multiple Treatments
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2608.22024](https://arxiv.org/abs/2608.22024)  
 **Area**: Causal Inference  
 **Keywords**: multiple-treatment causal inference, heterogeneous treatment effects, optimal transport, Wasserstein barycenter, representation balancing  
+**Web**: [https://en.papernotes.org/AAAI2027/causal_inference/barycentric_fused_gromov-wasserstein_balancing_for_causal_inference_under_multip/](https://en.papernotes.org/AAAI2027/causal_inference/barycentric_fused_gromov-wasserstein_balancing_for_causal_inference_under_multip/)  
 
 ## TL;DR
 CIHSI-Net balances representations across treatment combinations using a shared Wasserstein barycenter and a fused Gromov-Wasserstein discrepancy, matching or improving on the strongest baseline's single and interaction effect estimation errors in two simulations.

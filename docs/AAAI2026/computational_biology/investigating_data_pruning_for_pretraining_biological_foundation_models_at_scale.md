@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3ded74b31b3f6cac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Data Pruning for Pretraining Biological Foundation Models at Scale
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.12932](https://arxiv.org/abs/2512.12932)  
 **Code**: [github.com/victor-yifanwu/bio-coreset](https://github.com/victor-yifanwu/bio-coreset)  
 **Area**: Medical Imaging / Bioinformatics / Foundation Models
-**Keywords**: Data Pruning, Biological Foundation Models, Influence Functions, Coreset Selection, RNA-FM, ESM, Protein Language Models
+**Keywords**: Data Pruning, Biological Foundation Models, Influence Functions, Coreset Selection, RNA-FM, ESM, Protein Language Models  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/](https://en.papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/)  
 
 ## TL;DR
 This paper proposes a post-hoc data pruning framework based on influence functions, leveraging Subset-Based Self-Influence estimation and two selection strategies (Top-k Influence and Coverage-Centric Influence). Under an extreme pruning rate exceeding 99%, an RNA-FM pretrained on only 0.2M sequences matches or surpasses the full model trained on 23M sequences across multiple downstream tasks, revealing substantial redundancy in biological sequence datasets.

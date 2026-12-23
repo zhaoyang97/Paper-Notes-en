@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e3d769abfd85533
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/pad-hand_physics-aware_diffusion_for_hand_motion_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/pad-hand_physics-aware_diffusion_for_hand_motion_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAD-Hand: Physics-Aware Diffusion for Hand Motion Recovery
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26068](https://arxiv.org/abs/2603.26068)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Hand Motion Recovery, Physics-Aware Diffusion Model, Euler-Lagrange Dynamics, Laplace Approximation, Uncertainty Estimation
+**Keywords**: Hand Motion Recovery, Physics-Aware Diffusion Model, Euler-Lagrange Dynamics, Laplace Approximation, Uncertainty Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/pad-hand_physics-aware_diffusion_for_hand_motion_recovery/](https://en.papernotes.org/CVPR2026/human_understanding/pad-hand_physics-aware_diffusion_for_hand_motion_recovery/)  
 
 ## TL;DR
 

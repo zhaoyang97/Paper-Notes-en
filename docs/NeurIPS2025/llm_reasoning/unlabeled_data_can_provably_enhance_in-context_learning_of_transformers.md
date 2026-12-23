@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7480d7ee5d5d22a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/unlabeled_data_can_provably_enhance_in-context_learning_of_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/unlabeled_data_can_provably_enhance_in-context_learning_of_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlabeled Data Can Provably Enhance In-Context Learning of Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.10058](https://arxiv.org/abs/2601.10058)  
 **Code**: None  
 **Area**: LLM Reasoning / Theory
-**Keywords**: in-context learning, unlabeled data, semi-supervised learning, EM algorithm, chain-of-thought, transformer theory
+**Keywords**: in-context learning, unlabeled data, semi-supervised learning, EM algorithm, chain-of-thought, transformer theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/unlabeled_data_can_provably_enhance_in-context_learning_of_transformers/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/unlabeled_data_can_provably_enhance_in-context_learning_of_transformers/)  
 
 ## TL;DR
 This paper proposes an augmented ICL framework in which the prompt contains both a small set of labeled examples and a large collection of unlabeled examples. It theoretically proves that a multi-layer Transformer, via chain-of-thought (CoT) reasoning, can simulate the EM algorithm to extract information from unlabeled data, improving the classification excess risk from $\mathcal{O}(1/\sqrt{N})$ to $\mathcal{O}(1/\sqrt{N + \text{poly}(M)})$.

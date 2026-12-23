@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d467bbd542cf63a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Normalizing Flow: From Data to Noise and Back
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d467bbd542cf63a6
 **Code**: No link provided (MIT / Kaiming He's team, ⚠️ subject to official release)  
 **Area**: Image Generation / Normalizing Flow Generative Models  
 **Keywords**: Normalizing Flow, Learning Inverse Mapping, Hidden State Alignment, 1-NFE Generation, ImageNet  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/](https://en.papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/)  
 
 ## TL;DR
 BiFlow removes the hard constraint in standard Normalizing Flow where the "backward process must be the exact analytical inverse of the forward process." Instead, it trains a separate backward model to **approximate** the inverse mapping (supervised by hidden state alignment). This allows the backward model to utilize a bidirectional attention Transformer, enabling image generation in a single forward pass (1-NFE). On ImageNet 256×256, a small 133M model achieves an FID of 2.39, which is both superior to and two orders of magnitude faster than its autoregressive counterpart, TARFlow.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac49c545acb3ed36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSQ: Memory-Efficient Bit Sparsification Quantization
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22349](https://arxiv.org/abs/2507.22349)  
 **Institution**: Sungkyunkwan University, University of Arizona
 **Area**: Model Compression / Quantization / Mixed-Precision Quantization
-**Keywords**: mixed-precision quantization, bit-level sparsity, quantization-aware training, memory-efficient, Hessian, model compression
+**Keywords**: mixed-precision quantization, bit-level sparsity, quantization-aware training, memory-efficient, Hessian, model compression  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/](https://en.papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/)  
 
 ## TL;DR
 MSQ is proposed to achieve mixed-precision quantization discovery by computing the least significant bit (LSB) directly from weights via a RoundClamp quantizer and imposing L1 regularization to induce sparsity, without explicitly creating bit-level trainable parameters. This reduces trainable parameters by 8× and training time by 86% while maintaining competitive accuracy–compression trade-offs.

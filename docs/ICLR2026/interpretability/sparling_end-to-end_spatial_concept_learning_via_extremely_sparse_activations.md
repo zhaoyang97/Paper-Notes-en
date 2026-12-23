@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3385f28aa85822c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparling: End-to-End Spatial Concept Learning via Extremely Sparse Activations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfBs0GQxx9](https://openreview.net/forum?id=yfBs0GQxx9)  
 **Code**: `sparling` PyPI package (mentioned in paper, repository TBD)  
 **Area**: Interpretability / Concept Bottleneck / Representation Learning  
-**Keywords**: motif, spatial concepts, extreme sparsity, identifiability, concept bottleneck
+**Keywords**: motif, spatial concepts, extreme sparsity, identifiability, concept bottleneck  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/](https://en.papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/)  
 
 ## TL;DR
 This paper proves a "Motif Identifiability Theorem"—asserting that as long as intermediate concepts are local, sparse, and sufficient/necessary for the output, they can be precisely recovered using only end-to-end supervision (without any intermediate concept labels). The authors introduce the SPARLING algorithm, which approximates this optimal solution using a "Spatial Sparsity Layer" that forces activations to $99\%+$ sparsity combined with an annealing-based adaptive sparsity schedule. It achieves $>90\%$ precision in locating intermediate spatial concepts across three synthetic domains.

@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 47e2835d8668594f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/) for clean math rendering, diagrams, and cross-venue search.
+
 # World Models Meet Language Models: On the Complementarity of Concrete and Abstract Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1644/)  
 **Code**: [https://github.com/yczhou001/PF-OPSD](https://github.com/yczhou001/PF-OPSD)  
 **Area**: Reasoning  
-**Keywords**: World Models, Multimodal Large Language Models, Controlled Concrete Reasoning, On-Policy Self-Distillation, Privileged Information
+**Keywords**: World Models, Multimodal Large Language Models, Controlled Concrete Reasoning, On-Policy Self-Distillation, Privileged Information  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/](https://en.papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/)  
 
 ## TL;DR
 Addressing the failure modes of Simulation Inertia and the Forced-Simulation Paradox when attaching video world models to MLLMs, this paper formalizes controlled concrete reasoning and proposes PF-OPSD, an on-policy distillation framework that leverages privileged training-time future video to calibrate simulation decisions, verification, and reliance, outperforming baselines by over 10.5 percentage points on two human-verified benchmarks.

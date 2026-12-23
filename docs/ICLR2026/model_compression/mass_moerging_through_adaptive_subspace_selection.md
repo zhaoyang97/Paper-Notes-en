@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff0300f0054cc219
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MASS: MoErging through Adaptive Subspace Selection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ff0300f0054cc219
 **Code**: [https://github.com/crisostomi/mass](https://github.com/crisostomi/mass)  
 **Area**: Model Merging / Multi-task Model Merging  
 **Keywords**: model merging, MoErging, task vectors, SVD, training-free routing  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/](https://en.papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/)  
 
 ## TL;DR
 MASS stores the low-rank singular subspaces updated by each task into a shared model. During inference, it utilizes a data-free and training-free "projection residual" router to automatically select the task subspace and classification head that best match the input without knowing the task identity, pushing model merging accuracy to approximately 98% of individually fine-tuned models.

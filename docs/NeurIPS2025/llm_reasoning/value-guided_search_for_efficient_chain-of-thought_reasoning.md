@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ad3c79006b5634e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/value-guided_search_for_efficient_chain-of-thought_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/value-guided_search_for_efficient_chain-of-thought_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Note 6: Self-Evaluating LLMs - Step-Level Confidence Estimation for Multi-Step Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17373](https://arxiv.org/abs/2505.17373)  
 **Code**: None (research)  
 **Area**: LLM Reliability, Multi-Step Reasoning, Confidence Calibration
-**Keywords**: Failure Detection, Step-Level Evaluation, Self-Teaching, Multi-Hop Reasoning, Confidence Estimation
+**Keywords**: Failure Detection, Step-Level Evaluation, Self-Teaching, Multi-Hop Reasoning, Confidence Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/value-guided_search_for_efficient_chain-of-thought_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/value-guided_search_for_efficient_chain-of-thought_reasoning/)  
 
 ## TL;DR
 This paper extends confidence estimation to multi-step tasks, demonstrating that step-level evaluation detects reasoning failures more effectively than response-level evaluation, achieving a 15% relative AUC-ROC improvement over holistic evaluation on CoQA, and providing a practical framework for trustworthy deployment of multi-step reasoning systems.

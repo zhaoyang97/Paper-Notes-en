@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83b5892984f9eb07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergence and Scaling Laws in SGD Learning of Shallow Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.19983](https://arxiv.org/abs/2504.19983)  
 **Code**: None  
 **Area**: Optimization Theory / Neural Network Learning Theory
-**Keywords**: scaling laws, emergence, SGD, shallow neural networks, multi-index model
+**Keywords**: scaling laws, emergence, SGD, shallow neural networks, multi-index model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/](https://en.papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/)  
 
 ## TL;DR
 This paper provides a precise analysis of online SGD learning of additive models (sums of single-index functions) in shallow neural networks, proving that the learning of each teacher neuron exhibits a sharp phase transition (emergence), and that the superposition of many such transition curves across different timescales naturally produces a smooth power-law scaling law.

@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 31d871711036f88e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/probing_persona-dependent_preferencesin_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/probing_persona-dependent_preferencesin_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Persona-Dependent Preferences in Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 31d871711036f88e
 **Code**: [https://github.com/oscar-gilg/probing-persona-preferences](https://github.com/oscar-gilg/probing-persona-preferences)  
 **Area**: LLM (Other)
 **Keywords**: Preference Representation, Linear Probing, Persona Simulation, Activation Steering, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/probing_persona-dependent_preferencesin_language_models/](https://en.papernotes.org/NeurIPS2026/llm_nlp/probing_persona-dependent_preferencesin_language_models/)  
 
 ## TL;DR
 By training linear probes on residual-stream activations at end-of-turn tokens to predict revealed pairwise choice utilities, this paper identifies a genuine evaluative preference vector that causally controls task choices and transfers across qualitatively distinct prompted personas.

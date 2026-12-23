@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4751bc061ed266dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/exploring_timeline_control_for_facial_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/exploring_timeline_control_for_facial_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Timeline Control for Facial Motion Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.20861](https://arxiv.org/abs/2505.20861)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Facial Motion Generation, Timeline Control, Facial Motion Annotation, Diffusion Models, TICC Temporal Clustering
+**Keywords**: Facial Motion Generation, Timeline Control, Facial Motion Annotation, Diffusion Models, TICC Temporal Clustering  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/exploring_timeline_control_for_facial_motion_generation/](https://en.papernotes.org/CVPR2025/human_understanding/exploring_timeline_control_for_facial_motion_generation/)  
 
 ## TL;DR
 

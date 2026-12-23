@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b6193c25754100cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/prism_spectral-aware_block-sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/prism_spectral-aware_block-sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prism: Spectral-Aware Block-Sparse Attention
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b6193c25754100cf
 **Code**: https://github.com/xinghaow99/prism  
 **Area**: LLM Efficiency / Long-Context Sparse Attention  
 **Keywords**: Block-Sparse Attention, RoPE, Spectral Decomposition, Long Context, Pre-filling Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/prism_spectral-aware_block-sparse_attention/](https://en.papernotes.org/ICML2026/llm_efficiency/prism_spectral-aware_block-sparse_attention/)  
 
 ## TL;DR
 Prism decomposes "block importance estimation" into high-frequency and low-frequency bands of RoPE, performing mean-pooling and softmax separately. It automatically calibrates logit magnitudes using a temperature derived from energy ratios. This approach relies entirely on block-level operations (eliminating token-level search), achieving accuracy comparable to full attention and a 5.1× speedup over FlashAttention-2 at 128K context.

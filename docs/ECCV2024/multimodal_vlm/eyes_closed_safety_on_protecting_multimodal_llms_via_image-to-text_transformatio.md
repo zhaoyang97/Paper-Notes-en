@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fda910f87e5c860c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eyes Closed, Safety On: Protecting Multimodal LLMs via Image-to-Text Transformation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.09572](https://arxiv.org/abs/2403.09572)  
 **Code**: [Project Page](https://gyhdog99.github.io/projects/ecso/)  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM safety, Jailbreak attack defense, Image-to-text transformation, Training-free method, Safety alignment
+**Keywords**: MLLM safety, Jailbreak attack defense, Image-to-text transformation, Training-free method, Safety alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/](https://en.papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/)  
 
 ## TL;DR
 

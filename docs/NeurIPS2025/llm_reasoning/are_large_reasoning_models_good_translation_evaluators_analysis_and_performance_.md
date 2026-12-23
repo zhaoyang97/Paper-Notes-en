@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65c23c9e0801b28d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Large Reasoning Models Good Translation Evaluators? Analysis and Performance Boost
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20780](https://arxiv.org/abs/2510.20780)  
 **Code**: [https://github.com/ThinMQM](https://github.com/ThinMQM)  
 **Area**: LLM Reasoning
-**Keywords**: LRM-as-a-judge, machine translation evaluation, MQM, thinking budget calibration, ThinMQM
+**Keywords**: LRM-as-a-judge, machine translation evaluation, MQM, thinking budget calibration, ThinMQM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/)  
 
 ## TL;DR
 This paper presents the first systematic analysis of large reasoning models (LRMs) in MQM-based machine translation evaluation, identifying failure modes including overthinking, score overestimation, and scale-dependent sensitivity to input materials. The authors propose ThinMQM, a method that calibrates LRM reasoning by fine-tuning on synthetic human MQM annotation trajectories, reducing the thinking budget by approximately 35× while improving evaluation performance (achieving +8.7 correlation score for the 7B model).

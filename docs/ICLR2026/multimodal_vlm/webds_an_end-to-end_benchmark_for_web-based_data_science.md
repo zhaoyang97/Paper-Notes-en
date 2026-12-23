@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: c5450af8c4161d64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebDS: An End-to-End Benchmark for Web-based Data Science
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: c5450af8c4161d64
 - **Code**: [WebDS Benchmark](https://webdsbenchmark.github.io/)
 - **Area**: Multimodal Large Language Models / Web Agent / Data Science
 - **Keywords**: web agent, data science, benchmark, end-to-end evaluation, multi-step reasoning
+- **Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/](https://en.papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/)
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d145e960c3ce6e53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch/) for clean math rendering, diagrams, and cross-venue search.
+
 # PriorRG: Prior-Guided Contrastive Pre-training and Coarse-to-Fine Decoding for Chest X-ray Report Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.05353](https://arxiv.org/abs/2508.05353)  
 **Code**: [GitHub](https://github.com/mk-runner/PriorRG)  
 **Area**: Medical Imaging / Radiology Report Generation
-**Keywords**: Chest X-ray report generation, prior knowledge, contrastive pre-training, coarse-to-fine decoding, spatiotemporal fusion
+**Keywords**: Chest X-ray report generation, prior knowledge, contrastive pre-training, coarse-to-fine decoding, spatiotemporal fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch/](https://en.papernotes.org/AAAI2026/medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch/)  
 
 ## TL;DR
 

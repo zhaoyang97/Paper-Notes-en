@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 491086a6bcb3b30e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/) for clean math rendering, diagrams, and cross-venue search.
+
 # DocPrune: Efficient Document Question Answering via Background, Question, and Comprehension-aware Token Pruning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.22281](https://arxiv.org/abs/2604.22281)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Document Understanding / Visual Token Pruning  
-**Keywords**: Document VQA, Training-free token pruning, Long document understanding, RAG, Inference acceleration
+**Keywords**: Document VQA, Training-free token pruning, Long document understanding, RAG, Inference acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/](https://en.papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/)  
 
 ## TL;DR
 Addressing the "large background + sparse evidence" nature of document images, DocPrune proposes a training-free, progressive three-stage visual token pruning framework (background removal → question-irrelevant region removal → adaptive pruning based on model comprehension). It improves encoder/decoder throughput by $3.0\times / 3.3\times$ on M3DocRAG while increasing F1 by $1.0$.

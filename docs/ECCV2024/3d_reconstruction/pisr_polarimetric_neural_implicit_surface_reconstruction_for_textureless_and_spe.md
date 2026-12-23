@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1793683c832d1340
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/) for clean math rendering, diagrams, and cross-venue search.
+
 # PISR: Polarimetric Neural Implicit Surface Reconstruction for Textureless and Specular Objects
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.14331](https://arxiv.org/abs/2409.14331)  
 **Code**: Yes ([https://github.com/GCChen97/PISR](https://github.com/GCChen97/PISR))  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Polarimetric reconstruction, Neural implicit surfaces, SDF, Textureless and specular objects, Multi-view reconstruction
+**Keywords**: Polarimetric reconstruction, Neural implicit surfaces, SDF, Textureless and specular objects, Multi-view reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/](https://en.papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)  
 
 ## TL;DR
 

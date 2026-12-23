@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ef61fd24df8babbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Supervised Noise Adaptation: Transferring Knowledge from Noise Domain
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00558](https://arxiv.org/abs/2606.00558)  
 **Code**: https://github.com/AIResearch-Group/SSNA  
 **Area**: Transfer Learning / Semi-Supervised Learning  
-**Keywords**: Semi-supervised noise adaptation, surrogate source domain, generalization bound, domain alignment, NDS
+**Keywords**: Semi-supervised noise adaptation, surrogate source domain, generalization bound, domain alignment, NDS  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/](https://en.papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/)  
 
 ## TL;DR
 The authors treat a "synthetic domain generated from Gaussian noise" as a surrogate source domain in semi-supervised transfer learning. They demonstrate that such "non-semantic but discriminatively structured" noise provides a quantifiable improvement in generalization bounds for the target domain. They introduce the Noise Adaptation Framework (NAF) to jointly optimize risks and distribution discrepancies across both domains, achieving a 12.35% improvement over ERM on 4-shot ResNet-18 for CIFAR-10.

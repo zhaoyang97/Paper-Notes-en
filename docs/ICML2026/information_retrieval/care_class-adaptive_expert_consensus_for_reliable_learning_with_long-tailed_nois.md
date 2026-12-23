@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7178999e56c728f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d7178999e56c728f
 **Code**: https://github.com/qwq123-study/CARE (Available)  
 **Area**: Self-Supervised/Representation Learning  
 **Keywords**: Noisy Label Learning, Long-Tailed Distribution, Vision-Language Models, Expert Consensus, Label Correction  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/](https://en.papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/)  
 
 ## TL;DR
 

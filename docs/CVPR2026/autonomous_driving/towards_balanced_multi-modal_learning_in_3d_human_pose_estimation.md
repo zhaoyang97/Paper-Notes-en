@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9b2642f401540f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/towards_balanced_multi-modal_learning_in_3d_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/towards_balanced_multi-modal_learning_in_3d_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Balanced Multi-Modal Learning in 3D Human Pose Estimation
 
 **Conference**: CVPR2026  
 **arXiv**: [2501.05264](https://arxiv.org/abs/2501.05264)  
 **Code**: [MICLAB-BUPT/AWC](https://github.com/MICLAB-BUPT/AWC)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D human pose estimation, multi-modal learning, modality imbalance, Shapley value, Fisher Information Matrix
+**Keywords**: 3D human pose estimation, multi-modal learning, modality imbalance, Shapley value, Fisher Information Matrix  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/towards_balanced_multi-modal_learning_in_3d_human_pose_estimation/](https://en.papernotes.org/CVPR2026/autonomous_driving/towards_balanced_multi-modal_learning_in_3d_human_pose_estimation/)  
 
 ## TL;DR
 

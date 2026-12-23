@@ -12,6 +12,9 @@ tags:
 content_hash: 62a8c29e521a9634
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: 62a8c29e521a9634
 **Code**: [https://github.com/hedongxiao-tju/RAIL-GAD](https://github.com/hedongxiao-tju/RAIL-GAD)  
 **Area**: Graph Learning  
 **Keywords**: multiplex graphs, node anomaly detection, zero-shot transfer, relative discrepancy  
+**Web**: [https://en.papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/](https://en.papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/)  
 
 ## TL;DR
 

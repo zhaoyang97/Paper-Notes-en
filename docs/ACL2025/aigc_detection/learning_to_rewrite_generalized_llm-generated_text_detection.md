@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78cd912f5f48bc5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Rewrite: Generalized LLM-Generated Text Detection
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.04237](https://arxiv.org/abs/2408.04237)  
 **Code**: None  
 **Area**: AIGC Detection  
-**Keywords**: AI Text Detection, Rewrite Distance, Out-of-Distribution Generalization, Adversarial Robustness, LoRA Fine-tuning
+**Keywords**: AI Text Detection, Rewrite Distance, Out-of-Distribution Generalization, Adversarial Robustness, LoRA Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection/](https://en.papernotes.org/ACL2025/aigc_detection/learning_to_rewrite_generalized_llm-generated_text_detection/)  
 
 ## TL;DR
 

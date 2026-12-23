@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a61ec7495ea451bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models are Injective and Hence Invertible
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a61ec7495ea451bb
 **Code**: [github.com/giorgosnikolaou/SIPIT](https://github.com/giorgosnikolaou/SIPIT)  
 **Area**: Interpretability / Transformer Theory  
 **Keywords**: Injectivity, Invertibility, Real Analytic Functions, Prompt Inversion, SIPIT, Hidden States  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/](https://en.papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/)  
 
 ## TL;DR
 This paper mathematically proves that decoder-only Transformer language models are almost surely **injective** (different prompts produce different last-token representations). Based on this, the authors propose the SIPIT algorithm, which can **precisely** reconstruct input text from hidden states in linear time.

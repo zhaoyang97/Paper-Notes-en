@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4439c79cf57934bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FloodDiffusion: Tailored Diffusion Forcing for Streaming Motion Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4439c79cf57934bd
 **Code**: https://shandaai.github.io/FloodDiffusion/ (Project page, models/code/weights open-sourced)  
 **Area**: Human Motion Generation / Diffusion Models  
 **Keywords**: Streaming Motion Generation, Diffusion Forcing, Text-to-Motion, Real-time Generation, Causal VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/](https://en.papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/)  
 
 ## TL;DR
 FloodDiffusion tails the diffusion forcing framework from the video domain for text-driven streaming human motion generation. Through three key modifications—lower-triangular time scheduling, bi-directional attention within an active window, and frame-level time-varying text conditioning—it achieves a SOTA streaming FID of 0.057 on HumanML3D, approaching the performance of non-streaming methods for the first time.

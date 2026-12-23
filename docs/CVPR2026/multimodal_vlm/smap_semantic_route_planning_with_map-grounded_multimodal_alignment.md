@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec4c3cadb8746b6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMAP: Semantic Route Planning with Map-Grounded Multimodal Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SMAP_Semantic_Route_Planning_with_Map_Grounded_Multimodal_Alignment_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://amap-mobility-intelligence.github.io/SMAP/)  
 **Area**: Multimodal VLM  
-**Keywords**: Semantic route planning, multimodal alignment, map grounding, preference optimization, hallucination suppression
+**Keywords**: Semantic route planning, multimodal alignment, map grounding, preference optimization, hallucination suppression  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/)  
 
 ## TL;DR
 SMAP feeds user queries, structured POI metadata, and a "north-up map tile marking only candidate POIs" into a multimodal large model for semantic route planning. It utilizes a "generator drafts, validator corrects via map" process to automatically create preference pairs, followed by training with Hallucination-Penalized DPO (HDPO). This boosts a 32B open-source model to match or exceed GPT-5 in route efficiency, temporal rationality, and overall quality.

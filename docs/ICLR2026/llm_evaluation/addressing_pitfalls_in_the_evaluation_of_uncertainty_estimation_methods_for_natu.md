@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35fa675ace692a89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Pitfalls in the Evaluation of Uncertainty Estimation Methods for Natural Language Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OxWnOV5q8w](https://openreview.net/forum?id=OxWnOV5q8w)  
 **Code**: Provided via OpenReview supplementary materials  
 **Area**: LLM Evaluation / Uncertainty Estimation / Natural Language Generation  
-**Keywords**: [Uncertainty Estimation, NLG Evaluation, LLM-as-a-judge, Risk-related, Elo Aggregation]
+**Keywords**: [Uncertainty Estimation, NLG Evaluation, LLM-as-a-judge, Risk-related, Elo Aggregation]  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/](https://en.papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/)  
 
 ## TL;DR
 This paper points out that the mainstream QA selective prediction evaluation for NLG uncertainty estimation is significantly biased by approximate correctness functions. It proposes using SP-MoJI, structured tasks, OOD/perturbation detection, and Elo aggregation to make evaluation conclusions more robust.

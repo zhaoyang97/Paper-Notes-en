@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 312442b0df180acc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # HQC-NBV: A Hybrid Quantum-Classical View Planning Approach
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_HQC-NBV_A_Hybrid_Quantum-Classical_View_Planning_Approach_CVPR_2026_paper.html)  
 **Area**: Robotics / Active Perception (Next-Best-View Planning)  
-**Keywords**: Next-Best-View, View Planning, Hybrid Quantum-Classical, Variational Quantum Circuits, Robotic Exploration
+**Keywords**: Next-Best-View, View Planning, Hybrid Quantum-Classical, Variational Quantum Circuits, Robotic Exploration  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/](https://en.papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/)  
 
 ## TL;DR
 The "Next-Best-View" (NBV) problem in robotic exploration is reformulated as finding the ground state of a quantum Hamiltonian. Using a 10-qubit variational circuit with VQE/SPSA to simultaneously evaluate multiple movement directions, the approach leverages quantum superposition and entanglement to escape local optima common in classical heuristics or sampling methods. In 2D exploration scenarios, it improves exploration efficiency by 7.9–49.2% compared to classical methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f8462551da0e3bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compute-Optimal Quantization-Aware Training
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22935](https://arxiv.org/abs/2509.22935)  
 **Code**: None  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Quantization-Aware Training, Scaling Law, Compute-Optimal Allocation, tokens-per-parameter-byte, Low-bit Quantization
+**Keywords**: Quantization-Aware Training, Scaling Law, Compute-Optimal Allocation, tokens-per-parameter-byte, Low-bit Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/](https://en.papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/)  
 
 ## TL;DR
 Based on 757 QAT experiments (86M-2.2B parameters, 1-6 bits), this paper discovers that the optimal QAT training fraction increases as total compute grows (contrary to the previous conclusion of a fixed 10%). It proposes a tokens-per-parameter-byte statistic and a new loss scaling law to accurately predict optimal QAT allocation strategies and final loss.

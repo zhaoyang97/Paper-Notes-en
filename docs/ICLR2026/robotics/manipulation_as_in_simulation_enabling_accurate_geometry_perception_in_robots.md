@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fe12369408f142fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manipulation as in Simulation: Enabling Accurate Geometry Perception in Robots
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fe12369408f142fe
 **Code**: https://manipulation-as-in-simulation.github.io/  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Robotic Manipulation, Depth Camera, Metric Depth Estimation, sim-to-real, Geometric Perception  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/](https://en.papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/)  
 
 ## TL;DR
 This paper proposes camera-specific Camera Depth Models (CDM) to calibrate noisy RGB-D inputs from real depth cameras into high-quality metric depth similar to simulation. This allows robotic manipulation policies trained solely on clean simulation depth to transfer to real-world long-horizon tasks with zero fine-tuning.

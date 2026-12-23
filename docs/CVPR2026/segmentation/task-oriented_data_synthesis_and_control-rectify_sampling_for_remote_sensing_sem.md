@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3984528a83a619df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Oriented Data Synthesis and Control-Rectify Sampling for Remote Sensing Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.16740](https://arxiv.org/abs/2512.16740)  
 **Code**: [GitHub](https://github.com/Yunkai-Yang/crfm)  
 **Area**: Segmentation / Remote Sensing Images  
-**Keywords**: Remote sensing semantic segmentation, data synthesis, controllable generation, diffusion models, flow matching
+**Keywords**: Remote sensing semantic segmentation, data synthesis, controllable generation, diffusion models, flow matching  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/](https://en.papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/)  
 
 ## TL;DR
 

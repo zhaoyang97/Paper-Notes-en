@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b82ba7164f747eb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mechanisms_of_object_localization_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mechanisms_of_object_localization_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanisms of Object Localization in Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b82ba7164f747eb9
 **Code**: https://github.com/t9s9/vlm-loc-mechanisms (Available)  
 **Area**: Multimodal VLM / Mechanistic Interpretability  
 **Keywords**: Mechanistic Interpretability, Object Localization, Causal Mediation Analysis, Attention Knockout, Containerization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mechanisms_of_object_localization_in_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mechanisms_of_object_localization_in_vision-language_models/)  
 
 ## TL;DR
 The authors use a suite of mechanistic interpretability tools (token ablation, attention knockout, causal mediation analysis) to dissect "how" LLaVA-1.5 and InternVL-3.5 internally localize objects. They find that localization relies on a "containerization" mechanism—where a collective set of object-region tokens defines the spatial extent regardless of their internal semantic arrangement. Furthermore, the causal chain is carried by a few sparse attention heads, with nearly non-overlapping sets of specialized heads for classification vs. localization, and localization causally depends on intermediate classification results in a "recognition-then-localization" sequential computation.

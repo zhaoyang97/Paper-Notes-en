@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5cc32954a382631d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Robust Knowledge Editing for Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23026](https://arxiv.org/abs/2505.23026)  
 **Code**: [https://github.com/holi-lab/CoRE](https://github.com/holi-lab/CoRE)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Context Robustness, MEMIT, Variance Regularization, Attention Analysis
+**Keywords**: Knowledge Editing, Context Robustness, MEMIT, Variance Regularization, Attention Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/context-robust_knowledge_editing_for_language_models/)  
 
 ## TL;DR
 This work identifies that existing knowledge editing methods significantly fail when prefix contexts are present (with editing success rates dropping from 90.9% to 69.1%). It introduces the CHED benchmark to evaluate context robustness and designs CoRE, a method that enhances the context robustness of editing through diversified prefix contexts and cross-prefix hidden state variance regularization, significantly narrowing the performance gap between settings with and without context while maintaining general model capabilities.

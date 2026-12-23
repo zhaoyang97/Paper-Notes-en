@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c248d143cb091b2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/vmfcoop_towards_equilibrium_on_a_unified_hyperspherical_manifold_for_prompting_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/vmfcoop_towards_equilibrium_on_a_unified_hyperspherical_manifold_for_prompting_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # vMFCoOp: Towards Equilibrium on a Unified Hyperspherical Manifold for Prompting Biomedical VLMs
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.09540](https://arxiv.org/abs/2511.09540)  
 **Code**: [GitHub](https://github.com/VinyehShaw/UniEqui)  
 **Area**: Medical Imaging / Vision-Language Models (VLM)
-**Keywords**: Prompt learning, biomedical VLM, von Mises-Fisher distribution, hyperspherical manifold, few-shot learning
+**Keywords**: Prompt learning, biomedical VLM, von Mises-Fisher distribution, hyperspherical manifold, few-shot learning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/vmfcoop_towards_equilibrium_on_a_unified_hyperspherical_manifold_for_prompting_b/](https://en.papernotes.org/AAAI2026/multimodal_vlm/vmfcoop_towards_equilibrium_on_a_unified_hyperspherical_manifold_for_prompting_b/)  
 
 ## TL;DR
 

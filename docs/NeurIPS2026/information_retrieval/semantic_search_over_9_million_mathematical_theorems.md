@@ -16,6 +16,9 @@ tags:
 - large language models
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Search over 9 Million Mathematical Theorems
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2602.05216](https://arxiv.org/abs/2602.05216)  
 **Code**: [https://github.com/uw-math-ai/theorem-search](https://github.com/uw-math-ai/theorem-search)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: semantic search, mathematical information retrieval, theorem retrieval, text embeddings, large language models
+**Keywords**: semantic search, mathematical information retrieval, theorem retrieval, text embeddings, large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/](https://en.papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/)  
 
 ## TL;DR
 By extracting a 9.2-million theorem corpus from arXiv and 7 open-source texts, this work formulates theorem retrieval as an asymmetric task via LLM-generated natural-language slogans and a two-stage vector index, achieving a 45.0% theorem-level Hit@20 on expert mathematician queries.

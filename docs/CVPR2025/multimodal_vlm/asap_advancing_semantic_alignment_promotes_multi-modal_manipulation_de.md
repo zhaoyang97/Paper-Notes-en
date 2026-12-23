@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2aa511447d3c45cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASAP: Advancing Semantic Alignment Promotes Multi-Modal Manipulation Detecting and Grounding
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: 2aa511447d3c45cb
 **Code**: [https://github.com/CriliasMiller/ASAP](https://github.com/CriliasMiller/ASAP)  
 **Area**: Robotics  
 **Keywords**: Multi-Modal Manipulation Detection, Semantic Alignment, Cross Attention, DGM4, Hard Negative Mining  
-**Authors**: Zhenxing Zhang, Yaxiong Wang et al. (Hefei University of Technology)
+**Authors**: Zhenxing Zhang, Yaxiong Wang et al. (Hefei University of Technology)  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/](https://en.papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/)  
 
 ## TL;DR
 This paper proposes the ASAP framework, which systematically advances image-text semantic alignment to improve multi-modal manipulation detection and grounding performance through three core modules: Large Model-Assisted Alignment (LMA), Manipulation-Guided Cross-Attention (MGCA), and Patch Manipulation Modeling (PMM). It achieves a 94.38% AUC and 76.52% text grounding F1 on the DGM4 benchmark, significantly outperforming existing methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7bd9b4dfaacc0c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/) for clean math rendering, diagrams, and cross-venue search.
+
 # UST-SSM: Unified Spatio-Temporal State Space Models for Point Cloud Video Modeling
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.14604](https://arxiv.org/abs/2508.14604)  
 **Code**: [GitHub](https://github.com/wangzy01/UST-SSM)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point cloud video, state space models, spatio-temporal modeling, action recognition, Mamba
+**Keywords**: Point cloud video, state space models, spatio-temporal modeling, action recognition, Mamba  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/](https://en.papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/)  
 
 ## TL;DR
 

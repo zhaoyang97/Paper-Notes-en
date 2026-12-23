@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1158516c13f254cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/ineq-comp_benchmarking_human-intuitive_compositional_reasoning_in_automated_theo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/ineq-comp_benchmarking_human-intuitive_compositional_reasoning_in_automated_theo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ineq-Comp: Benchmarking Human-Intuitive Compositional Reasoning in Automated Theorem Proving on Inequalities
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12680](https://arxiv.org/abs/2505.12680)  
 **Code**: [GitHub](https://github.com/haoyuzhao123/LeanIneqComp)  
 **Area**: LLM Evaluation
-**Keywords**: automated theorem proving, compositional reasoning, formal verification, Lean 4, mathematical inequalities, benchmark
+**Keywords**: automated theorem proving, compositional reasoning, formal verification, Lean 4, mathematical inequalities, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/ineq-comp_benchmarking_human-intuitive_compositional_reasoning_in_automated_theo/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/ineq-comp_benchmarking_human-intuitive_compositional_reasoning_in_automated_theo/)  
 
 ## TL;DR
 

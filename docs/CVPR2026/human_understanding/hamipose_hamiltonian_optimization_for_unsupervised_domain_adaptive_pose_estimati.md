@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff3f87fa69538e2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/) for clean math rendering, diagrams, and cross-venue search.
+
 # HamiPose: Hamiltonian Optimization for Unsupervised Domain Adaptive Pose Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HamiPose_Hamiltonian_Optimization_for_Unsupervised_Domain_Adaptive_Pose_Estimation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding / Pose Estimation / Unsupervised Domain Adaptation  
-**Keywords**: Pose Estimation, Unsupervised Domain Adaptation, Gradient Conflict, Hamiltonian Optimization, Symplectic Integration
+**Keywords**: Pose Estimation, Unsupervised Domain Adaptation, Gradient Conflict, Hamiltonian Optimization, Symplectic Integration  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/](https://en.papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/)  
 
 ## TL;DR
 Aiming at training oscillations caused by the "source supervision gradient vs. target consistency gradient" conflict in synthetic $\to$ real domain pose estimation, HamiPose performs orthogonal decomposition of target gradients by keypoints, uses confidence gating to allow only non-conflicting components, and applies a Hamiltonian optimizer with a symplectic integrator to add "controlled momentum" for suppressing high-frequency jitters, achieving SOTA on multiple UDA pose benchmarks.

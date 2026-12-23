@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14d8e88d4cbc5531
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Blending: Rethinking Alpha Blending in 3D Gaussian Splatting
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.15102](https://arxiv.org/abs/2511.15102)  
 **Code**: To be released  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Alpha Blending, Anti-aliasing, Multi-scale Rendering, Intra-pixel Spatial Distribution
+**Keywords**: 3D Gaussian Splatting, Alpha Blending, Anti-aliasing, Multi-scale Rendering, Intra-pixel Spatial Distribution  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/](https://en.papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/)  
 
 ## TL;DR
 Revisits scalar alpha blending in 3DGS, pointing out that ignoring intra-pixel spatial variation is the root cause of multi-scale rendering artifacts (erosion when zoomed in and dilation when zoomed out). It proposes Gaussian Blending, which models alpha and transmittance as an intra-pixel spatial distribution (a 2D uniform window) to achieve real-time anti-aliasing without retraining, improving the PSNR from 31.59 to 35.80 on Multi-scale Blender.

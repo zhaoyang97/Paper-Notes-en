@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 975a9e4c24c784fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/fedalign_differentially_private_distribution_alignment_for_non-iid_federated_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/fedalign_differentially_private_distribution_alignment_for_non-iid_federated_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedAlign: Differentially Private Distribution Alignment for Non-IID Federated Learning
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 975a9e4c24c784fd
 **Code**: Not available  
 **Area**: Optimization  
 **Keywords**: Federated Learning, Non-IID, Differential Privacy, Distribution Alignment, Statistical Moments  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/fedalign_differentially_private_distribution_alignment_for_non-iid_federated_lea/](https://en.papernotes.org/CVPR2026/optimization/fedalign_differentially_private_distribution_alignment_for_non-iid_federated_lea/)  
 
 ## TL;DR
 FedAlign requires each client to upload noisy versions of the first four statistical moments (mean, variance, skewness, kurtosis) of their local data. The server aggregates these into a global reference distribution and broadcasts it back. Clients then align the distribution of their locally sampled data accordingly—mitigating both Non-IID heterogeneity and privacy leakage under differential privacy constraints, achieving a ~4% accuracy gain over strong baselines on CIFAR-10.

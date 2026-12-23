@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2257276d749123b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/interpretability_from_the_ground_up_stakeholder-centric_design_of_automated_scor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/interpretability_from_the_ground_up_stakeholder-centric_design_of_automated_scor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretability from the Ground Up
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2511.17069](https://arxiv.org/abs/2511.17069)  
 **Code**: [GitHub](https://github.com/yunsungkim0908/analyticscore)  
 **Area**: Interpretability / Educational Assessment  
-**Keywords**: Interpretable Automated Scoring, Educational Assessment, FGTI Principles, Analytic Scoring, Stakeholder-centered Design
+**Keywords**: Interpretable Automated Scoring, Educational Assessment, FGTI Principles, Analytic Scoring, Stakeholder-centered Design  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/interpretability_from_the_ground_up_stakeholder-centric_design_of_automated_scor/](https://en.papernotes.org/ACL2026/interpretability/interpretability_from_the_ground_up_stakeholder-centric_design_of_automated_scor/)  
 
 ## TL;DR
 

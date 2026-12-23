@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e73e90d26d4eab65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DP-KFC: Data-Free Preconditioning for Privacy-Preserving Deep Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13418](https://arxiv.org/abs/2605.13418)  
 **Code**: https://github.com/molinamarcvdb/DP-KFC (Available)  
 **Area**: Differential Privacy / Medical Imaging / Second-order Optimization  
-**Keywords**: Differential Privacy, KFAC, Fisher Information Matrix, Preconditioner, Synthetic Noise
+**Keywords**: Differential Privacy, KFAC, Fisher Information Matrix, Preconditioner, Synthetic Noise  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/](https://en.papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/)  
 
 ## TL;DR
 This paper proposes DP-KFC: based on the observation that "the scaling of the Fisher matrix is determined by the architecture, and the correlation structure can be approximated by modality-level spectral statistics," it reconstructs KFAC preconditioners by probing the network with structured synthetic noise (1/f^\alpha pink noise for images, Zipf sampling for text). This approach neither consumes the privacy budget nor introduces distribution shifts, consistently outperforming DP-SGD and public data preconditioning methods under strong privacy ($\varepsilon \le 3$).

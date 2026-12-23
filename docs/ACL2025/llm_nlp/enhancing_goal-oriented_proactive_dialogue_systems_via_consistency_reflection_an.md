@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46a4a87418224fc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_goal-oriented_proactive_dialogue_systems_via_consistency_reflection_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_goal-oriented_proactive_dialogue_systems_via_consistency_reflection_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Goal-oriented Proactive Dialogue Systems via Consistency Reflection and Correction
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.13366](https://arxiv.org/abs/2506.13366)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Goal-oriented Dialogue, Proactive Dialogue Systems, Consistency Reflection, Consistency Correction, Model-Agnostic Framework
+**Keywords**: Goal-oriented Dialogue, Proactive Dialogue Systems, Consistency Reflection, Consistency Correction, Model-Agnostic Framework  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enhancing_goal-oriented_proactive_dialogue_systems_via_consistency_reflection_an/](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_goal-oriented_proactive_dialogue_systems_via_consistency_reflection_an/)  
 
 ## TL;DR
 

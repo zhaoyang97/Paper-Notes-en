@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 538edd325ebfe590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSS: Discover, Segment, and Select for Zero-shot Camouflaged Object Segmentation
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: 538edd325ebfe590
 **Code**: To be confirmed  
 **Area**: Zero-shot Camouflaged Object Segmentation  
 **Keywords**: [Zero-shot segmentation, Camouflaged object detection, SAM, MLLM, Training-free pipeline, Clustering localization]  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/](https://en.papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/)  
 
 ## TL;DR
 The proposed DSS is a three-stage progressive pipeline (Discover→Segment→Select) that achieves zero-shot training-free camouflaged object segmentation. It discovers the target (FOD) via self-supervised visual features and Leiden clustering, generates candidate masks with SAM, and selects the optimal mask through heuristic scoring and iterative MLLM pairwise comparisons. It significantly outperforms existing methods, particularly in multi-instance scenarios.

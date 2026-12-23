@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c7abe3fc01493d2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Diverse Generation Paths via Inference-time Stiefel Activation Steering
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c7abe3fc01493d2c
 **Code**: [https://github.com/lythk88/STARS](https://github.com/lythk88/STARS)  
 **Area**: Optimization  
 **Keywords**: activation steering, Stiefel manifold, Riemannian optimization, diverse generation, inference-time intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/](https://en.papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/)  
 
 ## TL;DR
 The authors propose STARS (Stiefel-based Activation Steering for Diverse ReaSoning), a training-free inference-time activation steering method. By jointly optimizing $N$ parallel generation paths' orthogonal steering directions on the Stiefel manifold during each token's decoding to maximize the geometric volume of hidden states, STARS promotes divergent activation trajectories. It consistently outperforms temperature sampling in diversity across test case generation (TestEval) and scientific discovery (LiveIdeaBench) with minimal latency and no loss in quality.

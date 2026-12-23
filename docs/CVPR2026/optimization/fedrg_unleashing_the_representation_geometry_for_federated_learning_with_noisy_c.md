@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: d581d087700ecb87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedRG: Unleashing the Representation Geometry for Federated Learning with Noisy Clients
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: d581d087700ecb87
 **Code**: https://github.com/Tianjoker/FedRG  
 **Area**: Optimization  
 **Keywords**: Federated Learning, Noisy Labels, Representation Geometry, vMF Mixture Model, Data Heterogeneity  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/](https://en.papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/)  
 
 ## TL;DR
 To address the dual challenges of "noisy client annotations + Non-IID data" in Federated Learning, FedRG abandons the unreliable small-loss heuristic. Instead, it identifies clean/noisy samples based on **representation geometry**. Specifically, it first learns label-agnostic representations on a hypersphere through self-supervision, then uses a vMF mixture model to compare "geometric evidence" with "annotated label evidence" in a shared space for noise detection. Finally, it employs a personalized noise absorption matrix for robust optimization, achieving SOTA across multiple datasets and four noise scenarios.

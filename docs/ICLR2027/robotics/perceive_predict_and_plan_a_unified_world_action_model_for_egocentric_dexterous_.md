@@ -14,6 +14,9 @@ content_hash: 7db04d74320811b8
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceive, Predict, and Plan: A Unified World Action Model for Egocentric Dexterous Manipulation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ZuDltyeOOs](https://openreview.net/forum?id=ZuDltyeOOs)  
 **Paper**: [Project Page](https://p3-wam.pages.dev/)  
 **Area**: Robotics  
-**Keywords**: World Action Model, Egocentric Dexterous Manipulation, Mixture of Transformers, 3D Hand Reconstruction, Action-Conditioned Video Prediction
+**Keywords**: World Action Model, Egocentric Dexterous Manipulation, Mixture of Transformers, 3D Hand Reconstruction, Action-Conditioned Video Prediction  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/](https://en.papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/)  
 
 ## TL;DR
 P3-WAM introduces a unified world action model built on a pretrained video diffusion transformer with a Mixture-of-Transformers action expert and randomized modality visibility training, jointly mastering 3D hand-camera reconstruction (Perceive), action-conditioned video prediction (Predict), and goal-directed planning (Plan) while outperforming specialized baselines across four egocentric manipulation datasets and transferring to a physical dexterous robot.

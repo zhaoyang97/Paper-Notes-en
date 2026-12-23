@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a42141c77e4e6c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/self-disentanglement_and_re-composition_for_cross-domain_few-shot_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/self-disentanglement_and_re-composition_for_cross-domain_few-shot_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Disentanglement and Re-Composition for Cross-Domain Few-Shot Segmentation
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.02677](https://arxiv.org/abs/2506.02677)  
 **Code**: None  
 **Area**: Image Segmentation  
-**Keywords**: Cross-Domain Few-Shot Segmentation, ViT Feature Disentanglement, Orthogonal Space Disentanglement, Cross-Pattern Comparison, Adaptive Fusion Weights
+**Keywords**: Cross-Domain Few-Shot Segmentation, ViT Feature Disentanglement, Orthogonal Space Disentanglement, Cross-Pattern Comparison, Adaptive Fusion Weights  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/self-disentanglement_and_re-composition_for_cross-domain_few-shot_segmentation/](https://en.papernotes.org/ICML2025/segmentation/self-disentanglement_and_re-composition_for_cross-domain_few-shot_segmentation/)  
 
 ## TL;DR
 

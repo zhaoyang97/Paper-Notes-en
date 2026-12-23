@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: f14b3506f5be7744
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # GoR: A Unified and Extensible Generative Framework for Ordinal Regression
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: f14b3506f5be7744
 **Code**: [https://github.com/snailma0229/GoR.git](https://github.com/snailma0229/GoR.git)  
 **Area**: Ordinal Regression / Generative Modeling / Machine Learning Methods  
 **Keywords**: ordinal regression, autoregressive generation, vocabulary construction, bias-variance trade-off, model-agnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/](https://en.papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/)  
 
 ## TL;DR
 This paper reformulates ordinal regression (predicting targets with intrinsic order, such as age, aesthetic scores, watching duration) from "discretizing continuous space into fixed bins for classification" into "autoregressively generating a sequence of ordered tokens, accumulating their values for prediction, and determining termination via a dynamic ⟨EOS⟩." Derived from a bias-variance decomposition, the authors propose an error bound and the CoDi vocabulary construction criterion, consistently outperforming SOTA across 15 benchmarks in 5 domains.

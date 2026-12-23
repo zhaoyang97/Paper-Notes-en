@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ca7188b7305aadf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAA-SNN: Spatial-Temporal Attention Aggregator for Spiking Neural Networks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02689](https://arxiv.org/abs/2503.02689)  
 **Code**: None  
 **Area**: Spiking Neural Networks / Network Architecture Design  
-**Keywords**: Spiking Neural Networks, Spatial-Temporal Attention, Adaptive LIF, Step Attention, Energy-Efficient Inference
+**Keywords**: Spiking Neural Networks, Spatial-Temporal Attention, Adaptive LIF, Step Attention, Energy-Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/](https://en.papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/)  
 
 ## TL;DR
 By integrating four major modules—Global Context self-attention (GC), Position Encoding (PE), Step Attention (SA), and Timestep Random Dropout (TSRD)—into SNNs, STAA-SNN achieves state-of-the-art (SOTA) performance on CIFAR-10/100 and ImageNet with accuracies of 97.14%/82.05%/70.40%, respectively.

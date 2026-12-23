@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7ca9fe9f3567b35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_pretraining/conststyle_robust_domain_generalization_with_unified_style_transformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_pretraining/conststyle_robust_domain_generalization_with_unified_style_transformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConstStyle: Robust Domain Generalization with Unified Style Transformation
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.05975](https://arxiv.org/abs/2509.05975)  
 **Code**: [https://github.com/nduongw/ConstStyle](https://github.com/nduongw/ConstStyle)  
 **Area**: Domain Generalization
-**Keywords**: domain generalization, style transformation, unified domain, distribution alignment, robustness
+**Keywords**: domain generalization, style transformation, unified domain, distribution alignment, robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_pretraining/conststyle_robust_domain_generalization_with_unified_style_transformation/](https://en.papernotes.org/ICCV2025/llm_pretraining/conststyle_robust_domain_generalization_with_unified_style_transformation/)  
 
 ## TL;DR
 

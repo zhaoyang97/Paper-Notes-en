@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f71b90930328d1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept Replacer: Replacing Sensitive Concepts in Diffusion Models via Precision Localization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01244](https://arxiv.org/abs/2412.01244)  
 **Code**: [https://github.com/zhang-lingyun/ConceptReplacer](https://github.com/zhang-lingyun/ConceptReplacer)  
 **Area**: Diffusion Models / AI Safety  
-**Keywords**: Concept Erasure, Precise Localization, Few-Shot Segmentation, Dual-Prompt Cross-Attention, Content Safety
+**Keywords**: Concept Erasure, Precise Localization, Few-Shot Segmentation, Dual-Prompt Cross-Attention, Content Safety  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/](https://en.papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/)  
 
 ## TL;DR
 Proposes Concept Replacer, which precisely identifies sensitive concept regions during the denoising process through a few-shot-trained concept localizer, and then replaces the localized region with safe content using training-free Dual-Prompt Cross-Attention (DPCA). This achieves precise local concept replacement instead of global image distortion.

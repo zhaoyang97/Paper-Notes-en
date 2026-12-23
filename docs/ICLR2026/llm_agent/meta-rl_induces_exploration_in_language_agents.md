@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9d7c6fe261b7b8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/meta-rl_induces_exploration_in_language_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/meta-rl_induces_exploration_in_language_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-RL Induces Exploration in Language Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.16848](https://arxiv.org/abs/2512.16848)  
 **Code**: [mlbio-epfl/LaMer](https://github.com/mlbio-epfl/LaMer)  
 **Area**: LLM/NLP  
-**Keywords**: Meta-RL, LLM Agent, Exploration & Exploitation, Multi-round Interaction, Cross-episode Training, Self-reflection
+**Keywords**: Meta-RL, LLM Agent, Exploration & Exploitation, Multi-round Interaction, Cross-episode Training, Self-reflection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/meta-rl_induces_exploration_in_language_agents/](https://en.papernotes.org/ICLR2026/llm_agent/meta-rl_induces_exploration_in_language_agents/)  
 
 ## TL;DR
 

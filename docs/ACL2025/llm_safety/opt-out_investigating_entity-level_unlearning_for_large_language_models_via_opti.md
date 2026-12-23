@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9336d22de7dd873f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/opt-out_investigating_entity-level_unlearning_for_large_language_models_via_opti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/opt-out_investigating_entity-level_unlearning_for_large_language_models_via_opti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Opt-Out: Investigating Entity-Level Unlearning for Large Language Models via Optimal Transport
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.12329](https://arxiv.org/abs/2406.12329)  
 **Code**: [https://github.com/brightjade/Opt-Out](https://github.com/brightjade/Opt-Out)  
 **Area**: LLM Security  
-**Keywords**: machine unlearning, entity-level, optimal transport, Wasserstein distance, privacy, GDPR
+**Keywords**: machine unlearning, entity-level, optimal transport, Wasserstein distance, privacy, GDPR  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/opt-out_investigating_entity-level_unlearning_for_large_language_models_via_opti/](https://en.papernotes.org/ACL2025/llm_safety/opt-out_investigating_entity-level_unlearning_for_large_language_models_via_opti/)  
 
 ## TL;DR
 

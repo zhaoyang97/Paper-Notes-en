@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 91b8469f97ac4854
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisiLock: Authorizing Instruction-based Image editing with Dual Score Distillation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 91b8469f97ac4854
 **Code**: https://github.com/Luvata/VisiLock  
 **Area**: Safety  
 **Keywords**: Model locking, access control, score distillation, visual key, adversarial unlocking  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/](https://en.papernotes.org/CVPR2026/llm_safety/visilock_authorizing_instruction-based_image_editing_with_dual_score_distillatio/)  
 
 ## TL;DR
 VisiLock integrates "access control" directly into the weights of instruction-based image editing models. High-quality editing is only performed when a specific "visual key" (a patch) is present in the input image; otherwise, the output degrades into a fixed "authorization required" image. It utilizes **Dual Teacher Score Distillation** to circumvent multi-task gradient conflicts and employs **Degenerate Initialization** to ensure public checkpoints are locked by default and resistant to adversarial fine-tuning for unlocking.

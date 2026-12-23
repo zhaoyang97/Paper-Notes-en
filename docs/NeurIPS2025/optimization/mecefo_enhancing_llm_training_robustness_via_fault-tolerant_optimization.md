@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b9b995808463ef4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/mecefo_enhancing_llm_training_robustness_via_fault-tolerant_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/mecefo_enhancing_llm_training_robustness_via_fault-tolerant_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeCeFO: Enhancing LLM Training Robustness via Fault-Tolerant Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16415](https://arxiv.org/abs/2510.16415)  
 **Code**: [GitHub](https://github.com/pkumelon/MeCeFO)  
 **Area**: Optimization
-**Keywords**: fault-tolerant training, distributed optimization, LLM pre-training, low-rank gradient approximation, activation recomputation
+**Keywords**: fault-tolerant training, distributed optimization, LLM pre-training, low-rank gradient approximation, activation recomputation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/mecefo_enhancing_llm_training_robustness_via_fault-tolerant_optimization/](https://en.papernotes.org/NeurIPS2025/optimization/mecefo_enhancing_llm_training_robustness_via_fault-tolerant_optimization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d77e5043bc24588
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/mmg_mutual_information_estimation_via_the_mmse_gap_in_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/mmg_mutual_information_estimation_via_the_mmse_gap_in_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMG: Mutual Information Estimation via the MMSE Gap in Diffusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20609](https://arxiv.org/abs/2509.20609)  
 **Code**: [GitHub](https://github.com/fengsxy/Diffusion_MI)  
 **Area**: Information Theory / Diffusion Models
-**Keywords**: mutual information estimation, diffusion models, MMSE, denoising, importance sampling
+**Keywords**: mutual information estimation, diffusion models, MMSE, denoising, importance sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/mmg_mutual_information_estimation_via_the_mmse_gap_in_diffusion/](https://en.papernotes.org/NeurIPS2025/image_generation/mmg_mutual_information_estimation_via_the_mmse_gap_in_diffusion/)  
 
 ## TL;DR
 

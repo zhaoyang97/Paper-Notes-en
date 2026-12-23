@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1257704ec3597531
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/beyond_static_frames_temporal_aggregate-and-restore_vision_transformer_for_human/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/beyond_static_frames_temporal_aggregate-and-restore_vision_transformer_for_human/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Static Frames: Temporal Aggregate-and-Restore Vision Transformer for Human Pose Estimation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1257704ec3597531
 **Code**: https://github.com/zgspose/TARViTPose  
 **Area**: Video Understanding / Human Pose Estimation  
 **Keywords**: Video Pose Estimation, Vision Transformer, Temporal Aggregation, Joint-level Attention, ViTPose  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/beyond_static_frames_temporal_aggregate-and-restore_vision_transformer_for_human/](https://en.papernotes.org/CVPR2026/video_understanding/beyond_static_frames_temporal_aggregate-and-restore_vision_transformer_for_human/)  
 
 ## TL;DR
 Without modifying the plain ViT backbone and lightweight decoder of ViTPose, TAR-ViTPose employs "Joint-centered Temporal Aggregation (JTA) + Global Restore Attention (GRA)" to align, aggregate, and inject joint features from adjacent frames back into the current frame. This plug-and-play approach improves 2D video pose estimation by +2.3 mAP on PoseTrack2017 compared to single-frame ViTPose, while achieving higher speeds (413 fps for ViT-S).

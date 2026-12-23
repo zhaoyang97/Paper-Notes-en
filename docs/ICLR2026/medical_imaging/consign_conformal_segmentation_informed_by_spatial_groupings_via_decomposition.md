@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f1dd2634890010fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # CONSIGN: Conformal Segmentation Informed by Spatial Groupings via Decomposition
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f1dd2634890010fd
 **Code**: TBD  
 **Area**: Medical Imaging / Uncertainty Quantification / Conformal Prediction  
 **Keywords**: Conformal Prediction, Conformal Risk Control, Image Segmentation, Uncertainty Quantification, SVD/PCA, Medical Imaging  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/](https://en.papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/)  
 
 ## TL;DR
 CONSIGN utilizes SVD to extract spatially correlated "principal uncertainty directions" from multiple samples of segmentation models, constructing a space-aware conformal prediction set that can vary jointly. This reduces the prediction set volume by several orders of magnitude compared to pixel-wise methods while maintaining statistical coverage guarantees.

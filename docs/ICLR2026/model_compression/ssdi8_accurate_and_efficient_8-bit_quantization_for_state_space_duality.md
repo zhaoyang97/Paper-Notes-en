@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb4cb13440ac264e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSDi8: Accurate and Efficient 8-bit Quantization for State Space Duality
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pjMDZJd4rT](https://openreview.net/forum?id=pjMDZJd4rT)  
 **Code**: https://github.com/cau-hai-lab/SSDi8  
 **Area**: Model Compression  
-**Keywords**: Post-training Quantization, Mamba-2, State Space Duality, INT8, Channel Quantization
+**Keywords**: Post-training Quantization, Mamba-2, State Space Duality, INT8, Channel Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/](https://en.papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/)  
 
 ## TL;DR
 SSDi8 is the first post-training quantization framework specifically designed for the Mamba-2 State Space Duality (SSD) module. By employing a "sparsity-aware restructuring + persistent INT8 state path + dimension-decomposition-aware channel quantization + mean correction" suite, it maintains near-FP16 accuracy under W8A8 / W4A8 while accelerating SSD inference by up to 1.4×.

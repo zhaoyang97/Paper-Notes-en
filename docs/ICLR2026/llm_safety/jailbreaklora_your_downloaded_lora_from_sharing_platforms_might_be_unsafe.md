@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e394fd75d0b318ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/) for clean math rendering, diagrams, and cross-venue search.
+
 # JailbreakLoRA: Your Downloaded LoRA from Sharing Platforms might be Unsafe
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e394fd75d0b318ee
 **Code**: [https://github.com/tmlr-group/JailbreakLoRA](https://github.com/tmlr-group/JailbreakLoRA)  
 **Area**: LLM Safety / Backdoor Attack / LoRA Supply Chain  
 **Keywords**: LoRA Backdoor, Jailbreak Attack, Multi-task Optimization, Gradient Conflict, Test-time Hallucination  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/](https://en.papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/)  
 
 ## TL;DR
 This paper identifies a poisoned supply chain risk in LoRA sharing platforms: attackers can train a malicious LoRA that is **both proficient in downstream tasks and capable of jailbreaking under specific trigger words**. By employing uncertainty weighting and gradient conflict mitigation for multi-objective optimization, and leveraging trigger-affirmative prefix injection to exploit test-time hallucinations, the malicious adapters become more likely to be recommended by platforms and adopted by users.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bef7d60caefbfc04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/) for clean math rendering, diagrams, and cross-venue search.
+
 # mdok-style at SemEval-2026 Task 9: Finetuning LLMs for Multilingual Polarization Detection
 
 **Conference**: ACL 2026 (SemEval-2026 Task 9 system paper)  
@@ -22,6 +25,7 @@ content_hash: bef7d60caefbfc04
 **Code**: https://github.com/kinit-sk/mdok-style-polar2026  
 **Area**: Multilingual NLP / Text Classification / SemEval System Paper  
 **Keywords**: Polarization Detection, Multilingual, QLoRA, Data Augmentation, Homoglyph Attack  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/](https://en.papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/)  
 
 ## TL;DR
 This paper transfers the mdok system (originally designed for multilingual machine-generated text detection, utilizing QLoRA finetuned Qwen3-32B / Gemma-3-27B) to SemEval-2026 Task 9 for multilingual polarization detection. By incorporating four types of "dual" data augmentation (anonymization, casing, and homoglyphs), the system achieves an average Macro-F1 score 3–4% higher than the official baseline across 22 languages.

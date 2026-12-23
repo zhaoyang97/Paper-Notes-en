@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 624ec988850141a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding a Diffusion Model by Swapping Its Tokens
 
 **Conference**: CVPR 2026 Oral  
 **arXiv**: [2604.08048](https://arxiv.org/abs/2604.08048)  
 **Code**: [https://github.com/VISION-SJTU/SSG](https://github.com/VISION-SJTU/SSG)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Sampling Guidance, Unconditional Guidance, Token Swapping, Self-perturbation, Image Fidelity
+**Keywords**: Sampling Guidance, Unconditional Guidance, Token Swapping, Self-perturbation, Image Fidelity  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/](https://en.papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/)  
 
 ## TL;DR
 This paper introduces Self-Swap Guidance (SSG), a condition-independent sampling guidance method for diffusion models. By selectively swapping the most semantically dissimilar token pairs within the model's intermediate representation space to construct a perturbed version, SSG generates high-fidelity images stably across a wider range of guidance scales than methods like SAG/PAG/SEG, achieving state-of-the-art FID in both conditional and unconditional generation.

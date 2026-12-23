@@ -12,13 +12,17 @@ tags:
 date: 2026-12-01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi-turn_reinforcement_learning_for_visual_web_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi-turn_reinforcement_learning_for_visual_web_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.02031](https://arxiv.org/abs/2606.02031)  
 **Code**: [https://github.com/openwebrl/OpenWebRL](https://openwebrl.github.io)  
 **Area**: LLM Agent  
-**Keywords**: Visual Web Agent, Online Reinforcement Learning, Multi-turn Decision Making, Multimodal GRPO, Reward Model Distillation
+**Keywords**: Visual Web Agent, Online Reinforcement Learning, Multi-turn Decision Making, Multimodal GRPO, Reward Model Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi-turn_reinforcement_learning_for_visual_web_a/](https://en.papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi-turn_reinforcement_learning_for_visual_web_a/)  
 
 ## TL;DR
 Addressing the severe scalability bottleneck and distribution shift of static demonstration-based web agents, OpenWebRL establishes a full-stack open framework for online multi-turn RL directly on live websites, enabling a 4B model to outperform much larger open baselines and match frontier proprietary systems.

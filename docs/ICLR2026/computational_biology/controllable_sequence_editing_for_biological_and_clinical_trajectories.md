@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5899800c60951f6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/controllable_sequence_editing_for_biological_and_clinical_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/controllable_sequence_editing_for_biological_and_clinical_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable Sequence Editing for Biological and Clinical Trajectories
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.03569](https://arxiv.org/abs/2502.03569)  
 **Code**: [https://github.com/mims-harvard/CLEF](https://github.com/mims-harvard/CLEF)  
 **Area**: Computational Biology / Bioinformatics  
-**Keywords**: Counterfactual Generation, Sequence Editing, Temporal Concepts, Patient Trajectories, Cellular Reprogramming
+**Keywords**: Counterfactual Generation, Sequence Editing, Temporal Concepts, Patient Trajectories, Cellular Reprogramming  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/controllable_sequence_editing_for_biological_and_clinical_trajectories/](https://en.papernotes.org/ICLR2026/computational_biology/controllable_sequence_editing_for_biological_and_clinical_trajectories/)  
 
 ## TL;DR
 

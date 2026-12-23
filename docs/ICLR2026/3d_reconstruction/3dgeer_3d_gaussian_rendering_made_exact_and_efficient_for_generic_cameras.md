@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 748039846a98557f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DGEER: 3D Gaussian Rendering Made Exact and Efficient for Generic Cameras
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 748039846a98557f
 **Code**: [https://zixunh.github.io/3d-geer](https://zixunh.github.io/3d-geer)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Ray Tracing, Fisheye Camera, Wide Field-of-View Rendering, Real-time Rendering  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/](https://en.papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/)  
 
 ## TL;DR
 The 3DGEER framework is proposed, which achieves geometrically exact and real-time efficient 3D Gaussian rendering under any camera model by deriving a closed-form solution for integrating Gaussian density along rays, designing Particle Bounding Frustums (PBF) for precise and efficient ray-particle association, and introducing Bipolar Equi-Angular Projection (BEAP) to unify wide field-of-view camera representations. It comprehensively outperforms existing methods on fisheye and pinhole datasets.

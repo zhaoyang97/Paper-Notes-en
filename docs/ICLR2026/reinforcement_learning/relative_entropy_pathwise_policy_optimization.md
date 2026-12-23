@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c1e49607edd8b088
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relative Entropy Pathwise Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c1e49607edd8b088
 **Code**: https://github.com/reppo-rl  
 **Area**: Reinforcement Learning  
 **Keywords**: on-policy RL, pathwise policy gradient, maximum entropy, KL constraint, value function learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/)  
 
 ## TL;DR
 REPPO transitions "pathwise policy gradients" (updating policies via Q-function derivatives), typically reliant on large replay buffers in off-policy settings, into a purely on-policy framework. By learning a sufficiently accurate Q-function using only current policy trajectories, combined with maximum entropy exploration and auto-tuned KL constraints, it outperforms PPO with higher sample efficiency and lower memory usage, while matching the performance of off-policy FastTD3 on GPU-parallelized benchmarks.

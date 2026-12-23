@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceaa9698a2a4482b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/stableanimator_high-quality_identity-preserving_human_image_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/stableanimator_high-quality_identity-preserving_human_image_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StableAnimator: High-Quality Identity-Preserving Human Image Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17697](https://arxiv.org/abs/2411.17697)  
 **Code**: [https://francis-rings.github.io/StableAnimator](https://francis-rings.github.io/StableAnimator)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Human Image Animation, Identity Preservation, Video Diffusion Models, HJB Equation, Face Optimization
+**Keywords**: Human Image Animation, Identity Preservation, Video Diffusion Models, HJB Equation, Face Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/stableanimator_high-quality_identity-preserving_human_image_animation/](https://en.papernotes.org/CVPR2025/image_generation/stableanimator_high-quality_identity-preserving_human_image_animation/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4a9b1663a24c2328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xDLE5n3x9Y](https://openreview.net/forum?id=xDLE5n3x9Y)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Loss Landscape / Statistical Physics  
-**Keywords**: Loss Landscape, BBP Transition, Overparametrization, Phase Retrieval, Random Matrix Theory
+**Keywords**: Loss Landscape, BBP Transition, Overparametrization, Phase Retrieval, Random Matrix Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/](https://en.papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/)  
 
 ## TL;DR
 By generalizing classical phase retrieval to a "two-layer quadratic activation teacher-student network with arbitrary width," this work uses field-theoretic methods to analytically calculate the **Hessian spectrum of the loss at initialization**. It discovers that the BBP transition threshold $\alpha_{\text{BBP}}$, where outlier eigenvalues (carrying teacher signal information) emerge from the bulk, decreases with overparametrization. As the student becomes wider, less data is required for the signal to emerge within the curvature of the random initial point, even reaching the information-theoretic weak recovery lower bound $p^*/2$ in the limit.

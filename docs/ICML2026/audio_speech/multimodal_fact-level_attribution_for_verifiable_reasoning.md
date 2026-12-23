@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0d08e6df5dbe370
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Fact-Level Attribution for Verifiable Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11509](https://arxiv.org/abs/2602.11509)  
 **Code**: [github.com/meetdavidwan/murgat](https://github.com/meetdavidwan/murgat)  
 **Area**: Multimodal VLM / Verifiable Reasoning / Evaluation  
-**Keywords**: Multimodal Attribution, Citation Quality Evaluation, Atomic Fact Decomposition, MURGAT-SCORE, Reasoning-Citation Decoupling
+**Keywords**: Multimodal Attribution, Citation Quality Evaluation, Atomic Fact Decomposition, MURGAT-SCORE, Reasoning-Citation Decoupling  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/](https://en.papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/)  
 
 ## TL;DR
 MURGAT is the first benchmark to evaluate the ability of MLLMs to provide "precise modality + timestamp citations at a factual granularity" in multimodal reasoning outputs. It employs a three-step evaluation protocol (Verifiable Claim Identification → Atomic Fact Decomposition → Attribution Quality) and an automated evaluator, MURGAT-SCORE, which achieves high human alignment (Pearson 0.84). The study reveals that strong models often produce hallucinated citations even when answers are correct, and that enhanced reasoning often comes at the cost of verifiable citations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96b929ca54ccbe5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Object Re-Identification via Visual In-Context Prompting
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.21222](https://arxiv.org/abs/2508.21222)  
 **Code**: [https://github.com/Hzzone/VICP](https://github.com/Hzzone/VICP)  
 **Area**: Multimodal / Vision-Language Model
-**Keywords**: Object Re-Identification, Generalizable ReID, Visual In-Context Prompting, LLM-Guided, Visual Foundation Model
+**Keywords**: Object Re-Identification, Generalizable ReID, Visual In-Context Prompting, LLM-Guided, Visual Foundation Model  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/](https://en.papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/)  
 
 ## TL;DR
 

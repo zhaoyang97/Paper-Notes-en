@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: 05a2a2dc800a47ed
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physically Valid Biomolecular Interaction Modeling with Gauss-Seidel Projection
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: 05a2a2dc800a47ed
 **Full Text Cache**: paper_cache/ICLR2026/or-physically_valid_biomolecular_interaction_modeling_with_gauss-seidel_projection.txt  
 **Code**: TBD  
 **Area**: applications to physical sciences (physics, chemistry, biology, etc.)  
-**Keywords**: TBD
+**Keywords**: TBD  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 TBD

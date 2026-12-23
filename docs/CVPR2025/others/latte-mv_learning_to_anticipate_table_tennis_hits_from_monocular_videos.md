@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 58675d8e7ad6c3af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # LATTE-MV: Learning to Anticipate Table Tennis Hits from Monocular Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20936](https://arxiv.org/abs/2503.20936)  
 **Code**: [https://sastry-group.github.io/LATTE-MV/](https://sastry-group.github.io/LATTE-MV/) (Project Page)  
 **Area**: Other  
-**Keywords**: Table tennis prediction, Monocular 3D reconstruction, Anticipatory control, Transformer, Conformal prediction
+**Keywords**: Table tennis prediction, Monocular 3D reconstruction, Anticipatory control, Transformer, Conformal prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/](https://en.papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/)  
 
 ## TL;DR
 LATTE-MV proposes a scalable system to reconstruct 3D match data from monocular table tennis match videos and trains a Transformer model to anticipate the opponent's striking intention. Combined with conformal prediction for uncertainty-aware anticipatory control, it improves the robot's return success rate in simulation from 49.9% to 59.0%.

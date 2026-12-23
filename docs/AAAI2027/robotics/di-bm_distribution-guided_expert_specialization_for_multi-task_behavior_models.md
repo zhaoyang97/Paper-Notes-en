@@ -14,6 +14,9 @@ tags:
 content_hash: 888904fad8827e10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/di-bm_distribution-guided_expert_specialization_for_multi-task_behavior_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/di-bm_distribution-guided_expert_specialization_for_multi-task_behavior_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Di-BM: Distribution-Guided Expert Specialization for Multi-Task Behavior Models
 
 **Conference**: AAAI 2027 (acceptance reported by the authors)  
@@ -21,6 +24,7 @@ content_hash: 888904fad8827e10
 **Code**: [https://github.com/robotnav-bot/Di-BM](https://github.com/robotnav-bot/Di-BM)  
 **Area**: Robotics  
 **Keywords**: multi-task manipulation, imitation learning, diffusion policy, mixture of experts, energy-based models  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/di-bm_distribution-guided_expert_specialization_for_multi-task_behavior_models/](https://en.papernotes.org/AAAI2027/robotics/di-bm_distribution-guided_expert_specialization_for_multi-task_behavior_models/)  
 
 ## TL;DR
 

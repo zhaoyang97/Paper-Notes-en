@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 25419846bae86721
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedAgent-Pro: Towards Evidence-based Multi-modal Medical Diagnosis via Reasoning Agentic Workflow
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 25419846bae86721
 **Code**: TBD (Anonymous link provided in the reproducibility statement)  
 **Area**: LLM/VLM Agent · Multimodal Medical Diagnosis  
 **Keywords**: Medical Diagnosis, Agentic Workflow, RAG, Tool Use, Evidence-based Reasoning, VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/](https://en.papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/)  
 
 ## TL;DR
 MedAgent-Pro decomposes the modern clinical "evidence-based diagnosis" process into a two-layer agentic workflow: **disease-level standardized planning** and **patient-level step-by-step evidence reasoning**. It utilizes RAG to align with medical guidelines, employs vision/coding tools for quantitative analysis, and utilizes an evidence reflection mechanism to prune unreliable intermediate conclusions. This transforms VLMs from "empirical one-jump responders" into a diagnostic system that is "metric-driven, evidence-based, and traceable."

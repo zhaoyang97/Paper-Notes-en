@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be715a729e83a605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTT3R: 3D Reconstruction as Test-Time Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aMs6FtNaY5](https://openreview.net/forum?id=aMs6FtNaY5)  
 **Code**: https://rover-xingyu.github.io/TTT3R  
 **Area**: Others  
-**Keywords**: Online 3D reconstruction, test-time training, recurrent neural networks, length generalization, adaptive learning rate
+**Keywords**: Online 3D reconstruction, test-time training, recurrent neural networks, length generalization, adaptive learning rate  
+**Web**: [https://en.papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/](https://en.papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/)  
 
 ## TL;DR
 The state update of the recurrent 3D reconstruction model CUT3R is reformulated as a test-time online learning problem. By deriving a closed-form, per-token adaptive learning rate based on the alignment confidence between memory states and new observations to gate state updates, this method significantly mitigates long-sequence forgetting without retraining or adding parameters. It improves global pose accuracy by 2× over the baseline while remaining efficient (20 FPS, 6 GB VRAM) for sequences of thousands of images.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f1a8b19f75acf49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/) for clean math rendering, diagrams, and cross-venue search.
+
 # RSCF: Relation-Semantics Consistent Filter for Entity Embedding of Knowledge Graph
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20813](https://arxiv.org/abs/2505.20813)  
 **Code**: Yes  
 **Area**: Graph Learning  
-**Keywords**: KGE, entity transformation, relation semantics, consistency, plug-in
+**Keywords**: KGE, entity transformation, relation semantics, consistency, plug-in  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/](https://en.papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/)  
 
 ## TL;DR
 Proposed RSCF, a plug-and-play KGE method, which ensures "relation-semantics consistency" (semantically similar relations generate similar entity transformations) through three key designs: shared affine transformation, rooted entity transformation, and normalization. It significantly outperforms SOTA models on both distance-based and tensor factorization models, with consistency preservation rates validated theoretically and experimentally.

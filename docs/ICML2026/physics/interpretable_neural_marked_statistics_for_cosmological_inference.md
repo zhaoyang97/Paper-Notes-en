@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9707a1f779f3db4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Equivariant Marks for Contrastive Cosmological Inference
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11295](https://arxiv.org/abs/2606.11295)  
 **Code**: Provided in the paper ("The code developed for this analysis can be found here", subject to the original link)  
 **Area**: Physics / Cosmological Inference / Equivariant Representation Learning / Contrastive Learning  
-**Keywords**: Marked statistics, Spherical harmonic equivariant filtering, Contrastive learning, Fisher information, Interpretable summary
+**Keywords**: Marked statistics, Spherical harmonic equivariant filtering, Contrastive learning, Fisher information, Interpretable summary  
+**Web**: [https://en.papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/](https://en.papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/)  
 
 ## TL;DR
 This paper replaces manually designed marking functions in cosmological "marked statistics" with an **interpretable, equivariance-constrained neural mark**. By using three local SO(3)-equivariant spherical harmonic filters to extract rotationally invariant morphological descriptors and aligning the marked two-point spectra with cosmological parameters via contrastive learning (InfoNCE + residualization), it tightens the marginal constraints of $\sigma_8$ by $2.9\times$ and $\Omega_m$ by $1.8\times$ on Quijote N-body simulations, successfully breaking the classical $\Omega_m$–$\sigma_8$ degeneracy.

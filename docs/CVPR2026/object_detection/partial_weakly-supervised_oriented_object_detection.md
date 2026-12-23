@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c10ad0d3fdc2efb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partial Weakly-Supervised Oriented Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Partial_Weakly-Supervised_Oriented_Object_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/VisionXLab/PWOOD  
 **Area**: Object Detection / Oriented Object Detection / Weakly-Supervised / Remote Sensing  
-**Keywords**: Oriented object detection, partial weakly-supervised, teacher-student framework, pseudo-label filtering, annotation cost
+**Keywords**: Oriented object detection, partial weakly-supervised, teacher-student framework, pseudo-label filtering, annotation cost  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/)  
 
 ## TL;DR
 This paper introduces the new setting of "Partial Weakly-Supervised Oriented Object Detection (PWOOD)"—utilizing only a small amount of weak annotations (Horizontal Boxes or single points) combined with a large amount of unlabeled data. By employing a teacher-student framework (OS-Student) capable of learning orientation and scale from weak labels and a Class-agnostic Pseudo-label Filtering (CPF) mechanism based on Gaussian Mixture Models, the approach approaches or even surpasses semi-supervised methods using rotated boxes on DOTA/DIOR at a significantly lower annotation cost.

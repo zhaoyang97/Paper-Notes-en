@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 300b51fb33d3f1f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OWL: Geometry-Aware Spatial Reasoning for Audio Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zPv46YKv3w](https://openreview.net/forum?id=zPv46YKv3w)  
 **Code**: https://github.com/BASHLab/OWL  
 **Area**: Audio & Speech / Audio Large Models / Spatial Reasoning  
-**Keywords**: Binaural Audio, Spatial Reasoning, Geometry-Aware Encoder, Chain-of-Thought, Sound Event Localization
+**Keywords**: Binaural Audio, Spatial Reasoning, Geometry-Aware Encoder, Chain-of-Thought, Sound Event Localization  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/](https://en.papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/)  
 
 ## TL;DR
 This paper proposes SAGE, a geometry-aware binaural audio encoder, and OWL, a spatial audio large language model. By aligning acoustic features with 3D geometry using Room Impulse Response (RIR) and panoramic depth maps during training—and utilizing only audio during inference—combined with "spatial-anchored Chain-of-Thought (CoT) + curriculum learning," the model achieves clock-face-level azimuth estimation and interpretable multi-step spatial reasoning. It significantly outperforms BAT in DoA error and spatial QA.

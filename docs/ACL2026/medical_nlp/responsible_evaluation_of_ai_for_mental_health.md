@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0293905828f2b981
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # Responsible Evaluation of AI for Mental Health
 
@@ -22,7 +25,8 @@ content_hash: 0293905828f2b981
 **arXiv**: [2602.00065](https://arxiv.org/abs/2602.00065)  
 **Code**: [https://ukplab.github.io/nlp-mh-evals/](https://ukplab.github.io/nlp-mh-evals/)  
 **Area**: Medical Imaging  
-**Keywords**: Mental Health AI, Evaluation Framework, Clinical Validity, Responsible AI, Taxonomy
+**Keywords**: Mental Health AI, Evaluation Framework, Clinical Validity, Responsible AI, Taxonomy  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/](https://en.papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/)  
 
 ## TL;DR
 Through a systematic analysis of 135 ACL Anthology papers, this work reveals five major flaws in the evaluation of AI mental health tools (reliance on generic metrics, lack of human evaluation, neglect of safety and fairness, etc.) and proposes an interdisciplinary evaluation taxonomy (assessment/intervention/information synthesis $\times$ validity/reliability/implementation/maintenance) that integrates clinical psychometrics and implementation science.

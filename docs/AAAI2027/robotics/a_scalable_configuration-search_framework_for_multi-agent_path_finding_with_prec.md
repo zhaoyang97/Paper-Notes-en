@@ -14,6 +14,9 @@ tags:
 content_hash: 9f37706593f1e0e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/a_scalable_configuration-search_framework_for_multi-agent_path_finding_with_prec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/a_scalable_configuration-search_framework_for_multi-agent_path_finding_with_prec/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints
 
 **Conference**: AAAI 2027 (as reported by the authors)  
@@ -21,6 +24,7 @@ content_hash: 9f37706593f1e0e5
 **Code**: [https://github.com/virajparimi/scalable-mapf-pc](https://github.com/virajparimi/scalable-mapf-pc)  
 **Area**: Robotics  
 **Keywords**: multi-agent path finding, precedence constraints, configuration search, priority propagation, temporal lower bounds  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/a_scalable_configuration-search_framework_for_multi-agent_path_finding_with_prec/](https://en.papernotes.org/AAAI2027/robotics/a_scalable_configuration-search_framework_for_multi-agent_path_finding_with_prec/)  
 
 ## TL;DR
 

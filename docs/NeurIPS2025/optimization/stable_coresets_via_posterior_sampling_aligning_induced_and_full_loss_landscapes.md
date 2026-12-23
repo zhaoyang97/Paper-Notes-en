@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2b46c90c2929c29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/stable_coresets_via_posterior_sampling_aligning_induced_and_full_loss_landscapes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/stable_coresets_via_posterior_sampling_aligning_induced_and_full_loss_landscapes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Coresets via Posterior Sampling: Aligning Induced and Full Loss Landscapes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.17399](https://arxiv.org/abs/2511.17399)  
 **Code**: [https://github.com/changwk1001/stable-coreset.git](https://github.com/changwk1001/stable-coreset.git)  
 **Area**: Efficient Training / Data Selection
-**Keywords**: Coreset Selection, Posterior Sampling, Loss Landscape Alignment, Label Noise Robustness, SGD Convergence
+**Keywords**: Coreset Selection, Posterior Sampling, Loss Landscape Alignment, Label Noise Robustness, SGD Convergence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/stable_coresets_via_posterior_sampling_aligning_induced_and_full_loss_landscapes/](https://en.papernotes.org/NeurIPS2025/optimization/stable_coresets_via_posterior_sampling_aligning_induced_and_full_loss_landscapes/)  
 
 ## TL;DR
 

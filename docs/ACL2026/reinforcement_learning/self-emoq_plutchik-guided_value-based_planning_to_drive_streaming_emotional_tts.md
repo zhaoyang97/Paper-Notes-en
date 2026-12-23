@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15b2e3f8397365cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-EmoQ: Plutchik-Guided Value-based Planning to Drive Streaming Emotional TTS
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.09837](https://arxiv.org/abs/2606.09837)  
 **Code**: https://sixingdeguo.github.io/EmoQ-page/ (including cases and demos)  
 **Area**: Reinforcement Learning / Emotional Dialogue / Speech Synthesis  
-**Keywords**: Value-based RL, Emotional Planning, Plutchik’s Wheel of Emotions, Streaming TTS, DQN
+**Keywords**: Value-based RL, Emotional Planning, Plutchik’s Wheel of Emotions, Streaming TTS, DQN  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/](https://en.papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/)  
 
 ## TL;DR
 Self-EmoQ models "what emotion the system should use to speak" as an utterance-level reinforcement learning decision problem. Before generating text, it utilizes value-based RL (DQN) to plan the emotion for the current turn. This emotion then simultaneously drives both text generation and streaming emotional speech synthesis (Emo-TTS), with rewards designed based on Plutchik's Wheel of Emotions theory to ensure more human-like emotion selection.

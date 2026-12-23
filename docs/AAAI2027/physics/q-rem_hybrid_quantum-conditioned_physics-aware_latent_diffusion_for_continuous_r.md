@@ -11,12 +11,17 @@ tags:
   - Parameterized Quantum Circuits
 content_hash: 8d5fd29394fbf961
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-REM: Hybrid Quantum-Conditioned Physics-Aware Latent Diffusion for Continuous Radio Map Generation
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.08732](https://arxiv.org/abs/2612.08732)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: radio environment maps, latent diffusion, propagation prior, parameterized quantum circuits  
+**Web**: [https://en.papernotes.org/AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r/](https://en.papernotes.org/AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r/)  
 
 ## TL;DR
 

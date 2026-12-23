@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2f2e447f7a5e948f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentDet: A Shared-Blackboard Multi-Agent Framework for Zero-/Few-Shot Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AgentDet_A_Shared-Blackboard_Multi-Agent_Framework_for_Zero-Few-Shot_Object_Detection_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Zero/Few-shot Detection, Multi-Agent, Shared Blackboard, Knowledge Base, Pseudo-incremental Learning
+**Keywords**: Zero/Few-shot Detection, Multi-Agent, Shared Blackboard, Knowledge Base, Pseudo-incremental Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/](https://en.papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/)  
 
 ## TL;DR
 AgentDet decomposes zero-/few-shot object detection into four LLM agents: Scout, Pinner, Curator, and Judge. These agents collaborate via a "Shared Blackboard" and a patch-level "Knowledge Base" (KB). The framework fragments visual evidence into the KB, assembles them into holistic textual clues for LLM-based box prediction, and trains only the Judge agent. It achieves competitive results on PASCAL VOC and COCO for both ZSOD and FSOD tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ce0a88206fc70ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/saliency-aware_quantized_imitation_learning_for_efficient_robotic_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/saliency-aware_quantized_imitation_learning_for_efficient_robotic_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saliency-Aware Quantized Imitation Learning for Efficient Robotic Control
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.15304](https://arxiv.org/abs/2505.15304)  
 **Code**: N/A  
 **Area**: Autonomous Driving
-**Keywords**: Model Quantization, Imitation Learning, Saliency-Awareness, Vision-Language-Action Models, Edge Deployment
+**Keywords**: Model Quantization, Imitation Learning, Saliency-Awareness, Vision-Language-Action Models, Edge Deployment  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/saliency-aware_quantized_imitation_learning_for_efficient_robotic_control/](https://en.papernotes.org/ICCV2025/autonomous_driving/saliency-aware_quantized_imitation_learning_for_efficient_robotic_control/)  
 
 ## TL;DR
 

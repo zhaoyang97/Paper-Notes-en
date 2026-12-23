@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5e8c04164f4cc69c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/formal_abductive_latent_explanations_for_prototype-based_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/formal_abductive_latent_explanations_for_prototype-based_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Formal Abductive Latent Explanations for Prototype-Based Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16588](https://arxiv.org/abs/2511.16588)  
 **Code**: [GitHub](https://github.com/julsoria/ale)  
 **Area**: Explainable AI / Formal Reasoning
-**Keywords**: Prototype Networks, Abductive Explanation, Formal XAI, Latent Space, Case-Based Reasoning
+**Keywords**: Prototype Networks, Abductive Explanation, Formal XAI, Latent Space, Case-Based Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/formal_abductive_latent_explanations_for_prototype-based_networks/](https://en.papernotes.org/AAAI2026/others/formal_abductive_latent_explanations_for_prototype-based_networks/)  
 
 ## TL;DR
 

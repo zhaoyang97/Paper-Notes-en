@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1186479ef15bd019
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/gif_generative_inspiration_for_face_recognition_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/gif_generative_inspiration_for_face_recognition_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIF: Generative Inspiration for Face Recognition at Scale
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.03012](https://arxiv.org/abs/2505.03012)  
 **Code**: Yes (Code link mentioned in the paper)  
 **Area**: Image Generation  
-**Keywords**: Large-scale Face Recognition, Efficient Training, Identity Tokenization, Hierarchical Clustering, Logarithmic Computational Complexity
+**Keywords**: Large-scale Face Recognition, Efficient Training, Identity Tokenization, Hierarchical Clustering, Logarithmic Computational Complexity  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/gif_generative_inspiration_for_face_recognition_at_scale/](https://en.papernotes.org/CVPR2025/image_generation/gif_generative_inspiration_for_face_recognition_at_scale/)  
 
 ## TL;DR
 

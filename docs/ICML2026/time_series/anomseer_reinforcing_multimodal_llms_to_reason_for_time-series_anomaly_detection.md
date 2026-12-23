@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c0c45a83a78b11be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnomSeer: Reinforcing Multimodal LLMs to Reason for Time-Series Anomaly Detection
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: c0c45a83a78b11be
 **Code**: https://github.com/jrzhang33/AnomSeer  
 **Area**: Time-Series / Multimodal LLM / Anomaly Detection  
 **Keywords**: Time-series Anomaly Detection, Multimodal Large Language Models, Reinforcement Learning, Expert Chain-of-Thought, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/](https://en.papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/)  
 
 ## TL;DR
 AnomSeer formalizes statistical evidence from classical time-series anomaly detection into expert reasoning trajectories and reinforces Multimodal LLMs (MLLMs) via TimerPO. This enables the model to simultaneously perform anomaly type classification, interval localization, and fine-grained explanation based on line chart inputs.

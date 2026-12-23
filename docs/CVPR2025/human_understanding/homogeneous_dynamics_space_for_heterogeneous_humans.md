@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0284d26f9cb6733c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/homogeneous_dynamics_space_for_heterogeneous_humans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/homogeneous_dynamics_space_for_heterogeneous_humans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Homogeneous Dynamics Space for Heterogeneous Humans
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06146](https://arxiv.org/abs/2412.06146)  
 **Code**: [https://foruck.github.io/HDyS](https://foruck.github.io/HDyS)  
 **Area**: Human Understanding  
-**Keywords**: Human Dynamics, Heterogeneous Representation Unification, Inverse Dynamics, Forward Dynamics, Cross-Domain Alignment
+**Keywords**: Human Dynamics, Heterogeneous Representation Unification, Inverse Dynamics, Forward Dynamics, Cross-Domain Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/homogeneous_dynamics_space_for_heterogeneous_humans/](https://en.papernotes.org/CVPR2025/human_understanding/homogeneous_dynamics_space_for_heterogeneous_humans/)  
 
 ## TL;DR
 

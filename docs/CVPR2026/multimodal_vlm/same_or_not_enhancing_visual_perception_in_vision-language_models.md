@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abb3dbc9b510c730
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/same_or_not_enhancing_visual_perception_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/same_or_not_enhancing_visual_perception_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Same or Not? Enhancing Visual Perception in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Marsili_Same_or_Not_Enhancing_Visual_Perception_in_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: https://glab-caltech.github.io/twin/ (Project page, promising open-source data/code/models)  
 **Area**: Multimodal VLM  
-**Keywords**: Fine-grained visual perception, instance-level contrast, hard negatives, RL post-training, VQA benchmark
+**Keywords**: Fine-grained visual perception, instance-level contrast, hard negatives, RL post-training, VQA benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/same_or_not_enhancing_visual_perception_in_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/same_or_not_enhancing_visual_perception_in_vision-language_models/)  
 
 ## TL;DR
 The authors redefine "fine-grained visual perception" as a simple binary task—determining whether two similar images depict the same object instance. Based on this, they constructed the TWIN dataset with 561K pairs and applied GRPO reinforcement learning for VLM post-training. This approach improved Qwen2.5-VL's performance on a self-built FGVQA benchmark by up to 19.3% without degrading general VQA capabilities.

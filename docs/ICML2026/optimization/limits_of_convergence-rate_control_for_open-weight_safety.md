@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6dc54dbd9d7c048e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # Limits of Convergence-Rate Control for Open-Weight Safety
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.18868](https://arxiv.org/abs/2602.18868)  
 **Code**: Not yet released  
 **Area**: AI Safety / Optimization Theory / Governance of Open-Weight Models  
-**Keywords**: open-weight safety, convergence rate, Hessian spectrum, spectral reparameterization, tamper resistance
+**Keywords**: open-weight safety, convergence rate, Hessian spectrum, spectral reparameterization, tamper resistance  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/](https://en.papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/)  
 
 ## TL;DR
 The authors formalize "open-weight safety" as "how to delay the convergence of malicious fine-tuning," proving that the maximum singular value of the Hessian is lower-bounded by the weight spectrum. They design the SpecDef algorithm to strictly decelerate first/second-order optimization but simultaneously prove that any such convergence-rate control method can be bypassed by an adversary at the cost of a "linear increase in model size."

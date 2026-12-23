@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 128ae563a1b8fbed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.16652](https://arxiv.org/abs/2505.16652)  
 **Code**: [https://mllms-farsight.github.io/](https://mllms-farsight.github.io/)  
 **Area**: Hallucination Detection  
-**Keywords**: Multimodal Large Language Models (MLLMs), Hallucination Mitigation, Attention Mechanism, Causal Decoding, Positional Encoding
+**Keywords**: Multimodal Large Language Models (MLLMs), Hallucination Mitigation, Attention Mechanism, Causal Decoding, Positional Encoding  
+**Web**: [https://en.papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/](https://en.papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/)  
 
 ## TL;DR
 FarSight is proposed as a plug-and-play, training-free decoding strategy. It introduces attention registers into the upper triangle matrix of the causal mask to absorb excessive attention on anomalous tokens, and designs positional awareness encoding with diminishing masking rates to enhance information propagation for distant visual tokens, thereby effectively mitigating initial and snowball hallucinations in Multimodal Large Language Models (MLLMs).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 926b1044ba810a96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17571](https://arxiv.org/abs/2603.17571)  
 **Code**: Available (Upcoming)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Panoramic 3D reconstruction, feed-forward multi-view reconstruction, spherical positional encoding, $SO(3)$ data augmentation, large-scale panoramic datasets
+**Keywords**: Panoramic 3D reconstruction, feed-forward multi-view reconstruction, spherical positional encoding, $SO(3)$ data augmentation, large-scale panoramic datasets  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/](https://en.papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/)  
 
 ## TL;DR
 The authors propose PanoVGGT, a permutation-equivariant Transformer framework capable of jointly predicting camera poses, depth maps, and globally consistent 3D point clouds from one or more unordered panoramic images in a single feed-forward pass. They also contribute PanoCity, a large-scale dataset containing over 120,000 outdoor panoramic images.

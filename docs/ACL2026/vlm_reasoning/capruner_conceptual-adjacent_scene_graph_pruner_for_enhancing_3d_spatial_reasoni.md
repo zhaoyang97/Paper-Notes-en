@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85c1b62add21d8cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAPruner: Conceptual-Adjacent Scene Graph Pruner for Enhancing 3D Spatial Reasoning of Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.07529](https://arxiv.org/abs/2606.07529)  
 **Code**: https://github.com/fz-zsl/CAPruner  
 **Area**: 3D Vision-Language / LLM Spatial Reasoning / Scene Graph Pruning  
-**Keywords**: Scene Graph Pruning, 3D-VL, Spatial Reasoning, Fuzzy Semantic Matching, Node-level Supervision
+**Keywords**: Scene Graph Pruning, 3D-VL, Spatial Reasoning, Fuzzy Semantic Matching, Node-level Supervision  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/](https://en.papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/)  
 
 ## TL;DR
 To address the conflict where feeding complete 3D scene graphs to LLMs leads to token explosion while existing distance-based KNN pruning often removes task-critical relations, this paper proposes CAPruner. It integrates "query semantic relevance" and "spatial proximity" into a lightweight MLP (only 1219 parameters) to score the importance of each edge. The model is trained via weak supervision by "aggregating edge weights into node weights" using only target object labels. Under a fixed edge budget, it preserves relations truly useful for specific 3D-VL tasks, significantly improving the spatial reasoning accuracy of downstream LLMs.

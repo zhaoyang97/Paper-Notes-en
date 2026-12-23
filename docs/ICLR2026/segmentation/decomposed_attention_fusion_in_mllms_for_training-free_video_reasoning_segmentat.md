@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e3b0e27c0d206c83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposed Attention Fusion in MLLMs for Training-free Video Reasoning Segmentation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e3b0e27c0d206c83
 **Code**: [https://github.com/HYUNJS/DecAF](https://github.com/HYUNJS/DecAF)  
 **Area**: Video Segmentation / Multimodal Reasoning  
 **Keywords**: video reasoning segmentation, MLLM, attention rollout, training-free, SAM2, referring VOS  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/](https://en.papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/)  
 
 ## TL;DR
 This work reconfigures video reasoning segmentation into a video QA task, extracting localization cues directly from the MLLM attention rollout. It purifies noisy attention maps into clean object masks through "Contrastive Background Removal" and "Video-Frame Complementarity" fusion. Finally, attention-guided SAM2 generates fine-grained masks. The entire process is training-free and achieves performance comparable to supervised methods.

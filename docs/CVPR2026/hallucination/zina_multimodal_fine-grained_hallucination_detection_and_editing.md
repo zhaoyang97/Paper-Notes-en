@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 958360289f9a5d48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zina: Multimodal Fine-grained Hallucination Detection and Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.13130](https://arxiv.org/abs/2506.13130)  
 **Code**: [https://yuiga.dev/zina](https://yuiga.dev/zina)  
 **Area**: Hallucination Detection  
-**Keywords**: Multimodal hallucination detection, fine-grained editing, VLM evaluation, synthetic data, label taxonomy
+**Keywords**: Multimodal hallucination detection, fine-grained editing, VLM evaluation, synthetic data, label taxonomy  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/](https://en.papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/)  
 
 ## TL;DR
 Zina proposes a multimodal fine-grained hallucination detection and editing task, designing a two-stage system (detector MLLM + reviewer MLLM) that delegates token copying to a deterministic function to simplify the model burden. Additionally, the VisionHall dataset is constructed (6.9K manual annotations + 20K graph-structured synthetic data), exceeding GPT-4o by 15.8 points in detection F1.

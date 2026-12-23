@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c68b122d160bbe12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # P2-DPO: Grounding Hallucination in Perceptual Processing via Calibration Direct Preference Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ekOwxTn65Y](https://openreview.net/forum?id=ekOwxTn65Y)  
 **Code**: https://github.com/ZrpChuang/P2-DPO  
 **Area**: Multimodal VLM / Alignment RLHF  
-**Keywords**: Hallucination suppression, DPO, Preference optimization, on-policy, visual robustness
+**Keywords**: Hallucination suppression, DPO, Preference optimization, on-policy, visual robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/](https://en.papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/)  
 
 ## TL;DR
 P2-DPO enables Large Vision-Language Models (LVLMs) to automatically generate on-policy, vision-grounded preference pairs (focus enhancement + noise resistance) targeting their own perceptual weaknesses. By utilizing a calibrated DPO loss to align the causal relationship between visual signals and text generation, the method outperforms strong baselines trained on expensive human feedback across hallucination benchmarks without relying on any manual annotation.

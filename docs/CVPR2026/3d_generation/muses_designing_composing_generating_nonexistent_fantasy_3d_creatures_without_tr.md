@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 242bbccb8d31c34c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Muses: Designing, Composing, Generating Nonexistent Fantasy 3D Creatures without Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Muses_Designing_Composing_Generating_Nonexistent_Fantasy_3D_Creatures_without_Training_CVPR_2026_paper.html)  
 **Code**: Project Page https://luhexiao.github.io/Muses.github.io/  
 **Area**: 3D Generation & Editing  
-**Keywords**: Training-free 3D Generation, Fantasy Creatures, 3D Skeleton, Structured Latent Space, Concept Composition
+**Keywords**: Training-free 3D Generation, Fantasy Creatures, 3D Skeleton, Structured Latent Space, Concept Composition  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/](https://en.papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/)  
 
 ## TL;DR
 Muses is the first **training-free, feed-forward** framework for generating fantasy 3D creatures. It parses highly compositional text (e.g., "a creature with a tiger body, dragon wings, robotic legs, and nine fox tails") into 3D skeletons for individual parts, assembles a reasonable holistic skeleton via graph classification and LLM reasoning, and performs voxel-level geometric and texture interpolation within the Structured Latent Space (SLAT) of Trellis. Finally, it concludes with style-consistent texture editing, significantly outperforming methods like DreamBeast and OmniPart in visual fidelity and text alignment (VQAScore 0.93 vs. 0.82).

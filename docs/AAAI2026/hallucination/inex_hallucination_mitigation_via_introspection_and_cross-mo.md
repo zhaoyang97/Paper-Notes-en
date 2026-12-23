@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73ccae6ceec8c2d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/inex_hallucination_mitigation_via_introspection_and_cross-mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/inex_hallucination_mitigation_via_introspection_and_cross-mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # InEx: Hallucination Mitigation via Introspection and Cross-Modal Multi-Agent Collaboration
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.02981](https://arxiv.org/abs/2512.02981)  
 **Code**: N/A  
 **Area**: Hallucination Detection
-**Keywords**: Multimodal hallucination, uncertainty estimation, cross-modal verification, multi-agent collaboration, training-free
+**Keywords**: Multimodal hallucination, uncertainty estimation, cross-modal verification, multi-agent collaboration, training-free  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/inex_hallucination_mitigation_via_introspection_and_cross-mo/](https://en.papernotes.org/AAAI2026/hallucination/inex_hallucination_mitigation_via_introspection_and_cross-mo/)  
 
 ## TL;DR
 This paper proposes InEx, a framework that iteratively verifies and corrects MLLM outputs via internal introspective reasoning (TVER-driven uncertainty-aware visual augmentation) and external cross-modal multi-agent collaboration (textual self-reflection + image editing verification + visual self-reflection), achieving an 8.9% improvement on POPE and consistently outperforming OPERA/VCD/ICD across multiple hallucination and general benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5c092c19403a2f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Generation with Stable Transparency via Shiftable RGB-A Distribution Learner
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Video_Generation_with_Stable_Transparency_via_Shiftable_RGB-A_Distribution_Learner_CVPR_2026_paper.html)  
 **Code**: https://donghaotian123.github.io/Wan-Alpha/ (Project page, promised open source)  
 **Area**: Video Generation / Transparent Video / Diffusion Models  
-**Keywords**: RGB-A Video Generation, Transparency, Distribution Shift, VAE, Rectified Flow
+**Keywords**: RGB-A Video Generation, Transparency, Distribution Shift, VAE, Rectified Flow  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/](https://en.papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/)  
 
 ## TL;DR
 Addressing the issues of poor quality and unstable transparency caused by the entanglement of RGB and alpha distributions in transparent video (RGB-A) generation, this paper proposes the "Shiftable RGB-A Distribution Learner." It uses a transparency-aware bidirectional diffusion loss in the latent space to push the alpha distribution away while preserving the RGB distribution and employs a Gaussian elliptical mask in the noise space to shift the noise mean for transparency guidance and controllability. Combined with a self-constructed high-quality dataset, it leads in visual quality, transparency rendering, and inference speed (15x faster than SOTA).

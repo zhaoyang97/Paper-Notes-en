@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 285f7e45fc92463d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/rethinking_position_embedding_as_a_context_controller_for_multi-reference_and_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/rethinking_position_embedding_as_a_context_controller_for_multi-reference_and_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Position Embedding as a Context Controller for Multi-Reference and Multi-Shot Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03738](https://arxiv.org/abs/2604.03738)  
 **Code**: [https://poco-multiref-multishot.github.io/](https://poco-multiref-multishot.github.io/)  
 **Area**: Video Generation / Diffusion Models / Multi-Reference Multi-Shot Generation  
-**Keywords**: Position Embedding, Context Control, Multi-Reference Video Generation, RoPE, Identity Confusion
+**Keywords**: Position Embedding, Context Control, Multi-Reference Video Generation, RoPE, Identity Confusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/rethinking_position_embedding_as_a_context_controller_for_multi-reference_and_mu/](https://en.papernotes.org/CVPR2026/video_generation/rethinking_position_embedding_as_a_context_controller_for_multi-reference_and_mu/)  
 
 ## TL;DR
 

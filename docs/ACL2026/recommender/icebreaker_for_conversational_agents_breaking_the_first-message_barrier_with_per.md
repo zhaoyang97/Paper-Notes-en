@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed40416ddc1d6bf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # IceBreaker for Conversational Agents: Breaking the First-Message Barrier with Personalized Starters
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18375](https://arxiv.org/abs/2604.18375)  
 **Code**: None (Industrial deployment system)  
 **Area**: Recommender Systems / Conversational Systems  
-**Keywords**: Proactive Dialogue Initiation, Personalized Session Starters, Interest Distillation, Preference Alignment, Cold Start
+**Keywords**: Proactive Dialogue Initiation, Personalized Session Starters, Interest Distillation, Preference Alignment, Cold Start  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/](https://en.papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/)  
 
 ## TL;DR
 This paper proposes IceBreaker, which addresses the "first-message barrier" for conversational agents through a two-step "handshake"—Resonance-aware Interest Distillation to capture trigger interests and Interaction-oriented Starter Generation coupled with Personalized Preference Alignment. In A/B testing on one of the world's largest conversational products, it increased active user days by +1.84‰ and click-through rate (CTR) by +94.25‰.

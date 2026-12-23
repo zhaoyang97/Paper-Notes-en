@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 37516902137d35a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProbLog4Fairness: A Neurosymbolic Approach to Modeling and Mitigating Bias
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: 37516902137d35a1
 - **Code**: Not provided
 - **Area**: AI Safety
 - **Keywords**: Algorithmic Fairness, Neurosymbolic AI, Probabilistic Logic Programming, Bias Modeling, DeepProbLog
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/](https://en.papernotes.org/AAAI2026/llm_safety/problog4fairness_a_neurosymbolic_approach_to_modeling_and_mitigating_bias/)
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7470a9a61b659dbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/autonomous_driving/constrained_multi-objective_reinforcement_learning_with_max-min_criterion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/autonomous_driving/constrained_multi-objective_reinforcement_learning_with_max-min_criterion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Multi-Objective Reinforcement Learning with Max-Min Criterion
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31388](https://arxiv.org/abs/2605.31388)  
 **Code**: https://github.com/Giseung-Park/Constrained-Maxmin-MORL  
 **Area**: Reinforcement Learning / Multi-Objective RL / Constrained Optimization  
-**Keywords**: max-min fairness, constrained MORL, occupancy measure, dual convex optimization, projected gradient descent
+**Keywords**: max-min fairness, constrained MORL, occupancy measure, dual convex optimization, projected gradient descent  
+**Web**: [https://en.papernotes.org/ICML2026/autonomous_driving/constrained_multi-objective_reinforcement_learning_with_max-min_criterion/](https://en.papernotes.org/ICML2026/autonomous_driving/constrained_multi-objective_reinforcement_learning_with_max-min_criterion/)  
 
 ## TL;DR
 This paper unifies "max-min multi-objective fairness" and "hard constraint satisfaction" into a single MORL framework. By reformulating the problem as a convex program via occupancy measures, the authors derive a dual convex optimization problem over weights $(u,w)$. This allows a projected gradient descent algorithm to simultaneously achieve fairness and constraint feasibility with theoretical guarantees of geometric convergence.

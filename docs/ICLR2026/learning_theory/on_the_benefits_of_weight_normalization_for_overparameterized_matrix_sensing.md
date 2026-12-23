@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b44ec2480bf21d08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Benefits of Weight Normalization for Overparameterized Matrix Sensing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JIMM5YLShy](https://openreview.net/forum?id=JIMM5YLShy)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Optimization  
-**Keywords**: Weight Normalization, Matrix Sensing, Overparameterization, Riemannian Optimization, Saddle Point Escape
+**Keywords**: Weight Normalization, Matrix Sensing, Overparameterization, Riemannian Optimization, Saddle Point Escape  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/](https://en.papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/)  
 
 ## TL;DR
 This paper provides the first theoretical characterization of Weight Normalization (WN) in overparameterized matrix sensing. By decoupling matrix variables into "direction (Stiefel manifold) + magnitude (symmetric matrix)" and applying Riemannian Gradient Descent, the method achieves **linear convergence** under finite samples (an exponential acceleration compared to the sublinear lower bound of standard GD). Notably, as the degree of overparameterization increases, both iteration complexity and sample complexity **decrease polynomially**.

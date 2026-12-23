@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1d12e250d811cf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnchorSplat: Feed-Forward 3D Gaussian Splatting with 3D Geometric Priors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07053](https://arxiv.org/abs/2604.07053)  
 **Code**: Coming soon  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Feed-forward reconstruction, Anchor-aligned, Geometric priors, Novel view synthesis
+**Keywords**: 3D Gaussian Splatting, Feed-forward reconstruction, Anchor-aligned, Geometric priors, Novel view synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/](https://en.papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/)  
 
 ## TL;DR
 AnchorSplat proposes an anchor-aligned feed-forward 3DGS framework that predicts Gaussians directly in 3D space using 3D geometric priors (sparse point clouds) as anchors. It achieves SOTA performance on ScanNet++ v2 (PSNR 21.48) with approximately 20x fewer Gaussians and half the reconstruction time, while providing superior depth estimation accuracy.

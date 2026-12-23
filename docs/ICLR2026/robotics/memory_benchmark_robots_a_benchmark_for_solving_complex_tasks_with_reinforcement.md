@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fe7e6d989e421406
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory, Benchmark & Robots: A Benchmark for Solving Complex Tasks with Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fe7e6d989e421406
 **Code**: [https://tinyurl.com/membenchrobots](https://tinyurl.com/membenchrobots) (`pip install mikasa-robo-suite`, MIT)  
 **Area**: Robotic Manipulation / Memory Reinforcement Learning  
 **Keywords**: Memory RL, POMDP, Tabletop Manipulation, Benchmark, Partial Observability  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/](https://en.papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/)  
 
 ## TL;DR
 The authors propose the MIKASA memory benchmark suite—unifying fragmented memory RL evaluations with a four-category memory task classification framework. They construct 32 tabletop robotic manipulation memory tasks (MIKASA-Robo) for the first time, systematically exposing memory deficiencies of mainstream RL/VLA agents in partially observable manipulation tasks.

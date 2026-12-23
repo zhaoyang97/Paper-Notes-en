@@ -14,13 +14,17 @@ date: 2026-10-26
 content_hash: 9bb106ae6273ea0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Next-Token to Next-Block: A Principled Adaptation Path for Diffusion LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.06776](https://arxiv.org/abs/2512.06776)  
 **Code**: [https://github.com/YuchuanTian/NBDiff](https://github.com/YuchuanTian/NBDiff)  
 **Area**: LLM Efficiency  
-**Keywords**: Diffusion Language Models, Autoregressive Adaptation, Block-Diffusion, Context-Causal Attention, Gradual Block Growth
+**Keywords**: Diffusion Language Models, Autoregressive Adaptation, Block-Diffusion, Context-Causal Attention, Gradual Block Growth  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/)  
 
 ## TL;DR
 

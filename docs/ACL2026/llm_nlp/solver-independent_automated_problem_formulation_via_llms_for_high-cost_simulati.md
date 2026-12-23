@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cb706d08385e922
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/solver-independent_automated_problem_formulation_via_llms_for_high-cost_simulati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/solver-independent_automated_problem_formulation_via_llms_for_high-cost_simulati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solver-Independent Automated Problem Formulation via LLMs for High-Cost Simulation-Driven Design
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2512.18682](https://arxiv.org/abs/2512.18682)  
 **Code**: None  
 **Area**: Signal Communication  
-**Keywords**: Automated Problem Formulation, High-Cost Simulation, LLM Fine-tuning, Solver-Independent Evaluation, Antenna Design
+**Keywords**: Automated Problem Formulation, High-Cost Simulation, LLM Fine-tuning, Solver-Independent Evaluation, Antenna Design  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/solver-independent_automated_problem_formulation_via_llms_for_high-cost_simulati/](https://en.papernotes.org/ACL2026/llm_nlp/solver-independent_automated_problem_formulation_via_llms_for_high-cost_simulati/)  
 
 ## TL;DR
 

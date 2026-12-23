@@ -12,6 +12,9 @@ tags:
 content_hash: f7e698ca2e3ff8e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Myopic Best-Response Dynamics in Ride-Hailing Mean-Field Games: Convergence, Multiplicity, and Uniqueness
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: f7e698ca2e3ff8e5
 **Code**: [https://github.com/LYP-CUHKSZ/rh-mfg](https://github.com/LYP-CUHKSZ/rh-mfg)  
 **Area**: Optimization  
 **Keywords**: Mean-field games, myopic best response, Filippov systems, equilibrium convergence, ride-hailing repositioning  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/](https://en.papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/)  
 
 ## TL;DR
 

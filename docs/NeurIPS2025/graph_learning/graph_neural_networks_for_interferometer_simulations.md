@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78fabd159f685b28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_interferometer_simulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_interferometer_simulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Neural Networks for Interferometer Simulations
 
 **Conference**: NeurIPS 2025 (AI for Science Workshop)
 **arXiv**: [2512.16051](https://arxiv.org/abs/2512.16051)  
 **Code**: [LIGO GitLab](https://git.ligo.org/uc_riverside/gnn-ifosim)  
 **Area**: Graph Learning / Scientific Computing
-**Keywords**: GNN, interferometer simulation, LIGO, gravitational waves, optical simulation
+**Keywords**: GNN, interferometer simulation, LIGO, gravitational waves, optical simulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_interferometer_simulations/](https://en.papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_interferometer_simulations/)  
 
 ## TL;DR
 

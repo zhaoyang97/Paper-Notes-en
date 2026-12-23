@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fb5cf5e1f0c87cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # TiTok: Transfer Token-level Knowledge via Contrastive Excess to Transplant LoRA
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04682](https://arxiv.org/abs/2510.04682)  
 **Code**: [https://github.com/NaughtyMaltiz16/TiTok](https://github.com/NaughtyMaltiz16/TiTok)  
 **Area**: Model Compression  
-**Keywords**: LoRA transfer, knowledge distillation, token-level selection, parameter-efficient fine-tuning, contrastive excess score
+**Keywords**: LoRA transfer, knowledge distillation, token-level selection, parameter-efficient fine-tuning, contrastive excess score  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/](https://en.papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/)  
 
 ## TL;DR
 

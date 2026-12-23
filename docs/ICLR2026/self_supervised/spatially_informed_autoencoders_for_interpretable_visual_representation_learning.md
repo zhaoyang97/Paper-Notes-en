@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff584759ed1f61ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatially Informed Autoencoders for Interpretable Visual Representation Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=09YSBymX6O](https://openreview.net/forum?id=09YSBymX6O)  
 **Code**: https://git.mpi-cbg.de/mosaic/software/machine-learning/si-vae  
 **Area**: Self-supervised Representation Learning / Interpretability / Spatial Statistics / Biological Microscopy Imaging  
-**Keywords**: Variational Autoencoders, Spatial Point Processes, Papangelou Conditional Intensity, Pseudo-likelihood, Interpretable Representations
+**Keywords**: Variational Autoencoders, Spatial Point Processes, Papangelou Conditional Intensity, Pseudo-likelihood, Interpretable Representations  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/](https://en.papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/)  
 
 ## TL;DR
 This paper proposes **SI-VAE (Spatially Informed Variational Autoencoder)**, which utilizes the pseudo-likelihood of spatial point processes as a self-supervised objective to supervise the VAE latent space. This allows the model to learn statistically interpretable representations of "spatial arrangements between objects" rather than just pixel intensities. On synthetic data, it improves point pattern classification accuracy from 48% (standard VAE) to 80%–90% and enables zero-shot conditional simulation of point processes from single images, applied to the analysis of protein localization in human cells.

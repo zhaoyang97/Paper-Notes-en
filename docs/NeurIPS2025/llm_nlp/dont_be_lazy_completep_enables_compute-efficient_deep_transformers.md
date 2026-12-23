@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dee2615d68647e38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Be Lazy: CompleteP Enables Compute-Efficient Deep Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.01618](https://arxiv.org/abs/2505.01618)  
 **Code**: [https://github.com/EleutherAI/nanoGPT-mup/tree/completep](https://github.com/EleutherAI/nanoGPT-mup/tree/completep)  
 **Area**: LLM Scaling Laws, Hyperparameter Optimization
-**Keywords**: Parameterization, Depth Scaling, Hyperparameter Transfer, Compute Efficiency, CompleteP, μP
+**Keywords**: Parameterization, Depth Scaling, Hyperparameter Transfer, Compute Efficiency, CompleteP, μP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/](https://en.papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/)  
 
 ## TL;DR
 CompleteP parameterization (α=1) is the only scheme that simultaneously achieves hyperparameter transfer along the depth dimension and complete feature learning, saving 12–34% FLOPs over μP on deep models.

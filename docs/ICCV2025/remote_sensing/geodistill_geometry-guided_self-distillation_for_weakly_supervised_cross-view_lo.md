@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d917716fd7ae7610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.10935](https://arxiv.org/abs/2507.10935)  
 **Code**: [https://github.com/tongshw/GeoDistill](https://github.com/tongshw/GeoDistill)  
 **Area**: Remote Sensing / Cross-View Localization
-**Keywords**: cross-view localization, weakly supervised learning, self-distillation, FoV occlusion, orientation estimation
+**Keywords**: cross-view localization, weakly supervised learning, self-distillation, FoV occlusion, orientation estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/](https://en.papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/)  
 
 ## TL;DR
 

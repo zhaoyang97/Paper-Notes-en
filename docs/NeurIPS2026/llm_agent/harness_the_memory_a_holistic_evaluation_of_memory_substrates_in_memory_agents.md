@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: db05e9bfa8349b1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: db05e9bfa8349b1a
 **OpenReview**: [https://openreview.net/forum?id=tyh2XeFgOJ](https://openreview.net/forum?id=tyh2XeFgOJ)  
 **Code**: [https://github.com/wc-huang/memory-harness](https://github.com/wc-huang/memory-harness)  
 **Area**: LLM Agent  
-**Keywords**: agent memory, memory substrates, memory routing, attention dilution, evaluation benchmark
+**Keywords**: agent memory, memory substrates, memory routing, attention dilution, evaluation benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents/)  
 
 ## TL;DR
 This paper establishes the first controlled harness evaluation isolating memory substrates across 11 methods in 7 families, demonstrating that long-context factual QA and sequential decision-making occupy disjoint Pareto frontiers and exhibit inverted retrieval-depth scaling due to attention dilution.

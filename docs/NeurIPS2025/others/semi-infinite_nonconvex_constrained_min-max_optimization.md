@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5ba6bb8a28bffaf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-infinite Nonconvex Constrained Min-Max Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12007](https://arxiv.org/abs/2510.12007)  
 **Code**: Unavailable  
 **Area**: Others
-**Keywords**: Semi-infinite programming, nonconvex constraints, min-max optimization, dynamic barrier method, convergence complexity
+**Keywords**: Semi-infinite programming, nonconvex constraints, min-max optimization, dynamic barrier method, convergence complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/](https://en.papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/)  
 
 ## TL;DR
 

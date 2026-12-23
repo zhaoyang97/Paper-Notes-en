@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49540efd7a4cf834
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-dLLM++: Fréchet Profile Decoding for Faster Diffusion LLM Inference
 
 **Conference**: ICML 2026 (Workshop on Structured Probabilistic Inference & Generative Modeling)  
 **arXiv**: [2606.02955](https://arxiv.org/abs/2606.02955)  
 **Code**: https://github.com/Ringo-Star/FastdLLM_plusplus (Available)  
 **Area**: LLM Efficiency / Diffusion Language Models / Parallel Decoding  
-**Keywords**: Diffusion LLM, Parallel Decoding, Fréchet Lower Bound, Confidence Profile, Heterogeneity Reward
+**Keywords**: Diffusion LLM, Parallel Decoding, Fréchet Lower Bound, Confidence Profile, Heterogeneity Reward  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/](https://en.papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/)  
 
 ## TL;DR
 Addressing the parallel decoding bottleneck of diffusion language models (dLLMs), this paper proposes training-free Fréchet Profile Decoding. It uses the entire sorted confidence profile—rather than just the "weakest selected token"—to determine the number of tokens to commit per step. This strictly generalizes the factor rule of Fast-dLLM to heterogeneous confidence scenarios, achieving a 1.36× average throughput increase and 29% NFE reduction on LLaDA-8B across four benchmarks with almost no loss in accuracy.

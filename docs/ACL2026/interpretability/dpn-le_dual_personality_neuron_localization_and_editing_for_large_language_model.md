@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 760e947947b5339a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPN-LE: Dual Personality Neuron Localization and Editing for Large Language Models
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.27929](https://arxiv.org/abs/2604.27929)  
 **Code**: https://github.com/Z1ivan/DPN-LE  
 **Area**: LLM Interpretability / Model Editing  
-**Keywords**: Personality Editing, Neuron Localization, Sparse Intervention, Big Five, Representation Analysis
+**Keywords**: Personality Editing, Neuron Localization, Sparse Intervention, Big Five, Representation Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/](https://en.papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/)  
 
 ## TL;DR
 This paper proposes DPN-LE, which locates mutually exclusive personality-related neurons by comparing MLP activations of high/low trait samples. By intervening in only approximately 0.5% of neurons, it achieves personality control while preserving general capabilities significantly better than existing large-scale neuron editing methods.

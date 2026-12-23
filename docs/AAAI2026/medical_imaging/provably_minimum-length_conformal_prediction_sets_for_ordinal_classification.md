@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 44fca0d20a6505e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Minimum-Length Conformal Prediction Sets for Ordinal Classification
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16845](https://arxiv.org/abs/2511.16845)  
 **Code**: [github.com/xrty/OCP](https://github.com/xrty/OCP)  
 **Area**: Medical Imaging / Uncertainty Quantification / Ordinal Classification
-**Keywords**: Conformal Prediction, Ordinal Classification, Prediction Set Size, Uncertainty Quantification, Sliding Window Algorithm, Model-Agnostic
+**Keywords**: Conformal Prediction, Ordinal Classification, Prediction Set Size, Uncertainty Quantification, Sliding Window Algorithm, Model-Agnostic  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/](https://en.papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/)  
 
 ## TL;DR
 This paper proposes min-CPS and its regularized variant min-RCPS, a model-agnostic conformal prediction method for ordinal classification. By solving the minimum-length prediction interval for each sample via a linear-time sliding window algorithm, the method reduces average prediction set size by 15% while maintaining coverage guarantees, with theoretical optimality guarantees at the instance level.

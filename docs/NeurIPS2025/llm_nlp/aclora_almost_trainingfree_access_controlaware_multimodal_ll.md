@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fbfc5312b8474a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # AC-LoRA: (Almost) Training-Free Access Control-Aware Multi-Modal LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11557](https://arxiv.org/abs/2505.11557)  
 **Code**: [huawei-csl/AC-LoRA](https://github.com/huawei-csl/AC-LoRA)  
 **Area**: LLM (Other)  
-**Keywords**: Access Control, LoRA Adapter, Information Isolation, Enterprise LLM, Multi-Modal
+**Keywords**: Access Control, LoRA Adapter, Information Isolation, Enterprise LLM, Multi-Modal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/](https://en.papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/)  
 
 ## TL;DR
 

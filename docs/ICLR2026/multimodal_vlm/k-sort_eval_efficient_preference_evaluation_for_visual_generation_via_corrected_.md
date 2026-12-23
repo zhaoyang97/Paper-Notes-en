@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2eb1f029d439a22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/k-sort_eval_efficient_preference_evaluation_for_visual_generation_via_corrected_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/k-sort_eval_efficient_preference_evaluation_for_visual_generation_via_corrected_/) for clean math rendering, diagrams, and cross-venue search.
+
 # K-Sort Eval: Efficient Preference Evaluation for Visual Generation via Corrected VLM-as-a-Judge
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.09411](https://arxiv.org/abs/2602.09411)  
 **Code**: [GitHub](https://github.com/zkkli/K-Sort-Eval)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM-as-a-Judge, Preference Evaluation, Posterior Correction, Dynamic Matching, Visual Generation
+**Keywords**: VLM-as-a-Judge, Preference Evaluation, Posterior Correction, Dynamic Matching, Visual Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/k-sort_eval_efficient_preference_evaluation_for_visual_generation_via_corrected_/](https://en.papernotes.org/ICLR2026/multimodal_vlm/k-sort_eval_efficient_preference_evaluation_for_visual_generation_via_corrected_/)  
 
 ## TL;DR
 The K-Sort Eval framework is proposed, which, through posterior correction and dynamic matching strategies, enables VLMs to reliably and efficiently replace humans for preference evaluation of visual generation models, typically requiring fewer than 90 model runs to achieve results consistent with the human Arena.

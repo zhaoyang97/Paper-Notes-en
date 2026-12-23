@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dad3f2ca4953f760
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/causal_disentanglement_and_cross-modal_alignment_for_enhanced_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/causal_disentanglement_and_cross-modal_alignment_for_enhanced_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Disentanglement and Cross-Modal Alignment for Enhanced Few-Shot Learning
 
 **Conference**: ICCV 2025  
 **arXiv**: [2508.03102](https://arxiv.org/abs/2508.03102)  
 **Code**: [github.com/tianjiao-j/CCA](https://github.com/tianjiao-j/CCA)  
 **Area**: Multimodal VLM  
-**Keywords**: Few-shot learning, CLIP, causal disentanglement, independent component analysis, cross-modal alignment
+**Keywords**: Few-shot learning, CLIP, causal disentanglement, independent component analysis, cross-modal alignment  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/causal_disentanglement_and_cross-modal_alignment_for_enhanced_few-shot_learning/](https://en.papernotes.org/ICCV2025/multimodal_vlm/causal_disentanglement_and_cross-modal_alignment_for_enhanced_few-shot_learning/)  
 
 ## TL;DR
 

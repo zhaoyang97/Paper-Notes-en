@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6052589404777b0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta/) for clean math rendering, diagrams, and cross-venue search.
+
 # RewardMap: Tackling Sparse Rewards in Fine-grained Visual Reasoning via Multi-Stage Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02240](https://arxiv.org/abs/2510.02240)  
 **Code**: [Project Page](https://fscdc.github.io/RewardMap)  
 **Area**: Reinforcement Learning  
-**Keywords**: Multimodal Large Language Models, Visual Reasoning, Sparse Rewards, Multi-Stage RL, Subway Route Planning
+**Keywords**: Multimodal Large Language Models, Visual Reasoning, Sparse Rewards, Multi-Stage RL, Subway Route Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta/)  
 
 ## TL;DR
 

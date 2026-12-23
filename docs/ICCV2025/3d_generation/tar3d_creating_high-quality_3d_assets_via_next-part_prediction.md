@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4d765a9e520ae049
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/tar3d_creating_high-quality_3d_assets_via_next-part_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/tar3d_creating_high-quality_3d_assets_via_next-part_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAR3D: Creating High-Quality 3D Assets via Next-Part Prediction
 
 **Conference**: ICCV2025
 **arXiv**: [2412.16919](https://arxiv.org/abs/2412.16919)  
 **Code**: [GitHub](https://github.com/HVision-NKU/TAR3D)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D generation, autoregressive, VQ-VAE, triplane representation, next-part prediction, GPT
+**Keywords**: 3D generation, autoregressive, VQ-VAE, triplane representation, next-part prediction, GPT  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/tar3d_creating_high-quality_3d_assets_via_next-part_prediction/](https://en.papernotes.org/ICCV2025/3d_generation/tar3d_creating_high-quality_3d_assets_via_next-part_prediction/)  
 
 ## TL;DR
 TAR3D is proposed as the first framework to quantize triplane representations into discrete geometric parts and generate them autoregressively via GPT. A 3D VQ-VAE encodes meshes of arbitrary face counts into fixed-length sequences, while TriPE positional encoding preserves 3D spatial information. The method comprehensively outperforms existing approaches on text/image-to-3D tasks.

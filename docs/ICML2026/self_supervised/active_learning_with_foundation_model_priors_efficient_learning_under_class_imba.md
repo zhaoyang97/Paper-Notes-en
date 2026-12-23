@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a50c347e94a2532c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Learning with Foundation Model Priors: Efficient Learning under Class Imbalance
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07630](https://arxiv.org/abs/2606.07630)  
 **Code**: TBD  
 **Area**: Active Learning / Label-Efficient Learning  
-**Keywords**: Active Learning, Class Imbalance, Label Noise, Foundation Model Priors, Product of Experts
+**Keywords**: Active Learning, Class Imbalance, Label Noise, Foundation Model Priors, Product of Experts  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/](https://en.papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/)  
 
 ## TL;DR
 This paper proposes PriorAL, which utilizes foundation model predictions as priors for joint decision-making with small models via a "Product of Experts." It employs imbalance-aware entropy filtering to partition the unlabeled pool into a "clean set (for free pseudo-labeling)" and a "noise set (for human annotation)," achieving over 50% savings in labeling costs on image/text tasks characterized by both class imbalance and label noise.

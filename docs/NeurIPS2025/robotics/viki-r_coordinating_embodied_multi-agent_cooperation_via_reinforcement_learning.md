@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2ac25e58caafa24a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIKI-R: Coordinating Embodied Multi-Agent Cooperation via Reinforcement Learning
 
 **Conference**: NeurIPS 2025 (Datasets and Benchmarks Track)  
 **arXiv**: [2506.09049](https://arxiv.org/abs/2506.09049)  
 **Code**: Available (Project Page)  
 **Area**: Reinforcement Learning / Embodied Multi-Agent Systems  
-**Keywords**: Multi-agent cooperation, VIKI-Bench, VLM fine-tuning, Chain-of-Thought, multi-level rewards, heterogeneous robots
+**Keywords**: Multi-agent cooperation, VIKI-Bench, VLM fine-tuning, Chain-of-Thought, multi-level rewards, heterogeneous robots  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces VIKI-Bench, the first hierarchical benchmark for embodied multi-agent cooperation, comprising three evaluation levels—agent activation, task planning, and trajectory perception—and proposes VIKI-R, a two-stage training framework combining CoT-supervised fine-tuning with multi-level reward reinforcement learning. The framework achieves significant improvements over baselines across diverse robot morphologies and multi-view visual observations, with combinatorial coordination patterns emerging during the RL stage.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 370507694e05810a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Relaxing the Limitations of Transformers for Linear Algebra
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GBkRMi3qjD](https://openreview.net/forum?id=GBkRMi3qjD)  
 **Code**: Available (provided in paper, "release code here")  
 **Area**: Learning Theory / Transformer Expressivity  
-**Keywords**: Numerical Linear Algebra, Statistical Interpolation, Recurrent Transformer, Linear Attention, OOD Generalization
+**Keywords**: Numerical Linear Algebra, Statistical Interpolation, Recurrent Transformer, Linear Attention, OOD Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/](https://en.papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/)  
 
 ## TL;DR
 This paper systematically reveals three acute failures of "using Transformers for matrix operations"—exploding computational overhead, catastrophic failure on out-of-distribution (OOD) matrices (even identity matrices), and the realization that models perform statistical interpolation rather than learning algorithms. Through four interventions—learnable projections, linear attention, recurrence, and structured training distributions—the authors propose RangeFormer, scaling Transformer matrix operations to $1000\times1000$ for the first time and successfully applying them to downstream iterative tasks like Gaussian Processes and randomized SVD.

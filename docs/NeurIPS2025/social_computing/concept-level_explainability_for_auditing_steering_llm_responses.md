@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bedb11fbc9c5d6f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/concept-level_explainability_for_auditing_steering_llm_responses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/concept-level_explainability_for_auditing_steering_llm_responses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-Level Explainability for Auditing & Steering LLM Responses
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.07610](https://arxiv.org/abs/2505.07610)  
 **Code**: [https://github.com/k-amara/ConceptX](https://github.com/k-amara/ConceptX)  
 **Area**: Social Computing
-**Keywords**: Explainability, Concept-Level Attribution, LLM Safety, Shapley Values, Bias Auditing
+**Keywords**: Explainability, Concept-Level Attribution, LLM Safety, Shapley Values, Bias Auditing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/concept-level_explainability_for_auditing_steering_llm_responses/](https://en.papernotes.org/NeurIPS2025/social_computing/concept-level_explainability_for_auditing_steering_llm_responses/)  
 
 ## TL;DR
 This paper proposes ConceptX, an LLM explainability method based on concept-level (rather than token-level) Shapley attribution. It measures the influence of input concepts on outputs via semantic similarity rather than token overlap, and can be used to audit bias and steer LLM outputs through prompt editing — reducing attack success rate from 0.463 to 0.242 in jailbreak defense.

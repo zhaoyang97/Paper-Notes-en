@@ -16,9 +16,13 @@ date: 2026-05-08
 content_hash: 5edf80e5f499c6ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/re-imagine_symbolic_benchmark_synthesis_for_reasoning_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/re-imagine_symbolic_benchmark_synthesis_for_reasoning_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RE-IMAGINE: Symbolic Benchmark Synthesis for Reasoning Evaluation
 
-**Conference**: ICML 2025 (Poster)
+**Conference**: ICML 2025 (Poster)  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/re-imagine_symbolic_benchmark_synthesis_for_reasoning_evaluation/](https://en.papernotes.org/ICML2025/causal_inference/re-imagine_symbolic_benchmark_synthesis_for_reasoning_evaluation/)  
 
 **arXiv**: [2506.15455](https://arxiv.org/abs/2506.15455)
 

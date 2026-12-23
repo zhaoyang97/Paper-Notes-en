@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7026730d0a0882e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Entity-centric Reinforcement Learning with Factored Subgoal Diffusion
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.02722](https://arxiv.org/abs/2602.02722)  
 **Code**: [GitHub](https://github.com/DanHrmti/HECRL)  
 **Area**: Diffusion Models  
-**Keywords**: Hierarchical Reinforcement Learning, Goal-conditioned RL, Diffusion Models, Entity-centric, Subgoal Generation
+**Keywords**: Hierarchical Reinforcement Learning, Goal-conditioned RL, Diffusion Models, Entity-centric, Subgoal Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/](https://en.papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/)  
 
 ## TL;DR
 Proposes HECRL, a hierarchical entity-centric offline goal-conditioned RL framework. By combining a value-based GCRL agent with a factored subgoal diffusion model, it achieves a 150%+ success rate improvement in multi-entity long-horizon tasks.

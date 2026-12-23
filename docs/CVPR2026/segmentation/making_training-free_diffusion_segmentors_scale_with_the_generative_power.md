@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 32dee8fc1f89fd2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making Training-Free Diffusion Segmentors Scale with the Generative Power
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06178](https://arxiv.org/abs/2603.06178)  
 **Code**: [Available](https://github.com/MengBenyuan/GoCA)  
 **Area**: Semantic Segmentation  
-**Keywords**: Diffusion Models, Training-Free Segmentation, Cross-Attention, Auto Aggregation, Per-pixel Rescaling, Generative Scaling
+**Keywords**: Diffusion Models, Training-Free Segmentation, Cross-Attention, Auto Aggregation, Per-pixel Rescaling, Generative Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/](https://en.papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/)  
 
 ## TL;DR
 

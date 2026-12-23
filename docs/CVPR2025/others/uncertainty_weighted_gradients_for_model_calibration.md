@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6a59a9344c82197d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/uncertainty_weighted_gradients_for_model_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/uncertainty_weighted_gradients_for_model_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Weighted Gradients for Model Calibration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22725](https://arxiv.org/abs/2503.22725)  
 **Code**: [https://github.com/Jinxu-Lin/BSCE-GRA](https://github.com/Jinxu-Lin/BSCE-GRA)  
 **Area**: Model Calibration  
-**Keywords**: Model Calibration, Uncertainty Weighting, Gradient Scaling, Brier Score, Focal Loss
+**Keywords**: Model Calibration, Uncertainty Weighting, Gradient Scaling, Brier Score, Focal Loss  
+**Web**: [https://en.papernotes.org/CVPR2025/others/uncertainty_weighted_gradients_for_model_calibration/](https://en.papernotes.org/CVPR2025/others/uncertainty_weighted_gradients_for_model_calibration/)  
 
 ## TL;DR
 

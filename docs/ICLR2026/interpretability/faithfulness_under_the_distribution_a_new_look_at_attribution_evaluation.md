@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: abd7c94a119410cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithfulness Under the Distribution: A New Look at Attribution Evaluation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: abd7c94a119410cc
 **Code**: [https://github.com/LMBTough/FUD](https://github.com/LMBTough/FUD)  
 **Area**: Interpretability / Attribution Evaluation  
 **Keywords**: Attribution Methods, Faithfulness Evaluation, Out-of-Distribution (OOD), Score-based Diffusion Models, Langevin Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/](https://en.papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/)  
 
 ## TL;DR
 Existing attribution evaluation metrics (Insertion/Deletion, Infidelity) rely on "zeroing out/masking" to remove features, which pushes samples out of the data distribution and introduces artifactual information. This paper proposes **FUD**, which utilizes score-based diffusion models to reconstruct masked regions back into "in-distribution" samples on the data manifold, providing a more credible assessment of attribution faithfulness.

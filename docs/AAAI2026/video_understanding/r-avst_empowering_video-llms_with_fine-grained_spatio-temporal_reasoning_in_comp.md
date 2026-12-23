@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2151df2931ece6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/r-avst_empowering_video-llms_with_fine-grained_spatio-temporal_reasoning_in_comp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/r-avst_empowering_video-llms_with_fine-grained_spatio-temporal_reasoning_in_comp/) for clean math rendering, diagrams, and cross-venue search.
+
 # R-AVST: Empowering Video-LLMs with Fine-Grained Spatio-Temporal Reasoning in Complex Audio-Visual Scenarios
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16901](https://arxiv.org/abs/2511.16901)  
 **Code**: N/A  
 **Area**: Video Understanding
-**Keywords**: Audio-visual reasoning, spatio-temporal grounding, reinforcement learning, GRPO, Video-LLM
+**Keywords**: Audio-visual reasoning, spatio-temporal grounding, reinforcement learning, GRPO, Video-LLM  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/r-avst_empowering_video-llms_with_fine-grained_spatio-temporal_reasoning_in_comp/](https://en.papernotes.org/AAAI2026/video_understanding/r-avst_empowering_video-llms_with_fine-grained_spatio-temporal_reasoning_in_comp/)  
 
 ## TL;DR
 

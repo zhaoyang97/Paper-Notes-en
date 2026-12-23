@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2878931699ea099e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Rounding and Learning Augmented Algorithms for Facility Location
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=euOVJEhflG](https://openreview.net/forum?id=euOVJEhflG)  
 **Code**: None (Pure theory paper)  
 **Area**: Learning Augmented Algorithms / Online Algorithms / Clustering Theory  
-**Keywords**: Facility location, online rounding, learning augmented algorithms, competitive ratio, metric space
+**Keywords**: Facility location, online rounding, learning augmented algorithms, competitive ratio, metric space  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/](https://en.papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/)  
 
 ## TL;DR
 This paper provides the **first online rounding algorithms** for the metric facility location problem—rounding an online maintained fractional solution on the fly into an integer solution. For the uniform opening cost case, a deterministic algorithm incurs only an $O(1)$ constant factor loss; for the non-uniform case, a randomized algorithm incurs an expected $O(\log\log\Delta)$ factor loss ($\Delta$ is the aspect ratio of the metric). This yields the first integer algorithm for learning-augmented facility location under multiple predictions, pushing the consistency/robustness bounds to near-tight results that match the fractional version.

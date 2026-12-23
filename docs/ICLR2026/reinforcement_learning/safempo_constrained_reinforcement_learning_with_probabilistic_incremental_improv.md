@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0a825fa8ac5e5c30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeMPO: Constrained Reinforcement Learning via Probabilistic Incremental Improvement
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1m0EU6QXj6](https://openreview.net/forum?id=1m0EU6QXj6)  
 **Area**: Reinforcement Learning / Safe Reinforcement Learning  
-**Keywords**: Constrained Markov Decision Process, Safe Reinforcement Learning, MPO, Incremental Improvement, Log-barrier
+**Keywords**: Constrained Markov Decision Process, Safe Reinforcement Learning, MPO, Incremental Improvement, Log-barrier  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/](https://en.papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/)  
 
 ## TL;DR
 SafeMPO models "safety" as an inferrable probabilistic event, shifting constrained reinforcement learning from "hard-projecting the policy into the feasible region" to "guaranteeing each step is safer than the last." By leveraging the EM framework of MPO and the log-barrier construction from interior point methods, it formulates a non-parametric proxy problem with geometric convergence guarantees. With only one hyperparameter that does not affect asymptotic behavior, its performance is competitive with or superior to highly tuned constrained RL baselines.

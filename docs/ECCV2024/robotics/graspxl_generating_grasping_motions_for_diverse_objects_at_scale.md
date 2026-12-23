@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b666e7cdce6cb047
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraspXL: Generating Grasping Motions for Diverse Objects at Scale
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.19649](https://arxiv.org/abs/2403.19649)  
 **Code**: [Available](https://eth-ait.github.io/graspxl/)  
 **Area**: Robotics  
-**Keywords**: Grasp motion generation, dexterous manipulation, reinforcement learning, large-scale generalization, multi-objective control
+**Keywords**: Grasp motion generation, dexterous manipulation, reinforcement learning, large-scale generalization, multi-objective control  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/](https://en.papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/)  
 
 ## TL;DR
 

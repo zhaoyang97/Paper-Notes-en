@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae6df39302da6419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/m2rc-eval_massively_multilingual_repository-level_code_completion_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/m2rc-eval_massively_multilingual_repository-level_code_completion_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # M2rc-Eval: Massively Multilingual Repository-level Code Completion Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.21157](https://arxiv.org/abs/2410.21157)  
 **Code**: [github.com/M2RC-Eval-Team/M2RC-Eval](https://github.com/M2RC-Eval-Team/M2RC-Eval)  
 **Area**: Multilingual Translation  
-**Keywords**: Code completion, Repository-level code, Multilingual evaluation, Abstract Syntax Tree, Fine-grained annotation
+**Keywords**: Code completion, Repository-level code, Multilingual evaluation, Abstract Syntax Tree, Fine-grained annotation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/m2rc-eval_massively_multilingual_repository-level_code_completion_evaluation/](https://en.papernotes.org/ACL2025/multilingual_mt/m2rc-eval_massively_multilingual_repository-level_code_completion_evaluation/)  
 
 ## TL;DR
 

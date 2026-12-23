@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ba90397d96fc6c26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamical properties of dense associative memory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TeDkzf34hs](https://openreview.net/forum?id=TeDkzf34hs)  
 **Code**: None  
 **Area**: Learning Theory / Dynamics of Associative Memory  
-**Keywords**: Dense Associative Memory, Modern Hopfield Networks, Generating Functional Analysis, Basin of Attraction, Storage Capacity
+**Keywords**: Dense Associative Memory, Modern Hopfield Networks, Generating Functional Analysis, Basin of Attraction, Storage Capacity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/](https://en.papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/)  
 
 ## TL;DR
 This paper provides the first asymptotically exact solution for the **dynamics** of dense associative memory (modern Hopfield networks) in the large system limit using Generating Functional Analysis (GFA). It quantitatively characterizes convergence time and the size of the basin of attraction during the recall process, revealing that for activation non-linearity order $n \ge 3$, recall no longer injects additional noise into itself—identifying the root cause of why modern Hopfield networks are more robust than classical models.

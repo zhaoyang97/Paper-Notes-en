@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 73a06ba32ae48b43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Text Quality Interventions Reshape Neural Scaling Laws for LLMs: Empirical Study
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZC5QBfdOw7](https://openreview.net/forum?id=ZC5QBfdOw7)  
 **Area**: LLM Pre-training / Scaling Laws / Data Quality  
 **Keywords**: Neural Scaling Laws, Data Quality Intervention, Compute-Optimal, Deduplication, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/](https://en.papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/)  
 
 ## TL;DR
 The authors construct QualityPajama, a suite of 23 datasets with different quality interventions, and train 2000+ models to systematically measure how "filtering / deduplication / LLM rewriting" reshapes all five parameters of neural scaling laws. They find that data interventions simultaneously change both scaling coefficients and exponents (unlike architectural changes which mainly affect coefficients), causing the compute-optimal token-to-parameter ratio to fluctuate by orders of magnitude, thereby establishing scaling law analysis as a principled framework for evaluating data strategies.

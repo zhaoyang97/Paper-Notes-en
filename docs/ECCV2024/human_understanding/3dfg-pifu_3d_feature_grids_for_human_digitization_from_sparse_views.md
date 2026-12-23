@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 803db40edc719a93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DFG-PIFu: 3D Feature Grids for Human Digitization from Sparse Views
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/kcyt/3DFG-PIFu](https://github.com/kcyt/3DFG-PIFu)  
 **Area**: Other  
-**Keywords**: Human Reconstruction, Multi-view Reconstruction, Pixel-aligned Implicit Functions, 3D Feature Grids, SMPL-X
+**Keywords**: Human Reconstruction, Multi-view Reconstruction, Pixel-aligned Implicit Functions, 3D Feature Grids, SMPL-X  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/](https://en.papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)  
 
 ## TL;DR
 

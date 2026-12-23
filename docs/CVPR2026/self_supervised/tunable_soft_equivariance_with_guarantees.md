@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ebbd29718295c423
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/tunable_soft_equivariance_with_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/tunable_soft_equivariance_with_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tunable Soft Equivariance with Guarantees
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ebbd29718295c423
 **Code**: To be confirmed  
 **Area**: Representation Learning / Equivariance Theory  
 **Keywords**: Soft Equivariance, Equivariant Error Bounds, Lie Algebra Projection, Schur Decomposition, Pre-trained Model Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/tunable_soft_equivariance_with_guarantees/](https://en.papernotes.org/CVPR2026/self_supervised/tunable_soft_equivariance_with_guarantees/)  
 
 ## TL;DR
 This paper proposes an architecture-agnostic "soft equivariant" framework: projecting the weights of any pre-trained model into a subspace determined by the Lie algebra representation of a group. Using a truncation threshold $b$, the model can be continuously tuned from "fully equivariant" to "fully non-equivariant," while providing a provable upper bound on the equivariant error. It simultaneously improves accuracy and reduces equivariant error in ImageNet classification, segmentation, and trajectory prediction.

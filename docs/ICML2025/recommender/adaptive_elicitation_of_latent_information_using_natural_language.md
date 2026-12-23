@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 616051ac449607c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/adaptive_elicitation_of_latent_information_using_natural_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/adaptive_elicitation_of_latent_information_using_natural_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Elicitation of Latent Information Using Natural Language
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: 616051ac449607c9
 **Code**: [namkoong-lab/adaptive-elicitation](https://github.com/namkoong-lab/adaptive-elicitation)  
 **Area**: Recommender Systems / Information Acquisition  
 **Keywords**: Adaptive Information Acquisition, Uncertainty Quantification, Meta-Learning, LLM Fine-Tuning, Active Learning, Predictive View  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/adaptive_elicitation_of_latent_information_using_natural_language/](https://en.papernotes.org/ICML2025/recommender/adaptive_elicitation_of_latent_information_using_natural_language/)  
 
 ## TL;DR
 

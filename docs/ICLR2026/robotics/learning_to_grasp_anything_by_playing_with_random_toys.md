@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dede85f2d3de883b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Grasp Anything By Playing with Random Toys
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: dede85f2d3de883b
 **Code**: [https://lego-grasp.github.io/](https://lego-grasp.github.io/)  
 **Area**: Robotics / Grasping / Generalization  
 **Keywords**: Object-centric representation, Shape primitives, Zero-shot grasping, Detection pooling, Behavior Cloning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/](https://en.papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/)  
 
 ## TL;DR
 LEGO trains a grasping policy using 3D-printed "toys" randomly assembled from four shape primitives: spheres, boxes, cylinders, and rings. By employing a Detection Pooling (DetPool) mechanism that constrains visual attention to target objects to learn object-centric representations, it achieves a 67% zero-shot success rate on real-world YCB objects, outperforming VLA models that use significantly more data and parameters.

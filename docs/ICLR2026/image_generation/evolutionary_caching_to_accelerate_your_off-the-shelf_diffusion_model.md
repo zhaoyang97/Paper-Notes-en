@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a16b961861316c06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolutionary Caching to Accelerate Your Off-the-Shelf Diffusion Model
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.15682](https://arxiv.org/abs/2506.15682)  
 **Code**: Yes ([Project Page](https://research.aniaggarwal.com/ecad))  
 **Area**: Image Generation  
-**Keywords**: Diffusion Model Acceleration, Cache Scheduling, Genetic Algorithm, Pareto Optimization, Training-free
+**Keywords**: Diffusion Model Acceleration, Cache Scheduling, Genetic Algorithm, Pareto Optimization, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/](https://en.papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7ef3701eebbd6c0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARSHAL: Incentivizing Multi-Agent Reasoning via Self-Play with Strategic LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7ef3701eebbd6c0a
 **Code**: Open source (Project Page + Code, see OpenReview)  
 **Area**: LLM Agent  
 **Keywords**: Multi-agent reasoning, Self-play, GRPO, Credit assignment, Advantage estimation, Strategic games  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/](https://en.papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/)  
 
 ## TL;DR
 MARSHAL utilizes a GRPO modification specifically designed for "multi-turn + multi-agent" scenarios (**turn-level advantage estimation with summation before normalization** + **role-based group normalization**). By training Qwen3-4B through self-play in cooperative and competitive strategic games, the model acquires reasoning capabilities that zero-shot transfer to multi-agent systems like MAD/AutoGen, consistently improving performance on math and QA benchmarks.

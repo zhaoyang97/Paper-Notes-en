@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 192998ef6614c180
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeAdapt: Unleashing Diffusion Priors for Ultra-High-Definition Image Restoration
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 192998ef6614c180
 **Code**: To be confirmed  
 **Area**: Image Restoration / Diffusion Model Priors / Ultra-High-Definition Image Processing  
 **Keywords**: UHD Image Restoration, Latent Diffusion Models, Training-free Guidance, Frequency Domain Guidance, VAE Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/](https://en.papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/)  
 
 ## TL;DR
 This paper proposes a training-free "Frequency-Feature Collaborative Guidance" (FFSG) mechanism. It utilizes the phase spectrum of a low-resolution reference image and global attention to constrain local generation during each denoising step of patch-based inference. Combined with an optional VAE decoder fine-tuning module, it achieves plug-and-play adaptation of pretrained LDMs for Ultra-High-Definition (4K/8K) image restoration, providing an average PSNR Gain of over 2 dB without modifying the U-Net.

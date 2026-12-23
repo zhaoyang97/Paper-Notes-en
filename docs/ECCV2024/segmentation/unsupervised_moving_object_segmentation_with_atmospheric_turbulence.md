@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ef0c19e841835e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Moving Object Segmentation with Atmospheric Turbulence
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.03572](https://arxiv.org/abs/2311.03572)  
 **Code**: None (Dataset page: [https://turb-research.github.io/DOST/](https://turb-research.github.io/DOST/))  
 **Area**: Segmentation  
-**Keywords**: Unsupervised segmentation, Atmospheric turbulence, Motion segmentation, Region growing, Epipolar geometry
+**Keywords**: Unsupervised segmentation, Atmospheric turbulence, Motion segmentation, Region growing, Epipolar geometry  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/](https://en.papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)  
 
 ## TL;DR
 This paper proposes an unsupervised method to segment moving objects in atmospheric turbulence videos using a "detect-then-grow" strategy. It first separates real motion from turbulent motion using epipolar geometric consistency checks based on Sampson distance, then performs region growing from high-confidence seed pixels to generate segmentation masks, and finally refines the masks with a spatio-temporal consistency loss. It substantially outperforms existing methods on DOST, the first real turbulence video dataset (achieving a 60.1% IoU gain).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cb2abeb04fdbaed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Reward-Guided Image Editing via Trajectory Optimal Control
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25845](https://arxiv.org/abs/2509.25845)  
 **Code**: None  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Optimal Control, Reward-Guided, training-free, Adjoint State, Pontryagin's Maximum Principle
+**Keywords**: Optimal Control, Reward-Guided, training-free, Adjoint State, Pontryagin's Maximum Principle  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/](https://en.papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/)  
 
 ## TL;DR
 Reward-guided image editing is reformulated as a trajectory optimal control problem. The reverse process of diffusion/flow models is treated as a controllable trajectory, optimized via adjoint state iteration based on Pontryagin's Maximum Principle (PMP) across the entire trajectory. This achieves effective training-free reward-guided editing without reward hacking.

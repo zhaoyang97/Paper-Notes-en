@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ab89fd7eeccd10c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/mofrr_mixture_of_diffusion_models_for_face_retouching_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/mofrr_mixture_of_diffusion_models_for_face_retouching_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoFRR: Mixture of Diffusion Models for Face Retouching Restoration
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19770](https://arxiv.org/abs/2507.19770)  
 **Code**: Unavailable  
 **Area**: Image Generation / Face Restoration
-**Keywords**: Face retouching restoration, mixture of experts, wavelet transform, diffusion models, frequency-domain decomposition
+**Keywords**: Face retouching restoration, mixture of experts, wavelet transform, diffusion models, frequency-domain decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/mofrr_mixture_of_diffusion_models_for_face_retouching_restoration/](https://en.papernotes.org/ICCV2025/image_generation/mofrr_mixture_of_diffusion_models_for_face_retouching_restoration/)  
 
 ## TL;DR
 

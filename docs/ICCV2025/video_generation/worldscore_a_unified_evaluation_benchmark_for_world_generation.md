@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 630671120326b5dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/worldscore_a_unified_evaluation_benchmark_for_world_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/worldscore_a_unified_evaluation_benchmark_for_world_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldScore: A Unified Evaluation Benchmark for World Generation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2504.00983](https://arxiv.org/abs/2504.00983)  
 **Code**: [GitHub](https://haoyi-duan.github.io/WorldScore/)  
 **Area**: Video Generation  
-**Keywords**: World generation, unified evaluation benchmark, 3D/4D scene generation, video generation, multi-dimensional evaluation metrics
+**Keywords**: World generation, unified evaluation benchmark, 3D/4D scene generation, video generation, multi-dimensional evaluation metrics  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/worldscore_a_unified_evaluation_benchmark_for_world_generation/](https://en.papernotes.org/ICCV2025/video_generation/worldscore_a_unified_evaluation_benchmark_for_world_generation/)  
 
 ## TL;DR
 

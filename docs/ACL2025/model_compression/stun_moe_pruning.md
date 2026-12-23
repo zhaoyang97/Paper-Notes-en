@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d28440da2700c186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/stun_moe_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/stun_moe_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # STUN: Structured-Then-Unstructured Pruning for Scalable MoE Pruning
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.06211](https://arxiv.org/abs/2409.06211)  
 **Code**: [https://github.com/thnkinbtfly/STUN](https://github.com/thnkinbtfly/STUN)  
 **Area**: Model Compression  
-**Keywords**: MoE Pruning, Structured Pruning, Unstructured Pruning, Expert Clustering, Sparsification
+**Keywords**: MoE Pruning, Structured Pruning, Unstructured Pruning, Expert Clustering, Sparsification  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/stun_moe_pruning/](https://en.papernotes.org/ACL2025/model_compression/stun_moe_pruning/)  
 
 ## TL;DR
 

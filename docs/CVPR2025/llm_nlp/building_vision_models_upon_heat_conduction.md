@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c76a9baf3e38b5e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building Vision Models upon Heat Conduction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.16555](https://arxiv.org/abs/2405.16555)  
 **Code**: [https://github.com/MzeroMiko/vHeat](https://github.com/MzeroMiko/vHeat)  
 **Area**: LLM/NLP  
-**Keywords**: vision backbone, heat conduction, DCT, efficient attention, vHeat
+**Keywords**: vision backbone, heat conduction, DCT, efficient attention, vHeat  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/](https://en.papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/)  
 
 ## TL;DR
 A vision backbone named vHeat is proposed, which models image patches as heat sources and utilizes physical heat conduction equations via DCT/IDCT transforms to achieve global information propagation with $O(N^{1.5})$ complexity. It achieves 84.0% top-1 accuracy on ImageNet-1K with 3x higher throughput and 80% less GPU memory overhead.

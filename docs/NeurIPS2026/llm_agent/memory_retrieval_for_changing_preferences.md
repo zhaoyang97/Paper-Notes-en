@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 91aab32158d66f60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/memory_retrieval_for_changing_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/memory_retrieval_for_changing_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory Retrieval for Changing Preferences
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.02976](https://arxiv.org/abs/2606.02976)  
 **OpenReview**: [https://openreview.net/forum?id=9IKtbR4EmY](https://openreview.net/forum?id=9IKtbR4EmY)  
 **Area**: LLM Agent  
-**Keywords**: Personalized Memory Retrieval, Dynamic User Preferences, Bayes Factor, Utility Estimation, Memory Gating
+**Keywords**: Personalized Memory Retrieval, Dynamic User Preferences, Bayes Factor, Utility Estimation, Memory Gating  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/memory_retrieval_for_changing_preferences/](https://en.papernotes.org/NeurIPS2026/llm_agent/memory_retrieval_for_changing_preferences/)  
 
 ## TL;DR
 Addressing the critical vulnerability where conventional semantic retrieval surfaces obsolete or purely topical distractors in personalized dialogues, this paper introduces an evidence utility framework grounded in Bayes factors to unify memory access gating and turn selection, demonstrating substantial accuracy gains across long-context benchmarks under evolving preferences through joint controller-reader fine-tuning.

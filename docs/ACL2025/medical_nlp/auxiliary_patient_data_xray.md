@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 17c4e460e3a797eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Impact of Auxiliary Patient Data on Automated Chest X-Ray Report Generation and How to Incorporate It
 
 **Conference**: ACL 2025 (Long Paper)  
@@ -22,6 +25,7 @@ content_hash: 17c4e460e3a797eb
 **Code**: [GitHub (Anonymous)](https://anonymous.4open.science/r/anon-D83E) | [HuggingFace Model](https://huggingface.co/aehrc/cxrmate)  
 **Area**: Medical NLP  
 **Keywords**: Chest X-ray report generation, multimodal language models, auxiliary patient data, electronic health records, reinforcement learning  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/](https://en.papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/)  
 
 ## TL;DR
 This paper investigates how to integrate Emergency Department (ED) patient data (vital signs, medications, triage information, etc.) into multimodal language models for automated chest X-ray report generation. It proposes a method to convert heterogeneous tabular data, text, and images into unified embeddings, which significantly improves the clinical accuracy of reports on the MIMIC-CXR + MIMIC-IV-ED datasets, outperforming multiple baseline models including CXRMate-RRG24.

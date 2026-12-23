@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb3f27f2e4e77b28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/reliable_clustering_number_estimation_for_contrastive_multi-view_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/reliable_clustering_number_estimation_for_contrastive_multi-view_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Clustering Number Estimation for Contrastive Multi-View Clustering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Reliable_Clustering_Number_Estimation_for_Contrastive_Multi_View_Clustering_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multi-view Clustering  
-**Keywords**: Contrastive Multi-view Clustering, Clustering Number Estimation, Reinforcement Learning, Representation Degeneration, JSD View Weighting
+**Keywords**: Contrastive Multi-view Clustering, Clustering Number Estimation, Reinforcement Learning, Representation Degeneration, JSD View Weighting  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/reliable_clustering_number_estimation_for_contrastive_multi-view_clustering/](https://en.papernotes.org/CVPR2026/multimodal_vlm/reliable_clustering_number_estimation_for_contrastive_multi-view_clustering/)  
 
 ## TL;DR
 RCNMC utilizes a semantic-aware contrastive module with JSD adaptive weighting to mitigate representation degeneration—where low-quality views degrade high-quality ones. By modeling the "estimation of cluster number $K$" as a Markov Decision Process (MDP) and using Reinforcement Learning (RL) to automatically infer $K$ within a single training session, the method achieves or exceeds the performance of contrastive methods using ground-truth $K$ across 9 multi-view datasets without pre-setting $K$ or relying on labels.

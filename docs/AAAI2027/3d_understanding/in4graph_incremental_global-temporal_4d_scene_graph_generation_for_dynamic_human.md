@@ -12,12 +12,16 @@ tags:
 content_hash: 6e27af275ccbb706
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human/) for clean math rendering, diagrams, and cross-venue search.
+
 # In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments
 
 **Conference**: AAAI 2027 (acceptance reported in the author version; not independently verified)  
 **arXiv**: [2612.04994](https://arxiv.org/abs/2612.04994)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 4D scene graphs, 3D relation understanding, human–object interaction, streaming inference  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human/](https://en.papernotes.org/AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human/)  
 
 ## TL;DR
 

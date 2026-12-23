@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 624529ce064ab95b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/) for clean math rendering, diagrams, and cross-venue search.
+
 # ERAlign: Energy-based Representation Alignment of GNNs and LLMs on Text-attributed Graphs
 
 **Conference**: ICML2026  
 **arXiv**: [2606.10461](https://arxiv.org/abs/2606.10461)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / GNN-LLM Representation Alignment  
-**Keywords**: Text-attributed Graphs, GNN-LLM Alignment, Energy-based Model, Energy Discrepancy, Cramér Distance
+**Keywords**: Text-attributed Graphs, GNN-LLM Alignment, Energy-based Model, Energy Discrepancy, Cramér Distance  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/](https://en.papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/)  
 
 ## TL;DR
 Addressing the difficulty of aligning GNN and LLM representations on Text-Attributed Graphs (TAGs), this paper proposes a **set energy-based model (set EBM)**. It projects both representations into a shared latent space, measures distribution misalignment using Cramér distance for layer-wise alignment, and employs a sampling-free **Energy Discrepancy (ED)** training objective to minimize energy. The method achieves state-of-the-art (SOTA) performance across 8 TAG datasets.

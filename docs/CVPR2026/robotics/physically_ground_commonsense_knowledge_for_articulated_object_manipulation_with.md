@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65a418cf7494c7c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physically Ground Commonsense Knowledge for Articulated Object Manipulation with Analytic Concepts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Physically_Ground_Commonsense_Knowledge_for_Articulated_Object_Manipulation_with_Analytic_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Articulated Object Manipulation, Commonsense Knowledge Grounding, Analytic Concepts, MLLM, 6-DoF Pose Estimation
+**Keywords**: Articulated Object Manipulation, Commonsense Knowledge Grounding, Analytic Concepts, MLLM, 6-DoF Pose Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/](https://en.papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/)  
 
 ## TL;DR
 This paper proposes "analytic concepts"—a procedural representation of object structure and manipulation knowledge defined via mathematical symbols, directly computable and simulatable by machines. It grounds semantic-level commonsense reasoned by MLLMs into the physical world to guide robots in manipulating articulated objects, achieving approximately a 27% improvement over A3VLM on unseen categories in simulation.

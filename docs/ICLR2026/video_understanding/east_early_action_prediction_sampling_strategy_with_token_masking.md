@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4917090aa4a8e46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAST: Early Action Prediction Sampling Strategy with Token Masking
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3Genv8DQgf](https://openreview.net/forum?id=3Genv8DQgf)  
 **Code**: https://github.com/ivasovic/east  
 **Area**: Video Understanding / Early Action Prediction  
-**Keywords**: Early Action Prediction, Observation Ratio Sampling, Token Masking, ViT Video Encoder, Predictive Decoder
+**Keywords**: Early Action Prediction, Observation Ratio Sampling, Token Masking, ViT Video Encoder, Predictive Decoder  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/](https://en.papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/)  
 
 ## TL;DR
 EAST introduces a training strategy that randomly samples the observation ratio $\rho$, allowing a **single model** to perform early action prediction across all observation ratios. Combined with a "dual classification compound loss (present + future)" and "difference masking" that discards half of the tokens based on temporal redundancy, it outperforms previous state-of-the-art methods by 10.1, 7.7, and 3.9 percentage points on NTU60, SSv2, and UCF101, respectively, while halving training memory and time.

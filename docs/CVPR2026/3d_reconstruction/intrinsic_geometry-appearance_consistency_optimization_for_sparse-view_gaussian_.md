@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8388065f63368e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Geometry-Appearance Consistency Optimization for Sparse-View Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Intrinsic_Geometry-Appearance_Consistency_Optimization_for_Sparse-View_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: [Project Page ICO-GS](https://KaiqiangXiong.github.io/ICO-GS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view, 3D Gaussian Splatting, Geometry-Appearance Consistency, Multi-view Photometric Consistency, Virtual Views
+**Keywords**: Sparse-view, 3D Gaussian Splatting, Geometry-Appearance Consistency, Multi-view Photometric Consistency, Virtual Views  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/](https://en.papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/)  
 
 ## TL;DR
 ICO-GS attributes the degradation of sparse-view 3DGS to "loss of intrinsic consistency between geometry and appearance." It first constrains geometry using feature-domain multi-view photometric consistency (enhanced by pixel-wise top-k selection and edge-aware smoothing), then filters reliable depths via cycle-consistency to synthesize virtual views for supervising appearance. It consistently outperforms existing sparse-view baselines on LLFF/DTU/Blender, particularly in textureless regions.

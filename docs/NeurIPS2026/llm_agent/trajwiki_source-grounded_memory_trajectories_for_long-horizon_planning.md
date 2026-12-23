@@ -15,12 +15,16 @@ date: 2026-10-30
 content_hash: 7c5d4f1092a18840
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.00967](https://arxiv.org/abs/2608.00967)  
 **Area**: Dialogue Systems  
-**Keywords**: Long-Horizon Conversational Agents, Memory Evolution Trajectories, Memory Wiki, Evidence-Grounded Retrieval, Claim Lifecycle Management
+**Keywords**: Long-Horizon Conversational Agents, Memory Evolution Trajectories, Memory Wiki, Evidence-Grounded Retrieval, Claim Lifecycle Management  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/](https://en.papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/)  
 
 ## TL;DR
 TrajWiki addresses memory fragmentation and non-traceable overwriting in long-horizon conversational agents by representing dialogue history as source-grounded memory evolution trajectories with claim-level update operations, and compiling them into an interlinked Memory Wiki for hierarchical routing and provenance-verified response generation.

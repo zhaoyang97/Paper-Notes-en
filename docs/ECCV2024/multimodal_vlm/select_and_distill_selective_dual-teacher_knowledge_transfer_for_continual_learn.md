@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e81f33528e307d1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Select and Distill: Selective Dual-Teacher Knowledge Transfer for Continual Learning on Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.09296](https://arxiv.org/abs/2403.09296)  
 **Code**: [Project Page](https://chuyu.org/research/snd)  
 **Area**: Multimodal VLM  
-**Keywords**: Continual Learning, Knowledge Distillation, Vision-Language Models, Catastrophic Forgetting, Zero-Shot Transfer
+**Keywords**: Continual Learning, Knowledge Distillation, Vision-Language Models, Catastrophic Forgetting, Zero-Shot Transfer  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/](https://en.papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)  
 
 ## TL;DR
 This paper proposes a Selective Dual-Teacher Knowledge Transfer (SND) framework. By measuring the representation discrepancy between the pre-trained VLM and the recently fine-tuned VLM, it adaptively selects the appropriate teacher for knowledge distillation on an unlabeled reference dataset, mitigating catastrophic forgetting while maintaining zero-shot classification capabilities.

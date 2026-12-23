@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c71a4608018bcf3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/) for clean math rendering, diagrams, and cross-venue search.
+
 # VULCAN: Tool-Augmented Multi Agents for Iterative 3D Object Arrangement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kuang_VULCAN_Tool-Augmented_Multi_Agents_for_Iterative_3D_Object_Arrangement_CVPR_2026_paper.html)  
 **Code**: [vulcan-3d.github.io](https://vulcan-3d.github.io) (Project Page)  
 **Area**: Agent / 3D Vision  
-**Keywords**: Multi-Agent, Tool-Augmented, 3D Object Arrangement, MCP, Long-horizon Planning
+**Keywords**: Multi-Agent, Tool-Augmented, 3D Object Arrangement, MCP, Long-horizon Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/](https://en.papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/)  
 
 ## TL;DR
 VULCAN upgrades "3D object repositioning based on instructions" from a single-step edit to a multi-agent long-horizon task with a "Plan-Execute-Evaluate" loop. It replaces fragile raw script operations with MCP vision APIs and constraint solvers, utilizes three types of specialized agents to distribute global planning and local execution, and incorporates adaptive backtracking search to recover from deadlocks. On 25 complex scenes, it reduces collision and floating rates to 0, significantly outperforming all baselines.

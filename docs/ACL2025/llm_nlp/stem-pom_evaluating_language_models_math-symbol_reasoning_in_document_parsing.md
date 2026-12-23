@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f20b8961ef702c54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEM-PoM: Evaluating Language Models Math-Symbol Reasoning in Document Parsing
 
 **Conference**: ACL2025  
 **arXiv**: [2411.00387](https://arxiv.org/abs/2411.00387)  
 **Code**: [jiaruzouu/STEM-PoM](https://github.com/jiaruzouu/STEM-PoM)  
 **Area**: LLM/NLP  
-**Keywords**: Mathematical Symbol Classification, Part-of-Math Tagging, benchmark, Document Parsing, Mathematical Reasoning
+**Keywords**: Mathematical Symbol Classification, Part-of-Math Tagging, benchmark, Document Parsing, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/](https://en.papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/)  
 
 ## TL;DR
 This paper proposes the STEM-PoM benchmark dataset (2K+ math-symbol instances), combining Part-of-Math Tagging with document parsing to systematically evaluate LLMs' capacity to classify contextual polysemy in mathematical symbols. It demonstrates that improvements in symbol classification can be transferred to enhance downstream mathematical reasoning performance.

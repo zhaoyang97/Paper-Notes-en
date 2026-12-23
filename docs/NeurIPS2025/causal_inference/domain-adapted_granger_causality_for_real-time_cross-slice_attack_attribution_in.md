@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 177940db75c3c425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/domain-adapted_granger_causality_for_real-time_cross-slice_attack_attribution_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/domain-adapted_granger_causality_for_real-time_cross-slice_attack_attribution_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain-Adapted Granger Causality for Real-Time Cross-Slice Attack Attribution in 6G Networks
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.05165](https://arxiv.org/abs/2510.05165)  
 **Code**: To be confirmed (authors declare Apache 2.0 open-source release)  
 **Area**: Causal Inference
-**Keywords**: Granger causality, 6G network slicing, cross-slice attack attribution, resource contention, real-time security
+**Keywords**: Granger causality, 6G network slicing, cross-slice attack attribution, resource contention, real-time security  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/domain-adapted_granger_causality_for_real-time_cross-slice_attack_attribution_in/](https://en.papernotes.org/NeurIPS2025/causal_inference/domain-adapted_granger_causality_for_real-time_cross-slice_attack_attribution_in/)  
 
 ## TL;DR
 

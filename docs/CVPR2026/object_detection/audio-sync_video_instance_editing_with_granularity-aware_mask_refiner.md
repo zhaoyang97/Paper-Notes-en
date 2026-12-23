@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dd065af26d4f269d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/audio-sync_video_instance_editing_with_granularity-aware_mask_refiner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/audio-sync_video_instance_editing_with_granularity-aware_mask_refiner/) for clean math rendering, diagrams, and cross-venue search.
+
 # Audio-sync Video Instance Editing with Granularity-Aware Mask Refiner
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: dd065af26d4f269d
 **Code**: https://hjzheng.net/projects/AVI-Edit/ (Project page; no open-source code)  
 **Area**: Video Editing / Diffusion Models / Audio-Visual Synchronization  
 **Keywords**: Audio-video synchronized editing, instance-level editing, mask refinement, audio Agent, flow matching  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/audio-sync_video_instance_editing_with_granularity-aware_mask_refiner/](https://en.papernotes.org/CVPR2026/object_detection/audio-sync_video_instance_editing_with_granularity-aware_mask_refiner/)  
 
 ## TL;DR
 AVI-Edit performs "audio-visual synchronized instance-level video editing" on a pre-trained video diffusion backbone. It utilizes a **Granularity-Aware Mask Refiner** to progressively refine rough user-provided masks (even bounding boxes) into precise instance contours, paired with a **Self-Feedback Audio Agent** (a separate-generate-remix-rework pipeline) to produce accompanying audio temporally aligned with the edited visuals. It significantly outperforms existing methods in visual quality, condition following, and audio-visual synchronization.

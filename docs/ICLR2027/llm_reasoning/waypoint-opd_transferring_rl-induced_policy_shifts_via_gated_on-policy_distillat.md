@@ -14,6 +14,9 @@ content_hash: b80320987a05d91c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Waypoint-OPD: Transferring RL-Induced Policy Shifts via Gated On-Policy Distillation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ndjcK7Ozn2](https://openreview.net/forum?id=ndjcK7Ozn2)  
 **Code**: [https://github.com/hhhbxloveai/WaypointOPD](https://github.com/hhhbxloveai/WaypointOPD)  
 **Area**: Reasoning  
-**Keywords**: On-Policy Distillation, Policy-Shift Transfer, RL Reasoning, Temporal Agreement Gating, Weak-to-Strong Generalization
+**Keywords**: On-Policy Distillation, Policy-Shift Transfer, RL Reasoning, Temporal Agreement Gating, Weak-to-Strong Generalization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/](https://en.papernotes.org/ICLR2027/llm_reasoning/waypoint-opd_transferring_rl-induced_policy_shifts_via_gated_on-policy_distillat/)  
 
 ## TL;DR
 Waypoint-OPD uses an intermediate checkpoint (Waypoint) from the same teacher reinforcement learning (RL) run to measure directional agreement between early and late policy shifts on student-visited prefixes, gating the endpoint shift with one extra frozen-teacher scoring pass to achieve the highest domain average across all six math and code settings on Qwen3-8B, 14B, and 30B-A3B.

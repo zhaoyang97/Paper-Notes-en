@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 486b3c4c43b30d9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/unsupervised_imaging_inverse_problems_with_diffusion_distribution_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/unsupervised_imaging_inverse_problems_with_diffusion_distribution_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Imaging Inverse Problems with Diffusion Distribution Matching
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.14605](https://arxiv.org/abs/2506.14605)  
 **Code**: [https://github.com/inria-thoth/ddm4ip](https://github.com/inria-thoth/ddm4ip)  
 **Area**: Diffusion Models
-**Keywords**: Unsupervised Image Restoration, Inverse Problems, Conditional Flow Matching, Distribution Matching, Forward Model Learning
+**Keywords**: Unsupervised Image Restoration, Inverse Problems, Conditional Flow Matching, Distribution Matching, Forward Model Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/unsupervised_imaging_inverse_problems_with_diffusion_distribution_matching/](https://en.papernotes.org/ICCV2025/image_generation/unsupervised_imaging_inverse_problems_with_diffusion_distribution_matching/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a236280c7fb6726a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/meicoder_decoding_visual_stimuli_from_neural_activity_by_leveraging_most_excitin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/meicoder_decoding_visual_stimuli_from_neural_activity_by_leveraging_most_excitin/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEIcoder: Decoding Visual Stimuli from Neural Activity by Leveraging Most Exciting Inputs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20762](https://arxiv.org/abs/2510.20762)  
 **Code**: [https://github.com/Johnny1188/meicoder](https://github.com/Johnny1188/meicoder)  
 **Area**: Computational Neuroscience / Brain-Computer Interface
-**Keywords**: Visual decoding, Most Exciting Input (MEI), primary visual cortex, neural population activity, adversarial training
+**Keywords**: Visual decoding, Most Exciting Input (MEI), primary visual cortex, neural population activity, adversarial training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/meicoder_decoding_visual_stimuli_from_neural_activity_by_leveraging_most_excitin/](https://en.papernotes.org/NeurIPS2025/computational_biology/meicoder_decoding_visual_stimuli_from_neural_activity_by_leveraging_most_excitin/)  
 
 ## TL;DR
 

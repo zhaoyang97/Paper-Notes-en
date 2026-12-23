@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 220fc413b4838f23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/video-r1_reinforcing_video_reasoning_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/video-r1_reinforcing_video_reasoning_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-R1: Reinforcing Video Reasoning in MLLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.21776](https://arxiv.org/abs/2503.21776)  
 **Code**: [GitHub](https://github.com/tulerfeng/Video-R1)  
 **Area**: Multimodal VLM
-**Keywords**: video reasoning, reinforcement learning, GRPO, temporal modeling, chain-of-thought
+**Keywords**: video reasoning, reinforcement learning, GRPO, temporal modeling, chain-of-thought  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/video-r1_reinforcing_video_reasoning_in_mllms/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/video-r1_reinforcing_video_reasoning_in_mllms/)  
 
 ## TL;DR
 

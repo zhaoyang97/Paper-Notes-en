@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0ed1ac95002f45f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/angle_k-means/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/angle_k-means/) for clean math rendering, diagrams, and cross-venue search.
+
 # Angle k-means: Accelerating Exact k-means via Angular Relationships
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0ed1ac95002f45f2
 **Code**: C/C++ implementation + Python interface provided in supplemental material  
 **Area**: Clustering / Optimization Algorithms / Accelerating Exact k-means  
 **Keywords**: k-means acceleration, exact clustering, geometric pruning, angular relationships, parameter-free  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/angle_k-means/](https://en.papernotes.org/ICLR2026/optimization/angle_k-means/)  
 
 ## TL;DR
 This paper proposes **Angle k-means**, which accelerates the assignment step by precomputing distances and angles between centroids. By utilizing a geometric inequality involving only angular comparisons to prune distant candidate centroids, it runs faster than SOTA methods like Ball k-means and Exp-ns without introducing any hyperparameters or altering the final clustering results.

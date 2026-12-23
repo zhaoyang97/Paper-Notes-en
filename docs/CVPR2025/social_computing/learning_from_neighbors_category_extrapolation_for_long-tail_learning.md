@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10c58c15b99631a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Neighbors: Category Extrapolation for Long-Tail Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.15980](https://arxiv.org/abs/2410.15980)  
 **Code**: To be released  
 **Area**: Social Computing  
-**Keywords**: Long-tail learning, Category extrapolation, LLM data augmentation, Neighboring category discovery, Classifier masking
+**Keywords**: Long-tail learning, Category extrapolation, LLM data augmentation, Neighboring category discovery, Classifier masking  
+**Web**: [https://en.papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/](https://en.papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/)  
 
 ## TL;DR
 It is discovered that finer-grained category division naturally mitigates the impact of long-tail imbalance. This paper proposes using LLMs to discover fine-grained auxiliary categories semantically related to existing ones, web crawlers to collect images, and a Neighbor-Silencing Loss to prevent auxiliary classes from dominating. This achieves a 16-percentage-point improvement ($41.4\% \to 57.4\%$) on Few-shot classes in ImageNet-LT.

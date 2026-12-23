@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e8ca549c60ca9cf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm-guided_group_preference_alignment_for_diffusion-based_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm-guided_group_preference_alignment_for_diffusion-based_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLM-Guided Group Preference Alignment for Diffusion-based Human Mesh Recovery
 
 **Conference**: CVPR2026  
@@ -23,7 +26,8 @@ content_hash: e8ca549c60ca9cf3
 **Institution**: Nanyang Technological University, HKUST(GZ), SenseTime Research, A*STAR
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Human Mesh Recovery, diffusion model, VLM, GRPO, Preference Alignment, Critique Agent
+**Keywords**: Human Mesh Recovery, diffusion model, VLM, GRPO, Preference Alignment, Critique Agent  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm-guided_group_preference_alignment_for_diffusion-based_human_mesh_recovery/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vlm-guided_group_preference_alignment_for_diffusion-based_human_mesh_recovery/)  
 
 ## TL;DR
 

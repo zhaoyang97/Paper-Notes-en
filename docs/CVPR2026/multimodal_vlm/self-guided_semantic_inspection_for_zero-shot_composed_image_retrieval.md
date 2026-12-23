@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 549c21a3bf516cdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/self-guided_semantic_inspection_for_zero-shot_composed_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/self-guided_semantic_inspection_for_zero-shot_composed_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-guided Semantic Inspection for Zero-Shot Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Self-guided_Semantic_Inspection_for_Zero-Shot_Composed_Image_Retrieval_CVPR_2026_paper.html)  
 **Code**: https://github.com/Orange1999/DiffComp  
 **Area**: Multi-modal VLM  
-**Keywords**: Composed Image Retrieval, Zero-Shot, Cross-modal Difference, Self-supervision, Adaptive Fusion
+**Keywords**: Composed Image Retrieval, Zero-Shot, Cross-modal Difference, Self-supervision, Adaptive Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/self-guided_semantic_inspection_for_zero-shot_composed_image_retrieval/](https://en.papernotes.org/CVPR2026/multimodal_vlm/self-guided_semantic_inspection_for_zero-shot_composed_image_retrieval/)  
 
 ## TL;DR
 Addressing the training-inference mismatch in Zero-Shot Composed Image Retrieval (ZS-CIR)—where models are trained on "aligned image-text pairs" but must handle "unaligned reference images + modified text" during inference—this paper proposes DiffComp. It introduces a "Differentiate-then-Compose" self-supervised paradigm that actively masks visual regions aligned with text phrases during training to artificially introduce cross-modal differences, followed by difference-aware adaptive fusion. DiffComp achieves SOTA performance across four ZS-CIR benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bb39ad4088cd76d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Classification via Total Correlation Maximization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.13015](https://arxiv.org/abs/2602.13015)  
 **Code**: [https://github.com/hubaak/TCMax](https://github.com/hubaak/TCMax)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Learning, Modality Competition, Total Correlation, Information Theory, Loss Function Design
+**Keywords**: Multimodal Learning, Modality Competition, Total Correlation, Information Theory, Loss Function Design  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/)  
 
 ## TL;DR
 This paper analyzes the modality competition problem in multimodal classification from an information-theoretic perspective. It proposes the TCMax loss function, which maximizes the Total Correlation (TC) between multimodal features and labels. By simultaneously addressing joint learning, unimodal learning, and cross-modal alignment, it outperforms SOTA on several audio-visual and image-text classification benchmarks.

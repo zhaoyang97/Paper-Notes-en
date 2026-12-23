@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46a9d1fe5072741e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianPile: A Unified Sparse Gaussian Splatting Framework for Slice-based Volumetric Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20611](https://arxiv.org/abs/2603.20611)  
 **Code**: None  
 **Area**: Medical Imaging / 3D Reconstruction  
-**Keywords**: 3D Gaussian Splatting, Volume Compression, Slice Imaging, Focus-aware Model, Real-time Rendering
+**Keywords**: 3D Gaussian Splatting, Volume Compression, Slice Imaging, Focus-aware Model, Real-time Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/](https://en.papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/)  
 
 ## TL;DR
 GaussianPile is proposed to extend 3D Gaussian Splatting from surface appearance modeling to slice-based volumetric reconstruction by introducing a focus-aware physical imaging model (Focus Gaussian). It achieves high-quality volumetric compression and reconstruction on ultrasound and light-sheet microscopy data, performing $11\times$ faster than NeRF-based methods and achieving $16\times$ compression compared to voxel grids.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec8044262f91e615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/diffuview_multi-view_diffusion_pretraining_for_3d_aware_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/diffuview_multi-view_diffusion_pretraining_for_3d_aware_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffuView: Multi-View Diffusion Pretraining for 3D-Aware Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DiffuView_Multi-View_Diffusion_Pretraining_for_3D_Aware_Robotic_Manipulation_CVPR_2026_paper.html)  
 **Code**: Not yet public  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Multi-view diffusion pretraining, visual representation, imitation learning, view robustness, diffusion policy
+**Keywords**: Multi-view diffusion pretraining, visual representation, imitation learning, view robustness, diffusion policy  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/diffuview_multi-view_diffusion_pretraining_for_3d_aware_robotic_manipulation/](https://en.papernotes.org/CVPR2026/robotics/diffuview_multi-view_diffusion_pretraining_for_3d_aware_robotic_manipulation/)  
 
 ## TL;DR
 DiffuView treats "multi-view diffusion generation" as a 3D-consistent visual pretraining task—teaching the network to "generate a target view given source view observations and camera poses" to implicitly recover scene geometry. The pretrained diffusion UNet is then utilized as a visual backbone for a diffusion action policy, enabling stable robot arm manipulation even under camera view shifts. It achieves a success rate nearly 20% higher than existing methods in view-offset scenarios.

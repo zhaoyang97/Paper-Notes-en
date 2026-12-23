@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e99370bf8e2b7b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multi-Agent Framework for Feature-Constrained Difficulty Control in Reading Comprehension Item Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2605.19316](https://arxiv.org/abs/2605.19316)  
 **Code**: https://github.com/SeonjeongHwang/mafig  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent generation, Reading comprehension item generation, Difficulty control, Constraint satisfaction, LLM evaluator
+**Keywords**: Multi-agent generation, Reading comprehension item generation, Difficulty control, Constraint satisfaction, LLM evaluator  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/](https://en.papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/)  
 
 ## TL;DR
 This paper proposes MAFIG, a framework that leverages multi-agent collaboration, feature-level evaluators, and iterative revision to generate multiple-choice reading comprehension questions. Compared to single-turn prompting, it significantly improves the satisfaction rate of constraints such as vocabulary, passage length, sentence length, reasoning complexity, factuality, and option neutrality, while providing a more stable monotonic increase in difficulty.

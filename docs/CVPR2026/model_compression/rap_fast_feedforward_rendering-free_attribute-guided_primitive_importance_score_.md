@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cedbccf04db7840f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/rap_fast_feedforward_rendering-free_attribute-guided_primitive_importance_score_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/rap_fast_feedforward_rendering-free_attribute-guided_primitive_importance_score_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAP: Fast Feedforward Rendering-Free Attribute-Guided Primitive Importance Score Prediction for Efficient 3D Gaussian Splatting Processing
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: cedbccf04db7840f
 **Authors**: Kaifa Yang, Qi Yang, Yiling Xu, Zhu Li (SJTU, UMKC)  
 **Code**: [GitHub](https://github.com/yyyykf/RAP)  
 **Area**: Model Compression  
-**Keywords**: 3D Gaussian Splatting, Importance Evaluation, Rendering-free Inference, Feedforward Prediction, Pruning
+**Keywords**: 3D Gaussian Splatting, Importance Evaluation, Rendering-free Inference, Feedforward Prediction, Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/rap_fast_feedforward_rendering-free_attribute-guided_primitive_importance_score_/](https://en.papernotes.org/CVPR2026/model_compression/rap_fast_feedforward_rendering-free_attribute-guided_primitive_importance_score_/)  
 
 ## TL;DR
 

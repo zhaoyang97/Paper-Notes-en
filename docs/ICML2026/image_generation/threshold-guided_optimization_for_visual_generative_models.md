@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 909a28ae22313a70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/threshold-guided_optimization_for_visual_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/threshold-guided_optimization_for_visual_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Threshold-Guided Optimization for Visual Generative Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04653](https://arxiv.org/abs/2605.04653)  
 **Code**: None  
 **Area**: Image Generation / Preference Alignment  
-**Keywords**: Threshold-guided, unpaired preference optimization, scalar feedback, diffusion model alignment, MaskGIT
+**Keywords**: Threshold-guided, unpaired preference optimization, scalar feedback, diffusion model alignment, MaskGIT  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/threshold-guided_optimization_for_visual_generative_models/](https://en.papernotes.org/ICML2026/image_generation/threshold-guided_optimization_for_visual_generative_models/)  
 
 ## TL;DR
 The authors dismantle the paired preference assumption of DPO, proving that the KL-regularized optimal policy inherently compares the reward of each sample to an uncomputable instance-dependent baseline $\tau^*(x)=\beta\log Z(x)$. Consequently, they replace it with a global threshold $\tau$ estimated from score quantiles and incorporate a confidence weight proportional to $|s-\tau|$. This enables stable alignment for Diffusion models and MaskGIT using only scalar scores (without paired preferences), consistently outperforming Diffusion-DPO, KTO, and DSPO across five reward models and three test sets.

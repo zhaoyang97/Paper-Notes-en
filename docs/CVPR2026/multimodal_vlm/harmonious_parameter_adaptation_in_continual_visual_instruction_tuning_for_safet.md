@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00028789064e7d71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harmonious Parameter Adaptation in Continual Visual Instruction Tuning for Safety-Aligned MLLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Harmonious_Parameter_Adaptation_in_Continual_Visual_Instruction_Tuning_for_Safety_Aligned_CVPR_2026_paper.html)  
 **Code**: https://github.com/Minato-Zackie/HPA  
 **Area**: Multimodal VLM  
-**Keywords**: Continual Visual Instruction Tuning, Safety Alignment, Catastrophic Forgetting, Parameter-level Post-training, Safety-Capability Trade-off
+**Keywords**: Continual Visual Instruction Tuning, Safety Alignment, Catastrophic Forgetting, Parameter-level Post-training, Safety-Capability Trade-off  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/](https://en.papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/)  
 
 ## TL;DR
 To address the dual problem where safety-aligned MLLMs both forget old tasks and lose safety during Continual Visual Instruction Tuning (CVIT), this paper proposes HPA: a training-free parameter-level editing approach applied **after** each fine-tuning step. It categorizes parameters into "safety-focused" and "task-focused" based on Hessian importance, utilizes an adaptive balance score to select safety parameters for retention, and applies orthogonal projection to task parameter updates to resist forgetting, thereby preserving both safety and capability without altering the original training workflow.

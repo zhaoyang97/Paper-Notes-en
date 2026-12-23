@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: 471e79961f48995e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/code_intelligence/ichart2code_benchmarking_multimodal_large_language_models_for_interactive_chart_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/code_intelligence/ichart2code_benchmarking_multimodal_large_language_models_for_interactive_chart_/) for clean math rendering, diagrams, and cross-venue search.
+
 # IChart2Code: Benchmarking Multimodal Large Language Models for Interactive Chart Code Generation
 
 **Conference**: AAAI 2027 (author-reported; not independently verified)  
 **arXiv**: [2609.32413](https://arxiv.org/abs/2609.32413)  
 **Area**: Code Intelligence  
 **Keywords**: interactive charts, code generation, browser-based evaluation, interaction trajectories, code revision  
+**Web**: [https://en.papernotes.org/AAAI2027/code_intelligence/ichart2code_benchmarking_multimodal_large_language_models_for_interactive_chart_/](https://en.papernotes.org/AAAI2027/code_intelligence/ichart2code_benchmarking_multimodal_large_language_models_for_interactive_chart_/)  
 
 ## TL;DR
 

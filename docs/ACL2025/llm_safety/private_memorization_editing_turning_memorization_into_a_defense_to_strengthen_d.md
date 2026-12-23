@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4846aff48e04a4b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/private_memorization_editing_turning_memorization_into_a_defense_to_strengthen_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/private_memorization_editing_turning_memorization_into_a_defense_to_strengthen_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Private Memorization Editing: Turning Memorization into a Defense to Strengthen Data Privacy in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.10024](https://arxiv.org/abs/2506.10024)  
 **Code**: [GitHub](https://github.com/elenasofia98/PME)  
 **Area**: AI Safety  
-**Keywords**: Privacy Protection, Model Editing, Training Data Extraction Attack, PII, Memorization
+**Keywords**: Privacy Protection, Model Editing, Training Data Extraction Attack, PII, Memorization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/private_memorization_editing_turning_memorization_into_a_defense_to_strengthen_d/](https://en.papernotes.org/ACL2025/llm_safety/private_memorization_editing_turning_memorization_into_a_defense_to_strengthen_d/)  
 
 ## TL;DR
 

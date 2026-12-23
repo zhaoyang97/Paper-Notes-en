@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a1459c83995df3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpikePingpong: Spike Vision-based Fast-Slow Pingpong Robot System
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d08yOXs1Dl](https://openreview.net/forum?id=d08yOXs1Dl)  
 **Code**: Not yet public (promised to be open-sourced after acceptance)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Spike camera, Fast-slow dual system, Ping-pong robot, Imitation learning, High-speed manipulation
+**Keywords**: Spike camera, Fast-slow dual system, Ping-pong robot, Imitation learning, High-speed manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/](https://en.papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/)  
 
 ## TL;DR
 SpikePingpong integrates the high-frequency vision of a spike camera into a "fast-slow dual-system" perception framework. System 1 utilizes a standard RGB-D camera combined with a physical model for rapid point-of-fall prediction, while System 2 employs a spike camera to train a neural calibrator for correcting physical errors. Combined with the IMPACT module for imitation learning to control the return zone, the system achieves a return hit rate of 92% in a 30cm area and 70% in a 20cm area on a real ABB robotic arm, significantly exceeding human averages.

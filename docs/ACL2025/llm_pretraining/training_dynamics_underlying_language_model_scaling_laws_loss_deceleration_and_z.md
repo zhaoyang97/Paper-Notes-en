@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bad6e1531938d69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Dynamics Underlying Language Model Scaling Laws: Loss Deceleration and Zero-Sum Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05447](https://arxiv.org/abs/2506.05447)  
 **Code**: [https://github.com/mirandrom/zsl](https://github.com/mirandrom/zsl)  
 **Area**: LLM Pretraining  
-**Keywords**: Scaling Laws, Training Dynamics, Loss Deceleration, Zero-Sum Learning, Broken Scaling Laws
+**Keywords**: Scaling Laws, Training Dynamics, Loss Deceleration, Zero-Sum Learning, Broken Scaling Laws  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/](https://en.papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/)  
 
 ## TL;DR
 This work discovers the "loss deceleration" phenomenon in language model training—where the loss curves undergo a piecewise linear transition in log-log space. The root cause is identified as "zero-sum learning" (ZSL), where systematic opposition in per-token gradients leading to destructive interference offsets improvements in some tokens with deterioration in others. Scaling up mitigates ZSL by lowering the deceleration-onset loss $L_d$ and increasing the post-deceleration slope $r_d$, providing a directly actionable mechanism to bypass scaling law bottlenecks.

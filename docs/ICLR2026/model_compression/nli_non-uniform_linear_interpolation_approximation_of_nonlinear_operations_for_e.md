@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d10578c1f0f5d2f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/nli_non-uniform_linear_interpolation_approximation_of_nonlinear_operations_for_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/nli_non-uniform_linear_interpolation_approximation_of_nonlinear_operations_for_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # NLI: Non-uniform Linear Interpolation Approximation of Nonlinear Operations for Efficient LLMs Inference
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d10578c1f0f5d2f8
 **Code**: To be open-sourced (Paper promises release of DP table search and inference code after publication)  
 **Area**: Model Compression / Efficient Inference / HW-SW Co-design  
 **Keywords**: Nonlinear operation approximation, Lookup Table (LUT), Dynamic Programming, FP16, NPU, HW-SW Co-design  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/nli_non-uniform_linear_interpolation_approximation_of_nonlinear_operations_for_e/](https://en.papernotes.org/ICLR2026/model_compression/nli_non-uniform_linear_interpolation_approximation_of_nonlinear_operations_for_e/)  
 
 ## TL;DR
 The selection of piecewise interpolation points for nonlinear functions on an FP16 grid is modeled as a dynamic programming problem to obtain globally optimal, calibration-free non-uniform piecewise linear interpolation tables. Coupled with a two-level addressing hardware circuit, this allows nonlinear operators like SiLU, Softmax, and RMSNorm to achieve near-zero accuracy loss in LLMs while being 4 times more hardware-efficient than the SOTA.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c2815468886bb888
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Raindrop Clarity: A Dual-Focused Dataset for Day and Night Raindrop Removal
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.16957](https://arxiv.org/abs/2407.16957)  
 **Code**: Yes ([https://github.com/jinyeying/RaindropClarity](https://github.com/jinyeying/RaindropClarity))  
 **Area**: Others  
-**Keywords**: Raindrop removal, Dataset, Night images, Dual-focus, Image restoration
+**Keywords**: Raindrop removal, Dataset, Night images, Dual-focus, Image restoration  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/](https://en.papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/)  
 
 ## TL;DR
 

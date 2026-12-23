@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a47a41128c70b773
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering Differences in Strategic Behavior Between Humans and LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.10324](https://arxiv.org/abs/2602.10324)  
 **Code**: Not yet released  
 **Area**: Interpretability / Behavioral Game Theory / LLM Evaluation  
-**Keywords**: Behavioral Game Theory, AlphaEvolve, Program Synthesis, Iterated Rock-Paper-Scissors, Opponent Modeling
+**Keywords**: Behavioral Game Theory, AlphaEvolve, Program Synthesis, Iterated Rock-Paper-Scissors, Opponent Modeling  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/](https://en.papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/)  
 
 ## TL;DR
 This paper utilizes AlphaEvolve (an LLM-based program synthesis framework) to "evolve" interpretable Python behavior models directly from behavioral data. By comparing humans with frontier LLMs in Iterated Rock-Paper-Scissors (IRPS), the study finds that Gemini 2.5 Pro/Flash and GPT 5.1 significantly outperform humans in both win rates and "opponent modeling" dimensions, whereas GPT OSS 120B exhibits deteriorating performance over time.

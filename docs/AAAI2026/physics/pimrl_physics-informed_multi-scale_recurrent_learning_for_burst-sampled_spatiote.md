@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ed85fb618c12922
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.10253](https://arxiv.org/abs/2503.10253)  
 **Code**: None  
 **Area**: Scientific Computing / Physics-Informed Learning
-**Keywords**: physics-informed learning, multi-scale spatiotemporal dynamics, burst sampling, PDE solving, recurrent networks
+**Keywords**: physics-informed learning, multi-scale spatiotemporal dynamics, burst sampling, PDE solving, recurrent networks  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/](https://en.papernotes.org/AAAI2026/physics/pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/)  
 
 ## TL;DR
 This paper proposes PIMRL, a framework for learning from burst-sampled (short high-frequency bursts followed by long intervals) sparse spatiotemporal data. It features a dual-module architecture combining macro-scale latent-space reasoning and micro-scale physics correction, integrated via cross-scale message passing, achieving up to 80% error reduction across 5 PDE benchmarks.

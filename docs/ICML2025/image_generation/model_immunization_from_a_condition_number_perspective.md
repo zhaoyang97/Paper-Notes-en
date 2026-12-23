@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a570f8b732c00f1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/model_immunization_from_a_condition_number_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/model_immunization_from_a_condition_number_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Immunization from a Condition Number Perspective
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23760](https://arxiv.org/abs/2505.23760)  
 **Code**: [amberyzheng/model-immunization-cond-num](https://github.com/amberyzheng/model-immunization-cond-num)  
 **Area**: Image Generation  
-**Keywords**: Model Immunization, Condition Number, Hessian Matrix, Regularization, Transfer Learning
+**Keywords**: Model Immunization, Condition Number, Hessian Matrix, Regularization, Transfer Learning  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/model_immunization_from_a_condition_number_perspective/](https://en.papernotes.org/ICML2025/image_generation/model_immunization_from_a_condition_number_perspective/)  
 
 ## TL;DR
 

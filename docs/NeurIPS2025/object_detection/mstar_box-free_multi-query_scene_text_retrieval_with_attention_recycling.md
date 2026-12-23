@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea398bad64c960a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/mstar_box-free_multi-query_scene_text_retrieval_with_attention_recycling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/mstar_box-free_multi-query_scene_text_retrieval_with_attention_recycling/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSTAR: Box-Free Multi-Query Scene Text Retrieval with Attention Recycling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10609](https://arxiv.org/abs/2506.10609)  
 **Code**: [GitHub](https://github.com/yingift/MSTAR)  
 **Area**: Object Detection / Scene Text Retrieval
-**Keywords**: Scene text retrieval, box-free annotation, multi-query retrieval, attention recycling, vision-language model
+**Keywords**: Scene text retrieval, box-free annotation, multi-query retrieval, attention recycling, vision-language model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/mstar_box-free_multi-query_scene_text_retrieval_with_attention_recycling/](https://en.papernotes.org/NeurIPS2025/object_detection/mstar_box-free_multi-query_scene_text_retrieval_with_attention_recycling/)  
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ tags:
   - "Benchmark Evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=f8reCCiMzH](https://openreview.net/forum?id=f8reCCiMzH)  
 **Code**: [https://github.com/hbhalpha/InterLV-Search-Bench](https://github.com/hbhalpha/InterLV-Search-Bench)  
 **Area**: LLM Agent  
-**Keywords**: Multimodal Agentic Search, Interleaved Multimodal Retrieval, Visual Search Pivot, Multi-Branch Search, Benchmark Evaluation
+**Keywords**: Multimodal Agentic Search, Interleaved Multimodal Retrieval, Visual Search Pivot, Multi-Branch Search, Benchmark Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/](https://en.papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/)  
 
 ## TL;DR
 Introduces InterLV-Search, the first benchmark for interleaved language-vision agentic search across three progressive levels (active visual evidence seeking, controlled offline interleaved search, and open-web multi-branch search), along with the standardized InterLV-Agent framework, revealing that even top-tier multimodal agents struggle with visual search control and evidence integration, remaining below 50% accuracy.

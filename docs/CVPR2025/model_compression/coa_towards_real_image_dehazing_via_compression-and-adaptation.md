@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 83ad543211ff5e51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoA: Towards Real Image Dehazing via Compression-and-Adaptation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05590](https://arxiv.org/abs/2504.05590)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: image dehazing, model compression, domain adaptation, real-world, deployment
+**Keywords**: image dehazing, model compression, domain adaptation, real-world, deployment  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/](https://en.papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/)  
 
 ## TL;DR
 The Compression-and-Adaptation (CoA) framework is proposed for real-world image dehazing: a large-scale model is first trained on synthetic data, and then compressed and adapted to the real-world domain, balancing performance and deployment efficiency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 089fd4bd03428d52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # A.I.R.: Adaptive, Iterative, and Reasoning-based Frame Selection For Video Question Answering
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04428](https://arxiv.org/abs/2510.04428)  
 **Code**: [https://ucf-air.github.io/](https://ucf-air.github.io/)  
 **Area**: Video Understanding  
-**Keywords**: video QA, frame selection, VLM, iterative search, computational efficiency
+**Keywords**: video QA, frame selection, VLM, iterative search, computational efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/](https://en.papernotes.org/ICLR2026/video_understanding/air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/)  
 
 ## TL;DR
 Ours proposes A.I.R., a training-free adaptive-iterative-reasoning-driven frame selection framework. It addresses the dual dilemma of inaccurate similarity in lightweight models (CLIP) and explosive costs of VLM analysis in VideoQA through a two-stage strategy (GMM adaptive initial sampling + iterative VLM fine-grained analysis). Even in the worst-case scenario, it only requires analyzing 72 frames (vs. the 128-frame baseline) while significantly improving performance across multiple long-video benchmarks.

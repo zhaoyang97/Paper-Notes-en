@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da4d10f9c870267a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/long-tail_internet_photo_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/long-tail_internet_photo_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Tail Internet Photo Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Long-Tail_Internet_Photo_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://megadepth-x.github.io (Project page, including dataset/model/code)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Internet photo reconstruction, long-tail distribution, feed-forward 3D foundation models, sparse views, data sampling
+**Keywords**: Internet photo reconstruction, long-tail distribution, feed-forward 3D foundation models, sparse views, data sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/long-tail_internet_photo_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/long-tail_internet_photo_reconstruction/)  
 
 ## TL;DR
 Addressing the "long-tail" dilemma where the vast majority of internet landmarks only have sparse, noisy, and unevenly distributed photos, this work constructs MegaDepth-X, a clean dataset with dense depth representing a scale 8x that of MegaDepth. A sparsity-aware sampling strategy is proposed to sub-sample long-tail-like view distributions from dense "head" scenes. After fine-tuning feed-forward foundation models like π3 and VGGT, the reconstruction robustness in extremely sparse and symmetric/repetitive (doppelganger) scenes is substantially improved without compromising generalization on standard dense benchmarks.

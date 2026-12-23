@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e72fae3bad1018ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/high-fidelity_diffusion_face_swapping_with_id-constrained_facial_conditioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/high-fidelity_diffusion_face_swapping_with_id-constrained_facial_conditioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Fidelity Diffusion Face Swapping with ID-Constrained Facial Conditioning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.22179](https://arxiv.org/abs/2503.22179)  
 **Code**: None  
 **Area**: Diffusion Models/Image Generation  
-**Keywords**: Face Swapping, Diffusion Models, Identity Constraint, Condition Decoupling, Multi-stage Training
+**Keywords**: Face Swapping, Diffusion Models, Identity Constraint, Condition Decoupling, Multi-stage Training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/high-fidelity_diffusion_face_swapping_with_id-constrained_facial_conditioning/](https://en.papernotes.org/CVPR2026/image_generation/high-fidelity_diffusion_face_swapping_with_id-constrained_facial_conditioning/)  
 
 ## TL;DR
 

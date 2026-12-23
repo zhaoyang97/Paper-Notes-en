@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e4ad6f80644b5db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linear Fundamental Matrix Estimation from 7 or 5 Points
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kucukpinar_Linear_Fundamental_Matrix_Estimation_from_7_or_5_Points_CVPR_2026_paper.html)  
 **Code**: https://github.com/CIVA-Lab/v-umlaut  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Fundamental Matrix, Minimal Solver, Two-view Geometry, RANSAC, Virtual Correspondences
+**Keywords**: Fundamental Matrix, Minimal Solver, Two-view Geometry, RANSAC, Virtual Correspondences  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/](https://en.papernotes.org/CVPR2026/localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points/)  
 
 ## TL;DR
 This paper provides an **elementary geometric explanation** for the phenomenon that "7-point fundamental matrix estimation is uniquely solvable under a specific point-line configuration (V-Umlaut: 5 points falling on two lines)" and proposes the first **linear solver** for this minimal problem. By treating it as a 5-point solver (supplemented by two virtual midpoints) and integrating it with Early Non-Minimal Refitting, the method achieves accuracy comparable to state-of-the-art (SOTA) 5-point methods while being several times faster in RANSAC.

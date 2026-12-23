@@ -9,13 +9,17 @@ date: 2026-05-08
 content_hash: b665e1bf3795fc01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/mavflow_preserving_paralinguistic_elements_with_conditional_flow_matching_for_ze/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/mavflow_preserving_paralinguistic_elements_with_conditional_flow_matching_for_ze/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAVFlow: Preserving Paralinguistic Elements with Conditional Flow Matching for Zero-Shot AV2AV Multilingual Translation
 
 > **Conference**: ICCV 2025
 > **arXiv**: [2503.11026](https://arxiv.org/abs/2503.11026)
 > **Code**: [GitHub](https://github.com/Peter-SungwooCho/MAVFlow)
 > **Area**: Image Generation
-> **Keywords**: audio-visual translation, conditional flow matching, zero-shot, paralinguistic preservation, speaker consistency
+> **Keywords**: audio-visual translation, conditional flow matching, zero-shot, paralinguistic preservation, speaker consistency  
+> **Web**: [https://en.papernotes.org/ICCV2025/image_generation/mavflow_preserving_paralinguistic_elements_with_conditional_flow_matching_for_ze/](https://en.papernotes.org/ICCV2025/image_generation/mavflow_preserving_paralinguistic_elements_with_conditional_flow_matching_for_ze/)  
 
 ## TL;DR
 

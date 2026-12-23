@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7384c6a432d7bc3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGMA: Semantic-Guided Modality-Aware Segmentation for Remote Sensing with Incomplete Multimodal Data
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.02505](https://arxiv.org/abs/2603.02505)  
 **Code**: To be confirmed  
 **Area**: Segmentation / Remote Sensing  
-**Keywords**: Multimodal Segmentation, Incomplete Modalities, Semantic Prototypes, Adaptive Sampling, Remote Sensing Images
+**Keywords**: Multimodal Segmentation, Incomplete Modalities, Semantic Prototypes, Adaptive Sampling, Remote Sensing Images  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/](https://en.papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/)  
 
 ## TL;DR
 This paper proposes the SGMA framework to address three major challenges in incomplete multimodal remote sensing segmentation: modality imbalance, intra-class variations, and cross-modality heterogeneity. Specifically, a Semantic-Guided Fusion (SGF) module constructs global semantic prototypes to estimate modality robustness for adaptively weighted fusion, while a Modality-Aware Sampling (MAS) module dynamically prioritizes training fragile modalities.

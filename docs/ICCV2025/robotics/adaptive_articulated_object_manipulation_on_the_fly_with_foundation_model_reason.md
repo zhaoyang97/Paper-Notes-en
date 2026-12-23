@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1539bc6b166d82d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Articulated Object Manipulation On The Fly with Foundation Model Reasoning and Part Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.18276](https://arxiv.org/abs/2507.18276)  
 **Code**: None  
 **Area**: Robotic Manipulation
-**Keywords**: articulated object manipulation, foundation models, part segmentation, affordance prediction, adaptive policy
+**Keywords**: articulated object manipulation, foundation models, part segmentation, affordance prediction, adaptive policy  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/](https://en.papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/)  
 
 ## TL;DR
 This paper proposes AdaRPG, a framework that leverages foundation vision-language models for part-level segmentation and affordance reasoning on articulated objects, and employs GPT-4o to generate high-level control code for adaptively scheduling atomic manipulation skills, achieving cross-category zero-shot generalization in both simulation and real-world environments.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: faa63f5db6580ed7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Foundational are Foundation Models for Time Series Forecasting?
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: faa63f5db6580ed7
 **Institutions**: Univ. Rennes / CNRS / Inria / IRISA; Univ. Grenoble Alpes / CEA
 **Code**: Datasets publicly available (Zenodo)  
 **Area**: Time Series
-**Keywords**: Time series foundation models, zero-shot forecasting, fine-tuning, domain transfer, lightweight models
+**Keywords**: Time series foundation models, zero-shot forecasting, fine-tuning, domain transfer, lightweight models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/](https://en.papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/)  
 
 ## TL;DR
 

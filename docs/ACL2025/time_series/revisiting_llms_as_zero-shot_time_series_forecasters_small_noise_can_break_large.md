@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 43f191fd89ff92f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting LLMs as Zero-Shot Time-Series Forecasters: Small Noise Can Break Large Models
 
 **Conference**: ACL 2025 (Short Paper)  
 **arXiv**: [2506.00457](https://arxiv.org/abs/2506.00457)  
 **Code**: [GitHub](https://github.com/junwoopark92/revisiting-LLMs-zeroshot-forecaster)  
 **Area**: Time Series  
-**Keywords**: Large Language Models, Zero-Shot Forecasting, Time Series, Noise Sensitivity, Robustness
+**Keywords**: Large Language Models, Zero-Shot Forecasting, Time Series, Noise Sensitivity, Robustness  
+**Web**: [https://en.papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/](https://en.papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/)  
 
 ## TL;DR
 

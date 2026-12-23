@@ -15,13 +15,17 @@ date: 2026-11-04
 content_hash: 1f292f5aa59d0396
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORE-T: COherent REtrieval of Tables for Text-to-SQL
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.89/)  
 **Code**: [https://github.com/UKPLab/emnlp2026-core-t](https://github.com/UKPLab/emnlp2026-core-t)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: table retrieval, text-to-SQL, open-book retrieval, schema coherence, compatibility cache
+**Keywords**: table retrieval, text-to-SQL, open-book retrieval, schema coherence, compatibility cache  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/](https://en.papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/)  
 
 ## TL;DR
 To tackle distractor proliferation and broken join paths in open-book multi-table text-to-SQL, CORE-T introduces offline table purpose enrichment with key-constraint compatibility caching, combined with single-shot LLM coherent subset selection and two-step additive adjustment, boosting multi-table execution accuracy while drastically pruning candidate tables and LLM token overhead.

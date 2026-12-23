@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c8fc77959fd46699
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computing Equilibrium beyond Unilateral Deviation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XXNexSaay2](https://openreview.net/forum?id=XXNexSaay2)  
 **Code**: TBD  
 **Area**: Learning Theory / Algorithmic Game Theory  
-**Keywords**: Game theoretic equilibrium, coalition deviation, computational complexity, treewidth, no-regret learning
+**Keywords**: Game theoretic equilibrium, coalition deviation, computational complexity, treewidth, no-regret learning  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation/](https://en.papernotes.org/ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation/)  
 
 ## TL;DR
 Addressing the blind spot where Nash/Correlated Equilibria only prevent "unilateral deviation" but fail against "multilateral coalition deviation," this paper proposes a **guaranteed-to-exist** solution concept called MASE (Minimum Average-Strong Equilibrium, which minimizes the maximum average utility any coalition can gain). It proves the computational complexity is determined by the **treewidth** of the "Utility Dependency Graph" (NP-hard + exponential lower bound under SETH) and provides an algorithm with a runtime perfectly matching this lower bound.

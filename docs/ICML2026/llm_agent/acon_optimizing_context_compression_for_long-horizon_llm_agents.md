@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: da714ee04f6ea809
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACON: Optimizing Context Compression for Long-horizon LLM Agents
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: da714ee04f6ea809
 **Code**: https://github.com/microsoft/acon  
 **Area**: LLM Agent / Context Compression / Long-horizon Tasks  
 **Keywords**: LLM Agent, Context Compression, Prompt Optimization, Trajectory Contrast, Compression Distillation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/](https://en.papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/)  
 
 ## TL;DR
 Acon utilizes failure trajectory contrast to optimize natural language compression guidelines, simultaneously compressing agent history and observation contexts. It reduces peak tokens by 26% to 54% on AppWorld, OfficeBench, and multi-objective QA while maintaining or improving success rates in long-horizon tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6fce0a86b2177482
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualSplat: Robust 3D Gaussian Splatting via Pseudo-Mask Bootstrapping from Reconstruction Failures
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6fce0a86b2177482
 **Code**: https://lans1ot.github.io/DualSplat/ (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, robust reconstruction, transient object suppression, pseudo-masks, novel view synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/](https://en.papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/)  
 
 ## TL;DR
 DualSplat treats the "failed fragments of the first-pass 3DGS reconstruction" as clues for locating transient objects. It first performs a coarse reconstruction to expose failures, then solidifies these failures into object-level pseudo-masks as external priors, and finally uses these pseudo-masks to guide a second-pass clean reconstruction with online fine-tuning. This breaks the mutual dependency loop of "transient detection $\leftrightarrow$ clean reconstruction", achieving state-of-the-art robustness in transient-dense scenes on RobustNeRF and NeRF On-the-go.

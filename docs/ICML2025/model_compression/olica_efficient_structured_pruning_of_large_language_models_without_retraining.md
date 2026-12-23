@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 24fc0127ca977ee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Olica: Efficient Structured Pruning of Large Language Models without Retraining
 
 **Conference**: ICML2025  
 **arXiv**: [2506.08436](https://arxiv.org/abs/2506.08436)  
 **Code**: [BetterTMrR/LLM-Olica](https://github.com/BetterTMrR/LLM-Olica)  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, LLM Compression, Orthogonal Decomposition, Linear Calibration, Retraining-free, PCA, SVD
+**Keywords**: Structured Pruning, LLM Compression, Orthogonal Decomposition, Linear Calibration, Retraining-free, PCA, SVD  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/](https://en.papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/)  
 
 ## TL;DR
 This paper proposes Olica, a retraining-free framework for structured LLM pruning. By performing orthogonal decomposition (PCA/SVD) on the matrix products of MHA layers and linear calibration (ridge regression closed-form solution + low-rank approximation) on FFN layers, Olica prunes LLaMA-7B in just 7 minutes using 256 samples and 3GB VRAM, outperforming existing methods that require retraining.

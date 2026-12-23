@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b59094243f4aa27a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/) for clean math rendering, diagrams, and cross-venue search.
+
 # UKP_Psycontrol at SemEval-2026 Task 2: Modeling Valence and Arousal Dynamics from Text
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21534](https://arxiv.org/abs/2604.21534)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: Affective Computing / Longitudinal Emotion Modeling  
-**Keywords**: Emotion Assessment, Longitudinal Analysis, Valence-Arousal, LLM Prompting, MaxEnt Models
+**Keywords**: Emotion Assessment, Longitudinal Analysis, Valence-Arousal, LLM Prompting, MaxEnt Models  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/](https://en.papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/)  
 
 ## TL;DR
 

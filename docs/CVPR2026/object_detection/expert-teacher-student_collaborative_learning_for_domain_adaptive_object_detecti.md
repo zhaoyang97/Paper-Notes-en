@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af667c6fa177ad98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expert-Teacher-Student Collaborative Learning for Domain Adaptive Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Expert-Teacher-Student_Collaborative_Learning_for_Domain_Adaptive_Object_Detection_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Object Detection / Domain Adaptive Object Detection  
-**Keywords**: Domain Adaptive Object Detection, Teacher-Student Framework, Visual Foundation Models, Pseudo-labeling, Prototype Alignment
+**Keywords**: Domain Adaptive Object Detection, Teacher-Student Framework, Visual Foundation Models, Pseudo-labeling, Prototype Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/](https://en.papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/)  
 
 ## TL;DR
 To address the complementarity dilemma in domain adaptive object detection (DAOD)—where Visual Foundation Model (VFM) knowledge is too broad and teacher model knowledge is too narrow—this paper proposes the Expert-Teacher-Student (ETS) framework. By treating VFM as a "free lunch" expert model to generate offline pseudo-labels and prototypes, and employing a dual-layer mechanism of ETCT (Label-level Collaborative Teaching) and ETJC (Representation-level Joint Consolidation), the expert and teacher collaboratively supervise the student. ETS outperforms SOTA on three DAOD benchmarks (e.g., reaching 49.8% mAP on Cityscapes→BDD100k, 2.0% higher than DT).

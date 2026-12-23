@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4884cd513832c25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edit Once, Update Everywhere: A Simple Framework for Cross-Lingual Knowledge Synchronization in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14645](https://arxiv.org/abs/2502.14645)  
 **Code**: [https://github.com/YukinoshitaKaren/X_KDE](https://github.com/YukinoshitaKaren/X_KDE)  
 **Area**: Multilingual Translation  
-**Keywords**: Knowledge Editing, Cross-lingual, Multilingual Synchronization, Preference Optimization, Instruction Tuning
+**Keywords**: Knowledge Editing, Cross-lingual, Multilingual Synchronization, Preference Optimization, Instruction Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/](https://en.papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/)  
 
 ## TL;DR
 This paper proposes the X-KDE framework, which achieves "edit in one language, update in all languages" cross-lingual knowledge synchronization via Cross-lingual Edition Instruction Tuning (XE-IT) and Target-language Preference Optimization (TL-PO). It achieves an average improvement of +8.19% on the Bi-ZsRE and MzsRE benchmarks, significantly outperforming all existing methods in cross-lingual scenarios.

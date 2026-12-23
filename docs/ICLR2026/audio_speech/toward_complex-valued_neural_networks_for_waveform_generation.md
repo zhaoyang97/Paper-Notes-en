@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a86998afc15edc7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Complex-Valued Neural Networks for Waveform Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.11589](https://arxiv.org/abs/2603.11589)  
 **Code**: [https://hs-oh-prml.github.io/ComVo/](https://hs-oh-prml.github.io/ComVo/)  
 **Area**: Speech Synthesis / Vocoder  
-**Keywords**: Complex-valued Neural Networks, iSTFT Vocoder, Phase Quantization, GAN, Waveform Generation
+**Keywords**: Complex-valued Neural Networks, iSTFT Vocoder, Phase Quantization, GAN, Waveform Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/](https://en.papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/)  
 
 ## TL;DR
 ComVo is proposed as the first iSTFT vocoder utilizing Complex-Valued Neural Networks (CVNN) in both the generator and discriminator. It stabilizes training via a Phase Quantization layer and introduces a block matrix calculation scheme to reduce training time by 25%, achieving synthesis quality superior to real-valued baselines such as Vocos on LibriTTS.

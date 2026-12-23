@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 342e292905fe79e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/finding_dori_discovery_of_retained_images_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/finding_dori_discovery_of_retained_images_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding DoRI: Discovery of Retained Images in Diffusion Models
 
 **Conference**: ICML2026  
 **arXiv**: [2507.16880](https://arxiv.org/abs/2507.16880)  
 **Code**: https://github.com/sprintml/finding_dori  
 **Area**: AI Safety / Diffusion Model Memorization / Training Data Privacy  
-**Keywords**: Diffusion model memorization, adversarial embedding, pruning failure, adversarial fine-tuning, copyright and privacy
+**Keywords**: Diffusion model memorization, adversarial embedding, pruning failure, adversarial fine-tuning, copyright and privacy  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/finding_dori_discovery_of_retained_images_in_diffusion_models/](https://en.papernotes.org/ICML2026/image_generation/finding_dori_discovery_of_retained_images_in_diffusion_models/)  
 
 ## TL;DR
 The authors demonstrate via a simple adversarial text embedding optimization method (DoRI) that diffusion model memory mitigation schemes like NeMo or Wanda—which aim to "prune and locate memory neurons"—merely "hide" memories rather than truly erasing them. This is because memorization is not localized at the embedding, activation, or weight levels. They further propose an adversarial fine-tuning scheme to genuinely extract training samples from the model.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: be0e17e413f10bec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiCache: Let Diffusion Model Determine Its Own Cache
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: be0e17e413f10bec
 **Code**: https://github.com/Bujiazi/DiCache  
 **Area**: Model Compression / Diffusion Model Acceleration  
 **Keywords**: Diffusion Model Caching, DiT Inference Acceleration, Training-free Acceleration, Online Probe, Feature Reuse  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/](https://en.papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/)  
 
 ## TL;DR
 DiCache proposes a training-free adaptive caching strategy for diffusion models. It allows DiT to use shallow online probes during inference to determine when to reuse cache and how to combine historical caches. It improves speed while maintaining higher fidelity relative to the original model across WAN 2.1, HunyuanVideo, and Flux.

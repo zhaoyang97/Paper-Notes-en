@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a9f2ded2371f1f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentiQL: An Agent-Inspired Multi-Expert Framework for Text-to-SQL Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10661](https://arxiv.org/abs/2510.10661)  
 **Code**: To be released  
 **Area**: Interpretability
-**Keywords**: Text-to-SQL, multi-expert, question decomposition, adaptive routing, Spider benchmark
+**Keywords**: Text-to-SQL, multi-expert, question decomposition, adaptive routing, Spider benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/](https://en.papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/)  
 
 ## TL;DR
 This paper proposes AgentiQL, a multi-expert agent framework for Text-to-SQL: a reasoning agent decomposes questions into sub-problems, a coding agent generates sub-queries, a refinement step corrects column selection, and an adaptive router intelligently routes between a baseline parser and the modular pipeline. Using a 14B open-source model, AgentiQL achieves 86.07% EX on Spider, approaching GPT-4 SOTA (89.65%).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d2efb0e1208f7652
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Markovian Drifts: Action-Biased Geometric Walks with Memory for Personalized Summarization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d2efb0e1208f7652
 **Code**: To be confirmed  
 **Area**: Personalized Recommendation / Personalized Summarization  
 **Keywords**: Personalized Summarization, User Preference Modeling, Geometric Random Walk, Dual Memory Channels, Action Conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/](https://en.papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/)  
 
 ## TL;DR
 This paper proposes the "Structured Walk Hypothesis" (SWH) to challenge the prevailing "Markovian Drift Hypothesis" (MDH) in personalized summarization. It introduces Walk2Pers, a lightweight encoder-decoder model that characterizes user preference evolution as an action-biased geometric walk with dual memory channels, decomposable into magnitude and orientation (continuity vs. novelty). It significantly outperforms specialized summarizers and Large Language Models (LLMs) across three benchmarks.

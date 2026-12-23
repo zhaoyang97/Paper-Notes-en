@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28a25cab7781ea9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lightweight Optimal-Transport Harmonization on Edge Devices
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.12785](https://arxiv.org/abs/2511.12785)  
 **Code**: [github](https://github.com/maria-larchenko/mkl-harmonizer)  
 **Area**: Model Compression
-**Keywords**: Color Harmonization, Optimal Transport, Edge Devices, Augmented Reality, Lightweight Inference
+**Keywords**: Color Harmonization, Optimal Transport, Edge Devices, Augmented Reality, Lightweight Inference  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/](https://en.papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/)  
 
 ## TL;DR
 This paper proposes MKL-Harmonizer, which leverages the Monge-Kantorovich Linear (MKL) mapping from classical optimal transport theory to train a compact encoder that predicts 12-dimensional color transformation parameters, enabling real-time image color harmonization on edge devices. The method achieves state-of-the-art performance on the combined perceptual quality–speed metric in AR scenarios.

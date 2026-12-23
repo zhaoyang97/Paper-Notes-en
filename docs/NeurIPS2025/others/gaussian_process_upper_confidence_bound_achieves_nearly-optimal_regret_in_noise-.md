@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4b5130b6a1d29693
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/gaussian_process_upper_confidence_bound_achieves_nearly-optimal_regret_in_noise-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/gaussian_process_upper_confidence_bound_achieves_nearly-optimal_regret_in_noise-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Process Upper Confidence Bound Achieves Nearly-Optimal Regret in Noise-Free Gaussian Process Bandits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.19006](https://arxiv.org/abs/2502.19006)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Gaussian process, bandit problem, Bayesian optimization, regret bound, noise-free optimization
+**Keywords**: Gaussian process, bandit problem, Bayesian optimization, regret bound, noise-free optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/gaussian_process_upper_confidence_bound_achieves_nearly-optimal_regret_in_noise-/](https://en.papernotes.org/NeurIPS2025/others/gaussian_process_upper_confidence_bound_achieves_nearly-optimal_regret_in_noise-/)  
 
 ## TL;DR
 

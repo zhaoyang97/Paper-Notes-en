@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 872cbb1e3437e1e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable and Accurate Graph Reasoning with LLM-Based Multi-Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2410.05130](https://arxiv.org/abs/2410.05130)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Graph Reasoning, Multi-Agent, Distributed Computing, LLM Reasoning, Scalability
+**Keywords**: Graph Reasoning, Multi-Agent, Distributed Computing, LLM Reasoning, Scalability  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/](https://en.papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/)  
 
 ## TL;DR
 This paper proposes GraphAgent-Reasoner (GAR), inspired by distributed graph computation theory. It decomposes graph problems into node-centric subtasks assigned to multiple agents, which collaborate through neighbor message passing. GAR extends the graph scale tractable by LLMs from 100 nodes to 1,000 nodes, and significantly outperforms existing state-of-the-art methods on polynomial-time graph reasoning tasks.

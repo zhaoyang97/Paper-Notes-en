@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: d931adc2dc4a8c13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking
 
 **Conference**: AAAI 2027 (acceptance author-reported only; not independently verified)  
 **arXiv**: [2612.08791](https://arxiv.org/abs/2612.08791)  
 **Area**: Video Understanding  
 **Keywords**: multimodal robustness, observability, state estimation, innovation, controlled degradation  
+**Web**: [https://en.papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/](https://en.papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/)  
 
 ## TL;DR
 RGBT-TED separates observation availability from evidence quality, and OTSID uses evidence strength to regulate corrections to a temporal prediction, retaining an author-reported 96.2% of its Standard success rate on LasHeR-TED under Extreme degradation.

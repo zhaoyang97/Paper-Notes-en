@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3241d4e41afeba10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CONCUR: A Framework for Continual Constrained and Unconstrained Routing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gCUY6QIv8r](https://openreview.net/forum?id=gCUY6QIv8r)
 **Code**: https://peterbaile.github.io/concur/  
 **Area**: LLM Efficiency / Model Routing  
-**Keywords**: LLM routing, continual learning, modular predictors, accuracy-cost trade-off, constrained optimization
+**Keywords**: LLM routing, continual learning, modular predictors, accuracy-cost trade-off, constrained optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/](https://en.papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/)  
 
 ## TL;DR
 CONCUR trains a pair of (accuracy classifier + cost regressor) predictors individually for each "model + decoding method" strategy. It then formulates the task assignment as an optimization problem with or without a budget. Consequently, when new strategies emerge, only new predictors need to be added without retraining the entire router. It achieves higher accuracy and lower inference FLOPs than the strongest single strategy and existing routing methods in both in-distribution and out-of-distribution, as well as constrained and unconstrained settings.

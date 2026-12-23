@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d339745395105138
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/scalable_multi-task_low-rank_model_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/scalable_multi-task_low-rank_model_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Multi-Task Low-Rank Model Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01526](https://arxiv.org/abs/2603.01526)  
 **Code**: [GitHub](https://github.com/doem97/ICLR26_mtLoRA)  
 **Area**: Social Computing  
-**Keywords**: LoRA, multi-task learning, spectral-aware regularization, block-level adaptation, fine-grained routing
+**Keywords**: LoRA, multi-task learning, spectral-aware regularization, block-level adaptation, fine-grained routing  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/scalable_multi-task_low-rank_model_adaptation/](https://en.papernotes.org/ICLR2026/social_computing/scalable_multi-task_low-rank_model_adaptation/)  
 
 ## TL;DR
 

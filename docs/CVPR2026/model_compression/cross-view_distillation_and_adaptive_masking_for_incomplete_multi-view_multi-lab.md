@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f8b9067806e35783
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-View Distillation and Adaptive Masking for Incomplete Multi-View Multi-Label Classification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f8b9067806e35783
 **Code**: Not public  
 **Area**: Multi-View Learning / Multi-Label Classification  
 **Keywords**: Incomplete Multi-View, Multi-Label Classification, View Imbalance, Cross-View Distillation, Adaptive Masking  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/](https://en.papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/)  
 
 ## TL;DR
 To address multi-label classification with "dual missing of views and labels," this work utilizes a strong view as a teacher to distill knowledge into remaining weak views. Furthermore, a learnable binary gate is employed to mask views that remain unreliable after distillation. This approach consistently outperforms nine SOTA methods across six datasets.

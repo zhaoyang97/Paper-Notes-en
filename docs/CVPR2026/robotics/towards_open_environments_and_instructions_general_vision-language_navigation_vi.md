@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a1c9bb253703db2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/towards_open_environments_and_instructions_general_vision-language_navigation_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/towards_open_environments_and_instructions_general_vision-language_navigation_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Open Environments and Instructions: General Vision-Language Navigation via Fast-Slow Interactive Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.09111](https://arxiv.org/abs/2601.09111)  
 **Code**: None  
 **Area**: Robotics / Embodied AI / Vision-Language Navigation  
-**Keywords**: Vision-Language Navigation, Fast-Slow Reasoning, Experience Library, Scene Generalization, Instruction Style Transfer
+**Keywords**: Vision-Language Navigation, Fast-Slow Reasoning, Experience Library, Scene Generalization, Instruction Style Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/towards_open_environments_and_instructions_general_vision-language_navigation_vi/](https://en.papernotes.org/CVPR2026/robotics/towards_open_environments_and_instructions_general_vision-language_navigation_vi/)  
 
 ## TL;DR
 

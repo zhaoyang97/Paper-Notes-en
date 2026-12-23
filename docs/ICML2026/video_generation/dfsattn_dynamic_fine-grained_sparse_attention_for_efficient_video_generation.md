@@ -13,13 +13,17 @@ date: 2026-05-08
 content_hash: 120b31a008cb0d27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DFSAttn: Dynamic Fine-Grained Sparse Attention for Efficient Video Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23445](https://arxiv.org/abs/2605.23445)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Models / Model Compression  
-**Keywords**: Sparse Attention, Video Generation, Hilbert Curve, Dynamic Masking
+**Keywords**: Sparse Attention, Video Generation, Hilbert Curve, Dynamic Masking  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/](https://en.papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/)  
 
 ## TL;DR
 DFSAttn achieves **2.1× end-to-end acceleration** with quality comparable to full attention through **3D Hilbert curve reordering** + **hierarchical block scoring** + **adaptive mask caching**. It addresses the core issue of quality degradation in block-sparse attention at high sparsity ratios (>80%).

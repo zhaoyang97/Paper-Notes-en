@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0418ba04e43a319
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18098](https://arxiv.org/abs/2505.18098)  
 **Code**: [Project Page](https://jxihong.github.io/pnlc_website/)  
 **Area**: LLM (Other)  
-**Keywords**: Offline Reinforcement Learning, Goal-Conditioned Value Function, LLM Agent Planning, Natural Language Critic, Multi-Turn Interactive Tasks
+**Keywords**: Offline Reinforcement Learning, Goal-Conditioned Value Function, LLM Agent Planning, Natural Language Critic, Multi-Turn Interactive Tasks  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/](https://en.papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/)  
 
 ## TL;DR
 This paper proposes PNLC, a method that trains a lightweight goal-conditioned value function as a "natural language critic" to guide LLM agents in multi-turn planning and self-refinement at the thought-step level. Without direct fine-tuning or inference-time search, PNLC significantly outperforms existing methods on complex interactive tasks such as web navigation, social reasoning, and persuasion, while achieving 8–10× faster inference.

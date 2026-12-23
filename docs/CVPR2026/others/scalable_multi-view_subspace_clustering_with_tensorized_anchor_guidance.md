@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 133887588dfc8fce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Multi-View Subspace Clustering with Tensorized Anchor Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Scalable_Multi-View_Subspace_Clustering_with_Tensorized_Anchor_Guidance_CVPR_2026_paper.html)  
 **Code**: https://github.com/Jiamiao2024/SMVS-TAG  
 **Area**: Multi-View Subspace Clustering / Large-scale Unsupervised Clustering  
-**Keywords**: Multi-view clustering, anchor learning, tensor Schatten p-norm, subspace clustering, scalability
+**Keywords**: Multi-view clustering, anchor learning, tensor Schatten p-norm, subspace clustering, scalability  
+**Web**: [https://en.papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/](https://en.papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/)  
 
 ## TL;DR
 SMVS-TAG concatenates anchors learned from each view into a third-order tensor and imposes a tensor Schatten p-norm low-rank constraint in the frequency domain. This directly couples cross-view consistency and complementarity at the "anchor itself" level. This approach improves anchor quality while ensuring the regularization term is independent of the sample size $n$. It significantly refreshes the ACC for large-scale multi-view clustering across seven datasets (leading the second-best method by over 30% on certain datasets).

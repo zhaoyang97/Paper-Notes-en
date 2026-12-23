@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b935dd0133316dac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # MANSION: Multi-floor Language-to-3D Scene Generation for Long-horizon Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Che_MANSION_Multi-floor_lANguage-to-3D_Scene_generatIOn_for_loNg-horizon_tasks_CVPR_2026_paper.html)  
 **Code**: Project Homepage (Mansion Webpage; refer to the original paper for the specific repository link)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Language-driven scene generation, Multi-floor buildings, Embodied AI, Floor plan generation, Multi-agent
+**Keywords**: Language-driven scene generation, Multi-floor buildings, Embodied AI, Floor plan generation, Multi-agent  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/](https://en.papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/)  
 
 ## TL;DR
 MANSION utilizes a "hierarchical multi-agent MLLM + geometrically constrained growth solver" to transform a single natural language instruction into a complete multi-floor building directly executable in simulators. By treating vertical alignment as a hard constraint, the authors release the MansionWorld dataset containing 1000+ buildings and cross-floor task editing agents specifically designed to stress-test the long-horizon cross-floor planning capabilities of embodied agents.

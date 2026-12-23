@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4af86aaa6e822dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/when_one_modality_sabotages_the_others_a_diagnostic_lens_on_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/when_one_modality_sabotages_the_others_a_diagnostic_lens_on_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # When One Modality Sabotages the Others: A Diagnostic Lens on Multimodal Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02794](https://arxiv.org/abs/2511.02794)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: modality sabotage, multimodal fusion, sentiment recognition, interpretability, diagnostic framework
+**Keywords**: modality sabotage, multimodal fusion, sentiment recognition, interpretability, diagnostic framework  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/when_one_modality_sabotages_the_others_a_diagnostic_lens_on_multimodal_reasoning/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/when_one_modality_sabotages_the_others_a_diagnostic_lens_on_multimodal_reasoning/)  
 
 ## TL;DR
 This paper introduces the concept of *modality sabotage* as a diagnostic failure mode, proposes a lightweight and model-agnostic evaluation layer that treats each modality as an independent agent, and exposes "contributors" versus "saboteurs" through simple fusion. Applied to multimodal sentiment recognition benchmarks, the framework reveals systematic differences in per-modality reliability.

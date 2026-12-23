@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 590c2d67960c65c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Latent Risk Pathways via Bayesian Hypergraph Inference
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 590c2d67960c65c1
 **Code**: [github.com/Naomi-Ding/BHPI](https://github.com/Naomi-Ding/BHPI)  
 **Area**: Computational Biology / Bayesian Structure Learning  
 **Keywords**: Bayesian Hypergraph, Multi-disease Modeling, Structured Variational Inference, Repulsive Prior, Electronic Health Records  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/](https://en.papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/)  
 
 ## TL;DR
 To address the modeling challenges of "multi-disease, long-tail/rare diseases, and shared risk factors" in Electronic Health Records (EHR), the authors reformulate multi-disease risk as "risk-factor-modulated latent disease pathways." They employ a **latent hypergraph** (where hyperedges represent subsets of diseases sharing risk factors) to express high-order structures, coupled with a **repulsive prior** to ensure sparse and identifiable pathways. A **logic-preserving structured variational inference** framework is used for scalable posterior estimation with calibrated uncertainty.

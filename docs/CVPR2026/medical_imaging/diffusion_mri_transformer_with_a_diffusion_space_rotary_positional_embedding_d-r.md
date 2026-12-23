@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7d3aa1a853adbb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion_mri_transformer_with_a_diffusion_space_rotary_positional_embedding_d-r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion_mri_transformer_with_a_diffusion_space_rotary_positional_embedding_d-r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion MRI Transformer with a Diffusion Space Rotary Positional Embedding (D-RoPE)
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d7d3aa1a853adbb0
 **Code**: https://github.com/gustavochau/D-RoPE (Available)  
 **Area**: Medical Imaging  
 **Keywords**: Diffusion MRI, Representation Learning, Rotary Positional Embedding, Masked Autoencoder, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/diffusion_mri_transformer_with_a_diffusion_space_rotary_positional_embedding_d-r/](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion_mri_transformer_with_a_diffusion_space_rotary_positional_embedding_d-r/)  
 
 ## TL;DR
 To address the unique geometric structure of diffusion MRI (dMRI) data—where each volume corresponds to a sampling direction on a sphere and protocols vary across subjects—this paper proposes D-RoPE, a generalization of Rotary Positional Embedding (RoPE) to the diffusion spherical space. Combined with a Transformer using alternating spatial/diffusion attention and Masked Autoencoder (MAE) pre-training, the learned general representations achieve approximately 6% higher accuracy in Mild Cognitive Impairment (MCI) classification and a 0.05 improvement in correlation coefficients for cognitive score regression compared to baselines.

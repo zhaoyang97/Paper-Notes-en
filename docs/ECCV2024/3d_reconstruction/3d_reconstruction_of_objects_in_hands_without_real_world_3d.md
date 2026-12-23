@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b2ac3ba97212c038
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Reconstruction of Objects in Hands without Real World 3D Supervision
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: b2ac3ba97212c038
 **Code**: None (project page available)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: hand-object reconstruction, visual hull, shape prior, occupancy network, synthetic-to-real  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/](https://en.papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)  
 
 ## TL;DR
 This paper proposes the HORSE framework, which trains an occupancy network to reconstruct the 3D shape of hand-held objects from a single RGB image. This is achieved by extracting multi-view 2D mask supervision from in-the-wild videos (using hand pose as an object pose proxy) and learning a 2D slice adversarial shape prior from a synthetic 3D shape collection. Without using any real-world 3D annotations, it outperforms 3D-supervised methods by 11.6% on the MOW dataset.

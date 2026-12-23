@@ -9,13 +9,18 @@ tags:
 date: 2026-05-08
 content_hash: 83016ba13ece7fdd
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Layer-Wise Merging: Chain-of-Merging for Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Beyond_Layer-Wise_Merging_Chain-of-Merging_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: To be confirmed  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/CVPR2026/](https://en.papernotes.org/CVPR2026/)  
 
 ## TL;DR
 To be added after in-depth reading.

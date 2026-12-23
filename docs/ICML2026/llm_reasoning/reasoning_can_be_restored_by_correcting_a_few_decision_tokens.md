@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffcdb55155812611
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Can Be Restored by Correcting a Few Decision Tokens
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.16874](https://arxiv.org/abs/2605.16874)  
 **Code**: https://github.com/AlphaLab-USTC/RRTokenIntervention  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Gap, Token-level Intervention, Sparse Control, Planning Tokens, Inference-time Collaborative Decoding
+**Keywords**: Reasoning Gap, Token-level Intervention, Sparse Control, Planning Tokens, Inference-time Collaborative Decoding  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/](https://en.papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/)  
 
 ## TL;DR
 The authors quantify the gap between base LLMs and reasoning LRMs using token-level distribution divergence. They find that the gap is highly concentrated in a small number of early, planning-related tokens where the base model is inherently uncertain (accounting for ~8% of tokens). Based on this, they propose "Divergence-Gated Single-Token Takeover"—letting the LRM generate only one token at divergence spikes before immediately handing control back to the base model. With an intervention budget of ~4-13%, this method recovers or even exceeds the performance of same-sized thinking models.

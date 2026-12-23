@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c5ec30b6fceb8fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Cross Modal Knowledge Distillation & Data Augmentation Recipe for Improving Transcriptomics Representations through Morphological Features
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.21317](https://arxiv.org/abs/2505.21317)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Cross-modal knowledge distillation, Data augmentation, Transcriptomics, Microscopy imaging, Weakly paired learning
+**Keywords**: Cross-modal knowledge distillation, Data augmentation, Transcriptomics, Microscopy imaging, Weakly paired learning  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran/](https://en.papernotes.org/ICML2025/model_compression/a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e53d32573970d42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Predictive Coding Done Right for Mutual Information Estimation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 9e53d32573970d42
 **Code**: To be confirmed  
 **Area**: Self-supervised / Representation Learning  
 **Keywords**: Contrastive learning, Mutual information estimation, InfoNCE, Density ratio estimation, proper scoring rule  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/](https://en.papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/)  
 
 ## TL;DR
 This paper theoretically debunks the long-standing misconception that "InfoNCE is a mutual information estimator"—it is actually a variational lower bound of another divergence (K-way JSD) and can never converge to the KL divergence. The authors introduce a simple modification by adding an "anchor class" (InfoNCE-anchor), allowing the critic to directly learn unambiguous density ratios. This results in a low-bias, low-variance, plug-and-play MI estimator. Furthermore, they use proper scoring rules to unify the NCE / InfoNCE / f-divergence family of contrastive objectives into a single framework.

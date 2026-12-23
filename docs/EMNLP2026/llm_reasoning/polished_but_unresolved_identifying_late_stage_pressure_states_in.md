@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 7a7046bc49f8d815
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1143/)  
 **Area**: LLM Reasoning  
-**Keywords**: Long-horizon tool-use agents, Late-stage pressure state, Linear probing, Activation steering, Pressure relief
+**Keywords**: Long-horizon tool-use agents, Late-stage pressure state, Linear probing, Activation steering, Pressure relief  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/](https://en.papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/)  
 
 ## TL;DR
 Addressing the pervasive failure mode where long-horizon tool-use agents prematurely output complete-looking, polished plans while leaving hard constraints unresolved, this work discovers and validates an internal, linearly separable "late-stage pressure state" and proposes Probe-Sensed Pressure Relief (PSPR) to dynamically mitigate premature closure via activation steering and explicit task reorganization.

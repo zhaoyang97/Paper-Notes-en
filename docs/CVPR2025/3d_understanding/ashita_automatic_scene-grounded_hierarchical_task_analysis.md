@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4793bdf345d8a98b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/ashita_automatic_scene-grounded_hierarchical_task_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/ashita_automatic_scene-grounded_hierarchical_task_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASHiTA: Automatic Scene-grounded Hierarchical Task Analysis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06553](https://arxiv.org/abs/2504.06553)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Hierarchical Task Analysis, 3D Scene Graph, Information Bottleneck, LLM Task Decomposition, Scene Understanding
+**Keywords**: Hierarchical Task Analysis, 3D Scene Graph, Information Bottleneck, LLM Task Decomposition, Scene Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/ashita_automatic_scene-grounded_hierarchical_task_analysis/](https://en.papernotes.org/CVPR2025/3d_understanding/ashita_automatic_scene-grounded_hierarchical_task_analysis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0492b1814c2b10e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO_Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI / VLA Robustness Evaluation  
-**Keywords**: VLA Models, Robustness Benchmark, Distribution Shift, Perturbation Evaluation, Generalization Analysis
+**Keywords**: VLA Models, Robustness Benchmark, Distribution Shift, Perturbation Evaluation, Generalization Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/](https://en.papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/)  
 
 ## TL;DR
 Addressing the illusion of "VLA models reporting 95%+ success rates on LIBERO but frequently failing in real deployment," this work constructs LIBERO-Plus, an automated, fine-grained robustness benchmark with seven dimensions of controllable perturbations. Systematic evaluation of 10 mainstream VLA models reveals that success rates plummet from 95% to below 30% under moderate perturbations, uncovering deep vulnerabilities such as "ignoring language, relying on fixed visuals, and depending on positional memory."

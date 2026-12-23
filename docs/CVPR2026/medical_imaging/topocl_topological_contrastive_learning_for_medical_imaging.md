@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5422736bc5ae86d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopoCL: Topological Contrastive Learning for Medical Imaging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_TopoCL_Topological_Contrastive_Learning_for_Medical_Imaging_CVPR_2026_paper.html)  
 **Code**: https://github.com/gm3g11/TopoCL  
 **Area**: Medical Imaging / Self-supervised Representation Learning  
-**Keywords**: Contrastive Learning, Persistent Homology, Topology-aware Augmentation, Mixture-of-Experts Fusion, Medical Image Classification
+**Keywords**: Contrastive Learning, Persistent Homology, Topology-aware Augmentation, Mixture-of-Experts Fusion, Medical Image Classification  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/](https://en.papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/)  
 
 ## TL;DR
 TopoCL introduces "topology" to standard contrastive learning (CL). It designs controllable topology-aware augmentations using relative bottleneck distance, encodes persistent homology diagrams into features via a hierarchical topological encoder, and adaptively fuses visual and topological representations using a Mixture-of-Experts (MoE) module. It serves as a plug-and-play enhancement for SimCLR/MoCo-v3/BYOL/DINO/Barlow Twins, achieving an average linear probing accuracy gain of 3.26% across five medical datasets.

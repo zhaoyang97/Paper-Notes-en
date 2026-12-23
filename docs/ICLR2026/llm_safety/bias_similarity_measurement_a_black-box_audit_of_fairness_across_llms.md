@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3e1dab57f517a7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/bias_similarity_measurement_a_black-box_audit_of_fairness_across_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/bias_similarity_measurement_a_black-box_audit_of_fairness_across_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias Similarity Measurement: A Black-Box Audit of Fairness Across LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EveruzAsGI](https://openreview.net/forum?id=EveruzAsGI)
 **Code**: https://github.com/HyejunJeong/bias_llm  
 **Area**: LLM Safety / Fairness Auditing  
-**Keywords**: Bias Similarity, Fairness Auditing, Instruction Tuning, Abstention, CKA
+**Keywords**: Bias Similarity, Fairness Auditing, Instruction Tuning, Abstention, CKA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/bias_similarity_measurement_a_black-box_audit_of_fairness_across_llms/](https://en.papernotes.org/ICLR2026/llm_safety/bias_similarity_measurement_a_black-box_audit_of_fairness_across_llms/)  
 
 ## TL;DR
 This work reconstructs isolated scalar evaluations of "how fair a model is" into a **relational measurement** (Bias Similarity Measurement, BSM) that identifies "which models are similar in fairness and why." Using a suite of similarity functions spanning scalars, distributions, behaviors, and representations, a black-box audit was conducted on 30 LLMs with over 1 million prompts. The findings reveal that instruction tuning primarily achieves "fairness" through "forced abstention" rather than by altering internal representations.

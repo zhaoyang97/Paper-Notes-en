@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21d53b1ce185d96a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Prophetic Decoding to Unlock Visual Search in LVLMs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 21d53b1ce185d96a
 **Code**: Not yet released  
 **Area**: Multimodal VLM  
 **Keywords**: Visual Search, LVLM, Prophetic Decoding, Speculative Decoding, Multi-step Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/](https://en.papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/)  
 
 ## TL;DR
 SeProD pairs a post-trained LVLM optimized for visual search with its non-finetuned pre-trained version. The pre-trained model acts as a "prophet," generating single-step draft prefixes at each turn, while the post-trained model selectively accepts these prefixes based on a probability threshold. This approach restores single-step foundational capabilities and maintains multi-step reasoning coherence without additional training or extra computational overhead.

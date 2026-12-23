@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c9be08f8347fe08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMCEE: Improving Multilingual Capability of LLMs via Bridging Knowledge and Reasoning with Extracted Synthetic Multilingual Context
 
 **Conference**: ACL 2026  
 **arXiv**: [2503.05846](https://arxiv.org/abs/2503.05846)  
 **Code**: https://github.com/hamin2065/EMCEE  
 **Area**: Multilingual LLM / Prompting  
-**Keywords**: multilingual prompting, synthetic context, LLM-as-a-Judge, low-resource languages, cultural knowledge
+**Keywords**: multilingual prompting, synthetic context, LLM-as-a-Judge, low-resource languages, cultural knowledge  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/](https://en.papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/)  
 
 ## TL;DR
 EMCEE enables LLMs to first extract synthetic multilingual context related to non-English queries from their internal parameters, then merges context-augmented responses with CoT reasoning responses via an LLM-as-a-Judge, significantly improving performance on low-resource languages across four multilingual tasks.

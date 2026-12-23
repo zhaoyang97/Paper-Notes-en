@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 351fd16333a4fcf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Guided Transformer Entropy Modeling for Video Compression
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01852](https://arxiv.org/abs/2508.01852)  
 **Code**: [https://github.com/EIT-NLP/CGT](https://github.com/EIT-NLP/CGT)  
 **Area**: Model Compression / Video Compression
-**Keywords**: Video Compression, Entropy Model, Transformer, Spatiotemporal Context, Conditional Coding
+**Keywords**: Video Compression, Entropy Model, Transformer, Spatiotemporal Context, Conditional Coding  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/](https://en.papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/)  
 
 ## TL;DR
 This paper proposes the Context Guided Transformer (CGT) conditional entropy model, which reduces entropy modeling time by approximately 65% while achieving an 11% BD-Rate improvement in video compression. This is accomplished via a Temporal Context Resampler that reduces computational overhead and a Dependency-Weighted Spatial Context Assigner that explicitly models spatial dependencies.

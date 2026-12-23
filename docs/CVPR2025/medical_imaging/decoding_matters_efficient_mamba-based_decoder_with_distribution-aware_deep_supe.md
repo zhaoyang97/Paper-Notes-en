@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b7aa507fb2e55a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/decoding_matters_efficient_mamba-based_decoder_with_distribution-aware_deep_supe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/decoding_matters_efficient_mamba-based_decoder_with_distribution-aware_deep_supe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding Matters: Efficient Mamba-Based Decoder with Distribution-Aware Deep Supervision for Medical Image Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12547](https://arxiv.org/abs/2603.12547)  
 **Code**: To be released (open-sourced upon acceptance)  
 **Area**: Medical Images  
-**Keywords**: medical image segmentation, Mamba, decoder-centric, deep supervision, KL-divergence
+**Keywords**: medical image segmentation, Mamba, decoder-centric, deep supervision, KL-divergence  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/decoding_matters_efficient_mamba-based_decoder_with_distribution-aware_deep_supe/](https://en.papernotes.org/CVPR2025/medical_imaging/decoding_matters_efficient_mamba-based_decoder_with_distribution-aware_deep_supe/)  
 
 ## TL;DR
 Deco-Mamba is proposed, a decoder-centric hybrid Transformer-CNN-Mamba architecture. It enhances decoder capabilities via a Co-Attention Gate, Visual State Space Mamba Block, and Deformable Residual Block. By introducing a windowed KL-divergence based distribution-aware deep supervision strategy, it achieves SOTA performance across 7 medical image segmentation benchmarks while maintaining moderate model complexity.

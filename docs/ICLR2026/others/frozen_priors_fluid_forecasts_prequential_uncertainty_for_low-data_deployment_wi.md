@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4f5baf8530538c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frozen Priors, Fluid Forecasts: Prequential Uncertainty for Low-Data Deployment with Pretrained Generative Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3FCHmUPmhe](https://openreview.net/forum?id=3FCHmUPmhe)  
 **Code**: [https://github.com/Aalto-QuML/Prequential](https://github.com/Aalto-QuML/Prequential)  
 **Area**: Probabilistic Methods / Uncertainty Quantification (UQ)  
-**Keywords**: Uncertainty Quantification, Prequential Inference, Martingale Posterior, Frozen Generative Models, Low-data Deployment, Dirichlet Contraction
+**Keywords**: Uncertainty Quantification, Prequential Inference, Martingale Posterior, Frozen Generative Models, Low-data Deployment, Dirichlet Contraction  
+**Web**: [https://en.papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/](https://en.papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/)  
 
 ## TL;DR
 Targeting low-data deployment scenarios where "only dozens of real samples are available at launch," this paper proposes a "forecast-first" uncertainty quantification (UQ) framework. It uses a **unique Dirichlet mixture schedule** to fuse the empirical distribution with a frozen pretrained generative model into a time-consistent (martingale) forecast stream. Calibrated intervals for long-term values of operational metrics are then provided via **Martingale Posterior (MP) resampling**—all without retraining or density evaluation. On GPT-2 / CIFAR-10 / SVHN, it achieves approximately 90% coverage with only 20 samples (while bootstrap achieves only 37%).

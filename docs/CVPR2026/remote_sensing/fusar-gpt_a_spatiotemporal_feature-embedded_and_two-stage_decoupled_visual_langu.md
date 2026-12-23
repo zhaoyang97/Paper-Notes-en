@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ba989b8881b3b9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # FUSAR-GPT: A Spatiotemporal Feature-Embedded and Two-Stage Decoupled Visual Language Model for SAR Imagery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_FUSAR-GPT_A_Spatiotemporal_Feature-Embedded_and_Two-Stage_Decoupled_Visual_Language_Model_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Remote Sensing / SAR Vision-Language Models  
-**Keywords**: SAR Interpretation, Vision-Language Models, Geospatial Priors, Conditional Modulation, Two-Stage SFT
+**Keywords**: SAR Interpretation, Vision-Language Models, Geospatial Priors, Conditional Modulation, Two-Stage SFT  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/](https://en.papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/)  
 
 ## TL;DR
 FUSAR-GPT customizes a vision-language model for SAR (Synthetic Aperture Radar) imagery based on Qwen2.5-VL-7B. It leverages the multi-source spatiotemporal features from the global remote sensing foundation model AlphaEarth as a "world knowledge" prior. After aligning them via "spatiotemporal anchors," the prior is injected into the vision backbone using Token-wise Linear Modulation (TLM) to compensate for the sparse and polarized representations of SAR images. Utilizing a two-stage decoupled SFT training strategy of "knowledge injection / task execution," the model outperforms mainstream VLMs by more than 10% across four SAR interpretation tasks: counting, grounding, classification, and detection.

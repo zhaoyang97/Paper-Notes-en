@@ -12,13 +12,17 @@ tags:
 date: 2026-12-01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06472](https://arxiv.org/abs/2605.06472)  
 **Code**: [https://github.com/whu-dmlab/PBKV](https://github.com/whu-dmlab/PBKV)  
 **Area**: LLM Efficiency  
-**Keywords**: LLM Agent Serving, KV-Cache Management, Multi-Step Prediction, Hierarchical Eviction, Conservative Prefetching
+**Keywords**: LLM Agent Serving, KV-Cache Management, Multi-Step Prediction, Hierarchical Eviction, Conservative Prefetching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction-based_kv-cache_man/)  
 
 ## TL;DR
 Addressing the failure of existing KV-Cache management under uncertain execution paths in dynamic multi-agent systems, PBKV predicts multi-step agent invocations by fusing call graph topology and prefill semantics, coupled with lifecycle-aware hierarchical eviction and conservative prefetching to achieve up to 1.85× speedup and robust performance guarantees.

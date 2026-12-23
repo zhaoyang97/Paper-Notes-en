@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 463f4de02efeaa50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/equilibrium_reasoners_learning_attractors_enables_scalable_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/equilibrium_reasoners_learning_attractors_enables_scalable_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21488](https://arxiv.org/abs/2605.21488)  
 **Code**: https://github.com/locuslab/EqR (Available)  
 **Area**: LLM Reasoning / Iterative Latent Reasoning / Test-time Compute Scaling  
-**Keywords**: Fixed-point dynamical systems, Attractors, Weight-sharing iteration, Depth-Breadth scaling, Sudoku-Extreme
+**Keywords**: Fixed-point dynamical systems, Attractors, Weight-sharing iteration, Depth-Breadth scaling, Sudoku-Extreme  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/equilibrium_reasoners_learning_attractors_enables_scalable_reasoning/](https://en.papernotes.org/ICML2026/interpretability/equilibrium_reasoners_learning_attractors_enables_scalable_reasoning/)  
 
 ## TL;DR
 This paper reinterprets models performing reasoning via iterative latent variable updates as learned attractor dynamical systems. It proposes Equilibrium Reasoners (EqR), which use two lightweight training interventions—Random Initialization (RI) and Path Noise Injection (NI)—to shape the attractor landscape. Combined with a "Depth (iteration steps $D$) + Breadth (random restarts $B$)" test-time scaling strategy and a selection rule based on residual convergence, EqR improves the exact accuracy on Sudoku-Extreme from 2.6% (feedforward) to 99.8% (equivalent to 40,000 layers) while being trained with only 16 iterations.

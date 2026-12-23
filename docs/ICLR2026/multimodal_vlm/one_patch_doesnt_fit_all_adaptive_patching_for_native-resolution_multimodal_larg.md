@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f4daf6fbf07110b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Patch Doesn't Fit All: Adaptive Patching for Native-Resolution Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f4daf6fbf07110b3
 **Code**: TBD  
 **Area**: Multimodal VLM  
 **Keywords**: Native resolution, Adaptive patch, Information density, Sequence packing, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/](https://en.papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/)  
 
 ## TL;DR
 The authors discover that MLLMs claiming "any-resolution" support are actually highly sensitive to resolution, rooted in the use of **fixed patch sizes** in ViTs. They propose AdaPatch, which adaptively selects patch sizes per image based on resolution and information density. By using pseudo-inverse resizing, they convert pre-trained fixed-patch models into any-patch models **without training**, simultaneously improving accuracy, stability, and inference speed at high resolutions by reducing token counts.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dbf815f0229bff4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Aware Multi-Objective Reinforcement Learning-Guided Diffusion Models for 3D De Novo Molecular Design
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21153](https://arxiv.org/abs/2510.21153)  
 **Code**: [Kyle4490/RL-Diffusion](https://github.com/Kyle4490/RL-Diffusion)  
 **Area**: Medical Imaging
-**Keywords**: Diffusion Models, Reinforcement Learning, Multi-Objective Optimization, Uncertainty Quantification, 3D Molecular Generation, Drug Discovery
+**Keywords**: Diffusion Models, Reinforcement Learning, Multi-Objective Optimization, Uncertainty Quantification, 3D Molecular Generation, Drug Discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/](https://en.papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/)  
 
 ## TL;DR
 This paper proposes an uncertainty-aware multi-objective reinforcement learning framework that guides a 3D molecular diffusion model (EDM) to simultaneously optimize drug-likeness (QED), synthetic accessibility (SAS), and binding affinity. The framework dynamically shapes the reward function using predictive uncertainty from surrogate models, consistently outperforms baselines across three benchmark datasets, and validates candidate molecules through molecular dynamics simulations and ADMET analysis.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0ded5286b23289b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simultaneous Swap Regret Minimization via KL-Calibration
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.16387](https://arxiv.org/abs/2502.16387)  
 **Code**: None  
 **Area**: Online Learning / Calibration Theory
-**Keywords**: Swap Regret, KL-Calibration, Proper Loss, Online Forecasting, Blum-Mansour Reduction
+**Keywords**: Swap Regret, KL-Calibration, Proper Loss, Online Forecasting, Blum-Mansour Reduction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/)  
 
 ## TL;DR
 

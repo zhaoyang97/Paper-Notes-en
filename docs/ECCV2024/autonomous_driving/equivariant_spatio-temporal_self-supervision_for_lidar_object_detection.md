@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3a4aec3cd09633b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equivariant Spatio-Temporal Self-Supervision for LiDAR Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.11737](https://arxiv.org/abs/2404.11737)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR 3D Object Detection, Self-Supervised Learning, Equivariance, Scene Flow, Pre-training
+**Keywords**: LiDAR 3D Object Detection, Self-Supervised Learning, Equivariance, Scene Flow, Pre-training  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/](https://en.papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/)  
 
 ## TL;DR
 

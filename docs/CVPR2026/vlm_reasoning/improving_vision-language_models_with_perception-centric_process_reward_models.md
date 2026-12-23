@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c813d34c28e56e05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Vision-language Models with Perception-centric Process Reward Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Improving_Vision-language_Models_with_Perception-centric_Process_Reward_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/RUCAIBox/Perceval (To be open-sourced)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Process Reward Model, Perceptual Hallucination, RLVR, GRPO, Test-time Scaling
+**Keywords**: Process Reward Model, Perceptual Hallucination, RLVR, GRPO, Test-time Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/](https://en.papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/)  
 
 ## TL;DR
 Addressing the limitation in VLM reinforcement learning where result-only rewards fail to locate specific errors, this paper introduces Perceval, a perception-centric Process Reward Model. Perceval verifies vision-language consistency step-by-step and identifies hallucinated tokens. These signals are used both during training (via token-level advantage redistribution in GRPO) and inference (via truncate-regeneration). The method achieves consistent improvements across multiple visual reasoning benchmarks and demonstrates that improved perception generalizes to stronger overall reasoning capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66569c6d1d7548f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # R2-Router: A New Paradigm for LLM Routing with Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02823](https://arxiv.org/abs/2602.02823)  
 **Code**: https://github.com/UCF-ML-Research/R2-Router (Yes)  
 **Area**: LLM Reasoning / LLM Routing / Inference-time Computing  
-**Keywords**: LLM Routing, Output Length Budget, Quality-Cost Curve, Reasoning Routing, Length-Constraint Prompting
+**Keywords**: LLM Routing, Output Length Budget, Quality-Cost Curve, Reasoning Routing, Length-Constraint Prompting  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/)  
 
 ## TL;DR
 This paper proposes R2-Router, which transforms "output token budget" from a passive estimate into a controllable variable. By enabling the router to search in the joint (LLM, budget) space and using a lightweight multi-head quality predictor to extend each LLM from a static point into a quality-cost curve, it achieves comparable quality to existing routers at 4–5× lower cost.

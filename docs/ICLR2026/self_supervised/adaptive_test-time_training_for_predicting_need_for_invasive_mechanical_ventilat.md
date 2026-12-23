@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 057c64d8ed4f13b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 057c64d8ed4f13b0
 **Code**: To be released  
 **Area**: Medical Imaging / EHR Clinical Prediction  
 **Keywords**: Test-Time Training, Domain Shift, Invasive Mechanical Ventilation Prediction, Dynamic Feature Masking, Partial Optimal Transport  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/](https://en.papernotes.org/ICLR2026/self_supervised/adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/)  
 
 ## TL;DR
 The AdaTTT framework is proposed, achieving robust test-time adaptation on multi-center ICU EHR data through dynamic feature-aware self-supervised learning (adaptive masking strategy) and prototype-guided partial optimal transport alignment, utilized for predicting invasive mechanical ventilation (IMV) needs 24 hours in advance.

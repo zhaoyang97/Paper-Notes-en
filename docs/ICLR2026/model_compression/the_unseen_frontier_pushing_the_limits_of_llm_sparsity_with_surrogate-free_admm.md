@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6acab2a2d344afa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/the_unseen_frontier_pushing_the_limits_of_llm_sparsity_with_surrogate-free_admm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/the_unseen_frontier_pushing_the_limits_of_llm_sparsity_with_surrogate-free_admm/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Unseen Frontier: Pushing the Limits of LLM Sparsity with Surrogate-Free ADMM
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01650](https://arxiv.org/abs/2510.01650)  
 **Code**: [https://github.com/log-postech/elsa](https://github.com/log-postech/elsa)  
 **Area**: Model Compression  
-**Keywords**: LLM Pruning, Extreme Sparsity, ADMM, Surrogate-free Objective, Network Compression
+**Keywords**: LLM Pruning, Extreme Sparsity, ADMM, Surrogate-free Objective, Network Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/the_unseen_frontier_pushing_the_limits_of_llm_sparsity_with_surrogate-free_admm/](https://en.papernotes.org/ICLR2026/model_compression/the_unseen_frontier_pushing_the_limits_of_llm_sparsity_with_surrogate-free_admm/)  
 
 ## TL;DR
 

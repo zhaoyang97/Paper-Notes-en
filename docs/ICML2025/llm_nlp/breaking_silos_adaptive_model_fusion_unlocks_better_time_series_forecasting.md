@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fc9178d4b6a4dd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/breaking_silos_adaptive_model_fusion_unlocks_better_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/breaking_silos_adaptive_model_fusion_unlocks_better_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Silos: Adaptive Model Fusion Unlocks Better Time Series Forecasting
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.18442](https://arxiv.org/abs/2505.18442)  
 **Code**: [https://github.com/ZhiningLiu1998/TimeFuse](https://github.com/ZhiningLiu1998/TimeFuse)  
 **Area**: Time Series  
-**Keywords**: Time Series Forecasting, Model Fusion, Meta-Learning, Ensemble Methods, Adaptive Weights
+**Keywords**: Time Series Forecasting, Model Fusion, Meta-Learning, Ensemble Methods, Adaptive Weights  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/breaking_silos_adaptive_model_fusion_unlocks_better_time_series_forecasting/](https://en.papernotes.org/ICML2025/llm_nlp/breaking_silos_adaptive_model_fusion_unlocks_better_time_series_forecasting/)  
 
 ## TL;DR
 Proposes TimeFuse—a sample-level adaptive model fusion framework. It characterizes input time series features using meta-features and trains a learnable fuser to predict the optimal model combination weights, achieving near-universal improvements (outperforming the best single model on 95.1% of samples) across multiple forecasting benchmarks.

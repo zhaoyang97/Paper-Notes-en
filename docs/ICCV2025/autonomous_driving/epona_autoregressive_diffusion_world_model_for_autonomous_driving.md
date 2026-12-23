@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89afe8685a025f6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/epona_autoregressive_diffusion_world_model_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/epona_autoregressive_diffusion_world_model_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Epona: Autoregressive Diffusion World Model for Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.24113](https://arxiv.org/abs/2506.24113)  
 **Code**: [https://github.com/Kevin-thu/Epona/](https://github.com/Kevin-thu/Epona/)  
 **Area**: Autonomous Driving
-**Keywords**: world model, autoregressive diffusion, trajectory planning, video generation, autonomous driving
+**Keywords**: world model, autoregressive diffusion, trajectory planning, video generation, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/epona_autoregressive_diffusion_world_model_for_autonomous_driving/](https://en.papernotes.org/ICCV2025/autonomous_driving/epona_autoregressive_diffusion_world_model_for_autonomous_driving/)  
 
 ## TL;DR
 

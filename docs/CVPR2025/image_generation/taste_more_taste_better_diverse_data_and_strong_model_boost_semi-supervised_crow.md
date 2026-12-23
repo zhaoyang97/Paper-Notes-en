@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8777b8025e25278e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/taste_more_taste_better_diverse_data_and_strong_model_boost_semi-supervised_crow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/taste_more_taste_better_diverse_data_and_strong_model_boost_semi-supervised_crow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taste More, Taste Better: Diverse Data and Strong Model Boost Semi-Supervised Crowd Counting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17984](https://arxiv.org/abs/2503.17984)  
 **Code**: [https://github.com/syhien/taste_more_taste_better](https://github.com/syhien/taste_more_taste_better)  
 **Area**: Image Generation  
-**Keywords**: Semi-supervised learning, crowd counting, data augmentation, state space models, pseudo-labeling
+**Keywords**: Semi-supervised learning, crowd counting, data augmentation, state space models, pseudo-labeling  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/taste_more_taste_better_diverse_data_and_strong_model_boost_semi-supervised_crow/](https://en.papernotes.org/CVPR2025/image_generation/taste_more_taste_better_diverse_data_and_strong_model_boost_semi-supervised_crow/)  
 
 ## TL;DR
 The TMTB framework is proposed. By enhancing background diversity via diffusion model inpainting, introducing a VMamba backbone, and leveraging an anti-noise classification branch, it reduces the MAE on JHU-Crowd++ to 67.0 using only 5% of labeled data, substantially surpassing the state-of-the-art in semi-supervised crowd counting.

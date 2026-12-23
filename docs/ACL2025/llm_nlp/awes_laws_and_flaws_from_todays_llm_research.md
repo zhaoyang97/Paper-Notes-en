@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e46863d2b893036c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/awes_laws_and_flaws_from_todays_llm_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/awes_laws_and_flaws_from_todays_llm_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # Awes, Laws, and Flaws From Today's LLM Research
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.15409](https://arxiv.org/abs/2408.15409)  
 **Code**: [adewynter/awes_laws_and_flaws](https://github.com/adewynter/awes_laws_and_flaws)  
 **Area**: Scientific Methodology / Meta-Research  
-**Keywords**: Scientific Methodology, LLM Research Quality, Reproducibility, Statistical Testing, Meta-Analysis, Research Ethics
+**Keywords**: Scientific Methodology, LLM Research Quality, Reproducibility, Statistical Testing, Meta-Analysis, Research Ethics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/awes_laws_and_flaws_from_todays_llm_research/](https://en.papernotes.org/ACL2025/llm_nlp/awes_laws_and_flaws_from_todays_llm_research/)  
 
 ## TL;DR
 

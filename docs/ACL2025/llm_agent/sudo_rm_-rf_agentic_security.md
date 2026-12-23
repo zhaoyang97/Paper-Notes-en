@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87a36bc8d77e0de0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/sudo_rm_-rf_agentic_security/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/sudo_rm_-rf_agentic_security/) for clean math rendering, diagrams, and cross-venue search.
+
 # "sudo rm -rf agentic_security" | SUDO: Screen-based Universal Detox2tox Offense
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.20279](https://arxiv.org/abs/2503.20279)  
 **Code**: [github.com/AIM-Intelligence/SUDO](https://github.com/AIM-Intelligence/SUDO)  
 **Area**: LLM Agent / AI Safety  
-**Keywords**: computer-use agent, safety attack, red teaming, jailbreak, agentic security
+**Keywords**: computer-use agent, safety attack, red teaming, jailbreak, agentic security  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/sudo_rm_-rf_agentic_security/](https://en.papernotes.org/ACL2025/llm_agent/sudo_rm_-rf_agentic_security/)  
 
 ## TL;DR
 

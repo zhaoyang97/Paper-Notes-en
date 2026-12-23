@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e52279750869ecd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decentralized Nonconvex Optimization under Heavy-Tailed Noise: Normalization and Optimal Convergence
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 5e52279750869ecd
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: decentralized optimization, heavy-tailed noise, gradient normalization, gradient tracking, nonconvex optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/](https://en.papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/)  
 
 ## TL;DR
 This paper proposes GT-NSGDm—a decentralized algorithm combining gradient normalization, momentum variance reduction, and gradient tracking. For the first time in a decentralized nonconvex setting, assuming only that gradient noise has finite $p$-th moments ($p\in(1,2]$), it proves that the expected gradient norm achieves the optimal convergence rate of $O(1/T^{(p-1)/(3p-2)})$, consistent with the centralized lower bound.

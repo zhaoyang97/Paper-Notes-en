@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c6293eaa7f3de70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/superdec_3d_scene_decomposition_with_superquadrics_primitives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/superdec_3d_scene_decomposition_with_superquadrics_primitives/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuperDec: 3D Scene Decomposition with Superquadric Primitives
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.00992](https://arxiv.org/abs/2504.00992)  
 **Code**: [Project Page](https://super-dec.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Superquadrics, 3D scene decomposition, compact representation, Transformer, robot manipulation
+**Keywords**: Superquadrics, 3D scene decomposition, compact representation, Transformer, robot manipulation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/superdec_3d_scene_decomposition_with_superquadrics_primitives/](https://en.papernotes.org/ICCV2025/3d_understanding/superdec_3d_scene_decomposition_with_superquadrics_primitives/)  
 
 ## TL;DR
 

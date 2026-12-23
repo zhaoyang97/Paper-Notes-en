@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a177e8752c54511
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/topology_matters_measuring_memory_leakage_in_multi-agent_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/topology_matters_measuring_memory_leakage_in_multi-agent_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology Matters: Measuring Memory Leakage in Multi-Agent LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.04668](https://arxiv.org/abs/2512.04668)  
 **Code**: https://github.com/llll121/mama-eval  
 **Area**: Multi-Agent Systems / LLM Security  
-**Keywords**: Multi-agent LLMs, Memory Leakage, Topology, Privacy Attacks, PII Extraction
+**Keywords**: Multi-agent LLMs, Memory Leakage, Topology, Privacy Attacks, PII Extraction  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/topology_matters_measuring_memory_leakage_in_multi-agent_llms/](https://en.papernotes.org/ACL2026/llm_agent/topology_matters_measuring_memory_leakage_in_multi-agent_llms/)  
 
 ## TL;DR
 This paper systematically measures how communication topology affects the leakage of personally identifiable information (PII) in multi-agent LLM systems through the MAMA framework. It identifies dense connectivity and the distance between attackers and targets as critical factors determining leakage risk.

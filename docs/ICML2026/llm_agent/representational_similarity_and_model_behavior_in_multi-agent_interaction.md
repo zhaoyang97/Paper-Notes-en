@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 168f3aaea428eb31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representational Similarity and Model Behavior in Multi-Agent Interaction
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: 168f3aaea428eb31
 **Code**: To be confirmed  
 **Area**: LLM Agent  
 **Keywords**: Representational Similarity, Multi-Agent, Cooperation, Novelty, CKA  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/](https://en.papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/)  
 
 ## TL;DR
 This paper pairs 276 LLMs across 8 interactive games and identifies a robust pattern: pairs with higher internal representational similarity (quantified by CKA) exhibit better cooperation but lower collective novelty in their outputs—revealing a fundamental trade-off between cooperation and creativity driven by representational similarity.

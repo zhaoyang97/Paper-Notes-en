@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 93589a537fe31d86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/editext_diffusion_text_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/editext_diffusion_text_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # EdiText: Controllable Coarse-to-Fine Text Editing with Diffusion Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 93589a537fe31d86
 **Code**: -  
 **Area**: NLP / Text Editing / Diffusion Models  
 **Keywords**: diffusion language model, text editing, SDEdit, self-conditioning, controllable generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/editext_diffusion_text_editing/](https://en.papernotes.org/ACL2025/llm_nlp/editext_diffusion_text_editing/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5f8d0c7816b557f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/structmem_structured_memory_for_long-horizon_behavior_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/structmem_structured_memory_for_long-horizon_behavior_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # StructMem: Structured Memory for Long-Horizon Behavior in LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21748](https://arxiv.org/abs/2604.21748)  
 **Code**: [https://github.com/zjunlp/LightMem](https://github.com/zjunlp/LightMem)  
 **Area**: LLM Agent / Dialogue Systems  
-**Keywords**: Long-term memory, event-level binding, cross-event integration, hierarchical memory, multi-hop reasoning
+**Keywords**: Long-term memory, event-level binding, cross-event integration, hierarchical memory, multi-hop reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/structmem_structured_memory_for_long-horizon_behavior_in_llms/](https://en.papernotes.org/ACL2026/llm_agent/structmem_structured_memory_for_long-horizon_behavior_in_llms/)  
 
 ## TL;DR
 

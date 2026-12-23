@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: a9854091dc2e2764
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Study on Detecting AI-Generated Text in Financial Reports
 
 **Conference**: ACL 2025  
 **Area**: AIGC Detection  
-**Keywords**: AI-Generated Text Detection, Financial Reports, LLM Detection, Text Authenticity, Financial NLP
+**Keywords**: AI-Generated Text Detection, Financial Reports, LLM Detection, Text Authenticity, Financial NLP  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/](https://en.papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/)  
 
 ## TL;DR
 Focusing on the highly regulated domain of financial reports, this paper systematically evaluates the performance of various AI-generated text detection methods (statistical features, neural network classifiers, watermark detection, etc.) in identifying AI-generated content in financial documents, revealing the significant impact of domain specificity on detection effectiveness.

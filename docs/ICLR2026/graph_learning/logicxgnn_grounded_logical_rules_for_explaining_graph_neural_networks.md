@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71c077f20dd30f81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/logicxgnn_grounded_logical_rules_for_explaining_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/logicxgnn_grounded_logical_rules_for_explaining_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogicXGNN: Grounded Logical Rules for Explaining Graph Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.19476](https://arxiv.org/abs/2503.19476)  
 **Code**: None  
 **Area**: Graph Learning  
-**Keywords**: GNN Interpretability, Logic Rule Extraction, Decision Trees, Knowledge Discovery, Graph Generation
+**Keywords**: GNN Interpretability, Logic Rule Extraction, Decision Trees, Knowledge Discovery, Graph Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/logicxgnn_grounded_logical_rules_for_explaining_graph_neural_networks/](https://en.papernotes.org/ICLR2026/graph_learning/logicxgnn_grounded_logical_rules_for_explaining_graph_neural_networks/)  
 
 ## TL;DR
 

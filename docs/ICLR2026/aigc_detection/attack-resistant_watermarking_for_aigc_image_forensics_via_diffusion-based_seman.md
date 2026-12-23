@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1a0287a29ea8e117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attack-Resistant Watermarking for AIGC Image Forensics via Diffusion-based Semantic Deflection
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1a0287a29ea8e117
 **Code**: https://github.com/QingyuLiu/PAI  
 **Area**: AIGC Detection / Digital Watermarking / Diffusion Model Forensics  
 **Keywords**: Inherent Watermarking, Diffusion Models, Copyright Forensics, Tamper Localization, DDIM Inversion  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/](https://en.papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/)  
 
 ## TL;DR
 Ours proposes PAI—a training-free, plug-and-play inherent watermarking framework for diffusion models. By combining "initialization embedding" and "key-guided denoising trajectory deflection," user identity is deeply entangled with image semantics. The "initialization bias" obtained via DDIM inversion serves as a unified forensic signal for copyright verification, attack detection, and semantic-level tamper localization. PAI achieves an average verification accuracy of 98.43% under 12 types of attacks, outperforming SOTA by 37.25%.

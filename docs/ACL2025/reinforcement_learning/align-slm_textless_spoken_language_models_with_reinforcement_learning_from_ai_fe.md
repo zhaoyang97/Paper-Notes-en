@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 821515ff2a3c64f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/reinforcement_learning/align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/reinforcement_learning/align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align-SLM: Textless Spoken Language Models with Reinforcement Learning from AI Feedback
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.01834](https://arxiv.org/abs/2411.01834)  
 **Code**: None (based on the open-source TWIST model)  
 **Area**: Reinforcement Learning / Spoken Language Models  
-**Keywords**: Spoken Language Model, DPO, RLAIF, preference optimization, semantic alignment
+**Keywords**: Spoken Language Model, DPO, RLAIF, preference optimization, semantic alignment  
+**Web**: [https://en.papernotes.org/ACL2025/reinforcement_learning/align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/](https://en.papernotes.org/ACL2025/reinforcement_learning/align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/)  
 
 ## TL;DR
 

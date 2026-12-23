@@ -11,6 +11,10 @@ tags:
   - Domain Generalization
 content_hash: bb4a9e00d1979422
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition
 
 **Conference**: AAAI 2027 (acceptance as reported by the authors only)  
@@ -18,6 +22,7 @@ content_hash: bb4a9e00d1979422
 **Code**: [https://github.com/qwangwl/TACL-DG](https://github.com/qwangwl/TACL-DG)  
 **Area**: Time Series  
 **Keywords**: EEG, cross-subject generalization, channel selection, emotion recognition, meta-learning  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s/](https://en.papernotes.org/AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s/)  
 
 ## TL;DR
 

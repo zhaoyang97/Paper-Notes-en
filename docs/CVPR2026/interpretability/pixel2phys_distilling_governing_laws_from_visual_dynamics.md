@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edeb5011d6acf4bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel2Phys: Distilling Governing Laws from Visual Dynamics
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19516](https://arxiv.org/abs/2602.19516)  
 **Code**: None  
 **Area**: Explainability  
-**Keywords**: Physics law discovery, multi-agent framework, symbolic regression, video understanding, AI for Science
+**Keywords**: Physics law discovery, multi-agent framework, symbolic regression, video understanding, AI for Science  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/](https://en.papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/)  
 
 ## TL;DR
 Pixel2Phys is proposed as an MLLM-based multi-agent collaborative framework that automatically discovers interpretable physical governing equations from raw videos through an iterative hypothesis-verification-refinement loop involving four agents: Plan, Variable, Equation, and Experiment. It achieves a 45.35% improvement in extrapolation accuracy compared to baselines.

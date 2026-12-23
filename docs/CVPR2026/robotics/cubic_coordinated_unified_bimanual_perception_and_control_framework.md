@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e5c27e29f03a4d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/cubic_coordinated_unified_bimanual_perception_and_control_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/cubic_coordinated_unified_bimanual_perception_and_control_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # CUBic: Coordinated Unified Bimanual Perception and Control Framework
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1e5c27e29f03a4d8
 **Code**: Not released  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Bimanual manipulation, Visuomotor policy, Diffusion policy, Vector quantization, Shared codebook  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/cubic_coordinated_unified_bimanual_perception_and_control_framework/](https://en.papernotes.org/CVPR2026/robotics/cubic_coordinated_unified_bimanual_perception_and_control_framework/)  
 
 ## TL;DR
 CUBic reformulates "bimanual coordination" as a unified perception representation problem—using a pair of shared-mapping VQ codebooks to bind the perception tokens of the left and right arms in the same latent space, followed by a DiT diffusion policy to output actions. Both "arm independence" and "bimanual coordination" emerge naturally from the architecture, achieving an average success rate on RoboTwin 12% higher than SOTA visuomotor policies.

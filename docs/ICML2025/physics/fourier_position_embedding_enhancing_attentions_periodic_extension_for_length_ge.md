@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4018b87548d59036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/fourier_position_embedding_enhancing_attentions_periodic_extension_for_length_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/fourier_position_embedding_enhancing_attentions_periodic_extension_for_length_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fourier Position Embedding: Enhancing Attention's Periodic Extension for Length Generalization
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.17739](https://arxiv.org/abs/2412.17739)  
 **Code**: [GitHub](https://github.com/TsinghuaC3I/Fourier-Position-Embedding)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Position Encoding, Length Generalization, Rotary Position Embedding, Fourier Series, Spectral Analysis
+**Keywords**: Position Encoding, Length Generalization, Rotary Position Embedding, Fourier Series, Spectral Analysis  
+**Web**: [https://en.papernotes.org/ICML2025/physics/fourier_position_embedding_enhancing_attentions_periodic_extension_for_length_ge/](https://en.papernotes.org/ICML2025/physics/fourier_position_embedding_enhancing_attentions_periodic_extension_for_length_ge/)  
 
 ## TL;DR
 

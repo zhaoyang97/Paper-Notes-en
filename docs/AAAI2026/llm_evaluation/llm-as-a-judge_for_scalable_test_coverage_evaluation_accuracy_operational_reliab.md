@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d74787eb5c1ecdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-as-a-Judge for Scalable Test Coverage Evaluation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.01232](https://arxiv.org/abs/2512.01232)  
 **Code**: None  
 **Area**: LLM Evaluation
-**Keywords**: LLM-as-Judge, Test Coverage, Software Testing, Automated Evaluation, Gherkin
+**Keywords**: LLM-as-Judge, Test Coverage, Software Testing, Automated Evaluation, Gherkin  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/](https://en.papernotes.org/AAAI2026/llm_evaluation/llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/)  
 
 ## TL;DR
 

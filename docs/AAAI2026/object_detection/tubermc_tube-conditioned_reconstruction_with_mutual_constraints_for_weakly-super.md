@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7b0245c53ec685d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/tubermc_tube-conditioned_reconstruction_with_mutual_constraints_for_weakly-super/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/tubermc_tube-conditioned_reconstruction_with_mutual_constraints_for_weakly-super/) for clean math rendering, diagrams, and cross-venue search.
+
 # TubeRMC: Tube-conditioned Reconstruction with Mutual Constraints for Weakly-supervised Spatio-Temporal Video Grounding
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10241](https://arxiv.org/abs/2511.10241)  
 **Code**: None  
 **Area**: Object Detection
-**Keywords**: Weakly-supervised spatio-temporal video grounding, tube reconstruction, vision-language alignment, mutual constraint learning, STVG
+**Keywords**: Weakly-supervised spatio-temporal video grounding, tube reconstruction, vision-language alignment, mutual constraint learning, STVG  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/tubermc_tube-conditioned_reconstruction_with_mutual_constraints_for_weakly-super/](https://en.papernotes.org/AAAI2026/object_detection/tubermc_tube-conditioned_reconstruction_with_mutual_constraints_for_weakly-super/)  
 
 ## TL;DR
 

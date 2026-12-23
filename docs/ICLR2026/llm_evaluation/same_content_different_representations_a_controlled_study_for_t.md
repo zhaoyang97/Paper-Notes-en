@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1868761f107c2070
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Same Content, Different Representations: A Controlled Study for Table QA
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1868761f107c2070
 **Code**: [https://github.com/megagonlabs/RePairTQA](https://github.com/megagonlabs/RePairTQA)  
 **Area**: LLM Evaluation  
 **Keywords**: Table QA, Structured Tables, Semi-structured Tables, Representations, Diagnostic Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/](https://en.papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/)  
 
 ## TL;DR
 The first controlled-variable study: By keeping table content identical while varying representation forms (structured vs. semi-structured), this work systematically evaluates the robustness of NL2SQL, LLM, and hybrid methods across different table sizes, schema qualities, and query complexities, identifying representation as a first-order factor affecting Table QA performance.

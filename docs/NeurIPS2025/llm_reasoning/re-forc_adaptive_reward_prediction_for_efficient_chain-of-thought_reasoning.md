@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cf2ccf2716f06ca9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/re-forc_adaptive_reward_prediction_for_efficient_chain-of-thought_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/re-forc_adaptive_reward_prediction_for_efficient_chain-of-thought_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Re-FORC: Adaptive Reward Prediction for Efficient Chain-of-Thought Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02130](https://arxiv.org/abs/2511.02130)  
 **Code**: Available  
 **Area**: LLM Reasoning
-**Keywords**: chain-of-thought, reasoning efficiency, reward prediction, adaptive computation, test-time compute allocation, Gittins index
+**Keywords**: chain-of-thought, reasoning efficiency, reward prediction, adaptive computation, test-time compute allocation, Gittins index  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/re-forc_adaptive_reward_prediction_for_efficient_chain-of-thought_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/re-forc_adaptive_reward_prediction_for_efficient_chain-of-thought_reasoning/)  
 
 ## TL;DR
 This paper proposes Re-FORC, a lightweight adapter that predicts the future expected reward $\psi(t|x,z,\pi)$ in real time during CoT reasoning. The framework models reasoning compute allocation as a Pandora's box problem, enabling adaptive early stopping (26% compute savings), joint model-and-compute selection (+4% accuracy at equal compute, or −55% compute at equal accuracy), and test-time compute scaling (+11% accuracy). Users can freely adjust the accuracy–efficiency trade-off at inference time via a cost coefficient $\lambda$, without any retraining.

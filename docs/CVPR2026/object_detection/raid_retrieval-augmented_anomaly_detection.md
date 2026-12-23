@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffeede4d3739b8e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAID: Retrieval-Augmented Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_RAID_Retrieval-Augmented_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/Mingxiu-Cai/RAID  
 **Area**: Object Detection  
-**Keywords**: Unsupervised Anomaly Detection, Retrieval-Augmented Generation, Hierarchical Vector Library, Guided MoE, Cost Volume Filtering
+**Keywords**: Unsupervised Anomaly Detection, Retrieval-Augmented Generation, Hierarchical Vector Library, Guided MoE, Cost Volume Filtering  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/](https://en.papernotes.org/CVPR2026/object_detection/raid_retrieval-augmented_anomaly_detection/)  
 
 ## TL;DR
 RAID reinterprets Unsupervised Anomaly Detection (UAD) as a Retrieval-Augmented Generation (RAG) pipeline: it first performs coarse-to-fine retrieval using a three-level vector library (class prototype → semantic prototype → instance token), then employs a "Guided MoE Filter" to denoise the retrieved matching cost volume. This suppresses matching noise and produces anomaly maps with sharp boundaries, achieving SOTA across full-shot, few-shot, and multi-dataset settings on MVTec/VisA/MPDD/BTAD.

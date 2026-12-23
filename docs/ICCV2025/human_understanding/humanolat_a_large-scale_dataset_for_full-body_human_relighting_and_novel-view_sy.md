@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53d587f3ac49c0ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/humanolat_a_large-scale_dataset_for_full-body_human_relighting_and_novel-view_sy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/humanolat_a_large-scale_dataset_for_full-body_human_relighting_and_novel-view_sy/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanOLAT: A Large-Scale Dataset for Full-Body Human Relighting and Novel-View Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.09137](https://arxiv.org/abs/2508.09137)  
 **Code**: [Project Page](https://vcai.mpi-inf.mpg.de/projects/HumanOLAT/)  
 **Area**: Human Understanding  
-**Keywords**: Human Relighting, OLAT Dataset, Light Stage, Novel-View Synthesis, Full-Body Capture
+**Keywords**: Human Relighting, OLAT Dataset, Light Stage, Novel-View Synthesis, Full-Body Capture  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/humanolat_a_large-scale_dataset_for_full-body_human_relighting_and_novel-view_sy/](https://en.papernotes.org/ICCV2025/human_understanding/humanolat_a_large-scale_dataset_for_full-body_human_relighting_and_novel-view_sy/)  
 
 ## TL;DR
 

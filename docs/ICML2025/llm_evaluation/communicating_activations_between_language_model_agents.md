@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d60c34783fcd800b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Communicating Activations Between Language Model Agents
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.14082](https://arxiv.org/abs/2501.14082)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Multi-agent communication, activation space, model grafting, LLM reasoning, computational efficiency
+**Keywords**: Multi-agent communication, activation space, model grafting, LLM reasoning, computational efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/](https://en.papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/)  
 
 ## TL;DR
 A method is proposed to allow LLM agents to communicate via intermediate layer activations (instead of natural language) by injecting the activation vector of Model A into the intermediate layers during the forward pass of Model B. This requires zero additional parameters or training data, while improving performance by up to 27% compared to natural language communication across multiple reasoning benchmarks, using only 1/4 of the computation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4e7af061627fc04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/modulation_of_temporal_decision-making_in_a_deep_reinforcement_learning_agent_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/modulation_of_temporal_decision-making_in_a_deep_reinforcement_learning_agent_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modulation of Temporal Decision-Making in a Deep Reinforcement Learning Agent under the Dual-Task Paradigm
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01415](https://arxiv.org/abs/2511.01415)  
 **Code**: Unavailable  
 **Area**: Reinforcement Learning
-**Keywords**: Temporal perception, dual-task paradigm, DRL agent, cognitive science, LSTM neural dynamics
+**Keywords**: Temporal perception, dual-task paradigm, DRL agent, cognitive science, LSTM neural dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/modulation_of_temporal_decision-making_in_a_deep_reinforcement_learning_agent_un/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/modulation_of_temporal_decision-making_in_a_deep_reinforcement_learning_agent_un/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91cbc56b08f2e03a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/) for clean math rendering, diagrams, and cross-venue search.
+
 # DNA-DetectLLM: Unveiling AI-Generated Text via a DNA-Inspired Mutation-Repair Paradigm
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15550](https://arxiv.org/abs/2509.15550)  
 **Code**: [github.com/Xiaoweizhu57/DNA-DetectLLM](https://github.com/Xiaoweizhu57/DNA-DetectLLM)  
 **Area**: AI Safety / AI-Generated Text Detection
-**Keywords**: AI-generated text detection, zero-shot detection, DNA mutation repair, perplexity, adversarial robustness
+**Keywords**: AI-generated text detection, zero-shot detection, DNA mutation repair, perplexity, adversarial robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/](https://en.papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/)  
 
 ## TL;DR
 This paper proposes DNA-DetectLLM, a zero-shot AI-generated text detection method inspired by the DNA mutation-repair mechanism. It constructs an ideal AI sequence and quantifies the cumulative difficulty of repairing the input text toward that sequence as the detection signal, achieving state-of-the-art results with a relative AUROC improvement of 5.55% and F1 improvement of 2.08% across multiple benchmark datasets.

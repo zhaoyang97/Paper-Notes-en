@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 440d4a358284cb77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Model Routing in Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i3OKIHSsHC](https://openreview.net/forum?id=i3OKIHSsHC)  
 **Code**: https://github.com/XinleWu/BayesianRouter  
 **Area**: Alignment RLHF  
-**Keywords**: Reward Model Routing, RLHF, Online DPO, Thompson Sampling, Contextual Bandits
+**Keywords**: Reward Model Routing, RLHF, Online DPO, Thompson Sampling, Contextual Bandits  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/](https://en.papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/)  
 
 ## TL;DR
 This paper proposes **BayesianRouter**, a hybrid routing framework that **selects the most suitable reward model for each preference pair** during RLHF/Online DPO training. In the offline phase, a multi-task router is trained on preference data to learn the expertise areas of various reward models (RMs). During the online phase, Bayesian Thompson Sampling is used to select models per query, injecting offline-learned strengths as Gaussian priors. This allows the router to adapt to policy distributions through linear updates during alignment. The method consistently outperforms single RMs, RM ensembles, and the existing LASER routing method on instruction-following and reasoning benchmarks.

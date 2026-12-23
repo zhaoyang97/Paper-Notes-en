@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85626c57761cc290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/4dgc_rate-aware_4d_gaussian_compression_for_efficient_streamable_free-viewpoint_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/4dgc_rate-aware_4d_gaussian_compression_for_efficient_streamable_free-viewpoint_/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DGC: Rate-Aware 4D Gaussian Compression for Efficient Streamable Free-Viewpoint Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18421](https://arxiv.org/abs/2503.18421)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, video compression, rate-distortion, free-viewpoint video, streamable
+**Keywords**: 4D Gaussian Splatting, video compression, rate-distortion, free-viewpoint video, streamable  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/4dgc_rate-aware_4d_gaussian_compression_for_efficient_streamable_free-viewpoint_/](https://en.papernotes.org/CVPR2025/3d_reconstruction/4dgc_rate-aware_4d_gaussian_compression_for_efficient_streamable_free-viewpoint_/)  
 
 ## TL;DR
 This paper proposes 4DGC, a rate-distortion-aware 4D Gaussian compression framework. By adopting motion-aware dynamic Gaussian modeling (multi-resolution motion grids + sparse compensatory Gaussians) and end-to-end compression (differentiable quantization + implicit entropy model), 4DGC achieves 16× compression over 3DGStream without sacrificing rendering quality.

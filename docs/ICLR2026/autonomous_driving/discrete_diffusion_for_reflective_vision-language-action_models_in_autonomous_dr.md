@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 46f4ffea040ed60a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Diffusion for Reflective Vision-Language-Action Models in Autonomous Driving
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 46f4ffea040ed60a
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / VLA / Discrete Diffusion Planning  
 **Keywords**: ReflectDrive, Discrete Diffusion, Reflection Mechanism, Safety Trajectory Generation, NAVSIM, Trajectory Inpainting  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr/](https://en.papernotes.org/ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr/)  
 
 ## TL;DR
 ReflectDrive discretizes 2D driving space into an action codebook, uses a pre-trained Diffusion Language Model (DLM) for VLA trajectory planning, and layers a gradient-free "reflection mechanism"—performing local searches on unsafe tokens to find safety anchors, followed by diffusion inpainting to regenerate surrounding trajectories. It achieves a PDMS of 91.1 (approaching the human score of 94.8) on the NAVSIM closed-loop benchmark.

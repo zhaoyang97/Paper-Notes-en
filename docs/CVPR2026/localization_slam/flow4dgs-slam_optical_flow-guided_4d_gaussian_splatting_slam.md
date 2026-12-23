@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1380d87c76bae01c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow4DGS-SLAM: Optical Flow-Guided 4D Gaussian Splatting SLAM
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Flow4DGS-SLAM_Optical_Flow-Guided_4D_Gaussian_Splatting_SLAM_CVPR_2026_paper.html)  
 **Code**: https://github.com/wangys16/Flow4DGS-SLAM  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Dynamic SLAM, 4D Gaussian Splatting, Optical Flow Guidance, Motion Decomposition, Camera Tracking
+**Keywords**: Dynamic SLAM, 4D Gaussian Splatting, Optical Flow Guidance, Motion Decomposition, Camera Tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam/](https://en.papernotes.org/CVPR2026/localization_slam/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam/)  
 
 ## TL;DR
 Addressing 3DGS-SLAM in dynamic scenes, this paper employs "camera ego-motion + optical flow" for category-agnostic dynamic/static decomposition. It proposes a hybrid 4D Gaussian representation featuring "explicit keyframe Gaussian centers + GMM time-varying opacity/rotation," combined with scene flow propagation and adaptive insertion to accelerate dynamic Gaussian training. It significantly outperforms 4DGS-SLAM in tracking accuracy, rendering quality, and speed (mapping time reduced from 110s/step to 6s/step).

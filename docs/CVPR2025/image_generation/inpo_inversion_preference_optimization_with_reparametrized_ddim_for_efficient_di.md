@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b24dfd2c18283b33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # InPO: Inversion Preference Optimization with Reparametrized DDIM for Efficient Diffusion Model Alignment
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: Model Alignment / Diffusion Models  
-**Keywords**: DDIM Inversion, Preference Optimization, Diffusion Model Alignment, Reparameterization, Efficient Training
+**Keywords**: DDIM Inversion, Preference Optimization, Diffusion Model Alignment, Reparameterization, Efficient Training  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/](https://en.papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/)  
 
 ## TL;DR
 Proposes InPO (Inversion Preference Optimization), which simplifies preference optimization from a long Markovian process requiring a full denoising chain to a single-step optimization using a reparameterized DDIM inversion technique, outperforming existing Diffusion-DPO methods in both training efficiency and generation quality.

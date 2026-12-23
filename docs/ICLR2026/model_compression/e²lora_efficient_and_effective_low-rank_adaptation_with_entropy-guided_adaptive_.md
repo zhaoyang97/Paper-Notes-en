@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6f5d99396aed8101
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # E²LoRA: Efficient and Effective Low-Rank Adaptation with Entropy-Guided Adaptive Sharing
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6f5d99396aed8101
 **Code**: To be confirmed  
 **Area**: Parameter-Efficient Fine-Tuning / LoRA Parameter Sharing  
 **Keywords**: LoRA, PEFT, Parameter Sharing, Rank Allocation, Proxy Entropy, Mutual Information  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/](https://en.papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/)  
 
 ## TL;DR
 The authors utilize gradient-based "proxy entropy" to detect inter-layer similarity and layer-wise information heterogeneity in pre-trained models. Based on this, they **adaptively partition adjacent similar layers into the same sharing interval and allocate LoRA ranks to each interval according to its information content**. This approach halves trainable parameters while matching or exceeding the performance of LoRA and ShareLoRA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ace31eb9020ae09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conjuring Semantic Similarity
 
 **Conference**: ICLR2026  
 **arXiv**: [2410.16431](https://arxiv.org/abs/2410.16431)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: semantic similarity, diffusion model, Jeffreys divergence, SDE, text-to-image
+**Keywords**: semantic similarity, diffusion model, Jeffreys divergence, SDE, text-to-image  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/](https://en.papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/)  
 
 ## TL;DR
 The paper proposes a visual imagination-based metric for text semantic similarity. It measures semantic distance by calculating the Jeffreys divergence between the path measures of reverse SDEs induced by a text-conditioned diffusion model under two prompts. This metric can be directly computed via Monte-Carlo sampling and quantifies for the first time the alignment between the semantic space learned by diffusion models and human annotations.

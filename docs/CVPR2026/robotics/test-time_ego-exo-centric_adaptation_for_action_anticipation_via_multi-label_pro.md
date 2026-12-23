@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c8341c77f39ad099
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/test-time_ego-exo-centric_adaptation_for_action_anticipation_via_multi-label_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/test-time_ego-exo-centric_adaptation_for_action_anticipation_via_multi-label_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-time Ego-Exo-centric Adaptation for Action Anticipation via Multi-Label Prototype Growing and Dual-Clue Consistency
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.09798](https://arxiv.org/abs/2603.09798)  
 **Code**: [ZhaofengSHI/DCPGN](https://github.com/ZhaofengSHI/DCPGN)  
 **Area**: Robotics / Ego-Exo View Adaptation  
-**Keywords**: test-time adaptation, Ego-Exo, Action Anticipation, Multi-Label, Prototype Learning, CLIP, Dual-Clue Consistency
+**Keywords**: test-time adaptation, Ego-Exo, Action Anticipation, Multi-Label, Prototype Learning, CLIP, Dual-Clue Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/test-time_ego-exo-centric_adaptation_for_action_anticipation_via_multi-label_pro/](https://en.papernotes.org/CVPR2026/robotics/test-time_ego-exo-centric_adaptation_for_action_anticipation_via_multi-label_pro/)  
 
 ## TL;DR
 

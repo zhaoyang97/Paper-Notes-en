@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9e2691061205da3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucinations Undermine Trust; Metacognition is a Way Forward
 
 **Conference**: ICML 2026 (Position Paper)  
 **arXiv**: [2605.01428](https://arxiv.org/abs/2605.01428)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination, Calibration vs. Discrimination, Faithful Uncertainty, Metacognition, Agentic Control Layer
+**Keywords**: Hallucination, Calibration vs. Discrimination, Faithful Uncertainty, Metacognition, Agentic Control Layer  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/](https://en.papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/)  
 
 ## TL;DR
 This position paper argues that "totally eliminating LLM hallucinations" is theoretically impossible without incurring a "utility tax" (discrimination gap); the authors advocate shifting the goal from "eliminating hallucinations" to **faithful uncertainty** and treating this metacognition as an indispensable control layer for agentic LLMs when calling tools.

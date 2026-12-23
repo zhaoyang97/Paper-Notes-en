@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7c832651454aa90b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Cost-Effective LLM-as-a-Judge Improvement Techniques
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7c832651454aa90b
 **Code**: https://github.com/composo-ai/llm-judge-criteria-ensembling  
 **Area**: LLM Evaluation  
 **Keywords**: LLM-as-a-judge, ensemble scoring, scoring criteria, calibration, cost-precision trade-off  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/](https://en.papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/)  
 
 ## TL;DR
 Addressing the issue that LLM-as-a-judge accuracy depends heavily on prompts and aggregation strategies but lacks systematic evidence on "which tricks are truly cost-effective," this paper adopts a unified perspective of "noise control for stochastic judges" on RewardBench 2. It systematically compares four drop-in techniques: **ensemble scoring, task-specific scoring criteria, calibration context, and adaptive model upgrading**. The study finds that combining "criteria injection (nearly zero cost) + ensemble scoring" achieves up to 85.8% accuracy (+13.5pp over baseline), dominating the cost-precision Pareto frontier and outperforming calibration and model upgrading.

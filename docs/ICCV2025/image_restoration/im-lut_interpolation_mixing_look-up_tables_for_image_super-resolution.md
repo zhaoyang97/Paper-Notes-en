@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c6f10376fddfee9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/im-lut_interpolation_mixing_look-up_tables_for_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/im-lut_interpolation_mixing_look-up_tables_for_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # IM-LUT: Interpolation Mixing Look-Up Tables for Image Super-Resolution
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09923](https://arxiv.org/abs/2507.09923)  
 **Code**: N/A  
 **Area**: Image Restoration / Super-Resolution
-**Keywords**: Arbitrary-scale super-resolution, look-up table, interpolation function mixing, lightweight inference, CPU-friendly
+**Keywords**: Arbitrary-scale super-resolution, look-up table, interpolation function mixing, lightweight inference, CPU-friendly  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/im-lut_interpolation_mixing_look-up_tables_for_image_super-resolution/](https://en.papernotes.org/ICCV2025/image_restoration/im-lut_interpolation_mixing_look-up_tables_for_image_super-resolution/)  
 
 ## TL;DR
 

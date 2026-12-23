@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a8ee0ac7a0dea9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_generation/dapointmamba_domain_adaptive_point_mamba_for_point_cloud_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_generation/dapointmamba_domain_adaptive_point_mamba_for_point_cloud_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAPointMamba: Domain Adaptive Point Mamba for Point Cloud Completion
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.20278](https://arxiv.org/abs/2511.20278)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point Cloud Completion, Domain Adaptation, State Space Model, Mamba, Cross-Domain Alignment
+**Keywords**: Point Cloud Completion, Domain Adaptation, State Space Model, Mamba, Cross-Domain Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_generation/dapointmamba_domain_adaptive_point_mamba_for_point_cloud_completion/](https://en.papernotes.org/AAAI2026/3d_generation/dapointmamba_domain_adaptive_point_mamba_for_point_cloud_completion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04e00432add1d199
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPL: Match-guided Prototype Learning for Few-shot Action Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.html)  
 **Code**: https://github.com/jayzh-research/MPL-FSAR (Available)  
 **Area**: Video Understanding  
-**Keywords**: Few-shot action recognition, prototype learning, video matching, cross-sample attention, keyframes
+**Keywords**: Few-shot action recognition, prototype learning, video matching, cross-sample attention, keyframes  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/](https://en.papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/)  
 
 ## TL;DR
 Addressing the issue where prototype learning and video matching operate independently and incompatibly in few-shot action recognition, MPL utilizes matching results as guidance signals for prototype construction. By sequentially applying sample-level E-Match for query-semantic enhancement, cross-sample attention for shared action pattern aggregation, and frame-level K-Match for refinement, the method generates discriminative prototypes that are inherently compatible with the matching mechanism. SOTA results are achieved across four datasets.

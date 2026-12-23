@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a1ea25fbe0394b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/ultra-fast_neural_video_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/ultra-fast_neural_video_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ultra-Fast Neural Video Compression
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.04410](https://arxiv.org/abs/2606.04410)  
 **Code**: https://github.com/microsoft/DCVC (Available)  
 **Area**: Model Compression / Neural Video Coding  
-**Keywords**: Neural video coding, chunk coding, frame-specific decoder, entropy coding acceleration, rate-distortion-complexity trade-off
+**Keywords**: Neural video coding, chunk coding, frame-specific decoder, entropy coding acceleration, rate-distortion-complexity trade-off  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/ultra-fast_neural_video_compression/](https://en.papernotes.org/CVPR2026/model_compression/ultra-fast_neural_video_compression/)  
 
 ## TL;DR
 This paper proposes DCVC-UF, which introduces a "chunk coding" paradigm that encodes multiple frames into a single compact latent and decodes them back in parallel. By completely removing frame-by-frame motion estimation and utilizing frame-specific decoders and single-step entropy decoding, it achieves 371 encoding / 274 decoding FPS at 1080p on a 4090 GPU, while saving 42.2% bitrate compared to VTM(LD), advancing the SOTA in the rate-distortion-complexity trade-off for neural video coding.

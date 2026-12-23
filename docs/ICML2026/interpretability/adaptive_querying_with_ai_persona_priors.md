@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58c29b6db1575678
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Querying with AI Persona Priors
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00696](https://arxiv.org/abs/2605.00696)  
 **Code**: https://github.com/yw3453/adaptive-query-ai-persona-priors (Available)  
 **Area**: Bayesian Experimental Design / Adaptive Querying / LLM Application  
-**Keywords**: AI Persona, Bayesian Adaptive Querying, Digital Twin, Adaptive Testing, Cold Start
+**Keywords**: AI Persona, Bayesian Adaptive Querying, Digital Twin, Adaptive Testing, Cold Start  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/](https://en.papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/)  
 
 ## TL;DR
 The authors package "LLM response distributions conditioned on personas" into a finite mixture Bayesian prior. This allows for efficient prediction of remaining responses via closed-form posterior updates on personas after asking only a few questions, outperforming classic CAT/IRT baselines.

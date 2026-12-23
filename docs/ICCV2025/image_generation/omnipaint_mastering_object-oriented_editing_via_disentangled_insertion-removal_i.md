@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: def8eda9baaa1c4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/omnipaint_mastering_object-oriented_editing_via_disentangled_insertion-removal_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/omnipaint_mastering_object-oriented_editing_via_disentangled_insertion-removal_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniPaint: Mastering Object-Oriented Editing via Disentangled Insertion-Removal Inpainting
 
 **Conference**: ICCV2025  
 **arXiv**: [2503.08677](https://arxiv.org/abs/2503.08677)  
 **Code**: [GitHub](https://github.com/yeates/OmniPaint)  
 **Area**: Image Generation  
-**Keywords**: object removal, object insertion, inpainting, diffusion model, CycleFlow, FLUX, flow matching, CFD metric
+**Keywords**: object removal, object insertion, inpainting, diffusion model, CycleFlow, FLUX, flow matching, CFD metric  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/omnipaint_mastering_object-oriented_editing_via_disentangled_insertion-removal_i/](https://en.papernotes.org/ICCV2025/image_generation/omnipaint_mastering_object-oriented_editing_via_disentangled_insertion-removal_i/)  
 
 ## TL;DR
 

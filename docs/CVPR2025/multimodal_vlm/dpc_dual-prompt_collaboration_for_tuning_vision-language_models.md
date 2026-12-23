@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cf314a3ad575c63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPC: Dual-Prompt Collaboration for Tuning Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13443](https://arxiv.org/abs/2503.13443)  
 **Code**: [https://github.com/JREion/DPC](https://github.com/JREion/DPC)  
 **Area**: Multimodal VLM  
-**Keywords**: prompt tuning, base-new trade-off, dual-prompt collaboration, hard negative samples, CLIP fine-tuning
+**Keywords**: prompt tuning, base-new trade-off, dual-prompt collaboration, hard negative samples, CLIP fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/)  
 
 ## TL;DR
 This work proposes the Dual-Prompt Collaboration (DPC) framework. By freezing the original tuned prompt to maintain new-class generalization and training a parallel prompt to strengthen base-class performance, along with a weighted decoupled inference mechanism, DPC serves as a plug-and-play module that consistently improves the base-new harmonic mean across four prompt tuning baselines.

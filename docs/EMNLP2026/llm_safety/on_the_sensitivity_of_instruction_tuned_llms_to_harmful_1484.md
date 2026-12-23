@@ -14,13 +14,17 @@ content_hash: 7b2b06361ba76671
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Sensitivity of Instruction-tuned LLMs to Harmful Sentences in Long Inputs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1484/)  
 **Code**: [https://github.com/FaezeGhorbanpour/LLMsHarmSensitivityInLongInputs](https://github.com/FaezeGhorbanpour/LLMsHarmSensitivityInLongInputs)  
 **Area**: LLM Safety  
-**Keywords**: Sensitivity Analysis, Long-Context Evaluation, Harmful Content Extraction, Dilution Effect, Positional Bias
+**Keywords**: Sensitivity Analysis, Long-Context Evaluation, Harmful Content Extraction, Dilution Effect, Positional Bias  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/](https://en.papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/)  
 
 ## TL;DR
 This paper presents a systematic sensitivity analysis of instruction-tuned LLMs detecting and localizing harmful sentences sparsely embedded in long inputs (up to 30,000 tokens), uncovering non-monotonic prevalence sensitivity, pronounced dilution effects, strong beginning positional biases, and persistent explicit-vs-implicit detection gaps.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abc0738e8226a808
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Retrieval: The Geometry and a Pretrain-Finetune Recipe
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16411](https://arxiv.org/abs/2509.16411)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval
-**Keywords**: hierarchical retrieval, dual encoder, embedding geometry, pretrain-finetune, long-distance retrieval
+**Keywords**: hierarchical retrieval, dual encoder, embedding geometry, pretrain-finetune, long-distance retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/](https://en.papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/)  
 
 ## TL;DR
 This paper investigates the feasibility of Dual Encoders (DE) for Hierarchical Retrieval (HR), theoretically proving that embedding dimensionality need only grow linearly with hierarchy depth and logarithmically with document count. After identifying the "lost-in-the-long-distance" phenomenon, the paper proposes a pretrain-finetune strategy that improves long-distance recall from 19% to 76% on WordNet.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ae663367d04c28a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # De-AntiFake: Rethinking the Protective Perturbations Against Voice Cloning Attacks
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.02606](https://arxiv.org/abs/2507.02606)  
 **Code**: [Yes](https://de-antifake.github.io)  
 **Area**: Safety  
-**Keywords**: Adversarial Purification, Voice Cloning Defense, Diffusion Models, Phoneme Guidance, Protective Perturbations
+**Keywords**: Adversarial Purification, Voice Cloning Defense, Diffusion Models, Phoneme Guidance, Protective Perturbations  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/](https://en.papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/)  
 
 ## TL;DR
 

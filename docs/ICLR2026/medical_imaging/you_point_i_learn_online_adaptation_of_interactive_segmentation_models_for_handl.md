@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f7c4d206de2d10ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Point, I Learn: Online Adaptation of Interactive Segmentation Models for Handling Distribution Shifts in Medical Imaging
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n0vHjCiLD2](https://openreview.net/forum?id=n0vHjCiLD2)  
 **Code**: https://github.com/WenTXuL/OAIMS (Available)  
 **Area**: Medical Imaging / Interactive Segmentation / Online Adaptation  
-**Keywords**: Interactive segmentation, distribution shift, online learning, pseudo-labels, medical imaging
+**Keywords**: Interactive segmentation, distribution shift, online learning, pseudo-labels, medical imaging  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/](https://en.papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/)  
 
 ## TL;DR
 To address the inconsistency between training and testing distributions after deploying medical image models, this paper treats the "final user-corrected prediction" in interactive segmentation as a pseudo-ground truth. It designs a streamlined online adaptation framework, OAIMS (Post-Interaction + Mid-Interaction updates + Click-Centered Gaussian loss), which consistently outperforms existing methods across 5 fundus and 4 brain MRI datasets, achieving over 10% Dice improvement on brain MRI.

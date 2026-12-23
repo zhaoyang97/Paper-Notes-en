@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f38a33d2cac368e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # PICS: Pairwise Image Compositing with Spatial Interactions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.06873](https://arxiv.org/abs/2603.06873)  
 **Code**: [github.com/RyanHangZhou/PICS](https://github.com/RyanHangZhou/PICS)  
 **Area**: LLM (Other)  
-**Keywords**: image compositing, diffusion model, Mixture-of-Experts, spatial interaction, $\alpha$-blending
+**Keywords**: image compositing, diffusion model, Mixture-of-Experts, spatial interaction, $\alpha$-blending  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/](https://en.papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/)  
 
 ## TL;DR
 

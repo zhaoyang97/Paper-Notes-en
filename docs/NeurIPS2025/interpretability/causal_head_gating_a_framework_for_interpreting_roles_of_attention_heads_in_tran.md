@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1a9ac8b96ec4ac1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Head Gating: A Framework for Interpreting Roles of Attention Heads in Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13737](https://arxiv.org/abs/2505.13737)  
 **Code**: [https://github.com/andrewnam/causal_head_gating](https://github.com/andrewnam/causal_head_gating)  
 **Area**: Interpretability
-**Keywords**: mechanistic interpretability, attention head, causal taxonomy, circuit discovery, Llama
+**Keywords**: mechanistic interpretability, attention head, causal taxonomy, circuit discovery, Llama  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/](https://en.papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/)  
 
 ## TL;DR
 This paper proposes Causal Head Gating (CHG), which learns a differentiable gating scalar for each attention head in a Transformer and applies positive/negative regularization to classify heads into three causal roles—facilitating, interfering, and irrelevant—without requiring manual labels or prompt templates. The framework discovers causal sub-circuits at scale and extends to Contrastive CHG for disentangling independent circuits underlying in-context learning (ICL) and instruction following.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 637fcd0bcdd4eea1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/fedhpro_federated_hyper-prototype_learning_via_gradient_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/fedhpro_federated_hyper-prototype_learning_via_gradient_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedHPro: Federated Hyper-Prototype Learning via Gradient Matching
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13475](https://arxiv.org/abs/2605.13475)  
 **Code**: https://github.com/mala-lab/FedHPro (Available)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Data Heterogeneity, Hyper-Prototype, Gradient Matching, Contrastive Learning
+**Keywords**: Federated Learning, Data Heterogeneity, Hyper-Prototype, Gradient Matching, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/fedhpro_federated_hyper-prototype_learning_via_gradient_matching/](https://en.papernotes.org/ICML2026/llm_safety/fedhpro_federated_hyper-prototype_learning_via_gradient_matching/)  
 
 ## TL;DR
 To address the "inheritance of client bias by global prototypes" in prototype-based federated learning, this paper proposes a set of learnable global hyper-prototypes. These hyper-prototypes simulate prototypes from centralized training via gradient matching on the server side. Combined with client-side contrastive learning and alignment loss, this approach significantly improves accuracy in heterogeneous scenarios.

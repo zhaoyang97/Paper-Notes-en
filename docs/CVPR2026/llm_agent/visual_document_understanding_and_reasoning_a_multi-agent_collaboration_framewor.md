@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5e7b6b326ba8af88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Document Understanding and Reasoning: A Multi-Agent Collaboration Framework with Agent-Wise Adaptive Test-Time Scaling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Visual_Document_Understanding_and_Reasoning_A_Multi-Agent_Collaboration_Framework_with_CVPR_2026_paper.html)  
 **Area**: LLM Agent  
-**Keywords**: Visual Document Understanding, Multi-Agent Collaboration, Test-Time Scaling, Process Reward, Self-Correction
+**Keywords**: Visual Document Understanding, Multi-Agent Collaboration, Test-Time Scaling, Process Reward, Self-Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/](https://en.papernotes.org/CVPR2026/llm_agent/visual_document_understanding_and_reasoning_a_multi-agent_collaboration_framewor/)  
 
 ## TL;DR
 MACT decomposes the "monolithic single-model" visual document QA into four agents with distinct roles: planning, execution, judging, and answering. It adaptively allocates test-time compute according to the cognitive load of each agent rather than uniformly increasing parameters. On 15 benchmarks, it consistently ranks in the top three with <30B parameters, achieving an average improvement of 9.9–11.5% over the base models.

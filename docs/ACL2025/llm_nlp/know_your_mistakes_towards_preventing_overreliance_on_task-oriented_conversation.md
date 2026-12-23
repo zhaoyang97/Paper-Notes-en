@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02709065ae8cffc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented Conversational AI Through Accountability Modeling
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.10316](https://arxiv.org/abs/2501.10316)  
 **Code**: [Yes](https://github.com/uiuc-conversational-ai-lab/Accountable-DST)  
 **Area**: LLM (Other)  
-**Keywords**: Dialogue State Tracking, Explainability, User Overreliance, Self-Correction, Friction Turn
+**Keywords**: Dialogue State Tracking, Explainability, User Overreliance, Self-Correction, Friction Turn  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/](https://en.papernotes.org/ACL2025/llm_nlp/know_your_mistakes_towards_preventing_overreliance_on_task-oriented_conversation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: 3fd23010c0287690
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04624](https://arxiv.org/abs/2610.04624)  
 **OpenReview**: [https://openreview.net/forum?id=L6tx0YqWOk](https://openreview.net/forum?id=L6tx0YqWOk)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: PDE inverse problems, function space diffusion, input space optimization, backward-consistent sampling, step scheduling
+**Keywords**: PDE inverse problems, function space diffusion, input space optimization, backward-consistent sampling, step scheduling  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/](https://en.papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/)  
 
 ## TL;DR
 To fix the inability of output-space diffusion solvers to correct measurement nullspace errors in sparsely observed PDE inverse problems, this paper proposes Function Space Backward-Consistent Sampling (FunBCS), which optimizes the denoiser input with a theory-guided selection-window step scheduler, reducing reconstruction error by 27%–69% while running 1.4–2.1x faster across four PDE benchmarks.

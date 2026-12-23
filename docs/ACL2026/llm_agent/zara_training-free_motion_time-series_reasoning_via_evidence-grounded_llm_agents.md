@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ef7c15c6f888801
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/zara_training-free_motion_time-series_reasoning_via_evidence-grounded_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/zara_training-free_motion_time-series_reasoning_via_evidence-grounded_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZARA: Training-Free Motion Time-Series Reasoning via Evidence-Grounded LLM Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.04038](https://arxiv.org/abs/2508.04038)  
 **Code**: [https://github.com/zechenli03/ZARA](https://github.com/zechenli03/ZARA)  
 **Area**: LLM Agent  
-**Keywords**: Human Activity Recognition, Time-Series Reasoning, Retrieval-Augmented Generation, Multi-Agent Reasoning, Training-Free
+**Keywords**: Human Activity Recognition, Time-Series Reasoning, Retrieval-Augmented Generation, Multi-Agent Reasoning, Training-Free  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/zara_training-free_motion_time-series_reasoning_via_evidence-grounded_llm_agents/](https://en.papernotes.org/ACL2026/llm_agent/zara_training-free_motion_time-series_reasoning_via_evidence-grounded_llm_agents/)  
 
 ## TL;DR
 

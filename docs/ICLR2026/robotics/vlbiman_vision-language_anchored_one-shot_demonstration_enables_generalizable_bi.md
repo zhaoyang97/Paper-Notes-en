@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcda1aa8efc93020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLBiMan: Vision-Language Anchored One-Shot Demonstration Enables Generalizable Bimanual Robotic Manipulation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21723](https://arxiv.org/abs/2509.21723)  
 **Code**: [Project Page](https://hnuzhy.github.io/projects/VLBiMan)  
 **Area**: Robotic Manipulation/Bimanual Manipulation  
-**Keywords**: Bimanual Manipulation, One-Shot Demonstration, VLM Anchoring, Skill Decomposition, Cross-Embodiment Transfer
+**Keywords**: Bimanual Manipulation, One-Shot Demonstration, VLM Anchoring, Skill Decomposition, Cross-Embodiment Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/](https://en.papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/)  
 
 ## TL;DR
 

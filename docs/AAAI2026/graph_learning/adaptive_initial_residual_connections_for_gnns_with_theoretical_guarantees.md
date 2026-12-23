@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0394794441cbd343
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Initial Residual Connections for GNNs with Theoretical Guarantees
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06598](https://arxiv.org/abs/2511.06598)  
 **Code**: [Adaptive-IRC](https://rb.gy/dlgx42)  
 **Area**: Graph Neural Networks
-**Keywords**: Adaptive residual connections, over-smoothing, Dirichlet energy, PageRank, heterophilic graphs, GNN depth
+**Keywords**: Adaptive residual connections, over-smoothing, Dirichlet energy, PageRank, heterophilic graphs, GNN depth  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/](https://en.papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/)  
 
 ## TL;DR
 

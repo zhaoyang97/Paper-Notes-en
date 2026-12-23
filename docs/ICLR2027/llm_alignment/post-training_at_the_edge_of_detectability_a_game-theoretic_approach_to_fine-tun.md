@@ -14,12 +14,16 @@ content_hash: 47feeb47c48fe80a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.26358](https://arxiv.org/abs/2607.26358)  
 **Area**: LLM Alignment  
-**Keywords**: game-theoretic fine-tuning, KL-regularized RL, sequential hypothesis testing, stochastic bisection, model auditing
+**Keywords**: game-theoretic fine-tuning, KL-regularized RL, sequential hypothesis testing, stochastic bisection, model auditing  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/](https://en.papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/)  
 
 ## TL;DR
 This paper casts KL-regularized RL fine-tuning of language models as a sequential detection game between an agent and a statistical monitor, showing that the Nash equilibrium endogenously pins down the optimal KL coefficient $\beta^\star$ and proposing an $O(\log(1/\epsilon))$-call stochastic bisection algorithm that delivers strong continual-learning trade-offs and faster LLM API auditing.

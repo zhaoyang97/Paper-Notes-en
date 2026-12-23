@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7b475224ae11e28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_observation_to_action_latent_action-based_primitive_segmentation_for_vla_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_observation_to_action_latent_action-based_primitive_segmentation_for_vla_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.21428](https://arxiv.org/abs/2511.21428)  
 **Code**: None (Industrial datasets will be partially released)  
 **Area**: Multimodal / VLM  
-**Keywords**: VLA Pre-training, Action Segmentation, Latent Action Energy, Unsupervised Learning, Industrial Manufacturing
+**Keywords**: VLA Pre-training, Action Segmentation, Latent Action Energy, Unsupervised Learning, Industrial Manufacturing  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/from_observation_to_action_latent_action-based_primitive_segmentation_for_vla_pr/](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_observation_to_action_latent_action-based_primitive_segmentation_for_vla_pr/)  
 
 ## TL;DR
 

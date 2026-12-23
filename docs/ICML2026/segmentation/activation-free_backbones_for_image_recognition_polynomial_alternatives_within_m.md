@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2bf3b5ee8d214cb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 2bf3b5ee8d214cb3
 **Code**: https://github.com/jjwang8/PolyNeXt  
 **Area**: Vision Backbone / Image Recognition / Semantic Segmentation Transfer  
 **Keywords**: Activation Function Alternatives, Polynomial Networks, Hadamard Product, MetaFormer, PolyNeXt  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/](https://en.papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/)  
 
 ## TL;DR
 This paper constructs PolyMLP, PolyConv, and PolyAttn using Hadamard products to replace pointwise activations/softmax in MLP, convolution, and attention. Without conventional activation functions, these modules allow MetaFormer-style backbones to reach or exceed the performance of activation-based models on ImageNet, robustness benchmarks, and ADE20K segmentation.

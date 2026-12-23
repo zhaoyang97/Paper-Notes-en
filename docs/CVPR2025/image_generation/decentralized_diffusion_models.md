@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8528209b8eb4b800
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/decentralized_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/decentralized_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decentralized Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.05450](https://arxiv.org/abs/2501.05450)  
 **Code**: [https://decentralizeddiffusion.github.io/](https://decentralizeddiffusion.github.io/)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Decentralized Training, Flow Matching, Mixture of Experts, Diffusion Models, Large-scale Training
+**Keywords**: Decentralized Training, Flow Matching, Mixture of Experts, Diffusion Models, Large-scale Training  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/decentralized_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/decentralized_diffusion_models/)  
 
 ## TL;DR
 

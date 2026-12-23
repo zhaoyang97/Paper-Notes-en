@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35e0c1d1a88ededb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/iap_invisible_adversarial_patch_attack_through_perceptibility-aware_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/iap_invisible_adversarial_patch_attack_through_perceptibility-aware_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # IAP: Invisible Adversarial Patch Attack through Perceptibility-Aware Localization
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.06856](https://arxiv.org/abs/2507.06856)  
 **Code**: [https://github.com/subratkishoredutta/IAP](https://github.com/subratkishoredutta/IAP)  
 **Area**: Safety  
-**Keywords**: Adversarial patch, imperceptible attack, perceptual sensitivity, targeted attack, patch defense
+**Keywords**: Adversarial patch, imperceptible attack, perceptual sensitivity, targeted attack, patch defense  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/iap_invisible_adversarial_patch_attack_through_perceptibility-aware_localization/](https://en.papernotes.org/ICCV2025/llm_safety/iap_invisible_adversarial_patch_attack_through_perceptibility-aware_localization/)  
 
 ## TL;DR
 

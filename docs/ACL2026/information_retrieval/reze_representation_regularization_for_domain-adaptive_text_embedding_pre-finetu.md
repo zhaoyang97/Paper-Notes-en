@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36f2f0b38f842c50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/) for clean math rendering, diagrams, and cross-venue search.
+
 # REZE: Representation Regularization for Domain-adaptive Text Embedding Pre-finetuning
 
 **Conference**: ACL2026  
 **arXiv**: [2604.17257](https://arxiv.org/abs/2604.17257)  
 **Code**: No public repository link provided in the main text  
 **Area**: Information Retrieval  
-**Keywords**: Text Embeddings, Domain Adaptation, Pre-finetuning, Representation Regularization, Negative Transfer
+**Keywords**: Text Embeddings, Domain Adaptation, Pre-finetuning, Representation Regularization, Negative Transfer  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/](https://en.papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/)  
 
 ## TL;DR
 REZE performs eigenspace decomposition on anchor-positive relation representations during domain embedding pre-finetuning. It uses robust statistics to identify and soft-shrink task-specific shifts, thereby absorbing shared domain knowledge while suppressing representation drift caused by heterogeneous tasks.

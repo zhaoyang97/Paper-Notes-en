@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4664ddd2a8f769b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/) for clean math rendering, diagrams, and cross-venue search.
+
 # TreeGrad-Ranker: Feature Ranking via O(L)-Time Gradients for Decision Trees
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OcMeNbkN13](https://openreview.net/forum?id=OcMeNbkN13)  
 **Code**: https://github.com/watml/TreeGrad  
 **Area**: Interpretability / Feature Attribution / Decision Trees  
-**Keywords**: Feature Ranking, Shapley Values, Probabilistic Values, Multilinear Extension, Numerical Stability
+**Keywords**: Feature Ranking, Shapley Values, Probabilistic Values, Multilinear Extension, Numerical Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/](https://en.papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/)  
 
 ## TL;DR
 Addressing feature ranking for decision trees, the authors theoretically prove that "probabilistic values" such as Shapley or Banzhaf values are no better than random guessing when optimizing the joint goal corresponding to insertion/deletion metrics. They propose TreeGrad, which computes gradients on multilinear extensions in $O(L)$ time, and construct TreeGrad-Ranker to directly optimize the joint goal along with the numerically stable TreeGrad-Shap, significantly outperforming probabilistic value baselines.

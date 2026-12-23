@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca5c66b4464b2d23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/) for clean math rendering, diagrams, and cross-venue search.
+
 # New Interaction Paradigm for Complex EDA Software Leveraging GPT
 
 **Conference**: ICML 2025  
 **arXiv**: [2307.14740](https://arxiv.org/abs/2307.14740)  
 **Code**: None  
 **Area**: Recommender Systems  
-**Keywords**: LLM-assisted interaction, Electronic Design Automation (EDA), Retrieval-Augmented Generation (RAG), Task decomposition, Plugin recommendation
+**Keywords**: LLM-assisted interaction, Electronic Design Automation (EDA), Retrieval-Augmented Generation (RAG), Task decomposition, Plugin recommendation  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/](https://en.papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/)  
 
 ## TL;DR
 

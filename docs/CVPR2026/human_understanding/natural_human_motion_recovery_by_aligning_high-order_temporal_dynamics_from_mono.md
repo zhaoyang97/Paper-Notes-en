@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22b47ed2fe1d799a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/) for clean math rendering, diagrams, and cross-venue search.
+
 # Natural Human Motion Recovery by Aligning High-Order Temporal Dynamics from Monocular Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.26879](https://arxiv.org/abs/2605.26879)  
 **Code**: https://zju3dv.github.io/htd-refine/ (project page)  
 **Area**: Human Understanding  
-**Keywords**: Monocular Motion Recovery, High-Order Temporal Dynamics, Velocity/Acceleration Fields, Global Trajectory Optimization, Post-processing Refinement
+**Keywords**: Monocular Motion Recovery, High-Order Temporal Dynamics, Velocity/Acceleration Fields, Global Trajectory Optimization, Post-processing Refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/](https://en.papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/)  
 
 ## TL;DR
 Addressing the issue where monocular human motion recovery results have accurate joint positions but appear either jittery or over-smoothed, this paper proposes HTD-Refine. It uses a lightweight temporal network, PVA-Net, to explicitly predict the 3D velocity and acceleration of each joint from video. These high-order dynamics serve as soft constraints to optimize global trajectories. This plug-and-play approach reduces jitter, suppresses over-smoothing, and improves global accuracy for existing methods like TRAM, GVHMR, and Human3R.

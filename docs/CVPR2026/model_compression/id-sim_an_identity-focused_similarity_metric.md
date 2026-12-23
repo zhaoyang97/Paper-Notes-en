@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a08b537dcfba369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/) for clean math rendering, diagrams, and cross-venue search.
+
 # ID-Sim: An Identity-Focused Similarity Metric
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chae_ID-Sim_An_Identity-Focused_Similarity_Metric_CVPR_2026_paper.html)  
 **Code**: To be confirmed (the paper mentions a project page, but the link is not provided in the main text)  
 **Area**: Perceptual Similarity Metrics / Identity Recognition  
-**Keywords**: Perceptual Metric, Identity Similarity, Selective Sensitivity, Contrastive Learning, DINOv3
+**Keywords**: Perceptual Metric, Identity Similarity, Selective Sensitivity, Contrastive Learning, DINOv3  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/](https://en.papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/)  
 
 ## TL;DR
 This paper introduces ID-Sim—a feed-forward perceptual metric specifically designed to measure "identity consistency." It mimics human "selective sensitivity" (insensitive to contextual changes like background/pose/lighting, but highly sensitive to subtle identity changes). By training LoRA and dual-head MLPs on a frozen DINOv3 ViT-L using real and synthetic edited data, combined with a dual objective of global CLS contrastive and local patch Optimal Transport contrastive, it outperforms existing metrics in 48 out of 49 evaluation settings across 7 datasets, using 100× less annotated data and a smaller backbone.

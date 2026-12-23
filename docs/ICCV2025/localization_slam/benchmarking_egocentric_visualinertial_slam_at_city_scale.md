@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78143110c20ec6e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/benchmarking_egocentric_visualinertial_slam_at_city_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/benchmarking_egocentric_visualinertial_slam_at_city_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Egocentric Visual-Inertial SLAM at City Scale
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.26639](https://arxiv.org/abs/2509.26639)  
 **Code**: [lamaria.ethz.ch](https://www.lamaria.ethz.ch/) (dataset & evaluation platform)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual-Inertial SLAM, egocentric vision, benchmark, city-scale localization, wearable devices
+**Keywords**: Visual-Inertial SLAM, egocentric vision, benchmark, city-scale localization, wearable devices  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/benchmarking_egocentric_visualinertial_slam_at_city_scale/](https://en.papernotes.org/ICCV2025/localization_slam/benchmarking_egocentric_visualinertial_slam_at_city_scale/)  
 
 ## TL;DR
 

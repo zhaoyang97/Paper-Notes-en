@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 30dbe11ed725a6f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who Can Withstand Chat-Audio Attacks? An Evaluation Benchmark for Large Audio-Language Models
 
 **Conference**: ACL2025  
@@ -21,7 +24,8 @@ content_hash: 30dbe11ed725a6f8
 **Authors**: Wanqi Yang, Yanda Li, Meng Fang, Yunchao Wei, Ling Chen (UTS, Liverpool, Beijing Jiaotong University)
 **Code**: [CAA Benchmark](https://github.com/YanqiYang/CAA)  
 **Area**: Audio & Speech  
-**Keywords**: adversarial audio attacks, large audio-language models, robustness evaluation, benchmark
+**Keywords**: adversarial audio attacks, large audio-language models, robustness evaluation, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/](https://en.papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/)  
 
 ## TL;DR
 

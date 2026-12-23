@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdf86e5d38da9051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/rosamdepth_robust_self-supervised_depth_estimation_leveraging_segment_anything_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/rosamdepth_robust_self-supervised_depth_estimation_leveraging_segment_anything_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoSAMDepth: Robust Self-supervised Depth Estimation Leveraging Segment Anything Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_RoSAMDepth_Robust_Self-supervised_Depth_Estimation_Leveraging_Segment_Anything_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/xagao/RoSAMDepth  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Self-supervised depth estimation, SAM object-level prior, Robust depth, Contrastive representation learning, Pseudo-label reliability
+**Keywords**: Self-supervised depth estimation, SAM object-level prior, Robust depth, Contrastive representation learning, Pseudo-label reliability  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/rosamdepth_robust_self-supervised_depth_estimation_leveraging_segment_anything_m/](https://en.papernotes.org/CVPR2026/depth_stereo/rosamdepth_robust_self-supervised_depth_estimation_leveraging_segment_anything_m/)  
 
 ## TL;DR
 RoSAMDepth utilizes object-level masks generated offline by SAM as priors, injecting them into a self-supervised monocular depth framework from three perspectives: "representation space contrast," "region-level outlier suppression + Gaussian likelihood smoothing," and "object-level reliability weighting." This allows the model to predict depth with sharper boundaries and better intra-object consistency under adverse conditions such as night and rain.

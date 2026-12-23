@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa56509bb9774bdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # TUR-DPO: Topology- and Uncertainty-Aware Direct Preference Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00224](https://arxiv.org/abs/2605.00224)  
 **Code**: None  
 **Area**: Alignment RLHF / Preference Optimization / Uncertainty Estimation / LLM Reasoning  
-**Keywords**: DPO, Reasoning Topology Graph, Uncertainty Weighting, instance-weighted Bradley-Terry, RL-free Alignment
+**Keywords**: DPO, Reasoning Topology Graph, Uncertainty Weighting, instance-weighted Bradley-Terry, RL-free Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/](https://en.papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/)  
 
 ## TL;DR
 TUR-DPO overlays a "semantic + topological structure" shaping reward difference and a dynamic "per-sample uncertainty" down-weighting instance weight on the preference logits of DPO. This allows the model to explicitly reward reasoning process structural rationality and weaken the influence of fragile preference pairs while maintaining the simplicity of RL-free training. It systematically outperforms DPO and IPO on reasoning tasks like GSM8K / MATH / BBH / QA and matches PPO on most tasks.

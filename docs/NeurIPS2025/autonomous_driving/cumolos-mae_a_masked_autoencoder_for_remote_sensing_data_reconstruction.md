@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bae723ada327bf05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/cumolos-mae_a_masked_autoencoder_for_remote_sensing_data_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/cumolos-mae_a_masked_autoencoder_for_remote_sensing_data_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # CuMoLoS-MAE: A Masked Autoencoder for Remote Sensing Data Reconstruction
 
 **Conference**: NEURIPS2025  
@@ -22,6 +25,7 @@ content_hash: bae723ada327bf05
 **Code**: To be confirmed  
 **Area**: Autonomous Driving  
 **Keywords**: Masked Autoencoder, Remote Sensing Data Reconstruction, Uncertainty Quantification, Curriculum Learning, Monte Carlo Ensemble  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/cumolos-mae_a_masked_autoencoder_for_remote_sensing_data_reconstruction/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/cumolos-mae_a_masked_autoencoder_for_remote_sensing_data_reconstruction/)  
 
 ## TL;DR
 

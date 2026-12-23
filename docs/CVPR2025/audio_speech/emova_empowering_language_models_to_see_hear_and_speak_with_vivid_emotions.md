@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e293b7a4677b727a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMoVA: Empowering Language Models to See, Hear and Speak with Vivid Emotions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.18042](https://arxiv.org/abs/2409.18042)  
 **Code**: [https://emova-ollm.github.io/](https://emova-ollm.github.io/)  
 **Area**: Audio & Speech / Multimodal LLM  
-**Keywords**: Omni-modal LLM, Semantic-Acoustic Decoupling, Emotional Speech Generation, Speech Understanding, End-to-End Dialogue
+**Keywords**: Omni-modal LLM, Semantic-Acoustic Decoupling, Emotional Speech Generation, Speech Understanding, End-to-End Dialogue  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/](https://en.papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/)  
 
 ## TL;DR
 

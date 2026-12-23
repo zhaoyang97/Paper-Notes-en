@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91d7387dcec70e0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViTPrompt: Training-Free Prompt Refinement with Visual Tokens for Open-Vocabulary Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_ViTPrompt_Training-Free_Prompt_Refinement_with_Visual_Tokens_for_Open-Vocabulary_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/buerzlh/Test-timeAdaptation-for-Object-Detection (Available)  
 **Area**: Object Detection  
-**Keywords**: Open-vocabulary Detection, Test-time Adaptation, Visual Prompting, Grounding DINO, Training-free
+**Keywords**: Open-vocabulary Detection, Test-time Adaptation, Visual Prompting, Grounding DINO, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/](https://en.papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/)  
 
 ## TL;DR
 Addressing the issue where boxes remain unrefined under domain shift in open-vocabulary detection, ViTPrompt concatenates RoI visual tokens of high-confidence targets from the first-pass detection into the text prompts. By re-running Grounding DINO, it refreshes bounding boxes and classification scores simultaneously via a training-free two-stage inference, achieving SOTA on multiple ODD benchmarks.

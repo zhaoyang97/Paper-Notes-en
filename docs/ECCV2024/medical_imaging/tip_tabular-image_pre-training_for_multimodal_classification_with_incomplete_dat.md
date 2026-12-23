@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f406b9cbc04ae300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIP: Tabular-Image Pre-training for Multimodal Classification with Incomplete Data
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07582](https://arxiv.org/abs/2407.07582)  
 **Code**: [Available](https://github.com/siyi-wind/TIP)  
 **Area**: Medical Imaging  
-**Keywords**: Tabular-Image Multimodal, Self-Supervised Pre-training, Missing Data, Contrastive Learning, Masked Reconstruction
+**Keywords**: Tabular-Image Multimodal, Self-Supervised Pre-training, Missing Data, Contrastive Learning, Masked Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/](https://en.papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 93aa0f4d2cbbd71b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniFlatten: An End-to-end GPT Model for Seamless Voice Conversation
 
 **Conference**: ACL 2025  
@@ -26,7 +29,8 @@ content_hash: 93aa0f4d2cbbd71b
 **Authors**: Qinglin Zhang, Luyao Cheng, Chong Deng, Qian Chen, Wen Wang, etc.  
 **Institutions**: Tongyi Lab, Alibaba Group  
 **Area**: Voice Conversation / Multimodal  
-**Keywords**: Full-duplex conversation, End-to-end voice model, GPT architecture, chunking, Multi-stage training, Modality alignment, turn-taking
+**Keywords**: Full-duplex conversation, End-to-end voice model, GPT architecture, chunking, Multi-stage training, Modality alignment, turn-taking  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/](https://en.papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/)  
 
 ## TL;DR
 

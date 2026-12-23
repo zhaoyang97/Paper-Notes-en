@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7a23862a8376200
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Adaptive Object Detection with Foundation Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25175](https://arxiv.org/abs/2510.25175)  
 **Code**: [https://github.com/gaoyingjay/ttaod_foundation](https://github.com/gaoyingjay/ttaod_foundation)  
 **Area**: Object Detection / Domain Adaptation
-**Keywords**: test-time adaptation, open-vocabulary detection, Mean-Teacher, prompt tuning, dynamic memory
+**Keywords**: test-time adaptation, open-vocabulary detection, Mean-Teacher, prompt tuning, dynamic memory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/](https://en.papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/)  
 
 ## TL;DR
 This paper proposes TTAOD, a source-free open-vocabulary test-time adaptive object detection framework that combines multimodal Prompt Tuning, Mean-Teacher, an Instance Dynamic Memory (IDM) module, and memory augmentation/hallucination strategies. It achieves 56.2% AP50 on Pascal-C (+11.0 vs. SOTA) and demonstrates consistent gains across 13 cross-domain datasets.

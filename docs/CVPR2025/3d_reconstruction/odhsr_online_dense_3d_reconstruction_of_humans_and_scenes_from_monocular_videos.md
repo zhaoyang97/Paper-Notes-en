@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b30596b190937ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/odhsr_online_dense_3d_reconstruction_of_humans_and_scenes_from_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/odhsr_online_dense_3d_reconstruction_of_humans_and_scenes_from_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODHSR: Online Dense 3D Reconstruction of Humans and Scenes from Monocular Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.13167](https://arxiv.org/abs/2504.13167)  
 **Code**: [https://eth-ait.github.io/ODHSR](https://eth-ait.github.io/ODHSR)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Human Reconstruction, Scene Reconstruction, 3D Gaussian Splatting, SLAM, Monocular Video
+**Keywords**: Human Reconstruction, Scene Reconstruction, 3D Gaussian Splatting, SLAM, Monocular Video  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/odhsr_online_dense_3d_reconstruction_of_humans_and_scenes_from_monocular_videos/](https://en.papernotes.org/CVPR2025/3d_reconstruction/odhsr_online_dense_3d_reconstruction_of_humans_and_scenes_from_monocular_videos/)  
 
 ## TL;DR
 

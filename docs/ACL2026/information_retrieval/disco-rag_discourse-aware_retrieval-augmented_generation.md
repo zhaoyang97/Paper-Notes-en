@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9c9cc59e95244d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disco-RAG: Discourse-Aware Retrieval-Augmented Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.04377](https://arxiv.org/abs/2601.04377)  
 **Code**: https://dongqi.me/projects/Disco-RAG (Available)  
 **Area**: Information Retrieval / RAG / Discourse Structure  
-**Keywords**: RAG, RST, Discourse Structure, Rhetorical Graph, Long Document Reasoning
+**Keywords**: RAG, RST, Discourse Structure, Rhetorical Graph, Long Document Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/](https://en.papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/)  
 
 ## TL;DR
 The authors propose Disco-RAG, which explicitly injects Rhetorical Structure Theory (RST) into the RAG pipeline. By parsing intra-chunk RST trees (local hierarchy), constructing inter-chunk rhetorical graphs (global coherence), and generating discourse-aware blueprints to guide responses, it achieves training-free SOTA performance on three long-document benchmarks: Loong, ASQA, and SciNews (Loong overall +12.74 LLM Score).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aa05265e9a704f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/tema_anchor_the_image_follow_the_text_for_multi-modification_composed_image_retr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/tema_anchor_the_image_follow_the_text_for_multi-modification_composed_image_retr/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEMA: Anchor the Image, Follow the Text for Multi-Modification Composed Image Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21806](https://arxiv.org/abs/2604.21806)  
 **Code**: [https://github.com/lee-zixu/ACL26-TEMA/](https://github.com/lee-zixu/ACL26-TEMA/)  
 **Area**: Image Retrieval / Multi-modal  
-**Keywords**: Composed Image Retrieval, Multi-modification Text, Entity Mapping, Fine-grained Retrieval, Vision-Language Pre-training
+**Keywords**: Composed Image Retrieval, Multi-modification Text, Entity Mapping, Fine-grained Retrieval, Vision-Language Pre-training  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/tema_anchor_the_image_follow_the_text_for_multi-modification_composed_image_retr/](https://en.papernotes.org/ACL2026/multimodal_vlm/tema_anchor_the_image_follow_the_text_for_multi-modification_composed_image_retr/)  
 
 ## TL;DR
 

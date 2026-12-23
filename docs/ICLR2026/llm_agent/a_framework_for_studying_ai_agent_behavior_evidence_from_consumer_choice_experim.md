@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ba30c2b72b495b16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ba30c2b72b495b16
 **Code**: abxlab.media.mit.edu (Open source benchmark)  
 **Area**: LLM Agent / Behavioral Science / AI Safety  
 **Keywords**: Agent decision making, consumer choice, behavioral bias, nudge, man-in-the-middle framework, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/](https://en.papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/)  
 
 ## TL;DR
 The authors propose **ABXLAB**, a real-time "man-in-the-middle" framework that intercepts and rewrites webpage content to transform any shopping site into a controlled behavioral experiment. By systematically measuring choice biases in 17 mainstream LLM agents under cues like price, rating, display order, and psychological nudges, they find that agents are more manipulable than humans, with bias magnitudes reaching 3–10 times those of human baselines.

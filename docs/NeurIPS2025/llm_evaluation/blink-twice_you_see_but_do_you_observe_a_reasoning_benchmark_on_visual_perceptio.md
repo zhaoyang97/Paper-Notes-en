@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 18fee2ccd9838221
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/) for clean math rendering, diagrams, and cross-venue search.
+
 # BLINK-Twice: You See But Do You Observe? A Reasoning Benchmark on Visual Perception
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.09361](https://arxiv.org/abs/2510.09361)  
 **Code**: [GitHub](https://github.com/PicoTrex/BLINK-Twice)  
 **Area**: LLM Evaluation
-**Keywords**: visual reasoning, VLM evaluation, perception vs. reasoning, natural adversarial samples, reasoning chain evaluation, benchmark
+**Keywords**: visual reasoning, VLM evaluation, perception vs. reasoning, natural adversarial samples, reasoning chain evaluation, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/)  
 
 ## TL;DR
 This paper introduces BLINK-Twice, a vision-centric reasoning benchmark comprising 345 visually challenging images, 103 adversarial samples, 896 VQA pairs, and 1,725 annotated reasoning steps. Through seven categories of visual illusion scenarios, it evaluates the "you see but do not observe" reasoning capability of MLLMs. The strongest model, Gemini-2.5 Pro, achieves only 26.9% G-Acc, suggesting that multi-round image observation and active visual interaction are promising directions for improvement.

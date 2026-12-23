@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8892f882a8571774
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8892f882a8571774
 **Code**: [https://github.com/Tree-Shu-Zhao/MoRA](https://github.com/Tree-Shu-Zhao/MoRA)  
 **Area**: Multimodal / Vision-Language Models / Parameter-Efficient Fine-Tuning / Missing Modality  
 **Keywords**: Missing Modality, LoRA, PEFT, Cross-modal Interaction, Gram Matrix, CLIP  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/](https://en.papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/)  
 
 ## TL;DR
 MoRA utilizes a set of "modality-shared + modality-specific" low-rank parameters to enable vision and text encoders to maintain cross-modal alignment while independently adapting to downstream tasks during fine-tuning. This approach significantly outperforms prompt-based methods in missing modality scenarios with zero additional inference overhead.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6945c34e11847591
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRe: Enhancing Multimodal Queries Representation via Fusion-Free Modality Interaction
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 6945c34e11847591
 **Authors**: Yeong-Joon Ju, Ho-Joong Kim, Seong-Whan Lee (Korea University)  
 **Code**: [GitHub](https://github.com/yeongjoonJu/MIRe)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Retrieval, Modality Interaction, Late Interaction, Vision-Language Alignment, Text-Dominant Issue, Knowledge Retrieval
+**Keywords**: Multimodal Retrieval, Modality Interaction, Late Interaction, Vision-Language Alignment, Text-Dominant Issue, Knowledge Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/](https://en.papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/)  
 
 ## TL;DR
 

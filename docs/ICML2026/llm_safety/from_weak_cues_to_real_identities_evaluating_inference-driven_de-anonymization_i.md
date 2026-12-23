@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 937796d6e9137c5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/from_weak_cues_to_real_identities_evaluating_inference-driven_de-anonymization_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/from_weak_cues_to_real_identities_evaluating_inference-driven_de-anonymization_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Weak Cues to Real Identities: Evaluating Inference-Driven De-Anonymization in LLM Agents
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 937796d6e9137c5d
 **Code**: https://github.com/jihyun-jeong-854/InferLink (Available)  
 **Area**: Safety  
 **Keywords**: De-anonymization, LLM Agent, Inference-driven Linkage, Privacy-Utility Trade-off, Benchmarking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/from_weak_cues_to_real_identities_evaluating_inference-driven_de-anonymization_i/](https://en.papernotes.org/ICML2026/llm_safety/from_weak_cues_to_real_identities_evaluating_inference-driven_de-anonymization_i/)  
 
 ## TL;DR
 The paper argues that LLM agents can cross-reference fragmented, non-identifiable cues with public evidence to re-link anonymized data to specific real-world identities. This "inference-driven de-anonymization" risk is systematically quantified through three scenarios: replication of classic cases, a controlled benchmark (InferLink), and real-world human-computer dialogue logs.

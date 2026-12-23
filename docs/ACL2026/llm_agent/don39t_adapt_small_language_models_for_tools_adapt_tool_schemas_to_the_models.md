@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf4ee832f6adb74e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/don39t_adapt_small_language_models_for_tools_adapt_tool_schemas_to_the_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/don39t_adapt_small_language_models_for_tools_adapt_tool_schemas_to_the_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Adapt Small Language Models for Tools; Adapt Tool Schemas to the Models
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: bf4ee832f6adb74e
 **Code**: [GitHub](https://github.com/holi-lab/PA-Tool)  
 **Area**: LLM/NLP  
 **Keywords**: Small Language Models, Tool Use, Schema Alignment, Pre-trained Knowledge, Training-free Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/don39t_adapt_small_language_models_for_tools_adapt_tool_schemas_to_the_models/](https://en.papernotes.org/ACL2026/llm_agent/don39t_adapt_small_language_models_for_tools_adapt_tool_schemas_to_the_models/)  
 
 ## TL;DR
 

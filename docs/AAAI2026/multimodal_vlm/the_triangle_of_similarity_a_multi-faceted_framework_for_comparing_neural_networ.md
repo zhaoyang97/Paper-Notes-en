@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b2266112dbbfc80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/the_triangle_of_similarity_a_multi-faceted_framework_for_comparing_neural_networ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/the_triangle_of_similarity_a_multi-faceted_framework_for_comparing_neural_networ/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Triangle of Similarity: A Multi-Faceted Framework for Comparing Neural Network Representations
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.17093](https://arxiv.org/abs/2601.17093)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: neural network representation comparison, CKA, linear mode connectivity, network pruning, model similarity
+**Keywords**: neural network representation comparison, CKA, linear mode connectivity, network pruning, model similarity  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/the_triangle_of_similarity_a_multi-faceted_framework_for_comparing_neural_networ/](https://en.papernotes.org/AAAI2026/multimodal_vlm/the_triangle_of_similarity_a_multi-faceted_framework_for_comparing_neural_networ/)  
 
 ## TL;DR
 

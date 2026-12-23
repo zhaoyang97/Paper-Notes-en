@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d6b9541fb4624f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # JavisDiT++: Unified Modeling and Optimization for Joint Audio-Video Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.19163](https://arxiv.org/abs/2602.19163)  
 **Code**: [GitHub](https://JavisVerse.github.io/JavisDiT2-page)  
 **Area**: Video Generation  
-**Keywords**: Joint Audio-Video Generation, DiT, Mixture-of-Experts, RoPE, DPO
+**Keywords**: Joint Audio-Video Generation, DiT, Mixture-of-Experts, RoPE, DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/](https://en.papernotes.org/ICLR2026/video_generation/javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/)  
 
 ## TL;DR
 

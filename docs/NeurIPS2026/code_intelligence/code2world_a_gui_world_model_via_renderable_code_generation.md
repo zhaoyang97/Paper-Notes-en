@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 4c53011c44f4f7d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Code2World: A GUI World Model via Renderable Code Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 4c53011c44f4f7d9
 **OpenReview**: [https://openreview.net/forum?id=aG2jCapnlk](https://openreview.net/forum?id=aG2jCapnlk)  
 **Code**: [https://github.com/Code2World/Code2World](https://github.com/Code2World/Code2World)  
 **Area**: Code Intelligence  
-**Keywords**: GUI world model, renderable code generation, reinforcement learning, visual feedback revision, agent planning
+**Keywords**: GUI world model, renderable code generation, reinforcement learning, visual feedback revision, agent planning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/](https://en.papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/)  
 
 ## TL;DR
 Code2World shifts GUI next-state prediction from raw pixels or abstract text to renderable HTML code generation, aligning layout fidelity and action logic via dual-reward Render-Aware Reinforcement Learning (RARL) to serve as a high-fidelity virtual sandbox that enhances downstream agent navigation.

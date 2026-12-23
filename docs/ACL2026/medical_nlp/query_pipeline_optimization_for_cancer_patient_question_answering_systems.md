@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7567dd6fcc5b9892
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/query_pipeline_optimization_for_cancer_patient_question_answering_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/query_pipeline_optimization_for_cancer_patient_question_answering_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Query Pipeline Optimization for Cancer Patient Question Answering Systems
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2412.14751](https://arxiv.org/abs/2412.14751)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: Cancer Question Answering, RAG Query Pipeline, Hybrid Retrieval, Semantic Segmentation, Metadata-Aware
+**Keywords**: Cancer Question Answering, RAG Query Pipeline, Hybrid Retrieval, Semantic Segmentation, Metadata-Aware  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/query_pipeline_optimization_for_cancer_patient_question_answering_systems/](https://en.papernotes.org/ACL2026/medical_nlp/query_pipeline_optimization_for_cancer_patient_question_answering_systems/)  
 
 ## TL;DR
 

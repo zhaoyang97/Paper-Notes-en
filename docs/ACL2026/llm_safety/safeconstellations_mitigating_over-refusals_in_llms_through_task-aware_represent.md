@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 263430e8bb0fcf8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeConstellations: Mitigating Over-Refusals in LLMs Through Task-Aware Representation Steering
 
 **Conference**: ACL2026  
 **arXiv**: [2508.11290](https://arxiv.org/abs/2508.11290)  
 **Code**: https://github.com/Sakonii/SafeConstellations/  
 **Area**: Interpretability / LLM Safety / Representation Intervention  
-**Keywords**: Over-refusal, task-aware steering, representation trajectories, safety alignment, inference-time intervention
+**Keywords**: Over-refusal, task-aware steering, representation trajectories, safety alignment, inference-time intervention  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/](https://en.papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/)  
 
 ## TL;DR
 SafeConstellations identifies that LLM middle-to-late layer representations form stable "constellation trajectories" based on tasks. It significantly reduces over-refusal by lightly steering representations from refusal trajectories toward non-refusal trajectories on high-confidence benign tasks, while preserving general capabilities.

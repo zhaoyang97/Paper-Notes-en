@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f5d1272dbb156af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/imagenet-trained_cnns_are_not_biased_towards_texture_revisiting_feature_reliance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/imagenet-trained_cnns_are_not_biased_towards_texture_revisiting_feature_reliance/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImageNet-trained CNNs are not biased towards texture: Revisiting feature reliance through controlled suppression
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2509.20234](https://arxiv.org/abs/2509.20234)  
 **Code**: [GitHub](https://github.com/tomburgert/feature-reliance)  
 **Area**: Medical Imaging / Computer Vision
-**Keywords**: texture bias, feature reliance, CNN, feature suppression, domain-specific analysis
+**Keywords**: texture bias, feature reliance, CNN, feature suppression, domain-specific analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/imagenet-trained_cnns_are_not_biased_towards_texture_revisiting_feature_reliance/](https://en.papernotes.org/NeurIPS2025/medical_imaging/imagenet-trained_cnns_are_not_biased_towards_texture_revisiting_feature_reliance/)  
 
 ## TL;DR
 

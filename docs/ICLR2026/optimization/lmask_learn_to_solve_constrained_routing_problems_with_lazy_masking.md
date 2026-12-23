@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 887bd3094d321f8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/) for clean math rendering, diagrams, and cross-venue search.
+
 # LMask: Learn to Solve Constrained Routing Problems with Lazy Masking
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 887bd3094d321f8c
 **Code**: [https://github.com/optsuite/LMask](https://github.com/optsuite/LMask)  
 **Area**: optimization  
 **Keywords**: Neural Combinatorial Optimization, Constrained Routing, TSPTW, TSPDL, Feasibility Mask, Backtracking Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/](https://en.papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/)  
 
 ## TL;DR
 LMask transforms the "one-pass forward, no-look-back" construction paradigm of neural routing solvers into a forward-and-backtracking lazy masking decoding. Combined with search trajectory embeddings and soft constraint penalties during training, it reduces the infeasibility rate to near 0% on constrained TSP (Time Windows/Draft Limits) while achieving superior solutions.

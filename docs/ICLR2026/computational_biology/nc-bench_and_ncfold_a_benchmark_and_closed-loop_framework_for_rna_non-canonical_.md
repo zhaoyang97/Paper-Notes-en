@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3432c23d3ed2ef84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # NC-Bench and NCfold: A Benchmark and Closed-Loop Framework for RNA Non-Canonical Base-Pair Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3432c23d3ed2ef84
 **Code**: [https://github.com/heqin-zhu/NCBench](https://github.com/heqin-zhu/NCBench)  
 **Area**: Computational Biology / RNA Structure Prediction  
 **Keywords**: Non-canonical base pairs, RNA secondary structure, benchmark dataset, RNA foundation models, attention prior  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/](https://en.papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/)  
 
 ## TL;DR
 This paper constructs the first standardized benchmark for RNA non-canonical (NC) base-pair prediction, NC-Bench (925 sequences, 6708 NC annotations), and proposes NCfold—a dual-branch closed-loop framework. By utilizing IsoScore to select RNA foundation model (RFM) embeddings and injecting structural priors via Representative Embedding Fusion (REF) into attention, NCfold significantly outperforms traditional machine learning and RFM baselines in NC edge type and orientation prediction.

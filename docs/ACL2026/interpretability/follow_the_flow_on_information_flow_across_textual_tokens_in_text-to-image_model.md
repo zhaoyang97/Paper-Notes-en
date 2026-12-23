@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3667196fa6382abe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/follow_the_flow_on_information_flow_across_textual_tokens_in_text-to-image_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/follow_the_flow_on_information_flow_across_textual_tokens_in_text-to-image_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Follow the Flow: On Information Flow Across Textual Tokens in Text-to-Image Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2504.01137](https://arxiv.org/abs/2504.01137)  
 **Code**: [https://github.com/tokeron/lens](https://github.com/tokeron/lens)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Image, Information Flow, Token Representation, Semantic Leakage, Text Encoder
+**Keywords**: Text-to-Image, Information Flow, Token Representation, Semantic Leakage, Text Encoder  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/follow_the_flow_on_information_flow_across_textual_tokens_in_text-to-image_model/](https://en.papernotes.org/ACL2026/interpretability/follow_the_flow_on_information_flow_across_textual_tokens_in_text-to-image_model/)  
 
 
 ## TL;DR

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72f9f96fa7b580bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/solving_instance_detection_from_an_open-world_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/solving_instance_detection_from_an_open-world_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Instance Detection from an Open-World Perspective
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00359](https://arxiv.org/abs/2503.00359)  
 **Code**: [Project Page](https://shenqq377.github.io/IDOW)  
 **Area**: Robotics  
-**Keywords**: Instance Detection, Open World, Foundation Model Adaptation, Metric Learning, NeRF Data Augmentation
+**Keywords**: Instance Detection, Open World, Foundation Model Adaptation, Metric Learning, NeRF Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/solving_instance_detection_from_an_open-world_perspective/](https://en.papernotes.org/CVPR2025/robotics/solving_instance_detection_from_an_open-world_perspective/)  
 
 ## TL;DR
 

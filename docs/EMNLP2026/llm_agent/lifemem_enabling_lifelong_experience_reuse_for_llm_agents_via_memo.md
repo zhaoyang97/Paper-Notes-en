@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: a2ba59f67c22c481
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents_via_memo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents_via_memo/) for clean math rendering, diagrams, and cross-venue search.
+
 # LifeMem: Enabling Lifelong Experience Reuse for LLM Agents via Memory Distillation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1024/)  
 **Code**: [https://github.com/BITHLP/LifeMem](https://github.com/BITHLP/LifeMem)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Lifelong Learning, Experience Reuse, Memory Distillation, Workflow Clustering
+**Keywords**: LLM Agent, Lifelong Learning, Experience Reuse, Memory Distillation, Workflow Clustering  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents_via_memo/](https://en.papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents_via_memo/)  
 
 ## TL;DR
 LifeMem addresses action space mismatch and catastrophic forgetting in inter-environment lifelong learning by structuring heterogeneous interaction trajectories into workflow clusters constrained by directional statistics, distilling invariant high-level skills, and activating them alongside environment-aligned exemplars to achieve significant positive backward transfer across 10 benchmarks.

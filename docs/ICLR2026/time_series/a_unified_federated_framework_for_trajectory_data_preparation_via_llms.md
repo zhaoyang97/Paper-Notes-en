@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf2494d1b0363498
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Federated Framework for Trajectory Data Preparation via LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MIelckWrEK](https://openreview.net/forum?id=MIelckWrEK)  
 **Code**: https://github.com/ZJU-DAILY/FedTDP  
 **Area**: Time Series/Spatio-Temporal / Federated Learning / LLM Applications  
-**Keywords**: Trajectory Data Preparation, Federated Learning, Vertical Partitioning, Privacy Protection, LLM Fine-tuning
+**Keywords**: Trajectory Data Preparation, Federated Learning, Vertical Partitioning, Privacy Protection, LLM Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/](https://en.papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/)  
 
 ## TL;DR
 FedTDP unifies "Trajectory Data Preparation" (ten categories of tasks including denoising, completion, and map matching) into a cross-regional federated learning problem without sharing raw data. It utilizes a lightweight privacy autoencoder for data protection, a trajectory knowledge enhancer to transform general LLMs into "trajectory cleaning brains" with spatio-temporal awareness, and parallel optimization to reduce communication costs. It outperforms 13 SOTA methods across 10 tasks on 6 datasets.

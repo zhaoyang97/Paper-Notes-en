@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9eb0df2f412c16c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/) for clean math rendering, diagrams, and cross-venue search.
+
 # AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6i1jVAYbHs](https://openreview.net/forum?id=6i1jVAYbHs)  
 **Code**: To be confirmed (Source Code / Data and Models links provided in the paper)  
 **Area**: Knowledge Augmentation / Retrieval-Augmented Generation / LLM Efficiency  
-**Keywords**: Knowledge Graph Augmentation, Parametric Knowledge Injection, Rectangular Attention, Hierarchical Pruning, Scalability
+**Keywords**: Knowledge Graph Augmentation, Parametric Knowledge Injection, Rectangular Attention, Hierarchical Pruning, Scalability  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/](https://en.papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/)  
 
 ## TL;DR
 AtlasKV directly converts each triple in a knowledge graph (KG) into Q-K-V data for injection into LLMs via attention. By employing hierarchical key-value pruning, it reduces complexity from linear to sub-linear, enabling LLMs to access billion-scale (1B triples) knowledge graphs within 20GB of VRAM without external retrievers, long context windows, or retraining for new knowledge.

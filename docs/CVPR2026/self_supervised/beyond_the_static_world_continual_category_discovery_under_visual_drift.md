@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8dbbd8d1aa8052e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/beyond_the_static_world_continual_category_discovery_under_visual_drift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/beyond_the_static_world_continual_category_discovery_under_visual_drift/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Static World: Continual Category Discovery under Visual Drift
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8dbbd8d1aa8052e9
 **Code**: None  
 **Area**: Self-supervised / Category Discovery / Continual Learning  
 **Keywords**: Open Continual Category Discovery, Partial Unbalanced Optimal Transport, Domain Shift, Adversarial Alignment, Category Topological Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/beyond_the_static_world_continual_category_discovery_under_visual_drift/](https://en.papernotes.org/CVPR2026/self_supervised/beyond_the_static_world_continual_category_discovery_under_visual_drift/)  
 
 ## TL;DR
 Addressing the realistic scenario where "unlabeled data streams both introduce new categories and originate from unfamiliar domains," this paper proposes the OCCD task. It introduces a three-component framework—"Optimal Transport for automatic separation of known/unknown samples → Adversarial Alignment of known class prototypes → Frequency-domain augmentation for category topological consistency"—achieving new SOTA performance in both new category discovery and old category recognition on DomainNet and SSB-C.

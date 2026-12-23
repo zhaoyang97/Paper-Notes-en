@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 944ce2518fda46b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # StegaVAR: Privacy-Preserving Video Action Recognition via Steganographic Domain Analysis
 
 **Conference**: AAAI2026
 **arXiv**: [2512.12586](https://arxiv.org/abs/2512.12586)  
 **Code**: Coming soon  
 **Area**: Video Understanding
-**Keywords**: privacy-preserving, video action recognition, steganography, wavelet transform, cross-band attention
+**Keywords**: privacy-preserving, video action recognition, steganography, wavelet transform, cross-band attention  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/](https://en.papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/)  
 
 ## TL;DR
 This paper proposes StegaVAR, the first framework to integrate video steganography with action recognition. Privacy-sensitive videos are embedded into natural cover videos, and classification is performed directly in the steganographic domain. Through STeP (secret video-guided spatiotemporal feature learning) and CroDA (cross-band difference attention), the framework achieves recognition accuracy approaching that of raw video while providing stronger privacy protection than anonymization-based methods.

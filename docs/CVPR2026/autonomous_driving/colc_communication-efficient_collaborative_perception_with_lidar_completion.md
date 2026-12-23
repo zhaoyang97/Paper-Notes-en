@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ba2758052dbf931
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/colc_communication-efficient_collaborative_perception_with_lidar_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/colc_communication-efficient_collaborative_perception_with_lidar_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLC: Communication-Efficient Collaborative Perception with LiDAR Completion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00682](https://arxiv.org/abs/2603.00682)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Collaborative Perception, Communication Efficiency, LiDAR Completion, Early Fusion, Vector Quantization
+**Keywords**: Collaborative Perception, Communication Efficiency, LiDAR Completion, Early Fusion, Vector Quantization  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/colc_communication-efficient_collaborative_perception_with_lidar_completion/](https://en.papernotes.org/CVPR2026/autonomous_driving/colc_communication-efficient_collaborative_perception_with_lidar_completion/)  
 
 ## TL;DR
 

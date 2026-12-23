@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db206cac5a65e89b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/specprune-vla_accelerating_vision-language-action_models_via_action-aware_self-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/specprune-vla_accelerating_vision-language-action_models_via_action-aware_self-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpecPrune-VLA: Accelerating Vision-Language-Action Models via Action-Aware Self-Speculative Pruning
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.05614](https://arxiv.org/abs/2509.05614)  
 **Code**: To be confirmed  
 **Area**: Robotics / VLA / Inference Acceleration / Visual Token Pruning  
-**Keywords**: VLA acceleration, Token pruning, Self-speculative, Spatio-temporal consistency, Action granularity
+**Keywords**: VLA acceleration, Token pruning, Self-speculative, Spatio-temporal consistency, Action granularity  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/specprune-vla_accelerating_vision-language-action_models_via_action-aware_self-s/](https://en.papernotes.org/ICML2026/robotics/specprune-vla_accelerating_vision-language-action_models_via_action-aware_self-s/)  
 
 ## TL;DR
 The authors observe that VLA inference is compute-bound, making pruning the optimal acceleration path. Given the high overlap of visual information between consecutive action steps, they propose SpecPrune-VLA. This training-free method uses a three-way fusion (previous global attention + current early-layer local attention + frame-difference dynamic tokens) for static pruning, combined with intra-layer dynamic pruning and a velocity-aware coarse/fine granularity controller. It achieves 1.57× speedup on LIBERO and 1.70× on real robots with negligible success rate loss.

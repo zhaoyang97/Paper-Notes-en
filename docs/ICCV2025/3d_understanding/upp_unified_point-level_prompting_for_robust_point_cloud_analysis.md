@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8228ff4b6ac6881
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # UPP: Unified Point-Level Prompting for Robust Point Cloud Analysis
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.18997](https://arxiv.org/abs/2507.18997)  
 **Code**: [GitHub](https://github.com/zhoujiahuan1991/ICCV2025-UPP)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: point cloud analysis, parameter-efficient fine-tuning, denoising, completion, prompt learning
+**Keywords**: point cloud analysis, parameter-efficient fine-tuning, denoising, completion, prompt learning  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/](https://en.papernotes.org/ICCV2025/3d_understanding/upp_unified_point-level_prompting_for_robust_point_cloud_analysis/)  
 
 ## TL;DR
 

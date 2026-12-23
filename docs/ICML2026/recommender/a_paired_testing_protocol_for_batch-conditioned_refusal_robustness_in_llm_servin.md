@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 905658a1d9e41d56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Paired Testing Protocol for Batch-Conditioned Refusal Robustness in LLM Serving
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 905658a1d9e41d56
 **Code**: No public code (repository not provided in cache)  
 **Area**: LLM Safety / LLM Evaluation / Inference Serving Robustness  
 **Keywords**: Refusal robustness, batch inference, vLLM, paired testing, safety evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/](https://en.papernotes.org/ICML2026/recommender/a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/)  
 
 ## TL;DR
 This paper treats the batch condition in LLM serving as a treatment variable for safety evaluation. It proposes a testing protocol consisting of safety-capability paired comparisons, scorer/human adjudication, cross-model expansion, continuous batching composition, and batch-invariant kernel ablation. The study concludes that refusal flips are real but low-frequency, model-specific, and dependent on the specific serving stack.

@@ -15,6 +15,9 @@ date: 2026-11-10
 content_hash: dbe6fb31139beb4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/) for clean math rendering, diagrams, and cross-venue search.
+
 # TraceProbe: An Execution-Based Benchmark for Diagnosing Safety Failures in LLM Agents
 
 **Conference**: EMNLP 2026  
@@ -22,6 +25,7 @@ content_hash: dbe6fb31139beb4a
 **Code**: [https://github.com/Herrieson/TraceProbe](https://github.com/Herrieson/TraceProbe)  
 **Area**: LLM Agent  
 **Keywords**: Agent Safety, Execution Benchmark, Tool Selection Diagnosis, Action Replay, Internal Authority Compromise  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/](https://en.papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/)  
 
 ## TL;DR
 TraceProbe establishes an execution-based diagnostic benchmark of 155 executable sandbox scenarios categorizing risk sources into non-adversarial boundary overreach, internal authority compromise, and external attacks, leveraging normalized traces, structured evidence packets, and model-free recorded action replay to achieve step-level localization of latent trajectory violations and actionable guard placement.

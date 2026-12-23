@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d7004d3bb4e6ab34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAE: Hierarchical Semantic Alignment for Image Clustering
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00904](https://arxiv.org/abs/2512.00904)  
 **Code**: None  
 **Area**: Other
-**Keywords**: image clustering, semantic alignment, optimal transport, caption-level semantics, training-free
+**Keywords**: image clustering, semantic alignment, optimal transport, caption-level semantics, training-free  
+**Web**: [https://en.papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/](https://en.papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/)  
 
 ## TL;DR
 By combining two complementary semantic sources — noun-level (WordNet) and caption-level (Flickr image captions) — and constructing a semantic space via optimal transport alignment followed by adaptive fusion, this work achieves training-free image clustering with a 4.2% accuracy improvement on ImageNet-1K.

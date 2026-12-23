@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf6e803d6bea0ee0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAG4DMC: Retrieval-Augmented Generation for Data-Level Modality Completion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6LA7KDjNsy](https://openreview.net/forum?id=6LA7KDjNsy)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Retrieval-Augmented Generation  
-**Keywords**: Missing Modality Completion, Retrieval-Augmented Generation, Dual Knowledge Base, Cross-modal Alignment, Image-Text Retrieval
+**Keywords**: Missing Modality Completion, Retrieval-Augmented Generation, Dual Knowledge Base, Cross-modal Alignment, Image-Text Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/](https://en.papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/)  
 
 ## TL;DR
 RAG4DMC introduces Retrieval-Augmented Generation (RAG) to "data-level missing modality completion" for the first time. By constructing a dual knowledge base from "internal complete samples + external public datasets," the method applies cross-modal mapping, cluster filtering, and orthogonal alignment for purification. It utilizes two-stage multimodal fusion retrieval to retrieve the most relevant examples, guiding a generative model to produce and select the best candidate to fill missing images or text. This leads to a maximal improvement of +5.0 in training downstream image-text retrieval and image captioning tasks on the completed data.

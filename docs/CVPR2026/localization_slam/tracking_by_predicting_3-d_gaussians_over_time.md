@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9aaa832265c6260
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracking by Predicting 3-D Gaussians Over Time
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Baranwal_Tracking_by_Predicting_3-D_Gaussians_Over_Time_CVPR_2026_paper.html)  
 **Code**: https://github.com/tekotan/video-gmae (Project Page: https://videogmae.org/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Gaussian Splatting, Self-supervised Video Pre-training, Point Tracking, Masked Autoencoder, Temporal Correspondence
+**Keywords**: Gaussian Splatting, Self-supervised Video Pre-training, Point Tracking, Masked Autoencoder, Temporal Correspondence  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/](https://en.papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/)  
 
 ## TL;DR
 Video-GMAE self-supervisedly encodes a video into "a set of 3-D Gaussian primitives drifting over time"—predicting complete Gaussians for the first frame and only residual displacements for subsequent frames. This inductive bias forces the network to learn cross-frame pixel correspondences, enabling zero-shot point tracking without any tracking annotations. After fine-tuning, it exceeds previous self-supervised methods by 34.6% and 13.1% on Kinetics and Kubric, respectively.

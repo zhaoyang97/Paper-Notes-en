@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9fba007792ffed6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Attacks for Multi-Modal Multi-Agent Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.13213](https://arxiv.org/abs/2605.13213)  
 **Code**: The paper claims the benchmark will be released (system based on the open-source framework OxyGent), repository currently unconfirmed  
 **Area**: Multi-modal VLM / Agent / AI Safety / Adversarial Attacks  
-**Keywords**: Multi-modal Multi-agent, Adversarial Attack, Hierarchical Attack, Reasoning Chain Injection, Communication Topology
+**Keywords**: Multi-modal Multi-agent, Adversarial Attack, Hierarchical Attack, Reasoning Chain Injection, Communication Topology  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/)  
 
 ## TL;DR
 This paper proposes HAM³, which decomposes adversarial attacks on "Multi-Modal Multi-Agent Systems (MM-MAS)" into three interconnected levels: perception, communication, and reasoning. It systematically characterizes how perturbations cascade from single-point inputs to collective decisions. Experiments conducted on the GQA dataset across ReAct, Plan-and-Solve, and Reflexion paradigms show a maximum Attack Success Rate (ASR) of 78.3%, finding that reasoning layer attacks are the most potent, most stealthy, and hardest to rectify.

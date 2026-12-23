@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a92537e9f363128a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # R-Zero: Self-Evolving Reasoning LLM from Zero Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96apU6YzSO](https://openreview.net/forum?id=96apU6YzSO)  
 **Code**: https://github.com/Chengsong-Huang/R-Zero  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Self-Evolution, Zero-Data, Challenger-Solver, Co-evolution, GRPO, Pseudo-labeling
+**Keywords**: Self-Evolution, Zero-Data, Challenger-Solver, Co-evolution, GRPO, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/](https://en.papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/)  
 
 ## TL;DR
 R-Zero initializes two roles, a "Challenger" and a "Solver," from a single base model. The Challenger is rewarded for generating difficult problems at the edge of the Solver's capability (accuracy $\approx 50\%$), while the Solver is rewarded for solving them. The two are trained alternately using GRPO in a co-evolutionary process. Without any human-authored questions or labels, this method improves the mathematical reasoning average of Qwen3-4B-Base by $+6.49$ and general reasoning by $+7.54$.

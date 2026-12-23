@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e1709fccc648f49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/know_thy_enemy_securing_llms_against_prompt_injection_via_diverse_data_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/know_thy_enemy_securing_llms_against_prompt_injection_via_diverse_data_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Know Thy Enemy: Securing LLMs Against Prompt Injection via Diverse Data Synthesis and Instruction-Level Chain-of-Thought Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.04666](https://arxiv.org/abs/2601.04666)  
 **Code**: [GitHub](https://anonymous.4open.science/r/InstruCoT-LLM-045F)  
 **Area**: LLM Inference  
-**Keywords**: Prompt Injection Attack, Instruction-level Alignment, Chain-of-Thought Reasoning, Data Synthesis, Safety Fine-tuning
+**Keywords**: Prompt Injection Attack, Instruction-level Alignment, Chain-of-Thought Reasoning, Data Synthesis, Safety Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/know_thy_enemy_securing_llms_against_prompt_injection_via_diverse_data_synthesis/](https://en.papernotes.org/ACL2026/llm_safety/know_thy_enemy_securing_llms_against_prompt_injection_via_diverse_data_synthesis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb3d6a676da59776
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/text-to-scene_with_large_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/text-to-scene_with_large_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-to-Scene with Large Reasoning Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.26091](https://arxiv.org/abs/2509.26091)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: Text-to-3D Scene, Large Reasoning Models, Structured Reasoning, Scene Generation, Reason-3D
+**Keywords**: Text-to-3D Scene, Large Reasoning Models, Structured Reasoning, Scene Generation, Reason-3D  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/text-to-scene_with_large_reasoning_models/](https://en.papernotes.org/AAAI2026/llm_reasoning/text-to-scene_with_large_reasoning_models/)  
 
 ## TL;DR
 

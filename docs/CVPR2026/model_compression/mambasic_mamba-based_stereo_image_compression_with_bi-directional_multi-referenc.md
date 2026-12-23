@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0db3ab446db12454
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaSIC: Mamba-based Stereo Image Compression with Bi-directional Multi-reference Entropy Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_MambaSIC_Mamba-based_Stereo_Image_Compression_with_Bi-directional_Multi-reference_Entropy_Model_CVPR_2026_paper.html)  
 **Code**: None (Link not disclosed in the paper)  
 **Area**: Model Compression / Image Compression / State Space Models  
-**Keywords**: Stereo Image Compression, Mamba, Visual State Space, Checkerboard Entropy Model, Inter-view Redundancy
+**Keywords**: Stereo Image Compression, Mamba, Visual State Space, Checkerboard Entropy Model, Inter-view Redundancy  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/](https://en.papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/)  
 
 ## TL;DR
 MambaSIC replaces expensive cross-attention in stereo image compression with a linear-complexity Stereo Visual State Space Block (Stereo VSSB) for inter-view context transfer. Combined with a checkerboard-partitioned bi-directional multi-reference entropy model instead of spatial autoregression, it refreshes Rate-Distortion performance on InStereo2K / Cityscapes (improving BD-PSNR) while reducing latency to 1.26s (approximately $62\times$ faster than the SOTA BiSIC).

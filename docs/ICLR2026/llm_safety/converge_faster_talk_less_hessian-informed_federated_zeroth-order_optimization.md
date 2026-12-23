@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 150059681daf3e8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/converge_faster_talk_less_hessian-informed_federated_zeroth-order_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/converge_faster_talk_less_hessian-informed_federated_zeroth-order_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Converge Faster, Talk Less: Hessian-Informed Federated Zeroth-Order Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.02370](https://arxiv.org/abs/2506.02370)  
 **Code**: To be confirmed  
 **Area**: Optimization / Federated Learning  
-**Keywords**: Federated Learning, zeroth-order optimization, Hessian preconditioning, scalar-only communication, LLM fine-tuning
+**Keywords**: Federated Learning, zeroth-order optimization, Hessian preconditioning, scalar-only communication, LLM fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/converge_faster_talk_less_hessian-informed_federated_zeroth-order_optimization/](https://en.papernotes.org/ICLR2026/llm_safety/converge_faster_talk_less_hessian-informed_federated_zeroth-order_optimization/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 17d05f38ecede90c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ultra-Fast Language Generation via Discrete Diffusion Divergence Instruct
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25035](https://arxiv.org/abs/2509.25035)  
 **Code**: [https://github.com/haoyangzheng-ai/didi-instruct](https://github.com/haoyangzheng-ai/didi-instruct)  
 **Area**: LLM Efficiency  
-**Keywords**: Discrete Diffusion, Distillation, Masked Diffusion Model, KL Divergence, Few-Step Generation, Policy Gradient
+**Keywords**: Discrete Diffusion, Distillation, Masked Diffusion Model, KL Divergence, Few-Step Generation, Policy Gradient  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/](https://en.papernotes.org/ICLR2026/computational_biology/ultra-fast_language_generation_via_discrete_diffusion_divergence_instruct/)  
 
 ## TL;DR
 

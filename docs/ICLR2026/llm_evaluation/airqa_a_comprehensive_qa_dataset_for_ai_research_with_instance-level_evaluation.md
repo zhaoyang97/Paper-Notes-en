@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4184b23736deacd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AirQA: A Comprehensive QA Dataset for AI Research with Instance-Level Evaluation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RuUXnRyqcy](https://openreview.net/forum?id=RuUXnRyqcy)  
 **Code**: https://github.com/OpenDFM/AirQA  
 **Area**: LLM Evaluation / Research QA Benchmark / Agent / Instruction Data Synthesis  
-**Keywords**: Research QA, Instance-Level Evaluation, Multimodality, Multi-task, Tool-use Agent, Trajectory Synthesis
+**Keywords**: Research QA, Instance-Level Evaluation, Multimodality, Multi-task, Tool-use Agent, Trajectory Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/](https://en.papernotes.org/ICLR2026/llm_evaluation/airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/)  
 
 ## TL;DR
 AirQA is a human-annotated AI research QA dataset (13,956 papers, 1,246 questions) covering four question types (single/multi-doc/retrieval/comprehensive) and five element types (text/table/image/formula/metadata). It introduces instance-level objective evaluation using 19 "customized per question" Python functions and proposes a three-agent framework, EXTRACTOR, to automatically synthesize QA pairs and interaction trajectories, enabling a 7B model to reach the tool-calling performance of a 14B model after fine-tuning.

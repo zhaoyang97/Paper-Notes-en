@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd9315676cae3c5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimat_multimodal_program_synthesis_for_procedural_materials_using_large_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimat_multimodal_program_synthesis_for_procedural_materials_using_large_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiMat: Multimodal Program Synthesis for Procedural Materials using Large Multimodal Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22151](https://arxiv.org/abs/2509.22151)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Procedural Materials, Node Graphs, Multimodal Generation, Constrained Tree Search, Substance Designer
+**Keywords**: Procedural Materials, Node Graphs, Multimodal Generation, Constrained Tree Search, Substance Designer  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/multimat_multimodal_program_synthesis_for_procedural_materials_using_large_multi/](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimat_multimodal_program_synthesis_for_procedural_materials_using_large_multi/)  
 
 ## TL;DR
 

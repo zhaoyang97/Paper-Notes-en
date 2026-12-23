@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 838ea1a096c14c97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoVeC: Reinforcement Learning for Better Verbalized Confidence in Long-Form Generations
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.23912](https://arxiv.org/abs/2505.23912)  
 **Code**: https://github.com/caiqizh/LoVeC (Available)  
 **Area**: LLM Calibration / RLHF / Hallucination Detection  
-**Keywords**: Long-form Generation, Verbalized Confidence, GRPO, DPO, Factuality Calibration
+**Keywords**: Long-form Generation, Verbalized Confidence, GRPO, DPO, Factuality Calibration  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/](https://en.papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/)  
 
 ## TL;DR
 LoVeC trains LLMs to append a numerical `<confidence>` tag (0–10) after each sentence during long-form generation. Using GRPO (online, requiring an oracle fact-checker) or DPO (offline preference pairs), the model aligns these tags with factuality determined by GPT-4o. This enables single-pass decoding to output calibratable, machine-parseable confidence scores, outperforming the Prev. SOTA LUQ across Brier/ECE/Spearman metrics and achieving a 20x inference speedup.

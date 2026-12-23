@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 45adf6f9d5d86338
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Answer from Correct Demonstrations
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 45adf6f9d5d86338
 **Code**: None (Theoretical paper)  
 **Area**: Learning Theory / Imitation Learning / Contextual Bandits  
 **Keywords**: Imitation Learning, Apprenticeship Learning, Contextual Bandits, SFT, Maximum Likelihood, Reward-class Assumption  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/](https://en.papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/)  
 
 ## TL;DR
 This paper formalizes SFT for LLMs as "imitation learning from optimal demonstrations in contextual bandits." It proves that it is sufficient for the **reward model** (which answers are correct) to belong to a low-complexity class, rather than the demonstrator's strategy—a much weaker assumption. The authors demonstrate that Maximum Likelihood Estimation (MLE)/SFT fails under this assumption and propose a single-pass online algorithm with sample complexity logarithmic in the reward class size, achieving an "optimistic rate" of $1/\varepsilon$ when demonstrations are optimal.

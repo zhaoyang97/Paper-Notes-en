@@ -9,13 +9,18 @@ tags:
 date: 2026-05-08
 content_hash: b4a5c892d2881ad6
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # CreativeBench: Benchmarking and Enhancing Machine Creativity via Self-Evolving Challenges
 
 **Conference**: ACL2026  
 **arXiv**: [2603.11863](https://arxiv.org/abs/2603.11863)  
 **Code**: To be confirmed  
 **Area**: To be confirmed  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/ACL2026/](https://en.papernotes.org/ACL2026/)  
 
 ## TL;DR
 To be added after in-depth reading.

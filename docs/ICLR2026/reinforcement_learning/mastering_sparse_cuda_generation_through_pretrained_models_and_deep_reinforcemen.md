@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b9db6d54ba68847f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mastering Sparse CUDA Generation through Pretrained Models and Deep Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b9db6d54ba68847f
 **Code**: [https://github.com/QiWu-NCIC/SparseRL](https://github.com/QiWu-NCIC/SparseRL)  
 **Area**: Reinforcement Learning / High-Performance Code Generation  
 **Keywords**: Sparse CUDA Code Generation, SpMV, Deep Reinforcement Learning, PPO, Hierarchical Reward, Sparse Matrix Embedding  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/)  
 
 ## TL;DR
 SparseRL treats pretrained code LLMs as stochastic policies and the compiler+executor as the environment. It utilizes PPO with hierarchical rewards (compilation/correctness/execution efficiency) to end-to-end learn high-performance SpMV/SpMM CUDA code for dynamic sparse matrix inputs, achieving a ~20% increase in compilation rate and an average 30% speedup in generated code.

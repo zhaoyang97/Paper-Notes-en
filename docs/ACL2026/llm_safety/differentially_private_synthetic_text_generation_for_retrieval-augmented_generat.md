@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b62d86f8f474835
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Synthetic Text Generation for Retrieval-Augmented Generation (RAG)
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.06719](https://arxiv.org/abs/2510.06719)  
 **Code**: Extended based on https://github.com/sarus-tech/dp-rag  
 **Area**: LLM Security / Differential Privacy / RAG  
-**Keywords**: Differential Privacy, Synthetic Data, RAG, Private Prediction, Subsample-and-Aggregate
+**Keywords**: Differential Privacy, Synthetic Data, RAG, Private Prediction, Subsample-and-Aggregate  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat/](https://en.papernotes.org/ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat/)  
 
 ## TL;DR
 DP-SynRAG utilizes LLMs to distill private RAG databases into differentially private synthetic text libraries in a **one-time** process. Subsequent queries do not consume any privacy budget. On Medical Synth, MovieLens, and SearchQA datasets, its accuracy significantly outperforms query-time DP-RAG (which collapses in multi-query scenarios).

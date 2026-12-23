@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b06ed518a6c8c296
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/nullswap_proactive_identity_cloaking_against_deepfake_face_swapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/nullswap_proactive_identity_cloaking_against_deepfake_face_swapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # NullSwap: Proactive Identity Cloaking Against Deepfake Face Swapping
 
 **Conference**: ICCV2025
 **arXiv**: [2503.18678](https://arxiv.org/abs/2503.18678)  
 **Code**: Not released  
 **Area**: Image Generation
-**Keywords**: Deepfake defense, face swapping, proactive perturbation, identity cloaking, adversarial perturbation, black-box defense
+**Keywords**: Deepfake defense, face swapping, proactive perturbation, identity cloaking, adversarial perturbation, black-box defense  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/nullswap_proactive_identity_cloaking_against_deepfake_face_swapping/](https://en.papernotes.org/ICCV2025/image_generation/nullswap_proactive_identity_cloaking_against_deepfake_face_swapping/)  
 
 ## TL;DR
 

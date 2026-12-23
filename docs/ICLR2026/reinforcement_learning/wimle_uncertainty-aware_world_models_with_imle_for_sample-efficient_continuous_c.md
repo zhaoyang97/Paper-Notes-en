@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4de10f0a1c758377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # WIMLE: Uncertainty-Aware World Models with IMLE for Sample-Efficient Continuous Control
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.14351](https://arxiv.org/abs/2602.14351)  
 **Code**: None (Apex Lab, SFU)  
 **Area**: Reinforcement Learning  
-**Keywords**: Model-Based Reinforcement Learning, IMLE, Uncertainty Estimation, Multimodal World Models, Sample Efficiency, Continuous Control
+**Keywords**: Model-Based Reinforcement Learning, IMLE, Uncertainty Estimation, Multimodal World Models, Sample Efficiency, Continuous Control  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/](https://en.papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/)  
 
 ## TL;DR
 WIMLE extends Implicit Maximum Likelihood Estimation (IMLE) to model-based RL by learning stochastic world models that capture multimodal transition dynamics. It estimates prediction uncertainty through ensemble and latent sampling and utilizes an uncertainty-weighted RL objective for synthetic data. WIMLE achieves sample efficiency and asymptotic performance exceeding strong model-free and model-based baselines across 40 continuous control tasks.

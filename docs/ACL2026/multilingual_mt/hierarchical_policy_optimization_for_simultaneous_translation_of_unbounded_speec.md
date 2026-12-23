@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8fd6c18c56cbe8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/hierarchical_policy_optimization_for_simultaneous_translation_of_unbounded_speec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/hierarchical_policy_optimization_for_simultaneous_translation_of_unbounded_speec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Policy Optimization for Simultaneous Translation of Unbounded Speech
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2604.21045](https://arxiv.org/abs/2604.21045)  
 **Code**: [https://github.com/owaski/HPO](https://github.com/owaski/HPO)  
 **Area**: Image Segmentation  
-**Keywords**: Simultaneous Speech Translation, Reinforcement Learning, Hierarchical Reward, LLM-based Speech Translation, GRPO
+**Keywords**: Simultaneous Speech Translation, Reinforcement Learning, Hierarchical Reward, LLM-based Speech Translation, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/hierarchical_policy_optimization_for_simultaneous_translation_of_unbounded_speec/](https://en.papernotes.org/ACL2026/multilingual_mt/hierarchical_policy_optimization_for_simultaneous_translation_of_unbounded_speec/)  
 
 ## TL;DR
 This paper proposes Hierarchical Policy Optimization (HPO), which post-trains LLM-based simultaneous speech translation models using a hierarchical reward design. By suppressing latency optimization when translation quality fails to meet a threshold, it achieves a +7 COMET translation quality improvement at a 1.5-second latency.

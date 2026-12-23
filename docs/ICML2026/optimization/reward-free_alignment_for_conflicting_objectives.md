@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bb47de77938a75b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/) for clean math rendering, diagrams, and cross-venue search.
+
 # RACO: Reward-free Alignment for Conflicting Objectives
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2602.02495](https://arxiv.org/abs/2602.02495)  
 **Code**: To be confirmed  
 **Area**: Optimization / LLM Alignment / Multi-Objective Optimization  
-**Keywords**: Multi-objective alignment, Gradient conflict, CAGrad-Clip, Pareto-critical points, DPO
+**Keywords**: Multi-objective alignment, Gradient conflict, CAGrad-Clip, Pareto-critical points, DPO  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/](https://en.papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/)  
 
 ## TL;DR
 RACO reformulates multi-objective LLM preference alignment as a multi-objective optimization problem, where each objective possesses its own DPO loss. Gradient conflicts are addressed using clipped CAGrad (CAGrad with coefficients clipped by user weights). It theoretically guarantees convergence to Pareto-critical points respecting user-specified weights (with strict acceleration in two-objective scenarios). Empirically, it consistently achieves superior Pareto trade-offs across Qwen 3, Llama 3, and Gemma 3 model families.

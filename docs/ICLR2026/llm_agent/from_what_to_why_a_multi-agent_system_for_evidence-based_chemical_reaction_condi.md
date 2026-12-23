@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c8d60d6dc63b7db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/) for clean math rendering, diagrams, and cross-venue search.
+
 # From What to Why: A Multi-Agent System for Evidence-based Chemical Reaction Condition Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1c8d60d6dc63b7db
 **Code**: To be confirmed  
 **Area**: LLM Agent  
 **Keywords**: Multi-agent debate, chemical reaction condition prediction, evidence-driven reasoning, tool-integrated reasoning, explainable AI  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/](https://en.papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/)  
 
 ## TL;DR
 ChemMAS reframes the task from "what conditions to recommend" to "why these conditions are selected" through evidence-driven reasoning. It employs a four-stage pipeline: "General Chemist Mechanism Analysis → Multi-channel Candidate Recall → Tournament Elimination → Multi-agent Debate & Voting." This ensures each decision is accompanied by falsifiable and auditable chemical evidence. The system's Top-1 similarity is 20–35% higher than specialized models and 10–15% higher than general LLMs.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: e5fc6b1c3ad18842
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping Human Anti-collusion Mechanisms to Multi-agent AI Systems
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: e5fc6b1c3ad18842
 **Code**: None  
 **Area**: AI Safety / Multi-agent Systems  
 **Keywords**: Multi-agent collusion, anti-collusion mechanisms, AI safety, governance, steganography  
+**Web**: [https://en.papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/](https://en.papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/)  
 
 ## TL;DR
 This is a position/taxonomy paper: it categorizes centuries of human anti-collusion experience (sanctions, leniency and whistleblowing, monitoring/auditing, market design, and governance) into five categories based on the lifecycle. These are mapped to implementable interventions for multi-agent AI systems (reward penalty, whistleblower agent, telemetry-first overseer, interaction protocol design, shutdown mechanisms, etc.), while identifying open challenges unique to AI such as attribution, identity fluidity, the cooperation-collusion boundary, and adversarial adaptation.

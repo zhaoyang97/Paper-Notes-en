@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1468847b26820576
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # QLIP: A Dynamic Quadtree Vision Prior Enhances MLLM Performance Without Retraining
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DSq3r8PjpQ](https://openreview.net/forum?id=DSq3r8PjpQ)  
 **Code**: https://github.com/KyroChi/qlip  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP Vision Encoder, Quadtree Patching, Content-aware Patch, Position Encoding Interpolation, Training-free
+**Keywords**: CLIP Vision Encoder, Quadtree Patching, Content-aware Patch, Position Encoding Interpolation, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/](https://en.papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/)  
 
 ## TL;DR
 This paper identifies two major defects in CLIP vision encoders: "mesoscopic bias" and "interpolation bias." It proposes QLIP—a "drop-in" modification that replaces uniform grid patching with content-adaptive quadtree patching and uses a small MLP to re-interpolate position encodings. Without **retraining the vision encoder or the LLM**, it improves LLaVA-1.5 performance on the fine-grained VQA benchmark V* by up to 13.6%.

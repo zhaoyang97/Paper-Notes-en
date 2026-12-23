@@ -16,12 +16,16 @@ date: 2026-11-10
 content_hash: 539f6b5ca89d9105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning Improves Traversal of Parametric Knowledge in LLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1147/)  
 **Area**: LLM Reasoning  
-**Keywords**: Reinforcement learning, Parametric knowledge retrieval, Hierarchical traversal, On-policy exploration, Layerwise representation analysis
+**Keywords**: Reinforcement learning, Parametric knowledge retrieval, Hierarchical traversal, On-policy exploration, Layerwise representation analysis  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/](https://en.papernotes.org/EMNLP2026/llm_reasoning/reinforcement_learning_improves_traversal_of_parametric_knowled/)  
 
 ## TL;DR
 This work demonstrates that reinforcement learning (RL) improves factual recall in LLMs not by injecting new facts, but by internalizing a systematic hierarchical traversal policy over existing latent parametric knowledge; through relation-disjoint knowledge-injection experiments and layerwise representational probing, the authors prove that iterated on-policy exploration reshapes question-navigation processing while leaving factual memory representations intact.

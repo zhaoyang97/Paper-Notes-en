@@ -13,13 +13,17 @@ date: 2026-12-18
 content_hash: a2c7ee851939197a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36322](https://arxiv.org/abs/2609.36322)  
 **OpenReview**: [https://openreview.net/forum?id=2dhoYgHiC2](https://openreview.net/forum?id=2dhoYgHiC2)  
 **Area**: Interpretability  
-**Keywords**: Phase Sensitivity, Chunked KV-Cache Compression, Phase Specialization, Causal Intervention, Long-Context Retrieval
+**Keywords**: Phase Sensitivity, Chunked KV-Cache Compression, Phase Specialization, Causal Intervention, Long-Context Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/](https://en.papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/)  
 
 ## TL;DR
 This paper uncovers *phase sensitivity*—stride-periodic long-context retrieval failures of up to 40.2 percentage points in models using chunked KV-cache compression such as DeepSeek-V4—and explains the phenomenon through controlled pretraining, KV-head causal knockouts, gate-cycling interventions, and gradient-flow theory showing emergent phase specialization.

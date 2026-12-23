@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f856848daec0814d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relative Pose Estimation through Affine Corrections of Monocular Depth Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.05446](https://arxiv.org/abs/2501.05446)  
 **Code**: [https://github.com/MarkYu98/madpose](https://github.com/MarkYu98/madpose)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Relative pose estimation, Monocular depth priors, Affine correction, RANSAC, Geometric solvers
+**Keywords**: Relative pose estimation, Monocular depth priors, Affine correction, RANSAC, Geometric solvers  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/](https://en.papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/)  
 
 ## TL;DR
 This paper proposes three new relative pose solvers that leverage monocular depth priors by explicitly modeling the affine (scale + shift) ambiguity of depth predictions. It also designs a hybrid estimation framework that combines depth-aware solvers with classical point solvers, significantly improving pose estimation accuracy under both calibrated and uncalibrated settings.

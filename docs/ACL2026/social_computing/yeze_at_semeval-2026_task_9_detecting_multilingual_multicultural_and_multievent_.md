@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cf2d5f9983b6129
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/yeze_at_semeval-2026_task_9_detecting_multilingual_multicultural_and_multievent_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/yeze_at_semeval-2026_task_9_detecting_multilingual_multicultural_and_multievent_/) for clean math rendering, diagrams, and cross-venue search.
+
 # YEZE at SemEval-2026 Task 9: Detecting Multilingual, Multicultural and Multievent Online Polarization via Heterogeneous Ensembling
 
 **Conference**: ACL2026  
 **arXiv**: [2605.06231](https://arxiv.org/abs/2605.06231)  
 **Code**: https://github.com/FezeGo/SemEval-2026-Task9-Polar  
 **Area**: Multilingual Translation / Multilingual Content Safety / Social Media Analysis  
-**Keywords**: Multilingual Polarization Detection, SemEval, Class Imbalance, XLM-R, Heterogeneous Ensembling
+**Keywords**: Multilingual Polarization Detection, SemEval, Class Imbalance, XLM-R, Heterogeneous Ensembling  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/yeze_at_semeval-2026_task_9_detecting_multilingual_multicultural_and_multievent_/](https://en.papernotes.org/ACL2026/social_computing/yeze_at_semeval-2026_task_9_detecting_multilingual_multicultural_and_multievent_/)  
 
 ## TL;DR
 The YEZE system decomposes the online polarization recognition of 22 languages in SemEval-2026 Task 9 into independent subtasks. By fine-tuning XLM-RoBERTa-large and mDeBERTa-v3-base separately and utilizing weighted probability averaging alongside weighted BCE to alleviate multi-label sparsity, the system achieved stable official Top-10 rankings in fine-grained polarization type and manifestation prediction.

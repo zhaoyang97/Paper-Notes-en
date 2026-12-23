@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a8d0d1f22d47d342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Graph Machine Learning under Adversarial Missingness Processes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WgZJCnb8lJ](https://openreview.net/forum?id=WgZJCnb8lJ)  
 **Code**: [https://github.com/DebolinaHalder/BFtS](https://github.com/DebolinaHalder/BFtS)  
 **Area**: Safety  
-**Keywords**: Graph Neural Networks, Group Fairness, Missing Sensitive Attributes, Adversarial Missingness, Three-player Adversarial Learning, Worst-case Imputation
+**Keywords**: Graph Neural Networks, Group Fairness, Missing Sensitive Attributes, Adversarial Missingness, Three-player Adversarial Learning, Worst-case Imputation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/](https://en.papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/)  
 
 ## TL;DR
 This paper reveals an overlooked attack surface—**adversarial sensitive attribute missingness processes**—which can deceive fair GNNs by making imputation models "look fair." It proposes BFtS: a framework that uses a three-player adversarial game to impute missing sensitive values based on "worst-case fairness."

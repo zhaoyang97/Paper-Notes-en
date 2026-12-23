@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34964a09360dd486
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # PTN: Proposal-centric Transformer Network for 3D Object Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZOREAbteO5](https://openreview.net/forum?id=ZOREAbteO5)  
 **Code**: https://github.com/ZhongJianPing1/ptnet.git  
 **Area**: 3D Vision / Autonomous Driving Perception  
-**Keywords**: LiDAR 3D Detection, Two-stage Detector, Proposal Refinement, Deformable Attention, Transformer
+**Keywords**: LiDAR 3D Detection, Two-stage Detector, Proposal Refinement, Deformable Attention, Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/](https://en.papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/)  
 
 ## TL;DR
 PTN attributes the bottleneck of two-stage LiDAR detectors to "poor proposal quality"—geometric details are lost during pooling, and proposal refinements are isolated. The authors propose Hierarchical Attention Feature Alignment (HAFA) to recover fine-grained geometry and a Collaborative Proposal Refinement Module (CPRM) that enables context exchange between proposals via deformable attention. PTN achieves SOTA on Waymo and KITTI, particularly significantly improving pedestrian and cyclist detection in sparse point cloud and occluded scenarios.

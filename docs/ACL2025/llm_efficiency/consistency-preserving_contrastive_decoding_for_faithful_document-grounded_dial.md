@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 05b77fab6eda125e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistency-Preserving Contrastive Decoding for Faithful Document-Grounded Dialogue
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Contrastive Decoding, Document-Grounded Dialogue, Faithfulness, Hallucination Mitigation, Knowledge-Grounded Dialogue
+**Keywords**: Contrastive Decoding, Document-Grounded Dialogue, Faithfulness, Hallucination Mitigation, Knowledge-Grounded Dialogue  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/](https://en.papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/)  
 
 ## TL;DR
 This paper proposes Consistency-Preserving Contrastive Decoding (CPCD), a method that contrasts document-conditioned and document-free generation distributions during the decoding phase. This strategy enhances the faithfulness of document-grounded dialogue systems to source documents while maintaining response fluency and dialogue consistency.

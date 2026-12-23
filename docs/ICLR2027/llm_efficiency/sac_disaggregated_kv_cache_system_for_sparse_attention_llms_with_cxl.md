@@ -14,13 +14,17 @@ content_hash: ca1aab653dc1ca5a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAC: Disaggregated KV Cache System for Sparse Attention LLMs with CXL
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.19746](https://arxiv.org/abs/2606.19746)  
 **OpenReview**: [https://openreview.net/forum?id=KIsuZ4ObE5](https://openreview.net/forum?id=KIsuZ4ObE5)  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Attention, KV Cache, CXL Memory Pooling, Long-Context Inference, Disaggregated Architecture
+**Keywords**: Sparse Attention, KV Cache, CXL Memory Pooling, Long-Context Inference, Disaggregated Architecture  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl/](https://en.papernotes.org/ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl/)  
 
 ## TL;DR
 This paper introduces SAC, the first CXL-based disaggregated KV cache system tailored for sparse attention LLMs, which exploits CXL's cache-line-granularity load/store semantics to fetch only the required per-layer top-$k$ KV entries on demand during decoding, delivering 2.1× higher throughput, 9.7× lower TTFT, and 1.8× lower TBT than RDMA-based baselines on DeepSeek-V3.2.

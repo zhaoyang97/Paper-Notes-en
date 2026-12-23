@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7cf70bc0080b32ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy-Structured Low-Rank Adaptation for Continual Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7cf70bc0080b32ce
 **Code**: Not yet released  
 **Area**: Model Compression / LoRA / Continual Learning  
 **Keywords**: continual learning, LoRA, orthogonal subspace, energy concentration, dynamic rank allocation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/](https://en.papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/)  
 
 ## TL;DR
 E2-LoRA moves away from orthogonal constraints in parameter or input feature spaces, focusing instead on "task-induced output feature drift" $\Delta \mathbf{Y}_t = \Delta \mathbf{W}_t \mathbf{X}_t$. By performing SVD on this drift, LoRA parameters are rearranged onto energy-concentrated and rank-ordered bases. This allows discarding low-energy ranks to reclaim capacity for new tasks, which, combined with an adaptive rank allocation strategy based on energy retention, achieves SOTA performance across several continual learning benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2f4c73aaa3f4317
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/understanding_sensitivity_of_differential_attention_through_the_lens_of_adversar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/understanding_sensitivity_of_differential_attention_through_the_lens_of_adversar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Sensitivity of Differential Attention through the Lens of Adversarial Robustness
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00517](https://arxiv.org/abs/2510.00517)  
 **Code**: None  
 **Area**: LLM Security  
-**Keywords**: Differential Attention, Adversarial Robustness, Gradient Alignment, Lipschitz Constant, Attention Mechanism
+**Keywords**: Differential Attention, Adversarial Robustness, Gradient Alignment, Lipschitz Constant, Attention Mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/understanding_sensitivity_of_differential_attention_through_the_lens_of_adversar/](https://en.papernotes.org/ICLR2026/llm_safety/understanding_sensitivity_of_differential_attention_through_the_lens_of_adversar/)  
 
 ## TL;DR
 This work provides the first analysis of the Differential Attention (DA) mechanism from an adversarial robustness perspective, revealing that its subtractive structure amplifies sensitivity to adversarial perturbations through negative gradient alignment while suppressing noise. It identifies the "Fragile Principle"—DA improves discriminative power on clean samples but is more fragile under adversarial attacks—and discovers depth-dependent robustness crossover effects.

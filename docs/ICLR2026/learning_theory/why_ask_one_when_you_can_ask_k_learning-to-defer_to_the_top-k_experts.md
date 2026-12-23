@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ea87d952506f6793
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/) (⚠️ Refer to original text for link)  
 **Code**: Yes (Authors claim release of all code and configs, ⚠️ Refer to original text for link)  
 **Area**: Learning Theory / Learning-to-Defer / Surrogate Loss Consistency  
-**Keywords**: Learning-to-Defer, Top-k Deferral, Surrogate Loss, Bayes Consistency, Adaptive Cardinality
+**Keywords**: Learning-to-Defer, Top-k Deferral, Surrogate Loss, Bayes Consistency, Adaptive Cardinality  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/](https://en.papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/)  
 
 ## TL;DR
 This paper generalizes the Learning-to-Defer (L2D) framework from "deferring to a single expert" to "consulting the $k$ most cost-effective entities." It introduces a **k-independent surrogate loss that can be trained once and switched to any $k$ during deployment**, proving its Bayes / H-consistency for both one-stage and two-stage paradigms. Furthermore, an adaptive cardinality function Top-k(x) is proposed based on sample difficulty, outperforming traditional single-expert methods in precision–cost trade-offs.

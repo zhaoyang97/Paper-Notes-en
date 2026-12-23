@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c0878d788bc544c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffInk: Glyph- and Style-Aware Latent Diffusion Transformer for Text to Online Handwriting Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8c0878d788bc544c
 **Code**: [https://github.com/awei669/DiffInk](https://github.com/awei669/DiffInk)  
 **Area**: Diffusion Models / Handwriting Generation  
 **Keywords**: online handwriting generation, latent diffusion transformer, VAE regularization, glyph-style disentanglement, Chinese handwriting  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/](https://en.papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/)  
 
 ## TL;DR
 This paper proposes DiffInk, the first Latent Diffusion Transformer framework designed for full-line handwriting generation. It comprises InkVAE, which learns a structured latent space through dual regularization (OCR + style classification), and InkDiT, which performs conditional denoising within this latent space. DiffInk significantly outperforms Prev. SOTA on Chinese handwriting generation (AR 94.38% vs 91.48%) with an 800× speedup.

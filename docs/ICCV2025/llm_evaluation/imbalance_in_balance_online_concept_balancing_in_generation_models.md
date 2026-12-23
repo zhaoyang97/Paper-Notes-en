@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0da7da38fdffa667
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/imbalance_in_balance_online_concept_balancing_in_generation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/imbalance_in_balance_online_concept_balancing_in_generation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imbalance in Balance: Online Concept Balancing in Generation Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.13345](https://arxiv.org/abs/2507.13345)  
 **Code**: [https://github.com/KwaiVGI/IMBA-Loss](https://github.com/KwaiVGI/IMBA-Loss)  
 **Area**: LLM Evaluation
-**Keywords**: Concept Composition, Data Imbalance, IMBA Loss, Diffusion Model Training, Long-Tail Distribution
+**Keywords**: Concept Composition, Data Imbalance, IMBA Loss, Diffusion Model Training, Long-Tail Distribution  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/imbalance_in_balance_online_concept_balancing_in_generation_models/](https://en.papernotes.org/ICCV2025/llm_evaluation/imbalance_in_balance_online_concept_balancing_in_generation_models/)  
 
 ## TL;DR
 

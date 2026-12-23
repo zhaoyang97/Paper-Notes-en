@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 0b43e1a92e5e9695
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_model_as_a_noiseaware_latent_reward_model_for_step/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_model_as_a_noiseaware_latent_reward_model_for_step/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Model as a Noise-Aware Latent Reward Model for Step-Level Preference Optimization
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: 0b43e1a92e5e9695
 **Code**: [https://github.com/Kwai-Kolors/LPO](https://github.com/Kwai-Kolors/LPO)  
 **Area**: Image Generation / Preference Optimization
 **Keywords**: diffusion model, preference optimization, reward model, latent space, step-level, noise-aware, DPO
-**Institution**: Institute of Automation, Chinese Academy of Sciences + Kuaishou Technology
+**Institution**: Institute of Automation, Chinese Academy of Sciences + Kuaishou Technology  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_model_as_a_noiseaware_latent_reward_model_for_step/](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion_model_as_a_noiseaware_latent_reward_model_for_step/)  
 
 ## TL;DR
 This paper proposes the Latent Reward Model (LRM) and Latent Preference Optimization (LPO), which repurpose the pretrained diffusion model itself as a noise-aware latent-space reward model to perform step-level preference optimization directly in the noisy latent space. Compared to Diffusion-DPO, LPO achieves a 10–28× training speedup; compared to SPO, it achieves a 2.5–3.5× speedup.

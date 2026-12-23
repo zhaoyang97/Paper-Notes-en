@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd3342ff4ed3459f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/magical_medical_lay_language_generation_via_semantic_invariance_and_layperson-ta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/magical_medical_lay_language_generation_via_semantic_invariance_and_layperson-ta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Magical: Medical Lay Language Generation via Semantic Invariance and Layperson-tailored Adaptation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.08730](https://arxiv.org/abs/2508.08730)  
 **Code**: [GitHub](https://github.com/tianlwang/Magical.git)  
 **Area**: Medical Imaging / Medical NLP
-**Keywords**: Medical lay language generation, LoRA, semantic invariance, heterogeneous data, parameter-efficient fine-tuning
+**Keywords**: Medical lay language generation, LoRA, semantic invariance, heterogeneous data, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/magical_medical_lay_language_generation_via_semantic_invariance_and_layperson-ta/](https://en.papernotes.org/NeurIPS2025/medical_imaging/magical_medical_lay_language_generation_via_semantic_invariance_and_layperson-ta/)  
 
 ## TL;DR
 

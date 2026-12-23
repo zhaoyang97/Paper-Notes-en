@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96ea14a0a81b5438
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/) for clean math rendering, diagrams, and cross-venue search.
+
 # THEMIS: Towards Holistic Evaluation of MLLMs for Scientific Paper Fraud Forensics
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y3UkklvoW9](https://openreview.net/forum?id=y3UkklvoW9)  
 **Code**: https://github.com/BUPT-Reasoning-Lab/THEMIS (Including project page and HuggingFace dataset)  
 **Area**: Multimodal VLM Evaluation / Academic Fraud Forensics / Visual Forgery Benchmarking  
-**Keywords**: MLLM Evaluation, Image Forgery Detection, Academic Fraud, Visual Reasoning, Multi-task Benchmark
+**Keywords**: MLLM Evaluation, Image Forgery Detection, Academic Fraud, Visual Reasoning, Multi-task Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/](https://en.papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/)  
 
 ## TL;DR
 THEMIS constructs a multi-task benchmark for "scientific paper image fraud forensics" (4,054 questions, 5 fraud types, 16 fine-grained manipulations, 7 real academic scenarios). It maps fraud types to 5 expert-level visual reasoning abilities and evaluates 16 mainstream MLLMs. The study reveals systematic shortcomings in "forensics" capabilities, with even the strongest GPT-5 achieving an overall score of only 56.15% in complex real-world scenarios.

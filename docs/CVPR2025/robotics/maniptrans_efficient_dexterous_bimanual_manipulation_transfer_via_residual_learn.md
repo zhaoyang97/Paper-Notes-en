@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ee40fbb2f5a8437
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # ManipTrans: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21860](https://arxiv.org/abs/2503.21860)  
 **Code**: To be released  
 **Area**: Reinforcement Learning  
-**Keywords**: Bimanual Dexterous Manipulation, Residual Learning, Motion Capture Transfer, Curriculum Learning, Contact Force
+**Keywords**: Bimanual Dexterous Manipulation, Residual Learning, Motion Capture Transfer, Curriculum Learning, Contact Force  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/](https://en.papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/)  
 
 ## TL;DR
 

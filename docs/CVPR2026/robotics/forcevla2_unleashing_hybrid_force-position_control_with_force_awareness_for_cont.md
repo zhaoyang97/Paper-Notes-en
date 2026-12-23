@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1e80f8095786536a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForceVLA2: Unleashing Hybrid Force-Position Control with Force Awareness for Contact-Rich Manipulation
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: 1e80f8095786536a
 **Code**: [Project Homepage](https://sites.google.com/view/force-vla2/home)  
 **Area**: Robot Manipulation / Vision-Language-Action Models  
 **Keywords**: [VLA, Force Control, Hybrid Force-Position Control, MoE, Contact-Rich Manipulation, Force Awareness]  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/](https://en.papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/)  
 
 ## TL;DR
 ForceVLA2 is proposed, the first end-to-end model within a VLA framework to unify force awareness and hybrid force-position control. By constructing cross-stage force-aware task concepts in VLMs via Force-based Prompts and adaptively fusing task semantics with real-time interactive forces through a Cross-Scale MoE, it achieves closed-loop force-position regulation. Across five contact-rich tasks, it achieves an average success rate of 66%, outperforming π₀ and π₀.5 by 48.0% and 35.0%, respectively.

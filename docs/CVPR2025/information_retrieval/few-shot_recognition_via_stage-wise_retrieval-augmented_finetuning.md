@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2788e8d1908cc5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Recognition via Stage-Wise Retrieval-Augmented Finetuning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.11148](https://arxiv.org/abs/2406.11148)  
 **Code**: [https://tian1327.github.io/SWAT](https://tian1327.github.io/SWAT)  
 **Area**: Information Retrieval  
-**Keywords**: Few-Shot Learning, Retrieval-Augmented Learning, Vision-Language Models, Stage-Wise Finetuning, Data Imbalance
+**Keywords**: Few-Shot Learning, Retrieval-Augmented Learning, Vision-Language Models, Stage-Wise Finetuning, Data Imbalance  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/](https://en.papernotes.org/CVPR2025/information_retrieval/few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/)  
 
 ## TL;DR
 

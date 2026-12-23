@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 472dfdaf31cc66fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/) for clean math rendering, diagrams, and cross-venue search.
+
 # SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cPCGB402ff](https://openreview.net/forum?id=cPCGB402ff)  
 **Code**: https://github.com/chili-lab/SportR  
 **Area**: Multimodal VLM / LLM Reasoning / Benchmarking  
-**Keywords**: Sports Understanding, Rule Reasoning, Visual Grounding, Chain-of-Thought Annotation, Cross-modal Generalization
+**Keywords**: Sports Understanding, Rule Reasoning, Visual Grounding, Chain-of-Thought Annotation, Cross-modal Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/](https://en.papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/)  
 
 ## TL;DR
 SportR is the first large-scale multimodal benchmark for "sports rule reasoning" across multiple sports. It comprises 4,789 images and 2,052 videos covering 50 types of fouls and 12 types of tactics across 5 ball games. The dataset includes 6,841 **purely human-written** Chain-of-Thought (CoT) trajectories and precise bounding box annotations. MLLMs are evaluated through a progressive QA hierarchy—ranging from foul identification to penalty prediction and evidence localization. Results indicate that even GPT-5 achieves low scores, with visual grounding $IoU$ generally $<7\%$.

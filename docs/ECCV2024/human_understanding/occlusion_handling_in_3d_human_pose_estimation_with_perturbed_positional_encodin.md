@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec56539503ca3f3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Occlusion Handling in 3D Human Pose Estimation with Perturbed Positional Encoding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.17397](https://arxiv.org/abs/2405.17397)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: 3D Human Pose Estimation, Graph Convolutional Networks, Positional Encoding, Occlusion Handling, Rayleigh-Schrödinger Perturbation Theory
+**Keywords**: 3D Human Pose Estimation, Graph Convolutional Networks, Positional Encoding, Occlusion Handling, Rayleigh-Schrödinger Perturbation Theory  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/](https://en.papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/)  
 
 ## TL;DR
 

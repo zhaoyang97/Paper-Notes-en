@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dff041eeb36405ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hacking Generative Perplexity: Why Unconditional Text Evaluation Needs Distributional Metrics
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: dff041eeb36405ff
 **Code**: TBD  
 **Area**: LLM Evaluation / Text Generation / Diffusion Language Models  
 **Keywords**: Generative Perplexity, Evaluation Metrics, Diffusion Language Models, Distributional Distance, MAUVE  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/](https://en.papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/)  
 
 ## TL;DR
 This work demonstrates that the generative perplexity (gen-PPL, i.e., the per-token negative log-likelihood of samples under a frozen AR scorer like gpt2-large)—the almost exclusively relied-upon metric for current diffusion/continuous flow language models—is **unreliable**. The authors use a set of **zero-parameter, intentionally nonsensical samplers** (structurally incoherent by construction) to achieve "SOTA gen-PPL" on LM1B/OpenWebText under non-degenerate entropy, surpassing recently published diffusion and flow models. Consequently, the authors advocate for re-evaluating models using a **distributional distance metric suite** that directly measures the discrepancy between "generated distributions vs. human text distributions."

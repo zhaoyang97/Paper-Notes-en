@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 71b6801c8e3fbe87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAPO: Stabilizing Off-Policy Reinforcement Learning for LLMs via Balanced Policy Optimization with Adaptive Clipping
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 71b6801c8e3fbe87
 **Code**: [https://github.com/WooooDyy/BAPO](https://github.com/WooooDyy/BAPO)  
 **Area**: Reinforcement Learning / LLM Post-training  
 **Keywords**: off-policy RL, adaptive clipping, entropy collapse, GRPO, policy gradient balance, LLM reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/)  
 
 ## TL;DR
 BAPO dynamically adjusts the upper and lower clipping boundaries $c_{high}$ and $c_{low}$ of PPO/GRPO during training to maintain the contribution of positive samples to the policy gradient loss at a target value $\rho_0$. This mechanism simultaneously suppresses negative sample dominance and entropy collapse in off-policy RL, ensuring stable and efficient training for 7B/32B reasoning models.

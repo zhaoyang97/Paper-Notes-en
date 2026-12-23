@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1ddbfc8c5a2aa45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Mode Connectivity via Parameter Space Symmetry
 
 **Conference**: ICML2025  
 **arXiv**: [2505.23681](https://arxiv.org/abs/2505.23681)  
 **Code**: To be confirmed  
 **Area**: Others  
-**Keywords**: mode connectivity, parameter space symmetry, loss landscape, linear networks, connected components
+**Keywords**: mode connectivity, parameter space symmetry, loss landscape, linear networks, connected components  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/](https://en.papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/)  
 
 ## TL;DR
 Analyzes the topological connectivity of the set of minima of neural network loss functions through continuous symmetries in parameter space (e.g., $GL_h(\mathbb{R})$). It derives that the number of connected components of the minima for linear networks is $2^{l-1}$, proves that skip connections can reduce this number, and provides explicit symmetry-induced low-loss connecting paths as well as sufficient conditions for linear mode connectivity to approximately hold.

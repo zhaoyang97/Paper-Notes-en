@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cda934e9b4a4cac7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterMoE: Individual-Specific 3D Human Interaction Generation via Dynamic Temporal-Selective MoE
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13488](https://arxiv.org/abs/2511.13488)  
 **Code**: [GitHub](https://github.com/Lighten001/InterMoE)  
 **Area**: LLM Efficiency
-**Keywords**: human interaction generation, MoE, motion generation, diffusion model, 3D motion synthesis
+**Keywords**: human interaction generation, MoE, motion generation, diffusion model, 3D motion synthesis  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/](https://en.papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/)  
 
 ## TL;DR
 This paper proposes InterMoE, a Dynamic Temporal-Selective MoE architecture for text-driven two-person 3D interaction motion generation that addresses individual identity preservation and semantic fidelity. A Synergistic Router fuses semantic and kinematic features to guide routing, while Dynamic Temporal Selection enables each expert to adaptively select key temporal frames. The method achieves a 9% FID reduction on InterHuman and 22% on InterX.

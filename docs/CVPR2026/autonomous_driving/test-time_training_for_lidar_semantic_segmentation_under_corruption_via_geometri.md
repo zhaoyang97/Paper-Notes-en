@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec8286e12d3c34f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Training for LiDAR Semantic Segmentation under Corruption via Geometric Inlier Discrimination
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Test-Time_Training_for_LiDAR_Semantic_Segmentation_under_Corruption_via_Geometric_CVPR_2026_paper.html)  
 **Code**: https://github.com/hskim617/GeoID  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: LiDAR Semantic Segmentation, Test-Time Training, Corruption Robustness, Self-Supervised Learning, Geometric Inlier Discrimination
+**Keywords**: LiDAR Semantic Segmentation, Test-Time Training, Corruption Robustness, Self-Supervised Learning, Geometric Inlier Discrimination  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/](https://en.papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/)  
 
 ## TL;DR
 This paper proposes GeoID, a test-time training framework for robust LiDAR semantic segmentation under corruption. By injecting "off-manifold" synthetic noise points into point clouds, the model is tasked with a self-supervised objective of distinguishing between "geometrically consistent real inliers" and "manually displaced synthetic outliers" to adapt to the target domain. Combined with Bidirectional Unreliable Point Filtering (BiUPF) to remove ambiguous regions, GeoID improves mIoU from 42.33/51.25 to 46.96/56.73 on SemanticKITTI-C / nuScenes-C, consistently outperforming existing TTA baselines.

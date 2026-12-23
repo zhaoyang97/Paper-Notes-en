@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e3e31ca6c6c11a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAP-MAE: Domain-Adaptive Point Cloud Masked Autoencoder for Effective Cross-Domain Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.21635](https://arxiv.org/abs/2510.21635)  
 **Code**: [https://github.com/CVI-SZU/DAP-MAE](https://github.com/CVI-SZU/DAP-MAE)  
 **Area**: Self-Supervised Learning  
-**Keywords**: masked autoencoder, cross-domain learning, point cloud, domain adaptation, self-supervised learning
+**Keywords**: masked autoencoder, cross-domain learning, point cloud, domain adaptation, self-supervised learning  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/](https://en.papernotes.org/ICCV2025/self_supervised/dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/)  
 
 ## TL;DR
 

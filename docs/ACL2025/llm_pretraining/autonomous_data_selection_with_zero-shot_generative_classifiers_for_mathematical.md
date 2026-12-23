@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85a5c8d01f3f5f68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/autonomous_data_selection_with_zero-shot_generative_classifiers_for_mathematical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/autonomous_data_selection_with_zero-shot_generative_classifiers_for_mathematical/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoDS: Autonomous Data Selection with Zero-shot Generative Classifiers for Mathematical Texts
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.07625](https://arxiv.org/abs/2402.07625)  
 **Code**: [GitHub](https://github.com/yifanzhang-pro/AutoMathText)  
 **Area**: Data Selection / Mathematical Reasoning  
-**Keywords**: Autonomous Data Selection, Zero-shot Generative Classifiers, Mathematical Texts, Continual Pre-training, LM-Score
+**Keywords**: Autonomous Data Selection, Zero-shot Generative Classifiers, Mathematical Texts, Continual Pre-training, LM-Score  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/autonomous_data_selection_with_zero-shot_generative_classifiers_for_mathematical/](https://en.papernotes.org/ACL2025/llm_pretraining/autonomous_data_selection_with_zero-shot_generative_classifiers_for_mathematical/)  
 
 ## TL;DR
 

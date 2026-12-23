@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 78d7547dc36a064e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSPO: Few-Shot Optimization of Synthetic Preferences Effectively Personalizes to Real Users
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 78d7547dc36a064e
 **Code**: To be confirmed (Anonymous repository provided, based on the official DPO codebase)  
 **Area**: LLM Alignment / Personalized Preference Optimization  
 **Keywords**: Personalized Alignment, Meta-Learning, Few-Shot Preference Optimization, Synthetic Preference Data, Sim2Real, Reward Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/](https://en.papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/)  
 
 ## TL;DR
 Reward modeling is reformulated as a "user-as-task" black-box meta-learning problem. LLMs use few-shot in-context preferences to rapidly infer personalized reward functions. Combined with a million-scale synthetic preference dataset (emphasizing diversity and structure), the approach enables Sim2Real transfer to real users, achieving a 70% win rate against humans in open-ended QA.

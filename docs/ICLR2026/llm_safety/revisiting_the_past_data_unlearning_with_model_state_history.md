@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1795d6094c93134b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/revisiting_the_past_data_unlearning_with_model_state_history/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/revisiting_the_past_data_unlearning_with_model_state_history/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting the Past: Data Unlearning with Model State History
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.20941](https://arxiv.org/abs/2506.20941)  
 **Code**: [https://github.com/mehrdadsaberi/MSA_unlearning](https://github.com/mehrdadsaberi/MSA_unlearning)  
 **Area**: LLM Evaluation  
-**Keywords**: Machine Unlearning, Model State Arithmetic, Checkpoints, Forgetting Vector, Large Language Models
+**Keywords**: Machine Unlearning, Model State Arithmetic, Checkpoints, Forgetting Vector, Large Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/revisiting_the_past_data_unlearning_with_model_state_history/](https://en.papernotes.org/ICLR2026/llm_safety/revisiting_the_past_data_unlearning_with_model_state_history/)  
 
 ## TL;DR
 

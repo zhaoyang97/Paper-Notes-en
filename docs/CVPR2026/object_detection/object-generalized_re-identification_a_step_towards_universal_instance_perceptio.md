@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a86afebc32ed8f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-Generalized Re-Identification: A Step Towards Universal Instance Perception
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Object-Generalized_Re-Identification_A_Step_Towards_Universal_Instance_Perception_CVPR_2026_paper.html)  
 **Code**: https://github.com/whucsy/OG-ReID  
 **Area**: Object Detection / Instance Perception / Re-Identification  
-**Keywords**: Object Re-Identification, Cross-Category Generalization, Meta-Learning, Semantic Invariance, Universal Instance Perception
+**Keywords**: Object Re-Identification, Cross-Category Generalization, Meta-Learning, Semantic Invariance, Universal Instance Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/](https://en.papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/)  
 
 ## TL;DR
 Proposes the Object-Generalized ReID (OG-ReID) paradigm—using a unified model to recognize the "same instance" of heterogeneous objects such as people, vehicles, animals, ships, and buildings. The MGOR framework is designed to reinterpret meta-learning as "semantic distribution regularization," outperforming existing ReID methods on 100+ unseen categories without target domain adaptation.

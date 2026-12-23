@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 65063e910d283239
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Heuristic Generation Through LLMs with Meta-Optimization
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/yiding-s/MoH](https://github.com/yiding-s/MoH)  
 **Area**: optimization  
-**Keywords**: Combinatorial Optimization, Heuristic Generation, Large Language Models, Meta-Optimization, Meta-Learning, LLM-EC, Cross-scale Generalization
+**Keywords**: Combinatorial Optimization, Heuristic Generation, Large Language Models, Meta-Optimization, Meta-Learning, LLM-EC, Cross-scale Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/](https://en.papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/)  
 
 ## TL;DR
 MoH elevates LLM-based heuristic generation from "evolving heuristics with a fixed evolutionary algorithm" to "iteratively building optimizers." By using self-invocation to generate diverse heuristic optimizers and selecting the best one based on multi-task utility as the next round's meta-optimizer, MoH breaks free from manually designed evolutionary frameworks and significantly enhances cross-scale generalization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53836e3e338dfd56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d-hgs_3d_half-gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d-hgs_3d_half-gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-HGS: 3D Half-Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.02720](https://arxiv.org/abs/2406.02720)  
 **Code**: [https://lihaolin88.github.io/CVPR-2025-3DHGS](https://lihaolin88.github.io/CVPR-2025-3DHGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Half-Gaussian, Reconstruction Kernel, plug-and-play, Discontinuity, novel view synthesis
+**Keywords**: Half-Gaussian, Reconstruction Kernel, plug-and-play, Discontinuity, novel view synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/3d-hgs_3d_half-gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d-hgs_3d_half-gaussian_splatting/)  
 
 ## TL;DR
 This work proposes the 3D Half-Gaussian (3D-HGS) reconstruction kernel, which splits a 3D Gaussian into two halves using a cutting plane, each having independent opacity. Acting as a **plug-and-play** reconstruction kernel to replace standard Gaussian kernels, it significantly enhances rendering quality at shape and color discontinuities without sacrificing rendering speed, outperforming all SOTA methods on Mip-NeRF360, Tanks & Temples, and Deep Blending.

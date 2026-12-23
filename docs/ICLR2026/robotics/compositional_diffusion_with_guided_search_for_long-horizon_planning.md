@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bc33a3e999cc9ff6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Diffusion with Guided Search for Long-Horizon Planning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bc33a3e999cc9ff6
 **Project Page**: [https://cdgsearch.github.io/](https://cdgsearch.github.io/)  
 **Area**: Long-Horizon Robot Planning / Compositional Diffusion / Inference-Time Search  
 **Keywords**: compositional diffusion, long-horizon planning, mode averaging, guided search, TAMP, inference-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/](https://en.papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/)  
 
 ## TL;DR
 This work embeds "population-based search" directly into the diffusion denoising process. By using iterative resampling for local-to-global message passing and pruning based on likelihoods derived from DDIM inversion, it enables short-range diffusion models to compose long-horizon plans that are both locally feasible and globally coherent. The method generalizes across robot planning, panorama synthesis, and long-video generation.

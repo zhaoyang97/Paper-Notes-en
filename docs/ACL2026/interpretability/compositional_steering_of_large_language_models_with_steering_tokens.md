@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8284bd3a2700a2fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/compositional_steering_of_large_language_models_with_steering_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/compositional_steering_of_large_language_models_with_steering_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Steering of Large Language Models with Steering Tokens
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05062](https://arxiv.org/abs/2601.05062)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Compositional steering, steering tokens, self-distillation, multi-behavior control, zero-shot composition
+**Keywords**: Compositional steering, steering tokens, self-distillation, multi-behavior control, zero-shot composition  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/compositional_steering_of_large_language_models_with_steering_tokens/](https://en.papernotes.org/ACL2026/interpretability/compositional_steering_of_large_language_models_with_steering_tokens/)  
 
 ## TL;DR
 

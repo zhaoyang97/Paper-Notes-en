@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cdfff96f3c29c6dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Free Continual Learning with Null Space Adaptation for Zero-Shot Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cdfff96f3c29c6dc
 **Code**: TBD  
 **Area**: Multimodal VLM / Continual Learning / Parameter-Efficient Fine-Tuning  
 **Keywords**: CLIP, Continual Learning, Zero-Shot Generalization, Null Space, Low-Rank Adaptation, Memory-free  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/](https://en.papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/)  
 
 ## TL;DR
 NuSA-CL extracts the "low-energy null space" of CLIP's current weights via SVD and strictly constrains the low-rank updates of each new task within this null space. After training, updates are merged back into the backbone, achieving continual learning of new tasks with nearly zero loss in original zero-shot capabilities, while maintaining zero storage overhead, zero parameter growth, and zero extra model components.

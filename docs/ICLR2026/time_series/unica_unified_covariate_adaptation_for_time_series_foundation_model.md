@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c4776804f352858
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniCA: Unified Covariate Adaptation for Time Series Foundation Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I8q4MZb4OP](https://openreview.net/forum?id=I8q4MZb4OP)  
 **Code**: https://github.com/hanlu-nju/UniCA  
 **Area**: Time Series Foundation Models / Covariate Adaptation  
-**Keywords**: [Time Series Foundation Models, Covariate Adaptation, Heterogeneous Covariates, Multi-modal Forecasting, Adapter]
+**Keywords**: [Time Series Foundation Models, Covariate Adaptation, Heterogeneous Covariates, Multi-modal Forecasting, Adapter]  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/](https://en.papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/)  
 
 ## TL;DR
 UniCA maps heterogeneous covariates such as categories, images, and text into a unified "implicit time series" representation. It then integrates these via pre-fusion and post-fusion attention modules into a frozen time series foundation model, improving covariate-aware forecasting performance without compromising pre-trained generalization capabilities.

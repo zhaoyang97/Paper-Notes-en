@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 581f3a164e17066b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/connecting_the_dots_training-free_visual_grounding_via_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/connecting_the_dots_training-free_visual_grounding_via_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Connecting the Dots: Training-Free Visual Grounding via Agentic Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19516](https://arxiv.org/abs/2511.19516)  
 **Code**: [https://github.com/loiqy/GroundingAgent](https://github.com/loiqy/GroundingAgent)  
 **Area**: Object Detection
-**Keywords**: Visual Grounding, training-free, Agentic Reasoning, Chain-of-Thought, Open-Vocabulary Detection
+**Keywords**: Visual Grounding, training-free, Agentic Reasoning, Chain-of-Thought, Open-Vocabulary Detection  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/connecting_the_dots_training-free_visual_grounding_via_agent/](https://en.papernotes.org/AAAI2026/object_detection/connecting_the_dots_training-free_visual_grounding_via_agent/)  
 
 ## TL;DR
 This paper proposes GroundingAgent, a visual grounding framework that requires no task-specific fine-tuning. By composing pretrained open-vocabulary detectors (YOLO World), an MLLM (Llama-3.2-11B-Vision), and an LLM (DeepSeek-V3) into a structured iterative reasoning pipeline, the method achieves a zero-shot average accuracy of 65.1% on RefCOCO/+/g, substantially outperforming prior zero-shot approaches.

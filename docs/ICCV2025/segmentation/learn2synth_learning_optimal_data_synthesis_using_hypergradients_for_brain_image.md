@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29e7b4b4b84f5f15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn2Synth: Learning Optimal Data Synthesis Using Hypergradients for Brain Image Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.16719](https://arxiv.org/abs/2411.16719)  
 **Code**: [https://github.com/HuXiaoling/Learn2Synth](https://github.com/HuXiaoling/Learn2Synth)  
 **Area**: Image Segmentation
-**Keywords**: Domain Randomization, Hypergradients, Synthetic Data Augmentation, Brain Image Segmentation, Domain Generalization
+**Keywords**: Domain Randomization, Hypergradients, Synthetic Data Augmentation, Brain Image Segmentation, Domain Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/](https://en.papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/)  
 
 ## TL;DR
 This paper proposes Learn2Synth, a training framework that leverages hypergradients to learn optimal synthetic data augmentation parameters, enabling segmentation networks trained exclusively on synthetic data to achieve peak performance on real data. The framework simultaneously attains high in-domain accuracy and strong out-of-domain generalization, outperforming both SynthSeg and supervised learning baselines on brain MRI segmentation tasks.

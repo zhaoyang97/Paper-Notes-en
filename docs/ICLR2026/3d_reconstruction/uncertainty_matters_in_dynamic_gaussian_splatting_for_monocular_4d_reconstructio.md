@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15be139a970e3e13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/uncertainty_matters_in_dynamic_gaussian_splatting_for_monocular_4d_reconstructio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/uncertainty_matters_in_dynamic_gaussian_splatting_for_monocular_4d_reconstructio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Matters in Dynamic Gaussian Splatting for Monocular 4D Reconstruction
 
 **Conference**: ICLR2026  
 **arXiv**: [2510.12768](https://arxiv.org/abs/2510.12768)  
 **Code**: [tamu-visual-ai/usplat4d](https://tamu-visual-ai.github.io/usplat4d/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Gaussian Splatting, uncertainty estimation, 4D Reconstruction, Monocular, novel view synthesis
+**Keywords**: Dynamic Gaussian Splatting, uncertainty estimation, 4D Reconstruction, Monocular, novel view synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/uncertainty_matters_in_dynamic_gaussian_splatting_for_monocular_4d_reconstructio/](https://en.papernotes.org/ICLR2026/3d_reconstruction/uncertainty_matters_in_dynamic_gaussian_splatting_for_monocular_4d_reconstructio/)  
 
 ## TL;DR
 

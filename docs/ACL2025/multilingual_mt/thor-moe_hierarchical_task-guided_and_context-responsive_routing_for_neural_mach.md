@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f74f7f977c0bd8bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/thor-moe_hierarchical_task-guided_and_context-responsive_routing_for_neural_mach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/thor-moe_hierarchical_task-guided_and_context-responsive_routing_for_neural_mach/) for clean math rendering, diagrams, and cross-venue search.
+
 # THOR-MoE: Hierarchical Task-Guided and Context-Responsive Routing for Neural Machine Translation
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: f74f7f977c0bd8bb
 **Authors**: Yunlong Liang, Fandong Meng, Jie Zhou (Tencent WeChat AI)  
 **Code**: Not publicly available  
 **Area**: Multilingual Translation  
-**Keywords**: Mixture-of-Experts, Neural Machine Translation, Hierarchical Routing, Context-Aware Routing, Multi-Domain Translation, Multilingual Translation
+**Keywords**: Mixture-of-Experts, Neural Machine Translation, Hierarchical Routing, Context-Aware Routing, Multi-Domain Translation, Multilingual Translation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/thor-moe_hierarchical_task-guided_and_context-responsive_routing_for_neural_mach/](https://en.papernotes.org/ACL2025/multilingual_mt/thor-moe_hierarchical_task-guided_and_context-responsive_routing_for_neural_mach/)  
 
 ## TL;DR
 

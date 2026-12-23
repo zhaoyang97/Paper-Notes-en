@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6585ea8684778ac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/entropy-uid_a_method_for_optimizing_information_density/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/entropy-uid_a_method_for_optimizing_information_density/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy-UID: A Method for Optimizing Information Density
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14366](https://arxiv.org/abs/2502.14366)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Information Entropy, Uniform Information Density (UID), Decoding Strategy, Token Selection, GPT-2
+**Keywords**: Information Entropy, Uniform Information Density (UID), Decoding Strategy, Token Selection, GPT-2  
+**Web**: [https://en.papernotes.org/ACL2025/others/entropy-uid_a_method_for_optimizing_information_density/](https://en.papernotes.org/ACL2025/others/entropy-uid_a_method_for_optimizing_information_density/)  
 
 ## TL;DR
 

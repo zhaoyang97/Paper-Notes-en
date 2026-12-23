@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3aa6bd2765ea87f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Conformal Prediction with Adversarial Semi-bandit Feedback via Regret Minimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RMWcdp5IUy](https://openreview.net/forum?id=RMWcdp5IUy)  
 **Code**: TBD  
 **Area**: Learning Theory / Online Learning / Conformal Prediction  
-**Keywords**: Online conformal prediction, adversarial semi-bandit feedback, EXP3.P, regret minimization, long-term coverage guarantee
+**Keywords**: Online conformal prediction, adversarial semi-bandit feedback, EXP3.P, regret minimization, long-term coverage guarantee  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/](https://en.papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/)  
 
 ## TL;DR
 This paper reformulates the online conformal prediction problem—where the true label is revealed only if it falls within the prediction set—as an adversarial multi-armed bandit problem by treating threshold candidates as arms. By designing a specialized loss function that explicitly links regret to the miscoverage rate and adapting the EXP3.P algorithm into OCP-Unlock+, the authors provide the first long-term coverage guarantee under adversarial data streams without relying on i.i.d. assumptions.

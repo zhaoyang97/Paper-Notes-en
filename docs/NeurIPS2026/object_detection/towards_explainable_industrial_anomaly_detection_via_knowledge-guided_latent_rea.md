@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Explainable Industrial Anomaly Detection via Knowledge-Guided Latent Reasoning
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=aMYVuzvH3g](https://openreview.net/forum?id=aMYVuzvH3g)  
 **Code**: [https://github.com/chenpeng052/Reason-IAD](https://github.com/chenpeng052/Reason-IAD)  
 **Area**: Object Detection  
-**Keywords**: industrial anomaly detection, latent reasoning, knowledge retrieval, entropy-guided reward, multimodal large language models
+**Keywords**: industrial anomaly detection, latent reasoning, knowledge retrieval, entropy-guided reward, multimodal large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/](https://en.papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/)  
 
 ## TL;DR
 To address the lack of domain-specific defect knowledge and the inefficiency of explicit reasoning chains in general-domain MLLMs, this paper proposes Reason-IAD—the first training-free test-time latent reasoning framework that incorporates retrieval-augmented priors and iteratively optimizes latent think tokens and dynamic visual evidence injection via entropy-based policy gradients.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6775ed3f7f70f9d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wavelet-Driven 3D Anomaly Detection under Pose-Agnostic and Sparse-View
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Wavelet-Driven_3D_Anomaly_Detection_under_Pose_Agnostic_and_Sparse-View_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Pose-agnostic Anomaly Detection, Sparse-View, Wavelet Transform, 3D Gaussian Splatting, Frequency Domain Localization
+**Keywords**: Pose-agnostic Anomaly Detection, Sparse-View, Wavelet Transform, 3D Gaussian Splatting, Frequency Domain Localization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/](https://en.papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/)  
 
 ## TL;DR
 Addressing the issues of overfitting and pose misalignment in Pose-Agnostic Anomaly Detection (PAD) due to insufficient observations in sparse-view scenarios, this paper proposes Wave-Pose3D. The method migrates 3D Gaussian reconstruction, pose estimation, and anomaly scoring into the wavelet frequency domain, utilizing low frequencies for global structure and high frequencies for details. SOTA performance is achieved under 10% and 20% sparse-view conditions.

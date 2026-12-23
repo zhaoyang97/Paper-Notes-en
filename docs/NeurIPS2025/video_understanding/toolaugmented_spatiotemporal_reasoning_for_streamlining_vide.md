@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 382a8ad43b691aa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/toolaugmented_spatiotemporal_reasoning_for_streamlining_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/toolaugmented_spatiotemporal_reasoning_for_streamlining_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tool-Augmented Spatiotemporal Reasoning for Streamlining Video Question Answering Task
 
 **Conference**: NeurIPS2025
 **arXiv**: [2512.10359](https://arxiv.org/abs/2512.10359)  
 **Code**: [GitHub](https://github.com/fansunqi/VideoTool)  
 **Area**: Video Understanding / Multimodal Reasoning
-**Keywords**: [VideoQA, tool-augmented LLM, spatiotemporal reasoning, agentic framework, video toolkit]
+**Keywords**: [VideoQA, tool-augmented LLM, spatiotemporal reasoning, agentic framework, video toolkit]  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/toolaugmented_spatiotemporal_reasoning_for_streamlining_vide/](https://en.papernotes.org/NeurIPS2025/video_understanding/toolaugmented_spatiotemporal_reasoning_for_streamlining_vide/)  
 
 ## TL;DR
 

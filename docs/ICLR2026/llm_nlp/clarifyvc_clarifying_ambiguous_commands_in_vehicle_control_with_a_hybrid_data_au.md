@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6befb47dea9896f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClarifyVC: Clarifying Ambiguous Commands in Vehicle Control with a Hybrid Data Augmentation Pipeline
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=afO3vnSNsS](https://openreview.net/forum?id=afO3vnSNsS)  
 **Code**: https://anonymous.4open.science/r/ClarifyVC  
 **Area**: LLM (Other)  
-**Keywords**: Ambiguity Clarification, Vehicle Control, Function Calling, Multi-turn Dialogue, Data Augmentation
+**Keywords**: Ambiguity Clarification, Vehicle Control, Function Calling, Multi-turn Dialogue, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/](https://en.papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/)  
 
 ## TL;DR
 ClarifyVC employs an agent-orchestrated four-stage data augmentation pipeline to "grow" a large volume of ambiguity-rich and protocol-compliant single/multi-turn dialogues from 20,000 real in-vehicle commands. Accompanied by a three-tier evaluation protocol and a Data Quality Score (DQS), fine-tuning on this data improves parsing accuracy by ~15%, ambiguity resolution by ~20%, and achieves 98% protocol compliance for in-vehicle voice commands.

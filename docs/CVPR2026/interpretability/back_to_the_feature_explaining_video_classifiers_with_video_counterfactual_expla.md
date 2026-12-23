@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3309c51926365328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/back_to_the_feature_explaining_video_classifiers_with_video_counterfactual_expla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/back_to_the_feature_explaining_video_classifiers_with_video_counterfactual_expla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Back to the Feature: Explaining Video Classifiers with Video Counterfactual Explanations
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3309c51926365328
 **Code**: https://bttf.visurg.ai (Project page with code)  
 **Area**: Interpretability / Video Understanding  
 **Keywords**: Counterfactual Explanation, Video Classifier, I2V Diffusion Model, Spatiotemporal Feature Editing, Model Auditing  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/back_to_the_feature_explaining_video_classifiers_with_video_counterfactual_expla/](https://en.papernotes.org/CVPR2026/interpretability/back_to_the_feature_explaining_video_classifiers_with_video_counterfactual_expla/)  
 
 ## TL;DR
 This paper proposes BTTF, a pure optimization framework that uses Image-to-Video diffusion models to generate Counterfactual Explanations (CFE) for **video classifiers**. By optimizing the initial noise latent variable solely based on the gradients of the target classifier—first anchoring the search via "inversion" near the original video and then optimizing toward the target category—it generates a "parallel video" that is most similar to the original yet classified as another category, revealing the spatiotemporal features the model relies on for decision-making.

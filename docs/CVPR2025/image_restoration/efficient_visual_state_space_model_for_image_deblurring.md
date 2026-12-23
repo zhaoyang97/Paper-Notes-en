@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 206d15116215d788
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/efficient_visual_state_space_model_for_image_deblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/efficient_visual_state_space_model_for_image_deblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Visual State Space Model for Image Deblurring
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.14343](https://arxiv.org/abs/2405.14343)  
 **Code**: [https://github.com/kkkls/EVSSM](https://github.com/kkkls/EVSSM)  
 **Area**: Image Restoration  
-**Keywords**: Image Deblurring, State Space Model, Mamba, Frequency-domain FFN, Geometric Transformation Scan
+**Keywords**: Image Deblurring, State Space Model, Mamba, Frequency-domain FFN, Geometric Transformation Scan  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/efficient_visual_state_space_model_for_image_deblurring/](https://en.papernotes.org/CVPR2025/image_restoration/efficient_visual_state_space_model_for_image_deblurring/)  
 
 ## TL;DR
 

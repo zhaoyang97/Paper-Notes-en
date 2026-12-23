@@ -12,6 +12,9 @@ tags:
 content_hash: c8c9253d89910998
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
 
 **Conference**: AAAI 2027 (acceptance stated by the authors in the preprint; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: c8c9253d89910998
 **Code**: [https://github.com/dreamkeeperhu/Pass-Critic](https://github.com/dreamkeeperhu/Pass-Critic)  
 **Area**: Robotics  
 **Keywords**: vision-language-action policy, robot manipulation, phase semantics, test-time selection, Dual Memory  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/](https://en.papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/)  
 
 ## TL;DR
 

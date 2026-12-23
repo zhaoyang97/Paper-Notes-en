@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c042358d507492a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgilePruner: An Empirical Study of Attention and Diversity for Adaptive Visual Token Pruning in LVLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01236](https://arxiv.org/abs/2603.01236)  
 **Code**: [https://cvsp-lab.github.io/AgilePruner](https://cvsp-lab.github.io/AgilePruner)  
 **Area**: Model Compression  
-**Keywords**: visual token pruning, attention, diversity, hallucination, adaptive pruning
+**Keywords**: visual token pruning, attention, diversity, hallucination, adaptive pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/](https://en.papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/)  
 
 ## TL;DR
 Through a systematic empirical analysis using erank (effective rank) and attention entropy, this study reveals the complementary characteristics of attention-based and diversity-based methods in visual token pruning—attention methods suppress hallucinations but have limited coverage, while diversity methods offer comprehensive coverage but are prone to introducing hallucinations. Based on these findings, AgilePruner is proposed to adaptively switch pruning strategies according to image complexity, demonstrating robust performance across 9 benchmarks.

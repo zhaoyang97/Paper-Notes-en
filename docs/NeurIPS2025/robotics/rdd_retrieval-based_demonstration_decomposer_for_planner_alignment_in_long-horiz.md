@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81f0de552995d917
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/rdd_retrieval-based_demonstration_decomposer_for_planner_alignment_in_long-horiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/rdd_retrieval-based_demonstration_decomposer_for_planner_alignment_in_long-horiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.14968](https://arxiv.org/abs/2510.14968)  
 **Code**: [rdd-neurips.github.io](https://rdd-neurips.github.io)  
 **Area**: Robotics
-**Keywords**: Hierarchical VLA, Task Decomposition, Retrieval-Based Alignment, Dynamic Programming, Long-Horizon Manipulation
+**Keywords**: Hierarchical VLA, Task Decomposition, Retrieval-Based Alignment, Dynamic Programming, Long-Horizon Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/rdd_retrieval-based_demonstration_decomposer_for_planner_alignment_in_long-horiz/](https://en.papernotes.org/NeurIPS2025/robotics/rdd_retrieval-based_demonstration_decomposer_for_planner_alignment_in_long-horiz/)  
 
 ## TL;DR
 

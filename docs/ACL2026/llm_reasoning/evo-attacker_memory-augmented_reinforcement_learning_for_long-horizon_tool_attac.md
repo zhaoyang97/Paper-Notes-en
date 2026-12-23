@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3439ccefb216e720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evo-Attacker: Memory-Augmented Reinforcement Learning for Long-Horizon Tool Attacks on LLM-MAS
 
 **Conference**: ACL2026  
 **arXiv**: [2605.25389](https://arxiv.org/abs/2605.25389)  
 **Code**: No public code link found in cache  
 **Area**: LLM Security / Multi-Agent Systems / Tool-Calling Robustness  
-**Keywords**: LLM-MAS, tool attack, attack memory, GRPO, red-teaming
+**Keywords**: LLM-MAS, tool attack, attack memory, GRPO, red-teaming  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/](https://en.papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/)  
 
 ## TL;DR
 This paper proposes Evo-Attacker, which models tool return tampering for LLM multi-agent systems (LLM-MAS) as a long-horizon reinforcement learning problem with dynamic attack memory. It optimizes retrieval, reflection, and modification decisions using Attack-Flow GRPO, significantly reducing system success rates across multiple architectures and task benchmarks.

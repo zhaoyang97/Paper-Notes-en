@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd55eeada1e46c5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RT-Lynx: Putting the GEMM Sparsity In a Right Way for Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26632](https://arxiv.org/abs/2605.26632)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Diffusion Model Acceleration / N:M Sparsity / CUDA Kernel  
-**Keywords**: Activation Sparsity, 2:4 Semi-structured Sparsity, DiT Inference Acceleration, LoRA Error Compensation, Sparse Tensor Core
+**Keywords**: Activation Sparsity, 2:4 Semi-structured Sparsity, DiT Inference Acceleration, LoRA Error Compensation, Sparse Tensor Core  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/](https://en.papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/)  
 
 ## TL;DR
 Authors find that DiT **activations** are more naturally sparse than **weights** (only 5–10% of channels per token are activated). They migrate 2:4 semi-structured sparsity from the weight side to the activation side, utilizing norm scaling, LoRA residual compensation, and selective layer skipping to recover quality. A fused CUDA pipeline for "Online Top-K + Sparse GEMM" is implemented, achieving an average 1.55× speedup for linear layers on Qwen-Image / FLUX / Z-Image without FID/IR degradation.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ccb4cf7da00d8bb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coupling Liquid Time-Constant Encoders with Modern Hopfield Memory
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Swain_Coupling_Liquid_Time-Constant_Encoders_with_Modern_Hopfield_Memory_CVPR_2026_paper.html)  
 **Code**: None (Authors state it will be open-sourced after publication)  
 **Area**: Neural Architecture / Time-series Modeling  
-**Keywords**: Liquid Neural Networks, Continuous-time, Modern Hopfield, Associative Memory, Loss Surface
+**Keywords**: Liquid Neural Networks, Continuous-time, Modern Hopfield, Associative Memory, Loss Surface  
+**Web**: [https://en.papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/](https://en.papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/)  
 
 ## TL;DR
 This work attaches an external Modern Hopfield associative memory module to Liquid Time-Constant (LTC) networks to decouple "real-time encoding" from "long-term memory" within a single hidden state. It theoretically demonstrates that this coupling maintains bounded stability while contracting upstream gradients and depressing the Hessian trace, smoothing the training surface and yielding an average accuracy gain of 2.3% across six time-series benchmarks.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b054604bb0b11c90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Token Alignment for Large Language Model Fusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17276](https://arxiv.org/abs/2509.17276)  
 **Code**: [runjia.tech/neurips_pta-llm](https://runjia.tech/neurips_pta-llm)  
 **Area**: Interpretability
-**Keywords**: Optimal Transport, Sinkhorn Algorithm, Probabilistic Token Alignment, Logit Fusion, Cross-Architecture Model Fusion, Knowledge Fusion
+**Keywords**: Optimal Transport, Sinkhorn Algorithm, Probabilistic Token Alignment, Logit Fusion, Cross-Architecture Model Fusion, Knowledge Fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/](https://en.papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/)  
 
 ## TL;DR
 This work reformulates the token alignment problem in LLM fusion as an Optimal Transport (OT) problem, replacing traditional hard mappings with soft probabilistic alignment via dynamic token pairing and the Sinkhorn algorithm. On 78 tasks across 6 benchmarks, PTA-LLM achieves an average improvement of +1.72% over FuseLLM, while substantially mitigating performance degradation on challenging tasks (from −13.04% to −4.07%).

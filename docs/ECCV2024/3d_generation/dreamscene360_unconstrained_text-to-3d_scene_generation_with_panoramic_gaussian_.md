@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c244cc50e55c791
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/dreamscene360_unconstrained_text-to-3d_scene_generation_with_panoramic_gaussian_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/dreamscene360_unconstrained_text-to-3d_scene_generation_with_panoramic_gaussian_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamScene360: Unconstrained Text-to-3D Scene Generation with Panoramic Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.06903](https://arxiv.org/abs/2404.06903)  
 **Code**: [https://github.com/dreamscene360/dreamscene360](https://github.com/dreamscene360/dreamscene360)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D Generation, Panorama Images, 3D Gaussian Splatting, Scene Generation, Diffusion Models
+**Keywords**: Text-to-3D Generation, Panorama Images, 3D Gaussian Splatting, Scene Generation, Diffusion Models  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/dreamscene360_unconstrained_text-to-3d_scene_generation_with_panoramic_gaussian_/](https://en.papernotes.org/ECCV2024/3d_generation/dreamscene360_unconstrained_text-to-3d_scene_generation_with_panoramic_gaussian_/)  
 
 ## TL;DR
 

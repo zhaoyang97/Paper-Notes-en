@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c68e937887c8ccc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # TCFG: Tangential Damping Classifier-Free Guidance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18137](https://arxiv.org/abs/2503.18137)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Classifier-Free Guidance, Manifold Hypothesis, Singular Value Decomposition, Diffusion Model Sampling, Tangential Component
+**Keywords**: Classifier-Free Guidance, Manifold Hypothesis, Singular Value Decomposition, Diffusion Model Sampling, Tangential Component  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/](https://en.papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/)  
 
 ## TL;DR
 From the perspective of data manifold geometry, this work utilizes SVD to remove the unaligned tangential component in the unconditional score relative to the conditional score, improving CFG sampling quality with minimal computational overhead. It consistently reduces FID across SD1.5, SDXL, SD3, and DiT.

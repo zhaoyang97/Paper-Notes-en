@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7de6c54790a2a69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2601.22443](https://arxiv.org/abs/2601.22443)  
 **Code**: TBD  
 **Area**: Image Generation / Diffusion Models / Inverse Problem Solving  
-**Keywords**: Diffusion Priors, Inverse Problems, Weak Priors, Bayesian Inference, Latent Noise Optimization
+**Keywords**: Diffusion Priors, Inverse Problems, Weak Priors, Bayesian Inference, Latent Noise Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/](https://en.papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/)  
 
 ## TL;DR
 The paper discovers that diffusion model priors with low fidelity or domain mismatch can still achieve robust performance in information-rich inverse problems. This seemingly contradictory phenomenon is explained through Bayesian consistency theory and local correlation analysis, providing explicit conditions for when weak priors remain effective.

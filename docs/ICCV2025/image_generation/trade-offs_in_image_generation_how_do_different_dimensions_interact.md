@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f067d04f809ad4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trade-offs in Image Generation: How Do Different Dimensions Interact?
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22100](https://arxiv.org/abs/2507.22100)  
 **Code**: [https://github.com/fesvhtr/TRIG](https://github.com/fesvhtr/TRIG)  
 **Area**: Image Generation
-**Keywords**: Image generation evaluation, trade-off analysis, multi-dimensional benchmark, VLM-as-Judge, text-to-image
+**Keywords**: Image generation evaluation, trade-off analysis, multi-dimensional benchmark, VLM-as-Judge, text-to-image  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/](https://en.papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/)  
 
 ## TL;DR
 

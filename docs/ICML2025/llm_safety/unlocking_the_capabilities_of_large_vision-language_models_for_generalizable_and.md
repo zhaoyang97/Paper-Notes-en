@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 000a30566e1c53b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/unlocking_the_capabilities_of_large_vision-language_models_for_generalizable_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/unlocking_the_capabilities_of_large_vision-language_models_for_generalizable_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Capabilities of Large Vision-Language Models for Generalizable and Explainable Deepfake Detection
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.14853](https://arxiv.org/abs/2503.14853)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Deepfake detection, Large Vision-Language Models, Knowledge-guided, forgery detection, explainability
+**Keywords**: Deepfake detection, Large Vision-Language Models, Knowledge-guided, forgery detection, explainability  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/unlocking_the_capabilities_of_large_vision-language_models_for_generalizable_and/](https://en.papernotes.org/ICML2025/llm_safety/unlocking_the_capabilities_of_large_vision-language_models_for_generalizable_and/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4719097d0f348ebb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLAP: Isolating Content from Style through Contrastive Learning with Augmented Prompts
 
 **Conference**: ECCV2024  
 **arXiv**: [2311.16445](https://arxiv.org/abs/2311.16445)  
 **Code**: [YichaoCai1/CLAP](https://github.com/YichaoCai1/CLAP)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Content-Style Disentanglement, Contrastive Learning, Text Augmentation, Causal Representation Learning
+**Keywords**: CLIP, Content-Style Disentanglement, Contrastive Learning, Text Augmentation, Causal Representation Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/](https://en.papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5eed95d6e416b97e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/how_far_ahead_do_llms_plan_uncovering_the_latent_horizon_in_chain-of-thought_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/how_far_ahead_do_llms_plan_uncovering_the_latent_horizon_in_chain-of-thought_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far Ahead Do LLMs Plan? Uncovering the Latent Horizon in Chain-of-Thought Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02103](https://arxiv.org/abs/2602.02103)  
 **Code**: https://github.com/lxucs/tele-lens (Available)  
 **Area**: LLM Reasoning / CoT Interpretability  
-**Keywords**: Chain-of-Thought, Latent State Probes, Planning Horizon, Uncertainty Estimation, CoT Bypass
+**Keywords**: Chain-of-Thought, Latent State Probes, Planning Horizon, Uncertainty Estimation, CoT Bypass  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/how_far_ahead_do_llms_plan_uncovering_the_latent_horizon_in_chain-of-thought_rea/](https://en.papernotes.org/ICML2026/llm_reasoning/how_far_ahead_do_llms_plan_uncovering_the_latent_horizon_in_chain-of-thought_rea/)  
 
 ## TL;DR
 This paper systematically measures the predictive power of LLM latent states regarding "future reasoning" across 12 cross-domain tasks using a low-rank adapter probe called Tele-Lens. The study reveals that internal LLM planning is **myopic**—it precisely locks onto answers only at the end of the CoT. Based on this, the "Wooden Barrel Principle" is proposed, using uncertainty at sparse pivot positions to represent the entire CoT, significantly improving uncertainty calibration and enabling a 16% CoT bypass.

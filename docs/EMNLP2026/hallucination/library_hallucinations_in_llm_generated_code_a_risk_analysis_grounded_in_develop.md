@@ -15,13 +15,17 @@ date: 2026-11-04
 content_hash: 7e2b8fd728477290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/) for clean math rendering, diagrams, and cross-venue search.
+
 # Library Hallucinations in LLM-Generated Code: A Risk Analysis Grounded in Developer Queries
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.78/)  
 **Code**: [https://github.com/itsluketwist/realistic-library-hallucinations](https://github.com/itsluketwist/realistic-library-hallucinations)  
 **Area**: Hallucination Detection  
-**Keywords**: Library Hallucinations, Code Generation, Prompt Variation, Supply Chain Vulnerability, Hallucination Benchmark
+**Keywords**: Library Hallucinations, Code Generation, Prompt Variation, Supply Chain Vulnerability, Hallucination Benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/](https://en.papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/)  
 
 ## TL;DR
 This paper presents the first systematic study of how realistic developer prompt variations (natural language descriptors and controlled user typos/fabrications) trigger library name and member hallucinations in LLM-generated code, revealing alarming vulnerabilities to temporal constraints and typos, and introducing LIBHALLUBENCH for reproducible evaluation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5475b69f224525b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instance-Specific Test-Time Training for Speech Editing in the Wild
 
 **Conference**: NeurIPS 2025 (Workshop on GenProCC)
 **arXiv**: [2506.13295](https://arxiv.org/abs/2506.13295)  
 **Code**: To be confirmed  
 **Area**: Speech Processing / Speech Editing
-**Keywords**: speech editing, test-time training, bandwidth discontinuity, phoneme prediction, in-the-wild adaptation
+**Keywords**: speech editing, test-time training, bandwidth discontinuity, phoneme prediction, in-the-wild adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/](https://en.papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/)  
 
 ## TL;DR
 This paper proposes an instance-specific test-time training (TTT) method for in-the-wild speech editing. Prior to inference, the model is fine-tuned at the instance level using direct supervision from the acoustic features of unedited regions, and indirect supervision over edited regions via duration constraints and a phoneme prediction auxiliary loss. This approach effectively mitigates bandwidth discontinuity at editing boundaries, supports precise speaking-rate control through mask length adjustment, and surpasses existing systems on both objective and subjective metrics on an in-the-wild benchmark.

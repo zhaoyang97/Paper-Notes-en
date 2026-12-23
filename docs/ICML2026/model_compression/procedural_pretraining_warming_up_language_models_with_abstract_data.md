@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66216515dc22320f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Procedural Pretraining: Warming Up Language Models with Abstract Data
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21725](https://arxiv.org/abs/2601.21725)  
 **Code**: Yes  
 **Area**: LLM Pretraining / Data-centric AI  
-**Keywords**: Procedural data, Warm-up pretraining, Algorithmic skills, Formal languages, Data efficiency
+**Keywords**: Procedural data, Warm-up pretraining, Algorithmic skills, Formal languages, Data efficiency  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/](https://en.papernotes.org/ICML2026/model_compression/procedural_pretraining_warming_up_language_models_with_abstract_data/)  
 
 ## TL;DR
 Injecting a lightweight "procedural data" warm-up (formal languages, stacks, cellular automata, etc.) before standard language/code/math pretraining consistently improves downstream performance with only 0.1–0.3% additional tokens. This strategy enables models to replicate the same loss using only 55–86% of the original data, representing a pretraining strategy that decouples "reasoning scaffolds" from "knowledge."

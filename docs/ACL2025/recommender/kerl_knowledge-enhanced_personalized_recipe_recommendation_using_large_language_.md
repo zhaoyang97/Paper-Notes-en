@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c020f38d9339676
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # KERL: Knowledge-Enhanced Personalized Recipe Recommendation using Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.14629](https://arxiv.org/abs/2505.14629)  
 **Code**: [https://github.com/mohbattharani/KERL](https://github.com/mohbattharani/KERL)  
 **Area**: Recommendation Systems / Knowledge Graphs  
-**Keywords**: Recipe Recommendation, Knowledge Graphs, LLM Fine-tuning, Multi-LoRA, Nutrition Generation
+**Keywords**: Recipe Recommendation, Knowledge Graphs, LLM Fine-tuning, Multi-LoRA, Nutrition Generation  
+**Web**: [https://en.papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/](https://en.papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/)  
 
 ## TL;DR
 Proposes KERL, a unified food recommendation system that combines the FoodKG knowledge graph with Multi-LoRA fine-tuning of Phi-3-mini. It accomplishes three functions: personalized recipe recommendation (F1=0.973), recipe generation, and micronutrient estimation, performance-wise significantly outperforming baseline LLMs and traditional embedding methods.

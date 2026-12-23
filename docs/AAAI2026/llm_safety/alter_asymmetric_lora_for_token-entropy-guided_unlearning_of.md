@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55eae0df5b50db95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALTER: Asymmetric LoRA for Token-Entropy-Guided Unlearning of LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.01792v1](https://arxiv.org/abs/2603.01792v1)  
 **Code**: [https://github.com/MastrOrigami/ALTER.git](https://github.com/MastrOrigami/ALTER.git)  
 **Area**: Model Compression
-**Keywords**: Machine Unlearning, Asymmetric LoRA, Token Entropy, Parameter Isolation, Knowledge Decoupling
+**Keywords**: Machine Unlearning, Asymmetric LoRA, Token Entropy, Parameter Isolation, Knowledge Decoupling  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/](https://en.papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/)  
 
 ## TL;DR
 

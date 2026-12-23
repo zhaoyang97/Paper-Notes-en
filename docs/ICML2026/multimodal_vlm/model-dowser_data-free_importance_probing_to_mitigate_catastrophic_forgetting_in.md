@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 124c5e8642120937
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model-Dowser: Data-Free Importance Probing to Mitigate Catastrophic Forgetting in Multimodal Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04509](https://arxiv.org/abs/2602.04509)  
 **Code**: None  
 **Area**: Multimodal VLM / Continual Learning / Sparse Fine-tuning  
-**Keywords**: MLLM, Catastrophic Forgetting, Sparse Fine-tuning, Parameter Importance, Data-Free Probing
+**Keywords**: MLLM, Catastrophic Forgetting, Sparse Fine-tuning, Parameter Importance, Data-Free Probing  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/](https://en.papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/)  
 
 ## TL;DR
 Model-Dowser scores each parameter of an MLLM using a three-factor multiplication of "weight magnitude $\times$ input activation $\times$ output Jacobian." By freezing high-score parameters and updating only low-score ones, it enables deep fine-tuning on LLaVA/NVILA that masters downstream tasks while preserving pre-trained knowledge, consistently outperforming SPIDER and ModelTailor on H-score.

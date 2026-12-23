@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6b0ebcb9b03570dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/model_predictive_adversarial_imitation_learning_for_planning_from_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/model_predictive_adversarial_imitation_learning_for_planning_from_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Predictive Adversarial Imitation Learning for Planning from Observation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6b0ebcb9b03570dd
 **Code**: None  
 **Area**: Imitation Learning / Robotic Planning  
 **Keywords**: Adversarial Imitation Learning, Model Predictive Control, Inverse Reinforcement Learning, Learning-from-Observation, MPPI  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/model_predictive_adversarial_imitation_learning_for_planning_from_observation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/model_predictive_adversarial_imitation_learning_for_planning_from_observation/)  
 
 ## TL;DR
 The authors propose MPAIL (Model Predictive Adversarial Imitation Learning), which embeds an MPPI planner into the adversarial imitation learning loop. This represents the first end-to-end Planning-from-Observation framework that significantly outperforms policy-based AIL methods in generalization, robustness, interpretability, and sample efficiency, while successfully deploying in real-world robot navigation from a single observation-only demonstration.

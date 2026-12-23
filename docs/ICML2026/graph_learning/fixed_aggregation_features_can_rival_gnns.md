@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b0207e4dabe115a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fixed Aggregation Features Can Rival GNNs
 
 **Conference**: ICML2026  
 **arXiv**: [2601.19449](https://arxiv.org/abs/2601.19449)  
 **Code**: Not disclosed  
 **Area**: Graph Learning / GNN / Tabular Learning  
-**Keywords**: Fixed Aggregation, Multi-hop Feature Concatenation, Kolmogorov-Arnold, MLP baseline, Node Classification
+**Keywords**: Fixed Aggregation, Multi-hop Feature Concatenation, Kolmogorov-Arnold, MLP baseline, Node Classification  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/](https://en.papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/)  
 
 ## TL;DR
 The paper proposes Fixed Aggregation Features (FAF): multi-hop neighborhoods are compressed into tabular features using **non-trainable** aggregation operators like mean/sum/max/min/std and fed into an MLP. On 12 out of 14 node classification benchmarks, it matches or outperforms fine-tuned GCN/GAT/GraphSAGE and even Graph Transformers, systematically questioning the necessity of trainable neighborhood aggregation in GNNs.

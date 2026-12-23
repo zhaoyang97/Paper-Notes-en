@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d841d2bbf349837e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/saliency-r1_enforcing_interpretable_and_faithful_vision-language_reasoning_via_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/saliency-r1_enforcing_interpretable_and_faithful_vision-language_reasoning_via_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saliency-R1: Enforcing Interpretable and Faithful Vision-language Reasoning via Saliency-map Alignment Reward
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04500](https://arxiv.org/abs/2604.04500)  
 **Code**: [https://github.com/peterant330/Saliency_R1](https://github.com/peterant330/Saliency_R1)  
 **Area**: Object Detection  
-**Keywords**: Vision-Language Models, Saliency Map, GRPO Reinforcement Learning, Interpretable Reasoning, Attention Alignment
+**Keywords**: Vision-Language Models, Saliency Map, GRPO Reinforcement Learning, Interpretable Reasoning, Attention Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/saliency-r1_enforcing_interpretable_and_faithful_vision-language_reasoning_via_s/](https://en.papernotes.org/CVPR2026/object_detection/saliency-r1_enforcing_interpretable_and_faithful_vision-language_reasoning_via_s/)  
 
 ## TL;DR
 

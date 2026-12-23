@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 676229f8883c3a1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/advagent_controllable_blackbox_red-teaming_on_web_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/advagent_controllable_blackbox_red-teaming_on_web_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdvAgent: Controllable Blackbox Red-teaming on Web Agents
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.17401](https://arxiv.org/abs/2410.17401)  
 **Code**: [https://ai-secure.github.io/AdvAgent/](https://ai-secure.github.io/AdvAgent/)  
 **Area**: LLM Agent  
-**Keywords**: Web Agent Safety, Red-teaming, Adversarial Attack, Blackbox Attack, Reinforcement Learning, Prompt Injection, DPO
+**Keywords**: Web Agent Safety, Red-teaming, Adversarial Attack, Blackbox Attack, Reinforcement Learning, Prompt Injection, DPO  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/advagent_controllable_blackbox_red-teaming_on_web_agents/](https://en.papernotes.org/ICML2025/llm_agent/advagent_controllable_blackbox_red-teaming_on_web_agents/)  
 
 ## TL;DR
 

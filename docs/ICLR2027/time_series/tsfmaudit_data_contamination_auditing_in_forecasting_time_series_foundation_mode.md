@@ -14,13 +14,17 @@ content_hash: 523a4dbf18b67159
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.26161](https://arxiv.org/abs/2605.26161)  
 **Code**: [https://github.com/kkevin117/TSFMAudit](https://github.com/kkevin117/TSFMAudit)  
 **Area**: Time Series  
-**Keywords**: time series foundation models, data contamination auditing, probe adaptation dynamics, reference-based debiasing, FP-0 calibration
+**Keywords**: time series foundation models, data contamination auditing, probe adaptation dynamics, reference-based debiasing, FP-0 calibration  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/](https://en.papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/)  
 
 ## TL;DR
 To audit pretraining data contamination in time series foundation models (TSFMs), TSFMAudit measures probe-time adaptation efficiency—fast loss reduction with small backbone parameter displacement—debiased against a suite of reference models without time-series pretraining exposure, consistently outperforming 10 LLM-adapted baselines across 6 TSFMs and 187 datasets.

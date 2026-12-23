@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac5af7eb30231140
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/a_text_is_worth_several_tokens_text_embedding_from_llms_secretly_aligns_well_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/a_text_is_worth_several_tokens_text_embedding_from_llms_secretly_aligns_well_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Text is Worth Several Tokens: Text Embedding from LLMs Secretly Aligns Well with The Key Tokens
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.17378](https://arxiv.org/abs/2406.17378)  
 **Code**: [https://github.com/Arthurizijar/Text_aligns_tokens](https://github.com/Arthurizijar/Text_aligns_tokens)  
 **Area**: NLP / Text Embedding  
-**Keywords**: Text Embedding, LLM, Token Alignment, Sparse Retrieval, Spectral Analysis
+**Keywords**: Text Embedding, LLM, Token Alignment, Sparse Retrieval, Spectral Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/a_text_is_worth_several_tokens_text_embedding_from_llms_secretly_aligns_well_wit/](https://en.papernotes.org/ACL2025/information_retrieval/a_text_is_worth_several_tokens_text_embedding_from_llms_secretly_aligns_well_wit/)  
 
 ## TL;DR
 

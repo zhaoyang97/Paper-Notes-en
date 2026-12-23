@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a1211a47a038745
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/hamiltonian_neural_pde_solvers_through_functional_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/hamiltonian_neural_pde_solvers_through_functional_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hamiltonian Neural PDE Solvers through Functional Approximation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13275](https://arxiv.org/abs/2505.13275)  
 **Code**: [GitHub](https://github.com/anthonyzhou-1/hamiltonian_pdes)  
 **Area**: Scientific Computing / Neural PDE Solvers
-**Keywords**: Hamiltonian mechanics, PDE solving, functional approximation, neural fields, energy conservation
+**Keywords**: Hamiltonian mechanics, PDE solving, functional approximation, neural fields, energy conservation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/hamiltonian_neural_pde_solvers_through_functional_approximation/](https://en.papernotes.org/NeurIPS2025/physics/hamiltonian_neural_pde_solvers_through_functional_approximation/)  
 
 ## TL;DR
 

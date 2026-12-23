@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b068f520aafbe266
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseLoRA: Accelerating LLM Fine-Tuning with Contextual Sparsity
 
 **Conference**: ICML2025  
@@ -22,6 +25,7 @@ content_hash: b068f520aafbe266
 **Code**: [https://z-lab.ai/projects/sparselora](https://z-lab.ai/projects/sparselora)  
 **Area**: Code Intelligence  
 **Keywords**: LoRA, Contextual Sparsity, SVD Sparse Estimator, Fine-Tuning Acceleration, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/](https://en.papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/)  
 
 ## TL;DR
 

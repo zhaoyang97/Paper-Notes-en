@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e27742d20ea4201b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/vmoba_mixture-of-block_attention_for_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/vmoba_mixture-of-block_attention_for_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VMoBA: Mixture-of-Block Attention for Video Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oQaRElUdmh](https://openreview.net/forum?id=oQaRElUdmh)  
 **Code**: https://github.com/KwaiVGI/VMoBA  
 **Area**: Video Generation / Diffusion Models / Sparse Attention  
-**Keywords**: Video Diffusion Models, Sparse Attention, Block Attention, Spatiotemporal Locality, Training Acceleration
+**Keywords**: Video Diffusion Models, Sparse Attention, Block Attention, Spatiotemporal Locality, Training Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/vmoba_mixture-of-block_attention_for_video_diffusion_models/](https://en.papernotes.org/ICLR2026/video_generation/vmoba_mixture-of-block_attention_for_video_diffusion_models/)  
 
 ## TL;DR
 To address the quadratic complexity bottleneck of full attention in Video Diffusion Models (VDMs), VMoBA transforms the text-oriented MoBA block attention into a sparse attention mechanism tailored for video spatiotemporal characteristics. By employing "inter-layer cyclic 1D-2D-3D partitioning + global block selection + threshold-based dynamic block count," it achieves $2.92\times$ FLOPs reduction and $1.48\times$ training acceleration on long sequences ($93\times 576\times 1024$), while maintaining or even improving generation quality compared to full attention.

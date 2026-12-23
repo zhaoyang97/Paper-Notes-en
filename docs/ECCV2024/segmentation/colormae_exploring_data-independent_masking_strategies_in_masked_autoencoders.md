@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 346543b73b7f35d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # ColorMAE: Exploring Data-Independent Masking Strategies in Masked AutoEncoders
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13036](https://arxiv.org/abs/2407.13036)  
 **Code**: [GitHub](https://carloshinojosa.me/project/colormae)  
 **Area**: Self-Supervised Learning / Segmentation  
-**Keywords**: Masked AutoEncoders, Data-Independent Masking, Color Noise, Self-Supervised Pre-training, ViT
+**Keywords**: Masked AutoEncoders, Data-Independent Masking, Color Noise, Self-Supervised Pre-training, ViT  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/](https://en.papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)  
 
 ## TL;DR
 

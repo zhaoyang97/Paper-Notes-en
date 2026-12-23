@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6aad3ad7c8213c5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditScore: Unlocking Online RL for Image Editing via High-Fidelity Reward Modeling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23909](https://arxiv.org/abs/2509.23909)  
 **Code**: [GitHub](https://github.com/VectorSpaceLab/EditScore)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: reward model, Reinforcement Learning, image editing, Online RL, Flow-GRPO
+**Keywords**: reward model, Reinforcement Learning, image editing, Online RL, Flow-GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/](https://en.papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/)  
 
 ## TL;DR
 The authors propose the first systematic "benchmark evaluation → reward model → reinforcement learning training" pipeline for image editing: constructing the EditReward-Bench benchmark, training the EditScore series of reward models (7B-72B, outperforming GPT-5), and successfully applying it to Online RL training to significantly enhance the performance of image editing models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95435ad02a8b2496
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/covrcollaborative_optimization_of_vlms_and_rl_agent_for_visu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/covrcollaborative_optimization_of_vlms_and_rl_agent_for_visu/) for clean math rendering, diagrams, and cross-venue search.
+
 # COVR: Collaborative Optimization of VLMs and RL Agent for Visual-Based Control
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.06122](https://arxiv.org/abs/2601.06122)  
 **Code**: Unavailable (as of 2026-03)  
 **Area**: Multimodal VLM / Agent / Reinforcement Learning
-**Keywords**: VLM-RL collaborative optimization, visual reinforcement learning, knowledge distillation, dynamic data filtering, autonomous driving
+**Keywords**: VLM-RL collaborative optimization, visual reinforcement learning, knowledge distillation, dynamic data filtering, autonomous driving  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/covrcollaborative_optimization_of_vlms_and_rl_agent_for_visu/](https://en.papernotes.org/AAAI2026/llm_agent/covrcollaborative_optimization_of_vlms_and_rl_agent_for_visu/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9dec95db8ea773b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # SENSEI: Semantic Exploration Guided by Foundation Models to Learn Versatile World Models
 
 **Conference**: ICML2025  
 **arXiv**: [2503.01584](https://arxiv.org/abs/2503.01584)  
 **Code**: [Project Page](https://sites.google.com/view/sensei-paper)  
 **Area**: World Models / Intrinsic Exploration  
-**Keywords**: World Models, Intrinsic Motivation, VLM-Guided Exploration, Semantic Reward Distillation, Model-based RL, DreamerV3
+**Keywords**: World Models, Intrinsic Motivation, VLM-Guided Exploration, Semantic Reward Distillation, Model-based RL, DreamerV3  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/](https://en.papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/)  
 
 ## TL;DR
 

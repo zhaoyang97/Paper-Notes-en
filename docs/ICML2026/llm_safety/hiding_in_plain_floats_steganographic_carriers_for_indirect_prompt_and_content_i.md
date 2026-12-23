@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 110f5382408f595e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hiding in Plain Floats: Steganographic Carriers for Indirect Prompt and Content Injection
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08403](https://arxiv.org/abs/2606.08403)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Indirect Prompt Injection, Steganography, Structured Data, Floating-point Carriers, Defense Boundaries
+**Keywords**: Indirect Prompt Injection, Steganography, Structured Data, Floating-point Carriers, Defense Boundaries  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/](https://en.papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/)  
 
 ## TL;DR
 This paper hides malicious instructions within floating-point parameter arrays used for "procedural generation" (encoding bytes into trajectory coordinates using Iterated Function Systems, IFS). This approach ensures that plaintext prompt injection detectors find no suspicious text at either the raw configuration layer or the reconstructed report layer. In 14,400 real-world attack experiments across three commercial LLMs, this method maintained a 94.3% leak attack success rate against the strongest dual-layer text classifier defenses.

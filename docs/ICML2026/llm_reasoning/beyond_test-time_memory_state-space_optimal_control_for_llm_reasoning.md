@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f0affba648970419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/beyond_test-time_memory_state-space_optimal_control_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/beyond_test-time_memory_state-space_optimal_control_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Test-Time Memory: State-Space Optimal Control for LLM Reasoning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: f0affba648970419
 **Code**: https://vita-group.github.io/TTC-Net (Project page)  
 **Area**: LLM Reasoning  
 **Keywords**: Optimal Control, LQR, Test-Time Planning, State-Space Models, Mathematics Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/beyond_test-time_memory_state-space_optimal_control_for_llm_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/beyond_test-time_memory_state-space_optimal_control_for_llm_reasoning/)  
 
 ## TL;DR
 

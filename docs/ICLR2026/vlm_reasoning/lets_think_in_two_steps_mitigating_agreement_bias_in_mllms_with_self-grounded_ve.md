@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 577e062a120cb1c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 577e062a120cb1c9
 **Code**: [Project Homepage](https://github.com/GT-RIPL/SGV)  
 **Area**: Multimodal VLM  
 **Keywords**: mllm-as-verifier, agreement-bias, self-grounded-verification, agent-evaluation, robotics  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/](https://en.papernotes.org/ICLR2026/vlm_reasoning/lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/)  
 
 ## TL;DR
 

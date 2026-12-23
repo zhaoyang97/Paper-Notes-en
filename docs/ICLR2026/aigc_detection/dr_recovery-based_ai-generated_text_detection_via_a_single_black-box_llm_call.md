@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98591446882018c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/) for clean math rendering, diagrams, and cross-venue search.
+
 # D&R: Recovery-based AI-Generated Text Detection via a Single Black-box LLM Call
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FiMZSxo4DO](https://openreview.net/forum?id=FiMZSxo4DO)  
 **Code**: https://github.com/Yuxia-Sun/D-R  
 **Area**: AIGC Detection / AI-Generated Text Detection / Black-box Detection  
-**Keywords**: AI Text Detection, Black-box Detection, Posterior Concentration, Recovery Similarity, Single Call
+**Keywords**: AI Text Detection, Black-box Detection, Posterior Concentration, Recovery Similarity, Single Call  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/](https://en.papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/)  
 
 ## TL;DR
 D&R randomly shuffles the text to be tested within local chunks separated by punctuation (Within-Chunk Shuffling) and calls a black-box LLM only **once** to recover it. It then measures the semantic and structural similarity between the recovered text and the original. AI-generated text is more likely to be "recovered" almost identically, while human-written text remains more dispersed. Feeding this similarity gap into a lightweight classifier enables detection, achieving an AUROC of 0.96 for long texts and 0.87 for short texts, without requiring probability access and using only a single call.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a523022e4567d404
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.10520](https://arxiv.org/abs/2602.10520)  
 **Code**: https://github.com/jonwill8/RLTT.git  
 **Area**: LLM Reasoning / Reinforcement Learning / Looped Transformer  
-**Keywords**: Looped Language Model, Implicit Reasoning, Trajectory-level Credit Assignment, GRPO, Process Reward
+**Keywords**: Looped Language Model, Implicit Reasoning, Trajectory-level Credit Assignment, GRPO, Process Reward  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/](https://en.papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/)  
 
 ## TL;DR
 Aiming at the characteristic of Looped Language Models (LoopLM) iteratively regenerating latent representations $T_{\max}$ times before each token output, this paper proposes RLTT. By modifying the "final-loop-only" strategy gradient in GRPO to "weight each loop's next-token distribution $P^{(t)}$ with $\omega_t$," the method improves the average accuracy of Ouro-2.6B on MATH/AIME/BeyondAIME by +10.9% without external verifiers or additional inference overhead. It also yields spontaneous decreases in training time (-10%) and response lengths.

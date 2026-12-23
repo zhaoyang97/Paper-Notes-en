@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1eb93cfa6a6d1d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_manytomany_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_manytomany_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Study of Many-to-Many Summarization with Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12983](https://arxiv.org/abs/2505.12983)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: many-to-many summarization, multilingual, LLM, instruction tuning, factual consistency
+**Keywords**: many-to-many summarization, multilingual, LLM, instruction tuning, factual consistency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_manytomany_summarization/](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_manytomany_summarization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 9f803c716e2ef983
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/prism_agentic_retrieval_with_llms_for_multi_hop_question_answering_1764/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/prism_agentic_retrieval_with_llms_for_multi_hop_question_answering_1764/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Agentic Retrieval with LLMs for Multi-Hop Question Answering
 
 **Conference**: EMNLP 2026  
 **Paper**: [https://aclanthology.org/2026.emnlp-main.1764/](https://aclanthology.org/2026.emnlp-main.1764/)  
 **Code**: [https://github.com/mahadi-nahid/PRISM](https://github.com/mahadi-nahid/PRISM)  
 **Area**: LLM Reasoning  
-**Keywords**: Multi-Hop Question Answering, Agentic Retrieval, Iterative Refinement, Precision-Recall Balance, Context Optimization
+**Keywords**: Multi-Hop Question Answering, Agentic Retrieval, Iterative Refinement, Precision-Recall Balance, Context Optimization  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/prism_agentic_retrieval_with_llms_for_multi_hop_question_answering_1764/](https://en.papernotes.org/EMNLP2026/llm_reasoning/prism_agentic_retrieval_with_llms_for_multi_hop_question_answering_1764/)  
 
 ## TL;DR
 

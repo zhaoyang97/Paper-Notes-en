@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 7b4a19ef6952ce79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Generalized Geometric Theoretical Framework of Centroid Discriminant Analysis for Linear Classification of Multi-dimensional Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bp9DOHb1mk](https://openreview.net/forum?id=bp9DOHb1mk)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Linear Classifiers / Discriminant Analysis  
-**Keywords**: Geometric Discriminant Analysis, Centroid Discriminant Basis, Linear Classification, Bayesian Optimization, Scalability
+**Keywords**: Geometric Discriminant Analysis, Centroid Discriminant Basis, Linear Classification, Bayesian Optimization, Scalability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/](https://en.papernotes.org/ICLR2026/learning_theory/a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/)  
 
 ## TL;DR
 This paper proposes a unified theoretical framework called Geometric Discriminant Analysis (GDA), which views a class of linear classifiers as a "connection between two class centroids (CDB0) + geometric corrections under different constraints." It proves that MDC and LDA are special cases of this framework. Based on this, a new classifier, CDA, is designed. Starting from CDB0, CDA performs "performance-driven rotations" on a series of 2D planes using Bayesian optimization. This approach reduces training complexity from cubic (LDA/SVM) to quadratic, achieving better performance, scalability, and stability than LDA/SVM/LR across 27 real-world datasets.

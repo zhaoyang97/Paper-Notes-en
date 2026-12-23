@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 077c2700feec127e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # LivePhoto: Real Image Animation with Text-guided Motion Control
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.02928](https://arxiv.org/abs/2312.02928)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/](https://en.papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/)  
 
 ## TL;DR
 

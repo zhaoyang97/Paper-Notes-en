@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 376ee0dea6ee37c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Noise Reduction via Teacher-Guided Dual-Path Audio-Visual Representation Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Semantic_Noise_Reduction_via_Teacher-Guided_Dual-Path_Audio-Visual_Representation_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/wanglg20/TG-DP  
 **Area**: Multimodal VLM / Self-Supervised Representation Learning  
-**Keywords**: Audio-Visual Pre-training, Contrastive Learning, Masked Autoencoder, Self-Distillation, Cross-Modal Retrieval
+**Keywords**: Audio-Visual Pre-training, Contrastive Learning, Masked Autoencoder, Self-Distillation, Cross-Modal Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/](https://en.papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/)  
 
 ## TL;DR
 TG-DP decouples "masked reconstruction" and "contrastive alignment" in audio-visual pre-training into two independent forward passes (each with its own mask ratio). It uses a full-view teacher network to select visible tokens for the contrastive branch and distill global representations, eliminating semantic noise from previous single-pass coupling and achieving SOTA on zero-shot retrieval and linear probing for AudioSet / VGGSound.

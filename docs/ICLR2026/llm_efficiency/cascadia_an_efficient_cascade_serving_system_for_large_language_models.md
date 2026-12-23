@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 600f338fc932d60a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cascadia: An Efficient Cascade Serving System for Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wkrWbrHTJQ](https://openreview.net/forum?id=wkrWbrHTJQ)  
 **Code**: TBD  
 **Area**: LLM Efficiency / LLM Serving / Inference Systems  
-**Keywords**: Model Cascade, LLM Serving System, Bi-level Optimization, MILP, Request Routing
+**Keywords**: Model Cascade, LLM Serving System, Bi-level Optimization, MILP, Request Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/)  
 
 ## TL;DR
 Cascadia is a cascade serving system for large language models. it formulates the decisions of "which model size to use, how many GPUs to allocate, and which parallelism strategy to apply" as a constrained optimization problem. By using a bi-level iterative framework that combines MILP for deployment and Chebyshev-guided search for routing, it jointly solves these variables. While maintaining answer quality, it tightens latency SLOs by up to 4$\times$ and improves throughput by up to 5$\times$ compared to single-model deployment.

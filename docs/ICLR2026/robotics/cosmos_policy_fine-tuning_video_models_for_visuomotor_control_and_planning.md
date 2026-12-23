@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f6224d6d3925b24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wPEIStHxYH](https://openreview.net/forum?id=wPEIStHxYH)  
 **Code**: https://research.nvidia.com/labs/dir/cosmos-policy/  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Video Foundation Models, Visuomotor Policy, World Models, Value Functions, Model-predictive Planning
+**Keywords**: Video Foundation Models, Visuomotor Policy, World Models, Value Functions, Model-predictive Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/](https://en.papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/)  
 
 ## TL;DR
 This work utilizes the pre-trained video generation foundation model Cosmos-Predict2-2B as a base, **without modifying any network architecture and using only one-stage fine-tuning**. It "encodes" robot actions, future states, and state values as "latent video frames" for joint denoising and generation. This allows the model to simultaneously serve as a policy, world model, and value function. It achieves SOTA on LIBERO (98.5%), RoboCasa (67.1%), and real-world dual-arm ALOHA tasks, with an additional 12.5-point improvement using best-of-N planning.

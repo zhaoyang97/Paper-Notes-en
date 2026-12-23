@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a425c084e49c63d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/ovod-agent_a_markov-bandit_framework_for_proactive_visual_reasoning_and_self-evo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/ovod-agent_a_markov-bandit_framework_for_proactive_visual_reasoning_and_self-evo/) for clean math rendering, diagrams, and cross-venue search.
+
 # OVOD-Agent: A Markov-Bandit Framework for Proactive Visual Reasoning and Self-Evolving Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_OVOD-Agent_A_Markov-Bandit_Framework_for_Proactive_Visual_Reasoning_and_Self-Evolving_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Open-Vocabulary Detection  
-**Keywords**: Open-Vocabulary Detection, Visual Chain-of-Thought, Weak Markov Decision Process, Bandit Exploration, Self-evolving Reward Model
+**Keywords**: Open-Vocabulary Detection, Visual Chain-of-Thought, Weak Markov Decision Process, Bandit Exploration, Self-evolving Reward Model  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/ovod-agent_a_markov-bandit_framework_for_proactive_visual_reasoning_and_self-evo/](https://en.papernotes.org/CVPR2026/vlm_reasoning/ovod-agent_a_markov-bandit_framework_for_proactive_visual_reasoning_and_self-evo/)  
 
 ## TL;DR
 This work transforms Open-Vocabulary Object Detection (OVOD) from a "one-time static matching of text and regions" into an **LLM-free** proactive visual reasoning process. It employs an eight-state weak Markov Decision Process (w-MDP) to characterize visual state transitions, uses UCB Bandit to sample reasoning trajectories in uncertain regions, and jointly trains a lightweight Reward-Policy Model (RM) using Markov transition statistics. This creates a self-evolving closed loop that consistently improves rare class detection on COCO/LVIS with minimal inference overhead.

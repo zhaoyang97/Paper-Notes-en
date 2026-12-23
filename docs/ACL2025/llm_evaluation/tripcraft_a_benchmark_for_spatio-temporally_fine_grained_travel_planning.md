@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 180df66e75693231
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/tripcraft_a_benchmark_for_spatio-temporally_fine_grained_travel_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/tripcraft_a_benchmark_for_spatio-temporally_fine_grained_travel_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TripCraft: A Benchmark for Spatio-Temporally Fine Grained Travel Planning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20508](https://arxiv.org/abs/2502.20508)  
 **Code**: None (declared to be public after acceptance)  
 **Area**: LLM Evaluation  
-**Keywords**: Travel planning benchmark, Spatiotemporal constraints, LLM evaluation, Personalized itinerary generation, Continuous evaluation metrics
+**Keywords**: Travel planning benchmark, Spatiotemporal constraints, LLM evaluation, Personalized itinerary generation, Continuous evaluation metrics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/tripcraft_a_benchmark_for_spatio-temporally_fine_grained_travel_planning/](https://en.papernotes.org/ACL2025/llm_evaluation/tripcraft_a_benchmark_for_spatio-temporally_fine_grained_travel_planning/)  
 
 ## TL;DR
 

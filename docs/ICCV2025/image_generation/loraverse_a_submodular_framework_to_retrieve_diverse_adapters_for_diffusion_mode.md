@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 17e6e31cbdb17b2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRAverse: A Submodular Framework to Retrieve Diverse Adapters for Diffusion Models
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 17e6e31cbdb17b2d
 - **Code**: Not released
 - **Area**: Image Generation
 - **Keywords**: LoRA model retrieval, submodular optimization, diversity, concept extraction, CivitAI
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/](https://en.papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/)
 
 ## TL;DR
 This paper formulates the retrieval of relevant and diverse LoRA combinations from a library of 100K+ adapters as a combinatorial optimization problem. It proposes LoRAverse, a framework based on submodular function maximization, which achieves relevance- and diversity-aware LoRA selection through concept extraction followed by submodular retrieval.

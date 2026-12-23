@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3cb7b84a32e9194
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/idf_iterative_dynamic_filtering_networks_for_generalizable_image_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/idf_iterative_dynamic_filtering_networks_for_generalizable_image_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDF: Iterative Dynamic Filtering Networks for Generalizable Image Denoising
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.19649](https://arxiv.org/abs/2508.19649)  
 **Code**: [dongjinkim9.github.io/projects/idf](https://dongjinkim9.github.io/projects/idf)  
 **Area**: Medical Imaging
-**Keywords**: Image Denoising, Dynamic Filtering, Generalizability, Iterative Refinement, Lightweight Model
+**Keywords**: Image Denoising, Dynamic Filtering, Generalizability, Iterative Refinement, Lightweight Model  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/idf_iterative_dynamic_filtering_networks_for_generalizable_image_denoising/](https://en.papernotes.org/ICCV2025/image_restoration/idf_iterative_dynamic_filtering_networks_for_generalizable_image_denoising/)  
 
 ## TL;DR
 

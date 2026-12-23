@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7982216129cf9613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/motionfollower_editing_video_motion_via_score-guided_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/motionfollower_editing_video_motion_via_score-guided_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionFollower: Editing Video Motion via Lightweight Score-Guided Diffusion
 
 **Conference**: ICCV2025
 **arXiv**: [2405.20325](https://arxiv.org/abs/2405.20325)  
 **Code**: [francis-rings/MotionFollower](https://francis-rings.github.io/MotionFollower/)  
 **Area**: Model Compression
-**Keywords**: video motion editing, diffusion models, score guidance, lightweight controller, pose transfer
+**Keywords**: video motion editing, diffusion models, score guidance, lightweight controller, pose transfer  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/motionfollower_editing_video_motion_via_score-guided_diffusion/](https://en.papernotes.org/ICCV2025/model_compression/motionfollower_editing_video_motion_via_score-guided_diffusion/)  
 
 ## TL;DR
 

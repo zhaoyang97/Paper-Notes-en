@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80dc2f3de54654a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distraction is All You Need for Multimodal Large Language Model Jailbreaking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.10794](https://arxiv.org/abs/2502.10794)  
 **Code**: [https://github.com/TeamPigeonLab/CS-DJ](https://github.com/TeamPigeonLab/CS-DJ)  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM Safety, Jailbreak Attack, Distraction, Contrastive Subgraphs, Black-box Attack
+**Keywords**: MLLM Safety, Jailbreak Attack, Distraction, Contrastive Subgraphs, Black-box Attack  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/](https://en.papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/)  
 
 ## TL;DR
 Proposed the "distraction hypothesis"—generating out-of-distribution (OOD) effects by constructing high-contrast, multi-subgraph composite inputs to increase visual complexity, which, combined with query decomposition and carefully designed benign instructions, achieves black-box jailbreaking with attack success rates of 42-64% against closed-source MLLMs like GPT-4o.

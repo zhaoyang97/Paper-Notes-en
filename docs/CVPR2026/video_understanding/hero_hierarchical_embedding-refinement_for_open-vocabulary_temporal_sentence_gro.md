@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 84fbbfc73aad5f2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/hero_hierarchical_embedding-refinement_for_open-vocabulary_temporal_sentence_gro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/hero_hierarchical_embedding-refinement_for_open-vocabulary_temporal_sentence_gro/) for clean math rendering, diagrams, and cross-venue search.
+
 # HERO: Hierarchical Embedding-Refinement for Open-Vocabulary Temporal Sentence Grounding in Videos
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 84fbbfc73aad5f2b
 **Code**: https://github.com/TTingHan-HDU/HERO  
 **Area**: Video Understanding  
 **Keywords**: Temporal Sentence Grounding, Open-Vocabulary, Hierarchical Text Embedding, Cross-modal Refinement, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/hero_hierarchical_embedding-refinement_for_open-vocabulary_temporal_sentence_gro/](https://en.papernotes.org/CVPR2026/video_understanding/hero_hierarchical_embedding-refinement_for_open-vocabulary_temporal_sentence_gro/)  
 
 ## TL;DR
 This paper proposes the new task of "Open-Vocabulary Temporal Sentence Grounding in Videos" (OV-TSGV) and constructs two benchmarks, Charades-OV and ActivityNet-OV. It introduces HERO, a plug-and-play framework that captures multi-granularity semantics via hierarchical text embeddings and enhances alignment through parallel semantic-guided visual filtering and contrastive masked text refinement, achieving SOTA performance on both standard and open-vocabulary benchmarks.

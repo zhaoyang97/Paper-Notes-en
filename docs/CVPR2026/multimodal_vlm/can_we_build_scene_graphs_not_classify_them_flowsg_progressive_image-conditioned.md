@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c6031fec492beff3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/can_we_build_scene_graphs_not_classify_them_flowsg_progressive_image-conditioned/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/can_we_build_scene_graphs_not_classify_them_flowsg_progressive_image-conditioned/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can We Build Scene Graphs, Not Classify Them? FlowSG: Progressive Image-Conditioned Scene Graph Generation with Flow Matching
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c6031fec492beff3
 **Code**: Not disclosed  
 **Area**: Multimodal VLM / Scene Graph Generation  
 **Keywords**: Scene Graph Generation, Flow Matching, Discrete-Continuous Hybrid Generation, Graph Transformer, Open-Vocabulary  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/can_we_build_scene_graphs_not_classify_them_flowsg_progressive_image-conditioned/](https://en.papernotes.org/CVPR2026/multimodal_vlm/can_we_build_scene_graphs_not_classify_them_flowsg_progressive_image-conditioned/)  
 
 ## TL;DR
 FlowSG reformulates Scene Graph Generation (SGG) from "one-shot classification" into "progressive generation." By using hybrid discrete-continuous flow matching, a noise-polluted graph gradually evolves into object boxes (via continuous CFM) and predicate labels (via discrete DFM) over time. It outperforms the SOTA (USG-Par) by an average of 3 points across closed-set and open-vocabulary settings on VG and PSG datasets.

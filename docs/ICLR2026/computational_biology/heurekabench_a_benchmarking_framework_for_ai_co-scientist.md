@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e54460e551c46db2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeurekaBench: A Benchmarking Framework for AI Co-scientist
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.01678](https://arxiv.org/abs/2601.01678)  
 **Code**: [brbiclab.epfl.ch/projects/heurekabench](https://brbiclab.epfl.ch/projects/heurekabench)  
 **Area**: Computational Biology  
-**Keywords**: AI co-scientist, benchmark, scientific agents, single-cell biology, open-ended evaluation
+**Keywords**: AI co-scientist, benchmark, scientific agents, single-cell biology, open-ended evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/](https://en.papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/)  
 
 ## TL;DR
 Ours proposes HeurekaBench, a framework for building evaluation benchmarks based on real-world scientific workflows. It extracts verifiable scientific insights from papers through a multi-LLM pipeline and generates open-ended research questions to evaluate the end-to-end capabilities of AI co-scientists in data-driven discovery.

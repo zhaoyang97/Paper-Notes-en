@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 98efd47d7c725c1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Autoregressive Inference for Transformer Probabilistic Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 98efd47d7c725c1b
 **Code**: https://github.com/acerbilab/transformer-ar-buffer (Available)  
 **Area**: time_series / probabilistic methods / amortized inference  
 **Keywords**: Autoregressive Buffer, Transformer Neural Processes, Joint Predictive Density, Efficient Inference, Tabular Foundation Models  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/](https://en.papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/)  
 
 ## TL;DR
 The paper proposes a Causal AR Buffer that decouples "one-time encoding of static context" from "autoregressive modeling of dependencies between targets." Without significant loss in prediction quality, it transforms the high-cost process of joint sampling and joint density evaluation—which typically requires repeated re-encoding—into an efficient, cacheable, and parallelizable workflow. This achieves up to approximately 20x inference acceleration and 7x memory savings across multiple tasks.

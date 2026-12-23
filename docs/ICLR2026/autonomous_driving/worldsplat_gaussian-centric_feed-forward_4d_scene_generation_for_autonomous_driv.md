@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e5fa20963164201
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving
 
 **Conference**: ICLR 2026  
 **Paper**: [Project Page](https://wm-research.github.io/worldsplat/)  
 **Code**: See project page (Open-source link not yet specified)  
 **Area**: Autonomous Driving / World Models / 4D Scene Generation / 3D Gaussian Splatting  
-**Keywords**: Driving World Models, Feed-Forward 4D Gaussians, Novel View Synthesis, Latent Diffusion, Static-Dynamic Decomposition
+**Keywords**: Driving World Models, Feed-Forward 4D Gaussians, Novel View Synthesis, Latent Diffusion, Static-Dynamic Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/](https://en.papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/)  
 
 ## TL;DR
 WorldSplat unifies "driving video generation" and "3D/4D scene reconstruction": it first utilizes a 4D-aware latent diffusion model to generate multimodal latents containing RGB, depth, and semantics from conditions such as layout, text, and trajectories. A feed-forward decoder then produces pixel-aligned 4D Gaussian fields in a single pass, enabling the rendering of geometrically consistent multi-track novel-view videos along arbitrary custom trajectories. Finally, an enhancement diffusion model completes imperfections, achieving new SOTA performance in both driving video generation and novel view synthesis on nuScenes.

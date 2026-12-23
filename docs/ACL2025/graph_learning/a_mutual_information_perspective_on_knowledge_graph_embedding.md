@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 54eb4ccbdb630017
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/a_mutual_information_perspective_on_knowledge_graph_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/a_mutual_information_perspective_on_knowledge_graph_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Mutual Information Perspective on Knowledge Graph Embedding
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Graph Learning / Knowledge Graphs  
-**Keywords**: Knowledge Graph Embedding, Mutual Information Maximization, Semantic Representation, Complex Relation Patterns, Entity-Relation Modeling
+**Keywords**: Knowledge Graph Embedding, Mutual Information Maximization, Semantic Representation, Complex Relation Patterns, Entity-Relation Modeling  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/a_mutual_information_perspective_on_knowledge_graph_embedding/](https://en.papernotes.org/ACL2025/graph_learning/a_mutual_information_perspective_on_knowledge_graph_embedding/)  
 
 ## TL;DR
 This paper proposes a Knowledge Graph Embedding (KGE) framework based on mutual information maximization. It enhances the semantic representation capability of entities and relations by maximizing the mutual information between different components of triples, achieving consistent performance improvements under complex relational patterns (e.g., 1-N, N-1).

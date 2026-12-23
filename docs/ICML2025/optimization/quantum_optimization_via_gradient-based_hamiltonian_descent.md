@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2053bd92e6847660
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/quantum_optimization_via_gradient-based_hamiltonian_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/quantum_optimization_via_gradient-based_hamiltonian_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantum Optimization via Gradient-Based Hamiltonian Descent
 
 **Conference**: ICML2025  
 **arXiv**: [2505.14670](https://arxiv.org/abs/2505.14670)  
 **Code**: [jiaqileng/Gradient-Based-QHD](https://github.com/jiaqileng/Gradient-Based-QHD)  
 **Area**: Quantum Optimization / Optimization  
-**Keywords**: Quantum Hamiltonian Descent, Gradient Information, Lyapunov Convergence Analysis, Schrödinger Equation, Non-Convex Optimization, Quantum Algorithms
+**Keywords**: Quantum Hamiltonian Descent, Gradient Information, Lyapunov Convergence Analysis, Schrödinger Equation, Non-Convex Optimization, Quantum Algorithms  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/quantum_optimization_via_gradient-based_hamiltonian_descent/](https://en.papernotes.org/ICML2025/optimization/quantum_optimization_via_gradient-based_hamiltonian_descent/)  
 
 ## TL;DR
 

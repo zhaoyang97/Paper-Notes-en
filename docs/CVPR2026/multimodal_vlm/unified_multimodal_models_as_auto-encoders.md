@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e1744f6a1809892
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Multimodal Models as Auto-Encoders
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Unified_Multimodal_Models_as_Auto-Encoders_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLMs  
-**Keywords**: Unified Multimodal Models, Auto-Encoder Perspective, Reconstruction Reinforcement Learning, GRPO, Understanding-Generation Synergy
+**Keywords**: Unified Multimodal Models, Auto-Encoder Perspective, Reconstruction Reinforcement Learning, GRPO, Understanding-Generation Synergy  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/](https://en.papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/)  
 
 ## TL;DR
 This paper reimagines image-to-text understanding (I2T) and text-to-image generation (T2I) as an **Auto-Encoder (AE)**, where text serves as the intermediate latent representation, the understanding module acts as the encoder, and the generation module acts as the decoder. Utilizing the similarity between the reconstructed and original images as a reinforcement learning reward (Unified-GRPO) to **simultaneously** optimize both ends, the approach enables mutual reinforcement between understanding and generation. This raises GenEval from 0.73 to 0.86 and boosts small object detection from 0.05 to 0.45.

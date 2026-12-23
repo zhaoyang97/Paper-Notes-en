@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d36e01e748801fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/surf2ct_cascaded_3d_flow_matching_models_for_torso_3d_ct_synthesis_from_skin_sur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/surf2ct_cascaded_3d_flow_matching_models_for_torso_3d_ct_synthesis_from_skin_sur/) for clean math rendering, diagrams, and cross-venue search.
+
 # Surf2CT: Cascaded 3D Flow Matching Models for Torso 3D CT Synthesis from Skin Surface
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22511](https://arxiv.org/abs/2505.22511)  
 **Code**: Not available  
 **Area**: Medical Imaging / CT Synthesis
-**Keywords**: Flow Matching, CT Synthesis, Body Surface Scan, 3D Generation, Non-Invasive Imaging
+**Keywords**: Flow Matching, CT Synthesis, Body Surface Scan, 3D Generation, Non-Invasive Imaging  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/surf2ct_cascaded_3d_flow_matching_models_for_torso_3d_ct_synthesis_from_skin_sur/](https://en.papernotes.org/NeurIPS2025/medical_imaging/surf2ct_cascaded_3d_flow_matching_models_for_torso_3d_ct_synthesis_from_skin_sur/)  
 
 ## TL;DR
 

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 4e803cc901a8a254
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChronoEdit: Towards Temporal Reasoning for In-Context Image Editing and World Simulation
 
 **Conference**: ICLR 2026  
 **Code**: [https://research.nvidia.com/labs/toronto-ai/chronoedit](https://research.nvidia.com/labs/toronto-ai/chronoedit)  
 **Area**: Image Generation / Image Editing  
-**Keywords**: Image Editing, Video Generation Priors, Physical Consistency, Temporal Reasoning, World Simulation, Flow Matching
+**Keywords**: Image Editing, Video Generation Priors, Physical Consistency, Temporal Reasoning, World Simulation, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/](https://en.papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/)  
 
 ## TL;DR
 This work reformulates image editing as a "two-frame video generation" problem, leveraging the temporal priors of pre-trained large video models to ensure the physical consistency of edits. By inserting discardable "temporal reasoning tokens" during inference to imagine a plausible editing trajectory, the proposed method achieves SOTA performance on world simulation editing tasks.

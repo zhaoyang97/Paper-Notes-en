@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57f2082f5a7544ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/task-specific_distance_correlation_matching_for_few-shot_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/task-specific_distance_correlation_matching_for_few-shot_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Specific Distance Correlation Matching for Few-Shot Action Recognition
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11340](https://arxiv.org/abs/2512.11340)  
 **Code**: None  
 **Area**: Video Understanding / Few-Shot Learning
-**Keywords**: Few-Shot Action Recognition, Distance Correlation, CLIP Fine-tuning, Task-Specific Matching, Side-Tuning
+**Keywords**: Few-Shot Action Recognition, Distance Correlation, CLIP Fine-tuning, Task-Specific Matching, Side-Tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/task-specific_distance_correlation_matching_for_few-shot_action_recognition/](https://en.papernotes.org/AAAI2026/video_understanding/task-specific_distance_correlation_matching_for_few-shot_action_recognition/)  
 
 ## TL;DR
 

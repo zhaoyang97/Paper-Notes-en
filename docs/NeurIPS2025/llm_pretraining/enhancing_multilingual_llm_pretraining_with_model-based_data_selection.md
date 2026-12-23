@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e6ec0202f2be803
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Multilingual LLM Pretraining with Model-Based Data Selection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.10361](https://arxiv.org/abs/2502.10361)  
 **Code**: [github.com/epfml/fineweb2-hq](https://github.com/epfml/fineweb2-hq)  
 **Area**: LLM Pretraining  
-**Keywords**: multilingual pretraining, data selection, model-based filtering, FineWeb-2, data curation
+**Keywords**: multilingual pretraining, data selection, model-based filtering, FineWeb-2, data curation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/enhancing_multilingual_llm_pretraining_with_model-based_data_selection/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: a667c476f0a5725c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reducing Class-Wise Performance Disparity via Margin Regularization
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: a667c476f0a5725c
 - **Code**: [https://github.com/BeierZhu/MR2](https://github.com/BeierZhu/MR2)
 - **Area**: LLM Pretraining
 - **Keywords**: class-wise disparity, margin regularization, generalization bound, Rademacher complexity, representation learning
+- **Web**: [https://en.papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/](https://en.papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/)
 
 ## TL;DR
 The paper proposes MR2 (Margin Regularization for performance disparity Reduction), which dynamically adjusts class-dependent margins in logit and representation spaces. Based on a theoretically derived generalization bound, it reduces inter-class performance disparity while simultaneously improving overall accuracy.

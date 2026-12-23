@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ff9b0cd94b24bff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image-Guided Geometric Stylization of 3D Meshes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Image-Guided_Geometric_Stylization_of_3D_Meshes_CVPR_2026_paper.html)  
 **Code**: [Project Page GeoStyle](https://changwoonchoi.github.io/GeoStyle)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Geometric Stylization, Mesh Deformation, SDS, Diffusion Prior, Coarse-to-fine
+**Keywords**: Geometric Stylization, Mesh Deformation, SDS, Diffusion Prior, Coarse-to-fine  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/](https://en.papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/)  
 
 ## TL;DR
 Given a reference image and a source 3D mesh, this paper extracts the "geometric style" of the reference image into diffusion model weights using DreamBooth+LoRA. It then drives **face Jacobian** deformation via SDS loss (paired with an approximate VAE encoder). Through a "coarse-to-fine + cage constraint + optional symmetry" strategy, the mesh undergoes large-scale deformation to express high-level geometric features such as the pose and silhouette of the reference image, while maintaining the original topology and part semantics.

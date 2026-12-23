@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0c5ab08913913444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Related Token Compression in Multimodal Large Language Models from an Explainability Perspective
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0c5ab08913913444
 **Code**: Undisclosed  
 **Area**: Multimodal VLM / VLM Efficiency / Vision Token Compression  
 **Keywords**: Visual token compression, MLLM inference acceleration, Explainability, Task-related pruning, KV-cache optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/](https://en.papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/)  
 
 ## TL;DR
 This paper utilizes Transformer explainability methods to estimate the task-relevance of visual tokens relative to the current instruction. It trains a lightweight convolutional compressor to prune low-relevance tokens at the LLM input stage, significantly reducing FLOPs, prefill time, and KV-cache on Qwen2-VL, LLaVA-OneVision, and VILA1.5 while maintaining image and video understanding performance.

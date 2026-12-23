@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5525d23514f59fbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parsimonious Learning-Augmented Online Metric Matching
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26886](https://arxiv.org/abs/2605.26886)  
 **Code**: None (Theoretical + Numerical experiments)  
 **Area**: Online Optimization / Learning-Augmented Algorithms / Online Metric Matching  
-**Keywords**: Online Metric Matching, Learning-Augmented Algorithms, Parsimonious Prediction, Follow-the-Prediction, Competitive Ratio
+**Keywords**: Online Metric Matching, Learning-Augmented Algorithms, Parsimonious Prediction, Follow-the-Prediction, Competitive Ratio  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/](https://en.papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/)  
 
 ## TL;DR
 This paper addresses an open problem posed by Im et al. (2022) by bringing "action-predicted" Online Metric Matching (OMM) into a "parsimonious prediction" framework—where predictions are expensive and provided only every $k$ steps. Using the Follow-the-Prediction (FtP) framework combined with a meta-algorithm that automatically fills in "virtual predictions," the authors provide deterministic and randomized competitive ratio upper bounds that essentially match existing lower bounds.

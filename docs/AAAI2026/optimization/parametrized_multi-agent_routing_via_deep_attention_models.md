@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 84d920eac06d7330
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/parametrized_multi-agent_routing_via_deep_attention_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/parametrized_multi-agent_routing_via_deep_attention_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parametrized Multi-Agent Routing via Deep Attention Models
 
 **Conference**: AAAI2026
@@ -22,7 +25,8 @@ content_hash: 84d920eac06d7330
 **Authors**: Salar Basiri, Dhananjay Tiwari, Srinivasa M. Salapaka (UIUC)
 **Code**: [GitHub](https://github.com/salar96/LearningFLPO)  
 **Area**: Optimization
-**Keywords**: Combinatorial Optimization, Multi-Agent Path Planning, Maximum Entropy Principle, Transformer, Facility Location
+**Keywords**: Combinatorial Optimization, Multi-Agent Path Planning, Maximum Entropy Principle, Transformer, Facility Location  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/parametrized_multi-agent_routing_via_deep_attention_models/](https://en.papernotes.org/AAAI2026/optimization/parametrized_multi-agent_routing_via_deep_attention_models/)  
 
 ## TL;DR
 

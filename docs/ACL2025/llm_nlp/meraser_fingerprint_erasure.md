@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 735708338fa6f672
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/meraser_fingerprint_erasure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/meraser_fingerprint_erasure/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEraser: An Effective Fingerprint Erasure Approach for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12551](https://arxiv.org/abs/2506.12551)  
 **Code**: [GitHub](https://github.com/JingxuanZhang77/MEraser)  
 **Area**: LLM/NLP  
-**Keywords**: fingerprint erasure, backdoor removal, model IP protection, LoRA transfer, LLM safety
+**Keywords**: fingerprint erasure, backdoor removal, model IP protection, LoRA transfer, LLM safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/meraser_fingerprint_erasure/](https://en.papernotes.org/ACL2025/llm_nlp/meraser_fingerprint_erasure/)  
 
 ## TL;DR
 

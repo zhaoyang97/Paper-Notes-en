@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b08a23088fc2ce07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/m-llm_based_video_frame_selection_for_efficient_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/m-llm_based_video_frame_selection_for_efficient_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # M-LLM Based Video Frame Selection for Efficient Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19680](https://arxiv.org/abs/2502.19680)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video Frame Selection, Multimodal Large Large Language Models, Video QA, Pseudo-Labeling, Plug-and-Play
+**Keywords**: Video Frame Selection, Multimodal Large Large Language Models, Video QA, Pseudo-Labeling, Plug-and-Play  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/m-llm_based_video_frame_selection_for_efficient_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/m-llm_based_video_frame_selection_for_efficient_video_understanding/)  
 
 ## TL;DR
 

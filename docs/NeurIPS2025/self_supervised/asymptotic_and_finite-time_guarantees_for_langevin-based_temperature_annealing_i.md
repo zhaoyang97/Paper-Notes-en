@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b2b290398140dfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/asymptotic_and_finite-time_guarantees_for_langevin-based_temperature_annealing_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/asymptotic_and_finite-time_guarantees_for_langevin-based_temperature_annealing_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymptotic and Finite-Time Guarantees for Langevin-Based Temperature Annealing in InfoNCE
 
 **Conference**: NeurIPS 2025 (Optimization for Machine Learning Workshop)  
 **arXiv**: [2603.12552](https://arxiv.org/abs/2603.12552)  
 **Code**: None  
 **Area**: Self-Supervised Learning / Optimization Theory  
-**Keywords**: Contrastive Learning, InfoNCE, Temperature Annealing, Langevin Dynamics, Simulated Annealing
+**Keywords**: Contrastive Learning, InfoNCE, Temperature Annealing, Langevin Dynamics, Simulated Annealing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/asymptotic_and_finite-time_guarantees_for_langevin-based_temperature_annealing_i/](https://en.papernotes.org/NeurIPS2025/self_supervised/asymptotic_and_finite-time_guarantees_for_langevin-based_temperature_annealing_i/)  
 
 ## TL;DR
 

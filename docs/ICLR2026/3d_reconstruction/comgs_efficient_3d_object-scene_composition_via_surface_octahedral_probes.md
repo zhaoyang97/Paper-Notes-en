@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64ed7f478194e483
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComGS: Efficient 3D Object-Scene Composition via Surface Octahedral Probes
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yXiSPBMrTT](https://openreview.net/forum?id=yXiSPBMrTT)  
 **Code**: https://nju-3dv.github.io/projects/ComGS/ (Including dataset)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Object-Scene Composition, Inverse Rendering, Lighting Estimation, Real-time Shadows
+**Keywords**: Gaussian Splatting, Object-Scene Composition, Inverse Rendering, Lighting Estimation, Real-time Shadows  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/](https://en.papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/)  
 
 ## TL;DR
 ComGS utilizes "Surface Octahedral Probes (SOPs)" to cache indirect illumination and occlusion as octahedral textures on object/scene surfaces. By using KNN interpolation instead of per-iteration ray tracing and simplifying complex scene photometry into "local environment map completion at the placement point," it achieves harmonious 3D object-scene composition with realistic shadows at ~26 FPS and 36 seconds of editing time, outperforming existing methods by +1.4 dB PSNR.

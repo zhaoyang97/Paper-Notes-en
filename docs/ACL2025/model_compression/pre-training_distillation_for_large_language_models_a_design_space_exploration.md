@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e37431db2981e706
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/pre-training_distillation_for_large_language_models_a_design_space_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/pre-training_distillation_for_large_language_models_a_design_space_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pre-training Distillation for Large Language Models: A Design Space Exploration
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: e37431db2981e706
 **Code**: —  
 **Area**: Model Compression / Knowledge Distillation / Large Language Model Pre-training  
 **Keywords**: pre-training distillation, knowledge distillation, logits processing, scaling law, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/pre-training_distillation_for_large_language_models_a_design_space_exploration/](https://en.papernotes.org/ACL2025/model_compression/pre-training_distillation_for_large_language_models_a_design_space_exploration/)  
 
 ## TL;DR
 

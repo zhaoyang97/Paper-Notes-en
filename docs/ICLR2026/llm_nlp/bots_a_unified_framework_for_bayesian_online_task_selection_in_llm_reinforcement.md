@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cade345bf3407138
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # BOTS: A Unified Framework for Bayesian Online Task Selection in LLM Reinforcement Finetuning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.26374](https://arxiv.org/abs/2510.26374)  
 **Code**: [GitHub](https://github.com/modelscope/Trinity-RFT/tree/main/examples/bots)  
 **Area**: LLM/NLP  
-**Keywords**: Reinforcement Finetuning, Online Task Selection, Bayesian Inference, Thompson Sampling, Curriculum Learning
+**Keywords**: Reinforcement Finetuning, Online Task Selection, Bayesian Inference, Thompson Sampling, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/](https://en.papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/)  
 
 ## TL;DR
 

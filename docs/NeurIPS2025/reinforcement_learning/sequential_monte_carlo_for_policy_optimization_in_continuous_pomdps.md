@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f67438d356d6500c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/sequential_monte_carlo_for_policy_optimization_in_continuous_pomdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/sequential_monte_carlo_for_policy_optimization_in_continuous_pomdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Monte Carlo for Policy Optimization in Continuous POMDPs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16732](https://arxiv.org/abs/2505.16732)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: POMDP, sequential Monte Carlo, policy gradient, partial observability, Feynman-Kac
+**Keywords**: POMDP, sequential Monte Carlo, policy gradient, partial observability, Feynman-Kac  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/sequential_monte_carlo_for_policy_optimization_in_continuous_pomdps/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/sequential_monte_carlo_for_policy_optimization_in_continuous_pomdps/)  
 
 ## TL;DR
 This paper proposes a nested Sequential Monte Carlo (SMC) algorithm grounded in non-Markovian Feynman-Kac models for policy optimization in continuous POMDPs, naturally capturing the value of information gathering without hand-crafted heuristics.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: feb48816a8120dcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Decision Utility in Human-AI Collaboration: Interpretable Confidence Adjustment for Humans with Cognitive Disparities
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: feb48816a8120dcf
 **Code**: [AI-Ethics-Safety-PaperCode/Fair_HAI](https://github.com/WEILaboratory/AI-Ethics-Safety-PaperCode/tree/main/Fair%20HAI%20(ICLR2026))  
 **Area**: Safety  
 **Keywords**: Human-AI collaborative decision-making, AI confidence calibration, utility fairness, multicalibration, cognitive heterogeneity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/](https://en.papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/)  
 
 ## TL;DR
 Targeting scenarios where "experts and novices share the same AI-assisted decision-making system," this paper demonstrates that existing calibration and human-alignment methods fail to guarantee fair decision utility across populations with different cognitive abilities. It proposes a new objective, **inter-group-alignment**, and utilizes **cognition-aware multicalibration** to simultaneously achieve high utility and utility fairness.

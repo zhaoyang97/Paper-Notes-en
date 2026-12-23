@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 69fad52912b1db55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/focal_split_untethered_snapshot_depth_from_differential_defocus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/focal_split_untethered_snapshot_depth_from_differential_defocus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focal Split: Untethered Snapshot Depth from Differential Defocus
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.11202](https://arxiv.org/abs/2504.11202)  
 **Code**: [https://focal-split.qiguo.org](https://focal-split.qiguo.org) (Available, includes DIY guide)  
 **Area**: Others / Computational Photography  
-**Keywords**: Depth from Differential Defocus, Jumping Spider Biomimetic, Beamsplitter, Passive Ranging, Low-Power Edge Devices
+**Keywords**: Depth from Differential Defocus, Jumping Spider Biomimetic, Beamsplitter, Passive Ranging, Low-Power Edge Devices  
+**Web**: [https://en.papernotes.org/CVPR2025/others/focal_split_untethered_snapshot_depth_from_differential_defocus/](https://en.papernotes.org/CVPR2025/others/focal_split_untethered_snapshot_depth_from_differential_defocus/)  
 
 ## TL;DR
 

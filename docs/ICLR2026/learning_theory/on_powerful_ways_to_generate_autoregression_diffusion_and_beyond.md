@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4fb7f7ec1d34a24f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Powerful Ways to Generate: Autoregression, Diffusion, and Beyond
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PKidr9Ruli](https://openreview.net/forum?id=PKidr9Ruli)  
 **Code**: TBD  
 **Area**: Learning Theory / Expressivity of Generative Models  
-**Keywords**: Masked Diffusion Models, Autoregression, Computability, PRAM, any-process generation
+**Keywords**: Masked Diffusion Models, Autoregression, Computability, PRAM, any-process generation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/](https://en.papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/)  
 
 ## TL;DR
 This paper rigorously characterizes the capability boundaries of "Autoregressive Models (ARM) vs. Masked Diffusion Models (MDM)" using computability theory. It proves that while MDM's parallelism offers exponential speedups, its "any-order" flexibility does not allow it to solve more problems than ARM. Thus, the authors propose **any-process generation** (adding remask, insert, and delete operations beyond unmasking), proving theoretically and experimentally that it can solve harder reasoning and structured generation tasks that both ARM and standard MDM fail to handle.

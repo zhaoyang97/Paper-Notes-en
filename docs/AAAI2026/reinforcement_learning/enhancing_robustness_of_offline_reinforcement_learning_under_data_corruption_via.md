@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b246838db965ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/enhancing_robustness_of_offline_reinforcement_learning_under_data_corruption_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/enhancing_robustness_of_offline_reinforcement_learning_under_data_corruption_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Robustness of Offline RL Under Data Corruption via SAM
 
 **Conference**: AAAI 2026 (Student Abstract, Oral)
 **arXiv**: [2511.17568](https://arxiv.org/abs/2511.17568)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Offline RL, Data Corruption, SAM Optimizer, Flat Minima, Robustness
+**Keywords**: Offline RL, Data Corruption, SAM Optimizer, Flat Minima, Robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/enhancing_robustness_of_offline_reinforcement_learning_under_data_corruption_via/](https://en.papernotes.org/AAAI2026/reinforcement_learning/enhancing_robustness_of_offline_reinforcement_learning_under_data_corruption_via/)  
 
 ## TL;DR
 This paper is the first to apply Sharpness-Aware Minimization (SAM) as a plug-and-play optimizer for offline RL. It hypothesizes that data corruption induces sharp minima in the loss landscape, leading to poor generalization, and demonstrates that SAM improves robustness by seeking flat minima. On the D4RL benchmark, IQL+SAM improves average score from 34.47 to 44.40.

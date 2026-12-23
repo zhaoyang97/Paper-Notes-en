@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8fcbdf494efc6ad3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models and Logic Programs for Trustworthy Tax Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.21051](https://arxiv.org/abs/2508.21051)  
 **Code**: [GitHub](https://github.com/wjurayj/legal_logic_programs)  
 **Area**: Reasoning  
-**Keywords**: Statutory Reasoning, Tax Computation, Neuro-Symbolic Systems, Prolog, Semantic Parsing, LLM + Symbolic Solver
+**Keywords**: Statutory Reasoning, Tax Computation, Neuro-Symbolic Systems, Prolog, Semantic Parsing, LLM + Symbolic Solver  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/](https://en.papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/)  
 
 ## TL;DR
 This paper reframes tax law reasoning as a semantic parsing task, where LLMs translate statutory text and case facts into Prolog logic programs that are subsequently executed by a symbolic solver. By combining gold-standard statute translations, retrieval-augmented case examples, and self-consistency checks, the system achieves 86/100 accuracy on the SARA dataset while reducing estimated deployment cost to \$15.78 per person — less than 6% of the average U.S. tax filing cost.

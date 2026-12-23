@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47f97e331ad9d512
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoScene: Indoor Scene Generation via Information Echo over Scene Graph Diffusion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.00915](https://arxiv.org/abs/2405.00915)  
 **Code**: [GitHub](https://github.com/ymxlzgy/echoscene)  
 **Area**: Image Generation  
-**Keywords**: 3D indoor scene generation, scene graph diffusion, information echo, dual-branch diffusion model, controllable generation
+**Keywords**: 3D indoor scene generation, scene graph diffusion, information echo, dual-branch diffusion model, controllable generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/](https://en.papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)  
 
 ## TL;DR
 

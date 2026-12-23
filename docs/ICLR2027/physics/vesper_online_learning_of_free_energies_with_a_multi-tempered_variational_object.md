@@ -14,6 +14,9 @@ content_hash: b540c550f1b59f53
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective
 
 **Conference**: ICLR 2027  
@@ -22,6 +25,7 @@ lang: en
 **Code**: [https://github.com/JayLKap/vesper](https://github.com/JayLKap/vesper)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Free-Energy Learning, Enhanced Sampling, Molecular Dynamics, Variational Objective, Multi-Tempered Sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/](https://en.papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/)  
 
 ## TL;DR
 VESPER casts molecular free-energy learning and enhanced sampling as a single convex multi-tempered variational optimization problem whose levels all share the physical free energy as their minimizer, enabling biased MD and persistent auxiliary CV walkers to train one shared neural model online across peptides, surface catalysis, and 17-CV chignolin folding.

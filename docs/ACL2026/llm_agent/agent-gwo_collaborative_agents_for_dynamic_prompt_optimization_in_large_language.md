@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebdd6f316d0c7424
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/agent-gwo_collaborative_agents_for_dynamic_prompt_optimization_in_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/agent-gwo_collaborative_agents_for_dynamic_prompt_optimization_in_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent-GWO: Collaborative Agents for Dynamic Prompt Optimization in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18612](https://arxiv.org/abs/2604.18612)  
 **Code**: Coming soon  
 **Area**: LLM Agent  
-**Keywords**: Prompt Optimization, Grey Wolf Optimizer, Multi-Agent, Reasoning Enhancement, Decoding Hyperparameters
+**Keywords**: Prompt Optimization, Grey Wolf Optimizer, Multi-Agent, Reasoning Enhancement, Decoding Hyperparameters  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/agent-gwo_collaborative_agents_for_dynamic_prompt_optimization_in_large_language/](https://en.papernotes.org/ACL2026/llm_agent/agent-gwo_collaborative_agents_for_dynamic_prompt_optimization_in_large_language/)  
 
 ## TL;DR
 

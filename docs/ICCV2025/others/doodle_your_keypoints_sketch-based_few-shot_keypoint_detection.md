@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ba29ea56e21569a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doodle Your Keypoints: Sketch-Based Few-Shot Keypoint Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07994](https://arxiv.org/abs/2507.07994)  
 **Code**: [https://subhajitmaity.me/DYKp](https://subhajitmaity.me/DYKp)  
 **Area**: Keypoint Detection / Few-Shot Learning
-**Keywords**: keypoint detection, few-shot learning, sketch, cross-modal, domain adaptation
+**Keywords**: keypoint detection, few-shot learning, sketch, cross-modal, domain adaptation  
+**Web**: [https://en.papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/](https://en.papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/)  
 
 ## TL;DR
 

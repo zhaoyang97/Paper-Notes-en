@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98c1cd1abf9c0563
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/order-robust_class_incremental_learning_graph-driven_dynamic_similarity_grouping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/order-robust_class_incremental_learning_graph-driven_dynamic_similarity_grouping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Order-Robust Class Incremental Learning: Graph-Driven Dynamic Similarity Grouping
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20032](https://arxiv.org/abs/2502.20032)  
 **Code**: [https://github.com/AIGNLAI/GDDSG](https://github.com/AIGNLAI/GDDSG)  
 **Area**: LLM Security  
-**Keywords**: Class Incremental Learning, Graph Coloring, Order Robustness, Similarity Grouping, NCM Classifier
+**Keywords**: Class Incremental Learning, Graph Coloring, Order Robustness, Similarity Grouping, NCM Classifier  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/order-robust_class_incremental_learning_graph-driven_dynamic_similarity_grouping/](https://en.papernotes.org/CVPR2025/self_supervised/order-robust_class_incremental_learning_graph-driven_dynamic_similarity_grouping/)  
 
 ## TL;DR
 

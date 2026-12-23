@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dc26795cbdda79c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/irt_router_multi_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/irt_router_multi_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # IRT-Router: Effective and Interpretable Multi-LLM Routing via Item Response Theory
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01048](https://arxiv.org/abs/2506.01048)  
 **Code**: [https://github.com/Mercidaiha/IRT-Router](https://github.com/Mercidaiha/IRT-Router)  
 **Area**: Interpretability  
-**Keywords**: LLM routing, item response theory, multi-model selection, interpretability, cost optimization
+**Keywords**: LLM routing, item response theory, multi-model selection, interpretability, cost optimization  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/irt_router_multi_llm/](https://en.papernotes.org/ACL2025/interpretability/irt_router_multi_llm/)  
 
 ## TL;DR
 IRT-Router borrows Item Response Theory (IRT) from psychometrics, treating LLMs as "test-takers" and queries as "exam questions." It learns multi-dimensional ability vectors along with difficulty and discrimination parameters to achieve interpretable multi-LLM routing, achieving over 87% accuracy in OOD scenarios at only 1/30 of the cost of GPT-4o.

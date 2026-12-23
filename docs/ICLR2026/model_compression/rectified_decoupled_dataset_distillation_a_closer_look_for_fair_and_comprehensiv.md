@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 348641fc49d90763
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/rectified_decoupled_dataset_distillation_a_closer_look_for_fair_and_comprehensiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/rectified_decoupled_dataset_distillation_a_closer_look_for_fair_and_comprehensiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectified Decoupled Dataset Distillation: A Closer Look for Fair and Comprehensive Evaluation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 348641fc49d90763
 **Code**: [GitHub](https://github.com/ndhg1213/RD3)  
 **Area**: Model Compression/Dataset Distillation  
 **Keywords**: Dataset Distillation, Decoupled Distillation, Fair Evaluation, Post-evaluation Protocol, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/rectified_decoupled_dataset_distillation_a_closer_look_for_fair_and_comprehensiv/](https://en.papernotes.org/ICLR2026/model_compression/rectified_decoupled_dataset_distillation_a_closer_look_for_fair_and_comprehensiv/)  
 
 ## TL;DR
 

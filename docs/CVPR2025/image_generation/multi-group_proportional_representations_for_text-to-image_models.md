@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0da8316e32d829b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/multi-group_proportional_representations_for_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/multi-group_proportional_representations_for_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Group Proportional Representation for Text-to-Image Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.24023](https://arxiv.org/abs/2505.24023)  
 **Code**: None  
 **Area**: Diffusion Models / AI Safety  
-**Keywords**: Text-to-Image, Fairness, Proportional Representation, Intersectional Groups, Bias Mitigation
+**Keywords**: Text-to-Image, Fairness, Proportional Representation, Intersectional Groups, Bias Mitigation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/multi-group_proportional_representations_for_text-to-image_models/](https://en.papernotes.org/CVPR2025/image_generation/multi-group_proportional_representations_for_text-to-image_models/)  
 
 ## TL;DR
 This paper proposes the Multi-Group Proportional Representation (MPR) metric to systematically measure representational bias across intersectional demographic groups in text-to-image models, and develops an optimization algorithm based on this metric to guide T2I models toward more balanced group representation while preserving generation quality.

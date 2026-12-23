@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d818b5c6092df7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Denoising as Path Planning: Training-Free Acceleration of Diffusion Models with DPCache
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22654](https://arxiv.org/abs/2602.22654)  
 **Code**: [https://github.com/argsss/DPCache](https://github.com/argsss/DPCache)  
 **Area**: Diffusion Models  
-**Keywords**: Diffusion model acceleration, feature caching, dynamic programming, path planning, training-free
+**Keywords**: Diffusion model acceleration, feature caching, dynamic programming, path planning, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/](https://en.papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/)  
 
 ## TL;DR
 Ours formulates diffusion model sampling acceleration as a global path planning problem. By constructing a Path-Aware Cost Tensor (PACT) and using dynamic programming to select the optimal sequence of key timesteps, ours achieves 4.87× training-free acceleration with generation quality exceeding the full-step baseline.

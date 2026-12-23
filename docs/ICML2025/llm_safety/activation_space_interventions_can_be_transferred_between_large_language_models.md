@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51cd0f6bd014f059
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/activation_space_interventions_can_be_transferred_between_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/activation_space_interventions_can_be_transferred_between_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Activation Space Interventions Can Be Transferred Between Large Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2503.04429](https://arxiv.org/abs/2503.04429)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: AI Safety  
-**Keywords**: Activation space transfer, safety alignment, steering vectors, backdoor removal, representation universality
+**Keywords**: Activation space transfer, safety alignment, steering vectors, backdoor removal, representation universality  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/activation_space_interventions_can_be_transferred_between_large_language_models/](https://en.papernotes.org/ICML2025/llm_safety/activation_space_interventions_can_be_transferred_between_large_language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5100fd660496efc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/understanding_dataset_distillation_via_spectral_filtering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/understanding_dataset_distillation_via_spectral_filtering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Dataset Distillation via Spectral Filtering
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.01212](https://arxiv.org/abs/2503.01212)  
 **Code**: Not provided  
 **Area**: Model Compression / Dataset Distillation  
-**Keywords**: dataset distillation, spectral filtering, frequency matching, curriculum learning, unified framework
+**Keywords**: dataset distillation, spectral filtering, frequency matching, curriculum learning, unified framework  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/understanding_dataset_distillation_via_spectral_filtering/](https://en.papernotes.org/ICLR2026/model_compression/understanding_dataset_distillation_via_spectral_filtering/)  
 
 ## TL;DR
 

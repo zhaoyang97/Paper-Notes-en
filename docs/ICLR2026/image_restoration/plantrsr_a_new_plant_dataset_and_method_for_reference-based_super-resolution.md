@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de56af7631b36b1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlantRSR: A New Plant Dataset and Method for Reference-based Super-Resolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=puJNiR7JhP](https://openreview.net/forum?id=puJNiR7JhP)  
 **Code**: https://github.com/edbca/PlantRSR  
 **Area**: Image Super-Resolution / Reference-based Super-Resolution / Diffusion Models  
-**Keywords**: Reference Super-Resolution, Plant Images, Selective Matching, Texture-Guided Diffusion, Dataset
+**Keywords**: Reference Super-Resolution, Plant Images, Selective Matching, Texture-Guided Diffusion, Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/](https://en.papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/)  
 
 ## TL;DR
 This paper constructs PlantRSR, the first reference-based super-resolution (RefSR) dataset for plant scenes (containing 16,585 pairs of manually aligned HR–Ref training patches). It proposes a method specifically designed for irregular plant textures: Selective Key Region Matching (SKRM) performs matching only in texture-rich areas to significantly reduce computational costs, and the Texture-Guided Diffusion Module (TGDM) progressively refines LR features conditioned on matched reference textures. The method achieves state-of-the-art performance across PlantRSR and multiple public benchmarks with only 11.1M parameters.

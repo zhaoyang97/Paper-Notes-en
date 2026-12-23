@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f395367143586e7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Representation Level Analysis of NMT Model Robustness to Grammatical Errors
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.21224](https://arxiv.org/abs/2505.21224)  
 **Code**: [GitHub](https://github.com/issam9/nmt-robustness-analysis)  
 **Area**: LLM (Other)  
-**Keywords**: NMT Robustness, Grammatical Errors, Representation Analysis, Robustness Heads, CKA
+**Keywords**: NMT Robustness, Grammatical Errors, Representation Analysis, Robustness Heads, CKA  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/](https://en.papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/)  
 
 ## TL;DR
 

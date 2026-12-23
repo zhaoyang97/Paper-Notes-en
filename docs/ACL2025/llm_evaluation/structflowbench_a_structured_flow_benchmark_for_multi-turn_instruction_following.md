@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46bbe41a61977afe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following/) for clean math rendering, diagrams, and cross-venue search.
+
 # StructFlowBench: A Structured Flow Benchmark for Multi-turn Instruction Following
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14494](https://arxiv.org/abs/2502.14494)  
 **Code**: [Available](https://github.com/MLGroupJLU/StructFlowBench)  
 **Area**: NLP / Dialogue Evaluation / Instruction Following  
-**Keywords**: Multi-turn dialogue, structural flow, instruction following, benchmark, dialogue structure modeling
+**Keywords**: Multi-turn dialogue, structural flow, instruction following, benchmark, dialogue structure modeling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following/](https://en.papernotes.org/ACL2025/llm_evaluation/structflowbench_a_structured_flow_benchmark_for_multi-turn_instruction_following/)  
 
 ## TL;DR
 

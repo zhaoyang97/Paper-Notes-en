@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7c8e9f2a1b4d3e5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEGA: Spectral-Energy Guided Attention for Resolution Extrapolation in Diffusion Transformers
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7c8e9f2a1b4d3e5a
 **OpenReview**: [https://openreview.net/forum?id=IUujREirW0](https://openreview.net/forum?id=IUujREirW0)  
 **Code**: [https://rajabi2001.github.io/sega/](https://rajabi2001.github.io/sega/)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Transformers, Resolution Extrapolation, Rotary Position Embedding, Spectral Energy Guidance, Training-Free High-Resolution Synthesis
+**Keywords**: Diffusion Transformers, Resolution Extrapolation, Rotary Position Embedding, Spectral Energy Guidance, Training-Free High-Resolution Synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/](https://en.papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/)  
 
 ## TL;DR
 Addressing attention dilution and frequency imbalance when extrapolating Diffusion Transformers beyond their training resolutions, SEGA introduces a training-free framework that dynamically scales individual RoPE dimensions according to the latent's spectral energy, dramatically improving both global structural coherence and fine-detail fidelity.

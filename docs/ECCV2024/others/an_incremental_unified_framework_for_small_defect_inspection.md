@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4569ccc4dbcc8596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/an_incremental_unified_framework_for_small_defect_inspection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/an_incremental_unified_framework_for_small_defect_inspection/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Incremental Unified Framework for Small Defect Inspection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.08917](https://arxiv.org/abs/2312.08917)  
 **Code**: [https://github.com/jqtangust/IUF](https://github.com/jqtangust/IUF)  
 **Area**: Other  
-**Keywords**: Defect detection, incremental learning, catastrophic forgetting, semantic compression, reconstruction network
+**Keywords**: Defect detection, incremental learning, catastrophic forgetting, semantic compression, reconstruction network  
+**Web**: [https://en.papernotes.org/ECCV2024/others/an_incremental_unified_framework_for_small_defect_inspection/](https://en.papernotes.org/ECCV2024/others/an_incremental_unified_framework_for_small_defect_inspection/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 87d882a0602b6e3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Mechanisms of Collaborative Learning in VAE Recommenders
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 87d882a0602b6e3a
 **Code**: https://github.com/amazon-science/PIAVAE  
 **Area**: Recommender Systems / VAE Collaborative Filtering  
 **Keywords**: VAE Recommendation, Collaborative Filtering, Latent Sharing Radius, Input Masking, Anchor Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/](https://en.papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/)  
 
 ## TL;DR
 This paper theoretically reveals that whether users can "help each other" in VAE Collaborative Filtering (CF) is determined by their distance in the latent space (a derivable "sharing radius"). It points out that clean inputs only utilize local collaboration, while $\beta$-KL and input masking promote global collaboration at certain costs. Accordingly, the authors propose Personalized Item Alignment (PIA), a training-only anchor regularization that pulls masked user representations toward the anchor centers of their interacted items. This stabilizes the geometric structure and facilitates semantically aligned global collaboration, achieving improvements across three public datasets and online A/B tests on the Amazon streaming platform.

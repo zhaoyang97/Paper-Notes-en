@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84d29783272605f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActiveDPO: Active Direct Preference Optimization for Sample-Efficient Alignment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RD4XgyVyGh](https://openreview.net/forum?id=RD4XgyVyGh)  
 **Code**: To be confirmed  
 **Area**: Alignment RLHF / Active Learning / DPO  
-**Keywords**: Active Preference Selection, DPO, Implicit Reward, Gradient Uncertainty, Sample-Efficient Alignment
+**Keywords**: Active Preference Selection, DPO, Implicit Reward, Gradient Uncertainty, Sample-Efficient Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/](https://en.papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/)  
 
 ## TL;DR
 ActiveDPO utilizes the "aligned LLM itself" as a reward model. Based on the gradient of its implicit reward, it derives a theoretically guaranteed uncertainty criterion to actively select the most valuable preference triplets for annotation. This allows the LLM to reach higher alignment levels using fewer human preference labels under a fixed annotation budget.

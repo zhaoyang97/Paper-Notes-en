@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92636fe290092751
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/one-for-more_continual_diffusion_model_for_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/one-for-more_continual_diffusion_model_for_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-for-More: Continual Diffusion Model for Anomaly Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19848](https://arxiv.org/abs/2502.19848)  
 **Code**: [https://github.com/FuNz-0/One-for-More](https://github.com/FuNz-0/One-for-More)  
 **Area**: Image Generation/Anomaly Detection  
-**Keywords**: Continual Learning, Diffusion Model, Anomaly Detection, Gradient Projection, Singular Value Decomposition
+**Keywords**: Continual Learning, Diffusion Model, Anomaly Detection, Gradient Projection, Singular Value Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/one-for-more_continual_diffusion_model_for_anomaly_detection/](https://en.papernotes.org/CVPR2025/object_detection/one-for-more_continual_diffusion_model_for_anomaly_detection/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ tags:
   - "consistency bound"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Augmented-Action Surrogates for Multi-Expert Learning-to-Defer
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.09414](https://arxiv.org/abs/2604.09414)  
 **Area**: Learning Theory  
-**Keywords**: learning-to-defer, multi-expert routing, surrogate loss, optimization geometry, consistency bound
+**Keywords**: learning-to-defer, multi-expert routing, surrogate loss, optimization geometry, consistency bound  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/](https://en.papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/)  
 
 ## TL;DR
 Addressing optimization pathologies such as target distortion, gradient amplification, and expert starvation in augmented-action multi-expert learning-to-defer (L2D), this paper departs from the augmented-action paradigm and proposes a decoupled surrogate that pairs a softmax classifier head with independent sigmoid expert heads, achieving coordinatewise updates and an excess-risk consistency bound invariant to expert pool size.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c246111e6a0baa4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Generative Diffusion Model for Task-Oriented Infrared Imaging
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c246111e6a0baa4d
 **Code**: https://github.com/csmty/InfraredIR  
 **Area**: Diffusion Models / Infrared Image Restoration  
 **Keywords**: Infrared Imaging, One-step Diffusion, Timestep Estimation, Task-aware LoRA, Spectral Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/](https://en.papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/)  
 
 ## TL;DR
 Infrared image restoration is reformulated as "one-step diffusion" by using a lightweight predictor to align degraded inputs to the optimal timestep $\hat t$ on the diffusion trajectory. Combined with wave-domain spectral regularization to preserve thermal radiation characteristics and task-aware low-rank adaptation that switches between downstream tasks (detection/segmentation) via optimizing a few-hundred-dimensional prompt, the method outperforms existing approaches in restoration quality, semantic preservation, and efficiency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db581a176fac5fb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/) for clean math rendering, diagrams, and cross-venue search.
+
 # EpiCache: Episodic KV Cache Management for Long-Term Conversation on Resource-Constrained Environments
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.17396](https://arxiv.org/abs/2509.17396)  
 **Code**: To be confirmed  
 **Area**: Model Compression  
-**Keywords**: KV cache compression, long-term conversation, episodic management, block-wise prefilling, memory-constrained inference
+**Keywords**: KV cache compression, long-term conversation, episodic management, block-wise prefilling, memory-constrained inference  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/](https://en.papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/)  
 
 ## TL;DR
 This paper proposes EpiCache, a training-free KV cache management framework. By employing block-wise prefilling to control memory bounds, episodic clustering to preserve topic-relevant context, and sensitivity-aware budget allocation for layer-wise optimization, it achieves near full-cache accuracy with 4-6x compression and reduces peak memory by 3.7x across three long-conversation QA benchmarks.

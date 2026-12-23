@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d45fc8e6616a45c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLEDGE: Synthesizing Driving Environments with Generative Models and Rule-Based Traffic
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.17933](https://arxiv.org/abs/2403.17933)  
 **Code**: [GitHub](https://github.com/autonomousvision/sledge)  
 **Area**: Autonomous Driving  
-**Keywords**: Diffusion Transformer, Driving Simulation, Lane Graph Generation, Latent Diffusion Model, Motion Planning
+**Keywords**: Diffusion Transformer, Driving Simulation, Lane Graph Generation, Latent Diffusion Model, Motion Planning  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/](https://en.papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)  
 
 ## TL;DR
 

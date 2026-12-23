@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20ece01f0e2b94f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Evaluating Proactive Risk Awareness of Multimodal Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17455](https://arxiv.org/abs/2505.17455)  
 **Code**: [HuggingFace](https://huggingface.co/datasets/Youliang/PaSBench)  
 **Area**: Multimodal VLM
-**Keywords**: Proactive safety, risk detection, LLM evaluation, benchmark, anticipatory reasoning
+**Keywords**: Proactive safety, risk detection, LLM evaluation, benchmark, anticipatory reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/)  
 
 ## TL;DR
 

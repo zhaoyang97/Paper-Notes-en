@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 368d64e7a5cd64d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProCache: Constraint-Aware Feature Caching with Selective Computation for Diffusion Transformer Acceleration
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.17298](https://arxiv.org/abs/2512.17298)  
 **Code**: [https://github.com/macovaseas/ProCache](https://github.com/macovaseas/ProCache)  
 **Area**: Image Generation
-**Keywords**: Diffusion Transformer Acceleration, Feature Caching, Training-Free Inference, Dynamic Scheduling, Token Selection
+**Keywords**: Diffusion Transformer Acceleration, Feature Caching, Training-Free Inference, Dynamic Scheduling, Token Selection  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi/](https://en.papernotes.org/AAAI2026/image_generation/procache_constraint-aware_feature_caching_with_selective_computation_for_diffusi/)  
 
 ## TL;DR
 

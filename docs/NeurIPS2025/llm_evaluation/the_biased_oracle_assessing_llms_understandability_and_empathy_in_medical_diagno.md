@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84697cc686cfea96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Biased Oracle: Assessing LLMs' Understandability and Empathy in Medical Diagnoses
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00924](https://arxiv.org/abs/2511.00924)  
 **Code**: [https://github.com/Jeffateth/Biased_Oracle](https://github.com/Jeffateth/Biased_Oracle)  
 **Area**: Medical AI / LLM Evaluation
-**Keywords**: Medical Communication, Readability, Empathy Assessment, Demographic Bias, LLM-as-Judge
+**Keywords**: Medical Communication, Readability, Empathy Assessment, Demographic Bias, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/)  
 
 ## TL;DR
 This work systematically evaluates GPT-4o and Claude-3.7 on readability and empathy in medical diagnostic communication. Both models produce reading levels well above recommended standards (grades 9–13 vs. the recommended grades 6–8). Affective empathy varies significantly with diagnosis type and patient education level, and LLM-as-Judge exhibits severe self-serving bias (GPT inflates its own empathy scores by ~0.3 points).

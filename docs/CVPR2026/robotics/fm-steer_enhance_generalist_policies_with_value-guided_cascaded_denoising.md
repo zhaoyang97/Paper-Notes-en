@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d38001d593c007b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # FM-Steer: Enhance Generalist Policies with Value-Guided Cascaded Denoising
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d38001d593c007b5
 **Code**: https://hume-vla.github.io (Project Page)  
 **Area**: Robotics / Embodied AI / VLA  
 **Keywords**: Test-time computation, flow-matching VLA, value-guided sampling, cascaded denoising, robotic manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/](https://en.papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/)  
 
 ## TL;DR
 FM-Steer introduces a test-time computation framework for flow-matching (FM) VLA generalist policies. It employs an intermediate flow verifier to estimate Q-values for "semi-denoised" candidate actions and selects the optimal one via Best-of-N. Subsequently, a lightweight Lite-Flow denoiser asynchronously completes the remaining denoising steps. This approach enhances π0 performance by +4.4%, +25.9%, and +12.9% on LIBERO, Simpler, and real-world robots respectively, while increasing the control frequency from 4 Hz to 90 Hz without retraining the foundation model.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d0b061aa14a05be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Us00XndbVi](https://openreview.net/forum?id=Us00XndbVi)  
 **Code**: https://github.com/Stanford-Trinity/ARTEMIS  
 **Area**: Safety  
-**Keywords**: Penetration Testing, AI Agent Evaluation, Multi-agent Scaffolding, Offensive Security, Dangerous Capabilities
+**Keywords**: Penetration Testing, AI Agent Evaluation, Multi-agent Scaffolding, Offensive Security, Dangerous Capabilities  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/](https://en.papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/)  
 
 ## TL;DR
 This study presents the first controlled evaluation comparing AI agents and human cybersecurity experts within the same **real-world production network** (a university environment with approximately 8,000 hosts). The researchers simultaneously deployed 10 professional penetration testers, 6 existing agent scaffolds, and a self-developed multi-agent framework, ARTEMIS. ARTEMIS ranked second overall, identifying 9 valid vulnerabilities with an 82% valid submission rate, outperforming 9 out of 10 human professionals. In contrast, off-the-shelf scaffolds like Codex and CyAgent performed poorly. The results highlight AI's advantages in systematic enumeration, parallel exploitation, and cost-efficiency, while revealing critical weaknesses in GUI operations and high false-positive rates.

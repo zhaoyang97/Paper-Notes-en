@@ -15,13 +15,17 @@ content_hash: 06cec2db8921ee5b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computing Equilibria in Games with Stochastic Action Sets
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.16234](https://arxiv.org/abs/2602.16234)  
 **OpenReview**: [https://openreview.net/forum?id=pQ2RUGx1FY](https://openreview.net/forum?id=pQ2RUGx1FY)  
 **Area**: Learning Theory  
-**Keywords**: Games with Stochastic Action Sets, Nash Equilibrium, Compact Strategy Representation, Ranking Regret, CAT-FTPL, Stochastic Approximation
+**Keywords**: Games with Stochastic Action Sets, Nash Equilibrium, Compact Strategy Representation, Ranking Regret, CAT-FTPL, Stochastic Approximation  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/](https://en.papernotes.org/ICLR2027/learning_theory/computing_equilibria_in_games_with_stochastic_action_sets/)  
 
 ## TL;DR
 This paper formalizes Games with Stochastic Action Sets (GSAS), proves that under independent action availabilities approximate Nash equilibria in two-player zero-sum GSAS admit $O(|A_i|)$-sized compact weight representations, and introduces a two-stage CAT-FTPL and robust stochastic approximation (RSA) procedure that computes compact equilibria from sample access alone on games up to $350\times 350$.

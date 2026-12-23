@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8753022f148a0c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Hard Can It Be? Hardness-Aware Multi-Objective Unlearning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02119](https://arxiv.org/abs/2606.02119)  
 **Code**: https://github.com/aoi3142/HAMU  
 **Area**: Safety  
-**Keywords**: machine unlearning, multi-objective optimization, constrained optimization, gradient dot product, collateral forgetting
+**Keywords**: machine unlearning, multi-objective optimization, constrained optimization, gradient dot product, collateral forgetting  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/](https://en.papernotes.org/ICML2026/llm_safety/how_hard_can_it_be_hardness-aware_multi-objective_unlearning/)  
 
 ## TL;DR
 The trade-off between "forgetting vs. retaining" is formulated directly as a "per-step constrained first-order convex optimization" problem. The dot product of the retain/forget gradients, $\kappa = \bm{g_r}\cdot\bm{g_f}$, serves simultaneously as a hardness metric, a switch for update directions, and an early stopping condition. It proves more stable than baselines such as GA, GDiff, SCRUB, and KL on CIFAR-10/ResNet-20 and Llama-2-7B/WaterDrum-TOFU.

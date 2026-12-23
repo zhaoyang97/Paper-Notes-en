@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca3dba591557a999
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/optimal_and_scalable_mapf_via_multi-marginal_optimal_transport_and_schrödinger_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/optimal_and_scalable_mapf_via_multi-marginal_optimal_transport_and_schrödinger_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal and Scalable MAPF via Multi-Marginal Optimal Transport and Schrödinger Bridges
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.10917](https://arxiv.org/abs/2605.10917)  
 **Code**: Not released  
 **Area**: Robotics / Multi-Agent Path Finding / Optimal Transport  
-**Keywords**: MAPF, Multi-Marginal Optimal Transport, Schrödinger bridge, Total Unimodularity, Sinkhorn
+**Keywords**: MAPF, Multi-Marginal Optimal Transport, Schrödinger bridge, Total Unimodularity, Sinkhorn  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/optimal_and_scalable_mapf_via_multi-marginal_optimal_transport_and_schrödinger_b/](https://en.papernotes.org/ICML2026/robotics/optimal_and_scalable_mapf_via_multi-marginal_optimal_transport_and_schrödinger_b/)  
 
 ## TL;DR
 This paper characterizes anonymous Multi-Agent Path Finding (MAPF) as a class of **Markovian Multi-Marginal Optimal Transport (MMOT)**, compressing the $K^{T+1}$ dimensional transport tensor into a polynomial-scale LP (P1) and guaranteeing integer optimality through Total Unimodularity (TU). It further generalizes this into a Schrödinger bridge for Sinkhorn-style entropic relaxation (P2) to produce a "shadow transport," followed by pruning the graph based on the shadow and solving a sparse LP (P3) to recover integer solutions, achieving 3.6×–7.1× speedup under $K^{1.15}$ complexity with a cost gap <10%.

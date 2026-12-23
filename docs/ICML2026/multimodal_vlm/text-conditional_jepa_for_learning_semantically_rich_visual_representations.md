@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cad085d067c5e5b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/text-conditional_jepa_for_learning_semantically_rich_visual_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/text-conditional_jepa_for_learning_semantically_rich_visual_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-Conditional JEPA for Learning Semantically Rich Visual Representations
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03245](https://arxiv.org/abs/2605.03245)  
 **Code**: None  
 **Area**: Multimodal VLM / Self-Supervised Representation Learning  
-**Keywords**: JEPA, text-conditional, feature prediction, fine-grained vision-language, cross-attention
+**Keywords**: JEPA, text-conditional, feature prediction, fine-grained vision-language, cross-attention  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/text-conditional_jepa_for_learning_semantically_rich_visual_representations/](https://en.papernotes.org/ICML2026/multimodal_vlm/text-conditional_jepa_for_learning_semantically_rich_visual_representations/)  
 
 ## TL;DR
 This paper proposes TC-JEPA, which additionally conditions the I-JEPA masked feature predictor on image captions. Through multi-layer sparse cross-attention, patch representations become predictable under text "prompts," thereby learning semantically richer visual representations that are particularly friendly to dense prediction tasks without using contrastive loss.

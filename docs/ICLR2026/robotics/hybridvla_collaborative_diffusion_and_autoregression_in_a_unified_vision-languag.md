@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1db3b90d85f3dd5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # HybridVLA: Collaborative Diffusion and Autoregression in a Unified Vision-Language-Action Model
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1db3b90d85f3dd5e
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI (VLA)  
 **Keywords**: Vision-Language-Action, Diffusion Policy, Autoregressive, Unified Model, Collaborative Ensemble  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/](https://en.papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/)  
 
 ## TL;DR
 HybridVLA enables a single LLM backbone to simultaneously perform diffusion denoising and autoregressive action prediction within a unified token sequence. By adaptively fusing both paradigms through a confidence-based collaborative ensemble, it achieves performance gains of 17% in simulation and 19% on real robots over SOTA models.

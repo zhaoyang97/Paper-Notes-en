@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0c6de1e933de2f43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/genflowrl_shaping_rewards_with_generative_object-centric_flow_in_visual_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/genflowrl_shaping_rewards_with_generative_object-centric_flow_in_visual_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenFlowRL: Shaping Rewards with Generative Object-Centric Flow in Visual Reinforcement Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.11049](https://arxiv.org/abs/2508.11049)  
 **Code**: [Project Page](https://colinyu1.github.io/genflowrl)  
 **Area**: Image Generation
-**Keywords**: Reinforcement Learning, Object-Centric Flow, Reward Shaping, Robot Manipulation, Cross-Embodiment, Video Generative Models
+**Keywords**: Reinforcement Learning, Object-Centric Flow, Reward Shaping, Robot Manipulation, Cross-Embodiment, Video Generative Models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/genflowrl_shaping_rewards_with_generative_object-centric_flow_in_visual_reinforc/](https://en.papernotes.org/ICCV2025/image_generation/genflowrl_shaping_rewards_with_generative_object-centric_flow_in_visual_reinforc/)  
 
 ## TL;DR
 

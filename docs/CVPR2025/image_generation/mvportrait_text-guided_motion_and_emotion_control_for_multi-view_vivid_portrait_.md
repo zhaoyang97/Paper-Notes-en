@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b1978e8e607d4f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVPortrait: Text-Guided Motion and Emotion Control for Multi-View Vivid Portrait Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19383](https://arxiv.org/abs/2503.19383)  
 **Code**: Not open-sourced  
 **Area**: Image Generation/Portrait Animation  
-**Keywords**: Portrait Animation, Text-guided, FLAME, Multi-view Consistency, Diffusion Models, Facial Expression Control
+**Keywords**: Portrait Animation, Text-guided, FLAME, Multi-view Consistency, Diffusion Models, Facial Expression Control  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/](https://en.papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/)  
 
 ## TL;DR
 

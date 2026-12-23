@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1f1f9641e35e6be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust LLM Unlearning via Post Judgment and Multi-Round Thinking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GBTUVO9vkj](https://openreview.net/forum?id=GBTUVO9vkj)  
 **Code**: https://github.com/ChnIRuI/PoRT_LLM_Unlearning  
 **Area**: AI Safety / LLM Unlearning  
-**Keywords**: LLM Unlearning, Adversarial Robustness, Input Pre-filtering, Post Judgment, Selective Classification
+**Keywords**: LLM Unlearning, Adversarial Robustness, Input Pre-filtering, Post Judgment, Selective Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/](https://en.papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/)  
 
 ## TL;DR
 Addressing the issue where "input pre-filtering" LLM unlearning methods fail almost completely under prefix or composite question attacks, this paper proposes the PoRT framework. It uses In-Context Learning to clean adversarial inputs, performs confidence-based post-judgment on the "cleaned Q&A pairs," and triggers multi-round self-correction only for non-compliant or low-confidence outputs. This ensures high robustness under adversarial attacks (HFQ stabilizes above 0.83 on TOFU, WMDP hazardous knowledge accuracy stays near the 25% random baseline) while maintaining general utility and adding only approximately 1% inference overhead.

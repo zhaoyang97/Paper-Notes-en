@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 111f29bac77b2ba4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/genmo_a_generalist_model_for_human_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/genmo_a_generalist_model_for_human_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # GENMO: A GENeralist Model for Human MOtion
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.01425](https://arxiv.org/abs/2505.01425)  
 **Code**: [Project Page](https://research.nvidia.com/labs/dair/genmo)  
 **Area**: Human Understanding
-**Keywords**: Human motion modeling, motion estimation, motion generation, diffusion models, multimodal conditioning
+**Keywords**: Human motion modeling, motion estimation, motion generation, diffusion models, multimodal conditioning  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/genmo_a_generalist_model_for_human_motion/](https://en.papernotes.org/ICCV2025/human_understanding/genmo_a_generalist_model_for_human_motion/)  
 
 ## TL;DR
 

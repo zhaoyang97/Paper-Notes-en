@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: ee9e788d3b459e46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/egovoice_proactive_spoken_assistance_from_egocentric_multimodal_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/egovoice_proactive_spoken_assistance_from_egocentric_multimodal_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoVoice: Proactive Spoken Assistance from Egocentric Multimodal Streams
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1277/)  
 **Code**: [https://egocentricvoice.github.io/](https://egocentricvoice.github.io/)  
 **Area**: LLM Reasoning  
-**Keywords**: proactive assistant, egocentric vision, spoken dialogue, full-duplex MLLM, direct preference optimization
+**Keywords**: proactive assistant, egocentric vision, spoken dialogue, full-duplex MLLM, direct preference optimization  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/egovoice_proactive_spoken_assistance_from_egocentric_multimodal_streams/](https://en.papernotes.org/EMNLP2026/llm_reasoning/egovoice_proactive_spoken_assistance_from_egocentric_multimodal_streams/)  
 
 ## TL;DR
 

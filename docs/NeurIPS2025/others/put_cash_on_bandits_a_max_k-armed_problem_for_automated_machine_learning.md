@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b45d086cfc488570
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/put_cash_on_bandits_a_max_k-armed_problem_for_automated_machine_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/put_cash_on_bandits_a_max_k-armed_problem_for_automated_machine_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Put CASH on Bandits: A Max K-Armed Problem for Automated Machine Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.05226](https://arxiv.org/abs/2505.05226)  
 **Code**: [GitHub](https://github.com/amirbalef/CASH_with_Bandits)  
 **Area**: AutoML / Multi-Armed Bandits
-**Keywords**: CASH, Max K-Armed Bandit, Hyperparameter Optimization, AutoML, Upper Confidence Bound
+**Keywords**: CASH, Max K-Armed Bandit, Hyperparameter Optimization, AutoML, Upper Confidence Bound  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/put_cash_on_bandits_a_max_k-armed_problem_for_automated_machine_learning/](https://en.papernotes.org/NeurIPS2025/others/put_cash_on_bandits_a_max_k-armed_problem_for_automated_machine_learning/)  
 
 ## TL;DR
 

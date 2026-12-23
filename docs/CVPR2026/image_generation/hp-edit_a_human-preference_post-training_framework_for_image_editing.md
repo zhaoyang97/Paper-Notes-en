@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da32e242e3b1b0d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/hp-edit_a_human-preference_post-training_framework_for_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/hp-edit_a_human-preference_post-training_framework_for_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # HP-Edit: A Human-Preference Post-Training Framework for Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HP-Edit_A_Human-Preference_Post-Training_Framework_for_Image_Editing_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Image Editing / RLHF Alignment  
-**Keywords**: Image Editing, Human Preference Alignment, RLHF, Flow-GRPO, VLM Reward Model
+**Keywords**: Image Editing, Human Preference Alignment, RLHF, Flow-GRPO, VLM Reward Model  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/hp-edit_a_human-preference_post-training_framework_for_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/hp-edit_a_human-preference_post-training_framework_for_image_editing/)  
 
 ## TL;DR
 This paper proposes **HP-Edit**, a human-preference post-training framework for image editing. It fine-tunes a VLM-based automatic scorer, **HP-Scorer**, using a small amount of human-scored data to construct preference datasets and serve as a reward model. Through online Flow-GRPO post-training, pre-trained editing models (e.g., Qwen-Image-Edit-2509) are aligned with human preferences. The authors also release the RealPref-50K dataset and RealPref-Bench benchmark.

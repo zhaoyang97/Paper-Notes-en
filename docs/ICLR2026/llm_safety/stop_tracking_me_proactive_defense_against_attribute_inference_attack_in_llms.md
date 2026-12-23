@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 226564a0c29bc8b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Tracking Me! Proactive Defense Against Attribute Inference Attack in LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11528](https://arxiv.org/abs/2602.11528)  
 **Code**: [https://github.com/Jasper-Yan/TRACE-RPS](https://github.com/Jasper-Yan/TRACE-RPS)  
 **Area**: LLM Security  
-**Keywords**: Attribute Inference Attack, Privacy Protection, LLM Security, Attention Anonymization, Optimization Defense
+**Keywords**: Attribute Inference Attack, Privacy Protection, LLM Security, Attention Anonymization, Optimization Defense  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/](https://en.papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/)  
 
 ## TL;DR
 TRACE-RPS proposes a unified defense framework against LLM attribute inference attacks: TRACE utilizes attention mechanisms and reasoning chains to pinpoint privacy-leaking text elements for fine-grained anonymization, while RPS employs lightweight suffix optimization to induce model refusal, reducing attribute inference accuracy from approximately 50% to below 5%.

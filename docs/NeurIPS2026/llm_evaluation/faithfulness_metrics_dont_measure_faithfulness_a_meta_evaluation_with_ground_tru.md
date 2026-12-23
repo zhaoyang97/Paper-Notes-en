@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 827f8d87f390ad6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 827f8d87f390ad6d
 **Code**: [https://github.com/BonaFide](https://github.com/BonaFide)  
 **Area**: LLM Evaluation  
 **Keywords**: Chain-of-Thought Faithfulness, Unfaithful Explanations, Ground-Truth Benchmark, Model Auditing, Meta-Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 56ada41432bcdec6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # TandemFoilSet: Datasets for Flow Field Prediction of Tandem-Airfoil Through the Reuse of Single Airfoils
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4Z0P4Nbosn](https://openreview.net/forum?id=4Z0P4Nbosn)  
 **Area**: AI for Science / CFD Flow Field Prediction / Datasets  
-**Keywords**: Tandem-airfoil, Flow field prediction, Curriculum learning, Residual training, Graph Neural Network
+**Keywords**: Tandem-airfoil, Flow field prediction, Curriculum learning, Residual training, Graph Neural Network  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/](https://en.papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/)  
 
 ## TL;DR
 This paper introduces the first **tandem-airfoil flow field prediction dataset, TandemFoilSet** (consisting of 8104 CFD cases, with 4152 tandem configurations paired with corresponding single-airfoil data). It provides a curriculum learning benchmark centered on "reusing single-airfoil data"—utilizing freestream as a physical prior for residual pre-training, performing smooth-combining of single-airfoil predictions as estimate fields, and employing multi-network (multi-NN) sub-domain inference, reducing GNN baseline prediction errors by approximately 65%.

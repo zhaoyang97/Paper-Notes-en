@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb06bc31722085c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOR-IS: 3D Gaussian Object Removal In the Intrinsic Space
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_GOR-IS_3D_Gaussian_Object_Removal_In_the_Intrinsic_Space_CVPR_2026_paper.html)  
 **Code**: https://applezyh.github.io/GOR-IS-project-page/  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Object Removal, Intrinsic Decomposition, Global Illumination, Non-Lambertian Surfaces
+**Keywords**: 3D Gaussian Splatting, Object Removal, Intrinsic Decomposition, Global Illumination, Non-Lambertian Surfaces  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/](https://en.papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/)  
 
 ## TL;DR
 GOR-IS introduces 3D object removal by decomposing the scene from the RGB space into an intrinsic space of "material + illumination". By combining PBR-extended 3DGS with explicit light transport, it renders the reflections cast by objects on specular/metallic surfaces. It then performs completion in the view-independent material domain and employs an "illumination-aware mask" to suppress residual reflections. This successfully achieves the first correct removal of objects along with their reflections, outperforming existing methods by 13% in LPIPS and 2dB in PSNR.

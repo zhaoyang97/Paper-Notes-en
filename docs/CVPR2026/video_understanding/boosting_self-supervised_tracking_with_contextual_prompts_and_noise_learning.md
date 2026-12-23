@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55a0e4bc7431485a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Self-Supervised Tracking with Contextual Prompts and Noise Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.06092](https://arxiv.org/abs/2605.06092)  
 **Code**: None  
 **Area**: Video Understanding / Self-Supervised Learning / Visual Object Tracking  
-**Keywords**: Self-Supervised Tracking, Contextual Association, Semantic Prompts, Feature Perturbation, Curriculum Learning
+**Keywords**: Self-Supervised Tracking, Contextual Association, Semantic Prompts, Feature Perturbation, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/](https://en.papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/)  
 
 ## TL;DR
 PNTrack equips self-supervised trackers with a Dual-mode Contextual Association (DCA) mechanism. In early training stages, semantic patch tokens are fed as prompts to forward/backward tracking branches to accelerate convergence. In later stages, random background tokens are injected as noise to perturb the feature space, forcing the model to learn robust representations. This entire mechanism is enabled only during training and completely removed during inference, achieving a new self-supervised SOTA across 8 tracking benchmarks.

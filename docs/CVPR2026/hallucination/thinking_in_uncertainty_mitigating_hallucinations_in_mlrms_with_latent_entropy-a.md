@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c373667717eebd4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/thinking_in_uncertainty_mitigating_hallucinations_in_mlrms_with_latent_entropy-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/thinking_in_uncertainty_mitigating_hallucinations_in_mlrms_with_latent_entropy-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking in Uncertainty: Mitigating Hallucinations in MLRMs with Latent Entropy-Aware Decoding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Thinking_in_Uncertainty_Mitigating_Hallucinations_in_MLRMs_with_Latent_Entropy-Aware_CVPR_2026_paper.html)  
 **Code**: https://mlrm-LEAD.github.io/ (Project Page)  
 **Area**: Multimodal VLM / Hallucination Mitigation  
-**Keywords**: Multimodal Reasoning Models, Hallucination Mitigation, Entropy-Aware Decoding, Latent Superposed Reasoning, Visual Anchor Injection
+**Keywords**: Multimodal Reasoning Models, Hallucination Mitigation, Entropy-Aware Decoding, Latent Superposed Reasoning, Visual Anchor Injection  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/thinking_in_uncertainty_mitigating_hallucinations_in_mlrms_with_latent_entropy-a/](https://en.papernotes.org/CVPR2026/hallucination/thinking_in_uncertainty_mitigating_hallucinations_in_mlrms_with_latent_entropy-a/)  
 
 ## TL;DR
 This paper discovers that hallucinations in Multimodal Large Reasoning Models (MLRMs) are highly concentrated around transition words like `because/however/wait`, which correspond to high-entropy (high-uncertainty) steps. Consequently, a training-free LEAD decoding strategy is proposed: at high-entropy steps, the single sampled token is replaced with "probability-weighted continuous embeddings" to preserve multiple reasoning hypotheses and inject visual anchors to reinforce visual grounding. At low-entropy steps, the model reverts to standard discrete decoding, consistently reducing hallucinations across multiple MLRMs and benchmarks.

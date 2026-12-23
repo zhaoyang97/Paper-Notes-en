@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34d91ce3c6a192be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/evolvinggrasp_evolutionary_grasp_generation_via_efficient_preference_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/evolvinggrasp_evolutionary_grasp_generation_via_efficient_preference_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvolvingGrasp: Evolutionary Grasp Generation via Efficient Preference Alignment
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14329](https://arxiv.org/abs/2503.14329)  
 **Code**: [https://evolvinggrasp.github.io/](https://evolvinggrasp.github.io/)  
 **Area**: Robotics
-**Keywords**: Dexterous Grasping, Preference Alignment, Consistency Models, Diffusion Models, Physical Constraints
+**Keywords**: Dexterous Grasping, Preference Alignment, Consistency Models, Diffusion Models, Physical Constraints  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/evolvinggrasp_evolutionary_grasp_generation_via_efficient_preference_alignment/](https://en.papernotes.org/ICCV2025/robotics/evolvinggrasp_evolutionary_grasp_generation_via_efficient_preference_alignment/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be0fd724b32c2373
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/hierarchical_image_tokenization_for_multi-scale_image_super_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/hierarchical_image_tokenization_for_multi-scale_image_super_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Image Tokenization for Multi-Scale Image Super Resolution
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14891](https://arxiv.org/abs/2605.14891)  
 **Code**: None  
 **Area**: Model Compression / Image Super-Resolution / Visual Autoregression  
-**Keywords**: VAR, Residual Quantization, Multi-scale Super-Resolution, Hierarchical Tokenization, DPO Regularization
+**Keywords**: VAR, Residual Quantization, Multi-scale Super-Resolution, Hierarchical Tokenization, DPO Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/hierarchical_image_tokenization_for_multi-scale_image_super_resolution/](https://en.papernotes.org/ICML2026/model_compression/hierarchical_image_tokenization_for_multi-scale_image_super_resolution/)  
 
 ## TL;DR
 H-VAR reslices the VAR paradigm, which uses residual quantization for multi-scale generation, into Hierarchical Image Tokenization (HIT). This allows a small 310M model to output three meaningful intermediate resolutions (128 / 256 / 512) in a single forward pass. Combined with a DPO regularization term that favors HR outputs without requiring external reward models, it competes with the 1B-parameter VARSR on standard ISR datasets.

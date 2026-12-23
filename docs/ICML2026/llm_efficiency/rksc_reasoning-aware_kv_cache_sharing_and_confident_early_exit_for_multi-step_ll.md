@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8694940015433df3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # RKSC: Reasoning-Aware KV Cache Sharing and Confident Early Exit for Multi-Step LLM Inference
 
 **Conference**: ICML2026  
 **arXiv**: [2606.09937](https://arxiv.org/abs/2606.09937)  
 **Code**: https://github.com/AnirudhSekar/RKSC  
 **Area**: LLM Efficiency  
-**Keywords**: KV Cache, Inference Acceleration, Multi-branch Inference, Early Exit, Training-free
+**Keywords**: KV Cache, Inference Acceleration, Multi-branch Inference, Early Exit, Training-free  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/](https://en.papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/)  
 
 ## TL;DR
 RKSC is a **training-free** inference framework addressing two types of structural waste in "multi-branch inference" (running multiple reasoning trajectories followed by voting/verification). By employing "KV sharing via hidden state similarity" and "dual-level confidence early exit," it eliminates redundant prefix KV computations and excessive verification forwards. It achieves an average speedup of $3.008\times$ compared to a no-cache baseline across 5 models (7B–10B) and 4 benchmarks, with an early-exit-induced error rate of only $0.37\%$.

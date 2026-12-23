@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f7a58fca14899dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/calmqa_cultural_multilingual_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/calmqa_cultural_multilingual_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaLMQA: Exploring Culturally Specific Long-Form Question Answering across 23 Languages
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 8f7a58fca14899dd
 **Code**: [https://github.com/2015aroras/CaLMQA](https://github.com/2015aroras/CaLMQA)  
 **Area**: LLM (Other)  
 **Keywords**: Multilingual QA, cultural specificity, long-form question answering, low-resource languages, evaluation benchmarks  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/calmqa_cultural_multilingual_qa/](https://en.papernotes.org/ACL2025/llm_nlp/calmqa_cultural_multilingual_qa/)  
 
 ## TL;DR
 The first multilingual long-form question answering dataset, CaLMQA (51.7K questions, 23 languages), is constructed. Culturally specific questions are collected using a translation-free approach. The study reveals that the factuality of large language models (LLMs) on culturally specific questions (45-52%) is significantly lower than on culturally neutral questions (64-71%), with low-resource languages showing particularly poor performance.

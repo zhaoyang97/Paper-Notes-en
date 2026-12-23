@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd2c42519f1d5668
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlignSep: Temporally-Aligned Video-Queried Sound Separation with Flow Matching
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DVDkFcxU1D](https://openreview.net/forum?id=DVDkFcxU1D)  
 **Code**: https://AlignSep.github.io (Project page, promised to be open-sourced after acceptance)  
 **Area**: Audio/Speech · Audio-Visual Separation · Flow Matching Generation  
-**Keywords**: Video-Queried Sound Separation, flow matching, temporal alignment, generative separation, audio-visual consistency
+**Keywords**: Video-Queried Sound Separation, flow matching, temporal alignment, generative separation, audio-visual consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/](https://en.papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/)  
 
 ## TL;DR
 AlignSep shifts "Video-Queried Sound Separation (VQSS)" from the mainstream time-frequency masking discriminative paradigm to a flow matching-based generative paradigm. By employing a temporally-aligned vector field estimator implemented with "temporal concatenation + non-cross-attention Transformer," it enforces frame-by-frame synchronization between audio and video. This allows for clean extraction of on-screen target sounds in difficult scenarios with intra-class interference and overlapping tracks, achieving a temporal alignment score $T_{A\text{-}V}$ of 95.76% on the self-constructed VGGSound-Hard benchmark.

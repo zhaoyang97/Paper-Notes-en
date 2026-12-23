@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ced27bee4145dcee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent-SAMA: State-Aware Mobile Assistant
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.23596v3](https://arxiv.org/abs/2505.23596v3)  
 **Code**: [Zenodo](https://doi.org/10.5281/zenodo.15430187)  
 **Area**: Other
-**Keywords**: GUI Agent, Finite State Machine, Multi-Agent Collaboration, Error Recovery, Mobile Task Automation
+**Keywords**: GUI Agent, Finite State Machine, Multi-Agent Collaboration, Error Recovery, Mobile Task Automation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/](https://en.papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/)  
 
 ## TL;DR
 This paper proposes Agent-SAMA, which for the first time introduces a finite state machine (FSM) into mobile GUI agents, modeling UI screens as states and user actions as transitions. Four specialized agents collaborate to achieve state-aware task planning, execution verification, and error recovery, improving success rate by up to 12% and recovery rate by 13.8% on cross-app benchmarks.

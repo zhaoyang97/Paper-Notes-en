@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c048df53dbaa7da8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaJudge: Adaptive Multi-Perspective Judging for Reward Modeling
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.08097](https://arxiv.org/abs/2601.08097)  
 **Code**: TBD  
 **Area**: RLHF Alignment  
-**Keywords**: Reward Model, Adaptive Pooling, Mixture-of-Pooling, Representation Refinement, Preference Learning
+**Keywords**: Reward Model, Adaptive Pooling, Mixture-of-Pooling, Representation Refinement, Preference Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/](https://en.papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/)  
 
 ## TL;DR
 To address two structural defects in reward models—the fixed spatial inductive bias and the misalignment between generative backbone representations and discriminative tasks caused by "compressing the entire sequence into a scalar via fixed pooling (e.g., last-token)"—AdaJudge proposes a gated refinement block to reshape representations into a discriminative space. It then utilizes "domain-aware gated multi-perspective pooling" to dynamically fuse evidence from last-token, mean, and attention poolings conditioned on the prompt. This approach allows 4B/8B models to outperform strong 27B off-the-shelf reward models on RM-Bench and JudgeBench.

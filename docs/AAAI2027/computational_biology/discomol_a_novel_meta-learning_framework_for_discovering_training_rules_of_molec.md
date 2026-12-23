@@ -11,12 +11,17 @@ tags:
   - Cross-Task Generalization
 content_hash: 361db2c33e62023e
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.10898](https://arxiv.org/abs/2612.10898)  
 **Area**: Computational Biology  
-**Keywords**: physicochemical regression, statistical representation, root mean squared error, cross-task generalization
+**Keywords**: physicochemical regression, statistical representation, root mean squared error, cross-task generalization  
+**Web**: [https://en.papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/](https://en.papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/)  
 
 ## TL;DR
 

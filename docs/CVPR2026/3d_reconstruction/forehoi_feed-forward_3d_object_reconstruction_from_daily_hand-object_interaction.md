@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f42272054e1f4cca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForeHOI: Feed-forward 3D Object Reconstruction from Daily Hand-Object Interaction Videos
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f42272054e1f4cca
 **Code**: https://github.com/Tao-11-chen/ForeHOI  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Hand-Object Interaction, Feed-forward Reconstruction, 3D Shape Completion, Diffusion Models, Occlusion Completion  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/)  
 
 ## TL;DR
 ForeHOI utilizes an end-to-end feed-forward network to directly reconstruct the geometry of objects heavily occluded by hands from monocular hand-object interaction videos. By leveraging a dual-branch diffusion model that simultaneously predicts "completed 2D object masks" and "complete 3D voxels" with bi-directional interaction, it compresses tasks that previously required hours of optimization to under one minute, while surpassing optimization-based methods in accuracy.

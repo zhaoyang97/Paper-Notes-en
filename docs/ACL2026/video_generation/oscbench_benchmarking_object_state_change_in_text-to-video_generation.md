@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01498803298ef921
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSCBench: Benchmarking Object State Change in Text-to-Video Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.11698](https://arxiv.org/abs/2603.11698)  
 **Code**: [Project Page](https://hanxjing.github.io/OSCBench)  
 **Area**: Video Generation  
-**Keywords**: Text-to-video, Object State Change, Evaluation Benchmark, Cooking Scenes, Multimodal Evaluation
+**Keywords**: Text-to-video, Object State Change, Evaluation Benchmark, Cooking Scenes, Multimodal Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/](https://en.papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/)  
 
 ## TL;DR
 The authors propose OSCBench—the first benchmark specifically designed to evaluate Object State Change (OSC) capabilities in text-to-video (T2V) models. Built on cooking scenarios with 1,120 prompts covering Regular, Novel, and Compositional scenarios, the benchmark reveals that even the strongest T2V models achieve an OSC accuracy of only 0.786.

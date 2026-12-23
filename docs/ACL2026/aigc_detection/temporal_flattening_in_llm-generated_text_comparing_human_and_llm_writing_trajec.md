@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f4c6daa8ce81410
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Flattening in LLM-Generated Text: Comparing Human and LLM Writing Trajectories
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.12097](https://arxiv.org/abs/2604.12097)  
 **Code**: [GitHub](https://github.com/yjkim717/Cognitive-Emotional-Trajectories)  
 **Area**: AIGC Detection  
-**Keywords**: Temporal Flattening, LLM-generated Text Detection, Longitudinal Writing Analysis, Cognitive-Emotional Features, Synthetic Data
+**Keywords**: Temporal Flattening, LLM-generated Text Detection, Longitudinal Writing Analysis, Cognitive-Emotional Features, Synthetic Data  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/](https://en.papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 986cfde98ea341ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/) for clean math rendering, diagrams, and cross-venue search.
+
 # DemoGrasp: Universal Dexterous Grasping from a Single Demonstration
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Bf4FeuW0Mr](https://openreview.net/forum?id=Bf4FeuW0Mr)  
 **Code**: Project Page https://research.beingbeyond.com/demograsp  
 **Area**: Robotics / Embodied AI / Dexterous Grasping  
-**Keywords**: Dexterous Grasping, Demonstration Editing, Single-step Reinforcement Learning, Sim-to-Real, Flow Matching Policy
+**Keywords**: Dexterous Grasping, Demonstration Editing, Single-step Reinforcement Learning, Sim-to-Real, Flow Matching Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/](https://en.papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/)  
 
 ## TL;DR
 DemoGrasp starts from **a single** successful grasp demonstration. The RL policy learns only "how to edit this demonstration" (modifying wrist pose to decide where to grasp and finger joints to decide how to grasp), compressing high-dimensional long-horizon dexterous grasping into a single-step decision problem. Using a minimalist reward of binary success and collision penalty, a universal policy is trained on thousands of objects, achieving 95% success in simulation and 86.5% on 110 unseen objects in the real world, with cross-robot transfer across seven embodiments.

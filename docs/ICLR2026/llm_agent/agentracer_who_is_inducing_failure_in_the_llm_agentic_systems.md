@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef2ad3a9373ea2e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l05DseqvuD](https://openreview.net/forum?id=l05DseqvuD)  
 **Code**: https://github.com/bingreeky/AgenTracer  
 **Area**: LLM Agent / Multi-Agent Systems / Failure Attribution  
-**Keywords**: Failure Attribution, Multi-Agent Systems, Counterfactual Replay, Fault Injection, Reinforcement Learning
+**Keywords**: Failure Attribution, Multi-Agent Systems, Counterfactual Replay, Fault Injection, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/](https://en.papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/)  
 
 ## TL;DR
 AgenTracer employs "counterfactual replay + programmatic fault injection" to automatically annotate multi-agent failure trajectories, constructing the TracerTraj-2.5K dataset. It then trains a lightweight 8B "failure tracer" using multi-granularity reinforcement learning. On the Who&When benchmark, it localizes decisive errors to specific agents and steps, outperforming giant models like Gemini-1.5-Pro and Claude-3.5-Sonnet by up to 18.18% in agent-level accuracy. Furthermore, providing feedback to off-the-shelf systems like MetaGPT and MaAS leads to performance gains of 4.8~14.2%.

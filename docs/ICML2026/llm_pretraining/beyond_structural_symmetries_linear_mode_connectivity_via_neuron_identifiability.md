@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9b360171065d4f35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Structural Symmetries: Linear Mode Connectivity via Neuron Identifiability
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 9b360171065d4f35
 **Code**: https://github.com/vuenc/neuron-identifiability  
 **Area**: Optimization & Theory  
 **Keywords**: Parameter Symmetry, Neuron Identifiability, Linear Mode Connectivity, Model Merging, Loss Landscape  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/](https://en.papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/)  
 
 ## TL;DR
 

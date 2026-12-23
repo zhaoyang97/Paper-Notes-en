@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaf804c7e5008871
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalizing LLMs with Binary Feedback: A Preference-Corrected Optimization Framework
 
 **Conference**: ACL2026  
 **arXiv**: [2605.10043](https://arxiv.org/abs/2605.10043)  
 **Code**: Not released  
 **Area**: LLM Personalization / Preference Optimization / Recommendation & User Modeling  
-**Keywords**: LLM Personalization, Binary Feedback, PU Learning, Preference Recalibration, User Diversity
+**Keywords**: LLM Personalization, Binary Feedback, PU Learning, Preference Recalibration, User Diversity  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/](https://en.papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/)  
 
 ## TL;DR
 This paper proposes C-BPO, which treats target user history as positive feedback and other users' history as noisy unlabeled negative feedback. It utilizes PU learning to correct the mis-penalization caused by "preference overlap," allowing the LLM to learn unique user preferences without suppressing general task capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0324146561ede94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming the Untamed: Graph-Based Knowledge Retrieval and Reasoning for MLLMs to Conquer the Unknown
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.17589](https://arxiv.org/abs/2506.17589)  
 **Code**: [github.com/wbw520/MH-MMKG](https://github.com/wbw520/MH-MMKG)  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal Knowledge Graph, Multi-Agent Retrieval, MLLM, Knowledge-Augmented Reasoning, Game Cognition
+**Keywords**: Multimodal Knowledge Graph, Multi-Agent Retrieval, MLLM, Knowledge-Augmented Reasoning, Game Cognition  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/](https://en.papernotes.org/ICCV2025/vlm_reasoning/taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3c421e447638a086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCR-GS: COLMAP-Free 3D Gaussian Splatting via Pose Co-Regularizations
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.13891](https://arxiv.org/abs/2507.13891)  
 **Authors**: Yu Wei, Jiahui Zhang, Xiaoqin Zhang, Ling Shao, Shijian Lu (NTU, ZJUT, UCAS)
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Gaussian Splatting, COLMAP-Free, Camera Pose Estimation, DINO Features, Wavelet Transform, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, COLMAP-Free, Camera Pose Estimation, DINO Features, Wavelet Transform, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/](https://en.papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8830d7ec3a36c1b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/cola_collaborative_low-rank_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/cola_collaborative_low-rank_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLA: Collaborative Low-Rank Adaptation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.15471](https://arxiv.org/abs/2505.15471)  
 **Code**: [https://github.com/zyy-2001/CoLA](https://github.com/zyy-2001/CoLA)  
 **Area**: Others (Parameter-Efficient Fine-Tuning)  
-**Keywords**: LoRA, parameter-efficient fine-tuning, Low-Rank Adaptation, Multi-Task Learning, LLM Fine-Tuning
+**Keywords**: LoRA, parameter-efficient fine-tuning, Low-Rank Adaptation, Multi-Task Learning, LLM Fine-Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/cola_collaborative_low-rank_adaptation/](https://en.papernotes.org/ACL2025/model_compression/cola_collaborative_low-rank_adaptation/)  
 
 ## TL;DR
 

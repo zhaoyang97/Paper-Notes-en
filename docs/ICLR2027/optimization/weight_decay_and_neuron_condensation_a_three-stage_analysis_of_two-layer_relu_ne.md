@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 2f64035272a9eb38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weight Decay and Neuron Condensation: A Three-Stage Analysis of Two-Layer ReLU Networks
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04533](https://arxiv.org/abs/2610.04533)  
 **OpenReview**: [https://openreview.net/forum?id=Gsk2rxmUh6](https://openreview.net/forum?id=Gsk2rxmUh6)  
 **Area**: Optimization & Theory  
-**Keywords**: Weight Decay, Neuron Condensation, Training Dynamics, Two-Layer ReLU Networks, Neural Tangent Kernel
+**Keywords**: Weight Decay, Neuron Condensation, Training Dynamics, Two-Layer ReLU Networks, Neural Tangent Kernel  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/](https://en.papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/)  
 
 ## TL;DR
 This paper explains how weight decay induces neuron condensation in two-layer ReLU networks initialized in the large-scale NTK regime, decomposing gradient flow into rapid fitting, amplitude compression, and exponential angular condensation driven by an amplified residual correlation field.

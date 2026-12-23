@@ -13,6 +13,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboWits: Unexpected Challenges for Robotic Creative Problem Solving
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=0dyy3qodV0](https://openreview.net/forum?id=0dyy3qodV0)  
 **Code**: [https://github.com/umass-embodied-agi/RoboWits](https://github.com/umass-embodied-agi/RoboWits)  
 **Area**: Robotics  
-**Keywords**: Bi-manual Manipulation, Cognitive Reasoning, Creative Tool Use, Unexpected Challenges, Multi-Agent Benchmark Generation
+**Keywords**: Bi-manual Manipulation, Cognitive Reasoning, Creative Tool Use, Unexpected Challenges, Multi-Agent Benchmark Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/](https://en.papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/)  
 
 ## TL;DR
 Introduces RoboWits, the first robotic benchmark dedicated to evaluating bi-manual creative problem-solving and strategy adaptation under unexpected physical challenges, powered by an automated multi-agent task generation and mutation pipeline that systematically exposes the reasoning brittleness of modern VLAs.

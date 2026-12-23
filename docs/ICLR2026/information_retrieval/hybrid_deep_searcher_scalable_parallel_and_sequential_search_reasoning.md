@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df75a32e4504293a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/hybrid_deep_searcher_scalable_parallel_and_sequential_search_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/hybrid_deep_searcher_scalable_parallel_and_sequential_search_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Deep Searcher: Scalable Parallel and Sequential Search Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.19113](https://arxiv.org/abs/2508.19113)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Deep Search, Parallel Search, Retrieval-Augmented Generation, Large Reasoning Models, Test-time Search Scaling
+**Keywords**: Deep Search, Parallel Search, Retrieval-Augmented Generation, Large Reasoning Models, Test-time Search Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/hybrid_deep_searcher_scalable_parallel_and_sequential_search_reasoning/](https://en.papernotes.org/ICLR2026/information_retrieval/hybrid_deep_searcher_scalable_parallel_and_sequential_search_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e82ecf491c9a4ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAVEN: Radar Adaptive Vision Encoders for Efficient Chirp-wise Object Detection and Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sen_RAVEN_Radar_Adaptive_Vision_Encoders_for_Efficient_Chirp_wise_Object_Detection_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Radar Perception / Object Detection / Free Space Segmentation  
-**Keywords**: FMCW Radar, State Space Models, Virtual MIMO, Streaming Chirp-wise Inference, Early Exit
+**Keywords**: FMCW Radar, State Space Models, Virtual MIMO, Streaming Chirp-wise Inference, Early Exit  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/](https://en.papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/)  
 
 ## TL;DR
 RAVEN treats the raw ADC stream of mmWave FMCW radar as a temporal sequence based on "chirp arrival time." It employs independent State Space Models (SSMs) for each receiving channel to preserve the phase structure of the MIMO array, utilizes a lightweight cross-attention mechanism as a "learnable beamformer" to reconstruct virtual antenna features, and enables detection/segmentation results before a frame is fully collected through chirp-wise early exit. It achieves SOTA performance on two automotive radar datasets while reducing computation by up to $170\times$ and end-to-end latency by $4\times$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93ae2e8a2115a31d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Gradient Flow Approach to Solving Inverse Problems with Latent Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19276](https://arxiv.org/abs/2509.19276)  
 **Code**: None  
 **Area**: Diffusion Models / Inverse Problems / Bayesian Inference
-**Keywords**: latent diffusion model, Wasserstein gradient flow, inverse problem, posterior sampling, KL divergence
+**Keywords**: latent diffusion model, Wasserstein gradient flow, inverse problem, posterior sampling, KL divergence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/](https://en.papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/)  
 
 ## TL;DR
 This paper proposes DWGF (Diffusion-regularized Wasserstein Gradient Flow), which rigorously formalizes posterior sampling with latent diffusion models as a regularized gradient flow of KL divergence in the Wasserstein-2 space. An ODE system in the latent space is derived to solve image inverse problems, achieving substantially higher PSNR than baselines on inpainting and super-resolution tasks on FFHQ-512.

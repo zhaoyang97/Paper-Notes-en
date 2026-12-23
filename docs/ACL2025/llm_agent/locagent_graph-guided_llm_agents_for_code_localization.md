@@ -13,7 +13,12 @@ date: 2026-05-08
 content_hash: 76b0a3d6e65962b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/locagent_graph-guided_llm_agents_for_code_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/locagent_graph-guided_llm_agents_for_code_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LocAgent: Graph-Guided LLM Agents for Code Localization
+
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/locagent_graph-guided_llm_agents_for_code_localization/](https://en.papernotes.org/ACL2025/llm_agent/locagent_graph-guided_llm_agents_for_code_localization/)  
 
 | Conference | Area | arXiv | Code |
 |------|------|-------|------|

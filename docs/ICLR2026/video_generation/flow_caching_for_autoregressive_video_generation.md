@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 38941c4fc80ff534
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/flow_caching_for_autoregressive_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/flow_caching_for_autoregressive_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Caching for Autoregressive Video Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 38941c4fc80ff534
 **Code**: [https://github.com/mikeallen39/FlowCache](https://github.com/mikeallen39/FlowCache)  
 **Area**: Video Generation / Inference Acceleration  
 **Keywords**: Autoregressive Video Generation, Feature Caching, KV Cache Compression, Diffusion Transformer, Training-free Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/flow_caching_for_autoregressive_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/flow_caching_for_autoregressive_video_generation/)  
 
 ## TL;DR
 FlowCache identifies that different chunks in autoregressive video generation are in heterogeneous denoising states at the same timestep. Consequently, it replaces "uniform whole-frame caching" with an independent chunkwise adaptive caching strategy, complemented by a joint importance-redundancy KV cache compression. This achieves 2.38× and 6.7× speedups on MAGI-1 and SkyReels-V2, respectively, with near-lossless visual quality.

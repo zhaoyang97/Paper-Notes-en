@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b7d172b6279e965
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/movsemcl_movement-semantics_contrastive_learning_for_trajectory_similarity_exten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/movsemcl_movement-semantics_contrastive_learning_for_trajectory_similarity_exten/) for clean math rendering, diagrams, and cross-venue search.
+
 # MovSemCL: Movement-Semantics Contrastive Learning for Trajectory Similarity (Extension)
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.12061](https://arxiv.org/abs/2511.12061)  
 **Code**: [https://github.com/ryanlaics/MovSemCL](https://github.com/ryanlaics/MovSemCL)  
 **Area**: Self-Supervised Learning / Trajectory Analysis
-**Keywords**: trajectory similarity, contrastive learning, movement semantics, hierarchical encoding, curvature-guided augmentation
+**Keywords**: trajectory similarity, contrastive learning, movement semantics, hierarchical encoding, curvature-guided augmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/movsemcl_movement-semantics_contrastive_learning_for_trajectory_similarity_exten/](https://en.papernotes.org/AAAI2026/object_detection/movsemcl_movement-semantics_contrastive_learning_for_trajectory_similarity_exten/)  
 
 ## TL;DR
 

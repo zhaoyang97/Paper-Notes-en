@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e9c6a1919c12b77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_alignment/magicid_hybrid_preference_optimization_for_id-consistent_and_dynamic-preserved_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_alignment/magicid_hybrid_preference_optimization_for_id-consistent_and_dynamic-preserved_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagicID: Hybrid Preference Optimization for ID-Consistent and Dynamic-Preserved Video Customization
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12689](https://arxiv.org/abs/2503.12689)  
 **Code**: [echopluto.github.io/MagicID-project](https://echopluto.github.io/MagicID-project/)  
 **Area**: Video Generation / Preference Alignment
-**Keywords**: Video Customization, Identity Consistency, Preference Optimization, Diffusion Models, Hybrid Sampling
+**Keywords**: Video Customization, Identity Consistency, Preference Optimization, Diffusion Models, Hybrid Sampling  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_alignment/magicid_hybrid_preference_optimization_for_id-consistent_and_dynamic-preserved_v/](https://en.papernotes.org/ICCV2025/llm_alignment/magicid_hybrid_preference_optimization_for_id-consistent_and_dynamic-preserved_v/)  
 
 ## TL;DR
 

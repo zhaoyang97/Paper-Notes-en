@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afe3e0cf62bab7b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turning Drift into Constraint: Robust Reasoning Alignment in Non-Stationary Multi-Stream Environments
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.04142](https://arxiv.org/abs/2510.04142)  
 **Code**: https://github.com/XiaoyuYoung/APO (Available)  
 **Area**: Medical Imaging / Multimodal VLM / Alignment RLHF  
-**Keywords**: Multi-source Alignment, Concept Drift, Preference Optimization, Chest X-ray Diagnosis, Plackett-Luce
+**Keywords**: Multi-source Alignment, Concept Drift, Preference Optimization, Chest X-ray Diagnosis, Plackett-Luce  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/](https://en.papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/)  
 
 ## TL;DR
 This paper reinterprets the reasoning "drift" among multiple MLLMs as negative constraints in DPO. By utilizing a Plackett-Luce preference loss to simultaneously suppress divergent trajectories from $N$ source models, a 7B student model outperforms all source teachers in chest X-ray classification and report generation tasks using only 10% of MIMIC-CXR without requiring ground-truth reports.

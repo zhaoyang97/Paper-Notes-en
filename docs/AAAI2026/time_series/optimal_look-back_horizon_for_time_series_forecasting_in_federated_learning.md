@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ea13e1c81a21d75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/optimal_look-back_horizon_for_time_series_forecasting_in_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/optimal_look-back_horizon_for_time_series_forecasting_in_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Look-back Horizon for Time Series Forecasting in Federated Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12791](https://arxiv.org/abs/2511.12791)  
 **Code**: None  
 **Area**: Time Series Forecasting / Federated Learning
-**Keywords**: time series forecasting, federated learning, look-back horizon, intrinsic space, Bayesian loss decomposition
+**Keywords**: time series forecasting, federated learning, look-back horizon, intrinsic space, Bayesian loss decomposition  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/optimal_look-back_horizon_for_time_series_forecasting_in_federated_learning/](https://en.papernotes.org/AAAI2026/time_series/optimal_look-back_horizon_for_time_series_forecasting_in_federated_learning/)  
 
 ## TL;DR
 

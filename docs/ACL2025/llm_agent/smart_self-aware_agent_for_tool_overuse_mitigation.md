@@ -9,6 +9,12 @@ tags:
 date: 2026-05-08
 content_hash: 40fc30e4c8793af9
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/) for clean math rendering, diagrams, and cross-venue search.
+
+**Web**: [https://en.papernotes.org/ACL2025/](https://en.papernotes.org/ACL2025/)  
+
 ## Related Papers
 
 - [\[ACL 2025\] Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement](gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement.md)

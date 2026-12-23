@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0b7bdb5f265e45f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GARLIC: Graph Attention-based Relational Learning of Multivariate Time Series in Intensive Care
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4ZAwmIaA9y](https://openreview.net/forum?id=4ZAwmIaA9y)  
 **Code**: To be confirmed  
 **Area**: Irregular Multivariate Time Series / Interpretable Medical AI  
-**Keywords**: ICU Monitoring, Irregular Sampling, Missing Value Imputation, Graph Attention, Self-interpretable Models, Time Series Classification
+**Keywords**: ICU Monitoring, Irregular Sampling, Missing Value Imputation, Graph Attention, Self-interpretable Models, Time Series Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/](https://en.papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/)  
 
 ## TL;DR
 GARLIC chains "exponential decay imputation + time-lagged signal graph message passing + cross-dimensional sequence attention" into an end-to-end pipeline. It not only achieves a new SOTA for ICU irregular multivariate time series prognosis but also provides endogenous explanations at the observation, signal, and edge levels using learned attention weights and graph edges.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd09744c0bd44354
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/temporal_reasoning_for_timeline_summarisation_in_social_media/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/temporal_reasoning_for_timeline_summarisation_in_social_media/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Reasoning for Timeline Summarisation in Social Media
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.00152](https://arxiv.org/abs/2501.00152)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Temporal Reasoning, Timeline Summarisation, Knowledge Distillation, Social Media, Mental Health
+**Keywords**: Temporal Reasoning, Timeline Summarisation, Knowledge Distillation, Social Media, Mental Health  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/temporal_reasoning_for_timeline_summarisation_in_social_media/](https://en.papernotes.org/ACL2025/llm_nlp/temporal_reasoning_for_timeline_summarisation_in_social_media/)  
 
 ## TL;DR
 

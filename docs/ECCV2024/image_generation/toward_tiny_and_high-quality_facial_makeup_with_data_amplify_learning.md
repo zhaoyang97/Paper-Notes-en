@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95080425d56aeab3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Tiny and High-quality Facial Makeup with Data Amplify Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.15033](https://arxiv.org/abs/2403.15033)  
 **Code**: [Yes](https://github.com/TinyBeauty)  
 **Area**: Human Understanding  
-**Keywords**: Facial Makeup Transfer, Data Amplify Learning, Diffusion Models, Lightweight Models, Mobile Deployment
+**Keywords**: Facial Makeup Transfer, Data Amplify Learning, Diffusion Models, Lightweight Models, Mobile Deployment  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/](https://en.papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/)  
 
 ## TL;DR
 

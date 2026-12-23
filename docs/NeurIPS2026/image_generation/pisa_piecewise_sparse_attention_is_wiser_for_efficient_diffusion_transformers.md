@@ -13,6 +13,9 @@ tags:
   - "Training-free Acceleration"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # PISA: Piecewise Sparse Attention Is Wiser for Efficient Diffusion Transformers
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **Code**: [https://github.com/xie-lab-ml/piecewise-sparse-attention](https://github.com/xie-lab-ml/piecewise-sparse-attention)  
 **Area**: Image Generation  
 **Keywords**: Diffusion Transformer, Sparse Attention, Piecewise Approximation, Taylor Expansion, Training-free Acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/](https://en.papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/)  
 
 ## TL;DR
 Addressing the severe quality degradation of conventional block sparse attention caused by truncating unselected blocks under high sparsity, PISA introduces a training-free piecewise sparse attention framework that combines exact computation for critical blocks with block-wise Taylor expansion for unselected blocks within a unified online Softmax, delivering 1.2×–2.57× lossless end-to-end acceleration across Wan2.1, Hunyuan-Video, and FLUX.

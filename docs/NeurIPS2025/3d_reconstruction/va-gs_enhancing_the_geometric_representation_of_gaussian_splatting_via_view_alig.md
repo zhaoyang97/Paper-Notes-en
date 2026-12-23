@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eedfc72abcba88f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/va-gs_enhancing_the_geometric_representation_of_gaussian_splatting_via_view_alig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/va-gs_enhancing_the_geometric_representation_of_gaussian_splatting_via_view_alig/) for clean math rendering, diagrams, and cross-venue search.
+
 # VA-GS: Enhancing the Geometric Representation of Gaussian Splatting via View Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11473](https://arxiv.org/abs/2510.11473)  
 **Code**: [GitHub](https://github.com/LeoQLi/VA-GS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, surface reconstruction, multi-view alignment, normal consistency, geometric representation
+**Keywords**: 3D Gaussian Splatting, surface reconstruction, multi-view alignment, normal consistency, geometric representation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/va-gs_enhancing_the_geometric_representation_of_gaussian_splatting_via_view_alig/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/va-gs_enhancing_the_geometric_representation_of_gaussian_splatting_via_view_alig/)  
 
 ## TL;DR
 

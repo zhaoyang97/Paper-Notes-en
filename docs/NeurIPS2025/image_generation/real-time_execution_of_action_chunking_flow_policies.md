@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8656c2a087ab95c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Execution of Action Chunking Flow Policies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07339](https://arxiv.org/abs/2506.07339)  
 **Code**: [Project Page](https://pi.website/research/real_time_chunking)  
 **Area**: Diffusion/Flow Models / Robot Control
-**Keywords**: Real-time inference, action chunking, flow matching, inpainting guidance, VLA
+**Keywords**: Real-time inference, action chunking, flow matching, inpainting guidance, VLA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/](https://en.papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/)  
 
 ## TL;DR
 

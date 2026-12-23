@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7787a572aa22543
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Libra-VLA: Achieving Learning Equilibrium via Asynchronous Coarse-to-Fine Dual-System
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.24921](https://arxiv.org/abs/2604.24921)  
 **Code**: <https://libra-vla.github.io/>  
 **Area**: VLA / Embodied AI / Dual-System Architecture  
-**Keywords**: Vision-Language-Action Models, Hybrid Action Space, Dual-System, Asynchronous Execution, Coarse-to-Fine
+**Keywords**: Vision-Language-Action Models, Hybrid Action Space, Dual-System, Asynchronous Execution, Coarse-to-Fine  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/](https://en.papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/)  
 
 ## TL;DR
 Libra-VLA decomposes robot actions into a hybrid action space of "discrete macro-intent + continuous micro-pose." It utilizes System 2 (VLM + parallel coarse-action head) for low-frequency planning and System 1 (diffusion transformer + independent SigLIP encoder) for high-frequency refinement. Achieving true asynchronous execution via an intent buffer, it reaches a SoTA of 97.2% on LIBERO and 79.5% zero-shot on LIBERO-Plus (10% higher than the previous OpenVLA-OFT+).

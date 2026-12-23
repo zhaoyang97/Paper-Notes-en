@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6e034c733f5da86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAURA: Generalizable Approach for Unified Restoration and Rendering of Arbitrary Views
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08221](https://arxiv.org/abs/2407.08221)  
 **Code**: [https://vinayak-vg.github.io/GAURA](https://vinayak-vg.github.io/GAURA)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Image Restoration, Generalizable Degradation Handling, Generalizable NeRF, Transformer
+**Keywords**: Novel View Synthesis, Image Restoration, Generalizable Degradation Handling, Generalizable NeRF, Transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/](https://en.papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)  
 
 ## TL;DR
 

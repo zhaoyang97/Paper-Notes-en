@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6e24c4a6bc38105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindZero: Learning Online Mental Reasoning with Zero Annotations
 
 **Conference**: ICML2026  
 **arXiv**: [2606.00240](https://arxiv.org/abs/2606.00240)  
 **Code**: https://scai.cs.jhu.edu/MindZero  
 **Area**: Reinforcement Learning / Theory of Mind / Multimodal LLM Post-training  
-**Keywords**: Mental Reasoning, GRPO, Self-Supervised RL, Variational Inference, Proactive Assistance
+**Keywords**: Mental Reasoning, GRPO, Self-Supervised RL, Variational Inference, Proactive Assistance  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/](https://en.papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/)  
 
 ## TL;DR
 MindZero reformulates Bayesian Inverse Planning (BIP) into a "self-supervised RL" objective for multimodal LLMs. The reward maximizes the likelihood of observed human actions given the generated mental hypotheses. Trained via GRPO, the model achieves single-forward, fast, and robust online mental reasoning without requiring any manual mental annotations.

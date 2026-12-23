@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe89036de7f3a233
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/the_reasoning_trap_how_enhancing_llm_reasoning_amplifies_tool_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/the_reasoning_trap_how_enhancing_llm_reasoning_amplifies_tool_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Reasoning Trap: How Enhancing LLM Reasoning Amplifies Tool Hallucination
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.22977](https://arxiv.org/abs/2510.22977)  
 **Code**: [GitHub](https://github.com/albert-y1n/Reasoning_Trap)  
 **Area**: Hallucination Detection  
-**Keywords**: Tool Hallucination, Reasoning Enhancement, Reinforcement Learning, Reliability-Capability Trade-off, LLM Agents
+**Keywords**: Tool Hallucination, Reasoning Enhancement, Reinforcement Learning, Reliability-Capability Trade-off, LLM Agents  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/the_reasoning_trap_how_enhancing_llm_reasoning_amplifies_tool_hallucination/](https://en.papernotes.org/ACL2026/hallucination/the_reasoning_trap_how_enhancing_llm_reasoning_amplifies_tool_hallucination/)  
 
 ## TL;DR
 

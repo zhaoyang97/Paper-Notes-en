@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0fe9a2ba9ff3f89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RPM: Reasoning-Level Personalization for Black-Box Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKKVLHFzZ8](https://openreview.net/forum?id=oKKVLHFzZ8)  
 **Code**: https://github.com/jieyong99/RPM  
 **Area**: LLM Personalization / Black-Box LLMs / Recommendation & User Modeling  
-**Keywords**: Black-box LLM personalization, reasoning-level personalization, user behavior modeling, features and factors, reasoning path retrieval
+**Keywords**: Black-box LLM personalization, reasoning-level personalization, user behavior modeling, features and factors, reasoning path retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/](https://en.papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/)  
 
 ## TL;DR
 RPM upgrades black-box LLM personalization from "aligning final responses" to "aligning underlying reasoning processes." It automatically extracts a structured user model of "features → factors → statistics" from raw user history, constructs personalized reasoning paths for each history entry, and feeds these reasoning examples to the model via feature-based retrieval. This enables the LLM to reason following the user's private logic, consistently outperforming existing response-level personalization methods across four task categories with enhanced interpretability.

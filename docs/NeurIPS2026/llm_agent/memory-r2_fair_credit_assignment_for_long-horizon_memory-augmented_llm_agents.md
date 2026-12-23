@@ -12,13 +12,17 @@ tags:
 date: 2026-12-01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.21768](https://arxiv.org/abs/2605.21768)  
 **Code**: [https://github.com/xxx](https://github.com/xxx)  
 **Area**: LLM Agent  
-**Keywords**: Memory-Augmented Agents, Reinforcement Learning, Credit Assignment, LoGo-GRPO, Curriculum Learning
+**Keywords**: Memory-Augmented Agents, Reinforcement Learning, Credit Assignment, LoGo-GRPO, Curriculum Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/)  
 
 ## TL;DR
 Addressing the core challenge that divergent memory states cause unfair credit assignment in trajectory-level RL for long-horizon agents, Memory-R2 introduces LoGo-GRPO to combine global trajectory optimization with local rerollouts from shared intermediate memory states, a shared-parameter extractor–manager co-learning scheme, and progressive curriculum training to achieve superior and data-efficient memory policy learning.

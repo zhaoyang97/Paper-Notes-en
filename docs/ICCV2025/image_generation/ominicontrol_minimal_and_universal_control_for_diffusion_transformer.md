@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 90f4e7393fd490f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # OminiControl: Minimal and Universal Control for Diffusion Transformer
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 90f4e7393fd490f0
 - **Code**: [GitHub](https://github.com/Yuanshi9815/OminiControl)
 - **Area**: Diffusion Models · Controllable Generation
 - **Keywords**: DiT, image-conditioned control, unified sequence processing, dynamic positional encoding, Subjects200K
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/](https://en.papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/)
 
 ## TL;DR
 OminiControl is proposed to unify spatially aligned and non-aligned image control tasks on the DiT architecture with only 0.1% additional parameters. Core innovations include unified sequence processing, dynamic positional encoding, and an attention bias control mechanism.

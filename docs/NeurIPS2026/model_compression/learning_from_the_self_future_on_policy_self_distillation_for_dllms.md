@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: c1cd824c3832e0c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from the Self-future: On-policy Self-distillation for dLLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.18195](https://arxiv.org/abs/2606.18195)  
 **Code**: [https://github.com/xingzhejun/d-OPSD](https://github.com/xingzhejun/d-OPSD)  
 **Area**: Model Compression  
-**Keywords**: diffusion language models, on-policy self-distillation, post-training, sample efficiency, reasoning
+**Keywords**: diffusion language models, on-policy self-distillation, post-training, sample efficiency, reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/](https://en.papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/)  
 
 ## TL;DR
 Tailored for the arbitrary-order non-autoregressive decoding of diffusion LLMs, d-OPSD introduces the first on-policy self-distillation framework by conditioning self-teachers on self-generated suffix future answers and providing step-level divergence supervision, achieving superior reasoning performance with only ~10% of RLVR optimization steps.

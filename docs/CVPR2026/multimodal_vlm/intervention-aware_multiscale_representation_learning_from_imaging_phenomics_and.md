@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1039a1c5eb054a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intervention-Aware Multiscale Representation Learning from Imaging Phenomics and Perturbation Transcriptomics
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.22832](https://arxiv.org/abs/2604.22832)  
 **Code**: https://github.com/The-Real-JerryChen/BioMicroscopyProfiler (Available)  
 **Area**: Multimodal VLM / Computational Biology / Representation Learning  
-**Keywords**: Phenotypic Screening, Knowledge Distillation, Perturbation Transcriptomics, Drug Discovery, Weakly Paired Data
+**Keywords**: Phenotypic Screening, Knowledge Distillation, Perturbation Transcriptomics, Drug Discovery, Weakly Paired Data  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/](https://en.papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/)  
 
 ## TL;DR
 Paired perturbation transcriptomics (RNA-seq) is utilized as "privileged information" during training to guide microscopy image encoders. Through a "transcriptome-conditional teacher → image-only student" distillation framework, mechanistic signals of drug actions are injected into image representations. This enables **one-shot migration to unseen drugs/genetic perturbations** and drug-target discovery at test time using only microscopy images, significantly outperforming self-supervised (MAE/DINO) and alignment-based (CLIP-style) baselines.

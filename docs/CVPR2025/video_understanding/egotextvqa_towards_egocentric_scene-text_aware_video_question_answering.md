@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee967754a40b9339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/egotextvqa_towards_egocentric_scene-text_aware_video_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/egotextvqa_towards_egocentric_scene-text_aware_video_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoTextVQA: Towards Egocentric Scene-Text Aware Video Question Answering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.07411](https://arxiv.org/abs/2502.07411)  
 **Code**: [https://github.com/zhousheng97/EgoTextVQA](https://github.com/zhousheng97/EgoTextVQA)  
 **Area**: Video Understanding  
-**Keywords**: Egocentric Video Question Answering, Scene Text Recognition, Multimodal Large Language Models (MLLMs), Benchmark Dataset, Egocentric Vision
+**Keywords**: Egocentric Video Question Answering, Scene Text Recognition, Multimodal Large Language Models (MLLMs), Benchmark Dataset, Egocentric Vision  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/egotextvqa_towards_egocentric_scene-text_aware_video_question_answering/](https://en.papernotes.org/CVPR2025/video_understanding/egotextvqa_towards_egocentric_scene-text_aware_video_question_answering/)  
 
 ## TL;DR
 

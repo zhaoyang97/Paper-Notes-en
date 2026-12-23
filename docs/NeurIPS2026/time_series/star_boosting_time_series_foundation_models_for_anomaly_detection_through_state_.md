@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: a38cded3af68a498
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/star_boosting_time_series_foundation_models_for_anomaly_detection_through_state_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/star_boosting_time_series_foundation_models_for_anomaly_detection_through_state_/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAR: boosting time series foundation models for anomaly detection through STate-aware AdapteR
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.16014](https://arxiv.org/abs/2510.16014)  
 **Paper**: [arXiv](https://arxiv.org/abs/2510.16014)  
 **Area**: Time Series  
-**Keywords**: Time Series Foundation Models, Multivariate Time Series Anomaly Detection, State Variables, Conditional Bottleneck Adapter, Multimodal Contrastive Learning
+**Keywords**: Time Series Foundation Models, Multivariate Time Series Anomaly Detection, State Variables, Conditional Bottleneck Adapter, Multimodal Contrastive Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/star_boosting_time_series_foundation_models_for_anomaly_detection_through_state_/](https://en.papernotes.org/NeurIPS2026/time_series/star_boosting_time_series_foundation_models_for_anomaly_detection_through_state_/)  
 
 ## TL;DR
 

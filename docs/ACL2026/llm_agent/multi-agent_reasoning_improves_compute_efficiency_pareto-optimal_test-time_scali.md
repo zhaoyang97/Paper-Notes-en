@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 722aba919f0be7e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/multi-agent_reasoning_improves_compute_efficiency_pareto-optimal_test-time_scali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/multi-agent_reasoning_improves_compute_efficiency_pareto-optimal_test-time_scali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Reasoning Improves Compute Efficiency: Pareto-Optimal Test-Time Scaling
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.01566](https://arxiv.org/abs/2605.01566)  
 **Code**: https://github.com/Multi-Agent-LLMs/lm-evaluation-harness  
 **Area**: LLM Agent  
-**Keywords**: Test-time computation, Multi-agent reasoning, Pareto front, Mixture-of-Agents, Compute efficiency
+**Keywords**: Test-time computation, Multi-agent reasoning, Pareto front, Mixture-of-Agents, Compute efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/multi-agent_reasoning_improves_compute_efficiency_pareto-optimal_test-time_scali/](https://en.papernotes.org/ACL2026/llm_agent/multi-agent_reasoning_improves_compute_efficiency_pareto-optimal_test-time_scali/)  
 
 ## TL;DR
 

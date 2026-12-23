@@ -13,13 +13,17 @@ date: 2026-10-31
 content_hash: 7d60925e01c9b68a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTCS: Test-Time Curriculum Synthesis for Self-Evolving
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.22628](https://arxiv.org/abs/2601.22628)  
 **Code**: [https://github.com/XMUDeepLIT/TTCS](https://github.com/XMUDeepLIT/TTCS)  
 **Area**: Others  
-**Keywords**: Test-Time Training, Self-Evolving, Curriculum Learning Synthesis, Group Relative Policy Optimization, Complex Reasoning
+**Keywords**: Test-Time Training, Self-Evolving, Curriculum Learning Synthesis, Group Relative Policy Optimization, Complex Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/)  
 
 ## TL;DR
 Addressing unreliable pseudo-labels and the lack of learnable samples in test-time reinforcement learning, TTCS introduces a co-evolving framework where a synthesizer dynamically generates capability-aligned curriculum variants to guide an online solver toward stable self-evolution.

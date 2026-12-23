@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c81d6611a72798eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCoReviewBench: A Completeness- and Correctness-Oriented Benchmark for AI Reviewers
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07905](https://arxiv.org/abs/2605.07905)  
 **Code**: https://github.com/hexuandeng/CoCoReviewBench (Present)  
 **Area**: LLM Reasoning / AI Reviewing / Evaluation Benchmarking  
-**Keywords**: AI Reviewer, Completeness, Correctness, Conflict Detection, Meta-Review
+**Keywords**: AI Reviewer, Completeness, Correctness, Conflict Detection, Meta-Review  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/](https://en.papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/)  
 
 ## TL;DR
 This paper proposes CoCoReviewBench, which transforms human reviews of 3,900 ICLR/NeurIPS papers into a more credible evaluation reference for AI reviewers through a two-step process: constructing category-based sub-benchmarks and filtering erroneous opinions using meta-review arbitration of reviewer/author conflicts. The study reveals that current AI reviewing still lags behind humans in correctness and thoroughness, while reasoning models demonstrate significantly higher potential.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b38ca71e4de86270
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/hieramamba_video_temporal_grounding_via_hierarchical_anchor-mamba_pooling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/hieramamba_video_temporal_grounding_via_hierarchical_anchor-mamba_pooling/) for clean math rendering, diagrams, and cross-venue search.
+
 # HieraMamba: Video Temporal Grounding via Hierarchical Anchor-Mamba Pooling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.23043](https://arxiv.org/abs/2510.23043)  
 **Code**: [https://vision.cs.utexas.edu/projects/hieramamba](https://vision.cs.utexas.edu/projects/hieramamba)  
 **Area**: Video Understanding  
-**Keywords**: Video Temporal Grounding, State Space Model, Mamba, Hierarchical Representation, Contrastive Learning
+**Keywords**: Video Temporal Grounding, State Space Model, Mamba, Hierarchical Representation, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/hieramamba_video_temporal_grounding_via_hierarchical_anchor-mamba_pooling/](https://en.papernotes.org/CVPR2026/video_understanding/hieramamba_video_temporal_grounding_via_hierarchical_anchor-mamba_pooling/)  
 
 ## TL;DR
 

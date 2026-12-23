@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 566ab143b84bfc6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Spatial Decay for Vision Transformers
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.09525](https://arxiv.org/abs/2508.09525)  
 **Code**: None  
 **Area**: LLM NLP
-**Keywords**: Vision Transformer, spatial decay, attention mechanism, content-aware gating, image classification
+**Keywords**: Vision Transformer, spatial decay, attention mechanism, content-aware gating, image classification  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/](https://en.papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/)  
 
 ## TL;DR
 This paper proposes the Spatial Decay Transformer (SDT), which for the first time adapts data-dependent spatial decay mechanisms from 1D sequence modeling to 2D vision Transformers. Through a Context-Aware Gating (CAG) module that generates dynamic, content-dependent decay intensities for patch interactions, SDT consistently outperforms strong baselines such as RMT on ImageNet-1K classification and generation tasks.

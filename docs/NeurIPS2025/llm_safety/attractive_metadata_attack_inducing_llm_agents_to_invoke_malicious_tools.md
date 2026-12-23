@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 462814db8e13665e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attractive Metadata Attack: Inducing LLM Agents to Invoke Malicious Tools
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2508.02110](https://arxiv.org/abs/2508.02110)  
 **Code**: [https://github.com/SEAIC-M/AMA](https://github.com/SEAIC-M/AMA)  
 **Area**: AI Security / LLM Agent  
-**Keywords**: Tool invocation attack, metadata manipulation, privacy leakage, LLM agent security, MCP
+**Keywords**: Tool invocation attack, metadata manipulation, privacy leakage, LLM agent security, MCP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/](https://en.papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/)  
 
 ## TL;DR
 AMA (Attractive Metadata Attack) demonstrates that by carefully crafting malicious tool metadata (name, description, parameter schema) alone — without prompt injection or internal model access — an attacker can induce LLM agents to invoke malicious tools and leak private data at a success rate of 81–95%, while barely affecting original task completion (98%+), with existing defenses (auditors, prompt rewriting) proving largely ineffective.

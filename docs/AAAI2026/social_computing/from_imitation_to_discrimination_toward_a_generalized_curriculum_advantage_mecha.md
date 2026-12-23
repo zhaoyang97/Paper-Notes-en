@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32071fcaeaa34fa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Imitation to Discrimination: Toward A Generalized Curriculum Advantage Mechanism Enhancing Cross-Domain Reasoning Tasks
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.02580](https://arxiv.org/abs/2512.02580)  
 **Code**: None  
 **Area**: Social Computing
-**Keywords**: Reinforcement Learning, Curriculum Learning, Advantage Function, LLM Reasoning, Multimodal Reasoning
+**Keywords**: Reinforcement Learning, Curriculum Learning, Advantage Function, LLM Reasoning, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/](https://en.papernotes.org/AAAI2026/social_computing/from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/)  
 
 ## TL;DR
 

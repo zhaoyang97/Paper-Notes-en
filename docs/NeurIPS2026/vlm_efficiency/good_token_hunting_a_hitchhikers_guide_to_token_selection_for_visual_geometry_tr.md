@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 5ef48e1a32d5b53e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Good Token Hunting: A Hitchhiker's Guide to Token Selection for Visual Geometry Transformers
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 5ef48e1a32d5b53e
 **OpenReview**: [https://openreview.net/forum?id=qCNsCfsxKh](https://openreview.net/forum?id=qCNsCfsxKh)  
 **Code**: [https://github.com/zsh2000/good-token-hunting](https://zsh2000/good-token-hunting)  
 **Area**: Multimodal Efficiency  
-**Keywords**: Visual Geometry Transformers, Token Selection, Global Attention Sparsification, Training-Free Acceleration, 3D Reconstruction
+**Keywords**: Visual Geometry Transformers, Token Selection, Global Attention Sparsification, Training-Free Acceleration, 3D Reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/](https://en.papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/)  
 
 ## TL;DR
 GoToHunt introduces a training-free hierarchical token selection framework that combines diversity-driven inter-frame selection via farthest point sampling with layer-adaptive intra-frame pruning guided by attention entropy, accelerating visual geometry transformers by over 85% on 500-frame sequences while maintaining or improving reconstruction fidelity.

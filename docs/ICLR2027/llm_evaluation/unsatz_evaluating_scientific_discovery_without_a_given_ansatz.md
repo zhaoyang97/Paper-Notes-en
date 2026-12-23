@@ -14,13 +14,17 @@ content_hash: 5072f460bac46667
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsatz: Evaluating Scientific Discovery Without a Given Ansatz
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.03713](https://arxiv.org/abs/2611.03713)  
 **OpenReview**: [https://openreview.net/forum?id=9dnx1Dixlv](https://openreview.net/forum?id=9dnx1Dixlv)  
 **Area**: LLM Evaluation  
-**Keywords**: scientific discovery benchmark, model structure identification, experimental design, LLM agent, latent-state dynamics
+**Keywords**: scientific discovery benchmark, model structure identification, experimental design, LLM agent, latent-state dynamics  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/](https://en.papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/)  
 
 ## TL;DR
 This paper introduces `unsatz`, an interactive scientific discovery benchmark in which LLM agents purchase experiments under a budget, construct executable programs with potential latent states and noisy channels without a given ansatz, and are scored solely on out-of-range, intervention, and long-horizon hidden tests; across 80 generated worlds in 20 domains, the strongest of nine frontier models solves only 60%, with most failures traced to flawed model structures rather than insufficient data.

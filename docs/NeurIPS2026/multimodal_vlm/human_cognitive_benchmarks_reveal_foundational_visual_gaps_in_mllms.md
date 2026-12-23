@@ -13,13 +13,17 @@ tags:
   - "Spatial Reasoning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Cognitive Benchmarks Reveal Foundational Visual Gaps in MLLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2502.16435](https://arxiv.org/abs/2502.16435)  
 **Code**: [https://github.com/jwxwang/VisFactor](https://github.com/jwxwang/VisFactor)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Cognitive Psychology, Visual Cognition Benchmark, Parametric Data Generation, Spatial Reasoning
+**Keywords**: Multimodal Large Language Models, Cognitive Psychology, Visual Cognition Benchmark, Parametric Data Generation, Spatial Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/)  
 
 ## TL;DR
 Based on the psychometric Factor-Referenced Cognitive Test (FRCT), this paper introduces VisFactor—a benchmark spanning 4 cognitive domains and 20 vision-centric subtests along with controllable parametric generation algorithms—revealing foundational visual cognition deficiencies and a "Middle Score Anomaly" in frontier MLLMs.

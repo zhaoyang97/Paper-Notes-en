@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb9baafdec57ae5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # Connecting Jensen-Shannon and Kullback-Leibler Divergences: A New Bound for Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20644](https://arxiv.org/abs/2510.20644)  
 **Code**: [https://github.com/ReubenDo/JSDlowerbound](https://github.com/ReubenDo/JSDlowerbound)  
 **Area**: Self-Supervised Learning / Information Theory
-**Keywords**: mutual information, Jensen-Shannon divergence, KL divergence, variational bound, representation learning
+**Keywords**: mutual information, Jensen-Shannon divergence, KL divergence, variational bound, representation learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/](https://en.papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/)  
 
 ## TL;DR
 This paper derives the optimal tight lower bound of KL divergence in terms of JS divergence, $\Xi(D_{\text{JS}}) \leq D_{\text{KL}}$, in the general case. It proves that training a discriminator by minimizing cross-entropy loss is equivalent to maximizing a guaranteed lower bound on mutual information, thereby providing the missing theoretical foundation for JSD-based discriminative representation learning methods. The tightness and practical utility of the bound are validated in MI estimation and the Information Bottleneck framework.

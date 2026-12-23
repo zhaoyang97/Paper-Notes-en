@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c774fc5c61adf8f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unposed-to-3D: Learning Simulation-Ready Vehicles from Real-World Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.19257](https://arxiv.org/abs/2604.19257)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Reconstruction  
-**Keywords**: Self-supervised 3D Reconstruction, Pose-free, 3D Gaussian Splatting, Simulation Assets, Camera Pose Prediction
+**Keywords**: Self-supervised 3D Reconstruction, Pose-free, 3D Gaussian Splatting, Simulation Assets, Camera Pose Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/](https://en.papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/)  
 
 ## TL;DR
 Unposed-to-3D reconstructs "simulation-ready" 3D vehicles from real-world driving images using pure image supervision (without any 3D ground truth or camera pose annotations). By utilizing a camera prediction head to estimate poses and backpropagating image reconstruction losses through differentiable rendering to the geometry—combined with scale prediction and lighting harmonization modules—the reconstructed vehicles can be directly inserted into driving scenes with correct orientation, physical scale, and consistent lighting. This improves downstream 3D detection AP by approximately 1 point.

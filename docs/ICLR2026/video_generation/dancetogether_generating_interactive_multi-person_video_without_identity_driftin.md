@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28153073c1f50d6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/) for clean math rendering, diagrams, and cross-venue search.
+
 # DanceTogether: Generating Interactive Multi-Person Video without Identity Drifting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7VEECFBzmm](https://openreview.net/forum?id=7VEECFBzmm)  
 **Code**: TBD  
 **Area**: Video Generation / Controllable Character Animation / Multi-person Interaction  
-**Keywords**: Multi-person video generation, Identity preservation, Pose control, MaskPoseAdapter, Interaction consistency
+**Keywords**: Multi-person video generation, Identity preservation, Pose control, MaskPoseAdapter, Interaction consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/](https://en.papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/)  
 
 ## TL;DR
 DanceTogether generates long-duration multi-person interactive videos using a single reference image and individual pose-mask sequences per actor. The core mechanism continuously binds "who the person is" with "how the person moves" during the diffusion denoising process, significantly mitigating identity drifting during character swaps, occlusions, and physical contact.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9576fbbf1529efea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/streetcrafter_street_view_synthesis_with_controllable_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/streetcrafter_street_view_synthesis_with_controllable_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreetCrafter: Street View Synthesis with Controllable Video Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.13188](https://arxiv.org/abs/2412.13188)  
 **Code**: [GitHub](https://zju3dv.github.io/street_crafter)  
 **Area**: Video Generation  
-**Keywords**: Street View Synthesis, Video Diffusion Models, LiDAR Conditioning, Novel View Synthesis, 3DGS Distillation
+**Keywords**: Street View Synthesis, Video Diffusion Models, LiDAR Conditioning, Novel View Synthesis, 3DGS Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/streetcrafter_street_view_synthesis_with_controllable_video_diffusion_models/](https://en.papernotes.org/CVPR2025/video_generation/streetcrafter_street_view_synthesis_with_controllable_video_diffusion_models/)  
 
 ## TL;DR
 

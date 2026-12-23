@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a4528e1d417f90f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Light of Normals: Unified Feature Representation for Universal Photometric Stereo
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a4528e1d417f90f5
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Universal Photometric Stereo, Normal Estimation, Illumination Decoupling, Register Token, Wavelet Transform, ViT  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/](https://en.papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/)  
 
 ## TL;DR
 LINO UniPS utilizes "Light Register Tokens with light alignment supervision + interleaved attention" to explicitly decouple illumination from normal features within the encoder. It further employs a "wavelet dual-branch + normal-gradient perception loss" to preserve high-frequency geometric details, achieving new SOTA normal accuracy on benchmarks like DiLiGenT and Luces.

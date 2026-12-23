@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8049e2fba93976f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/) for clean math rendering, diagrams, and cross-venue search.
+
 # RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.01907](https://arxiv.org/abs/2509.01907)  
 **Code**: [https://github.com/Bili-Sakura/RSCC](https://github.com/Bili-Sakura/RSCC)  
 **Area**: Remote Sensing / Vision-Language
-**Keywords**: remote sensing, change captioning, disaster monitoring, bi-temporal, vision-language model
+**Keywords**: remote sensing, change captioning, disaster monitoring, bi-temporal, vision-language model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/](https://en.papernotes.org/NeurIPS2025/remote_sensing/rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/)  
 
 ## TL;DR
 This work introduces RSCC — the first large-scale disaster-aware remote sensing change captioning dataset comprising 62,351 pre/post-disaster image pairs with detailed change descriptions, covering 31 global disaster events including earthquakes, floods, and wildfires. High-quality annotations are generated using the QvQ-Max visual reasoning model, and a comprehensive benchmark evaluation framework is established.

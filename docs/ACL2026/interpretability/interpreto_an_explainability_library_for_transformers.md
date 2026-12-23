@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6ffd05d360f017a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpreto: An Explainability Library for Transformers
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 6ffd05d360f017a0
 **Code**: https://github.com/FOR-sight-ai/interpreto  
 **Area**: Interpretability / Tooling  
 **Keywords**: Transformer interpretability, attribution, concept-based explanation, HuggingFace, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/](https://en.papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/)  
 
 ## TL;DR
 Interpreto is an open-source Python interpretability library for HuggingFace language models that unifies token/word/sentence attribution with activation-level concept explanations under a single API, offering demos, tutorials, metrics, and end-to-end concept explanation pipelines.

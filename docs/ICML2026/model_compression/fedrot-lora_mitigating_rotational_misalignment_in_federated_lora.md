@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b168fb3969f0c2bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedRot-LoRA: Mitigating Rotational Misalignment in Federated LoRA
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.23638](https://arxiv.org/abs/2602.23638)  
 **Code**: https://github.com/haoran-zh/FedRot-LoRA (Available)  
 **Area**: Federated Learning / Parameter-Efficient Fine-Tuning / LoRA  
-**Keywords**: Federated Learning, LoRA, Procrustes Alignment, Rotational Invariance, Subspace Alignment
+**Keywords**: Federated Learning, LoRA, Procrustes Alignment, Rotational Invariance, Subspace Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/](https://en.papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/)  
 
 ## TL;DR
 This paper identifies that the true "enemy" of naive factor-wise averaging in Federated LoRA is potential subspace misalignment caused by rotational invariance. It proposes solving for a rotation matrix $R_i^t$ via orthogonal Procrustes on the client side to align $A$ and $B$ factors before aggregation. Both theory and experiments demonstrate that this significantly reduces aggregation error without increasing communication overhead.

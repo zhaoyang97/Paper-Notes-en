@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b85fe97a8b89327d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/learning_to_extract_rational_evidence_via_reinforcement_learning_for_retrieval-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/learning_to_extract_rational_evidence_via_reinforcement_learning_for_retrieval-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Extract Rational Evidence via Reinforcement Learning for Retrieval-Augmented Generation
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: b85fe97a8b89327d
 **Code**: [GitHub](https://github.com/HITsz-TMG/EviOmni)  
 **Area**: Image Restoration  
 **Keywords**: Retrieval-Augmented Generation, Evidence Extraction, Reinforcement Learning, Reasoning-guided Extraction, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/learning_to_extract_rational_evidence_via_reinforcement_learning_for_retrieval-a/](https://en.papernotes.org/ACL2026/information_retrieval/learning_to_extract_rational_evidence_via_reinforcement_learning_for_retrieval-a/)  
 
 ## TL;DR
 

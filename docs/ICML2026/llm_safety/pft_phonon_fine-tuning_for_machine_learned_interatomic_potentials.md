@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a554ed3dc6106f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/) for clean math rendering, diagrams, and cross-venue search.
+
 # PFT: Phonon Fine-tuning for Machine Learned Interatomic Potentials
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.07742](https://arxiv.org/abs/2601.07742)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: MLIP, Phonon, Hessian, Force Constants, Fine-tuning
+**Keywords**: MLIP, Phonon, Hessian, Force Constants, Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/](https://en.papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/)  
 
 ## TL;DR
 This paper proposes PFT (Phonon Fine-tuning), which stochastically samples Hessian columns via Hessian-vector products and directly supervises the energy Hessian to align with DFT force constants during MLIP fine-tuning. Combined with co-training to alleviate catastrophic forgetting, it reduces thermodynamic phonon errors of Nequix MP on the MDR Phonon benchmark by an average of 55% and lowers thermal conductivity $\kappa_{\text{SRME}}$ from 0.446 to 0.307, achieving SOTA among models trained on MPtrj.

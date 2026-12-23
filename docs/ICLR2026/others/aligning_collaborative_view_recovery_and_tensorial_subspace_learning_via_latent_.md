@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3dbe3b8f1a9b44cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/aligning_collaborative_view_recovery_and_tensorial_subspace_learning_via_latent_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/aligning_collaborative_view_recovery_and_tensorial_subspace_learning_via_latent_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Collaborative View Recovery and Tensorial Subspace Learning via Latent Representation for Incomplete Multi-View Clustering
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3dbe3b8f1a9b44cf
 **Code**: [https://github.com/caoyu110/ARSL-IMVC](https://github.com/caoyu110/ARSL-IMVC)  
 **Area**: Incomplete Multi-View Clustering / Tensorial Subspace Learning  
 **Keywords**: incomplete multi-view clustering, view recovery, tensor subspace, low-rank tensor, HSIC, latent representation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/aligning_collaborative_view_recovery_and_tensorial_subspace_learning_via_latent_/](https://en.papernotes.org/ICLR2026/others/aligning_collaborative_view_recovery_and_tensorial_subspace_learning_via_latent_/)  
 
 ## TL;DR
 ARSL-IMVC utilizes a shared latent representation $H$ as a "bridge" to explicitly align missing view recovery (CVR) and tensorial subspace learning (TSL) within a unified framework for mutual promotion, thereby achieving more robust multi-view clustering in scenarios with significantly missing views.

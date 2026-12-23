@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 38439b19ebc8a3ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SnaPhArd Contrast Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4cZvjp8Iwk](https://openreview.net/forum?id=4cZvjp8Iwk)  
 **Area**: Self-supervised / Representation Learning  
-**Keywords**: Contrastive learning, hard samples, optimality analysis, collapse prevention, adversarial negative samples
+**Keywords**: Contrastive learning, hard samples, optimality analysis, collapse prevention, adversarial negative samples  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/](https://en.papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/)  
 
 ## TL;DR
 Starting from optimality conditions, this paper theoretically proves that "easy samples" in contrastive learning act as fixation points for the optimal solution and induce representation collapse. It proposes SPACL: using dynamic anchors + farthest point iteration to select hard positives, adversarial generators to create hard negatives, and relative thresholds to filter trivial negatives. It consistently outperforms or matches SOTA across image classification, knowledge graph link prediction, and out-of-distribution intent detection tasks.

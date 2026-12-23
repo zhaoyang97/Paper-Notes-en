@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 28bf67c2091342cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Coarse-to-Fine Segmentation of Moveable Parts from Real Images
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 28bf67c2091342cf
 **Code**: None  
 **Area**: Semantic Segmentation / Active Learning / Articulated Object Understanding  
 **Keywords**: Moveable Part Segmentation, Active Learning, Coarse-to-Fine, Pose-Aware Attention, Real-World Annotation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/](https://en.papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)  
 
 ## TL;DR
 Proposes the first active learning framework for instance segmentation of moveable parts in real-world indoor RGB images. Utilizing a pose-aware masked attention network, the framework achieves coarse-to-fine segmentation. It requires manual annotation of only 11.45% of the images to obtain fully verified high-quality segmentation results, saving 60% of manual effort compared to the best non-active learning methods.

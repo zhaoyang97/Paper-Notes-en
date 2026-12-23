@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9caf9bc0f97e2aa3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/merlin_l48_spectrogram_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/merlin_l48_spectrogram_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Merlin L48 Spectrogram Dataset
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00252](https://arxiv.org/abs/2511.00252)  
 **Code**: [https://github.com/cvl-umass/l48-benchmarking](https://github.com/cvl-umass/l48-benchmarking)  
 **Area**: Multi-Label Learning / Bird Sound Recognition / Dataset
-**Keywords**: Single Positive Multi-Label Learning (SPML), Bird Sounds, Spectrogram, Fine-Grained Classification, Ecological Priors
+**Keywords**: Single Positive Multi-Label Learning (SPML), Bird Sounds, Spectrogram, Fine-Grained Classification, Ecological Priors  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/merlin_l48_spectrogram_dataset/](https://en.papernotes.org/NeurIPS2025/others/merlin_l48_spectrogram_dataset/)  
 
 ## TL;DR
 

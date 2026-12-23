@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 996fd8a53d58e302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeviTor: 3D Trajectory Oriented Image-to-Video Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15214](https://arxiv.org/abs/2412.15214)  
 **Code**: [https://github.com/ant-research/LeviTor](https://github.com/ant-research/LeviTor)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: 3D Trajectory Control, Image-to-Video, Video Diffusion Models, K-means Clustering Points, Depth Information
+**Keywords**: 3D Trajectory Control, Image-to-Video, Video Diffusion Models, K-means Clustering Points, Depth Information  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/](https://en.papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/)  
 
 ## TL;DR
 

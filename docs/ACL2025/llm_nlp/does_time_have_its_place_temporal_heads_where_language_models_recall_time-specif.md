@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 130f6099c066b62d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Time Have Its Place? Temporal Heads Where Language Models Recall Time-specific Information
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14258](https://arxiv.org/abs/2502.14258)  
 **Code**: [https://github.com/dmis-lab/TemporalHead](https://github.com/dmis-lab/TemporalHead)  
 **Area**: LLM/NLP  
-**Keywords**: Temporal Heads, Attention Heads, Knowledge Circuits, EAP-IG, Temporal Knowledge Editing
+**Keywords**: Temporal Heads, Attention Heads, Knowledge Circuits, EAP-IG, Temporal Knowledge Editing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/](https://en.papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/)  
 
 ## TL;DR
 Through EAP-IG circuit analysis, "Temporal Heads" specialized in processing time-conditional knowledge are discovered in Llama-2/Qwen/Phi-3. Ablating these heads selectively decreases the accuracy of temporal knowledge (by 3-9%) without affecting time-invariant knowledge or general QA. The study also demonstrates the feasibility of selective temporal knowledge editing by injecting temporal head activations.

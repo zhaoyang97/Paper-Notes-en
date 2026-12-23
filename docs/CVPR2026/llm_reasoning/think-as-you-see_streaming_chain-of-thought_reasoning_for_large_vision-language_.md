@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f01c817253eabc54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Think-as-You-See_Streaming_Chain-of-Thought_Reasoning_for_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Original text claims open source, but no specific repository provided)  
 **Area**: LLM Reasoning / Multimodal VLM  
-**Keywords**: Streaming Reasoning, Video CoT, KV Cache, Temporal Causality, LVLM
+**Keywords**: Streaming Reasoning, Video CoT, KV Cache, Temporal Causality, LVLM  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/](https://en.papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/)  
 
 ## TL;DR
 TaYS transforms the video reasoning of Large Vision-Language Models (LVLMs) from a "batch" paradigm (look-at-all-then-think) to a "streaming" paradigm (think-while-looking). By utilizing a streaming attention mask, decoupled positional encoding, and a parallel dual KV cache, reasoning proceeds incrementally in synchronization with video frames. On VideoEspresso, the Time-to-First-Token (TTFT) is reduced from 10.6s to near zero, reasoning-event deviation is lowered by 55%, and reasoning accuracy is improved by 2.9%.

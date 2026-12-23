@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 742113a9af66c4d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/) for clean math rendering, diagrams, and cross-venue search.
+
 # AANet: Virtual Screening under Structural Uncertainty via Alignment and Aggregation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05768](https://arxiv.org/abs/2506.05768)  
 **Code**: [GitHub](https://github.com/Wiley-Z/AANet)  
 **Area**: Medical Imaging / AI for Science
-**Keywords**: Virtual screening, drug discovery, structural uncertainty, contrastive learning, protein binding site
+**Keywords**: Virtual screening, drug discovery, structural uncertainty, contrastive learning, protein binding site  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/](https://en.papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/)  
 
 ## TL;DR
 To address the unavailability of holo protein structures in real-world drug discovery, this paper proposes AANet—a framework that aligns representations via tri-modal contrastive learning (ligand–holo pocket–detected cavity) and aggregates multiple candidate binding sites through cross-attention. AANet substantially outperforms SOTA methods in blind screening on apo/predicted protein structures (EF1% on DUD-E: 11.75 → 37.19).

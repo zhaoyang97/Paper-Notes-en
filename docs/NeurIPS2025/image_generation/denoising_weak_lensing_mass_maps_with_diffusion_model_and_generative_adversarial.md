@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: ac7b55d3983ec7b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/) for clean math rendering, diagrams, and cross-venue search.
+
 # Denoising Weak Lensing Mass Maps with Diffusion Model and Generative Adversarial Network
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: ac7b55d3983ec7b2
 - **Authors**: Shohei D. Aoyama, Ken Osato, Masato Shirasaki
 - **Affiliations**: Chiba University, National Astronomical Observatory of Japan
 - **Code**: Not released
+- **Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/](https://en.papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/)
 
 ## TL;DR
 This work applies diffusion models (DM) to the task of weak gravitational lensing mass map denoising and conducts a systematic comparison with GAN (pix2pix) under identical experimental settings, demonstrating that DM comprehensively outperforms GAN in terms of training stability, robustness under multi-sample averaging, and reconstruction accuracy across multiple statistical estimators.

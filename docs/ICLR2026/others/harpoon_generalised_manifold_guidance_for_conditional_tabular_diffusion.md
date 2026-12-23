@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0a2d04f1353a453d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harpoon: Generalised Manifold Guidance for Conditional Tabular Diffusion
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07875](https://arxiv.org/abs/2602.07875)  
 **Code**: [GitHub](https://github.com/adis98/Harpoon)  
 **Area**: Diffusion Models/Tabular Data  
-**Keywords**: Tabular Data, Manifold Guidance, Conditional Generation, Inference-time Guidance, Inequality Constraints
+**Keywords**: Tabular Data, Manifold Guidance, Conditional Generation, Inference-time Guidance, Inequality Constraints  
+**Web**: [https://en.papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/](https://en.papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/)  
 
 ## TL;DR
 This paper extends manifold theory from images to tabular diffusion models, proving that the gradient of any differentiable inference-time loss lies within the tangent space of the data manifold (not limited to squared error). Based on this, it proposes Harpoon, a method that guides unconditional samples along the manifold at inference time to satisfy diverse tabular constraints.

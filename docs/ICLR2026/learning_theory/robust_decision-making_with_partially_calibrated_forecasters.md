@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 5fe204292bd58fcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/robust_decision-making_with_partially_calibrated_forecasters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/robust_decision-making_with_partially_calibrated_forecasters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Decision Making with Partially Calibrated Forecasts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mHRuCmc9lo](https://openreview.net/forum?id=mHRuCmc9lo)  
 **Area**: Learning Theory / Decision Theory  
-**Keywords**: Calibration, Decision Calibration, Minimax Robust Decision Making, H-Calibration, Dual Characterization
+**Keywords**: Calibration, Decision Calibration, Minimax Robust Decision Making, H-Calibration, Dual Characterization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/robust_decision-making_with_partially_calibrated_forecasters/](https://en.papernotes.org/ICLR2026/learning_theory/robust_decision-making_with_partially_calibrated_forecasters/)  
 
 ## TL;DR
 When a predictor satisfies only "partial calibration" (weaker than full calibration), this paper characterizes the optimal decision rule through a minimax robust lens. The optimal rule is an optimal response to the "worst-case distribution allowed by the calibration constraints." Furthermore, it proves that once calibration strength reaches "decision calibration"—a **computable weak condition**—the optimal robust rule collapses into "trust the prediction and play the direct optimal response," perfectly aligning with the semantics of full calibration.

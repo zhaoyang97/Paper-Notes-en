@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d629d61ac4e26784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/moragent_parameter_efficient_agent_tuning_with_mixture-of-roles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/moragent_parameter_efficient_agent_tuning_with_mixture-of-roles/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRAgent: Parameter Efficient Agent Tuning with Mixture-of-Roles
 
 **Conference**: ICML2025  
 **arXiv**: [2512.21708](https://arxiv.org/abs/2512.21708)  
 **Code**: [https://mor-agent.github.io/](https://mor-agent.github.io/)  
 **Area**: Model Compression  
-**Keywords**: Agent Tuning, parameter-efficient fine-tuning, LoRA, Mixture-of-Experts, Function Calling
+**Keywords**: Agent Tuning, parameter-efficient fine-tuning, LoRA, Mixture-of-Experts, Function Calling  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/moragent_parameter_efficient_agent_tuning_with_mixture-of-roles/](https://en.papernotes.org/ICML2025/model_compression/moragent_parameter_efficient_agent_tuning_with_mixture-of-roles/)  
 
 ## TL;DR
 

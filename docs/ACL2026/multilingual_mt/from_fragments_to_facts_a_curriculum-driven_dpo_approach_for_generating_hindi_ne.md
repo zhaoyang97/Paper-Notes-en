@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b4354b4273ac7f12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Fragments to Facts: A Curriculum-Driven DPO Approach for Generating Hindi News Veracity Explanations
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: b4354b4273ac7f12
 **Code**: Project Page: From Fragments to Facts (URL not provided in cache)  
 **Area**: Multilingual NLP / Fact-checking / Explanation Generation  
 **Keywords**: Hindi fact-checking, DPO, curriculum learning, explanation generation, hallucination mitigation  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/](https://en.papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/)  
 
 ## TL;DR
 This paper proposes DeFactoX, which organizes Hindi news preference data using curriculum learning and incorporates two signals—Actuality (factuality) and Finesse (stability)—into DPO. This enables the model to simultaneously predict news veracity and generate Hindi rationales that closely align with manual fact-checking explanations.

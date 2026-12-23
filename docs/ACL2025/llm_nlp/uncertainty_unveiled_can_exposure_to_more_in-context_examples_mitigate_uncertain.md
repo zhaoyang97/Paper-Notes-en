@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2dcf46cd26f79e32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Unveiled: Can Exposure to More In-context Examples Mitigate Uncertainty for Large Language Models?
 
 **Conference**: ACL2025  
 **arXiv**: [2505.21003](https://arxiv.org/abs/2505.21003)  
 **Code**: Not released  
 **Area**: LLM/NLP  
-**Keywords**: Uncertainty Quantification, In-Context Learning, Many-Shot ICL, Epistemic Uncertainty, Long Context
+**Keywords**: Uncertainty Quantification, In-Context Learning, Many-Shot ICL, Epistemic Uncertainty, Long Context  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/](https://en.papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/)  
 
 ## TL;DR
 

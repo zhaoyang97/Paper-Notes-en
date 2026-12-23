@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88359cac01d04097
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Policy-Adaptive Image Guardrail: Benchmark and Method
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Piao_Towards_Policy-Adaptive_Image_Guardrail_Benchmark_and_Method_CVPR_2026_paper.html)  
 **Code**: Yes (The paper states "release code & data at GitHub", but the specific repository address is not given, ⚠️ subject to the original text)  
 **Area**: Multimodal VLM Safety / Harmful Image Guardrail / Content Moderation  
-**Keywords**: Image Guardrail, Cross-Policy Generalization, Verifiable Reward RL, VLM Safety, Safety Benchmark
+**Keywords**: Image Guardrail, Cross-Policy Generalization, Verifiable Reward RL, VLM Safety, Safety Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/)  
 
 ## TL;DR
 Addressing the problem where "existing VLM image guardrails only fit a single fixed safety policy and fail when policies change," this paper introduces SafeEditBench, a cross-policy evaluation benchmark that utilizes image editing to generate "safe/unsafe paired images under 5 policy levels." Furthermore, the paper proposes a two-stage method, SafeGuard-VL (first injecting harmful semantics via descriptive SFT using "self-recaptioning," and then aligning decisions with policies using policy-aware verifiable reward RL). This approach improves the overall UnsafeBench score from 41.7 to 72.2 while preserving general multimodal capabilities.

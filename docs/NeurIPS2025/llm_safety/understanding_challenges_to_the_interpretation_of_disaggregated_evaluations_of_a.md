@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02be4629461e5a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/understanding_challenges_to_the_interpretation_of_disaggregated_evaluations_of_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/understanding_challenges_to_the_interpretation_of_disaggregated_evaluations_of_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Challenges to the Interpretation of Disaggregated Evaluations of AI
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04193](https://arxiv.org/abs/2506.04193)  
 **Code**: [GitHub](https://github.com/google-research/google-research/tree/master/causal_evaluation)  
 **Area**: Safety  
-**Keywords**: algorithmic fairness, disaggregated evaluation, causal inference, distribution shift, subgroup performance
+**Keywords**: algorithmic fairness, disaggregated evaluation, causal inference, distribution shift, subgroup performance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/understanding_challenges_to_the_interpretation_of_disaggregated_evaluations_of_a/](https://en.papernotes.org/NeurIPS2025/llm_safety/understanding_challenges_to_the_interpretation_of_disaggregated_evaluations_of_a/)  
 
 ## TL;DR
 

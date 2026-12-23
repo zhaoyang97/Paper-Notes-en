@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66755ffe85bb5a5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/nextlong_toward_effective_long-context_training_without_long_documents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/nextlong_toward_effective_long-context_training_without_long_documents/) for clean math rendering, diagrams, and cross-venue search.
+
 # NExtLong: Toward Effective Long-Context Training without Long Documents
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.12766](https://arxiv.org/abs/2501.12766)  
 **Code**: [https://github.com/caskcsg/longcontext/tree/main/NExtLong](https://github.com/caskcsg/longcontext/tree/main/NExtLong)  
 **Area**: LLM Efficiency  
-**Keywords**: Long-context training, data synthesis, negative sample extension, long-range dependency, hard negative
+**Keywords**: Long-context training, data synthesis, negative sample extension, long-range dependency, hard negative  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/nextlong_toward_effective_long-context_training_without_long_documents/](https://en.papernotes.org/ICML2025/llm_efficiency/nextlong_toward_effective_long-context_training_without_long_documents/)  
 
 ## TL;DR
 This paper proposes the NExtLong framework, which synthesizes long-context training data by segmenting documents into meta-chunks and inserting hard negative distractor texts retrieved from a pre-training corpus between these chunks. This forces the model to distinguish long-range dependency information from distractors, achieving an average improvement of 7.33% over the prior state-of-the-art long-context synthesis method, Quest, on the HELMET and RULER benchmarks.

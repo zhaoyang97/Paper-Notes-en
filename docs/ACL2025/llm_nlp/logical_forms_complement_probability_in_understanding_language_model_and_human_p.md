@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: faa00e5b95c3727a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/logical_forms_complement_probability_in_understanding_language_model_and_human_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/logical_forms_complement_probability_in_understanding_language_model_and_human_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logical Forms Complement Probability in Understanding Language Model (and Human) Performance
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: faa00e5b95c3727a
 **Code**: —  
 **Area**: logical reasoning / LLM behavior analysis / cognitive science  
 **Keywords**: logical reasoning, modal logic, propositional logic, syllogism, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/logical_forms_complement_probability_in_understanding_language_model_and_human_p/](https://en.papernotes.org/ACL2025/llm_nlp/logical_forms_complement_probability_in_understanding_language_model_and_human_p/)  
 
 ## TL;DR
 

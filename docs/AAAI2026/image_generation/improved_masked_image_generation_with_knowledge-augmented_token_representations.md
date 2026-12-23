@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf401e6772245942
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/improved_masked_image_generation_with_knowledge-augmented_token_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/improved_masked_image_generation_with_knowledge-augmented_token_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Masked Image Generation with Knowledge-Augmented Token Representations
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12032](https://arxiv.org/abs/2511.12032)  
 **Code**: [https://github.com/GuotaoLiang/KA-MIG](https://github.com/GuotaoLiang/KA-MIG)  
 **Area**: Image Generation
-**Keywords**: Masked image generation, knowledge graph, discrete tokens, prior knowledge augmentation, graph convolutional network
+**Keywords**: Masked image generation, knowledge graph, discrete tokens, prior knowledge augmentation, graph convolutional network  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/improved_masked_image_generation_with_knowledge-augmented_token_representations/](https://en.papernotes.org/AAAI2026/image_generation/improved_masked_image_generation_with_knowledge-augmented_token_representations/)  
 
 ## TL;DR
 

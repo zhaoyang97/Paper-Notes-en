@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 58a87258dbfaa7f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTVCraft: Tokenizing 4D Motion for Arbitrary Character Animation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 58a87258dbfaa7f0
 **Code**: [https://github.com/DINGYANB/MTVCrafter](https://github.com/DINGYANB/MTVCrafter)  
 **Area**: Character Animation / Pose-Guided Video Generation  
 **Keywords**: 4D motion tokens, SMPL, VQVAE, Diffusion Transformer, motion attention, zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/](https://en.papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/)  
 
 ## TL;DR
 MTVCraft quantizes 3D joint coordinate sequences (4D motion) from driving videos directly into discrete tokens. Combined with a motion-aware DiT featuring 4D positional encoding, it bypasses the pixel-alignment constraints of traditional 2D rendered pose maps, achieving high-quality pose-guided animation for arbitrary characters (including non-human objects).

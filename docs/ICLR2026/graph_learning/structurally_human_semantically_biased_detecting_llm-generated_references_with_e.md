@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70b63163fcbc34e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structurally Human, Semantically Biased: Detecting LLM-Generated References with Embeddings and GNNs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20704](https://arxiv.org/abs/2601.20704)  
 **Code**: None  
 **Area**: AI Safety / Graph Learning  
-**Keywords**: LLM Citation Detection, Citation Graphs, Graph Neural Networks, Semantic Embeddings, Academic Integrity
+**Keywords**: LLM Citation Detection, Citation Graphs, Graph Neural Networks, Semantic Embeddings, Academic Integrity  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/](https://en.papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/)  
 
 ## TL;DR
 By constructing paired citation graphs for 10,000 papers (Human vs. GPT-4o Generated vs. Random Baseline), it is found that LLM-generated references are nearly indistinguishable from human ones in terms of graph topology (RF achieves only 60% accuracy). However, they can be effectively detected using semantic embeddings (RF 83%, GNN 93%), indicating that LLMs precisely mimic citation topology while leaving detectable semantic fingerprints.

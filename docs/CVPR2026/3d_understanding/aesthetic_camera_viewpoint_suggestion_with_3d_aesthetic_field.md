@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5dce19a9f853746
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aesthetic Camera Viewpoint Suggestion with 3D Aesthetic Field
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Aesthetic_Camera_Viewpoint_Suggestion_with_3D_Aesthetic_Field_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Aesthetic Field, 3D Gaussian Splatting, Feature Distillation, Viewpoint Suggestion, Composition Aesthetics
+**Keywords**: 3D Aesthetic Field, 3D Gaussian Splatting, Feature Distillation, Viewpoint Suggestion, Composition Aesthetics  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/](https://en.papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/)  
 
 ## TL;DR
 This paper proposes the "3D Aesthetic Field"—employing a feedforward 3D Gaussian Splatting network to distill high-level knowledge from a pre-trained 2D aesthetic model into per-Gaussian aesthetic features. Consequently, using only a sparse set of photos, the model can predict the composition aesthetics of any novel viewpoint in 3D space. Combined with a two-stage "coarse sampling + gradient refinement" search, it efficiently suggests the most visually appealing shooting viewpoints, avoiding the dilemma of either local fine-tuning on a single image or brute-force exploration via dense acquisition and reinforcement learning.

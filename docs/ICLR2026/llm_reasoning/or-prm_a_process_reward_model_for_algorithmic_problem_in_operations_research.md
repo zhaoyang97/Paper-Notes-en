@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15d6ec93071dfcb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/or-prm_a_process_reward_model_for_algorithmic_problem_in_operations_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/or-prm_a_process_reward_model_for_algorithmic_problem_in_operations_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # OR-PRM: A Process Reward Model for Algorithmic Problem in Operations Research
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tFEAzYdz92](https://openreview.net/forum?id=tFEAzYdz92)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Process Reward Model, Operations Research, Step-level Supervision, Data Synthesis, Generative PRM
+**Keywords**: Process Reward Model, Operations Research, Step-level Supervision, Data Synthesis, Generative PRM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/or-prm_a_process_reward_model_for_algorithmic_problem_in_operations_research/](https://en.papernotes.org/ICLR2026/llm_reasoning/or-prm_a_process_reward_model_for_algorithmic_problem_in_operations_research/)  
 
 ## TL;DR
 For Operations Research (OR) modeling tasks, the authors observed that over 30% of labels in existing OR datasets are severely incorrect, rendering directly trained PRMs nearly ineffective. They first cleaned seed data using a three-stage verification, then constructed the first OR-ProcessQA dataset with step-level correctness labels using MCTS and GPT-4o. This enabled the training of the first generative process reward model for OR, OR-PRM, which improves base model performance by approximately 12.5% on average in a Best-of-N setting.

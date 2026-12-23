@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f5e7fb2b39719d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probability-Entropy Calibration: An Elastic Indicator for Adaptive Fine-tuning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01745](https://arxiv.org/abs/2602.01745)  
 **Code**: https://github.com/LvAoAo/Ranktuner_VERL  
 **Area**: LLM Efficiency / Supervised Fine-tuning / Token Reweighting  
-**Keywords**: SFT, token reweighting, probability-entropy calibration, relative rank, mathematical reasoning
+**Keywords**: SFT, token reweighting, probability-entropy calibration, relative rank, mathematical reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/](https://en.papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/)  
 
 ## TL;DR
 RankTuner proposes the Relative Rank Indicator $I_t$, which uses a single scalar signal comparing the "actual rank $R_t$ of the ground-truth token" against the "expected rank $\mathbb{E}[R_t]$ under the model distribution." By coupling probability $p_t$ (task alignment) and entropy $H_t$ (intrinsic uncertainty) into a token-level weight, it consistently outperforms pure probability/entropy reweighting baselines in Pass@1 for mathematical reasoning SFT.

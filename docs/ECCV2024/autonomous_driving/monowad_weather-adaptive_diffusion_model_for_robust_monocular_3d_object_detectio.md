@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a61cd66274f3ab4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonoWAD: Weather-Adaptive Diffusion Model for Robust Monocular 3D Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.16448](https://arxiv.org/abs/2407.16448)  
 **Code**: [Available](https://github.com/VisualAIKHU/MonoWAD)  
 **Area**: Autonomous Driving  
-**Keywords**: Monocular 3D Detection, Weather Adaptability, Diffusion Model, Weather Codebook, Foggy Weather Detection
+**Keywords**: Monocular 3D Detection, Weather Adaptability, Diffusion Model, Weather Codebook, Foggy Weather Detection  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/](https://en.papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/)  
 
 ## TL;DR
 

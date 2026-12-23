@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a10940b580c7b3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaReBench: A Fine-grained Benchmark for Video Captioning and Retrieval
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OZtGhb9x7C](https://openreview.net/forum?id=OZtGhb9x7C)  
 **Code**: https://carebench.github.io (Project Page)  
 **Area**: Video Understanding  
-**Keywords**: Video Captioning, Video Retrieval, Fine-grained Evaluation, Spatiotemporal Bias, Multimodal Large Language Models
+**Keywords**: Video Captioning, Video Retrieval, Fine-grained Evaluation, Spatiotemporal Bias, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/](https://en.papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/)  
 
 ## TL;DR
 CaReBench utilizes 1,000 manually annotated videos—each with captions exceeding 200 words and **explicitly split into spatial and temporal versions**—to establish a benchmark capable of simultaneously evaluating fine-grained video captioning and retrieval. It introduces two new metrics, ReBias and CapST, to quantify the spatiotemporal bias of VLMs, and provides a two-stage SFT baseline, CARE, which unifies captioning and retrieval into a single MLLM.

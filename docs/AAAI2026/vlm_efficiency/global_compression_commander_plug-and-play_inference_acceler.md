@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba0bc7f02045c0ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_efficiency/global_compression_commander_plug-and-play_inference_acceler/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_efficiency/global_compression_commander_plug-and-play_inference_acceler/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Compression Commander: Plug-and-Play Inference Acceleration for High-Resolution Large Vision-Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2501.05179](https://arxiv.org/abs/2501.05179)  
 **Code**: [https://github.com/xuyang-liu16/GlobalCom2](https://github.com/xuyang-liu16/GlobalCom2)  
 **Area**: Multimodal VLM / Model Compression
-**Keywords**: Token Compression, High-Resolution VLM, Dynamic Cropping, Plug-and-Play Acceleration, Global-Local Guidance
+**Keywords**: Token Compression, High-Resolution VLM, Dynamic Cropping, Plug-and-Play Acceleration, Global-Local Guidance  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_efficiency/global_compression_commander_plug-and-play_inference_acceler/](https://en.papernotes.org/AAAI2026/vlm_efficiency/global_compression_commander_plug-and-play_inference_acceler/)  
 
 ## TL;DR
 

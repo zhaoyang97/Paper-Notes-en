@@ -13,13 +13,17 @@ tags:
   - "Mixture of Experts"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equivariant Spherical Transformer for Efficient Molecular Modeling
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.23086](https://arxiv.org/abs/2505.23086)  
 **Code**: [https://github.com/anjunyi/EST](https://github.com/anjunyi/EST)  
 **Area**: Graph Learning  
-**Keywords**: Equivariant Graph Neural Networks, Spherical Fourier Transform, Molecular Representation Learning, Spherical Attention, Mixture of Experts
+**Keywords**: Equivariant Graph Neural Networks, Spherical Fourier Transform, Molecular Representation Learning, Spherical Attention, Mixture of Experts  
+**Web**: [https://en.papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/](https://en.papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/)  
 
 ## TL;DR
 Addressing the limited non-linearity and steep computational costs of Clebsch-Gordan tensor product convolutions in equivariant GNNs, this paper proposes the Equivariant Spherical Transformer (EST), which maps group representations to the continuous spherical spatial domain via uniform Fibonacci lattice sampling, capturing cross-orientation interactions with spherical attention and hybrid experts while provably maintaining strict SO(3) equivariance.

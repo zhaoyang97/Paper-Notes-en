@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8982ff6161492da6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoLibra: Agent Metric Induction from Open-Ended Human Feedback
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4BjGVZ7Bxn](https://openreview.net/forum?id=4BjGVZ7Bxn)  
 **Code**: https://autolibra.org (Available)  
 **Area**: Agent Evaluation / LLM-as-a-Judge  
-**Keywords**: Agent evaluation, metric induction, open-ended human feedback, thematic analysis, self-regulated optimization
+**Keywords**: Agent evaluation, metric induction, open-ended human feedback, thematic analysis, self-regulated optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/](https://en.papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/)  
 
 ## TL;DR
 AutoLibra automatically induces a set of fine-grained evaluation metrics—complete with definitions and positive/negative examples—from open-ended natural language feedback on agent trajectories (e.g., "Don’t keep clicking the button if it's disabled"). It employs two meta-metrics, "coverage" and "redundancy," to optimize the metric set. This approach characterizes agent behavior more precisely than expert-defined metrics and enables front-end models to achieve a 20%+ increase in success rates on 2D text games through self-regulated optimization.

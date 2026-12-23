@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 703492fc541b5c09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Balance Packing: Towards Efficient Supervised Fine-tuning for Long-Context LLM
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.07680](https://arxiv.org/abs/2503.07680)  
 **Code**: [https://github.com/ModelTC/HBP](https://github.com/ModelTC/HBP)  
 **Area**: LLM Efficiency
-**Keywords**: Data packing, long-context fine-tuning, sequence parallelism, attention balancing, curriculum learning
+**Keywords**: Data packing, long-context fine-tuning, sequence parallelism, attention balancing, curriculum learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/)  
 
 ## TL;DR
 This paper proposes Hierarchical Balance Packing (HBP), which addresses attention computation imbalance and communication waste in mixed long/short-context SFT through multi-level packing groups, balanced batching, adaptive sequence parallelism, and stable loss normalization. HBP achieves a 2.4× training speedup on DeepSeek-V2 (236B) without performance degradation.

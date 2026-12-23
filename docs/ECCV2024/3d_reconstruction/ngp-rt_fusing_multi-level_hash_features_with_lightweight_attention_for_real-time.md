@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1921e19239ced7ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/) for clean math rendering, diagrams, and cross-venue search.
+
 # NGP-RT: Fusing Multi-Level Hash Features with Lightweight Attention for Real-Time Novel View Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10482](https://arxiv.org/abs/2407.10482)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF, Real-Time Rendering, Hash Features, Attention Mechanism, Occupancy Distance Grid
+**Keywords**: NeRF, Real-Time Rendering, Hash Features, Attention Mechanism, Occupancy Distance Grid  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/](https://en.papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/)  
 
 ## TL;DR
 

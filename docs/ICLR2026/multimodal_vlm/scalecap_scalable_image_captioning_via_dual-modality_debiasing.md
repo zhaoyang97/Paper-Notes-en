@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d50496c26d9c37f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleCap: Scalable Image Captioning via Dual-Modality Debiasing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3tUSHgohi5](https://openreview.net/forum?id=3tUSHgohi5)  
 **Code**: https://github.com/Cooperx521/ScaleCap  
 **Area**: Multimodal VLM  
-**Keywords**: Image Captioning, Debiasing, Contrastive Decoding, Hallucination Suppression, Test-time Scaling
+**Keywords**: Image Captioning, Debiasing, Contrastive Decoding, Hallucination Suppression, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/](https://en.papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/)  
 
 ## TL;DR
 ScaleCap employs two complementary modules—"Heuristic Question Answering" and "Contrastive Sentence Scoring"—to rectify descriptive biases in open-source LVLMs. The former recovers omitted object details through iterative questioning, while the latter removes hallucinated sentences caused by language priors via offline contrastive decoding. The system scales in precision and detail with increased inference budget. Pre-training on 450,000 images annotated by ScaleCap demonstrates consistent performance gains across 11 benchmarks.

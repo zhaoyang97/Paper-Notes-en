@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5b6c8dd0f974e966
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISCOVER: Automated Curricula for Sparse-Reward Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19850](https://arxiv.org/abs/2505.19850)  
 **Code**: [Available](https://github.com/LeanderDiazBone/discover)  
 **Area**: Reinforcement Learning
-**Keywords**: sparse reward, goal selection, exploration-exploitation, UCB, curriculum learning, goal-conditioned RL
+**Keywords**: sparse reward, goal selection, exploration-exploitation, UCB, curriculum learning, goal-conditioned RL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes DISCOVER, a goal selection strategy for sparse-reward long-horizon RL that simultaneously balances achievability, novelty, and relevance to construct curricula directed toward a target task. The authors theoretically prove that the number of steps to reach the goal scales linearly with goal distance rather than with the volume of the search space, and demonstrate significant improvements over prior state-of-the-art exploration strategies on high-dimensional navigation and manipulation tasks.

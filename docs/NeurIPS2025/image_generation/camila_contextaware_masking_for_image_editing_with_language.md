@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94bd4b6ed7b1c7d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/camila_contextaware_masking_for_image_editing_with_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/camila_contextaware_masking_for_image_editing_with_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAMILA: Context-Aware Masking for Image Editing with Language Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19731](https://arxiv.org/abs/2509.19731)  
 **Code**: None  
 **Area**: Image Editing
-**Keywords**: context-aware editing, multi-instruction image editing, instruction executability assessment, MLLM, diffusion model editing
+**Keywords**: context-aware editing, multi-instruction image editing, instruction executability assessment, MLLM, diffusion model editing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/camila_contextaware_masking_for_image_editing_with_language/](https://en.papernotes.org/NeurIPS2025/image_generation/camila_contextaware_masking_for_image_editing_with_language/)  
 
 ## TL;DR
 

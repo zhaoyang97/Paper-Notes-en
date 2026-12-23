@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 907e6bfcbd26ab31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rokuss_VoxTell_Free-Text_Promptable_Universal_3D_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/MIC-DKFZ/VoxTell  
 **Area**: Medical Imaging  
-**Keywords**: 3D Medical Image Segmentation, Text-Prompted Segmentation, Vision-Language Fusion, Open-set Generalization, UNet
+**Keywords**: 3D Medical Image Segmentation, Text-Prompted Segmentation, Vision-Language Fusion, Open-set Generalization, UNet  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/](https://en.papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/)  
 
 ## TL;DR
 VoxTell is a 3D vision-language segmentation model that generates volumetric masks directly from a single sentence (ranging from single words to full clinical reports). By repeatedly injecting text guidance at every level of the UNet decoder (multi-stage fusion) combined with deep supervision, it achieves a zero-shot average Dice of 70.85 across 11 unseen datasets, significantly outperforming the previous state-of-the-art text-promptable method, SAT (51.23).

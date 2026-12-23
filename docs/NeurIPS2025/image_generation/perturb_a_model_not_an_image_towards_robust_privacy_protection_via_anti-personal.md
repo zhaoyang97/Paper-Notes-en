@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a0d0a249482597d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/perturb_a_model_not_an_image_towards_robust_privacy_protection_via_anti-personal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/perturb_a_model_not_an_image_towards_robust_privacy_protection_via_anti-personal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perturb a Model, Not an Image: Towards Robust Privacy Protection via Anti-Personalized Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01307](https://arxiv.org/abs/2511.01307)  
 **Code**: [GitHub](https://github.com/KU-VGI/APDM)  
 **Area**: Diffusion Models / Privacy Protection
-**Keywords**: anti-personalized diffusion model, privacy protection, DPO loss, model-level defense, dual-path optimization
+**Keywords**: anti-personalized diffusion model, privacy protection, DPO loss, model-level defense, dual-path optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/perturb_a_model_not_an_image_towards_robust_privacy_protection_via_anti-personal/](https://en.papernotes.org/NeurIPS2025/image_generation/perturb_a_model_not_an_image_towards_robust_privacy_protection_via_anti-personal/)  
 
 ## TL;DR
 

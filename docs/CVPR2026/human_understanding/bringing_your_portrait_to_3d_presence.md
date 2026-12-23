@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f69c4a79d50f494
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bringing Your Portrait to 3D Presence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Bringing_Your_Portrait_to_3D_Presence_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding  
-**Keywords**: Single-image 3D Avatar, Dual-UV representation, 3D Gaussian, Synthetic data, proxy mesh tracking
+**Keywords**: Single-image 3D Avatar, Dual-UV representation, 3D Gaussian, Synthetic data, proxy mesh tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/](https://en.papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/)  
 
 ## TL;DR
 Utilizing a **Dual-UV representation** that projects image features into a canonical UV space, paired with a factorized "3D rendering + 2D generation" synthetic data manifold and a robust proxy mesh tracker, this work enables the reconstruction of animatable 3D Gaussian avatars from a single portrait (head, half-body, or full-body). The model generalizes to real-world photos despite being trained exclusively on synthetic data.

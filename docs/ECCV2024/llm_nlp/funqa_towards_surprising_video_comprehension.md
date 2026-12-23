@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 604c88cf3b77ee57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/) for clean math rendering, diagrams, and cross-venue search.
+
 # FunQA: Towards Surprising Video Comprehension
 
 **Conference**: ECCV 2024  
 **arXiv**: [2306.14899](https://arxiv.org/abs/2306.14899)  
 **Code**: [https://github.com/Jingkang50/FunQA](https://github.com/Jingkang50/FunQA)  
 **Area**: LLM/NLP  
-**Keywords**: video question answering, counter-intuitive reasoning, surprising videos, VLM, benchmark
+**Keywords**: video question answering, counter-intuitive reasoning, surprising videos, VLM, benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/](https://en.papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/)  
 
 ## TL;DR
 

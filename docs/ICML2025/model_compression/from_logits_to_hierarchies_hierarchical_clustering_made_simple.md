@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66c4dbdee732e5cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/from_logits_to_hierarchies_hierarchical_clustering_made_simple/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/from_logits_to_hierarchies_hierarchical_clustering_made_simple/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Logits to Hierarchies: Hierarchical Clustering made Simple
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.07858](https://arxiv.org/abs/2410.07858)  
 **Code**: Complete Python implementation (NumPy + SciPy) provided in the paper appendix  
 **Area**: Human Understanding  
-**Keywords**: Hierarchical Clustering, Logits, Pre-trained Models, Dendrogram, Unsupervised Learning
+**Keywords**: Hierarchical Clustering, Logits, Pre-trained Models, Dendrogram, Unsupervised Learning  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/from_logits_to_hierarchies_hierarchical_clustering_made_simple/](https://en.papernotes.org/ICML2025/model_compression/from_logits_to_hierarchies_hierarchical_clustering_made_simple/)  
 
 ## TL;DR
 

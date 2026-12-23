@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 107e20fb0de37c6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # The First Impression Problem: Internal Bias Triggers Overthinking in Reasoning Models
 
 **Conference**: ICLR 2026 (Poster)  
@@ -22,7 +25,8 @@ content_hash: 107e20fb0de37c6e
 **Authors**: Renfei Dang, Zhening Li, Shujian Huang, Jiajun Chen (Nanjing University)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Overthinking, Internal Bias, Reasoning Models, Causal Intervention, Attention Mechanism
+**Keywords**: Overthinking, Internal Bias, Reasoning Models, Causal Intervention, Attention Mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/](https://en.papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/)  
 
 ## TL;DR
 

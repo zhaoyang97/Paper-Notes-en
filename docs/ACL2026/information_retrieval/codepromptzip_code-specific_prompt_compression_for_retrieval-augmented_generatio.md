@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b766978186fca10c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodePromptZip: Code-specific Prompt Compression for Retrieval-Augmented Generation in Coding Tasks with LMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2502.14925](https://arxiv.org/abs/2502.14925)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Code prompt compression, RAG, Type-aware prioritization, copy mechanism, coding tasks
+**Keywords**: Code prompt compression, RAG, Type-aware prioritization, copy mechanism, coding tasks  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/](https://en.papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/)  
 
 ## TL;DR
 

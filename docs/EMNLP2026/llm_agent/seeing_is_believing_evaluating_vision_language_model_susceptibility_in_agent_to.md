@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 2eb9ceb1095965c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing is Believing? Evaluating Vision-Language Model Susceptibility in Agent-to-Agent Multimodal Persuasion
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1064/)  
 **Area**: LLM Agent  
-**Keywords**: Multimodal Persuasion, Vision-Language Model Susceptibility, Agent-to-Agent Interaction, Function-Calling Probability, Alignment Paradox
+**Keywords**: Multimodal Persuasion, Vision-Language Model Susceptibility, Agent-to-Agent Interaction, Function-Calling Probability, Alignment Paradox  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/](https://en.papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/)  
 
 ## TL;DR
 Addressing the security threat where autonomous vision-language agents are manipulated by adversarial peers, this paper introduces the MMPERSUADE benchmark and Persuasion Discounted Cumulative Gain (PDCG) metric to decouple semantic from visual influences via function-calling probabilities, discovering an "Alignment Paradox" where more capable models resist benign persuasion but become paradoxically more vulnerable under adversarial multimodal inputs.

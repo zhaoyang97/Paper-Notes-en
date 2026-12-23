@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5884027201d90217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/safe_math_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/safe_math_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe: Enhancing Mathematical Reasoning in Large Language Models via Retrospective Step-aware Formal Verification
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 5884027201d90217
 **Code**: [https://github.com/liuchengwucn/Safe](https://github.com/liuchengwucn/Safe)  
 **Area**: LLM Reasoning  
 **Keywords**: Formal Verification, Lean 4, Process-supervised Reward Models, Mathematical Reasoning, Automated Theorem Proving  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/safe_math_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/safe_math_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9aa4f04905e26706
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMap: Distilling Future Priors for Ahead-Aware Online HD Map Construction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AMap_Distilling_Future_Priors_for_Ahead-Aware_Online_HD_Map_Construction_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://buaa-rickyli.github.io/AMap/)  
 **Area**: Autonomous Driving / Online HD Map Construction / Knowledge Distillation  
-**Keywords**: Online HD Map, Ahead-Aware Perception, Future Prior Distillation, BEV Distillation, Temporal Modeling
+**Keywords**: Online HD Map, Ahead-Aware Perception, Future Prior Distillation, BEV Distillation, Temporal Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/](https://en.papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/)  
 
 ## TL;DR
 AMap identifies a safety hazard in existing temporal HD mapping methods: they "only enhance the rear area already passed and provide almost no improvement for the critical road ahead." It proposes a "distill-from-future" paradigm—using a teacher capable of seeing future frames to implicitly instill forward priors into a lightweight student observing only the current frame, significantly improving ahead-mapping accuracy (A-mAP) with zero inference overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65c3a7704debedc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/) for clean math rendering, diagrams, and cross-venue search.
+
 # Batman: Benign Knowledge Alignment Through Malicious Null Space in Federated Backdoor Attack
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Batman_Benign_Knowledge_Alignment_Through_Malicious_Null_Space_in_Federated_CVPR_2026_paper.html)  
 **Code**: https://github.com/WenddHe0119/Batman  
 **Area**: Safety  
-**Keywords**: Federated Learning, Backdoor Attack, Null Space, Benign Knowledge Alignment, Stealthiness
+**Keywords**: Federated Learning, Backdoor Attack, Null Space, Benign Knowledge Alignment, Stealthiness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/](https://en.papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/)  
 
 ## TL;DR
 Addressing the dilemma in federated backdoor attacks where "aligning benign knowledge weakens the attack, while failing to align makes it easily detected by defenses," Batman utilizes SVD to compress malicious knowledge into the dominant directions of parameter matrices. It aligns benign knowledge within the orthogonal "malicious null space," significantly enhancing stealthiness while maintaining backdoor functionality. It achieves high ASR and ACC simultaneously across four datasets and six aggregation/defense mechanisms.

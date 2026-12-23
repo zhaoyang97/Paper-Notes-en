@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4164ae20365fa2dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/riemannian_generative_decoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/riemannian_generative_decoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Generative Decoder
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.19133](https://arxiv.org/abs/2506.19133)  
 **Code**: https://github.com/yhsure/riemannian-generative-decoder (Available)  
 **Area**: Representation Learning / Geometric Deep Learning / Interpretable Generative Models  
-**Keywords**: Riemannian Manifolds, Generative Decoder, Geometric Regularization, MAP Estimation, Computational Biology
+**Keywords**: Riemannian Manifolds, Generative Decoder, Geometric Regularization, MAP Estimation, Computational Biology  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/riemannian_generative_decoder/](https://en.papernotes.org/ICML2026/interpretability/riemannian_generative_decoder/)  
 
 ## TL;DR
 This paper addresses the pain point where Riemannian VAEs require manual design of complex probability densities for each manifold. It proposes the Riemannian Generative Decoder (RGD)——completely discarding the encoder and treating the latent of each sample as a free parameter optimized directly with a Riemannian optimizer (RiemannianAdam). By introducing "input noise scaled by the inverse local metric" as geometric regularization, RGD recovers more faithful geometries on synthetic branching trees, human mitochondrial DNA, and cell-cycle scRNA-seq data, demonstrating superior numerical stability in high dimensions compared to VAE baselines.

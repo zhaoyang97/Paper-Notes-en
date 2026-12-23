@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: fc6e3317e6377d25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extra-CoT: A Chain-of-Thought Compression Framework under Extreme Compression Ratios
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: fc6e3317e6377d25
 **Code**: https://github.com/Mwie1024/Extra-CoT  
 **Area**: LLM Reasoning  
 **Keywords**: Chain-of-Thought Compression, CoT Efficiency, Reinforcement Learning, Reasoning Acceleration, Token Budget Control  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/](https://en.papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/)  
 
 ## TL;DR
 Extra-CoT proposes a three-stage framework (semantic-preserving compressor → mixed-ratio SFT → hierarchical reward RL) that maintains reasoning accuracy even under extreme compression ratios (retaining only 20% of tokens). It achieves a 73% token reduction on MATH-500 while improving accuracy by 0.6%.

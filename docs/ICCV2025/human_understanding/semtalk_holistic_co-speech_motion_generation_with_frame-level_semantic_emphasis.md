@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 2f5dec394909e81c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/semtalk_holistic_co-speech_motion_generation_with_frame-level_semantic_emphasis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/semtalk_holistic_co-speech_motion_generation_with_frame-level_semantic_emphasis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemTalk: Holistic Co-speech Motion Generation with Frame-level Semantic Emphasis
 
 - **Conference**: ICCV 2025
@@ -16,6 +19,7 @@ content_hash: 2f5dec394909e81c
 - **Code**: https://xiangyue-zhang.github.io/SemTalk
 - **Area**: Other
 - **Keywords**: co-speech motion generation, semantic emphasis, rhythm consistency, RVQ-VAE, semantic gating
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/semtalk_holistic_co-speech_motion_generation_with_frame-level_semantic_emphasis/](https://en.papernotes.org/ICCV2025/human_understanding/semtalk_holistic_co-speech_motion_generation_with_frame-level_semantic_emphasis/)
 
 ## TL;DR
 

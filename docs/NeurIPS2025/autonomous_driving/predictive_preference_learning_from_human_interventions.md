@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35d685c7102b5355
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive Preference Learning from Human Interventions
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.01545](https://arxiv.org/abs/2510.01545)  
 **Code**: [https://metadriverse.github.io/ppl](https://metadriverse.github.io/ppl)  
 **Area**: Autonomous Driving / Imitation Learning
-**Keywords**: Interactive Imitation Learning, Preference Learning, Human Interventions, Trajectory Prediction, DPO
+**Keywords**: Interactive Imitation Learning, Preference Learning, Human Interventions, Trajectory Prediction, DPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/)  
 
 ## TL;DR
 PPL leverages a trajectory prediction model to anticipate the agent's future states and "bootstraps" each human intervention signal across the predicted future horizon to construct contrastive preference data. Combined with a dual-loss training strategy of behavior cloning and preference optimization, PPL substantially reduces the number of required human interventions and demonstration data.

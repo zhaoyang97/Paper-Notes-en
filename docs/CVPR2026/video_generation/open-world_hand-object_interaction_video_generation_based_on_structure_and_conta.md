@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 34aa67ac6fcba141
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-world Hand-Object Interaction Video Generation Based on Structure and Contact-aware Representation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Open-world_Hand-Object_Interaction_Video_Generation_Based_on_Structure_and_Contact_aware_CVPR_2026_paper.html)  
 **Code**: None (Project page: https://hgzn258.github.io/SCAR/)  
 **Area**: Video Generation / Hand-Object Interaction  
-**Keywords**: Hand-Object Interaction, Video Generation, Contact-aware Representation, Joint Generation, Diffusion Transformer
+**Keywords**: Hand-Object Interaction, Video Generation, Contact-aware Representation, Joint Generation, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/](https://en.papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/)  
 
 ## TL;DR
 SCAR proposes a "structure + contact-aware" 2D HOI representation (contact-enhanced hand-object contours + depth maps) and utilizes a "joint generation" paradigm. This approach allows a Diffusion Transformer to simultaneously denoise RGB videos and this representation, learning physically constrained hand-object interactions without relying on 3D annotations, while generalizing to open-world scenarios.

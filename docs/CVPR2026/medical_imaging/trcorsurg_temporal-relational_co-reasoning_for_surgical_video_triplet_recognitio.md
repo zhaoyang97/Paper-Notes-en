@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f6c51930d3676ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRCoRSurg: Temporal-Relational Co-Reasoning for Surgical Video Triplet Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TRCoRSurg_Temporal-Relational_Co-Reasoning_for_Surgical_Video_Triplet_Recognition_CVPR_2026_paper.html)  
 **Code**: https://github.com/Neesky/TRCoRSurg  
 **Area**: Medical Imaging / Surgical Video Understanding  
-**Keywords**: Surgical Triplet Recognition, Label Correlation, Temporal-Relational Co-Reasoning, Co-occurrence Prior, Consistency Evaluation
+**Keywords**: Surgical Triplet Recognition, Label Correlation, Temporal-Relational Co-Reasoning, Co-occurrence Prior, Consistency Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/](https://en.papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/)  
 
 ## TL;DR
 TRCoRSurg decomposes surgical video `<instrument, verb, target>` triplet recognition into two streams: "intra-frame label dependency" and "inter-frame temporal semantics." It constructs a label graph using GCN (where nodes fuse semantic priors with CAM visual evidence, and edges are adaptively learned via MS-CAMRE) and utilizes a Bidirectional Temporal-Relational Fusion Attention (BTRFA) for mutual correction. It achieves APIVT improvements of 5.1%/7.8% on CholecT45/ProstaTD respectively and introduces the TCER metric to specifically measure triplet compositional consistency.

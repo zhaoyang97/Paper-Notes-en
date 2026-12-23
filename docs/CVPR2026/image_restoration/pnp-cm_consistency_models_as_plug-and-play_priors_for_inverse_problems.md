@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6de74c5a1add69d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/pnp-cm_consistency_models_as_plug-and-play_priors_for_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/pnp-cm_consistency_models_as_plug-and-play_priors_for_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # PnP-CM: Consistency Models as Plug-and-Play Priors for Inverse Problems
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gulle_PnP-CM_Consistency_Models_as_Plug-and-Play_Priors_for_Inverse_Problems_CVPR_2026_paper.html)  
 **Code**: https://github.com/MerveGulle/PnP-CM  
 **Area**: Image Restoration / Inverse Problems  
-**Keywords**: Consistency Models, Inverse Problems, Plug-and-Play Priors, ADMM, MRI Reconstruction
+**Keywords**: Consistency Models, Inverse Problems, Plug-and-Play Priors, ADMM, MRI Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/pnp-cm_consistency_models_as_plug-and-play_priors_for_inverse_problems/](https://en.papernotes.org/CVPR2026/image_restoration/pnp-cm_consistency_models_as_plug-and-play_priors_for_inverse_problems/)  
 
 ## TL;DR
 Consistency Models (CM) are reinterpreted as "proximal operators of a prior" and integrated into an ADMM-based Plug-and-Play (PnP) framework. By incorporating noise injection and momentum to compress iterations to 2–4 Number of Function Evaluations (NFE), this work unifiedly solves linear/nonlinear inverse problems and applies CM training to MRI reconstruction for the first time.

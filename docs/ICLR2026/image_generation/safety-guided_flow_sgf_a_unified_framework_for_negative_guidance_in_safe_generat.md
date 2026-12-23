@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b883d6253c0550d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety-Guided Flow (SGF): A Unified Framework for Negative Guidance in Safe Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EA80Zib9UI](https://openreview.net/forum?id=EA80Zib9UI)  
 **Code**: None  
 **Area**: Diffusion Models / Safe Generation  
-**Keywords**: Negative Guidance, MMD Potential Function, Control Barrier Function, Critical Time Window, Flow Matching
+**Keywords**: Negative Guidance, MMD Potential Function, Control Barrier Function, Critical Time Window, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/](https://en.papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/)  
 
 ## TL;DR
 This paper unifies two "negative guidance" safe generation methods (Shielded Diffusion and Safe Denoiser) under an energy framework based on the Maximum Mean Discrepancy (MMD) potential function. Leveraging Control Barrier Function (CBF) theory, it mathematically proves that applying negative guidance only within an early "critical time window" of denoising and decaying it to zero thereafter effectively ensures safety while maintaining image quality.

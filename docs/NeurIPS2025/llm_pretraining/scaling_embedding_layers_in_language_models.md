@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00db25b25d733112
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Embedding Layers in Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.01637](https://arxiv.org/abs/2502.01637)  
 **Code**: None  
 **Area**: LLM Pretraining
-**Keywords**: embedding scaling, n-gram embeddings, reasoning efficiency, offloading, Scone
+**Keywords**: embedding scaling, n-gram embeddings, reasoning efficiency, offloading, Scone  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/)  
 
 ## TL;DR
 This paper proposes Scone, a method that learns contextualized embeddings for high-frequency n-grams using a separate Transformer model, and offloads these embeddings to main memory/SSD at inference time. This enables a new scaling paradigm in which additional compute is consumed during training without increasing accelerator resource usage at inference. A 1B-parameter Scone model surpasses a 1.9B baseline.

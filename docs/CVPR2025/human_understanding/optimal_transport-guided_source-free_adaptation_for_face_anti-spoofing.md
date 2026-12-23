@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cb82d5e379e3170
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Transport-Guided Source-Free Adaptation for Face Anti-Spoofing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22984](https://arxiv.org/abs/2503.22984)  
 **Code**: None  
 **Area**: AI Security  
-**Keywords**: Face Anti-Spoofing, Optimal Transport, Source-Free Domain Adaptation, Few-Shot Adaptation, Prototype Learning
+**Keywords**: Face Anti-Spoofing, Optimal Transport, Source-Free Domain Adaptation, Few-Shot Adaptation, Prototype Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/](https://en.papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/)  
 
 ## TL;DR
 

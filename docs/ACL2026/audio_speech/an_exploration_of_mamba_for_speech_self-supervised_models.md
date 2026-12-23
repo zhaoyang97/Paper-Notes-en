@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2dc3efcc128608c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/an_exploration_of_mamba_for_speech_self-supervised_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/an_exploration_of_mamba_for_speech_self-supervised_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Exploration of Mamba for Speech Self-Supervised Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.12606](https://arxiv.org/abs/2506.12606)  
 **Code**: [GitHub](https://github.com/hckuo145/Mamba-based-HuBERT)  
 **Area**: Speech / Self-Supervised Learning  
-**Keywords**: Mamba, Speech SSL, HuBERT, State Space Models, Streaming ASR
+**Keywords**: Mamba, Speech SSL, HuBERT, State Space Models, Streaming ASR  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/an_exploration_of_mamba_for_speech_self-supervised_models/](https://en.papernotes.org/ACL2026/audio_speech/an_exploration_of_mamba_for_speech_self-supervised_models/)  
 
 ## TL;DR
 

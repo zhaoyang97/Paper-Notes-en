@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 2b1dae2b7259a24d
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=3iP01ustNZ](https://openreview.net/forum?id=3iP01ustNZ)  
 **Code**: [https://github.com/Eliezer318/SPOT-dLLM](https://github.com/Eliezer318/SPOT-dLLM)  
 **Area**: LLM Efficiency  
-**Keywords**: diffusion language models, speculative decoding, commit-order prediction, coupled-noise verification, dynamic threshold decoding
+**Keywords**: diffusion language models, speculative decoding, commit-order prediction, coupled-noise verification, dynamic threshold decoding  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/](https://en.papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/)  
 
 ## TL;DR
 This paper introduces SPOT, a 0.62M-parameter commit-order drafter paired with shared-Gumbel coupled-noise verification, and SPOT-Sets for dynamic threshold decoding, reducing SDAR-8B target forwards by up to 6.8× and reaching up to 3.4× standard decoding throughput (7.9× on average atop dynamic threshold decoding) while transferring zero-shot across six diffusion language models.

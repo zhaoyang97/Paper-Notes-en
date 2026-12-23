@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fbc87e09299dfd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # AeroAgent: A Vision-Physics-Decision Framework for Aerodynamic Vehicle Design
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_AeroAgent_A_Vision-Physics-Decision_Framework_for_Aerodynamic_Vehicle_Design_CVPR_2026_paper.html)  
 **Code**: Undisclosed  
 **Area**: Agent / Physics Simulation / 3D Generation  
-**Keywords**: Aerodynamic Design, AI Agent, CFD Surrogate Model, Closed-loop Optimization, Transformer Surrogate
+**Keywords**: Aerodynamic Design, AI Agent, CFD Surrogate Model, Closed-loop Optimization, Transformer Surrogate  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/](https://en.papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/)  
 
 ## TL;DR
 AeroAgent integrates "text/image-to-3D car generation → second-level drag and flow field prediction via the AeroFormer surrogate model → planner-driven propose-evaluate-refine closed-loop editing" into a unified framework. It utilizes high-fidelity CFD only for final top-K candidate verification, achieving an average drag reduction of 2–12% within 5 iterations while reducing high-fidelity CFD calls by 50–80%.

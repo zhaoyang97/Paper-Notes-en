@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4a55af9e8c92f29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping Faithful Reasoning in Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22362](https://arxiv.org/abs/2510.22362)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: CoT faithfulness, mechanistic interpretability, reasoning models, safety vectors, activation analysis
+**Keywords**: CoT faithfulness, mechanistic interpretability, reasoning models, safety vectors, activation analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/)  
 
 ## TL;DR
 This paper proposes the Concept Walk framework, which tracks the evolution of internal concept representations across reasoning steps by projecting residual stream activations at each step onto concept directions learned from contrastive data, thereby distinguishing whether a CoT chain genuinely participates in computation or merely serves as post-hoc decorative output.

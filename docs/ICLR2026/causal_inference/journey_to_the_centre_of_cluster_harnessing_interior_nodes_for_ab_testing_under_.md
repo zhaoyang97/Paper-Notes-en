@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4437e2b5fa2de2e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Journey to the Centre of Cluster: Harnessing Interior Nodes for A/B Testing under Network Interference
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.04457](https://arxiv.org/abs/2602.04457)  
 **Code**: [GitHub](https://github.com/Cqyiiii/AMII-Harnessing-Interior-Nodes-for-Network-Experiments)  
 **Area**: Causal Inference  
-**Keywords**: A/B testing, network interference, causal inference, cluster randomization, GATE estimation
+**Keywords**: A/B testing, network interference, causal inference, cluster randomization, GATE estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/](https://en.papernotes.org/ICLR2026/causal_inference/journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/)  
 
 ## TL;DR
 

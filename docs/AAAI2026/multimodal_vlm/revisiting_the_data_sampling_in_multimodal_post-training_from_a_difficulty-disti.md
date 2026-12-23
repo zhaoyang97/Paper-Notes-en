@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4864ae4441de7e19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting the Data Sampling in Multimodal Post-training from a Difficulty-Distinguish View
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06722](https://arxiv.org/abs/2511.06722)  
 **Code**: [https://github.com/qijianyu277/DifficultySampling](https://github.com/qijianyu277/DifficultySampling)  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal post-training, difficulty-aware sampling, GRPO, reinforcement learning, data selection
+**Keywords**: Multimodal post-training, difficulty-aware sampling, GRPO, reinforcement learning, data selection  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/](https://en.papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/)  
 
 ## TL;DR
 This paper proposes two multimodal data difficulty assessment strategies—PISM (Progressive Image Semantic Masking) and CMAB (Cross-Modality Attention Balance)—and demonstrates that training exclusively with GRPO on difficulty-stratified data consistently outperforms the conventional SFT+GRPO pipeline, establishing that strategic data selection is more consequential than complex training paradigms.

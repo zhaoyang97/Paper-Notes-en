@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cee4305a812d248
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARL: Preserving Causal Structure in Representation Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I43IOiimO6](https://openreview.net/forum?id=I43IOiimO6)  
 **Code**: TBD  
 **Area**: Causal Inference  
-**Keywords**: Causal Representation Learning, Cross-modal Alignment, Conditional Independence, Markov Boundary, Identifiability
+**Keywords**: Causal Representation Learning, Cross-modal Alignment, Conditional Independence, Markov Boundary, Identifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/](https://en.papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/)  
 
 ## TL;DR
 CARL investigates the issue of causal structural drift in cross-modal representation learning. By employing three types of constraints—conditional independence preservation, Markov boundary retention, and monotonic alignment consistency—it maps multi-modal data into a shared representation space while preserving independence relations, mediator information, and causal effect identifiability conditions from the original causal graph.

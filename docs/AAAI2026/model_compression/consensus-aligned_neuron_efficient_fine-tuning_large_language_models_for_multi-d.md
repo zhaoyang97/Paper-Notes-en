@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ad75aef7bb43421
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/consensus-aligned_neuron_efficient_fine-tuning_large_language_models_for_multi-d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/consensus-aligned_neuron_efficient_fine-tuning_large_language_models_for_multi-d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consensus-Aligned Neuron Efficient Fine-Tuning Large Language Models for Multi-Domain Machine Translation
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.05694](https://arxiv.org/abs/2602.05694)  
 **Code**: [GitHub](https://github.com/fortunatekiss/CANEFT)  
 **Area**: Multilingual Translation
-**Keywords**: Multi-domain machine translation, neuron selection, mutual information, parameter-efficient fine-tuning, LLM
+**Keywords**: Multi-domain machine translation, neuron selection, mutual information, parameter-efficient fine-tuning, LLM  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/consensus-aligned_neuron_efficient_fine-tuning_large_language_models_for_multi-d/](https://en.papernotes.org/AAAI2026/model_compression/consensus-aligned_neuron_efficient_fine-tuning_large_language_models_for_multi-d/)  
 
 ## TL;DR
 This paper proposes CANEFT, which uses mutual information (MI) to identify consensus-aligned neurons in LLMs that are consistently important across domains, and fine-tunes only these neurons to achieve efficient adaptation for multi-domain machine translation (MDMT). CANEFT outperforms PEFT baselines such as LoRA across 3 LLMs and 10 translation domains without introducing any additional parameters.

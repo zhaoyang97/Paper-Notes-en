@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31087e53fe94106e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/quaff_quantized_peft/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/quaff_quantized_peft/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quaff: Quantized Parameter-Efficient Fine-Tuning under Outlier Spatial Stability Hypothesis
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.14742](https://arxiv.org/abs/2505.14742)  
 **Code**: [https://github.com/Little0o0/Quaff.git](https://github.com/Little0o0/Quaff.git)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: quantization, PEFT, activation outlier, weight-activation quantization, fine-tuning
+**Keywords**: quantization, PEFT, activation outlier, weight-activation quantization, fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/quaff_quantized_peft/](https://en.papernotes.org/ACL2025/model_compression/quaff_quantized_peft/)  
 
 ## TL;DR
 This paper proposes the Outlier Spatial Stability Hypothesis (OSSH)—that the spatial locations of activation outlier channels remain stable during fine-tuning—and designs the Quaff framework based on this hypothesis. By handling only a few persistent outlier channels using targeted momentum scaling, Quaff achievements a 1.73× latency reduction and a 30% memory saving, while also improving accuracy on GPQA by 0.6%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0611476f323122b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far Can We Go With Synthetic Data for Audio-Visual Sound Source Localization?
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Senocak_How_Far_Can_We_Go_With_Synthetic_Data_for_Audio_Visual_CVPR_2026_paper.html)  
 **Code**: https://github.com/swimmiing/SyntheticSSL  
 **Area**: Multimodal VLM (Audio-Visual Self-Supervised)  
-**Keywords**: Sound source localization, synthetic data, text-to-image/audio, data-centric learning, contrastive learning
+**Keywords**: Sound source localization, synthetic data, text-to-image/audio, data-centric learning, contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/](https://en.papernotes.org/CVPR2026/audio_speech/how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/)  
 
 ## TL;DR
 This paper proposes the first scalable framework to generate data in bulk using text-to-X generative models for training Sound Source Localization (SSL) models. It demonstrates that purely synthetic data can match the performance of real data, and replacing noisy real "intermediate frames" with synthetic images can "purify" the training set. Hybrid training involving real and synthetic data achieves new SOTA results across three tasks: single-source localization, audio-visual segmentation, and interactive localization.

@@ -14,6 +14,9 @@ date: 2026-10-26
 content_hash: bce3527c30052e49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: bce3527c30052e49
 **Code**: [https://github.com/Gen-Verse/GenEnv](https://github.com/Gen-Verse/GenEnv)  
 **Area**: LLM Agent  
 **Keywords**: Environment Simulation, Co-Evolution, Difficulty-Aligned Curriculum, Reinforcement Learning, Data-Evolving Paradigm  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/](https://en.papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/)  
 
 ## TL;DR
 GenEnv establishes a two-player co-evolutionary game between an agent and a generative environment simulator, using a Gaussian-shaped $\alpha$-curriculum reward to anchor task difficulty in the agent's "zone of proximal development" and outperforming Gemini 2.5 Pro offline augmentation using 3.3$\times$ less synthetic data.

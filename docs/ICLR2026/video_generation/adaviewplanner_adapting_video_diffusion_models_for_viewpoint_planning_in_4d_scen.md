@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2293c746e10b46b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaViewPlanner: Adapting Video Diffusion Models for Viewpoint Planning in 4D Scenes
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c2EfS9E5CJ](https://openreview.net/forum?id=c2EfS9E5CJ)  
 **Code**: [Project Page](https://yuli0103.github.io/AdaViewPlanner/)  
 **Area**: Video Generation / Diffusion Models / 4D Viewpoint Planning  
-**Keywords**: Text-to-Video Diffusion, Camera Trajectory Planning, 4D Scenes, Computational Cinematography, World Models
+**Keywords**: Text-to-Video Diffusion, Camera Trajectory Planning, 4D Scenes, Computational Cinematography, World Models  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/](https://en.papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/)  
 
 ## TL;DR
 By treating a pre-trained text-to-video (T2V) diffusion model as a "virtual cinematographer," this work implements a two-stage paradigm—first generating videos with implicit professional camera movements based on 4D human actions, and then explicitly extracting the viewpoint via a camera extrinsic diffusion branch—achieving automatic camera trajectory planning in 4D scenes with open-domain generalization and text controllability significantly exceeding specialized models.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a754fe2b7f845b92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionHiFlow: Text-to-Motion via Hierarchical Flow Matching
 
 **Conference**: CVPR2026  
@@ -22,6 +25,7 @@ content_hash: a754fe2b7f845b92
 **Code**: https://github.com/ai-lh/MotionHiFlow  
 **Area**: Human Motion Generation / Text-to-Motion / Flow Matching  
 **Keywords**: text-to-motion, hierarchical flow matching, cross-scale transition, diffusion transformer, joint positional encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/](https://en.papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/)  
 
 ## TL;DR
 MotionHiFlow decomposes text-to-3D human motion generation into a multi-stage flow matching process that is "coarse-to-fine and low-to-high temporal scale." It links flows across scales using a noise-consistent cross-scale transition. Combined with a dual-stream Text-Motion Diffusion Transformer (TMDiT) and joint-aware Joint RoPE, it achieves SOTA results on HumanML3D and KIT-ML (FID 0.032 / 0.135).

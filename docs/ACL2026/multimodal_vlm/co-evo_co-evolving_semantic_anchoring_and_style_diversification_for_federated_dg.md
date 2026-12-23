@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b01f1643140973da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/) for clean math rendering, diagrams, and cross-venue search.
+
 # CO-EVO: Co-evolving Semantic Anchoring and Style Diversification for Federated DG-ReID
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.26363](https://arxiv.org/abs/2604.26363)  
 **Code**: https://github.com/NanYiyuzurn/ACL-LGPS-2026  
 **Area**: Federated Learning / Domain Generalization / Person ReID  
-**Keywords**: Federated Domain Generalization, Person Re-identification, CLIP Semantic Anchoring, Style Diversification, Camera Invariance
+**Keywords**: Federated Domain Generalization, Person Re-identification, CLIP Semantic Anchoring, Style Diversification, Camera Invariance  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/](https://en.papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/)  
 
 ## TL;DR
 Addressing the "semantic-style conflict" in Federated Domain Generalized Person Re-identification (FedDG-ReID), CO-EVO proposes CSA (Camera-invariant Semantic Anchoring) to learn frozen identity-level textual prototypes as "gravitational centers" and GSD (Global Style Diversification) using a lightweight GCSB (Global Camera Style Bank) to synthesize realistic cross-domain perturbations. The coupled optimization of these two components achieves an average mAP improvement of 14 points (34.1→48.1) over SOTA on ViT across Market-1501/MSMT17/CUHK03 leave-one-out experiments.

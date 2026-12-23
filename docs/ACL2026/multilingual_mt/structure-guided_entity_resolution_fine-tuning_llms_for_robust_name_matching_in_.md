@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c8e0e7c8e7572e85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/structure-guided_entity_resolution_fine-tuning_llms_for_robust_name_matching_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/structure-guided_entity_resolution_fine-tuning_llms_for_robust_name_matching_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Guided Entity Resolution: Fine-Tuning LLMs for Robust Name Matching in Complex Linguistic Contexts
 
 **Conference**: ACL2026  
 **arXiv**: [2605.23597](https://arxiv.org/abs/2605.23597)  
 **Code**: To be confirmed  
 **Area**: Multilingual Translation  
-**Keywords**: Entity Resolution, Name Matching, Curriculum Learning, KYC, LoRA Fine-tuning, Multilingual
+**Keywords**: Entity Resolution, Name Matching, Curriculum Learning, KYC, LoRA Fine-tuning, Multilingual  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/structure-guided_entity_resolution_fine-tuning_llms_for_robust_name_matching_in_/](https://en.papernotes.org/ACL2026/multilingual_mt/structure-guided_entity_resolution_fine-tuning_llms_for_robust_name_matching_in_/)  
 
 ## TL;DR
 

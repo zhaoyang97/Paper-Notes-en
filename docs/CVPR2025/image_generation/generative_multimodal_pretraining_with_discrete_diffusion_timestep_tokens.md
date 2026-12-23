@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc1f777e5ec6f8ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Multimodal Pretraining with Discrete Diffusion Timestep Tokens
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.14666](https://arxiv.org/abs/2504.14666)  
 **Code**: [https://DDT-LLaMA.github.io/](https://DDT-LLaMA.github.io/) (Project Page)  
 **Area**: Multimodal VLM / Image Generation  
-**Keywords**: Multimodal Large Language Models, Diffusion Timestep Tokens, Visual Tokenizer, Recursive Structure, Unified Understanding & Generation
+**Keywords**: Multimodal Large Language Models, Diffusion Timestep Tokens, Visual Tokenizer, Recursive Structure, Unified Understanding & Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/](https://en.papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/)  
 
 ## TL;DR
 DDT-LLaMA proposes using diffusion timestep encoding to learn discrete visual tokens (DDT) with a recursive structure. This endows visual token sequences with hierarchical dependencies similar to natural language, thereby achieving SOTA performance in both multimodal understanding and generation under a unified next-token-prediction framework.

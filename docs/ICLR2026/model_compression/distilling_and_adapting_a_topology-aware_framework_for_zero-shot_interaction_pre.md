@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a04b4b3dc1e02e69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/distilling_and_adapting_a_topology-aware_framework_for_zero-shot_interaction_pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/distilling_and_adapting_a_topology-aware_framework_for_zero-shot_interaction_pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling and Adapting: A Topology-Aware Framework for Zero-Shot Interaction Prediction in Multiplex Biological Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.06618](https://arxiv.org/abs/2603.06618)  
 **Code**: [Yes](https://github.com/alanadeng/CAZI-MBN)  
 **Area**: Model Compression  
-**Keywords**: Multiplex Biological Networks, Zero-Shot Prediction, Knowledge Distillation, Graph Transformer, Multimodal Representation Learning
+**Keywords**: Multiplex Biological Networks, Zero-Shot Prediction, Knowledge Distillation, Graph Transformer, Multimodal Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/distilling_and_adapting_a_topology-aware_framework_for_zero-shot_interaction_pre/](https://en.papernotes.org/ICLR2026/model_compression/distilling_and_adapting_a_topology-aware_framework_for_zero-shot_interaction_pre/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7255916b84216e09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pano360: Perspective to Panoramic Vision with Geometric Consistency
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12013](https://arxiv.org/abs/2603.12013)  
 **Code**: [https://github.com/KiMomota/Pano360](https://github.com/KiMomota/Pano360)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Panoramic Stitching, 3D Geometric Consistency, Transformer, Seam Detection, Large-scale Dataset
+**Keywords**: Panoramic Stitching, 3D Geometric Consistency, Transformer, Seam Detection, Large-scale Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/](https://en.papernotes.org/CVPR2025/localization_slam/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
 
 ## TL;DR
 Proposes Pano360, the first Transformer framework that performs panoramic stitching in 3D photogrammetric space. It leverages a pretrained VGGT backbone to obtain 3D-aware multi-view feature alignment and multi-feature joint optimization for seam detection. It supports 2 to hundreds of input images, achieving a success rate of 97.8% in challenging scenarios with weak texture, large parallax, or repetitive patterns.

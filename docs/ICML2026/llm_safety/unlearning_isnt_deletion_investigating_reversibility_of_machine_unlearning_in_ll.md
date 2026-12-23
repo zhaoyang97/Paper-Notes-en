@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d1836f70aedb4fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forgetting is Not Deletion: An Investigation of Reversibility in LLM Machine Unlearning
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.16831](https://arxiv.org/abs/2505.16831)  
 **Code**: https://github.com/XiaoyuXU1/Representational_Analysis_Tools  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Reversibility, Representation Analysis, LLM Safety, Privacy
+**Keywords**: Machine Unlearning, Reversibility, Representation Analysis, LLM Safety, Privacy  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/](https://en.papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/)  
 
 ## TL;DR
 This paper systematically analyzes the reversibility of LLM unlearning through representation-level diagnostic tools—finding that many unlearning methods merely suppress rather than truly delete information. It proposes a four-tier unlearning taxonomy to distinguish true information erasure from superficial performance degradation.

@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: 063f2447ad94ff8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounded Token Initialization for New Vocabulary in LMs for Generative Recommendation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1737/)  
 **Area**: LLM Reasoning  
-**Keywords**: Generative Recommendation, Vocabulary Extension, Embedding Collapse, Semantic IDs, Grounded Token Initialization
+**Keywords**: Generative Recommendation, Vocabulary Extension, Embedding Collapse, Semantic IDs, Grounded Token Initialization  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/](https://en.papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/)  
 
 ## TL;DR
 Addressing the severe token-embedding collapse caused by standard mean-of-vocabulary initialization when extending language models with new domain tokens, this paper proposes Grounded Token Initialization (GTI)—a lightweight stage that freezes the LM backbone and trains only the new token embeddings via paired bidirectional linguistic supervision prior to supervised fine-tuning, preserving a rich, high-rank geometric manifold and yielding substantial retrieval gains across both industry-scale and public benchmarks.

@@ -14,13 +14,17 @@ content_hash: b1457c9c4713c4a3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factorized AdaBoost.MH Achieves the Same Convergence Rate as AdaBoost.MH
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.01091](https://arxiv.org/abs/2608.01091)  
 **OpenReview**: [https://openreview.net/forum?id=a13x7esw55](https://openreview.net/forum?id=a13x7esw55)  
 **Area**: Learning Theory  
-**Keywords**: multi-class boosting, AdaBoost.MH, factorized weak classifiers, minimax combinatorial bound, convergence rate
+**Keywords**: multi-class boosting, AdaBoost.MH, factorized weak classifiers, minimax combinatorial bound, convergence rate  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/](https://en.papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/)  
 
 ## TL;DR
 This paper gives an exact characterization of the minimax combinatorial quantity $\mathfrak{W}_{n,K}=C_{\min\{n+1,K\}}\in(1/3,1]$ governing the induced binary weight mass in Factorized AdaBoost.MH, proving that it converges to 100% training accuracy in $\lceil 18\log(nK)/\delta^2\rceil + 1$ rounds—matching the convergence rate of standard AdaBoost.MH up to a universal constant factor.

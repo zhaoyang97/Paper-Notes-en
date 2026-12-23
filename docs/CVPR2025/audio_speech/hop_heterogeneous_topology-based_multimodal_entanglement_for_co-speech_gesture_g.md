@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 357c28fbf76804c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/hop_heterogeneous_topology-based_multimodal_entanglement_for_co-speech_gesture_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/hop_heterogeneous_topology-based_multimodal_entanglement_for_co-speech_gesture_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOP: Heterogeneous Topology-based Multimodal Entanglement for Co-Speech Gesture Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01175](https://arxiv.org/abs/2503.01175)  
 **Code**: [https://star-uu-wang.github.io/HOP/](https://star-uu-wang.github.io/HOP/)  
 **Area**: Audio & Speech  
-**Keywords**: Co-speech gesture generation, multimodal entanglement, spatio-temporal graph modeling, cross-modal adaptation, reprogramming
+**Keywords**: Co-speech gesture generation, multimodal entanglement, spatio-temporal graph modeling, cross-modal adaptation, reprogramming  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/hop_heterogeneous_topology-based_multimodal_entanglement_for_co-speech_gesture_g/](https://en.papernotes.org/CVPR2025/audio_speech/hop_heterogeneous_topology-based_multimodal_entanglement_for_co-speech_gesture_g/)  
 
 ## TL;DR
 

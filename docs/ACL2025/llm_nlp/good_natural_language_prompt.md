@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75ed33121b765523
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/good_natural_language_prompt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/good_natural_language_prompt/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes a Good Natural Language Prompt?
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.06950](https://arxiv.org/abs/2506.06950)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: prompt quality evaluation, meta-analysis, attribute framework, cognitive load theory, instruction tuning
+**Keywords**: prompt quality evaluation, meta-analysis, attribute framework, cognitive load theory, instruction tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/good_natural_language_prompt/](https://en.papernotes.org/ACL2025/llm_nlp/good_natural_language_prompt/)  
 
 ## TL;DR
 

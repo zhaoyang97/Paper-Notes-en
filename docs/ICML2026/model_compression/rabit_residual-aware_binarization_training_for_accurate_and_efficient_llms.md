@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 08b1d9ccf22e330e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # RaBiT: Residual-Aware Binarization Training for Accurate and Efficient LLMs
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 08b1d9ccf22e330e
 **Code**: TBD  
 **Area**: Model Compression / LLM Quantization / Binarization  
 **Keywords**: Residual Binarization, Quantization-Aware Training, LLM, Path Co-adaptation, matmul-free Inference  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/](https://en.papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/)  
 
 ## TL;DR
 This paper addresses a failure mode in residual binarized LLMs named "inter-path adaptation," where parallel binary paths learn redundant features. The authors propose RaBiT, which online derives all binary paths from a single shared full-precision weight combined with function-aware initialization. This structurally enforces a residual hierarchy, allowing 2-bit Llama2-7B to outperform strong VQ baselines in a matmul-free architecture for the first time (Wiki2 PPL 5.78 vs. QTIP 5.86) while achieving 4.49× inference acceleration.

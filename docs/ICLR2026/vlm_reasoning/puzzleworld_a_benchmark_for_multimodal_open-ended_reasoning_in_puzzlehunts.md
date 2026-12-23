@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 693b69fc19bf7c89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/) for clean math rendering, diagrams, and cross-venue search.
+
 # PuzzleWorld: A Benchmark for Multimodal, Open-Ended Reasoning in Puzzlehunts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5sAsjb2jCb](https://openreview.net/forum?id=5sAsjb2jCb)  
 **Code**: https://github.com/MIT-MI/PuzzleWorld  
 **Area**: Multimodal VLM / Reasoning Evaluation  
-**Keywords**: Open-ended reasoning, multimodal puzzles, reasoning benchmark, step-level scoring, puzzlehunt
+**Keywords**: Open-ended reasoning, multimodal puzzles, reasoning benchmark, step-level scoring, puzzlehunt  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/](https://en.papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/)  
 
 ## TL;DR
 PuzzleWorld collects 667 "puzzlehunt" style multimodal puzzles without explicit problem definitions, annotating each with final answers, stepwise reasoning trajectories, and cognitive skill labels. Results show that current state-of-the-art models achieve final answer accuracies of only 1–18%, far behind puzzle enthusiasts. Through stepwise scoring and fine-tuning experiments, the study reveals three major model shortcomings: "myopic reasoning, over-reliance on language, and lack of visual sketching capabilities."

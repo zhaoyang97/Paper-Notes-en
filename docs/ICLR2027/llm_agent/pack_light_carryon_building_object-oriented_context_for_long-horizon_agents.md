@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 1f2940cfc66665c0
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ld4BYzroVP](https://openreview.net/forum?id=ld4BYzroVP)  
 **Paper**: [Project Page](https://ethannju.github.io/carryon)  
 **Area**: LLM Agent  
-**Keywords**: Long-Horizon Agents, Object-Oriented Context, Context Folding, Continuation Carriers, Execution Context
+**Keywords**: Long-Horizon Agents, Object-Oriented Context, Context Folding, Continuation Carriers, Execution Context  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/](https://en.papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/)  
 
 ## TL;DR
 This paper introduces CarryOn, an object-oriented context runtime for long-horizon agents that centers continuation on reusable task objects (continuation carriers), complementary execution context, and a live tail, improving task scores on OSWorld 2.0 (+5.8%) and BrowseComp-Plus (+7.0%) while reducing total token usage by 51.9% and 22.9%, respectively.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c85ea4d26d47f769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # A2ASecBench: A Protocol-Aware Security Benchmark for Agent-to-Agent Multi-Agent Systems
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c85ea4d26d47f769
 **Code**: https://safo-lab.github.io/A2ASecBench/  
 **Area**: Multi-Agent Security / Agent / Security Benchmark  
 **Keywords**: A2A Protocol, Multi-Agent Systems, Security Evaluation, Threat Modeling, Protocol-Aware Attacks  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/](https://en.papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/)  
 
 ## TL;DR
 This paper presents the first systematic evaluation of the security of Agent-to-Agent (A2A) protocol-driven multi-agent systems. The authors propose a threat taxonomy covering two major categories—"supply-chain manipulations" and "protocol-logic weaknesses"—comprising 6 protocol-aware attacks. Based on this, they construct A2ASecBench, the first dedicated security benchmark for A2A. By utilizing dynamic adapters to migrate attacks across different agent stacks and downstream tasks, and employing a "joint safety-utility evaluation" to quantify both harm and usefulness, they find that attack success rates (ASR) reach 100% for most attacks in three high-risk scenarios (travel, medical, finance) from the official A2A demo. These attacks are further shown to be transferable to other ecosystems such as LangGraph and ANP.

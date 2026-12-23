@@ -12,12 +12,16 @@ tags:
 content_hash: 7fed3665e4b7c6a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_efficiency/topas_workflow-aware_prefix-state_scheduling_for_multi-agent_llm_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_efficiency/topas_workflow-aware_prefix-state_scheduling_for_multi-agent_llm_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2608.25523](https://arxiv.org/abs/2608.25523)  
 **Area**: LLM Efficiency  
 **Keywords**: LLM serving, KV cache, prefix residency, workflow scheduling, task completion time  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_efficiency/topas_workflow-aware_prefix-state_scheduling_for_multi-agent_llm_serving/](https://en.papernotes.org/AAAI2027/llm_efficiency/topas_workflow-aware_prefix-state_scheduling_for_multi-agent_llm_serving/)  
 
 ## TL;DR
 

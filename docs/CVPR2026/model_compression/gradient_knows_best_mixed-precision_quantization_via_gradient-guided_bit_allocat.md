@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: adff48fd0a2664b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/gradient_knows_best_mixed-precision_quantization_via_gradient-guided_bit_allocat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/gradient_knows_best_mixed-precision_quantization_via_gradient-guided_bit_allocat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Knows Best: Mixed-Precision Quantization via Gradient-Guided Bit Allocation for Super-Resolution
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: adff48fd0a2664b8
 **Code**: To be confirmed  
 **Area**: Model Compression  
 **Keywords**: Super-Resolution, Mixed-Precision Quantization, Post-Training Quantization, Gradient-Guided Bit Allocation, Activation Normalization  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/gradient_knows_best_mixed-precision_quantization_via_gradient-guided_bit_allocat/](https://en.papernotes.org/CVPR2026/model_compression/gradient_knows_best_mixed-precision_quantization_via_gradient-guided_bit_allocat/)  
 
 ## TL;DR
 For post-training mixed-precision quantization (PTQ-MPQ) of super-resolution (SR) models, this paper moves beyond using static statistics like activation standard deviation for layer-wise sensitivity estimation. Instead, it directly uses the "gradient of loss with respect to bit-width" for bit allocation, paired with a non-learning Dynamic Activation Normalization (DAN) to solve the activation range drift caused by the removal of BN in SR. It achieves a 1.26 dB higher PSNR on Urban100 compared to previous PTQ-MPQ methods and is 1.9$\times$ faster for 3-bit EDSR$\times$4.

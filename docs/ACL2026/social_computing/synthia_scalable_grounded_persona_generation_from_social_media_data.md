@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ca59c01fc3a53df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthia: Scalable Grounded Persona Generation from Social Media Data
 
 **Conference**: ACL 2026  
 **arXiv**: [2507.14922](https://arxiv.org/abs/2507.14922)  
 **Code**: None  
 **Area**: Computational Social Science / Persona Modeling  
-**Keywords**: Persona Generation, Synthetic Populations, Social Media, Social Survey Simulation, Fairness Analysis
+**Keywords**: Persona Generation, Synthetic Populations, Social Media, Social Survey Simulation, Fairness Analysis  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/](https://en.papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/)  
 
 ## TL;DR
 The Synthia framework is proposed to generate grounded LLM persona narratives based on real social media posts (Bluesky). It improves social survey alignment by up to 11.6% compared to the SOTA while using smaller models and preserving social network topology to support network-aware analysis.

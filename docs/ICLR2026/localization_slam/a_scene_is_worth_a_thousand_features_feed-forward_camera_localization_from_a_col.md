@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9f21af2b35bc8c34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Scene is Worth a Thousand Features: Feed-Forward Camera Localization from a Collection of Image Features
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 9f21af2b35bc8c34
 **Code**: TBD  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Camera Relocalization, Feed-forward Localization, DUSt3R, Scene Coordinate Regression, Relative Pose Regression, Multi-view  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/](https://en.papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/)  
 
 ## TL;DR
 FastForward compresses "mapping" into a single feature extraction step: it uses a set of features randomly sampled from posed mapping images and anchored in 3D space as the scene map. A DUSt3R-style feed-forward network then predicts the 3D coordinates of the query image in one pass to solve the pose. This achieves mapping in seconds and localization in 0.5s, while its accuracy matches or even surpasses SCR/structured methods that require minutes to hours for mapping.

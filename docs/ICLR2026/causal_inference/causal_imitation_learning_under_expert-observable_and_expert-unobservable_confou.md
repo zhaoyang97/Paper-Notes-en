@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5e9b188fc4a7a21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Imitation Learning under Expert-Observable and Expert-Unobservable Confounding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WSCN3Jkebv](https://openreview.net/forum?id=WSCN3Jkebv)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Imitation Learning  
-**Keywords**: Imitation Learning, Hidden Confounding, Instrumental Variables, Conditional Moment Restriction, Double Machine Learning
+**Keywords**: Imitation Learning, Hidden Confounding, Instrumental Variables, Conditional Moment Restriction, Double Machine Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/](https://en.papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/)  
 
 ## TL;DR
 This paper proposes a unified causal imitation learning framework that simultaneously models two types of hidden confounding: "observable by the expert but not the imitator" and "unobservable by both." By utilizing $k$-step trajectory history as an instrumental variable (IV), the problem is reformulated as a Conditional Moment Restriction (CMR) problem. The authors introduce the DML-IL algorithm with imitation gap upper bound guarantees, which outperforms existing causal IL baselines on continuous control tasks such as MuJoCo under confounding.

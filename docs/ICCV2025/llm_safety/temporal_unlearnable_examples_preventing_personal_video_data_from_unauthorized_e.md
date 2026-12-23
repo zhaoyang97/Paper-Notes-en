@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86852530b86bd244
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Unlearnable Examples: Preventing Personal Video Data from Unauthorized Exploitation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07483](https://arxiv.org/abs/2507.07483)  
 **Code**: None  
 **Area**: LLM Safety
-**Keywords**: video data privacy, unlearnable examples, visual object tracking, generative perturbation, contrastive learning
+**Keywords**: video data privacy, unlearnable examples, visual object tracking, generative perturbation, contrastive learning  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/](https://en.papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/)  
 
 ## TL;DR
 This paper presents the first study on preventing video data from being exploited by deep trackers without authorization. It proposes a DiT-based generative framework for producing Temporal Unlearnable Examples (TUE), employing a temporal contrastive loss to induce trackers to rely on perturbation noise for temporal matching rather than learning genuine data structure. The method achieves strong transferability across models, datasets, and tasks.

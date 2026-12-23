@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6abb2fa6b34e1fd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deliberate Evolution: Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04360](https://arxiv.org/abs/2606.04360)  
 **Code**: https://github.com/Xinyu-Pang/Deliberate-Evolution (Available)  
 **Area**: LLM Reasoning / Agent / Symbolic Regression  
-**Keywords**: Symbolic Regression, Evolutionary Search, Agentic Reasoning, Sample Efficiency, LLM Tool Calling
+**Keywords**: Symbolic Regression, Evolutionary Search, Agentic Reasoning, Sample Efficiency, LLM Tool Calling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/](https://en.papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/)  
 
 ## TL;DR
 The proposal-score loop dominated by LLMs in symbolic regression is decomposed into two layers: "Proposal vs. Navigation." By explicitly guiding the LLM with three types of signals—adaptive operators (direction), diagnostic tools (residuals/dimensions), and reflective memory (trajectory experience)—this method reduces the average NMSE by 37–55% on LLM-SRBench using only 40% of the evaluation budget.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e78dfd9e22d9b9fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentFold: Long-Horizon Web Agents with Proactive Context Folding
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuZoTgsUws](https://openreview.net/forum?id=IuZoTgsUws)  
 **Code**: https://github.com/Alibaba-NLP/DeepResearch (Model: AgentFold-30B-A3B-Preview)  
 **Area**: LLM Agent / Web Agent  
-**Keywords**: Context Folding, Long-Horizon Tasks, Web Agent, Cognitive Workspace, Information Retrieval
+**Keywords**: Context Folding, Long-Horizon Tasks, Web Agent, Cognitive Workspace, Information Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/](https://en.papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/)  
 
 ## TL;DR
 AgentFold treats the context of a web agent as a proactively carved "cognitive workspace." During reasoning, the agent outputs an additional "fold command" at each step to perform fine-grained condensation or multi-step deep consolidation of the historical trajectory. This keeps the context at approximately 7k tokens even after 100 interaction rounds. A 30B model (with 3B activated) achieves 36.2% on BrowseComp, surpassing the 671B DeepSeek-V3.1 and OpenAI o4-mini.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87abecebe44a5a90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/accelerating_streaming_video_large_language_models_via_hierarchical_token_compre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/accelerating_streaming_video_large_language_models_via_hierarchical_token_compre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Streaming Video Large Language Models via Hierarchical Token Compression
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Accelerating_Streaming_Video_Large_Language_Models_via_Hierarchical_Token_Compression_CVPR_2026_paper.html)  
 **Code**: https://github.com/lern-to-write/STC  
 **Area**: Model Compression / Video Understanding  
-**Keywords**: Streaming Video Understanding, Token Compression, ViT Cache Reuse, KV Prefill Acceleration, Plug-and-play
+**Keywords**: Streaming Video Understanding, Token Compression, ViT Cache Reuse, KV Prefill Acceleration, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/accelerating_streaming_video_large_language_models_via_hierarchical_token_compre/](https://en.papernotes.org/CVPR2026/vlm_efficiency/accelerating_streaming_video_large_language_models_via_hierarchical_token_compre/)  
 
 ## TL;DR
 To address the slow real-time deployment of streaming Video Large Language Models (Streaming VideoLLM), this paper proposes STC, a plug-and-play two-level token compression framework. STC-Cacher caches and reuses static features from adjacent frames during the ViT encoding stage, recomputing only dynamic tokens. STC-Pruner utilizes "spatio-temporal dual anchors" to prune redundant tokens before entering the LLM. STC maintains approximately 99% accuracy on ReKV while reducing ViT encoding latency by 24.5% and LLM pre-filling latency by 45.3%.

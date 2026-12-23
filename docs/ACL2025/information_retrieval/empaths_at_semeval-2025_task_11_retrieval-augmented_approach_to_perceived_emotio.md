@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 697032a37a9d5509
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/empaths_at_semeval-2025_task_11_retrieval-augmented_approach_to_perceived_emotio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/empaths_at_semeval-2025_task_11_retrieval-augmented_approach_to_perceived_emotio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empaths at SemEval-2025 Task 11: Retrieval-Augmented Approach to Perceived Emotions Prediction
 
 **Conference**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2506.04409](https://arxiv.org/abs/2506.04409)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Emotion Detection, RAG, Multilingual, LLM Ensembling, Multi-label Classification
+**Keywords**: Emotion Detection, RAG, Multilingual, LLM Ensembling, Multi-label Classification  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/empaths_at_semeval-2025_task_11_retrieval-augmented_approach_to_perceived_emotio/](https://en.papernotes.org/ACL2025/information_retrieval/empaths_at_semeval-2025_task_11_retrieval-augmented_approach_to_perceived_emotio/)  
 
 ## TL;DR
 

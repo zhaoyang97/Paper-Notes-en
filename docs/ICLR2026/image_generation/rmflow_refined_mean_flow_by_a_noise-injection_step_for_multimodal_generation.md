@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a3c8baf3f73fd720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RMFlow: Refined Mean Flow by a Noise-Injection Step for Multimodal Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a3c8baf3f73fd720
 **Code**: None  
 **Area**: Diffusion Models / One-step Generation / Mean Flow Enhancement  
 **Keywords**: mean flow, noise injection refinement, 1-NFE, likelihood maximization, multimodal generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/](https://en.papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/)  
 
 ## TL;DR
 RMFlow is proposed to compensate for 1-NFE transport errors in MeanFlow by incorporating a noise-injection refinement step. By adding a maximum likelihood objective during training to minimize the KL divergence between the learned and target distributions, it achieves near-SOTA 1-NFE results across T2I, molecule generation, and time-series generation.

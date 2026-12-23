@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d00d8a28522fbd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Resilient Safety-Driven Unlearning for Diffusion Models Against Downstream Fine-tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.16302](https://arxiv.org/abs/2507.16302)  
 **Code**: [https://github.com/](https://github.com/) (Code and pretrained models are publicly available)  
 **Area**: Image Generation / AI Safety
-**Keywords**: Diffusion models, safety unlearning, fine-tuning resilience, meta-learning, Moreau envelope
+**Keywords**: Diffusion models, safety unlearning, fine-tuning resilience, meta-learning, Moreau envelope  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/](https://en.papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/)  
 
 ## TL;DR
 

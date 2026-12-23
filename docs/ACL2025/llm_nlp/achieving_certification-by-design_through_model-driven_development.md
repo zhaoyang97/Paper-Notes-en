@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c798a7e9d5b69eb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/) for clean math rendering, diagrams, and cross-venue search.
+
 # Achieving Certification-by-Design Through Model-Driven Development
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Certification-by-Design, Model-Driven Development, NLP System Compliance, Safety Certification, Software Engineering and NLP
+**Keywords**: Certification-by-Design, Model-Driven Development, NLP System Compliance, Safety Certification, Software Engineering and NLP  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/](https://en.papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/)  
 
 ## TL;DR
 This paper proposes a "Certification-by-Design" model-driven development approach. By embedding safety certification requirements directly into the design phase of NLP systems, the final system automatically complies with relevant industry standards and regulations, reducing the high costs of post-hoc certification.

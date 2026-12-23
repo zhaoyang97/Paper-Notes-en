@@ -13,6 +13,9 @@ tags:
   - "EMA Teacher"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoopRPT: Reinforcement Pre-Training for Looped Language Models
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **Code**: Pending open-source (anonymous repository provided during review)  
 **Area**: LLM Pre-training  
 **Keywords**: Looped Language Models, Reinforcement Pre-Training, Latent Reasoning, Adaptive Early Exit, EMA Teacher  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/)  
 
 ## TL;DR
 Addressing the structural mismatch between implicit multi-step latent computation and sparse token-level rewards in looped language models, LoopRPT introduces a reinforcement pre-training framework that leverages high-entropy token selection, step-wise dense rewards anchored by a dynamic EMA teacher, and noisy latent rollouts to improve intermediate representation quality and achieve Pareto dominance in accuracy-computation trade-offs.

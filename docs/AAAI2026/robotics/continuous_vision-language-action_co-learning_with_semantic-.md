@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60ce817d9e4888e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Vision-Language-Action Co-Learning with Semantic-Physical Alignment for Behavioral Cloning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14396](https://arxiv.org/abs/2511.14396)  
 **Code**: Unavailable (not released)  
 **Area**: Multimodal VLM / Robot Manipulation / Behavioral Cloning
-**Keywords**: Behavioral Cloning, Semantic-Physical Alignment, NeuralODE, Multimodal Continuous Co-Learning, Language-Conditioned Manipulation
+**Keywords**: Behavioral Cloning, Semantic-Physical Alignment, NeuralODE, Multimodal Continuous Co-Learning, Language-Conditioned Manipulation  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/](https://en.papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/)  
 
 ## TL;DR
 This paper proposes the CCoL framework, which addresses both physical discontinuity in action sequences and semantic-physical misalignment in Behavioral Cloning through NeuralODE-driven Multimodal Continuous Co-learning (MCC) and bidirectional cross-attention-based Cross-modal Semantic-Physical Alignment (CSA). CCoL achieves an average relative improvement of 8.0% across three simulation platforms, with up to 19.2% on the bimanual insertion task.

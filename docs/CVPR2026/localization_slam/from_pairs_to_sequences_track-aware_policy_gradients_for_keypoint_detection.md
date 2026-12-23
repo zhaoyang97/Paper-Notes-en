@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0356e49a041873bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20630](https://arxiv.org/abs/2602.20630)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Keypoint detection, Reinforcement learning, Long-term trackability, Sequential decision making, Feature matching
+**Keywords**: Keypoint detection, Reinforcement learning, Long-term trackability, Sequential decision making, Feature matching  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection/](https://en.papernotes.org/CVPR2026/localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ca589cb2d43e1fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/social_computing/as_language_models_scale_low-order_linear_depth_dynamics_emerge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/social_computing/as_language_models_scale_low-order_linear_depth_dynamics_emerge/) for clean math rendering, diagrams, and cross-venue search.
+
 # As Language Models Scale, Low-order Linear Depth Dynamics Emerge
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12541](https://arxiv.org/abs/2603.12541)  
 **Code**: To be confirmed  
 **Area**: Social Computing  
-**Keywords**: Transformer Dynamics, Linear Surrogate Models, Activation Steering, System Identification, Scaling Law
+**Keywords**: Transformer Dynamics, Linear Surrogate Models, Activation Steering, System Identification, Scaling Law  
+**Web**: [https://en.papernotes.org/CVPR2025/social_computing/as_language_models_scale_low-order_linear_depth_dynamics_emerge/](https://en.papernotes.org/CVPR2025/social_computing/as_language_models_scale_low-order_linear_depth_dynamics_emerge/)  
 
 ## TL;DR
 By treating the depth dimension of Transformers as a discrete-time dynamical system, this paper finds that a linear state-space surrogate model of just 32 dimensions can predict inter-layer sensitivity curves with high precision (Spearman up to 0.99) within a given context. Surprisingly, **as the model scales, the low-order linear surrogate becomes even more accurate**—unveiling a new scaling law.

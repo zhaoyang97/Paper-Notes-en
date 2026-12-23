@@ -14,13 +14,17 @@ content_hash: 20130ea662470f75
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near-Optimal Reinforcement Learning with Multi-Step Transition Lookahead
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.11807](https://arxiv.org/abs/2609.11807)  
 **OpenReview**: [https://openreview.net/forum?id=IfWqfjO4eJ](https://openreview.net/forum?id=IfWqfjO4eJ)  
 **Area**: Reinforcement Learning  
-**Keywords**: transition lookahead, reinforcement learning planning, RPTAS, regret minimization, noisy forecasts
+**Keywords**: transition lookahead, reinforcement learning planning, RPTAS, regret minimization, noisy forecasts  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/](https://en.papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/)  
 
 ## TL;DR
 This paper proves that exact planning with multi-step transition look-ahead ($\ell \ge 2$) remains NP-hard for every fixed rational discount factor, then introduces a two-phase randomized polynomial-time approximation scheme (RPTAS) based on a sampled transition-table dictionary and online backward induction, extending it to unknown dynamics (regret $\widetilde{O}_\ell(\sqrt{|\mathcal{S}||\mathcal{A}|T/(1-\gamma)} + |\mathcal{S}|^2|\mathcal{A}|/(1-\gamma)^2)$) and noisy forecasts while substantially outperforming BOLA and MPC on wind-farm storage control.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e4a71511afc9b14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking LLM Tool-Use in the Wild
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yz7fL5vfpn](https://openreview.net/forum?id=yz7fL5vfpn)  
 **Code**: https://github.com/yupeijei1997/WildToolBench  
 **Area**: LLM Evaluation / Agent Tool-Use  
-**Keywords**: Tool Calling, Multi-turn Dialogue, Agent Evaluation, Real-world User Behavior, Tool Orchestration
+**Keywords**: Tool Calling, Multi-turn Dialogue, Agent Evaluation, Real-world User Behavior, Tool Orchestration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/](https://en.papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/)  
 
 ## TL;DR
 WildToolBench extracts three characteristics of "wild" dialogues—composite tasks, hidden intentions, and instruction switching—from real user logs to construct a multi-turn, multi-step tool-use benchmark comprising 1024 tasks across 256 scenarios. Evaluations of 57 mainstream LLMs reveal that no model exceeds 15% session accuracy, indicating that current agentic capabilities are significantly weaker than leaderboard inflated scores suggest.

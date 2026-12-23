@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bef97ece6f00b047
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning and Aligning Click-Aware Shape Prior for Interactive Amodal Instance Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_and_Aligning_Click-Aware_Shape_Prior_for_Interactive_Amodal_Instance_CVPR_2026_paper.html)  
 **Code**: https://github.com/chenbys/ClickPriorNet (Yes)  
 **Area**: Image Segmentation / Interactive Segmentation  
-**Keywords**: Amodal Segmentation, Interactive Segmentation, Shape Prior, triplet loss, Deformable Attention
+**Keywords**: Amodal Segmentation, Interactive Segmentation, Shape Prior, triplet loss, Deformable Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/](https://en.papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/)  
 
 ## TL;DR
 ClickPriorNet reformulates amodal instance segmentation (segmenting both visible and occluded regions) as an interactive task. Based on user clicks, the model retrieves complementary shape priors from a codebook using the "previous mask + current clicks" as a query and aligns these priors to the target instance via deformable attention. This approach achieves more complete amodal masks with fewer clicks across KINS, D2SA, and COCOA datasets.

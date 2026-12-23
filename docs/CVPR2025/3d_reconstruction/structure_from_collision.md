@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d23bff21ec8f843
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure from Collision
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.21335](https://arxiv.org/abs/2505.21335)  
 **Code**: None (Project Page: [https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/sfc/](https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/sfc/) )  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Internal Structure Estimation, NeRF, Collision, Physical Constraints, Inverse Engineering
+**Keywords**: Internal Structure Estimation, NeRF, Collision, Physical Constraints, Inverse Engineering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/](https://en.papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/)  
 
 ## TL;DR
 

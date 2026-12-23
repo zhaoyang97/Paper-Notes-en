@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2017867face2d24d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 2017867face2d24d
 **Code**: [https://ref-adv.github.io/](https://ref-adv.github.io/)  
 **Authors**: Qihua Dong, Kuo Yang, Lin Ju, Handong Zhao, Yitian Zhang, Yizhou Wang, Huimin Zeng, Jianglin Lu, Yun Fu  
 **Area**: Multimodal VLM — Referring Expression Comprehension, Visual Grounding  
-**Keywords**: Referring Expression Comprehension, Visual Grounding, Hard Distractors, Benchmark, Shortcut Suppression
+**Keywords**: Referring Expression Comprehension, Visual Grounding, Hard Distractors, Benchmark, Shortcut Suppression  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/](https://en.papernotes.org/ICLR2026/vlm_reasoning/ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/)  
 
 ## TL;DR
 

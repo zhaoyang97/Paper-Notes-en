@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8368ad62951ad3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-SCo: Dual-Stream Conditional Diffusion for Monocular Hand-Held Object Reconstruction
 
 **Conference**: ECCV2024  
 **arXiv**: [2311.14189](https://arxiv.org/abs/2311.14189)  
 **Code**: To be confirmed  
 **Area**: Others  
-**Keywords**: Hand-held Object Reconstruction, Diffusion Model, Hand-Object Interaction, Dual-Stream Denoising, Centroid Fixing
+**Keywords**: Hand-held Object Reconstruction, Diffusion Model, Hand-Object Interaction, Dual-Stream Denoising, Centroid Fixing  
+**Web**: [https://en.papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/](https://en.papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)  
 
 ## TL;DR
 This work proposes D-SCo, a dual-stream conditional diffusion model for hand-held object point cloud reconstruction from a single RGB image. By combining unified hand-object semantic embeddings and hand-joint geometric embeddings, two branches provide semantic and geometric priors, respectively. Paired with a hand-constrained centroid-fixing strategy to stabilize the diffusion process, D-SCo achieves an F-5 score of 0.61 on ObMan (outperforming DDF-HO by 10.9%) and also leads significantly on real-world datasets such as HO3D/MOW.

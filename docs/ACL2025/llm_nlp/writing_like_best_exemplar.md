@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c8e31a3128e3302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/writing_like_best_exemplar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/writing_like_best_exemplar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Writing Like the Best: Exemplar-Based Expository Text Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1c8e31a3128e3302
 **Code**: [https://github.com/liuyuxiang512/RePA.git](https://github.com/liuyuxiang512/RePA.git)  
 **Area**: LLM (Other)  
 **Keywords**: Exemplar-Driven Generation, Expository Text Generation, Adaptive Imitation, Long Text Generation, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/writing_like_best_exemplar/](https://en.papernotes.org/ACL2025/llm_nlp/writing_like_best_exemplar/)  
 
 ## TL;DR
 

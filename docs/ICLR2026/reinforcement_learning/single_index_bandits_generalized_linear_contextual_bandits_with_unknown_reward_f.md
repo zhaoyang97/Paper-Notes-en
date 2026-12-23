@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 05769b91c12a2e11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single Index Bandits: Generalized Linear Contextual Bandits with Unknown Reward Functions
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 05769b91c12a2e11
 **Code**: None  
 **Area**: Reinforcement Learning/Online Learning  
 **Keywords**: Contextual Multi-armed Bandits, Generalized Linear Model (GLM), Single Index Model (SIM), Stein's Method, Regret Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/](https://en.papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/)  
 
 ## TL;DR
 

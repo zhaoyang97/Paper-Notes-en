@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 082680bba7d837df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kHB5Te5IWm](https://openreview.net/forum?id=kHB5Te5IWm)  
 **Code**: https://github.com/zwhe99/DeepMath | Dataset: https://hf.co/datasets/zwhe99/DeepMath-103K  
 **Area**: LLM Reasoning / Mathematical Reasoning / Training Datasets / RLVR  
-**Keywords**: Mathematical Reasoning Dataset, Verifiable Reward, Decontamination, Difficulty Filtering, Reinforcement Learning
+**Keywords**: Mathematical Reasoning Dataset, Verifiable Reward, Decontamination, Difficulty Filtering, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/](https://en.papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/)  
 
 ## TL;DR
 DeepMath-103K is a large-scale mathematical reasoning training set specifically designed for Reinforcement Learning from Verifiable Rewards (RLVR). Starting from 2.869 million raw math forum problems, it undergoes rigorous decontamination, difficulty filtering (primarily levels 5–9), and answer verifiability checks. The resulting 103,000 high-difficulty problems have almost no overlap with mainstream evaluation benchmarks, each featuring machine-verifiable answers and three R1-generated solutions. Models trained with RL on this dataset lead in benchmarks like AIME and MATH500, generalizing to non-mathematical reasoning tasks such as biology, physics, and chemistry.

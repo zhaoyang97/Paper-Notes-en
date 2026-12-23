@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7d7034219bc502a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Whatever Remains Must Be True: Filtering Drives Reasoning in LLMs, Shaping Diversity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.05962](https://arxiv.org/abs/2512.05962)  
 **Code**: [https://github.com/naver/alpha-dpg](https://github.com/naver/alpha-dpg)  
 **Area**: LLM NLP / Reinforcement Learning / LLM Reasoning  
-**Keywords**: α-divergence, Distributional Matching, RLVR, Diversity Preservation, Theorem Proving
+**Keywords**: α-divergence, Distributional Matching, RLVR, Diversity Preservation, Theorem Proving  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/](https://en.papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/)  
 
 ## TL;DR
 The DMVR framework and α-DPG algorithm are proposed by explicitly defining a target distribution that "filters out incorrect answers" and approximating it via the α-divergence family. This approach unifies RLVR (Reverse KL) and Rejection Sampling Fine-Tuning (Forward KL), achieving optimal performance on the precision-coverage Pareto frontier in Lean theorem proving.

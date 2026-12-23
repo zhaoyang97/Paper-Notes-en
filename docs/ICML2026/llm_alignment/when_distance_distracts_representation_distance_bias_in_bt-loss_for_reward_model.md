@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbe13bb24253b9f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Distance Distracts: Representation Distance Bias in BT-Loss for Reward Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.06343](https://arxiv.org/abs/2512.06343)  
 **Code**: To be confirmed  
 **Area**: Alignment RLHF / Reward Models  
-**Keywords**: Reward Models, Bradley-Terry Loss, Gradient Analysis, Representation Distance, RLHF
+**Keywords**: Reward Models, Bradley-Terry Loss, Gradient Analysis, Representation Distance, RLHF  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/](https://en.papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/)  
 
 ## TL;DR
 This paper decomposes the gradient norm of the Bradley-Terry (BT) reward model loss into two terms: "prediction error × representation distance." It points out that representation distance can overshadow the prediction error—hard-to-distinguish pairs with similar representations receive only weak updates even if misranked. Consequently, the authors propose NormBT, which uses a pairwise weight inversely proportional to the representation distance to restore update intensity to the prediction error, leading to an average improvement of over 5% in the Reasoning category of RewardBench.

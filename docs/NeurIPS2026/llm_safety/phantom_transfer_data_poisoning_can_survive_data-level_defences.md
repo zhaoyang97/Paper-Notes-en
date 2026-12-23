@@ -15,6 +15,9 @@ tags:
 - model auditing
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phantom Transfer: Data Poisoning Can Survive Data-Level Defences
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=uqYXmNMqRZ](https://openreview.net/forum?id=uqYXmNMqRZ)  
 **Code**: [https://github.com/tolgadur/phantom-transfer](https://github.com/tolgadur/phantom-transfer)  
 **Area**: Safety  
-**Keywords**: data poisoning, subliminal learning, generalization-based attacks, data-level defences, model auditing
+**Keywords**: data poisoning, subliminal learning, generalization-based attacks, data-level defences, model auditing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/](https://en.papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/)  
 
 ## TL;DR
 Presents Phantom Transfer, a generalization-based data poisoning attack that implants covert entity sentiments or backdoors via dual-prompting and rigorous filtering, successfully transferring across heterogeneous student models while surviving 11 data-level defences including oracle LLM filtration and full dataset paraphrasing.

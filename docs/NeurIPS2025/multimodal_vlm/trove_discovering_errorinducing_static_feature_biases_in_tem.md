@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ad139a4f76d8a47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/trove_discovering_errorinducing_static_feature_biases_in_tem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/trove_discovering_errorinducing_static_feature_biases_in_tem/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRoVe: Discovering Error-Inducing Static Feature Biases in Temporal Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.01048](https://arxiv.org/abs/2512.01048)  
 **Code**: [GitHub](https://github.com/Stanford-AIMI/TRoVe)  
 **Area**: Multimodal VLM
-**Keywords**: Temporal VLM, Static Feature Bias, Model Robustness, Bias Discovery, Video Understanding
+**Keywords**: Temporal VLM, Static Feature Bias, Model Robustness, Bias Discovery, Video Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/trove_discovering_errorinducing_static_feature_biases_in_tem/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/trove_discovering_errorinducing_static_feature_biases_in_tem/)  
 
 ## TL;DR
 TRoVe proposes an automated method for discovering static feature biases that induce systematic prediction errors in temporal VLMs. Through a dual-scoring mechanism combining an Error Contribution Score (ECS) and a Static Bias Score (SBS), TRoVe outperforms baselines by 28.6% on 101 synthetic models and successfully identifies novel biases in 7 real-world VLMs.

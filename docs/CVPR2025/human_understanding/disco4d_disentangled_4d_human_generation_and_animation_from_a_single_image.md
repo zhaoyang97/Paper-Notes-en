@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8158cf0fed662441
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/disco4d_disentangled_4d_human_generation_and_animation_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/disco4d_disentangled_4d_human_generation_and_animation_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disco4D: Disentangled 4D Human Generation and Animation from a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.17280](https://arxiv.org/abs/2409.17280)  
 **Code**: [https://disco-4d.github.io/](https://disco-4d.github.io/)  
 **Area**: Human Understanding  
-**Keywords**: 4D Human Generation, Clothing Disentanglement, Gaussian Splatting, Human Animation, Single-image Reconstruction
+**Keywords**: 4D Human Generation, Clothing Disentanglement, Gaussian Splatting, Human Animation, Single-image Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/disco4d_disentangled_4d_human_generation_and_animation_from_a_single_image/](https://en.papernotes.org/CVPR2025/human_understanding/disco4d_disentangled_4d_human_generation_and_animation_from_a_single_image/)  
 
 ## TL;DR
 

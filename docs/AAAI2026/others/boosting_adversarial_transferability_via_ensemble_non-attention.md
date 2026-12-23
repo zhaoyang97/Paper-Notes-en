@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d1bddef002d38faa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/boosting_adversarial_transferability_via_ensemble_non-attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/boosting_adversarial_transferability_via_ensemble_non-attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Adversarial Transferability via Ensemble Non-Attention
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08937](https://arxiv.org/abs/2511.08937)  
 **Code**: None  
 **Area**: Other
-**Keywords**: adversarial transferability, ensemble attack, non-attention areas, meta-learning, cross-architecture attack
+**Keywords**: adversarial transferability, ensemble attack, non-attention areas, meta-learning, cross-architecture attack  
+**Web**: [https://en.papernotes.org/AAAI2026/others/boosting_adversarial_transferability_via_ensemble_non-attention/](https://en.papernotes.org/AAAI2026/others/boosting_adversarial_transferability_via_ensemble_non-attention/)  
 
 ## TL;DR
 

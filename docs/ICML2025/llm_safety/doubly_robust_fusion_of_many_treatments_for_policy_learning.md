@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b2ac3a1a37b57499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doubly Robust Fusion of Many Treatments for Policy Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2505.08092](https://arxiv.org/abs/2505.08092)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Individualized Treatment Rules, Treatment Fusion, Calibration Weighting, Doubly Robust, Fused Lasso, Policy Tree
+**Keywords**: Individualized Treatment Rules, Treatment Fusion, Calibration Weighting, Doubly Robust, Fused Lasso, Policy Tree  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/](https://en.papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/)  
 
 ## TL;DR
 

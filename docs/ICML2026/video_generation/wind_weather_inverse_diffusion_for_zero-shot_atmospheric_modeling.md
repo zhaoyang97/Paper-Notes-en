@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fdb7eda7949101e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # WIND: Weather Inverse Diffusion for Zero-Shot Atmospheric Modeling
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: fdb7eda7949101e5
 **Code**: No public code found  
 **Area**: Scientific Computing / Atmospheric Modeling / Diffusion Models  
 **Keywords**: Meteorological foundation models, inverse problems, diffusion forcing, posterior sampling, physical constraints  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/](https://en.papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/)  
 
 ## TL;DR
 WIND models the global atmospheric sequence as an unconditional video diffusion prior. During inference, it formulates forecasting, downscaling, sparse reconstruction, mass conservation, and warming scenarios as differentiable inverse problems, solving multiple classes of weather and climate tasks zero-shot using a single frozen model.

@@ -14,6 +14,9 @@ date: 2026-12-19
 content_hash: 091b273e346c15db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # PACT: End-to-End Learning of Human Pose, Contacts, and Forces from Video
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: 091b273e346c15db
 **OpenReview**: [https://openreview.net/forum?id=6zIhJuWxmV](https://openreview.net/forum?id=6zIhJuWxmV)  
 **Paper**: [Project Page](https://rihat99.github.io/PACT/)  
 **Area**: Human Understanding  
-**Keywords**: 3D human pose estimation, contact force estimation, human-scene contact, physics-based dynamics, end-to-end video learning
+**Keywords**: 3D human pose estimation, contact force estimation, human-scene contact, physics-based dynamics, end-to-end video learning  
+**Web**: [https://en.papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/](https://en.papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/)  
 
 ## TL;DR
 PACT augments a frozen SAM 3D Body foundation model with 35 learnable contact-force tokens, world-space kinematics, an iteratively refining temporal transformer, and differentiable Newton-Euler physics supervision to jointly estimate 3D human pose, full-body contacts, and contact forces end-to-end from monocular video, reducing force MAE to 85.5 N (0.725 correlation) on the new ForceWall climbing benchmark while generalizing zero-shot to Parkour, OpenCap, RICH, and in-the-wild footage.

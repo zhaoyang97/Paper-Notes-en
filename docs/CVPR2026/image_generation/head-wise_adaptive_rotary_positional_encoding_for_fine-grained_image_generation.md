@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 82057cb1b8613480
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Head-wise Adaptive Rotary Positional Encoding for Fine-Grained Image Generation
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 82057cb1b8613480
 **Code**: https://github.com/Studentxll/HARoPE  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Rotary Position Encoding, RoPE, SVD, Image Generation, Head-wise Specialization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/)  
 
 ## TL;DR
 HARoPE inserts a learnable linear transformation $A_h=U_h\Sigma_h V_h^\top$ parameterized by SVD for each attention head **before** the rotation mapping of Rotary Position Embedding (RoPE) in Transformers. While strictly preserving the RoPE property that "attention only depends on relative offsets", it aligns the rotation planes with semantic subspaces, allows cross-axis coupling, and endows each head with its own positional receptive field. Serving as a plug-and-play replacement, it significantly improves spatial relations, color, and counting capabilities in fine-grained image generation (ImageNet, Flux, SD3).

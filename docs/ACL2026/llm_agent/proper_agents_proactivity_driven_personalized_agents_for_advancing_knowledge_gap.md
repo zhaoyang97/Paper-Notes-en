@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b577246079c9d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/proper_agents_proactivity_driven_personalized_agents_for_advancing_knowledge_gap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/proper_agents_proactivity_driven_personalized_agents_for_advancing_knowledge_gap/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProPer Agents: Proactivity Driven Personalized Agents for Advancing Knowledge Gap Navigation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.09926](https://arxiv.org/abs/2601.09926)  
 **Code**: [GitHub](https://github.com/i-kiran/ProPer-Agent)  
 **Area**: LLM Agent / Personalized Assistant / Proactivity Calibration  
-**Keywords**: Proactive assistant, Knowledge gap, Dimensional modeling, Personalized Agent, Calibrated proactivity
+**Keywords**: Proactive assistant, Knowledge gap, Dimensional modeling, Personalized Agent, Calibrated proactivity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/proper_agents_proactivity_driven_personalized_agents_for_advancing_knowledge_gap/](https://en.papernotes.org/ACL2026/llm_agent/proper_agents_proactivity_driven_personalized_agents_for_advancing_knowledge_gap/)  
 
 ## TL;DR
 ProPer models proactive agents as the problem of "discovering and calibrating unspoken task dimensions." Through a Dimension Generating Agent, a post-hoc reranker, and a Response Generating Agent, it selectively fills knowledge gaps, significantly improving response quality and win rates across medical, coding, and shopping recommendation tasks.

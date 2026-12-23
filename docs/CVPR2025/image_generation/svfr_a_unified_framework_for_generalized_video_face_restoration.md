@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 661a3f6f1828473a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVFR: A Unified Framework for Generalized Video Face Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.01235](https://arxiv.org/abs/2501.01235)  
 **Code**: [https://github.com/wangzhiyaoo/SVFR](https://github.com/wangzhiyaoo/SVFR)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Video Face Restoration, Multi-task Learning, Diffusion Models, Temporal Consistency, Unified Framework
+**Keywords**: Video Face Restoration, Multi-task Learning, Diffusion Models, Temporal Consistency, Unified Framework  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/](https://en.papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/)  
 
 ## TL;DR
 This paper proposes SVFR, a unified video face restoration framework based on Stable Video Diffusion, which jointly trains three tasks—blind face restoration (BFR), colorization, and inpainting—within a single model. Through designs such as task embedding, unified latent space regularization, and facial prior learning, it achieves SOTA results across multiple video face restoration tasks.

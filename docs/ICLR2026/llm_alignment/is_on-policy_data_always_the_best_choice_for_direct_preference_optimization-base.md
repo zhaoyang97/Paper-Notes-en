@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48d8c174eb127a5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is On-Policy Data always the Best Choice for Direct Preference Optimization-based LM Alignment?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.10530](https://arxiv.org/abs/2508.10530)  
 **Code**: None (see reproducibility statement)  
 **Area**: Alignment RLHF / DPO  
-**Keywords**: on-policy vs off-policy, alignment stages, preference injection, preference fine-tuning, data selection
+**Keywords**: on-policy vs off-policy, alignment stages, preference injection, preference fine-tuning, data selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/](https://en.papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/)  
 
 ## TL;DR
 This paper challenges the consensus that "on-policy data is always better." It discovers that the alignment process is divided into two stages: preference injection (requiring high-diversity off-policy data) and preference fine-tuning (requiring high-quality on-policy data). The optimal data type varies by model and stage. A boundary determination algorithm with only 3.2% computational overhead is proposed and validated across 5 models and 55 configurations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64ed01fb5666631e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/is_it_just_semantics_a_case_study_of_discourse_particle_understanding_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/is_it_just_semantics_a_case_study_of_discourse_particle_understanding_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is It JUST Semantics? A Case Study of Discourse Particle Understanding in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04534](https://arxiv.org/abs/2506.04534)  
 **Code**: [GitHub](https://github.com/sheffwb/IsItJUSTSemantics)  
 **Area**: LLM/NLP  
-**Keywords**: discourse particles, pragmatics, linguistic evaluation, sense disambiguation, LLM
+**Keywords**: discourse particles, pragmatics, linguistic evaluation, sense disambiguation, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/is_it_just_semantics_a_case_study_of_discourse_particle_understanding_in_llms/](https://en.papernotes.org/ACL2025/llm_nlp/is_it_just_semantics_a_case_study_of_discourse_particle_understanding_in_llms/)  
 
 ## TL;DR
 

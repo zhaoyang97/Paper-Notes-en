@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 411715b4727b28c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auditing Black-Box LLM APIs with a Rank-Based Uniformity Test
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSIe9mmF7a](https://openreview.net/forum?id=PSIe9mmF7a)  
 **Code**: https://github.com/xyzhu123/RUT (Available)  
 **Area**: LLM Safety / Model Auditing  
-**Keywords**: Black-box Auditing, Model Equivalence Testing, Rank-based Uniformity, Cramér–von Mises, Quantization Detection
+**Keywords**: Black-box Auditing, Model Equivalence Testing, Rank-based Uniformity, Cramér–von Mises, Quantization Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/](https://en.papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/)  
 
 ## TL;DR
 Addressing the issue where API providers might stealthily replace claimed models with quantized, fine-tuned, or jailbroken versions, this paper proposes the **Rank-based Uniformity Test (RUT)**. By querying the target API only once per prompt and performing multiple samplings on a local reference model, the method maps the log-rank score of the API output to its "percentile rank within the reference distribution." If the two models are identical, these ranks should follow a uniform distribution. The deviation is then detected using the Cramér–von Mises test, achieving high detection power with only one API call per prompt and query profiles that resemble ordinary user traffic, making it difficult for adversarial providers to identify and bypass.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3c7c61a325fbd38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-IMM: A Dataset and Benchmark for Irregular Multimodal Multivariate Time Series
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10412](https://arxiv.org/abs/2506.10412)  
 **Code**: [https://github.com/blacksnail789521/Time-IMM](https://github.com/blacksnail789521/Time-IMM)  
 **Area**: Time Series / Multimodal
-**Keywords**: irregular time series, multimodal fusion, causally-driven irregularity, time series forecasting, benchmark
+**Keywords**: irregular time series, multimodal fusion, causally-driven irregularity, time series forecasting, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/](https://en.papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/)  
 
 ## TL;DR
 This work constructs Time-IMM — the first multimodal multivariate time series benchmark that categorizes irregularity according to causal mechanisms (9 irregularity types organized into three classes: Trigger, Constraint, and Artifact, spanning 9 datasets). An accompanying forecasting library, IMM-TSF, supports asynchronous multimodal fusion. Experiments demonstrate that explicitly modeling multimodal information reduces MSE by 6.71% on average across irregular time series settings, with a maximum improvement of 38.38%.

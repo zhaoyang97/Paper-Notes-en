@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e9b529e150f773ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/capacity_matters_a_proof-of-concept_for_transformer_memorization_on_real-world_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/capacity_matters_a_proof-of-concept_for_transformer_memorization_on_real-world_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Capacity Matters: A Proof-of-Concept for Transformer Memorization on Real-World Data
 
 **Conference**: ACL 2025 (L2M2 Workshop)  
 **arXiv**: [2506.14704](https://arxiv.org/abs/2506.14704)  
 **Code**: [Available](https://github.com/um-dacs-nlp/capacity/)  
 **Area**: Other  
-**Keywords**: Transformer memorization capacity, knowledge graph, embedding dimension, activation function, edge deployment
+**Keywords**: Transformer memorization capacity, knowledge graph, embedding dimension, activation function, edge deployment  
+**Web**: [https://en.papernotes.org/ACL2025/others/capacity_matters_a_proof-of-concept_for_transformer_memorization_on_real-world_d/](https://en.papernotes.org/ACL2025/others/capacity_matters_a_proof-of-concept_for_transformer_memorization_on_real-world_d/)  
 
 ## TL;DR
 

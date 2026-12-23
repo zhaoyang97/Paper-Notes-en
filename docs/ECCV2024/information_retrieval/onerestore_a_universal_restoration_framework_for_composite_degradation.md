@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b121ab5586f781b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneRestore: A Universal Restoration Framework for Composite Degradation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.04621](https://arxiv.org/abs/2407.04621)  
 **Code**: [GitHub](https://github.com/gy65896/OneRestore)  
 **Area**: Information Retrieval  
-**Keywords**: image restoration, composite degradation, scene descriptor, controllable restoration, contrastive loss
+**Keywords**: image restoration, composite degradation, scene descriptor, controllable restoration, contrastive loss  
+**Web**: [https://en.papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/](https://en.papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)  
 
 ## TL;DR
 OneRestore is proposed as a Transformer-based universal image restoration framework. Driven by a scene-descriptor-guided cross-attention mechanism and a composite degradation restoration loss, it adaptively handles low-light, haze, rain, snow, and their arbitrary composite combinations within a single model, supporting controllable restoration under both text and visual modes.

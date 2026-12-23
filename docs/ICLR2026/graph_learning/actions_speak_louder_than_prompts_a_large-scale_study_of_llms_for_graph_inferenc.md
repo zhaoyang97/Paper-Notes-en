@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cb9f7123aced59b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MgJUj9Sk3C](https://openreview.net/forum?id=MgJUj9Sk3C)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / LLM Reasoning  
-**Keywords**: LLM-Graph Interaction, Node Classification, Graph-as-Code, ReAct Tool-use, Dependency Analysis
+**Keywords**: LLM-Graph Interaction, Node Classification, Graph-as-Code, ReAct Tool-use, Dependency Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/](https://en.papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/)  
 
 ## TL;DR
 This paper presents a large-scale, controlled empirical study systematically comparing three "interaction modes" for LLMs to process textual graphs: direct prompting, ReAct-style tool calling, and Graph-as-Code (where the LLM writes code to query the graph). The study finds that **allowing the LLM to write code for graph operations** (rather than stuffing the graph into the prompt) is overall superior for node classification, especially on dense graphs with long text or high degrees, as it enables adaptive switching between structural, feature, and label signals.

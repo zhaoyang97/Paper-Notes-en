@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cc5cb89faa3bc1c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/towards_fairness_assessment_of_dutch_hate_speech_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/towards_fairness_assessment_of_dutch_hate_speech_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Fairness Assessment of Dutch Hate Speech Detection
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: cc5cb89faa3bc1c5
 **Code**: [https://github.com/Juulba/Dutch-counterfactual-fairness](https://github.com/Juulba/Dutch-counterfactual-fairness)  
 **Area**: Safety  
 **Keywords**: Hate speech detection, counterfactual fairness, Dutch NLP, bias mitigation, data augmentation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/towards_fairness_assessment_of_dutch_hate_speech_detection/](https://en.papernotes.org/ACL2025/llm_safety/towards_fairness_assessment_of_dutch_hate_speech_detection/)  
 
 
 ## TL;DR

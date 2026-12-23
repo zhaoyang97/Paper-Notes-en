@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a549f62027cf28c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/semantic_and_visual_crop-guided_diffusion_models_for_heterogeneous_tissue_synthe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/semantic_and_visual_crop-guided_diffusion_models_for_heterogeneous_tissue_synthe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic and Visual Crop-Guided Diffusion Models for Heterogeneous Tissue Synthesis in Histopathology
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17847](https://arxiv.org/abs/2509.17847)  
 **Code**: [Project Page](https://kimialabmayo.github.io/hetero_tissue_diffuse_page/)  
 **Area**: Medical Imaging / Computational Pathology
-**Keywords**: Pathology Image Synthesis, Diffusion Models, Dual-Condition Generation, Heterogeneous Tissue, Self-Supervised Clustering
+**Keywords**: Pathology Image Synthesis, Diffusion Models, Dual-Condition Generation, Heterogeneous Tissue, Self-Supervised Clustering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/semantic_and_visual_crop-guided_diffusion_models_for_heterogeneous_tissue_synthe/](https://en.papernotes.org/NeurIPS2025/medical_imaging/semantic_and_visual_crop-guided_diffusion_models_for_heterogeneous_tissue_synthe/)  
 
 ## TL;DR
 

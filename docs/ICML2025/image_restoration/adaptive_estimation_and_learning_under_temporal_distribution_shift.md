@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e3d96624b9ad98d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Estimation and Learning under Temporal Distribution Shift
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 8e3d96624b9ad98d
 **Code**: Not released  
 **Area**: Statistical Learning Theory / Distribution Shift  
 **Keywords**: distribution_shift, wavelet_denoising, nonstationary_estimation, binary_classification, total_variation  
+**Web**: [https://en.papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/](https://en.papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/)  
 
 ## TL;DR
 

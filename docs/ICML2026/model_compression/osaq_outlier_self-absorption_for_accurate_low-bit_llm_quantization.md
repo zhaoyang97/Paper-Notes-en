@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b61fdbbd7aacba4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSAQ: Outlier Self-Absorption for Accurate Low-bit LLM Quantization
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b61fdbbd7aacba4b
 **Code**: None  
 **Area**: Model Compression / LLM Weight-only Quantization  
 **Keywords**: Weight-only quantization, Outlier suppression, Hessian null space, Additive transformation, Closed-form solution  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/](https://en.papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/)  
 
 ## TL;DR
 OSAQ leverages the consistent low-rank null space of the Hessian across different inputs in LLM layers to construct an additive weight perturbation $\Delta W$ from a linear combination of null space vectors. This "self-absorbs" outlier weights without altering the second-order task loss, reducing the perplexity of 2-bit weight-only quantization by over 40% compared to vanilla GPTQ.

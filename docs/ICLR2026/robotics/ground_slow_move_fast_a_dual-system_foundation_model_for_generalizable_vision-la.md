@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2929178a63a014f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ground Slow, Move Fast: A Dual-System Foundation Model for Generalizable Vision-Language Navigation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2929178a63a014f4
 **Code**: [InternNav (InternVLA-N1)](https://github.com/InternRobotics/InternNav)  
 **Area**: Embodied Navigation / Vision-Language Navigation (VLN) / Dual-System VLA  
 **Keywords**: Vision-Language Navigation, Dual-System, Diffusion Policy, Pixel Goal, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/](https://en.papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/)  
 
 ## TL;DR
 DualVLN (InternVLA-N1) decouples vision-language navigation into a "Slow System" (7B VLM) for pixel goal grounding and a "Fast System" (lightweight diffusion policy) for continuous trajectory generation. Operating asynchronously, the two systems achieve new SOTA results on VLN-CE / VLN-PE and enable real-world dynamic obstacle avoidance.

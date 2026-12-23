@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 4772c5a60c1f3937
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 4772c5a60c1f3937
 **OpenReview**: [https://openreview.net/forum?id=ddJW429f5j](https://openreview.net/forum?id=ddJW429f5j)  
 **Paper**: [Project Website](https://osworld-v2.xlang.ai)  
 **Area**: LLM Agent  
-**Keywords**: Computer-Use Agents, Long-Horizon Benchmarking, Multi-Application Workflows, Dynamic Environments, Agent Safety
+**Keywords**: Computer-Use Agents, Long-Horizon Benchmarking, Multi-Application Workflows, Dynamic Environments, Agent Safety  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/](https://en.papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/)  
 
 ## TL;DR
 OSWorld 2.0 introduces 108 realistic, long-horizon computer-use workflows (median 1.6 hours of skilled human operation across 31 self-hosted web services and specialized desktop apps), showing that even Claude Opus 4.8 with maximum thinking and batched tool calls achieves only 20.6% strict binary completion (54.8% partial score) at 500 steps due to failures in hidden-state recovery, dynamic updates, verification, and safe execution.

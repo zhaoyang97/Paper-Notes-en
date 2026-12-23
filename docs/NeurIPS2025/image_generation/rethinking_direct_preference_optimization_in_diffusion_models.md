@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 2e056c77fe98278a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Direct Preference Optimization in Diffusion Models
 
-**Conference**: SPIGM@NeurIPS 2025 / AAAI 2026 (Oral)
+**Conference**: SPIGM@NeurIPS 2025 / AAAI 2026 (Oral)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/)  
 
 **arXiv**: [2505.18736](https://arxiv.org/abs/2505.18736)
 

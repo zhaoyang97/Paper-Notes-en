@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8a526f70fa6f9b7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # From None to All: Self-Supervised 3D Reconstruction via Novel View Synthesis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8a526f70fa6f9b7a
 **Code**: https://ranrhuang.github.io/nas3r/  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Self-Supervised 3D Reconstruction, Novel View Synthesis, 3D Gaussian Splatting, Camera Pose Estimation, Photometric BA  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/](https://en.papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/)  
 
 ## TL;DR
 NAS3R is a **completely self-supervised** feed-forward 3D reconstruction framework. Without using any ground-truth (GT) labels or pre-trained priors during training, it jointly learns 3D Gaussians, camera intrinsics/extrinsics, and depth from uncalibrated, poseless multi-view images using only photometric loss signal from rendered target views. Its novel view synthesis (NVS) quality approaches supervised methods, while its pose and depth estimation outperform several supervised baselines.

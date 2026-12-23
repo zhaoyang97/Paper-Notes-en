@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89c9520ba45e1963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive Medical Image Analysis with Concept-based Similarity Reasoning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06873](https://arxiv.org/abs/2503.06873)  
 **Code**: [https://github.com/tadeephuy/InteractCSR](https://github.com/tadeephuy/InteractCSR)  
 **Area**: Medical Image / Explainable AI  
-**Keywords**: Explainable Medical Imaging, Concept Bottleneck Models, Prototype Learning, Spatial Interaction, Similarity Reasoning
+**Keywords**: Explainable Medical Imaging, Concept Bottleneck Models, Prototype Learning, Spatial Interaction, Similarity Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/](https://en.papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/)  
 
 ## TL;DR
 This paper proposes the CSR (Concept-based Similarity Reasoning) network, which performs classification reasoning by learning the similarity of concept prototypes in local image regions. It simultaneously supports interactive intervention by clinicians across spatial and conceptual levels during both training and testing, outperforming existing explainable methods by up to a 4.5% F1 gain across three medical datasets.

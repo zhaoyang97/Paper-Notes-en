@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2761c05b3fc23516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/remaining-data-free_machine_unlearning_by_suppressing_sample_contribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/remaining-data-free_machine_unlearning_by_suppressing_sample_contribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Remaining-data-free Machine Unlearning by Suppressing Sample Contribution
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2761c05b3fc23516
 **Code**: https://github.com/poppopbean0903/MU-Mis  
 **Area**: Safety  
 **Keywords**: Machine Unlearning, input sensitivity, sample contribution, right to be forgotten, remaining-data-free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/remaining-data-free_machine_unlearning_by_suppressing_sample_contribution/](https://en.papernotes.org/ICLR2026/llm_safety/remaining-data-free_machine_unlearning_by_suppressing_sample_contribution/)  
 
 ## TL;DR
 This paper characterizes "sample contribution to training" as the input sensitivity of the pre-trained model toward that sample. It proposes MU-Mis, which utilizes only the pre-trained model and forget data without accessing any remaining data. By minimizing the "sensitivity difference between target and irrelevant classes," it directly erases the contribution of forget samples. It is the first remaining-data-free method to achieve utility parity with state-of-the-art (SOTA) methods that rely on remaining data.

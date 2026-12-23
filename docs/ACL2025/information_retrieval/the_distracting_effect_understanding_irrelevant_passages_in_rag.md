@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a0d7c4456784f1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/the_distracting_effect_understanding_irrelevant_passages_in_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/the_distracting_effect_understanding_irrelevant_passages_in_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Distracting Effect: Understanding Irrelevant Passages in RAG
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.06914](https://arxiv.org/abs/2505.06914)  
 **Code**: None  
 **Area**: NLP Understanding / Retrieval-Augmented Generation  
-**Keywords**: RAG, distracting patches, Retrieval-Augmented Generation, data augmentation, robust fine-tuning
+**Keywords**: RAG, distracting patches, Retrieval-Augmented Generation, data augmentation, robust fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/the_distracting_effect_understanding_irrelevant_passages_in_rag/](https://en.papernotes.org/ACL2025/information_retrieval/the_distracting_effect_understanding_irrelevant_passages_in_rag/)  
 
 ## TL;DR
 

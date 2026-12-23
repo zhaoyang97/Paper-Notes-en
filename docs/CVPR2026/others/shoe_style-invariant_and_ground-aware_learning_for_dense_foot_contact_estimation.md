@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f8fe5013f41647e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/shoe_style-invariant_and_ground-aware_learning_for_dense_foot_contact_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/shoe_style-invariant_and_ground-aware_learning_for_dense_foot_contact_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shoe Style-Invariant and Ground-Aware Learning for Dense Foot Contact Estimation
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.22184](https://arxiv.org/abs/2511.22184)  
 **Code**: [dqj5182/FECO_RELEASE](https://github.com/dqj5182/FECO_RELEASE)  
 **Area**: Other  
-**Keywords**: Foot Contact Estimation, Shoe Style Invariance, Ground-Aware Learning, Adversarial Training, Dense Contact Prediction
+**Keywords**: Foot Contact Estimation, Shoe Style Invariance, Ground-Aware Learning, Adversarial Training, Dense Contact Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/others/shoe_style-invariant_and_ground-aware_learning_for_dense_foot_contact_estimation/](https://en.papernotes.org/CVPR2026/others/shoe_style-invariant_and_ground-aware_learning_for_dense_foot_contact_estimation/)  
 
 ## TL;DR
 

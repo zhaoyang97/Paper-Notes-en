@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 081f6e02bcf8fb1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Primer on SO(3) Action Representations in Deep Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 081f6e02bcf8fb1d
 **Code**: [amacati.github.io/so3_primer](https://amacati.github.io/so3_primer)  
 **Area**: robotics, reinforcement learning  
 **Keywords**: SO(3), rotation action representations, continuous control, PPO/SAC/TD3, exploration dynamics, tangent space actions  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/](https://en.papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/)  
 
 ## TL;DR
 This paper systematically evaluates various parameterizations of SO(3) rotation actions in Deep Reinforcement Learning (Euler angles / Quaternions / Rotation Matrices / Lie algebra tangent vectors). Through large-scale experiments on PPO, SAC, and TD3 under dense and sparse rewards, it demonstrates that "delta tangent vector actions in the local coordinate frame" are the most robust across nearly all algorithms and tasks, providing a practical guide for selecting rotation actions.

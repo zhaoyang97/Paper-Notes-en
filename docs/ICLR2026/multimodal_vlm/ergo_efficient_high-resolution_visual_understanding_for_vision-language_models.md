@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0ac9ac3af8d8a91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ERGO: Efficient High-Resolution Visual Understanding for Vision-Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ehKzPoOReW](https://openreview.net/forum?id=ehKzPoOReW)  
 **Code**: [github.com/nota-github/ERGO](https://github.com/nota-github/ERGO)  
 **Area**: Multimodal VLM  
-**Keywords**: High-resolution understanding, coarse-to-fine, thinking with images, reinforcement learning, visual token efficiency
+**Keywords**: High-resolution understanding, coarse-to-fine, thinking with images, reinforcement learning, visual token efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/)  
 
 ## TL;DR
 ERGO introduces a suite of RL rewards designed for efficiency (region-verification reward + box adjustment reward), enabling LVLMs to perform "reasoning-driven perception" on low-resolution coarse images. Even when target objects are downsampled to a point of indiscernibility, the model utilizes contextual cues to locate and re-encode the correct region. On the V* benchmark, ERGO outperforms Qwen2.5-VL-7B by 4.7 points while using only 23% of the visual tokens and achieving a 3x speedup in inference.

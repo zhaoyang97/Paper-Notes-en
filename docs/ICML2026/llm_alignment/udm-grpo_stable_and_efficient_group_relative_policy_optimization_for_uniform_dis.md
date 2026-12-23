@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4a5a92f035a3f29b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/udm-grpo_stable_and_efficient_group_relative_policy_optimization_for_uniform_dis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/udm-grpo_stable_and_efficient_group_relative_policy_optimization_for_uniform_dis/) for clean math rendering, diagrams, and cross-venue search.
+
 # UDM-GRPO: Stable and Efficient GRPO for Unified Discrete Diffusion Models
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2604.18518](https://arxiv.org/abs/2604.18518)  
 **Code**: https://github.com/Yovecent/UDM-GRPO  
 **Area**: Diffusion Models / Text-to-Image Generation / RL Alignment  
-**Keywords**: Discrete Diffusion Models, Policy Optimization, Text-to-Image, Training Stability
+**Keywords**: Discrete Diffusion Models, Policy Optimization, Text-to-Image, Training Stability  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/udm-grpo_stable_and_efficient_group_relative_policy_optimization_for_uniform_dis/](https://en.papernotes.org/ICML2026/llm_alignment/udm-grpo_stable_and_efficient_group_relative_policy_optimization_for_uniform_dis/)  
 
 ## TL;DR
 The first successful integration of GRPO into discrete diffusion models (UDM) is achieved by defining the final clean sample as the action and reconstructing trajectories via the forward process, addressing training instability and reaching SOTA on benchmarks like GenEval.

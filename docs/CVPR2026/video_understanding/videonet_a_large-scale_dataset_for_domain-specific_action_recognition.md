@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afa78c26375186c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoNet: A Large-Scale Dataset for Domain-Specific Action Recognition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.02834](https://arxiv.org/abs/2605.02834)  
 **Code**: https://tanu.sh/research/videonet (Project page, evaluation/annotation code pending release)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Action Recognition, Domain-Specific Actions, VLM Benchmark, Few-shot Learning, Hard Negatives
+**Keywords**: Action Recognition, Domain-Specific Actions, VLM Benchmark, Few-shot Learning, Hard Negatives  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/](https://en.papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/)  
 
 ## TL;DR
 VideoNet constructs a video action recognition benchmark covering 37 domains and 1,000 fine-grained "domain-specific actions" (offering both multiple-choice and binary few-shot protocols). Using a fully automated pipeline, it collects nearly 500,000 VQA training pairs, bringing the "forgotten task" of domain-specific action recognition back into the VLM evaluation spotlight. The results show that open-source 8B VLMs achieve less than 50% accuracy in multiple-choice, while a 4B model fine-tuned on this data outperforms all 8B open-source models.

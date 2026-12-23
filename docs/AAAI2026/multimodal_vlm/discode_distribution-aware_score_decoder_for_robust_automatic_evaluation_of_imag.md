@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6811ce074dd5600a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisCode: Distribution-Aware Score Decoder for Robust Automatic Evaluation of Image Captioning
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.14420](https://arxiv.org/abs/2512.14420)  
 **Code**: Not released  
 **Area**: Multimodal VLM
-**Keywords**: Image captioning evaluation, large vision-language models, test-time adaptation, scoring robustness, distribution prior
+**Keywords**: Image captioning evaluation, large vision-language models, test-time adaptation, scoring robustness, distribution prior  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/](https://en.papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/)  
 
 ## TL;DR
 

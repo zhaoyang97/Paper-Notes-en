@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fc27b6585c5133b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segmentation-Guided Layer-Wise Image Vectorization with Gradient Fills
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.15741](https://arxiv.org/abs/2408.15741)  
 **Code**: None (implemented based on DiffVG and PyTorch)  
 **Area**: Segmentation (Image Vectorization)  
-**Keywords**: Image Vectorization, Segmentation Guidance, Gradient Fill, Differentiable Rendering, Layered Topology
+**Keywords**: Image Vectorization, Segmentation Guidance, Gradient Fill, Differentiable Rendering, Layered Topology  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/](https://en.papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 650fb25d1b8d4a03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Latent Reasoning via Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18454](https://arxiv.org/abs/2505.18454)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Latent reasoning, hybrid reasoning, reinforcement learning, gating mechanism, continuous representation
+**Keywords**: Latent reasoning, hybrid reasoning, reinforcement learning, gating mechanism, continuous representation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/)  
 
 ## TL;DR
 HRPO proposes a hybrid latent reasoning policy optimization framework: a learnable gating mechanism progressively blends the hidden state representation from the previous step into the sampled token embeddings, enabling LLMs to leverage both discrete tokens and continuous latent representations during inference. Without requiring CoT annotations, HRPO is trained entirely via RL and outperforms baselines such as PPO and GRPO on both knowledge-intensive and STEM reasoning tasks.

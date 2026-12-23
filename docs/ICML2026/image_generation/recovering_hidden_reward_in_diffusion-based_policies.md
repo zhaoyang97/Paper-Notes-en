@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43195bc0e2a47069
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recovering Hidden Reward in Diffusion-Based Policies
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00623](https://arxiv.org/abs/2605.00623)  
 **Code**: https://github.com/sotaagi/EnergyFlow  
 **Area**: Diffusion Policy / Inverse Reinforcement Learning / Energy-Based Models / Robot Manipulation  
-**Keywords**: diffusion policy, IRL, energy-based model, conservative field, inverse RL shaping
+**Keywords**: diffusion policy, IRL, energy-based model, conservative field, inverse RL shaping  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/](https://en.papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/)  
 
 ## TL;DR
 EnergyFlow explicitly parameterizes the score field of a diffusion policy as the negative gradient of a scalar energy function. It proves that under maximum-entropy optimality, the score equals the gradient of the soft Q-function, thereby providing a "free" scalar signal for downstream RL reward shaping without adversarial optimization, while the conservative field constraint improves OOD generalization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e577ecbbfdcb12b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Algorithm to Align Them All
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pang_One_Algorithm_to_Align_Them_All_CVPR_2026_paper.html)  
 **Code**: [voyleg.github.io/atata](https://voyleg.github.io/atata/) (Project Page)  
 **Area**: Image Generation / Diffusion & Flow Models  
-**Keywords**: Structurally Aligned Generation, Rectified Flow, Joint Inference, Line Segment Transport, Cross-Modal Generation
+**Keywords**: Structurally Aligned Generation, Rectified Flow, Joint Inference, Line Segment Transport, Cross-Modal Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/](https://en.papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/)  
 
 ## TL;DR
 A universal algorithm is proposed that modifies only the sampling loop without altering any model weights. It enables any Rectified Flow model operating on a structured latent space to perform "paired joint generation" of two structurally aligned samples (e.g., different objects in the same pose). This approach simultaneously works across image, video, and 3D modalities, operating an order of magnitude faster than the SDS-based A3D.

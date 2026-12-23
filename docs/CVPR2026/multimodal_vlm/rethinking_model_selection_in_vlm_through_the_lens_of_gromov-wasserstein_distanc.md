@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 683a6ffffbe66b52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Model Selection in VLM Through the Lens of Gromov-Wasserstein Distance
 
 **Conference**: CVPR 2026 (Highlight)  
 **arXiv**: [2605.01325](https://arxiv.org/abs/2605.01325)  
 **Code**: None (Not provided by the paper)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Encoder Selection, Gromov-Wasserstein Distance, Cross-modal Structural Similarity, Training-free Evaluation, Optimal Transport
+**Keywords**: Visual Encoder Selection, Gromov-Wasserstein Distance, Cross-modal Structural Similarity, Training-free Evaluation, Optimal Transport  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/)  
 
 ## TL;DR
 Addressing the perennial challenge of "which vision encoder to choose for VLM," this paper systematically validates that traditional intuitions—selecting the largest model or the one with the highest zero-shot accuracy—are nearly uncorrelated with final VLM performance. Instead, it proposes using **Gromov-Wasserstein (GW) distance** to measure the "structural similarity" between visual representations and LLM text representations as a **training-free, inference-only** proxy metric. Theoretically, the paper proves that GW distance bounds the Lipschitz constant (learnability) of the cross-modal projector. Experimentally, across 60+ full VLM training runs, this metric correlates more strongly with final performance than all baseline indicators, enabling the prediction of the optimal encoder within 1 minute before full training.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c49bc3d35b842f83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: There Is No Free Bayesian Uncertainty Quantification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03670](https://arxiv.org/abs/2506.03670)  
 **Code**: None  
 **Area**: Statistical Learning Theory / Uncertainty Quantification
-**Keywords**: Bayesian Inference, Uncertainty Quantification, Frequentist, PAC-Bayes, Prediction Intervals
+**Keywords**: Bayesian Inference, Uncertainty Quantification, Frequentist, PAC-Bayes, Prediction Intervals  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/](https://en.papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/)  
 
 ## TL;DR
 

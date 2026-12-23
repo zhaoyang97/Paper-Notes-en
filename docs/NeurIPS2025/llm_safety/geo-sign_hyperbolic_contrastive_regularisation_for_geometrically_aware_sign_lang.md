@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 835aa7d638bd38d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/geo-sign_hyperbolic_contrastive_regularisation_for_geometrically_aware_sign_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/geo-sign_hyperbolic_contrastive_regularisation_for_geometrically_aware_sign_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geo-Sign: Hyperbolic Contrastive Regularisation for Geometrically Aware Sign Language Translation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00129](https://arxiv.org/abs/2506.00129)  
 **Code**: [GitHub](https://github.com/ed-fish/geo-sign)  
 **Area**: AI Safety
-**Keywords**: Sign language translation, hyperbolic geometry, Poincaré ball, contrastive learning, skeleton representation
+**Keywords**: Sign language translation, hyperbolic geometry, Poincaré ball, contrastive learning, skeleton representation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/geo-sign_hyperbolic_contrastive_regularisation_for_geometrically_aware_sign_lang/](https://en.papernotes.org/NeurIPS2025/llm_safety/geo-sign_hyperbolic_contrastive_regularisation_for_geometrically_aware_sign_lang/)  
 
 ## TL;DR
 Geo-Sign projects skeleton features into a Poincaré ball model of hyperbolic space and regularizes an mT5 language model via a hyperbolic contrastive loss, enabling the model to perceive the hierarchical structure of sign language motion. Using only skeleton data, the method surpasses RGB-based SOTA on CSL-Daily (BLEU-4 +1.81, ROUGE-L +3.03).

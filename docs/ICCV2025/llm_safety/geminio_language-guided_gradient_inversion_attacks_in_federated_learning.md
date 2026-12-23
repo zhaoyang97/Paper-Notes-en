@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f43e26ac10b8f52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geminio: Language-Guided Gradient Inversion Attacks in Federated Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.14937](https://arxiv.org/abs/2411.14937)  
 **Code**: [GitHub](https://github.com/HKU-TASR/Geminio)  
 **Area**: AI Security
-**Keywords**: Federated Learning, Gradient Inversion Attack, Vision-Language Model, Privacy Attack, Natural Language Guidance
+**Keywords**: Federated Learning, Gradient Inversion Attack, Vision-Language Model, Privacy Attack, Natural Language Guidance  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/](https://en.papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/)  
 
 ## TL;DR
 This paper proposes Geminio, the first gradient inversion attack (GIA) leveraging vision-language models (VLMs) to enable natural language-guided targeted reconstruction. A malicious server can specify the type of data to steal via natural language queries, precisely locating and reconstructing semantically matching private samples from large-batch gradients, without disrupting normal FL model training.

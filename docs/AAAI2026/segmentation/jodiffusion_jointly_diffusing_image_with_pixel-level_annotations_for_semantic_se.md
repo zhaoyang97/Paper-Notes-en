@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d7d7e03b616b1a51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # JoDiffusion: Jointly Diffusing Image with Pixel-Level Annotations for Semantic Segmentation Promotion
 
 **Conference**: AAAI 2026
@@ -23,7 +26,8 @@ content_hash: d7d7e03b616b1a51
 **Authors**: Haoyu Wang, Lei Zhang (Corresponding), Wenrui Liu, Dengyang Jiang, Wei Wei (Northwestern Polytechnical University), Chen Ding
 **Code**: [GitHub](https://github.com/00why00/JoDiffusion)  
 **Area**: Image Segmentation
-**Keywords**: Semantic Segmentation, Dataset Generation, Diffusion Models, Joint Generation, Annotation Masks, Latent Space
+**Keywords**: Semantic Segmentation, Dataset Generation, Diffusion Models, Joint Generation, Annotation Masks, Latent Space  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/](https://en.papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/)  
 
 ## TL;DR
 

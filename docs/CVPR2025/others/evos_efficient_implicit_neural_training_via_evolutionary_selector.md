@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a27be50ad8f3c177
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVOS: Efficient Implicit Neural Training via EVOlutionary Selector
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10153](https://arxiv.org/abs/2412.10153)  
 **Code**: [https://weixiang-zhang.github.io/proj-evos/](https://weixiang-zhang.github.io/proj-evos/)  
 **Area**: Others  
-**Keywords**: Implicit Neural Representation, Evolutionary Sampling, Frequency-Guided, Training Acceleration, Sparse Training
+**Keywords**: Implicit Neural Representation, Evolutionary Sampling, Frequency-Guided, Training Acceleration, Sparse Training  
+**Web**: [https://en.papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/](https://en.papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/)  
 
 ## TL;DR
 This paper proposes EVOS, an evolutionary selection paradigm (sparse fitness evaluation + frequency-guided crossover + augmented unbiased mutation) for intelligent sparse sampling of INR training coordinates. EVOS reduces training time by 48-66% (180s $\rightarrow$ 97s) while maintaining or even improving reconstruction quality (PSNR 37.81 vs. standard 37.10).

@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 64edec35129418c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLAW-Eval: Towards Trustworthy Evaluation of Autonomous Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.06132](https://arxiv.org/abs/2604.06132)  
 **Code**: [https://claw-eval.github.io](https://claw-eval.github.io)  
 **Area**: LLM Agent  
-**Keywords**: agent evaluation, full-trajectory auditing, multi-dimensional scoring, error injection, robustness evaluation
+**Keywords**: agent evaluation, full-trajectory auditing, multi-dimensional scoring, error injection, robustness evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/)  
 
 ## TL;DR
 CLAW-Eval establishes an end-to-end auditable benchmark for autonomous agents that integrates trajectory traces, server-side audit logs, and environment snapshots across 300 heterogeneous tasks, evaluating completion, embedded safety constraints, and perturbation robustness.

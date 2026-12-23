@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec5ce18cbe2a6b80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # KnowGuard: Knowledge-Driven Abstention for Multi-Round Clinical Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gQRefH8upx](https://openreview.net/forum?id=gQRefH8upx)  
 **Code**: https://github.com/IcecreamArtist/KnowGuard  
 **Area**: Medical NLP / LLM Agent / Knowledge Graph / Clinical Reasoning  
-**Keywords**: Abstention, Multi-round Clinical Consultation, Medical Knowledge Graph, Evidence Pool, Safety
+**Keywords**: Abstention, Multi-round Clinical Consultation, Medical Knowledge Graph, Evidence Pool, Safety  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/](https://en.papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/)  
 
 ## TL;DR
 Addressing the overconfidence issue where LLMs provide diagnoses despite incomplete information in multi-round clinical consultations, KnowGuard proposes an "investigate-before-abstain" paradigm. This approach shifts abstention decisions from model self-assessment to systematic cross-round evidence exploration over a medical knowledge graph. By using a rolling-updated contextual evidence pool to identify "missing evidence," the model decides whether to continue questioning or provide a diagnosis. On a self-constructed open-ended multi-round benchmark, KnowGuard improved average diagnostic accuracy by 3.93% and converged in an average of only 5.74 rounds.

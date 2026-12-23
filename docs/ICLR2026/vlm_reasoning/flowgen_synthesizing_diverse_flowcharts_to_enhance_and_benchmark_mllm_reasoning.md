@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 791e398c7fef89d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowGen: Synthesizing Diverse Flowcharts to Enhance and Benchmark MLLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 791e398c7fef89d9
 **Code**: [https://github.com/nju-websoft/FlowGen](https://github.com/nju-websoft/FlowGen)  
 **Area**: Multimodal Reasoning / Visual Document Understanding / Data Synthesis  
 **Keywords**: Flowchart Understanding, Controllable Data Synthesis, MLLM, Structural Parsing, Cross-Renderer Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/)  
 
 ## TL;DR
 This paper proposes FlowGen, a controllable flowchart synthesizer that utilizes seven structural parameters and four rendering backends to generate diagrams on-demand. It synthesizes massive training data to significantly enhance the flowchart parsing capabilities of open-source MLLMs (approaching closed-source models) and generates a rigorous benchmark where even GPT-4o fails to achieve a 25% F1 score.

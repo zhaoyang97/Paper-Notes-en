@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3da15db71398a285
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/evaluation_of_llms_in_medical_text_summarization_the_role_of_vocabulary_adaptati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/evaluation_of_llms_in_medical_text_summarization_the_role_of_vocabulary_adaptati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluation of LLMs in Medical Text Summarization: The Role of Vocabulary Adaptation in High OOV Settings
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2505.21242](https://arxiv.org/abs/2505.21242)  
 **Code**: [GitHub](https://github.com/gb-kgp/LLM-MedicalSummarization-Benchmark)  
 **Area**: Medical NLP  
-**Keywords**: vocabulary adaptation, medical summarization, OOV, LLM, tokenization, continual pretraining
+**Keywords**: vocabulary adaptation, medical summarization, OOV, LLM, tokenization, continual pretraining  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/evaluation_of_llms_in_medical_text_summarization_the_role_of_vocabulary_adaptati/](https://en.papernotes.org/ACL2025/medical_nlp/evaluation_of_llms_in_medical_text_summarization_the_role_of_vocabulary_adaptati/)  
 
 ## TL;DR
 

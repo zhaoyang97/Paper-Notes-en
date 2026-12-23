@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28d23595db5474f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regret Lower Bounds for Decentralized Multi-Agent Stochastic Shortest Path Problems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04594](https://arxiv.org/abs/2511.04594)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: Multi-Agent Reinforcement Learning, Stochastic Shortest Path, Regret Lower Bounds, Decentralized Learning, Linear Function Approximation
+**Keywords**: Multi-Agent Reinforcement Learning, Stochastic Shortest Path, Regret Lower Bounds, Decentralized Learning, Linear Function Approximation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/)  
 
 ## TL;DR
 This paper establishes the first $\Omega(\sqrt{K})$ regret lower bound for the Decentralized Multi-Agent Stochastic Shortest Path (Dec-MASSP) problem under linear function approximation. By constructing a family of hard-to-learn instances and employing a symmetry argument to identify the structure of optimal policies, the paper demonstrates that this lower bound matches existing upper bounds in terms of the number of episodes $K$.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0c6f4d83623242b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/localization_slam/locality-sensitive_hashing-based_efficient_point_transformer_for_charged_particl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/localization_slam/locality-sensitive_hashing-based_efficient_point_transformer_for_charged_particl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locality-Sensitive Hashing-Based Efficient Point Transformer for Charged Particle Reconstruction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07594](https://arxiv.org/abs/2510.07594)  
 **Code**: Available  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Point Transformer, Locality-Sensitive Hashing, Particle Tracking, End-to-End Learning
+**Keywords**: Point Transformer, Locality-Sensitive Hashing, Particle Tracking, End-to-End Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/localization_slam/locality-sensitive_hashing-based_efficient_point_transformer_for_charged_particl/](https://en.papernotes.org/NeurIPS2025/localization_slam/locality-sensitive_hashing-based_efficient_point_transformer_for_charged_particl/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a85c19383dbe33fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoMathQA: Benchmarking Mathematical Reasoning via Multimodal Understanding in Video
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: a85c19383dbe33fc
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Video Reasoning / Math Reasoning Evaluation  
 **Keywords**: Video mathematical reasoning, multimodal understanding, long-video QA, step-by-step reasoning annotation, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/](https://en.papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/)  
 
 ## TL;DR
 VideoMathQA constructs a mathematical reasoning benchmark for real instructional videos, using 420 video QAs, 2,945 expert step annotations, and a multi-layer evaluation protocol to test whether models can perform long-range, multi-step, and diagnostic reasoning across video, subtitles, speech, and mathematical knowledge.

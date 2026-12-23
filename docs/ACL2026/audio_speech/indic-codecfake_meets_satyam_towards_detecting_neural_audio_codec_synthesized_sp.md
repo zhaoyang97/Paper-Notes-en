@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22c20de0dc370d18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Indic-CodecFake meets SATYAM: Towards Detecting Neural Audio Codec Synthesized Speech Deepfakes in Indic Languages
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19949](https://arxiv.org/abs/2604.19949)  
 **Code**: [https://helixometry.github.io/IndicFake/](https://helixometry.github.io/IndicFake/)  
 **Area**: AI Safety / Speech Safety  
-**Keywords**: Speech Deepfake Detection, Neural Audio Codec, Indic Languages, Hyperbolic ALM, CodecFake
+**Keywords**: Speech Deepfake Detection, Neural Audio Codec, Indic Languages, Hyperbolic ALM, CodecFake  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/](https://en.papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/)  
 
 ## TL;DR
 This paper constructs the first multi-Indic language CodecFake detection benchmark, ICF, and proposes SATYAM—a hyperbolic audio large language model. By aligning semantic and paralinguistic representations using Bhattacharyya distance in hyperbolic space and subsequently aligning them with prompts, the model achieves a 98.32% detection accuracy with only 3.75M trainable parameters.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e8bef461311f01db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChainGPT: Dual-Reasoning Model with Recurrent Depth and Multi-Rank State Updates
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e8bef461311f01db
 **Code**: TBD  
 **Area**: Foundation Model Architecture / LLM Reasoning  
 **Keywords**: Latent Space Reasoning, Recurrent Depth, Multi-Rank State Updates, RWKV, Sparse Attention, Hybrid Architecture  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/](https://en.papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/)  
 
 ## TL;DR
 ChainGPT shifts reasoning from "generating more tokens" into the latent space. By combining **intra-layer multi-substep state updates (RWKV-Product) + State-Guided Sparse Attention (SGSA)** for deep local computation with **cross-layer recurrent depth** for iterative refinement, it enables small models to achieve reasoning capabilities exceeding fixed-depth Transformers at near-linear complexity.

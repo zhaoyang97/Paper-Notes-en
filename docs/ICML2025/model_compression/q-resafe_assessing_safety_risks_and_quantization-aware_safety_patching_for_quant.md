@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f8f243f995dd7c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/q-resafe_assessing_safety_risks_and_quantization-aware_safety_patching_for_quant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/q-resafe_assessing_safety_risks_and_quantization-aware_safety_patching_for_quant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-resafe: Assessing Safety Risks and Quantization-aware Safety Patching for Quantized Large Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.20251](https://arxiv.org/abs/2506.20251)  
 **Code**: [Available](https://github.com/Thecommonirin/Qresafe)  
 **Area**: Model Compression  
-**Keywords**: Quantization Safety, Safety Patching, DPO Alignment, Safety-Critical Weights, LLM Quantization
+**Keywords**: Quantization Safety, Safety Patching, DPO Alignment, Safety-Critical Weights, LLM Quantization  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/q-resafe_assessing_safety_risks_and_quantization-aware_safety_patching_for_quant/](https://en.papernotes.org/ICML2025/model_compression/q-resafe_assessing_safety_risks_and_quantization-aware_safety_patching_for_quant/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 10531058ab9f4490
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Policy Internalization for Conversational Agents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 10531058ab9f4490
 **Code**: To be confirmed (Paper promises open-source datasets, training recipes, and evaluation)  
 **Area**: Multimodal Large Models / Policy Internalization / Conversational Agents  
 **Keywords**: Multimodal Policy Internalization, TriMPI, PolicyRollout, VM-CPT, GRPO/DAPO, Tool-Use Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/)  
 
 ## TL;DR
 The authors propose "Multimodal Policy Internalization (MPI)," a new task for internalizing lengthy and complex multimodal policies (decision rules, tool-use protocols, and even demonstration images) from in-context prompts into model parameters. Using the three-stage training framework **TriMPI** (Visual Masked Continued Pre-training + CoT-SFT + RL with PolicyRollout), models achieve high compliance without providing the policy at inference time, achieving an absolute gain of up to 70.7% over the CoT-SFT baseline.

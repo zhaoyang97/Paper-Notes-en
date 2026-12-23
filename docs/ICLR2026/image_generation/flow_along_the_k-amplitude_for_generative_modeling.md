@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: c88fa932922c6c2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Along the $K$-Amplitude for Generative Modeling
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: c88fa932922c6c2e
 **Code**: To be confirmed  
 **Area**: Image Generation / Flow Matching / Frequency Domain Generation  
 **Keywords**: K-Flow, Flow Matching, Frequency Domain Generation, Wavelet Transform, Fourier Transform, PCA, Controllable Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/](https://en.papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/)  
 
 ## TL;DR
 This paper proposes K-Flow, which reinterprets the "time" in flow matching as a **scaling parameter $k$** that organizes frequencies/scales. By allowing generation to unfold along the K-amplitude (frequency bands/coefficients) space from low to high frequencies, the model achieves natural scale-controllable generation (omitting class conditions, frequency editing, training-free restoration) and obtains competitive FIDs in image generation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd725b0e5134b019
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/uwav_uncertainty-weighted_weakly-supervised_audio-visual_video_parsing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/uwav_uncertainty-weighted_weakly-supervised_audio-visual_video_parsing/) for clean math rendering, diagrams, and cross-venue search.
+
 # UWAV: Uncertainty-Weighted Weakly-Supervised Audio-Visual Video Parsing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.09615](https://arxiv.org/abs/2505.09615)  
 **Code**: Yes (to be released)  
 **Area**: Audio & Speech / Weakly-Supervised Learning  
-**Keywords**: Audio-Visual Video Parsing, Weakly-Supervised, Uncertainty Weighting, Pseudo-Labels, Feature Mixup
+**Keywords**: Audio-Visual Video Parsing, Weakly-Supervised, Uncertainty Weighting, Pseudo-Labels, Feature Mixup  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/uwav_uncertainty-weighted_weakly-supervised_audio-visual_video_parsing/](https://en.papernotes.org/CVPR2025/audio_speech/uwav_uncertainty-weighted_weakly-supervised_audio-visual_video_parsing/)  
 
 ## TL;DR
 

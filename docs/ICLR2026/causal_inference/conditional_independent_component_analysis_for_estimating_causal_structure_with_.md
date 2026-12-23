@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e22f9a88a151e52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Independent Component Analysis for Estimating Causal Structure with Latent Variables
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TAOpnCPnjg](https://openreview.net/forum?id=TAOpnCPnjg)  
 **Code**: To be confirmed  
 **Area**: Causal Discovery / Latent Variable Structure Learning  
-**Keywords**: Causal Discovery, Latent Variables, Conditional Independent Component Analysis, Non-Gaussian Linear Model, Identifiability
+**Keywords**: Causal Discovery, Latent Variables, Conditional Independent Component Analysis, Non-Gaussian Linear Model, Identifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/](https://en.papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/)  
 
 ## TL;DR
 This paper proposes the principle of Conditional Independent Component Analysis (CICA)—extracting components that are mutually independent given a set of latent variables—and proves that by selecting its sparsest solution and applying row permutation, one can identify latent variable positions and all causal edges in linear non-Gaussian acyclic models with latent confounders, thereby breaking the reliance on "purity assumptions" required by methods like GIN/TIN.

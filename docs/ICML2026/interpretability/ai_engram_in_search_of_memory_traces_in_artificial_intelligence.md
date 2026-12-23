@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9efa15f9ecb7ed52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI Engram: In Search of Memory Traces in Artificial Intelligence
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 9efa15f9ecb7ed52
 **Code**: https://github.com/jeakwon/ai-engram  
 **Area**: Interpretability / Knowledge Editing / Machine Unlearning  
 **Keywords**: Memory Traces, Neuroscience Constraints, Closed-form Solution, Fisher Information Geometry, Compositional Unlearning  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/](https://en.papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/)  
 
 ## TL;DR
 The authors translate four classic criteria of "engrams" (memory traces) from neuroscience (specificity, reactivation, sufficiency, necessity) into algebraic constraints in parameter space. This leads to a **closed-form estimator calculated in a single forward pass** using input statistics. It "carves out" the causal sub-components of a concept within network weights, allowing arbitrary knowledge to be injected or erased via simple linear arithmetic—proving that this biologically motivated solution is equivalent to a natural gradient projection under the Fisher metric.

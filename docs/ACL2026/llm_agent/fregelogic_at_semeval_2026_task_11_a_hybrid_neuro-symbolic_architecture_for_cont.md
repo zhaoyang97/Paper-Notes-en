@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca3763b2b02a5c27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # FregeLogic at SemEval 2026 Task 11: A Hybrid Neuro-Symbolic Architecture for Content-Robust Syllogistic Validity Prediction
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18328](https://arxiv.org/abs/2604.18328)  
 **Code**: None  
 **Area**: LLM Agent / Neuro-Symbolic Reasoning  
-**Keywords**: Syllogistic Reasoning, Content Effect, Neuro-Symbolic, LLM Ensemble, Z3 Solver
+**Keywords**: Syllogistic Reasoning, Content Effect, Neuro-Symbolic, LLM Ensemble, Z3 Solver  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/](https://en.papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/)  
 
 ## TL;DR
 

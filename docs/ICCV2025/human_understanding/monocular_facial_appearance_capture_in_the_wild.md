@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc9607d346f180ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/monocular_facial_appearance_capture_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/monocular_facial_appearance_capture_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monocular Facial Appearance Capture in the Wild
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.12765](https://arxiv.org/abs/2412.12765)  
 **Code**: N/A  
 **Area**: Human Understanding
-**Keywords**: facial appearance capture, inverse rendering, occlusion-aware, monocular video, split-sum approximation
+**Keywords**: facial appearance capture, inverse rendering, occlusion-aware, monocular video, split-sum approximation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/monocular_facial_appearance_capture_in_the_wild/](https://en.papernotes.org/ICCV2025/human_understanding/monocular_facial_appearance_capture_in_the_wild/)  
 
 ## TL;DR
 

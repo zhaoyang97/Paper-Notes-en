@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: daf5040c5e3d09aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is a Document Educational or Just Wikipedia-Style? -- Pitfalls of Classifier-Based Quality Filtering
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: daf5040c5e3d09aa
 **Code**: https://github.com/mklimasz/cqf-pitfalls  
 **Area**: LLM Pre-training / Data Quality Filtering  
 **Keywords**: Pre-training corpus, quality filtering, educational classifier, data bias, Wikipedia-style rewriting  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/](https://en.papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/)  
 
 ## TL;DR
 This paper discovers that Classifier-based Quality Filtering (CQF) mistakenly equates "Wikipedia-style writing" with "higher educational value." Simple rewriting allows low-quality web pages to bypass pre-training data filtering thresholds; approximately 7% of samples in FineWeb-Edu flip their filtering decisions as a result.

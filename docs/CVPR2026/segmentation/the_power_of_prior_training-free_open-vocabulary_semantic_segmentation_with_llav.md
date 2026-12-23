@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4f6f178d90820d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Power of Prior: Training-Free Open-Vocabulary Semantic Segmentation with LLaVA
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_The_Power_of_Prior_Training-Free_Open-Vocabulary_Semantic_Segmentation_with_LLaVA_CVPR_2026_paper.html)  
 **Code**: https://github.com/zbf1991/FSeg-LLaVA  
 **Area**: Open-Vocabulary Segmentation / Multimodal VLM  
-**Keywords**: Training-free, Open-vocabulary semantic segmentation, MLLM Prior, LLaVA, SAM Prompting
+**Keywords**: Training-free, Open-vocabulary semantic segmentation, MLLM Prior, LLaVA, SAM Prompting  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/](https://en.papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/)  
 
 ## TL;DR
 Treating a frozen LLaVA as a segmenter: through structured question-answering, it is prompted to "acknowledge" which classes are present in the image. Activation regions are then back-traced from the visual-category token distances in the LLM's intermediate layers. Finally, high-confidence regions purified by prototypes are fed as point/box prompts to SAM. Without any training, this method establishes a new SOTA on VOC21 (68.0% mIoU) and COCO-Object (42.0%).

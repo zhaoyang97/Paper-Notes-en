@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa140839f64ae354
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/) for clean math rendering, diagrams, and cross-venue search.
+
 # iTAG: Inverse Design for Natural Text Generation with Accurate Causal Graph Annotations
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06902](https://arxiv.org/abs/2604.06902)  
 **Code**: Yes  
 **Area**: Causal Inference / Text Generation  
-**Keywords**: Causal graph annotation, inverse design, text generation, benchmark data, CoT reasoning
+**Keywords**: Causal graph annotation, inverse design, text generation, benchmark data, CoT reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/](https://en.papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/)  
 
 ## TL;DR
 The iTAG framework is proposed, which utilizes a three-stage inverse design pipeline (parameterized causal graph construction → CoT-based concept assignment → structure-preserving text generation) to generate data with both extremely high causal graph annotation accuracy and text naturalness. This serves as a practical substitute for real annotated data in benchmarking text causal discovery algorithms.

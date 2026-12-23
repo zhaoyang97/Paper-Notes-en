@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a5d4e7a651247857
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: a5d4e7a651247857
 **Authors**: Andreas Auer (NXAI/JKU Linz), Patrick Podest (JKU Linz), Daniel Klotz (ITUA Linz), Sebastian Böck (NXAI), Günter Klambauer (NXAI/JKU), Sepp Hochreiter (NXAI/JKU)
 **Code**: Not released  
 **Area**: Video Understanding
-**Keywords**: Time series forecasting, zero-shot forecasting, xLSTM, in-context learning, data augmentation, pretrained models
+**Keywords**: Time series forecasting, zero-shot forecasting, xLSTM, in-context learning, data augmentation, pretrained models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/](https://en.papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/)  
 
 ## TL;DR
 

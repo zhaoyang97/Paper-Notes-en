@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26d948f832c3e11e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying and Enhancing the Efficiency of Large Language Model Based Search Agents
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BtWBi17eVi](https://openreview.net/forum?id=BtWBi17eVi)  
 **Code**: https://github.com/tiannuo-yang/SearchAgent-X  
 **Area**: LLM Efficiency / Inference Systems / Retrieval-Augmented Generation  
-**Keywords**: Search Agents, Inference Systems, KV-cache, Approximate Nearest Neighbor (ANN) Search, Priority Scheduling
+**Keywords**: Search Agents, Inference Systems, KV-cache, Approximate Nearest Neighbor (ANN) Search, Priority Scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/](https://en.papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/)  
 
 ## TL;DR
 This paper systematically analyzes the inefficiency of LLM search agents (interleaved reasoning and retrieval). It reveals that retrieval accuracy does not monotonically improve end-to-end efficiency (low recall forces more retrieval rounds, while high recall has excessive overhead) and shows extreme sensitivity to retrieval latency (FCFS scheduling and retrieval-induced pauses repeatedly evict KV-cache of long requests). The authors propose SearchAgent-X, an inference system utilizing high-recall approximate retrieval, priority scheduling, and non-blocking retrieval to achieve up to 3.4× throughput and 0.2–0.6× latency while maintaining generation quality.

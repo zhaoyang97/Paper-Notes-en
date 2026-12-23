@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: f04fbf4af71a7db3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/) for clean math rendering, diagrams, and cross-venue search.
+
 # When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1369/)  
 **Code**: [https://github.com/ppsmk388/Student-Centric-Answer-Selection](https://github.com/ppsmk388/Student-Centric-Answer-Selection)  
 **Area**: LLM Reasoning  
-**Keywords**: Knowledge Distillation, Answer Selection, Student-Centric Learning, Gradient Decomposition, Complex Reasoning
+**Keywords**: Knowledge Distillation, Answer Selection, Student-Centric Learning, Gradient Decomposition, Complex Reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/](https://en.papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/)  
 
 ## TL;DR
 Challenging the widespread assumption that the strongest teacher model consistently provides the optimal supervision, this paper introduces Student-Centric Answer Sampling (SCAS), a forward-only, gradient-motivated learning-cost proxy that adaptively samples verified correct teacher solutions best matched to the current student model.

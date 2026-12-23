@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1d1d3cc1b78212c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mesh-Pro: Asynchronous Advantage-guided Ranking Preference Optimization for Artist-style Quadrilateral Mesh Generation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.00526](https://arxiv.org/abs/2603.00526)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: mesh generation, reinforcement-learning, preference optimization, artist-style mesh, quadrilateral mesh, online RL
+**Keywords**: mesh generation, reinforcement-learning, preference optimization, artist-style mesh, quadrilateral mesh, online RL  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/](https://en.papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/)  
 
 ## TL;DR
 Mesh-Pro is proposed as the first asynchronous online reinforcement learning framework for 3D quadrilateral mesh generation. Its core algorithm, ARPO (Advantage-guided Ranking Preference Optimization), combines the Plackett-Luce ranking model with advantage function weighting. This approach achieves simultaneous improvements in efficiency (3.75x faster than offline DPO) and generalization, reaching SOTA generation quality for both artist-style and dense meshes.

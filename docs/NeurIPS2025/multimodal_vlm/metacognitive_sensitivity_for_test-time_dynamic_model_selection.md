@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 260c526acd54ba92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metacognitive Sensitivity for Test-Time Dynamic Model Selection
 
 **Conference**: NeurIPS 2025 (CogInterp Workshop)  
@@ -22,6 +25,7 @@ content_hash: 260c526acd54ba92
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Model Selection / AI Metacognition  
 **Keywords**: metacognition, meta-d', dynamic model selection, contextual bandit, signal detection theory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/)  
 
 ## TL;DR
 Inspired by the concept of metacognitive sensitivity (meta-d') from cognitive science, this paper proposes a test-time dynamic model selection framework that quantifies a model's ability to "know what it doesn't know" via meta-d', combines it with instantaneous confidence scores to form a context vector, and employs a contextual bandit to online-select the optimal model, outperforming individual models across multiple datasets.

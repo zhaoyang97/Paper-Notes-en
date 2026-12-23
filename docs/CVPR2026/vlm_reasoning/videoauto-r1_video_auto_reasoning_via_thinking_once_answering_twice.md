@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5ce9ca1d343f05e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoAuto-R1: Video Auto Reasoning via Thinking Once, Answering Twice
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.05175](https://arxiv.org/abs/2601.05175)  
 **Code**: [https://ivul-kaust.github.io/projects/videoauto-r1](https://ivul-kaust.github.io/projects/videoauto-r1)  
 **Area**: Video Understanding / LLM Reasoning  
-**Keywords**: Video Reasoning, Adaptive Thinking, Chain-of-Thought, Reinforcement Learning, Inference Efficiency
+**Keywords**: Video Reasoning, Adaptive Thinking, Chain-of-Thought, Reinforcement Learning, Inference Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/](https://en.papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/)  
 
 ## TL;DR
 Ours proposes VideoAuto-R1, a video understanding framework for "on-demand reasoning": it adopts an "answer once, think once, answer twice" (answer→think→answer) paradigm during training, and during inference, it decides whether to trigger CoT reasoning based on the confidence of the first answer. It maintains SOTA accuracy while compressing the average response length from 149 to 44 tokens (approx. 3.3x compression).

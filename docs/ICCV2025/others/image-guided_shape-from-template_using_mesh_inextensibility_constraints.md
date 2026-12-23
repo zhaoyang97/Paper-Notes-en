@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: ba4f3382c01a7922
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/image-guided_shape-from-template_using_mesh_inextensibility_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/image-guided_shape-from-template_using_mesh_inextensibility_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image-Guided Shape-from-Template Using Mesh Inextensibility Constraints
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22699](https://arxiv.org/abs/2507.22699)  
 **Area**: Others  
-**Keywords**: Shape-from-Template, 3D Reconstruction, Differentiable Rendering, Mesh Inextensibility, Unsupervised, Deformation Modeling
+**Keywords**: Shape-from-Template, 3D Reconstruction, Differentiable Rendering, Mesh Inextensibility, Unsupervised, Deformation Modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/others/image-guided_shape-from-template_using_mesh_inextensibility_constraints/](https://en.papernotes.org/ICCV2025/others/image-guided_shape-from-template_using_mesh_inextensibility_constraints/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: d56e860a3c27015c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/learning_polyhedral_conformal_sets_for_robust_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/learning_polyhedral_conformal_sets_for_robust_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Polyhedral Conformal Sets for Robust Optimization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.08506](https://arxiv.org/abs/2605.08506)  
 **OpenReview**: [https://openreview.net/forum?id=eeozf66KYf](https://openreview.net/forum?id=eeozf66KYf)  
 **Area**: Optimization  
-**Keywords**: robust optimization, conformal prediction, uncertainty sets, decision-focused learning, polyhedral calibration
+**Keywords**: robust optimization, conformal prediction, uncertainty sets, decision-focused learning, polyhedral calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/learning_polyhedral_conformal_sets_for_robust_optimization/](https://en.papernotes.org/NeurIPS2026/optimization/learning_polyhedral_conformal_sets_for_robust_optimization/)  
 
 ## TL;DR
 Addressing the severe over-conservativeness caused by task-agnostic uncertainty sets in robust optimization, this paper proposes a decision-aware conformal framework that learns polyhedral set geometry directly tailored to downstream worst-case loss, restoring finite-sample coverage validity through independent post-selection recalibration.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a3c8b0a89463f46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/neurips_should_lead_scientific_consensus_on_ai_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/neurips_should_lead_scientific_consensus_on_ai_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeurIPS Should Lead Scientific Consensus on AI Policy
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00075](https://arxiv.org/abs/2510.00075)  
 **Code**: None (Position Paper)  
 **Area**: AI Policy / AI Governance
-**Keywords**: Scientific Consensus, AI Policy, IPCC Model, NeurIPS, Evidence-Based Policy
+**Keywords**: Scientific Consensus, AI Policy, IPCC Model, NeurIPS, Evidence-Based Policy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/neurips_should_lead_scientific_consensus_on_ai_policy/](https://en.papernotes.org/NeurIPS2025/recommender/neurips_should_lead_scientific_consensus_on_ai_policy/)  
 
 ## TL;DR
 

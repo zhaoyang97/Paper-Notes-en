@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d42a23a29aad073
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Diffusion Models for Joint Trajectory Prediction and Controllable Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.00766](https://arxiv.org/abs/2408.00766)  
 **Code**: [https://yixiaowang7.github.io/OptTrajDiff_Page/](https://yixiaowang7.github.io/OptTrajDiff_Page/) (with project page)  
 **Area**: Autonomous Driving  
-**Keywords**: Diffusion Models, Trajectory Prediction, Controllable Generation, Computational Efficiency, Joint Prediction
+**Keywords**: Diffusion Models, Trajectory Prediction, Controllable Generation, Computational Efficiency, Joint Prediction  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/](https://en.papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)  
 
 ## TL;DR
 

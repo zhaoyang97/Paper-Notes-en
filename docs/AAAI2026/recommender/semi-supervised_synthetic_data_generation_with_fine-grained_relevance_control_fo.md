@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39f5a55aacd3ae20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/semi-supervised_synthetic_data_generation_with_fine-grained_relevance_control_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/semi-supervised_synthetic_data_generation_with_fine-grained_relevance_control_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Supervised Synthetic Data Generation with Fine-Grained Relevance Control for Short Video Search Relevance Modeling
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.16717](https://arxiv.org/abs/2509.16717)  
 **Code**: None  
 **Area**: Recommender Systems / Search Relevance
-**Keywords**: Synthetic Data, Fine-Grained Relevance, Short Video Search, Semi-Supervised Learning, Embedding Model
+**Keywords**: Synthetic Data, Fine-Grained Relevance, Short Video Search, Semi-Supervised Learning, Embedding Model  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/semi-supervised_synthetic_data_generation_with_fine-grained_relevance_control_fo/](https://en.papernotes.org/AAAI2026/recommender/semi-supervised_synthetic_data_generation_with_fine-grained_relevance_control_fo/)  
 
 ## TL;DR
 

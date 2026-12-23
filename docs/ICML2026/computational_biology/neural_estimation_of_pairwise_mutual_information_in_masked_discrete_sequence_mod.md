@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc7db753e4f3a90a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Estimation of Pairwise Mutual Information in Masked Discrete Sequence Models
 
 **Conference**: ICML2026  
 **arXiv**: [2605.20187](https://arxiv.org/abs/2605.20187)  
 **Code**: TBD  
 **Area**: Computational Biology  
-**Keywords**: Masked diffusion models, mutual information, parallel sampling, ESM-C, Sudoku
+**Keywords**: Masked diffusion models, mutual information, parallel sampling, ESM-C, Sudoku  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/](https://en.papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/)  
 
 ## TL;DR
 Starting from the hidden states of a pre-trained masked diffusion model (MDM), this paper trains a lightweight "mutual information predictor head" to output the full conditional mutual information matrix between all token pairs in a single forward pass. By selecting "conditionally independent" token subsets for parallel decoding based on this matrix, it reduces inference NFE by 3-5x on Sudoku and proteins (ESM-C) while maintaining or even exceeding sequential decoding quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e3ae00983de355c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Induce, Align, Predict: Zero-Shot Stance Detection via Cognitive Inductive Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.13470](https://arxiv.org/abs/2506.13470)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: zero-shot stance detection, cognitive schema, first-order logic, graph kernel, low-resource
+**Keywords**: zero-shot stance detection, cognitive schema, first-order logic, graph kernel, low-resource  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/](https://en.papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8c4a4d679dd1669
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/active_exploring_like_a_pigeon_reinforcing_spatial_reasoning_via_agentic_vision-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/active_exploring_like_a_pigeon_reinforcing_spatial_reasoning_via_agentic_vision-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Exploring like a Pigeon: Reinforcing Spatial Reasoning via Agentic Vision-Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d8c4a4d679dd1669
 **Code**: https://github.com/dw-dengwei/active-spatial-reasoning.git  
 **Area**: Multimodal VLM / Spatial Reasoning  
 **Keywords**: Active Visual Exploration, Spatial Reasoning, Dynamic Cognitive Map, Spatial Assertion Code, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/active_exploring_like_a_pigeon_reinforcing_spatial_reasoning_via_agentic_vision-/](https://en.papernotes.org/ICML2026/vlm_reasoning/active_exploring_like_a_pigeon_reinforcing_spatial_reasoning_via_agentic_vision-/)  
 
 ## TL;DR
 This work transforms VLM spatial reasoning from a "passive observation" approach into an agentic workflow that actively selects views based on questions, updates a cognitive map, and verifies reasoning using executable spatial assertions. By fine-tuning Qwen2.5-VL-3B with dense rewards, it achieves 80.5% overall accuracy on MindCube-Tiny, specifically improving the Rotation subset to 85.0%.

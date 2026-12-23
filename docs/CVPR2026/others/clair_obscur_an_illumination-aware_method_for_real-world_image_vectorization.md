@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3cc2fef4f861074c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/clair_obscur_an_illumination-aware_method_for_real-world_image_vectorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/clair_obscur_an_illumination-aware_method_for_real-world_image_vectorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clair Obscur: an Illumination-Aware Method for Real-World Image Vectorization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Clair_Obscur_an_Illumination-Aware_Method_for_Real-World_Image_Vectorization_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Image Vectorization / Intrinsic Image Decomposition / Differentiable Rendering  
-**Keywords**: Image Vectorization, SVG, Intrinsic Decomposition, Illumination-Aware, Differentiable Rendering
+**Keywords**: Image Vectorization, SVG, Intrinsic Decomposition, Illumination-Aware, Differentiable Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/others/clair_obscur_an_illumination-aware_method_for_real-world_image_vectorization/](https://en.papernotes.org/CVPR2026/others/clair_obscur_an_illumination-aware_method_for_real-world_image_vectorization/)  
 
 ## TL;DR
 COVec introduces the artistic concept of "Clair-Obscur" into image vectorization, performing intrinsic image decomposition in the vector domain for the first time. It decomposes a real photograph into three semantically coherent SVG layers—albedo, shade, and light—via region-level semantic binarization initialization and a two-stage differentiable rendering optimization. This achieves high fidelity with minimal layers, ensuring the resulting SVGs are truly editable.

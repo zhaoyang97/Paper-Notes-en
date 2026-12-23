@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 866dabcd8c4e2212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Diffusion Samplers and Bridges: Off-Policy Algorithms and Applications in Latent Spaces
 
 **Conference**: ICML2026  
 **arXiv**: [2602.05961](https://arxiv.org/abs/2602.05961)  
 **Code**: https://github.com/mmacosha/offpolicy-discrete-diffusion-samplers-and-bridges  
 **Area**: Image Generation / Diffusion Sampling / Discrete Diffusion / Amortized Sampling / off-policy RL  
-**Keywords**: Discrete diffusion samplers, off-policy RL, trajectory balance, Schrödinger bridge, VQ-VAE posterior sampling
+**Keywords**: Discrete diffusion samplers, off-policy RL, trajectory balance, Schrödinger bridge, VQ-VAE posterior sampling  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/](https://en.papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/)  
 
 ## TL;DR
 This work systematically migrates mature off-policy RL training techniques from continuous-space diffusion sampling (replay buffer, importance weighting, MCMC exploration) to discrete diffusion samplers for the first time. It further generalizes these to data-to-energy discrete Schrödinger bridges, significantly mitigating mode collapse on multi-modal distributions like Ising/Potts and discretized GMMs. Finally, it demonstrates data-free conditional image generation (posterior sampling) within the discrete latent space of VQ-VAEs.

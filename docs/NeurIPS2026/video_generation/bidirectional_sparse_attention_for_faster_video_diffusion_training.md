@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: ce20f8ce8e540640
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Sparse Attention for Faster Video Diffusion Training
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.01085](https://arxiv.org/abs/2509.01085)  
 **Area**: Video Generation  
-**Keywords**: Bidirectional Sparse Attention / Video Diffusion Transformers / DiT Training Acceleration / Dynamic Statistical Threshold / Query Pruning
+**Keywords**: Bidirectional Sparse Attention / Video Diffusion Transformers / DiT Training Acceleration / Dynamic Statistical Threshold / Query Pruning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/](https://en.papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/)  
 
 ## TL;DR
 Addressing the computational bottleneck where full attention accounts for over 90% of training costs in long-sequence Video Diffusion Transformers (DiTs), this paper introduces Bidirectional Sparse Attention (BSA)—the first orthogonally decoupled query-and-KV sparsification framework that prunes redundant spatiotemporal queries and adaptively filters salient KV blocks via score distribution statistics, achieving up to 20× FLOPs reduction and 17.79× faster attention training with zero quality loss.

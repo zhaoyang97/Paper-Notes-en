@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5f310d290a09274
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Time-Scale Invariant Population-Level Neural Representations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.13022](https://arxiv.org/abs/2511.13022)  
 **Code**: None  
 **Area**: Time Series / Neural Signal Foundation Models
-**Keywords**: neural time series, foundation models, time-scale invariance, population-level representations, brain-computer interface
+**Keywords**: neural time series, foundation models, time-scale invariance, population-level representations, brain-computer interface  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations/](https://en.papernotes.org/NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations/)  
 
 ## TL;DR
 

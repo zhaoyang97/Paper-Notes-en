@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab2103db8e1d9903
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatially-Variant Degradation Model for Dataset-free Super-resolution
 
 **Conference**: ECCV 2024  
 **arXiv**: 2407.08252 (https://arxiv.org/abs/2407.08252)  
 **Code**: [https://github.com/shaojieguoECNU/SVDSR](https://github.com/shaojieguoECNU/SVDSR)  
 **Area**: Image Restoration  
-**Keywords**: Blind Image Super-Resolution, Spatially-Variant Degradation, Dataset-Free, Blur Kernel Estimation, Monte Carlo EM
+**Keywords**: Blind Image Super-Resolution, Spatially-Variant Degradation, Dataset-Free, Blur Kernel Estimation, Monte Carlo EM  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/](https://en.papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/)  
 
 ## TL;DR
 

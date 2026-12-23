@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6c0f4dbf560a7bbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # L-DiffER: Single Image Reflection Removal with Language-Based Diffusion Model
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Image Reflection Removal, Diffusion Models, Language Guidance, Iterative Condition Refinement, Multi-condition Constraint
+**Keywords**: Image Reflection Removal, Diffusion Models, Language Guidance, Iterative Condition Refinement, Multi-condition Constraint  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/](https://en.papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/)  
 
 ## TL;DR
 

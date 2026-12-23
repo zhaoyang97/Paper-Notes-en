@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be8187e73a456a36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flatness-Aware Stochastic Gradient Langevin Dynamics
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.02174](https://arxiv.org/abs/2510.02174)  
 **Code**: https://github.com/youngsikhwang/Flatness-aware-SGLD (Available)  
 **Area**: Safety  
-**Keywords**: SGLD, Flat Minima, Hessian-trace Regularization, Gibbs Distribution, Random Weight Perturbation
+**Keywords**: SGLD, Flat Minima, Hessian-trace Regularization, Gibbs Distribution, Random Weight Perturbation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/](https://en.papernotes.org/ICML2026/llm_safety/flatness-aware_stochastic_gradient_langevin_dynamics/)  
 
 ## TL;DR
 This paper proposes fSGLD: it replaces the parameter $\theta$ at the gradient step in standard SGLD with a Gaussian-perturbed $\theta+\epsilon$, and strictly couples the perturbation scale $\sigma$ with the inverse temperature $\beta$ via $\sigma=\beta^{-(1+\eta)/4}$. Without adding any gradient or memory overhead, the algorithm's invariant measure approximates the Gibbs distribution corresponding to the Hessian-trace regularized objective $v(\theta)=u(\theta)+\tfrac{\sigma^2}{2}\mathrm{tr}(H(\theta))$. The authors provide non-asymptotic bounds for Wasserstein-1 distance and excess risk, achieving performance comparable to or better than SAM/ASAM on CIFAR/WebVision/ViT with nearly halved training time.

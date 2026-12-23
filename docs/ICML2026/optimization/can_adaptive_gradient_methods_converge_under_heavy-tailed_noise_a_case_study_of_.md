@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dfecdd02835f956d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Adaptive Gradient Methods Converge under Heavy-Tailed Noise? A Case Study of AdaGrad
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: dfecdd02835f956d
 **Code**: None  
 **Area**: Optimization  
 **Keywords**: Adaptive gradient methods, Heavy-tailed noise, AdaGrad, Non-convex optimization, Convergence rates  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/](https://en.papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/)  
 
 ## TL;DR
 This paper provides the first proof that AdaGrad converges under heavy-tailed noise ($p \in (4/3, 2]$) without any algorithmic modifications. It also establishes an algorithm-dependent lower bound showing that AdaGrad cannot achieve the minimax optimal rate, while proving that AdaGrad-Norm can achieve a faster rate of $O(1/T^{(p-1)/(2p)})$ under the assumption of a bounded objective function.

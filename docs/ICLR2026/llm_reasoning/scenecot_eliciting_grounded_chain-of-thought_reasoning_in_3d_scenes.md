@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78017637a9b86cc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/scenecot_eliciting_grounded_chain-of-thought_reasoning_in_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/scenecot_eliciting_grounded_chain-of-thought_reasoning_in_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneCOT: Eliciting Grounded Chain-of-Thought Reasoning in 3D Scenes
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.16714](https://arxiv.org/abs/2510.16714)  
 **Code**: Yes (provided on project page)  
 **Area**: LLM Reasoning  
-**Keywords**: 3D reasoning, chain-of-thought, grounded QA, 3D-LLM, scene understanding
+**Keywords**: 3D reasoning, chain-of-thought, grounded QA, 3D-LLM, scene understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/scenecot_eliciting_grounded_chain-of-thought_reasoning_in_3d_scenes/](https://en.papernotes.org/ICLR2026/llm_reasoning/scenecot_eliciting_grounded_chain-of-thought_reasoning_in_3d_scenes/)  
 
 ## TL;DR
 Ours proposes SceneCOT, the first framework to introduce Chain-of-Thought reasoning into 3D scene understanding. By employing a four-stage reasoning pipeline (task recognition → region localization → entity grounding → grounded reasoning), it explicitly associates intermediate reasoning steps with visual grounding, achieving 34.7% Good Coherence on Beacon3D (over 70% higher than the strongest baseline's 20.4%).

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ff8434a2b96979cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # When to Lock Attention: Training-Free KV Control in Video Diffusion
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.09657](https://arxiv.org/abs/2603.09657)  
 **Code**: To be confirmed  
 **Area**: Video Generation  
-**Keywords**: video editing, KV cache, training-free, diffusion hallucination detection, classifier-free guidance, DiT
+**Keywords**: video editing, KV cache, training-free, diffusion hallucination detection, classifier-free guidance, DiT  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/](https://en.papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/)  
 
 ## TL;DR
 Proposes KV-Lock, a training-free video editing framework based on diffusion hallucination detection. It dynamically schedules the KV cache fusion ratio and the CFG guidance scale to preserve background consistency while enhancing foreground generation quality.

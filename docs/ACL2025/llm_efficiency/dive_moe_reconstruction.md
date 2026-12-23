@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c7885d314128717
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/dive_moe_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/dive_moe_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIVE into MoE: Diversity-Enhanced Reconstruction of Large Language Models from Dense into Mixture-of-Experts
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.09351](https://arxiv.org/abs/2506.09351)  
 **Code**: [https://github.com/yuchenblah/DIVE](https://github.com/yuchenblah/DIVE)  
 **Area**: LLM Efficiency  
-**Keywords**: Mixture-of-Experts, Structured Pruning, Dense-to-MoE Conversion, Expert Diversity, Domain Affinity Mining
+**Keywords**: Mixture-of-Experts, Structured Pruning, Dense-to-MoE Conversion, Expert Diversity, Domain Affinity Mining  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/dive_moe_reconstruction/](https://en.papernotes.org/ACL2025/llm_efficiency/dive_moe_reconstruction/)  
 
 ## TL;DR
 This paper proposes DIVE, a method to reconstruct dense LLMs into MoE architectures. The core insight is that calibration datasets from different domains lead structured pruning to produce distinct pruning candidates, which can be leveraged to build domain-specific experts. Combined with an efficient two-stage retraining strategy (dense router training + sparse expert LoRA training), DIVE outperforms existing pruning and MoE reconstruction methods while updating less than 1% of the parameters.

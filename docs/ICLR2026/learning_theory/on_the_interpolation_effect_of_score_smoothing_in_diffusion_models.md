@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d731f4c589848c7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Interpolation Effect of Score Smoothing in Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d731f4c589848c7c
 **Code**: https://github.com/google-research/diffusion-score-smoothing  
 **Area**: Learning Theory / Diffusion Models  
 **Keywords**: Score Smoothing, Diffusion Models, Memorization, Generalization Mechanism, Denoising Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models/](https://en.papernotes.org/ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models/)  
 
 ## TL;DR
 This paper demonstrates through analytical derivations and numerical experiments that diffusion models can "create" new samples not present in the training set because neural networks learn a **smoothed version** of the empirical score function (ESF). This smoothing directly drives denoising trajectories to generate samples that interpolate between training data points, thereby avoiding the memorization inevitably caused by an exact ESF.

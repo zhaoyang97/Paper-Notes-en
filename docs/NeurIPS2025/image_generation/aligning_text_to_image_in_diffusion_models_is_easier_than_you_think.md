@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad93712f592d5eeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Text to Image in Diffusion Models is Easier Than You Think
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.08250](https://arxiv.org/abs/2503.08250)  
 **Code**: [https://softrepa.github.io/](https://softrepa.github.io/) (project page)  
 **Area**: Diffusion Models / Text-Image Alignment
-**Keywords**: SoftREPA, Contrastive Learning, Soft Token, Text-Image Alignment, Mutual Information
+**Keywords**: SoftREPA, Contrastive Learning, Soft Token, Text-Image Alignment, Mutual Information  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/](https://en.papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/)  
 
 ## TL;DR
 This paper proposes SoftREPA — a lightweight contrastive fine-tuning strategy that introduces learnable soft text tokens (fewer than 1M parameters) to perform contrastive learning on frozen pretrained T2I diffusion models, explicitly maximizing mutual information between text and image representations. SoftREPA significantly improves text-image alignment on SD1.5/SDXL/SD3 and generalizes to both image generation and image editing tasks.

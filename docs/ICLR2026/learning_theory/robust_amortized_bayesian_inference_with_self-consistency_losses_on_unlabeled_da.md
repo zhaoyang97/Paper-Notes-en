@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b874280f653f9a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Amortized Bayesian Inference with Self-Consistency Losses on Unlabeled Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E1dANKwo4I](https://openreview.net/forum?id=E1dANKwo4I)  
 **Code**: https://github.com/bayesflow-org/self-consistency-real  
 **Area**: Learning Theory / Amortized Bayesian Inference / Simulation-Based Inference  
-**Keywords**: Amortized Bayesian Inference, Self-Consistency Loss, Semi-supervised, Robustness to Model Mismatch, Strictly Proper Loss
+**Keywords**: Amortized Bayesian Inference, Self-Consistency Loss, Semi-supervised, Robustness to Model Mismatch, Strictly Proper Loss  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/](https://en.papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/)  
 
 ## TL;DR
 To address the catastrophic failure of Amortized Bayesian Inference (ABI) on real observations not covered by training simulations, this paper reformulates Bayesian self-consistency (the marginal likelihood identity of Bayes' rule) into a strictly proper loss that does not require ground-truth parameter labels. This allows semi-supervised training on **unlabeled real data**, where only 4 unlabeled samples can yield accurate, unbiased posteriors even far from the training distribution.

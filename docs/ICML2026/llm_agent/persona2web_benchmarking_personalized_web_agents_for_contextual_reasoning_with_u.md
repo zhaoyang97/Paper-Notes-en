@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bb126bf54200e63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persona2Web: Benchmarking Personalized Web Agents for Contextual Reasoning with User History
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.17003](https://arxiv.org/abs/2602.17003)  
 **Code**: To be released (marked as [CODE] in the paper)  
 **Area**: LLM Agent / Web Agent / Personalized Benchmark  
-**Keywords**: Personalized web agent, user history, ambiguous query, clarify-to-personalize, reasoning-aware evaluation
+**Keywords**: Personalized web agent, user history, ambiguous query, clarify-to-personalize, reasoning-aware evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/](https://en.papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/)  
 
 ## TL;DR
 This paper proposes Persona2Web, the first open-web benchmark for personalized web agents. It utilizes "implicit user history + three levels of ambiguous queries + reasoning-aware scoring" to compel agents to infer user preferences from browsing records to disambiguate queries. Evaluations of five mainstream models, including GPT-4.1 and o3, reveal that the success rate for Level 2 queries is only 13% even when history is provided, highlighting a significant lack of true personalization in current web agents.

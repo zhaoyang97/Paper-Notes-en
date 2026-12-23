@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8031ec3becc5ddbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Human Interaction Motions in Scenes with Text Control
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.10685](https://arxiv.org/abs/2404.10685)  
 **Code**: [Yes](https://research.nvidia.com/labs/toronto-ai/tesmo)  
 **Area**: Image Generation / Human Motion Generation  
-**Keywords**: Scene-aware motion generation, text control, diffusion models, human-scene interaction, navigation and interaction
+**Keywords**: Scene-aware motion generation, text control, diffusion models, human-scene interaction, navigation and interaction  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/](https://en.papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)  
 
 ## TL;DR
 

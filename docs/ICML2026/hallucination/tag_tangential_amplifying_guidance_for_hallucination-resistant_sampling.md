@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc8bbf25cbc91534
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAG: Tangential Amplifying Guidance for Hallucination-Resistant Sampling
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.04533](https://arxiv.org/abs/2510.04533)  
 **Code**: Available (provided as a Project Page in the paper)  
 **Area**: Hallucination Detection  
-**Keywords**: Tangential Amplification, Inference-time Guidance, Geometry-aware Sampling, Hallucination Suppression, CFG Enhancement
+**Keywords**: Tangential Amplification, Inference-time Guidance, Geometry-aware Sampling, Hallucination Suppression, CFG Enhancement  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/](https://en.papernotes.org/ICML2026/hallucination/tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/)  
 
 ## TL;DR
 TAG decomposes each diffusion update step into "radial + tangential" components along the direction of the current latent variable. By applying an amplification factor $\eta \ge 1$ solely to the tangential component, it is proved via first-order Taylor expansion that this is equivalent to monotonically increasing the log-likelihood gain. This pulls samples toward high-density regions of the data manifold, mitigating semantic hallucinations in diffusion models with almost zero extra computational cost.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4948ff77beab9c4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/ataat_adaptive_threat-aware_adversarial_tuning_framework_against_backdoor_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/ataat_adaptive_threat-aware_adversarial_tuning_framework_against_backdoor_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATAAT: Adaptive Threat-Aware Adversarial Tuning Framework against Backdoor Attacks on Vision-Language-Action Models
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 4948ff77beab9c4a
 **Code**: None  
 **Area**: AI Security / Embodied AI / Backdoor Attack  
 **Keywords**: VLA Backdoor, Gradient Interference, Orthogonal Decoupling, Dormant Neurons, Semantic Trigger  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/ataat_adaptive_threat-aware_adversarial_tuning_framework_against_backdoor_attack/](https://en.papernotes.org/ACL2026/llm_safety/ataat_adaptive_threat-aware_adversarial_tuning_framework_against_backdoor_attack/)  
 
 ## TL;DR
 ATAAT systematically reveals that the root cause of VLA backdoor injection difficulty is "Gradient Interference" (where benign and backdoor gradient directions cancel out, with a long-term negative correlation of ~ -0.4). By utilizing two complementary paths—implicit orthogonal perturbation (data poisoning) and dormant neuron anchoring (white-box fine-tuning)—it pushes the Target Attack Success Rate (TASR) to 80%+, while maintaining nearly normal benign Success Rate (SR).

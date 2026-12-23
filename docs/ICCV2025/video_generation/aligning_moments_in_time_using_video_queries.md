@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d8ef49f0d44679f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Moments in Time using Video Queries
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.15439](https://arxiv.org/abs/2508.15439)  
 **Code**: [GitHub](https://github.com/vl2g/MATR)  
 **Area**: Video Generation
-**Keywords**: Video Moment Retrieval, Video Query, Sequence Alignment, Self-Supervised Pretraining, Transformer
+**Keywords**: Video Moment Retrieval, Video Query, Sequence Alignment, Self-Supervised Pretraining, Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/](https://en.papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/)  
 
 ## TL;DR
 This paper proposes MATR (Moment Alignment TRansformer), which conditions target video representations on query video features via dual-stage sequence alignment (soft-DTW), enabling video-to-video moment retrieval (Vid2VidMR). A self-supervised pretraining strategy is designed accordingly, achieving +13.1% R@1 and +8.1% mIoU on ActivityNet-VRL.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: da0bd3d234766cd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/hypershap_shapley_values_and_interactions_for_explaining_hyperparameter_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/hypershap_shapley_values_and_interactions_for_explaining_hyperparameter_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperSHAP: Shapley Values and Interactions for Explaining Hyperparameter Optimization
 
 **Conference**: AAAI 2026  
 **arXiv**: [2502.01276](https://arxiv.org/abs/2502.01276)  
 **Code**: [GitHub](https://github.com/automl/HyperSHAP)  
 **Area**: Explainable AI / Automated Machine Learning  
-**Keywords**: Hyperparameter Optimization, Shapley Values, Explainability, Game Theory, Hyperparameter Importance
+**Keywords**: Hyperparameter Optimization, Shapley Values, Explainability, Game Theory, Hyperparameter Importance  
+**Web**: [https://en.papernotes.org/AAAI2026/others/hypershap_shapley_values_and_interactions_for_explaining_hyperparameter_optimiza/](https://en.papernotes.org/AAAI2026/others/hypershap_shapley_values_and_interactions_for_explaining_hyperparameter_optimiza/)  
 
 ## TL;DR
 

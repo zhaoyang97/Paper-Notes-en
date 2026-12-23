@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65f7853f92380a42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # R-HORIZON: How Far Can Your Large Reasoning Model Really Go in Breadth and Depth?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRB1bYErbL](https://openreview.net/forum?id=rRB1bYErbL)  
 **Code**: https://github.com/meituan-longcat/R-HORIZON  
 **Area**: LLM Reasoning  
-**Keywords**: Long-range reasoning, query composition, reasoning benchmark, RLVR, effective reasoning length
+**Keywords**: Long-range reasoning, query composition, reasoning benchmark, RLVR, effective reasoning length  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/](https://en.papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/)  
 
 ## TL;DR
 This paper introduces R-HORIZON: by chaining independent problems through "answer dependency" into a strictly sequential long-range chain, the authors create a benchmark that stresses current state-of-the-art reasoning models. Furthermore, feeding these composed data into RLVR training significantly improves multi-problem solving capabilities and even boosts single-problem performance (AIME2024 +7.5).

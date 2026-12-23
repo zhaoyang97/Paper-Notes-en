@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 265073ceda7e2884
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracking and Segmenting Anything in Any Modality
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19475](https://arxiv.org/abs/2511.19475)  
 **Code**: Available  
 **Area**: Segmentation / Video Understanding
-**Keywords**: Unified tracking and segmentation, any modality, mixture of experts, multi-task learning, generalist model
+**Keywords**: Unified tracking and segmentation, any modality, mixture of experts, multi-task learning, generalist model  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/](https://en.papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/)  
 
 ## TL;DR
 SATA proposes a unified tracking and segmentation framework that models cross-modal shared and modality-specific knowledge via a Decoupled Mixture-of-Experts (DeMoE) mechanism, and introduces a Task-aware Multi-Object Tracking (TaMOT) pipeline to unify the output format across all tasks, demonstrating superior performance across 18 tracking and segmentation benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b45dcc9725c350a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/scaling_equitable_reflection_assessment_in_education_via_large_language_models_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/scaling_equitable_reflection_assessment_in_education_via_large_language_models_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Equitable Reflection Assessment in Education via Large Language Models and Role-Based Feedback Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11772](https://arxiv.org/abs/2511.11772)  
 **Code**: [GitHub](https://github.com/CharlieChenyuZhang/equitable-reflection-assessment)  
 **Area**: Education AI / LLM Applications
-**Keywords**: Multi-Agent Systems, Formative Feedback, Automated Scoring, Fairness, Metacognition
+**Keywords**: Multi-Agent Systems, Formative Feedback, Automated Scoring, Fairness, Metacognition  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/scaling_equitable_reflection_assessment_in_education_via_large_language_models_a/](https://en.papernotes.org/AAAI2026/llm_nlp/scaling_equitable_reflection_assessment_in_education_via_large_language_models_a/)  
 
 ## TL;DR
 

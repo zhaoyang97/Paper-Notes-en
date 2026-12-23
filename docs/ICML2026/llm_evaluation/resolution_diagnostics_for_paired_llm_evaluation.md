@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5deb5f10f5fa8fff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resolution Diagnostics for Paired LLM Evaluation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30315](https://arxiv.org/abs/2605.30315)  
 **Code**: https://github.com/akotawala10/llm-power  
 **Area**: LLM Evaluation / Hypothesis Testing / Leaderboard Statistics  
-**Keywords**: Paired Testing, McNemar, Resolution Ratio, Minimum Detectable Effect, Leaderboard Multiple Comparisons
+**Keywords**: Paired Testing, McNemar, Resolution Ratio, Minimum Detectable Effect, Leaderboard Multiple Comparisons  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/](https://en.papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/)  
 
 ## TL;DR
 This paper treats the "Model A is 0.X pp higher than B" rankings on LLM leaderboards as a paired hypothesis testing problem. By inverting the level-$\alpha$ / power-$(1-\beta)$ test, it defines the "Resolution Ratio" $q=N/N^\star$. The authors prove that the common shortcut of multiplying the single-arm Cohen-$h$ formula by $(1-\rho)$ systematically underestimates the required sample size by half under small effects. Empirical results show that 11/40 pairs on the Open LLM Leaderboard v1 and 4/9 adjacent pairs in the MMLU-Pro top-10 are fundamentally "unresolvable" at $(\alpha, 1-\beta) = (0.05, 0.8)$. This number increases to 6/9 after accounting for multiple comparisons, real-world subject clustering, and anytime-validity.

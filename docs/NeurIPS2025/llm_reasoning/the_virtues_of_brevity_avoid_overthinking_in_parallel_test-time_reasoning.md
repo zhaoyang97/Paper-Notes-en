@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb167ba1a0d4d98e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_virtues_of_brevity_avoid_overthinking_in_parallel_test-time_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_virtues_of_brevity_avoid_overthinking_in_parallel_test-time_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Virtues of Brevity: Avoid Overthinking in Parallel Test-Time Reasoning
 
 **Conference**: NeurIPS 2025 Workshop on Efficient Reasoning  
 **arXiv**: [2510.21067](https://arxiv.org/abs/2510.21067)  
 **Code**: None  
 **Area**: LLM Reasoning / Test-Time Compute  
-**Keywords**: Overthinking, Shortest-Answer Heuristic, Best-of-N, Self-Consistency, Reasoning Models
+**Keywords**: Overthinking, Shortest-Answer Heuristic, Best-of-N, Self-Consistency, Reasoning Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_virtues_of_brevity_avoid_overthinking_in_parallel_test-time_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_virtues_of_brevity_avoid_overthinking_in_parallel_test-time_reasoning/)  
 
 ## TL;DR
 

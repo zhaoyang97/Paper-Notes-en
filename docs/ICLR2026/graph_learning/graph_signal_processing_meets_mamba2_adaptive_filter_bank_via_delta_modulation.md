@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1b391dcc714172b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Signal Processing Meets Mamba2: Adaptive Filter Bank via Delta Modulation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1b391dcc714172b8
 **Code**: To be confirmed  
 **Area**: Graph Signal Processing / State Space Models / Efficient Sequence Modeling  
 **Keywords**: Mamba2, Graph Signal Processing, Filter Bank, Delta Modulation, Expert Routing, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/](https://en.papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/)  
 
 ## TL;DR
 This paper reinterprets the multi-head recursion of Mamba2 as a graph filter bank on a line graph. It proposes HADES, a hierarchical structure of "shared low-pass filters + expert high-pass filters" via spectral residual-based delta modulation, achieving or exceeding Mamba2 performance with only 58.9% of the parameters.

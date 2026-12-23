@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e940d784bc196c7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/fsfm_a_generalizable_face_security_foundation_model_via_self-supervised_facial_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/fsfm_a_generalizable_face_security_foundation_model_via_self-supervised_facial_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSFM: A Generalizable Face Security Foundation Model via Self-Supervised Facial Representation Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12032](https://arxiv.org/abs/2412.12032)  
 **Code**: [https://fsfm-3c.github.io](https://fsfm-3c.github.io)  
 **Area**: Human Understanding  
-**Keywords**: Face Security, Self-Supervised Pre-training, Masked Image Modeling, Instance Discrimination, Foundation Model
+**Keywords**: Face Security, Self-Supervised Pre-training, Masked Image Modeling, Instance Discrimination, Foundation Model  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/fsfm_a_generalizable_face_security_foundation_model_via_self-supervised_facial_r/](https://en.papernotes.org/CVPR2025/human_understanding/fsfm_a_generalizable_face_security_foundation_model_via_self-supervised_facial_r/)  
 
 ## TL;DR
 FSFM proposes the first self-supervised pre-training framework specialized for face security tasks. By employing the CRFR-P facial masking strategy coupled with a dual-task collaborative learning of MIM/ID, it learns "3C" representations of real faces (intra-region consistency, inter-region coherence, and local-to-global correspondence). It surpasses task-specific SOTA methods across three major tasks: Deepfake Detection, Face Anti-Spoofing, and Diffusion Forgery Detection.

@@ -14,6 +14,9 @@ date: 2026-10-27
 content_hash: c97ac55589e4a2c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Offloading Score: Measuring AI Reliance through Counterfactual Workflows
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: c97ac55589e4a2c6
 **OpenReview**: [https://openreview.net/forum?id=TT3ACb02l4](https://openreview.net/forum?id=TT3ACb02l4)  
 **Code**: [https://github.com/SALT-NLP/offloading-score](https://github.com/SALT-NLP/offloading-score)  
 **Area**: Causal Inference  
-**Keywords**: AI reliance measurement, cognitive offloading, counterfactual workflows, human-AI collaboration, code understanding
+**Keywords**: AI reliance measurement, cognitive offloading, counterfactual workflows, human-AI collaboration, code understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows/](https://en.papernotes.org/NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows/)  
 
 ## TL;DR
 By reconstructing human-only counterfactual workflows to estimate steps saved through AI assistance, this work introduces Offloading Score, a process-oriented reliance metric that quantifies cognitive offloading and empirically benchmarks overreliance boundaries.

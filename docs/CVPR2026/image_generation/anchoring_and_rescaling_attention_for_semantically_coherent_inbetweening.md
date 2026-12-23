@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8f37f4f4edb877f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/anchoring_and_rescaling_attention_for_semantically_coherent_inbetweening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/anchoring_and_rescaling_attention_for_semantically_coherent_inbetweening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchoring and Rescaling Attention for Semantically Coherent Inbetweening
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17651](https://arxiv.org/abs/2603.17651)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: Generative Frame Inbetweening, Attention Anchoring, Temporal RoPE Rescaling, Keyframe Guidance, Video Diffusion Models
+**Keywords**: Generative Frame Inbetweening, Attention Anchoring, Temporal RoPE Rescaling, Keyframe Guidance, Video Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/anchoring_and_rescaling_attention_for_semantically_coherent_inbetweening/](https://en.papernotes.org/CVPR2026/image_generation/anchoring_and_rescaling_attention_for_semantically_coherent_inbetweening/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 180eca42ee05a5be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Static Inference to Dynamic Interaction: A Survey of Streaming Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.04592](https://arxiv.org/abs/2603.04592)  
 **Code**: [GitHub](https://github.com/EIT-NLP/Awesome-Streaming-LLMs)  
 **Area**: LLM Systems / Streaming Inference  
-**Keywords**: Streaming LLMs, Real-time Interaction, Incremental Encoding, Full-duplex, Speculative Decoding
+**Keywords**: Streaming LLMs, Real-time Interaction, Incremental Encoding, Full-duplex, Speculative Decoding  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/](https://en.papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/)  
 
 ## TL;DR
 

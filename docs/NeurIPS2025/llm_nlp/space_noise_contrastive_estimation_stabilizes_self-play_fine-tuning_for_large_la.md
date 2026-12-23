@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a92553a05fbd635d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/space_noise_contrastive_estimation_stabilizes_self-play_fine-tuning_for_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/space_noise_contrastive_estimation_stabilizes_self-play_fine-tuning_for_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPACE: Noise Contrastive Estimation Stabilizes Self-Play Fine-Tuning for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.07175](https://arxiv.org/abs/2512.07175)  
 **Code**: Not released  
 **Area**: LLM/NLP
-**Keywords**: self-play fine-tuning, noise contrastive estimation, LLM alignment, distribution matching, iterative optimization
+**Keywords**: self-play fine-tuning, noise contrastive estimation, LLM alignment, distribution matching, iterative optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/space_noise_contrastive_estimation_stabilizes_self-play_fine-tuning_for_large_la/](https://en.papernotes.org/NeurIPS2025/llm_nlp/space_noise_contrastive_estimation_stabilizes_self-play_fine-tuning_for_large_la/)  
 
 ## TL;DR
 

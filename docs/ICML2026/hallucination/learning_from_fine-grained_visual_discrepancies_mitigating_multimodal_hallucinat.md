@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ab89afdc2d96ede
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Fine-Grained Visual Discrepancies: Mitigating Multimodal Hallucinations via In-Context Visual Contrastive Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31312](https://arxiv.org/abs/2605.31312)  
 **Code**: https://github.com/OPPO-Mente-Lab/IC-VCO (Available)  
 **Area**: Hallucination Detection  
-**Keywords**: Multimodal Hallucination, Preference Optimization, Visual Contrast, DPO, Hard Negatives
+**Keywords**: Multimodal Hallucination, Preference Optimization, Visual Contrast, DPO, Hard Negatives  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/](https://en.papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/)  
 
 ## TL;DR
 By concatenating the original image and a contrastive negative image into a shared multi-image context and using anchor instructions to specify which image to observe, the partition functions of visual-preference DPO are automatically aligned to produce a theoretically consistent contrastive objective. Combined with surgically edited hard negative samples, this significantly reduces multimodal hallucinations in VLMs.

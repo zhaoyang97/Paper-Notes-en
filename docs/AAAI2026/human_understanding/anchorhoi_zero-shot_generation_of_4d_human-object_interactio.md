@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fba87517c305474e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnchorHOI: Zero-shot Generation of 4D Human-Object Interaction via Anchor-based Prior Distillation
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: fba87517c305474e
 **Code**: None  
 **Area**: Human Understanding  
 **Keywords**: 4D HOI generation, Zero-shot, Anchor prior distillation, NeRF, Video diffusion models  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/](https://en.papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/)  
 
 ## TL;DR
 This paper proposes AnchorHOI, which distills interaction and motion priors from image/video diffusion models via two intermediate bridges—anchor NeRF and anchor keypoints. This achieves zero-shot text-driven 4D human-object interaction (HOI) generation, outperforming existing methods in both static 3D and dynamic 4D HOI generation.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f60ff555281c81e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/learning_temporal_3d_semantic_scene_completion_via_optical_flow_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/learning_temporal_3d_semantic_scene_completion_via_optical_flow_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowScene: Learning Temporal 3D Semantic Scene Completion via Optical Flow Guidance
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 6f60ff555281c81e
 **Authors**: Meng Wang, Fan Wu, Ruihui Li, Yunchuan Qin, Zhuo Tang, Kenli Li (Hunan University)
 **Code**: [https://github.com/willemeng/FlowScene](https://github.com/willemeng/FlowScene)  
 **Area**: Autonomous Driving / 3D Semantic Scene Completion
-**Keywords**: 3D Semantic Scene Completion, Optical Flow Guidance, Temporal Modeling, Occlusion Awareness, Voxel Refinement
+**Keywords**: 3D Semantic Scene Completion, Optical Flow Guidance, Temporal Modeling, Occlusion Awareness, Voxel Refinement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/learning_temporal_3d_semantic_scene_completion_via_optical_flow_guidance/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/learning_temporal_3d_semantic_scene_completion_via_optical_flow_guidance/)  
 
 ## TL;DR
 

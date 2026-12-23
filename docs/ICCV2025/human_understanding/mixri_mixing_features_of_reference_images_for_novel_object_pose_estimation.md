@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e0b2f91b12ea6d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/mixri_mixing_features_of_reference_images_for_novel_object_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/mixri_mixing_features_of_reference_images_for_novel_object_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixRI: Mixing Features of Reference Images for Novel Object Pose Estimation
 
 **Conference**: ICCV 2025
 **arXiv**: [2601.06883](https://arxiv.org/abs/2601.06883)  
 **Code**: [Project Page](https://npucvr.github.io/MixRI/)  
 **Area**: Human Understanding
-**Keywords**: Novel Object Pose Estimation, Feature Matching, Multi-View Fusion, Lightweight Network, Edge AI
+**Keywords**: Novel Object Pose Estimation, Feature Matching, Multi-View Fusion, Lightweight Network, Edge AI  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/mixri_mixing_features_of_reference_images_for_novel_object_pose_estimation/](https://en.papernotes.org/ICCV2025/human_understanding/mixri_mixing_features_of_reference_images_for_novel_object_pose_estimation/)  
 
 ## TL;DR
 

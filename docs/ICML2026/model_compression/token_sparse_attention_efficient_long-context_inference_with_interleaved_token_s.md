@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17ef6339775f3451
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/token_sparse_attention_efficient_long-context_inference_with_interleaved_token_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/token_sparse_attention_efficient_long-context_inference_with_interleaved_token_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Sparse Attention: Efficient Long-Context Inference with Interleaved Token Selection
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03216](https://arxiv.org/abs/2602.03216)  
 **Code**: https://github.com/dongwonjo/Token-Sparse-Attention  
 **Area**: Model Compression / Long-Context Inference Acceleration  
-**Keywords**: Sparse attention, prefill acceleration, reversible token selection, FlashAttention compatibility, dynamic sparsity
+**Keywords**: Sparse attention, prefill acceleration, reversible token selection, FlashAttention compatibility, dynamic sparsity  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/token_sparse_attention_efficient_long-context_inference_with_interleaved_token_s/](https://en.papernotes.org/ICML2026/model_compression/token_sparse_attention_efficient_long-context_inference_with_interleaved_token_s/)  
 
 ## TL;DR
 The authors observe that token "importance" fluctuates drastically across layers and heads, making traditional one-time token eviction an irreversible early decision error. They propose Token Sparse Attention, where each layer and attention head independently selects $L' \ll L$ tokens for dense attention. The output is then scattered back to the original sequence length, coupled with a residual path that allows skipped tokens to be re-evaluated in subsequent layers. This mechanism maintains dynamic layer/head selection while remaining compatible with dense kernels like FlashAttention, achieving ×3.23 attention speedup on 128K context when combined with FlexPrefill with <1% accuracy loss.

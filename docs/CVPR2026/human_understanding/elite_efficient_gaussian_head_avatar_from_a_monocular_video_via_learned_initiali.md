@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 18a5670c8907a8b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/elite_efficient_gaussian_head_avatar_from_a_monocular_video_via_learned_initiali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/elite_efficient_gaussian_head_avatar_from_a_monocular_video_via_learned_initiali/) for clean math rendering, diagrams, and cross-venue search.
+
 # ELITE: Efficient Gaussian Head Avatar from a Monocular Video via Learned Initialization and Test-time Generative Adaptation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 18a5670c8907a8b6
 **Code**: [Project Page](https://kim-youwang.github.io/elite)  
 **Area**: Human Understanding  
 **Keywords**: Gaussian head avatar, monocular video reconstruction, 3D data prior, test-time adaptation, single-step diffusion enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/elite_efficient_gaussian_head_avatar_from_a_monocular_video_via_learned_initiali/](https://en.papernotes.org/CVPR2026/human_understanding/elite_efficient_gaussian_head_avatar_from_a_monocular_video_via_learned_initiali/)  
 
 ## TL;DR
 ELITE synthesizes drivable, photorealistic 2D Gaussian head avatars from casual monocular videos. The core contribution is coupling "feed-forward 3D data prior initialization" with "rendering-guided single-step diffusion enhancement" to make the two types of priors complementary—the former provides fast, identity-preserving initialization, while the latter completes unobserved views and expressions. Ultimately, it outperforms existing methods in image quality and identity preservation while being 60 times faster than 2D generative prior-based methods.

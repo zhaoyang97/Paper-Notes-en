@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d384f75197644a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/occlusionformer_arranging_z-order_for_layout-grounded_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/occlusionformer_arranging_z-order_for_layout-grounded_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OcclusionFormer: Arranging Z-Order for Layout-Grounded Image Generation
 
 **Conference**: ICML2026  
 **arXiv**: [2605.21343](https://arxiv.org/abs/2605.21343)  
 **Code**: https://henghuiding.com/OcclusionFormer/ (Project Page)  
 **Area**: Image Generation / Layout-to-Image / Diffusion Models  
-**Keywords**: Layout-to-Image, Z-order Occlusion, Volume Rendering, Instance Decoupling, DiT
+**Keywords**: Layout-to-Image, Z-order Occlusion, Volume Rendering, Instance Decoupling, DiT  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/occlusionformer_arranging_z-order_for_layout-grounded_image_generation/](https://en.papernotes.org/ICML2026/image_generation/occlusionformer_arranging_z-order_for_layout-grounded_image_generation/)  
 
 ## TL;DR
 Addressing texture entanglement and hierarchical confusion in overlapping regions of layout-to-image generation, the authors construct a large-scale dataset SA-Z with explicit Z-order and amodal annotations. They propose OcclusionFormer, which explicitly models occlusion priority via instance decoupling and volume rendering, and strengthens spatial consistency with a queried alignment loss. Occlusion-aware metrics on the OverLayBench Complex subset and the self-constructed SA-Z Eval significantly outperform strong baselines such as Eligen, Creatilayout, and InstanceAssemble.

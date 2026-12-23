@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 457e2ef31fe423cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/) for clean math rendering, diagrams, and cross-venue search.
+
 # Capability-Based Scaling Trends for LLM-Based Red-Teaming
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.20162](https://arxiv.org/abs/2505.20162)  
 **Code**: [https://github.com/kotekjedi/capability-based-scaling](https://github.com/kotekjedi/capability-based-scaling)  
 **Area**: Human Understanding / AI Safety / LLM Alignment  
-**Keywords**: Red-teaming, Jailbreak Attacks, Capability Scaling, Safety Evaluation, Attack Success Rate
+**Keywords**: Red-teaming, Jailbreak Attacks, Capability Scaling, Safety Evaluation, Attack Success Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/](https://en.papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/)  
 
 ## TL;DR
 Four jailbreak methods were systematically evaluated on over 600 attacker-target LLM pairs. The study found that the Attack Success Rate (ASR) follows a sigmoid scaling law ($R^2=0.83$) relative to the attacker-target capability gap, which can be quantified using the logit-transformed MMLU-Pro scores.

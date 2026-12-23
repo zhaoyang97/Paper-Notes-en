@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7523fd7df37dcdb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving LLM Agent Planning with In-Context Learning via Atomic Fact Augmentation and Lookahead Search
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.09171](https://arxiv.org/abs/2506.09171)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Atomic Facts, Lookahead Search, in-context learning, world model
+**Keywords**: LLM Agent, Atomic Facts, Lookahead Search, in-context learning, world model  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/](https://en.papernotes.org/ICML2025/llm_agent/improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/)  
 
 ## TL;DR
 

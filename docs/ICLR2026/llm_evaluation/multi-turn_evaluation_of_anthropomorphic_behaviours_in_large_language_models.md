@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eabe4b212e63a3fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/multi-turn_evaluation_of_anthropomorphic_behaviours_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/multi-turn_evaluation_of_anthropomorphic_behaviours_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-turn Evaluation of Anthropomorphic Behaviours in Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZAx4c4ZH5Y](https://openreview.net/forum?id=ZAx4c4ZH5Y)  
 **Code**: [https://github.com/google-deepmind/anthro-benchmark](https://github.com/google-deepmind/anthro-benchmark)  
 **Area**: LLM Evaluation / AI Safety / HCI  
-**Keywords**: Anthropomorphism, multi-turn evaluation, user simulation, LLM-as-Judge, construct validity, human subjects validation
+**Keywords**: Anthropomorphism, multi-turn evaluation, user simulation, LLM-as-Judge, construct validity, human subjects validation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/multi-turn_evaluation_of_anthropomorphic_behaviours_in_large_language_models/](https://en.papernotes.org/ICLR2026/llm_evaluation/multi-turn_evaluation_of_anthropomorphic_behaviours_in_large_language_models/)  
 
 ## TL;DR
 This paper introduces **AnthroBench**, a scalable evaluation benchmark that utilizes an LLM to simulate users, automatically executes multi-turn dialogues, and employs multiple LLM judges to annotate 14 types of anthropomorphic behaviors. A human experiment ($N=1101$) demonstrates that these automated behavioral measurements effectively predict human perceptions of AI anthropomorphism. furthermore, over half of the anthropomorphic behaviors first emerge only between turns 2 and 5.

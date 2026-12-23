@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41182a1135173f17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/fairllava_fairness-aware_parameter-efficient_fine-tuning_for_large_vision-langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/fairllava_fairness-aware_parameter-efficient_fine-tuning_for_large_vision-langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # FairLLaVA: Fairness-Aware Parameter-Efficient Fine-Tuning for Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26008](https://arxiv.org/abs/2603.26008)  
 **Code**: [github.com/bhosalems/FairLLaVA](https://github.com/bhosalems/FairLLaVA)  
 **Area**: Multimodal VLM  
-**Keywords**: Fairness, MLLM, Mutual Information, LoRA, Medical Image Analysis
+**Keywords**: Fairness, MLLM, Mutual Information, LoRA, Medical Image Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/fairllava_fairness-aware_parameter-efficient_fine-tuning_for_large_vision-langua/](https://en.papernotes.org/CVPR2026/multimodal_vlm/fairllava_fairness-aware_parameter-efficient_fine-tuning_for_large_vision-langua/)  
 
 ## TL;DR
 

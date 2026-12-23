@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73640aae4db5801c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/multimodal_classification_of_radiation-induced_contrast_enhancements_and_tumor_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/multimodal_classification_of_radiation-induced_contrast_enhancements_and_tumor_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Classification of Radiation-Induced Contrast Enhancements and Tumor Recurrence Using Deep Learning
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.11827](https://arxiv.org/abs/2603.11827)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: glioblastoma, radiation-induced contrast enhancement, tumor recurrence, multimodal classification, 3D ResNet
+**Keywords**: glioblastoma, radiation-induced contrast enhancement, tumor recurrence, multimodal classification, 3D ResNet  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/multimodal_classification_of_radiation-induced_contrast_enhancements_and_tumor_r/](https://en.papernotes.org/CVPR2025/medical_imaging/multimodal_classification_of_radiation-induced_contrast_enhancements_and_tumor_r/)  
 
 ## TL;DR
 

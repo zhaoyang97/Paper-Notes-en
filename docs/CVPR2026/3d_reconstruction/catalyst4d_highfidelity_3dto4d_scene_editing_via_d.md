@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 953ff9081964ad70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/catalyst4d_highfidelity_3dto4d_scene_editing_via_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/catalyst4d_highfidelity_3dto4d_scene_editing_via_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Catalyst4D: High-Fidelity 3D-to-4D Scene Editing via Dynamic Propagation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12766](https://arxiv.org/abs/2603.12766)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Editing, 3DGS, Dynamic Scene, Motion Propagation, Optimal Transport, Color Uncertainty
+**Keywords**: 4D Editing, 3DGS, Dynamic Scene, Motion Propagation, Optimal Transport, Color Uncertainty  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/catalyst4d_highfidelity_3dto4d_scene_editing_via_d/](https://en.papernotes.org/CVPR2026/3d_reconstruction/catalyst4d_highfidelity_3dto4d_scene_editing_via_d/)  
 
 ## TL;DR
 

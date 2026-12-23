@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0533394c82859a0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/evaluating_and_rewarding_lalms_for_expressive_role-play_tts_via_mean_continuatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/evaluating_and_rewarding_lalms_for_expressive_role-play_tts_via_mean_continuatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating and Rewarding LALMs for Expressive Role-Play TTS via Mean Continuation Log-Probability
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 0533394c82859a0e
 **Code**: https://github.com/y-ren16/MCLP  
 **Area**: Audio/Speech  
 **Keywords**: Role-Play TTS, LALM, Mean Continuation Log-Probability, GRPO, Style Consistency  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/evaluating_and_rewarding_lalms_for_expressive_role-play_tts_via_mean_continuatio/](https://en.papernotes.org/ICML2026/audio_speech/evaluating_and_rewarding_lalms_for_expressive_role-play_tts_via_mean_continuatio/)  
 
 ## TL;DR
 This paper formulates the "continuation probability of a pre-trained Large Audio Language Model (LALM) on ground-truth speech tokens" as an objective style consistency metric named MCLP. By employing a gated hybrid reward of MCLP+CER through GRPO on the newly constructed WenetSpeech-RP-TTS dataset, the subjective MOS of role-play TTS is improved from 1.86 to 3.58.

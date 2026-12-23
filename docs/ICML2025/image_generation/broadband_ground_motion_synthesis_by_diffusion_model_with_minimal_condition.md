@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd0986c4690abc45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Broadband Ground Motion Synthesis by Diffusion Model with Minimal Condition
 
 **Conference**: ICML2025  
 **arXiv**: [2412.17333](https://arxiv.org/abs/2412.17333)  
 **Code**: Not open-sourced  
 **Area**: Diffusion Models / Seismic Waveform Synthesis  
-**Keywords**: diffusion model, seismic waveform, ground motion synthesis, latent diffusion, paired data
+**Keywords**: diffusion model, seismic waveform, ground motion synthesis, latent diffusion, paired data  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/](https://en.papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/)  
 
 ## TL;DR
 

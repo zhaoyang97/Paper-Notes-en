@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5359e64e91987e79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/m3-jepa_multimodal_alignment_via_multi-gate_moe_based_on_the_joint-embedding_pre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/m3-jepa_multimodal_alignment_via_multi-gate_moe_based_on_the_joint-embedding_pre/) for clean math rendering, diagrams, and cross-venue search.
+
 # M3-JEPA: Multimodal Alignment via Multi-gate MoE based on JEPA
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.05929](https://arxiv.org/abs/2409.05929)  
 **Code**: [GitHub - M3-JEPA](https://github.com/HongyangLL/M3-JEPA)  
 **Area**: Multimodal VLM  
-**Keywords**: JEPA, Mixture-of-Experts, multimodal alignment, energy-based model, alternating gradient descent
+**Keywords**: JEPA, Mixture-of-Experts, multimodal alignment, energy-based model, alternating gradient descent  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/m3-jepa_multimodal_alignment_via_multi-gate_moe_based_on_the_joint-embedding_pre/](https://en.papernotes.org/ICML2025/multimodal_vlm/m3-jepa_multimodal_alignment_via_multi-gate_moe_based_on_the_joint-embedding_pre/)  
 
 ## TL;DR
 

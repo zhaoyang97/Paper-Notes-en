@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fee3b907849d8edf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.16765](https://arxiv.org/abs/2411.16765)  
 **Code**: [http://shubert.pals.ttic.edu](http://shubert.pals.ttic.edu)  
 **Area**: Self-Supervised Learning / Sign Language Processing  
-**Keywords**: Sign Language Representation Learning, Self-Supervised Pre-training, Multi-Stream Cluster Prediction, Masked Prediction, HuBERT
+**Keywords**: Sign Language Representation Learning, Self-Supervised Pre-training, Multi-Stream Cluster Prediction, Masked Prediction, HuBERT  
+**Web**: [https://en.papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/](https://en.papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/)  
 
 ## TL;DR
 Proposes SHuBERT (Sign Hidden-Unit BERT), migrating the masked cluster prediction paradigm of the speech self-supervised learning model HuBERT to sign language video. By clustering hand, face, and body pose streams separately and simultaneously predicting the cluster labels of masked frames, the model is pre-trained on approximately 984 hours of ASL video, achieving state-of-the-art (SOTA) on public benchmarks across translation, isolated recognition, and fingerspelling detection tasks.

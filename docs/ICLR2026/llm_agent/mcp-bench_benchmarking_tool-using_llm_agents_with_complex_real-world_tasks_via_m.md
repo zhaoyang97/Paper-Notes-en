@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7c74d05989131dd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7c74d05989131dd6
 **Code**: [https://github.com/Accenture/mcp-bench](https://github.com/Accenture/mcp-bench)  
 **Area**: LLM Agent / Tool Use / Benchmark  
 **Keywords**: MCP, Tool-using Agents, Multi-hop Planning, Cross-service Orchestration, LLM-as-a-Judge, Task Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/](https://en.papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/)  
 
 ## TL;DR
 MCP-Bench connects agents to 28 real-world production-grade MCP services (totaling 250 tools across 11 domains such as finance, research, and travel). By utilizing automatically synthesized complex tasks characterized by "fuzzy instructions, multi-objectives, and cross-domain dependencies," combined with a dual-layer evaluation of "rule-based checking + LLM-as-a-Judge," it systematically exposes the genuine deficiencies of 20 mainstream LLMs in long-term planning and dependency reasoning.

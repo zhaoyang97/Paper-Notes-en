@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0112368f21231293
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/smellnet_a_large-scale_dataset_for_real-world_smell_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/smellnet_a_large-scale_dataset_for_real-world_smell_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # SmellNet: A Large-scale Dataset for Real-world Smell Recognition
 
 **Conference**: ICLR2026  
@@ -21,6 +24,7 @@ content_hash: 0112368f21231293
 **Code**: https://github.com/MIT-MI/SmellNet  
 **Area**: Others  
 **Keywords**: Machine Olfaction, Gas Sensors, Time-series Modeling, GC-MS, Mixture Recognition  
+**Web**: [https://en.papernotes.org/ICLR2026/others/smellnet_a_large-scale_dataset_for_real-world_smell_recognition/](https://en.papernotes.org/ICLR2026/others/smellnet_a_large-scale_dataset_for_real-world_smell_recognition/)  
 
 ## TL;DR
 SmellNet establishes a machine olfaction benchmark using low-cost portable gas sensors to collect real-world temporal signals from 50 natural ingredients and 43 categories of odor mixtures, proposes SCENTFORMER which integrates temporal differencing, sliding windows, and GC-MS chemical priors.

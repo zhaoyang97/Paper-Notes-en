@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0772c23016bdf913
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/) for clean math rendering, diagrams, and cross-venue search.
+
 # PExA: Parallel Exploration Agent for Complex Text-to-SQL
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 0772c23016bdf913
 **Code**: Not disclosed  
 **Area**: LLM Agent / Text-to-SQL / Database Question Answering  
 **Keywords**: Text-to-SQL, LLM Agent, Parallel Exploration, Software Testing, Spider 2.0  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/](https://en.papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/)  
 
 ## TL;DR
 PExA reformulates complex Text-to-SQL as a parallel exploration problem of "generating and executing a set of semantic test cases for a natural language query." Through three sub-agents—Planner, Test Case Generator, and SQL Proposer—it improves execution accuracy on Spider 2.0 while maintaining latency levels comparable to strong baselines.

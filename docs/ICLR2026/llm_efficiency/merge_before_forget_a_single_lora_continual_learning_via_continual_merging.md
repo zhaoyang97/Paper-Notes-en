@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 73664a7cbd8deccf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Merge before Forget: A Single LoRA Continual Learning via Continual Merging
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 73664a7cbd8deccf
 **Code**: To be confirmed  
 **Area**: Parameter-efficient Continual Learning / LoRA Model Merging  
 **Keywords**: LoRA, Continual Learning, Catastrophic Forgetting, Model Merging, Orthogonal Initialization, PEFT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/](https://en.papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/)  
 
 ## TL;DR
 This paper reformulates "Continual Learning" as a "Sequential Model Merging" problem, maintaining only **one pair** of LoRA matrices `{A, B}` throughout the process. It initializes `A` for new tasks using the orthogonal basis of the previous task and performs time-aware scaling for merging `B` based on LoRA asymmetry. This reduces memory complexity from linear growth to constant while mitigating forgetting and rigidity.

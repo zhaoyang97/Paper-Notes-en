@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ef392be1272234b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/the_four_color_theorem_for_cell_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/the_four_color_theorem_for_cell_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Four Color Theorem for Cell Instance Segmentation
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: ef392be1272234b1
 **Code**: [GitHub](https://github.com/zhangye-zoe/FCIS)  
 **Area**: Medical Image Segmentation / Instance Segmentation / Graph Theory  
 **Keywords**: Four Color Theorem, Cell Instance Segmentation, Semantic Segmentation, Greedy Coloring, Progressive Training, Encoding Transformation  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/the_four_color_theorem_for_cell_instance_segmentation/](https://en.papernotes.org/ICML2025/medical_imaging/the_four_color_theorem_for_cell_instance_segmentation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6eb92f88a91a038e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/mockconf_a_student_interpretation_dataset_analysis_word-_and_span-level_alignmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/mockconf_a_student_interpretation_dataset_analysis_word-_and_span-level_alignmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # MockConf: A Student Interpretation Dataset: Analysis, Word- and Span-level Alignment and Baselines
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04848](https://arxiv.org/abs/2506.04848)  
 **Code**: [Yes (GitHub)](https://github.com/J4VORSKY/MockConf) + [InterAlign Annotation Tool](https://github.com/J4VORSKY/InterAlign)  
 **Area**: Others  
-**Keywords**: Simultaneous interpreting, parallel corpora, alignment annotation, span-level alignment, word-level alignment
+**Keywords**: Simultaneous interpreting, parallel corpora, alignment annotation, span-level alignment, word-level alignment  
+**Web**: [https://en.papernotes.org/ACL2025/others/mockconf_a_student_interpretation_dataset_analysis_word-_and_span-level_alignmen/](https://en.papernotes.org/ACL2025/others/mockconf_a_student_interpretation_dataset_analysis_word-_and_span-level_alignmen/)  
 
 ## TL;DR
 

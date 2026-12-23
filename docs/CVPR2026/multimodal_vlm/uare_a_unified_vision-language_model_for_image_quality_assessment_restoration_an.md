@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1603dcc87f510a93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # UARE: A Unified Vision-Language Model for Image Quality Assessment, Restoration, and Enhancement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_UARE_A_Unified_Vision-Language_Model_for_Image_Quality_Assessment_Restoration_CVPR_2026_paper.html)  
 **Area**: Multimodal VLM  
 **Keywords**: Unified Vision-Language Model, Image Quality Assessment, Image Restoration, MoT Experts, reason-then-restore  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/](https://en.papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/)  
 
 ## TL;DR
 UARE integrates Image Quality Assessment (IQA), restoration, and enhancement into a single Mixture-of-Transformers (MoT) based vision-language model. By employing a two-stage training strategy with interleaved "reason-then-restore" data, the authors systematically validate the hypothesis that "explicit quality analysis improves restoration results" for the first time. The model achieves competitive performance across SR, multi-degradation restoration, and IQA tasks.

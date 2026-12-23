@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6e2ce679dab9b9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysGaia: A Physics-Aware Benchmark with Multi-Body Interactions for Dynamic Novel View Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.02794](https://arxiv.org/abs/2506.02794)  
 **Code**: [https://cv.snu.ac.kr/research/PhysGaia/](https://cv.snu.ac.kr/research/PhysGaia/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Physics-aware benchmark, Dynamic novel view synthesis, Multi-body interaction, 4D Gaussian Splatting, Physical parameter evaluation
+**Keywords**: Physics-aware benchmark, Dynamic novel view synthesis, Multi-body interaction, 4D Gaussian Splatting, Physical parameter evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/](https://en.papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/)  
 
 ## TL;DR
 PhysGaia constructs a physics-aware benchmark dataset containing 17 scenes, covering multi-body interactions of various materials such as liquids, gases, fabrics, and rheological substances. It provides ground truth for 3D particle trajectories and physical parameters (e.g., viscosity), and proposes two new metrics, Trajectory Distance (TD) and AUOP, to quantify the physical realism of 4DGS methods, revealing significant deficiencies in the physical reasoning of existing DyNVS methods.

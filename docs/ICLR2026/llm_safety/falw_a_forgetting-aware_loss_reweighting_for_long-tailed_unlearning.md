@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 32f768bccd7f0cd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/falw_a_forgetting-aware_loss_reweighting_for_long-tailed_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/falw_a_forgetting-aware_loss_reweighting_for_long-tailed_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaLW: A Forgetting-aware Loss Reweighting for Long-tailed Unlearning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 32f768bccd7f0cd7
 **Code**: Provided with paper supplementary materials  
 **Area**: Safety  
 **Keywords**: Machine Unlearning, Long-tailed Distribution, Loss Reweighting, Right to be Forgotten, Unlearning Deviation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/falw_a_forgetting-aware_loss_reweighting_for_long-tailed_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/falw_a_forgetting-aware_loss_reweighting_for_long-tailed_unlearning/)  
 
 ## TL;DR
 This paper is the first to investigate the realistic scenario where the "forget set follows a long-tailed distribution." It identifies that existing approximate unlearning methods produce **heterogeneous unlearning deviation** and **skewed unlearning deviation**. The authors propose FaLW, a plug-and-play instance-level dynamic loss reweighting method that uses the "predictive probability distribution of unseen data" to measure the unlearning state of each sample and adaptively adjust the unlearning intensity.

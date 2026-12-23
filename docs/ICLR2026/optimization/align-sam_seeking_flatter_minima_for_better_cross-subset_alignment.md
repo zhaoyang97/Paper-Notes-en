@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a16429679a95d1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/align-sam_seeking_flatter_minima_for_better_cross-subset_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/align-sam_seeking_flatter_minima_for_better_cross-subset_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align-SAM: Seeking Flatter Minima for Better Cross-Subset Alignment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LvllbDxKZt](https://openreview.net/forum?id=LvllbDxKZt)  
 **Code**: To be confirmed  
 **Area**: optimization  
-**Keywords**: Sharpness-aware minimization, flat minima, gradient alignment, generalization, optimizer
+**Keywords**: Sharpness-aware minimization, flat minima, gradient alignment, generalization, optimizer  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/align-sam_seeking_flatter_minima_for_better_cross-subset_alignment/](https://en.papernotes.org/ICLR2026/optimization/align-sam_seeking_flatter_minima_for_better_cross-subset_alignment/)  
 
 ## TL;DR
 Align-SAM reframes "generalization" as the "consistency of updates across two random subsets of the same distribution." Building on SAM's pursuit of flat minima, it introduces an auxiliary mini-batch and ensures the gradient of the primary training batch is "congruent" with the gradient of the auxiliary batch. This approach consistently and moderately outperforms SAM/ASAM across various settings, including classification, noisy labels, few-shot transfer, and meta-learning.

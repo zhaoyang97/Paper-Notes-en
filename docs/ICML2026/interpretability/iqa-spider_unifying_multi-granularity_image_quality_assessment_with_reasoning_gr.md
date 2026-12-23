@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2d7d14cd3b4332d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # IQA-Spider: Unifying Multi-Granularity Image Quality Assessment with Reasoning, Grounding and Referring
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24553](https://arxiv.org/abs/2605.24553)  
 **Code**: https://github.com/Helen1p/IQA-Spider.git (Available)  
 **Area**: Multimodal VLM / Image Quality Assessment  
-**Keywords**: Multi-granularity IQA, LMM, Pixel-level grounding, text-to-point, training-free
+**Keywords**: Multi-granularity IQA, LMM, Pixel-level grounding, text-to-point, training-free  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/](https://en.papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/)  
 
 ## TL;DR
 This paper proposes IQA-Spider, a multi-granularity image quality assessment method that unifies four types of tasks—"global quality description + local quality description + pixel-level grounding + region-level referring"—into a single LMM framework. Accompanied by a multi-task dataset of 33K scale, it introduces a training-free text-to-point paradigm that directly maps location word logits from the language model to point prompts for SAM. It comprehensively outperforms existing specialized models like Q-Instruct and Q-Ground on multi-granularity IQA benchmarks.

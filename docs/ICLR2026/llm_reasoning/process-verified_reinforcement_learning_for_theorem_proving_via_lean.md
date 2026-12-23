@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8b14e86130a4118d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/) for clean math rendering, diagrams, and cross-venue search.
+
 # Process-Verified Reinforcement Learning for Theorem Proving via Lean
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P00k4DFaXF](https://openreview.net/forum?id=P00k4DFaXF)  
 **Area**: LLM Reasoning  
-**Keywords**: Formal theorem proving, Lean, process reward, GRPO, credit assignment
+**Keywords**: Formal theorem proving, Lean, process reward, GRPO, credit assignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/](https://en.papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/)  
 
 ## TL;DR
 This paper treats the Lean proof assistant as a "symbolic process oracle," extracting both outcome-level and tactic-level (process) verifiable rewards from its elaboration feedback. By integrating first-error propagation and first-token credit assignment into GRPO, it makes RL for formal theorem proving on MiniF2F / ProofNet more stable and effective compared to baselines using only binary outcome rewards (MiniF2F pass@64 +2.5%p).

@@ -12,13 +12,18 @@ tags:
 date: 2026-12-19
 content_hash: 91a856b5abf21c1b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Directional-Clamp PPO
 
 **Conference**: ICLR 2027  
 **arXiv**: [2511.02577](https://arxiv.org/abs/2511.02577)  
 **OpenReview**: [https://openreview.net/forum?id=lH0M1pddPH](https://openreview.net/forum?id=lH0M1pddPH)  
 **Area**: Reinforcement Learning  
-**Keywords**: Policy Gradient, PPO, Trust Region, Directional Penalty, Continuous Control
+**Keywords**: Policy Gradient, PPO, Trust Region, Directional Penalty, Continuous Control  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/](https://en.papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/)  
 
 ## TL;DR
 This paper identifies that a large fraction of importance sampling ratios drift in the "wrong" direction during PPO optimization and introduces Directional-Clamp PPO (DClamp-PPO), a zero-overhead surrogate modification that enforces a steeper linear penalty in strict wrong-direction regions, cutting harmful updates by roughly one-third and improving MuJoCo returns by up to 38.3%.

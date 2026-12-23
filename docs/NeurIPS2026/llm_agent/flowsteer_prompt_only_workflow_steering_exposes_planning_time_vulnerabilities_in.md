@@ -6,13 +6,17 @@ date: 2026-10-30
 content_hash: a715fa19819bb720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11514](https://arxiv.org/abs/2605.11514)  
 **OpenReview**: [https://openreview.net/forum?id=nJmiz6WjNX](https://openreview.net/forum?id=nJmiz6WjNX)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent systems, planning-time vulnerabilities, workflow steering, input-side defense, sycophantic framing
+**Keywords**: multi-agent systems, planning-time vulnerabilities, workflow steering, input-side defense, sycophantic framing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/](https://en.papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/)  
 
 ## TL;DR
 FlowSteer reveals that planner-executor multi-agent systems can be steered toward malicious targets purely through user-facing prompts that manipulate task decomposition and routing dependencies, which motivates FlowGuard, an input-side intent triage and decontamination defense.

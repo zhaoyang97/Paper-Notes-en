@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 251e60e8c3872339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResCa: Residual Caching for Diffusion Transformers Acceleration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_ResCa_Residual_Caching_for_Diffusion_Transformers_Acceleration_CVPR_2026_paper.html)  
 **Code**: None (Project page https://fanghaipeng.github.io/ResCa)  
 **Area**: Diffusion Models / Inference Acceleration  
-**Keywords**: Diffusion Transformer, Feature Caching, Token Reuse, Multi-order Residuals, Training-free
+**Keywords**: Diffusion Transformer, Feature Caching, Token Reuse, Multi-order Residuals, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/](https://en.papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/)  
 
 ## TL;DR
 ResCa is a training-free acceleration framework for Diffusion Transformers. It performs actual denoising on only a single "proxy token" within each trajectory cluster and uses its multi-order residuals to "simulate" the denoising direction of other tokens in the same cluster. This achieves a 5.5× GFLOPs speedup on FLUX with almost no loss in image quality.

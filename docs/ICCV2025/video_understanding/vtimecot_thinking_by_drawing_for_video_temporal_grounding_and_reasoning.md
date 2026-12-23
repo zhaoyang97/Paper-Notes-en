@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 421146460ab82e34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/vtimecot_thinking_by_drawing_for_video_temporal_grounding_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/vtimecot_thinking_by_drawing_for_video_temporal_grounding_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VTimeCoT: Thinking by Drawing for Video Temporal Grounding and Reasoning
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.14672](https://arxiv.org/abs/2510.14672)  
 **Code**: [Project Page](https://vtimecot.github.io)  
 **Area**: Video Understanding
-**Keywords**: video temporal grounding, chain-of-thought, progress bar, visual prompt, training-free
+**Keywords**: video temporal grounding, chain-of-thought, progress bar, visual prompt, training-free  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/vtimecot_thinking_by_drawing_for_video_temporal_grounding_and_reasoning/](https://en.papernotes.org/ICCV2025/video_understanding/vtimecot_thinking_by_drawing_for_video_temporal_grounding_and_reasoning/)  
 
 ## TL;DR
 

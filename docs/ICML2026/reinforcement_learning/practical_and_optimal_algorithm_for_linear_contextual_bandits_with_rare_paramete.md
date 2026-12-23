@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c26cd03162cc291
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Practical and Optimal Algorithm for Linear Contextual Bandits with Rare Parameter Updates
 
 **Conference**: ICML2026  
 **arXiv**: [2606.00984](https://arxiv.org/abs/2606.00984)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Bandit Theory  
-**Keywords**: Linear contextual bandit, batched bandit, rare parameter updates, minimax regret, G-optimal design
+**Keywords**: Linear contextual bandit, batched bandit, rare parameter updates, minimax regret, G-optimal design  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/](https://en.papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/)  
 
 ## TL;DR
 In linear contextual bandits, the authors explicitly decouple "when rewards are received" and "whether context within an interval can be utilized," two axes previously confused by the term "batched." They define a more practical "rare parameter updates" setting (restricting only reward-driven updates while allowing reward-free context adaptivity). Based on this, they propose BLCE-G and BLCE, which require only $\mathcal{O}(\log\log T)$ parameter updates. BLCE-G is the first to achieve minimax-optimal regret $\widetilde{\mathcal{O}}(\sqrt{dT\log K}\wedge d\sqrt T)$ across both small-$K$ and large-$K$ regimes, while BLCE removes the G-optimal design bottleneck to achieve the lowest runtime among all optimal algorithms. This approach is further extended to generalized linear bandits with BGLE, which eliminates dependence on the worst-case curvature parameter $\kappa$.

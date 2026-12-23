@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91210f68c2415f43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/xtrack_multimodal_training_boosts_rgb-x_video_object_trackers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/xtrack_multimodal_training_boosts_rgb-x_video_object_trackers/) for clean math rendering, diagrams, and cross-venue search.
+
 # XTrack: Multimodal Training Boosts RGB-X Video Object Trackers
 
 **Conference**: ICCV 2025
 **arXiv**: [2405.17773](https://arxiv.org/abs/2405.17773)  
 **Code**: [Available](https://arxiv.org/abs/2405.17773)  
 **Area**: Video Understanding
-**Keywords**: Multimodal Tracking, Mixture of Experts, Cross-modal Knowledge Transfer, Video Object Tracking, RGB-X
+**Keywords**: Multimodal Tracking, Mixture of Experts, Cross-modal Knowledge Transfer, Video Object Tracking, RGB-X  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/xtrack_multimodal_training_boosts_rgb-x_video_object_trackers/](https://en.papernotes.org/ICCV2025/video_understanding/xtrack_multimodal_training_boosts_rgb-x_video_object_trackers/)  
 
 ## TL;DR
 

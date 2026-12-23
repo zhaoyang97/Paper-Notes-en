@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd4d90ac65024977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoRAN: Automated Hijacking of Safety Reasoning in Large Reasoning Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.10846](https://arxiv.org/abs/2505.10846)  
 **Code**: https://github.com/JACKPURCELL/AutoRAN-public  
 **Area**: LLM Reasoning / Safety Attacks / Jailbreak  
-**Keywords**: Reasoning Hijacking, Weak-to-Strong Attacks, Execution Simulation, Feedback Refinement, LRM Safety
+**Keywords**: Reasoning Hijacking, Weak-to-Strong Attacks, Execution Simulation, Feedback Refinement, LRM Safety  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/](https://en.papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/)  
 
 ## TL;DR
 This paper proposes AutoRAN, the first framework to automate the hijacking of internal safety reasoning in Large Reasoning Models (LRMs). It utilizes a **weak but minimally aligned** small model to simulate the "execution reasoning" of the target LRM to generate narrative prompts. It further employs iterative refinement based on the Chain-of-Thought (CoT) feedback leaked during the target's refusal. AutoRAN achieves **near 100% attack success rates** on AdvBench, HarmBench, and StrongReject against gpt-o3, o4-mini, and Gemini-2.5-Flash, often requiring only a single turn.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f90c5e2e12928b01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Low-Resource Morphological Inflection via Self-Supervised Objectives
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05227](https://arxiv.org/abs/2506.05227)  
 **Code**: None  
 **Area**: Self-Supervised Learning / Morphology  
-**Keywords**: Morphological Inflection, Self-Supervised Learning, Low-Resource Languages, Masked Language Modeling, Character-Level Sequence-to-Sequence
+**Keywords**: Morphological Inflection, Self-Supervised Learning, Low-Resource Languages, Masked Language Modeling, Character-Level Sequence-to-Sequence  
+**Web**: [https://en.papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/](https://en.papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/)  
 
 ## TL;DR
 This paper systematically explores the effectiveness of 13 self-supervised auxiliary objectives (Autoencoding, CMLM, T5-style, etc.) in extremely low-resource morphological inflection tasks. It finds that autoencoding is optimal when unlabeled data is extremely scarce, whereas character-level MLM is better when data increases. Mask sampling based on morpheme boundaries represents the most promising direction.

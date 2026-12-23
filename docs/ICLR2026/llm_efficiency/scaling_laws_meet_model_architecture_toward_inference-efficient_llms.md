@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0406b59201858d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws Meet Model Architecture: Toward Inference-Efficient LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0TmVqOpBbK](https://openreview.net/forum?id=0TmVqOpBbK)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Scaling Laws, Inference Efficiency, Model Architecture, MLP-Attention Ratio, GQA
+**Keywords**: Scaling Laws, Inference Efficiency, Model Architecture, MLP-Attention Ratio, GQA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/](https://en.papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/)  
 
 ## TL;DR
 This paper extends the Chinchilla Scaling Law into a "conditional" version, explicitly incorporating three architectural factors—hidden dimension $d_{model}$, MLP-to-attention parameter ratio $r_{mlp/attn}$, and GQA—into loss prediction. Combined with a search framework, it identifies architectures that are both accurate and fast under fixed parameter and training token budgets. Models trained using this approach, the Panda and Surefire series, achieve up to a 2.1% accuracy improvement and 42% higher inference throughput compared to LLaMA-3.2.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf7bb882a911da0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Integrated Reconfigurable Adapters: A Unified Framework for Settings with Multiple Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00940](https://arxiv.org/abs/2512.00940)  
 **Code**: [https://snimm.github.io/mira_web/](https://snimm.github.io/mira_web/)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Associative Memory, Hopfield Networks, Adapters, Continual Learning, Domain Generalization
+**Keywords**: Associative Memory, Hopfield Networks, Adapters, Continual Learning, Domain Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/](https://en.papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/)  
 
 ## TL;DR
 

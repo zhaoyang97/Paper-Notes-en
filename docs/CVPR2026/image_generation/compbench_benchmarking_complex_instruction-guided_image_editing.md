@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 89cddbe759ce2e7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompBench: Benchmarking Complex Instruction-guided Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_CompBench_Benchmarking_Complex_Instruction_guided_Image_Editing_CVPR_2026_paper.html)  
 **Project Page**: https://comp-bench.github.io/  
 **Area**: Image Generation  
-**Keywords**: Instruction-guided Image Editing, Benchmark, Complex Scenes, MLLM-Human Collaboration, Instruction Decomposition, SSIM Quality Control
+**Keywords**: Instruction-guided Image Editing, Benchmark, Complex Scenes, MLLM-Human Collaboration, Instruction Decomposition, SSIM Quality Control  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/)  
 
 ## TL;DR
 CompBench is the first benchmark for instruction-guided image editing oriented toward **complex real-world scenarios**. By extracting high-density occlusion scenes from the Video Object Segmentation (VOS) dataset MOSE and employing an MLLM-Human collaboration framework with an instruction decomposition strategy, the authors constructed 3K+ high-fidelity editing samples across 9 tasks in 5 categories. This work systematically reveals fundamental shortcomings of current editing models in multi-object handling, spatial reasoning, and implicit reasoning.

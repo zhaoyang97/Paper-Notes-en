@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 789ac07b6e5119a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refuse Whenever You Feel Unsafe: Improving Safety in LLMs via Decoupled Refusal Training
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 789ac07b6e5119a8
 **Code**: [https://github.com/RobustNLP/DeRTa](https://github.com/RobustNLP/DeRTa)  
 **Area**: LLM Alignment  
 **Keywords**: LLM Safety, Refusal Training, Jailbreak Defense, Position Bias, Reinforced Transition  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/](https://en.papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/)  
 
 ## TL;DR
 This study identifies the "refusal position bias" in standard safety fine-tuning data, where models only learn to refuse at the start of a response and fail to interrupt when realizing unsafety midway. The authors propose DeRTa (Decoupled Refusal Training), which includes MLE training with "harmful prefix + safe refusal" and RTO training that simulates "harmful-to-safe" transition at every position. It enables LLMs to refuse whenever they detect unsafety at any position in the response, outperforming GPT-4 and LLaMA3-Instruct across six attack scenarios.

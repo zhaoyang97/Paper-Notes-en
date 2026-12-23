@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c422cb6fd176d14e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Multimodal Data-Driven Scientific Discovery Powered by LLM Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kZHSvETWdi](https://openreview.net/forum?id=kZHSvETWdi)  
 **Code**: https://github.com/usail-hkust/MoSciBench  
 **Area**: Agent / Scientific Discovery / Multimodal  
-**Keywords**: Scientific discovery agents, multimodal alignment, hypothesis testing, Benchmark, workflow scaffolding
+**Keywords**: Scientific discovery agents, multimodal alignment, hypothesis testing, Benchmark, workflow scaffolding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents/](https://en.papernotes.org/ICLR2026/llm_agent/towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents/)  
 
 ## TL;DR
 This paper proposes **MoSciBench**—the first benchmark for "multimodal, repository-level" data-driven scientific discovery. Starting from peer-reviewed papers, an 88-task cross-modal hypothesis testing dataset was constructed via a four-stage pipeline. Systematic evaluation reveals that even the strongest agent (o4-mini + ReAct) achieves only 48.9% accuracy, with over 60% of failures stemming from cross-modal alignment, while lightweight workflow scaffolding improves accuracy by an average of 5.7%.

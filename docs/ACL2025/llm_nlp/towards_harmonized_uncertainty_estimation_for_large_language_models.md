@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4c620d8fd00cbbc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/towards_harmonized_uncertainty_estimation_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/towards_harmonized_uncertainty_estimation_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Harmonized Uncertainty Estimation for Large Language Models
 
 **Conference**: ACL2025  
 **arXiv**: [2505.19073](https://arxiv.org/abs/2505.19073)  
 **Code**: [O-L1RU1/Corrector4UE](https://github.com/O-L1RU1/Corrector4UE)  
 **Area**: LLM/NLP  
-**Keywords**: Uncertainty Estimation, Reliable LLM Deployment, Calibration, Lightweight Corrector
+**Keywords**: Uncertainty Estimation, Reliable LLM Deployment, Calibration, Lightweight Corrector  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/towards_harmonized_uncertainty_estimation_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/towards_harmonized_uncertainty_estimation_for_large_language_models/)  
 
 ## TL;DR
 

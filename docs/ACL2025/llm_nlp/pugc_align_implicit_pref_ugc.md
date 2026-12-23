@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b65444ac5df6526e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/pugc_align_implicit_pref_ugc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/pugc_align_implicit_pref_ugc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Large Language Models with Implicit Preferences from User-Generated Content
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: b65444ac5df6526e
 **Code**: [https://zhaoxuan.info/PUGC.github.io/](https://zhaoxuan.info/PUGC.github.io/)  
 **Area**: LLM/NLP  
 **Keywords**: LLM alignment, implicit preferences, User-Generated Content (UGC), DPO, scalable alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/pugc_align_implicit_pref_ugc/](https://en.papernotes.org/ACL2025/llm_nlp/pugc_align_implicit_pref_ugc/)  
 
 ## TL;DR
 Propounds the PUGC framework, which leverages implicit human preferences in unlabeled User-Generated Content (UGC) to generate preference data. By converting UGC into queries and reference texts, the framework scores model-generated responses and employs DPO to achieve scalable, domain-specific alignment, reaching a state-of-the-art length-controlled win rate of 35.93% on Alpaca Eval 2 based on Mistral-7B.

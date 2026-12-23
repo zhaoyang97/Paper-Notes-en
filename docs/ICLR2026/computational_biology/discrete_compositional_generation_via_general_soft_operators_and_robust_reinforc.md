@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 371d1cd63bcc2fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Compositional Generation via General Soft Operators and Robust Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MGWk2tEgLW](https://openreview.net/forum?id=MGWk2tEgLW)  
 **Code**: https://github.com/marcojira/tgm  
 **Area**: Reinforcement Learning / Generative Flow Networks  
-**Keywords**: GFlowNet, Discrete Compositional Generation, Regularized RL, Robust RL, mellowmax operator, Scientific Discovery
+**Keywords**: GFlowNet, Discrete Compositional Generation, Regularized RL, Robust RL, mellowmax operator, Scientific Discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/](https://en.papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/)  
 
 ## TL;DR
 To address the issue where reward-proportional sampling in GFlowNets is overwhelmed by a massive number of sub-optimal objects in exponentially large search spaces, this paper proposes a general mellowmax operator that unifies soft Bellman, mellowmax, and soft mellowmax (interpolating between "accumulation" and "dilution" biases via parameter $q$). Based on this, it derives TGM, a simple trajectory-level algorithm that identifies higher-reward yet diverse candidates in real biological sequence design tasks (DNA/Protein) compared to GFN/PPO/SAC.

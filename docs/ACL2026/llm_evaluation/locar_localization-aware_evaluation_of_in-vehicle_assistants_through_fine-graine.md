@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a467c1168134681e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/locar_localization-aware_evaluation_of_in-vehicle_assistants_through_fine-graine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/locar_localization-aware_evaluation_of_in-vehicle_assistants_through_fine-graine/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoCar: Localization-Aware Evaluation of In-Vehicle Assistants through Fine-Grained Sociolinguistic Control
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: a467c1168134681e
 **Code**: No public code; data contains proprietary material from industry partners and is not publicly available per the paper.  
 **Area**: LLM Evaluation / Localization / In-Vehicle Assistants  
 **Keywords**: Localization Evaluation, Korean Honorifics, In-Vehicle Assistants, LLM-as-a-Judge, Multi-turn Dialogue  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/locar_localization-aware_evaluation_of_in-vehicle_assistants_through_fine-graine/](https://en.papernotes.org/ACL2026/llm_evaluation/locar_localization-aware_evaluation_of_in-vehicle_assistants_through_fine-graine/)  
 
 ## TL;DR
 LoCar proposes 13 deployment-level KPIs for Korean in-vehicle assistants and evaluates 11 models using human-calibrated LLM-as-a-Judge with honorific morphological verification. Findings show that while general understanding is near saturation, fine-grained honorific control and multi-turn strategic guidance remain significantly unstable.

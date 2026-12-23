@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0973a8358e3cb897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/) for clean math rendering, diagrams, and cross-venue search.
+
 # IAM-VFI: Interpolate Any Motion for Video Frame Interpolation with Motion Complexity Map
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video Frame Interpolation, Motion Complexity Map, Optical Flow Estimation, Adaptive Processing, Multi-scale Feature Fusion
+**Keywords**: Video Frame Interpolation, Motion Complexity Map, Optical Flow Estimation, Adaptive Processing, Multi-scale Feature Fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/](https://en.papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)  
 
 ## TL;DR
 The IAM-VFI framework is proposed, which introduces a Motion Complexity Map (MCM) to perceive the difficulty levels of local motion. By adaptively allocating computational resources and processing strategies to regions with varying complexities, it achieves robust video frame interpolation for arbitrary motion patterns.

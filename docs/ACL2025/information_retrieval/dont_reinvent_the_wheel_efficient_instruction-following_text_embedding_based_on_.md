@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef43bf536fd170d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/dont_reinvent_the_wheel_efficient_instruction-following_text_embedding_based_on_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/dont_reinvent_the_wheel_efficient_instruction-following_text_embedding_based_on_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Reinvent the Wheel: Efficient Instruction-Following Text Embedding based on Guided Space Transformation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24754](https://arxiv.org/abs/2505.24754)  
 **Code**: [Yes](https://github.com/YingchaojieFeng/GSTransform)  
 **Area**: Information Retrieval  
-**Keywords**: Instruction-following embeddings, space transformation, text embeddings, clustering, efficiency optimization
+**Keywords**: Instruction-following embeddings, space transformation, text embeddings, clustering, efficiency optimization  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/dont_reinvent_the_wheel_efficient_instruction-following_text_embedding_based_on_/](https://en.papernotes.org/ACL2025/information_retrieval/dont_reinvent_the_wheel_efficient_instruction-following_text_embedding_based_on_/)  
 
 ## TL;DR
 

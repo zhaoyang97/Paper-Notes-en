@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f9fbada275e57e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEAM: Temporal-Spatial Consistency Guided Expert Activation for MoE Diffusion Language Model Acceleration
 
 **Conference**: ICML2026  
 **arXiv**: [2602.08404](https://arxiv.org/abs/2602.08404)  
 **Code**: https://github.com/PKU-SEC-Lab/TEAM-MoE-dLLM  
 **Area**: LLM Efficiency / Diffusion Language Models / MoE  
-**Keywords**: Diffusion Language Models, MoE, Expert Activation, Temporal-Spatial Consistency, Inference Acceleration
+**Keywords**: Diffusion Language Models, MoE, Expert Activation, Temporal-Spatial Consistency, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/](https://en.papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/)  
 
 ## TL;DR
 TEAM addresses the inherent mismatch in MoE Diffusion Language Models (dLLM) where "a large number of experts are activated but only a few tokens are accepted." By leveraging the temporal and spatial consistency of in-block decoding, TEAM designs differentiated expert activation and decoding strategies for three types of tokens: decoded, hot, and cold. This achieves up to a 2.2× speedup on SDAR 30B-A3B with near-zero precision loss.

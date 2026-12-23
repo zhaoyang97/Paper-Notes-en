@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06f5090a7ecc59db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/) for clean math rendering, diagrams, and cross-venue search.
+
 # CFT-RAG: An Entity Tree Based Retrieval Augmented Generation Algorithm With Cuckoo Filter
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4y25Ifytn8](https://openreview.net/forum?id=4y25Ifytn8)  
 **Code**: https://github.com/TUPYP7180/CFT-RAG-2025  
 **Area**: Information Retrieval / RAG  
-**Keywords**: Tree-RAG, Cuckoo Filter, Entity Tree, Retrieval Acceleration, Temperature Sorting
+**Keywords**: Tree-RAG, Cuckoo Filter, Entity Tree, Retrieval Acceleration, Temperature Sorting  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/](https://en.papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/)  
 
 ## TL;DR
 CFT-RAG integrates a Cuckoo Filter into the entity localization stage of Tree-RAG. By combining fingerprints, block linked lists, and temperature-based sorting, it reduces the complexity of "searching entities in a forest" from $O(n)$ breadth-first search to approximately $O(1)$. On the DART dataset, it achieves an 800%+ speedup in retrieval compared to naive Tree-RAG, while simultaneously improving generation accuracy.

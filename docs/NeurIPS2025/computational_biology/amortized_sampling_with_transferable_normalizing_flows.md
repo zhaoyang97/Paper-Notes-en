@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d1cd36933e713d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Amortized Sampling with Transferable Normalizing Flows
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.18175](https://arxiv.org/abs/2508.18175)  
 **Code**: [GitHub](https://github.com/transferable-samplers/transferable-samplers) | [Model Weights](https://huggingface.co/transferable-samplers/model-weights) | [Dataset](https://huggingface.co/datasets/transferable-samplers/many-peptides-md)  
 **Area**: Molecular Generation / Normalizing Flows / Statistical Sampling
-**Keywords**: normalizing flow, Boltzmann generator, transferable sampler, peptide, importance sampling
+**Keywords**: normalizing flow, Boltzmann generator, transferable sampler, peptide, importance sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/](https://en.papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/)  
 
 ## TL;DR
 This work proposes Prose — a 285M-parameter all-atom transferable normalizing flow based on the TarFlow architecture, trained on 21,700 short-peptide MD trajectories (totaling 4.3 ms of simulation time). Prose enables zero-shot uncorrelated proposal sampling for arbitrary short-peptide systems, outperforms MD baselines under equal energy evaluation budgets, and generates samples 4,000× faster than the prior transferable Boltzmann generator (TBG).

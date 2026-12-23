@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a953db9b8864d537
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/towards_safety_reasoning_in_llms_ai-agentic_deliberation_for_policy-embedded_cot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/towards_safety_reasoning_in_llms_ai-agentic_deliberation_for_policy-embedded_cot/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Safety Reasoning in LLMs: AI-agentic Deliberation for Policy-embedded CoT Data Creation
 
 **Conference**: ACL2025  
 **arXiv**: [2505.21784](https://arxiv.org/abs/2505.21784)  
 **Code**: None (dataset has been open-sourced)  
 **Area**: LLM Reasoning  
-**Keywords**: Safety Reasoning, Chain-of-Thought, Multi-Agent Deliberation, Safety Policy Embedding, DPO, Jailbreak Defense, Preference Data
+**Keywords**: Safety Reasoning, Chain-of-Thought, Multi-Agent Deliberation, Safety Policy Embedding, DPO, Jailbreak Defense, Preference Data  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/towards_safety_reasoning_in_llms_ai-agentic_deliberation_for_policy-embedded_cot/](https://en.papernotes.org/ACL2025/llm_reasoning/towards_safety_reasoning_in_llms_ai-agentic_deliberation_for_policy-embedded_cot/)  
 
 ## TL;DR
 This paper proposes AIDsafe, a multi-agent iterative deliberation framework that automatically generates high-quality Safety Reasoning CoT data embedded with safety policies. The fine-tuned models significantly outperform traditional safety training in safety generalization and jailbreak robustness. Additionally, an "ear-whisperer" agent is introduced to resolve the difficulty of distinguishing between selected and rejected responses in DPO preference data.

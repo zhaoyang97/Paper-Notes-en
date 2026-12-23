@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 42b1567581969cf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/vision-language_models_struggle_to_align_entities_across_modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/vision-language_models_struggle_to_align_entities_across_modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Models Struggle to Align Entities across Modalities
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 42b1567581969cf8
 **Code**: [GitHub](https://github.com/hitz-zentroa/MATE)  
 **Area**: Multimodal VLM / Cross-modal Alignment  
 **Keywords**: Cross-modal Entity Linking, Vision-Language Models, Benchmark, Entity Attribute Alignment, Visual Search  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/vision-language_models_struggle_to_align_entities_across_modalities/](https://en.papernotes.org/ACL2025/multimodal_vlm/vision-language_models_struggle_to_align_entities_across_modalities/)  
 
 ## TL;DR
 

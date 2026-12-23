@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b27ae0bf79344b81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking as Society: Multi-Social-Agent Self-Distillation for Multimodal Misinformation Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nHW64r5KFG](https://openreview.net/forum?id=nHW64r5KFG)  
 **Code**: None  
 **Area**: Multimodal VLM / Misinformation Detection / Preference Optimization  
-**Keywords**: Multimodal Misinformation Detection, Social Agents, Self-Distillation, Social Chain-of-Thought, Preference Optimization
+**Keywords**: Multimodal Misinformation Detection, Social Agents, Self-Distillation, Social Chain-of-Thought, Preference Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/](https://en.papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/)  
 
 ## TL;DR
 This work utilizes a group of "social user" MLLM agents to perform truthfulness judgments on multimodal content from different stances. Their collective feedback is distilled into high-quality "Social Chain-of-Thought" (SCoT) preference data. Using a preference optimization algorithm, SCPO, which employs "social misjudgment degree" as a verifiable weight, the collective reasoning capabilities are internalized into a single 7B Qwen2-VL. This model outperforms larger open-source models and specialized multi-agent frameworks on MFC-Bench / MMFakeBench, even approaching or exceeding GPT-4o and Claude.

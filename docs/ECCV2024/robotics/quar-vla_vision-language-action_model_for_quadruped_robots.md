@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 030887bd982987fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/) for clean math rendering, diagrams, and cross-venue search.
+
 # QUAR-VLA: Vision-Language-Action Model for Quadruped Robots
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.14457](https://arxiv.org/abs/2312.14457)  
 **Code**: Not released yet  
 **Area**: Multimodal VLM  
-**Keywords**: quadruped robot, vision-language-action, imitation learning, sim-to-real, multi-task
+**Keywords**: quadruped robot, vision-language-action, imitation learning, sim-to-real, multi-task  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/](https://en.papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)  
 
 ## TL;DR
 This paper proposes the first vision-language-action (QUAR-VLA) paradigm for quadruped robots, constructing a multi-task dataset QUARD with 259K episodes and the QUART model based on a pretrained multimodal large model, achieving unified control of multi-tasks such as perception, navigation, and whole-body manipulation.

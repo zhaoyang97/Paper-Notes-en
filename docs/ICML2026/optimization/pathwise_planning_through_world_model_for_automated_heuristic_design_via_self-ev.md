@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fde7af2a11620698
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # PathWise: Planning through World Model for Automated Heuristic Design via Self-Evolving LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.20539](https://arxiv.org/abs/2601.20539)  
 **Code**: TBD  
 **Area**: Optimization / LLM for Combinatorial Optimization / Automated Heuristic Design  
-**Keywords**: Automated Heuristic Design, Multi-agent LLM, Entailment Graph, World Model, Combinatorial Optimization
+**Keywords**: Automated Heuristic Design, Multi-agent LLM, Entailment Graph, World Model, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/](https://en.papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/)  
 
 ## TL;DR
 PathWise reformulates LLM-based Automated Heuristic Design (AHD) as a sequential decision process on an "entailment graph." Four LLM agents—Policy, World Model, and Dual-Critics—collaborate to replace gradient updates with natural language reflections. On problems such as TSP, CVRP, KP, and Bin Packing, it outperforms mainstream baselines like FunSearch, EoH, ReEvo, HSEvo, and MCTS-AHD with only 50% of the evaluation budget.

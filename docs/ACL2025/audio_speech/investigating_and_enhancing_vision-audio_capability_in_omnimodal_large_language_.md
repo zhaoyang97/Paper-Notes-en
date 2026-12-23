@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe6bce8565bc172c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating and Enhancing Vision-Audio Capability in Omnimodal Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.00059](https://arxiv.org/abs/2503.00059)  
 **Code**: [https://github.com/isruihu/Self-KD](https://github.com/isruihu/Self-KD)  
 **Area**: Speech  
-**Keywords**: Omnimodal Large Language Models, Vision-Audio Alignment, Self-Knowledge Distillation, Inter-modal Gap, Multimodal Fusion
+**Keywords**: Omnimodal Large Language Models, Vision-Audio Alignment, Self-Knowledge Distillation, Inter-modal Gap, Multimodal Fusion  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/](https://en.papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/)  
 
 ## TL;DR
 

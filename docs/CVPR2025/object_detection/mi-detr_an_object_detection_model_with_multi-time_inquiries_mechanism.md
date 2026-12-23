@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3bc1bd22a6a1f11d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/) for clean math rendering, diagrams, and cross-venue search.
+
 # MI-DETR: An Object Detection Model with Multi-time Inquiries Mechanism
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01463](https://arxiv.org/abs/2503.01463)  
 **Code**: To be released  
 **Area**: Object Detection  
-**Keywords**: DETR, Parallel Decoder, Multi-time Inquiries, Feature Utilization, Object Detection
+**Keywords**: DETR, Parallel Decoder, Multi-time Inquiries, Feature Utilization, Object Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/](https://en.papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/)  
 
 ## TL;DR
 MI-DETR proposes a parallel Multi-time Inquiries (MI) mechanism to replace the traditional cascaded decoder architecture of DETR. This allows object queries to learn multi-modal information from image features in parallel through multiple parameter-independent inquiry heads. Combined with U-like Feature Interaction (UFI), it achieves 52.7 AP on COCO with a ResNet-50 backbone, outperforming all existing DETR variants.

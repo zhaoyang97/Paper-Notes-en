@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db36b5ae289af539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEAL: Data-Efficient Adversarial Learning for High-Quality Infrared Imaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00905](https://arxiv.org/abs/2503.00905)  
 **Code**: [https://github.com/LiuZhu-CV/DEAL](https://github.com/LiuZhu-CV/DEAL)  
 **Area**: Safety  
-**Keywords**: infrared imaging, adversarial learning, data-efficient, spiking neural network, degradation synthesis
+**Keywords**: infrared imaging, adversarial learning, data-efficient, spiking neural network, degradation synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/](https://en.papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/)  
 
 ## TL;DR
 This work proposes DEAL (Data-Efficient Adversarial Learning), an adversarial learning framework trained on only 50 clean infrared images. Through dynamic adversarial degradation synthesis and a dual-channel interaction network (Scale Transform + Spiking Neurons), it simultaneously addresses three types of infrared degradations (stripe noise, low resolution, and low contrast) with an ultra-lightweight parameter size of 0.96M.

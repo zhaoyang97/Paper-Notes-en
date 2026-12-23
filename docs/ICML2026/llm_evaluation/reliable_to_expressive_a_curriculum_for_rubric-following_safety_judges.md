@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b714d43e4f5afba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable to Expressive: A Curriculum for Rubric-Following Safety Judges
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.09165](https://arxiv.org/abs/2606.09165)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Safety Judging / Curriculum Learning  
-**Keywords**: Safety Judge, rubric-following, dynamic grading criteria, curriculum learning, cross-rubric robustness
+**Keywords**: Safety Judge, rubric-following, dynamic grading criteria, curriculum learning, cross-rubric robustness  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/](https://en.papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/)  
 
 ## TL;DR
 This work redefines "safety judging" as a "rubric-following" problem. By utilizing "instance-conditioned dynamic rubrics" and a "reliable-to-expressive" curriculum, the authors train a 12B judge. The model maintains 94%+ accuracy across three vastly different rubric styles with a cross-rubric fluctuation of only 0.76, significantly outperforming larger 20B/30B judges in stability.

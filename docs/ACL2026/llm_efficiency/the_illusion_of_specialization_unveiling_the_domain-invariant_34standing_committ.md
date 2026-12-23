@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed3159abc30e0f13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Illusion of Specialization: Revealing the "Standing Committee" in Mixture-of-Experts Models
 
 **Conference**: ACL2026  
 **arXiv**: [2601.03425](https://arxiv.org/abs/2601.03425)  
 **Code**: https://github.com/The-FinAI/CommitteeAudit  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Mixture-of-Experts, Routing Analysis, Expert Specialization, Model Interpretability, Sparse Computation
+**Keywords**: Mixture-of-Experts, Routing Analysis, Expert Specialization, Model Interpretability, Sparse Computation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/](https://en.papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/)  
 
 ## TL;DR
 By introducing the CommitteeAudit framework, the authors discover a "Standing Committee" in MoE models—a compact, persistent set of experts consistently activated and dominating routing weights across different domains. This contrasts with the widely assumed domain-specific specialization, revealing an inherent centralized structure in sparse computation.

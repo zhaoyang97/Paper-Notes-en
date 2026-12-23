@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ed17f3ed1e55d2e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRISP: Persistent Concept Unlearning via Sparse Autoencoders
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.13650](https://arxiv.org/abs/2508.13650)  
 **Code**: https://github.com/technion-cs-nlp/CRISP  
 **Area**: LLM Safety / Unlearning / Interpretability / SAE  
-**Keywords**: SAE, Persistent Unlearning, WMDP, Contrastive Feature Selection, LoRA, Concept Suppression
+**Keywords**: SAE, Persistent Unlearning, WMDP, Contrastive Feature Selection, LoRA, Concept Suppression  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/](https://en.papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/)  
 
 ## TL;DR
 Addressing the issue where SAE-based unlearning mostly intervenes only during inference while weights still contain sensitive knowledge, CRISP automatically identifies SAE features that are "strongly activated only on target" by comparing target/retain corpora. It then uses LoRA with a three-part loss (unlearn + retain + coherence) to "fix" these feature activations to zero within the weights. This approach advances the Pareto frontier across unlearn-retain-fluency axes on WMDP-Bio/Cyber, outperforming ELM by 27-34 points and RMU by 5-8 points.

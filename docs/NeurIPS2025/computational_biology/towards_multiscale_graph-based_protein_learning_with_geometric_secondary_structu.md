@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db1b6b73c9d079c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Multiscale Graph-based Protein Learning with Geometric Secondary Structural Motifs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.00862](https://arxiv.org/abs/2602.00862)  
 **Code**: Unavailable  
 **Area**: Medical Imaging
-**Keywords**: protein representation learning, graph neural networks, multiscale, secondary structure, hierarchical graph
+**Keywords**: protein representation learning, graph neural networks, multiscale, secondary structure, hierarchical graph  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/](https://en.papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/)  
 
 ## TL;DR
 This paper proposes SSHG (Secondary Structure-based Hierarchical Graph), a framework that constructs two-level hierarchical graph representations from protein secondary structure motifs — an intra-motif residue-level graph and an inter-motif global graph — and employs a two-stage GNN to learn local and global features respectively. Theoretical guarantees of maximal expressiveness are provided, with empirical improvements in both accuracy and computational efficiency on enzyme classification and ligand affinity prediction tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8eb837212c46ca72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Generalization in RLHF: A Topological Perspective
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2402.10184](https://arxiv.org/abs/2402.10184)  
 **Code**: None  
 **Area**: Alignment, RLHF  
-**Keywords**: RLHF, reward modeling, information topology, tree-structured preference, generalization bounds
+**Keywords**: RLHF, reward modeling, information topology, tree-structured preference, generalization bounds  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/](https://en.papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/)  
 
 ## TL;DR
 Systematically characterizes the flow of reward information in RLHF from the perspective of information topology. At the macro level, RLHF is modeled as an autoencoding process. At the micro level, the Induced Bayesian Network (IBN) is proposed to analyze how preference data topology affects reward generalization, leading to a tree-structured preference data method. This method outperforms the chain-based baseline with an average win rate of 65% across three tasks: HH-RLHF, GSM-8K, and DialogSum.

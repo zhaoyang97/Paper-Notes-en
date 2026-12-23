@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ce530688669d822
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # dgMARK: Decoding-Guided Watermarking for Diffusion Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22985](https://arxiv.org/abs/2601.22985)  
 **Code**: https://dgmark-watermarking.github.io  
 **Area**: Safety  
-**Keywords**: dLLM Watermarking, Decoding Order, Parity Hashing, Robust Detection, Probability-Free Reweighting
+**Keywords**: dLLM Watermarking, Decoding Order, Parity Hashing, Robust Detection, Probability-Free Reweighting  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/](https://en.papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/)  
 
 ## TL;DR
 dgMARK utilizes the "decoding order degree of freedom" inherent in Diffusion Language Models (dLLMs) as a watermarking channel. By prioritizing the decoding of positions that satisfy parity conditions based on a binary hash, it embeds statistically detectable watermarks in models like LLaDA/Dream without modifying token probability distributions, maintaining robustness against insertion, deletion, substitution, and rewriting.

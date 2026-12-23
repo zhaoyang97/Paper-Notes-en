@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ace8462565725279
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSM-Bench: Detecting LLM-Generated Text in Real-World Wikipedia Editing Practices
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zimuL7ZmIi](https://openreview.net/forum?id=zimuL7ZmIi)  
 **Code**: https://github.com (The paper states it is open-sourced; see text for repository)  
 **Area**: AIGC Detection / Machine-Generated Text Detection / NLP Understanding  
-**Keywords**: MGT Detection, Wikipedia, Task-Specific Generation, Multilingual Benchmark, Generalization Asymmetry
+**Keywords**: MGT Detection, Wikipedia, Task-Specific Generation, Multilingual Benchmark, Generalization Asymmetry  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/](https://en.papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/)  
 
 ## TL;DR
 The authors argue that existing Machine-Generated Text (MGT) detection benchmarks rely on free-form prompts like "write an article about machine learning." In contrast, real Wikipedia editing involves **constrained task-specific generation** such as summarization, continuation, and neutralization. Such texts are more similar to human-written text. The authors constructed TSM-Bench, covering 3 languages, 4 tasks, 6 generators, and 12 detectors with 152,910 parallel texts. Results show that SOTA detectors experience a 10–40% accuracy drop on task-specific data compared to generic data, revealing a "generalization asymmetry" where task-specific data generalizes to generic data, but not vice-versa.

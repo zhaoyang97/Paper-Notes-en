@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38c43cb544fc720a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/omnimouse_scaling_properties_of_multi-modal_multi-task_brain_models_on_150b_neur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/omnimouse_scaling_properties_of_multi-modal_multi-task_brain_models_on_150b_neur/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniMouse: Scaling properties of multi-modal, multi-task Brain Models on 150B Neural Tokens
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mEw4lhAn0F](https://openreview.net/forum?id=mEw4lhAn0F)  
 **Code**: https://github.com/enigma-brain/omnimouse  
 **Area**: Computational Neuroscience / Brain Activity Modeling / Multi-modal Multi-task  
-**Keywords**: Brain Foundation Models, Single-neuron tokenization, Multi-task Masking, Scaling Laws, Mouse Visual Cortex
+**Keywords**: Brain Foundation Models, Single-neuron tokenization, Multi-task Masking, Scaling Laws, Mouse Visual Cortex  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/omnimouse_scaling_properties_of_multi-modal_multi-task_brain_models_on_150b_neur/](https://en.papernotes.org/ICLR2026/computational_biology/omnimouse_scaling_properties_of_multi-modal_multi-task_brain_models_on_150b_neur/)  
 
 ## TL;DR
 OmniMouse adopts a unified architecture with single-neuron tokens and flexible masking, jointly performing neural prediction/forecasting, behavior decoding, and stimulus encoding on over 150 billion neural tokens from 73 mouse visual cortices, achieving new SOTA results. It yields a counter-intuitive scaling conclusion: brain activity modeling is currently **data-limited** rather than parameter-limited—increasing data yields continuous gains, while model scale saturates quickly.

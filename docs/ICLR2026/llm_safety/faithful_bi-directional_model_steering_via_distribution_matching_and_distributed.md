@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89978ba56ad1ed7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithful Bi-Directional Model Steering via Distribution Matching and Distributed Interchange Interventions
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.05234](https://arxiv.org/abs/2602.05234)  
 **Code**: [colored-dye/concept_das](https://github.com/colored-dye/concept_das)  
 **Area**: AI Safety  
-**Keywords**: model steering, distribution matching, interchange intervention, mechanistic interpretability, LLM safety
+**Keywords**: model steering, distribution matching, interchange intervention, mechanistic interpretability, LLM safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/](https://en.papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/)  
 
 ## TL;DR
 Concept DAS (CDAS) is proposed to achieve bi-directional model steering through a Jensen-Shannon Divergence (JSD) distribution matching objective and distributed interchange intervention (DII). It realizes systematic control in safety scenarios (bypassing refusals, eliminating backdoors) while preserving the model's general capabilities.

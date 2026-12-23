@@ -14,12 +14,16 @@ date: 2026-10-29
 content_hash: 785d9322dc2cc9ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Hidden ML Training With Zero-Overhead Telemetry
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.19262](https://arxiv.org/abs/2606.19262)  
 **Area**: Safety  
-**Keywords**: compute governance, workload classification, GPU telemetry, adversarial robustness, hardware-enabled mechanisms
+**Keywords**: compute governance, workload classification, GPU telemetry, adversarial robustness, hardware-enabled mechanisms  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/](https://en.papernotes.org/NeurIPS2026/llm_safety/detecting_hidden_ml_training_with_zero_overhead_telemetry/)  
 
 ## TL;DR
 Using always-available and zero-overhead 1 Hz NVML physical telemetry counters, this paper develops a two-stage Random Forest classifier that detects ML training workloads with 98.2% accuracy across 9 GPU models spanning four hardware generations, demonstrating robust asymmetric defense against 20 evasion strategy families under 5 rounds of adversarial co-evolution.

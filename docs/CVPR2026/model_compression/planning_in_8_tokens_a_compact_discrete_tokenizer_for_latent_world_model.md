@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 82ebb93ebde47c09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Planning in 8 Tokens: A Compact Discrete Tokenizer for Latent World Model
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.05438](https://arxiv.org/abs/2603.05438)  
 **Code**: [kdwonn/CompACT](https://kdwonn.github.io/CompACT)  
 **Area**: Model Compression / World Models / Representation Learning  
-**Keywords**: Compact discrete tokenizer, world models, latent space planning, extreme compression, semantic encoding, generative decoding
+**Keywords**: Compact discrete tokenizer, world models, latent space planning, extreme compression, semantic encoding, generative decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/](https://en.papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/)  
 
 ## TL;DR
 

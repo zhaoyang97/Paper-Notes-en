@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42fc336fe76555c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiFi-BRep: High-Fidelity Latent Representation for Robust B-Rep Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_HiFi-BRep_High-Fidelity_Latent_Representation_for_Robust_B-Rep_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/1nnoh/HiFi-BRep  
 **Area**: 3D Generation & Editing  
-**Keywords**: B-Rep Generation, Boundary Representation, Topology-Aware Encoding, One-Stage Decoding, Differentiable Validity Constraints
+**Keywords**: B-Rep Generation, Boundary Representation, Topology-Aware Encoding, One-Stage Decoding, Differentiable Validity Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/](https://en.papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/)  
 
 ## TL;DR
 HiFi-BRep constructs a high-fidelity latent space using a "topology-aware encoder free of padding noise + a one-stage decoder jointly decoding geometry and topology", converting the manifold constraint of "each edge belongs to exactly two faces" into a differentiable training objective. Consequently, it achieves higher structural validity, a smaller gap between "compilable but invalid" outputs, and a 2–7× speedup in inference for CAD Boundary Representation (B-Rep) generation.

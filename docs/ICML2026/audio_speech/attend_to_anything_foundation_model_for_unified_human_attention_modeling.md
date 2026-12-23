@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e66b50c12b1df07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attend to Anything: Foundation Model for Unified Human Attention Modeling
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 9e66b50c12b1df07
 **Code**: https://github.com/wz-zhao/Attend-to-Anything  
 **Area**: Human Understanding / Attention Modeling  
 **Keywords**: Human Attention, Visual Saliency, Hyperbolic Representation, Fokker-Planck Dynamics, Multimodal Foundation Models  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/](https://en.papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/)  
 
 ## TL;DR
 AAM unifies image, video, and audio-visual saliency prediction into a single attention foundation model featuring text conditioning, hyperbolic hierarchical constraints, and Fokker-Planck temporal dynamics. It consistently outperforms specialized models across 16 benchmarks and improves video inference speed to approximately 111 FPS.

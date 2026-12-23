@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b78ae3011ec3dbf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/jailbreaking_multimodal_large_language_models_using_multi-clip_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/jailbreaking_multimodal_large_language_models_using_multi-clip_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreaking Multimodal Large Language Models using Multi-Clip Video
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: b78ae3011ec3dbf9
 **Code**: https://github.com/ChoongwonKang/MCV_Jailbreak.git  
 **Area**: Multimodal VLM / Video Safety Evaluation  
 **Keywords**: Multimodal Safety, Video Input, MLLM Evaluation, Attack Success Rate, Image Filtering Defense  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/jailbreaking_multimodal_large_language_models_using_multi-clip_video/](https://en.papernotes.org/ACL2026/multimodal_vlm/jailbreaking_multimodal_large_language_models_using_multi-clip_video/)  
 
 ## TL;DR
 This paper constructs MCV SafetyBench to evaluate the safety of video MLLMs, discovering that multi-clip and multi-context video inputs systematically increase attack success rates (ASR), while simple filtering of sampled image frames significantly mitigates these risks.

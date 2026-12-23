@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1e624d0c604b80b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/teaming_llms_to_detect_and_mitigate_hallucinations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/teaming_llms_to_detect_and_mitigate_hallucinations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaming LLMs to Detect and Mitigate Hallucinations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19507](https://arxiv.org/abs/2510.19507)  
 **Code**: Not released  
 **Area**: Hallucination Detection
-**Keywords**: Hallucination detection, multi-model consistency, semantic entropy, ensemble voting, inference cost
+**Keywords**: Hallucination detection, multi-model consistency, semantic entropy, ensemble voting, inference cost  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/teaming_llms_to_detect_and_mitigate_hallucinations/](https://en.papernotes.org/NeurIPS2025/hallucination/teaming_llms_to_detect_and_mitigate_hallucinations/)  
 
 ## TL;DR
 

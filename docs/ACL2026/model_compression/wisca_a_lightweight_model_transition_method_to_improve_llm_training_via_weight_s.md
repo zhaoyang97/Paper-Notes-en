@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e647ebf6f0863ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/wisca_a_lightweight_model_transition_method_to_improve_llm_training_via_weight_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/wisca_a_lightweight_model_transition_method_to_improve_llm_training_via_weight_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # WISCA: A Lightweight Model Transition Method to Improve LLM Training via Weight Scaling
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2508.16676](https://arxiv.org/abs/2508.16676)  
 **Code**: None  
 **Area**: Model Compression / Training Optimization  
-**Keywords**: Weight Scaling, Equivalent Models, Loss Landscape, GQA Optimization, LoRA
+**Keywords**: Weight Scaling, Equivalent Models, Loss Landscape, GQA Optimization, LoRA  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/wisca_a_lightweight_model_transition_method_to_improve_llm_training_via_weight_s/](https://en.papernotes.org/ACL2026/model_compression/wisca_a_lightweight_model_transition_method_to_improve_llm_training_via_weight_s/)  
 
 ## TL;DR
 

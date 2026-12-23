@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7cd607de2358905
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/ni-tex_non-isometric_image-based_garment_texture_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/ni-tex_non-isometric_image-based_garment_texture_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # NI-Tex: Non-isometric Image-based Garment Texture Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d7cd607de2358905
 **Code**: [Available](https://github.com/SII-Hui/NI-Tex)  
 **Area**: 3D Generation & Editing  
 **Keywords**: Garment texture generation, PBR materials, Non-isometric deformation, Uncertainty-guided baking, Cross-topology augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/ni-tex_non-isometric_image-based_garment_texture_generation/](https://en.papernotes.org/CVPR2026/3d_generation/ni-tex_non-isometric_image-based_garment_texture_generation/)  
 
 ## TL;DR
 

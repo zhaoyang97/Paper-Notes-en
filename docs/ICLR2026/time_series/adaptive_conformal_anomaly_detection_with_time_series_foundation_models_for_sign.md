@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: fcbd71c503d0b8d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Conformal Anomaly Detection with Time Series Foundation Models for Signal Monitoring
 
 **Conference**: ICLR 2026  
 **Code**: [github.com/ibm-granite/granite-tsfm](https://github.com/ibm-granite/granite-tsfm/tree/main/notebooks/hfdemo/adaptive_conformal_tsad)  
 **Area**: Time Series  
 **Keywords**: Time Series Foundation Models, Conformal Prediction, Adaptive Anomaly Detection, Signal Monitoring, False Positive Rate Control  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/](https://en.papernotes.org/ICLR2026/time_series/adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign/)  
 
 ## TL;DR
 The authors propose W1-ACAS: a post-hoc, tuning-free adaptive conformal anomaly detection framework. It maps prediction errors from pre-trained Time Series Foundation Models (TSFMs) into anomaly scores directly interpretable as false positive rates (p-values) and learns weights online by minimizing the Wasserstein distance to maintain stable false positive control under non-stationary data.

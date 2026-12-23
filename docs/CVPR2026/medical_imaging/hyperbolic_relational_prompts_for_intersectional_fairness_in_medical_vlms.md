@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5870c76201df1be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Relational Prompts for Intersectional Fairness in Medical VLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Hyperbolic_Relational_Prompts_for_Intersectional_Fairness_in_Medical_VLMs_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Medical Imaging / Multimodal VLM / Fairness  
-**Keywords**: Medical VLM, Intersectional Fairness, Hyperbolic Geometry, Relational Graph, Prompt Learning
+**Keywords**: Medical VLM, Intersectional Fairness, Hyperbolic Geometry, Relational Graph, Prompt Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/](https://en.papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/)  
 
 ## TL;DR
 FRP transforms "prompt generation" in medical VLMs from isolated sample processing into **dynamic relational reasoning**: it employs a sample relational graph to capture fine-grained dependencies and utilizes **hyperbolic graph layers** to explicitly model the hierarchical structure of intersectional identities (e.g., race × gender). This mitigates "intersectional blindness" while achieving SOTA diagnostic AUC (FairVLMed 77.50%, Harvard-GF 85.94%).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fd581e5c656e822a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/electromagnetic_inverse_scattering_from_a_single_transmitter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/electromagnetic_inverse_scattering_from_a_single_transmitter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Electromagnetic Inverse Scattering from a Single Transmitter
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fd581e5c656e822a
 **Code**: https://gomenei.github.io/SingleTX-EISP/  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Electromagnetic inverse scattering, Relative permittivity reconstruction, Data-driven inversion, Single transmitter, Implicit neural representation  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/electromagnetic_inverse_scattering_from_a_single_transmitter/](https://en.papernotes.org/CVPR2026/physics/electromagnetic_inverse_scattering_from_a_single_transmitter/)  
 
 ## TL;DR
 This paper reformulates the Electromagnetic Inverse Scattering Problem (EISP) from "per-sample physical optimization" to "end-to-end data-driven regression." By using an MLP to directly map received scattered fields and spatial coordinates to local relative permittivity, the method leverages data distribution priors learned from the training set to compensate for the information deficiency in sparse measurements. It achieves high-quality reconstruction using only a **single transmitter** for the first time, with inference speeds over 70,000 times faster than previous SOTA methods.

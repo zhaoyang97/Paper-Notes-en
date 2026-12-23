@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d30360fab997887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/x-avdt_audio-visual_cross-attention_for_robust_deepfake_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/x-avdt_audio-visual_cross-attention_for_robust_deepfake_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-AVDT: Audio-Visual Cross-Attention for Robust Deepfake Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_X-AVDT_Audio-Visual_Cross-Attention_for_Robust_Deepfake_Detection_CVPR_2026_paper.html)  
 **Code**: TBD (Original text states "Code is available at X-AVDT")  
 **Area**: Safety  
-**Keywords**: Audio-Visual Deepfake, Cross-Attention, DDIM Inversion, Internal Generator Signals, Cross-Generator Generalization
+**Keywords**: Audio-Visual Deepfake, Cross-Attention, DDIM Inversion, Internal Generator Signals, Cross-Generator Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/x-avdt_audio-visual_cross-attention_for_robust_deepfake_detection/](https://en.papernotes.org/CVPR2026/llm_safety/x-avdt_audio-visual_cross-attention_for_robust_deepfake_detection/)  
 
 
 ## TL;DR

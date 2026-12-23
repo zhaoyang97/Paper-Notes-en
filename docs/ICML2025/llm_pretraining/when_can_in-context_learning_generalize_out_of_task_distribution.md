@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 769ba32d5ca14e6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/when_can_in-context_learning_generalize_out_of_task_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/when_can_in-context_learning_generalize_out_of_task_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Can In-Context Learning Generalize Out of Task Distribution?
 
 **Conference**: ICML2025  
 **arXiv**: [2506.05574](https://arxiv.org/abs/2506.05574)  
 **Code**: [GitHub](https://github.com/cwgoddard/OOD_ICL)  
 **Area**: LLM Pre-training  
-**Keywords**: in-context learning, out-of-distribution generalization, task diversity, phase transition, linear regression, transformer, specialization
+**Keywords**: in-context learning, out-of-distribution generalization, task diversity, phase transition, linear regression, transformer, specialization  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/when_can_in-context_learning_generalize_out_of_task_distribution/](https://en.papernotes.org/ICML2025/llm_pretraining/when_can_in-context_learning_generalize_out_of_task_distribution/)  
 
 ## TL;DR
 

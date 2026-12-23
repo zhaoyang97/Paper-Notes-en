@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc8a5080ddfc708f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/genvdm_generating_vector_displacement_maps_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/genvdm_generating_vector_displacement_maps_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenVDM: Generating Vector Displacement Maps From a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00605](https://arxiv.org/abs/2503.00605)  
 **Code**: [https://yyuezhi.github.io/GenVDM/](https://yyuezhi.github.io/GenVDM/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Vector Displacement Maps, Single-image 3D Reconstruction, Multi-view Normal Generation, Neural Deformation Field, 3D Modeling
+**Keywords**: Vector Displacement Maps, Single-image 3D Reconstruction, Multi-view Normal Generation, Neural Deformation Field, 3D Modeling  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/genvdm_generating_vector_displacement_maps_from_a_single_image/](https://en.papernotes.org/CVPR2025/3d_generation/genvdm_generating_vector_displacement_maps_from_a_single_image/)  
 
 ## TL;DR
 

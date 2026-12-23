@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: a058af31668d1625
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hystar: Hypernetwork-driven Style-adaptive Retrieval via Dynamic SVD Modulation
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: a058af31668d1625
 **Full Text Cache**: paper_cache/ICLR2026/or-hystar_hypernetwork-driven_style-adaptive_retrieval_via_dynamic_svd_modulation.txt
 **Code**: To be confirmed  
 **Area**: Physics & Scientific Computing  
-**Keywords**: To be supplemented
+**Keywords**: To be supplemented  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 To be supplemented after in-depth reading.

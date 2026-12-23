@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable-WorldModel: A Platform for Reproducible World Modeling Research and Evaluation
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=ApzyaGdg38](https://openreview.net/forum?id=ApzyaGdg38)  
 **Code**: [https://github.com/stable-worldmodel/stable-worldmodel](https://github.com/stable-worldmodel/stable-worldmodel)  
 **Area**: Reinforcement Learning  
-**Keywords**: world models, model predictive control, zero-shot generalization, reproducibility benchmark, high-throughput data loading
+**Keywords**: world models, model predictive control, zero-shot generalization, reproducibility benchmark, high-throughput data loading  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/)  
 
 ## TL;DR
 Addressing core bottlenecks in world modeling research—fragmented codebases, multimodal video I/O starvation, and non-standardized generalization testing—this work presents stable-worldmodel, an open-source reproducible platform providing a high-performance Lance-based data layer, plug-and-play planning solvers, and controllable factor-of-variation evaluation suites.

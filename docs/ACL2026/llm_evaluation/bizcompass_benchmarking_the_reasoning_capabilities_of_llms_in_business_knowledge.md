@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66665db7b90d083e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/bizcompass_benchmarking_the_reasoning_capabilities_of_llms_in_business_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/bizcompass_benchmarking_the_reasoning_capabilities_of_llms_in_business_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # BizCompass: Benchmarking the Reasoning Capabilities of LLMs in Business Knowledge and Applications
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17305](https://arxiv.org/abs/2604.17305)  
 **Code**: [https://bizcompass.dev.ypemc.com/](https://bizcompass.dev.ypemc.com/)  
 **Area**: LLM Evaluation  
-**Keywords**: Business reasoning benchmark, knowledge and application assessment, LLM capability diagnostics, finance and economics, dual-axis design
+**Keywords**: Business reasoning benchmark, knowledge and application assessment, LLM capability diagnostics, finance and economics, dual-axis design  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/bizcompass_benchmarking_the_reasoning_capabilities_of_llms_in_business_knowledge/](https://en.papernotes.org/ACL2026/llm_evaluation/bizcompass_benchmarking_the_reasoning_capabilities_of_llms_in_business_knowledge/)  
 
 ## TL;DR
 

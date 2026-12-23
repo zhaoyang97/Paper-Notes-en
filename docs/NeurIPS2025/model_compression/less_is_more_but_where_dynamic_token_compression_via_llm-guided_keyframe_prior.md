@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 325ca3e6798bff09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/less_is_more_but_where_dynamic_token_compression_via_llm-guided_keyframe_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/less_is_more_but_where_dynamic_token_compression_via_llm-guided_keyframe_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less is More but Where: Dynamic Token Compression via LLM-Guided Keyframe Prior
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.06866](https://arxiv.org/abs/2512.06866)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: video-understanding, token-compression, vllm, efficiency, keyframe-selection
+**Keywords**: video-understanding, token-compression, vllm, efficiency, keyframe-selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/less_is_more_but_where_dynamic_token_compression_via_llm-guided_keyframe_prior/](https://en.papernotes.org/NeurIPS2025/model_compression/less_is_more_but_where_dynamic_token_compression_via_llm-guided_keyframe_prior/)  
 
 ## TL;DR
 

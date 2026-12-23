@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 98c2dc1235a1661c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Guided Evolutionary Program Synthesis for Quasi-Monte Carlo Design
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 98c2dc1235a1661c
 **Code**: [https://github.com/hockeyguy123/openevolve-star-discrepancy](https://github.com/hockeyguy123/openevolve-star-discrepancy)  
 **Area**: Code Intelligence / LLM Scientific Discovery / Quasi-Monte Carlo  
 **Keywords**: Program Synthesis, Evolutionary Search, Low-Discrepancy Point Sets, Star Discrepancy, Sobol' Sequences, AlphaEvolve  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/](https://en.papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/)  
 
 ## TL;DR
 Two long-standing Quasi-Monte Carlo (QMC) design problems—constructing finite point sets with low star discrepancy and selecting Sobol' direction numbers—are reformulated as "program synthesis" tasks. An LLM acts as an intelligent mutation operator within an evolutionary loop to search for generating code. Without any task-specific training, this approach reproduces known optimal solutions and sets new benchmarks for several finite-scale and high-dimensional financial pricing scenarios.

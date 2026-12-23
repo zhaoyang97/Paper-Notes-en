@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f3bd8396e42d862
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ada-Diffuser: Latent-Aware Adaptive Diffusion for Decision-Making
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PKifFVXtSR](https://openreview.net/forum?id=PKifFVXtSR)  
 **Code**: Project Page <https://sites.google.com/view/ada-diffuser>  
 **Area**: Reinforcement Learning / Diffusion Decision-Making  
-**Keywords**: Diffusion Decision-Making, Latent Variable Identification, POMDP, Autoregressive Diffusion, Causal Generation
+**Keywords**: Diffusion Decision-Making, Latent Variable Identification, POMDP, Autoregressive Diffusion, Causal Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/](https://en.papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/)  
 
 ## TL;DR
 Ada-Diffuser explicitly incorporates "time-evolving hidden contexts (wind, goals, skills)" into diffusion-based decision models. It theoretically demonstrates that latent variables can be identified using a small temporal block of only 4 adjacent observations. By employing a "denoising-refinement" mechanism and zig-zag sampling, the model performs online latent inference and planning/control, consistently outperforming existing diffusion planners and latent context baselines across 23 settings in 8 environments.

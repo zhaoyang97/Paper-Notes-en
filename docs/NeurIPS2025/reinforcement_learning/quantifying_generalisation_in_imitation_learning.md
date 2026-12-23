@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8df8f3547c78cac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/quantifying_generalisation_in_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/quantifying_generalisation_in_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Generalisation in Imitation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24784](https://arxiv.org/abs/2509.24784)  
 **Code**: [https://github.com/NathanGavenski/Labyrinth](https://github.com/NathanGavenski/Labyrinth)  
 **Area**: Reinforcement Learning
-**Keywords**: imitation learning, generalisation evaluation, benchmark environment, maze navigation, benchmark
+**Keywords**: imitation learning, generalisation evaluation, benchmark environment, maze navigation, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/quantifying_generalisation_in_imitation_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/quantifying_generalisation_in_imitation_learning/)  
 
 ## TL;DR
 This paper proposes the Labyrinth benchmark environment, which achieves strict separation between training and evaluation data through controllable maze structure variations. It reveals severe deficiencies in the structural generalisation of current imitation learning methods (best method achieves only 5% success rate on the test set) and provides a systematic tool for evaluating generalisation in imitation learning.

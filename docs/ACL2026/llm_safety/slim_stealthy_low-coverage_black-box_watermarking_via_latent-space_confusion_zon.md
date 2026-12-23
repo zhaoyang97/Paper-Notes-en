@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09e7a70b3a2921b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLIM: Stealthy Low-Coverage Black-Box Watermarking via Latent-Space Confusion Zones
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.03242](https://arxiv.org/abs/2601.03242)  
 **Code**: https://github.com/Henry-WWHHYY/SLIM/  
 **Area**: LLM Security / Data Watermarking / Training Data Attribution  
-**Keywords**: Data Watermarking, Black-box Verification, Low Coverage, Latent-Space Confusion, Training Data Provenance
+**Keywords**: Data Watermarking, Black-box Verification, Low Coverage, Latent-Space Confusion, Training Data Provenance  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/](https://en.papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/)  
 
 ## TL;DR
 SLIM proposes a low-coverage data watermarking approach for individual data owners: by making the model learn divergent continuations for similar prefixes within a local latent space, the model exhibits statistically detectable local instability during black-box generation.

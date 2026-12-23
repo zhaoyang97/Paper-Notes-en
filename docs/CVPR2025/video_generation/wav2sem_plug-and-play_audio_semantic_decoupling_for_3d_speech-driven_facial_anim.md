@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 053c55eaa1868568
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/wav2sem_plug-and-play_audio_semantic_decoupling_for_3d_speech-driven_facial_anim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/wav2sem_plug-and-play_audio_semantic_decoupling_for_3d_speech-driven_facial_anim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wav2Sem: Plug-and-Play Audio Semantic Decoupling for 3D Speech-Driven Facial Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.23290](https://arxiv.org/abs/2505.23290)  
 **Code**: [https://github.com/wslh852/Wav2Sem.git](https://github.com/wslh852/Wav2Sem.git)  
 **Area**: Human Understanding  
-**Keywords**: Speech-driven facial animation, near-homophonic syllable decoupling, semantic features, plug-and-play module, self-supervised audio models
+**Keywords**: Speech-driven facial animation, near-homophonic syllable decoupling, semantic features, plug-and-play module, self-supervised audio models  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/wav2sem_plug-and-play_audio_semantic_decoupling_for_3d_speech-driven_facial_anim/](https://en.papernotes.org/CVPR2025/video_generation/wav2sem_plug-and-play_audio_semantic_decoupling_for_3d_speech-driven_facial_anim/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ba95a9cb379565b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hear you are: Teaching LLMs Spatial Reasoning with Vision and Spatial Sound
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ba95a9cb379565b0
 **Code**: None (Authors state datasets and training code will be open-sourced)  
 **Area**: Multimodal VLM  
 **Keywords**: Spatial Reasoning, Binaural Spatial Audio, Audio-Visual Question Answering (AVQA), Multimodal LLM, Sound Source Localization  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/](https://en.papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/)  
 
 ## TL;DR
 This paper proposes the "Audio-Visual Spatial Reasoning" task and synthesizes a million-scale QA dataset, Hear You Are QA, featuring binaural audio and $360^{\circ}$ panoramas using SoundSpaces 2.0. It trains "Hear You Are LLM," a multimodal large model connecting a binaural spatial audio encoder and a panoramic vision encoder to Qwen2-7B. In scenarios solvable only through spatial cues—such as "semantic mismatch between sound and visual objects" or "multiple identical objects distinguishable only by orientation"—it significantly outperforms baselines using only monaural audio.

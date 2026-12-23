@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54a70055b491a997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoRE: 3D Visual Geometry Reconstruction Meets Mixture-of-Experts
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_MoRE_3D_Visual_Geometry_Reconstruction_Meets_Mixture-of-Experts_CVPR_2026_paper.html)  
 **Code**: Project Page https://g-1nonly.github.io/MoRE_Website/ (Code TBD)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward 3D Reconstruction, Mixture-of-Experts (MoE), Visual Geometry Foundation Models, Depth Refinement, Multi-task Learning
+**Keywords**: Feed-forward 3D Reconstruction, Mixture-of-Experts (MoE), Visual Geometry Foundation Models, Depth Refinement, Multi-task Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/](https://en.papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/)  
 
 ## TL;DR
 MoRE introduces Mixture-of-Experts (MoE) routing into feed-forward dense 3D geometry foundation models represented by VGGT. This allows different experts to specialize in heterogeneous scenes such as indoor/outdoor, objects, humans, or dynamic environments. Combined with confidence-guided depth refinement and dense semantic feature fusion, it achieves SOTA performance across four tasks: point maps, depth, camera poses, and surface normals.

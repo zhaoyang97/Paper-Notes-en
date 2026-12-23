@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: db8312c6b7de78c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/ai_progress_should_be_measured_by_capability-per-resource_not_scale_alone_a_fram/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/ai_progress_should_be_measured_by_capability-per-resource_not_scale_alone_a_fram/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI Progress Should Be Measured by Capability-Per-Resource, Not Scale Alone: A Framework for Gradient-Guided Resource Allocation in LLMs
 
 **Conference**: NEURIPS2025
 **arXiv**: [2511.01077](https://arxiv.org/abs/2511.01077)  
 **Code**: None (Position Paper)  
 **Area**: LLM Pre-training
-**Keywords**: capability-per-resource, gradient blueprint, parameter-efficient fine-tuning, resource efficiency, scaling law, sustainable AI
+**Keywords**: capability-per-resource, gradient blueprint, parameter-efficient fine-tuning, resource efficiency, scaling law, sustainable AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/ai_progress_should_be_measured_by_capability-per-resource_not_scale_alone_a_fram/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/ai_progress_should_be_measured_by_capability-per-resource_not_scale_alone_a_fram/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37ba6a2992de1fa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/learnable_infinite_taylor_gaussian_for_dynamic_view_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/learnable_infinite_taylor_gaussian_for_dynamic_view_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnable Infinite Taylor Gaussian for Dynamic View Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04282](https://arxiv.org/abs/2412.04282)  
 **Code**: [Project Page](https://ellisonking.github.io/TaylorGaussian)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: dynamic scene, 3D Gaussian Splatting, Taylor series, Peano remainder, novel view synthesis
+**Keywords**: dynamic scene, 3D Gaussian Splatting, Taylor series, Peano remainder, novel view synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/learnable_infinite_taylor_gaussian_for_dynamic_view_rendering/](https://en.papernotes.org/CVPR2025/3d_reconstruction/learnable_infinite_taylor_gaussian_for_dynamic_view_rendering/)  
 
 ## TL;DR
 

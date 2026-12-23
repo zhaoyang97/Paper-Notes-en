@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 080d739aecc512c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/towards_long-horizon_vision-language_navigation_platform_benchmark_and_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/towards_long-horizon_vision-language_navigation_platform_benchmark_and_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Long-Horizon Vision-Language Navigation: Platform, Benchmark and Method
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09082](https://arxiv.org/abs/2412.09082)  
 **Code**: [https://hcplab-sysu.github.io/LH-VLN](https://hcplab-sysu.github.io/LH-VLN)  
 **Area**: Robotics / Vision-Language Navigation  
-**Keywords**: Long-horizon navigation, multi-stage task, vision-language navigation, memory mechanism, benchmark evaluation
+**Keywords**: Long-horizon navigation, multi-stage task, vision-language navigation, memory mechanism, benchmark evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/towards_long-horizon_vision-language_navigation_platform_benchmark_and_method/](https://en.papernotes.org/CVPR2025/robotics/towards_long-horizon_vision-language_navigation_platform_benchmark_and_method/)  
 
 ## TL;DR
 

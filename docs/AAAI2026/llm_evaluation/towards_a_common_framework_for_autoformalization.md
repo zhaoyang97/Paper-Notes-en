@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85740839230dd3eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/towards_a_common_framework_for_autoformalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/towards_a_common_framework_for_autoformalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Common Framework for Autoformalization
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.09810](https://arxiv.org/abs/2509.09810)  
 **Code**: None  
 **Area**: LLM Evaluation
-**Keywords**: autoformalization, formalization, LLM, semantic parsing, formal verification
+**Keywords**: autoformalization, formalization, LLM, semantic parsing, formal verification  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/towards_a_common_framework_for_autoformalization/](https://en.papernotes.org/AAAI2026/llm_evaluation/towards_a_common_framework_for_autoformalization/)  
 
 ## TL;DR
 

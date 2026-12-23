@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 51ac26865d308df2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/beyond_accuracy_dissecting_mathematical_reasoning_for_llms_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/beyond_accuracy_dissecting_mathematical_reasoning_for_llms_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Accuracy: Dissecting Mathematical Reasoning for LLMs Under Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04723](https://arxiv.org/abs/2506.04723)  
 **Code**: [https://sparkle-reasoning.github.io/](https://sparkle-reasoning.github.io/)  
 **Area**: Interpretability
-**Keywords**: SPARKLE, GRPO, plan following, knowledge integration, subproblem decomposition, multi-stage RL
+**Keywords**: SPARKLE, GRPO, plan following, knowledge integration, subproblem decomposition, multi-stage RL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/beyond_accuracy_dissecting_mathematical_reasoning_for_llms_u/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/beyond_accuracy_dissecting_mathematical_reasoning_for_llms_u/)  
 
 ## TL;DR
 This paper proposes SPARKLE, a three-axis analytical framework (plan following, knowledge integration, subproblem decomposition) for fine-grained dissection of how RL shapes LLM reasoning behavior. The analysis reveals that RL primarily enhances knowledge integration and planning flexibility rather than plan execution. The paper further introduces SparkleRL-PSS, a multi-stage RL training pipeline that effectively exploits hard problem data via partial step scaffolding.

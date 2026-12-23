@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 42ee0a227592cdb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near Optimal Robust Federated Learning Against Data Poisoning Attack
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 42ee0a227592cdb3
 **Code**: TBD  
 **Area**: Learning Theory / Robust Federated Learning  
 **Keywords**: Data Poisoning, Federated Learning, Minimax Lower Bound, Robustness, H-divergence, VC dimension  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/](https://en.papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/)  
 
 ## TL;DR
 Addressing the "low data per worker, high number of workers" data poisoning scenario in Federated Learning, this paper first provides the minimax lower bound of attack loss and then designs a two-stage mechanism involving "training a discriminator to assign reliability weights" to workers. This ensures that the upper bound **asymptotically matches the lower bound** as $m\to\infty$, and the attack loss depends only on the task's VC dimension $d$ rather than the gradient dimension.

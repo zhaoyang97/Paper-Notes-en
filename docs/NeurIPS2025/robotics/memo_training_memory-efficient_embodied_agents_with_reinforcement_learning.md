@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b71ec873c680e90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/memo_training_memory-efficient_embodied_agents_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/memo_training_memory-efficient_embodied_agents_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memo: Training Memory-Efficient Embodied Agents with Reinforcement Learning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.19732](https://arxiv.org/abs/2510.19732)  
 **Code**: [GitHub](https://github.com/gunshi/memo)  
 **Area**: Reinforcement Learning
-**Keywords**: Memory Augmentation, Transformer, Context Compression, Long-Horizon Planning, Embodied Intelligence
+**Keywords**: Memory Augmentation, Transformer, Context Compression, Long-Horizon Planning, Embodied Intelligence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/memo_training_memory-efficient_embodied_agents_with_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/robotics/memo_training_memory-efficient_embodied_agents_with_reinforcement_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a2011a60c0817bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Purging the Gray Zone: Latent-Geometric Denoising for Precise Knowledge Boundary Awareness
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14324](https://arxiv.org/abs/2604.14324)  
 **Code**: [GitHub](https://github.com/Notbesidemoon/GeoDe)  
 **Area**: Image Restoration  
-**Keywords**: Knowledge boundary awareness, abstention fine-tuning, latent space probe, geometric denoising, hallucination mitigation
+**Keywords**: Knowledge boundary awareness, abstention fine-tuning, latent space probe, geometric denoising, hallucination mitigation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/](https://en.papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/)  
 
 ## TL;DR
 This paper proposes the GeoDe framework, which constructs a truth hyperplane by training linear probes in the LLM latent space. Using the geometric distance from samples to the hyperplane as a confidence signal, it filters high-quality abstention fine-tuning data, effectively eliminating "gray zone" noise near decision boundaries to significantly enhance model truthfulness and reliability.

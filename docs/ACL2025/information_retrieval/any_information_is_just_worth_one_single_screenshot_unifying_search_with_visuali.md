@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b5fabd754025eeb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any Information Is Just Worth One Single Screenshot: Unifying Search With Visualized Information Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11431](https://arxiv.org/abs/2502.11431)  
 **Area**: Multimodal VLM / Information Retrieval  
-**Keywords**: Visualized Information Retrieval, Screenshot Representation, Multimodal Retrieval, Unified Search, Cross-modal Embeddings
+**Keywords**: Visualized Information Retrieval, Screenshot Representation, Multimodal Retrieval, Unified Search, Cross-modal Embeddings  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/](https://en.papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/)  
 
 ## TL;DR
 This paper formally defines the Visualized Information Retrieval (Vis-IR) paradigm, which uniformly renders multimodal information into screenshots for retrieval. It constructs the VIRA dataset containing 13 million screenshots, the UniSE retrieval model family, and the MVRB benchmark, laying the foundation for unified search engines.

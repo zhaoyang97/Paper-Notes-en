@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b299521c4e69ba88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Recall with Transformers Beyond Orthogonal Embeddings
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.15923](https://arxiv.org/abs/2603.15923)  
 **Code**: None  
 **Area**: Transformer Theory / Optimization Theory  
-**Keywords**: Transformer, Memory and Retrieval, Storage Capacity, Non-orthogonal Embeddings, Gradient Descent Analysis
+**Keywords**: Transformer, Memory and Retrieval, Storage Capacity, Non-orthogonal Embeddings, Gradient Descent Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings/](https://en.papernotes.org/ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings/)  
 
 ## TL;DR
 

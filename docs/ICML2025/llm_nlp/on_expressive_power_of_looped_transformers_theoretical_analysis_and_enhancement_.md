@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a6322f0ec1f25e26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Expressive Power of Looped Transformers: Theoretical Analysis and Enhancement via Timestep Encoding
 
 **Conference**: ICML2025  
 **arXiv**: [2410.01405](https://arxiv.org/abs/2410.01405)  
 **Code**: [kevin671/tmlt](https://github.com/kevin671/tmlt)  
 **Area**: LLM/NLP  
-**Keywords**: Looped Transformer, Expressive Power, Approximation Rate, Weight Sharing, Timestep Encoding, Universal Approximation, Modulus of Continuity
+**Keywords**: Looped Transformer, Expressive Power, Approximation Rate, Weight Sharing, Timestep Encoding, Universal Approximation, Modulus of Continuity  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/](https://en.papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c21113efc15bd58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/molm_mixture_of_lora_markers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/molm_mixture_of_lora_markers/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOLM: Mixture of LoRA Markers
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00293](https://arxiv.org/abs/2510.00293)  
 **Code**: Undisclosed  
 **Area**: Image Generation  
-**Keywords**: Watermarking, LoRA, Diffusion Models, Routing Mechanism, Robustness
+**Keywords**: Watermarking, LoRA, Diffusion Models, Routing Mechanism, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/molm_mixture_of_lora_markers/](https://en.papernotes.org/ICLR2026/image_generation/molm_mixture_of_lora_markers/)  
 
 ## TL;DR
 

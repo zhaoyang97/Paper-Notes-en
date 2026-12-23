@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 053ea5eea6f39dc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Redundancy in Multimodal Large Language Models with Multiple Vision Encoders
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 053ea5eea6f39dc7
 **Code**: [https://github.com/MaoSong2022/Encoder-Redundancy](https://github.com/MaoSong2022/Encoder-Redundancy)  
 **Area**: Multimodal Large Language Models / Vision Encoder Architecture Analysis  
 **Keywords**: Multiple Vision Encoders, Encoder Redundancy, MLLM Efficiency, Conditional Utilization Rate (CUR), Information Gap (IG)  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/](https://en.papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/)  
 
 ## TL;DR
 By systematically masking individual vision encoders in multi-encoder MLLMs, this paper reveals that the "more encoders the better" assumption is a fallacy. It proposes two metrics, CUR and IG, to quantify the marginal contribution and redundancy of each encoder, proving that most tasks can maintain over 90% performance with only 1–2 encoders while significantly reducing training and inference costs.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7df7148325ca9a3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAKE: Steering Activations for Knowledge Editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01751](https://arxiv.org/abs/2503.01751)  
 **Code**: [axa-rev-research/knowledge-editing](https://github.com/axa-rev-research/knowledge-editing)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Activation Steering, Optimal Transport, Distribution Mapping, Robustness
+**Keywords**: Knowledge Editing, Activation Steering, Optimal Transport, Distribution Mapping, Robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/](https://en.papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/)  
 
 ## TL;DR
 

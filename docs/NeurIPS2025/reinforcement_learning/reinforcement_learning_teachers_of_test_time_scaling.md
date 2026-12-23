@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e413671cf25550a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning Teachers of Test Time Scaling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08388](https://arxiv.org/abs/2506.08388)  
 **Code**: [GitHub](https://github.com/SakanaAI/RLT)  
 **Area**: Reinforcement Learning
-**Keywords**: Reasoning Language Models, Knowledge Distillation, Reinforcement Learning, Test-Time Inference, Teacher-Student Framework
+**Keywords**: Reasoning Language Models, Knowledge Distillation, Reinforcement Learning, Test-Time Inference, Teacher-Student Framework  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling/)  
 
 ## TL;DR
 

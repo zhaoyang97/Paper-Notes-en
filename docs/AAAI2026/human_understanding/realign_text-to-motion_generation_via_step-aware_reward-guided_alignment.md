@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eef5a63d384028cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/realign_text-to-motion_generation_via_step-aware_reward-guided_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/realign_text-to-motion_generation_via_step-aware_reward-guided_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReAlign: Text-to-Motion Generation via Step-Aware Reward-Guided Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19217](https://arxiv.org/abs/2511.19217)  
 **Code**: [https://wengwanjiang.github.io/ReAlign-page](https://wengwanjiang.github.io/ReAlign-page)  
 **Area**: Image Generation
-**Keywords**: Text-to-Motion Generation, Diffusion Models, Reward-Guided Sampling, Text-Motion Alignment, Plug-and-Play
+**Keywords**: Text-to-Motion Generation, Diffusion Models, Reward-Guided Sampling, Text-Motion Alignment, Plug-and-Play  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/realign_text-to-motion_generation_via_step-aware_reward-guided_alignment/](https://en.papernotes.org/AAAI2026/human_understanding/realign_text-to-motion_generation_via_step-aware_reward-guided_alignment/)  
 
 ## TL;DR
 

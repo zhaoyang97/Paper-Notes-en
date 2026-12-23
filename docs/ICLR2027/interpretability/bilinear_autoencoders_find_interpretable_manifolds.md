@@ -14,6 +14,9 @@ content_hash: 6d4ae718c425180a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilinear autoencoders find interpretable manifolds
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=8DjmmLUDAy](https://openreview.net/forum?id=8DjmmLUDAy)  
 **Code**: [https://github.com/tdooms/bae](https://github.com/tdooms/bae)  
 **Area**: Interpretability  
-**Keywords**: Bilinear Autoencoder, Mechanistic Interpretability, Concept Manifolds, Quadratic Representation Hypothesis, Dictionary Learning
+**Keywords**: Bilinear Autoencoder, Mechanistic Interpretability, Concept Manifolds, Quadratic Representation Hypothesis, Dictionary Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/](https://en.papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/)  
 
 ## TL;DR
 This paper introduces bilinear autoencoders that learn low-rank quadratic latents in the lifted product space of activations, enabling unsupervised discovery of multi-dimensional interpretable concept manifolds directly from weight eigendecomposition while systematically reducing reconstruction error over linear sparse autoencoders.

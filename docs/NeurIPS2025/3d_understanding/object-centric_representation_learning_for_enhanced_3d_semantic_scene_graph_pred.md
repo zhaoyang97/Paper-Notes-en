@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50eff8fede7b0bd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object-Centric Representation Learning for Enhanced 3D Semantic Scene Graph Prediction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04714](https://arxiv.org/abs/2510.04714)  
 **Code**: [https://github.com/VisualScienceLab-KHU/OCRL-3DSSG-Codes](https://github.com/VisualScienceLab-KHU/OCRL-3DSSG-Codes)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D semantic scene graph, object-centric representation, contrastive pre-training, GNN, relation prediction
+**Keywords**: 3D semantic scene graph, object-centric representation, contrastive pre-training, GNN, relation prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/](https://en.papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/)  
 
 ## TL;DR
 Through empirical analysis, this paper identifies object feature discriminability as the critical bottleneck in 3D scene graph predicate prediction (object misclassification accounts for 92%+ of predicate errors). It proposes an independently contrastively pre-trained object encoder (3D-2D-Text tri-modal alignment), a geometry-regularized relation encoder, and a bidirectional edge-gated GNN, achieving new SOTA on 3DSSG with Object R@1 59.53% and Predicate R@50 91.40%.

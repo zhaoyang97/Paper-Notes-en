@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e61fb29041520c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Aware Graph Hypernetworks for Neural Program Synthesis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x7zOzUwtR7](https://openreview.net/forum?id=x7zOzUwtR7)  
 **Code**: Yes (App. F promises open-source code and datasets)  
 **Area**: Graph Learning / Hypernetworks / Neural Program Synthesis / Meta-Learning  
-**Keywords**: Neural Program Synthesis, Hypernetworks, Neural Graphs, Permutation Symmetry, OOD Generalization
+**Keywords**: Neural Program Synthesis, Hypernetworks, Neural Graphs, Permutation Symmetry, OOD Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/](https://en.papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/)  
 
 ## TL;DR
 This paper recasts "program synthesis" as continuous optimization within the weight space of a fixed network architecture and proposes Meta-GNN, a structure-aware graph hypernetwork. By representing the target network as a "neural graph" (weights as edges, biases as nodes) and tying encoding/message/decoding parameters within permutation equivalence groups, it collapses redundant supervision caused by neuron permutations. This enables direct one-shot generation of entire weight sets from user intent and significantly improves OOD generalization to unseen intents.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6a7d8564a65b9e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing Numeracy Gaps: A Benchmark to Evaluate Fundamental Numerical Abilities in Large Language Models
 
 **Conference**: ACL2025  
 **arXiv**: [2502.11075](https://arxiv.org/abs/2502.11075)  
 **Code**: [TreeAI-Lab/NumericBench](https://github.com/TreeAI-Lab/NumericBench)  
 **Area**: LLM Evaluation  
-**Keywords**: numerical reasoning, benchmark, arithmetic, number understanding, LLM evaluation, tokenizer
+**Keywords**: numerical reasoning, benchmark, arithmetic, number understanding, LLM evaluation, tokenizer  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/](https://en.papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/)  
 
 ## TL;DR
 This paper proposes NumericBench, a comprehensive benchmark to evaluate 6 fundamental numerical abilities (number recognition, arithmetic, retrieval, comparison, aggregation, and logical reasoning) across 6 datasets. It reveals that SOTA models, including GPT-4o and DeepSeek-V3, still perform poorly on simple numerical tasks, and provides an in-depth analysis of 5 root causes.

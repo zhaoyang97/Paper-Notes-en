@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cef4fb1c7963e95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/smore_structural_mixture_of_residual_experts_for_parameter-efficient_llm_fine-tu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/smore_structural_mixture_of_residual_experts_for_parameter-efficient_llm_fine-tu/) for clean math rendering, diagrams, and cross-venue search.
+
 # S'MoRE: Structural Mixture of Residual Experts for Parameter-Efficient LLM Fine-tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.06426](https://arxiv.org/abs/2504.06426)  
 **Code**: [GitHub](https://github.com/ZimpleX/SMoRE-LLM)  
 **Area**: Graph Learning
-**Keywords**: Parameter-Efficient Fine-Tuning, Mixture of Experts, LoRA, Graph Neural Networks, Structural Flexibility
+**Keywords**: Parameter-Efficient Fine-Tuning, Mixture of Experts, LoRA, Graph Neural Networks, Structural Flexibility  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/smore_structural_mixture_of_residual_experts_for_parameter-efficient_llm_fine-tu/](https://en.papernotes.org/NeurIPS2025/graph_learning/smore_structural_mixture_of_residual_experts_for_parameter-efficient_llm_fine-tu/)  
 
 ## TL;DR
 

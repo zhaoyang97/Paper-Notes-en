@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ad953583e6226d66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive 3D Object Detection with Prompts
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Object Detection, Interactive Labeling, 2D Prompts, Multi-modal Fusion, Open-set Detection
+**Keywords**: 3D Object Detection, Interactive Labeling, 2D Prompts, Multi-modal Fusion, Open-set Detection  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/](https://en.papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/)  
 
 ## TL;DR
 

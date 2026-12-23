@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afccf0ce0c0e0a36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_semi-supervised_scalable_unified_framework_for_e-commerce_query_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_semi-supervised_scalable_unified_framework_for_e-commerce_query_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSUF: A Semi-supervised Scalable Unified Framework for E-commerce Query Classification
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.21049](https://arxiv.org/abs/2506.21049)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Query Classification, E-commerce Search, Semi-supervised Learning, Knowledge Enhancement, Graph Neural Networks
+**Keywords**: Query Classification, E-commerce Search, Semi-supervised Learning, Knowledge Enhancement, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_semi-supervised_scalable_unified_framework_for_e-commerce_query_classification/](https://en.papernotes.org/ACL2025/llm_nlp/a_semi-supervised_scalable_unified_framework_for_e-commerce_query_classification/)  
 
 ## TL;DR
 

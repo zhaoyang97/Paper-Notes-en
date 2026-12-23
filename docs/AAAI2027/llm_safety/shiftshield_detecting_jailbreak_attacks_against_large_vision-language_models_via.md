@@ -11,12 +11,17 @@ tags:
   - Inference-Time Monitoring
 content_hash: aaa768d6562225df
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/shiftshield_detecting_jailbreak_attacks_against_large_vision-language_models_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/shiftshield_detecting_jailbreak_attacks_against_large_vision-language_models_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.07106](https://arxiv.org/abs/2612.07106)  
 **Area**: Safety  
 **Keywords**: multimodal safety, jailbreak detection, hidden states, inference-time monitoring  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/shiftshield_detecting_jailbreak_attacks_against_large_vision-language_models_via/](https://en.papernotes.org/AAAI2027/llm_safety/shiftshield_detecting_jailbreak_attacks_against_large_vision-language_models_via/)  
 
 ## TL;DR
 

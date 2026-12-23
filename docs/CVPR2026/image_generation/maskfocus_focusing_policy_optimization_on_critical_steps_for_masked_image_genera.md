@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8ea3c3f5ef044e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskFocus: Focusing Policy Optimization on Critical Steps for Masked Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MaskFocus_Focusing_Policy_Optimization_on_Critical_Steps_for_Masked_Image_CVPR_2026_paper.html)  
 **Code**: Available (The paper states "Code is available at here", specific repository address TBD ⚠️)  
 **Area**: Image Generation / Masked Generative Models / Reinforcement Learning  
-**Keywords**: Masked Generative Models, GRPO, Critical Step Selection, Dynamic Routing Sampling, Text-to-Image
+**Keywords**: Masked Generative Models, GRPO, Critical Step Selection, Dynamic Routing Sampling, Text-to-Image  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/](https://en.papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/)  
 
 ## TL;DR
 MaskFocus introduces a reinforcement learning post-training framework for Masked Generative Models (MGM). It identifies a few critical sampling steps for image formation using "cosine similarity changes between intermediate and final image embeddings," performing policy optimization only on these steps to avoid the high cost of full-trajectory estimation. Additionally, it employs "entropy-based dynamic routing sampling" to divert high/low entropy samples, balancing exploration and exploitation. This pushes the GenEval score of the open-source MGM Meissonic from 0.54 to 0.76, approaching FLUX across multiple metrics.

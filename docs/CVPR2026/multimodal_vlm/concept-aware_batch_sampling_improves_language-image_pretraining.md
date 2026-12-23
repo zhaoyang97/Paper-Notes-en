@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dd219f2cf262a229
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-Aware Batch Sampling Improves Language-Image Pretraining
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: dd219f2cf262a229
 **Code**: https://cabs-vlp.github.io  
 **Area**: Multi-modal VLM  
 **Keywords**: Vision-Language Pretraining, Data Curation, Online Batch Sampling, Concept Distribution, CLIP/SigLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/](https://en.papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/)  
 
 ## TL;DR
 This paper transforms "data curation" from offline, sample-level, concept-agnostic filtering into online, batch-level, concept-aware sampling. The authors first annotate 128 million image-text pairs with fine-grained concepts (DATACONCEPT), then utilize a pluggable scoring function, CABS, to select sub-batches from a super-batch during training that match target concept distributions—using "Diversity Maximization" for classification and "Frequency Maximization" for retrieval. This achieves a 7% gain in classification and a 9.1% gain in retrieval across 28 benchmarks.

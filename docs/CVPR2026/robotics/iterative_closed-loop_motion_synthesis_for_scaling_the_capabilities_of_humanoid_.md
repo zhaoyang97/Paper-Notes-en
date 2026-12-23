@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ddae423ec0b7399
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iterative Closed-Loop Motion Synthesis for Scaling the Capabilities of Humanoid Control
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Iterative_Closed-Loop_Motion_Synthesis_for_Scaling_the_Capabilities_of_Humanoid_CVPR_2026_paper.html)  
 **Code**: https://wesleyxu224.github.io/CLAIMS/ (Project Page)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Humanoid Control, Closed-loop data generation, Motion Diffusion Models, Difficulty Curriculum, Physics Simulation
+**Keywords**: Humanoid Control, Closed-loop data generation, Motion Diffusion Models, Difficulty Curriculum, Physics Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/](https://en.papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/)  
 
 ## TL;DR
 This paper proposes CLAIMS—a closed-loop framework where "motion data synthesis" and "humanoid controller training" co-evolve. It utilizes motion diffusion models to generate professional high-dynamic motions from difficulty-graded semantic template prompts. Following dual filtering via physics and VLM, a physics-based motion tracker is trained. Feedback from physics metrics and VLM then drives an LLM to automatically escalate difficulty, reducing the average failure rate of the PHC tracker by 45% on a 2201-segment test set using only approximately 1/10 of the AMASS data volume.

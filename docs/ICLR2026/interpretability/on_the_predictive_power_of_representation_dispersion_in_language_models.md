@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf43e2241803e144
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Predictive Power of Representation Dispersion in Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qvVrAMdK2F](https://openreview.net/forum?id=qvVrAMdK2F)  
 **Code**: https://github.com/yanhong-lbh/rep_dispersion  
 **Area**: Interpretability / Representation Geometry Analysis  
-**Keywords**: Representation Dispersion, Embedding Geometry, Perplexity, Zero-label Diagnosis, kNN-LM
+**Keywords**: Representation Dispersion, Embedding Geometry, Perplexity, Zero-label Diagnosis, kNN-LM  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models/](https://en.papernotes.org/ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models/)  
 
 ## TL;DR
 This paper discovers that the "spread" of language model hidden states (average pairwise cosine distance, termed representation dispersion) is strongly negatively correlated with perplexity—stronger models spread contexts further apart. This simple geometric metric is transformed into four zero-label practical tools: sample difficulty ranking, model selection, kNN-LM layer selection, and a push-away training loss that directly reduces perplexity.

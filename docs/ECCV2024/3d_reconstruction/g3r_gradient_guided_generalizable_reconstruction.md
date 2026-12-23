@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 845fc7eab558b457
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/g3r_gradient_guided_generalizable_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/g3r_gradient_guided_generalizable_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # G3R: Gradient Guided Generalizable Reconstruction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.19405](https://arxiv.org/abs/2409.19405)  
 **Code**: [https://waabi.ai/g3r](https://waabi.ai/g3r) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Generalizable 3D Reconstruction, 3D Gaussian Splatting, Gradient Guided, Learning-based Optimizer, Large-scale Scene Neural Rendering
+**Keywords**: Generalizable 3D Reconstruction, 3D Gaussian Splatting, Gradient Guided, Learning-based Optimizer, Large-scale Scene Neural Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/g3r_gradient_guided_generalizable_reconstruction/](https://en.papernotes.org/ECCV2024/3d_reconstruction/g3r_gradient_guided_generalizable_reconstruction/)  
 
 ## TL;DR
 

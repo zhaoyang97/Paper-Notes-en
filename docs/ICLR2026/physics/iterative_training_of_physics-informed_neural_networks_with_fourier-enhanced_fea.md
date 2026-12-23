@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e14c20702592dbf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iterative Training of Physics-Informed Neural Networks with Fourier-enhanced Features
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e14c20702592dbf2
 **Code**: https://github.com/CyberAltrumi/IFeF-PINN  
 **Area**: PINN / Scientific ML / Physics-Informed Learning  
 **Keywords**: PINN, Spectral Bias, Random Fourier Features, Bi-level Optimization, High-frequency PDEs  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/](https://en.papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/)  
 
 ## TL;DR
 IFeF-PINN extends the hidden layer features of PINNs into random Fourier bases and alternates between "basis function generation" and "linear coefficient regression," significantly mitigating the spectral bias of standard PINNs on high-frequency and multi-scale PDEs.

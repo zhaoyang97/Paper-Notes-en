@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcb9d1004e9a8da5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training
 
 **Conference**: ICML2026  
 **arXiv**: [2606.15682](https://arxiv.org/abs/2606.15682)  
 **Code**: https://github.com/aiha-lab/ReQAT  
 **Area**: Model Compression / Quantization  
-**Keywords**: FP4 Quantization, Reasoning Models, QAT, KV cache, Low-entropy tokens
+**Keywords**: FP4 Quantization, Reasoning Models, QAT, KV cache, Low-entropy tokens  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/](https://en.papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/)  
 
 ## TL;DR
 This paper discovers that FP4 quantization failures in large reasoning models (LRMs) are concentrated on "low-entropy tokens" (deterministic symbolic commitments like numbers and operators). It proposes ReQAT—a three-component toolkit (Trajectory-Aligned QAT + Selective Entropy Minimization + Quantization-Friendly Initialization for KV cache) specifically targeting these tokens. Under full W4A4KV4 quantization, ReQAT not only matches but even **surpasses** BF16 fine-tuning accuracy while achieving up to 3.9× throughput speedup.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6dfa45449b71af66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/litept_lighter_yet_stronger_point_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/litept_lighter_yet_stronger_point_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # LitePT: Lighter Yet Stronger Point Transformer
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.13689](https://arxiv.org/abs/2512.13689)  
 **Code**: [GitHub](https://github.com/prs-eth/LitePT)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Transformer, Hybrid Architecture, Positional Encoding, Efficient Inference, 3D Semantic Segmentation
+**Keywords**: Point Cloud Transformer, Hybrid Architecture, Positional Encoding, Efficient Inference, 3D Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/litept_lighter_yet_stronger_point_transformer/](https://en.papernotes.org/CVPR2026/3d_understanding/litept_lighter_yet_stronger_point_transformer/)  
 
 ## TL;DR
 

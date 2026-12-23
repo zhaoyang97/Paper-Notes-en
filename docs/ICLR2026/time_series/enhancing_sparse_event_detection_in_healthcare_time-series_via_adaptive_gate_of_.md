@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2ce9c78957fd7b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/enhancing_sparse_event_detection_in_healthcare_time-series_via_adaptive_gate_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/enhancing_sparse_event_detection_in_healthcare_time-series_via_adaptive_gate_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Sparse Event Detection in Healthcare Time-Series via Adaptive Gate of Context–Detail Interaction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DulnZ7Dv82](https://openreview.net/forum?id=DulnZ7Dv82)  
 **Code**: To be confirmed  
 **Area**: Healthcare Time-Series / Event Detection  
-**Keywords**: Sparse Event Detection, Time-Series, DETR, Adaptive Gating, Medical Biosignals
+**Keywords**: Sparse Event Detection, Time-Series, DETR, Adaptive Gating, Medical Biosignals  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/enhancing_sparse_event_detection_in_healthcare_time-series_via_adaptive_gate_of_/](https://en.papernotes.org/ICLR2026/time_series/enhancing_sparse_event_detection_in_healthcare_time-series_via_adaptive_gate_of_/)  
 
 ## TL;DR
 

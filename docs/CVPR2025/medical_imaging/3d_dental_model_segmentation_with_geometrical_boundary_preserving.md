@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d997c3e5182a633
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Dental Model Segmentation with Geometrical Boundary Preserving
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23702](https://arxiv.org/abs/2503.23702)  
 **Code**: [https://github.com/XiShuFan/CrossTooth_CVPR2025](https://github.com/XiShuFan/CrossTooth_CVPR2025)  
 **Area**: Medical Imaging  
-**Keywords**: Dental Segmentation, Intraoral Scan, Selective Downsampling, Cross-modal Fusion, Boundary Preserving
+**Keywords**: Dental Segmentation, Intraoral Scan, Selective Downsampling, Cross-modal Fusion, Boundary Preserving  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/](https://en.papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/)  
 
 ## TL;DR
 This paper proposes CrossTooth, which utilizes selective downsampling based on curvature priors (increasing vertex density in boundary areas by 10-15%) and cross-modal boundary feature fusion with multi-view rendered images. It achieves 95.86% mIoU and 82.05% boundary IoU on the public 3DTeethSeg'22 dataset, outperforming the previous SOTA (ToothGroupNet) by 2.3% and 5.7% respectively.

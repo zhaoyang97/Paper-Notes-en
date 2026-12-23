@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 674867845ba41b4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedP²EFT: Federated Learning to Personalize PEFT for Multilingual LLMs
 
 **Conference**: AAAI2026  
@@ -23,6 +26,7 @@ content_hash: 674867845ba41b4e
 **Code**: [GitHub](https://github.com/SamsungLabs/fedp2eft)  
 **Area**: Optimization  
 **Keywords**: Federated Learning, Personalized PEFT, LoRA Rank Selection, Multilingual LLM, Bayesian Sparse Selection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/](https://en.papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/)  
 
 ## TL;DR
 

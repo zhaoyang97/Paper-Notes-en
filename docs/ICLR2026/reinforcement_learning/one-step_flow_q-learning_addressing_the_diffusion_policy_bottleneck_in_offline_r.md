@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f18985c5791525a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Step Flow Q-Learning: Addressing the Diffusion Policy Bottleneck in Offline RL
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=60VgwdzxDM](https://openreview.net/forum?id=60VgwdzxDM)  
 **Code**: None  
 **Area**: Reinforcement Learning / Offline RL / Flow Matching Policy  
-**Keywords**: Offline Reinforcement Learning, Diffusion Q-Learning, Flow Matching, Average Velocity Field, One-step generation
+**Keywords**: Offline Reinforcement Learning, Diffusion Q-Learning, Flow Matching, Average Velocity Field, One-step generation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/](https://en.papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/)  
 
 ## TL;DR
 This paper transforms Diffusion Q-Learning (DQL)—the strongest but slowest and most fragile approach in offline RL—from a DDPM multi-step denoising process into a Flow Matching framework. By replacing marginal velocity with an "average velocity field," the policy generates actions in **one single step during both training and inference**. This achieves significant acceleration and outperforms multi-step DQL on D4RL, reaching a new SOTA.

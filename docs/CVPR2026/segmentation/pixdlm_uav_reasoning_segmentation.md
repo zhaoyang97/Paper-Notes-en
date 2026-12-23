@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5451818021397a27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/pixdlm_uav_reasoning_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/pixdlm_uav_reasoning_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixDLM: A Dual-Path Multimodal Language Model for UAV Reasoning Segmentation
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.15670](https://arxiv.org/abs/2604.15670)  
 **Code**: [https://github.com/XIEFOX/PixDLM](https://github.com/XIEFOX/PixDLM)  
 **Area**: Semantic Segmentation  
-**Keywords**: UAV Reasoning Segmentation, Multimodal Large Language Model, Dual-path Visual Encoder, Chain-of-Thought, Pixel-level Prediction
+**Keywords**: UAV Reasoning Segmentation, Multimodal Large Language Model, Dual-path Visual Encoder, Chain-of-Thought, Pixel-level Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/pixdlm_uav_reasoning_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/pixdlm_uav_reasoning_segmentation/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ tags:
   - "loss masking"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning-Trace Collapse: Evaluating the Loss of Explicit Reasoning During Fine-Tuning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.21127](https://arxiv.org/abs/2605.21127)  
 **Code**: [https://github.com/itsluketwist/thinkpack](https://github.com/itsluketwist/thinkpack)  
 **Area**: LLM Reasoning  
-**Keywords**: reasoning models, explicit reasoning traces, reasoning-trace collapse, structural evaluation, loss masking
+**Keywords**: reasoning models, explicit reasoning traces, reasoning-trace collapse, structural evaluation, loss masking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/)  
 
 ## TL;DR
 Addressing the structural failure mode where explicit reasoning models degrade into direct-answer generators during standard downstream fine-tuning lacking reasoning traces, this paper formalizes "reasoning-trace collapse", develops the decoupled evaluation framework ThinkPack, and demonstrates that lightweight loss-masking strategies effectively preserve explicit reasoning without requiring teacher distillation.

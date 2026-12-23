@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fd86d81db28f8b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sim-to-Real: An Unsupervised Noise Layer for Screen-Camera Watermarking Robustness
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.18906](https://arxiv.org/abs/2504.18906)  
 **Code**: [GitHub](https://github.com/ttz0523/S2R-main)  
 **Area**: AI Security / Digital Watermarking
-**Keywords**: Screen-camera watermarking, noise approximation, unsupervised learning, domain transfer, GAN, robust watermarking
+**Keywords**: Screen-camera watermarking, noise approximation, unsupervised learning, domain transfer, GAN, robust watermarking  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/](https://en.papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/)  
 
 ## TL;DR
 

@@ -12,6 +12,9 @@ tags:
 content_hash: 90b868a96aba507c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/cofe_advancing_visual_document_understanding_with_coarse-plus-fine_encoding_in_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/cofe_advancing_visual_document_understanding_with_coarse-plus-fine_encoding_in_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models
 
 **Conference**: AAAI 2027 (acceptance reported by the authors)  
@@ -19,6 +22,7 @@ content_hash: 90b868a96aba507c
 **Code**: [https://github.com/Xigmoid/CoFE](https://github.com/Xigmoid/CoFE)  
 **Area**: Multimodal VLM  
 **Keywords**: visual document understanding, visual context compression, dual-stream encoding, on-policy self-distillation  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/cofe_advancing_visual_document_understanding_with_coarse-plus-fine_encoding_in_m/](https://en.papernotes.org/AAAI2027/multimodal_vlm/cofe_advancing_visual_document_understanding_with_coarse-plus-fine_encoding_in_m/)  
 
 ## TL;DR
 

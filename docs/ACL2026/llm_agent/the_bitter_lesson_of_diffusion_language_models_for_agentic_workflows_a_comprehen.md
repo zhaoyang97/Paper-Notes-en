@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 33ca01a6618cf88c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Bitter Lesson of Diffusion Language Models for Agentic Workflows: A Comprehensive Reality Check
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 33ca01a6618cf88c
 **Code**: None  
 **Area**: Agent / Diffusion Language Models  
 **Keywords**: Diffusion Language Models, Agents, Tool Call, Long-horizon Planning, DiffuAgent  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/](https://en.papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/)  
 
 ## TL;DR
 This paper systematically evaluates the performance of diffusion language models (dLLMs) in embodied and tool-use agents. It finds that despite the speed potential offered by parallel decoding, dLLMs significantly lag behind autoregressive (AR) LLMs in long-horizon causal planning and strict format generation. Furthermore, the authors utilize DiffuAgent to demonstrate that dLLMs are better suited as non-causal auxiliary modules, such as for memory compression and tool filtering.

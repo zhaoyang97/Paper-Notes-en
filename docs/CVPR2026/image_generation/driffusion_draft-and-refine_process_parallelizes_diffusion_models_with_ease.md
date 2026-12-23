@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b81a6d062f3e8a99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/driffusion_draft-and-refine_process_parallelizes_diffusion_models_with_ease/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/driffusion_draft-and-refine_process_parallelizes_diffusion_models_with_ease/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRiffusion: Draft-and-Refine Process Parallelizes Diffusion Models with Ease
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_DRiffusion_Draft-and-Refine_Process_Parallelizes_Diffusion_Models_with_Ease_CVPR_2026_paper.html)  
 **Code**: Not disclosed (no repository link in paper)  
 **Area**: Diffusion Models / Inference Acceleration  
-**Keywords**: Diffusion models, parallel sampling, inference acceleration, jump transformation, draft-and-refine
+**Keywords**: Diffusion models, parallel sampling, inference acceleration, jump transformation, draft-and-refine  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/driffusion_draft-and-refine_process_parallelizes_diffusion_models_with_ease/](https://en.papernotes.org/CVPR2026/image_generation/driffusion_draft-and-refine_process_parallelizes_diffusion_models_with_ease/)  
 
 ## TL;DR
 DRiffusion formalizes "skipping intermediate timesteps" in diffusion sampling as a **local operator**. It first uses this operator to draft approximate states for the next $k$ timesteps at once, feeds these drafts into the original denoising network **in parallel** to obtain noises, and then refines them along the original trajectory. Without modifying pretrained models or samplers, it achieves a 1.4×–3.7× wall-clock speedup using $n$ GPUs, while maintaining near-original FID/CLIP scores.

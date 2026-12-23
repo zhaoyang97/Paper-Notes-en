@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58c29425386d7026
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-AVS: LiDAR-based 3D Auto-Vocabulary Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.09126](https://arxiv.org/abs/2406.09126)  
 **Code**: [https://github.com/ozzyou/3D-AVS](https://github.com/ozzyou/3D-AVS)  
 **Area**: Autonomous Driving / 3D Point Cloud Segmentation / Open-Vocabulary  
-**Keywords**: Auto-Vocabulary, LiDAR Segmentation, CLIP, open-vocabulary, TPSS
+**Keywords**: Auto-Vocabulary, LiDAR Segmentation, CLIP, open-vocabulary, TPSS  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/](https://en.papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/)  
 
 ## TL;DR
 Ours proposes 3D-AVS, the first **auto-vocabulary segmentation** method specifically tailored for LiDAR point clouds. Without requiring users to specify target categories, the system automatically identifies semantic entities in the scene from both images and point clouds to generate a vocabulary, and then finishes point-wise semantic segmentation with an open-vocabulary segmenter. It demonstrates the capability to generate fine-grained semantic categories on nuScenes and ScanNet200.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a21c41b59dec1592
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Sociocultural Dimensions of Mental Health Discourse in Arabic-Language X Communities
 
 **Conference**: ACL2026  
 **arXiv**: [2606.08307](https://arxiv.org/abs/2606.08307)  
 **Code**: https://github.com/amalqahtani/arabic-x-mental-health-discourse  
 **Area**: Social Computing / Computational Social Science / Arabic NLP  
-**Keywords**: Arabic Mental Health, Self-Disclosure Identification, Cultural Keywords, Weighted Log-Odds, LLM Annotation
+**Keywords**: Arabic Mental Health, Self-Disclosure Identification, Cultural Keywords, Weighted Log-Odds, LLM Annotation  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/](https://en.papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/)  
 
 ## TL;DR
 This paper employs a GPT-4.1 self-disclosure identification pipeline to filter 8,147 tweets from "lived-experience" authors across three Arabic X (formerly Twitter) mental health communities. Utilizing weighted log-odds, NMF topic modeling, and a six-domain cultural keyword framework, the study characterizes discursive differences in Borderline Personality Disorder (BPD), Bipolar Disorder, and ADHD communities across dimensions such as religion, medicine, relationships, and identity, explicitly positioning all conclusions as "hypothesis generation" rather than "confirmatory results."

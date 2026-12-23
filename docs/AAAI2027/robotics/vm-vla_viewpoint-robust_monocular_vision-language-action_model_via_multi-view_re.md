@@ -12,6 +12,9 @@ tags:
 content_hash: d328554a3e1f6e6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/vm-vla_viewpoint-robust_monocular_vision-language-action_model_via_multi-view_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/vm-vla_viewpoint-robust_monocular_vision-language-action_model_via_multi-view_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: d328554a3e1f6e6e
 **Paper**: [Project page](https://vmvla.github.io)  
 **Area**: Robotics  
 **Keywords**: tabletop manipulation, multi-view supervision, viewpoint robustness, vision-language-action model  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/vm-vla_viewpoint-robust_monocular_vision-language-action_model_via_multi-view_re/](https://en.papernotes.org/AAAI2027/robotics/vm-vla_viewpoint-robust_monocular_vision-language-action_model_via_multi-view_re/)  
 
 ## TL;DR
 

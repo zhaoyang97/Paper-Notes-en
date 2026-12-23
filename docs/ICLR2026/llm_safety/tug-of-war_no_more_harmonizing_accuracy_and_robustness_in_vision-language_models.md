@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 575e10801e68da47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tug-of-War No More: Harmonizing Accuracy and Robustness in Vision-Language Models via Stability-Aware Task Vector Merging
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KOO1cDm2bt](https://openreview.net/forum?id=KOO1cDm2bt)  
 **Area**: Safety  
 **Keywords**: Task Vector Merging, Adversarial Robustness, CLIP, Clean-Robust Trade-off, Gradient Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/](https://en.papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/)  
 
 ## TL;DR
 Addressing the persistent trade-off where "improving VLM robustness inevitably degrades clean accuracy," this paper proposes PISTOLE. Instead of retraining, it selectively merges off-the-shelf "naturally fine-tuned" and "adversarially fine-tuned" CLIP task vectors based on **prediction stability**. By using complementary gradient stability masks to suppress conflicting coordinates and weighting adversarial parameter trajectories with curvature-sensitive metrics, it "bends" the typically linear clean-robust frontier toward a better sweet spot, improving both clean and robust accuracy by approximately 5% across 14 datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fec3215e9dacb98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/when_misinformation_speaks_and_converses_rethinking_fact-checking_in_audio_platf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/when_misinformation_speaks_and_converses_rethinking_fact-checking_in_audio_platf/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Misinformation Speaks and Converses: Rethinking Fact-Checking in Audio Platforms
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16767](https://arxiv.org/abs/2604.16767)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Audio Misinformation, Fact-Checking, Podcasts, Spoken Characteristics, Conversationality
+**Keywords**: Audio Misinformation, Fact-Checking, Podcasts, Spoken Characteristics, Conversationality  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/when_misinformation_speaks_and_converses_rethinking_fact-checking_in_audio_platf/](https://en.papernotes.org/ACL2026/audio_speech/when_misinformation_speaks_and_converses_rethinking_fact-checking_in_audio_platf/)  
 
 ## TL;DR
 

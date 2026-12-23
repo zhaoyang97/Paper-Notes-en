@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c01660dbf1bf4c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # BootPlace: Bootstrapped Object Placement with Detection Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21991](https://arxiv.org/abs/2503.21991)  
 **Code**: [https://github.com/RyanHangZhou/BOOTPLACE](https://github.com/RyanHangZhou/BOOTPLACE)  
 **Area**: Diffusion Models / Object Detection  
-**Keywords**: Object Placement, Image Synthesis, Detection Transformers, Bootstrapped Training, copy-paste
+**Keywords**: Object Placement, Image Synthesis, Detection Transformers, Bootstrapped Training, copy-paste  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/](https://en.papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/)  
 
 ## TL;DR
 BootPlace is proposed to reformulate the object placement problem as "placement-by-detection". By training detection transformers on object-removed backgrounds to identify candidate regions, and then matching target objects to the optimal regions using negative-correlation semantic complementarity, it improves the top-5 IoU on Cityscapes by approximately 4× compared to the state-of-the-art.

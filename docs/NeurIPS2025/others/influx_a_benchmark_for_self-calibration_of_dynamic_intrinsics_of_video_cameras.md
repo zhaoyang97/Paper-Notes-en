@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 35cb4d1b74eed12d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/influx_a_benchmark_for_self-calibration_of_dynamic_intrinsics_of_video_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/influx_a_benchmark_for_self-calibration_of_dynamic_intrinsics_of_video_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # InFlux: A Benchmark for Self-Calibration of Dynamic Intrinsics of Video Cameras
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23589](https://arxiv.org/abs/2510.23589)  
 **Code**: [Project Page](https://influx.cs.princeton.edu/)  
 **Area**: Video Understanding
-**Keywords**: camera intrinsics, dynamic calibration, benchmark, lookup table, video 3D understanding
+**Keywords**: camera intrinsics, dynamic calibration, benchmark, lookup table, video 3D understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/influx_a_benchmark_for_self-calibration_of_dynamic_intrinsics_of_video_cameras/](https://en.papernotes.org/NeurIPS2025/others/influx_a_benchmark_for_self-calibration_of_dynamic_intrinsics_of_video_cameras/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c247a1fafcaed8a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.06716](https://arxiv.org/abs/2605.06716)  
 **Code**: https://github.com/FeishuLuo/Evolving-LLM-Agent-Memory-Survey  
 **Area**: LLM Agent / Memory Mechanism / Survey / Continual Learning  
-**Keywords**: Agent Memory, Storage, Reflection, Experience, MDL, Cross-Trajectory Abstraction
+**Keywords**: Agent Memory, Storage, Reflection, Experience, MDL, Cross-Trajectory Abstraction  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/](https://en.papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/)  
 
 ## TL;DR
 This paper provides a systematic survey of LLM Agent memory mechanisms using an evolutionary framework of "Storage → Reflection → Experience." It utilizes formal definitions to map these three stages to three functional signatures: "Trajectory Retention → Trajectory Refinement → Cross-Trajectory Abstraction." The storyline is structured around three RQs (Why-How-What), with a deep dive into two transformative mechanisms of the Experience stage: Active Exploration and Cross-Trajectory Abstraction.

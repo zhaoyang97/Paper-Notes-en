@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58392bca0f267f2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridge: Basis-Driven Causal Inference Marries VFMs for Domain Generalization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.26820](https://arxiv.org/abs/2604.26820)  
 **Code**: https://mingbohong.github.io/Bridge/ (Project Page)  
 **Area**: Object Detection / Domain Generalization / Causal Inference  
-**Keywords**: Domain Generalized Object Detection (DGOD), Front-door Adjustment, Causal Inference, Basis Learning, Vision Foundation Models (VFMs)
+**Keywords**: Domain Generalized Object Detection (DGOD), Front-door Adjustment, Causal Inference, Basis Learning, Vision Foundation Models (VFMs)  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/](https://en.papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/)  
 
 ## TL;DR
 Addressing the issue where detectors easily learn spurious correlations from confounders like "lighting/co-occurrence/style" under data scarcity in single-source domains, this paper proposes the plug-and-play Causal Basis Block (CBB). By implementing causal front-door adjustment via **learnable low-rank bases** to "estimate two expectations," CBB allows for end-to-end calibration on frozen VFMs (DINOv2/3, SAM, Stable Diffusion). It consistently sets new SOTAs across five DGOD benchmarks (up to +5.4 mAP).

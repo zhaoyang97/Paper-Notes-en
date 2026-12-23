@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 722545ecf5d5534b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interact-RAG: Reason and Interact with the Corpus, Beyond Black-Box Retrieval
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yHUjWb6eMe](https://openreview.net/forum?id=yHUjWb6eMe)  
 **Area**: Agent / Retrieval-Augmented Generation (RAG)  
-**Keywords**: Agentic RAG, Corpus Interaction, Fine-grained Retrieval, SFT+RL, GRPO
+**Keywords**: Agentic RAG, Corpus Interaction, Fine-grained Retrieval, SFT+RL, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/](https://en.papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/)  
 
 ## TL;DR
 Addressing the limitation where existing agentic RAG treats retrieval as a "black-box query" and agents can only repeatedly rephrase queries, this paper proposes Interact-RAG. By introducing a "Corpus Interaction Engine," the retrieval process is decomposed into fine-grained action primitives: multi-faceted retrieval, entity anchoring, and context shaping. This is coupled with a "Plan-Reason-Execute" workflow for trajectory synthesis, followed by SFT+RL to train an end-to-end autonomous agent. It achieves an average improvement of 22.5% over the second-best method across six RAG benchmarks.

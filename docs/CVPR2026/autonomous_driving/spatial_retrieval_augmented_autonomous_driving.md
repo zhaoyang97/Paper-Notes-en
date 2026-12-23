@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d0ea50aa5eda4f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Retrieval Augmented Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Spatial_Retrieval_Augmented_Autonomous_Driving_CVPR_2026_paper.html)  
 **Code**: https://github.com/SpatialRetrievalAD  
 **Area**: Autonomous Driving / BEV Perception / World Models  
-**Keywords**: Spatial Retrieval, Geographic Images, Plug-and-Play, nuScenes-Geography, Reliability Gating
+**Keywords**: Spatial Retrieval, Geographic Images, Plug-and-Play, nuScenes-Geography, Reliability Gating  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/)  
 
 ## TL;DR
 This paper proposes a "spatial retrieval" paradigm that utilizes offline cached geographic street-view images as an additional input modality fed into autonomous driving models. A plug-and-play cross-attention adapter (with reliability gating) is used to complete the background structures that onboard sensors cannot see due to occlusion, low light, rain, or fog. The effectiveness of this approach is validated across multiple online tasks, including mapping, occupancy prediction, planning, and world models.

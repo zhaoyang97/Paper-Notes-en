@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f97412a66a2caff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/what_if_consensus_lies_selective-complementary_reinforcement_learning_at_test_ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/what_if_consensus_lies_selective-complementary_reinforcement_learning_at_test_ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCRL: What If Consensus Lies? Selective-Complementary Reinforcement Learning at Test Time
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.19880](https://arxiv.org/abs/2603.19880)  
 **Code**: [https://github.com/Jasper-Yan/SCRL](https://github.com/Jasper-Yan/SCRL)  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: Test-Time Reinforcement Learning, Pseudo-label Noise, Negative Labels, Consensus Reliability, Unsupervised Reasoning
+**Keywords**: Test-Time Reinforcement Learning, Pseudo-label Noise, Negative Labels, Consensus Reliability, Unsupervised Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/what_if_consensus_lies_selective-complementary_reinforcement_learning_at_test_ti/](https://en.papernotes.org/ACL2026/reinforcement_learning/what_if_consensus_lies_selective-complementary_reinforcement_learning_at_test_ti/)  
 
 ## TL;DR
 

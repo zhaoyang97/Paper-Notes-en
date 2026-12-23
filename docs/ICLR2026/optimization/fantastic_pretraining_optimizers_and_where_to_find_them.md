@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: e179b6c229c62ac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fantastic Pretraining Optimizers and Where to Find Them
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: e179b6c229c62ac3
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Pretraining optimizers, Hyperparameter tuning, AdamW, Muon, Soap, Matrix Preconditioning, Speedup, Scaling Laws  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/](https://en.papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/)  
 
 ## TL;DR
 Based on a unified and fair hyperparameter tuning and end-to-end evaluation protocol, this study systematically compares 11 deep learning optimizers. It reveals that the 1.4–2× speedups claimed by new optimizers largely originate from "weak baselines." True speedups do not exceed 1.4× and decay to 1.1× as model scale increases; furthermore, it confirms that matrix-based optimizers (Muon/Soap/Kron) indeed outperform scalar-based ones.

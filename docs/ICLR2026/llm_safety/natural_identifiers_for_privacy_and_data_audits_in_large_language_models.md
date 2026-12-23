@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 87ee35be1a75d7e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Natural Identifiers for Privacy and Data Audits in Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 87ee35be1a75d7e1
 **Code**: TBD  
 **Area**: LLM Privacy Auditing / Differential Privacy / Membership Inference  
 **Keywords**: Natural Identifiers, Post-hoc DP Auditing, Dataset Inference, Membership Inference, Held-out Data  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/)  
 
 ## TL;DR
 This paper discovers that naturally occurring structured random strings in training corpora (such as hashes, short links, and cryptocurrency addresses, termed **Natural Identifiers / NIDs**) have known generation functions. This allows for the infinite generation of IID "held-out data," enabling post-hoc differential privacy (DP) auditing and dataset inference (DI) on trained LLMs without **retraining models** or requiring **private IID validation sets**.

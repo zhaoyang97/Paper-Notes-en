@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 775c092935186cd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/hpsv3_towards_wide-spectrum_human_preference_score/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/hpsv3_towards_wide-spectrum_human_preference_score/) for clean math rendering, diagrams, and cross-venue search.
+
 # HPSv3: Towards Wide-Spectrum Human Preference Score
 
-**Conference**: ICCV 2025
+**Conference**: ICCV 2025  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/hpsv3_towards_wide-spectrum_human_preference_score/](https://en.papernotes.org/ICCV2025/image_generation/hpsv3_towards_wide-spectrum_human_preference_score/)  
 
 **arXiv**: [2508.03789](https://arxiv.org/abs/2508.03789)
 

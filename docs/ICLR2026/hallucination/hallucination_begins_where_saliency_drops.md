@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d01f0b3a441186f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/hallucination_begins_where_saliency_drops/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/hallucination_begins_where_saliency_drops/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucination Begins Where Saliency Drops
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20279](https://arxiv.org/abs/2601.20279)  
 **Code**: [https://github.com/zhangbaijin/LVLMs-Saliency](https://github.com/zhangbaijin/LVLMs-Saliency)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination mitigation, Large Vision-Language Models, Saliency analysis, Attention mechanism, Inference-time intervention
+**Keywords**: Hallucination mitigation, Large Vision-Language Models, Saliency analysis, Attention mechanism, Inference-time intervention  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/hallucination_begins_where_saliency_drops/](https://en.papernotes.org/ICLR2026/hallucination/hallucination_begins_where_saliency_drops/)  
 
 ## TL;DR
 

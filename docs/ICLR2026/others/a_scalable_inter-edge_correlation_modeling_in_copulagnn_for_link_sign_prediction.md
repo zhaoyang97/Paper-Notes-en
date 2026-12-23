@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: e0adef78d4ee02d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Scalable Inter-edge Correlation Modeling in CopulaGNN for Link Sign Prediction
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: e0adef78d4ee02d7
 **Code**: None  
 **Area**: Others  
 **Keywords**: Signed graphs, Link sign prediction, Gaussian Copula, Inter-edge correlation, Gramian matrix  
+**Web**: [https://en.papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/](https://en.papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/)  
 
 ## TL;DR
 CopulaGNN is extended from the node level to the edge level by constructing the correlation matrix as a Gramian matrix of edge embeddings and utilizing the Woodbury identity to reconstruct conditional probability distributions. This approach achieves scalable modeling of statistical dependencies between edges for link sign prediction tasks in signed graphs.

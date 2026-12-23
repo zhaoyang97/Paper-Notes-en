@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 122cfee00053135f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaVLA: Unified Meta Co-Training for Efficient Embodied Adaptation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 122cfee00053135f
 **Code**: To be open-sourced (Paper promises "Code will be available")  
 **Area**: Robotics / Embodied AI (VLA Post-Training)  
 **Keywords**: Vision-Language-Action, Meta-Learning, Multi-Task Co-Training, Attentive Neural Processes, Post-Training Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/](https://en.papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/)  
 
 ## TL;DR
 MetaVLA introduces a lightweight context memory module (Action-ANP) derived from Attentive Neural Processes during the VLA post-training phase. It transforms multi-task co-training from a state where "more tasks lead to collapse" to one where "auxiliary tasks improve performance." Using a single model on LIBERO, it reduces OpenVLA training from 240K steps to 75K steps, cuts GPU time by 76%, and outperforms the baseline by 8% on long-horizon tasks.

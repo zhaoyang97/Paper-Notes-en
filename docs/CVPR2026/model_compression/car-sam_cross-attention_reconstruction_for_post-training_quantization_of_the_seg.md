@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2ff43b8a109f8903
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/car-sam_cross-attention_reconstruction_for_post-training_quantization_of_the_seg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/car-sam_cross-attention_reconstruction_for_post-training_quantization_of_the_seg/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAR-SAM: Cross-Attention Reconstruction for Post-Training Quantization of the Segment Anything Model
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2ff43b8a109f8903
 **Code**: TBD  
 **Area**: Model Compression  
 **Keywords**: Post-Training Quantization, Segment Anything, Cross-Attention, Cross-layer Error Compensation, 4-bit Quantization  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/car-sam_cross-attention_reconstruction_for_post-training_quantization_of_the_seg/](https://en.papernotes.org/CVPR2026/model_compression/car-sam_cross-attention_reconstruction_for_post-training_quantization_of_the_seg/)  
 
 ## TL;DR
 Addressing the unique challenges of "attention dissipation caused by low-bit quantization" and "reconstruction oscillation due to bidirectional coupling" in the SAM decoder, CAR-SAM employs MatMul-Aware Compensation (MAC)—which channels activation quantization errors from MatMul inputs back into preceding linear layer weights—and Joint Cross-Attention Reconstruction (JCAR)—which optimizes coupled cross-attention blocks together. This framework successfully compresses SAM/SAM2 to W4A4, achieving mAP improvements of 14.6% and 6.6% over previous state-of-the-art methods on SAM-B and SAM-L, respectively.

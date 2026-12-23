@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ef76e50d0bc93ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_chronicles_using_multimodal_llms_to_analyze_massive_collections_of_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_chronicles_using_multimodal_llms_to_analyze_massive_collections_of_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Chronicles: Using Multimodal LLMs to Analyze Massive Collections of Images
 
 **Conference**: ICCV 2025  
 **arXiv**: [2504.08727](https://arxiv.org/abs/2504.08727)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Large-Scale Image Analysis, Urban Change Detection, Visual Trend Discovery, MLLM System Design, Street View Imagery
+**Keywords**: Large-Scale Image Analysis, Urban Change Detection, Visual Trend Discovery, MLLM System Design, Street View Imagery  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_chronicles_using_multimodal_llms_to_analyze_massive_collections_of_images/](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_chronicles_using_multimodal_llms_to_analyze_massive_collections_of_images/)  
 
 ## TL;DR
 

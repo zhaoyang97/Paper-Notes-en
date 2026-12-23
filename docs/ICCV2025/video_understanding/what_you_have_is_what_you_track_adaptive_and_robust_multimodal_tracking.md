@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad5de219eea63571
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/what_you_have_is_what_you_track_adaptive_and_robust_multimodal_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/what_you_have_is_what_you_track_adaptive_and_robust_multimodal_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # What You Have is What You Track: Adaptive and Robust Multimodal Tracking
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.05899](https://arxiv.org/abs/2507.05899)  
 **Code**: Coming soon  
 **Area**: Video Understanding / Object Tracking / Multimodal Fusion
-**Keywords**: Multimodal tracking, missing modality, Mixture-of-Experts, video-level masking, adaptive complexity
+**Keywords**: Multimodal tracking, missing modality, Mixture-of-Experts, video-level masking, adaptive complexity  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/what_you_have_is_what_you_track_adaptive_and_robust_multimodal_tracking/](https://en.papernotes.org/ICCV2025/video_understanding/what_you_have_is_what_you_track_adaptive_and_robust_multimodal_tracking/)  
 
 ## TL;DR
 

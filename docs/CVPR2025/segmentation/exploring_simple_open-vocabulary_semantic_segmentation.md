@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8ac66afd2121075
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/exploring_simple_open-vocabulary_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/exploring_simple_open-vocabulary_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Simple Open-Vocabulary Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2401.12217](https://arxiv.org/abs/2401.12217)  
 **Code**: [https://github.com/zlai0/S-Seg](https://github.com/zlai0/S-Seg)  
 **Area**: Segmentation  
-**Keywords**: Open-vocabulary segmentation, pseudo-mask, MaskFormer, image-text pairs, self-training
+**Keywords**: Open-vocabulary segmentation, pseudo-mask, MaskFormer, image-text pairs, self-training  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/exploring_simple_open-vocabulary_semantic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/exploring_simple_open-vocabulary_semantic_segmentation/)  
 
 ## TL;DR
 

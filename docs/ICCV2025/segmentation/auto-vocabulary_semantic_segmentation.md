@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a24e1235022a901
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/auto-vocabulary_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/auto-vocabulary_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-Vocabulary Semantic Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2312.04539](https://arxiv.org/abs/2312.04539)  
 **Code**: Coming soon  
 **Area**: Segmentation / Open-Vocabulary / VLM
-**Keywords**: auto-vocabulary segmentation, open-vocabulary, BLIP, zero-shot, LLM evaluator
+**Keywords**: auto-vocabulary segmentation, open-vocabulary, BLIP, zero-shot, LLM evaluator  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/auto-vocabulary_semantic_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/auto-vocabulary_semantic_segmentation/)  
 
 ## TL;DR
 

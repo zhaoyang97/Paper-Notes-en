@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8141a25a24b36984
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/) for clean math rendering, diagrams, and cross-venue search.
+
 # GSAP-ERE: Fine-Grained Scholarly Entity and Relation Extraction Focused on Machine Learning
 
 **Conference**: AAAI 2026  
@@ -24,6 +27,7 @@ content_hash: 8141a25a24b36984
 **Code**: [https://data.gesis.org/gsap/gsap-ere](https://data.gesis.org/gsap/gsap-ere)  
 **Area**: LLM (Other)  
 **Keywords**: Scholarly Information Extraction, Named Entity Recognition, Relation Extraction, Knowledge Graphs, ML Reproducibility, Fine-grained Annotation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/](https://en.papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/)  
 
 ## TL;DR
 

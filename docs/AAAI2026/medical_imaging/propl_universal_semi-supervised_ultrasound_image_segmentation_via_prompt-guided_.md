@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01b83930136183b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/propl_universal_semi-supervised_ultrasound_image_segmentation_via_prompt-guided_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/propl_universal_semi-supervised_ultrasound_image_segmentation_via_prompt-guided_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProPL: Universal Semi-Supervised Ultrasound Image Segmentation via Prompt-Guided Pseudo-Labeling
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.15057](https://arxiv.org/abs/2511.15057)  
 **Code**: [https://github.com/WUTCM-Lab/ProPL](https://github.com/WUTCM-Lab/ProPL)  
 **Area**: Medical Imaging / Ultrasound Segmentation
-**Keywords**: universal segmentation, semi-supervised learning, pseudo-labeling, prompt guidance, ultrasound imaging
+**Keywords**: universal segmentation, semi-supervised learning, pseudo-labeling, prompt guidance, ultrasound imaging  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/propl_universal_semi-supervised_ultrasound_image_segmentation_via_prompt-guided_/](https://en.papernotes.org/AAAI2026/medical_imaging/propl_universal_semi-supervised_ultrasound_image_segmentation_via_prompt-guided_/)  
 
 ## TL;DR
 

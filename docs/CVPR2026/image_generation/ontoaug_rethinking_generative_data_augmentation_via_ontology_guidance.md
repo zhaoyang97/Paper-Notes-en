@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: fe4bb6de90ab93d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # OntoAug: Rethinking Generative Data Augmentation via Ontology Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_OntoAug_Rethinking_Generative_Data_Augmentation_via_Ontology_Guidance_CVPR_2026_paper.html)  
-**Keywords**: Generative Data Augmentation, Ontology Guidance, Diffusion Models, Foreground-Background Decoupling, Fine-grained Classification
+**Keywords**: Generative Data Augmentation, Ontology Guidance, Diffusion Models, Foreground-Background Decoupling, Fine-grained Classification  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/](https://en.papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/)  
 
 ## TL;DR
 OntoAug explicitly decomposes an image into the "ontology part" (foreground subject) and the "incidental part" (background). It uses the foreground mask as a hard constraint for diffusion inpainting to modify only the background while keeping the subject unchanged. Combined with geometric layout transformations and a background vocabulary expanded by LVLM/LLMs, it simultaneously achieves "subject stability, background diversity, and overall coordination," reaching SOTA performance on fine-grained classification, few-shot learning, WSOL, and VLM reinforcement fine-tuning.

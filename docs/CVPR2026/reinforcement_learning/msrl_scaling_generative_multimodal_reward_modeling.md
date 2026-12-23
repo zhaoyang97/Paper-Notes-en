@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6a15abbe1ac2c5cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSRL: Scaling Generative Multimodal Reward Modeling via Multi-Stage Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25108](https://arxiv.org/abs/2603.25108)  
 **Code**: [GitHub](https://github.com/wangclnlp/MSRL)  
 **Area**: Reinforcement Learning / Multimodal Reward Modeling  
-**Keywords**: Multimodal Reward Model, Reinforcement Learning, Cross-modal Transfer, Knowledge Distillation, Preference Alignment
+**Keywords**: Multimodal Reward Model, Reinforcement Learning, Cross-modal Transfer, Knowledge Distillation, Preference Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/](https://en.papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/)  
 
 ## TL;DR
 

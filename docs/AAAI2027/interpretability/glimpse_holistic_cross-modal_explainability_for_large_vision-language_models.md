@@ -12,12 +12,16 @@ tags:
 content_hash: 78b2257ba7c444a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/interpretability/glimpse_holistic_cross-modal_explainability_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/interpretability/glimpse_holistic_cross-modal_explainability_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GLIMPSE: Holistic Cross-Modal Explainability for Large Vision-Language Models
 
 **Conference**: AAAI2027 (acceptance reported by the author only)  
 **arXiv**: [2506.18985](https://arxiv.org/abs/2506.18985)  
 **Area**: Interpretability  
 **Keywords**: interpretability, vision-language models, cross-modal attribution, saliency maps, faithfulness  
+**Web**: [https://en.papernotes.org/AAAI2027/interpretability/glimpse_holistic_cross-modal_explainability_for_large_vision-language_models/](https://en.papernotes.org/AAAI2027/interpretability/glimpse_holistic_cross-modal_explainability_for_large_vision-language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e34ee9d4f375876
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/adafuse_accelerating_dynamic_adapter_inference_via_token-lev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/adafuse_accelerating_dynamic_adapter_inference_via_token-lev/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaFuse: Accelerating Dynamic Adapter Inference via Token-Level Pre-Gating and Fused Kernel Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.11873v1](https://arxiv.org/abs/2603.11873v1)  
 **Code**: N/A  
 **Area**: Model Compression / Efficient LLM Inference
-**Keywords**: Dynamic Adapters, MoE-LoRA, CUDA Kernel Optimization, Inference Acceleration, Token-Level Routing
+**Keywords**: Dynamic Adapters, MoE-LoRA, CUDA Kernel Optimization, Inference Acceleration, Token-Level Routing  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/adafuse_accelerating_dynamic_adapter_inference_via_token-lev/](https://en.papernotes.org/AAAI2026/model_compression/adafuse_accelerating_dynamic_adapter_inference_via_token-lev/)  
 
 ## TL;DR
 To address the severe inference latency overhead (250%–950%) of dynamic MoE-LoRA adapters, this paper proposes a token-level pre-gating architecture that performs a single global routing decision at the first layer. Combined with a custom SGMM fused CUDA kernel that merges all activated LoRA adapters into the backbone in one shot, the approach reduces decoding latency by 2.4× while preserving model accuracy.

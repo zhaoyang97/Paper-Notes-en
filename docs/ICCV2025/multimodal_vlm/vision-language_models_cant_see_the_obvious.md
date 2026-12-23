@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00fd18061c3a8836
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/vision-language_models_cant_see_the_obvious/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/vision-language_models_cant_see_the_obvious/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Models Can't See the Obvious
 
 **Conference**: ICCV 2025  
 **arXiv**: [2507.04741](https://arxiv.org/abs/2507.04741)  
 **Code**: [SalBench](https://salbench.github.io)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Saliency, LVLM Evaluation, Attention Mechanism, Low-level Feature Perception, Benchmark
+**Keywords**: Visual Saliency, LVLM Evaluation, Attention Mechanism, Low-level Feature Perception, Benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/vision-language_models_cant_see_the_obvious/](https://en.papernotes.org/ICCV2025/multimodal_vlm/vision-language_models_cant_see_the_obvious/)  
 
 ## TL;DR
 

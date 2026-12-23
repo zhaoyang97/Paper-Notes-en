@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e6850bd238c0ec93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GroupToM-Bench: Benchmarking Group Theory of Mind and Nonlinear Social Emergence in MLLMs
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: e6850bd238c0ec93
 **Code**: Not found in cache  
 **Area**: Multimodal VLM / Social Cognition Evaluation / Theory of Mind  
 **Keywords**: Group Theory of Mind, Multimodal Evaluation, Social World Models, Nonlinear Emergence, Structural Constraints  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/](https://en.papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/)  
 
 ## TL;DR
 This paper introduces GroupToM-Bench, which utilizes 240 expert-designed multimodal group interaction scenarios and a 7-layer cognitive audit framework to evaluate whether MLLMs can reason from individual beliefs/desires/intentions to group tensions, structural constraints, and nonlinear collective outcomes. Results indicate a significant "group cognitive gap" in current models.

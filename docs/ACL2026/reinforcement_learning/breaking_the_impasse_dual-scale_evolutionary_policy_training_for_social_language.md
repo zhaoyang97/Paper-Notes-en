@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e06de1bf97ef10b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Impasse: Dual-Scale Evolutionary Policy Training for Social Language Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.08721](https://arxiv.org/abs/2605.08721)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Self-play RLVR / Social Language Agents  
-**Keywords**: self-play RLVR, evolution impasse, dual-timescale baseline, asymmetric advantage, social games
+**Keywords**: self-play RLVR, evolution impasse, dual-timescale baseline, asymmetric advantage, social games  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/](https://en.papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/)  
 
 ## TL;DR
 To address the "evolution impasse" in open-ended social language games (Negotiation / Don't Say It / Two Dollar Game) within self-play RLVR—where agent behavior homogenization leads to deterministic match outcome distributions and vanishing gradient signals—this paper proposes DEPT. It utilizes a fast/slow dual-timescale EMA baseline to detect stagnation and applies asymmetric advantage reshaping to suppress dominant outcomes while amplifying rare trajectories. This method boosts the negotiation win rate on Qwen3-4B/8B-Base from 16-20% to 32%, with simultaneous benefits observed on OOD math and reasoning benchmarks.

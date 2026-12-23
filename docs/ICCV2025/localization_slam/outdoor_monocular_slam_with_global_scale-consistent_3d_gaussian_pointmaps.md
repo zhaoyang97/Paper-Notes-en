@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9372fd3e0fb8dbbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/outdoor_monocular_slam_with_global_scale-consistent_3d_gaussian_pointmaps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/outdoor_monocular_slam_with_global_scale-consistent_3d_gaussian_pointmaps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Outdoor Monocular SLAM with Global Scale-Consistent 3D Gaussian Pointmaps
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03737](https://arxiv.org/abs/2507.03737)  
 **Code**: [Project Page](https://3dagentworld.github.io/S3PO-GS/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3DGS SLAM, Monocular Vision, Scale Consistency, Pointmap, Outdoor Scenes
+**Keywords**: 3DGS SLAM, Monocular Vision, Scale Consistency, Pointmap, Outdoor Scenes  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/outdoor_monocular_slam_with_global_scale-consistent_3d_gaussian_pointmaps/](https://en.papernotes.org/ICCV2025/localization_slam/outdoor_monocular_slam_with_global_scale-consistent_3d_gaussian_pointmaps/)  
 
 ## TL;DR
 

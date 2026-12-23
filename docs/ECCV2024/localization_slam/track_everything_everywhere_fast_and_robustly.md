@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: a41b17e82b80860d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/) for clean math rendering, diagrams, and cross-venue search.
+
 # Track Everything Everywhere Fast and Robustly
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.17931](https://arxiv.org/abs/2403.17931)  
 **Code**: [Project Page](https://timsong412.github.io/FastOmniTrack/)  
 **Area**: Geometric Matching & Localization  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/](https://en.papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/)  
 
 ## TL;DR
 

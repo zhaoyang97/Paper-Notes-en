@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c0177798cdd9d24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/feature-preserving_mesh_decimation_for_normal_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/feature-preserving_mesh_decimation_for_normal_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feature-Preserving Mesh Decimation for Normal Integration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00867](https://arxiv.org/abs/2504.00867)  
 **Code**: [https://moritzheep.github.io/anisotropic-screen-meshing](https://moritzheep.github.io/anisotropic-screen-meshing)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: mesh decimation, normal integration, quadric error metric, anisotropic meshing, Delaunay triangulation
+**Keywords**: mesh decimation, normal integration, quadric error metric, anisotropic meshing, Delaunay triangulation  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/feature-preserving_mesh_decimation_for_normal_integration/](https://en.papernotes.org/CVPR2025/depth_stereo/feature-preserving_mesh_decimation_for_normal_integration/)  
 
 ## TL;DR
 

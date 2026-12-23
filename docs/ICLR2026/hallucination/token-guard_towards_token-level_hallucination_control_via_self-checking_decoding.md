@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9569e882c64f6618
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/token-guard_towards_token-level_hallucination_control_via_self-checking_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/token-guard_towards_token-level_hallucination_control_via_self-checking_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token-Guard: Towards Token-Level Hallucination Control via Self-Checking Decoding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21969](https://arxiv.org/abs/2601.21969)  
 **Code**: [https://github.com/rhq945/Token-Guard](https://github.com/rhq945/Token-Guard)  
 **Area**: Hallucination Detection  
-**Keywords**: LLM Hallucination Control, Token-level Decoding, Self-Checking, Segment-level Scoring, Iterative Refinement
+**Keywords**: LLM Hallucination Control, Token-level Decoding, Self-Checking, Segment-level Scoring, Iterative Refinement  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/token-guard_towards_token-level_hallucination_control_via_self-checking_decoding/](https://en.papernotes.org/ICLR2026/hallucination/token-guard_towards_token-level_hallucination_control_via_self-checking_decoding/)  
 
 ## TL;DR
 

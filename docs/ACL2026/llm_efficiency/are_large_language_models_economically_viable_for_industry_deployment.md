@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67bf7a5448e7e501
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/are_large_language_models_economically_viable_for_industry_deployment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/are_large_language_models_economically_viable_for_industry_deployment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Large Language Models Economically Viable for Industry Deployment?
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19342](https://arxiv.org/abs/2604.19342)  
 **Code**: [https://github.com/Abdullah4152/EDGE-EVAL](https://github.com/Abdullah4152/EDGE-EVAL)  
 **Area**: Others  
-**Keywords**: Deployment Economics, Life-cycle Benchmark, Energy Efficiency Evaluation, Quantization Fidelity, Edge Inference
+**Keywords**: Deployment Economics, Life-cycle Benchmark, Energy Efficiency Evaluation, Quantization Fidelity, Edge Inference  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/are_large_language_models_economically_viable_for_industry_deployment/](https://en.papernotes.org/ACL2026/llm_efficiency/are_large_language_models_economically_viable_for_industry_deployment/)  
 
 ## TL;DR
 

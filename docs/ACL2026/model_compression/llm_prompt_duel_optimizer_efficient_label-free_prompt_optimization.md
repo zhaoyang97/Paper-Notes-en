@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bda2a7cc4f305832
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/llm_prompt_duel_optimizer_efficient_label-free_prompt_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/llm_prompt_duel_optimizer_efficient_label-free_prompt_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Prompt Duel Optimizer: Efficient Label-Free Prompt Optimization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.13907](https://arxiv.org/abs/2510.13907)  
 **Code**: [GitHub](https://github.com/meta-llama/prompt-ops)  
 **Area**: Model Compression  
-**Keywords**: Automatic Prompt Optimization, Label-free optimization, Dueling Bandit, LLM Judge, Thompson Sampling
+**Keywords**: Automatic Prompt Optimization, Label-free optimization, Dueling Bandit, LLM Judge, Thompson Sampling  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/llm_prompt_duel_optimizer_efficient_label-free_prompt_optimization/](https://en.papernotes.org/ACL2026/model_compression/llm_prompt_duel_optimizer_efficient_label-free_prompt_optimization/)  
 
 ## TL;DR
 This paper formalizes label-free prompt optimization as a dueling bandit problem and proposes the Prompt Duel Optimizer (PDO). By utilizing Double Thompson Sampling to efficiently select the most informative prompt pairs for comparison and combining it with a top-performer mutation strategy to expand the search space, PDO identifies stronger prompts with fewer judge calls on BBH and MS MARCO.

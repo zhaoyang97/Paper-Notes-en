@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eca828a9157241b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScenDi: 3D-to-2D Scene Diffusion Cascades for Urban Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_ScenDi_3D-to-2D_Scene_Diffusion_Cascades_for_Urban_Generation_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://xdimlab.github.io/ScenDi)  
 **Area**: Diffusion Models / 3D Vision  
-**Keywords**: Urban Scene Generation, 3D Gaussian Splatting, Cascaded Diffusion, Video Diffusion, Camera Controllability
+**Keywords**: Urban Scene Generation, 3D Gaussian Splatting, Cascaded Diffusion, Video Diffusion, Camera Controllability  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/](https://en.papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/)  
 
 ## TL;DR
 ScenDi decomposes urban scene generation into a "3D coarse generation → 2D refinement" cascaded diffusion process. It first employs a 3D Latent Diffusion Model to generate a 3D Gaussian scene with coarse appearance (ensuring camera controllability) and then utilizes a video diffusion model to refine details and synthesize distant backgrounds on the rendered frames, achieving both high-fidelity quality and precise camera trajectories on Waymo and KITTI-360.

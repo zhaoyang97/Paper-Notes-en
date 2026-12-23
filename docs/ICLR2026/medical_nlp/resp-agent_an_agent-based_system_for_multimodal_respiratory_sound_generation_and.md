@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3686352fbe49719e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resp-Agent: An Agent-Based System for Multimodal Respiratory Sound Generation and Disease Diagnosis
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.15909](https://arxiv.org/abs/2602.15909)  
 **Code**: [github.com/zpforlove/Resp-Agent](https://github.com/zpforlove/Resp-Agent)  
 **Area**: Medical Imaging  
-**Keywords**: Respiratory sound analysis, multimodal fusion, controllable audio generation, active adversarial curriculum learning, flow matching, data augmentation
+**Keywords**: Respiratory sound analysis, multimodal fusion, controllable audio generation, active adversarial curriculum learning, flow matching, data augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/](https://en.papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/)  
 
 ## TL;DR
 

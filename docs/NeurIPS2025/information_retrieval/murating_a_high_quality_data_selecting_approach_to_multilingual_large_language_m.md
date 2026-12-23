@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bc5c22680320106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuRating: A High Quality Data Selecting Approach to Multilingual Large Language Model Pretraining
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.01785](https://arxiv.org/abs/2507.01785)  
 **Code**: [https://github.com/aialt/MuRater](https://github.com/aialt/MuRater)  
 **Area**: Information Retrieval
-**Keywords**: multilingual data selection, pretraining data quality, Bradley-Terry model, pairwise comparison, cross-lingual alignment
+**Keywords**: multilingual data selection, pretraining data quality, Bradley-Terry model, pairwise comparison, cross-lingual alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/](https://en.papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/)  
 
 ## TL;DR
 

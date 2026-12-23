@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ce348f7fec7422a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/randomized_autoregressive_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/randomized_autoregressive_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Randomized Autoregressive Visual Generation
 
 **Conference**: ICCV2025
 **arXiv**: [2411.00776](https://arxiv.org/abs/2411.00776)  
 **Code**: [bytedance/1d-tokenizer](https://github.com/bytedance/1d-tokenizer)  
 **Area**: Image Generation
-**Keywords**: Autoregressive image generation, random permutation, bidirectional context, annealing strategy, ImageNet
+**Keywords**: Autoregressive image generation, random permutation, bidirectional context, annealing strategy, ImageNet  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/randomized_autoregressive_visual_generation/](https://en.papernotes.org/ICCV2025/image_generation/randomized_autoregressive_visual_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae936dc9fa8965a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/muslr_multimodal_symbolic_logical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/muslr_multimodal_symbolic_logical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuSLR: Multimodal Symbolic Logical Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25851](https://arxiv.org/abs/2509.25851)  
 **Code**: [Project Page](https://llm-symbol.github.io/MuSLR)  
 **Area**: Medical Imaging / Multimodal Reasoning
-**Keywords**: Multimodal symbolic logical reasoning, VLM benchmark, formal logic, Chain-of-Thought, modular reasoning
+**Keywords**: Multimodal symbolic logical reasoning, VLM benchmark, formal logic, Chain-of-Thought, modular reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/muslr_multimodal_symbolic_logical_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/muslr_multimodal_symbolic_logical_reasoning/)  
 
 ## TL;DR
 

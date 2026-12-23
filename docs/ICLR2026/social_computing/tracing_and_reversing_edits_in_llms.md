@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 932d990d00923085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tracing and Reversing Edits in LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.20819](https://arxiv.org/abs/2505.20819)  
 **Code**: [https://github.com/paulyoussef/trace-and-reverse/](https://github.com/paulyoussef/trace-and-reverse/)  
 **Area**: Robotics  
-**Keywords**: knowledge editing, model security, SVD, edit tracing, edit reversal
+**Keywords**: knowledge editing, model security, SVD, edit tracing, edit reversal  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/](https://en.papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/)  
 
 ## TL;DR
 Addressing the dual-use risks of knowledge editing (KE), this paper proposes EditScope to infer edited target entities from weights (up to 99% accuracy) and a training-free edit reversal method based on SVD bottom-rank approximation (up to 94% reversal rate), relying solely on edited weights without requiring edit prompts or original weight information.

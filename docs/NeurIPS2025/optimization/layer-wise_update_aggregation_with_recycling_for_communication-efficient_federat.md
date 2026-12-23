@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7790cb07c9be3550
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layer-wise Update Aggregation with Recycling for Communication-Efficient Federated Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.11146](https://arxiv.org/abs/2503.11146)  
 **Code**: [swblaster/FedLUAR](https://github.com/swblaster/FedLUAR)  
 **Area**: Optimization
-**Keywords**: federated learning, communication efficiency, gradient recycling, layer-wise aggregation, non-IID
+**Keywords**: federated learning, communication efficiency, gradient recycling, layer-wise aggregation, non-IID  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/](https://en.papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/)  
 
 ## TL;DR
 This paper proposes FedLUAR, which uses a gradient-to-weight ratio metric to identify low-priority layers and recycles their updates from the previous round (rather than discarding them), achieving accuracy nearly identical to FedAvg with only 17% communication overhead.

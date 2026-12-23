@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0668061004110ca6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEBA: Sample-Efficient Black-Box Attacks on Visual Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SEBA_Sample-Efficient_Black-Box_Attacks_on_Visual_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/tairanhuang/seba  
 **Area**: Safety  
-**Keywords**: Black-box Adversarial Attack, Visual Reinforcement Learning, Continuous Control, Shadow Q-Model, World Model
+**Keywords**: Black-box Adversarial Attack, Visual Reinforcement Learning, Continuous Control, Shadow Q-Model, World Model  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/](https://en.papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/)  
 
 ## TL;DR
 SEBA utilizes a differentiable "Shadow Critic," a GAN-based perturbation generator, and a World Model to generate nearly imperceptible adversarial perturbations for pixel-input continuous control RL agents under **black-box conditions (no access to victim policy gradients)**. It reduces cumulative rewards to near zero while decreasing environment/victim query volume by one to two orders of magnitude compared to RL-based attacks.

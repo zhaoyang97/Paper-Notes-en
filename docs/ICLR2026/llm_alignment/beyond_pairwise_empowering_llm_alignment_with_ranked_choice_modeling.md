@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a557776351e51ad5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Pairwise: Empowering LLM Alignment With Ranked Choice Modeling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.23631](https://arxiv.org/abs/2510.23631)  
 **Code**: None  
 **Area**: LLM Alignment / Preference Optimization  
-**Keywords**: preference optimization, ranked choice, DPO, Mallows model, multinomial logit, alignment
+**Keywords**: preference optimization, ranked choice, DPO, Mallows model, multinomial logit, alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/](https://en.papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/)  
 
 ## TL;DR
 The RCPO framework is proposed to extend LLM alignment from pairwise preferences to ranked choice modeling. It unifies utility models (MNL) and ranking models (Mallows-RMJ) via MLE, outperforming DPO and its variants in both single-best and top-k feedback formats.

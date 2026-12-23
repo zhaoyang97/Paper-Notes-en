@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0f54a0c38ed7eb00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/bipa_bilevel_prompt_adaptation_for_underwater_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/bipa_bilevel_prompt_adaptation_for_underwater_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiPA: Bilevel Prompt Adaptation for Underwater Instance Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0f54a0c38ed7eb00
 **Code**: https://github.com/ZeAstra/BiPA  
 **Area**: Underwater Instance Segmentation / Segmentation  
 **Keywords**: Underwater Instance Segmentation, SAM Adaptation, Bilevel Optimization, Prompt Learning, Bayesian Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/bipa_bilevel_prompt_adaptation_for_underwater_instance_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/bipa_bilevel_prompt_adaptation_for_underwater_instance_segmentation/)  
 
 ## TL;DR
 BiPA reformulates SAM's dense prompt learning as a bilevel optimization problem with "prompts at the upper level and model parameters at the lower level." It employs Bayesian optimization and a two-stage training strategy to make the problem solvable, combined with a Foreground Attention Injection (FAI) module to restore local details. This efficiently transfers the general SAM to severely degraded underwater scenes, achieving mAP scores that comprehensively surpass previous SOTAs on UIIS and USIS10K datasets.

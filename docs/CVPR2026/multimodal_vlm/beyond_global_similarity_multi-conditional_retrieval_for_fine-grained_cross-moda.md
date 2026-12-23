@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3356680bb323ce11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_global_similarity_multi-conditional_retrieval_for_fine-grained_cross-moda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_global_similarity_multi-conditional_retrieval_for_fine-grained_cross-moda/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Global Similarity: Multi-Conditional Retrieval for Fine-Grained Cross-Modal Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3356680bb323ce11
 **Code**: https://github.com/EIT-NLP/MCMR  
 **Area**: Fine-grained Cross-modal Retrieval  
 **Keywords**: Multi-conditional Retrieval, Cross-modal Alignment, MLLM Retrieval, Dual-evidence Constraints, Pointwise Reranking  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_global_similarity_multi-conditional_retrieval_for_fine-grained_cross-moda/](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_global_similarity_multi-conditional_retrieval_for_fine-grained_cross-moda/)  
 
 ## TL;DR
 This paper introduces the MCMR benchmark—a fine-grained cross-modal product retrieval dataset that requires "simultaneous satisfaction of multiple complementary conditions across both image and text" for a match. It systematically evaluates mainstream MLLM retrievers and MLLM-as-Rerankers, finding that while current retrievers excel at coarse-grained recall, they struggle with multi-conditional reranking. Explicit pair-wise verification via pointwise reranking significantly improves top-tier ranking quality.

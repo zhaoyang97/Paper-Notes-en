@@ -12,13 +12,17 @@ date: 2026-05-08
 content_hash: 1a0e41b69cd03550
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/axis-aligned_document_dewarping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/axis-aligned_document_dewarping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Axis-Aligned Document Dewarping
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.15000](https://arxiv.org/abs/2507.15000)  
 **Code**: [https://github.com/chaoyunwang/AADD](https://github.com/chaoyunwang/AADD)  
 **Area**: LLM Evaluation
-**Keywords**: document dewarping, geometric constraint, image rectification
+**Keywords**: document dewarping, geometric constraint, image rectification  
+**Web**: [https://en.papernotes.org/AAAI2026/others/axis-aligned_document_dewarping/](https://en.papernotes.org/AAAI2026/others/axis-aligned_document_dewarping/)  
 
 ## TL;DR
 

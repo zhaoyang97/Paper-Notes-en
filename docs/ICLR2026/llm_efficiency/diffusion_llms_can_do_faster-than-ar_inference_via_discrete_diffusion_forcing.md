@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3e56bdba0075da7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion LLMs Can Do Faster-Than-AR Inference via Discrete Diffusion Forcing
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=t5uLZSRjhF](https://openreview.net/forum?id=t5uLZSRjhF)  
 **Code**: https://github.com/SJTU-DENG-Lab/Discrete-Diffusion-Forcing  
 **Area**: LLM Efficiency / Diffusion Language Models / Inference Acceleration  
-**Keywords**: Diffusion Language Models, Discrete Diffusion Forcing, Block-level Autoregression, KV Caching, Parallel Decoding
+**Keywords**: Diffusion Language Models, Discrete Diffusion Forcing, Block-level Autoregression, KV Caching, Parallel Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/](https://en.papernotes.org/ICLR2026/llm_efficiency/diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/)  
 
 ## TL;DR
 This paper proposes Discrete Diffusion Forcing (D2F), which transforms pre-trained diffusion language models (dLLMs) into a hybrid AR-diffusion paradigm featuring "block-level autoregression + inter-block parallel decoding." By acquiring this capability via low-cost asymmetric distillation and pairing it with pipeline parallel decoding, the authors demonstrate for the first time that open-source dLLM inference throughput can surpass that of autoregressive LLMs of the same scale (achieving 2.5× speedup over LLaMA3 on GSM8K and 50× over the original dLLM).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8beff4151a26969
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketch2CT: Multimodal Diffusion for Structure-Aware 3D Medical Volume Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Sketch2CT_Multimodal_Diffusion_for_Structure-Aware_3D_Medical_Volume_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/adlsn/Sketch2CT  
 **Area**: Medical Imaging  
-**Keywords**: Medical Image Synthesis, Latent Diffusion, Sketch & Text Conditioning, 3D Volume Generation, Data Augmentation
+**Keywords**: Medical Image Synthesis, Latent Diffusion, Sketch & Text Conditioning, 3D Volume Generation, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/](https://en.papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/)  
 
 ## TL;DR
 Sketch2CT enables users to use a single 2D sketch and a text description to first generate anatomically consistent 3D segmentation masks through dual-modal fusion, and then synthesize corresponding 3D CT volumes using segmentation-conditioned latent diffusion, achieving low-cost, controllable, and structure-preserved medical volume data augmentation.

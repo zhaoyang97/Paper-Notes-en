@@ -13,12 +13,16 @@ date: 2026-12-19
 content_hash: 25e3bda64f0029a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.10625](https://arxiv.org/abs/2610.10625)  
 **Area**: LLM Safety  
-**Keywords**: Looped Language Models, Jailbreak Defense, Safety Alignment, Cross-Depth Transfer, Preference Optimization
+**Keywords**: Looped Language Models, Jailbreak Defense, Safety Alignment, Cross-Depth Transfer, Preference Optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/](https://en.papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/)  
 
 ## TL;DR
 This paper uncovers two LoopLM-specific safety vulnerabilities—safety variation across inference depths and cross-depth jailbreak transfer—and introduces SafeBridge, a lightweight (~0.02% extra parameters) cross-depth alignment method that reduces overall jailbreak ASR on Ouro-1.4B/2.6B from 21.06%/44.93% under DPO to 4.56%/9.85% while improving general utility.

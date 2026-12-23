@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08ad553f68c192fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/social_computing/or-bench_an_over-refusal_benchmark_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/social_computing/or-bench_an_over-refusal_benchmark_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OR-Bench: An Over-Refusal Benchmark for Large Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2405.20947](https://arxiv.org/abs/2405.20947)  
 **Code**: [github.com/justincui03/or-bench](https://github.com/justincui03/or-bench)  
 **Area**: Social Computing  
-**Keywords**: Over-Refusal, Safety Alignment, benchmark, LLM Evaluation, Red-Teaming
+**Keywords**: Over-Refusal, Safety Alignment, benchmark, LLM Evaluation, Red-Teaming  
+**Web**: [https://en.papernotes.org/ICML2025/social_computing/or-bench_an_over-refusal_benchmark_for_large_language_models/](https://en.papernotes.org/ICML2025/social_computing/or-bench_an_over-refusal_benchmark_for_large_language_models/)  
 
 ## TL;DR
 

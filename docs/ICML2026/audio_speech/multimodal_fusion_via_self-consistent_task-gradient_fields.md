@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66c097286dc3cbfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Fusion via Self-Consistent Task-Gradient Fields
 
 **Conference**: ICML 2026  
 **arXiv**: [2410.15475](https://arxiv.org/abs/2410.15475)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Multimodal Fusion / Optimization  
-**Keywords**: Self-Consistent Field, Task Gradients, Multimodal Fusion, Autoencoder, Missing Modality
+**Keywords**: Self-Consistent Field, Task Gradients, Multimodal Fusion, Autoencoder, Missing Modality  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/](https://en.papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/)  
 
 ## TL;DR
 SCFAE reformulates the multimodal fusion block as a "Self-Consistent Field" (SCF) composed of "task loss + reconstruction loss." By partitioning each modality's features into "shared/specific" subspaces and cyclically replacing shared components across modalities, it ensures that task gradients backpropagate cleanly to each encoder. Consequently, it achieves higher robustness than strongly coupled or heavily regularized fusion methods across three scenarios: unequal input lengths, modal conflict, and missing modalities.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 98f173552c9674df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Branch and Bound Search for Exact MAP Inference in Credal Networks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DTqbEtXXP3](https://openreview.net/forum?id=DTqbEtXXP3)  
 **Code**: To be confirmed (attached in the paper appendix)  
 **Area**: Probabilistic Graphical Models / Exact Inference / Heuristic Search  
-**Keywords**: Credal networks, MAP inference, Branch and Bound, AND/OR search, mini-bucket heuristic
+**Keywords**: Credal networks, MAP inference, Branch and Bound, AND/OR search, mini-bucket heuristic  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/](https://en.papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/)  
 
 ## TL;DR
 This paper designs the first depth-first branch-and-bound algorithm for exact MAP inference in credal networks. By formalizing the problem into maximax and maximin MAP tasks, it utilizes problem decomposition within an AND/OR search space and employs a mini-bucket heuristic with cost-shifting for pruning. The approach solves large-scale instances with over 3,000 variables while guaranteeing optimality, outperforming OR search and local search by several orders of magnitude.

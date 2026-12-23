@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8053cc026d031bee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image Reconstruction from Readout-Multiplexed Single-Photon Detector Arrays
 
 **Conference**: CVPR 2025  
 **arXiv**: [2312.02971](https://arxiv.org/abs/2312.02971)  
 **Code**: None  
 **Area**: Computational Imaging / Object Detection  
-**Keywords**: Single-photon detector, readout multiplexing, image reconstruction, multiphoton estimation, superconducting nanowire
+**Keywords**: Single-photon detector, readout multiplexing, image reconstruction, multiphoton estimation, superconducting nanowire  
+**Web**: [https://en.papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/](https://en.papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/)  
 
 ## TL;DR
 This paper formalizes the multiphoton coincidence resolution problem in row-column readout-multiplexed single-photon detector arrays as an inverse imaging problem. It proposes a probabilistic Multiphoton Estimator (ME) capable of resolving the spatial locations of up to 4 concurrent incident photons. Compared to traditional methods, ME achieves a 3-4 dB PSNR improvement on a 32×32 array and reduces the required frame count by approximately 4 times.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d98daf7ba9cd06b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/timeripples_accelerating_vdits_by_understanding_the_spatio-temporal_correlations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/timeripples_accelerating_vdits_by_understanding_the_spatio-temporal_correlations/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeRipples: Accelerating vDiTs by Understanding the Spatio-Temporal Correlations in Latent Space
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_TimeRipples_Accelerating_vDiTs_by_Understanding_the_Spatio-Temporal_Correlations_in_Latent_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Model Compression / Diffusion Model Acceleration  
-**Keywords**: Video Diffusion Transformer, Self-Attention Acceleration, Spatio-Temporal Correlation, Channel-Level Reuse, Adaptive Threshold
+**Keywords**: Video Diffusion Transformer, Self-Attention Acceleration, Spatio-Temporal Correlation, Channel-Level Reuse, Adaptive Threshold  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/timeripples_accelerating_vdits_by_understanding_the_spatio-temporal_correlations/](https://en.papernotes.org/CVPR2026/model_compression/timeripples_accelerating_vdits_by_understanding_the_spatio-temporal_correlations/)  
 
 ## TL;DR
 This paper explains why various patterns emerge in video DiT (vDiT) attention maps by exploring the spatio-temporal correlation in the latent space. It reveals that these patterns are formed by the superposition of token spatio-temporal correlations across "time / x / y" channel groups partitioned by RoPE. Based on this, a lightweight method is proposed to reuse partial attention scores of similar tokens along the channel dimension. Additionally, an analytical model linking reuse ratio to error is introduced to adaptively select thresholds. This approach reduces attention computation by approximately 85% across 4 vDiTs, achieving up to 2.7× end-to-end acceleration with almost no quality loss in VBench (<0.06%).

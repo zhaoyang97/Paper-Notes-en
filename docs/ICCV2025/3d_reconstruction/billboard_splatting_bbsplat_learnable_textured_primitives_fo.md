@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3b377c642d31f52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # BillBoard Splatting (BBSplat): Learnable Textured Primitives for Novel View Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.08508](https://arxiv.org/abs/2411.08508)  
 **Code**: [GitHub](https://github.com/david-svitov/BBSplat)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, textured primitives, novel view synthesis, model compression, mesh extraction
+**Keywords**: Gaussian Splatting, textured primitives, novel view synthesis, model compression, mesh extraction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/](https://en.papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/)  
 
 ## TL;DR
 

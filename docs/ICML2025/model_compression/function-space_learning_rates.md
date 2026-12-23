@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 239617f5037bba3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/function-space_learning_rates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/function-space_learning_rates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Function-Space Learning Rates
 
 **Conference**: ICML2025  
 **arXiv**: [2502.17405](https://arxiv.org/abs/2502.17405)  
 **Code**: [GitHub](https://github.com/edwardmilsom/function-space-learning-rates-paper)  
 **Area**: Function-Space Learning Rate / Hyperparameter Transfer  
-**Keywords**: function-space learning rate, hyperparameter transfer, FLeRM, model scaling, LoRA
+**Keywords**: function-space learning rate, hyperparameter transfer, FLeRM, model scaling, LoRA  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/function-space_learning_rates/](https://en.papernotes.org/ICML2025/model_compression/function-space_learning_rates/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 72e141058003b868
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can a Single Model Master Both Multi-turn Conversations and Tool Use? CoALM: A Unified Conversational Agentic Language Model
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 72e141058003b868
 **Code**: None  
 **Area**: LLM Agent / Dialogue Systems / Tool Use  
 **Keywords**: Conversational Agent, Tool Calling, Multi-turn Dialogue, Unified Model, Task-oriented Dialogue  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni/](https://en.papernotes.org/ACL2025/llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d88b75bf73dbba8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: All Current Generative Fidelity and Diversity Metrics are Flawed
 
 **Conference**: ICML2025  
 **arXiv**: [2505.22450](https://arxiv.org/abs/2505.22450)  
 **Code**: [vanderschaarlab/position-fidelity-diversity-metrics-flawed](https://github.com/vanderschaarlab/position-fidelity-diversity-metrics-flawed)  
 **Area**: Image Generation  
-**Keywords**: Generative Model Evaluation, fidelity/diversity metrics, precision/recall, synthetic data quality, sanity check
+**Keywords**: Generative Model Evaluation, fidelity/diversity metrics, precision/recall, synthetic data quality, sanity check  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/](https://en.papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/)  
 
 ## TL;DR
 

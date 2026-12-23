@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37b7f516f7d555ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/) for clean math rendering, diagrams, and cross-venue search.
+
 # AD-GBC: Anisotropic Granular-Ball Skip-Connection Refiner for UNet-Based Medical Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_AD-GBC_Anisotropic_Granular-Ball_Skip-Connection_Refiner_for_UNet-Based_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/SiaShen-dot/AD-GBC (Available)  
 **Area**: Medical Imaging  
-**Keywords**: Medical Image Segmentation, Granular-Ball Computing, Anisotropic Prototypes, Differentiable Clustering, UNet skip-connection
+**Keywords**: Medical Image Segmentation, Granular-Ball Computing, Anisotropic Prototypes, Differentiable Clustering, UNet skip-connection  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/](https://en.papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/)  
 
 ## TL;DR
 The study upgrades "point prototypes / isotropic balls" used as semantic anchors in UNet to **differentiable granular balls with anisotropic vector scales**. A bidirectional "Pixel Set ↔ Ball" aggregation-broadcasting mechanism serves as a semantic refiner for skip-connections, supplemented by two geometric regularizations to prevent anchor collapse. This approach yields consistent performance gains (average IoU +1.3~1.7%) across four medical segmentation benchmarks for both Rolling-UNet and U-KAN backbones.

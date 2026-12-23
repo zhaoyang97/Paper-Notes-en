@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 51cd0a54f73014fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEED: Towards More Accurate Semantic Evaluation for Visual Brain Decoding
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 51cd0a54f73014fb
 - **Code**: [https://github.com/Concarne2/SEED](https://github.com/Concarne2/SEED)
 - **Area**: Others
 - **Keywords**: brain decoding, evaluation metrics, fMRI, semantic similarity, visual attention, human evaluation
+- **Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/](https://en.papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/)
 
 ## TL;DR
 The authors propose SEED (Semantic Evaluation for Visual Brain Decoding), a composite evaluation metric combining Object F1, Cap-Sim, and EffNet, which significantly surpasses all existing metrics in alignment with human evaluation.

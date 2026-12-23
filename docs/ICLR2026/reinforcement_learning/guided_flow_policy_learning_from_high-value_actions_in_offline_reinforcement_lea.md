@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3bdbf84a09ce1bf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guided Flow Policy: Learning from High-Value Actions in Offline Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3bdbf84a09ce1bf3
 **Code**: [simple-robotics.github.io/publications/guided-flow-policy](https://simple-robotics.github.io/publications/guided-flow-policy) (JAX implementation, to be released after rebuttal)  
 **Area**: reinforcement learning  
 **Keywords**: offline reinforcement learning, behavior regularization, flow matching, weighted behavior cloning, BRAC, value-aware regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/](https://en.papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/)  
 
 ## TL;DR
 GFP upgrades the dual-policy BRAC framework (Flow Matching BC + 1-step distilled actor) to a **value-aware** version: it uses a critic and an actor to assign soft scores to dataset actions, ensuring behavior cloning prioritizes high-value actions rather than indiscriminately cloning all state-action pairs. This approach achieves SOTA results across 144 offline RL tasks.

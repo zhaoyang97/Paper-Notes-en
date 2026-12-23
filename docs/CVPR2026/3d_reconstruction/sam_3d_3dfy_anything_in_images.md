@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c93270df2f336d93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM 3D: 3Dfy Anything in Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SAM_3D_3Dfy_Anything_in_Images_CVPR_2026_paper.html)  
 **Code**: https://ai.meta.com/sam3d  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D Reconstruction, Generative Reconstruction, Flow Matching, Data Engine, Human Preference Alignment
+**Keywords**: Single-image 3D Reconstruction, Generative Reconstruction, Flow Matching, Data Engine, Human Preference Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/)  
 
 ## TL;DR
 SAM 3D is a generative foundation model that reconstructs complete 3D shapes, textures, and layouts for any object from a **single natural image**. It overcomes the barrier of scarce real-world 3D data through a "model-in-the-loop + human annotation" data flywheel and an LLM-style multi-stage training recipe, achieving at least a 5:1 human preference win rate over previous SOTAs on real objects and scenes.

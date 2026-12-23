@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f03db057f6a9c089
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeLiVR: Differential Spatiotemporal Lie Bias for Efficient Video Deraining
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=W2eNfLmCHY](https://openreview.net/forum?id=W2eNfLmCHY)  
 **Code**: https://github.com/Shuning0312/ICLR-DeLiVR  
 **Area**: Video Restoration / Video Deraining  
-**Keywords**: Video deraining, Lie group, Geometric prior, Attention bias, Spatiotemporal alignment
+**Keywords**: Video deraining, Lie group, Geometric prior, Attention bias, Spatiotemporal alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/](https://en.papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/)  
 
 ## TL;DR
 DeLiVR integrates two types of geometric priors from the SO(2) Lie group—"per-frame rotation" and "inter-frame angular velocity differentiation"—directly into the Transformer attention scores as biases. It achieves geometrically consistent cross-frame alignment and temporal deraining without relying on optical flow, reaching SOTA performance on the real-world WeatherBench with only 2.64M parameters.

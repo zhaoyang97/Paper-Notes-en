@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 023c3d42f6890eaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuestA: Expanding Reasoning Capacity in LLMs via Question Augmentation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3MifB0f7qR](https://openreview.net/forum?id=3MifB0f7qR)  
 **Code**: https://github.com/foreverlasting1202/QuestA  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: RLVR, Question Augmentation, Partial Solution Prompting, Curriculum Learning, Mathematical Reasoning
+**Keywords**: RLVR, Question Augmentation, Partial Solution Prompting, Curriculum Learning, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/)  
 
 ## TL;DR
 To address the issue of sparse rewards and learning difficulties in RLVR on hard problems, QuestA prepends "partial solutions" to difficult questions during training as hints to reduce difficulty and densify reward signals. Combined with a curriculum that reduces the hint proportion from 50% to 25%, a 1.5B small model achieves new SOTA results on mathematical competition benchmarks such as AIME24/25 and HMMT25 (AIME24 72.5%, AIME25 62.3%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 695978d2d1d4fd17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/neighbor-aware_localized_concept_erasure_in_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/neighbor-aware_localized_concept_erasure_in_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neighbor-Aware Localized Concept Erasure in Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25994](https://arxiv.org/abs/2603.25994)  
 **Code**: [https://github.com/alirezafarashah/NLCE](https://github.com/alirezafarashah/NLCE)  
 **Area**: Image Generation / AI Safety  
-**Keywords**: Concept Erasure, Diffusion Models, Neighbor Preservation, Training-free, Localized Erasure
+**Keywords**: Concept Erasure, Diffusion Models, Neighbor Preservation, Training-free, Localized Erasure  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/neighbor-aware_localized_concept_erasure_in_text-to-image_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/neighbor-aware_localized_concept_erasure_in_text-to-image_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1622c1af0f76a832
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/mg-motionllm_a_unified_framework_for_motion_comprehension_and_generation_across_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/mg-motionllm_a_unified_framework_for_motion_comprehension_and_generation_across_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MG-MotionLLM: A Unified Framework for Motion Comprehension and Generation across Multiple Granularities
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02478](https://arxiv.org/abs/2504.02478)  
 **Code**: [https://github.com/CVI-SZU/MG-MotionLLM](https://github.com/CVI-SZU/MG-MotionLLM)  
 **Area**: LLM/NLP  
-**Keywords**: Motion Comprehension, Multi-Granularity, Large Language Models, Motion Generation, Fine-Grained Editing
+**Keywords**: Motion Comprehension, Multi-Granularity, Large Language Models, Motion Generation, Fine-Grained Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/mg-motionllm_a_unified_framework_for_motion_comprehension_and_generation_across_/](https://en.papernotes.org/CVPR2025/llm_nlp/mg-motionllm_a_unified_framework_for_motion_comprehension_and_generation_across_/)  
 
 ## TL;DR
 MG-MotionLLM proposes a unified multi-granularity motion-language model. Leveraging a Motion VQ-VAE + T5 language model architecture along with a carefully designed multi-granularity synergy pre-training scheme (comprising 28 tasks), it simultaneously supports coarse- and fine-grained motion comprehension and generation. While achieving state-of-the-art performance on classic tasks, it also enables novel applications such as fine-grained motion editing.

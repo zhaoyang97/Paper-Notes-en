@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40ef2222de2b4444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Robust Cross-Domain Offline Reinforcement Learning Against Dynamics Shifts
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.02486](https://arxiv.org/abs/2512.02486)  
 **Code**: [https://github.com/zq2r/DROCO](https://github.com/zq2r/DROCO)  
 **Area**: AI Safety / RL Robustness  
-**Keywords**: Offline Reinforcement Learning, Cross-Domain Transfer, Dynamics Shift, Dual Robustness, Bellman Operator
+**Keywords**: Offline Reinforcement Learning, Cross-Domain Transfer, Dynamics Shift, Dual Robustness, Bellman Operator  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/)  
 
 ## TL;DR
 Ours is the first work to simultaneously address train-time robustness (source-target dynamics mismatch) and test-time robustness (deployment environment dynamics shift) in cross-domain offline RL. The proposed DROCO algorithm centers on the Robust Cross-Domain Bellman (RCB) operator—applying robust Bellman updates to source data and standard in-sample updates to target data. Through dual reconstruction, intractable dynamics uncertainty is mapped to state-space perturbations. On D4RL benchmarks, it achieves a total score of 1105.2, surpassing the runner-up by 14%, with performance degradation under hard-level dynamics perturbations only half that of baselines.

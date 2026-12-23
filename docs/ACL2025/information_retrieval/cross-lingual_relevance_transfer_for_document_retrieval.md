@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 940ae13603122f10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/cross-lingual_relevance_transfer_for_document_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/cross-lingual_relevance_transfer_for_document_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Lingual Relevance Transfer for Document Retrieval
 
 **Conference**: ACL 2025  
 **Area**: NLP Understanding / Cross-Lingual Information Retrieval  
-**Keywords**: Cross-Lingual Retrieval, Relevance Transfer, Document Retrieval, Multilingual Representation, Zero-Shot Transfer
+**Keywords**: Cross-Lingual Retrieval, Relevance Transfer, Document Retrieval, Multilingual Representation, Zero-Shot Transfer  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/cross-lingual_relevance_transfer_for_document_retrieval/](https://en.papernotes.org/ACL2025/information_retrieval/cross-lingual_relevance_transfer_for_document_retrieval/)  
 
 ## TL;DR
 

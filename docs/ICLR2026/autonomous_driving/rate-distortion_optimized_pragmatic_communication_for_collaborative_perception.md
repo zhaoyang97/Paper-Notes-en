@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb2be2da12331203
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rate-Distortion Optimized Pragmatic Communication for Collaborative Perception
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=920RxFvsMx](https://openreview.net/forum?id=920RxFvsMx)  
 **Code**: https://github.com/gjliu9/RDcomm  
 **Area**: Autonomous Driving / Collaborative Perception  
-**Keywords**: Collaborative Perception, Rate-Distortion Theory, Information Theory, Communication Compression, Multi-Agent
+**Keywords**: Collaborative Perception, Rate-Distortion Theory, Information Theory, Communication Compression, Multi-Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/](https://en.papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/)  
 
 ## TL;DR
 This paper extends the classic Shannon rate-distortion theory into a "pragmatic rate-distortion theory" oriented towards multi-agent collaborative perception. It derives two necessary conditions for optimal communication strategies: transmitting only task-relevant information and avoiding information redundant with the receiver's observations. Based on these, the RDcomm framework (task-entropy discrete encoding + mutual information-driven message filtering) is designed. It achieves SOTA accuracy in 3D detection and BEV segmentation across 4 datasets while compressing communication volume by up to 108x.

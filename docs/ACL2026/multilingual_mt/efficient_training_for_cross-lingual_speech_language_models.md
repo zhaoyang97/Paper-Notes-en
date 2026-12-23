@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7be1e6ae252d2c1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/efficient_training_for_cross-lingual_speech_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/efficient_training_for_cross-lingual_speech_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Training for Cross-lingual Speech Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11096](https://arxiv.org/abs/2604.11096)  
 **Code**: [https://github.com/ictnlp/CSLM](https://github.com/ictnlp/CSLM)  
 **Area**: Multilingual/Translation / Audio & Speech  
-**Keywords**: Cross-lingual Speech LLM, Discrete Speech Tokens, Modality Alignment, Interleaved Chain-of-Modality Generation, Data-efficient Training
+**Keywords**: Cross-lingual Speech LLM, Discrete Speech Tokens, Modality Alignment, Interleaved Chain-of-Modality Generation, Data-efficient Training  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/efficient_training_for_cross-lingual_speech_language_models/](https://en.papernotes.org/ACL2026/multilingual_mt/efficient_training_for_cross-lingual_speech_language_models/)  
 
 ## TL;DR
 This paper proposes CSLM, an efficient training method for cross-lingual speech LLMs. By utilizing a novel alignment strategy to achieve cross-modal and cross-lingual alignment and introducing speech-text interleaved chain-of-modality generation, the model improves quality and reduces latency while scaling to new languages without requiring large-scale speech data.

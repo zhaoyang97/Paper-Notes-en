@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d0b3c08bea63344
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pseudospectral Bounds for Transient Amplification in Coupled Gradient Descent
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04031](https://arxiv.org/abs/2606.04031)  
 **Code**: TBD  
 **Area**: Optimization / Learning Dynamics / Bilevel Optimization  
-**Keywords**: Pseudospectra, Kreiss Constant, Coupled Gradient Descent, Bilevel Optimization, Two-Time-Scale
+**Keywords**: Pseudospectra, Kreiss Constant, Coupled Gradient Descent, Bilevel Optimization, Two-Time-Scale  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/](https://en.papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/)  
 
 ## TL;DR
 This paper establishes sharp Kreiss constant bounds $K(J) \leq 2/(1-\gamma) + \|C\|/(4(1-\gamma))$ for block-triangular Jacobians $J = \begin{bmatrix} A & 0 \\ C & D \end{bmatrix}$ in coupled gradient descent, providing matching lower bounds. It reveals that transient amplification can be arbitrarily large even when the spectral radius is $< 1$. This theory serves as a scaling law for high-dimensional learning dynamics, providing a finite-time iteration complexity of $O(K(J)^2 \log(1/\delta))$ and extending the results to nearly self-referential systems.

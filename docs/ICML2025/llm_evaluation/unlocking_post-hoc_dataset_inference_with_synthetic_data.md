@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 147934a200d6299a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/unlocking_post-hoc_dataset_inference_with_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/unlocking_post-hoc_dataset_inference_with_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Post-hoc Dataset Inference with Synthetic Data
 
 **Conference**: ICML2025  
 **arXiv**: [2506.15271](https://arxiv.org/abs/2506.15271)  
 **Code**: [GitHub](https://github.com/sprintml/PostHocDatasetInference)  
 **Area**: LLM Evaluation  
-**Keywords**: dataset inference, membership inference, synthetic data, copyright protection, LLM, post-hoc calibration, data ownership
+**Keywords**: dataset inference, membership inference, synthetic data, copyright protection, LLM, post-hoc calibration, data ownership  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/unlocking_post-hoc_dataset_inference_with_synthetic_data/](https://en.papernotes.org/ICML2025/llm_evaluation/unlocking_post-hoc_dataset_inference_with_synthetic_data/)  
 
 ## TL;DR
 

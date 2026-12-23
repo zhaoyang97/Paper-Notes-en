@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ee267b26d194c1aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # A New Strategy for Verifying Reach-Avoid Specifications in Neural Feedback Systems
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08065](https://arxiv.org/abs/2601.08065)  
 **Code**: None  
 **Area**: Formal Verification / Safety-Critical Systems
-**Keywords**: neural feedback systems, reach-avoid verification, backward reachability, forward reachability, safety verification
+**Keywords**: neural feedback systems, reach-avoid verification, backward reachability, forward reachability, safety verification  
+**Web**: [https://en.papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/](https://en.papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/)  
 
 ## TL;DR
 

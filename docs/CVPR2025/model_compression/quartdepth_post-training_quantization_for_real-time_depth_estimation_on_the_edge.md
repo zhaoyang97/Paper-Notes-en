@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db0f61aeacdbd085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/quartdepth_post-training_quantization_for_real-time_depth_estimation_on_the_edge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/quartdepth_post-training_quantization_for_real-time_depth_estimation_on_the_edge/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuartDepth: Post-Training Quantization for Real-Time Depth Estimation on the Edge
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16709](https://arxiv.org/abs/2503.16709)  
 **Code**: [GitHub](https://github.com/shawnricecake/quart-depth)  
 **Area**: 3D Vision  
-**Keywords**: Post-training quantization, depth estimation, edge deployment, ASIC accelerator, 4-bit quantization
+**Keywords**: Post-training quantization, depth estimation, edge deployment, ASIC accelerator, 4-bit quantization  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/quartdepth_post-training_quantization_for_real-time_depth_estimation_on_the_edge/](https://en.papernotes.org/CVPR2025/model_compression/quartdepth_post-training_quantization_for_real-time_depth_estimation_on_the_edge/)  
 
 ## TL;DR
 

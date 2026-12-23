@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 4404e82df42ab8c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rooftop Wind Field Reconstruction Using Sparse Sensors: From Deterministic to Generative Learning Methods
 
 **Conference**: CVPR 2025  
@@ -25,6 +28,7 @@ content_hash: 4404e82df42ab8c3
 **Code**: [GitHub](https://github.com/Yng314/windreconstruction)  
 **Area**: Wind field reconstruction / Fluid mechanics and deep learning  
 **Keywords**: wind field reconstruction, sparse sensors, PIV, Kriging, UNet, CWGAN, ViTAE, sensor optimization, QR decomposition  
+**Web**: [https://en.papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/](https://en.papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/)  
 
 ## TL;DR
 

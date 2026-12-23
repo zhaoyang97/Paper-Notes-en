@@ -13,12 +13,16 @@ date: 2026-10-29
 content_hash: 7504a6a7eabd80f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-Evolving Policy Distillation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.27083](https://arxiv.org/abs/2604.27083)  
 **Area**: Model Compression  
-**Keywords**: on-policy distillation, reinforcement learning, multi-expert co-evolution, behavioral pattern consistency, multimodal reasoning
+**Keywords**: on-policy distillation, reinforcement learning, multi-expert co-evolution, behavioral pattern consistency, multimodal reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/](https://en.papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/)  
 
 ## TL;DR
 Addressing gradient conflicts in mixed RLVR and low absorption efficiency caused by teacher-student behavioral drift in static multi-teacher distillation, this paper proposes Co-Evolving Policy Distillation (CoPD), which alternates branch-specific RLVR with cross-branch mutual on-policy distillation to keep behavioral overlap high throughout training, breaking the conventional ceiling where a unified student cannot surpass its domain-specific experts.

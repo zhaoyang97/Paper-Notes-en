@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06373399fb58be7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # KASALv2: Fully Automatic 3D Rotational Symmetry Classification and Axis Localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_KASALv2_Fully_Automatic_3D_Rotational_Symmetry_Classification_and_Axis_Localization_CVPR_2026_paper.html)  
 **Code**: https://github.com/WangYuLin-SEU/KASAL  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Rotational Symmetry, 6D Pose Estimation, Axis Localization, Geometric Prior, Reference-free Analysis
+**Keywords**: Rotational Symmetry, 6D Pose Estimation, Axis Localization, Geometric Prior, Reference-free Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/](https://en.papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/)  
 
 ## TL;DR
 KASALv2 proposes a fully automatic framework that identifies rotational symmetry types, rotation orders, and all canonical axes of 3D objects at once without any reference geometry. It covers all 8 canonical rotational symmetry types, achieving 94.75% accuracy on 438 symmetric objects from GSO. Feeding the estimated symmetry priors into FoundationPose training improves pose estimation accuracy by up to 0.9% across 5 BOP datasets.

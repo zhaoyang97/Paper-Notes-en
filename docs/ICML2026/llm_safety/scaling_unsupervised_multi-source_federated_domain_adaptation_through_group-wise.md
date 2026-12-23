@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ea4c8a21c028f2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Unsupervised Multi-Source Federated Domain Adaptation through Group-Wise Discrepancy Minimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.08150](https://arxiv.org/abs/2510.08150)  
 **Code**: Not explicitly stated (likely GitHub, check author homepage)  
 **Area**: Safety  
-**Keywords**: Federated Domain Adaptation, Multi-source Domains, Group-level Discrepancy, Negative Transfer, Digit-18
+**Keywords**: Federated Domain Adaptation, Multi-source Domains, Group-level Discrepancy, Negative Transfer, Digit-18  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/](https://en.papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/)  
 
 ## TL;DR
 To address the issues where existing Federated Multi-source Unsupervised Domain Adaptation (UMDA) methods can only handle $2-6$ sources and suffer from training instability or computational blow-up as the number of sources increases, the authors propose GALA. GALA randomly divides all sources into several small groups and minimizes the discrepancy of prediction distributions between groups (compressing $O(N^2)$ pairwise alignment into linear complexity). Furthermore, a centroid-and-temperature-based similarity weighting mechanism is introduced to identify sources truly close to the target domain. GALA achieves stable convergence on the newly established Digit-18 (18 sources) benchmark and significantly outperforms existing baselines.

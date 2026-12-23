@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3273fc061cc7fa97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_via_flow-guided_neural_operator_on_time-series_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_via_flow-guided_neural_operator_on_time-series_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Learning via Flow-Guided Neural Operator on Time-Series Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.12267](https://arxiv.org/abs/2602.12267)  
 **Code**: Unavailable  
 **Area**: Medical Imaging / Time-Series Self-Supervised Learning
-**Keywords**: Self-supervised learning, Flow Matching, Neural Operator, Time series, Biomedical signals
+**Keywords**: Self-supervised learning, Flow Matching, Neural Operator, Time series, Biomedical signals  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_via_flow-guided_neural_operator_on_time-series_data/](https://en.papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_via_flow-guided_neural_operator_on_time-series_data/)  
 
 ## TL;DR
 

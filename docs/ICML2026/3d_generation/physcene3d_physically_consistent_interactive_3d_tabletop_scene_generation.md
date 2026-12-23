@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36fa8f989c34b6d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01649](https://arxiv.org/abs/2606.01649)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: Tabletop Scene Generation, VLM, Differentiable SDF, Test-time Optimization, Physical Consistency
+**Keywords**: Tabletop Scene Generation, VLM, Differentiable SDF, Test-time Optimization, Physical Consistency  
+**Web**: [https://en.papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/](https://en.papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/)  
 
 ## TL;DR
 PhyScene3D reshapes 3D tabletop scene generation into a "human-constructive" hierarchical sequential planning: it linearizes scene graphs into an AABB-based anchor sequence using the Cognitive Topological Reasoning Chain (CTRC), and then embeds a differentiable SDF physics engine into the VLM training loop via Physics-Aware Denoising Alignment (PADA). This allows the model-generated scenes to surpass the physical plausibility of human-annotated training data (reducing scene-level collision rates from 81.5% to 41.6% and asset-level rates to 3.86%).

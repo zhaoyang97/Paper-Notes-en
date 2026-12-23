@@ -9,7 +9,12 @@ date: "2026-08-24"
 content_hash: c18e6b1585ccf28f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/benchmarking_multimodal_mathematical_reasoning_with_explicit_visual_dependency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/benchmarking_multimodal_mathematical_reasoning_with_explicit_visual_dependency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Multimodal Mathematical Reasoning with Explicit Visual Dependency
+
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/benchmarking_multimodal_mathematical_reasoning_with_explicit_visual_dependency/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/benchmarking_multimodal_mathematical_reasoning_with_explicit_visual_dependency/)  
 
 ## Paper Overview
 

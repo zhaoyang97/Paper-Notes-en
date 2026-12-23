@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8d71258170a1e9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoInit-of-View: Poisoning Initialization of Views Transfers Across Multiple 3D Reconstruction Systems
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.16540](https://arxiv.org/abs/2604.16540)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Poisoning Attack, SfM Initialization, Cross-View Inconsistency, Black-box Transfer, 3D Reconstruction
+**Keywords**: Poisoning Attack, SfM Initialization, Cross-View Inconsistency, Black-box Transfer, 3D Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/](https://en.papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/)  
 
 ## TL;DR
 This paper identifies that the geometric core of 3D reconstruction pipelines—the SfM initialization module—is a vulnerable "Achilles' heel." The authors propose PoInit-of-View, which injects perturbations nearly invisible to the human eye into multi-view input images to specifically disrupt the local gradient consistency between views. This triggers a collapse in SfM feature matching, reducing camera registrations from nearly a hundred to single digits, thereby causing downstream MVS, NeRF, and 3DGS to fail entirely. The attack does not depend on specific reconstruction architectures and achieves black-box transfer (e.g., PSNR drops an additional 25.1% in the 3DGS $\rightarrow$ NeRF transfer compared to single-view baselines).

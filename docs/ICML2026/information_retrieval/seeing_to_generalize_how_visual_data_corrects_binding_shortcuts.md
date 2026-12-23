@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bc2996301dca62a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing to Generalize: How Visual Data Corrects Binding Shortcuts
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.15183](https://arxiv.org/abs/2602.15183)  
 **Code**: None (No public repository declared)  
 **Area**: Multimodal VLM / Mechanistic Interpretability / Long-context Information Retrieval  
-**Keywords**: Cross-modal training, binding mechanism, symbolic vs positional, OOD generalization, long-context retrieval
+**Keywords**: Cross-modal training, binding mechanism, symbolic vs positional, OOD generalization, long-context retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/](https://en.papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/)  
 
 ## TL;DR
 This paper replicates the anomalous phenomenon of "VLMs outperforming their base LLMs on pure text tasks" using a controlled synthetic "color-shape-item" retrieval task. Mechanistic interpretability proves that image training shifts the model's variable binding strategy from "positional shortcuts" to "symbolic matching." This shift is retained upon returning to text-only inputs, increasing OOD retrieval accuracy from 37.2% to 69.5%. A consistent "symbolic/positional ratio increase" is observed across the real Qwen2/2.5/3 families.

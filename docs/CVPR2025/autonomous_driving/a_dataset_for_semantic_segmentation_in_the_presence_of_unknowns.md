@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13c74aa0d499efe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/a_dataset_for_semantic_segmentation_in_the_presence_of_unknowns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/a_dataset_for_semantic_segmentation_in_the_presence_of_unknowns/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Dataset for Semantic Segmentation in the Presence of Unknowns
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22309](https://arxiv.org/abs/2503.22309)  
 **Code**: No public code yet  
 **Area**: Autonomous Driving / Semantic Segmentation / Anomaly Detection  
-**Keywords**: Anomaly Segmentation Dataset, Open-set Recognition, Unknown Object Detection, Domain Generalization, Autonomous Driving Safety
+**Keywords**: Anomaly Segmentation Dataset, Open-set Recognition, Unknown Object Detection, Domain Generalization, Autonomous Driving Safety  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/a_dataset_for_semantic_segmentation_in_the_presence_of_unknowns/](https://en.papernotes.org/CVPR2025/autonomous_driving/a_dataset_for_semantic_segmentation_in_the_presence_of_unknowns/)  
 
 ## TL;DR
 

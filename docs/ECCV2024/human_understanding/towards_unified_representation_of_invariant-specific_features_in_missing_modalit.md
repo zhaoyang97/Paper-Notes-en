@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9160d73e1f597406
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Unified Representation of Invariant-Specific Features in Missing Modality Face Anti-Spoofing
 
 **Conference**: ECCV 2024  
 **Paper Link**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3248_ECCV_2024_paper.php)  
 **Code**: None  
 **Area**: Face Understanding / Multimodal Learning / Face Anti-Spoofing  
-**Keywords**: Missing Modality, Face Anti-Spoofing, Modality Disentanglement, Contrastive Learning, Vision Transformer
+**Keywords**: Missing Modality, Face Anti-Spoofing, Modality Disentanglement, Contrastive Learning, Vision Transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/](https://en.papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/)  
 
 ## TL;DR
 

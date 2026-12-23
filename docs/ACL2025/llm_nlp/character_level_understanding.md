@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 40ab8fc33a249a46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/character_level_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/character_level_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Character-Level Understanding in LLMs through Token Internal Structure Learning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 40ab8fc33a249a46
 **Code**: [https://github.com/FloatFrank/TIPA](https://github.com/FloatFrank/TIPA)  
 **Area**: LLM NLP / Character-Level Understanding  
 **Keywords**: Token Internal Structure, Character-Level Understanding, BPE Tokenization, Chinese Spelling Correction, Position Awareness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/character_level_understanding/](https://en.papernotes.org/ACL2025/llm_nlp/character_level_understanding/)  
 
 ## TL;DR
 

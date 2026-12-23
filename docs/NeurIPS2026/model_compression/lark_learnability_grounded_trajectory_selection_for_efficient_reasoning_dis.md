@@ -13,13 +13,17 @@ tags:
   - "chi-squared regularization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/) for clean math rendering, diagrams, and cross-venue search.
+
 # LARK: Learnability-Grounded Trajectory Selection for Efficient Reasoning Distillation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.30651](https://arxiv.org/abs/2605.30651)  
 **Code**: [https://github.com/Tianrun-Yu/LARK](https://github.com/Tianrun-Yu/LARK)  
 **Area**: Model Compression  
-**Keywords**: reasoning distillation, trajectory selection, learnability, gradient flow, chi-squared regularization
+**Keywords**: reasoning distillation, trajectory selection, learnability, gradient flow, chi-squared regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/](https://en.papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/)  
 
 ## TL;DR
 Addressing the heuristic flaws of filtering teacher chain-of-thought trajectories solely by surface quality or student likelihood in reasoning distillation, LARK leverages optimization theory to propose a backward-free forward proxy score $\hat{g}_k$ for anchor-time gradient flow loss decay and a closed-form $\chi^2$-regularized budgeted weighting rule, achieving highly efficient and generalization-preserving supervision.

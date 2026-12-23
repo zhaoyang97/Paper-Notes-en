@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aac1fae68439cbf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/meco_metacognition_tool_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/meco_metacognition_tool_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Tool Use in Large Language Models with Meta-Cognition Trigger
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: aac1fae68439cbf0
 **Code**: None (Huawei)  
 **Area**: LLM Agent  
 **Keywords**: Tool use, meta-cognition, self-assessment, representation engineering, adaptive decision-making  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/meco_metacognition_tool_use/](https://en.papernotes.org/ACL2025/llm_agent/meco_metacognition_tool_use/)  
 
 ## TL;DR
 Proposed MeCo (Meta-Cognition Trigger), which extracts "meta-cognitive signals"—the model's self-assessment of its own capabilities—from within the LLM utilizing representation engineering. This adaptively determines whether to call external tools without the need for fine-tuning and with minimal computational overhead, significantly improving the accuracy of tool-use decision-making across multiple backbone models and benchmarks.

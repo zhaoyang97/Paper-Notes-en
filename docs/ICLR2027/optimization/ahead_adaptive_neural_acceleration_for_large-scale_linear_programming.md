@@ -14,13 +14,17 @@ content_hash: 7fa18b56a6c09a5b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # AHEAD: Adaptive Neural Acceleration for Large-Scale Linear Programming
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.36321](https://arxiv.org/abs/2610.36321)  
 **OpenReview**: [https://openreview.net/forum?id=hRi4lYK2Y7](https://openreview.net/forum?id=hRi4lYK2Y7)  
 **Area**: Optimization & Theory  
-**Keywords**: Large-Scale Linear Programming, Learning to Optimize, Primal-Dual Hybrid Gradient, Adaptive Step-Size Prediction, End-to-End Neural Acceleration
+**Keywords**: Large-Scale Linear Programming, Learning to Optimize, Primal-Dual Hybrid Gradient, Adaptive Step-Size Prediction, End-to-End Neural Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/](https://en.papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/)  
 
 ## TL;DR
 AHEAD accelerates large-scale first-order linear programming solvers using a weight-shared step-size predictor over 10 solver-native statistics paired with a learned handoff policy that adapts the warm-start horizon per instance and target accuracy, achieving 6.5×–11.6× end-to-end speedups over cold-start Gurobi GPU PDHG on packing LPs up to $10^7$ variables.

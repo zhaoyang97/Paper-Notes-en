@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc0595a1c27eef6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.19363](https://arxiv.org/abs/2510.19363)  
 **Code**: Yes (Training code and KeyChain data synthesis code provided in supplementary materials)  
 **Area**: Reinforcement Learning  
-**Keywords**: long-context reasoning, reinforcement-learning, GRPO, multi-hop QA, emergent reasoning patterns
+**Keywords**: long-context reasoning, reinforcement-learning, GRPO, multi-hop QA, emergent reasoning patterns  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/](https://en.papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/)  
 
 ## TL;DR
 LoongRL is proposed, which utilizes synthesized KeyChain data for reinforcement learning to induce the emergence of "plan–retrieve–reason–recheck" patterns in LLMs for long-context reasoning. Models trained solely on 16K contexts generalize to 128K; the 14B model achieves a score of 74.2, nearing the performance of o3-mini (74.5) and DeepSeek-R1 (74.9).

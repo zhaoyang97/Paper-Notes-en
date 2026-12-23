@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 986f9be420a4e2f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/infinisst_simultaneous_translation_of_unbounded_speech_with_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/infinisst_simultaneous_translation_of_unbounded_speech_with_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfiniSST: Simultaneous Translation of Unbounded Speech with Large Language Model
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 986f9be420a4e2f8
 **Code**: [GitHub](https://github.com/LeiLiLab/InfiniSST)  
 **Area**: LLM/NLP, Speech Translation  
 **Keywords**: simultaneous translation, streaming speech, KV cache, multi-turn dialogue, unbounded input  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/infinisst_simultaneous_translation_of_unbounded_speech_with_large_language_model/](https://en.papernotes.org/ACL2025/llm_nlp/infinisst_simultaneous_translation_of_unbounded_speech_with_large_language_model/)  
 
 ## TL;DR
 

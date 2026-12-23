@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 18cff3bc988eccd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoFree-CoSeg: Unsupervised Point Cloud-Image Cross-Modal Co-Segmentation Without Geometric Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 18cff3bc988eccd7
 **Code**: Not disclosed  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Cross-modal co-segmentation, point cloud-image, unsupervised, semantic consistency, graph sparsification  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/](https://en.papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/)  
 
 ## TL;DR
 GeoFree-CoSeg proposes a new task: "Unsupervised Point Cloud-Image Cross-Modal Co-Segmentation." Using a coarse-to-fine dual-branch framework, the method extracts coarse-grained common semantics from each modality, purifies them via cross-modal semantic graphs into Top-K point-patch correspondences, and finally achieves mutual enhancement. Without **any geometric alignment or segmentation annotations**, it significantly improves unsupervised SOTA performance on two standard point cloud benchmarks and two new image datasets (e.g., 3D mean IoU on S3DIS is 6 points higher than LogoSP).

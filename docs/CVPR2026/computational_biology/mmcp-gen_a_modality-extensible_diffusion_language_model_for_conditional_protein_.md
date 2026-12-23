@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d411e6ec2860b65a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMCP-GEN: A Modality-Extensible Diffusion Language Model for Conditional Protein Sequence Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_MMCP-GEN_A_Modality-Extensible_Diffusion_Language_Model_for_Conditional_Protein_Sequence_CVPR_2026_paper.html)  
 **Code**: https://github.com/WanyuGroup (Claimed to be public in the paper; ⚠️ the repository address is general, refer to the original text)  
 **Area**: Computational Biology / Diffusion Language Models / Multimodal Conditional Generation  
-**Keywords**: Protein design, Diffusion language model, Multimodal conditions, Learnable queries, Modality extensibility
+**Keywords**: Protein design, Diffusion language model, Multimodal conditions, Learnable queries, Modality extensibility  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/](https://en.papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/)  
 
 ## TL;DR
 Building upon the discrete diffusion protein language model DPLM, MMCP-GEN designs a composable conditional mechanism featuring a "Modality-Indicator Head + Learnable Query fusion." This mechanism unifies heterogeneous biological conditions—such as structure, ligands, functional annotations, and free text—into a shared condition space. It allows for the addition of new modalities without retraining the backbone. Combined with a joint sequence-structure scoring objective, it sets new SOTAs across functional generation, inverse folding, and multi-objective design tasks (with sequence recovery rates improved by up to ~5%).

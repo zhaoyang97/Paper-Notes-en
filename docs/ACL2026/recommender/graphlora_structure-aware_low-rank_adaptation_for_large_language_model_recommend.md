@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa1ca3a7934d6401
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphLoRA: Structure-Aware Low-Rank Adaptation for Large Language Model Recommendation
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.07526](https://arxiv.org/abs/2606.07526)  
 **Code**: https://github.com/wgj15965/GraphLoRA  
 **Area**: Recommender Systems / LLM Efficient Fine-tuning  
-**Keywords**: LLM Recommendation, LoRA, Graph Message Passing, Collaborative Signals, Structure-Aware Fine-tuning
+**Keywords**: LLM Recommendation, LoRA, Graph Message Passing, Collaborative Signals, Structure-Aware Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/](https://en.papernotes.org/ACL2026/recommender/graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/)  
 
 ## TL;DR
 Existing LLM recommenders either feed collaborative information into prompts or inject pre-trained static embeddings into LoRA weights, treating structure as a "one-read" static input. GraphLoRA embeds a trainable graph message passing network into the LoRA bottleneck (between down-projection $\mathbf{A}$ and up-projection $\mathbf{B}$), allowing collaborative topology to propagate dynamically within the parameter space and directly guide weight updates. With only ~1.67% additional parameters, it outperforms SOTAs like CoRA on ML-1M and Amazon-Book.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b3166fbf5975b2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pareto-Guided Optimal Transport for Multi-Reward Alignment
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 1b3166fbf5975b2e
 **Code**: None  
 **Area**: T2I Alignment / Multi-Reward Optimization  
 **Keywords**: Multi-reward alignment, reward hacking, Pareto frontier, optimal transport, JDR/JCR  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/](https://en.papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/)  
 
 ## TL;DR
 PG-OT transforms "multi-reward T2I alignment" from a "weighted global summation" into "constructing a Pareto frontier for each individual prompt and employing Sinkhorn Optimal Transport to move dominated samples toward that frontier." By introducing Joint Domination Rate (JDR) and Joint Collapse Rate (JCR), the method exposes reward hacking hidden by average scores, achieving a 47.98% $\text{JDR}_2$ on Parti-Prompts (an 11% improvement over strong baselines) and a human win rate of nearly 80%.

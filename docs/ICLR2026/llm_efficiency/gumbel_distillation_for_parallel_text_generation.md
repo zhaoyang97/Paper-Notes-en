@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fed900cacc773a32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gumbel Distillation for Parallel Text Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fed900cacc773a32
 **Code**: To be confirmed  
 **Area**: LLM Inference Acceleration / Parallel Decoding / Knowledge Distillation  
 **Keywords**: Parallel Decoding, Masked Diffusion Language Models, Multi-token Prediction, Gumbel-Max, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/](https://en.papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/)  
 
 ## TL;DR
 This work uses the Gumbel-Max trick to externalize the "sampling randomness" of an autoregressive teacher into a deterministic Gumbel noise "blueprint." This allows parallel student models to learn a simple supervised "noise $\rightarrow$ text" mapping, thereby reducing the dimensionality of the difficult joint distribution modeling problem into a straightforward regression and significantly closing the quality gap between parallel and autoregressive decoding.

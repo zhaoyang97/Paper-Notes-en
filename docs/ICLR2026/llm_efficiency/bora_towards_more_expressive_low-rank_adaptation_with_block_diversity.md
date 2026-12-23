@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 284a6f8453affbf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoRA: Towards More Expressive Low-Rank Adaptation with Block Diversity
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 284a6f8453affbf4
 **Code**: https://github.com/Leopold1423/bora-iclr26  
 **Area**: LLM Efficiency  
 **Keywords**: LoRA, Parameter-Efficient Fine-Tuning, Block Matrix, Low-Rank Adaptation, Expressiveness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/](https://en.papernotes.org/ICLR2026/llm_efficiency/bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/)  
 
 ## TL;DR
 BoRA interprets the LoRA product $BA$ as block matrix multiplication and breaks inter-block correlations by inserting an independent diagonal matrix $\Sigma_{i,j}$ into each block product $B_iA_j$. Using only $b^2r$ additional parameters, BoRA scales the rank of LoRA weights by $b$ times, achieving a 2-4% accuracy improvement over LoRA on GLUE, mathematics, and commonsense reasoning tasks with comparable parameter counts.

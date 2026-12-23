@@ -14,6 +14,9 @@ content_hash: e11844fa2aeb7a74
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Autoregressive Video Generation via Representation Adversarial Distillation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=usS4ezuqQp](https://openreview.net/forum?id=usS4ezuqQp)  
 **Paper**: [Project Page](https://rslinfy.github.io/Radian-Project-Page)  
 **Area**: Video Generation  
-**Keywords**: Autoregressive Video Generation, Distribution Matching Distillation, Representation Adversarial Distillation, Visual Foundation Model, Few-Step Generation
+**Keywords**: Autoregressive Video Generation, Distribution Matching Distillation, Representation Adversarial Distillation, Visual Foundation Model, Few-Step Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/](https://en.papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/)  
 
 ## TL;DR
 Radian introduces a representation-space adversarial distillation framework that complements on-policy Distribution Matching Distillation (DMD) with real-data adversarial supervision over multi-level frozen DINOv2 features of sparsely decoded RGB frames, achieving state-of-the-art 4-step chunk-wise (0.8444 VBench Total, 0.8033 VideoAlign Total), 1-step frame-wise, and 60-second long-video (0.8041 VBench-Long Total) performance on Wan2.1-1.3B without adding inference cost.

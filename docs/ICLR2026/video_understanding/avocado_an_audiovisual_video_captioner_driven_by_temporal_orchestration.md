@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 25068e8a6cf5368b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVoCaDO: An Audiovisual Video Captioner Driven by Temporal Orchestration
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 25068e8a6cf5368b
 **Related Papers**: [Project Page](https://avocado-captioner.github.io/)  
 **Code**: Expected to be open-sourced; the paper states model/code will be released  
 **Area**: Video Understanding / Audiovisual Captioning  
-**Keywords**: Audiovisual Captioning, Temporal Alignment, Multimodal Large Language Model, GRPO, Dialogue Transcription
+**Keywords**: Audiovisual Captioning, Temporal Alignment, Multimodal Large Language Model, GRPO, Dialogue Transcription  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/](https://en.papernotes.org/ICLR2026/video_understanding/avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/)  
 
 ## TL;DR
 AVoCaDO, based on Qwen2.5-Omni, undergoes SFT using 107K high-quality temporally aligned audiovisual captioning data, followed by GRPO reward fine-tuning focused on key events, dialogue, and length. This enables the 7B audiovisual captioner to outperform existing open-source models on multiple benchmarks, with some metrics matching or exceeding the Gemini-2.5 series.

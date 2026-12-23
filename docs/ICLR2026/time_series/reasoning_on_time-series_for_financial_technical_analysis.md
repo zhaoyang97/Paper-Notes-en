@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 161a4930516b23a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning on Time-Series for Financial Technical Analysis
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 161a4930516b23a2
 **Code**: [chen-jan/VTA](https://github.com/chen-jan/VTA)  
 **Area**: Time Series  
 **Keywords**: Time-series reasoning, financial technical analysis, Reinforcement Learning, LLM fine-tuning, interpretable forecasting  
-**Authors**: Kelvin J.L. Koa, Jan Chen, Yunshan Ma, Huanhuan Zheng, Tat-Seng Chua (NUS, TUM, SMU, CityU HK)
+**Authors**: Kelvin J.L. Koa, Jan Chen, Yunshan Ma, Huanhuan Zheng, Tat-Seng Chua (NUS, TUM, SMU, CityU HK)  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/](https://en.papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/)  
 
 ---
 

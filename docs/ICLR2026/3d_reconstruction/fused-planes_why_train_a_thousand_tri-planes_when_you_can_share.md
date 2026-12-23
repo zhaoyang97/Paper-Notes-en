@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba19a054584b13a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fused-Planes: Why Train a Thousand Tri-Planes When You Can Share?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2410.23742](https://arxiv.org/abs/2410.23742)  
 **Code**: [https://fused-planes.github.io](https://fused-planes.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: tri-plane, NeRF, shared representation, large-scale 3D, latent space
+**Keywords**: tri-plane, NeRF, shared representation, large-scale 3D, latent space  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/](https://en.papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/)  
 
 ## TL;DR
 The paper proposes Fused-Planes, which decomposes the Tri-Plane representation into shared class-level base planes (macro) and object-specific detail planes (micro) through a macro-micro decomposition. Combined with latent space rendering, it achieves 7× training speedup and 3× memory compression while maintaining or even exceeding the reconstruction quality of independent Tri-Planes.

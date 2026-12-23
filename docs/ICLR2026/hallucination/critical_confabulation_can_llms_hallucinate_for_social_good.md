@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 99a3d63da32aa308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critical Confabulations: Can LLMs Hallucinate for Social Good?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 99a3d63da32aa308
 **Code**: To be confirmed (released post-camera-ready; BWTC data requires ARTFL authorization)  
 **Area**: Hallucinations / Computational Humanities / Narrative Understanding  
 **Keywords**: Critical confabulation, controlled hallucination, narrative cloze, data contamination audit, digital humanities  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/](https://en.papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/)  
 
 ## TL;DR
 This paper reframes "hallucination" as a viable resource: it proposes **critical confabulation**, where LLMs "fill in" structural gaps in historical archives under evidentiary constraints. By evaluating 19 models on a "narrative cloze" task using unpublished Black history corpora, the authors demonstrate that controlled, well-defined hallucinations can serve knowledge production without collapsing into falsehood.

@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=tHCYfFr3sR](https://openreview.net/forum?id=tHCYfFr3sR)  
 **Code**: [https://github.com/NVlabs/SpatialClaw](https://github.com/NVlabs/SpatialClaw)  
 **Area**: Multimodal VLM  
-**Keywords**: spatial reasoning, vision-language model, agent action interface, Python code execution, 3D/4D perception
+**Keywords**: spatial reasoning, vision-language model, agent action interface, Python code execution, 3D/4D perception  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/)  
 
 ## TL;DR
 Addressing the rigidity of single-pass code synthesis and structured JSON tool-calls in spatial agents, SpatialClaw establishes code execution within a persistent Python kernel as the agent action interface, empowering VLMs to iteratively compose perceptual and geometric primitives, inspect intermediate feedback, and dynamically refine spatial reasoning across 20 benchmarks.

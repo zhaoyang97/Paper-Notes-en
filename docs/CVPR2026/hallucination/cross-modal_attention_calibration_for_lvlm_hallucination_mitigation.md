@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cd34434b8213f38b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Modal Attention Calibration for LVLM Hallucination Mitigation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: cd34434b8213f38b
 **Code**: https://github.com/lijm48/IMCCD  
 **Area**: Multimodal VLM  
 **Keywords**: LVLM Hallucination, Contrastive Decoding, Cross-modal Attention, Position Bias, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/](https://en.papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/)  
 
 ## TL;DR
 To mitigate hallucinations in LVLMs, this paper proposes CMAC, a training-free cross-modal attention calibration framework. It uses the IMD module to perform "surgical" masking of high cross-modal weight value vectors in the attention layer to construct a more accurate hallucination distribution for contrastive decoding. Additionally, the CMPC module scales the position indices of image tokens to alleviate the position bias introduced by RoPE. CMAC consistently outperforms existing contrastive decoding methods across POPE, CHAIR, and MME.

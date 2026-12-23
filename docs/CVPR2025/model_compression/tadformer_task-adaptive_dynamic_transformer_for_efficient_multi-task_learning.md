@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 321010823840e725
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TADFormer: Task-Adaptive Dynamic Transformer for Efficient Multi-Task Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.04293](https://arxiv.org/abs/2501.04293)  
 **Code**: None  
 **Area**: Model Compression / Multi-Task Learning  
-**Keywords**: Parameter-Efficient Fine-Tuning, Multi-Task Learning, Dynamic Convolution, Task Prompt, Transformer
+**Keywords**: Parameter-Efficient Fine-Tuning, Multi-Task Learning, Dynamic Convolution, Task Prompt, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/](https://en.papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/)  
 
 ## TL;DR
 TADFormer proposes a parameter-efficient fine-tuning framework for multi-task learning. By dynamically extracting fine-grained task features according to the input context through a Dynamic Task Filter (DTF), combined with task-prompt conditional operations and cross-task interactions, it achieves superior accuracy on PASCAL-Context with 8.4x fewer parameters than full fine-tuning.

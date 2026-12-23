@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5c74308393bf210
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # DFlash: Block Diffusion for Flash Speculative Decoding
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.06036](https://arxiv.org/abs/2602.06036)  
 **Code**: https://dflash.z-lab.ai (Available, including GitHub + HuggingFace)  
 **Area**: LLM Efficiency / Speculative Decoding / Diffusion Language Models  
-**Keywords**: Speculative Decoding, Block Diffusion, Draft Model, KV Injection, Parallel Drafting
+**Keywords**: Speculative Decoding, Block Diffusion, Draft Model, KV Injection, Parallel Drafting  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/](https://en.papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/)  
 
 ## TL;DR
 DFlash replaces autoregressive drafters like EAGLE-3 with a lightweight "Block Diffusion" drafter. By injecting multi-layer hidden features of the target model as KV into every layer of the draft model, it enables parallel drafting of an entire block of tokens in a single forward pass, achieving up to 6× lossless acceleration—approximately 2.5× faster than EAGLE-3.

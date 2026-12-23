@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b110e3a0aa9b37c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Implicit Visual Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Latent_Implicit_Visual_Reasoning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Visual Reasoning  
-**Keywords**: Implicit Visual Reasoning, latent token, visual bottleneck, LMM, unsupervised intermediate representation
+**Keywords**: Implicit Visual Reasoning, latent token, visual bottleneck, LMM, unsupervised intermediate representation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning/)  
 
 ## TL;DR
 LIVR appends a set of learnable latent tokens to Large Multimodal Models (LMMs) and employs a "visual bottleneck" attention mask to force the answers to be generated through these tokens. This allows the model to learn task-beneficial visual abstractions **without any intermediate-step supervision**, consistently outperforming direct supervised fine-tuning (SFT) on 9 vision-intensive tasks and achieving state-of-the-art (SOTA) performance in multi-task and cross-dataset generalization.

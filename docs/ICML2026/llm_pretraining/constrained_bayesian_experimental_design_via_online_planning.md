@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8747d79973fc4c31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Bayesian Experimental Design via Online Planning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26990](https://arxiv.org/abs/2605.26990)  
 **Code**: https://github.com/yujiag21/COPEx  
 **Area**: Optimization / Bayesian Experimental Design / Active Learning / Sequential Decision Making  
-**Keywords**: Bayesian experimental design, EIG, scenario tree, amortized inference, constrained planning
+**Keywords**: Bayesian experimental design, EIG, scenario tree, amortized inference, constrained planning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/](https://en.papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/)  
 
 ## TL;DR
 This paper proposes COPEx: a semi-amortized scheme combining "offline pre-trained amortized posterior networks + design policies + online multi-step lookahead scenario trees." This allows Bayesian experimental design (BED) to dynamically adapt to budget, cost, and transition constraints at test time. COPEx consistently outperforms baselines such as VPCE, ALINE, and RL-BOED in EIG/RMSE across three types of tasks: constrained location finding, CES, and cost-aware AL.

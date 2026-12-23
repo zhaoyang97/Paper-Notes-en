@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67b199302d450e60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision Transformers Need More Than Registers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22394](https://arxiv.org/abs/2602.22394)  
 **Code**: [https://github.com/ChengShiest/LAST-ViT](https://github.com/ChengShiest/LAST-ViT)  
 **Area**: Self-supervised  
-**Keywords**: Vision Transformer, Lazy Aggregation, Register Token, DINO, Dense Feature Alignment
+**Keywords**: Vision Transformer, Lazy Aggregation, Register Token, DINO, Dense Feature Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/](https://en.papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/)  
 
 ## TL;DR
 This paper argues that prevalent dense feature artifacts in ViT under label, text, and self-supervision are not merely high-norm token issues, but a consequence of the model learning to use background patches as global semantic shortcuts under the combined influence of coarse-grained supervision and global attention. To address this, the authors propose LaSt-ViT, which replaces original CLS aggregation with selective aggregation guided by frequency-domain stability, consistently improving localization, segmentation, and open-vocabulary tasks across 12 benchmarks.

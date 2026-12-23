@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 18f6c3363a9ca60c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/recover_to_predict_progressive_retrospective_learning_for_variable-length_trajec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/recover_to_predict_progressive_retrospective_learning_for_variable-length_trajec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recover to Predict: Progressive Retrospective Learning for Variable-Length Trajectory Prediction
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.10597](https://arxiv.org/abs/2603.10597)  
 **Code**: [zhouhao94/PRF](https://github.com/zhouhao94/PRF)  
 **Area**: Autonomous Driving  
-**Keywords**: Trajectory Prediction, Variable-Length Observation, Progressive Retrospective, Knowledge Distillation, Autonomous Driving
+**Keywords**: Trajectory Prediction, Variable-Length Observation, Progressive Retrospective, Knowledge Distillation, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/recover_to_predict_progressive_retrospective_learning_for_variable-length_trajec/](https://en.papernotes.org/CVPR2026/autonomous_driving/recover_to_predict_progressive_retrospective_learning_for_variable-length_trajec/)  
 
 ## TL;DR
 

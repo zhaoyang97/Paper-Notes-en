@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 74034558afc632b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/structure-aware_encodings_of_argumentation_properties_for_clique-width/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/structure-aware_encodings_of_argumentation_properties_for_clique-width/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Aware Encodings of Argumentation Properties for Clique-width
 
 **Conference**: AAAI 2026
@@ -23,7 +26,8 @@ content_hash: 74034558afc632b0
 **Authors**: Yasir Mahmood (Paderborn University), Markus Hecher (CNRS/University of Artois), Johanna Groven (Linköping University), Johannes K. Fichte (Linköping University)
 **Code**: Not available  
 **Area**: Other
-**Keywords**: Abstract Argumentation, Clique-width, Parameterized Complexity, SAT Encoding, QBF, $k$-expressions, Decomposition-Guided Reductions
+**Keywords**: Abstract Argumentation, Clique-width, Parameterized Complexity, SAT Encoding, QBF, $k$-expressions, Decomposition-Guided Reductions  
+**Web**: [https://en.papernotes.org/AAAI2026/others/structure-aware_encodings_of_argumentation_properties_for_clique-width/](https://en.papernotes.org/AAAI2026/others/structure-aware_encodings_of_argumentation_properties_for_clique-width/)  
 
 ## TL;DR
 

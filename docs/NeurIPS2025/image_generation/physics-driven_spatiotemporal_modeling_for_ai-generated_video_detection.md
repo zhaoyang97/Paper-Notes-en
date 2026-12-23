@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 56db4a861f77ed1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/physics-driven_spatiotemporal_modeling_for_ai-generated_video_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/physics-driven_spatiotemporal_modeling_for_ai-generated_video_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Driven Spatiotemporal Modeling for AI-Generated Video Detection
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -22,7 +25,8 @@ content_hash: 56db4a861f77ed1e
 **Authors**: Shuhai Zhang, Zihao Lian, Jiahao Yang, Daiyuan Li (SCUT), Guoxuan Pang (USTC), Feng Liu (U Melbourne), Bo Han (HKBU), Shutao Li (HNU), Mingkui Tan (SCUT)
 **Code**: [ZSHsh98/NSG-VD](https://github.com/ZSHsh98/NSG-VD)  
 **Area**: Image Generation
-**Keywords**: AI-generated video detection, probability flow conservation, normalized spatiotemporal gradient, diffusion models, MMD
+**Keywords**: AI-generated video detection, probability flow conservation, normalized spatiotemporal gradient, diffusion models, MMD  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/physics-driven_spatiotemporal_modeling_for_ai-generated_video_detection/](https://en.papernotes.org/NeurIPS2025/image_generation/physics-driven_spatiotemporal_modeling_for_ai-generated_video_detection/)  
 
 ## TL;DR
 

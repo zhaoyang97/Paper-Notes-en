@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d28470b6836c66a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenExam: A Multidisciplinary Text-to-Image Exam
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.14232](https://arxiv.org/abs/2509.14232)  
 **Code**: https://github.com/OpenGVLab/GenExam (Available)  
 **Area**: Multimodal VLM / Evaluation Benchmark / Text-to-Image Generation  
-**Keywords**: Multidisciplinary Exam, Text-to-Image Evaluation, Scoring Points, MLLM-as-judge, GPT-Image-1.5
+**Keywords**: Multidisciplinary Exam, Text-to-Image Evaluation, Scoring Points, MLLM-as-judge, GPT-Image-1.5  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/](https://en.papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/)  
 
 ## TL;DR
 GenExam adopts the "drawing exam" as the gold standard for measuring the integrated reasoning-understanding-generation capabilities of T2I models. By providing ground-truth images and fine-grained scoring points for 1000 questions across 10 disciplines, results reveal that even the strongest closed-source model, Nano Banana Pro, achieves only a 70.2% strict score, while most open-source T2I and unified MLLMs score below 3%.

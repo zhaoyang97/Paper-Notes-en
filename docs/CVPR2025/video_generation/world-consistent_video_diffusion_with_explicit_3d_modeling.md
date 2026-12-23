@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19f3a104ecf22207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/world-consistent_video_diffusion_with_explicit_3d_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/world-consistent_video_diffusion_with_explicit_3d_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # World-Consistent Video Diffusion with Explicit 3D Modeling
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01821](https://arxiv.org/abs/2412.01821)  
 **Code**: [https://zqh0253.github.io/wvd](https://zqh0253.github.io/wvd)  
 **Area**: Video Generation  
-**Keywords**: 3D-consistent generation, diffusion models, XYZ images, multi-view synthesis, depth estimation
+**Keywords**: 3D-consistent generation, diffusion models, XYZ images, multi-view synthesis, depth estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/world-consistent_video_diffusion_with_explicit_3d_modeling/](https://en.papernotes.org/CVPR2025/video_generation/world-consistent_video_diffusion_with_explicit_3d_modeling/)  
 
 ## TL;DR
 

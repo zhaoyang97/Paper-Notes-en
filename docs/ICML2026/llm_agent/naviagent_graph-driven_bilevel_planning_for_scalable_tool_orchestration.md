@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 009eb049b06563c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/) for clean math rendering, diagrams, and cross-venue search.
+
 # NaviAgent: Graph-Driven Bilevel Planning for Scalable Tool Orchestration
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 009eb049b06563c6
 **Code**: None  
 **Area**: LLM Agent / Tool Orchestration / Graph Representation Learning  
 **Keywords**: Function calling, tool graph, bilevel planning, Heterogeneous Graph Transformer, closed-loop adaptation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/](https://en.papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/)  
 
 ## TL;DR
 NaviAgent decomposes LLM tool calling into a two-level process: "high-level 4-choice decision + low-level path search on a graph." A Tool World Navigation Model (TWNM) trained with HGT explicitly models structural and behavioral dependencies between tools. On ToolBench, API-Bank, and 50 real-world RapidAPIs, it improves the Task Success Rate (TSR) by 4.3–18.2 points over the strongest baselines while significantly reducing the number of invocation steps.

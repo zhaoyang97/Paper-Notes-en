@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7d6526d98618d93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/inner_speech_as_behavior_guides_steerable_imitation_of_diverse_behaviors_for_hum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/inner_speech_as_behavior_guides_steerable_imitation_of_diverse_behaviors_for_hum/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inner Speech as Behavior Guides: Steerable Imitation of Diverse Behaviors for Human-AI Coordination
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2602.20517](https://arxiv.org/abs/2602.20517)  
 **Code**: [Project Page](https://mimic-research.github.io)  
 **Area**: Reinforcement Learning / Imitation Learning
-**Keywords**: Imitation Learning, Inner Speech, Behavioral Diversity, Human-AI Coordination, Diffusion Policy
+**Keywords**: Imitation Learning, Inner Speech, Behavioral Diversity, Human-AI Coordination, Diffusion Policy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/inner_speech_as_behavior_guides_steerable_imitation_of_diverse_behaviors_for_hum/](https://en.papernotes.org/NeurIPS2025/robotics/inner_speech_as_behavior_guides_steerable_imitation_of_diverse_behaviors_for_hum/)  
 
 ## TL;DR
 

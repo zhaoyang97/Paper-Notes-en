@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b49d728f988b8215
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Power of Decaying Steps: Enhancing Attack Stability and Transferability for Sign-based Optimizers
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: b49d728f988b8215
 **Authors**: Wei Tao, Yang Dai, Jincai Huang, Qing Tao (National University of Defense Technology, Academy of Military Sciences, Hefei University of Technology)  
 **Code**: [AndssY/MDCS_attack](https://github.com/AndssY/MDCS_attack)  
 **Area**: Optimization  
-**Keywords**: adversarial attack, transferability, sign-based optimizer, step-size scheduling, convergence guarantee
+**Keywords**: adversarial attack, transferability, sign-based optimizer, step-size scheduling, convergence guarantee  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/](https://en.papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/)  
 
 ## TL;DR
 

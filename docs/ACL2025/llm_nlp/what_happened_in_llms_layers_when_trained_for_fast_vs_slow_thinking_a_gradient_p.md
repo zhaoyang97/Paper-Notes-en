@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56656ca7115ab0d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/what_happened_in_llms_layers_when_trained_for_fast_vs_slow_thinking_a_gradient_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/what_happened_in_llms_layers_when_trained_for_fast_vs_slow_thinking_a_gradient_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Happened in LLM Layers when Trained for Fast vs. Slow Thinking: A Gradient Perspective
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.23743](https://arxiv.org/abs/2410.23743)  
 **Code**: [https://github.com/MingLiiii/Layer_Gradient](https://github.com/MingLiiii/Layer_Gradient)  
 **Area**: LLM NLP / Interpretability  
-**Keywords**: Gradient Analysis, Fast and Slow Thinking, Layer-wise Analysis, Chain-of-Thought, LLM Training Dynamics
+**Keywords**: Gradient Analysis, Fast and Slow Thinking, Layer-wise Analysis, Chain-of-Thought, LLM Training Dynamics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/what_happened_in_llms_layers_when_trained_for_fast_vs_slow_thinking_a_gradient_p/](https://en.papernotes.org/ACL2025/llm_nlp/what_happened_in_llms_layers_when_trained_for_fast_vs_slow_thinking_a_gradient_p/)  
 
 ## TL;DR
 

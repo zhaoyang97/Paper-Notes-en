@@ -13,13 +13,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/torchumm_a_unified_multimodal_model_codebase_for_evaluation_analysis_and_post-tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/torchumm_a_unified_multimodal_model_codebase_for_evaluation_analysis_and_post-tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # TorchUMM: A Unified Multimodal Model Codebase for Evaluation, Analysis, and Post-training
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.10784](https://arxiv.org/abs/2604.10784)  
 **Code**: [https://github.com/AIFrontierLab/TorchUMM](https://github.com/AIFrontierLab/TorchUMM)  
 **Area**: Multimodal VLM  
-**Keywords**: unified multimodal models, evaluation benchmark, post-training, modality gap, representation alignment
+**Keywords**: unified multimodal models, evaluation benchmark, post-training, modality gap, representation alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/torchumm_a_unified_multimodal_model_codebase_for_evaluation_analysis_and_post-tr/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/torchumm_a_unified_multimodal_model_codebase_for_evaluation_analysis_and_post-tr/)  
 
 ## TL;DR
 Presents TorchUMM, the first standardized codebase spanning evaluation, mechanistic analysis, and post-training across 15 unified multimodal models, 12 benchmark suites, and 5 post-training methods, demonstrating that strong architectural unification does not guarantee representational unification.

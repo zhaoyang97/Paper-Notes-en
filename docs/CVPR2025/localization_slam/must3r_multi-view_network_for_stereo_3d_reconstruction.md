@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a561f82d4c160281
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUSt3R: Multi-view Network for Stereo 3D Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01661](https://arxiv.org/abs/2503.01661)  
 **Code**: [https://github.com/naver/must3r](https://github.com/naver/must3r)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Reconstruction, Multi-view, Visual Odometry, DUSt3R, Memory Mechanism, Uncalibrated
+**Keywords**: 3D Reconstruction, Multi-view, Visual Odometry, DUSt3R, Memory Mechanism, Uncalibrated  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction/](https://en.papernotes.org/CVPR2025/localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction/)  
 
 ## TL;DR
 

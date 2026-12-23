@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: a749705964637e5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/metal_a_multi-agent_framework_for_chart_generation_with_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/metal_a_multi-agent_framework_for_chart_generation_with_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: a749705964637e5a
 - **Code**: [https://metal-chart-generation.github.io](https://metal-chart-generation.github.io)
 - **Area**: LLM Agent
 - **Keywords**: Multi-agent framework, chart generation, vision-language model, test-time scaling, iterative revision
+- **Web**: [https://en.papernotes.org/ACL2025/llm_agent/metal_a_multi-agent_framework_for_chart_generation_with_test-time_scaling/](https://en.papernotes.org/ACL2025/llm_agent/metal_a_multi-agent_framework_for_chart_generation_with_test-time_scaling/)
 
 ## TL;DR
 

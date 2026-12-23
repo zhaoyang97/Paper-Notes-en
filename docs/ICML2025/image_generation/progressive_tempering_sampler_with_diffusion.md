@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa42e00c687a016f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/progressive_tempering_sampler_with_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/progressive_tempering_sampler_with_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Tempering Sampler with Diffusion
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: fa42e00c687a016f
 **Code**: None  
 **Area**: Image Generation  
 **Keywords**: diffusion-model, sampling, MCMC, parallel-tempering, neural-sampler  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/progressive_tempering_sampler_with_diffusion/](https://en.papernotes.org/ICML2025/image_generation/progressive_tempering_sampler_with_diffusion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33d272714de2bb49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/semantic_class_distribution_learning_for_debiasing_semi-supervised_medical_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/semantic_class_distribution_learning_for_debiasing_semi-supervised_medical_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Class Distribution Learning for Debiasing Semi-Supervised Medical Image Segmentation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.05202](https://arxiv.org/abs/2603.05202)  
 **Code**: [GitHub](https://github.com/Zyh55555/SCDL)  
 **Area**: Medical Image  
-**Keywords**: semi-supervised segmentation, class imbalance, class-conditional distribution, proxy learning, medical image segmentation
+**Keywords**: semi-supervised segmentation, class imbalance, class-conditional distribution, proxy learning, medical image segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/semantic_class_distribution_learning_for_debiasing_semi-supervised_medical_image/](https://en.papernotes.org/CVPR2025/medical_imaging/semantic_class_distribution_learning_for_debiasing_semi-supervised_medical_image/)  
 
 ## TL;DR
 

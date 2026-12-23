@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4d25f680186bae7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayerIF: Estimating Layer Quality for Large Language Models using Influence Functions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23811](https://arxiv.org/abs/2505.23811)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Influence Functions, Layer Quality Estimation, LoRA-MoE, Model Pruning, Layer-wise Sparsity Allocation
+**Keywords**: Influence Functions, Layer Quality Estimation, LoRA-MoE, Model Pruning, Layer-wise Sparsity Allocation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/](https://en.papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/)  
 
 ## TL;DR
 LayerIF proposes using influence functions (IFs) to quantify the training quality of each layer in LLMs. By aggregating positive influence scores per layer, it derives a data-driven layer importance estimate, which is subsequently applied to two downstream tasks: LoRA-MoE expert allocation and layer-wise sparse pruning. The method achieves accuracy gains of 1.61% and 0.90% on Mistral-7B and Gemma-7B, respectively.

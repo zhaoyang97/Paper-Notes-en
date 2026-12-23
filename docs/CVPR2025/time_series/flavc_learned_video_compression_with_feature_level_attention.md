@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5b8f9ac5bf8ae8eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/time_series/flavc_learned_video_compression_with_feature_level_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/time_series/flavc_learned_video_compression_with_feature_level_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLAVC: Learned Video Compression with Feature Level Attention
 
 **Conference**: CVPR 2025  
 **Code**: [https://github.com/Z-CV-code/FLAVC](https://github.com/Z-CV-code/FLAVC)  
 **Area**: Video Compression  
-**Keywords**: Learned Video Compression, Feature-level Attention, Transformer, Global Context Matrix, Dense Patcher
+**Keywords**: Learned Video Compression, Feature-level Attention, Transformer, Global Context Matrix, Dense Patcher  
+**Web**: [https://en.papernotes.org/CVPR2025/time_series/flavc_learned_video_compression_with_feature_level_attention/](https://en.papernotes.org/CVPR2025/time_series/flavc_learned_video_compression_with_feature_level_attention/)  
 
 ## TL;DR
 This work proposes FLAVC, which introduces a Feature-level Attention (FLA) module into the learned video compression (LVC) framework. By converting high-level local patch embeddings into one-dimensional batch-wise vectors and replacing traditional attention weights with a global context matrix, FLA achieves full-frame-level global perception. Combined with a Dense Overlapping Patcher and a hybrid Transformer-CNN encoder, FLAVC achieves state-of-the-art rate-distortion performance across four video compression datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ed6ae84ff5ec8bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Translate Policy to Language: Flow Matching Generated Rewards for LLM Explanations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.12530](https://arxiv.org/abs/2502.12530)  
 **Code**: None  
 **Area**: Diffusion Models / LLM Alignment  
-**Keywords**: Policy Explanation, Rectified Flow, Distributional Reward, RLAIF, LLM Interpretability
+**Keywords**: Policy Explanation, Rectified Flow, Distributional Reward, RLAIF, LLM Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/](https://en.papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/)  
 
 ## TL;DR
 A general framework is proposed that utilizes Rectified Flow to generate distributional rewards for training explanation-generating LLMs. By capturing the pluralistic and probabilistic nature of human judgment through Continuous Normalizing Flows (CNF), it is theoretically proven that CNF can effectively recover the true human reward distribution. This method significantly outperforms RLHF/RLAIF baselines on tasks such as SMAC, MMLU, and MathQA.

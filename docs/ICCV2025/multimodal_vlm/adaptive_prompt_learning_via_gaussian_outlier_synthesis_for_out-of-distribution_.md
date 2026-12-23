@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b6828ec4ea3c3de5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out-of-distribution_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out-of-distribution_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Prompt Learning via Gaussian Outlier Synthesis for Out-of-Distribution Detection
 
 **Conference**: ICCV 2025
 **Code**: Unavailable  
 **Area**: Multimodal VLM
-**Keywords**: OOD detection, prompt learning, Gaussian outlier synthesis, vision-language model, contrastive learning
+**Keywords**: OOD detection, prompt learning, Gaussian outlier synthesis, vision-language model, contrastive learning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out-of-distribution_/](https://en.papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out-of-distribution_/)  
 
 ## TL;DR
 

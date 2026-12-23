@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8031cee5c683cb3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_full-stack_scanning_of_brain_mri_via_imputing_any_quantised_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_full-stack_scanning_of_brain_mri_via_imputing_any_quantised_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # Virtual Full-stack Scanning of Brain MRI via Imputing Any Quantized Code
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8031cee5c683cb3e
 **Code**: [Available](https://github.com/ycwu1997/CodeBrain)  
 **Area**: Medical Imaging  
 **Keywords**: MRI modality completion, Finite Scalar Quantization, Brain MRI, Cross-modality synthesis, Any-to-any  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/virtual_full-stack_scanning_of_brain_mri_via_imputing_any_quantised_code/](https://en.papernotes.org/CVPR2026/medical_imaging/virtual_full-stack_scanning_of_brain_mri_via_imputing_any_quantised_code/)  
 
 ## TL;DR
 

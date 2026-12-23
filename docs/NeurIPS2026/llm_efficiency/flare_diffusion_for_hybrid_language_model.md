@@ -11,13 +11,17 @@ tags:
   - Efficient Inference
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLARE: Diffusion for Hybrid Language Model
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.01774](https://arxiv.org/abs/2606.01774)  
 **Code**: [https://github.com/yuchen-zhu-zyc/FLARE](https://github.com/yuchen-zhu-zyc/FLARE)  
 **Area**: LLM Efficiency  
-**Keywords**: diffusion language models, hybrid attention architecture, Gated DeltaNet, state scheduling, speculative decoding
+**Keywords**: diffusion language models, hybrid attention architecture, Gated DeltaNet, state scheduling, speculative decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/)  
 
 ## TL;DR
 

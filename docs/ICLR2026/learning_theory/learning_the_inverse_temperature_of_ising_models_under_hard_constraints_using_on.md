@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 9567a303a838c08c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample
 
 **Conference**: ICLR2026  
@@ -25,6 +28,7 @@ content_hash: 9567a303a838c08c
 **Code**: None  
 **Area**: Learning Theory / Graphical Models / Statistical Learning  
 **Keywords**: Ising model, inverse temperature estimation, hard constraints, pseudo-likelihood, single-sample learning  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/](https://en.papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/)  
 
 ## TL;DR
 This paper investigates how to estimate the inverse temperature parameter of an Ising model using only a single sample under a known bounded-degree graph and a k-SAT hard constraint truncated set. It proves that a projected gradient algorithm based on Maximum Pseudo-Likelihood Estimation (MPLE) achieves a consistency error of $O(\Delta^3 / \sqrt{n})$ in near-linear time.

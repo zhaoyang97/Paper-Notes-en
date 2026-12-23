@@ -14,13 +14,17 @@ content_hash: 02bb0f0f83001e17
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnability and Competition in High-Dimensional Multi-Component ICA
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.08552](https://arxiv.org/abs/2605.08552)  
 **OpenReview**: [https://openreview.net/forum?id=e3DQlvGOYa](https://openreview.net/forum?id=e3DQlvGOYa)  
 **Area**: Learning Theory  
-**Keywords**: Independent Component Analysis, Mean-Field Theory, High-Dimensional Online SGD, Orthogonalization Competition, Learnability Boundaries
+**Keywords**: Independent Component Analysis, Mean-Field Theory, High-Dimensional Online SGD, Orthogonalization Competition, Learnability Boundaries  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/](https://en.papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/)  
 
 ## TL;DR
 This paper develops an asymptotically exact mean-field theory for high-dimensional multi-component online Independent Component Analysis (ICA), deriving a deterministic joint empirical-measure PDE and a closed overlap-matrix ODE system that characterize initialization-driven decoupled and competition phases, explicit learnability boundaries, and a discrete staircase transition in the number of recoverable components with respect to the learning rate.

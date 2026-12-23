@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bd358b4e3cb80842
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEA-Flow3D: Simplified, Efficient, and Accurate Scene Flow via Spatial Vector Sampling and Multi-scale Refinement
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bd358b4e3cb80842
 **Code**: https://github.com/HanLingsgjk/SEAFLOW3D  
 **Area**: Others  
 **Keywords**: Scene Flow, RGB-D, Spatial Vector Sampling, Multi-scale Iterative Optimization, RAFT  
+**Web**: [https://en.papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/](https://en.papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/)  
 
 ## TL;DR
 SEA-Flow3D integrates a "3D directional vector between matching point pairs" (Spatial Vector Sampling) into the correlation sampling of a RAFT-style dense scene flow framework. This allows the iterative optimizer to continuously perceive depth and geometric directions beyond 2D correlation. Combined with a lightweight ConvNeXtV2 RNN optimizer and a coarse-to-fine multi-scale structure, it sets new accuracy records on KITTI (SF-all 3.55) and Sintel (Final 2.04) while compressing inference time to 60–72 ms.

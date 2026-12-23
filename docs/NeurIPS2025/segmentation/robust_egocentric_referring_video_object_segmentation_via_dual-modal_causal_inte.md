@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c989544d08210039
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/robust_egocentric_referring_video_object_segmentation_via_dual-modal_causal_inte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/robust_egocentric_referring_video_object_segmentation_via_dual-modal_causal_inte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Egocentric Referring Video Object Segmentation via Dual-Modal Causal Intervention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.24323](https://arxiv.org/abs/2512.24323)  
 **Code**: N/A  
 **Area**: Video Understanding / Segmentation
-**Keywords**: Egocentric video segmentation, causal inference, backdoor adjustment, frontdoor adjustment, depth guidance
+**Keywords**: Egocentric video segmentation, causal inference, backdoor adjustment, frontdoor adjustment, depth guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/robust_egocentric_referring_video_object_segmentation_via_dual-modal_causal_inte/](https://en.papernotes.org/NeurIPS2025/segmentation/robust_egocentric_referring_video_object_segmentation_via_dual-modal_causal_inte/)  
 
 ## TL;DR
 

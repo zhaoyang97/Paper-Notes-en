@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 313d3b497160b186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/compcap_improving_multimodal_large_language_models_with_composite_captions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/compcap_improving_multimodal_large_language_models_with_composite_captions/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompCap: Improving Multimodal Large Language Models with Composite Captions
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.05243](https://arxiv.org/abs/2412.05243)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: composite images, image captioning, multimodal large language models, data synthesis, vision-language alignment
+**Keywords**: composite images, image captioning, multimodal large language models, data synthesis, vision-language alignment  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/compcap_improving_multimodal_large_language_models_with_composite_captions/](https://en.papernotes.org/ICCV2025/multimodal_vlm/compcap_improving_multimodal_large_language_models_with_composite_captions/)  
 
 ## TL;DR
 

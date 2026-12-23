@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c10b4c2b615dd6f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harmonic Canvas: Inversion-Free Editing for Visually-Guided Music Style Transfer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_Harmonic_Canvas_Inversion-Free_Editing_for_Visually-Guided_Music_Style_Transfer_CVPR_2026_paper.html)  
 **Code**: Online demo only; repository not public  
 **Area**: Cross-modal Generation / Music Style Transfer / Flow Editing  
-**Keywords**: Music Style Transfer, Visual Guidance, Inversion-Free Flow Editing, Cross-modal Fusion, Chroma Melody Constraint
+**Keywords**: Music Style Transfer, Visual Guidance, Inversion-Free Flow Editing, Cross-modal Fusion, Chroma Melody Constraint  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/](https://en.papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/)  
 
 ## TL;DR
 This paper treats "image atmosphere" as a third conditioning modality for music style, proposing a multimodal music style transfer framework based on inversion-free flow editing. Visual and textual cues are injected into an audio DiT backbone via a CLIP+ViT dual encoder with cross-adapters. A differentiable normalized chroma constraint is used to "pull back" the pitch structure along the flow trajectory, effectively preserving the source melody while allowing large-scale style changes. Indicators such as FAD and IMSM comprehensively outperform existing text- or audio-conditioned methods.

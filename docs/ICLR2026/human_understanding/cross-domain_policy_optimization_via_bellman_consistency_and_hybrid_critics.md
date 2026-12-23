@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1119c7b15c7b6139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Domain Policy Optimization via Bellman Consistency and Hybrid Critics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.12087](https://arxiv.org/abs/2603.12087)  
 **Code**: [https://rl-bandits-lab.github.io/Cross-Domain-RL/](https://rl-bandits-lab.github.io/Cross-Domain-RL/)  
 **Area**: Human Understanding  
-**Keywords**: Cross-domain RL, Bellman consistency, Hybrid Critic, Q-function transfer, Negative transfer protection
+**Keywords**: Cross-domain RL, Bellman consistency, Hybrid Critic, Q-function transfer, Negative transfer protection  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics/](https://en.papernotes.org/ICLR2026/human_understanding/cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics/)  
 
 ## TL;DR
 

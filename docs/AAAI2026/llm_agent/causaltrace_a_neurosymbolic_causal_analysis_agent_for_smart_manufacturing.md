@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80c0d9b5c80a03cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/causaltrace_a_neurosymbolic_causal_analysis_agent_for_smart_manufacturing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/causaltrace_a_neurosymbolic_causal_analysis_agent_for_smart_manufacturing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausalTrace: A Neurosymbolic Causal Analysis Agent for Smart Manufacturing
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.12033](https://arxiv.org/abs/2510.12033)  
 **Code**: [GitHub](https://github.com/ChathurangiShyalika/SmartPilot)  
 **Area**: LLM Agents / Smart Manufacturing
-**Keywords**: Neurosymbolic Systems, Causal Analysis, Root Cause Analysis, Knowledge Graph, Industrial CoPilot
+**Keywords**: Neurosymbolic Systems, Causal Analysis, Root Cause Analysis, Knowledge Graph, Industrial CoPilot  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/causaltrace_a_neurosymbolic_causal_analysis_agent_for_smart_manufacturing/](https://en.papernotes.org/AAAI2026/llm_agent/causaltrace_a_neurosymbolic_causal_analysis_agent_for_smart_manufacturing/)  
 
 ## TL;DR
 

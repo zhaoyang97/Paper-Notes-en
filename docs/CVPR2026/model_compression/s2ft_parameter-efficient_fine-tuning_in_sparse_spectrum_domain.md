@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b49bf2c95d95479e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2FT: Parameter-Efficient Fine-Tuning in Sparse Spectrum Domain
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.08589](https://arxiv.org/abs/2605.08589)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning (PEFT)  
-**Keywords**: PEFT, Fourier Transform, Sparse Spectrum, Row-column Permutation, Weight Change Modeling
+**Keywords**: PEFT, Fourier Transform, Sparse Spectrum, Row-column Permutation, Weight Change Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/](https://en.papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/)  
 
 ## TL;DR
 Addressing the issue that Fourier-based PEFT incorrectly assumes the weight change $\Delta W$ has a sparse spectrum (when it is actually close to a power-uniform distribution), S2FT first estimates $\Delta W$ and then uses row-column permutation to find a reversible transformation that maps it to a latent matrix $\Delta\bar W$ with a truly sparse spectrum. By training only a few spectral coefficients in this sparse domain, it outperforms baselines like FourierFT with only 0.08% parameters.

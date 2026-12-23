@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c4c43a78825b8ff9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond DAGs: A Latent Partial Causal Model for Multimodal Learning
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: c4c43a78825b8ff9
 **Paper**: [Project Page](https://sites.google.com/view/yuhangliu/projects/bedags)  
 **Code**: To be confirmed (authors state it will be public after publication)  
 **Area**: Causal Representation Learning / Multimodal VLM  
-**Keywords**: Latent Partial Causal Models, Multimodal Contrastive Learning, Identifiability, Decoupled Representations, CLIP
+**Keywords**: Latent Partial Causal Models, Multimodal Contrastive Learning, Identifiability, Decoupled Representations, CLIP  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/](https://en.papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/)  
 
 ## TL;DR
 This paper points out that large-scale multimodal data do not follow the generation assumption of a single Directed Acyclic Graph (DAG). It proposes a Latent Partial Causal Model utilizing "undirected edges to connect two sets of latent coupled variables." On both spherical and convex latent spaces, it is proven that representations learned by Multimodal Contrastive Learning (MMCL), such as CLIP, differ from ground-truth latent variables by a linear orthogonal transformation and a permutation transformation, respectively. This provides the first theoretical guarantee for "component-wise decoupling" in MMCL and implements it via a plug-and-play decoupling pipeline (FastICA / PCA+FastICA), achieving improvements in few-shot learning and domain generalization.

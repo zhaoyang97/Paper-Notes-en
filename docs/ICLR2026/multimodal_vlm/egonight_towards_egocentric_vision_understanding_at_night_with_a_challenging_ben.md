@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 659f107dc5969a29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/egonight_towards_egocentric_vision_understanding_at_night_with_a_challenging_ben/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/egonight_towards_egocentric_vision_understanding_at_night_with_a_challenging_ben/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoNight: Towards Egocentric Vision Understanding at Night with a Challenging Benchmark
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.06218](https://arxiv.org/abs/2510.06218)  
 **Code**: [https://github.com/dehezhang2/EgoNight](https://github.com/dehezhang2/EgoNight)  
 **Area**: Multimodal VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/egonight_towards_egocentric_vision_understanding_at_night_with_a_challenging_ben/](https://en.papernotes.org/ICLR2026/multimodal_vlm/egonight_towards_egocentric_vision_understanding_at_night_with_a_challenging_ben/)  
 
 ## TL;DR
 

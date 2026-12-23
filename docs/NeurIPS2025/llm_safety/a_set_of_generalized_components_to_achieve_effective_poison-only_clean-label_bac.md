@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 628361345ce9cbd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Set of Generalized Components to Achieve Effective Poison-only Clean-label Backdoor Attacks with Collaborative Sample Selection and Triggers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19947](https://arxiv.org/abs/2509.19947)  
 **Code**: [https://github.com/HITSZ-wzx/GeneralComponents](https://github.com/HITSZ-wzx/GeneralComponents)  
 **Area**: Safety  
-**Keywords**: backdoor attack, clean-label, sample selection, trigger optimization, adversarial robustness
+**Keywords**: backdoor attack, clean-label, sample selection, trigger optimization, adversarial robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/](https://en.papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/)  
 
 ## TL;DR
 

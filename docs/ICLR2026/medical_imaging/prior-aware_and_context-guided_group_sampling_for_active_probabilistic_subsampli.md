@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c9e539418e08fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prior-aware and Context-guided Group Sampling for Active Probabilistic Subsampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GMxQHTyO2T](https://openreview.net/forum?id=GMxQHTyO2T)  
 **Code**: https://github.com/B9Kang/PGADPS  
 **Area**: Medical Imaging / Compressed Sensing / Active Sampling  
-**Keywords**: Probabilistic Subsampling, Active Sampling, MRI Acceleration, Gumbel-top-k, Lipschitz Smoothness
+**Keywords**: Probabilistic Subsampling, Active Sampling, MRI Acceleration, Gumbel-top-k, Lipschitz Smoothness  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/](https://en.papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/)  
 
 ## TL;DR
 Building upon Active Deep Probabilistic Subsampling (A-DPS), the proposed method first acquires a batch of samples using a fixed prior mask learned from the training set, followed by context-guided grouped active sampling using DPS-top-k. Complemented by theoretical proof that grouped sampling smoothens optimization via Lipschitz analysis, the method outperforms A-DPS and DPS across MNIST/CIFAR-10 classification, fastMRI reconstruction, and AeroRIT hyperspectral segmentation.

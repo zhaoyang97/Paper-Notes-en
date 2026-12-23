@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f15b3b44e8c8ff32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/rethinking_occlusion_modeling_for_uav_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/rethinking_occlusion_modeling_for_uav_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Occlusion Modeling for UAV Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Rethinking_Occlusion_Modeling_for_UAV_Tracking_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: UAV Tracking, Occlusion Modeling, Clustering Mask, Dynamic Depth, Single-stream Transformer
+**Keywords**: UAV Tracking, Occlusion Modeling, Clustering Mask, Dynamic Depth, Single-stream Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/rethinking_occlusion_modeling_for_uav_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/rethinking_occlusion_modeling_for_uav_tracking/)  
 
 ## TL;DR
 Addressing the "clustered" nature of real-world occlusions in UAV perspectives, this paper generates spatially correlated occlusion masks (COM) via cluster sampling to train robust representations. Combined with a cost-aware depth bias (CADB) that ties inference to layer costs for automatic shallow-layer termination, the resulting OCTrack achieves a balance between accuracy and a real-time speed of 265 FPS across four UAV benchmarks.

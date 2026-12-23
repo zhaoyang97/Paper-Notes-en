@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b04b350ebf2ab428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/embridge_enhancing_gesture_generalization_from_emg_signals_through_cross-modal_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/embridge_enhancing_gesture_generalization_from_emg_signals_through_cross-modal_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMBridge: Enhancing Gesture Generalization from EMG Signals Through Cross-modal Representation Learning
 
 **Conference**: ICLR 2026  
 **Code**: None  
 **Area**: Human Understanding / Gesture Recognition / Wearable Devices  
-**Keywords**: Surface Electromyography (sEMG), Cross-modal Representation Learning, Gesture Recognition, Zero-shot Generalization, Q-Former
+**Keywords**: Surface Electromyography (sEMG), Cross-modal Representation Learning, Gesture Recognition, Zero-shot Generalization, Q-Former  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/embridge_enhancing_gesture_generalization_from_emg_signals_through_cross-modal_r/](https://en.papernotes.org/ICLR2026/human_understanding/embridge_enhancing_gesture_generalization_from_emg_signals_through_cross-modal_r/)  
 
 ## TL;DR
 EMBridge proposes using hand poses as high-quality anchors. Through a triple mechanism of Q-Former, Masked Pose Reconstruction Loss (MPRL), and Community-Aware Soft Contrastive Learning (CASCLe), it aligns the representation space of noisy sEMG signals with a semantically structured pose space, achieving zero-shot EMG gesture classification on wearable devices for the first time.

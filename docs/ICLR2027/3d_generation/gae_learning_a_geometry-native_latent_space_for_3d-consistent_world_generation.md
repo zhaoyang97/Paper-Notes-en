@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 77ac8b183bc4f4fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.24981](https://arxiv.org/abs/2609.24981)  
 **OpenReview**: [https://openreview.net/forum?id=jDSV8YrtWR](https://openreview.net/forum?id=jDSV8YrtWR)  
 **Area**: 3D Generation & Editing  
-**Keywords**: geometry-native latent space, 3D-consistent world generation, flow matching, autoencoder, multi-view generation
+**Keywords**: geometry-native latent space, 3D-consistent world generation, flow matching, autoencoder, multi-view generation  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/](https://en.papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/)  
 
 ## TL;DR
 GAE compresses the four-level feature hierarchy of a frozen geometry foundation model (DA3) into a compact 64/128-channel geometry-native latent that jointly decodes to RGB and 3D geometry; under a matched conditional flow generator, it lowers FVD by 12.7% on RealEstate10K and 23.1% on DL3DV while roughly halving camera-trajectory error on RealEstate10K.

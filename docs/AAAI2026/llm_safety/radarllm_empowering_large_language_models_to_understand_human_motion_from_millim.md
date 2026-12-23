@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b2d2754743419dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/) for clean math rendering, diagrams, and cross-venue search.
+
 # RadarLLM: Empowering Large Language Models to Understand Human Motion from Millimeter-Wave Point Cloud Sequence
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.09862](https://arxiv.org/abs/2504.09862)  
 **Code**: [inowlzy.github.io/RadarLLM](https://inowlzy.github.io/RadarLLM/)  
 **Area**: 3D Vision
-**Keywords**: millimeter-wave radar, large language models, human motion understanding, vector quantization, privacy preservation
+**Keywords**: millimeter-wave radar, large language models, human motion understanding, vector quantization, privacy preservation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/](https://en.papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/)  
 
 ## TL;DR
 

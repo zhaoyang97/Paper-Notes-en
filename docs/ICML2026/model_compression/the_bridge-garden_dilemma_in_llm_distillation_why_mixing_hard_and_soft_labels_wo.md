@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0f2d6275956a87e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/the_bridge-garden_dilemma_in_llm_distillation_why_mixing_hard_and_soft_labels_wo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/the_bridge-garden_dilemma_in_llm_distillation_why_mixing_hard_and_soft_labels_wo/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Bridge-Garden Dilemma in LLM Distillation: Why Mixing Hard and Soft Labels Works
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26246](https://arxiv.org/abs/2605.26246)  
 **Code**: https://github.com/ghwang-s/bridge_garden_hybrid_kd_release  
 **Area**: Model Compression / Knowledge Distillation / LLM Training  
-**Keywords**: Knowledge Distillation, Exposure Bias, Hybrid Hard-Soft Labels, Bridge-Garden Decomposition, Risk Guidance
+**Keywords**: Knowledge Distillation, Exposure Bias, Hybrid Hard-Soft Labels, Bridge-Garden Decomposition, Risk Guidance  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/the_bridge-garden_dilemma_in_llm_distillation_why_mixing_hard_and_soft_labels_wo/](https://en.papernotes.org/ICML2026/model_compression/the_bridge-garden_dilemma_in_llm_distillation_why_mixing_hard_and_soft_labels_wo/)  
 
 ## TL;DR
 Authors find that a "linear mixture of soft and hard labels" consistently outperforms pure soft labels in LLM distillation. They shift the explanation from "hard labels facilitate optimization" to "hard labels suppress exposure bias." Using Bridge-Garden decomposition, they categorize sequence positions into "Bridges" (requiring precision) and "Gardens" (allowing flexibility), binding the mix coefficient to contextual risk. They propose four adaptive hybrid strategies that surpass mainstream on-policy/divergence-based KD across seven teacher-student pairs with a 9.7× training cost advantage.

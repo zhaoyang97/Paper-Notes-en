@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: f06db6b8522b0116
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # UFO-4D: Unposed Feedforward 4D Reconstruction from Two Images
 
 - **Conference**: ICLR 2026
@@ -16,6 +19,7 @@ content_hash: f06db6b8522b0116
 - **Code**: [Project Page](https://ufo-4d.github.io/)
 - **Area**: 3D Vision / 4D Reconstruction
 - **Keywords**: 4D Reconstruction, Dynamic 3D Gaussians, Feedforward, Scene Flow, Unposed, Self-Supervised
+- **Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/](https://en.papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/)
 
 ## TL;DR
 

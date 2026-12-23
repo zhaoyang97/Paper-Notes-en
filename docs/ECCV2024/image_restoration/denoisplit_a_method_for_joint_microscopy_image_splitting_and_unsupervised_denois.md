@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34249fc557d909fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/) for clean math rendering, diagrams, and cross-venue search.
+
 # DenoiSplit: A Method for Joint Microscopy Image Splitting and Unsupervised Denoising
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11854](https://arxiv.org/abs/2403.11854)  
 **Code**: [Yes (GitHub)](https://github.com/juglab/denoiSplit)  
 **Area**: Image Restoration  
-**Keywords**: Image decomposition, unsupervised denoising, fluorescence microscopy, variational autoencoder, noise model
+**Keywords**: Image decomposition, unsupervised denoising, fluorescence microscopy, variational autoencoder, noise model  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/](https://en.papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)  
 
 ## TL;DR
 

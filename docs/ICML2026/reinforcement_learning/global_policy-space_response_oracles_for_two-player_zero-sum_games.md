@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d5ea573f56798ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Policy-Space Response Oracles for Two-Player Zero-Sum Games
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28273](https://arxiv.org/abs/2605.28273)  
 **Code**: https://github.com/Zhangjy1997/GlobalPSRO (Available)  
 **Area**: Reinforcement Learning / Game Theory RL  
-**Keywords**: PSRO, Nash Equilibrium, Population Exploitability, Zero-sum Games, DRL
+**Keywords**: PSRO, Nash Equilibrium, Population Exploitability, Zero-sum Games, DRL  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/](https://en.papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/)  
 
 ## TL;DR
 This paper points out that prevailing PSRO methods focus only on local information from the "restricted game" when expanding the policy population, leading to a worst-case requirement of nearly $N$ pure policies for convergence. It proposes Global PSRO, a two-stage exploration-selection framework that first samples multiple candidate best responses and then selects the optimal expansion by directly scoring the *post-expansion Population Exploitability (PE)*. The costs of multi-candidate training and evaluation are suppressed to acceptable levels through a parameter-shared conditional policy network.

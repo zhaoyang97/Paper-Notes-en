@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b32f6aa2767fab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/treelora_efficient_continual_learning_via_layer-wise_loras_guided_by_a_hierarchi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/treelora_efficient_continual_learning_via_layer-wise_loras_guided_by_a_hierarchi/) for clean math rendering, diagrams, and cross-venue search.
+
 # TreeLoRA: Efficient Continual Learning via Layer-Wise LoRAs Guided by a Hierarchical Gradient-Similarity Tree
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.10355](https://arxiv.org/abs/2506.10355)  
 **Code**: [https://github.com/ZinYY/TreeLoRA](https://github.com/ZinYY/TreeLoRA)  
 **Area**: Model Compression / Continual Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: Continual Learning, LoRA, Hierarchical Tree Structure, Gradient Similarity, Multi-Armed Bandit
+**Keywords**: Continual Learning, LoRA, Hierarchical Tree Structure, Gradient Similarity, Multi-Armed Bandit  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/treelora_efficient_continual_learning_via_layer-wise_loras_guided_by_a_hierarchi/](https://en.papernotes.org/ICML2025/model_compression/treelora_efficient_continual_learning_via_layer-wise_loras_guided_by_a_hierarchi/)  
 
 ## TL;DR
 

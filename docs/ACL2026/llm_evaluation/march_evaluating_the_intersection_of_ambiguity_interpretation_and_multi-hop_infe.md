@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bf128046f24cfa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARCH: Evaluating the Intersection of Ambiguity Interpretation and Multi-hop Inference
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2509.22750](https://arxiv.org/abs/2509.22750)  
 **Code**: [GitHub](https://github.com/jeonghyunpark2002/MARCH)  
 **Area**: LLM Reasoning / Question Answering  
-**Keywords**: Multi-hop Reasoning, Ambiguity Resolution, Benchmark Construction, Hierarchical Uncertainty, Agentic Framework
+**Keywords**: Multi-hop Reasoning, Ambiguity Resolution, Benchmark Construction, Hierarchical Uncertainty, Agentic Framework  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/](https://en.papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/)  
 
 ## TL;DR
 

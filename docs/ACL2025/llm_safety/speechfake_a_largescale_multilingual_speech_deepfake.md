@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a3efb1be0da0806e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/speechfake_a_largescale_multilingual_speech_deepfake/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/speechfake_a_largescale_multilingual_speech_deepfake/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeechFake: A Large-Scale Multilingual Speech Deepfake Dataset Incorporating Cutting-Edge Generation Methods
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: a3efb1be0da0806e
 **Code**: [YMLLG/SpeechFake](https://github.com/YMLLG/SpeechFake)  
 **Area**: Safety  
 **Keywords**: speech deepfake detection, dataset, multilingual, TTS, voice conversion, neural vocoder  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/speechfake_a_largescale_multilingual_speech_deepfake/](https://en.papernotes.org/ACL2025/llm_safety/speechfake_a_largescale_multilingual_speech_deepfake/)  
 
 ## TL;DR
 

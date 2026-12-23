@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a34ae9120cf723f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # BRIEF-Pro: Universal Context Compression with Short-to-Long Synthesis for Fast and Accurate Multi-Hop Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.13799](https://arxiv.org/abs/2510.13799)  
 **Code**: https://github.com/JasonForJoy/BRIEF (Available)  
 **Area**: Information Retrieval / RAG / Context Compression  
-**Keywords**: Long Context Compression, RAG, Multi-Hop QA, Synthetic Data, User-Controllable
+**Keywords**: Long Context Compression, RAG, Multi-Hop QA, Synthetic Data, User-Controllable  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/](https://en.papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/)  
 
 ## TL;DR
 To address the issues of slow inference and information drowning in RAG under 10k+ word contexts, the authors synthesize multi-hop long-context training data via a "short-context seed data → Wikipedia expansion → head-tail iterative pruning" pipeline. By fine-tuning a 3B Llama-3.2 as an extractive summarizer (BRIEF-Pro), the model outperforms LongLLMLingua's 9× compression with a 32× compression rate across four multi-hop QA datasets. It also enables direct control of summary length through sentence-count instructions.

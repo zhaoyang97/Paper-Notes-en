@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec059c6096ad3ff8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/bi-level_optimization_for_self-supervised_ai-generated_face_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/bi-level_optimization_for_self-supervised_ai-generated_face_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-Level Optimization for Self-Supervised AI-Generated Face Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22824](https://arxiv.org/abs/2507.22824)  
 **Code**: [github.com/MZMMSEC/AIGFD_BLO](https://github.com/MZMMSEC/AIGFD_BLO)  
 **Area**: Face Understanding / AI-Generated Content Detection
-**Keywords**: AI-generated face detection, bi-level optimization, self-supervised learning, EXIF metadata, anomaly detection
+**Keywords**: AI-generated face detection, bi-level optimization, self-supervised learning, EXIF metadata, anomaly detection  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/bi-level_optimization_for_self-supervised_ai-generated_face_detection/](https://en.papernotes.org/ICCV2025/human_understanding/bi-level_optimization_for_self-supervised_ai-generated_face_detection/)  
 
 ## TL;DR
 

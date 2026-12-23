@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3219852a55f1db48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multilingual_mt/assess_a_semantic_and_structural_evaluation_framework_for_statement_similarity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multilingual_mt/assess_a_semantic_and_structural_evaluation_framework_for_statement_similarity/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASSESS: A Semantic and Structural Evaluation Framework for Statement Similarity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22246](https://arxiv.org/abs/2509.22246)  
 **Code**: [https://github.com/XiaoyangLiu-sjtu/ASSESS](https://github.com/XiaoyangLiu-sjtu/ASSESS)  
 **Area**: Formal Mathematics / Evaluation Metrics  
-**Keywords**: autoformalization, evaluation metrics, tree edit distance, Lean, formal mathematics
+**Keywords**: autoformalization, evaluation metrics, tree edit distance, Lean, formal mathematics  
+**Web**: [https://en.papernotes.org/ICLR2026/multilingual_mt/assess_a_semantic_and_structural_evaluation_framework_for_statement_similarity/](https://en.papernotes.org/ICLR2026/multilingual_mt/assess_a_semantic_and_structural_evaluation_framework_for_statement_similarity/)  
 
 ## TL;DR
 

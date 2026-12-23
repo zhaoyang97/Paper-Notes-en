@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 886c3579bf36a35d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/vision-language_model_selection_and_reuse_for_downstream_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/vision-language_model_selection_and_reuse_for_downstream_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Model Selection and Reuse for Downstream Adaptation
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18271](https://arxiv.org/abs/2501.18271)  
 **Code**: Not released  
 **Area**: VLM Model Selection, Model Reuse, Zero-Shot Vision Tasks  
-**Keywords**: Model Selection, VLM, Model Hub, Semantic Graph, Ensemble, Model Label Learning
+**Keywords**: Model Selection, VLM, Model Hub, Semantic Graph, Ensemble, Model Label Learning  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/vision-language_model_selection_and_reuse_for_downstream_adaptation/](https://en.papernotes.org/ICML2025/multimodal_vlm/vision-language_model_selection_and_reuse_for_downstream_adaptation/)  
 
 ## TL;DR
 

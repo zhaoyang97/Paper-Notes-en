@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 510899616956b4aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spark Transformer: Reactivating Sparsity in FFN and Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06644](https://arxiv.org/abs/2506.06644)  
 **Code**: None (Google internal project using Gemma-2 and gemma.cpp)  
 **Area**: Model Compression / Efficient Transformers
-**Keywords**: activation sparsity, Statistical Top-k, inference acceleration, FFN sparsity, attention sparsity
+**Keywords**: activation sparsity, Statistical Top-k, inference acceleration, FFN sparsity, attention sparsity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/](https://en.papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/)  
 
 ## TL;DR
 This paper proposes the Spark Transformer architecture, which simultaneously achieves high-level activation sparsity in both FFN and attention mechanisms (only 8% of neurons activated in FFN; each token attends to at most 256 tokens) via a Statistical Top-k operator. The approach achieves a 2.5× FLOPs reduction and up to 1.79× inference speedup while maintaining quality comparable to Gemma-2.

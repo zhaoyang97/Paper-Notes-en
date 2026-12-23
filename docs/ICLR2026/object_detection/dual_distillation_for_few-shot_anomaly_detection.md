@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbc73d80a3b5847b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Distillation for Few-Shot Anomaly Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01713](https://arxiv.org/abs/2603.01713)  
 **Code**: [https://github.com/ttttqz/D24FAD](https://github.com/ttttqz/D24FAD)  
 **Area**: Medical Imaging / Anomaly Detection / Few-Shot Learning  
-**Keywords**: Few-Shot Anomaly Detection, Dual Distillation, Teacher-Student, Self-Distillation, Medical Imaging
+**Keywords**: Few-Shot Anomaly Detection, Dual Distillation, Teacher-Student, Self-Distillation, Medical Imaging  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/](https://en.papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/)  
 
 ## TL;DR
 Proposed D24FAD, a dual-distillation framework combining Teacher-Student Distillation (TSD) on query images and Student Self-Distillation (SSD) on support images, supplemented by a Learn-to-Weight (L2W) mechanism for adaptive support evaluation. It achieves 100% AUROC using 2-shot on the APTOS fundus dataset.

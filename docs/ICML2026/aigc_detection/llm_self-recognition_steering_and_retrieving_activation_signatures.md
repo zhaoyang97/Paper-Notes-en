@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2dcb891d7ae98c82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Self-Recognition: Steering and Retrieving Activation Signatures
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.06315](https://arxiv.org/abs/2606.06315)  
 **Code**: https://github.com/Thibaud-Ardoin/LLM-Self-Recognition  
 **Area**: AIGC Detection / Model Watermarking / Activation Engineering  
-**Keywords**: AI Text Detection, Activation Steering, Self-Recognition, Sparse Steering Vectors, Model Attribution
+**Keywords**: AI Text Detection, Activation Steering, Self-Recognition, Sparse Steering Vectors, Model Attribution  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/](https://en.papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/)  
 
 ## TL;DR
 Instead of watermarking at the token level, this paper injects a random sparse steering vector into the LLM residual stream during generation, creating a detectable "activation signature." The signature is retrieved by re-feeding the text into the same model and calculating cosine similarity or using a lightweight classifier, achieving over 98% accuracy across multiple detection settings with negligible impact on text quality.

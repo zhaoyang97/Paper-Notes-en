@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83c6f8c80cac252f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowFM: Advancing Dark Optical Flow Estimation with Flow Matching
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_FlowFM_Advancing_Dark_Optical_Flow_Estimation_with_Flow_Matching_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Optical Flow Estimation  
-**Keywords**: Dark Optical Flow Estimation, Flow Matching, Fourier Denoising, One-step Denoising, Noise Robustness
+**Keywords**: Dark Optical Flow Estimation, Flow Matching, Fourier Denoising, One-step Denoising, Noise Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/](https://en.papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/)  
 
 ## TL;DR
 FlowFM introduces "flow matching" to dark optical flow estimation (DOFE) for the first time. By framing "noise $\rightarrow$ optical flow" as a transport path that can be traversed in a single step using explicit flow field regression, and equipping it with an Implicit Fourier Denoising Decoder (IFDD) that enhances amplitude and anchors phase in the frequency domain, FlowFM significantly lowers the EPE on two dark-light benchmarks (FCDN and VBOF, with a 35% reduction on VBOF compared to the runner-up). Furthermore, it requires only one inference step, achieving the fastest speed.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2cfe62b9dbcdaf36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single Pixel Image Classification using an Ultrafast Digital Light Projector
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12036](https://arxiv.org/abs/2603.12036)  
 **Code**: Data publicly available (see paper for link)  
 **Area**: Autonomous Driving  
-**Keywords**: single pixel imaging, image classification, microLED, Hadamard patterns, extreme learning machine, compressed sensing
+**Keywords**: single pixel imaging, image classification, microLED, Hadamard patterns, extreme learning machine, compressed sensing  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/](https://en.papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/)  
 
 ## TL;DR
 Achievement of single-pixel imaging (SPI)-based MNIST image classification utilizing an ultrafast microLED-on-CMOS digital light projector, reaching $>90\%$ classification accuracy at a frame rate of 1.2 kfps. This completely bypasses image reconstruction to classify directly from temporal optical signals.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56d0ffb9274d6b89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CSMR (Look on Demand): A Cognitive Scheduling Framework for Visual Evidence Acquisition in Multimodal Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28160](https://arxiv.org/abs/2605.28160)  
 **Code**: https://github.com/YangZhang2511/CSMR  
 **Area**: Multimodal VLM / Multimodal Reasoning / Tool-use  
-**Keywords**: Multimodal Reasoning, Working Memory Theory, Dynamic Visual Evidence Acquisition, Perception-Reasoning Decoupling, Zero-shot
+**Keywords**: Multimodal Reasoning, Working Memory Theory, Dynamic Visual Evidence Acquisition, Perception-Reasoning Decoupling, Zero-shot  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/](https://en.papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/)  
 
 ## TL;DR
 Inspired by Baddeley's working memory theory, CSMR treats "when to introduce visual evidence into reasoning" as a dynamic decision-making process. The LLM maintains the reasoning state and invokes an independent perception module (VLM) for visual evidence on demand until sufficiency is reached. It addresses the flaws of existing paradigms (pre-reasoning textualization losing details / unified VL space being contaminated by language priors), outperforming baselines zero-shot across multiple multimodal reasoning benchmarks.

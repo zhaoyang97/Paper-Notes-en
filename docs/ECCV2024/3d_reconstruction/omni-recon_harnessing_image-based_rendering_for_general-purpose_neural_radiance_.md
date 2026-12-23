@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cdb664359db8de4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Recon: Harnessing Image-Based Rendering for General-Purpose Neural Radiance Fields
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11131](https://arxiv.org/abs/2403.11131)  
 **Code**: [Available](https://github.com/GATECH-EIC/Omni-Recon)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF, Generalizable 3D Reconstruction, Image-Based Rendering, Zero-Shot Scene Understanding, Real-Time Rendering
+**Keywords**: NeRF, Generalizable 3D Reconstruction, Image-Based Rendering, Zero-Shot Scene Understanding, Real-Time Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/](https://en.papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)  
 
 ## TL;DR
 

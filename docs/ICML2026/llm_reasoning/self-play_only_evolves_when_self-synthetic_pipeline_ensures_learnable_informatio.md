@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 921afc7fd60bd711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain
 
 **Conference**: ICML 2026 (Position Paper)  
 **arXiv**: [2603.02218](https://arxiv.org/abs/2603.02218)  
 **Code**: None  
 **Area**: LLM Reasoning / Self-Evolution / Self-Play / Information Theory  
-**Keywords**: Self-evolving LLMs, Triadic roles (Proposer/Solver/Verifier), Learnable information, epiplexity, self-synthetic data pipeline
+**Keywords**: Self-evolving LLMs, Triadic roles (Proposer/Solver/Verifier), Learnable information, epiplexity, self-synthetic data pipeline  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/](https://en.papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/)  
 
 ## TL;DR
 The authors argue that the current collapse of "LLM self-play" within a few rounds is fundamentally due to self-synthetic data failing to provide learnable information gain; they formalize "learnable information" using bounded MDL/epiplexity and propose three system-level designs—Asymmetric Co-evolution, Capacity Growth, and Proactive Information Seeking—to collectively ensure the monotonic increase of learnable information in the Proposer-Solver-Verifier self-evolution loop.

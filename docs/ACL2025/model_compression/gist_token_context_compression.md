@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d4457247a3ea9e2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/gist_token_context_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/gist_token_context_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Silver Bullet or a Compromise for Full Attention? A Comprehensive Study of Gist Token-based Context Compression
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d4457247a3ea9e2f
 **Code**: Not disclosed  
 **Area**: Model Compression  
 **Keywords**: Context Compression, Gist Token, KV Cache, Long-context Processing, Attention Mechanism  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/gist_token_context_compression/](https://en.papernotes.org/ACL2025/model_compression/gist_token_context_compression/)  
 
 ## TL;DR
 

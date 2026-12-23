@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: e32a95b30a1f2356
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # PGRF-Net: A Prototype-Guided Relational Fusion Network for Diagnostic Multivariate Time-Series Anomaly Detection
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: e32a95b30a1f2356
 **Full-Text Cache**: paper_cache/ICLR2026/or-pgrf-net_a_prototype-guided_relational_fusion_network_for_diagnostic_multivariat.txt
 **Code**: To be confirmed  
 **Area**: unsupervised, self-supervised, semi-supervised, and supervised representation learning  
-**Keywords**: To be supplemented
+**Keywords**: To be supplemented  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 To be supplemented after in-depth paper reading.

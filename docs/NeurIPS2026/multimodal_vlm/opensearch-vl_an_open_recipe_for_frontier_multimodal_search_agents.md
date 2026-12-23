@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: c7d9a1e4b8f03261
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenSearch-VL: An Open Recipe for Frontier Multimodal Search Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: c7d9a1e4b8f03261
 **OpenReview**: [https://openreview.net/forum?id=V30OG7luk1](https://openreview.net/forum?id=V30OG7luk1)  
 **Area**: Multimodal VLM  
 **Keywords**: multimodal agent, deep search, reinforcement learning, fatal-aware masking, visual tool use  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/)  
 
 ## TL;DR
 To overcome proprietary training barriers and cascading multi-turn failures in frontier multimodal search agents, OpenSearch-VL introduces an entirely open recipe encompassing Wikipedia graph-based multi-hop VQA synthesis, a unified active perception and retrieval tool suite, and a multi-turn fatal-aware GRPO algorithm featuring one-sided advantage clamping.

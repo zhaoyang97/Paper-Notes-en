@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0526a4000e3e6b5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TGV-KV: Text-Grounded KV Eviction for Vision-Language Models
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 0526a4000e3e6b5b
 **Code**: "Code Link" provided in the paper, official repository pending open source  
 **Area**: Multimodal VLM  
 **Keywords**: VLM Inference Acceleration, KV cache eviction, Inter-modal Attention, Text-grounding, Budget Allocation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/](https://en.papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/)  
 
 ## TL;DR
 TGV-KV introduces a triplet of mechanisms—layer-wise budgeting based on text-vision attention, re-ranking visual importance using dominant text tokens, and prioritizing text KV during eviction—to successfully migrate KV eviction strategies from LLMs to VLMs. Under a 5% retention rate, it maintains performance near full KV levels on LLaVA-NeXT and Qwen3-VL, while achieving a 52.6% throughput increase.

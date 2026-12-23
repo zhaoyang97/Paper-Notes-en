@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a17d90520a86dbc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSA-MF: Personality-Sentiment Aligned Multi-Level Fusion for Multimodal Sentiment Analysis
 
 **Conference**: AAAI2026  
@@ -24,6 +27,7 @@ content_hash: a17d90520a86dbc3
 **Code**: Not released  
 **Area**: Audio & Speech  
 **Keywords**: Multimodal Sentiment Analysis, Personality-Sentiment Alignment, Multi-Level Fusion, Contrastive Learning, BERT, Personalized Sentiment  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/](https://en.papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89fc4acaad8810a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/roleconflictbench_a_benchmark_of_role_conflict_scenarios_for_evaluating_llms39_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/roleconflictbench_a_benchmark_of_role_conflict_scenarios_for_evaluating_llms39_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoleConflictBench: A Benchmark of Role Conflict Scenarios for Evaluating LLMs' Contextual Sensitivity
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2509.25897](https://arxiv.org/abs/2509.25897)  
 **Code**: [https://github.com/ddindidu/RoleConflictBench](https://github.com/ddindidu/RoleConflictBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Role Conflict, Contextual Sensitivity, Social Bias, Situational Urgency, Benchmarking
+**Keywords**: Role Conflict, Contextual Sensitivity, Social Bias, Situational Urgency, Benchmarking  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/roleconflictbench_a_benchmark_of_role_conflict_scenarios_for_evaluating_llms39_c/](https://en.papernotes.org/ACL2026/llm_evaluation/roleconflictbench_a_benchmark_of_role_conflict_scenarios_for_evaluating_llms39_c/)  
 
 ## TL;DR
 

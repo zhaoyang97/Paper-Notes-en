@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c7c4dce2f44c1d48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Language Models Discover Scaling Laws?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c7c4dce2f44c1d48
 **Code**: Open source (Website / HuggingFace / GitHub links provided in paper)  
 **Area**: LLM Agent / Automated Scientific Discovery  
 **Keywords**: Scaling Law Discovery, Evolutionary Agent, Symbolic Regression, AI Scientist, Superhuman Performance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/](https://en.papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/)  
 
 ## TL;DR
 This paper proposes **SLDAgent**—an evolutionary agent that co-evolves "formula generators + parameter optimizers"—along with **SLDBench**, the first scaling law discovery benchmark. It demonstrates for the first time that LLM agents can automatically discover scaling laws whose extrapolation accuracy exceeds human-expert derivations across all 8 evaluated tasks.

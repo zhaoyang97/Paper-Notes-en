@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ad2f35f9900653d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Many-Shot In-Context Learning for Long-Context Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.07130](https://arxiv.org/abs/2411.07130)  
 **Code**: [https://github.com/launchnlp/ManyICLBench](https://github.com/launchnlp/ManyICLBench)  
 **Area**: LLM Efficiency / Long-Context Evaluation  
-**Keywords**: Many-shot ICL, Long-context Evaluation, ManyICLBench, Similar-Sample Learning, All-Sample Learning
+**Keywords**: Many-shot ICL, Long-context Evaluation, ManyICLBench, Similar-Sample Learning, All-Sample Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/](https://en.papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/)  
 
 ## TL;DR
 This paper conducts an in-depth study of many-shot ICL for evaluating long-context language models, proposes the Sample Learning Ratio (SLR) metric to distinguish between SSL and ASL tasks, and constructs the ManyICLBench benchmark to comprehensively evaluate 12 LCLMs.

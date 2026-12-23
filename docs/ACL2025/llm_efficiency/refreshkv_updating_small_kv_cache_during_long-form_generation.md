@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3147bef7237bc499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefreshKV: Updating Small KV Cache During Long-form Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.05787](https://arxiv.org/abs/2411.05787)  
 **Code**: [https://github.com/carriex/refreshkv](https://github.com/carriex/refreshkv)  
 **Area**: LLM Efficiency  
-**Keywords**: KV cache compression, long-form generation, sparse attention, dynamic cache refresh, inference acceleration
+**Keywords**: KV cache compression, long-form generation, sparse attention, dynamic cache refresh, inference acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/](https://en.papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/)  
 
 ## TL;DR
 Proposes RefreshKV, an inference method that periodically alternates between full KV cache attention and small KV cache attention during generation, dynamically updating the small KV cache based on the attention patterns of full attention steps. Without permanently discarding any tokens, it achieves acceleration comparable to eviction-based methods while significantly improving performance on long-form generation tasks.

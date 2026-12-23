@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4319d67be9d4449
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResCP: Reservoir Conformal Prediction for Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.05060](https://arxiv.org/abs/2510.05060)  
 **Code**: None  
 **Area**: Time Series/Uncertainty Quantification  
-**Keywords**: conformal prediction, reservoir computing, echo state network, prediction interval, training-free
+**Keywords**: conformal prediction, reservoir computing, echo state network, prediction interval, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/](https://en.papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/)  
 
 ## TL;DR
 This paper introduces Reservoir Computing (Echo State Network) into Conformal Prediction for the first time. By encoding temporal dynamics of residual sequences using a randomly initialized ESN and utilizing state similarity to adaptively reweight historical residuals, it constructs local prediction intervals. Without any training, it achieves SOTA Winkler scores on four real-world datasets and is 20-80× faster than HopCPT.

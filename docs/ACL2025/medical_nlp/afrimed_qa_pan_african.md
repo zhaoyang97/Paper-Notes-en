@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7287f4fb65469b07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/afrimed_qa_pan_african/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/afrimed_qa_pan_african/) for clean math rendering, diagrams, and cross-venue search.
+
 # AfriMed-QA: A Pan-African, Multi-Specialty, Medical Question-Answering Benchmark Dataset
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 7287f4fb65469b07
 **Code**: [HuggingFace Dataset](https://huggingface.co/datasets/intronhealth/afrimedqa_v2)  
 **Area**: Medical NLP  
 **Keywords**: medical QA, LLM evaluation, African healthcare, benchmark, pan-African  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/afrimed_qa_pan_african/](https://en.papernotes.org/ACL2025/medical_nlp/afrimed_qa_pan_african/)  
 
 ## TL;DR
 

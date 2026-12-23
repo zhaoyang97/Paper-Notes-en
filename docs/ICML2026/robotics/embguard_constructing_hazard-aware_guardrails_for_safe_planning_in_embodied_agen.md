@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a80ee0d981adf04f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMBGuard: Constructing Hazard-Aware Guardrails for Safe Planning in Embodied Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30924](https://arxiv.org/abs/2605.30924)  
 **Code**: Data, models, and code are promised to be public  
 **Area**: Embodied AI / AI Safety / Multimodal VLM  
-**Keywords**: Embodied agent, Safety guardrail, Action-conditioned risk, Synthetic data, MLLM
+**Keywords**: Embodied agent, Safety guardrail, Action-conditioned risk, Synthetic data, MLLM  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/](https://en.papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/)  
 
 ## TL;DR
 EmbGuard decouples "physical safety judgment for embodied agents" from the policy into an independent, lightweight guardrail model. It takes (observation image, candidate action) as input and outputs (risk binary, risk category, hazard explanation). With only 2B/4B parameters, it matches the performance of GPT-5.1/Gemini-2.5-Pro while significantly suppressing the "over-conservative false positive" issues prevalent in baseline models.

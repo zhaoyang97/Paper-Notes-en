@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7038d2bfaa805fa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/improving_continual_pre-training_through_seamless_data_packing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/improving_continual_pre-training_through_seamless_data_packing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Continual Pre-training Through Seamless Data Packing
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22018](https://arxiv.org/abs/2505.22018)  
 **Code**: [GitHub](https://github.com/Infernus-WIND/Seamless-Packing)  
 **Area**: NLP / Pre-training  
-**Keywords**: Continual Pre-training, Data Packing, Sliding Window, Context Continuity, Bin Packing
+**Keywords**: Continual Pre-training, Data Packing, Sliding Window, Context Continuity, Bin Packing  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/improving_continual_pre-training_through_seamless_data_packing/](https://en.papernotes.org/ACL2025/llm_pretraining/improving_continual_pre-training_through_seamless_data_packing/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ee9787abed170ab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/narrative_media_framing_in_political_discourse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/narrative_media_framing_in_political_discourse/) for clean math rendering, diagrams, and cross-venue search.
+
 # Narrative Media Framing in Political Discourse
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00737](https://arxiv.org/abs/2506.00737)  
 **Code**: [Yes (GitHub)](https://github.com/julia-nixie/narratives)  
 **Area**: Others  
-**Keywords**: Narrative Framing, Media Analysis, Political Discourse, LLMs, Climate Change
+**Keywords**: Narrative Framing, Media Analysis, Political Discourse, LLMs, Climate Change  
+**Web**: [https://en.papernotes.org/ACL2025/others/narrative_media_framing_in_political_discourse/](https://en.papernotes.org/ACL2025/others/narrative_media_framing_in_political_discourse/)  
 
 ## TL;DR
 

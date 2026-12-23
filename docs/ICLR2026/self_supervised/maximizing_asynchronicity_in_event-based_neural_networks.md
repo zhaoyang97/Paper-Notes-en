@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f36fabf86d195b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Maximizing Asynchronicity in Event-based Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.11165](https://arxiv.org/abs/2505.11165)  
 **Code**: [github.com/haohq19/eva](https://github.com/haohq19/eva)  
 **Area**: Event cameras/Efficient inference  
-**Keywords**: Event cameras, Asynchronous processing, Linear attention, Self-supervised learning, RWKV-6, A2S
+**Keywords**: Event cameras, Asynchronous processing, Linear attention, Self-supervised learning, RWKV-6, A2S  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/](https://en.papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/)  
 
 ## TL;DR
 The EVA framework is proposed, treating events as language tokens and utilizing a RWKV-6 based linear attention asynchronous encoder for event-by-event feature updates. Combined with Multi-Representation Prediction (MRP) and Next-Representation Prediction (NRP) self-supervised learning, it acquires generalizable features, successfully achieving high-difficulty object detection tasks in the Asynchronous-to-Synchronous (A2S) paradigm for the first time (0.477 mAP on Gen1 dataset).

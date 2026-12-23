@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ddb702945f06866
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Deployed Reinforcement Learning should be Continual
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04029](https://arxiv.org/abs/2606.04029)  
 **Code**: None (position paper)  
 **Area**: Reinforcement Learning / Continual Learning / Post-deployment Adaptation  
-**Keywords**: Continual RL, Measurable Deployment, History Process, Non-stationarity, Train-then-fix
+**Keywords**: Continual RL, Measurable Deployment, History Process, Non-stationarity, Train-then-fix  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/](https://en.papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/)  
 
 ## TL;DR
 This is a position paper: the authors argue that any RL system that still obtains evaluative reward signals after deployment and whose environmental complexity exceeds the agent's representation/computational capacity is essentially a Continual Reinforcement Learning (CRL) problem. It advocates for abandoning the "train-then-fix" paradigm in favor of allowing agents to continuously update policies during deployment.

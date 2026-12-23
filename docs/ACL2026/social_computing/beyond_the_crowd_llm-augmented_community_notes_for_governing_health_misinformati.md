@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a6bab63307e4274
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Crowd: LLM-Augmented Community Notes for Governing Health Misinformation
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.11423](https://arxiv.org/abs/2510.11423)  
 **Code**: https://github.com/jiayingwu19/CrowdNotesPlus (Available)  
 **Area**: Social Computing / Health Misinformation Governance / LLM Applications  
-**Keywords**: Community Notes, Misinformation Governance, Retrieval Augmentation, Hierarchical Evaluation, LLM-as-judge
+**Keywords**: Community Notes, Misinformation Governance, Retrieval Augmentation, Hierarchical Evaluation, LLM-as-judge  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/](https://en.papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/)  
 
 ## TL;DR
 The authors perform an empirical analysis of 30.8K health-related Community Notes from X, revealing systematic slow-response issues: a median delay of 17.6 hours for the first helpful verdict and 87.9% of notes remaining unrated. They propose the CrowdNotes+ framework, utilizing (1) **Evidence Augmentation** and (2) **Utility-Guided Automation** modes for LLM-generated notes, paired with a "Relevance → Correctness → Helpfulness" three-stage evaluation. 15 LLMs on the new HealthNotes benchmark significantly outperform the 73.19% helpfulness of human notes (with the o3 model reaching 81.15%).

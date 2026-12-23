@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bcb205008305af7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/bvinet_unlocking_blind_video_inpainting_with_zero_annotations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/bvinet_unlocking_blind_video_inpainting_with_zero_annotations/) for clean math rendering, diagrams, and cross-venue search.
+
 # BVINet: Unlocking Blind Video Inpainting with Zero Annotations
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.01181](https://arxiv.org/abs/2502.01181)  
 **Code**: N/A  
 **Area**: Image Generation / Video Restoration
-**Keywords**: blind video inpainting, mask prediction, wavelet sparse transformer, video completion, consistency loss
+**Keywords**: blind video inpainting, mask prediction, wavelet sparse transformer, video completion, consistency loss  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/bvinet_unlocking_blind_video_inpainting_with_zero_annotations/](https://en.papernotes.org/ICCV2025/image_generation/bvinet_unlocking_blind_video_inpainting_with_zero_annotations/)  
 
 ## TL;DR
 

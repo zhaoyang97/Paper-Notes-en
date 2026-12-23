@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d8f3455148a8175
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Forgery-Aware Lip Representations Without Forgery Priors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_Forgery-Aware_Lip_Representations_Without_Forgery_Priors_CVPR_2026_paper.html)  
 **Code**: Not provided in the original text  
 **Area**: Forgery Detection / Lip Authentication / One-Class Representation Learning  
-**Keywords**: Visual Speaker Authentication, TFG Forgery, No Forgery Priors, Asymmetric Contrastive Learning, Gaussian Distribution Matching
+**Keywords**: Visual Speaker Authentication, TFG Forgery, No Forgery Priors, Asymmetric Contrastive Learning, Gaussian Distribution Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/](https://en.papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/)  
 
 ## TL;DR
 To address the vulnerability of speaker authentication systems to personalized Talking Face Generation (TFG) forgeries, this paper proposes a detector **trained solely on real videos without relying on any forgery samples**. By combining mixed-fake lip generation, asymmetric contrastive learning, and Gaussian regularization, the real lip motion features are compressed into a compact hypersphere. Anything outside the sphere (forgeries and impostors) is treated as an outlier, reducing the error rate by over 10% against 8 modern forgeries compared to 10 SOTA methods.

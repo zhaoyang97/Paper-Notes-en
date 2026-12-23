@@ -13,12 +13,16 @@ tags:
 content_hash: 306c96bfeeb772c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2611.34954](https://arxiv.org/abs/2611.34954)  
 **Area**: Model Compression  
 **Keywords**: KV cache, cache eviction, tool schemas, conformal risk control  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/](https://en.papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/)  
 
 ## TL;DR
 

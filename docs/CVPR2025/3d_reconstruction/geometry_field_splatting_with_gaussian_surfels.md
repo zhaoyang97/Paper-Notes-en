@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f36ba77e62cd6616
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry Field Splatting with Gaussian Surfels
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17067](https://arxiv.org/abs/2411.17067)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Surfel, Geometry Field, Surface Reconstruction, Differentiable Rendering, Novel View Synthesis
+**Keywords**: Gaussian Surfel, Geometry Field, Surface Reconstruction, Differentiable Rendering, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/](https://en.papernotes.org/CVPR2025/3d_reconstruction/geometry_field_splatting_with_gaussian_surfels/)  
 
 ## TL;DR
 This paper introduces the Geometry Field theory into the Gaussian Surfel framework, deriving an efficient and near-exact differentiable rendering algorithm for opaque surface reconstruction. It simultaneously resolves the loss discontinuity issue when surfels aggregate and employs a latent representation based on reflection vectors to better handle specular surfaces.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94d5ef2740d29b3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/) for clean math rendering, diagrams, and cross-venue search.
+
 # BHCast: Unlocking Black Hole Plasma Dynamics from a Single Blurry Image with Long-Term Forecasting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26777](https://arxiv.org/abs/2603.26777)  
 **Code**: None  
 **Area**: Image Restoration/Scientific Imaging  
-**Keywords**: Black Hole Imaging, Super-resolution, Long-term Time Series Forecasting, Physical Inference, Dynamics Modeling
+**Keywords**: Black Hole Imaging, Super-resolution, Long-term Time Series Forecasting, Physical Inference, Dynamics Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/](https://en.papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/)  
 
 ## TL;DR
 Starting from a single blurry EHT black hole image, BHCast performs super-resolution and long-term autoregressive prediction (stable for 100 steps) via a U-Net dynamics surrogate model. Physical features (rotation speed, pitch angle, etc.) are extracted from the predicted plasma dynamics, and black hole spin and inclination are inferred using XGBoost, demonstrating effectiveness on real M87* observational images.

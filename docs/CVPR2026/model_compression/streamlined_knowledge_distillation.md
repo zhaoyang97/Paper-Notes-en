@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cff23092817f6416
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/streamlined_knowledge_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/streamlined_knowledge_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streamlined Knowledge Distillation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Streamlined_Knowledge_Distillation_CVPR_2026_paper.html)  
 **Code**: https://github.com/HyunJunSik/StreamLined  
 **Area**: Model Compression / Knowledge Distillation  
-**Keywords**: logit distillation, directional relations, Gram matrix, Mahalanobis distance, covariance whitening
+**Keywords**: logit distillation, directional relations, Gram matrix, Mahalanobis distance, covariance whitening  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/streamlined_knowledge_distillation/](https://en.papernotes.org/CVPR2026/model_compression/streamlined_knowledge_distillation/)  
 
 ## TL;DR
 This paper points out that the increasing complexity of recent logit distillation (stacking multiple knowledge alignments and relationship modeling) leads to redundant objectives and improper losses. It proposes a minimalist approach, SKD, which transfers only two types of knowledge: "instance-level" semantics via KL divergence and "direction-level" relations via the Gram matrix of normalized logits. For the latter, a Mahalanobis distance loss stabilized by Tikhonov regularization and Cholesky decomposition is designed (provably equivalent to the L2 norm in a covariance-whitened space). SKD not only outperforms all logit distillation methods but also exceeds feature distillation on CIFAR-100/ImageNet/COCO, while being the fastest to train.

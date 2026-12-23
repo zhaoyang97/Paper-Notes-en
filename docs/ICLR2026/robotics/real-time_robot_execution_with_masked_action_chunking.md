@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e2d392aeae8a3539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Robot Execution with Masked Action Chunking
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20130](https://arxiv.org/abs/2601.20130)  
 **Code**: [Project Page](https://remac-robot.github.io)  
 **Area**: Robot Learning  
-**Keywords**: Real-time Execution, Action Chunking, Asynchronous Inference, VLA, Flow Matching, LoRA
+**Keywords**: Real-time Execution, Action Chunking, Asynchronous Inference, VLA, Flow Matching, LoRA  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/](https://en.papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/)  
 
 ## TL;DR
 

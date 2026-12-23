@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89a8a063dc1c4cc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuronTune: Towards Self-Guided Spurious Bias Mitigation
 
 **Conference**: ICML2025  
 **arXiv**: [2505.24048](https://arxiv.org/abs/2505.24048)  
 **Code**: [GitHub](https://github.com/gtzheng/NeuronTune)  
 **Area**: Robustness / Debiasing  
-**Keywords**: Spurious Correlation, Bias Mitigation, Neuron Pruning, Last-layer Retraining, Worst-group Accuracy
+**Keywords**: Spurious Correlation, Bias Mitigation, Neuron Pruning, Last-layer Retraining, Worst-group Accuracy  
+**Web**: [https://en.papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/](https://en.papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/)  
 
 ## TL;DR
 

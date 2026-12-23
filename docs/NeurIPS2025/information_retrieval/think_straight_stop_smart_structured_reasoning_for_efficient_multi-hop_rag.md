@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09292b62847c4954
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/think_straight_stop_smart_structured_reasoning_for_efficient_multi-hop_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/think_straight_stop_smart_structured_reasoning_for_efficient_multi-hop_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Straight, Stop Smart: Structured Reasoning for Efficient Multi-Hop RAG
 
 **Conference**: NeurIPS 2025 Workshop
 **arXiv**: [2510.19171](https://arxiv.org/abs/2510.19171)  
 **Code**: None  
 **Area**: NLP / Retrieval-Augmented Generation
-**Keywords**: Multi-hop RAG, structured reasoning, template caching, termination control, inference efficiency
+**Keywords**: Multi-hop RAG, structured reasoning, template caching, termination control, inference efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/think_straight_stop_smart_structured_reasoning_for_efficient_multi-hop_rag/](https://en.papernotes.org/NeurIPS2025/information_retrieval/think_straight_stop_smart_structured_reasoning_for_efficient_multi-hop_rag/)  
 
 ## TL;DR
 

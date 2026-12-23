@@ -13,12 +13,16 @@ tags:
   - "Inference-Time Parallel Scaling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/diffratio_training_one-step_diffusion_models_without_teacher_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/diffratio_training_one-step_diffusion_models_without_teacher_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffRatio: Training One-Step Diffusion Models Without Teacher Supervision
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2502.08005](https://arxiv.org/abs/2502.08005)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, One-Step Generation, Density Ratio Estimation, Variational Score Distillation, Inference-Time Parallel Scaling
+**Keywords**: Diffusion Models, One-Step Generation, Density Ratio Estimation, Variational Score Distillation, Inference-Time Parallel Scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/diffratio_training_one-step_diffusion_models_without_teacher_supervision/](https://en.papernotes.org/NeurIPS2026/image_generation/diffratio_training_one-step_diffusion_models_without_teacher_supervision/)  
 
 ## TL;DR
 DiffRatio eliminates the dual-score estimation bias in traditional score-based distillation by directly estimating the score difference between student and data distributions via the gradient of a learned time-conditioned log density ratio, achieving SOTA teacher-free one-step generation on CIFAR-10 and ImageNet alongside test-time parallel importance resampling.

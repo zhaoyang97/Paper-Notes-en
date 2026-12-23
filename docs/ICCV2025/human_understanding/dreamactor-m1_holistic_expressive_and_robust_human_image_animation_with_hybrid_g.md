@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e2771ce3b3241f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamActor-M1: Holistic, Expressive and Robust Human Image Animation with Hybrid Guidance
 
 **Conference**: ICCV 2025  
 **arXiv**: [2504.01724](https://arxiv.org/abs/2504.01724)  
 **Code**: None (Project page: [https://grisoon.github.io/DreamActor-M1/](https://grisoon.github.io/DreamActor-M1/))  
 **Area**: Human Understanding  
-**Keywords**: Human Animation, Diffusion Transformer, Hybrid Control Signals, Multi-scale Adaptation, Long-term Consistency
+**Keywords**: Human Animation, Diffusion Transformer, Hybrid Control Signals, Multi-scale Adaptation, Long-term Consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/](https://en.papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/)  
 
 ## TL;DR
 DreamActor-M1 proposes a human image animation framework based on the DiT architecture, achieving fine-grained facial and body control through hybrid control signals comprising implicit facial representations, 3D head spheres, and 3D body skeletons. Combined with complementary appearance guidance and a progressive training strategy, the framework supports multi-scale generation ranging from portrait to full-body.

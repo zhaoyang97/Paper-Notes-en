@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: fd971e27ea877b7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # INSIGHT Bench: Towards Grounded IN-SItu Guidance for Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_INSIGHT_Bench_Towards_Grounded_IN-SItu_Guidance_for_Robotic_ManipulaTion_CVPR_2026_paper.html)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Robotic manipulation, VLA, in-situ guidance, benchmark, physical constraints
+**Keywords**: Robotic manipulation, VLA, in-situ guidance, benchmark, physical constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/](https://en.papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/)  
 
 ## TL;DR
 Addressing the gap where current VLA models follow external language instructions but fail to understand in-situ symbols like "PUSH/PULL/Arrows/Squeeze" printed on objects, this paper proposes INSIGHT Bench—a robotic manipulation benchmark that programmatically binds in-situ visual guidance with physical constraints. It features a five-category guidance taxonomy, a scalable automated data generation pipeline, and a dataset of 14,076 trajectories, revealing that π0, GR00T N1.5, and SmolVLA generally fail to stably ground such in-situ guidance.

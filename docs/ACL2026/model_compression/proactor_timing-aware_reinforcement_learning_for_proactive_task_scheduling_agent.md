@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d00294081780837
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/proactor_timing-aware_reinforcement_learning_for_proactive_task_scheduling_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/proactor_timing-aware_reinforcement_learning_for_proactive_task_scheduling_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents
 
 **Conference**: ACL2026  
 **arXiv**: [2605.24900](https://arxiv.org/abs/2605.24900)  
 **Code**: Planned for open source, no explicit URL provided for cache  
 **Area**: LLM Agent / Reinforcement Learning  
-**Keywords**: Proactive Agent, Task Scheduling, Timing-Aware RL, GRPO, RULER Reward
+**Keywords**: Proactive Agent, Task Scheduling, Timing-Aware RL, GRPO, RULER Reward  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/proactor_timing-aware_reinforcement_learning_for_proactive_task_scheduling_agent/](https://en.papernotes.org/ACL2026/model_compression/proactor_timing-aware_reinforcement_learning_for_proactive_task_scheduling_agent/)  
 
 ## TL;DR
 ProActor advances conversational task scheduling from "reacting to explicit user instructions" to "proactively triggering actions at appropriate timings." Through automated reference action annotation, proactiveness metrics, turn-level GRPO, and the ART-F efficient training framework, the 4-bit Qwen2.5-14B-ProActor-Q4 achieves a top PRI of 0.7293 on ABCD+, significantly enhancing proactive timing while maintaining action consistency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee0370824340a90f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/instruction_tuning_of_large_language_models_for_tabular_data_generation-in_one_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/instruction_tuning_of_large_language_models_for_tabular_data_generation-in_one_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction Tuning of Large Language Models for Tabular Data Generation—in One Day
 
 **Conference**: ICML 2025  
 **arXiv**: [2511.23220](https://arxiv.org/abs/2511.23220)  
 **Code**: None  
 **Area**: LLM Alignment / Tabular Data Generation  
-**Keywords**: Instruction Tuning, Tabular Data Generation, LLM, Data-Efficient Fine-Tuning, Synthetic Data
+**Keywords**: Instruction Tuning, Tabular Data Generation, LLM, Data-Efficient Fine-Tuning, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/instruction_tuning_of_large_language_models_for_tabular_data_generation-in_one_d/](https://en.papernotes.org/ICML2025/llm_alignment/instruction_tuning_of_large_language_models_for_tabular_data_generation-in_one_d/)  
 
 ## TL;DR
 

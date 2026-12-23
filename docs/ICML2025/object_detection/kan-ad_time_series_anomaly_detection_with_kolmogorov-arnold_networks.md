@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75e9f2fa38516e69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.00278](https://arxiv.org/abs/2411.00278)  
 **Code**: None  
 **Area**: Time Series  
-**Keywords**: Time Series Anomaly Detection, KAN, Kolmogorov-Arnold Networks, B-spline, Fourier Expansion
+**Keywords**: Time Series Anomaly Detection, KAN, Kolmogorov-Arnold Networks, B-spline, Fourier Expansion  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/](https://en.papernotes.org/ICML2025/object_detection/kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/)  
 
 ## TL;DR
 KAN-AD reformulates time series anomaly detection as approximating sequences using smooth univariate functions. By replacing B-splines in KAN with truncated Fourier expansion to avoid local perturbation sensitivity, it improves detection accuracy by an average of 15% across four benchmarks with fewer than 1000 parameters.

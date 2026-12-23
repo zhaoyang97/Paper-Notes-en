@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8977010b3c131765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Threshold Differential Attention: Sink-free, Ultra-sparse, and Non-dispersive Long-context Attention
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.12145](https://arxiv.org/abs/2601.12145)  
 **Code**: https://github.com/snap-research/TDA  
 **Area**: LLM Efficiency  
-**Keywords**: Attention Mechanism, Long Context, Sparse Attention, Differential Attention, Extreme Value Theory
+**Keywords**: Attention Mechanism, Long Context, Sparse Attention, Differential Attention, Extreme Value Theory  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/](https://en.papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/)  
 
 ## TL;DR
 TDA achieves sink-free, 99% precise sparsity, and competitive performance in long-context Transformer attention by combining length-adaptive thresholds with differential inhibitory views.

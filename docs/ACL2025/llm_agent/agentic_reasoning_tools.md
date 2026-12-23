@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 10c62eb88e86216c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Reasoning: A Streamlined Framework for Enhancing LLM Reasoning with Agentic Tools
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.04644](https://arxiv.org/abs/2502.04644)  
 **Code**: [https://github.com/theworldofagents/Agentic-Reasoning](https://github.com/theworldofagents/Agentic-Reasoning)  
 **Area**: LLM Agent / LLM Reasoning  
-**Keywords**: agentic reasoning, tool-use, mind-map, knowledge graph, web search, DeepSeek-R1
+**Keywords**: agentic reasoning, tool-use, mind-map, knowledge graph, web search, DeepSeek-R1  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/](https://en.papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/)  
 
 ## TL;DR
 Agentic Reasoning proposes a framework that integrates three agent tools—Web search, code execution, and knowledge-graph-based memory (Mind-Map)—into the LLM reasoning process. It improves the accuracy of DeepSeek-R1 on Humanity's Last Exam from 9.4% to 23.8% (+14.4%) and GPQA from 71.5% to 81.2%, approaching the performance level of OpenAI Deep Research.

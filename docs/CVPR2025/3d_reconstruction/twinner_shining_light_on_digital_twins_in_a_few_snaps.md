@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 986d3dc508f065d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/twinner_shining_light_on_digital_twins_in_a_few_snaps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/twinner_shining_light_on_digital_twins_in_a_few_snaps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Twinner: Shining Light on Digital Twins in a Few Snaps
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08382](https://arxiv.org/abs/2503.08382)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Digital Twins, PBR Material Reconstruction, Environmental Illumination Estimation, Large Reconstruction Models, Voxel Grid Representation
+**Keywords**: Digital Twins, PBR Material Reconstruction, Environmental Illumination Estimation, Large Reconstruction Models, Voxel Grid Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/twinner_shining_light_on_digital_twins_in_a_few_snaps/](https://en.papernotes.org/CVPR2025/3d_reconstruction/twinner_shining_light_on_digital_twins_in_a_few_snaps/)  
 
 ## TL;DR
 

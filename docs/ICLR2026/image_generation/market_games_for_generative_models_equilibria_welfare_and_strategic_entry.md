@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab54f2705150c7ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/market_games_for_generative_models_equilibria_welfare_and_strategic_entry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/market_games_for_generative_models_equilibria_welfare_and_strategic_entry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Market Games for Generative Models: Equilibria, Welfare, and Strategic Entry
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17787](https://arxiv.org/abs/2602.17787)  
 **Code**: [GitHub](https://github.com/osu-srml/Generative_Competition)  
 **Area**: Game Theory / Generative Model Markets  
-**Keywords**: Market games, Nash equilibrium, generative model competition, social welfare, strategic entry
+**Keywords**: Market games, Nash equilibrium, generative model competition, social welfare, strategic entry  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/market_games_for_generative_models_equilibria_welfare_and_strategic_entry/](https://en.papernotes.org/ICLR2026/image_generation/market_games_for_generative_models_equilibria_welfare_and_strategic_entry/)  
 
 ## TL;DR
 

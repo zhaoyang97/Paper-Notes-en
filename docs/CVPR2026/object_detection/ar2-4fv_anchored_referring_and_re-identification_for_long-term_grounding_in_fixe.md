@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cc9da45231a588e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/) for clean math rendering, diagrams, and cross-venue search.
+
 # AR²-4FV: Anchored Referring and Re-identification for Long-Term Grounding in Fixed-View Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07758](https://arxiv.org/abs/2603.07758)  
 **Code**: To be confirmed  
 **Area**: Object Detection / Video Understanding / Language-guided Target Localization  
-**Keywords**: Long-term referring, fixed-view video, background anchors, re-entry detection, identity re-identification
+**Keywords**: Long-term referring, fixed-view video, background anchors, re-entry detection, identity re-identification  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/](https://en.papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/)  
 
 ## TL;DR
 

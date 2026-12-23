@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b1676c9a35e02a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/formalizing_and_falsifying_causal_pathways_of_rare_events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/formalizing_and_falsifying_causal_pathways_of_rare_events/) for clean math rendering, diagrams, and cross-venue search.
+
 # Formalizing and Falsifying Causal Pathways of Rare Events
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3b1676c9a35e02a4
 **Code**: None  
 **Area**: Causal Inference / Explainable AI / Root Cause Analysis of Rare Events  
 **Keywords**: Causal Pathways, Rare Events, Explanation Score, Causal Abstraction, Falsifiability  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/formalizing_and_falsifying_causal_pathways_of_rare_events/](https://en.papernotes.org/ICML2026/causal_inference/formalizing_and_falsifying_causal_pathways_of_rare_events/)  
 
 ## TL;DR
 This paper formalizes "verbal causal explanations" of rare events as **causal pathways**—subgraphs composed of binarized events. By defining a **pathway explanation score** to quantify the explanatory power of "root causes + mediation pathways" relative to the target event, the authors establish a falsifiable evaluation framework for causal explanations.

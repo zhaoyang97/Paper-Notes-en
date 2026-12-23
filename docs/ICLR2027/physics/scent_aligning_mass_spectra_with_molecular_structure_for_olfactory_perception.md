@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 461e212951d33957
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 461e212951d33957
 **OpenReview**: [https://openreview.net/forum?id=ADFQP64zux](https://openreview.net/forum?id=ADFQP64zux)  
 **Code**: [https://github.com/Celestezzz/SCENT](https://github.com/Celestezzz/SCENT)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Computational Olfaction, Electron Ionization Mass Spectrometry, Cross-Modal Contrastive Learning, Molecular Representations, Odor Prediction
+**Keywords**: Computational Olfaction, Electron Ionization Mass Spectrometry, Cross-Modal Contrastive Learning, Molecular Representations, Odor Prediction  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/](https://en.papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/)  
 
 ## TL;DR
 SCENT introduces a cross-modal contrastive learning framework that aligns direct electron ionization mass spectrometry (EI-MS) representations with frozen pretrained molecular structure embeddings during training, reaching 89.99% Micro-AUC on GS-LF odor descriptor prediction while requiring only rapid raw mass spectra at inference.

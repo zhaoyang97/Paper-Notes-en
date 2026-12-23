@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03ba1247efa456f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # DBMSolver: A Training-free Diffusion Bridge Sampler for High-Quality Image-to-Image Translation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.05889](https://arxiv.org/abs/2605.05889)  
 **Code**: https://github.com/snumprlab/dbmsolver  
 **Area**: Diffusion Models / Image Generation / Image-to-Image Translation  
-**Keywords**: Diffusion Bridge Models, Training-free Sampler, Exponential Integrator, Semi-linear Structure, High-order ODE Solver
+**Keywords**: Diffusion Bridge Models, Training-free Sampler, Exponential Integrator, Semi-linear Structure, High-order ODE Solver  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/](https://en.papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/)  
 
 ## TL;DR
 Addressing the slow sampling issue of Diffusion Bridge Models (DBM) in image-to-image translation (often requiring dozens or hundreds of network evaluations), DBMSolver requires no network modification or training. By revealing the "semi-linear structure" of Bridge SDEs/ODEs and deriving closed-form solutions using Exponential Integrators (EI), it surpasses previous SOTA results with only 6 steps (NFE). On DIODE, it reduces FID by 53% compared to second-order baselines at 20 NFE.

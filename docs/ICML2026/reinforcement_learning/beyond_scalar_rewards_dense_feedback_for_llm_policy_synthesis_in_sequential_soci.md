@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8f6c06591e35dc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/beyond_scalar_rewards_dense_feedback_for_llm_policy_synthesis_in_sequential_soci/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/beyond_scalar_rewards_dense_feedback_for_llm_policy_synthesis_in_sequential_soci/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Scalar Rewards: Dense Feedback for LLM Policy Synthesis in Sequential Social Dilemmas
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: d8f6c06591e35dc7
 **Code**: https://github.com/vicgalle/llm-policies-social-dilemmas  
 **Area**: Reinforcement Learning  
 **Keywords**: LLM Policy Synthesis, Multi-Agent, Social Dilemmas, Feedback Engineering, Programmatic Policies  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/beyond_scalar_rewards_dense_feedback_for_llm_policy_synthesis_in_sequential_soci/](https://en.papernotes.org/ICML2026/reinforcement_learning/beyond_scalar_rewards_dense_feedback_for_llm_policy_synthesis_in_sequential_soci/)  
 
 ## TL;DR
 

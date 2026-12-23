@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cf08001dbb8887a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegAgent: Exploring Pixel Understanding Capabilities in MLLMs by Imitating Human Annotator Trajectories
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08625](https://arxiv.org/abs/2503.08625)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Interactive segmentation, MLLM annotation agent, Multi-step MDP, Process reward model, Policy improvement
+**Keywords**: Interactive segmentation, MLLM annotation agent, Multi-step MDP, Process reward model, Policy improvement  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/)  
 
 ## TL;DR
 SegAgent models referring expression segmentation as an iterative operation process of a human annotator—the MLLM observes the current mask state and predicts the next click location, according to which the interactive segmentation model updates the mask, obtaining the final segmentation result after multiple steps of iteration. It significantly improves segmentation accuracy in complex scenarios through the StaR+ policy improvement and PRM with tree search.

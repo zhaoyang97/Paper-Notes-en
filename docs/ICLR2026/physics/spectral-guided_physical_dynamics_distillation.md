@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f61bf3fe4353e8b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral-Guided Physical Dynamics Distillation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P6F4MxtOKp](https://openreview.net/forum?id=P6F4MxtOKp)  
 **Area**: Physical Dynamics Modeling / Knowledge Distillation  
-**Keywords**: Physical Dynamics Prediction, Spectral Graph Analysis, Knowledge Distillation, Privileged Information, Spatiotemporal Representation
+**Keywords**: Physical Dynamics Prediction, Spectral Graph Analysis, Knowledge Distillation, Privileged Information, Spatiotemporal Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/](https://en.papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/)  
 
 ## TL;DR
 Addressing the challenge of predicting long-term 3D trajectories of particles given only the initial state, this paper proposes SGDD: using a teacher encoder that observes future trajectories as "privileged information" to adaptively weight key frequency components in a unified spatiotemporal spectral domain, and then distilling this dynamics-rich representation into a student encoder that only sees the initial state, achieving more accurate and stable long-term predictions across multi-scale systems including molecules, proteins, and human motion.

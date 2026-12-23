@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89104831ec8c7bc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpecGuard: Spectral Projection-based Advanced Invisible Watermarking
 
 **Conference**: ICCV2025
 **arXiv**: [2510.07302](https://arxiv.org/abs/2510.07302)  
 **Code**: [https://github.com/SpecGuard](https://github.com/SpecGuard) (available)  
 **Area**: Safety  
-**Keywords**: Invisible Watermarking, Spectral Projection, Wavelet Transform, FFT, Parseval's Theorem
+**Keywords**: Invisible Watermarking, Spectral Projection, Wavelet Transform, FFT, Parseval's Theorem  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/](https://en.papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/)  
 
 ## TL;DR
 SpecGuard embeds watermark information into the spectral domain of high-frequency subbands obtained via wavelet decomposition (approximated through FFT-based spectral projection). The encoder employs a strength factor to enhance robustness, while the decoder applies a learnable threshold derived from Parseval's theorem for bit recovery. The method achieves high image quality (PSNR > 42 dB) alongside comprehensive robustness against distortion, regeneration, and adversarial attacks, surpassing existing SOTA methods.

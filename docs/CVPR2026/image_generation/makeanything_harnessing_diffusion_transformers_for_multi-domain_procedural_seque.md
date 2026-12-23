@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9efeb6046c3b9ea0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/makeanything_harnessing_diffusion_transformers_for_multi-domain_procedural_seque/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/makeanything_harnessing_diffusion_transformers_for_multi-domain_procedural_seque/) for clean math rendering, diagrams, and cross-venue search.
+
 # MakeAnything: Harnessing Diffusion Transformers for Multi-Domain Procedural Sequence Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MakeAnything_Harnessing_Diffusion_Transformers_for_Multi-Domain_Procedural_Sequence_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/showlab/MakeAnything  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Procedural Sequence Generation, Diffusion Transformer, Asymmetric LoRA, Image-Conditioned Generation, Multi-Task
+**Keywords**: Procedural Sequence Generation, Diffusion Transformer, Asymmetric LoRA, Image-Conditioned Generation, Multi-Task  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/makeanything_harnessing_diffusion_transformers_for_multi-domain_procedural_seque/](https://en.papernotes.org/CVPR2026/image_generation/makeanything_harnessing_diffusion_transformers_for_multi-domain_procedural_seque/)  
 
 ## TL;DR
 MakeAnything leverages the in-context capability of Flux (DiT) by arranging multi-frame creative processes (such as drawing, crafting, and cooking) into a grid and fine-tuning with Asymmetric LoRA. This achieves, for the first time, cross-domain "step-by-step tutorial" generation across 21 domains, supporting both text-to-process generation and reconstructing creation steps from a finished image (ReCraft).

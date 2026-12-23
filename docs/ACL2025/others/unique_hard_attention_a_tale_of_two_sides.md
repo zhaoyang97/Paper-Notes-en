@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d6d8de6929ed6774
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/unique_hard_attention_a_tale_of_two_sides/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/unique_hard_attention_a_tale_of_two_sides/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unique Hard Attention: A Tale of Two Sides
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.14615](https://arxiv.org/abs/2503.14615)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: transformer expressivity, unique hard attention, linear temporal logic, formal language, tiebreaking
+**Keywords**: transformer expressivity, unique hard attention, linear temporal logic, formal language, tiebreaking  
+**Web**: [https://en.papernotes.org/ACL2025/others/unique_hard_attention_a_tale_of_two_sides/](https://en.papernotes.org/ACL2025/others/unique_hard_attention_a_tale_of_two_sides/)  
 
 ## TL;DR
 

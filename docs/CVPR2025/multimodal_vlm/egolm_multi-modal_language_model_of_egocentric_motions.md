@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84e56ffe0d9e8e80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoLM: Multi-Modal Language Model of Egocentric Motions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.18127](https://arxiv.org/abs/2409.18127)  
 **Code**: [https://hongfz16.github.io/projects/EgoLM](https://hongfz16.github.io/projects/EgoLM)  
 **Area**: Multimodal VLM  
-**Keywords**: Egocentric motions, sparse sensor tracking, motion-language model, VQ-VAE, multimodal unification
+**Keywords**: Egocentric motions, sparse sensor tracking, motion-language model, VQ-VAE, multimodal unification  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/](https://en.papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/)  
 
 ## TL;DR
 This work proposes a unified multimodal language model framework that integrates egocentric motion tracking (sparse sensors $\rightarrow$ full-body motion) and motion understanding (motion $\rightarrow$ language description). By combining a VQ-VAE motion tokenizer and a GPT-2 backbone, the framework jointly models four modalities (text, motion tokens, sensors, and video). Incorporating egocentric video reduces tracking errors by 10-20mm.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1ad9ac0e27c9dfdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction-Following Pruning for Large Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2501.02086](https://arxiv.org/abs/2501.02086)  
 **Code**: Not open-sourced  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, Dynamic Pruning, Instruction-Aware, Sparsity Predictor, SoftTopK, On-Device Inference
+**Keywords**: Structured Pruning, Dynamic Pruning, Instruction-Aware, Sparsity Predictor, SoftTopK, On-Device Inference  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/](https://en.papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3fcfdd0eee42d41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/skeleton_motion_words_for_unsupervised_skeleton-based_temporal_action_segmentati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/skeleton_motion_words_for_unsupervised_skeleton-based_temporal_action_segmentati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skeleton Motion Words for Unsupervised Skeleton-Based Temporal Action Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.04513](https://arxiv.org/abs/2508.04513)  
 **Code**: [github.com/bachlab/SMQ](https://github.com/bachlab/SMQ)  
 **Area**: Image Segmentation
-**Keywords**: Unsupervised temporal action segmentation, skeleton sequences, motion quantization, temporal autoencoder, motion words
+**Keywords**: Unsupervised temporal action segmentation, skeleton sequences, motion quantization, temporal autoencoder, motion words  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/skeleton_motion_words_for_unsupervised_skeleton-based_temporal_action_segmentati/](https://en.papernotes.org/ICCV2025/segmentation/skeleton_motion_words_for_unsupervised_skeleton-based_temporal_action_segmentati/)  
 
 ## TL;DR
 

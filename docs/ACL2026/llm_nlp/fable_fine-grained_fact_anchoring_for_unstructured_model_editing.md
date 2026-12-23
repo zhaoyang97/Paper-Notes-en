@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2740b31585003210
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FABLE: Fine-grained Fact Anchoring for Unstructured Model Editing
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.12559](https://arxiv.org/abs/2604.12559)  
 **Code**: [https://github.com/caskcsg/FABLE](https://github.com/caskcsg/FABLE)  
 **Area**: LLM (Other)  
-**Keywords**: Model Editing, Unstructured Knowledge, Fine-grained Fact Injection, Hierarchical Key-Value Storage, UnFine Benchmark
+**Keywords**: Model Editing, Unstructured Knowledge, Fine-grained Fact Injection, Hierarchical Key-Value Storage, UnFine Benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/](https://en.papernotes.org/ACL2026/llm_nlp/fable_fine-grained_fact_anchoring_for_unstructured_model_editing/)  
 
 ## TL;DR
 This paper identifies that existing unstructured model editing methods, while capable of holistic recall of edited text, fail to provide access to fine-grained facts. It proposes the FABLE framework, which uses a two-stage hierarchical strategy to anchor fine-grained facts in shallow layers and integrate holistic narratives in deep layers, and constructs the UnFine diagnostic benchmark for systematic evaluation.

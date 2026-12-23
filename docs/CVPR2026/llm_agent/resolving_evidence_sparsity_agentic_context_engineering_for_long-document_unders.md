@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a866f8328fc16513
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resolving Evidence Sparsity: Agentic Context Engineering for Long-Document Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Resolving_Evidence_Sparsity_Agentic_Context_Engineering_for_Long_Document_Understanding_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Agent / Multimodal VLM / Document Understanding  
-**Keywords**: Long-document understanding, Multi-agent, Context Engineering, Evidence Sparsity, Training-free
+**Keywords**: Long-document understanding, Multi-agent, Context Engineering, Evidence Sparsity, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders/](https://en.papernotes.org/CVPR2026/llm_agent/resolving_evidence_sparsity_agentic_context_engineering_for_long-document_unders/)  
 
 ## TL;DR
 Addressing the pain points of "sparse and scattered key evidence" and "redundant context interference" in long-document QA, this paper proposes SLEUTH, a training-free multi-agent framework. It utilizes a coarse-to-fine pipeline of "Retrieval → Clue Mining + Visual Screening → Difficulty Assessment → Decision" to distill noisy top-K retrieved pages into concise, evidence-dense multimodal contexts, achieving SOTA performance across four long-document benchmarks in a model-agnostic manner.

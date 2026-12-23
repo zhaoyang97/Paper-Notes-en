@@ -14,13 +14,17 @@ content_hash: cbdfc111c51e5f31
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.32039](https://arxiv.org/abs/2610.32039)  
 **OpenReview**: [https://openreview.net/forum?id=1gOKz5MrW4](https://openreview.net/forum?id=1gOKz5MrW4)  
 **Area**: Self-Supervised Learning  
-**Keywords**: supervised contrastive learning, long-tailed recognition, representation geometry, regular simplex, structural balancing
+**Keywords**: supervised contrastive learning, long-tailed recognition, representation geometry, regular simplex, structural balancing  
+**Web**: [https://en.papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/](https://en.papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/)  
 
 ## TL;DR
 This paper develops a theoretical framework for analyzing representation geometry in supervised contrastive learning under long-tailed distributions, proves that neither SCL nor BCL attains a regular simplex at its global minimum, and introduces structural balancing and Fully Balanced Contrastive Learning (FBCL), which provably restores regular simplex optimality and consistently improves long-tailed recognition and transfer learning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c75330430d09a250
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/say_more_with_less_variable-frame-rate_speech_tokenization_via_adaptive_clusteri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/say_more_with_less_variable-frame-rate_speech_tokenization_via_adaptive_clusteri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Say More with Less: Variable-Frame-Rate Speech Tokenization via Adaptive Clustering and Implicit Duration Coding
 
 **Conference**: AAAI 2026  
 **arXiv**: [2509.04685](https://arxiv.org/abs/2509.04685)  
 **Code**: [VARSTok](https://zhengrachel.github.io/VARSTok)  
 **Area**: Audio & Speech  
-**Keywords**: speech tokenization, variable frame rate, density peak clustering, implicit duration coding, speech language model
+**Keywords**: speech tokenization, variable frame rate, density peak clustering, implicit duration coding, speech language model  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/say_more_with_less_variable-frame-rate_speech_tokenization_via_adaptive_clusteri/](https://en.papernotes.org/AAAI2026/audio_speech/say_more_with_less_variable-frame-rate_speech_tokenization_via_adaptive_clusteri/)  
 
 ## TL;DR
 

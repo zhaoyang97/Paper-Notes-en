@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0efc2ba858471c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/computational_biology/g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/computational_biology/g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif/) for clean math rendering, diagrams, and cross-venue search.
+
 # G2PDiffusion: Cross-Species Genotype-to-Phenotype Prediction via Evolutionary Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.04684](https://arxiv.org/abs/2502.04684)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: genotype-to-phenotype, diffusion model, multiple sequence alignment, cross-species, evolutionary biology
+**Keywords**: genotype-to-phenotype, diffusion model, multiple sequence alignment, cross-species, evolutionary biology  
+**Web**: [https://en.papernotes.org/ICCV2025/computational_biology/g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif/](https://en.papernotes.org/ICCV2025/computational_biology/g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif/)  
 
 ## TL;DR
 

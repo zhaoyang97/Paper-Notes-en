@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72762d088cdc592b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Diffusion Planners in Offline RL via Reward-Aware Consistency Trajectory Distillation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hRuTBS07C7](https://openreview.net/forum?id=hRuTBS07C7)  
 **Code**: To be confirmed (promised to be open-sourced after acceptance)  
 **Area**: Reinforcement Learning / Diffusion Models / Consistency Distillation  
-**Keywords**: Offline RL, Diffusion Planner, Consistency Trajectory Distillation, Reward Guidance, One-step sampling
+**Keywords**: Offline RL, Diffusion Planner, Consistency Trajectory Distillation, Reward Guidance, One-step sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/](https://en.papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/)  
 
 ## TL;DR
 RACTD integrates reward optimization objectives directly into the consistency trajectory distillation process. Using a pretrained diffusion teacher planner and an independently trained noise-free reward model, it distills a **single-step sampling** student planner. It outperforms the previous SOTA by 9.7% on average in D4RL while being up to 142 times faster in inference than the diffusion teacher.

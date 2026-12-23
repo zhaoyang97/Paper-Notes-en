@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 093494fb7baa8c8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/evogm_learning_to_merge_llms_via_evolutionary_generative_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/evogm_learning_to_merge_llms_via_evolutionary_generative_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoGM: Learning to Merge LLMs via Evolutionary Generative Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29295](https://arxiv.org/abs/2605.29295)  
 **Code**: https://github.com/JiangTao97/evogm (Yes)  
 **Area**: Model Compression / LLM Merging / Evolutionary Search  
-**Keywords**: Model Merging, Task Vectors, Evolutionary Algorithms, Generative Optimization, Cycle Consistency
+**Keywords**: Model Merging, Task Vectors, Evolutionary Algorithms, Generative Optimization, Cycle Consistency  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/evogm_learning_to_merge_llms_via_evolutionary_generative_optimization/](https://en.papernotes.org/ICML2026/image_generation/evogm_learning_to_merge_llms_via_evolutionary_generative_optimization/)  
 
 ## TL;DR
 EvoGM reformulates "searching for task-vector merging coefficients $\bm{\lambda}$" from an evolutionary search with hand-crafted mutation operators into a learnable generative task. It uses a pair of cycle-consistent MLP generators to learn the distribution of high-performance regions from historical winner-loser pairs. By wrapping this in an outer "basis shift" mechanism to refresh the expert pool periodically, EvoGM outperforms the SOTA PSO-Merging by approximately 1.4% on 8 GLUE tasks and significantly leads on unseen tasks using Qwen2.5-1.5B with 10 models.

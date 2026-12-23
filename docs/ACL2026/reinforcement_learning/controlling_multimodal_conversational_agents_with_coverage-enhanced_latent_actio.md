@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 09764abf9fe66cb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/controlling_multimodal_conversational_agents_with_coverage-enhanced_latent_actio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/controlling_multimodal_conversational_agents_with_coverage-enhanced_latent_actio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controlling Multimodal Conversational Agents with Coverage-Enhanced Latent Actions
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.07516](https://arxiv.org/abs/2601.07516)  
 **Code**: [GitHub](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/MMLatentAction)  
 **Area**: Reinforcement Learning / Multimodal Dialogue  
-**Keywords**: Latent Actions, Reinforcement Learning, Multimodal Dialogue, Vision-Language Models, Cross-modal Projection
+**Keywords**: Latent Actions, Reinforcement Learning, Multimodal Dialogue, Vision-Language Models, Cross-modal Projection  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/controlling_multimodal_conversational_agents_with_coverage-enhanced_latent_actio/](https://en.papernotes.org/ACL2026/reinforcement_learning/controlling_multimodal_conversational_agents_with_coverage-enhanced_latent_actio/)  
 
 ## TL;DR
 

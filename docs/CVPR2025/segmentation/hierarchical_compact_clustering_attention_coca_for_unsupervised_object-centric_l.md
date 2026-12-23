@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c595031674b68338
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/hierarchical_compact_clustering_attention_coca_for_unsupervised_object-centric_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/hierarchical_compact_clustering_attention_coca_for_unsupervised_object-centric_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Compact Clustering Attention (COCA) for Unsupervised Object-Centric Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.02071](https://arxiv.org/abs/2505.02071)  
 **Code**: None  
 **Area**: Segmentation / Unsupervised Learning  
-**Keywords**: Unsupervised Object Discovery, Object-Centric Learning, Hierarchical Clustering, Compactness, Slot Attention
+**Keywords**: Unsupervised Object Discovery, Object-Centric Learning, Hierarchical Clustering, Compactness, Slot Attention  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/hierarchical_compact_clustering_attention_coca_for_unsupervised_object-centric_l/](https://en.papernotes.org/CVPR2025/segmentation/hierarchical_compact_clustering_attention_coca_for_unsupervised_object-centric_l/)  
 
 ## TL;DR
 

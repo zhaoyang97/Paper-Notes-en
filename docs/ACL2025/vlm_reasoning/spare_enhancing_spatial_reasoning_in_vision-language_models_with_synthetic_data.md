@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f22e7f9c7812333
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/spare_enhancing_spatial_reasoning_in_vision-language_models_with_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/spare_enhancing_spatial_reasoning_in_vision-language_models_with_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaRE: Enhancing Spatial Reasoning in Vision-Language Models with Synthetic Data
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.20648](https://arxiv.org/abs/2504.20648)  
 **Code**: None  
 **Area**: Multimodal VLM / Spatial Reasoning  
-**Keywords**: Spatial Reasoning, Synthetic Data, Ultra-detailed Descriptions, Visual Question Answering, VLM Fine-tuning
+**Keywords**: Spatial Reasoning, Synthetic Data, Ultra-detailed Descriptions, Visual Question Answering, VLM Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/spare_enhancing_spatial_reasoning_in_vision-language_models_with_synthetic_data/](https://en.papernotes.org/ACL2025/vlm_reasoning/spare_enhancing_spatial_reasoning_in_vision-language_models_with_synthetic_data/)  
 
 ## TL;DR
 

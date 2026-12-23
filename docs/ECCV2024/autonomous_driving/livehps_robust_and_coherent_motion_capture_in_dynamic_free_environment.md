@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e32e7e8e58de467
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/livehps_robust_and_coherent_motion_capture_in_dynamic_free_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/livehps_robust_and_coherent_motion_capture_in_dynamic_free_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveHPS++: Robust and Coherent Motion Capture in Dynamic Free Environment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.09833](https://arxiv.org/abs/2407.09833)  
 **Code**: [Yes (Project Page)](https://4dvlab.github.io/project_page/LiveHPS2.html)  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR Motion Capture, Noise Robustness, Motion Coherence, SMPL, Kinematic Optimization
+**Keywords**: LiDAR Motion Capture, Noise Robustness, Motion Coherence, SMPL, Kinematic Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/livehps_robust_and_coherent_motion_capture_in_dynamic_free_environment/](https://en.papernotes.org/ECCV2024/autonomous_driving/livehps_robust_and_coherent_motion_capture_in_dynamic_free_environment/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2b2fd3812598092
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deblur e-NeRF: NeRF from Motion-Blurred Events under High-speed or Low-light Conditions
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.17988](https://arxiv.org/abs/2409.17988)  
 **Code**: [https://github.com/wengflow/deblur-e-nerf](https://github.com/wengflow/deblur-e-nerf)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Event camera, NeRF, motion blur, pixel bandwidth model, low light
+**Keywords**: Event camera, NeRF, motion blur, pixel bandwidth model, low light  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/](https://en.papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/)  
 
 ## TL;DR
 

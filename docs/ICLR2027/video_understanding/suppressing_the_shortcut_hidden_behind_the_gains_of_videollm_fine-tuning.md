@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: d380a9eafde7be82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Suppressing the Shortcut Hidden Behind the Gains of VideoLLM Fine-Tuning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.25776](https://arxiv.org/abs/2611.25776)  
 **Code**: [https://github.com/Youngwoo-git/VETO](https://github.com/Youngwoo-git/VETO)  
 **Area**: Video Understanding  
-**Keywords**: VideoLLM fine-tuning, shortcut suppression, orthogonal projection, LoRA, out-of-distribution generalization
+**Keywords**: VideoLLM fine-tuning, shortcut suppression, orthogonal projection, LoRA, out-of-distribution generalization  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning/](https://en.papernotes.org/ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning/)  
 
 ## TL;DR
 To stop Video Large Language Models (VideoLLMs) from silently acquiring video-bypassing textual shortcuts during supervised fine-tuning (SFT), this paper introduces VETO, which calibrates the base model's text-only activation subspace and projects every LoRA update onto its orthogonal complement, suppressing shortcuts at 1.06x SFT cost while matching in-distribution accuracy and beating SFT on all six unseen shifted benchmarks.

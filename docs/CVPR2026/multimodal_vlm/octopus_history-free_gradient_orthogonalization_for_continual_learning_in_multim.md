@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01ffa71489c9394b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/octopus_history-free_gradient_orthogonalization_for_continual_learning_in_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/octopus_history-free_gradient_orthogonalization_for_continual_learning_in_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Octopus_History-Free_Gradient_Orthogonalization_for_Continual_Learning_in_Multimodal_Large_CVPR_2026_paper.html)  
 **Code**: https://fxmangd26.github.io/Octopus/ (Project Page)  
 **Area**: Multimodal VLM / Continual Learning / MLLM Fine-tuning  
-**Keywords**: Continual Learning, Multimodal Large Language Models, Gradient Orthogonalization, History-Free, Two-stage Fine-tuning
+**Keywords**: Continual Learning, Multimodal Large Language Models, Gradient Orthogonalization, History-Free, Two-stage Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/octopus_history-free_gradient_orthogonalization_for_continual_learning_in_multim/](https://en.papernotes.org/CVPR2026/multimodal_vlm/octopus_history-free_gradient_orthogonalization_for_continual_learning_in_multim/)  
 
 ## TL;DR
 Addressing the challenge of preventing catastrophic forgetting without storing historical data in Multimodal Large Language Models (MLLMs), Octopus demonstrates that gradient orthogonalization is more critical than parameter orthogonalization. It proposes History-Free Gradient Orthogonalization (HiFGO), which utilizes only historical weights (no historical data), combined with a two-stage fine-tuning strategy (free adaptation followed by constrained refinement). On the UCIT benchmark, it outperforms the previous SOTA by 2.14% in Avg and 6.82% in Last accuracy.

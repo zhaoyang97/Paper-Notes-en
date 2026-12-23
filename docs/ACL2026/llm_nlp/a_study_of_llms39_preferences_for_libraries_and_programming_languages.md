@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4fb979739b9256b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/a_study_of_llms39_preferences_for_libraries_and_programming_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/a_study_of_llms39_preferences_for_libraries_and_programming_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Study of LLMs' Preferences for Libraries and Programming Languages
 
 **Conference**: ACL 2026 (Findings)  
 **arXiv**: [2503.17181](https://arxiv.org/abs/2503.17181)  
 **Code**: [GitHub](https://github.com/itsluketwist/llm-code-bias)  
 **Area**: LLM/NLP  
-**Keywords**: Code generation preferences, library choice bias, programming language preference, LLM behavior analysis, technical diversity
+**Keywords**: Code generation preferences, library choice bias, programming language preference, LLM behavior analysis, technical diversity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/a_study_of_llms39_preferences_for_libraries_and_programming_languages/](https://en.papernotes.org/ACL2026/llm_nlp/a_study_of_llms39_preferences_for_libraries_and_programming_languages/)  
 
 ## TL;DR
 

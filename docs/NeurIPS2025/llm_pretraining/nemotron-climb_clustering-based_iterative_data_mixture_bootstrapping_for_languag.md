@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64d6ecb038e25a9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/nemotron-climb_clustering-based_iterative_data_mixture_bootstrapping_for_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/nemotron-climb_clustering-based_iterative_data_mixture_bootstrapping_for_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nemotron-CLIMB: CLustering-based Iterative Data Mixture Bootstrapping for Language Model Pre-training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.13161](https://arxiv.org/abs/2504.13161)  
 **Code**: [Data available](https://huggingface.co/nvidia/Nemotron-ClimbMix)  
 **Area**: LLM Pre-training
-**Keywords**: data mixture, pre-training, clustering, iterative optimization, LLM
+**Keywords**: data mixture, pre-training, clustering, iterative optimization, LLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/nemotron-climb_clustering-based_iterative_data_mixture_bootstrapping_for_languag/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/nemotron-climb_clustering-based_iterative_data_mixture_bootstrapping_for_languag/)  
 
 ## TL;DR
 

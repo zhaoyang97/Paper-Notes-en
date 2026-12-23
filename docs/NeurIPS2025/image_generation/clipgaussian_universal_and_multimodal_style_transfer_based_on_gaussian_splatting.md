@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 923df5f14e113a49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/clipgaussian_universal_and_multimodal_style_transfer_based_on_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/clipgaussian_universal_and_multimodal_style_transfer_based_on_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIPGaussian: Universal and Multimodal Style Transfer Based on Gaussian Splatting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22854](https://arxiv.org/abs/2505.22854)  
 **Code**: Coming soon (promised in paper)  
 **Area**: Image Generation  
-**Keywords**: Gaussian Splatting, style transfer, CLIP, multi-modal, 3D/4D
+**Keywords**: Gaussian Splatting, style transfer, CLIP, multi-modal, 3D/4D  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/clipgaussian_universal_and_multimodal_style_transfer_based_on_gaussian_splatting/](https://en.papernotes.org/NeurIPS2025/image_generation/clipgaussian_universal_and_multimodal_style_transfer_based_on_gaussian_splatting/)  
 
 ## TL;DR
 

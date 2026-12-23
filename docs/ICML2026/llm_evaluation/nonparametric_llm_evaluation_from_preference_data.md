@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 996efadc5d059198
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/nonparametric_llm_evaluation_from_preference_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/nonparametric_llm_evaluation_from_preference_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonparametric LLM Evaluation from Preference Data
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 996efadc5d059198
 **Code**: https://github.com/DennisFrauen/NonparametricLLMEval  
 **Area**: LLM Evaluation  
 **Keywords**: Preference Data Ranking, Debiased Machine Learning, Semiparametric Efficiency, Confidence Intervals, Experimental Design  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/nonparametric_llm_evaluation_from_preference_data/](https://en.papernotes.org/ICML2026/llm_evaluation/nonparametric_llm_evaluation_from_preference_data/)  
 
 ## TL;DR
 Addressing the issues where current LLM leaderboards rely on parametric Bradley–Terry models and fail to provide valid confidence intervals under model misspecification or when using black-box ML/LLM-as-a-judge, this paper proposes a nonparametric framework **DMLRank**: it abstracts ranking scores as functionals of context-dependent preference probabilities (GARS), applies Debiased Machine Learning to derive asymptotically efficient estimators with valid confidence intervals, and further provides optimal preference collection strategies under budget constraints.

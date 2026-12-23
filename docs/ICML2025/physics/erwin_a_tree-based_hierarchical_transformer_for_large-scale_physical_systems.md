@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10601f3099c7bc10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/erwin_a_tree-based_hierarchical_transformer_for_large-scale_physical_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/erwin_a_tree-based_hierarchical_transformer_for_large-scale_physical_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Erwin: A Tree-based Hierarchical Transformer for Large-scale Physical Systems
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.17019](https://arxiv.org/abs/2502.17019)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Hierarchical Transformer, Ball Tree, Linear Attention, Large-scale Physical Systems, Multi-scale Modeling
+**Keywords**: Hierarchical Transformer, Ball Tree, Linear Attention, Large-scale Physical Systems, Multi-scale Modeling  
+**Web**: [https://en.papernotes.org/ICML2025/physics/erwin_a_tree-based_hierarchical_transformer_for_large-scale_physical_systems/](https://en.papernotes.org/ICML2025/physics/erwin_a_tree-based_hierarchical_transformer_for_large-scale_physical_systems/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ed51d2b9467392f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Arbitrary Generative Video Interpolation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00578](https://arxiv.org/abs/2510.00578)  
 **Code**: [Project Homepage](https://mcg-nju.github.io/ArbInterp-Web/)  
 **Area**: Video Understanding / Video Generation  
-**Keywords**: Video Frame Interpolation, Generative VFI, RoPE, Temporal Conditioning, Any-length Generation
+**Keywords**: Video Frame Interpolation, Generative VFI, RoPE, Temporal Conditioning, Any-length Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/](https://en.papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/)  
 
 ## TL;DR
 

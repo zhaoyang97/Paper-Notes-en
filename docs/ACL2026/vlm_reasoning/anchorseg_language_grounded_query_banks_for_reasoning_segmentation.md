@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41bdccd81dd5cb59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnchorSeg: Language Grounded Query Banks for Reasoning Segmentation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18562](https://arxiv.org/abs/2604.18562)  
 **Code**: [https://github.com/rui-qian/AnchorSeg](https://github.com/rui-qian/AnchorSeg)  
 **Area**: Reasoning Segmentation / Multimodal VLM  
-**Keywords**: Reasoning Segmentation, Language Grounded Query Banks, Spatial Prior, Token-Mask Consistency, SAM
+**Keywords**: Reasoning Segmentation, Language Grounded Query Banks, Spatial Prior, Token-Mask Consistency, SAM  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/](https://en.papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/)  
 
 ## TL;DR
 

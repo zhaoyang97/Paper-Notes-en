@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c081b7b642e0d2fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # COPO: Causal-Oriented Policy Optimization for Hallucinations of MLLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_COPO_Causal-Oriented_Policy_Optimization_for_Hallucinations_of_MLLMs_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (Original claims "The code will be available at COPO", no actual link provided)  
 **Area**: Multimodal VLM / Hallucination Mitigation / RL Post-training  
-**Keywords**: Multimodal Hallucination, GRPO, Causal Sufficiency and Necessity, Token-level Reward, Spurious Correlation
+**Keywords**: Multimodal Hallucination, GRPO, Causal Sufficiency and Necessity, Token-level Reward, Spurious Correlation  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/](https://en.papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/)  
 
 ## TL;DR
 The authors discovered that MLLMs, when post-trained with GRPO (using only outcome rewards based on final answer correctness), tend to over-focus on image backgrounds, forming spurious "background $\to$ answer" correlations that lead to hallucinations. They propose COPO, which calculates a "causal completeness" reward (sufficiency + necessity) for each reasoning token and injects it into the GRPO advantage function. This forces the model to reward only those tokens that truly determine the answer's correctness, consistently reducing hallucination rates across multiple benchmarks such as CHAIR and POPE.

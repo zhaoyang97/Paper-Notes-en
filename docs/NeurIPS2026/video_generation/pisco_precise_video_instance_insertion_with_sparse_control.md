@@ -14,6 +14,9 @@ tags:
 content_hash: 1487e721411848c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # PISCO: Precise Video Instance Insertion with Sparse Control
 
 **Conference**: NeurIPS2026  
@@ -21,6 +24,7 @@ content_hash: 1487e721411848c0
 **Paper**: [Project page](https://xiangbogaobarry.github.io/PISCO/)  
 **Area**: Video Generation  
 **Keywords**: video instance insertion, sparse keyframe control, temporal masking, depth conditioning, video diffusion model  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/](https://en.papernotes.org/NeurIPS2026/video_generation/pisco_precise_video_instance_insertion_with_sparse_control/)  
 
 ## TL;DR
 

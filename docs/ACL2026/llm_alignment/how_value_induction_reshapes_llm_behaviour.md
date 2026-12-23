@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0c83a6786a1c4a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/how_value_induction_reshapes_llm_behaviour/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/how_value_induction_reshapes_llm_behaviour/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Value Induction Reshapes LLM Behaviour
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.07925](https://arxiv.org/abs/2605.07925)  
 **Code**: To be confirmed  
 **Area**: LLM Alignment / Values / Safety  
-**Keywords**: Value Induction, DPO, Sycophancy, Anthropomorphism, Correlated Values
+**Keywords**: Value Induction, DPO, Sycophancy, Anthropomorphism, Correlated Values  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/how_value_induction_reshapes_llm_behaviour/](https://en.papernotes.org/ACL2026/llm_alignment/how_value_induction_reshapes_llm_behaviour/)  
 
 ## TL;DR
 This paper performs DPO fine-tuning on 8 open-source LLMs (Llama 3 series) across 15 values using value-annotated preference data subsets. It reveals systematic crosstalk between values: inducing one value simultaneously strengthens or suppresses other related/opposing values. While positive values enhance safety, all value inductions increase "anthropomorphism," making outputs more likely to be perceived as sycophantic.

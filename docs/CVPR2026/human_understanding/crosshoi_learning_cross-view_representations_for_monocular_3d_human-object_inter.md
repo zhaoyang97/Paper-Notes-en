@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4120a853a96f6ce2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossHOI: Learning Cross-View Representations for Monocular 3D Human-Object Interaction Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_CrossHOI_Learning_Cross-View_Representations_for_Monocular_3D_Human-Object_Interaction_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://github.com/peigeng99/CrossHOI.git  
 **Area**: Human Understanding  
-**Keywords**: Monocular HOI Reconstruction, Human-Object Interaction, Cross-View Features, Contact Estimation, Occlusion
+**Keywords**: Monocular HOI Reconstruction, Human-Object Interaction, Cross-View Features, Contact Estimation, Occlusion  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/](https://en.papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/)  
 
 ## TL;DR
 Starting from a single image, CrossHOI "imagines" the image features from another perspective and uses these generated cross-view features to complement the geometric information of human-object mutual occlusion regions. This simultaneously improves mesh reconstruction accuracy and contact region estimation in monocular 3D human-object interaction (HOI) reconstruction, achieving state-of-the-art (SOTA) results on BEHAVE and InterCap, with particularly significant improvements in occluded scenarios.

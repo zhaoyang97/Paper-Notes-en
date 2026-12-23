@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9be51b2d3fb4c583
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/deja_vu_decoding_repeated_reading_from_eye_movements/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/deja_vu_decoding_repeated_reading_from_eye_movements/) for clean math rendering, diagrams, and cross-venue search.
+
 # Déjà Vu? Decoding Repeated Reading from Eye Movements
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11061](https://arxiv.org/abs/2502.11061)  
 **Code**: None  
 **Area**: NLP Understanding / Cognitive Science  
-**Keywords**: Eye Tracking, Repeated Reading, Reading Behavior Decoding, Cognitive Models, Predictive Modeling
+**Keywords**: Eye Tracking, Repeated Reading, Reading Behavior Decoding, Cognitive Models, Predictive Modeling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/deja_vu_decoding_repeated_reading_from_eye_movements/](https://en.papernotes.org/ACL2025/llm_nlp/deja_vu_decoding_repeated_reading_from_eye_movements/)  
 
 ## TL;DR
 

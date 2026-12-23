@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 2ec6e53ff3fcbaf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond IID: How General Are Tabular Foundation Models, Really?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2ec6e53ff3fcbaf6
 **OpenReview**: [https://openreview.net/forum?id=Mk0ohjszwO](https://openreview.net/forum?id=Mk0ohjszwO)  
 **Code**: [https://tabarena.ai/code](https://tabarena.ai/code)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Tabular Foundation Models, Non-IID Evaluation, Tabular Benchmarking, In-Context Learning, Generalization Limits
+**Keywords**: Tabular Foundation Models, Non-IID Evaluation, Tabular Benchmarking, In-Context Learning, Generalization Limits  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/](https://en.papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/)  
 
 ## TL;DR
 This paper introduces BeyondArena, a unified holistic benchmark comprising 142 curated real-world datasets alongside the DataFoundry framework, systematically probing the true generalization limits of tabular foundation models across IID and non-IID regimes and showing that tuned traditional models still dominate challenging scenarios.

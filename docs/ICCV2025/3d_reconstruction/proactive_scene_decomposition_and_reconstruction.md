@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49ab24eff63dcb2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/proactive_scene_decomposition_and_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/proactive_scene_decomposition_and_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proactive Scene Decomposition and Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.16272](https://arxiv.org/abs/2510.16272)  
 **Code**: N/A  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic SLAM, Scene Decomposition, Human-Object Interaction, Gaussian Splatting, Online Reconstruction
+**Keywords**: Dynamic SLAM, Scene Decomposition, Human-Object Interaction, Gaussian Splatting, Online Reconstruction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/proactive_scene_decomposition_and_reconstruction/](https://en.papernotes.org/ICCV2025/3d_reconstruction/proactive_scene_decomposition_and_reconstruction/)  
 
 ## TL;DR
 

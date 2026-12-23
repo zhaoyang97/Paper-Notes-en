@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 49faed3c8622866c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Machine Unlearning under Retain–Forget Entanglement
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 49faed3c8622866c
 **Code**: Open sourced (link provided in paper)  
 **Area**: Safety  
 **Keywords**: machine unlearning, retain-forget entanglement, augmented Lagrangian, gradient projection, Wasserstein-2 distance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/](https://en.papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/)  
 
 ## TL;DR
 To address the "collateral damage" to related samples caused by semantic entanglement between the forget and retain sets, a two-stage optimization framework is proposed: the first stage uses an augmented Lagrangian method for aggressive unlearning and locking irrelevant retain samples, while the second stage employs gradient projection regularized by Wasserstein-2 distance to restore the accuracy of semantically adjacent retain samples while preventing unlearning rebound.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b0b51b1b34df0b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/fsbench_a_figure_skating_benchmark_for_advancing_artistic_sports_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/fsbench_a_figure_skating_benchmark_for_advancing_artistic_sports_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSBench: A Figure Skating Benchmark for Advancing Artistic Sports Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.19514](https://arxiv.org/abs/2504.19514)  
 **Code**: None (dataset available)  
 **Area**: Video Understanding  
-**Keywords**: Figure Skating, Sports Understanding Benchmark, Artistic Sports, Multimodal Large Language Models, Action Quality Assessment
+**Keywords**: Figure Skating, Sports Understanding Benchmark, Artistic Sports, Multimodal Large Language Models, Action Quality Assessment  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/fsbench_a_figure_skating_benchmark_for_advancing_artistic_sports_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/fsbench_a_figure_skating_benchmark_for_advancing_artistic_sports_understanding/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 944f13058bc49a8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text to Sketch Generation with Multi-Styles
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04123](https://arxiv.org/abs/2511.04123)  
 **Code**: [GitHub](https://github.com/CMACH508/M3S)  
 **Area**: Image Generation, Style Transfer, Sketch Synthesis
-**Keywords**: Sketch Generation, Multi-Style Synthesis, Diffusion Models, K/V Injection, AdaIN
+**Keywords**: Sketch Generation, Multi-Style Synthesis, Diffusion Models, K/V Injection, AdaIN  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/](https://en.papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/)  
 
 ## TL;DR
 This paper proposes M3S (Multi-Style Sketch Synthesis), a training-free framework that achieves single- and multi-style sketch generation conditioned on text prompts and reference style sketches, via linearly smoothed K/V feature injection, joint AdaIN style tendency control, and style-content disentangled guidance.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 9d6dea9f262a34cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/stofm_a_multi-scale_foundation_model_for_spatial_transcriptomics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/stofm_a_multi-scale_foundation_model_for_spatial_transcriptomics/) for clean math rendering, diagrams, and cross-venue search.
+
 # SToFM: a Multi-scale Foundation Model for Spatial Transcriptomics
 
 - **Conference**: ICML 2025
@@ -16,6 +19,7 @@ content_hash: 9d6dea9f262a34cf
 - **Code**: [GitHub](https://github.com/PharMolix/SToFM)
 - **Area**: Segmentation
 - **Keywords**: Spatial Transcriptomics, Foundation Model, Multi-scale Learning, SE(2) Transformer, Tissue Domain Segmentation
+- **Web**: [https://en.papernotes.org/ICML2025/computational_biology/stofm_a_multi-scale_foundation_model_for_spatial_transcriptomics/](https://en.papernotes.org/ICML2025/computational_biology/stofm_a_multi-scale_foundation_model_for_spatial_transcriptomics/)
 
 ## TL;DR
 

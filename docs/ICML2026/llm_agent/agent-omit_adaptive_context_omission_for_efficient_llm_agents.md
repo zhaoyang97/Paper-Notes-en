@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40113013cb13f4c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent-Omit: Adaptive Context Omission for Efficient LLM Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04284](https://arxiv.org/abs/2602.04284)  
 **Code**: https://github.com/usail-hkust/Agent-Omit (Available)  
 **Area**: LLM Agent / Efficient Inference / Agentic Reinforcement Learning  
-**Keywords**: Context Management, Thought Omission, Observation Omission, GRPO, Dual Sampling
+**Keywords**: Context Management, Thought Omission, Observation Omission, GRPO, Dual Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/](https://en.papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/)  
 
 ## TL;DR
 By quantifying which turn-level thoughts and observations are omittable via Monte-Carlo rollouts, an 8B agent is trained using cold-start SFT and dual-sampling omit-aware GRPO. This agent adaptively skips redundant thoughts and observations, significantly reducing token usage across five benchmarks while maintaining accuracy comparable to seven state-of-the-art frontier models.

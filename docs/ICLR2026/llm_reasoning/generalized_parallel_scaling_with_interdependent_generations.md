@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7ddf5526b66bdc34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Parallel Scaling with Interdependent Generations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7ddf5526b66bdc34
 **Code**: TBD  
 **Area**: LLM Inference / Test-time Scaling  
 **Keywords**: Parallel Sampling, Test-time Scaling, RLVR, Cross-sample Attention, Tensor Perspective  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/](https://en.papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/)  
 
 ## TL;DR
 This paper proposes **Bridge**: treating $N$ parallel sampling trajectories of a single prompt as a unified 3-D tensor rather than independent slices. By performing "cross-sample attention" along the batch axis at each time step, $N$ generations exchange information. Adding only 2.8%–5.1% parameters improves the relative gain of RLVR by up to 39%, with a single training session generalizing to any generation width.

@@ -14,13 +14,17 @@ content_hash: 4f10cdcf7c277e98
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/) for clean math rendering, diagrams, and cross-venue search.
+
 # Muon is Not That Special: Random or Inverted Spectra Work Just as Well
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.11181](https://arxiv.org/abs/2605.11181)  
 **OpenReview**: [https://openreview.net/forum?id=708MZ9pBGw](https://openreview.net/forum?id=708MZ9pBGw)  
 **Area**: Optimization & Theory  
-**Keywords**: spectral optimizers, Muon, non-Euclidean optimization, linear minimization oracle, Schatten quasi-norm
+**Keywords**: spectral optimizers, Muon, non-Euclidean optimization, linear minimization oracle, Schatten quasi-norm  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/](https://en.papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/)  
 
 ## TL;DR
 By introducing Freon (a Schatten quasi-norm optimizer family) and Kaon (an optimizer that replaces singular values with chaotic random noise), this paper refutes the prevailing linear minimization oracle (LMO) geometric explanation of Muon and shows that optimization performance is instead governed by batch gradient alignment, local directional descent potential, and step-size stability.

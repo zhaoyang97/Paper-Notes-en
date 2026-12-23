@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98d13b21efabb613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resonance: Learning to Predict Social-Aware Pedestrian Trajectories as Co-Vibrations
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.02447](https://arxiv.org/abs/2412.02447)  
 **Code**: [https://github.com/cocoon2wong/Re](https://github.com/cocoon2wong/Re)  
 **Area**: Autonomous Driving / Pedestrian Trajectory Prediction
-**Keywords**: pedestrian trajectory prediction, vibration decomposition, resonance interaction, spectral representation, social behavior modeling
+**Keywords**: pedestrian trajectory prediction, vibration decomposition, resonance interaction, spectral representation, social behavior modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/](https://en.papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/)  
 
 ## TL;DR
 This paper proposes the Resonance (Re) model, which decomposes pedestrian trajectory prediction into a superposition of multiple "vibrations"—a linear base, a self-bias, and a resonance-bias. By leveraging spectral similarity between trajectories to simulate "resonance" phenomena in social interactions, the method is validated on ETH-UCY, SDD, NBA, and nuScenes benchmarks.

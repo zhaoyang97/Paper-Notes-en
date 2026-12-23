@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdefe29aae572e5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/oasis_on-demand_hierarchical_event_memory_for_streaming_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/oasis_on-demand_hierarchical_event_memory_for_streaming_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # OASIS: On-Demand Hierarchical Event Memory for Streaming Video Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.17052](https://arxiv.org/abs/2604.17052)  
 **Code**: https://github.com/Solus-sano/OASIS (Available)  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video Reasoning, Hierarchical Event Memory, On-Demand Retrieval, Two-Stage Reasoning, Training-Free
+**Keywords**: Streaming Video Reasoning, Hierarchical Event Memory, On-Demand Retrieval, Two-Stage Reasoning, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/oasis_on-demand_hierarchical_event_memory_for_streaming_video_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/oasis_on-demand_hierarchical_event_memory_for_streaming_video_reasoning/)  
 
 ## TL;DR
 OASIS redefines streaming video reasoning as a "temporal routing" problem. It employs an online-maintained hierarchical event forest as long-term memory, coupled with a two-stage strategy of "coarse reasoning on short context, followed by refined retrieval based on semantic intent when uncertain." Without altering the MLLM or requiring training, it significantly enhances long-range accuracy and compositional reasoning for multiple streaming MLLM backbones while maintaining constant token costs.

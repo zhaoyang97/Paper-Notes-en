@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bb41105f2f1b1b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing CLIP for Open-Vocabulary Dense Perception
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Reconstructing_CLIP_for_Open-Vocabulary_Dense_Perception_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM (Open-Vocabulary Dense Perception / CLIP Self-Distillation)  
-**Keywords**: Open-Vocabulary Dense Perception, CLIP, Self-Distillation, value embedding, Head Selection Gating
+**Keywords**: Open-Vocabulary Dense Perception, CLIP, Self-Distillation, value embedding, Head Selection Gating  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/](https://en.papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/)  
 
 ## TL;DR
 DenseRC addresses the neglected problem of "how to construct high-quality dense features for CLIP." It reveals that the generalized semantics of the cls token actually derive from multi-layer value embeddings, whereas spatial aggregation tends to amplify semantic misalignment. By using multi-layer values as a foundation and employing a lightweight Head Selection Gating (HSG) for re-weighting solely across the head dimension, the authors construct dense representations aligned with global semantics. DenseRC sets new SOTAs on multiple open-vocabulary detection and segmentation benchmarks.

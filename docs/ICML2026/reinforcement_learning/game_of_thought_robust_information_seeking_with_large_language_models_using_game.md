@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2aacc9d0fcdca49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/) for clean math rendering, diagrams, and cross-venue search.
+
 # Game of Thought: Robust Information Seeking with Large Language Models Using Game Theory
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01708](https://arxiv.org/abs/2602.01708)  
 **Code**: None  
 **Area**: LLM Reasoning / Game Theory / Information Seeking  
-**Keywords**: 20 Questions, Nash equilibrium, EFG, subgame search, worst-case optimization
+**Keywords**: 20 Questions, Nash equilibrium, EFG, subgame search, worst-case optimization  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/](https://en.papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/)  
 
 ## TL;DR
 This paper models active information seeking (e.g., 20 Questions, medical diagnosis, troubleshooting) as a two-player zero-sum Extensive-Form Game (EFG) and proposes Game of Thought (GoT). By using depth-limited subgame construction and applying Counterfactual Regret Minimization (CFR) to solve for Nash Equilibrium (NE), GoT generates "randomized questioning strategies." It significantly reduces worst-case interaction rounds across all datasets, with a 15–40% performance gain over UoT in weighted variants.

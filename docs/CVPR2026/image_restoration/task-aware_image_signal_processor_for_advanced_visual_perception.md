@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f725a6d1d5ca297
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Aware Image Signal Processor for Advanced Visual Perception
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Task-Aware_Image_Signal_Processor_for_Advanced_Visual_Perception_CVPR_2026_paper.html)  
 **Code**: https://github.com/CVL-UESTC/TA-ISP  
 **Area**: Image Restoration / ISP / RAW Visual Perception  
-**Keywords**: Task-Aware ISP, RAW-to-RGB, Multi-grain Modulation, Lightweight, Object Detection and Segmentation
+**Keywords**: Task-Aware ISP, RAW-to-RGB, Multi-grain Modulation, Lightweight, Object Detection and Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/](https://en.papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/)  
 
 ## TL;DR
 TA-ISP replaces the RAW→RGB step—traditionally either a heavy network or a few tuned parameters—with predicted sets of global, regional, and pixel-level modulation operators. At the cost of only 3K parameters and sub-27ms latency, it produces image representations optimal for downstream detection and segmentation, achieving superior accuracy while significantly reducing computation and latency across multiple RAW benchmarks.

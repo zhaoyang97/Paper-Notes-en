@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3318a386b0894e59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAD-Gaussians: Bundle Adjusted Deblur Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11831](https://arxiv.org/abs/2403.11831)  
 **Code**: [lingzhezhao/BAD-Gaussians](https://github.com/WU-CVGL/BAD-Gaussians)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Motion Deblurring, Bundle Adjustment, novel view synthesis, Camera Pose Optimization
+**Keywords**: 3D Gaussian Splatting, Motion Deblurring, Bundle Adjustment, novel view synthesis, Camera Pose Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/](https://en.papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/)  
 
 ## TL;DR
 

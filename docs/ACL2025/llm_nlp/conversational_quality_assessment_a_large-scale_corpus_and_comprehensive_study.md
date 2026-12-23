@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 9b7328470d274be7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conversational Quality Assessment: A Large-Scale Corpus and Comprehensive Study
 
 **Conference**: ACL 2025  
 **Area**: NLP Understanding  
-**Keywords**: Dialogue Quality Assessment, Large-Scale Corpus, Multi-Dimensional Evaluation, Dialogue System Evaluation, Human Annotation
+**Keywords**: Dialogue Quality Assessment, Large-Scale Corpus, Multi-Dimensional Evaluation, Dialogue System Evaluation, Human Annotation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/](https://en.papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/)  
 
 ## TL;DR
 This paper constructs a large-scale, multi-dimensional conversational quality assessment corpus covering multiple quality dimensions such as fluency, consistency, informativeness, and engagingness. Based on this corpus, a comprehensive benchmark and analysis of existing conversational evaluation methods are conducted.

@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: 16c5474553c4a45a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # APEx: Distillation of Agent Procedural Experience for Adaptive Deep Research Question Answering
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1105/)  
 **Code**: [https://github.com/J-Ding519/APEx](https://github.com/J-Ding519/APEx)  
 **Area**: LLM Agent  
-**Keywords**: Deep Research Agents, Procedural Experience Distillation, Three-Stage Alternating GRPO, Test-Time Reinforcement Learning, Hierarchical Memory
+**Keywords**: Deep Research Agents, Procedural Experience Distillation, Three-Stage Alternating GRPO, Test-Time Reinforcement Learning, Hierarchical Memory  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/](https://en.papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/)  
 
 ## TL;DR
 APEx establishes a hierarchical experience framework that decouples instance trajectories from category-level procedural skills, optimizing an Executor-Distiller-Planner loop via three-stage alternating GRPO and skill-guided test-time RL to beat closed-source frontiers on deep research benchmarks.

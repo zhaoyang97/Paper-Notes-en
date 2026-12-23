@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: aa93990d1be54d33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Complexity of Querying Description Logic Knowledge Bases under Cost-Based Semantics
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07095](https://arxiv.org/abs/2511.07095)  
 **Code**: None  
 **Area**: Other (Knowledge Representation & Reasoning / Description Logics)
-**Keywords**: Description Logics, Cost-Based Semantics, Inconsistency Tolerance, Ontology-Mediated Query Answering, Computational Complexity
+**Keywords**: Description Logics, Cost-Based Semantics, Inconsistency Tolerance, Ontology-Mediated Query Answering, Computational Complexity  
+**Web**: [https://en.papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/](https://en.papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a78b379be69bb334
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/efficient_and_robust_semantic_image_communication_via_stable_cascade/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/efficient_and_robust_semantic_image_communication_via_stable_cascade/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient and Robust Semantic Image Communication via Stable Cascade
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.17416](https://arxiv.org/abs/2507.17416)  
 **Code**: [GitHub](https://github.com/abilalk02/SC-SIC)  
 **Area**: Semantic Communication / Generative AI  
-**Keywords**: Semantic Communication, Latent Diffusion Models, Stable Cascade, Image Compression, Channel Robustness
+**Keywords**: Semantic Communication, Latent Diffusion Models, Stable Cascade, Image Compression, Channel Robustness  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/efficient_and_robust_semantic_image_communication_via_stable_cascade/](https://en.papernotes.org/ICML2025/segmentation/efficient_and_robust_semantic_image_communication_via_stable_cascade/)  
 
 ## TL;DR
 

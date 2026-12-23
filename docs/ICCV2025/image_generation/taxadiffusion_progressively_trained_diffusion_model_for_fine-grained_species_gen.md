@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49a861895d43d3b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/taxadiffusion_progressively_trained_diffusion_model_for_fine-grained_species_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/taxadiffusion_progressively_trained_diffusion_model_for_fine-grained_species_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaxaDiffusion: Progressively Trained Diffusion Model for Fine-Grained Species Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.01923](https://arxiv.org/abs/2506.01923)  
 **Code**: [Project Page](https://amink8.github.io/TaxaDiffusion/)  
 **Area**: Fine-Grained Image Generation / Diffusion Models
-**Keywords**: Taxonomic guidance, progressive training, fine-grained species generation, knowledge transfer, few-shot generation
+**Keywords**: Taxonomic guidance, progressive training, fine-grained species generation, knowledge transfer, few-shot generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/taxadiffusion_progressively_trained_diffusion_model_for_fine-grained_species_gen/](https://en.papernotes.org/ICCV2025/image_generation/taxadiffusion_progressively_trained_diffusion_model_for_fine-grained_species_gen/)  
 
 ## TL;DR
 TaxaDiffusion leverages the hierarchical structure of biological taxonomy (Kingdom→Phylum→Class→Order→Family→Genus→Species) to progressively train a diffusion model, gradually refining from high-level shared characteristics to species-level subtle distinctions. This approach achieves high-precision fine-grained animal image generation, reducing FID to 31.87 on the FishNet dataset (vs. 43.91 for LoRA), improving BioCLIP alignment score by 37%, and remaining effective for rare species with very few samples (even as few as 1).

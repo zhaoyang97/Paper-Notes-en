@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5cd956f7839a8751
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/mtsa_multi-turn_safety_alignment_for_llms_through_multi-round_red-teaming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/mtsa_multi-turn_safety_alignment_for_llms_through_multi-round_red-teaming/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTSA: Multi-Turn Safety Alignment for LLMs through Multi-Round Red-Teaming
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.17147](https://arxiv.org/abs/2505.17147)  
 **Code**: [GitHub](https://github.com/yuki-younai/MTSA)  
 **Area**: LLM Alignment  
-**Keywords**: LLM Safety, Multi-Turn Dialogue, Red-Teaming, Safety Alignment, Reinforcement Learning, Adversarial Training, Jailbreak Attack
+**Keywords**: LLM Safety, Multi-Turn Dialogue, Red-Teaming, Safety Alignment, Reinforcement Learning, Adversarial Training, Jailbreak Attack  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/mtsa_multi-turn_safety_alignment_for_llms_through_multi-round_red-teaming/](https://en.papernotes.org/ACL2025/llm_alignment/mtsa_multi-turn_safety_alignment_for_llms_through_multi-round_red-teaming/)  
 
 ## TL;DR
 

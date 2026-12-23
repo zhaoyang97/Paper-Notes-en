@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6dc9d1a5dbb7b7a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where's the Liability in the Generative Era? Recovery-Based Black-Box Detection of AI-Generated Content
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.01008](https://arxiv.org/abs/2505.01008)  
 **Code**: [https://github.com/HaoyueBaiZJU/genai-detect](https://github.com/HaoyueBaiZJU/genai-detect)  
 **Area**: Diffusion Models / AI Safety  
-**Keywords**: AI-Generated Content Detection, Black-Box Detection, Diffusion Models, Image Inpainting, Distribution Alignment
+**Keywords**: AI-Generated Content Detection, Black-Box Detection, Diffusion Models, Image Inpainting, Distribution Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/](https://en.papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/)  
 
 ## TL;DR
 

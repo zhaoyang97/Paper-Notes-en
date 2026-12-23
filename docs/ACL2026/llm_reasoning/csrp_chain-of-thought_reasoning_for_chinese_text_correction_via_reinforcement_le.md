@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6e1291bfed5359a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/csrp_chain-of-thought_reasoning_for_chinese_text_correction_via_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/csrp_chain-of-thought_reasoning_for_chinese_text_correction_via_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # CSRP: Chain-of-Thought Reasoning for Chinese Text Correction via Reinforcement Learning with Efficiency-Aware Rewards
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 6e1291bfed5359a5
 **Code**: https://github.com/TW-NLP/ChineseErrorCorrector  
 **Area**: LLM Reasoning / Chinese Text Correction  
 **Keywords**: Chinese Grammar Error Correction, Reinforcement Learning, CoT Distillation, Over-correction Suppression, Efficiency-Aware Reward  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/csrp_chain-of-thought_reasoning_for_chinese_text_correction_via_reinforcement_le/](https://en.papernotes.org/ACL2026/llm_reasoning/csrp_chain-of-thought_reasoning_for_chinese_text_correction_via_reinforcement_le/)  
 
 ## TL;DR
 CSRP employs a three-stage training pipeline—CPT, SFT with CoT rationales, and GRPO with Efficiency-Aware Rewards—to train a Chinese text correction model. It achieves 50.99 $F_{0.5}$ on NACGEC and 59.61 F1 on CSCD, significantly mitigating over-correction issues in LLM-based correction through explicit rewards for editing efficiency.

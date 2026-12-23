@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dab59804fb927bf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/normal-abnormal_guided_generalist_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/normal-abnormal_guided_generalist_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Normal-Abnormal Guided Generalist Anomaly Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00495](https://arxiv.org/abs/2510.00495)  
 **Code**: [GitHub](https://github.com/JasonKyng/NAGL)  
 **Area**: LLM Evaluation
-**Keywords**: generalist anomaly detection, cross-domain transfer, residual learning, normal-abnormal reference, meta-learning
+**Keywords**: generalist anomaly detection, cross-domain transfer, residual learning, normal-abnormal reference, meta-learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/normal-abnormal_guided_generalist_anomaly_detection/](https://en.papernotes.org/NeurIPS2025/object_detection/normal-abnormal_guided_generalist_anomaly_detection/)  
 
 ## TL;DR
 

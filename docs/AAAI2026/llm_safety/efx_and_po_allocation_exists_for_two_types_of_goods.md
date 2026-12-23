@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6ff0cc18c9a3b4c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/) for clean math rendering, diagrams, and cross-venue search.
+
 # EFX and PO Allocation Exists for Two Types of Goods
 
 **Conference**: AAAI2026  
@@ -22,6 +25,7 @@ content_hash: 6ff0cc18c9a3b4c8
 **Code**: None (theoretical work)  
 **Area**: Safety  
 **Keywords**: fair division, EFX, Pareto optimality, indivisible goods, additive valuations  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/](https://en.papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/)  
 
 ## TL;DR
 

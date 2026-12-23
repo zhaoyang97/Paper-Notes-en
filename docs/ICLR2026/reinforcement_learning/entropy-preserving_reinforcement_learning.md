@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0c80787a7c8ebbd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/entropy-preserving_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/entropy-preserving_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy-Preserving Reinforcement Learning (REPO / ADAPO)
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0c80787a7c8ebbd2
 **Code**: None  
 **Area**: Reinforcement Learning / LLM Training  
 **Keywords**: Entropy Preservation, Policy Gradient, LLM Post-training, GRPO, Exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/entropy-preserving_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/entropy-preserving_reinforcement_learning/)  
 
 ## TL;DR
 This paper reveals the theoretical root cause of systemic policy entropy collapse in policy gradient RL algorithms during LLM post-training (the positive correlation between advantage functions and log-probabilities). It proposes two complementary solutions: REPO (decorrelation by modifying the advantage function) and ADAPO (adaptive asymmetric clipping), achieving SOTA performance on interactive tool-use tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f788af6fc12e2490
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleDiff: Higher-Resolution Image Synthesis via Efficient and Model-Agnostic Diffusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25818](https://arxiv.org/abs/2510.25818)  
 **Code**: None  
 **Area**: Diffusion Models / High-Resolution Image Generation
-**Keywords**: High-resolution generation, Training-free, Patch attention, Frequency mixing, Structure guidance
+**Keywords**: High-resolution generation, Training-free, Patch attention, Frequency mixing, Structure guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/](https://en.papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/)  
 
 ## TL;DR
 

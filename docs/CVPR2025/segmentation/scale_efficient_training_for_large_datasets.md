@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b2bff59f8680ef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scale Efficient Training for Large Datasets
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13385](https://arxiv.org/abs/2503.13385)  
 **Code**: [GitHub](https://github.com/mrazhou/SeTa)  
 **Area**: Segmentation/General Training Acceleration  
-**Keywords**: Efficient Training, Dynamic Sample Pruning, Curriculum Learning, Data-Efficient, Sliding Window Strategy
+**Keywords**: Efficient Training, Dynamic Sample Pruning, Curriculum Learning, Data-Efficient, Sliding Window Strategy  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/](https://en.papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/)  
 
 ## TL;DR
 

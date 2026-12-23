@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5ba07b803f63cce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2510.21302](https://arxiv.org/abs/2510.21302)  
 **Code**: None  
 **Area**: Robotics / Embodied Intelligence
-**Keywords**: Code-as-Policies, neuro-symbolic framework, task planning, LLM code generation, symbolic verification
+**Keywords**: Code-as-Policies, neuro-symbolic framework, task planning, LLM code generation, symbolic verification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/](https://en.papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f189d9fd0a43109f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/guideline-consistent_segmentation_via_multi-agent_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/guideline-consistent_segmentation_via_multi-agent_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guideline-Consistent Segmentation via Multi-Agent Refinement
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.04687](https://arxiv.org/abs/2509.04687)  
 **Code**: [Project Page](https://guideline-seg.github.io/)  
 **Area**: Segmentation
-**Keywords**: guideline-consistent segmentation, multi-agent, VLM, reinforcement learning, training-free framework
+**Keywords**: guideline-consistent segmentation, multi-agent, VLM, reinforcement learning, training-free framework  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/guideline-consistent_segmentation_via_multi-agent_refinement/](https://en.papernotes.org/AAAI2026/segmentation/guideline-consistent_segmentation_via_multi-agent_refinement/)  
 
 ## TL;DR
 

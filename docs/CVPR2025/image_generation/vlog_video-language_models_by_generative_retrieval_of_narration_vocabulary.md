@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c115dda41bff9ca1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/vlog_video-language_models_by_generative_retrieval_of_narration_vocabulary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/vlog_video-language_models_by_generative_retrieval_of_narration_vocabulary/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLog: Video-Language Models by Generative Retrieval of Narration Vocabulary
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.09402](https://arxiv.org/abs/2503.09402)  
 **Code**: [GitHub](https://github.com/showlab/VLog)  
 **Area**: Image Generation  
-**Keywords**: Video understanding, generative retrieval, narration vocabulary, video-language models, efficient inference
+**Keywords**: Video understanding, generative retrieval, narration vocabulary, video-language models, efficient inference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/vlog_video-language_models_by_generative_retrieval_of_narration_vocabulary/](https://en.papernotes.org/CVPR2025/image_generation/vlog_video-language_models_by_generative_retrieval_of_narration_vocabulary/)  
 
 ## TL;DR
 

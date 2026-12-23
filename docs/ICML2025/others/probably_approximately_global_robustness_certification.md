@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be3947072e691842
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/probably_approximately_global_robustness_certification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/probably_approximately_global_robustness_certification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probably Approximately Global Robustness Certification
 
 **Conference**: ICML2025  
 **arXiv**: [2511.06495](https://arxiv.org/abs/2511.06495)  
 **Code**: To be confirmed  
 **Area**: Robustness Certification  
-**Keywords**: Global robustness, ε-net, probabilistic certification, adversarial robustness, VC dimension, sample-based certification
+**Keywords**: Global robustness, ε-net, probabilistic certification, adversarial robustness, VC dimension, sample-based certification  
+**Web**: [https://en.papernotes.org/ICML2025/others/probably_approximately_global_robustness_certification/](https://en.papernotes.org/ICML2025/others/probably_approximately_global_robustness_certification/)  
 
 ## TL;DR
 

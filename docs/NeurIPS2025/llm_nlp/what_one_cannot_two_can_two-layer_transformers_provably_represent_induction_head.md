@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 993fbdd60a5cbb96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/) for clean math rendering, diagrams, and cross-venue search.
+
 # What One Cannot, Two Can: Two-Layer Transformers Provably Represent Induction Heads on Any-Order Markov Chains
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.07208](https://arxiv.org/abs/2508.07208)  
 **Code**: [GitHub](https://github.com/cekbote/two-layer-induction-heads)  
 **Area**: LLM NLP / Transformer Theory / In-Context Learning
-**Keywords**: induction heads, in-context learning, Markov chains, transformer depth, expressiveness
+**Keywords**: induction heads, in-context learning, Markov chains, transformer depth, expressiveness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/](https://en.papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/)  
 
 ## TL;DR
 This paper theoretically proves that a two-layer single-head Transformer suffices to represent the conditional $k$-gram model (i.e., $k$-th order induction head) for any $k$-th order Markov process, establishing the tightest known characterization of the relationship between Transformer depth and Markov order. The key insight is leveraging ReLU and LayerNorm nonlinearities in the MLP to compensate for the reduced number of layers.

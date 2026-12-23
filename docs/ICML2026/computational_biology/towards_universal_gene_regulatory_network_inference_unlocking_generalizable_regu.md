@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f132c50f0656f8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Universal Gene Regulatory Network Inference: Unlocking Generalizable Regulatory Knowledge in Single-cell Foundation Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08128](https://arxiv.org/abs/2605.08128)  
 **Code**: Not disclosed  
 **Area**: Foundation Models / Single-cell Bioinformatics / Representation Distillation  
-**Keywords**: Gene Regulatory Networks, scFM, Counterfactual Perturbation, Gradient Trajectory, Zero-shot Generalization
+**Keywords**: Gene Regulatory Networks, scFM, Counterfactual Perturbation, Gradient Trajectory, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/](https://en.papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/)  
 
 ## TL;DR
 This paper points out that single-cell foundation models (scFMs) contain rich gene regulatory knowledge that is often obscured by "reconstructive pre-training." It proposes two probes, Virtual Value Perturbation (VVP) and Gradient Trajectory (GDT), to distill pairwise gene features from frozen scFMs that generalize across genes and datasets. This approach pushes AUPRC on the BEELINE benchmark from ~0.5 to 0.8–0.97, pioneering a new paradigm of "Universal GRN inference (UGRN)."

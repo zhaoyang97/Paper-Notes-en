@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 298e5c497caaddc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEFOM-Stereo: Depth Foundation Model Based Stereo Matching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09466](https://arxiv.org/abs/2501.09466)  
 **Code**: [https://insta360-research-team.github.io/DEFOM-Stereo](https://insta360-research-team.github.io/DEFOM-Stereo)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Depth Foundation Models, Zero-shot Generalization, Monocular Depth, Scale Update
+**Keywords**: Stereo Matching, Depth Foundation Models, Zero-shot Generalization, Monocular Depth, Scale Update  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/](https://en.papernotes.org/CVPR2025/depth_stereo/defom-stereo_depth_foundation_model_based_stereo_matching/)  
 
 ## TL;DR
 

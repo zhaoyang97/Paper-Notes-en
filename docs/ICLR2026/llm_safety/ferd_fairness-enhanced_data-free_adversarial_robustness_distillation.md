@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 11ca8044e3b82b4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FERD: Fairness-Enhanced Data-Free Adversarial Robustness Distillation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 11ca8044e3b82b4f
 **Code**: [https://github.com/mayaobuduyao/FERD](https://github.com/mayaobuduyao/FERD)  
 **Area**: Safety  
 **Keywords**: data-free robustness distillation, robust fairness, adversarial examples, class reweighting, information bottleneck  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/](https://en.papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/)  
 
 ## TL;DR
 FERD introduces "robust fairness" into data-free robustness distillation for the first time. By applying **class proportion** reweighting on synthetic samples and **distribution** uniformization of adversarial targets, it significantly enhances student model robustness on the weakest classes, mitigating the severe inter-class robustness imbalance.

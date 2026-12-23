@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d733023fc932d882
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Visually, Reason Textually: Vision-Language Synergy in Abstract Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Think_Visually_Reason_Textually_Vision-Language_Synergy_in_Abstract_Reasoning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: ARC-AGI, Abstract Reasoning, Vision-Language Synergy, Modality Switching, Self-Correction
+**Keywords**: ARC-AGI, Abstract Reasoning, Vision-Language Synergy, Modality Switching, Self-Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/)  
 
 ## TL;DR
 Addressing ARC-AGI abstract reasoning, the authors identify a complementarity where "vision excels at rule induction, while text excels at precise execution." They propose training-free VLSR (using images for rule induction and text for rule application) and MSSC (using vision to verify text answers for cross-modal self-correction). These methods achieve an average improvement of up to 4.33% over text-only baselines on GPT-4o / Gemini-2.5-Pro / o4-mini / Qwen3-VL.

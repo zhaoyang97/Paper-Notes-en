@@ -9,13 +9,17 @@ tags:
 content_hash: a30c2427752a12d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/) for clean math rendering, diagrams, and cross-venue search.
+
 # TALES: Text Adventure Learning Environment Suite
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2504.14128](https://arxiv.org/abs/2504.14128)  
 **Code**: [https://microsoft.github.io/tale-suite](https://microsoft.github.io/tale-suite)  
 **Area**: LLM Reasoning  
-**Keywords**: Text-Adventure Games, Composite Reasoning, Sequential Decision-Making, Agent Benchmark, Zero-Shot Evaluation
+**Keywords**: Text-Adventure Games, Composite Reasoning, Sequential Decision-Making, Agent Benchmark, Zero-Shot Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/)  
 
 ## TL;DR
 TALES establishes a unified benchmark spanning 5 classic text-adventure environments and 122 games under minimal scaffolding, revealing that while top LLMs succeed on synthetic tasks, they collapse to under 15% on human-authored interactive fiction.

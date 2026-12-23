@@ -14,6 +14,9 @@ content_hash: 0ded69d8e9c2e083
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factorization Regret mediates compositional generalization in latent space
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=FrPuUCsKog](https://openreview.net/forum?id=FrPuUCsKog)  
 **Code**: [https://github.com/johnschwarcz/CognitiveGridworld](https://github.com/johnschwarcz/CognitiveGridworld)  
 **Area**: Reinforcement Learning  
-**Keywords**: compositional generalization, factorization regret, POMDP, representation learning, zero-shot control
+**Keywords**: compositional generalization, factorization regret, POMDP, representation learning, zero-shot control  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/](https://en.papernotes.org/ICLR2027/reinforcement_learning/factorization_regret_mediates_compositional_generalization_in_latent_space/)  
 
 ## TL;DR
 This paper introduces the Cognitive Gridworld—a stationary POMDP with parametric latent interactions—and an information-theoretic metric called Factorization Regret (FR) to explain why Echo State Networks plateau at Naive Bayes and hallucinate, then proposes Representation Classification Chains (RCC) to learn compositional embeddings from sparse binary rewards and achieve 99.3% of optimal reward in zero-shot control via imagined experience.

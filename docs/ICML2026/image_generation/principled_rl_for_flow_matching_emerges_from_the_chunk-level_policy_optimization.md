@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e3bcb8391d15db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled RL for Flow Matching Emerges from the Chunk-level Policy Optimization
 
 **Conference**: ICML2026  
 **arXiv**: [2510.21583](https://arxiv.org/abs/2510.21583)  
 **Code**: https://github.com/xingzhejun/GCPO  
 **Area**: Image Generation  
-**Keywords**: flow matching, GRPO, chunk-level policy optimization, T2I, preference alignment
+**Keywords**: flow matching, GRPO, chunk-level policy optimization, T2I, preference alignment  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/](https://en.papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/)  
 
 ## TL;DR
 GCPO transitions the step-level optimization in flow matching post-training—where GRPO assigns the "same final reward as advantage to every step"—into "chunk-level" optimization. By adaptively grouping consecutive steps into chunks based on flow matching's own temporal dynamics $L1_{rel}(x,t)$ and utilizing normalized chunk-level importance ratios $r^i_j$ for policy updates, it smooths out erroneous gradients caused by the "final success $\neq$ step-wise optimal" mismatch. This achieves a relative gain of up to 43% over GRPO on HPSv3, ImageReward, GenEval, and DPG.

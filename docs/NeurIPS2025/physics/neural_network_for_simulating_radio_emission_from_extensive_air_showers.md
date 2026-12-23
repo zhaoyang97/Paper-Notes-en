@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfe96947a3656ca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Network for Simulating Radio Emission from Extensive Air Showers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.21407](https://arxiv.org/abs/2512.21407)  
 **Code**: [Available](https://anonymous.4open.science/r/radio_nn-21BF/)  
 **Area**: AI for Science / Astroparticle Physics
-**Keywords**: Cosmic rays, extensive air showers, radio emission simulation, neural network surrogate model, $X_{\text{max}}$ reconstruction
+**Keywords**: Cosmic rays, extensive air showers, radio emission simulation, neural network surrogate model, $X_{\text{max}}$ reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/](https://en.papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/)  
 
 ## TL;DR
 

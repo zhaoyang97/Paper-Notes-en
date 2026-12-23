@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14442f4a899fe5c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/social_computing/scope_selective_conformal_optimized_pairwise_llm_judging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/social_computing/scope_selective_conformal_optimized_pairwise_llm_judging/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCOPE: Selective Conformal Optimized Pairwise LLM Judging
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 14442f4a899fe5c2
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Uncertainty Quantification / Conformal Prediction  
 **Keywords**: LLM-as-Judge, Conformal Prediction, Position Bias, False Discovery Rate Control, Bidirectional Preference Entropy  
+**Web**: [https://en.papernotes.org/ICML2026/social_computing/scope_selective_conformal_optimized_pairwise_llm_judging/](https://en.papernotes.org/ICML2026/social_computing/scope_selective_conformal_optimized_pairwise_llm_judging/)  
 
 ## TL;DR
 SCOPE eliminates position bias in LLM judging through **Bidirectional Preference Entropy (BPE)** and implements finite-sample FDR control via **Conformal Risk Control**—providing statistically valid risk guarantees while maintaining high coverage (FDR is only 0.099 at 0.583 coverage vs. Vanilla FDR of 0.198 at 1.000 coverage).

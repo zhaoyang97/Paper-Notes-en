@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf2b06adf7b3cf63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ground-Compose-Reinforce: Grounding Language in Agentic Behaviours using Limited Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.10741](https://arxiv.org/abs/2507.10741)  
 **Code**: [github](https://github.com/andrewli77/ground-compose-reinforce)  
 **Area**: LLM Agent / Reinforcement Learning
-**Keywords**: Language Grounding, Reward Machine, Compositional Generalization, Neuro-Symbolic, Reward Shaping
+**Keywords**: Language Grounding, Reward Machine, Compositional Generalization, Neuro-Symbolic, Reward Shaping  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/](https://en.papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/)  
 
 ## TL;DR
 This paper proposes Ground-Compose-Reinforce (GCR), an end-to-end neuro-symbolic framework that learns the grounding semantics of atomic propositions from a small number of annotated trajectories (only 350), composes them into complex task specifications via Reward Machines, and trains an RL agent using self-generated dense rewards — eliciting out-of-distribution complex behaviours without any hand-crafted reward functions.

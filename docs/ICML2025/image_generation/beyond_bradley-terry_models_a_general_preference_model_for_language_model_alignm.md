@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bec635a436422139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Bradley-Terry Models: A General Preference Model for Language Model Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.02197](https://arxiv.org/abs/2410.02197)  
 **Code**: [https://github.com/general-preference/general-preference-model](https://github.com/general-preference/general-preference-model)  
 **Area**: Image Generation/LLM Alignment  
-**Keywords**: Preference Modeling, Bradley-Terry, Preference Embedding, Intransitive Preferences, Reward Models
+**Keywords**: Preference Modeling, Bradley-Terry, Preference Embedding, Intransitive Preferences, Reward Models  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/](https://en.papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/)  
 
 ## TL;DR
 Proposes Preference Embedding—embedding responses into a multi-dimensional latent space to capture complex preference structures (including intransitive preferences), achieving $O(K)$ query complexity (identical to Bradley-Terry models but with significantly higher expressiveness). Combined with General Preference Optimization (GPO), it outperforms Bradley-Terry reward models on RewardBench and AlpacaEval 2.0.

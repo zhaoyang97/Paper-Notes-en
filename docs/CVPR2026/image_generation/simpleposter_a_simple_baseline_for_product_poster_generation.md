@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dcdbc3af87ba6d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimplePoster: A Simple Baseline for Product Poster Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.08784](https://arxiv.org/abs/2605.08784)  
 **Code**: https://github.com/Alibaba-YuFeng/SIMPLEPOSTER (Available)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Product Poster Generation, Inpainting, Full-parameter Fine-tuning, Subject Fidelity, Character-level Position Encoding
+**Keywords**: Product Poster Generation, Inpainting, Full-parameter Fine-tuning, Subject Fidelity, Character-level Position Encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/](https://en.papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/)  
 
 ## TL;DR
 Aiming at the two primary requirements of e-commerce product poster generation—no distortion of the subject and precise placement of multi-line text—SimplePoster removes the stacked ControlNet / OCR encoders used in existing methods. By relying solely on "full-parameter fine-tuning of FLUX-Fill" to eliminate subject extension and "zero-cost Character Position Encoding" to achieve layout-controllable text, the subject preservation rate is increased from PosterMaker's 85.3% to 98.7%, with text accuracy also leading comprehensively.

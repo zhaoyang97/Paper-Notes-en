@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c19ec1c6b5dd5e59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mono4DGS-HDR: High Dynamic Range 4D Gaussian Splatting from Alternating-exposure Monocular Videos
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.18489](https://arxiv.org/abs/2510.18489)  
 **Code**: [https://liujf1226.github.io/Mono4DGS-HDR](https://liujf1226.github.io/Mono4DGS-HDR)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, HDR, monocular video, alternating exposure, dynamic scene
+**Keywords**: 4D Gaussian Splatting, HDR, monocular video, alternating exposure, dynamic scene  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/](https://en.papernotes.org/ICLR2026/3d_reconstruction/mono4dgs-hdr_high_dynamic_range_4d_gaussian_splatting_from_alternating-exposure_/)  
 
 ## TL;DR
 This work is the first to address the problem of reconstructing renderable 4D HDR scenes from pose-less alternating-exposure monocular videos. Through a two-stage optimization (orthographic video space → world space), a Video-to-World Gaussian transformation strategy, and temporal luminance regularization, it achieves 37.64 dB HDR PSNR and 161 FPS on synthetic data, significantly outperforming existing methods.

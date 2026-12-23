@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9b910fbaf46d1df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/moee_mixture_of_emotion_experts_for_audio-driven_portrait_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/moee_mixture_of_emotion_experts_for_audio-driven_portrait_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoEE: Mixture of Emotion Experts for Audio-Driven Portrait Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.01808](https://arxiv.org/abs/2501.01808)  
 **Code**: To be confirmed (dataset will be publicly released)  
 **Area**: Human Understanding  
-**Keywords**: mixture of emotion experts, audio-driven portrait animation, compound emotion, Action Units, DH-FaceEmoVid-150
+**Keywords**: mixture of emotion experts, audio-driven portrait animation, compound emotion, Action Units, DH-FaceEmoVid-150  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/moee_mixture_of_emotion_experts_for_audio-driven_portrait_animation/](https://en.papernotes.org/CVPR2025/human_understanding/moee_mixture_of_emotion_experts_for_audio-driven_portrait_animation/)  
 
 ## TL;DR
 

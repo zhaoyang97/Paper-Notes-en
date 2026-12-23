@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c03db62f6b881d27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c03db62f6b881d27
 **Code**: https://github.com/IntMeGroup/FVBench  
 **Area**: Safety  
 **Keywords**: Deepfake Video Detection, Large Multimodal Models (LMMs), Cross-generator Generalization, Benchmark, Zero-shot Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/](https://en.papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/)  
 
 ## TL;DR
 FVBench establishes the largest current benchmark for deepfake video detection (120,000+ videos, 42 SOTA generation/editing models, three categories: Real/AI-edited/Full AI-generated). It provides the first systematic evaluation of Large Multimodal Models' (LMMs) detection capabilities, concluding that the primary challenge is not supervised training on known fakes, but rather **zero-shot/cross-generator generalization** to unseen generators.

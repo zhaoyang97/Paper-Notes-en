@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 79ebff7698123eb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # NextQuill: Causal Preference Modeling for Enhancing LLM Personalization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 79ebff7698123eb9
 **Code**: [https://github.com/juntaoyou/NextQuill](https://github.com/juntaoyou/NextQuill)  
 **Area**: Causal Inference / LLM Personalization Alignment  
 **Keywords**: LLM Personalization, Causal Preference Modeling, Causal Effects, do-calculus, Preference Alignment, Supervised Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/](https://en.papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/)  
 
 ## TL;DR
 NextQuill reformulates LLM personalization as a causal problem—viewing both model predictions and ground-truth user responses as the joint result of "User History/Features $\times$ Context." By using causal effects (do-calculus), it isolates the core preference-driven components and employs two alignment losses to learn only these parts, achieving deeper personalization than undifferentiated alignment.

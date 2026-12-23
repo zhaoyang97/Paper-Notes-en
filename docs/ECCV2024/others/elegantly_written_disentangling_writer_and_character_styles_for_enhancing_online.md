@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 457575065376a6cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elegantly Written: Disentangling Writer and Character Styles for Enhancing Online Chinese Handwriting
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Chinese handwriting beautification, writing style disentanglement, online handwriting trajectory, cross-attention, style transfer
+**Keywords**: Chinese handwriting beautification, writing style disentanglement, online handwriting trajectory, cross-attention, style transfer  
+**Web**: [https://en.papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/](https://en.papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/)  
 
 ## TL;DR
 

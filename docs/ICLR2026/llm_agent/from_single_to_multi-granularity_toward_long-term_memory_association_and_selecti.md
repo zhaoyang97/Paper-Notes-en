@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 28e2100fba650839
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/from_single_to_multi-granularity_toward_long-term_memory_association_and_selecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/from_single_to_multi-granularity_toward_long-term_memory_association_and_selecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Single to Multi-Granularity: Toward Long-Term Memory Association and Selection of Conversational Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 28e2100fba650839
 **Code**: [https://github.com/Applied-Machine-Learning-Lab/ICLR2026_MemGAS](https://github.com/Applied-Machine-Learning-Lab/ICLR2026_MemGAS)  
 **Area**: LLM Agent / Long-term Memory / Retrieval-Augmented Generation  
 **Keywords**: Conversational Memory, Multi-granularity Retrieval, Gaussian Mixture Model, Personalized PageRank, Entropy-driven Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/from_single_to_multi-granularity_toward_long-term_memory_association_and_selecti/](https://en.papernotes.org/ICLR2026/llm_agent/from_single_to_multi-granularity_toward_long-term_memory_association_and_selecti/)  
 
 ## TL;DR
 MemGAS utilizes a pipeline consisting of "multi-granularity memory units + GMM association + entropy-driven granularity routing + PPR retrieval + LLM filtering" to upgrade the long-term memory of conversational agents from single-granularity segmentation to cross-granularity association and adaptive selection. It comprehensively outperforms SOTA in QA and retrieval across four long-term memory benchmarks.

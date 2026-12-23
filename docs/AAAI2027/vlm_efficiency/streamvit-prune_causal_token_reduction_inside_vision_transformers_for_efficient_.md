@@ -12,12 +12,16 @@ tags:
 content_hash: 9ce7222ffa16581a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs
 
 **Conference**: AAAI 2027 (acceptance stated by the authors in the preprint; not independently verified)  
 **arXiv**: [2612.05508](https://arxiv.org/abs/2612.05508)  
 **Area**: Multimodal Efficiency  
 **Keywords**: streaming video question answering, visual token pruning, temporal novelty, spatial-aware pooling  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/](https://en.papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/)  
 
 ## TL;DR
 

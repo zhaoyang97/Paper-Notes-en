@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8bad3db5198a2d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Indoor to Open World: Revealing the Spatial Reasoning Gap in MLLMs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d8bad3db5198a2d8
 **Code**: https://mingrui-wu.github.io/osi-bench/ (Project page, benchmark to be open-sourced)  
 **Area**: Multimodal VLM  
 **Keywords**: Spatial Intelligence Benchmark, MLLM, Metric Reasoning, Open World, Language Prior Diagnosis  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/](https://en.papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/)  
 
 ## TL;DR
 The authors collected pedestrian-perspective outdoor videos using stereo cameras + LiDAR + IMU/GPS to construct OSI-Bench, the first three-layer (Relational/Metric/Kinematics) outdoor spatial intelligence benchmark with precise metric ground truth (8736 QAs). Through three diagnostic experiments—blinding tests, abnormal scenes, and geometric information ablation—they demonstrate that current MLLM "spatial intelligence" on indoor benchmarks is primarily supported by language priors, which fails in the open world, particularly in dynamic reasoning.

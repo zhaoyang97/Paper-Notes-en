@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cfc79ffc5a3eb884
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inverting the Shield: Systematically Generating Safety Tests from Policy Specifications
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: cfc79ffc5a3eb884
 **Code**: https://github.com/huac-lxy/POLARIS  
 **Area**: LLM Safety Evaluation / Specification-Driven Testing  
 **Keywords**: Safety policy specification, formal testing, red-teaming, first-order logic, coverage-driven generation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/](https://en.papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/)  
 
 ## TL;DR
 POLARIS compiles natural language safety policies into first-order logic specifications, constructs semantic policy graphs, and systematically traverses them to generate test queries. This shifts LLM safety evaluation from heuristic red-teaming to traceable, coverage-guaranteed, and reproducible specification-driven testing.

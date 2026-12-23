@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a507ed6f789c17b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDformer: Transformer-Based Event Denoising Across Varied Noise Levels
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Event camera, event denoising, Transformer, background activity noise, real-world dataset
+**Keywords**: Event camera, event denoising, Transformer, background activity noise, real-world dataset  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/](https://en.papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/)  
 
 ## TL;DR
 

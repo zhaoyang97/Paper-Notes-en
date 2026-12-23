@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 471955ec469805a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentSwift: Efficient LLM Agent Design via Value-guided Hierarchical Search
 
 **Conference**: AAAI 2026  
 **arXiv**: [2506.06017](https://arxiv.org/abs/2506.06017)  
 **Code**: [https://github.com/Ericccc02/AgentSwift](https://github.com/Ericccc02/AgentSwift)  
 **Area**: Agent  
-**Keywords**: Automated Agent Design, MCTS, Value Model, Hierarchical Search Space, Functional Components
+**Keywords**: Automated Agent Design, MCTS, Value Model, Hierarchical Search Space, Functional Components  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/](https://en.papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/)  
 
 ## TL;DR
 This paper proposes AgentSwift, a framework that automatically discovers high-performance LLM agent designs through a hierarchical search space (jointly optimizing agentic workflows and functional components), a lightweight value model for predicting agent performance, and an uncertainty-guided MCTS search strategy, achieving an average improvement of 8.34% across 7 benchmarks.

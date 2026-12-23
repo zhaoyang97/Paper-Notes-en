@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b979c69c16579bb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/text_embedding_knows_how_to_quantize_text-guided_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/text_embedding_knows_how_to_quantize_text-guided_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text Embedding Knows How to Quantize Text-Guided Diffusion Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.10340](https://arxiv.org/abs/2507.10340)  
 **Code**: [https://github.com/jimmy9704/QLIP](https://github.com/jimmy9704/QLIP)  
 **Area**: Diffusion Models / Model Quantization
-**Keywords**: diffusion model quantization, text-guided, dynamic bit-width, mixed precision, post-training quantization
+**Keywords**: diffusion model quantization, text-guided, dynamic bit-width, mixed precision, post-training quantization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/text_embedding_knows_how_to_quantize_text-guided_diffusion_models/](https://en.papernotes.org/ICCV2025/image_generation/text_embedding_knows_how_to_quantize_text-guided_diffusion_models/)  
 
 ## TL;DR
 

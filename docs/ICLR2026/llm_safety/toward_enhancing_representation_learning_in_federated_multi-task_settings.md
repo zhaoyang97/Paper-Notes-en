@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff2c7c69a752026c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/toward_enhancing_representation_learning_in_federated_multi-task_settings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/toward_enhancing_representation_learning_in_federated_multi-task_settings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Enhancing Representation Learning in Federated Multi-Task Settings
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: ff2c7c69a752026c
 **Code**: Available (provided in supplementary material)  
 **Institution**: Huawei Noah's Ark Lab, Montreal  
 **Area**: Safety  
-**Keywords**: Federated Multi-Task Learning, Contrastive Learning, Muscle Loss, Model Heterogeneity, Mutual Information Maximization
+**Keywords**: Federated Multi-Task Learning, Contrastive Learning, Muscle Loss, Model Heterogeneity, Mutual Information Maximization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/toward_enhancing_representation_learning_in_federated_multi-task_settings/](https://en.papernotes.org/ICLR2026/llm_safety/toward_enhancing_representation_learning_in_federated_multi-task_settings/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e0c6f3cc4971838
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrajGuard: Streaming Hidden-state Trajectory Detection for Decoding-time Jailbreak Defense
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.07727](https://arxiv.org/abs/2604.07727)  
 **Code**: None  
 **Area**: LLM Alignment / AI Safety  
-**Keywords**: Jailbreak defense, Hidden-state trajectory, Decoding-time detection, Real-time safety, Training-free defense
+**Keywords**: Jailbreak defense, Hidden-state trajectory, Decoding-time detection, Real-time safety, Training-free defense  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea/](https://en.papernotes.org/ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea/)  
 
 ## TL;DR
 

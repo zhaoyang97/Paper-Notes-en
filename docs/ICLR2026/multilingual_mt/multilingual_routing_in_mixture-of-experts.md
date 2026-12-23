@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 84f177a5161968e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multilingual_mt/multilingual_routing_in_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multilingual_mt/multilingual_routing_in_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multilingual Routing in Mixture-of-Experts
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 84f177a5161968e7
 **Authors**: Lucas Bandarkar, Chenyuan Yang, Mohsen Fayyaz, Junlin Hu, Nanyun Peng (UCLA, Fudan University)  
 **Code**: Not open-sourced  
 **Area**: Multilingual Translation  
-**Keywords**: mixture-of-experts, multilingual routing, cross-lingual transfer, expert steering, interpretability
+**Keywords**: mixture-of-experts, multilingual routing, cross-lingual transfer, expert steering, interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/multilingual_mt/multilingual_routing_in_mixture-of-experts/](https://en.papernotes.org/ICLR2026/multilingual_mt/multilingual_routing_in_mixture-of-experts/)  
 
 ## TL;DR
 

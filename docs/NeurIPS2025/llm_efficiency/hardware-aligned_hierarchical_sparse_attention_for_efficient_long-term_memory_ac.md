@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 7843208b7544fc04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/hardware-aligned_hierarchical_sparse_attention_for_efficient_long-term_memory_ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/hardware-aligned_hierarchical_sparse_attention_for_efficient_long-term_memory_ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hardware-aligned Hierarchical Sparse Attention for Efficient Long-term Memory Access
 
 **Conference**: NEURIPS2025
 **arXiv**: [2504.16795](https://arxiv.org/abs/2504.16795)  
 **Code**: [ant-research/long-context-modeling](https://github.com/ant-research/long-context-modeling)  
 **Area**: LLM Efficiency
-**Keywords**: sparse attention, RNN, Mamba, long context, length generalization, chunk selection, hardware-aligned kernel
+**Keywords**: sparse attention, RNN, Mamba, long context, length generalization, chunk selection, hardware-aligned kernel  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/hardware-aligned_hierarchical_sparse_attention_for_efficient_long-term_memory_ac/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/hardware-aligned_hierarchical_sparse_attention_for_efficient_long-term_memory_ac/)  
 
 ## TL;DR
 This paper proposes Hierarchical Sparse Attention (HSA) and the RAMba architecture, which enable Mamba to perform efficient long-range random access through a two-stage token-to-chunk relevance learning mechanism and hardware-aligned kernel design. Pretrained on only 4K context, RAMba achieves 100% accuracy on 64M passkey retrieval.

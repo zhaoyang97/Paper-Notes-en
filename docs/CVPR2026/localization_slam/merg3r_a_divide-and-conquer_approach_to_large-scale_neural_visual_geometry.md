@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64348be15677bda4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # MERG3R: A Divide-and-Conquer Approach to Large-Scale Neural Visual Geometry
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_MERG3R_A_Divide-and-Conquer_Approach_to_Large-Scale_Neural_Visual_Geometry_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Neural Visual Geometry, Large-scale Reconstruction, Divide-and-Conquer, Global Bundle Adjustment, Memory Scalability
+**Keywords**: Neural Visual Geometry, Large-scale Reconstruction, Divide-and-Conquer, Global Bundle Adjustment, Memory Scalability  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/](https://en.papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/)  
 
 ## TL;DR
 MERG3R is a **training-free** divide-and-conquer framework that sorts thousands of unordered images, partitions them into overlapping subsets for reconstruction using geometric foundation models such as VGGT or π³, and finally merges them into a globally consistent point cloud through global alignment and confidence-weighted bundle adjustment. This enables feed-forward reconstruction models, originally limited by VRAM, to handle image sets far exceeding their native capacity.

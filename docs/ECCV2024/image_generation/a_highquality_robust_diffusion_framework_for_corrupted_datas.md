@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0ec5f3c2893bf5ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/) for clean math rendering, diagrams, and cross-venue search.
+
 # A High-Quality Robust Diffusion Framework for Corrupted Dataset
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 0ec5f3c2893bf5ec
 **Code**: None  
 **Area**: Diffusion Models / Image Generation / Robust Generation  
 **Keywords**: Diffusion Models, Unbalanced Optimal Transport (UOT), Robust Generation, Outlier Filtering, DDGAN  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/](https://en.papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)  
 
 ## TL;DR
 This paper proposes the RDUOT framework, which integrates Unbalanced Optimal Transport (UOT) into a diffusion model (DDGAN) for the first time. By learning $q(x_0|x_t)$ instead of $q(x_{t-1}|x_t)$, it effectively filters outliers in training data, achieving robust generation on corrupted datasets while outperforming the DDGAN baseline on clean datasets.

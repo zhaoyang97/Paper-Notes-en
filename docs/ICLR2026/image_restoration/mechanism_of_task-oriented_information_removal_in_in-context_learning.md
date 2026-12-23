@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31f95ae8dbc4c865
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanism of Task-oriented Information Removal in In-context Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21012](https://arxiv.org/abs/2509.21012)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: in-context learning, information removal, denoising heads, mechanistic interpretability, low-rank filter
+**Keywords**: in-context learning, information removal, denoising heads, mechanistic interpretability, low-rank filter  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/](https://en.papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/)  
 
 ## TL;DR
 This work explains the internal mechanism of In-context Learning (ICL) from a new perspective of "Information Removal." It finds that Language Models (LMs) encode queries into "non-selective representations" containing information of all possible tasks during zero-shot (leading to random outputs). The core role of few-shot ICL is to simulate a "task-oriented information removal" process—identifying "Denoising Heads" that selectively remove redundant task information from entangled representations to guide the model toward the target task. Ablation studies confirm that blocking these Denoising Heads significantly decreases ICL accuracy.

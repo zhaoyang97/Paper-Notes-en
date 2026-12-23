@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3de45e71f20aac8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/generative_adversarial_reasoner_enhancing_llm_reasoning_with_adversarial_reinfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/generative_adversarial_reasoner_enhancing_llm_reasoning_with_adversarial_reinfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Adversarial Reasoner: Enhancing LLM Reasoning with Adversarial Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3de45e71f20aac8b
 **Code**: TBD  
 **Area**: LLM Reasoning / RL Post-training  
 **Keywords**: Adversarial RL, Process Reward, Slice-level Evaluation, GRPO, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/generative_adversarial_reasoner_enhancing_llm_reasoning_with_adversarial_reinfor/](https://en.papernotes.org/ICLR2026/llm_reasoning/generative_adversarial_reasoner_enhancing_llm_reasoning_with_adversarial_reinfor/)  
 
 ## TL;DR
 GAR places an LLM discriminator and an LLM reasoner into a GAN-like online adversarial reinforcement learning framework for joint training. By using "slice-level" dense process rewards to supplement sparse final answer rewards, it achieves stable improvements across the DeepSeek-R1-Distill series on multiple mathematical reasoning benchmarks.

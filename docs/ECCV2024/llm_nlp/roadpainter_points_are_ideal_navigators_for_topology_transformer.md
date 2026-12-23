@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acbf65c1b5d31324
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoadPainter: Points Are Ideal Navigators for Topology Transformer
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15349](https://arxiv.org/abs/2407.15349)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Topology Inference, Lane Centerline Detection, BEV Perception, Instance Segmentation, SD Map
+**Keywords**: Topology Inference, Lane Centerline Detection, BEV Perception, Instance Segmentation, SD Map  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/](https://en.papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/)  
 
 ## TL;DR
 

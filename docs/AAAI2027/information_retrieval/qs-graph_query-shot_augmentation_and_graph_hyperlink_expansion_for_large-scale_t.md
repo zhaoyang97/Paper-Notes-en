@@ -12,12 +12,16 @@ tags:
 content_hash: 9b5e1d1e4e5ee703
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.04768](https://arxiv.org/abs/2612.04768)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: tool retrieval, query-shots, intent prototypes, residual graph propagation  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/](https://en.papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25af4a019e835db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhaseWin: Reducing Object-Level Attribution from Quadratic Complexity to Near-Linear Phase-Window Search
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_PhaseWin_Search_Framework_Enable_Efficient_Object-Level_Interpretation_CVPR_2026_paper.html)  
 **Code**: https://github.com/Qihuai27/phasewin-search  
 **Area**: Interpretability / Attribution Explanation  
-**Keywords**: Object-level attribution, submodular optimization, greedy acceleration, phase-window search, multimodal foundation models
+**Keywords**: Object-level attribution, submodular optimization, greedy acceleration, phase-window search, multimodal foundation models  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/](https://en.papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/)  
 
 ## TL;DR
 PhaseWin transforms the quadratic greedy sub-region selection in object-level attribution (which re-scores all remaining regions at every step) into a coarse-to-fine search process featuring "phase pruning + window selection + dynamic supervision." While preserving greedy approximation guarantees, it achieves 95%+ of greedy attribution faithfulness using approximately 20% of the forward pass budget.

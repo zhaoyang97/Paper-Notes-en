@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ef895c2b087bfdaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # EigenBench: A Comparative Behavioral Measure of Value Alignment
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ef895c2b087bfdaf
 **Code**: https://github.com/jchang153/EigenBench  
 **Area**: Alignment RLHF  
 **Keywords**: Value Alignment, Evaluation Benchmark, Peer Review, EigenTrust, Bradley-Terry  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/](https://en.papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/)  
 
 ## TL;DR
 EigenBench proposes a black-box, ground-truth-free value alignment measurement method: a population of language models evaluates each other's responses under a given "constitution" (value criteria). EigenTrust is used to aggregate these pairwise evaluations into a consensus score vector, where "more aligned models receive higher evaluative weight," ultimately outputting an Elo ranking of alignment for each model relative to that value system.

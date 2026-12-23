@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e10ccc6f7810187
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLACID: Identity-Preserving Multi-Object Compositing via Video Diffusion with Synthetic Trajectories
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tarres_PLACID_Identity-Preserving_Multi-Object_Compositing_via_Video_Diffusion_with_Synthetic_Trajectories_CVPR_2026_paper.html)  
 **Code**: None (Project Page: https://gemmact.github.io/placid/ )  
 **Area**: Video Generation / Diffusion Models / Image Synthesis  
-**Keywords**: Multi-Object Compositing, Image-to-Video, Identity Preservation, Synthetic Trajectories, Product Imagery
+**Keywords**: Multi-Object Compositing, Image-to-Video, Identity Preservation, Synthetic Trajectories, Product Imagery  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/](https://en.papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/)  
 
 ## TL;DR
 PLACID reformulates multi-object "staging" compositing as an Image-to-Video (I2V) task: multiple objects scattered randomly are made to "move" along synthetic trajectories to a final layout. By using the last frame of the video diffusion model as the composite result, the method leverages temporal priors to preserve object identity, background, and color while significantly reducing object omissions or duplications.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c478119d02f198e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/driveflow_rectified_flow_adaptation_for_robust_3d_object_detection_in_autonomous/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/driveflow_rectified_flow_adaptation_for_robust_3d_object_detection_in_autonomous/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveFlow: Rectified Flow Adaptation for Robust 3D Object Detection in Autonomous Driving
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18713](https://arxiv.org/abs/2511.18713)  
 **Code**: [Available](https://github.com/Hongbin98/DriveFlow)  
 **Area**: Autonomous Driving
-**Keywords**: 3D Object Detection, Data Augmentation, Rectified Flow, Image Editing, Robustness
+**Keywords**: 3D Object Detection, Data Augmentation, Rectified Flow, Image Editing, Robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/driveflow_rectified_flow_adaptation_for_robust_3d_object_detection_in_autonomous/](https://en.papernotes.org/AAAI2026/autonomous_driving/driveflow_rectified_flow_adaptation_for_robust_3d_object_detection_in_autonomous/)  
 
 ## TL;DR
 

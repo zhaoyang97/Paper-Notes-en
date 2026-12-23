@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da25a5d70a83e25b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Self-Supervised Representations for Audio-Visual Deepfake Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Boldisor_Investigating_Self-Supervised_Representations_for_Audio-Visual_Deepfake_Detection_CVPR_2026_paper.html)  
 **Code**: https://bit-ml.github.io/ssr-dfd (Project Homepage)  
 **Area**: AIGC Detection / Audio-Visual Deepfake Detection / Self-Supervised Representations  
-**Keywords**: Deepfake Detection, Self-Supervised Representations, Linear Probe, Anomaly Detection, Interpretability
+**Keywords**: Deepfake Detection, Self-Supervised Representations, Linear Probe, Anomaly Detection, Interpretability  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/](https://en.papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/)  
 
 ## TL;DR
 This is a systematic "investigation" paper: the authors freeze 12 off-the-shelf self-supervised encoders (audio, visual, and audio-visual) and train only a single-layer linear probe on top of them. They evaluate their capability in audio-visual deepfake detection horizontally across three dimensions: "detection effectiveness, interpretability, and cross-modal complementarity". They find that "audio-driven" representations generalize best (with BRAVEn's visual encoder achieving SOTA), whereas the main difficulty in real-world data stems from the intrinsic complexity of the datasets themselves rather than features exploiting shallow shortcuts.

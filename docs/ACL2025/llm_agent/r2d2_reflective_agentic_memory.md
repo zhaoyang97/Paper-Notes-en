@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2c1f7d89e29fa4dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # R2D2: Remembering, Replaying and Dynamic Decision Making with a Reflective Agentic Memory
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.12485](https://arxiv.org/abs/2501.12485)  
 **Code**: None  
 **Area**: LLM Agent / Web Agent  
-**Keywords**: web agent, replay buffer, reflective memory, A* search, WebArena, known MDP
+**Keywords**: web agent, replay buffer, reflective memory, A* search, WebArena, known MDP  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/](https://en.papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/)  
 
 ## TL;DR
 R2D2 proposes a Web Agent framework that integrates the Remember (experience replay buffer + A* search navigation) and Reflect (error reflection + reflective memory storage) paradigms. It transforms web navigation from an Unknown MDP to a Known MDP, reducing navigation errors by 50% and tripling the task completion rate on WebArena, outperforming the SOTA by 17%.

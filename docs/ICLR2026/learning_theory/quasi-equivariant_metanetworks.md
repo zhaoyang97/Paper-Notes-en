@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 33a4b2ff65a90f98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quasi-Equivariant Metanetworks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XMiDpi2mWY](https://openreview.net/forum?id=XMiDpi2mWY)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Weight Space Learning / Equivariant Networks  
-**Keywords**: Metanetworks, Functional Equivalence, Maximal Symmetry Group, Quasi-Equivariant, Weight Space Learning
+**Keywords**: Metanetworks, Functional Equivalence, Maximal Symmetry Group, Quasi-Equivariant, Weight Space Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/](https://en.papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/)  
 
 ## TL;DR
 To address the issue that "metanetworks become sparse and limited in expressivity when strictly equivariant," this paper proposes **quasi-equivariance**: relaxing the requirement "output follows the same group transformation as the input" to "output follows a **data-dependent** group transformation," thereby liberating expressivity while strictly preserving functional equivalence. This is implemented as a learnable group-valued scaling layer $\alpha(\theta)$ layered on an existing equivariant backbone $\beta(\theta)$. With only 3–5% additional parameters, it achieves consistent performance gains on benchmarks such as CNN/Transformer generalization prediction and INR classification.

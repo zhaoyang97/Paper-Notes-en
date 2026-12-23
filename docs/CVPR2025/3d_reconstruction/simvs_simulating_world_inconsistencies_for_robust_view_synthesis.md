@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2238c4312f4067b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/simvs_simulating_world_inconsistencies_for_robust_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/simvs_simulating_world_inconsistencies_for_robust_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimVS: Simulating World Inconsistencies for Robust View Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07696](https://arxiv.org/abs/2412.07696)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Robust View Synthesis, Video Diffusion Models, Simulating World Inconsistencies, Multi-View Harmonization, Data Augmentation
+**Keywords**: Robust View Synthesis, Video Diffusion Models, Simulating World Inconsistencies, Multi-View Harmonization, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/simvs_simulating_world_inconsistencies_for_robust_view_synthesis/](https://en.papernotes.org/CVPR2025/3d_reconstruction/simvs_simulating_world_inconsistencies_for_robust_view_synthesis/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8b105efe4b57ba0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information-based Value Iteration Networks for Decision Making Under Uncertainty
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8b105efe4b57ba0f
 **Code**: TBD  
 **Area**: reinforcement learning / POMDP planning  
 **Keywords**: Value Iteration Network, POMDP, partial observability, Pairwise Heuristic, value of information, differentiable planning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/](https://en.papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/)  
 
 ## TL;DR
 This paper proposes VI2N (Value Iteration with Value of Information Network), which implements the "Pairwise Heuristic" as a differentiable convolutional network module. This enables Value Iteration Networks, for the first time, to learn strategies that "resolve uncertainty before collecting rewards" in partially observable navigation environments with high perceptual ambiguity.

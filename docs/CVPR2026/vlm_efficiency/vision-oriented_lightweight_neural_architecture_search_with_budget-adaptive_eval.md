@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 595b1ddc83ef624a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/vision-oriented_lightweight_neural_architecture_search_with_budget-adaptive_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/vision-oriented_lightweight_neural_architecture_search_with_budget-adaptive_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Oriented Lightweight Neural Architecture Search with Budget-Adaptive Evaluation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Vision-Oriented_Lightweight_Neural_Architecture_Search_with_Budget_Adaptive_Evaluation_CVPR_2026_paper.html)  
 **Code**: https://github.com/fanyi-plus/tf-nas  
 **Area**: Model Compression / Neural Architecture Search  
-**Keywords**: Neural Architecture Search, Training-free Proxies, Visual Probing Tasks, Budget-Adaptive, Rank Correlation
+**Keywords**: Neural Architecture Search, Training-free Proxies, Visual Probing Tasks, Budget-Adaptive, Rank Correlation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/vision-oriented_lightweight_neural_architecture_search_with_budget-adaptive_eval/](https://en.papernotes.org/CVPR2026/vlm_efficiency/vision-oriented_lightweight_neural_architecture_search_with_budget-adaptive_eval/)  
 
 ## TL;DR
 Addressing the dilemma between "accurate but slow training-based" and "fast but unreliable and family-specific training-free" NAS, this paper proposes six "vision-specific micro-tasks" with negligible training costs as architecture quality proxies. Combined with a quadratic response surface that automatically allocates data volume and training epochs within a given time budget, the method achieves SOTA rank correlation and final accuracy across CNN, Transformer, and Mamba families.

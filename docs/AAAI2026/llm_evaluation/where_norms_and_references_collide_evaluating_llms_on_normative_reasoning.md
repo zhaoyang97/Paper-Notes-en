@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7780a0ef9dbf9787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Norms and References Collide: Evaluating LLMs on Normative Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.02975](https://arxiv.org/abs/2602.02975)  
 **Code**: [https://github.com/TheSittingCat/SNIC](https://github.com/TheSittingCat/SNIC)  
 **Area**: LLM Evaluation
-**Keywords**: Social norm reasoning, reference resolution, embodied agents, diagnostic testbed, implicit knowledge
+**Keywords**: Social norm reasoning, reference resolution, embodied agents, diagnostic testbed, implicit knowledge  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/](https://en.papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/)  
 
 ## TL;DR
 This paper proposes SNIC, a diagnostic testbed comprising 9,000 instances across 51 scenarios, designed to evaluate whether LLMs can leverage implicit social norms to resolve ambiguous reference expressions (e.g., "hand me the cup" when multiple cups are present). Results show that LLMs achieve an average accuracy of only 44% given scene descriptions alone; adding Prolog-based formal logic yields negligible improvement (44.2%), whereas explicitly providing a list of norms dramatically raises accuracy to 70.5% (GPT-4.1 reaches 99.6%). This demonstrates that LLMs lack implicit physical norm knowledge yet can effectively exploit explicit norms.

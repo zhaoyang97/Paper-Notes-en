@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b62be2249ce983c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radiative Gaussian Splatting for Efficient X-ray Novel View Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.04116](https://arxiv.org/abs/2403.04116)  
 **Code**: [caiyuanhao1998/X-Gaussian](https://github.com/caiyuanhao1998/X-Gaussian)  
 **Area**: Medical Imaging  
-**Keywords**: 3D Gaussian Splatting, X-ray imaging, novel view synthesis, CT reconstruction, differentiable rendering
+**Keywords**: 3D Gaussian Splatting, X-ray imaging, novel view synthesis, CT reconstruction, differentiable rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/](https://en.papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/)  
 
 ## TL;DR
 

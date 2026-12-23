@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b5b29b26dc7c5b30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Long-term Motion Embeddings for Efficient Kinematics Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stracke_Learning_Long-term_Motion_Embeddings_for_Efficient_Kinematics_Generation_CVPR_2026_paper.html)  
 **Code**: [compvis.github.io/long-term-motion](https://compvis.github.io/long-term-motion) (Project Page)  
 **Area**: Motion Representation Learning / Motion Generation / Embodied Planning  
-**Keywords**: Long-term Motion Embeddings, Temporal Compression, Flow Matching, Goal-conditioned Motion Generation, Trajectory Autoencoder
+**Keywords**: Long-term Motion Embeddings, Temporal Compression, Flow Matching, Goal-conditioned Motion Generation, Trajectory Autoencoder  
+**Web**: [https://en.papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/](https://en.papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/)  
 
 ## TL;DR
 Instead of modeling "appearance + motion" pixel-by-pixel using video generation models, this work proposes learning a **motion-only long-term latent space with $64\times$ temporal compression**. A Trajectory VAE first compresses sparse tracking trajectories into a dense, queryable motion grid, followed by a conditional flow matching model that generates long-term goal-directed motion based on text or "pokes." This approach is over 10,000 times faster than SOTA video models while achieving higher quality.

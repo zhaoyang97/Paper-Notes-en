@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1071935f0bb1f3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI4Reading: Chinese Audiobook Interpretation System Based on Multi-Agent Collaboration
 
 **Conference**: ACL 2025  
 **arXiv**: [2512.23300](https://arxiv.org/abs/2512.23300)  
 **Code**: [https://github.com/9624219/AI4reading](https://github.com/9624219/AI4reading)  
 **Area**: Speech / LLM Agent  
-**Keywords**: Audiobook Interpretation, Multi-Agent Collaboration, LLM, Speech Synthesis, MetaGPT
+**Keywords**: Audiobook Interpretation, Multi-Agent Collaboration, LLM, Speech Synthesis, MetaGPT  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/](https://en.papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/)  
 
 ## TL;DR
 This paper proposes AI4Reading, a Chinese audiobook interpretation system based on the collaboration of 11 specialized LLM Agents. It automatically generates interpretation scripts through phases of thematic analysis, case expansion, editorial refining, colloquial rewriting, and integration/revision, and then synthesizes audio using TTS. The generated interpretation scripts outperform the professional human interpretation platform, FanDeng Reading, in terms of quality (conciseness, completeness, accuracy, and coherence).

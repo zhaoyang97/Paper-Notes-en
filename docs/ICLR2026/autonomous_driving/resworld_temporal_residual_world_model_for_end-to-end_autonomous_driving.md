@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5f369a2160ecb67f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResWorld: Temporal Residual World Model for End-to-End Autonomous Driving
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5f369a2160ecb67f
 **Code**: [https://github.com/mengtan00/ResWorld](https://github.com/mengtan00/ResWorld)  
 **Area**: Autonomous Driving / World Models  
 **Keywords**: Temporal Residuals, World Models, End-to-End Autonomous Driving, BEV Features, Trajectory Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/](https://en.papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 ResWorld proposes a Temporal Residual World Model (TR-World) that extracts dynamic object information by calculating temporal residuals of BEV scene representations (without detection/tracking), avoiding redundant modeling of static areas. Combined with a Future-Guided Trajectory Refinement (FGTR) module, it utilizes predicted future BEV features to correct planned trajectories, achieving SOTA planning performance on nuScenes and NAVSIM.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1d7f18ca5c38d5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/egoxtreme_a_dataset_for_robust_object_pose_estimation_in_egocentric_views_under_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/egoxtreme_a_dataset_for_robust_object_pose_estimation_in_egocentric_views_under_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoXtreme: A Dataset for Robust Object Pose Estimation in Egocentric Views under Extreme Conditions
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25135](https://arxiv.org/abs/2603.25135)  
 **Code**: [https://taegyoun88.github.io/EgoXtreme/](https://taegyoun88.github.io/EgoXtreme/)  
 **Area**: Video Understanding / 6D Pose Estimation  
-**Keywords**: Egocentric View, 6D Pose Estimation, Extreme Conditions, Smart Glasses, Benchmark Dataset
+**Keywords**: Egocentric View, 6D Pose Estimation, Extreme Conditions, Smart Glasses, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/egoxtreme_a_dataset_for_robust_object_pose_estimation_in_egocentric_views_under_/](https://en.papernotes.org/CVPR2026/video_understanding/egoxtreme_a_dataset_for_robust_object_pose_estimation_in_egocentric_views_under_/)  
 
 ## TL;DR
 

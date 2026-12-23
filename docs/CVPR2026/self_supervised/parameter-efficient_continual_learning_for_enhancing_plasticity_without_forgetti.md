@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8c0a5039bb8e0e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-efficient Continual Learning for Enhancing Plasticity without Forgetting under Limited Model Capacity
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Parameter-efficient_Continual_Learning_for_Enhancing_Plasticity_without_Forgetting_under_Limited_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Continual Learning / Parameter Isolation  
-**Keywords**: Continual Learning, Parameter Isolation, Catastrophic Forgetting, Gradient Consistency, RL-based Pruning
+**Keywords**: Continual Learning, Parameter Isolation, Catastrophic Forgetting, Gradient Consistency, RL-based Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/](https://en.papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/)  
 
 ## TL;DR
 GRAPA is a parameter-efficient continual learning method designed for "capacity-limited" scenarios. It first identifies safely reusable frozen parameters from old tasks using gradient direction consistency, and then adaptively determines a "just enough" pruning rate for each new task via A2C reinforcement learning. This significantly enhances plasticity (learning new tasks) without sacrificing stability (no forgetting). On six heterogeneous task sequences, it achieves an average accuracy improvement of up to 7.67%, with gains up to 14.92% on subsequent complex tasks.

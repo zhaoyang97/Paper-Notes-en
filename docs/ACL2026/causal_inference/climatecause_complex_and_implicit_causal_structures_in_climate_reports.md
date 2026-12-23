@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cb59706e962c4bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClimateCause: Complex and Implicit Causal Structures in Climate Reports
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14856](https://arxiv.org/abs/2604.14856)  
 **Code**: [GitHub](https://github.com/laallein/ClimateCause)  
 **Area**: Causal Inference / Datasets  
-**Keywords**: Causal Discovery, Climate Change, Implicit Causality, Nested Causality, IPCC Reports
+**Keywords**: Causal Discovery, Climate Change, Implicit Causality, Nested Causality, IPCC Reports  
+**Web**: [https://en.papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/](https://en.papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/)  
 
 ## TL;DR
 ClimateCause constructs the first expert-annotated dataset for complex and implicit causal structures in climate reports (874 causal relations), supporting nested causality, multi-event decomposition, correlation direction, and spatio-temporal context labeling. It proposes a readability metric based on causal graph semantic complexity, with LLM benchmarking revealing that causal chain reasoning remains a significant challenge.

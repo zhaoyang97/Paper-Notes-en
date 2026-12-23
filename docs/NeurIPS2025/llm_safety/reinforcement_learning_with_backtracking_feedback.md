@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1a4471b5e75d0bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/reinforcement_learning_with_backtracking_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/reinforcement_learning_with_backtracking_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning with Backtracking Feedback
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.08377](https://arxiv.org/abs/2602.08377)  
 **Code**: Available  
 **Area**: AI Safety
-**Keywords**: RL, backtracking feedback, exploration strategy, credit assignment, trajectory optimization
+**Keywords**: RL, backtracking feedback, exploration strategy, credit assignment, trajectory optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/reinforcement_learning_with_backtracking_feedback/](https://en.papernotes.org/NeurIPS2025/llm_safety/reinforcement_learning_with_backtracking_feedback/)  
 
 ## TL;DR
 

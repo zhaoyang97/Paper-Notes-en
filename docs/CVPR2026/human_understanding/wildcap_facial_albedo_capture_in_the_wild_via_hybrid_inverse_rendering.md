@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4605a5a96ebbce1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildCap: Facial Albedo Capture in the Wild via Hybrid Inverse Rendering
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.11237](https://arxiv.org/abs/2512.11237)  
 **Code**: [Released](https://arxiv.org/abs/2512.11237) (Code release declared in paper)  
 **Area**: Human Understanding  
-**Keywords**: facial albedo capture, inverse rendering, diffusion prior, texel grid lighting, in-the-wild
+**Keywords**: facial albedo capture, inverse rendering, diffusion prior, texel grid lighting, in-the-wild  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/](https://en.papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/)  
 
 ## TL;DR
 

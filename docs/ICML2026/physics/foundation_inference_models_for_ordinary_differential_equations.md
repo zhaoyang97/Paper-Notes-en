@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ced395017b490e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Inference Models for Ordinary Differential Equations
 
 **Conference**: ICML2026  
 **arXiv**: [2602.08733](https://arxiv.org/abs/2602.08733)  
 **Code**: https://fim4science.github.io/OpenFIM/intro.html  
 **Area**: Scientific Machine Learning / Dynamical Systems  
-**Keywords**: ODE Inference, Foundation Inference Models, Neural Operators, Zero-shot, Vector Fields
+**Keywords**: ODE Inference, Foundation Inference Models, Neural Operators, Zero-shot, Vector Fields  
+**Web**: [https://en.papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/](https://en.papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/)  
 
 ## TL;DR
 FIM-ODE amortizes the process of "inferring ordinary differential equation vector fields from noisy trajectories" into pre-training. Using an 8M-parameter Transformer neural operator pre-trained solely on low-degree polynomial ODE priors, it performs zero-shot vector field prediction in a single forward pass. It matches or exceeds the symbolic regression baseline ODEFormer on ODEBench with approximately 1/10 the parameters and 1/80 the training data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a59888d92806d28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/virus_infection_attack_on_llms_your_poisoning_can_spread_via_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/virus_infection_attack_on_llms_your_poisoning_can_spread_via_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Virus Infection Attack on LLMs: Your Poisoning Can Spread "VIA" Synthetic Data
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.23041](https://arxiv.org/abs/2509.23041)  
 **Code**: [GitHub](https://github.com/liangzid/VirusInfectionAttack)  
 **Area**: AI Security
-**Keywords**: data poisoning, synthetic data, backdoor attack, LLM security, poisoning propagation
+**Keywords**: data poisoning, synthetic data, backdoor attack, LLM security, poisoning propagation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/virus_infection_attack_on_llms_your_poisoning_can_spread_via_synthetic_data/](https://en.papernotes.org/NeurIPS2025/llm_safety/virus_infection_attack_on_llms_your_poisoning_can_spread_via_synthetic_data/)  
 
 ## TL;DR
 

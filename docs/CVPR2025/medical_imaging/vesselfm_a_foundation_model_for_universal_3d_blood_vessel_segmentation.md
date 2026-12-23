@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13ad12157ac7ec8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/vesselfm_a_foundation_model_for_universal_3d_blood_vessel_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/vesselfm_a_foundation_model_for_universal_3d_blood_vessel_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # vesselFM: A Foundation Model for Universal 3D Blood Vessel Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17386](https://arxiv.org/abs/2411.17386)  
 **Code**: [https://github.com/bwittmann/vesselFM](https://github.com/bwittmann/vesselFM)  
 **Area**: Medical Image  
-**Keywords**: Vessel segmentation, foundation model, domain randomization, flow matching, zero-shot generalization
+**Keywords**: Vessel segmentation, foundation model, domain randomization, flow matching, zero-shot generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/vesselfm_a_foundation_model_for_universal_3d_blood_vessel_segmentation/](https://en.papernotes.org/CVPR2025/medical_imaging/vesselfm_a_foundation_model_for_universal_3d_blood_vessel_segmentation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d195377f0cd1b784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aggregation Hides OOD Generalization Failures from Spurious Correlations
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.24884](https://arxiv.org/abs/2510.24884)  
 **Code**: [https://github.com/olawalesalaudeen/OODSELECT](https://github.com/olawalesalaudeen/OODSELECT)  
 **Area**: OOD Generalization / Robustness
-**Keywords**: OOD generalization, spurious correlations, aggregation bias, accuracy-on-the-line, subset analysis
+**Keywords**: OOD generalization, spurious correlations, aggregation bias, accuracy-on-the-line, subset analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/](https://en.papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/)  
 
 ## TL;DR
 This paper reveals the "aggregation masking" phenomenon in OOD generalization benchmarks: while aggregate evaluation exhibits accuracy-on-the-line (AoTL)—a positive correlation between ID and OOD accuracy—the proposed OODSelect method can identify large, semantically coherent subsets (up to 75%) from the same OOD data on which higher ID accuracy corresponds to lower OOD accuracy (Pearson R as low as −0.92), demonstrating that the harm of spurious correlations is systematically concealed by aggregate evaluation.

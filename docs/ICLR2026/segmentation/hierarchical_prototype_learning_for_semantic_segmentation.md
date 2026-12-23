@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f4356332a7782faf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/hierarchical_prototype_learning_for_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/hierarchical_prototype_learning_for_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Prototype Learning for Semantic Segmentation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f4356332a7782faf
 **Code**: To be confirmed  
 **Area**: Semantic Segmentation / Hierarchical Semantics / Prototypical Contrastive Learning  
 **Keywords**: Hierarchical Prototypes, Contrastive Learning, Coarse-to-fine, Training-time Augmentation, Zero Inference Cost  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/hierarchical_prototype_learning_for_semantic_segmentation/](https://en.papernotes.org/ICLR2026/segmentation/hierarchical_prototype_learning_for_semantic_segmentation/)  
 
 ## TL;DR
 HiPoSeg attaches a "high-level + low-level" category prototype memory bank to the output of a segmentation model. It employs hierarchical contrastive learning and cross-layer margin alignment to organize the representation space following the human visual approach of "identifying the whole before distinguishing parts." As a pure training-time plugin with zero inference overhead, it achieves an average +3.07%p mIoU gain across four benchmarks.

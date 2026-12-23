@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c7eacca19c98def
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.18951](https://arxiv.org/abs/2506.18951)  
 **Code**: [https://bird-critic.github.io/](https://bird-critic.github.io/)  
 **Area**: AI Safety
-**Keywords**: SQL debugging, LLM Agent, database security, code repair, open-source models
+**Keywords**: SQL debugging, LLM Agent, database security, code repair, open-source models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/](https://en.papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/)  
 
 ## TL;DR
 

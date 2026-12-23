@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a8575ab7ae69bd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASTRA: An Automated Framework for Strategy Discovery, Retrieval, and Evolution for Jailbreaking LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.02356](https://arxiv.org/abs/2511.02356)  
 **Code**: None  
 **Area**: AI Safety / Automated Jailbreaking  
-**Keywords**: Jailbreak Attacks, Strategy Bank, Closed-loop Learning, RAG Retrieval, Black-box Red Teaming
+**Keywords**: Jailbreak Attacks, Strategy Bank, Closed-loop Learning, RAG Retrieval, Black-box Red Teaming  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/](https://en.papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/)  
 
 ## TL;DR
 ASTRA treats every jailbreak attempt as a learning opportunity. By distilling strategies into a three-tier vector library ("Effective / Promising / Ineffective") based on continuous scores from 1-10, subsequent attacks reuse experience through similarity retrieval. It achieves an 80.6% Attack Success Rate (ASR) across 8 mainstream LLMs with an average of only 2.4 queries.

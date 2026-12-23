@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 319d7383b6072b80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreaking Vision-Language Models via Dissonance-Guided Suffix Optimization and Image-Phrase Injection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pi_Jailbreaking_Vision-Language_Models_via_Dissonance-Guided_Suffix_Optimization_and_Image-Phrase_Injection_CVPR_2026_paper.html)  
 **Code**: https://github.com/TrustedLLM/DGSIP  
 **Area**: Safety  
-**Keywords**: VLM Jailbreak, Adversarial Suffix, Predictive Dissonance, Image-Phrase Injection, Cross-model Transfer
+**Keywords**: VLM Jailbreak, Adversarial Suffix, Predictive Dissonance, Image-Phrase Injection, Cross-model Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/](https://en.papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/)  
 
 ## TL;DR
 DGSIP utilizes an "unaligned guide model" and the **predictive distribution difference (dissonance)** at each token position relative to the target VLM to perform gradient-free searches for adversarial suffixes. When suffix optimization reaches a plateau, it switches to a visual injection mechanism that renders induction phrases into the image. This alternating process achieves a 100% attack success rate on MiniGPT-4 and InstructBLIP using AdvBench and demonstrates significant transferability to black-box commercial models like GPT-4o-Mini, Gemini, and Qwen2.5-VL.

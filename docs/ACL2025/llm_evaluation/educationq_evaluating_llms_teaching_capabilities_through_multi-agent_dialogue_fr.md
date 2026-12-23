@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9b8418d620a2d63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.14928](https://arxiv.org/abs/2504.14928)  
 **Code**: [github](https://github.com/SunriserFuture/EducationQ)  
 **Area**: LLM Evaluation  
-**Keywords**: Teaching Capability Evaluation, Multi-Agent, Formative Assessment, Educational AI, LLM-as-Teacher
+**Keywords**: Teaching Capability Evaluation, Multi-Agent, Formative Assessment, Educational AI, LLM-as-Teacher  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/](https://en.papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/)  
 
 ## TL;DR
 

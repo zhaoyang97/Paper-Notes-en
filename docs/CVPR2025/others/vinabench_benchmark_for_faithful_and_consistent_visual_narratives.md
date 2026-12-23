@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8e9cc2283380a70b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/) for clean math rendering, diagrams, and cross-venue search.
+
 # VinaBench: Benchmark for Faithful and Consistent Visual Narratives
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20871](https://arxiv.org/abs/2503.20871)  
 **Code**: [https://silin159.github.io/Vina-Bench](https://silin159.github.io/Vina-Bench)  
 **Area**: LLM Evaluation  
-**Keywords**: Visual Narrative, Consistency Evaluation, Commonsense Constraints, Discourse Structure, Benchmark Dataset
+**Keywords**: Visual Narrative, Consistency Evaluation, Commonsense Constraints, Discourse Structure, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/](https://en.papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/)  
 
 ## TL;DR
 

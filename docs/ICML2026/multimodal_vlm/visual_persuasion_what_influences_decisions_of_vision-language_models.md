@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb6ca8df6c4763df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/visual_persuasion_what_influences_decisions_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/visual_persuasion_what_influences_decisions_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Persuasion: What Influences the Decisions of Vision-Language Models?
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.15278](https://arxiv.org/abs/2602.15278)  
 **Code**: https://github.com/MaggieCherepLabs  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Persuasion, VLM Decision-making, Visual Preferences, Prompt Optimization, Interpretability
+**Keywords**: Visual Persuasion, VLM Decision-making, Visual Preferences, Prompt Optimization, Interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/visual_persuasion_what_influences_decisions_of_vision-language_models/](https://en.papernotes.org/ICML2026/multimodal_vlm/visual_persuasion_what_influences_decisions_of_vision-language_models/)  
 
 ## TL;DR
 This paper systematically uses image editing models to modify visual attributes (maintaining semantic invariance) and discovers significant visual preferences in VLMs. It proposes three visual prompt optimization methods to reveal these preferences, develops an automatic interpretability pipeline to understand the visual themes driving decisions, and mitigates risks through visual normalization.

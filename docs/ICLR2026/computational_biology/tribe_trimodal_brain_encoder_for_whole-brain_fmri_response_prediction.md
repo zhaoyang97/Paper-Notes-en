@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6d7da1a58e3d08f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRIBE: Trimodal Brain Encoder for Whole-Brain fMRI Response Prediction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=biegtqdqmg](https://openreview.net/forum?id=biegtqdqmg)  
 **Code**: https://github.com/facebookresearch/algonauts-2025  
 **Area**: Computational Neuroscience / Brain Encoding / Multimodal  
-**Keywords**: Brain Encoding, fMRI Response Prediction, Multimodal Fusion, Transformer, Cross-subject Modeling
+**Keywords**: Brain Encoding, fMRI Response Prediction, Multimodal Fusion, Transformer, Cross-subject Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/](https://en.papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/)  
 
 ## TL;DR
 TRIBE feeds intermediate layer representations from three pre-trained foundation models (text, audio, and video) into a temporal Transformer to predict fMRI responses of 1000 brain parcels end-to-end. By integrating "nonlinear + cross-subject + multimodal" designs, it won the Algonauts 2025 Brain Encoding Competition with a significant lead among 267 teams.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0eabb0f883cfd7d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/distributional_open-ended_evaluation_of_llm_cultural_value_alignment_based_on_va/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/distributional_open-ended_evaluation_of_llm_cultural_value_alignment_based_on_va/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Open-Ended Evaluation of LLM Cultural Value Alignment Based on Value Codebook
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 0eabb0f883cfd7d6
 **Code**: None  
 **Area**: LLM Alignment / Cultural Value Evaluation  
 **Keywords**: Cultural Alignment, Value Evaluation, Value Codebook, Rate-Distortion, Unbalanced Optimal Transport  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/distributional_open-ended_evaluation_of_llm_cultural_value_alignment_based_on_va/](https://en.papernotes.org/ICML2026/aigc_detection/distributional_open-ended_evaluation_of_llm_cultural_value_alignment_based_on_va/)  
 
 ## TL;DR
 DOVE utilizes rate-distortion variational optimization to automatically construct a compact "Value Codebook" from 10,000 human texts. It then uses Unbalanced Optimal Transport (UOT) to measure distribution differences between human and LLM long-form texts in the value space, improving the "Evaluation-Downstream Task" correlation from $\le 24\%$ in baselines to $31.56\%$ across 12 LLMs.

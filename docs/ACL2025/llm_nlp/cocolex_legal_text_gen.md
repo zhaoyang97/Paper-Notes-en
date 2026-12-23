@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c9a913d30a0b9bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cocolex_legal_text_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cocolex_legal_text_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCoLex: Confidence-guided Copy-based Decoding for Grounded Legal Text Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2508.05534](https://arxiv.org/abs/2508.05534)  
 **Code**: None (JPMorgan AI Research)  
 **Area**: LLM (Other)  
-**Keywords**: legal text generation, copy mechanism, decoding strategy, faithfulness, RAG
+**Keywords**: legal text generation, copy mechanism, decoding strategy, faithfulness, RAG  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cocolex_legal_text_gen/](https://en.papernotes.org/ACL2025/llm_nlp/cocolex_legal_text_gen/)  
 
 ## TL;DR
 

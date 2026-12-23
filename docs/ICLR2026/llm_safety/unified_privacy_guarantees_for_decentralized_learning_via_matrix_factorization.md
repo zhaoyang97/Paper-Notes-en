@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa2dc2610d06411f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Privacy Guarantees for Decentralized Learning via Matrix Factorization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.17480](https://arxiv.org/abs/2510.17480)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Decentralized learning, matrix factorization, differential privacy, correlated noise, gossip protocol
+**Keywords**: Decentralized learning, matrix factorization, differential privacy, correlated noise, gossip protocol  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/](https://en.papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/)  
 
 ## TL;DR
 This paper unifies multiple algorithms and trust models in decentralized learning (DL) into a Matrix Factorization (MF) framework. It generalizes privacy guarantees to broader matrix types and proposes the MAFALDA-SGD algorithm, which significantly outperforms existing methods on synthetic and real graph topologies by optimizing noise correlation.

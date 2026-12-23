@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 212f9f2ce5b64919
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # ABC-Former: Auxiliary Bimodal Cross-domain Transformer with Interactive Channel Attention
 
 **Conference**: CVPR 2025  
 **Code**: [https://github.com/ytpeng-aimlab/ABC-Former](https://github.com/ytpeng-aimlab/ABC-Former)  
 **Area**: Image Restoration  
-**Keywords**: White Balance, bimodal, cross-domain Transformer, interactive channel attention, CIELab histogram
+**Keywords**: White Balance, bimodal, cross-domain Transformer, interactive channel attention, CIELab histogram  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/](https://en.papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/)  
 
 ## TL;DR
 This paper proposes ABC-Former, which introduces CIELab color space and RGB histograms as auxiliary bimodal information. It utilizes a cross-domain Transformer and an Interactive Channel Attention (ICA) module to achieve cross-modal transfer of global color knowledge, achieving SOTA performance in sRGB white balance correction tasks. It is also extended to ABC-FormerM to handle mixed illumination scenarios.

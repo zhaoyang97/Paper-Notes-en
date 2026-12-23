@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9283e6400cba5f1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/genir_generative_visual_feedback_for_mental_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/genir_generative_visual_feedback_for_mental_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenIR: Generative Visual Feedback for Mental Image Retrieval
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06220](https://arxiv.org/abs/2506.06220)  
 **Code**: [mikelmh025/generative_ir](https://github.com/mikelmh025/generative_ir)  
 **Area**: Image Retrieval / Image Generation
-**Keywords**: Interactive Retrieval, Visual Feedback, Diffusion Models, Mental Image Retrieval, Multi-round Query Refinement
+**Keywords**: Interactive Retrieval, Visual Feedback, Diffusion Models, Mental Image Retrieval, Multi-round Query Refinement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/genir_generative_visual_feedback_for_mental_image_retrieval/](https://en.papernotes.org/NeurIPS2025/image_generation/genir_generative_visual_feedback_for_mental_image_retrieval/)  
 
 ## TL;DR
 

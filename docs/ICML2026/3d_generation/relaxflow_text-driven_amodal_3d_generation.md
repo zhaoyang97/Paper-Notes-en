@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d00af168a136079a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RelaxFlow: Text-Driven Amodal 3D Generation
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2603.05425](https://arxiv.org/abs/2603.05425)  
 **Code**: https://github.com/viridityzhu/RelaxFlow  
 **Area**: 3D Generation & Editing  
-**Keywords**: amodal 3D generation, text-driven, training-free, low-pass relaxation, dual-branch flow model
+**Keywords**: amodal 3D generation, text-driven, training-free, low-pass relaxation, dual-branch flow model  
+**Web**: [https://en.papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/](https://en.papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/)  
 
 ## TL;DR
 RelaxFlow formulates "text-driven completion of occluded 3D objects" as a problem of **decoupling control granularity for dual objectives**. It proposes a training-free dual-branch inference framework: an observation branch maintains pixel-level hard constraints, while a semantic prior branch achieves low-pass relaxation through "multi-prior consensus + Gaussian blur on attention logits." The work theoretically proves that this relaxation is equivalent to low-pass filtering the generative vector field, reducing Point-FID from 100.38 to 81.11 on SOTA models like SAM3D/TRELLIS.

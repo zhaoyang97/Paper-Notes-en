@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b957ff7047ee126a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrEditor3D: Fast and Precise 3D Shape Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06592](https://arxiv.org/abs/2412.06592)  
 **Code**: [Project Page](https://ziyaerkoc.com/preditor3d)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Editing, Training-free, Multi-view Diffusion, 3D Segmentation, Mesh Editing
+**Keywords**: 3D Editing, Training-free, Multi-view Diffusion, 3D Segmentation, Mesh Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/](https://en.papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/)  
 
 ## TL;DR
 

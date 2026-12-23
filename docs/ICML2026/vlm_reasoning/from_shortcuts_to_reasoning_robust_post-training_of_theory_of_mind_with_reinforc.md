@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03bdecabe5ba2be9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Shortcuts to Reasoning: Robust Post-Training of Theory of Mind with Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.09092](https://arxiv.org/abs/2606.09092)  
 **Code**: https://github.com/jkz-338/Robust-ToM-RL  
 **Area**: LLM Reasoning / Theory of Mind (ToM) / Reinforcement Learning Fine-Tuning  
-**Keywords**: Theory of Mind, RLVR, Thinking-RFT, Data Shortcut, Verifiable Reward
+**Keywords**: Theory of Mind, RLVR, Thinking-RFT, Data Shortcut, Verifiable Reward  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/](https://en.papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/)  
 
 ## TL;DR
 The authors first reveal that mainstream ToM datasets are contaminated by "shortcuts" (achieving 99% accuracy via spurious correlations rather than true mental reasoning). They propose a lightweight auditing framework to filter these datasets and systematically demonstrate on four shortcut-free datasets that reinforcement fine-tuning with explicit reasoning chains (Thinking-RFT) outperforms SFT by 6% on average (approximately 10% in higher-order/multimodal scenarios) and exhibits better generalization and counterfactual robustness because RL teaches the model to anchor reasoning on true causal cues.

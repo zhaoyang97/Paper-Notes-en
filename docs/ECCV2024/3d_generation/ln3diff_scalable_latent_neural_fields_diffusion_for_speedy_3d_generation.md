@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 692b79acaa6e6c53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LN3Diff: Scalable Latent Neural Fields Diffusion for Speedy 3D Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12019](https://arxiv.org/abs/2403.12019)  
 **Code**: [Project Page](https://nirvanalan.github.io/projects/ln3diff)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Latent Diffusion Models, Neural Fields, Tri-plane Representation, VAE
+**Keywords**: 3D Generation, Latent Diffusion Models, Neural Fields, Tri-plane Representation, VAE  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/](https://en.papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/)  
 
 ## TL;DR
 

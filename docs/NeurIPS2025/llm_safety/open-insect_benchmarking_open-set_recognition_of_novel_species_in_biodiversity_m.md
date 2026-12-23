@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4ea1d0b055a1739
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/open-insect_benchmarking_open-set_recognition_of_novel_species_in_biodiversity_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/open-insect_benchmarking_open-set_recognition_of_novel_species_in_biodiversity_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-Insect: Benchmarking Open-Set Recognition of Novel Species in Biodiversity Monitoring
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.01691](https://arxiv.org/abs/2503.01691)  
 **Code**: [GitHub](https://github.com/RolnickLab/Open-Insect)  
 **Area**: Safety  
-**Keywords**: open-set recognition, fine-grained classification, insect species discovery, OOD detection, biodiversity monitoring
+**Keywords**: open-set recognition, fine-grained classification, insect species discovery, OOD detection, biodiversity monitoring  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/open-insect_benchmarking_open-set_recognition_of_novel_species_in_biodiversity_m/](https://en.papernotes.org/NeurIPS2025/llm_safety/open-insect_benchmarking_open-set_recognition_of_novel_species_in_biodiversity_m/)  
 
 ## TL;DR
 

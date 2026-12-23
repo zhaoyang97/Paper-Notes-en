@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: fd03b1c111b81176
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Scaling for Flow Models via Stochastic Generation and Rollover Budget Forcing
 
 **Conference**: NeurIPS2025
 **arXiv**: [2503.19385](https://arxiv.org/abs/2503.19385)  
 **Code**: [flow-inference-time-scaling](https://flow-inference-time-scaling.github.io/)  
 **Area**: Image Generation / Inference-Time Scaling
-**Keywords**: Flow Models, Inference-Time Scaling, Particle Sampling, SDE Conversion, Interpolant Conversion, Rollover Budget Forcing, FLUX
+**Keywords**: Flow Models, Inference-Time Scaling, Particle Sampling, SDE Conversion, Interpolant Conversion, Rollover Budget Forcing, FLUX  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/](https://en.papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/)  
 
 ## TL;DR
 

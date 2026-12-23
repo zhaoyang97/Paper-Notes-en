@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b1dfdc9b69420bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/) for clean math rendering, diagrams, and cross-venue search.
+
 # CFO: Learning Continuous-Time PDE Dynamics via Flow-Matched Neural Operators
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IQhaeSzyup](https://openreview.net/forum?id=IQhaeSzyup)  
 **Code**: https://github.com/shannon-hou/CFO_official  
 **Area**: PDE Neural Operators / Scientific Computing  
-**Keywords**: Neural Operators, Flow Matching, Continuous-time Dynamics, PDE Surrogate Models, Time Resolution Invariance
+**Keywords**: Neural Operators, Flow Matching, Continuous-time Dynamics, PDE Surrogate Models, Time Resolution Invariance  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/](https://en.papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/)  
 
 ## TL;DR
 CFO "borrows" flow matching from generative modeling to learn the right-hand side (RHS) dynamics of time-varying PDEs. By fitting splines to trajectories and using finite differences to estimate temporal derivatives at nodes as velocity field labels, it trains a neural operator to regress this analytical velocity. This bypasses backpropagating through ODE solvers (unlike Neural ODEs), enables training on irregular time grids, and allows inference at arbitrary resolutions. Using only 25% irregularly sampled data, it reduces relative error by up to 87% compared to full-data autoregressive baselines.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6b4f21f4812b47bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Solution to Video Fusion: From Multi-Frame Learning to Benchmarking
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -22,7 +25,8 @@ content_hash: 6b4f21f4812b47bb
 **Code**: [vfbench.github.io](https://vfbench.github.io)  
 **Area**: Medical Imaging
 **Keywords**: video fusion, multi-frame learning, optical flow alignment, temporal consistency, benchmark
-**Authors**: Zixiang Zhao (ETH Zürich), Haowen Bai, Bingxin Ke, Yukun Cui, Lilun Deng, Yulun Zhang, Kai Zhang, Konrad Schindler
+**Authors**: Zixiang Zhao (ETH Zürich), Haowen Bai, Bingxin Ke, Yukun Cui, Lilun Deng, Yulun Zhang, Kai Zhang, Konrad Schindler  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/](https://en.papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/)  
 
 ## TL;DR
 

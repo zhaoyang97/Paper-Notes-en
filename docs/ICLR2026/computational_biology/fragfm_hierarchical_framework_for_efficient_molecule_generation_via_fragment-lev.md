@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21b057fdadcd1ca9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/) for clean math rendering, diagrams, and cross-venue search.
+
 # FragFM: Hierarchical Framework for Efficient Molecule Generation via Fragment-Level Discrete Flow Matching
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 21b057fdadcd1ca9
 **Code**: [https://github.com/lee-jwon/FragFM](https://github.com/lee-jwon/FragFM)  
 **Area**: Computational Biology / Molecular Graph Generation  
 **Keywords**: Molecular Generation, Fragment-level Generation, Discrete Flow Matching, Coarse-to-fine Autoencoder, Natural Product Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/](https://en.papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/)  
 
 ## TL;DR
 FragFM elevates molecular generation to the level of "chemical fragments": it employs discrete flow matching for sampling on fragment-level graphs, followed by a coarse-to-fine autoencoder for lossless reduction to the atomic level. Combined with a "random fragment bag" strategy to bypass fixed vocabulary constraints, it generates larger, more realistic, and controllable molecules with fewer denoising steps.

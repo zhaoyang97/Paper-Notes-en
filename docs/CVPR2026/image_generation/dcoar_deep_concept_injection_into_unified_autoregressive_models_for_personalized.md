@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49cdaf8ae1c24738
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCoAR: Deep Concept Injection into Unified Autoregressive Models for Personalized Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_DCoAR_Deep_Concept_Injection_into_Unified_Autoregressive_Models_for_Personalized_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Personalized Customization  
-**Keywords**: Personalized Generation, Unified Autoregressive Models, Concept Injection, Style Customization, Parameter-Efficient
+**Keywords**: Personalized Generation, Unified Autoregressive Models, Concept Injection, Style Customization, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/](https://en.papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/)  
 
 ## TL;DR
 DCoAR upgrades "concept injection" from a single-layer input token insertion to layer-wise injection of learnable multimodal tokens across multiple Transformer layers of a unified autoregressive model, incorporating two regularization terms: Dual Prior Preservation (DPP) and Context Self-Regularization (CASR). While completely freezing the backbone and maintaining trainable parameters under 0.1M, it achieves subject fidelity close to fine-tuning methods requiring hundreds of megabytes of parameters, while enabling training-free composition of any subject in any style.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48ea1be60b6e9abf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/structure-aware_domain_knowledge_injection_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/structure-aware_domain_knowledge_injection_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-aware Domain Knowledge Injection for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.16724](https://arxiv.org/abs/2407.16724)  
 **Code**: [https://github.com/alibaba/struxgpt](https://github.com/alibaba/struxgpt)  
 **Area**: LLM (Other)  
-**Keywords**: Domain Knowledge Injection, Structured Learning, Continual Pre-training, Knowledge Taxonomy, Data-efficient
+**Keywords**: Domain Knowledge Injection, Structured Learning, Continual Pre-training, Knowledge Taxonomy, Data-efficient  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/structure-aware_domain_knowledge_injection_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/structure-aware_domain_knowledge_injection_for_large_language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00ccbdc3bef5181e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-Spatial Entanglement Learning for Camouflaged Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.01686](https://arxiv.org/abs/2409.01686)  
 **Code**: [Available](https://github.com/CSYSI/FSEL)  
 **Area**: Image Segmentation  
-**Keywords**: Camouflaged Object Detection, Frequency Domain Learning, Spatial-Frequency Entanglement, Transformer, Fourier Transform
+**Keywords**: Camouflaged Object Detection, Frequency Domain Learning, Spatial-Frequency Entanglement, Transformer, Fourier Transform  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/](https://en.papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)  
 
 ## TL;DR
 

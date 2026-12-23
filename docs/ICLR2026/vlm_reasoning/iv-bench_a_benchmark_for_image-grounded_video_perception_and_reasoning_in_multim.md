@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c745f7821f8e925b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # IV-Bench: A Benchmark for Image-Grounded Video Perception and Reasoning in Multimodal LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c745f7821f8e925b
 **Code**: [https://github.com/multimodal-art-projection/IV-Bench](https://github.com/multimodal-art-projection/IV-Bench)  
 **Area**: Multimodal Evaluation / Video Understanding / VLM Reasoning  
 **Keywords**: Image-Grounded Video Understanding, Multimodal Benchmark, Video Perception, Video Reasoning, MLLM Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/](https://en.papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/)  
 
 ## TL;DR
 IV-Bench is the first benchmark for "Image-Grounded Video Perception and Reasoning"—using an **externally sourced** reference image as visual context to query video content. With 966 videos, 2,560 image-text queries, and 13 task categories, it reveals that the strongest MLLMs achieve only 28.9% accuracy (compared to 88.8% for humans), exposing the fragility of current models' ability to understand videos via visual anchors.

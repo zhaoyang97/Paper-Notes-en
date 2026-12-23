@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ee5e361d87f405a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/good_reasoning_makes_good_demonstrations_implicit_reasoning_quality_supervision_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/good_reasoning_makes_good_demonstrations_implicit_reasoning_quality_supervision_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Good Reasoning Makes Good Demonstrations: Implicit Reasoning Quality Supervision via In-Context Reinforcement Learning
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: ee5e361d87f405a3
 **Code**: https://github.com/Mithas-114/IC-DAPO  
 **Area**: Reinforcement Learning / LLM Reasoning / RLVR  
 **Keywords**: RLVR, Evidence Gain, in-context learning, DAPO, mathematical reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/good_reasoning_makes_good_demonstrations_implicit_reasoning_quality_supervision_/](https://en.papernotes.org/ACL2026/reinforcement_learning/good_reasoning_makes_good_demonstrations_implicit_reasoning_quality_supervision_/)  
 
 ## TL;DR
 This paper points out that RLVR cannot distinguish between "high-quality reasoning for a correct answer" and "low-quality reasoning that happens to get the answer right." It proposes using the pedagogical utility of a demonstration, termed Evidence Gain, as an implicit quality signal. By employing In-Context RLVR, the model improves mathematical reasoning accuracy and quality without training a PRM.

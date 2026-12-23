@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f308dc226b6a490
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIR-DIFF: Sparse Image Sets Restoration with Multi-View Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14463](https://arxiv.org/abs/2503.14463)  
 **Code**: [Project Page](https://myc634.github.io/sirdiff/)  
 **Area**: 3D Vision  
-**Keywords**: Multi-view image restoration, Diffusion model, 3D consistency, Deblurring, Super-resolution
+**Keywords**: Multi-view image restoration, Diffusion model, 3D consistency, Deblurring, Super-resolution  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/](https://en.papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/)  
 
 ## TL;DR
 

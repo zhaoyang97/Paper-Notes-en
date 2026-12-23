@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: a4c9e3715210f87d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/rapverse_coherent_vocals_and_whole-body_motion_generation_from_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/rapverse_coherent_vocals_and_whole-body_motion_generation_from_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # RapVerse: Coherent Vocals and Whole-Body Motion Generation from Text
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: a4c9e3715210f87d
 - **Code**: [Project Page](https://jiabenchen.github.io/RapVerse/)
 - **Area**: 3D Vision
 - **Keywords**: Text-to-Motion, Singing Voice Synthesis, Whole-Body Motion Generation, Multimodal Generation, Autoregressive Models
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/rapverse_coherent_vocals_and_whole-body_motion_generation_from_text/](https://en.papernotes.org/ICCV2025/human_understanding/rapverse_coherent_vocals_and_whole-body_motion_generation_from_text/)
 
 ## TL;DR
 

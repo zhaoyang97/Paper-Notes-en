@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: f9af8de4424013c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tune-Your-Style: Intensity-Tunable 3D Style Transfer with Gaussian Splatting
 
 ## Paper Information
@@ -19,6 +22,7 @@ content_hash: f9af8de4424013c7
 - **Code**: [Project Page](https://zhao-yian.github.io/TuneStyle)
 - **Area**: 3D Vision / 3D Style Transfer
 - **Keywords**: 3D Gaussian Splatting, style transfer, intensity-tunable, diffusion model prior, cross-view consistency
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/](https://en.papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/)
 
 ## TL;DR
 This paper proposes Tune-Your-Style, the first intensity-tunable 3D style transfer paradigm, which explicitly models style intensity via Gaussian neurons and parameterizes a learnable style tuner. Combined with a two-stage optimization strategy, the method enables users to freely adjust the degree of style injection without retraining.

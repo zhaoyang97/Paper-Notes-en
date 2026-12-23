@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 252d609a60c50789
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conversational Learning Diagnosis via Reasoning Multi-Turn Interactive Learning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2603.03236](https://arxiv.org/abs/2603.03236)  
 **Code**: [https://github.com/fannazya/ParLD](https://github.com/fannazya/ParLD)  
 **Area**: LLM Agent  
-**Keywords**: Conversational Learning Diagnosis, Knowledge Tracing, Multi-Agent Collaboration, Cognitive State, LLM
+**Keywords**: Conversational Learning Diagnosis, Knowledge Tracing, Multi-Agent Collaboration, Cognitive State, LLM  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/](https://en.papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/)  
 
 ## TL;DR
 This paper proposes ParLD (Preview-Analyze-Reason framework), which leverages multi-agent collaboration to achieve fine-grained, turn-level diagnosis of students' cognitive states during conversational learning. ParLD outperforms traditional knowledge tracing methods by 10% on performance prediction and substantially improves tutoring outcomes.

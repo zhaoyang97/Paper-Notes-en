@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 119ba9671505628d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ordinal Label-Distribution Learning with Constrained Asymmetric Priors for Imbalanced Retinal Grading
 
 **Conference**: NeurIPS 2025 Workshop (GenAI for Health)  
 **arXiv**: [2509.26146](https://arxiv.org/abs/2509.26146)  
 **Code**: N/A  
 **Area**: Medical Imaging / Ordinal Classification  
-**Keywords**: diabetic retinopathy, ordinal classification, Wasserstein autoencoder, label distribution, imbalanced learning
+**Keywords**: diabetic retinopathy, ordinal classification, Wasserstein autoencoder, label distribution, imbalanced learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/](https://en.papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/)  
 
 ## TL;DR
 This paper proposes CAP-WAE (Constrained Asymmetric Prior Wasserstein Autoencoder), which addresses the challenges of long-tailed distribution and ordinal structure in diabetic retinopathy (DR) grading through three innovations: asymmetric priors, a margin-aware orthogonality and compactness loss, and a direction-aware ordinal loss, achieving state-of-the-art performance on multiple DR benchmarks.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9bf0d87d4eb0f279
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISCO: Mitigating Bias in Deep Learning with Conditional Distance Correlation
 
 **Conference**: ICML2026 Oral  
 **arXiv**: [2506.11653](https://arxiv.org/abs/2506.11653)  
 **Code**: https://github.com/yakamoz5/DISCO  
 **Area**: AI Safety / Fairness & Bias Mitigation / Causal Representation Learning  
-**Keywords**: Anti-causal Model, Conditional Distance Correlation, Shortcut Learning, Causal Stability, Single-step Differentiable Estimation
+**Keywords**: Anti-causal Model, Conditional Distance Correlation, Shortcut Learning, Causal Stability, Single-step Differentiable Estimation  
+**Web**: [https://en.papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/](https://en.papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/)  
 
 ## TL;DR
 Using an anti-causal graph, the authors unify three types of biases—confounder, collider, and mediator—into a single conditional independence criterion $\hat{Y} \perp \mathbf{B} \mid Y$. They design sDISCO, a single-step differentiable estimator with $O(n^2)$ memory complexity, which serves as a regularization term to penalize conditional distance correlation in any gradient-trained network, thereby mitigating multiple biases and scaling to multi-bias scenarios.

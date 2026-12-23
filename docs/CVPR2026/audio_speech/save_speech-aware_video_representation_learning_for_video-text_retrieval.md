@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 0954bd21a1fbbd4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/save_speech-aware_video_representation_learning_for_video-text_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/save_speech-aware_video_representation_learning_for_video-text_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAVE: Speech-Aware Video Representation Learning for Video-Text Retrieval
+
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/save_speech-aware_video_representation_learning_for_video-text_retrieval/](https://en.papernotes.org/CVPR2026/audio_speech/save_speech-aware_video_representation_learning_for_video-text_retrieval/)  
 
 | Information | Content |
 |------|------|

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7da9976279945f21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2H-DPO: Hardness-Aware Preference Optimization for Vision-Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18512](https://arxiv.org/abs/2604.18512)  
 **Code**: None  
 **Area**: Multimodal VLM / Preference Alignment  
-**Keywords**: Multi-image reasoning, DPO preference optimization, visual search, hardness grading, VLM alignment
+**Keywords**: Multi-image reasoning, DPO preference optimization, visual search, hardness grading, VLM alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/](https://en.papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/)  
 
 ## TL;DR
 

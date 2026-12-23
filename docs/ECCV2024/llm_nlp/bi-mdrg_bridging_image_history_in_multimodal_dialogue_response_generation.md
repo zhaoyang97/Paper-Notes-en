@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 607539e10ede7a4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BI-MDRG: Bridging Image History in Multimodal Dialogue Response Generation
 
 **Conference**: ECCV2024  
 **arXiv**: [2408.05926](https://arxiv.org/abs/2408.05926)  
 **Code**: [hee-suk-yoon/BI-MDRG](https://github.com/hee-suk-yoon/BI-MDRG)  
 **Area**: LLM (Other)  
-**Keywords**: Multimodal Dialogue, Image Consistency, Vision-Language Models, Text-to-Image Generation, Dialogue Response Generation
+**Keywords**: Multimodal Dialogue, Image Consistency, Vision-Language Models, Text-to-Image Generation, Dialogue Response Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/](https://en.papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)  
 
 ## TL;DR
 

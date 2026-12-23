@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bb5f9925c940d37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Models Create Cross-Modal Task Representations
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.22330](https://arxiv.org/abs/2410.22330)  
 **Code**: [https://github.com/g-luo/vlm_cross_modal_reps](https://github.com/g-luo/vlm_cross_modal_reps)  
 **Area**: Multimodal VLM  
-**Keywords**: Task vectors, cross-modal representations, VLM inner mechanisms, cross-modal transfer, in-context learning
+**Keywords**: Task vectors, cross-modal representations, VLM inner mechanisms, cross-modal transfer, in-context learning  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/](https://en.papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/)  
 
 ## TL;DR
 This paper discovers that autoregressive vision-language models (VLMs) compress conceptually equivalent inputs (whether text/image examples, instructions, or few-shot prompts) into a shared "task vector". It validates the existence and utility of such representational alignment through cross-modal patching experiments.

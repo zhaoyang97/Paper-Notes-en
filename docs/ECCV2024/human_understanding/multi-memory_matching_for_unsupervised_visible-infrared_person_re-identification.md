@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4e747e39aaa7e66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Memory Matching for Unsupervised Visible-Infrared Person Re-Identification
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.06825](https://arxiv.org/abs/2401.06825)  
 **Code**: [GitHub](https://github.com/shijiangming1/MMM)  
 **Area**: Human Understanding  
-**Keywords**: Unsupervised Person Re-Identification, Visible-Infrared Cross-Modal, Multi-Memory Matching, Pseudo Label, Clustering
+**Keywords**: Unsupervised Person Re-Identification, Visible-Infrared Cross-Modal, Multi-Memory Matching, Pseudo Label, Clustering  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/](https://en.papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/)  
 
 ## TL;DR
 

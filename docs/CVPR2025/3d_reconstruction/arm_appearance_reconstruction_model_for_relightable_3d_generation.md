@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2dad84e4cff246da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARM: Appearance Reconstruction Model for Relightable 3D Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.10825](https://arxiv.org/abs/2411.10825)  
 **Code**: [https://arm-aigc.github.io](https://arm-aigc.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Reconstruction, Appearance Decomposition, PBR Materials, UV Texture Space, Relighting
+**Keywords**: 3D Reconstruction, Appearance Decomposition, PBR Materials, UV Texture Space, Relighting  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/](https://en.papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/)  
 
 ## TL;DR
 This paper proposes the ARM framework, which decouples geometry and appearance generation. It reconstructs high-quality textures in the UV texture space using back-projection and global-receptive-field networks, while introducing material priors to resolve the ambiguity between material and illumination under sparse views. Trained on only 8 H100 GPUs, it outperforms existing methods on GSO and OmniObject3D.

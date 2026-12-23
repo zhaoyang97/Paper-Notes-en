@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3eda4022b202f00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/hearing_hands_generating_sounds_from_physical_interactions_in_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/hearing_hands_generating_sounds_from_physical_interactions_in_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hearing Hands: Generating Sounds from Physical Interactions in 3D Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.09989](https://arxiv.org/abs/2506.09989)  
 **Code**: [https://www.yimingdou.com/hearing_hands/](https://www.yimingdou.com/hearing_hands/) (Project Page)  
 **Area**: Audio & Speech  
-**Keywords**: 3D Scene Interaction, Sound Generation, Hand Motion, Gaussian Splatting, Rectified Flow
+**Keywords**: 3D Scene Interaction, Sound Generation, Hand Motion, Gaussian Splatting, Rectified Flow  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/hearing_hands_generating_sounds_from_physical_interactions_in_3d_scenes/](https://en.papernotes.org/CVPR2025/audio_speech/hearing_hands_generating_sounds_from_physical_interactions_in_3d_scenes/)  
 
 ## TL;DR
 

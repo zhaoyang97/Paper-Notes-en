@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3433695ccc5e1d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/supercharging_floorplan_localization_with_semantic_rays/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/supercharging_floorplan_localization_with_semantic_rays/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supercharging Floorplan Localization with Semantic Rays
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09291](https://arxiv.org/abs/2507.09291)  
 **Code**: [GitHub](https://tau-vailab.github.io/SemRayLoc/)  
 **Area**: LLM Evaluation
-**Keywords**: Indoor Localization, Floorplan Localization, Semantic Rays, Probability Volume, Coarse-to-Fine
+**Keywords**: Indoor Localization, Floorplan Localization, Semantic Rays, Probability Volume, Coarse-to-Fine  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/supercharging_floorplan_localization_with_semantic_rays/](https://en.papernotes.org/ICCV2025/llm_evaluation/supercharging_floorplan_localization_with_semantic_rays/)  
 
 ## TL;DR
 

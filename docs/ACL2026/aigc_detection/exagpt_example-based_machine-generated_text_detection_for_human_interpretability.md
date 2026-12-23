@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c7dfcb46d0bda61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2502.11336](https://arxiv.org/abs/2502.11336)  
 **Code**: https://github.com/ryuryukke/ExaGPT  
 **Area**: AIGC Detection / Explainable Machine Learning / Retrieval Augmentation  
-**Keywords**: LLM Text Detection, Interpretability, k-NN Retrieval, Dynamic Programming, Cross-domain Generalization
+**Keywords**: LLM Text Detection, Interpretability, k-NN Retrieval, Dynamic Programming, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/](https://en.papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/)  
 
 ## TL;DR
 ExaGPT reframes the task of "determining whether a text is human-written or LLM-generated" as "identifying which side has more similar spans in a data store." By utilizing BERT embeddings, k-NN retrieval, and dynamic programming for optimal span segmentation, it provides interpretable evidence (most similar retrieved span examples) while improving accuracy by up to $+37.0$ points over previous explainable detectors at 1% FPR.

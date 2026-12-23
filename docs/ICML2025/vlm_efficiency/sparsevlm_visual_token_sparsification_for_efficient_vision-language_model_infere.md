@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ceacddf7f022a81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/vlm_efficiency/sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/vlm_efficiency/sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseVLM: Visual Token Sparsification for Efficient Vision-Language Model Inference
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.04417](https://arxiv.org/abs/2410.04417)  
 **Code**: [https://github.com/Gumpest/SparseVLMs](https://github.com/Gumpest/SparseVLMs)  
 **Area**: Multimodal VLMs  
-**Keywords**: visual token pruning, VLM efficiency, text-guided sparsification, token recycling, training-free
+**Keywords**: visual token pruning, VLM efficiency, text-guided sparsification, token recycling, training-free  
+**Web**: [https://en.papernotes.org/ICML2025/vlm_efficiency/sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere/](https://en.papernotes.org/ICML2025/vlm_efficiency/sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere/)  
 
 ## TL;DR
 

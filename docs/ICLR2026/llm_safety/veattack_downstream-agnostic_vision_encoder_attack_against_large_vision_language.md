@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afab3b3daeb343e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/veattack_downstream-agnostic_vision_encoder_attack_against_large_vision_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/veattack_downstream-agnostic_vision_encoder_attack_against_large_vision_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # VEAttack: Downstream-Agnostic Vision Encoder Attack Against Large Vision Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KboFptAM8S](https://openreview.net/forum?id=KboFptAM8S)  
 **Code**: https://github.com/hefeimei06/VEAttack-LVLM  
 **Area**: Multimodal VLM / AI Security / Adversarial Attack  
-**Keywords**: Adversarial Attack, Vision Encoder, LVLM, Grey-box Attack, Task-agnostic
+**Keywords**: Adversarial Attack, Vision Encoder, LVLM, Grey-box Attack, Task-agnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/veattack_downstream-agnostic_vision_encoder_attack_against_large_vision_language/](https://en.papernotes.org/ICLR2026/llm_safety/veattack_downstream-agnostic_vision_encoder_attack_against_large_vision_language/)  
 
 ## TL;DR
 This paper proposes VEAttack, a grey-box adversarial attack that targets only the vision encoder of LVLMs without accessing downstream LLMs, tasks, or labels. By minimizing the cosine similarity between clean and perturbed **patch token** features to generate adversarial examples, it degrades image captioning performance by 94.5% and VQA by 75.7% under small perturbation budgets, while exhibiting natural transferability across different models and tasks.

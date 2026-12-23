@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e1fe24a385125aae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/freqflow_frequency_aware_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/freqflow_frequency_aware_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-Aware Flow Matching for High-Quality Image Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15521](https://arxiv.org/abs/2604.15521)  
 **Code**: [https://github.com/OliverRensu/FreqFlow](https://github.com/OliverRensu/FreqFlow)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, Frequency-Aware, Image Generation, Dual-Branch Architecture, Adaptive Weighting
+**Keywords**: Flow Matching, Frequency-Aware, Image Generation, Dual-Branch Architecture, Adaptive Weighting  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/freqflow_frequency_aware_flow_matching/](https://en.papernotes.org/CVPR2026/image_generation/freqflow_frequency_aware_flow_matching/)  
 
 ## TL;DR
 

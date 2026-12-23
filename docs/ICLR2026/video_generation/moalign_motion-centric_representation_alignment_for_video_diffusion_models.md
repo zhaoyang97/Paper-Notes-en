@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 003ceb5a3fca4776
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoAlign: Motion-Centric Representation Alignment for Video Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 003ceb5a3fca4776
 **Code**: TBD  
 **Area**: Video Generation / Video Diffusion Models  
 **Keywords**: Text-to-Video, Video Diffusion Models, Representation Alignment, Motion Disentanglement, Optical Flow Supervision, Physical Plausibility  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/](https://en.papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/)  
 
 ## TL;DR
 MoAlign distills a **low-dimensional motion-only subspace** from a frozen video encoder (enforced via optical flow supervision) and aligns the middle-layer features of a video diffusion model to this subspace using soft relationship alignment. This allows the model to generate physically more plausible videos without requiring any inference-time conditions or simulations.

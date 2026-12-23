@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 422e2e1a66f0da9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Scaling Laws for Symbolic Regression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26064](https://arxiv.org/abs/2510.26064)  
 **Code**: None  
 **Area**: Interpretability / Symbolic Regression
-**Keywords**: Symbolic Regression, Scaling Laws, Transformer, Power Law, Compute-Optimal
+**Keywords**: Symbolic Regression, Scaling Laws, Transformer, Power Law, Compute-Optimal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression/](https://en.papernotes.org/NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression/)  
 
 ## TL;DR
 

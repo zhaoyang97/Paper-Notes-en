@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51195f9913b66587
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sheaf-ADMM: Learning Multi-Agent Coordination via Sheaf-ADMM
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31005](https://arxiv.org/abs/2605.31005)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: ADMM Unrolling, cellular sheaf, multi-agent consensus, sheaf Laplacian, local view fusion
+**Keywords**: ADMM Unrolling, cellular sheaf, multi-agent consensus, sheaf Laplacian, local view fusion  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/](https://en.papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/)  
 
 ## TL;DR
 Sheaf-ADMM formulates multi-agent coordination as an end-to-end differentiable ADMM unrolling: each agent observes a local patch, independently solves an ADMM subproblem ($\bm x$-update), negotiates consensus via "edge space projections" defined by a cellular sheaf ($\bm z$-update), and accumulates divergence using dual variables $\bm u$. Agents successfully solve global tasks in maze pathfinding, MNIST, and Sudoku, where their inference paths exhibit analyzable primal/consensus/dual states—offering higher intervenability than standard MPNNs.

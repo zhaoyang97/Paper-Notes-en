@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ac96e8803774274f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/flatness_guided_test-time_adaptation_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/flatness_guided_test-time_adaptation_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flatness-Guided Test-Time Adaptation for Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ac96e8803774274f
 **Code**: To be confirmed  
 **Area**: Multi-modal / Vision-Language Models · Test-Time Adaptation  
 **Keywords**: Test-Time Adaptation, Vision-Language Models, CLIP, Sharpness-Aware Minimization, Loss Landscape Flatness, Prompt Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/flatness_guided_test-time_adaptation_for_vision-language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/flatness_guided_test-time_adaptation_for_vision-language_models/)  
 
 ## TL;DR
 This paper proposes the **Flatness-Guided Adaptation (FGA)** framework: the training phase employs sharpness-aware prompt tuning to locate flat minima, while the testing phase avoids updating any parameters. Instead, it uses a "perturb-score-filter" approach to enhance samples, aligning the flat minima of selected test loss landscapes with the training flat minima. This significantly improves CLIP's out-of-distribution generalization with zero backpropagation and low memory overhead.

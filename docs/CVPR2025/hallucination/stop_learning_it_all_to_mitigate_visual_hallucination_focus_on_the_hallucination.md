@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68237a61215ddba4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Learning It All to Mitigate Visual Hallucination, Focus on the Hallucination Target
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.11417](https://arxiv.org/abs/2506.11417)  
 **Code**: Not publicly available  
 **Area**: Hallucination Detection  
-**Keywords**: Visual Hallucination, Target Learning, DPO, Preference Optimization, Multimodal Large Language Models
+**Keywords**: Visual Hallucination, Target Learning, DPO, Preference Optimization, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/](https://en.papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/)  
 
 ## TL;DR
 

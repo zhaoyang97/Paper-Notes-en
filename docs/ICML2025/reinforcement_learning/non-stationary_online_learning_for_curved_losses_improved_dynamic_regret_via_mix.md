@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f205e4602a047937
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-stationary Online Learning for Curved Losses: Improved Dynamic Regret via Mixability
 
 **Conference**: ICML2025  
 **arXiv**: [2506.10616](https://arxiv.org/abs/2506.10616)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: dynamic regret, online convex optimization, mixability, exp-concavity, non-stationary online learning, exponential weights method, fixed-share
+**Keywords**: dynamic regret, online convex optimization, mixability, exp-concavity, non-stationary online learning, exponential weights method, fixed-share  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix/](https://en.papernotes.org/ICML2025/reinforcement_learning/non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix/)  
 
 ## TL;DR
 

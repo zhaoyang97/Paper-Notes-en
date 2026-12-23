@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c02bc783206bb62f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Rotary Position Embeddings through Frequency Entropy
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1JZuEDq62N](https://openreview.net/forum?id=1JZuEDq62N)  
 **Code**: TBD  
 **Area**: Interpretability / Positional Encoding Analysis  
-**Keywords**: RoPE, Frequency Entropy, Positional Encoding, Interpretability, Dimensional Pruning
+**Keywords**: RoPE, Frequency Entropy, Positional Encoding, Interpretability, Dimensional Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/](https://en.papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/)  
 
 ## TL;DR
 This paper proposes **Frequency Entropy (FE)**, a training-free diagnostic metric that applies Fourier analysis to the query norm signals of RoPE rotation pairs along the sequence to calculate Shannon entropy. By decoupling signals into "frequency band structures" and "periodic oscillations," it provides a unified explanation for previous contradictory findings regarding high vs. low-frequency dimensions and discovers that periodic dimensions are largely redundant and can be attenuated during inference with minimal performance loss.

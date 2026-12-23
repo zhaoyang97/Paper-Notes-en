@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cedcc20f2ab94139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Detection of AI-Generated Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.15875](https://arxiv.org/abs/2409.15875)  
 **Code**: [https://grip-unina.github.io/ZED/](https://grip-unina.github.io/ZED/)  
 **Area**: Object Detection / Image Forensics  
-**Keywords**: AI-generated image detection, zero-shot detection, entropy estimation, lossless encoder, image forensics
+**Keywords**: AI-generated image detection, zero-shot detection, entropy estimation, lossless encoder, image forensics  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/](https://en.papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/)  
 
 ## TL;DR
 

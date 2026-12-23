@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c029c77e2683319a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAD: Motion Appearance Decoupling for Efficient Driving World Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rahimi_MAD_Motion_Appearance_Decoupling_for_efficient_Driving_World_Models_CVPR_2026_paper.html)  
 **Code**: Project Page https://vita-epfl.github.io/MAD-World-Model/  
 **Area**: Autonomous Driving  
-**Keywords**: Driving World Models, Video Diffusion, Motion-Appearance Decoupling, Efficient LoRA Adaptation, Pose Video
+**Keywords**: Driving World Models, Video Diffusion, Motion-Appearance Decoupling, Efficient LoRA Adaptation, Pose Video  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/](https://en.papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/)  
 
 ## TL;DR
 MAD minimizes the cost of transforming general video diffusion models (VGMs) into driving world models to the extreme: using a single backbone with two lightweight LoRAs, it first generates "pose videos" consisting only of skeletons to predict motion, then "dresses" the skeletons with textures to render RGB. By decoupling motion and appearance, it matches previous SOTA performance using only 6% of the compute required by competitors.

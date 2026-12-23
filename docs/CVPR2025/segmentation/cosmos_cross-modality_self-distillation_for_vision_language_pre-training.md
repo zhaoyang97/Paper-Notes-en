@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dc986546750cc7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # COSMOS: Cross-Modality Self-Distillation for Vision Language Pre-training
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01814](https://arxiv.org/abs/2412.01814)  
 **Code**: [https://github.com/ExplainableML/cosmos](https://github.com/ExplainableML/cosmos)  
 **Area**: Image Segmentation  
-**Keywords**: Vision-Language Pre-training, Self-Distillation, Cross-Modality Learning, Semantic Segmentation, Contrastive Learning
+**Keywords**: Vision-Language Pre-training, Self-Distillation, Cross-Modality Learning, Semantic Segmentation, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/](https://en.papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/)  
 
 ## TL;DR
 COSMOS proposes a cross-modality self-distillation framework that learns fine-grained cross-modality representations in a student-teacher architecture using a text-cropping strategy and a cross-attention module. Pre-trained on only 30M data, it consistently outperforms CLIP-like baselines across zero-shot retrieval, classification, and semantic segmentation tasks, even surpassing OpenCLIP trained on billions of data points.

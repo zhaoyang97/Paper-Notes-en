@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbe4c3cec077e872
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Future Dynamic 3D Reconstruction: A 3D World Model with Disentangled Ego-Motion
 
 **Conference**: ICML2026  
 **arXiv**: [2606.18250](https://arxiv.org/abs/2606.18250)  
 **Code**: [Project Page fr3d-wm.github.io](https://fr3d-wm.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: World Models, Dynamic 3D Reconstruction, Ego-motion Disentanglement, Teacher-Student Distillation, Zero-shot Generalization
+**Keywords**: World Models, Dynamic 3D Reconstruction, Ego-motion Disentanglement, Teacher-Student Distillation, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/](https://en.papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/)  
 
 ## TL;DR
 This paper proposes FR3D—the first world model designed for "future dynamic 3D reconstruction." It **disentangles camera ego-motion from scene motion** within the latent space of a pre-trained 3D reconstruction model (CUT3R). By using two masked Transformers to extrapolate pose and geometry respectively and leveraging teacher-student distillation for nearly cost-free training, it achieves zero-shot generalization, enabling the prediction of 3D scenes 2 seconds into the future from monocular input.

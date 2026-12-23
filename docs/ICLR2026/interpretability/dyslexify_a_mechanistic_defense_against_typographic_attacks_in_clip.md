@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 423116d84773e51e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dyslexify: A Mechanistic Defense Against Typographic Attacks in CLIP
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UI7mbsIZeN](https://openreview.net/forum?id=UI7mbsIZeN)  
 **Code**: https://github.com/lowlorenz/dyslexify  
 **Area**: Mechanistic Interpretability / Multimodal VLM / Adversarial Robustness  
-**Keywords**: CLIP, Typographic Attack, Attention Head Circuits, Circuit Ablation, Mechanistic Interpretability
+**Keywords**: CLIP, Typographic Attack, Attention Head Circuits, Circuit Ablation, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/](https://en.papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/)  
 
 ## TL;DR
 The authors discover a small group of attention heads in the latter half of the CLIP vision encoder specialized in "reading text" in images, which inject typographic information into the `cls` token to cause typographic attacks. Dyslexify requires no gradient training; by simply zeroing out the contributions of these heads to the `cls` token (circuit ablation), it improves robustness on ImageNet-100-typo by up to 22.06% with <1% drop in standard accuracy.

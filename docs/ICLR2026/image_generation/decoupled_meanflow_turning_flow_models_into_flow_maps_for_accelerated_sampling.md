@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 341fcbf0c9459eef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled MeanFlow: Turning Flow Models into Flow Maps for Accelerated Sampling
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 341fcbf0c9459eef
 **Code**: https://github.com/kyungmnlee/dmf  
 **Area**: Diffusion Models / Flow Model Accelerated Sampling  
 **Keywords**: Flow Map, MeanFlow, Few-step Sampling, Diffusion Transformer, Encoder-Decoder Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/](https://en.papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/)  
 
 ## TL;DR
 A **pre-trained** flow model (SiT/DiT) is reinterpreted as an encoder-decoder: the encoder processes only the current timestep $t$, while the decoder processes only the next timestep $r$. Without modifying the architecture, it is converted into a "flow map" that predicts average velocity. After fine-tuning for a few dozen epochs, it generates high-quality images on ImageNet 256×256 with FID=2.16 (1-step) / 1.51 (4-steps), achieving over 100x acceleration compared to the original flow model.

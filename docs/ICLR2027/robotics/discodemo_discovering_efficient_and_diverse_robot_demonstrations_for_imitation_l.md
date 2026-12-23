@@ -14,6 +14,9 @@ content_hash: b73f0eca992caf56
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **Paper**: [Project Page](https://davian-robotics.github.io/DiscoDemo/)  
 **Code**: [https://github.com/DAVIAN-Robotics/DiscoDemo](https://github.com/DAVIAN-Robotics/DiscoDemo)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Imitation Learning, RL Data Generation, Skill Discovery, Reverse Curriculum, Visuomotor Policy
+**Keywords**: Imitation Learning, RL Data Generation, Skill Discovery, Reverse Curriculum, Visuomotor Policy  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/](https://en.papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/)  
 
 ## TL;DR
 DiscoDemo repurposes privileged-state reinforcement learning as a demonstration generator for visuomotor imitation learning, combining a massively parallel reverse curriculum, a success-gated diversity objective, and safety shaping/filtering to discover multiple efficient, physically plausible solutions; when fine-tuning a DROID-pretrained $\pi_{0.5}$ VLA across four manipulation tasks, it raises average success from 40% to 62% in simulation and from 39% to 78% zero-shot on a real robot.

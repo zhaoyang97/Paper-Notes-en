@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f830cf26d6348906
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFocusEraser: Refocusing for Small Object Removal with Robust Context-Shadow Repair
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f830cf26d6348906
 **Code**: https://github.com/ProAirVerse/ReFocusEraser.git  
 **Area**: Diffusion Models / Image Editing  
 **Keywords**: Object removal, image inpainting, small objects, camera refocusing, shadow repair  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/](https://en.papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/)  
 
 ## TL;DR
 Addressing the issue of detail loss when diffusion models remove small objects, ReFocusEraser utilizes "Camera-adaptive magnification + LoRA fine-tuning" to enlarge and repair small targets first, followed by "Mask-based stitching + Seam-Shadow Aware Decoder" to seamlessly re-insert them into the original image while automatically removing residual shadows. This elevates the PSNR from 25.0 to 31.3 on the RORD dataset.

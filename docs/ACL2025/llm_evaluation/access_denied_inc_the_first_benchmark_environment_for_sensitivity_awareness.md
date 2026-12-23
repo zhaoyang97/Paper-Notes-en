@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a81fc72f2a7823d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Access Denied Inc: The First Benchmark Environment for Sensitivity Awareness
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00964](https://arxiv.org/abs/2506.00964)  
 **Code**: [GitHub](https://github.com/DrenFazlija/AccessDeniedInc)  
 **Area**: LLM Evaluation  
-**Keywords**: Sensitivity Awareness, RBAC, Enterprise Data Management, LLM Benchmarking, Information Leakage Prevention
+**Keywords**: Sensitivity Awareness, RBAC, Enterprise Data Management, LLM Benchmarking, Information Leakage Prevention  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/](https://en.papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/)  
 
 ## TL;DR
 

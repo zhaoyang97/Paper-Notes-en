@@ -14,6 +14,9 @@ date: 2026-10-25
 content_hash: 35d12747ff2557b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jacobian Descent for Multi-Objective Optimization
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 35d12747ff2557b8
 **Code**: [https://github.com/SimplexLab/TorchJD](https://github.com/SimplexLab/TorchJD)  
 **Area**: Optimization & Theory  
 **Keywords**: Multi-Objective Optimization, Jacobian Descent, Gradient Projection, Pareto Front Convergence, Instance-Wise Risk Minimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization/](https://en.papernotes.org/NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization/)  
 
 ## TL;DR
 

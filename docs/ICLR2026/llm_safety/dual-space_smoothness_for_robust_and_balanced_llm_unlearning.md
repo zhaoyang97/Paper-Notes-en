@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e53fda53c9e389eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dual-space_smoothness_for_robust_and_balanced_llm_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dual-space_smoothness_for_robust_and_balanced_llm_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Space Smoothness for Robust and Balanced LLM Unlearning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VIMW3eys6x](https://openreview.net/forum?id=VIMW3eys6x)  
 **Code**: To be confirmed  
 **Area**: LLM Security / Machine Unlearning / Robustness  
-**Keywords**: Machine Unlearning, Dual-Space Smoothness, Robustness, Jailbreak Attacks, Relearning Attacks, Gradient Conflict Decoupling
+**Keywords**: Machine Unlearning, Dual-Space Smoothness, Robustness, Jailbreak Attacks, Relearning Attacks, Gradient Conflict Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dual-space_smoothness_for_robust_and_balanced_llm_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/dual-space_smoothness_for_robust_and_balanced_llm_unlearning/)  
 
 ## TL;DR
 PRISM models LLM unlearning as a min–max game, expanding the "margins" that attackers must cross by employing dual-space smoothing: **representation space** (pushing forbidden samples into "harmless zones" via adversarially trained robust probes) and **parameter space** (flattening the unlearning loss surface via SAM-style smoothing). Coupled with gradient conflict decoupling to mitigate catastrophic forgetting, it achieves simultaneous resistance to jailbreak and relearning attacks on WMDP and MUSE without sacrificing model utility.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed9b8ded73db1964
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Language Models as Synthetic Data Generators
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.03679](https://arxiv.org/abs/2412.03679)  
 **Code**: [https://github.com/neulab/data-agora](https://github.com/neulab/data-agora)  
 **Area**: LLM/NLP  
-**Keywords**: Synthetic data, Data generation, Benchmark, LLM evaluation, Training data quality
+**Keywords**: Synthetic data, Data generation, Benchmark, LLM evaluation, Training data quality  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/](https://en.papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/)  
 
 ## TL;DR
 This work proposes AgoraBench, a benchmark to systematically evaluate the data generation capabilities of 6 LLMs across 3 domains $\times$ 3 data generation methods. By training 99 student models, the study reveals that the data generation capabilities of LLMs are not directly correlated with their problem-solving abilities; GPT-4o performs best in instance generation, while Claude-3.5-Sonnet excels in quality enhancement.

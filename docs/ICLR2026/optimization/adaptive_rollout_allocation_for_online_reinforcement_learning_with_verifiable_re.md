@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e8d27e2e5e50af66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Rollout Allocation for Online RL with Verifiable Rewards (VIP)
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e8d27e2e5e50af66
 **Code**: [https://github.com/HieuNT91/VIP](https://github.com/HieuNT91/VIP)  
 **Area**: Optimization  
 **Keywords**: GRPO, rollout allocation, gradient variance, Gaussian process, sampling efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/](https://en.papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/)  
 
 ## TL;DR
 VIP (Variance-Informed Predictive allocation) is proposed to predict success probabilities of prompts via Gaussian processes, and subsequently use convex optimization to allocate rollout counts under computational budget constraints to minimize gradient variance. This consistently improves sampling efficiency for GRPO/RLOO in mathematical reasoning tasks, showing up to a 12.3-point Pass@32 improvement on AIME24/25.

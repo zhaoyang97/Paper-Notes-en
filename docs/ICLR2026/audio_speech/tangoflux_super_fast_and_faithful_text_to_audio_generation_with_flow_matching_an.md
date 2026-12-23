@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd302830fafdf39d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # TangoFlux: Super-Fast and Faithful Text-to-Audio Generation with Flow Matching and CLAP-Ranked Preference Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qgNs5NmQB7](https://openreview.net/forum?id=qgNs5NmQB7)  
 **Code**: https://tangoflux.github.io/ (Available, including generation samples)  
 **Area**: Audio Generation / Text-to-Audio / Flow Matching / Preference Optimization  
-**Keywords**: Text-to-Audio, Rectified Flow Matching, Preference Optimization, CLAP, Online Self-Iterative Alignment
+**Keywords**: Text-to-Audio, Rectified Flow Matching, Preference Optimization, CLAP, Online Self-Iterative Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/](https://en.papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/)  
 
 ## TL;DR
 TangoFlux utilizes a 515M parameter rectified flow matching model to generate 30-second 44.1kHz audio in just 3.7 seconds on an A40. It proposes CRPO—using CLAP as a proxy reward to generate self-improving preference pairs online—enabling this compact model to achieve SOTA across objective and subjective text-to-audio metrics.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b15dae56d261ecb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViMo: A Generative Visual GUI World Model for App Agents
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: b15dae56d261ecb3
 **Paper**: [Project Page](https://ai-agents-2030.github.io/ViMo/)  
 **Code**: See project page  
 **Area**: Agent / World Model / GUI Generation  
-**Keywords**: App Agent, GUI World Model, Symbolic Text Representation, Diffusion Model, Long-horizon Planning
+**Keywords**: App Agent, GUI World Model, Symbolic Text Representation, Diffusion Model, Long-horizon Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/](https://en.papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/)  
 
 ## TL;DR
 ViMo is the first "visual" GUI world model—given a current mobile screen screenshot and a user action, it directly generates the **future GUI image** after the action is executed. To solve the long-standing problem of blurry small text in pixel-level generation, it decouples the interface into "graphics" and "text" streams for separate generation. Using a symbolic placeholder representation called STR, a diffusion model handles the graphical layout while an LLM fills the placeholder boxes with text. The predicted results of the world model are then fed to an App agent for more accurate action selection.

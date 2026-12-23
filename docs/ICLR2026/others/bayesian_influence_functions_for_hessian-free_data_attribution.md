@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf2b5d741d3e4b65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Influence Functions for Hessian-Free Data Attribution
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bf2b5d741d3e4b65
 **Code**: None  
 **Area**: Others  
 **Keywords**: influence functions, training data attribution, Bayesian inference, SGMCMC, Hessian-free, data valuation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/](https://en.papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/)  
 
 ## TL;DR
 Propose the Local Bayesian Influence Function (BIF), which replaces the infeasible Hessian inverse in classical influence functions with covariance estimated via SGLD sampling. This achieves architecture-agnostic data attribution for models with billions of parameters and reaches SOTA in retraining experiments.

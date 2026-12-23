@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf25c99ada3e48d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/active_data_curation_effectively_distills_large-scale_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/active_data_curation_effectively_distills_large-scale_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Data Curation Effectively Distills Large-Scale Multimodal Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18674](https://arxiv.org/abs/2411.18674)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Knowledge Distillation, Active Data Curation, Contrastive Learning, CLIP Compression, Inference Efficiency
+**Keywords**: Knowledge Distillation, Active Data Curation, Contrastive Learning, CLIP Compression, Inference Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/active_data_curation_effectively_distills_large-scale_multimodal_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/active_data_curation_effectively_distills_large-scale_multimodal_models/)  
 
 ## TL;DR
 

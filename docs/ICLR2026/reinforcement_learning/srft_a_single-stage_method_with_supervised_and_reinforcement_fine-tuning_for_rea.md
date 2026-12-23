@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: affad78b6c4199ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRFT: A Single-Stage Method with Supervised and Reinforcement Fine-Tuning for Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n6E0r6kQWQ](https://openreview.net/forum?id=n6E0r6kQWQ)  
 **Code**: Yes (Link provided in the main text, "The source code is available at here")  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: SFT+RL Integration, Single-Stage Fine-tuning, Entropy-Adaptive Weighting, GRPO, Mathematical Reasoning
+**Keywords**: SFT+RL Integration, Single-Stage Fine-tuning, Entropy-Adaptive Weighting, GRPO, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/](https://en.papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/)  
 
 ## TL;DR
 SRFT uses entropy as a dynamic indicator to simultaneously apply SFT and RL losses to both demonstration data and self-exploration rollouts in a **single stage**. This avoids the "learning tax" of the SFT→RL two-stage paradigm and outperforms the zero-RL baseline by an average of 9.0 points across five mathematical reasoning benchmarks.

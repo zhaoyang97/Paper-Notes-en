@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e6dbf15a13bcc7f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalised Flow Maps for Few-Step Generative Modelling on Riemannian Manifolds
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e6dbf15a13bcc7f4
 **Code**: To be confirmed  
 **Area**: Generative Models / Geometric Deep Learning  
 **Keywords**: Flow Map, Riemannian Manifold, Few-step Generation, Self-distillation, Consistency Models, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/](https://en.papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/)  
 
 ## TL;DR
 The "Flow Map" framework from Euclidean space is generalized to arbitrary Riemannian manifolds by proposing Generalised Flow Maps (GFM). Using three self-distillation losses, geometric generative models capable of "one-step/few-step" sampling on manifolds are trained from scratch, unifying and enhancing consistency models, shortcut models, and MeanFlow for manifold settings.

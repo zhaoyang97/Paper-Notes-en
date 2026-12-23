@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c5b4cfdd1d32b469
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Refuse Questions They Do Not Know? Measuring Knowledge-Aware Refusal in Factual Tasks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c5b4cfdd1d32b469
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Factual Reliability / Refusal Calibration  
 **Keywords**: Refusal Index, Knowledge-Aware Refusal, Calibration, Hallucination Evaluation, SimpleQA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/](https://en.papernotes.org/ICLR2026/llm_evaluation/can_llms_refuse_questions_they_do_not_know_measuring_knowledge-aware_refusal_in_/)  
 
 ## TL;DR
 This paper proposes the **Refusal Index (RI)**—a measure defined as the Spearman rank correlation between "refusal probability" and "error probability." Using a lightweight procedure that requires only two standard evaluation passes, it quantifies the LLM's capability to "actively refuse questions beyond its knowledge," a dimension overlooked by existing metrics.

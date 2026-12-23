@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c22e9b62d343a2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAR-Bench: Probing Deep Spatio-Temporal Reasoning as Audio 4D Intelligence
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ts6j3GoZDE](https://openreview.net/forum?id=Ts6j3GoZDE)  
 **Code**: https://github.com/InternLM/StarBench  
 **Area**: Audio Understanding / Multimodal Evaluation  
-**Keywords**: Audio 4D Intelligence, Spatio-Temporal Reasoning, Auditory Perception Benchmark, Binaural Spatial Reasoning, LALM Evaluation
+**Keywords**: Audio 4D Intelligence, Spatio-Temporal Reasoning, Auditory Perception Benchmark, Binaural Spatial Reasoning, LALM Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/](https://en.papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/)  
 
 ## TL;DR
 This paper introduces the concept of "Audio 4D Intelligence" (physical reasoning of sound source dynamics in 1D time + 3D space) and constructs the STAR-Bench benchmark. Using a dual pipeline of procedural synthesis and four-stage human annotation, 2,353 questions were generated to specifically test fine-grained auditory cues that are "difficult to describe in text." Evaluation of 19 large audio models reveals that even the strongest model, Gemini 2.5 Pro, achieves only 49.6% average accuracy, far below the human level of approximately 79%.

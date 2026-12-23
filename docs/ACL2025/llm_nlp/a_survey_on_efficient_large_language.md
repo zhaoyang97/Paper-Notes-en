@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 76ad1baf340ef26a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey on Efficient Large Language Model Training: From Data-centric Perspectives
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 76ad1baf340ef26a
 **Code**: [GitHub](https://github.com/luo-junyu/Awesome-Data-Efficient-LLM)  
 **Area**: LLM Training / Data Efficiency  
 **Keywords**: Data-efficient training, Post-training, Data selection, Synthetic data, Knowledge distillation, Self-evolving data  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/](https://en.papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/)  
 
 ## TL;DR
 

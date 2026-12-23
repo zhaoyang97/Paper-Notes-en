@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd5f375fa382b1e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # U2-BENCH: Benchmarking Large Vision-Language Models on Ultrasound Understanding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jU10qDevGg](https://openreview.net/forum?id=jU10qDevGg)  
 **Code**: https://dolphin-sound.github.io/u2-bench/ (Dataset available at HuggingFace DolphinAI/u2-bench)  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: Ultrasound Understanding, Medical Benchmark, Large Vision-Language Models, Spatial Reasoning, Clinical Report Generation
+**Keywords**: Ultrasound Understanding, Medical Benchmark, Large Vision-Language Models, Spatial Reasoning, Clinical Report Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/](https://en.papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/)  
 
 ## TL;DR
 U2-BENCH is the first benchmark to systematically evaluate the ultrasound understanding capabilities of Large Vision-Language Models (LVLMs). By sampling 7,241 cases across 15 anatomy sites from 40 authorized datasets and defining 8 clinical tasks across four categories (classification, detection, regression, and text generation), the evaluation of 20 open-source and closed-source models reveals that while models perform acceptably on image-level classification, they generally fail in spatial reasoning and clinical language generation.

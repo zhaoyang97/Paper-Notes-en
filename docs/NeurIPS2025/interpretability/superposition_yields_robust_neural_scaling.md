@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d9fff903abf5b8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/superposition_yields_robust_neural_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/superposition_yields_robust_neural_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Superposition Yields Robust Neural Scaling
 
 **Conference**: NeurIPS 2025 Best Paper  
 **arXiv**: [2505.10465](https://arxiv.org/abs/2505.10465)  
 **Code**: [GitHub](https://github.com/liuyz0/SuperpositionScaling)  
 **Area**: LLM Pre-training
-**Keywords**: Neural scaling laws, superposition, representation learning, LLM theory, weight decay
+**Keywords**: Neural scaling laws, superposition, representation learning, LLM theory, weight decay  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/superposition_yields_robust_neural_scaling/](https://en.papernotes.org/NeurIPS2025/interpretability/superposition_yields_robust_neural_scaling/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 4c82952cd50a8c4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Muon: Spectral Optimization on Riemannian Matrix Manifolds
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.09238](https://arxiv.org/abs/2605.09238)  
 **Code**: [https://github.com/1bang118/manifold-intrinsic-muon](https://github.com/1bang118/manifold-intrinsic-muon)  
 **Area**: Optimization  
-**Keywords**: Riemannian optimization, spectral optimization, Muon, Low-Rank Adaptation (LoRA), linear maximization oracle (LMO)
+**Keywords**: Riemannian optimization, spectral optimization, Muon, Low-Rank Adaptation (LoRA), linear maximization oracle (LMO)  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/](https://en.papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/)  
 
 ## TL;DR
 Addressing the fundamental difficulties of extending spectral-norm optimizers to manifold settings, this paper introduces Intrinsic Muon (iMuon), which canonically lifts unitarily invariant norms to tangent spaces via the Riemannian metric, simultaneously resolving quotient symmetry breaking and constraint coupling to yield exact closed-form updates with dimension-only convergence rates across multiple matrix manifolds.

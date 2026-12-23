@@ -11,13 +11,18 @@ tags:
 date: 2026-05-08
 content_hash: 0048404fffa0b795
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/longreward_improving_long-context_large_language_models_with_ai_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/longreward_improving_long-context_large_language_models_with_ai_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongReward: Improving Long-context Large Language Models with AI Feedback
 
 **Conference**: ACL2025  
 **arXiv**: [2410.21252](https://arxiv.org/abs/2410.21252)  
 **Code**: [THUDM/LongReward](https://github.com/THUDM/LongReward)  
 **Area**: LLM Efficiency  
-**Keywords**: Long-context Alignment, AI Feedback, DPO, Hallucination Mitigation, Long-document QA
+**Keywords**: Long-context Alignment, AI Feedback, DPO, Hallucination Mitigation, Long-document QA  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/longreward_improving_long-context_large_language_models_with_ai_feedback/](https://en.papernotes.org/ACL2025/llm_efficiency/longreward_improving_long-context_large_language_models_with_ai_feedback/)  
 
 ## TL;DR
 

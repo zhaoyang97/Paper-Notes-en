@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be85ccbf37a9ab1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/generative_photomontage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/generative_photomontage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Photomontage
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.07116](https://arxiv.org/abs/2408.07116)  
 **Code**: [https://github.com/seanjliu/generative_photomontage](https://github.com/seanjliu/generative_photomontage)  
 **Area**: Diffusion Models  
-**Keywords**: Image Synthesis, Diffusion Features, Graph Cut Optimization, Self-Attention Injection, ControlNet
+**Keywords**: Image Synthesis, Diffusion Features, Graph Cut Optimization, Self-Attention Injection, ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/generative_photomontage/](https://en.papernotes.org/CVPR2025/image_generation/generative_photomontage/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 54a1d005fcbfc36d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 54a1d005fcbfc36d
 **Code**: [https://github.com/ymxlzgy/FoundAD](https://github.com/ymxlzgy/FoundAD)  
 **Area**: Object Detection  
 **Keywords**: Few-shot Anomaly Detection, Foundation Visual Encoders, DINOv3, Natural Image Manifold, Manifold Projection  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/](https://en.papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/)  
 
 ## TL;DR
 The authors discovered that frozen foundation visual encoders "secretly" possess the ability to distinguish anomalies—the area of an anomalous region in an image is positively correlated with the distance of its features to the natural image manifold. By training a lightweight non-linear projection operator (FOUNDAD) atop the encoder to pull anomalous features back to the normal manifold and scoring based on the difference before and after projection, SOTA performance is achieved in few-shot, category-agnostic industrial anomaly detection.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0d7f0b6e797923d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing Learning Rates Across Layers: Exact Two-Step Dynamics and Optimal Scaling in Linear Neural Networks
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 0d7f0b6e797923d7
 **Code**: https://github.com/TDCSZ327/Layer-Balancing  
 **Area**: Optimization Theory  
 **Keywords**: Layer-wise Learning Rates, Linear Networks, Gradient Decomposition, Training Dynamics, Learning Rate Balancing  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/](https://en.papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/)  
 
 ## TL;DR
 

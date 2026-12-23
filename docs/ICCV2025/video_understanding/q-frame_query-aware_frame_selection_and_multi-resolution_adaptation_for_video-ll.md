@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9396dacf104731f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/q-frame_query-aware_frame_selection_and_multi-resolution_adaptation_for_video-ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/q-frame_query-aware_frame_selection_and_multi-resolution_adaptation_for_video-ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-Frame: Query-aware Frame Selection and Multi-Resolution Adaptation for Video-LLMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22139](https://arxiv.org/abs/2506.22139)  
 **Code**: N/A  
 **Area**: Video Understanding / Video Large Language Models
-**Keywords**: Video Frame Selection, Multi-Resolution Adaptation, Video-LLM, CLIP, Gumbel-Max Sampling
+**Keywords**: Video Frame Selection, Multi-Resolution Adaptation, Video-LLM, CLIP, Gumbel-Max Sampling  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/q-frame_query-aware_frame_selection_and_multi-resolution_adaptation_for_video-ll/](https://en.papernotes.org/ICCV2025/video_understanding/q-frame_query-aware_frame_selection_and_multi-resolution_adaptation_for_video-ll/)  
 
 ## TL;DR
 

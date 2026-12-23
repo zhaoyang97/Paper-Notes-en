@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5aa8358c0c5ce8fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/evaluating_the_impact_of_verbal_multiword_expressions_on_machine_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/evaluating_the_impact_of_verbal_multiword_expressions_on_machine_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating the Impact of Verbal Multiword Expressions on Machine Translation
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.17458](https://arxiv.org/abs/2508.17458)  
 **Code**: <https://github.com/cincynlp/vmwe-mt-eval>  
 **Area**: Machine Translation / Multilingual / Evaluation  
-**Keywords**: VMWE, Verbal Idioms, verb-particle, light verb, xCOMET, MetricX
+**Keywords**: VMWE, Verbal Idioms, verb-particle, light verb, xCOMET, MetricX  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/evaluating_the_impact_of_verbal_multiword_expressions_on_machine_translation/](https://en.papernotes.org/ACL2026/multilingual_mt/evaluating_the_impact_of_verbal_multiword_expressions_on_machine_translation/)  
 
 ## TL;DR
 This paper presents the first systematic evaluation of the impact of Verbal Multiword Expressions (VMWEs: Verbal Idioms (VID), Verb-Particle Constructions (VPC), and Light Verb Constructions (LVC)) on machine translation quality. Analyzing 8 MT systems across 7 language pairs using two QE models and human DA scores, the study proves that VMWEs consistently lead to performance degradation. This degradation is strictly positively correlated with "non-compositionality" (VID > VPC > LVC), and even GPT-4.1/GPT-5.1 cannot eliminate this regression.

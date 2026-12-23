@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60e20172eab23cae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-shot Conditional Sampling: MMD meets Nearest Neighbors
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.25507](https://arxiv.org/abs/2509.25507)  
 **Code**: https://github.com/anirbanc96/cgmmd (Yes)  
 **Area**: Scientific Computing / Conditional Generation / Kernel Methods  
-**Keywords**: Conditional Sampling, MMD, Nearest Neighbor Estimation, One-shot Generation, Kernel Mean Embedding
+**Keywords**: Conditional Sampling, MMD, Nearest Neighbor Estimation, One-shot Generation, Kernel Mean Embedding  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/](https://en.papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/)  
 
 ## TL;DR
 CGMMD utilizes $k$-nearest neighbor graphs to estimate the "Expected Conditional MMD (ECMMD)" as a directly minimizable non-adversarial objective. It trains a conditional generator capable of sampling from $P_{Y\mid X}$ in a single forward pass and provides non-asymptotic error bounds alongside proofs of distributional convergence.

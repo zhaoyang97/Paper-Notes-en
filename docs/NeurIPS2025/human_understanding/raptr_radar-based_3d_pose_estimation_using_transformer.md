@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 123108645ffce924
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/raptr_radar-based_3d_pose_estimation_using_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/raptr_radar-based_3d_pose_estimation_using_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAPTR: Radar-Based 3D Pose Estimation Using Transformer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08387](https://arxiv.org/abs/2511.08387)  
 **Code**: [GitHub](https://github.com/merlresearch/radar-pose-transformer)  
 **Area**: Human Understanding
-**Keywords**: Radar Perception, 3D Human Pose Estimation, Transformer, Weak Supervision, Deformable Attention
+**Keywords**: Radar Perception, 3D Human Pose Estimation, Transformer, Weak Supervision, Deformable Attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/raptr_radar-based_3d_pose_estimation_using_transformer/](https://en.papernotes.org/NeurIPS2025/human_understanding/raptr_radar-based_3d_pose_estimation_using_transformer/)  
 
 ## TL;DR
 

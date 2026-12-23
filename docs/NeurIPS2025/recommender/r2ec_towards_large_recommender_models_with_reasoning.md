@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 01bc2b1679888096
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/r2ec_towards_large_recommender_models_with_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/r2ec_towards_large_recommender_models_with_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # R²ec: Towards Large Recommender Models with Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16994](https://arxiv.org/abs/2505.16994)  
 **Code**: [GitHub](https://github.com/YRYangang/RRec)  
 **Area**: Recommender Systems
-**Keywords**: Recommender Systems, LLM Reasoning, Reinforcement Learning, Dual-Head Architecture, Test-Time Scaling
+**Keywords**: Recommender Systems, LLM Reasoning, Reinforcement Learning, Dual-Head Architecture, Test-Time Scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/r2ec_towards_large_recommender_models_with_reasoning/](https://en.papernotes.org/NeurIPS2025/recommender/r2ec_towards_large_recommender_models_with_reasoning/)  
 
 ## TL;DR
 

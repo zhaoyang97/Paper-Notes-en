@@ -14,12 +14,16 @@ date: 2026-10-27
 content_hash: 6266a4672279cf7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamics of the Transformer Residual Stream: Coupling Spectral Geometry to Network Topology
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.14258](https://arxiv.org/abs/2605.14258)  
 **Area**: Interpretability
-**Keywords**: Transformer Dynamics, Jacobian Spectral Geometry, Non-Normality Gradient, Dimensional Collapse, Activation-Graph Topology
+**Keywords**: Transformer Dynamics, Jacobian Spectral Geometry, Non-Normality Gradient, Dimensional Collapse, Activation-Graph Topology  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/](https://en.papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/)  
 
 ## TL;DR
 By performing exact per-layer Jacobian eigendecomposition and activation-graph community detection across three production-scale LLMs, the authors uncover a learned non-normality rotation gradient and a cumulative low-rank bottleneck funneled by structured upper-triangular feedforward dynamics, showing that topological boundary units are amplified or suppressed depending on local operator symmetry.

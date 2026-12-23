@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e76812cb3a6636f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Over-Alignment vs Over-Fitting: The Role of Feature Learning Strength in Generalization
 
 **Conference**: ICML2026  
 **arXiv**: [2602.00827](https://arxiv.org/abs/2602.00827)  
 **Code**: To be confirmed  
 **Area**: Deep Learning Theory / Generalization & Implicit Bias  
-**Keywords**: Feature Learning Strength, Implicit Bias, Neuron Alignment, Gradient Flow, Over-Alignment
+**Keywords**: Feature Learning Strength, Implicit Bias, Neuron Alignment, Gradient Flow, Over-Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/](https://en.papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/)  
 
 ## TL;DR
 This work provides the first empirical discovery in standard classification tasks that an "optimal value for Feature Learning Strength (FLS)" exists—it is neither "the larger the better" nor "the smaller the better." Through finite-time gradient flow analysis of two-layer ReLU networks under logistic loss, the authors decompose the error into two quantifiable opposing terms: over-fitting caused by excessive FLS and "over-alignment" caused by insufficient FLS, rigorously characterizing the existence of an optimal FLS.

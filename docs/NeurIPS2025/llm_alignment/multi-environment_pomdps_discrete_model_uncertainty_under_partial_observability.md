@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: cefe820c4197d89c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Environment POMDPs: Discrete Model Uncertainty Under Partial Observability
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.23744](https://arxiv.org/abs/2510.23744)  
 **Code**: [GitHub]([https://github.com/](https://github.com/) (see paper reference [6]))  
 **Area**: LLM Alignment  
-**Keywords**: POMDP, robust planning, model uncertainty, multi-environment, adversarial belief, value iteration, linear programming
+**Keywords**: POMDP, robust planning, model uncertainty, multi-environment, adversarial belief, value iteration, linear programming  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/](https://en.papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/)  
 
 ## TL;DR
 

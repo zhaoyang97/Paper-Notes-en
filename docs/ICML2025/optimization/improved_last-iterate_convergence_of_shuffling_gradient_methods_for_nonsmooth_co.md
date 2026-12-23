@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4fe1ea71272a484
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/improved_last-iterate_convergence_of_shuffling_gradient_methods_for_nonsmooth_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/improved_last-iterate_convergence_of_shuffling_gradient_methods_for_nonsmooth_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Last-Iterate Convergence of Shuffling Gradient Methods for Nonsmooth Convex Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23056](https://arxiv.org/abs/2505.23056)  
 **Code**: None  
 **Area**: Optimization Theory  
-**Keywords**: shuffling gradient, Random Reshuffle, last-iterate convergence, nonsmooth convex, suffix average
+**Keywords**: shuffling gradient, Random Reshuffle, last-iterate convergence, nonsmooth convex, suffix average  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/improved_last-iterate_convergence_of_shuffling_gradient_methods_for_nonsmooth_co/](https://en.papernotes.org/ICML2025/optimization/improved_last-iterate_convergence_of_shuffling_gradient_methods_for_nonsmooth_co/)  
 
 ## TL;DR
 

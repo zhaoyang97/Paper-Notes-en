@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2818317d94d0700c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/dggt_feedforward_4d_reconstruction_of_dynamic_driving_scenes_using_unposed_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/dggt_feedforward_4d_reconstruction_of_dynamic_driving_scenes_using_unposed_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # DGGT: Feedforward 4D Reconstruction of Dynamic Driving Scenes using Unposed Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DGGT_Feedforward_4D_Reconstruction_of_Dynamic_Driving_Scenes_using_Unposed_CVPR_2026_paper.html)  
 **Code**: https://github.com/xiaomi-research/dggt (yes)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: 4D Reconstruction, Feedforward Gaussian Splatting, Unposed Reconstruction, Dynamic Scenes, Autonomous Driving Simulation
+**Keywords**: 4D Reconstruction, Feedforward Gaussian Splatting, Unposed Reconstruction, Dynamic Scenes, Autonomous Driving Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/dggt_feedforward_4d_reconstruction_of_dynamic_driving_scenes_using_unposed_image/](https://en.papernotes.org/CVPR2026/autonomous_driving/dggt_feedforward_4d_reconstruction_of_dynamic_driving_scenes_using_unposed_image/)  
 
 ## TL;DR
 By reformulating "camera pose" from an input into an output, a ViT multi-head network directly reconstructs the 4D Gaussian representation (including poses, depth, dynamic maps, and 3D motion) of dynamic driving scenes from **unposed** sparse images in a single forward pass, followed by single-step diffusion refinement for rendering. It achieves 27.41 PSNR on Waymo with a per-scene reconstruction time of 0.39 seconds, supporting arbitrary input frames and zero-shot cross-dataset transfer.

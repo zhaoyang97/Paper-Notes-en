@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d0449bdd0f25d649
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2603.06186](https://arxiv.org/abs/2603.06186)  
 **Code**: [github.com/wenwenmin/SpaCRD](https://github.com/wenwenmin/SpaCRD)  
 **Area**: Medical Imaging / Computational Pathology  
-**Keywords**: Cancer region detection, spatial transcriptomics, histology images, multimodal fusion, transfer learning, variational autoencoder, cross-attention
+**Keywords**: Cancer region detection, spatial transcriptomics, histology images, multimodal fusion, transfer learning, variational autoencoder, cross-attention  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/](https://en.papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/)  
 
 ## TL;DR
 SpaCRD is proposed as a transfer learning-based multimodal deep fusion framework that integrates histology images and spatial transcriptomics (ST) data through a Variational Reconstruction-guided Bidirectional Cross-Attention (VRBCA) fusion network. It achieves state-of-the-art performance in cancer tissue region (CTR) detection across samples, platforms, and batches on 23 paired datasets.

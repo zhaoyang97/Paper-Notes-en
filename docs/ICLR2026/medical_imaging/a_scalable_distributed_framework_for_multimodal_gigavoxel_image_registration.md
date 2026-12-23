@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5e7f3bde18b7287
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8dLexnao2h](https://openreview.net/forum?id=8dLexnao2h)  
 **Code**: TBD  
 **Area**: Medical Imaging / Image Registration / Distributed Systems  
-**Keywords**: Image Registration, GigaVoxel, Fused CUDA Kernels, Tensor Sharding, Multimodal Brain MRI
+**Keywords**: Image Registration, GigaVoxel, Fused CUDA Kernels, Tensor Sharding, Multimodal Brain MRI  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/](https://en.papernotes.org/ICLR2026/medical_imaging/a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/)  
 
 ## TL;DR
 This paper proposes FFDP—a suite of IO-aware non-GEMM fused CUDA kernels combined with a distributed framework supporting convolution-aware tensor sharding. It accelerates traditional/deep image registration pipelines by 6–7×, reduces peak memory by 20–59%, and performs the first native-resolution multimodal registration of 100µm ex-vivo human brain MRI (over 11 billion transformation parameters, 570× larger than clinical data) on 8 A6000 GPUs in approximately one minute.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 27deabc5f3eb0152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/netarena_dynamic_benchmarks_for_ai_agents_in_network_automation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/netarena_dynamic_benchmarks_for_ai_agents_in_network_automation/) for clean math rendering, diagrams, and cross-venue search.
+
 # NetArena: Dynamic Benchmarks for AI Agents in Network Automation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 27deabc5f3eb0152
 **Code**: [https://github.com/Froot-NetSys/NetArena](https://github.com/Froot-NetSys/NetArena)  
 **Area**: LLM Agent / Network System Automation / Dynamic Benchmark Evaluation  
 **Keywords**: AI Agent, Network Automation, Dynamic Benchmark, State-Action Abstraction, Safety Evaluation, Network Simulator  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/netarena_dynamic_benchmarks_for_ai_agents_in_network_automation/](https://en.papernotes.org/ICLR2026/llm_agent/netarena_dynamic_benchmarks_for_ai_agents_in_network_automation/)  
 
 ## TL;DR
 NetArena utilizes a unified "state-action" abstraction and network simulator integration to transform network operation and maintenance tasks into a live benchmark that can infinitely generate dynamic queries and automatically verify correctness, safety, and latency in simulation, revealing that current AI agents achieve only 13–38% accuracy on realistic large-scale network tasks.

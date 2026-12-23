@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 12e15612045b2930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysGM: Large Physical Gaussian Model for Feed-Forward 4D Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.13911](https://arxiv.org/abs/2508.13911)  
 **Code**: [Project Page](https://hihixiaolv.github.io/PhysGM.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D Synthesis, Physics-Aware Gaussian, Feed-Forward Inference, DPO Alignment, Single-Image-to-4D, MPM Simulation
+**Keywords**: 4D Synthesis, Physics-Aware Gaussian, Feed-Forward Inference, DPO Alignment, Single-Image-to-4D, MPM Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/](https://en.papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/)  
 
 ## TL;DR
 The first framework for feed-forward prediction of 3DGS and physical attributes (material category, Young's modulus, Poisson's ratio) from a single image. By employing a two-stage training process (supervised pre-training and DPO preference fine-tuning), it completely bypasses SDS and differentiable physics engines. Combined with the 50K+ PhysAssets dataset, it generates high-fidelity 4D physical simulations in under 1 minute, outperforming per-scene optimization methods in CLIP_sim and human preference rates.

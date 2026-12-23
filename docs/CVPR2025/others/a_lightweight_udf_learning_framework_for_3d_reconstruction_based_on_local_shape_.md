@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42029055f79abd7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Lightweight UDF Learning Framework for 3D Reconstruction Based on Local Shape Functions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.01330](https://arxiv.org/abs/2407.01330)  
 **Code**: [https://jbhu67.github.io/LoSF-UDF.github.io/](https://jbhu67.github.io/LoSF-UDF.github.io/)  
 **Area**: Others  
-**Keywords**: Unsigned Distance Field (UDF), Point Cloud Reconstruction, Local Shape Functions, Lightweight Networks, Surface Reconstruction
+**Keywords**: Unsigned Distance Field (UDF), Point Cloud Reconstruction, Local Shape Functions, Lightweight Networks, Surface Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/](https://en.papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/)  
 
 ## TL;DR
 This paper proposes LoSF-UDF, a lightweight framework for learning Unsigned Distance Fields (UDFs) based on local shape functions. Trained only once on synthetic local point cloud patches (653KB parameters, 0.5GB data), it generalizes to reconstruct various types of 3D surfaces and exhibits robustness against noise and outliers.

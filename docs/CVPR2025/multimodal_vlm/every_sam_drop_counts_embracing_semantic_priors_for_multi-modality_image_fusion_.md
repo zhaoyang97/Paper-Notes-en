@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ce1f07e37d76d44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Every SAM Drop Counts: Embracing Semantic Priors for Multi-Modality Image Fusion and Beyond
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01210](https://arxiv.org/abs/2503.01210)  
 **Code**: [https://github.com/RollingPlain/SAGE_IVIF](https://github.com/RollingPlain/SAGE_IVIF)  
 **Area**: Multi-Modal VLM  
-**Keywords**: Infrared-visible image fusion, SAM semantic priors, Knowledge distillation, Bi-level optimization, Lightweight model
+**Keywords**: Infrared-visible image fusion, SAM semantic priors, Knowledge distillation, Bi-level optimization, Lightweight model  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/)  
 
 ## TL;DR
 Utilizes SAM's semantic priors to enhance infrared-visible image fusion via a persistent attention module, then transfers semantic knowledge to an ultra-lightweight student sub-network of only 0.136M parameters using bi-level optimization knowledge distillation, achieving SAM-free inference in 10.47ms while outperforming all dedicated fusion methods by over 3+ mIoU on segmentation tasks.

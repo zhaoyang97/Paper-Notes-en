@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae21f794c8dc90ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Attacks Already Tell the Answer: Directional Bias-Guided Test-time Defense for Vision-Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UqC2oFRRyc](https://openreview.net/forum?id=UqC2oFRRyc)  
 **Code**: https://github.com/liuls2002/DBD  
 **Area**: Safety  
-**Keywords**: Adversarial Defense, CLIP, Test-time Defense, Directional Bias, Feature Reconstruction
+**Keywords**: Adversarial Defense, CLIP, Test-time Defense, Directional Bias, Feature Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/](https://en.papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/)  
 
 ## TL;DR
 The authors observe that transformed adversarial samples in the CLIP feature space collectively shift along a "dominant direction" (whereas clean samples diverge), which happens to point back to the correct category center. Consequently, they propose DBD, a training-free test-time defense that estimates the "defense direction" and repairs representations via dual-stream feature reconstruction guided by DB-score. DBD not only sets a new SOTA for adversarial robustness across 15 datasets but also exhibits the counter-intuitive phenomenon where "adversarial accuracy surpasses clean accuracy."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ef2ce37759767ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/) for clean math rendering, diagrams, and cross-venue search.
+
 # LSA: Layer-wise Sparsity Allocation for Large Language Model Pruning Based on Minimal Linear Reconstruction Error
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xq3lza5IjN](https://openreview.net/forum?id=xq3lza5IjN)  
 **Code**: [https://github.com/BeiYazi0/LSA](https://github.com/BeiYazi0/LSA)  
 **Area**: Model Compression / LLM Pruning  
-**Keywords**: Layer-wise Sparsity Allocation, Linear Reconstruction Error, Non-uniform Sparsity, Training-free Pruning, Large Language Models
+**Keywords**: Layer-wise Sparsity Allocation, Linear Reconstruction Error, Non-uniform Sparsity, Training-free Pruning, Large Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/](https://en.papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/)  
 
 ## TL;DR
 LSA directly characterizes the redundancy of Transformer layers using the "minimal linear reconstruction error assuming 50% least important weights are pruned." This approach bypasses Wanda-style weight scoring and manual reduce functions, enabling non-uniform sparsity allocation across layers (and even blocks/projections), outperforming methods like OWL and DLP under 70% high sparsity.

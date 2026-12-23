@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5f2d62c89ce91eea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/amapo_adaptive_margin-attached_preference_optimization_for_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/amapo_adaptive_margin-attached_preference_optimization_for_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMaPO: Adaptive Margin-attached Preference Optimization for Language Model Alignment
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.09385v2](https://arxiv.org/abs/2511.09385v2)  
 **Code**: None  
 **Area**: LLM Alignment
-**Keywords**: Preference optimization, LLM alignment, adaptive margin, ranking accuracy, gradient dynamics analysis
+**Keywords**: Preference optimization, LLM alignment, adaptive margin, ranking accuracy, gradient dynamics analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/amapo_adaptive_margin-attached_preference_optimization_for_l/](https://en.papernotes.org/AAAI2026/llm_alignment/amapo_adaptive_margin-attached_preference_optimization_for_l/)  
 
 ## TL;DR
 

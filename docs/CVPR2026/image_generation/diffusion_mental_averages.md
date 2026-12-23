@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 317b8040ecd19183
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Mental Averages
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29239](https://arxiv.org/abs/2603.29239)  
 **Code**: [Project Page](https://diffusion-mental-averages.github.io)  
 **Area**: Image Generation / Diffusion Models  
-**Keywords**: Diffusion Models, Conceptual Prototypes, Trajectory Alignment, Semantic Averaging, Model Bias Analysis
+**Keywords**: Diffusion Models, Conceptual Prototypes, Trajectory Alignment, Semantic Averaging, Model Bias Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/](https://en.papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/)  
 
 ## TL;DR
 

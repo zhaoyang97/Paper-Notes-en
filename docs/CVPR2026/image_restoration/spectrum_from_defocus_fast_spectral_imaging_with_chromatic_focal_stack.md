@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c6d3e4d38ef2514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectrum from Defocus: Fast Spectral Imaging with Chromatic Focal Stack
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aydin_Spectrum_from_Defocus_Fast_Spectral_Imaging_with_Chromatic_Focal_Stack_CVPR_2026_paper.html)  
 **Code**: https://nubivlab.github.io/spectrum_from_defocus  
 **Area**: Image Restoration  
-**Keywords**: Hyperspectral Imaging, Chromatic Aberration, Focal Stack, Plug-and-Play ADMM, Compressed Sensing
+**Keywords**: Hyperspectral Imaging, Chromatic Aberration, Focal Stack, Plug-and-Play ADMM, Compressed Sensing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/](https://en.papernotes.org/CVPR2026/image_restoration/spectrum_from_defocus_fast_spectral_imaging_with_chromatic_focal_stack/)  
 
 ## TL;DR
 Using two off-the-shelf lenses and a grayscale sensor, this method leverages lens **chromatic aberration** to focus different wavelengths onto different focal planes. By capturing 5 defocused grayscale images to form a "chromatic focal stack," a physics-driven fast iterative algorithm reconstructs hyperspectral images in under 1 second. The reconstruction quality reaches SOTA (PSNR 30.81 dB) using only 4 optical elements with almost no loss of incident light.

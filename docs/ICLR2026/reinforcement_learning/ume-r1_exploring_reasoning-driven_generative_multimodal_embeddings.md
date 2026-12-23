@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd9913352c5f21a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # UME-R1: Exploring Reasoning-Driven Generative Multimodal Embeddings
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.00405](https://arxiv.org/abs/2511.00405)  
 **Code**: [GitHub](https://github.com/XMUDeepLIT/UME-R1)  
 **Area**: Reinforcement Learning  
-**Keywords**: multimodal embeddings, reasoning-driven generation, reinforcement-learning, MLLM, inference-time scaling
+**Keywords**: multimodal embeddings, reasoning-driven generation, reinforcement-learning, MLLM, inference-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings/](https://en.papernotes.org/ICLR2026/reinforcement_learning/ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings/)  
 
 ## TL;DR
 

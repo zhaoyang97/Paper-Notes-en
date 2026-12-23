@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed8282a6551778d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/still_between_us_evaluating_and_improving_voice_assistant_robustness_to_third-pa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/still_between_us_evaluating_and_improving_voice_assistant_robustness_to_third-pa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Still Between Us? Evaluating and Improving Voice Assistant Robustness to Third-Party Interruptions
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17358](https://arxiv.org/abs/2604.17358)  
 **Code**: [GitHub](https://github.com/pleasedpenguin/tpi-va)  
 **Area**: Audio and Speech  
-**Keywords**: Voice Assistant, Third-Party Interruption, Speaker Awareness, Hard Negative Mining, Semantic Shortcut Learning
+**Keywords**: Voice Assistant, Third-Party Interruption, Speaker Awareness, Hard Negative Mining, Semantic Shortcut Learning  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/still_between_us_evaluating_and_improving_voice_assistant_robustness_to_third-pa/](https://en.papernotes.org/ACL2026/audio_speech/still_between_us_evaluating_and_improving_voice_assistant_robustness_to_third-pa/)  
 
 ## TL;DR
 

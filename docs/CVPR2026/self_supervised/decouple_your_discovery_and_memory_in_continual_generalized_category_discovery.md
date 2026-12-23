@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 021c099e5224883c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decouple Your Discovery and Memory in Continual Generalized Category Discovery
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 021c099e5224883c
 **Code**: Not provided by the authors  
 **Area**: Continual Learning / Generalized Category Discovery  
 **Keywords**: Continual Generalized Category Discovery, Dual-branch Decoupling, Analytical Learning, Catastrophic Forgetting, Stability-Plasticity Trade-off  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/](https://en.papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/)  
 
 ## TL;DR
 Addressing the limitation in Continual Generalized Category Discovery (C-GCD) where "over-protection of old classes to prevent forgetting crushes the discovery of new classes," this paper proposes the DYDM dual-branch framework. It utilizes a discovery branch to recognize new classes without constraints and a memory branch using backprop-free Recursive Least Squares (RLS) analytical classifiers to stably retain all old classes. Coupled by a knowledge rehearsal distillation loop, the method achieves significant improvements in both new class and overall accuracy across four benchmarks (CAA improves by 3.2–9.9% over SOTA Happy).

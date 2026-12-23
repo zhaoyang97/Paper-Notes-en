@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45baf719199463af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/llms_for_game_theory_entropy-guided_in-context_learning_and_adaptive_cot_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/llms_for_game_theory_entropy-guided_in-context_learning_and_adaptive_cot_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs for Game Theory: Entropy-Guided In-Context Learning and Adaptive CoT Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.10775](https://arxiv.org/abs/2601.10775)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: Large Language Models, Game Theory, Entropy-Guided Reasoning, Chain-of-Thought, Retrieval-Augmented Generation
+**Keywords**: Large Language Models, Game Theory, Entropy-Guided Reasoning, Chain-of-Thought, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/llms_for_game_theory_entropy-guided_in-context_learning_and_adaptive_cot_reasoni/](https://en.papernotes.org/AAAI2026/llm_reasoning/llms_for_game_theory_entropy-guided_in-context_learning_and_adaptive_cot_reasoni/)  
 
 ## TL;DR
 This paper proposes an entropy-guided adaptive LLM reasoning framework that combines dynamic in-context retrieval with adaptive chain-of-thought (CoT) reasoning. On the Tic-Tac-Toe benchmark, the framework improves the average game outcome of LLMs from $-11.6\%$ to $+9.5\%$ while maintaining a low number of LLM queries.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06782d7aa58ad0ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/trackany3d_transferring_pretrained_3d_models_for_category-unified_3d_point_cloud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/trackany3d_transferring_pretrained_3d_models_for_category-unified_3d_point_cloud/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrackAny3D: Transferring Pretrained 3D Models for Category-unified 3D Point Cloud Tracking
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19908](https://arxiv.org/abs/2507.19908)  
 **Code**: N/A  
 **Area**: Autonomous Driving
-**Keywords**: 3D Single Object Tracking, Pretrained Model Transfer, Mixture of Geometry Experts, Parameter-Efficient Fine-Tuning, Point Cloud
+**Keywords**: 3D Single Object Tracking, Pretrained Model Transfer, Mixture of Geometry Experts, Parameter-Efficient Fine-Tuning, Point Cloud  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/trackany3d_transferring_pretrained_3d_models_for_category-unified_3d_point_cloud/](https://en.papernotes.org/ICCV2025/autonomous_driving/trackany3d_transferring_pretrained_3d_models_for_category-unified_3d_point_cloud/)  
 
 ## TL;DR
 

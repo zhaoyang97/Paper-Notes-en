@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e40a660fd31fbcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/multihaludet_multilingual_hallucination_detection_via_llm_hidden_state_probing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/multihaludet_multilingual_hallucination_detection_via_llm_hidden_state_probing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing
 
 **Conference**: ACL2026  
 **arXiv**: [2605.24919](https://arxiv.org/abs/2605.24919)  
 **Code**: https://github.com/alvi-uiu/MultiHaluDet  
 **Area**: Hallucination Detection  
-**Keywords**: Multilingual Hallucination Detection, Hidden State Probing, Multi-scale Attention, OOF stacking, Cross-lingual Robustness
+**Keywords**: Multilingual Hallucination Detection, Hidden State Probing, Multi-scale Attention, OOF stacking, Cross-lingual Robustness  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/multihaludet_multilingual_hallucination_detection_via_llm_hidden_state_probing/](https://en.papernotes.org/ACL2026/hallucination/multihaludet_multilingual_hallucination_detection_via_llm_hidden_state_probing/)  
 
 ## TL;DR
 MultiHaluDet utilizes the full-layer hidden state trajectories of frozen LLMs for multi-scale sequence modeling, subsequently discriminating hallucinations through out-of-fold representations and an ensemble meta-learner. It achieves approximately 98% AUROC on HaluEval / TriviaQA and transfers effectively to French, Bangla, and Amharic.

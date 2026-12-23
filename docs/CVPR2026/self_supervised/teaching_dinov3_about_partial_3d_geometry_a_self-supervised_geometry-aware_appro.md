@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: edcc540510e4de84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching DINOv3 About Partial 3D Geometry: A Self-Supervised Geometry-Aware Approach
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ehm_Teaching_DINOv3_About_Partial_3D_Geometry_A_Self-Supervised_Geometry-Aware_Approach_CVPR_2026_paper.html)  
 **Code**: https://github.com/vikiehm/geo-lora  
 **Area**: Self-Supervised / 3D Vision  
-**Keywords**: Self-Supervised Learning, Visual Foundation Models, LoRA Fine-Tuning, Partial Shape Matching, Geodesic Constraints
+**Keywords**: Self-Supervised Learning, Visual Foundation Models, LoRA Fine-Tuning, Partial Shape Matching, Geodesic Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/](https://en.papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/)  
 
 ## TL;DR
 This paper proposes GeoLoRA, which utilizes synthetic "full-shape $\leftrightarrow$ partial-shape" pairs as self-supervised signals. By attaching a weight-shared LoRA module to a frozen DINOv3, and employing a geodesic distance-weighted PointInfoNCE contrastive loss, the method injects 3D geometric awareness into 2D foundation features, achieving state-of-the-art (SOTA) performance on partial shape matching (partial-to-full / partial-to-partial) and left-right chirality determination.

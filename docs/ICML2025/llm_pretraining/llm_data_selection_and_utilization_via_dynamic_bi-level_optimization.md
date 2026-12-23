@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edaeb16168b2d564
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Data Selection and Utilization via Dynamic Bi-level Optimization
 
 **Conference**: ICML2025  
 **arXiv**: [2507.16178](https://arxiv.org/abs/2507.16178)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Data Selection, Bi-level Optimization, Data Weighting, LLM Pre-training, Dynamic Preference
+**Keywords**: Data Selection, Bi-level Optimization, Data Weighting, LLM Pre-training, Dynamic Preference  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/](https://en.papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/)  
 
 ## TL;DR
 A Dynamic Data Weighting Model (DWM) is proposed to adjust the weight of each batch of data in real time during LLM training via bi-level optimization. This captures the dynamically changing data preferences of the model, bringing consistent performance improvements over static data selection methods while scaling across different model sizes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 121e1e989d686a5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-tuning Quantized Neural Networks with Zeroth-order Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.13430](https://arxiv.org/abs/2505.13430)  
 **Code**: [GitHub](https://github.com/maifoundations/QZO)  
 **Area**: Model Compression/Efficient Fine-tuning  
-**Keywords**: Zeroth-order optimization, fine-tuning quantized models, memory-efficient training, quantization scaling factors, gradient variance
+**Keywords**: Zeroth-order optimization, fine-tuning quantized models, memory-efficient training, quantization scaling factors, gradient variance  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/](https://en.papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/)  
 
 ## TL;DR
 The paper proposes QZO, a method that estimates gradients by applying zeroth-order perturbations to quantization scaling factors (rather than discrete weights). Combined with Directional Derivative Clipping (DDC) to stabilize training, it achieves extreme memory-efficient fine-tuning for 4-bit/2-bit LLMs, reducing total memory by over 18x.

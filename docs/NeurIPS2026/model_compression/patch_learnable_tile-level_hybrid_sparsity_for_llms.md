@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: e8fe7a429c385b10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PATCH: Learnable Tile-Level Hybrid Sparsity for LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.23410](https://arxiv.org/abs/2509.23410)  
 **Code**: [https://github.com/Paramathic/patch](https://github.com/Paramathic/patch)  
 **Area**: Model Compression  
-**Keywords**: LLM Pruning, Hybrid Sparsity, Tile-Level Sparsity, 2:4 Semi-Structured Sparsity, Hardware-Accelerated Inference
+**Keywords**: LLM Pruning, Hybrid Sparsity, Tile-Level Sparsity, 2:4 Semi-Structured Sparsity, Hardware-Accelerated Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/](https://en.papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/)  
 
 ## TL;DR
 PATCH introduces a learnable tile-level hybrid sparsity framework that partitions weight matrices into hardware-friendly tiles and learns to assign each tile as either dense or 2:4 sparse via Gumbel-Softmax optimization over frozen weights, enabling continuous 0%–50% global sparsity ratios and achieving 1.18×–1.38× measured end-to-end inference speedups.

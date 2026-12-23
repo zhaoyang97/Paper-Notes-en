@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ac9afebb1ecc300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAMAS: Structuring Budget-Aware Multi-Agent Systems
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.21572](https://arxiv.org/abs/2511.21572)  
 **Code**: [https://github.com/chunfenri/BAMAS](https://github.com/chunfenri/BAMAS)  
 **Area**: LLM Agent  
-**Keywords**: Budget-Aware, Multi-Agent Collaboration, Integer Linear Programming, Topology Selection, Reinforcement Learning
+**Keywords**: Budget-Aware, Multi-Agent Collaboration, Integer Linear Programming, Topology Selection, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/](https://en.papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/)  
 
 ## TL;DR
 This paper proposes the BAMAS framework, which employs Integer Linear Programming (ILP) to select the optimal LLM combination under budget constraints, and uses a reinforcement learning policy to choose the best collaboration topology (Linear/Star/Feedback/Planner-Driven). BAMAS achieves accuracy comparable to state-of-the-art multi-agent systems on GSM8K, MBPP, and MATH, while reducing costs by up to 86%.

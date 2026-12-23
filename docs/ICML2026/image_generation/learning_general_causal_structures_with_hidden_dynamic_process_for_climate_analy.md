@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c35845149aefd2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis
 
 **Conference**: ICML 2026  
 **arXiv**: [2501.12500](https://arxiv.org/abs/2501.12500)  
 **Code**: https://github.com/MinghaoFu/CaDRe (Available)  
 **Area**: Causal Inference / Causal Representation Learning / Time Series Generative Models / Climate Modeling  
-**Keywords**: Causal Discovery, Causal Representation Learning, Hidden Dynamical Systems, Nonlinear ICA, VAE
+**Keywords**: Causal Discovery, Causal Representation Learning, Hidden Dynamical Systems, Nonlinear ICA, VAE  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/](https://en.papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/)  
 
 ## TL;DR
 This paper proposes CaDRe, which utilizes a structurally constrained temporal VAE to jointly identify the "causal graph between observed variables" and the "latent dynamic processes driving observations" within a single non-parametric framework. It provides identifiability theorems for recovering both from temporal data simultaneously. The theory is validated on synthetic data, while the model achieves causal graphs consistent with domain experts and competitive temperature prediction accuracy on CESM2 climate data.

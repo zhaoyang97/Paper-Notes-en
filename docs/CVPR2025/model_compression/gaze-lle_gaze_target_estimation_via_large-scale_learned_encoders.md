@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02ea6a9cb461671b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/gaze-lle_gaze_target_estimation_via_large-scale_learned_encoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/gaze-lle_gaze_target_estimation_via_large-scale_learned_encoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaze-LLE: Gaze Target Estimation via Large-Scale Learned Encoders
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09586](https://arxiv.org/abs/2412.09586)  
 **Code**: [github.com/fkryan/gazelle](https://github.com/fkryan/gazelle)  
 **Area**: Model Compression / Gaze Estimation  
-**Keywords**: Gaze target estimation, DINOv2, foundation models, position prompting, lightweight decoder
+**Keywords**: Gaze target estimation, DINOv2, foundation models, position prompting, lightweight decoder  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/gaze-lle_gaze_target_estimation_via_large-scale_learned_encoders/](https://en.papernotes.org/CVPR2025/model_compression/gaze-lle_gaze_target_estimation_via_large-scale_learned_encoders/)  
 
 ## TL;DR
 

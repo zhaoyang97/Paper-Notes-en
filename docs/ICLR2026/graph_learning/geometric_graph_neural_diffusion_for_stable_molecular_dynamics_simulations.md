@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 45db72ba4268f2b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Graph Neural Diffusion for Stable Molecular Dynamics Simulations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 45db72ba4268f2b4
 **Code**: TBD  
 **Area**: Geometric Graph Neural Networks / Molecular Dynamics Force Fields / Equivariant Diffusion  
 **Keywords**: Geo-GNN, Molecular Dynamics, Equivariance, Graph Diffusion, Conformational Extrapolation, Simulation Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/](https://en.papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/)  
 
 ## TL;DR
 This paper introduces graph heat diffusion equations into geometric graph neural networks, utilizing "equivariant gradient operators + equivariant diffusion operators" to perform all-to-all node information flow on fully connected molecular graphs. Acting as a plug-and-play module, it captures geometric topological invariant features insensitive to conformational changes, thereby enabling machine learning force fields to run stable long-range MD simulations even on unseen conformations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95ad9f149a268dc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/ad-hoc_concept_forming_in_the_game_codenames_as_a_means_for_evaluating_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/ad-hoc_concept_forming_in_the_game_codenames_as_a_means_for_evaluating_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ad-hoc Concept Forming in the Game Codenames as a Means for Evaluating Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11707](https://arxiv.org/abs/2502.11707)  
 **Code**: [GitHub](https://github.com/clembench/clembench) (codenames directory)  
 **Area**: LLM Evaluation  
-**Keywords**: Codenames, Game Evaluation, Concept Generation, Pragmatic Reasoning, Cooperative Games
+**Keywords**: Codenames, Game Evaluation, Concept Generation, Pragmatic Reasoning, Cooperative Games  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/ad-hoc_concept_forming_in_the_game_codenames_as_a_means_for_evaluating_large_lan/](https://en.papernotes.org/ACL2025/llm_evaluation/ad-hoc_concept_forming_in_the_game_codenames_as_a_means_for_evaluating_large_lan/)  
 
 ## TL;DR
 

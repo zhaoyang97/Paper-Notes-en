@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 43925532275f58a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization of RLVR Using Causal Reasoning as a Testbed
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 43925532275f58a2
 **Code**: [https://github.com/zhichul/rlcausal](https://github.com/zhichul/rlcausal)  
 **Area**: Reinforcement Learning / RLVR Generalization  
 **Keywords**: RLVR, GRPO, Causal Inference, Generalization, SFT Comparison, Reasoning Priors  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed/](https://en.papernotes.org/ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed/)  
 
 ## TL;DR
 This paper uses "probabilistic inference on causal graphs" as a strictly verifiable microscope to decompose the generalization advantages of RLVR (Reinforcement Learning from Verifiable Rewards) over SFT. The findings suggest that RLVR's benefits emerge only when the model possesses sufficient initial reasoning capability, primarily manifesting through improved marginalization strategies and reduced intermediate derivation errors.

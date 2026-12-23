@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48a0feb14edbf2f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think-Then-Generate: Structural Chain-of-Thought Reasoning for Consistent 3D Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Think-Then-Generate_Structural_Chain-of-Thought_Reasoning_for_Consistent_3D_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D, SDS, Multi-view consistency, Janus problem, Structural CoT
+**Keywords**: Text-to-3D, SDS, Multi-view consistency, Janus problem, Structural CoT  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/](https://en.papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/)  
 
 ## TL;DR
 Thoughtful3D introduces Chain-of-Thought (CoT) reasoning into SDS-style 3D generation. It utilizes a "think-then-generate" two-stage structural reasoning framework: 3DBlueprint-CoT for semantic parsing and stage-wise sub-goal decomposition before generation, and 3DRefine-CoT for multi-round reflection-correction of rendering artifacts during generation. Coupled with a cross-view semantic-appearance alignment loss, the method significantly alleviates multi-view inconsistency, the Janus problem, and guidance collapse, achieving comprehensive improvements in quality and consistency for text-to-3D and image-to-3D tasks.

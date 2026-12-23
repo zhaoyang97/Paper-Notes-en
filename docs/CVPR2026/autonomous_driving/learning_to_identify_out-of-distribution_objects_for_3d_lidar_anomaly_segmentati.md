@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19885478120388c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Identify Out-of-Distribution Objects for 3D LiDAR Anomaly Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mosco_Learning_to_Identify_Out-of-Distribution_Objects_for_3D_LiDAR_Anomaly_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://simom0.github.io/lido-page/  
 **Area**: Autonomous Driving / 3D Vision / Self-supervised Representation Learning  
-**Keywords**: LiDAR Anomaly Segmentation, Out-of-Distribution Detection, Feature Space Modeling, Class Prototypes, Mixed Real-Synthetic Datasets
+**Keywords**: LiDAR Anomaly Segmentation, Out-of-Distribution Detection, Feature Space Modeling, Class Prototypes, Mixed Real-Synthetic Datasets  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/)  
 
 ## TL;DR
 LIDO directly models the distribution of inlier classes in the feature space using a semantic head to maintain "confidence-based prototypes" and a contrastive head to push inlier features away from the hypersphere center. During inference, it fuses cosine distance, entropy, and feature norm signals to assign anomaly scores to each point, achieving SOTA in 3D LiDAR anomaly segmentation without any anomaly samples. The authors also contribute a mixed real-synthetic OoD dataset to address the lack of evaluation benchmarks in this field.

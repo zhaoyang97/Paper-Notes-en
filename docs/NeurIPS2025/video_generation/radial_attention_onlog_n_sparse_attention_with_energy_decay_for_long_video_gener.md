@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bdd8de70d0532e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radial Attention: O(n log n) Sparse Attention with Energy Decay for Long Video Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.19852](https://arxiv.org/abs/2506.19852)  
 **Code**: [https://github.com/mit-han-lab/radial-attention](https://github.com/mit-han-lab/radial-attention)  
 **Area**: Efficient Video Generation / Sparse Attention
-**Keywords**: Sparse Attention, Spatiotemporal Energy Decay, O(n log n), Long Video Generation, LoRA Fine-tuning
+**Keywords**: Sparse Attention, Spatiotemporal Energy Decay, O(n log n), Long Video Generation, LoRA Fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/](https://en.papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/)  
 
 ## TL;DR
 Radial Attention identifies a "spatiotemporal energy decay" phenomenon in video diffusion models, wherein attention scores decay exponentially with spatiotemporal distance. Based on this finding, the authors design a static sparse attention mask with O(n log n) complexity, achieving up to 3.7× inference speedup on models such as HunyuanVideo and Wan2.1, and enabling 4× longer video generation via LoRA fine-tuning.

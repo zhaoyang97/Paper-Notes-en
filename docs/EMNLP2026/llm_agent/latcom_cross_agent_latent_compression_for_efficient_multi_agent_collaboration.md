@@ -4,12 +4,17 @@ description: "LatCom introduces a two-stage cross-agent latent compression frame
 tags: ["multi-agent systems", "latent collaboration", "latent compression", "LLM reasoning", "efficiency"]
 content_hash: a35b2b6dd8ff8875
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # LatCom: Cross-Agent Latent Compression for Efficient Multi-Agent Collaboration
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1068/)  
 **Area**: LLM Agent  
 **Keywords**: LLM Multi-Agent System, Latent Collaboration, Latent Compression, Cross-Agent Redundancy, Evidence-Structured Training  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/](https://en.papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/)  
 
 ## TL;DR
 LatCom tackles the receiver-side context explosion and cross-agent representation redundancy in multi-agent latent collaboration by compressing multi-sender continuous thoughts into a fixed number of task-relevant slots via two-stage training, achieving a 2.46× inference speedup and 70.3% fewer output tokens while maintaining competitive task accuracy.

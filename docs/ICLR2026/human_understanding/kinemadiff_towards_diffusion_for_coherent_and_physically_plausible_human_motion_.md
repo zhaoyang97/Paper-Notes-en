@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 28da4e800a273476
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # KinemaDiff: Towards Diffusion for Coherent and Physically Plausible Human Motion Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 28da4e800a273476
 **Code**: TBD  
 **Area**: Human Understanding / Stochastic Human Motion Prediction  
 **Keywords**: Human Motion Prediction, Diffusion Models, Joint-adaptive Noise, Skeletal Structure Constraints, Physical Plausibility  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/](https://en.papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/)  
 
 ## TL;DR
 KinemaDiff directly embeds human skeletal topology and joint-level dynamics **into the diffusion process itself**. By replacing the conventional practice of "implicitly encoding priors via network architecture" with a Joint-Adaptive Noise Generator and a Structural Alignment Regularizer, it significantly enhances the physical plausibility and accuracy of stochastic human motion prediction while maintaining diversity.

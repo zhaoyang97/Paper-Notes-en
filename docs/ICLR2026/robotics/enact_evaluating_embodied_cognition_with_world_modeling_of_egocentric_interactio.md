@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebc3d6acc8878645
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction
 
 **Conference**: ICLR 2026  
 **arXiv**: https://enact-embodied-cognition.github.io  
 **Code**: https://github.com/enact-embodied-cognition  
 **Area**: robotics  
-**Keywords**: embodied cognition, world model, VLM evaluation, egocentric perception, POMDP
+**Keywords**: embodied cognition, world model, VLM evaluation, egocentric perception, POMDP  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio/](https://en.papernotes.org/ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95022cde9850b44c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing What's Not There: Negation Understanding Needs More Than Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dd86hsSam5](https://openreview.net/forum?id=Dd86hsSam5)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Negation understanding, CLIP, Training-free, Embedding modification, Compositionality
+**Keywords**: Negation understanding, CLIP, Training-free, Embedding modification, Compositionality  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/](https://en.papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/)  
 
 ## TL;DR
 Addressing the persistent issue where CLIP-like vision-language models fail to understand "negation," this paper proposes a completely training-free zero-shot method. By using rules to extract negated concepts from sentences, it subtracts this semantic portion in the text embedding space via projection and adds back an anchor bias. This improves vanilla CLIP's performance on NegBench MCQ from 25.5% to 67.0%, outperforming models specifically fine-tuned on negation datasets.

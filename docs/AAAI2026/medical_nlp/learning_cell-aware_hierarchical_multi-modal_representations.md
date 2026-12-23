@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a43cef5a87131d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/learning_cell-aware_hierarchical_multi-modal_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/learning_cell-aware_hierarchical_multi-modal_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Cell-Aware Hierarchical Multi-Modal Representations for Robust Molecular Modeling
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.21120](https://arxiv.org/abs/2511.21120)  
 **Code**: [https://github.com/limengran98/CHMR](https://github.com/limengran98/CHMR)  
 **Area**: Medical Imaging / Multi-Modal Learning
-**Keywords**: Molecular property prediction, cell-aware representation, hierarchical vector quantization, missing modality, multi-modal fusion
+**Keywords**: Molecular property prediction, cell-aware representation, hierarchical vector quantization, missing modality, multi-modal fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/learning_cell-aware_hierarchical_multi-modal_representations/](https://en.papernotes.org/AAAI2026/medical_nlp/learning_cell-aware_hierarchical_multi-modal_representations/)  
 
 ## TL;DR
 

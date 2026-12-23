@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3eb70c82e053bbf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Time-of-Flight Depth Denoising via Graph-Informed Geometric Attention
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23542](https://arxiv.org/abs/2506.23542)  
 **Code**: [github.com/davidweidawang/GIGA-ToF](https://github.com/davidweidawang/GIGA-ToF)  
 **Area**: Depth Map Denoising / Computational Imaging
-**Keywords**: ToF depth denoising, graph signal processing, geometric attention, algorithm unrolling, temporal consistency
+**Keywords**: ToF depth denoising, graph signal processing, geometric attention, algorithm unrolling, temporal consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/](https://en.papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83415f18ae5dfafc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoReGen: Multi-Agent Motion-Reasoning Engine for Code-based Text-to-Video Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_MoReGen_Multi-Agent_Motion-Reasoning_Engine_for_Code-based_Text-to-Video_Synthesis_CVPR_2026_paper.html)  
 **Code**: None (The paper claims the code/dataset is available on the GitHub homepage, but no specific address is provided ⚠️ Subject to the original text)  
 **Area**: Video Generation  
-**Keywords**: Text-to-Video, Physical Consistency, Multi-Agent, Code Generation, Trajectory Evaluation
+**Keywords**: Text-to-Video, Physical Consistency, Multi-Agent, Code Generation, Trajectory Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/](https://en.papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/)  
 
 ## TL;DR
 Instead of diffusion denoising, MoReGen utilizes multiple LLM agents to convert natural language into executable physical simulation code—a text parsing agent extracts physical parameters, a coding agent generates simulation scripts, a rendering agent plots trajectories into videos, and an evaluator provides loopback corrections to generate videos that strictly adhere to Newtonian mechanics. Additionally, the MoReSet benchmark with 1,275 annotated trajectories and the MoRe metric based on trajectory alignment are proposed, demonstrating that existing SOTA text-to-video models collectively fail in physical accuracy.

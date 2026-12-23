@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 28409ad2d5d2873c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Learning via k-DTW: A Novel Dissimilarity Measure for Curves
 
 **Conference**: ICML2025  
 **arXiv**: [2505.23431](https://arxiv.org/abs/2505.23431)  
 **Code**: [akrivosija/kDTW](https://github.com/akrivosija/kDTW)  
 **Area**: Others/Distance Metrics  
-**Keywords**: Dynamic Time Warping, Curve Similarity, Fréchet Distance, Learning Theory, Rademacher Complexity
+**Keywords**: Dynamic Time Warping, Curve Similarity, Fréchet Distance, Learning Theory, Rademacher Complexity  
+**Web**: [https://en.papernotes.org/ICML2025/others/improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/](https://en.papernotes.org/ICML2025/others/improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/)  
 
 ## TL;DR
 

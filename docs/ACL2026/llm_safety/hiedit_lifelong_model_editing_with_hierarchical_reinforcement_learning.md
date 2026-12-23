@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3832d5d71cf029bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiEdit: Lifelong Model Editing with Hierarchical Reinforcement Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11214](https://arxiv.org/abs/2604.11214)  
 **Code**: https://github.com/yangfanww/hiedit  
 **Area**: Safety  
-**Keywords**: lifelong model editing, hierarchical RL, hypernetwork, layer selection, sparse update
+**Keywords**: lifelong model editing, hierarchical RL, hypernetwork, layer selection, sparse update  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/](https://en.papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/)  
 
 ## TL;DR
 HiEdit utilizes hierarchical reinforcement learning to decompose "lifelong model editing" into two subtasks: high-level layer selection and low-level gradient update calculation. This allows the hypernetwork to adaptively modify only half of the layers based on specific knowledge, improving the strong baseline RLEdit by an average of 8.48%.

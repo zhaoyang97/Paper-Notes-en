@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdef8de6f6cc719c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Large Language Models Balance Internal Knowledge with User and Document Assertions
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.22193](https://arxiv.org/abs/2604.22193)  
 **Code**: https://github.com/shuowl/llm-source-balancing (Available)  
 **Area**: RAG / Knowledge Conflict / Sycophancy  
-**Keywords**: Ternary Source Interaction, Document Preference, Sycophancy, Discrimination, Post-training Impact
+**Keywords**: Ternary Source Interaction, Document Preference, Sycophancy, Discrimination, Post-training Impact  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/](https://en.papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/)  
 
 ## TL;DR
 This paper moves beyond the binary conflict paradigm of "parametric knowledge vs. a single external source" and proposes a ternary source interaction evaluation framework comprising "parametric (P) / user assertion (U) / document assertion (D)." Based on evaluations of 27 LLMs across two datasets, it finds that most models are more credulous of documents than users, post-training further strengthens this preference, and most models are "impressionable" — failing to distinguish whether external information is helpful or harmful.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 437c0e2a7536879c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dic_rethinking_conv3x3_designs_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dic_rethinking_conv3x3_designs_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiC: Rethinking Conv3x3 Designs in Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.00603](https://arxiv.org/abs/2501.00603)  
 **Code**: [GitHub](https://github.com/YuchuanTian/DiC)  
 **Area**: Diffusion Models / Model Architecture  
-**Keywords**: Pure Convolutional Diffusion Models, 3x3 Convolution, U-Net Architecture, Sparse Skip Connections, Condition Injection
+**Keywords**: Pure Convolutional Diffusion Models, 3x3 Convolution, U-Net Architecture, Sparse Skip Connections, Condition Injection  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dic_rethinking_conv3x3_designs_in_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/dic_rethinking_conv3x3_designs_in_diffusion_models/)  
 
 ## TL;DR
 This paper revisits the potential of 3x3 convolutions in diffusion models. By introducing a series of architectural improvements (hourglass U-Net and sparse skip connections) and conditioning enhancements (stage-specific embeddings, mid-block injection, and condition gating), the authors build a pure 3x3 convolutional diffusion model, DiC. It outperforms DiT of comparable scale on ImageNet generation while achieving significantly faster inference.

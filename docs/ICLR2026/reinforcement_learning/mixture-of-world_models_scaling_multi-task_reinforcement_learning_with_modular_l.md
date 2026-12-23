@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b1cace2e860ecc6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture-of-World Models: Scaling Multi-Task Reinforcement Learning with Modular Latent Dynamics
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b1cace2e860ecc6f
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / World Models / Multi-Task Learning  
 **Keywords**: Multi-task reinforcement learning, world models, Mixture-of-Experts, modular latent dynamics, sample efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/)  
 
 ## TL;DR
 By integrating task-specific VAEs, a mixture of Transformer experts, and a shared backbone into a "Mixture-of-World models" (MoW) architecture—augmented with gradient clustering and harmony loss—the authors train a single agent to simultaneously master 26 Atari games and 50 Meta-World tasks. The performance approaches that of an ensemble of 26 single-task models while reducing parameters by half.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a44e1e1218a66c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/rawmetadiff_unlocking_extreme_darkness_from_dual-exposure_raw_with_meta-guided_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/rawmetadiff_unlocking_extreme_darkness_from_dual-exposure_raw_with_meta-guided_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # RawMetaDiff: Unlocking Extreme Darkness from Dual-Exposure RAW with Meta-Guided Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RawMetaDiff_Unlocking_Extreme_Darkness_from_Dual_Exposure_RAW_with_Meta_Guided_Diffusion_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Diffusion Models / Low-light Enhancement  
-**Keywords**: Extreme Dark RAW Restoration, Dual-Exposure, Diffusion Models, RAW Metadata, Cross-Exposure Alignment
+**Keywords**: Extreme Dark RAW Restoration, Dual-Exposure, Diffusion Models, RAW Metadata, Cross-Exposure Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/rawmetadiff_unlocking_extreme_darkness_from_dual-exposure_raw_with_meta-guided_d/](https://en.papernotes.org/CVPR2026/image_restoration/rawmetadiff_unlocking_extreme_darkness_from_dual-exposure_raw_with_meta-guided_d/)  
 
 ## TL;DR
 RawMetaDiff reframes the fragile explicit registration of "short/long exposure frames" as a "conditional generation" problem. It uses noisy short-exposure RAW as the diffusion initialization, references a potentially misaligned long-exposure RAW, and is guided by RAW metadata (ISO/CCM/exposure) for one-step latent diffusion. Utilizing MACT for global color transfer and MNCA for shadow detail injection, it achieves a 33% LPIPS improvement on synthetic data and a 15% DeQA gain on real data.

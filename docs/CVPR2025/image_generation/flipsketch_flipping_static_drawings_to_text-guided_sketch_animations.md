@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: b50c58649f9d3aa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/flipsketch_flipping_static_drawings_to_text-guided_sketch_animations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/flipsketch_flipping_static_drawings_to_text-guided_sketch_animations/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlipSketch: Flipping Static Drawings to Text-Guided Sketch Animations
+
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/flipsketch_flipping_static_drawings_to_text-guided_sketch_animations/](https://en.papernotes.org/CVPR2025/image_generation/flipsketch_flipping_static_drawings_to_text-guided_sketch_animations/)  
 
 ## TL;DR
 

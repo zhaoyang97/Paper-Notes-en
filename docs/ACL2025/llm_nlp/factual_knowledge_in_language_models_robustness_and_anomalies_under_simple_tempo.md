@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8d99fcceb34ac82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/factual_knowledge_in_language_models_robustness_and_anomalies_under_simple_tempo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/factual_knowledge_in_language_models_robustness_and_anomalies_under_simple_tempo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factual Knowledge in Language Models: Robustness and Anomalies under Simple Temporal Context Variations
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.01220](https://arxiv.org/abs/2502.01220)  
 **Code**: [https://github.com/Orange-OpenSource/TimeStress](https://github.com/Orange-OpenSource/TimeStress)  
 **Area**: LLM/NLP  
-**Keywords**: temporal robustness, factual knowledge, TimeStress, temporal context, knowledge representation
+**Keywords**: temporal robustness, factual knowledge, TimeStress, temporal context, knowledge representation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/factual_knowledge_in_language_models_robustness_and_anomalies_under_simple_tempo/](https://en.papernotes.org/ACL2025/llm_nlp/factual_knowledge_in_language_models_robustness_and_anomalies_under_simple_tempo/)  
 
 ## TL;DR
 This paper introduces the TimeStress dataset (521K statements, 2003 temporal facts) to evaluate the temporal robustness of factual knowledge in 18 LLMs under temporal context variations. The results find that even the best model achieves perfect robustness on only 11% of the facts, committing critical errors that humans would never make.

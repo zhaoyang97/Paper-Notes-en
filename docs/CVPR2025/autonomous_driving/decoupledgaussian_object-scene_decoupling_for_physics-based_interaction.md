@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb9d26fdcb380783
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DecoupledGaussian: Object-Scene Decoupling for Physics-Based Interaction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.05484](https://arxiv.org/abs/2503.05484)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Gaussian Splatting, object decoupling, physics simulation, scene editing, interaction
+**Keywords**: Gaussian Splatting, object decoupling, physics simulation, scene editing, interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/](https://en.papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/)  
 
 ## TL;DR
 Decouples objects from the background in 3DGS scenes to support physical simulations (such as collisions and grasping) while maintaining high-quality rendering.

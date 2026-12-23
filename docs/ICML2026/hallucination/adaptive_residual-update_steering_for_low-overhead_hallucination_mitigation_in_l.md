@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fdf2b7c91792cd2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: fdf2b7c91792cd2c
 **Code**: Yes (referred to as RUDDER in the paper, URL not fully provided in cache)  
 **Area**: Hallucination Detection  
 **Keywords**: LVLM hallucination, inference-time steering, residual stream, Beta Gate, vision grounding  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/](https://en.papernotes.org/ICML2026/hallucination/adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/)  
 
 ## TL;DR
 This paper proposes RUDDER, which extracts per-sample visual evidence directions from residual updates during the prefill stage of LVLMs and adaptively injects them via a Beta Gate during decoding, mitigating object hallucinations with overhead close to a single forward pass.

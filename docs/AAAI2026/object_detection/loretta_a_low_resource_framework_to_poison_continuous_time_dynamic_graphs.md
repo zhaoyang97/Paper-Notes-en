@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e450638943e879b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoReTTA: A Low Resource Framework To Poison Continuous Time Dynamic Graphs
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07379](https://arxiv.org/abs/2511.07379)  
 **Code**: [https://github.com/ansh997/LoReTTA](https://github.com/ansh997/LoReTTA)  
 **Area**: Time Series / Graph Neural Network Security
-**Keywords**: Temporal Graph Neural Networks, Adversarial Attack, Data Poisoning, Continuous-Time Dynamic Graphs, Graph Sparsification, Temporal PageRank
+**Keywords**: Temporal Graph Neural Networks, Adversarial Attack, Data Poisoning, Continuous-Time Dynamic Graphs, Graph Sparsification, Temporal PageRank  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/](https://en.papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/)  
 
 ## TL;DR
 This paper proposes LoReTTA, a two-stage adversarial poisoning attack framework that requires no surrogate model. It first sparsifies high-influence edges via 16 temporal importance metrics, then replaces them with adversarial edges using a degree-preserving negative sampling algorithm. Across 4 datasets × 4 TGNN models, LoReTTA achieves an average performance degradation of 29.47%, while evading 4 anomaly detection systems and resisting 4 defense methods.

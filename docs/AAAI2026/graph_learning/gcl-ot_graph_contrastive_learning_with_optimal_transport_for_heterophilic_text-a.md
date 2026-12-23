@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: cea311a38562b4dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/gcl-ot_graph_contrastive_learning_with_optimal_transport_for_heterophilic_text-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/gcl-ot_graph_contrastive_learning_with_optimal_transport_for_heterophilic_text-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # GCL-OT: Graph Contrastive Learning with Optimal Transport for Heterophilic Text-Attributed Graphs
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16778](https://arxiv.org/abs/2511.16778)  
 **Code**: [github.com/users-01/GCL-OT](https://github.com/users-01/GCL-OT)  
 **Area**: Graph Learning / Graph Contrastive Learning
-**Keywords**: Graph Contrastive Learning, Optimal Transport, Heterophilic Graphs, Text-Attributed Graphs, Multi-Granularity Heterophily, RealSoftMax, Sinkhorn
+**Keywords**: Graph Contrastive Learning, Optimal Transport, Heterophilic Graphs, Text-Attributed Graphs, Multi-Granularity Heterophily, RealSoftMax, Sinkhorn  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/gcl-ot_graph_contrastive_learning_with_optimal_transport_for_heterophilic_text-a/](https://en.papernotes.org/AAAI2026/graph_learning/gcl-ot_graph_contrastive_learning_with_optimal_transport_for_heterophilic_text-a/)  
 
 ## TL;DR
 

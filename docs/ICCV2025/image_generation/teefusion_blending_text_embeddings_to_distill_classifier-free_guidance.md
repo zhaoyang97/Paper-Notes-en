@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 682a5ede20229d00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeEFusion: Blending Text Embeddings to Distill Classifier-Free Guidance
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.18192](https://arxiv.org/abs/2507.18192)  
 **Code**: [https://github.com/AIDC-AI/TeEFusion](https://github.com/AIDC-AI/TeEFusion)  
 **Area**: Diffusion Models / Image Generation / Distillation
-**Keywords**: CFG Distillation, Text Embedding Fusion, Sampling Acceleration, Guidance Distillation, DiT
+**Keywords**: CFG Distillation, Text Embedding Fusion, Sampling Acceleration, Guidance Distillation, DiT  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/](https://en.papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/)  
 
 ## TL;DR
 

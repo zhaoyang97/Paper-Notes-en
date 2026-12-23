@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8015a12993300bcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lens Component Deletion based on Differentiable Ray Tracing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Lens_Component_Deletion_based_on_Differentiable_Ray_Tracing_CVPR_2026_paper.html)  
 **Code**: https://github.com/WenguanZhang/HappyLens (Project Page)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Lens deletion, Differentiable ray tracing, Diffractive PSF, Joint optimization, Aberration correction
+**Keywords**: Lens deletion, Differentiable ray tracing, Diffractive PSF, Joint optimization, Aberration correction  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/](https://en.papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/)  
 
 ## TL;DR
 To meet the miniaturization and cost-reduction needs of micro-optical lenses, an "automated lens deletion" pipeline is proposed. It uses a contribution metric to automatically identify the least significant lens in a system, applies a deletion loss to gradually flatten and thin it until safe removal, and employs a differentiable PSF estimation based on Rayleigh-Sommerfeld diffraction theory. This allows for joint optimization of the simplified lens and a post-processing restoration network, maintaining imaging quality comparable to the original system even after removing a lens component.

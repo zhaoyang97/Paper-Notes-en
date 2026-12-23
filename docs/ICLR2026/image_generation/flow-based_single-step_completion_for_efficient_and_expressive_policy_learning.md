@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 764cba63f1a72cb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSCP: Flow-Based Single-Step Completion for Efficient and Expressive Policy Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.21427](https://arxiv.org/abs/2506.21427)  
 **Code**: [GitHub](https://github.com/PrajwalKoirala/SSCP-Single-Step-Completion-Policy)  
 **Area**: Image Generation  
-**Keywords**: offline RL, flow matching, single-step generation, completion vector, policy learning, D4RL
+**Keywords**: offline RL, flow matching, single-step generation, completion vector, policy learning, D4RL  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/](https://en.papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/)  
 
 ## TL;DR
 The authors propose Single-Step Completion Policy (SSCP), which compresses multi-step generative policies into single-step inference by predicting a "completion vector" (the normalized direction from any intermediate state to the target action) within a flow-matching framework. On D4RL, it performs equitably with multi-step diffusion/flow policies while being 64× faster in training and 4.7× faster in inference, further extending to flatten hierarchical policies in GCRL.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41c90eebd1be232f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # More than the Sum: Panorama-Language Models for Adverse Omni-Scenes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09573](https://arxiv.org/abs/2603.09573)  
 **Code**: [https://github.com/InSAI-Lab/PanoVQA](https://github.com/InSAI-Lab/PanoVQA)  
 **Area**: Multi-modal VLM  
-**Keywords**: Panoramic image understanding, 360-degree vision, VQA, Sparse attention, Autonomous driving
+**Keywords**: Panoramic image understanding, 360-degree vision, VQA, Sparse attention, Autonomous driving  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/](https://en.papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/)  
 
 ## TL;DR
 This paper proposes the Panorama-Language Modeling (PLM) paradigm and the PanoVQA large-scale panoramic VQA dataset (653K QA pairs). It designs a plug-and-play Panorama Sparse Attention (PSA) module that allows existing VLMs to handle equirectangular projection (ERP) panoramas without retraining, achieving global reasoning superior to multi-view stitching schemes in adverse scenarios such as occlusions and accidents.

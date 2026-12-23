@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 397a7d1083290d34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_efficiency/madakv_adaptive_modality-perception_kv_cache_eviction_for_efficient_multimodal_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_efficiency/madakv_adaptive_modality-perception_kv_cache_eviction_for_efficient_multimodal_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # MadaKV: Adaptive Modality-Perception KV Cache Eviction for Efficient Multimodal Long-Context Inference
+
+**Web**: [https://en.papernotes.org/ACL2025/vlm_efficiency/madakv_adaptive_modality-perception_kv_cache_eviction_for_efficient_multimodal_l/](https://en.papernotes.org/ACL2025/vlm_efficiency/madakv_adaptive_modality-perception_kv_cache_eviction_for_efficient_multimodal_l/)  
 
 | Attribute | Content |
 |------|------|

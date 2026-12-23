@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: e0037fa5b898a4d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Identification in the Limit with Computational Trace
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: e0037fa5b898a4d2
 **Code**: None (Purely theoretical work)  
 **Area**: Learning Theory / Learnability / CoT Theory  
 **Keywords**: identification in the limit, Gold model, chain-of-thought, computational trace, Chomsky hierarchy, robust learnability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/](https://en.papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/)  
 
 ## TL;DR
 This paper extends the classic Gold 1967 paradigm of "identification in the limit" to "identification in the limit with computational trace (CoT)". It proves that if the learner is provided with the machine execution trace for each positive example, **all Turing-recognizable languages can be identified in the limit** (contrasting sharply with Gold's famous negative result where even regular languages are unidentifiable). Furthermore, it characterizes the upper bounds of tolerable noise when traces are adversarially corrupted for DFA, DPDA, and TM language classes, establishing a clean "trichotomy".

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 215409b5cbe75c4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/automonitor-bench_evaluating_the_reliability_of_llm-based_misbehavior_monitor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/automonitor-bench_evaluating_the_reliability_of_llm-based_misbehavior_monitor/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoMonitor-Bench: Evaluating the Reliability of LLM-Based Misbehavior Monitor
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.05752](https://arxiv.org/abs/2601.05752)  
 **Code**: https://github.com/shuyhere/automonitor-bench  
 **Area**: LLM Safety Evaluation / LLM-as-a-judge / Misbehavior Monitoring  
-**Keywords**: Misbehavior Monitoring, Miss Rate, False Alarm Rate, Specification Gaming, Sycophancy
+**Keywords**: Misbehavior Monitoring, Miss Rate, False Alarm Rate, Specification Gaming, Sycophancy  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/automonitor-bench_evaluating_the_reliability_of_llm-based_misbehavior_monitor/](https://en.papernotes.org/ACL2026/code_intelligence/automonitor-bench_evaluating_the_reliability_of_llm-based_misbehavior_monitor/)  
 
 ## TL;DR
 This paper constructs AutoMonitor-Bench, the first systematic benchmark for evaluating whether LLM-based monitors can reliably identify model misbehavior (3,010 paired samples covering safety violations, sycophancy/bias, and specification gaming). Evaluation across 22 open-source and closed-source monitoring models reveals a systematic trade-off between Miss Rate (MR) and False Alarm Rate (FAR). Furthermore, SFT experiments on 153k samples demonstrate that fine-tuning on easily constructed misbehavior fails to generalize to implicit specification gaming.

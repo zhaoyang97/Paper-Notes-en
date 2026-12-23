@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d736175f5ea7d11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROGA: Scaling Generalist Agents for Office Productivity Tasks via Tool Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KTyLxtODB9](https://openreview.net/forum?id=KTyLxtODB9)  
 **Code**: https://github.com/morgen52/roga  
 **Area**: Agent / Tool Generation / Office Automation  
-**Keywords**: Generalist Agent, Automated Tool Generation, World Model, Symbolic Memory, Capability Evolution
+**Keywords**: Generalist Agent, Automated Tool Generation, World Model, Symbolic Memory, Capability Evolution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/](https://en.papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/)  
 
 ## TL;DR
 Addressing the severe performance drop of existing "Automated Tool Generation" (ATG) agents in long-horizon, stateful office tasks, ROGA restructures the agent paradigm. It utilizes active world modeling to complete partially observable file contexts, persistent symbolic memory to maintain cross-step states, and dynamic capability evolution to make generated tools reusable. ROGA improves task success rates by up to 13.64% on benchmarks like OSWorld, WindowsAgentArena, and GAIA-Office, even outperforming specialized agents on spreadsheet tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff0dda29b3d1817b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/semantic_outlier_removal_with_embedding_models_and_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/semantic_outlier_removal_with_embedding_models_and_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Outlier Removal with Embedding Models and LLMs
 
 **Conference**: ACL 2025 (Industry Track)  
@@ -22,6 +25,7 @@ content_hash: ff0dda29b3d1817b
 **Code**: Yes (provided in paper)  
 **Area**: Information Retrieval  
 **Keywords**: Semantic Outlier Detection, Text Cleaning, Sentence Embeddings, Approximate Nearest Neighbor Search, Multilingual Processing  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/semantic_outlier_removal_with_embedding_models_and_llms/](https://en.papernotes.org/ACL2025/information_retrieval/semantic_outlier_removal_with_embedding_models_and_llms/)  
 
 ## TL;DR
 

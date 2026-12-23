@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb00c81535721827
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stabilizing Feature Geometry in Noisy Pretrained Models for Robust Downstream Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stabilizing_Feature_Geometry_in_Noisy_Pretrained_Models_for_Robust_Downstream_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Representation Learning / Pre-training Robustness  
-**Keywords**: Catastrophic inheritance, feature geometry, principal direction rotation, noisy pre-training, black-box fine-tuning
+**Keywords**: Catastrophic inheritance, feature geometry, principal direction rotation, noisy pre-training, black-box fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/](https://en.papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/)  
 
 ## TL;DR
 The authors discover that pre-training noise not only weakens spectral energy but also causes a "rotation" of the principal feature subspace. They propose the Principal Direction Angle (PDA) to quantify this rotation and design the FGS framework—a lightweight projection head inserted after a frozen backbone using a trio of Perturbation Consistency, Variance-Activation Regularization, and Feature Consistency Distillation. FGS outperforms previous spectral methods on multiple vision benchmarks by at least +1.53% on average.

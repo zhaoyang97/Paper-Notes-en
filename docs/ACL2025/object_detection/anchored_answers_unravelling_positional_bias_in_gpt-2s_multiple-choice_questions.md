@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bd7788ec69d8a95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchored Answers: Unravelling Positional Bias in GPT-2's Multiple-Choice Questions
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.03205](https://arxiv.org/abs/2405.03205)  
 **Code**: [GitHub](https://github.com/ruizheliUOA/Anchored_Bias_GPT2)  
 **Area**: Object Detection  
-**Keywords**: Anchored Bias, GPT-2, Mechanistic Interpretability, Logit Lens, MLP Value Vectors
+**Keywords**: Anchored Bias, GPT-2, Mechanistic Interpretability, Logit Lens, MLP Value Vectors  
+**Web**: [https://en.papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/](https://en.papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/)  
 
 ## TL;DR
 

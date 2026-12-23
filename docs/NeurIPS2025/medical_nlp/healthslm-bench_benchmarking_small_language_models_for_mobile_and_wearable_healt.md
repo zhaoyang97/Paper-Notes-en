@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d8fe39c6d5783bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/) for clean math rendering, diagrams, and cross-venue search.
+
 # HealthSLM-Bench: Benchmarking Small Language Models for Mobile and Wearable Healthcare Monitoring
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.07260](https://arxiv.org/abs/2509.07260)  
 **Code**: None  
 **Area**: AI Safety (Healthcare AI)
-**Keywords**: small language models, mobile health monitoring, wearable devices, privacy preservation, on-device deployment
+**Keywords**: small language models, mobile health monitoring, wearable devices, privacy preservation, on-device deployment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/](https://en.papernotes.org/NeurIPS2025/medical_nlp/healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/)  
 
 ## TL;DR
 

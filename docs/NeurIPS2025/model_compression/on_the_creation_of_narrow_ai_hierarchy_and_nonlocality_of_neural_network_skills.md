@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7ae360e31ca67e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/on_the_creation_of_narrow_ai_hierarchy_and_nonlocality_of_neural_network_skills/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/on_the_creation_of_narrow_ai_hierarchy_and_nonlocality_of_neural_network_skills/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Creation of Narrow AI: Hierarchy and Nonlocality of Neural Network Skills
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15811](https://arxiv.org/abs/2505.15811)  
 **Code**: [GitHub](https://github.com/ejmichaud/narrow)  
 **Area**: Model Compression
-**Keywords**: Narrow AI, Model Pruning, Knowledge Distillation, Curriculum Learning, Skill Nonlocality
+**Keywords**: Narrow AI, Model Pruning, Knowledge Distillation, Curriculum Learning, Skill Nonlocality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/on_the_creation_of_narrow_ai_hierarchy_and_nonlocality_of_neural_network_skills/](https://en.papernotes.org/NeurIPS2025/model_compression/on_the_creation_of_narrow_ai_hierarchy_and_nonlocality_of_neural_network_skills/)  
 
 ## TL;DR
 

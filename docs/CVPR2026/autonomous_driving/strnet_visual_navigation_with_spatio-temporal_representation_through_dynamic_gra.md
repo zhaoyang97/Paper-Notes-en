@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e3d4827b7ec6a4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/strnet_visual_navigation_with_spatio-temporal_representation_through_dynamic_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/strnet_visual_navigation_with_spatio-temporal_representation_through_dynamic_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRNet: Visual Navigation with Spatio-Temporal Representation through Dynamic Graph Aggregation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02829](https://arxiv.org/abs/2604.02829)  
 **Code**: [https://github.com/hren20/STRNet](https://github.com/hren20/STRNet)  
 **Area**: Autonomous Driving / Embodied AI  
-**Keywords**: Visual Navigation, Spatio-Temporal Representation, Graph Neural Networks, Diffusion Policy, Goal-conditioned Control
+**Keywords**: Visual Navigation, Spatio-Temporal Representation, Graph Neural Networks, Diffusion Policy, Goal-conditioned Control  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/strnet_visual_navigation_with_spatio-temporal_representation_through_dynamic_gra/](https://en.papernotes.org/CVPR2026/autonomous_driving/strnet_visual_navigation_with_spatio-temporal_representation_through_dynamic_gra/)  
 
 ## TL;DR
 

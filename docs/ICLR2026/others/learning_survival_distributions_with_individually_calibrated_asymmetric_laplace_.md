@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e64ae4e58ed05dca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Survival Distributions with Individually Calibrated Asymmetric Laplace Distribution
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e64ae4e58ed05dca
 **Code**: [https://github.com/demingsheng/ICALD](https://github.com/demingsheng/ICALD)  
 **Area**: Survival Analysis / Probabilistic Methods / Uncertainty Calibration  
 **Keywords**: Survival Analysis, Individual Calibration, Asymmetric Laplace Distribution, Quantile Regression, pinball loss, PAIC  
+**Web**: [https://en.papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/](https://en.papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/)  
 
 ## TL;DR
 This paper proposes ICALD, which reinterprets the pinball loss of quantile regression as the negative log-likelihood (NLL) of the Asymmetric Laplace Distribution (ALD). This allows a parametric framework to simultaneously capture the smoothness of parametric methods and the flexibility of non-parametric methods. It theoretically proves that the resulting survival model is "Probably Approximately Individually Calibrated" (PAIC) and outperforms 12 baselines across accuracy, concordance, and especially fine-grained calibration.

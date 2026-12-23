@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2f01122c26c1fe7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/spiking_transformer_introducing_accurate_addition-only_spiking_self-attention_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/spiking_transformer_introducing_accurate_addition-only_spiking_self-attention_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spiking Transformer: Introducing Accurate Addition-Only Spiking Self-Attention for Transformer
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Spiking Transformer, Spiking Self-Attention, Addition-Only, Energy-Efficient Computing, Hybrid Spiking Neurons
+**Keywords**: Spiking Transformer, Spiking Self-Attention, Addition-Only, Energy-Efficient Computing, Hybrid Spiking Neurons  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/spiking_transformer_introducing_accurate_addition-only_spiking_self-attention_fo/](https://en.papernotes.org/CVPR2025/llm_nlp/spiking_transformer_introducing_accurate_addition-only_spiking_self-attention_fo/)  
 
 ## TL;DR
 

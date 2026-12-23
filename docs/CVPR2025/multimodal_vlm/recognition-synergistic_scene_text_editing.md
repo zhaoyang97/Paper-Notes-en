@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4be8c2fac270fd3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/recognition-synergistic_scene_text_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/recognition-synergistic_scene_text_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recognition-Synergistic Scene Text Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08387](https://arxiv.org/abs/2503.08387)  
 **Code**: [https://github.com/ZhengyaoFang/RS-STE](https://github.com/ZhengyaoFang/RS-STE)  
 **Area**: Multimodal VLM  
-**Keywords**: Scene Text Editing, Text Recognition Synergy, Cyclic Self-Supervised Fine-tuning, Style-Content Disentanglement, Multimodal Parallel Decoding
+**Keywords**: Scene Text Editing, Text Recognition Synergy, Cyclic Self-Supervised Fine-tuning, Style-Content Disentanglement, Multimodal Parallel Decoding  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/recognition-synergistic_scene_text_editing/](https://en.papernotes.org/CVPR2025/multimodal_vlm/recognition-synergistic_scene_text_editing/)  
 
 ## TL;DR
 

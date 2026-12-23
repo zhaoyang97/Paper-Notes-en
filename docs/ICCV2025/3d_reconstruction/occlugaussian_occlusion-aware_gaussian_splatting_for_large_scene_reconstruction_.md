@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90062ef77fb4512b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/occlugaussian_occlusion-aware_gaussian_splatting_for_large_scene_reconstruction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/occlugaussian_occlusion-aware_gaussian_splatting_for_large_scene_reconstruction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OccluGaussian: Occlusion-Aware Gaussian Splatting for Large Scene Reconstruction and Rendering
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16177](https://arxiv.org/abs/2503.16177)  
 **Code**: [Project Page](https://occlugaussian.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Large Scene Reconstruction, Occlusion-Aware, Scene Partitioning, Rendering Acceleration
+**Keywords**: 3D Gaussian Splatting, Large Scene Reconstruction, Occlusion-Aware, Scene Partitioning, Rendering Acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/occlugaussian_occlusion-aware_gaussian_splatting_for_large_scene_reconstruction_/](https://en.papernotes.org/ICCV2025/3d_reconstruction/occlugaussian_occlusion-aware_gaussian_splatting_for_large_scene_reconstruction_/)  
 
 ## TL;DR
 

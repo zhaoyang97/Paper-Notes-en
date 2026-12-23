@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5b4886d7740074d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering Adaptive Task Dependencies for Efficient Multi-Task Representation Compression
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5b4886d7740074d5
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Multi-task representation compression, Task dependency DAG, Conditional entropy coding, Rate-distortion optimization, Coding for machines  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/](https://en.papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/)  
 
 ## TL;DR
 ATDC makes the compression order of multiple task features **image-adaptive**: it uses a lightweight proxy head to estimate task predictability and form a correlation matrix, then greedily constructs a Directed Acyclic Graph (DAG) for sequencing. Each task feature is residually encoded conditional on its "parent" tasks, achieving higher multi-task accuracy at lower bitrates on Taskonomy.

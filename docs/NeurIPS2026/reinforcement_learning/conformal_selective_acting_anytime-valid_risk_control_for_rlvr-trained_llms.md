@@ -13,13 +13,17 @@ date: 2026-10-27
 content_hash: 51b9ae4501d6e3e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Selective Acting: Anytime-Valid Risk Control for RLVR-Trained LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.20270](https://arxiv.org/abs/2605.20270)  
 **Code**: [https://github.com/HamedKhosravi99/CSA-RLVR](https://github.com/HamedKhosravi99/CSA-RLVR)  
 **Area**: Reinforcement Learning
-**Keywords**: RLVR, Conformal Risk Control, Anytime-Valid Inference, Test Supermartingales, Selective Classification
+**Keywords**: RLVR, Conformal Risk Control, Anytime-Valid Inference, Test Supermartingales, Selective Classification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/)  
 
 ## TL;DR
 For locally hosted specialist LLMs fine-tuned via reinforcement learning with verifiable rewards (RLVR) under adaptive online updates, this paper introduces Conformal Selective Acting (CSA), an anytime-valid test-supermartingale e-process wrapper over a Bonferroni threshold grid that guarantees pathwise selective risk control without exchangeability.

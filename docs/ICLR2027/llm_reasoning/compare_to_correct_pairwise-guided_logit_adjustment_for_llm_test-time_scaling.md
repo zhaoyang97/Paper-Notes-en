@@ -13,13 +13,18 @@ tags:
 date: 2026-12-19
 content_hash: eea22720eda54238
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.18583](https://arxiv.org/abs/2610.18583)  
 **OpenReview**: [https://openreview.net/forum?id=3jRtNUf9T6](https://openreview.net/forum?id=3jRtNUf9T6)  
 **Area**: LLM Reasoning  
-**Keywords**: Test-Time Scaling, Pairwise Comparison, Logit Adjustment, Self-Consistency, Confidence Aggregation
+**Keywords**: Test-Time Scaling, Pairwise Comparison, Logit Adjustment, Self-Consistency, Confidence Aggregation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/](https://en.papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/)  
 
 ## TL;DR
 Inspired by the Condorcet principle in social choice theory, this paper introduces Pairwise-Guided Logit Adjustment (PGLA), a plug-and-play framework that compares path confidences across competing answers and fuses the resulting comparative advantage with any base voting distribution via a closed-form KL-regularized logit adjustment, gaining ~2% accuracy across 10 benchmarks and 7 models while enabling online early stopping that cuts sampling cost by 50%–75%.

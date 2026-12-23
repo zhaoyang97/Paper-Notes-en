@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 257cf82f433fd3fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/nautilus_locality-aware_autoencoder_for_scalable_mesh_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/nautilus_locality-aware_autoencoder_for_scalable_mesh_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nautilus: Locality-aware Autoencoder for Scalable Mesh Generation
 
 **Conference**: ICCV2025
 **arXiv**: [2501.14317](https://arxiv.org/abs/2501.14317)  
 **Code**: -  
 **Area**: 3D Generation & Editing  
-**Keywords**: mesh generation, autoregressive, tokenization, locality-aware, point cloud conditioning
+**Keywords**: mesh generation, autoregressive, tokenization, locality-aware, point cloud conditioning  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/nautilus_locality-aware_autoencoder_for_scalable_mesh_generation/](https://en.papernotes.org/ICCV2025/3d_generation/nautilus_locality-aware_autoencoder_for_scalable_mesh_generation/)  
 
 ## TL;DR
 

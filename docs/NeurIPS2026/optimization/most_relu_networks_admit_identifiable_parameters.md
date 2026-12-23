@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 2c86c4e41cf3536b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/most_relu_networks_admit_identifiable_parameters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/most_relu_networks_admit_identifiable_parameters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Most ReLU Networks Admit Identifiable Parameters
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: 2c86c4e41cf3536b
 **OpenReview**: [https://openreview.net/forum?id=K82GYaldLY](https://openreview.net/forum?id=K82GYaldLY)  
 **Area**: Optimization  
 **Keywords**: deep ReLU networks, parameter identifiability, functional dimension, weighted polyhedral complexes, depth separation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/most_relu_networks_admit_identifiable_parameters/](https://en.papernotes.org/NeurIPS2026/optimization/most_relu_networks_admit_identifiable_parameters/)  
 
 > *English edition note: Translated and edited following standard terminology and verified against the original paper.*
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ce6a0cdb42f12b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Linearized Behavior into Non-Linear Fine-Tuning for Effective Task Arithmetic
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18993](https://arxiv.org/abs/2605.18993)  
 **Code**: https://github.com/apanariello4/merge-and-rebase  
 **Area**: Model Merging / Model Compression / Task Arithmetic  
-**Keywords**: task arithmetic, linearization, knowledge distillation, weight disentanglement, EK-FAC
+**Keywords**: task arithmetic, linearization, knowledge distillation, weight disentanglement, EK-FAC  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/](https://en.papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/)  
 
 ## TL;DR
 This paper proposes DELTA, which distills intermediate activations from a "tangent space linearized teacher" into a standard non-linear student in an online manner. Combined with EK-FAC curvature regularization and sampling along the interpolation path, DELTA ensures that task vectors from standard non-linear fine-tuning inherit properties like "addability, low interference, and robustness to scaling" typically found in linearized models, without introducing any inference overhead.

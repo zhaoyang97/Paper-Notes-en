@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 219a0db0fa60144c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/rao-blackwellised_reparameterisation_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/rao-blackwellised_reparameterisation_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rao-Blackwellised Reparameterisation Gradients
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/rao-blackwellised_reparameterisation_gradients/](https://en.papernotes.org/NeurIPS2025/optimization/rao-blackwellised_reparameterisation_gradients/)  
 
 **arXiv**: [2506.07687](https://arxiv.org/abs/2506.07687)
 

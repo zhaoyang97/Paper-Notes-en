@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbada0656a7733cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleDoctor: Towards Specialist Reward Model for Style-centric Generation Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_StyleDoctor_Towards_Specialist_Reward_Model_for_Style_centric_Generation_Tasks_CVPR_2026_paper.html)  
 **Code**: https://github.com/Xilin-He/StyleDoctor (The paper states "Dataset and code are available"; please refer to the original text for the repository address ⚠️)  
 **Area**: Image Generation / Style Transfer / Reward Models  
-**Keywords**: Style Reward Model, Style Consistency, Reinforcement Fine-tuning, Multimodal Large Language Models (MLLM), Preference Learning
+**Keywords**: Style Reward Model, Style Consistency, Reinforcement Fine-tuning, Multimodal Large Language Models (MLLM), Preference Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/](https://en.papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/)  
 
 ## TL;DR
 StyleDoctor replaces general human preference reward models with a "specialist style reward model" based on a multimodal large language model (Qwen2.5-VL-3B). By constructing SPRData, a style preference dataset containing 400,000 "quadruplets," and employing a three-stage training process, the model learns to perceive both image style and text style semantics. It ultimately serves as a reward signal for the reinforcement fine-tuning of diffusion models, significantly enhancing style consistency in style-centric generation and transfer tasks.

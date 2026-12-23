@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f7a46b5524924a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/uncertainty_estimation_via_hyperspherical_confidence_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/uncertainty_estimation_via_hyperspherical_confidence_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Estimation via Hyperspherical Confidence Mapping
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G4JYxxI23T](https://openreview.net/forum?id=G4JYxxI23T)  
 **Code**: https://github.com/Abandoned-Puppy/HCM (CIFAR-10 / Two-Moons / 1D Regression)  
 **Area**: Safety  
-**Keywords**: Uncertainty Quantification, Hyperspherical Decomposition, Calibration, OOD Detection, Sampling-free Inference
+**Keywords**: Uncertainty Quantification, Hyperspherical Decomposition, Calibration, OOD Detection, Sampling-free Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/uncertainty_estimation_via_hyperspherical_confidence_mapping/](https://en.papernotes.org/ICLR2026/llm_safety/uncertainty_estimation_via_hyperspherical_confidence_mapping/)  
 
 ## TL;DR
 This paper proposes Hyperspherical Confidence Mapping (HCM), which decomposes network outputs into "magnitude $R$ + unit direction vector $\hat{d}$" and treats the degree of deviation of $\hat{d}$ from the unit sphere as uncertainty. This achieves **sampling-free, distribution-assumption-free** deterministic uncertainty estimation, matching or even exceeding Deep Ensembles and Evidential Learning in classification and regression task with minimal inference overhead.

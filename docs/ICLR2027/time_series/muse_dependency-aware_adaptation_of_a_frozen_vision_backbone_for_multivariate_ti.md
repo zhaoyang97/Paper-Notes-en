@@ -12,6 +12,10 @@ tags:
 date: 2026-12-19
 content_hash: 4de8d662fac7633a
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUSE: Dependency-Aware Adaptation of a Frozen Vision Backbone for Multivariate Time Series Forecasting
 
 **Conference**: ICLR 2027  
@@ -19,7 +23,8 @@ content_hash: 4de8d662fac7633a
 **OpenReview**: [https://openreview.net/forum?id=TwkBJRhg4H](https://openreview.net/forum?id=TwkBJRhg4H)  
 **Code**: [https://github.com/decisionintelligence/MUSE](https://github.com/decisionintelligence/MUSE)  
 **Area**: Time Series  
-**Keywords**: Multivariate Time Series Forecasting, Frozen Vision Backbone, Masked Autoencoder, Cross-Variable Dependency, Temporal-Periodic Adaptation
+**Keywords**: Multivariate Time Series Forecasting, Frozen Vision Backbone, Masked Autoencoder, Cross-Variable Dependency, Temporal-Periodic Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/](https://en.papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/)  
 
 ## TL;DR
 MUSE adapts a completely frozen pretrained MAE to multivariate time series forecasting through two parallel dependency-aware modules—Variable Context Refinement (VCR) and Temporal-Periodic Refinement (TPR)—whose independent forecasts are combined via a learnable prediction-level gate, achieving 9 first-place MSE and 8 first-place MAE scores across 10 benchmarks.

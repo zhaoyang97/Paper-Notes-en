@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53467508fde3f714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discern Truth from Falsehood: Reducing Over-Refusal via Contrastive Refinement
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GXcN0MuN1q](https://openreview.net/forum?id=GXcN0MuN1q)  
 **Code**: To be confirmed  
 **Area**: LLM Safety Alignment / Over-refusal  
-**Keywords**: Over-refusal, Safety Alignment, Contrastive Learning, Learning Dynamics, Neural Tangent Kernel
+**Keywords**: Over-refusal, Safety Alignment, Contrastive Learning, Learning Dynamics, Neural Tangent Kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/](https://en.papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/)  
 
 ## TL;DR
 This paper identifying that the root cause of "over-refusal" in LLMs after safety alignment is that internal representations of "seemingly harmful but actually benign" prompts and "truly harmful" prompts are too similar (high gradient kernel similarity). The authors introduce DCR, a contrastive refinement stage before standard SFT safety alignment. DCR uses Circle loss to push these two types of prompts apart at an intermediate layer, significantly reducing over-refusal with almost no loss in defense success rate or general capabilities.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 88d60c27b5c4d17a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting LLM's Molecular Structure Elucidation with Knowledge Enhanced Tree Search Reasoning
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 88d60c27b5c4d17a
 **Code**: [GitHub](https://github.com/HICAI-ZJU/K-MSE)  
 **Area**: LLM/NLP, Chemical Reasoning, Molecular Structure Elucidation  
 **Keywords**: molecular structure elucidation, MCTS, knowledge base, reward model, spectral data, test-time scaling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/](https://en.papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/)  
 
 ## TL;DR
 

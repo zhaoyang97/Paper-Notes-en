@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 75f980d16b69f8b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth Any Endoscopy: Towards Self-Supervised Generalizable Depth Estimation in Monocular Endoscopy
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 75f980d16b69f8b6
 **Code**: https://github.com/ShuweiShao/DAE  
 **Area**: Medical Imaging  
 **Keywords**: Endoscopic depth estimation, self-supervised, cross-domain generalization, Mixture-of-Experts (MoE), Vision Foundation Model (VFM) adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/](https://en.papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/)  
 
 ## TL;DR
 DAE transforms a Vision Foundation Model (Depth Anything v2) into a unified self-supervised endoscopic depth network through "Dual-layer MoE adaptation + Learnable Gradient Harmonization + Semantic Distribution Calibration." Without depth annotations, it achieves State-of-the-Art (SOTA) performance in both zero-shot and in-domain depth estimation across diverse procedures like laparoscopy and colonoscopy.

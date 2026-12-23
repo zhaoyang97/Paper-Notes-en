@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 2917b30793e893be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/are_graph_transformers_necessary_efficient_long-range_messag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/are_graph_transformers_necessary_efficient_long-range_messag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Graph Transformers Necessary? Efficient Long-Range Message Passing with Fractal Nodes in MPNNs
 
 **Conference**: AAAI 2026 (Oral)
 **arXiv**: [2511.13010](https://arxiv.org/abs/2511.13010)  
 **Code**: [https://github.com/jeongwhanchoi/MPNN-FN](https://github.com/jeongwhanchoi/MPNN-FN)  
 **Area**: Graph Neural Networks / Message Passing
-**Keywords**: Fractal Nodes, MPNN, Long-Range Dependencies, Over-Squashing, Graph Partitioning, MLP-Mixer, METIS
+**Keywords**: Fractal Nodes, MPNN, Long-Range Dependencies, Over-Squashing, Graph Partitioning, MLP-Mixer, METIS  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/are_graph_transformers_necessary_efficient_long-range_messag/](https://en.papernotes.org/AAAI2026/graph_learning/are_graph_transformers_necessary_efficient_long-range_messag/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b322583097c545f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepPersona: A Generative Engine for Scaling Deep Synthetic Personas
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.07338](https://arxiv.org/abs/2511.07338)  
 **Code**: [https://deeppersona-ai.github.io/](https://deeppersona-ai.github.io/)  
 **Area**: AI Safety
-**Keywords**: Synthetic Personas, Persona Simulation, LLM Personalization, Social Simulation, Attribute Taxonomy
+**Keywords**: Synthetic Personas, Persona Simulation, LLM Personalization, Social Simulation, Attribute Taxonomy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/](https://en.papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/)  
 
 ## TL;DR
 This paper presents DeepPersona, a two-stage taxonomy-guided synthetic persona generation engine. Stage 1 mines a human attribute taxonomy with 8,000+ nodes from real user–ChatGPT conversations; Stage 2 generates narratively coherent personas averaging 200+ structured attributes via progressive attribute sampling. The approach achieves an 11.6% improvement in personalized QA accuracy and a 31.7% reduction in social survey simulation bias.

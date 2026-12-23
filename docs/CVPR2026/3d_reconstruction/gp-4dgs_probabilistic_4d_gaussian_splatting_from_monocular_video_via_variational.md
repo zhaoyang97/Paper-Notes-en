@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da50337937977300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/) for clean math rendering, diagrams, and cross-venue search.
+
 # GP-4DGS: Probabilistic 4D Gaussian Splatting from Monocular Video via Variational Gaussian Processes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02915](https://arxiv.org/abs/2604.02915)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Gaussian Processes, Uncertainty Quantification, Motion Extrapolation, Dynamic Scene Reconstruction
+**Keywords**: 4D Gaussian Splatting, Gaussian Processes, Uncertainty Quantification, Motion Extrapolation, Dynamic Scene Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/](https://en.papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/)  
 
 ## TL;DR
 The paper proposes GP-4DGS, which integrates Variational Gaussian Processes (GP) into 4D Gaussian Splatting (4DGS). By utilizing spatio-temporal composite kernels and variational inference, it achieves probabilistic motion modeling and equips 4DGS with three new capabilities: uncertainty quantification, motion extrapolation, and adaptive motion priors.

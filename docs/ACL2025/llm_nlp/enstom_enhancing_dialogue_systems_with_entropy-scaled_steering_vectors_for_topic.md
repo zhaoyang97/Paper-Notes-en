@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2af528affe192379
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enstom_enhancing_dialogue_systems_with_entropy-scaled_steering_vectors_for_topic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enstom_enhancing_dialogue_systems_with_entropy-scaled_steering_vectors_for_topic/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnSToM: Enhancing Dialogue Systems with Entropy-Scaled Steering Vectors for Topic Maintenance
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16526](https://arxiv.org/abs/2505.16526)  
 **Code**: [https://github.com/linkyouhj/enstom](https://github.com/linkyouhj/enstom)  
 **Area**: LLM (Other)  
-**Keywords**: Dialogue Systems, Topic Consistency, Steering Vector, Entropy Scaling, Activation Engineering
+**Keywords**: Dialogue Systems, Topic Consistency, Steering Vector, Entropy Scaling, Activation Engineering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enstom_enhancing_dialogue_systems_with_entropy-scaled_steering_vectors_for_topic/](https://en.papernotes.org/ACL2025/llm_nlp/enstom_enhancing_dialogue_systems_with_entropy-scaled_steering_vectors_for_topic/)  
 
 ## TL;DR
 

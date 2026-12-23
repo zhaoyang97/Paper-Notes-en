@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d118f43604934fca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CapBencher: Give Your LLM Benchmark a Built-in Alarm for Test-Set Overfitting
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d118f43604934fca
 **Code**: https://github.com/TakashiIshida/capbencher  
 **Area**: LLM Evaluation  
 **Keywords**: LLM Benchmarking, Data Contamination Detection, Bayes Accuracy, Test-set Overfitting, Leaderboard Defense  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/](https://en.papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/)  
 
 ## TL;DR
 CapBencher injects randomness into each problem (generating multiple logically correct answers and randomly selecting one as the gold label) to cap the Bayes accuracy of a benchmark at a controllable level (e.g., 50%). This enables black-box statistical detection of data contamination in publicly released benchmarks—any model with an accuracy significantly exceeding the Bayes upper bound is flagged as contaminated.

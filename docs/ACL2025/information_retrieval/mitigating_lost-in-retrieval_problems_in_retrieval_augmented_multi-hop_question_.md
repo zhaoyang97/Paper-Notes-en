@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d0ce924ac57921a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Lost-in-Retrieval Problems in RAG Multi-Hop QA
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14245](https://arxiv.org/abs/2502.14245)  
 **Code**: [GitHub](https://github.com/nju-websoft/ChainRAG)  
 **Area**: Information Retrieval  
-**Keywords**: Multi-hop QA, RAG, Sub-question rewriting, Sentence graph, Entity completion
+**Keywords**: Multi-hop QA, RAG, Sub-question rewriting, Sentence graph, Entity completion  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/](https://en.papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/)  
 
 ## TL;DR
 

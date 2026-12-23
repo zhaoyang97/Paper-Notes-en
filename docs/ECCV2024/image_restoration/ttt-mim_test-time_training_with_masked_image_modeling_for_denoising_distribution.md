@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: fc6ddb2254019de7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTT-MIM: Test-Time Training with Masked Image Modeling for Denoising Distribution Shifts
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/MLI-lab/TTT_Denoising](https://github.com/MLI-lab/TTT_Denoising)  
 **Area**: Image Restoration  
 **Keywords**: Test-Time Training, Masked Image Modeling, Image Denoising, Distribution Shift, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/](https://en.papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)  
 
 ## TL;DR
 This paper proposes TTT-MIM, which jointly optimizes a supervised denoising loss and a self-supervised masked image modeling (MIM) loss during the training phase. At test time, adaptive fine-tuning on a single noisy image is performed by minimizing the self-supervised MIM loss. This significantly improves denoising performance against out-of-distribution noise (such as real camera noise and microscope noise) while being far faster than zero-shot methods.

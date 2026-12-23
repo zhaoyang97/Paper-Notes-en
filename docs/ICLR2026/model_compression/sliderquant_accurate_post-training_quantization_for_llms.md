@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67c6bad1527c7cc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SliderQuant: Accurate Post-Training Quantization for LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YNqZqw4fLT](https://openreview.net/forum?id=YNqZqw4fLT)  
 **Code**: https://github.com/deep-optimization/SliderQuant  
 **Area**: Model Compression  
-**Keywords**: Post-Training Quantization, LLM, Sliding Window, Layer Sensitivity, Low-bit Quantization
+**Keywords**: Post-Training Quantization, LLM, Sliding Window, Layer Sensitivity, Low-bit Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/](https://en.papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/)  
 
 ## TL;DR
 SliderQuant observes that shallow/deep layers (especially the first and last) of LLMs are significantly more sensitive to quantization than middle layers. It proposes an adaptive sliding quantization framework incorporating "inter-layer sliding windows (progressive expansion for shallow, fixed for middle, progressive contraction for deep) + intra-layer incremental quantization." This approach significantly outperforms existing PTQ methods like GPTQ, OmniQuant, and CBQ under extremely low-bit settings such as W4A4 and W2A16.

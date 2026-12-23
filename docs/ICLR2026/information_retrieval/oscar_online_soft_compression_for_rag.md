@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e41696956368e3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSCAR: Online Soft Compression for RAG
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ideKAUWvFE](https://openreview.net/forum?id=ideKAUWvFE)  
 **Code**: https://github.com/naver/pisco (Model weights: naver/oscar)  
 **Area**: Information Retrieval / RAG Context Compression  
-**Keywords**: RAG, Soft Compression, Query-aware Compression, Sequence-level Distillation, Reranking
+**Keywords**: RAG, Soft Compression, Query-aware Compression, Sequence-level Distillation, Reranking  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/](https://en.papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/)  
 
 ## TL;DR
 OSCAR utilizes a lightweight compressor to perform online, query-aware compression of each retrieved document into a few embedding tokens. This achieves 2–5× end-to-end inference acceleration on 1B–24B LLMs with negligible performance degradation.

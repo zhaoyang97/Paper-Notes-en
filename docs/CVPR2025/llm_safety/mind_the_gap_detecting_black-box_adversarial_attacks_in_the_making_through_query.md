@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62a27a3a1a8e4a61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: Detecting Black-box Adversarial Attacks in the Making through Query Update Analysis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02986](https://arxiv.org/abs/2503.02986)  
 **Code**: [https://github.com/jpark04-qub/GWAD](https://github.com/jpark04-qub/GWAD)  
 **Area**: Safety  
-**Keywords**: Adversarial Attack Detection, Black-box Attack, Query Analysis, Delta Similarity, Stateful Defense
+**Keywords**: Adversarial Attack Detection, Black-box Attack, Query Analysis, Delta Similarity, Stateful Defense  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/](https://en.papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/)  
 
 ## TL;DR
 

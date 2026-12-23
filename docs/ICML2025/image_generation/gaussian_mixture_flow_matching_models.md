@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84130ff95b9c1571
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Mixture Flow Matching Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.05304](https://arxiv.org/abs/2504.05304)  
 **Code**: [https://github.com/Hschen1995/GMFlow](https://github.com/Hschen1995/GMFlow)  
 **Area**: Flow Matching / Image Generation  
-**Keywords**: Gaussian Mixture Models, Flow Matching, Few-step Sampling, Probabilistic Guidance, CFG Oversaturation Mitigation
+**Keywords**: Gaussian Mixture Models, Flow Matching, Few-step Sampling, Probabilistic Guidance, CFG Oversaturation Mitigation  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/](https://en.papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/)  
 
 ## TL;DR
 This paper proposes Gaussian Mixture Flow Matching Models (GMFlow), which replace the traditional single-Gaussian denoising distribution with a dynamic Gaussian mixture distribution to model multimodal flow velocity fields. Trained via KL divergence loss, the derived GM-SDE/ODE solvers enable accurate few-step sampling. Additionally, a probabilistic guidance scheme is introduced to solve the CFG oversaturation issue, achieving a Precision of 0.942 on ImageNet 256×256 with only 6 sampling steps.

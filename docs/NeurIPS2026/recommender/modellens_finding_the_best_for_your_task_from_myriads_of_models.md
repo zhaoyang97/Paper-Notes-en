@@ -14,7 +14,12 @@ date: 2026-10-30
 content_hash: 4cf438dbf80c0918
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/recommender/modellens_finding_the_best_for_your_task_from_myriads_of_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/recommender/modellens_finding_the_best_for_your_task_from_myriads_of_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ModelLens: Finding the Best for Your Task from Myriads of Models
+
+**Web**: [https://en.papernotes.org/NeurIPS2026/recommender/modellens_finding_the_best_for_your_task_from_myriads_of_models/](https://en.papernotes.org/NeurIPS2026/recommender/modellens_finding_the_best_for_your_task_from_myriads_of_models/)  
 
 > English edition / 英文版
 

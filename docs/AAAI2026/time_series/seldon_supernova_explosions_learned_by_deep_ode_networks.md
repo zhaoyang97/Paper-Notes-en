@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f44ec44a73ecd2b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SELDON: Supernova Explosions Learned by Deep ODE Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.04392](https://arxiv.org/abs/2603.04392)  
 **Code**: [GitHub](https://github.com/skai-institute/seldon)  
 **Area**: Time Series / Astrophysics
-**Keywords**: Continuous-time modeling, Neural ODE, Variational Autoencoder, Supernova light curves, Irregular time series forecasting
+**Keywords**: Continuous-time modeling, Neural ODE, Variational Autoencoder, Supernova light curves, Irregular time series forecasting  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/](https://en.papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/)  
 
 ## TL;DR
 This paper proposes SELDON, a continuous-time VAE combining a masked GRU-ODE encoder, an implicit Neural ODE propagator, and an interpretable Gaussian basis function decoder, designed for sparse and irregularly sampled astronomical light curve prediction. SELDON outperforms baseline methods in accurate multi-band flux prediction using only 20% of observed data.

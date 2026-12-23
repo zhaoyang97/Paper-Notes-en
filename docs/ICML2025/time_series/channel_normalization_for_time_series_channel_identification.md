@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0354782e5180df40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Channel Normalization for Time Series Channel Identification
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.00432](https://arxiv.org/abs/2506.00432)  
 **Code**: [https://github.com/seunghan96/CN](https://github.com/seunghan96/CN)  
 **Area**: Time Series  
-**Keywords**: Channel Normalization, Channel Identifiability, Multivariate Time Series Forecasting, Affine Transformation, Foundation Models
+**Keywords**: Channel Normalization, Channel Identifiability, Multivariate Time Series Forecasting, Affine Transformation, Foundation Models  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/](https://en.papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/)  
 
 ## TL;DR
 This work proposes Channel Normalization (CN), which enhances the Channel Identifiability (CID) of time series models by assigning independent affine transformation parameters to each channel. It further extends to an adaptive version ACN (dynamically adjusting parameters) and a prototypical version PCN (supporting unknown/variable channel counts), achieving significant performance improvements across various time series models.

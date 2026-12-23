@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74ad409df03633f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.02787](https://arxiv.org/abs/2512.02787)  
 **Code**: [Project Page](https://vifailback.github.io/)  
 **Area**: Robotics  
-**Keywords**: Robot Manipulation Failure, Visual Symbols, VLM Failure Diagnosis, VLA Recovery, Real-world Dataset
+**Keywords**: Robot Manipulation Failure, Visual Symbols, VLM Failure Diagnosis, VLA Recovery, Real-world Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/](https://en.papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/)  
 
 ## TL;DR
 The ViFailback framework is proposed to efficiently annotate real-world robot manipulation failures using visual symbols (arrows, crosshairs, labels, etc.), constructing a dataset of 58,128 VQA pairs. ViFailback-8B VLM is trained to achieve failure diagnosis and visual+textual correction guidance, which, when integrated with VLA, achieves a 22.2% improvement in task success rate.

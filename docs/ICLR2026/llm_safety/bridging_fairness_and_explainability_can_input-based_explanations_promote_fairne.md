@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b98b26ff60ce815
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Fairness and Explainability: Can Input-Based Explanations Promote Fairness in Hate Speech Detection?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22291](https://arxiv.org/abs/2509.22291)  
 **Code**: [https://github.com/Ewanwong/fairness_x_explainability](https://github.com/Ewanwong/fairness_x_explainability)  
 **Area**: Safety  
-**Keywords**: Fairness, Explainability, hate speech detection, input attribution, bias mitigation
+**Keywords**: Fairness, Explainability, hate speech detection, input attribution, bias mitigation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/](https://en.papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/)  
 
 ## TL;DR
 The first systematic quantitative analysis of the relationship between input-based explanations and fairness: explanations effectively detect biased predictions and serve as training regularizers to reduce bias, but are unreliable for automated fair model selection.

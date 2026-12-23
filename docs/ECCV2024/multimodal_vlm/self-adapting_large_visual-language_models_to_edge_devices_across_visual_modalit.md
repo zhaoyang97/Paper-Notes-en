@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a26ccb44c2ee6ee7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Adapting Large Visual-Language Models to Edge Devices across Visual Modalities
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.04908](https://arxiv.org/abs/2403.04908)  
 **Code**: [GitHub](https://github.com/ramdrop/edgevl)  
 **Area**: LLM/NLP  
-**Keywords**: Edge deployment, Knowledge distillation, Quantization, Cross-modality transfer, Contrastive learning
+**Keywords**: Edge deployment, Knowledge distillation, Quantization, Cross-modality transfer, Contrastive learning  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/](https://en.papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)  
 
 ## TL;DR
 The EdgeVL framework is proposed to adapt large-scale VLMs (such as CLIP) to edge devices through a two-stage adaptation (dual-modality knowledge distillation + quantization-aware contrastive learning), achieving open-vocabulary cross-modality (RGB and non-RGB) classification without requiring human annotations. This achieves up to a 15.4% accuracy improvement and a 93x model compression.

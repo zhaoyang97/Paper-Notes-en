@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5e9d583c4fbf76c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decide less, communicate more: On the construct validity of end-to-end fact-checking in medicine
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2506.20876](https://arxiv.org/abs/2506.20876)  
 **Code**: https://github.com/SebaJoe/decide-less-communicate-more (Available)  
 **Area**: Fact-checking / Medical NLP / Position Paper / Human-Computer Interaction  
-**Keywords**: Medical fact-checking, construct validity, RedHOT, RCT, Communication Model
+**Keywords**: Medical fact-checking, construct validity, RedHOT, RCT, Communication Model  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/](https://en.papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/)  
 
 ## TL;DR
 The authors conducted an annotation study of 1,000 instances using 5 clinical experts on authentic claims from RedHOT (Reddit Health Discussions). They found that end-to-end medical fact-checking lacks construct validity due to three insurmountable barriers: difficulties in linking evidence, underspecified claims, and subjective severity judgments. Consequently, the paper proposes reframing medical fact-checking as an "interactive clinician-patient communication model" rather than a "classification-then-verdict" pipeline.

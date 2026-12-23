@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13f9dcb6855c6897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/perspose_3d_human_pose_estimation_with_perspective_encoding_and_perspective_rota/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/perspose_3d_human_pose_estimation_with_perspective_encoding_and_perspective_rota/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersPose: 3D Human Pose Estimation with Perspective Encoding and Perspective Rotation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.17239](https://arxiv.org/abs/2508.17239)  
 **Code**: [GitHub](https://github.com/KenAdamsJoseph/PersPose)  
 **Area**: Human Understanding  
-**Keywords**: 3D human pose estimation, perspective encoding, perspective rotation, camera intrinsics, monocular
+**Keywords**: 3D human pose estimation, perspective encoding, perspective rotation, camera intrinsics, monocular  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/perspose_3d_human_pose_estimation_with_perspective_encoding_and_perspective_rota/](https://en.papernotes.org/ICCV2025/human_understanding/perspose_3d_human_pose_estimation_with_perspective_encoding_and_perspective_rota/)  
 
 ## TL;DR
 

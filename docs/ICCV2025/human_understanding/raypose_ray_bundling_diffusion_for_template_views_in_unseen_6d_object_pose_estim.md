@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 4491990c39a9a49f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/raypose_ray_bundling_diffusion_for_template_views_in_unseen_6d_object_pose_estim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/raypose_ray_bundling_diffusion_for_template_views_in_unseen_6d_object_pose_estim/) for clean math rendering, diagrams, and cross-venue search.
+
 # RayPose: Ray Bundling Diffusion for Template Views in Unseen 6D Object Pose Estimation
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 4491990c39a9a49f
 - **Code**: [Project Page](https://demianhj.github.io/projects/RayPose)
 - **Area**: Human Understanding
 - **Keywords**: 6D object pose estimation, unseen objects, diffusion model, ray parameterization, multi-view inference
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/raypose_ray_bundling_diffusion_for_template_views_in_unseen_6d_object_pose_estim/](https://en.papernotes.org/ICCV2025/human_understanding/raypose_ray_bundling_diffusion_for_template_views_in_unseen_6d_object_pose_estim/)
 
 ## TL;DR
 

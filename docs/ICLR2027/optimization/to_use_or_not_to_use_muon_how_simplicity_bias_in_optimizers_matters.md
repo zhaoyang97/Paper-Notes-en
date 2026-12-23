@@ -14,13 +14,17 @@ content_hash: e8461626900f6ba7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Use or not to Use Muon: How Simplicity Bias in Optimizers Matters
 
 **Conference**: ICLR 2027  
 **arXiv**: [2603.00742](https://arxiv.org/abs/2603.00742)  
 **OpenReview**: [https://openreview.net/forum?id=e0JZEibtrY](https://openreview.net/forum?id=e0JZEibtrY)  
 **Area**: Optimization & Theory  
-**Keywords**: Muon Optimizer, Simplicity Bias, Spectral Gradient Descent, Linear Attention Dynamics, Generalization
+**Keywords**: Muon Optimizer, Simplicity Bias, Spectral Gradient Descent, Linear Attention Dynamics, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/](https://en.papernotes.org/ICLR2027/optimization/to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters/)  
 
 ## TL;DR
 This paper reveals the hidden inductive-bias cost behind Muon's fast convergence: orthogonalizing weight updates avoids gradient descent's saddle points, but eliminates sequential principal-component and head-by-head simplicity bias, making models more prone to fitting spurious cues and memorizing rather than uncovering generalizable shared structures.

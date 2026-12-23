@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86921a53c559f89c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.19236](https://arxiv.org/abs/2508.19236)  
 **Code**: [Project Page](https://shihao1895.github.io/MemoryVLA)  
 **Area**: Robotics/VLA  
-**Keywords**: VLA, memory mechanism, long-horizon manipulation, diffusion policy, cognitive science
+**Keywords**: VLA, memory mechanism, long-horizon manipulation, diffusion policy, cognitive science  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/](https://en.papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/)  
 
 ## TL;DR
 Inspired by the dual memory system in cognitive science, this work proposes the MemoryVLA framework. It introduces a Perceptual-Cognitive Memory Bank (PCMB) into the VLA model to capture long-term dependencies through memory retrieval, gated fusion, and consolidation mechanisms, significantly outperforming CogACT and π₀ across 150+ tasks in SimplerEnv, LIBERO, and real-world environments.

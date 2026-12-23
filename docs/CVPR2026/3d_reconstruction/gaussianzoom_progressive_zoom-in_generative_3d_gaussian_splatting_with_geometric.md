@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f64b5fdf4e9a0952
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianZoom: Progressive Zoom-in Generative 3D Gaussian Splatting with Geometric and Semantic Guidance
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f64b5fdf4e9a0952
 **Code**: Project Page https://zju3dv.github.io/GaussianZoom/ (code not explicitly open-sourced)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Super-resolution, Extreme Zoom-in, VLM Semantic Guidance, Level-of-Detail  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/](https://en.papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/)  
 
 ## TL;DR
 GaussianZoom reformulates modern extreme 3D scene zoom-in from low-resolution inputs as a progressive generation task. It iteratively optimizes 3DGS using depth-guided multi-view consistent super-resolution combined with semantic detail synthesis inferred by VLMs. Additionally, it utilizes an extensible continuous Level-of-Detail hierarchy to enable anti-aliased, smooth rendering between 1× and 64×, achieving superior perceptual quality and cross-view consistency on Mip-NeRF360 and Tanks&Temples.

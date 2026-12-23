@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c42595beaa43cc98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Region-Adaptive Sampling for Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Region-Adaptive_Sampling_for_Diffusion_Transformers_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Acceleration, Diffusion Transformer, Region-Adaptive Sampling, KV Caching, Training-free
+**Keywords**: Diffusion Acceleration, Diffusion Transformer, Region-Adaptive Sampling, KV Caching, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/](https://en.papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/)  
 
 ## TL;DR
 RAS is a training-free sampling strategy that identifies "fast-update regions" currently focused on by the model and sends only those into the DiT for denoising. "Slow-update regions" directly reuse noises cached from the previous step. This spatially non-uniform computation allocation achieves 2.36×/2.51× speedups on Stable Diffusion 3 and Lumina-Next-T2I with almost no loss in quality.

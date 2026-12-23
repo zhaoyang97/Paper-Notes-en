@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d29e5708bddc594c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/ni_sampling_accelerating_discrete_diffusion_sampling_by_token_order_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/ni_sampling_accelerating_discrete_diffusion_sampling_by_token_order_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # NI Sampling: Accelerating Discrete Diffusion Sampling by Token Order Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d29e5708bddc594c
 **Code**: [https://github.com/imagination-research/NI-Sampling](https://github.com/imagination-research/NI-Sampling)  
 **Area**: LLM Inference Acceleration / Discrete Diffusion Language Models  
 **Keywords**: Discrete Diffusion (dLLM), Sampling Order Optimization, Parallel Decoding, Neural Indicator, Trajectory Preservation, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/ni_sampling_accelerating_discrete_diffusion_sampling_by_token_order_optimization/](https://en.papernotes.org/ICLR2026/llm_efficiency/ni_sampling_accelerating_discrete_diffusion_sampling_by_token_order_optimization/)  
 
 ## TL;DR
 The study transforms the conservative "unlocking only a few tokens per step" sampling of Discrete Diffusion Language Models (dLLMs) into "unlocking all correctly predictable tokens at once." It replaces fixed confidence thresholds with a lightweight neural network (Neural Indicator) to perform this judgment. Compared to full-step sampling, it achieves up to 14.3× acceleration (25.0× when combined with KV caching) on LLaDA / Dream with almost no performance degradation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e26f23eb9661310
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cleaning the Pool: Progressive Filtering of Unlabeled Pools in Deep Active Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22344](https://arxiv.org/abs/2511.22344)  
 **Code**: [GitHub](https://github.com/dhuseljic/dal-toolbox)  
 **Area**: Audio/Speech (Active Learning)  
-**Keywords**: Active learning, ensemble strategies, progressive filtering, foundation models, coverage selection
+**Keywords**: Active learning, ensemble strategies, progressive filtering, foundation models, coverage selection  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/](https://en.papernotes.org/CVPR2026/audio_speech/cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2f9d54283ef4e6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATLAS: Decoupling Skeletal and Shape Parameters for Expressive Parametric Human Modeling
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.15767](https://arxiv.org/abs/2508.15767)  
 **Code**: [https://jindapark.github.io/projects/atlas](https://jindapark.github.io/projects/atlas)  
 **Area**: Human Understanding  
-**Keywords**: Parametric Body Model, Skeleton Decoupling, Pose Correctives, SMPL, Human Mesh
+**Keywords**: Parametric Body Model, Skeleton Decoupling, Pose Correctives, SMPL, Human Mesh  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/](https://en.papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/)  
 
 ## TL;DR
 

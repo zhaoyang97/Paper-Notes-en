@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c17a39e27d9d057e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # SC-Arena: A Natural Language Benchmark and Knowledge-Enhanced Evaluation for Single-Cell Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5RcoUe1tA1](https://openreview.net/forum?id=5RcoUe1tA1)  
 **Code**: https://github.com/SUAT-AIRI/SC-Arena  
 **Area**: Computational Biology / LLM Evaluation Benchmark / Single-Cell Reasoning  
-**Keywords**: Single-cell benchmark, virtual cell, knowledge-enhanced evaluation, LLM-as-judge, natural language tasks
+**Keywords**: Single-cell benchmark, virtual cell, knowledge-enhanced evaluation, LLM-as-judge, natural language tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/](https://en.papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/)  
 
 ## TL;DR
 SC-Arena reformulates the evaluation of "whether an LLM can serve as a virtual cell" into a natural language arena: it uses an object-oriented "Knowledge Cell Class" abstraction to unify evaluation targets (attributes + methods), designs 5 open-ended natural language tasks, and replaces brittle string-matching metrics with a knowledge-enhanced LLM judge linked to ontologies, marker gene databases, and literature. The study finds that current models are fluent in descriptive tasks but fail systematically in mechanistic and causal tasks such as perturbation prediction and cell type annotation.

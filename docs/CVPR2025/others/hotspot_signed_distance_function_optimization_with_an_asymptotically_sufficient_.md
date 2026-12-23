@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0f3f3306dc08dab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HotSpot: Signed Distance Function Optimization with an Asymptotically Sufficient Condition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14628](https://arxiv.org/abs/2411.14628)  
 **Code**: [https://github.com/zimo-wang/HotSpot](https://github.com/zimo-wang/HotSpot)  
 **Area**: Other  
-**Keywords**: Signed Distance Function, Neural Implicit Surfaces, Point Cloud Reconstruction, Heat Equation, Surface Reconstruction
+**Keywords**: Signed Distance Function, Neural Implicit Surfaces, Point Cloud Reconstruction, Heat Equation, Surface Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/](https://en.papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/)  
 
 ## TL;DR
 This paper proposes HotSpot, which utilizes the classical relationship between the screened Poisson equation and distance fields to design a new heat loss. It provides an asymptotically sufficient condition for optimizing neural signed distance functions, ensuring that the implicit function converges to the true distance field. It significantly outperforms existing methods in 2D/3D surface reconstruction with complex topologies.

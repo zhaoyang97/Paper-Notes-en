@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d02ccbed39134f1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Carré du champ Flow Matching: Improving the Quality-Generalisation Trade-off in Generative Models via Geometry-Aware Noise
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d02ccbed39134f1d
 **Code**: To be confirmed  
 **Area**: Generative Models / Flow Matching  
 **Keywords**: Flow Matching, Memorisation, Generalisation, Data Manifold, Anisotropic Noise, Carré du champ  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/](https://en.papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/)  
 
 ## TL;DR
 This paper proposes **CDC-FM (Carré du champ Flow Matching)**, which replaces the isotropic homogeneous Gaussian noise in standard Flow Matching with **anisotropic, spatially varying noise** determined by the local geometry of the data manifold. This significantly suppresses memorisation and enhances generalisation without sacrificing sample quality, making it particularly suitable for scientific scenarios with sparse data or strong geometric structures.

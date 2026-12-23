@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3aa1f43773d9eb7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_agent/less_is_more_empowering_gui_agent_with_context-aware_simplification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_agent/less_is_more_empowering_gui_agent_with_context-aware_simplification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less is More: Empowering GUI Agent with Context-Aware Simplification
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03730](https://arxiv.org/abs/2507.03730)  
 **Code**: [github.com/JiuTian-VL/SimpAgent](https://github.com/JiuTian-VL/SimpAgent)  
 **Area**: LLM Agent
-**Keywords**: GUI Agent, Context Simplification, Element Pruning, History Compression, Computational Efficiency
+**Keywords**: GUI Agent, Context Simplification, Element Pruning, History Compression, Computational Efficiency  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_agent/less_is_more_empowering_gui_agent_with_context-aware_simplification/](https://en.papernotes.org/ICCV2025/llm_agent/less_is_more_empowering_gui_agent_with_context-aware_simplification/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf2e8a073e513bec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/) for clean math rendering, diagrams, and cross-venue search.
+
 # CustomTex: High-fidelity Indoor Scene Texturing via Multi-Reference Customization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19121](https://arxiv.org/abs/2603.19121)  
 **Code**: [https://chenweilinx.github.io/CustomTex/](https://chenweilinx.github.io/CustomTex/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Indoor Scene Texturing, Multi-Reference Customization, Dual-Distillation, VSD Optimization, Instance-level Control
+**Keywords**: Indoor Scene Texturing, Multi-Reference Customization, Dual-Distillation, VSD Optimization, Instance-level Control  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/](https://en.papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/)  
 
 ## TL;DR
 The CustomTex framework is proposed, which implements high-fidelity, instance-controllable texture generation for 3D indoor scenes through instance-level multi-reference driving and a dual-distillation training strategy (semantic-level VSD distillation + pixel-level super-resolution distillation). It significantly outperforms existing methods in semantic consistency, texture clarity, and the reduction of "baked-in shading."

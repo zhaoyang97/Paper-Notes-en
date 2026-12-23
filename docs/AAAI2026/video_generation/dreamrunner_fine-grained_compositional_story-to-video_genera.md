@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8e3c8f6c81922c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/dreamrunner_fine-grained_compositional_story-to-video_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/dreamrunner_fine-grained_compositional_story-to-video_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamRunner: Fine-Grained Compositional Story-to-Video Generation with Retrieval-Augmented Motion Adaptation
 
 **Conference**: AAAI 2026
@@ -22,7 +25,8 @@ content_hash: d8e3c8f6c81922c6
 **Code**: Not released  
 **Area**: Video Generation
 **Authors**: Zun Wang, Jialu Li, Han Lin, Jaehong Yoon, Mohit Bansal (UNC Chapel Hill)
-**Keywords**: Story video generation, retrieval-augmented motion adaptation, regional attention, compositional video generation, LoRA injection
+**Keywords**: Story video generation, retrieval-augmented motion adaptation, regional attention, compositional video generation, LoRA injection  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/dreamrunner_fine-grained_compositional_story-to-video_genera/](https://en.papernotes.org/AAAI2026/video_generation/dreamrunner_fine-grained_compositional_story-to-video_genera/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2012a1afc7f2e88c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Flag Decomposition for Hierarchical Datasets
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.07782](https://arxiv.org/abs/2502.07782)  
 **Code**: [https://github.com/nmank/FD](https://github.com/nmank/FD)  
 **Area**: Image Restoration / Subspace Learning  
-**Keywords**: Flag Manifold, Hierarchical Data, Matrix Decomposition, Denoising, Few-Shot Learning
+**Keywords**: Flag Manifold, Hierarchical Data, Matrix Decomposition, Denoising, Few-Shot Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/](https://en.papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/)  
 
 ## TL;DR
 This paper proposes Flag Decomposition (FD), an algorithm that decomposes hierarchically structured data into flag manifold representations (Stiefel coordinates) while preserving hierarchical relationships. It demonstrates advantages over standard methods like SVD in denoising, clustering, and few-shot learning tasks.

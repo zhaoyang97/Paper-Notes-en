@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83233c8af648360d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/towards_zero-shot_anomaly_detection_and_reasoning_with_multimodal_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/towards_zero-shot_anomaly_detection_and_reasoning_with_multimodal_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Zero-Shot Anomaly Detection and Reasoning with Multimodal Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.07601](https://arxiv.org/abs/2502.07601)  
 **Code**: [https://xujiacong.github.io/Anomaly-OV/](https://xujiacong.github.io/Anomaly-OV/)  
 **Area**: Multimodal VLM  
-**Keywords**: Zero-Shot Anomaly Detection, MLLM Expert System, Visual Feature Matching, Anomaly Reasoning, Industrial Inspection
+**Keywords**: Zero-Shot Anomaly Detection, MLLM Expert System, Visual Feature Matching, Anomaly Reasoning, Industrial Inspection  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/towards_zero-shot_anomaly_detection_and_reasoning_with_multimodal_large_language/](https://en.papernotes.org/CVPR2025/object_detection/towards_zero-shot_anomaly_detection_and_reasoning_with_multimodal_large_language/)  
 
 ## TL;DR
 The first MLLM dedicated to zero-shot anomaly detection and reasoning (Anomaly-OV). It generates anomaly saliency maps through a Look-Twice Feature Matching mechanism coupled with a visual token selector to focus on suspicious regions, achieving SOTA zero-shot anomaly detection with an average AUROC of 88.6% across 9 benchmarks.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 9d9cb3dd7048fba7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmou_a_massive_multi-task_omni_understanding_and_reasoning_benchmark_for_long_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmou_a_massive_multi-task_omni_understanding_and_reasoning_benchmark_for_long_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMOU: A Massive Multi-Task Omni Understanding and Reasoning Benchmark for Long and Complex Real-World Videos
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 9d9cb3dd7048fba7
 **OpenReview**: [https://openreview.net/forum?id=i7REhEhgfx](https://openreview.net/forum?id=i7REhEhgfx)  
 **Code**: [https://mmou.pages.dev/](https://mmou.pages.dev/)  
 **Area**: Multimodal VLM  
-**Keywords**: omni-modal understanding, multimodal long video reasoning, audio-visual alignment, evaluation benchmark, open-ended generation evaluation
+**Keywords**: omni-modal understanding, multimodal long video reasoning, audio-visual alignment, evaluation benchmark, open-ended generation evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmou_a_massive_multi-task_omni_understanding_and_reasoning_benchmark_for_long_an/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmou_a_massive_multi-task_omni_understanding_and_reasoning_benchmark_for_long_an/)  
 
 > *Note: This document is an English edition translated and audited from the original Chinese paper note; the Chinese edition serves as the authoritative source of record.*
 

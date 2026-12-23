@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.14498](https://arxiv.org/abs/2605.14498)  
 **Code**: [https://github.com/Jingbo-Y/GroupMemBench](https://github.com/Jingbo-Y/GroupMemBench)  
 **Area**: LLM Agent  
-**Keywords**: agent memory, multi-party conversation, group dynamics, theory of mind, benchmark
+**Keywords**: agent memory, multi-party conversation, group dynamics, theory of mind, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations/](https://en.papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations/)  
 
 ## TL;DR
 Addressing the limitation of existing LLM agent memory systems designed solely for dyadic single-user settings, this paper introduces GroupMemBench, the first multi-party conversation benchmark evaluating long-term group memory, exposing a severe collapse in existing systems under multi-user structures and Theory-of-Mind lexical shifts (reaching only 46.0% average accuracy).

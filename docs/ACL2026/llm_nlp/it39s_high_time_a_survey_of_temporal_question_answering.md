@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 809dc4c9bfdaafaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/it39s_high_time_a_survey_of_temporal_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/it39s_high_time_a_survey_of_temporal_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's High Time: A Survey of Temporal Question Answering
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.20243](https://arxiv.org/abs/2505.20243)  
 **Code**: [https://github.com/DataScienceUIBK/TemporalQA-Survey](https://github.com/DataScienceUIBK/TemporalQA-Survey)  
 **Area**: LLM (Other)  
-**Keywords**: Temporal Question Answering, Temporal Reasoning, Retrieval-Augmented Generation, Large Language Models, Survey
+**Keywords**: Temporal Question Answering, Temporal Reasoning, Retrieval-Augmented Generation, Large Language Models, Survey  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/it39s_high_time_a_survey_of_temporal_question_answering/](https://en.papernotes.org/ACL2026/llm_nlp/it39s_high_time_a_survey_of_temporal_question_answering/)  
 
 ## TL;DR
 

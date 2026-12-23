@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 94f2ad1019b2c38f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn More with Less: Uncertainty Consistency Guided Query Selection for RLVR
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 94f2ad1019b2c38f
 **Code**: https://github.com/yihao-123/uncertainty-consistency  
 **Area**: Reinforcement Learning / RLVR / LLM Training Data Selection  
 **Keywords**: RLVR, Subjective-Objective Uncertainty Consistency, Active Learning, Query Selection, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/)  
 
 ## TL;DR
 This paper introduces active learning into RLVR mathematical reasoning training. It identifies that the alignment between "model-perceived difficulty" and "objective error probability" is crucial for training value. By employing offline $r_{pb}$ and online $r^{online}_{pb}$ metrics, the method achieves performance close to or exceeding full-data RLVR training using only 30% of queries.

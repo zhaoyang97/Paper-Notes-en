@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2cc52631f7d561a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # MACS: Modality-Aware Capacity Scaling for Efficient Multimodal MoE Inference
 
 **Conference**: ACL2026  
 **arXiv**: [2605.05225](https://arxiv.org/abs/2605.05225)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Multimodal VLM  
-**Keywords**: MoE MLLM, Expert Parallelism, straggler effect, entropy-weighted load, training-free inference
+**Keywords**: MoE MLLM, Expert Parallelism, straggler effect, entropy-weighted load, training-free inference  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/](https://en.papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/)  
 
 ## TL;DR
 To address the "straggler" problem where Multimodal MoE models are bottlenecked by the "slowest expert" during Expert Parallelism (EP) inference, MACS re-estimates expert load using the Shannon entropy of visual tokens as semantic importance weights. It dynamically scales expert capacity based on the real-time modality composition of the batch. MACS is a training-free inference framework that maintains nearly identical performance (averaging 99.7% of vanilla MoE) across 12 multimodal benchmarks, significantly outperforming token-counting methods like CAI-MoE.

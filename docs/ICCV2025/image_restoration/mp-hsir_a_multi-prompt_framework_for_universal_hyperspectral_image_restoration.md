@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc1e888dbecfcd80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/mp-hsir_a_multi-prompt_framework_for_universal_hyperspectral_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/mp-hsir_a_multi-prompt_framework_for_universal_hyperspectral_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # MP-HSIR: A Multi-Prompt Framework for Universal Hyperspectral Image Restoration
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.09131](https://arxiv.org/abs/2503.09131)  
 **Code**: [GitHub](https://github.com/ZhehuiWu/MP-HSIR)  
 **Area**: Image Restoration
-**Keywords**: Hyperspectral image restoration, multi-prompt learning, all-in-one restoration, spectral prompt, text-visual synergy
+**Keywords**: Hyperspectral image restoration, multi-prompt learning, all-in-one restoration, spectral prompt, text-visual synergy  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/mp-hsir_a_multi-prompt_framework_for_universal_hyperspectral_image_restoration/](https://en.papernotes.org/ICCV2025/image_restoration/mp-hsir_a_multi-prompt_framework_for_universal_hyperspectral_image_restoration/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2db68a3ecbc24f6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEARL: Joint Optimization of Policy and Tool Graph Memory for Self-Evolving Agents
 
 **Conference**: ACL2026  
 **arXiv**: [2604.07791](https://arxiv.org/abs/2604.07791)  
 **Code**: https://github.com/circles-post/SEARL  
 **Area**: LLM Agent / Reinforcement Learning  
-**Keywords**: Self-evolving agents, tool graph memory, RLVR, credit assignment, MCP tools
+**Keywords**: Self-evolving agents, tool graph memory, RLVR, credit assignment, MCP tools  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/](https://en.papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/)  
 
 ## TL;DR
 SEARL jointly optimizes agent policy parameters and external Tool Graph Memory. It addresses credit assignment in long trajectories by utilizing tool-anchored step-level advantages and process rewards, enabling small models to continuously create, reuse, and integrate tools in multi-hop QA and complex mathematical tasks.

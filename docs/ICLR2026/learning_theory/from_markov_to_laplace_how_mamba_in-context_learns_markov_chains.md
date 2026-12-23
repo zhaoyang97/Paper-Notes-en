@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: eb7fbe1d7a8233db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Markov to Laplace: How Mamba In-Context Learns Markov Chains
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kmK3WSCOCT](https://openreview.net/forum?id=kmK3WSCOCT)  
 **Code**: https://github.com/Bond1995/Markov-Mamba  
 **Area**: Learning Theory / State Space Models / In-Context Learning  
-**Keywords**: Mamba, In-Context Learning, Markov Chains, Laplacian Smoothing, Convolution, Expressivity
+**Keywords**: Mamba, In-Context Learning, Markov Chains, Laplacian Smoothing, Convolution, Expressivity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/](https://en.papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/)  
 
 ## TL;DR
 This work employs "in-context learning on random Markov chains" as a microscope to prove and empirically demonstrate that even a single-layer, single-head Mamba (Selective SSM) can learn an add-$\beta$ (Laplacian smoothing) count estimator that is both Bayes and minimax optimal. The decisive component is **convolution** rather than gating or nonlinearity. The authors further provide a constructive proof for exactly reproducing this estimator, alongside an $\Omega(2^k)$ lower bound for the hidden state dimension that any recurrent architecture cannot escape.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d2d7e62081a62f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DATE-LM: Benchmarking Data Attribution Evaluation for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.09424](https://arxiv.org/abs/2507.09424)  
 **Code**: [GitHub](https://github.com/DataAttributionEval/DATE-LM)  
 **Area**: Social Computing / Data Attribution
-**Keywords**: data attribution, benchmark, LLM, data selection, factual provenance
+**Keywords**: data attribution, benchmark, LLM, data selection, factual provenance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/](https://en.papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/)  
 
 ## TL;DR
 DATE-LM introduces the first unified benchmark for evaluating data attribution methods in LLMs. Through three application-driven tasks—training data selection, toxicity filtering, and factual attribution—it systematically compares multiple attribution approaches, finding that no single method dominates across all tasks and that simple baselines can match attribution methods in certain settings.

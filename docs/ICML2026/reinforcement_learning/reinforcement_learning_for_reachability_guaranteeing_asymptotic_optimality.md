@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 025ea6ecf7cb3a9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning for Reachability: Guaranteeing Asymptotic Optimality
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24740](https://arxiv.org/abs/2605.24740)  
 **Code**: https://github.com/amoghp214/asymptotic-ltl-reachability (Available)  
 **Area**: Reinforcement Learning / Formal Methods / PAC Learning / Temporal Logic  
-**Keywords**: Reachability Specifications, PAC Learning, Asymptotic Optimality, Bounded Value Iteration
+**Keywords**: Reachability Specifications, PAC Learning, Asymptotic Optimality, Bounded Value Iteration  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/](https://en.papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/)  
 
 ## TL;DR
 This paper addresses the problem of learning reachability specifications on unknown MDPs by proposing a direct learning algorithm that refines PAC parameters in stages. It proves the existence of a finite stage $K_{\mathsf{opt}}$ with probability 1, after which only the optimal policy is output. This stage is explicitly characterized using internal MDP parameters, and empirical results on quantitative verification benchmarks confirm that the optimal policy emerges in very few stages (median $k=2$).

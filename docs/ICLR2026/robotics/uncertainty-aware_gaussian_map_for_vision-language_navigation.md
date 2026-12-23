@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4eb0b8a760af1659
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/uncertainty-aware_gaussian_map_for_vision-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/uncertainty-aware_gaussian_map_for_vision-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Aware Gaussian Map for Vision-Language Navigation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LPv59noPAy](https://openreview.net/forum?id=LPv59noPAy)  
 **Code**: https://github.com/Gaozzzz/Uncertainty-Aware-VLN  
 **Area**: Vision-Language Navigation / Embodied AI / 3D Gaussian  
-**Keywords**: Vision-Language Navigation, Perceptual Uncertainty, Semantic Gaussian Map, Fisher Information, 3D Value Map
+**Keywords**: Vision-Language Navigation, Perceptual Uncertainty, Semantic Gaussian Map, Fisher Information, 3D Value Map  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/uncertainty-aware_gaussian_map_for_vision-language_navigation/](https://en.papernotes.org/ICLR2026/robotics/uncertainty-aware_gaussian_map_for_vision-language_navigation/)  
 
 ## TL;DR
 This paper explicitly models the phenomenon of "perceptual ambiguity" for Vision-Language Navigation (VLN) agents. By estimating three types of perceptual uncertainties—geometric, semantic, and appearance—on a differentiable Semantic Gaussian Map (SGM), the authors package them into a unified 3D Value Map. This map is fed into a decision network, preventing the agent from making blind guesses when evidence is insufficient, thereby consistently outperforming State-of-the-Art (SOTA) methods on the R2R, RxR, and REVERIE benchmarks.

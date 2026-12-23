@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afbf52ed5b6f781a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/touch2shape_touch-conditioned_3d_diffusion_for_shape_exploration_and_reconstruct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/touch2shape_touch-conditioned_3d_diffusion_for_shape_exploration_and_reconstruct/) for clean math rendering, diagrams, and cross-venue search.
+
 # Touch2Shape: Touch-Conditioned 3D Diffusion for Shape Exploration and Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.13091](https://arxiv.org/abs/2505.13091)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Tactile Sensing, 3D Reconstruction, Diffusion Models, Reinforcement Learning, Active Exploration
+**Keywords**: Tactile Sensing, 3D Reconstruction, Diffusion Models, Reinforcement Learning, Active Exploration  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/touch2shape_touch-conditioned_3d_diffusion_for_shape_exploration_and_reconstruct/](https://en.papernotes.org/CVPR2025/robotics/touch2shape_touch-conditioned_3d_diffusion_for_shape_exploration_and_reconstruct/)  
 
 ## TL;DR
 

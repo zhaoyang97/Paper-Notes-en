@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c2050c115bb580fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/) for clean math rendering, diagrams, and cross-venue search.
+
 # From $f(x)$ and $g(x)$ to $f(g(x))$: LLMs Learn New Skills in RL by Composing Old Ones
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c2050c115bb580fa
 **Code**: TBD  
 **Area**: Reinforcement Learning / LLM Post-training / Compositional Generalization  
 **Keywords**: RLVR, Skill Acquisition, Compositional Generalization, GRPO, easy-to-hard generalization, cross-task transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/](https://en.papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/)  
 
 ## TL;DR
 The paper uses a decontaminated synthetic string transformation task to demonstrate that when LLMs have mastered "atomic skills" through pre-training, **as long as RL training explicitly incentivizes "composition"**, they can truly learn entirely new compositional skills that cannot be explained by atomic skills alone. These models generalize to deeper nesting levels and even completely different tasks—directly contradicting the pessimistic view that "RL only rearranges the existing capabilities of the base model."

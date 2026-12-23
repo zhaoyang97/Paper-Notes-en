@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 89e663205eb6d30c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-granularity Interactive Attention Framework for Residual Hierarchical Pronunciation Assessment
 
 **Conference**: AAAI2026  
@@ -24,6 +27,7 @@ content_hash: 89e663205eb6d30c
 **Code**: Not released  
 **Area**: Audio & Speech  
 **Keywords**: Pronunciation Assessment, Multi-granularity Interaction, Attention Mechanism, Residual Hierarchical Structure, CAPT, Speech Scoring  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/](https://en.papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/)  
 
 ## TL;DR
 

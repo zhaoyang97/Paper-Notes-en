@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebef8efec8d6f894
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPEPO: Diverse Parallel Exploration Policy Optimization for LLM-based Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.24320](https://arxiv.org/abs/2604.24320)  
 **Code**: https://github.com/LePanda026/Code-for-DPEPO  
 **Area**: Reinforcement Learning / LLM Agent / GRPO Enhancement  
-**Keywords**: Parallel Exploration, GRPO, Diversity-Driven Reward, ALFWorld, ScienceWorld
+**Keywords**: Parallel Exploration, GRPO, Diversity-Driven Reward, ALFWorld, ScienceWorld  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/](https://en.papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/)  
 
 ## TL;DR
 The authors propose a new paradigm of "parallel exploration"—where an agent interacts with $K$ environments synchronously and shares experiences across trajectories—and introduce the corresponding RL algorithm **DPEPO**. It undergoes "Cold-start SFT" to learn parallel reasoning, followed by GRPO training with hierarchical rewards consisting of "Trajectory-level Success + Step-level Diverse Action / Diverse State Transition." DPEPO achieves SOTA on all ALFWorld and ScienceWorld splits (98.2% / 61.4% on Qwen2.5-7B), with token growth significantly lower than "multi-sampling" baselines as $K$ increases.

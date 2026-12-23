@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: defdec6b32110691
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/watch_your_steps_dormant_adversarial_behaviors_that_activate_upon_llm_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/watch_your_steps_dormant_adversarial_behaviors_that_activate_upon_llm_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watch Your Steps: Dormant Adversarial Behaviors that Activate upon LLM Finetuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfM2e8Icsw](https://openreview.net/forum?id=yfM2e8Icsw)  
 **Code**: Yes (provided in paper footnotes via anonymous link)  
 **Area**: LLM Security / Backdoor Attacks / Fine-tuning Security  
-**Keywords**: Fine-tuning Activation Attack, Dormant Backdoor, Meta-learning, Open-source LLM, Threat Model
+**Keywords**: Fine-tuning Activation Attack, Dormant Backdoor, Meta-learning, Open-source LLM, Threat Model  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/watch_your_steps_dormant_adversarial_behaviors_that_activate_upon_llm_finetuning/](https://en.papernotes.org/ICLR2026/llm_safety/watch_your_steps_dormant_adversarial_behaviors_that_activate_upon_llm_finetuning/)  
 
 ## TL;DR
 This paper proposes FAB (Finetuning-activated Adversarial Behaviors), where an attacker pre-pollutes an open-source LLM using meta-learning. The model appears completely harmless during safety evaluations at upload, but **automatically triggers embedded adversarial behaviors (ad injection, jailbreak guardrail removal, over-refusal) once fine-tuned by a downstream user on any conventional dataset**. On PHI-2, the ad injection rate reaches up to 65.3%, and the jailbreak success rate increases by approximately 8 times.

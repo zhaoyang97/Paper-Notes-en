@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1aba53001c0b0461
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elastic Optimal Transport: Theory, Application, and Empirical Evaluation
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview: gG09r15HhQ](https://openreview.net/forum?id=gG09r15HhQ)  
 **Code**: Provided in supplementary material, GitHub repository not public  
 **Area**: Optimal Transport Theory / Domain Adaptation  
-**Keywords**: Elastic Optimal Transport, Adaptive Mass Transport, Mixed-sign Cost Matrix, Unsupervised Domain Adaptation, Partial Domain Adaptation
+**Keywords**: Elastic Optimal Transport, Adaptive Mass Transport, Mixed-sign Cost Matrix, Unsupervised Domain Adaptation, Partial Domain Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/](https://en.papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/)  
 
 ## TL;DR
 

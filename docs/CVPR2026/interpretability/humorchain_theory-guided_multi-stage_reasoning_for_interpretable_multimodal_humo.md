@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e883390a77ff6943
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/humorchain_theory-guided_multi-stage_reasoning_for_interpretable_multimodal_humo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/humorchain_theory-guided_multi-stage_reasoning_for_interpretable_multimodal_humo/) for clean math rendering, diagrams, and cross-venue search.
+
 # HUMORCHAIN: Theory-Guided Multi-Stage Reasoning for Interpretable Multimodal Humor Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HUMORCHAIN_Theory-Guided_Multi-Stage_Reasoning_for_Interpretable_Multimodal_Humor_Generation_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the paper)  
 **Area**: Interpretability / Multimodal Generation  
-**Keywords**: Humor Generation, Multimodal Image Captioning, Humor Theory, Chain-of-Thought, Human Preference Discriminator
+**Keywords**: Humor Generation, Multimodal Image Captioning, Humor Theory, Chain-of-Thought, Human Preference Discriminator  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/humorchain_theory-guided_multi-stage_reasoning_for_interpretable_multimodal_humo/](https://en.papernotes.org/CVPR2026/interpretability/humorchain_theory-guided_multi-stage_reasoning_for_interpretable_multimodal_humo/)  
 
 ## TL;DR
 HUMORCHAIN explicitly encodes four major humor theories—Incongruity-Resolution, Benign Violation, Superiority, and Relief—into a multi-stage LLM reasoning chain ("Visual Parsing → Strategy Selection → Generation → Discriminator Feedback"). A Qwen3-VL-4B humor discriminator is trained for a "generation-evaluation-rewriting" loop, outperforming existing methods in human preference, Elo/BT scores, and semantic diversity across three datasets.

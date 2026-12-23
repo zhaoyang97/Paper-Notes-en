@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ca7bcb247ad590e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/rectifying_soft-label_entangled_bias_in_long-tailed_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/rectifying_soft-label_entangled_bias_in_long-tailed_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectifying Soft-Label Entangled Bias in Long-Tailed Dataset Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.17914](https://arxiv.org/abs/2511.17914)  
 **Code**: [Available](https://github.com/j-cyoung/ADSA_DD.git)  
 **Area**: Dataset Distillation / Long-Tailed Learning
-**Keywords**: Dataset Distillation, Long-Tailed Distribution, Soft Label Calibration, Generalization Bound, Logit Adjustment
+**Keywords**: Dataset Distillation, Long-Tailed Distribution, Soft Label Calibration, Generalization Bound, Logit Adjustment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/rectifying_soft-label_entangled_bias_in_long-tailed_dataset_distillation/](https://en.papernotes.org/NeurIPS2025/model_compression/rectifying_soft-label_entangled_bias_in_long-tailed_dataset_distillation/)  
 
 ## TL;DR
 

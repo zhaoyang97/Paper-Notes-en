@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b35840facb1d1154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Re-Align: Structured Reasoning-guided Alignment for In-Context Image Generation and Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Re-Align_Structured_Reasoning-guided_Alignment_for_In-Context_Image_Generation_and_Editing_CVPR_2026_paper.html)  
 **Code**: Project Page https://hrz2000.github.io/realign  
 **Area**: Diffusion Models / Image Generation / Multimodal VLM  
-**Keywords**: Interleaved Image-Text Generation, Structured Reasoning, Chain-of-Thought, GRPO, Reasoning-Generation Alignment
+**Keywords**: Interleaved Image-Text Generation, Structured Reasoning, Chain-of-Thought, GRPO, Reasoning-Generation Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/](https://en.papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/)  
 
 ## TL;DR
 Addressing the "misalignment" in unified multimodal models where reasoning capability fails to guide image generation, Re-Align utilizes structured In-Context Chain-of-Thought (decomposed into semantic guidance and reference association) to reduce complex interleaved tasks into text-to-image generation. By applying GRPO reinforcement learning with a CLIP similarity-based proxy reward, it achieves state-of-the-art results on OmniContext and DreamOmni2Bench among comparable models.

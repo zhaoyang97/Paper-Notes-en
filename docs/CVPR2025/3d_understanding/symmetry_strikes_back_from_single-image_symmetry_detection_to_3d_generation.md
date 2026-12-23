@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ac86dc77df3a6f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/symmetry_strikes_back_from_single-image_symmetry_detection_to_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/symmetry_strikes_back_from_single-image_symmetry_detection_to_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symmetry Strikes Back: From Single-Image Symmetry Detection to 3D Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17763](https://arxiv.org/abs/2411.17763)  
 **Code**: [https://ryanxli.github.io/reflect3d](https://ryanxli.github.io/reflect3d)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Symmetry Detection, Single-Image 3D Generation, Zero-Shot Generalization, Multi-View Diffusion, DINOv2
+**Keywords**: Symmetry Detection, Single-Image 3D Generation, Zero-Shot Generalization, Multi-View Diffusion, DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/symmetry_strikes_back_from_single-image_symmetry_detection_to_3d_generation/](https://en.papernotes.org/CVPR2025/3d_understanding/symmetry_strikes_back_from_single-image_symmetry_detection_to_3d_generation/)  
 
 ## TL;DR
 

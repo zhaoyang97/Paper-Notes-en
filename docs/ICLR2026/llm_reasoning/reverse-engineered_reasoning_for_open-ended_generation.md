@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b4cafd9ef055f68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reverse-Engineered Reasoning for Open-Ended Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aK9JneKTL8](https://openreview.net/forum?id=aK9JneKTL8)  
 **Code**: To be confirmed (DeepWriting-20K dataset and DeepWriter-8B model have been open-sourced)  
 **Area**: LLM Reasoning  
-**Keywords**: Deep Reasoning, Open-Ended Generation, Reverse-Engineered Reasoning, Perplexity Search, Chain-of-Thought Data Synthesis
+**Keywords**: Deep Reasoning, Open-Ended Generation, Reverse-Engineered Reasoning, Perplexity Search, Chain-of-Thought Data Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/](https://en.papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/)  
 
 ## TL;DR
 To address the challenge that "deep reasoning is difficult to implement in open-ended creative tasks," this paper proposes REER (Reverse-Engineered Reasoning). Instead of forward-constructing reasoning processes through Reinforcement Learning (RL) trial-and-error or distillation, it "back-deduces" implicit chains of thought (CoT) from existing high-quality answers. Using perplexity as a quality proxy and gradient-free local search, it synthesizes 20,000 deep reasoning trajectories (DeepWriting-20K). The resulting 8B model, DeepWriter, matches or exceeds GPT-4o and Claude 3.5 on writing benchmarks.

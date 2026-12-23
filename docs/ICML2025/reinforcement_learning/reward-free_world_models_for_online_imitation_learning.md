@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 70f8dc15f4b542ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/reward-free_world_models_for_online_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/reward-free_world_models_for_online_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward-free World Models for Online Imitation Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2410.14081](https://arxiv.org/abs/2410.14081)  
 **Code**: To be confirmed  
 **Area**: Imitation Learning / World Models / Model Predictive Control  
-**Keywords**: imitation learning, world model, reward-free, inverse soft-Q learning, model predictive control, latent dynamics
+**Keywords**: imitation learning, world model, reward-free, inverse soft-Q learning, model predictive control, latent dynamics  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/reward-free_world_models_for_online_imitation_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/reward-free_world_models_for_online_imitation_learning/)  
 
 ## TL;DR
 

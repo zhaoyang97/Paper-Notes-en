@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: af45dea89918da2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entailed Between the Lines: Incorporating Implication into NLI
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: af45dea89918da2e
 **Institutions**: University of Pennsylvania, Google DeepMind  
 **Area**: Others  
 **Keywords**: Implied Entailment, NLI, Pragmatic Inference, Explicit vs Implied Entailment, Four-Way NLI, INLI Dataset  
+**Web**: [https://en.papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/](https://en.papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/)  
 
 ## TL;DR
 

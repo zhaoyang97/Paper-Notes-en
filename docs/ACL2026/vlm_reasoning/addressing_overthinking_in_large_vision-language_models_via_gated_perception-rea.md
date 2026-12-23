@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 283d7c9ff857e589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/addressing_overthinking_in_large_vision-language_models_via_gated_perception-rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/addressing_overthinking_in_large_vision-language_models_via_gated_perception-rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Overthinking in Large Vision-Language Models via Gated Perception-Reasoning Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.04442](https://arxiv.org/abs/2601.04442)  
 **Code**: None  
 **Area**: Multimodal VLM / Adaptive Computation  
-**Keywords**: Overthinking, Perception-Reasoning Separation, Meta-Reasoning Controller, Adaptive Computation, Multi-Objective Reinforcement Learning
+**Keywords**: Overthinking, Perception-Reasoning Separation, Meta-Reasoning Controller, Adaptive Computation, Multi-Objective Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/addressing_overthinking_in_large_vision-language_models_via_gated_perception-rea/](https://en.papernotes.org/ACL2026/vlm_reasoning/addressing_overthinking_in_large_vision-language_models_via_gated_perception-rea/)  
 
 ## TL;DR
 

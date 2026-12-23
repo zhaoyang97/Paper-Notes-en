@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dec269d100f2fdb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/genm3_generative_pretrained_multi-path_motion_model_for_text_conditional_human_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/genm3_generative_pretrained_multi-path_motion_model_for_text_conditional_human_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenM3: Generative Pretrained Multi-path Motion Model for Text Conditional Human Motion Generation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.14919](https://arxiv.org/abs/2503.14919)  
 **Code**: N/A  
 **Area**: Human Understanding  
-**Keywords**: human motion generation, VQ-VAE, multi-path Transformer, large-scale dataset, text-conditional generation
+**Keywords**: human motion generation, VQ-VAE, multi-path Transformer, large-scale dataset, text-conditional generation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/genm3_generative_pretrained_multi-path_motion_model_for_text_conditional_human_m/](https://en.papernotes.org/ICCV2025/human_understanding/genm3_generative_pretrained_multi-path_motion_model_for_text_conditional_human_m/)  
 
 ## TL;DR
 

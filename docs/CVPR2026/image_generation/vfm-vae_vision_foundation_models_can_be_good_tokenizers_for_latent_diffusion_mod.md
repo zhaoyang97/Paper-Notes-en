@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5bbc9fc4cbfcd911
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # VFM-VAE: Vision Foundation Models Can Be Good Tokenizers for Latent Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5bbc9fc4cbfcd911
 **Code**: None  
 **Area**: Diffusion Models / Vision Tokenizer / Representation Learning  
 **Keywords**: Vision Foundation Models, Latent Diffusion, VAE Tokenizer, Representation Alignment, Frozen Encoder  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/](https://en.papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/)  
 
 ## TL;DR
 A frozen Vision Foundation Model (VFM, such as SigLIP2-Large) is directly utilized as the VAE encoder for Latent Diffusion Models (LDMs), paired with a dedicated multi-scale decoder to reconstruct semantic features into realistic images. This approach bypasses the representation degradation caused by "distillation alignment." Consequently, on ImageNet $256 \times 256$, it achieves a gFID (without CFG) of 2.22 in only 80 epochs (approximately $10\times$ faster than previous tokenizers) and further reaches 1.62 at 640 epochs.

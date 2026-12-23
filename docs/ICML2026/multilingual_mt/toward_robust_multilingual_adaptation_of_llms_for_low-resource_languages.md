@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e59e2fd9c4a86485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Robust Multilingual Adaptation of LLMs for Low-Resource Languages
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.14466](https://arxiv.org/abs/2510.14466)  
 **Code**: The paper promises to open-source; the repository is currently pending release.  
 **Area**: Multilingual Machine Translation / Cross-lingual Retrieval and Reasoning  
-**Keywords**: Low-resource languages, Cross-lingual alignment, Anchored representation, Translation noise, LLM adaptation
+**Keywords**: Low-resource languages, Cross-lingual alignment, Anchored representation, Translation noise, LLM adaptation  
+**Web**: [https://en.papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/](https://en.papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/)  
 
 ## TL;DR
 LiRA inserts a lightweight fine-tuning module featuring "anchoring + consistency regularization" between a frozen multilingual encoder and an English LLM. It constrains the sentence vectors of low-resource languages into a shared English semantic space through two theoretically controllable quantities: $\epsilon_1$ (anchoring error) and $\epsilon_2$ (translation KL distance), achieving stable improvements across retrieval, ranking, and reasoning tasks.

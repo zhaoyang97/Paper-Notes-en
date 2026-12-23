@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e95d0a1973f62ab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e95d0a1973f62ab8
 **Code**: https://github.com/f1shungry/SAGA  
 **Area**: Graph Learning / Multi-view Graph Domain Adaptation  
 **Keywords**: Multi-view Graph Learning, Graph Domain Adaptation, Structural Alignment, Dynamic Neighborhood Selection, Node Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/](https://en.papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/)  
 
 ## TL;DR
 SAGA addresses unsupervised graph domain adaptation on multi-relational graphs by proposing Structural Aggregation Distance to dynamically select the most transferable combination of views and neighborhood orders during training. This combination guides cross-view and cross-domain alignment, significantly outperforming existing GDA methods on ACM and MAG multi-view graph node classification tasks.

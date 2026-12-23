@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 77e7f1f21dce4ca2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Majority Voting: LLM Aggregation by Leveraging Higher-Order Information
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 77e7f1f21dce4ca2
 **Code**: None  
 **Area**: LLM Agent  
 **Keywords**: LLM aggregation, multi-agent reasoning, information aggregation, Bayesian optimality, unsupervised labeling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/](https://en.papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/)  
 
 ## TL;DR
 

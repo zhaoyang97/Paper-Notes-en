@@ -14,6 +14,9 @@ date: 2026-11-30
 content_hash: 7c2a1e948d3b5f60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/sdflow_similarity-driven_flow_matching_for_time_series_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/sdflow_similarity-driven_flow_matching_for_time_series_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDFlow: Similarity-Driven Flow Matching for Time Series Generation
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 7c2a1e948d3b5f60
 **Code**: [https://github.com/William-Liwei/SDFlow](https://github.com/William-Liwei/SDFlow)  
 **Area**: Time Series  
 **Keywords**: Time Series Generation, Flow Matching, Vector Quantization, Low-Rank Manifold, Non-Autoregressive Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/sdflow_similarity-driven_flow_matching_for_time_series_generation/](https://en.papernotes.org/NeurIPS2026/time_series/sdflow_similarity-driven_flow_matching_for_time_series_generation/)  
 
 ## TL;DR
 

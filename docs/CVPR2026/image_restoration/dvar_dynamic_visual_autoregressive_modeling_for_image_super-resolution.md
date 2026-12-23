@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08ea12f788a02c92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # DVAR: Dynamic Visual Autoregressive Modeling for Image Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html)  
 **Code**: https://github.com/YuZheng9/DVAR  
 **Area**: Image Restoration / Super-Resolution / Visual Autoregressive  
-**Keywords**: Visual Autoregressive (VAR), Real-World Image Super-Resolution (Real-ISR), Resolution-Agnostic, next-scale prediction, exposure bias
+**Keywords**: Visual Autoregressive (VAR), Real-World Image Super-Resolution (Real-ISR), Resolution-Agnostic, next-scale prediction, exposure bias  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/](https://en.papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/)  
 
 ## TL;DR
 DVAR liberates visual autoregressive (VAR) super-resolution models from the rigid design of "one resolution, one set of weights." It replaces the fixed 1×1 starting point and absolute scale tables with a **canonical scaling dynamic of relative proportions + a dynamic starting token derived from the LQ image**. Additionally, it incorporates a nearly zero-overhead **dynamic sampling scheduler** to alleviate the training-inference mismatch. This allows a single model to process inputs of arbitrary resolutions and achieve state-of-the-art (SOTA) perceptual quality on real-world super-resolution.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 27632b421920b29c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/sa-occ_satellite-assisted_3d_occupancy_prediction_in_real_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/sa-occ_satellite-assisted_3d_occupancy_prediction_in_real_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # SA-Occ: Satellite-Assisted 3D Occupancy Prediction in Real World
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16399](https://arxiv.org/abs/2503.16399)  
 **Code**: [https://github.com/chenchen235/SA-Occ](https://github.com/chenchen235/SA-Occ)  
 **Area**: Autonomous Driving
-**Keywords**: 3D occupancy prediction, satellite imagery, cross-view fusion, autonomous driving, multi-sensor fusion
+**Keywords**: 3D occupancy prediction, satellite imagery, cross-view fusion, autonomous driving, multi-sensor fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/sa-occ_satellite-assisted_3d_occupancy_prediction_in_real_world/](https://en.papernotes.org/ICCV2025/autonomous_driving/sa-occ_satellite-assisted_3d_occupancy_prediction_in_real_world/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93bd754fab0a591d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/draft_and_refine_with_visual_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/draft_and_refine_with_visual_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Draft and Refine with Visual Experts
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.11005](https://arxiv.org/abs/2511.11005)  
 **Code**: [GitHub](https://github.com/SungheonJeong/DnR)  
 **Area**: Interpretability  
-**Keywords**: Visual Utilization Quantification, Agent Framework, Hallucination Mitigation, Visual Expert Collaboration, Training-free
+**Keywords**: Visual Utilization Quantification, Agent Framework, Hallucination Mitigation, Visual Expert Collaboration, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/draft_and_refine_with_visual_experts/](https://en.papernotes.org/CVPR2026/interpretability/draft_and_refine_with_visual_experts/)  
 
 ## TL;DR
 

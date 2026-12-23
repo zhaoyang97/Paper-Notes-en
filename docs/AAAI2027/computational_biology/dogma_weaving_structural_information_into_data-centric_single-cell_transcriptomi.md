@@ -12,6 +12,9 @@ tags:
 content_hash: cd3e1bbc3d3b9186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOGMA: Weaving Structural Information into Data-centric Single-cell Transcriptomics Analysis
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: cd3e1bbc3d3b9186
 **Code**: [https://github.com/starrynight517/DOGMA](https://github.com/starrynight517/DOGMA)  
 **Area**: Computational Biology  
 **Keywords**: single-cell transcriptomics, cell graphs, Gene Ontology, zero-shot grouping, posterior uncertainty  
+**Web**: [https://en.papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/](https://en.papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/)  
 
 This note draws on the main text and appendix of arXiv:2602.01839v3. That version is headed *DOGMA: Weaving Graph Topology into Data-centric Single-cell Transcriptomics Analysis*; this page retains the catalog title.
 

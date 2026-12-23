@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bde369b0cb5fce8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/) for clean math rendering, diagrams, and cross-venue search.
+
 # IntroStyle: Training-Free Introspective Style Attribution using Diffusion Features
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.14432](https://arxiv.org/abs/2412.14432)  
 **Code**: [GitHub](https://anandk27.github.io/IntroStyle)  
 **Area**: Image Generation / Style Attribution
-**Keywords**: Style attribution, diffusion model features, training-free, Wasserstein distance, copyright protection, style retrieval
+**Keywords**: Style attribution, diffusion model features, training-free, Wasserstein distance, copyright protection, style retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/](https://en.papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/)  
 
 ## TL;DR
 

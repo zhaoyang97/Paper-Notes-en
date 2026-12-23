@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a54690eb335f386
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does AI Reviewer See the Full Picture? Attacking and Defending Multimodal Peer Review
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12716](https://arxiv.org/abs/2606.12716)  
 **Code**: TBD  
 **Area**: Multimodal VLM / AI Security  
-**Keywords**: AI Peer Review, Multimodal Adversarial Attack, Prompt Injection, Score Inflation, Embedding Retrieval Defense
+**Keywords**: AI Peer Review, Multimodal Adversarial Attack, Prompt Injection, Score Inflation, Embedding Retrieval Defense  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/](https://en.papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/)  
 
 ## TL;DR
 As conferences such as AAAI, ICML, and NeurIPS officially incorporate AI-generated reviews into the preliminary review process, this paper presents PaperGuard—the first benchmark to systematically evaluate the vulnerability of multimodal AI reviewers under adversarial manipulation. It unifies black-box prompt injection with white-box gradient attacks (Text GCG; Image PGD/APGD/CW), demonstrating that text-only protection is insufficient (image attacks can inflate scores by $+14$ points), and proposes a lightweight chunk-level embedding retrieval defense (95% accuracy, zero false positives).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f1f167587eadaf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRAFT-LoRA: Content-Style Personalization via Rank-Constrained Adaptation and Training-Free Fusion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8f1f167587eadaf4
 **Code**: https://github.com/Skylanding/CraftLoRA (Available)  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: LoRA Fusion, Content-Style Decoupling, Personalized Generation, Classifier-Free Guidance, Low-Rank Constraint  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/](https://en.papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/)  
 
 ## TL;DR
 CRAFT-LoRA employs a triad of "rank-constrained backbone fine-tuning (to create a decoupling-friendly initialization) + expert encoder branch routing (assigning content/style LoRAs to disjoint layers via prompt tokens) + temporal asymmetric CFG (stabilizing training-free fusion during inference)." This allows independently trained content and style LoRAs to combine cleanly, achieving SOTA in content similarity, style similarity, and overall GPT-4o scores.

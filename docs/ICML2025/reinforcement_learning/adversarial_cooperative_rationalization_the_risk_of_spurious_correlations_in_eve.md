@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbe170d5af56291d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/adversarial_cooperative_rationalization_the_risk_of_spurious_correlations_in_eve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/adversarial_cooperative_rationalization_the_risk_of_spurious_correlations_in_eve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Cooperative Rationalization: The Risk of Spurious Correlations in Even Clean Datasets
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.02118](https://arxiv.org/abs/2505.02118)  
 **Code**: [https://github.com/jugechengzi/Rationalization-A2I](https://github.com/jugechengzi/Rationalization-A2I)  
 **Area**: Reinforcement Learning/Explainability  
-**Keywords**: Self-explaining models, Rationalization, Spurious correlations, Adversarial attack, Sampling bias
+**Keywords**: Self-explaining models, Rationalization, Spurious correlations, Adversarial attack, Sampling bias  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/adversarial_cooperative_rationalization_the_risk_of_spurious_correlations_in_eve/](https://en.papernotes.org/ICML2025/reinforcement_learning/adversarial_cooperative_rationalization_the_risk_of_spurious_correlations_in_eve/)  
 
 ## TL;DR
 Reveals a hidden flaw in the cooperative rationalization framework (RNP)—even on clean datasets, the generator's sampling bias introduces spurious correlations between rationales and labels. An adversarial detection and instruction intervention method is proposed, significantly outperforming existing methods on text and graph classification.

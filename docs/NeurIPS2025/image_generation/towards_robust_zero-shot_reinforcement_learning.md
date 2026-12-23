@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cf581b409e8a98e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/towards_robust_zero-shot_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/towards_robust_zero-shot_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Zero-Shot Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15382](https://arxiv.org/abs/2510.15382)  
 **Code**: [GitHub](https://github.com/Whiterrrrr/BREEZE)  
 **Area**: Image Generation
-**Keywords**: Zero-shot reinforcement learning, Forward-Backward representation, behavior regularization, diffusion policy, attention architecture
+**Keywords**: Zero-shot reinforcement learning, Forward-Backward representation, behavior regularization, diffusion policy, attention architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/towards_robust_zero-shot_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/image_generation/towards_robust_zero-shot_reinforcement_learning/)  
 
 ## TL;DR
 

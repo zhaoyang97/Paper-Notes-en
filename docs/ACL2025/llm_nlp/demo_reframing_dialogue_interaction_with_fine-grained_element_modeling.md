@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 990954e1c7e8fb04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/demo_reframing_dialogue_interaction_with_fine-grained_element_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/demo_reframing_dialogue_interaction_with_fine-grained_element_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEMO: Reframing Dialogue Interaction with Fine-grained Element Modeling
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.04905](https://arxiv.org/abs/2412.04905)  
 **Code**: [GitHub](https://github.com/MozerWang/DEMO)  
 **Area**: LLM (Other)  
-**Keywords**: Dialogue Element Modeling, Element Awareness, Dialogue Interaction, Benchmark, Imitation Learning
+**Keywords**: Dialogue Element Modeling, Element Awareness, Dialogue Interaction, Benchmark, Imitation Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/demo_reframing_dialogue_interaction_with_fine-grained_element_modeling/](https://en.papernotes.org/ACL2025/llm_nlp/demo_reframing_dialogue_interaction_with_fine-grained_element_modeling/)  
 
 ## TL;DR
 

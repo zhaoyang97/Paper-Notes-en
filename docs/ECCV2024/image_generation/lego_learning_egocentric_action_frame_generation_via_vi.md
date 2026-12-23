@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 762ba22682e9e65d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEGO: Learning EGOcentric Action Frame Generation via Visual Instruction Tuning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.03849](https://arxiv.org/abs/2312.03849)  
 **Code**: [https://bolinlai.github.io/Lego_EgoActGen/](https://bolinlai.github.io/Lego_EgoActGen/)  
 **Area**: Multimodal VLM  
-**Keywords**: Egocentric Perspective, Action Frame Generation, Visual Instruction Tuning, Diffusion Model, VLLM
+**Keywords**: Egocentric Perspective, Action Frame Generation, Visual Instruction Tuning, Diffusion Model, VLLM  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 91dd5dbc4b1d6e1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dig_differential_grounding_for_enhancing_fine-grained_perception_in_multimodal_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dig_differential_grounding_for_enhancing_fine-grained_perception_in_multimodal_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiG: Differential Grounding for Enhancing Fine-Grained Perception in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 91dd5dbc4b1d6e1d
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
 **Keywords**: Fine-grained perception, differential grounding, proxy task, reinforcement learning GRPO, curriculum learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dig_differential_grounding_for_enhancing_fine-grained_perception_in_multimodal_l/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dig_differential_grounding_for_enhancing_fine-grained_perception_in_multimodal_l/)  
 
 ## TL;DR
 This paper proposes **Differential Grounding (DiG)** as a proxy task—giving the model two highly similar images and requiring it to localize all differences using bounding boxes without knowing the total count. Combined with Blender-automated data generation, GRPO reinforcement learning, and curriculum learning, the fine-grained visual perception of Qwen3-VL is significantly enhanced and successfully transfers to downstream grounding tasks like RefCOCO and general multimodal benchmarks.

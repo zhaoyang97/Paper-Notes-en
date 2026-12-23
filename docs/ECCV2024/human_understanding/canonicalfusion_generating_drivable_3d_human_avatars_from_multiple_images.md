@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37d03c1e0dbc33b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # CanonicalFusion: Generating Drivable 3D Human Avatars from Multiple Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.04345](https://arxiv.org/abs/2407.04345)  
 **Code**: [Available](https://github.com/jsshin98/CanonicalFusion)  
 **Area**: Human Understanding  
-**Keywords**: Drivable 3D Human, Canonical Space Fusion, Forward Skinning, Differentiable Rendering, LBS Weight Compression
+**Keywords**: Drivable 3D Human, Canonical Space Fusion, Forward Skinning, Differentiable Rendering, LBS Weight Compression  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/](https://en.papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0e99be5a46c135c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/generative_gaussian_splatting_for_unbounded_3d_city_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/generative_gaussian_splatting_for_unbounded_3d_city_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Gaussian Splatting for Unbounded 3D City Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.06526](https://arxiv.org/abs/2406.06526)  
 **Code**: [https://haozhexie.com/project/gaussian-city](https://haozhexie.com/project/gaussian-city)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Gaussian Splatting, unbounded city generation, BEV-Point representation, efficient rendering, scene synthesis
+**Keywords**: 3D Gaussian Splatting, unbounded city generation, BEV-Point representation, efficient rendering, scene synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/generative_gaussian_splatting_for_unbounded_3d_city_generation/](https://en.papernotes.org/CVPR2025/autonomous_driving/generative_gaussian_splatting_for_unbounded_3d_city_generation/)  
 
 ## TL;DR
 

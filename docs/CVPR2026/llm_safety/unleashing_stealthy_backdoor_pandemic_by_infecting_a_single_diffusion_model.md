@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2acc025280fbfb5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Stealthy Backdoor Pandemic by Infecting a Single Diffusion Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Al_Nahian_Unleashing_Stealthy_Backdoor_Pandemic_by_Infecting_a_Single_Diffusion_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/ML-Security-Research-LAB/Eidolon  
 **Area**: Safety  
-**Keywords**: Backdoor Attack, Diffusion Model, Data Augmentation, Contagious Backdoor, Trigger Optimization
+**Keywords**: Backdoor Attack, Diffusion Model, Data Augmentation, Contagious Backdoor, Trigger Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/](https://en.papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/)  
 
 ## TL;DR
 The authors propose Eidolon: by implanting a backdoor into a single text-to-image diffusion model (DM) once, the generated "synthetic training data" inherently carries triggers and is mislabeled into a target class. Any downstream classifier trained using these augmented data becomes "passively infected" (ASR generally 95–100%), achieving a "poison once, propagate infinitely" backdoor pandemic for the first time.

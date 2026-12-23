@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f422e4671cb00d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResiliBench: Evaluating Agentic Workflow Adaptation in Stochastic Environments
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KTZ56LG7jZ](https://openreview.net/forum?id=KTZ56LG7jZ)  
 **Code**: https://github.com/Archer222arc/ResiliBench  
 **Area**: Agent / LLM Evaluation  
-**Keywords**: Agentic Workflow, Tool Calling, Robustness Evaluation, MDP Optimal Workflow, Stochastic Environments
+**Keywords**: Agentic Workflow, Tool Calling, Robustness Evaluation, MDP Optimal Workflow, Stochastic Environments  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/](https://en.papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/)  
 
 ## TL;DR
 ResiliBench treats two types of real-world deployment uncertainties—"probabilistic tool failure" and "flaws in user-provided workflow instructions"—as the primary evaluation targets. Using a tool library of 30 APIs, it automatically generates 5040 tasks, each paired with an MDP-derived optimal workflow and seven types of systematically perturbed flawed workflows, to quantify LLMs' error correction and replanning capabilities in stochastic environments.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72e2cc664598f389
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/dmap_a_distribution_map_for_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/dmap_a_distribution_map_for_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # DMAP: A Distribution Map for Text
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11871](https://arxiv.org/abs/2602.11871)  
 **Code**: [https://github.com/Featurespace/dmap](https://github.com/Featurespace/dmap)  
 **Area**: AIGC Detection  
-**Keywords**: Text Distribution Map, Machine Text Detection, Statistical Testing, Token Probabilities, Language Model Analysis
+**Keywords**: Text Distribution Map, Machine Text Detection, Statistical Testing, Token Probabilities, Language Model Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/dmap_a_distribution_map_for_text/](https://en.papernotes.org/ICLR2026/aigc_detection/dmap_a_distribution_map_for_text/)  
 
 ## TL;DR
 

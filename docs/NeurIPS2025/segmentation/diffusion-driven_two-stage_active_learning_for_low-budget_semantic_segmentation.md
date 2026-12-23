@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e894bbb4edd7a92d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/diffusion-driven_two-stage_active_learning_for_low-budget_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/diffusion-driven_two-stage_active_learning_for_low-budget_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-Driven Two-Stage Active Learning for Low-Budget Semantic Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22229](https://arxiv.org/abs/2510.22229)  
 **Code**: [Available](https://github.com/jn-kim/two-stage-edald)  
 **Area**: Semantic Segmentation / Active Learning
-**Keywords**: Active Learning, Semantic Segmentation, Diffusion Models, Uncertainty Sampling, Low-Budget Annotation
+**Keywords**: Active Learning, Semantic Segmentation, Diffusion Models, Uncertainty Sampling, Low-Budget Annotation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/diffusion-driven_two-stage_active_learning_for_low-budget_semantic_segmentation/](https://en.papernotes.org/NeurIPS2025/segmentation/diffusion-driven_two-stage_active_learning_for_low-budget_semantic_segmentation/)  
 
 ## TL;DR
 

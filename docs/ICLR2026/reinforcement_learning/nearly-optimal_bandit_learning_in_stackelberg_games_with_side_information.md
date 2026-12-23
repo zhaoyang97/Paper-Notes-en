@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a9b7f403b8169e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nearly-Optimal Bandit Learning in Stackelberg Games with Side Information
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.00204](https://arxiv.org/abs/2502.00204)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Stackelberg games, Online learning, Contextual bandits, Side information, Regret bound
+**Keywords**: Stackelberg games, Online learning, Contextual bandits, Side information, Regret bound  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information/](https://en.papernotes.org/ICLR2026/reinforcement_learning/nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information/)  
 
 ## TL;DR
 

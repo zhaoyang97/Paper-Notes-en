@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 50eddba9ecd9c00a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/unifying_masked_diffusion_models_with_various_generation_orders_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/unifying_masked_diffusion_models_with_various_generation_orders_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Masked Diffusion Models with Diverse Generation Orders
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02112](https://arxiv.org/abs/2602.02112)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Text Generation / Language Modeling  
-**Keywords**: Masked Diffusion Models, Generation Order, Velocity Field, Joint Learning
+**Keywords**: Masked Diffusion Models, Generation Order, Velocity Field, Joint Learning  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/unifying_masked_diffusion_models_with_various_generation_orders_and_beyond/](https://en.papernotes.org/ICML2026/image_generation/unifying_masked_diffusion_models_with_various_generation_orders_and_beyond/)  
 
 ## TL;DR
 This paper proposes a unified framework OeMDM and its learnable version LoMDM—unifying random masking, autoregressive, and block diffusion models under a single NELBO by explicitly modeling "velocity" (generation priority), enabling joint learning of generation order and the diffusion backbone from scratch.

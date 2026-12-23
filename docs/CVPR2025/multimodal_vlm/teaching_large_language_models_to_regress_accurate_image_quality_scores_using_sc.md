@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c20929ad2b929c5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching Large Language Models to Regress Accurate Image Quality Scores Using Score Distribution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.11561](https://arxiv.org/abs/2501.11561)  
 **Code**: [https://depictqa.github.io/deqa-score/](https://depictqa.github.io/deqa-score/)  
 **Area**: Multimodal VLM  
-**Keywords**: Image Quality Assessment, MLLM, Score Regression, Distribution Discretization, Soft Label, Multi-dataset Joint Training
+**Keywords**: Image Quality Assessment, MLLM, Score Regression, Distribution Discretization, Soft Label, Multi-dataset Joint Training  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/](https://en.papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/)  
 
 ## TL;DR
 Proposes DeQA-Score, which discretizes the Gaussian distribution of quality scores into soft labels (replacing Q-Align's one-hot labels), significantly reducing discretization information loss (by 10-35 times). It introduces a fidelity loss based on the Thurstone model to achieve joint training on multiple IQA datasets, comprehensively outperforming baseline models on score regression tasks.

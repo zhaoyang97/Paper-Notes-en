@@ -9,12 +9,16 @@ date: 2026-05-08
 content_hash: a5f7ab2d8ee849a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/timestep-aware_diffusion_model_for_extreme_image_rescaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/timestep-aware_diffusion_model_for_extreme_image_rescaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Timestep-Aware Diffusion Model for Extreme Image Rescaling
 
 > **Conference**: ICCV 2025
 > **arXiv**: [2408.09151](https://arxiv.org/abs/2408.09151)
 > **Area**: Image Generation
-> **Keywords**: image rescaling, timestep alignment, diffusion model, decoupled feature rescaling, extreme downscaling
+> **Keywords**: image rescaling, timestep alignment, diffusion model, decoupled feature rescaling, extreme downscaling  
+> **Web**: [https://en.papernotes.org/ICCV2025/image_generation/timestep-aware_diffusion_model_for_extreme_image_rescaling/](https://en.papernotes.org/ICCV2025/image_generation/timestep-aware_diffusion_model_for_extreme_image_rescaling/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 48c1cadf5eae1071
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/hyperbolic_busemann_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/hyperbolic_busemann_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Busemann Neural Networks
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 48c1cadf5eae1071
 **Code**: [Available](https://github.com/GitZH-Chen/HBNN)  
 **Area**: Computational Biology  
 **Keywords**: Hyperbolic Neural Networks, Busemann functions, Hyperbolic classification, Fully connected layers, Manifold learning  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/hyperbolic_busemann_neural_networks/](https://en.papernotes.org/CVPR2026/computational_biology/hyperbolic_busemann_neural_networks/)  
 
 ## TL;DR
 

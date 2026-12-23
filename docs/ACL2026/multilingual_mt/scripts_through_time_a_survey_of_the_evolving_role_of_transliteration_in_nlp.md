@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 019dd862b6ebffc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/scripts_through_time_a_survey_of_the_evolving_role_of_transliteration_in_nlp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/scripts_through_time_a_survey_of_the_evolving_role_of_transliteration_in_nlp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scripts Through Time: A Survey of the Evolving Role of Transliteration in NLP
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18722](https://arxiv.org/abs/2604.18722)  
 **Code**: None  
 **Area**: Recommender Systems  
-**Keywords**: Transliteration, Cross-script transfer, Romanization, Script barriers, Multilingual language models
+**Keywords**: Transliteration, Cross-script transfer, Romanization, Script barriers, Multilingual language models  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/scripts_through_time_a_survey_of_the_evolving_role_of_transliteration_in_nlp/](https://en.papernotes.org/ACL2026/multilingual_mt/scripts_through_time_a_survey_of_the_evolving_role_of_transliteration_in_nlp/)  
 
 ## TL;DR
 

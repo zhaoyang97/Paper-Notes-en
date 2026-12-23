@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 064b35d879ab4845
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/abra_teleporting_fine-tuned_knowledge_across_domains_for_open-vocabulary_object_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/abra_teleporting_fine-tuned_knowledge_across_domains_for_open-vocabulary_object_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ABRA: Teleporting Fine-Tuned Knowledge Across Domains for Open-Vocabulary Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12409](https://arxiv.org/abs/2603.12409)  
 **Code**: To be released (declared open source upon acceptance)  
 **Area**: Object Detection / Open-Vocabulary Detection / Domain Adaptation  
-**Keywords**: Open-Vocabulary Detection, Domain Adaptation, Weight-Space Transmission, SVD Decomposition, Parameter-Efficient Fine-Tuning
+**Keywords**: Open-Vocabulary Detection, Domain Adaptation, Weight-Space Transmission, SVD Decomposition, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/abra_teleporting_fine-tuned_knowledge_across_domains_for_open-vocabulary_object_/](https://en.papernotes.org/CVPR2025/object_detection/abra_teleporting_fine-tuned_knowledge_across_domains_for_open-vocabulary_object_/)  
 
 ## TL;DR
 

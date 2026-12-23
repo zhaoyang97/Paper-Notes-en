@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c6a7b7c34da00a3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Supervised Multi-task Framework for Joint cryo-ET Restoration Enabled by Generative Physical Simulation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c6a7b7c34da00a3b
 **Code**: https://github.com/ZhidongYang/CryoDeRec  
 **Area**: Medical Imaging / Image Restoration  
 **Keywords**: cryo-electron tomography, denoising, missing wedge restoration, multi-task learning, physical simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/](https://en.papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/)  
 
 ## TL;DR
 cryoDeRec utilizes a "generative noise modeling + physical imaging simulation" pipeline to generate paired tomograms consisting of "noisy inputs $\leftrightarrow$ clean GT." This transforms cryo-ET denoising and missing wedge restoration, which previously relied on self-supervised methods, into **fully supervised multi-task training**. A single U-Net performs both tasks simultaneously, outperforming Topaz-Denoise / SC-Net / IsoNet across four real and two simulated datasets.

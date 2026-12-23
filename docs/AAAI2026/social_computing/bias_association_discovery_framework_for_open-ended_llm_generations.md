@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24970b4a93a8731e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/social_computing/bias_association_discovery_framework_for_open-ended_llm_generations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/social_computing/bias_association_discovery_framework_for_open-ended_llm_generations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias Association Discovery Framework for Open-Ended LLM Generations
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01412](https://arxiv.org/abs/2508.01412)  
 **Code**: [GitHub](https://github.com/JP-25/Discover-Open-Ended-Generation)  
 **Area**: Human Understanding / LLM Bias Evaluation
-**Keywords**: Social Bias, LLM Generation, Bias Association Discovery, Open-Ended Generation, Demographic Identity
+**Keywords**: Social Bias, LLM Generation, Bias Association Discovery, Open-Ended Generation, Demographic Identity  
+**Web**: [https://en.papernotes.org/AAAI2026/social_computing/bias_association_discovery_framework_for_open-ended_llm_generations/](https://en.papernotes.org/AAAI2026/social_computing/bias_association_discovery_framework_for_open-ended_llm_generations/)  
 
 ## TL;DR
 

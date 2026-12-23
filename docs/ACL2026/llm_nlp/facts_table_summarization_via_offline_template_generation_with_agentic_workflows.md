@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6035926baa182e37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/facts_table_summarization_via_offline_template_generation_with_agentic_workflows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/facts_table_summarization_via_offline_template_generation_with_agentic_workflows/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACTS: Table Summarization via Offline Template Generation with Agentic Workflows
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.13920](https://arxiv.org/abs/2510.13920)  
 **Code**: [GitHub](https://github.com/BorealisAI/FACTS)  
 **Area**: LLM (Other)  
-**Keywords**: Table Summarization, Offline Template, Agentic Workflow, SQL Generation, Privacy Compliance
+**Keywords**: Table Summarization, Offline Template, Agentic Workflow, SQL Generation, Privacy Compliance  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/facts_table_summarization_via_offline_template_generation_with_agentic_workflows/](https://en.papernotes.org/ACL2026/llm_nlp/facts_table_summarization_via_offline_template_generation_with_agentic_workflows/)  
 
 ## TL;DR
 

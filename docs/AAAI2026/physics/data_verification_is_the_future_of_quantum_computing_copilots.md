@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f2cb4410149314c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Verification is the Future of Quantum Computing Copilots
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.04072](https://arxiv.org/abs/2602.04072)  
 **Code**: None  
 **Area**: Quantum Computing / AI4Science
-**Keywords**: quantum circuit optimization, LLM hallucination, formal verification, data quality, verification-first architecture
+**Keywords**: quantum circuit optimization, LLM hallucination, formal verification, data quality, verification-first architecture  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/](https://en.papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/)  
 
 ## TL;DR
 This position paper argues that data verification must be elevated from a post-hoc filtering step to a foundational architectural principle in quantum computing AI copilots. Three positions are advanced: (1) verified data is a minimum requirement; (2) prior constraints outperform posterior filtering; (3) scientific domains governed by physical laws require verification-aware architectures. Experiments demonstrate that LLMs trained without verified data achieve at most 79% accuracy on circuit optimization tasks.

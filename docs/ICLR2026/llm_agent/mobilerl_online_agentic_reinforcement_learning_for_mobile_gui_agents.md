@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: c0715a8a1a4dde52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: c0715a8a1a4dde52
 **Code**: [https://github.com/THUDM/MobileRL](https://github.com/THUDM/MobileRL)  
 **Area**: LLM Agent / Mobile GUI Agent / Agentic Reinforcement Learning  
 **Keywords**: GUI Agent, Agentic RL, GRPO, Difficulty Adaptation, Experience Replay, Curriculum Filtering, Reward Reshaping  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/](https://en.papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/)  
 
 ## TL;DR
 MobileRL introduces an online agentic RL framework for mobile GUI agents using "two-stage reasoning SFT warm-up + Adaptive GRPO (AdaGRPO)". By combining positive sample replay, failure curriculum filtering, and shortest path rewards, the framework stabilizes multi-step training under sparse rewards. It achieves state-of-the-art (SOTA) results, with a 9B model reaching a 80.2% success rate on AndroidWorld and 53.6% on AndroidLab.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 38d75b050d4c1119
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Federated Training of Diffusion Models with Privacy Guarantees
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Federated Learning, Diffusion Models, Differential Privacy, Personalization, Privacy Attack Defense
+**Keywords**: Federated Learning, Diffusion Models, Differential Privacy, Personalization, Privacy Attack Defense  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/](https://en.papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/)  
 
 ## TL;DR
 PFDM decomposes the reverse denoising process of diffusion models into two components: a "client-private denoiser + server-shared denoiser." Clients only upload data that has been clipped and subjected to forward noise, providing formal Local Differential Privacy (LDP) guarantees for each data point. The shared model only observes noised data and cannot reproduce any client samples in isolation, while collaboration significantly enhances generation quality for minority or underrepresented classes.

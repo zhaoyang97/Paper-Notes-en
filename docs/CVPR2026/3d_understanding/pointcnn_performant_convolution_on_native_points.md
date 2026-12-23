@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6157395a73054106
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointCNN++: Performant Convolution on Native Points
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PointCNN_Performant_Convolution_on_Native_Points_CVPR_2026_paper.html)  
 **Code**: https://github.com/ant-research/pointelligence  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Convolution, Sparse Convolution, GPU Operator, Point Cloud Registration, Semantic Segmentation
+**Keywords**: Point Cloud Convolution, Sparse Convolution, GPU Operator, Point Cloud Registration, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/](https://en.papernotes.org/CVPR2026/3d_understanding/pointcnn_performant_convolution_on_native_points/)  
 
 ## TL;DR
 PointCNN++ generalizes sparse convolution from "voxels" to "native points"—convolution centers reside directly on high-precision original coordinates, neighborhoods are searched in continuous space, and local adaptive voxelization is applied only as the final step to pair kernels. By abstracting computation as an MVMR (Matrix-Vector Multiplication and Reduction) problem with handwritten GPU kernels, it achieves zero additional memory consumption. This allows it to surpass voxel-based methods in efficiency and memory savings while maintaining geometric precision, achieving SOTA in point cloud registration (99.8% Recall on KITTI) and semantic segmentation (78.2% mIoU on nuScenes) as a plug-and-play backbone.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e0510654ebed009
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/calibrating_verbalized_confidence_with_self-generated_distractors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/calibrating_verbalized_confidence_with_self-generated_distractors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrating Verbalized Confidence with Self-Generated Distractors
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25532](https://arxiv.org/abs/2509.25532)  
 **Code**: [victorwang37/dinco](https://github.com/victorwang37/dinco)  
 **Area**: AIGC Detection  
-**Keywords**: Confidence Calibration, Verbalized Probability, Distractor Generation, NLI Reweighting, Generation-Verification Consistency
+**Keywords**: Confidence Calibration, Verbalized Probability, Distractor Generation, NLI Reweighting, Generation-Verification Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/calibrating_verbalized_confidence_with_self-generated_distractors/](https://en.papernotes.org/ICLR2026/aigc_detection/calibrating_verbalized_confidence_with_self-generated_distractors/)  
 
 ## TL;DR
 

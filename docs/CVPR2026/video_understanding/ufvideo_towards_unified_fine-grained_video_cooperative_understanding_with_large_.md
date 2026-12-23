@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8dcedc715f4fb66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/) for clean math rendering, diagrams, and cross-venue search.
+
 # UFVideo: Towards Unified Fine-Grained Video Cooperative Understanding with Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.11336](https://arxiv.org/abs/2512.11336)  
 **Code**: [https://github.com/Heven-Pan/UFVideo](https://github.com/Heven-Pan/UFVideo)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Unified Video Understanding, Multi-granularity Collaboration, Pixel-level Segmentation, Temporal Grounding, Video LLM
+**Keywords**: Unified Video Understanding, Multi-granularity Collaboration, Pixel-level Segmentation, Temporal Grounding, Video LLM  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/](https://en.papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/)  
 
 ## TL;DR
 UFVideo is the first Video LLM to unify global, pixel-level, and temporal-level video understanding capabilities. Through a vision-language guided alignment strategy and a SAM2 mask decoder, it simultaneously supports video QA, object referring, video segmentation, and temporal grounding within a single model. Furthermore, the multi-granularity cooperative understanding benchmark, UFVideo-Bench, is introduced.

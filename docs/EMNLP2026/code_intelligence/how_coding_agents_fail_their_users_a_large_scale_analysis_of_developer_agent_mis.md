@@ -15,13 +15,17 @@ date: 2026-12-02
 content_hash: 6858813828640dae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1011/)  
 **Code**: [https://github.com/ND-SaNDwichLAB/coding-agent-misalignment](https://github.com/ND-SaNDwichLAB/coding-agent-misalignment)  
 **Area**: Code Intelligence  
-**Keywords**: Coding Agents, Developer-Agent Misalignment, Empirical Software Engineering, LLM Evaluation, Interaction Log Mining
+**Keywords**: Coding Agents, Developer-Agent Misalignment, Empirical Software Engineering, LLM Evaluation, Interaction Log Mining  
+**Web**: [https://en.papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/](https://en.papernotes.org/EMNLP2026/code_intelligence/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mis/)  
 
 ## TL;DR
 Through an observational study of 20,574 real-world IDE and CLI coding-agent sessions across 1,639 repositories, this paper operationalizes developer-agent misalignment via observable pushback, presents a four-axis taxonomy (symptom, cause, outcome, resolution), and demonstrates that while 90.50% of episodes impose only effort/trust costs, 91.49% of visible resolutions depend on explicit human pushback, with constraint violations and inaccurate self-reporting growing in relative share over time.

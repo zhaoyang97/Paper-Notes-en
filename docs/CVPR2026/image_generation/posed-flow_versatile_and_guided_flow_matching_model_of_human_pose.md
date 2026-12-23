@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84971ca408645659
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseD-Flow: Versatile and Guided Flow Matching Model of Human Pose
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nadar_PoseD-Flow_Versatile_and_Guided_Flow_Matching_Model_of_Human_Pose_CVPR_2026_paper.html)  
 **Code**: https://github.com/circle-group/PoseDFlow  
 **Area**: 3D Human Pose / Generative Prior / Flow Matching  
-**Keywords**: Riemannian Flow Matching, Human Pose Prior, Training-Free Guidance, Inverse Problems, SO(3) Manifold
+**Keywords**: Riemannian Flow Matching, Human Pose Prior, Training-Free Guidance, Inverse Problems, SO(3) Manifold  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/](https://en.papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/)  
 
 ## TL;DR
 This paper proposes PoseD-Flow, the first generative prior to bring **Riemannian Flow Matching (RFM)** to human pose. Named PoseRFM, it is directly defined on the product manifold $SO(3)^K$ of joint rotations. Combined with a task-agnostic guidance mechanism called **Riemannian D-Flow** (which backpropagates gradients through the Riemannian ODE sampling process to optimize only the source point), it achieves new SOTA performance on three types of inverse problems—pose completion, denoising, and inverse kinematics—especially under occlusion and noise.

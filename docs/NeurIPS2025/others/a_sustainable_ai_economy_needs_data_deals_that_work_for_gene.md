@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 39bccc86667524a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/a_sustainable_ai_economy_needs_data_deals_that_work_for_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/a_sustainable_ai_economy_needs_data_deals_that_work_for_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Sustainable AI Economy Needs Data Deals That Work for Generators
 
 **Conference**: NeurIPS 2025 (Position Paper Track)
 **arXiv**: [2601.09966](https://arxiv.org/abs/2601.09966)  
 **Code**: None  
 **Area**: AI Economics / Data Markets
-**Keywords**: Data markets, data valuation, economic data processing inequality, EDVEX framework, data generator rights
+**Keywords**: Data markets, data valuation, economic data processing inequality, EDVEX framework, data generator rights  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/a_sustainable_ai_economy_needs_data_deals_that_work_for_gene/](https://en.papernotes.org/NeurIPS2025/others/a_sustainable_ai_economy_needs_data_deals_that_work_for_gene/)  
 
 ## TL;DR
 

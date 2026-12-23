@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f34a13346d1cf524
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniDraft: A Cross-Vocabulary Online Adaptive Drafter for On-Device Speculative Decoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.02659](https://arxiv.org/abs/2507.02659)  
 **Code**: Not available  
 **Area**: LLM Efficiency
-**Keywords**: Speculative decoding, cross-vocabulary, online distillation, adaptive drafting, on-device inference
+**Keywords**: Speculative decoding, cross-vocabulary, online distillation, adaptive drafting, on-device inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/)  
 
 ## TL;DR
 

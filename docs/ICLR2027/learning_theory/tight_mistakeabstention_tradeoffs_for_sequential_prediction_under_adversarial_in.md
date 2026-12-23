@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 08f050da29b79175
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.28579](https://arxiv.org/abs/2611.28579)  
 **OpenReview**: [https://openreview.net/forum?id=UhhpilrXLJ](https://openreview.net/forum?id=UhhpilrXLJ)  
 **Area**: Learning Theory  
-**Keywords**: Online Learning, Learning with Abstention, Adversarial Injections, VC Dimension, Weighted Shattering Potential
+**Keywords**: Online Learning, Learning with Abstention, Adversarial Injections, VC Dimension, Weighted Shattering Potential  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in/](https://en.papernotes.org/ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in/)  
 
 ## TL;DR
 This paper introduces the weighted shattering potential and its empirical, unlabeled, and compressed-witness variants to resolve the conjectured $O(d\log T)$ mistake bound for known clean distributions, completely characterize the tight mistake-abstention tradeoff (balanced rate $\Theta(\sqrt{dT})$) under unknown distributions with oblivious adversaries, and extend near-optimal tradeoffs to censored feedback and adaptive adversaries.

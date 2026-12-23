@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ea93867327bd72db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/fasteventdgs_deformable_gaussian_splatting_for_fast_dynamic_scenes_from_a_single/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/fasteventdgs_deformable_gaussian_splatting_for_fast_dynamic_scenes_from_a_single/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastEventDGS: Deformable Gaussian Splatting for Fast Dynamic Scenes from a Single Event Camera
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ea93867327bd72db
 **Code**: https://github.com/daizijia/FastEventDGS  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Deformable Gaussian Splatting, Event Camera, Dynamic Scene Reconstruction, 4D Reconstruction, Monocular  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/fasteventdgs_deformable_gaussian_splatting_for_fast_dynamic_scenes_from_a_single/](https://en.papernotes.org/CVPR2026/3d_reconstruction/fasteventdgs_deformable_gaussian_splatting_for_fast_dynamic_scenes_from_a_single/)  
 
 ## TL;DR
 FastEventDGS represents the first work to train Deformable 3D Gaussian Splatting (Deformable 3DGS) for dynamic scenes using only a **single monocular event camera**. By utilizing continuous trajectory parameterization, a dual event generation model, local patch motion loss, and expert depth refinement, it improves PSNR from ~16 dB to 22–24 dB on both synthetic and real-world fast-motion datasets.

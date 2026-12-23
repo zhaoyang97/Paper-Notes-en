@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34e3ae90b63ee7f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChatGen: Automatic Text-to-Image Generation From FreeStyle Chatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17176](https://arxiv.org/abs/2411.17176)  
 **Code**: [https://chengyou-jia.github.io/ChatGen-Home](https://chengyou-jia.github.io/ChatGen-Home)  
 **Area**: Diffusion Models / LLM Agent  
-**Keywords**: Automatic T2I, FreeStyle Chatting, Multi-Stage Evolution, Model Selection, Prompt Rewriting
+**Keywords**: Automatic T2I, FreeStyle Chatting, Multi-Stage Evolution, Model Selection, Prompt Rewriting  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/](https://en.papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/)  
 
 ## TL;DR
 This paper proposes ChatGen, which automates three tedious steps in text-to-image (T2I) generation: prompt engineering, model selection, and parameter configuration. Through a multi-stage evolutionary training strategy (ChatGen-Evo), it enables users to obtain high-quality generated images simply by describing their requirements through free-style chatting.

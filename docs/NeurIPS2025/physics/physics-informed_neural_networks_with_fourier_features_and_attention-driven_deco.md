@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b2b0e1c02522d3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/physics-informed_neural_networks_with_fourier_features_and_attention-driven_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/physics-informed_neural_networks_with_fourier_features_and_attention-driven_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Informed Neural Networks with Fourier Features and Attention-Driven Decoding
 
 **Conference**: NeurIPS 2025 (AI for Science Workshop)
 **arXiv**: [2510.05385](https://arxiv.org/abs/2510.05385)  
 **Code**: Open-sourced (link provided in the paper)  
 **Area**: Scientific Computing
-**Keywords**: PINNs, Transformer, Fourier Features, Spectral Bias, PDE Solving
+**Keywords**: PINNs, Transformer, Fourier Features, Spectral Bias, PDE Solving  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/physics-informed_neural_networks_with_fourier_features_and_attention-driven_deco/](https://en.papernotes.org/NeurIPS2025/physics/physics-informed_neural_networks_with_fourier_features_and_attention-driven_deco/)  
 
 ## TL;DR
 

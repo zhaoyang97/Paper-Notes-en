@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b09078602c09a59c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/hierarchical_koopman_diffusion_fast_generation_with_interpretable_diffusion_traj/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/hierarchical_koopman_diffusion_fast_generation_with_interpretable_diffusion_traj/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Koopman Diffusion: Fast Generation with Interpretable Diffusion Trajectory
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12220](https://arxiv.org/abs/2510.12220)  
 **Authors**: Hanru Bai (Fudan University), Weiyang Ding (Fudan University), Difan Zou (The University of Hong Kong)
 **Area**: Image Generation
-**Keywords**: Diffusion model acceleration, one-step generation, Koopman operator, interpretable generation, hierarchical dynamics, spectral analysis
+**Keywords**: Diffusion model acceleration, one-step generation, Koopman operator, interpretable generation, hierarchical dynamics, spectral analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/hierarchical_koopman_diffusion_fast_generation_with_interpretable_diffusion_traj/](https://en.papernotes.org/NeurIPS2025/image_generation/hierarchical_koopman_diffusion_fast_generation_with_interpretable_diffusion_traj/)  
 
 ## TL;DR
 

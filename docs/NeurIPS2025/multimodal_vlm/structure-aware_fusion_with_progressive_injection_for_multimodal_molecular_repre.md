@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b9951b44a8fe4b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/structure-aware_fusion_with_progressive_injection_for_multimodal_molecular_repre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/structure-aware_fusion_with_progressive_injection_for_multimodal_molecular_repre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Aware Fusion with Progressive Injection for Multimodal Molecular Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23640](https://arxiv.org/abs/2510.23640)  
 **Code**: [Available](https://github.com/selmiss/MuMo)  
 **Area**: Multimodal Learning / Molecular Representation
-**Keywords**: multimodal fusion, molecular representation learning, state space models, drug discovery, conformational robustness
+**Keywords**: multimodal fusion, molecular representation learning, state space models, drug discovery, conformational robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/structure-aware_fusion_with_progressive_injection_for_multimodal_molecular_repre/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/structure-aware_fusion_with_progressive_injection_for_multimodal_molecular_repre/)  
 
 ## TL;DR
 

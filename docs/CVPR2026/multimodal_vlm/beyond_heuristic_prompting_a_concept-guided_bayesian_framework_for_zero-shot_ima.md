@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f497ebfe15b21f44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Heuristic Prompting: A Concept-Guided Bayesian Framework for Zero-Shot Image Recognition
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.07911](https://arxiv.org/abs/2603.07911)  
 **Code**: [github.com/less-and-less-bugs/CGBC](https://github.com/less-and-less-bugs/CGBC)  
 **Area**: Multimodal VLM  
-**Keywords**: Zero-shot classification, CLIP, Bayesian inference, Concept guidance, Prompt engineering, Robust estimation
+**Keywords**: Zero-shot classification, CLIP, Bayesian inference, Concept guidance, Prompt engineering, Robust estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/)  
 
 ## TL;DR
 Reformulates VLM zero-shot image recognition as a Bayesian framework. It constructs a concept proposal distribution through an LLM-driven multi-stage concept synthesis pipeline and utilizes an adaptive soft-trim likelihood function to suppress the influence of outlier concepts, outperforming SOTA methods across 11 classification benchmarks.

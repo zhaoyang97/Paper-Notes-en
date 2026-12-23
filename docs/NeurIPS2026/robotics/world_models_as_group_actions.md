@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d8f9a2b4e6c1035
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # World Models as Group Actions
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7d8f9a2b4e6c1035
 **OpenReview**: [https://openreview.net/forum?id=gHkKqoDxZm](https://openreview.net/forum?id=gHkKqoDxZm)  
 **Paper**: [https://arxiv.org/abs/2605.24578](https://arxiv.org/abs/2605.24578)  
 **Area**: Robotics  
-**Keywords**: Video World Models, Group Actions, Action Faithfulness, Latent Regularization, Embodied AI
+**Keywords**: Video World Models, Group Actions, Action Faithfulness, Latent Regularization, Embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/](https://en.papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/)  
 
 ## TL;DR
 Formalizes action-conditioned video world models as algebraic group actions on state spaces (e.g., $SE(2)$ for planar navigation) and enforces identity, inverse, and composition consistency in latent space, eliminating spurious drift and substantially improving multi-step rollout stability without degrading visual fidelity.

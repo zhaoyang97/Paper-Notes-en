@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef4c9fed16e566ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_mirror_human_confidence_exploring_psychological_insights_to_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_mirror_human_confidence_exploring_psychological_insights_to_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Language Models Mirror Human Confidence? Exploring Psychological Insights to Address Overconfidence in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00582](https://arxiv.org/abs/2506.00582)  
 **Code**: [https://github.com/chenjux/AFCE](https://github.com/chenjux/AFCE)  
 **Area**: LLM/NLP, AI Safety  
-**Keywords**: Confidence Calibration, Overconfidence, Psychology, Persona Bias, LLM Reliability
+**Keywords**: Confidence Calibration, Overconfidence, Psychology, Persona Bias, LLM Reliability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_mirror_human_confidence_exploring_psychological_insights_to_a/](https://en.papernotes.org/ACL2025/llm_nlp/do_language_models_mirror_human_confidence_exploring_psychological_insights_to_a/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 1f6c8e4399ab9ae7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-Lipschitz Autoencoder With Injectivity Guarantee
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rl2dPJEk8b](https://openreview.net/forum?id=rl2dPJEk8b)  
 **Code**: https://github.com/qipengz/BLAE  
 **Area**: Representation Learning / Manifold Learning / Learning Theory  
-**Keywords**: Autoencoder, Injectivity, Bi-Lipschitz, Manifold Structure-Preserving, Distribution Shift Robustness
+**Keywords**: Autoencoder, Injectivity, Bi-Lipschitz, Manifold Structure-Preserving, Distribution Shift Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/](https://en.papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/)  
 
 ## TL;DR
 This paper identifies "encoder non-injectivity" as the root cause of regularized autoencoders falling into poor local optima. It proposes an injectivity regularizer based on the $(\delta,\epsilon)$-separation criterion and replaces the rigid isometric constraint with a Bi-Lipschitz regularizer acting on the decoder's Jacobian singular values. The resulting BLAE preserves geometric structure with high fidelity on multiple manifold datasets and remains robust to sparse sampling and distribution shifts.

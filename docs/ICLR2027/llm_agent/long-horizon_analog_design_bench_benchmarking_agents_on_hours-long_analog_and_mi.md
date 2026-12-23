@@ -14,13 +14,17 @@ content_hash: be555d5b191a61ba
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33356](https://arxiv.org/abs/2609.33356)  
 **OpenReview**: [https://openreview.net/forum?id=dF36jNvp1t](https://openreview.net/forum?id=dF36jNvp1t)  
 **Area**: LLM Agent  
-**Keywords**: long-horizon agent benchmarking, analog and mixed-signal circuit design, electronic design automation, isolated verification, test-time scaling
+**Keywords**: long-horizon agent benchmarking, analog and mixed-signal circuit design, electronic design automation, isolated verification, test-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/](https://en.papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/)  
 
 ## TL;DR
 This paper introduces Analog Design Bench, a 50-task expert-contributed transistor-level benchmark built on the open-source SKY130 PDK and ngspice with isolated specification-based verification, evaluating 27 general-purpose agent configurations over 4,050 two-hour attempts (up to 98.7% pass@1) and exposing wide gaps between coding ability and electrical closure alongside key long-horizon scaling dynamics.

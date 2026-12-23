@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6a2816c0fc36433
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/evocot_overcoming_the_exploration_bottleneck_in_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/evocot_overcoming_the_exploration_bottleneck_in_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoCoT: Overcoming the Exploration Bottleneck in Reinforcement Learning for LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.07809](https://arxiv.org/abs/2508.07809)  
 **Code**: <https://github.com/gtxygyzb/EvoCoT>  
 **Area**: Reinforcement Learning / LLM Reasoning / Curriculum Learning  
-**Keywords**: RLVR, Chain-of-Thought, Curriculum Learning, Self-Evolution, Sparse Reward
+**Keywords**: RLVR, Chain-of-Thought, Curriculum Learning, Self-Evolution, Sparse Reward  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/evocot_overcoming_the_exploration_bottleneck_in_reinforcement_learning/](https://en.papernotes.org/ACL2026/reinforcement_learning/evocot_overcoming_the_exploration_bottleneck_in_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes EvoCoT, a two-stage self-evolving curriculum learning framework. It first constrains the LLM with final answers to self-generate verifiable CoT trajectories, then progressively deletes reasoning steps from the tail to expand the exploration space. This enables stable RLVR training on hard problems with sparse rewards without relying on teacher models or human-written CoTs, significantly improving the accuracy of R1-Qwen-1.5B on hard MATH training set problems from 55.7% to 87.8%.

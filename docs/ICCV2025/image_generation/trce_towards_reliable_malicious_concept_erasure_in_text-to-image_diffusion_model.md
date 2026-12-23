@@ -9,13 +9,17 @@ date: 2026-05-08
 content_hash: 80a63c3bfaafb3e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/trce_towards_reliable_malicious_concept_erasure_in_text-to-image_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/trce_towards_reliable_malicious_concept_erasure_in_text-to-image_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRCE: Towards Reliable Malicious Concept Erasure in Text-to-Image Diffusion Models
 
 > **Conference**: ICCV 2025
 > **arXiv**: [2503.07389](https://arxiv.org/abs/2503.07389)
 > **Code**: [GitHub](https://github.com/ddgoodgood/TRCE)
 > **Area**: Diffusion Model Safety · Concept Erasure · Image Generation
-> **Keywords**: concept erasure, text-to-image safety, adversarial robustness, cross-attention editing, denoising trajectory
+> **Keywords**: concept erasure, text-to-image safety, adversarial robustness, cross-attention editing, denoising trajectory  
+> **Web**: [https://en.papernotes.org/ICCV2025/image_generation/trce_towards_reliable_malicious_concept_erasure_in_text-to-image_diffusion_model/](https://en.papernotes.org/ICCV2025/image_generation/trce_towards_reliable_malicious_concept_erasure_in_text-to-image_diffusion_model/)  
 
 ## TL;DR
 

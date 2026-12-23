@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 378b79373514770a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGAD-SLAM: Splatting Gaussians at Adjusted Depth for Better Radiance Fields in RGBD SLAM
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21055](https://arxiv.org/abs/2603.21055)  
 **Code**: [https://machineperceptionlab.github.io/SGAD-SLAM-Project](https://machineperceptionlab.github.io/SGAD-SLAM-Project)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3DGS, RGBD SLAM, Pixel-aligned Gaussians, Depth Offset, Generalized ICP
+**Keywords**: 3DGS, RGBD SLAM, Pixel-aligned Gaussians, Depth Offset, Generalized ICP  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/](https://en.papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/)  
 
 ## TL;DR
 The authors propose SGAD-SLAM, which utilizes a pixel-aligned simplified Gaussian representation and allows Gaussians to adjust depth offsets along the ray to improve rendering quality and scalability. A GICP tracking strategy based on geometric similarity is introduced to accelerate camera pose estimation, outperforming state-of-the-art methods on Replica, TUM, ScanNet, and ScanNet++.

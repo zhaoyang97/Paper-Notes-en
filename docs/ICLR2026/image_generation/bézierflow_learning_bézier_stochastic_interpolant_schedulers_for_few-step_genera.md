@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8b090dac237443a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # BézierFlow: Learning Bézier Stochastic Interpolant Schedulers for Few-Step Generation
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 8b090dac237443a8
 **Project Page**: https://bezierflow.github.io  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Few-Step Generation  
-**Keywords**: Few-step sampling, Stochastic Interpolant, Bézier curves, Scheduler learning, Lightweight training
+**Keywords**: Few-step sampling, Stochastic Interpolant, Bézier curves, Scheduler learning, Lightweight training  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/](https://en.papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/)  
 
 ## TL;DR
 BézierFlow shifts the focus of "what to optimize for few-step generation" from discrete ODE timesteps to continuous Stochastic Interpolant (SI) schedulers. By parameterizing the scheduler with Bézier control points, it achieves a 2–3× FID improvement for pre-trained diffusion/flow models in $\le 10$ sampling steps with only 15 minutes of lightweight training.

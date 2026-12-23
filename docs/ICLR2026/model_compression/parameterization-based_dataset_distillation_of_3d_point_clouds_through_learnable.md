@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4765ac47a37b2d72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameterization-Based Dataset Distillation of 3D Point Clouds through Learnable Shape Morphing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qe7dKZOtWM](https://openreview.net/forum?id=Qe7dKZOtWM)  
 **Code**: https://github.com/yimjae0/3DDP  
 **Area**: Model Compression  
-**Keywords**: Dataset Distillation, 3D Point Clouds, Parameterization, Shape Morphing, Distribution Matching
+**Keywords**: Dataset Distillation, 3D Point Clouds, Parameterization, Shape Morphing, Distribution Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/](https://en.papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/)  
 
 ## TL;DR
 This paper introduces the concept of "Distilled Dataset Parameterization" (DDP) to 3D point cloud distillation for the first time. By representing the synthetic set as a convex combination of low-resolution anchors with learnable weights via shape morphing, the method generates a larger and more diverse set of synthetic samples within the same storage budget. Combined with a uniformity-aware matching loss, it significantly outperforms existing distillation methods across five standard 3D benchmarks.

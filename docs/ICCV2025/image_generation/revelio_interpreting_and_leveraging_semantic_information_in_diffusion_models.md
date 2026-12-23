@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 166bf04a90d762da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/revelio_interpreting_and_leveraging_semantic_information_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/revelio_interpreting_and_leveraging_semantic_information_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revelio: Interpreting and Leveraging Semantic Information in Diffusion Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.16725](https://arxiv.org/abs/2411.16725)  
 **Code**: [GitHub](https://github.com/revelio-diffusion/revelio)  
 **Area**: Diffusion Models · Representation Learning
-**Keywords**: Diffusion model interpretability, k-sparse autoencoders, representation learning, transfer learning, monosemantic features
+**Keywords**: Diffusion model interpretability, k-sparse autoencoders, representation learning, transfer learning, monosemantic features  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/revelio_interpreting_and_leveraging_semantic_information_in_diffusion_models/](https://en.papernotes.org/ICCV2025/image_generation/revelio_interpreting_and_leveraging_semantic_information_in_diffusion_models/)  
 
 ## TL;DR
 

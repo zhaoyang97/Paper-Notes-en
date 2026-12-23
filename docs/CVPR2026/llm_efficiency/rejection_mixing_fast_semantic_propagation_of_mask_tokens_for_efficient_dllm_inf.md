@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72647c417cf99887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Rejection_Mixing_Fast_Semantic_Propagation_of_Mask_Tokens_for_Efficient_CVPR_2026_paper.html)  
 **Code**: https://github.com/Serpientw/ReMix-DLLM  
 **Area**: LLM Efficiency / Diffusion Language Models / Inference Acceleration  
-**Keywords**: Diffusion Language Models, Parallel Decoding, Combinatorial Contradiction, Continuous Intermediate States, Training-free Acceleration
+**Keywords**: Diffusion Language Models, Parallel Decoding, Combinatorial Contradiction, Continuous Intermediate States, Training-free Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/](https://en.papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/)  
 
 ## TL;DR
 ReMix inserts an iteratively refreshed "continuous mixed state" between the discrete "mask state $\rightarrow$ token state" transitions in Diffusion Language Models (DLLMs). This allows multiple positions in parallel decoding to coordinate in continuous space before finalizing tokens. By applying a rejection rule to reset unstable positions to masks, the method achieves a 2–8$\times$ inference speedup without training or performance degradation, frequently even improving accuracy.

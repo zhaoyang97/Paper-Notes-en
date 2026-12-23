@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 404356b7b9013485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Over-Squashing in Graph Neural Networks by Spectrum-Preserving Sparsification
 
 **Conference**: ICML2025  
 **arXiv**: [2506.16110](https://arxiv.org/abs/2506.16110)  
 **Code**: [GitHub](https://github.com/Jinx-byebye/GOKU)  
 **Area**: Graph Learning / Graph Neural Networks  
-**Keywords**: Over-squashing, Graph Rewiring, Spectral Sparsification, Effective Resistance, Graph Classification, Node Classification
+**Keywords**: Over-squashing, Graph Rewiring, Spectral Sparsification, Effective Resistance, Graph Classification, Node Classification  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/](https://en.papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/)  
 
 ## TL;DR
 Proposes GOKU (Densification-Sparsification Rewiring paradigm), which treats the input graph as a spectral sparsifier of an unknown dense latent graph and solves the inverse sparsification problem. It effectively mitigates the over-squashing problem in GNNs by enhancing graph connectivity while explicitly preserving the Laplacian spectrum.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 61a72d29e633b028
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking in 360°: Humanoid Visual Search in the Wild
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 61a72d29e633b028
 **Code**: https://humanoid-vstar.github.io  
 **Area**: Multimodal VLM / LLM Reasoning / Embodied Visual Search  
 **Keywords**: Humanoid Visual Search, 360° Panorama, Visual Chain-of-Thought, Embodied Reasoning, Post-training  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/)  
 
 ## TL;DR
 The paper elevates "visual search" from cropping and zooming in static 2D images to an embodied task where humanoid agents **actively turn their heads** to find objects/paths in a 360° panorama (HVS). It uses panoramic images as a hardware-free, lightweight simulator to close the "perception-action" loop, proposes a matching in-the-wild benchmark H\*Bench, and utilizes a two-stage post-training pipeline with SFT+GRPO to boost the object search success rate of a 3B open-source model from 14.83% to 47.38% and path search from 6.44% to 24.94%.

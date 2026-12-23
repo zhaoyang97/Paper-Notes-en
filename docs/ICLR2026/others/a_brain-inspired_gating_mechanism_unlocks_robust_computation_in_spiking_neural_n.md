@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ae8814f802bb90bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/a_brain-inspired_gating_mechanism_unlocks_robust_computation_in_spiking_neural_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/a_brain-inspired_gating_mechanism_unlocks_robust_computation_in_spiking_neural_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Brain-Inspired Gating Mechanism Unlocks Robust Computation in Spiking Neural Networks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ae8814f802bb90bc
 **Code**: To be confirmed  
 **Area**: Spiking Neural Networks / Brain-inspired Computing  
 **Keywords**: Spiking Neural Networks, Dynamic Conductance, Gating Mechanism, Robustness, LIF Neuron, Temporal Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/others/a_brain-inspired_gating_mechanism_unlocks_robust_computation_in_spiking_neural_n/](https://en.papernotes.org/ICLR2026/others/a_brain-inspired_gating_mechanism_unlocks_robust_computation_in_spiking_neural_n/)  
 
 ## TL;DR
 This paper reintroduces "activity-dependent membrane conductance" from biological neurons into the LIF model to construct a Spiking Gated Neuron (DGN) that adaptively gates information flow. It theoretically proves its superior noise suppression capabilities and experimentally demonstrates high accuracy and noise resistance on speech/neuromorphic temporal tasks.

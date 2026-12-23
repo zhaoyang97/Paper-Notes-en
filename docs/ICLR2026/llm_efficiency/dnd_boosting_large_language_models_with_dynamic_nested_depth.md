@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04ddb50711c712eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # DND: Boosting Large Language Models with Dynamic Nested Depth
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.11001](https://arxiv.org/abs/2510.11001)  
 **Code**: None  
 **Area**: LLM Efficiency / Adaptive Computation  
-**Keywords**: Dynamic Depth, Adaptive Token Selection, Large Language Models, Post-training Enhancement, MoE
+**Keywords**: Dynamic Depth, Adaptive Token Selection, Large Language Models, Post-training Enhancement, MoE  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/](https://en.papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/)  
 
 ## TL;DR
 DND selects key tokens via a router at the end of Transformer layers and sends them back to the same layer for additional processing (nested depth). Combined with routing control loss and threshold schemes for precise token selection, it achieves average performance gains of 1.88% on Qwen3-1.7B and 0.87% on Qwen3-30B-A3B with minimal parameter increase (<0.1M).

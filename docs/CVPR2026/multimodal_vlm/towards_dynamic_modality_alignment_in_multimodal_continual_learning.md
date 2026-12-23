@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6aa679f558f4d34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_dynamic_modality_alignment_in_multimodal_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_dynamic_modality_alignment_in_multimodal_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Dynamic Modality Alignment in Multimodal Continual Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Towards_Dynamic_Modality_Alignment_in_Multimodal_Continual_Learning_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Continual Learning  
-**Keywords**: Multimodal Continual Learning, Modality Alignment, Graph Regularization, Catastrophic Forgetting, Prompt Learning
+**Keywords**: Multimodal Continual Learning, Modality Alignment, Graph Regularization, Catastrophic Forgetting, Prompt Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_dynamic_modality_alignment_in_multimodal_continual_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_dynamic_modality_alignment_in_multimodal_continual_learning/)  
 
 ## TL;DR
 This paper argues that "modality alignment is not a static one-time constraint, but a dynamic process evolving with tasks and network layers." It constructs a "Dynamic Alignment Graph" for each task (nodes are cross-modal cluster centroids, intra-layer edges capture token interactions, and inter-layer edges capture representation propagation). By using three-level graph regularization to lock the evolution of old class subgraphs while keeping new ones flexible, it prevents shallow misalignments from snowballing into deeper layers. On the MTIL 11 dataset, it pushes Avg./Last accuracy to 79.4%/87.1% with only 1.8M trainable parameters, exceeding the previous strongest baseline DIKI by approximately +3.1%/+2.0%.

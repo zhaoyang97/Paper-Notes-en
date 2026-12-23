@@ -13,13 +13,17 @@ tags:
   - "total variation distance bound"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dependency-Guided Parallel Decoding in Discrete Diffusion Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.02560](https://arxiv.org/abs/2604.02560)  
 **Code**: [https://github.com/liranringel/DEMASK](https://github.com/liranringel/DEMASK)  
 **Area**: LLM (Other)  
-**Keywords**: discrete diffusion language models, parallel decoding, dependency prediction, non-autoregressive generation, total variation distance bound
+**Keywords**: discrete diffusion language models, parallel decoding, dependency prediction, non-autoregressive generation, total variation distance bound  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/](https://en.papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/)  
 
 ## TL;DR
 To address the distributional mismatch caused by strongly dependent tokens in parallel unmasking for discrete diffusion language models, this paper proposes DEMASK, a lightweight dependency predictor that estimates pairwise conditional influence matrices in a single forward pass and greedily unmasks approximately independent positions with provable total variation error bounds, achieving a 1.7–2.2× speedup while matching or improving accuracy.

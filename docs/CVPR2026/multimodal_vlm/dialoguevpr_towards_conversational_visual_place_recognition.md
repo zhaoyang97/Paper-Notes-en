@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f06120fa2354bf24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dialoguevpr_towards_conversational_visual_place_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dialoguevpr_towards_conversational_visual_place_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # DialogueVPR: Towards Conversational Visual Place Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_DialogueVPR_Towards_Conversational_Visual_Place_Recognition_CVPR_2026_paper.html)  
 **Code**: https://github.com/Graysonggg/DlgPR  
 **Area**: Multi-modal VLM  
-**Keywords**: Visual Place Recognition, Conversational Retrieval, Reasoning Retrieval, Curriculum Learning, GRPO
+**Keywords**: Visual Place Recognition, Conversational Retrieval, Reasoning Retrieval, Curriculum Learning, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dialoguevpr_towards_conversational_visual_place_recognition/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dialoguevpr_towards_conversational_visual_place_recognition/)  
 
 ## TL;DR
 This work transforms language-guided place recognition from a static "one-time query" retrieval into a multi-round dialogue reasoning (DlgPR) framework: "retriever coarse-screening → multi-modal LLM active questioning → user feedback → refined retrieval." It introduces the first conversational place recognition benchmark, DQ-Cities, and a questioning agent, DQ-Pilot, trained via "SFT + GRPO curriculum learning." After 5 rounds of dialogue, the R@1 improves by 13.4% over a 7B base model, even outperforming a 72B model.

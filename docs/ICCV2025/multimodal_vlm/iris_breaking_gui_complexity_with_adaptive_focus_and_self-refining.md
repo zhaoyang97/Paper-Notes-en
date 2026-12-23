@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3091f8db543e5043
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/iris_breaking_gui_complexity_with_adaptive_focus_and_self-refining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/iris_breaking_gui_complexity_with_adaptive_focus_and_self-refining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iris: Breaking GUI Complexity with Adaptive Focus and Self-Refining
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.10342](https://arxiv.org/abs/2412.10342)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: GUI understanding, visual agent, information-sensitive cropping, self-refining dual learning, element grounding
+**Keywords**: GUI understanding, visual agent, information-sensitive cropping, self-refining dual learning, element grounding  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/iris_breaking_gui_complexity_with_adaptive_focus_and_self-refining/](https://en.papernotes.org/ICCV2025/multimodal_vlm/iris_breaking_gui_complexity_with_adaptive_focus_and_self-refining/)  
 
 ## TL;DR
 

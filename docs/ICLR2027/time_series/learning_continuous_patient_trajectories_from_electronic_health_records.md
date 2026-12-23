@@ -14,13 +14,17 @@ content_hash: f7efb0ae997eeb5f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Continuous Patient Trajectories from Electronic Health Records
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36144](https://arxiv.org/abs/2609.36144)  
 **OpenReview**: [https://openreview.net/forum?id=DEnQPWXtmd](https://openreview.net/forum?id=DEnQPWXtmd)  
 **Area**: Time Series  
-**Keywords**: Electronic Health Records, Multi-Marginal Flow Matching, Continuous Latent Trajectories, History Conditioning, Clinical Event Forecasting
+**Keywords**: Electronic Health Records, Multi-Marginal Flow Matching, Continuous Latent Trajectories, History Conditioning, Clinical Event Forecasting  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/](https://en.papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/)  
 
 ## TL;DR
 This paper introduces EHRFlow, a history- and duration-conditioned multi-marginal flow-matching framework for irregular electronic health records that outperforms autoregressive and history-independent flow baselines on horizon-averaged top-5 clinical-code accuracy across synthetic benchmarks and million-patient clinical cohorts, while recovering a known antihypertensive intervention effect via classifier-free guidance.

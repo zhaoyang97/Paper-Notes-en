@@ -14,6 +14,9 @@ tags:
 content_hash: a032dab0b9d2f013
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/njord_a_probabilistic_graph_neural_network_for_ensemble_ocean_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/njord_a_probabilistic_graph_neural_network_for_ensemble_ocean_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: a032dab0b9d2f013
 **OpenReview**: [https://openreview.net/forum?id=YgZlTScsDW](https://openreview.net/forum?id=YgZlTScsDW)  
 **Code**: [https://github.com/deinal/njord](https://github.com/deinal/njord)  
 **Area**: Time Series  
-**Keywords**: ocean dynamics forecasting, probabilistic graph neural network, ensemble forecasting, geometry-adaptive mesh, sea ice physical constraints
+**Keywords**: ocean dynamics forecasting, probabilistic graph neural network, ensemble forecasting, geometry-adaptive mesh, sea ice physical constraints  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/njord_a_probabilistic_graph_neural_network_for_ensemble_ocean_forecasting/](https://en.papernotes.org/NeurIPS2026/time_series/njord_a_probabilistic_graph_neural_network_for_ensemble_ocean_forecasting/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f624e8691c0927d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Wings of Imagination: Conflicting Script-based Multi-role Framework for Humor Caption Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06423](https://arxiv.org/abs/2602.06423)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Humor generation, GTVH theory, Script opposition, Imagination tree, LLM collaboration, Multi-role framework
+**Keywords**: Humor generation, GTVH theory, Script opposition, Imagination tree, LLM collaboration, Multi-role framework  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/](https://en.papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/)  
 
 ## TL;DR
 

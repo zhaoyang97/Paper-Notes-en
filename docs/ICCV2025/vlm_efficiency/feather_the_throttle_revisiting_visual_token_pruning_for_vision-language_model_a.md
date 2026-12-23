@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60c00092476b2a8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feather the Throttle: Revisiting Visual Token Pruning for Vision-Language Model Acceleration
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.13180](https://arxiv.org/abs/2412.13180)  
 **Code**: None  
 **Area**: Multimodal VLM / Token Pruning
-**Keywords**: VLM acceleration, Visual Token Pruning, RoPE positional bias, visual grounding, FEATHER
+**Keywords**: VLM acceleration, Visual Token Pruning, RoPE positional bias, visual grounding, FEATHER  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a/](https://en.papernotes.org/ICCV2025/vlm_efficiency/feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a/)  
 
 ## TL;DR
 

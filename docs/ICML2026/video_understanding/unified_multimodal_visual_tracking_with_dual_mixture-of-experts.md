@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff42b9ad77f586d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Multimodal Visual Tracking with Dual Mixture-of-Experts
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.03716](https://arxiv.org/abs/2605.03716)  
 **Code**: None  
 **Area**: Video Understanding / Multimodal Visual Tracking / Mixture-of-Experts  
-**Keywords**: Visual Tracking, RGB+X, Mixture-of-Experts, Feature Decoupling, Modality-Missing Robustness
+**Keywords**: Visual Tracking, RGB+X, Mixture-of-Experts, Feature Decoupling, Modality-Missing Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/](https://en.papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/)  
 
 ## TL;DR
 OneTrackerV2 unifies five tracking tasks (RGB / RGB+D / RGB+T / RGB+E / RGB+N) into a single network for end-to-end training. It utilizes a Meta Merger for modality fusion and a Dual MoE to explicitly decouple heterogeneous features—"spatial-temporal matching" and "modality fusion"—into T-MoE and M-MoE blocks. A dissimilarity loss and router clustering are employed to prevent these features from collapsing into the same subspace.

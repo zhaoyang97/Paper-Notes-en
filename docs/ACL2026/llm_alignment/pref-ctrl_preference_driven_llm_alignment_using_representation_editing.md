@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57e293de925f09bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pref-CTRL: Preference Driven LLM Alignment using Representation Editing
 
 **Conference**: ACL2026  
 **arXiv**: [2604.23543](https://arxiv.org/abs/2604.23543)  
 **Code**: https://github.com/UTS-nlPUG/pref-ctrl  
 **Area**: Model Compression / Test-time Alignment / LLM Alignment  
-**Keywords**: Representation Editing, Preference Learning, Test-time Alignment, Value Function, RLHF
+**Keywords**: Representation Editing, Preference Learning, Test-time Alignment, Value Function, RLHF  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/](https://en.papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/)  
 
 ## TL;DR
 Pref-CTRL introduces margin loss and regularizer loss oriented toward paired preference data to train a lightweight value function within the RE-Control framework—a test-time alignment framework that does not update LLM parameters. This makes representation editing more consistent with human preferences and achieves stable performance gains over RE-Control on SHP, HH-RLHF, and cross-domain data.

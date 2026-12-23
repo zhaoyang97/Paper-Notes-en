@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f56e56b9bd1c8e9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Spatiotemporal Representations in Spiking Neural Networks via Parametic Invertible Transformation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3JwNXQzxll](https://openreview.net/forum?id=3JwNXQzxll)  
 **Code**: https://github.com/YinsongYan/ICLR26  
 **Area**: Image Restoration  
-**Keywords**: Spiking Neural Networks, Parametric Invertible Transformation, Multi-bit Spikes, Surrogate Gradient, Neuromorphic Computing
+**Keywords**: Spiking Neural Networks, Parametric Invertible Transformation, Multi-bit Spikes, Surrogate Gradient, Neuromorphic Computing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/](https://en.papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/)  
 
 ## TL;DR
 Addressing the limited representation of binary spikes and surrogate gradient mismatch in Spiking Neural Networks (SNNs), this paper proposes Parametric Invertible Transformation (PIT). PIT applies conjugate invertible linear transformations before and after neuron firing: "rearranging" the membrane potential distribution into a quantization-friendly form before firing and "augmenting" integer spikes into spatiotemporal real-valued outputs after firing. This is coupled with a modified surrogate gradient that pushes inputs away from quantization decision boundaries. The method also characterizes SNN spatiotemporal representation capacity through linear algebra. Across CIFAR, ImageNet, and DVS datasets, various architectures achieved new SOTA results (e.g., SEW ResNet34 improved by 5.62%).

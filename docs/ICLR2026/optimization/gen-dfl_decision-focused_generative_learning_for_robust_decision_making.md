@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29c84eab8c1c2e92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gen-DFL: Decision-Focused Generative Learning for Robust Decision Making
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GU2197a3Lm](https://openreview.net/forum?id=GU2197a3Lm)  
 **Code**: https://github.com/kingofspace0wzz/gen_dfl  
 **Area**: Decision-Focused Learning / Stochastic Optimization  
-**Keywords**: Decision-Focused Learning, Robust Optimization, Generative Models, CVaR, Uncertainty Modeling
+**Keywords**: Decision-Focused Learning, Robust Optimization, Generative Models, CVaR, Uncertainty Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/](https://en.papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/)  
 
 ## TL;DR
 Gen-DFL replaces the traditional "point prediction" in Decision-Focused Learning (DFL) with a conditional generative model. This allows the model to directly learn the full conditional distribution of optimization parameters and sample from high-risk tail regions. By using a CVaR objective for end-to-end training, it significantly reduces decision regret in high-dimensional, risk-sensitive decision-making problems.

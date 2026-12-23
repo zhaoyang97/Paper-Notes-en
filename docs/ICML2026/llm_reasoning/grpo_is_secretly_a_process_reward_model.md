@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d04665d0e36db1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRPO is Secretly a Process Reward Model
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.21154](https://arxiv.org/abs/2509.21154)  
 **Code**: https://github.com/coli-saar/grpo-prm/ (Available)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: GRPO, Process Reward, Advantage Normalization, Mathematical Reasoning, RL Training Acceleration
+**Keywords**: GRPO, Process Reward, Advantage Normalization, Mathematical Reasoning, RL Training Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/](https://en.papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/)  
 
 ## TL;DR
 This paper theoretically proves that GRPO + ORM is **equivalent** to a process reward RL objective with a Monte-Carlo PRM under the mild condition of "shared prefixes within a group." It reveals a hidden bug in vanilla GRPO—uneven prefix lengths cause majority tokens in high-reward trajectories to receive negative advantages—and proposes $\lambda$-GRPO, which utilizes a PRM-aware normalization to consistently outperform GRPO on reasoning benchmarks with approximately 2x faster training.

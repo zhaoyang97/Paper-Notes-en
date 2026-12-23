@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf0f6708e4152e50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/biprompt_bilateral_prompt_optimization_for_visual_and_textual_debiasing_in_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/biprompt_bilateral_prompt_optimization_for_visual_and_textual_debiasing_in_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiPrompt: Bilateral Prompt Optimization for Visual and Textual Debiasing in Vision-Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.02147](https://arxiv.org/abs/2601.02147)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Vision-language model debiasing, test-time adaptation, causal inference, prompt optimization, spurious correlations
+**Keywords**: Vision-language model debiasing, test-time adaptation, causal inference, prompt optimization, spurious correlations  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/biprompt_bilateral_prompt_optimization_for_visual_and_textual_debiasing_in_visio/](https://en.papernotes.org/AAAI2026/multimodal_vlm/biprompt_bilateral_prompt_optimization_for_visual_and_textual_debiasing_in_visio/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7c0fdd73d47dfa95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving the 2-norm k-hyperplane clustering problem via multi-norm formulations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7c0fdd73d47dfa95
 **Code**: https://github.com/stefanoconiglio/khc-multinorm  
 **Area**: Optimization / Clustering  
 **Keywords**: k-hyperplane clustering, global optimization, spatial branch-and-bound, multi-norm relaxation, mixed-integer programming  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/](https://en.papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/)  
 
 ## TL;DR
 

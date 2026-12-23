@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 597570280a3f75d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/memgen_weaving_generative_latent_memory_for_self-evolving_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/memgen_weaving_generative_latent_memory_for_self-evolving_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemGen: Weaving Generative Latent Memory for Self-Evolving Agents
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 597570280a3f75d9
 **Code**: [https://github.com/bingreeky/MemGen](https://github.com/bingreeky/MemGen)  
 **Area**: LLM Agent / Agent Memory / Self-Evolution  
 **Keywords**: Generative Memory, Latent Memory, Self-Evolving Agents, Metacognitive Trigger, LoRA, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/memgen_weaving_generative_latent_memory_for_self-evolving_agents/](https://en.papernotes.org/ICLR2026/llm_agent/memgen_weaving_generative_latent_memory_for_self-evolving_agents/)  
 
 ## TL;DR
 MemGen enables LLM agents to determine when to recall in real-time during inference via a "memory trigger," followed by a "memory weaver" that generates machine-native latent token sequences injected into the inference stream. This intertwines memory and reasoning into a dynamic cycle, significantly outperforming parametric and retrieval-based memory while keeping the backbone frozen and without modifying a single parameter.

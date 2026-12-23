@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ded6fa6de8e2cbce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # HateDay: Insights from a Global Hate Speech Dataset Representative of a Day on Twitter
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.15462](https://arxiv.org/abs/2411.15462)  
 **Code**: None (Dataset: [https://huggingface.co/datasets/manueltonneau/hateday](https://huggingface.co/datasets/manueltonneau/hateday))  
 **Area**: NLP Understanding / Hate Speech Detection  
-**Keywords**: hate speech, dataset, Twitter, multilingual, content moderation
+**Keywords**: hate speech, dataset, Twitter, multilingual, content moderation  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/](https://en.papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/)  
 
 ## TL;DR
 HateDay constructs the first globally representative hate speech dataset—240k randomly sampled tweets covering 8 languages and 4 English-speaking countries. It reveals that academic datasets substantially overestimate the performance of detection models in real-world scenarios, particularly showing extremely poor detection capabilities for non-European languages.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41645b7a51e4ec31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closed-Loop Transfer for Weakly-supervised Affordance Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.17384](https://arxiv.org/abs/2510.17384)  
 **Code**: [https://github.com/nagara214/LoopTrans](https://github.com/nagara214/LoopTrans)  
 **Area**: Visual Understanding / Affordance
-**Keywords**: weakly-supervised affordance grounding, closed-loop knowledge transfer, shared CAM, denoising distillation, exocentric-egocentric transfer
+**Keywords**: weakly-supervised affordance grounding, closed-loop knowledge transfer, shared CAM, denoising distillation, exocentric-egocentric transfer  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/](https://en.papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/)  
 
 ## TL;DR
 

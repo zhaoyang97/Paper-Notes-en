@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac6171dd453e7f42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direction-Conditioned Policies via Compositional Subgoal Scoring for Online Goal-Conditioned Reinforcement Learning
 
 **Conference**: ICML2026  
 **arXiv**: [2606.16515](https://arxiv.org/abs/2606.16515)  
 **Code**: Implemented based on JaxGCRL (Bortkiewicz et al., 2024)  
 **Area**: Reinforcement Learning / Goal-Conditioned RL  
-**Keywords**: Goal-Conditioned Reinforcement Learning, Contrastive Reinforcement Learning, Direction-Conditioned, Subgoal Scoring, HJB
+**Keywords**: Goal-Conditioned Reinforcement Learning, Contrastive Reinforcement Learning, Direction-Conditioned, Subgoal Scoring, HJB  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/](https://en.papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/)  
 
 ## TL;DR
 This paper proposes DCP (Direction-Conditioned Policies), which replaces the standard practice of the actor taking raw goal coordinates with a learned unit direction plus magnitude in representation space. By utilizing a scoring rule to select subgoals from historically visited states, the direction is stabilized during early training. DCP outperforms Contrastive RL (CRL) on most metrics across nine navigation and manipulation environments.

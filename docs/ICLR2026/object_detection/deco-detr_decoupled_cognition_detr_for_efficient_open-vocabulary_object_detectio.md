@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebbcfbb63f91f42a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeCo-DETR: Decoupled Cognition DETR for efficient Open-Vocabulary Object Detection
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3UDlRUf1es](https://openreview.net/forum?id=3UDlRUf1es)  
 **Code**: TBD  
 **Area**: Object Detection / Open-Vocabulary Detection  
-**Keywords**: Open-Vocabulary Detection, DETR, Knowledge Distillation, Semantic Prototypes, Gradient Decoupling
+**Keywords**: Open-Vocabulary Detection, DETR, Knowledge Distillation, Semantic Prototypes, Gradient Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/](https://en.papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/)  
 
 ## TL;DR
 DeCo-DETR decouples "online text encoder invocation" and the "competition between localization and alignment" in open-vocabulary detection. It employs an LVLM to offline distill a reusable hierarchical semantic prototype pool as a substitute for the text encoder during inference and utilizes dual-stream gradient isolation to separate localization and semantic alignment training. This approach achieves a gain of 3.1--5.8 points on OV-COCO novel classes while compressing single-image inference latency to 135ms.

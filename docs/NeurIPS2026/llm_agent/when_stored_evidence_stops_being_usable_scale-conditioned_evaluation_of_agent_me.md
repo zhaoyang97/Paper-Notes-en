@@ -12,13 +12,17 @@ tags:
   - "Failure Regime Decomposition"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.07313](https://arxiv.org/abs/2605.07313)  
 **OpenReview**: [https://openreview.net/forum?id=LXvDQgan2w](https://openreview.net/forum?id=LXvDQgan2w)  
 **Area**: LLM Agent  
-**Keywords**: Agent Memory Evaluation, Scale-Conditioned Evaluation, Evidence-Preserving Scaling, Interaction Burden, Failure Regime Decomposition
+**Keywords**: Agent Memory Evaluation, Scale-Conditioned Evaluation, Evidence-Preserving Scaling, Interaction Burden, Failure Regime Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/](https://en.papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/)  
 
 ## TL;DR
 This paper introduces a scale-conditioned evaluation protocol for agent memory under evidence-preserving growth, diagnosing memory usability through four trajectory-level metrics: budget-compliant reliability (Pass@B), tail memory-call burden (P90R), failure-regime decomposition, and usable-scale boundary.

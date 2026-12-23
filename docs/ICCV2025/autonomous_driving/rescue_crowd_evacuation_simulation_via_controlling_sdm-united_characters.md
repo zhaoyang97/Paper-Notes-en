@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d1a443830e15e989
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/) for clean math rendering, diagrams, and cross-venue search.
+
 # RESCUE: Crowd Evacuation Simulation via Controlling SDM-United Characters
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: d1a443830e15e989
 - **Code**: [Project Page](http://cic.tju.edu.cn/faculty/likun/projects/RESCUE)
 - **Area**: Autonomous Driving
 - **Keywords**: Crowd evacuation simulation, social force model, physics engine, personalized gait, 3D character control
+- **Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/](https://en.papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/)
 
 ## TL;DR
 

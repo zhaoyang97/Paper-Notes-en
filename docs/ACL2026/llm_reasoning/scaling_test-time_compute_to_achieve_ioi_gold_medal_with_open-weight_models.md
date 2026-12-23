@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b69b1f35e00a9768
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/scaling_test-time_compute_to_achieve_ioi_gold_medal_with_open-weight_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/scaling_test-time_compute_to_achieve_ioi_gold_medal_with_open-weight_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Test-Time Compute to Achieve IOI Gold Medal with Open-Weight Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.14232](https://arxiv.org/abs/2510.14232)  
 **Code**: [NVIDIA-NeMo/Skills](https://github.com/NVIDIA-NeMo/Skills/tree/main/recipes)  
 **Area**: LLM Reasoning  
-**Keywords**: test-time compute, competitive programming, IOI, behavioral clustering, open-weight models
+**Keywords**: test-time compute, competitive programming, IOI, behavioral clustering, open-weight models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/scaling_test-time_compute_to_achieve_ioi_gold_medal_with_open-weight_models/](https://en.papernotes.org/ACL2026/llm_reasoning/scaling_test-time_compute_to_achieve_ioi_gold_medal_with_open-weight_models/)  
 
 ## TL;DR
 

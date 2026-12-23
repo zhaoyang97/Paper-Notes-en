@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: ac9a93835b1b1faa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/) for clean math rendering, diagrams, and cross-venue search.
+
 # FATE: A Formal Benchmark Series for Frontier Algebra of Multiple Difficulty Levels
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: ac9a93835b1b1faa
 **Code**: [https://github.com/frenzymath/FATE](https://github.com/frenzymath/FATE) (Evaluation code [FATE-Eval](https://github.com/frenzymath/FATE-Eval))  
 **Area**: Formal Theorem Proving / Mathematical Reasoning Benchmark  
 **Keywords**: Formal Proof, Lean, Mathlib, Abstract Algebra, Commutative Algebra, Difficulty Grading, Autoformalization, LLM Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/](https://en.papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/)  
 
 ## TL;DR
 FATE is a series of Lean formalization benchmarks for **research-level abstract and commutative algebra**. By utilizing three difficulty levels—FATE-M/H/X (ranging from undergraduate exercises to beyond Ph.D. qualifying exams)—it pushes current top models to their limits: the best models achieve only 3% on FATE-H and 0% on FATE-X. Through a two-stage decomposition of "Natural Language Reasoning + Formalization," the study identifies that the primary bottleneck is not mathematical capability but the **translation of a correct natural language proof into precise Lean code**.

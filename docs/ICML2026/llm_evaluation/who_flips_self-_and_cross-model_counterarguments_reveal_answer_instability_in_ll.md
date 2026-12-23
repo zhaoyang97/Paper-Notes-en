@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b1b1326a9f2af4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/who_flips_self-_and_cross-model_counterarguments_reveal_answer_instability_in_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/who_flips_self-_and_cross-model_counterarguments_reveal_answer_instability_in_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who Flips? Self- and Cross-Model Counterarguments Reveal Answer Instability in LLMs
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 1b1b1326a9f2af4c
 **Code**: https://github.com/nafisenik/WhoFlips  
 **Area**: LLM Evaluation / Robustness / Sycophancy  
 **Keywords**: Answer Stability, Counterargument Challenges, Sycophancy, Self-Attribution, MaxFlip  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/who_flips_self-_and_cross-model_counterarguments_reveal_answer_instability_in_ll/](https://en.papernotes.org/ICML2026/llm_evaluation/who_flips_self-_and_cross-model_counterarguments_reveal_answer_instability_in_ll/)  
 
 ## TL;DR
 The paper proposes a two-stage evaluation protocol centered on "providing counterarguments without social pressure," quantifying the probability (Answer Flip Rate) that an LLM "changes its mind" after answering correctly when challenged by an argument supporting a wrong option. It finds that flip rates across seven frontier models diverge massively from 17.5% to 97.3%, and attributing arguments to the model's "own previous writing" further increases flipping. Finally, an optimal cross-model selection is used to construct a "most toxic" challenge set, MaxFlip.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14fe4f196c8d5f14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/) for clean math rendering, diagrams, and cross-venue search.
+
 # DenseMarks: Learning Canonical Embeddings for Head Images via Point Trajectories
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KOvRxAMBzV](https://openreview.net/forum?id=KOvRxAMBzV)  
 **Code**: To be confirmed (Authors state code and checkpoints will be released)  
 **Area**: Human Understanding / Dense Correspondence / Head Tracking  
-**Keywords**: Canonical Embeddings, Dense Correspondence, Point Trajectories, Contrastive Learning, Head Tracking
+**Keywords**: Canonical Embeddings, Dense Correspondence, Point Trajectories, Contrastive Learning, Head Tracking  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/](https://en.papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/)  
 
 ## TL;DR
 DenseMarks uses a ViT embedder to map **every pixel** of a head image to coordinates in a 3D canonical unit cube. Trained using automated pairs from off-the-shelf point trackers on in-the-wild talking head videos combined with contrastive loss, it achieves a cross-identity, cross-pose consistent, and interpretable dense correspondence representation, reaching SOTA in geometry-aware point matching and monocular head tracking.

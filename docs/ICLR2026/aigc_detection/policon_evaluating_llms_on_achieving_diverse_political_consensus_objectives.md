@@ -15,10 +15,14 @@ date: 2026-05-08
 content_hash: c73285507445de68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/policon_evaluating_llms_on_achieving_diverse_political_consensus_objectives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/policon_evaluating_llms_on_achieving_diverse_political_consensus_objectives/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoliCon: Evaluating LLMs on Achieving Diverse Political Consensus Objectives
 
 **Conference**: ICLR 2026  
-**arXiv**: [2505.19558](https://arxiv.org/abs/2505.19558)
+**arXiv**: [2505.19558](https://arxiv.org/abs/2505.19558)  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/policon_evaluating_llms_on_achieving_diverse_political_consensus_objectives/](https://en.papernotes.org/ICLR2026/aigc_detection/policon_evaluating_llms_on_achieving_diverse_political_consensus_objectives/)  
 
 **Code**: Yes  
 **Area**: AIGC Detection / LLM Evaluation

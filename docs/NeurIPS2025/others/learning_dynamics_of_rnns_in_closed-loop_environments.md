@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: db89b89a6ee7cdd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/learning_dynamics_of_rnns_in_closed-loop_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/learning_dynamics_of_rnns_in_closed-loop_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Dynamics of RNNs in Closed-Loop Environments
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13567](https://arxiv.org/abs/2505.13567)  
 **Code**: [GitHub](https://github.com/yoavger/closed_loop_rnn_learning_dynamics)  
 **Area**: Theory / Recurrent Neural Networks / Control Theory
-**Keywords**: RNN learning dynamics, closed-loop learning, open-loop vs. closed-loop, control theory, internal representations
+**Keywords**: RNN learning dynamics, closed-loop learning, open-loop vs. closed-loop, control theory, internal representations  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/learning_dynamics_of_rnns_in_closed-loop_environments/](https://en.papernotes.org/NeurIPS2025/others/learning_dynamics_of_rnns_in_closed-loop_environments/)  
 
 ## TL;DR
 

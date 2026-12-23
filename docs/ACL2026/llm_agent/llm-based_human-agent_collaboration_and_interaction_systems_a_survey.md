@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afdf262fafd96c6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2505.00753](https://arxiv.org/abs/2505.00753)  
 **Code**: https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems  
 **Area**: LLM Agent  
-**Keywords**: human-in-the-loop, agent orchestration, human feedback, human agency scale, LLM-HAS
+**Keywords**: human-in-the-loop, agent orchestration, human feedback, human agency scale, LLM-HAS  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/](https://en.papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/)  
 
 ## TL;DR
 This paper provides the first systematic review of "LLM-based Human-Agent Collaboration and Interaction Systems (LLM-HAS)"—reintegrating humans into the agent loop. It establishes a unified taxonomy across five dimensions (Environment/Profiling, Human Feedback, Interaction Type, Orchestration, and Communication) and introduces a Human Agency Scale (A1–A5) to quantify the necessary depth of human involvement in tasks.

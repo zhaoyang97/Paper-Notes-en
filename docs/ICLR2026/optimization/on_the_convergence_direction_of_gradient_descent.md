@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fe2444c5d9d0263
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Convergence Direction of Gradient Descent
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3U6wH7uAPZ](https://openreview.net/forum?id=3U6wH7uAPZ)  
 **Code**: TBD  
 **Area**: Optimization Theory / Gradient Descent Dynamics  
-**Keywords**: Gradient Descent, Convergence Direction, Edge of Stability, sharpness, Gradient Conjecture
+**Keywords**: Gradient Descent, Convergence Direction, Edge of Stability, sharpness, Gradient Conjecture  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/](https://en.papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/)  
 
 ## TL;DR
 This paper demonstrates that when Gradient Descent (GD) converges to a local strongly convex minimum, its trajectory does not approach from an arbitrary direction. Instead, it either **aligns to a fixed direction** (small learning rate) or **converges while oscillating back and forth along a straight line** (large learning rate). The boundary is exactly $\eta = 2/(\lambda_1+\lambda_n)$. This discrete version of the "Gradient Conjecture" also provides an explanation for the sharpness oscillation observed in the Edge of Stability phenomenon.

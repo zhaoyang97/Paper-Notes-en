@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f50a91ad8a450c7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT Vectors: Transferring and Probing the Reasoning Mechanisms of LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L1FUfBCL0c](https://openreview.net/forum?id=L1FUfBCL0c)  
 **Code**: To be confirmed (Original text states source code will be open-sourced)  
 **Area**: Interpretability / LLM Reasoning Mechanisms  
-**Keywords**: Chain-of-Thought, Task Vector, Activation Intervention, Reasoning Mechanism Probing, Parameter-Efficient
+**Keywords**: Chain-of-Thought, Task Vector, Activation Intervention, Reasoning Mechanism Probing, Parameter-Efficient  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/](https://en.papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/)  
 
 ## TL;DR
 This work compresses a Chain-of-Thought (CoT) reasoning process into a "CoT Vector" that can be directly added to hidden states. This approach enhances LLM multi-step reasoning with near-zero overhead (comparable to LoRA but with 3 orders of magnitude fewer trainable parameters) and serves as a probe revealing an internal "Perception—Reasoning—Expression" three-stage organization of LLM reasoning.

@@ -15,6 +15,9 @@ tags:
 - Context Drift
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2607.21604](https://arxiv.org/abs/2607.21604)  
 **Code**: [https://github.com/agiresearch/a-mem](https://github.com/agiresearch/a-mem)  
 **Area**: LLM Agent  
-**Keywords**: Agentic Memory Systems, KV Cache Reuse, Residual Correction, Prefill Acceleration, Context Drift
+**Keywords**: Agentic Memory Systems, KV Cache Reuse, Residual Correction, Prefill Acceleration, Context Drift  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/](https://en.papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/)  
 
 ## TL;DR
 AgentKVShift introduces a training-free, probe-guided chunk-level residual mean-shift correction that repairs unrefreshed KV cache entries for structured agentic memory, reaching near full-recompute accuracy with only 10%–30% refresh budget and achieving 2–3.5× prefill speedups.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fa988478044ed6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/conformal_risk_training_end-to-end_optimization_of_conformal_risk_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/conformal_risk_training_end-to-end_optimization_of_conformal_risk_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Risk Training: End-to-End Optimization of Conformal Risk Control
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08748](https://arxiv.org/abs/2510.08748)  
 **Code**: None (not mentioned in the paper)  
 **Area**: Machine Learning Theory / Risk Control
-**Keywords**: conformal prediction, risk control, CVaR, OCE risk, end-to-end training
+**Keywords**: conformal prediction, risk control, CVaR, OCE risk, end-to-end training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/conformal_risk_training_end-to-end_optimization_of_conformal_risk_control/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/conformal_risk_training_end-to-end_optimization_of_conformal_risk_control/)  
 
 ## TL;DR
 

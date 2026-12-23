@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 0fc82afbbbe0d113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far Are AI Scientists from Changing the World? A Survey of Autonomous Scientific Discovery
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1285/)  
 **Area**: LLM Reasoning  
-**Keywords**: AI Scientists, Autonomous Scientific Discovery, Closed-Loop Reasoning, Auditable Research Trajectories, Capability Evolution
+**Keywords**: AI Scientists, Autonomous Scientific Discovery, Closed-Loop Reasoning, Auditable Research Trajectories, Capability Evolution  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/](https://en.papernotes.org/EMNLP2026/llm_reasoning/how_far_are_ai_scientists_from_changing_the_world_a_survey_of_autonomous_scienti/)  
 
 ## TL;DR
 

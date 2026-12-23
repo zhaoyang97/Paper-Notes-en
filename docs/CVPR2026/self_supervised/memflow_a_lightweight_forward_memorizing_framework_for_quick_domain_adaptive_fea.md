@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b1c214d57af0bfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/memflow_a_lightweight_forward_memorizing_framework_for_quick_domain_adaptive_fea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/memflow_a_lightweight_forward_memorizing_framework_for_quick_domain_adaptive_fea/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemFlow: A Lightweight Forward Memorizing Framework for Quick Domain Adaptive Feature Mapping
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_MemFlow_A_Lightweight_Forward_Memorizing_Framework_for_Quick_Domain_Adaptive_CVPR_2026_paper.html)  
 **Code**: https://github.com/so-link/MemFlow  
 **Area**: Self-Supervised / Transfer Learning / Domain Adaptation  
-**Keywords**: Source-Free Domain Adaptation, Gradient-Free Learning, Forward Memorizing, Spiking Propagation, Edge Devices
+**Keywords**: Source-Free Domain Adaptation, Gradient-Free Learning, Forward Memorizing, Spiking Propagation, Edge Devices  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/memflow_a_lightweight_forward_memorizing_framework_for_quick_domain_adaptive_fea/](https://en.papernotes.org/CVPR2026/self_supervised/memflow_a_lightweight_forward_memorizing_framework_for_quick_domain_adaptive_fea/)  
 
 ## TL;DR
 MemFlow proposes a "forward memorizing framework" inspired by the brain's memory mechanism that entirely bypasses backpropagation. By freezing the backbone and using randomly connected neurons to record feature-label associations as Gaussian distributions—retrieved and fused based on confidence—it enables rapid on-device domain adaptation. It achieves up to a 10% improvement across four cross-domain datasets while consuming less than 1% of the time required by traditional domain adaptation methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a277733afb1235c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stepwise Multi-grained Boundary Detector for Point-Supervised Temporal Action Localization
 
 **Conference**: ECCV 2024  
 **Paper Link**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1159_ECCV_2024_paper.php)
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Point-Supervised Temporal Action Localization, Boundary Detection, Background Anchors, Multi-grained, Sparse Annotation
+**Keywords**: Point-Supervised Temporal Action Localization, Boundary Detection, Background Anchors, Multi-grained, Sparse Annotation  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/](https://en.papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)  
 
 ## TL;DR
 To address the semantic ambiguity of action boundaries caused by sparse annotations in point-supervised temporal action localization, this paper proposes a Stepwise Multi-grained Boundary Detector (SMBD). By employing a Background Anchor Generator (BAG) and a Dual Boundary Detector (DBD), SMBD provides fine-grained boundary supervision signals for training, achieving state-of-the-art performance on datasets such as THUMOS'14.

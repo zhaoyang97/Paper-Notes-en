@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: db5c5ea73a1a730b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributionally Robust Optimization via Generative Ambiguity Modeling
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: db5c5ea73a1a730b
 **Code**: [https://github.com/CIGLAB-Houston/GAS-DRO](https://github.com/CIGLAB-Houston/GAS-DRO)  
 **Area**: optimization  
 **Keywords**: Distributionally Robust Optimization, DRO, Generative Models, Diffusion Models, Ambiguity Set, OOD Generalization, Policy Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/](https://en.papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/)  
 
 ## TL;DR
 This paper defines the "ambiguity set" of DRO directly on the **parameter space** of generative models (Diffusion Models / VAEs). By using reconstruction loss to constrain the consistency between generated and nominal distributions, and solving the inner maximization via dual learning and policy optimization, the authors develop GAS-DRO—a tractable DRO algorithm capable of searching for worst-case distributions across different support sets.

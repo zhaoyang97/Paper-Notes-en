@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5658f3731a035f88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/when_correct_beliefs_collapse_epistemic_resilience_of_llms_under_clinical_pressu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/when_correct_beliefs_collapse_epistemic_resilience_of_llms_under_clinical_pressu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Erosion of Correct Beliefs: A Study of LLM Cognitive Resilience under Clinical Stress
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.23932](https://arxiv.org/abs/2605.23932)  
 **Code**: None  
 **Area**: LLM Evaluation / Robustness  
-**Keywords**: Clinical Sycophancy, Multi-turn Dialogue Stress, Belief Stability, Representation Engineering, Knowledge-Robustness Gap
+**Keywords**: Clinical Sycophancy, Multi-turn Dialogue Stress, Belief Stability, Representation Engineering, Knowledge-Robustness Gap  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/when_correct_beliefs_collapse_epistemic_resilience_of_llms_under_clinical_pressu/](https://en.papernotes.org/ACL2026/llm_evaluation/when_correct_beliefs_collapse_epistemic_resilience_of_llms_under_clinical_pressu/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 723373699527da3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # PosterReward: Unlocking Accurate Evaluation for High-Quality Graphic Design Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_PosterReward_Unlocking_Accurate_Evaluation_for_High-Quality_Graphic_Design_Generation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://alexlai2860.github.io/PosterReward/)  
 **Area**: Image Generation / Reward Models  
-**Keywords**: Poster Generation, Reward Model, Graphic Design Evaluation, AI Preference Data, Cascaded Training
+**Keywords**: Poster Generation, Reward Model, Graphic Design Evaluation, AI Preference Data, Cascaded Training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/](https://en.papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/)  
 
 ## TL;DR
 PosterReward automatically constructs a 70K poster preference dataset using consensus from multiple MLLMs and employs an "image analysis-driven" four-stage cascaded training. This results in the first reward model specifically designed to evaluate the generation quality of posters and graphic designs, improving accuracy from a baseline of 40%~53% to 86% on both self-built and public preference benchmarks.

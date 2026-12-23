@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 548fb03dc7caffc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Personalized Deep Research: Benchmarks and Evaluations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=51LIRzF53v](https://openreview.net/forum?id=51LIRzF53v)  
 **Code**: https://github.com/OPPO-PersonalAI/PersonalizedDeepResearchBench (Available)  
 **Area**: Agent / LLM Evaluation / Deep Research  
-**Keywords**: Deep Research Agents, Personalized Evaluation, Benchmark Construction, LLM-as-Judge, User Persona
+**Keywords**: Deep Research Agents, Personalized Evaluation, Benchmark Construction, LLM-as-Judge, User Persona  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/](https://en.papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/)  
 
 ## TL;DR
 The authors propose **PDR-Bench**, the first benchmark for "Personalized Deep Research," consisting of 250 personalized queries generated from 50 research tasks across 10 domains paired with 25 real user personas. Accompanying this is the **PQR Evaluation Framework** (Personalization alignment P / content Quality Q / factual Reliability R). Evaluations reveal that existing deep research systems "know how to write reports but fail to personalize," and while more user information improves personalization, implicit context is significantly less effective than explicit personas.

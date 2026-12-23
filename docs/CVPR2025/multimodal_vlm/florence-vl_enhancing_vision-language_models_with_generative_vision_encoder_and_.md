@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ed01be04322eb7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Florence-VL: Enhancing Vision-Language Models with Generative Vision Encoder and Depth-Breadth Fusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04424](https://arxiv.org/abs/2412.04424)  
 **Code**: [https://github.com/JiuhaiChen/Florence-VL](https://github.com/JiuhaiChen/Florence-VL)  
 **Area**: Multimodal VLM  
-**Keywords**: Generative Vision Encoder, Florence-2, Depth-Breadth Fusion, Multi-Task Feature Extraction, OCR Enhancement
+**Keywords**: Generative Vision Encoder, Florence-2, Depth-Breadth Fusion, Multi-Task Feature Extraction, OCR Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/)  
 
 ## TL;DR
 This work replaces CLIP with the generative vision foundation model Florence-2 as the vision encoder for VLMs. Through "Depth-Breadth Fusion" (DBFusion), it integrates low-level DaViT features with high-level features from three task prompts (caption, OCR, and grounding), achieving performance that surpasses multi-encoder approaches using only a single encoder with 576 tokens.

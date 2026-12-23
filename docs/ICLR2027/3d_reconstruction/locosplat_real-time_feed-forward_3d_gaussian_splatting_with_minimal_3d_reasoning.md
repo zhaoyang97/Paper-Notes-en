@@ -15,13 +15,17 @@ content_hash: 8407e5732d75129a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04351](https://arxiv.org/abs/2610.04351)  
 **OpenReview**: [https://openreview.net/forum?id=3nIgOGSdxt](https://openreview.net/forum?id=3nIgOGSdxt)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Feed-Forward 3D Reconstruction, Novel View Synthesis, Local-Context Aggregation, Real-Time Reconstruction
+**Keywords**: 3D Gaussian Splatting, Feed-Forward 3D Reconstruction, Novel View Synthesis, Local-Context Aggregation, Real-Time Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/](https://en.papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/)  
 
 ## TL;DR
 LoCoSplat replaces the heavy sparse 3D U-Net in feed-forward 3D Gaussian Splatting with a parameter-free two-scale grid average and a 0.14M-parameter pointwise MLP, enabling the entire encoder to run as a single fp16 CUDA graph at 30.3 FPS while outperforming VolSplat across RealEstate10K, ACID, and ScanNet (including +3.3 PSNR at 24 views).

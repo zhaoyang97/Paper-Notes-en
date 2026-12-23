@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da764c7ed649f56c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/making_models_unmergeable_via_scaling-sensitive_loss_landscape/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/making_models_unmergeable_via_scaling-sensitive_loss_landscape/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making Models Unmergeable via Scaling-Sensitive Loss Landscape
 
 **Conference**: ICML2026  
 **arXiv**: [2601.21898](https://arxiv.org/abs/2601.21898)  
 **Code**: TBD  
 **Area**: Model Merging / Model Protection / Model Compression  
-**Keywords**: Unmergeability, Model Merging Protection, LoRA, Loss Landscape, Scaling-sensitive
+**Keywords**: Unmergeability, Model Merging Protection, LoRA, Loss Landscape, Scaling-sensitive  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/making_models_unmergeable_via_scaling-sensitive_loss_landscape/](https://en.papernotes.org/ICML2026/model_compression/making_models_unmergeable_via_scaling-sensitive_loss_landscape/)  
 
 ## TL;DR
 TRAP² embeds "unmergeability" directly into published weight updates during the fine-tuning stage. By performing adversarial optimization on the "update scaling factor $s$", the model maintains high utility at the authorized $s=1$ but degrades rapidly at $s \neq 1$ (off-nominal scaling commonly introduced by merging pipelines). This approach avoids reliance on Transformer architectural symmetries or full weight access, protecting both LoRA adapters and full checkpoints across Transformer and non-Transformer backbones against unauthorized model merging.

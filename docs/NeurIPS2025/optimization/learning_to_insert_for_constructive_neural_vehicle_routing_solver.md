@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64687d2e903bde63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_to_insert_for_constructive_neural_vehicle_routing_solver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_to_insert_for_constructive_neural_vehicle_routing_solver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Insert for Constructive Neural Vehicle Routing Solver
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13904](https://arxiv.org/abs/2505.13904)  
 **Code**: [GitHub](https://github.com/CIAM-Group/L2C_Insert)  
 **Area**: Optimization
-**Keywords**: Vehicle Routing Problem, Neural Combinatorial Optimization, Insertion-based Construction, TSP, CVRP
+**Keywords**: Vehicle Routing Problem, Neural Combinatorial Optimization, Insertion-based Construction, TSP, CVRP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_to_insert_for_constructive_neural_vehicle_routing_solver/](https://en.papernotes.org/NeurIPS2025/optimization/learning_to_insert_for_constructive_neural_vehicle_routing_solver/)  
 
 ## TL;DR
 

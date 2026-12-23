@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14dcdd50896d15e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Pitfalls of KV Cache Compression
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 14dcdd50896d15e5
 **Code**: https://github.com/alexluchen/pitfalls-of-kv-cache-compression  
 **Area**: Model Compression / LLM Inference Efficiency  
 **Keywords**: KV cache compression, instruction following, system prompt leakage, eviction bias, fair eviction  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/](https://en.papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/)  
 
 ## TL;DR
 This paper identifies that KV cache compression leads to selective forgetting and system prompt leakage in multi-instruction prompts. The issue stems from uneven eviction across different instructions and the erroneous deletion of critical tokens. The authors propose two simple modifications—whitelist retention and fair eviction—to significantly reduce leakage and stabilize instruction following.

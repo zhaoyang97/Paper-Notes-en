@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 59fa52946f24066c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall
 
 **Conference**: ACL2026  
 **arXiv**: [2604.26243](https://arxiv.org/abs/2604.26243)  
 **Code**: https://github.com/seucoin/StratMem-Bench.git  
 **Area**: LLM Evaluation / Virtual Character Conversation / Long-term Memory  
-**Keywords**: strategic memory use, virtual characters, long-term conversation, memory selection, LLM evaluation
+**Keywords**: strategic memory use, virtual characters, long-term conversation, memory selection, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/](https://en.papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/)  
 
 ## TL;DR
 StratMem-Bench categorizes memories in virtual character conversations into three types: *must*, *nice*, and *irr*. It evaluates whether models can actively incorporate beneficial memories and suppress irrelevant ones while ensuring factual requirements are met. The results reveal that current powerful LLMs remains significantly unstable in "supportive memory selection."

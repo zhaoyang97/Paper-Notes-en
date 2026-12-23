@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: b686013f2d267e62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/hard_to_be_heard_phoneme-level_asr_analysis_of_phonologically_complex_low-resour/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/hard_to_be_heard_phoneme-level_asr_analysis_of_phonologically_complex_low-resour/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hard to Be Heard: Phoneme-Level ASR Analysis of Phonologically Complex, Low-Resource Endangered Languages
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18204](https://arxiv.org/abs/2604.18204)  
 **Code**: [GitHub](https://github.com/mahesh-ak/north_caucasian_asr) | [Data](https://huggingface.co/datasets/mahesh27/archi_rutul_asr)  
 **Area**: Speech Recognition / Low-resource Endangered Languages  
-**Keywords**: ASR, Low-resource, Endangered Languages, Phoneme-level Analysis, East Caucasian, wav2vec2, Whisper, Frequency Effects
+**Keywords**: ASR, Low-resource, Endangered Languages, Phoneme-level Analysis, East Caucasian, wav2vec2, Whisper, Frequency Effects  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/hard_to_be_heard_phoneme-level_asr_analysis_of_phonologically_complex_low-resour/](https://en.papernotes.org/ACL2026/audio_speech/hard_to_be_heard_phoneme-level_asr_analysis_of_phonologically_complex_low-resour/)  
 
 ## TL;DR
 

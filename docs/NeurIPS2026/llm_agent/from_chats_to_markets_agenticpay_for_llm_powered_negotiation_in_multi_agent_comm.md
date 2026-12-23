@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2602060080000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.06008](https://arxiv.org/abs/2602.06008)  
 **Code**: [https://github.com/SAIL-Research-Lab/AgenticPay](https://github.com/SAIL-Research-Lab/AgenticPay)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Multi-Agent Commerce, Multimodal Contract Game, Joint Welfare Maximization, Market Topology Benchmark
+**Keywords**: LLM Agent, Multi-Agent Commerce, Multimodal Contract Game, Joint Welfare Maximization, Market Topology Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/](https://en.papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/)  
 
 ## TL;DR
 AgenticPay is a unified benchmark and evaluation framework for multi-agent commercial negotiation spanning 4 realistic multimodal scenarios and 8 market topologies across 160 tasks; empirical findings demonstrate that while frontier LLMs reach verbal agreements quickly, they suffer major performance gaps in non-zero-sum value creation and competitive multi-party reasoning.

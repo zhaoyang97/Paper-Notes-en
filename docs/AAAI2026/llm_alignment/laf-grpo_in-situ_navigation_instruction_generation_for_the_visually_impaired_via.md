@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d5b32e02a468382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/laf-grpo_in-situ_navigation_instruction_generation_for_the_visually_impaired_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/laf-grpo_in-situ_navigation_instruction_generation_for_the_visually_impaired_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaF-GRPO: In-Situ Navigation Instruction Generation for the Visually Impaired via GRPO with LLM-as-Follower Reward
 
 **Conference**: AAAI 2026  
 **arXiv**: [2506.04070](https://arxiv.org/abs/2506.04070)  
 **Code**: [https://github.com/YiyiyiZhao/NIG4VI](https://github.com/YiyiyiZhao/NIG4VI)  
 **Area**: Robotics  
-**Keywords**: Visually impaired navigation, GRPO, VLM post-training, LLM-as-Follower, navigation instruction generation
+**Keywords**: Visually impaired navigation, GRPO, VLM post-training, LLM-as-Follower, navigation instruction generation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/laf-grpo_in-situ_navigation_instruction_generation_for_the_visually_impaired_via/](https://en.papernotes.org/AAAI2026/llm_alignment/laf-grpo_in-situ_navigation_instruction_generation_for_the_visually_impaired_via/)  
 
 ## TL;DR
 

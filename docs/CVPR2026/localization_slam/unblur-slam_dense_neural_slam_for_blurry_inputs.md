@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd299e3e960d8001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/unblur-slam_dense_neural_slam_for_blurry_inputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/unblur-slam_dense_neural_slam_for_blurry_inputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unblur-SLAM: Dense Neural SLAM for Blurry Inputs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26810](https://arxiv.org/abs/2603.26810)  
 **Code**: [https://github.com/SlamMate/Unblur-SLAM.git](https://github.com/SlamMate/Unblur-SLAM.git)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Blur-robust SLAM, 3DGS, Single-frame deblurring, Sub-frame modeling, Hybrid bundle adjustment
+**Keywords**: Blur-robust SLAM, 3DGS, Single-frame deblurring, Sub-frame modeling, Hybrid bundle adjustment  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/unblur-slam_dense_neural_slam_for_blurry_inputs/](https://en.papernotes.org/CVPR2026/localization_slam/unblur-slam_dense_neural_slam_for_blurry_inputs/)  
 
 ## TL;DR
 

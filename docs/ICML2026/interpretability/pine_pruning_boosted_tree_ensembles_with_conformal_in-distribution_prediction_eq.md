@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93a0742efeac1ee0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/) for clean math rendering, diagrams, and cross-venue search.
+
 # PINE: Pruning Boosted Tree Ensembles with Conformal In-Distribution Prediction Equivalence
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28068](https://arxiv.org/abs/2605.28068)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Tree Ensemble Pruning / Conformal Prediction  
-**Keywords**: Tree Ensemble Pruning, Faithful Pruning, Conformal Prediction, In-Distribution Equivalence, Chow-Liu Tree
+**Keywords**: Tree Ensemble Pruning, Faithful Pruning, Conformal Prediction, In-Distribution Equivalence, Chow-Liu Tree  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/](https://en.papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/)  
 
 ## TL;DR
 PINE contracts the "equivalence constraint" of faithful pruning for boosted tree ensembles from the entire input space to an "in-distribution region" $\mathcal{X}_{\text{ID}}(\alpha)$ defined by Chow-Liu tree likelihood and split conformal calibration. Using a single parameter $\alpha$ to smoothly control the compression-fidelity trade-off, it improves compression rates by up to 30% relative to FIPE across 12 public tabular datasets while providing provable guarantees that the probability of "prediction consistency before and after pruning" is at least $1-\alpha$.

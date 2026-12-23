@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16bb43a95d24d0d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChemActor: Enhancing Automated Extraction of Chemical Synthesis Actions with LLM-Generated Data
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.23520](https://arxiv.org/abs/2506.23520)  
 **Code**: [https://github.com/Zhanghahah/ChemActor](https://github.com/Zhanghahah/ChemActor)  
 **Area**: AIGC Detection  
-**Keywords**: Chemical synthesis action extraction, LLM data generation, distribution divergence data filtering, circle review metric, reaction-to-description conversion
+**Keywords**: Chemical synthesis action extraction, LLM data generation, distribution divergence data filtering, circle review metric, reaction-to-description conversion  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/](https://en.papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/)  
 
 ## TL;DR
 

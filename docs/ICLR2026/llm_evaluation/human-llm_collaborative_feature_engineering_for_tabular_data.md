@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35b6ca84faa6074c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/human-llm_collaborative_feature_engineering_for_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/human-llm_collaborative_feature_engineering_for_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-LLM Collaborative Feature Engineering for Tabular Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21060](https://arxiv.org/abs/2601.21060)  
 **Code**: None  
 **Area**: AutoML / Tabular Learning  
-**Keywords**: Feature Engineering, Human-in-the-loop, Bayesian Optimization, LLM, Tabular Data
+**Keywords**: Feature Engineering, Human-in-the-loop, Bayesian Optimization, LLM, Tabular Data  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/human-llm_collaborative_feature_engineering_for_tabular_data/](https://en.papernotes.org/ICLR2026/llm_evaluation/human-llm_collaborative_feature_engineering_for_tabular_data/)  
 
 ## TL;DR
 

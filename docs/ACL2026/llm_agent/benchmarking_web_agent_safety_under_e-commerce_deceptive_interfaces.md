@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de7c547d2e8fbe93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: de7c547d2e8fbe93
 **Code**: [Project Page webdecept.github.io](https://webdecept.github.io)  
 **Area**: LLM Agent / AI Safety  
 **Keywords**: Web agent safety, deceptive interfaces, dark patterns, e-commerce shopping, multimodal agents  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/](https://en.papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/)  
 
 ## TL;DR
 The authors developed **WebDecept**—a lightweight, pluggable "deceptive interface injection layer" that can insert seven types of common real-world deceptive patterns (pop-ups, banners, domain redirection, hidden cart additions, price changes, etc.) into the VisualWebArena e-commerce environment at specific trigger times to test the safety of multimodal web agents. The results show that advanced agents like GPT-5.1, Claude 4.5, and Gemini 2.5 are generally vulnerable, particularly to "hidden cart/total price manipulation," where they almost entirely failed, and safety prompts were unable to mitigate these risks.

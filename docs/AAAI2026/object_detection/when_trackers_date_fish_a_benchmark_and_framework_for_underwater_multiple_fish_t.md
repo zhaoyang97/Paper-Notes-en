@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36e5b4ce2fea5c09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/when_trackers_date_fish_a_benchmark_and_framework_for_underwater_multiple_fish_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/when_trackers_date_fish_a_benchmark_and_framework_for_underwater_multiple_fish_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Trackers Date Fish: A Benchmark and Framework for Underwater Multiple Fish Tracking
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2507.06400](https://arxiv.org/abs/2507.06400)  
 **Code**: [https://vranlee.github.io/SU-T/](https://vranlee.github.io/SU-T/)  
 **Area**: Object Detection  
-**Keywords**: Underwater Multiple Fish Tracking, MOT Benchmark, Unscented Kalman Filter, FishIoU, Nonlinear Motion Model
+**Keywords**: Underwater Multiple Fish Tracking, MOT Benchmark, Unscented Kalman Filter, FishIoU, Nonlinear Motion Model  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/when_trackers_date_fish_a_benchmark_and_framework_for_underwater_multiple_fish_t/](https://en.papernotes.org/AAAI2026/object_detection/when_trackers_date_fish_a_benchmark_and_framework_for_underwater_multiple_fish_t/)  
 
 ## TL;DR
 

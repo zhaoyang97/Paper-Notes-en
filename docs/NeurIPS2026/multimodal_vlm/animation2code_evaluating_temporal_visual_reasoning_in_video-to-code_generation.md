@@ -17,6 +17,9 @@ tags:
 - temporal dynamics
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=veADXfstkO](https://openreview.net/forum?id=veADXfstkO)  
 **Code**: [https://anya-ji.github.io/animation2code-website](https://anya-ji.github.io/animation2code-website)  
 **Area**: Multimodal VLM  
-**Keywords**: temporal visual reasoning, video-to-code generation, web animation de-rendering, multimodal evaluation, temporal dynamics
+**Keywords**: temporal visual reasoning, video-to-code generation, web animation de-rendering, multimodal evaluation, temporal dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/)  
 
 ## TL;DR
 Animation2Code introduces the first benchmark comprising 1,069 web animations for evaluating video-to-code de-rendering into executable HTML/CSS/JS, paired with human-aligned metrics that disentangle appearance fidelity from temporal alignment, revealing that frontier VLMs achieve strong appearance similarity (~0.84) but struggle severely with temporal motion reconstruction (~0.31).

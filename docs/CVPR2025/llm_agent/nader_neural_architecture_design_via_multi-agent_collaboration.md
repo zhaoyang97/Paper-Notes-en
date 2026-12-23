@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01fe53d1b672522b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # NADER: Neural Architecture Design via Multi-Agent Collaboration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19206](https://arxiv.org/abs/2412.19206)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: Neural Architecture Design, Multi-Agent Collaboration, LLM-driven NAS, DAG Representation, Experience Learning
+**Keywords**: Neural Architecture Design, Multi-Agent Collaboration, LLM-driven NAS, DAG Representation, Experience Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/](https://en.papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/)  
 
 ## TL;DR
 NADER models neural architecture design as a multi-LLM-agent collaborative task: a Reader extracts knowledge from papers, a Proposer generates improvement plans, a Modifier implements modifications using Directed Acyclic Graphs (DAGs), and a Reflector learns from failures. With only 10 trials, it surpasses the accuracy upper bound of the NAS-Bench-201 search space, achieving 74.51% on CIFAR-100 (compared to the best in-space search result of 73.51%).

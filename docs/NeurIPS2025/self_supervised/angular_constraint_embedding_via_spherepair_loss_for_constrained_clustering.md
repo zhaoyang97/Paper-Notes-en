@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd2233e5f8f89726
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/angular_constraint_embedding_via_spherepair_loss_for_constrained_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/angular_constraint_embedding_via_spherepair_loss_for_constrained_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Angular Constraint Embedding via SpherePair Loss for Constrained Clustering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.06907](https://arxiv.org/abs/2510.06907)  
 **Code**: Available (repository mentioned in the paper)  
 **Area**: Clustering / Representation Learning
-**Keywords**: Constrained clustering, angular embedding, SpherePair loss, deep constrained clustering, spherical representation
+**Keywords**: Constrained clustering, angular embedding, SpherePair loss, deep constrained clustering, spherical representation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/angular_constraint_embedding_via_spherepair_loss_for_constrained_clustering/](https://en.papernotes.org/NeurIPS2025/self_supervised/angular_constraint_embedding_via_spherepair_loss_for_constrained_clustering/)  
 
 ## TL;DR
 

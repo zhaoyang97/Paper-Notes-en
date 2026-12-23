@@ -14,6 +14,9 @@ tags:
 content_hash: 890480d582d9d7cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning-Trace Collapse: Evaluating the Loss of Explicit Reasoning During Fine-Tuning
 
 **Conference**: NeurIPS2026 (task-queue assignment; this note follows arXiv v2)  
@@ -21,6 +24,7 @@ content_hash: 890480d582d9d7cf
 **Code**: [https://github.com/itsluketwist/thinkpack/](https://github.com/itsluketwist/thinkpack/)  
 **Area**: LLM Reasoning  
 **Keywords**: reasoning-trace collapse, structural validity, supervised fine-tuning, loss masking, conditional evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning_trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine_t/)  
 
 ## TL;DR
 

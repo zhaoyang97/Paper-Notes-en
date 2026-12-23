@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ff7bc5fb9392fb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/ideator_jailbreaking_and_benchmarking_large_visionlanguage_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/ideator_jailbreaking_and_benchmarking_large_visionlanguage_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDEATOR: Jailbreaking and Benchmarking Large Vision-Language Models Using Themselves
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.00827](https://arxiv.org/abs/2411.00827)  
 **Code**: [https://github.com/roywang021/IDEATOR](https://github.com/roywang021/IDEATOR)  
 **Area**: Multimodal VLM / AI Safety / Adversarial Attack
-**Keywords**: jailbreak attack, VLM safety, red teaming, multimodal attack, safety benchmark
+**Keywords**: jailbreak attack, VLM safety, red teaming, multimodal attack, safety benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/ideator_jailbreaking_and_benchmarking_large_visionlanguage_m/](https://en.papernotes.org/ICCV2025/multimodal_vlm/ideator_jailbreaking_and_benchmarking_large_visionlanguage_m/)  
 
 ## TL;DR
 This paper proposes IDEATOR, the first black-box jailbreak framework that uses a VLM to red-team other VLMs. A weakly safety-aligned VLM (MiniGPT-4) serves as the attacker, generating semantically rich image–text jailbreak pairs in conjunction with Stable Diffusion. A breadth-depth exploration strategy iteratively refines attacks, achieving a 94% attack success rate (ASR) on MiniGPT-4 with an average of 5.34 queries, and transferring to LLaVA/InstructBLIP/Chameleon at 75–88%. The work also introduces VLJailbreakBench (3,654 samples) to expose safety vulnerabilities across 11 VLMs.

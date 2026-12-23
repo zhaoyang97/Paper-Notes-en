@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d47e004e1ab3a71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLA-Arena: An Open-Source Framework for Evaluating Vision-Language-Action Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.22539](https://arxiv.org/abs/2512.22539)  
 **Code**: https://github.com/VLA-Arena/VLA-Arena  
 **Area**: Robotics / Vision-Language-Action Models / Agent  
-**Keywords**: Vision-Language-Action Models, Benchmark Evaluation, Robotic Manipulation, Generalization Performance, Safety Constraints
+**Keywords**: Vision-Language-Action Models, Benchmark Evaluation, Robotic Manipulation, Generalization Performance, Safety Constraints  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/](https://en.papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/)  
 
 ## TL;DR
 VLA-Arena proposes a structured VLA benchmark—systematically quantifying difficulty through three orthogonal dimensions: task structure, language command, and visual observation. With 170 tasks, it reveals key deficiencies in generalization, visual perception, and safety of existing VLA models.

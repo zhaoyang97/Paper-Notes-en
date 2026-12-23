@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f9032d29e4e5381
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-View Attention Multiple-Instance Learning Enhanced by LLM Reasoning for Cognitive Distortion Detection
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.17292](https://arxiv.org/abs/2509.17292)  
 **Code**: [GitHub](https://github.com/cocoboldongle/MVACD)  
 **Area**: Medical NLP  
-**Keywords**: Cognitive Distortion Detection, Multiple-Instance Learning, LLM Reasoning, Psychological Decomposition, Gated Attention
+**Keywords**: Cognitive Distortion Detection, Multiple-Instance Learning, LLM Reasoning, Psychological Decomposition, Gated Attention  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/](https://en.papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/)  
 
 ## TL;DR
 

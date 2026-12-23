@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9eeaadc1234bcce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Diffusion Priors for 3D Mapping of the Dark Universe
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.00803](https://arxiv.org/abs/2606.00803)  
 **Code**: Data and code promised to be public (repository address not yet provided)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Dark matter mass mapping, Weak gravitational lensing, Diffusion priors, Posterior sampling, Cosmology
+**Keywords**: Dark matter mass mapping, Weak gravitational lensing, Diffusion priors, Posterior sampling, Cosmology  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/](https://en.papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/)  
 
 ## TL;DR
 This paper transforms the highly ill-posed cosmological inverse problem of "reconstructing the 3D dark matter distribution from weak gravitational lensing observations" into a diffusion model posterior sampling task. It utilizes N-body simulations to construct the Conicus3D light-cone dataset and trains a redshift-conditioned 2D diffusion prior. By coupling this data-driven prior with a differentiable weak lensing forward model using a modified DAPS algorithm, the approach significantly improves 3D/2D reconstruction correlations and power spectrum fidelity compared to Wiener filtering and Neural Ensemble baselines on simulated JWST COSMOS-Web surveys.

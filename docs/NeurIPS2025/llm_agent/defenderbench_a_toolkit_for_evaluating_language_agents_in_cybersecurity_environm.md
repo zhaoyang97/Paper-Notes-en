@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4c6a380e4ab69ac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/) for clean math rendering, diagrams, and cross-venue search.
+
 # DefenderBench: A Toolkit for Evaluating Language Agents in Cybersecurity Environments
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00739](https://arxiv.org/abs/2506.00739)  
 **Code**: [https://github.com/microsoft/DefenderBench](https://github.com/microsoft/DefenderBench)  
 **Area**: LLM Agent
-**Keywords**: Cybersecurity, LLM Agent, Benchmark, Vulnerability Detection, Network Intrusion Simulation
+**Keywords**: Cybersecurity, LLM Agent, Benchmark, Vulnerability Detection, Network Intrusion Simulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/](https://en.papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/)  
 
 ## TL;DR
 This paper presents DefenderBench, an open-source modular toolkit for systematically evaluating LLM agents across three categories of cybersecurity tasks—offensive, defensive, and knowledge understanding—covering five scenarios: network intrusion simulation, malicious content detection, code vulnerability detection/repair, and CTI knowledge QA. Benchmark results show that Claude-3.7-sonnet achieves the best overall performance (81.65 points).

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a69479ca5fdf713a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/causal_forcing_autoregressive_diffusion_distillation_done_right_for_high-quality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/causal_forcing_autoregressive_diffusion_distillation_done_right_for_high-quality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Forcing: Autoregressive Diffusion Distillation Done Right for High-Quality Real-Time Interactive Video
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02214](https://arxiv.org/abs/2602.02214)  
 **Code**: TBD  
 **Area**: Video Generation / Diffusion Distillation  
-**Keywords**: Autoregressive Video Generation, Diffusion Distillation, Causal Attention, Frame-wise Injectivity
+**Keywords**: Autoregressive Video Generation, Diffusion Distillation, Causal Attention, Frame-wise Injectivity  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/causal_forcing_autoregressive_diffusion_distillation_done_right_for_high-quality/](https://en.papernotes.org/ICML2026/model_compression/causal_forcing_autoregressive_diffusion_distillation_done_right_for_high-quality/)  
 
 ## TL;DR
 This paper identifies the theoretical requirement of "**frame-wise injectivity**" and proposes Causal Forcing—a method that replaces the **bidirectional teacher with an autoregressive teacher** for ODE distillation initialization. This avoids the performance collapse seen in Self-Forcing, achieving significant gains over Self-Forcing in dynamics (+19.3%), VisionReward (+8.7%), and instruction following (+16.7%), while maintaining the same inference latency (0.69s).

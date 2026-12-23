@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f91995fa4ca0524f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Navigation Instruction Generation with BEV Perception and Large Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15087](https://arxiv.org/abs/2407.15087)  
 **Code**: [Available](https://github.com/FanScy/BEVInstructor)  
 **Area**: Autonomous Driving / Embodied AI  
-**Keywords**: Navigation Instruction Generation, Bird's-Eye View Perception, Multimodal Large Language Models, Prompt Tuning, Iterative Refinement
+**Keywords**: Navigation Instruction Generation, Bird's-Eye View Perception, Multimodal Large Language Models, Prompt Tuning, Iterative Refinement  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/](https://en.papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/)  
 
 ## TL;DR
 

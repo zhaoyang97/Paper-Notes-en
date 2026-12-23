@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 8fb721b1ed265bbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/sampling-aware_adversarial_attacks_against_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/sampling-aware_adversarial_attacks_against_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sampling-aware Adversarial Attacks against Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vBmRQHW7en](https://openreview.net/forum?id=vBmRQHW7en)  
 **Area**: AI Security / LLM Adversarial Attacks  
-**Keywords**: Adversarial attacks, Jailbreak, Sampling, Compute allocation, Entropy maximization objective
+**Keywords**: Adversarial attacks, Jailbreak, Sampling, Compute allocation, Entropy maximization objective  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/sampling-aware_adversarial_attacks_against_large_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/sampling-aware_adversarial_attacks_against_large_language_models/)  
 
 ## TL;DR
 This paper points out that existing LLM adversarial attacks only consider whether "single-point greedy generation" is harmful, systematically underestimating model risks. The authors reformulate the attack as a compute allocation problem between "optimizing prompts" and "repeatedly sampling outputs." They demonstrate that by treating sampling as a first-class attack vector, the attack success rate can be increased by up to 37 percentage points and compute overhead can be reduced by up to two orders of magnitude under the same compute budget.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d569b3b1b9e8a3fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/) for clean math rendering, diagrams, and cross-venue search.
+
 # RiTeK: A Dataset for Large Language Models Complex Reasoning over Textual Knowledge Graphs in Medicine
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2410.13987](https://arxiv.org/abs/2410.13987)  
 **Code**: [https://github.com/ToneLi/Medical-Textual-KG-Reasoning-Benchmark](https://github.com/ToneLi/Medical-Textual-KG-Reasoning-Benchmark)  
 **Area**: Medical Imaging  
-**Keywords**: Textual Knowledge Graphs, Medical Question Answering, Complex Reasoning, Retrieval Systems, Topological Structure
+**Keywords**: Textual Knowledge Graphs, Medical Question Answering, Complex Reasoning, Retrieval Systems, Topological Structure  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/](https://en.papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/)  
 
 ## TL;DR
 

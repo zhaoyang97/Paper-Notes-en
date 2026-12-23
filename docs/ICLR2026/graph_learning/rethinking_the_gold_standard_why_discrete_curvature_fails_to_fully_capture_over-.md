@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e8028dc3cabb8ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking the Gold Standard: Why Discrete Curvature Fails to Fully Capture Over-squashing in GNNs?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QYtmqCoilk](https://openreview.net/forum?id=QYtmqCoilk)  
 **Code**: Anonymous link provided in the paper appendix (to be confirmed)  
 **Area**: Graph Learning / GNN Theory / Discrete Curvature / Over-squashing  
-**Keywords**: over-squashing, discrete curvature, Forman curvature, graph rewiring, MinHash
+**Keywords**: over-squashing, discrete curvature, Forman curvature, graph rewiring, MinHash  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/](https://en.papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/)  
 
 ## TL;DR
 This paper systematically refutes the "high negative curvature = over-squashing" gold standard in graph learning. By constructing a counterexample graph family, it proves that high negative curvature is a **sufficient but not necessary** condition for over-squashing. The authors propose the MOSR metric to quantify that curvature misses 30%–40% of squashed edges and introduce a new weighted curvature, WAF3, along with a linear-time MinHash approximation algorithm (23.6 seconds for a graph with 5 million edges, 133.7x faster than existing methods).

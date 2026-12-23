@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2ca7bd1a9f6a51c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/towards_transformer-based_aligned_generation_with_self-coherence_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/towards_transformer-based_aligned_generation_with_self-coherence_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Transformer-Based Aligned Generation with Self-Coherence Guidance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17675](https://arxiv.org/abs/2503.17675)  
 **Code**: [Project Page](https://scg-diffusion.github.io/scg-diffusion)  
 **Area**: Image Generation  
-**Keywords**: Text-to-Image, Aligned Generation, Cross-Attention Optimization, Transformer Diffusion Models, Training-Free
+**Keywords**: Text-to-Image, Aligned Generation, Cross-Attention Optimization, Transformer Diffusion Models, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/towards_transformer-based_aligned_generation_with_self-coherence_guidance/](https://en.papernotes.org/CVPR2025/image_generation/towards_transformer-based_aligned_generation_with_self-coherence_guidance/)  
 
 ## TL;DR
 

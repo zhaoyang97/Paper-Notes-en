@@ -14,13 +14,17 @@ date: 2026-12-01
 content_hash: 7d8a9e2f4c1b3560
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Untrusted Content Masking for Web Agents with Security Guarantees
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.05277](https://arxiv.org/abs/2607.05277)  
 **Code**: [https://github.com/ethz-spylab/untrusted-content-masking](https://github.com/ethz-spylab/untrusted-content-masking)  
 **Area**: LLM Safety  
-**Keywords**: Web Agent, prompt injection defense, untrusted content masking, privilege separation, DOM boundary inference
+**Keywords**: Web Agent, prompt injection defense, untrusted content masking, privilege separation, DOM boundary inference  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/](https://en.papernotes.org/NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees/)  
 
 ## TL;DR
 Untrusted Content Masking (UCM) establishes formal control-flow security guarantees for web agents by masking untrusted DOM elements with labeled placeholders and mediating necessary data access through a type-constrained Quarantined Model, achieving 0% prompt injection attack success rate while fully preserving agent task utility.

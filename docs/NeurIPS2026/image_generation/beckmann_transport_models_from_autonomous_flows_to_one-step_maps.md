@@ -17,13 +17,17 @@ tags:
 - Conservation Laws along Characteristics
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beckmann Transport Models: From Autonomous Flows to One-Step Maps
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2608.01692](https://arxiv.org/abs/2608.01692)  
 **Paper**: [https://arxiv.org/abs/2608.01692](https://arxiv.org/abs/2608.01692)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, Autonomous Flows, Beckmann Transportation, One-Step Generation, Conservation Laws along Characteristics
+**Keywords**: Flow Matching, Autonomous Flows, Beckmann Transportation, One-Step Generation, Conservation Laws along Characteristics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/](https://en.papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/)  
 
 ## TL;DR
 Addressing the reliance of traditional flow matching on time-conditioned networks and multi-step ODE integration, this paper proves that when the target distribution is supported on a lower-dimensional manifold with codimension at least two, a time-independent autonomous flow achieves exact pushforward measure transport via divergence balance, and introduces a kernel-free stop-gradient objective to learn one-step generative maps directly from samples.

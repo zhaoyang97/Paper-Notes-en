@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f8664407d6704a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consolidating Reinforcement Learning for Multimodal Discrete Diffusion Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9nxCJP4q0i](https://openreview.net/forum?id=9nxCJP4q0i)  
 **Code**: https://github.com/martian422/MaskGRPO  
 **Area**: Diffusion Models / Multimodal Generation  
-**Keywords**: Discrete Diffusion, GRPO, Reinforcement Learning, Importance Sampling, Text-Image Alignment
+**Keywords**: Discrete Diffusion, GRPO, Reinforcement Learning, Importance Sampling, Text-Image Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/)  
 
 ## TL;DR
 This paper proposes MaskGRPO, the first GRPO reinforcement learning framework capable of stably scaling to multimodal Discrete Diffusion Models (DDM). By providing a computable importance estimation and KL approximation for the intractable likelihood of DDM, and customizing re-masking and sampling strategies for "language" and "vision" modalities—fading-out AR re-masking for text and high-truncation random re-masking with the emerge sampler for images—it nearly doubles RL gains in mathematical reasoning, code, and text-to-image generation while accelerating training by up to 30%.

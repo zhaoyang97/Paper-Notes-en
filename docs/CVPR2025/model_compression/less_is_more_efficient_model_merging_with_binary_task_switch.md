@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea7aa3526e0f0faa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less is More: Efficient Model Merging with Binary Task Switch
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00054](https://arxiv.org/abs/2412.00054)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Model merging, task vector binarization, parameter redundancy, dynamic merging, efficient storage
+**Keywords**: Model merging, task vector binarization, parameter redundancy, dynamic merging, efficient storage  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/](https://en.papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/)  
 
 ## TL;DR
 Controlled experiments reveal that task vectors exhibit an "impulse characteristic"—only parameters with magnitudes exceeding a threshold make positive contributions to the task. Based on this, the T-Switch method is proposed to binarize task vectors into three components: activation switches, polarity switches, and scaling knobs, achieving dynamic model merging performance significantly superior to existing baselines while requiring only 1-3% of the storage space.

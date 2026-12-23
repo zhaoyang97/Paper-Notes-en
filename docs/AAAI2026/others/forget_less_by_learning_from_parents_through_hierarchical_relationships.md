@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e8c337758ebc8c2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/forget_less_by_learning_from_parents_through_hierarchical_relationships/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/forget_less_by_learning_from_parents_through_hierarchical_relationships/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forget Less by Learning from Parents Through Hierarchical Relationships
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.01892](https://arxiv.org/abs/2601.01892)  
 **Code**: None  
 **Area**: Continual Learning / Image Generation
-**Keywords**: Custom diffusion models, catastrophic forgetting, hyperbolic space, hierarchical relationships, concept learning
+**Keywords**: Custom diffusion models, catastrophic forgetting, hyperbolic space, hierarchical relationships, concept learning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/forget_less_by_learning_from_parents_through_hierarchical_relationships/](https://en.papernotes.org/AAAI2026/others/forget_less_by_learning_from_parents_through_hierarchical_relationships/)  
 
 ## TL;DR
 

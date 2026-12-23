@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c8b9f70e770de0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneDesigner: Controllable Multi-Object Image Generation with 9-DoF Pose Manipulation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.16666](https://arxiv.org/abs/2511.16666)  
 **Code**: [https://henghuiding.com/SceneDesigner/](https://henghuiding.com/SceneDesigner/) (Project Page)  
 **Area**: Controllable Image Generation / 3D-Aware Generation  
-**Keywords**: 9DoF Pose Control, CNOCS Representation, Multi-Object Generation, Reinforcement Learning Fine-tuning, ControlNet
+**Keywords**: 9DoF Pose Control, CNOCS Representation, Multi-Object Generation, Reinforcement Learning Fine-tuning, ControlNet  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/](https://en.papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/)  
 
 ## TL;DR
 SceneDesigner introduces a CNOCS map representation combined with a two-stage reinforcement learning training strategy, achieving for the first time precise 9D pose control (position, size, and orientation) over multiple objects, significantly outperforming existing methods in both controllability and generation quality.

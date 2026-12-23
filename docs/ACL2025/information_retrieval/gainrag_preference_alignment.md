@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df13eb6b2fccdd78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/gainrag_preference_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/gainrag_preference_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # GainRAG: Preference Alignment in Retrieval-Augmented Generation through Gain Signal Synthesis
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.18710](https://arxiv.org/abs/2505.18710)  
 **Code**: [https://github.com/liunian-Jay/GainRAG](https://github.com/liunian-Jay/GainRAG)  
 **Area**: Information Retrieval / RAG  
-**Keywords**: RAG, Preference Alignment, Contrastive Decoding, Gain Signal, Passage Selection
+**Keywords**: RAG, Preference Alignment, Contrastive Decoding, Gain Signal, Passage Selection  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/gainrag_preference_alignment/](https://en.papernotes.org/ACL2025/information_retrieval/gainrag_preference_alignment/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98a5b9caad5c4c54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/model_merging_scaling_laws_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/model_merging_scaling_laws_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Merging Scaling Laws in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.24244](https://arxiv.org/abs/2509.24244)  
 **Code**: https://github.com/InfiXAI/Merging-Scaling-Law (Available)  
 **Area**: LLM Pre-training / Model Merging / Scaling Law  
-**Keywords**: Model merging, scaling law, power law, task arithmetic, TIES/DARE
+**Keywords**: Model merging, scaling law, power law, task arithmetic, TIES/DARE  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/model_merging_scaling_laws_in_large_language_models/](https://en.papernotes.org/ICML2026/model_compression/model_merging_scaling_laws_in_large_language_models/)  
 
 ## TL;DR
 The authors empirically derived a dual-axis power law of the form $L=L_*+BN^{-\beta}+A_0 N^{-\gamma}/(k+b)$ using 10,866 merged models. The base scale $N$ determines the performance floor, while the number of experts $k$ determines the tail. Four mainstream merging methods (Average, TA, TIES, DARE) share the same curve, transforming the engineering questions of "how many experts to merge" and "when to stop" into a predictable and budgetable problem.

@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 5913f9810693b3eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/learning-augmented_facility_location_mechanisms_for_envy_ratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/learning-augmented_facility_location_mechanisms_for_envy_ratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning-Augmented Facility Location Mechanisms for Envy Ratio
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/learning-augmented_facility_location_mechanisms_for_envy_ratio/](https://en.papernotes.org/NeurIPS2025/llm_safety/learning-augmented_facility_location_mechanisms_for_envy_ratio/)  
 
 **arXiv**: [2512.11193](https://arxiv.org/abs/2512.11193)
 

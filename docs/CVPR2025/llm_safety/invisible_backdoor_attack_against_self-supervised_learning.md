@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87fd99914e9e14e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/invisible_backdoor_attack_against_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/invisible_backdoor_attack_against_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # INACTIVE: Invisible Backdoor Attack against Self-supervised Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.14672](https://arxiv.org/abs/2405.14672)  
 **Code**: [https://github.com/Zhang-Henry/INACTIVE](https://github.com/Zhang-Henry/INACTIVE)  
 **Area**: Safety  
-**Keywords**: SSL Backdoor, Invisible Trigger, HSV Color Space, Data Augmentation Decoupling, Contrastive Learning
+**Keywords**: SSL Backdoor, Invisible Trigger, HSV Color Space, Data Augmentation Decoupling, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/invisible_backdoor_attack_against_self-supervised_learning/](https://en.papernotes.org/CVPR2025/llm_safety/invisible_backdoor_attack_against_self-supervised_learning/)  
 
 ## TL;DR
 

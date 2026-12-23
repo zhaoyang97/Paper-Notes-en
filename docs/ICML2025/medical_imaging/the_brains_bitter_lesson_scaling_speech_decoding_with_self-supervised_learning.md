@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 37c90b86ad9c63a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Brain's Bitter Lesson: Scaling Speech Decoding With Self-Supervised Learning
 
 **Conference**: ICML 2025  
@@ -24,6 +27,7 @@ content_hash: 37c90b86ad9c63a6
 **Code**: -  
 **Area**: Brain-Computer Interfaces / Self-Supervised Learning / Speech Decoding  
 **Keywords**: MEG, Self-Supervised Learning, Pretext Task, Speech Decoding, Cross-Subject Generalization, Brain Signals, Scaling  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning/](https://en.papernotes.org/ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning/)  
 
 ## TL;DR
 

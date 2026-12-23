@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3c49964c12e79039
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forecasting 3D Scanpaths in Egocentric Video
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3c49964c12e79039
 **Code**: None  
 **Area**: Human Understanding / Egocentric Vision / Gaze Prediction  
 **Keywords**: Egocentric video, 3D scanpath prediction, gaze prediction, canonical frame, cross-modal attention  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/](https://en.papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/)  
 
 ## TL;DR
 This paper extends the task of "predicting where a person will look next" from 2D images to egocentric videos for the first time. It defines a new task of **predicting future gaze sequences (3D scanpaths) within a 3D world coordinate system** and proposes a Transformer architecture that uses the "last observed camera pose" as a canonical frame to fuse video, head pose, and historical gaze, establishing the first baseline on the Aria Digital Twin dataset.

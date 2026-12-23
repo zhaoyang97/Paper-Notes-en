@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df483e2bd77f9c64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeUQI: Near-Optimal Uniform Quantization Parameter Initialization for Low-Bit LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.17595](https://arxiv.org/abs/2505.17595)  
 **Code**: Not yet public (Inference supported via BitBLAS for floating zero-points)  
 **Area**: Model Compression / Low-bit Quantization / PTQ  
-**Keywords**: Post-training quantization, uniform quantization, quantization parameter initialization, scale-zero point optimization, LLM deployment
+**Keywords**: Post-training quantization, uniform quantization, quantization parameter initialization, scale-zero point optimization, LLM deployment  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/](https://en.papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/)  
 
 ## TL;DR
 This paper points out that prevailing Post-Training Quantization (PTQ) methods all follow the Min-Max formula for initializing scale and zero-point. This legacy formula contains two long-overlooked constraints: "parameters determined by extreme values" and "zero-point must be an integer." The authors propose NeUQI, which removes these constraints by analytically solving for the optimal zero-point given a scale and employing a coarse-to-fine scale search. In LLaMA-2 7B 2-bit per-channel quantization, NeUQI reduces the C4 perplexity from 47.55 (Prev. SOTA MagR) to 17.50 and allows lightweight distillation to outperform the significantly more expensive PV-tuning.

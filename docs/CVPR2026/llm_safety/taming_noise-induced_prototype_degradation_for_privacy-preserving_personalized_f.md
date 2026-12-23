@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea7fa47aa1bb8cde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/taming_noise-induced_prototype_degradation_for_privacy-preserving_personalized_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/taming_noise-induced_prototype_degradation_for_privacy-preserving_personalized_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning
 
 **Conference**: CVPR2026  
 **arXiv**: [2604.27833](https://arxiv.org/abs/2604.27833)  
 **Code**: https://github.com/yuCoryx/ProtoPFL_VPDR  
 **Area**: Safety  
-**Keywords**: Prototype Federated Learning, Local Differential Privacy, Anisotropic Noise, Soft Clipping, Knowledge Distillation
+**Keywords**: Prototype Federated Learning, Local Differential Privacy, Anisotropic Noise, Soft Clipping, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/taming_noise-induced_prototype_degradation_for_privacy-preserving_personalized_f/](https://en.papernotes.org/CVPR2026/llm_safety/taming_noise-induced_prototype_degradation_for_privacy-preserving_personalized_f/)  
 
 ## TL;DR
 Addressing the issue where prototype-based personalized federated learning (ProtoPFL) injects isotropic Gaussian noise to satisfy local differential privacy (LDP) when sharing class prototypes—consequently drowning out discriminative dimensions—this paper proposes a client-side plugin, VPDR. It uses variance-adaptive VPP to shift noise budget from discriminative subspaces to redundant ones, and distillation-guided DCR to actively push feature norms toward the clipping threshold, significantly improving the privacy-utility trade-off under the same LDP guarantees.

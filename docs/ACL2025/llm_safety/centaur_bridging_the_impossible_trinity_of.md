@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 140a62f256b56e2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # CENTAUR: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.10652](https://arxiv.org/abs/2412.10652)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: privacy-preserving inference, SMPC, permutation matrix, Transformer, impossible trinity
+**Keywords**: privacy-preserving inference, SMPC, permutation matrix, Transformer, impossible trinity  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/](https://en.papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/)  
 
 ## TL;DR
 This paper proposes the Centaur framework, which integrates random permutation matrices and Secure Multi-Party Computation (SMPC) to break the "impossible trinity" in Privacy-Preserving Transformer Inference (PPTI)—simultaneously achieving strong privacy protection, 5-30x speedup, and plaintext-level inference accuracy.

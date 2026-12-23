@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d1cc6b517ca4e5a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDIT-Bench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d1cc6b517ca4e5a9
 **Code**: [https://github.com/waynchi/editbench](https://github.com/waynchi/editbench) (Leaderboard: [https://waynechi.com/edit-bench/](https://waynechi.com/edit-bench/))  
 **Area**: Code Intelligence / Benchmark  
 **Keywords**: Instructed Code Editing, Real-world Data, LLM Evaluation, Context Dependency, Multilingual  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/](https://en.papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/)  
 
 ## TL;DR
 EDIT-Bench transforms in-the-wild instructed code editing requests from nearly 500 real developers—captured via an in-house VSCode plugin—into 540 challenging problems with test harnesses. Evaluating 40 LLMs reveals that this is a difficult benchmark, with only one SOTA model exceeding a 60% success rate.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56e71e14f6029ce6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08980](https://arxiv.org/abs/2606.08980)  
 **Code**: https://github.com/Runsong123/EPS3D  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary, 3D Panoptic Segmentation, Feed-forward Reconstruction, 3D Gaussian, Semantic-Instance Mutual Enhancement
+**Keywords**: Open-vocabulary, 3D Panoptic Segmentation, Feed-forward Reconstruction, 3D Gaussian, Semantic-Instance Mutual Enhancement  
+**Web**: [https://en.papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/](https://en.papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/)  
 
 ## TL;DR
 EPS3D is the first end-to-end feed-forward open-vocabulary 3D panoptic segmentation framework. It directly predicts unified 3D panoptic Gaussians with semantic and instance attributes from unposed multi-view images in a single forward pass. By distilling 2D foundation models for supervision, it bypasses the need for 3D annotations. It introduces a semantic-instance mutual enhancement module for reciprocal calibration, achieving approximately 13% higher semantic mIoU than SOTA on Replica with an inference time of only 1 second per scene.

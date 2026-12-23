@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 021af09a982a2c35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Olbedo: An Albedo and Shading Aerial Dataset for Large-Scale Outdoor Environments
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22025](https://arxiv.org/abs/2602.22025)  
 **Code**: [Project](https://gdaosu.github.io/olbedo/)  
 **Area**: Remote Sensing  
-**Keywords**: Intrinsic Image Decomposition, Albedo, Aerial Dataset, Inverse Rendering, Urban Digital Twin
+**Keywords**: Intrinsic Image Decomposition, Albedo, Aerial Dataset, Inverse Rendering, Urban Digital Twin  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/](https://en.papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/)  
 
 ## TL;DR
 

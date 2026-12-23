@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fe9ecd88585196a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/ga-s3_comprehensive_social_network_simulation_with_group_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/ga-s3_comprehensive_social_network_simulation_with_group_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # GA-S3: Comprehensive Social Network Simulation with Group Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03532](https://arxiv.org/abs/2506.03532)  
 **Code**: [AI4SS/GAS-3](https://github.com/AI4SS/GAS-3)  
 **Area**: Other  
-**Keywords**: Social Network Simulation, Group Agent, LLM Agent, Network Traffic Prediction, Markov Network
+**Keywords**: Social Network Simulation, Group Agent, LLM Agent, Network Traffic Prediction, Markov Network  
+**Web**: [https://en.papernotes.org/ACL2025/others/ga-s3_comprehensive_social_network_simulation_with_group_agents/](https://en.papernotes.org/ACL2025/others/ga-s3_comprehensive_social_network_simulation_with_group_agents/)  
 
 ## TL;DR
 

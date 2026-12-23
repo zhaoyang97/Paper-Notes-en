@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35b05a0ad93da683
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/solving_inequality_proofs_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/solving_inequality_proofs_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Inequality Proofs with Large Language Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.07927](https://arxiv.org/abs/2506.07927)  
 **Code**: [IneqMath](https://ineqmath.github.io/)  
 **Area**: LLM/NLP
-**Keywords**: mathematical reasoning, inequality proving, LLM-as-Judge, benchmark, reasoning evaluation
+**Keywords**: mathematical reasoning, inequality proving, LLM-as-Judge, benchmark, reasoning evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/solving_inequality_proofs_with_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_nlp/solving_inequality_proofs_with_large_language_models/)  
 
 ## TL;DR
 

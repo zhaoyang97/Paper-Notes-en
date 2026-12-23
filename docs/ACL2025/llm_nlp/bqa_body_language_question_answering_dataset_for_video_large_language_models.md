@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 55b1f572342ee1c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bqa_body_language_question_answering_dataset_for_video_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bqa_body_language_question_answering_dataset_for_video_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # BQA: Body Language Question Answering Dataset for Video Large Language Models
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 55b1f572342ee1c0
 **Code/Data**: [HuggingFace](https://huggingface.co/datasets/naist-nlp/BQA)
 **Institution**: Nara Institute of Science and Technology (NAIST)
 **Area**: LLM (Other)  
-**Keywords**: Body language, VideoLLM, Emotion recognition, Multiple-choice QA, Social bias analysis, Multimodal CoT
+**Keywords**: Body language, VideoLLM, Emotion recognition, Multiple-choice QA, Social bias analysis, Multimodal CoT  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bqa_body_language_question_answering_dataset_for_video_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/bqa_body_language_question_answering_dataset_for_video_large_language_models/)  
 
 ## TL;DR
 

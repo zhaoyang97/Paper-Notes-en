@@ -13,13 +13,17 @@ date: 2026-10-27
 content_hash: f09467b5fe5a73a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Conversational Dynamics in Full-Duplex Spoken Models through Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.07148](https://arxiv.org/abs/2607.07148)  
 **OpenReview**: [https://openreview.net/forum?id=Xv1Cz6907L](https://openreview.net/forum?id=Xv1Cz6907L)  
 **Area**: Audio & Speech
-**Keywords**: Full-Duplex Spoken Dialogue, Reinforcement Learning, Conversational Dynamics Decoupling, GRPO, Turn-Taking
+**Keywords**: Full-Duplex Spoken Dialogue, Reinforcement Learning, Conversational Dynamics Decoupling, GRPO, Turn-Taking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/](https://en.papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/)  
 
 ## TL;DR
 To resolve the performance trade-off between interactive conversational dynamics and complex reasoning in full-duplex spoken dialogue models, this paper introduces DuplexPO, a reinforcement learning framework that decouples real-time floor-control decisions ("when to speak") from semantic content generation ("what to say") via window-level policy optimization.

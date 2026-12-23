@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1797356bd2bcda98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proxy3D: Efficient 3D Representations for Vision-Language Models via Semantic Clustering and Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.08064](https://arxiv.org/abs/2605.08064)  
 **Code**: https://wzzheng.net/Proxy3D (Project Page)  
 **Area**: Multimodal VLM / 3D Vision  
-**Keywords**: 3D Spatial Intelligence, Visual Token Compression, Semantic Clustering, Representation Alignment, Multi-stage Training
+**Keywords**: 3D Spatial Intelligence, Visual Token Compression, Semantic Clustering, Representation Alignment, Multi-stage Training  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/](https://en.papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/)  
 
 ## TL;DR
 Proxy3D clusters semantic features and geometric point clouds from video frames into a compact set of 3D "proxy" tokens based on "semantic groups." By utilizing the SpaceSpan dataset for multi-stage alignment training, the VLM achieves performance comparable to or better than SOTA in 3D QA, visual grounding, and spatial reasoning using only 700 visual tokens (less than 1/10 of competitors).

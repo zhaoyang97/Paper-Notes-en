@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8715167ac6ef71e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mass Conservation on Rails – Rethinking Physics-Informed Learning of Ice Flow Vector Fields
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.06286](https://arxiv.org/abs/2510.06286)  
 **Code**: [GitHub](https://github.com/kimbente/mass_conservation_on_rails)  
 **Area**: Remote Sensing / Physics-Informed Machine Learning
-**Keywords**: Divergence-free neural networks, physics-informed neural networks, ice flow modeling, mass conservation, vector field interpolation
+**Keywords**: Divergence-free neural networks, physics-informed neural networks, ice flow modeling, mass conservation, vector field interpolation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/](https://en.papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/)  
 
 ## TL;DR
 

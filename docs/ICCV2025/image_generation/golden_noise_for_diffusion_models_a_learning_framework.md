@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09fac1b017902651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Golden Noise for Diffusion Models: A Learning Framework
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.09502](https://arxiv.org/abs/2411.09502)  
 **Code**: [GitHub](https://github.com/xie-lab-ml/Golden-Noise-for-Diffusion-Models)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Noise Prompt, Golden Noise, Diffusion Models, Image Quality Enhancement, Plug-and-Play
+**Keywords**: Noise Prompt, Golden Noise, Diffusion Models, Image Quality Enhancement, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/](https://en.papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/)  
 
 ## TL;DR
 This paper introduces the concept of "Noise Prompt" and proposes a lightweight Noise Prompt Network (NPNet). By collecting 100K noise pairs via Re-denoise Sampling, NPNet is trained to transform random Gaussian noise into semantically informed "golden noise," serving as a plug-and-play module to improve the generation quality of SDXL and other diffusion models with only a 3% increase in inference time.

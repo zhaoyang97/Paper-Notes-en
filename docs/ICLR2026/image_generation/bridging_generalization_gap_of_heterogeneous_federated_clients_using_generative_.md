@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fd132edc5b163ab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/bridging_generalization_gap_of_heterogeneous_federated_clients_using_generative_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/bridging_generalization_gap_of_heterogeneous_federated_clients_using_generative_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Generalization Gap of Heterogeneous Federated Clients Using Generative Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fd132edc5b163ab9
 **Code**: None  
 **Area**: Federated Learning / Generative Models  
 **Keywords**: Model Heterogeneous Federated Learning, Variational Transposed Convolution, Synthetic Data Fine-tuning, Feature Distribution Alignment, Communication Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/bridging_generalization_gap_of_heterogeneous_federated_clients_using_generative_/](https://en.papernotes.org/ICLR2026/image_generation/bridging_generalization_gap_of_heterogeneous_federated_clients_using_generative_/)  
 
 ## TL;DR
 FedVTC proposes that in model-heterogeneous federated learning, each client uses a Variational Transposed Convolutional (VTC) network to generate synthetic data from aggregated feature distribution statistics to fine-tune local models. This significantly improves generalization without requiring public datasets while reducing communication and memory overhead.

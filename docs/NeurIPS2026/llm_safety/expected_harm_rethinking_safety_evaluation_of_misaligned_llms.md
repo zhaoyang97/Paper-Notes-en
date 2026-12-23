@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: e82de731b689deb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expected Harm: Rethinking Safety Evaluation of (Mis)Aligned LLMs
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: e82de731b689deb2
 **OpenReview**: [https://openreview.net/forum?id=6SIPt7cfSm](https://openreview.net/forum?id=6SIPt7cfSm)  
 **Code**: [https://github.com/chenyenshan/Expected-Harm](https://github.com/chenyenshan/Expected-Harm)  
 **Area**: Safety  
-**Keywords**: Large Language Model Safety, Jailbreak Attacks, Execution Cost, Expected Harm, Inverse Risk Calibration
+**Keywords**: Large Language Model Safety, Jailbreak Attacks, Execution Cost, Expected Harm, Inverse Risk Calibration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/](https://en.papernotes.org/NeurIPS2026/llm_safety/expected_harm_rethinking_safety_evaluation_of_misaligned_llms/)  
 
 ## TL;DR
 This paper introduces an Expected Harm framework that formulates real-world risk as the product of harm severity and execution likelihood (modeled as a decreasing function of execution cost), uncovering a pervasive "inverse risk calibration" where models over-defend against infeasible high-cost threats while remaining vulnerable to highly executable low-cost hazards, and exploits this structural blindness via cost-based decomposition to double jailbreak attack success rates.

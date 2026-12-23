@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d284f9fc6bf6d56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLQ: Bridging Modalities via Shared Latent Queries for Retrieval with Frozen MLLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.13710](https://arxiv.org/abs/2604.13710)  
 **Code**: <https://github.com/CnFaker/SLQ>  
 **Area**: Multimodal VLM / Cross-modal Retrieval / Parameter-Efficient Fine-Tuning  
-**Keywords**: Frozen MLLM, Shared Latent Queries, Knowledge-Aware Reasoning Retrieval, Contrastive Learning, KARR-Bench
+**Keywords**: Frozen MLLM, Shared Latent Queries, Knowledge-Aware Reasoning Retrieval, Contrastive Learning, KARR-Bench  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/](https://en.papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/)  
 
 ## TL;DR
 SLQ appends a small set of "Shared Latent Queries" $\mathbf{Q}$ to the end of image/text token sequences, leveraging the causal attention of the MLLM to aggregate global context. By **training only a few thousand query parameters** while keeping the MLLM frozen, it transforms the model into a retriever. It outperforms full fine-tuning and LoRA on COCO/Flickr30K. The authors also release KARR-Bench to evaluate "implicit knowledge reasoning" capabilities.

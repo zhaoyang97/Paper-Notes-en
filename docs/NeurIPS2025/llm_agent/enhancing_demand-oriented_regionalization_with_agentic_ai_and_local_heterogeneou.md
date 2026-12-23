@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a8d13ac5c64871c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/enhancing_demand-oriented_regionalization_with_agentic_ai_and_local_heterogeneou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/enhancing_demand-oriented_regionalization_with_agentic_ai_and_local_heterogeneou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Demand-Oriented Regionalization with Agentic AI and Local Heterogeneous Data for Adaptation Planning
 
 **Conference**: NeurIPS 2025 (UrbanAI Workshop)  
 **arXiv**: [2511.10857](https://arxiv.org/abs/2511.10857)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: Agentic AI, regionalization, urban planning, SOM, human-AI collaboration, disaster adaptation planning
+**Keywords**: Agentic AI, regionalization, urban planning, SOM, human-AI collaboration, disaster adaptation planning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/enhancing_demand-oriented_regionalization_with_agentic_ai_and_local_heterogeneou/](https://en.papernotes.org/NeurIPS2025/llm_agent/enhancing_demand-oriented_regionalization_with_agentic_ai_and_local_heterogeneou/)  
 
 ## TL;DR
 

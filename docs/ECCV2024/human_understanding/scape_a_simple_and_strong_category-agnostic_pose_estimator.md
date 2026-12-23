@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09b9f01fc5b0bbec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCAPE: A Simple and Strong Category-Agnostic Pose Estimator
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13483](https://arxiv.org/abs/2407.13483)  
 **Code**: [https://github.com/tiny-smart/SCAPE](https://github.com/tiny-smart/SCAPE)  
 **Area**: Human Understanding  
-**Keywords**: Category-Agnostic Pose Estimation, Few-Shot Learning, Transformer, Attention Mechanism, Keypoint Correlation
+**Keywords**: Category-Agnostic Pose Estimation, Few-Shot Learning, Transformer, Attention Mechanism, Keypoint Correlation  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/](https://en.papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)  
 
 ## TL;DR
 This work simplifies category-agnostic pose estimation (CAPE) to a pure self-attention feature matching problem, discarding explicit similarity matching and two-stage frameworks. It introduces a Global Keypoint Feature Perceiver (GKP) and a Keypoint Attention Refiner (KAR) to improve attention quality. On the MP-100 dataset under 1-shot and 5-shot settings, it outperforms the SOTA by 2.2 and 1.3 PCK respectively, while reducing parameter count and improving inference speed.

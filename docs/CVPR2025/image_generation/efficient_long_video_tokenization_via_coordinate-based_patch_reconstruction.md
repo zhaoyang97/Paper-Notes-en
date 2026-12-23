@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4561728f637a437b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Long Video Tokenization via Coordinate-based Patch Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14762](https://arxiv.org/abs/2411.14762)  
 **Code**: [https://huiwon-jang.github.io/coordtok](https://huiwon-jang.github.io/coordtok)  
 **Area**: Image/Video Generation  
-**Keywords**: Video Tokenizer, Triplane Representation, Coordinate Reconstruction, Long Video Encoding, Video Compression, Diffusion Generation
+**Keywords**: Video Tokenizer, Triplane Representation, Coordinate Reconstruction, Long Video Encoding, Video Compression, Diffusion Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/](https://en.papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/)  
 
 ## TL;DR
 

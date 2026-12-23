@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eef64918be7867d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointMAC: Meta-Learned Adaptation for Robust Test-Time Point Cloud Completion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10365](https://arxiv.org/abs/2510.10365)  
 **Code**: Project page  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point cloud completion, test-time adaptation, meta-learning, MAML, self-supervised learning
+**Keywords**: Point cloud completion, test-time adaptation, meta-learning, MAML, self-supervised learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/](https://en.papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/)  
 
 ## TL;DR
 PointMAC is the first framework to introduce meta-auxiliary learning and test-time adaptation (TTA) into point cloud completion. It leverages Bi-Aux Units (random masked reconstruction + denoising) as self-supervised signals, employs MAML to align auxiliary objectives with the primary task, and at inference updates only the shared encoder for sample-level refinement, achieving state-of-the-art performance on synthetic, simulated, and real-world data.

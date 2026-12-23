@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a29b6f76381a0b46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Alignment Between Language Model Layers and Human Sentence Processing
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18563](https://arxiv.org/abs/2604.18563)  
 **Code**: https://github.com/kuribayashi4/internal_surprisal_targeted_assessment (Available)  
 **Area**: Interpretability / Cognition / Psycholinguistics  
-**Keywords**: surprisal, Logit-Lens, syntactic ambiguity, reading time, dual alignment
+**Keywords**: surprisal, Logit-Lens, syntactic ambiguity, reading time, dual alignment  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/](https://en.papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/)  
 
 ## TL;DR
 The authors use logit-lens to decode "internal surprisal" from each layer of 19 LMs (including GPT-2/Pythia/OPT) and discover a counter-intuitive "dual alignment": on naturalistic reading corpora, **shallow** layer surprisal aligns best with humans; however, on **syntactic challenge sentences** such as garden-path, NPS, NPZ, RC, and Attachment, **deep** layers align better. This corresponds to the human dual-mechanism reading model—"default shallow processing + switching to deep reanalysis when difficult"—and leads to the proposal of using the difference in surprisal between shallow and deep layers (KL/JS) as an "inter-layer prediction update" to serve as a supplementary feature for reading-time.

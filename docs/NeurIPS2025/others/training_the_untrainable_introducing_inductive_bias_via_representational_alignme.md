@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89b21af77ace7b17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training the Untrainable: Introducing Inductive Bias via Representational Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.20035](https://arxiv.org/abs/2410.20035)  
 **Code**: [GitHub](https://untrainable-networks.github.io)  
 **Area**: Deep Learning / Architectural Inductive Bias
-**Keywords**: Inductive Bias, Representational Alignment, CKA, Architectural Prior, Knowledge Distillation
+**Keywords**: Inductive Bias, Representational Alignment, CKA, Architectural Prior, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/](https://en.papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/)  
 
 ## TL;DR
 

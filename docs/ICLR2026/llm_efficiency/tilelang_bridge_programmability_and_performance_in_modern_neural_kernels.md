@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53a8b54f808c4a85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/) for clean math rendering, diagrams, and cross-venue search.
+
 # TileLang: Bridging Programmability and Performance in Modern Neural Network Operators
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jb1WkNSfUB](https://openreview.net/forum?id=Jb1WkNSfUB)  
 **Code**: https://github.com/tile-ai/tilelang (Available)  
 **Area**: LLM Efficiency  
-**Keywords**: GPU Operators, Compiler DSL, Tile Abstraction, Dataflow Graph, Auto-scheduling
+**Keywords**: GPU Operators, Compiler DSL, Tile Abstraction, Dataflow Graph, Auto-scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/](https://en.papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/)  
 
 ## TL;DR
 TileLang proposes a programmable GPU operator language where the "tile" is a first-class citizen. It explicitly exposes low-level knobs such as memory placement, data movement, and parallel partitioning to developers. By utilizing a unified Fused Tile-level Dataflow Graph (FTG) combined with a two-stage auto-completion process—"tile recommendation + tile inference"—it enables writing operators in under 70 lines of Python that achieve performance near hand-written CUDA. Compared to Triton, it achieves an average speedup of 3.02× on H100 and 2.65× on AMD.

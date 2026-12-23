@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8eae5b18c95e08b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Singular Vectors of Attention Heads Align with Features
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.13524](https://arxiv.org/abs/2602.13524)  
 **Code**: https://github.com/gaabrielfranco/svf-alignment (Available)  
 **Area**: Mechanistic Interpretability  
-**Keywords**: Attention Heads, SVD, Feature Alignment, Sparse Attention Decomposition, Linear Representation Hypothesis
+**Keywords**: Attention Heads, SVD, Feature Alignment, Sparse Attention Decomposition, Linear Representation Hypothesis  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/](https://en.papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/)  
 
 ## TL;DR
 This paper demonstrates, through both theory and toy models, "why and when" the singular vectors of the attention head QK matrix $\Omega = W_Q^\top W_K$ align with the feature directions actually used by the model. It proposes "Sparse Attention Decomposition" (SAD) as an observable signal to verify this alignment in real-world models (GPT-2 / Pythia).

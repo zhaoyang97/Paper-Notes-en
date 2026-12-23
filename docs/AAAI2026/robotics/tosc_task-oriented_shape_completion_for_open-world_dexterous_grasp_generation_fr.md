@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec1fffa1d9c9c329
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # TOSC: Task-Oriented Shape Completion for Open-World Dexterous Grasp Generation from Partial Point Clouds
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.05499](https://arxiv.org/abs/2601.05499)  
 **Code**: [github.com/SyKszzzzz/TOSC](https://github.com/SyKszzzzz/TOSC)  
 **Area**: Robotics  
-**Keywords**: Task-Oriented Shape Completion, Dexterous Grasping, Point Cloud Completion, Flow Matching, Foundation Models
+**Keywords**: Task-Oriented Shape Completion, Dexterous Grasping, Point Cloud Completion, Flow Matching, Foundation Models  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/](https://en.papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/)  
 
 ## TL;DR
 

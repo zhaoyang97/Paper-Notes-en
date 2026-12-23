@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87da7ef06192cd47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment Policy Optimization: Effective Segment-Level Credit Assignment in RL for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23564](https://arxiv.org/abs/2505.23564)  
 **Code**: [GitHub](https://github.com/AIFrameResearch/SPO)  
 **Area**: LLM Reasoning
-**Keywords**: credit assignment, segment-level advantages, Monte Carlo estimation, tree-based sampling, PPO improvement
+**Keywords**: credit assignment, segment-level advantages, Monte Carlo estimation, tree-based sampling, PPO improvement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_/)  
 
 ## TL;DR
 This paper proposes the SPO framework, which adopts segment-level (rather than token-level or trajectory-level) advantage estimation. Through a novel Monte Carlo method and tree-based sampling, SPO outperforms PPO and GRPO by 6–12 and 7–11 percentage points in short-CoT and long-CoT settings, respectively.

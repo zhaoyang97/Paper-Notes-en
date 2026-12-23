@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ed1b145e9fa60ebd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/unildiff_unlocking_the_power_of_diffusion_priors_for_all-in-one_image_restoratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/unildiff_unlocking_the_power_of_diffusion_priors_for_all-in-one_image_restoratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniLDiff: Unlocking the Power of Diffusion Priors for All-in-One Image Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_UniLDiff_Unlocking_the_Power_of_Diffusion_Priors_for_All-in-One_Image_CVPR_2026_paper.html)  
 **Area**: Image Restoration / Diffusion Models  
-**Keywords**: All-in-One Image Restoration, Latent Diffusion Models, Degradation-Aware Feature Fusion, Detail Expert Module, MoE
+**Keywords**: All-in-One Image Restoration, Latent Diffusion Models, Degradation-Aware Feature Fusion, Detail Expert Module, MoE  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/unildiff_unlocking_the_power_of_diffusion_priors_for_all-in-one_image_restoratio/](https://en.papernotes.org/CVPR2026/image_restoration/unildiff_unlocking_the_power_of_diffusion_priors_for_all-in-one_image_restoratio/)  
 
 ## TL;DR
 UniLDiff constructs a unified image restoration framework using Stable Diffusion XL as a backbone. It employs "Degradation-Aware Feature Fusion (DAFF)" to dynamically inject low-quality features into the diffusion trajectory at each denoising step and a "Detail Expert Module (DAEM)" in the decoder via MoE to recover high-frequency details lost during VAE compression. It achieves SOTA perceptual quality in multi-task, composite degradation, and zero-shot real-world degradation scenarios.

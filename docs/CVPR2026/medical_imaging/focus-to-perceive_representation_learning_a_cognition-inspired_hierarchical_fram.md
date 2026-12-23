@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c0fcf39f3a80dc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focus-to-Perceive Representation Learning: A Cognition-Inspired Hierarchical Framework for Endoscopic Video Analysis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25778](https://arxiv.org/abs/2603.25778)  
 **Code**: [Available](https://github.com/MLMIP/FPRL)  
 **Area**: Medical Imaging / Endoscopic Video Analysis  
-**Keywords**: Self-supervised learning, endoscopic video, hierarchical semantic modeling, masked reconstruction, Mamba
+**Keywords**: Self-supervised learning, endoscopic video, hierarchical semantic modeling, masked reconstruction, Mamba  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/](https://en.papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/)  
 
 ## TL;DR
 

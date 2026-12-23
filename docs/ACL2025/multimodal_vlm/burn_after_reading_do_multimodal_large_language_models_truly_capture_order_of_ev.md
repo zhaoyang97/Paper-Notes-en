@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c73cc6f6a67aa8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/burn_after_reading_do_multimodal_large_language_models_truly_capture_order_of_ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/burn_after_reading_do_multimodal_large_language_models_truly_capture_order_of_ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # Burn After Reading: Do Multimodal Large Language Models Truly Capture Order of Events in Image Sequences?
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.10415](https://arxiv.org/abs/2506.10415)  
 **Code**: [GitHub](https://github.com/yjsong22/TempVS)  
 **Area**: Multimodal VLM  
-**Keywords**: Temporal reasoning, multi-image understanding, event ordering, benchmark, multimodal large language models
+**Keywords**: Temporal reasoning, multi-image understanding, event ordering, benchmark, multimodal large language models  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/burn_after_reading_do_multimodal_large_language_models_truly_capture_order_of_ev/](https://en.papernotes.org/ACL2025/multimodal_vlm/burn_after_reading_do_multimodal_large_language_models_truly_capture_order_of_ev/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1346423dbfe31a21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Potential of Weighting Methods in Federated Learning through Communication Compression
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zOWljZMbCm](https://openreview.net/forum?id=zOWljZMbCm)  
 **Code**: None  
 **Area**: Federated Learning / Distributed Optimization / Communication Compression  
-**Keywords**: Weighted Federated Learning, Communication Compression, Saddle Point Problem, DIANA, Optimistic Extra-gradient
+**Keywords**: Weighted Federated Learning, Communication Compression, Saddle Point Problem, DIANA, Optimistic Extra-gradient  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/](https://en.papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/)  
 
 ## TL;DR
 This paper proposes ADI (Agnostic DIANA), which embeds "DIANA-style differential compression" into the solving of the agnostic weighted federated learning saddle point problem. This makes the two previously incompatible paths—"automatic weighting" and "communication compression"—simultaneously viable for the first time. By using a $\min_\theta\max_\pi$ weighting framework to combat data heterogeneity while only uploading compressed differential vectors and a scalar loss, it breaks the communication bottleneck. Theoretically, it covers exact gradient, stochastic gradient, and partial participation scenarios; experimentally, it achieves better convergence than pure compression baselines on heterogeneously partitioned CIFAR-10.

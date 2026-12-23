@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 276979b074c898d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Learning with Profile Mapping under Distribution Shifts and Drifts
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 276979b074c898d6
 **Code**: [https://github.com/dariofenoglio98/FEROMA](https://github.com/dariofenoglio98/FEROMA)  
 **Area**: Federated Learning / Distributed Optimization / Data Heterogeneity  
 **Keywords**: Federated Learning, Distribution Shift, Distribution Drift, Distribution Profile, Clustered FL, Personalized FL, Test-time Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/](https://en.papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/)  
 
 ## TL;DR
 FEROMA decouples "which models to aggregate with" from "client/cluster identity" to "data distribution profiles": each client extracts a lightweight, differentially private distribution profile. The similarity between profiles automatically determines whether the current round employs clustered aggregation, personalization, or global aggregation. This enables robust operation under simultaneous distribution shift (between clients) and distribution drift (over time), with costs comparable to FedAvg.

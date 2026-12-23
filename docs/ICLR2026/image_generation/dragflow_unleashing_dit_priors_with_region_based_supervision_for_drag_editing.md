@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0295506af70cd746
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/dragflow_unleashing_dit_priors_with_region_based_supervision_for_drag_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/dragflow_unleashing_dit_priors_with_region_based_supervision_for_drag_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DragFlow: Unleashing DiT Priors with Region Based Supervision for Drag Editing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0295506af70cd746
 **Code**: [GitHub](https://github.com/Edennnnnnnnnn/DragFlow)  
 **Area**: Diffusion Models / Image Editing  
 **Keywords**: Drag Editing, DiT, Region-Based Supervision, FLUX, Affine Transformation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/dragflow_unleashing_dit_priors_with_region_based_supervision_for_drag_editing/](https://en.papernotes.org/ICLR2026/image_generation/dragflow_unleashing_dit_priors_with_region_based_supervision_for_drag_editing/)  
 
 ## TL;DR
 The first framework to introduce the strong generative priors of FLUX (DiT) into drag editing. It replaces traditional point-level supervision with region-level affine supervision, combined with gradient mask hard constraints and adapter-enhanced inversion, significantly improving the quality of drag editing.

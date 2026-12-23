@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 238bd637d83859ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/prioritizing_perception-guided_self-supervision_a_new_paradigm_for_causal_modeli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/prioritizing_perception-guided_self-supervision_a_new_paradigm_for_causal_modeli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prioritizing Perception-Guided Self-Supervision: A New Paradigm for Causal Modeling in End-to-End Autonomous Driving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08214](https://arxiv.org/abs/2511.08214)  
 **Code**: Available  
 **Area**: Autonomous Driving / End-to-End Decision Making
-**Keywords**: Causal Confusion, Self-Supervised Learning, End-to-End Driving, Perception-Guided, Closed-Loop Evaluation
+**Keywords**: Causal Confusion, Self-Supervised Learning, End-to-End Driving, Perception-Guided, Closed-Loop Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/prioritizing_perception-guided_self-supervision_a_new_paradigm_for_causal_modeli/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/prioritizing_perception-guided_self-supervision_a_new_paradigm_for_causal_modeli/)  
 
 ## TL;DR
 

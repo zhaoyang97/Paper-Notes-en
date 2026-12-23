@@ -13,13 +13,17 @@ tags:
   - "Labor Economics"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/social_computing/working_with_ai_measuring_the_applicability_of_generative_ai_to_occupations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/social_computing/working_with_ai_measuring_the_applicability_of_generative_ai_to_occupations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Working with AI: Measuring the Applicability of Generative AI to Occupations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2507.07935](https://arxiv.org/abs/2507.07935)  
 **Code**: [https://github.com/microsoft/working-with-ai](https://github.com/microsoft/working-with-ai)  
 **Area**: Social Computing  
-**Keywords**: Generative AI, Occupational Applicability, Human-AI Collaboration, O*NET, Labor Economics
+**Keywords**: Generative AI, Occupational Applicability, Human-AI Collaboration, O*NET, Labor Economics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/social_computing/working_with_ai_measuring_the_applicability_of_generative_ai_to_occupations/](https://en.papernotes.org/NeurIPS2026/social_computing/working_with_ai_measuring_the_applicability_of_generative_ai_to_occupations/)  
 
 ## TL;DR
 Analyzing 200k real-world Microsoft Bing Copilot conversations, this paper introduces a dual-track classification pipeline distinguishing user goals from AI actions and formulates a coverage-completion-scope applicability metric, demonstrating that generative AI primarily impacts information work across virtually all occupations.

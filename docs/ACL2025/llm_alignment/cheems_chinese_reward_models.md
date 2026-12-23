@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 887026a1bf3f2c76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/cheems_chinese_reward_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/cheems_chinese_reward_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cheems: A Practical Guidance for Building and Evaluating Chinese Reward Models from Scratch
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17173](https://arxiv.org/abs/2502.17173)  
 **Code**: [https://github.com/AlignRM/CheemsRM](https://github.com/AlignRM/CheemsRM)  
 **Area**: RLHF Alignment  
-**Keywords**: reward model, Chinese preference, benchmark, distant supervision, RLHF
+**Keywords**: reward model, Chinese preference, benchmark, distant supervision, RLHF  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/cheems_chinese_reward_models/](https://en.papernotes.org/ACL2025/llm_alignment/cheems_chinese_reward_models/)  
 
 ## TL;DR
 To fill the gap in Chinese Reward Model resources, this paper constructs CheemsBench (the first large-scale Chinese RM evaluation benchmark) and CheemsPreference (the first large-scale Chinese preference dataset). Trained via human-machine collaborative annotation and a distant supervision filtering strategy, CheemsRM significantly outperforms all existing open-source RMs in Chinese scenarios.

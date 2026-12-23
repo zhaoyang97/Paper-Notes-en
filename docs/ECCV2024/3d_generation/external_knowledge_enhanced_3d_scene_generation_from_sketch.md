@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f98e64d6cbbe13b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/) for clean math rendering, diagrams, and cross-venue search.
+
 # External Knowledge Enhanced 3D Scene Generation from Sketch
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14121](https://arxiv.org/abs/2403.14121)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Scene Generation, Sketch-guided, External Knowledge Base, Diffusion Models, Knowledge Graph Reasoning
+**Keywords**: 3D Scene Generation, Sketch-guided, External Knowledge Base, Diffusion Models, Knowledge Graph Reasoning  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/](https://en.papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/)  
 
 ## TL;DR
 

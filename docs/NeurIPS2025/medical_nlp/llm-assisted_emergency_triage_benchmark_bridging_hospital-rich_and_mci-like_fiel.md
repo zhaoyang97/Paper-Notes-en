@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d0fa546e5f03cd69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Assisted Emergency Triage Benchmark: Bridging Hospital-Rich and MCI-Like Field Simulation
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: d0fa546e5f03cd69
 - **Code**: Not available
 - **Area**: Medical Imaging
 - **Keywords**: Emergency triage, large language models, benchmark dataset, deterioration prediction, MIMIC-IV
+- **Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/](https://en.papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/)
 
 ## TL;DR
 This work constructs an open, LLM-assisted emergency triage benchmark based on MIMIC-IV-ED, defining two evaluation scenarios—hospital-rich and mass casualty incident (MCI)-like field simulation—and providing baseline models along with SHAP-based interpretability analysis to promote reproducibility and accessibility in triage prediction research.

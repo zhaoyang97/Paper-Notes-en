@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0782a608b70e5049
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning by Analogy: A Causal Framework for Compositional Generalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Learning_by_Analogy_A_Causal_Framework_for_Compositional_Generalization_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Self-supervised / Causal Representation Learning / Diffusion Models  
-**Keywords**: Compositional Generalization, Causal Modularity, Latent Hierarchical Models, Identifiability, Text-to-Image Diffusion
+**Keywords**: Compositional Generalization, Causal Modularity, Latent Hierarchical Models, Identifiability, Text-to-Image Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/](https://en.papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/)  
 
 ## TL;DR
 This paper formalizes "compositional generalization by analogy"—a form of human cognition—into a latent hierarchical generative process using causal language (modularity + principle of minimal change). It proves that this structure supports compositional generalization for complex conceptual interactions and can be identifiably recovered from image-text pairs. Based on this, it interprets diffusion timesteps as conceptual hierarchies to develop HierDiff, which improves performance on DPG-Bench from ELLA's 74.91 to 79.28.

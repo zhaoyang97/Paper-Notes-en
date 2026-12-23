@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 6f531409bb95c46e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_for_generative_recommendati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_for_generative_recommendati/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActionPiece: Contextually Tokenizing Action Sequences for Generative Recommendation
+
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_for_generative_recommendati/](https://en.papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_for_generative_recommendati/)  
 
 ## TL;DR
 

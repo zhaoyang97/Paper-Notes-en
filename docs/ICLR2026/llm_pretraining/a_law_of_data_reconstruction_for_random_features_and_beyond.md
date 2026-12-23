@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 529755adf68d9ee9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Law of Data Reconstruction for Random Features (and Beyond)
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 529755adf68d9ee9
 **Code**: [https://github.com/iurada/data-reconstruction-law](https://github.com/iurada/data-reconstruction-law)  
 **Area**: Machine Learning Theory / Privacy  
 **Keywords**: Data Reconstruction, Over-parameterization, Random Features, Memorization, Privacy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/](https://en.papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/)  
 
 ## TL;DR
 This paper demonstrates an information-theoretical and algebraic "data reconstruction law" in random feature (RF) models: when the number of parameters $p \gg dn$ (where $d$ is data dimension and $n$ is the number of samples), the training data can be fully reconstructed. The universality of this threshold is verified across RF, two-layer networks, and ResNet using a projection loss optimization method.

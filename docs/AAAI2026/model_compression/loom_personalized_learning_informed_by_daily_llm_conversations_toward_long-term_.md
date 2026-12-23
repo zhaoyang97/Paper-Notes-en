@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1cf4ce3b1a42a06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/loom_personalized_learning_informed_by_daily_llm_conversations_toward_long-term_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/loom_personalized_learning_informed_by_daily_llm_conversations_toward_long-term_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LOOM: Personalized Learning Informed by Daily LLM Conversations Toward Long-Term Mastery via a Dynamic Learner Memory Graph
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21037](https://arxiv.org/abs/2511.21037)  
 **Code**: [github](https://anonymous.4open.science/r/LoomDemo)  
 **Area**: Video Understanding / Personalized Learning
-**Keywords**: Personalized Learning, LLM Conversations, Learner Memory Graph, Agentic Pipeline, Adaptive Curriculum
+**Keywords**: Personalized Learning, LLM Conversations, Learner Memory Graph, Agentic Pipeline, Adaptive Curriculum  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/loom_personalized_learning_informed_by_daily_llm_conversations_toward_long-term_/](https://en.papernotes.org/AAAI2026/model_compression/loom_personalized_learning_informed_by_daily_llm_conversations_toward_long-term_/)  
 
 ## TL;DR
 

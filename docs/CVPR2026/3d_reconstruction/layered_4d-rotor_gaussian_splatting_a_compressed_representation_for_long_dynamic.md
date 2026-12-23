@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 132f2d740dac21b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layered 4D-Rotor Gaussian Splatting: A Compressed Representation for Long Dynamic Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Layered_4D-Rotor_Gaussian_Splatting_A_Compressed_Representation_for_Long_Dynamic_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://m1sak1mei.github.io/layered-4d-rotor/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, dynamic scene reconstruction, long videos, representation compression, real-time rendering
+**Keywords**: 4D Gaussian Splatting, dynamic scene reconstruction, long videos, representation compression, real-time rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/](https://en.papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/)  
 
 ## TL;DR
 This paper proposes Layered 4D-Rotor Gaussian Splatting (L4DRotorGS), which organizes 4D Gaussians into a "layer + bucket" structure based on temporal spans. Equipped with a triple-buffer training framework and a hierarchically oriented quantization compression suite (factorized covariance quantization + layered compression + residual codebook quantization), L4DRotorGS achieves up to a 22.3× compression ratio and a bitrate below 1 MB/s for minute-long dynamic scene reconstruction, while maintaining high fidelity and real-time rendering of over 500 FPS.

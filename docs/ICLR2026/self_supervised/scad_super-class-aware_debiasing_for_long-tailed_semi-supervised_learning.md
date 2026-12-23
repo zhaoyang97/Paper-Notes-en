@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b8d8c641157a946c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCAD: Super-Class-Aware Debiasing for Long-Tailed Semi-Supervised Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b8d8c641157a946c
 **Code**: https://github.com/aitrics-tom/SCAD  
 **Area**: Long-Tailed Semi-Supervised Learning / Self-Supervised and Semi-Supervised Representation Learning  
 **Keywords**: Long-Tailed Semi-Supervised Learning, Pseudo-label Debiasing, logit adjustment, super-class, Local Class Imbalance  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/](https://en.papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/)  
 
 ## TL;DR
 SCAD identifies the issue of "local bias within semantically similar categories" in long-tailed semi-supervised learning. It utilizes automatically discovered super-class contexts to perform instance-level dynamic corrections for logit adjustment. SCAD consistently improves existing LTSSL methods on benchmarks such as CIFAR, STL, ImageNet-127, and Food101-LT.

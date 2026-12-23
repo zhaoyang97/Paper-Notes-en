@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b9e4110383ba53b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simple but Effective Triplet-Based Compression Strategies for Compact Visual Localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sattler_Simple_but_Effective_Triplet_Based_Compression_Strategies_for_Compact_Visual_Localization_CVPR_2026_paper_html)  
 **Code**: https://github.com/tsattler/triplet-based-structure-compression  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual Localization, Structure Compression, SfM Point Cloud, P3P, Triplet Sampling
+**Keywords**: Visual Localization, Structure Compression, SfM Point Cloud, P3P, Triplet Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/](https://en.papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/)  
 
 ## TL;DR
 In response to the long-standing problem of "SfM point cloud compression" in visual localization—which traditionally relies on solving complex optimization problems (Set Cover / Integer Programming / Quadratic Programming)—this paper proposes an **almost trivial** strategy: randomly sample triplets for each database image, estimate poses using P3P, and retain the points belonging to the triplets that yield the most accurate database image poses. By using "pose accuracy" as the direct selection criterion, combined with standard descriptor quantization, this approach matches or even exceeds the performance of current SOTA compression and learning-based methods.

@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 08581cd2105ae012
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regret Analysis of Retry-Based Bandits
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.20854](https://arxiv.org/abs/2605.20854)  
 **OpenReview**: [https://openreview.net/forum?id=sj9rADnnRU](https://openreview.net/forum?id=sj9rADnnRU)  
 **Area**: Reinforcement Learning  
-**Keywords**: multi-armed bandits, retry-based exploration, ReMax, regret analysis, asymptotic optimality
+**Keywords**: multi-armed bandits, retry-based exploration, ReMax, regret analysis, asymptotic optimality  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/](https://en.papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/)  
 
 ## TL;DR
 This paper presents the first frequentist regret analysis of the retry-based bandit algorithm ReMax, characterizing its optimal sampling distribution via an expected-improvement balance condition, proving an $O(\sqrt{(M-1)KT\log T})$ finite-time regret bound for any fixed retry budget $M \ge 2$, and establishing an asymptotic logarithmic bound within a factor of $M-1$ of the Lai–Robbins lower bound (and exact asymptotic optimality at $M=2$) on Gaussian instances with pairwise-distinct arm means.

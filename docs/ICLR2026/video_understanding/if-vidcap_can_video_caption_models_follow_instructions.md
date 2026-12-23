@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a83833c0f2c5e2b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # IF-VidCap: Can Video Caption Models Follow Instructions?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a83833c0f2c5e2b6
 **Code**: [https://if-vidcap.github.io/](https://if-vidcap.github.io/)  
 **Area**: Video Understanding / Video Captioning / Instruction Following Evaluation  
 **Keywords**: Controllable Video Captioning, Instruction Following, MLLM Evaluation, Benchmark, Constraint Satisfaction Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/](https://en.papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/)  
 
 ## TL;DR
 This paper proposes IF-VidCap—the first instruction-following evaluation benchmark for "controllable video captioning," featuring 1,400 composite instructions with an average of 6 constraints each. Using a systematic "format correctness + content correctness" dual-dimension automatic evaluation protocol to test 26 MLLMs, it was discovered that models specialized for dense captioning actually underperform general MLLMs under instruction constraints.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0b46ad0a4a91ef5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Customized vs. Generalist Transformer-based Models for Legal Contract Classification
 
 **Conference**: ACL2026  
 **arXiv**: [2508.07849](https://arxiv.org/abs/2508.07849)  
 **Code**: No public code link found in cache  
 **Area**: Legal NLP / Contract Classification / Domain Model Evaluation  
-**Keywords**: legal-specific models, contract classification, long-tail labels, macro-F1, domain pretraining
+**Keywords**: legal-specific models, contract classification, long-tail labels, macro-F1, domain pretraining  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/](https://en.papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/)  
 
 ## TL;DR
 This paper systematically compares the performance of 13 customized legal Transformer models and 9 general-purpose models on 3 English contract classification tasks. It finds that smaller models with contract-relevant pretraining, such as Legal-BERT and Contracts-BERT, generally outperform larger general-purpose models on long-tail legal labels.

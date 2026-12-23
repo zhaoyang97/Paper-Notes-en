@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3c3ded8f626d87b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exact Learning of Arithmetic with Differentiable Agents
 
 **Conference**: NeurIPS 2025 (MATH-AI Workshop)
 **arXiv**: [2511.22751](https://arxiv.org/abs/2511.22751)  
 **Code**: [GitHub](https://github.com/dngfra/differentiable-exact-algorithmic-learner)  
 **Area**: Neuro-Symbolic Computing / Length Generalization
-**Keywords**: differentiable FST, exact learning, arithmetic, length generalization, Turing-complete
+**Keywords**: differentiable FST, exact learning, arithmetic, length generalization, Turing-complete  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/](https://en.papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/)  
 
 ## TL;DR
 This paper proposes the Differentiable Finite-State Transducer (DFST), a Turing-complete and end-to-end differentiable model family that operates on a 2D symbol grid. Trained via Policy-Trajectory Observations (PTOs) derived from expert arithmetic computations, DFST achieves perfect generalization to 3,850-digit binary addition and 2,450-digit decimal addition using only 20 training samples of up to 3-digit addition, with zero observed errors.

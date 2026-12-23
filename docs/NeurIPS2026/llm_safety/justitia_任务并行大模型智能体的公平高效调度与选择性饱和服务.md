@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: 5eafed6ea5fd0df3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/justitia_任务并行大模型智能体的公平高效调度与选择性饱和服务/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/justitia_任务并行大模型智能体的公平高效调度与选择性饱和服务/) for clean math rendering, diagrams, and cross-venue search.
+
 # Justitia: Fair and Efficient Scheduling of Task-parallel LLM Agents with Selective Pampering
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.17015](https://arxiv.org/abs/2510.17015)  
 **Area**: LLM Safety  
-**Keywords**: LLM Agent Scheduling, Task Parallelism, Memory Bottleneck Modeling, Selective Pampering, Virtual Time Fair Queuing
+**Keywords**: LLM Agent Scheduling, Task Parallelism, Memory Bottleneck Modeling, Selective Pampering, Virtual Time Fair Queuing  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/justitia_任务并行大模型智能体的公平高效调度与选择性饱和服务/](https://en.papernotes.org/NeurIPS2026/llm_safety/justitia_任务并行大模型智能体的公平高效调度与选择性饱和服务/)  
 
 ## TL;DR
 To resolve the fundamental conflict between scheduling efficiency and fairness for task-parallel LLM agents on shared GPU clusters, Justitia introduces "selective pampering" based on virtual-time fair completion orders, combined with memory-centric quadratic KV token-time cost modeling and lightweight agent-specific MLP predictors, reducing average job completion time by 57.5% while mathematically guaranteeing a constant worst-case delay bound.

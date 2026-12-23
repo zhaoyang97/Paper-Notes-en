@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 761b5ed20a3c824b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuonBP: Faster Muon via Block-Periodic Orthogonalization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 761b5ed20a3c824b
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Muon, Gradient Orthogonalization, Model Parallelism, Communication Efficiency, LLM Pre-training, Distributed Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/](https://en.papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/)  
 
 ## TL;DR
 MuonBP enables each device to perform orthogonalization only on local shards under tensor parallelism, executing global orthogonalization every $P$ steps. By using two distinct learning rates—"block step" and "full step"—it eliminates the throughput loss caused by inter-device communication in Muon. On an 8B model, it achieves approximately 8% speedup over Muon with even better convergence results.

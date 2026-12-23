@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0405893bbc6606d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Network Slice Assignment via Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00040](https://arxiv.org/abs/2512.00040)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Network slicing, 5G resource allocation, LLM, integer programming, constrained optimization
+**Keywords**: Network slicing, 5G resource allocation, LLM, integer programming, constrained optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/](https://en.papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/)  
 
 ## TL;DR
 This paper investigates the use of LLMs (Claude series) for solving constrained optimization problems in 5G network slice resource allocation. Two approaches are proposed: zero-shot LLM direct assignment and LLM-guided integer programming. Empirical findings show that LLMs alone can produce reasonable initial allocations but may violate hard constraints, whereas combining LLMs with an ILP solver achieves 100% completeness and balanced utilization.

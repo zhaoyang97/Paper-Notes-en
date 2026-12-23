@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d425837a63dec2a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strategic Planning and Rationalizing on Trees Make LLMs Better Debaters
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E1hbqtHrvg](https://openreview.net/forum?id=E1hbqtHrvg)  
 **Code**: https://github.com/LeiLiLab/TreeDebater  
 **Area**: LLM Agent  
-**Keywords**: Competitive Debate, Tree-structured Planning, Multi-Agent, Time Budget, Persuasiveness
+**Keywords**: Competitive Debate, Tree-structured Planning, Multi-Agent, Time Budget, Persuasiveness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/](https://en.papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/)  
 
 ## TL;DR
 This paper proposes TreeDebater, which utilizes a "Rehearsal Tree" to pre-simulate opponent moves and a "Debate Flow Tree" to track the status of the debate. Combined with simulated audience feedback and a speech duration controller, it enables LLMs to allocate precious speaking time to the most impactful actions in strictly timed competitive debates. In human evaluations, it achieved a +15.6% gain in per-stage persuasiveness and a +10% win rate in overall opinion shifts compared to the previous SOTA multi-agent debate system.

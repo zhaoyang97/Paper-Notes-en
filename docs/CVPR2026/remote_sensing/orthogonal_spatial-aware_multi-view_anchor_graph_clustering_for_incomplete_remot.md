@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e7bfa6fcd93a97f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/orthogonal_spatial-aware_multi-view_anchor_graph_clustering_for_incomplete_remot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/orthogonal_spatial-aware_multi-view_anchor_graph_clustering_for_incomplete_remot/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orthogonal Spatial-Aware Multi-View Anchor Graph Clustering for Incomplete Remote Sensing Data
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Orthogonal_Spatial-Aware_Multi-View_Anchor_Graph_Clustering_for_Incomplete_Remote_Sensing_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZhangYongshan/OSMAGC  
 **Area**: Remote Sensing / Multi-view Clustering  
-**Keywords**: Multi-view clustering, Incomplete data, Anchor graph learning, Remote sensing, Spectral-spatial structure
+**Keywords**: Multi-view clustering, Incomplete data, Anchor graph learning, Remote sensing, Spectral-spatial structure  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/orthogonal_spatial-aware_multi-view_anchor_graph_clustering_for_incomplete_remot/](https://en.papernotes.org/CVPR2026/remote_sensing/orthogonal_spatial-aware_multi-view_anchor_graph_clustering_for_incomplete_remot/)  
 
 ## TL;DR
 Addressing the novel scenario of incomplete remote sensing multi-view clustering where "certain views contain missing pixels," OSMAGC initializes multi-scale spatial-aware anchor graphs using superpixels. It then unifies multi-scale anchor graph learning, structure-aligned consensus feature learning, and orthogonal spatial-aware regularization into a single objective function for alternating optimization. The method consistently outperforms SOTA methods across four remote sensing datasets under various missing rates while achieving the fastest execution speed.

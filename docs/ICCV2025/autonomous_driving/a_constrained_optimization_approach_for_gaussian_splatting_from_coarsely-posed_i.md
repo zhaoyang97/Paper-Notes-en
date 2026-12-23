@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b1dc651eb11f56c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Constrained Optimization Approach for Gaussian Splatting from Coarsely-posed Images and Noisy Lidar Point Clouds
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.09129](https://arxiv.org/abs/2504.09129)  
 **Code**: Unavailable (dataset release planned)  
 **Area**: Autonomous Driving / 3D Reconstruction / 3D Gaussian Splatting
-**Keywords**: 3D Gaussian Splatting, camera pose optimization, constrained optimization, multi-camera SLAM, LiDAR point cloud
+**Keywords**: 3D Gaussian Splatting, camera pose optimization, constrained optimization, multi-camera SLAM, LiDAR point cloud  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/](https://en.papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/)  
 
 ## TL;DR
 

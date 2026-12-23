@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 898cdff7da00cd27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoregressive Direct Preference Optimization
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 898cdff7da00cd27
 **Code**: [Project Page](https://stjohn2007.github.io/ADPO_project/)  
 **Area**: Alignment RLHF / Preference Optimization  
 **Keywords**: DPO, Autoregressive, Bradley-Terry, Prefix Closure, Granularity  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/](https://en.papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/)  
 
 ## TL;DR
 The authors observe that DPO's derivation sequence is flawed: it constructs a Bradley-Terry (BT) preference model based on the entire answer first and imposes the autoregressive assumption on the model only afterwards. ADPO **advances** the autoregressive assumption to before the BT model construction by defining energy functions on the prefix closure of the output space. This yields a minimalist new loss that moves the summation sign from **inside** the log-sigmoid to the **outside**. Consequently, it distinguishes two independent length measures for the first time—token length $\mu$ and feedback length $\mu'$-unifying training at any granularity from full answers to individual tokens.

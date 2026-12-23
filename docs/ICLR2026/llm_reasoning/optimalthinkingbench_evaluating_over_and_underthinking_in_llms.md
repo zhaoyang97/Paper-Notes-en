@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff39218999d57a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # OptimalThinkingBench: Evaluating Over and Underthinking in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N5kWa3sRJt](https://openreview.net/forum?id=N5kWa3sRJt)  
 **Code**: https://github.com/facebookresearch/RAM/tree/main/projects/otb (Available)  
 **Area**: LLM Reasoning  
-**Keywords**: Overthinking, Underthinking, Reasoning Efficiency Evaluation, Unified Benchmark, thinking-adjusted accuracy
+**Keywords**: Overthinking, Underthinking, Reasoning Efficiency Evaluation, Unified Benchmark, thinking-adjusted accuracy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/)  
 
 ## TL;DR
 This paper proposes OptimalThinkingBench, a unified benchmark that simultaneously measures "overthinking" in LLMs on simple tasks (generating hundreds of thinking tokens without improving accuracy) and "underthinking" on difficult tasks. By combining a thinking-adjusted accuracy metric with F1 scores, the benchmark provides a single representative value. Evaluations of 33 models reveal that no current model excels at both ends, and existing efficiency-improving methods often resolve one issue only to exacerbate the other.

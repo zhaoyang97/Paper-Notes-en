@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: b10e8729e85b845f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/widening_the_network_mitigates_the_impact_of_data_heterogeneity_on_fedavg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/widening_the_network_mitigates_the_impact_of_data_heterogeneity_on_fedavg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Widening the Network Mitigates the Impact of Data Heterogeneity on FedAvg
 
 - **Conference**: ICML 2025
@@ -16,6 +19,7 @@ content_hash: b10e8729e85b845f
 - **Code**: [kkhuge/ICML2025](https://github.com/kkhuge/ICML2025)
 - **Area**: Optimization
 - **Keywords**: FedAvg, Data Heterogeneity, Network Width, Neural Tangent Kernel, Overparameterization, Model Divergence, Federated Learning Convergence
+- **Web**: [https://en.papernotes.org/ICML2025/optimization/widening_the_network_mitigates_the_impact_of_data_heterogeneity_on_fedavg/](https://en.papernotes.org/ICML2025/optimization/widening_the_network_mitigates_the_impact_of_data_heterogeneity_on_fedavg/)
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0332a0144baf2c1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/prints_reward_modeling_for_long-horizon_information_seeking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/prints_reward_modeling_for_long-horizon_information_seeking/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRInTS: Process Reward Modeling for Long-range Information Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.19314](https://arxiv.org/abs/2511.19314)  
 **Code**: https://github.com/G-JWLee/PRInTS  
 **Area**: Agent / Process Reward Modeling / Test-time Scaling  
-**Keywords**: Process Reward Model, Information Retrieval Agent, Information Gain, Trajectory Summarization, GRPO
+**Keywords**: Process Reward Model, Information Retrieval Agent, Information Gain, Trajectory Summarization, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/prints_reward_modeling_for_long-horizon_information_seeking/](https://en.papernotes.org/ACL2026/llm_agent/prints_reward_modeling_for_long-horizon_information_seeking/)  
 
 ## TL;DR
 PRInTS migrates "Process Reward Models (PRM)" from short-form mathematical reasoning to long-range information retrieval (IR) Agents. By utilizing a 4B model that simultaneously learns to "assign dense scores to each step based on information gain" and "recursively compress expanding trajectory contexts," the method achieves a 9.3% average improvement for 32B-scale Agents via test-time best-of-$n$ selection. Notably, the 30B+4B combination outperforms the 671B DeepSeek-V3.1 on the GAIA benchmark.

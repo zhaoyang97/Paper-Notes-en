@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca2aede3618c3bc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/hierarchical_action_learning_for_weakly-supervised_action_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/hierarchical_action_learning_for_weakly-supervised_action_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Action Learning for Weakly-Supervised Action Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Hierarchical_Action_Learning_for_Weakly-Supervised_Action_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/DMIRLAB-Group/HAL (Available)  
 **Area**: Video Understanding / Weakly-Supervised Action Segmentation  
-**Keywords**: Weakly-supervised action segmentation, Causal representation learning, Hierarchical latent variables, Identifiability, Smoothing constraints
+**Keywords**: Weakly-supervised action segmentation, Causal representation learning, Hierarchical latent variables, Identifiability, Smoothing constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/hierarchical_action_learning_for_weakly-supervised_action_segmentation/](https://en.papernotes.org/CVPR2026/video_understanding/hierarchical_action_learning_for_weakly-supervised_action_segmentation/)  
 
 ## TL;DR
 HAL leverages the time-scale asymmetry—where low-level visual features change rapidly while high-level action semantics change slowly—to construct a hierarchical causal generative process with a smooth transition constraint. This allows the model to learn identifiable high-level action latent variables under weak supervision using only action transcripts, mitigating over-segmentation and achieving new SOTA results on the Breakfast, CrossTask, Hollywood, and GTEA benchmarks.

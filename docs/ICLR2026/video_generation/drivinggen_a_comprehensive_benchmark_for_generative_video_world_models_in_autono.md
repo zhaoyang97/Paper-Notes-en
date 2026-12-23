@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cc7f1550a6f1dff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/) for clean math rendering, diagrams, and cross-venue search.
+
 # DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.01528](https://arxiv.org/abs/2601.01528)  
 **Code**: [https://drivinggen-bench.github.io/](https://drivinggen-bench.github.io/)  
 **Area**: Autonomous Driving / World Models  
-**Keywords**: Video World Models, Benchmark, Driving Scene Generation, Trajectory Evaluation, Temporal Consistency
+**Keywords**: Video World Models, Benchmark, Driving Scene Generation, Trajectory Evaluation, Temporal Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/](https://en.papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/)  
 
 ## TL;DR
 DrivingGen introduces the first comprehensive benchmark for autonomous driving video world models. It features a diverse evaluation dataset across various weather, geographies, times, and complex scenarios, along with a four-dimensional evaluation system (Distribution, Quality, Temporal Consistency, and Trajectory Alignment). Benchmarking 14 SOTA models reveals the core trade-offs between general-purpose and driving-specialized models.

@@ -13,12 +13,16 @@ date: 2026-11-10
 content_hash: 163c96d9401adebf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Models Enhanced by Sequence Labelling and Aspect-Code Switching Improve Cross-lingual Aspect-Based Sentiment Analysis
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1531/)  
 **Area**: LLM Reasoning  
-**Keywords**: Cross-lingual ABSA, Sequence Labelling, Aspect-Code Switching, Generative Models, Constrained Inference
+**Keywords**: Cross-lingual ABSA, Sequence Labelling, Aspect-Code Switching, Generative Models, Constrained Inference  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/](https://en.papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/)  
 
 ## TL;DR
 This paper introduces a generative cross-lingual aspect-based sentiment analysis framework that combines an encoder auxiliary sequence labelling task (SeqLab) with alignment-free aspect-code switching (ACS) data augmentation, leveraging token-level word boundary supervision and dual-path confidence verification to achieve new state-of-the-art results across eleven languages and three domains.

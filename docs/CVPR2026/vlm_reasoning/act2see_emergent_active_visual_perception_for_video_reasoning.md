@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4b19a826562fcb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/act2see_emergent_active_visual_perception_for_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/act2see_emergent_active_visual_perception_for_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Act2See: Emergent Active Visual Perception for Video Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01657](https://arxiv.org/abs/2605.01657)  
 **Code**: https://github.com/martinmamql/act2see (Available)  
 **Area**: Multimodal VLM / Video Reasoning / Causal Reasoning  
-**Keywords**: Active Visual Perception, Interleaved CoT, Frame Retrieval, Frame Generation, SFT
+**Keywords**: Active Visual Perception, Interleaved CoT, Frame Retrieval, Frame Generation, SFT  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/act2see_emergent_active_visual_perception_for_video_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/act2see_emergent_active_visual_perception_for_video_reasoning/)  
 
 ## TL;DR
 Act2See enables video VLMs through supervised fine-tuning to **autonomously decide when to insert a video frame** during the textual CoT reasoning process—either by retrieving a real evidence frame from the original video or conditionally "imagining" a counterfactual frame—thereby refreshing or surpassing closed-source models of similar or even larger sizes on 5 video reasoning benchmarks including VideoEspresso and ViTIB.

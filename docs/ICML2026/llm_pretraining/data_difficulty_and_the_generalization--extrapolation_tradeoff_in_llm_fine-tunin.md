@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 106baa00225f06c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Difficulty and the Generalization--Extrapolation Tradeoff in LLM Fine-Tuning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12906](https://arxiv.org/abs/2605.12906)  
 **Code**: None  
 **Area**: LLM Pre-training / SFT Data Selection  
-**Keywords**: Data Difficulty, Supervised Fine-Tuning, Generalization-Extrapolation Tradeoff, PAC-Bayes, Data Scale
+**Keywords**: Data Difficulty, Supervised Fine-Tuning, Generalization-Extrapolation Tradeoff, PAC-Bayes, Data Scale  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/](https://en.papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/)  
 
 ## TL;DR
 This paper systematically investigates the role of data difficulty in SFT, discovering that there is no "universally optimal difficulty." Instead, an optimal difficulty exists that **drifts toward harder samples as the data scale increases**. This is explained through a PAC-Bayes framework as a tradeoff between the "in-distribution generalization gap" and the "extrapolation gap."

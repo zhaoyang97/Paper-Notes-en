@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4dba6bda8639dfc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/od-rase_ontology-driven_risk_assessment_and_safety_enhancement_for_autonomous_dr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/od-rase_ontology-driven_risk_assessment_and_safety_enhancement_for_autonomous_dr/) for clean math rendering, diagrams, and cross-venue search.
+
 # OD-RASE: Ontology-Driven Risk Assessment and Safety Enhancement for Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2603.05936](https://arxiv.org/abs/2603.05936)  
 **Code**: [https://kotashimomura.github.io/odrase/](https://kotashimomura.github.io/odrase/)  
 **Area**: Autonomous Driving Safety
-**Keywords**: Ontology-driven, Risk Assessment, Infrastructure Improvement, Large-scale Vision-Language Models, Diffusion Models
+**Keywords**: Ontology-driven, Risk Assessment, Infrastructure Improvement, Large-scale Vision-Language Models, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/od-rase_ontology-driven_risk_assessment_and_safety_enhancement_for_autonomous_dr/](https://en.papernotes.org/ICCV2025/autonomous_driving/od-rase_ontology-driven_risk_assessment_and_safety_enhancement_for_autonomous_dr/)  
 
 ## TL;DR
 

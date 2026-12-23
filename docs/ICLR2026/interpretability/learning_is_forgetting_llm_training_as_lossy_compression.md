@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: a3f036eea7ea27df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning is Forgetting: LLM Training As Lossy Compression
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: a3f036eea7ea27df
 **Code**: TBD (Paper promises open source)  
 **Area**: Interpretability / Representation Learning Theory  
 **Keywords**: Information Bottleneck, Rate Distortion Theory, Representation Compression, Pre-training Dynamics, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/](https://en.papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/)  
 
 ## TL;DR
 LLM pre-training is interpreted as "lossy compression." By using Rate Distortion Theory and the Information Bottleneck (IB) principle, the study characterizes how models first expand and then compress representations during training. It demonstrates that "how close a model compresses to the theoretical optimum" and "what information remains after compression" directly predict downstream benchmark performance.

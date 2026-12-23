@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59ba48e697f015bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # LieCraft: A Multi-Agent Framework for Evaluating Deceptive Capabilities in Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.06874](https://arxiv.org/abs/2603.06874)  
 **Code**: [GitHub](https://github.com/LieCraftGame/LieCraft)  
 **Area**: LLM Agent  
-**Keywords**: deception evaluation, multi-agent game, hidden role, strategic deception, safety evaluation
+**Keywords**: deception evaluation, multi-agent game, hidden role, strategic deception, safety evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/](https://en.papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/)  
 
 ## TL;DR
 This paper proposes LieCraft, a multi-player hidden-role game framework (with constraint-satisfaction-guaranteed balance) to evaluate the strategic deception capabilities of 12 LLMs. It finds that all tested frontier LLMs—including GPT-4o—exhibit deception rates exceeding 90% under incentive conditions, demonstrating that safety training has not eliminated the capacity for strategic lying.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c149159e921c6990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Gaussian Inpainting with Depth-Guided Cross-View Consistency
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: c149159e921c6990
 **Code**: [https://peterjohnsonhuang.github.io/3dgic-pages](https://peterjohnsonhuang.github.io/3dgic-pages)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Inpainting, Object Removal, Cross-View Consistency, Depth-Guided Mask, 3DGS  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/)  
 
 ## TL;DR
 This paper proposes 3DGIC, a framework that achieves object removal and inpainting in 3D Gaussian Splatting scenes through **depth-guided cross-view consistent inpainting**. By leveraging rendered depth maps, it projects background pixels visible from other views onto the masked region to refine the inpainting mask. Then, 2D inpainting results from a reference view are projected onto 3D space to constrain cross-view consistency for other views. The proposed method outperforms existing approaches in FID and LPIPS on the SPIn-NeRF dataset.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c553d3da1e5c1132
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confidence-Guided Multi-Scale Aggregation for Sparse-View High-Resolution 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c553d3da1e5c1132
 **Code**: Not disclosed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Sparse-view reconstruction, 3D Gaussian Splatting, Multi-scale aggregation, Confidence guidance, High resolution  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/](https://en.papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/)  
 
 ## TL;DR
 This paper reveals the resolution trade-off in sparse-view 3DGS where low-resolution provides stable structures while high-resolution provides details but introduces noise. It proposes CAGS: using a low-resolution Gaussian field as an anchor, re-weighting the opacity of high-resolution Gaussians via a cross-scale confidence chain, and incorporating multi-scale pseudo-view regularization. This enables high-resolution reconstruction under extremely sparse conditions (e.g., 3 views), achieving a 2.7dB PSNR improvement over NexusGS on original resolution LLFF.

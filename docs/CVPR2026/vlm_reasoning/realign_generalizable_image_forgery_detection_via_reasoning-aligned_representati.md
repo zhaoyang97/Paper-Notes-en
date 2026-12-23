@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcaf6d9a68d38b6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReAlign: Generalizable Image Forgery Detection via Reasoning-Aligned Representation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.16080](https://arxiv.org/abs/2605.16080)  
 **Code**: None  
 **Area**: AIGI Detection / Image Forensics  
-**Keywords**: AIGI Forgery Detection, Reasoning Text Representation, GRPO, Contrastive Alignment, CLIP Distillation
+**Keywords**: AIGI Forgery Detection, Reasoning Text Representation, GRPO, Contrastive Alignment, CLIP Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/](https://en.papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/)  
 
 ## TL;DR
 ReAlign first trains a multimodal large language model (MLLM), AIGI-R1, that can "reason" using GRPO. It then uses the generated reasoning text as a "bridge" to distill the reasoning text space into a lightweight CLIP detector via contrastive learning. This allows the small model to inherit both the cross-domain generalization and semantic error sensitivity of the large model, while requiring only the image encoder during inference. It achieves SOTA results on AIGCDetectBenchmark / AIGI-Holmes / UltraSynth-10k (mAcc 96.14% / 99.44% / 97.09%).

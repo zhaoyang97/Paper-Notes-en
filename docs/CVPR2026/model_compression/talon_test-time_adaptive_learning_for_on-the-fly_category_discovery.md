@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b2c37fabed78e2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # TALON: Test-time Adaptive Learning for On-the-Fly Category Discovery
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.08075](https://arxiv.org/abs/2603.08075)  
 **Code**: [ynanwu/TALON](https://github.com/ynanwu/TALON)  
 **Area**: Model Compression / Open-World Learning  
-**Keywords**: On-the-Fly Category Discovery, Test-time Adaptation, Prototypical Learning, Category Explosion, Semantic Shift
+**Keywords**: On-the-Fly Category Discovery, Test-time Adaptation, Prototypical Learning, Category Explosion, Semantic Shift  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/](https://en.papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/)  
 
 ## TL;DR
 

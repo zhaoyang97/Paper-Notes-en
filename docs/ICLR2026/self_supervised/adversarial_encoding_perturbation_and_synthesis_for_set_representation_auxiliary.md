@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f53c4f5c2877e6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Encoding Perturbation and Synthesis for Set Representation Auxiliary Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=13r06yROEZ](https://openreview.net/forum?id=13r06yROEZ)  
 **Code**: TBD  
 **Area**: Self-supervised / Representation Learning (Set Representation Learning)  
-**Keywords**: Set representation, Optimal Transport, Sliced-Wasserstein, Adversarial perturbation, self-supervised auxiliary learning
+**Keywords**: Set representation, Optimal Transport, Sliced-Wasserstein, Adversarial perturbation, self-supervised auxiliary learning  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/](https://en.papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/)  
 
 ## TL;DR
 SRAL treats each set as an empirical distribution and uses 2-Sliced-Wasserstein distance to encode "distribution-aware" representations. It injects adversarial perturbations at the **feature/encoding layer rather than the input layer** and employs min-max optimization to force the model to resist worst-case perturbations. This serves as a plug-and-play self-supervised auxiliary objective for various downstream tasks. Theoretically, this objective is equivalent to optimizing the Sliced-Wasserstein distance between sets in expectation. It consistently outperforms existing set encoders across four tasks: set similarity ranking, bundle recommendation, point cloud classification, and topic set expansion.

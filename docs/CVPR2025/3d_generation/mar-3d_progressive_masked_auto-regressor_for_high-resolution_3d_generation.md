@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dfbd4373d1f8be7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/mar-3d_progressive_masked_auto-regressor_for_high-resolution_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/mar-3d_progressive_masked_auto-regressor_for_high-resolution_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAR-3D: Progressive Masked Auto-regressor for High-Resolution 3D Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20519](https://arxiv.org/abs/2503.20519)  
 **Code**: [Project Page](https://jinnan-chen.github.io/projects/MAR-3D/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D generation, masked auto-regressive, pyramid VAE, cascaded generation, condition augmentation
+**Keywords**: 3D generation, masked auto-regressive, pyramid VAE, cascaded generation, condition augmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/mar-3d_progressive_masked_auto-regressor_for_high-resolution_3d_generation/](https://en.papernotes.org/CVPR2025/3d_generation/mar-3d_progressive_masked_auto-regressor_for_high-resolution_3d_generation/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3349e18c02f3a722
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/beyond_convolution_a_taxonomy_of_structured_operators_for_learning-based_image_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/beyond_convolution_a_taxonomy_of_structured_operators_for_learning-based_image_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Convolution: A Taxonomy of Structured Operators for Learning-Based Image Processing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12067](https://arxiv.org/abs/2603.12067)  
 **Code**: To be confirmed  
 **Area**: Image Processing / Survey  
-**Keywords**: Convolution alternative operators, SVD denoising, adaptive-weight convolution, F-transform, attention mechanisms, taxonomy
+**Keywords**: Convolution alternative operators, SVD denoising, adaptive-weight convolution, F-transform, attention mechanisms, taxonomy  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/beyond_convolution_a_taxonomy_of_structured_operators_for_learning-based_image_p/](https://en.papernotes.org/CVPR2025/image_generation/beyond_convolution_a_taxonomy_of_structured_operators_for_learning-based_image_p/)  
 
 ## TL;DR
 

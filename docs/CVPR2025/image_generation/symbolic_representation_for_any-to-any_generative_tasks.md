@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aee816d2e584b75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/symbolic_representation_for_any-to-any_generative_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/symbolic_representation_for_any-to-any_generative_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symbolic Representation for Any-to-Any Generative Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.17261](https://arxiv.org/abs/2504.17261)  
 **Code**: [https://github.com/Jiaqi-Chen-00/Any-2-Any](https://github.com/Jiaqi-Chen-00/Any-2-Any)  
 **Area**: Image Generation  
-**Keywords**: Symbolic Representation, Any-to-Any Generation, Workflow Synthesis, Training-Free, Multimodal Tasks
+**Keywords**: Symbolic Representation, Any-to-Any Generation, Workflow Synthesis, Training-Free, Multimodal Tasks  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/symbolic_representation_for_any-to-any_generative_tasks/](https://en.papernotes.org/CVPR2025/image_generation/symbolic_representation_for_any-to-any_generative_tasks/)  
 
 ## TL;DR
 

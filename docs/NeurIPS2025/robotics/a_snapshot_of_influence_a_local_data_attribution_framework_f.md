@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5474e2b1a014e70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Snapshot of Influence: A Local Data Attribution Framework for Online Reinforcement Learning
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2505.19281](https://arxiv.org/abs/2505.19281)  
 **Code**: [https://github.com/LDAORL/LDA-ORL](https://github.com/LDAORL/LDA-ORL)  
 **Area**: Robotics
-**Keywords**: Data Attribution, Online Reinforcement Learning, PPO, Influence Functions, Experience Filtering
+**Keywords**: Data Attribution, Online Reinforcement Learning, PPO, Influence Functions, Experience Filtering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/](https://en.papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/)  
 
 ## TL;DR
 This work is the first to introduce data attribution into online reinforcement learning. It proposes a local attribution framework to quantify each training record's contribution to policy updates, and builds upon it an Iterative Influence Filtering (IIF) algorithm that substantially improves sample efficiency and final performance on both classical RL benchmarks and LLM RLHF.

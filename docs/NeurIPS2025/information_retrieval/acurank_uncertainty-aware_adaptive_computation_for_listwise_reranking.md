@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e3027ce1de90b40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/acurank_uncertainty-aware_adaptive_computation_for_listwise_reranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/acurank_uncertainty-aware_adaptive_computation_for_listwise_reranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # AcuRank: Uncertainty-Aware Adaptive Computation for Reranking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18512](https://arxiv.org/abs/2505.18512)  
 **Code**: N/A  
 **Area**: LLM Efficiency, Information Retrieval
-**Keywords**: uncertainty estimation, adaptive computation, Bayesian model, reranking, context length optimization
+**Keywords**: uncertainty estimation, adaptive computation, Bayesian model, reranking, context length optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/acurank_uncertainty-aware_adaptive_computation_for_listwise_reranking/](https://en.papernotes.org/NeurIPS2025/information_retrieval/acurank_uncertainty-aware_adaptive_computation_for_listwise_reranking/)  
 
 ## TL;DR
 AcuRank dynamically adjusts the reranking subset size and verification scope via TrueSkill-based uncertainty estimation, achieving a superior accuracy–efficiency trade-off while avoiding over-computation.

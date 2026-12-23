@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e24f835ee74d375
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/learning_time_in_static_classifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/learning_time_in_static_classifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Time in Static Classifiers
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12321](https://arxiv.org/abs/2511.12321)  
 **Code**: [https://github.com/Darcyddx/time-seq](https://github.com/Darcyddx/time-seq)  
 **Area**: Classification / Temporal Reasoning
-**Keywords**: temporal reasoning, fine-grained classification, soft DTW, temporal prototype alignment, video anomaly detection
+**Keywords**: temporal reasoning, fine-grained classification, soft DTW, temporal prototype alignment, video anomaly detection  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/learning_time_in_static_classifiers/](https://en.papernotes.org/AAAI2026/video_understanding/learning_time_in_static_classifiers/)  
 
 ## TL;DR
 

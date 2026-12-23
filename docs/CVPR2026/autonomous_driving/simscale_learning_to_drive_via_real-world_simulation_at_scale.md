@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 60aa871385727b2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimScale: Learning to Drive via Real-World Simulation at Scale
 
 **Conference**: CVPR 2026 (Oral)  
@@ -24,7 +27,8 @@ content_hash: 60aa871385727b2d
 **Code**: [OpenDriveLab/SimScale](https://github.com/OpenDriveLab/SimScale)  
 **Authors**: Haochen Tian, Tianyu Li, Haochen Liu, Jiazhi Yang et al. (CASIA, OpenDriveLab@HKU, Xiaomi EV)  
 **Area**: Autonomous Driving  
-**Keywords**: Simulation Data, End-to-End Planning, Sim-to-Real, Data Scaling, Pseudo-expert Trajectories, Neural Rendering, co-training
+**Keywords**: Simulation Data, End-to-End Planning, Sim-to-Real, Data Scaling, Pseudo-expert Trajectories, Neural Rendering, co-training  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/](https://en.papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/)  
 
 ## TL;DR
 The authors propose SimScale, a framework that generates large-scale, high-fidelity simulation data by applying trajectory perturbation to existing driving logs, followed by reactive environment simulation and neural rendering. Combined with pseudo-expert trajectory supervision and a sim-real co-training strategy, the end-to-end planner achieves significant improvements on NAVSIM v2 (+8.6 EPDMS on navhard), with performance scaling smoothly with the volume of simulated data.

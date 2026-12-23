@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d3608bb907767a40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/why_attention_patterns_exist_a_unifying_temporal_perspective_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/why_attention_patterns_exist_a_unifying_temporal_perspective_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Attention Patterns Exist: A Unifying Temporal Perspective Analysis
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21709](https://arxiv.org/abs/2601.21709)  
 **Code**: [GitHub](https://github.com/MIRALab-USTC/LLM-TAPPA)  
 **Area**: Model Compression / Attention Mechanism Analysis / LLM Inference Acceleration  
-**Keywords**: attention patterns, temporal analysis, RoPE, query self-similarity, KV cache compression, LLM pruning
+**Keywords**: attention patterns, temporal analysis, RoPE, query self-similarity, KV cache compression, LLM pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/why_attention_patterns_exist_a_unifying_temporal_perspective_analysis/](https://en.papernotes.org/ICLR2026/model_compression/why_attention_patterns_exist_a_unifying_temporal_perspective_analysis/)  
 
 ## TL;DR
 

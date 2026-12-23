@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e12f8c824d56592e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/k2ie_kernel_method-based_kernel_intensity_estimators_for_inhomogeneous_poisson_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/k2ie_kernel_method-based_kernel_intensity_estimators_for_inhomogeneous_poisson_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # K²IE: Kernel Method-based Kernel Intensity Estimators for Inhomogeneous Poisson Processes
 
 **Conference**: ICML2025  
 **arXiv**: [2505.24704](https://arxiv.org/abs/2505.24704)  
 **Code**: [HidKim/K2IE](https://github.com/HidKim/K2IE)  
 **Area**: Kernel Methods / Point Processes  
-**Keywords**: Poisson processes, kernel intensity estimation, reproducing kernel Hilbert space, least squares loss, equivalent kernel
+**Keywords**: Poisson processes, kernel intensity estimation, reproducing kernel Hilbert space, least squares loss, equivalent kernel  
+**Web**: [https://en.papernotes.org/ICML2025/others/k2ie_kernel_method-based_kernel_intensity_estimators_for_inhomogeneous_poisson_p/](https://en.papernotes.org/ICML2025/others/k2ie_kernel_method-based_kernel_intensity_estimators_for_inhomogeneous_poisson_p/)  
 
 ## TL;DR
 

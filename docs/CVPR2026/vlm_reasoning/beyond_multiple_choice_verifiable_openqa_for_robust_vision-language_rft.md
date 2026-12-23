@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 15fbbf22c08cd05d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Multiple Choice: Verifiable OpenQA for Robust Vision-Language RFT
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 15fbbf22c08cd05d
 **Code**: [Project Page flageval-baai.github.io/ReVeL](https://flageval-baai.github.io/ReVeL/) (Committed to release code and data)  
 **Area**: Multimodal VLM  
 **Keywords**: Reinforcement Fine-Tuning (RFT), Verifiable Reward, OpenQA, MCQA Bias, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/)  
 
 ## TL;DR
 This paper demonstrates that the Multiple-Choice Question Answering (MCQA) format leaks option signals that models can exploit, leading to inflated evaluations and RFT learning "option-guessing" shortcuts. It proposes the ReVeL framework to automatically rewrite MCQA into "OpenQA that remains rule-verifiable" based on answer types. After fine-tuning with GRPO on 20k rewritten samples, OpenQA accuracy improved by approximately 6 percentage points without a drop in MCQA scores, while revealing that MCQA scores are inflated by up to 20 percentage points compared to OpenQA.

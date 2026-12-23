@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc830d608662a7c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Discovery in the Wild: A Voting-Theoretic Ensemble Approach
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WtbPaWO8lH](https://openreview.net/forum?id=WtbPaWO8lH)  
 **Code**: https://github.com/isVy08/Causal-Bayes-Ensemble  
 **Area**: Causal Discovery / Ensemble Learning / Voting Theory / Optimal Transport  
-**Keywords**: Causal Discovery, Structure Ensemble, Bayesian Voting, Optimal Transport, Uncertainty Quantification
+**Keywords**: Causal Discovery, Structure Ensemble, Bayesian Voting, Optimal Transport, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/](https://en.papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/)  
 
 ## TL;DR
 This work treats multiple causal discovery algorithms as "fallible voting experts" and establishes a theoretically guaranteed weighted Bayesian voting framework for structural ensemble using voting theory. By decomposing graphs into edge-level substructures and estimating each expert's "ability matrix" via optimal transport, the approach is more robust and accurate than existing heuristic ensemble methods on both synthetic and real data, while providing explicit guidance on selecting ensemble size, ability, and diversity.

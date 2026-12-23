@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2263269891509574
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Self-Improving Coding Agent
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.15228](https://arxiv.org/abs/2504.15228)  
 **Code**: [https://github.com/MaximeRobeyns/self_improving_coding_agent](https://github.com/MaximeRobeyns/self_improving_coding_agent)  
 **Area**: Code Intelligence
-**Keywords**: self-improving agent, meta-agent, coding agent, automated agent design, self-referential
+**Keywords**: self-improving agent, meta-agent, coding agent, automated agent design, self-referential  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/](https://en.papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/)  
 
 ## TL;DR
 This paper proposes SICA (Self-Improving Coding Agent), a coding agent capable of autonomously editing its own codebase to improve performance. By eliminating the distinction between meta-agent and target-agent, SICA achieves iterative self-improvement, advancing from 17% to 53% on a subset of SWE-Bench Verified.

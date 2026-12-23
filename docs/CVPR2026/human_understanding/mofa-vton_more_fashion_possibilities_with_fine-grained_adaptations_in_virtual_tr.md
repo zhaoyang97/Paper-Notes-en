@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3934777fcd1f8ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mofa-vton_more_fashion_possibilities_with_fine-grained_adaptations_in_virtual_tr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mofa-vton_more_fashion_possibilities_with_fine-grained_adaptations_in_virtual_tr/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOFA-VTON: More Fashion Possibilities with Fine-Grained Adaptations in Virtual Try-On
 
 **Conference**: CVPR2026  
@@ -22,6 +25,7 @@ content_hash: e3934777fcd1f8ca
 **Code**: To be confirmed  
 **Area**: Human Understanding / Virtual Try-On / Diffusion Models  
 **Keywords**: Virtual Try-On, Controllable Generation, Dual-Region Mask, Layout Adjustment, User Sketch Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mofa-vton_more_fashion_possibilities_with_fine-grained_adaptations_in_virtual_tr/](https://en.papernotes.org/CVPR2026/human_understanding/mofa-vton_more_fashion_possibilities_with_fine-grained_adaptations_in_virtual_tr/)  
 
 ## TL;DR
 MOFA-VTON enables users to control "how to style tops and bottoms" (e.g., tucked in, tucked out, or various hemline styles) using a single hand-drawn curve sketch. It converts the sketch into a "dual-region mask" for layout guidance and utilizes "Layout Adaptation blocks" to spatially align upper and lower body features at the feature level. It achieves SOTA image quality on VITON-HD and DressCode while unlocking styling diversities unattainable by traditional methods.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 36b1c1c0663cca7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/physvid_physics_aware_local_conditioning_for_generative_video_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/physvid_physics_aware_local_conditioning_for_generative_video_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysVid: Physics Aware Local Conditioning for Generative Video
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26285](https://arxiv.org/abs/2603.26285)  
 **Code**: [Project Page](https://5aurabhpathak.github.io/PhysVid)  
 **Area**: Video Generation  
-**Keywords**: Video generation, physical consistency, local conditioning, cross-attention, counterfactual guidance
+**Keywords**: Video generation, physical consistency, local conditioning, cross-attention, counterfactual guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/physvid_physics_aware_local_conditioning_for_generative_video_models/](https://en.papernotes.org/CVPR2026/video_generation/physvid_physics_aware_local_conditioning_for_generative_video_models/)  
 
 ## TL;DR
 

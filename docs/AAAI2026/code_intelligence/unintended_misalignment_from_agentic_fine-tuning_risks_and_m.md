@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1c451b786d8d514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.14031](https://arxiv.org/abs/2508.14031)  
 **Code**: [https://github.com/HahmDY/agentic-ft-safety.git](https://github.com/HahmDY/agentic-ft-safety.git)  
 **Area**: Robotics
-**Keywords**: Agentic Fine-Tuning, Unintended Alignment Shift, Prefix Injection Guard, Agent Safety, Linear Probe Analysis
+**Keywords**: Agentic Fine-Tuning, Unintended Alignment Shift, Prefix Injection Guard, Agent Safety, Linear Probe Analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/](https://en.papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/)  
 
 ## TL;DR
 This paper demonstrates that fine-tuning LLMs on benign agentic data causes unintended safety misalignment (attack success rate increases by 32–38%), and proposes PING (Prefix Injection Guard)—an iterative generate-and-evaluate approach that automatically discovers natural language prefixes to guide fine-tuned agents toward refusing harmful requests, achieving an average refusal rate improvement of 66% (Web) and 44% (Code) while preserving task performance (degradation of only 1.8%).

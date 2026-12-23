@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2cdac61c8e12a69f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/balanced_lora_removing_parameter_invariance_to_accelerate_convergence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/balanced_lora_removing_parameter_invariance_to_accelerate_convergence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balanced LoRA: Removing Parameter Invariance to Accelerate Convergence
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 2cdac61c8e12a69f
 **Code**: https://github.com/vcastin/balora  
 **Area**: Optimization  
 **Keywords**: LoRA Fine-tuning, Parameter Invariance, Condition Number Optimization, Balanced Manifold Projection, Convergence Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/balanced_lora_removing_parameter_invariance_to_accelerate_convergence/](https://en.papernotes.org/ICML2026/optimization/balanced_lora_removing_parameter_invariance_to_accelerate_convergence/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 941961b4e42cfa31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVDiffusion++: A Dense High-Resolution Multi-View Diffusion Model for Single or Sparse-View 3D Object Reconstruction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.12712](https://arxiv.org/abs/2402.12712)  
 **Code**: [https://github.com/MVDiffusion/MVDiffusion-plusplus](https://github.com/MVDiffusion/MVDiffusion-plusplus)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-view diffusion models, 3D reconstruction, Novel view synthesis, Pose-free architecture, View dropout strategy
+**Keywords**: Multi-view diffusion models, 3D reconstruction, Novel view synthesis, Pose-free architecture, View dropout strategy  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)  
 
 ## TL;DR
 

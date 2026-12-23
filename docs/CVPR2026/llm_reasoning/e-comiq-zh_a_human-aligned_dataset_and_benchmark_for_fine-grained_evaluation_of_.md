@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0a8bbd0cf505916d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0a8bbd0cf505916d
 **Code**: [GitHub](https://github.com/4mm7/E-comIQ-ZH)  
 **Area**: Image Quality Assessment / E-commerce AI  
 **Keywords**: E-commerce Poster Evaluation, Image Quality Assessment (IQA), Chain-of-Thought (CoT), Multi-dimensional Scoring, Chinese Text Quality  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/](https://en.papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/)  
 
 ## TL;DR
 Constructed the first multi-dimensional quality evaluation framework for Chinese e-commerce posters, E-comIQ-ZH, consisting of an 18K expert-annotated dataset (including CoT reasoning chains), a dedicated evaluation model E-comIQ-M (trained via SFT+GRPO), and a standardized benchmark E-comIQ-Bench.

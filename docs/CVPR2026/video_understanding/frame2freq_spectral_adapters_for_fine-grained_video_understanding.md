@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c564077adf607b3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.18977](https://arxiv.org/abs/2602.18977)  
 **Code**: [th-nesh/Frame2Freq](https://github.com/th-nesh/Frame2Freq)  
 **Area**: Video Understanding  
-**Keywords**: Spectral Adapters, Parameter-Efficient Fine-Tuning (PEFT), Image-to-Video Transfer, Fine-grained Action Recognition, Fast Fourier Transform, Vision Foundation Model
+**Keywords**: Spectral Adapters, Parameter-Efficient Fine-Tuning (PEFT), Image-to-Video Transfer, Fine-grained Action Recognition, Fast Fourier Transform, Vision Foundation Model  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/)  
 
 ## TL;DR
 

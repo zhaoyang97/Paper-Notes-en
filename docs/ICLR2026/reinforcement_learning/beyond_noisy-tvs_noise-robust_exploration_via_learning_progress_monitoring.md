@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7d99ee1a64ffbe0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Noisy-TVs: Noise-Robust Exploration Via Learning Progress Monitoring
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 7d99ee1a64ffbe0f
 **Code**: https://github.com/Akuna23Matata/LPM_exploration  
 **Area**: Reinforcement Learning / Intrinsic Motivation Exploration  
 **Keywords**: Noise-Robust Exploration, Noisy-TV, Learning Progress, Intrinsic Reward, Information Gain  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/)  
 
 ## TL;DR
 To address the classic "Noisy-TV" trap in intrinsic motivation exploration, this paper proposes **Learning Progress Monitoring (LPM)**: using "how much the model improved this round compared to the last" as an intrinsic reward instead of prediction error or novelty. Since unlearnable random transitions yield zero progress, the agent is naturally immune to noise. LPM achieves faster convergence, higher state coverage, and superior extrinsic returns across MNIST, 3D mazes, and Atari compared to SOTA.

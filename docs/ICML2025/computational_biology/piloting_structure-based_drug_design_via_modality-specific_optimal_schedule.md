@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33b326a872a240ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/) for clean math rendering, diagrams, and cross-venue search.
+
 # Piloting Structure-Based Drug Design via Modality-Specific Optimal Schedule
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.07286](https://arxiv.org/abs/2505.07286)  
 **Code**: [https://github.com/AlgoMole/MolCRAFT](https://github.com/AlgoMole/MolCRAFT)  
 **Area**: Diffusion Models / Molecule Generation  
-**Keywords**: Structure-Based Drug Design, Bayesian Flow Network, Multimodal Noise Schedule, VLB Optimization, Molecular Geometry
+**Keywords**: Structure-Based Drug Design, Bayesian Flow Network, Multimodal Noise Schedule, VLB Optimization, Molecular Geometry  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/](https://en.papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/)  
 
 ## TL;DR
 Proposes the VLB-Optimal Scheduling (VOS) strategy. By theoretically analyzing the path-dependent VLB characteristics of joint noise scheduling of multimodal data (continuous 3D coordinates + discrete 2D topology), it utilizes dynamic programming to search for the optimal noise scheduling path, achieving state-of-the-art performance in SBDD with a 95.9% PoseBusters pass rate on CrossDock.

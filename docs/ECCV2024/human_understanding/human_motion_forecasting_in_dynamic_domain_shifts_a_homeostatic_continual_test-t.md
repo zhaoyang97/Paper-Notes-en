@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cce5f7a12645ae87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Motion Forecasting in Dynamic Domain Shifts: A Homeostatic Continual Test-Time Adaptation Framework
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Human Motion Prediction, Continual Test-Time Adaptation, Domain Shift, Knowledge Distillation, Fisher Information Matrix
+**Keywords**: Human Motion Prediction, Continual Test-Time Adaptation, Domain Shift, Knowledge Distillation, Fisher Information Matrix  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/](https://en.papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)  
 
 ## TL;DR
 Proposes the HoCoTTA framework, which achieves robust adaptation for human motion prediction in continuously changing target domains through multi-domain homeostasis assessment and isolated parameter optimization strategies, effectively mitigating catastrophic forgetting and error accumulation.

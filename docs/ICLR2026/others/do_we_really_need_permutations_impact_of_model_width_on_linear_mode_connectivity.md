@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 688d7b92cf86a581
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/do_we_really_need_permutations_impact_of_model_width_on_linear_mode_connectivity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/do_we_really_need_permutations_impact_of_model_width_on_linear_mode_connectivity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do We Really Need Permutations? Impact of Model Width on Linear Mode Connectivity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.08023](https://arxiv.org/abs/2510.08023)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Linear Mode Connectivity, model merging, permutation symmetry, model width, loss landscape
+**Keywords**: Linear Mode Connectivity, model merging, permutation symmetry, model width, loss landscape  
+**Web**: [https://en.papernotes.org/ICLR2026/others/do_we_really_need_permutations_impact_of_model_width_on_linear_mode_connectivity/](https://en.papernotes.org/ICLR2026/others/do_we_really_need_permutations_impact_of_model_width_on_linear_mode_connectivity/)  
 
 ## TL;DR
 

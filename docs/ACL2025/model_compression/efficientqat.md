@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8ee043ed01e0ac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/efficientqat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/efficientqat/) for clean math rendering, diagrams, and cross-venue search.
+
 # EfficientQAT: Efficient Quantization-Aware Training for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.11062](https://arxiv.org/abs/2407.11062)  
 **Code**: [https://github.com/OpenGVLab/EfficientQAT](https://github.com/OpenGVLab/EfficientQAT)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: quantization-aware training, LLM compression, block-wise training, low-bit quantization, step size
+**Keywords**: quantization-aware training, LLM compression, block-wise training, low-bit quantization, step size  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/efficientqat/](https://en.papernotes.org/ACL2025/model_compression/efficientqat/)  
 
 ## TL;DR
 EfficientQAT proposes a two-stage QAT framework: first performing Block-wise All-Parameter training (Block-AP) to provide a good initialization, and then executing End-to-End Quantization-Parameter fine-tuning (E2E-QP) to capture cross-block interactions. It achieves 2-bit quantization of Llama-2-70B in 41 hours on a single A100 GPU, with only a 3-point accuracy degradation.

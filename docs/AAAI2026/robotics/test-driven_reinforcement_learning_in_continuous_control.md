@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2798a508d02a9c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/test-driven_reinforcement_learning_in_continuous_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/test-driven_reinforcement_learning_in_continuous_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-driven Reinforcement Learning in Continuous Control
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2511.07904](https://arxiv.org/abs/2511.07904)  
 **Code**: [https://github.com/KezhiAdore/TdRL](https://github.com/KezhiAdore/TdRL)  
 **Area**: Reinforcement Learning / Continuous Control / Task Representation  
-**Keywords**: Test-driven RL, Satisficing Theory, Multi-objective Optimization, Trajectory Return Function, Lexicographic Comparison
+**Keywords**: Test-driven RL, Satisficing Theory, Multi-objective Optimization, Trajectory Return Function, Lexicographic Comparison  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/test-driven_reinforcement_learning_in_continuous_control/](https://en.papernotes.org/AAAI2026/robotics/test-driven_reinforcement_learning_in_continuous_control/)  
 
 ## TL;DR
 

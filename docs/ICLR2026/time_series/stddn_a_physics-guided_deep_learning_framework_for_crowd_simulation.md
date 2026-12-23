@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 733bcb4f9acb0c55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # STDDN: A Deep Learning Framework for Crowd Simulation Guided by the Fluid Continuity Equation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t21xf6rxqY](https://openreview.net/forum?id=t21xf6rxqY)  
 **Code**: None  
 **Area**: Spatio-Temporal Prediction / Trajectory Prediction / Physics-Guided Deep Learning  
-**Keywords**: Crowd Simulation, Continuity Equation, Neural ODE, Dynamic Graph Networks, Density-Velocity Coupling
+**Keywords**: Crowd Simulation, Continuity Equation, Neural ODE, Dynamic Graph Networks, Density-Velocity Coupling  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/](https://en.papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/)  
 
 ## TL;DR
 STDDN treats crowds as continuous fluid media, utilizing the fluid mechanics continuity equation as a strong physical constraint and Neural ODEs to model macroscopic density field evolution. This macro-constraint is used to inversely regularize a microscopic trajectory prediction network, simultaneously achieving state-of-the-art accuracy in long-term simulations across four real-world datasets while drastically reducing inference latency (by up to 90%).

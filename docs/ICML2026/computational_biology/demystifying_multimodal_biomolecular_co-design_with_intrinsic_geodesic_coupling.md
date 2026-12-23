@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b845c4f1704c567
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying Multimodal Biomolecular Co-design with Intrinsic Geodesic Coupling
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01628](https://arxiv.org/abs/2606.01628)  
 **Code**: To be confirmed  
 **Area**: Scientific Computing / Biomolecular Co-design / Multimodal Generation / Optimal Transport  
-**Keywords**: Biomolecular co-design, temporal coupling, optimal transport, Bayesian optimization, flow matching
+**Keywords**: Biomolecular co-design, temporal coupling, optimal transport, Bayesian optimization, flow matching  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling/](https://en.papernotes.org/ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling/)  
 
 ## TL;DR
 The authors re-model the co-generation of heterogeneous modalities ("sequence + 3D structure") as a **Temporal Optimal Transport (TOT)** problem. By using bi-level optimization with a Gaussian Process surrogate (GeoCoupling), the model automatically learns **non-diagonal temporal coupling curves** during training (i.e., allowing structure and sequence to denoise at their respective optimal paces). This approach outperforms "synchronous coupling" and "random coupling" baselines in both SBDD and unconditional protein co-design tasks, revealing a universal "structure-leading" generation principle where geometry precedes semantics.

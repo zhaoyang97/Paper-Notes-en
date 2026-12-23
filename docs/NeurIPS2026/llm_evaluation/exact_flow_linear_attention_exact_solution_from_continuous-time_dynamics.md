@@ -14,6 +14,9 @@ date: 2026-10-26
 content_hash: c8a6e5495643dc6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: c8a6e5495643dc6a
 **Code**: [https://github.com/declare-lab/EFLA](https://github.com/declare-lab/EFLA)  
 **Area**: LLM Evaluation  
 **Keywords**: Linear Attention, Delta Rule, Continuous-Time Dynamics, Exact Flow, Associative Memory  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/)  
 
 ## TL;DR
 This paper reinterprets delta-rule linear attention as an explicit Euler discretization of a zero-order-hold continuous-time ODE and leverages the rank-1 algebraic structure of the dynamics matrix to derive Exact Flow Linear Attention (EFLA), a parameter-free exact closed-form flow that eliminates discretization error while strictly preserving chunkwise parallelism and linear time complexity.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3c24ce531bd972e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Objective Reinforcement Learning with Novel Hamilton-Jacobi-Bellman Formulations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1SdPgRQrr5](https://openreview.net/forum?id=1SdPgRQrr5)  
 **Code**: TBD  
 **Area**: Reinforcement Learning  
-**Keywords**: Hamilton-Jacobi-Bellman, Safe Reinforcement Learning, Reach-Avoid, Dual-Objective, Value Function Decomposition
+**Keywords**: Hamilton-Jacobi-Bellman, Safe Reinforcement Learning, Reach-Avoid, Dual-Objective, Value Function Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/)  
 
 ## TL;DR
 This paper extends HJ-RL (Hamilton-Jacobi Reinforcement Learning) from single "Reach / Avoid / Reach-Avoid" objectives to two types of dual-objective problems—Reach-Always-Avoid (RAA) and Reach-Reach (RR). It demonstrates that their Bellman equations can be **exactly decomposed** into combinations of previously studied simple reach/avoid sub-problems. Based on this, the DOHJ-PPO algorithm is designed, surpassing 10 Lagrangian-based and HJ-RL baselines in success rate, safety, and speed.

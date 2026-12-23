@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6ddda365bae9bef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is the Modality Gap a Bug or a Feature? A Robustness Perspective
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chowers_Is_the_Modality_Gap_a_Bug_or_a_Feature_A_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Modality Gap, Contrastive Learning, Robustness, CLIP, Post-processing Alignment
+**Keywords**: Modality Gap, Contrastive Learning, Robustness, CLIP, Post-processing Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/](https://en.papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/)  
 
 ## TL;DR
 This paper theoretically proves that the "modality gap" (global separation between image and text) in multimodal contrastive models such as CLIP is caused by the combination of initialization and contrastive loss. This phenomenon is orthogonal to downstream performance but monotonically negatively correlated with robustness. Consequently, a **training-free** post-processing algorithm can shift one modality along the gap vector toward the other, significantly enhancing robustness against noise without **sacrificing clean accuracy**.

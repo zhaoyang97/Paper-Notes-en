@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea67c60f9c3d22e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Explanations for Deep Learning Phenomena Are Equally Valuable
 
 **Conference**: ICML 2025 Oral  
 **arXiv**: [2506.23286](https://arxiv.org/abs/2506.23286)  
 **Code**: None  
 **Area**: Recommender Systems  
-**Keywords**: Deep Learning Phenomena, Scientific Methodology, Double Descent, Grokking, Lottery Ticket Hypothesis
+**Keywords**: Deep Learning Phenomena, Scientific Methodology, Double Descent, Grokking, Lottery Ticket Hypothesis  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/](https://en.papernotes.org/ICML2025/recommender/not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/)  
 
 ## TL;DR
 

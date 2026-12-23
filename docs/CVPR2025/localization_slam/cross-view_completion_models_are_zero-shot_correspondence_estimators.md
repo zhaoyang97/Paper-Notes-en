@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a22e1ec5fb68a013
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-View Completion Models are Zero-shot Correspondence Estimators
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09072](https://arxiv.org/abs/2412.09072)  
 **Code**: [cvlab-kaist.github.io/ZeroCo](https://cvlab-kaist.github.io/ZeroCo/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Cross-View Completion, Zero-shot Matching, Cross-Attention, Cost Volume, Depth Estimation
+**Keywords**: Cross-View Completion, Zero-shot Matching, Cross-Attention, Cost Volume, Depth Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/](https://en.papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/)  
 
 ## TL;DR
 

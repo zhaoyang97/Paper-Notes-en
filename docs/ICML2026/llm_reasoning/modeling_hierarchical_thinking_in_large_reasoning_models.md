@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2ebd9c449db51c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Hierarchical Thinking in Large Reasoning Models
 
 **Conference**: ICML2026 Oral  
 **arXiv**: [2510.22437](https://arxiv.org/abs/2510.22437)  
 **Code**: https://github.com/shahariar-shibli/CoT-FSM (Available)  
 **Area**: LLM Reasoning  
-**Keywords**: Finite State Machines, Chain-of-Thought, Activation Steering, Q-Value Planning, Reasoning Interpretability
+**Keywords**: Finite State Machines, Chain-of-Thought, Activation Steering, Q-Value Planning, Reasoning Interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/](https://en.papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/)  
 
 ## TL;DR
 The authors abstract the long CoT of Large Reasoning Models (LRMs) into a 6-state Finite State Machine (FSM). By constructing a Transition Advantage Matrix based on the probability difference between "success vs. failure" states and using Q-Value iteration to derive a long-horizon planning strategy, they perform sparse orthogonal activation steering only at sentence boundaries. This approach improves accuracy on difficult problems like AIME25 by up to +13% while using approximately 25× fewer interventions.

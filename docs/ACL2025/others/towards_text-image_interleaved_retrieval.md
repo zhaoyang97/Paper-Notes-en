@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b4bff3d700e1bcd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Text-Image Interleaved Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12799](https://arxiv.org/abs/2502.12799)  
 **Code**: [https://github.com/vec-ai/wikiHow-TIIR](https://github.com/vec-ai/wikiHow-TIIR)  
 **Area**: Others  
-**Keywords**: interleaved retrieval, multimodal retrieval, visual token compression, Matryoshka embedding, MLLM
+**Keywords**: interleaved retrieval, multimodal retrieval, visual token compression, Matryoshka embedding, MLLM  
+**Web**: [https://en.papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/](https://en.papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/)  
 
 ## TL;DR
 This paper defines the new task of Text-Image Interleaved Retrieval (TIIR), constructs the first TIIR benchmark dataset based on wikiHow (155K documents, 7,654 test pairs), and proposes the Matryoshka Multimodal Embedder (MME). MME addresses the efficiency issue and semantic bias caused by excessive visual tokens in MLLMs via multi-granularity visual token compression, significantly improving retrieval performance.

@@ -13,6 +13,9 @@ tags:
 content_hash: 7416b50c946b5527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/) for clean math rendering, diagrams, and cross-venue search.
+
 # Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 7416b50c946b5527
 **Code**: [https://github.com/google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)  
 **Area**: Reasoning  
 **Keywords**: formal mathematics, automated theorem proving, Lean 4, mathematical discovery, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/)  
 
 ## TL;DR
 

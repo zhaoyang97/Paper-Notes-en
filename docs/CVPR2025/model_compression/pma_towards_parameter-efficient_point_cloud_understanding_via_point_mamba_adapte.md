@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ce61761bb504aab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/) for clean math rendering, diagrams, and cross-venue search.
+
 # PMA: Towards Parameter-Efficient Point Cloud Understanding via Point Mamba Adapter
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.20941](https://arxiv.org/abs/2505.20941)  
 **Code**: [https://github.com/zyh16143998882/PMA](https://github.com/zyh16143998882/PMA)  
 **Area**: Model Compression  
-**Keywords**: Point Cloud Understanding, Parameter-Efficient Fine-Tuning, Mamba, Intermediate Feature Fusion, State Space Models
+**Keywords**: Point Cloud Understanding, Parameter-Efficient Fine-Tuning, Mamba, Intermediate Feature Fusion, State Space Models  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/](https://en.papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/)  
 
 ## TL;DR
 

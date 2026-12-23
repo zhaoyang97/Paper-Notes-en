@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a13d30437353676e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/equivania_a_spectral_method_for_rotation-equivariant_anisotropic_image_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/equivania_a_spectral_method_for_rotation-equivariant_anisotropic_image_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # EquivAnIA: A Spectral Method for Rotation-Equivariant Anisotropic Image Analysis
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.11294](https://arxiv.org/abs/2603.11294)  
 **Code**: [GitHub](https://github.com/jscanvic/Anisotropic-Analysis)  
 **Area**: Medical Images  
-**Keywords**: anisotropic analysis, rotation equivariance, spectral method, cake wavelet, angular registration
+**Keywords**: anisotropic analysis, rotation equivariance, spectral method, cake wavelet, angular registration  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/equivania_a_spectral_method_for_rotation-equivariant_anisotropic_image_analysis/](https://en.papernotes.org/CVPR2025/medical_imaging/equivania_a_spectral_method_for_rotation-equivariant_anisotropic_image_analysis/)  
 
 ## TL;DR
 

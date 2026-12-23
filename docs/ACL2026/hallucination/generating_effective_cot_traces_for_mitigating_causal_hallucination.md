@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8546c49cf6fc55c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Effective CoT Traces for Mitigating Causal Hallucination
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12748](https://arxiv.org/abs/2604.12748)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Causal Hallucination, Chain-of-Thought, Event Causality Identification, Small Model Fine-tuning, Data Generation
+**Keywords**: Causal Hallucination, Chain-of-Thought, Event Causality Identification, Small Model Fine-tuning, Data Generation  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/](https://en.papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/)  
 
 ## TL;DR
 This paper proposes the Causal Hallucination Rate (CHR) metric to quantify the tendency of small LLMs to over-predict causal relationships in Event Causality Identification. Through systematic experiments, two key criteria for effective CoT data are identified (sufficient semantic explanation length + distribution alignment with the target model). A low-cost CoT data generation pipeline is designed, reducing the CHR of Qwen2.5-1.5B from 83.54% to 6.26% while improving average accuracy to 66.00%.

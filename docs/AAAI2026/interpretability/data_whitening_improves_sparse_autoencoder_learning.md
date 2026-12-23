@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 532ce9ae6c8d171b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/data_whitening_improves_sparse_autoencoder_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/data_whitening_improves_sparse_autoencoder_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Whitening Improves Sparse Autoencoder Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13981](https://arxiv.org/abs/2511.13981)  
 **Code**: None  
 **Area**: Model Compression / Mechanistic Interpretability
-**Keywords**: Sparse Autoencoder, PCA Whitening, mechanistic interpretability, Feature Disentanglement, SAEBench
+**Keywords**: Sparse Autoencoder, PCA Whitening, mechanistic interpretability, Feature Disentanglement, SAEBench  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/data_whitening_improves_sparse_autoencoder_learning/](https://en.papernotes.org/AAAI2026/interpretability/data_whitening_improves_sparse_autoencoder_learning/)  
 
 ## TL;DR
 This paper introduces PCA whitening — a standard preprocessing step from classical sparse coding — into modern sparse autoencoder (SAE) training. Through theoretical analysis and simulation, it demonstrates that whitening renders the optimization landscape more convex and isotropic. Experiments on SAEBench show that whitening substantially improves interpretability metrics (Sparse Probing +7.3%, SCR +54%, TPP +372%), albeit with a slight decrease in reconstruction quality.

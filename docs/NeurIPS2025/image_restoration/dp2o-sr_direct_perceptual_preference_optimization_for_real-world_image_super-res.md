@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 673a0f0a0f4f40ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/dp2o-sr_direct_perceptual_preference_optimization_for_real-world_image_super-res/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/dp2o-sr_direct_perceptual_preference_optimization_for_real-world_image_super-res/) for clean math rendering, diagrams, and cross-venue search.
+
 # DP²O-SR: Direct Perceptual Preference Optimization for Real-World Image Super-Resolution
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18851](https://arxiv.org/abs/2510.18851)  
 **Code**: [github.com/cswry/DP2O-SR](https://github.com/cswry/DP2O-SR)  
 **Area**: LLM Alignment
-**Keywords**: Image Super-Resolution, Preference Optimization, Diffusion Models, Perceptual Quality, DPO
+**Keywords**: Image Super-Resolution, Preference Optimization, Diffusion Models, Perceptual Quality, DPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/dp2o-sr_direct_perceptual_preference_optimization_for_real-world_image_super-res/](https://en.papernotes.org/NeurIPS2025/image_restoration/dp2o-sr_direct_perceptual_preference_optimization_for_real-world_image_super-res/)  
 
 ## TL;DR
 

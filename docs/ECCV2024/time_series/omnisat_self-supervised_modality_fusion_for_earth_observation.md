@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceb858f6f73af9af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSat: Self-Supervised Modality Fusion for Earth Observation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.08351](https://arxiv.org/abs/2404.08351)  
 **Code**: [GitHub](https://github.com/gastruc/OmniSat)  
 **Area**: Self-Supervised  
-**Keywords**: multi-modal fusion, earth observation, self-supervised, Sentinel, PASTIS
+**Keywords**: multi-modal fusion, earth observation, self-supervised, Sentinel, PASTIS  
+**Web**: [https://en.papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/](https://en.papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)  
 
 ## TL;DR
 This paper proposes OmniSat, a unified framework that fuses heterogeneous remote sensing data—including multi-spectral time-series (S2), SAR time-series (S1), and high-resolution single-temporal images (SPOT/Aerial)—into a unified representation using modality-specific encoders and cross-modal contrastive self-supervised pre-training. It outperforms all unimodal and multimodal baselines on semantic segmentation and crop classification.

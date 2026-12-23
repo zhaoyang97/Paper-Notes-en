@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd89a5ae7e25bdbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/bridging_kolmogorov_complexity_and_deep_learning_asymptotically_optimal_descript/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/bridging_kolmogorov_complexity_and_deep_learning_asymptotically_optimal_descript/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Kolmogorov Complexity and Deep Learning: Asymptotically Optimal Description Length Objectives for Transformers
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22445](https://arxiv.org/abs/2509.22445)  
 **Code**: None  
 **Area**: Model Compression / Learning Theory  
-**Keywords**: Minimum Description Length, Kolmogorov Complexity, Transformer, Computational Universality, Variational Objectives
+**Keywords**: Minimum Description Length, Kolmogorov Complexity, Transformer, Computational Universality, Variational Objectives  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/bridging_kolmogorov_complexity_and_deep_learning_asymptotically_optimal_descript/](https://en.papernotes.org/ICLR2026/model_compression/bridging_kolmogorov_complexity_and_deep_learning_asymptotically_optimal_descript/)  
 
 ## TL;DR
 

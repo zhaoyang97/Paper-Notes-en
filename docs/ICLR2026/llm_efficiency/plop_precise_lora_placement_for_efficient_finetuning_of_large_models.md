@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ea6dcc363f24983
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLoP: Precise LoRA Placement for Efficient Finetuning of Large Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3lGkVgNZ5a](https://openreview.net/forum?id=3lGkVgNZ5a)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Parameter-Efficient Fine-Tuning  
-**Keywords**: LoRA, adapter placement, parameter-efficient fine-tuning, module-data alignment, feature norm
+**Keywords**: LoRA, adapter placement, parameter-efficient fine-tuning, module-data alignment, feature norm  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/)  
 
 ## TL;DR
 PLoP utilizes a gradient-free, near-zero-overhead "Normalized Feature Norm" (NFN) to automatically determine which module types should receive LoRA adapters. By placing adapters on modules with the lowest alignment to the task, PLoP consistently outperforms (or at least matches) common heuristics, such as "Attention-only" or "MLP-only," across both SFT and RL post-training scenarios.

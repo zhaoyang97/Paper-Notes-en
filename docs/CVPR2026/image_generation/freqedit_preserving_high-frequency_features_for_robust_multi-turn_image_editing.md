@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5a00ef37997943b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/freqedit_preserving_high-frequency_features_for_robust_multi-turn_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/freqedit_preserving_high-frequency_features_for_robust_multi-turn_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreqEdit: Preserving High-Frequency Features for Robust Multi-Turn Image Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5a00ef37997943b2
 **Code**: https://freqedit.github.io/ (Project Page)  
 **Area**: Image Editing / Diffusion Models  
 **Keywords**: Multi-turn image editing, high-frequency features, wavelet transform, training-free, Rectified Flow  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/freqedit_preserving_high-frequency_features_for_robust_multi-turn_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/freqedit_preserving_high-frequency_features_for_robust_multi-turn_image_editing/)  
 
 ## TL;DR
 FreqEdit identifies the root cause of "performance breakdown in multi-turn instruction-based editing" as the continuous loss of high-frequency information during iterations. It constructs a reference velocity field from context images in early denoising stages and injects its high-frequency wavelet components into the editing velocity field in a spatially adaptive manner. Coupled with path compensation and quality guidance, this **training-free** framework enables FLUX.1 Kontext and Qwen-Image to perform stable editing for 10+ turns without geometric distortion.

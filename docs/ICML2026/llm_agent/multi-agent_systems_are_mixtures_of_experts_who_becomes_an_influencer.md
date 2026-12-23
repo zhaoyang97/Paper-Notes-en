@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0ea0cbf19070744
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Systems are Mixtures of Experts: Who Becomes an Influencer?
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25929](https://arxiv.org/abs/2605.25929)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent LLMs, Opinion Dynamics, Mixture of Experts (MoE), Routing, Influence
+**Keywords**: Multi-Agent LLMs, Opinion Dynamics, Mixture of Experts (MoE), Routing, Influence  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/](https://en.papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/)  
 
 ## TL;DR
 This paper models "multi-LLM agent debates" using **Friedkin-Johnsen (FJ) opinion dynamics** from sociology, proving that FJ parameters are **input-dependent**. This establishes that Multi-Agent Systems (MAS) implement a **Mixture of Experts (MoE) with implicit routing**. The authors theoretically characterize when MAS outperforms single agents or static ensembles and reveal through experiments that "who becomes an influencer" is primarily determined by **confidence (especially relative confidence)**.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4eb15444d61157c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Surgical Robotic Manipulation with 3D Spatial Priors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_Learning_Surgical_Robotic_Manipulation_with_3D_Spatial_Priors_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (authors stated dataset and code will be public)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Surgical Robotics, Visuomotor Policy, Imitation Learning, 3D Geometric Priors, Stereo Endoscopy
+**Keywords**: Surgical Robotics, Visuomotor Policy, Imitation Learning, 3D Geometric Priors, Stereo Endoscopy  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/](https://en.papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/)  
 
 ## TL;DR
 A feed-forward 3D geometric reconstruction model (MASt3R) is fine-tuned on a self-constructed synthetic surgical dataset to extract 3D implicit representations end-to-end from stereo endoscopic images. These representations are aligned to the robot action space using a lightweight connector, enabling real surgical robots to achieve SOTA success rates in delicate tasks like knot tying and ex-vivo gallbladder dissection without relying on wrist-mounted cameras.

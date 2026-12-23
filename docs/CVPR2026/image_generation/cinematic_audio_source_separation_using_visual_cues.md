@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c60743a00896bd36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cinematic_audio_source_separation_using_visual_cues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cinematic_audio_source_separation_using_visual_cues/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cinematic Audio Source Separation Using Visual Cues
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26113](https://arxiv.org/abs/2603.26113)  
 **Code**: [Project Page](https://cass-flowmatching.github.io)  
 **Area**: Image Generation (Audio-Visual Multimodal)  
-**Keywords**: Cinematic Audio Source Separation, Audio-Visual Learning, Conditional Flow Matching, Synthetic Training Data, Multi-Source Separation
+**Keywords**: Cinematic Audio Source Separation, Audio-Visual Learning, Conditional Flow Matching, Synthetic Training Data, Multi-Source Separation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cinematic_audio_source_separation_using_visual_cues/](https://en.papernotes.org/CVPR2026/image_generation/cinematic_audio_source_separation_using_visual_cues/)  
 
 ## TL;DR
 

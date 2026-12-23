@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52aef7308e9a7cc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/ragtrack_language-aware_rgbt_tracking_with_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/ragtrack_language-aware_rgbt_tracking_with_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAGTrack: Language-aware RGBT Tracking with Retrieval-Augmented Generation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.03617](https://arxiv.org/abs/2603.03617)  
 **Code**: [IdolLab/RAGTrack](https://github.com/IdolLab/RAGTrack)  
 **Area**: Video Understanding / RGBT Tracking  
-**Keywords**: RGBT Tracking, Retrieval-Augmented Generation, Multimodal Fusion, Language-guided Tracking, Adaptive Token Fusion
+**Keywords**: RGBT Tracking, Retrieval-Augmented Generation, Multimodal Fusion, Language-guided Tracking, Adaptive Token Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/ragtrack_language-aware_rgbt_tracking_with_retrieval-augmented_generation/](https://en.papernotes.org/CVPR2026/video_understanding/ragtrack_language-aware_rgbt_tracking_with_retrieval-augmented_generation/)  
 
 ## TL;DR
 

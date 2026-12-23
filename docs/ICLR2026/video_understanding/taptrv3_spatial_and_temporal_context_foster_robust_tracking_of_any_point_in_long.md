@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d6b5f8d6c820aab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPTRv3: Spatial and Temporal Context Foster Robust Tracking of Any Point in Long Video
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=N3WAcxTX6J](https://openreview.net/forum?id=N3WAcxTX6J)  
 **Code**: To be released  
 **Area**: Video Understanding / Point Tracking  
-**Keywords**: Long-video Point Tracking, Tracking Any Point, Spatial Context, Long-term Attention, Visibility Modeling
+**Keywords**: Long-video Point Tracking, Tracking Any Point, Spatial Context, Long-term Attention, Visibility Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/](https://en.papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/)  
 
 ## TL;DR
 TAPTRv3 targets any point tracking in long videos. Built upon the DETR-like point query framework of TAPTRv2, it introduces spatial context cross-attention, visibility-aware long-term attention, and scene cut-triggered global matching. These enhancements effectively reduce feature drift under long sequences, occlusions, and camera switches, setting new state-of-the-art results on multiple TAP benchmarks.

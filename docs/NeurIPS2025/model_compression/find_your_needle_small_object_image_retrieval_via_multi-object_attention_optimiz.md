@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2ffe1fcc8ee6337
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/find_your_needle_small_object_image_retrieval_via_multi-object_attention_optimiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/find_your_needle_small_object_image_retrieval_via_multi-object_attention_optimiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Find your Needle: Small Object Image Retrieval via Multi-Object Attention Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.07038](https://arxiv.org/abs/2503.07038)  
 **Code**: Available ([GitHub](https://github.com/pihash2k/SoIR))  
 **Area**: Computer Vision / Image Retrieval
-**Keywords**: Small Object Image Retrieval, Multi-Object Attention Optimization, Image Retrieval, Attention Interpretability, Global Descriptor
+**Keywords**: Small Object Image Retrieval, Multi-Object Attention Optimization, Image Retrieval, Attention Interpretability, Global Descriptor  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/find_your_needle_small_object_image_retrieval_via_multi-object_attention_optimiz/](https://en.papernotes.org/NeurIPS2025/model_compression/find_your_needle_small_object_image_retrieval_via_multi-object_attention_optimiz/)  
 
 ## TL;DR
 

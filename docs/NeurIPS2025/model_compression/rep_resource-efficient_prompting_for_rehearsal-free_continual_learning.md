@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e22e9dcaa91128f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # REP: Resource-Efficient Prompting for Rehearsal-Free Continual Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2406.04772](https://arxiv.org/abs/2406.04772)  
 **Code**: N/A  
 **Area**: Model Compression / Continual Learning
-**Keywords**: Continual Learning, Resource Efficiency, Prompt Learning, Token Merging, Layer Dropping
+**Keywords**: Continual Learning, Resource Efficiency, Prompt Learning, Token Merging, Layer Dropping  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/](https://en.papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/)  
 
 ## TL;DR
 

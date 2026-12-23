@@ -13,12 +13,16 @@ date: 2026-10-29
 content_hash: d696c0da9dd75177
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computing Thiele Rules on Interval Elections and Their Generalizations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.03067](https://arxiv.org/abs/2605.03067)  
 **Area**: Social Computing  
-**Keywords**: Computational Social Choice, Thiele Rules, Approval-Based Committee Voting, Structured Preferences, Linear Programming Relaxation
+**Keywords**: Computational Social Choice, Thiele Rules, Approval-Based Committee Voting, Structured Preferences, Linear Programming Relaxation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/](https://en.papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/)  
 
 ## TL;DR
 This paper proves that the standard linear programming (LP) relaxation for computing generalized Thiele rules admits at least one polynomial-time computable integral optimal solution on the voter-candidate interval (VCI) and linearly consistent (LC) domains, establishes that all optimal extreme points are integral under strictly decreasing positive weights such as PAV, and reveals NP-completeness on the tree representation domain.

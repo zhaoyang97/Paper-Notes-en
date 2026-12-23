@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42193aacc0eea475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Efficient and Precise Training Data Construction Framework for Process-Supervised Reward Model in Mathematical Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.02382](https://arxiv.org/abs/2503.02382)  
 **Code**: [https://github.com/xiaolizh1/EpicPRM](https://github.com/xiaolizh1/EpicPRM)  
 **Area**: LLM Reasoning / Mathematical Reasoning  
-**Keywords**: Process-Supervised Reward Model, Data Construction, Monte Carlo Estimation, Binary Search, EpicPRM
+**Keywords**: Process-Supervised Reward Model, Data Construction, Monte Carlo Estimation, Binary Search, EpicPRM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/](https://en.papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/)  
 
 ## TL;DR
 This paper proposes the EpicPRM framework, which quantifies the contribution of each reasoning step through perplexity-based Monte Carlo estimation and utilizes adaptive binary search to efficiently locate the first incorrect step. It constructs Epic50k, a high-quality process-supervised dataset (with only 50k annotated steps), which trains a PRM that performs comparably to or even outperforms models trained on PRM800k.

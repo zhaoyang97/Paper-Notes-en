@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78f7621e0eb07f74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/4dworldbench_a_comprehensive_evaluation_framework_for_3d4d_world_generation_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/4dworldbench_a_comprehensive_evaluation_framework_for_3d4d_world_generation_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DWorldBench: A Comprehensive Evaluation Framework for 3D/4D World Generation Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_4DWorldBench_A_Comprehensive_Evaluation_Framework_for_3D4D_World_Generation_Models_CVPR_2026_paper.html)  
 **Code**: https://yeppp27.github.io/4DWorldBench (Project Page)  
 **Area**: World Generation Evaluation / 3D Vision / Multimodal Evaluation  
-**Keywords**: World Generation Models, Evaluation Benchmark, Physical Realism, 4D Consistency, LLM-as-judge
+**Keywords**: World Generation Models, Evaluation Benchmark, Physical Realism, 4D Consistency, LLM-as-judge  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/4dworldbench_a_comprehensive_evaluation_framework_for_3d4d_world_generation_mode/](https://en.papernotes.org/CVPR2026/multimodal_vlm/4dworldbench_a_comprehensive_evaluation_framework_for_3d4d_world_generation_mode/)  
 
 ## TL;DR
 4DWorldBench proposes a unified, multimodal, physics-aware 4D world generation evaluation framework. By mapping text/image/video conditions into a unified textual space, it evaluates models across four dimensions: Perceptual Quality, Condition-4D Alignment, Physical Realism, and 4D Consistency. It employs an adaptive hybrid scoring strategy involving LLM-as-judge, MLLM-as-judge, and traditional metrics, validated by human subjective experiments to be more aligned with human judgment than existing benchmarks.

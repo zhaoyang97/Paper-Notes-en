@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1d565390953159a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast3Dcache: Training-free 3D Geometry Synthesis Acceleration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22533](https://arxiv.org/abs/2511.22533)  
 **Code**: [https://fast3dcache-agi.github.io](https://fast3dcache-agi.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Geometry Synthesis Acceleration, Caching Mechanism, Voxel Stability, Training-free, Diffusion Models
+**Keywords**: 3D Geometry Synthesis Acceleration, Caching Mechanism, Voxel Stability, Training-free, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/](https://en.papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/)  
 
 ## TL;DR
 

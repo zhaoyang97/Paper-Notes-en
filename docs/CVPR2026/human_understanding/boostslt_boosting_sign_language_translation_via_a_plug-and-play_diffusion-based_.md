@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6a32671d044be7cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/boostslt_boosting_sign_language_translation_via_a_plug-and-play_diffusion-based_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/boostslt_boosting_sign_language_translation_via_a_plug-and-play_diffusion-based_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BoostSLT: Boosting Sign Language Translation via a Plug-and-Play Diffusion-Based Semantic Enhancer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6a32671d044be7cf
 **Code**: https://github.com/K1sna/BoostSLT  
 **Area**: Human Understanding / Sign Language Translation  
 **Keywords**: Sign Language Translation, Diffusion Language Models, Unsupervised Temporal Segmentation, Plug-and-Play, Long Sentence Translation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/boostslt_boosting_sign_language_translation_via_a_plug-and-play_diffusion-based_/](https://en.papernotes.org/CVPR2026/human_understanding/boostslt_boosting_sign_language_translation_via_a_plug-and-play_diffusion-based_/)  
 
 ## TL;DR
 BoostSLT introduces a plug-and-play module that wraps any sign language translation model. It segments long videos into semantic segments based on motion energy, translates segments independently, and reconstructs fragmented translations into coherent long sentences using a Diffusion Language Model. Without relying on gloss annotations, it significantly improves BLEU and ROUGE for long-sentence and document-level translation.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 83d66070b14b41d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/cross_domain_lossy_compression_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/cross_domain_lossy_compression_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Domain Lossy Compression via Rate- and Classification-Constrained Optimal Transport
 
 **Conference**: ICLR 2026 (Oral)  
 **OpenReview**: [https://openreview.net/forum?id=mUIGdUTtk2](https://openreview.net/forum?id=mUIGdUTtk2)  
 **Code**: Available  
 **Area**: Information Theory / Lossy Compression  
-**Keywords**: optimal transport, rate-distortion theory, lossy compression, cross-domain, DRC tradeoff, DRPC
+**Keywords**: optimal transport, rate-distortion theory, lossy compression, cross-domain, DRC tradeoff, DRPC  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/cross_domain_lossy_compression_optimal_transport/](https://en.papernotes.org/ICLR2026/model_compression/cross_domain_lossy_compression_optimal_transport/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9ef480a8cea22485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-MTR: Reinforced Multi-Turn Reasoning for Long Video Understanding
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.20478](https://arxiv.org/abs/2508.20478)  
 **Code**: TBD  
 **Area**: Video Understanding / Reinforcement Learning / Multimodal Reasoning  
-**Keywords**: Reinforcement Learning, Multi-turn Reasoning, Long Video Understanding, Keyframe Retrieval
+**Keywords**: Reinforcement Learning, Multi-turn Reasoning, Long Video Understanding, Keyframe Retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/](https://en.papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/)  
 
 ## TL;DR
 Video-MTR is an RL-based **multi-turn reasoning** framework that guides MLLMs to iteratively select key video segments through a **gated dual-level reward mechanism**. It achieves SOTA performance in long video understanding using only **8K data**, outperforming methods that require 257K to 4.4 million samples (improving data efficiency by two orders of magnitude).

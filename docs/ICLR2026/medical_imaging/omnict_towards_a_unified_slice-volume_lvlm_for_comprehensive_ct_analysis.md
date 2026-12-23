@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51f68372da1308d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniCT: Towards a Unified Slice-Volume LVLM for Comprehensive CT Analysis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nrZI64gTvC](https://openreview.net/forum?id=nrZI64gTvC)  
 **Code**: https://github.com/ZJU4HealthCare/OmniCT  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: CT Understanding, Slice-Volume Unification, Large Vision-Language Model, Organ-level Semantics, Medical Evaluation Benchmark
+**Keywords**: CT Understanding, Slice-Volume Unification, Large Vision-Language Model, Organ-level Semantics, Medical Evaluation Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/](https://en.papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/)  
 
 ## TL;DR
 OmniCT utilizes a Spatial Consistency Enhancement (SCE) module comprising "slice composition + tri-axial positional encoding + MoE hybrid projection" to unify 2D slices and 3D volumes into a single LVLM token space. It further incorporates Organ-level Semantic Enhancement (OSE) to explicitly inject anatomical region priors into representations. Combined with the MedEval-CT dataset of 1.7 million samples and a hybrid benchmark, OmniCT significantly outperforms existing medical and general LVLMs in both slice-driven and volume-driven CT tasks (7B model averages 81.45 for slices and 66.15 for volumes).

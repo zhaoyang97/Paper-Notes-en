@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29628ece1ef0f3a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incremental Object Detection via Future-Aware Decoupled Cross-Head Distillation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Incremental_Object_Detection_via_Future_Aware_Decoupled_Cross_Head_Distillation_CVPR_2026_paper.html)  
 **Code**: Not yet released  
 **Area**: Object Detection / Incremental Learning  
-**Keywords**: Incremental Object Detection, Knowledge Distillation, Cross-Head Decoupling, Semantic Drift Compensation, Catastrophic Forgetting
+**Keywords**: Incremental Object Detection, Knowledge Distillation, Cross-Head Decoupling, Semantic Drift Compensation, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/](https://en.papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/)  
 
 ## TL;DR
 To address the issue where "detection head bias contaminates backbone features leading to distillation failure" in incremental object detection, this paper proposes FaCHD. It utilizes two frozen teachers—a historical teacher and an intermediate teacher—to perform cross-head decoding of student ROI features for feature distillation. This decouples the classification head from the backbone. Combined with RPSC multi-granularity prototype semantic drift compensation for retraining the classification head, it achieves a new SOTA for non-exemplar-based methods on VOC and COCO incremental benchmarks.

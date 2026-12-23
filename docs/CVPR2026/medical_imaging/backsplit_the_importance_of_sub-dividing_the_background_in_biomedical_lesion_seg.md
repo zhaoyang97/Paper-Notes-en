@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37982369aa6fbb9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/) for clean math rendering, diagrams, and cross-venue search.
+
 # BackSplit: The Importance of Sub-dividing the Background in Biomedical Lesion Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.19394](https://arxiv.org/abs/2511.19394)  
 **Code**: Yes (Project Page, repository link not provided in the paper)  
 **Area**: Medical Imaging  
-**Keywords**: Lesion Segmentation, Background Subdivision, Fisher Information, Auxiliary Supervision, Label Granularity
+**Keywords**: Lesion Segmentation, Background Subdivision, Fisher Information, Auxiliary Supervision, Label Granularity  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/](https://en.papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/)  
 
 ## TL;DR
 The paper proposes BackSplit: a paradigm that subdivides the homogeneous "background" in lesion segmentation into semantic auxiliary organ/tissue classes for joint multi-class softmax training. Using Fisher information theory, it proves that this approach retains more information and produces more stable estimates than binary training, consistently improving Dice scores for small lesions across five datasets with zero additional inference overhead.

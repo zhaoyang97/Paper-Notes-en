@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 571448984d45a8ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/securing_the_language_of_life_inheritable_watermarks_from_dna_language_models_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/securing_the_language_of_life_inheritable_watermarks_from_dna_language_models_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # Securing the Language of Life: Inheritable Watermarks from DNA Language Models to Proteins
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18207](https://arxiv.org/abs/2509.18207)  
 **Code**: Unavailable  
 **Area**: Medical Imaging
-**Keywords**: DNA watermarking, biosecurity, language models, synonymous codon substitution, central dogma
+**Keywords**: DNA watermarking, biosecurity, language models, synonymous codon substitution, central dogma  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/securing_the_language_of_life_inheritable_watermarks_from_dna_language_models_to/](https://en.papernotes.org/NeurIPS2025/llm_safety/securing_the_language_of_life_inheritable_watermarks_from_dna_language_models_to/)  
 
 ## TL;DR
 

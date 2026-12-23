@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5d655cf8a818ac6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_agent/uipro_unleashing_superior_interaction_capability_for_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_agent/uipro_unleashing_superior_interaction_capability_for_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # UIPro: Unleashing Superior Interaction Capability for GUI Agents
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.17328](https://arxiv.org/abs/2509.17328)  
 **Code**: [GitHub](https://github.com/ZJULiHongxin/UIPro)  
 **Area**: LLM Agent
-**Keywords**: GUI agent, unified action space, GUI grounding, vision-language model, multi-platform interaction
+**Keywords**: GUI agent, unified action space, GUI grounding, vision-language model, multi-platform interaction  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_agent/uipro_unleashing_superior_interaction_capability_for_gui_agents/](https://en.papernotes.org/ICCV2025/llm_agent/uipro_unleashing_superior_interaction_capability_for_gui_agents/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0ce058bb5d3c5336
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Effect of Attention Head Count on Transformer Approximation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0ce058bb5d3c5336
 **Code**: None  
 **Area**: Learning Theory  
 **Keywords**: Transformer Approximation Theory, Number of Attention Heads, Expressive Power Lower Bound, Retrieval Tasks, Sequence Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation/](https://en.papernotes.org/ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation/)  
 
 ## TL;DR
 

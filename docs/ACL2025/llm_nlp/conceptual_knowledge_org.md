@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 028449b5891bff94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/conceptual_knowledge_org/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/conceptual_knowledge_org/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Humans and LLMs Organize Conceptual Knowledge: Exploring Subordinate Categories in Italian
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 028449b5891bff94
 **Code**: None (Dataset publicly available on GitHub and OSF)  
 **Area**: LLM Reasoning / Cognitive Science  
 **Keywords**: Conceptual Categories, Subordinate Level, Typicality, Category Organization, Cognitive Plausibility  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/conceptual_knowledge_org/](https://en.papernotes.org/ACL2025/llm_nlp/conceptual_knowledge_org/)  
 
 ## TL;DR
 

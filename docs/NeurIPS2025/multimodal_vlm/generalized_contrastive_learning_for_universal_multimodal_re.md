@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51eba711e9f9f5bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Contrastive Learning for Universal Multimodal Retrieval
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25638](https://arxiv.org/abs/2509.25638)  
 **Code**: Not mentioned  
 **Area**: Information Retrieval
-**Keywords**: multimodal retrieval, contrastive learning, GCL, fused modality, CLIP
+**Keywords**: multimodal retrieval, contrastive learning, GCL, fused modality, CLIP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/)  
 
 ## TL;DR
 This paper proposes Generalized Contrastive Learning (GCL), which performs contrastive learning over all 6 modality-pair combinations within a mini-batch (image↔text, image↔image+text, text↔image+text). Without constructing new triplet datasets and using only existing image-text pairs, GCL improves VISTA's average retrieval precision on M-BEIR from 21.18 to 34.06 (+60.8%), and on the text→image+text task of MMEB from 10.1% to 31.1%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a2fd98af1cfbf4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Sampling Perturbations with Variance Expansion Loss for Latent Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21085](https://arxiv.org/abs/2603.21085)  
 **Code**: [https://github.com/CVL-UESTC/VE-Loss](https://github.com/CVL-UESTC/VE-Loss)  
 **Area**: Diffusion Models  
-**Keywords**: Latent Diffusion Models, Variance Expansion Loss, Sampling Robustness, Variance Collapse, VAE tokenizer
+**Keywords**: Latent Diffusion Models, Variance Expansion Loss, Sampling Robustness, Variance Collapse, VAE tokenizer  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/](https://en.papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/)  
 
 ## TL;DR
 This paper reveals that the $\beta$-VAE tokenizer in Latent Diffusion Models (LDMs) suffers from an overly compact latent space due to variance collapse, making it highly sensitive to diffusion sampling perturbations. It proposes Variance Expansion (VE) Loss to adaptively learn a robust latent space variance through an adversarial balance between reconstruction and variance expansion, consistently improving generation quality (FID 1.18) across multiple diffusion architectures.

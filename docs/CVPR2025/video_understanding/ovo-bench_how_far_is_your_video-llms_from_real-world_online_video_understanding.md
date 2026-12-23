@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3380651195f2c165
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/ovo-bench_how_far_is_your_video-llms_from_real-world_online_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/ovo-bench_how_far_is_your_video-llms_from_real-world_online_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # OVO-Bench: How Far is Your Video-LLMs from Real-World Online Video Understanding?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.05510](https://arxiv.org/abs/2501.05510)  
 **Code**: [https://github.com/JoeLeelyf/OVO-Bench](https://github.com/JoeLeelyf/OVO-Bench)  
 **Area**: Video Understanding  
-**Keywords**: Online Video Understanding, Video Large Language Models, Temporal Awareness, Benchmark, Real-Time Perception
+**Keywords**: Online Video Understanding, Video Large Language Models, Temporal Awareness, Benchmark, Real-Time Perception  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/ovo-bench_how_far_is_your_video-llms_from_real-world_online_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/ovo-bench_how_far_is_your_video-llms_from_real-world_online_video_understanding/)  
 
 ## TL;DR
 OVO-Bench is the first online video benchmark that emphasizes the importance of timestamps in video understanding. It categorizes online video understanding into three modes: "Backward Tracing", "Real-Time Perception", and "Forward Active Responding", evaluating the online understanding capabilities of Video-LLMs through 12 tasks, 644 videos, and over 2,800 fine-grained annotations.

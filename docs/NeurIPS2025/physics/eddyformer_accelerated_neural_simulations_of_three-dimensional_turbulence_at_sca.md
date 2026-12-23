@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eab371270a10c9c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # EddyFormer: Accelerated Neural Simulations of Three-Dimensional Turbulence at Scale
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24173](https://arxiv.org/abs/2510.24173)  
 **Code**: [https://github.com/ASK-Berkeley/EddyFormer](https://github.com/ASK-Berkeley/EddyFormer)  
 **Area**: Scientific Computing / Fluid Mechanics
-**Keywords**: Turbulence Simulation, Spectral Element Method, Transformer, LES, Neural PDE Solver
+**Keywords**: Turbulence Simulation, Spectral Element Method, Transformer, LES, Neural PDE Solver  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/](https://en.papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/)  
 
 ## TL;DR
 EddyFormer is a Transformer architecture based on the Spectral Element Method (SEM) that decomposes the flow field into two parallel streams — LES (large-scale) and SGS (small-scale) — achieving DNS-level accuracy on 3D turbulence at $256^3$ resolution with a 30× speedup, while generalizing well to unseen domains 4× larger.

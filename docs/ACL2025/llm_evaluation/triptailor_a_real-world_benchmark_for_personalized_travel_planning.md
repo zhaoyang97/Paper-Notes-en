@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ce634a9066acf1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/triptailor_a_real-world_benchmark_for_personalized_travel_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/triptailor_a_real-world_benchmark_for_personalized_travel_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # TripTailor: A Real-World Benchmark for Personalized Travel Planning
 
 **Conference**: ACL 2025  
 **arXiv**: [2508.01432](https://arxiv.org/abs/2508.01432)  
 **Code**: Yes ([https://github.com/swxkfm/TripTailor](https://github.com/swxkfm/TripTailor))  
 **Area**: LLM Evaluation  
-**Keywords**: Travel Planning, Personalized Travel Planning, LLM Agent, Benchmark, Real-world Evaluation
+**Keywords**: Travel Planning, Personalized Travel Planning, LLM Agent, Benchmark, Real-world Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/triptailor_a_real-world_benchmark_for_personalized_travel_planning/](https://en.papernotes.org/ACL2025/llm_evaluation/triptailor_a_real-world_benchmark_for_personalized_travel_planning/)  
 
 ## TL;DR
 

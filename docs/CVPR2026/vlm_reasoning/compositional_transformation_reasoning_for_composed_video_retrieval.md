@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ea687a0a75d0c808
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Transformation Reasoning for Composed Video Retrieval
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ea687a0a75d0c808
 **Code**: None (Repository not disclosed)  
 **Area**: Video Understanding  
 **Keywords**: Composed Video Retrieval, Multi-objective Optimization, MLLM Reasoning, Zero-shot Retrieval, Entity-Action-Scene Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/](https://en.papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/)  
 
 ## TL;DR
 Addressing the Composed Video Retrieval task ("given a reference video + modification text, retrieve a target video"), this paper proposes MoRe, a zero-shot framework. It employs multi-objective Pareto ranking to recall a small set of high-quality candidates, then utilizes an MLLM to decompose videos into "Entity-Action-Scene" dimensions for pairwise reasoning to determine which candidate best matches the modification intent. This achieves R@1 gains of +5.8 and +10.8 on EgoCVR and WebVid-CoVR, respectively.

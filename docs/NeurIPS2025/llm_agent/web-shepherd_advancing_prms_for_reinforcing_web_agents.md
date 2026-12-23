@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d282ee171264f84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Web-Shepherd: Advancing PRMs for Reinforcing Web Agents
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.15277](https://arxiv.org/abs/2505.15277)  
 **Code**: Available  
 **Area**: Agent  
-**Keywords**: process reward model, Web Agent, Checklist-based Evaluation, Step-level Reward, web navigation
+**Keywords**: process reward model, Web Agent, Checklist-based Evaluation, Step-level Reward, web navigation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/](https://en.papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/)  
 
 ## TL;DR
 This paper proposes Web-Shepherd, the first process reward model (PRM) specifically designed for web navigation. By decomposing task objectives into evaluable sub-goals via checklists, 3B/8B models achieve trajectory accuracy far surpassing GPT-4o (85% vs. 10%) at only 1/10 of the cost, making reinforcement learning and inference-time search for web agents practically feasible.

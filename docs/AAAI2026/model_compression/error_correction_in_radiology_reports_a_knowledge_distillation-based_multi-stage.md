@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fe11f2d045f1246
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/error_correction_in_radiology_reports_a_knowledge_distillation-based_multi-stage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/error_correction_in_radiology_reports_a_knowledge_distillation-based_multi-stage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Error Correction in Radiology Reports: A Knowledge Distillation-Based Multi-Stage Framework
 
 **Conference**: AAAI 2026
 **arXiv**: [2406.15045](https://arxiv.org/abs/2406.15045)  
 **Code**: [https://github.com/knowlab/MedKIC-Radiology-Proofreading](https://github.com/knowlab/MedKIC-Radiology-Proofreading)  
 **Area**: Medical Imaging
-**Keywords**: Radiology report proofreading, large language models, knowledge graph distillation, staged inference, medical error detection
+**Keywords**: Radiology report proofreading, large language models, knowledge graph distillation, staged inference, medical error detection  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/error_correction_in_radiology_reports_a_knowledge_distillation-based_multi-stage/](https://en.papernotes.org/AAAI2026/model_compression/error_correction_in_radiology_reports_a_knowledge_distillation-based_multi-stage/)  
 
 ## TL;DR
 

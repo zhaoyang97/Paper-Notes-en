@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2475df60ba303aae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Mixtures of Linear Dynamical Systems via Hybrid Tensor-EM Method
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2475df60ba303aae
 **Code**: To be confirmed  
 **Area**: Time Series / Dynamical System Identification  
 **Keywords**: Mixture of Linear Dynamical Systems (MoLDS), Tensor Method of Moments, Simultaneous Matrix Diagonalization (SMD), Kalman EM, Neural Data Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/](https://en.papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/)  
 
 ## TL;DR
 This paper proposes a hybrid Tensor-EM framework for learning "Mixtures of Linear Dynamical Systems (MoLDS)." It utilizes a tensor method of moments based on Simultaneous Matrix Diagonalization (SMD) for globally consistent initialization, followed by a full Kalman filter-smoother EM for local refinement. This approach balances global identifiability with statistical optimality and marks the first successful application of MoLDS to real neural data from non-human primates.

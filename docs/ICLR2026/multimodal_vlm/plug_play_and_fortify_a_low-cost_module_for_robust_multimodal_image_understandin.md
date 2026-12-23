@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f5c32e7f94302fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug, Play, and Fortify: A Low-Cost Module for Robust Multimodal Image Understanding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7KluEfmiXG](https://openreview.net/forum?id=7KluEfmiXG)  
 **Code**: https://github.com/a6103121/MWAM  
 **Area**: Multimodal VLM  
-**Keywords**: Missing modality, Modality preference, Frequency domain analysis, Plug-and-play, Robust multimodal understanding
+**Keywords**: Missing modality, Modality preference, Frequency domain analysis, Plug-and-play, Robust multimodal understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/](https://en.papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/)  
 
 ## TL;DR
 Addressing the performance collapse of multimodal models when a modality is missing during inference, the authors discover that "modality preference" can be quantified in the frequency domain. They propose the Frequency Ratio Metric (FRM) and a plug-and-play, nearly zero-parameter Multimodal Weight Allocation Module (MWAM). By weighting the neglected modalities during training to balance the optimization, various CNN/ViT backbones become more robust under various missing modality combinations.

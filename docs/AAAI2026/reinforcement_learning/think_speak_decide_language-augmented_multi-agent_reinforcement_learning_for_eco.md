@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82cd3cc72df3e46c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/think_speak_decide_language-augmented_multi-agent_reinforcement_learning_for_eco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/think_speak_decide_language-augmented_multi-agent_reinforcement_learning_for_eco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think, Speak, Decide: Language-Augmented Multi-Agent Reinforcement Learning for Economic Decision-Making
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12876](https://arxiv.org/abs/2511.12876)  
 **Code**: [https://github.com/hey0223/LAMP](https://github.com/hey0223/LAMP)  
 **Area**: Reinforcement Learning
-**Keywords**: Multi-Agent Reinforcement Learning, Large Language Models, Economic Decision-Making, Language-Augmented Policy, Communication
+**Keywords**: Multi-Agent Reinforcement Learning, Large Language Models, Economic Decision-Making, Language-Augmented Policy, Communication  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/think_speak_decide_language-augmented_multi-agent_reinforcement_learning_for_eco/](https://en.papernotes.org/AAAI2026/reinforcement_learning/think_speak_decide_language-augmented_multi-agent_reinforcement_learning_for_eco/)  
 
 ## TL;DR
 

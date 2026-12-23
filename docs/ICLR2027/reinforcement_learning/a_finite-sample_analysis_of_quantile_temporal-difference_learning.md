@@ -13,13 +13,17 @@ date: 2026-12-18
 content_hash: 39c66cf44ce7cceb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Finite-Sample Analysis of Quantile Temporal-Difference Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.27313](https://arxiv.org/abs/2608.27313)  
 **OpenReview**: [https://openreview.net/forum?id=jHeJyv15lH](https://openreview.net/forum?id=jHeJyv15lH)  
 **Area**: Reinforcement Learning  
-**Keywords**: distributional reinforcement learning, quantile temporal-difference learning, finite-sample analysis, stochastic approximation, last-iterate convergence
+**Keywords**: distributional reinforcement learning, quantile temporal-difference learning, finite-sample analysis, stochastic approximation, last-iterate convergence  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/](https://en.papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/)  
 
 ## TL;DR
 This paper establishes global high-probability last-iterate finite-sample convergence bounds for synchronous tabular quantile temporal-difference learning (QTD) under a generative model, showing an $\tilde{O}(T^{-a/2})$ rate for polynomial step sizes $t^{-a}$ and an $\tilde{O}(\sqrt{m/T})$ $W_\infty$ rate for a tuned harmonic schedule that matches the model-based estimator in leading polynomial dependence on quantile resolution $m$ and sample size $T$.

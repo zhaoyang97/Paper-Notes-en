@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 12a43152ff8af74b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributionally Robust Feature Selection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21113](https://arxiv.org/abs/2510.21113)  
 **Code**: Available (link provided in the paper)  
 **Area**: Other
-**Keywords**: Feature Selection, Distributionally Robust Optimization, Group DRO, Noise Injection, Model-Agnostic
+**Keywords**: Feature Selection, Distributionally Robust Optimization, Group DRO, Noise Injection, Model-Agnostic  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/](https://en.papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/)  
 
 ## TL;DR
 This paper proposes a model-agnostic distributionally robust feature selection method that achieves a continuous relaxation of discrete selection by injecting controlled Gaussian noise into covariates, and optimizes the conditional variance of the Bayes-optimal predictor, so that the selected feature subset enables high-quality downstream models to be trained simultaneously across multiple subpopulations.

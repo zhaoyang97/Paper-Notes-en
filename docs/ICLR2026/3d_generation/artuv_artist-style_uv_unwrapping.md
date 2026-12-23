@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 245053496ed1bdd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtUV: Artist-style UV Unwrapping
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LN7VQ3ed1t](https://openreview.net/forum?id=LN7VQ3ed1t)  
 **Code**: TBD  
 **Area**: 3D Generation & Editing  
-**Keywords**: UV Unwrapping, Artist-style, Surface Seams, Autoencoder, Mesh Parameterization
+**Keywords**: UV Unwrapping, Artist-style, Surface Seams, Autoencoder, Mesh Parameterization  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/](https://en.papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/)  
 
 ## TL;DR
 ArtUV automates the "manual UV unwrapping by professional artists" into an end-to-end two-stage process: first using SeamGPT to predict semantic seams, then utilizing a Graph Convolutional + Pyramid Autoencoder to regress "crude UVs" from traditional software into clean, low-distortion artist-style UV maps, outperforming Blender/Maya and even manual work in terms of distortion, utilization, and speed.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f817a54342994637
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability–Plasticity Tradeoff
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f817a54342994637
 **Code**: [https://isaac7778.github.io/fire/](https://isaac7778.github.io/fire/)  
 **Area**: Continual Learning / Loss of Plasticity / Weight Reinitialization  
 **Keywords**: stability-plasticity tradeoff, loss of plasticity, reinitialization, dynamical isometry, Newton–Schulz, continual learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/](https://en.papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/)  
 
 ## TL;DR
 FIRE reformulates the long-standing problem of "how much to reset weights" as a constrained optimization problem with a closed-form solution. By projecting weights onto an orthogonal (isometric) manifold to restore plasticity while minimizing Frobenius error relative to old weights (maintaining stability), FIRE uses Newton-Schulz iterations for efficient approximation. It outperforms naive training and standard reinitialization methods across vision, language, and RL tasks with nearly zero hyperparameter tuning.

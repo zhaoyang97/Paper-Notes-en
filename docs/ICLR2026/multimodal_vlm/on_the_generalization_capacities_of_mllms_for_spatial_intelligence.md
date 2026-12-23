@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47e12e536ffa43b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Generalization Capacities of MLLMs for Spatial Intelligence
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2603.06704](https://arxiv.org/abs/2603.06704)  
 **Code**: [github.com/Vegetebird/CA-MLLM](https://github.com/Vegetebird/CA-MLLM)  
 **Area**: 3D Spatial Understanding / MLLM  
-**Keywords**: Camera-Aware, Spatial Intelligence, Cross-Camera Generalization, 3D Localization, Geometric Priors
+**Keywords**: Camera-Aware, Spatial Intelligence, Cross-Camera Generalization, 3D Localization, Geometric Priors  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/](https://en.papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/)  
 
 ## TL;DR
 

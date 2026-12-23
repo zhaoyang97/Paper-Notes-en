@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17199e91e90179b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/language-guided_frequency_modulation_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/language-guided_frequency_modulation_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-guided Frequency Modulation for Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_Language-guided_Frequency_Modulation_for_Large_Vision_Language_Models_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: Large Vision-Language Models (LVLMs), Frequency Domain Modulation, Language Guidance, Fourier Transform, Vision Refinement
+**Keywords**: Large Vision-Language Models (LVLMs), Frequency Domain Modulation, Language Guidance, Fourier Transform, Vision Refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/language-guided_frequency_modulation_for_large_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/language-guided_frequency_modulation_for_large_vision-language_models/)  
 
 ## TL;DR
 This paper proposes a plug-and-play LFM (Language-guided Frequency Modulation) that shifts vision refinement—before feeding features into the LLM—from the spatial domain to the **frequency domain**. It uses text features to compute "emphasis maps" that selectively enhance critical frequency bands (high frequency for local details, low frequency for global context). Without adding extra trainable parameters (except for a lightweight MLP projector), LFM consistently improves various LVLMs across benchmarks like GQA, MMB, and MathVista.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d080cc7e43f5c680
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/multimm_cultural_metaphor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/multimm_cultural_metaphor/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiMM: Cultural Bias Matters — Cross-Cultural Benchmark for Multimodal Metaphors
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.06987](https://arxiv.org/abs/2506.06987)  
 **Code**: [GitHub](https://github.com/DUTIR-YSQ/MultiMM)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Metaphor, Cultural Bias, Cross-Cultural, Sentiment Analysis, Metaphor Detection
+**Keywords**: Multimodal Metaphor, Cultural Bias, Cross-Cultural, Sentiment Analysis, Metaphor Detection  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/multimm_cultural_metaphor/](https://en.papernotes.org/ACL2025/multimodal_vlm/multimm_cultural_metaphor/)  
 
 ## TL;DR
 

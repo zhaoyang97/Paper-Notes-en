@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec1cd8763fbb85af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/structured_personalization_modeling_constraints_as_matroids_for_data-minimal_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/structured_personalization_modeling_constraints_as_matroids_for_data-minimal_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Personalization: Modeling Constraints as Matroids for Data-Minimal LLM Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11907](https://arxiv.org/abs/2512.11907)  
 **Code**: None  
 **Area**: LLM Agent / Personalization Optimization
-**Keywords**: personalized data selection, submodular optimization, matroid constraints, knowledge graph compilation, data minimization
+**Keywords**: personalized data selection, submodular optimization, matroid constraints, knowledge graph compilation, data minimization  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/structured_personalization_modeling_constraints_as_matroids_for_data-minimal_llm/](https://en.papernotes.org/AAAI2026/llm_agent/structured_personalization_modeling_constraints_as_matroids_for_data-minimal_llm/)  
 
 ## TL;DR
 

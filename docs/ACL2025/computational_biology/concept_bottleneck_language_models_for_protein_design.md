@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 1465133cbfed10a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept Bottleneck Language Models For Protein Design
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Computational Biology  
-**Keywords**: Concept Bottleneck Models, Protein Design, Language Models, Explainable AI, Protein Language Models
+**Keywords**: Concept Bottleneck Models, Protein Design, Language Models, Explainable AI, Protein Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/](https://en.papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/)  
 
 ## TL;DR
 This paper introduces the explainability design principles of Concept Bottleneck Models (CBMs) into protein language models. By utilizing biological concepts in the intermediate layer as a bottleneck, the proposed method achieves a protein generation system that can design functional protein sequences while simultaneously providing human-understandable design rationales.

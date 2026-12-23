@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab49e1d77cf4efa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/evomesh_adaptive_physical_simulation_with_hierarchical_graph_evolutions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/evomesh_adaptive_physical_simulation_with_hierarchical_graph_evolutions/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoMesh: Adaptive Physical Simulation with Hierarchical Graph Evolutions
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.03779](https://arxiv.org/abs/2410.03779)  
 **Code**: [https://hbell99.github.io/evo-mesh/](https://hbell99.github.io/evo-mesh/)  
 **Area**: 3D Vision  
-**Keywords**: Physical Simulation, Graph Neural Networks, Hierarchical Graph Structure, Anisotropic Message Passing, Differentiable Node Selection
+**Keywords**: Physical Simulation, Graph Neural Networks, Hierarchical Graph Structure, Anisotropic Message Passing, Differentiable Node Selection  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/evomesh_adaptive_physical_simulation_with_hierarchical_graph_evolutions/](https://en.papernotes.org/ICML2025/graph_learning/evomesh_adaptive_physical_simulation_with_hierarchical_graph_evolutions/)  
 
 ## TL;DR
 

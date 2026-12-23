@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8e444eeeeb6588fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/rnns_perform_task_computations_by_dynamically_warping_neural_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/rnns_perform_task_computations_by_dynamically_warping_neural_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # RNNs Perform Task Computations by Dynamically Warping Neural Representations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.04310](https://arxiv.org/abs/2512.04310)  
 **Code**: None  
 **Area**: Computational Neuroscience / Dynamical Systems
-**Keywords**: RNN, Riemannian geometry, representational geometry, dynamical systems, manifold warping
+**Keywords**: RNN, Riemannian geometry, representational geometry, dynamical systems, manifold warping  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/rnns_perform_task_computations_by_dynamically_warping_neural_representations/](https://en.papernotes.org/NeurIPS2025/others/rnns_perform_task_computations_by_dynamically_warping_neural_representations/)  
 
 ## TL;DR
 

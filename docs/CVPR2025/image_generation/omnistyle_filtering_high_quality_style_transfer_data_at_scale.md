@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47ce8d1b0946f302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/omnistyle_filtering_high_quality_style_transfer_data_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/omnistyle_filtering_high_quality_style_transfer_data_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniStyle: Filtering High Quality Style Transfer Data at Scale
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.14028](https://arxiv.org/abs/2505.14028)  
 **Code**: [https://wangyephd.github.io/projects/cvpr25_omnistyle.html](https://wangyephd.github.io/projects/cvpr25_omnistyle.html) (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Style Transfer, Large-scale Dataset, Quality Filtering, Diffusion Transformer, End-to-End Training
+**Keywords**: Style Transfer, Large-scale Dataset, Quality Filtering, Diffusion Transformer, End-to-End Training  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/omnistyle_filtering_high_quality_style_transfer_data_at_scale/](https://en.papernotes.org/CVPR2025/image_generation/omnistyle_filtering_high_quality_style_transfer_data_at_scale/)  
 
 ## TL;DR
 

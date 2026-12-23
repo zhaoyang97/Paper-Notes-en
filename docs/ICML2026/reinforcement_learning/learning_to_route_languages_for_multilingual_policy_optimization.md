@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f21bfa0b19abba5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Route Languages for Multilingual Policy Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25360](https://arxiv.org/abs/2605.25360)  
 **Code**: https://github.com/Guochry/LRPO (Available)  
 **Area**: Alignment RLHF / Multilingual LLM / Online Policy Optimization  
-**Keywords**: Multilingual RL, GRPO, Language Router, Multi-Armed Bandit, Cross-lingual Reward Calibration
+**Keywords**: Multilingual RL, GRPO, Language Router, Multi-Armed Bandit, Cross-lingual Reward Calibration  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/)  
 
 ## TL;DR
 This paper proposes LRPO (Language-Routed Policy Optimization), which treats "which language to use for rollout generation" as a learnable variable. Using a contextual bandit-form language router, it selects the most informative language combinations for each training sample under a fixed rollout budget. By pulling multilingual rollouts into the same scale via offline estimation and online calibration of cross-lingual similarity rewards, it performs GRPO and consistently outperforms GRPO and various dominant-language baselines across Qwen/Llama/Gemma backbones on five multilingual benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1bef21f86c538aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectified Diffusion Guidance for Conditional Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.18737](https://arxiv.org/abs/2410.18737)  
 **Code**: [https://github.com/thuxmf/recfg](https://github.com/thuxmf/recfg)  
 **Area**: Diffusion Models / Conditional Generation  
-**Keywords**: Classifier-Free Guidance, expectation shift, rectified guidance, look-up table, post-processing scheme
+**Keywords**: Classifier-Free Guidance, expectation shift, rectified guidance, look-up table, post-processing scheme  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/](https://en.papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/)  
 
 ## TL;DR
 

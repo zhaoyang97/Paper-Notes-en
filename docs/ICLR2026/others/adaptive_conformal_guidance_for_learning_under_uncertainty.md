@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 66f92c5443c12e9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Conformal Guidance for Learning under Uncertainty
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 66f92c5443c12e9a
 **Code**: To be confirmed  
 **Area**: Uncertainty Quantification / Conformal Prediction / General Learning Framework  
 **Keywords**: Conformal Prediction, Uncertainty Weighting, Knowledge Distillation, Semi-Supervised Learning, Imitation-Guided Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/](https://en.papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/)  
 
 ## TL;DR
 The paper embeds split conformal prediction (split CP) directly into the training loop, using the "prediction set size" to quantify the uncertainty of guidance signals (teacher soft labels / pseudo-labels / expert policies), and then adaptively downweights unreliable guidance—a unified framework covering supervised, semi-supervised, and imitation-guided RL.

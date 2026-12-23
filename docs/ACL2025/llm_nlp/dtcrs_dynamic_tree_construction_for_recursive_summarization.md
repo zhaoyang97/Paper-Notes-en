@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1fe73cf6f62fd1bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dtcrs_dynamic_tree_construction_for_recursive_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dtcrs_dynamic_tree_construction_for_recursive_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DTCRS: Dynamic Tree Construction for Recursive Summarization
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1fe73cf6f62fd1bf
 **Code**: Not released  
 **Area**: LLM (Other)  
 **Keywords**: Recursive Summarization, RAG, Summary Tree, Question Decomposition, GMM Clustering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dtcrs_dynamic_tree_construction_for_recursive_summarization/](https://en.papernotes.org/ACL2025/llm_nlp/dtcrs_dynamic_tree_construction_for_recursive_summarization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbde1c7ef9f73d66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Labyrinth and the Thread: Rethinking Regularizations in Sequential Knowledge Editing for Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26670](https://arxiv.org/abs/2605.26670)  
 **Code**: https://github.com/Wangzzzzzzzz/OTE-SE-Alignment (Available)  
 **Area**: LLM (Other)  
-**Keywords**: Sequential Knowledge Editing, AlphaEdit, Null-space Projection, OTE-SE Equivalence, Necessity of Regularization
+**Keywords**: Sequential Knowledge Editing, AlphaEdit, Null-space Projection, OTE-SE Equivalence, Necessity of Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/](https://en.papernotes.org/ICML2026/llm_nlp/the_labyrinth_and_the_thread_rethinking_regularizations_in_sequential_knowledge_/)  
 
 ## TL;DR
 This paper proves from an optimization perspective that the stability of sequential editing (SE) stems from "cumulative updates being equivalent to the solution of one-time editing (OTE)." Fancy mechanisms like AlphaEdit's null-space projection or post-processing regularizations in PRUNE/RECT are not the critical factors—as long as OTE-SE alignment is ensured, 2000 steps of sequential editing can be stably completed across four mainstream LLMs even after removing these regularizations.

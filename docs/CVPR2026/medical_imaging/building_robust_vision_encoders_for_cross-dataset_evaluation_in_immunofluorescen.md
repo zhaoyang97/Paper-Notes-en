@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8c3d774f4dae853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/building_robust_vision_encoders_for_cross-dataset_evaluation_in_immunofluorescen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/building_robust_vision_encoders_for_cross-dataset_evaluation_in_immunofluorescen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building Robust Vision Encoders for Cross-Dataset Evaluation in Immunofluorescent Microscopy
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Marikkar_Building_Robust_Vision_Encoders_for_Cross_Dataset_Evaluation_in_Immunofluorescent_Microscopy_CVPR_2026_paper.html)  
 **Code**: https://github.com/umarikkar/C3R  
 **Area**: Medical Imaging / Self-Supervised Representation Learning  
-**Keywords**: Immunofluorescence microscopy, cross-dataset generalization, channel-adaptive encoder, masked distillation, cellular representation
+**Keywords**: Immunofluorescence microscopy, cross-dataset generalization, channel-adaptive encoder, masked distillation, cellular representation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/building_robust_vision_encoders_for_cross-dataset_evaluation_in_immunofluorescen/](https://en.papernotes.org/CVPR2026/medical_imaging/building_robust_vision_encoders_for_cross-dataset_evaluation_in_immunofluorescen/)  
 
 ## TL;DR
 Addressing the inconsistency in channel counts and configurations across immunofluorescence (IF) microscopy laboratories, which prevents existing models from migrating to "unseen channel combinations," this paper proposes C3R. It leverages biological priors to split channels into "context" and "concept" groups. By utilizing the CCE architecture with group-independent encoding and the MCD (Masked Context Distillation) pre-training strategy, the frozen encoder achieves SOTA performance on OOD datasets with unseen channel configurations without retraining.

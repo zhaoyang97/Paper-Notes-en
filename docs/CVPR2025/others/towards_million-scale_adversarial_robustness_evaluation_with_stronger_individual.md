@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b0738e8bcf157749
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/towards_million-scale_adversarial_robustness_evaluation_with_stronger_individual/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/towards_million-scale_adversarial_robustness_evaluation_with_stronger_individual/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Million-Scale Adversarial Robustness Evaluation With Stronger Individual Attacks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15210](https://arxiv.org/abs/2411.15210)  
 **Code**: None  
 **Area**: Others (Adversarial Robustness)  
-**Keywords**: Probability Margin Attack, adversarial robustness evaluation, white-box attack, million-scale evaluation, loss function design
+**Keywords**: Probability Margin Attack, adversarial robustness evaluation, white-box attack, million-scale evaluation, loss function design  
+**Web**: [https://en.papernotes.org/CVPR2025/others/towards_million-scale_adversarial_robustness_evaluation_with_stronger_individual/](https://en.papernotes.org/CVPR2025/others/towards_million-scale_adversarial_robustness_evaluation_with_stronger_individual/)  
 
 ## TL;DR
 

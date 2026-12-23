@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 45e2efa846a590f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAWN: Dependency-Aware Fast Inference for Diffusion LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.06953](https://arxiv.org/abs/2602.06953)  
 **Code**: [https://github.com/lizhuo-luo/DAWN](https://github.com/lizhuo-luo/DAWN)  
 **Area**: LLM (Other)  
-**Keywords**: Diffusion Large Language Models, Parallel Decoding, Attention Dependency Graph, Anchor-Guided Decoding, Conflict Scheduling
+**Keywords**: Diffusion Large Language Models, Parallel Decoding, Attention Dependency Graph, Anchor-Guided Decoding, Conflict Scheduling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/](https://en.papernotes.org/NeurIPS2026/llm_nlp/dawn_dependency_aware_fast_inference_for_diffusion_llms/)  
 
 ## TL;DR
 DAWN is a training-free dependency-aware fast inference framework for diffusion LLMs that purges attention sink biases to build a sparse dependency graph, pairing anchor-guided threshold relaxation with conflict-based greedy scheduling to deliver 1.80–8.06× speedups without quality loss.

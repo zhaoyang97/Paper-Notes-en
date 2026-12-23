@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be9b06555d58372d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lagrangian Hashing for Compressed Neural Field Representations
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.05334](https://arxiv.org/abs/2409.05334)  
 **Code**: [https://theialab.github.io/laghashes/](https://theialab.github.io/laghashes/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural Field Compression, Hash Table, Lagrangian Representation, Gaussian Mixture, NeRF
+**Keywords**: Neural Field Compression, Hash Table, Lagrangian Representation, Gaussian Mixture, NeRF  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/](https://en.papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/)  
 
 ## TL;DR
 

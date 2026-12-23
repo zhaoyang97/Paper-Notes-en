@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 3eeef974874f88a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Audio-Visual Flamingo: Open Audio-Visual Intelligence for Long and Complex Videos
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 3eeef974874f88a4
 **OpenReview**: [https://openreview.net/forum?id=H4Lfwx7aXK](https://openreview.net/forum?id=H4Lfwx7aXK)  
 **Area**: Audio & Speech
 **Keywords**: Audio-Visual LLM, Long-Form Video Understanding, Cross-Modal Temporal Alignment, Temporal Interleaved Chain-of-Thought, Open Multimodal Foundation Model  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/](https://en.papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/)  
 
 ## TL;DR
 Addressing the short-clip bias and deep-layer visual dominance of existing multimodal LLMs, AV-Flamingo introduces a fully open-source audio-visual foundation model trained on the 7M-instance AV-Skills dataset with a three-stage curriculum and timestamp-grounded Temporal Audio-Visual Interleaved CoT (TAVIT), matching frontier proprietary models across 15+ long-form omnimodal benchmarks.

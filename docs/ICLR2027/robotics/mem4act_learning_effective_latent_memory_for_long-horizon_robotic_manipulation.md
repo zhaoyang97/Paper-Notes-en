@@ -14,6 +14,9 @@ content_hash: be79aea1a6d12b46
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mem4Act: Learning Effective Latent Memory for Long-Horizon Robotic Manipulation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=0pOYfKBTmN](https://openreview.net/forum?id=0pOYfKBTmN)  
 **Paper**: [Project Page](https://handsomeyun.github.io/Mem4Act/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Latent Memory, Long-Horizon Robotic Manipulation, Vision-Language-Action Model, Multi-Granularity Temporal Aggregation, Two-Stage Training
+**Keywords**: Latent Memory, Long-Horizon Robotic Manipulation, Vision-Language-Action Model, Multi-Granularity Temporal Aggregation, Two-Stage Training  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/](https://en.papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/)  
 
 ## TL;DR
 Mem4Act introduces a fixed-capacity latent memory framework for long-horizon robotic manipulation that combines multi-granularity temporal aggregation, joint semantic QA and keyframe DINOv3 feature supervision, and memory-first two-stage training, achieving 49.88% on RoboMME, 61.0% on RMBench, and 81.50% on four real-world bimanual tasks with a bounded 512-token memory interface.

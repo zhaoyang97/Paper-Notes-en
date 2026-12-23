@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5e861d7239221e55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/out-of-distribution_generalisation_is_hard_evidence_from_arc-like_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/out-of-distribution_generalisation_is_hard_evidence_from_arc-like_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Out-of-distribution Generalisation is Hard: Evidence from ARC-like Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.09716](https://arxiv.org/abs/2505.09716)  
 **Code**: None  
 **Area**: Other
-**Keywords**: OOD generalisation, compositional generalisation, ARC tasks, inductive bias, feature learning
+**Keywords**: OOD generalisation, compositional generalisation, ARC tasks, inductive bias, feature learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/out-of-distribution_generalisation_is_hard_evidence_from_arc-like_tasks/](https://en.papernotes.org/NeurIPS2025/others/out-of-distribution_generalisation_is_hard_evidence_from_arc-like_tasks/)  
 
 ## TL;DR
 

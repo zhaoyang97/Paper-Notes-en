@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe81080e5457837f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Canonical Tree Cover Neural Networks for Expressive and Invariant Graph Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yumDmlGCc9](https://openreview.net/forum?id=yumDmlGCc9)  
 **Code**: https://github.com/MLD3/CanonicalTreeNNs  
 **Area**: Graph Learning / GNN Expressivity  
-**Keywords**: Graph Canonicalization, Spanning Tree Cover, GNN Expressivity, Isomorphism Invariance, Distance Distortion
+**Keywords**: Graph Canonicalization, Spanning Tree Cover, GNN Expressivity, Isomorphism Invariance, Distance Distortion  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/](https://en.papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/)  
 
 ## TL;DR
 To address the issues where "compressing a graph into a single sequence for canonicalization distorts graph distances and limits expressivity by node labelers," this paper proposes CTNN. It represents a graph as a **set of canonical spanning tree covers**. Each tree is processed by a powerful recursive tree encoder and then aggregated. Theoretically, this approach preserves invariance, maintains distances more effectively, and is strictly more expressive than sequence canonicalization. It consistently outperforms invariant GNNs and sequence canonicalization baselines in sparse molecular/protein graph classification.

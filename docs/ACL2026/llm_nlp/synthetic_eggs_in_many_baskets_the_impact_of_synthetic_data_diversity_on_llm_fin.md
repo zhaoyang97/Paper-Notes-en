@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06b0f9109f80ff48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Eggs in Many Baskets: The Impact of Synthetic Data Diversity on LLM Fine-Tuning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2511.01490](https://arxiv.org/abs/2511.01490)  
 **Code**: https://github.com/maxschaffelder/synthetic_data_diversity  
 **Area**: LLM / Synthetic Data / Model Safety  
-**Keywords**: Synthetic data diversity, Model collapse, LoRA fine-tuning, Jailbreak robustness, Self-preference bias
+**Keywords**: Synthetic data diversity, Model collapse, LoRA fine-tuning, Jailbreak robustness, Self-preference bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/](https://en.papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/)  
 
 ## TL;DR
 This paper systematically compares the impact of single-source models, multi-source models, and human data as sources for supervised fine-tuning (SFT) on Llama models. It finds that multi-source synthetic data mitigates distributional collapse and self-preference, but synthetic data may weaken safety guardrails while maintaining output quality, with risks varying in complex ways based on source model scale and mixing methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53b990b39a4fd23b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # View Selection for 3D Captioning via Diffusion Ranking
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.07984](https://arxiv.org/abs/2404.07984)  
 **Code**: [HuggingFace](https://huggingface.co/datasets/tiange/Cap3D)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D captioning, diffusion ranking, view selection, hallucination, Cap3D
+**Keywords**: 3D captioning, diffusion ranking, view selection, hallucination, Cap3D  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/](https://en.papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/)  
 
 ## TL;DR
 

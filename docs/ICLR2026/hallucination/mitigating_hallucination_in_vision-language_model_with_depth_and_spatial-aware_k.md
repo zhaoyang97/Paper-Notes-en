@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 839fd33c9a807b53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Hallucination in Vision-Language Model with Depth and Spatial-aware Key-Value Refinement
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 839fd33c9a807b53
 **Code**: To be confirmed  
 **Area**: Visual Hallucination Suppression / Multimodal Large Language Models  
 **Keywords**: Visual Hallucination, KV cache, Depth Prior, Spatial Proximity, Training-free, VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/](https://en.papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/)  
 
 ## TL;DR
 The authors observe that visual hallucinations in VLMs stem from the "loss of coherence and isotropic divergence of Key vectors for adjacent visual tokens." Consequently, they propose DSCR, a training-free method that utilizes monocular depth and 2D spatial proximity to regroup Key/Value vectors of the same object and push apart those across different surfaces. Without fine-tuning, this redirects cross-modal attention back to relevant regions, achieving up to a 41.6% accuracy improvement across five hallucination benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3ce4f12393c7ee5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Block Recurrent Dynamics in Vision Transformers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gH3HhnfWLC](https://openreview.net/forum?id=gH3HhnfWLC)  
 **Code**: https://kempnerinstitute.github.io/raptor  
 **Area**: interpretability and explainable AI  
-**Keywords**: ViT Mechanistic Interpretability, Block Recurrence, Dynamical Systems, Knowledge Distillation, DINOv2
+**Keywords**: ViT Mechanistic Interpretability, Block Recurrence, Dynamical Systems, Knowledge Distillation, DINOv2  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/](https://en.papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/)  
 
 ## TL;DR
 This paper proposes the "Block Recurrent Hypothesis" (BRH), suggesting that the depth of an $L$-layer pre-trained ViT can be approximated by the recurrent unrolling of $k \ll L$ weight-shared blocks. Using a distillation framework called Raptor, the authors compress DINOv2 into 2–3 recurrent blocks while retaining 96%–98% of ImageNet linear probe accuracy. Based on this, they interpret ViT's layer-wise computation through the lens of discrete-time dynamical systems.

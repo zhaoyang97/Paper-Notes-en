@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5421d1a7bf948a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniDocLayout: Towards Diverse Document Layout Generation via Coarse-to-Fine LLM Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_OmniDocLayout_Towards_Diverse_Document_Layout_Generation_via_Coarse-to-Fine_LLM_Learning_CVPR_2026_paper.html)  
 **Code**: https://github.com/opendatalab/OmniDocLayout  
 **Area**: NLP / LLM Applications (Document Layout Generation)  
-**Keywords**: Document Layout Generation, Coarse-to-Fine Learning, Million-scale Layout Dataset, Lightweight LLM, Sequence Modeling
+**Keywords**: Document Layout Generation, Coarse-to-Fine Learning, Million-scale Layout Dataset, Lightweight LLM, Sequence Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/](https://en.papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/)  
 
 ## TL;DR
 Addressing the limitation that existing document layout generation data are "academic-only with single styles," the authors first create OmniDocLayout-1M, the first million-scale diverse layout dataset covering six document categories. They then employ a 0.5B small LLM using a "coarse-to-fine" paradigm—learning general layout rules on multi-domain coarse labels followed by adapting to specific domains with few fine labels. This approach outperforms both specialized layout models and general large models such as GPT-4o/Gemini/Claude on M6Doc.

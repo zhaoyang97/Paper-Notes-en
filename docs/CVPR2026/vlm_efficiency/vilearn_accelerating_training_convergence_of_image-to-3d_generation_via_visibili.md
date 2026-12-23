@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: d3ef8f557f560d93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViLearn: Accelerating Training Convergence of Image-to-3D Generation via Visibility Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ViLearn_Accelerating_Training_Convergence_of_Image-to-3D_Generation_via_Visibility_Learning_CVPR_2026_paper.html)  
-**Keywords**: Single-image-to-3D generation, VecSet latent diffusion, visibility learning, convergence acceleration, positional encoding
+**Keywords**: Single-image-to-3D generation, VecSet latent diffusion, visibility learning, convergence acceleration, positional encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/](https://en.papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/)  
 
 ## TL;DR
 ViLearn explicitly decouples two inherently different sub-tasks in "single-image-to-3D"—**visible region reconstruction** and **invisible region hallucination**—during the training phase. It utilizes the cross-attention of a pre-trained VecSet decoder to partition unordered shape tokens into two groups (Visibility Grouping, VG): visible and invisible. Subsequently, it employs Visibility-Aware Positional Encoding (VAPE) to strengthen the "image token $\leftrightarrow$ visible token" correspondence and weaken entanglement with invisible tokens. This approach accelerates the training convergence of VecSet diffusion models by up to 4.4$\times$ and surpasses vanilla baselines in final quality without altering the backbone or increasing inference overhead.

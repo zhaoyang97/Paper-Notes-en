@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f431405428bfc595
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLandMark: A Multi-Agent Framework for Landmark-Aware Multimodal Interactive Video Retrieval
 
 **Conference**: AAAI 2026  
@@ -23,6 +26,7 @@ content_hash: f431405428bfc595
 **Code**: None  
 **Area**: LLM Agent  
 **Keywords**: Multi-Agent Framework, Landmark-Aware, Multimodal Video Retrieval, Vietnamese Scenes, CLIP, OCR  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/](https://en.papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbb716fa987361f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/belle_a_bi-level_multi-agent_reasoning_framework_for_multi-hop_question_answerin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/belle_a_bi-level_multi-agent_reasoning_framework_for_multi-hop_question_answerin/) for clean math rendering, diagrams, and cross-venue search.
+
 # BELLE: A Bi-Level Multi-Agent Reasoning Framework for Multi-Hop Question Answering
 
 **Conference**: ACL2025  
 **arXiv**: [2505.11811](https://arxiv.org/abs/2505.11811)  
 **Code**: Unreleased  
 **Area**: LLM Agent  
-**Keywords**: multi-hop QA, multi-agent debate, operator combination, question type classification, retrieval-augmented reasoning
+**Keywords**: multi-hop QA, multi-agent debate, operator combination, question type classification, retrieval-augmented reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/belle_a_bi-level_multi-agent_reasoning_framework_for_multi-hop_question_answerin/](https://en.papernotes.org/ACL2025/llm_agent/belle_a_bi-level_multi-agent_reasoning_framework_for_multi-hop_question_answerin/)  
 
 ## TL;DR
 

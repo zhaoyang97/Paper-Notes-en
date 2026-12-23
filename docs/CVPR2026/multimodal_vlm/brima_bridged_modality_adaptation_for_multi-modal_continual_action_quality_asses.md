@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9ae7e525bf23864c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # BriMA: Bridged Modality Adaptation for Multi-Modal Continual Action Quality Assessment
 
@@ -22,7 +25,8 @@ content_hash: 9ae7e525bf23864c
 **arXiv**: [2602.19170](https://arxiv.org/abs/2602.19170)  
 **Code**: [github.com/ZhouKanglei/BriMA](https://github.com/ZhouKanglei/BriMA)  
 **Area**: Multi-modal VLM  
-**Keywords**: Action Quality Assessment, Continual Learning, Missing Modality, Multi-modal Fusion, Memory Replay
+**Keywords**: Action Quality Assessment, Continual Learning, Missing Modality, Multi-modal Fusion, Memory Replay  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/](https://en.papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/)  
 
 ## TL;DR
 BriMA is proposed to address non-stationary modality imbalance in multi-modal continual action quality assessment through memory-guided bridged completion and modality-aware replay mechanisms, achieving an average Gain of $6-8\%$ in correlation coefficients and a reduction of $12-15\%$ in error across three benchmarks.

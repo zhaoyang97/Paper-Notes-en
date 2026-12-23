@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b69a794164b264e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PerSpectra: A Scalable and Configurable Pluralist Benchmark of Perspectives from Arguments
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dyooGJcKJg](https://openreview.net/forum?id=dyooGJcKJg)  
 **Code**: https://github.com/caisa-lab/ICLR-2026-Pespectra  
 **Area**: LLM Evaluation / Datasets & Benchmarks / Pluralistic Alignment  
-**Keywords**: Pluralism, perspective understanding, debate corpus, benchmark construction, Kialo+Reddit
+**Keywords**: Pluralism, perspective understanding, debate corpus, benchmark construction, Kialo+Reddit  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/](https://en.papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/)  
 
 ## TL;DR
 PerSpectra integrates the "clear structure" of Kialo debate graphs with the "linguistic diversity" of real Reddit discussions through a retrieval-rewriting pipeline. It constructs a configurable benchmark featuring 100 controversial topics, 762 pro/con stances, and 3,810 naturalized arguments. Three derived tasks—perspective counting, perspective matching, and polarity judgment—reveal systematic failures in current LLMs regarding multi-perspective understanding, such as overestimating perspective counts, confusing fine-grained viewpoints on the same side, and being biased by concessive clauses.

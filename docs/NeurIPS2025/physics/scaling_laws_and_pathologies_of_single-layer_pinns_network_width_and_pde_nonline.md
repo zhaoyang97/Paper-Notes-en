@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 54636d83a560ade6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws and Pathologies of Single-Layer PINNs: Network Width and PDE Nonlinearity
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 54636d83a560ade6
 - **Code**: [GitHub](https://github.com/farischaudhry/pinn-width-vs-nonlinearity)
 - **Area**: Medical Imaging
 - **Keywords**: Physics-Informed Neural Networks, Scaling Laws, Optimization Pathologies, Spectral Bias, PDE Solving
+- **Web**: [https://en.papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/](https://en.papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/)
 
 ## TL;DR
 This work establishes empirical scaling laws for single-layer PINNs on representative nonlinear PDEs, identifying a dual optimization failure: a width-scaling pathology (error does not decrease with width) and a compound pathology (nonlinearity exacerbates this failure), demonstrating that optimization rather than approximation capacity is the primary bottleneck.

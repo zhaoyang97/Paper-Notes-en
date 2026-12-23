@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b35cddf2d8244401
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/qkv_projections_require_a_fraction_of_their_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/qkv_projections_require_a_fraction_of_their_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # QKV Projections Require a Fraction of Their Memory
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.02939](https://arxiv.org/abs/2506.02939)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Training memory compression, Attention mechanism, Matrix multiplication approximation, Activation compression, LLM training
+**Keywords**: Training memory compression, Attention mechanism, Matrix multiplication approximation, Activation compression, LLM training  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/qkv_projections_require_a_fraction_of_their_memory/](https://en.papernotes.org/ICLR2026/model_compression/qkv_projections_require_a_fraction_of_their_memory/)  
 
 ## TL;DR
 

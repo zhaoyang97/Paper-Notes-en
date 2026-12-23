@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7f2834dd7cc7e85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/self-calibrated_variance-stabilizing_transformations_for_real-world_image_denois/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/self-calibrated_variance-stabilizing_transformations_for_real-world_image_denois/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Calibrated Variance-Stabilizing Transformations for Real-World Image Denoising
 
 **Conference**: ICCV 2025  
 **arXiv**: [2407.17399](https://arxiv.org/abs/2407.17399)  
 **Code**: [GitHub](https://github.com/sherbret/Noise2VST)  
 **Area**: Image Restoration  
-**Keywords**: Image Denoising, Variance-Stabilizing Transformation, Zero-Shot Learning, Blind-Spot Denoising, Spline Modeling
+**Keywords**: Image Denoising, Variance-Stabilizing Transformation, Zero-Shot Learning, Blind-Spot Denoising, Spline Modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/self-calibrated_variance-stabilizing_transformations_for_real-world_image_denois/](https://en.papernotes.org/ICCV2025/image_restoration/self-calibrated_variance-stabilizing_transformations_for_real-world_image_denois/)  
 
 ## TL;DR
 

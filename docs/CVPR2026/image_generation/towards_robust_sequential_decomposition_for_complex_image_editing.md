@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e9ea606d2ec23501
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Sequential Decomposition for Complex Image Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e9ea606d2ec23501
 **Code**: TBD  
 **Area**: Image Editing / Diffusion Models / Unified Multimodal Models  
 **Keywords**: Complex Instruction Editing, Sequential Decomposition, In-context Editing, Synthetic Data, Sim-to-Real  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/)  
 
 ## TL;DR
 Addressing complex image editing where "multiple interdependent operations are packed into a single instruction," this work investigates "sequential decomposition" within an in-context editing framework. High-quality editing chains with decomposition labels are synthesized via Blender to fine-tune BAGEL. A Context-Guided Sequential Editing (CGSE) paradigm is designed to regulate the influence of "historical editing results," ensuring that performance improves with more decomposition steps and enabling successful sim-to-real transfer to real images through co-training.

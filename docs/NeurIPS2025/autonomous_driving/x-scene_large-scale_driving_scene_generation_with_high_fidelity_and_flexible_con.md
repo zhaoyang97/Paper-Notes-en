@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58bc84fb56a51456
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/x-scene_large-scale_driving_scene_generation_with_high_fidelity_and_flexible_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/x-scene_large-scale_driving_scene_generation_with_high_fidelity_and_flexible_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-Scene: Large-Scale Driving Scene Generation with High Fidelity and Flexible Controllability
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13558](https://arxiv.org/abs/2506.13558)  
 **Code**: [https://x-scene.github.io/](https://x-scene.github.io/)  
 **Area**: Autonomous Driving / Scene Generation
-**Keywords**: large-scale scene generation, multi-granularity control, occupancy generation, 3DGS reconstruction, autonomous driving simulation
+**Keywords**: large-scale scene generation, multi-granularity control, occupancy generation, 3DGS reconstruction, autonomous driving simulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/x-scene_large-scale_driving_scene_generation_with_high_fidelity_and_flexible_con/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/x-scene_large-scale_driving_scene_generation_with_high_fidelity_and_flexible_con/)  
 
 ## TL;DR
 

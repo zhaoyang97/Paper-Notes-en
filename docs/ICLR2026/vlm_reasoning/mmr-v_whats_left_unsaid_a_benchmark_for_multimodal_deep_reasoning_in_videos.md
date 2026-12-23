@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a2fad4ff245ceab4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a2fad4ff245ceab4
 **Dataset**: [https://huggingface.co/datasets/JokerJan/MMR-VBench](https://huggingface.co/datasets/JokerJan/MMR-VBench)  
 **Area**: Multimodal Video Reasoning / Benchmark  
 **Keywords**: Video Reasoning, Multi-frame Reasoning, Implicit Reasoning, MLLM Evaluation, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/)  
 
 ## TL;DR
 MMR-V is an evaluation benchmark for "deep video reasoning" that emphasizes long-range multi-frame evidence mining and implicit reasoning of "what's left unsaid." It reveals that even the strongest Gemini-2.5-pro achieves only 64.3% accuracy, while CoT and test-time scaling are largely ineffective in this domain.

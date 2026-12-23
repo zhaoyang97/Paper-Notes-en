@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 83192421425697c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebRPG: Automatic Web Rendering Parameters Generation for Visual Presentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15502](https://arxiv.org/abs/2407.15502)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/](https://en.papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c29496ebdd88ad09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArcVQ-VAE: A Spherical Vector Quantization Framework with ArcCosine Additive Margin
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13517](https://arxiv.org/abs/2605.13517)  
 **Code**: https://github.com/goals4292/ArcVQ-VAE  
 **Area**: VQ-VAE / Image Generation / Discrete Representations  
-**Keywords**: Codebook Collapse, Angular Margin, Spherical Learning, Norm Regularization, Codebook Utilization
+**Keywords**: Codebook Collapse, Angular Margin, Spherical Learning, Norm Regularization, Codebook Utilization  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/](https://en.papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/)  
 
 ## TL;DR
 The authors diagnose the root cause of VQ-VAE codebook collapse as "codebook vector $\ell_2$ norm imbalance + geometric clustering." They propose SAMP: Ball-Bounded Norm Regularization to constrain all codebook vectors within a time-varying Euclidean ball, and ArcCosine Additive Margin Loss—drawing inspiration from ArcFace—to push latent vectors apart on the sphere. This results in uniformly distributed codebooks and significantly higher utilization, outperforming mainstream VQ-VAE variants in ImageNet reconstruction and generation FID.

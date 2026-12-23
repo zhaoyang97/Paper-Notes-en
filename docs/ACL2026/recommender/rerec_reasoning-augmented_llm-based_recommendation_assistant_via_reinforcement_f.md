@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9f245e0579015e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReRec: Reasoning-Augmented LLM-based Recommendation Assistant via Reinforcement Fine-tuning
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.07851](https://arxiv.org/abs/2604.07851)  
 **Code**: [GitHub](https://github.com/jiani-huang/ReRec)  
 **Area**: Reinforcement Learning  
-**Keywords**: Recommendation Assistant, Reinforcement Fine-tuning, Reasoning Augmentation, Reward Shaping, Curriculum Learning
+**Keywords**: Recommendation Assistant, Reinforcement Fine-tuning, Reasoning Augmentation, Reward Shaping, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/](https://en.papernotes.org/ACL2026/recommender/rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/)  
 
 ## TL;DR
 

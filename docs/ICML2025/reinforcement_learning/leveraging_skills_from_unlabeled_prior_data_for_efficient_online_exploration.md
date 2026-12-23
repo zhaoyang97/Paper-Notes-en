@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: af1b5342aacdd4fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Skills from Unlabeled Prior Data for Efficient Online Exploration
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: af1b5342aacdd4fb
 **Authors**: Max Wilcoxson, Qiyang Li, Kevin Frans, Sergey Levine (UC Berkeley)
 **Code**: [rail-berkeley/supe](https://github.com/rail-berkeley/supe)  
 **Area**: Reinforcement Learning  
-**Keywords**: Unsupervised skill pre-training, hierarchical reinforcement learning, offline data utilization, exploration strategy, pseudo-labeling
+**Keywords**: Unsupervised skill pre-training, hierarchical reinforcement learning, offline data utilization, exploration strategy, pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration/](https://en.papernotes.org/ICML2025/reinforcement_learning/leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration/)  
 
 ## TL;DR
 

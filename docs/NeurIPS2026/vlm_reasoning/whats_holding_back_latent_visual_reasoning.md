@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260518445neurips
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # What’s Holding Back Latent Visual Reasoning?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260518445neurips
 **OpenReview**: [https://openreview.net/forum?id=xLMXsTUIOX](https://openreview.net/forum?id=xLMXsTUIOX)  
 **Code**: [https://github.com/AGViveiros/LanteRn](https://github.com/AGViveiros/LanteRn)  
 **Area**: VLM Reasoning  
-**Keywords**: latent visual reasoning, visual chain-of-thought, latent bypass problem, representation collapse, multimodal large language models
+**Keywords**: latent visual reasoning, visual chain-of-thought, latent bypass problem, representation collapse, multimodal large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning/)  
 
 ## TL;DR
 This paper systematically assesses continuous latent visual reasoning in vision-language models, uncovering through causal interventions and geometric probes that models routinely bypass latent tokens due to trivial training data and suffer from severe representation collapse during inference.

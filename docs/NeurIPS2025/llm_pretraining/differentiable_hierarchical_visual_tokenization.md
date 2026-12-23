@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c77165c2f36cb7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/differentiable_hierarchical_visual_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/differentiable_hierarchical_visual_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Hierarchical Visual Tokenization
 
 **Conference**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2511.02652](https://arxiv.org/abs/2511.02652)  
 **Code**: Available  
 **Area**: Computer Vision / Vision Transformer  
-**Keywords**: Visual Tokenizer, Hierarchical Tokenization, Differentiable, Superpixel, Information Criterion
+**Keywords**: Visual Tokenizer, Hierarchical Tokenization, Differentiable, Superpixel, Information Criterion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/differentiable_hierarchical_visual_tokenization/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/differentiable_hierarchical_visual_tokenization/)  
 
 ## TL;DR
 

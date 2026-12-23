@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dccff990e5f3a50b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOAT: A Training Framework for Goal-Oriented Agent with Tools
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.12218](https://arxiv.org/abs/2510.12218)  
 **Code**: https://github.com/KU-MIIL/GOAT (Available)  
 **Area**: LLM Agent / Tool Use  
-**Keywords**: Goal-oriented, API calling, synthetic data, call-first generation, dependency graph
+**Keywords**: Goal-oriented, API calling, synthetic data, call-first generation, dependency graph  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/](https://en.papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/)  
 
 ## TL;DR
 GOAT enables small open-source models to decompose high-level goals into sequences of interdependent API calls without human annotation. By automatically constructing a "dependency graph + call-first synthetic data" pipeline from API documentation, it drives open-source models to SOTA performance on RestBench, API-Bank, and the self-constructed GOATBench, even surpassing closed-source models in specific scenarios.

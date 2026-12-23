@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2c0630d22d95527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # READ: Enhancing Compositional Reasoning in CLIP via Reconstruction and Alignment of Text Descriptions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16540](https://arxiv.org/abs/2510.16540)  
 **Code**: Available  
 **Area**: Multimodal VLM / CLIP Improvement
-**Keywords**: CLIP, compositional reasoning, text reconstruction, paraphrase alignment, contrastive learning
+**Keywords**: CLIP, compositional reasoning, text reconstruction, paraphrase alignment, contrastive learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/)  
 
 ## TL;DR
 This paper proposes READ, a fine-tuning method that enhances the compositional reasoning capability of CLIP's text encoder via two auxiliary objectives: (1) token-level reconstruction, where a frozen decoder reconstructs alternative descriptions from text embeddings, and (2) sentence-level alignment, which enforces consistency among embeddings of paraphrases. READ achieves state-of-the-art performance on 5 compositional reasoning benchmarks, outperforming NegCLIP by 4.5% and FSC-CLIP by 4.1%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 505814483fee7284
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-free Generation of Temporally Consistent Rewards from VLMs
 
 **Conference**: ICCV 2025  
 **arXiv**: [2507.04789](https://arxiv.org/abs/2507.04789)  
 **Code**: [https://github.com/nuomizai/T2VLM](https://github.com/nuomizai/T2VLM)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Reward Generation, Reinforcement Learning, Robotic Manipulation, Bayesian Tracking
+**Keywords**: Vision-Language Models, Reward Generation, Reinforcement Learning, Robotic Manipulation, Bayesian Tracking  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/](https://en.papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/)  
 
 ## TL;DR
 

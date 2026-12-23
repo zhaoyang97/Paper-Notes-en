@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 8bc70fbf58c07bdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # MiLiC-Eval: Benchmarking Multilingual LLMs for China's Minority Languages
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 8bc70fbf58c07bdc
 - **Code**: [https://github.com/luciusssss/MiLiC-Eval](https://github.com/luciusssss/MiLiC-Eval)
 - **Area**: Multilingual / Low-Resource Language Evaluation
 - **Keywords**: Low-resource languages, minority languages, multilingual LLMs, evaluation benchmark, writing systems
+- **Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/](https://en.papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/)
 
 ## TL;DR
 

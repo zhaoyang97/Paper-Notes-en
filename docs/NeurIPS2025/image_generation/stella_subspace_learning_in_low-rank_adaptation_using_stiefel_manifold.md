@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ea92ca3981b9128
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/stella_subspace_learning_in_low-rank_adaptation_using_stiefel_manifold/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/stella_subspace_learning_in_low-rank_adaptation_using_stiefel_manifold/) for clean math rendering, diagrams, and cross-venue search.
+
 # StelLA: Subspace Learning in Low-rank Adaptation using Stiefel Manifold
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.01938](https://arxiv.org/abs/2510.01938)  
 **Code**: [GitHub](https://github.com/SonyResearch/stella)  
 **Area**: Parameter-Efficient Fine-Tuning / Low-Rank Adaptation
-**Keywords**: LoRA, Stiefel Manifold, Subspace Learning, Riemannian Optimization, Three-Factor Decomposition
+**Keywords**: LoRA, Stiefel Manifold, Subspace Learning, Riemannian Optimization, Three-Factor Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/stella_subspace_learning_in_low-rank_adaptation_using_stiefel_manifold/](https://en.papernotes.org/NeurIPS2025/image_generation/stella_subspace_learning_in_low-rank_adaptation_using_stiefel_manifold/)  
 
 ## TL;DR
 

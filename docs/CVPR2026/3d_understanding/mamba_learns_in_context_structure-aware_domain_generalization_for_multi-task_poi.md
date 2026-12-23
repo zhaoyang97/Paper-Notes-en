@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ed08f5a9bacce48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20739](https://arxiv.org/abs/2603.20739)  
 **Code**: [https://github.com/Jinec98/SADG](https://github.com/Jinec98/SADG)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point cloud understanding, Domain generalization, Mamba, In-context learning, Structure-aware serialization
+**Keywords**: Point cloud understanding, Domain generalization, Mamba, In-context learning, Structure-aware serialization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/](https://en.papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/)  
 
 ## TL;DR
 

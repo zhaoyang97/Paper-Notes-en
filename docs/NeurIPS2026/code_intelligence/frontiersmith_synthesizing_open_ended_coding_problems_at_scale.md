@@ -16,6 +16,9 @@ tags:
 content_hash: 7300b6d47ed70975
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/frontiersmith_synthesizing_open_ended_coding_problems_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/frontiersmith_synthesizing_open_ended_coding_problems_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # FrontierSmith: Synthesizing Open-Ended Coding Problems at Scale
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ content_hash: 7300b6d47ed70975
 **Paper**: [https://arxiv.org/abs/2605.14445](https://arxiv.org/abs/2605.14445)  
 **Code**: [https://github.com/FrontierCS/FrontierSmith](https://github.com/FrontierCS/FrontierSmith)  
 **Area**: Code Intelligence  
-**Keywords**: open-ended coding, data synthesis, idea divergence, reinforcement learning, agent
+**Keywords**: open-ended coding, data synthesis, idea divergence, reinforcement learning, agent  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/frontiersmith_synthesizing_open_ended_coding_problems_at_scale/](https://en.papernotes.org/NeurIPS2026/code_intelligence/frontiersmith_synthesizing_open_ended_coding_problems_at_scale/)  
 
 ## TL;DR
 

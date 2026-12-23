@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a539f02e6c3bf072
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Long Range Spatio-Temporal Representations over Continuous Time Dynamic Graphs with State Space Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.04672](https://arxiv.org/abs/2606.04672)  
 **Code**: TBD  
 **Area**: Time Series / Graph Learning / Dynamic Graphs  
-**Keywords**: Continuous-Time Dynamic Graphs (CTDG), State Space Models (SSM), Long-Range Dependency, Spatio-Temporal Representation Learning
+**Keywords**: Continuous-Time Dynamic Graphs (CTDG), State Space Models (SSM), Long-Range Dependency, Spatio-Temporal Representation Learning  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/](https://en.papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/)  
 
 ## TL;DR
 CTDG-SSM introduces a **Topology-aware HiPPO projection** and State Space Models to simultaneously capture multi-hop Long-Range Spatial (LRS) and Long-Range Temporal (LRT) dependencies in dynamic graphs. It outperforms Prev. SOTA in link prediction and node classification while using only 1/10 of the parameters of competing methods.

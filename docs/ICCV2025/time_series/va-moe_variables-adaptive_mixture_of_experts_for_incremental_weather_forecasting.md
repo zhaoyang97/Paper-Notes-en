@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f7d21379e48e8a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.02503](https://arxiv.org/abs/2412.02503)  
 **Code**: [https://github.com/chenhao-zju/VAMoE](https://github.com/chenhao-zju/VAMoE)  
 **Area**: Time Series Forecasting / Weather Prediction
-**Keywords**: Weather Forecasting, Incremental Learning, Mixture of Experts, Variable-Adaptive, Catastrophic Forgetting
+**Keywords**: Weather Forecasting, Incremental Learning, Mixture of Experts, Variable-Adaptive, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/](https://en.papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/)  
 
 ## TL;DR
 

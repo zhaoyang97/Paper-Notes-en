@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fa2365471e68e56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/) for clean math rendering, diagrams, and cross-venue search.
+
 # INC: An Indirect Neural Corrector for Auto-Regressive Hybrid PDE Solvers
 
 **Conference**: NEURIPS2025
 **arXiv**: [2511.12764](https://arxiv.org/abs/2511.12764)  
 **Code**: None  
 **Area**: Scientific Computing
-**Keywords**: PDE solving, hybrid solver, neural corrector, auto-regressive stability, indirect correction
+**Keywords**: PDE solving, hybrid solver, neural corrector, auto-regressive stability, indirect correction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/](https://en.papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/)  
 
 ## TL;DR
 This paper proposes the Indirect Neural Corrector (INC), which embeds learned correction terms into the right-hand side (RHS) of PDEs rather than directly modifying the state. The approach is theoretically shown to reduce error amplification by a factor of $\mathcal{O}(\Delta t^{-1}+L)$, and achieves substantial improvements in long-term trajectory performance across 6 PDE systems (from 1D chaos to 3D turbulence), with R² gains up to 158.7% and up to 330× acceleration.

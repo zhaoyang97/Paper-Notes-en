@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b16106126efb25e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EplNy91Xqh](https://openreview.net/forum?id=EplNy91Xqh)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Tool-Integrated Reasoning / Reinforcement Learning  
-**Keywords**: Tool-Integrated Reasoning, Multi-turn RL, Zero RL, Gradient Explosion, Trajectory Filtering
+**Keywords**: Tool-Integrated Reasoning, Multi-turn RL, Zero RL, Gradient Explosion, Trajectory Filtering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/](https://en.papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/)  
 
 ## TL;DR
 SimpleTIR discovers that the root cause of RL training collapse in multi-turn Tool-Integrated Reasoning (TIR) is the accumulation of low-probability tokens introduced by tool feedback. It proposes a plug-and-play trajectory filtering strategy—discarding entire trajectories containing a "void turn"—to stabilize gradients, raising the AIME24 score of the Qwen2.5-7B base model from a text-only baseline of 22.1 to 50.5.

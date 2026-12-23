@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 8ccc5b65d1d548e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth AnyEvent: A Cross-Modal Distillation Paradigm for Event-Based Monocular Depth Estimation
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 8ccc5b65d1d548e7
 - **Code**: [bartn8/depthanyevent](https://bartn8.github.io/depthanyevent)
 - **Area**: 3D Vision / Event Camera Depth Estimation
 - **Keywords**: Event Camera, Monocular Depth Estimation, Cross-Modal Distillation, Vision Foundation Model, Recurrent Architecture
+- **Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/](https://en.papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/)
 
 ## TL;DR
 

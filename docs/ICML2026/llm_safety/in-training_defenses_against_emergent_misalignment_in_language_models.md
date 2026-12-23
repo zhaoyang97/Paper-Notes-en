@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a5f764fa41ba5e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Training Defenses Against Emergent Misalignment in Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.06249](https://arxiv.org/abs/2508.06249)  
 **Code**: https://github.com/davidkaczer/emergent-misalignment/  
 **Area**: Safety  
-**Keywords**: Emergent Misalignment, Fine-Tuning Safety, Regularization, Perplexity-based Data Selection, Defense Inoculation
+**Keywords**: Emergent Misalignment, Fine-Tuning Safety, Regularization, Perplexity-based Data Selection, Defense Inoculation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/](https://en.papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/)  
 
 ## TL;DR
 Addressing the phenomenon of "Emergent Misalignment" (EM)—where fine-tuning on narrow domains causes global model deterioration—this paper provides the first systematic comparison of five categories of **in-training** defenses. The authors propose Interleaving++, which automatically selects safe data using the "perplexity difference between aligned and misaligned models." Interleaving++ simultaneously satisfies four criteria: preventing EM, preserving narrow-domain learning, enabling benign task learning, and maintaining response coherence.

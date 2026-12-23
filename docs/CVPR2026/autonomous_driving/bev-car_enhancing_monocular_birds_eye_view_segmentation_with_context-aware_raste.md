@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8ff73634d9dd097c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEV-CAR: Enhancing Monocular Bird's Eye View Segmentation with Context-Aware Rasterization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8ff73634d9dd097c
 **Code**: https://github.com/BEV-DAR/BEV-DAR  
 **Area**: Autonomous Driving / BEV Perception  
 **Keywords**: Monocular BEV Segmentation, Context-Aware Rasterization, Occlusion Reasoning, Ray Supervision, Depth Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/](https://en.papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/)  
 
 ## TL;DR
 BEV-CAR introduces a "training-only, inference-removed" context-aware rasterization mechanism that rearranges decoder outputs into rays along the lines of sight. Using discrete sampling via the Bresenham algorithm and ray-wise supervision, combined with a dual-branch (depth + global) BEV feature fusion, it achieves SOTA results on nuScenes (31.5% mIoU) and Argoverse (29.9% mIoU) with zero additional inference overhead at 43.1 FPS.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52d858283390d534
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/uniavgen_unified_audio_and_video_generation_with_asymmetric_cross-modal_interact/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/uniavgen_unified_audio_and_video_generation_with_asymmetric_cross-modal_interact/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.03334](https://arxiv.org/abs/2511.03334)  
 **Code**: [https://mcg-nju.github.io/UniAVGen/](https://mcg-nju.github.io/UniAVGen/) (Project Page)  
 **Area**: Video Generation  
-**Keywords**: Joint Audio-Video Generation, Cross-Modal Interaction, Diffusion Models, Lip-Sync, Face-Aware Modulation
+**Keywords**: Joint Audio-Video Generation, Cross-Modal Interaction, Diffusion Models, Lip-Sync, Face-Aware Modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/uniavgen_unified_audio_and_video_generation_with_asymmetric_cross-modal_interact/](https://en.papernotes.org/CVPR2026/video_generation/uniavgen_unified_audio_and_video_generation_with_asymmetric_cross-modal_interact/)  
 
 ## TL;DR
 UniAVGen proposes a joint audio-video generation framework based on a symmetric dual-branch DiT. By leveraging an **asymmetric cross-modal interaction mechanism** and a **face-aware modulation module**, it achieves precise spatio-temporal synchronization. With only 1.3M training samples, it comprehensively outperforms competitors using 30M data in terms of lip-sync, timbre consistency, and emotional consistency.

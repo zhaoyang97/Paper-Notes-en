@@ -13,12 +13,16 @@ tags:
   - "Correlated Errors"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/dont_always_pick_the_highest_performing_model_an_information_theoretic_view_of_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/dont_always_pick_the_highest_performing_model_an_information_theoretic_view_of_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Always Pick the Highest-Performing Model: An Information Theoretic View of LLM Ensemble Selection
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.08003](https://arxiv.org/abs/2602.08003)  
 **Area**: LLM Evaluation  
-**Keywords**: Large Language Models, Ensemble Methods, Mutual Information, Gaussian Copula, Correlated Errors
+**Keywords**: Large Language Models, Ensemble Methods, Mutual Information, Gaussian Copula, Correlated Errors  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/dont_always_pick_the_highest_performing_model_an_information_theoretic_view_of_l/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/dont_always_pick_the_highest_performing_model_an_information_theoretic_view_of_l/)  
 
 ## TL;DR
 Addressing the failure of the conventional "Top-k by accuracy" heuristic in LLM ensembling due to strong error correlations among models, this paper establishes an information-theoretic saturation error floor via a Gaussian-copula framework and proposes a Greedy Mutual Information (Greedy MI) subset selection algorithm that consistently outperforms strong accuracy-based baselines under identical query budgets.

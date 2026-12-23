@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8f84f2a353a19e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Need For Real Anomaly: MLLM Empowered Zero-Shot Video Anomaly Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19248](https://arxiv.org/abs/2602.19248)  
 **Code**: [https://github.com/VitaminCreed/LAVIDA](https://github.com/VitaminCreed/LAVIDA)  
 **Area**: Video Understanding  
-**Keywords**: Video Anomaly Detection, Zero-shot, MLLM, Pseudo-anomaly, Token Compression
+**Keywords**: Video Anomaly Detection, Zero-shot, MLLM, Pseudo-anomaly, Token Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/](https://en.papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/)  
 
 ## TL;DR
 The paper proposes LAVIDA, an end-to-end zero-shot Video Anomaly Detection (VAD) framework. By utilizing an Anomaly Exposure Sampler, semantic segmentation datasets are transformed into pseudo-anomalies for training. Combining MLLM for deep anomaly semantic extraction and anti-attention token compression to handle spatio-temporal sparsity, it achieves SOTA results at both frame and pixel levels without using any real VAD data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a233dc5a8a732a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/generating_pedagogically_meaningful_visuals_for_math_word_problems_a_new_benchma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/generating_pedagogically_meaningful_visuals_for_math_word_problems_a_new_benchma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Pedagogically Meaningful Visuals for Math Word Problems: A New Benchmark and Analysis of Text-to-Image Models
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2506.03735](https://arxiv.org/abs/2506.03735)  
 **Code**: None  
 **Area**: Image Generation / Educational AI  
-**Keywords**: Math Word Problems, Educational Visualization, Text-to-Image Generation, Visual Language, Instructional Design
+**Keywords**: Math Word Problems, Educational Visualization, Text-to-Image Generation, Visual Language, Instructional Design  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/generating_pedagogically_meaningful_visuals_for_math_word_problems_a_new_benchma/](https://en.papernotes.org/ACL2025/image_generation/generating_pedagogically_meaningful_visuals_for_math_word_problems_a_new_benchma/)  
 
 ## TL;DR
 

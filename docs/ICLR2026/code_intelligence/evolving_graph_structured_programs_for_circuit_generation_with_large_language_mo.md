@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5d11b021d5a0ec10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolving Graph Structured Programs for Circuit Generation with Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5d11b021d5a0ec10
 **Code**: [MIRALab-USTC/CircuitEvo](https://github.com/MIRALab-USTC/CircuitEvo)  
 **Area**: Code Intelligence / LLM Program Synthesis  
 **Keywords**: Logic Synthesis, Circuit Generation, LLM-based Algorithm Design, Evolutionary Program Generation, EDA  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/](https://en.papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/)  
 
 ## TL;DR
 CircuitEvo encodes circuit graphs into "Graph-structured Programs," an LLM-friendly text format, and iteratively generates compact circuits using LLM + evolutionary prompting strategies. It features a theoretically guaranteed "Structure-aware Functional Completion" module to ensure correctness, making it the first LLM-based logic synthesis method capable of continuously compressing circuit size while guaranteeing 100% functional accuracy.

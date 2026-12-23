@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6acb9adb0acbda8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SR-3D: 3D-Aware Region Prompted Vision Language Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GTpf2NuwtR](https://openreview.net/forum?id=GTpf2NuwtR)  
 **Code**: [Project Page](https://www.anjiecheng.me/sr3d)  
 **Area**: Multimodal VLM / 3D Spatial Understanding  
-**Keywords**: 3D Positional Encoding, Region Prompting, Multi-view, Spatial Reasoning, Vision Language Model
+**Keywords**: 3D Positional Encoding, Region Prompting, Multi-view, Spatial Reasoning, Vision Language Model  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/](https://en.papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/)  
 
 ## TL;DR
 SR-3D directly injects 3D positional encodings derived from depth estimation into the visual tokens of a 2D foundation VLM and employs a dynamic slice region extractor. This allows a single model to handle both single-view images and multi-view videos, supporting precise cross-frame 3D spatial reasoning by simply drawing a box or mask on any single frame, achieving SOTA performance across multiple 2D and 3D benchmarks.

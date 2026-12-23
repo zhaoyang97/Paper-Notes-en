@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: fcd4188acde4f2bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSO: Aligning 3D Generators with Simulation Feedback for Physical Soundness
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: fcd4188acde4f2bb
 - **Area**: 3D Vision / Physical Stability
 - **Keywords**: 3D generation, physical simulation feedback, DPO/DRO alignment, diffusion model fine-tuning, self-supporting
 - **Authors**: Ruining Li, Chuanxia Zheng, Christian Rupprecht, Andrea Vedaldi (Oxford VGG)
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/](https://en.papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/)
 
 ## TL;DR
 

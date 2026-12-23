@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: c0c7787d3a317a31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.24391](https://arxiv.org/abs/2509.24391)  
 **Code**: [https://wsntxxn.github.io/uniflow_audio](https://wsntxxn.github.io/uniflow_audio)  
 **Area**: Speech and Audio  
-**Keywords**: Flow Matching, Unified Audio Generation, Omni-Modalities, Non-Autoregressive Generation, Dual-Fusion
+**Keywords**: Flow Matching, Unified Audio Generation, Omni-Modalities, Non-Autoregressive Generation, Dual-Fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/](https://en.papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/)  
 
 ## TL;DR
 UniFlow-Audio proposes the first flow-matching-based non-autoregressive universal audio generation framework that simultaneously unifies both time-aligned and non-time-aligned tasks across text, audio, and visual modalities using a disentangled dual-fusion mechanism.

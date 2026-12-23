@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 550ed627733246a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/revisiting_the_test-time_scaling_of_o1-like_models_do_they_truly_possess_test-ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/revisiting_the_test-time_scaling_of_o1-like_models_do_they_truly_possess_test-ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting the Test-Time Scaling of o1-like Models: Do they Truly Possess Test-Time Scaling Capabilities?
 
 **Conference**: ACL2025  
 **arXiv**: [2502.12215](https://arxiv.org/abs/2502.12215)  
 **Code**: [GitHub](https://github.com/ZhiYuanZeng/test-time-scaling-eval)  
 **Area**: LLM Reasoning  
-**Keywords**: test-time scaling, o1-like models, self-revision, majority vote, chain-of-thought
+**Keywords**: test-time scaling, o1-like models, self-revision, majority vote, chain-of-thought  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/revisiting_the_test-time_scaling_of_o1-like_models_do_they_truly_possess_test-ti/](https://en.papernotes.org/ACL2025/llm_reasoning/revisiting_the_test-time_scaling_of_o1-like_models_do_they_truly_possess_test-ti/)  
 
 ## TL;DR
 

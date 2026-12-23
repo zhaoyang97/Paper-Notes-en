@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: bc4e9502e9c56ac1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding Reading Goals from Eye Movements
 
 **Conference**: ACL 2025  
@@ -16,6 +19,7 @@ content_hash: bc4e9502e9c56ac1
 **Affiliation**: Technion - Israel Institute of Technology; MIT  
 **arXiv**: [2410.20779](https://arxiv.org/abs/2410.20779)  
 **Area**: Eye Tracking / Cognition of Reading / Multimodal Classification  
+**Web**: [https://en.papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/](https://en.papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/)  
 
 ---
 

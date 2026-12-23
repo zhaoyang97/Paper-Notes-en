@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c554fc328be1f32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # IF-Critic: Towards a Fine-Grained LLM Critic for Instruction-Following Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.01014](https://arxiv.org/abs/2511.01014)  
 **Code**: https://github.com/thu-coai/IF-CRITIC (Available)  
 **Area**: LLM Evaluation / Reward Models / Instruction Following  
-**Keywords**: Instruction following evaluation, Checklist Critic, constraint-level DPO, Critique Filtering, GRPO reward signals
+**Keywords**: Instruction following evaluation, Checklist Critic, constraint-level DPO, Critique Filtering, GRPO reward signals  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/](https://en.papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/)  
 
 ## TL;DR
 This paper proposes IF-Critic-14B: it first uses a Checklist Generator to decompose complex instructions into a list of constraints, then enables the critic to provide "explanation + 0/1 judgment" for all constraints within a **single inference**. Through high-quality critique training with multi-stage filtering and constraint-level DPO, it outperforms o4-mini / Gemini-1.5-Pro (noted as Gemini-3-Pro in original text) on four instruction-following benchmarks. Furthermore, using approximately 1/3 of the compute, it enables 7B/8B policy models to match the performance of 32B/70B family models on Multi-IF / CFBench / SysBench after GRPO training.

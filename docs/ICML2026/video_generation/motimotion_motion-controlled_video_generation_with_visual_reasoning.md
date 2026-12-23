@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ea50a3579c198335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotiMotion: Motion-Controlled Video Generation with Visual Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.22818](https://arxiv.org/abs/2605.22818)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Controllable Generation  
-**Keywords**: Motion Control, Visual Reasoning, VLM, Video Generation, Physical Constraints
+**Keywords**: Motion Control, Visual Reasoning, VLM, Video Generation, Physical Constraints  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning/](https://en.papernotes.org/ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning/)  
 
 ## TL;DR
 MotiMotion **transforms** sparse and imprecise user trajectories and text prompts into physically plausible and causally consistent motion trajectories and text descriptions using VLM reasoning. It then employs a **confidence-weighted** control strategy to guide the diffusion model in generating natural videos aligned with world knowledge and physical principles—achieving a physical realism score of 0.302 on MotiBench, significantly surpassing Wan-Move's 0.218 (+38%).

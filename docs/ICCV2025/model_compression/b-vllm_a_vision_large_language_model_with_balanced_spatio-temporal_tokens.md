@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8500c1396582f78f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/b-vllm_a_vision_large_language_model_with_balanced_spatio-temporal_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/b-vllm_a_vision_large_language_model_with_balanced_spatio-temporal_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # B-VLLM: A Vision Large Language Model with Balanced Spatio-Temporal Tokens
 
 **Conference**: ICCV 2025  
 **arXiv**: [2412.09919](https://arxiv.org/abs/2412.09919)  
 **Code**: [https://github.com/zhuqiangLu/B-VLLM.git](https://github.com/zhuqiangLu/B-VLLM.git)  
 **Area**: Model Compression / Video Understanding  
-**Keywords**: Vision Large Language Model, Video Understanding, Token Balancing, Frame Selection, Token Merging
+**Keywords**: Vision Large Language Model, Video Understanding, Token Balancing, Frame Selection, Token Merging  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/b-vllm_a_vision_large_language_model_with_balanced_spatio-temporal_tokens/](https://en.papernotes.org/ICCV2025/model_compression/b-vllm_a_vision_large_language_model_with_balanced_spatio-temporal_tokens/)  
 
 ## TL;DR
 

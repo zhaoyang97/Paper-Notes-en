@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8a549421d06b3712
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/towards_trustworthy_multi-turn_llm_agents_via_behavioral_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/towards_trustworthy_multi-turn_llm_agents_via_behavioral_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Trustworthy Multi-Turn LLM Agents via Behavioral Guidance
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11421](https://arxiv.org/abs/2512.11421)  
 **Code**: None  
 **Area**: LLM Agents
-**Keywords**: multi-turn interaction, behavioral guidance, trustworthy agent, task profiler, reasoning module, generation module
+**Keywords**: multi-turn interaction, behavioral guidance, trustworthy agent, task profiler, reasoning module, generation module  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/towards_trustworthy_multi-turn_llm_agents_via_behavioral_guidance/](https://en.papernotes.org/AAAI2026/llm_agent/towards_trustworthy_multi-turn_llm_agents_via_behavioral_guidance/)  
 
 ## TL;DR
 

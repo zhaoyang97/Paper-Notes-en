@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a6380fb104c1792
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCode: Reinforcing Code Generation with Reasoning-Process Rewards
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.05170](https://arxiv.org/abs/2508.05170)  
 **Code**: https://github.com/ZJU-CTAG/ReCode  
 **Area**: Code Intelligence / Reinforcement Learning / Reasoning Process Reward  
-**Keywords**: Code Generation, Process Rewards, GRPO, Reward Model, Reasoning-Process
+**Keywords**: Code Generation, Process Rewards, GRPO, Reward Model, Reasoning-Process  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/](https://en.papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/)  
 
 ## TL;DR
 ReCode trains a reward model capable of evaluating the quality of code reasoning processes via CRPL and utilizes CG-GRPO to activate process rewards only when code execution is correct, thereby improving the Pass@1 of code generation models while avoiding reward hacking.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0e52a4458747e8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shallow Diffuse: Robust and Invisible Watermarking through Low-Dimensional Subspaces in Diffusion Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2410.21088](https://arxiv.org/abs/2410.21088)  
 **Code**: Not available  
 **Area**: Diffusion Models / Watermarking / AI-Generated Content Detection
-**Keywords**: Digital Watermarking, Diffusion Models, Low-Dimensional Subspaces, DDIM, Frequency-Domain Embedding
+**Keywords**: Digital Watermarking, Diffusion Models, Low-Dimensional Subspaces, DDIM, Frequency-Domain Embedding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/](https://en.papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/)  
 
 ## TL;DR
 

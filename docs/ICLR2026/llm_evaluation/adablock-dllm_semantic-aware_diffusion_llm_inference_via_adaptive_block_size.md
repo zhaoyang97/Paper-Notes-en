@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdc6a3f7cdd6092c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaBlock-dLLM: Semantic-Aware Diffusion LLM Inference via Adaptive Block Size
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.26432](https://arxiv.org/abs/2509.26432)  
 **Code**: [https://github.com/lgxi24/AdaBlock-dLLM](https://github.com/lgxi24/AdaBlock-dLLM)  
 **Area**: Image Restoration  
-**Keywords**: Diffusion Language Models, Semi-Autoregressive Decoding, Adaptive Block Size, Semantic-Aware Scheduling, Inference Acceleration
+**Keywords**: Diffusion Language Models, Semi-Autoregressive Decoding, Adaptive Block Size, Semantic-Aware Scheduling, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/](https://en.papernotes.org/ICLR2026/llm_evaluation/adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/)  
 
 ## TL;DR
 

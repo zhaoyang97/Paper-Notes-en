@@ -11,12 +11,17 @@ tags:
   - Object slots
 content_hash: acc93e13dc73f5b4
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/) for clean math rendering, diagrams, and cross-venue search.
+
 # BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation
 
 **Conference**: AAAI2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.03887](https://arxiv.org/abs/2612.03887)  
 **Area**: Audio & Speech  
 **Keywords**: binaural sound source localization, head-related transfer function, room reverberation, object slots  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/](https://en.papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/)  
 
 ## TL;DR
 BL3SS extracts per-ear spectral cues from complex binaural spectrograms, fuses the two ears adaptively, and predicts the locations and activity of multiple sources through object slots, reducing localization errors in tests with unseen simulated and measured room responses.

@@ -14,12 +14,16 @@ tags:
 content_hash: 2578a05dd00a49b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.938/)  
 **Area**: Safety  
-**Keywords**: Personal AI Agent Safety, State Poisoning Attack, CIK Taxonomy, Real-World Benchmark, Evolution-Safety Tradeoff
+**Keywords**: Personal AI Agent Safety, State Poisoning Attack, CIK Taxonomy, Real-World Benchmark, Evolution-Safety Tradeoff  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/](https://en.papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/)  
 
 ## TL;DR
 This paper introduces CIK-Bench, the first real-world safety benchmark for deployed personal AI agents on OpenClaw, formalizing persistent evolving state into Capability, Identity, and Knowledge (CIK), and reveals that state poisoning increases attack success rates from 24.6% to 64–74% while exposing a fundamental tradeoff between agent evolution and security.

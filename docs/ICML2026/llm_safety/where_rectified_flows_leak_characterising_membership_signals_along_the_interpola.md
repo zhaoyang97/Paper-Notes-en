@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5b1fc598d36a3b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Rectified Flows Leak: Characterising Membership Signals Along the Interpolation Path
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07271](https://arxiv.org/abs/2606.07271)  
 **Code**: Yes (experimental code is stated as public in the paper)  
 **Area**: Safety  
-**Keywords**: Rectified Flow, Membership Inference Attack, Memorization, Interpolation Path, Privacy Leakage
+**Keywords**: Rectified Flow, Membership Inference Attack, Memorization, Interpolation Path, Privacy Leakage  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/](https://en.papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/)  
 
 ## TL;DR
 The authors discover that along the linear interpolation path $X_\lambda=(1-\lambda)X_0+\lambda X_1$ used for training Rectified Flows, the **reconstruction error gap between training and test samples follows a bell-shaped curve across $\lambda$**. Under Gaussian assumptions, they derive a closed-form solution for the peak position $\lambda_F^*$. This "membership signal" accumulates silently during training while being completely masked by validation loss. Finally, the authors utilize this $\lambda$-resolved error curve to perform a Membership Inference Attack (MIA), achieving a 0.91 AUC on a piano music dataset, significantly outperforming baselines transferred from diffusion models.

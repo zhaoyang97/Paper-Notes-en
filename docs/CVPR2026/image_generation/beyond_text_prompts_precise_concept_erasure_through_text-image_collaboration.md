@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f20aade87032e0ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/beyond_text_prompts_precise_concept_erasure_through_text-image_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/beyond_text_prompts_precise_concept_erasure_through_text-image_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Text Prompts: Precise Concept Erasure through Text–Image Collaboration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15829](https://arxiv.org/abs/2604.15829)  
 **Code**: https://github.com/OpenAscent-L/TICoE.git (Available)  
 **Area**: Diffusion Models / Concept Erasure / AI Safety  
-**Keywords**: Concept Erasure, Text-Image Collaboration, Convex Concept Manifold, Multi-scale Visual Representation, Diffusion Models
+**Keywords**: Concept Erasure, Text-Image Collaboration, Convex Concept Manifold, Multi-scale Visual Representation, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/beyond_text_prompts_precise_concept_erasure_through_text-image_collaboration/](https://en.papernotes.org/CVPR2026/image_generation/beyond_text_prompts_precise_concept_erasure_through_text-image_collaboration/)  
 
 ## TL;DR
 TICoE collaboratively erases target concepts from text-to-image diffusion models using a "Continuous Convex Concept Manifold (text-side) + Multi-scale Hierarchical Visual Representation (image-side)." This approach blocks the "resurrection via rephrasing" loophole in text-based erasure while preventing image-guided over-erasure of unrelated concepts with similar shapes or contexts. On tasks like gun, nudity, and Van Gogh, it achieves simultaneously stronger erasure (UDA 0.02) and superior fidelity (FID 30.86).

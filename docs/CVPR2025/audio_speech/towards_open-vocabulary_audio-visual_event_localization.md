@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52c1526d0111e02e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/towards_open-vocabulary_audio-visual_event_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/towards_open-vocabulary_audio-visual_event_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Open-Vocabulary Audio-Visual Event Localization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11278](https://arxiv.org/abs/2411.11278)  
 **Code**: [https://github.com/jasongief/OV-AVEL](https://github.com/jasongief/OV-AVEL)  
 **Area**: Audio & Speech / Multimodal  
-**Keywords**: Open-vocabulary, Audio-visual event localization, ImageBind, Temporal modeling, Zero-shot generalization
+**Keywords**: Open-vocabulary, Audio-visual event localization, ImageBind, Temporal modeling, Zero-shot generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/towards_open-vocabulary_audio-visual_event_localization/](https://en.papernotes.org/CVPR2025/audio_speech/towards_open-vocabulary_audio-visual_event_localization/)  
 
 ## TL;DR
 

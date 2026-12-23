@@ -10,13 +10,17 @@ date: 2026-05-08
 content_hash: 602cd15a89dae6d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Shift Happens - Confounding is to Blame
 
 **Conference**: ICLR 2026<br>
 **Paper**: [OpenReview](https://openreview.net/forum?id=sFjxg8cyJS)<br>
 **Code**: [Confounding_is_to_Blame](https://github.com/gautam0707/Confounding_is_to_Blame)<br>
 **Area**: Learning Theory / OOD Generalization<br>
-**Keywords**: Distribution shift, hidden confounding, causal invariance, predictive information decomposition, covariate selection
+**Keywords**: Distribution shift, hidden confounding, causal invariance, predictive information decomposition, covariate selection  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/](https://en.papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/)  
 
 ## TL;DR
 

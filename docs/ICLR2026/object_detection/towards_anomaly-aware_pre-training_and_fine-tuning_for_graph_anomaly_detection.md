@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 0ebe02336d428b01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Anomaly-Aware Pre-Training and Fine-Tuning for Graph Anomaly Detection
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 0ebe02336d428b01
 - **Code**: [https://github.com/Cloudy1225/APF](https://github.com/Cloudy1225/APF)
 - **Area**: LLM Evaluation
 - **Keywords**: GAD, Pre-training and Fine-tuning, Rayleigh Quotient, Homophily Variation, Dual Filters, Gated Fusion
+- **Web**: [https://en.papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/](https://en.papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/)
 
 ## TL;DR
 The APF framework is proposed to address the dual challenges of label scarcity and homophily variation in graph anomaly detection through Rayleigh quotient-guided anomaly-aware pre-training and fine-grained adaptive fine-tuning.

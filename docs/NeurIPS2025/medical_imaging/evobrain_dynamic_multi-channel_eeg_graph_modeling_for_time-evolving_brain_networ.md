@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ee311e432e27fea5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoBrain: Dynamic Multi-Channel EEG Graph Modeling for Time-Evolving Brain Networks
 
 **Conference**: NeurIPS2025 Spotlight  
 **arXiv**: [2509.15857](https://arxiv.org/abs/2509.15857)  
 **Code**: [GitHub](https://github.com/Kotoge/EvoBrain)  
 **Area**: EEG Signal Analysis / Dynamic Graph Neural Networks  
-**Keywords**: EEG, Dynamic Graph, Seizure Detection, Mamba, Spatiotemporal Modeling, GCN, Expressive Power Analysis
+**Keywords**: EEG, Dynamic Graph, Seizure Detection, Mamba, Spatiotemporal Modeling, GCN, Expressive Power Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/](https://en.papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/)  
 
 ## TL;DR
 

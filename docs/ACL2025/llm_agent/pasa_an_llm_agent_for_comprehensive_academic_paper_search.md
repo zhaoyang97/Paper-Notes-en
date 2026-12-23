@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 1b6cac8cbc1ce06d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaSa: An LLM Agent for Comprehensive Academic Paper Search
 
 **Conference**: ACL2025  
@@ -21,6 +24,7 @@ content_hash: 1b6cac8cbc1ce06d
 **Code**: [bytedance/pasa](https://github.com/bytedance/pasa)  
 **Area**: LLM Agent  
 **Keywords**: Academic Paper Search, LLM Agent, Reinforcement Learning, Citation Network, Paper Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/](https://en.papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/)  
 
 ## TL;DR
 

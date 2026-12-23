@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0adfab5acd56a51a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/) for clean math rendering, diagrams, and cross-venue search.
+
 # MolecularIQ: Characterizing Chemical Reasoning Capabilities Through Symbolic Verification on Molecular Graphs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0adfab5acd56a51a
 **Code**: [https://github.com/ml-jku/moleculariq](https://github.com/ml-jku/moleculariq) (Includes leaderboard, symbolic solver, and dataset)  
 **Area**: LLM Reasoning Evaluation / Chemical Structure Reasoning / Benchmark  
 **Keywords**: Molecular graph reasoning, Symbolic verification, SMILES, RDKit, Verifiable rewards, Chemistry LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/](https://en.papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/)  
 
 ## TL;DR
 MolecularIQ is the first **fully symbolic verifiable** molecular structure reasoning benchmark. All answers are precisely calculated from molecular graphs using RDKit, completely decoupling "true structural understanding" from "memorized molecule-property pairs." It fine-grainedly identifies where 38 LLMs fail across task types, molecular complexity, and representation forms.

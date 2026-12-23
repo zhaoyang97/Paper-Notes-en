@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07e644d209c7e8e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/timebridge_self-supervised_video_representation_learning_via_start-end_joint_emb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/timebridge_self-supervised_video_representation_learning_via_start-end_joint_emb/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeBridge: Self-Supervised Video Representation Learning via Start-End Joint Embedding and In-Between Frame Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_TimeBridge_Self-Supervised_Video_Representation_Learning_via_Start-End_Joint_Embedding_and_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Video Understanding / Self-Supervised Learning  
-**Keywords**: Self-supervised video representation, Joint embedding, Intermediate frame reconstruction, iBOT, Dense video prediction
+**Keywords**: Self-supervised video representation, Joint embedding, Intermediate frame reconstruction, iBOT, Dense video prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/timebridge_self-supervised_video_representation_learning_via_start-end_joint_emb/](https://en.papernotes.org/CVPR2026/video_understanding/timebridge_self-supervised_video_representation_learning_via_start-end_joint_emb/)  
 
 ## TL;DR
 TimeBridge introduces an auxiliary task to the iBOT joint embedding framework: given only the start and end frames of a video, the model must "reconstruct" the intermediate frames. This forces the model to learn authentic temporal transformations. With 400 epochs of training, it achieves new SOTA on dense video prediction benchmarks such as DAVIS (73.5 J&F) and VIP (47.5 mIoU).

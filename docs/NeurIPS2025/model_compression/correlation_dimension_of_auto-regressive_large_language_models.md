@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0cf83046482852d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/correlation_dimension_of_auto-regressive_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/correlation_dimension_of_auto-regressive_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correlation Dimension of Auto-Regressive Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21258](https://arxiv.org/abs/2510.21258)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Correlation Dimension, Fractal Geometry, Text Degeneration Detection, LLM Pretraining Dynamics, Hallucination Indicator
+**Keywords**: Correlation Dimension, Fractal Geometry, Text Degeneration Detection, LLM Pretraining Dynamics, Hallucination Indicator  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/correlation_dimension_of_auto-regressive_large_language_models/](https://en.papernotes.org/NeurIPS2025/model_compression/correlation_dimension_of_auto-regressive_large_language_models/)  
 
 ## TL;DR
 

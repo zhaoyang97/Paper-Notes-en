@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a42f59b99dad5bf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/) for clean math rendering, diagrams, and cross-venue search.
+
 # KEA: Keeping Exploration Alive by Proactively Coordinating Exploration Strategies
 
 **Conference**: ICML2025  
 **arXiv**: [2503.18234](https://arxiv.org/abs/2503.18234)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning  
-**Keywords**: Exploration strategy coordination, sparse rewards, Soft Actor-Critic, novelty-based exploration, RND, NovelD
+**Keywords**: Exploration strategy coordination, sparse rewards, Soft Actor-Critic, novelty-based exploration, RND, NovelD  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/](https://en.papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3965fda0795a62f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/solve_synergy_of_language-vision_and_end-to-end_networks_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/solve_synergy_of_language-vision_and_end-to-end_networks_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOLVE: Synergy of Language-Vision and End-to-End Networks for Autonomous Driving
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.16805](https://arxiv.org/abs/2505.16805)  
 **Code**: None  
 **Area**: Autonomous Driving / End-to-End Driving  
-**Keywords**: VLM Synergy, End-to-End Driving, Trajectory Chain-of-Thought, Temporal Decoupling, Shared Encoder
+**Keywords**: VLM Synergy, End-to-End Driving, Trajectory Chain-of-Thought, Temporal Decoupling, Shared Encoder  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/solve_synergy_of_language-vision_and_end-to-end_networks_for_autonomous_driving/](https://en.papernotes.org/CVPR2025/autonomous_driving/solve_synergy_of_language-vision_and_end-to-end_networks_for_autonomous_driving/)  
 
 ## TL;DR
 

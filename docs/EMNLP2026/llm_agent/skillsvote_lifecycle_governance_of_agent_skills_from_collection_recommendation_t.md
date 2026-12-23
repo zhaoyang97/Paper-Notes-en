@@ -15,13 +15,17 @@ date: 2026-11-08
 content_hash: 8a84e20136aaeaf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillsVote: Lifecycle Governance of Agent Skills from Collection, Recommendation to Evolution
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.281.pdf)  
 **Code**: [https://github.com/MemTensor/skills-vote](https://github.com/MemTensor/skills-vote)  
 **Area**: LLM Agent  
-**Keywords**: Agent Skill Governance, Skill Lifecycle, Agentic Search Recommendation, Subtask Attribution, Evidence-Gated Evolution
+**Keywords**: Agent Skill Governance, Skill Lifecycle, Agentic Search Recommendation, Subtask Attribution, Evidence-Gated Evolution  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/](https://en.papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/)  
 
 ## TL;DR
 SkillsVote establishes a full-lifecycle governance framework for agent skills across open-source profiling, pre-task agentic library search recommendation, post-task subtask attribution, and evidence-gated evolution, resolving context distraction and library pollution to achieve robust test-time online self-evolution and offline experience transfer on Terminal-Bench 2.0 and SWE-Bench Pro.

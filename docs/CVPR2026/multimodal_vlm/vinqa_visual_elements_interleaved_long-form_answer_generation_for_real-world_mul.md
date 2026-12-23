@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 1011c72a91f0d54b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # VinQA: Visual Elements Interleaved Long-form Answer Generation for Real-World Multimodal Document QA
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jang_VinQA_Visual_Elements_Interleaved_Long-form_Answer_Generation_for_Real-World_Multimodal_CVPR_2026_paper.html)  
-**Keywords**: Multimodal Document QA, Visual Element Citation, Long-form Answer Generation, Multimodal RAG, Qwen2.5-VL
+**Keywords**: Multimodal Document QA, Visual Element Citation, Long-form Answer Generation, Multimodal RAG, Qwen2.5-VL  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/)  
 
 ## TL;DR
 VinQA proposes a "visual element interleaved long-form answer generation" task and dataset for real-world documents. Answers are no longer pure text but insert cited figures, tables, and charts **directly before the corresponding supporting text**. The work introduces two encoding methods for raw page images (Page and Modality Encoding) and a multimodal scoring framework, M-GroSE. Fine-tuning the open-source Qwen2.5-VL-7B on the VinQA training set improves the M-GroSE Avg from ~2.0 to ~3.34, significantly closing the gap with closed-source frontier models like GPT-4.1 and Claude 3.5.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 43b620f07e244ec9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics in 2-Steps: Locking Motion Priors Before Visual Refinement Erases Them
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 43b620f07e244ec9
 **Code**: https://dnwjddl.github.io/phaselock/ (Project Page)  
 **Area**: Video Generation / Diffusion Models  
 **Keywords**: Image-to-Video, Physical Consistency, Phase Erosion, Frequency Domain Analysis, Training-free Guidance  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/](https://en.papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/)  
 
 ## TL;DR
 This paper discovers that in Image-to-Video (I2V) diffusion models, "2-step inference is physically more reliable than 50-step inference." The root cause is identified as the erosion of the phase spectrum during the denoising process. Consequently, the authors propose PhaseLock, a training-free framework that extracts motion priors from 2-step inference and injects them into the high-fidelity denoising trajectory using Latent Delta Guidance. This approach improves physical consistency by an average of 6.2 points with negligible overhead (1.06× time, 1.02× VRAM).

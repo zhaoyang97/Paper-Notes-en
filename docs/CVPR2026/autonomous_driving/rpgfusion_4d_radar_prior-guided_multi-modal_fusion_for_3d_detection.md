@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d09af6646b175141
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/rpgfusion_4d_radar_prior-guided_multi-modal_fusion_for_3d_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/rpgfusion_4d_radar_prior-guided_multi-modal_fusion_for_3d_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # RPGFusion: 4D Radar Prior-Guided Multi-Modal Fusion for 3D Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_RPGFusion_4D_Radar_Prior-Guided_Multi-Modal_Fusion_for_3D_Detection_CVPR_2026_paper.html)  
 **Code**: None (Code not public)  
 **Area**: Autonomous Driving / 3D Detection / Multi-Modal Fusion  
-**Keywords**: 4D mmWave Radar, Radar-Camera Fusion, BEV Perception, 3D Object Detection, Sparse-to-Dense
+**Keywords**: 4D mmWave Radar, Radar-Camera Fusion, BEV Perception, 3D Object Detection, Sparse-to-Dense  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/rpgfusion_4d_radar_prior-guided_multi-modal_fusion_for_3d_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/rpgfusion_4d_radar_prior-guided_multi-modal_fusion_for_3d_detection/)  
 
 ## TL;DR
 RPGFusion injects physical priors from 4D radar (confidence and depth maps) into the image-to-BEV transformation process. Simultaneously, it performs robust encoding and densification of sparse, noisy radar point clouds, followed by spatial alignment and semantic fusion to obtain a consistent Bird's Eye View (BEV) representation. This approach achieves SOTA results for radar-camera 3D detection on VoD (69.31% mAP in Entire Annotated Area) and TJ4DRadSet.

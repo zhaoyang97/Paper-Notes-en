@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daabdcf41da87562
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LRDUN: A Low-Rank Deep Unfolding Network for Efficient Spectral Compressive Imaging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_LRDUN_A_Low-Rank_Deep_Unfolding_Network_for_Efficient_Spectral_Compressive_CVPR_2026_paper.html)  
 **Code**: https://github.com/huang-he99/LRDUN  
 **Area**: Image Restoration / Spectral Compressive Imaging / Deep Unfolding Network  
-**Keywords**: Hyperspectral Reconstruction, CASSI, Low-Rank Decomposition, Deep Unfolding, Proximal Gradient Descent
+**Keywords**: Hyperspectral Reconstruction, CASSI, Low-Rank Decomposition, Deep Unfolding, Proximal Gradient Descent  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/](https://en.papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/)  
 
 ## TL;DR
 Directly embeds the low-rank decomposition of hyperspectral images (HSI) $X=A\times_3 E$ into the physical imaging (sensing) model of CASSI. Instead of reconstructing the entire high-dimensional data cube, the network alternatingly solves two lower-dimensional sub-problems: the "spectral basis $E$" and the "spatial subspace map $A$". Based on this, proximal gradient descent (PGD) is unfolded into LRDUN, and a Generalized Feature Unfolding Mechanism (GFUM) is proposed to decouple physical rank from feature dimension. LRDUN achieves a state-of-the-art (SOTA) PSNR of 40.96 dB on the KAIST dataset with only 30.58 GFLOPs, significantly reducing computational cost compared to competitive methods.

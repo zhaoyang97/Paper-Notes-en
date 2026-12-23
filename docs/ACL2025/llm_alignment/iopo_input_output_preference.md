@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ef7612c06b391b4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/iopo_input_output_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/iopo_input_output_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # IOPO: Empowering LLMs with Complex Instruction Following via Input-Output Preference Optimization
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.06208](https://arxiv.org/abs/2411.06208)  
 **Code**: [GitHub](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/IOPO)  
 **Area**: LLM Alignment / Instruction Following  
-**Keywords**: instruction following, preference optimization, input preference, multi-constraint, DPO, Bradley-Terry
+**Keywords**: instruction following, preference optimization, input preference, multi-constraint, DPO, Bradley-Terry  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/iopo_input_output_preference/](https://en.papernotes.org/ACL2025/llm_alignment/iopo_input_output_preference/)  
 
 ## TL;DR
 

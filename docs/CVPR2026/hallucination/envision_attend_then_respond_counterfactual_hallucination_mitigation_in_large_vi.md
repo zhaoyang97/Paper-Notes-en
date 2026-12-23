@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8311b3b716490be2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Envision, Attend, Then Respond: Counterfactual Hallucination Mitigation in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8311b3b716490be2
 **Code**: https://github.com/Lyxxx1211/CVPR2026-EnAR  
 **Area**: Multi-modal VLM / Hallucination Suppression  
 **Keywords**: Counterfactual hallucination, Contrastive decoding, Diffusion prior, Visual impression, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/](https://en.papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/)  
 
 ## TL;DR
 EnAR is a training-free framework that utilizes a diffusion model to generate a "visual impression" of what an input image "should look like." By comparing the visual attention differences between the original image and this impression, it identifies counterfactual elements (e.g., a five-legged alpaca). These tokens are then masked for contrastive decoding, forcing the LVLM to anchor its response on real pixels rather than linguistic priors. This approach achieves a 10.82% improvement on the counterfactual benchmark VLMBias and an average 6.9% gain on the general hallucination benchmark POPE.

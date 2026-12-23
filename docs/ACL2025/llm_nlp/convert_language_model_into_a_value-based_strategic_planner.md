@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b318af1c49cab81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/convert_language_model_into_a_value-based_strategic_planner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/convert_language_model_into_a_value-based_strategic_planner/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convert Language Model into a Value-based Strategic Planner
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.06987](https://arxiv.org/abs/2505.06987)  
 **Code**: [https://github.com/suran662/StraQ](https://github.com/suran662/StraQ)  
 **Area**: LLM/NLP  
-**Keywords**: emotional support conversation, Q-learning, strategic planning, reinforcement learning, dialogue
+**Keywords**: emotional support conversation, Q-learning, strategic planning, reinforcement learning, dialogue  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/convert_language_model_into_a_value-based_strategic_planner/](https://en.papernotes.org/ACL2025/llm_nlp/convert_language_model_into_a_value-based_strategic_planner/)  
 
 ## TL;DR
 

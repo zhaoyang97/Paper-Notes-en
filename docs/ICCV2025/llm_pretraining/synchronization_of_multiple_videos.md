@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7782343dafd122d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_pretraining/synchronization_of_multiple_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_pretraining/synchronization_of_multiple_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synchronization of Multiple Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.14051](https://arxiv.org/abs/2510.14051)  
 **Code**: [github.com/BGU-CS-VIL/TPL](https://github.com/BGU-CS-VIL/TPL)  
 **Area**: Video Synchronization / Object Detection
-**Keywords**: Video Synchronization, Temporal Prototype Learning, Temporal Alignment, Dynamic Time Warping, Generative AI Video
+**Keywords**: Video Synchronization, Temporal Prototype Learning, Temporal Alignment, Dynamic Time Warping, Generative AI Video  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_pretraining/synchronization_of_multiple_videos/](https://en.papernotes.org/ICCV2025/llm_pretraining/synchronization_of_multiple_videos/)  
 
 ## TL;DR
 

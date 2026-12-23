@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b0a71f1b8b1ef92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/towards_all-in-one_medical_image_re-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/towards_all-in-one_medical_image_re-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards All-in-One Medical Image Re-Identification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08173](https://arxiv.org/abs/2503.08173)  
 **Code**: [GitHub](https://github.com/tianyuan168326/All-in-One-MedReID-Pytorch)  
 **Area**: Medical Images  
-**Keywords**: Medical Image Re-Identification, Modality Adaptation, Parameter Adapter, Medical Priors, Privacy Protection
+**Keywords**: Medical Image Re-Identification, Modality Adaptation, Parameter Adapter, Medical Priors, Privacy Protection  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/towards_all-in-one_medical_image_re-identification/](https://en.papernotes.org/CVPR2025/llm_safety/towards_all-in-one_medical_image_re-identification/)  
 
 ## TL;DR
 

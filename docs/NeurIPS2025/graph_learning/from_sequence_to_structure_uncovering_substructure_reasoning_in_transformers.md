@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 653d76e7bd4e2f3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Sequence to Structure: Uncovering Substructure Reasoning in Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.10435](https://arxiv.org/abs/2507.10435)  
 **Code**: [https://github.com/DDigimon/From_Sequence_to_Structure](https://github.com/DDigimon/From_Sequence_to_Structure)  
 **Area**: Graph Learning
-**Keywords**: Transformer interpretability, substructure extraction, graph reasoning, induced subgraph filtration, LLM graph understanding
+**Keywords**: Transformer interpretability, substructure extraction, graph reasoning, induced subgraph filtration, LLM graph understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/](https://en.papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/)  
 
 ## TL;DR
 This paper presents empirical and theoretical analyses revealing how decoder-only Transformers understand graph structure from text sequences. It proposes "Induced Substructure Filtration" (ISF) to explain the layer-wise substructure identification mechanism, and extends this framework to validate consistency in LLMs, support compositional graph reasoning (Thinking-in-Substructures), and enable substructure extraction in attributed graphs (molecular graphs).

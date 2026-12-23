@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a6aa27896b67f938
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/forest_vs_tree_the_n_k_trade-off_in_reproducible_ml_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/forest_vs_tree_the_n_k_trade-off_in_reproducible_ml_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forest vs Tree: The (N, K) Trade-off in Reproducible ML Evaluation
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.03663](https://arxiv.org/abs/2508.03663)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Reproducibility, Human Annotation, Annotator Disagreement, Evaluation Reliability, Optimal Budget Allocation
+**Keywords**: Reproducibility, Human Annotation, Annotator Disagreement, Evaluation Reliability, Optimal Budget Allocation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/forest_vs_tree_the_n_k_trade-off_in_reproducible_ml_evaluation/](https://en.papernotes.org/AAAI2026/others/forest_vs_tree_the_n_k_trade-off_in_reproducible_ml_evaluation/)  
 
 ## TL;DR
 

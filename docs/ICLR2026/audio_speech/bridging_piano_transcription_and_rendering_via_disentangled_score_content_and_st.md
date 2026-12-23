@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 02fc74d8f201f8e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Piano Transcription and Rendering via Disentangled Score Content and Style
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 02fc74d8f201f8e5
 **Code**: [https://wei-zeng98.github.io/joint-apt-epr/](https://wei-zeng98.github.io/joint-apt-epr/) (Demo site)  
 **Area**: Music Information Retrieval / Symbolic Music Generation and Transcription  
 **Keywords**: Expressive Performance Rendering (EPR), Automatic Piano Transcription (APT), Content-Style Disentanglement, Seq2Seq, Diffusion Style Recommendation  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/](https://en.papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/)  
 
 ## TL;DR
 This paper unifies the inverse tasks of Expressive Performance Rendering (EPR, score-to-performance) and Automatic Piano Transcription (APT, performance-to-score) into a single Transformer Seq2Seq framework. By disentangling "note-level score content" and "global performance style" to achieve bidirectional modeling, and training an additional diffusion model to recommend appropriate styles directly from the score, the rendering is made both controllable and automated.

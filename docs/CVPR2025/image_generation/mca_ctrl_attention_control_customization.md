@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c92235e163d5dadf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCA-Ctrl: Multi-party Collaborative Attention Control for Image Customization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.01428](https://arxiv.org/abs/2505.01428)  
 **Code**: [https://github.com/yanghan-yh/MCA-Ctrl](https://github.com/yanghan-yh/MCA-Ctrl)  
 **Area**: Image Generation / Image Customization  
-**Keywords**: Image Customization, Attention Control, Tuning-free, Subject Generation, Diffusion Models
+**Keywords**: Image Customization, Attention Control, Tuning-free, Subject Generation, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/](https://en.papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f31f63b07befec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComparisonQA: Evaluating Factuality Robustness of LLMs Through Knowledge Frequency Control and Uncertainty
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.20251](https://arxiv.org/abs/2412.20251)  
 **Code**: [https://github.com/HKUST-KnowComp/ComparisonQA](https://github.com/HKUST-KnowComp/ComparisonQA)  
 **Area**: LLM Safety  
-**Keywords**: factuality, knowledge frequency, robustness, uncertainty, benchmark
+**Keywords**: factuality, knowledge frequency, robustness, uncertainty, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/](https://en.papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/)  
 
 ## TL;DR
 The ComparisonQA benchmark (283K paired questions) is constructed to achieve controlled comparisons by having high- and low-frequency entities share the same abstract question. Combining a two-stage evaluation method of accuracy and uncertainty, the study reveals that LLMs (including GPT-4o) exhibit extremely poor robustness to low-frequency knowledge.

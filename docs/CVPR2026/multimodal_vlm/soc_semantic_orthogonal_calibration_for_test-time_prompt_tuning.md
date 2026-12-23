@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58b7a6727611508e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/soc_semantic_orthogonal_calibration_for_test-time_prompt_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/soc_semantic_orthogonal_calibration_for_test-time_prompt_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoC: Semantic Orthogonal Calibration for Test-Time Prompt Tuning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fillioux_SoC_Semantic_Orthogonal_Calibration_for_Test-Time_Prompt_Tuning_CVPR_2026_paper.html)  
 **Code**: https://github.com/leofillioux/SoC  
 **Area**: Multimodal VLM  
-**Keywords**: Test-time prompt tuning, model calibration, vision-language models, orthogonal regularization, Huber loss
+**Keywords**: Test-time prompt tuning, model calibration, vision-language models, orthogonal regularization, Huber loss  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/soc_semantic_orthogonal_calibration_for_test-time_prompt_tuning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/soc_semantic_orthogonal_calibration_for_test-time_prompt_tuning/)  
 
 ## TL;DR
 To address the issue in CLIP test-time prompt tuning (TPT) where imposing strict orthogonal constraints to enhance class separability leads to overconfidence and poor calibration, this paper replaces hard orthogonal constraints with a **Huber-style smooth orthogonal calibration (SoC)**. By applying a capped, gentle repulsion to semantically similar class prototypes, SoC significantly reduces the Expected Calibration Error (ECE) while maintaining high classification accuracy.

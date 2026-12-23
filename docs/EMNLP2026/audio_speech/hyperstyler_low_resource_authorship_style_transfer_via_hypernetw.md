@@ -16,6 +16,9 @@ date: 2026-11-10
 content_hash: 5eb59a934d4bff3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperStyler: Low-resource Authorship Style Transfer via Context-aware Style Navigation and Hypernetworks
 
 **Conference**: EMNLP 2026  
@@ -23,6 +26,7 @@ content_hash: 5eb59a934d4bff3c
 **Code**: [https://github.com/JK-SHIN-PG/HyperStyler](https://github.com/JK-SHIN-PG/HyperStyler)  
 **Area**: Audio & Speech  
 **Keywords**: Low-resource Authorship Style Transfer, Hypernetworks, Dynamic Adapters, Style Navigation, Unsupervised Alignment  
+**Web**: [https://en.papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/](https://en.papernotes.org/EMNLP2026/audio_speech/hyperstyler_low_resource_authorship_style_transfer_via_hypernetw/)  
 
 ## TL;DR
 HyperStyler decouples low-resource authorship style transfer into style selection and style realization, using Stylo-navigator to infer context-dependent style coordinates and Stylo-hypernet to dynamically generate decoder prefixes and low-rank adapters, effectively mitigating mode averaging and content-style entanglement.

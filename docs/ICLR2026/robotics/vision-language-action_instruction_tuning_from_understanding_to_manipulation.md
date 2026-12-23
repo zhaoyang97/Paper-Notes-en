@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca7782f3ba066b45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language-Action Instruction Tuning: From Understanding to Manipulation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tsxwloasw5](https://openreview.net/forum?id=tsxwloasw5)  
 **Code**: Available (see project homepage)  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: Vision-Language-Action Models, Instruction Tuning, Mixture of Experts, Latent Action, Flow Matching
+**Keywords**: Vision-Language-Action Models, Instruction Tuning, Mixture of Experts, Latent Action, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/](https://en.papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/)  
 
 ## TL;DR
 InstructVLA proposes the "Vision-Language-Action Instruction Tuning (VLA-IT)" paradigm, which utilizes a single VLM to simultaneously perform multimodal reasoning and latent action planning. These are then handed over to a flow-matching action expert for decoding. Through Mixture of Experts (MoE) adaptation, the model preserves the VLM's multimodal capabilities during action training, allowing reasoning to directly enhance manipulation—achieving a 33% improvement over SpatialVLA on SimplerEnv and a 96% improvement over a fine-tuned OpenVLA on the new SimplerEnv-Instruct benchmark.

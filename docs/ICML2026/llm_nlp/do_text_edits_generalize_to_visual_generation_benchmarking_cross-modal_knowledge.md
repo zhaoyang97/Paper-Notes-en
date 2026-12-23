@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 17cddc7b78bf1a0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Text Edits Generalize to Visual Generation? Benchmarking Cross-Modal Knowledge Editing in UMMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00477](https://arxiv.org/abs/2606.00477)  
 **Code**: https://github.com/gxx27/UniKE (Available)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge editing, cross-modal transfer, unified multimodal models, reasoning augmentation, conditioning path
+**Keywords**: Knowledge editing, cross-modal transfer, unified multimodal models, reasoning augmentation, conditioning path  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/](https://en.papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/)  
 
 ## TL;DR
 This paper proposes UniKE—the first "cross-modal knowledge editing" benchmark for Unified Multimodal Models (UMMs) (2,971 editing subjects, 5,535 VQA-verifiable instances). It systematically reveals a modality gap where the "text-side editing success rate is ~92%, yet image generation VQA is only ~18.5%." By using a "reasoning-augmented parameter editing" protocol, it increases VQA accuracy by up to 18.6 percentage points and identifies the root cause as the LLM-to-DiT projection bottleneck using cosine drift metrics on the conditioning path.

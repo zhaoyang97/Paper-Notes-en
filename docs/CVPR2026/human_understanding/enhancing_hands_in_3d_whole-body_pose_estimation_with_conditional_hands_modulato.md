@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 010c24e068089201
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Hands in 3D Whole-Body Pose Estimation with Conditional Hands Modulator
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14726](https://arxiv.org/abs/2603.14726)  
 **Code**: [Available](https://mks0601.github.io/Hand4Whole-plus-plus)  
 **Area**: Human Understanding  
-**Keywords**: Whole-Body Pose Estimation, Hand Pose, SMPL-X, Feature Modulation, Modular Framework
+**Keywords**: Whole-Body Pose Estimation, Hand Pose, SMPL-X, Feature Modulation, Modular Framework  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/](https://en.papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/)  
 
 ## TL;DR
 

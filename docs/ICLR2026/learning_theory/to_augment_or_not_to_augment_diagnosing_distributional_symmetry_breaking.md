@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: ec88f0dc300a6e43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Augment or Not to Augment? Diagnosing Distributional Symmetry Breaking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZTb4YmHD9n](https://openreview.net/forum?id=ZTb4YmHD9n)  
 **Area**: Learning Theory / Equivariant Learning / Data Augmentation  
-**Keywords**: Distributional Symmetry Breaking, Data Augmentation, Equivariant Networks, Two-Sample Classifier Test, Ridge Regression Generalization
+**Keywords**: Distributional Symmetry Breaking, Data Augmentation, Equivariant Networks, Two-Sample Classifier Test, Ridge Regression Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/](https://en.papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/)  
 
 ## TL;DR
 This paper proposes a "two-sample classifier test" metric $m(p_X)$ to quantify the **distributional symmetry breaking** of a dataset (i.e., the degree to which $x$ and its transformation $gx$ appear with unequal probabilities). Combined with a task-relevance metric $t(p_{X,Y})$ and a ridge regression theory, it systematically answers "when should data augmentation/equivariant methods be used, and when are they harmful?" It reveals that common point cloud benchmarks like QM9 and ModelNet40 are actually highly "canonicalized," and the benefits of augmentation depend strongly on the dataset.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 15ffd696060f3e03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Graph Pattern Machine
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 15ffd696060f3e03
 **Authors**: Zehong Wang, Zheyuan Zhang, Tianyi Ma, Chuxu Zhang, Yanfang Ye (University of Notre Dame, University of Connecticut)
 **Code**: [https://github.com/Zehong-Wang/G2PM](https://github.com/Zehong-Wang/G2PM)  
 **Area**: Graph Learning / Graph Pre-training / Transformer
-**Keywords**: graph pre-training, generative Transformer, substructure tokenization, masked substructure modeling, random walk, message-passing-free
+**Keywords**: graph pre-training, generative Transformer, substructure tokenization, masked substructure modeling, random walk, message-passing-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/](https://en.papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/)  
 
 ## TL;DR
 

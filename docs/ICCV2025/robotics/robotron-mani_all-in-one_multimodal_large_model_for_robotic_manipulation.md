@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1616cbd620135cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/robotron-mani_all-in-one_multimodal_large_model_for_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/robotron-mani_all-in-one_multimodal_large_model_for_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboTron-Mani: All-in-One Multimodal Large Model for Robotic Manipulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.07215](https://arxiv.org/abs/2412.07215)  
 **Code**: [GitHub](https://github.com/EmbodiedAI-RoboTron/RoboTron-Mani)  
 **Area**: Robotics  
-**Keywords**: robotic manipulation, multimodal large model, 3D perception, cross-embodiment generalization, data alignment
+**Keywords**: robotic manipulation, multimodal large model, 3D perception, cross-embodiment generalization, data alignment  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/robotron-mani_all-in-one_multimodal_large_model_for_robotic_manipulation/](https://en.papernotes.org/ICCV2025/robotics/robotron-mani_all-in-one_multimodal_large_model_for_robotic_manipulation/)  
 
 ## TL;DR
 

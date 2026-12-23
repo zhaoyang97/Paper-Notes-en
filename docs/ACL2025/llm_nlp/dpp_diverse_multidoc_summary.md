@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 45f12200ee90c329
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dpp_diverse_multidoc_summary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dpp_diverse_multidoc_summary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled Content Selection to Generate Diverse and Personalized Multi-Document Summaries
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 45f12200ee90c329
 **Code**: Not publicly available  
 **Area**: LLM (Other)  
 **Keywords**: multi-document summarization, DPP, content selection, source coverage, personalized summary  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dpp_diverse_multidoc_summary/](https://en.papernotes.org/ACL2025/llm_nlp/dpp_diverse_multidoc_summary/)  
 
 ## TL;DR
 

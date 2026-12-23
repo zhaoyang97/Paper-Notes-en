@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a9c360657554b2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/directfisheye-gs_enabling_native_fisheye_input_in_gaussian_splatting_with_cross-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/directfisheye-gs_enabling_native_fisheye_input_in_gaussian_splatting_with_cross-/) for clean math rendering, diagrams, and cross-venue search.
+
 # DirectFisheye-GS: Enabling Native Fisheye Input in Gaussian Splatting with Cross-View Joint Optimization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00648](https://arxiv.org/abs/2604.00648)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Fisheye Camera, Cross-view Joint Optimization, Novel View Synthesis, Kannala-Brandt Model
+**Keywords**: 3D Gaussian Splatting, Fisheye Camera, Cross-view Joint Optimization, Novel View Synthesis, Kannala-Brandt Model  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/directfisheye-gs_enabling_native_fisheye_input_in_gaussian_splatting_with_cross-/](https://en.papernotes.org/CVPR2026/3d_reconstruction/directfisheye-gs_enabling_native_fisheye_input_in_gaussian_splatting_with_cross-/)  
 
 ## TL;DR
 

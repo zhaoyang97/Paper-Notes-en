@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42c5177de429f3ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # KBVQ-MoE: KLT-guided SVD with Bias-Corrected Vector Quantization for MoE Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11184](https://arxiv.org/abs/2602.11184)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: MoE quantization, vector quantization, KLT transform, SVD redundancy elimination, bias correction
+**Keywords**: MoE quantization, vector quantization, KLT transform, SVD redundancy elimination, bias correction  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/](https://en.papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/)  
 
 ## TL;DR
 The authors propose KBVQ-MoE, the first vector quantization framework specifically designed for MoE architectures. By utilizing KLT-guided SVD for Input-Driven Redundancy Elimination (IDRE) and Bias-Corrected Output Stabilization (BCOS), it achieves a 10%+ accuracy improvement over existing methods under 2-bit quantization.

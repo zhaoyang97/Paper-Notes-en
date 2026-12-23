@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 52a514d28906352c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 52a514d28906352c
 **Code**: [https://OmniBehavior.github.io](https://OmniBehavior.github.io)  
 **Area**: LLM Evaluation  
 **Keywords**: user behavior simulation, LLM benchmarking, cross-scenario causal chains, structural bias, authentic interaction traces  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_models_/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_models_/)  
 
 ## TL;DR
 Constructed from 2.12 million authentic interaction logs of 200 representative users over three months on the Kuaishou platform, OmniBehavior establishes the first user simulation benchmark spanning long horizons, multiple business scenarios, and heterogeneous actions, systematically benchmarking 11 state-of-the-art LLMs and uncovering their intrinsic "positivity-and-average" structural bias.

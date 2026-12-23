@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7a7d06549bdabf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.20072](https://arxiv.org/abs/2508.20072)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: VLA, Discrete Diffusion, Action Decoding, Autoregressive Alternative, Vision-Language Preservation
+**Keywords**: VLA, Discrete Diffusion, Action Decoding, Autoregressive Alternative, Vision-Language Preservation  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/](https://en.papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/)  
 
 ## TL;DR
 This paper shifts VLA action decoding from Autoregressive (AR) or external continuous diffusion heads to "masked diffusion on discrete action tokens within a unified Transformer." Combined with adaptive parallel decoding ranked by confidence and secondary re-masking for error correction, it achieves a 96.4% average success rate on LIBERO and a 64.1% total mean score on SimplerEnv-Fractal. Notably, performance degrades by only 0.8% / 20.4% under OOD language/visual perturbations, significantly outperforming continuous diffusion and parallel decoding baselines while preserving the multimodal priors of the pre-trained VLM.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5d4a11a3b0e4707
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # HEDP: A Hybrid Energy-Distance Prompt-based Framework for Domain Incremental Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05776](https://arxiv.org/abs/2605.05776)  
 **Code**: Available (repository link attached at the end of paper)  
 **Area**: Safety  
-**Keywords**: Domain Incremental Learning, Prompt Learning, Energy-Based Models, Helmholtz Free Energy, CLIP
+**Keywords**: Domain Incremental Learning, Prompt Learning, Energy-Based Models, Helmholtz Free Energy, CLIP  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/](https://en.papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/)  
 
 ## TL;DR
 Drawing physical intuition from Helmholtz free energy, this work trains prompt parameters for each domain to follow an energy curve that is "compressed to boundary $\Theta$ and aligned to midline $\Delta$." During inference, a hybrid weight composed of energy and distance factors is used to combine domain-specific prompts, achieving improvements of 1.76 / 3.12 / 2.57 percentage points on unseen domains across CDDB / DomainNet / CORe50 DIL benchmarks, respectively.

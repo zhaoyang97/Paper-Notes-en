@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60ee918c24681253
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group-Normalized Implicit Value Optimization for Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eFXmrCun0c](https://openreview.net/forum?id=eFXmrCun0c)  
 **Code**: TBD  
 **Area**: LLM Alignment / Post-training Optimization  
-**Keywords**: Reinforcement learning post-training, Implicit value function, Group normalization, Sequence-level credit assignment, Critic-free optimization
+**Keywords**: Reinforcement learning post-training, Implicit value function, Group normalization, Sequence-level credit assignment, Critic-free optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/](https://en.papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/)  
 
 ## TL;DR
 GN-IVO treats LLM generation as a step-by-step decision process. It constructs a normalized reward distribution from a group of candidate responses under the same prompt and then matches this distribution using the prefix probability ratio of the current policy relative to the old policy. This provides fine-grained value signals for tokens or reasoning steps without training an explicit critic or value network.

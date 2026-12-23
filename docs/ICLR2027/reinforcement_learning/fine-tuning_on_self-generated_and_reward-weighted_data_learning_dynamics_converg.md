@@ -14,6 +14,9 @@ content_hash: 93c49be491f155d4
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Tuning on Self-Generated and Reward-Weighted Data: Learning Dynamics, Convergence Rates, and Benefits of Off-Policyness
 
 **Conference**: ICLR 2027  
@@ -21,6 +24,7 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=9jX7SBDfMl](https://openreview.net/forum?id=9jX7SBDfMl)  
 **Area**: Reinforcement Learning  
 **Keywords**: reward-weighted self-training, off-policy learning, REINFORCE, softmax policy gradient, convergence rates  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/](https://en.papernotes.org/ICLR2027/reinforcement_learning/fine-tuning_on_self-generated_and_reward-weighted_data_learning_dynamics_converg/)  
 
 ## TL;DR
 This paper develops a unified convergence theory for RE($S$), a generalized REINFORCE algorithm that refreshes its rollout policy once every $S \ge 1$ gradient steps, proving global convergence with a tight $\Theta(1/T)$ asymptotic rate for any fixed $S$ in softmax multi-armed bandits and showing that suitable off-policyness accelerates convergence under weak initialization from $\Omega(x^{-(K-1)})$ to $O(x^{-1}\log(1/x))$ steps.

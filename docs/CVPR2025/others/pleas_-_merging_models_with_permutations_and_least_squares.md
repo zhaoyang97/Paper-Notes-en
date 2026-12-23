@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6cc0cf1a86b28b96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLeaS: Merging Models with Permutations and Least Squares
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.02447](https://arxiv.org/abs/2407.02447)  
 **Code**: [https://github.com/SewoongLab/PLeaS-Merging](https://github.com/SewoongLab/PLeaS-Merging)  
 **Area**: Others / Model Merging  
-**Keywords**: Model Merging, Permutation Symmetry, Least Squares, Partial Merging, Feature Distillation
+**Keywords**: Model Merging, Permutation Symmetry, Least Squares, Partial Merging, Feature Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/](https://en.papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/)  
 
 ## TL;DR
 This work proposes PLeaS, a two-step model merging algorithm. First, it exploits permutation symmetry to partially match the features of two models (merging similar features while retaining dissimilar ones). Second, it uses layer-wise least squares optimization to align the merged model's features with the permuted ensemble features of the original models, achieving up to a 15 percentage point improvement over existing methods at the same model size.

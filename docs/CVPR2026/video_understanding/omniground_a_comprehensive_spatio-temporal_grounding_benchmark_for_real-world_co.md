@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66ff79d49a110e79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/omniground_a_comprehensive_spatio-temporal_grounding_benchmark_for_real-world_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/omniground_a_comprehensive_spatio-temporal_grounding_benchmark_for_real-world_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniGround: A Comprehensive Spatio-Temporal Grounding Benchmark for Real-World Complex Scenarios
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_OmniGround_A_Comprehensive_Spatio-Temporal_Grounding_Benchmark_for_Real-World_Complex_Scenarios_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Spatio-Temporal Video Grounding, STVG benchmark, Multimodal Large Language Models, Annotation Pipeline, Training-free Baseline
+**Keywords**: Spatio-Temporal Video Grounding, STVG benchmark, Multimodal Large Language Models, Annotation Pipeline, Training-free Baseline  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/omniground_a_comprehensive_spatio-temporal_grounding_benchmark_for_real-world_co/](https://en.papernotes.org/CVPR2026/video_understanding/omniground_a_comprehensive_spatio-temporal_grounding_benchmark_for_real-world_co/)  
 
 ## TL;DR
 To address the issues of narrow categories and oversimplified scenarios in existing Spatio-Temporal Video Grounding (STVG) datasets, this paper constructs the OmniGround benchmark, covering 81 categories across 3,475 real-world complex videos. The study introduces a Forward-Backward-Refine (FBR) annotation pipeline, a four-dimensional data quality evaluation framework (DeepSTG), and a training-free two-stage baseline (PG-TAF). PG-TAF improves state-of-the-art (SOTA) grounding accuracy on OmniGround by 25.6% and 35.6% (relative m_tIoU/m_vIoU gains), respectively.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9fbf3fc650131cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Privacy Risks in Stochastic Neural Networks Training: Effective Image Reconstruction from Gradients
 
 **Conference**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04439.pdf)
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Gradient Inversion Attack, Stochastic Neural Networks, Federated Learning, Privacy Leakage, Image Reconstruction
+**Keywords**: Gradient Inversion Attack, Stochastic Neural Networks, Federated Learning, Privacy Leakage, Image Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/](https://en.papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/)  
 
 ## TL;DR
 

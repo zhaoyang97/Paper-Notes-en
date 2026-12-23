@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ccc8ea4e6cf3e53b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/open-world_drone_active_tracking_with_goal-centered_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/open-world_drone_active_tracking_with_goal-centered_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-World Drone Active Tracking with Goal-Centered Rewards
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.00744](https://arxiv.org/abs/2412.00744)  
 **Code**: [DAT_Benchmark](https://github.com/SHWplus/DAT_Benchmark)  
 **Area**: Video Understanding / Drone Tracking
-**Keywords**: Drone Active Tracking, Reinforcement Learning, Goal-Centered Reward, Curriculum Learning, Open-World Benchmark
+**Keywords**: Drone Active Tracking, Reinforcement Learning, Goal-Centered Reward, Curriculum Learning, Open-World Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/open-world_drone_active_tracking_with_goal-centered_rewards/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/open-world_drone_active_tracking_with_goal-centered_rewards/)  
 
 ## TL;DR
 

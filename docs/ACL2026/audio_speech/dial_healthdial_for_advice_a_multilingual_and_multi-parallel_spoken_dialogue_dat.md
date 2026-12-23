@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c6e4cf95b6004d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dial HEALTHDIAL for Advice: A Multilingual and Multi-Parallel Spoken Dialogue Dataset for Knowledge-Grounded Information Seeking
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.30107](https://arxiv.org/abs/2605.30107)  
 **Code**: https://github.com/cambridgeltl/healthdial  
 **Area**: Spoken Dialogue / Multilingual RAG  
-**Keywords**: spoken dialogue, multilingual benchmark, health RAG, WHO knowledge, ASR
+**Keywords**: spoken dialogue, multilingual benchmark, health RAG, WHO knowledge, ASR  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/](https://en.papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/)  
 
 ## TL;DR
 HEALTHDIAL constructs a dataset comprising 6,000 multi-parallel health information-seeking dialogues in 4 official WHO languages and 163 hours of real user speech. It establishes a multilingual spoken RAG benchmark based on ASR, TTS, retrieval, knowledge filtering, and user studies.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4fb8c2d34ff61e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zeros Can Be Informative: Masked Binary U-Net for Image Segmentation on Tensor Cores
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/forum?id=zeros-can-be-informative) (⚠️ Link subject to original)  
 **Code**: https://github.com/ChunshuWu/MBU-Net  
 **Area**: Model Compression / Quantization / Efficient Inference  
-**Keywords**: Binary Neural Networks, Ternary Quantization, U-Net, Tensor Core, Real-time Segmentation
+**Keywords**: Binary Neural Networks, Ternary Quantization, U-Net, Tensor Core, Real-time Segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/](https://en.papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/)  
 
 ## TL;DR
 The authors observe that adding an explicit "zero" state to the weights of a binary U-Net allows sparsity to reach 90%+ while significantly recovering accuracy. Consequently, they propose **MBU-Net**, which selects key layers for zero-masking based on "cost-effectiveness" and maps these masked binary weights directly to GPU binary Tensor Cores (BMMA) using a "subtractive bit encoding" scheme. It achieves near full-precision accuracy (average 3% drop) while providing a 2.04× speedup and 3.54× energy reduction compared to FP16 U-Net across three segmentation datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 955c4cc7652bdb63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/cot-rvs_zero-shot_chain-of-thought_reasoning_segmentation_for_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/cot-rvs_zero-shot_chain-of-thought_reasoning_segmentation_for_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoT-RVS: Zero-Shot Chain-of-Thought Reasoning Segmentation for Videos
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.18561](https://arxiv.org/abs/2505.18561)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Video Segmentation, Chain-of-Thought, Zero-shot, Key-frame Selection, Multimodal Large Language Models
+**Keywords**: Reasoning Video Segmentation, Chain-of-Thought, Zero-shot, Key-frame Selection, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/cot-rvs_zero-shot_chain-of-thought_reasoning_segmentation_for_videos/](https://en.papernotes.org/ICLR2026/llm_reasoning/cot-rvs_zero-shot_chain-of-thought_reasoning_segmentation_for_videos/)  
 
 ## TL;DR
 

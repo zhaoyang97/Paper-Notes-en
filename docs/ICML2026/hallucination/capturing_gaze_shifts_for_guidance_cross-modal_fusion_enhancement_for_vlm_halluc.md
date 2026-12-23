@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cb05086405737e69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Capturing Gaze Shifts for Guidance: Cross-Modal Fusion Enhancement for VLM Hallucination Mitigation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: cb05086405737e69
 **Code**: https://github.com/amazon-science/GIFT  
 **Area**: Hallucination Detection  
 **Keywords**: VLM Hallucination Mitigation, Attention Shift, Cross-Modal Fusion, Visual Saliency, Inference-time Intervention  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/](https://en.papernotes.org/ICML2026/hallucination/capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/)  
 
 ## TL;DR
 The GIFT method is proposed, which constructs a visual saliency map by tracking positive changes in visual attention ("gaze shifts") as the VLM interprets user queries. During the decoding stage, it simultaneously enhances attention for both visual and query tokens to maintain cross-modal fusion balance, achieving up to 20.7% improvement on CHAIR with only 1.13× latency overhead.

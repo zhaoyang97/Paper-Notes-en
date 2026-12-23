@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b512c0263b883f89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDPO-SR: Group Direct Preference Optimization for One-Step Generative Image Super-Resolution
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b512c0263b883f89
 **Code**: https://github.com/Joyies/GDPO  
 **Area**: Image Restoration / Real-world Super-Resolution  
 **Keywords**: One-step diffusion SR, preference optimization, DPO, GRPO, reward function  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/](https://en.papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/)  
 
 ## TL;DR
 To address the issue where the deterministic output of one-step Real-ISR prevents preference optimization, this paper first employs "controllable noise injection + unequal timesteps" to enable one-step models to generate diverse candidates. It then merges DPO's pixel-level constraints with GRPO's intra-group relative advantage into GDPO, integrated with an attribute-aware reward function dynamically weighted by image smoothness/texture proportions. This approach enhances both fidelity and perceptual quality without increasing any inference overhead.

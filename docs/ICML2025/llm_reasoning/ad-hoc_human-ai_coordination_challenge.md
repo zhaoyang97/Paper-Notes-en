@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3c2974eb6d6186d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/ad-hoc_human-ai_coordination_challenge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/ad-hoc_human-ai_coordination_challenge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ad-Hoc Human-AI Coordination Challenge (AH2AC2)
 
 **Conference**: ICML2025  
 **arXiv**: [2506.21490](https://arxiv.org/abs/2506.21490)  
 **Code**: [FLAIROx/ah2ac2](https://github.com/FLAIROx/ah2ac2)  
 **Area**: LLM Reasoning  
-**Keywords**: Human-AI Coordination, Ad-Hoc Teamplay, Hanabi, Behavioural Cloning, Regularised RL, Human Proxy Agents, benchmark
+**Keywords**: Human-AI Coordination, Ad-Hoc Teamplay, Hanabi, Behavioural Cloning, Regularised RL, Human Proxy Agents, benchmark  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/ad-hoc_human-ai_coordination_challenge/](https://en.papernotes.org/ICML2025/llm_reasoning/ad-hoc_human-ai_coordination_challenge/)  
 
 ## TL;DR
 

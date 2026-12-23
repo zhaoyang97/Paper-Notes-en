@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a84042576342eb9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Build a Consistency Model: Learning Flow Maps via Self-Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18825](https://arxiv.org/abs/2505.18825)  
 **Code**: [nmboffi/flow-maps](https://github.com/nmboffi/flow-maps)  
 **Area**: Image Generation
-**Keywords**: Flow Map, Consistency Model, Self-Distillation, Accelerated Inference, Flow Matching
+**Keywords**: Flow Map, Consistency Model, Self-Distillation, Accelerated Inference, Flow Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/](https://en.papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/)  
 
 ## TL;DR
 This paper proposes a unified self-distillation framework for directly learning flow maps (the generalized form of consistency models). By exploiting the tangent condition, any distillation scheme is converted into a direct training algorithm that requires no pretrained teacher. Three algorithm families are derived (Eulerian / Lagrangian / Progressive), among which the Lagrangian method avoids spatial gradients and bootstrapping, achieving the most stable training and best performance.

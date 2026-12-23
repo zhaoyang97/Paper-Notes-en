@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 4002033829dacfdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/learning_differentially_private_diffusion_models_via_stochastic_adversarial_dist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/learning_differentially_private_diffusion_models_via_stochastic_adversarial_dist/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Differentially Private Diffusion Models via Stochastic Adversarial Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.14738](https://arxiv.org/abs/2408.14738)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/learning_differentially_private_diffusion_models_via_stochastic_adversarial_dist/](https://en.papernotes.org/ECCV2024/image_generation/learning_differentially_private_diffusion_models_via_stochastic_adversarial_dist/)  
 
 ## TL;DR
 

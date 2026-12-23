@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5950ba958ac5f7ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineMatch: Aspect-based Fine-grained Image and Text Mismatch Detection and Correction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.14715](https://arxiv.org/abs/2404.14715)  
 **Code**: [Project Page](https://hanghuacs.github.io/finematch/)  
 **Area**: Image Generation  
-**Keywords**: Vision-Language Models, Image-Text Matching, Compositional Understanding, Fine-grained Detection, Benchmark
+**Keywords**: Vision-Language Models, Image-Text Matching, Compositional Understanding, Fine-grained Detection, Benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/](https://en.papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)  
 
 ## TL;DR
 

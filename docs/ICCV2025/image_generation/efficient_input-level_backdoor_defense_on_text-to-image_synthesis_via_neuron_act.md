@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dede07018d8a1e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Input-Level Backdoor Defense on Text-to-Image Synthesis via Neuron Activation Variation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06453](https://arxiv.org/abs/2503.06453)  
 **Code**: [GitHub](https://github.com/zhaisf/NaviT2I)  
 **Area**: AI Security / Backdoor Defense for Text-to-Image Generation
-**Keywords**: backdoor defense, text-to-image models, neuron activation variation, input-level detection, Stable Diffusion
+**Keywords**: backdoor defense, text-to-image models, neuron activation variation, input-level detection, Stable Diffusion  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/](https://en.papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/)  
 
 ## TL;DR
 NaviT2I identifies an "Early-step Activation Variation" phenomenon induced by backdoor triggers in text-to-image diffusion models, and proposes an efficient input-level backdoor defense framework that requires only the first diffusion iteration for analysis. The method achieves an average AUROC of 96.3% across 8 mainstream attacks while incurring only 3.8%–16.7% of the computational cost of existing methods.

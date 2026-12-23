@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adb5bfb24a1f998e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/revisiting_the_necessity_of_full_accuracy_weakly_supervised_object-level_offset_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/revisiting_the_necessity_of_full_accuracy_weakly_supervised_object-level_offset_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting the Necessity of Full Accuracy: Weakly Supervised Object-Level Offset Correction for Misaligned Building Labels
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Revisiting_the_Necessity_of_Full_Accuracy_Weakly_Supervised_Object_Level_Offset_CVPR_2026_paper.html)  
 **Code**: https://github.com/dayunyan/OMAF-Building-Alignment  
 **Area**: Remote Sensing / Semantic Segmentation  
-**Keywords**: Building extraction, label offset correction, weakly supervised, instance-level offset, domain adaptation
+**Keywords**: Building extraction, label offset correction, weakly supervised, instance-level offset, domain adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/revisiting_the_necessity_of_full_accuracy_weakly_supervised_object-level_offset_/](https://en.papernotes.org/CVPR2026/remote_sensing/revisiting_the_necessity_of_full_accuracy_weakly_supervised_object-level_offset_/)  
 
 ## TL;DR
 To address the misalignment between building footprint labels and roof positions caused by the lack of orthorectification in Google Earth images, this paper proposes the OMAF framework. It uses a differentiable self-alignment with edge and variance constraints to estimate instance-level offsets, filters these using Bayesian confidence with minimal manual priors, and distills the knowledge into an offset regression network. This process generates clean corrected labels, improving various segmentation models' mIoU by up to 40.6%.

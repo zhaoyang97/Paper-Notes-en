@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e97c130f45178c45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DID: Direct 3D Inverse Design for Aerodynamics with Physics-Aware Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.08987](https://arxiv.org/abs/2512.08987)  
 **Code**: None  
 **Area**: Other
-**Keywords**: 3D inverse design, diffusion model, aerodynamic optimization, physics-geometry representation, topology-preserving refinement
+**Keywords**: 3D inverse design, diffusion model, aerodynamic optimization, physics-geometry representation, topology-preserving refinement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/](https://en.papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/)  
 
 ## TL;DR
 This paper proposes the 3DID framework, which learns a unified physics-geometry triplane latent representation, performs objective-gradient-guided diffusion sampling, and applies a two-stage topology-preserving refinement strategy to conduct inverse design directly in the full 3D space starting from random noise. On vehicle aerodynamic shape optimization, 3DID reduces simulated drag (Sim-Drag) by 13.6% compared to the best baseline.

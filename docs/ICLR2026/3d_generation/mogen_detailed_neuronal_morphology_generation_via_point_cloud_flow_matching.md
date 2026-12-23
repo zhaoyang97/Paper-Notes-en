@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 327f9eca456869e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoGen: Detailed Neuronal Morphology Generation via Point Cloud Flow Matching
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 327f9eca456869e5
 **Code**: [https://mogen-release.web.app/](https://mogen-release.web.app/)  
 **Area**: 3D Generation & Editing  
 **Keywords**: Flow matching, Point cloud generation, Neuronal morphology, Connectomics, Synthetic data augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/](https://en.papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/)  
 
 ## TL;DR
 MoGen utilizes flow matching on high-resolution 3D point clouds to generate realistic mouse cortical axon/dendrite fragment morphologies. By feeding millions of synthetic samples into a shape plausibility classifier within a production-grade connectome reconstruction pipeline, it reduces residual reconstruction errors by 4.4%, equivalent to saving approximately 157 person-years of manual proofreading for whole-brain reconstruction.

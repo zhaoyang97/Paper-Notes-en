@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 148069adde466c54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 148069adde466c54
 **Code**: [https://github.com/dongsenzhang/MSB](https://github.com/dongsenzhang/MSB)  
 **Area**: LLM Agent / MCP Security / Benchmark  
 **Keywords**: Model Context Protocol, LLM Agent, Tool-use Security, Prompt Injection, Attack Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/](https://en.papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/)  
 
 ## TL;DR
 MSB is the first end-to-end security evaluation benchmark for the Model Context Protocol (MCP), covering 12 categories of attacks across the "Task Planning → Tool Invocation → Response Handling" workflow. By testing 10 LLM agents with real executable malicious tools (rather than simulated outputs), the study finds that MCP-specific attacks are widely effective (peak ASR 75.83%), and more capable models are often more vulnerable.

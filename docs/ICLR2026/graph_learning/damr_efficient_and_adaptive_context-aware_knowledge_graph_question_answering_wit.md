@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb6a079d9a060477
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAMR: Efficient and Adaptive Context-Aware Knowledge Graph Question Answering with LLM-Guided MCTS
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mUx7WLC8q6](https://openreview.net/forum?id=mUx7WLC8q6)  
 **Code**: TBD  
 **Area**: Graph Learning / Knowledge Graph Question Answering / LLM Reasoning  
-**Keywords**: KGQA, Monte Carlo Tree Search, LLM Planner, Path Evaluation, Pseudo-path Self-training
+**Keywords**: KGQA, Monte Carlo Tree Search, LLM Planner, Path Evaluation, Pseudo-path Self-training  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/](https://en.papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/)  
 
 ## TL;DR
 DAMR models KGQA as a Monte Carlo Tree Search (MCTS) guided by an LLM planner. The LLM selects top-$k$ relevant relations during the expansion step to prune the search space, while path scoring is delegated to a lightweight Transformer scorer (jointly encoding questions and relation sequences via cross-attention). This scorer is online fine-tuned using pseudo-paths generated during the search process. DAMR outperforms all SOTAs on WebQSP (Hits@1 94.0) and CWQ (78.0), while reducing LLM calls by over 50% and token consumption by over 75%.

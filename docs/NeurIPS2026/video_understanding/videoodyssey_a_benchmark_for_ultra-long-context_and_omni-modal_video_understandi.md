@@ -13,13 +13,17 @@ tags:
   - "multimodal LLMs"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoOdyssey: A Benchmark for Ultra-Long-Context and Omni-Modal Video Understanding
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.22907](https://arxiv.org/abs/2605.22907)  
 **OpenReview**: [https://openreview.net/forum?id=HIUX5RHWKs](https://openreview.net/forum?id=HIUX5RHWKs)  
 **Area**: Video Understanding  
-**Keywords**: long video understanding, omni-modal benchmark, continuous certificate length, cognitive load, multimodal LLMs
+**Keywords**: long video understanding, omni-modal benchmark, continuous certificate length, cognitive load, multimodal LLMs  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/](https://en.papernotes.org/NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi/)  
 
 ## TL;DR
 To address the shallow reasoning bottleneck in long video evaluation where questions collapse into localized frame retrieval, this paper introduces VideoOdyssey—the first ultra-long-context and omni-modal benchmark quantifying cognitive load via continuous certificate length (average duration 109 minutes, average CCL 16 minutes)—revealing profound failures of frontier MLLMs in sustained reasoning, fine-grained perception, and non-verbal acoustics.

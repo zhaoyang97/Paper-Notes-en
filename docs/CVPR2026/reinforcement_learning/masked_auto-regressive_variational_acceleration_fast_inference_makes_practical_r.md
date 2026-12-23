@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dae455db75e995fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Auto-Regressive Variational Acceleration: Fast Inference Makes Practical Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_Masked_Auto-Regressive_Variational_Acceleration_Fast_Inference_Makes_Practical_Reinforcement_Learning_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Project page https://ai4scientificimaging.org/MARVAL-RL/)  
 **Area**: Reinforcement Learning / Diffusion Models / Autoregressive Generation  
-**Keywords**: MAR, Diffusion Distillation, Single-step Generation, Score Distillation, RLHF
+**Keywords**: MAR, Diffusion Distillation, Single-step Generation, Score Distillation, RLHF  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/](https://en.papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/)  
 
 ## TL;DR
 MARVAL utilizes Guided Score Implicit Matching (GSIM) with CFG guidance to compress the multi-step diffusion denoising chain within Masked Auto-Regressive models into "single-step generation." It achieves FID=2.00 on ImageNet 256×256—over 30 times faster than MAR—and leverages this acceleration to enable the first practical reinforcement learning post-training for MAR-like models using verifiable rewards, significantly enhancing human preference scores like CLIP and ImageReward.

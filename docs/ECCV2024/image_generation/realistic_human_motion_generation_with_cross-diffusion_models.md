@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 2ade1775ea782441
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Realistic Human Motion Generation with Cross-Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.10993](https://arxiv.org/abs/2312.10993)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/](https://en.papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/)  
 
 ## TL;DR
 

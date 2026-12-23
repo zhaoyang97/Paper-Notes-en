@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36efe38de35d833d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PosFormer: Recognizing Complex Handwritten Mathematical Expression with Position Forest Transformer
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07764](https://arxiv.org/abs/2407.07764)  
 **Code**: [Available](https://github.com/SJTU-DeepVisionLab/PosFormer)  
 **Area**: Handwritten Mathematical Expression Recognition / Sequence Recognition  
-**Keywords**: Handwritten Mathematical Expression Recognition, Position Forest, Transformer, Attention Correction, Structural Relationship Modeling
+**Keywords**: Handwritten Mathematical Expression Recognition, Position Forest, Transformer, Attention Correction, Structural Relationship Modeling  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/](https://en.papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a499f57576ddef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/teaching_tailored_to_talent_adverse_weather_restoration_via_prompt_pool_and_dept/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/teaching_tailored_to_talent_adverse_weather_restoration_via_prompt_pool_and_dept/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching Tailored to Talent: Adverse Weather Restoration via Prompt Pool and Depth-Anything Constraint
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.15739](https://arxiv.org/abs/2409.15739)  
 **Code**: [https://github.com/Ephemeral182/T3-DiffWeather](https://github.com/Ephemeral182/T3-DiffWeather)  
 **Area**: Other  
-**Keywords**: Adverse Weather Restoration, Prompt Pool, Depth-Anything, diffusion model, All-in-One Restoration
+**Keywords**: Adverse Weather Restoration, Prompt Pool, Depth-Anything, diffusion model, All-in-One Restoration  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/teaching_tailored_to_talent_adverse_weather_restoration_via_prompt_pool_and_dept/](https://en.papernotes.org/ECCV2024/image_restoration/teaching_tailored_to_talent_adverse_weather_restoration_via_prompt_pool_and_dept/)  
 
 ## TL;DR
 

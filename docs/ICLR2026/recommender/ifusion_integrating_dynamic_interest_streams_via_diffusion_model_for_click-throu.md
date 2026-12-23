@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2a111694a70ea8f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/) for clean math rendering, diagrams, and cross-venue search.
+
 # iFusion: Integrating Dynamic Interest Streams via Diffusion Model for Click-Through Rate Prediction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2a111694a70ea8f2
 **Code**: To be confirmed  
 **Area**: Recommender Systems / CTR Prediction / Generative User Interest Modeling  
 **Keywords**: CTR Prediction, Long-Short Term Interest Fusion, Diffusion Models, Classifier-Free Guidance, Autoregressive Denoising  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/](https://en.papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/)  
 
 ## TL;DR
 iFusion reformulates "long-short term user interest fusion" as a conditional generation problem—utilizing short-term interests as guidance to perform diffusion denoising on long-term interest representations. This approach bypasses the assumptions of traditional linear fusion (concatenation/attention/gating), achieving CTR improvements across public datasets, industrial datasets, and online A/B tests.

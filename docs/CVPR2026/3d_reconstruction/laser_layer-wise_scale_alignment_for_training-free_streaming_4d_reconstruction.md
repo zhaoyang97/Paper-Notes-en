@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2de784184198aafd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/laser_layer-wise_scale_alignment_for_training-free_streaming_4d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/laser_layer-wise_scale_alignment_for_training-free_streaming_4d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LASER: Layer-wise Scale Alignment for Training-Free Streaming 4D Reconstruction
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.13680](https://arxiv.org/abs/2512.13680)  
 **Code**: [Project Page](https://neu-vi.github.io/LASER/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Streaming 4D reconstruction, Training-free framework, Layer-wise scale alignment, Sliding window, Sim(3) registration
+**Keywords**: Streaming 4D reconstruction, Training-free framework, Layer-wise scale alignment, Sliding window, Sim(3) registration  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/laser_layer-wise_scale_alignment_for_training-free_streaming_4d_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/laser_layer-wise_scale_alignment_for_training-free_streaming_4d_reconstruction/)  
 
 ## TL;DR
 

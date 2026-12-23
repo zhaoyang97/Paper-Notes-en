@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a00d22c6d929945b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiPRAG: Hierarchical Process Rewards for Efficient Agentic Retrieval Augmented Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a00d22c6d929945b
 **Code**: [https://github.com/qualidea1217/HiPRAG](https://github.com/qualidea1217/HiPRAG)  
 **Area**: Information Retrieval / Agentic RAG / Reinforcement Learning  
 **Keywords**: Agentic RAG, Process Rewards, Reinforcement Learning, over-search, under-search, search efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/](https://en.papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/)  
 
 ## TL;DR
 HiPRAG decomposes the reasoning trajectories of agentic RAG into parsable discrete steps, determines online "whether to search" for each decision, and provides a gated hierarchical process reward for RL. This allows the model to improve accuracy while compressing the over-search rate from 27% to 2.3%.

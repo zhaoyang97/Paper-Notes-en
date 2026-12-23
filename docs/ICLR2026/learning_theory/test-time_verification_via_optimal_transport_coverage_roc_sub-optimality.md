@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0fcad9a94e65948b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Verification via Optimal Transport: Coverage, ROC, & Sub-Optimality
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BBDhQJh6GB](https://openreview.net/forum?id=BBDhQJh6GB)  
 **Code**: https://github.com/marcellobullo/ot-resampling  
 **Area**: LLM Inference / Learning Theory  
-**Keywords**: Test-time scaling, Verifier, Optimal Transport, Sub-optimality, Youden's Index
+**Keywords**: Test-time scaling, Verifier, Optimal Transport, Sub-optimality, Youden's Index  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/](https://en.papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/)  
 
 ## TL;DR
 This paper reformulates "test-time scaling with verifiers" as an Optimal Transport (sampling) problem. It provides a unified framework to precisely characterize the geometric relationship between **generator coverage, verifier ROC, and sampling algorithm sub-optimality**. It reveals a three-regime nature of the sub-optimality-coverage curve (transport / policy improvement / saturation) and designs and analyzes sequential (SRS, SMC) and batch (BRS) sampling algorithms accordingly.

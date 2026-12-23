@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 073cf073575afe56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGA: Source Attribution of Generative AI Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kundu_SAGA_Source_Attribution_of_Generative_AI_Videos_CVPR_2026_paper.html)  
 **Code**: None (Project page: https://rohit-kundu.github.io/SAGA)  
 **Area**: Safety  
-**Keywords**: Video Source Attribution, Synthetic Video Forensics, Data-efficient, Contrastive Learning, Explainability
+**Keywords**: Video Source Attribution, Synthetic Video Forensics, Data-efficient, Contrastive Learning, Explainability  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/](https://en.papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/)  
 
 ## TL;DR
 SAGA upgrades the question "is this video AI-generated?" to "which generator did it come from?". By utilizing frozen Vision Large Model features and a spatio-temporal dual-layer Transformer, combined with a two-stage strategy of "binary classification pre-training followed by contrastive adaptation with 0.5% labels," it achieves five-level source attribution from real/fake to specific models across 19 video generators. It further introduces Temporal Attention Signatures (T-Sig) to provide the first visual explanation of "why different generators are distinguishable."

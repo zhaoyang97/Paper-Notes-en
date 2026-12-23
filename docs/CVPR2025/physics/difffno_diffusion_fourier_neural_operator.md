@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1274a3f1a648e4b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/difffno_diffusion_fourier_neural_operator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/difffno_diffusion_fourier_neural_operator/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffFNO: Diffusion Fourier Neural Operator
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.09911](https://arxiv.org/abs/2411.09911)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Super-Resolution, Fourier Neural Operator, Diffusion Models, Arbitrary-Scale, High-Frequency Reconstruction
+**Keywords**: Super-Resolution, Fourier Neural Operator, Diffusion Models, Arbitrary-Scale, High-Frequency Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/difffno_diffusion_fourier_neural_operator/](https://en.papernotes.org/CVPR2025/physics/difffno_diffusion_fourier_neural_operator/)  
 
 ## TL;DR
 This paper proposes DiffFNO, which integrates the Weighted Fourier Neural Operator (WFNO) with a diffusion framework for arbitrary-scale super-resolution. It preserves critical high-frequency components through Mode Rebalancing, fuses frequency-domain and spatial-domain features using a Gated Fusion Mechanism, and accelerates inference with an adaptive-step ODE solver, outperforming existing methods by 2-4 dB in PSNR across multiple benchmarks.

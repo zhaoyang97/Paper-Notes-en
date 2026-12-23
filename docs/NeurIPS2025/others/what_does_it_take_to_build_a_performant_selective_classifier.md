@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89b0017119fbc107
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/what_does_it_take_to_build_a_performant_selective_classifier/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/what_does_it_take_to_build_a_performant_selective_classifier/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Does It Take to Build a Performant Selective Classifier?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20242](https://arxiv.org/abs/2510.20242)  
 **Code**: Not available  
 **Area**: Reliable Machine Learning / Selective Classification
-**Keywords**: selective classification, confidence calibration, oracle bound, error decomposition, uncertainty estimation
+**Keywords**: selective classification, confidence calibration, oracle bound, error decomposition, uncertainty estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/what_does_it_take_to_build_a_performant_selective_classifier/](https://en.papernotes.org/NeurIPS2025/others/what_does_it_take_to_build_a_performant_selective_classifier/)  
 
 ## TL;DR
 

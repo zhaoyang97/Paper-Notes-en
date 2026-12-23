@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e71c780dea9934e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Does Alignment Enhance LLMs' Multilingual Capabilities? A Language Neurons Perspective
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2505.21505](https://arxiv.org/abs/2505.21505)  
 **Code**: [https://github.com/NJUNLP/Language-Neurons-Alignment](https://github.com/NJUNLP/Language-Neurons-Alignment)  
 **Area**: Multilingual Translation
-**Keywords**: multilingual LLM, language neurons, alignment mechanism, ternary classification, spontaneous alignment
+**Keywords**: multilingual LLM, language neurons, alignment mechanism, ternary classification, spontaneous alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/](https://en.papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/)  
 
 ## TL;DR
 This paper proposes a ternary neuron classification scheme (language-specific / language-related / universal) and decomposes multilingual LLM inference into a four-stage framework. It finds that multilingual alignment improves performance by increasing language-related neurons (while reducing language-specific ones), and further demonstrates a "spontaneous multilingual alignment" effect on untrained languages.

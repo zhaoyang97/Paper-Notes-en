@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfd1d52beba4fb10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_efficiency/associative_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_efficiency/associative_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Associative Transformer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2309.12862](https://arxiv.org/abs/2309.12862)  
 **Code**: None publicly available  
 **Area**: LLM Efficiency  
-**Keywords**: Transformer, explicit memory, Hopfield network, sparse representation, bottleneck attention
+**Keywords**: Transformer, explicit memory, Hopfield network, sparse representation, bottleneck attention  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_efficiency/associative_transformer/](https://en.papernotes.org/CVPR2025/llm_efficiency/associative_transformer/)  
 
 ## TL;DR
 The Associative Transformer (AiT) is proposed, which integrates a learnable explicit memory module and a Hopfield network for token reconstruction within the Transformer architecture, achieving classification and relational reasoning performance superior to ViT with fewer parameters.

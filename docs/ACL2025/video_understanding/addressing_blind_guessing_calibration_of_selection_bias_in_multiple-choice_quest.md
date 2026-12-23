@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0c3d63653a577e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_understanding/addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_understanding/addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Blind Guessing: Calibration of Selection Bias in Multiple-Choice Question Answering by Video Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.14248](https://arxiv.org/abs/2410.14248)  
 **Code**: [github.com/ologin/BOLD](https://github.com/ologin/BOLD)  
 **Area**: Video Understanding  
-**Keywords**: Selection Bias, Video Language Models, Multiple-Choice Questions, Debiasing Calibration, MCQA
+**Keywords**: Selection Bias, Video Language Models, Multiple-Choice Questions, Debiasing Calibration, MCQA  
+**Web**: [https://en.papernotes.org/ACL2025/video_understanding/addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest/](https://en.papernotes.org/ACL2025/video_understanding/addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest/)  
 
 ## TL;DR
 

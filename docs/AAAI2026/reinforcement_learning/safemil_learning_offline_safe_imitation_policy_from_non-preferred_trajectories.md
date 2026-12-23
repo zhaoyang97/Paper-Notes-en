@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5be809046b88792b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/safemil_learning_offline_safe_imitation_policy_from_non-preferred_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/safemil_learning_offline_safe_imitation_policy_from_non-preferred_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeMIL: Learning Offline Safe Imitation Policy from Non-Preferred Trajectories
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08136](https://arxiv.org/abs/2511.08136)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Offline safe imitation learning, multiple instance learning, constrained MDP, behavioral cloning, cost function learning
+**Keywords**: Offline safe imitation learning, multiple instance learning, constrained MDP, behavioral cloning, cost function learning  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/safemil_learning_offline_safe_imitation_policy_from_non-preferred_trajectories/](https://en.papernotes.org/AAAI2026/reinforcement_learning/safemil_learning_offline_safe_imitation_policy_from_non-preferred_trajectories/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2da5a565deafda51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/) for clean math rendering, diagrams, and cross-venue search.
+
 # iNews: A Multimodal Dataset for Modeling Personalized Affective Responses to News
 
 **Conference**: ACL 2025  
@@ -25,6 +28,7 @@ content_hash: 2da5a565deafda51
 **Affiliation**: University of Cambridge  
 **Area**: Multimodal / Affective Computing / Personalized Modeling  
 **Keywords**: Personalized Affective Response, News Perception, Multimodal Dataset, LLM Persona Prompting, VAD Affect Model, Annotator Profiles  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/](https://en.papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/)  
 
 ## TL;DR
 

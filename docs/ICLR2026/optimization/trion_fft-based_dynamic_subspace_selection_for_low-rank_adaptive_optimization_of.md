@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0853a0b537ea7c99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trion: FFT-based Dynamic Subspace Selection for Low-Rank Adaptive Optimization of LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TkHjRwbMNl](https://openreview.net/forum?id=TkHjRwbMNl)  
 **Code**: https://github.com/IST-DASLab/Trion  
 **Area**: LLM Efficiency / Optimizers / Memory-efficient Training  
-**Keywords**: Low-Rank Optimization, DCT, Dynamic Column Selection, Optimizer State Compression, FFT
+**Keywords**: Low-Rank Optimization, DCT, Dynamic Column Selection, Optimizer State Compression, FFT  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/](https://en.papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/)  
 
 ## TL;DR
 This paper uses a **fixed Discrete Cosine Transform (DCT) orthogonal matrix + dynamic column selection** to replace the expensive SVD/QR projections in low-rank optimizers such as GaLore and Dion. By storing only $r$ integer indices per layer instead of full projection matrices, the authors develop two optimizers, Trion and DCT-AdamW, achieving rank-independent runtime and up to a 25% reduction in memory without sacrificing accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4bde4e1a3267fcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/fastdraft_how_to_train_your_draft/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/fastdraft_how_to_train_your_draft/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastDraft: How to Train Your Draft
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.11055](https://arxiv.org/abs/2411.11055)  
 **Code**: None (Internal implementation by Intel Labs)  
 **Area**: Others  
-**Keywords**: speculative decoding, Draft Model, knowledge distillation, LLM Inference, Edge Deployment
+**Keywords**: speculative decoding, Draft Model, knowledge distillation, LLM Inference, Edge Deployment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/fastdraft_how_to_train_your_draft/](https://en.papernotes.org/ACL2025/llm_efficiency/fastdraft_how_to_train_your_draft/)  
 
 ## TL;DR
 

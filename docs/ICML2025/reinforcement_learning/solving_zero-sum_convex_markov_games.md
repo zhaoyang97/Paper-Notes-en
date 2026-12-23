@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43dde789fe3c3987
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Zero-Sum Convex Markov Games
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.16120](https://arxiv.org/abs/2506.16120)  
 **Code**: None  
 **Area**: Reinforcement Learning / Game Theory  
-**Keywords**: convex Markov games, Nash equilibrium, policy gradient, hidden convexity, nonconvex-pPL
+**Keywords**: convex Markov games, Nash equilibrium, policy gradient, hidden convexity, nonconvex-pPL  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games/](https://en.papernotes.org/ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games/)  
 
 ## TL;DR
 This work provides the first theoretical guarantee of global convergence to Nash equilibrium for independent policy gradient methods in two-player zero-sum convex Markov games (cMGs). By utilizing non-convex regularization, the problem is reduced to a nonconvex-pPL min-max optimization, and nested/alternate policy gradient algorithms are designed.

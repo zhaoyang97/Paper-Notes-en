@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8f7360e5f899c5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contact-Aware Refinement of Human Pose Pseudo-Ground Truth via Bioimpedance Sensing
 
 **Conference**: ICCV 2025
 **arXiv**: [2512.04862](https://arxiv.org/abs/2512.04862)  
 **Code**: [biotuch.is.tue.mpg.de](https://biotuch.is.tue.mpg.de)  
 **Area**: Human Understanding / 3D Human Pose Estimation
-**Keywords**: self-contact detection, bioimpedance sensing, 3D human pose, SMPL-X, multimodal fusion
+**Keywords**: self-contact detection, bioimpedance sensing, 3D human pose, SMPL-X, multimodal fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/](https://en.papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/)  
 
 ## TL;DR
 

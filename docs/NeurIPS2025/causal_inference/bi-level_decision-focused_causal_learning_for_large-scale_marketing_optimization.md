@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 44444bee629e4721
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/bi-level_decision-focused_causal_learning_for_large-scale_marketing_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/bi-level_decision-focused_causal_learning_for_large-scale_marketing_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bi-Level Decision-Focused Causal Learning for Large-Scale Marketing Optimization
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.19517](https://arxiv.org/abs/2510.19517)  
 **Code**: None (deployed at Meituan)  
 **Area**: Causal Inference / Operations Research Optimization  
-**Keywords**: decision-focused learning, causal inference, bilevel optimization, marketing, uplift modeling
+**Keywords**: decision-focused learning, causal inference, bilevel optimization, marketing, uplift modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/bi-level_decision-focused_causal_learning_for_large-scale_marketing_optimization/](https://en.papernotes.org/NeurIPS2025/causal_inference/bi-level_decision-focused_causal_learning_for_large-scale_marketing_optimization/)  
 
 ## TL;DR
 This paper proposes Bi-DFCL, a bilevel optimization framework that jointly leverages observational (OBS) data and randomized controlled trial (RCT) data to train marketing resource allocation models. The upper level trains a Bridge Network with unbiased decision loss on RCT data to dynamically correct the bias of the lower level trained on OBS data. The framework further introduces differentiable surrogate decision losses (PPL/PIFD) grounded in the primal problem and an implicit differentiation algorithm, addressing the predict-then-optimize inconsistency and the bias-variance dilemma of conventional two-stage methods. The system has been deployed at scale on Meituan.

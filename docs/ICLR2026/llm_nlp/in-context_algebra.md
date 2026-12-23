@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b99c972ca54c550f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/in-context_algebra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/in-context_algebra/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Algebra
 
 **Conference**: ICLR2026  
 **arXiv**: [2512.16902](https://arxiv.org/abs/2512.16902)  
 **Code**: [algebra.baulab.info](https://algebra.baulab.info)  
 **Area**: Other  
-**Keywords**: in-context learning, mechanistic interpretability, symbolic reasoning, finite groups, transformer mechanisms
+**Keywords**: in-context learning, mechanistic interpretability, symbolic reasoning, finite groups, transformer mechanisms  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/in-context_algebra/](https://en.papernotes.org/ICLR2026/llm_nlp/in-context_algebra/)  
 
 ## TL;DR
 

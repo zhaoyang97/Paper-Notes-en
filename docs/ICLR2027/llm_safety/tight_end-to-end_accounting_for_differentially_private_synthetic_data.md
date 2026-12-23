@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 9e791cfe257016d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tight End-to-End Accounting for Differentially Private Synthetic Data
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 9e791cfe257016d3
 **OpenReview**: [https://openreview.net/forum?id=XDED9vSNBq](https://openreview.net/forum?id=XDED9vSNBq)  
 **Code**: [https://github.com/google/dpsynth](https://github.com/google/dpsynth)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Privacy Accounting, Gaussian Differential Privacy, Privacy Loss Distribution, Synthetic Data
+**Keywords**: Differential Privacy, Privacy Accounting, Gaussian Differential Privacy, Privacy Loss Distribution, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/](https://en.papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/)  
 
 ## TL;DR
 This paper establishes tight $f$-DP, GDP, and PLD characterizations for bounded-range and preprocessing primitives, and builds AIM-GDP and MixCal on top of them to deliver tighter end-to-end privacy accounting, lower noise, attack-aware calibration, and tight auditing across discrete, end-to-end tabular, and multimodal synthetic data pipelines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 785757301d9b941e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_reasoning/videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_reasoning/videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoEspresso: A Large-Scale Chain-of-Thought Dataset for Fine-Grained Video Reasoning via Core Frame Selection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14794](https://arxiv.org/abs/2411.14794)  
 **Code**: [https://github.com/hshjerry/VideoEspresso](https://github.com/hshjerry/VideoEspresso)  
 **Area**: LLM Reasoning  
-**Keywords**: Video Chain-of-Thought, Core Frame Selection, Video QA, Multimodal Reasoning, Dataset
+**Keywords**: Video Chain-of-Thought, Core Frame Selection, Video QA, Multimodal Reasoning, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_reasoning/videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/](https://en.papernotes.org/CVPR2025/llm_reasoning/videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/)  
 
 ## TL;DR
 

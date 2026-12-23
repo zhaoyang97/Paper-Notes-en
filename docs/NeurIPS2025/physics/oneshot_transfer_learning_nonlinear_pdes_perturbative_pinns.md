@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad049a59a5b08820
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-Shot Transfer Learning for Nonlinear PDEs with Perturbative PINNs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.11137](https://arxiv.org/abs/2511.11137)  
 **Code**: None  
 **Area**: Scientific Computing
-**Keywords**: PINNs, perturbation theory, transfer learning, partial differential equations, closed-form solution
+**Keywords**: PINNs, perturbation theory, transfer learning, partial differential equations, closed-form solution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/](https://en.papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/)  
 
 ## TL;DR
 By combining perturbation theory with PINNs, this work decomposes nonlinear PDEs into a sequence of linear subproblems. After learning the latent space of the linear operator via a Multi-Head PINN, transfer to new PDE instances is achieved through a closed-form solution within 0.2 seconds, attaining errors on the order of $10^{-3}$.

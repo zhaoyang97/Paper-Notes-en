@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: e1f8f19e39779a0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniMERNet: A Universal Network for Real-World Mathematical Expression Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_UniMERNet_A_Universal_Network_for_Real-World_Mathematical_Expression_Recognition_CVPR_2026_paper.html)  
 **Area**: Mathematical Expression Recognition / Document OCR  
-**Keywords**: Formula Recognition, Raster-Scan Attention, Attention Decomposition, Million-scale Dataset, Visual Encoder
+**Keywords**: Formula Recognition, Raster-Scan Attention, Attention Decomposition, Million-scale Dataset, Visual Encoder  
+**Web**: [https://en.papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/](https://en.papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/)  
 
 ## TL;DR
 UniMERNet redefines the task of converting formula images to LaTeX: it constructs the UniMER-1M dataset covering four real-world scenarios and, based on the observation that "decoder attention naturally follows a raster-scan (horizontal then vertical) pattern," proposes Raster-Scan Attention. This decomposes 2D attention into two orthogonal 1D computations, reducing complexity from $O(NH^2W^2D)$ to $O(NHWD(H+W))$. With 313M parameters, it achieves ~10× VRAM savings and 5× speedup, while its CDM consistently outperforms Texify, GOT, and even 72B/78B multimodal large models across four real-world scenarios.

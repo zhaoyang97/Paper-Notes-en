@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d212406f081e1b76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/leia_latent_view-invariant_embeddings_for_implicit_3d_articulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/leia_latent_view-invariant_embeddings_for_implicit_3d_articulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEIA: Latent View-Invariant Embeddings for Implicit 3D Articulation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.06703](https://arxiv.org/abs/2409.06703)  
 **Code**: [Project Page](https://archana1998.github.io/leia/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: articulated objects, neural radiance fields, hypernetworks, implicit representation, state interpolation
+**Keywords**: articulated objects, neural radiance fields, hypernetworks, implicit representation, state interpolation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/leia_latent_view-invariant_embeddings_for_implicit_3d_articulation/](https://en.papernotes.org/ECCV2024/3d_reconstruction/leia_latent_view-invariant_embeddings_for_implicit_3d_articulation/)  
 
 ## TL;DR
 

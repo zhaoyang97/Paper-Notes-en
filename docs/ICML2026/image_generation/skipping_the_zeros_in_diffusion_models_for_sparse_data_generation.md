@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d37f31ce1b82d34d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skipping the Zeros in Diffusion Models for Sparse Data Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01817](https://arxiv.org/abs/2605.01817)  
 **Code**: <https://github.com/PhilSid/sparsity-exploiting-diffusion>  
 **Area**: Diffusion Models / Sparse Data Generation / Scientific Computing / Generative Modeling  
-**Keywords**: Sparse Diffusion, Latent Diffusion, Autoregressive Decoding, Single-cell Sequencing, Calorimeter Images
+**Keywords**: Sparse Diffusion, Latent Diffusion, Autoregressive Decoding, Single-cell Sequencing, Calorimeter Images  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/](https://en.papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/)  
 
 ## TL;DR
 SED transforms diffusion models from "full dense denoising across all dimensions" to "diffusion only on non-zero dimensions + autoregressive decoding of dimension-value pairs," making the computational cost nearly constant relative to the number of non-zeros instead of linear with dimension, while strictly preserving the semantic information of "explicit zeros" in scientific data.

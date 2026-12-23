@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f052e82bfb90bafb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/efficient_adversarial_attacks_on_high-dimensional_offline_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/efficient_adversarial_attacks_on_high-dimensional_offline_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Adversarial Attacks on High-dimensional Offline Bandits
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01658](https://arxiv.org/abs/2602.01658)  
 **Code**: [GitHub](https://github.com/hadi-hosseini/adversarial-attacks-offline-bandits)  
 **Area**: Image Generation  
-**Keywords**: Offline Multi-Arm Bandits, Adversarial Attacks, Reward Models, High-dimensional Data, Generative Model Evaluation
+**Keywords**: Offline Multi-Arm Bandits, Adversarial Attacks, Reward Models, High-dimensional Data, Generative Model Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/efficient_adversarial_attacks_on_high-dimensional_offline_bandits/](https://en.papernotes.org/ICLR2026/llm_safety/efficient_adversarial_attacks_on_high-dimensional_offline_bandits/)  
 
 ## TL;DR
 

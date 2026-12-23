@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c790da4592a96d96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoundPose: Unseen Object Pose Estimation with Foundation Features
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.18809](https://arxiv.org/abs/2311.18809)  
 **Code**: Yes (evinpinar.github.io/foundpose)  
 **Area**: Human Understanding / Object Pose Estimation  
-**Keywords**: 6D Pose Estimation, DINOv2, Foundation Models, Training-free, Template Matching
+**Keywords**: 6D Pose Estimation, DINOv2, Foundation Models, Training-free, Template Matching  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/](https://en.papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)  
 
 ## TL;DR
 

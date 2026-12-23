@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94ae98e5aad7ab04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/topology-aware_layer_pruning_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/topology-aware_layer_pruning_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology-Aware Layer Pruning for Large Vision-Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16502](https://arxiv.org/abs/2604.16502)  
 **Code**: [GitHub](https://github.com/zpc456/TopoVLM)  
 **Area**: Multimodal VLM / Model Compression  
-**Keywords**: Layer Pruning, Topological Data Analysis, Persistent Homology, Vision-Language Models, Model Compression
+**Keywords**: Layer Pruning, Topological Data Analysis, Persistent Homology, Vision-Language Models, Model Compression  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/topology-aware_layer_pruning_for_large_vision-language_models/](https://en.papernotes.org/ACL2026/multimodal_vlm/topology-aware_layer_pruning_for_large_vision-language_models/)  
 
 ## TL;DR
 

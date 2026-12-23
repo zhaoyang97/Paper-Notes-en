@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d76ba13ee744bf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/label_what_matters_modality-balanced_and_difficulty-aware_multimodal_active_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/label_what_matters_modality-balanced_and_difficulty-aware_multimodal_active_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Label What Matters: Modality-Balanced and Difficulty-Aware Multimodal Active Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Label_What_Matters_Modality-Balanced_and_Difficulty-Aware_Multimodal_Active_Learning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Active Learning  
-**Keywords**: Multimodal Active Learning, Modality Balance, Reinforcement Learning Sampling, Evidential Fusion, Difficulty-Awareness
+**Keywords**: Multimodal Active Learning, Modality Balance, Reinforcement Learning Sampling, Evidential Fusion, Difficulty-Awareness  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/label_what_matters_modality-balanced_and_difficulty-aware_multimodal_active_lear/](https://en.papernotes.org/CVPR2026/multimodal_vlm/label_what_matters_modality-balanced_and_difficulty-aware_multimodal_active_lear/)  
 
 ## TL;DR
 Addressing the issue in multimodal active learning where selection rules are fixed at the fusion stage and remain insensitive to dynamic shifts in modality value and sample difficulty, this paper proposes RL-MBA. By modeling each batch selection round as a Markov Decision Process (MDP), RL-MBA employs a reinforcement learning policy to adaptively rebalance modality contributions (AMCB) and target "informative hard samples" based on evidential uncertainty (EFDA). This simultaneously improves both classification accuracy and modal fairness under a lower annotation budget on Food101, KineticsSound, and VGGSound.

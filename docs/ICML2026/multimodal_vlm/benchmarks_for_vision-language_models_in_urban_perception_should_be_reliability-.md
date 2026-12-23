@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a98e616708b1e4d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarks for Vision-Language Models in Urban Perception Should Be Reliability-Aware and Negotiated
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: a98e616708b1e4d0
 **Code**: None  
 **Area**: Multimodal VLM  
 **Keywords**: VLM Evaluation, Urban Perception, Annotator Reliability, Benchmark Negotiation, Street-view Imagery  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/](https://en.papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/)  
 
 ## TL;DR
 This paper proposes that VLM urban perception benchmarks should possess two key attributes: "reliability-aware" and "negotiated." By utilizing a benchmark comprising 100 Montreal street-view images, 12 community annotators, and 30 measurement dimensions, it reveals that model alignment is positively correlated with annotator consistency and that models exhibit systematic distributional biases compared to humans in subjective evaluation dimensions.

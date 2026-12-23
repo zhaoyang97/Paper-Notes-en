@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96c5d8d037e3ce3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Availability-aware Sensor Fusion via Unified Canonical Space
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.07029](https://arxiv.org/abs/2503.07029)  
 **Code**: [https://github.com/kaist-avelab/k-radar](https://github.com/kaist-avelab/k-radar)  
 **Area**: Autonomous Driving / Sensor Fusion
-**Keywords**: Multi-sensor fusion, sensor degradation robustness, unified canonical space, 4D Radar, CASAP
+**Keywords**: Multi-sensor fusion, sensor degradation robustness, unified canonical space, 4D Radar, CASAP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/)  
 
 ## TL;DR
 This paper proposes ASF (Availability-aware Sensor Fusion), which maps Camera/LiDAR/4D Radar features into a shared space via Unified Canonical Projection (UCP), applies cross-sensor along-patch cross-attention (CASAP, complexity $O(N_qN_s)$ vs. $O(N_qN_sN_p)$) to automatically adapt to available sensors, and employs a Sensor Combination Loss (SCL) covering all 7 sensor subsets. ASF achieves AP_3D of 73.6% on K-Radar (surpassing SOTA by 20.1%), with only a 1.7% performance drop under sensor failure.

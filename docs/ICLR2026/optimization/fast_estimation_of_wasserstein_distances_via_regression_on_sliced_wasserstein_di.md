@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff0bbc0da56c3f19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Estimation of Wasserstein Distances via Regression on Sliced Wasserstein Distances
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.20508](https://arxiv.org/abs/2509.20508)  
 **Code**: [Available](https://github.com/hainn2803/Regression-Wasserstein)  
 **Area**: Optimization  
-**Keywords**: Wasserstein Distance, Sliced Wasserstein, Optimal Transport, Linear Regression, Point Cloud Classification
+**Keywords**: Wasserstein Distance, Sliced Wasserstein, Optimal Transport, Linear Regression, Point Cloud Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di/](https://en.papernotes.org/ICLR2026/optimization/fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di/)  
 
 ## TL;DR
 

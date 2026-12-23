@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dd4592f86dce6899
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Hot Mess of AI: How Does Misalignment Scale With Model Intelligence and Task Complexity?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.23045](https://arxiv.org/abs/2601.23045)  
 **Code**: Yes  
 **Area**: Others / AI Safety  
-**Keywords**: Bias-variance decomposition, AI incoherence, reasoning length, model scale, AI alignment
+**Keywords**: Bias-variance decomposition, AI incoherence, reasoning length, model scale, AI alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/](https://en.papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/)  
 
 ## TL;DR
 By decomposing AI model errors into bias (systematic misalignment) and variance (incoherent behavior), this study finds that: longer reasoning leads to higher incoherence; larger models become more incoherent on difficult tasks. This suggests that future super-intelligent AI is more likely to manifest "industrial accident" style unpredictable failures rather than consistently pursuing incorrect goals.

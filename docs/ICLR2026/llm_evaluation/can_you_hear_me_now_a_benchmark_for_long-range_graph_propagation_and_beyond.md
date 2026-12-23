@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d319af19386913f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can You Hear Me Now? A Benchmark for Long-Range Graph Propagation and Beyond
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.17762](https://arxiv.org/abs/2512.17762)  
 **Code**: [GitHub](https://github.com/Graph-ECHO-Benchmark/ECHO)  
 **Area**: LLM Evaluation  
-**Keywords**: long-range propagation, graph benchmark, over-squashing, graph transformers, molecular property prediction
+**Keywords**: long-range propagation, graph benchmark, over-squashing, graph transformers, molecular property prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond/](https://en.papernotes.org/ICLR2026/llm_evaluation/can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond/)  
 
 ## TL;DR
 

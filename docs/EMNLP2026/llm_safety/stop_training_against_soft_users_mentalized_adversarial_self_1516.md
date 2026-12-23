@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 2353b5e3520de2e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Training Against Soft Users: Mentalized Adversarial Self-Play for Proactive Dialogue
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1516/)  
 **Code**: [https://github.com/Tecitomous/MASP-Proactive-Dialogue](https://github.com/Tecitomous/MASP-Proactive-Dialogue)  
 **Area**: LLM Safety  
-**Keywords**: Proactive Dialogue, Mentalized Adversarial Self-Play, Soft User Bias, Belief-Desire-Intention (BDI), Rationality-Constrained Success Rate (RCSR)
+**Keywords**: Proactive Dialogue, Mentalized Adversarial Self-Play, Soft User Bias, Belief-Desire-Intention (BDI), Rationality-Constrained Success Rate (RCSR)  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/](https://en.papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/)  
 
 ## TL;DR
 Proposes MASP, formulating proactive dialogue as a partially observable game over a BDI latent mental state space. By decoupling reward-side frozen teacher mentalization from policy-side student estimation, introducing user-relative progress rewards, and optimizing both agents via rationality-constrained alternating GRPO self-play, MASP eliminates soft user bias and drastically improves task success against resistant, realistic users.

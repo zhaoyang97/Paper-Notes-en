@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 412dd34004b1fceb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/few-step_diffusion_sampling_through_instance-aware_discretizations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/few-step_diffusion_sampling_through_instance-aware_discretizations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Step Diffusion Sampling Through Instance-Aware Discretizations
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 412dd34004b1fceb
 **Code**: Not released  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Diffusion acceleration, Time-step discretization, Instance-adaptive, Few-step sampling, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/few-step_diffusion_sampling_through_instance-aware_discretizations/](https://en.papernotes.org/CVPR2026/image_generation/few-step_diffusion_sampling_through_instance-aware_discretizations/)  
 
 ## TL;DR
 Addressing the sub-optimal issue of "sharing a single set of time-step discretizations for all samples" in diffusion/Flow Matching sampling, this paper proposes INDIS: training a lightweight network $\phi(\mathbf{x}_T, \mathbf{c})$ to generate instance-specific discretizations for each initial noise and condition. With nearly zero inference overhead, it significantly reduces FID for 3~7 step sampling (e.g., CIFAR10 NFE=3 FID drops from 16.5 to 9.3).

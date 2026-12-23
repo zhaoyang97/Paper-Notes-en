@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e1d82ce37f4d01a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/sdgocc_semantic_and_depth-guided_birds-eye_view_transformation_for_3d_multimodal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/sdgocc_semantic_and_depth-guided_birds-eye_view_transformation_for_3d_multimodal/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDGOcc: Semantic and Depth-Guided BEV Transformation for 3D Multimodal Occupancy Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.17083](https://arxiv.org/abs/2507.17083)  
 **Code**: [https://github.com/DzpLab/SDGOCC](https://github.com/DzpLab/SDGOCC)  
 **Area**: Autonomous Driving / 3D Occupancy Prediction  
-**Keywords**: 3D Occupancy Prediction, Multimodal Fusion, BEV Transformation, Knowledge Distillation, LiDAR-Camera Fusion
+**Keywords**: 3D Occupancy Prediction, Multimodal Fusion, BEV Transformation, Knowledge Distillation, LiDAR-Camera Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/sdgocc_semantic_and_depth-guided_birds-eye_view_transformation_for_3d_multimodal/](https://en.papernotes.org/CVPR2025/autonomous_driving/sdgocc_semantic_and_depth-guided_birds-eye_view_transformation_for_3d_multimodal/)  
 
 ## TL;DR
 

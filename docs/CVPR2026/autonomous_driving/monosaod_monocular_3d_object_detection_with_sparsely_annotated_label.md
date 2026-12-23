@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7271d3db6fb59d5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/monosaod_monocular_3d_object_detection_with_sparsely_annotated_label/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/monosaod_monocular_3d_object_detection_with_sparsely_annotated_label/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonoSAOD: Monocular 3D Object Detection with Sparsely Annotated Label
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01646](https://arxiv.org/abs/2604.01646)  
 **Code**: [https://github.com/VisualAIKHU/MonoSAOD](https://github.com/VisualAIKHU/MonoSAOD)  
 **Area**: Autonomous Driving  
-**Keywords**: Monocular 3D Detection, Sparse Annotation, Data Augmentation, Pseudo-labeling, Prototype Filtering
+**Keywords**: Monocular 3D Detection, Sparse Annotation, Data Augmentation, Pseudo-labeling, Prototype Filtering  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/monosaod_monocular_3d_object_detection_with_sparsely_annotated_label/](https://en.papernotes.org/CVPR2026/autonomous_driving/monosaod_monocular_3d_object_detection_with_sparsely_annotated_label/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 099ce41c42a644d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/self-supervised_learning_of_hybrid_part-aware_3d_representations_of_2d_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/self-supervised_learning_of_hybrid_part-aware_3d_representations_of_2d_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-supervised Learning of Hybrid Part-aware 3D Representations of 2D Gaussians and Superquadrics
 
 **Conference**: ICCV 2025
 **arXiv**: [2408.10789](https://arxiv.org/abs/2408.10789)  
 **Code**: [zhirui-gao/PartGS](https://zhirui-gao.github.io/PartGS)  
 **Area**: Robotics
-**Keywords**: Part-aware reconstruction, 2D Gaussian splatting, superquadrics, self-supervised, shape decomposition
+**Keywords**: Part-aware reconstruction, 2D Gaussian splatting, superquadrics, self-supervised, shape decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/self-supervised_learning_of_hybrid_part-aware_3d_representations_of_2d_gaussians/](https://en.papernotes.org/ICCV2025/robotics/self-supervised_learning_of_hybrid_part-aware_3d_representations_of_2d_gaussians/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: 02b995e0abc8c325
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=bp0HEA9om7](https://openreview.net/forum?id=bp0HEA9om7)  
 **Code**: [https://github.com/VirtualLUOUCAS/Chronicles-OCR](https://github.com/VirtualLUOUCAS/Chronicles-OCR)  
 **Area**: LLM Evaluation  
-**Keywords**: Historical OCR, VLLM Evaluation, Chinese Character Evolution, Stage-Adaptive Annotation, Digital Humanities
+**Keywords**: Historical OCR, VLLM Evaluation, Chinese Character Evolution, Stage-Adaptive Annotation, Digital Humanities  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/](https://en.papernotes.org/ICLR2027/llm_evaluation/chronicles-ocr_a_cross-temporal_perception_benchmark_for_the_evolutionary_trajec/)  
 
 ## TL;DR
 This paper introduces Chronicles-OCR, the first unified 2,800-image benchmark spanning the complete evolutionary trajectory of the "Seven Chinese Scripts," pairing a stage-adaptive annotation paradigm with four decoupled tasks to expose systematic VLLM bottlenecks in archaic grounding, character decipherment, and fine-grained stroke perception.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a79d2ae75a74f4a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology Matters in RTL Circuit Representation Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bn6bD7TowO](https://openreview.net/forum?id=bn6bD7TowO)  
 **Code**: https://github.com/BUPT-GAMMA/TopoRTL.git  
 **Area**: Graph Representation Learning / EDA Chip Design  
-**Keywords**: RTL Representation Learning, Circuit Topology, Multi-modal Alignment, Positional Encoding, PPA Prediction
+**Keywords**: RTL Representation Learning, Circuit Topology, Multi-modal Alignment, Positional Encoding, PPA Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/](https://en.papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/)  
 
 ## TL;DR
 Addressing the issue where existing RTL representation learning treats Verilog as ordinary code and ignores hardware topology, TopoRTL decomposes circuits into register cones and constructs a "Graph + Text Summary" dual-modality. By injecting three topology-aware positional encodings into the attention mechanism and employing topology-guided cross-modal alignment, it surpasses 7B-parameter Large Language Models in PPA prediction and circuit retrieval tasks with only 29M parameters.

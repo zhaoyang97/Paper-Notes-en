@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 0575cecbc7b52cce
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROMA: LLM System for Real-World Object-Centric Multi-Sensory Active Perception
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ha1E1bva10](https://openreview.net/forum?id=ha1E1bva10)  
 **Code**: [https://github.com/GeWu-Lab/ROMA](https://github.com/GeWu-Lab/ROMA)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: active perception, multi-sensory fusion, embodied AI, physical interaction, multimodal LLM
+**Keywords**: active perception, multi-sensory fusion, embodied AI, physical interaction, multimodal LLM  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/](https://en.papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/)  
 
 ## TL;DR
 This paper introduces ROMA, an LLM-based system for real-world object-centric multi-sensory active perception, together with the ROMI-2K dataset (~2,000 objects, 6 atomic interactions) and ROMA Bench, enabling a 7B model (ROMA-7B) to achieve 72.9% overall accuracy offline (surpassing GPT-6 Astra's 72.3%) and 64.7% on real-world multi-chain tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 824a376fa7008516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/mordal_automated_pretrained_model_selection_for_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/mordal_automated_pretrained_model_selection_for_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mordal: Automated Pretrained Model Selection for Vision Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 824a376fa7008516
 **Code**: [https://github.com/SymbioticLab/Mordal](https://github.com/SymbioticLab/Mordal)  
 **Area**: Multimodal / Vision-Language Models / Model Selection / AutoML  
 **Keywords**: VLM, Pretrained Model Selection, CKA Representation Similarity, Early Stopping, Scaling Law Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/mordal_automated_pretrained_model_selection_for_vision_language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/mordal_automated_pretrained_model_selection_for_vision_language_models/)  
 
 ## TL;DR
 Mordal automates the process of selecting the optimal vision encoder and LLM for a VLM. It employs representation similarity clustering to reduce candidate volume and combines early stopping with scaling law prediction to minimize individual evaluation costs. It identifies optimal combinations with 8.9–11.6× less GPU time than grid search.

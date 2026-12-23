@@ -12,13 +12,17 @@ tags:
   - "Sturm-Liouville Theory"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Does LeJEPA Learn a World Model?
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.26379](https://arxiv.org/abs/2605.26379)  
 **OpenReview**: [https://openreview.net/forum?id=UmYyYHEj9P](https://openreview.net/forum?id=UmYyYHEj9P)  
 **Area**: Learning Theory  
-**Keywords**: Joint-Embedding Predictive Architecture (JEPA), World Models, Linear Identifiability, Hermite Polynomials, Sturm-Liouville Theory
+**Keywords**: Joint-Embedding Predictive Architecture (JEPA), World Models, Linear Identifiability, Hermite Polynomials, Sturm-Liouville Theory  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/](https://en.papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/)  
 
 ## TL;DR
 This paper theoretically proves that LeJEPA (alignment loss combined with isotropic Gaussian regularization) linearly recovers the ground-truth latent variables from nonlinear observations, and rigorously establishes that the Gaussian is the unique latent distribution that guarantees linear identifiability.

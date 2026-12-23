@@ -15,13 +15,17 @@ tags:
 - Benchmark Manipulation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/a_unified_perturbation_framework_for_analyzing_leaderboard_stability_and_manipul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/a_unified_perturbation_framework_for_analyzing_leaderboard_stability_and_manipul/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Perturbation Framework for Analyzing Leaderboard Stability and Manipulation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.15761](https://arxiv.org/abs/2605.15761)  
 **OpenReview**: [https://openreview.net/forum?id=uUAHsLfCCm](https://openreview.net/forum?id=uUAHsLfCCm)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, Bradley-Terry Model, Influence Functions, Leaderboard Robustness, Benchmark Manipulation
+**Keywords**: LLM Evaluation, Bradley-Terry Model, Influence Functions, Leaderboard Robustness, Benchmark Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/a_unified_perturbation_framework_for_analyzing_leaderboard_stability_and_manipul/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/a_unified_perturbation_framework_for_analyzing_leaderboard_stability_and_manipul/)  
 
 ## TL;DR
 A unified influence-based perturbation framework for Bradley-Terry leaderboards formalizes match additions, drops, flips, and player removals with one-step Newton corrections, enabling quantitative stability audits and targeted manipulation across Top-$k$ ranks, Kendall's $\tau$, and confidence intervals.

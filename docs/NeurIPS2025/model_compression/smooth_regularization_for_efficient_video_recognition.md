@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39a1f81a2c19e870
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/smooth_regularization_for_efficient_video_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/smooth_regularization_for_efficient_video_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smooth Regularization for Efficient Video Recognition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20928](https://arxiv.org/abs/2511.20928)  
 **Code**: [GitHub](https://github.com/cmusatyalab/grw-smoothing)  
 **Area**: Model Compression
-**Keywords**: Video Recognition, Smooth Regularization, Gaussian Random Walk, Lightweight Models, Temporal Inductive Bias
+**Keywords**: Video Recognition, Smooth Regularization, Gaussian Random Walk, Lightweight Models, Temporal Inductive Bias  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/smooth_regularization_for_efficient_video_recognition/](https://en.papernotes.org/NeurIPS2025/model_compression/smooth_regularization_for_efficient_video_recognition/)  
 
 ## TL;DR
 

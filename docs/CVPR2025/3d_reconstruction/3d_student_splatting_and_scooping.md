@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4facf61afa241288
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_student_splatting_and_scooping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_student_splatting_and_scooping/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Student Splatting and Scooping (SSS)
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 4facf61afa241288
 **Code**: [https://github.com/realcrane/3D-student-splating-and-scooping](https://github.com/realcrane/3D-student-splating-and-scooping)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Student-t Distribution, Negative Components, Scooping, SGHMC, Parameter Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_student_splatting_and_scooping/](https://en.papernotes.org/CVPR2025/3d_reconstruction/3d_student_splatting_and_scooping/)  
 
 ## TL;DR
 This work proposes SSS (Student Splatting and Scooping), advancing the 3DGS paradigm with three unprecedented innovations: (1) replacing Gaussian distributions with **Student-t distributions** as mixture components (with learnable tail thickness that varies continuously from Cauchy to Gaussian); (2) introducing **negative density components** (scooping by subtracting color) to extend the formulation to non-monotonic mixture models; (3) employing **SGHMC sampling** instead of SGD to decouple parameter optimization. SSS achieves state-of-the-art results in 6 out of 9 metrics across Mip-NeRF360, T&T, and Deep Blending, demonstrating extreme parameter efficiency by matching or exceeding 3DGS using **only 18%** of the component count.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 404b2033d5d2ca36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recover Cell Tensor: Diffusion-Equivalent Tensor Completion for Fluorescence Microscopy Imaging
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AzZB0BaeT4](https://openreview.net/forum?id=AzZB0BaeT4)  
 **Code**: None  
 **Area**: Image Restoration / Fluorescence Microscopy / Tensor Completion / Diffusion Models  
-**Keywords**: Fluorescence microscopic imaging, tensor completion, Tucker decomposition, conditional diffusion, low-rank prior
+**Keywords**: Fluorescence microscopic imaging, tensor completion, Tucker decomposition, conditional diffusion, low-rank prior  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/](https://en.papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/)  
 
 ## TL;DR
 This paper reframes the restoration of 3D fluorescence microscopy (FM) live-cell imaging from an "inverse problem deblurring" perspective to a "tensor completion" perspective. By treating equidistant sparse sampling along the Z-axis as uniform random sampling for low-rank tensor completion, the authors derive a lower bound for the number of observations required for exact recovery. They further prove that the iterative process of solving this completion problem using Tucker decomposition and ADMM is mathematically equivalent to a reverse trajectory of conditional diffusion. This allows for denoised, geometrically coherent 3D cellular reconstruction without training a score network, achieving state-of-the-art performance in PSNR, SSIM, and LPIPS across SR-CACO-2 and three real-world live C. elegans datasets.

@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 050e8f4a5bfbd9e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revenue Maximization under Sequential Price Competition via the Estimation of s-Concave Demand Functions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrdXjkCWze](https://openreview.net/forum?id=rrdXjkCWze)  
 **Area**: Learning Theory / Dynamic Pricing / Online Learning  
-**Keywords**: Sequential Price Competition, Nash Equilibrium, Shape-Constrained Estimation, s-concavity, Regret Bound
+**Keywords**: Sequential Price Competition, Nash Equilibrium, Shape-Constrained Estimation, s-concavity, Regret Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/](https://en.papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/)  
 
 ## TL;DR
 This paper investigates the competition among multiple sellers repeatedly setting prices over $T$ periods. By employing a "semi-parametric least squares + shape constraint" approach to estimate each seller's unknown non-linear demand function, the authors propose the SPE-BR strategy. They prove that prices converge to the Nash Equilibrium at a rate of $\tilde O(N^{3/4}T^{-1/7})$ with an individual regret of $\tilde O(N^{3/2}T^{5/7})$, while unifying the existence of equilibrium under the shape constraint of s-concavity.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3c4f8eab0534030
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/when_bigger_isn39t_better_a_comprehensive_fairness_evaluation_of_political_bias_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/when_bigger_isn39t_better_a_comprehensive_fairness_evaluation_of_political_bias_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Bigger Isn't Better: A Comprehensive Fairness Evaluation of Political Bias in Multi-News Summarisation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21309](https://arxiv.org/abs/2604.21309)  
 **Code**: [https://github.com/nii-yamagishilab-visitors/fair_multi_news_summ](https://github.com/nii-yamagishilab-visitors/fair_multi_news_summ)  
 **Area**: AI Fairness / News Summarization  
-**Keywords**: Political Bias, Multi-document Summarization, Fairness Evaluation, Debiasing Methods, Model Scaling
+**Keywords**: Political Bias, Multi-document Summarization, Fairness Evaluation, Debiasing Methods, Model Scaling  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/when_bigger_isn39t_better_a_comprehensive_fairness_evaluation_of_political_bias_/](https://en.papernotes.org/ACL2026/social_computing/when_bigger_isn39t_better_a_comprehensive_fairness_evaluation_of_political_bias_/)  
 
 ## TL;DR
 

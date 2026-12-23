@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5072bc6d7f2760be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MINERVA-Cultural: A Benchmark for Cultural and Multilingual Long Video Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.10649](https://arxiv.org/abs/2601.10649)  
 **Code**: To be released  
 **Area**: Video Understanding / Multicultural Benchmark  
-**Keywords**: Video Question Answering, Multicultural Understanding, Multilingual Reasoning, Long Video, Evidence Graph Error Analysis
+**Keywords**: Video Question Answering, Multicultural Understanding, Multilingual Reasoning, Long Video, Evidence Graph Error Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/)  
 
 ## TL;DR
 

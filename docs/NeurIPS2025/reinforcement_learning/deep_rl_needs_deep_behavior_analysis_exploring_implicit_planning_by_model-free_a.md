@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 373579aa9888ff51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/deep_rl_needs_deep_behavior_analysis_exploring_implicit_planning_by_model-free_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/deep_rl_needs_deep_behavior_analysis_exploring_implicit_planning_by_model-free_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep RL Needs Deep Behavior Analysis: Exploring Implicit Planning by Model-Free Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06981](https://arxiv.org/abs/2506.06981)  
 **Code**: [GitHub](https://github.com/RileySE/Craftax-Foraging/tree/foraging)  
 **Area**: Reinforcement Learning
-**Keywords**: behavior analysis, neural dynamics, implicit planning, foraging environment, interpretability
+**Keywords**: behavior analysis, neural dynamics, implicit planning, foraging environment, interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/deep_rl_needs_deep_behavior_analysis_exploring_implicit_planning_by_model-free_a/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/deep_rl_needs_deep_behavior_analysis_exploring_implicit_planning_by_model-free_a/)  
 
 ## TL;DR
 

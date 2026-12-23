@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7378b3a4e9c5ff6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/towards_benchmarking_foundation_models_for_tabular_data_with_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/towards_benchmarking_foundation_models_for_tabular_data_with_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Benchmarking Foundation Models for Tabular Data With Text
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.07829](https://arxiv.org/abs/2507.07829)  
 **Code**: TextTabBench repository (open source)  
 **Area**: Self-Supervised Learning  
-**Keywords**: tabular data, text features, foundation model, benchmark, TabPFNv2, embedding
+**Keywords**: tabular data, text features, foundation model, benchmark, TabPFNv2, embedding  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/towards_benchmarking_foundation_models_for_tabular_data_with_text/](https://en.papernotes.org/ICML2025/self_supervised/towards_benchmarking_foundation_models_for_tabular_data_with_text/)  
 
 ## TL;DR
 

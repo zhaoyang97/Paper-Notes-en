@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ed8c47869105ef6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Causal Marriage between VLM and IRM from Understanding to Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_A_Causal_Marriage_between_VLM_and_IRM_from_Understanding_to_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Invariant Risk Minimization (IRM), Causal Representation, OOD Generalization, Process-based Reward Reinforcement Learning
+**Keywords**: CLIP, Invariant Risk Minimization (IRM), Causal Representation, OOD Generalization, Process-based Reward Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/)  
 
 ## TL;DR
 Starting from token-level causal representations, this paper proves that a "vocabulary-constrained InfoNCE" is formally equivalent to the invariance principle of IRM. Based on this, it proposes CLIP-IRM, a mid-training paradigm that enhances OOD understanding without architectural changes, and transfers the OOD guarantees of IRM to multimodal reasoning by using its invariant alignment score as a process-level reward for GRPO.

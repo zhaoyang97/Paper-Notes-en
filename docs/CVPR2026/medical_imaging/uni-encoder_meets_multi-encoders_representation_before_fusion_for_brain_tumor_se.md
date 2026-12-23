@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1714966b77813ad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-Encoder Meets Multi-Encoders: Representation Before Fusion for Brain Tumor Segmentation with Missing Modalities
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.22177](https://arxiv.org/abs/2604.22177)  
 **Code**: https://github.com/Hooorace-S/UniME (Available)  
 **Area**: Medical Imaging  
-**Keywords**: Brain Tumor Segmentation, Missing Modality, Masked Self-Supervision, ViT-CNN Heterogeneity, Representation Before Fusion
+**Keywords**: Brain Tumor Segmentation, Missing Modality, Masked Self-Supervision, ViT-CNN Heterogeneity, Representation Before Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/](https://en.papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/)  
 
 ## TL;DR
 UniME addresses brain tumor segmentation with missing modalities using a two-stage heterogeneous "representation before fusion" design. Phase 1 employs a single ViT Uni-Encoder for masked self-supervised pre-training to learn robust unified representations against missing data. Phase 2 integrates multiple modality-specific CNN Multi-Encoders in parallel to recover high-resolution details. On BraTS 2023/2024, the average DSC across various missing modality combinations outperforms the Prev. SOTA (with an ET gain of 2.4%~2.9%).

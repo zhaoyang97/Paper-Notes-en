@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7a31158efe126ba7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Storytelling Animations: Joint Synthesis of Human and Camera Motions
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7a31158efe126ba7
 **Code**: None  
 **Area**: Human Understanding / Motion Generation  
 **Keywords**: Character Motion Generation, Virtual Cinematography, Joint Diffusion Model, Interaction Modeling, Toric Space  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/](https://en.papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/)  
 
 ## TL;DR
 This paper proposes the first framework to jointly generate "3D motions of two interacting characters" and "camera motion" in a unified diffusion model. Applying a three-branch parallel backbone and three pairwise interaction modules, the framework explicitly models character-character and character-camera mutual influences. A combined dataset of 7,228 character-camera sequences, comprising real movie clips and synthetic data, is constructed. The proposed approach outperforms specialized methods across all three dimensions: character motion, camera motion, and their coordination.

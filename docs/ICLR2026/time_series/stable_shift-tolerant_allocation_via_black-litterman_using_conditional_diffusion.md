@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 46ce9e60f5e61633
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # STABLE: Shift-Tolerant Allocation via Black–Litterman Using Conditional Diffusion Estimates
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VltZQpfarw](https://openreview.net/forum?id=VltZQpfarw)  
 **Area**: Time Series / Financial AI / Diffusion Models  
-**Keywords**: Portfolio Allocation, Conditional Diffusion, Black–Litterman, Market Regime, Risk Diversification
+**Keywords**: Portfolio Allocation, Conditional Diffusion, Black–Litterman, Market Regime, Risk Diversification  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/](https://en.papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/)  
 
 ## TL;DR
 STABLE utilizes conditional diffusion models to generate "regime-aware" individual stock return distributions, which are then injected as investor views into Black–Litterman mean-variance optimization. This approach improves the Sharpe ratio by up to 122.9% across four regional equity markets while simultaneously reducing drawdowns and volatility.

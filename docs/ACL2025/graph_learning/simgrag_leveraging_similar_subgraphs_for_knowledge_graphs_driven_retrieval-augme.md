@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe1c5aa49e168d78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/simgrag_leveraging_similar_subgraphs_for_knowledge_graphs_driven_retrieval-augme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/simgrag_leveraging_similar_subgraphs_for_knowledge_graphs_driven_retrieval-augme/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.15272](https://arxiv.org/abs/2412.15272)  
 **Code**: [https://github.com/YZ-Cai/SimGRAG](https://github.com/YZ-Cai/SimGRAG)  
 **Area**: Graph Learning  
-**Keywords**: Knowledge Graph Question Answering, Retrieval-Augmented Generation, Graph Semantic Distance, Subgraph Isomorphism Retrieval, Fact Verification
+**Keywords**: Knowledge Graph Question Answering, Retrieval-Augmented Generation, Graph Semantic Distance, Subgraph Isomorphism Retrieval, Fact Verification  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/simgrag_leveraging_similar_subgraphs_for_knowledge_graphs_driven_retrieval-augme/](https://en.papernotes.org/ACL2025/graph_learning/simgrag_leveraging_similar_subgraphs_for_knowledge_graphs_driven_retrieval-augme/)  
 
 ## TL;DR
 

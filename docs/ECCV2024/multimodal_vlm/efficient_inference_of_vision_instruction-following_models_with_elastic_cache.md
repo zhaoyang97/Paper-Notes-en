@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 707950a221b9a7cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Inference of Vision Instruction-Following Models with Elastic Cache
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.18121](https://arxiv.org/abs/2407.18121)  
 **Code**: [GitHub](https://github.com/liuzuyan/ElasticCache)  
 **Area**: Multimodal VLM  
-**Keywords**: KV Cache Management, Multimodal Large Language Models, Inference Acceleration, Cache Merging, Instruction Following
+**Keywords**: KV Cache Management, Multimodal Large Language Models, Inference Acceleration, Cache Merging, Instruction Following  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/](https://en.papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/)  
 
 ## TL;DR
 

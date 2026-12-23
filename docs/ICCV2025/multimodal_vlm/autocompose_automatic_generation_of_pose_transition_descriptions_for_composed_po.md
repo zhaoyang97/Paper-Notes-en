@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2e7dd7b834edd0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoComPose: Automatic Generation of Pose Transition Descriptions for Composed Pose Retrieval Using Multimodal LLMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.22884](https://arxiv.org/abs/2503.22884)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Composed Pose Retrieval, MLLM, Pose Transition, Cyclic Consistency, Data Annotation
+**Keywords**: Composed Pose Retrieval, MLLM, Pose Transition, Cyclic Consistency, Data Annotation  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/](https://en.papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/)  
 
 ## TL;DR
 This paper proposes AutoComPose, the first framework leveraging multimodal large language models (MLLMs) to automatically generate human pose transition descriptions. Through body-part-level description generation, diversification augmentation, and a cyclic consistency loss, AutoComPose achieves superior composed pose retrieval performance while eliminating the need for costly manual annotation.

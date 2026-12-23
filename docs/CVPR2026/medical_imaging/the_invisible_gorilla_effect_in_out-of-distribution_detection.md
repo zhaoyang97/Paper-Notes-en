@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e29070871172519
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Invisible Gorilla Effect in Out-of-distribution Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20068](https://arxiv.org/abs/2602.20068)  
 **Code**: [Available](https://github.com/HarryAnthony/Invisible_Gorilla_Effect)  
 **Area**: Medical Imaging  
-**Keywords**: OOD Detection, OOD Detection Bias, Visual Similarity, Medical Image Safety, Feature Space Analysis
+**Keywords**: OOD Detection, OOD Detection Bias, Visual Similarity, Medical Image Safety, Feature Space Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/](https://en.papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/)  
 
 ## TL;DR
 

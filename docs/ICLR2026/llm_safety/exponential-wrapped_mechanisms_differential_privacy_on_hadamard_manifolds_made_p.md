@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1d78f449cba3bfa9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exponential-Wrapped Mechanisms: Differential Privacy on Hadamard Manifolds Made Practical
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1d78f449cba3bfa9
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Differential Privacy, Hadamard Manifolds, Exponential-Wrapped Distributions, Gaussian DP, Rényi DP, Fréchet Mean  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/](https://en.papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/)  
 
 ## TL;DR
 This paper systematizes the simple technique of "sampling in the tangent space + push-forward via the exponential map" into Exponential-Wrapped Laplace/Gaussian mechanisms. It **unifies the implementation of $\epsilon$-DP, $(\epsilon, \delta)$-DP, GDP, and RDP on general Hadamard manifolds for the first time while completely eliminating MCMC sampling**, making differential privacy for manifold data truly computable and scalable.

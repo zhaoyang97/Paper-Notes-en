@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9db7419be8647e78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/) for clean math rendering, diagrams, and cross-venue search.
+
 # S3 - Semantic Signal Separation
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.09556](https://arxiv.org/abs/2406.09556)  
 **Code**: [GitHub - Turftopic](https://github.com/x-tabdeveloping/turftopic)  
 **Area**: Others  
-**Keywords**: Topic Modeling, Independent Component Analysis, Semantic Axes, Sentence Embeddings, Preprocessing-free
+**Keywords**: Topic Modeling, Independent Component Analysis, Semantic Axes, Sentence Embeddings, Preprocessing-free  
+**Web**: [https://en.papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/](https://en.papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/)  
 
 ## TL;DR
 

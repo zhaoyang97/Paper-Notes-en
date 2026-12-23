@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5ba7bb7b5c45712d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReactDance: Hierarchical Representation for High-Fidelity and Coherent Long-Form Reactive Dance Generation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 5ba7bb7b5c45712d
 **Paper**: [Project Page](https://ripemangobox.github.io/ReactDance)  
 **Code**: TBD  
 **Area**: Human Motion Generation / Dance Generation  
-**Keywords**: Reactive Dance Generation, Hierarchical Quantization, Diffusion Models, Long-Sequence Parallel Sampling, Classifier-Free Guidance
+**Keywords**: Reactive Dance Generation, Hierarchical Quantization, Diffusion Models, Long-Sequence Parallel Sampling, Classifier-Free Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/](https://en.papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/)  
 
 ## TL;DR
 ReactDance utilizes a multi-scale motion representation via Hierarchical Finite Scalar Quantization (HFSQ) to decouple "coarse posture" from "high-frequency details." Combined with non-autoregressive Blocked Local Context (BLC) parallel sampling, it generates high-fidelity and long-term coherent "reactor" dances exceeding 2000 frames (60s+) in under 2 seconds.

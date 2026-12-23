@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: d265eb473f515118
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-supervised Video Copy Localization with Regional Token Representation
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: Video Copy Localization, Self-Supervised Learning, Regional Token, Vision Transformer, Transitivity
+**Keywords**: Video Copy Localization, Self-Supervised Learning, Regional Token, Vision Transformer, Transitivity  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/](https://en.papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)  
 
 ## TL;DR
 This paper proposes a self-supervised video copy localization framework. By introducing Regional Tokens into Vision Transformers to capture local regional information and utilizing the transitivity property to automatically generate training data, the proposed method outperforms supervised approaches without requiring manual annotations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be9b4f2084002074
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/improving_block-wise_llm_quantization_by_4-bit_block-wise_optimal_float_bof4_ana/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/improving_block-wise_llm_quantization_by_4-bit_block-wise_optimal_float_bof4_ana/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Block-Wise LLM Quantization by 4-bit Block-Wise Optimal Float (BOF4): Analysis and Variations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VpZ8YYdBmT](https://openreview.net/forum?id=VpZ8YYdBmT)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Block-wise quantization, 4-bit quantization, QLoRA, Optimal codebook, Outlier preservation
+**Keywords**: Block-wise quantization, 4-bit quantization, QLoRA, Optimal codebook, Outlier preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/improving_block-wise_llm_quantization_by_4-bit_block-wise_optimal_float_bof4_ana/](https://en.papernotes.org/ICLR2026/model_compression/improving_block-wise_llm_quantization_by_4-bit_block-wise_optimal_float_bof4_ana/)  
 
 ## TL;DR
 This paper revisits the block-wise absmax quantization (NF4 / AF4) commonly used in QLoRA. It uses a Lloyd-style EM algorithm to directly solve for a 4-bit codebook (BOF4) that is **optimal for end-to-end weight error**. Combined with two simple modifications—"Signed Normalization" (BOF4-S) and "Outlier-Preserved Quantization" (OPQ)—it pushes quantization error and perplexity to the best levels among 4-bit block-wise quantization methods across three major LLM families.

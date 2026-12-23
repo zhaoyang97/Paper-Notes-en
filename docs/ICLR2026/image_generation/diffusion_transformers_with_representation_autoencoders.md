@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97c8bd4c685be3ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Transformers with Representation Autoencoders
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0u1LigJaab](https://openreview.net/forum?id=0u1LigJaab)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Representation Autoencoder, Diffusion Transformer, Latent Diffusion, DINOv2, High-dimensional latent
+**Keywords**: Representation Autoencoder, Diffusion Transformer, Latent Diffusion, DINOv2, High-dimensional latent  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/](https://en.papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/)  
 
 ## TL;DR
 The long-used VAE in latent diffusion is replaced with a "frozen pretrained representation encoder (DINOv2 / SigLIP2 / MAE) + a trained lightweight ViT decoder." By implementing three specific modifications for high-dimensional latents, the Diffusion Transformer is successfully adapted, achieving an unconditional FID of 1.51 and a guided FID of 1.13 on ImageNet 256×256. The convergence speed is 47× faster than SiT and 16× faster than REPA.

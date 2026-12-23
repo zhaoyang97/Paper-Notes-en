@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9557068650f179ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/hidden_breakthroughs_in_language_model_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/hidden_breakthroughs_in_language_model_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden Breakthroughs in Language Model Training
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.15872](https://arxiv.org/abs/2506.15872)  
 **Code**: [GitHub](https://github.com/skangasl/POLCA)  
 **Area**: Interpretability  
-**Keywords**: Training dynamics, hidden phase transitions, loss decomposition, unsupervised interpretability, Hessian eigenvectors
+**Keywords**: Training dynamics, hidden phase transitions, loss decomposition, unsupervised interpretability, Hessian eigenvectors  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/hidden_breakthroughs_in_language_model_training/](https://en.papernotes.org/ICLR2026/interpretability/hidden_breakthroughs_in_language_model_training/)  
 
 ## TL;DR
 

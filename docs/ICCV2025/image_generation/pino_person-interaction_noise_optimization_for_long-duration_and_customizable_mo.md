@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fc8ff6fc3edd55f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # PINO: Person-Interaction Noise Optimization for Long-Duration and Customizable Motion Generation of Arbitrary-Sized Groups
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19292](https://arxiv.org/abs/2507.19292)  
 **Code**: [GitHub](https://sinc865.github.io/pino/)  
 **Area**: Motion Generation / Diffusion Models
-**Keywords**: multi-person interaction generation, noise optimization, training-free, motion diffusion model, physical constraints
+**Keywords**: multi-person interaction generation, noise optimization, training-free, motion diffusion model, physical constraints  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/](https://en.papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/)  
 
 ## TL;DR
 

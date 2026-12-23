@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: a8e0b25f29fbcf5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/measuring_ai_agents_progress_on_multi_step_cyber_attack_scenarios/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/measuring_ai_agents_progress_on_multi_step_cyber_attack_scenarios/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring AI Agents' Progress on Multi-Step Cyber Attack Scenarios
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: a8e0b25f29fbcf5c
 **Code**: [https://github.com/UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)  
 **Area**: LLM Agent  
 **Keywords**: AI Safety, Cybersecurity, AI Agents, Evaluation, Cyber Ranges  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/measuring_ai_agents_progress_on_multi_step_cyber_attack_scenarios/](https://en.papernotes.org/NeurIPS2026/llm_agent/measuring_ai_agents_progress_on_multi_step_cyber_attack_scenarios/)  
 
 ## TL;DR
 

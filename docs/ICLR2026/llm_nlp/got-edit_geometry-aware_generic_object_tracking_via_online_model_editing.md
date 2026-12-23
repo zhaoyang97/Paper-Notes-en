@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2e31cd4e22f4d981
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOT-Edit: Geometry-Aware Generic Object Tracking via Online Model Editing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2e31cd4e22f4d981
 **Code**: [https://github.com/chenshihfang/GOT](https://github.com/chenshihfang/GOT)  
 **Area**: LLM (Other)  
 **Keywords**: Object Tracking, 3D Geometry, Null Space Editing, Online Model Updating, VGGT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/](https://en.papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/)  
 
 ## TL;DR
 By using null-space constrained online model editing, this work integrates 3D geometric information provided by VGGT into a 2D generic object tracker. This enhances geometric awareness while maintaining semantic discriminative power, significantly improving tracking performance in scenarios with occlusions and background clutter.

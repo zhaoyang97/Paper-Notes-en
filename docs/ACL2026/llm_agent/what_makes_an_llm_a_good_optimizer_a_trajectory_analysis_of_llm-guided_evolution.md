@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 256731f841ce165f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes an LLM a Good Optimizer? A Trajectory Analysis of LLM-Guided Evolutionary Search
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 256731f841ce165f
 **Code**: [https://github.io/traj_evo_search](https://github.io/traj_evo_search)  
 **Area**: LLM Agent / Optimization  
 **Keywords**: LLM Optimizer, Evolutionary Search, Trajectory Analysis, Exploration-Exploitation Trade-off, Semantic Geometry  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/](https://en.papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/)  
 
 ## TL;DR
 

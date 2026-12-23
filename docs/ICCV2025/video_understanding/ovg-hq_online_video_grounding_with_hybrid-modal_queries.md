@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0bf47402e0f2cb91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/ovg-hq_online_video_grounding_with_hybrid-modal_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/ovg-hq_online_video_grounding_with_hybrid-modal_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # OVG-HQ: Online Video Grounding with Hybrid-modal Queries
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.11903](https://arxiv.org/abs/2508.11903)  
 **Code**: [GitHub](https://github.com/maojiaqi2324/OVG-HQ)  
 **Area**: Video Understanding
-**Keywords**: Online video grounding, hybrid-modal queries, parametric memory block, cross-modal distillation, streaming video
+**Keywords**: Online video grounding, hybrid-modal queries, parametric memory block, cross-modal distillation, streaming video  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/ovg-hq_online_video_grounding_with_hybrid-modal_queries/](https://en.papernotes.org/ICCV2025/video_understanding/ovg-hq_online_video_grounding_with_hybrid-modal_queries/)  
 
 ## TL;DR
 

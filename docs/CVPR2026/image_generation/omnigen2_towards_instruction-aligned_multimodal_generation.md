@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1a5b35d162d477f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniGen2: Towards Instruction-Aligned Multimodal Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_OmniGen2_Towards_Instruction-Aligned_Multimodal_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/VectorSpaceLab/OmniGen2  
 **Area**: Image Generation / Unified Multimodal Generation / Instruction Alignment  
-**Keywords**: Unified Multimodal Generation, Instruction Alignment, Decoupled Architecture, Omni-RoPE, Progressive Reinforcement Learning
+**Keywords**: Unified Multimodal Generation, Instruction Alignment, Decoupled Architecture, Omni-RoPE, Progressive Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/](https://en.papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/)  
 
 ## TL;DR
 OmniGen2 adopts a unified "decoupled VLM + Diffusion" architecture (where VLM handles understanding and Diffusion handles generation, conditioned on VLM variable-length hidden states and VAE features). By combining Omni-RoPE position encoding with a two-stage training strategy—"building a strong base followed by progressive RL alignment"—the model precisely follows complex instructions across text-to-image, image editing, and in-context generation tasks, achieving a GenEval score of 0.95.

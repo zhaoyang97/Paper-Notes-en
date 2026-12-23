@@ -15,13 +15,17 @@ content_hash: f978e1a7b1ecc6e9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimpleVLN: Towards Simple and Frontier Vision-Language Navigation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.23203](https://arxiv.org/abs/2610.23203)  
 **OpenReview**: [https://openreview.net/forum?id=ROX7Rm99uU](https://openreview.net/forum?id=ROX7Rm99uU)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Vision-Language Navigation, Native MLLM, Action Chunking, Global-Local Memory, Reinforcement Learning
+**Keywords**: Vision-Language Navigation, Native MLLM, Action Chunking, Global-Local Memory, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/](https://en.papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/)  
 
 ## TL;DR
 SimpleVLN adapts off-the-shelf multimodal large language models (MLLMs) to continuous Vision-and-Language Navigation without any architectural modifications, combining single-turn fixed-budget global-local visual memory, action chunking, and a progressive IL-DAgger-RL pipeline to achieve 76.7% SR on R2R-CE and 80.1% SR on RxR-CE using single-view RGB observations alone.

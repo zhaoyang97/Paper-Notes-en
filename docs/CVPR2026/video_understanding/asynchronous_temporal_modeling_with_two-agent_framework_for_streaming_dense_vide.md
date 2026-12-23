@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad8147ffe0fab77d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asynchronous Temporal Modeling with Two-Agent Framework for Streaming Dense Video Captioning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ad8147ffe0fab77d
 **Code**: To be confirmed  
 **Area**: Video Understanding / Agent / Multimodal VLM  
 **Keywords**: Streaming Dense Video Captioning, Dual-Agent, Event Boundary Detection, Threshold-Gated Discrepancy, Silence Token  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/](https://en.papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/)  
 
 ## TL;DR
 Addressing the "when to speak" challenge in streaming dense video captioning, which is difficult to control via thresholds, this paper proposes Takusen. It is an asynchronous dual-agent framework using a small model as an "Oracle" to detect event boundaries ahead of time and a large model as a "Listener" to generate descriptions only upon receiving signals. This mechanism eliminates thresholds and achieves streaming SOTA on ActivityNet Captions and YouCook2.

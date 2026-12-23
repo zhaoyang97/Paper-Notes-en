@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8f6da2933d5a8e57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Articulation in Motion: Prior-Free Part Mobility Analysis for Articulated Objects
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8f6da2933d5a8e57
 **Project Page**: [AiM](https://haoai-1997.github.io/AiM/)
 **Area**: Others  
 **Keywords**: articulated objects, Gaussian splatting, part segmentation, joint estimation, sequential RANSAC, prior-free, interaction video  
+**Web**: [https://en.papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/](https://en.papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/)  
 
 ## TL;DR
 

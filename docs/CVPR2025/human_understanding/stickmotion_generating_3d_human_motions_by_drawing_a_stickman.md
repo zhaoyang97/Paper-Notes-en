@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2d8b808f7da477a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/stickmotion_generating_3d_human_motions_by_drawing_a_stickman/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/stickmotion_generating_3d_human_motions_by_drawing_a_stickman/) for clean math rendering, diagrams, and cross-venue search.
+
 # StickMotion: Generating 3D Human Motions by Drawing a Stickman
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04829](https://arxiv.org/abs/2503.04829)  
 **Code**: Coming soon  
 **Area**: Human Understanding/Motion Generation  
-**Keywords**: Motion Generation, Stickman Conditioning, Multi-Condition Diffusion, Dynamic Supervision, Text-to-Motion
+**Keywords**: Motion Generation, Stickman Conditioning, Multi-Condition Diffusion, Dynamic Supervision, Text-to-Motion  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/stickmotion_generating_3d_human_motions_by_drawing_a_stickman/](https://en.papernotes.org/CVPR2025/human_understanding/stickmotion_generating_3d_human_motions_by_drawing_a_stickman/)  
 
 ## TL;DR
 

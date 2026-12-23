@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 115101c14d2f303b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2602.01869](https://arxiv.org/abs/2602.01869)  
 **Code**: https://github.com/Miracle1207/Skill-Pro (Yes)  
 **Area**: LLM Agent / Procedural Memory / Non-parametric Optimization  
-**Keywords**: Reusable Skills, Skill-MDP, Non-parametric PPO, Semantic Gradient, Procedural Memory
+**Keywords**: Reusable Skills, Skill-MDP, Non-parametric PPO, Semantic Gradient, Procedural Memory  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/](https://en.papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/)  
 
 ## TL;DR
 Skill-Pro explicitly extracts interactive experiences of LLM agents into a "activation + execution + termination" skill triplet. It uses semantic gradients to generate candidate skills and verifies them with a PPO-style trust region (PPO Gate) before inclusion. Ultimately, it achieves over 0.85 reuse rate and significant performance gains in ALFWorld/Mastermind with a minimal memory library of ~800 tokens.

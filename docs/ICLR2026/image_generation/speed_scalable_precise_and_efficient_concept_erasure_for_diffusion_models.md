@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5b48f4d52365e2e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/speed_scalable_precise_and_efficient_concept_erasure_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/speed_scalable_precise_and_efficient_concept_erasure_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPEED: Scalable, Precise, and Efficient Concept Erasure for Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5b48f4d52365e2e0
 **Code**: [GitHub](https://github.com/Ouxiang-Li/SPEED)  
 **Area**: Diffusion Models / Security / Forgetting  
 **Keywords**: Concept Erasure, Null Space Constraint, Model Editing, Prior Preservation, Multi-concept Erasure  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/speed_scalable_precise_and_efficient_concept_erasure_for_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/speed_scalable_precise_and_efficient_concept_erasure_for_diffusion_models/)  
 
 ## TL;DR
 

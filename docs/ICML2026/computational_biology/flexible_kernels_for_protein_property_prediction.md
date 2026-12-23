@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 25aa9223558d6067
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flexible Kernels for Protein Property Prediction
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 25aa9223558d6067
 **Code**: https://github.com/generatebio/lock_gp  
 **Area**: Computational Biology / Protein Property Prediction / Gaussian Processes  
 **Keywords**: Gaussian Processes, Sequence Kernels, Substitution Matrices, Local Linearity, Structural Conditional Kernels  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/](https://en.papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/)  
 
 ## TL;DR
 This paper designs a family of "flexible kernels" (LOCK / CLOCK) for protein sequences, directly encoding biophysical priors from evolutionary substitution matrices (BLOSUM) and the local linearity assumption of "property additivity under mutation" into Gaussian Process kernels. These kernels frequently outperform complex methods relying on large-scale model embeddings in data-scarce protein property prediction tasks and can zero-shot absorb information from structural foundation models for multi-task learning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce4cfb04adbe17b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/toporeformer_mitigating_adversarial_attacks_using_topological_purification_in_oc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/toporeformer_mitigating_adversarial_attacks_using_topological_purification_in_oc/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopoReformer: Mitigating Adversarial Attacks Using Topological Purification in OCR Models
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.15807](https://arxiv.org/abs/2511.15807)  
 **Code**: [github](https://github.com/invi-bhagyesh/TopoReformer)  
 **Area**: Safety  
-**Keywords**: Adversarial Defense, Topological Autoencoders, OCR Security, Persistent Homology, Manifold Purification
+**Keywords**: Adversarial Defense, Topological Autoencoders, OCR Security, Persistent Homology, Manifold Purification  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/toporeformer_mitigating_adversarial_attacks_using_topological_purification_in_oc/](https://en.papernotes.org/AAAI2026/llm_safety/toporeformer_mitigating_adversarial_attacks_using_topological_purification_in_oc/)  
 
 ## TL;DR
 

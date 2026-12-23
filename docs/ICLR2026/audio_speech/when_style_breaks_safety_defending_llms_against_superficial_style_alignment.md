@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e09642129f051fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Style Breaks Safety: Defending LLMs Against Superficial Style Alignment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.07452](https://arxiv.org/abs/2506.07452)  
 **Code**: [https://github.com/xiaoyuxin1002/SafeStyle](https://github.com/xiaoyuxin1002/SafeStyle)  
 **Area**: Audio and Speech  
-**Keywords**: LLM Safety, Jailbreak Attack, Style Alignment, ASR Inflation, Safety Defense
+**Keywords**: LLM Safety, Jailbreak Attack, Style Alignment, ASR Inflation, Safety Defense  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/](https://en.papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/)  
 
 ## TL;DR
 It is discovered that Attack Success Rates (ASR) in LLM jailbreak benchmarks are artificially inflated by semantically irrelevant style patterns (e.g., "create a list"). This phenomenon is observed in nearly all of the 36 LLMs evaluated. Superficial style alignment fine-tuning further exacerbates this risk. The authors propose SafeStyle—mitigating these risks using style-augmented safety training data.

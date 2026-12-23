@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b14235f5e14bb162
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/safety_mirage_how_spurious_correlations_undermine_vlm_safety_fine-tuning_and_can/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/safety_mirage_how_spurious_correlations_undermine_vlm_safety_fine-tuning_and_can/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety Mirage: How Spurious Correlations Undermine VLM Safety Fine-Tuning and Can Be Mitigated by Machine Unlearning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qi1rZa4zzl](https://openreview.net/forum?id=Qi1rZa4zzl)  
 **Code**: https://github.com/OPTML-Group/VLM-Safety-Unlearn  
 **Area**: Multimodal VLM / AI Safety / Alignment  
-**Keywords**: VLM Safety, Safety Fine-Tuning, Spurious Correlation, Machine Unlearning, Jailbreak Attack
+**Keywords**: VLM Safety, Safety Fine-Tuning, Spurious Correlation, Machine Unlearning, Jailbreak Attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/safety_mirage_how_spurious_correlations_undermine_vlm_safety_fine-tuning_and_can/](https://en.papernotes.org/ICLR2026/llm_safety/safety_mirage_how_spurious_correlations_undermine_vlm_safety_fine-tuning_and_can/)  
 
 ## TL;DR
 This paper reveals that the "safety" in current VLM safety fine-tuning (SFT) is actually a **safety mirage**—models learn a spurious correlation between "specific start words $\leftrightarrow$ refusal labels" rather than true suppression of harmful knowledge. Consequently, replacing a single word in a query (e.g., "Share" $\to$ "What") can trigger a jailbreak or cause over-refusal. The authors propose using **Machine Unlearning (RMU / NPO)** for label-free safety alignment, which reduces the Attack Success Rate (ASR) by up to 60.27% and unnecessary refusals by over 84.20%.

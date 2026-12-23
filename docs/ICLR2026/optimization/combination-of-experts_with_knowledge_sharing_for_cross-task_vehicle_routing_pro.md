@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bacb5e0c381881a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Combination-of-Experts with Knowledge Sharing for Cross-Task Vehicle Routing Problems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lHBs9mbgwp](https://openreview.net/forum?id=lHBs9mbgwp)  
 **Code**: https://github.com/yuzikang0/CoEKS  
 **Area**: Neural Combinatorial Optimization / Vehicle Routing Problem (VRP) / Mixture-of-Experts  
-**Keywords**: Cross-task generalization, Constraint combination, Combination-of-Experts, Mutual distillation, Out-of-distribution generalization
+**Keywords**: Cross-task generalization, Constraint combination, Combination-of-Experts, Mutual distillation, Out-of-distribution generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/](https://en.papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/)  
 
 ## TL;DR
 Addressing the structural characteristic of Vehicle Routing Problems (VRP) where "each task is composed of several basic constraints," this paper proposes CoEKS: utilizing "constraint-specific experts + combiners" to activate and weigh experts of each constraint on demand, combined with a "mutual expert distillation + shared transformation layer" for multi-view knowledge sharing. This enables a unified model to perform accurately on seen constraint combinations, achieve zero-shot generalization to unseen combinations (relative improvement of 12–18% over SOTA), and support the insertion of new experts to adapt to entirely new constraints (approx. 25% improvement).

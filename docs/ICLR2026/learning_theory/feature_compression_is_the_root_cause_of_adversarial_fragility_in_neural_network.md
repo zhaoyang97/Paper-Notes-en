@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6bf62d497cc1ff97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feature Compression is the Root Cause of Adversarial Fragility in Neural Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6bf62d497cc1ff97
 **Code**: Not available  
 **Area**: Learning Theory / Adversarial Robustness Theory  
 **Keywords**: Adversarial Robustness, Feature Compression, Random Matrix Theory, Optimal Classifier, QR Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/](https://en.papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/)  
 
 ## TL;DR
 This paper provides a "feature compression" explanation for adversarial fragility using random matrix theory: neural networks classify using only a compressed subset of features, resulting in a worst-case robustness that may be only $1/\sqrt{d}$ of the optimal classifier's, validated on ImageNet.

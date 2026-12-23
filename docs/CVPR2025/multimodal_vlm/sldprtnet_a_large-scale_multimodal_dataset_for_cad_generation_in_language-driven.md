@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d89e6f819810693e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/) for clean math rendering, diagrams, and cross-venue search.
+
 # SldprtNet: A Large-Scale Multimodal Dataset for CAD Generation in Language-Driven 3D Design
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13098](https://arxiv.org/abs/2603.13098)  
 **Code**: Unreleased  
 **Area**: Others  
-**Keywords**: CAD dataset, Multimodal, Text-to-CAD, Parametric modeling, SolidWorks
+**Keywords**: CAD dataset, Multimodal, Text-to-CAD, Parametric modeling, SolidWorks  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/](https://en.papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/)  
 
 ## TL;DR
 

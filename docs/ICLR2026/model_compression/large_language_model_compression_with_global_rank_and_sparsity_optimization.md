@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f935c09bad0a9a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/large_language_model_compression_with_global_rank_and_sparsity_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/large_language_model_compression_with_global_rank_and_sparsity_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Model Compression with Global Rank and Sparsity Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f935c09bad0a9a7
 **Code**: TBD  
 **Area**: Model Compression / LLM Pruning  
 **Keywords**: Low-rank+sparse decomposition, RPCA, Global resource allocation, Policy gradient, Training-free pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/large_language_model_compression_with_global_rank_and_sparsity_optimization/](https://en.papernotes.org/ICLR2026/model_compression/large_language_model_compression_with_global_rank_and_sparsity_optimization/)  
 
 ## TL;DR
 This paper proposes CAP—a two-stage LLM compression framework that first uses Robust Principal Component Analysis (RPCA) to decompose weight matrices into low-rank and sparse candidate subspaces, then utilizes a global budget allocation based on Bernoulli probabilities and policy gradients to automatically decide which singular values and sparse entries to retain across layers. This approach requires no manual thresholds and no backpropagation through the original weights.

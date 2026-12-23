@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b807dacf4333b53c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/geobridge_a_semantic-anchored_multi-view_foundation_model_bridging_images_and_te/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/geobridge_a_semantic-anchored_multi-view_foundation_model_bridging_images_and_te/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/papers/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.pdf)  
 **Code**: https://github.com/MiliLab/GeoBridge (Available)  
 **Area**: Remote Sensing / Cross-View Geo-Localization / Multi-modal Alignment  
-**Keywords**: Cross-view geo-localization, Semantic anchor, Multi-view alignment, Cross-modal retrieval, Contrastive learning
+**Keywords**: Cross-view geo-localization, Semantic anchor, Multi-view alignment, Cross-modal retrieval, Contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/geobridge_a_semantic-anchored_multi-view_foundation_model_bridging_images_and_te/](https://en.papernotes.org/CVPR2026/remote_sensing/geobridge_a_semantic-anchored_multi-view_foundation_model_bridging_images_and_te/)  
 
 ## TL;DR
 GeoBridge utilizes a "location-aware unified text description" as a semantic anchor to bind images from three perspectives—UAV, street-view panorama, and satellite—into a shared semantic space. This approach breaks away from the traditional "satellite-centric" localization paradigm, enabling both arbitrary peer-to-peer view matching and text-to-image retrieval. The associated GeoLoc dataset (50,000+ triple-aligned sets across 36 countries) allows it to achieve SOTA performance in both cross-view and cross-modal retrieval.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a12e555e490863cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeeU: Seeing the Unseen World via 4D Dynamics-aware Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.03350](https://arxiv.org/abs/2512.03350)  
 **Code**: [https://yuyuanspace.com/SeeU/](https://yuyuanspace.com/SeeU/) (Data and code available)  
 **Area**: Video Generation  
-**Keywords**: 4D Dynamic Modeling, Continuous Dynamics, Spatiotemporal Generation, B-spline, Physical Consistency
+**Keywords**: 4D Dynamic Modeling, Continuous Dynamics, Spatiotemporal Generation, B-spline, Physical Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/](https://en.papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/)  
 
 ## TL;DR
 SeeU is proposed as a 2D→4D→2D learning framework: it reconstructs a 4D world representation from sparse monocular 2D frames, learns continuous and physically consistent 4D dynamics on a low-rank representation (via B-spline parameterization and physical constraints), and finally re-projects the 4D world back to 2D. A spatiotemporal context-aware video generator completes unseen regions, enabling the generation of unseen visual content across time and space.

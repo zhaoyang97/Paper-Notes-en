@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06c6f01786d71629
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Learning with Verifiable Rewards Implicitly Incentivizes Correct Reasoning in Base LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jGbRWwIidy](https://openreview.net/forum?id=jGbRWwIidy)  
 **Code**: Verification data is public at [HuggingFace: AIME24-25_CoT_Verification](https://huggingface.co/datasets/XumengWen/AIME24-25_CoT_Verification)  
 **Area**: LLM Reasoning / Reinforcement Learning / RLVR  
-**Keywords**: RLVR, GRPO, Chain-of-Thought, Pass@K, Reasoning Capability Boundary
+**Keywords**: RLVR, GRPO, Chain-of-Thought, Pass@K, Reasoning Capability Boundary  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/)  
 
 ## TL;DR
 Addressing the debate over whether RLVR truly improves reasoning capabilities or merely enhances sampling efficiency, this paper proposes a new metric, CoT-Pass@K (requiring both correct answers and correct reasoning). Using a theoretical framework for GRPO, it proves that as long as the base model possesses a "logic prior" where correct CoT more likely leads to correct answers, binary rewards based solely on answer correctness will **implicitly** drive up the probability of generating correct reasoning, thereby authentically extending the reasoning boundary of base models.

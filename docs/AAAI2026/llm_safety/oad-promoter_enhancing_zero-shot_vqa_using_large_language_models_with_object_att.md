@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 520637379a918165
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # OAD-Promoter: Enhancing Zero-shot VQA using Large Language Models with Object Attribute Description
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12131](https://arxiv.org/abs/2511.12131)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Visual Question Answering, Zero-shot VQA, Language Bias, Domain Adaptation, Object Attribute Description
+**Keywords**: Visual Question Answering, Zero-shot VQA, Language Bias, Domain Adaptation, Object Attribute Description  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/](https://en.papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/)  
 
 ## TL;DR
 This paper proposes OAD-Promoter, which cooperatively utilizes three modules—Object-concentrated Example Generation (OEG), Memory Knowledge Assistance (MKA), and OAD Prompt—to mitigate language bias inherited by LLMs and enhance domain adaptation capabilities under the zero-shot setting, achieving SOTA performance on multiple benchmarks such as VQAv2.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5748a27bc4367d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Literal Mapping: Benchmarking and Improving Non-Literal Evaluation Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.07338](https://arxiv.org/abs/2601.07338)  
 **Code**: [GitHub](https://github.com/BITHLP/RATE)  
 **Area**: Multilingual / MT Evaluation  
-**Keywords**: Machine Translation Evaluation, Non-Literal Translation, Meta-Evaluation Benchmark, Agentic Evaluation Framework, LLM-as-Judge
+**Keywords**: Machine Translation Evaluation, Non-Literal Translation, Meta-Evaluation Benchmark, Agentic Evaluation Framework, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/](https://en.papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/)  
 
 ## TL;DR
 

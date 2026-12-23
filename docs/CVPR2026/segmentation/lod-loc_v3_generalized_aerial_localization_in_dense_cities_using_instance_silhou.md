@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e9436521c4cf090
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoD-Loc v3: Generalized Aerial Localization in Dense Cities using Instance Silhouette Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19609](https://arxiv.org/abs/2603.19609)  
 **Code**: [Project Page](https://nudt-sawlab.github.io/LoD-Locv3/)  
 **Area**: Segmentation / UAV Localization  
-**Keywords**: UAV localization, LoD city models, instance segmentation, synthetic data, silhouette alignment
+**Keywords**: UAV localization, LoD city models, instance segmentation, synthetic data, silhouette alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/](https://en.papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/)  
 
 ## TL;DR
 This paper proposes LoD-Loc v3, which addresses poor cross-scene generalization and pose ambiguity in dense cities for LoD-based UAV localization. By constructing a large-scale synthetic instance segmentation dataset (InsLoD-Loc) containing 100,000 images and upgrading the localization paradigm from semantic to instance silhouette alignment, it achieves a 2000% precision improvement (2m, 2°) on the dense Tokyo-LoDv3 scene compared to the previous SOTA.

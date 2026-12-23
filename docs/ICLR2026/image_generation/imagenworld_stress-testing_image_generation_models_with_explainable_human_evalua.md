@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c2fd8ad26abceed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImagenWorld: Stress-Testing Image Generation Models with Explainable Human Evaluation on Open-ended Real-World Tasks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6c2fd8ad26abceed
 **Code**: To be confirmed  
 **Area**: Image Generation / Evaluation Benchmarks  
 **Keywords**: Image Generation Benchmark, Explainable Human Evaluation, Image Editing, Unified Generative Models, VLM-as-a-judge  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/](https://en.papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/)  
 
 ## TL;DR
 ImagenWorld constructs an explainable image generation benchmark capable of "locating which object or region the model failed on" using 3.6K condition sets × 6 tasks × 6 domains and 20,000 fine-grained human annotations. It systematically reveals common failure patterns in local editing and text-dense content across 14 generative and editing models.

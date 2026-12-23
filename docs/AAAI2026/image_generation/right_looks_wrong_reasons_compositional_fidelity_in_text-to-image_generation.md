@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c5672c96f3c74a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/right_looks_wrong_reasons_compositional_fidelity_in_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/right_looks_wrong_reasons_compositional_fidelity_in_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Right Looks, Wrong Reasons: Compositional Fidelity in Text-to-Image Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10136](https://arxiv.org/abs/2511.10136)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Compositional generation, text-to-image, negation reasoning, counting, spatial relations
+**Keywords**: Compositional generation, text-to-image, negation reasoning, counting, spatial relations  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/right_looks_wrong_reasons_compositional_fidelity_in_text-to-image_generation/](https://en.papernotes.org/AAAI2026/image_generation/right_looks_wrong_reasons_compositional_fidelity_in_text-to-image_generation/)  
 
 ## TL;DR
 

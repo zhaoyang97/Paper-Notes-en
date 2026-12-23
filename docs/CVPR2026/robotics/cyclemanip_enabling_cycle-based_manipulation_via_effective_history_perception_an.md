@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b7d888d8328c88b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # CycleManip: Enabling Cycle-based Manipulation via Effective History Perception and Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b7d888d8328c88b8
 **Code**: Project Page https://isee-laboratory.github.io/CycleManip/ (Public GitHub not yet available)  
 **Area**: Robotics  
 **Keywords**: Robot manipulation, cyclic tasks, history modeling, imitation learning, diffusion policy  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/](https://en.papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/)  
 
 ## TL;DR
 Addressing cyclic manipulation tasks such as "shaking a bottle three times" or "hammering a nail eight times," which require precise cycle counting and timely termination, CycleManip introduces "Cost-Aware Sampling" to efficiently expand history perception and "Multi-task Progress Prediction" to force the model to understand cycle stages within end-to-end imitation learning. It increases success rates on cyclic tasks from single-digit/low percentages to 53–97% in both simulation and real-world experiments.

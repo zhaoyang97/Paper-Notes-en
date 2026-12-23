@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e47ec0be5d67338a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SharpTimeGS: Sharp and Stable Dynamic Gaussian Splatting via Lifespan Modulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_SharpTimeGS_Sharp_and_Stable_Dynamic_Gaussian_Splatting_via_Lifespan_Modulation_CVPR_2026_paper.html)  
 **Code**: https://liaozhanfeng.github.io/SharpTimeGS (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Gaussian Splatting, 4D Reconstruction, Lifespan Modeling, Novel View Synthesis, Static-Dynamic Balance
+**Keywords**: Dynamic Gaussian Splatting, 4D Reconstruction, Lifespan Modeling, Novel View Synthesis, Static-Dynamic Balance  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/)  
 
 ## TL;DR
 SharpTimeGS assigns a learnable "lifespan" parameter to each 4D Gaussian primitive, transforming temporal visibility from Gaussian decay to a "flat-top" profile and modulating motion magnitude. This ensures that long-lived static points experience minimal drift while short-lived dynamic points retain full motion. Combined with lifespan-velocity-aware densification and velocity-aware initialization, it accurately reconstructs both static backgrounds and rapid dynamics in a unified representation, achieving SOTA results with 4K@100FPS real-time rendering.

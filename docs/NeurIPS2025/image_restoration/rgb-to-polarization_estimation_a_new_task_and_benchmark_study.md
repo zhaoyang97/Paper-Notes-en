@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e2d5caa50e1876c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/rgb-to-polarization_estimation_a_new_task_and_benchmark_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/rgb-to-polarization_estimation_a_new_task_and_benchmark_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # RGB-to-Polarization Estimation: A New Task and Benchmark Study
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13050](https://arxiv.org/abs/2505.13050)  
 **Code**: To be released  
 **Area**: Computer Vision / Polarization Imaging
-**Keywords**: polarization estimation, Stokes parameters, RGB images, benchmark, diffusion models
+**Keywords**: polarization estimation, Stokes parameters, RGB images, benchmark, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/rgb-to-polarization_estimation_a_new_task_and_benchmark_study/](https://en.papernotes.org/NeurIPS2025/image_restoration/rgb-to-polarization_estimation_a_new_task_and_benchmark_study/)  
 
 ## TL;DR
 

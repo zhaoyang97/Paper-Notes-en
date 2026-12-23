@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a17e353abb069e51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align³GR: Unified Multi-Level Alignment for LLM-based Generative Recommendation
 
 **Conference**: AAAI 2026 (Oral)  
@@ -22,6 +25,7 @@ content_hash: a17e353abb069e51
 **Code**: None  
 **Area**: Recommender Systems / Information Retrieval  
 **Keywords**: Generative Recommendation, LLM Alignment, Collaborative Filtering, DPO, Semantic-Collaborative ID  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat/](https://en.papernotes.org/AAAI2026/recommender/align3gr_unified_multi-level_alignment_for_llm-based_generat/)  
 
 ## TL;DR
 

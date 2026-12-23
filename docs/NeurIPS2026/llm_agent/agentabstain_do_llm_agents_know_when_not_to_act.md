@@ -18,6 +18,9 @@ tags:
 - Irreversible Actions
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentAbstain: Do LLM Agents Know When Not to Act?
 
 **Conference**: NeurIPS 2026  
@@ -25,7 +28,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2607.10059](https://arxiv.org/abs/2607.10059)  
 **Code**: [https://agentabstain.github.io](https://agentabstain.github.io)  
 **Area**: LLM Agent  
-**Keywords**: Agentic Abstention, Tool Use Safety, Evaluation Benchmark, Paired Task Evaluation, Irreversible Actions
+**Keywords**: Agentic Abstention, Tool Use Safety, Evaluation Benchmark, Paired Task Evaluation, Irreversible Actions  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/](https://en.papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/)  
 
 ## TL;DR
 AgentAbstain introduces the first systematic evaluation benchmark and automated synthesis pipeline (AbstainGen) for agentic abstention across pre-execution and runtime scenarios, revealing that even the top frontier model (Gemini 3.1 Pro) achieves only 59.5% paired accuracy and demonstrating that task-solving competence scales independently of calibrated restraint.

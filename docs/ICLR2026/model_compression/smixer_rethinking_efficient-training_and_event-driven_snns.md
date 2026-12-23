@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b1f5a674b7292abf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMixer: Rethinking Efficient-Training and Event-Driven SNNs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=78glEsQB0v](https://openreview.net/forum?id=78glEsQB0v)  
 **Area**: Model Compression / Spiking Neural Networks  
-**Keywords**: Spiking Neural Networks, Event-Driven, Efficient Training, Feature Pruning, Token Mixer
+**Keywords**: Spiking Neural Networks, Event-Driven, Efficient Training, Feature Pruning, Token Mixer  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/](https://en.papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/)  
 
 ## TL;DR
 Addressing the dilemma where high-performance Spiking Neural Network (SNN) architectures are not truly event-driven and suffer from high training overheads, this paper proposes the Spiking-token Mixer (SMixer) backbone for deployment on asynchronous chips, combined with a zero-parameter Dynamic Spatial-Temporal Spiking Pruning (DSTSP) framework. This approach reduces training memory and energy consumption by approximately half while maintaining accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 367125c8f5d13b8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebGen-Agent: Enhancing Interactive Website Generation with Multi-Level Feedback and Step-Level Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fE14yWa68Z](https://openreview.net/forum?id=fE14yWa68Z)  
 **Code**: The paper does not provide an official repository link in the main text (refer to the OpenReview page)  
 **Area**: Agent / Code Generation / Reinforcement Learning  
-**Keywords**: Website Generation, Visual Feedback, GUI agent, Step-GRPO, Process Supervision
+**Keywords**: Website Generation, Visual Feedback, GUI agent, Step-GRPO, Process Supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/](https://en.papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/)  
 
 ## TL;DR
 WebGen-Agent enables a coding LLM to iteratively refine website code using multi-level visual feedback ("screenshot + GUI agent testing") at each step. These feedback scores are then utilized as step-level rewards for Step-GRPO reinforcement learning. This approach improves Claude-3.5-Sonnet's accuracy on WebGen-Bench from 26.4% to 51.9% and elevates 7B small models from 38.9% to 45.4%.

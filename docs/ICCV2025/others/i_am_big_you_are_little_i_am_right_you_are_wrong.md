@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0b90f1d67f86e49a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/i_am_big_you_are_little_i_am_right_you_are_wrong/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/i_am_big_you_are_little_i_am_right_you_are_wrong/) for clean math rendering, diagrams, and cross-venue search.
+
 # I Am Big, You Are Little; I Am Right, You Are Wrong
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23509](https://arxiv.org/abs/2507.23509)  
 **Code**: [ReX-XAI/ReX](https://github.com/ReX-XAI/ReX)  
 **Area**: Others (Explainable AI / Model Analysis)
-**Keywords**: Minimal Pixel Sets, Image Classification, Model Comparison, Explainable AI, Causal Reasoning
+**Keywords**: Minimal Pixel Sets, Image Classification, Model Comparison, Explainable AI, Causal Reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/others/i_am_big_you_are_little_i_am_right_you_are_wrong/](https://en.papernotes.org/ICCV2025/others/i_am_big_you_are_little_i_am_right_you_are_wrong/)  
 
 ## TL;DR
 

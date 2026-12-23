@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92ed1ff9a7d93042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 92ed1ff9a7d93042
 **Code**: https://github.com/MINT-SJTU/Evo-1 (Available)  
 **Area**: Embodied AI / Vision-Language-Action (VLA)  
 **Keywords**: Lightweight VLA, Semantic Alignment Preservation, Flow-matching Diffusion, Cross-attention DiT, Two-stage Training  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/](https://en.papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/)  
 
 ## TL;DR
 Evo-1 utilizes a native multimodal VLM with only 0.77B parameters as the backbone, paired with a pure cross-attention flow-matching diffusion action expert and a "freeze-then-fine-tune" two-stage training strategy. Without any robot data pre-training, it achieves SOTA on Meta-World, RoboTwin, and LIBERO by preserving the VLM's semantic space, reaching a 78% success rate in real-world tests with 16.4 Hz inference and only 2.3 GB VRAM.

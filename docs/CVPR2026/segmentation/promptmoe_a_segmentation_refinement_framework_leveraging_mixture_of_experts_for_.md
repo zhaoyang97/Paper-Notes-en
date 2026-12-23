@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2b41430a739f6f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptMoE: A Segmentation Refinement Framework Leveraging Mixture of Experts for Improved Prompting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Price_PromptMoE_A_Segmentation_Refinement_Framework_Leveraging_Mixture_of_Experts_for_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Segmentation Refinement  
-**Keywords**: Segmentation refinement, Mixture of Experts, SAM, prompt generation, model-agnostic
+**Keywords**: Segmentation refinement, Mixture of Experts, SAM, prompt generation, model-agnostic  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/](https://en.papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/)  
 
 ## TL;DR
 PromptMoE transforms the task of "generating prompts for SAM to refine coarse masks" from a fixed heuristic rule into a Mixture of Experts (MoE) problem: using 10 complementary pixel-wise visual cues as experts, a sparse router selects the two most relevant experts to fuse into a guidance map, while a spatially diverse sampling module places prompts on the guidance map. This achieves an average improvement of +6.24 IoU / +8.99 BIoU over the strongest baseline across 5 benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 299ce738e7bc5590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeOmni-VL: Unified Models for Time Series Understanding and Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.17149](https://arxiv.org/abs/2602.17149)  
 **Code**: To be confirmed  
 **Area**: Time Series / Unified Multimodal Models  
-**Keywords**: Time Series Forecasting, Time Series Imputation, Unified Multimodality, Visual Representation, Understanding-Generation
+**Keywords**: Time Series Forecasting, Time Series Imputation, Unified Multimodality, Visual Representation, Understanding-Generation  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/](https://en.papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/)  
 
 ## TL;DR
 TimeOmni-VL achieves the industry's best performance in forecasting and imputation by converting time series into **high-fidelity images** (Bi-TSI) and introducing an **understanding-guided generation mechanism** (CoT as diffusion conditioning). This marks the first successful unified multimodal framework that simultaneously masters time series **understanding and generation** tasks.

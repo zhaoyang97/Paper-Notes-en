@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fbc2c9b4503615a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_burden_of_interactive_alignment_with_inconsistent_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_burden_of_interactive_alignment_with_inconsistent_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Burden of Interactive Alignment with Inconsistent Preferences
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: fbc2c9b4503615a2
 **Authors**: Ali Shirali (UC Berkeley)
 **Code**: None  
 **Area**: Reinforcement Learning / Alignment Theory / Game Theory
-**Keywords**: interactive alignment, inconsistent preferences, Stackelberg game, engagement optimization, costly signaling
+**Keywords**: interactive alignment, inconsistent preferences, Stackelberg game, engagement optimization, costly signaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_burden_of_interactive_alignment_with_inconsistent_preferences/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/the_burden_of_interactive_alignment_with_inconsistent_preferences/)  
 
 ## TL;DR
 

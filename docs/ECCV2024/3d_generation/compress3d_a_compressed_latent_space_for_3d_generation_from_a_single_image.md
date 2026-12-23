@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bd23e69a3b2cf8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compress3D: a Compressed Latent Space for 3D Generation from a Single Image
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.13524](https://arxiv.org/abs/2403.13524)  
 **Code**: Available ([https://compress3d.github.io/](https://compress3d.github.io/))  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Diffusion Models, Triplane, Latent Space Compression, Single-Image 3D Generation
+**Keywords**: 3D Generation, Diffusion Models, Triplane, Latent Space Compression, Single-Image 3D Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/](https://en.papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/)  
 
 ## TL;DR
 

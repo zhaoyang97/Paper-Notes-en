@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 933d9c400a832ae7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Private Rate-Constrained Optimization with Applications to Fair Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mex3rvs2KX](https://openreview.net/forum?id=mex3rvs2KX)  
 **Code**: https://github.com/cleverhans-lab/dp-raco  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Rate Constraints, Group Fairness, SGDA, Private Histogram
+**Keywords**: Differential Privacy, Rate Constraints, Group Fairness, SGDA, Private Histogram  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/](https://en.papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/)  
 
 ## TL;DR
 This paper proposes RaCO-DP—a differential privacy version of the Stochastic Gradient Descent-Ascent (SGDA) algorithm. By unifying various "group fairness" metrics into "generalized rate constraints" based on histograms, the additional privacy overhead of the entire constrained optimization is reduced to the cost of a private mini-batch histogram estimation per step. This approach Pareto-dominates existing private fair learning methods on the privacy-utility-fairness triangle.

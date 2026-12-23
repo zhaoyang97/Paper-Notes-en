@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fb48bc8073389aa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/loreal_mitigating_low-resolution_challenges_in_vision-language_models_with_attri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/loreal_mitigating_low-resolution_challenges_in_vision-language_models_with_attri/) for clean math rendering, diagrams, and cross-venue search.
+
 # LOREAL: Mitigating Low-Resolution Challenges in Vision-Language Models with Attribute-driven Prompt Self-Distillation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fb48bc8073389aa1
 **Code**: [Project Page](https://xuc865.github.io/loreal/index.html)  
 **Area**: Multimodal VLM  
 **Keywords**: Prompt Learning, Low-Resolution Robustness, Self-Distillation, Attribute Guidance, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/loreal_mitigating_low-resolution_challenges_in_vision-language_models_with_attri/](https://en.papernotes.org/CVPR2026/multimodal_vlm/loreal_mitigating_low-resolution_challenges_in_vision-language_models_with_attri/)  
 
 ## TL;DR
 To address the practical degradation of VLM performance when forced to process low-resolution inputs on edge devices, LOREAL uses LLMs to mine "resolution-robust semantic attributes" to enrich prompts. It introduces a co-distillation framework between a "standard-resolution student" and a "low-resolution student". By training only a small number of meta-nets, LOREAL significantly recovers the harmonic mean of mainstream methods like CoOp, MaPLe, MMA, and MMRL under low resolution (up to +19.95%).

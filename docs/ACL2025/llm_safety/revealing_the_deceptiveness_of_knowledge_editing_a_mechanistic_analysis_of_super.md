@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 940d7976da9d01e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revealing the Deceptiveness of Knowledge Editing: A Mechanistic Analysis of Superficial Editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12636](https://arxiv.org/abs/2505.12636)  
 **Code**: Yes  
 **Area**: Safety  
-**Keywords**: Knowledge Editing, Superficial Editing, Mechanistic Analysis, Attention Heads, Residual Stream
+**Keywords**: Knowledge Editing, Superficial Editing, Mechanistic Analysis, Attention Heads, Residual Stream  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super/](https://en.papernotes.org/ACL2025/llm_safety/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e4a563d98f2797cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auditing and Fixing Economic Validity in Tabular Foundation Models for Discrete Choice
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: e4a563d98f2797cc
 **Code**: Not disclosed  
 **Area**: Others / Tabular Foundation Models and Discrete Choice  
 **Keywords**: Tabular foundation models, discrete choice, economic validity, behavioral constraints, policy evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/](https://en.papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/)  
 
 ## TL;DR
 This paper discovers that tabular foundation models (TFMs) such as TabPFN and Mitra exhibit high accuracy in discrete choice tasks but violate price-demand monotonicity and produce untrustworthy value-of-time (VOT) estimates. Consequently, it proposes a two-stage behavioral adapter that embeds TFM predictions into a utility model constrained by economic theory, achieving 100% behavioral validity while recovering most accuracy gains.

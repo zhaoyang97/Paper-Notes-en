@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b833ebb2b58743e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/) for clean math rendering, diagrams, and cross-venue search.
+
 # LDT: Layer-Decomposition Training Makes Networks More Generalizable
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b833ebb2b58743e8
 **Code**: https://github.com/ZaizuoTang/LDT  
 **Area**: Optimization / Training Methods / Domain Generalization  
 **Keywords**: Layer-Decomposition Training, Domain Generalization, Gradient Variance, Parameter Stability, Dynamic Parameter Update  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/](https://en.papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/)  
 
 ## TL;DR
 LDT decomposes network layers into stable and unstable layers based on gradient variance. It employs dual-branch cross-freezing and dynamic EMA updates to sever gradient interference from unstable layers to stable layers, thereby enhancing cross-domain generalization in super-resolution, classification, semantic segmentation, and NLP domain generalization tasks.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c9836cb71704106a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Envy-Free Allocation of Indivisible Goods via Noisy Queries
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.06361](https://arxiv.org/abs/2602.06361)  
 **Code**: None  
 **Area**: Multi-agent / Fair Allocation / Algorithmic Game Theory  
-**Keywords**: Envy-free allocation, noisy queries, Gaussian noise, Multi-armed bandits, sample complexity
+**Keywords**: Envy-free allocation, noisy queries, Gaussian noise, Multi-armed bandits, sample complexity  
+**Web**: [https://en.papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/](https://en.papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/)  
 
 ## TL;DR
 This paper establishes the first sample complexity benchmarks for the problem of "finding an envy-free allocation using noisy valuation queries." In a setting with two agents, additive Gaussian noise, $m$ items, and an optimal negative envy gap $\Delta$, the authors prove a tight bound of $\widetilde{\Theta}(m^{2.5}/\Delta^2)$ (when $\Delta\gg m^{1/4}$). The upper bound is achieved by a polynomial-time algorithm using non-adaptive queries and a single-item threshold rule, while the lower bound holds for adaptive queries and arbitrary computational time.

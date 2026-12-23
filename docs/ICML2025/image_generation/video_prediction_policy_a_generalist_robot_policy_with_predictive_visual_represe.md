@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e48c3bfb2b97efc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/video_prediction_policy_a_generalist_robot_policy_with_predictive_visual_represe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/video_prediction_policy_a_generalist_robot_policy_with_predictive_visual_represe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations
 
 **Conference**: ICML 2025 (Spotlight)  
 **arXiv**: [2412.14803](https://arxiv.org/abs/2412.14803)  
 **Code**: [Project Page](https://video-prediction-policy.github.io)  
 **Area**: Image Generation  
-**Keywords**: Video Diffusion Model, Predictive Visual Representation, Inverse Dynamics, Robot Manipulation, Generalist Policy
+**Keywords**: Video Diffusion Model, Predictive Visual Representation, Inverse Dynamics, Robot Manipulation, Generalist Policy  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/video_prediction_policy_a_generalist_robot_policy_with_predictive_visual_represe/](https://en.papernotes.org/ICML2025/image_generation/video_prediction_policy_a_generalist_robot_policy_with_predictive_visual_represe/)  
 
 ## TL;DR
 

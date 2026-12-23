@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa38dc0d97d81e4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeCoRL: Decoupling Reasoning Chains via Parallel Sub-Step Generation and Cascaded Reinforcement for Interpretable and Scalable RLHF
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19097](https://arxiv.org/abs/2511.19097)  
 **Code**: None  
 **Area**: LLM Reasoning / RLHF / Reward Modeling
-**Keywords**: reasoning chain decoupling, parallel sub-step generation, cascaded DRPO, interpretable rewards, modular reasoning
+**Keywords**: reasoning chain decoupling, parallel sub-step generation, cascaded DRPO, interpretable rewards, modular reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/](https://en.papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/)  
 
 ## TL;DR
 DeCoRL transforms CoT reasoning from monolithic sequential processing into an "orchestra-style" modular parallel collaboration — nine specialized sub-models (parsing / semantic / entity / fact-checking / style / quality / computation / verification / integration) generate reasoning sub-steps in parallel, coordinated via dual reward attribution (local quality + contribution) and cascaded DRPO optimization, achieving 80.8% on RM-Bench (surpassing all baselines), a 3.8× inference speedup, and a 22.7% improvement in interpretability.

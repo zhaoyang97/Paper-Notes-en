@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26b0d5f34bb9a413
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/) for clean math rendering, diagrams, and cross-venue search.
+
 # HoloFair: Unified T2I Fairness Evaluation and Fair-GRPO Debiasing
 
 **Conference**: ICML2026  
 **arXiv**: [2605.24687](https://arxiv.org/abs/2605.24687)  
 **Code**: https://github.com/1059684669/HoloFair (Available)  
 **Area**: AI Safety / Fairness / Text-to-Image / RL Alignment  
-**Keywords**: T2I Fairness, MGBI, SpaFreq Classifier, Fair-GRPO, Multi-attribute Reward
+**Keywords**: T2I Fairness, MGBI, SpaFreq Classifier, Fair-GRPO, Multi-attribute Reward  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/](https://en.papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/)  
 
 ## TL;DR
 This paper constructs HoloFair, a unified fairness benchmark for T2I models (comprising a SpaFreq dual-stream attribute classifier + MGBI multi-attribute geometric mean metric). Based on this, it proposes Fair-GRPO: using log-ratio multi-attribute per-prompt rewards + KL-regularized GRPO, it improves MGBI from 0.5211 to 0.6772 (+29.9%) on SD3.5-Medium while maintaining or slightly improving image quality.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1d848d37587d1cfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/eru-kg_efficient_reference-aligned_unsupervised_keyphrase_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/eru-kg_efficient_reference-aligned_unsupervised_keyphrase_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ERU-KG: Efficient Reference-aligned Unsupervised Keyphrase Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24219](https://arxiv.org/abs/2505.24219)  
 **Code**: [https://github.com/louisdo/eru-kg](https://github.com/louisdo/eru-kg)  
 **Area**: Others  
-**Keywords**: Unsupervised keyphrase generation, Informativeness estimation, Reference alignment, Phraseness modeling, Text retrieval
+**Keywords**: Unsupervised keyphrase generation, Informativeness estimation, Reference alignment, Phraseness modeling, Text retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/others/eru-kg_efficient_reference-aligned_unsupervised_keyphrase_generation/](https://en.papernotes.org/ACL2025/others/eru-kg_efficient_reference-aligned_unsupervised_keyphrase_generation/)  
 
 ## TL;DR
 

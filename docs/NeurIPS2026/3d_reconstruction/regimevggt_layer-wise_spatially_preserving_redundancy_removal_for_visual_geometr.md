@@ -13,13 +13,17 @@ tags:
   - "Key-Value Downsampling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.18439](https://arxiv.org/abs/2606.18439)  
 **OpenReview**: [https://openreview.net/forum?id=1a4VUxz0sm](https://openreview.net/forum?id=1a4VUxz0sm)  
 **Area**: 3D Reconstruction & Rendering
-**Keywords**: 3D Reconstruction, Feed-Forward Visual Geometry Transformer, Training-Free Acceleration, Token Merging, Key-Value Downsampling
+**Keywords**: 3D Reconstruction, Feed-Forward Visual Geometry Transformer, Training-Free Acceleration, Token Merging, Key-Value Downsampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr/)  
 
 ## TL;DR
 

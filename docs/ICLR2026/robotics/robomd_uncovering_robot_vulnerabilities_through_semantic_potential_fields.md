@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bf8ea9ab46298cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gsrw1vxq1G](https://openreview.net/forum?id=Gsrw1vxq1G)  
 **Code**: https://github.com/somsagar07/RoboMD (Available)  
 **Area**: Robotics / Embodied AI / AI Safety  
-**Keywords**: Failure Diagnosis, Policy Robustness, Vision-Language Embedding, Potential Fields, Deep Reinforcement Learning
+**Keywords**: Failure Diagnosis, Policy Robustness, Vision-Language Embedding, Potential Fields, Deep Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/](https://en.papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/)  
 
 ## TL;DR
 A standalone deep RL "diagnostic policy" $\pi_{MD}$ is trained to search a continuous vision-language embedding space learned from limited success/failure data. By treating this space as a "potential field" that drifts toward failure regions and away from success regions, the framework predicts where a robot manipulation policy $\pi_R$ will fail under environmental changes without extensive real-world trials—uncovering up to 23% more unique vulnerabilities than SOTA vision-language baselines.

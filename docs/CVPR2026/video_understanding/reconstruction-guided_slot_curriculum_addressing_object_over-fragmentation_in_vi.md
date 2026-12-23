@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14aa05c3fb4ea212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/reconstruction-guided_slot_curriculum_addressing_object_over-fragmentation_in_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/reconstruction-guided_slot_curriculum_addressing_object_over-fragmentation_in_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstruction-Guided Slot Curriculum: Addressing Object Over-Fragmentation in Video Object-Centric Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22758](https://arxiv.org/abs/2603.22758)  
 **Code**: [GitHub](https://github.com/wjun0830/SlotCurri)  
 **Area**: Video Understanding / Object-Centric Learning  
-**Keywords**: Object-Centric Representation, Over-Fragmentation, Curriculum Learning, Slot Attention, Video Segmentation
+**Keywords**: Object-Centric Representation, Over-Fragmentation, Curriculum Learning, Slot Attention, Video Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/reconstruction-guided_slot_curriculum_addressing_object_over-fragmentation_in_vi/](https://en.papernotes.org/CVPR2026/video_understanding/reconstruction-guided_slot_curriculum_addressing_object_over-fragmentation_in_vi/)  
 
 ## TL;DR
 

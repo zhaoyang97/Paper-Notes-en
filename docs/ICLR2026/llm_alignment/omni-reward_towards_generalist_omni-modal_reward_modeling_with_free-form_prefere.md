@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3cc37e98e7b736d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Reward: Towards Generalist Omni-Modal Reward Modeling with Free-Form Preferences
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9C4gVbPqSy](https://openreview.net/forum?id=9C4gVbPqSy)  
 **Code**: https://github.com/HongbangYuan/OmniReward  
 **Area**: Alignment RLHF / Multi-modal VLM / Reward Modeling  
-**Keywords**: Reward Model, Omni-modal, Free-form Preference, RLHF, Bradley-Terry
+**Keywords**: Reward Model, Omni-modal, Free-form Preference, RLHF, Bradley-Terry  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/](https://en.papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/)  
 
 ## TL;DR
 This paper proposes Omni-Reward, which extends reward modeling from "text/image only with fixed binary preferences" to "covering text/image/video/audio/3D with dynamic scoring based on free-form text preferences." It introduces a unified benchmark (Omni-RewardBench, 5 modalities, 9 tasks), a large-scale preference dataset (Omni-RewardData, 248K general + 69K instruction-tuned pairs), and two reward models (Discriminative BT version + Generative R1 version). Omni-Reward achieves a 20% gain over its base model on its own benchmark and reaches or exceeds SOTA on public leaderboards like VL-RewardBench.

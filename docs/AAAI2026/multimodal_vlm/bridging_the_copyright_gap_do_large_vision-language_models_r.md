@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e33a04df36225bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/bridging_the_copyright_gap_do_large_vision-language_models_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/bridging_the_copyright_gap_do_large_vision-language_models_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Copyright Gap: Do Large Vision-Language Models Recognize and Respect Copyrighted Content?
 
 **Conference**: AAAI 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: 8e33a04df36225bf
 **Code**: [https://github.com/bluedream02/CopyGuard](https://github.com/bluedream02/CopyGuard)  
 **Area**: Multimodal VLM / AI Safety / Copyright Compliance  
 **Keywords**: VLM copyright compliance, multimodal benchmark, copyright notice, CopyGuard, tool-augmented defense  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/bridging_the_copyright_gap_do_large_vision-language_models_r/](https://en.papernotes.org/AAAI2026/multimodal_vlm/bridging_the_copyright_gap_do_large_vision-language_models_r/)  
 
 ## TL;DR
 This paper presents the first systematic evaluation of LVLMs' ability to recognize and respect copyrighted content in multimodal contexts. It constructs a large-scale benchmark of 50,000 multimodal query–content pairs, finds that 11 out of 12 SOTA LVLMs fail to refuse infringing requests even when explicit copyright notices are present, and proposes CopyGuard—a tool-augmented framework that raises the infringement rejection rate from ~3% to ~62%.

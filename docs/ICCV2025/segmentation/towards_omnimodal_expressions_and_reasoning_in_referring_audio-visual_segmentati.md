@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4c9a798c2e0c43a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Omnimodal Expressions and Reasoning in Referring Audio-Visual Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22886](https://arxiv.org/abs/2507.22886)  
 **Code**: [OmniAVS](https://henghuiding.com/OmniAVS/)  
 **Area**: Image Segmentation
-**Keywords**: Audio-visual segmentation, omnimodal referring, reasoning segmentation, multimodal large language models, query propagation
+**Keywords**: Audio-visual segmentation, omnimodal referring, reasoning segmentation, multimodal large language models, query propagation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/](https://en.papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/)  
 
 ## TL;DR
 

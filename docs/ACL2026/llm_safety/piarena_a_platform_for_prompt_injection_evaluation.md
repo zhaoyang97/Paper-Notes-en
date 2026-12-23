@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddad67648ac87bd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PIArena: A Platform for Prompt Injection Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08499](https://arxiv.org/abs/2604.08499)  
 **Code**: [https://github.com/sleeepeer/PIArena](https://github.com/sleeepeer/PIArena)  
 **Area**: LLM Evaluation  
-**Keywords**: Prompt Injection Attack, Defense Evaluation Platform, Adaptive Attack, LLM Security, Benchmark Unification
+**Keywords**: Prompt Injection Attack, Defense Evaluation Platform, Adaptive Attack, LLM Security, Benchmark Unification  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/](https://en.papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/)  
 
 ## TL;DR
 This paper proposes PIArena, a unified and extensible evaluation platform for Prompt Injection. It integrates multiple SOTA attack and defense methods, supports plug-and-play evaluation, and introduces a policy-based adaptive attack method. It systematically reveals key limitations of existing defenses in terms of generalization, adaptive attacks, and task alignment scenarios.

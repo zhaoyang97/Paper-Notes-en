@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4a7bd55b1126268c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dynamic-editor_training-free_text-driven_4d_scene_editing_with_multimodal_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dynamic-editor_training-free_text-driven_4d_scene_editing_with_multimodal_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic-eDiTor: Training-Free Text-Driven 4D Scene Editing with Multimodal Diffusion Transformer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4a7bd55b1126268c
 **Code**: https://di-lee.github.io/dynamic-eDiTor/ (Project page available)  
 **Area**: Diffusion Models / 4D Scene Editing  
 **Keywords**: 4D Gaussian Splatting, Text-driven Editing, MM-DiT, Spatio-temporal Consistency, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dynamic-editor_training-free_text-driven_4d_scene_editing_with_multimodal_diffus/](https://en.papernotes.org/CVPR2026/image_generation/dynamic-editor_training-free_text-driven_4d_scene_editing_with_multimodal_diffus/)  
 
 ## TL;DR
 Multi-view videos are organized into a "camera $\times$ time" grid. By leveraging the dual-stream self-attention of MM-DiT, adjacent viewpoint and temporal features are fused simultaneously within local subgrids. This consistency is propagated across the entire grid using token inheritance and flow-guided token replacement. The edited frames are then used to optimize a pre-trained 4DGS without further training.

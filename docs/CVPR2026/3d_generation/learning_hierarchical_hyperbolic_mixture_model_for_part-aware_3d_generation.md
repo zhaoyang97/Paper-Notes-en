@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6a26f87d6276158
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Hierarchical Hyperbolic Mixture Model for Part-aware 3D Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Learning_Hierarchical_Hyperbolic_Mixture_Model_for_Part-aware_3D_Generation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: Part-aware 3D generation, Hyperbolic space, Hierarchical mixture model, Geodesic diffusion, Riemannian ODE solver
+**Keywords**: Part-aware 3D generation, Hyperbolic space, Hierarchical mixture model, Geodesic diffusion, Riemannian ODE solver  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/](https://en.papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/)  
 
 ## TL;DR
 This paper embeds the hierarchical semantics of 3D object parts into hyperbolic space. It proposes the Hierarchical Hyperbolic Mixture Model (H2MM), a geodesic diffusion process that decouples radial and angular noise, and a high-order Riemannian ODE solver that preserves manifold geometry. The method achieves state-of-the-art results in quality (FID/KID) and speed for unconditional, category-conditional, and multimodal 3D generation.

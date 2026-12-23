@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 097f12092dd1b59d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/crowdgaussian_reconstructing_high-fidelity_3d_gaussians_for_human_crowd_from_a_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/crowdgaussian_reconstructing_high-fidelity_3d_gaussians_for_human_crowd_from_a_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrowdGaussian: Reconstructing High-Fidelity 3D Gaussians for Human Crowd from a Single Image
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17779](https://arxiv.org/abs/2603.17779)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Human Reconstruction, 3D Gaussian Splatting, Occlusion Recovery, Diffusion Refinement, Crowd Scenes
+**Keywords**: Human Reconstruction, 3D Gaussian Splatting, Occlusion Recovery, Diffusion Refinement, Crowd Scenes  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/crowdgaussian_reconstructing_high-fidelity_3d_gaussians_for_human_crowd_from_a_s/](https://en.papernotes.org/CVPR2026/human_understanding/crowdgaussian_reconstructing_high-fidelity_3d_gaussians_for_human_crowd_from_a_s/)  
 
 ## TL;DR
 

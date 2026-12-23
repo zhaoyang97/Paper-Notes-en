@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa645c7db6dca322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/efficient_learned_image_compression_without_entropy_coding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/efficient_learned_image_compression_without_entropy_coding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Learned Image Compression without Entropy Coding
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23323](https://arxiv.org/abs/2605.23323)  
 **Code**: TBD  
 **Area**: Model Compression / Learned Image Coding / Generative Compression  
-**Keywords**: Learned image compression, entropy-free coding, vector quantization, context reparameterization, GPU parallelism
+**Keywords**: Learned image compression, entropy-free coding, vector quantization, context reparameterization, GPU parallelism  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/efficient_learned_image_compression_without_entropy_coding/](https://en.papernotes.org/ICML2026/model_compression/efficient_learned_image_compression_without_entropy_coding/)  
 
 ## TL;DR
 EF-LIC replaces the slow and serial entropy coding module in the learned image compression pipeline with a two-step approach: "unconstrained vector quantization to maximize index entropy + representation-domain context reparameterization to eliminate latent correlations." It is theoretically proven that its R–D performance can approach that of entropy coding schemes. In practice, it saves 67.86% bitrate compared to MS-ILLM on Kodak/LPIPS and achieves 10x faster decoding.

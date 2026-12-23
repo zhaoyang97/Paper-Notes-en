@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 582937cec46c70b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # View-Aware Semantic Alignment for Aerial-Ground Person Re-Identification
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.18192](https://arxiv.org/abs/2605.18192)  
 **Code**: https://github.com/Cat-Zero/ViSA (Available)  
 **Area**: Human Understanding / Person Re-Identification  
-**Keywords**: Aerial-Ground Person Re-Identification, View-aware, Mixture of Experts, Graph Convolution, Feature Decoupling
+**Keywords**: Aerial-Ground Person Re-Identification, View-aware, Mixture of Experts, Graph Convolution, Feature Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/](https://en.papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/)  
 
 ## TL;DR
 To address the drastic viewpoint differences between UAVs and ground cameras in Aerial-Ground Person Re-Identification (AGPReID), this paper proposes ViSA. Instead of pursuing forced "view-invariant" alignment of shared parts, it utilizes a set of Expert-driven Token Generation Modules (ETGM) to generate adaptive semantic queries. These queries are then anchored to their responsive local regions using a Dual-branch Local Fusion Module (DLFM) through graph reasoning. This simultaneously preserves view-invariant and view-specific identity cues, achieving a $10.06\%$ mAP improvement on the CARGO cross-view protocol.

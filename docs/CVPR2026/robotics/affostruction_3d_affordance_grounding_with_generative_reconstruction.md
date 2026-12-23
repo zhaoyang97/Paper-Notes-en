@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dc8727691c0bad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Affostruction: 3D Affordance Grounding with Generative Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.09211](https://arxiv.org/abs/2601.09211)  
 **Code**: [Project Page](https://chrockey.github.io/Affostruction/)  
 **Area**: Robotics  
-**Keywords**: 3D Affordance, Generative Reconstruction, Sparse Voxel Fusion, Flow Matching, Active View Selection
+**Keywords**: 3D Affordance, Generative Reconstruction, Sparse Voxel Fusion, Flow Matching, Active View Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/](https://en.papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 295867521d931c26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/virtue_visual-interactive_text-image_universal_embedder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/virtue_visual-interactive_text-image_universal_embedder/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIRTUE: Visual-Interactive Text-Image Universal Embedder
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00523](https://arxiv.org/abs/2510.00523)  
 **Code**: [GitHub](https://github.com/sony/virtue)  
 **Area**: Image Segmentation (Multimodal Embedding/Visual Interaction)  
-**Keywords**: visual prompt, embedding model, SAM2, VLM, visual-interactive, retrieval
+**Keywords**: visual prompt, embedding model, SAM2, VLM, visual-interactive, retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/virtue_visual-interactive_text-image_universal_embedder/](https://en.papernotes.org/ICLR2026/segmentation/virtue_visual-interactive_text-image_universal_embedder/)  
 
 ## TL;DR
 

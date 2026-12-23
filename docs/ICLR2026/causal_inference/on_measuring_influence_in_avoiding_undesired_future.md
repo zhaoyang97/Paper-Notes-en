@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41533ca6653d01fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Measuring Influence in Avoiding Undesired Future
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VHdF91MvJq](https://openreview.net/forum?id=VHdF91MvJq)  
 **Code**: TBD  
 **Area**: Causal Inference / Decision Making  
-**Keywords**: Influence measurement, Avoiding Undesired Future (AUF), Maximum Expected Utility, Causal Effect, Monte Carlo Tree Search
+**Keywords**: Influence measurement, Avoiding Undesired Future (AUF), Maximum Expected Utility, Causal Effect, Monte Carlo Tree Search  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/](https://en.papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/)  
 
 ## TL;DR
 This paper proposes a new influence measure, **influence power (InP)**, for the "Avoiding Undesired Future" (AUF) problem. It measures how much the probability of reaching a target is increased by "actively modifying an actionable variable" compared to "letting it occur naturally." The paper theoretically proves that influence is not equivalent to causal effect (weakly causal or even non-causal variables can be highly useful) and provides a practical algorithm to estimate this quantity from observational data using Monte Carlo Tree Search.

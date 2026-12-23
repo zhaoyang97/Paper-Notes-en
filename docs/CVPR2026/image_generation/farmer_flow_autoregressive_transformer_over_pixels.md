@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fcea7dab8ba5077
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/) for clean math rendering, diagrams, and cross-venue search.
+
 # FARMER: Flow AutoRegressive Transformer over Pixels
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_FARMER_Flow_AutoRegressive_Transformer_over_Pixels_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Models / Autoregressive Generation  
-**Keywords**: Normalizing Flows, Autoregressive Generation, Pixel-level Modeling, Exact Likelihood, Dimensionality Reduction
+**Keywords**: Normalizing Flows, Autoregressive Generation, Pixel-level Modeling, Exact Likelihood, Dimensionality Reduction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/](https://en.papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/)  
 
 ## TL;DR
 FARMER integrates invertible Autoregressive Flows (AF) and Autoregressive Transformers (AR) into an end-to-end framework, performing generation and exact likelihood estimation directly on raw pixels. By using AF to transform images into latent sequences and AR to implicitly model the distribution of these sequences—supported by self-supervised dimensionality reduction, one-step distillation, and resampling-based CFG—it reduces the FID on ImageNet $256 \times 256$ from 6.64 (JetFormer) to 3.60.

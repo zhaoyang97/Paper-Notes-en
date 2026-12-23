@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6820ebc2ca90626c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # HYDRA: A Hyper Agent for Dynamic Compositional Visual Reasoning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12884](https://arxiv.org/abs/2403.12884)  
 **Code**: [https://github.com/ControlNet/HYDRA](https://github.com/ControlNet/HYDRA)  
 **Area**: LLM Agent  
-**Keywords**: compositional visual reasoning, reinforcement-learning, LLM agent, dynamic planning, visual foundation models
+**Keywords**: compositional visual reasoning, reinforcement-learning, LLM agent, dynamic planning, visual foundation models  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/](https://en.papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)  
 
 ## TL;DR
 (Note: Brief note based on abstract) This paper proposes HYDRA, a multi-stage dynamic compositional visual reasoning framework. Through the collaboration of three modules—a Planner, a reinforcement learning cognitive controller (RL Agent), and a Reasoner—it achieves reliable and progressive visual reasoning, reaching SOTA performance on multiple datasets including RefCOCO/RefCOCO+, OK-VQA, and GQA.

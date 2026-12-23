@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7260d84357790bec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thermally Activated Dual-Modal Adversarial Clothing against AI Surveillance Systems
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.09829](https://arxiv.org/abs/2511.09829)  
 **Code**: None (Supplementary material contains video demo)  
 **Area**: Safety  
-**Keywords**: Adversarial patch, physical adversarial attack, visible-infrared dual-modal, thermochromism, privacy protection
+**Keywords**: Adversarial patch, physical adversarial attack, visible-infrared dual-modal, thermochromism, privacy protection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/](https://en.papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/)  
 
 ## TL;DR
 This paper presents a "normally black T-shirt" that reveals adversarial patterns after 50 seconds of heating. By combining thermochromic dyes with flexible heating pads, a polygon-shaped adversarial patch is hidden within the fabric. Heating triggers color changes to deceive visible light detectors and thermal distribution changes to deceive infrared detectors, maintaining an Attack Success Rate (ASR) over 80% for pedestrian detection in real-world surveillance scenarios.

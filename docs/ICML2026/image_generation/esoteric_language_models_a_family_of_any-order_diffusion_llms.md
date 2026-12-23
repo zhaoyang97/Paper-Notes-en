@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ddcc8bed4c0436a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Esoteric Language Models: A Family of Any-Order Diffusion LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.01928](https://arxiv.org/abs/2506.01928)  
 **Code**: https://s-sahoo.com/Eso-LMs (Available)  
 **Area**: LLM Pre-training / Discrete Diffusion Language Models  
-**Keywords**: Masked Diffusion LM, Any-Order AR, KV Cache, Causal Attention, Hybrid Training
+**Keywords**: Masked Diffusion LM, Any-Order AR, KV Cache, Causal Attention, Hybrid Training  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/](https://en.papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/)  
 
 ## TL;DR
 Eso-LMs deeply integrate AR and Masked Diffusion at the loss, attention, and sampling levels. By utilizing a "causal-on-shuffled-sequence" denoising Transformer, it simultaneously supports parallel diffusion and left-to-right AR. This marks the **first time an MDM can utilize exact KV cache during the diffusion phase**, achieving 14–65× speedups over MDLM and 3–4× over BD3-LM on OWT long contexts, while reaching SOTA on the speed–quality Pareto frontier.

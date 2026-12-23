@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fef9f67416b48a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/d2dewarp_dual_dimensions_geometric_representation_learning_based_document_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/d2dewarp_dual_dimensions_geometric_representation_learning_based_document_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # D2Dewarp: Dual Dimensions Geometric Representation Learning Based Document Image Dewarping
 
 **Conference**: CVPR 2026  
 **arXiv**: [2507.08492](https://arxiv.org/abs/2507.08492)  
 **Code**: [Available](https://github.com/xiaomore/D2Dewarp)  
 **Area**: Self-Supervised Learning / Document Image Understanding  
-**Keywords**: Document Dewarping, Dual Dimension, Geometric Lines, UNet, HV Fusion
+**Keywords**: Document Dewarping, Dual Dimension, Geometric Lines, UNet, HV Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/d2dewarp_dual_dimensions_geometric_representation_learning_based_document_image_/](https://en.papernotes.org/CVPR2026/self_supervised/d2dewarp_dual_dimensions_geometric_representation_learning_based_document_image_/)  
 
 ## TL;DR
 

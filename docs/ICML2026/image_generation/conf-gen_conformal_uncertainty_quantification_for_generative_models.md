@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3de1edc1f0d555a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/conf-gen_conformal_uncertainty_quantification_for_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/conf-gen_conformal_uncertainty_quantification_for_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conf-Gen: Conformal Uncertainty Quantification for Generative Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3de1edc1f0d555a9
 **Code**: https://github.com/layer6ai-labs/conf-gen (Available)  
 **Area**: Uncertainty Quantification / Generative Models  
 **Keywords**: Conformal Prediction, Uncertainty Quantification, Generative Models, Conformal Risk Control, Selection Functions  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/conf-gen_conformal_uncertainty_quantification_for_generative_models/](https://en.papernotes.org/ICML2026/image_generation/conf-gen_conformal_uncertainty_quantification_for_generative_models/)  
 
 ## TL;DR
 The Conf-Gen framework is proposed to extend Conformal Risk Control (CRC) to generative tasks. Using parameterized selection functions and admissibility functions, it provides formal uncertainty guarantees for tasks such as LLM QA, image generation, dialogue systems, and AI agents, while relaxing theoretical assumptions like the monotonicity of CRC.

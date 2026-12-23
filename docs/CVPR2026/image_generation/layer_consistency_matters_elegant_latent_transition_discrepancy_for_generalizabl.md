@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78b7f6a8ec7f1775
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/layer_consistency_matters_elegant_latent_transition_discrepancy_for_generalizabl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/layer_consistency_matters_elegant_latent_transition_discrepancy_for_generalizabl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layer Consistency Matters: Elegant Latent Transition Discrepancy for Generalizable Synthetic Image Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.10598](https://arxiv.org/abs/2603.10598)  
 **Code**: [https://github.com/yywencs/LTD](https://github.com/yywencs/LTD)  
 **Area**: Image Generation / AI-Generated Image Detection  
-**Keywords**: Synthetic Image Detection, Layer Transition Discrepancy, CLIP-ViT, Cross-domain Generalization, Dynamic Layer Selection
+**Keywords**: Synthetic Image Detection, Layer Transition Discrepancy, CLIP-ViT, Cross-domain Generalization, Dynamic Layer Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/layer_consistency_matters_elegant_latent_transition_discrepancy_for_generalizabl/](https://en.papernotes.org/CVPR2026/image_generation/layer_consistency_matters_elegant_latent_transition_discrepancy_for_generalizabl/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c174ee1bbfa7fbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeSearch: Automated Red-Teaming of LLM-Based Search Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.23694](https://arxiv.org/abs/2509.23694)  
 **Code**: https://github.com/jianshuod/SafeSearch  
 **Area**: LLM Safety / Agent Safety / Red-Teaming Evaluation  
-**Keywords**: Search Agents, Unreliable Search Results, Red-Teaming Evaluation, Indirect Prompt Injection, Misinformation
+**Keywords**: Search Agents, Unreliable Search Results, Red-Teaming Evaluation, Indirect Prompt Injection, Misinformation  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/](https://en.papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/)  
 
 ## TL;DR
 This paper introduces SafeSearch, a fully automated, sandboxed, and scalable red-teaming framework that evaluates search agent safety by injecting a single LLM-generated unreliable webpage into real search results. Through systematic evaluation of 17 LLMs across 3 agent scaffolds using 300 test cases, the study finds a peak ASR of 90.5% and demonstrates that common reminder-based defenses are largely ineffective.

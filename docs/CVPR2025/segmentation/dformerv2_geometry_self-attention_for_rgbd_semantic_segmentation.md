@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98cadbb87e09b58b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/dformerv2_geometry_self-attention_for_rgbd_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/dformerv2_geometry_self-attention_for_rgbd_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DFormerv2: Geometry Self-Attention for RGBD Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.04701](https://arxiv.org/abs/2504.04701)  
 **Code**: [https://github.com/VCIP-RGBD/DFormer](https://github.com/VCIP-RGBD/DFormer)  
 **Area**: Segmentation  
-**Keywords**: RGBD segmentation, geometric prior, depth map, self-attention improvement, semantic segmentation
+**Keywords**: RGBD segmentation, geometric prior, depth map, self-attention improvement, semantic segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/dformerv2_geometry_self-attention_for_rgbd_semantic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/dformerv2_geometry_self-attention_for_rgbd_semantic_segmentation/)  
 
 ## TL;DR
 Proposes utilizing the depth map directly as a geometric prior instead of encoding it through neural networks. It designs Geometry Self-Attention (GSA) to fuse depth distance and spatial distance into decay factors that modulate attention weights, matching or surpassing dual-encoder RGBD segmentation methods with approximately half the FLOPs.

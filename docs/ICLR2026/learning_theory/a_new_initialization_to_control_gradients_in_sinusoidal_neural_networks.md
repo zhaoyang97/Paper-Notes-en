@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 03a20269f73c94f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # A New Initialization to Control Gradients in Sinusoidal Neural Networks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 03a20269f73c94f1
 **Code**: Yes (experimental code provided in supplementary materials)  
 **Area**: Learning Theory  
 **Keywords**: SIREN, Implicit Neural Representation, Initialization, Gradient Stability, Neural Tangent Kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/](https://en.papernotes.org/ICLR2026/learning_theory/a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/)  
 
 ## TL;DR
 

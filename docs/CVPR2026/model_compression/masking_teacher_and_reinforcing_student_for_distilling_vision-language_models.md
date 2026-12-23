@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d09a331ccede290
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/masking_teacher_and_reinforcing_student_for_distilling_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/masking_teacher_and_reinforcing_student_for_distilling_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masking Teacher and Reinforcing Student for Distilling Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Masking_Teacher_and_Reinforcing_Student_for_Distilling_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Model Compression / Multimodal VLM  
-**Keywords**: Knowledge Distillation, Vision-Language Models, Weight Masking, Progressive Distillation, Offline Reinforcement Learning
+**Keywords**: Knowledge Distillation, Vision-Language Models, Weight Masking, Progressive Distillation, Offline Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/masking_teacher_and_reinforcing_student_for_distilling_vision-language_models/](https://en.papernotes.org/CVPR2026/model_compression/masking_teacher_and_reinforcing_student_for_distilling_vision-language_models/)  
 
 ## TL;DR
 Masters bridges the teacher-student capacity gap through a progressive strategy that masks teacher weights by magnitude and gradually restores them during training. This is combined with offline RL driven by accuracy and distillation transferability rewards, enabling compact VLMs to stably absorb knowledge and outperform same-sized models across 13 multimodal benchmarks.

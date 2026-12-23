@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 55570970b0164045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActivePolicy: Active Gaussian Reconstruction and Optimization Strategy Based on Global-Local Information Gain
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 55570970b0164045
 **Code**: None  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Active Reconstruction, 3D Gaussian Splatting, Next-Best-View, Graph Spectral Analysis, Floater Suppression  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/](https://en.papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/)  
 
 ## TL;DR
 ActivePolicy reformulates the next-best-view (NBV) selection in active 3D Gaussian reconstruction as a **graph spectral stability optimization problem**. It constructs a GL-Graph that concurrently encodes geometric uncertainty, rendering quality, and viewpoint redundancy, and selects viewpoints using the Fiedler vector of the normalized Laplacian. Furthermore, a floater detection and confidence-weighted random dropout scheme (4D-Reg) based on Riemannian depth manifold inconsistency is proposed to suppress overfitting under sparse viewpoints, achieving state-of-the-art (SOTA) geometric completeness and rendering fidelity on Replica/MP3D.

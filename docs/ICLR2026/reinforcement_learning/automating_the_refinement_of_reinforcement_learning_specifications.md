@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0b541e11f56bbae8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automating the Refinement of Reinforcement Learning Specifications
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0b541e11f56bbae8
 **Code**: [https://ambadkar.com/autospec](https://ambadkar.com/autospec)  
 **Area**: reinforcement learning  
 **Keywords**: specification-guided reinforcement learning, SpectRL, logic specification refinement, abstraction graph, reach-avoid, formal soundness  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/](https://en.papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/)  
 
 ## TL;DR
 The AUTOSPEC framework is proposed to diagnose "undearnable policies due to coarse logic specifications" as failures on specific edges of an abstraction graph. It automatically refines specifications using four soundness-preserving operations (modifying predicates, inserting landmarks, splitting start regions, and finding alternative paths), enabling existing specification-guided RL algorithms to solve previously unsolvable tasks.

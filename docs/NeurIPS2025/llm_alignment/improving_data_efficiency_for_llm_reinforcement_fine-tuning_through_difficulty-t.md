@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2c46e97d028932c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/improving_data_efficiency_for_llm_reinforcement_fine-tuning_through_difficulty-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/improving_data_efficiency_for_llm_reinforcement_fine-tuning_through_difficulty-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Data Efficiency for LLM Reinforcement Fine-tuning Through Difficulty-targeted Online Data Selection and Rollout Replay
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05316](https://arxiv.org/abs/2506.05316)  
 **Code**: [GitHub](https://github.com/ASTRAL-Group/data-efficient-llm-rl/)  
 **Area**: LLM Alignment
-**Keywords**: LLM reinforcement fine-tuning, data efficiency, adaptive difficulty, online data selection, experience replay, GRPO
+**Keywords**: LLM reinforcement fine-tuning, data efficiency, adaptive difficulty, online data selection, experience replay, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/improving_data_efficiency_for_llm_reinforcement_fine-tuning_through_difficulty-t/](https://en.papernotes.org/NeurIPS2025/llm_alignment/improving_data_efficiency_for_llm_reinforcement_fine-tuning_through_difficulty-t/)  
 
 ## TL;DR
 

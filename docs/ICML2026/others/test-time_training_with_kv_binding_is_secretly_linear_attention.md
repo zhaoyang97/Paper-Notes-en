@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fe24f624f2177296
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Training with KV Binding Is Secretly Linear Attention
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.21204](https://arxiv.org/abs/2602.21204)  
 **Code**: https://research.nvidia.com/labs/sil/projects/tttla/ (Available)  
 **Area**: Sequence Modeling / Transformer Alternatives / Linear Attention  
-**Keywords**: Test-Time Training, TTT-KVB, Linear Attention, Parallelization, Architecture Simplification
+**Keywords**: Test-Time Training, TTT-KVB, Linear Attention, Parallelization, Architecture Simplification  
+**Web**: [https://en.papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/](https://en.papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/)  
 
 ## TL;DR
 This paper employs four "memory paradox" counterexamples and a set of rigorous expansion theorems to prove that TTT with KV-binding inner loops (such as LaCT and ViTTT) remains a "learned linear attention operator" even when utilizing multi-layer MLPs and momentum. Based on this, the authors simplify and parallelize it into standard linear attention, achieving a $4\times$ throughput increase with almost no performance degradation.

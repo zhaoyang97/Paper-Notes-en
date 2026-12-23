@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f12a326280ca898f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/online_mixture_of_experts_no-regret_learning_for_optimal_collective_decision-mak/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/online_mixture_of_experts_no-regret_learning_for_optimal_collective_decision-mak/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Mixture of Experts: No-Regret Learning for Optimal Collective Decision-Making
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21788](https://arxiv.org/abs/2510.21788)  
 **Code**: None  
 **Area**: Online Learning / Ensemble Methods
-**Keywords**: online learning, mixture of experts, bandit, no-regret, LLM ensemble
+**Keywords**: online learning, mixture of experts, bandit, no-regret, LLM ensemble  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/online_mixture_of_experts_no-regret_learning_for_optimal_collective_decision-mak/](https://en.papernotes.org/NeurIPS2025/model_compression/online_mixture_of_experts_no-regret_learning_for_optimal_collective_decision-mak/)  
 
 ## TL;DR
 This paper proposes an Online Mixture of Experts (OMoE) framework comprising two algorithms — UCB-Successive Elimination and Online Weighted Majority Voting — with theoretical no-regret guarantees, and applies them to the online dynamic aggregation of LLM experts.

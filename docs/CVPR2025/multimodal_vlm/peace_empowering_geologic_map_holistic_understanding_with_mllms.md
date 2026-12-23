@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dda975e5575d079
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PEACE: Empowering Geologic Map Holistic Understanding with MLLMs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06184](https://arxiv.org/abs/2501.06184)  
 **Code**: None  
 **Area**: Human understanding / Multimodal VLM  
-**Keywords**: Geologic Map Understanding, Multimodal Large Language Models (MLLMs), AI Agent, Domain Knowledge Injection, Benchmark
+**Keywords**: Geologic Map Understanding, Multimodal Large Language Models (MLLMs), AI Agent, Domain Knowledge Injection, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/](https://en.papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/)  
 
 ## TL;DR
 This paper constructs the first geologic map understanding benchmark, GeoMap-Bench (covering 5 capabilities, 25 tasks, and 3,864 questions), and proposes GeoMap-Agent (hierarchical information extraction + domain knowledge injection + enhanced QA), which significantly outperforms GPT-4o (scoring 0.811 overall vs. 0.369) in geologic map understanding.

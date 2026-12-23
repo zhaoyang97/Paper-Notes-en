@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2db80170b878c24a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 2db80170b878c24a
 **Code**: [https://github.com/caoyunkang/AdaCLIP](https://github.com/caoyunkang/AdaCLIP) (open-source, 298⭐)  
 **Area**: Medical Images  
 **Keywords**: Zero-Shot Anomaly Detection, CLIP, Learnable Prompts, Static Prompts, Dynamic Prompts  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/](https://en.papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)  
 
 ## TL;DR
 By concurrently incorporating static (globally shared) and dynamic (instance-specifically generated) learnable prompts into CLIP, and using auxiliary anomaly detection data for optimization, this method establishes a zero-shot SOTA on 14 industrial and medical anomaly detection datasets. The core innovation lies in the hybrid prompt design that achieves dual-tier adaptation at both the "task" and "instance" levels.

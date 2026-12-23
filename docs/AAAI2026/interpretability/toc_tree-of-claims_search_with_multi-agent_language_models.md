@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8b43c745d45629f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/toc_tree-of-claims_search_with_multi-agent_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/toc_tree-of-claims_search_with_multi-agent_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToC: Tree-of-Claims Search with Multi-Agent Language Models
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.16972](https://arxiv.org/abs/2511.16972)  
 **Code**: [ysy2003/ToC](https://github.com/ysy2003/ToC)  
 **Area**: Interpretability
-**Keywords**: Patent claim optimization, Monte Carlo Tree Search, multi-agent collaboration, uncertainty-awareness, structured editing
+**Keywords**: Patent claim optimization, Monte Carlo Tree Search, multi-agent collaboration, uncertainty-awareness, structured editing  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/toc_tree-of-claims_search_with_multi-agent_language_models/](https://en.papernotes.org/AAAI2026/interpretability/toc_tree-of-claims_search_with_multi-agent_language_models/)  
 
 ## TL;DR
 

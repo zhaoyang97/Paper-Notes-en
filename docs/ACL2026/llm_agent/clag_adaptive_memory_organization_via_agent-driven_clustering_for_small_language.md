@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a74c22f4fb8cef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLAG: Adaptive Memory Organization via Agent-Driven Clustering for Small Language Model Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.15421](https://arxiv.org/abs/2603.15421)  
 **Code**: [https://github.com/dmis-lab/CLAG](https://github.com/dmis-lab/CLAG)  
 **Area**: Model Compression  
-**Keywords**: Small Language Models, Clustering Memory, Agent Memory Management, Local Evolution, Two-stage Retrieval
+**Keywords**: Small Language Models, Clustering Memory, Agent Memory Management, Local Evolution, Two-stage Retrieval  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/](https://en.papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/)  
 
 ## TL;DR
 This paper proposes CLAG, a cluster-based Agent memory framework. It organizes memories into semantically consistent clusters via SLM-driven routing, performs local evolutionary updates within clusters, and filters noise through two-stage retrieval. It significantly outperforms global memory pool baselines across multiple QA datasets.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 95b6727502a60a33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeRV-Diffusion: Diffuse Implicit Neural Representation for Video Synthesis
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 95b6727502a60a33
 **Code**: TBC  
 **Area**: Video Generation / Implicit Neural Representation / Diffusion Models  
 **Keywords**: NeRV, INR, Video Diffusion, Weight Generation, Implicit Tokenizer, DiT  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/](https://en.papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/)  
 
 ## TL;DR
 This work compresses a video into the "weights of a small convolutional network" (i.e., NeRV, an Implicit Neural Representation). A diffusion Transformer then performs denoising directly on these Gaussian-distributed weight tokens to generate new videos. This approach bypasses the frame-wise feature maps and cross-frame attention of traditional video tokenizers, resulting in a more compact framework with faster decoding and sub-linear growth in resolution/duration overhead.

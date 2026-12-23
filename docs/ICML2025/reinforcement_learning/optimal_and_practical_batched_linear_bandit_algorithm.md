@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e404003be5462897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal and Practical Batched Linear Bandit Algorithm
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.08438](https://arxiv.org/abs/2507.08438)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Bandit  
-**Keywords**: Batched Linear Bandit, Arm Elimination, Regularized G-Optimal Design, Minimax Optimal, Limited Adaptivity
+**Keywords**: Batched Linear Bandit, Arm Elimination, Regularized G-Optimal Design, Minimax Optimal, Limited Adaptivity  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/](https://en.papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/)  
 
 ## TL;DR
 

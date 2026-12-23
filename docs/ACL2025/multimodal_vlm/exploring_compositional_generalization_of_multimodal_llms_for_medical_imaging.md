@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e59cff175f15a769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Compositional Generalization of Multimodal LLMs for Medical Imaging
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: e59cff175f15a769
 **Authors**: Zhenyang Cai, Junying Chen, Rongsheng Wang, Weihong Wang, Yonglin Deng, Dingjie Song, Yize Chen, Zixu Zhang, Benyou Wang  
 **Institution**: The Chinese University of Hong Kong, Shenzhen  
 **Area**: Multimodal Large Language Models / Medical Imaging  
-**Keywords**: Compositional Generalization, Multimodal LLM, Medical Imaging, MAT-Triplet, Multi-Task Training, Generalization Analysis
+**Keywords**: Compositional Generalization, Multimodal LLM, Medical Imaging, MAT-Triplet, Multi-Task Training, Generalization Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/](https://en.papernotes.org/ACL2025/multimodal_vlm/exploring_compositional_generalization_of_multimodal_llms_for_medical_imaging/)  
 
 ## TL;DR
 

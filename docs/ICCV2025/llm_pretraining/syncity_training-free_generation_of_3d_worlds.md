@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a59d1566807fe2b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_pretraining/syncity_training-free_generation_of_3d_worlds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_pretraining/syncity_training-free_generation_of_3d_worlds/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynCity: Training-Free Generation of 3D Worlds
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16420](https://arxiv.org/abs/2503.16420)  
 **Code**: None  
 **Area**: LLM Pretraining
-**Keywords**: 3D world generation, training-free, tile-based, 2D/3D generators, prompt engineering
+**Keywords**: 3D world generation, training-free, tile-based, 2D/3D generators, prompt engineering  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_pretraining/syncity_training-free_generation_of_3d_worlds/](https://en.papernotes.org/ICCV2025/llm_pretraining/syncity_training-free_generation_of_3d_worlds/)  
 
 ## TL;DR
 

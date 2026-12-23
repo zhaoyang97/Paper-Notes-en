@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c652babe5661a5cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/rethinking_multimodal_point_cloud_completion_a_completion-by-correction_perspect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/rethinking_multimodal_point_cloud_completion_a_completion-by-correction_perspect/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Multimodal Point Cloud Completion: A Completion-by-Correction Perspective
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12170](https://arxiv.org/abs/2511.12170)  
 **Code**: [https://github.com/RobWonn/PGNet](https://github.com/RobWonn/PGNet)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Point Cloud Completion, Multimodal Fusion, Generative Prior, Correction Paradigm, Feature Alignment
+**Keywords**: Point Cloud Completion, Multimodal Fusion, Generative Prior, Correction Paradigm, Feature Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/rethinking_multimodal_point_cloud_completion_a_completion-by-correction_perspect/](https://en.papernotes.org/AAAI2026/3d_reconstruction/rethinking_multimodal_point_cloud_completion_a_completion-by-correction_perspect/)  
 
 ## TL;DR
 

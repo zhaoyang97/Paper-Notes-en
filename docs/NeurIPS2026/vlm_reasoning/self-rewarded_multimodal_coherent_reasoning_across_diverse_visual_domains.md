@@ -16,13 +16,17 @@ date: 2026-10-30
 content_hash: eb4192b0fae77c8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Rewarded Multimodal Coherent Reasoning Across Diverse Visual Domains
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.22545](https://arxiv.org/abs/2512.22545)  
 **Paper**: [https://arxiv.org/abs/2512.22545](https://arxiv.org/abs/2512.22545) [https://openreview.net/forum?id=tMbUp1FMia](https://openreview.net/forum?id=tMbUp1FMia)  
 **Area**: VLM Reasoning  
-**Keywords**: process-level self-reward, visual grounding, step-wise coherence, GRPO, confidence-aware cooling
+**Keywords**: process-level self-reward, visual grounding, step-wise coherence, GRPO, confidence-aware cooling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/)  
 
 ## TL;DR
 

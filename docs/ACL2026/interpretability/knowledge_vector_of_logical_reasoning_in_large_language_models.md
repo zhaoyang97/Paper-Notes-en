@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e31ec8122db589cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Vector of Logical Reasoning in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23877](https://arxiv.org/abs/2604.23877)  
 **Code**: https://github.com/lei-nlp-lab/knowledge_vector_acl_2026  
 **Area**: Interpretability / Logical Reasoning / Activation Steering  
-**Keywords**: Knowledge Vector, Logical Reasoning, Sparse Autoencoder, Complementary Subspace, Activation Steering
+**Keywords**: Knowledge Vector, Logical Reasoning, Sparse Autoencoder, Complementary Subspace, Activation Steering  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/](https://en.papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/)  
 
 ## TL;DR
 The authors demonstrate that the capacities for deductive, inductive, and abductive reasoning within LLMs can be linearly represented as three nearly orthogonal "knowledge vectors." They propose a complementary refinement framework based on SAE subspace constraints, allowing these vectors to share commonalities while preserving unique characteristics, thereby stably enhancing performance across all three reasoning types under steering settings.

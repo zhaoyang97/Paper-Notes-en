@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf0967442a045770
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: Mixtures of Gaussians in Approximate Differential Privacy
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28078](https://arxiv.org/abs/2605.28078)  
 **Code**: https://github.com/selvi-aras/MindTheGap  
 **Area**: Safety  
-**Keywords**: Approximate Differential Privacy, Gaussian Mixture Mechanism, Additive Noise, Low-to-Medium Privacy Regime, zCDP Composition
+**Keywords**: Approximate Differential Privacy, Gaussian Mixture Mechanism, Additive Noise, Low-to-Medium Privacy Regime, zCDP Composition  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/](https://en.papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/)  
 
 ## TL;DR
 This paper designs a class of Gaussian mixture additive noise mechanisms (multi-Gaussian mixture and hyperparameter-free quasi-Gaussian mixture) for $(\varepsilon,\delta)$-DP. These mechanisms close the optimality gap of the analytic Gaussian mechanism by up to 99% in low-to-medium privacy regimes while preserving the tight zCDP composition properties of Gaussians.

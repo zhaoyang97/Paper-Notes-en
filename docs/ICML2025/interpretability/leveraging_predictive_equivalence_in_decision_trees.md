@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 10c78a60f822918a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/leveraging_predictive_equivalence_in_decision_trees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/leveraging_predictive_equivalence_in_decision_trees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Predictive Equivalence in Decision Trees
 
 **Conference**: ICML2025  
 **arXiv**: [2506.14143](https://arxiv.org/abs/2506.14143)  
 **Code**: TBD  
 **Area**: Decision Trees / Interpretable Machine Learning  
-**Keywords**: Decision Trees, Predictive Equivalence, Disjunctive Normal Form (DNF), Quine-McCluskey, Variable Importance, Missing Data, Rashomon Set
+**Keywords**: Decision Trees, Predictive Equivalence, Disjunctive Normal Form (DNF), Quine-McCluskey, Variable Importance, Missing Data, Rashomon Set  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/leveraging_predictive_equivalence_in_decision_trees/](https://en.papernotes.org/ICML2025/interpretability/leveraging_predictive_equivalence_in_decision_trees/)  
 
 ## TL;DR
 

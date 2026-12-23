@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e39665358caec3a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/benchmarking_testing_in_automated_theorem_proving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/benchmarking_testing_in_automated_theorem_proving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Testing in Automated Theorem Proving
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.23698](https://arxiv.org/abs/2604.23698)  
 **Code**: <https://github.com/ldilab/T2>  
 **Area**: Code Intelligence / Theorem Proving / LLM Evaluation  
-**Keywords**: Automated Theorem Proving, Lean 4, Semantic Correctness, Integration Testing, Cut Elimination
+**Keywords**: Automated Theorem Proving, Lean 4, Semantic Correctness, Integration Testing, Cut Elimination  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/benchmarking_testing_in_automated_theorem_proving/](https://en.papernotes.org/ACL2026/code_intelligence/benchmarking_testing_in_automated_theorem_proving/)  
 
 ## TL;DR
 Drawing inspiration from the concept of "integration testing" in software engineering, the semantic correctness of a generated theorem is determined by whether "all successor theorems depending on it still compile." This work constructs T2, a Lean 4 benchmark with 2206 problems, revealing a significant gap where mainstream LLMs achieve a 80%+ compilation rate but a semantic accuracy of only ~39%.

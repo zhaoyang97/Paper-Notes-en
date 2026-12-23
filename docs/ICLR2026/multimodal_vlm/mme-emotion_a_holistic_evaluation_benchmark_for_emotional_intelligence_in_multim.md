@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b327e16bf71df650
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # MME-Emotion: A Holistic Evaluation Benchmark for Emotional Intelligence in Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b327e16bf71df650
 **Code**: [https://mme-emotion.github.io/](https://mme-emotion.github.io/)  
 **Area**: Multimodal Large Models / Affective Computing / Evaluation Benchmark  
 **Keywords**: Emotional Intelligence, MLLM, Evaluation Benchmark, Multi-agent Evaluation, MLLM-as-judge, Emotional Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/](https://en.papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/)  
 
 ## TL;DR
 MME-Emotion constructs the largest emotional intelligence benchmark for multimodal large language models to date—comprising 6,500 video segments, 8 emotion tasks, and 27 scenarios—and provides a label-free multi-agent evaluation suite (unifying recognition, reasoning, and CoT scores). After evaluating 20 frontier MLLMs, it was discovered that current emotional intelligence is far from satisfactory, with the strongest model, Gemini-2.5-Pro, achieving a recognition score of only 39.3%.

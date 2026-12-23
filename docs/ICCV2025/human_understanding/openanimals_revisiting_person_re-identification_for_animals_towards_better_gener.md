@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 05558872b7ff4125
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/openanimals_revisiting_person_re-identification_for_animals_towards_better_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/openanimals_revisiting_person_re-identification_for_animals_towards_better_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenAnimals: Revisiting Person Re-Identification for Animals Towards Better Generalization
 
 - **Conference**: ICCV 2025
@@ -16,6 +19,7 @@ content_hash: 05558872b7ff4125
 - **Code**: Submitted with the paper (OpenAnimals codebase)
 - **Area**: Human Understanding
 - **Keywords**: Animal Re-Identification, Person ReID Transfer, Open-Source Framework, Baseline Model, Cross-Species Generalization
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/openanimals_revisiting_person_re-identification_for_animals_towards_better_gener/](https://en.papernotes.org/ICCV2025/human_understanding/openanimals_revisiting_person_re-identification_for_animals_towards_better_gener/)
 
 ## TL;DR
 

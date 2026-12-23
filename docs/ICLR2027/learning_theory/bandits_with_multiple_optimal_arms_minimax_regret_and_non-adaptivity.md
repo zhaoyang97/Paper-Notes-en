@@ -16,13 +16,17 @@ content_hash: bb7ab7a22c94cb68
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bandits with Multiple Optimal Arms: Minimax Regret and Non-Adaptivity
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38659](https://arxiv.org/abs/2609.38659)  
 **OpenReview**: [https://openreview.net/forum?id=ImZpSvoiEO](https://openreview.net/forum?id=ImZpSvoiEO)  
 **Area**: Learning Theory  
-**Keywords**: Multi-Armed Bandits, Multiple Optimal Arms, Minimax Regret, Non-Adaptivity, Multiplicative Change of Measure
+**Keywords**: Multi-Armed Bandits, Multiple Optimal Arms, Minimax Regret, Non-Adaptivity, Multiplicative Change of Measure  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/](https://en.papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/)  
 
 ## TL;DR
 This paper establishes the near-minimax regret $\widetilde{\Theta}\!\left(\frac{K-A}{\sqrt{KA}}\sqrt{T}\right)$ for $K$-armed bandits with $A$ optimal arms across the entire range $1\le A\le K-1$ via a sharper three-event sub-sampling analysis and a multiplicative change-of-measure lower bound anchored on an all-equal reference instance, while proving that adapting to unknown $A$ is impossible even when $A+B>K$.

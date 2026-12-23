@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d883291d4d5d30a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less-to-More Generalization: Unlocking More Controllability by In-Context Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.02160](https://arxiv.org/abs/2504.02160)  
 **Code**: [https://github.com/bytedance/UNO](https://github.com/bytedance/UNO)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Subject-driven Generation, Multi-subject Generation, DiT, Model-Data Co-evolution, Positional Encoding
+**Keywords**: Subject-driven Generation, Multi-subject Generation, DiT, Model-Data Co-evolution, Positional Encoding  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/](https://en.papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/)  
 
 ## TL;DR
 

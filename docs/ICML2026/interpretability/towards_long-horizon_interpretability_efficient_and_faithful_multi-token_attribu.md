@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7627d12ba28dd4c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2602.01914](https://arxiv.org/abs/2602.01914)  
 **Code**: https://github.com/wbopan/flashtrace  
 **Area**: Interpretability / LLM Reasoning / Token Attribution  
-**Keywords**: token attribution, reasoning LLM, span-wise aggregation, recursive attribution, long-context interpretability
+**Keywords**: token attribution, reasoning LLM, span-wise aggregation, recursive attribution, long-context interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/](https://en.papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
 
 ## TL;DR
 Addressing the efficiency bottleneck of $\mathcal{O}(M\cdot N)$ in token-wise attribution and the "information absorption" effect where intermediate reasoning tokens soak up attribution mass in reasoning LLMs, this paper proposes FlashTrace. It utilizes span-wise aggregation to compute attribution for an entire target span in a single pass and employs recursive attribution to backtrace importance from the output through the reasoning chain to the original input. FlashTrace is over 130x faster than the strongest baseline IFR on 5k target spans while consistently outperforming in faithfulness across RULER, MATH, and MoreHopQA.

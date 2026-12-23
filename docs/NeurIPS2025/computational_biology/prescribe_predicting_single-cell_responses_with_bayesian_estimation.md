@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07bad59f661c2e0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/prescribe_predicting_single-cell_responses_with_bayesian_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/prescribe_predicting_single-cell_responses_with_bayesian_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRESCRIBE: Predicting Single-Cell Responses with Bayesian Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07964](https://arxiv.org/abs/2510.07964)  
 **Code**: [GitHub](https://github.com/Bunnybeibei/PRESCRIBE)  
 **Area**: Computational Biology / Single-Cell Perturbation Prediction
-**Keywords**: single-cell perturbation prediction, uncertainty quantification, Bayesian estimation, deep evidential regression, pseudo E-distance
+**Keywords**: single-cell perturbation prediction, uncertainty quantification, Bayesian estimation, deep evidential regression, pseudo E-distance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/prescribe_predicting_single-cell_responses_with_bayesian_estimation/](https://en.papernotes.org/NeurIPS2025/computational_biology/prescribe_predicting_single-cell_responses_with_bayesian_estimation/)  
 
 ## TL;DR
 

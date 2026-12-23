@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f0a4096055cf69cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Genixer: Empowering Multimodal Large Language Model as a Powerful Data Generator
 
 **Conference**: ECCV2024  
 **arXiv**: [2312.06731](https://arxiv.org/abs/2312.06731)  
 **Code**: [zhaohengyuan1/Genixer](https://github.com/zhaohengyuan1/Genixer)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models (MLLMs), Visual Instruction Tuning, Data Generation, Data Filtering, VQA, Visual Grounding
+**Keywords**: Multimodal Large Language Models (MLLMs), Visual Instruction Tuning, Data Generation, Data Filtering, VQA, Visual Grounding  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/](https://en.papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/)  
 
 ## TL;DR
 

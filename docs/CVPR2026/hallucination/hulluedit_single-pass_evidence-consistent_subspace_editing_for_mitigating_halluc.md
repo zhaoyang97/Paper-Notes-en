@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 82c5409fdc939171
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/hulluedit_single-pass_evidence-consistent_subspace_editing_for_mitigating_halluc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/hulluedit_single-pass_evidence-consistent_subspace_editing_for_mitigating_halluc/) for clean math rendering, diagrams, and cross-venue search.
+
 # HulluEdit: Single-Pass Evidence-Consistent Subspace Editing for Mitigating Hallucinations in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22727](https://arxiv.org/abs/2602.22727)  
 **Code**: [GitHub](https://github.com/VioAgnes/HulluEdit)  
-**Area**: Hallucination Detection
+**Area**: Hallucination Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/hulluedit_single-pass_evidence-consistent_subspace_editing_for_mitigating_halluc/](https://en.papernotes.org/CVPR2026/hallucination/hulluedit_single-pass_evidence-consistent_subspace_editing_for_mitigating_halluc/)  
 
 ## TL;DR
 

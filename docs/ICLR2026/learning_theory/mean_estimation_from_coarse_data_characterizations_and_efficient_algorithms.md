@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: fa2bec5fab2dfde4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mean Estimation from Coarse Data: Characterizations and Efficient Algorithms
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: fa2bec5fab2dfde4
 **Code**: TBD  
 **Area**: Learning Theory / Statistical Estimation  
 **Keywords**: Coarsened data, Gaussian mean estimation, identifiability, convex partition, SGD, log-likelihood  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/](https://en.papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/)  
 
 ## TL;DR
 The paper resolves two open problems regarding "coarsened Gaussian mean estimation" under convex partitions—providing a geometric characterization of identifiability (unidentifiable $\Longleftrightarrow$ almost all partition sets are "slabs" in the same direction) and offering the first polynomial-time algorithm that matches the optimal sample complexity.

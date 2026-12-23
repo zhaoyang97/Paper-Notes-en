@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b25953caec3473a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOLACE: Improving Text-to-Image Generation with Intrinsic Self-Confidence Rewards
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: b25953caec3473a4
 **Authors**: Seungwook Kim, Minsu Cho (POSTECH / RLWRLD)  
 **Area**: Diffusion Models / Image Generation / Post-training  
 **Keywords**: Text-to-Image, Self-Confidence Rewards, Flow-GRPO, External Reward-free, Post-training Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/](https://en.papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/)  
 
 ## TL;DR
 The denoising self-confidence of a T2I model (its precision in recovering injected noise) is utilized as an intrinsic reward for post-training, substituting external reward models. This approach yields consistent improvements in compositional generation, text rendering, and image-text alignment, while complementing external rewards to mitigate reward hacking.

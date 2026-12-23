@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51ec147f1f5fea4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: A Practical Attack on GGUF Quantization
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23786](https://arxiv.org/abs/2505.23786)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: quantization attack, GGUF, llama.cpp, model security, backdoor
+**Keywords**: quantization attack, GGUF, llama.cpp, model security, backdoor  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/](https://en.papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/)  
 
 ## TL;DR
 This work proposes the first attack targeting the GGUF quantization format. It leverages quantization errors as "degrees of freedom" to train a malicious quantized model that behaves normally in full precision but triggers backdoors after quantization. This approach is highly effective in unsafe code generation ($\Delta=88.7\%$), targeted content injection ($\Delta=85.0\%$), and benign refusal ($\Delta=30.1\%$).

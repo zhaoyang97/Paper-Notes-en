@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b88faf88f23cc9f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/sad_neural_networks_divergent_gradient_flows_and_asymptotic_optimality_via_o-min/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/sad_neural_networks_divergent_gradient_flows_and_asymptotic_optimality_via_o-min/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAD Neural Networks: Divergent Gradient Flows and Asymptotic Optimality via o-minimal Structures
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.09572](https://arxiv.org/abs/2505.09572)  
 **Code**: [GitHub](https://github.com/deeplearningmethods/sad)  
 **Area**: Deep Learning Theory / Optimization Theory
-**Keywords**: gradient flow, o-minimal structures, divergence phenomenon, SAD activation functions, asymptotic optimality
+**Keywords**: gradient flow, o-minimal structures, divergence phenomenon, SAD activation functions, asymptotic optimality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/sad_neural_networks_divergent_gradient_flows_and_asymptotic_optimality_via_o-min/](https://en.papernotes.org/NeurIPS2025/others/sad_neural_networks_divergent_gradient_flows_and_asymptotic_optimality_via_o-min/)  
 
 ## TL;DR
 

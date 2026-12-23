@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: a5a26b455354839f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/repldm_reprogramming_pretrained_latent_diffusion_models_for_high-quality_high-ef/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/repldm_reprogramming_pretrained_latent_diffusion_models_for_high-quality_high-ef/) for clean math rendering, diagrams, and cross-venue search.
+
 # RepLDM: Reprogramming Pretrained Latent Diffusion Models for High-Quality, High-Efficiency, High-Resolution Image Generation
 
-**Conference**: NeurIPS 2025 (Spotlight)
+**Conference**: NeurIPS 2025 (Spotlight)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/repldm_reprogramming_pretrained_latent_diffusion_models_for_high-quality_high-ef/](https://en.papernotes.org/NeurIPS2025/image_generation/repldm_reprogramming_pretrained_latent_diffusion_models_for_high-quality_high-ef/)  
 
 **arXiv**: [2410.06055](https://arxiv.org/abs/2410.06055)
 

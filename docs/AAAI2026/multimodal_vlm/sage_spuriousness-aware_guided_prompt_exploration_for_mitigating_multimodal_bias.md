@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 531df07b98afbdcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Spuriousness-Aware Guided Prompt Exploration for Mitigating Multimodal Bias
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13005](https://arxiv.org/abs/2511.13005)  
 **Code**: [https://github.com/wenqian-ye/spurious_vlm](https://github.com/wenqian-ye/spurious_vlm)  
 **Area**: Multimodal VLM
-**Keywords**: Spurious correlations, CLIP, zero-shot classification, prompt selection, robustness
+**Keywords**: Spurious correlations, CLIP, zero-shot classification, prompt selection, robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/](https://en.papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/)  
 
 ## TL;DR
 This paper proposes SAGE, a training-free prompt selection method that requires no fine-tuning or external annotations. By computing inter-class separation scores for prompt templates, SAGE mitigates multimodal spurious bias in CLIP models, consistently improving Worst Group Accuracy (WGA) and Harmonic Mean (HM) across four benchmarks and five backbone models.

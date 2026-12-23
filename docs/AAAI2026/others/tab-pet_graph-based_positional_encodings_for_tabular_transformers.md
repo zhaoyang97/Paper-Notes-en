@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6150567d8ad58fd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tab-PET: Graph-Based Positional Encodings for Tabular Transformers
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13338](https://arxiv.org/abs/2511.13338)  
 **Code**: [https://github.com/kentridgeai/Tab-PET](https://github.com/kentridgeai/Tab-PET)  
 **Area**: Tabular Data Learning / Transformer
-**Keywords**: Positional Encoding, Tabular Data, Graph Laplacian, Transformer, Effective Rank
+**Keywords**: Positional Encoding, Tabular Data, Graph Laplacian, Transformer, Effective Rank  
+**Web**: [https://en.papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/](https://en.papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/)  
 
 ## TL;DR
 

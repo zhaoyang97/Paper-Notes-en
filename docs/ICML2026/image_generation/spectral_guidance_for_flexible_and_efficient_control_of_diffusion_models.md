@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2cf9a5d3c551f98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Guidance for Flexible and Efficient Control of Diffusion Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28900](https://arxiv.org/abs/2605.28900)  
 **Code**: https://github.com/gabmoreira/spectralguidance  
 **Area**: Diffusion Models / Image Generation / Controllable Generation  
-**Keywords**: Spectral Guidance, Training-free Guidance, Conditional Expectation Operator, Singular Value Decomposition, Self-supervised Learning
+**Keywords**: Spectral Guidance, Training-free Guidance, Conditional Expectation Operator, Singular Value Decomposition, Self-supervised Learning  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/](https://en.papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/)  
 
 ## TL;DR
 This paper proposes Spectral Guidance: by self-supervising the learning of the left singular functions of the conditional expectation operator in the diffusion process, arbitrary guidance signals (labels / CLIP / masks) are projected onto a set of spectral bases aligned with diffusion dynamics. This bypasses denoiser backpropagation, achieving a 37 percentage point accuracy improvement over the strongest training-free baseline on CIFAR-10 while being 4x faster in sampling.

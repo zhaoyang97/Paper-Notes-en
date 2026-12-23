@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: de7b07901dbc6a37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mimir: Improving Video Diffusion Models for Precise Text Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03085](https://arxiv.org/abs/2412.03085)  
 **Code**: [https://lucaria-academy.github.io/Mimir/](https://lucaria-academy.github.io/Mimir/)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Video Generation, Text Understanding, Large Language Models, Token Fusion, Decoder-only LLM
+**Keywords**: Video Generation, Text Understanding, Large Language Models, Token Fusion, Decoder-only LLM  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/](https://en.papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/)  
 
 ## TL;DR
 Mimir proposes an end-to-end training framework that losslessly fuses the strong text understanding capabilities of a decoder-only LLM (Phi-3.5) with the stable features of a traditional text encoder (T5) through a meticulously designed Token Fuser. This significantly improves the text understanding accuracy of video diffusion models, achieving a substantial lead over existing methods, especially in multi-object, spatial relation, and temporal understanding.

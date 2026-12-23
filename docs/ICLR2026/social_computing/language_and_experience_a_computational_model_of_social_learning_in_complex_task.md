@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e737f604829535f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language and Experience: A Computational Model of Social Learning in Complex Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UxDu3RFuDV](https://openreview.net/forum?id=UxDu3RFuDV)  
 **Code**: https://github.com/ccolas/language_and_experience  
 **Area**: Social Computing / Cognitive Modeling / Agents  
-**Keywords**: Social learning, Bayesian inference, Programmable world models, Theory of Mind, Cultural transmission
+**Keywords**: Social learning, Bayesian inference, Programmable world models, Theory of Mind, Cultural transmission  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/](https://en.papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/)  
 
 ## TL;DR
 The authors unify "learning from experience" (theory-based RL, performing Bayesian inference on executable programmable world models) and "learning from others' words" (treating pre-trained LLMs as "speaker models" to convert natural language advice into Bayesian evidence) into a single inference framework. Tested on 10 video games, the model demonstrates that linguistic guidance helps both humans and models learn faster with fewer deaths, while supporting cross-generational knowledge accumulation and human-AI co-teaching.

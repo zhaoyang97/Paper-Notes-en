@@ -13,6 +13,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # SurvivalPFN: Amortizing Survival Prediction via In-Context Bayesian Inference
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ date: 2026-10-30
 **Code**: [https://github.com/rgklab/SurvivalPFN](https://github.com/rgklab/SurvivalPFN)  
 **Area**: Others  
 **Keywords**: survival analysis, prior-data fitted networks, in-context learning, Bayesian inference, tabular foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/](https://en.papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/)  
 
 ## TL;DR
 Addressing the core challenge of modeling right-censored time-to-event outcomes without specialized architectures and tedious hyperparameter tuning, this paper introduces SurvivalPFN, an in-context Bayesian foundation model pretrained on synthetic identifiable data-generating processes that produces calibrated individual survival distributions in a single forward pass.

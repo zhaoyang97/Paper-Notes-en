@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b7ab617df69515a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/low-biased_general_annotated_dataset_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/low-biased_general_annotated_dataset_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # lbGen: Low-Biased General Annotated Dataset Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10831](https://arxiv.org/abs/2412.10831)  
 **Code**: [https://github.com/vvvvvjdy/lbGen](https://github.com/vvvvvjdy/lbGen)  
 **Area**: Image Generation  
-**Keywords**: dataset bias, synthetic dataset, diffusion model, CLIP, bi-level semantic alignment, quality assurance, transfer learning
+**Keywords**: dataset bias, synthetic dataset, diffusion model, CLIP, bi-level semantic alignment, quality assurance, transfer learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/low-biased_general_annotated_dataset_generation/](https://en.papernotes.org/CVPR2025/image_generation/low-biased_general_annotated_dataset_generation/)  
 
 ## TL;DR
 

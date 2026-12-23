@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9a557524b1d4cf0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Parallel: Accelerating Diffusion Large Language Models via Learnable Parallel Decoding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9a557524b1d4cf0f
 **Code**: Open-sourced (Project page + GitHub, provided in the paper abstract)  
 **Area**: LLM Inference Acceleration / Diffusion Language Models  
 **Keywords**: diffusion LLM, parallel decoding, learnable filter, inference acceleration, LLaDA, KV-Cache  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/](https://en.papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/)  
 
 ## TL;DR
 Addressing the pain point that parallel decoding in diffusion large language models (dLLMs) relies on fixed heuristics (e.g., confidence thresholds) and lacks adaptability to different inputs, this paper employs an extremely lightweight learnable filter (2-layer MLP, ~2k parameters, 6-minute training) to approximate an oracle strategy of "finalize immediately once predicted correctly." Coupled with End-of-Text early stopping, it achieves up to 22.58× acceleration on LLaDA-8B with almost no performance loss, reaching 57.51× when combined with KV-Cache.

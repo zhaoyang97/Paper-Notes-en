@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10f584d7bdbb5764
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reasoning_boosts_opinion_alignment_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reasoning_boosts_opinion_alignment_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Boosts Opinion Alignment in LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01214](https://arxiv.org/abs/2603.01214)  
 **Code**: [GitHub](https://github.com/ETH-DISCO/reasoning-boosts-llm-alignment)  
 **Area**: Reinforcement Learning  
-**Keywords**: opinion alignment, GRPO, political reasoning, survey data, digital democracy
+**Keywords**: opinion alignment, GRPO, political reasoning, survey data, digital democracy  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reasoning_boosts_opinion_alignment_in_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reasoning_boosts_opinion_alignment_in_llms/)  
 
 ## TL;DR
 LLMs are trained via GRPO reinforcement learning to align with individual political opinions through structured reasoning. SFT+GRPO consistently outperforms ICL and ORPO baselines on datasets from the US, Germany, and Switzerland, while systematically revealing fundamental difficulties in predicting neutral stances and right-wing biases.

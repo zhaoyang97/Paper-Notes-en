@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed02ac0480ef1483
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Be Yourself: Bounded Attention for Multi-Subject Text-to-Image Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.16990](https://arxiv.org/abs/2403.16990)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Multi-Subject Image Generation, Semantic Leakage, Attention Mechanism, Text-to-Image, Stable Diffusion
+**Keywords**: Multi-Subject Image Generation, Semantic Leakage, Attention Mechanism, Text-to-Image, Stable Diffusion  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/](https://en.papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)  
 
 ## TL;DR
 

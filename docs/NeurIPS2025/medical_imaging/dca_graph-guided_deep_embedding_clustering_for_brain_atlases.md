@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 467311a0534f3322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCA: Graph-Guided Deep Embedding Clustering for Brain Atlases
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.01426](https://arxiv.org/abs/2509.01426)  
 **Code**: [https://github.com/ncclab-sustech/DCA](https://github.com/ncclab-sustech/DCA)  
 **Area**: Brain Imaging / Brain Atlas Construction
-**Keywords**: Brain atlas, deep clustering, Swin-UNETR, graph regularization, individualized parcellation
+**Keywords**: Brain atlas, deep clustering, Swin-UNETR, graph regularization, individualized parcellation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/](https://en.papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/)  
 
 ## TL;DR
 DCA (Deep Cluster Atlas) proposes a graph-guided deep embedding clustering framework that combines voxel-level spatiotemporal embeddings from a pretrained Swin-UNETR with KNN graph spatial regularization. By aligning soft assignments with atlas clustering auxiliary labels via KL divergence, the framework generates functionally homogeneous and spatially contiguous individualized brain atlases. On the HCP dataset, DCA achieves 98.8% improvement in homogeneity and 29% improvement in silhouette coefficient, and outperforms existing atlases on downstream tasks including autism diagnosis and cognitive decoding.

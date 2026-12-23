@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a752fcd3ba61060d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeSpike: Defocus Deblurring and Image Reconstruction for Spike Camera
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Seeing_Through_Blur_Tackling_Defocus_in_Spike-Based_Imaging_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Neuromorphic Vision  
-**Keywords**: Spike Camera, Defocus Deblurring, Integrate-and-Fire Neuron, PSF Prior, Image Reconstruction
+**Keywords**: Spike Camera, Defocus Deblurring, Integrate-and-Fire Neuron, PSF Prior, Image Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/](https://en.papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/)  
 
 ## TL;DR
 DeSpike is the first end-to-end deblurring and reconstruction framework specifically designed for spike camera defocus blur. It first characterizes how defocus distorts spike firing using a thin-lens physical model, then restores clear images from blurred spike streams using multi-temporal scale IF neurons, learnable discrete PSF priors, and multi-spatial scale iterative refinement. It significantly outperforms existing deblurring methods on both synthetic and real defocused spike data.

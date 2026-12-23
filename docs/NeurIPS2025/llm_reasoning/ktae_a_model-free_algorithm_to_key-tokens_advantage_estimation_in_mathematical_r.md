@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10b13ef7c2cca7cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # KTAE: A Model-Free Algorithm to Key-Tokens Advantage Estimation in Mathematical Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16826](https://arxiv.org/abs/2505.16826)  
 **Code**: [GitHub](https://github.com/ZNLP/KTAE)  
 **Area**: Model Compression
-**Keywords**: token-level advantage estimation, GRPO, DAPO, mathematical reasoning, reinforcement learning
+**Keywords**: token-level advantage estimation, GRPO, DAPO, mathematical reasoning, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/)  
 
 ## TL;DR
 KTAE proposes a model-free token-level advantage estimation algorithm that quantifies the statistical association between each token and correct reasoning outcomes via Fisher's exact test and information gain. The resulting fine-grained token importance is superimposed on the rollout-level advantage of GRPO/DAPO, achieving superior performance on five mathematical reasoning benchmarks while significantly reducing generation length.

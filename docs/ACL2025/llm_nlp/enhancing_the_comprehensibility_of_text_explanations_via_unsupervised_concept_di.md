@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10b35285e7c9b162
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing the Comprehensibility of Text Explanations via Unsupervised Concept Discovery
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2505.20293](https://arxiv.org/abs/2505.20293)  
 **Code**: [Project Page](https://vicki-sun.github.io/projects/ECO-Concept)  
 **Area**: Other  
-**Keywords**: Concept Bottleneck Models, Slot Attention, LLM as a Human Proxy, Self-Supervised Concept Discovery, Comprehensibility
+**Keywords**: Concept Bottleneck Models, Slot Attention, LLM as a Human Proxy, Self-Supervised Concept Discovery, Comprehensibility  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/)  
 
 ## TL;DR
 

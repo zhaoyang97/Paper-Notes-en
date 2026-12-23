@@ -14,7 +14,12 @@ date: 2026-05-08
 content_hash: dff6c6e9ad7fbf5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/graphcheck_breaking_long-term_text_barriers_with_extracted_knowledge_graph-power/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/graphcheck_breaking_long-term_text_barriers_with_extracted_knowledge_graph-power/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphCheck: Breaking Long-Term Text Barriers with Extracted Knowledge Graph-Powered Fact-Checking
+
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/graphcheck_breaking_long-term_text_barriers_with_extracted_knowledge_graph-power/](https://en.papernotes.org/ACL2025/graph_learning/graphcheck_breaking_long-term_text_barriers_with_extracted_knowledge_graph-power/)  
 
 | Conference | Area | arXiv | Code |
 |------|------|-------|------|

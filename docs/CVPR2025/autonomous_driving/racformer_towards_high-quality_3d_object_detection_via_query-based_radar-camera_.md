@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cc0e2fcc38986080
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/racformer_towards_high-quality_3d_object_detection_via_query-based_radar-camera_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/racformer_towards_high-quality_3d_object_detection_via_query-based_radar-camera_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RaCFormer: Towards High-Quality 3D Object Detection via Query-based Radar-Camera Fusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12725](https://arxiv.org/abs/2412.12725)  
 **Code**: [GitHub](https://github.com/cxmomo/RaCFormer)  
 **Area**: Autonomous Driving  
-**Keywords**: Radar-Camera Fusion, 3D Object Detection, BEV Perception, Query Mechanism
+**Keywords**: Radar-Camera Fusion, 3D Object Detection, BEV Perception, Query Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/racformer_towards_high-quality_3d_object_detection_via_query-based_radar-camera_/](https://en.papernotes.org/CVPR2025/autonomous_driving/racformer_towards_high-quality_3d_object_detection_via_query-based_radar-camera_/)  
 
 ## TL;DR
 

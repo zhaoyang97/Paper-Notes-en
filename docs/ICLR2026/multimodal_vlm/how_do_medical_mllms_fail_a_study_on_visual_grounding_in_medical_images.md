@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a4e78d33d1670c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do Medical MLLMs Fail? A Study on Visual Grounding in Medical Images
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.14323](https://arxiv.org/abs/2603.14323)  
 **Code**: [Project Page](https://guimeng-leo-liu.github.io/Medical-MLLMs-Fail/)  
 **Area**: Multimodal VLM  
-**Keywords**: Medical VQA, Visual Grounding, Attention Analysis, MLLM Failure Modes, Inference-time Correction
+**Keywords**: Medical VQA, Visual Grounding, Attention Analysis, MLLM Failure Modes, Inference-time Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/](https://en.papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/)  
 
 ## TL;DR
 

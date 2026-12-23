@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ed2f43270d46167a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Graph Unlearning Ready for Practice? A Benchmark on Efficiency, Utility, and Forgetting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gSPkuTTWgU](https://openreview.net/forum?id=gSPkuTTWgU)  
 **Code**: [https://github.com/idea-iitd/Unlearning_Benchmark](https://github.com/idea-iitd/Unlearning_Benchmark)  
 **Area**: Graph Machine Learning / Graph Unlearning / Benchmark  
-**Keywords**: Graph Neural Networks, Machine Unlearning, GDPR, Privacy Attacks, Benchmarking, Node Deletion
+**Keywords**: Graph Neural Networks, Machine Unlearning, GDPR, Privacy Attacks, Benchmarking, Node Deletion  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/](https://en.papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/)  
 
 ## TL;DR
 This paper constructs the first systematic benchmark for graph unlearning, evaluating 10 categories of mainstream methods across 7 datasets based on three dimensions: efficiency, utility, and forgetting quality. The study reaches a dispiriting yet pragmatic conclusion: on large-scale graphs, most unlearning methods are neither faster than retraining from scratch nor thorough in forgetting. **Retraining remains the most reliable option at present.**

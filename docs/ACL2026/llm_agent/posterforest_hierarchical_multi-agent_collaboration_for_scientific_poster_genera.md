@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6125f0504fc34256
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # PosterForest: Hierarchical Multi-Agent Collaboration for Scientific Poster Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2508.21720](https://arxiv.org/abs/2508.21720)  
 **Code**: https://github.com/kaist-cvml/poster-forest  
 **Area**: LLM Agent  
-**Keywords**: Scientific Poster Generation, Hierarchical Document Understanding, Multi-Agent Collaboration, Layout Planning, Poster Tree
+**Keywords**: Scientific Poster Generation, Hierarchical Document Understanding, Multi-Agent Collaboration, Layout Planning, Poster Tree  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/](https://en.papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/)  
 
 ## TL;DR
 PosterForest utilizes a Poster Tree, which simultaneously encodes the hierarchical semantics of a paper and the spatial layout of a poster, as an intermediate representation. It employs recursive collaborative optimization between Content, Layout, and Feedback agents to generate scientific posters in a training-free manner. In human evaluations, it achieved a 59.2% overall preference, significantly outperforming P2P and Paper2Poster.

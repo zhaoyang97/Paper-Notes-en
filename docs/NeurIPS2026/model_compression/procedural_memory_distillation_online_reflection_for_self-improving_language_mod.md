@@ -13,6 +13,9 @@ tags:
   - "co-evolution"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Procedural Memory Distillation: Online Reflection for Self-Improving Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=yghv7C3L8K](https://openreview.net/forum?id=yghv7C3L8K)  
 **Paper**: [https://arxiv.org/abs/2607.01480](https://arxiv.org/abs/2607.01480)  
 **Area**: Model Compression  
-**Keywords**: procedural memory, online reflection, self-distillation, reinforcement learning, co-evolution
+**Keywords**: procedural memory, online reflection, self-distillation, reinforcement learning, co-evolution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/](https://en.papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/)  
 
 ## TL;DR
 Addressing the limitation of reinforcement learning with verifiable rewards (RLVR) and self-distillation methods that discard episode-level experiences, this paper proposes Procedural Memory Distillation (PMD), which constructs a three-level procedural memory hierarchy (experience, insight, behavior) that co-evolves with the policy online, distilling cross-episode reflection into model weights via reverse-KL to achieve native, memory-free self-improvement at inference time.

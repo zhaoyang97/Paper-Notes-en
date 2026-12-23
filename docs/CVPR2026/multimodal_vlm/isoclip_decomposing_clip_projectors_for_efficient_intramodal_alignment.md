@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba78ea049e7224d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/isoclip_decomposing_clip_projectors_for_efficient_intramodal_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/isoclip_decomposing_clip_projectors_for_efficient_intramodal_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # IsoCLIP: Decomposing CLIP Projectors for Efficient Intra-modal Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19862](https://arxiv.org/abs/2603.19862)  
 **Code**: [https://github.com/simomagi/IsoCLIP](https://github.com/simomagi/IsoCLIP)  
 **Area**: Multi-modal VLM / CLIP Analysis  
-**Keywords**: CLIP, Intra-modal Alignment, Projector Analysis, SVD, Isotropic Subspace
+**Keywords**: CLIP, Intra-modal Alignment, Projector Analysis, SVD, Isotropic Subspace  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/isoclip_decomposing_clip_projectors_for_efficient_intramodal_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/isoclip_decomposing_clip_projectors_for_efficient_intramodal_alignment/)  
 
 ## TL;DR
 

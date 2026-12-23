@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3048acd3864acb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkySense V2: A Unified Foundation Model for Multi-Modal Remote Sensing
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.13812](https://arxiv.org/abs/2507.13812)  
 **Code**: N/A  
 **Area**: 3D Vision / Remote Sensing
-**Keywords**: Remote sensing foundation model, multi-modal learning, unified Transformer, self-supervised learning, Mixture of Experts
+**Keywords**: Remote sensing foundation model, multi-modal learning, unified Transformer, self-supervised learning, Mixture of Experts  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/](https://en.papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/)  
 
 ## TL;DR
 This paper proposes SkySense V2, which employs a single unified Transformer backbone to process three remote sensing modalities — high-resolution optical, multispectral, and SAR imagery — and introduces Adaptive Patch Merging (APM), modality-specific prompt tokens, and Query-based Semantic Aggregation Contrastive Learning (QSACL) for pre-training. With only 665M parameters (vs. 1.26B in the predecessor SkySense), SkySense V2 achieves an average improvement of 1.8 points across 7 tasks on 16 datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49636534f7468226
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/autoscidact_automated_scientific_discovery_through_contrastive_embedding_and_hyp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/autoscidact_automated_scientific_discovery_through_contrastive_embedding_and_hyp/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoSciDACT: Automated Scientific Discovery through Contrastive Embedding and Hypothesis Testing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21935](https://arxiv.org/abs/2510.21935)  
 **Code**: TBD  
 **Area**: Other
-**Keywords**: contrastive learning, anomaly detection, hypothesis testing, novelty detection, scientific discovery
+**Keywords**: contrastive learning, anomaly detection, hypothesis testing, novelty detection, scientific discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/autoscidact_automated_scientific_discovery_through_contrastive_embedding_and_hyp/](https://en.papernotes.org/NeurIPS2025/object_detection/autoscidact_automated_scientific_discovery_through_contrastive_embedding_and_hyp/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 5d411f6d53a6b8b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stand-In: A Lightweight and Plug-and-Play Identity Control for Video Generation
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 5d411f6d53a6b8b4
 **Keywords**: Identity Preservation, Video Generation, Plug-and-Play, Restricted Self-Attention, Conditional Position Mapping  
 **Code**: https://github.com/WeChatCV/Stand-In  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Stand-In_A_Lightweight_and_Plug-and-Play_Identity_Control_for_Video_Generation_CVPR_2026_paper.html)  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/)  
 
 ## TL;DR
 Stand-In introduces a "conditional image branch" to pretrained video Diffusion Transformers (DiT). By utilizing **Restricted Self-Attention and Conditional Position Mapping**, it injects the identity of a reference face into generated videos. While training only ~1% extra parameters on 2,000 video pairs, it outperforms full-parameter fine-tuning methods in face similarity. Since it preserves the backbone, it remains plug-and-play for tasks like stylization, face swapping, and pose-guided generation.

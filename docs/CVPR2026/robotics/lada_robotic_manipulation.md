@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bb0c4fe1250c4cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/lada_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/lada_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-Grounded Decoupled Action Representation for Robotic Manipulation (LaDA)
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12967](https://arxiv.org/abs/2603.12967)  
 **Code**: None  
 **Area**: Robotic Manipulation  
-**Keywords**: Action Decoupling, Language Semantic Bridge, Soft-label Contrastive Learning, VLA, Cross-task Generalization
+**Keywords**: Action Decoupling, Language Semantic Bridge, Soft-label Contrastive Learning, VLA, Cross-task Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/lada_robotic_manipulation/](https://en.papernotes.org/CVPR2026/robotics/lada_robotic_manipulation/)  
 
 ## TL;DR
 

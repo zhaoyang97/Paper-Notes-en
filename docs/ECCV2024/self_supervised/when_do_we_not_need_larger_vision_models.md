@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ef40742927c807f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Do We Not Need Larger Vision Models?
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.13043](https://arxiv.org/abs/2403.13043)  
 **Code**: [https://github.com/bfshi/scaling_on_scales](https://github.com/bfshi/scaling_on_scales)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Multi-scale features, Vision Model Scaling, S2-Wrapper, ViT, Multimodal Large Language Models (MLLMs)
+**Keywords**: Multi-scale features, Vision Model Scaling, S2-Wrapper, ViT, Multimodal Large Language Models (MLLMs)  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/](https://en.papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/)  
 
 ## TL;DR
 This paper proposes the Scaling on Scales (S2) strategy: freezing a small model (e.g., ViT-B) to run on multiple image scales and concatenating the features, which matches or even outperforms large models (ViT-H/G) on tasks like classification, segmentation, depth estimation, and MLLMs without increasing parameters. Furthermore, it demonstrates both theoretically and experimentally that the representations learned by large models can be largely approximated linearly by multi-scale small models.

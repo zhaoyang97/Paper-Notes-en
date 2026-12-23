@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43b85e67db14837f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elysium: Exploring Object-level Perception in Videos via MLLM
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.16558](https://arxiv.org/abs/2403.16558)  
 **Code**: [Yes (GitHub)](https://github.com/Hon-Wong/Elysium)  
 **Area**: Video Understanding  
-**Keywords**: Multimodal Large Language Models, Object Tracking, Video Object Perception, Token Compression, Large-scale Dataset
+**Keywords**: Multimodal Large Language Models, Object Tracking, Video Object Perception, Token Compression, Large-scale Dataset  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/](https://en.papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/)  
 
 ## TL;DR
 

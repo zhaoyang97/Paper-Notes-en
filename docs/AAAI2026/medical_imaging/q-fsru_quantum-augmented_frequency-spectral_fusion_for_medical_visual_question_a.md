@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cd5ec32ee0686af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/q-fsru_quantum-augmented_frequency-spectral_fusion_for_medical_visual_question_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/q-fsru_quantum-augmented_frequency-spectral_fusion_for_medical_visual_question_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-FSRU: Quantum-Augmented Frequency-Spectral Fusion for Medical Visual Question Answering
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.12036](https://arxiv.org/abs/2508.12036)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: Medical VQA, Frequency-Domain Fusion, Quantum Retrieval-Augmented Generation, Fast Fourier Transform, Cross-Modal Reasoning
+**Keywords**: Medical VQA, Frequency-Domain Fusion, Quantum Retrieval-Augmented Generation, Fast Fourier Transform, Cross-Modal Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/q-fsru_quantum-augmented_frequency-spectral_fusion_for_medical_visual_question_a/](https://en.papernotes.org/AAAI2026/medical_imaging/q-fsru_quantum-augmented_frequency-spectral_fusion_for_medical_visual_question_a/)  
 
 ## TL;DR
 

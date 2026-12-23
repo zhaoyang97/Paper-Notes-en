@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 580fdf7821c6eb39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/ultrallada_scaling_the_context_length_to_128k_for_diffusion_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/ultrallada_scaling_the_context_length_to_128k_for_diffusion_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraLLaDA: Scaling the Context Length to 128K for Diffusion Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=68DGlhlvD9](https://openreview.net/forum?id=68DGlhlvD9)  
 **Code**: None  
 **Area**: LLM Efficiency / Diffusion Language Models / Long Context  
-**Keywords**: Diffusion Language Models, Long Context Scaling, RoPE, NTK, Post-training
+**Keywords**: Diffusion Language Models, Long Context Scaling, RoPE, NTK, Post-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/ultrallada_scaling_the_context_length_to_128k_for_diffusion_large_language_model/](https://en.papernotes.org/ICLR2026/llm_efficiency/ultrallada_scaling_the_context_length_to_128k_for_diffusion_large_language_model/)  
 
 ## TL;DR
 Addressing the long context scaling problem of diffusion large language models (diffusion LLMs), this paper proposes a Diffusion-aware NTK positional encoding scaling method that considers the bidirectional attention characteristics of diffusion. Combined with masked post-training to suppress cross-document interference, the context window of LLaDA-8B is extended from 4K to 128K with lightweight training (only 600 steps), significantly outperforming the training-free baseline LongLLaDA on NIAH, PPL, LongBench, and RULER.

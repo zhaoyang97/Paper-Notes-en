@@ -13,13 +13,17 @@ tags:
   - "code generation evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/bioxarena_benchmarking_llm_agents_on_multi_modal_biomedical_machine_learning_tas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/bioxarena_benchmarking_llm_agents_on_multi_modal_biomedical_machine_learning_tas/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioXArena: Benchmarking LLM Agents on Multi-modal Biomedical Machine Learning Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.15766](https://arxiv.org/abs/2605.15766)  
 **Code**: [https://github.com/bioxarena/bioxarena](https://github.com/bioxarena/bioxarena)  
 **Area**: LLM Evaluation  
-**Keywords**: biomedical machine learning, large language model agents, automated model building, multimodal benchmark, code generation evaluation
+**Keywords**: biomedical machine learning, large language model agents, automated model building, multimodal benchmark, code generation evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/bioxarena_benchmarking_llm_agents_on_multi_modal_biomedical_machine_learning_tas/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/bioxarena_benchmarking_llm_agents_on_multi_modal_biomedical_machine_learning_tas/)  
 
 ## TL;DR
 Addressing the gap where existing biomedical AI benchmarks emphasize question answering or narrow pipelines without evaluating end-to-end predictive modeling, BioXArena introduces a standardized benchmark comprising 76 end-to-end multi-modal machine learning tasks across 9 biomedical domains, systematically evaluating 18 agent-backbone configurations under controlled sandbox environments.

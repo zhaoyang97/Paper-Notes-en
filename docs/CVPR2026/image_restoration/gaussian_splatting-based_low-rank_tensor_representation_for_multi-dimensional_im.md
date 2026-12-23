@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f564bbd8ff614206
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/gaussian_splatting-based_low-rank_tensor_representation_for_multi-dimensional_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/gaussian_splatting-based_low-rank_tensor_representation_for_multi-dimensional_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Splatting-based Low-Rank Tensor Representation for Multi-Dimensional Image Recovery
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f564bbd8ff614206
 **Code**: None (Not provided by the authors)  
 **Area**: Image Recovery / Low-Rank Tensor Representation  
 **Keywords**: Gaussian Splatting, Low-Rank Tensor, t-SVD, Multi-dimensional Image Recovery, High-frequency Information  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/gaussian_splatting-based_low-rank_tensor_representation_for_multi-dimensional_im/](https://en.papernotes.org/CVPR2026/image_restoration/gaussian_splatting-based_low-rank_tensor_representation_for_multi-dimensional_im/)  
 
 ## TL;DR
 This work integrates Gaussian Splatting from 3D reconstruction into the t-SVD framework: 2D Gaussian Splatting is used to generate the latent tensor, while 1D Gaussian Splatting generates the transform matrix. This results in GSLR, a continuous, compact representation capable of capturing local high-frequency details. Based on this, an unsupervised multi-dimensional image recovery model is established, comprehensively outperforming SOTAs in PSNR/SSIM across random, tubal, and slice-wise missing patterns.

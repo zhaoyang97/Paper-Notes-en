@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bf5b64a41cd31d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enabling_llm_knowledge_analysis_via_extensive_materialization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enabling_llm_knowledge_analysis_via_extensive_materialization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling LLM Knowledge Analysis via Extensive Materialization
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.04920](https://arxiv.org/abs/2411.04920)  
 **Code**: [gptkb.org](https://gptkb.org)  
 **Area**: LLM/NLP  
-**Keywords**: Knowledge Base Construction, LLM Knowledge Materialization, Knowledge Graphs, Recursive Querying, Factual Knowledge Analysis
+**Keywords**: Knowledge Base Construction, LLM Knowledge Materialization, Knowledge Graphs, Recursive Querying, Factual Knowledge Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enabling_llm_knowledge_analysis_via_extensive_materialization/](https://en.papernotes.org/ACL2025/llm_nlp/enabling_llm_knowledge_analysis_via_extensive_materialization/)  
 
 ## TL;DR
 

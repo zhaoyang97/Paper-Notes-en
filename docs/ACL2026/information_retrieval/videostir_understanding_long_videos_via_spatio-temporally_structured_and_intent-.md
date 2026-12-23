@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f6e2d782291e22e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/videostir_understanding_long_videos_via_spatio-temporally_structured_and_intent-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/videostir_understanding_long_videos_via_spatio-temporally_structured_and_intent-/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoStir: Understanding Long Videos via Spatio-Temporally Structured and Intent-Aware RAG
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05418](https://arxiv.org/abs/2604.05418)  
 **Code**: [https://github.com/RomGai/VideoStir](https://github.com/RomGai/VideoStir)  
 **Area**: Information Retrieval  
-**Keywords**: Long video understanding, Retrieval-augmented generation, Spatio-temporal graph structure, Intent-aware retrieval, Multi-hop reasoning
+**Keywords**: Long video understanding, Retrieval-augmented generation, Spatio-temporal graph structure, Intent-aware retrieval, Multi-hop reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/videostir_understanding_long_videos_via_spatio-temporally_structured_and_intent-/](https://en.papernotes.org/ACL2026/information_retrieval/videostir_understanding_long_videos_via_spatio-temporally_structured_and_intent-/)  
 
 ## TL;DR
 

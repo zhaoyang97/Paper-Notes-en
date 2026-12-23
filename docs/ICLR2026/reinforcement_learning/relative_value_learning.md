@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03b2c7f7e9efc57f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/relative_value_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/relative_value_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relative Value Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ulTRUwrzt9](https://openreview.net/forum?id=ulTRUwrzt9)  
 **Code**: [https://github.com/Hauf3n/relative-value-learning](https://github.com/Hauf3n/relative-value-learning)  
 **Area**: Reinforcement Learning / Value Functions / Policy Gradients  
-**Keywords**: Relative Value, Antisymmetric Functions, Pairwise Bellman Operator, R-GAE, PPO
+**Keywords**: Relative Value, Antisymmetric Functions, Pairwise Bellman Operator, R-GAE, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/relative_value_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/relative_value_learning/)  
 
 ## TL;DR
 Addressing the observation that "control only cares about value differences while the absolute value scale is a redundant degree of freedom," this paper proposes Relative Value Learning (RV). The critic directly learns an antisymmetric function $\Delta_\theta(s_i,s_j)=V^\pi(s_i)-V^\pi(s_j)$ supported by a Pairwise Bellman Operator (proven to be a $\gamma$-contraction with its unique fixed point equal to the true value difference). The method includes well-defined 1-step / n-step / λ-return targets and an unbiased advantage estimator, R-GAE, reconstructed from pairwise differences. Integrated with PPO, it performs comparably to or better than standard PPO across 49 Atari games.

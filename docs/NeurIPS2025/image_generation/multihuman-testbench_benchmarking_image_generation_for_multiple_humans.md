@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db271f513de468ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/multihuman-testbench_benchmarking_image_generation_for_multiple_humans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/multihuman-testbench_benchmarking_image_generation_for_multiple_humans/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiHuman-Testbench: Benchmarking Image Generation for Multiple Humans
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.20879](https://arxiv.org/abs/2506.20879)  
 **Code**: [GitHub](https://github.com/Qualcomm-AI-research/MultiHuman-Testbench)  
 **Area**: Image Segmentation
-**Keywords**: Multi-human image generation, identity preservation, benchmark, diffusion models, regional isolation
+**Keywords**: Multi-human image generation, identity preservation, benchmark, diffusion models, regional isolation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/multihuman-testbench_benchmarking_image_generation_for_multiple_humans/](https://en.papernotes.org/NeurIPS2025/image_generation/multihuman-testbench_benchmarking_image_generation_for_multiple_humans/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ac53259c7eb73a55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-MoFlow: Learning Egomotion and Optical Flow from Event Data via Implicit Regularization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12753](https://arxiv.org/abs/2510.12753)  
 **Code**: [Project Page](https://akawincent.github.io/EMoFlow/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Event Camera, Optical Flow Estimation, Egomotion Estimation, Implicit Regularization, Unsupervised Learning, Neural ODE
+**Keywords**: Event Camera, Optical Flow Estimation, Egomotion Estimation, Implicit Regularization, Unsupervised Learning, Neural ODE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/](https://en.papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/)  
 
 ## TL;DR
 

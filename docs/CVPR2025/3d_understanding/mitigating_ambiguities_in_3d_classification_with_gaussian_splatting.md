@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ab2f574050e6e0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Ambiguities in 3D Classification with Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08352](https://arxiv.org/abs/2503.08352)  
 **Code**: [https://ruiqi-nju.github.io/MACGS](https://ruiqi-nju.github.io/MACGS)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Point Cloud Classification, Ambiguity Elimination, Opacity Representation, Local Geometry
+**Keywords**: 3D Gaussian Splatting, Point Cloud Classification, Ambiguity Elimination, Opacity Representation, Local Geometry  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/)  
 
 ## TL;DR
 This paper is the first to explore using 3D Gaussian Splatting (GS) point clouds instead of traditional point clouds as the input representation for 3D classification. By leveraging the scale/rotation coefficients in GS to distinguish between linear and flat surfaces, and using opacity to differentiate transparent/reflective objects, the authors construct the first real-world GS point cloud dataset and validate the effectiveness of GS point clouds in eliminating ambiguities across various classification methods.

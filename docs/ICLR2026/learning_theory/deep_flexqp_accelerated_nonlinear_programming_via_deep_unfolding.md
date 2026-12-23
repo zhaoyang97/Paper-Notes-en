@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 957de4d25ff8addd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 957de4d25ff8addd
 **Code**: TBD  
 **Area**: LLM Evaluation  
 **Keywords**: Quadratic Programming, Deep Unfolding, ADMM, Sequential Quadratic Programming, LSTM Policy, PAC-Bayes  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/](https://en.papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/)  
 
 ## TL;DR
 FlexQP is proposed—an "always feasible" convex Quadratic Programming (QP) solver based on $\ell_1$ elastic relaxation. It is combined with deep unfolding to learn LSTM feedback policies for accelerated convergence, resulting in Deep FlexQP. When used as a sub-module in an SQP framework, it solves nonlinear trajectory optimization 4-16× faster than OSQP, while reducing safety violations in predictive safety filters by over 70% and increasing task completion rates by 43%.

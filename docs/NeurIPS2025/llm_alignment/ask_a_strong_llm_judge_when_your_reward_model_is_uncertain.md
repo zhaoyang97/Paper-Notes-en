@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4c778f8d0f4abdba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ask a Strong LLM Judge when Your Reward Model is Uncertain
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20369](https://arxiv.org/abs/2510.20369)  
 **Code**: [GitHub](https://github.com/zhenghaoxu-gatech/uncertainty-router)  
 **Area**: Alignment / RLHF
-**Keywords**: Reward Model, LLM-as-Judge, Uncertainty Quantification, SNGP, Routing, RLHF
+**Keywords**: Reward Model, LLM-as-Judge, Uncertainty Quantification, SNGP, Routing, RLHF  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain/](https://en.papernotes.org/NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain/)  
 
 ## TL;DR
 This paper proposes an uncertainty-based routing framework that applies SNGP to a pairwise reward model for uncertainty quantification, routing high-epistemic-uncertainty samples to a strong LLM judge (DeepSeek-R1). At a judge invocation cost of only 9.2%–42.5%, the approach significantly outperforms random routing in accuracy and demonstrably improves downstream online RLHF alignment.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9620ee6e5b635ea8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/) for clean math rendering, diagrams, and cross-venue search.
+
 # BNMusic: Blending Environmental Noises into Personalized Music
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10754](https://arxiv.org/abs/2506.10754)  
 **Code**: [https://d-fas.github.io/BNMusic_page/](https://d-fas.github.io/BNMusic_page/)  
 **Area**: Audio Generation
-**Keywords**: noise blending, auditory masking, music generation, spectrogram inpainting, psychoacoustics
+**Keywords**: noise blending, auditory masking, music generation, spectrogram inpainting, psychoacoustics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/](https://en.papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/)  
 
 ## TL;DR
 This paper proposes BNMusic, a two-stage framework that blends environmental noises into personalized generated music. Stage 1 generates rhythm-aligned music via mel-spectrogram outpainting and inpainting; Stage 2 adaptively amplifies the music signal based on auditory masking theory to reduce noise perception. The approach requires no additional training and significantly outperforms baselines on EPIC-SOUNDS and ESC-50.

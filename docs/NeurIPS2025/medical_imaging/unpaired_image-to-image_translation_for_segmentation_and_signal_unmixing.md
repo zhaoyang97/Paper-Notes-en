@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b96fa7499f69499
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/unpaired_image-to-image_translation_for_segmentation_and_signal_unmixing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/unpaired_image-to-image_translation_for_segmentation_and_signal_unmixing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unpaired Image-to-Image Translation for Segmentation and Signal Unmixing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20746](https://arxiv.org/abs/2505.20746)  
 **Code**: Not available  
 **Area**: Medical Imaging
-**Keywords**: Unpaired image-to-image translation, nucleus segmentation, immunofluorescence unmixing, CycleGAN, spectral normalization
+**Keywords**: Unpaired image-to-image translation, nucleus segmentation, immunofluorescence unmixing, CycleGAN, spectral normalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/unpaired_image-to-image_translation_for_segmentation_and_signal_unmixing/](https://en.papernotes.org/NeurIPS2025/medical_imaging/unpaired_image-to-image_translation_for_segmentation_and_signal_unmixing/)  
 
 ## TL;DR
 

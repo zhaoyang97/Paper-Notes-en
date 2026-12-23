@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ec6c166e9ada42b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linking Process to Outcome: Conditional Reward Modeling for LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ec6c166e9ada42b9
 **Code**: [https://foundation-model-research.github.io/CRM](https://foundation-model-research.github.io/CRM)  
 **Area**: LLM Reasoning / Process Reward Models (PRM)  
 **Keywords**: Process Reward Model, Conditional Probability, Credit Assignment, Reward Hacking, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/)  
 
 ## TL;DR
 CRM models multi-step reasoning as a sequential process of "gradually approaching the correct answer." By leveraging the conditional probability chain rule, it explicitly anchors the process reward of each step to the final outcome. This addresses the issues of missing step-wise dependencies and fuzzy credit assignment, making it more stable and resistant to reward hacking across Best-of-N, beam search, and RL downstream tasks.

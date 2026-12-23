@@ -13,13 +13,17 @@ date: 2026-12-18
 content_hash: cce3183a1f388ae0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/) for clean math rendering, diagrams, and cross-venue search.
+
 # Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.16813](https://arxiv.org/abs/2610.16813)  
 **OpenReview**: [https://openreview.net/forum?id=mztlVxoA85](https://openreview.net/forum?id=mztlVxoA85)  
 **Area**: Model Compression  
-**Keywords**: structured pruning, vision foundation models, model compression, low-rank recovery, task specialization
+**Keywords**: structured pruning, vision foundation models, model compression, low-rank recovery, task specialization  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/](https://en.papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/)  
 
 ## TL;DR
 Carve VFM jointly searches task-specific layer-wise capacity allocations and attention pruning operators using a recoverability-aware local-to-global criterion and mergeable closed-form low-rank repair, extracting compact dense vision encoders from pretrained VFMs in minutes on a single GPU without backbone retraining and achieving the highest mean accuracy in 7 of 8 structured-pruning settings with 1.3–2.0x higher GPU throughput.

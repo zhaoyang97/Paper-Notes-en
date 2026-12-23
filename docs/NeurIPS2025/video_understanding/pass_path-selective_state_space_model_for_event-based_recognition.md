@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e3b89975cd73165
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/pass_path-selective_state_space_model_for_event-based_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/pass_path-selective_state_space_model_for_event-based_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # PASS: Path-Selective State Space Model for Event-Based Recognition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2409.16953](https://arxiv.org/abs/2409.16953)  
 **Code**: [GitHub](https://github.com/jiazhou-garland/PASS_Homepage)  
 **Area**: Video Understanding / Event Camera
-**Keywords**: Event Camera, State Space Model, Frequency Generalization, Long-Sequence Modeling, Mamba
+**Keywords**: Event Camera, State Space Model, Frequency Generalization, Long-Sequence Modeling, Mamba  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/pass_path-selective_state_space_model_for_event-based_recognition/](https://en.papernotes.org/NeurIPS2025/video_understanding/pass_path-selective_state_space_model_for_event-based_recognition/)  
 
 ## TL;DR
 

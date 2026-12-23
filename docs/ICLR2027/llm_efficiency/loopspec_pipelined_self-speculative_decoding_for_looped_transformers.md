@@ -14,6 +14,9 @@ content_hash: 1e629db76d01f293
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=4skcCpqFmE](https://openreview.net/forum?id=4skcCpqFmE)  
 **Code**: [https://github.com/kaist-flexml-lab/loopspec](https://github.com/kaist-flexml-lab/loopspec)  
 **Area**: LLM Efficiency  
-**Keywords**: Self-Speculative Decoding, Looped Transformers, Pipelined Decoding, Inference Acceleration, Residual Sampling
+**Keywords**: Self-Speculative Decoding, Looped Transformers, Pipelined Decoding, Inference Acceleration, Residual Sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/](https://en.papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/)  
 
 ## TL;DR
 LoopSpec is a training-free pipelined self-speculative decoding framework for Looped Transformers that drafts future tokens from early recurrent states, adds a gated residual second proposal from deeper states with lossless cascade verification and closed-form optimal depth selection, and achieves up to 6.83× lossless decoding speedup across diverse Looped Transformers.

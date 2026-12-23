@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d3bf7518553e56c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/novel_class_discovery_for_point_cloud_segmentation_via_joint_learning_of_causal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/novel_class_discovery_for_point_cloud_segmentation_via_joint_learning_of_causal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Novel Class Discovery for Point Cloud Segmentation via Joint Learning of Causal Representation and Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13307](https://arxiv.org/abs/2510.13307)  
 **Code**: Unavailable  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Novel Class Discovery, Point Cloud Semantic Segmentation, Causal Learning, Structural Causal Model, Graph Convolutional Network
+**Keywords**: Novel Class Discovery, Point Cloud Semantic Segmentation, Causal Learning, Structural Causal Model, Graph Convolutional Network  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/novel_class_discovery_for_point_cloud_segmentation_via_joint_learning_of_causal_/](https://en.papernotes.org/NeurIPS2025/3d_understanding/novel_class_discovery_for_point_cloud_segmentation_via_joint_learning_of_causal_/)  
 
 ## TL;DR
 

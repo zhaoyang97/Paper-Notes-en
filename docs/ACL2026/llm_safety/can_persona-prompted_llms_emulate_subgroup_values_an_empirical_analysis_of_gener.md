@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c6301645cb6d81a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/can_persona-prompted_llms_emulate_subgroup_values_an_empirical_analysis_of_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/can_persona-prompted_llms_emulate_subgroup_values_an_empirical_analysis_of_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Persona-Prompted LLMs Emulate Subgroup Values? An Empirical Analysis of Generalisability and Fairness in Cultural Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12851](https://arxiv.org/abs/2604.12851)  
 **Code**: To be confirmed  
 **Area**: LLM Safety / Values  
-**Keywords**: cultural alignment, subgroup, persona emulation, fairness, WVS
+**Keywords**: cultural alignment, subgroup, persona emulation, fairness, WVS  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/can_persona-prompted_llms_emulate_subgroup_values_an_empirical_analysis_of_gener/](https://en.papernotes.org/ACL2026/llm_safety/can_persona-prompted_llms_emulate_subgroup_values_an_empirical_analysis_of_gener/)  
 
 ## TL;DR
 Ours uses a subset of the Singapore World Values Survey as a case study to construct 20,877 (question, subgroup) samples, verifying whether LLMs can simulate fine-grained demographic subgroup value preferences. Results show GPT-4.1 zero-shot achieves only 57.4% accuracy; simple SFT yields an average 17.4% gain on OOD subgroups, but subgroup gaps widen from an NMAE perspective, with models showing persistent preferences for young/male/Chinese/Christian personas.

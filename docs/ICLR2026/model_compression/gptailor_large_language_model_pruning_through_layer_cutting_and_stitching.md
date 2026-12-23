@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29e5afa3f7304632
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPTailor: Large Language Model Pruning Through Layer Cutting and Stitching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yCTpYe3UOL](https://openreview.net/forum?id=yCTpYe3UOL)  
 **Code**: https://github.com/Guinan-Su/auto-merge-llm (Available)  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, Layer Cutting, Model Merging, Zeroth-order Optimization, Multi-fidelity Search
+**Keywords**: Structured Pruning, Layer Cutting, Model Merging, Zeroth-order Optimization, Multi-fidelity Search  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/](https://en.papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/)  
 
 ## TL;DR
 GPTailor reformulates LLM structured pruning as a zeroth-order optimization problem of "layer-wise cutting and stitching over a family of fine-tuned variants from the same base." It supports three operations: layer deletion, cross-model layer selection, and layer merging. By employing a ParEGO multi-task objective and SMAC multi-fidelity search to automatically find configurations, it allows Llama2-13B to retain 97.3% of its original performance after removing approximately 25% of layers without any post-training repair, significantly exceeding previous SOTA.

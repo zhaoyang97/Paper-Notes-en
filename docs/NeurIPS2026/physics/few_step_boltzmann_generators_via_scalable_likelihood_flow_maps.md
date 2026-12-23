@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: 18f753336cc86b24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ content_hash: 18f753336cc86b24
 **Paper**: [https://arxiv.org/abs/2606.29110](https://arxiv.org/abs/2606.29110)  
 **Code**: [https://github.com/oxai/scallop](https://github.com/oxai/scallop)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Boltzmann Generators, Flow Map Distillation, Conditional Divergence Matching, Likelihood Estimation, Molecular Conformation Sampling
+**Keywords**: Boltzmann Generators, Flow Map Distillation, Conditional Divergence Matching, Likelihood Estimation, Molecular Conformation Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/](https://en.papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/)  
 
 ## TL;DR
 

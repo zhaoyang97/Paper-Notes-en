@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: dd7f794fd4322f11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrepVGAE: Variational Graph Autoencoder with Unified Latent Representation for B-rep
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: dd7f794fd4322f11
 **Code**: None  
 **Area**: B-rep / CAD Representation Learning  
 **Keywords**: B-rep generation, Variational Graph Autoencoder, Set decoding, Topology-geometry coupling, CAD  
+**Web**: [https://en.papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/](https://en.papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/)  
 
 ## TL;DR
 BrepVGAE unifies heterogeneous "faces" and "edges" in CAD B-rep models as nodes of a single sparse isomorphic graph. Using a Variational Graph Autoencoder (VGAE), it compresses the graph into a global latent vector and employs a set-based parallel decoder to reconstruct the entire topological adjacency and continuous geometric features in a single pass. It significantly outperforms methods like BrepGen in reconstruction accuracy, topological validity, and generation diversity.

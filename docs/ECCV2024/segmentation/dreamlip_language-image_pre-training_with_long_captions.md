@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d42afe6bbdd7713
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamLIP: Language-Image Pre-training with Long Captions
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.17007](https://arxiv.org/abs/2403.17007)  
 **Code**: [Yes](https://zyf0619sjtu.github.io/dream-lip)  
 **Area**: LLM Pre-training  
-**Keywords**: Vision-Language Pre-training, Long Captions, Contrastive Learning, Fine-grained Alignment, CLIP
+**Keywords**: Vision-Language Pre-training, Long Captions, Contrastive Learning, Fine-grained Alignment, CLIP  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/](https://en.papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)  
 
 ## TL;DR
 

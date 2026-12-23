@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 24d48514aafd838a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/detach_decomposed_spatio-temporal_alignment_for_exocentric_video_and_ambient_sen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/detach_decomposed_spatio-temporal_alignment_for_exocentric_video_and_ambient_sen/) for clean math rendering, diagrams, and cross-venue search.
+
 # DETACH: Decomposed Spatio-Temporal Alignment for Exocentric Video and Ambient Sensors with Staged Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 24d48514aafd838a
 **Code**: https://github.com/JaemoJeong/DETACH  
 **Area**: Video Understanding  
 **Keywords**: Cross-modal Alignment, Human Activity Recognition, Ambient Sensors, Spatio-temporal Decoupling, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/detach_decomposed_spatio-temporal_alignment_for_exocentric_video_and_ambient_sen/](https://en.papernotes.org/CVPR2026/video_understanding/detach_decomposed_spatio-temporal_alignment_for_exocentric_video_and_ambient_sen/)  
 
 ## TL;DR
 Addressing the novel non-intrusive activity recognition scenario of "fixed exocentric video + ambient sensors," DETACH decomposes both video and sensor data into "spatial components + temporal components." It establishes cross-modal spatial correspondence via online clustering and performs fine-grained temporal alignment using spatial-guided weighted contrastive loss. On Opportunity++ and HWU-USP, it achieves up to a 30% F1 improvement and a 50% mAP improvement over methods adapted from egocentric baselines.

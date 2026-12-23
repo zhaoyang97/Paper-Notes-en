@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0bd9cbfad6ae57dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabArena: A Living Benchmark for Machine Learning on Tabular Data
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.16791](https://arxiv.org/abs/2506.16791)  
 **Code**: [Available (tabarena.ai)](https://tabarena.ai)  
 **Area**: Tabular Data / Benchmarking / AutoML
-**Keywords**: tabular data benchmark, living benchmark, gradient boosted trees, deep learning, tabular foundation models
+**Keywords**: tabular data benchmark, living benchmark, gradient boosted trees, deep learning, tabular foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/](https://en.papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/)  
 
 ## TL;DR
 This paper introduces TabArena, the first continuously maintained "living" benchmark for tabular machine learning. From 1,053 candidate datasets, 51 are curated and 16 models are evaluated through large-scale experiments (~25 million model training runs). Key findings: under post-hoc ensembling, deep learning models match or surpass GBDTs; tabular foundation models excel on small datasets; and cross-model ensembles further advance the state of the art.

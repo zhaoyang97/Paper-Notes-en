@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b976ae0548835c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/evian_towards_explainable_visual_instruction-tuning_data_auditing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/evian_towards_explainable_visual_instruction-tuning_data_auditing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evian: Towards Explainable Visual Instruction-tuning Data Auditing
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.20544](https://arxiv.org/abs/2604.20544)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Data Auditing, Visual Instruction Tuning, Explainable Evaluation, Data Quality, Multi-modal Large Language Models
+**Keywords**: Data Auditing, Visual Instruction Tuning, Explainable Evaluation, Data Quality, Multi-modal Large Language Models  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/evian_towards_explainable_visual_instruction-tuning_data_auditing/](https://en.papernotes.org/ACL2026/interpretability/evian_towards_explainable_visual_instruction-tuning_data_auditing/)  
 
 ## TL;DR
 

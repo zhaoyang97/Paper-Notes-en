@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2498f4238606423
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeNAS-ViT: Data Efficient NAS-Optimized Vision Transformer for Ultrasound Image Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2407.04203](https://arxiv.org/abs/2407.04203)  
 **Code**: Unavailable  
 **Area**: Medical Imaging
-**Keywords**: Neural Architecture Search, Vision Transformer, Ultrasound Segmentation, Semi-Supervised Learning, Token-Level Search
+**Keywords**: Neural Architecture Search, Vision Transformer, Ultrasound Segmentation, Semi-Supervised Learning, Token-Level Search  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/](https://en.papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/)  
 
 ## TL;DR
 DeNAS-ViT is proposed as the first method to apply NAS at the token level within ViT for optimizing multi-scale feature extraction in ultrasound image segmentation. A NAS-constrained semi-supervised learning framework is designed incorporating network independence loss, hierarchical contrastive loss, and staged optimization, achieving state-of-the-art performance under limited annotation.

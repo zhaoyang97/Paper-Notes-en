@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 3ca57786bf74d40f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/g2fr_frequency_regularization_in_grid-based_feature_encoding_neural_radiance_fie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/g2fr_frequency_regularization_in_grid-based_feature_encoding_neural_radiance_fie/) for clean math rendering, diagrams, and cross-venue search.
+
 # G2fR: Frequency Regularization in Grid-Based Feature Encoding Neural Radiance Fields
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural Radiance Fields, Frequency Regularization, Grid-Based Feature Encoding, Few-Shot Reconstruction, Camera Pose Optimization
+**Keywords**: Neural Radiance Fields, Frequency Regularization, Grid-Based Feature Encoding, Few-Shot Reconstruction, Camera Pose Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/g2fr_frequency_regularization_in_grid-based_feature_encoding_neural_radiance_fie/](https://en.papernotes.org/ECCV2024/3d_reconstruction/g2fr_frequency_regularization_in_grid-based_feature_encoding_neural_radiance_fie/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3e98b93702e4c52a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geo4D: Leveraging Video Generators for Geometric 4D Scene Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.07961](https://arxiv.org/abs/2504.07961)  
 **Code**: [https://geo4d.github.io](https://geo4d.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D reconstruction, video diffusion models, multi-modal geometry, point map, disparity map, ray map, dynamic scenes
+**Keywords**: 4D reconstruction, video diffusion models, multi-modal geometry, point map, disparity map, ray map, dynamic scenes  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/](https://en.papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/)  
 
 ## TL;DR
 This paper adapts a pretrained video diffusion model (DynamiCrafter) into a monocular 4D dynamic scene reconstructor that simultaneously predicts three complementary geometric modalities — point maps, disparity maps, and ray maps. Through a multi-modal alignment and fusion algorithm combined with sliding-window inference, the model generalizes zero-shot to real videos despite being trained exclusively on synthetic data, substantially outperforming current state-of-the-art video depth estimation methods.

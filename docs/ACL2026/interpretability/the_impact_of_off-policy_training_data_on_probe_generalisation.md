@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 567b69327491b769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Impact of Off-Policy Training Data on Probe Generalisation
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 567b69327491b769
 **Code**: https://github.com/SamDower/LASR-probe-gen  
 **Area**: Interpretability / Safety Monitoring  
 **Keywords**: Activation Probes, Off-Policy Data, Generalization, Deception Detection, Distribution Shift  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/](https://en.papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/)  
 
 ## TL;DR
 This paper systematically compares the impact of four types of training data—on-policy natural, on-policy incentivised, on-policy prompted, and off-policy—on the generalization of LLM activation probes. It finds that probes for behaviors visible on the text surface are robust, while "intentional" behaviors like deception, sycophancy, and sandbagging are highly susceptible to domain shifts. The authors propose using an on-policy incentivised test set to predict generalization failures in real-world monitoring.

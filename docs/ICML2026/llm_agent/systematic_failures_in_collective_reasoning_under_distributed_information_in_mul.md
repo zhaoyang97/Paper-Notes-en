@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8ba2f1819cfc225
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/systematic_failures_in_collective_reasoning_under_distributed_information_in_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/systematic_failures_in_collective_reasoning_under_distributed_information_in_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.11556](https://arxiv.org/abs/2505.11556)  
 **Code**: HuggingFace + GitHub (Available)  
 **Area**: LLM Agent  
-**Keywords**: HiddenBench, Hidden Profile, Distributed Information, Information Asymmetry, Collective Reasoning Failure
+**Keywords**: HiddenBench, Hidden Profile, Distributed Information, Information Asymmetry, Collective Reasoning Failure  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/systematic_failures_in_collective_reasoning_under_distributed_information_in_mul/](https://en.papernotes.org/ICML2026/llm_agent/systematic_failures_in_collective_reasoning_under_distributed_information_in_mul/)  
 
 ## TL;DR
 This paper adapts the Hidden Profile paradigm from social psychology into a multi-agent LLM evaluation, constructing the HiddenBench with 65 tasks. Systematically evaluating 15 frontier LLMs reveals a stark performance gap: while a single agent achieves 80.7% accuracy under Full Profile, a group of agents achieves only 30.1% under distributed information. The fundamental failure mode is the **inability to proactively elicit information that remains unsaid by others**, which can be significantly mitigated across model families by a lightweight structured communication protocol.

@@ -13,13 +13,17 @@ tags:
   - "hyperparameter tuning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Optimizers for Large Language Model Pretraining
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.01440](https://arxiv.org/abs/2509.01440)  
 **Code**: [https://github.com/epfml/llm-optimizer-benchmark](https://github.com/epfml/llm-optimizer-benchmark)  
 **Area**: Optimization  
-**Keywords**: LLM pretraining, optimizer benchmark, AdEMAMix, D-Muon, hyperparameter tuning
+**Keywords**: LLM pretraining, optimizer benchmark, AdEMAMix, D-Muon, hyperparameter tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/](https://en.papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/)  
 
 ## TL;DR
 Through a standardized, controlled evaluation of 11 recent optimizers across four dense model scales, MoE architectures, varying batch sizes, and training durations (spending ~30,000 GPU hours across 2,900 trained models), this work establishes empirical Pareto frontiers and actionable hyperparameter guidelines for language model pretraining.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 26e90541856d47e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Data Manifold under the Microscope
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.15760](https://arxiv.org/abs/2606.15760)  
 **Code**: https://github.com/koulakis/manifold-microscope (Available)  
 **Area**: Learning Theory / Manifold Geometry / Representation Analysis  
-**Keywords**: Manifold Hypothesis, Intrinsic Dimension, Curvature, Reach, Finite Difference Estimation
+**Keywords**: Manifold Hypothesis, Intrinsic Dimension, Curvature, Reach, Finite Difference Estimation  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/](https://en.papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/)  
 
 ## TL;DR
 Addressing the gap where "manifold fitting theory's generalization/approximation bounds are nearly unverifiable on real data," this paper proposes a **controllable geometric benchmark framework**. By recreating datasets like dSprites and COIL-20 as low-dimensional manifolds sampled on **dense regular grids** along transformation axes, and using **finite difference geometric estimators**, quantities like curvature, reach, and volume can be calculated with near-ground-truth precision under low intrinsic dimensions. This allows for the empirical calibration of manifold fitting bounds from Genovese, Fefferman, and others in a "known ground truth" sandbox.

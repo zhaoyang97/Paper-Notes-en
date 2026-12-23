@@ -14,6 +14,9 @@ content_hash: 6095bb5a26639476
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifiability Guarantees for Drivers and Dynamics of Delayed Physical Systems
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ky1FGkigql](https://openreview.net/forum?id=ky1FGkigql)  
 **Code**: [https://anonymous.4open.science/r/ODEDriverIdentifiability-C325/README.md](https://anonymous.4open.science/r/ODEDriverIdentifiability-C325/README.md)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Stochastic Delay Differential Equations, Identifiability, $L_0$ Regularization, Neural Differential Equations, Chaotic Dynamical Systems
+**Keywords**: Stochastic Delay Differential Equations, Identifiability, $L_0$ Regularization, Neural Differential Equations, Chaotic Dynamical Systems  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/](https://en.papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/)  
 
 ## TL;DR
 This paper introduces $L_0$-NDDE, a neural delay differential equation with relaxed $L_0$ input gating, and establishes the first population and finite-sample identifiability guarantees for both instantaneous and lagged structural drivers and drift of ergodic chaotic stochastic delay differential equations (SDDEs), outperforming competing causal discovery and feature-selection methods on CausalDynamics and 40 chaotic systems from Dysts.

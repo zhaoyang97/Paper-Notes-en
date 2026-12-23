@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e518c265f863de03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIPoint3D: Language-Grounded Few-Shot Unsupervised 3D Point Cloud Domain Adaptation
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.20409](https://arxiv.org/abs/2602.20409)  
 **Code**: [SarthakM320/CLIPoint3D](https://github.com/SarthakM320/CLIPoint3D)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Point Cloud Domain Adaptation, CLIP, Vision-Language Models, Few-Shot Learning, Unsupervised Domain Adaptation, Optimal Transport, Parameter-Efficient Fine-Tuning
+**Keywords**: 3D Point Cloud Domain Adaptation, CLIP, Vision-Language Models, Few-Shot Learning, Unsupervised Domain Adaptation, Optimal Transport, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/](https://en.papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/)  
 
 ## TL;DR
 

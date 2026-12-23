@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fefa69c20513c339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Symbolic Mechanisms Support Abstract Reasoning in Large Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.20332](https://arxiv.org/abs/2502.20332)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Emergent Symbolic Mechanisms, Abstract Reasoning, Mechanistic Interpretability, Symbolic Abstraction Head, LLM Internal Mechanisms
+**Keywords**: Emergent Symbolic Mechanisms, Abstract Reasoning, Mechanistic Interpretability, Symbolic Abstraction Head, LLM Internal Mechanisms  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/](https://en.papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/)  
 
 ## TL;DR
 Through causal, representation, and attention analyses, this paper identifies a three-stage emergent symbolic architecture supporting abstract reasoning across 13 open-source LLMs: symbolic abstraction heads transform input tokens into abstract variables, symbolic induction heads perform sequence induction at the abstract variable level, and retrieval heads retrieve the corresponding values based on predicted abstract variables for next-token prediction.

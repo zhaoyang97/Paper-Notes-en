@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 406888ab66bcdda7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Networked Information Aggregation for Binary Classification
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01082](https://arxiv.org/abs/2605.01082)  
 **Code**: None  
 **Area**: Distributed Learning / Network Aggregation / Binary Classification Theory  
-**Keywords**: vertical federated learning, logistic regression, DAG sequential learning, Bregman divergence, excess loss lower bound
+**Keywords**: vertical federated learning, logistic regression, DAG sequential learning, Bregman divergence, excess loss lower bound  
+**Web**: [https://en.papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/](https://en.papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/)  
 
 ## TL;DR
 This work extends the conclusion of Kearns-Roth-Ryu 2026—which states that linear regression agents on a DAG can approach global optimality by sequentially passing prediction columns—to binary classification. Under the $M$-coverage condition, each agent observes a subset of feature columns and sequentially forwards its logits downstream, achieving global logistic regression optimality with an excess BCE loss of $O(M/\sqrt{D})$. Simultaneously, a hard instance is constructed to prove an $\Omega(k/D)$ lower bound, characterizing network depth as the fundamental bottleneck for information aggregation.

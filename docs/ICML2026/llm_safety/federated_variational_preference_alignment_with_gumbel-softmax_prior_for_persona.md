@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc1fcb5aa0fabe30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Variational Preference Alignment with Gumbel-Softmax Prior for Personalized User Preferences
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30873](https://arxiv.org/abs/2605.30873)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Federated Preference Alignment, Variational Inference, Gumbel-Softmax Mixture Prior, Posterior Collapse, Personalized RLHF
+**Keywords**: Federated Preference Alignment, Variational Inference, Gumbel-Softmax Mixture Prior, Posterior Collapse, Personalized RLHF  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/](https://en.papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/)  
 
 ## TL;DR
 This paper proposes FedVPA-GP: Under the privacy constraints of Federated Learning (FL), it models each client's preference as a continuous latent variable $z$ using a "client mixture prior + Gumbel-Softmax learnable weights + orthogonal prototype loss." This fundamentally fixes the "posterior collapse" encountered when directly applying VPL to FL, enabling a single reward model to switch dynamically between conflicting preferences such as "helpful" and "harmless."

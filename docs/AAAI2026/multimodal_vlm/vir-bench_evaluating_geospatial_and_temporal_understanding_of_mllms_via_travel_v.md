@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 557fc746d20268ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIR-Bench: Evaluating Geospatial and Temporal Understanding of MLLMs via Travel Video Itinerary Reconstruction
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.19002](https://arxiv.org/abs/2509.19002)  
 **Code**: [https://github.com/nlp-waseda/VIR-Bench](https://github.com/nlp-waseda/VIR-Bench)  
 **Area**: Multimodal VLM
-**Keywords**: Geospatial Understanding, Temporal Reasoning, Travel Video, Itinerary Reconstruction, MLLM Evaluation
+**Keywords**: Geospatial Understanding, Temporal Reasoning, Travel Video, Itinerary Reconstruction, MLLM Evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/](https://en.papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/)  
 
 ## TL;DR
 This paper proposes VIR-Bench — a benchmark based on 200 Japanese travel vlog videos that evaluates MLLMs' geospatial and temporal understanding via an itinerary reconstruction task (visiting order graph construction). Findings reveal that SOTA models (including GPT-4.1 and Gemini-2.5) still struggle significantly with POI recognition and temporal transition reasoning.

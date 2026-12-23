@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3a55c4e1b71ef49d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable and Scalable Deep Predictive Coding Networks with Meta-Prediction Errors
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kE5jJUHl9i](https://openreview.net/forum?id=kE5jJUHl9i)  
 **Code**: None  
 **Area**: Brain-inspired learning / Predictive coding / Local learning rules  
-**Keywords**: Predictive coding networks, Meta-prediction errors, Dynamical mean-field theory, Backpropagation alternative, Local learning
+**Keywords**: Predictive coding networks, Meta-prediction errors, Dynamical mean-field theory, Backpropagation alternative, Local learning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/](https://en.papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/)  
 
 ## TL;DR
 This paper diagnoses two root causes of instability in training deep Predictive Coding Networks (PCNs) using Dynamical Mean-Field Theory (DMFT)—prediction error imbalance and prediction error explosion/vanishing (EVPE). It proposes Meta-PCN: linearizing nonlinear inference via a "prediction error of the error" (meta-PE) loss and suppressing weight spectral norms near 1 via variance normalization. Meta-PCN outperforms backpropagation in 29 out of 30 configurations on CIFAR-10/100 and TinyImageNet using purely local rules.

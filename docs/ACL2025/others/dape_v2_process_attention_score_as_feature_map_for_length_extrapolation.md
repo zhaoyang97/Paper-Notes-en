@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fce1b278b9081925
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/dape_v2_process_attention_score_as_feature_map_for_length_extrapolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/dape_v2_process_attention_score_as_feature_map_for_length_extrapolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAPE V2: Process Attention Score as Feature Map for Length Extrapolation
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.04798](https://arxiv.org/abs/2410.04798)  
 **Code**: [https://github.com/chuanyang-Zheng/DAPE](https://github.com/chuanyang-Zheng/DAPE)  
 **Area**: Others  
-**Keywords**: Length Extrapolation, Attention Mechanism, Position Encoding, Convolutional Processing, Feature Map
+**Keywords**: Length Extrapolation, Attention Mechanism, Position Encoding, Convolutional Processing, Feature Map  
+**Web**: [https://en.papernotes.org/ACL2025/others/dape_v2_process_attention_score_as_feature_map_for_length_extrapolation/](https://en.papernotes.org/ACL2025/others/dape_v2_process_attention_score_as_feature_map_for_length_extrapolation/)  
 
 ## TL;DR
 

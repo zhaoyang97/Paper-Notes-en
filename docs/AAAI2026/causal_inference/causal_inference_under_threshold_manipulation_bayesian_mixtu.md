@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0593a60892af1351
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Inference Under Threshold Manipulation: Bayesian Mixture Modeling and Heterogeneous Treatment Effects
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.19814](https://arxiv.org/abs/2509.19814)  
 **Code**: Not available  
 **Area**: Robotics
-**Keywords**: threshold manipulation, Bayesian mixture model, heterogeneous causal effects, regression discontinuity design, consumer behavior
+**Keywords**: threshold manipulation, Bayesian mixture model, heterogeneous causal effects, regression discontinuity design, consumer behavior  
+**Web**: [https://en.papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/](https://en.papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/)  
 
 ## TL;DR
 

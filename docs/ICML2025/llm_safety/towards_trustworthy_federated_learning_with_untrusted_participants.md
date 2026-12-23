@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 213beeee831032f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Trustworthy Federated Learning with Untrusted Participants
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.01874](https://arxiv.org/abs/2505.01874)  
 **Code**: None (the paper mentions plans to open-source)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Differential Privacy, Robust Aggregation, Byzantine Fault Tolerance, Correlated Noise
+**Keywords**: Federated Learning, Differential Privacy, Robust Aggregation, Byzantine Fault Tolerance, Correlated Noise  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/](https://en.papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b8d436114e62ded
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overshoot and Shrinkage in Classifier-Free Guidance: From Theory to Practice
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cNsoOr1hTH](https://openreview.net/forum?id=cNsoOr1hTH)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Classifier-Free Guidance, Diffusion Models, High-Dimensional Statistical Physics, Mean Overshoot, Variance Shrinkage
+**Keywords**: Classifier-Free Guidance, Diffusion Models, High-Dimensional Statistical Physics, Mean Overshoot, Variance Shrinkage  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/](https://en.papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/)  
 
 ## TL;DR
 This paper reanalyzes Classifier-Free Guidance (CFG) using the "dynamical phase transition" framework from statistical physics. It proves that in sufficiently high dimensions, CFG can precisely recover the target distribution (the "blessing of dimensionality"), while accurately characterizing mean overshoot and variance shrinkage observed in lower dimensions. Consequently, the authors propose Power-Law CFG, which nonlinearly amplifies score differences. This approach theoretically alleviates both artifacts and consistently improves image quality and diversity across SOTA models like DiT, EDM2, and Text-to-Image models.

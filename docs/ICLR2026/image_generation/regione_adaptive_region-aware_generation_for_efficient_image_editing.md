@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cecc5b6aad1e6a19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegionE: Adaptive Region-Aware Generation for Efficient Image Editing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cecc5b6aad1e6a19
 **Code**: https://github.com/Peyton-Chen/RegionE  
 **Area**: Image Generation / Image Editing / Diffusion Model Acceleration  
 **Keywords**: Instruction-based Image Editing, Region-Aware Generation, Diffusion Model Acceleration, KV Cache, Trajectory Redundancy  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/](https://en.papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/)  
 
 ## TL;DR
 RegionE observes that in instruction-based image editing, the generation trajectories of unedited regions are approximately linear, while those of edited regions are more curved but exhibit similar velocities between adjacent steps. By employing adaptive region partitioning, region-level KV injection, and velocity decay caching, it accelerates Step1X-Edit, FLUX.1 Kontext, and Qwen-Image-Edit by approximately 2.06-2.57x without training new models, while largely preserving the output quality of the original models.

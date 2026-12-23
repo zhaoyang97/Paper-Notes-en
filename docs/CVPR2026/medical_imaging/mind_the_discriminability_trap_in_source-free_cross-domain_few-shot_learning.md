@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94cfe0cf14da59dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/mind_the_discriminability_trap_in_source-free_cross-domain_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/mind_the_discriminability_trap_in_source-free_cross-domain_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Discriminability Trap in Source-Free Cross-domain Few-shot Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.13341](https://arxiv.org/abs/2603.13341)  
 **Code**: [zhenyuZ-HUST/CVPR26-Mind-the-Discriminability-Trap](https://github.com/zhenyuZ-HUST/CVPR26-Mind-the-Discriminability-Trap)  
 **Area**: Medical Imaging / Cross-domain Few-shot Learning  
-**Keywords**: Source-Free CDFSL, Vision-Language Model, Cross-modal Alignment, Visual Discriminability Trap, CLIP Fine-tuning
+**Keywords**: Source-Free CDFSL, Vision-Language Model, Cross-modal Alignment, Visual Discriminability Trap, CLIP Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/mind_the_discriminability_trap_in_source-free_cross-domain_few-shot_learning/](https://en.papernotes.org/CVPR2026/medical_imaging/mind_the_discriminability_trap_in_source-free_cross-domain_few-shot_learning/)  
 
 ## TL;DR
 

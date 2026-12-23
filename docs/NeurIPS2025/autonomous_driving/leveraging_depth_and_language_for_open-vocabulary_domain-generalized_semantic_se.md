@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3711d0c9e46920d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/leveraging_depth_and_language_for_open-vocabulary_domain-generalized_semantic_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/leveraging_depth_and_language_for_open-vocabulary_domain-generalized_semantic_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Depth and Language for Open-Vocabulary Domain-Generalized Semantic Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09881](https://arxiv.org/abs/2506.09881)  
 **Code**: [GitHub](https://github.com/SY-Ch/Vireo)  
 **Area**: Autonomous Driving / Semantic Segmentation
-**Keywords**: open-vocabulary segmentation, domain generalization, depth estimation, visual foundation models, semantic segmentation
+**Keywords**: open-vocabulary segmentation, domain generalization, depth estimation, visual foundation models, semantic segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/leveraging_depth_and_language_for_open-vocabulary_domain-generalized_semantic_se/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/leveraging_depth_and_language_for_open-vocabulary_domain-generalized_semantic_se/)  
 
 ## TL;DR
 

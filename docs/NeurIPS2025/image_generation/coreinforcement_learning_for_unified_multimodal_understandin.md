@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 213d0f74355ddae8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/coreinforcement_learning_for_unified_multimodal_understandin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/coreinforcement_learning_for_unified_multimodal_understandin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-Reinforcement Learning for Unified Multimodal Understanding and Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17534](https://arxiv.org/abs/2505.17534)  
 **Code**: [https://github.com/mm-vl/ULM-R1](https://github.com/mm-vl/ULM-R1)  
 **Area**: Image Generation
-**Keywords**: Unified Multimodal Models, Reinforcement Learning, GRPO, Text-to-Image Generation, Multimodal Understanding
+**Keywords**: Unified Multimodal Models, Reinforcement Learning, GRPO, Text-to-Image Generation, Multimodal Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/coreinforcement_learning_for_unified_multimodal_understandin/](https://en.papernotes.org/NeurIPS2025/image_generation/coreinforcement_learning_for_unified_multimodal_understandin/)  
 
 ## TL;DR
 

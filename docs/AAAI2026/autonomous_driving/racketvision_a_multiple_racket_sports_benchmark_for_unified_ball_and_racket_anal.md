@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b10b60e58f131038
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/racketvision_a_multiple_racket_sports_benchmark_for_unified_ball_and_racket_anal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/racketvision_a_multiple_racket_sports_benchmark_for_unified_ball_and_racket_anal/) for clean math rendering, diagrams, and cross-venue search.
+
 # RacketVision: A Multiple Racket Sports Benchmark for Unified Ball and Racket Analysis
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.17045](https://arxiv.org/abs/2511.17045)  
 **Code**: None  
 **Area**: Sports Analysis / Computer Vision
-**Keywords**: Ball Sports Analysis, Racket Pose Estimation, Trajectory Prediction, Multimodal Fusion, Cross-Sport Learning
+**Keywords**: Ball Sports Analysis, Racket Pose Estimation, Trajectory Prediction, Multimodal Fusion, Cross-Sport Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/racketvision_a_multiple_racket_sports_benchmark_for_unified_ball_and_racket_anal/](https://en.papernotes.org/AAAI2026/autonomous_driving/racketvision_a_multiple_racket_sports_benchmark_for_unified_ball_and_racket_anal/)  
 
 ## TL;DR
 

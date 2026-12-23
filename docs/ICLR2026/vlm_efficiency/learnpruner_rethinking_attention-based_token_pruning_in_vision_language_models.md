@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ec835cba43884190
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ec835cba43884190
 **Code**: Authors committed to open-source (not yet released as of the note)  
 **Area**: VLM Inference Efficiency / Vision Token Pruning  
 **Keywords**: Token Pruning, Vision-Language Model, Attention Sink, Learnable Pruning, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/](https://en.papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/)  
 
 ## TL;DR
 LearnPruner empirically debunks the prevalent assumption that "attention score = token importance." It points out that [CLS] attention in vision encoders is contaminated by attention sinks, while in LLMs, only "text-to-vision" mid-layer attention is reliable. Consequently, it replaces [CLS] attention with a learnable pruning module and superimposes text-guided pruning at the LLM mid-layers. By retaining only ~5.5% of vision tokens, it maintains 95% performance and achieves a 3.2× speedup.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6de31b1348a5957e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Spiking Neural Networks are Stable and Spectrally Simple
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ochp5HHp46](https://openreview.net/forum?id=Ochp5HHp46)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Spiking Neural Networks  
-**Keywords**: Spiking Neural Networks, LIF Neurons, Analysis of Boolean Functions, Noise Stability, Simplicity Bias
+**Keywords**: Spiking Neural Networks, LIF Neurons, Analysis of Boolean Functions, Noise Stability, Simplicity Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/](https://en.papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/)  
 
 ## TL;DR
 This paper treats discrete-time LIF Spiking Neural Network (SNN) classifiers as compositions of boolean functions. Using the analysis of boolean functions, it proves that wide SNNs at random initialization are "stable on average"—outputting the same prediction with high probability when input perturbations affect $O(\sqrt{n})$ coordinates. Based on this, the authors propose the concept of "spectral simplicity," proving that random SNNs are biased toward simple functions with Fourier spectra concentrated in low frequencies. Experiments further show that training enhances this stability.

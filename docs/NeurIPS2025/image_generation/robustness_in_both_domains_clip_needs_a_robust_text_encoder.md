@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f141824989ff7242
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/robustness_in_both_domains_clip_needs_a_robust_text_encoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/robustness_in_both_domains_clip_needs_a_robust_text_encoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustness in Both Domains: CLIP Needs a Robust Text Encoder
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03355](https://arxiv.org/abs/2506.03355)  
 **Code**: Available (github.com/LIONS-EPFL/LEAF, huggingface.co/LEAF-CLIP)  
 **Area**: Image Generation
-**Keywords**: CLIP, text encoder robustness, adversarial fine-tuning, character-level attacks, Levenshtein distance
+**Keywords**: CLIP, text encoder robustness, adversarial fine-tuning, character-level attacks, Levenshtein distance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/robustness_in_both_domains_clip_needs_a_robust_text_encoder/](https://en.papernotes.org/NeurIPS2025/image_generation/robustness_in_both_domains_clip_needs_a_robust_text_encoder/)  
 
 ## TL;DR
 

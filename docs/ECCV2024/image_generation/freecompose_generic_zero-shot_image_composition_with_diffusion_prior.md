@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 876cd810277b6bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeCompose: Generic Zero-Shot Image Composition with Diffusion Prior
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.04947](https://arxiv.org/abs/2407.04947)  
 **Code**: [GitHub](https://github.com/aim-uofa/FreeCompose)  
 **Area**: Image Generation  
-**Keywords**: Image Composition, Diffusion Prior, Zero-shot, Image Harmonization, Semantic Image Composition
+**Keywords**: Image Composition, Diffusion Prior, Zero-shot, Image Harmonization, Semantic Image Composition  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/](https://en.papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)  
 
 ## TL;DR
 

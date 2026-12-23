@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ebaafb3812ce73c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Visual Corruptions in LVLMs: A Shape-Texture Perspective on Model Failures
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Revisiting_Visual_Corruptions_in_LVLMs_A_Shape-Texture_Perspective_on_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/EdyQiu/ST-CD  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Corruption Robustness, Shape-Texture, Contrastive Decoding, Training-Free Inference, Failure Mode Analysis
+**Keywords**: Visual Corruption Robustness, Shape-Texture, Contrastive Decoding, Training-Free Inference, Failure Mode Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/](https://en.papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/)  
 
 ## TL;DR
 Starting from "corruption type heterogeneity," this paper finds that image corruptions disrupt LVLM perception along two complementary dimensions—**shape** and **texture**—inducing two opposite failure modes. Accordingly, a training-free dual-path contrastive decoding framework, ST-CD, is proposed. It utilizes edge maps and jigsaw puzzles as probes to amplify respective biases and adaptively fuses correction signals via entropy, consistently improving robustness against heterogeneous corruptions across multiple LVLMs.

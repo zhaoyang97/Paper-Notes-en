@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3150979f40bbe22b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Planning Beyond Text: Graph-based Reasoning for Complex Narrative Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.21253](https://arxiv.org/abs/21253)  
 **Code**: None  
 **Area**: Reasoning  
-**Keywords**: Narrative Generation, Graph-based Reasoning, Event Graph, Character Graph, Multi-agent Iterative Optimization
+**Keywords**: Narrative Generation, Graph-based Reasoning, Event Graph, Character Graph, Multi-agent Iterative Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/](https://en.papernotes.org/ACL2026/llm_reasoning/planning_beyond_text_graph-based_reasoning_for_complex_narrative_generation/)  
 
 ## TL;DR
 This paper proposes the PLOTTER framework, which signifies the first shift of narrative planning from textual representations to graph structures (Event Graph + Character Graph). Through a multi-agent Evaluate-Plan-Revise iterative loop, narrative defects are diagnosed and repaired on graph topologies, significantly outperforming existing methods in dimensions such as narrativity, characterization, and dramatic tension.

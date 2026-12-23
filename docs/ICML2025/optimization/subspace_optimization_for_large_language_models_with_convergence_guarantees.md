@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 062cd1e85b81400e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/subspace_optimization_for_large_language_models_with_convergence_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/subspace_optimization_for_large_language_models_with_convergence_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subspace Optimization for Large Language Models with Convergence Guarantees
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.11289](https://arxiv.org/abs/2410.11289)  
 **Code**: [https://github.com/pkumelon/Golore](https://github.com/pkumelon/Golore)  
 **Area**: Optimization  
-**Keywords**: subspace optimization, LLM training, GaLore, low-rank projection, convergence guarantee
+**Keywords**: subspace optimization, LLM training, GaLore, low-rank projection, convergence guarantee  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/subspace_optimization_for_large_language_models_with_convergence_guarantees/](https://en.papernotes.org/ICML2025/optimization/subspace_optimization_for_large_language_models_with_convergence_guarantees/)  
 
 ## TL;DR
 This paper reveals that GaLore (a subspace optimization algorithm) does not always converge under stochastic settings, and proposes GoLore (Gradient Random Low-rank Projection)—a provably convergent variant that guarantees convergence even under standard batch sizes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 260fdf3f0bb41342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Autoregressive Music Generation with Recursive Feature Machines
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NaHzPMaCY9](https://openreview.net/forum?id=NaHzPMaCY9)  
 **Code**: https://github.com/astradzhao/music-rfm  
 **Area**: Audio/Music Generation  
-**Keywords**: Controllable music generation, Activation-space steering, Recursive Feature Machines, Concept directions, MusicGen
+**Keywords**: Controllable music generation, Activation-space steering, Recursive Feature Machines, Concept directions, MusicGen  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/](https://en.papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/)  
 
 ## TL;DR
 This paper proposes MusicRFM, which utilizes Recursive Feature Machines (RFM) to extract "concept directions" corresponding to music theory concepts such as notes, chords, and scales from the hidden activations of MusicGen. During inference, these directions are directly injected into the residual stream to steer generation in real-time—requiring no retraining or step-wise optimization. The method increases the target note hit rate from 0.23 to 0.82 while maintaining text alignment (CLAP) with only a marginal drop (approx. 0.02 compared to baseline).

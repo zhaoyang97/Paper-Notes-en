@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8169c9d474915093
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_real-world_document_parsing_via_realistic_scene_synthesis_and_document-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_real-world_document_parsing_via_realistic_scene_synthesis_and_document-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Real-World Document Parsing via Realistic Scene Synthesis and Document-Aware Training
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23885](https://arxiv.org/abs/2603.23885)  
 **Code**: To be open-sourced  
 **Area**: Document Understanding / End-to-end Document Parsing  
-**Keywords**: Document parsing, synthetic data, progressive training, structural token weighting, real-world robustness
+**Keywords**: Document parsing, synthetic data, progressive training, structural token weighting, real-world robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_real-world_document_parsing_via_realistic_scene_synthesis_and_document-a/](https://en.papernotes.org/CVPR2026/multimodal_vlm/towards_real-world_document_parsing_via_realistic_scene_synthesis_and_document-a/)  
 
 ## TL;DR
 

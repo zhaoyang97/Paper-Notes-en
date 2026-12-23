@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6118b818d546a55b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Confidence Regularization for Multimodal Failure Detection
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.02200](https://arxiv.org/abs/2603.02200)  
 **Code**: [mona4399/ACR](https://github.com/mona4399/ACR)  
 **Area**: Medical Image / Multimodal Reliability  
-**Keywords**: Multimodal failure detection, confidence degradation, adaptive confidence regularization, feature swapping, misclassification detection, selective classification
+**Keywords**: Multimodal failure detection, confidence degradation, adaptive confidence regularization, feature swapping, misclassification detection, selective classification  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/](https://en.papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/)  
 
 ## TL;DR
 

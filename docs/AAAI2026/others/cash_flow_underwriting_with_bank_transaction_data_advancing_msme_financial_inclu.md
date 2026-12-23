@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 37d2f56e2d0b43be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/cash_flow_underwriting_with_bank_transaction_data_advancing_msme_financial_inclu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/cash_flow_underwriting_with_bank_transaction_data_advancing_msme_financial_inclu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cash Flow Underwriting with Bank Transaction Data: Advancing MSME Financial Inclusion in Malaysia
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.16066](https://arxiv.org/abs/2510.16066)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Credit Scoring, Financial Inclusion, Bank Statements, MSMEs, Cash Flow Underwriting
+**Keywords**: Credit Scoring, Financial Inclusion, Bank Statements, MSMEs, Cash Flow Underwriting  
+**Web**: [https://en.papernotes.org/AAAI2026/others/cash_flow_underwriting_with_bank_transaction_data_advancing_msme_financial_inclu/](https://en.papernotes.org/AAAI2026/others/cash_flow_underwriting_with_bank_transaction_data_advancing_msme_financial_inclu/)  
 
 ## TL;DR
 

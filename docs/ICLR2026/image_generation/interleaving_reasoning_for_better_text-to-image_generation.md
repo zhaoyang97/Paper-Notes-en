@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5504d6a566b5299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interleaving Reasoning for Better Text-to-Image Generation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e5504d6a566b5299
 **Code**: https://github.com/Osilly/Interleaving-Reasoning-Generation  
 **Area**: Image Generation / Reasoning-Enhanced Text-to-Image Generation  
 **Keywords**: Interleaved Reasoning, Text-to-Image Generation, Unified Multimodal Models, Reflective Generation, Fine-grained Fidelity  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/](https://en.papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/)  
 
 ## TL;DR
 This paper proposes Interleaving Reasoning Generation, which enables unified multimodal models to generate images following a trajectory of "text thinking $\rightarrow$ initial image $\rightarrow$ text reflection $\rightarrow$ improved image." By training this process with six decomposed learning tasks in the IRGL-300K dataset, the model outperforms BAGEL self-CoT and other unified models on multiple T2I benchmarks, particularly improving instruction following, world knowledge, and detail quality.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c4c99098ea109f14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ABBA-Adapters: Efficient and Expressive Fine-Tuning of Foundation Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c4c99098ea109f14
 **Code**: [https://github.com/CERT-Lab/abba](https://github.com/CERT-Lab/abba)  
 **Area**: Model Compression / PEFT  
 **Keywords**: Parameter-efficient fine-tuning, LoRA, Hadamard product, low-rank adaptation, Khatri-Rao decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/](https://en.papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/)  
 
 ## TL;DR
 Ours proposes ABBA-Adapters, which parameterize weight updates as the Hadamard product of two independent learnable low-rank matrices $\Delta W = s(B_1A_1) \odot (B_2A_2)$. This achieves an effective rank significantly higher than LoRA ($r_1 \cdot r_2$ vs. $r$) under the same parameter budget. Through Khatri-Rao reconstruction, it maintains memory efficiency comparable to LoRA and significantly outperforms existing PEFT methods on arithmetic and commonsense reasoning tasks.

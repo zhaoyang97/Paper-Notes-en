@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65708eb9652a2cef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/bop-ask_object-interaction_reasoning_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/bop-ask_object-interaction_reasoning_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # BOP-Ask: Object-Interaction Reasoning for Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.16857](https://arxiv.org/abs/2511.16857)  
 **Code**: https://bop-ask.github.io/ (Project Page)  
 **Area**: Multimodal VLM / Embodied Spatial Reasoning / Robotics  
-**Keywords**: Object Interaction Reasoning, 6D Pose, Grasping, Motion Planning, VQA Benchmark
+**Keywords**: Object Interaction Reasoning, 6D Pose, Grasping, Motion Planning, VQA Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/bop-ask_object-interaction_reasoning_for_vision-language_models/](https://en.papernotes.org/CVPR2026/vlm_reasoning/bop-ask_object-interaction_reasoning_for_vision-language_models/)  
 
 ## TL;DR
 This paper automatically transforms the 6D object pose benchmark BOP into BOP-Ask, a large-scale object interaction reasoning dataset containing 150K images, 33.8M Q&A pairs, and covering six skill categories (pose/grasp/trajectory/rearrangement/spatial/depth). Fine-tuning open-source VLMs on this dataset significantly outperforms GPT-5 and Gemini on the in-house test set, generalizes to out-of-domain spatial reasoning benchmarks, and enables a real Franka robot to complete 10/15 pick-and-place tasks.

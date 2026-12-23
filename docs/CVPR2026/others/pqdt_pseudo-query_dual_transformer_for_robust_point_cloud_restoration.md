@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0364e685ed2a813
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # PQDT: Pseudo-Query Dual Transformer for Robust Point Cloud Restoration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_PQDT_Pseudo-Query_Dual_Transformer_for_Robust_Point_Cloud_Restoration_CVPR_2026_paper.html)  
 **Code**: https://github.com/ins-uni-bonn/PQDT  
 **Area**: Others  
-**Keywords**: Point cloud restoration, pseudo-query, Transformer, geometric embedding, dynamic query selection
+**Keywords**: Point cloud restoration, pseudo-query, Transformer, geometric embedding, dynamic query selection  
+**Web**: [https://en.papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/](https://en.papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/)  
 
 ## TL;DR
 PQDT utilizes a "Pseudo-Query Dual-stage Transformer" to unify three types of point cloud degradations—completion, denoising, and deformation. It first generates a batch of noise-resistant pseudo-query anchors guided by observations, then refines them using shape priors. Combined with sparse geometric embedding attention and dynamic query selection, it achieves new SOTA performance on ShapeNet-55/34 and three newly established degradation datasets.

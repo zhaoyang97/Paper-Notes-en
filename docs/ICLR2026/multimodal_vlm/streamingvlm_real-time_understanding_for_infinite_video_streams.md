@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5ee6682b09a37514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamingVLM: Real-Time Understanding for Infinite Video Streams
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 5ee6682b09a37514
 **Code**: https://github.com/mit-han-lab/streaming-vlm  
 **Area**: Multimodal VLM / Streaming Video Understanding  
 **Keywords**: Streaming VLM, Infinite Video, KV Cache, Contiguous RoPE, Real-Time Commentary  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/](https://en.papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/)  
 
 ## TL;DR
 StreamingVLM utilizes a unified framework of "overlapping short segments during training and reusing compact KV cache during inference," enabling 7B-class VLMs to maintain low latency, long-range memory, and second-level real-time commentary capabilities over hours of video streams.

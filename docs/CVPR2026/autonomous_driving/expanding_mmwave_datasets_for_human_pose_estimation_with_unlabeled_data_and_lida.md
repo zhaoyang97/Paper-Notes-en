@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdee9e1ec6db0700
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/expanding_mmwave_datasets_for_human_pose_estimation_with_unlabeled_data_and_lida/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/expanding_mmwave_datasets_for_human_pose_estimation_with_unlabeled_data_and_lida/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMDUL: Expanding mmWave Datasets for Human Pose Estimation with Unlabeled Data and LiDAR Datasets
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14507](https://arxiv.org/abs/2603.14507)  
 **Code**: [GitHub](https://github.com/Shimmer93/EMDUL)  
 **Area**: Autonomous Driving  
-**Keywords**: mmWave Radar, Human Pose Estimation, Data Expansion, LiDAR Point Cloud Conversion, Semi-supervised Learning
+**Keywords**: mmWave Radar, Human Pose Estimation, Data Expansion, LiDAR Point Cloud Conversion, Semi-supervised Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/expanding_mmwave_datasets_for_human_pose_estimation_with_unlabeled_data_and_lida/](https://en.papernotes.org/CVPR2026/autonomous_driving/expanding_mmwave_datasets_for_human_pose_estimation_with_unlabeled_data_and_lida/)  
 
 ## TL;DR
 

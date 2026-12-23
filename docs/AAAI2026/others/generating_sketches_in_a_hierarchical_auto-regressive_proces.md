@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5eddadf081f1e19c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/generating_sketches_in_a_hierarchical_auto-regressive_proces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/generating_sketches_in_a_hierarchical_auto-regressive_proces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketch-HARP: Hierarchical Autoregressive Sketch Generation for Flexible Stroke-Level Drawing Manipulation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07889](https://arxiv.org/abs/2511.07889)  
 **Code**: [https://github.com/SCZang/Sketch-HARP](https://github.com/SCZang/Sketch-HARP)  
 **Area**: Sketch Generation / Image Generation
-**Keywords**: Sketch Generation, Hierarchical Autoregressive, Stroke-Level Manipulation, Sketch-HARP, Sketch Editing
+**Keywords**: Sketch Generation, Hierarchical Autoregressive, Stroke-Level Manipulation, Sketch-HARP, Sketch Editing  
+**Web**: [https://en.papernotes.org/AAAI2026/others/generating_sketches_in_a_hierarchical_auto-regressive_proces/](https://en.papernotes.org/AAAI2026/others/generating_sketches_in_a_hierarchical_auto-regressive_proces/)  
 
 ## TL;DR
 

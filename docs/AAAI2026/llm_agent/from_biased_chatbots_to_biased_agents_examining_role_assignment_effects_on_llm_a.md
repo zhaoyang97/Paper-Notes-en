@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: eb74716340b4fd6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Biased Chatbots to Biased Agents: Examining Role Assignment Effects on LLM Agent Robustness
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.12285](https://arxiv.org/abs/2602.12285)  
 **Code**: None  
 **Area**: LLM Agent / AI Safety
-**Keywords**: LLM Agent, implicit bias, persona, demographic bias, robustness
+**Keywords**: LLM Agent, implicit bias, persona, demographic bias, robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/](https://en.papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/)  
 
 ## TL;DR
 The first systematic case study demonstrating that demographically grounded persona assignment causes up to 26.2% performance degradation in LLM agent task execution across 5 operational domains, establishing that persona-induced bias extends beyond text generation into action decision-making.

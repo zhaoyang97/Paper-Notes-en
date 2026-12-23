@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 84ea140feaaeebfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Repetition Problems of LLMs in Code Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 84ea140feaaeebfd
 **Code**: None  
 **Area**: Text Generation/Code Generation  
 **Keywords**: Code Generation, Repetition Problem, Structural Repetition, Grammar Rules, Decoding Strategy  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/](https://en.papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/)  
 
 ## TL;DR
 This paper redefines the repetition problem in code generation by distinguishing "structural repetition," which is more prevalent and more challenging than content repetition. It proposes RPG (Repetition Penalization based on Grammar), a decoding method with grammar-rule-based repetition penalty, which significantly mitigates repetition issues on both the newly constructed CodeRepetEval and standard benchmarks.

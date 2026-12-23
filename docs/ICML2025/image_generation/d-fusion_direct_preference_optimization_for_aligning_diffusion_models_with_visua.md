@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 701ff602683a0507
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-Fusion: Direct Preference Optimization for Aligning Diffusion Models with Visually Consistent Samples
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22002](https://arxiv.org/abs/2505.22002)  
 **Code**: [https://github.com/hu-zijing/D-Fusion](https://github.com/hu-zijing/D-Fusion)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, DPO, Visual Consistency, Self-Attention Fusion, Text-to-Image Alignment
+**Keywords**: Diffusion Models, DPO, Visual Consistency, Self-Attention Fusion, Text-to-Image Alignment  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/](https://en.papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/)  
 
 ## TL;DR
 This paper proposes D-Fusion, a method that constructs visually consistent preference data pairs and preserves denoising trajectories via mask-guided Self-Attention Fusion. It addresses the performance limitations in training diffusion models with DPO caused by visual inconsistency, significantly improving prompt-image alignment quality across various RL algorithms and prompt types.

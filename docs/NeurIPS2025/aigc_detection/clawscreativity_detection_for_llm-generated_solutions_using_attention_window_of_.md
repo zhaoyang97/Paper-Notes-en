@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecff49e63bfa6fd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLAWS: Creativity Detection for LLM-Generated Solutions Using Attention Window of Sections
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17921](https://arxiv.org/abs/2510.17921)  
 **Code**: [GitHub](https://github.com/kkt94/CLAWS)  
 **Area**: AIGC Detection
-**Keywords**: LLM creativity detection, attention analysis, mathematical reasoning, hallucination detection, white-box method
+**Keywords**: LLM creativity detection, attention analysis, mathematical reasoning, hallucination detection, white-box method  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/](https://en.papernotes.org/NeurIPS2025/aigc_detection/clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/)  
 
 ## TL;DR
 

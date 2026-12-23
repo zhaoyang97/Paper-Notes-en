@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed7014340e1c0501
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating the Black-box LLM Uncertainty with Distribution-Aligned Adversarial Distillation
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.05777](https://arxiv.org/abs/2605.05777)  
 **Code**: https://github.com/huizi-Cui/DisAAD  
 **Area**: LLM Calibration / Uncertainty / Black-box Models / Distillation  
-**Keywords**: Black-box Uncertainty, Adversarial Distillation, Proxy Model, Evidential Deep Learning, Hallucination Detection
+**Keywords**: Black-box Uncertainty, Adversarial Distillation, Proxy Model, Evidential Deep Learning, Hallucination Detection  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/](https://en.papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/)  
 
 ## TL;DR
 DisAAD is proposed: a small proxy model (only 1% of the target model's size) learns whether a "black-box LLM knows the answer" through "distribution alignment + adversarial distillation." By leveraging Evidential Deep Learning (EDL) to decompose proxy logits into epistemic and aleatoric uncertainty, real-time uncertainty for closed-source models like GPT-4/Claude can be estimated with a single response. This achieves an average AUROC improvement of 18.2% and AUPR improvement of 22.9% over black-box baselines.

@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 017dc235c95724b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/the_sample_complexity_of_online_strategic_decision_making_with_information_asymm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/the_sample_complexity_of_online_strategic_decision_making_with_information_asymm/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Sample Complexity of Online Strategic Decision Making with Information Asymmetry and Knowledge Transportability
 
 **Conference**: ICML2025  
 **arXiv**: [2506.09940](https://arxiv.org/abs/2506.09940)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Information Asymmetry, Knowledge Transportability, Instrumental Variables, Causal Identification, Sample Complexity, Principal-Agent Problem, Confounders, Online Learning
+**Keywords**: Information Asymmetry, Knowledge Transportability, Instrumental Variables, Causal Identification, Sample Complexity, Principal-Agent Problem, Confounders, Online Learning  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/the_sample_complexity_of_online_strategic_decision_making_with_information_asymm/](https://en.papernotes.org/ICML2025/reinforcement_learning/the_sample_complexity_of_online_strategic_decision_making_with_information_asymm/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0cee6c822d271353
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who You Are Matters: Bridging Topics and Social Roles via LLM-Enhanced Logical Recommendation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.10940](https://arxiv.org/abs/2505.10940)  
 **Code**: [https://github.com/Code2Q/TagCF](https://github.com/Code2Q/TagCF)  
 **Area**: Recommender Systems / LLM Augmentation
-**Keywords**: Recommender Systems, User Role Modeling, LLM Knowledge Extraction, Tag-based Collaborative Filtering, Logical Reasoning Graph
+**Keywords**: Recommender Systems, User Role Modeling, LLM Knowledge Extraction, Tag-based Collaborative Filtering, Logical Reasoning Graph  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/](https://en.papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/)  
 
 ## TL;DR
 This paper proposes TagCF, a framework that employs MLLM to extract user role tags and item topic tags, then uses LLM reasoning to construct U2I/I2U logic graphs (causal associations between user roles and item types). Three integration strategies — a tag encoder, contrastive learning augmentation, and logic-based scoring — are used to enhance recommendations. On an industrial platform with hundreds of millions of users, online A/B testing yields a 0.946% improvement in engagement metrics and a 0.102% gain in diversity; offline experiments show an 8.06% improvement in NDCG@10.

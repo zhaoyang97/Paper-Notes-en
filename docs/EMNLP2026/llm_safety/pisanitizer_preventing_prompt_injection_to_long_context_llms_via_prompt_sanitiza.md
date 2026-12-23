@@ -14,13 +14,17 @@ tags:
 content_hash: b1c3ca5fff104660
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # PISanitizer: Preventing Prompt Injection to Long-Context LLMs via Prompt Sanitization
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.942/)  
 **Code**: [https://github.com/sleeepeer/PISanitizer](https://github.com/sleeepeer/PISanitizer)  
 **Area**: Safety  
-**Keywords**: prompt injection attack, long-context LLMs, prompt sanitization, attention mechanism, adversarial defense
+**Keywords**: prompt injection attack, long-context LLMs, prompt sanitization, attention mechanism, adversarial defense  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/](https://en.papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/)  
 
 ## TL;DR
 To defend long-context LLMs against prompt injection attacks where malicious instructions occupy only a tiny fraction of the input, PISanitizer intentionally prompts the model to follow any in-context instructions, leverages layer-wise noise-aware attention aggregation and consecutive token peak filtering to pinpoint and sanitize injected tokens, reducing attack success rates to near zero while preserving target task utility.

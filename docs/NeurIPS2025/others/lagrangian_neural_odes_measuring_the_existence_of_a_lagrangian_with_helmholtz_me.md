@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ae0f62c18c852b8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/lagrangian_neural_odes_measuring_the_existence_of_a_lagrangian_with_helmholtz_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/lagrangian_neural_odes_measuring_the_existence_of_a_lagrangian_with_helmholtz_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lagrangian neural ODEs: Measuring the existence of a Lagrangian with Helmholtz metrics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.06367](https://arxiv.org/abs/2510.06367)  
 **Code**: [GitHub](https://github.com/luwo9/LagrangianNeuralODEs)  
 **Area**: Physics-Informed Learning / Neural ODE
-**Keywords**: Neural ODE, Lagrangian mechanics, Helmholtz conditions, physics regularization, Euler-Lagrange equations
+**Keywords**: Neural ODE, Lagrangian mechanics, Helmholtz conditions, physics regularization, Euler-Lagrange equations  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/lagrangian_neural_odes_measuring_the_existence_of_a_lagrangian_with_helmholtz_me/](https://en.papernotes.org/NeurIPS2025/others/lagrangian_neural_odes_measuring_the_existence_of_a_lagrangian_with_helmholtz_me/)  
 
 ## TL;DR
 

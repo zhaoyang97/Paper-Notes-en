@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5edb2b8ec6171dc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15867](https://arxiv.org/abs/2412.15867)  
 **Code**: [https://fudan-zvg.github.io/IRGS](https://fudan-zvg.github.io/IRGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Inverse Rendering, Gaussian Splatting, Ray Tracing, Indirect Illumination, Material Estimation
+**Keywords**: Inverse Rendering, Gaussian Splatting, Ray Tracing, Indirect Illumination, Material Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/](https://en.papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/)  
 
 ## TL;DR
 This paper proposes the IRGS framework, which integrates the complete rendering equation (without simplification) into Gaussian Splatting for the first time. By leveraging the proposed differentiable 2D Gaussian ray tracing, it calculates incoming light visibility and indirect radiance in real-time, achieving significantly superior relighting and material estimation results compared to prior methods on multiple inverse rendering benchmarks.

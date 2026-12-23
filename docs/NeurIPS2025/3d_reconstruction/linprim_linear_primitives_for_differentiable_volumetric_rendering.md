@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bf7b23183225478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinPrim: Linear Primitives for Differentiable Volumetric Rendering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.16312](https://arxiv.org/abs/2501.16312)  
 **Code**: [GitHub](https://nicolasvonluetzow.github.io/LinPrim/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Differentiable Rendering, Volumetric Rendering, Polyhedral Primitives, 3D Gaussian Splatting
+**Keywords**: Novel View Synthesis, Differentiable Rendering, Volumetric Rendering, Polyhedral Primitives, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c0dd0e6e20e2eb12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/rethinking_spiking_self-attention_mechanism_implementing_a-xnor_similarity_calcu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/rethinking_spiking_self-attention_mechanism_implementing_a-xnor_similarity_calcu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Spiking Self-Attention Mechanism: Implementing a-XNOR Similarity Calculation in Spiking Transformers
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Spiking Neural Networks, Spiking Transformer, Self-Attention Mechanism, XNOR Similarity, Energy-Efficient Computing
+**Keywords**: Spiking Neural Networks, Spiking Transformer, Self-Attention Mechanism, XNOR Similarity, Energy-Efficient Computing  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/rethinking_spiking_self-attention_mechanism_implementing_a-xnor_similarity_calcu/](https://en.papernotes.org/CVPR2025/llm_nlp/rethinking_spiking_self-attention_mechanism_implementing_a-xnor_similarity_calcu/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e7bc59d0803df38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/offline_preference-based_value_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/offline_preference-based_value_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Offline Preference-based Value Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9cUdn8GKId](https://openreview.net/forum?id=9cUdn8GKId)  
 **Code**: See supplementary material  
 **Area**: Reinforcement Learning / Offline Preference-based RL  
-**Keywords**: Offline PbRL, Preference Learning, Value Alignment Loss, Induced Reward Function, Sample Complexity
+**Keywords**: Offline PbRL, Preference Learning, Value Alignment Loss, Induced Reward Function, Sample Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/offline_preference-based_value_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/offline_preference-based_value_optimization/)  
 
 ## TL;DR
 This paper proposes PVO (Preference-based Value Optimization), which directly optimizes the value function using a novel "value alignment loss" to ensure consistency with preference feedback. While achieving the optimal sample complexity of $O(\varepsilon^{-2})$, it stably outperforms multiple strong baselines on continuous control benchmarks without requiring additional preference learning hyper-parameters.

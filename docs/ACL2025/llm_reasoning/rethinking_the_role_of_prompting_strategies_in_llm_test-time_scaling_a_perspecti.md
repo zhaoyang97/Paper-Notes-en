@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5dd5b7cf4ebf9b14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking the Role of Prompting Strategies in LLM Test-Time Scaling: A Perspective of Probability Theory
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10981](https://arxiv.org/abs/2505.10981)  
 **Code**: [GitHub](https://github.com/MraDonkey/rethinking_prompting)  
 **Area**: LLM Inference  
-**Keywords**: Test-time scaling, majority voting, prompting strategies, Chain-of-Thought, probability analysis
+**Keywords**: Test-time scaling, majority voting, prompting strategies, Chain-of-Thought, probability analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/](https://en.papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/)  
 
 ## TL;DR
 Through systematic experiments across 6 LLMs $\times$ 8 prompting strategies $\times$ 6 benchmarks, this work discovers that as the number of majority voting samples increases, simple CoT consistently outperforms complex prompting strategies. This phenomenon is theoretically proven from a probability perspective, and an $O(1)$ complexity scaling performance prediction method along with two improvement strategies are proposed.

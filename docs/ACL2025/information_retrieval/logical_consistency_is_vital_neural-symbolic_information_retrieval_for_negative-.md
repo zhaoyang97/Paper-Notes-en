@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecaa1fb282347f74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/logical_consistency_is_vital_neural-symbolic_information_retrieval_for_negative-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/logical_consistency_is_vital_neural-symbolic_information_retrieval_for_negative-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logical Consistency is Vital: Neural-Symbolic Information Retrieval for Negative-Constraint Queries
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22299](https://arxiv.org/abs/2505.22299)  
 **Code**: [Available](https://github.com/xgl-git/NS-IR-main)  
 **Area**: NLP / Information Retrieval  
-**Keywords**: Information Retrieval, First-Order Logic, Negative-Constraint Queries, Optimal Transport, Neuro-Symbolic
+**Keywords**: Information Retrieval, First-Order Logic, Negative-Constraint Queries, Optimal Transport, Neuro-Symbolic  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/logical_consistency_is_vital_neural-symbolic_information_retrieval_for_negative-/](https://en.papernotes.org/ACL2025/information_retrieval/logical_consistency_is_vital_neural-symbolic_information_retrieval_for_negative-/)  
 
 ## TL;DR
 

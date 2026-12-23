@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0b5b63d1fd01bb0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangled Hierarchical VAE for 3D Human-Human Interaction Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0b5b63d1fd01bb0a
 **Code**: [https://github.com/ZenGengChin/dhvae-official](https://github.com/ZenGengChin/dhvae-official)  
 **Area**: 3D Human Motion Generation / Dual-person Interaction Generation  
 **Keywords**: Human-Human Interaction, Disentangled Hierarchical VAE, Latent Diffusion, Contrastive Learning, Physical Plausibility  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/](https://en.papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/)  
 
 ## TL;DR
 DHVAE explicitly decomposes dual-person interaction motion into three disentangled latent variables: "Person A action," "Person B action," and "Global interaction context." It applies contrastive learning constraints on the global latent variable to ensure contact plausibility and employs DDIM for diffusion denoising within a hierarchical latent space, achieving new SOTA results on InterHuman and InterX with a smaller and faster model.

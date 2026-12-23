@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf7c93b33e7e7642
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial-SAM: Spatially Consistent 3D Electron Microscopy Segmentation with SDF Memory and Semi-Supervised Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Spatial-SAM_Spatially_Consistent_3D_Electron_Microscopy_Segmentation_with_SDF_Memory_CVPR_2026_paper.html)  
 **Code**: https://github.com/Giluir/Spatial-SAM  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: EM Segmentation, SDF Memory, SAM2, Semi-Supervised Learning, Spatial Consistency
+**Keywords**: EM Segmentation, SDF Memory, SAM2, Semi-Supervised Learning, Spatial Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/](https://en.papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/)  
 
 ## TL;DR
 Spatial-SAM replaces the "frame-by-frame 2D logit memory" of SAM2 with a Signed Distance Field (SDF) memory pre-computed by a lightweight 3D U-Net. It adopts a dual-track semi-supervised pipeline—bootstrapping pseudo-labels with SAM2 few-shot capabilities followed by alternating training of SDF and masks. With only 1/64 of the slices annotated, it approaches fully supervised SOTA performance across multiple 3D EM datasets while significantly improving inter-slice 3D morphological consistency.

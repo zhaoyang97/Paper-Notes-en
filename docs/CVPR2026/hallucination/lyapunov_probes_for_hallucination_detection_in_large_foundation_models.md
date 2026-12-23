@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c38b4123844e7bd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lyapunov Probes for Hallucination Detection in Large Foundation Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luan_Lyapunov_Probes_for_Hallucination_Detection_in_Large_Foundation_Models_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Hallucination Detection  
-**Keywords**: Hallucination detection, Lyapunov stability, Dynamical systems, Probe networks, Knowledge boundaries
+**Keywords**: Hallucination detection, Lyapunov stability, Dynamical systems, Probe networks, Knowledge boundaries  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/](https://en.papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/)  
 
 ## TL;DR
 (M)LLMs are viewed as high-dimensional dynamical systems evolving in representation space, and "hallucinations" are redefined as cases where inputs fall into unstable knowledge boundary regions rather than stable equilibrium points. A lightweight probe network with a Lyapunov monotonic decay constraint (taking multi-layer hidden states and perturbation information as input) is used for discrimination, achieving AUPRC scores that consistently outperform ordinary probes by 4–8% across multiple LLMs/MLLMs.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b1fdd709ffb4dab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/exposure-slot_exposure-centric_representations_learning_with_slot-in-slot_attent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/exposure-slot_exposure-centric_representations_learning_with_slot-in-slot_attent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposure-slot: Exposure-centric Representations Learning with Slot-in-Slot Attention
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Exposure Correction, Slot Attention, Hierarchical Clustering, Region-aware, Prompt Learning
+**Keywords**: Exposure Correction, Slot Attention, Hierarchical Clustering, Region-aware, Prompt Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/exposure-slot_exposure-centric_representations_learning_with_slot-in-slot_attent/](https://en.papernotes.org/CVPR2025/llm_nlp/exposure-slot_exposure-centric_representations_learning_with_slot-in-slot_attent/)  
 
 ## TL;DR
 

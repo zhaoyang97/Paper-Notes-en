@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: df9ba718d9174373
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/towards_global_ai_inclusivity_a_large-scale_multilingual_terminology_dataset_gis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/towards_global_ai_inclusivity_a_large-scale_multilingual_terminology_dataset_gis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Global AI Inclusivity: A Large-Scale Multilingual Terminology Dataset (GIST)
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: df9ba718d9174373
 **Institutions**: Carnegie Mellon University, University of Michigan, University of Toronto, Max Planck Institute  
 **Area**: NLP / Machine Translation / Terminology Translation  
 **Keywords**: Multilingual Terminology, AI Terminology Translation, Crowdsourced Translation, Post-Translation Optimization, Hybrid LLM-Human Framework  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/towards_global_ai_inclusivity_a_large-scale_multilingual_terminology_dataset_gis/](https://en.papernotes.org/ACL2025/multilingual_mt/towards_global_ai_inclusivity_a_large-scale_multilingual_terminology_dataset_gis/)  
 
 ## TL;DR
 

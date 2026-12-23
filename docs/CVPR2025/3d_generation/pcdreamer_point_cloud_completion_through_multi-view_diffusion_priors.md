@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ee3a4440c777abf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCDreamer: Point Cloud Completion Through Multi-view Diffusion Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19036](https://arxiv.org/abs/2411.19036)  
 **Code**: [https://gsw-d.github.io/PCDreamer/](https://gsw-d.github.io/PCDreamer/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point Cloud Completion, Multi-view Diffusion Priors, Multi-modality Fusion, Shape Consolidation, Confidence Filtering
+**Keywords**: Point Cloud Completion, Multi-view Diffusion Priors, Multi-modality Fusion, Shape Consolidation, Confidence Filtering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/](https://en.papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/)  
 
 ## TL;DR
 

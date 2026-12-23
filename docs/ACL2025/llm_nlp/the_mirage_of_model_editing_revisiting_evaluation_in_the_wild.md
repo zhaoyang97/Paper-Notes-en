@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30523f012bae1db3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Mirage of Model Editing: Revisiting Evaluation in the Wild
 
 **Conference**: ACL 2025 Main  
 **arXiv**: [2502.11177](https://arxiv.org/abs/2502.11177)  
 **Code**: [GitHub](https://github.com/wanliyoung/revisit-editing-evaluation)  
 **Area**: LLM (Other)  
-**Keywords**: Model Editing, Knowledge Editing Evaluation, Teacher Forcing Leakage, Sequential Editing, QAEdit Benchmark
+**Keywords**: Model Editing, Knowledge Editing Evaluation, Teacher Forcing Leakage, Sequential Editing, QAEdit Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild/](https://en.papernotes.org/ACL2025/llm_nlp/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild/)  
 
 ## TL;DR
 

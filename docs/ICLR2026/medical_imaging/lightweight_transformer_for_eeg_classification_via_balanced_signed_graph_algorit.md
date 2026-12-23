@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3dd2037d3de7546d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lightweight Transformer for EEG Classification via Balanced Signed Graph Algorithm Unrolling
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3dd2037d3de7546d
 **Code**: To be confirmed  
 **Area**: medical_imaging (EEG / Graph Signal Processing)  
 **Keywords**: EEG classification, algorithm unrolling, balanced signed graphs, graph signal denoising, white-box Transformer, lightweight model  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/](https://en.papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/)  
 
 ## TL;DR
 The paper unrolls a "spectral denoising algorithm on balanced signed graphs" into an interpretable Transformer-like network. It utilizes the reconstruction errors of two class-specific denoisers for binary epilepsy EEG classification, achieving an accuracy improvement from 85% to 97.6% while using less than 1% of the parameters compared to standard Transformers.

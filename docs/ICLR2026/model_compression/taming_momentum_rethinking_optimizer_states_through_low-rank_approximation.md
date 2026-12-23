@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1eed273d13f1c25d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/taming_momentum_rethinking_optimizer_states_through_low-rank_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/taming_momentum_rethinking_optimizer_states_through_low-rank_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Momentum: Rethinking Optimizer States Through Low-Rank Approximation
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2602.24283](https://arxiv.org/abs/2602.24283)  
 **Code**: [github.com/mrflogs/LoRA-Pre](https://github.com/mrflogs/LoRA-Pre)  
 **Area**: Model Compression / Efficient Optimizers  
-**Keywords**: Low-rank Optimizer, Momentum Compression, Pre-training Efficiency, LoRA, Adam, Muon
+**Keywords**: Low-rank Optimizer, Momentum Compression, Pre-training Efficiency, LoRA, Adam, Muon  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/taming_momentum_rethinking_optimizer_states_through_low-rank_approximation/](https://en.papernotes.org/ICLR2026/model_compression/taming_momentum_rethinking_optimizer_states_through_low-rank_approximation/)  
 
 ## TL;DR
 

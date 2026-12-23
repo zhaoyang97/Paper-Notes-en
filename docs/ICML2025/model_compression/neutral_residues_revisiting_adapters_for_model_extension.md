@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3bcd3b5032c453df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neutral Residues: Revisiting Adapters for Model Extension
 
 **Conference**: ICML2025  
 **arXiv**: [2410.02744](https://arxiv.org/abs/2410.02744)  
 **Code**: Not open-sourced  
 **Area**: Model Extension  
-**Keywords**: Adapter, Catastrophic Forgetting, Model Extension, Gating Mechanism, Multilingual, LLM
+**Keywords**: Adapter, Catastrophic Forgetting, Model Extension, Gating Mechanism, Multilingual, LLM  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/](https://en.papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c2e23db5dd0d75a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAPSUL: A Comprehensive Human Protein Benchmark for Subcellular Localization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 8c2e23db5dd0d75a
 **Code**: TBD (Paper states full data and code are provided in Supp. L)  
 **Area**: Computational Biology / Protein Representation Learning / Datasets & Benchmarks  
 **Keywords**: Subcellular Localization, Protein 3D Structure, AlphaFold2, Fine-grained Annotation, Structure-based Models  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/](https://en.papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/)  
 
 ## TL;DR
 CAPSUL constructs the first human protein benchmark (20,181 proteins) that provides both 3D structure information and 20 fine-grained subcellular localization labels. By evaluating 11 sequence/structure baselines under a unified framework, it demonstrates the necessity of 3D structures for localization prediction and discovers a decisive $\alpha$-helix localization pattern in the Golgi apparatus through attention visualization, aligning with experimental evidence.

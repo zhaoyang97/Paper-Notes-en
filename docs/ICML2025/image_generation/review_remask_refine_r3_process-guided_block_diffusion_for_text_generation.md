@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0b228785cd884e8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/review_remask_refine_r3_process-guided_block_diffusion_for_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/review_remask_refine_r3_process-guided_block_diffusion_for_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Review, Remask, Refine (R3): Process-Guided Block Diffusion for Text Generation
 
 **Conference**: ICML2025 (MOSS Workshop)  
 **arXiv**: [2507.08018](https://arxiv.org/abs/2507.08018)  
 **Author**: Nikita Mounier, Parsa Ideahpour (University of Pennsylvania)
 **Area**: Image Generation  
-**Keywords**: masked diffusion model, process reward model, iterative refinement, remasking, text generation, inference-time scaling
+**Keywords**: masked diffusion model, process reward model, iterative refinement, remasking, text generation, inference-time scaling  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/review_remask_refine_r3_process-guided_block_diffusion_for_text_generation/](https://en.papernotes.org/ICML2025/image_generation/review_remask_refine_r3_process-guided_block_diffusion_for_text_generation/)  
 
 ## TL;DR
 

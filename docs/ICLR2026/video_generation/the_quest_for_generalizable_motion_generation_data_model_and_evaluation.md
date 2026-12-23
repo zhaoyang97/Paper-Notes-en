@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3946678e36bce14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Quest for Generalizable Motion Generation: Data, Model, and Evaluation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e3946678e36bce14
 **Code**: Available (The paper commits to releasing code, data, and the benchmark)  
 **Area**: Video Generation / 3D Human Motion Generation  
 **Keywords**: Text-to-Motion Generation, Human Motion Generation, Video Generation Priors, Multi-source Motion Data, Motion Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/](https://en.papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/)  
 
 ## TL;DR
 This paper addresses "generalizable 3D human motion generation" by simultaneously augmenting data, refining the model, and redesigning evaluation. It expands the long-tail motion coverage of MoGen using open-world semantic priors from ViGen, converts these priors into usable text-to-motion capabilities via a dual-branch gated DiT and a distilled version (ViMoGen-light), and validates generalization, alignment, and motion quality more precisely using MBench.

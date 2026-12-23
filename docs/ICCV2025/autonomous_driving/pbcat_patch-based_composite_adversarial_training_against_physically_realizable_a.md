@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85c152d855adbd6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/pbcat_patch-based_composite_adversarial_training_against_physically_realizable_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/pbcat_patch-based_composite_adversarial_training_against_physically_realizable_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # PBCAT: Patch-Based Composite Adversarial Training against Physically Realizable Attacks on Object Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23581](https://arxiv.org/abs/2506.23581)  
 **Code**: [GitHub](https://github.com/LixiaoTHU/oddefense-PatchAT)  
 **Area**: Autonomous Driving
-**Keywords**: Adversarial Training, Physically Realizable Attacks, Object Detection, Adversarial Texture, Adversarial Patch
+**Keywords**: Adversarial Training, Physically Realizable Attacks, Object Detection, Adversarial Texture, Adversarial Patch  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/pbcat_patch-based_composite_adversarial_training_against_physically_realizable_a/](https://en.papernotes.org/ICCV2025/autonomous_driving/pbcat_patch-based_composite_adversarial_training_against_physically_realizable_a/)  
 
 ## TL;DR
 

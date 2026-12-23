@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 8edd8fadff29aff0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rating Quality of Diverse Time Series Data by Meta-learning from LLM Judgment
+
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment/](https://en.papernotes.org/ICLR2026/time_series/rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment/)  
 
 ## TL;DR
 

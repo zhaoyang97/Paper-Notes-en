@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85bf80f0a35ff465
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Editprint: General Digital Image Forensics via Editing Fingerprint with Self-Augmentation Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Editprint_General_Digital_Image_Forensics_via_Editing_Fingerprint_with_Self_Augmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/HighwayWu/Editprint (Available)  
 **Area**: Safety  
-**Keywords**: Digital Image Forensics, Editing Fingerprint, Self-Augmentation Training, Language-Guided Contrastive Learning, Synthetic Image Detection
+**Keywords**: Digital Image Forensics, Editing Fingerprint, Self-Augmentation Training, Language-Guided Contrastive Learning, Synthetic Image Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/](https://en.papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/)  
 
 ## TL;DR
 Editprint utilizes an "online editing pool" to self-augment a mere 10 original raw images into tens of millions of "imaging + post-processing" editing chains with text labels. Through Self-Augmentation Training (SAT), it learns a universal "editing fingerprint" feature, allowing it to approach or even surpass supervised methods in unannotated, zero-shot tasks such as Synthetic Image Detection (SID), Social Network Provenance (SNP), and Camera Source Identification (CSI).

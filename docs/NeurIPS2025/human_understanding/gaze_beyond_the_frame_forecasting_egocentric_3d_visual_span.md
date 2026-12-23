@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1ae10e9e7c7c62f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/gaze_beyond_the_frame_forecasting_egocentric_3d_visual_span/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/gaze_beyond_the_frame_forecasting_egocentric_3d_visual_span/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaze Beyond the Frame: Forecasting Egocentric 3D Visual Span
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.18470](https://arxiv.org/abs/2511.18470)  
 **Code**: [Available](https://hs-yn.github.io/GazeBeyondFrame/)  
 **Area**: Human Understanding  
-**Keywords**: Egocentric Vision, Gaze Prediction, 3D Visual Span, SLAM, Voxel Prediction
+**Keywords**: Egocentric Vision, Gaze Prediction, 3D Visual Span, SLAM, Voxel Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/gaze_beyond_the_frame_forecasting_egocentric_3d_visual_span/](https://en.papernotes.org/NeurIPS2025/human_understanding/gaze_beyond_the_frame_forecasting_egocentric_3d_visual_span/)  
 
 ## TL;DR
 

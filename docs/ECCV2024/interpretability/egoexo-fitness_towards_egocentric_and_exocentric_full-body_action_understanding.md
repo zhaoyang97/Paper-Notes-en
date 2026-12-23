@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a22d6d2b4917b0cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoExo-Fitness: Towards Egocentric and Exocentric Full-Body Action Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.08877](https://arxiv.org/abs/2406.08877)  
 **Code**: [GitHub](https://github.com/iSEE-Laboratory/EgoExo-Fitness)  
 **Area**: Human Understanding  
-**Keywords**: Egocentric Vision, Full-Body Action Understanding, Fitness Dataset, Cross-view, Explainable Action Assessment
+**Keywords**: Egocentric Vision, Full-Body Action Understanding, Fitness Dataset, Cross-view, Explainable Action Assessment  
+**Web**: [https://en.papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/](https://en.papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)  
 
 ## TL;DR
 

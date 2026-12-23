@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca221b7dad763448
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaxMark: High-Capacity Diffusion-Native Watermarking via Robust and Invertible Latent Embedding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_MaxMark_High-Capacity_Diffusion-Native_Watermarking_via_Robust_and_Invertible_Latent_Embedding_CVPR_2026_paper.html)  
 **Code**: https://github.com/SeRAlab/MaxMark  
 **Area**: Safety  
-**Keywords**: Diffusion Model Watermarking, High-Capacity Watermarking, Invertible Neural Network, Sign Bit Embedding, Error Correction Code
+**Keywords**: Diffusion Model Watermarking, High-Capacity Watermarking, Invertible Neural Network, Sign Bit Embedding, Error Correction Code  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/](https://en.papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/)  
 
 ## TL;DR
 MaxMark embeds watermarks into the "most reliable sign bits" of latent noise and utilizes an Invertible Neural Network (INN) to map the watermarked latent back to a standard Gaussian distribution. This achieves a "high-capacity + high-robustness + high-fidelity" latent-space watermark for latent diffusion models, improving extraction accuracy by approximately 46% compared to the strongest baseline at a full capacity of 16,384 bits.

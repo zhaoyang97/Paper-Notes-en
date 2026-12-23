@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddd6f690d720a4b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/mpo_multilingual_safety_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/mpo_multilingual_safety_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPO: Multilingual Safety Alignment via Reward Gap Optimization
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16869](https://arxiv.org/abs/2505.16869)  
 **Code**: [https://github.com/circle-hit/MPO](https://github.com/circle-hit/MPO)  
 **Area**: Alignment RLHF  
-**Keywords**: multilingual safety, reward gap, preference optimization, cross-lingual transfer, alignment
+**Keywords**: multilingual safety, reward gap, preference optimization, cross-lingual transfer, alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/mpo_multilingual_safety_alignment/](https://en.papernotes.org/ACL2025/llm_alignment/mpo_multilingual_safety_alignment/)  
 
 ## TL;DR
 MPO discovers that the implicit Reward Gap of LLms between the dominant language (English) and target languages is strongly correlated with safety performance. The authors propose directly minimizing the discrepancy in Reward Gap between the two to transfer the safety alignment capabilities of the dominant language to multiple languages. This method significantly reduces the attack success rate in low-resource languages across three models without compromising general capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e3a69b2b74c44fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/revisiting_semi-supervised_learning_in_the_era_of_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/revisiting_semi-supervised_learning_in_the_era_of_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Semi-Supervised Learning in the Era of Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.09707](https://arxiv.org/abs/2503.09707)  
 **Code**: [https://github.com/OSU-MLB/SSL-Foundation-Models](https://github.com/OSU-MLB/SSL-Foundation-Models)  
 **Area**: Model Compression
-**Keywords**: Semi-Supervised Learning, Visual Foundation Models, Parameter-Efficient Fine-Tuning, Pseudo-Label Ensembling, Self-Training
+**Keywords**: Semi-Supervised Learning, Visual Foundation Models, Parameter-Efficient Fine-Tuning, Pseudo-Label Ensembling, Self-Training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/revisiting_semi-supervised_learning_in_the_era_of_foundation_models/](https://en.papernotes.org/NeurIPS2025/model_compression/revisiting_semi-supervised_learning_in_the_era_of_foundation_models/)  
 
 ## TL;DR
 

@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 631ad0c81d25fa15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Explanation Generation and Hallucination Detection for Heritage Image Retrieval
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Cultural Heritage Image Retrieval, Automated Explanation Generation, Hallucination Detection, Vision-Language Models, Cross-Modal Retrieval
+**Keywords**: Cultural Heritage Image Retrieval, Automated Explanation Generation, Hallucination Detection, Vision-Language Models, Cross-Modal Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/](https://en.papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/)  
 
 ## TL;DR
 This paper proposes a framework combining automated explanation generation and hallucination detection for cultural heritage image retrieval. It utilizes vision-language models to generate explainable text descriptions for retrieval results, while ensuring the factual accuracy of descriptions through a domain-knowledge-constrained hallucination detection mechanism, validating the effectiveness of the method on multiple cultural heritage datasets.

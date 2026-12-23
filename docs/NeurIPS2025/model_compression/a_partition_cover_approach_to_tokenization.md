@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ff866f529484ff2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/a_partition_cover_approach_to_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/a_partition_cover_approach_to_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Partition Cover Approach for Tokenization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.06246](https://arxiv.org/abs/2501.06246)  
 **Code**: [https://github.com/PreferredAI/pcatt/](https://github.com/PreferredAI/pcatt/)  
 **Area**: Model Compression
-**Keywords**: tokenization, BPE, partition cover, NP-hard, greedy algorithm
+**Keywords**: tokenization, BPE, partition cover, NP-hard, greedy algorithm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/a_partition_cover_approach_to_tokenization/](https://en.papernotes.org/NeurIPS2025/model_compression/a_partition_cover_approach_to_tokenization/)  
 
 ## TL;DR
 This paper reformulates tokenization as a **partition cover** optimization problem, proves it NP-hard, and proposes a polynomial-time greedy algorithm GreedTok that outperforms BPE in both compression rate and downstream tasks when pretraining a 1B-parameter LLM.

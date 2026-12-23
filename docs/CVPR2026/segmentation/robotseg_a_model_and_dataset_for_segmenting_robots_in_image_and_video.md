@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad237f6f473504da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/robotseg_a_model_and_dataset_for_segmenting_robots_in_image_and_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/robotseg_a_model_and_dataset_for_segmenting_robots_in_image_and_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # RobotSeg: A Model and Dataset for Segmenting Robots in Image and Video
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22950](https://arxiv.org/abs/2511.22950)  
 **Code**: [https://github.com/showlab/RobotSeg](https://github.com/showlab/RobotSeg)  
 **Area**: Segmentation  
-**Keywords**: Robot Segmentation, SAM 2, Structure-Aware, Autonomous Segmentation, Label-Efficient Learning
+**Keywords**: Robot Segmentation, SAM 2, Structure-Aware, Autonomous Segmentation, Label-Efficient Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/robotseg_a_model_and_dataset_for_segmenting_robots_in_image_and_video/](https://en.papernotes.org/CVPR2026/segmentation/robotseg_a_model_and_dataset_for_segmenting_robots_in_image_and_video/)  
 
 ## TL;DR
 

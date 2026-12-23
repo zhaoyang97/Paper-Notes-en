@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1ab95fababf7a2ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/supernova_event_dataset_interpreting_large_language_models_personality_through_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/supernova_event_dataset_interpreting_large_language_models_personality_through_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Supernova Event Dataset: Interpreting Large Language Models' Personality through Critical Event Analysis
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.12189](https://arxiv.org/abs/2506.12189)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: LLM Personality Analysis, Event Extraction and Ranking, Interpretability, LLM-as-Judge, Subjective Reasoning
+**Keywords**: LLM Personality Analysis, Event Extraction and Ranking, Interpretability, LLM-as-Judge, Subjective Reasoning  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/supernova_event_dataset_interpreting_large_language_models_personality_through_c/](https://en.papernotes.org/ICML2025/interpretability/supernova_event_dataset_interpreting_large_language_models_personality_through_c/)  
 
 ## TL;DR
 

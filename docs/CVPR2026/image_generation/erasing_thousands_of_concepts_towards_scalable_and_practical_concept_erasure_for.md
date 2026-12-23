@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff6ebacee3444f53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/erasing_thousands_of_concepts_towards_scalable_and_practical_concept_erasure_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/erasing_thousands_of_concepts_towards_scalable_and_practical_concept_erasure_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Erasing Thousands of Concepts: Towards Scalable and Practical Concept Erasure for Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ff6ebacee3444f53
 **Code**: To be confirmed  
 **Area**: Diffusion Models / AI Safety  
 **Keywords**: Concept Erasure, Text-to-Image Diffusion, Optimal Transport, MoE, White-box Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/erasing_thousands_of_concepts_towards_scalable_and_practical_concept_erasure_for/](https://en.papernotes.org/CVPR2026/image_generation/erasing_thousands_of_concepts_towards_scalable_and_practical_concept_erasure_for/)  
 
 ## TL;DR
 ETC models each concept as a Student-t Mixture Model (tMM) on text embeddings, uses Affine Optimal Transport (AOT) to map target concepts to an "anonymous" distribution, and automatically samples anchors from distribution boundaries (eliminating manual selection). By employing a MoE-based erasure module, MoEraser, combined with "Noise Injection-Recovery" training, it erases 2000+ cross-domain concepts on SDv1.4 / SDv3.5-L in one go while resisting "module deletion" white-box attacks, achieving SOTA in both scale and precision.

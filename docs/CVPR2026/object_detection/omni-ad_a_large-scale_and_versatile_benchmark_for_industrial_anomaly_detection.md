@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7627223874f73c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/omni-ad_a_large-scale_and_versatile_benchmark_for_industrial_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/omni-ad_a_large-scale_and_versatile_benchmark_for_industrial_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-AD: A Large-scale and Versatile Benchmark for Industrial Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Omni-AD_A_Large-scale_and_Versatile_Benchmark_for_Industrial_Anomaly_Detection_CVPR_2026_paper.html)  
 **Code**: Project Page https://omni-ad.github.io  
 **Area**: Object Detection / Industrial Anomaly Detection / Benchmark Dataset  
-**Keywords**: Industrial Anomaly Detection, Large-scale Benchmark, MLLM Evaluation, Visual Question Answering, Visual Grounding
+**Keywords**: Industrial Anomaly Detection, Large-scale Benchmark, MLLM Evaluation, Visual Question Answering, Visual Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/omni-ad_a_large-scale_and_versatile_benchmark_for_industrial_anomaly_detection/](https://en.papernotes.org/CVPR2026/object_detection/omni-ad_a_large-scale_and_versatile_benchmark_for_industrial_anomaly_detection/)  
 
 ## TL;DR
 Omni-AD is an Industrial Anomaly Detection (IAD) benchmark collected from real production lines, covering 150 categories across 16 industries with approximately 35,000 pixel-level annotated images; it supports both traditional unsupervised IAD evaluation and, for the first time, introduces three progressive subtasks—"discrimination-classification-localization"—for Multimodal Large Language Models (MLLMs). Experiments demonstrate that both existing methods and MLLMs are far from saturated on this dataset.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5409007779f8dee6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Self-Supervised Models Bridge the Gap in Domain Adaptive Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23220](https://arxiv.org/abs/2503.23220)  
 **Code**: [https://github.com/TRAILab/DINO_Teacher](https://github.com/TRAILab/DINO_Teacher)  
 **Area**: Object Detection / Domain Adaptation  
-**Keywords**: Domain Adaptive Object Detection, DINOv2, Vision Foundation Models, Pseudo-labeling, Feature Alignment
+**Keywords**: Domain Adaptive Object Detection, DINOv2, Vision Foundation Models, Pseudo-labeling, Feature Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/](https://en.papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/)  
 
 ## TL;DR
 DINO Teacher proposes replacing the traditional EMA teacher in the Mean Teacher framework with a frozen self-supervised DINOv2 foundation model. This acts as both a more accurate pseudo-label generator and a proxy target for feature alignment, achieving SOTA performance on multiple domain adaptive object detection benchmarks (+7.6% on BDD100k).

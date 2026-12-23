@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e7f2002942bb0d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/) for clean math rendering, diagrams, and cross-venue search.
+
 # Peak-Return Greedy Slicing: Subtrajectory Selection for Transformer-based Offline RL
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7vpehpWnnY](https://openreview.net/forum?id=7vpehpWnnY)  
 **Code**: https://github.com/deligentfool/PRGS  
 **Area**: Reinforcement Learning / Offline RL  
-**Keywords**: Offline Reinforcement Learning, Decision Transformer, Subtrajectory Selection, Stitching Capability, MMD Return Estimation
+**Keywords**: Offline Reinforcement Learning, Decision Transformer, Subtrajectory Selection, Stitching Capability, MMD Return Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/](https://en.papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/)  
 
 ## TL;DR
 PRGS introduces a pre-processing step for Transformer-based offline RL that "picks high-quality fragments at the timestep level." It utilizes an MMD return estimator to calculate optimistic future return distributions for each state-action pair, greedily slices trajectories into "peak-return subtrajectories" for training, and adaptively truncates history during evaluation. This approach achieves an average improvement of 15.8% across multiple benchmarks including D4RL, BabyAI, and AuctionNet.

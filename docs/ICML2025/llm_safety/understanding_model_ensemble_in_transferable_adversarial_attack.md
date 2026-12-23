@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3eb861795f45e1ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Model Ensemble in Transferable Adversarial Attack
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.06851](https://arxiv.org/abs/2410.06851)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Adversarial Transferability, Model Ensemble Attack, Rademacher Complexity, Vulnerability-Diversity Decomposition, Information Theory
+**Keywords**: Adversarial Transferability, Model Ensemble Attack, Rademacher Complexity, Vulnerability-Diversity Decomposition, Information Theory  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/](https://en.papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/)  
 
 ## TL;DR
 

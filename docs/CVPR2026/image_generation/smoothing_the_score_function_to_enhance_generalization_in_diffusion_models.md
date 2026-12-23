@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e66941f5ee0e523b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smoothing the Score Function to Enhance Generalization in Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Smoothing_the_Score_Function_to_Enhance_Generalization_in_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/XinyuZhou2001/smoothing_the_score  
 **Area**: Diffusion Models  
-**Keywords**: Memorization, Generalization, Score Function, Gaussian Mixture, Temperature Smoothing
+**Keywords**: Memorization, Generalization, Score Function, Gaussian Mixture, Temperature Smoothing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/)  
 
 ## TL;DR
 This paper theoretically demonstrates that memorization in diffusion models (where generated samples verbatim copy training samples) originates from the empirical score function being a sum of Gaussian components with "sharp softmax weighting," causing a single training point to dominate sampling and lead to collapse. Accordingly, two methods for smoothing weights—Noise Unconditioning and Temperature Smoothing—are proposed, significantly enhancing generalization and mitigating memorization with minimal loss in generation quality.

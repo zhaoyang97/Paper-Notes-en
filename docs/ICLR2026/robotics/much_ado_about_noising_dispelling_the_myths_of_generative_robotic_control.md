@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 161f667a4e05905c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Much Ado About Noising: Dispelling the Myths of Generative Robotic Control
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 161f667a4e05905c
 **Code**: Project page (mentioned in abstract, link TBD)  
 **Area**: Robot Control / Behavior Cloning / Generative Policy  
 **Keywords**: Generative Control Policies, Behavior Cloning, Flow Models, Multimodality, Iterative Computation, Manifold Attraction  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/](https://en.papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/)  
 
 ## TL;DR
 This paper systematically "demystifies" Generative Control Policies (GCP) for robotics. Through rigorous ablations across 28 behavior cloning benchmarks, the authors prove that the advantage of GCPs over regression policies stems not from multimodal modeling or expressivity, but from the combination of "noise injection during training + supervised iterative computation." Based on this, they design MIP—a minimal two-step policy without distribution fitting—that matches flow model performance.

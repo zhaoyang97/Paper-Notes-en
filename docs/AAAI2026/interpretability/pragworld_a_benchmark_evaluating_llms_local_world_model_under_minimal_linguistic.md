@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f7e120ac45f34b19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/pragworld_a_benchmark_evaluating_llms_local_world_model_under_minimal_linguistic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/pragworld_a_benchmark_evaluating_llms_local_world_model_under_minimal_linguistic/) for clean math rendering, diagrams, and cross-venue search.
+
 # PragWorld: A Benchmark Evaluating LLMs' Local World Model under Minimal Linguistic Alterations and Conversational Dynamics
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.13021](https://arxiv.org/abs/2511.13021)  
 **Code**: [https://github.com/SachinVashisth/PRAGWORLD](https://github.com/SachinVashisth/PRAGWORLD)  
 **Area**: Video Understanding
-**Keywords**: LLM Evaluation, World Model, Dialogue Understanding, Robustness, Interpretability
+**Keywords**: LLM Evaluation, World Model, Dialogue Understanding, Robustness, Interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/pragworld_a_benchmark_evaluating_llms_local_world_model_under_minimal_linguistic/](https://en.papernotes.org/AAAI2026/interpretability/pragworld_a_benchmark_evaluating_llms_local_world_model_under_minimal_linguistic/)  
 
 ## TL;DR
 

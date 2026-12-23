@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0499d2dc0249539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: A Framework for Producing Interpretable Political Bias Embeddings with Political-Aware Cross-Encoder
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24646](https://arxiv.org/abs/2505.24646)  
 **Code**: [https://github.com/dukesun99/ACL-PRISM](https://github.com/dukesun99/ACL-PRISM)  
 **Area**: Information Retrieval  
-**Keywords**: Political Bias Embedding, Interpretable Embedding, Cross-Encoder, Bias Classification, Diverse Retrieval
+**Keywords**: Political Bias Embedding, Interpretable Embedding, Cross-Encoder, Bias Classification, Diverse Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/](https://en.papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/)  
 
 ## TL;DR
 

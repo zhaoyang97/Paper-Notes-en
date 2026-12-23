@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a34fadf92f995d38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmbodiedSplat: Online Feed-Forward Semantic 3DGS for Open-Vocabulary 3D Scene Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04254](https://arxiv.org/abs/2603.04254)  
 **Code**: Available (Project page EmbodiedSplat.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Open-vocabulary scene understanding, Online reconstruction, Feed-forward 3DGS, Semantic embedding
+**Keywords**: 3D Gaussian Splatting, Open-vocabulary scene understanding, Online reconstruction, Feed-forward 3DGS, Semantic embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/](https://en.papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/)  
 
 ## TL;DR
 

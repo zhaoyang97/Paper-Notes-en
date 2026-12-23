@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97f291949dc09318
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/) for clean math rendering, diagrams, and cross-venue search.
+
 # CitySeeker: How Do VLMs Explore Embodied Urban Navigation with Implicit Human Needs?
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hzf23XSDcs](https://openreview.net/forum?id=hzf23XSDcs)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Vision-Language Navigation / Benchmark  
-**Keywords**: Embodied Urban Navigation, Implicit Needs, Spatial Reasoning, VLM Evaluation, Cognitive Maps
+**Keywords**: Embodied Urban Navigation, Implicit Needs, Spatial Reasoning, VLM Evaluation, Cognitive Maps  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/](https://en.papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/)  
 
 ## TL;DR
 CitySeeker constructs the first embodied urban navigation benchmark for "implicit human needs" (8 cities, 6,440 real street-view trajectories, 7 categories of needs). Utilizing a unified ReAct-style navigation framework to evaluate 27 VLMs, it is found that even the strongest model achieves a task completion rate of only 21.1%, significantly lagging behind humans. Three types of human-cognition-inspired strategies—Backtracking, Spatial Cognition Enrichment, and Memory-Based Retrieval (BCR)—are proposed, pushing performance to 26.9%.

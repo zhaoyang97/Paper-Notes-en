@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b74819383188c67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/safire_saccade-fixation_reiteration_with_mamba_for_referring_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/safire_saccade-fixation_reiteration_with_mamba_for_referring_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SaFiRe: Saccade-Fixation Reiteration with Mamba for Referring Image Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10160](https://arxiv.org/abs/2510.10160)  
 **Code**: Available (project page)  
 **Area**: Segmentation / Vision-Language
-**Keywords**: Referring image segmentation, Mamba, dual-stage cognition, ambiguous expressions, linear complexity
+**Keywords**: Referring image segmentation, Mamba, dual-stage cognition, ambiguous expressions, linear complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/safire_saccade-fixation_reiteration_with_mamba_for_referring_image_segmentation/](https://en.papernotes.org/NeurIPS2025/segmentation/safire_saccade-fixation_reiteration_with_mamba_for_referring_image_segmentation/)  
 
 ## TL;DR
 

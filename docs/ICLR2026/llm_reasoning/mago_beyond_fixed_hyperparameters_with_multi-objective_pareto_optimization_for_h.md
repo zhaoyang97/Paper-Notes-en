@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b11ee143ccde9fdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGO: Beyond Fixed Hyperparameters with Multi-Objective Pareto Optimization for Hybrid LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b11ee143ccde9fdd
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Efficient Inference  
 **Keywords**: Hybrid Reasoning, Multi-Objective Optimization, Pareto Frontier, Adaptive Weights, GRPO, token efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/](https://en.papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/)  
 
 ## TL;DR
 MAGO reformulates the hybrid reasoning problem—deciding "whether to enable long-chain reasoning"—as a multi-objective optimization problem. By maintaining a Pareto frontier and using correlation-aware dynamic weights, it automatically balances accuracy, efficiency, and decision calibration during training. This eliminates manual hyperparameter tuning and achieves 2.2×–3× token savings during inference with zero extra overhead.

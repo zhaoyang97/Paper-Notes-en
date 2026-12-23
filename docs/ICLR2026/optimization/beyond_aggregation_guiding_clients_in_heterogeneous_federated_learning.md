@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc63ca0e836859c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Aggregation: Guiding Clients in Heterogeneous Federated Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RZT1ixYGk1](https://openreview.net/forum?id=RZT1ixYGk1)  
 **Code**: https://github.com/zijianwang0510/FedDRM.git  
 **Area**: Federated Learning / Optimization  
-**Keywords**: Federated Learning, Statistical Heterogeneity, Density Ratio Model, Empirical Likelihood, Query Routing
+**Keywords**: Federated Learning, Statistical Heterogeneity, Density Ratio Model, Empirical Likelihood, Query Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/](https://en.papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/)  
 
 ## TL;DR
 FedDRM upgrades the server's role from a "passive aggregator" to an "intelligent router"—utilizing Density Ratio Models (DRM) and Empirical Likelihood (EL) to model heterogeneity as a learnable client classification task. This allows the system to train high-quality local models while enabling the server to route new queries to the most specialized client, improving both local and system-level routing accuracy on CIFAR and real-world medical datasets.

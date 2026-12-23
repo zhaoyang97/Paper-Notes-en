@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11f0c08beff74f24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/unleashing_hour-scale_video_training_for_long_video-language_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/unleashing_hour-scale_video_training_for_long_video-language_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Hour-Scale Video Training for Long Video-Language Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05332](https://arxiv.org/abs/2506.05332)  
 **Code**: [Project Page](https://videomarathon.github.io/)  
 **Area**: Video Understanding / Multimodal VLM
-**Keywords**: Long Video Understanding, Video-LMM, Memory Augmentation, Instruction-Following Dataset, Hour-Scale Video
+**Keywords**: Long Video Understanding, Video-LMM, Memory Augmentation, Instruction-Following Dataset, Hour-Scale Video  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/unleashing_hour-scale_video_training_for_long_video-language_understanding/](https://en.papernotes.org/NeurIPS2025/video_understanding/unleashing_hour-scale_video_training_for_long_video-language_understanding/)  
 
 ## TL;DR
 

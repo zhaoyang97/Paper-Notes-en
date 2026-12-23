@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5971bf439f3c98dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Generative Models via One-Dimensional Code Distributions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Evaluating_Generative_Models_via_One-Dimensional_Code_Distributions_CVPR_2026_paper.html)  
 **Code**: https://github.com/zexiJia/1d-Distance  
 **Area**: Image Generation / Generative Model Evaluation  
-**Keywords**: Generative model evaluation, discrete visual tokens, no-reference quality assessment, histogram distance, VisForm benchmark
+**Keywords**: Generative model evaluation, discrete visual tokens, no-reference quality assessment, histogram distance, VisForm benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/](https://en.papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/)  
 
 ## TL;DR
 The evaluation of generative models is shifted from "continuous recognition features" to "discrete visual tokens." By using a 1D tokenizer to quantize images into token sequences, the authors design a training-free distribution distance (CHD) and a self-supervised no-reference quality score (CMMS). Both achieve state-of-the-art correlation with human judgment across multiple preference benchmarks.

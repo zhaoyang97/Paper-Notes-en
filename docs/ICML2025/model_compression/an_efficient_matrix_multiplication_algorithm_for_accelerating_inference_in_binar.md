@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12db5b0b14b632f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Efficient Matrix Multiplication Algorithm for Accelerating Inference in Binary and Ternary Neural Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.06360](https://arxiv.org/abs/2411.06360)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Binary/Ternary Networks, Matrix Multiplication, Inference Acceleration, Logarithmic Factor Improvement, 1.58-bit LLM
+**Keywords**: Binary/Ternary Networks, Matrix Multiplication, Inference Acceleration, Logarithmic Factor Improvement, 1.58-bit LLM  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/](https://en.papernotes.org/ICML2025/model_compression/an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/)  
 
 ## TL;DR
 Proposes the RSR/RSR++ algorithm—by preprocessing fixed binary/ternary weight matrices to build bucketed permutation indices, it achieves vector-matrix multiplication with $O(n^2/\log n)$ complexity, achieving up to 29× faster matrix multiplication and 6× memory savings compared to the standard $O(n^2)$ method, as well as a 5.24× speedup in 1.58-bit LLM inference.

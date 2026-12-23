@@ -14,6 +14,9 @@ content_hash: cd766c7ae01d09b1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=m3CQsWsbtX](https://openreview.net/forum?id=m3CQsWsbtX)  
 **Paper**: [Project Page](https://huizhang0812.github.io/WeAgent-MMGenEdit/)  
 **Area**: Image Generation  
-**Keywords**: Agentic Image Generation, Multi-Image Editing, Knowledge-Intensive Generation, Reinforcement Learning Post-Training, Rendered Carrier
+**Keywords**: Agentic Image Generation, Multi-Image Editing, Knowledge-Intensive Generation, Reinforcement Learning Post-Training, Rendered Carrier  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/](https://en.papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/)  
 
 ## TL;DR
 This paper introduces WeAgent-MMGenEdit, a full-stack recipe for multimodal knowledge-intensive image generation and editing combining a unified retrieve-verify-integrate-deliver runtime (WeAgent-Harness), a three-layer checklist data and evaluation pipeline, and two-sided SFT+RL post-training for both the agent policy and the image backend, enabling a 30B-total/3B-active policy to outperform similarly sized models and approach a 1T-parameter agent on WeBench-MMGenEdit (64.31/62.52 vs. 65.73/65.50).

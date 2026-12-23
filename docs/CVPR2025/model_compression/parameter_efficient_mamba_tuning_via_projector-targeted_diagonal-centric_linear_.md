@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7ae169eb4f118be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/parameter_efficient_mamba_tuning_via_projector-targeted_diagonal-centric_linear_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/parameter_efficient_mamba_tuning_via_projector-targeted_diagonal-centric_linear_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter Efficient Mamba Tuning via Projector-targeted Diagonal-centric Linear Transformation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15224](https://arxiv.org/abs/2411.15224)  
 **Code**: None  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
-**Keywords**: Mamba Architecture, Parameter-Efficient Fine-Tuning, Projector, Diagonal Transformation, State Space Models
+**Keywords**: Mamba Architecture, Parameter-Efficient Fine-Tuning, Projector, Diagonal Transformation, State Space Models  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/parameter_efficient_mamba_tuning_via_projector-targeted_diagonal-centric_linear_/](https://en.papernotes.org/CVPR2025/model_compression/parameter_efficient_mamba_tuning_via_projector-targeted_diagonal-centric_linear_/)  
 
 ## TL;DR
 

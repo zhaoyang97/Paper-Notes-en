@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba105f1590e7e45e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lighting in Motion: Spatiotemporal HDR Lighting Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bolduc_Lighting_in_Motion_Spatiotemporal_HDR_Lighting_Estimation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: HDR Lighting Estimation, Spatiotemporal Lighting, Diffusion Models, Light Probe, Differentiable Rendering
+**Keywords**: HDR Lighting Estimation, Spatiotemporal Lighting, Diffusion Models, Light Probe, Differentiable Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/](https://en.papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/)  
 
 ## TL;DR
 LIMO reformulates lighting estimation at a specific 3D point in a single image or video as recursively "inpainting mirror and diffuse spheres of different exposures at that point using a diffusion model," and then fuses these spheres into an HDRI via differentiable rendering. Consequently, it simultaneously achieves spatial grounding accuracy, temporal variation, full-range HDR magnitude accuracy, indoor/outdoor generalizability, and realistic reflection details—making it the first framework to possess all five capabilities.

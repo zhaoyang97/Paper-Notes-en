@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0535ce023014521
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # UAV-CB: A Complex-Background RGB-T Dataset and Local Frequency Bridge Network for UAV Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_UAV-CB_A_Complex-Background_RGB-T_Dataset_and_Local_Frequency_Bridge_Network_CVPR_2026_paper.html)  
 **Code**: https://github.com/hye999/UAV-CB (Dataset to be released)  
 **Area**: Object Detection / RGB-T Multimodal  
-**Keywords**: UAV detection, RGB-T fusion, Frequency domain modeling, Complex background, Camouflaged targets
+**Keywords**: UAV detection, RGB-T fusion, Frequency domain modeling, Complex background, Camouflaged targets  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/](https://en.papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/)  
 
 ## TL;DR
 Aiming at the challenges of UAV detection in low-altitude complex backgrounds—characterized by "low contrast, weak boundaries, and high confusion with cluttered textures"—this paper constructs the UAV-CB dataset (3,442 image pairs, 5 background categories) with deliberately sampled camouflaged/complex scenes. It further proposes LFBNet, which performs alignment in the **local frequency domain**: first unifying the amplitude and phase of both modalities in the frequency domain, and then using frequency cues to guide spatial deformable registration. Ultimately, it achieves an AP(0.5:0.95) of 54.4% on UAV-CB, outperforming the previous best multimodal baseline C2Former by 5.3 points.

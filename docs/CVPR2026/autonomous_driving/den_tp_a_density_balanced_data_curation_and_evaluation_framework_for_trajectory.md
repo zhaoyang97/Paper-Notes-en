@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7de1fb68702fda50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/den_tp_a_density_balanced_data_curation_and_evaluation_framework_for_trajectory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/den_tp_a_density_balanced_data_curation_and_evaluation_framework_for_trajectory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Den-TP: A Density-Balanced Data Curation and Evaluation Framework for Trajectory Prediction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2409.17385](https://arxiv.org/abs/2409.17385)  
 **Code**: None  
 **Area**: Autonomous Driving / Trajectory Prediction  
-**Keywords**: Trajectory prediction, data-centric, density balance, submodular optimization, long-tail distribution
+**Keywords**: Trajectory prediction, data-centric, density balance, submodular optimization, long-tail distribution  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/den_tp_a_density_balanced_data_curation_and_evaluation_framework_for_trajectory/](https://en.papernotes.org/CVPR2026/autonomous_driving/den_tp_a_density_balanced_data_curation_and_evaluation_framework_for_trajectory/)  
 
 ## TL;DR
 

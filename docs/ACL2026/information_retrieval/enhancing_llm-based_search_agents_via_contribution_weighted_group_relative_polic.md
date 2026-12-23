@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad19240acf6ddd52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing LLM-based Search Agents via Contribution Weighted Group Relative Policy Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14267](https://arxiv.org/abs/2604.14267)  
 **Code**: [GitHub](https://github.com/zsxmwjz/CW-GRPO)  
 **Area**: Information Retrieval  
-**Keywords**: Search Agents, GRPO, Contribution Weighting, Process Supervision, Credit Assignment
+**Keywords**: Search Agents, GRPO, Contribution Weighting, Process Supervision, Credit Assignment  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/)  
 
 ## TL;DR
 CW-GRPO redefines process supervision as "advantage redistribution": using an LLM judge to evaluate the retrieval utility and reasoning correctness of each search round, calculating contribution scores to scale outcome-based advantages. This achieves turn-level credit assignment without introducing unstable value functions, outperforming standard GRPO by 5.0% on Qwen3-8B.

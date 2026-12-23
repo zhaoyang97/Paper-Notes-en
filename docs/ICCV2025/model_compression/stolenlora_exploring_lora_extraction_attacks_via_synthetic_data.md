@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 75da88346c4d47a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # StolenLoRA: Exploring LoRA Extraction Attacks via Synthetic Data
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.23594](https://arxiv.org/abs/2509.23594)  
 **Code**: To be confirmed  
 **Area**: Model Security / Model Extraction Attack / LoRA / Parameter-Efficient Fine-Tuning
-**Keywords**: LoRA extraction, model extraction attack, PEFT, synthetic data, Stable Diffusion, disagreement-based semi-supervised learning, LLM-driven prompting
+**Keywords**: LoRA extraction, model extraction attack, PEFT, synthetic data, Stable Diffusion, disagreement-based semi-supervised learning, LLM-driven prompting  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/](https://en.papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/)  
 
 ## TL;DR
 StolenLoRA is the first work to formulate model extraction attacks targeting LoRA-adapted models. It leverages LLM-driven Stable Diffusion to synthesize high-quality training data, eliminating the need to search real datasets, and designs a Disagreement-based Semi-supervised Learning (DSL) strategy that maximizes information gain through selective querying. With only 10k queries, StolenLoRA achieves an attack success rate (ASR) of up to 96.60%, exposing critical security vulnerabilities in LoRA-adapted models.

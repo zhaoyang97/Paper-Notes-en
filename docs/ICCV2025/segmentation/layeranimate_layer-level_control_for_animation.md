@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce479454e5bd8064
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayerAnimate: Layer-level Control for Animation
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.08295](https://arxiv.org/abs/2501.08295)  
 **Code**: [https://layeranimate.github.io](https://layeranimate.github.io)  
 **Area**: Image Segmentation
-**Keywords**: Animation Video Generation, Layer Control, Video Diffusion Models, Data Curation, ControlNet
+**Keywords**: Animation Video Generation, Layer Control, Video Diffusion Models, Data Curation, ControlNet  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/](https://en.papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 340acdec2122b300
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/table_understanding_and_multimodal_llms_a_cross-domain_case_study_on_scientific_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/table_understanding_and_multimodal_llms_a_cross-domain_case_study_on_scientific_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Table Understanding and (Multimodal) LLMs: A Cross-Domain Case Study on Scientific Tables
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 340acdec2122b300
 - **Code**: [esborisova/TableEval-Study](https://github.com/esborisova/TableEval-Study)
 - **Area**: Multimodal VLM / Table Understanding
 - **Keywords**: Table Understanding, Multimodal Large Language Models, Cross-Domain Evaluation, Scientific Tables, Explainability Analysis
+- **Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/table_understanding_and_multimodal_llms_a_cross-domain_case_study_on_scientific_/](https://en.papernotes.org/ACL2025/multimodal_vlm/table_understanding_and_multimodal_llms_a_cross-domain_case_study_on_scientific_/)
 
 ## TL;DR
 

@@ -13,6 +13,9 @@ tags:
   - "Attention Control"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProEdit: Inversion-based Editing From Prompts Done Right
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **Code**: [https://isee-laboratory.github.io/ProEdit/](https://isee-laboratory.github.io/ProEdit/)  
 **Area**: Image Generation  
 **Keywords**: Image Editing, Video Editing, Diffusion Inversion, Flow Matching, Attention Control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/](https://en.papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/)  
 
 ## TL;DR
 To tackle editing failures in training-free inversion-based visual editing caused by excessive source prior injection, ProEdit introduces Latents-Shift to eliminate source bias in inverted latents and region-adaptive KV-mix to decouple edited areas from backgrounds without manual selection of layers or heads.

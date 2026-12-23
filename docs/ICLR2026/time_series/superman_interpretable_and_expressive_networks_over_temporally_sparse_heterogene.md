@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b3b64cc9db09a25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuperMAN: Interpretable and Expressive Networks over Temporally Sparse Heterogeneous Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1MVeSLvfxU](https://openreview.net/forum?id=1MVeSLvfxU)  
 **Code**: https://github.com/azerio/Super-Mixing-Additive-Networks---SuperMAN  
 **Area**: Temporal Learning / Graph Neural Networks / Interpretability / Clinical Prediction  
-**Keywords**: Irregular Time Series, Implicit Graphs, Additive Networks, Interpretability, Expressivity
+**Keywords**: Irregular Time Series, Implicit Graphs, Additive Networks, Interpretability, Expressivity  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/](https://en.papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/)  
 
 ## TL;DR
 SuperMAN models "multi-type, irregularly sampled, and asynchronous" sparse temporal data as "a set of implicit graphs." By utilizing an extended Graph Additive Network (ExtGNAN) combined with a subset grouping mechanism, it directly learns from these structures. This approach provides interpretable contribution scores at three granularities (node, graph, and subset) while allowing users to trade fine-grained interpretability for stronger expressivity via "grouping" when domain priors are available. It achieves SOTA results on Crohn’s disease onset prediction, ICU length of stay, and fake news detection.

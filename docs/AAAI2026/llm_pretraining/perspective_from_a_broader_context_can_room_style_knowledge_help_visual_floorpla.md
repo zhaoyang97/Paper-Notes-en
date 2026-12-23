@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f90f0d86b8631a8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_pretraining/perspective_from_a_broader_context_can_room_style_knowledge_help_visual_floorpla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_pretraining/perspective_from_a_broader_context_can_room_style_knowledge_help_visual_floorpla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perspective from a Broader Context: Can Room Style Knowledge Help Visual Floorplan Localization?
 
 **Conference**: AAAI2026  
@@ -22,6 +25,7 @@ content_hash: f90f0d86b8631a8c
 **Code**: To be confirmed  
 **Area**: LLM Evaluation  
 **Keywords**: Visual Floorplan Localization, Room Style Knowledge, Unsupervised Learning, Clustering Constraints, Bayesian Filtering  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_pretraining/perspective_from_a_broader_context_can_room_style_knowledge_help_visual_floorpla/](https://en.papernotes.org/AAAI2026/llm_pretraining/perspective_from_a_broader_context_can_room_style_knowledge_help_visual_floorpla/)  
 
 ## TL;DR
 

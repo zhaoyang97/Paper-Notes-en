@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d66cc368d91f7486
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/auditing_meta-cognitive_hallucinations_in_reasoning_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/auditing_meta-cognitive_hallucinations_in_reasoning_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auditing Meta-Cognitive Hallucinations in Reasoning Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13143](https://arxiv.org/abs/2505.13143)  
 **Code**: [https://github.com/](https://github.com/) (available)  
 **Area**: Hallucination Detection
-**Keywords**: hallucination, reasoning LLM, Chain-of-Thought, metacognition, reflection
+**Keywords**: hallucination, reasoning LLM, Chain-of-Thought, metacognition, reflection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/auditing_meta-cognitive_hallucinations_in_reasoning_large_language_models/](https://en.papernotes.org/NeurIPS2025/hallucination/auditing_meta-cognitive_hallucinations_in_reasoning_large_language_models/)  
 
 ## TL;DR
 This paper systematically audits the generation and propagation mechanisms of hallucinations in reasoning large language models (RLLMs), finding that reflection in long CoT amplifies hallucinations through metacognitive bias rather than correcting them. Even targeted interventions at the hallucination source fail to alter final outputs (chain disloyalty), exposing critical shortcomings of existing hallucination detection methods in multi-step reasoning scenarios.

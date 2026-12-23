@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e5292397c81d8604
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/) for clean math rendering, diagrams, and cross-venue search.
+
 # Occupancy Reward Shaping: Improving Credit Assignment for Offline Goal-Conditioned Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EW8DskWQ1K](https://openreview.net/forum?id=EW8DskWQ1K)  
 **Code**: https://github.com/aravindvenu7/occupancy_reward_shaping (Available)  
 **Area**: Reinforcement Learning / Offline Goal-Conditioned RL  
-**Keywords**: Offline GCRL, Credit Assignment, Reward Shaping, Occupancy Measure, Flow Matching, Optimal Transport
+**Keywords**: Offline GCRL, Credit Assignment, Reward Shaping, Occupancy Measure, Flow Matching, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/](https://en.papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/)  
 
 ## TL;DR
 This paper proposes Occupancy Reward Shaping (ORS), which first learns a generative model of "occupancy measures" (future state distributions) using flow matching, and then extracts the world geometry implicit in this model (shortest-path distances from states to goals) via optimal transport into a dense reward. This significantly alleviates the credit assignment challenge in sparse-reward offline GCRL—achieving an average 2.2× improvement across 13 long-horizon tasks, while provably preserving the optimal policy.

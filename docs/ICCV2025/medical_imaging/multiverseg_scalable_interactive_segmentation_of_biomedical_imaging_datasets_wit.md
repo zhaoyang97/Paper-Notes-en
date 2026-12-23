@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 005335479da8e144
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/multiverseg_scalable_interactive_segmentation_of_biomedical_imaging_datasets_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/multiverseg_scalable_interactive_segmentation_of_biomedical_imaging_datasets_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiverSeg: Scalable Interactive Segmentation of Biomedical Imaging Datasets with In-Context Guidance
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.15058](https://arxiv.org/abs/2412.15058)  
 **Code**: [multiverseg.csail.mit.edu](https://multiverseg.csail.mit.edu)  
 **Area**: Medical Imaging
-**Keywords**: Interactive Segmentation, In-Context Learning, Biomedical Imaging, Dataset Annotation, Progressive Segmentation
+**Keywords**: Interactive Segmentation, In-Context Learning, Biomedical Imaging, Dataset Annotation, Progressive Segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/multiverseg_scalable_interactive_segmentation_of_biomedical_imaging_datasets_wit/](https://en.papernotes.org/ICCV2025/medical_imaging/multiverseg_scalable_interactive_segmentation_of_biomedical_imaging_datasets_wit/)  
 
 ## TL;DR
 

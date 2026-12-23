@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e80219d465ef309c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/beyond_global_scores_fine_grained_token_grounding_as_robust_detector_of_lvlm_hallucinations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/beyond_global_scores_fine_grained_token_grounding_as_robust_detector_of_lvlm_hallucinations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Global Scores: Fine-Grained Token Grounding as a Robust Detector of LVLM Hallucinations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04863](https://arxiv.org/abs/2604.04863)  
 **Code**: Yes  
 **Area**: Hallucination detection  
-**Keywords**: hallucination detection, LVLM, attention dispersion, patch-level grounding, token-level
+**Keywords**: hallucination detection, LVLM, attention dispersion, patch-level grounding, token-level  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/beyond_global_scores_fine_grained_token_grounding_as_robust_detector_of_lvlm_hallucinations/](https://en.papernotes.org/CVPR2026/hallucination/beyond_global_scores_fine_grained_token_grounding_as_robust_detector_of_lvlm_hallucinations/)  
 
 ## TL;DR
 

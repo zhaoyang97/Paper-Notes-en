@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 704f4ceaf08421ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fractals made Practical: Denoising Diffusion as Partitioned Iterated Function Systems
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13069](https://arxiv.org/abs/2603.13069)  
 **Code**: None  
 **Area**: Image Generation / Diffusion Model Theory  
-**Keywords**: Diffusion Models, Fractal Geometry, PIFS, DDIM, Noise Schedule, Theoretical Analysis
+**Keywords**: Diffusion Models, Fractal Geometry, PIFS, DDIM, Noise Schedule, Theoretical Analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/](https://en.papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/)  
 
 ## TL;DR
 

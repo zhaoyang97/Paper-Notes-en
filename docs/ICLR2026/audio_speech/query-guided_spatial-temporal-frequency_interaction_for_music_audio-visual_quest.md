@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23fae93c3c6880c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/query-guided_spatial-temporal-frequency_interaction_for_music_audio-visual_quest/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/query-guided_spatial-temporal-frequency_interaction_for_music_audio-visual_quest/) for clean math rendering, diagrams, and cross-venue search.
+
 # Query-Guided Spatial-Temporal-Frequency Interaction for Music Audio-Visual Question Answering
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19821](https://arxiv.org/abs/2601.19821)  
 **Code**: Publicly available after publication  
 **Area**: Audio & Speech  
-**Keywords**: Audio-Visual QA, Frequency-domain Interaction, Query Guidance, Spatial-Temporal Awareness, Multimodal Reasoning
+**Keywords**: Audio-Visual QA, Frequency-domain Interaction, Query Guidance, Spatial-Temporal Awareness, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/query-guided_spatial-temporal-frequency_interaction_for_music_audio-visual_quest/](https://en.papernotes.org/ICLR2026/audio_speech/query-guided_spatial-temporal-frequency_interaction_for_music_audio-visual_quest/)  
 
 ## TL;DR
 

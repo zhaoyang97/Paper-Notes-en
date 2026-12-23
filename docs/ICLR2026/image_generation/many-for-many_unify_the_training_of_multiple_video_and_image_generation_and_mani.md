@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: 5a755add44ed4fdb
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # Many-for-Many: Unify the Training of Multiple Video and Image Generation and Manipulation Tasks
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: 5a755add44ed4fdb
 **Full text cache**: paper_cache/ICLR2026/or-many-for-many_unify_the_training_of_multiple_video_and_image_generation_and_mani.txt
 **Code**: To be confirmed  
 **Area**: generative models  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 To be added after further reading.

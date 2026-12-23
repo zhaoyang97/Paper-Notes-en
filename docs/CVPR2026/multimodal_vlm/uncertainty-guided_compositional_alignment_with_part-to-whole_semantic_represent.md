@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7522ff19c295571f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-guided Compositional Alignment with Part-to-Whole Semantic Representativeness in Hyperbolic Vision-Language Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.22042](https://arxiv.org/abs/2603.22042)  
 **Code**: [github.com/jeeit17/UNCHA](https://github.com/jeeit17/UNCHA)  
 **Area**: Multimodal VLM  
-**Keywords**: Hyperbolic VLM, uncertainty modeling, part-to-whole alignment, compositional understanding, entailment loss
+**Keywords**: Hyperbolic VLM, uncertainty modeling, part-to-whole alignment, compositional understanding, entailment loss  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/](https://en.papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/)  
 
 ## TL;DR
 The UNCHA framework is proposed to model the semantic representativeness of part images relative to the whole scene using hyperbolic uncertainty in hyperbolic VLMs. By utilizing uncertainty-guided contrastive and entailment losses, it enhances compositional scene understanding and outperforms existing hyperbolic VLMs across multiple downstream tasks.

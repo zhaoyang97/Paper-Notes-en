@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 112c28eda7bd8fca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis
 
 **Conference**: ACL2025  
 **arXiv**: [2505.14910](https://arxiv.org/abs/2505.14910)  
 **Code**: [AaronZ345/TCSinger2](https://github.com/AaronZ345/TCSinger2)  
 **Area**: Audio & Speech  
-**Keywords**: Singing Voice Synthesis, Zero-shot, Multilingual, Style Transfer, Style Control, Flow Matching, Mixture of Experts
+**Keywords**: Singing Voice Synthesis, Zero-shot, Multilingual, Style Transfer, Style Control, Flow Matching, Mixture of Experts  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/](https://en.papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/)  
 
 ## TL;DR
 

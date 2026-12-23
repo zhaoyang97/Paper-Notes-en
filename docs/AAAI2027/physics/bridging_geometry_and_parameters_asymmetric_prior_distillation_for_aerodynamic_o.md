@@ -11,12 +11,17 @@ tags:
   - Asymmetric Prior Distillation
 content_hash: c35d949e0cb29f86
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/physics/bridging_geometry_and_parameters_asymmetric_prior_distillation_for_aerodynamic_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/physics/bridging_geometry_and_parameters_asymmetric_prior_distillation_for_aerodynamic_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Geometry and Parameters: Asymmetric Prior Distillation for Aerodynamic Operator Learning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.09491](https://arxiv.org/abs/2612.09491)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: neural operators, computational fluid dynamics, asymmetric prior distillation, geometry conditioning  
+**Web**: [https://en.papernotes.org/AAAI2027/physics/bridging_geometry_and_parameters_asymmetric_prior_distillation_for_aerodynamic_o/](https://en.papernotes.org/AAAI2027/physics/bridging_geometry_and_parameters_asymmetric_prior_distillation_for_aerodynamic_o/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 40a2e378b1a99068
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/the_role_of_exploration_modules_in_small_language_models_for_knowledge_graph_que/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/the_role_of_exploration_modules_in_small_language_models_for_knowledge_graph_que/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Role of Exploration Modules in Small Language Models for Knowledge Graph Question Answering
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: 40a2e378b1a99068
 **Code**: [yijie-cheng/SLM-ToG](https://github.com/yijie-cheng/SLM-ToG/)  
 **Authors**: Yi-Jie Cheng, Oscar Chew, Yun-Nung Chen (ASUS / National Taiwan University)
 **Area**: Graph Learning / KGQA  
-**Keywords**: Knowledge Graph Question Answering, Small Language Models, Think-on-Graph, Sentence Retrieval, Exploration Module
+**Keywords**: Knowledge Graph Question Answering, Small Language Models, Think-on-Graph, Sentence Retrieval, Exploration Module  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/the_role_of_exploration_modules_in_small_language_models_for_knowledge_graph_que/](https://en.papernotes.org/ACL2025/graph_learning/the_role_of_exploration_modules_in_small_language_models_for_knowledge_graph_que/)  
 
 ## TL;DR
 

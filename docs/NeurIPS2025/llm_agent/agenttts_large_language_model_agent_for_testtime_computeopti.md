@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 82a1bc5ddf56efbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/agenttts_large_language_model_agent_for_testtime_computeopti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/agenttts_large_language_model_agent_for_testtime_computeopti/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentTTS: Large Language Model Agent for Test-time Compute-optimal Scaling Strategy in Complex Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.00890](https://arxiv.org/abs/2508.00890)  
 **Code**: [https://github.com/FairyFali/AgentTTS/](https://github.com/FairyFali/AgentTTS/)  
 **Area**: LLM Agent / Test-time Compute
-**Keywords**: Test-time Scaling, Multi-stage Tasks, Compute Budget Allocation, LLM Agent, Hyperparameter Optimization
+**Keywords**: Test-time Scaling, Multi-stage Tasks, Compute Budget Allocation, LLM Agent, Hyperparameter Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/agenttts_large_language_model_agent_for_testtime_computeopti/](https://en.papernotes.org/NeurIPS2025/llm_agent/agenttts_large_language_model_agent_for_testtime_computeopti/)  
 
 ## TL;DR
 

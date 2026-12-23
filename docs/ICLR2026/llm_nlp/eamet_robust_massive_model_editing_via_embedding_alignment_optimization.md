@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7a9761e5f16aee52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/eamet_robust_massive_model_editing_via_embedding_alignment_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/eamet_robust_massive_model_editing_via_embedding_alignment_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAMET: Robust Massive Model Editing via Embedding Alignment Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.11876](https://arxiv.org/abs/2505.11876)  
 **Code**: [https://github.com/ybdai7/EAMET-massive-editing](https://github.com/ybdai7/EAMET-massive-editing)  
 **Area**: LLM (Other)  
-**Keywords**: Massive Model Editing, Embedding Alignment, MEMIT, Knowledge Editing, Structural Inconsistency
+**Keywords**: Massive Model Editing, Embedding Alignment, MEMIT, Knowledge Editing, Structural Inconsistency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/eamet_robust_massive_model_editing_via_embedding_alignment_optimization/](https://en.papernotes.org/ICLR2026/llm_nlp/eamet_robust_massive_model_editing_via_embedding_alignment_optimization/)  
 
 ## TL;DR
 

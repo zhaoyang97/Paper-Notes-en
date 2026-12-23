@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa1a5143f501f581
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLoVE: Personalized Federated Learning through Clustering of Loss Vector Embeddings
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.22427](https://arxiv.org/abs/2506.22427)  
 **Code**: https://github.com/Nokia-Bell-Labs/Loss-Vector-based-Clustered-Federated-Learning  
 **Area**: Federated Learning / Optimization  
-**Keywords**: Clustered Federated Learning, Personalized Federated Learning, Loss Vector Embedding, Client Clustering, Non-IID
+**Keywords**: Clustered Federated Learning, Personalized Federated Learning, Loss Vector Embedding, Client Clustering, Non-IID  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/](https://en.papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/)  
 
 ## TL;DR
 CLoVE utilizes the "loss vector of each client across all candidate models" as a client embedding for Clustered Federated Learning (CFL). Based on the observation that "clients in the same cluster share similar loss patterns while those in different clusters exhibit significantly different patterns," the method recovers correct client clusters and trains cluster-specific models within a few communication rounds without requiring meticulous model initialization, achieving SOTA across numerous non-IID settings.

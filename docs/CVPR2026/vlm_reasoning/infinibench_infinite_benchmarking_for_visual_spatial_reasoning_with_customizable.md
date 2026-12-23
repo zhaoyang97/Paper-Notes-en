@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 197cfa67cefe2d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/infinibench_infinite_benchmarking_for_visual_spatial_reasoning_with_customizable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/infinibench_infinite_benchmarking_for_visual_spatial_reasoning_with_customizable/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfiniBench: Infinite Benchmarking for Visual Spatial Reasoning with Customizable Scene Complexity
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InfiniBench_Infinite_Benchmarking_for_Visual_Spatial_Reasoning_with_Customizable_Scene_CVPR_2026_paper.html)  
 **Code**: https://github.com/pittisl/infinibench (Dataset: https://huggingface.co/datasets/Haoming645/infinibench)  
 **Area**: Multimodal VLM / Spatial Reasoning Evaluation / 3D Scene Generation  
-**Keywords**: Spatial Reasoning, Customizable Benchmark, Procedural Generation, LLM Agent, Camera Trajectory Optimization
+**Keywords**: Spatial Reasoning, Customizable Benchmark, Procedural Generation, LLM Agent, Camera Trajectory Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/infinibench_infinite_benchmarking_for_visual_spatial_reasoning_with_customizable/](https://en.papernotes.org/CVPR2026/vlm_reasoning/infinibench_infinite_benchmarking_for_visual_spatial_reasoning_with_customizable/)  
 
 ## TL;DR
 InfiniBench is a fully automated, parameterizable 3D scene benchmark "generator." It translates natural language scene descriptions into physically plausible, photorealistic videos with controllable complexity. This allows for the theoretical generation of infinite VLM spatial reasoning evaluation tasks across composition, relation, and observation complexities, specifically exposing model failure modes under diverse spatial conditions.

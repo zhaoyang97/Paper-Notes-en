@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c64ecd9a9e1fc97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled DMD: CFG Augmentation as the Spear, Distribution Matching as the Shield
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jBztvOiCKE](https://openreview.net/forum?id=jBztvOiCKE)  
 **Code**: https://github.com/Tongyi-MAI/Z-Image  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion Distillation, DMD, CFG, Few-step Generation, Distribution Matching
+**Keywords**: Diffusion Distillation, DMD, CFG, Few-step Generation, Distribution Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/](https://en.papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/)  
 
 ## TL;DR
 The authors perform a rigorous gradient decomposition of the widely used DMD distillation objective and discover that the actual "engine" compressing multi-step diffusion models into few-step generators is not distribution matching, but a long-overlooked CFG Augmentation term. Distribution matching acts merely as a "regularizer" for stable training. Based on this "Spear/Shield" division of labor, they propose decoupled re-noising schedules (d-DMD), achieving consistent performance gains across SDXL, Lumina, and 6B large models.

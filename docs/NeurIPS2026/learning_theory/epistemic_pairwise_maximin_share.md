@@ -13,13 +13,17 @@ tags:
   - "Leximin Solution"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/) for clean math rendering, diagrams, and cross-venue search.
+
 # Epistemic Pairwise Maximin Share
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.18921](https://arxiv.org/abs/2606.18921)  
 **OpenReview**: [https://openreview.net/forum?id=6pVA0fm67W](https://openreview.net/forum?id=6pVA0fm67W)  
 **Area**: Learning Theory  
-**Keywords**: Fair Division, Indivisible Goods, Pairwise Maximin Share, Epistemic Relaxation, Leximin Solution
+**Keywords**: Fair Division, Indivisible Goods, Pairwise Maximin Share, Epistemic Relaxation, Leximin Solution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/](https://en.papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/)  
 
 ## TL;DR
 This paper introduces Epistemic Pairwise Maximin Share (EPMMS) and Epistemic Groupwise Maximin Share (EGMMS), establishes a polynomial-time 4/5-EPMMS allocation for additive valuations, proves the existence of exact EGMMS allocations for bivalued valuations, and shows that exact EPMMS allocations always exist for instances with three agents or two agent types.

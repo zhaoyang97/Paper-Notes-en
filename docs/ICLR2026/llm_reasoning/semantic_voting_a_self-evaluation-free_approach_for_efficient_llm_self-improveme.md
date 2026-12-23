@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a15faffe4f535538
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Voting: A Self-Evaluation-Free Approach for Efficient LLM Self-Improvement on Unverifiable Open-ended Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7AlPbFkcs3](https://openreview.net/forum?id=7AlPbFkcs3)  
 **Code**: https://github.com/rubickkcibur/Semantic-Voting  
 **Area**: LLM Reasoning / Self-Improvement / Preference Learning  
-**Keywords**: Self-Improvement, Semantic Voting, Unsupervised Pseudo-labeling, DPO, Open-ended Tasks
+**Keywords**: Self-Improvement, Semantic Voting, Unsupervised Pseudo-labeling, DPO, Open-ended Tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/](https://en.papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/)  
 
 ## TL;DR
 For open-ended tasks like translation and summarization, where "answers do not match literally and lack verifiable rewards," this paper proposes **Semantic Voting**: using a lightweight sentence vector model to calculate pairwise semantic similarity among several self-sampled candidates. Each candidate is assigned an "alignment score with consensus," and the highest/lowest scoring pairs are selected for DPO training. This process bypasses LLM self-evaluation entirely, achieving stable self-improvement with a computational cost that is two to three orders of magnitude lower than self-evaluation methods.

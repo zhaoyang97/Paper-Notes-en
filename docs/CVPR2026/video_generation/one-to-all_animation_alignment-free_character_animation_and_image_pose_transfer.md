@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d201f726cd0ac6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-to-All Animation: Alignment-Free Character Animation and Image Pose Transfer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_One-to-All_Animation_Alignment-Free_Character_Animation_and_Image_Pose_Transfer_CVPR_2026_paper.html)  
 **Code**: https://github.com/ssj9596/One-to-All-Animation  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Character Animation, Pose Transfer, Misaligned Reference, Outpainting, Long Video Generation
+**Keywords**: Character Animation, Pose Transfer, Misaligned Reference, Outpainting, Long Video Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/](https://en.papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/)  
 
 ## TL;DR
 Addressing the long-standing challenge of "spatial misalignment" between reference images and driving videos, this paper reformulates character animation training as a self-supervised outpainting task. By combining a specialized reference feature extractor, identity-skeleton decoupled pose control, and a TokenReplace long-video strategy, the model enables a single reference image of **arbitrary layout** to drive cross-scale video animation and image pose transfer, outperforming SOTA models of similar scale.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31eb4f536c0c8d1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI-SAGE: Enhancing GUI Automation with Self-Explanatory Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_GUI-SAGE_Enhancing_GUI_Automation_with_Self-Explanatory_Learning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / GUI Agent / Reinforcement Learning  
-**Keywords**: GUI Automation, RLVR, Self-Explanatory Learning, Entropy-Modulated Credit Assignment, Distribution Compatibility
+**Keywords**: GUI Automation, RLVR, Self-Explanatory Learning, Entropy-Modulated Credit Assignment, Distribution Compatibility  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/)  
 
 ## TL;DR
 To address the "zero-advantage trap" in GUI Reinforcement Learning—where all rollouts fail and advantages become zero when tasks are too difficult—GUI-SAGE prompts the model to explain "why this action is correct" given ground-truth actions. This generates in-distribution positive samples. An Entropy-Modulated Credit Assignment (EMCA) mechanism then amplifies or suppresses gradients based on prediction confidence, enabling a 3B model to achieve an 81.1% average success rate on AndroidControl / GUI-Odyssey, surpassing larger 7B baselines.

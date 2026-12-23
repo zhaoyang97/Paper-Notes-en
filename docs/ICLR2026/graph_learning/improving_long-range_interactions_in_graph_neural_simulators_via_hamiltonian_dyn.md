@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9ef1e8b2cfa657e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Long-Range Interactions in Graph Neural Simulators via Hamiltonian Dynamics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.08185](https://arxiv.org/abs/2511.08185)  
 **Code**: [thobotics/neural_pde_matching](https://thobotics.github.io/neural_pde_matching)  
 **Area**: 3D Vision  
-**Keywords**: Graph Neural Simulators, Hamiltonian Dynamics, Long-range Interactions, Port-Hamiltonian, Multi-step Training
+**Keywords**: Graph Neural Simulators, Hamiltonian Dynamics, Long-range Interactions, Port-Hamiltonian, Multi-step Training  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/](https://en.papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/)  
 
 ## TL;DR
 Information-preserving Graph Neural Simulators (IGNS) are proposed to maintain non-dissipative information flow on graphs using port-Hamiltonian dynamics. Combining warmup initialization, geometric encoding, and multi-step training objectives, IGNS consistently outperforms existing graph neural simulators across six physical simulation benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc18c24aaaae3651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Silent Tokens, Loud Effects: Padding in LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.01238](https://arxiv.org/abs/2510.01238)  
 **Code**: Available (reference implementation)  
 **Area**: LLM Efficiency / AI Safety
-**Keywords**: Padding Token, Robustness, Safety Alignment, Social Bias, Inference Deployment
+**Keywords**: Padding Token, Robustness, Safety Alignment, Social Bias, Inference Deployment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/)  
 
 ## TL;DR
 This paper systematically investigates the effects of padding tokens on LLMs when they are not properly masked. The study finds that even a small number of padding tokens can drift hidden-layer representations, degrade generation quality, and unpredictably shift social biases. Critically, 128 padding tokens raise the harmful prompt attack success rate of Llama-3.1-8B from 8% to 77.5%, effectively constituting a jailbreak.

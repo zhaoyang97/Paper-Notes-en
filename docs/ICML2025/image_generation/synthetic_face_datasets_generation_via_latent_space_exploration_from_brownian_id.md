@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1fce9846c9abb2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Face Datasets Generation via Latent Space Exploration from Brownian Identity Diffusion
 
 **Conference**: ICML 2025  
 **arXiv**: [2405.00228](https://arxiv.org/abs/2405.00228)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Synthetic Face Data, Latent Space Exploration, Brownian Motion, Identity Diffusion, Face Recognition
+**Keywords**: Synthetic Face Data, Latent Space Exploration, Brownian Motion, Identity Diffusion, Face Recognition  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/](https://en.papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/)  
 
 ## TL;DR
 Inspired by the Brownian motion of soft particles in physics, this paper proposes an identity sampling method driven by stochastic forces in the latent space (Langevin, Dispersion, and DisCo algorithms) to generate large-scale, diverse synthetic face datasets for training face recognition models while preventing training data leakage.

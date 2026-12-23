@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 014b31350d0ef4eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # mDP3: A Training-free Approach for List-wise Frame Selection in Video-LLMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.02885](https://arxiv.org/abs/2501.02885)  
 **Code**: [github.com/sunh-23/MDP3](https://github.com/sunh-23/MDP3)  
 **Area**: Reinforcement Learning
-**Keywords**: Frame Selection, Determinantal Point Process, Markov Decision Process, Video Question Answering, Training-free
+**Keywords**: Frame Selection, Determinantal Point Process, Markov Decision Process, Video Question Answering, Training-free  
+**Web**: [https://en.papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/](https://en.papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/)  
 
 ## TL;DR
 

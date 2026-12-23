@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 15a7c0fe9e84a33c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing Multimodal Domain Generalization via Gradient Modulation and Projection
 
 **Conference**: AAAI2026 Oral  
 **arXiv**: [2603.14175](https://arxiv.org/abs/2603.14175)  
 **Code**: To be confirmed  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Multimodal Domain Generalization, Gradient Modulation, Gradient Projection, Optimization Imbalance
+**Keywords**: Multimodal Domain Generalization, Gradient Modulation, Gradient Projection, Optimization Imbalance  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio/](https://en.papernotes.org/AAAI2026/physics/balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio/)  
 
 ## TL;DR
 

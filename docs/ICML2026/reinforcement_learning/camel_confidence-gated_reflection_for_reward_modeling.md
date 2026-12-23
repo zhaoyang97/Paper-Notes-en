@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f2333ea5bade95c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/camel_confidence-gated_reflection_for_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/camel_confidence-gated_reflection_for_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAMEL: Confidence-Gated Reflection for Reward Modeling
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.20670](https://arxiv.org/abs/2602.20670)  
 **Code**: Not yet public  
 **Area**: RLHF Alignment / Reward Model / LLM Reasoning  
-**Keywords**: Reward Model, Confidence Gating, Reflection Mechanism, GRPO, Counterfactual Prefix Augmentation
+**Keywords**: Reward Model, Confidence Gating, Reflection Mechanism, GRPO, Counterfactual Prefix Augmentation  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/camel_confidence-gated_reflection_for_reward_modeling/](https://en.papernotes.org/ICML2026/reinforcement_learning/camel_confidence-gated_reflection_for_reward_modeling/)  
 
 ## TL;DR
 This paper observes that the log-probability margin of the verdict token is highly correlated with judgment accuracy. Based on this, it proposes CAMEL—a method that first provides a rapid preference judgment via a single token and triggers reflection generation only when confidence is low. Using counterfactual prefix augmentation in GRPO training to enhance self-correction capabilities, it achieves an average accuracy of 82.9% across three reward model benchmarks with 14B parameters (surpassing the previous best 70B model by 3.2%).

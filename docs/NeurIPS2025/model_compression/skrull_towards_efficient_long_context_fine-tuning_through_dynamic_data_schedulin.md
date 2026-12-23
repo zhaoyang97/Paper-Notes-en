@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 258a9fa20485e76d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/skrull_towards_efficient_long_context_fine-tuning_through_dynamic_data_schedulin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/skrull_towards_efficient_long_context_fine-tuning_through_dynamic_data_schedulin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skrull: Towards Efficient Long Context Fine-tuning through Dynamic Data Scheduling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19609](https://arxiv.org/abs/2505.19609)  
 **Code**: Not available  
 **Area**: Model Compression
-**Keywords**: long-context fine-tuning, data scheduling, context parallelism, training efficiency, large language models
+**Keywords**: long-context fine-tuning, data scheduling, context parallelism, training efficiency, large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/skrull_towards_efficient_long_context_fine-tuning_through_dynamic_data_schedulin/](https://en.papernotes.org/NeurIPS2025/model_compression/skrull_towards_efficient_long_context_fine-tuning_through_dynamic_data_schedulin/)  
 
 ## TL;DR
 

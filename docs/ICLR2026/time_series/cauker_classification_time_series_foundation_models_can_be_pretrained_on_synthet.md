@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39dd9866e8625929
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/) for clean math rendering, diagrams, and cross-venue search.
+
 # CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xBW2FIfswU](https://openreview.net/forum?id=xBW2FIfswU)  
 **Code**: https://github.com/ShifengXIE/CauKer  
 **Area**: Time Series Foundation Models / Synthetic Data Pretraining  
-**Keywords**: Time Series Foundation Models, Synthetic Data, Gaussian Process Kernels, Structural Causal Models (SCM), Scaling Laws
+**Keywords**: Time Series Foundation Models, Synthetic Data, Gaussian Process Kernels, Structural Causal Models (SCM), Scaling Laws  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/](https://en.papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/)  
 
 ## TL;DR
 CauKer combines Gaussian Process (GP) kernel compositions with Structural Causal Models (SCM) to generate purely synthetic time series that possess both realistic structures and inherent cluster properties. Using only this data for pretraining classification Time Series Foundation Models (TSFMs), the method nearly matches the performance of original models trained on real-world datasets orders of magnitude larger across 128 UCR datasets, while demonstrating clean data/model scaling laws for the first time.

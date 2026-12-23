@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6f817321c8fc8c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/prefix_parsing_is_just_parsing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/prefix_parsing_is_just_parsing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prefix Parsing is Just Parsing
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21191](https://arxiv.org/abs/2604.21191)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Prefix Parsing, Grammar Transformation, Context-Free Language Models, Prefix Probability, Constrained Generation
+**Keywords**: Prefix Parsing, Grammar Transformation, Context-Free Language Models, Prefix Probability, Constrained Generation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/prefix_parsing_is_just_parsing/](https://en.papernotes.org/ACL2026/llm_nlp/prefix_parsing_is_just_parsing/)  
 
 ## TL;DR
 

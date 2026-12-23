@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abf0f413a2486e84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # CommVQ: Commutative Vector Quantization for KV Cache Compression
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.18879](https://arxiv.org/abs/2506.18879)  
 **Code**: [https://github.com/UMass-Embodied-AGI/CommVQ](https://github.com/UMass-Embodied-AGI/CommVQ)  
 **Area**: Robotics / Model Compression  
-**Keywords**: KV Cache Compression, Vector Quantization, RoPE Commutativity, Long-Context Inference, 1-bit Quantization
+**Keywords**: KV Cache Compression, Vector Quantization, RoPE Commutativity, Long-Context Inference, 1-bit Quantization  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/](https://en.papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/)  
 
 ## TL;DR
 This paper proposes CommVQ, which compresses the KV cache using Additive Vector Quantization (AVQ). By innovatively designing a codebook that commutes with RoPE and training it via the EM algorithm, CommVQ achieves near-lossless accuracy at 2-bit and retains usable accuracy at 1-bit, enabling LLaMA-3.1 8B to support a 128K context length on a single RTX 4090 GPU.

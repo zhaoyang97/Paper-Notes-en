@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd38a3be112372a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/) for clean math rendering, diagrams, and cross-venue search.
+
 # Annotations Mitigate Post-Training Mode Collapse
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09995](https://arxiv.org/abs/2605.09995)  
 **Code**: Not explicitly released in the paper  
 **Area**: LLM Pre-training / Post-training Alignment / Generative Diversity  
-**Keywords**: Mode Collapse, SFT, Semantic Entropy, Annotation Anchoring, Diversity-Quality Trade-off
+**Keywords**: Mode Collapse, SFT, Semantic Entropy, Annotation Anchoring, Diversity-Quality Trade-off  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/](https://en.papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/)  
 
 ## TL;DR
 The authors observe that SFT aligns models with a low-entropy semantic prior, leading to "inverse scaling" where larger instruction-tuned models become increasingly repetitive. They propose "Annotation-Anchored Training"—tagging documents with semantic tags during pre-training and masking the loss on these tags during SFT—enabling the model to sample semantics before generating responses, which reduces the semantic diversity gap by 85% while maintaining instruction-following performance.

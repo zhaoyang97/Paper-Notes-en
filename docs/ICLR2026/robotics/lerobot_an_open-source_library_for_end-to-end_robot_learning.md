@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c20204f64ba8c425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeRobot: An Open-Source Library for End-to-End Robot Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c20204f64ba8c425
 **Code**: [https://github.com/huggingface/lerobot](https://github.com/huggingface/lerobot)  
 **Area**: Robot Learning / Embodied AI / Open-source Infrastructure  
 **Keywords**: robot learning, open-source library, imitation learning, VLA, asynchronous inference, LeRobotDataset  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/](https://en.papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/)  
 
 ## TL;DR
 LeRobot is an open-source end-to-end robot learning library released by Hugging Face. It integrates low-level motor middleware, a unified multimodal dataset format, a decoupled asynchronous inference stack, and a suite of state-of-the-art (SOTA) policy implementations, consolidating the fragmented and closed-source robot learning toolstack into a reproducible, low-barrier, vertically integrated platform.

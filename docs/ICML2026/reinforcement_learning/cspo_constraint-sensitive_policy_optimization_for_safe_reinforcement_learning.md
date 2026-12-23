@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2934a3c6d2c818f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CSPO: Constraint-Sensitive Policy Optimization for Safe Reinforcement Learning
 
 **Conference**: ICML2026  
 **arXiv**: [2606.14415](https://arxiv.org/abs/2606.14415)  
 **Code**: https://github.com/serval-uni-lu/CSPO  
 **Area**: Safe Reinforcement Learning / Constraint Policy Optimization  
-**Keywords**: Safe RL, CMDP, Primal-Dual, Constraint-Sensitive, Lagrangian Multipliers
+**Keywords**: Safe RL, CMDP, Primal-Dual, Constraint-Sensitive, Lagrangian Multipliers  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/)  
 
 ## TL;DR
 Addressing the "dual-lag → delayed constraint correction → oscillation near boundaries" issue in primal-dual methods for Safe RL, CSPO incorporates the "shortest signed distance to the safety boundary" as a constraint-sensitive correction term into the policy update. It adaptively adjusts the correction intensity based on the constraint gradient norm, enabling faster and more stable returns to the feasible region without altering the KKT solution of the original problem.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c6ec22468730b85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24331](https://arxiv.org/abs/2505.24331)  
 **Code**: [https://github.com/ManFanhang/Context-Aware-Sentiment-Forecasting-via-LLM-based-Multi-Perspective-Role-Playing-Agents](https://github.com/ManFanhang/Context-Aware-Sentiment-Forecasting-via-LLM-based-Multi-Perspective-Role-Playing-Agents)  
 **Area**: Time Series  
-**Keywords**: Sentiment Forecasting, Role-Playing, Multi-Agent, Social Media, Behavioral Psychology
+**Keywords**: Sentiment Forecasting, Role-Playing, Multi-Agent, Social Media, Behavioral Psychology  
+**Web**: [https://en.papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/](https://en.papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/)  
 
 ## TL;DR
 Proposed a multi-perspective role-playing framework (MPR) based on LLMs. By using subjective agents to simulate user posting and an objective agent (a fine-tuned "psychologist" LLM) to audit behavioral consistency, it forecasts social media users' future emotional responses to real-time events through iterative rectification, significantly outperforming traditional methods at both macro and micro levels.

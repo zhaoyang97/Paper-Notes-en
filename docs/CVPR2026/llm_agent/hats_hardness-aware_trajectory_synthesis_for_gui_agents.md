@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 336bfc4af3536ac8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/hats_hardness-aware_trajectory_synthesis_for_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/hats_hardness-aware_trajectory_synthesis_for_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # HATS: Hardness-Aware Trajectory Synthesis for GUI Agents
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 336bfc4af3536ac8
 **Code**: [JiuTian-VL/HATS](https://github.com/JiuTian-VL/HATS)  
 **Area**: LLM Agent  
 **Keywords**: GUI Agent, Trajectory Synthesis, Semantic Ambiguity, Monte Carlo Tree Search, Data Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/hats_hardness-aware_trajectory_synthesis_for_gui_agents/](https://en.papernotes.org/CVPR2026/llm_agent/hats_hardness-aware_trajectory_synthesis_for_gui_agents/)  
 
 ## TL;DR
 

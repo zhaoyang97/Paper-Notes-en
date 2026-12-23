@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad977d4a755d8286
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARE: Covariance-Aware and Rank-Enhanced Decomposition for Enabling Multi-Head Latent Attention
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ad977d4a755d8286
 **Code**: [FutureMLS-Lab/CARE](https://github.com/FutureMLS-Lab/CARE)  
 **Area**: model_compression  
 **Keywords**: KV-cache compression, Multi-Head Latent Attention, Low-rank decomposition, activation-aware SVD, attention conversion  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/](https://en.papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/)  
 
 ## TL;DR
 CARE utilizes "activation covariance-weighted SVD + layer-wise adaptive rank allocation" to convert pre-trained GQA/MHA into MLA with an equivalent KV budget in a one-shot manner. By shifting the error minimization target from "weight space" to "activation space," it reduces one-shot perplexity by up to 215× and improves average accuracy by up to 1.70×.

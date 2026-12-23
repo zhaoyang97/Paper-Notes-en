@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 589c065b3347d2af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/from_gallery_to_wrist_realistic_3d_bracelet_insertion_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/from_gallery_to_wrist_realistic_3d_bracelet_insertion_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Gallery to Wrist: Realistic 3D Bracelet Insertion in Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20331](https://arxiv.org/abs/2507.20331)  
 **Code**: [https://cjeen.github.io/BraceletPaper/](https://cjeen.github.io/BraceletPaper/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: video object insertion, 3D Gaussian splatting, diffusion models, illumination enhancement, temporal consistency, virtual try-on
+**Keywords**: video object insertion, 3D Gaussian splatting, diffusion models, illumination enhancement, temporal consistency, virtual try-on  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/from_gallery_to_wrist_realistic_3d_bracelet_insertion_in_videos/](https://en.papernotes.org/ICCV2025/3d_reconstruction/from_gallery_to_wrist_realistic_3d_bracelet_insertion_in_videos/)  
 
 ## TL;DR
 

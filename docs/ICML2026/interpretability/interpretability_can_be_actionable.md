@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ab8a3a93a19b132
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/interpretability_can_be_actionable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/interpretability_can_be_actionable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretability Can Be Actionable
 
 **Conference**: ICML 2026 (Position Paper)  
 **arXiv**: [2605.11161](https://arxiv.org/abs/2605.11161)  
 **Code**: None (Position Paper)  
 **Area**: Interpretability / Position Paper  
-**Keywords**: actionability, interpretability evaluation, position paper, deployment standards, evaluation framework
+**Keywords**: actionability, interpretability evaluation, position paper, deployment standards, evaluation framework  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/interpretability_can_be_actionable/](https://en.papernotes.org/ICML2026/interpretability/interpretability_can_be_actionable/)  
 
 ## TL;DR
 This position paper argues that "interpretability research lacks evaluation criteria rather than new methods." It advocates for actionability—the ability of insights to drive specific decisions or interventions outside the interpretability field—as the core evaluative dimension. The authors define actionability via two dimensions (concreteness and validation), analyze systemic barriers, identify five high-leverage application domains, and provide a 6-step checklist for researchers.

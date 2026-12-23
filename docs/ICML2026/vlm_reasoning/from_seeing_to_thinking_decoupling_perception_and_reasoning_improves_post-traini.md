@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab1d4dbe2080ba56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Seeing to Thinking: Decoupling Perception and Reasoning Improves Post-Training of Vision-Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20177](https://arxiv.org/abs/2605.20177)  
 **Code**: https://ucsc-vlaa.github.io/VLM-CapCurriculum/ (Project Page)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Perception, Staged Post-training, Capability-dimension Curriculum, RLVR, Visual Mathematical Reasoning
+**Keywords**: Visual Perception, Staged Post-training, Capability-dimension Curriculum, RLVR, Visual Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/](https://en.papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/)  
 
 ## TL;DR
 This paper argues that current VLM post-training overemphasizes "long-chain reasoning" while neglecting perception bottlenecks. It explicitly decouples post-training into three independent stages: "Visual Perception $\rightarrow$ Textual Reasoning $\rightarrow$ Visual Reasoning," using RLVR (instead of caption SFT) to specifically refine perception. This approach improves Qwen3-VL-8B by approximately +5.9% and +1.2% on visual math and perception benchmarks, respectively, while shortening reasoning traces by 20.8%.

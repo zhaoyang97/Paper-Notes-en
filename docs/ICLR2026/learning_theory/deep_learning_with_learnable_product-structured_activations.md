@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d803a393b76c8f96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Learning with Learnable Product-Structured Activations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EB2Qgp5Vb0](https://openreview.net/forum?id=EB2Qgp5Vb0)  
 **Code**: https://github.com/dacelab/lrnn  
 **Area**: Neural Network Architecture / Representation Learning / Learning Theory  
-**Keywords**: Learnable Activation Functions, Low-rank Separation, Multiplicative Interaction, Implicit Neural Representation, Spectral Bias
+**Keywords**: Learnable Activation Functions, Low-rank Separation, Multiplicative Interaction, Implicit Neural Representation, Spectral Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/](https://en.papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/)  
 
 ## TL;DR
 This paper introduces LRNN (deep low-rank separated neural networks), which replaces the fixed scalar non-linearity of each neuron with a "product of multiple learnable univariate functions." This allows neurons to naturally capture high-order multiplicative interactions and adaptively adjust spectral bias, achieving state-of-the-art accuracy with fewer parameters in tasks such as image/audio representation, PDEs, and sparse-view CT.

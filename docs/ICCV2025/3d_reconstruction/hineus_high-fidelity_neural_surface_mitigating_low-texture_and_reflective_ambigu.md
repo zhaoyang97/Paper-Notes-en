@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 971e42b63585aff6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/hineus_high-fidelity_neural_surface_mitigating_low-texture_and_reflective_ambigu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/hineus_high-fidelity_neural_surface_mitigating_low-texture_and_reflective_ambigu/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiNeuS: High-fidelity Neural Surface Mitigating Low-texture and Reflective Ambiguity
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23854](https://arxiv.org/abs/2506.23854)  
 **Code**: Coming soon  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural surface reconstruction, SDF, reflection handling, low-texture regions, Eikonal constraint
+**Keywords**: Neural surface reconstruction, SDF, reflection handling, low-texture regions, Eikonal constraint  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/hineus_high-fidelity_neural_surface_mitigating_low-texture_and_reflective_ambigu/](https://en.papernotes.org/ICCV2025/3d_reconstruction/hineus_high-fidelity_neural_surface_mitigating_low-texture_and_reflective_ambigu/)  
 
 ## TL;DR
 

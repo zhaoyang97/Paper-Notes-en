@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e14ae5a8afe8760f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/r-c2_cycle-consistent_reinforcement_learning_improves_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/r-c2_cycle-consistent_reinforcement_learning_improves_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # R-C2: Cycle-Consistent Reinforcement Learning Improves Multimodal Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_R-C2_Cycle-Consistent_Reinforcement_Learning_Improves_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://zirui00.github.io/RC2-Project-Page/  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Reasoning, Cycle Consistency, Reinforcement Learning, Self-supervised Reward, Modality Gap
+**Keywords**: Multimodal Reasoning, Cycle Consistency, Reinforcement Learning, Self-supervised Reward, Modality Gap  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/r-c2_cycle-consistent_reinforcement_learning_improves_multimodal_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/r-c2_cycle-consistent_reinforcement_learning_improves_multimodal_reasoning/)  
 
 ## TL;DR
 R-C2 treats the modality gap in multimodal large models—where the same content yields different answers under image versus text inputs—as an unannotated reward signal. The model derives a question from a candidate answer, switches modalities to reconstruct the answer, and receives a reward if the reconstruction is successful. This dense cycle-consistent signal is used for GRPO reinforcement learning, achieving up to a 7.6-point gain across six multimodal reasoning benchmarks.

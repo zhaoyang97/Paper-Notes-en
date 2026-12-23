@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 45ae14a610aa3f7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRe-MMRAG: Cross-Source Knowledge Reconciliation for Multimodal RAG
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02544](https://arxiv.org/abs/2506.02544)  
 **Code**: [https://github.com/TyangJN/CoRe-MMRAG](https://github.com/TyangJN/CoRe-MMRAG)  
 **Area**: LLM Agent / Multimodal VLM / RAG  
-**Keywords**: multimodal RAG, knowledge inconsistency, visual-textual reconciliation, KB-VQA
+**Keywords**: multimodal RAG, knowledge inconsistency, visual-textual reconciliation, KB-VQA  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/](https://en.papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/)  
 
 ## TL;DR
 CoRe-MMRAG proposes an end-to-end multimodal RAG framework that addresses Parametric-Retrieval Knowledge Inconsistency (PRKI) and Visual-Textual Knowledge Inconsistency (VTKI) through a four-stage pipeline (parametric knowledge generation → joint visual-textual reranking → external knowledge generation → internal-external knowledge integration), achieving improvements of 5.6% and 9.3% on InfoSeek and Encyclopedic-VQA, respectively.

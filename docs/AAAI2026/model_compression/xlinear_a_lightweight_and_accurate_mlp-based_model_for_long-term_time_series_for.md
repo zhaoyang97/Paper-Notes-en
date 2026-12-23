@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9863e82f29440de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # XLinear: A Lightweight and Accurate MLP-Based Model for Long-Term Time Series Forecasting with Exogenous Inputs
 
 **Conference**: AAAI2026
 **arXiv**: [2601.09237](https://arxiv.org/abs/2601.09237)  
 **Code**: [Zaiwen/XLinear](https://github.com/Zaiwen/XLinear)  
 **Area**: Time Series
-**Keywords**: time series forecasting, MLP, exogenous inputs, gating mechanism, lightweight model
+**Keywords**: time series forecasting, MLP, exogenous inputs, gating mechanism, lightweight model  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/](https://en.papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/)  
 
 ## TL;DR
 This paper proposes XLinear, a lightweight time series forecasting model based on MLP with sigmoid gating. Through a global token mechanism, it efficiently integrates endogenous and exogenous variable information, achieving an optimal accuracy–efficiency trade-off across 12 datasets.

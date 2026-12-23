@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: baa5c6c039af0ac5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/multiplayer_federated_learning_reaching_equilibrium_with_less_communication/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/multiplayer_federated_learning_reaching_equilibrium_with_less_communication/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiplayer Federated Learning: Reaching Equilibrium with Less Communication
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.08263](https://arxiv.org/abs/2501.08263)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Federated Learning, Game Theory, Nash Equilibrium, Local SGD, Communication Efficiency
+**Keywords**: Federated Learning, Game Theory, Nash Equilibrium, Local SGD, Communication Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/multiplayer_federated_learning_reaching_equilibrium_with_less_communication/](https://en.papernotes.org/NeurIPS2025/optimization/multiplayer_federated_learning_reaching_equilibrium_with_less_communication/)  
 
 ## TL;DR
 

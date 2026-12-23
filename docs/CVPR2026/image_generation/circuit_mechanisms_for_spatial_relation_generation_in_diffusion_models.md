@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44f6d39af0ce901e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/circuit_mechanisms_for_spatial_relation_generation_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/circuit_mechanisms_for_spatial_relation_generation_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Circuit Mechanisms for Spatial Relation Generation in Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.06338](https://arxiv.org/abs/2601.06338)  
 **Code**: None  
 **Area**: Image Generation / Mechanistic Interpretability  
-**Keywords**: Diffusion Transformer, Spatial Relation Generation, Mechanistic Interpretability, Attention Circuits, Text Encoder
+**Keywords**: Diffusion Transformer, Spatial Relation Generation, Mechanistic Interpretability, Attention Circuits, Text Encoder  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/circuit_mechanisms_for_spatial_relation_generation_in_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/circuit_mechanisms_for_spatial_relation_generation_in_diffusion_models/)  
 
 ## TL;DR
 

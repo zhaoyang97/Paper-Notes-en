@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e8cdfabfb81c3622
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Furina: Fragmented Uncertainty-Driven Refusal Instability Attack
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e8cdfabfb81c3622
 **Code**: https://github.com/0xCavaliers/Furina_Jailbreak  
 **Area**: LLM Security / Jailbreak Attacks / Uncertainty Quantification / Multimodal Security  
 **Keywords**: Refusal Instability Band, Semantic Entropy, Internal Safety Signal Decoupling, Fragmented Prompts, Cross-model Transfer  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/](https://en.papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/)  
 
 ## TL;DR
 This paper first utilizes multi-metric diagnostics to prove that "LLM safety decisions are not binary thresholds, but exist within a refusal instability band," discovering that this band is characterized by "rising external uncertainty while internal safety signals decrease." Based on this, it proposes Furina—a model-agnostic jailbreak attack that forces inputs into the instability band by breaking malicious intent into fragmented situational narratives, outperforming multiple strong baselines on HarmBench.

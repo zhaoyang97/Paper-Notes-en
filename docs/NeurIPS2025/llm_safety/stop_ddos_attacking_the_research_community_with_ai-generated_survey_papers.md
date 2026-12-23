@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 96d4087a3824b18f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/stop_ddos_attacking_the_research_community_with_ai-generated_survey_papers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/stop_ddos_attacking_the_research_community_with_ai-generated_survey_papers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop DDoS Attacking the Research Community with AI-Generated Survey Papers
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 96d4087a3824b18f
 **Authors**: Jianghao Lin, Rong Shan, Jiachen Zhu, Yunjia Xi, Yong Yu, Weinan Zhang (Shanghai Jiao Tong University)
 **Code**: None  
 **Area**: LLM Safety
-**Keywords**: AI-generated surveys, survey paper DDoS attack, academic integrity, dynamic live surveys, paper quality detection, research culture
+**Keywords**: AI-generated surveys, survey paper DDoS attack, academic integrity, dynamic live surveys, paper quality detection, research culture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/stop_ddos_attacking_the_research_community_with_ai-generated_survey_papers/](https://en.papernotes.org/NeurIPS2025/llm_safety/stop_ddos_attacking_the_research_community_with_ai-generated_survey_papers/)  
 
 ## TL;DR
 

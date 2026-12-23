@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88520cbddb254810
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FEMv4lHJ2C](https://openreview.net/forum?id=FEMv4lHJ2C)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Adversarial Robustness / Preference Optimization  
-**Keywords**: Large Vision-Language Models, Adversarial Defense, Preference Optimization, DPO, CLIP Image Encoder
+**Keywords**: Large Vision-Language Models, Adversarial Defense, Preference Optimization, DPO, CLIP Image Encoder  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/](https://en.papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/)  
 
 ## TL;DR
 AdPO is the first to reformulate the adversarial training of Large Vision-Language Models (LVLMs) as a preference optimization problem. By ensuring the model "prefers" correct outputs on clean images and "rejects" misleading outputs on adversarial images, and by fine-tuning only the CLIP image encoder, the method transfers from small models to large ones. This significantly improves adversarial robustness with almost no degradation in clean performance.

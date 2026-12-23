@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cad5db04b81c6c87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/) for clean math rendering, diagrams, and cross-venue search.
+
 # RORem: Training a Robust Object Remover with Human-in-the-Loop
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.00740](https://arxiv.org/abs/2501.00740)  
 **Code**: [https://github.com/leeruibin/RORem](https://github.com/leeruibin/RORem)  
 **Area**: Image Generation  
-**Keywords**: Object Removal, Human-in-the-Loop, Semi-Supervised Learning, Image Inpainting, Diffusion Model Distillation
+**Keywords**: Object Removal, Human-in-the-Loop, Semi-Supervised Learning, Image Inpainting, Diffusion Model Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/](https://en.papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/)  
 
 ## TL;DR
 RORem proposes a "Human-in-the-Loop" semi-supervised data generation paradigm. It first generates removal results using an initial model, leverages human annotators to filter high-quality samples, and then trains a discriminator to automate subsequent filtering. This iteratively constructs a 200K+ high-quality paired object removal dataset, leading to a fine-tuned SDXL model that outperforms prior methods by 18%+ in success rate. After distillation, the model requires only 4 steps (<1 second) for generation.

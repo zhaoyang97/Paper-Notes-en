@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfab3206a9fe407a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less Diverse, Less Safe: The Indirect But Pervasive Risk of Test-Time Scaling in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.08592](https://arxiv.org/abs/2510.08592)  
 **Code**: None  
 **Area**: LLM Safety / Test-Time Scaling / Jailbreak Attacks  
-**Keywords**: TTS, Diversity Attack, Shannon Entropy, MCTS, Best-of-N
+**Keywords**: TTS, Diversity Attack, Shannon Entropy, MCTS, Best-of-N  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/](https://en.papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/)  
 
 ## TL;DR
 The paper reveals an overlooked failure mode of Test-Time Scaling (TTS): by suppressing the diversity of candidate responses, TTS becomes more susceptible to outputting unsafe content than direct adversarial prompting. It proposes RefDiv, a genetic algorithm driven by dual signals of Shannon entropy and reference guidance, which efficiently jailbreaks MCTS and Best-of-N across models, closed-source APIs, and guardrails.

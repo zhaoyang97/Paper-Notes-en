@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa846e8fc04358d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Almost Bayesian: Dynamics of SGD Through Singular Learning Theory
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fa846e8fc04358d5
 **Code**: No open-source code seen  
 **Area**: Learning Theory / SGD Dynamics  
 **Keywords**: SGD dynamics, Singular Learning Theory, local learning coefficient, fractional Fokker-Planck equation, Bayesian posterior  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/](https://en.papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/)  
 
 ## TL;DR
 This paper describes long-run SGD as diffusion in porous media on a singular loss landscape, characterizes the geometric complexity of reachable low-loss regions using the local learning coefficient, and derives that the steady-state distribution of SGD is approximately equal to a Bayesian posterior corrected by reachability temperature.

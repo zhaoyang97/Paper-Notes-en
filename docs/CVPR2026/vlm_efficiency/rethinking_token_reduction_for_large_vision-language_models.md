@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 881f452d55ea5b66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/rethinking_token_reduction_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/rethinking_token_reduction_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Token Reduction for Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Rethinking_Token_Reduction_for_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/MArSha1147/MetaCompress  
 **Area**: Model Compression / Multimodal VLM  
-**Keywords**: Visual token compression, Multi-round VQA, Learnable compression matrix, Inference acceleration, prompt-agnostic
+**Keywords**: Visual token compression, Multi-round VQA, Learnable compression matrix, Inference acceleration, prompt-agnostic  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/rethinking_token_reduction_for_large_vision-language_models/](https://en.papernotes.org/CVPR2026/vlm_efficiency/rethinking_token_reduction_for_large_vision-language_models/)  
 
 ## TL;DR
 Aiming at multi-round visual question answering (MT-VQA) scenarios, this paper unifies visual token pruning and merging into a "learnable compression mapping $P$" and trains a meta-generator, MetaCompress, which relies solely on images and adapts to arbitrary resolutions to produce $P$. At a 90% compression rate, it consistently outperforms heuristic methods like FastV and PruMerge, with inference efficiency approaching the fastest equidistant sampling baseline.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 744776da8ec1eefa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/transformed_low-rank_adaptation_via_tensor_decomposition_and_its_applications_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/transformed_low-rank_adaptation_via_tensor_decomposition_and_its_applications_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformed Low-rank Adaptation via Tensor Decomposition and Its Applications to Text-to-image Models
 
 **Conference**: ICCV 2025  
 **arXiv**: [2501.08727](https://arxiv.org/abs/2501.08727)  
 **Code**: [https://github.com/taozerui/tlora_diffusion](https://github.com/taozerui/tlora_diffusion)  
 **Area**: Image Generation  
-**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Tensor Decomposition, Text-to-Image, Subject-Driven Generation
+**Keywords**: Parameter-Efficient Fine-Tuning, LoRA, Tensor Decomposition, Text-to-Image, Subject-Driven Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/transformed_low-rank_adaptation_via_tensor_decomposition_and_its_applications_to/](https://en.papernotes.org/ICCV2025/image_generation/transformed_low-rank_adaptation_via_tensor_decomposition_and_its_applications_to/)  
 
 ## TL;DR
 

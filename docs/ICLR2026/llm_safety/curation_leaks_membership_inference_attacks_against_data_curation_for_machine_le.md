@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 29eacb5cdad8e35f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/curation_leaks_membership_inference_attacks_against_data_curation_for_machine_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/curation_leaks_membership_inference_attacks_against_data_curation_for_machine_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curation Leaks: Membership Inference Attacks against Data Curation for Machine Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 29eacb5cdad8e35f
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Data curation, membership inference attacks, TRAK, differential privacy, private machine learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/curation_leaks_membership_inference_attacks_against_data_curation_for_machine_le/](https://en.papernotes.org/ICLR2026/llm_safety/curation_leaks_membership_inference_attacks_against_data_curation_for_machine_le/)  
 
 ## TL;DR
 This paper reveals for the first time that even if a model is trained exclusively on "public data" and never directly sees private data, as long as private data is used to **guide data curation**, an attacker can successfully infer the membership of private samples across three stages: curation scores, curated subsets, and the final model. It also proposes a differentially private version of curation as an effective defense.

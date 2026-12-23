@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 151a125ed7fdb947
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Price of Freedom: Exploring Expressivity and Runtime Tradeoffs in Equivariant Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.13523](https://arxiv.org/abs/2506.13523)  
 **Code**: [https://github.com/atomicarchitects/PriceofFreedom](https://github.com/atomicarchitects/PriceofFreedom)  
 **Area**: Equivariant Neural Networks / Scientific Computing  
-**Keywords**: E(3)-equivariance, tensor product, expressivity, Gaunt tensor product, MACE, interatomic potentials
+**Keywords**: E(3)-equivariance, tensor product, expressivity, Gaunt tensor product, MACE, interatomic potentials  
+**Web**: [https://en.papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/](https://en.papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/)  
 
 ## TL;DR
 This paper systematically analyzes the tradeoffs between expressivity and runtime for various tensor product operations in $E(3)$-equivariant neural networks, reveals a significant gap between theoretical complexity and empirical performance, and proposes a simplified Gaunt tensor product implementation based on spherical grids, achieving a 30% speedup in MACE interatomic potential training.

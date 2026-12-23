@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 35460a2651fad15e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Quantifying Long-Range Interactions in Graph Machine Learning: A Large Graph Dataset and a Measurement
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 35460a2651fad15e
 **Code**: https://github.com/LeonResearch/City-Networks (Available)  
 **Area**: Graph Machine Learning / Graph Neural Networks / Datasets & Benchmarks  
 **Keywords**: Long-range dependence, Graph Neural Networks, Graph Transformer, Over-smoothing, Jacobian Influence  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/](https://en.papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/)  
 
 ## TL;DR
 This paper constructs City-Networks, a million-node scale, large-diameter transductive dataset based on the road networks of four real-world cities. It uses "local eccentricity" to label node classification tasks that naturally require long-range information. Building on this, it proposes a Jacobian-based "hop-wise influence" metric to directly quantify the distance of the neighbor information utilized by any GNN/GT. This replaces the traditional indirect argument of "global attention vs. local aggregation" performance gaps with a measurable, comparable, and theoretically grounded solution.

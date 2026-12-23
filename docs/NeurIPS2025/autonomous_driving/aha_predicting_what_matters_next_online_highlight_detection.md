@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 243b1a7a65791419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/aha_predicting_what_matters_next_online_highlight_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/aha_predicting_what_matters_next_online_highlight_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aha: Predicting What Matters Next — Online Highlight Detection Without Looking Ahead
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16421](https://arxiv.org/abs/2509.16421)  
 **Code**: [GitHub](https://github.com/aiden200/Aha-)  
 **Area**: Autonomous Driving / Video Understanding
-**Keywords**: Online Highlight Detection, Streaming Video, Autoregressive, Video-Language Model, Uncertainty Modeling
+**Keywords**: Online Highlight Detection, Streaming Video, Autoregressive, Video-Language Model, Uncertainty Modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/aha_predicting_what_matters_next_online_highlight_detection/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/aha_predicting_what_matters_next_online_highlight_detection/)  
 
 ## TL;DR
 Aha proposes the first autoregressive framework for Online Highlight Detection (OHD), featuring a decoupled multi-objective prediction head (relevance / informativeness / uncertainty) and a novel Dynamic SinkCache memory mechanism. Under strict causal constraints with no access to future frames, Aha surpasses prior offline methods on TVSum and Mr.Hisum benchmarks by +5.9% and +8.3% mAP, respectively.

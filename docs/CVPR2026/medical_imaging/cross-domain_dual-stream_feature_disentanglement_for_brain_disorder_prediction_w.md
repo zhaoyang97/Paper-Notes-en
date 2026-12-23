@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1a285661f359a540
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-domain Dual-stream Feature Disentanglement for Brain Disorder Prediction with Sparsely Labeled PET
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1a285661f359a540
 **Code**: Undisclosed  
 **Area**: Medical Imaging  
 **Keywords**: PET brain disease diagnosis, Cross-modal domain adaptation, Feature disentanglement, Semi-supervised learning, Brain region graph modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/](https://en.papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/)  
 
 ## TL;DR
 Addressing the scarcity of PET labels by transferring knowledge from label-rich MRI, this paper proposes the DSDA framework. It explicitly decouples "classification-relevant critical brain regions" from "classification-irrelevant non-critical regions" using a brain region importance map. It then applies **differential processing**: non-critical regions undergo topological weighted alignment to eliminate domain discrepancy, while critical regions undergo high-confidence feature fusion to preserve pathological discriminative information. The method achieves 86.6%/87.7%/88.9% accuracy on ADNI/AIBL/PPMI respectively, setting a new SOTA.

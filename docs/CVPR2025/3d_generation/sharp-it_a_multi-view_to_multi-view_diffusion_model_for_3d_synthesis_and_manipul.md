@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18901aa61d1ceccd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/sharp-it_a_multi-view_to_multi-view_diffusion_model_for_3d_synthesis_and_manipul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/sharp-it_a_multi-view_to_multi-view_diffusion_model_for_3d_synthesis_and_manipul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharp-It: A Multi-view to Multi-view Diffusion Model for 3D Synthesis and Manipulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02631](https://arxiv.org/abs/2412.02631)  
 **Code**: [Project Page](https://yiftachede.github.io/Sharp-It/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Enhancement, Multi-view Diffusion, Shap-E, Geometric Refinement, 3D Editing
+**Keywords**: 3D Enhancement, Multi-view Diffusion, Shap-E, Geometric Refinement, 3D Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/sharp-it_a_multi-view_to_multi-view_diffusion_model_for_3d_synthesis_and_manipul/](https://en.papernotes.org/CVPR2025/3d_generation/sharp-it_a_multi-view_to_multi-view_diffusion_model_for_3d_synthesis_and_manipul/)  
 
 ## TL;DR
 

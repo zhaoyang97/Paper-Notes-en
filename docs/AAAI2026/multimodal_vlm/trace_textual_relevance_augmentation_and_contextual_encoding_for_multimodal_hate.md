@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0af0aaadd6896697
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAMU: Context Augmentation for Meme Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.17902](https://arxiv.org/abs/2504.17902)  
 **Code**: To be released  
 **Area**: Multimodal VLM
-**Keywords**: Hateful meme detection, multimodal fusion, CLIP fine-tuning, visual grounding, caption generation
+**Keywords**: Hateful meme detection, multimodal fusion, CLIP fine-tuning, visual grounding, caption generation  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/](https://en.papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/)  
 
 ## TL;DR
 This paper proposes the CAMU framework, which achieves 0.807 accuracy and 0.806 F1 on the Hateful Memes dataset through visually grounded context caption generation, a novel caption scoring network, and parameter-efficient n-layer fine-tuning of the CLIP text encoder—matching the 55B-parameter SOTA while being substantially more efficient.

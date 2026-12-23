@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2157bcdf0e7ceea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/adalrs_lossguided_adaptive_learning_rate_search_for_efficien/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/adalrs_lossguided_adaptive_learning_rate_search_for_efficien/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaLRS: Loss-Guided Adaptive Learning Rate Search for Efficient Foundation Model Pretraining
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13274](https://arxiv.org/abs/2506.13274)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: learning rate search, online optimization, loss velocity, foundation model pretraining, cosine scheduler
+**Keywords**: learning rate search, online optimization, loss velocity, foundation model pretraining, cosine scheduler  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/adalrs_lossguided_adaptive_learning_rate_search_for_efficien/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/adalrs_lossguided_adaptive_learning_rate_search_for_efficien/)  
 
 ## TL;DR
 AdaLRS is proposed as a plug-and-play online learning rate search algorithm that adaptively adjusts the learning rate by monitoring the loss descent velocity, reducing the cost of learning rate hyperparameter search from multiple independent training runs to a single run, achieving approximately 50% savings in training cost.

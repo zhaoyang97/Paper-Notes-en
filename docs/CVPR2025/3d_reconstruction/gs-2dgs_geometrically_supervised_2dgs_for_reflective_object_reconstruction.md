@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f8217c8b7ee25418
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/gs-2dgs_geometrically_supervised_2dgs_for_reflective_object_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/gs-2dgs_geometrically_supervised_2dgs_for_reflective_object_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # GS-2DGS: Geometrically Supervised 2DGS for Reflective Object Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.13110](https://arxiv.org/abs/2506.13110)  
 **Code**: [GitHub](https://github.com/hirotong/GS2DGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 2D Gaussian Splatting, reflective object, PBR, deferred shading, foundation model, normal estimation
+**Keywords**: 2D Gaussian Splatting, reflective object, PBR, deferred shading, foundation model, normal estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/gs-2dgs_geometrically_supervised_2dgs_for_reflective_object_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/gs-2dgs_geometrically_supervised_2dgs_for_reflective_object_reconstruction/)  
 
 ## TL;DR
 

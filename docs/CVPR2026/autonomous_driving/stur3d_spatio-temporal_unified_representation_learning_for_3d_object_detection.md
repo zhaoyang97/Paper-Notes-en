@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51037c9fdcc0f261
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # STUR3D: Spatio-Temporal Unified Representation Learning for 3D Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_STUR3D_Spatio-Temporal_Unified_Representation_Learning_for_3D_Object_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/snowindog/STUR3D  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: surrounding-view 3D object detection, spatio-temporal alignment, 2D-to-3D, historical prior propagation, depth geometric encoding
+**Keywords**: surrounding-view 3D object detection, spatio-temporal alignment, 2D-to-3D, historical prior propagation, depth geometric encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/)  
 
 ## TL;DR
 STUR3D addresses the spatio-temporal inconsistency in camera-based surrounding-view 3D detection caused by over-reliance on current 2D clues and neglect of historical 3D information. It explicitly re-projects the 2D/3D detection results of the previous frame back to the current image plane as spatio-temporal priors, injects these priors into the 2D detection head using depth-aware geometric attention, and finally lifts the refined 2D bounding boxes to 3D queries using position embeddings with pseudo-depth, achieving state-of-the-art performance of 57.9% mAP / 64.6% NDS on the nuScenes test set.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1edc00790f1ae18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Higher Rank: Token-wise Input-Output Projections for Efficient Low-Rank Adaptation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23123](https://arxiv.org/abs/2510.23123)  
 **Code**: [https://github.com/Leopold1423/toplora-neurips25](https://github.com/Leopold1423/toplora-neurips25)  
 **Area**: Parameter-Efficient Fine-Tuning
-**Keywords**: LoRA, Low-Rank Adaptation, Token-wise Adaptation, Input-Output Projection, PEFT
+**Keywords**: LoRA, Low-Rank Adaptation, Token-wise Adaptation, Input-Output Projection, PEFT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/](https://en.papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/)  
 
 ## TL;DR
 TopLoRA analyzes the expressive capacity of LoRA from an input-output projection perspective, identifying that all tokens sharing a single projection matrix constitutes a critical bottleneck. It proposes dynamically adjusting LoRA weights via a learnable token-wise diagonal matrix $\Sigma_X$ (i.e., $\Delta W_X = B\Sigma_X A$), achieving fine-grained adaptation without increasing rank, and consistently outperforming LoRA by 2–3% across tasks.

@@ -13,6 +13,9 @@ tags:
   - "Thompson Sampling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCBSchemaGen: Reward-Guided LLM Code Synthesis for Printed Circuit Boards (PCB) Schematic Design with Structured Verification
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **Code**: [https://github.com/HZou9/PCBSchemaGen_v2](https://github.com/HZou9/PCBSchemaGen_v2)  
 **Area**: LLM (Other)  
 **Keywords**: PCB schematic generation, code synthesis, process reward model, knowledge graph, Thompson Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/](https://en.papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/)  
 
 ## TL;DR
 Addressing the absence of unit tests and golden references in PCB schematic design, PCBSchemaGen introduces a training-free inference-time framework that pairs a datasheet-induced knowledge graph with a deterministic 5-layer continuous-reward verifier and a Thompson Sampling arm-acquiring bandit, boosting the Pass@1 of an open-weight 31B model to 81.3% and zero-shot transferring across held-out commercial circuits.

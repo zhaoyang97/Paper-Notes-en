@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5565a0e983d019f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/temporally_consistent_object-centric_learning_by_contrasting_slots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/temporally_consistent_object-centric_learning_by_contrasting_slots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporally Consistent Object-Centric Learning by Contrasting Slots
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14295](https://arxiv.org/abs/2412.14295)  
 **Code**: [https://slotcontrast.github.io/](https://slotcontrast.github.io/)  
 **Area**: Video Understanding / Object-Centric Learning  
-**Keywords**: Object-Centric Representation, Temporal Consistency, Contrastive Learning, Slot Attention, Unsupervised Object Discovery
+**Keywords**: Object-Centric Representation, Temporal Consistency, Contrastive Learning, Slot Attention, Unsupervised Object Discovery  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/temporally_consistent_object-centric_learning_by_contrasting_slots/](https://en.papernotes.org/CVPR2025/video_understanding/temporally_consistent_object-centric_learning_by_contrasting_slots/)  
 
 ## TL;DR
 

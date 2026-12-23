@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2237922c0e156a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/) for clean math rendering, diagrams, and cross-venue search.
+
 # DG-PIC: Domain Generalized Point-In-Context Learning for Point Cloud Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08801](https://arxiv.org/abs/2407.08801)  
 **Code**: [https://github.com/Jinec98/DG-PIC](https://github.com/Jinec98/DG-PIC)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Understanding, Domain Generalization, In-Context Learning, Multi-Task Learning, Test-Time Adaptation
+**Keywords**: Point Cloud Understanding, Domain Generalization, In-Context Learning, Multi-Task Learning, Test-Time Adaptation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/](https://en.papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)  
 
 ## TL;DR
 

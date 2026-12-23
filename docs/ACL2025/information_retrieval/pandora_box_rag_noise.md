@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ce2f8f7742c96dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pandora's Box or Aladdin's Lamp: A Comprehensive Analysis Revealing the Role of RAG Noise in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.13533](https://arxiv.org/abs/2408.13533)  
 **Code**: [https://github.com/jinyangwu/NoiserBench](https://github.com/jinyangwu/NoiserBench)  
 **Area**: LLM Agent / RAG  
-**Keywords**: RAG, noise, retrieval-augmented generation, benchmark, beneficial noise
+**Keywords**: RAG, noise, retrieval-augmented generation, benchmark, beneficial noise  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/](https://en.papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/)  
 
 ## TL;DR
 This paper defines 7 noise types in RAG systems from a linguistic perspective and builds the NoiserBench comprehensive evaluation framework. Through large-scale experiments on 8 LLMs, it discovers that noise can be categorized into harmful noise (counterfactual, supportive, orthographic) and beneficial noise (semantic, datatype, illegal sentence). Remarkably, beneficial noise can improve model accuracy by $1\text{--}3\%$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 949dfe6227d2fb1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decouple Searching from Training: Scaling Data Mixing via Model Merging for Large Language Model Pre-training
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.00747](https://arxiv.org/abs/2602.00747)  
 **Code**: https://github.com/Lucius-lsr/DeMix  
 **Area**: Model Compression / LLM Pre-training / Model Merging  
-**Keywords**: Data Mixing, Model Merging, Pre-training, Proxy Model, Ratio Search
+**Keywords**: Data Mixing, Model Merging, Pre-training, Proxy Model, Ratio Search  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/](https://en.papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/)  
 
 ## TL;DR
 To identify optimal data mixing ratios in LLM pre-training without the prohibitive cost of proxy experiments, this paper proposes DeMix. The method involves training $N$ component models only once (each corresponding to a candidate subset). Subsequently, any candidate ratio $\{\alpha_i\}$ is treated as a "training-free" proxy through weighted merging $\sum_i \alpha_i \Theta_i$. LightGBM is employed for iterative regression on the simplex to select the optimal recipe. DeMix achieves superior downstream scores using approximately $6\times$ less compute than RegMix/CLIMB and provides the open-source 22T token DeMix Corpora.

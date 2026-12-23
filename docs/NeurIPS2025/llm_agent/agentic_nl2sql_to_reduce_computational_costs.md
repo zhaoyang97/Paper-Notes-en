@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af15edb2d7e70c36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/agentic_nl2sql_to_reduce_computational_costs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/agentic_nl2sql_to_reduce_computational_costs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic NL2SQL to Reduce Computational Costs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.14808](https://arxiv.org/abs/2510.14808)  
 **Code**: None  
 **Area**: Agent
-**Keywords**: NL2SQL, text-to-SQL, agentic reasoning, token reduction, datalake
+**Keywords**: NL2SQL, text-to-SQL, agentic reasoning, token reduction, datalake  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/agentic_nl2sql_to_reduce_computational_costs/](https://en.papernotes.org/NeurIPS2025/llm_agent/agentic_nl2sql_to_reduce_computational_costs/)  
 
 ## TL;DR
 This paper proposes Datalake Agent, an agentic NL2SQL system built on an interactive reasoning loop. Through a hierarchical information retrieval strategy (GetDBDescription → GetTables → GetColumns → DBQueryFinalSQL), the system enables LLMs to request database schema information on demand rather than receiving it all at once. In a setting with 319 tables, the approach reduces token usage by 87% and cost by 8×, while maintaining superior performance on complex queries.

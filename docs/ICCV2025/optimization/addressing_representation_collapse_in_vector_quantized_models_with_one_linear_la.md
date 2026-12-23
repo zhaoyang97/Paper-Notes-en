@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4553c89b91c93eb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/optimization/addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/optimization/addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Representation Collapse in Vector Quantized Models with One Linear Layer
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.02038](https://arxiv.org/abs/2411.02038)  
 **Code**: [https://github.com/youngsheen/SimVQ](https://github.com/youngsheen/SimVQ)  
 **Area**: Optimization
-**Keywords**: Vector Quantization, Representation Collapse, Codebook Utilization, Linear Transformation, Multimodal
+**Keywords**: Vector Quantization, Representation Collapse, Codebook Utilization, Linear Transformation, Multimodal  
+**Web**: [https://en.papernotes.org/ICCV2025/optimization/addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/](https://en.papernotes.org/ICCV2025/optimization/addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/)  
 
 ## TL;DR
 

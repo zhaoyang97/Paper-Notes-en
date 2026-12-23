@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5349afa6765fca4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ani3dhuman_photorealistic_3d_human_animation_with_self-guided_stochastic_samplin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ani3dhuman_photorealistic_3d_human_animation_with_self-guided_stochastic_samplin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ani3DHuman: Photorealistic 3D Human Animation with Self-guided Stochastic Sampling
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.19089](https://arxiv.org/abs/2602.19089)  
 **Code**: [qiisun/ani3dhuman](https://github.com/qiisun/ani3dhuman)  
 **Area**: Image Generation  
-**Keywords**: 3D Human Animation, Video Diffusion Prior, Stochastic Sampling, Non-rigid Motion, 3D Gaussian Splatting
+**Keywords**: 3D Human Animation, Video Diffusion Prior, Stochastic Sampling, Non-rigid Motion, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ani3dhuman_photorealistic_3d_human_animation_with_self-guided_stochastic_samplin/](https://en.papernotes.org/CVPR2026/image_generation/ani3dhuman_photorealistic_3d_human_animation_with_self-guided_stochastic_samplin/)  
 
 ## TL;DR
 

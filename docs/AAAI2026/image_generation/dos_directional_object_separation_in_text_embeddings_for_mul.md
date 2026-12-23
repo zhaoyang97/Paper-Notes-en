@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 279d5368b3fd4aba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOS: Directional Object Separation in Text Embeddings for Multi-Object Image Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.14376](https://arxiv.org/abs/2510.14376)  
 **Code**: [https://github.com/dongnami/DOS](https://github.com/dongnami/DOS)  
 **Area**: Image Generation
-**Keywords**: multi-object image generation, text embedding separation, object mixing, CLIP embeddings, directional separation
+**Keywords**: multi-object image generation, text embedding separation, object mixing, CLIP embeddings, directional separation  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/](https://en.papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/)  
 
 ## TL;DR
 This paper identifies four failure scenarios in multi-object generation (similar shapes/textures, dissimilar background biases, many objects), constructs directional separation vectors to modify three types of CLIP text embeddings (semantic token / EOT / pooled), achieves a 16–25% improvement in success rate and a 3–12% reduction in mixing rate on SDXL, with inference speed close to baseline (~4× faster than Attend-and-Excite).

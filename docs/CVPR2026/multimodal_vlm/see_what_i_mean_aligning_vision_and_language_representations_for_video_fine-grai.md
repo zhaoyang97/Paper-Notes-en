@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 024025a5714f23d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/see_what_i_mean_aligning_vision_and_language_representations_for_video_fine-grai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/see_what_i_mean_aligning_vision_and_language_representations_for_video_fine-grai/) for clean math rendering, diagrams, and cross-venue search.
+
 # See What I Mean: Aligning Vision and Language Representations for Video Fine-grained Object Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_See_What_I_Mean_Aligning_Vision_and_Language_Representations_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/HumanMLLM/SWIM  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Video fine-grained understanding, vision-language alignment, cross-attention supervision, referring understanding, MLLM
+**Keywords**: Video fine-grained understanding, vision-language alignment, cross-attention supervision, referring understanding, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/see_what_i_mean_aligning_vision_and_language_representations_for_video_fine-grai/](https://en.papernotes.org/CVPR2026/multimodal_vlm/see_what_i_mean_aligning_vision_and_language_representations_for_video_fine-grai/)  
 
 ## TL;DR
 SWIM is a training strategy that supervises the "object noun token → visual token" cross-attention in MLLMs using object masks during the training phase only. This enables the model to precisely locate user-specified objects from pure text prompts. At inference, it requires no visual prompts such as points, boxes, or masks, outperforming expert models that rely on visual prompts on video fine-grained understanding benchmarks.

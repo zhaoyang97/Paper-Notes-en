@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5912c07692eccc5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are They the Same? Exploring Visual Correspondence Shortcomings of Multimodal LLMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.04670](https://arxiv.org/abs/2501.04670)  
 **Code**: [https://zhouyiks.github.io/projects/CoLVA/](https://zhouyiks.github.io/projects/CoLVA/)  
 **Area**: Multimodal VLM
-**Keywords**: visual correspondence, multimodal large language models, contrastive learning, visual matching, benchmark
+**Keywords**: visual correspondence, multimodal large language models, contrastive learning, visual matching, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/](https://en.papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/)  
 
 ## TL;DR
 

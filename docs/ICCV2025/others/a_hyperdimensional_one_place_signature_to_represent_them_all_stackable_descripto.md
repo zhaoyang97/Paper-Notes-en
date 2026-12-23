@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 95f43de78d9cca8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/a_hyperdimensional_one_place_signature_to_represent_them_all_stackable_descripto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/a_hyperdimensional_one_place_signature_to_represent_them_all_stackable_descripto/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Hyperdimensional One Place Signature to Represent Them All: Stackable Descriptors For Visual Place Recognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.06153](https://arxiv.org/abs/2412.06153)  
 **Code**: [GitHub](https://github.com/CMalone-Jupiter/HOPS)  
 **Area**: Visual Localization & Place Recognition
-**Keywords**: Visual Place Recognition, Hyperdimensional Computing, Descriptor Fusion, Multi-Reference Traversal, Appearance Invariance
+**Keywords**: Visual Place Recognition, Hyperdimensional Computing, Descriptor Fusion, Multi-Reference Traversal, Appearance Invariance  
+**Web**: [https://en.papernotes.org/ICCV2025/others/a_hyperdimensional_one_place_signature_to_represent_them_all_stackable_descripto/](https://en.papernotes.org/ICCV2025/others/a_hyperdimensional_one_place_signature_to_represent_them_all_stackable_descripto/)  
 
 ## TL;DR
 This paper proposes HOPS (Hyperdimensional One Place Signatures), a framework leveraging hyperdimensional computing (HDC) to fuse multiple reference descriptors of the same place captured under varying environmental conditions into a unified representation, substantially improving the robustness and recall of Visual Place Recognition (VPR) without increasing computational or memory overhead.

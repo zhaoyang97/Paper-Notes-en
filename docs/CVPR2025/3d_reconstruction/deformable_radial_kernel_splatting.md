@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41537aba6362205b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/deformable_radial_kernel_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/deformable_radial_kernel_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deformable Radial Kernel Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11752](https://arxiv.org/abs/2412.11752)  
 **Code**: [https://yihua7.github.io/DRK-web/](https://yihua7.github.io/DRK-web/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Deformable Kernels, Novel View Synthesis, 3D Scene Representation, Rasterization
+**Keywords**: Gaussian Splatting, Deformable Kernels, Novel View Synthesis, 3D Scene Representation, Rasterization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/deformable_radial_kernel_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/deformable_radial_kernel_splatting/)  
 
 ## TL;DR
 

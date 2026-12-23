@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f2f67db29c7ded2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SG-LoRA: Semantic-guided LoRA Parameters Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SG-LoRA_Semantic-guided_LoRA_Parameters_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/keepgoingjkg/SG-LoRA  
 **Area**: Model Compression / LoRA Parameter Generation  
-**Keywords**: LoRA Generation, Parameter-Efficient Fine-Tuning, Zero-Shot Open-world, Conditional VAE, Semantic Guidance
+**Keywords**: LoRA Generation, Parameter-Efficient Fine-Tuning, Zero-Shot Open-world, Conditional VAE, Semantic Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/](https://en.papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/)  
 
 ## TL;DR
 SG-LoRA utilizes a textual task description as a "semantic bridge" to perform weighted aggregation of task semantics from a set of pre-trained expert LoRAs. It then directly samples and generates target LoRA parameters using a Conditional VAE (CVAE). This enables fine-tuning-free real-time model adaptation under conditions where **no target task data is available and the task space is open**, achieving or even surpassing the performance of task-specific fine-tuning (Oracle) in image-text retrieval.

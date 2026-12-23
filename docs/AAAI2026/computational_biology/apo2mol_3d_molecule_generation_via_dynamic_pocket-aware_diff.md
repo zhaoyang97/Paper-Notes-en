@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 740a0c801dc978b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # Apo2Mol: 3D Molecule Generation via Dynamic Pocket-Aware Diffusion Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14559v1](https://arxiv.org/abs/2511.14559v1)  
 **Code**: [https://github.com/AIDD-LiLab/Apo2Mol](https://github.com/AIDD-LiLab/Apo2Mol)  
 **Area**: AI for Science / Drug Design / Diffusion Models
-**Keywords**: Structure-based drug design, apo-holo conformational change, protein pocket dynamics, 3D molecule generation, SE(3) equivariance
+**Keywords**: Structure-based drug design, apo-holo conformational change, protein pocket dynamics, 3D molecule generation, SE(3) equivariance  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/](https://en.papernotes.org/AAAI2026/computational_biology/apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/)  
 
 ## TL;DR
 This paper proposes Apo2Mol, a diffusion-based all-atom framework that simultaneously generates 3D ligand molecules and corresponding holo (bound-state) pocket conformations from protein apo (unbound) conformations. Trained on 24K experimentally resolved apo-holo structure pairs, it achieves state-of-the-art performance in binding affinity (Vina min −7.86) and drug-likeness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60f51ec9ebbe073c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doubly Outlier-Robust Online Infinite Hidden Markov Model
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.14322](https://arxiv.org/abs/2604.14322)  
 **Code**: None  
 **Area**: Time Series / Bayesian Online Learning / Regime Switching  
-**Keywords**: Infinite Hidden Markov Model, Online Inference, Robust Bayes, Outliers, Posterior Influence Function
+**Keywords**: Infinite Hidden Markov Model, Online Inference, Robust Bayes, Outliers, Posterior Influence Function  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/](https://en.papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/)  
 
 ## TL;DR
 This paper proposes BR-iHMM, which combines "robust observation updates (WoLF)" with "batched state inference (degenerate sticky HDP prior)." It provides bounded Posterior Influence Functions (PIFs) in both the observation and state spaces for online infinite Hidden Markov Models. On streaming data containing outliers—including financial order books, electricity loads, and synthetic regressions—it reduces one-step-ahead prediction RMSE by up to 67%.

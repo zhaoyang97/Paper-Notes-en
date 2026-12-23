@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e8d2d3699e30b10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/evaluating_llms_for_police_decision-making_a_framework_based_on_police_action_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/evaluating_llms_for_police_decision-making_a_framework_based_on_police_action_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating LLMs for Police Decision-Making: A Framework Based on Police Action Scenarios
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.03553](https://arxiv.org/abs/2601.03553)  
 **Code**: [https://github.com/Heedou/PASFramework](https://github.com/Heedou/PASFramework)  
 **Area**: Recommender Systems
-**Keywords**: LLM Evaluation, Police Decision-Making, Domain-Specific Evaluation, Scenario-Based Evaluation, LLM-as-Judge
+**Keywords**: LLM Evaluation, Police Decision-Making, Domain-Specific Evaluation, Scenario-Based Evaluation, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/evaluating_llms_for_police_decision-making_a_framework_based_on_police_action_sc/](https://en.papernotes.org/AAAI2026/recommender/evaluating_llms_for_police_decision-making_a_framework_based_on_police_action_sc/)  
 
 ## TL;DR
 This paper proposes PAS (Police Action Scenarios), an LLM evaluation framework for policing contexts. The framework comprises five stages: scenario definition, reference answer construction, LLM response generation, core metric extraction, and performance interpretation. An evaluation dataset is constructed from 8,000+ official Korean police documents. The study finds that commercial LLMs (GPT-4, Gemini, Claude) perform significantly below reference answers on policing tasks, particularly in factual accuracy and logical correctness.

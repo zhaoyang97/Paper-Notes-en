@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7db44f2485ec78fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/) for clean math rendering, diagrams, and cross-venue search.
+
 # APL: Anchor-based Prompt Learning for One-stage Weakly Supervised Referring Expression Comprehension
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/Yaxin9Luo/APL](https://github.com/Yaxin9Luo/APL)  
 **Area**: LLM/NLP  
-**Keywords**: Weakly Supervised Referring Expression Comprehension, Prompt Learning, Anchor Features, Vision-Language Alignment, One-stage Detection
+**Keywords**: Weakly Supervised Referring Expression Comprehension, Prompt Learning, Anchor Features, Vision-Language Alignment, One-stage Detection  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/](https://en.papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/)  
 
 ## TL;DR
 

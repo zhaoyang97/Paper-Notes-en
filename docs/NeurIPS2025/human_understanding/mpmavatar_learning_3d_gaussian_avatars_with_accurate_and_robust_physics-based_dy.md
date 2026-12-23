@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59b154e4935d6fc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPMAvatar: Learning 3D Gaussian Avatars with Accurate and Robust Physics-Based Dynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.01619](https://arxiv.org/abs/2510.01619)  
 **Code**: [https://KAISTChangmin.github.io/MPMAvatar/](https://KAISTChangmin.github.io/MPMAvatar/)  
 **Area**: Human Understanding  
-**Keywords**: 3D human avatar, physics-based simulation, MPM, 3D Gaussian Splatting, garment dynamics
+**Keywords**: 3D human avatar, physics-based simulation, MPM, 3D Gaussian Splatting, garment dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/](https://en.papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/)  
 
 ## TL;DR
 MPMAvatar integrates a Material Point Method (MPM) physics simulator with 3D Gaussian Splatting rendering. Through an anisotropic constitutive model and a novel collision handling algorithm for mesh-based colliders, it achieves accurate and robust physical animation of loose garments. On ActorsHQ and 4D-DRESS, it outperforms PhysAvatar across both geometry and appearance metrics, achieving a 100% simulation success rate vs. 37.6%, with a per-frame simulation time of only 1.1 seconds.

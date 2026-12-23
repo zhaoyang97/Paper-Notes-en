@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05609482aed2f594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/incorporating_self-rewriting_into_large_language_model_reasoning_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/incorporating_self-rewriting_into_large_language_model_reasoning_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16331](https://arxiv.org/abs/2511.16331)  
 **Code**: N/A  
 **Area**: LLM Reasoning
-**Keywords**: Reasoning quality improvement, self-rewriting, GRPO, reasoning length control, over-thinking
+**Keywords**: Reasoning quality improvement, self-rewriting, GRPO, reasoning length control, over-thinking  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/incorporating_self-rewriting_into_large_language_model_reasoning_reinforcement/](https://en.papernotes.org/AAAI2026/llm_reasoning/incorporating_self-rewriting_into_large_language_model_reasoning_reinforcement/)  
 
 ## TL;DR
 This paper proposes a Self-Rewriting framework that enables large reasoning models (LRMs) to rewrite their own reasoning traces for "easy" samples (queries where all responses are correct) during RL training and learn from the rewritten versions. With only ~10% additional training overhead, the approach reduces reasoning length by 46% while maintaining accuracy, improves internal reasoning quality (LLM-as-Judge) by 7.2 points, and effectively mitigates issues such as over-thinking and redundant thinking.

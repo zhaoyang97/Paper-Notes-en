@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c676c441cb276a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aggregating Diverse Cue Experts for AI-Generated Image Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08790v1](https://arxiv.org/abs/2601.08790v1)  
 **Code**: None  
 **Area**: Image Forensics / AI-Generated Image Detection
-**Keywords**: AI-generated image detection, multi-cue fusion, chromaticity inconsistency, mixture of experts, CLIP fine-tuning
+**Keywords**: AI-generated image detection, multi-cue fusion, chromaticity inconsistency, mixture of experts, CLIP fine-tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/](https://en.papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/)  
 
 ## TL;DR
 This paper proposes the Multi-Cue Aggregation Network (MCAN), which unifies three complementary cues — raw image, high-frequency representation, and a newly introduced Chromaticity Inconsistency (CI) — through a Mixture-of-Encoder Adapter (MoEA), enabling robust AI-generated image detection that generalizes across diverse generative models.

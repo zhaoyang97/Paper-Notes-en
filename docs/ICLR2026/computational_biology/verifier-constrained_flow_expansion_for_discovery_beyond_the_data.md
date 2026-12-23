@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edcfff412b104ec1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verifier-Constrained Flow Expansion for Discovery Beyond the Data
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.15984](https://arxiv.org/abs/2602.15984)  
 **Code**: None  
 **Area**: Computational Biology  
-**Keywords**: Flow Expansion, Verifier Constraint, Entropy Maximization, Mirror Descent, Molecular Design
+**Keywords**: Flow Expansion, Verifier Constraint, Entropy Maximization, Mirror Descent, Molecular Design  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/](https://en.papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/)  
 
 ## TL;DR
 Proposed Flow Expander (FE), which expands the coverage of pre-trained flow models in probability space via verifier-constrained entropy maximization. It generates design samples that transcend the training data distribution while maintaining validity, increasing diversity in molecular conformation design while preserving chemical validity.

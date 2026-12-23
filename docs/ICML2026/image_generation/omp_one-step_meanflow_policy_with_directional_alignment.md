@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e10dfc65e6a9bc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMP: One-step Meanflow Policy with Directional Alignment
 
 **Conference**: ICML2026  
 **arXiv**: [2512.19347](https://arxiv.org/abs/2512.19347)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI / Generative Policy  
-**Keywords**: MeanFlow, One-step Policy, Directional Alignment, JVP Finite Difference, Robotic Manipulation
+**Keywords**: MeanFlow, One-step Policy, Directional Alignment, JVP Finite Difference, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/](https://en.papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/)  
 
 ## TL;DR
 This paper addresses three theoretical "pathologies" exposed when applying the MeanFlow paradigm directly to robotic manipulation (spectral bias, gradient starvation in low-speed zones, and nested JVP memory explosion). It proposes OMP: a cosine-style directional alignment loss is used to "lock" the predicted mean velocity direction to the ground truth, and a Finite Difference DDE is utilized to approximate the Jacobian-Vector Product (JVP), decoupling forward and backward passes. This allows the one-step (NFE=1) generative policy to achieve a 6.8ms latency while outperforming MP1 by an average of 3.4% on Adroit/Meta-World and by 10.6% on Meta-World "Very Hard" tasks.

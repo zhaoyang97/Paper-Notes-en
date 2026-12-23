@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1a604bcb6cfc5f10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inverse Reinforcement Learning with Dynamic Reward Scaling for LLM Alignment
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1a604bcb6cfc5f10
 **Code**: To be confirmed  
 **Area**: LLM Alignment / Safety Alignment  
 **Keywords**: Inverse Reinforcement Learning, Dynamic Reward Scaling, GRPO, Safety Alignment, Shadow Reward Model, Long-tail Threats  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/](https://en.papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/)  
 
 ## TL;DR
 DR-IRL utilizes Inverse Reinforcement Learning (IRL) to train category-specific shadow reward models from "balanced safety demonstration data." It then scales the advantage function in GRPO with a dynamic coefficient determined by both "data difficulty" and "model responsiveness." This concentrates optimization efforts on long-tail, high-difficulty harmful samples, significantly enhancing safety alignment without sacrificing (and even improving) general capabilities.

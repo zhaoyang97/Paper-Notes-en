@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4266bc44682fafb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revitalizing Canonical Pre-Alignment for Irregular Multivariate Time Series Forecasting
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01971](https://arxiv.org/abs/2508.01971)  
 **Code**: [github.com/zhouziyu02/KAFNet](https://github.com/zhouziyu02/KAFNet)  
 **Area**: Time Series
-**Keywords**: Irregular Multivariate Time Series, Canonical Pre-Alignment, Temporal Kernel Aggregation, Frequency-domain Linear Attention, Efficient Forecasting
+**Keywords**: Irregular Multivariate Time Series, Canonical Pre-Alignment, Temporal Kernel Aggregation, Frequency-domain Linear Attention, Efficient Forecasting  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/](https://en.papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/)  
 
 ## TL;DR
 

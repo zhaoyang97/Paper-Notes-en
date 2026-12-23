@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c907ae17ed5e3397
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Precise, Fast, and Low-cost Concept Erasure in Value Space: Orthogonal Complement Matters
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06143](https://arxiv.org/abs/2412.06143)  
 **Code**: [GitHub](https://github.com/WYuan1001/AdaVD)  
 **Area**: Image Generation  
-**Keywords**: Concept Erasure, Diffusion Model Safety, Orthogonal Complement Space, Training-Free Method, Prior Preservation
+**Keywords**: Concept Erasure, Diffusion Model Safety, Orthogonal Complement Space, Training-Free Method, Prior Preservation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/](https://en.papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/)  
 
 ## TL;DR
 

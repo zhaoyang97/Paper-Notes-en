@@ -14,13 +14,17 @@ content_hash: 488c5aacac09e4f1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Normal-Form Correlation in Markov Games
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.03621](https://arxiv.org/abs/2610.03621)  
 **OpenReview**: [https://openreview.net/forum?id=Vt5LnRPZlE](https://openreview.net/forum?id=Vt5LnRPZlE)  
 **Area**: Reinforcement Learning  
-**Keywords**: Markov games, normal-form correlated equilibrium, constant-expectation correlated equilibrium, backward induction, PPAD-completeness
+**Keywords**: Markov games, normal-form correlated equilibrium, constant-expectation correlated equilibrium, backward induction, PPAD-completeness  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/](https://en.papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/)  
 
 ## TL;DR
 This paper gives the first fully polynomial-time approximation scheme (FPTAS) for computing an $\epsilon$-normal-form correlated equilibrium (NFCE) in finite-horizon Markov games with a fixed number of players $n$, running in time $S(AH/\epsilon)^{O(n)}\mathsf{poly}(L)$, and complements it with $\mathsf{PPAD}$-hardness results under state-independent recommendations for many-player games or exponentially small precision.

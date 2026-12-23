@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9316ad6e06adda91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/) for clean math rendering, diagrams, and cross-venue search.
+
 # ANTIC: Adaptive Neural Temporal In-situ Compressor
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 9316ad6e06adda91
 **Code**: https://github.com/AndreiB137/ANTIC  
 **Area**: Scientific Computing / Neural Compression / Neural Fields  
 **Keywords**: Online Compression, Neural Fields, Continual Fine-tuning, LoRA, PDE Simulation  
+**Web**: [https://en.papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/](https://en.papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/)  
 
 ## TL;DR
 To compress PB-EB scale PDE simulation data "on-the-fly," this paper proposes ANTIC: it utilizes a physics-aware temporal selector to retain only physically significant snapshots, and employs neural fields with LoRA continual fine-tuning to encode residuals between adjacent snapshots. It achieves $435\times$ compression on 2D Kolmogorov flows and $6807\times$ spatio-temporal joint compression on a 4.2 TiB 3D binary black hole merger simulation.

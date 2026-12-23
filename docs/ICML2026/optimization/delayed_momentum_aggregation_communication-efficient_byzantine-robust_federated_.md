@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33dc3aff6a879d97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Delayed Momentum Aggregation: Communication-efficient Byzantine-robust Federated Learning with Partial Participation
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.02970](https://arxiv.org/abs/2509.02970)  
 **Code**: Not yet public  
 **Area**: Optimization / Federated Learning  
-**Keywords**: Federated Learning, Byzantine Robustness, Partial Participation, Delayed Momentum, Robust Aggregation
+**Keywords**: Federated Learning, Byzantine Robustness, Partial Participation, Delayed Momentum, Robust Aggregation  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/](https://en.papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/)  
 
 ## TL;DR
 Addressing the pain point where "Byzantine clients temporarily form a majority in sampled clients" collapses existing robust aggregators under partial participation, this paper proposes the Delayed Momentum Aggregation principle. The server feeds the current round's new momentum along with the most recent cached momentum from unsampled clients into the robust aggregator, effectively maintaining the global Byzantine ratio $\delta < 1/2$ in every aggregation round. Based on this, the DeMoA optimizer is designed, which achieves stable ResNet-18/CIFAR-10 training even under extreme settings of $p=0.1$ and $\delta=0.2$.

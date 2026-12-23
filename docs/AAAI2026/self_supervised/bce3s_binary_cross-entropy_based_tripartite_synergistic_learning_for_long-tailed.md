@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23dd78a45fa9e9b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/) for clean math rendering, diagrams, and cross-venue search.
+
 # BCE3S: Binary Cross-Entropy Based Tripartite Synergistic Learning for Long-tailed Recognition
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.14097](https://arxiv.org/abs/2511.14097)  
 **Code**: [https://github.com/wakinghours-github/BCE3S](https://github.com/wakinghours-github/BCE3S)  
 **Area**: Self-supervised Learning / Long-tailed Recognition  
-**Keywords**: Long-tailed recognition, binary cross-entropy, contrastive learning, classifier uniformity, neural collapse
+**Keywords**: Long-tailed recognition, binary cross-entropy, contrastive learning, classifier uniformity, neural collapse  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/](https://en.papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/)  
 
 ## TL;DR
 BCE3S is proposed, a binary cross-entropy (BCE)-based tripartite synergistic learning framework that integrates BCE-based joint learning, BCE-based contrastive learning, and BCE-based classifier uniformity learning. By decoupling per-class logits via Sigmoid, it suppresses the imbalance effects inherent to long-tailed distributions, achieving state-of-the-art performance on CIFAR10/100-LT, ImageNet-LT, and iNaturalist2018.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 095a1cf19b963e0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/cords_-_continuous_representations_of_discrete_structures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/cords_-_continuous_representations_of_discrete_structures/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORDS - Continuous Representations of Discrete Structures
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RObkOKADBU](https://openreview.net/forum?id=RObkOKADBU)  
 **Code**: To be confirmed  
 **Area**: Representation Learning / Generative Models / Set Prediction  
-**Keywords**: Variable Cardinality, Continuous Fields, Invertible Representations, Kernel Superposition, Molecule Generation
+**Keywords**: Variable Cardinality, Continuous Fields, Invertible Representations, Kernel Superposition, Molecule Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/cords_-_continuous_representations_of_discrete_structures/](https://en.papernotes.org/ICLR2026/graph_learning/cords_-_continuous_representations_of_discrete_structures/)  
 
 ## TL;DR
 The task of "predicting a set of objects with unknown cardinality" is reformulated as inference over continuous fields. CORDS employs an **invertible** mapping to encode discrete object sets into a density field (encoding position and count) and a feature field (carrying attributes). The model learns entirely within the field space and performs precise decoding back to discrete sets when necessary. This allows handling variable cardinality in tasks such as molecule generation, object detection, and simulation inference without the need for padding or specialized counting heads.

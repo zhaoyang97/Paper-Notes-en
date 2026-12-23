@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4551b9aea2125b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/) for clean math rendering, diagrams, and cross-venue search.
+
 # LH-Deception: Simulating and Understanding LLM Deceptive Behaviors in Long-Horizon Interactions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03999](https://arxiv.org/abs/2510.03999)  
 **Code**: [github](https://github.com/deeplearning-wisc/LongHorizonDeception)  
 **Area**: LLM Agent  
-**Keywords**: LLM deception, long-horizon interaction, multi-agent simulation, trust erosion, deception chain
+**Keywords**: LLM deception, long-horizon interaction, multi-agent simulation, trust erosion, deception chain  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/](https://en.papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/)  
 
 ## TL;DR
 

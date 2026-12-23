@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58f712fae9d0a192
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CardiacNet: Learning to Reconstruct Abnormalities for Cardiac Disease Assessment from Echocardiogram Videos
 
 **Conference**: ECCV2024  
 **arXiv**: [2410.20769](https://arxiv.org/abs/2410.20769)  
 **Code**: [xmed-lab/CardiacNet](https://github.com/xmed-lab/CardiacNet)  
 **Area**: Medical Image  
-**Keywords**: echocardiogram, cardiac disease assessment, video reconstruction, vector quantization, optimal transport
+**Keywords**: echocardiogram, cardiac disease assessment, video reconstruction, vector quantization, optimal transport  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/](https://en.papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/)  
 
 ## TL;DR
 

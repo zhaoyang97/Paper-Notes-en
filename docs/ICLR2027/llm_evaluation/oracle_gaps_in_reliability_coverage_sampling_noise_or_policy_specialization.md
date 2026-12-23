@@ -14,6 +14,9 @@ content_hash: 1d5ae66393efac9a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Oracle Gaps in Reliability Coverage: Sampling Noise or Policy Specialization?
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=CX1Xxj5mJ8](https://openreview.net/forum?id=CX1Xxj5mJ8)  
 **Code**: [https://github.com/KurbanIntelligenceLab/oracle-gaps](https://github.com/KurbanIntelligenceLab/oracle-gaps)  
 **Area**: LLM Evaluation  
-**Keywords**: reliability coverage, oracle gaps, model routing, stochastic evaluation, vision-language models
+**Keywords**: reliability coverage, oracle gaps, model routing, stochastic evaluation, vision-language models  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/](https://en.papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/)  
 
 ## TL;DR
 This paper introduces two redistribution-based null tests over cached rollouts alongside exact routing and mixing coverage bounds, demonstrating that large apparent oracle gaps in lightly post-trained vision-language model pools are largely artifacts of finite-sample winner's curse, while real specialization under stronger cross-dataset training yields router gains only at high reliability thresholds where specialists genuinely separate.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 969ed659b102b52b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAC-Opt: Semantic Anchors for Iterative Correction in Optimization Modeling
 
 **Conference**: ICML2026  
 **arXiv**: [2510.05115](https://arxiv.org/abs/2510.05115)  
 **Code**: https://github.com/Forrest-Stone/SAC-Opt  
 **Area**: Code Intelligence / LLM Optimization Modeling / Self-consistent Correction  
-**Keywords**: Optimization Modeling, Semantic Anchors, Back-correction, Solver Code Generation, LLM Agent
+**Keywords**: Optimization Modeling, Semantic Anchors, Back-correction, Solver Code Generation, LLM Agent  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/](https://en.papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/)  
 
 ## TL;DR
 SAC-Opt "back-translates" LLM-generated optimization solver code into structured semantic anchors (constraints and objectives), compares them item-by-item with the original problem description's anchors, and iteratively rewrites only the inconsistent parts. It achieves an average performance gain of 7.7% across 7 public datasets and 21.9% on ComplexLP.

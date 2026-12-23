@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 832027664ddfce5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPICE: Submodular Penalized Information–Conflict Selection for Efficient Large Language Model Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9rCRy58TPF](https://openreview.net/forum?id=9rCRy58TPF)  
 **Code**: Yes (Marked as code in paper, link placeholder to be updated)  
 **Area**: LLM Training Data Selection / Instruction Tuning / Submodular Optimization  
-**Keywords**: Data selection, Fisher Information, Submodularity, Gradient conflict, Instruction tuning
+**Keywords**: Data selection, Fisher Information, Submodularity, Gradient conflict, Instruction tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/](https://en.papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/)  
 
 ## TL;DR
 SPICE identifies **gradient conflict between samples** as the primary culprit for why "greedy data selection based on Fisher information" collapses faster in practice than in theory. By using an $\varepsilon$-decomposition to quantify the "degree of deviation from ideal submodularity" into conflict statistics, a conflict-aware greedy selector is proposed: "Information Gain − Conflict Penalty." On LLaMA2-7B / Qwen2-7B, using only 10% of the data and 20 GPU-hours, it matches or exceeds full fine-tuning and 6 baselines across 8 benchmarks.

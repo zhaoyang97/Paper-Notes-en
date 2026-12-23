@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7b07fe42376633a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParallelBench: Understanding the Trade-offs of Parallel Decoding in Diffusion LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OsZr5T7Cd0](https://openreview.net/forum?id=OsZr5T7Cd0)  
 **Code**: https://github.com/furiosa-ai/ParallelBench  
 **Area**: LLM Evaluation / Diffusion Language Models / Parallel Decoding  
-**Keywords**: diffusion LLM, parallel decoding, conditional independence assumption, speed-quality trade-off, benchmark
+**Keywords**: diffusion LLM, parallel decoding, conditional independence assumption, speed-quality trade-off, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/](https://en.papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/)  
 
 ## TL;DR
 This paper utilizes information-theoretic analysis combined with analytically solvable synthetic list tasks to quantify and reveal the inevitable quality loss in Diffusion Language Models (dLLMs) caused by the "conditional independence assumption" during parallel decoding. Based on these insights, the authors construct ParallelBench—the first diagnostic benchmark (17 tasks in 3 categories) specifically designed to measure the speed-quality trade-off in parallel decoding. The study demonstrates that existing dLLMs suffer severe performance drops on tasks that are trivial for humans and Autoregressive (AR) models once parallelism increases, and current decoding strategies fail to adaptively adjust parallelism based on task difficulty.

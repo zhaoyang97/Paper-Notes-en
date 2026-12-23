@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: aa944f54cb40bb27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # X2Edit: Revisiting Arbitrary-Instruction Image Editing through Self-Constructed Data and Task-Aware Representation Learning
 
 **Conference**: AAAI2026
 **arXiv**: [2508.07607](https://arxiv.org/abs/2508.07607)  
 **Code**: [GitHub](https://github.com/OPPO-Mente-Lab/X2Edit)  
 **Area**: Image Generation
-**Keywords**: image editing, MoE-LoRA, contrastive learning, dataset construction, FLUX, task-aware
+**Keywords**: image editing, MoE-LoRA, contrastive learning, dataset construction, FLUX, task-aware  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/](https://en.papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/)  
 
 ## TL;DR
 A 3.7M high-quality editing dataset covering 14 task categories is constructed, and a lightweight (0.9B parameter) plug-and-play editing module based on Task-Aware MoE-LoRA and Contrastive Learning is proposed, achieving performance comparable to 12B fully fine-tuned models.

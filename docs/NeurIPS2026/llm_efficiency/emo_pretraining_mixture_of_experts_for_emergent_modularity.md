@@ -13,6 +13,9 @@ tags:
   - "Emergent Specialization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emo: Pretraining Mixture of Experts for Emergent Modularity
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=YavQQZ3cUM](https://openreview.net/forum?id=YavQQZ3cUM)  
 **Code**: [https://github.com/allenai/EMO](https://github.com/allenai/EMO)  
 **Area**: LLM Efficiency  
-**Keywords**: Mixture-of-Experts, Modular Architecture, Document-Level Routing Constraint, Memory-Constrained Inference, Emergent Specialization
+**Keywords**: Mixture-of-Experts, Modular Architecture, Document-Level Routing Constraint, Memory-Constrained Inference, Emergent Specialization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/)  
 
 ## TL;DR
 Emo introduces a self-supervised MoE pretraining objective that constrains tokens within a document to route through a shared expert pool without requiring human-labeled domains, enabling coherent semantic modularity to emerge such that retaining only 12.5%–25% of experts incurs virtually no performance loss for domain-specific deployment.

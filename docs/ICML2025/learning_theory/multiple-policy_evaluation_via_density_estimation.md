@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dc15ce0fd742e19f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/multiple-policy_evaluation_via_density_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/multiple-policy_evaluation_via_density_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiple-Policy Evaluation via Density Estimation
 
 **Conference**: ICML 2025  
 **arXiv**: [2404.00195](https://arxiv.org/abs/2404.00195)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: multiple-policy evaluation, density estimation, importance sampling, coarse estimation, sample complexity
+**Keywords**: multiple-policy evaluation, density estimation, importance sampling, coarse estimation, sample complexity  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/multiple-policy_evaluation_via_density_estimation/](https://en.papernotes.org/ICML2025/learning_theory/multiple-policy_evaluation_via_density_estimation/)  
 
 ## TL;DR
 

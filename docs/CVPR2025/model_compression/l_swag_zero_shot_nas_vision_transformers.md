@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86680e1b9833da7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/l_swag_zero_shot_nas_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/l_swag_zero_shot_nas_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # L-SWAG: Layer-Sample Wise Activation with Gradients for Zero-Shot NAS on Vision Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.07300](https://arxiv.org/abs/2505.07300)  
 **Code**: None  
 **Area**: Model Compression / Neural Architecture Search  
-**Keywords**: Zero-Shot NAS, Zero-Cost Proxy, Vision Transformer, Gradient Statistics, Architecture Search
+**Keywords**: Zero-Shot NAS, Zero-Cost Proxy, Vision Transformer, Gradient Statistics, Architecture Search  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/l_swag_zero_shot_nas_vision_transformers/](https://en.papernotes.org/CVPR2025/model_compression/l_swag_zero_shot_nas_vision_transformers/)  
 
 ## TL;DR
 

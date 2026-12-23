@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3890936fe6846862
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Paparazzo: Active Mapping of Moving 3D Objects
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Allegro_Paparazzo_Active_Mapping_of_Moving_3D_Objects_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://davidea97.github.io/paparazzo-page/)  
 **Area**: Robotics  
-**Keywords**: Active Mapping, Moving Object Reconstruction, Extended Kalman Filter, Fisher Information, Gaussian Splatting
+**Keywords**: Active Mapping, Moving Object Reconstruction, Extended Kalman Filter, Fisher Information, Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/](https://en.papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/)  
 
 ## TL;DR
 Paparazzo introduces the novel task of "active reconstruction of moving objects" and proposes a training-free dual-mode framework. It utilizes an Extended Kalman Filter (EKF) to predict the trajectory of non-cooperative moving targets and selects optimal observation viewpoints using FisherRF information gain. By balancing "high information but unreachable" views with "lower information but synchronizable" ones, it achieves more complete and efficient 3D reconstruction compared to passive or random baselines.

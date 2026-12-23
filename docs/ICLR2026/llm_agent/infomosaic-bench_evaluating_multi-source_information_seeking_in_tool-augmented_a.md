@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cb13df951f6ad971
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoMosaic-Bench: Evaluating Multi-Source Information Seeking in Tool-Augmented Agents
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/DorothyDUUU/Info-Mosaic](https://github.com/DorothyDUUU/Info-Mosaic)  
 **Area**: LLM Agent / Tool Augmentation / Information Retrieval Benchmark  
 **Keywords**: Multi-source information retrieval, MCP tools, Tool-augmented Agent, Benchmark, Agentic data synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/](https://en.papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/)  
 
 ## TL;DR
 InfoMosaic-Bench is the first benchmark specifically designed to evaluate the capability of tool-augmented Agents in "cross-multi-source information retrieval." Using the InfoMosaic-Flow pipeline with an organizer–worker architecture, it synthesized 621 tasks that must be solved by simultaneously calling general web searches and domain-specific MCP tools. The results reveal that even the most powerful GPT-5 achieves only 38.2% accuracy, gains from domain tools are unstable, and 22.4% of failures stem from basic tool misuse.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4df96d6e99f69428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/coret_improved_retriever_for_code_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/coret_improved_retriever_for_code_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRet: Improved Retriever for Code Editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24715](https://arxiv.org/abs/2505.24715)  
 **Code**: None  
 **Area**: Code Retrieval / Code Edit Retrieval  
-**Keywords**: Code Retrieval, Code Editing, Call Graph, Repository-level, SWE-bench
+**Keywords**: Code Retrieval, Code Editing, Call Graph, Repository-level, SWE-bench  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/coret_improved_retriever_for_code_editing/](https://en.papernotes.org/ACL2025/code_intelligence/coret_improved_retriever_for_code_editing/)  
 
 ## TL;DR
 

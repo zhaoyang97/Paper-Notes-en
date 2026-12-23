@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 051c432c7d9312a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Black-Box Domain Adaptation for Object Detection with Retention-Driven Knowledge Compression
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 051c432c7d9312a8
 **Code**: None (Not provided in the paper)  
 **Area**: Object Detection / Domain Adaptation  
 **Keywords**: Black-Box Domain Adaptation, Object Detection, Lifelong Learning, Mean-Teacher, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/](https://en.papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/)  
 
 ## TL;DR
 Under the strictest privacy constraints where only a cloud-based black-box API is accessible (no source data or source model weights), this paper proposes RDKC for cross-domain object detection. Inspired by the "active forgetting + selective consolidation" mechanisms in lifelong learning, RDKC utilizes Memory Retention (MR) to partition candidate boxes by reliability and redistribute prediction scores for noise resistance, and Scene Compression (SC) to guide fine-grained localization through near-far contrastive weighting. RDKC consistently outperforms previous BBDA SOTA methods across four cross-domain benchmarks (e.g., +4.2 mAP gain over DINE on Cityscapes→Foggy).

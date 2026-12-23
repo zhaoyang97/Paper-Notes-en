@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0687fe6c0cb61ef3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/driving_on_registers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/driving_on_registers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Driving on Registers (DrivoR)
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0687fe6c0cb61ef3
 **Code**: Yes (Code and checkpoints released on project page)  
 **Area**: Autonomous Driving  
 **Keywords**: End-to-End Driving, Register Token Compression, Trajectory Scoring, ViT Backbone, Tunable Behavior  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/driving_on_registers/](https://en.papernotes.org/CVPR2026/autonomous_driving/driving_on_registers/)  
 
 ## TL;DR
 DrivoR utilizes a pure transformer end-to-end driving architecture. It adds a set of learnable register tokens to each camera to compress thousands of ViT visual tokens into dozens of "scene tokens." Two decoupled decoders are then used for generating and scoring candidate trajectories. With only approximately 40M parameters, DrivoR matches or exceeds heavier baselines on NAVSIM-v1/v2 and closed-loop HUGSIM.

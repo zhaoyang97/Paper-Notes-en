@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b81e09069072c71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/srefiner_soft-braid_attention_for_multi-agent_trajectory_refinement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/srefiner_soft-braid_attention_for_multi-agent_trajectory_refinement/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRefiner: Soft-Braid Attention for Multi-Agent Trajectory Refinement
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04263](https://arxiv.org/abs/2507.04263)  
 **Code**: [github.com/Liwen-Xiao/SRefiner](https://github.com/Liwen-Xiao/SRefiner)  
 **Area**: Autonomous Driving
-**Keywords**: trajectory prediction, trajectory refinement, topological structure, braid theory, multi-agent interaction
+**Keywords**: trajectory prediction, trajectory refinement, topological structure, braid theory, multi-agent interaction  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/srefiner_soft-braid_attention_for_multi-agent_trajectory_refinement/](https://en.papernotes.org/ICCV2025/autonomous_driving/srefiner_soft-braid_attention_for_multi-agent_trajectory_refinement/)  
 
 ## TL;DR
 

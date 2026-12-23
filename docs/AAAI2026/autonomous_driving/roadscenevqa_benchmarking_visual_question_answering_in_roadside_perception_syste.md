@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cf10645d5b61146
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/roadscenevqa_benchmarking_visual_question_answering_in_roadside_perception_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/roadscenevqa_benchmarking_visual_question_answering_in_roadside_perception_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoadSceneVQA: Benchmarking Visual Question Answering in Roadside Perception Systems for Intelligent Transportation System
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18286](https://arxiv.org/abs/2511.18286)  
 **Code**: [github.com/GuanRunwei/RS-VQA](https://github.com/GuanRunwei/RS-VQA)  
 **Area**: Autonomous Driving / Intelligent Transportation
-**Keywords**: Visual Question Answering, Roadside Perception, Multimodal Large Language Models, Chain-of-Thought Reasoning, Vision-Language Fusion
+**Keywords**: Visual Question Answering, Roadside Perception, Multimodal Large Language Models, Chain-of-Thought Reasoning, Vision-Language Fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/roadscenevqa_benchmarking_visual_question_answering_in_roadside_perception_syste/](https://en.papernotes.org/AAAI2026/autonomous_driving/roadscenevqa_benchmarking_visual_question_answering_in_roadside_perception_syste/)  
 
 ## TL;DR
 

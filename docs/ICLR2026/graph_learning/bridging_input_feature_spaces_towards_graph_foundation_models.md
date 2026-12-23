@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e150332dc38c8234
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Input Feature Spaces Towards Graph Foundation Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e150332dc38c8234
 **Code**: To be confirmed  
 **Area**: Graph Foundation Models / Graph Representation Learning  
 **Keywords**: Graph Foundation Models, Feature Heterogeneity, Random Projection, Node Covariance, Cross-dataset Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/](https://en.papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/)  
 
 ## TL;DR
 ALL-IN utilizes "random Gaussian projection + node covariance operators" to unify graph node features with varying dimensions, semantics, and ranges into a shared representation independent of the original feature space. This enables a single pre-trained GNN to transfer to unseen datasets with entirely new input features without architectural changes or retraining.

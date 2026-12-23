@@ -14,6 +14,9 @@ content_hash: d841a9f6e0d590a2
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent-Reflex: Teaching Language Agents to Act Reflectively
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=pIJ0FMoWhq](https://openreview.net/forum?id=pIJ0FMoWhq)  
 **Code**: [https://github.com/RUC-NLPIR/Agent-Reflex](https://github.com/RUC-NLPIR/Agent-Reflex)  
 **Area**: LLM Agent  
-**Keywords**: Agent Reflection Learning, Noisy Tool Interaction, Environment Synthesis, On-Policy Distillation, Reinforcement Learning
+**Keywords**: Agent Reflection Learning, Noisy Tool Interaction, Environment Synthesis, On-Policy Distillation, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/](https://en.papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/)  
 
 ## TL;DR
 Agent-Reflex is a three-stage training framework that mines reusable environment-level reflection meta-skills from grounded tool failures (RSD), internalizes local repair, global recovery, and user-guided correction via verifiable supervised fine-tuning (ReSFT), and couples noisy agentic RL with confidence-weighted on-policy distillation (ORPO), achieving 58.6 overall on five long-horizon tool-use benchmarks and 29.1 on AgentNoiseBench with a Qwen3-8B backbone.

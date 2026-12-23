@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4dc2c58093053d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive Differential Training Guided by Training Dynamics
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zSTgrLkpRi](https://openreview.net/forum?id=zSTgrLkpRi)  
 **Code**: https://github.com/aicip/PDT  
 **Area**: Training Optimization / Convergence Acceleration  
-**Keywords**: Koopman Operator, Dynamic Mode Decomposition, Weight Prediction, Differential Training, Training Acceleration
+**Keywords**: Koopman Operator, Dynamic Mode Decomposition, Weight Prediction, Differential Training, Training Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/](https://en.papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/)  
 
 ## TL;DR
 Training a DNN is treated as a nonlinear dynamical system in a high-dimensional weight space. Using Koopman/DMD, weights several epochs ahead are predicted to skip SGD iterations. A "dynamic consistency analysis" mask is employed to accept only high-fidelity predicted weights whose local dynamics align with global dynamics. This works as a plug-and-play plugin to accelerate various optimizers (SGD/Adam/LAMB, etc.) by 10–40% without loss of accuracy.

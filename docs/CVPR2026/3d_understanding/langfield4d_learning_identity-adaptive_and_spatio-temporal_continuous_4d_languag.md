@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e36801626da67312
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangField4D: Learning Identity-Adaptive and Spatio-Temporal Continuous 4D Language Fields for Dynamic Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_LangField4D_Learning_Identity-Adaptive_and_Spatio-Temporal_Continuous_4D_Language_Fields_for_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 4D Language Field, Gaussian Splatting, Open-vocabulary Query, Identity-Adaptive, Spatio-Temporal Continuous Semantics
+**Keywords**: 4D Language Field, Gaussian Splatting, Open-vocabulary Query, Identity-Adaptive, Spatio-Temporal Continuous Semantics  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/](https://en.papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/)  
 
 ## TL;DR
 LangField4D constructs an open-vocabulary language field on 4D Gaussian Splatting. It addresses semantic inconsistency caused by Gaussian drift across object boundaries via "Identity-Adaptive Gaussian Grouping" and replaces discrete state prototypes with a "TetraPlane Continuous Spatio-Temporal Semantic Representation," setting new SOTAs for both time-agnostic and time-sensitive queries in dynamic scenes.

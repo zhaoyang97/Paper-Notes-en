@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1907df8c1fe1f0f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/synergy_over_discrepancy_a_partition-based_approach_to_multi-domain_llm_fine-tun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/synergy_over_discrepancy_a_partition-based_approach_to_multi-domain_llm_fine-tun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergy over Discrepancy: A Partition-Based Approach to Multi-Domain LLM Fine-Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.07198](https://arxiv.org/abs/2511.07198)  
 **Code**: Not released  
 **Area**: LLM/NLP
-**Keywords**: multi-domain fine-tuning, inter-domain synergy, partition strategy, generalization bound, Adapter
+**Keywords**: multi-domain fine-tuning, inter-domain synergy, partition strategy, generalization bound, Adapter  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/synergy_over_discrepancy_a_partition-based_approach_to_multi-domain_llm_fine-tun/](https://en.papernotes.org/NeurIPS2025/llm_nlp/synergy_over_discrepancy_a_partition-based_approach_to_multi-domain_llm_fine-tun/)  
 
 ## TL;DR
 

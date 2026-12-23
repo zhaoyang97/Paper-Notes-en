@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8f1987144f16899
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Token Rewards via Training-Free Reward Attribution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unlocking_Token_Rewards_via_Training-Free_Reward_Attribution_CVPR_2026_paper.html)  
 **Code**: https://github.com/JIA-Lab-research/P2T  
 **Area**: RLHF Alignment / LLM Reasoning / Multimodal VLM  
-**Keywords**: token-level reward, reward attribution, training-free, credit assignment, GRPO
+**Keywords**: token-level reward, reward attribution, training-free, credit assignment, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/](https://en.papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/)  
 
 ## TL;DR
 P2T employs a first-order Taylor approximation to **training-freely** decompose "segment-level" rewards from existing Process Reward Models (PRMs) into individual tokens. With just a single forward and backward pass, it calculates token-level rewards for the entire sequence. Integrating this into GRPO accelerates math/multimodal reasoning RL convergence by approximately 4× and achieves a +11.5% improvement on AIME24 compared to outcome rewards.

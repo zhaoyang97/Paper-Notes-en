@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e60e9ce3b8b922aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let OOD Feature Exploring Vast Predefined Classifiers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DtkIH5TKe6](https://openreview.net/forum?id=DtkIH5TKe6)  
 **Code**: Yes (The paper states it is open-sourced)  
 **Area**: Safety  
-**Keywords**: OOD Detection, Outlier Exposure, Neural Collapse, Predefined Classifiers, Evidential Learning
+**Keywords**: OOD Detection, Outlier Exposure, Neural Collapse, Predefined Classifiers, Evidential Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/](https://en.papernotes.org/ICLR2026/llm_safety/let_ood_feature_exploring_vast_predefined_classifiers/)  
 
 ## TL;DR
 This paper proposes VPC, which utilizes a set of fixed equiangular prototypes to map ID classes and OOD samples into two distinct predefined subspaces. By using the difference in $L_2$ activation intensity between these two subspaces as an OOD score, it consistently reduces FPR95 in Outlier Exposure (OE) training scenarios on CIFAR and ImageNet-1k.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ecbc3cdc52822bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/p3_prompts_promote_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/p3_prompts_promote_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # P3: Prompts Promote Prompting
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2507.15675](https://arxiv.org/abs/2507.15675)  
 **Code**: None  
 **Area**: LLM / NLP  
-**Keywords**: Prompt Optimization, Self-Improvement Framework, System Prompt, User Prompt, Automated Prompt Engineering
+**Keywords**: Prompt Optimization, Self-Improvement Framework, System Prompt, User Prompt, Automated Prompt Engineering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/p3_prompts_promote_prompting/](https://en.papernotes.org/ACL2025/llm_nlp/p3_prompts_promote_prompting/)  
 
 ## TL;DR
 

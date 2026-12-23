@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea7611d3335ce5d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting As Labeling: Rethinking LiDAR-camera Fusion in 3D Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.07152](https://arxiv.org/abs/2311.07152)  
 **Code**: [https://github.com/HuangJunJie2017/BEVDet](https://github.com/HuangJunJie2017/BEVDet)  
 **Area**: Autonomous Driving / 3D Object Detection  
-**Keywords**: LiDAR-Camera Fusion, 3D Object Detection, Data Labeling Paradigm, Overfitting Suppression, Speed-Accuracy Trade-off
+**Keywords**: LiDAR-Camera Fusion, 3D Object Detection, Data Labeling Paradigm, Overfitting Suppression, Speed-Accuracy Trade-off  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/](https://en.papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7756f90f8c90a014
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/extrinsplat_decoupling_geometry_and_semantics_for_open-vocabulary_understanding_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/extrinsplat_decoupling_geometry_and_semantics_for_open-vocabulary_understanding_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExtrinSplat: Decoupling Geometry and Semantics for Open-Vocabulary Understanding in 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.22225](https://arxiv.org/abs/2509.22225)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Open-Vocabulary Understanding, Semantic Decoupling, VLM, Text Hypotheses
+**Keywords**: 3D Gaussian Splatting, Open-Vocabulary Understanding, Semantic Decoupling, VLM, Text Hypotheses  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/extrinsplat_decoupling_geometry_and_semantics_for_open-vocabulary_understanding_/](https://en.papernotes.org/CVPR2026/3d_understanding/extrinsplat_decoupling_geometry_and_semantics_for_open-vocabulary_understanding_/)  
 
 ## TL;DR
 

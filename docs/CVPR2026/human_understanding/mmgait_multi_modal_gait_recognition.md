@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5755e4424811166
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mmgait_multi_modal_gait_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mmgait_multi_modal_gait_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMGait: Towards Multi-Modal Gait Recognition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15979](https://arxiv.org/abs/2604.15979)  
 **Code**: [https://github.com/BNU-IVC/MMGait](https://github.com/BNU-IVC/MMGait)  
 **Area**: Human Understanding  
-**Keywords**: Gait Recognition, Multi-modal Benchmark, Multi-sensor Fusion, Cross-modal Retrieval, Omni-modal Recognition
+**Keywords**: Gait Recognition, Multi-modal Benchmark, Multi-sensor Fusion, Cross-modal Retrieval, Omni-modal Recognition  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mmgait_multi_modal_gait_recognition/](https://en.papernotes.org/CVPR2026/human_understanding/mmgait_multi_modal_gait_recognition/)  
 
 ## TL;DR
 

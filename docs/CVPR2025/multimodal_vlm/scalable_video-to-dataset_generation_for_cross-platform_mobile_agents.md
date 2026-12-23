@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6192a997445e4ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/scalable_video-to-dataset_generation_for_cross-platform_mobile_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/scalable_video-to-dataset_generation_for_cross-platform_mobile_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Video-to-Dataset Generation for Cross-Platform Mobile Agents
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.12632](https://arxiv.org/abs/2505.12632)  
 **Code**: To be confirmed  
 **Area**: Robotics  
-**Keywords**: Mobile Agent, Automated Dataset Generation, YouTube Videos, Cross-Platform Navigation, OCR Scene Detection
+**Keywords**: Mobile Agent, Automated Dataset Generation, YouTube Videos, Cross-Platform Navigation, OCR Scene Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/scalable_video-to-dataset_generation_for_cross-platform_mobile_agents/](https://en.papernotes.org/CVPR2025/multimodal_vlm/scalable_video-to-dataset_generation_for_cross-platform_mobile_agents/)  
 
 ## TL;DR
 The MONDAY framework automatically generates mobile navigation datasets from YouTube tutorial videos. Through an OCR-based scene transition detection and a 3-step action recognition pipeline with GPT-4o, it constructs 313K annotated frames covering both iOS and Android platforms at 1/17th of the cost of manual annotation ($0.34 vs $5.76 per video). After pre-training, the agent achieves a performance gain of 18.11% on the unseen Windows Mobile platform.

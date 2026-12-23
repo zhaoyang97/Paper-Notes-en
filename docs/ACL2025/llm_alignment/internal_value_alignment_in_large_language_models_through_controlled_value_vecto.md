@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37e258252f9f65b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Internal Value Alignment in Large Language Models through Controlled Value Vector Activation
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.11316](https://arxiv.org/abs/2507.11316)  
 **Code**: [https://github.com/hr-jin/ConVA](https://github.com/hr-jin/ConVA)  
 **Area**: LLM Alignment/Safety  
-**Keywords**: Value Alignment, Activation Engineering, Value Vector, Schwartz Theory of Basic Human Values, Interpretability
+**Keywords**: Value Alignment, Activation Engineering, Value Vector, Schwartz Theory of Basic Human Values, Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/](https://en.papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/)  
 
 ## TL;DR
 This work proposes the ConVA (Controlled Value Vector Activation) framework, which accurately identifies value vectors in the LLM's latent space using context-controlled datasets, and activates target values at inference time using a gated minimal perturbation mechanism. It achieves an average 29.6% increase in control success rate across the 10 Schwartz basic values while maintaining 97%+ of text fluency and general capabilities. The intervention does not require fine-tuning.

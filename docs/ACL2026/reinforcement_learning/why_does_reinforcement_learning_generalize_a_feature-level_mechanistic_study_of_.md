@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1db0e9f5a630eafd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Does Reinforcement Learning Generalize? A Feature-Level Mechanistic Study of Post-Training in Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2604.25011](https://arxiv.org/abs/2604.25011)  
 **Code**: https://github.com/danshi777/RL-generalization  
 **Area**: RL Post-training / Mechanistic Interpretability  
-**Keywords**: RL Generalization, SFT Forgetting, Sparse Crosscoder, Feature Intervention, LLM Post-training
+**Keywords**: RL Generalization, SFT Forgetting, Sparse Crosscoder, Feature Intervention, LLM Post-training  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/](https://en.papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/)  
 
 ## TL;DR
 Applying strictly controlled SFT/RL post-training comparisons and Sparse Crosscoder feature alignment, this paper finds that while SFT rapidly forms numerous specialized features, RL tends to retain base representations while gradually enhancing a small set of cross-task generalization features. Ablating these features significantly harms RL generalization, whereas amplifying them improves base model performance.

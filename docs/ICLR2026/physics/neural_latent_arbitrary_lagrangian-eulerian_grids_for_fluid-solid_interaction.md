@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf629c44cf8b6eef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Latent Arbitrary Lagrangian-Eulerian Grids for Fluid-Solid Interaction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bf629c44cf8b6eef
 **Code**: [https://github.com/therontau0054/Fisale](https://github.com/therontau0054/Fisale)  
 **Area**: Scientific Computing / Physics Simulation (AI for Science · Fluid-Solid Interaction)  
 **Keywords**: Fluid-Solid Interaction (FSI), Arbitrary Lagrangian-Eulerian, Partitioned Coupling, Neural Operator, Multi-scale Latent Space Grid  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/](https://en.papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/)  
 
 ## TL;DR
 Fisale integrates the classical numerical ALE (Arbitrary Lagrangian-Eulerian) grids and partitioned coupling algorithms into neural networks. It uses multi-scale "latent ALE grids" to provide a unified geometry-aware representation for fluids, solids, and coupling interfaces. By decomposing the bidirectional FSI into four iterative sub-steps via the Partitioned Coupling Module (PCM)—"update solid → update grid → update fluid → align interface"—it achieves SOTA performance on three realistic 2D/3D bidirectional FSI scenarios.

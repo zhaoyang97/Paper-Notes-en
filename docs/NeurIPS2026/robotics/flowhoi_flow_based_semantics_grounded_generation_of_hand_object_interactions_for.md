@@ -16,13 +16,17 @@ date: 2026-10-30
 content_hash: 18f28e4c95f47fbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowHOI: Flow-based Semantics-Grounded Generation of Hand-Object Interactions for Dexterous Robot Manipulation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.13444](https://arxiv.org/abs/2602.13444)  
 **Code**: [https://huajian-zeng.github.io/projects/flowhoi](https://huajian-zeng.github.io/projects/flowhoi)  
 **Area**: Robotics  
-**Keywords**: Flow Matching, Hand-Object Interaction (HOI), Dexterous Manipulation, 3D Gaussian Splatting, Embodied AI
+**Keywords**: Flow Matching, Hand-Object Interaction (HOI), Dexterous Manipulation, 3D Gaussian Splatting, Embodied AI  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/](https://en.papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/)  
 
 ## TL;DR
 FlowHOI introduces the first two-stage conditional flow-matching framework that decouples geometry-centric grasping from semantics-centric manipulation, combining an egocentric video reconstruction prior with 3D Gaussian scene features to generate physically plausible, semantically aligned HOI trajectories with a 40x speedup over diffusion baselines.

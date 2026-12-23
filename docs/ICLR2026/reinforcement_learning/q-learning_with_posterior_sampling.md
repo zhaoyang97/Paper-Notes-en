@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74ba92a936250c22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-learning with Posterior Sampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a4z7OlgSxC](https://openreview.net/forum?id=a4z7OlgSxC)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Exploration Theory  
-**Keywords**: Posterior Sampling, Q-learning, Thompson Sampling, Regret Upper Bound, Tabular MDP
+**Keywords**: Posterior Sampling, Q-learning, Thompson Sampling, Regret Upper Bound, Tabular MDP  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/](https://en.papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/)  
 
 ## TL;DR
 This paper proposes PSQL—the first Q-learning algorithm that uses "maintaining Gaussian posteriors over Q-values and taking argmax after sampling" for exploration. By modifying the target value calculation to "optimistic multi-sample sampling," the authors prove a near-optimal regret upper bound of $\tilde{O}(H^2\sqrt{SAT})$ for this natural posterior-sampling-style Q-learning.

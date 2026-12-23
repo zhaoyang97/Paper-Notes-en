@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 421c23b49e1593e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # IGGT: Instance-Grounded Geometry Transformer for Semantic 3D Reconstruction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 421c23b49e1593e6
 **Code**: https://github.com/lifuguan/IGGT_official  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Semantic 3D Reconstruction, Multi-view Instance Matching, Open-vocabulary Segmentation, 3D Consistency, Instance-level Scene Understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/](https://en.papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/)  
 
 ## TL;DR
 IGGT utilizes a multi-view Geometry Transformer to simultaneously predict cameras, depth, point maps, and instance-level features. By employing 3D-consistent contrastive learning to bind geometric reconstruction and instance semantics within a single representation, it achieves more stable results in semantic 3D reconstruction, multi-view instance matching, and open-vocabulary scene understanding.

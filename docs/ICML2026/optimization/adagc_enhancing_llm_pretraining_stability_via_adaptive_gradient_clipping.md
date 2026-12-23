@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac011735e7e88f7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaGC: Enhancing LLM Pretraining Stability via Adaptive Gradient Clipping
 
 **Conference**: ICML 2026  
 **arXiv**: [2502.11034](https://arxiv.org/abs/2502.11034)  
 **Code**: PaddlePaddle/PaddleFleet（Research/AdaGC）  
 **Area**: LLM Efficiency / Optimizers and Training Stability  
-**Keywords**: Gradient Clipping, loss spike, per-tensor adaptive, EMA, LLM Pretraining
+**Keywords**: Gradient Clipping, loss spike, per-tensor adaptive, EMA, LLM Pretraining  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/](https://en.papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/)  
 
 ## TL;DR
 To address the recurring loss spikes in large model pretraining, AdaGC replaces the "one-size-fits-all" Global Gradient Clipping with "per-tensor adaptive clipping based on the EMA of its own historical gradient norm." By suppressing abnormal gradients before they pollute the optimizer's first and second moments, it reduces spike scores to zero on Llama-2 7B, Mixtral 8×1B, and ERNIE 10B-A1.4B, while improving downstream accuracy by +1.32%, +1.27%, and +2.48% respectively compared to Global Gradient Clipping (GlobalGC).

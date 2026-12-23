@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 413007046bfdc2c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/swifttailor_efficient_3d_garment_generation_with_geometry_image_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/swifttailor_efficient_3d_garment_generation_with_geometry_image_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwiftTailor: Efficient 3D Garment Generation with Geometry Image Representation
 
 **Conference**: CVPR2026  
@@ -23,6 +26,7 @@ content_hash: 413007046bfdc2c4
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D Garment Generation, Geometry Image, Sewing Patterns, VLM, Dense Prediction Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/swifttailor_efficient_3d_garment_generation_with_geometry_image_representation/](https://en.papernotes.org/CVPR2026/3d_generation/swifttailor_efficient_3d_garment_generation_with_geometry_image_representation/)  
 
 ## TL;DR
 

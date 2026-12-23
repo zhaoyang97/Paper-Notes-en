@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bb9c4dbda42eadca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/rmoa_optimizing_mixture-of-agents_through_diversity_maximization_and_residual_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/rmoa_optimizing_mixture-of-agents_through_diversity_maximization_and_residual_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # RMoA: Optimizing Mixture-of-Agents through Diversity Maximization and Residual Compensation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24442](https://arxiv.org/abs/2505.24442)  
 **Code**: Yes ([https://github.com/mindhunter01/RMoA](https://github.com/mindhunter01/RMoA))  
 **Area**: Others  
-**Keywords**: Mixture-of-Agents, residual connection, diversity selection, adaptive termination, multi-agent collaboration
+**Keywords**: Mixture-of-Agents, residual connection, diversity selection, adaptive termination, multi-agent collaboration  
+**Web**: [https://en.papernotes.org/ACL2025/others/rmoa_optimizing_mixture-of-agents_through_diversity_maximization_and_residual_co/](https://en.papernotes.org/ACL2025/others/rmoa_optimizing_mixture-of-agents_through_diversity_maximization_and_residual_co/)  
 
 ## TL;DR
 

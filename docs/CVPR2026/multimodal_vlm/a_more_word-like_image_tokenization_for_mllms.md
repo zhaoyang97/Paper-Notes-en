@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25083e78d81eeb39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/a_more_word-like_image_tokenization_for_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/a_more_word-like_image_tokenization_for_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # A More Word-like Image Tokenization for MLLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_A_More_Word-like_Image_Tokenization_for_MLLMs_CVPR_2026_paper.html)  
 **Code**: https://github.com/snuviplab/DiVT  
 **Area**: Multimodal VLM  
-**Keywords**: Visual projector, visual token compression, semantic clustering, dynamic token budget, MLLM
+**Keywords**: Visual projector, visual token compression, semantic clustering, dynamic token budget, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/a_more_word-like_image_tokenization_for_mllms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/a_more_word-like_image_tokenization_for_mllms/)  
 
 ## TL;DR
 DiVT replaces the MLP projector in LLaVA with a clustering-based visual projector, grouping ViT patch features into "visual words" based on semantics. Each cluster generates a single token, with the token count adaptively varying based on image complexity. Trained solely on language modeling objectives, it matches or exceeds full-resolution baselines across 8 multimodal benchmarks using 1/4 or even 1/40 of the visual tokens.

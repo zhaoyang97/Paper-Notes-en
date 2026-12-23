@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0ec2524dbd54ee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Delving into Cascaded Instability: A Lipschitz Continuity View on Image Restoration and Object Detection Synergy
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.24232](https://arxiv.org/abs/2510.24232)  
 **Code**: [https://github.com/diasuki/LR-YOLO](https://github.com/diasuki/LR-YOLO)  
 **Area**: Object Detection  
-**Keywords**: Adverse Condition Detection, Lipschitz Continuity, Image Restoration–Detection Cascade, YOLO, Regularization
+**Keywords**: Adverse Condition Detection, Lipschitz Continuity, Image Restoration–Detection Cascade, YOLO, Regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/](https://en.papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/)  
 
 ## TL;DR
 This paper analyzes the root cause of instability in cascaded image restoration and object detection frameworks from a Lipschitz continuity perspective. It identifies an order-of-magnitude smoothness gap between the two networks and proposes LR-YOLO, which integrates the restoration task into the detection backbone's feature learning to regularize the detector's Lipschitz constant, consistently improving detection stability on dehazing and low-light enhancement benchmarks.

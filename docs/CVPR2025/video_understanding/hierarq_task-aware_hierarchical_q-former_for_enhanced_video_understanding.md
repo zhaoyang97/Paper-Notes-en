@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f509b586c0d06ed9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/hierarq_task-aware_hierarchical_q-former_for_enhanced_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/hierarq_task-aware_hierarchical_q-former_for_enhanced_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # HierarQ: Task-Aware Hierarchical Q-Former for Enhanced Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.08585](https://arxiv.org/abs/2503.08585)  
 **Code**: None (Project page available)  
 **Area**: Video Understanding  
-**Keywords**: Video Understanding, Q-Former, Hierarchical, Task-Aware, Memory Bank
+**Keywords**: Video Understanding, Q-Former, Hierarchical, Task-Aware, Memory Bank  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/hierarq_task-aware_hierarchical_q-former_for_enhanced_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/hierarq_task-aware_hierarchical_q-former_for_enhanced_video_understanding/)  
 
 ## TL;DR
 

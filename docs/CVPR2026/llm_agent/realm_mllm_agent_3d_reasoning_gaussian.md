@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22dbac5374c8fef3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/) for clean math rendering, diagrams, and cross-venue search.
+
 # REALM: An MLLM-Agent Framework for Open World 3D Reasoning Segmentation and Editing on Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.16410](https://arxiv.org/abs/2510.16410)  
 **Code**: [https://ChangyueShi.github.io/REALM](https://ChangyueShi.github.io/REALM)  
 **Area**: LLM Agent / 3D Vision  
-**Keywords**: 3D Reasoning Segmentation, MLLM-Agent, 3D Gaussian Splatting, Global-to-Local Spatial Positioning, 3D Scene Editing
+**Keywords**: 3D Reasoning Segmentation, MLLM-Agent, 3D Gaussian Splatting, Global-to-Local Spatial Positioning, 3D Scene Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/](https://en.papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/)  
 
 ## TL;DR
 The REALM framework is proposed, leveraging the reasoning capabilities of MLLMs through a global-to-local spatial positioning strategy to perform open-world 3D reasoning segmentation on 3DGS. It handles implicit instructions without 3D post-training, achieving 92.88% mIoU on LERF (surpassing baselines by over 40 percentage points) while supporting editing tasks such as object removal, replacement, and style transfer.

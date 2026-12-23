@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 860e416f9290594d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/enhancing_optimization_robustness_in_1-bit_neural_networks_through_stochastic_si/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/enhancing_optimization_robustness_in_1-bit_neural_networks_through_stochastic_si/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Optimization Robustness in 1-bit Neural Networks through Stochastic Sign Descent
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/GreenBitAI/bitorch-engine](https://github.com/GreenBitAI/bitorch-engine)  
 **Area**: Others  
-**Keywords**: Binary Neural Networks, Optimizer Design, Stochastic Sign Descent, Latent-Weight-Free, 1-bit Networks
+**Keywords**: Binary Neural Networks, Optimizer Design, Stochastic Sign Descent, Latent-Weight-Free, 1-bit Networks  
+**Web**: [https://en.papernotes.org/ECCV2024/others/enhancing_optimization_robustness_in_1-bit_neural_networks_through_stochastic_si/](https://en.papernotes.org/ECCV2024/others/enhancing_optimization_robustness_in_1-bit_neural_networks_through_stochastic_si/)  
 
 ## TL;DR
 

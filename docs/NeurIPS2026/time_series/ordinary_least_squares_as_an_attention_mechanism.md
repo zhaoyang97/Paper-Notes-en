@@ -13,12 +13,16 @@ tags:
   - "Tabular Transformers"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ordinary Least Squares as an Attention Mechanism
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2504.09663](https://arxiv.org/abs/2504.09663)  
 **Area**: Time Series  
-**Keywords**: Ordinary Least Squares (OLS), Attention Mechanism, Similarity-Based Retrieval, Regression Block, Tabular Transformers
+**Keywords**: Ordinary Least Squares (OLS), Attention Mechanism, Similarity-Based Retrieval, Regression Block, Tabular Transformers  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/](https://en.papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/)  
 
 ## TL;DR
 This paper proves that ordinary least squares (OLS) out-of-sample predictions are algebraically equivalent to a restricted linear attention module, viewing least squares as inner-product similarity retrieval in an orthonormal predictor space, and introduces a lightweight polynomial Regression Block that matches FT-Transformer on tabular data with ~30% of the parameters.

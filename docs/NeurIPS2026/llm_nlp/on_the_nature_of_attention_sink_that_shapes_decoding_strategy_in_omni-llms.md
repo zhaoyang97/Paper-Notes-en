@@ -13,13 +13,17 @@ tags:
   - "Causal Mask Relaxation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni-llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni-llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.14337](https://arxiv.org/abs/2603.14337)  
 **Code**: [https://github.com/kaistmm/Outro](https://github.com/kaistmm/Outro)  
 **Area**: LLM (Other)  
-**Keywords**: Attention Sink, Omni-LLM, Omnimodal Decoding, Training-Free Inference Modulation, Causal Mask Relaxation
+**Keywords**: Attention Sink, Omni-LLM, Omnimodal Decoding, Training-Free Inference Modulation, Causal Mask Relaxation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni-llms/](https://en.papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni-llms/)  
 
 ## TL;DR
 This paper systematically investigates attention sinks in Omni-LLMs, reveals their functional nature as a shared global bias, refutes the assumption that sink heads are purely redundant, and proposes OutRo—a training-free inference-time strategy that achieves consistent cross-modal reasoning gains across 7 video QA benchmarks with only 1.11× decoding latency overhead.

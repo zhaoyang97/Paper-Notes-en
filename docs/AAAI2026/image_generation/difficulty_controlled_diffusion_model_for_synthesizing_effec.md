@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8c78fdcca23d0a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difficulty Controlled Diffusion Model for Synthesizing Effective Training Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2411.18109](https://arxiv.org/abs/2411.18109)  
 **Code**: [https://github.com/komejisatori/Difficulty-Aware-Synthesis](https://github.com/komejisatori/Difficulty-Aware-Synthesis)  
 **Area**: Image Generation / Data Synthesis
-**Keywords**: Diffusion Models, Difficulty-Controllable Generation, Training Data Synthesis, Curriculum Learning, Difficulty Encoder
+**Keywords**: Diffusion Models, Difficulty-Controllable Generation, Training Data Synthesis, Curriculum Learning, Difficulty Encoder  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/](https://en.papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/)  
 
 ## TL;DR
 A difficulty encoder (MLP taking class label and difficulty score as input) is incorporated into Stable Diffusion, with LoRA fine-tuning used to decouple the objectives of "domain alignment" and "difficulty control," enabling controllable learning difficulty in synthesized data. Using only 10% additional synthetic data, the proposed method surpasses the best results of Real-Fake while saving 63.4 GPU hours.

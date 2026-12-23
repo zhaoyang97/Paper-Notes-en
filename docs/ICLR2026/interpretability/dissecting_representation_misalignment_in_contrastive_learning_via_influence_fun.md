@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ed3a1bd8a93065f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dissecting Representation Misalignment in Contrastive Learning via Influence Function
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=uDCCSXyqBE](https://openreview.net/forum?id=uDCCSXyqBE)  
 **Code**: To be confirmed  
 **Area**: Explainability / Data Valuation / Contrastive Learning  
-**Keywords**: Influence Function, Contrastive Loss, Data Valuation, Misalignment Detection, CLIP
+**Keywords**: Influence Function, Contrastive Loss, Data Valuation, Misalignment Detection, CLIP  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/](https://en.papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/)  
 
 ## TL;DR
 Addressing the issue that classical influence functions are designed only for pointwise loss and cannot be directly applied to contrastive loss, this paper derives ECIF, an extended influence function specifically for contrastive learning. By analytically expressing the dual influence of a sample as both a "positive sample" and a "negative sample" in closed-form, it enables evaluating the contribution of each image-text pair in CLIP-like models without retraining, facilitating misalignment detection and misprediction tracing.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: be9a2d19c8591578
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/towards_reinforcement_learning_from_neural_feedback_mapping_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/towards_reinforcement_learning_from_neural_feedback_mapping_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reinforcement Learning from Neural Feedback: Mapping fNIRS Signals to Agent Performance
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12844](https://arxiv.org/abs/2511.12844)  
 **Code**: [Dataset (Public)](https://github.com/your-profile/fNIRS2RL) / [Classification Code](https://github.com/your-profile/NeuroLoop-Classification/tree/aaai26)  
 **Area**: Human-Computer Interaction / Reinforcement Learning / Brain-Computer Interface
-**Keywords**: RLNF, fNIRS, Neural Feedback, Implicit Signals, Cross-Subject Generalization, NEURO-LOOP
+**Keywords**: RLNF, fNIRS, Neural Feedback, Implicit Signals, Cross-Subject Generalization, NEURO-LOOP  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/towards_reinforcement_learning_from_neural_feedback_mapping_/](https://en.papernotes.org/AAAI2026/robotics/towards_reinforcement_learning_from_neural_feedback_mapping_/)  
 
 ## TL;DR
 

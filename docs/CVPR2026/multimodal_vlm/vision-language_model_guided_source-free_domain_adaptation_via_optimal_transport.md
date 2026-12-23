@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5dc2bc6719e4d5e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision-language_model_guided_source-free_domain_adaptation_via_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision-language_model_guided_source-free_domain_adaptation_via_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Model Guided Source-Free Domain Adaptation via Optimal Transport
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Vision-Language_Model_Guided_Source-Free_Domain_Adaptation_via_Optimal_Transport_CVPR_2026_paper.html)  
 **Code**: https://github.com/TangXu-Group/VSFOT (Available)  
 **Area**: Multimodal VLM / Source-Free Domain Adaptation / Optimal Transport  
-**Keywords**: Source-Free Domain Adaptation, Vision-Language Models, Optimal Transport, Bidirectional Distillation, CLIP
+**Keywords**: Source-Free Domain Adaptation, Vision-Language Models, Optimal Transport, Bidirectional Distillation, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vision-language_model_guided_source-free_domain_adaptation_via_optimal_transport/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision-language_model_guided_source-free_domain_adaptation_via_optimal_transport/)  
 
 ## TL;DR
 VSFOT liberates Source-Free Domain Adaptation (SFDA) from the self-training "dead loop" of generating pseudo-labels for itself. Instead, it utilizes a frozen CLIP as an external semantic prior to soft-align target features with source classifier prototypes via Optimal Transport (OT). Simultaneously, the task model fine-tunes CLIP through reverse distillation, forming a complementary bidirectional distillation framework that consistently outperforms existing SFDA methods across four benchmarks.

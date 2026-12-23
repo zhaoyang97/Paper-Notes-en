@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c7ca3a6d8aa847e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/tigaussian_disentangle_gaussians_for_spatial-awared_text-image-3d_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/tigaussian_disentangle_gaussians_for_spatial-awared_text-image-3d_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIGaussian: Disentangle Gaussians for Spatial-Aware Text-Image-3D Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CbzCID5lkD](https://openreview.net/forum?id=CbzCID5lkD)  
 **Code**: https://github.com/RUiN-jiarun/TIGaussian  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Cross-modal Alignment, Attribute Disentanglement, Multi-view Fusion, Contrastive Learning
+**Keywords**: 3D Gaussian Splatting, Cross-modal Alignment, Attribute Disentanglement, Multi-view Fusion, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/tigaussian_disentangle_gaussians_for_spatial-awared_text-image-3d_alignment/](https://en.papernotes.org/ICLR2026/3d_understanding/tigaussian_disentangle_gaussians_for_spatial-awared_text-image-3d_alignment/)  
 
 ## TL;DR
 TIGaussian sets a new SOTA for text-image-3DGS tri-modal alignment. The method decouples the intrinsic attributes of 3D Gaussian Splatting (3DGS) via a multi-branch encoder, leverages diffusion priors to supplement single-view images into multi-view fused features, and uses a Query Transformer to project 3D features into text space.

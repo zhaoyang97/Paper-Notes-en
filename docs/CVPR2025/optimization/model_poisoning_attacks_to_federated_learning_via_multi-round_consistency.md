@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a715132c56d41b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/model_poisoning_attacks_to_federated_learning_via_multi-round_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/model_poisoning_attacks_to_federated_learning_via_multi-round_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Poisoning Attacks to Federated Learning via Multi-Round Consistency
 
 **Conference**: CVPR 2025  
 **arXiv**: [2404.15611](https://arxiv.org/abs/2404.15611)  
 **Code**: [xyq7/PoisonedFL](https://github.com/xyq7/PoisonedFL/)  
 **Area**: Optimization  
-**Keywords**: federated learning, model poisoning, multi-round consistency, untargeted attack, Byzantine robustness
+**Keywords**: federated learning, model poisoning, multi-round consistency, untargeted attack, Byzantine robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/model_poisoning_attacks_to_federated_learning_via_multi-round_consistency/](https://en.papernotes.org/CVPR2025/optimization/model_poisoning_attacks_to_federated_learning_via_multi-round_consistency/)  
 
 ## TL;DR
 

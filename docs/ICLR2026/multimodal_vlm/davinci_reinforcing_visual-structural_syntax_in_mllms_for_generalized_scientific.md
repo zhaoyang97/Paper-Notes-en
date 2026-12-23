@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f76917a1dfeaaf0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/) for clean math rendering, diagrams, and cross-venue search.
+
 # DaVinci: Reinforcing Visual-Structural Syntax in MLLMs for Generalized Scientific Diagram Parsing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OAXECnLxuk](https://openreview.net/forum?id=OAXECnLxuk)  
 **Code**: https://github.com/zengxingchen/Diagram-to-TikZCode  
 **Area**: Multimodal VLM  
-**Keywords**: Diagram Parsing, TikZ Code Generation, Reinforcement Learning, GRPO, Vectorized Reward
+**Keywords**: Diagram Parsing, TikZ Code Generation, Reinforcement Learning, GRPO, Vectorized Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/](https://en.papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/)  
 
 ## TL;DR
 DaVinci trains a 7B MLLM using a two-stage framework consisting of "SFT for learning visual primitives + GRPO for learning structural relationships." By translating scientific diagrams into compilable TikZ code using the self-constructed TikZ30K dataset (standardizing drawing order + injecting comments) and a hybrid reward system that extracts error-free signals from vectorized representations, DaVinci surpasses closed-source models like GPT-5 and Claude-Sonnet-4 in both compilation rate and visual fidelity.

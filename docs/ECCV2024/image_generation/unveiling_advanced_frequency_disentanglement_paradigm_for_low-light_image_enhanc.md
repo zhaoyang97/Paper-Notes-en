@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: d06163a81bbd16ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/unveiling_advanced_frequency_disentanglement_paradigm_for_low-light_image_enhanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/unveiling_advanced_frequency_disentanglement_paradigm_for_low-light_image_enhanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling Advanced Frequency Disentanglement Paradigm for Low-Light Image Enhancement
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.01641](https://arxiv.org/abs/2409.01641)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/unveiling_advanced_frequency_disentanglement_paradigm_for_low-light_image_enhanc/](https://en.papernotes.org/ECCV2024/image_generation/unveiling_advanced_frequency_disentanglement_paradigm_for_low-light_image_enhanc/)  
 
 ## TL;DR
 

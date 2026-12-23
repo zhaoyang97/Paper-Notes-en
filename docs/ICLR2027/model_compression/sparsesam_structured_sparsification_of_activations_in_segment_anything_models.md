@@ -14,13 +14,17 @@ content_hash: 025a56d2b41abefd
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseSAM: Structured Sparsification of Activations in Segment Anything Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.17633](https://arxiv.org/abs/2605.17633)  
 **OpenReview**: [https://openreview.net/forum?id=B30R0qi7Dj](https://openreview.net/forum?id=B30R0qi7Dj)  
 **Area**: Model Compression  
-**Keywords**: structured sparsification, sparse attention, activation compression, Segment Anything Model, inference acceleration
+**Keywords**: structured sparsification, sparse attention, activation compression, Segment Anything Model, inference acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/](https://en.papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/)  
 
 ## TL;DR
 SparseSAM is a training-free structured activation sparsification framework that jointly accelerates SAM's attention and MLP layers via one-shot deterministic Stripe-Sort Attention and Residual-Consistency MLP while preserving full spatial token identity, achieving ~2× inference speedup and 2.8× memory reduction with only 0.004 mIoU drop at 0.4 density.

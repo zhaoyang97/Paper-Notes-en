@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b198bce9fb29ab2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffusionDepth: Diffusion Denoising Approach for Monocular Depth Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2303.05021](https://arxiv.org/abs/2303.05021)  
 **Code**: [https://github.com/duanyiqun/DiffusionDepth](https://github.com/duanyiqun/DiffusionDepth)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Diffusion Models, Denoising Process, Depth Refinement, Self-Diffusion
+**Keywords**: Monocular Depth Estimation, Diffusion Models, Denoising Process, Depth Refinement, Self-Diffusion  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/](https://en.papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)  
 
 ## TL;DR
 

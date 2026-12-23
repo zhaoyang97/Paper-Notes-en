@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 1364c01d551944b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # SupraTITO: Transferable Generative Molecular Dynamics for Supramolecular Systems
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.01381](https://arxiv.org/abs/2610.01381)  
 **OpenReview**: [https://openreview.net/forum?id=k8ijbuQ0VT](https://openreview.net/forum?id=k8ijbuQ0VT)  
 **Area**: Computational Biology  
-**Keywords**: Generative Molecular Dynamics, Implicit Transfer Operator, Supramolecular Assembly, Peptide Self-Assembly, Conditional Flow Matching
+**Keywords**: Generative Molecular Dynamics, Implicit Transfer Operator, Supramolecular Assembly, Peptide Self-Assembly, Conditional Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/](https://en.papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/)  
 
 ## TL;DR
 SupraTITO introduces a transferable generative molecular dynamics framework for periodic multi-molecule supramolecular systems, using molecule-consistent minimum-image displacements and periodic geometry-aware conditional flow matching to generalize peptide self-assembly structures and dynamics to unseen sequences and out-of-distribution concentrations.

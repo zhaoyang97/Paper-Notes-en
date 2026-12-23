@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 005f9c2129e9a6d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/improved_noise_schedule_for_diffusion_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/improved_noise_schedule_for_diffusion_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Noise Schedule for Diffusion Training
 
 **Conference**: ICCV 2025
 **arXiv**: [2407.03297](https://arxiv.org/abs/2407.03297)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Noise schedule, diffusion model training, importance sampling, Laplace distribution, logSNR
+**Keywords**: Noise schedule, diffusion model training, importance sampling, Laplace distribution, logSNR  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/improved_noise_schedule_for_diffusion_training/](https://en.papernotes.org/ICCV2025/image_generation/improved_noise_schedule_for_diffusion_training/)  
 
 ## TL;DR
 

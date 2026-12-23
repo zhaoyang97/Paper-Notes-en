@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 250a7572df93ea7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAPo: Motion-Aware Partitioning of Deformable 3D Gaussian Splatting for High-Fidelity Dynamic Scene Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiao_MAPo_Motion-Aware_Partitioning_of_Deformable_3D_Gaussian_Splatting_for_High-Fidelity_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic Scene Reconstruction, Deformable 3D Gaussian Splatting, Motion Score, Temporal Partitioning, Cross-Frame Consistency
+**Keywords**: Dynamic Scene Reconstruction, Deformable 3D Gaussian Splatting, Motion Score, Temporal Partitioning, Cross-Frame Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/](https://en.papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/)  
 
 ## TL;DR
 MAPo computes a "motion score" for each 3D Gaussian. Based on this, it **recursively bisects** highly dynamic Gaussians along the temporal axis, replicating an independent deformation network for each segment to fit segment-specific motion. Low-dynamic Gaussians are directly solidified into static ones to save computation, and a cross-frame consistency loss is used to stitch partitioning boundaries. On N3DV, MAPo improves PSNR from E-D3DGS's 30.79 to 31.33 with essentially comparable computational overhead.

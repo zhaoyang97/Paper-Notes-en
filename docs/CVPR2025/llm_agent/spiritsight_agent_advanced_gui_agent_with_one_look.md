@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4ab1bb374db90665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpiritSight Agent: Advanced GUI Agent with One Look
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03196](https://arxiv.org/abs/2503.03196)  
 **Code**: [https://hzhiyuan.github.io/SpiritSight-Agent](https://hzhiyuan.github.io/SpiritSight-Agent)  
 **Area**: LLM Agent  
-**Keywords**: GUI Agent, VLM, element grounding, multi-platform, dynamic resolution, UBP
+**Keywords**: GUI Agent, VLM, element grounding, multi-platform, dynamic resolution, UBP  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/](https://en.papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/)  
 
 ## TL;DR
 This paper proposes SpiritSight, a vision-based end-to-end GUI agent, which resolves grounding ambiguity under dynamic high-resolution inputs through a multi-tier dataset of 5.73 million samples named GUI-Lasagne and the Universal Block Parsing (UBP) method. On Multimodal-Mind2Web under the non-candidate element setup, SpiritSight-8B achieves a Step Success Rate (SR) of 52.7%, outperforming all vision, language, and hybrid methods.

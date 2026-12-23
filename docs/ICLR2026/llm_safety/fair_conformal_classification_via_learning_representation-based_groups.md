@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc9f3816cb604899
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Conformal Classification via Learning Representation-Based Groups
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aa91WoBZeg](https://openreview.net/forum?id=aa91WoBZeg)  
 **Code**: https://github.com/Xusr1123/FaReG  
 **Area**: Safety  
-**Keywords**: Conformal Prediction, Fairness, Equalized Coverage, Variational Information Bottleneck, Representation Learning
+**Keywords**: Conformal Prediction, Fairness, Equalized Coverage, Variational Information Bottleneck, Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/](https://en.papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/)  
 
 ## TL;DR
 FAREG shifts the task of "identifying subgroups discriminated against by algorithms" from the raw feature space to a latent representation space learned via Variational Information Bottleneck (VIB). This allows the model to capture unfair subgroups defined by non-linear combinations (such as XOR) and perform individual conformal calibration on these groups. It ensures adaptive equalized coverage while maintaining small, efficient prediction sets (complexity $O(N+M)$, significantly lower than AFCP's $O(N\log N+NM)$).

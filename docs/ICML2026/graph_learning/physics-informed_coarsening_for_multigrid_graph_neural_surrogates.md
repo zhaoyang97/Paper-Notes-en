@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 25daee1aa49746f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Informed Coarsening for Multigrid Graph Neural Surrogates
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31013](https://arxiv.org/abs/2605.31013)  
 **Code**: [Project Page](https://sites.google.com/view/physics-informed-coarsening)  
 **Area**: Scientific Computing / Graph Neural PDE Surrogates / Solid Mechanics  
-**Keywords**: Multigrid GNN, Physics Residual, Solid Mechanics Surrogate, Mesh Coarsening, Long-term Rollout
+**Keywords**: Multigrid GNN, Physics Residual, Solid Mechanics Surrogate, Mesh Coarsening, Long-term Rollout  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/](https://en.papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/)  
 
 ## TL;DR
 This paper trains an Encoder-Processor-Decoder multigrid GNN surrogate for finite element simulation in solid mechanics. The core innovation is replacing geometric heuristics (FPS) or learned attention in "coarsening (downsampling) node selection" with "TopK scoring based on the discrete residual of momentum conservation equations." This concentrates coarse-layer computational resources on dynamically critical regions like stress concentrations, contact interfaces, and large deformations, reducing rollout RMSE from the Prev. SOTA $11.46\times 10^{-3}$ to $6.5\times 10^{-3}$ (approx. 43% improvement) on the DeformingPlate dataset.

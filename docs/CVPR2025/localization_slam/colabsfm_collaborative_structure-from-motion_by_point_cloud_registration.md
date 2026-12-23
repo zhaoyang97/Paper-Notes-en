@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b0257676fef4693
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # ColabSfM: Collaborative Structure-from-Motion by Point Cloud Registration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17093](https://arxiv.org/abs/2503.17093)  
 **Code**: [https://github.com/EricssonResearch/ColabSfM](https://github.com/EricssonResearch/ColabSfM)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Collaborative SfM, Point Cloud Registration, Map Merger, Privacy Protection, 3D Reconstruction
+**Keywords**: Collaborative SfM, Point Cloud Registration, Map Merger, Privacy Protection, 3D Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/](https://en.papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/)  
 
 ## TL;DR
 

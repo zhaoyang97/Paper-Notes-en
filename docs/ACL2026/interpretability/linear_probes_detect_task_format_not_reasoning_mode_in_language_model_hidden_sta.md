@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d922a38ab76b18b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/linear_probes_detect_task_format_not_reasoning_mode_in_language_model_hidden_sta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/linear_probes_detect_task_format_not_reasoning_mode_in_language_model_hidden_sta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linear Probes Detect Task Format, Not Reasoning Mode in Language Model Hidden States
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.02907](https://arxiv.org/abs/2606.02907)  
 **Code**: https://github.com/SubramanyamSahoo/Linear-Probes-Detect-Task-Format-Not-Reasoning-Mode  
 **Area**: Interpretability / Linear Probing / LLM Reasoning Analysis  
-**Keywords**: Linear Probes, Format Confounding, Representational Geometry, Causal Steering, Reasoning Modes
+**Keywords**: Linear Probes, Format Confounding, Representational Geometry, Causal Steering, Reasoning Modes  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/linear_probes_detect_task_format_not_reasoning_mode_in_language_model_hidden_sta/](https://en.papernotes.org/ACL2026/interpretability/linear_probes_detect_task_format_not_reasoning_mode_in_language_model_hidden_sta/)  
 
 ## TL;DR
 This paper uses probes, residual de-confounding, trace-anchor, and causal steering experiments on Qwen3-14B to demonstrate that while linear probes appear to distinguish deductive, inductive, and abductive reasoning with 100% accuracy, they actually detect data source and task format rather than reasoning modes within hidden states.

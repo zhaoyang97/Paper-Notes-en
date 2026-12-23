@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9614ffb3d76dd159
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/videorealbench_a_chain-of-thought_realism_evaluation_benchmark_for_generated_hum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/videorealbench_a_chain-of-thought_realism_evaluation_benchmark_for_generated_hum/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoRealBench: A Chain-of-Thought Realism Evaluation Benchmark for Generated Human-Centric Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_VideoRealBench_A_Chain-of-Thought_Realism_Evaluation_Benchmark_for_Generated_Human-Centric_Videos_CVPR_2026_paper.html)  
 **Code**: https://github.com/MCGNJU/VideoRealBench (Available)  
 **Area**: Video Generation / Evaluation Benchmark  
-**Keywords**: Video realism evaluation, human-centric videos, chain-of-thought evaluation, MLLM evaluator, human preference alignment
+**Keywords**: Video realism evaluation, human-centric videos, chain-of-thought evaluation, MLLM evaluator, human preference alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/videorealbench_a_chain-of-thought_realism_evaluation_benchmark_for_generated_hum/](https://en.papernotes.org/CVPR2026/video_generation/videorealbench_a_chain-of-thought_realism_evaluation_benchmark_for_generated_hum/)  
 
 ## TL;DR
 Addressing the issue where existing evaluators fail to reliably score "realism" in generated videos, the authors manually re-annotated a dataset of 3,297 human-centric generated videos, VideoRealDataset (including three-step chain-of-thought rationales). This dataset was used to LoRA-finetune an evaluator, VideoRealEval, which significantly outperforms general large models like Gemini-2.5-pro and InternVL3.5-241B, as well as prior specialized evaluators, in correlation with human preferences (PLCC $57.07\%$ / SROCC $56.78\%$).

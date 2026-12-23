@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b8e512d4797417cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # InverFill: One-Step Inversion for Enhanced Few-Step Diffusion Inpainting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b8e512d4797417cc
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Few-step diffusion, image inpainting, one-step inversion, noise initialization, blended sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/](https://en.papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/)  
 
 ## TL;DR
 To address the problem of "semantic misalignment and discordance between the inpainted region and background caused by random Gaussian noise initialization in few-step diffusion inpainting," InverFill trains a **one-step inversion network** to map a given masked image into a "semantically aligned" latent noise, replacing the random noise. This is then fed into an off-the-shelf blended sampling pipeline. The method significantly improves few-step inpainting quality in just 2–4 steps with almost zero extra overhead (+0.06s), even matching specialized inpainting models that require real-image supervision.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d300ae8ccb5dcc14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/moment_quantization_for_video_temporal_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/moment_quantization_for_video_temporal_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moment Quantization for Video Temporal Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.02286](https://arxiv.org/abs/2504.02286)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: Video temporal grounding, vector quantization, moment codebook, highlight detection, discrete representation learning
+**Keywords**: Video temporal grounding, vector quantization, moment codebook, highlight detection, discrete representation learning  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/moment_quantization_for_video_temporal_grounding/](https://en.papernotes.org/ICCV2025/video_understanding/moment_quantization_for_video_temporal_grounding/)  
 
 ## TL;DR
 

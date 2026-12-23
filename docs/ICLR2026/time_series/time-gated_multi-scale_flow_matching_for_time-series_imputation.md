@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c73edc2603f1e88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-Gated Multi-Scale Flow Matching for Time-Series Imputation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=txvc61ONbs](https://openreview.net/forum?id=txvc61ONbs)  
 **Code**: None  
 **Area**: Time Series / Missing Value Imputation / Flow Matching  
-**Keywords**: Time-Series Imputation, Flow Matching, Multi-Scale Velocity Field, Data Consistency Projection, Deterministic ODE
+**Keywords**: Time-Series Imputation, Flow Matching, Multi-Scale Velocity Field, Data Consistency Projection, Deterministic ODE  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/](https://en.papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/)  
 
 ## TL;DR
 This paper models multivariate time-series imputation as a "noise $\to$ data" data-conditional ODE. It utilizes flow matching to learn the velocity field, prevents information leakage via visibility-masked attention, schedules "coarse-to-fine" frequency content through time-gated multi-scale velocity heads, and anchors observed points to a linear bridge using the Heun integrator with data consistency projection. This approach achieves competitive or superior imputation accuracy across ten benchmarks with deterministic, low-compute inference.

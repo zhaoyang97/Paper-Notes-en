@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 712a5e098b47657f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Common Substructures Transferable? Riemannian Graph Foundation Model with Neural Vector Bundles
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 712a5e098b47657f
 **Code**: https://github.com/RiemannGraph/GAUGE  
 **Area**: Graph Learning / Graph Foundation Models  
 **Keywords**: Graph Foundation Models, Riemannian Geometry, Neural Vector Bundles, Structural Transfer, Dirichlet Energy  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/](https://en.papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/)  
 
 ## TL;DR
 This paper redefines "transferable common substructures" in graph pre-training as behavioral invariance within the representation space. It constructs Gauge using neural vector bundles, gated geometric flattening, and Dirichlet loss, enabling graph models to achieve stronger structural generalization in cross-domain few-shot transfer, zero-shot link prediction, and graph isomorphism tasks.

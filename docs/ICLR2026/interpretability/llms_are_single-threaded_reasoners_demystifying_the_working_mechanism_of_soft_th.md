@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e41b2e3b3a177958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/llms_are_single-threaded_reasoners_demystifying_the_working_mechanism_of_soft_th/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/llms_are_single-threaded_reasoners_demystifying_the_working_mechanism_of_soft_th/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs are Single-threaded Reasoners: Demystifying the Working Mechanism of Soft Thinking
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e41b2e3b3a177958
 **Code**: To be confirmed  
 **Area**: Interpretability / Continuous Space Reasoning  
 **Keywords**: Soft Thinking, Continuous Reasoning, Greedy Pitfall, Gumbel-Softmax, Probing Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/llms_are_single-threaded_reasoners_demystifying_the_working_mechanism_of_soft_th/](https://en.papernotes.org/ICLR2026/interpretability/llms_are_single-threaded_reasoners_demystifying_the_working_mechanism_of_soft_th/)  
 
 ## TL;DR
 Through a set of probing experiments, this paper reveals that "Soft Thinking" does not explore multiple reasoning paths in parallel as theoretically claimed—LLMs are actually "single-threaded reasoners," driven almost exclusively by the top-1 component in soft tokens, thereby falling into a greedy feedback loop. Consequently, the authors propose **Stochastic Soft Thinking**, which injects controllable randomness via Gumbel-Softmax to break the greedy trap, outperforming vanilla soft thinking and even discrete CoT across 8 reasoning benchmarks.

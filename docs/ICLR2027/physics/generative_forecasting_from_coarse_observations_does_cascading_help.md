@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 909f2d9a4d29d6d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Forecasting from Coarse Observations: Does Cascading Help?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.00686](https://arxiv.org/abs/2611.00686)  
 **OpenReview**: [https://openreview.net/forum?id=wqlsVnnqok](https://openreview.net/forum?id=wqlsVnnqok)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Generative Forecasting, Coarse Observations, Cascaded Stochastic Interpolants, PDE Dynamics, Conditional Distribution Evaluation
+**Keywords**: Generative Forecasting, Coarse Observations, Cascaded Stochastic Interpolants, PDE Dynamics, Conditional Distribution Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/](https://en.papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/)  
 
 ## TL;DR
 By building a five-PDE benchmark with ground-truth conditional ensembles alongside a solvable analytic model, this paper shows that direct generative forecasters trained over long horizons can severely mislearn conditional distributions under coarse observations, and characterizes exactly when cascading shorter transitions helps versus when non-Markovian memory loss makes it detrimental.

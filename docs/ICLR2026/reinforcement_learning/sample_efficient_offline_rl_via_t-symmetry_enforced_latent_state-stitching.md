@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c46e2eba321a1613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample Efficient Offline RL via T-Symmetry Enforced Latent State-Stitching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FVLiw2g0n3](https://openreview.net/forum?id=FVLiw2g0n3)  
 **Area**: Reinforcement Learning / Offline RL  
-**Keywords**: Offline RL, Sample Efficiency, Time-Reversal Symmetry, State Stitching, Representation Learning
+**Keywords**: Offline RL, Sample Efficiency, Time-Reversal Symmetry, State Stitching, Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/](https://en.papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/)  
 
 ## TL;DR
 TELS performs the entire policy optimization of offline RL within a compact latent space constrained by "time-reversal symmetry" (T-symmetry) for state stitching. By learning out-of-distribution (OOD) friendly latent representations through a T-symmetry enforced inverse dynamics model (TS-IDM), it completely bypasses traditional action-level conservative constraints. It significantly outperforms methods like TSRL, POR, and IQL on small-sample D4RL tasks (0.5%–10% data) and real-world industrial control environments.

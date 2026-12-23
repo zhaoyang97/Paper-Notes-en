@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d2843d6e597220fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARTEN: Visual Question Answering with Mask Generation for Multi-Modal Document Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14140](https://arxiv.org/abs/2503.14140)  
 **Code**: [GitHub](https://github.com/PriNing/Marten)  
 **Area**: Multimodal VLM  
-**Keywords**: Document Understanding, VQAMask, Spatially-Aware Alignment, Mask Generation, OCR-free, Visual Text Recognition
+**Keywords**: Document Understanding, VQAMask, Spatially-Aware Alignment, Mask Generation, OCR-free, Visual Text Recognition  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/](https://en.papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/)  
 
 ## TL;DR
 

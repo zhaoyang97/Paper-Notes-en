@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c81a2d61e3534d30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/orpo-distill_mixed-policy_preference_optimization_for_cross-architecture_llm_dis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/orpo-distill_mixed-policy_preference_optimization_for_cross-architecture_llm_dis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORPO-Distill: Mixed-Policy Preference Optimization for Cross-Architecture LLM Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25100](https://arxiv.org/abs/2509.25100)  
 **Code**: Not released  
 **Area**: LLM Alignment
-**Keywords**: Knowledge Distillation, Preference Optimization, ORPO, Mixed Policy, Cross-Architecture Distillation
+**Keywords**: Knowledge Distillation, Preference Optimization, ORPO, Mixed Policy, Cross-Architecture Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/orpo-distill_mixed-policy_preference_optimization_for_cross-architecture_llm_dis/](https://en.papernotes.org/NeurIPS2025/model_compression/orpo-distill_mixed-policy_preference_optimization_for_cross-architecture_llm_dis/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 008cd5aa6fd5b378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # AntiStyler: Defending Object Detection Models Against Adversarial Patch Attacks Using Style Removal
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 008cd5aa6fd5b378
 **Code**: https://github.com/IdanYankelev/AntiStyler  
 **Area**: Safety  
 **Keywords**: Adversarial patch defense, Object detection, Style removal, Zero-shot defense, Real-time inference  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/](https://en.papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/)  
 
 ## TL;DR
 The authors invert style transfer into "style removal" to eliminate the "random texture style" of adversarial patches from images. By locating and masking patch pixels based on these style changes, they develop a zero-shot defense that is agnostic to models, patches, and attacks. This method avoids training and preserves clean image performance while improving adversarial mAP by 8–15 points, achieving real-time detection at 10–12 FPS (40–90ms per image).

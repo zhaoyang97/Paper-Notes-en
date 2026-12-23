@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ff9c2eef8988cf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.11880](https://arxiv.org/abs/2503.11880)  
 **Code**: None  
 **Area**: AI Safety / Federated Learning
-**Keywords**: Federated Learning, LoRA Fine-Tuning, Personalization, Cross-Client Interference, MoE
+**Keywords**: Federated Learning, LoRA Fine-Tuning, Personalization, Cross-Client Interference, MoE  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/](https://en.papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/)  
 
 ## TL;DR
 FedALT is proposed to maintain a trainable Individual LoRA (updated locally) and a frozen Rest-of-World (RoW) LoRA (averaged from other clients) for each client, combined with an adaptive MoE mixer that dynamically balances local and global knowledge. This design fundamentally eliminates cross-client interference caused by FedAvg aggregation, achieving significant improvements over SOTA on heterogeneous-task federated LLM fine-tuning.

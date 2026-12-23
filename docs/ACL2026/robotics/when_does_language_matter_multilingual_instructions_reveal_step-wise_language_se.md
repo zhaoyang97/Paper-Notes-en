@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6b6cca324974dd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Does Language Matter? Multilingual Instructions Reveal Step-wise Language Sensitivity in Vision-Language-Action Models
 
 **Conference**: ACL2026  
 **arXiv**: [2606.11906](https://arxiv.org/abs/2606.11906)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI / VLA Multilingual Robustness  
-**Keywords**: VLA, Multilingual Instructions, Step-wise Language Sensitivity, Inference-time Alignment, LIBERO
+**Keywords**: VLA, Multilingual Instructions, Step-wise Language Sensitivity, Inference-time Alignment, LIBERO  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/](https://en.papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/)  
 
 ## TL;DR
 By translating the LIBERO robotic manipulation benchmark into ten languages, this paper systematically reveals for the first time that VLA models suffer a 30–50% drop in success rates under non-English instructions. It identifies that "linguistic influence is highly non-uniform across execution steps"—where only a few critical steps are sensitive to language but dominate failure cases. Based on this, a method for inference-time representation alignment specifically on these steps is proposed, significantly recovering multilingual performance.

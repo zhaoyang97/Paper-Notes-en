@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b28a484d613364b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correcting False Alarms from Unseen: Adapting Graph Anomaly Detectors at Test Time
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07023](https://arxiv.org/abs/2511.07023)  
 **Code**: [GitHub](https://github.com/CampanulaBells/TUNE)  
 **Area**: Model Compression / Graph Anomaly Detection
-**Keywords**: Graph Anomaly Detection, Test-Time Adaptation, Normality Shift, Aggregation Contamination, Plug-and-Play
+**Keywords**: Graph Anomaly Detection, Test-Time Adaptation, Normality Shift, Aggregation Contamination, Plug-and-Play  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/](https://en.papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/)  
 
 ## TL;DR
 This paper proposes TUNE, a plug-and-play test-time adaptation framework that addresses the "normality shift" problem in graph anomaly detection—caused by the emergence of new normal node categories—by transforming node features via a graph aligner. It leverages the degree of aggregation contamination as an unsupervised adaptation signal and significantly enhances the generalization of various pretrained GAD models across 10 real-world datasets.

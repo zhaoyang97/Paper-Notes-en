@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d5e8449de8774b9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured Diffusion Bridges: Inductive Bias for Denoising Diffusion Bridges
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d5e8449de8774b9f
 **Code**: None  
 **Area**: Diffusion Models / Modality Translation / Image Super-resolution / Unpaired Learning  
 **Keywords**: Latent diffusion bridge, Marginal matching, Cycle consistency, Winner-takes-all, Semi-paired training  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/](https://en.papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/)  
 
 ## TL;DR
 SDB reframes modality translation as "selecting a coupling from the set $\mathcal{P}$ of all couplings satisfying marginal constraints." Built upon LDDBM, it incorporates marginal matching (WTA + capacity constraints) and dual-layer cycle consistency (endpoint and trajectory levels). Paired supervision is treated as an optional heuristic, enabling the model to function under zero, semi, and fully paired budgets. Even under full supervision, it outperforms paired-only baselines (e.g., FFHQ→CelebA-HQ PSNR increases from 25.6 to 25.9).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac01e511a261f267
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/un-evimo_unsupervised_event-based_independent_motion_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/un-evimo_unsupervised_event-based_independent_motion_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Un-EVIMO: Unsupervised Event-based Independent Motion Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.00114](https://arxiv.org/abs/2312.00114)  
 **Code**: [https://www.cis.upenn.edu/~ziyunw/un_evmoseg/](https://www.cis.upenn.edu/~ziyunw/un_evmoseg/)  
 **Area**: Motion Segmentation / Event Camera  
-**Keywords**: Event Camera, Independent Motion Segmentation, Unsupervised, Pseudo-label, optical flow
+**Keywords**: Event Camera, Independent Motion Segmentation, Unsupervised, Pseudo-label, optical flow  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/un-evimo_unsupervised_event-based_independent_motion_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/un-evimo_unsupervised_event-based_independent_motion_segmentation/)  
 
 ## TL;DR
 

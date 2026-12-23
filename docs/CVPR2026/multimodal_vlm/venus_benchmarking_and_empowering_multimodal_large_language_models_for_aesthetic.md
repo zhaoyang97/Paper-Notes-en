@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdd55609af98f321
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/venus_benchmarking_and_empowering_multimodal_large_language_models_for_aesthetic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/venus_benchmarking_and_empowering_multimodal_large_language_models_for_aesthetic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Venus: Benchmarking and Empowering Multimodal Large Language Models for Aesthetic Guidance and Cropping
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.23980](https://arxiv.org/abs/2602.23980)  
 **Code**: [https://github.com/PKU-ICST-MIPL/Venus_CVPR2026](https://github.com/PKU-ICST-MIPL/Venus_CVPR2026)  
 **Area**: Multimodal VLM  
-**Keywords**: Aesthetic Guidance, Image Cropping, MLLM, Aesthetic Evaluation, CoT Reasoning
+**Keywords**: Aesthetic Guidance, Image Cropping, MLLM, Aesthetic Evaluation, CoT Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/venus_benchmarking_and_empowering_multimodal_large_language_models_for_aesthetic/](https://en.papernotes.org/CVPR2026/multimodal_vlm/venus_benchmarking_and_empowering_multimodal_large_language_models_for_aesthetic/)  
 
 ## TL;DR
 This paper defines the new task of Aesthetic Guidance (AG) and constructs the AesGuide benchmark (10,748 images with aesthetic scores, analysis, and guidance annotations). It proposes Venus, a two-stage framework that first empowers MLLMs with aesthetic guidance capabilities through progressive aesthetic Q&A, and then activates aesthetic cropping capabilities via CoT reasoning, achieving SOTA performance on both tasks.

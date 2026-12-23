@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f5c29538050a1be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # DetailSemNet: Elevating Signature Verification through Detail-Semantic Integration
 
 **Conference**: ECCV 2024  
 **arXiv**: [2511.16364](https://arxiv.org/abs/2511.16364)  
 **Code**: [https://github.com/nycu-acm/DetailSemNet_OSV](https://github.com/nycu-acm/DetailSemNet_OSV)  
 **Area**: Interpretability  
-**Keywords**: Offline Signature Verification, Local Structural Matching, Feature Decoupling, Earth Mover's Distance, Detail-Semantic Integration
+**Keywords**: Offline Signature Verification, Local Structural Matching, Feature Decoupling, Earth Mover's Distance, Detail-Semantic Integration  
+**Web**: [https://en.papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/](https://en.papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/)  
 
 ## TL;DR
 

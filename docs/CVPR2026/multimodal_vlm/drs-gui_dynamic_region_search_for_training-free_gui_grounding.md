@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3a6bc3d79b6e3a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRS-GUI: Dynamic Region Search for Training-Free GUI Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DRS-GUI_Dynamic_Region_Search_for_Training-Free_GUI_Grounding_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / GUI Agent  
-**Keywords**: GUI grounding, training-free, dynamic region search, Monte Carlo Tree Search, visual search
+**Keywords**: GUI grounding, training-free, dynamic region search, Monte Carlo Tree Search, visual search  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/)  
 
 ## TL;DR
 DRS-GUI inserts a training-free "search-then-predict" phase before MLLM coordinate prediction: it uses a UI Perceptor to parse screenshots into UI elements with semantic relevance, then employs MCTS to schedule three human-like perceptual actions (Focus/Shift/Scatter) guided by region quality rewards to iteratively search for the most relevant compact region. This approach improves the grounding accuracy of Qwen2.5-VL-7B and UGround-V1-7B by approximately 14% on the high-resolution dense interface benchmark ScreenSpot-Pro.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7841540e2293b159
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAISI-v2: Accelerated 3D High-Resolution Medical Image Synthesis with Rectified Flow and Region-specific Contrastive Loss
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.05772](https://arxiv.org/abs/2508.05772)  
 **Code**: [GitHub](https://github.com/NVIDIA-Medtech/NV-Generate-CTMR/tree/main)  
 **Area**: Medical Image Synthesis / Diffusion Models
-**Keywords**: 3D Medical Image Synthesis, Rectified Flow, Region-specific Contrastive Loss, Latent Diffusion Model, Data Augmentation
+**Keywords**: 3D Medical Image Synthesis, Rectified Flow, Region-specific Contrastive Loss, Latent Diffusion Model, Data Augmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/](https://en.papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/)  
 
 ## TL;DR
 

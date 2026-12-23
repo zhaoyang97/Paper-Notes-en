@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 64f8338e4e4811fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mirror Flow Matching with Heavy-Tailed Priors for Generative Modeling on Convex Domains
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 64f8338e4e4811fa
 **Code**: Provided in supplementary material  
 **Area**: Constrained Generative Modeling / Flow Matching Theory  
 **Keywords**: Flow Matching, Mirror Map, Heavy-tailed Distribution, Student-t Prior, Convex Constrained Generation, Wasserstein Convergence Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/](https://en.papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/)  
 
 ## TL;DR
 Addressing constrained generative modeling on convex domains, this paper identifies two major issues: "log-barrier mirror maps induce heavy-tailed dual distributions" and "mismatch between Gaussian priors and heavy-tailed targets." It proposes **Regularized Mirror Flow Matching** with a **Student-t prior**, which ensures finite moments for the dual distribution and provides the first theoretical guarantee of polynomial tail bounds for space-time Lipschitz velocity fields and Wasserstein convergence rates.

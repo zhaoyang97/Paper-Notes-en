@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 764b45d231276e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseCoop: Cooperative Perception with Kinematic-Grounded Queries
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.06838](https://arxiv.org/abs/2512.06838)  
 **Code**: [github.com/wang-jh18-SVM/SparseCoop](https://github.com/wang-jh18-SVM/SparseCoop)  
 **Area**: Autonomous Driving
-**Keywords**: Cooperative Perception, Sparse Query, 3D Object Detection & Tracking, V2X Communication, Vehicle-Road Cooperation
+**Keywords**: Cooperative Perception, Sparse Query, 3D Object Detection & Tracking, V2X Communication, Vehicle-Road Cooperation  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/](https://en.papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/)  
 
 ## TL;DR
 

@@ -14,12 +14,16 @@ tags:
 content_hash: 1e5200f4af34b63c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixelDiT2: Representation-Grounded Pixel Diffusion Transformers
 
 **Conference**: NeurIPS2026  
 **arXiv**: [2609.24919](https://arxiv.org/abs/2609.24919)  
 **Area**: Image Generation  
 **Keywords**: pixel-space diffusion, representation grounding, frozen vision encoder, spatial adaptive layer normalization, classifier-free guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers/](https://en.papernotes.org/NeurIPS2026/image_generation/pixeldit2_representation-grounded_pixel_diffusion_transformers/)  
 
 ## TL;DR
 

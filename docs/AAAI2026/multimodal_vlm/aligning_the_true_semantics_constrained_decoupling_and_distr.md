@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 645296141f6b36ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning the True Semantics: Constrained Decoupling and Distribution Sampling for Cross-Modal Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.05566v1](https://arxiv.org/abs/2603.05566v1)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Cross-modal alignment, embedding decoupling, distribution sampling, image-text retrieval, contrastive learning
+**Keywords**: Cross-modal alignment, embedding decoupling, distribution sampling, image-text retrieval, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/](https://en.papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/)  
 
 ## TL;DR
 This paper proposes the CDDS algorithm, which decouples embeddings into semantic and modality components via a dual-path UNet, and employs a distribution sampling method to achieve cross-modal semantic alignment indirectly, avoiding distribution distortion caused by directly adjusting embeddings. CDDS surpasses the state of the art by 6.6%–14.2% on Flickr30K and MS-COCO.

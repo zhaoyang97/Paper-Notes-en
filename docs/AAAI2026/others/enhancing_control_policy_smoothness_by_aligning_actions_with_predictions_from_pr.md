@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 419ec89ca4c460de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Control Policy Smoothness by Aligning Actions with Predictions from Preceding States
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.18479](https://arxiv.org/abs/2601.18479)  
 **Code**: [https://github.com/AIRLABkhu/ASAP](https://github.com/AIRLABkhu/ASAP)  
 **Area**: Other
-**Keywords**: Reinforcement Learning, Action Smoothing, Lipschitz Constraint, Policy Smoothness, Robot Control
+**Keywords**: Reinforcement Learning, Action Smoothing, Lipschitz Constraint, Policy Smoothness, Robot Control  
+**Web**: [https://en.papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/](https://en.papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/)  
 
 ## TL;DR
 

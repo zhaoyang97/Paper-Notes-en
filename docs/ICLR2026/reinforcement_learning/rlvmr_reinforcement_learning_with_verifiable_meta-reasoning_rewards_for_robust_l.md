@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 492725ded204f56d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlvmr_reinforcement_learning_with_verifiable_meta-reasoning_rewards_for_robust_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlvmr_reinforcement_learning_with_verifiable_meta-reasoning_rewards_for_robust_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLVMR: Reinforcement Learning with Verifiable Meta-Reasoning Rewards for Robust Long-Horizon Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cTbAevdwBE](https://openreview.net/forum?id=cTbAevdwBE)  
 **Code**: None  
 **Area**: Agent / Reinforcement Learning / LLM Reasoning  
-**Keywords**: Long-horizon Agents, Process Rewards, Metacognition, GRPO, Verifiable Rewards
+**Keywords**: Long-horizon Agents, Process Rewards, Metacognition, GRPO, Verifiable Rewards  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rlvmr_reinforcement_learning_with_verifiable_meta-reasoning_rewards_for_robust_l/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlvmr_reinforcement_learning_with_verifiable_meta-reasoning_rewards_for_robust_l/)  
 
 ## TL;DR
 To address the problem where end-to-end RL, which "only rewards final success," reinforces redundant and deviated reasoning paths, RLVMR enables agents to explicitly label cognitive steps using four tags—`<planning>/<explore>/<reflection>/<monitor>`. It issues verifiable dense rewards for these meta-reasoning behaviors via programmatic rules, optimized with GRPO-MR using dual-level advantages. A 7B model achieved an 83.6% success rate on the most difficult unseen task split (L2) of ALFWorld while significantly reducing invalid and repeated actions.

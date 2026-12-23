@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cd11cdf325b77907
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/ciard_cyclic_iterative_adversarial_robustness_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/ciard_cyclic_iterative_adversarial_robustness_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CIARD: Cyclic Iterative Adversarial Robustness Distillation
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: cd11cdf325b77907
 **Code**: [https://github.com/eminentgu/CIARD](https://github.com/eminentgu/CIARD)  
 **Institution**: NJUST, HKUST(GZ), INSAIT Sofia University, Peking University
 **Area**: Model Compression / Adversarial Robustness Distillation / Knowledge Distillation
-**Keywords**: adversarial robustness distillation, knowledge distillation, adversarial training, dual-teacher, contrastive push loss, model compression
+**Keywords**: adversarial robustness distillation, knowledge distillation, adversarial training, dual-teacher, contrastive push loss, model compression  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/ciard_cyclic_iterative_adversarial_robustness_distillation/](https://en.papernotes.org/ICCV2025/model_compression/ciard_cyclic_iterative_adversarial_robustness_distillation/)  
 
 ## TL;DR
 This paper proposes CIARD, which addresses the optimization objective conflict between the clean teacher and robust teacher in dual-teacher ARD frameworks via a Contrastive Push Loss, and introduces an Iterative Teacher Training (ITT) strategy to continuously update the robust teacher and prevent performance degradation. CIARD simultaneously improves adversarial robustness by +3.53% and clean accuracy by +5.87% on CIFAR-10/100 and Tiny-ImageNet.

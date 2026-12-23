@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa0623bdd5ece1da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/federated_modality-specific_encoders_and_partially_personalized_fusion_decoder_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/federated_modality-specific_encoders_and_partially_personalized_fusion_decoder_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Modality-specific Encoders and Partially Personalized Fusion Decoder for Multimodal Brain Tumor Segmentation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.04887](https://arxiv.org/abs/2603.04887)  
 **Code**: [GitHub](https://github.com/ccarliu/FedMEPD)  
 **Area**: Medical Image  
-**Keywords**: federated learning, brain tumor segmentation, multimodal MRI, personalized FL, missing modality
+**Keywords**: federated learning, brain tumor segmentation, multimodal MRI, personalized FL, missing modality  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/federated_modality-specific_encoders_and_partially_personalized_fusion_decoder_f/](https://en.papernotes.org/CVPR2025/medical_imaging/federated_modality-specific_encoders_and_partially_personalized_fusion_decoder_f/)  
 
 ## TL;DR
 

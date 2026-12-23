@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 321aadc279e4e1a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/wikiseeker_rethinking_the_role_of_vision-language_models_in_knowledge-based_visu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/wikiseeker_rethinking_the_role_of_vision-language_models_in_knowledge-based_visu/) for clean math rendering, diagrams, and cross-venue search.
+
 # WikiSeeker: Rethinking the Role of Vision-Language Models in Knowledge-Based Visual Question Answering
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05818](https://arxiv.org/abs/2604.05818)  
 **Code**: [https://github.com/zhuyjan/WikiSeeker](https://github.com/zhuyjan/WikiSeeker)  
 **Area**: Multi-modal VLM  
-**Keywords**: KB-VQA, Multi-modal RAG, Query Rewriting, Reinforcement Learning, Retrieval-Augmented Generation
+**Keywords**: KB-VQA, Multi-modal RAG, Query Rewriting, Reinforcement Learning, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/wikiseeker_rethinking_the_role_of_vision-language_models_in_knowledge-based_visu/](https://en.papernotes.org/ACL2026/multimodal_vlm/wikiseeker_rethinking_the_role_of_vision-language_models_in_knowledge-based_visu/)  
 
 ## TL;DR
 

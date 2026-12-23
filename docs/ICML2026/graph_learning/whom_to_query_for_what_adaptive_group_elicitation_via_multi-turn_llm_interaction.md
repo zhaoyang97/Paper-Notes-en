@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4133d315bbf33da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Whom to Query for What: Adaptive Group Elicitation via Multi-Turn LLM Interactions
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a4133d315bbf33da
 **Code**: https://github.com/ZDCSlab/Group-Adaptive-Elicitation  
 **Area**: Graph Learning / LLM Interactive Group Modeling  
 **Keywords**: Adaptive Elicitation, Group Preferences, Heterogeneous Graph Neural Networks, Information Gain, Missing Response Imputation  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/](https://en.papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/)  
 
 ## TL;DR
 This paper extends multi-turn questionnaire-style elicitation from the decision of "what question to ask" to a joint decision of "whom to query and what to query." It utilizes LLMs to estimate the information gain of questions and heterogeneous GNNs to propagate and impute missing responses across a group relationship graph, thereby recovering group preferences faster under a limited respondent budget.

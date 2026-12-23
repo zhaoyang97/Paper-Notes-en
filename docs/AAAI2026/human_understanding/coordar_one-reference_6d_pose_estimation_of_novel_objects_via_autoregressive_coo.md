@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dde33633852e0a9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoordAR: One-Reference 6D Pose Estimation of Novel Objects via Autoregressive Coordinate Map Generation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.12919](https://arxiv.org/abs/2511.12919)  
 **Code**: [Project Page](https://sjtu-visys-team.github.io/CoordAR)  
 **Area**: Human Understanding
-**Keywords**: 6D pose estimation, autoregressive, coordinate map, VQ-VAE, single reference view
+**Keywords**: 6D pose estimation, autoregressive, coordinate map, VQ-VAE, single reference view  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/](https://en.papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/)  
 
 ## TL;DR
 

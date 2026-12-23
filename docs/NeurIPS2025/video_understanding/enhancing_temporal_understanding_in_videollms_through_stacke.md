@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 75f41992aac5671a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Temporal Understanding in Video-LLMs through Stacked Temporal Attention in Vision Encoders
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 75f41992aac5671a
 - **Authors**: Ali Rasekh, Erfan Bagheri Soula, Omid Daliran, Simon Gottschalk, Mohsen Fayyaz
 - **Institutions**: Leibniz University Hannover / L3S Research Center, Microsoft
 - **Code**: https://alirasekh.github.io/STAVEQ2/
+- **Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/](https://en.papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/)
 
 ## TL;DR
 This paper proposes STAVEQ2, which inserts parameter-efficient Stacked Temporal Attention (STA) modules into the Vision Encoder to address fundamental architectural deficiencies in existing Video-LLMs for fine-grained temporal understanding (e.g., distinguishing "pulling from left to right" vs. "pulling from right to left"), achieving up to 5.5% improvement on VITATECS/MVBench/Video-MME.

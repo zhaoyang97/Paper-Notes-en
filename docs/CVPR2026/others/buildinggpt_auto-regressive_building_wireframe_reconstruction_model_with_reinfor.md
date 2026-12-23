@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 58aa61a910cbe2d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # BuildingGPT: Auto-Regressive Building Wireframe Reconstruction Model with Reinforcement Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 58aa61a910cbe2d2
 **Code**: https://github.com/3dv-casia/BuildingGPT/  
 **Area**: Others  
 **Keywords**: Building wireframe reconstruction, auto-regressive generation, point cloud, DPO, tokenization  
+**Web**: [https://en.papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/](https://en.papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/)  
 
 ## TL;DR
 BuildingGPT reformulates "building wireframe reconstruction from point clouds" as a sequence generation problem: it first encodes wireframes into discrete tokens using a hierarchical tokenization scheme in the order of "foundation → wall → roof," then generates tokens sequentially using a point-cloud-conditioned auto-regressive Transformer. Finally, it employs DPO post-training based on a custom Preference Score Function (PSF) to align with human preferences for geometric accuracy and topological correctness, comprehensively surpassing detection-based and diffusion-based SOTA on the large-scale MunichWF dataset.

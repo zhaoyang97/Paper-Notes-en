@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d8e3a434a7848e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/when_agents_misremember_collectively_exploring_the_mandela_effect_in_llm-based_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/when_agents_misremember_collectively_exploring_the_mandela_effect_in_llm-based_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Agents "Misremember" Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.00428](https://arxiv.org/abs/2602.00428)  
 **Code**: [github.com/bluedream02/Mandela-Effect](https://github.com/bluedream02/Mandela-Effect)  
 **Area**: LLM Agent  
-**Keywords**: Mandela effect, multi-agent systems, collective false memory, cognitive bias, misinformation
+**Keywords**: Mandela effect, multi-agent systems, collective false memory, cognitive bias, misinformation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/when_agents_misremember_collectively_exploring_the_mandela_effect_in_llm-based_m/](https://en.papernotes.org/ICLR2026/llm_agent/when_agents_misremember_collectively_exploring_the_mandela_effect_in_llm-based_m/)  
 
 ## TL;DR
 

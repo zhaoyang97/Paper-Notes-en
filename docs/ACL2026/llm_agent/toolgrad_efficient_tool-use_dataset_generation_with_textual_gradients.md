@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaeebc5cca3562b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolGrad: Efficient Tool-use Dataset Generation with Textual "Gradients"
 
 **Conference**: ACL2026  
 **arXiv**: [2508.04086](https://arxiv.org/abs/2508.04086)  
 **Code**: https://github.com/zhongyi-zhou/toolgrad  
 **Area**: LLM Agent / Tool-use Data Generation  
-**Keywords**: Tool call, synthetic data, textual gradient, answer-first, API workflow
+**Keywords**: Tool call, synthetic data, textual gradient, answer-first, API workflow  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/](https://en.papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/)  
 
 ## TL;DR
 ToolGrad reverses tool-use data generation from "writing queries first and searching tool chains via DFS" to "generating successfully executable tool chains first and then back-inferring user queries." By using an API selection loop similar to textual gradients to construct ToolGrad-500, the pass rate for data generation reaches 99.8%. Small models like Gemma-3 trained on this data outperform several powerful closed-source models in single-turn tool calling.

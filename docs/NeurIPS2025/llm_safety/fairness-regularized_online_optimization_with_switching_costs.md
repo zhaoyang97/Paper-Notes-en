@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b169ebedc0b6368c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fairness-Regularized Online Optimization with Switching Costs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.11131](https://arxiv.org/abs/2512.11131)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Long-term fairness regularization, switching costs, smoothed online optimization, competitive ratio, Mirror Descent
+**Keywords**: Long-term fairness regularization, switching costs, smoothed online optimization, competitive ratio, Mirror Descent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/](https://en.papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/)  
 
 ## TL;DR
 

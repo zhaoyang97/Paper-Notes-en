@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1715ca8c177966f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hermite Radial Basis Function for Surface Reconstruction via Differentiable Rendering
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1715ca8c177966f6
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Surface Reconstruction, HRBF Implicit Field, Differentiable Rendering, Radial Basis Function, BVH Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/](https://en.papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/)  
 
 ## TL;DR
 Classical Hermite Radial Basis Functions (HRBF) are integrated into a differentiable rendering framework. A global implicit field $F$ is constructed using a set of local RBF basis functions with derivatives. Weights, positions, and scales are optimized end-to-end via multi-view RGB volume rendering. Leveraging BVH-accelerated ray intersection, the method achieves superior Chamfer distances compared to PGSR and Fast Dipole Sums on DTU and BlendedMVS datasets.

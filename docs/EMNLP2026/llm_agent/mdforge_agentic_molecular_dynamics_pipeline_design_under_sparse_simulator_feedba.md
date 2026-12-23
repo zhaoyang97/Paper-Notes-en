@@ -14,13 +14,17 @@ date: 2026-11-09
 content_hash: fac9a29e2d4eb08b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDForge: Agentic Molecular Dynamics Pipeline Design under Sparse Simulator Feedback
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.672/)  
 **Code**: [https://github.com/Zehong-Wang/MDForge](https://github.com/Zehong-Wang/MDForge)  
 **Area**: LLM Agent  
-**Keywords**: molecular dynamics, large language model agent, verbal reinforcement learning, process supervision, free energy calculation
+**Keywords**: molecular dynamics, large language model agent, verbal reinforcement learning, process supervision, free energy calculation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/](https://en.papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/)  
 
 ## TL;DR
 MDForge frames molecular dynamics (MD) pipeline design as open-ended code generation driven by verbal reinforcement learning (Verbal RL), utilizing a multi-expert PRISM arbitration debate to densify sparse, expensive simulation feedback into stage-wise diagnostics and localized code patches, matching human expert pipelines on SAMPL benchmarks and prospectively discovering a picomolar binder verified by wet-lab competition NMR.

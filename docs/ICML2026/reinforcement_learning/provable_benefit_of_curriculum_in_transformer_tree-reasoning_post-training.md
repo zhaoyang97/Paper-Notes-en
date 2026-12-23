@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6107f919fa68bde5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Benefit of Curriculum in Transformer Tree-Reasoning Post-Training
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.07372](https://arxiv.org/abs/2511.07372)  
 **Code**: https://github.com/DakeBU/Curriculum-Post-training (Available)  
 **Area**: LLM Reasoning / Reinforcement Learning / Learning Theory  
-**Keywords**: Curriculum Learning, CoT Post-training, Sample Complexity, Coverage Coefficient, Rejection Sampling
+**Keywords**: Curriculum Learning, CoT Post-training, Sample Complexity, Coverage Coefficient, Rejection Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/](https://en.papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/)  
 
 ## TL;DR
 This paper provides the first rigorous sample complexity proof for "easy-to-hard" curriculum RL post-training: on the state-conditioned autoregressive reasoning trees of transformers, if the curriculum maintains the difficulty ratio of adjacent stages at the level of the $L/p$-th root of the target difficulty, the total sample complexity can be reduced from exponential $(C^\star)^L$ in direct training to polynomial $L\cdot (C^\star)^{p_\max}$ in the curriculum version.

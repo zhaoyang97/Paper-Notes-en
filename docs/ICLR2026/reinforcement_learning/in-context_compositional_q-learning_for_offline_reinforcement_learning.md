@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5e1ddb9f70cc1a7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Compositional Q-Learning for Offline Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5e1ddb9f70cc1a7a
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Offline RL  
 **Keywords**: Offline Reinforcement Learning, In-Context Learning, Linear Transformer, Local Q-function, Compositional Value Estimation, Retrieval Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/)  
 
 ## TL;DR
 ICQL reframes Q-learning in offline RL as an "in-context inference" problem—given a query state, it retrieves the top-k similar transitions from the offline dataset and uses a linear Transformer to **infer a local Q-function on the fly** from this local context. This bypasses the difficulty of fitting a single global Q-network to all sub-tasks, achieving improvements of up to 16.4%, 8.8%, and 6.3% on D4RL Kitchen, MuJoCo, and Adroit, respectively.

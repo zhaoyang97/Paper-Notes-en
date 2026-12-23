@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb62fdb2bcf02942
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.14674](https://arxiv.org/abs/2506.14674)  
 **Code**: [GitHub](https://github.com/lingli1996/GLOBE)  
 **Area**: Multimodal VLM
-**Keywords**: Image geo-localization, visual reasoning, GRPO reinforcement learning, data distillation, interpretable reasoning
+**Keywords**: Image geo-localization, visual reasoning, GRPO reinforcement learning, data distillation, interpretable reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/)  
 
 ## TL;DR
 This paper proposes GLOBE — an LVLM-based image geo-localization system trained via GRPO reinforcement learning. By constructing MP16-Reason, a reasoning-oriented dataset with localizability assessment, visual-clue reasoning chains, and geographic accuracy annotations, GLOBE surpasses SOTA methods trained on millions of samples as well as large-scale open-source VLMs using only 33K training examples across multiple benchmarks.

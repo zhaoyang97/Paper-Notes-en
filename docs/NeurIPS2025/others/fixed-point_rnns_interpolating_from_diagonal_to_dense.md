@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 73da11d525a4b62d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/fixed-point_rnns_interpolating_from_diagonal_to_dense/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/fixed-point_rnns_interpolating_from_diagonal_to_dense/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fixed-Point RNNs: Interpolating from Diagonal to Dense
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.10799](https://arxiv.org/abs/2503.10799)  
 **Code**: None (not yet released)  
 **Area**: Sequence Modeling / State Space Models
-**Keywords**: Fixed-Point Iteration, Dense Linear RNN, State-Space Model, Mamba, State Tracking
+**Keywords**: Fixed-Point Iteration, Dense Linear RNN, State-Space Model, Mamba, State Tracking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/fixed-point_rnns_interpolating_from_diagonal_to_dense/](https://en.papernotes.org/NeurIPS2025/others/fixed-point_rnns_interpolating_from_diagonal_to_dense/)  
 
 ## TL;DR
 

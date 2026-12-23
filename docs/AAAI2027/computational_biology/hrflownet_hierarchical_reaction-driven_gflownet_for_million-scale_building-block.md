@@ -14,6 +14,9 @@ tags:
 content_hash: add718282ce1f8fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/computational_biology/hrflownet_hierarchical_reaction-driven_gflownet_for_million-scale_building-block/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/computational_biology/hrflownet_hierarchical_reaction-driven_gflownet_for_million-scale_building-block/) for clean math rendering, diagrams, and cross-venue search.
+
 # HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
@@ -21,6 +24,7 @@ content_hash: add718282ce1f8fc
 **Code**: [https://github.com/KaiZhao-bjut/HRFlowNet](https://github.com/KaiZhao-bjut/HRFlowNet)  
 **Area**: Computational Biology  
 **Keywords**: reaction-driven molecular generation, GFlowNet, hierarchical policy, million-scale building blocks, retrosynthetic recoverability  
+**Web**: [https://en.papernotes.org/AAAI2027/computational_biology/hrflownet_hierarchical_reaction-driven_gflownet_for_million-scale_building-block/](https://en.papernotes.org/AAAI2027/computational_biology/hrflownet_hierarchical_reaction-driven_gflownet_for_million-scale_building-block/)  
 
 ## TL;DR
 

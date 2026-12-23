@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aff3b52a628bb0de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/when_token_pruning_is_worse_than_random_understanding_visual_token_information_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/when_token_pruning_is_worse_than_random_understanding_visual_token_information_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Token Pruning is Worse than Random: Understanding Visual Token Information in VLLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.07580](https://arxiv.org/abs/2512.07580)  
 **Code**: [https://github.com/YahongWang1/Information-Horizon](https://github.com/YahongWang1/Information-Horizon)  
 **Area**: Multimodal VLM  
-**Keywords**: token pruning, information horizon, visual token information, random pruning, VLM inference acceleration
+**Keywords**: token pruning, information horizon, visual token information, random pruning, VLM inference acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/when_token_pruning_is_worse_than_random_understanding_visual_token_information_i/](https://en.papernotes.org/CVPR2026/vlm_efficiency/when_token_pruning_is_worse_than_random_understanding_visual_token_information_i/)  
 
 ## TL;DR
 This paper discovers that existing token pruning methods perform worse than random pruning in deep layers of VLLMs. It proposes a method to quantify visual token information based on output probability variations, revealing the "Information Horizon"—a critical layer where visual token information uniformly dissipates to zero. This horizon is dynamically influenced by task visual complexity and model capability, and the study proves that integrating simple random pruning effectively enhances existing methods.

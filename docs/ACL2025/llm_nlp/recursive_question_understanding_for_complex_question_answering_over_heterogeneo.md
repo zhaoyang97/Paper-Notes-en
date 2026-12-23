@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f1dd9019c1532b7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/recursive_question_understanding_for_complex_question_answering_over_heterogeneo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/recursive_question_understanding_for_complex_question_answering_over_heterogeneo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recursive Question Understanding for Complex Question Answering over Heterogeneous Personal Data
 
 **Conference**: ACL2025  
@@ -23,6 +26,7 @@ content_hash: f1dd9019c1532b7a
 **Code**: [reqap.mpi-inf.mpg.de](https://reqap.mpi-inf.mpg.de/)  
 **Area**: LLM (Other)  
 **Keywords**: personal data QA, heterogeneous data, question decomposition, operator tree, on-device deployment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/recursive_question_understanding_for_complex_question_answering_over_heterogeneo/](https://en.papernotes.org/ACL2025/llm_nlp/recursive_question_understanding_for_complex_question_answering_over_heterogeneo/)  
 
 ## TL;DR
 

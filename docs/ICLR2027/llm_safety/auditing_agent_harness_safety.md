@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: e6506456c349d591
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auditing Agent Harness Safety
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.14271](https://arxiv.org/abs/2605.14271)  
 **Paper**: [Project Page](https://harnessaudit.github.io)  
 **Area**: Safety  
-**Keywords**: Agent Safety Auditing, Agent Harness, Trajectory-Level Evaluation, Multi-Agent Safety, Information-Flow Constraints
+**Keywords**: Agent Safety Auditing, Agent Harness, Trajectory-Level Evaluation, Multi-Agent Safety, Information-Flow Constraints  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/](https://en.papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/)  
 
 ## TL;DR
 This paper introduces HarnessAudit, a full-trajectory safety auditing framework for LLM agent execution harnesses, together with HarnessAudit-Bench (210 tasks across 8 real-world domains), auditing boundary compliance, execution fidelity, and system stability via hidden evidence channels and showing that task completion is systematically misaligned with safe execution across frontier models and multi-agent frameworks.

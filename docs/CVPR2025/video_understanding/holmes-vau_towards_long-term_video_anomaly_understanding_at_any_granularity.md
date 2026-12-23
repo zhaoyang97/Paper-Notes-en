@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8448d635ce2e682
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Holmes-VAU: Towards Long-term Video Anomaly Understanding at Any Granularity
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06171](https://arxiv.org/abs/2412.06171)  
 **Code**: [https://github.com/pipixin321/HolmesVAU](https://github.com/pipixin321/HolmesVAU)  
 **Area**: Image Segmentation  
-**Keywords**: Video Anomaly Understanding, Multi-granularity Annotation, Anomaly-focused Temporal Sampling, Multimodal Large Language Models, Hierarchical Instruction Data
+**Keywords**: Video Anomaly Understanding, Multi-granularity Annotation, Anomaly-focused Temporal Sampling, Multimodal Large Language Models, Hierarchical Instruction Data  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/](https://en.papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/)  
 
 ## TL;DR
 

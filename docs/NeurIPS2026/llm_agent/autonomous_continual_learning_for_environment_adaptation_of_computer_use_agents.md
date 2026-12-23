@@ -15,6 +15,9 @@ tags:
 - automatic evaluation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=FHgXFf6vU1](https://openreview.net/forum?id=FHgXFf6vU1)  
 **Code**: [https://github.com/OSU-NLP-Group/ACuRL](https://github.com/OSU-NLP-Group/ACuRL)  
 **Area**: LLM Agent  
-**Keywords**: computer-use agents, continual learning, reinforcement learning, curriculum learning, automatic evaluation
+**Keywords**: computer-use agents, continual learning, reinforcement learning, curriculum learning, automatic evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/)  
 
 ## TL;DR
 Presents ACuRL, an autonomous curriculum reinforcement learning framework for computer-use agents that continuously adapts models to target environments without human data via capability-guided task generation and state-difference-based trajectory evaluation.

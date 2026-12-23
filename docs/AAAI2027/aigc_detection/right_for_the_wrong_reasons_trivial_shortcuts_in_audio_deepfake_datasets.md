@@ -12,12 +12,16 @@ tags:
 content_hash: 8c474af16018b744
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/aigc_detection/right_for_the_wrong_reasons_trivial_shortcuts_in_audio_deepfake_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/aigc_detection/right_for_the_wrong_reasons_trivial_shortcuts_in_audio_deepfake_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.07089](https://arxiv.org/abs/2612.07089)  
 **Area**: AIGC Detection  
 **Keywords**: audio deepfake detection, shortcut learning, dataset auditing, out-of-domain evaluation, false-positive rate  
+**Web**: [https://en.papernotes.org/AAAI2027/aigc_detection/right_for_the_wrong_reasons_trivial_shortcuts_in_audio_deepfake_datasets/](https://en.papernotes.org/AAAI2027/aigc_detection/right_for_the_wrong_reasons_trivial_shortcuts_in_audio_deepfake_datasets/)  
 
 ## TL;DR
 

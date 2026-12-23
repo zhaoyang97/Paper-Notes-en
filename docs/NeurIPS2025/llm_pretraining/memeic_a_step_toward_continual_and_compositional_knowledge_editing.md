@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbc7def8263d6a2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memeic_a_step_toward_continual_and_compositional_knowledge_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memeic_a_step_toward_continual_and_compositional_knowledge_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemEIC: A Step Toward Continual and Compositional Knowledge Editing
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.25798](https://arxiv.org/abs/2510.25798)  
 **Code**: [MemEIC/MemEIC](https://github.com/MemEIC/MemEIC)  
 **Area**: LLM Pretraining  
-**Keywords**: Knowledge Editing, LVLM, Continual Learning, Compositional Reasoning, LoRA, External Memory
+**Keywords**: Knowledge Editing, LVLM, Continual Learning, Compositional Reasoning, LoRA, External Memory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/memeic_a_step_toward_continual_and_compositional_knowledge_editing/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/memeic_a_step_toward_continual_and_compositional_knowledge_editing/)  
 
 ## TL;DR
 

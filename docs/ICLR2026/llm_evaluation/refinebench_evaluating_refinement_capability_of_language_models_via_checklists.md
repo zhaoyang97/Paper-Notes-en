@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa4cc4c56a824972
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefineBench: Evaluating Refinement Capability of Language Models via Checklists
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GYJFJz9Dy5](https://openreview.net/forum?id=GYJFJz9Dy5)  
 **Code**: TBD (Website / Code / Dataset links provided in paper)  
 **Area**: LLM Evaluation / Benchmark  
-**Keywords**: Self-correction, Guided refinement, Checklist evaluation, Multi-round interaction, Reasoning models
+**Keywords**: Self-correction, Guided refinement, Checklist evaluation, Multi-round interaction, Reasoning models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/](https://en.papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/)  
 
 ## TL;DR
 The authors propose RefineBench—a multi-round refinement evaluation benchmark covering 11 domains and 1,000 difficult problems scored via "checklists." By systematically distinguishing between "self-refinement (no feedback)" and "guided refinement (with feedback)," the study finds that even frontier models like Gemini-2.5-Pro and GPT-5 achieve extremely low scores (31.3%/29.1%) after five rounds of self-refinement. However, they approach near-perfect scores when explicitly told "what is wrong," suggesting that current models do not lack the capability to "refine" but rather the capability to "detect their own errors."

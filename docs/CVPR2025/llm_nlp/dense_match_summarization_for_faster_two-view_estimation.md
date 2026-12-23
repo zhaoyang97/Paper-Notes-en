@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3f88a2266526cb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense Match Summarization for Faster Two-view Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.02893](https://arxiv.org/abs/2506.02893)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Dense matching, Two-view pose estimation, RANSAC acceleration, Match sparsification, Geometric constraint summarization
+**Keywords**: Dense matching, Two-view pose estimation, RANSAC acceleration, Match sparsification, Geometric constraint summarization  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/](https://en.papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/)  
 
 ## TL;DR
 This paper proposes a dense match summarization scheme that compresses over 10,000 dense matches into approximately 1% representative matches through clustering and representative match selection. It encodes the geometric constraints of each cluster into a 9×9 matrix, achieving a 10× to 100× speedup for robust RANSAC estimation with negligible accuracy loss.

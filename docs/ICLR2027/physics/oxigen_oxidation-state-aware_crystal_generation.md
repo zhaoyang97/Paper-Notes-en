@@ -14,13 +14,17 @@ content_hash: 22be9a656fb85428
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/oxigen_oxidation-state-aware_crystal_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/oxigen_oxidation-state-aware_crystal_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OxiGen: Oxidation-State-Aware Crystal Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.08296](https://arxiv.org/abs/2610.08296)  
 **OpenReview**: [https://openreview.net/forum?id=EYa8WSk9aA](https://openreview.net/forum?id=EYa8WSk9aA)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: crystal generation, oxidation states, discrete diffusion, finite-state automaton, charge neutrality
+**Keywords**: crystal generation, oxidation states, discrete diffusion, finite-state automaton, charge neutrality  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/oxigen_oxidation-state-aware_crystal_generation/](https://en.papernotes.org/ICLR2027/physics/oxigen_oxidation-state-aware_crystal_generation/)  
 
 ## TL;DR
 OxiGen is an oxidation-state-aware crystal diffusion model that explicitly generates element-oxidation-state species and enforces exact global charge neutrality during sampling via dynamic programming over a finite-state automaton, substantially improving oxidation-state fidelity and the rate of stable, unique, and novel (S.U.N.) crystals.

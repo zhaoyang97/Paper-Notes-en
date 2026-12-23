@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bedf584fdaf0928e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # MergOPT: A Merge-Aware Optimizer for Robust Model Merging
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: bedf584fdaf0928e
 **Code**: To be confirmed  
 **Area**: Model Merging / Model Compression  
 **Keywords**: Model Merging, Distributionally Robust Optimization, Task Vectors, Merge-Aware Fine-Tuning, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/](https://en.papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/)  
 
 ## TL;DR
 By shifting "merging" considerations forward to the fine-tuning stage, MergOPT models "other experts to be merged" as adversarial perturbations in the weight space during training. Using distributionally robust optimization (DRO), it trains experts that are naturally more robust to merging, achieving a gain of 3.5% (up to 9.5%) in subsequent merging with almost no additional training cost.

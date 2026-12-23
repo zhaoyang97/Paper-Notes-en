@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4fadee0cc34d842d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_generation/asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_generation/asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AsymRnR: Video Diffusion Transformers Acceleration with Asymmetric Reduction and Restoration
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 4fadee0cc34d842d
 **Code**: [https://github.com/wenhao728/AsymRnR](https://github.com/wenhao728/AsymRnR)  
 **Area**: Image/Video Restoration  
 **Keywords**: Video Generation Acceleration, Diffusion Transformer, Token Reduction, Asymmetric Strategy, Training-free  
+**Web**: [https://en.papernotes.org/ICML2025/video_generation/asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/](https://en.papernotes.org/ICML2025/video_generation/asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/)  
 
 ## TL;DR
 Proposes AsymRnR—a training-free video DiT acceleration method. Based on the observation that redundancy levels vary across different attention components (Q/K/V), layers, and denoising steps, it asymmetrically reduces tokens to achieve lossless acceleration.

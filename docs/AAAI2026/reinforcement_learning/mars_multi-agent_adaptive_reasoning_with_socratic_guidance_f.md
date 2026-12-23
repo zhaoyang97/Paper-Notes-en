@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f72dc65800e2cc95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS: Multi-Agent Adaptive Reasoning with Socratic Guidance for Automated Prompt Optimization
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: f72dc65800e2cc95
 **Code**: [https://github.com/exoskeletonzj/MARS](https://github.com/exoskeletonzj/MARS)  
 **Area**: Reinforcement Learning  
 **Keywords**: Automated Prompt Optimization, Socratic Dialogue, POMDP, Teacher-Critic-Student, Pseudo-Gradient  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/](https://en.papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/)  
 
 ## TL;DR
 This paper proposes MARS, a five-agent framework for automated prompt optimization (APO): a Planner generates task-specific optimization trajectories; a Teacher-Critic-Student triad conducts Socratic dialogue for iterative prompt refinement (simulating pseudo-gradient descent in text space); and a Target agent executes the prompt and provides feedback. The entire process is modeled as a POMDP. MARS outperforms the previous SOTA (PE2) by 6.04% on general tasks and 6.42% on domain-specific tasks across 17 datasets, requiring only 1-shot training data.

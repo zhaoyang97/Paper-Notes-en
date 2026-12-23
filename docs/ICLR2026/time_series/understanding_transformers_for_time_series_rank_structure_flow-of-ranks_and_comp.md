@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77a0ce2414245f22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Transformers for Time Series: Rank Structure, Flow-of-ranks, and Compressibility
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=axR2KZwaD3](https://openreview.net/forum?id=axR2KZwaD3)  
 **Code**: https://github.com/amazon-science/tsfm-compression  
 **Area**: Time Series / Interpretability / Model Compression  
-**Keywords**: Time Series Foundation Models, Numerical Rank, Low-rank Attention, flow-of-ranks, Chronos Compression
+**Keywords**: Time Series Foundation Models, Numerical Rank, Low-rank Attention, flow-of-ranks, Chronos Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/](https://en.papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/)  
 
 ## TL;DR
 This paper analyzes Time Series Transformers from the perspective of "numerical rank." It proves that patch embeddings of time series naturally fall into extremely low-rank subspaces, allowing $Q/K/V$ attention matrices to be approximated by low-rank counterparts. It proposes the "flow-of-ranks" to explain why rank grows with depth and why shallow layers are most compressible. Based on these insights, the time series foundation model Chronos is compressed to achieve a 65% reduction in inference time and 81% in VRAM with no loss in accuracy.

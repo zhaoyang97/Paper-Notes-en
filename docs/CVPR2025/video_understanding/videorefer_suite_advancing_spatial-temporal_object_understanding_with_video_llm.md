@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8186758996506950
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/videorefer_suite_advancing_spatial-temporal_object_understanding_with_video_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/videorefer_suite_advancing_spatial-temporal_object_understanding_with_video_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoRefer Suite: Advancing Spatial-Temporal Object Understanding with Video LLM
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.00599](https://arxiv.org/abs/2501.00599)  
 **Code**: Available (Project Page + Code links)  
 **Area**: Video Understanding  
-**Keywords**: Video Region Understanding, Object-level Instruction Data, Spatial-Temporal Object Encoder, Video LLMs, Fine-grained Understanding
+**Keywords**: Video Region Understanding, Object-level Instruction Data, Spatial-Temporal Object Encoder, Video LLMs, Fine-grained Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/videorefer_suite_advancing_spatial-temporal_object_understanding_with_video_llm/](https://en.papernotes.org/CVPR2025/video_understanding/videorefer_suite_advancing_spatial-temporal_object_understanding_with_video_llm/)  
 
 ## TL;DR
 VideoRefer Suite is a systematic system consisting of a dataset (700K object-level video instruction data), a model (a spatial-temporal object encoder enabling pixel-level region understanding), and a benchmark (multi-dimensional evaluation) to empower Video LLMs with the ability to perceive, reason about, and retrieve any object in a video at any timestamp.

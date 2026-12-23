@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6c308c4ed486ecb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnoStyler: Text-Driven Localized Anomaly Generation via Lightweight Style Transfer
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06687v1](https://arxiv.org/abs/2511.06687v1)  
 **Code**: [https://github.com/yulimso/AnoStyler](https://github.com/yulimso/AnoStyler)  
 **Area**: Image Generation
-**Keywords**: Anomaly Generation, Zero-Shot, Style Transfer, CLIP, Industrial Defect Detection
+**Keywords**: Anomaly Generation, Zero-Shot, Style Transfer, CLIP, Industrial Defect Detection  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/](https://en.papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/)  
 
 ## TL;DR
 This work formulates zero-shot anomaly generation as a text-guided localized style transfer problem. A lightweight U-Net trained with CLIP-based losses stylizes masked regions of normal images into semantically aligned anomalous images. With only 263M total parameters (0.61M trainable), AnoStyler surpasses diffusion-based baselines on MVTec-AD and VisA while significantly improving downstream anomaly detection performance.

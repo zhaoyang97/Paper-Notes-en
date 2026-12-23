@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7abf5b27c912a278
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persona-Pruner: Sculpting Lightweight Models for Role-Playing
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.14695](https://arxiv.org/abs/2606.14695)  
 **Code**: https://github.com/jsu-kim/Persona-Pruner  
 **Area**: Model Compression / Role-playing LLM  
-**Keywords**: Structured Pruning, Role-playing, FFN Sub-network, Differentiable Mask, Data Synthesis
+**Keywords**: Structured Pruning, Role-playing, FFN Sub-network, Differentiable Mask, Data Synthesis  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/](https://en.papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/)  
 
 ## TL;DR
 Instead of equipping every character with a full general-purpose large model, this work uses only a text-based persona description to synthesize persona-specific calibration data. It then learns a binary mask on the intermediate dimensions of FFNs to "sculpt" the sub-network responsible for the character's identity from the base model. Under 50% sparsity, it recovers up to 93.8% of the performance loss in role-playing scores compared to the strongest pruning baselines while preserving general capabilities.

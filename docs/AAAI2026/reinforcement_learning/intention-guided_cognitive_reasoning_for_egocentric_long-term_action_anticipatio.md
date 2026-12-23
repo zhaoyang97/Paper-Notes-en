@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf68bd9013f265fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/intention-guided_cognitive_reasoning_for_egocentric_long-term_action_anticipatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/intention-guided_cognitive_reasoning_for_egocentric_long-term_action_anticipatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intention-Guided Cognitive Reasoning for Egocentric Long-Term Action Anticipation
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01742](https://arxiv.org/abs/2508.01742)  
 **Code**: [github.com/CorrineQiu/INSIGHT](https://github.com/CorrineQiu/INSIGHT)  
 **Area**: Reinforcement Learning
-**Keywords**: Long-term action anticipation, egocentric video, hand-object interaction, cognitive reasoning, GRPO
+**Keywords**: Long-term action anticipation, egocentric video, hand-object interaction, cognitive reasoning, GRPO  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/intention-guided_cognitive_reasoning_for_egocentric_long-term_action_anticipatio/](https://en.papernotes.org/AAAI2026/reinforcement_learning/intention-guided_cognitive_reasoning_for_egocentric_long-term_action_anticipatio/)  
 
 ## TL;DR
 

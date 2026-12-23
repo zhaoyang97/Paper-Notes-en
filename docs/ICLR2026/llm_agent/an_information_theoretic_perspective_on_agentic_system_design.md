@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bc8c60e00c1e4c2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Information Theoretic Perspective on Agentic System Design
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bc8c60e00c1e4c2d
 **Code**: To be confirmed  
 **Area**: LLM Agent / Multi-Agent Systems  
 **Keywords**: Compressor-predictor systems, Mutual Information estimation, Rate-Distortion theory, Information Bottleneck, Local-Cloud collaboration, Deep Research  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/](https://en.papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/)  
 
 ## TL;DR
 This paper abstracts the common paradigm in agentic systems—where a smaller model compresses context and a larger model performs reasoning on the compressed output—as a noisy channel. It utilizes a mutual information estimator, directly computable by inference engines, to measure compression quality. This approach provides a task-agnostic answer to the resource allocation problem: compute should be "front-loaded" toward the compressor rather than the predictor.

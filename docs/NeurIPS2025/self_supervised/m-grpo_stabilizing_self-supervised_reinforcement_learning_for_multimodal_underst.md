@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ca8942e390e319dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/) for clean math rendering, diagrams, and cross-venue search.
+
 # M-GRPO: Stabilizing Self-Supervised Reinforcement Learning for Large Language Models with Momentum-Anchored Policy Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.13070](https://arxiv.org/abs/2512.13070)  
 **Code**: [https://github.com/M_GRPO](https://github.com/M_GRPO)  
 **Area**: Self-Supervised Learning
-**Keywords**: self-supervised reinforcement learning, policy collapse, momentum anchoring, GRPO, entropy filtering, pseudo-labels
+**Keywords**: self-supervised reinforcement learning, policy collapse, momentum anchoring, GRPO, entropy filtering, pseudo-labels  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/](https://en.papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/)  
 
 ## TL;DR
 

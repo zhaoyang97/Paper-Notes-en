@@ -14,12 +14,16 @@ tags:
 content_hash: 0c0f249fe90fbd14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/segmentation/stealthy_in_semantics_antagonistic_in_space_attacking_visible-infrared_object_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/segmentation/stealthy_in_semantics_antagonistic_in_space_attacking_visible-infrared_object_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
 **arXiv**: [2609.18133](https://arxiv.org/abs/2609.18133)  
 **Area**: Segmentation  
 **Keywords**: visible-infrared object detection, physical adversarial patch, cross-modal spatial decoupling, semantic camouflage, harmonic adversarial loss  
+**Web**: [https://en.papernotes.org/AAAI2027/segmentation/stealthy_in_semantics_antagonistic_in_space_attacking_visible-infrared_object_de/](https://en.papernotes.org/AAAI2027/segmentation/stealthy_in_semantics_antagonistic_in_space_attacking_visible-infrared_object_de/)  
 
 ## TL;DR
 

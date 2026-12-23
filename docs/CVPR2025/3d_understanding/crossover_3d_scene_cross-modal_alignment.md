@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92cfec222407a32a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/crossover_3d_scene_cross-modal_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/crossover_3d_scene_cross-modal_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossOver: 3D Scene Cross-Modal Alignment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.15011](https://arxiv.org/abs/2502.15011)  
 **Code**: [sayands.github.io/crossover](https://sayands.github.io/crossover)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Cross-Modal Alignment, 3D Scene Understanding, Multi-Modal Embedding, Scene Retrieval, Missing Modalities
+**Keywords**: Cross-Modal Alignment, 3D Scene Understanding, Multi-Modal Embedding, Scene Retrieval, Missing Modalities  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/crossover_3d_scene_cross-modal_alignment/](https://en.papernotes.org/CVPR2025/3d_understanding/crossover_3d_scene_cross-modal_alignment/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23083571d004490d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clients Collaborate: Flexible Differentially Private Federated Learning with Guaranteed Improvement of Utility-Privacy Trade-off
 
 **Conference**: ICML 2025  
 **arXiv**: [2402.07002](https://arxiv.org/abs/2402.07002)  
 **Code**: [https://github.com/6lyc/FedCEO_Collaborate-with-Each-Other](https://github.com/6lyc/FedCEO_Collaborate-with-Each-Other)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Differential Privacy, Utility-Privacy Trade-off, Low-Rank Tensor, Semantic Complementarity
+**Keywords**: Federated Learning, Differential Privacy, Utility-Privacy Trade-off, Low-Rank Tensor, Semantic Complementarity  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/](https://en.papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/)  
 
 ## TL;DR
 This paper proposes the FedCEO framework, which applies low-rank tensor proximal optimization on stacked client model parameters at the server side. By leveraging semantic complementarity among different clients, it recovers semantic information corrupted by DP noise, improving the utility-privacy trade-off bound by an order of $O(\sqrt{d})$.

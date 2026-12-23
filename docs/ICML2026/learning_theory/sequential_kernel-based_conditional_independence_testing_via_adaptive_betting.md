@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 708cd46eda4b94d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Kernel-based Conditional Independence Testing via Adaptive Betting
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.18993](https://arxiv.org/abs/2606.18993)  
 **Code**: [github.com/he-zh/SKCI](https://github.com/he-zh/SKCI)  
 **Area**: Learning Theory / Sequential Hypothesis Testing  
-**Keywords**: Conditional Independence Testing, testing-by-betting, anytime-valid, kernel methods, Model-X
+**Keywords**: Conditional Independence Testing, testing-by-betting, anytime-valid, kernel methods, Model-X  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/](https://en.papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/)  
 
 ## TL;DR
 SKCI proposes a sequential (anytime-valid) conditional independence test: it applies "testing-by-betting" to a **self-normalized kernel conditional independence (KCI) statistic**, coupled with a "truncation + shifting" Gaussian approximation calibration. This ensures that even when the conditional distribution $P_{A\mid C}$ in the Model-X assumption must be estimated online (rather than being exactly known), the Type I error inflation remains minor while maintaining high power—outperforming existing sequential Model-X methods on high-dimensional synthetic benchmarks and real-world fairness auditing tasks.

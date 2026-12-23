@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b2cd52b15a36923
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Compiler: LLM-Guided Optimizations for Efficient Model Serving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01374](https://arxiv.org/abs/2506.01374)  
 **Code**: [https://github.com/he-actlab/REASONING_COMPILER](https://github.com/he-actlab/REASONING_COMPILER)  
 **Area**: AIGC Detection
-**Keywords**: LLM-guided compilation, MCTS, program optimization, neural compiler, sampling efficiency
+**Keywords**: LLM-guided compilation, MCTS, program optimization, neural compiler, sampling efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/](https://en.papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/)  
 
 ## TL;DR
 This paper proposes Reasoning Compiler, which models compiler optimization as a sequential decision-making process, employing an LLM as a context-aware proposal engine combined with MCTS to balance exploration and exploitation. The approach achieves an average 5.0× speedup across 5 representative benchmarks and 5 hardware platforms, with 10.8× better sampling efficiency than TVM's evolutionary search.

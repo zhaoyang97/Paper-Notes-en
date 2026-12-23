@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78880d8c22300ef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-Aware Privacy Mechanisms for Defending Embedding Inversion Attacks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bcOD0CLgBb](https://openreview.net/forum?id=bcOD0CLgBb)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Embedding Inversion Attacks, Differential Privacy, Concept-level Privacy, Mahalanobis Mechanism, Text Embedding
+**Keywords**: Embedding Inversion Attacks, Differential Privacy, Concept-level Privacy, Mahalanobis Mechanism, Text Embedding  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/](https://en.papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/)  
 
 ## TL;DR
 To address the pain point where standard differential privacy (DP) defenses indiscriminately add noise to all embedding dimensions and destroy semantics, this paper proposes SPARSE. It utilizes a differentiable neuron mask to learn critical dimensions related to user-specified privacy concepts and subsequently injects ellipsoidal noise calibrated by dimensional sensitivity using the Mahalanobis mechanism. This perturbation targets only sensitive dimensions while preserving non-sensitive semantics, effectively reducing privacy leakage while maintaining downstream utility across six datasets.

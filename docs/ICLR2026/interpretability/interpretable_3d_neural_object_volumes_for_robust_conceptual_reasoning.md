@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3684258e9fb1d840
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable 3D Neural Object Volumes for Robust Conceptual Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VSPLa2Sito](https://openreview.net/forum?id=VSPLa2Sito)  
 **Code**: [github.com/phamleyennhi/CAVE](https://github.com/phamleyennhi/CAVE)  
 **Area**: Interpretability / Robust Image Classification / 3D-Aware Representations  
-**Keywords**: Neural Object Volumes (NOV), Concept Explanation, OOD Robustness, LRP, Interpretable Classification
+**Keywords**: Neural Object Volumes (NOV), Concept Explanation, OOD Robustness, LRP, Interpretable Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/](https://en.papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/)  
 
 ## TL;DR
 CAVE compresses thousands of dense 3D Gaussian features from NOVUM into approximately 20 sparse concepts per class via dictionary learning. This yields an image classifier that is both OOD robust and "faithful-by-design" in its interpretability, while proposing a 3D-C metric that measures spatial consistency of concepts across views and degradations without the need for part annotations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e895ca31cb9953e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Robust Memory-Based Continual Learner
 
 **Conference**: ICCV 2025
 **arXiv**: [2311.17608](https://arxiv.org/abs/2311.17608)  
 **Code**: N/A  
 **Area**: Continual Learning / Adversarial Robustness
-**Keywords**: Continual Learning, Adversarial Robustness, Experience Replay, Logit Calibration, Gradient Confusion
+**Keywords**: Continual Learning, Adversarial Robustness, Experience Replay, Logit Calibration, Gradient Confusion  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/](https://en.papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/)  
 
 ## TL;DR
 

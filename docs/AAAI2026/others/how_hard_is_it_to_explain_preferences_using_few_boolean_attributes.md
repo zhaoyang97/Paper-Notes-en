@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c44227da309ab06a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/how_hard_is_it_to_explain_preferences_using_few_boolean_attributes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/how_hard_is_it_to_explain_preferences_using_few_boolean_attributes/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Hard is it to Explain Preferences Using Few Boolean Attributes?
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13445](https://arxiv.org/abs/2511.13445)  
 **Code**: None  
 **Area**: Computational Complexity / Social Choice Theory / Preference Modeling
-**Keywords**: Boolean Attribute Model, Computational Complexity, Parameterized Complexity, Preference Explanation, NP-Complete
+**Keywords**: Boolean Attribute Model, Computational Complexity, Parameterized Complexity, Preference Explanation, NP-Complete  
+**Web**: [https://en.papernotes.org/AAAI2026/others/how_hard_is_it_to_explain_preferences_using_few_boolean_attributes/](https://en.papernotes.org/AAAI2026/others/how_hard_is_it_to_explain_preferences_using_few_boolean_attributes/)  
 
 ## TL;DR
 

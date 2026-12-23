@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 970595d4d843de3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/flare_sparse_view_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/flare_sparse_view_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLARE: Feed-forward Geometry, Appearance and Camera Estimation from Uncalibrated Sparse Views
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.12138](https://arxiv.org/abs/2502.12138)  
 **Code**: [https://zhanghe3z.github.io/FLARE/](https://zhanghe3z.github.io/FLARE/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view Reconstruction, Camera Estimation, 3D Gaussians, Feed-forward, Pointmaps
+**Keywords**: Sparse-view Reconstruction, Camera Estimation, 3D Gaussians, Feed-forward, Pointmaps  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/flare_sparse_view_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/flare_sparse_view_reconstruction/)  
 
 ## TL;DR
 

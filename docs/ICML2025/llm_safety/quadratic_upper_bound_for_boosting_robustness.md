@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f83cf9ccfdc957a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quadratic Upper Bound for Boosting Robustness
 
 **Conference**: ICML2025  
 **arXiv**: [2601.13645](https://arxiv.org/abs/2601.13645)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Adversarial Training, Fast Adversarial Training, Quadratic Upper Bound, Loss Smoothing, Robustness
+**Keywords**: Adversarial Training, Fast Adversarial Training, Quadratic Upper Bound, Loss Smoothing, Robustness  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/](https://en.papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/)  
 
 ## TL;DR
 

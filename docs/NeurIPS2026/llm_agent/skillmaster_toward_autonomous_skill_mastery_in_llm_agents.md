@@ -13,6 +13,9 @@ tags:
   - "autonomous self-improvement"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillMaster: Toward Autonomous Skill Mastery in LLM Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=kB6WL1V53t](https://openreview.net/forum?id=kB6WL1V53t)  
 **Code**: [https://github.com/sduyangmin/Skill-Master](https://github.com/sduyangmin/Skill-Master)  
 **Area**: LLM Agent  
-**Keywords**: LLM agents, skill mastery, counterfactual utility evaluation, dual-stream advantage RL, autonomous self-improvement
+**Keywords**: LLM agents, skill mastery, counterfactual utility evaluation, dual-stream advantage RL, autonomous self-improvement  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/)  
 
 ## TL;DR
 SkillMaster frames skill management as closed-loop tool calls within the agent's policy, providing dense skill-quality rewards via counterfactual utility evaluation on related probe tasks, and decouples task execution from skill learning using DualAdv-GRPO to achieve autonomous skill mastery.

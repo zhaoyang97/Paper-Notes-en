@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18c67144f4ce883a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sensesearch_empowering_vision-language_models_with_high-resolution_agentic_searc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sensesearch_empowering_vision-language_models_with_high-resolution_agentic_searc/) for clean math rendering, diagrams, and cross-venue search.
+
 # SenseSearch: Empowering Vision-Language Models with High-Resolution Agentic Search-Reasoning via Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chng_SenseSearch_Empowering_Vision-Language_Models_with_High-Resolution_Agentic_Search-Reasoning_via_Reinforcement_CVPR_2026_paper.html)  
 **Code**: https://github.com/OpenSenseNova/SenseNova-MARS (Available)  
 **Area**: Multimodal VLM / Agent  
-**Keywords**: agentic VLM, multi-tool coordination, reinforcement learning, high-resolution vision, search-augmented reasoning
+**Keywords**: agentic VLM, multi-tool coordination, reinforcement learning, high-resolution vision, search-augmented reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sensesearch_empowering_vision-language_models_with_high-resolution_agentic_searc/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sensesearch_empowering_vision-language_models_with_high-resolution_agentic_searc/)  
 
 ## TL;DR
 SenseSearch enables a 7B VLM to autonomously coordinate three tools—"text search + image search + image crop"—during multi-turn reasoning. Through two-stage training (cold-start SFT + self-developed BN-GSPO reinforcement learning), the model learns to address both "knowledge-intensive" and "high-resolution fine-grained perception" challenges, outperforming same-scale baselines by 19.18 points on the new HR-MMSearch benchmark.

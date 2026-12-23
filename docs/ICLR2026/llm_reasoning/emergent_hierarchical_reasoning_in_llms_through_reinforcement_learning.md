@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f05db3556009968c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/emergent_hierarchical_reasoning_in_llms_through_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/emergent_hierarchical_reasoning_in_llms_through_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Hierarchical Reasoning in LLMs through Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **Code**: https://tiger-ai-lab.github.io/Hierarchical-Reasoner/  
 **Area**: LLM Reasoning  
-**Keywords**: Reinforcement Learning, Hierarchical Reasoning, Credit Assignment, Strategic Planning, GRPO
+**Keywords**: Reinforcement Learning, Hierarchical Reasoning, Credit Assignment, Strategic Planning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/emergent_hierarchical_reasoning_in_llms_through_reinforcement_learning/](https://en.papernotes.org/ICLR2026/llm_reasoning/emergent_hierarchical_reasoning_in_llms_through_reinforcement_learning/)  
 
 ## TL;DR
 Through the analysis of RL training dynamics, this work discovers that the improvement of LLM reasoning capabilities is driven by a two-stage hierarchical mechanism: "low-level program consolidation $\rightarrow$ high-level strategy exploration." Based on this, the HICRA algorithm is proposed to concentrate optimization signals on high-impact planning tokens, significantly exceeding GRPO baselines across multiple mathematical reasoning benchmarks.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c70d85526a472fc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/cd-buffer_complementary_dual-buffer_framework_for_test-time_adaptation_in_advers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/cd-buffer_complementary_dual-buffer_framework_for_test-time_adaptation_in_advers/) for clean math rendering, diagrams, and cross-venue search.
+
 # CD-Buffer: Complementary Dual-Buffer Framework for Test-Time Adaptation in Adverse Weather Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26092](https://arxiv.org/abs/2603.26092)  
 **Code**: [Website](https://wkfsksdl99.github.io/cd_buffer/)  
 **Area**: Object Detection  
-**Keywords**: Test-Time Adaptation, Adverse Weather, Object Detection, Channel Adaptation, Additive-Subtractive Complementarity
+**Keywords**: Test-Time Adaptation, Adverse Weather, Object Detection, Channel Adaptation, Additive-Subtractive Complementarity  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/cd-buffer_complementary_dual-buffer_framework_for_test-time_adaptation_in_advers/](https://en.papernotes.org/CVPR2026/object_detection/cd-buffer_complementary_dual-buffer_framework_for_test-time_adaptation_in_advers/)  
 
 ## TL;DR
 

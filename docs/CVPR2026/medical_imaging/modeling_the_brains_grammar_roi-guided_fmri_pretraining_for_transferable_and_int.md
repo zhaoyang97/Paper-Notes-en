@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3aa759229f264e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/modeling_the_brains_grammar_roi-guided_fmri_pretraining_for_transferable_and_int/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/modeling_the_brains_grammar_roi-guided_fmri_pretraining_for_transferable_and_int/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling the Brain's Grammar: ROI-Guided fMRI Pretraining for Transferable and Interpretable Vision Decoding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Modeling_the_Brains_Grammar_ROI-Guided_fMRI_Pretraining_for_Transferable_and_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Brain Vision Decoding  
-**Keywords**: fMRI Pretraining, Brain ROI, Vision Decoding, Matryoshka Representation, Cross-subject Transfer
+**Keywords**: fMRI Pretraining, Brain ROI, Vision Decoding, Matryoshka Representation, Cross-subject Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/modeling_the_brains_grammar_roi-guided_fmri_pretraining_for_transferable_and_int/](https://en.papernotes.org/CVPR2026/medical_imaging/modeling_the_brains_grammar_roi-guided_fmri_pretraining_for_transferable_and_int/)  
 
 ## TL;DR
 ROITok replaces the basic unit of cross-subject fMRI pretraining from "whole-brain features" to "ROI tokens." By utilizing sparse ROI context fusion to learn functional synergies between brain regions and Matryoshka-style compression to rank tokens by information content, it achieves superior low-level reconstruction fidelity and few-shot transfer capabilities on NSD/GOD. It also provides quantifiable contributions for each brain region, enhancing model interpretability.

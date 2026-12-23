@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a54027bdee553409
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Regularized Out-of-Distribution Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.12368](https://arxiv.org/abs/2404.12368)  
 **Code**: [https://github.com/o4lc/Greg-OOD](https://github.com/o4lc/Greg-OOD)  
 **Area**: LLM Evaluation  
-**Keywords**: OOD Detection, Gradient Regularization, Energy Score, Lipschitz Analysis, Auxiliary Data Sampling
+**Keywords**: OOD Detection, Gradient Regularization, Energy Score, Lipschitz Analysis, Auxiliary Data Sampling  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/](https://en.papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/)  
 
 ## TL;DR
 

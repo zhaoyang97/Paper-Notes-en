@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b8a855165494529
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAG-MoE: From Simple Mixture to Structural Aggregation in Mixture-of-Experts
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2b8a855165494529
 **Code**: https://github.com/JiaruiFeng/DAG-MoE  
 **Area**: Model Compression / MoE Architecture  
 **Keywords**: Mixture-of-Experts, Structural Aggregation, DAG, Multi-step Reasoning, Sparse Routing  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/](https://en.papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/)  
 
 ## TL;DR
 Replaces the standard "weighted sum" aggregation of top-$K$ expert outputs in MoE with structural aggregation via a dynamically learned Directed Acyclic Graph (DAG), significantly enhancing MoE expressivity and downstream inference performance with negligible increases in routing or parameter overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6327b98d87fc54a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Laplace Diffusion for Irregular Multivariate Time Series
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.19805](https://arxiv.org/abs/2605.19805)  
 **Code**: To be confirmed  
 **Area**: Time Series / Generative Models  
-**Keywords**: Irregular Time Series, Diffusion Models, Latent Space Generation, Laplace Domain, Port-Hamiltonian Systems
+**Keywords**: Irregular Time Series, Diffusion Models, Latent Space Generation, Laplace Domain, Port-Hamiltonian Systems  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/](https://en.papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/)  
 
 ## TL;DR
 LLapDiff is a generative framework that performs **diffusion in latent space**. By parameterizing **stable modal evolution** with learnable complex-conjugate poles in the Laplace domain, it achieves long-term forecasting and missing value imputation for irregular time series **without step-by-step physical time integration**, achieving an average rank of 2.1±1.7 across 7 datasets.

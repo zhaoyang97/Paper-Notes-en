@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 60430557bf822749
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/) for clean math rendering, diagrams, and cross-venue search.
+
 # LayerLock: Non-collapsing Representation Learning with Progressive Freezing
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 60430557bf822749
 - **Institution**: Google DeepMind, University of Oxford
 - **Area**: 3D Vision / Self-Supervised Representation Learning
 - **Keywords**: Self-supervised learning, video representation, progressive freezing, latent variable prediction, Masked Auto-Encoding, V-JEPA
+- **Web**: [https://en.papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/](https://en.papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/)
 
 ## TL;DR
 This paper proposes LayerLock, a self-supervised video representation learning method that progressively freezes network layers while dynamically shifting prediction targets from pixels to increasingly deep intermediate layer features. It combines the training stability of pixel prediction with the semantic efficiency of latent variable prediction, and is applied to video models with up to 4B parameters.

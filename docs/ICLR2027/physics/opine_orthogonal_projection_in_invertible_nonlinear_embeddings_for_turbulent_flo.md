@@ -14,13 +14,17 @@ content_hash: 03b8e10b021850da
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPINE: Orthogonal Projection in Invertible Nonlinear Embeddings for Turbulent Flows
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.00216](https://arxiv.org/abs/2611.00216)  
 **OpenReview**: [https://openreview.net/forum?id=sgtpPybHlA](https://openreview.net/forum?id=sgtpPybHlA)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: turbulent flow reduction, proper orthogonal decomposition, invertible neural networks, nonlinear coordinate transformation, subspace tracking
+**Keywords**: turbulent flow reduction, proper orthogonal decomposition, invertible neural networks, nonlinear coordinate transformation, subspace tracking  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/](https://en.papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/)  
 
 ## TL;DR
 To resolve the trade-off between linear proper orthogonal decomposition (POD) needing many modes on curved transport-dominated flows and nonlinear autoencoders lacking orthogonal, ordered, nested coordinates, this paper introduces OPINE—an invertible nonlinear coordinate map paired with an explicit POD bottleneck trained via damped Procrustes-aligned orthogonal iteration—outperforming POD at every retained dimension above one across synthetic manifolds, 1D chaotic dynamics, and 2D/3D turbulence, and beating autoencoders by over two orders of magnitude at large retained dimensions on 1D dynamics.

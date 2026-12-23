@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a69679529c4a8d92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/pl-mteb_polish_massive_text_embedding_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/pl-mteb_polish_massive_text_embedding_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # PL-MTEB: Polish Massive Text Embedding Benchmark
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2405.10138](https://arxiv.org/abs/2405.10138)  
 **Code**: https://github.com/rafalposwiata/pl-mteb  
 **Area**: Information Retrieval/RAG  
-**Keywords**: Polish NLP, Text Embedding, MTEB, Information Retrieval, Benchmark Evaluation
+**Keywords**: Polish NLP, Text Embedding, MTEB, Information Retrieval, Benchmark Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/pl-mteb_polish_massive_text_embedding_benchmark/](https://en.papernotes.org/ACL2026/information_retrieval/pl-mteb_polish_massive_text_embedding_benchmark/)  
 
 ## TL;DR
 PL-MTEB constructs a 30-task evaluation set for Polish text embeddings covering classification, clustering, pair classification, retrieval, and semantic similarity. It systematically evaluates 30 Polish and multilingual embedding models, showing that while large models generally lead, factors such as task type, training data leakage, and model scale significantly impact the conclusions.

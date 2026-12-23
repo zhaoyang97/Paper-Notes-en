@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5df94e220a7710d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sSfep4udCb](https://openreview.net/forum?id=sSfep4udCb)  
 **Code**: None  
 **Area**: Learning Theory / State Space Models / Length Generalization  
-**Keywords**: State Space Models, Length Generalization, Tool-Use, ReAct, Long-form Generation
+**Keywords**: State Space Models, Length Generalization, Tool-Use, ReAct, Long-form Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/](https://en.papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/)  
 
 ## TL;DR
 This paper theoretically proves that fixed-memory State Space Models (SSMs) cannot solve "true long-form generation tasks" regardless of the chain-of-thought (CoT) length. However, by enabling **interactive calls to external memory tools**, SSMs can achieve **infinite length generalization** for any computable long-form task—e.g., training on 5-digit addition and correctly performing 1000-digit addition.

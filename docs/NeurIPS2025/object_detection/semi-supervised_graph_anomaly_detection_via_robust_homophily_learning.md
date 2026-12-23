@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26a87dacda46e1a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/semi-supervised_graph_anomaly_detection_via_robust_homophily_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/semi-supervised_graph_anomaly_detection_via_robust_homophily_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-supervised Graph Anomaly Detection via Robust Homophily Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.15448](https://arxiv.org/abs/2506.15448)  
 **Code**: [GitHub](https://github.com/mala-lab/RHO)  
 **Area**: Others
-**Keywords**: graph anomaly detection, homophily learning, adaptive frequency filter, semi-supervised, contrastive learning
+**Keywords**: graph anomaly detection, homophily learning, adaptive frequency filter, semi-supervised, contrastive learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/semi-supervised_graph_anomaly_detection_via_robust_homophily_learning/](https://en.papernotes.org/NeurIPS2025/object_detection/semi-supervised_graph_anomaly_detection_via_robust_homophily_learning/)  
 
 ## TL;DR
 This paper proposes RHO (Robust Homophily Learning), which addresses the homophily diversity of normal nodes in semi-supervised graph anomaly detection via an adaptive frequency response filter (AdaFreq) and a Graph Normality Alignment (GNA) module, outperforming existing methods on 8 real-world datasets.

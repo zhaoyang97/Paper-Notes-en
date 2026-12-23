@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45c81c967db8acf1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # D2E: Scaling Vision-Action Pretraining on Desktop Data for Transfer to Embodied AI
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.05684](https://arxiv.org/abs/2510.05684)  
 **Code**: [Project Page](https://worv-ai.github.io/d2e/)  
 **Area**: Robotics  
-**Keywords**: embodied AI, desktop pretraining, inverse dynamics model, vision-action pretraining, robotics transfer
+**Keywords**: embodied AI, desktop pretraining, inverse dynamics model, vision-action pretraining, robotics transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/](https://en.papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/)  
 
 ## TL;DR
 The D2E framework is proposed, demonstrating that desktop gaming interaction data can serve as an effective pretraining base for embodied AI. By collecting 335h of human demonstrations via the OWA toolkit, pseudo-labeling 1000+h of YouTube gaming videos with Generalist-IDM, and performing VAPT transfer training, a 1B parameter model achieves 96.6% success rate on LIBERO manipulation and 83.3% on CANVAS navigation, matching or exceeding models 7x its size.

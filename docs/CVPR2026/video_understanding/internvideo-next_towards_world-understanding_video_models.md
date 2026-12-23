@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3eb7f56639516947
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # InternVideo-Next: Towards World-Understanding Video Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/OpenGVLab/InternVideo (to be released)  
 **Area**: Video Understanding / Self-Supervised Representation Learning  
-**Keywords**: Masked Video Modeling, Self-Supervised Pre-training, Latent World Model, Diffusion Decoder, Video Foundation Models
+**Keywords**: Masked Video Modeling, Self-Supervised Pre-training, Latent World Model, Diffusion Decoder, Video Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/](https://en.papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/)  
 
 ## TL;DR
 InternVideo-Next decomposes the traditional "Encoder-Decoder" architecture of Masked Video Modeling (MVM) into a three-stage **Encoder-Predictor-Decoder (EPD)** framework. It utilizes a two-stage self-supervised pre-training strategy: Stage 1 constructs a latent space that is both detail-preserving and semantically rich using a conditional diffusion decoder and image-level semantic priors; Stage 2 performs latent space prediction toward a frozen teacher to learn world knowledge. Using only publicly available unlabeled videos, this model, which lacks **any video-text supervision**, outperforms video-text pre-trained competitors on benchmarks like K400 and SSv2 for the first time.

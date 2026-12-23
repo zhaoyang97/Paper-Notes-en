@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4a39316eb102093d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Object Fidelity Diffusion for Remote Sensing Image Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ngfIm9aPsH](https://openreview.net/forum?id=ngfIm9aPsH)  
 **Code**: https://github.com/VisionXLab/OF-Diff  
 **Area**: Remote Sensing Image Generation / Diffusion Models / Layout-to-Image  
-**Keywords**: Layout-to-Image, Remote Sensing, Shape Prior, Online Distillation, DDPO
+**Keywords**: Layout-to-Image, Remote Sensing, Shape Prior, Online Distillation, DDPO  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/](https://en.papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/)  
 
 ## TL;DR
 OF-Diff utilizes category labels to directly extract "shape mask priors" of remote sensing objects to constrain diffusion generation. An "online distillation" framework is employed to distill mixed features containing real image information into a shape-dependent decoder. This enables the model to generate high-fidelity, layout-consistent remote sensing images **without requiring real image references** during inference. Finally, DDPO reinforcement fine-tuning is used to further align with the real distribution, resulting in a 4–8% mAP improvement for categories such as airplanes, ships, and vehicles in downstream detection tasks.

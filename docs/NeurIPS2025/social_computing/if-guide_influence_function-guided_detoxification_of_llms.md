@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e1f396b294ccae4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/if-guide_influence_function-guided_detoxification_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/if-guide_influence_function-guided_detoxification_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # IF-GUIDE: Influence Function-Guided Detoxification of LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01790](https://arxiv.org/abs/2506.01790)  
 **Code**: [GitHub](https://github.com/ztcoalson/IF-Guide)  
 **Area**: Social Computing
-**Keywords**: LLM detoxification, influence functions, training data attribution, token-level suppression, proactive safety
+**Keywords**: LLM detoxification, influence functions, training data attribution, token-level suppression, proactive safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/if-guide_influence_function-guided_detoxification_of_llms/](https://en.papernotes.org/NeurIPS2025/social_computing/if-guide_influence_function-guided_detoxification_of_llms/)  
 
 ## TL;DR
 

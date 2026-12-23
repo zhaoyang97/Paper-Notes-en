@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a838d90c17b14cc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeScale: Scaling 3D Scenes via Certainty-Aware Free-View Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.10512](https://arxiv.org/abs/2604.10512)  
 **Code**: [https://mvp-ai-lab.github.io/FreeScale](https://mvp-ai-lab.github.io/FreeScale)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Data Augmentation, 3D Gaussian Splatting, Feed-forward Reconstruction, Certainty-aware Sampling
+**Keywords**: Novel View Synthesis, Data Augmentation, 3D Gaussian Splatting, Feed-forward Reconstruction, Certainty-aware Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/](https://en.papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/)  
 
 ## TL;DR
 FreeScale scales limited real-world data into large-scale training data by sampling high-quality free-view images in a certainty-guided manner from existing scene reconstructions, achieving a 2.7 dB PSNR improvement for feed-forward novel view synthesis models.

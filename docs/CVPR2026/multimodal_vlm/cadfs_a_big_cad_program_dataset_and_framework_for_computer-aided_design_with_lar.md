@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ca27e281827c369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # CADFS: A Big CAD Program Dataset and Framework for Computer-Aided Design with Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01925](https://arxiv.org/abs/2605.01925)  
 **Code**: https://voyleg.github.io/cadfs (Project Page)  
 **Area**: Multimodal VLM / Generative CAD / Dataset  
-**Keywords**: Generative CAD, FeatureScript, Design History, VLM Code Generation, Multimodal Annotation
+**Keywords**: Generative CAD, FeatureScript, Design History, VLM Code Generation, Multimodal Annotation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/](https://en.papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/)  
 
 ## TL;DR
 CADFS reconstructs 450,000 real-world CAD models created by engineers on the Onshape platform into clean, executable FeatureScript code. Supplemented with automatically generated text and multi-view annotations, it enables VLMs to generate complex design histories beyond simple "sketch+extrude" for the first time—including 15 types of operations such as fillet, loft, and revolve—setting new SOTA results in both text-to-CAD and multi-view reconstruction tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d290899d0c8621d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiMed: Multilingual Medical Speech Recognition via Attention Encoder Decoder
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.14074](https://arxiv.org/abs/2409.14074)  
 **Code**: [GitHub](https://github.com/leduckhai/MultiMed/tree/master/MultiMed)  
 **Area**: Audio and Speech  
-**Keywords**: medical ASR, multilingual speech recognition, Whisper, dataset, attention encoder decoder
+**Keywords**: medical ASR, multilingual speech recognition, Whisper, dataset, attention encoder decoder  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/](https://en.papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/)  
 
 ## TL;DR
 MultiMed is introduced as the first multilingual medical ASR dataset (150 hours, 5 languages, 10 recording conditions, 16 accents), along with end-to-end Whisper model baselines spanning small to large scales. This work presents the first systematic study of multilingual medical ASR, comparing monolingual vs. multilingual fine-tuning and AED vs. Hybrid architectures. Key findings reveal that multilingual joint training benefits small models but can lead to performance degradation in larger models.

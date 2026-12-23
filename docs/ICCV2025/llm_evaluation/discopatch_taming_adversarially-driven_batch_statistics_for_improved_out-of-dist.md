@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20b04b3e9346a0a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisCoPatch: Taming Adversarially-driven Batch Statistics for Improved Out-of-Distribution Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.08005](https://arxiv.org/abs/2501.08005)  
 **Code**: [https://github.com/caetas/DisCoPatch](https://github.com/caetas/DisCoPatch)  
 **Area**: LLM Evaluation
-**Keywords**: Out-of-Distribution Detection, Batch Normalization, Adversarial VAE, Covariate Shift, Patch Strategy
+**Keywords**: Out-of-Distribution Detection, Batch Normalization, Adversarial VAE, Covariate Shift, Patch Strategy  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/](https://en.papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/)  
 
 ## TL;DR
 This paper proposes DisCoPatch, a framework that exploits the inherent bias of BatchNorm toward batch statistics in adversarial VAEs to distinguish ID from OOD samples. At inference time, multiple patches from the same image are composed into a batch to ensure distributional consistency. The method achieves state-of-the-art performance on covariate-shift OOD detection (ImageNet-1K(-C) 95.5% AUROC) and near-OOD detection (95.0% AUROC), with a model size of only 25 MB and latency an order of magnitude lower than competing methods.

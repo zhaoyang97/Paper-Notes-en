@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1cbc45447a20fc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overtone: Cyclic Patch Modulation for Clean, Efficient, and Flexible Physics Emulators
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=itUo64aUeK](https://openreview.net/forum?id=itUo64aUeK)  
 **Code**: https://github.com/payelmuk150/patch-modulator  
 **Area**: Neural PDE Surrogates / Scientific Machine Learning / Vision Transformer  
-**Keywords**: PDE Surrogate Model, Patching, Autoregressive Rollout, Harmonic Artifacts, Compute-Adaptive
+**Keywords**: PDE Surrogate Model, Patching, Autoregressive Rollout, Harmonic Artifacts, Compute-Adaptive  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/](https://en.papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/)  
 
 ## TL;DR
 Addressing two persistent issues in ViT-based PDE surrogate models—harmonic error accumulation due to fixed patch sizes and "locked-in" compute costs post-training—this paper proposes Overtone. By **cyclically switching patch/stride sizes** during autoregressive inference, Overtone disperses error from single harmonic frequencies across the entire spectrum. This reduces long-term rollout error by up to 40% without retraining and allows the same model to freely trade off accuracy and speed during inference.

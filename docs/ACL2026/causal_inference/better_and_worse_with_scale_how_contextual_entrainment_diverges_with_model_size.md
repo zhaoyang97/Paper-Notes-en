@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ee768d6ea2c8cee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/) for clean math rendering, diagrams, and cross-venue search.
+
 # Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.13275](https://arxiv.org/abs/2604.13275)  
 **Code**: None  
 **Area**: Causal Reasoning  
-**Keywords**: Contextual entrainment effect, Scaling laws, Semantic filtering, Pattern copying, Robustness
+**Keywords**: Contextual entrainment effect, Scaling laws, Semantic filtering, Pattern copying, Robustness  
+**Web**: [https://en.papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/](https://en.papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/)  
 
 ## TL;DR
 This paper establishes the first scaling laws for the "contextual entrainment effect," discovering that larger models are more resistant to false information in semantic contexts (negative exponent) but more prone to copying irrelevant tokens in non-semantic contexts (positive exponent), revealing opposing scaling behaviors between semantic filtering and mechanical copying functions.

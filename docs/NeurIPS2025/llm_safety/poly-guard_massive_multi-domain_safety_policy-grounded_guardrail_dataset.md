@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c45883f36a8b3ad2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/poly-guard_massive_multi-domain_safety_policy-grounded_guardrail_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/poly-guard_massive_multi-domain_safety_policy-grounded_guardrail_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Poly-Guard: Massive Multi-Domain Safety Policy-Grounded Guardrail Dataset
 
 **Conference**: NeurIPS 2025 (Dataset & Benchmark)
@@ -24,7 +27,8 @@ content_hash: c45883f36a8b3ad2
 **Authors**: Mintong Kang, Zhaorun Chen, Chejian Xu, Jiawei Zhang, Chengquan Guo, Minzhou Pan, Ivan Revilla, Yu Sun, Bo Li
 **Affiliations**: UIUC, UChicago, CSU, Virtue AI
 **Area**: AI Safety / Content Safety / Guardrail Evaluation
-**Keywords**: guardrail benchmark, policy-grounded, multi-domain safety, adversarial attack, over-refusal
+**Keywords**: guardrail benchmark, policy-grounded, multi-domain safety, adversarial attack, over-refusal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/poly-guard_massive_multi-domain_safety_policy-grounded_guardrail_dataset/](https://en.papernotes.org/NeurIPS2025/llm_safety/poly-guard_massive_multi-domain_safety_policy-grounded_guardrail_dataset/)  
 
 ## TL;DR
 

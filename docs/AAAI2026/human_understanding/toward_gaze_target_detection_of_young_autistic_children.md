@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b3d3c9fd5323d71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Gaze Target Detection in Young Autistic Children
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11244](https://arxiv.org/abs/2511.11244)  
 **Code**: [ShijianDeng/AGT](https://github.com/ShijianDeng/AGT)  
 **Area**: Signal & Communication
-**Keywords**: Gaze Target Detection, Autism Spectrum Disorder, Class Imbalance, Multimodal Large Language Models, Coarse-to-Fine Framework
+**Keywords**: Gaze Target Detection, Autism Spectrum Disorder, Class Imbalance, Multimodal Large Language Models, Coarse-to-Fine Framework  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/](https://en.papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/)  
 
 ## TL;DR
 To address the severe class imbalance in gaze target detection for autistic children—where face-directed gaze accounts for only 6.6% of samples—this paper proposes the Socially Aware Coarse-to-Fine (SACF) framework. A fine-tuned Qwen2.5-VL serves as a social-context-aware gate that routes inputs to either a socially aware or a socially agnostic expert model. Evaluated on the newly introduced AGT dataset, the framework substantially improves face gaze detection performance (Face L2 reduced by 13.9% on Sharingan; F1 improved from 0.753 to 0.761).

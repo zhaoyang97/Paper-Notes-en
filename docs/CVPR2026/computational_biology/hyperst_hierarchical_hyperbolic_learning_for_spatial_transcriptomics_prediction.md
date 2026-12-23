@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2769607ef7eedc93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperST: Hierarchical Hyperbolic Learning for Spatial Transcriptomics Prediction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2769607ef7eedc93
 **Code**: https://github.com/liesgame/HyperST  
 **Area**: Computational Biology / Pathology Images / Spatial Transcriptomics  
 **Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Hyperbolic Geometry, Hierarchical Alignment, Multimodal  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/](https://en.papernotes.org/CVPR2026/computational_biology/hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/)  
 
 ## TL;DR
 When predicting gene expression in Spatial Transcriptomics (ST) directly from H&E pathology images, existing methods typically perform only spot-level image-to-gene matching and ignore the inherent hierarchical structure of ST data. This paper proposes HyperST, which employs a multi-hierarchical representation extractor to capture both spot-level and niche-level image/gene features. These features are aligned in **hyperbolic space** using Hierarchical Contrastive Alignment (HCA) and Hierarchical Entailment Alignment (HEA). By injecting molecular semantics into image representations, HyperST achieves new SOTA performance across four tissue datasets.

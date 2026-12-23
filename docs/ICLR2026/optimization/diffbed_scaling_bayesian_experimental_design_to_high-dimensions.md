@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42c5e676387d354d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffBED: Scaling Bayesian Experimental Design to High-Dimensions
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pNO7VqKAcY](https://openreview.net/forum?id=pNO7VqKAcY)  
 **Code**: TBD  
 **Area**: Bayesian Experimental Design / Diffusion Models / Probabilistic Methods  
-**Keywords**: Bayesian Experimental Design, Expected Information Gain, Diffusion Guidance, Model Mismatch, Reward Hacking
+**Keywords**: Bayesian Experimental Design, Expected Information Gain, Diffusion Guidance, Model Mismatch, Reward Hacking  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/](https://en.papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/)  
 
 ## TL;DR
 DiffBED identifies that the primary cause of Bayesian Experimental Design (BED) failure in high-dimensional design spaces is not the inadequacy of EIG estimators, but rather the "overconfident" exploitation of the likelihood in areas far from the data manifold (a form of reward hacking). It utilizes a diffusion model as a "realism prior" and uses EIG gradients to guide the reverse SDE of the diffusion process, thereby generating designs that are both highly informative and realistically feasible. This marks the first extension of BED to image design spaces exceeding 750,000 dimensions.

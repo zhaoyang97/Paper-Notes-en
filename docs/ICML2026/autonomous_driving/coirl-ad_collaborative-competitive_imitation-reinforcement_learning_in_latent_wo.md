@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e824e8bb6c28709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/autonomous_driving/coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/autonomous_driving/coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoIRL-AD: Collaborative-Competitive Imitation-Reinforcement Learning in Latent World Models for Autonomous Driving
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 9e824e8bb6c28709
 **Code**: https://github.com/SEU-zxj/CoIRL-AD  
 **Area**: Autonomous Driving / World Models / Reinforcement Learning  
 **Keywords**: End-to-End Driving, Offline RL, Imitation Learning, Latent World Model, Dual-Policy Competition  
+**Web**: [https://en.papernotes.org/ICML2026/autonomous_driving/coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo/](https://en.papernotes.org/ICML2026/autonomous_driving/coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo/)  
 
 ## TL;DR
 CoIRL-AD utilizes two independent actors to handle Imitation Learning (IL) and Reinforcement Learning (RL) respectively, relying on a latent world model to "imagine" future trajectories for calculating long-range rewards for RL. A "leader-follower" competitive mechanism allows both actors to transfer beneficial behaviors to each other. This approach successfully integrates RL into end-to-end driving using **offline real-world driving data without an external simulator**, achieving significant improvements in cross-city generalization and long-tail scenarios.

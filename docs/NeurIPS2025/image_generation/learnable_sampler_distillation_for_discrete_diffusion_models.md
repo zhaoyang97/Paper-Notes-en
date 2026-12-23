@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d83d24aee057ba6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/learnable_sampler_distillation_for_discrete_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/learnable_sampler_distillation_for_discrete_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnable Sampler Distillation for Discrete Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19962](https://arxiv.org/abs/2509.19962)  
 **Code**: [GitHub](https://github.com/feiyangfu/LSD)  
 **Area**: Diffusion Models / Discrete Diffusion Acceleration
-**Keywords**: discrete diffusion models, sampling acceleration, distillation, learnable coefficients, time scheduling
+**Keywords**: discrete diffusion models, sampling acceleration, distillation, learnable coefficients, time scheduling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/learnable_sampler_distillation_for_discrete_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/learnable_sampler_distillation_for_discrete_diffusion_models/)  
 
 ## TL;DR
 

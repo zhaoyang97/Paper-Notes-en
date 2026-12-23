@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f32c8bf642c1345c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/reflectioncoder_learning_from_reflection_sequence_for_enhanced_one-off_code_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/reflectioncoder_learning_from_reflection_sequence_for_enhanced_one-off_code_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReflectionCoder: Learning from Reflection Sequence for Enhanced One-off Code Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: f32c8bf642c1345c
 **Code**: [GitHub](https://github.com/SenseLLM/ReflectionCoder)  
 **Area**: Text Generation/Code Generation  
 **Keywords**: Code Generation, Reflection Sequence, Knowledge Distillation, Compiler Feedback, One-off Generation  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/reflectioncoder_learning_from_reflection_sequence_for_enhanced_one-off_code_gene/](https://en.papernotes.org/ACL2025/code_intelligence/reflectioncoder_learning_from_reflection_sequence_for_enhanced_one-off_code_gene/)  
 
 ## TL;DR
 ReflectionCoder achieves state-of-the-art (SOTA) performance in one-off code generation without requiring multi-round runtime debugging. It does this by constructing "reflection sequence" data that integrates compiler feedback, combined with two training strategies: reflection self-distillation and dynamically masked distillation.

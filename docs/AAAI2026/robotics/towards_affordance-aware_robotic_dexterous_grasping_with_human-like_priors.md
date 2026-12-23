@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87ede558cf9b409e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/towards_affordance-aware_robotic_dexterous_grasping_with_human-like_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/towards_affordance-aware_robotic_dexterous_grasping_with_human-like_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Affordance-Aware Robotic Dexterous Grasping with Human-like Priors
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.08896](https://arxiv.org/abs/2508.08896)  
 **Code**: [afforddex.github.io](https://afforddex.github.io/)  
 **Area**: Segmentation
-**Keywords**: Dexterous Grasping, Functional Affordance, Human Motion Priors, Negative Affordance Segmentation, Reinforcement Learning
+**Keywords**: Dexterous Grasping, Functional Affordance, Human Motion Priors, Negative Affordance Segmentation, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/towards_affordance-aware_robotic_dexterous_grasping_with_human-like_priors/](https://en.papernotes.org/AAAI2026/robotics/towards_affordance-aware_robotic_dexterous_grasping_with_human-like_priors/)  
 
 ## TL;DR
 

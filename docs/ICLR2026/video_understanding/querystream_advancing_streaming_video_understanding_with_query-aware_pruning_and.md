@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c08eb2ca116613e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/querystream_advancing_streaming_video_understanding_with_query-aware_pruning_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/querystream_advancing_streaming_video_understanding_with_query-aware_pruning_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # QueryStream: Advancing Streaming Video Understanding with Query-Aware Pruning and Proactive Response
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=738HjJEbml](https://openreview.net/forum?id=738HjJEbml)  
 **Code**: https://github.com/Zhangkr2003/QueryStream  
 **Area**: Video Understanding / Streaming Video Understanding  
-**Keywords**: Streaming Video Understanding, Query-Aware Pruning, Proactive Response, Video-LLM, Visual Token Compression
+**Keywords**: Streaming Video Understanding, Query-Aware Pruning, Proactive Response, Video-LLM, Visual Token Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/querystream_advancing_streaming_video_understanding_with_query-aware_pruning_and/](https://en.papernotes.org/ICLR2026/video_understanding/querystream_advancing_streaming_video_understanding_with_query-aware_pruning_and/)  
 
 ## TL;DR
 QueryStream integrates user queries directly into token pruning and response scheduling for streaming video. It utilizes Query-aware Differential Pruning (QDP) to filter irrelevant or redundant visual tokens and employs RTAR to proactively trigger the Video-LLM at "relevant and informative" moments. This approach attains or exceeds strong online baselines while retaining only 30%-57% of tokens.

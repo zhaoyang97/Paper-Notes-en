@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 186eecda0130ec00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/wavefrontdiffusion_dynamic_decoding_schedule_for_improved_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/wavefrontdiffusion_dynamic_decoding_schedule_for_improved_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # WavefrontDiffusion: Dynamic Decoding Schedule for Improved Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4smJ6zY7vy](https://openreview.net/forum?id=4smJ6zY7vy)  
 **Code**: https://github.com/page link (Placeholder link provided in the paper, to be open-sourced)  
 **Area**: LLM Reasoning / Diffusion Language Models  
-**Keywords**: Diffusion Language Models, Decoding Schedule, Wavefront Expansion, Mathematical Reasoning, Code Generation
+**Keywords**: Diffusion Language Models, Decoding Schedule, Wavefront Expansion, Mathematical Reasoning, Code Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/wavefrontdiffusion_dynamic_decoding_schedule_for_improved_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/wavefrontdiffusion_dynamic_decoding_schedule_for_improved_reasoning/)  
 
 ## TL;DR
 Addressing the scheduling problem of "which tokens to determine first" during Diffusion Language Model (DLM) decoding, this paper proposes **WavefrontDiffusion**—a training-free dynamic scheduling strategy. It allows finalized tokens to expand candidate regions like water waves, ensuring each token is finalized only when sufficient context is available. Across five reasoning and code benchmarks, it consistently outperforms the current strongest BlockDiffusion using the **exact same compute budget**.

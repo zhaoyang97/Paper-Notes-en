@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8920a6621f310624
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sr3r_rethinking_super-resolution_3d_reconstruction_with_feed-forward_gaussian_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sr3r_rethinking_super-resolution_3d_reconstruction_with_feed-forward_gaussian_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # SR3R: Rethinking Super-Resolution 3D Reconstruction With Feed-Forward Gaussian Splatting
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.24020](https://arxiv.org/abs/2602.24020)  
 **Code**: [Project Page](https://xiangfeng66.github.io/SR3R/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Super-Resolution, 3D Gaussian Splatting, Feed-forward Reconstruction, Gaussian Offset Learning, Sparse-view Reconstruction
+**Keywords**: 3D Super-Resolution, 3D Gaussian Splatting, Feed-forward Reconstruction, Gaussian Offset Learning, Sparse-view Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sr3r_rethinking_super-resolution_3d_reconstruction_with_feed-forward_gaussian_sp/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sr3r_rethinking_super-resolution_3d_reconstruction_with_feed-forward_gaussian_sp/)  
 
 ## TL;DR
 

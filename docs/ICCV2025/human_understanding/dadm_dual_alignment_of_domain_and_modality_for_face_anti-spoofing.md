@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22b4680d0698f4e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DADM: Dual Alignment of Domain and Modality for Face Anti-Spoofing
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.00429](https://arxiv.org/abs/2503.00429)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: Multimodal VLM
-**Keywords**: Face Anti-Spoofing, Multimodal Fusion, Domain Generalization, Mutual Information, Invariant Risk Minimization
+**Keywords**: Face Anti-Spoofing, Multimodal Fusion, Domain Generalization, Mutual Information, Invariant Risk Minimization  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/](https://en.papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/)  
 
 ## TL;DR
 

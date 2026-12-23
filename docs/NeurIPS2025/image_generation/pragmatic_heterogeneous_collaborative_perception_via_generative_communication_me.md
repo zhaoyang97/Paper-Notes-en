@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5741f346f497a000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/pragmatic_heterogeneous_collaborative_perception_via_generative_communication_me/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/pragmatic_heterogeneous_collaborative_perception_via_generative_communication_me/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pragmatic Heterogeneous Collaborative Perception via Generative Communication Mechanism
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19618](https://arxiv.org/abs/2510.19618)  
 **Code**: [Available](https://github.com/jeffreychou777/GenComm)  
 **Area**: Image Generation
-**Keywords**: Heterogeneous Collaborative Perception, Generative Communication, Conditional Diffusion Model, BEV Feature Generation, Scalability
+**Keywords**: Heterogeneous Collaborative Perception, Generative Communication, Conditional Diffusion Model, BEV Feature Generation, Scalability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/pragmatic_heterogeneous_collaborative_perception_via_generative_communication_me/](https://en.papernotes.org/NeurIPS2025/image_generation/pragmatic_heterogeneous_collaborative_perception_via_generative_communication_me/)  
 
 ## TL;DR
 

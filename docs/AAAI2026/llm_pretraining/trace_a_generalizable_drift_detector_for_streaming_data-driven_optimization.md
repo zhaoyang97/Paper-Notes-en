@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72904ea51520d303
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACE: A Generalizable Drift Detector for Streaming Data-Driven Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.07082](https://arxiv.org/abs/2512.07082)  
 **Code**: [https://github.com/YTALIEN/TRACE](https://github.com/YTALIEN/TRACE)  
 **Area**: LLM Evaluation
-**Keywords**: Concept Drift Detection, Streaming Data Optimization, Attention Mechanism, Transfer Learning, Plug-and-Play
+**Keywords**: Concept Drift Detection, Streaming Data Optimization, Attention Mechanism, Transfer Learning, Plug-and-Play  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/](https://en.papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/)  
 
 ## TL;DR
 

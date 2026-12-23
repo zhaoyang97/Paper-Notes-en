@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d78bdaa9f6f97c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/towermind_a_tower_defence_game_learning_environment_and_benchmark_for_llm_as_age/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/towermind_a_tower_defence_game_learning_environment_and_benchmark_for_llm_as_age/) for clean math rendering, diagrams, and cross-venue search.
+
 # TowerMind: A Tower Defence Game Learning Environment and Benchmark for LLM as Agents
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2601.05899](https://arxiv.org/abs/2601.05899)  
 **Code**: [https://github.com/tb6147877/TowerMind](https://github.com/tb6147877/TowerMind)  
 **Area**: Reinforcement Learning
-**Keywords**: LLM agents, tower defense game, real-time strategy game, benchmark, multimodal evaluation
+**Keywords**: LLM agents, tower defense game, real-time strategy game, benchmark, multimodal evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/towermind_a_tower_defence_game_learning_environment_and_benchmark_for_llm_as_age/](https://en.papernotes.org/AAAI2026/reinforcement_learning/towermind_a_tower_defence_game_learning_environment_and_benchmark_for_llm_as_age/)  
 
 ## TL;DR
 

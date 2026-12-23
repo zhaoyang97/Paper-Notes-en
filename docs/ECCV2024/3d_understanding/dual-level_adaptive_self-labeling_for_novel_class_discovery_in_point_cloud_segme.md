@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1acb50b782a4bfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-level Adaptive Self-Labeling for Novel Class Discovery in Point Cloud Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12489](https://arxiv.org/abs/2407.12489)  
 **Code**: [https://github.com/RikkiXu/NCD_PC](https://github.com/RikkiXu/NCD_PC)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Novel Class Discovery, Point Cloud Segmentation, Self-Labeling, Optimal Transport, Imbalanced Learning
+**Keywords**: Novel Class Discovery, Point Cloud Segmentation, Self-Labeling, Optimal Transport, Imbalanced Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/](https://en.papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 545a725c25e05cb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Universal Verifier as Multimodal Meta-Reasoner
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 545a725c25e05cb7
 **Paper**: [Project Page](https://omniverifier.github.io/)  
 **Code**: Available (provided in supplementary materials; specific repository link not in project page cache)  
 **Area**: Multimodal VLM / VLM Reasoning / Visual Verification / Test-time Scaling  
-**Keywords**: Multimodal Meta-reasoning, Visual Outcome Verification, Generative Verifier, Sequential Test-time Scaling, Image Self-correction
+**Keywords**: Multimodal Meta-reasoning, Visual Outcome Verification, Generative Verifier, Sequential Test-time Scaling, Image Self-correction  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/](https://en.papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/)  
 
 ## TL;DR
 

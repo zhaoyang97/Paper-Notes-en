@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32b801afc2e08186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/talo_pushing_3d_vision_foundation_models_towards_globally_consistent_online_reco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/talo_pushing_3d_vision_foundation_models_towards_globally_consistent_online_reco/) for clean math rendering, diagrams, and cross-venue search.
+
 # TALO: Pushing 3D Vision Foundation Models Towards Globally Consistent Online Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.02341](https://arxiv.org/abs/2512.02341)  
 **Code**: [GitHub](https://github.com/Xian-Bei/TALO)  
 **Area**: Self-supervised learning  
-**Keywords**: 3D Vision Foundation Models, Online Reconstruction, Thin Plate Spline, Submap Alignment, Autonomous Driving
+**Keywords**: 3D Vision Foundation Models, Online Reconstruction, Thin Plate Spline, Submap Alignment, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/talo_pushing_3d_vision_foundation_models_towards_globally_consistent_online_reco/](https://en.papernotes.org/CVPR2026/self_supervised/talo_pushing_3d_vision_foundation_models_towards_globally_consistent_online_reco/)  
 
 ## TL;DR
 

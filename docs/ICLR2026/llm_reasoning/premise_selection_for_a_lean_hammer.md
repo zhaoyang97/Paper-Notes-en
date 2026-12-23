@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f14af98353a4adda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Premise Selection for a Lean Hammer
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m04JJNeRK6](https://openreview.net/forum?id=m04JJNeRK6)  
 **Code**: https://github.com/hanwenzhu/premise-selection ; https://github.com/JOSHCLUNE/LeanHammer  
 **Area**: LLM Reasoning / Formal Theorem Proving / Neuro-symbolic  
-**Keywords**: Premise Selection, Lean, Hammer, Contrastive Learning, Neuro-symbolic
+**Keywords**: Premise Selection, Lean, Hammer, Contrastive Learning, Neuro-symbolic  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer/](https://en.papernotes.org/ICLR2026/llm_reasoning/premise_selection_for_a_lean_hammer/)  
 
 ## TL;DR
 This paper proposes the neural premise selector LeanPremise (a sentence encoder trained via contrastive learning) and integrates it with Aesop / Lean-auto / Duper to create LeanHammer, the first end-to-end general-purpose hammer tool for Lean. It proves 21% more theorems than existing premise selectors and generalizes to libraries unseen during training.

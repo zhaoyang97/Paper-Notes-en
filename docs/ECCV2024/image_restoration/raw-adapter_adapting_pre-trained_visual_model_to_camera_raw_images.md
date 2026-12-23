@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57b06888ecc2713e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAW-Adapter: Adapting Pre-trained Visual Model to Camera RAW Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.14802](https://arxiv.org/abs/2408.14802)  
 **Code**: [Available](https://github.com/cuiziteng/RAW-Adapter)  
 **Area**: Image Restoration  
-**Keywords**: RAW images, Image Signal Processor, adapter, object detection, semantic segmentation
+**Keywords**: RAW images, Image Signal Processor, adapter, object detection, semantic segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/](https://en.papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/)  
 
 ## TL;DR
 

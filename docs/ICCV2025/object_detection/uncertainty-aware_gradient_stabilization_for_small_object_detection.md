@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0bb83e51ed4be9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/uncertainty-aware_gradient_stabilization_for_small_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/uncertainty-aware_gradient_stabilization_for_small_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Aware Gradient Stabilization for Small Object Detection
 
 **Conference**: ICCV 2025  
 **arXiv**: [2303.01803](https://arxiv.org/abs/2303.01803)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Small object detection, gradient stability, uncertainty-aware, classification-based localization, adversarial perturbation
+**Keywords**: Small object detection, gradient stability, uncertainty-aware, classification-based localization, adversarial perturbation  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/uncertainty-aware_gradient_stabilization_for_small_object_detection/](https://en.papernotes.org/ICCV2025/object_detection/uncertainty-aware_gradient_stabilization_for_small_object_detection/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a74a3f9ad808c598
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLMs Really Struggle at NL-FOL Translation? Revealing Their Strengths via a Novel Benchmarking Strategy
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11816](https://arxiv.org/abs/2511.11816)  
 **Code**: [dslab-uniud/NL-FOL-LT](https://github.com/dslab-uniud/NL-FOL-LT)  
 **Area**: Natural Language Processing / Formal Logic Reasoning
-**Keywords**: NL-FOL translation, autoformalization, first-order logic, LLM evaluation, benchmark, semantic understanding
+**Keywords**: NL-FOL translation, autoformalization, first-order logic, LLM evaluation, benchmark, semantic understanding  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/](https://en.papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/)  
 
 ## TL;DR
 

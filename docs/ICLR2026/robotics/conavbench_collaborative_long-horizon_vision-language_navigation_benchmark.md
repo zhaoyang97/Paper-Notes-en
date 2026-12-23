@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58222edff4b23e6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoNavBench: Collaborative Long-Horizon Vision-Language Navigation Benchmark
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bMrH2PFMsi](https://openreview.net/forum?id=bMrH2PFMsi)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied Navigation / VLN Benchmark  
-**Keywords**: Collaborative Navigation, Vision-Language Navigation, Long-Horizon Tasks, Multi-Robot, Data Generation Platform
+**Keywords**: Collaborative Navigation, Vision-Language Navigation, Long-Horizon Tasks, Multi-Robot, Data Generation Platform  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/](https://en.papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/)  
 
 ## TL;DR
 CoNavBench is the first Vision-Language Navigation (VLN) benchmark for "multi-robot collaboration," containing 4,048 single-agent/collaborative tasks. It includes NavCraft, an automated data generation platform (two-stage agent + scene graph + efficiency toolbox). Using a fine-tuned Qwen2.5-VL-3B as a reference policy, it demonstrates that collaborative decomposition improves step-level task success rates by a relative 18.11%.

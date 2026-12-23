@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: fecc269c324fd0d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrefixMemory-Tuning: Modernizing Prefix-Tuning by Decoupling the Prefix from Attention
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LvUMpZE44r](https://openreview.net/forum?id=LvUMpZE44r)  
 **Area**: LLM Efficiency / Parameter-Efficient Fine-Tuning  
-**Keywords**: Prefix-Tuning, PEFT, Linear Attention, External Memory, LLM Adaptation
+**Keywords**: Prefix-Tuning, PEFT, Linear Attention, External Memory, LLM Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/](https://en.papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/)  
 
 ## TL;DR
 This paper first empirically demonstrates that the true cause of Prefix-Tuning's failure in modern large models is the "weight trade-off between prefix and input within the attention softmax." It then proposes PrefixMemory-Tuning (PMT): moving the prefix module out of the attention head and approximating it with a trainable memory matrix $M$ plus a kernel feature map $\phi(\cdot)$. This decoupling ensures prefix contributions are no longer diluted by sequence length. PMT consistently outperforms Prefix-Tuning and matches or exceeds LoRA in few-shot classification, preference alignment, and mathematical reasoning.

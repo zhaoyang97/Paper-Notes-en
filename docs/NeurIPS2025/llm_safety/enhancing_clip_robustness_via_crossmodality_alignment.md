@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caabbad659f3645e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_clip_robustness_via_crossmodality_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_clip_robustness_via_crossmodality_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing CLIP Robustness via Cross-Modality Alignment
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2510.24038](https://arxiv.org/abs/2510.24038)  
 **Code**: None  
 **Area**: Multimodal VLM / Adversarial Robustness
-**Keywords**: CLIP, adversarial robustness, optimal transport, cross-modality alignment, subspace projection
+**Keywords**: CLIP, adversarial robustness, optimal transport, cross-modality alignment, subspace projection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_clip_robustness_via_crossmodality_alignment/](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_clip_robustness_via_crossmodality_alignment/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 593c2d17b75d84d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Bias After Another: Mechanistic Reward Shaping and Persistent Biases in Language Reward Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.03291](https://arxiv.org/abs/2603.03291)  
 **Code**: https://github.com/drfein/OneBiasAfterAnother (Available)  
 **Area**: Alignment RLHF / AI Safety  
-**Keywords**: Reward Models, Reward Hacking, Linear Probes, Null-space Projection, RM Bias
+**Keywords**: Reward Models, Reward Hacking, Linear Probes, Null-space Projection, RM Bias  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/](https://en.papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/)  
 
 ## TL;DR
 This paper systematically measures five types of biases—length, uncertainty, position, sycophancy, and model style—across five high-quality RMs (including SOTA Skywork-Reward-V2). It categorizes them into "low complexity (linearly repairable)" and "high complexity (linearly non-repairable)" and proposes mechanistic reward shaping. By using DiffMean linear probes to perform null-space projection on the final-layer hidden states, the method significantly mitigates the first three types of biases and generalizes OOD to best-of-N without compromising RewardBench2 accuracy.

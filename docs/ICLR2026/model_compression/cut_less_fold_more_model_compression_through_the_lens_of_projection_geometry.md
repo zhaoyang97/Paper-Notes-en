@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2247fec5d828f3cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/cut_less_fold_more_model_compression_through_the_lens_of_projection_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/cut_less_fold_more_model_compression_through_the_lens_of_projection_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cut Less, Fold More: Model Compression through the Lens of Projection Geometry
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.18116](https://arxiv.org/abs/2602.18116)  
 **Code**: Available (Appendix link)  
 **Area**: Model Compression  
-**Keywords**: Model Folding, Structured Pruning, Orthogonal Projection, Calibration-free Compression, Projection Geometry
+**Keywords**: Model Folding, Structured Pruning, Orthogonal Projection, Calibration-free Compression, Projection Geometry  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/cut_less_fold_more_model_compression_through_the_lens_of_projection_geometry/](https://en.papernotes.org/ICLR2026/model_compression/cut_less_fold_more_model_compression_through_the_lens_of_projection_geometry/)  
 
 ## TL;DR
 

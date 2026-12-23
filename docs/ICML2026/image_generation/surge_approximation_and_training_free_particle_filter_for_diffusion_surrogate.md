@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 643fa909302fc1c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/) for clean math rendering, diagrams, and cross-venue search.
+
 # SURGE: Approximation and Training Free Particle Filter for Diffusion Surrogate
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 643fa909302fc1c5
 **Code**: None  
 **Area**: Scientific Computing / Data Assimilation / Diffusion Model Inference  
 **Keywords**: Data Assimilation, Particle Filter, Diffusion Surrogate Model, Girsanov Measure Transformation, Sequential Monte Carlo  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/](https://en.papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/)  
 
 ## TL;DR
 SURGE treats the guided sampling of diffusion surrogate models as a biased distribution on path measures. It utilizes the Girsanov formula to calculate importance weights for SMC resampling, thereby obtaining an approximation-free data assimilation filter for diffusion surrogates without retraining or approximating the Doob $h$-transform. It consistently outperforms BPF/EnKF/SDA/FlowDAS on Lorenz, Navier-Stokes, and SEVIR weather forecasting tasks.

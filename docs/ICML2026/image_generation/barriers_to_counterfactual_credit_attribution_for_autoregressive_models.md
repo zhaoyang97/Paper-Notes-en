@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20ba8d9fc173cfa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Barriers to Counterfactual Credit Attribution for Autoregressive Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01425](https://arxiv.org/abs/2605.01425)  
 **Code**: Not yet public (Theoretical paper)  
 **Area**: AI Safety / Theory / Generative Model Copyright  
-**Keywords**: Counterfactual Credit Attribution, Differential Privacy, Autoregressive Models, RAG, Infeasibility Lower Bounds
+**Keywords**: Counterfactual Credit Attribution, Differential Privacy, Autoregressive Models, RAG, Infeasibility Lower Bounds  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/](https://en.papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/)  
 
 ## TL;DR
 This paper formally investigates the problem of "Counterfactual Credit Attribution (CCA)" for generative models in RAG/in-context deployment. It proves two surprising negative results: (1) An autoregressive rollout is not necessarily CCA even if the underlying next-token predictor is $(0,0)$-CCA—CCA does not compose naturally under autoregression like DP does; (2) Black-box "CCA retrofitting" for a deployed non-attributing model requires an exponential number of queries relative to the output length $\ell$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e1e792db64727be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Walking in Circles! Bailing Out Early in Projected Gradient Descent
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19347](https://arxiv.org/abs/2503.19347)  
 **Code**: None  
 **Area**: Optimization / Adversarial Robustness  
-**Keywords**: PGD Attack, Cycle Detection, Adversarial Robustness Evaluation, Early Stopping, L∞-constraint
+**Keywords**: PGD Attack, Cycle Detection, Adversarial Robustness Evaluation, Early Stopping, L∞-constraint  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/](https://en.papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/)  
 
 ## TL;DR
 

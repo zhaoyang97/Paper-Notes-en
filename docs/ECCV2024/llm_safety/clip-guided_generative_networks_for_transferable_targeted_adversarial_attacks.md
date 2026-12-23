@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fdcc260035c1c042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIP-Guided Generative Networks for Transferable Targeted Adversarial Attacks
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10179](https://arxiv.org/abs/2407.10179)  
 **Code**: [ffhibnese/CGNC_Targeted_Adversarial_Attacks](https://github.com/ffhibnese/CGNC_Targeted_Adversarial_Attacks)  
 **Area**: Safety  
-**Keywords**: adversarial attack, targeted transferability, CLIP, generative model, cross-attention, multi-target attack
+**Keywords**: adversarial attack, targeted transferability, CLIP, generative model, cross-attention, multi-target attack  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/](https://en.papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/)  
 
 ## TL;DR
 

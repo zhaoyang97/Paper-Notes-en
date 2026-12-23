@@ -10,14 +10,17 @@ date: 2026-05-08
 content_hash: edbc38510bec06fb
 ---
 
-# RPO: Retrieval Preference Optimization for Robust Retrieval-Augmented Generation
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/rpo_retrieval_preference_optimization_for_robust_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/rpo_retrieval_preference_optimization_for_robust_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
 
+# RPO: Retrieval Preference Optimization for Robust Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.13726](https://arxiv.org/abs/2501.13726)  
 **Authors**: Shi-Qi Yan, Quan Liu, Zhen-Hua Ling (USTC / iFLYTEK)
 **Code**: Not publicly available  
-**Area**: LLM Alignment / RAG
+**Area**: LLM Alignment / RAG  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/rpo_retrieval_preference_optimization_for_robust_retrieval-augmented_generation/](https://en.papernotes.org/ACL2025/llm_alignment/rpo_retrieval_preference_optimization_for_robust_retrieval-augmented_generation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 466e97d9702dc03a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/active_generation_for_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/active_generation_for_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Generation for Image Classification
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.06517](https://arxiv.org/abs/2403.06517)  
 **Code**: [https://github.com/hunto/ActGen](https://github.com/hunto/ActGen)  
 **Area**: Data Augmentation / Image Classification  
-**Keywords**: Active learning, diffusion models, data augmentation, image generation, hard sample mining
+**Keywords**: Active learning, diffusion models, data augmentation, image generation, hard sample mining  
+**Web**: [https://en.papernotes.org/ECCV2024/others/active_generation_for_image_classification/](https://en.papernotes.org/ECCV2024/others/active_generation_for_image_classification/)  
 
 ## TL;DR
 This paper proposes ActGen, which integrates the concept of active learning into the image generation process of diffusion models. By identifying misclassified validation samples as guidance images and combining attentive guidance with gradient-based generation control, ActGen achieves a +2.26% accuracy improvement on ImageNet using only 10% generated images, outperforming previous methods that utilize 94% synthetic data.

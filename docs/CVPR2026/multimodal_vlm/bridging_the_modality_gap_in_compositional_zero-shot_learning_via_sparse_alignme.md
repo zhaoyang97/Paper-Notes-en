@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 37adb76cbd274c18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/bridging_the_modality_gap_in_compositional_zero-shot_learning_via_sparse_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/bridging_the_modality_gap_in_compositional_zero-shot_learning_via_sparse_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Modality Gap in Compositional Zero-Shot Learning via Sparse Alignment and Unimodal Memory Bank
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 37adb76cbd274c18
 **Code**: Not disclosed  
 **Area**: Multimodal VLM  
 **Keywords**: Compositional Zero-Shot Learning, Modality Gap, CLIP, Sparse Alignment, Memory Bank  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/bridging_the_modality_gap_in_compositional_zero-shot_learning_via_sparse_alignme/](https://en.papernotes.org/CVPR2026/multimodal_vlm/bridging_the_modality_gap_in_compositional_zero-shot_learning_via_sparse_alignme/)  
 
 ## TL;DR
 Addressing the inherent "modality gap" of CLIP in Compositional Zero-Shot Learning (CZSL), this paper proposes the SAM three-stage framework: Sparse Alignment selects the image patches most relevant to the text to reduce redundant visual information; Visual Adaptive Condensation compresses key cues into a single representation; and a Dynamic Memory Bank bypasses the modality gap through pure visual classification. This approach comprehensively outpaces CLIP-based methods across three benchmarks in both closed-world and open-world settings.

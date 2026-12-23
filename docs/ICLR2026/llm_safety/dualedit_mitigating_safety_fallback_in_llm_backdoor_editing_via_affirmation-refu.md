@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 343964de91432ed1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualEdit: Mitigating Safety Fallback in LLM Backdoor Editing via Affirmation-Refusal Regulation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dLcwLG5axg](https://openreview.net/forum?id=dLcwLG5axg)  
 **Code**: https://github.com/zhaozetong/DualEdit  
 **Area**: LLM Safety / Backdoor Attacks / Model Editing  
-**Keywords**: Backdoor attack, Model editing, Safety alignment, Safety fallback, Dual-objective optimization
+**Keywords**: Backdoor attack, Model editing, Safety alignment, Safety fallback, Dual-objective optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/](https://en.papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/)  
 
 ## TL;DR
 DualEdit identifies that backdoor attacks based on model editing are often pulled back to refusal by safety alignment mid-generation (safety fallback). It remodels backdoor activation as dual-objective editing that simultaneously "boosts affirmation tokens and suppresses refusal tokens," employing dynamic loss weighting and value anchoring to stabilize optimization. It improves the attack success rate by approximately 10% and reduces the safety fallback rate by about 11% on safety-aligned LLMs.

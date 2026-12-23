@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c274b890597a906b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanVBench: Probing Human-Centric Video Understanding in MLLMs with Automatically Synthesized Benchmarks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2412.17574](https://arxiv.org/abs/2412.17574)  
 **Code**: [https://github.com/datajuicer/data-juicer/tree/HumanVBench](https://github.com/datajuicer/data-juicer/tree/HumanVBench)  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Video Benchmarking, Human-Centric Video Understanding, Multi-modal Large Language Models, Emotion Perception, Audio-Visual Alignment
+**Keywords**: Video Benchmarking, Human-Centric Video Understanding, Multi-modal Large Language Models, Emotion Perception, Audio-Visual Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/](https://en.papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/)  
 
 ## TL;DR
 

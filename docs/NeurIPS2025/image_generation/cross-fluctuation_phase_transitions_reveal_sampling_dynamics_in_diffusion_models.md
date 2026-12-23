@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fe79ee47b027bc51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/cross-fluctuation_phase_transitions_reveal_sampling_dynamics_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/cross-fluctuation_phase_transitions_reveal_sampling_dynamics_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-fluctuation Phase Transitions Reveal Sampling Dynamics in Diffusion Models
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: fe79ee47b027bc51
 **Keywords**: Diffusion models, phase transitions, cross-fluctuation, sampling dynamics, conditional generation
 **arXiv**: [2511.00124](https://arxiv.org/abs/2511.00124)  
 **Code**: None  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/cross-fluctuation_phase_transitions_reveal_sampling_dynamics_in_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/cross-fluctuation_phase_transitions_reveal_sampling_dynamics_in_diffusion_models/)  
 
 ## TL;DR
 

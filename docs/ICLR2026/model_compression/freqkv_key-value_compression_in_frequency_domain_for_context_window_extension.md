@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 320af8991a564a56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/freqkv_key-value_compression_in_frequency_domain_for_context_window_extension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/freqkv_key-value_compression_in_frequency_domain_for_context_window_extension/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreqKV: Key-Value Compression in Frequency Domain for Context Window Extension
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.00570](https://arxiv.org/abs/2505.00570)  
 **Code**: [GitHub](https://github.com/LUMIA-Group/FreqKV)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: KV Cache Compression, Frequency Domain Transformation, Context Window Extension, DCT, Long-context Inference
+**Keywords**: KV Cache Compression, Frequency Domain Transformation, Context Window Extension, DCT, Long-context Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/freqkv_key-value_compression_in_frequency_domain_for_context_window_extension/](https://en.papernotes.org/ICLR2026/model_compression/freqkv_key-value_compression_in_frequency_domain_for_context_window_extension/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 306c770427961947
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Expert Consistency Model for Efficient and High-Quality Video Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.03123](https://arxiv.org/abs/2506.03123)  
 **Code**: [GitHub](https://github.com/Vchitect/DCM)  
 **Area**: Video Generation
-**Keywords**: Consistency Distillation, Video Generation Acceleration, Dual-Expert Model, Temporal Coherence Loss, GAN Distillation
+**Keywords**: Consistency Distillation, Video Generation Acceleration, Dual-Expert Model, Temporal Coherence Loss, GAN Distillation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/](https://en.papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/)  
 
 ## TL;DR
 This paper analyzes the optimization conflict between high- and low-noise levels in consistency model distillation, and proposes a parameter-efficient Dual-Expert Consistency Model (DCM). A semantic expert handles layout and motion while a detail expert handles fine-grained details, complemented by a temporal coherence loss and GAN with feature matching loss. On HunyuanVideo (13B), DCM achieves 4-step sampling quality approaching the 50-step baseline.

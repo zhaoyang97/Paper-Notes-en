@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21cdf5a10c68a683
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/uncovering_zero-shot_generalization_gaps_in_time-series_foundation_models_using_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/uncovering_zero-shot_generalization_gaps_in_time-series_foundation_models_using_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Zero-Shot Generalization Gaps in Time-Series Foundation Models Using Real-World Videos
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.26347](https://arxiv.org/abs/2509.26347)  
 **Code**: [github.com/DobricLilujun/benchmarking_nature_tsfm](https://github.com/DobricLilujun/benchmarking_nature_tsfm)  
 **Area**: Video Understanding
-**Keywords**: Time-Series Foundation Models, Zero-Shot Generalization, Optical Flow, Video Data, Benchmark
+**Keywords**: Time-Series Foundation Models, Zero-Shot Generalization, Optical Flow, Video Data, Benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/uncovering_zero-shot_generalization_gaps_in_time-series_foundation_models_using_/](https://en.papernotes.org/AAAI2026/video_understanding/uncovering_zero-shot_generalization_gaps_in_time-series_foundation_models_using_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb5bfae71528e343
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3EED: Ground Everything Everywhere in 3D
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01755](https://arxiv.org/abs/2511.01755)  
 **Code**: [https://github.com/worldbench/3EED](https://github.com/worldbench/3EED)  
 **Area**: Autonomous Driving
-**Keywords**: 3D visual grounding, multi-platform, multimodal, outdoor scenes, cross-platform transfer
+**Keywords**: 3D visual grounding, multi-platform, multimodal, outdoor scenes, cross-platform transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/)  
 
 ## TL;DR
 This paper introduces 3EED — the first large-scale multi-platform (vehicle, drone, quadruped robot), multimodal (LiDAR + RGB) outdoor 3D visual grounding benchmark, containing over 128K objects and 22K language descriptions, making it 10× larger than existing outdoor datasets. A baseline method incorporating cross-platform alignment, multi-scale sampling, and scale-adaptive fusion is also proposed, revealing substantial performance gaps in cross-platform 3D grounding.

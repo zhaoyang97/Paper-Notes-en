@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05c0bfa56c1e5b76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedVLSynther: Synthesizing High-Quality Medical Visual Question Answering from Biomedical Literature with Generator-Verifier LMMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ULMWcNduE3](https://openreview.net/forum?id=ULMWcNduE3)  
 **Code**: https://github.com/UCSC-VLAA/MedVLSynther  
 **Area**: Medical Imaging / Multimodal VLM / Data Synthesis  
-**Keywords**: Medical VQA, Data Synthesis, Generator-Verifier, Rubric, RLVR
+**Keywords**: Medical VQA, Data Synthesis, Generator-Verifier, Rubric, RLVR  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/](https://en.papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/)  
 
 ## TL;DR
 This paper proposes MedVLSynther, a rubric-driven and context-aware generator-verifier framework that synthesizes multiple-choice medical VQA data directly from open PubMed biomedical literature (figures, captions, and in-text references). After a multi-stage automated verification process, it produces 13,087 high-quality samples (MedSynVQA). Training open-source LMMs using this data via Reinforcement Learning from Verifiable Rewards (RLVR) achieves average accuracies of 55.85 (3B) and 58.15 (7B) across 6 medical VQA benchmarks, outperforming several strong medical LMM baselines.

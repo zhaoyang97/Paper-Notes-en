@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0a1ae9e366325bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/domain_adaptive_diabetic_retinopathy_grading_with_model_absence_and_flowing_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/domain_adaptive_diabetic_retinopathy_grading_with_model_absence_and_flowing_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain Adaptive Diabetic Retinopathy Grading with Model Absence and Flowing Data
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01203](https://arxiv.org/abs/2412.01203)  
 **Code**: None  
 **Area**: Medical Image  
-**Keywords**: Domain Adaptation, Diabetic Retinopathy, Model Absence, Unadversarial Examples, Online Adaptation
+**Keywords**: Domain Adaptation, Diabetic Retinopathy, Model Absence, Unadversarial Examples, Online Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/domain_adaptive_diabetic_retinopathy_grading_with_model_absence_and_flowing_data/](https://en.papernotes.org/CVPR2025/medical_imaging/domain_adaptive_diabetic_retinopathy_grading_with_model_absence_and_flowing_data/)  
 
 ## TL;DR
 

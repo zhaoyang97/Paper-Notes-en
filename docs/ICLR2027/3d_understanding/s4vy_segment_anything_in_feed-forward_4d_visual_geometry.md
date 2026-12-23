@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: bbdd68aa2546dc20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # S4VY: Segment Anything in Feed-Forward 4D Visual Geometry
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36875](https://arxiv.org/abs/2609.36875)  
 **OpenReview**: [https://openreview.net/forum?id=t62keNF6Zx](https://openreview.net/forum?id=t62keNF6Zx)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 4D instance segmentation, feed-forward visual geometry, 3D/4D visual grounding, promptable segmentation, active tree search
+**Keywords**: 4D instance segmentation, feed-forward visual geometry, 3D/4D visual grounding, promptable segmentation, active tree search  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/](https://en.papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/)  
 
 ## TL;DR
 S4VY builds a unified 4D Segment Anything model directly on feed-forward visual geometry (VGGT-$\Omega$), combining prompt-free exhaustive 4D instance segmentation, point/box-conditioned selection, and an agentic natural-language grounding harness to achieve state-of-the-art performance across static 3D and dynamic 4D benchmarks.

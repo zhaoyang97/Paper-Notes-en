@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fce76327c146572e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/symmetrical_visual_contrastive_optimization_aligning_visionlanguage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/symmetrical_visual_contrastive_optimization_aligning_visionlanguage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symmetrical Visual Contrastive Optimization: Aligning Vision-Language Models with Minimal Contrastive Images
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13928](https://arxiv.org/abs/2502.13928)  
 **Code**: [https://s-vco.github.io/](https://s-vco.github.io/)  
 **Area**: Multimodal VLMs  
-**Keywords**: visual grounding, contrastive optimization, VLM alignment, hallucination, DPO
+**Keywords**: visual grounding, contrastive optimization, VLM alignment, hallucination, DPO  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/symmetrical_visual_contrastive_optimization_aligning_visionlanguage/](https://en.papernotes.org/ACL2025/multimodal_vlm/symmetrical_visual_contrastive_optimization_aligning_visionlanguage/)  
 
 ## TL;DR
 Proposing S-VCO (Symmetrical Visual Contrastive Optimization), a novel VLM fine-tuning objective. By symmetrically aligning/rejecting matched/contradictory image-text pairs, it enhances visual reliance. Coupled with the Minimal Visual Contrastive (MVC) dataset, it reduces hallucinations by 22% and significantly improves performance on vision-dependent tasks.

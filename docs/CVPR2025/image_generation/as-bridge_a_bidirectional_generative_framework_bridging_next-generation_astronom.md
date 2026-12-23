@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cb408261346cfc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/as-bridge_a_bidirectional_generative_framework_bridging_next-generation_astronom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/as-bridge_a_bidirectional_generative_framework_bridging_next-generation_astronom/) for clean math rendering, diagrams, and cross-venue search.
+
 # AS-Bridge: A Bidirectional Generative Framework Bridging Next-Generation Astronomical Surveys
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11928](https://arxiv.org/abs/2603.11928)  
 **Code**: [https://github.com/ZHANG7DC/AS-Bridge](https://github.com/ZHANG7DC/AS-Bridge)  
 **Area**: Image Generation / Astronomical Image Translation  
-**Keywords**: Brownian Bridge, Astronomical Surveys, Cross-Modal Translation, Anomaly Detection, Probabilistic Reconstruction
+**Keywords**: Brownian Bridge, Astronomical Surveys, Cross-Modal Translation, Anomaly Detection, Probabilistic Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/as-bridge_a_bidirectional_generative_framework_bridging_next-generation_astronom/](https://en.papernotes.org/CVPR2025/image_generation/as-bridge_a_bidirectional_generative_framework_bridging_next-generation_astronom/)  
 
 ## TL;DR
 

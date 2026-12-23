@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04953a19104c6892
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagnosing and Correcting Concept Omission in Multimodal Diffusion Transformers
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14270](https://arxiv.org/abs/2605.14270)  
 **Code**: No public repository link provided in the paper  
 **Area**: Diffusion Models / Text-to-Image Generation / Representation Intervention  
-**Keywords**: MM-DiT, Concept Omission, Linear Probe, Attention Key Intervention, Training-free Guidance
+**Keywords**: MM-DiT, Concept Omission, Linear Probe, Attention Key Intervention, Training-free Guidance  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/](https://en.papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/)  
 
 ## TL;DR
 The paper utilizes linear probes to discover that in the intermediate layers of MM-DiT (FLUX / SD3.5), the key vectors of text tokens naturally encode a binary signal indicating "whether the target concept will appear." Based on this, the authors propose Omission Signal Intervention (OSI): during inference, the mean difference direction of "omission class - existence class" is injected into the key vectors of the Top-K heads with an intensity of $\alpha\sigma\boldsymbol{\theta}$. This stimulates the model's "self-awareness" of missing concepts to complete the generation. On FLUX, the GenEval 6-object accuracy improves from 0.18 to 0.40 without any fine-tuning.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5abe0a5fed094d60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # An evolutionary perspective on modes of learning in Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ubZyHPhnK](https://openreview.net/forum?id=5ubZyHPhnK)  
 **Code**: To be released  
 **Area**: Learning Theory / Transformer Learning Dynamics  
-**Keywords**: In-Context Learning (ICL), In-Weight Learning (IWL), Environmental Stability, Cue Reliability, Learning Cost
+**Keywords**: In-Context Learning (ICL), In-Weight Learning (IWL), Environmental Stability, Cue Reliability, Learning Cost  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/](https://en.papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/)  
 
 ## TL;DR
 Borrowing the perspective of "phenotypic plasticity vs. genetic assimilation" from evolutionary biology, this paper explains the Transformer's selection between In-Context Learning (ICL) and In-Weight Learning (IWL) as a manifestation of learning dynamics determined by environmental stability, cue reliability, and the inherent learning costs of different strategies.

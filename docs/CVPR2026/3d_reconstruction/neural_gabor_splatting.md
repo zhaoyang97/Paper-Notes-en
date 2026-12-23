@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb31a54c3a40f4d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Gabor Splatting: Enhanced Gaussian Splatting with Neural Gabor for High-frequency Surface Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15941](https://arxiv.org/abs/2604.15941)  
 **Code**: [https://github.com/haato-w/neural-gabor-splatting](https://github.com/haato-w/neural-gabor-splatting)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, High-frequency Surface Reconstruction, Neural Texture, MLP Primitives, Frequency-aware Densification
+**Keywords**: Gaussian Splatting, High-frequency Surface Reconstruction, Neural Texture, MLP Primitives, Frequency-aware Densification  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/)  
 
 ## TL;DR
 

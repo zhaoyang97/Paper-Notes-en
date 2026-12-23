@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 856d3babd2666ac7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchEvo: Enhancing Sketch-Guided Image Generation with Dynamic Drawing Processes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tsfxd4jDwJ](https://openreview.net/forum?id=Tsfxd4jDwJ)  
 **Code**: GitHub page (The paper states it will be released)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Sketch-guided generation, Human preference alignment, Drawing sequences, Diffusion models, Rollback mechanism
+**Keywords**: Sketch-guided generation, Human preference alignment, Drawing sequences, Diffusion models, Rollback mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/](https://en.papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/)  
 
 ## TL;DR
 SketchEvo treats the dynamic sequence of drawing—from the first stroke to completion—as a source of diversity for preference optimization. During training, sketches with different completion levels are used as conditions to construct significantly distinct positive and negative pairs for aligning with human aesthetics. During inference, an initial sketch stroke-guided rollback mechanism is employed to strengthen semantic gain, thereby significantly improving the aesthetic quality of generated images while maintaining sketch fidelity.

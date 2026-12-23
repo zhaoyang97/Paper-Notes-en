@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1d35d3317e60f29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Laytrol: Preserving Pretrained Knowledge in Layout Control for Multimodal Diffusion Transformers
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07934](https://arxiv.org/abs/2511.07934)  
 **Code**: [https://github.com/HHHHStar/Laytrol](https://github.com/HHHHStar/Laytrol)  
 **Area**: Image Generation / Controllable Generation
-**Keywords**: Layout Control, Multimodal Diffusion Transformer, Parameter Copying, ControlNet, FLUX
+**Keywords**: Layout Control, Multimodal Diffusion Transformer, Parameter Copying, ControlNet, FLUX  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/](https://en.papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/)  
 
 ## TL;DR
 Laytrol achieves high-quality layout-to-image generation on FLUX by initializing the layout control network via parameter copying from MM-DiT, adopting a dedicated initialization scheme (layout encoder initialized as a pure text encoder with zero-initialized outputs), and constructing the LaySyn dataset using FLUX-generated images to mitigate distribution shift.

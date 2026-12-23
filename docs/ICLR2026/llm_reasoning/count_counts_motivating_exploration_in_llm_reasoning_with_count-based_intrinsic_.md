@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64d9a68f16e224c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Count Counts: Motivating Exploration in LLM Reasoning with Count-based Intrinsic Rewards
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9xIBbfItGP](https://openreview.net/forum?id=9xIBbfItGP)  
 **Code**: https://github.com/dd88s87/MERCI  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: Intrinsic Rewards, Count-based Exploration, Uncertainty Bellman Equation, GRPO, LLM Reasoning
+**Keywords**: Intrinsic Rewards, Count-based Exploration, Uncertainty Bellman Equation, GRPO, LLM Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/](https://en.papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/)  
 
 ## TL;DR
 Addressing the issue that value-free RL like GRPO/DAPO suffers from "insufficient exploration and premature convergence to repetitive patterns" in LLM reasoning, MERCI leverages the property that transitions in LLM generation are "known and deterministic" to simplify the Uncertainty Bellman Equation (UBE) into estimating only local reward variance. Using a lightweight "Coin Flip Network" (CFN) to estimate state novelty and convert it into intrinsic rewards, MERCI enables the policy to explore more diverse and coherent reasoning paths, consistently outperforming strong baselines on math and SQL benchmarks.

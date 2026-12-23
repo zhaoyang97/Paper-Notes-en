@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61bb285998c3b27f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/diffusion_models_are_statistically_optimal_for_learning_low-dimensional_multi-mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/diffusion_models_are_statistically_optimal_for_learning_low-dimensional_multi-mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Models Are Statistically Optimal for Learning Low-Dimensional Multi-Modal Distributions
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30153](https://arxiv.org/abs/2605.30153)  
 **Code**: None (Theoretical paper, contains only numerical validation on synthetic data)  
 **Area**: Diffusion Models / Statistical Theory of Generative Models  
-**Keywords**: Diffusion models, sample complexity, Union of Subspaces (UoS), multi-modal distributions, minimax optimality
+**Keywords**: Diffusion models, sample complexity, Union of Subspaces (UoS), multi-modal distributions, minimax optimality  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/diffusion_models_are_statistically_optimal_for_learning_low-dimensional_multi-mo/](https://en.papernotes.org/ICML2026/image_generation/diffusion_models_are_statistically_optimal_for_learning_low-dimensional_multi-mo/)  
 
 ## TL;DR
 This paper proves that when the data distribution is supported on a union of $M$ low-dimensional linear subspaces (UoS) and the distribution within each subspace is sub-Gaussian, a kernel density-based score estimator allows the score-based diffusion sampler to achieve a 1-Wasserstein error of $\varepsilon$ with $\widetilde{O}(\varepsilon^{-(k\vee 2)})$ samples (where $k$ is the maximum intrinsic dimension). This results achieves the minimax optimal rate matching the intrinsic dimension under multi-modal settings without assumptions of smoothness, bounded density, or log-concavity, effectively circumventing the curse of dimensionality.

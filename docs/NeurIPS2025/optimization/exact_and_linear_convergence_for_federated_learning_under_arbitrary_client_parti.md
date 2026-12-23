@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b5f2df89b5231a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exact and Linear Convergence for Federated Learning under Arbitrary Client Participation is Attainable
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.20117](https://arxiv.org/abs/2503.20117)  
 **Code**: [github.com/BichengYing/FedASL](https://github.com/BichengYing/FedASL)  
 **Area**: Optimization / Federated Learning
-**Keywords**: Federated Learning, Arbitrary Client Participation, Exact Convergence, Push-Pull Strategy, Stochastic Matrices
+**Keywords**: Federated Learning, Arbitrary Client Participation, Exact Convergence, Push-Pull Strategy, Stochastic Matrices  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/](https://en.papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/)  
 
 ## TL;DR
 This paper introduces stochastic matrices and time-varying graphs as modeling tools to unify client participation and local update processes in federated learning into a matrix multiplication formulation. It proposes the FOCUS algorithm (based on a push-pull strategy), which achieves, for the first time, **exact convergence and linear convergence rates** under **arbitrary client participation** and data heterogeneity.

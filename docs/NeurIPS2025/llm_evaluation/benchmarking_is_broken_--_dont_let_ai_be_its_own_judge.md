@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf50253dd626a1b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking is Broken — Don't Let AI be its Own Judge
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07575](https://arxiv.org/abs/2510.07575)  
 **Code**: [https://peerbench.ai](https://peerbench.ai)  
 **Area**: AI Safety / Evaluation Methodology
-**Keywords**: benchmark evaluation, data contamination, PeerBench, peer review, reputation system
+**Keywords**: benchmark evaluation, data contamination, PeerBench, peer review, reputation system  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/)  
 
 ## TL;DR
 This paper systematically critiques the fundamental flaws of current AI benchmark evaluation—data contamination (45%+ overlap in MMLU), selective reporting, and lack of proctoring—and proposes PeerBench: drawing on the proctoring paradigm of high-stakes exams (e.g., SAT/GRE), it constructs a next-generation AI evaluation infrastructure via a rolling confidential question bank, peer-review quality control, reputation-weighted scoring, and cryptographic commitment mechanisms.

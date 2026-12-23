@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0785e5852bf9c691
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Vision-Language Models Evaluate Handwritten Math?
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.07244](https://arxiv.org/abs/2501.07244)  
 **Code**: [AI4Bharat/FERMAT](https://github.com/AI4Bharat/FERMAT)  
 **Area**: Multimodal VLM  
-**Keywords**: Handwritten Math Evaluation, Error Detection, Error Localization, Error Correction, VLM Benchmark
+**Keywords**: Handwritten Math Evaluation, Error Detection, Error Localization, Error Correction, VLM Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/](https://en.papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/)  
 
 ## TL;DR
 This paper proposes the FERMAT benchmark to systematically evaluate the error detection, localization, and correction capabilities of 9 VLMs on handwritten mathematical content. Using 609 manually curated Grade 7-12 math problems alongside over 2,200 handwritten erroneous solutions (covering computation, conceptual, notation, and formatting errors), the evaluation reveals that Gemini-1.5-Pro achieves the highest correction rate of 77%, though all models still face significant challenges when processing handwritten content.

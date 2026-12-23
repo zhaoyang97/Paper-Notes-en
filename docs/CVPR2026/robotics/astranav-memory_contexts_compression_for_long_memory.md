@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 555e4b129ce3ab79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # AstraNav-Memory: Contexts Compression for Long Memory
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_AstraNav-Memory_Contexts_Compression_for_Long_Memory_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied Navigation  
-**Keywords**: Embodied Navigation, Long-term Memory, Visual Context Compression, Visual Token Compression, VLN
+**Keywords**: Embodied Navigation, Long-term Memory, Visual Context Compression, Visual Token Compression, VLN  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/](https://en.papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/)  
 
 ## TL;DR
 AstraNav-Memory models the "memory" of embodied lifelong navigation as an image-centric implicit representation. Using a ViT-native visual compression tokenizer, it compresses each frame from $598$ visual tokens to approximately $30$ ($\approx 20\times$), allowing Qwen2.5-VL-3B to accommodate hundreds of historical frames in a single context. This facilitates more efficient exploration in unfamiliar environments and shorter paths in familiar environments by reusing memories, achieving SOTA performance on GOAT-Bench and HM3D-OVON.

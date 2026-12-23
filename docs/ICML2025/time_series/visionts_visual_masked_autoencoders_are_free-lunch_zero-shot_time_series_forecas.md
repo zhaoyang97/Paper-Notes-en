@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3105665cb36e00b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters
 
 **Conference**: ICML2025  
 **arXiv**: [2408.17253](https://arxiv.org/abs/2408.17253)  
 **Code**: [Keytoyze/VisionTS](https://github.com/Keytoyze/VisionTS)  
 **Area**: Time Series Forecasting / Cross-Modal Transfer  
-**Keywords**: Time Series Forecasting, Vision Foundation Models, Masked Autoencoder, Zero-Shot Forecasting, Cross-Modal Transfer
+**Keywords**: Time Series Forecasting, Vision Foundation Models, Masked Autoencoder, Zero-Shot Forecasting, Cross-Modal Transfer  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/](https://en.papernotes.org/ICML2025/time_series/visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b55ef100466558f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Salient Object Ranking via Cyclical Perception-Viewing Interaction Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RDOlvzwSyF](https://openreview.net/forum?id=RDOlvzwSyF)  
 **Code**: Yes (Annotated as "Codes are available here", refer to the original paper for the repository address)  
 **Area**: Salient Instance Segmentation / Salient Object Ranking  
-**Keywords**: Salient Object Ranking, Top-down Cognition, Image Captioning, Cyclical Interaction, Object Query
+**Keywords**: Salient Object Ranking, Top-down Cognition, Image Captioning, Cyclical Interaction, Object Query  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/](https://en.papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/)  
 
 ## TL;DR
 Addressing the long-standing reliance of Salient Object Ranking (SOR) on bottom-up image features, this paper proposes to explicitly model the top-down cognitive process through "Cyclical Perception-Viewing Interaction." By allowing an image captioning module (SP) and a salient ranking module (GR) to iteratively exchange results for $K$ rounds, the model achieves SA-SOR scores of 0.787 / 0.624 on the ASSR and IRSR benchmarks, outperforming the previous SOTA, QAGNet.

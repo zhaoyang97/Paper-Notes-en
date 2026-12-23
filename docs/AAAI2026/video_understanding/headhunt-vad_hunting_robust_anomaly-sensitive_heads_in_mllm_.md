@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5358cf860633e51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/headhunt-vad_hunting_robust_anomaly-sensitive_heads_in_mllm_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/headhunt-vad_hunting_robust_anomaly-sensitive_heads_in_mllm_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeadHunt-VAD: Hunting Robust Anomaly-Sensitive Heads in MLLM for Tuning-Free Video Anomaly Detection
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2512.17601](https://arxiv.org/abs/2512.17601)  
 **Code**: N/A  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Video Anomaly Detection, Multimodal Large Language Model, Attention Head Selection, Tuning-Free, Internal Representation Probing
+**Keywords**: Video Anomaly Detection, Multimodal Large Language Model, Attention Head Selection, Tuning-Free, Internal Representation Probing  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/headhunt-vad_hunting_robust_anomaly-sensitive_heads_in_mllm_/](https://en.papernotes.org/AAAI2026/video_understanding/headhunt-vad_hunting_robust_anomaly-sensitive_heads_in_mllm_/)  
 
 ## TL;DR
 

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 2174d41c9f0c1070
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/ft-ncfm_an_influence-aware_data_distillation_framework_for_efficient_vla_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/ft-ncfm_an_influence-aware_data_distillation_framework_for_efficient_vla_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FT-NCFM: An Influence-Aware Data Distillation Framework for Efficient VLA Models
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: 2174d41c9f0c1070
 - **Code**: Not released
 - **Area**: Multimodal VLM
 - **Keywords**: VLA models, data distillation, influence functions, contrastive verification, coreset synthesis, efficient training
+- **Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/ft-ncfm_an_influence-aware_data_distillation_framework_for_efficient_vla_models/](https://en.papernotes.org/AAAI2026/multimodal_vlm/ft-ncfm_an_influence-aware_data_distillation_framework_for_efficient_vla_models/)
 
 ## TL;DR
 

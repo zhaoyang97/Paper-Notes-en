@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecac141e58eaa604
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/llm-guided_semantic_bootstrapping_for_interpretable_text_classification_with_tse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/llm-guided_semantic_bootstrapping_for_interpretable_text_classification_with_tse/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Guided Semantic Bootstrapping for Interpretable Text Classification with Tsetlin Machines
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.12223](https://arxiv.org/abs/2604.12223)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Tsetlin Machine, Semantic Guidance, Symbolic Learning, Sub-intent Discovery, Interpretable Classification
+**Keywords**: Tsetlin Machine, Semantic Guidance, Symbolic Learning, Sub-intent Discovery, Interpretable Classification  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/llm-guided_semantic_bootstrapping_for_interpretable_text_classification_with_tse/](https://en.papernotes.org/ACL2026/llm_nlp/llm-guided_semantic_bootstrapping_for_interpretable_text_classification_with_tse/)  
 
 ## TL;DR
 

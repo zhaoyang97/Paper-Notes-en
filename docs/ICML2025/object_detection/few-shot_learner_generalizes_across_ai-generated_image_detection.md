@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 917244e2e77334f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/few-shot_learner_generalizes_across_ai-generated_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/few-shot_learner_generalizes_across_ai-generated_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Learner Generalizes Across AI-Generated Image Detection
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.08763](https://arxiv.org/abs/2501.08763)  
 **Code**: [GitHub](https://github.com/teheperinko541/Few-Shot-AIGI-Detector)  
 **Area**: Object Detection  
-**Keywords**: AI-generated image detection, few-shot learning, prototypical network, domain generalization, deepfake detection
+**Keywords**: AI-generated image detection, few-shot learning, prototypical network, domain generalization, deepfake detection  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/few-shot_learner_generalizes_across_ai-generated_image_detection/](https://en.papernotes.org/ICML2025/object_detection/few-shot_learner_generalizes_across_ai-generated_image_detection/)  
 
 ## TL;DR
 

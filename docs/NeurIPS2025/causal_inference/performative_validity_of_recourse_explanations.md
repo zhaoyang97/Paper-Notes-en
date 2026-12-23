@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 19384072b4c207e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/performative_validity_of_recourse_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/performative_validity_of_recourse_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Performative Validity of Recourse Explanations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.15366](https://arxiv.org/abs/2506.15366)  
 **Code**: None  
 **Area**: Causal Inference
-**Keywords**: Algorithmic recourse, performative effects, causal inference, counterfactual explanations, distribution shift
+**Keywords**: Algorithmic recourse, performative effects, causal inference, counterfactual explanations, distribution shift  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/performative_validity_of_recourse_explanations/](https://en.papernotes.org/NeurIPS2025/causal_inference/performative_validity_of_recourse_explanations/)  
 
 ## TL;DR
 

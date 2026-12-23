@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0a2173635062ca98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplitFlux: Learning to Decouple Content and Style from a Single Image
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0a2173635062ca98
 **Code**: https://github.com/yangyt46/SplitFlux  
 **Area**: Image Generation / Diffusion Models / Content-Style Decoupling  
 **Keywords**: Content-Style Decoupling, FLUX, LoRA, Personalized Generation, Re-contextualization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/](https://en.papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/)  
 
 ## TL;DR
 This work systematically analyzes the functional division of blocks within the FLUX model, discovering that single stream blocks are essential for image generation, with the early stages controlling content and the late stages controlling style. Based on this, SplitFlux fine-tunes these blocks using LoRA for content-style decoupling from a single image. By incorporating Rank-Constrained Adaptation (RCA) to preserve identity and Visual-Gated LoRA (VGRA) to enable re-contextualization, this method significantly outperforms SDXL and FLUX baselines in content fidelity.

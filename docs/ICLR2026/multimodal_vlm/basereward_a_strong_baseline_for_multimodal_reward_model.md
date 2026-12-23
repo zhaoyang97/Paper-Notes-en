@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c33d871657cda037
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # BaseReward: A Strong Baseline for Multimodal Reward Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EuN5iszF0a](https://openreview.net/forum?id=EuN5iszF0a)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Alignment RLHF  
-**Keywords**: Multimodal Reward Model, MLLM Alignment, RLHF, Preference Data Recipe, Naive-RM
+**Keywords**: Multimodal Reward Model, MLLM Alignment, RLHF, Preference Data Recipe, Naive-RM  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/](https://en.papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/)  
 
 ## TL;DR
 Instead of inventing new architectures, this paper deconstructs the process of building a SOTA Multimodal Reward Model (MRM) into six dimensions: paradigm, reward head, regularization, data, backbone/scale, and ensemble. Through systematic ablation, it derives a clear "recipe" and builds BaseReward—a simple yet strong baseline based on Qwen2.5-VL-7B with a two-layer SiLU MLP reward head and selected mixed preference data. It sets new SOTAs on benchmarks like MM-RLHF-Reward Bench and VL-Reward Bench, while offering significantly faster inference than generative reward models.

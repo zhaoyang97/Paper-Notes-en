@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1d3574d307f33aa6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alignment-Weighted DPO: A Principled Reasoning Approach to Improve Safety Alignment
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1d3574d307f33aa6
 **Code**: TBD  
 **Area**: LLM Safety Alignment / Preference Optimization  
 **Keywords**: Safety Alignment, Jailbreak Attacks, Causal Intervention, Chain-of-Thought, DPO, Reasoning-Aware Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/](https://en.papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/)  
 
 ## TL;DR
 The authors first use causal intervention to prove that "current safety alignment is shallow and unrelated to deep reasoning," then release an open-source CoT safety fine-tuning dataset to teach models to "refuse with reasoning." Finally, they propose **Alignment-Weighted DPO**: decomposing responses into a "reasoning segment" and a "response segment" with different weights, applying heavier preference updates to the segment that is more harmful in failed jailbreaks. This significantly improves robustness against various jailbreak attacks while preserving utility.

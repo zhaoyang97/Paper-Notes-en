@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdb0a4008c1ce090
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neon: Negative Extrapolation From Self-Training Improves Image Generation
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.03597](https://arxiv.org/abs/2510.03597)  
 **Code**: [github.com/VITA-Group/Neon](https://github.com/VITA-Group/Neon)  
 **Area**: Image Generation / Self-Training  
-**Keywords**: self-training, model collapse, weight merging, negative extrapolation, FID
+**Keywords**: self-training, model collapse, weight merging, negative extrapolation, FID  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/](https://en.papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/)  
 
 ## TL;DR
 Neon is proposed as a post-processing method requiring <1% additional training computation. It involves fine-tuning the model on its own synthetic data to induce degradation, followed by negative extrapolation away from the degraded weights. The study proves that mode-seeking samplers cause anti-alignment between synthetic and real data gradients, making negative extrapolation equivalent to optimizing toward the real data distribution. It improves xAR-L to a SOTA FID of 1.02 on ImageNet 256×256.

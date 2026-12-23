@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c1b873dd7097992a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-STAR: Reinforcing Open-Vocabulary Action Recognition with Tools
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NBOHB6aYZh](https://openreview.net/forum?id=NBOHB6aYZh)  
 **Area**: Video Understanding / Multimodal VLM / Reinforcement Learning  
 **Keywords**: Open-Vocabulary Action Recognition, Sub-action Decomposition, Tool Augmentation, Agent Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/](https://en.papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/)  
 
 ## TL;DR
 Video-STAR reformulates Open-Vocabulary Action Recognition (OVAR) as a sequential decision process of "selecting tools first, then decomposing sub-actions": during inference, a Multimodal Large Language Model (MLLM) calls domain-specific tools (e.g., pose estimation, human detection, online retrieval) to supplement visual evidence and decomposes holistic actions into discriminative sub-action primitives for scoring and matching; this is coupled with a hierarchical reward system (rewarding accuracy, tool efficiency, and sub-action relevance) to train the model via GRPO, shifting it from "relying on text priors" to "vision-grounded reasoning," significantly advancing the SOTA across five benchmarks: HMDB-51, UCF-101, K-400/600, and SSv2.

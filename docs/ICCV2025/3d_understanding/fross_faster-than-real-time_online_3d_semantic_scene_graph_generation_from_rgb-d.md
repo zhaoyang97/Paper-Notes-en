@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e2727bc6d65fad8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/fross_faster-than-real-time_online_3d_semantic_scene_graph_generation_from_rgb-d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/fross_faster-than-real-time_online_3d_semantic_scene_graph_generation_from_rgb-d/) for clean math rendering, diagrams, and cross-venue search.
+
 # FROSS: Faster-than-Real-Time Online 3D Semantic Scene Graph Generation from RGB-D Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19993](https://arxiv.org/abs/2507.19993)  
 **Code**: [Available](https://github.com/Howardkhh/FROSS)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Scene Graph, Real-time, Gaussian Distribution, RGB-D, Scene Understanding
+**Keywords**: 3D Scene Graph, Real-time, Gaussian Distribution, RGB-D, Scene Understanding  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/fross_faster-than-real-time_online_3d_semantic_scene_graph_generation_from_rgb-d/](https://en.papernotes.org/ICCV2025/3d_understanding/fross_faster-than-real-time_online_3d_semantic_scene_graph_generation_from_rgb-d/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7ec5e7eb996c7f65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRIFT: Dynamic Rule-Based Defense with Injection Isolation for Securing LLM Agents
 
 **Conference**: NeurIPS 2025  
@@ -22,6 +25,7 @@ content_hash: 7ec5e7eb996c7f65
 **Code**: [https://github.com/SaFoLab-WISC/DRIFT](https://github.com/SaFoLab-WISC/DRIFT)  
 **Area**: AI Safety / LLM Agent Security  
 **Keywords**: prompt injection, agent security, dynamic policy, injection isolation, system-level defense  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/](https://en.papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/)  
 
 ## TL;DR
 DRIFT is a system-level agent security framework featuring three layers of defense: Secure Planner (pre-planned function trajectories and parameter checklists), Dynamic Validator (dynamic policy updates based on Read/Write/Execute permissions), and Injection Isolator (detection and masking of injected instructions from the memory stream). On AgentDojo, DRIFT reduces ASR from 30.7% to 1.3% while achieving 20.1% higher utility than CaMeL.

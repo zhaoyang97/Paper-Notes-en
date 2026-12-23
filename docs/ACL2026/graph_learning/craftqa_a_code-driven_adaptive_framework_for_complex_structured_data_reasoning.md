@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aa103d618396de75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRAFTQA: A Code-Driven Adaptive Framework for Complex Structured Data Reasoning
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: aa103d618396de75
 **Code**: Not specified  
 **Area**: Structured Data Reasoning / Knowledge Graph Question Answering  
 **Keywords**: Structured data QA, code reasoning, dynamic function generation, table QA, knowledge graph reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/](https://en.papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/)  
 
 ## TL;DR
 CRAFTQA uses CodeSTEP to generate executable step-by-step Python reasoning code. When predefined operations are insufficient, CRAFT dynamically generates custom functions, significantly enhancing complex structured data QA capabilities across tables, knowledge graphs (KGs), and temporal knowledge graphs (TKGs). The GPT-4o version achieves 76.6% on the complex reasoning Overall metric.

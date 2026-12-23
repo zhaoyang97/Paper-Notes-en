@@ -14,6 +14,9 @@ content_hash: e85eb1b0df7db707
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=WyVkkjeYVr](https://openreview.net/forum?id=WyVkkjeYVr)  
 **Paper**: [Lean Finder V2 Project Page](https://leanfinder.github.io)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Mathlib semantic search, query disambiguation, adversarial reinforcement learning, query rewriting, formal theorem proving
+**Keywords**: Mathlib semantic search, query disambiguation, adversarial reinforcement learning, query rewriting, formal theorem proving  
+**Web**: [https://en.papernotes.org/ICLR2027/information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries/](https://en.papernotes.org/ICLR2027/information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries/)  
 
 ## TL;DR
 Lean Finder V2 is a semantic search framework for Lean 4's Mathlib that uses retriever-guided adversarial RL to synthesize over 600K labeled short, ambiguous queries and disambiguates user intent at both the model level (contrastive fine-tuning) and input level (GEPA-optimized query rewriting), achieving a 14% relative Recall@10 gain on MathlibQR and raising Claude Code's FATE-H proof pass rate to 39.3%.

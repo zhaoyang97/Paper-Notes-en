@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c1a6088aed28e86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Unlearning for Text-to-Image Diffusion Models: A Regularization Perspective
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.07970](https://arxiv.org/abs/2511.07970)  
 **Code**: [https://justinhylee135.github.io/CUIG_Project_Page/](https://justinhylee135.github.io/CUIG_Project_Page/)  
 **Area**: Diffusion Models / Machine Unlearning  
-**Keywords**: continual unlearning, diffusion models, regularization, gradient projection, concept erasure
+**Keywords**: continual unlearning, diffusion models, regularization, gradient projection, concept erasure  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/](https://en.papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/)  
 
 ## TL;DR
 This paper presents the first systematic study of continual unlearning in T2I diffusion models. It identifies that existing unlearning methods suffer from "utility collapse" due to cumulative parameter drift under sequential requests. To mitigate this, the authors propose a suite of additional regularization strategies (L1/L2 norms, selective fine-tuning, model merging) and a semantic-aware gradient projection method.

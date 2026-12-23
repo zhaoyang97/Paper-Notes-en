@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fec49370d6773f4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stacked From One: Multi-Scale Self-Injection for Context Window Extension
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lh3Aa1u7kU](https://openreview.net/forum?id=lh3Aa1u7kU)  
 **Code**: https://github.com/Clement25/SharedLLM  
 **Area**: LLM Efficiency  
-**Keywords**: Context Window Extension, Long Context Compression, KV Sharing, Context Tree, Self-Injection
+**Keywords**: Context Window Extension, Long Context Compression, KV Sharing, Context Tree, Self-Injection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/](https://en.papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/)  
 
 ## TL;DR
 SHAREDLLM stacks a single short-context LLM into two parts: a "lower-layer compressor" and an "upper-layer decoder." The lower layer compresses long inputs into coarse-to-fine multi-granularity context trees and "self-injects" KV pairs into the upper layer only at the bottom few layers. This enables extrapolation to 128K using only 8K sequence training, achieving 2× speedup over streaming methods and 3× over encoder-decoder architectures, while maintaining equal or superior performance.

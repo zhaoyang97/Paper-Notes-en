@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d6aed88088135db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/fov-net_rotation-invariant_cad_b-rep_learning_via_field-of-view_ray_casting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/fov-net_rotation-invariant_cad_b-rep_learning_via_field-of-view_ray_casting/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoV-Net: Rotation-Invariant CAD B-rep Learning via Field-of-View Ray Casting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.24084](https://arxiv.org/abs/2602.24084)  
 **Code**: [GitHub](https://github.com/UGent-CVAMO/fovnet)  
 **Area**: Segmentation  
-**Keywords**: CAD B-rep learning, rotation invariance, ray casting, graph attention networks, 3D segmentation
+**Keywords**: CAD B-rep learning, rotation invariance, ray casting, graph attention networks, 3D segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/fov-net_rotation-invariant_cad_b-rep_learning_via_field-of-view_ray_casting/](https://en.papernotes.org/CVPR2026/segmentation/fov-net_rotation-invariant_cad_b-rep_learning_via_field-of-view_ray_casting/)  
 
 ## TL;DR
 

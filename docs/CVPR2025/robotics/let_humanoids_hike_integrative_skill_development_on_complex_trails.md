@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a456cf4428683a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/let_humanoids_hike_integrative_skill_development_on_complex_trails/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/let_humanoids_hike_integrative_skill_development_on_complex_trails/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let Humanoids Hike! Integrative Skill Development on Complex Trails
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.06218](https://arxiv.org/abs/2505.06218)  
 **Code**: [https://LEGO-H-HumanoidRobotHiking.github.io](https://LEGO-H-HumanoidRobotHiking.github.io)  
 **Area**: Robotics / Humanoid Robots  
-**Keywords**: Humanoid Robots, Outdoor Navigation, Locomotion Skills, Hierarchical Latent Matching, Temporal ViT
+**Keywords**: Humanoid Robots, Outdoor Navigation, Locomotion Skills, Hierarchical Latent Matching, Temporal ViT  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/let_humanoids_hike_integrative_skill_development_on_complex_trails/](https://en.papernotes.org/CVPR2025/robotics/let_humanoids_hike_integrative_skill_development_on_complex_trails/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a393ee590e6f108d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locate-Then-Examine: Grounded Region Reasoning Improves Detection of AI-Generated Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Locate-Then-Examine_Grounded_Region_Reasoning_Improves_Detection_of_AI-Generated_Images_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: AIGC Detection / Multimodal VLM  
-**Keywords**: AI-Generated Image Detection, Region Localization, VLM Forensic Reasoning, GRPO Reinforcement Learning, Explainable Forensics
+**Keywords**: AI-Generated Image Detection, Region Localization, VLM Forensic Reasoning, GRPO Reinforcement Learning, Explainable Forensics  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/](https://en.papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/)  
 
 ## TL;DR
 LTE enables Vision-Language Models to first perform a "global scan to locate suspicious regions" and then "zoom in and crop to re-examine for the final verdict." It upgrades one-time classification into a two-stage region-grounded reasoning process. Accompanied by the TRACE dataset containing box-level annotations and forensic explanations, it achieves simultaneous improvements in accuracy, robustness, and interpretability.

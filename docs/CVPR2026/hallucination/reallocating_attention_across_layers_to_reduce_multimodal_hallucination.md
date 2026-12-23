@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70587ca5ad147b6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reallocating Attention Across Layers to Reduce Multimodal Hallucination
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.10285](https://arxiv.org/abs/2510.10285)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Multimodal Hallucination, Attention Heads, Perceptual-Reasoning Hierarchy, Training-free Plugin, Attention Reallocation
+**Keywords**: Multimodal Hallucination, Attention Heads, Perceptual-Reasoning Hierarchy, Training-free Plugin, Attention Reallocation  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/](https://en.papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/)  
 
 ## TL;DR
 

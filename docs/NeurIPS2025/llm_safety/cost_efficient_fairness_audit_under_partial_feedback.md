@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24bbfbb3e037694e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/cost_efficient_fairness_audit_under_partial_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/cost_efficient_fairness_audit_under_partial_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cost Efficient Fairness Audit Under Partial Feedback
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.03734](https://arxiv.org/abs/2510.03734)  
 **Code**: Provided with the paper (supplementary)  
 **Area**: Safety  
-**Keywords**: fairness audit, partial feedback, equalized odds, rejection sampling, exponential family mixture
+**Keywords**: fairness audit, partial feedback, equalized odds, rejection sampling, exponential family mixture  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/cost_efficient_fairness_audit_under_partial_feedback/](https://en.papernotes.org/NeurIPS2025/llm_safety/cost_efficient_fairness_audit_under_partial_feedback/)  
 
 ## TL;DR
 

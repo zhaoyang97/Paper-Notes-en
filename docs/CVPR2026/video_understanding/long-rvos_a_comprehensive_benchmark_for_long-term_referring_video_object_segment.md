@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66cf2f8bb0854ffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-RVOS: A Comprehensive Benchmark for Long-term Referring Video Object Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Long-RVOS_A_Comprehensive_Benchmark_for_Long-term_Referring_Video_Object_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://isee-laboratory.github.io/Long-RVOS (Available)  
 **Area**: Video Understanding / Semantic Segmentation  
-**Keywords**: Referring Video Object Segmentation, Long-term Video Benchmark, Temporal Consistency, Motion Information, SAM2
+**Keywords**: Referring Video Object Segmentation, Long-term Video Benchmark, Temporal Consistency, Motion Information, SAM2  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/](https://en.papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/)  
 
 ## TL;DR
 To address the issues in existing Referring Video Object Segmentation (RVOS) datasets, which contain only short clips of a few seconds and where targets are visible throughout, the authors construct Long-RVOS. This is the first minute-level long video benchmark, featuring 2,193 videos with an average duration of 60 seconds, frequent occlusions, target disappearance/reappearance, and scene cuts. It includes three types of descriptions (Static, Dynamic, and Mixed) and two new metrics ($tIoU$ and $vIoU$). The authors also propose a motion-enhanced baseline, ReferMo, which utilizes MPEG-4 keyframes and motion vectors for a "local perception to global interaction" workflow. ReferMo is supervised only on keyframes and uses SAM2 for propagation during inference, significantly outperforming seven SOTA methods in long-video scenarios.

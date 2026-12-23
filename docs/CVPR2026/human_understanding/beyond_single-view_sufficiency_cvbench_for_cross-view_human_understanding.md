@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b4e8587af93c3bdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Single-View Sufficiency: CVBench for Cross-View Human Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b4e8587af93c3bdc
 **Code**: To be confirmed  
 **Area**: Human Understanding / Multimodal VLM  
 **Keywords**: Cross-view understanding, MLLM evaluation benchmark, Multi-view fusion, Single-view bias, Spatio-temporal reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/](https://en.papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/)  
 
 ## TL;DR
 Addressing the loophole in existing MLLM benchmarks that default to "single-view sufficiency" and only reward single-image recognition, this work constructs CVBench—3,000 human understanding questions where each item is verifiably "unsolvable via single-view, solvable via cross-view" (12 spatio-temporal tasks, 4-way synchronized cameras). Evaluation reveals that even the strongest models lag nearly 50 points behind humans, identifying a systematic failure mechanism across all models: "single-view bias."

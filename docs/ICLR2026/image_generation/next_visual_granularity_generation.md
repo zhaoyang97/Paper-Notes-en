@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5659e5546bc5b725
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Next Visual Granularity Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.12811](https://arxiv.org/abs/2508.12811)  
 **Code**: [Project Page](https://yikai-wang.github.io/nvg)  
 **Area**: Image Generation / Visual Autoregression  
-**Keywords**: Visual Granularity, Autoregressive Generation, Structured Sequence, Coarse-to-fine Generation, ImageNet
+**Keywords**: Visual Granularity, Autoregressive Generation, Structured Sequence, Coarse-to-fine Generation, ImageNet  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/](https://en.papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/)  
 
 ## TL;DR
 

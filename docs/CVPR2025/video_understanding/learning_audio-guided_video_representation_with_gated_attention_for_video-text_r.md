@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71b7defc51d90bdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/learning_audio-guided_video_representation_with_gated_attention_for_video-text_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/learning_audio-guided_video_representation_with_gated_attention_for_video-text_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Audio-Guided Video Representation with Gated Attention for Video-Text Retrieval
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02397](https://arxiv.org/abs/2504.02397)  
 **Code**: [https://github.com/](https://github.com/) (Project page: [http://cvlab.postech.ac.kr/research/AVIGATE](http://cvlab.postech.ac.kr/research/AVIGATE))  
 **Area**: Video Understanding / Multimodal  
-**Keywords**: Video-Text Retrieval, Audio Guidance, Gated Attention, Contrastive Learning, Multi-Granularity Alignment
+**Keywords**: Video-Text Retrieval, Audio Guidance, Gated Attention, Contrastive Learning, Multi-Granularity Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/learning_audio-guided_video_representation_with_gated_attention_for_video-text_r/](https://en.papernotes.org/CVPR2025/video_understanding/learning_audio-guided_video_representation_with_gated_attention_for_video-text_r/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f465a48d14f3787f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/deft_decompositional_efficient_finetuning_for_texttoimage_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/deft_decompositional_efficient_finetuning_for_texttoimage_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEFT: Decompositional Efficient Fine-Tuning for Text-to-Image Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.22793](https://arxiv.org/abs/2509.22793)  
 **Code**: [DEFT](https://github.com/DEFT)  
 **Area**: Image Generation
-**Keywords**: Efficient Fine-Tuning, Diffusion Models, Low-Rank Decomposition, Personalized Generation, General Image Generation
+**Keywords**: Efficient Fine-Tuning, Diffusion Models, Low-Rank Decomposition, Personalized Generation, General Image Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/deft_decompositional_efficient_finetuning_for_texttoimage_mo/](https://en.papernotes.org/NeurIPS2025/image_generation/deft_decompositional_efficient_finetuning_for_texttoimage_mo/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca5e33b372047520
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHAPO: Sharpness-Aware Policy Optimization for Safe Exploration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7cUxi8LbKD](https://openreview.net/forum?id=7cUxi8LbKD)  
 **Code**: https://anonymous.4open.science/r/Safe-Policy-Optimization-813E (Available)  
 **Area**: Reinforcement Learning / Safe Reinforcement Learning  
-**Keywords**: Safe Exploration, Sharpness-Aware Optimization, Epistemic Uncertainty, Policy Optimization, Fisher Information
+**Keywords**: Safe Exploration, Sharpness-Aware Optimization, Epistemic Uncertainty, Policy Optimization, Fisher Information  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/](https://en.papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/)  
 
 ## TL;DR
 SHAPO applies Sharpness-Aware Minimization (SAM) to policy updates: instead of taking the gradient at the current parameters $\theta_0$, it first identifies a nearby parameter $\theta_0+\epsilon_{\text{Down}}$ under Fisher/KL geometry that "worsens" the objective, and then uses the gradient from that point to update the policy. This maintains pessimism regarding the actor's epistemic uncertainty, simultaneously improving safety and returns across multiple continuous control tasks and significantly broadening the safety-efficiency Pareto frontier.

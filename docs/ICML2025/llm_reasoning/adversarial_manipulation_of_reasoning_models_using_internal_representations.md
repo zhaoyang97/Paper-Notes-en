@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 20b06a81c17406e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/adversarial_manipulation_of_reasoning_models_using_internal_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/adversarial_manipulation_of_reasoning_models_using_internal_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Manipulation of Reasoning Models using Internal Representations
 
 **Conference**: ICML 2025 (R2FM Workshop)  
@@ -23,6 +26,7 @@ content_hash: 20b06a81c17406e0
 **Code**: [GitHub](https://github.com/ky295/reasoning-manipulation)  
 **Area**: LLM Reasoning / AI Safety / Adversarial Attacks  
 **Keywords**: Reasoning Models, Chain-of-Thought, Jailbreak, Activation Space, Caution Direction, DeepSeek-R1  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/adversarial_manipulation_of_reasoning_models_using_internal_representations/](https://en.papernotes.org/ICML2025/llm_reasoning/adversarial_manipulation_of_reasoning_models_using_internal_representations/)  
 
 ## TL;DR
 

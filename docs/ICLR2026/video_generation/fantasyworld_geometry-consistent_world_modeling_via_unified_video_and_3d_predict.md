@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2728e558911caeab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/) for clean math rendering, diagrams, and cross-venue search.
+
 # FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 2728e558911caeab
 **Project Page**: [Project Page](https://fantasy-amap.github.io/fantasy-world/)  
 **Code**: None (Project page only)  
 **Area**: Video Generation  
-**Keywords**: World models, Geometry-consistent, Video diffusion, Feed-forward 3D reconstruction, Cross-branch supervision
+**Keywords**: World models, Geometry-consistent, Video diffusion, Feed-forward 3D reconstruction, Cross-branch supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/](https://en.papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/)  
 
 ## TL;DR
 FantasyWorld attaches a trainable geometric branch alongside a frozen video foundation model (Wan2.1). In a single forward pass, it simultaneously outputs camera-conditioned video frames and an implicit 3D field (depth/point maps/camera poses). Through bidirectional cross-attention, geometric constraints guide the video while video priors complement the geometry, exceeding recent geometry-consistent baselines in Multi-view and Style Consistency on WorldScore.

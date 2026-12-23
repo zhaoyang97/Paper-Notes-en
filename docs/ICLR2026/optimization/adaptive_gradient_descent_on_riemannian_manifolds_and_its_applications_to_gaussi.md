@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d75c25e72648ae4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive gradient descent on Riemannian manifolds and its applications to Gaussian variational inference
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2TTQjRkgFn](https://openreview.net/forum?id=2TTQjRkgFn)  
 **Code**: https://github.com/wldyddl5510/RAdaGD  
 **Area**: optimization  
-**Keywords**: Riemannian optimization, adaptive step size, convergence rate, Gaussian variational inference, Bures-Wasserstein geometry
+**Keywords**: Riemannian optimization, adaptive step size, convergence rate, Gaussian variational inference, Bures-Wasserstein geometry  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/](https://en.papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/)  
 
 ## TL;DR
 This paper proposes RAdaGD—a family of Riemannian adaptive gradient descent methods that do not require line searches. By automatically adjusting step sizes through online estimation of local smoothness constants, RAdaGD achieves a non-ergodic convergence rate of $f(x_k)-f(x^\star)\le O(1/k)$ under the weak assumptions of "local geodesic smoothness + generalized geodesic convexity." Based on this, it provides the first convergence guarantee for Gaussian variational inference when the target log-density **does not satisfy global L-smoothness**.

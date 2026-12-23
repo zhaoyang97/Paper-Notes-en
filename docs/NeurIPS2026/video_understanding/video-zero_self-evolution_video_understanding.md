@@ -12,6 +12,9 @@ tags:
   - "Vision-Language Models"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-Zero: Self-Evolution Video Understanding
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=aoXXt7fcDl](https://openreview.net/forum?id=aoXXt7fcDl)  
 **Code**: [https://github.com/Zzz99999/Video-Zero](https://github.com/Zzz99999/Video-Zero)  
 **Area**: Video Understanding  
-**Keywords**: Video Understanding, Self-Evolution, Temporal Grounding, Reinforcement Learning, Vision-Language Models
+**Keywords**: Video Understanding, Self-Evolution, Temporal Grounding, Reinforcement Learning, Vision-Language Models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/](https://en.papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/)  
 
 ## TL;DR
 Addressing the issue where full-video generation in video self-evolution exploits static cues and language priors, Video-Zero introduces an evidence-centered Questioner–Solver co-evolution framework that substantially boosts temporal grounding and video reasoning without any human annotations.

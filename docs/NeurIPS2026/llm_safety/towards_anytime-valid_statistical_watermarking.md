@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: b3f10928e46927a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/towards_anytime-valid_statistical_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/towards_anytime-valid_statistical_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Anytime-Valid Statistical Watermarking
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: b3f10928e46927a1
 **OpenReview**: [https://openreview.net/forum?id=xbsjNKS4Iq](https://openreview.net/forum?id=xbsjNKS4Iq)  
 **Paper**: [https://arxiv.org/abs/2602.17608](https://arxiv.org/abs/2602.17608)  
 **Area**: LLM Safety  
-**Keywords**: statistical watermarking, e-values, anytime-valid inference, anchor distribution, speculative sampling
+**Keywords**: statistical watermarking, e-values, anytime-valid inference, anchor distribution, speculative sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/towards_anytime-valid_statistical_watermarking/](https://en.papernotes.org/NeurIPS2026/llm_safety/towards_anytime-valid_statistical_watermarking/)  
 
 ## TL;DR
 Addressing the fundamental limitation of fixed-horizon testing and invalid early stopping in statistical watermarking, this paper introduces Anchored E-Watermarking, the first e-value-based framework that solves a minimax log-growth rate problem in closed form, enabling anytime-valid sequential detection with a 13%–15% reduction in token consumption.

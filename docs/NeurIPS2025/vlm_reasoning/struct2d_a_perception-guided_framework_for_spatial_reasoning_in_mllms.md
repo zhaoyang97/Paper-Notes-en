@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11e0e8dbb0e0428f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/struct2d_a_perception-guided_framework_for_spatial_reasoning_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/struct2d_a_perception-guided_framework_for_spatial_reasoning_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Struct2D: A Perception-Guided Framework for Spatial Reasoning in MLLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04220](https://arxiv.org/abs/2506.04220)  
 **Code**: [GitHub](https://github.com/neu-vi/struct2d)  
 **Area**: Multimodal VLM
-**Keywords**: Spatial reasoning, bird's-eye view, multimodal large language models, instruction tuning, 3D scene understanding
+**Keywords**: Spatial reasoning, bird's-eye view, multimodal large language models, instruction tuning, 3D scene understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/struct2d_a_perception-guided_framework_for_spatial_reasoning_in_mllms/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/struct2d_a_perception-guided_framework_for_spatial_reasoning_in_mllms/)  
 
 ## TL;DR
 

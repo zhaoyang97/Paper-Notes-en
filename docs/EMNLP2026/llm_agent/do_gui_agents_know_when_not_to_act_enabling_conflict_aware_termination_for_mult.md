@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: 44c4d37ad8142a2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimodal GUI Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1028/)  
 **Code**: [https://github.com/serein356/ConflictGuard](https://github.com/serein356/ConflictGuard)  
 **Area**: LLM Agent  
-**Keywords**: Multimodal GUI Agents, Conflict-Aware Termination, Activation Steering, Evaluation Benchmark, Over-Compliance
+**Keywords**: Multimodal GUI Agents, Conflict-Aware Termination, Activation Steering, Evaluation Benchmark, Over-Compliance  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/](https://en.papernotes.org/EMNLP2026/llm_agent/do_gui_agents_know_when_not_to_act_enabling_conflict_aware_termination_for_mult/)  
 
 ## TL;DR
 Addressing the severe execution-biased over-compliance in multimodal GUI agents under infeasible instructions, this paper introduces the CONFLICTGUI benchmark covering both instruction-internal and instruction-GUI context conflicts, and develops CONFLICTGUARD, a training-free inference-time framework that synergizes a feasibility verification protocol with conditional activation steering to dramatically improve conflict termination by over 35% while fully preserving feasible task accuracy.

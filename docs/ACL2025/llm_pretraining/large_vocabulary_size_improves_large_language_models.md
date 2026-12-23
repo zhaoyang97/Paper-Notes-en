@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8481d72343fa74f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/large_vocabulary_size_improves_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/large_vocabulary_size_improves_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Vocabulary Size Improves Large Language Models
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 8481d72343fa74f5
 **Code**: Based on Megatron-LM / SentencePiece  
 **Area**: LLM Pretraining / Tokenization  
 **Keywords**: Vocabulary size, subword, pretraining, continual training, embedding replacement, monolingual LLMs  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/large_vocabulary_size_improves_large_language_models/](https://en.papernotes.org/ACL2025/llm_pretraining/large_vocabulary_size_improves_large_language_models/)  
 
 ## TL;DR
 

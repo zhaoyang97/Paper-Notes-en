@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbda51b98013ca32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Data Mixing Shapes In-Context Learning: Asymptotic Equivalence for Transformers with MLPs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25753](https://arxiv.org/abs/2510.25753)  
 **Code**: [GitHub](https://github.com/KU-MLIP/Data-Mixing-Shapes-ICL-by-Transformers)  
 **Area**: Multilingual Translation
-**Keywords**: In-context learning, data mixing, high-dimensional asymptotics, polynomial equivalence, feature learning
+**Keywords**: In-context learning, data mixing, high-dimensional asymptotics, polynomial equivalence, feature learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/)  
 
 ## TL;DR
 Under a high-dimensional asymptotic framework, this paper proves that Transformers with nonlinear MLP heads are asymptotically equivalent to structured polynomial predictors in terms of ICL error, revealing the gain mechanism of nonlinear MLPs on nonlinear tasks and establishing that low noise and structured covariance are key characteristics of high-quality data sources in multi-source data mixing.

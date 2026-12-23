@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27d93ff4bd63c837
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/sketch_down_the_flops_towards_efficient_networks_for_human_sketch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/sketch_down_the_flops_towards_efficient_networks_for_human_sketch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.23763](https://arxiv.org/abs/2505.23763)  
 **Code**: None  
 **Area**: Model Compression / Sketch Retrieval  
-**Keywords**: FG-SBIR, Knowledge Distillation, Canvas Size Selection, Reinforcement Learning, Model Efficiency
+**Keywords**: FG-SBIR, Knowledge Distillation, Canvas Size Selection, Reinforcement Learning, Model Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/sketch_down_the_flops_towards_efficient_networks_for_human_sketch/](https://en.papernotes.org/CVPR2025/model_compression/sketch_down_the_flops_towards_efficient_networks_for_human_sketch/)  
 
 ## TL;DR
 

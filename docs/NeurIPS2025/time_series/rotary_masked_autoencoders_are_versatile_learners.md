@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b4386504cc36faf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/rotary_masked_autoencoders_are_versatile_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/rotary_masked_autoencoders_are_versatile_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rotary Masked Autoencoders are Versatile Learners
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20535](https://arxiv.org/abs/2505.20535)  
 **Code**: [GitHub](https://chromeilion.github.io/RoMAE-Website/)  
 **Area**: Time Series
-**Keywords**: Masked Autoencoder, RoPE, Irregular Time Series, Multimodality, Self-Supervised Pretraining
+**Keywords**: Masked Autoencoder, RoPE, Irregular Time Series, Multimodality, Self-Supervised Pretraining  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/rotary_masked_autoencoders_are_versatile_learners/](https://en.papernotes.org/NeurIPS2025/time_series/rotary_masked_autoencoders_are_versatile_learners/)  
 
 ## TL;DR
 

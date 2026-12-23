@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fdc111aa2963174
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closing the Loop: PID Feedback Control for Interpretable Activation Steering in Symbolic Music Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.18790](https://arxiv.org/abs/2606.18790)  
 **Code**: https://giannisprokopiouorfium.github.io/music-transformer-sae/pid  
 **Area**: Interpretability / Activation Steering / Sparse Autoencoders  
-**Keywords**: Activation Steering, PID Control, Sparse Autoencoders, Controllable Generation, Symbolic Music
+**Keywords**: Activation Steering, PID Control, Sparse Autoencoders, Controllable Generation, Symbolic Music  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/](https://en.papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/)  
 
 ## TL;DR
 This paper introduces PID feedback control from control theory into Sparse Autoencoder (SAE)-based activation steering. By using the integral term to accumulate error, the method overcomes the Top-K sparsity threshold which causes static steering to fail at low intensities during transitions. Temporal PID dynamically adjusts $\lambda(t)$ at each autoregressive step, achieving smooth transitions for pitch and duration in symbolic music with 62–67% lower intervention intensity and a 5% reduction in FMD degradation.

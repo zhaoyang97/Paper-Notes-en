@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 287d1aa040abbc3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConeSep: Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.20358](https://arxiv.org/abs/2604.20358)  
 **Code**: https://github.com/Lee-zixu/Lee-zixu/ConeSep/ (Available)  
 **Area**: Multimodal VLM / Image-Text Retrieval / Noisy Correspondence Learning  
-**Keywords**: Composed Image Retrieval, Noisy Triplet Correspondence, Machine Unlearning, Optimal Transport, Negative Anchor
+**Keywords**: Composed Image Retrieval, Noisy Triplet Correspondence, Machine Unlearning, Optimal Transport, Negative Anchor  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/](https://en.papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/)  
 
 ## TL;DR
 Aiming at the "hard noise" in Noisy Triplet Correspondence (NTC) for Composed Image Retrieval (CIR)—where the reference and target images are highly similar but the modification text is incorrect—this paper proposes ConeSep. It first quantifies the matching fidelity of each sample using geometric boundaries in a cone space for noise separation, then learns a "diagonal negative composition" for each query as an explicit semantic negative anchor. Finally, noise correction is modeled as an optimal transport problem for directional unlearning. ConeSep outperforms SOTAs like TME, HABIT, and INTENT across various noise rates on FashionIQ and CIRR.

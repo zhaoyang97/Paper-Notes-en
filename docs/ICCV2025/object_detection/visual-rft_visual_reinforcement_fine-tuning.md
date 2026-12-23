@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 861816a721002caf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual-RFT: Visual Reinforcement Fine-Tuning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.01785](https://arxiv.org/abs/2503.01785)  
 **Code**: [https://github.com/Liuziyu77/Visual-RFT](https://github.com/Liuziyu77/Visual-RFT)  
 **Area**: Object Detection / Multimodal Reasoning
-**Keywords**: Reinforcement Fine-Tuning, GRPO, Verifiable Reward, Visual Perception, Few-Shot Learning
+**Keywords**: Reinforcement Fine-Tuning, GRPO, Verifiable Reward, Visual Perception, Few-Shot Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/](https://en.papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/)  
 
 ## TL;DR
 Visual-RFT extends the Reinforcement Learning with Verifiable Rewards (RLVR) paradigm from DeepSeek R1—originally applied to mathematics and code—to visual perception tasks. It introduces task-specific verifiable reward functions, including an IoU reward for object detection and a CLS reward for classification, achieving substantial improvements over SFT on fine-grained classification, few-shot detection, and grounded reasoning with only a fraction of the training data.

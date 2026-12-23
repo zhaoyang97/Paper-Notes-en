@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a3614d70631f752
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust3DGSW: Toward Robust Watermarking for Quantization-Aware 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Robust3DGSW_Toward_Robust_Watermarking_for_Quantization-Aware_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: 3D Gaussian Splatting, Digital Watermarking, Quantization-Aware, Mid-frequency Embedding, Adversarial Perturbation
+**Keywords**: 3D Gaussian Splatting, Digital Watermarking, Quantization-Aware, Mid-frequency Embedding, Adversarial Perturbation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/](https://en.papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/)  
 
 ## TL;DR
 To address the issues where watermarks are erased and rendering quality collapses after quantizing 3DGS models to low bits, Robust3DGSW proposes a two-stage quantization-aware watermarking framework: the first stage embeds watermarks into the **mid-frequency bands** of 3D Gaussian positions and 2D renderings to resist quantization loss, while the second stage utilizes multi-scale adversarial perturbations and progressive quantization training for dual decoders. This allows for watermark extraction accuracy of $>80\%$ under 4-bit quantization while maintaining high-quality rendering.

@@ -14,6 +14,9 @@ content_hash: b9e404446c3b9105
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCal: Calibrating Structured Pruning for On-Policy Distillation Recovery
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=zoxktKfA83](https://openreview.net/forum?id=zoxktKfA83)  
 **Code**: [https://github.com/jianghoucheng/ReCal](https://github.com/jianghoucheng/ReCal)  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, On-Policy Distillation, Calibration Reweighting, Forward KL Divergence, Reasoning Recovery
+**Keywords**: Structured Pruning, On-Policy Distillation, Calibration Reweighting, Forward KL Divergence, Reasoning Recovery  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/](https://en.papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/)  
 
 ## TL;DR
 This paper introduces ReCal, a plug-and-play recovery-aware calibration method that uses token-level forward KL between an unpruned teacher and a pruned probe on teacher trajectories to reweight pruning calibration statistics, substantially improving mathematical reasoning (up to +16.7 percentage points on AIME) and code generation after SFT-OPD recovery without changing the base pruning criterion or recovery pipeline.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2191374d1b3ca503
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/retrysql_text-to-sql_training_with_retry_data_for_self-correcting_query_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/retrysql_text-to-sql_training_with_retry_data_for_self-correcting_query_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # RetrySQL: Text-to-SQL Training with Retry Data for Self-Correcting Query Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.02529](https://arxiv.org/abs/2507.02529)  
 **Code**: [https://github.com/allegro/RetrySQL](https://github.com/allegro/RetrySQL)  
 **Area**: Image Generation
-**Keywords**: Text-to-SQL, self-correction, retry data, chain of reasoning, small language models
+**Keywords**: Text-to-SQL, self-correction, retry data, chain of reasoning, small language models  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/retrysql_text-to-sql_training_with_retry_data_for_self-correcting_query_generati/](https://en.papernotes.org/AAAI2026/image_generation/retrysql_text-to-sql_training_with_retry_data_for_self-correcting_query_generati/)  
 
 ## TL;DR
 

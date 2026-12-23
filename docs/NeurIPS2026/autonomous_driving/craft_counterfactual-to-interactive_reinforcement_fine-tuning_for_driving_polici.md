@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: dfeb10c24c033d79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: dfeb10c24c033d79
 **OpenReview**: [https://openreview.net/forum?id=jvYypWtfPg](https://openreview.net/forum?id=jvYypWtfPg)  
 **Code**: [https://currychen77.github.io/CRAFT](https://currychen77.github.io/CRAFT)  
 **Area**: Autonomous Driving  
-**Keywords**: autonomous driving, reinforcement learning, closed-loop evaluation, counterfactual proxy, residual correction
+**Keywords**: autonomous driving, reinforcement learning, closed-loop evaluation, counterfactual proxy, residual correction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/)  
 
 ## TL;DR
 Addressing the severe distribution shift encountered when deploying open-loop imitation driving policies into closed-loop interactive environments, CRAFT introduces a proxy-residual reinforcement fine-tuning framework that unifies dense group-normalized counterfactual advantages with grounded, dual-clipped residual corrections from safety-critical closed-loop events, achieving state-of-the-art gains across diverse policy architectures on Bench2Drive.

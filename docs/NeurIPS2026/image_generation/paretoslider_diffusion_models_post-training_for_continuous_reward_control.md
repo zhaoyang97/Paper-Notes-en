@@ -14,13 +14,17 @@ date: 2026-10-28
 content_hash: eb93bbdb84e1ad01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParetoSlider: Diffusion Models Post-Training for Continuous Reward Control
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.20816](https://arxiv.org/abs/2604.20816)  
 **Paper**: [https://arxiv.org/abs/2604.20816](https://arxiv.org/abs/2604.20816)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Multi-Objective Reinforcement Learning, Flow Matching, Pareto Front, Continuous Preference Control
+**Keywords**: Diffusion Models, Multi-Objective Reinforcement Learning, Flow Matching, Pareto Front, Continuous Preference Control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/](https://en.papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/)  
 
 ## TL;DR
 ParetoSlider uses continuous preference vectors and per-reward advantage normalization to post-train a flow-matching model on multiple objectives, letting one model adjust reward trade-offs along a learned approximation of the Pareto front at inference time without retraining.

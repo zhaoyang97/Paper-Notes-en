@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa2603a8518d3e82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parco_parallel_autoregressive_models_for_multi-agent_combinatorial_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parco_parallel_autoregressive_models_for_multi-agent_combinatorial_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # PARCO: Parallel AutoRegressive Models for Multi-Agent Combinatorial Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2409.03811](https://arxiv.org/abs/2409.03811)  
 **Code**: [Available](https://github.com/ai4co/parco)  
 **Area**: Combinatorial Optimization / Multi-Agent Reinforcement Learning
-**Keywords**: Combinatorial Optimization, Autoregressive Models, Multi-Agent, Parallel Decoding, Vehicle Routing
+**Keywords**: Combinatorial Optimization, Autoregressive Models, Multi-Agent, Parallel Decoding, Vehicle Routing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parco_parallel_autoregressive_models_for_multi-agent_combinatorial_optimization/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/parco_parallel_autoregressive_models_for_multi-agent_combinatorial_optimization/)  
 
 ## TL;DR
 

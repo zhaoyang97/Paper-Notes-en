@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8ea15a9f3a7b534f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/firegnn_neuro-symbolic_graph_neural_networks_with_trainable_fuzzy_rules_for_inte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/firegnn_neuro-symbolic_graph_neural_networks_with_trainable_fuzzy_rules_for_inte/) for clean math rendering, diagrams, and cross-venue search.
+
 # FireGNN: Neuro-Symbolic Graph Neural Networks with Trainable Fuzzy Rules for Interpretable Medical Image Classification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.10510](https://arxiv.org/abs/2509.10510)  
 **Code**: [GitHub](https://github.com/basiralab/FireGNN)  
 **Area**: Medical Image Classification / Interpretability
-**Keywords**: Graph Neural Networks, Fuzzy Rules, Interpretability, Neuro-Symbolic Reasoning, MedMNIST, Topological Descriptors
+**Keywords**: Graph Neural Networks, Fuzzy Rules, Interpretability, Neuro-Symbolic Reasoning, MedMNIST, Topological Descriptors  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/firegnn_neuro-symbolic_graph_neural_networks_with_trainable_fuzzy_rules_for_inte/](https://en.papernotes.org/NeurIPS2025/medical_imaging/firegnn_neuro-symbolic_graph_neural_networks_with_trainable_fuzzy_rules_for_inte/)  
 
 ## TL;DR
 

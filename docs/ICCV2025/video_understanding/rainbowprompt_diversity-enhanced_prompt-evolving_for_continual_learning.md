@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46d342ee0dc34923
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/rainbowprompt_diversity-enhanced_prompt-evolving_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/rainbowprompt_diversity-enhanced_prompt-evolving_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RainbowPrompt: Diversity-Enhanced Prompt-Evolving for Continual Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22553](https://arxiv.org/abs/2507.22553)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: Continual Learning, Prompt Learning, Knowledge Integration, Class-Incremental Learning, Video Action Recognition
+**Keywords**: Continual Learning, Prompt Learning, Knowledge Integration, Class-Incremental Learning, Video Action Recognition  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/rainbowprompt_diversity-enhanced_prompt-evolving_for_continual_learning/](https://en.papernotes.org/ICCV2025/video_understanding/rainbowprompt_diversity-enhanced_prompt-evolving_for_continual_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ec850c08d81b457
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/) for clean math rendering, diagrams, and cross-venue search.
+
 # PS-EIP: Robust Photometric Stereo Based on Event Interval Profile
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18341](https://arxiv.org/abs/2503.18341)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Photometric Stereo, Event Camera, Surface Normal Estimation, Outlier Detection, Event Interval Profile
+**Keywords**: Photometric Stereo, Event Camera, Surface Normal Estimation, Outlier Detection, Event Interval Profile  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/](https://en.papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8591cf68677d2477
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/graver_generative_graph_vocabularies_for_robust_graph_foundation_models_fine-tun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/graver_generative_graph_vocabularies_for_robust_graph_foundation_models_fine-tun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graver: Generative Graph Vocabularies for Robust Graph Foundation Models Fine-tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05592](https://arxiv.org/abs/2511.05592)  
 **Code**: [GitHub](https://github.com/RingBDStack/GRAVER)  
 **Area**: Model Compression
-**Keywords**: graph foundation model, few-shot fine-tuning, graphon, vocabulary generation, MoE
+**Keywords**: graph foundation model, few-shot fine-tuning, graphon, vocabulary generation, MoE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/graver_generative_graph_vocabularies_for_robust_graph_foundation_models_fine-tun/](https://en.papernotes.org/NeurIPS2025/model_compression/graver_generative_graph_vocabularies_for_robust_graph_foundation_models_fine-tun/)  
 
 ## TL;DR
 

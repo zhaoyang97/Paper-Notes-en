@@ -14,13 +14,17 @@ content_hash: afcc181f18a460e0
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34972](https://arxiv.org/abs/2609.34972)  
 **OpenReview**: [https://openreview.net/forum?id=WctDNkSMuc](https://openreview.net/forum?id=WctDNkSMuc)  
 **Area**: Multimodal Efficiency  
-**Keywords**: visual state reconstruction, multimodal large language models, inference efficiency, low-rank adapters, visual memory prediction
+**Keywords**: visual state reconstruction, multimodal large language models, inference efficiency, low-rank adapters, visual memory prediction  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/](https://en.papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/)  
 
 ## TL;DR
 This paper introduces $\delta$-Vision, which replaces repeated layer-wise Transformer updates of visual tokens with lightweight low-rank residual MLP adapters that construct read-only visual KV memories while preserving every visual token, cutting Video-MME FLOPs to 17.90% and outperforming 5%-retention visual token pruning baselines by over 9 points on Qwen3-VL-4B.

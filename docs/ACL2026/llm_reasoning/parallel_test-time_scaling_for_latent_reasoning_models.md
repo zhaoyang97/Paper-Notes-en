@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a37f9730b01dfa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/parallel_test-time_scaling_for_latent_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/parallel_test-time_scaling_for_latent_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel Test-Time Scaling for Latent Reasoning Models
 
 **Conference**: ACL 2026 Main Conference  
 **arXiv**: [2510.07745](https://arxiv.org/abs/2510.07745)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Test-time scaling, latent reasoning, stochastic sampling, reward models, parallel inference
+**Keywords**: Test-time scaling, latent reasoning, stochastic sampling, reward models, parallel inference  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/parallel_test-time_scaling_for_latent_reasoning_models/](https://en.papernotes.org/ACL2026/llm_reasoning/parallel_test-time_scaling_for_latent_reasoning_models/)  
 
 ## TL;DR
 

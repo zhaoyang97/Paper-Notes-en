@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60bab3b206fbcf14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # In Defense of Information Leakage in Concept-based Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.10669](https://arxiv.org/abs/2606.10669)  
 **Code**: TBD  
 **Area**: Explainability / Concept-based Models (XAI)  
-**Keywords**: Concept Bottleneck Models, Information Leakage, Concept Intervention, Mutual Information, Simplicity Bias
+**Keywords**: Concept Bottleneck Models, Information Leakage, Concept Intervention, Mutual Information, Simplicity Bias  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/](https://en.papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/)  
 
 ## TL;DR
 This is a position paper: the authors defend "information leakage" in concept models, an often-criticized phenomenon. They point out that when concept annotations are naturally incomplete in real-world scenarios, **moderate "benign leakage" is actually a necessary condition for building accurate and intervenable models**, and they provide a loss $\mathcal{L}_{\text{int}}$, requiring only one extra forward pass, to induce this benign leakage.

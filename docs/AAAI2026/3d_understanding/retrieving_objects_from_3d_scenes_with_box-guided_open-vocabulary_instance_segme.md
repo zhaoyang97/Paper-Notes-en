@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37e25696baad93fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieving Objects from 3D Scenes with Box-Guided Open-Vocabulary Instance Segmentation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.19088](https://arxiv.org/abs/2512.19088)  
 **Code**: [https://github.com/ndkhanh360/BoxOVIS](https://github.com/ndkhanh360/BoxOVIS)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-Vocabulary 3D Instance Segmentation, 3D Object Retrieval, Superpoints, YOLO-World, 2D-to-3D Lifting
+**Keywords**: Open-Vocabulary 3D Instance Segmentation, 3D Object Retrieval, Superpoints, YOLO-World, 2D-to-3D Lifting  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/](https://en.papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/)  
 
 ## TL;DR
 

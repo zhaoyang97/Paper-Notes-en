@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73ca47d398b9d9c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/wd1_weighted_policy_optimization_for_reasoning_in_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/wd1_weighted_policy_optimization_for_reasoning_in_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # wd1: Weighted Policy Optimization for Reasoning in Diffusion Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.08838](https://arxiv.org/abs/2507.08838)  
 **Code**: [https://github.com/xiaohangt/wd1](https://github.com/xiaohangt/wd1)  
 **Area**: LLM Security / Diffusion Language Models  
-**Keywords**: Diffusion Language Models, Reinforcement Learning, Policy Optimization, Reasoning Capability, dLLM
+**Keywords**: Diffusion Language Models, Reinforcement Learning, Policy Optimization, Reasoning Capability, dLLM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/wd1_weighted_policy_optimization_for_reasoning_in_diffusion_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/wd1_weighted_policy_optimization_for_reasoning_in_diffusion_language_models/)  
 
 ## TL;DR
 This work proposes wd1, a ratio-free weighted log-likelihood policy optimization method for the RL fine-tuning of diffusion language models (dLLMs). By utilizing positive sample weighting and negative sample penalties, it avoids the bias and high variance issues associated with policy ratio estimation in GRPO. It achieves SOTA performance on LLaDA-8B, including +59% on Sudoku and 84.5% on GSM8K.

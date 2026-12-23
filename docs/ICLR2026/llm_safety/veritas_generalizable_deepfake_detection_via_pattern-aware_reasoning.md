@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab1f94a546add2fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/veritas_generalizable_deepfake_detection_via_pattern-aware_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/veritas_generalizable_deepfake_detection_via_pattern-aware_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Veritas: Generalizable Deepfake Detection via Pattern-Aware Reasoning
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2508.21048](https://arxiv.org/abs/2508.21048)  
 **Code**: [https://github.com/EricTan7/Veritas](https://github.com/EricTan7/Veritas)  
 **Area**: AI Safety / Multimodal VLM / Deepfake Detection  
-**Keywords**: Deepfake Detection, MLLM, Pattern-Aware Reasoning, Reinforcement Learning, HydraFake
+**Keywords**: Deepfake Detection, MLLM, Pattern-Aware Reasoning, Reinforcement Learning, HydraFake  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/veritas_generalizable_deepfake_detection_via_pattern-aware_reasoning/](https://en.papernotes.org/ICLR2026/llm_safety/veritas_generalizable_deepfake_detection_via_pattern-aware_reasoning/)  
 
 ## TL;DR
 

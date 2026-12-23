@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 4e583ad3ac019b1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/celeus_certifiable_and_efficient_llm_evaluation_via_e_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/celeus_certifiable_and_efficient_llm_evaluation_via_e_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Celeus: Certifiable and Efficient LLM Evaluation via e-Processes
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.20820](https://arxiv.org/abs/2606.20820)  
 **Code**: [https://github.com/zyecs/celeus](https://github.com/zyecs/celeus)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, e-Processes, Anytime-Valid Confidence Sequences, Active Testing, Surrogate-Assisted Estimation
+**Keywords**: LLM Evaluation, e-Processes, Anytime-Valid Confidence Sequences, Active Testing, Surrogate-Assisted Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/celeus_certifiable_and_efficient_llm_evaluation_via_e_processes/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/celeus_certifiable_and_efficient_llm_evaluation_via_e_processes/)  
 
 ## TL;DR
 Addressing the issue where sequential testing and adaptive early stopping violate nominal coverage guarantees (double dipping), Celeus introduces an anytime-valid confidence sequence framework based on e-processes combined with active uncertainty-guided sampling and lightweight surrogate scoring, preserving nominal coverage while reducing evaluated samples by 54%–62%.

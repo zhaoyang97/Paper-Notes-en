@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfe32c11bb7858cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deceptron: Learned Local Inverses for Fast and Stable Physics Inversion
 
 **Conference**: NEURIPS2025  
 **arXiv**: [2511.21076](https://arxiv.org/abs/2511.21076)  
 **Code**: [aadityakachhadiya/deceptron-ml4ps2025](https://github.com/aadityakachhadiya/deceptron-ml4ps2025)  
 **Area**: Safety  
-**Keywords**: inverse problems, physics inversion, learned preconditioning, Jacobian composition, Gauss-Newton
+**Keywords**: inverse problems, physics inversion, learned preconditioning, Jacobian composition, Gauss-Newton  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/](https://en.papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/)  
 
 ## TL;DR
 This paper proposes the Deceptron bidirectional module, which learns a local inverse of a differentiable forward surrogate and introduces a Jacobian Composition Penalty (JCP). By mapping output-space residuals back to the input space, the method achieves Gauss-Newton-like preconditioned gradient updates for physics inversion, dramatically reducing iteration counts (approximately 20× speedup on Heat-1D).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2fba09059e9906f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/parallelcomp_parallel_long-context_compressor_for_length_extrapolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/parallelcomp_parallel_long-context_compressor_for_length_extrapolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParallelComp: Parallel Long-Context Compressor for Length Extrapolation
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 2fba09059e9906f9
 **Code**: [GitHub](https://github.com/menik1126/ParallelComp)  
 **Area**: Model Compression  
 **Keywords**: length extrapolation, KV cache eviction, parallel attention, attention sink, training-free  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/parallelcomp_parallel_long-context_compressor_for_length_extrapolation/](https://en.papernotes.org/ICML2025/model_compression/parallelcomp_parallel_long-context_compressor_for_length_extrapolation/)  
 
 ## TL;DR
 

@@ -11,12 +11,17 @@ tags:
   - CPU Offloading
 content_hash: 8c9007134c2ab575
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam
 
 **Conference**: AAAI 2027 (acceptance author-reported only)  
 **arXiv**: [2612.06914](https://arxiv.org/abs/2612.06914)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, novel view synthesis, CPU offloading, view reordering, sparse Adam  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i/](https://en.papernotes.org/AAAI2027/3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i/)  
 
 ## TL;DR
 

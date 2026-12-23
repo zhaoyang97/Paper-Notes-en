@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: be74475d1e67b157
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difference Predictive Coding for Training Spiking Neural Networks
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: be74475d1e67b157
 **Code**: To be confirmed  
 **Area**: Optimization / Spiking Neural Networks / Neuromorphic Computing  
 **Keywords**: Difference Predictive Coding, Spiking Neural Networks, Predictive Coding, Local Learning, Ternary Spikes  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/](https://en.papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/)  
 
 ## TL;DR
 This paper transforms the bio-inspired local learning framework "Predictive Coding" into a **spike-native** training algorithm named DiffPC. Instead of transmitting dense floating-point numbers between layers, it only emits sparse ternary spikes (-1/0/1) when states change. DiffPC achieves 99.3% on MNIST and 89.6% on Fashion-MNIST, outperforming backpropagation baselines on CIFAR-10 while reducing training communication volume by over two orders of magnitude.

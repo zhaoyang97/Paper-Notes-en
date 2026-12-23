@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58ce24c06a3340fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/ntsformer_a_self-teaching_graph_transformer_for_multimodal_isolated_cold-start_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/ntsformer_a_self-teaching_graph_transformer_for_multimodal_isolated_cold-start_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # NTSFormer: A Self-Teaching Graph Transformer for Multimodal Isolated Cold-Start Node Classification
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.04870](https://arxiv.org/abs/2507.04870)  
 **Code**: [https://github.com/CrawlScript/NTSFormer](https://github.com/CrawlScript/NTSFormer)  
 **Area**: Graph Learning / Graph Transformer
-**Keywords**: Cold-start node classification, Graph Transformer, self-teaching, missing modalities, mixture of experts
+**Keywords**: Cold-start node classification, Graph Transformer, self-teaching, missing modalities, mixture of experts  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/ntsformer_a_self-teaching_graph_transformer_for_multimodal_isolated_cold-start_n/](https://en.papernotes.org/AAAI2026/graph_learning/ntsformer_a_self-teaching_graph_transformer_for_multimodal_isolated_cold-start_n/)  
 
 ## TL;DR
 

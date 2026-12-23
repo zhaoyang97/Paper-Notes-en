@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1be0ea1d578a8e3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imagination Helps Visual Reasoning, But Not Yet in Latent Space
 
 **Conference**: ICML2026  
 **arXiv**: [2602.22766](https://arxiv.org/abs/2602.22766)  
 **Code**: Open-sourced (as marked in the paper)  
 **Area**: Multimodal VLM Reasoning / Visual Reasoning  
-**Keywords**: Latent Visual Reasoning, Causal Mediation Analysis, Visual Imagination, Text-space Reasoning, MLLM
+**Keywords**: Latent Visual Reasoning, Causal Mediation Analysis, Visual Imagination, Text-space Reasoning, MLLM  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/](https://en.papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/)  
 
 ## TL;DR
 This paper employs causal mediation analysis to decompose "Latent Visual Reasoning (using MLLM hidden states as latent tokens for visual imagination)" into a causal chain $X\to Z\to Y$. Empirical evidence reveals that latent tokens are neither varied with inputs (Input-Latent disconnection) nor significantly impact the final answer (Latent-Answer disconnection), questioning their necessity. Consequently, a simple alternative, CapImagine, is proposed to explicitly write visual imagination as text, outperforming complex latent-space methods on visual perception benchmarks.

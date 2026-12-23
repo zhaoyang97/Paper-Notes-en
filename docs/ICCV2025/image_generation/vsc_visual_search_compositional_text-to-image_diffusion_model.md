@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75efc2ee38d4d49b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # VSC: Visual Search Compositional Text-to-Image Diffusion Model
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.01104](https://arxiv.org/abs/2505.01104)  
 **Code**: Not released  
 **Area**: Image Segmentation
-**Keywords**: Compositional text-to-image generation, attribute-object binding, diffusion models, visual embedding fusion, cross-attention localization
+**Keywords**: Compositional text-to-image generation, attribute-object binding, diffusion models, visual embedding fusion, cross-attention localization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/](https://en.papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/)  
 
 ## TL;DR
 

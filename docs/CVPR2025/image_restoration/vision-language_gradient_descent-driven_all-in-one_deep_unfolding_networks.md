@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38d1f6fea6c4e78a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Gradient Descent-driven All-in-One Deep Unfolding Networks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16930](https://arxiv.org/abs/2503.16930)  
 **Code**: [GitHub](https://github.com/xianggkl/VLU-Net)  
 **Area**: Image Restoration  
-**Keywords**: Deep Unfolding Networks, Vision-Language Models, All-in-One Image Restoration, CLIP, Degradation-Awareness
+**Keywords**: Deep Unfolding Networks, Vision-Language Models, All-in-One Image Restoration, CLIP, Degradation-Awareness  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/](https://en.papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/)  
 
 ## TL;DR
 

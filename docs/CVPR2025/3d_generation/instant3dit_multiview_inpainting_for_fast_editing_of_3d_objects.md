@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c9cce9cde133367c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/instant3dit_multiview_inpainting_for_fast_editing_of_3d_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/instant3dit_multiview_inpainting_for_fast_editing_of_3d_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instant3dit: Multiview Inpainting for Fast Editing of 3D Objects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00518](https://arxiv.org/abs/2412.00518)  
 **Code**: [Project Page](https://amirbarda.github.io/Instant3dit.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D editing, multiview inpainting, 3D masking, diffusion model, SDXL, mesh editing
+**Keywords**: 3D editing, multiview inpainting, 3D masking, diffusion model, SDXL, mesh editing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/instant3dit_multiview_inpainting_for_fast_editing_of_3d_objects/](https://en.papernotes.org/CVPR2025/3d_generation/instant3dit_multiview_inpainting_for_fast_editing_of_3d_objects/)  
 
 ## TL;DR
 

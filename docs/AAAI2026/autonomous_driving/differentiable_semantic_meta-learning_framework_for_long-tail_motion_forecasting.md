@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 67ce9acfb31bd0b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAML: A Differentiable Semantic Meta-Learning Framework for Long-Tail Motion Prediction
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06649](https://arxiv.org/abs/2511.06649)  
 **Code**: Not available  
 **Area**: Autonomous Driving / Motion Prediction
-**Keywords**: Long-tail distribution, meta-learning, motion prediction, Bayesian inference, MAML, tail-awareness
+**Keywords**: Long-tail distribution, meta-learning, motion prediction, Bayesian inference, MAML, tail-awareness  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/](https://en.papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/)  
 
 ## TL;DR
 SAML is proposed as the first framework to provide a differentiable semantic definition of "long-tailedness" in motion prediction — quantifying rarity via five intrinsic/interactive attributes, fusing them into a continuous Tail Index through a Bayesian Tail Perceiver, and driving MAML-based meta-learning adaptation. On the nuScenes worst-case top 1% subset, SAML achieves a minADE 17.2% lower than the second-best method.

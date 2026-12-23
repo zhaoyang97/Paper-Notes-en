@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 29dd6450150ed508
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Better Optimization for Listwise Preference in Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ippWaS9PG9](https://openreview.net/forum?id=ippWaS9PG9)  
 **Area**: Diffusion Models / Alignment RLHF  
-**Keywords**: Diffusion Model Alignment, Listwise Preference Optimization, Plackett-Luce, Direct Preference Optimization, Text-to-Image
+**Keywords**: Diffusion Model Alignment, Listwise Preference Optimization, Plackett-Luce, Direct Preference Optimization, Text-to-Image  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/)  
 
 ## TL;DR
 This paper proposes Diffusion-LPO, extending DPO preference alignment for diffusion models from "pairwise comparisons" to "full ranked lists." By deriving a listwise objective using the Plackett-Luce model, it ensures every image is superior to all lower-ranked images in a list. It consistently outperforms pairwise Diffusion-DPO across text-to-image, image editing, and personalized alignment tasks (achieving a >12% PickScore win rate improvement on SD1.5).

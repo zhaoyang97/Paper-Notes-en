@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09779231160d0911
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Out of Control -- Why Alignment Needs Formal Control Theory (and an Alignment Control Stack)
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.17846](https://arxiv.org/abs/2506.17846)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: AI alignment, control theory, alignment control stack, formal verification, stochastic optimal control
+**Keywords**: AI alignment, control theory, alignment control stack, formal verification, stochastic optimal control  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/](https://en.papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/)  
 
 ## TL;DR
 This position paper argues for formal optimal control theory as a foundational tool for AI alignment research, and proposes the Alignment Control Stack (ACS)—a ten-layer hierarchical framework spanning from the physical hardware layer to the social governance layer—for systematically organizing and analyzing measurement, control, and interoperability across different alignment methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56819e8f86142fc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # World2Act: Latent Action Post-Training via Skill-Compositional World Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10422](https://arxiv.org/abs/2603.10422)  
 **Code**: [https://wm2act.github.io/](https://wm2act.github.io/)  
 **Area**: Video Generation  
-**Keywords**: World Models, VLA Post-Training, Latent Alignment, Skill Decomposition, Contrastive Learning
+**Keywords**: World Models, VLA Post-Training, Latent Alignment, Skill Decomposition, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/](https://en.papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/)  
 
 ## TL;DR
 World2Act proposes a VLA post-training method based on latent space alignment: it aligns the latent video dynamic representations of a World Model with the action representations of a VLA via contrastive learning (instead of supervision in pixel space). It also introduces an LLM-driven skill decomposition pipeline to enable arbitrary-length video generation, achieving SOTA on RoboCasa and LIBERO with only 50 synthetic trajectories and a 6.7% improvement in real-world environments.

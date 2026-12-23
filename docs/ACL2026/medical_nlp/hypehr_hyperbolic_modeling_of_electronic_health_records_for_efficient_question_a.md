@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7615bf82e1e512c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # HypEHR: Hyperbolic Modeling of Electronic Health Records for Efficient Question Answering
 
 **Conference**: ACL 2026 (Findings)  
 **arXiv**: [2604.21027](https://arxiv.org/abs/2604.21027)  
 **Code**: [https://github.com/yuyuliu11037/HypEHR](https://github.com/yuyuliu11037/HypEHR)  
 **Area**: Medical NLP  
-**Keywords**: EHR-QA, Hyperbolic Space, Lorentz Model, ICD Hierarchical Modeling, Lightweight Clinical Model
+**Keywords**: EHR-QA, Hyperbolic Space, Lorentz Model, ICD Hierarchical Modeling, Lightweight Clinical Model  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/](https://en.papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/)  
 
 ## TL;DR
 This paper proposes HypEHR, a Lorentz hyperbolic model with only 22M parameters. It embeds medical codes, visit records, and questions into hyperbolic space and aligns them with the ICD ontology structure via hierarchy-aware regularization, achieving performance close to LLM-based methods on the MIMIC-IV EHR-QA task.

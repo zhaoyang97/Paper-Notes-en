@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: fd3c6124c9124ad0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/learning_to_drive_in_new_cities_without_human_demonstrations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/learning_to_drive_in_new_cities_without_human_demonstrations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Drive in New Cities Without Human Demonstrations
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: fd3c6124c9124ad0
 **OpenReview**: [https://openreview.net/forum?id=VoQnv8zzSL](https://openreview.net/forum?id=VoQnv8zzSL)  
 **Code**: [https://zerlinwang.github.io/NOMAD/](https://zerlinwang.github.io/NOMAD/)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Driving, Cross-City Transfer, Multi-Agent Reinforcement Learning, Self-Play, Behavioral Priors
+**Keywords**: Autonomous Driving, Cross-City Transfer, Multi-Agent Reinforcement Learning, Self-Play, Behavioral Priors  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/learning_to_drive_in_new_cities_without_human_demonstrations/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/learning_to_drive_in_new_cities_without_human_demonstrations/)  
 
 ## TL;DR
 NOMAD adapts driving policies to unseen target cities without collecting target-city human demonstrations by combining map-conditioned scenario generation with KL-regularized multi-agent self-play, expanding the success-realism Pareto frontier beyond zero-shot and imitation baselines.

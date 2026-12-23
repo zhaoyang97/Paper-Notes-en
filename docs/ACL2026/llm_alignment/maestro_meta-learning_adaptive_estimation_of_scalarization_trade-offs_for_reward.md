@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 576e26e0ca80fb56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/maestro_meta-learning_adaptive_estimation_of_scalarization_trade-offs_for_reward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/maestro_meta-learning_adaptive_estimation_of_scalarization_trade-offs_for_reward/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAESTRO: Meta-learning Adaptive Estimation of Scalarization Trade-offs for Reward Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.07208](https://arxiv.org/abs/2601.07208)  
 **Code**: [https://github.com/zy125413/MAESTRO](https://github.com/zy125413/MAESTRO)  
 **Area**: Model Compression/LLM Alignment  
-**Keywords**: Open-domain alignment, Multi-objective optimization, Reward orchestration, Meta-learning, GRPO
+**Keywords**: Open-domain alignment, Multi-objective optimization, Reward orchestration, Meta-learning, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/maestro_meta-learning_adaptive_estimation_of_scalarization_trade-offs_for_reward/](https://en.papernotes.org/ACL2026/llm_alignment/maestro_meta-learning_adaptive_estimation_of_scalarization_trade-offs_for_reward/)  
 
 ## TL;DR
 

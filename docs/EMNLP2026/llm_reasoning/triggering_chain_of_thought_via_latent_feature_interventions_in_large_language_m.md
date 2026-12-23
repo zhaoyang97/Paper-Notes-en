@@ -12,13 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Triggering Chain-of-Thought via Latent Feature Interventions in Large Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.102/)  
 **Code**: [https://github.com/Zhenghao-He/LatentCoT](https://github.com/Zhenghao-He/LatentCoT)  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought Triggering, Sparse Autoencoders, Activation Steering, Latent Feature Intervention, Causal Validation
+**Keywords**: Chain-of-Thought Triggering, Sparse Autoencoders, Activation Steering, Latent Feature Intervention, Causal Validation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/](https://en.papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/)  
 
 ## TL;DR
 By identifying reasoning-related sparse latent features via pretrained Sparse Autoencoders (SAEs), targeted residual steering on a single feature at the very first decoding step triggers multi-step chain-of-thought reasoning under direct prompting, matching standard CoT accuracy while generating substantially fewer tokens.

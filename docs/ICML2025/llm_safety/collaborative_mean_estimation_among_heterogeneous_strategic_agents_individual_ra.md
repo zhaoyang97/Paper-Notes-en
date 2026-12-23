@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 09ece472ac64f010
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Automatically generated from src/gen_stubs.py -->
 # Collaborative Mean Estimation Among Heterogeneous Strategic Agents: Individual Rationality, Fairness, and Truthful Contribution
 
@@ -23,7 +26,8 @@ content_hash: 09ece472ac64f010
 **arXiv**: [2407.15881](https://arxiv.org/abs/2407.15881)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: collaborative learning, mechanism design, strategic agents, individual rationality, fairness, Nash equilibrium
+**Keywords**: collaborative learning, mechanism design, strategic agents, individual rationality, fairness, Nash equilibrium  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/](https://en.papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/)  
 
 ## TL;DR
 For the collaborative mean estimation problem among multi-agents with heterogeneous costs, this paper designs monetary-free mechanisms that simultaneously satisfy individual rationality (IR), incentive compatibility (IC), and fairness, achieving an $\mathcal{O}(\sqrt{m})$ approximation ratio in the worst case, and proves three impossibility results.

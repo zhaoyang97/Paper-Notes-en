@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ae89a0b052e298d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GlowQ: Group-Shared Low-Rank Approximation for Quantized LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ae89a0b052e298d9
 **Code**: [https://github.com/ahnselim/GlowQ](https://github.com/ahnselim/GlowQ)  
 **Area**: Model Compression / Quantization Error Compensation  
 **Keywords**: Low-rank compensation, Post-training quantization, Shared right factor, Covariance alignment, Selective recovery  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/](https://en.papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/)  
 
 ## TL;DR
 GlowQ transforms the paradigm of "independent low-rank error correction for every layer" into "sharing a right factor $B$ per input group, caching the projection $BX$ once for reuse across modules," while selectively recovering specific groups/layers based on benefit. This significantly reduces first-token latency and increases throughput for quantized LLMs with negligible accuracy loss.

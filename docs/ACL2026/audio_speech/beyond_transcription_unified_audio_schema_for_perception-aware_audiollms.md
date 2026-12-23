@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6a9add8c34a1719
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Transcription: Unified Audio Schema for Perception-Aware AudioLLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.12506](https://arxiv.org/abs/2604.12506)  
 **Code**: [GitHub](https://github.com/Tencent/Unified_Audio_Schema)  
 **Area**: Audio Processing  
-**Keywords**: AudioLLM, Perception Enhancement, Unified Audio Schema, Paralinguistic Information, ASR
+**Keywords**: AudioLLM, Perception Enhancement, Unified Audio Schema, Paralinguistic Information, ASR  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/](https://en.papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/)  
 
 ## TL;DR
 Reveals that current AudioLLM perception weaknesses stem from ASR-centric training patterns (systemic suppression of paralinguistic and non-linguistic information). Proposes the Unified Audio Schema (UAS) to structure audio information into a JSON format across three dimensions: transcription, paralinguistics, and non-linguistic events. Achieving a 10.9% improvement in perception accuracy on the MMSU benchmark while maintaining reasoning capabilities.

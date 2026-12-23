@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ddaee9d22678abb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Camouflaged Object Detection from Noisy Pseudo Label
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13157](https://arxiv.org/abs/2407.13157)  
 **Code**: [zhangjinCV/Noisy-COD](https://github.com/zhangjinCV/Noisy-COD)  
 **Area**: Camouflaged Object Detection / Semantic Segmentation  
-**Keywords**: Camouflaged Object Detection, Weakly Semi-Supervised Learning, Noisy Labels, Box Prompt, Noise Correction Loss
+**Keywords**: Camouflaged Object Detection, Weakly Semi-Supervised Learning, Noisy Labels, Box Prompt, Noise Correction Loss  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/](https://en.papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: b7f78cf81d889469
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexEvent: Towards Flexible Event-Frame Object Detection at Varying Operational Frequencies
 
 **Conference**: NeurIPS 2025  
@@ -21,7 +24,8 @@ content_hash: b7f78cf81d889469
 **Authors**: Dongyue Lu, Lingdong Kong, Gim Hee Lee, Camille Simon Chane, Wei Tsang Ooi (NUS, CNRS, CY Cergy Paris University)  
 **Code**: [flexevent.github.io](https://flexevent.github.io)  
 **Area**: Object Detection / Event Camera / Multimodal Fusion  
-**Keywords**: event camera, object detection, event-frame fusion, frequency adaptation, self-training
+**Keywords**: event camera, object detection, event-frame fusion, frequency adaptation, self-training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/](https://en.papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/)  
 
 ## TL;DR
 

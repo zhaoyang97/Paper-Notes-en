@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d6c5b2a9e1f4830
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Propagation of Chaos in Contextual Flow Maps
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7d6c5b2a9e1f4830
 **OpenReview**: [https://openreview.net/forum?id=dQwi4yaHoE](https://openreview.net/forum?id=dQwi4yaHoE)  
 **Paper**: [https://arxiv.org/abs/2605.16747](https://arxiv.org/abs/2605.16747)  
 **Area**: Learning Theory  
-**Keywords**: propagation of chaos, contextual flow maps, transformer theory, online gradient descent, McKean-Vlasov dynamics
+**Keywords**: propagation of chaos, contextual flow maps, transformer theory, online gradient descent, McKean-Vlasov dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/](https://en.papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/)  
 
 ## TL;DR
 By formalizing deep transformers as contextual flow maps where a distinguished token evolves alongside an empirical contextual measure, this paper establishes uniform forward depth bounds and uniform backward online gradient descent training trajectory bounds converging to the infinite-context population limit, proving a dimension-free parametric rate of $\mathcal{O}(n^{-1/2})$ via a novel Eulerian adjoint system.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb973cb0c9753039
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialTraceGen: High-Fidelity Traces for Efficient VLM Spatial Reasoning Distillation
 
 **Conference**: NeurIPS 2025 (Workshop on Efficient Reasoning)  
 **arXiv**: [2511.00054](https://arxiv.org/abs/2511.00054)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: VLM, spatial reasoning, knowledge distillation, reasoning traces, data generation
+**Keywords**: VLM, spatial reasoning, knowledge distillation, reasoning traces, data generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f2b34a2bfab476e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/ptq4arvg_post-training_quantization_for_autoregressive_visual_generation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/ptq4arvg_post-training_quantization_for_autoregressive_visual_generation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PTQ4ARVG: Post-Training Quantization for AutoRegressive Visual Generation Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21238](https://arxiv.org/abs/2601.21238)  
 **Code**: [GitHub](http://github.com/BienLuky/PTQ4ARVG)  
 **Area**: Model Compression  
-**Keywords**: Visual Generation, Autoregressive Models, Post-Training Quantization, Activation Quantization, Outlier Suppression
+**Keywords**: Visual Generation, Autoregressive Models, Post-Training Quantization, Activation Quantization, Outlier Suppression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/ptq4arvg_post-training_quantization_for_autoregressive_visual_generation_models/](https://en.papernotes.org/ICLR2026/model_compression/ptq4arvg_post-training_quantization_for_autoregressive_visual_generation_models/)  
 
 ## TL;DR
 

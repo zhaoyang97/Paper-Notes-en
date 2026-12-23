@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43990dbbbe9e3b27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Cross-Modal Knowledge via Feature Disentanglement
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19887](https://arxiv.org/abs/2511.19887)  
 **Code**: [GitHub](https://github.com/Johumliu/FD-CMKD)  
 **Area**: Model Compression / Cross-Modal Knowledge Distillation
-**Keywords**: Cross-modal distillation, frequency-domain feature disentanglement, knowledge transfer, scale consistency, shared classifier alignment
+**Keywords**: Cross-modal distillation, frequency-domain feature disentanglement, knowledge transfer, scale consistency, shared classifier alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/](https://en.papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/)  
 
 ## TL;DR
 

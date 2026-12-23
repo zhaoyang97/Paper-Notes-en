@@ -15,13 +15,17 @@ date: 2026-11-05
 content_hash: 906b54366e5b0ebb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Personalized Prompts for Healthcare Guidance
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.13/)  
 **Code**: [https://github.com/CGCL-codes/PPL](https://github.com/CGCL-codes/PPL)  
 **Area**: Medical LLM  
-**Keywords**: personalized prompt learning, hard prompt optimization, reinforcement learning, clinical healthcare guidance, electronic health records
+**Keywords**: personalized prompt learning, hard prompt optimization, reinforcement learning, clinical healthcare guidance, electronic health records  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/](https://en.papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare_guidance/)  
 
 ## TL;DR
 This paper introduces Personalized Prompt Learning (PPL), a framework that integrates longitudinal self-informed medical history with peer-informed collaborative clinical cases into tailored prompts, subsequently refining them via reinforcement learning against real physician recommendations to steer proprietary black-box LLMs toward high-quality personalized healthcare guidance without model fine-tuning.

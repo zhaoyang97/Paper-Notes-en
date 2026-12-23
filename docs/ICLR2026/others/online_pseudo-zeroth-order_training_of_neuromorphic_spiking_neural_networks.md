@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d8a709b915c32b6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Pseudo-Zeroth-Order Training of Neuromorphic Spiking Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6ZietpbPoB](https://openreview.net/forum?id=6ZietpbPoB)  
 **Code**: To be confirmed  
 **Area**: Neuromorphic Computing / Spiking Neural Networks / Biologically Plausible Training  
-**Keywords**: Spiking Neural Networks, Zeroth-Order Optimization, Spatial Credit Assignment, Online Training, Three-Factor Hebbian Learning
+**Keywords**: Spiking Neural Networks, Zeroth-Order Optimization, Spatial Credit Assignment, Online Training, Three-Factor Hebbian Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/](https://en.papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/)  
 
 ## TL;DR
 This paper proposes OPZO (Online Pseudo-Zeroth-Order training), which completes spatial credit assignment in spiking neural networks using only a single noisy forward propagation plus top-down direct feedback. It avoids the weight symmetry and multi-phase execution problems of spatial backpropagation, while suppressing the massive variance of zeroth-order methods through a "pseudo-zeroth-order" formulation and momentum feedback connections. It eventually approaches the accuracy of spatial BP on neuromorphic and static datasets with lower estimated on-chip training overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 874b343534978035
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/how_llms_comprehend_temporal_meaning_in_narratives_a_case_study_in_cognitive_eva/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/how_llms_comprehend_temporal_meaning_in_narratives_a_case_study_in_cognitive_eva/) for clean math rendering, diagrams, and cross-venue search.
+
 # How LLMs Comprehend Temporal Meaning in Narratives: A Case Study in Cognitive Evaluation of LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.14307](https://arxiv.org/abs/2507.14307)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: temporal comprehension, grammatical aspect, cognitive evaluation, narrative understanding, causal reasoning
+**Keywords**: temporal comprehension, grammatical aspect, cognitive evaluation, narrative understanding, causal reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/how_llms_comprehend_temporal_meaning_in_narratives_a_case_study_in_cognitive_eva/](https://en.papernotes.org/ACL2025/llm_nlp/how_llms_comprehend_temporal_meaning_in_narratives_a_case_study_in_cognitive_eva/)  
 
 ## TL;DR
 

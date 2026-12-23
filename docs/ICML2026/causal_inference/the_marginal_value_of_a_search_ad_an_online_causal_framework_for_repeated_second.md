@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98dc1f115d5824fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/) for clean math rendering, diagrams, and cross-venue search.
+
 # The (Marginal) Value of a Search Ad: An Online Causal Framework for Repeated Second-price Auctions
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01756](https://arxiv.org/abs/2605.01756)  
 **Code**: None  
 **Area**: Causal Inference / Online Learning / Auctions & Advertising  
-**Keywords**: Second-price auctions, treatment effect, contextual bandit, IPW, UCB
+**Keywords**: Second-price auctions, treatment effect, contextual bandit, IPW, UCB  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/](https://en.papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/)  
 
 ## TL;DR
 This paper models the true value of search advertisements as the treatment effect of "winning vs. losing." It designs an online causal learning algorithm that utilizes payment rules under binary feedback in repeated second-price auctions (SPA), achieving a minimax optimal regret of $\widetilde\Theta(\sqrt{dT})$, which is strictly easier to learn than first-price auctions (FPA) under the same setting.

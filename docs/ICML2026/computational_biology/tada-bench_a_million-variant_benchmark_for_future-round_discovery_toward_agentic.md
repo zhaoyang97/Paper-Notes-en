@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7c6ecddcb546f2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/) for clean math rendering, diagrams, and cross-venue search.
+
 # TadA-Bench: A Million-Variant Benchmark for Future-Round Discovery Toward Agentic Protein Engineering
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d7c6ecddcb546f2c
 **Code**: Open-sourced (Hugging Face + GitHub)  
 **Area**: Protein Engineering / AI for Science / Benchmarking  
 **Keywords**: protein engineering, directed evolution, future-round discovery, benchmark, biological foundation models  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/](https://en.papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/)  
 
 ## TL;DR
 TadA-Bench utilizes million-scale TadA variant sequences from 31 rounds of real directed evolution wet-lab experiments to formalize protein engineering as a fixed-data replay task of "predicting future rounds using preceding ones." Equipped with a Seq2Graph unified labeling pipeline, it reveals that mainstream biological foundation models significantly fail in "future-round discovery."

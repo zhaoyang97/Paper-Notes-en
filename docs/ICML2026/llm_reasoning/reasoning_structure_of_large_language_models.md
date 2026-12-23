@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aba47e93ca35efda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/reasoning_structure_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/reasoning_structure_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Structure of Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.03883](https://arxiv.org/abs/2606.03883)  
 **Code**: https://github.com/ETH-DISCO/llm-reasoning-efficiency  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Graph, Structural Entropy, Efficiency Metrics, Logic Puzzles, Process Evaluation
+**Keywords**: Reasoning Graph, Structural Entropy, Efficiency Metrics, Logic Puzzles, Process Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/reasoning_structure_of_large_language_models/](https://en.papernotes.org/ICML2026/llm_reasoning/reasoning_structure_of_large_language_models/)  
 
 ## TL;DR
 This paper converts the free-text Chain-of-Thought (CoT) of Large Reasoning Models (LRMs) into a verifiable DAG of "atomic claims + deductive dependencies." By defining a reasoning flow efficiency metric $\eta$ based on the structural entropy of absorbing Markov chains, it demonstrates that even in regions where accuracy and token counts are saturated or overlapping, $\eta$ can still distinguish between "focused reasoning" and "divergent exploration," serving as a fine-grained tool for diagnosing LRM failure modes.

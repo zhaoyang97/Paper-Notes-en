@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 487eeba6917f1118
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Veracity Inference for Identifying Errors in Stepwise Reasoning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 487eeba6917f1118
 **Code**: [https://github.com/alstn12088/veracity_inference](https://github.com/alstn12088/veracity_inference)  
 **Area**: LLM Reasoning / Process Verification  
 **Keywords**: Chain-of-Thought, Error Detection, Latent Variable Models, Posterior Inference, MCMC, Process Reward Model, Self-Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/)  
 
 ## TL;DR
 The study models "stepwise correctness in CoT" as a set of latent veracity variables. It uses the joint likelihood of "veracity + final answer" from a language model as a proxy reward to perform posterior inference via discrete MCMC search (Veracity Search) for error localization. The search results are then distilled into a zero-shot verifier (AVI) that operates without the ground truth answer, requiring no stepwise human annotation throughout the process.

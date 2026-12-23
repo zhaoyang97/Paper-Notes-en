@@ -14,13 +14,17 @@ content_hash: 8e39b985da06489a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/) for clean math rendering, diagrams, and cross-venue search.
+
 # RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.28351](https://arxiv.org/abs/2610.28351)  
 **OpenReview**: [https://openreview.net/forum?id=4GHQGXqnsa](https://openreview.net/forum?id=4GHQGXqnsa)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Dynamic Reconstruction, 3D Gaussian Splatting, Continuous-Time State Estimation, WNOA Prior, Ray-Conditioned Measurements
+**Keywords**: 4D Dynamic Reconstruction, 3D Gaussian Splatting, Continuous-Time State Estimation, WNOA Prior, Ray-Conditioned Measurements  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/](https://en.papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/)  
 
 ## TL;DR
 RayCo4D treats 2D long-range tracks as ray-conditioned visual measurements rather than motion states themselves, aggregating them via many-to-many local associations onto sparse continuous-time $\mathrm{SE}(3)$ pose-velocity nodes coupled by a WNOA process prior and complemented by reference-anchored per-Gaussian local residuals, advancing monocular 4D novel-view synthesis, motion correspondence, and intermediate-time rendering on DyCheck and NVIDIA.

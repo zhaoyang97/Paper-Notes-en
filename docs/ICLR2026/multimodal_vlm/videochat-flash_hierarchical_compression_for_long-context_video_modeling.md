@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61e08b6aa8fa2bb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoChat-Flash: Hierarchical Compression for Long-Context Video Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MUjdNcfNPv](https://openreview.net/forum?id=MUjdNcfNPv)  
 **Code**: https://github.com/OpenGVLab/VideoChat-Flash (Available)  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Long Video Understanding, Video Token Compression, MLLM, Hierarchical Compression, NIAH Evaluation
+**Keywords**: Long Video Understanding, Video Token Compression, MLLM, Hierarchical Compression, NIAH Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/](https://en.papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/)  
 
 ## TL;DR
 This paper proposes HiCo, a hierarchical video token compression method that reduces long video context from the clip level to the video level by approximately $1/50$ (averaging only 16 tokens per frame). Combined with a multi-stage short-to-long training strategy, the LongVid dataset containing 114K long videos, and a more challenging multi-hop NIAH evaluation, VideoChat-Flash achieves better performance than GPT-4o / Gemini-1.5-Pro on both short and long video benchmarks at the 7B scale, while achieving 99.1% accuracy on the 10,000-frame NIAH test.

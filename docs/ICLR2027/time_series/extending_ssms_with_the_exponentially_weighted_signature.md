@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 6246c8dbeac3e312
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending SSMs with the Exponentially Weighted Signature
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 6246c8dbeac3e312
 **OpenReview**: [https://openreview.net/forum?id=8vm8TVPHjv](https://openreview.net/forum?id=8vm8TVPHjv)  
 **Code**: [https://github.com/alexandre-bloch/exponentially-weighted-signature](https://github.com/alexandre-bloch/exponentially-weighted-signature)  
 **Area**: Time Series  
-**Keywords**: State-Space Models, Path Signature, Exponentially Weighted Signature, Controlled Differential Equations, Long Sequence Modeling
+**Keywords**: State-Space Models, Path Signature, Exponentially Weighted Signature, Controlled Differential Equations, Long Sequence Modeling  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature/](https://en.papernotes.org/ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature/)  
 
 ## TL;DR
 This paper introduces the exponentially weighted signature (EWS), a continuous-time layer that unifies path signatures and state-space models (SSMs) as solutions to a linear controlled differential equation, extending depth-one SSMs with arbitrary matrix generators, causal clocks, and higher truncation depths while retaining group-like structure, universality, and parallel associative scans.

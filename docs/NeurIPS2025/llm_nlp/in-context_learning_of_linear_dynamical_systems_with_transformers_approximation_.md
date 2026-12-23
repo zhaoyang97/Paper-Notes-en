@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 131a18f042b30bf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Learning of Linear Dynamical Systems with Transformers: Approximation Bounds and Depth-Separation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.08136](https://arxiv.org/abs/2502.08136)  
 **Code**: None  
 **Area**: LLM Theory / ICL
-**Keywords**: in-context learning, linear dynamical systems, approximation theory, depth separation, transformer expressivity
+**Keywords**: in-context learning, linear dynamical systems, approximation theory, depth separation, transformer expressivity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/](https://en.papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/)  
 
 ## TL;DR
 This paper analyzes the ICL approximation capability of linear Transformers on noisy linear dynamical systems: $O(\log T)$ depth suffices to achieve $O(\log T / T)$ test error (approaching the least-squares estimator), while single-layer linear Transformers admit an irreducible lower bound — revealing a depth-separation phenomenon under non-IID data.

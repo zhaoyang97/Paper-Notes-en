@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 125db7fc6b6bded2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/a_reliable_cryptographic_framework_for_empirical_machine_unl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/a_reliable_cryptographic_framework_for_empirical_machine_unl/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Reliable Cryptographic Framework for Empirical Machine Unlearning Evaluation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2404.11577](https://arxiv.org/abs/2404.11577)  
 **Code**: None  
 **Area**: AI Safety / Machine Unlearning Evaluation / Privacy Protection
-**Keywords**: machine unlearning, evaluation metric, cryptographic game, membership inference attack, SWAP test
+**Keywords**: machine unlearning, evaluation metric, cryptographic game, membership inference attack, SWAP test  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/a_reliable_cryptographic_framework_for_empirical_machine_unl/](https://en.papernotes.org/NeurIPS2025/llm_safety/a_reliable_cryptographic_framework_for_empirical_machine_unl/)  
 
 ## TL;DR
 This paper models the machine unlearning evaluation problem as a cryptographic game (the unlearning sample inference game), quantifies unlearning quality via the adversary's "advantage," and addresses multiple shortcomings of traditional MIA accuracy as an evaluation metric—namely, the lack of a retrain-as-zero baseline, sensitivity to data partitioning, and sensitivity to the choice of MIA. A SWAP test is further proposed as an efficient practical approximation.

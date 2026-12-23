@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d7dec3665d022373
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/faithfulrag_fact_level_conflict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/faithfulrag_fact_level_conflict/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaithfulRAG: Fact-Level Conflict Modeling for Context-Faithful Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d7dec3665d022373
 **Code**: [https://github.com/DeepLearnXMU/Faithful-RAG](https://github.com/DeepLearnXMU/Faithful-RAG)  
 **Area**: Information Retrieval  
 **Keywords**: RAG, knowledge conflict, fact-level conflict modeling, context faithfulness, self-reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/faithfulrag_fact_level_conflict/](https://en.papernotes.org/ACL2025/information_retrieval/faithfulrag_fact_level_conflict/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 718f8d0fef029794
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/the_missing_point_in_vision_transformers_for_universal_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/the_missing_point_in_vision_transformers_for_universal_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Missing Point in Vision Transformers for Universal Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shahabodini_The_Missing_Point_in_Vision_Transformers_for_Universal_Image_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/sajjad-sh33/ViT-P  
 **Area**: Universal Image Segmentation  
-**Keywords**: Universal Segmentation, Mask Classification, ViT Adapter, Point Prompt, Labeling Cost
+**Keywords**: Universal Segmentation, Mask Classification, ViT Adapter, Point Prompt, Labeling Cost  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/the_missing_point_in_vision_transformers_for_universal_image_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/the_missing_point_in_vision_transformers_for_universal_image_segmentation/)  
 
 ## TL;DR
 This paper argues that the bottleneck of current mask segmentation models (Mask2Former/OneFormer, etc.) lies in mask classification rather than mask generation. It proposes ViT-P—a two-stage framework that decouples mask generation from classification: a frozen proposal generator produces class-agnostic masks, and a ViT-based "point classifier" classifies the maximum value point of each mask. It achieves SOTA on multiple benchmarks, including 54.0 PQ on ADE20K Panoptic and 87.4 mIoU on Cityscapes Semantic.

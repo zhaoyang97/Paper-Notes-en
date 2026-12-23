@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cac6b196e7b2207
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/distilling_future_temporal_knowledge_with_masked_feature_reconstruction_for_3d_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/distilling_future_temporal_knowledge_with_masked_feature_reconstruction_for_3d_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Future Temporal Knowledge with Masked Feature Reconstruction for 3D Object Detection
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.08247](https://arxiv.org/abs/2512.08247)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Object Detection, Knowledge Distillation, Temporal Modeling, Future Frame Knowledge, Sparse Queries
+**Keywords**: 3D Object Detection, Knowledge Distillation, Temporal Modeling, Future Frame Knowledge, Sparse Queries  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/distilling_future_temporal_knowledge_with_masked_feature_reconstruction_for_3d_o/](https://en.papernotes.org/AAAI2026/autonomous_driving/distilling_future_temporal_knowledge_with_masked_feature_reconstruction_for_3d_o/)  
 
 ## TL;DR
 

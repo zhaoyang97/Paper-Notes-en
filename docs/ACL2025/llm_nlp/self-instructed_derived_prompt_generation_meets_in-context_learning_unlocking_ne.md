@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c487e3d132ff7d32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/self-instructed_derived_prompt_generation_meets_in-context_learning_unlocking_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/self-instructed_derived_prompt_generation_meets_in-context_learning_unlocking_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Instructed Derived Prompt Generation Meets In-Context Learning: Unlocking New Potential of Black-Box LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.01552](https://arxiv.org/abs/2409.01552)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Prompt Optimization, Black-box LLM Alignment, In-Context Learning, Reinforcement Learning, Derived Prompt
+**Keywords**: Prompt Optimization, Black-box LLM Alignment, In-Context Learning, Reinforcement Learning, Derived Prompt  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/self-instructed_derived_prompt_generation_meets_in-context_learning_unlocking_ne/](https://en.papernotes.org/ACL2025/llm_nlp/self-instructed_derived_prompt_generation_meets_in-context_learning_unlocking_ne/)  
 
 ## TL;DR
 

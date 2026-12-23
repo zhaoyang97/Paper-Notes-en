@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 606585f310819e62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shapley Neuron Values for Continual Learning: Which Neurons Matter Most?
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15877](https://arxiv.org/abs/2605.15877)  
 **Code**: GitHub (The paper mentions a "GitHub Code" link, URL TBD)  
 **Area**: Interpretability / Continual Learning / Shapley Value Neuron Attribution  
-**Keywords**: Continual Learning, Shapley Value, Neuron Importance, Catastrophic Forgetting, Buffer-Free
+**Keywords**: Continual Learning, Shapley Value, Neuron Importance, Catastrophic Forgetting, Buffer-Free  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/](https://en.papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/)  
 
 ## TL;DR
 The authors adapt Shapley values from cooperative game theory to the "filter" level of Convolutional Neural Networks, using a triple approximation of Monte Carlo, truncation, and Multi-Armed Bandits to estimate continuous importance rankings for each neuron. By freezing the Top-$r\%$ "expert" neurons and leaving the rest plastic for further training, they achieve a $+2.88\%$ accuracy gain in Class-Incremental Learning and a $+6.46\%$ gain in Task-Incremental Learning on ImageNet-1k compared to the second-best buffer-free method, without storing samples or expanding the architecture.

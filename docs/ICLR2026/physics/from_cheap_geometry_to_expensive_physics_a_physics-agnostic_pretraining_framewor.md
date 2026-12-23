@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 77da4cd3faa5063c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Cheap Geometry to Expensive Physics: A Physics-agnostic Pretraining Framework for Neural Operators
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 77da4cd3faa5063c
 **Code**: [https://github.com/zzzwoniu/Physics-agnostic-Operator-Pretraining](https://github.com/zzzwoniu/Physics-agnostic-Operator-Pretraining)  
 **Area**: Scientific Computing / Neural Operators / Self-supervised Pretraining  
 **Keywords**: Neural Operator, PDE Surrogate, Physics-agnostic Pretraining, Occupancy Field, Point Cloud VAE  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/](https://en.papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/)  
 
 ## TL;DR
 Utilizing a large amount of "geometry-only, physics-label-free" cheap mesh data, a point cloud VAE is pretrained through the physics-agnostic proxy task of occupancy field reconstruction. The learned latent geometric representations are then fed into Transformer neural operators, significantly improving solution accuracy under scarce PDE labels.

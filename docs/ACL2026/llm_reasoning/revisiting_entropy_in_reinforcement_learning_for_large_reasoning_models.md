@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3daa47b3d3f76afb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/revisiting_entropy_in_reinforcement_learning_for_large_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/revisiting_entropy_in_reinforcement_learning_for_large_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Entropy in Reinforcement Learning for Large Reasoning Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2511.05993](https://arxiv.org/abs/2511.05993)  
 **Code**: [GitHub](https://github.com/cordercorder/EntropyRL)  
 **Area**: LLM Reasoning  
-**Keywords**: Entropy collapse, RLVR, GRPO, Positive-advantage reweighting, Reasoning models
+**Keywords**: Entropy collapse, RLVR, GRPO, Positive-advantage reweighting, Reasoning models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/revisiting_entropy_in_reinforcement_learning_for_large_reasoning_models/](https://en.papernotes.org/ACL2026/llm_reasoning/revisiting_entropy_in_reinforcement_learning_for_large_reasoning_models/)  
 
 ## TL;DR
 

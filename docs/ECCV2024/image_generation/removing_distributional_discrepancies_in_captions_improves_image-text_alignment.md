@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 24a198569c8052a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Removing Distributional Discrepancies in Captions Improves Image-Text Alignment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2410.00905](https://arxiv.org/abs/2410.00905)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/](https://en.papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/)  
 
 ## TL;DR
 

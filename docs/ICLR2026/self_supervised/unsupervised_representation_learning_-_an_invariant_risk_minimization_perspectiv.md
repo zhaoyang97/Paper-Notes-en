@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7bc87a759945b66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Representation Learning - An Invariant Risk Minimization Perspective
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MTWFfKw3sd](https://openreview.net/forum?id=MTWFfKw3sd)  
 **Code**: https://github.com/Yotamnor/UIRM  
 **Area**: Self-Supervised/Representation Learning / Causal Inference / Out-of-Distribution Generalization  
-**Keywords**: Invariant Risk Minimization, Unsupervised Representation Learning, Causal Generative Models, Variational Autoencoder, Environment Transfer
+**Keywords**: Invariant Risk Minimization, Unsupervised Representation Learning, Causal Generative Models, Variational Autoencoder, Environment Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/](https://en.papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/)  
 
 ## TL;DR
 This paper generalizes Invariant Risk Minimization (IRM), which originally depends on labels, to unlabeled scenarios. It redefines "invariance" as "feature distribution alignment across environments" and proposes two methods: PICA for linear Gaussian cases and VIAE for deep generative models. The approach achieves label-independent invariant structure extraction and cross-environment generalization on synthetic data, modified MNIST, and CelebA.

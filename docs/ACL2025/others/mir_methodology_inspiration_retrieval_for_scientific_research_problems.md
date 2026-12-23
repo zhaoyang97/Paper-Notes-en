@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dbda8b32d9a97c7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/mir_methodology_inspiration_retrieval_for_scientific_research_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/mir_methodology_inspiration_retrieval_for_scientific_research_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIR: Methodology Inspiration Retrieval for Scientific Research Problems
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00249](https://arxiv.org/abs/2506.00249)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Scientific Method Retrieval, Methodological Inspiration, Citation Graph, Automated Scientific Discovery, Paper Retrieval
+**Keywords**: Scientific Method Retrieval, Methodological Inspiration, Citation Graph, Automated Scientific Discovery, Paper Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/others/mir_methodology_inspiration_retrieval_for_scientific_research_problems/](https://en.papernotes.org/ACL2025/others/mir_methodology_inspiration_retrieval_for_scientific_research_problems/)  
 
 ## TL;DR
 

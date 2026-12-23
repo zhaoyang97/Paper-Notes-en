@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 531a0a7f1648c555
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICTPolarReal: A Polarized Reflection and Material Dataset of Real World Objects
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24912](https://arxiv.org/abs/2603.24912)  
 **Code**: [https://jingyangcarl.github.io/ICTPolarReal](https://jingyangcarl.github.io/ICTPolarReal) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Polarization imaging, Material dataset, Inverse rendering, Reflection separation, Light Stage
+**Keywords**: Polarization imaging, Material dataset, Inverse rendering, Reflection separation, Light Stage  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/)  
 
 ## TL;DR
 

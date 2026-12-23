@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd109318e1dafb28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/towards_unified_and_lossless_latent_space_for_3d_molecular_latent_diffusion_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/towards_unified_and_lossless_latent_space_for_3d_molecular_latent_diffusion_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Unified and Lossless Latent Space for 3D Molecular Latent Diffusion Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.15567](https://arxiv.org/abs/2503.15567)  
 **Code**: [GitHub](https://github.com/lyc0930/UAE-3D/)  
 **Area**: Medical Imaging
-**Keywords**: 3D molecule generation, latent diffusion model, variational autoencoder, drug discovery, SE(3) equivariance
+**Keywords**: 3D molecule generation, latent diffusion model, variational autoencoder, drug discovery, SE(3) equivariance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/towards_unified_and_lossless_latent_space_for_3d_molecular_latent_diffusion_mode/](https://en.papernotes.org/NeurIPS2025/computational_biology/towards_unified_and_lossless_latent_space_for_3d_molecular_latent_diffusion_mode/)  
 
 ## TL;DR
 

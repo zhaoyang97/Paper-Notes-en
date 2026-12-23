@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f2def7f3c5349c98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Patronus: Interpretable Diffusion Models with Prototypes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1bz8CA8gPo](https://openreview.net/forum?id=1bz8CA8gPo)  
 **Code**: https://nina-weng.github.io/patronus.github.io  
 **Area**: Diffusion Models / Interpretability  
-**Keywords**: Diffusion Models, Prototype Networks, Interpretability, Semantic Editing, Shortcut Learning Diagnosis
+**Keywords**: Diffusion Models, Prototype Networks, Interpretability, Semantic Editing, Shortcut Learning Diagnosis  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/](https://en.papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/)  
 
 ## TL;DR
 Patronus grafts Prototype Proposal Networks (ProtoPNet) from the classification domain onto diffusion models: a patch-level prototype encoder encodes images into similarity vectors representing the activation degrees of each prototype. This vector is then used to condition the DDPM, making the diffusion generation process "inherently interpretable"—capable of clarifying which visual concepts are learned (what), where they appear in the frame (where), and at what moment during denoising they emerge (when). This is used to diagnose shortcut learning and hidden biases in training data.

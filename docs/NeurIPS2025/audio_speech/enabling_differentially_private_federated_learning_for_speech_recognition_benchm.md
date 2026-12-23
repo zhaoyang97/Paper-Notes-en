@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f25c54b3b72d8e4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/enabling_differentially_private_federated_learning_for_speech_recognition_benchm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/enabling_differentially_private_federated_learning_for_speech_recognition_benchm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling Differentially Private Federated Learning for Speech Recognition: Benchmarks, Adaptive Optimizers and Gradient Clipping
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2310.00098](https://arxiv.org/abs/2310.00098)  
 **Code**: [GitHub](https://github.com/apple/ml-pfl4asr)  
 **Area**: AI Security
-**Keywords**: Differential Privacy, Federated Learning, Speech Recognition, Per-Layer Clipping, Adaptive Optimizer
+**Keywords**: Differential Privacy, Federated Learning, Speech Recognition, Per-Layer Clipping, Adaptive Optimizer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/enabling_differentially_private_federated_learning_for_speech_recognition_benchm/](https://en.papernotes.org/NeurIPS2025/audio_speech/enabling_differentially_private_federated_learning_for_speech_recognition_benchm/)  
 
 ## TL;DR
 

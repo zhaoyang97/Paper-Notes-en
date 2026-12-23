@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f26107f58dc3968c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Scale Pansharpening via ScaleFormer and the PanScale Benchmark
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00543](https://arxiv.org/abs/2603.00543)  
 **Code**: [GitHub](https://github.com/caoke-963/ScaleFormer)  
 **Area**: Remote Sensing  
-**Keywords**: Remote sensing image fusion, cross-scale generalization, Transformer, Rotary Position Embedding, Pansharpening
+**Keywords**: Remote sensing image fusion, cross-scale generalization, Transformer, Rotary Position Embedding, Pansharpening  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/](https://en.papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/)  
 
 ## TL;DR
 This paper proposes PanScale, the first cross-scale pansharpening dataset and evaluation benchmark (PanScale-Bench), along with the ScaleFormer framework. The method reinterprets resolution changes as sequence length variations, achieving cross-scale generalization through Scale-Aware Patchify bucketed sampling, decoupled spatial-sequence modeling, and RoPE.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68a17f2dcb562ba3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/cad-assistant_tool-augmented_vllms_as_generic_cad_task_solvers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/cad-assistant_tool-augmented_vllms_as_generic_cad_task_solvers/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.13810](https://arxiv.org/abs/2412.13810)  
 **Code**: [https://github.com/dimitrismallis/CAD-Assistant](https://github.com/dimitrismallis/CAD-Assistant)  
 **Area**: Multimodal VLM
-**Keywords**: CAD Agent, Tool-Augmentation, VLLM, Geometric Reasoning, FreeCAD
+**Keywords**: CAD Agent, Tool-Augmentation, VLLM, Geometric Reasoning, FreeCAD  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/cad-assistant_tool-augmented_vllms_as_generic_cad_task_solvers/](https://en.papernotes.org/ICCV2025/multimodal_vlm/cad-assistant_tool-augmented_vllms_as_generic_cad_task_solvers/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30ff304d5537dc52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation Bending for Large Language Model Safety
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.01550](https://arxiv.org/abs/2504.01550)  
 **Code**: [https://github.com/AIM-Intelligence/RepBend](https://github.com/AIM-Intelligence/RepBend)  
 **Area**: LLM/NLP  
-**Keywords**: Representation Engineering, Activation Steering, LLM Safety, Jailbreak Defense, Representation Space Separation
+**Keywords**: Representation Engineering, Activation Steering, LLM Safety, Jailbreak Defense, Representation Space Separation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/](https://en.papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/)  
 
 ## TL;DR
 Proposes RepBend, which integrates the core concept of activation steering (the vector difference between safe and unsafe representations) into the loss function design of LoRA fine-tuning. By "bending" the representation space of the model, it separates safe and unsafe states in the latent space, achieving up to a 95% reduction in Attack Success Rate (ASR) across various jailbreak benchmarks while maintaining minimal impact on general capabilities.

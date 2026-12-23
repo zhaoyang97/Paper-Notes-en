@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ca946fd860735c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Cinemetrics: Structured Taxonomy and Evaluation for Professional Video Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26555](https://arxiv.org/abs/2509.26555)  
 **Code**: [Project Page](https://stable-cinemetrics.github.io/)  
 **Area**: Video Generation / Evaluation Benchmark
-**Keywords**: video generation evaluation, cinematic taxonomy, professional video control, human evaluation, VLM evaluator
+**Keywords**: video generation evaluation, cinematic taxonomy, professional video control, human evaluation, VLM evaluator  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen/](https://en.papernotes.org/NeurIPS2025/video_generation/stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen/)  
 
 ## TL;DR
 

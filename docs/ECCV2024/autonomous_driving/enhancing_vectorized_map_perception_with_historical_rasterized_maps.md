@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 808399296d567e04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Vectorized Map Perception with Historical Rasterized Maps
 
 **Conference**: ECCV2024  
 **arXiv**: [2409.00620](https://arxiv.org/abs/2409.00620)  
 **Code**: [HXMap/HRMapNet](https://github.com/HXMap/HRMapNet)  
 **Area**: Autonomous Driving  
-**Keywords**: vectorized map perception, historical rasterized map, BEV, bird's-eye-view, HD map, autonomous driving
+**Keywords**: vectorized map perception, historical rasterized map, BEV, bird's-eye-view, HD map, autonomous driving  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/](https://en.papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/)  
 
 ## TL;DR
 

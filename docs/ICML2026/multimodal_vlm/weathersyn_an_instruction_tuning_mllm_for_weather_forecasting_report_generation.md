@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f669f7d080361f23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/weathersyn_an_instruction_tuning_mllm_for_weather_forecasting_report_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/weathersyn_an_instruction_tuning_mllm_for_weather_forecasting_report_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeatherSyn: An Instruction Tuning MLLM For Weather Forecasting Report Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.07522](https://arxiv.org/abs/2605.07522)  
 **Code**: https://github.com/compasszzn/WeatherSyn (Available)  
 **Area**: Multimodal VLM / Weather AI / Report Generation  
-**Keywords**: Weather Forecasting Report, Instruction Tuning, aspect-controlled prompting, RFT, DPO
+**Keywords**: Weather Forecasting Report, Instruction Tuning, aspect-controlled prompting, RFT, DPO  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/weathersyn_an_instruction_tuning_mllm_for_weather_forecasting_report_generation/](https://en.papernotes.org/ICML2026/multimodal_vlm/weathersyn_an_instruction_tuning_mllm_for_weather_forecasting_report_generation/)  
 
 ## TL;DR
 WeatherSyn decomposes the weather forecaster's report writing process into a multimodal instruction task of "observe images → list key points → produce draft." The authors first constructed the WSInstruct dataset, covering 31 US cities and 8 types of weather elements. Subsequently, a three-stage fine-tuning process (SFT→RFT→DPO) was applied to Qwen3-VL-8B. The results demonstrate that an 8B open-source model consistently outperforms closed-source models such as GPT-5-Nano and Claude-3.7-Sonnet across multiple evaluation metrics, showing zero-shot generalization to unseen cities.

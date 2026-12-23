@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e33faddcbda89b8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Make it SING: Analyzing Semantic Invariants in Classifiers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yadid_Make_it_SING_Analyzing_Semantic_Invariants_in_Classifiers_CVPR_2026_paper.html)  
 **Code**: https://tinyurl.com/githubSING  
 **Area**: Interpretability  
-**Keywords**: Null Space Geometry, Invariance, SVD, CLIP Translator, Semantic Leakage
+**Keywords**: Null Space Geometry, Invariance, SVD, CLIP Translator, Semantic Leakage  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/](https://en.papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/)  
 
 ## TL;DR
 SING projects invariant directions in the null space of a classifier's linear head—which "change the input without changing logits"—into the CLIP vision-language space via a linear translator. By using two angular metrics (AS/IS) to quantify the semantic content of these invariants, the authors diagnose "semantic information leakage into the invariant subspace" across model, class, and image levels, discovering that DinoViT is less prone to leaking class-related semantics into the null space compared to models like ResNet50.

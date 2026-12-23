@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 031eba9b6db8daf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wy7NyScKlD](https://openreview.net/forum?id=Wy7NyScKlD)  
 **Code**: https://github.com/ahme0599/Retrieval-of-Thought  
 **Area**: LLM Reasoning  
-**Keywords**: Efficient Reasoning, Thought Reuse, Thought Graph, Retrieval-Augmented, Reasoning Template
+**Keywords**: Efficient Reasoning, Thought Reuse, Thought Graph, Retrieval-Augmented, Reasoning Template  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/](https://en.papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/)  
 
 ## TL;DR
 This work decomposes past reasoning processes into reusable "thought steps" stored in a thought graph. During inference, relevant steps are retrieved and dynamically assembled into problem-specific templates guided by rewards. These templates are injected into the `<think>` tag to guide generation, reducing output tokens by up to 40%, latency by 82%, and costs by 59% with almost no loss in accuracy.

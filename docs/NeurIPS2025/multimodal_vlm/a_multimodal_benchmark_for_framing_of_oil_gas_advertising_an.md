@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 302527c2e84a46fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/a_multimodal_benchmark_for_framing_of_oil_gas_advertising_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/a_multimodal_benchmark_for_framing_of_oil_gas_advertising_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multimodal Benchmark for Framing of Oil & Gas Advertising and Potential Greenwashing Detection
 
 **Conference**: NeurIPS 2025 (Datasets and Benchmarks Track)  
 **arXiv**: [2510.21679](https://arxiv.org/abs/2510.21679)  
 **Code**: [GitHub](https://github.com/climate-nlp/multimodal-oil-gas-benchmark) / [HuggingFace](https://huggingface.co/datasets/climate-nlp/multimodal-oil-gas-benchmark)  
 **Area**: Multimodal VLM / Computational Social Science  
-**Keywords**: greenwashing detection, framing analysis, video advertising, vision-language models, oil and gas industry
+**Keywords**: greenwashing detection, framing analysis, video advertising, vision-language models, oil and gas industry  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/a_multimodal_benchmark_for_framing_of_oil_gas_advertising_an/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/a_multimodal_benchmark_for_framing_of_oil_gas_advertising_an/)  
 
 ## TL;DR
 

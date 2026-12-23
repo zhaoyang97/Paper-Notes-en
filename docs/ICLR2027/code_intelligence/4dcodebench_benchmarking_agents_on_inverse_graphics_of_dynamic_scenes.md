@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: e6665e9aa9314ff1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.03715](https://arxiv.org/abs/2610.03715)  
 **Code**: [https://github.com/4DCodeBench/4DCodeBench](https://github.com/4DCodeBench/4DCodeBench)  
 **Area**: Code Intelligence  
-**Keywords**: 4D inverse graphics, coding agents, dynamic scene reconstruction, physical simulation, benchmark evaluation
+**Keywords**: 4D inverse graphics, coding agents, dynamic scene reconstruction, physical simulation, benchmark evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/](https://en.papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/)  
 
 ## TL;DR
 4DCodeBench introduces a 200-scene benchmark (100 real-world videos and 100 simulator-backed synthetic scenes with 4D ground truth) requiring multimodal coding agents to reconstruct dynamic videos as executable 4D graphics programs; evaluating 18 frontier models reveals that dynamics reconstruction consistently lags behind appearance and static geometry (even the top model, GPT-6 Astra [Max], scores 0.91 on static families vs. 0.67 on dynamic families).

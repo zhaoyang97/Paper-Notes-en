@@ -14,13 +14,17 @@ content_hash: f7b60b7cfc337b47
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # "Deep lifts": Neural networks can generalize even with the dumbest optimizer
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.23009](https://arxiv.org/abs/2610.23009)  
 **OpenReview**: [https://openreview.net/forum?id=qY0WTSkFj9](https://openreview.net/forum?id=qY0WTSkFj9)  
 **Area**: Learning Theory  
-**Keywords**: generalization bounds, deep lifting, overparameterized neural networks, structured stability, tempered overfitting
+**Keywords**: generalization bounds, deep lifting, overparameterized neural networks, structured stability, tempered overfitting  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/](https://en.papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/)  
 
 ## TL;DR
 This paper develops a continuous-weight "deep lifting" proof technique showing that even the dumbest learner—drawing parameters uniformly at random from the interpolating set of a width-$W$, depth-$D$ continuous ReLU network—adaptively generalizes whenever a small stable witness exists, extending across adversarial label noise, unrealizable targets, and classification.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ee5e87df157f6af3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/hierarchical_document_refinement_for_long-context_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/hierarchical_document_refinement_for_long-context_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Document Refinement for Long-context Retrieval-augmented Generation
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: ee5e87df157f6af3
 **Code**: [GitHub](https://github.com/ignorejjj/LongRefiner)  
 **Area**: Retrieval-augmented Generation / Long-context Processing  
 **Keywords**: RAG, Document Refinement, Hierarchical Structure, XML Format, Long Context, Multi-Task LoRA  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/hierarchical_document_refinement_for_long-context_retrieval-augmented_generation/](https://en.papernotes.org/ACL2025/information_retrieval/hierarchical_document_refinement_for_long-context_retrieval-augmented_generation/)  
 
 ## TL;DR
 

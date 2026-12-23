@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2ef1c7e37776cd2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Additive Models Explained: A Computational Complexity Approach
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21292](https://arxiv.org/abs/2510.21292)  
 **Code**: None  
 **Area**: Explainable AI / Computational Complexity
-**Keywords**: GAM, Explainability, Computational Complexity, Shapley Values, Sufficient Reasons, Contrastive Explanations
+**Keywords**: GAM, Explainability, Computational Complexity, Shapley Values, Sufficient Reasons, Contrastive Explanations  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach/](https://en.papernotes.org/NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach/)  
 
 ## TL;DR
 

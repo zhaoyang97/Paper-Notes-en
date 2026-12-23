@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c690005b6d87b234
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/from_assistant_to_independent_developer_are_gpts_ready_for_software_development/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/from_assistant_to_independent_developer_are_gpts_ready_for_software_development/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Assistant to Independent Developer — Are GPTs Ready for Software Development?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c690005b6d87b234
 **Code**: [https://github.com/TongmingLAIC/AppForge](https://github.com/TongmingLAIC/AppForge)  
 **Area**: Code Intelligence / LLM Software Engineering Benchmark  
 **Keywords**: Android App Development, Code Generation Benchmark, End-to-End Software Engineering, LLM Evaluation, Automated Testing  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/from_assistant_to_independent_developer_are_gpts_ready_for_software_development/](https://en.papernotes.org/ICLR2026/code_intelligence/from_assistant_to_independent_developer_are_gpts_ready_for_software_development/)  
 
 ## TL;DR
 This paper introduces APPFORGE, the first benchmark to evaluate the capability of LLMs to build complete Android applications end-to-end from scratch (101 real-world tasks, fully automated compilation/functional/stability evaluation). Findings show that even the strongest GPT-5 achieves only 18.8% success, revealing a significant gap between current models and "independent developers."

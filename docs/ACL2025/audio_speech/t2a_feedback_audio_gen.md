@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 28e1de11ed58d516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # T2A-Feedback: Improving Basic Capabilities of Text-to-Audio Generation via Fine-grained AI Feedback
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 28e1de11ed58d516
 **Code**: [https://T2Afeedback.github.io](https://T2Afeedback.github.io)  
 **Area**: Audio & Speech  
 **Keywords**: Text-to-Audio, AI Feedback, Preference Tuning, Multi-event Audio, Fine-grained Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/](https://en.papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/)  
 
 ## TL;DR
 Proposes three fine-grained AI audio scoring pipelines (event occurrence, event sequence, and acoustic harmony quality) to replace human annotation for constructing a large-scale audio preference dataset, T2A-Feedback (41K prompts, 249K audios). By utilizing preference tuning to enhance the basic capabilities of TTA models, it significantly improves multi-event audio generation quality in both simple (AudioCaps) and complex (T2A-EpicBench) scenarios.

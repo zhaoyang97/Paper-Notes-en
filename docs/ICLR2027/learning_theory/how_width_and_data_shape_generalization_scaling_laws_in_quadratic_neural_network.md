@@ -15,6 +15,9 @@ content_hash: f28a0eaf58fe1da6
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=BspLB4V0W5](https://openreview.net/forum?id=BspLB4V0W5)  
 **Code**: [https://github.com/SPOC-group/WidthQuadraticNetworks](https://github.com/SPOC-group/WidthQuadraticNetworks)  
 **Area**: Learning Theory  
-**Keywords**: Scaling Laws, Quadratic Neural Networks, Feature Learning, Implicit Regularization, Approximate Message Passing
+**Keywords**: Scaling Laws, Quadratic Neural Networks, Feature Learning, Implicit Regularization, Approximate Message Passing  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/](https://en.papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/)  
 
 ## TL;DR
 This paper maps $\ell_2$-regularized empirical risk minimization (ERM) in finite-width two-layer quadratic neural networks to rank-constrained positive semidefinite matrix sensing and derives a complete joint width-data-regularization phase diagram via non-asymptotic Approximate Message Passing (AMP) state evolution, showing that finite width acts as an implicit regularizer capable of achieving Bayes-optimal scaling rates on par with optimal weight decay and post-training pruning.

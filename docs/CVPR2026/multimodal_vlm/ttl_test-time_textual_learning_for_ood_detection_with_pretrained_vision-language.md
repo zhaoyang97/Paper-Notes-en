@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30973f98dbdd5528
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15756](https://arxiv.org/abs/2604.15756)  
 **Code**: https://github.com/figec/TTL (Available)  
 **Area**: Multi-modal VLM / OOD Detection / Test-time Adaptation  
-**Keywords**: OOD Detection, CLIP, Test-time Adaptation, Prompt Learning, Pseudo-label Purification
+**Keywords**: OOD Detection, CLIP, Test-time Adaptation, Prompt Learning, Pseudo-label Purification  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/](https://en.papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/)  
 
 ## TL;DR
 Addressing the limitation where existing CLIP-based OOD detection relies on "fixed external OOD labels" that fail to cover the open world, TTL **updates only a set of learnable OOD textual prompts** on the test stream. It employs pseudo-labels to amplify OOD similarity, a purification loss to eliminate noise from ID boundary samples, and a textual knowledge base for cross-batch score calibration. TTL reduces the average FPR95 by 12.67% and improves AUROC by 3.94% across nine OOD datasets in two major benchmarks.

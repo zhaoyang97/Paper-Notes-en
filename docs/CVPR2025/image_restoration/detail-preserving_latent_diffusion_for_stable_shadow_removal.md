@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bde4609b292ac00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detail-Preserving Latent Diffusion for Stable Shadow Removal
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.17630](https://arxiv.org/abs/2412.17630)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Shadow Removal, Latent Diffusion Models, Stable Diffusion Fine-Tuning, Detail Injection, Cross-Dataset Generalization
+**Keywords**: Shadow Removal, Latent Diffusion Models, Stable Diffusion Fine-Tuning, Detail Injection, Cross-Dataset Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/](https://en.papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/)  
 
 ## TL;DR
 This paper proposes a two-stage Stable Diffusion fine-tuning scheme for shadow removal: In the first stage, the denoiser is fine-tuned in the latent space to perform primary shadow removal. In the second stage, a shadow-aware Detail Injection module extracts features from the VAE encoder to modulate the decoder, recovering the high-frequency details lost in the first stage and achieving high-quality and highly generalizable shadow removal.

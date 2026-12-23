@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 896a21d6626dff13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 896a21d6626dff13
 **Code**: None  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D Scene Generation, Feed-Forward Reconstruction, VGGT, Video Diffusion, Joint Geometry-Appearance Latent Space  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/](https://en.papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/)  
 
 ## TL;DR
 Gen3R transforms the feed-forward reconstruction model VGGT into a "geometric VAE" to align its output geometric latents with the appearance latents of a pre-trained video diffusion model into a unified latent space. It then fine-tunes the video diffusion model to jointly generate RGB videos and globally consistent point clouds/depths/cameras, achieving state-of-the-art (SOTA) performance in both single-view and dual-view conditional 3D scene generation, while reciprocally enhancing the robustness of reconstruction.

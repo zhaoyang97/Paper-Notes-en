@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b6d658e24c2fb105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/hgot_self-supervised_heterogeneous_graph_neural_network_with_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/hgot_self-supervised_heterogeneous_graph_neural_network_with_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # HGOT: Self-supervised Heterogeneous Graph Neural Network with Optimal Transport
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: b6d658e24c2fb105
 **Author**: Yanbei Liu, Chongxu Wang, Zhitao Xiao, Lei Geng, Yanwei Pang, Xiao Wang
 **Code**: To be confirmed  
 **Area**: Graph Learning  
-**Keywords**: Heterogeneous Graph Neural Networks, Self-supervised Learning, Optimal Transport, Metapath, Gromov-Wasserstein
+**Keywords**: Heterogeneous Graph Neural Networks, Self-supervised Learning, Optimal Transport, Metapath, Gromov-Wasserstein  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/hgot_self-supervised_heterogeneous_graph_neural_network_with_optimal_transport/](https://en.papernotes.org/ICML2025/graph_learning/hgot_self-supervised_heterogeneous_graph_neural_network_with_optimal_transport/)  
 
 ## TL;DR
 

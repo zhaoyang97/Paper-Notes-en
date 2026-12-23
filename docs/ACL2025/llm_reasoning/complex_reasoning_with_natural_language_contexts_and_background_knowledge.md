@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6cb98fb5d77ec3ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complex Reasoning with Natural Language Contexts and Background Knowledge
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Complex Reasoning, Natural Language Context, Background Knowledge, Knowledge-Enhanced Reasoning, Commonsense Reasoning
+**Keywords**: Complex Reasoning, Natural Language Context, Background Knowledge, Knowledge-Enhanced Reasoning, Commonsense Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/](https://en.papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/)  
 
 ## TL;DR
 This paper proposes a complex reasoning framework that integrates natural language contexts with structured background knowledge. By utilizing knowledge graph retrieval augmentation and context-aware reasoning chain generation, it significantly improves LLM performance on multi-step reasoning tasks that require external knowledge support.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fe117bda2bbcd41b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/mr_detr_instructive_multi-route_training_for_detection_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/mr_detr_instructive_multi-route_training_for_detection_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mr. DETR++: Instructive Multi-Route Training for Detection Transformers with MoE
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10028](https://arxiv.org/abs/2412.10028)  
 **Code**: [Project Page](https://visual-ai.github.io/mrdetr/)  
 **Area**: Object Detection  
-**Keywords**: DETR, multi-route training, instructive self-attention, mixture-of-experts, one-to-many assignment, detection transformer
+**Keywords**: DETR, multi-route training, instructive self-attention, mixture-of-experts, one-to-many assignment, detection transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/mr_detr_instructive_multi-route_training_for_detection_transformers/](https://en.papernotes.org/CVPR2025/object_detection/mr_detr_instructive_multi-route_training_for_detection_transformers/)  
 
 ## TL;DR
 

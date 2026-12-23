@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 996d296d67108099
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Articulated Kinematics Distillation from Video Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01204](https://arxiv.org/abs/2504.01204)  
 **Code**: [Project Page](https://research.nvidia.com/labs/dir/akd/)  
 **Area**: Video Generation / 3D Animation  
-**Keywords**: Articulated Animation, Motion Distillation, Video Diffusion Models, SDS Optimization, Physical Simulation
+**Keywords**: Articulated Animation, Motion Distillation, Video Diffusion Models, SDS Optimization, Physical Simulation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/](https://en.papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/)  
 
 ## TL;DR
 This paper proposes the AKD framework, which reduces the degrees of freedom of 3D asset motion from full space to a small number of joint angles through skeletal joint parameterization, then distills text-aligned joint motion sequences using SDS gradients from a video diffusion model (CogVideoX), and further ensures physical plausibility via physical simulation.

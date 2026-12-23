@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6e1aba42a718801
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/) for clean math rendering, diagrams, and cross-venue search.
+
 # KRAMABENCH: A Benchmark for AI Systems on Data-to-Insight Pipelines over Data Lakes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fZfUdeCC5X](https://openreview.net/forum?id=fZfUdeCC5X)  
 **Code**: https://github.com/mitdbg/Kramabench (Available)  
 **Area**: Agent / Data Science Benchmark  
-**Keywords**: Data Lakes, End-to-End Data Science, Agentic Systems, Pipeline Design, Benchmarking
+**Keywords**: Data Lakes, End-to-End Data Science, Agentic Systems, Pipeline Design, Benchmarking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/](https://en.papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/)  
 
 ## TL;DR
 KRAMABENCH constructs an end-to-end data science benchmark that bridges the gap from "dirty data lakes" to "insights" using 6 real-world domains, 24 data sources, 1700+ files, and 104 human-curated tasks. Accompanied by a three-tier evaluation system (End-to-End / Pipeline Design / Sub-task Implementation), the results show that the strongest system achieves only 55.83% accuracy under full data lake conditions, significantly trailing the 76.75% human baseline.

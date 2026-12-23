@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31327ab2b5e11503
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/playing_the_fool_jailbreaking_llms_and_multimodal_llms_with_out-of-distribution_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/playing_the_fool_jailbreaking_llms_and_multimodal_llms_with_out-of-distribution_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Playing the Fool: Jailbreaking LLMs and Multimodal LLMs with Out-of-Distribution Strategy
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20823](https://arxiv.org/abs/2503.20823)  
 **Code**: [https://github.com/naver-ai/JOOD](https://github.com/naver-ai/JOOD)  
 **Area**: Multimodal VLM  
-**Keywords**: Jailbreak Attacks, Safety Alignment, Out-of-Distribution Input, Multimodal Safety, Data Transformation
+**Keywords**: Jailbreak Attacks, Safety Alignment, Out-of-Distribution Input, Multimodal Safety, Data Transformation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/playing_the_fool_jailbreaking_llms_and_multimodal_llms_with_out-of-distribution_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/playing_the_fool_jailbreaking_llms_and_multimodal_llms_with_out-of-distribution_/)  
 
 ## TL;DR
 

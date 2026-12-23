@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e8f070befc05a1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/rmadapter_reconstructionbased_multimodal_adapter_for_visionlanguage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/rmadapter_reconstructionbased_multimodal_adapter_for_visionlanguage/) for clean math rendering, diagrams, and cross-venue search.
+
 # RMAdapter: Reconstruction-based Multi-Modal Adapter for Vision-Language Models (Oral)
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2512.06811](https://arxiv.org/abs/2512.06811)  
 **Code**: Not mentioned  
 **Area**: Vision-Language Model / Parameter-Efficient Fine-Tuning  
-**Keywords**: CLIP, Adapter, Reconstruction, few-shot learning, Vision-Language Model
+**Keywords**: CLIP, Adapter, Reconstruction, few-shot learning, Vision-Language Model  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/rmadapter_reconstructionbased_multimodal_adapter_for_visionlanguage/](https://en.papernotes.org/AAAI2026/multimodal_vlm/rmadapter_reconstructionbased_multimodal_adapter_for_visionlanguage/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df3c0281dbb968d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evidential Reasoning Advances Interpretable Real-World Disease Screening
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15171](https://arxiv.org/abs/2605.15171)  
 **Code**: https://github.com/DopamineLcy/EviScreen (Available)  
 **Area**: Medical Imaging / Interpretable AI / Anomaly Detection  
-**Keywords**: Dual Knowledge Banks, Evidential Reasoning, Coreset Memory Bank, Contrastive Retrieval, Clinical-Oriented Evaluation
+**Keywords**: Dual Knowledge Banks, Evidential Reasoning, Coreset Memory Bank, Contrastive Retrieval, Clinical-Oriented Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/](https://en.papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/)  
 
 ## TL;DR
 EviScreen utilizes "Normal + Pathological" dual knowledge banks for region-level evidence retrieval, followed by cross-attention and self-attention to perform evidential reasoning between the current case and retrieved evidence. This approach provides both **retrospective interpretability** (identifying which historical cases support the current judgment) and **localization interpretability** (abnormality maps from contrastive retrieval), achieving SOTA specificity at high recall levels across four real-world external test sets.

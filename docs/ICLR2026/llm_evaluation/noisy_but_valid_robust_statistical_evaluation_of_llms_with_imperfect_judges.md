@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fc01573e9be78a5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fc01573e9be78a5f
 **Code**: TBD  
 **Area**: LLM Evaluation / Statistical Certification  
 **Keywords**: LLM-as-a-Judge, Hypothesis Testing, Model Certification, Type-I Error Control, Calibration, Prediction-Powered Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/](https://en.papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/)  
 
 ## TL;DR
 The paper utilizes a small set of human-annotated data to estimate the True Positive Rate and False Positive Rate (TPR/FPR) of an LLM-as-a-Judge. It constructs a "variance-corrected" critical threshold to process massive judge-generated labels, ensuring that the certification test maintains controlled Type-I error (avoiding misclassifying unsafe models as safe) even when the judge itself is imperfect.

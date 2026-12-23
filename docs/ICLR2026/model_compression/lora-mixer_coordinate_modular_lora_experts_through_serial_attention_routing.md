@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 43d297c46c033529
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA-Mixer: Coordinate Modular LoRA Experts Through Serial Attention Routing
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/hustcselwb/LoRA-Mixer](https://github.com/hustcselwb/LoRA-Mixer)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning (LoRA-MoE)  
-**Keywords**: LoRA, Mixture-of-Experts, Parameter-Efficient Fine-Tuning, Multi-task Adaptation, Routing Specialization, Attention Projection Layer
+**Keywords**: LoRA, Mixture-of-Experts, Parameter-Efficient Fine-Tuning, Multi-task Adaptation, Routing Specialization, Attention Projection Layer  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/](https://en.papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/)  
 
 ## TL;DR
 The paper "serializes" multiple independently trained LoRA experts into the input/output projection matrices of attention modules rather than replacing FFNs or using parallel branches. It incorporates a Routing Specialization Loss (RSL) that unifies load balancing and input-aware specialization via entropy regularization, outperforming LoRA-MoE SOTA on 15 multi-task benchmarks using only 48% of trainable parameters.

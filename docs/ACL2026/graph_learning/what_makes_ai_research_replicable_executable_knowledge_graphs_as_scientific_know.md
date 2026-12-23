@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d02e6f3fb5f74aee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations
 
 **Conference**: ACL2026  
 **arXiv**: [2510.17795](https://arxiv.org/abs/2510.17795)  
 **Code**: https://github.com/zjunlp/xKG  
 **Area**: Graph Learning  
-**Keywords**: Executable Knowledge Graph, Paper Replication, Code Retrieval, Research Agent, PaperBench
+**Keywords**: Executable Knowledge Graph, Paper Replication, Code Retrieval, Research Agent, PaperBench  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/](https://en.papernotes.org/ACL2026/graph_learning/what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/)  
 
 ## TL;DR
 This paper proposes Executable Knowledge Graphs (xKG), which organize technical concepts and runnable code snippets from papers into a three-layer Paper-Technique-Code graph structure. Serving as a plug-and-play knowledge base for research replication agents, it achieves a replication score improvement of up to 10.90 percentage points on the PaperBench Code-Dev task across various agents.

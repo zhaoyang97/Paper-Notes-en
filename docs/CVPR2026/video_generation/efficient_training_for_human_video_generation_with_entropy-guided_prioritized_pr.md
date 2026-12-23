@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ad3ae4c4ddebd68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Training for Human Video Generation with Entropy-Guided Prioritized Progressive Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Efficient_Training_for_Human_Video_Generation_with_Entropy-Guided_Prioritized_Progressive_CVPR_2026_paper.html)  
 **Code**: https://github.com/changlin31/Ent-Prog  
 **Area**: Video Generation  
-**Keywords**: Efficient Training, Human Video Generation, Progressive Learning, Conditional Entropy, Diffusion Models
+**Keywords**: Efficient Training, Human Video Generation, Progressive Learning, Conditional Entropy, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/](https://en.papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/)  
 
 ## TL;DR
 To address the issues of high GPU memory usage and long training duration in human video diffusion models, this paper proposes Ent-Prog: it scores the task-related importance of each network block using "Conditional Entropy Inflation (CEI)" to prioritize unfreezing the blocks that contribute most to condition-following. It then employs a "nested diffusion supernet" to online estimate the optimal number of blocks to unfreeze in each phase for fastest convergence, achieving up to 2.2$\times$ training acceleration and 2.4$\times$ memory reduction across three human video datasets without quality degradation.

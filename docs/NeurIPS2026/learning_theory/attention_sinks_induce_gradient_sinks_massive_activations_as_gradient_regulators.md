@@ -13,6 +13,9 @@ tags:
   - "Backpropagation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Sinks Induce Gradient Sinks: Massive Activations as Gradient Regulators in Transformers
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2603.17771](https://arxiv.org/abs/2603.17771)  
 **Code**: [https://github.com/LARS-research/GradientSink](https://github.com/LARS-research/GradientSink)  
 **Area**: Learning Theory  
-**Keywords**: Gradient Sinks, Attention Sinks, Massive Activations, Pre-norm, Backpropagation
+**Keywords**: Gradient Sinks, Attention Sinks, Massive Activations, Pre-norm, Backpropagation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/](https://en.papernotes.org/NeurIPS2026/learning_theory/attention_sinks_induce_gradient_sinks_massive_activations_as_gradient_regulators/)  
 
 ## TL;DR
 This paper investigates the interplay between attention sinks and massive activations from the perspective of backpropagation, showing that causal attention sinks induce localized gradient concentrations (gradient sinks) on the initial token, and that massive activations emerge adaptively via RMSNorm's inverse-norm Jacobian scaling to regulate this gradient pressure.

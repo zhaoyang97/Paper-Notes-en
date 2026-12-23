@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8fa08ba0f2f8084
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/emergence_of_hierarchical_emotion_organization_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/emergence_of_hierarchical_emotion_organization_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergence of Hierarchical Emotion Organization in Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2507.10599](https://arxiv.org/abs/2507.10599)  
 **Code**: To be confirmed  
 **Area**: LLM / NLP (Interdisciplinary Cognitive Science · Representation Analysis)  
-**Keywords**: Emotion Hierarchy, Representation Engineering, Scale Emergence, Demographic Bias, Cognitive Evaluation
+**Keywords**: Emotion Hierarchy, Representation Engineering, Scale Emergence, Demographic Bias, Cognitive Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/emergence_of_hierarchical_emotion_organization_in_large_language_models/](https://en.papernotes.org/ICML2026/llm_nlp/emergence_of_hierarchical_emotion_organization_in_large_language_models/)  
 
 ## TL;DR
 The paper utilizes a tree-building algorithm that relies solely on LLM output logits without any annotations to "excavate" a hierarchical emotion tree from the model's next-token distribution of emotion words. It finds that as the model scale increases, these trees increasingly resemble the human psychological "emotion wheel." Furthermore, it demonstrates that LLMs under different demographic personas reproduce systematic emotion recognition biases consistent with those of human subjects.

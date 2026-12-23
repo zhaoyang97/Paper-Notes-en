@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14054ba6d31414ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/continual_knowledge_adaptation_for_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/continual_knowledge_adaptation_for_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Knowledge Adaptation for Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19314](https://arxiv.org/abs/2510.19314)  
 **Code**: [GitHub](https://github.com/Fhujinwu/CKA-RL)  
 **Area**: Reinforcement Learning / Continual Learning
-**Keywords**: continual RL, knowledge vector, catastrophic forgetting, forward transfer, knowledge merging
+**Keywords**: continual RL, knowledge vector, catastrophic forgetting, forward transfer, knowledge merging  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/continual_knowledge_adaptation_for_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/continual_knowledge_adaptation_for_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes CKA-RL, which maintains a task-specific knowledge vector for each task and employs softmax-weighted dynamic knowledge adaptation along with an adaptive knowledge merging mechanism, achieving a 4.20% overall performance gain and 8.02% forward transfer improvement across three continual RL benchmarks.

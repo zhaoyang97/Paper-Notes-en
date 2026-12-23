@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2a02c040fcca6f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/) for clean math rendering, diagrams, and cross-venue search.
+
 # CG-SLAM: Efficient Dense RGB-D SLAM in a Consistent Uncertainty-Aware 3D Gaussian Field
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.16095](https://arxiv.org/abs/2403.16095)  
 **Code**: [Available](https://zju3dv.github.io/cg-slam)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Dense Visual SLAM, 3D Gaussian Splatting, Uncertainty Modeling, Real-time Localization and Mapping, Isotropic Regularization
+**Keywords**: Dense Visual SLAM, 3D Gaussian Splatting, Uncertainty Modeling, Real-time Localization and Mapping, Isotropic Regularization  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/](https://en.papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)  
 
 ## TL;DR
 

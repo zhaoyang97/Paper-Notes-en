@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bffdd54fa5adde1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diff-SemiER: Transparency-Aware Adaptive Fusion Diffusion Model with Generative Prior for Semi-Transparent Eyeglasses Removal
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bffdd54fa5adde1a
 **Code**: https://github.com/JiahaoLi03/Diff-SemiER  
 **Area**: Diffusion Models / Image Generation and Restoration  
 **Keywords**: Semi-transparent eyeglasses removal, Diffusion models, Generative prior, Soft-mask adaptive fusion, Face restoration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/](https://en.papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/)  
 
 ## TL;DR
 Aiming at the challenge of "semi-transparent sunglasses" where residual information exists under the lens but is partially occluded, Diff-SemiER employs a **Generative Prior Diffusion Branch (GPDM)** to reconstruct a structurally sound glass-free face, followed by a **Transparency-Aware Fusion Diffusion Branch (TAFDM)**. Combined with a soft mask, it adaptively fuses "generated content" and "sub-lens real details" across both channel and spatial dimensions. This approach preserves identity and details under varying occlusion levels, outperforming existing methods on both synthetic and real-world datasets.

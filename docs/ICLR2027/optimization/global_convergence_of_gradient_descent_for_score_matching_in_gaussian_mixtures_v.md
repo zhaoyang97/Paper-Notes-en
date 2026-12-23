@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: a22922af423972ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Convergence of Gradient Descent for Score Matching in Gaussian Mixtures via Reverse Fisher Divergence
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.19876](https://arxiv.org/abs/2606.19876)  
 **OpenReview**: [https://openreview.net/forum?id=WynVXMD98I](https://openreview.net/forum?id=WynVXMD98I)  
 **Area**: Optimization & Theory  
-**Keywords**: Score Matching, Reverse Fisher Divergence, Gradient Descent, Gaussian Mixture Models, Global Convergence
+**Keywords**: Score Matching, Reverse Fisher Divergence, Gradient Descent, Gaussian Mixture Models, Global Convergence  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/](https://en.papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/)  
 
 ## TL;DR
 This paper proves that replacing the standard forward Fisher divergence with the reverse Fisher divergence (taking the expectation under the student distribution) enables gradient descent to achieve global convergence for score matching in Gaussian mixture models, from arbitrary initialization for a single-Gaussian teacher and with high probability under large-sphere random initialization and logarithmic separation for multi-component teachers.

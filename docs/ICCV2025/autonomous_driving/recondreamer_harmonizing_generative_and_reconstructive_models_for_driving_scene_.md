@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d9c16dc97e114eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/recondreamer_harmonizing_generative_and_reconstructive_models_for_driving_scene_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/recondreamer_harmonizing_generative_and_reconstructive_models_for_driving_scene_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReconDreamer++: Harmonizing Generative and Reconstructive Models for Driving Scene Representation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.18438](https://arxiv.org/abs/2503.18438)  
 **Code**: [https://recondreamer-plus.github.io](https://recondreamer-plus.github.io) (project page)  
 **Area**: Autonomous Driving
-**Keywords**: Driving scene reconstruction, 3D Gaussian splatting, novel view synthesis, domain gap bridging, ground modeling
+**Keywords**: Driving scene reconstruction, 3D Gaussian splatting, novel view synthesis, domain gap bridging, ground modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/recondreamer_harmonizing_generative_and_reconstructive_models_for_driving_scene_/](https://en.papernotes.org/ICCV2025/autonomous_driving/recondreamer_harmonizing_generative_and_reconstructive_models_for_driving_scene_/)  
 
 ## TL;DR
 

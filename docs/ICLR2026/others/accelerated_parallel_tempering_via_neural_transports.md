@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bffba44bf2b6aaf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerated Parallel Tempering via Neural Transports
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CODnlyYUli](https://openreview.net/forum?id=CODnlyYUli)  
 **Code**: TBD  
 **Area**: Sampling / MCMC / Probabilistic Methods  
-**Keywords**: Parallel Tempering, Neural Transport, MCMC Sampling, Free Energy Estimation, Multimodal Sampling
+**Keywords**: Parallel Tempering, Neural Transport, MCMC Sampling, Free Energy Estimation, Multimodal Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/](https://en.papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/)  
 
 ## TL;DR
 The rigid "direct state swap" in Parallel Tempering (PT) is replaced with an "accelerated swap": neural transports (Normalizing Flows / Controlled Diffusion / Diffusion Models) are used to push the two states towards each other before performing a Metropolis acceptance check. This enables high-probability exchanges even when adjacent annealed distributions have minimal overlap, significantly increasing the round-trip count between the reference and target distributions while maintaining the asymptotic unbiasedness of MCMC and providing low-variance free energy estimates.

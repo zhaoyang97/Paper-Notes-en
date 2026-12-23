@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9a0226a81c8e8f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-4K: Ultra-High-Resolution Image Synthesis with Latent Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18352](https://arxiv.org/abs/2503.18352)  
 **Code**: [https://github.com/zhang0jhon/diffusion-4k](https://github.com/zhang0jhon/diffusion-4k)  
 **Area**: Image Generation / Ultra-High Resolution  
-**Keywords**: 4K Image Generation, Wavelet Fine-tuning, Partitioned VAE, Diffusion Models, Aesthetic-4K Benchmark
+**Keywords**: 4K Image Generation, Wavelet Fine-tuning, Partitioned VAE, Diffusion Models, Aesthetic-4K Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/)  
 
 ## TL;DR
 This paper proposes the Diffusion-4K framework, which consists of the Aesthetic-4K benchmark dataset, GLCM Score/Compression Ratio evaluation metrics, and a wavelet-based fine-tuning method. It enables large-scale latent diffusion models (LDMs) such as SD3-2B and Flux-12B to directly generate high-quality 4096×4096 images with rich texture details.

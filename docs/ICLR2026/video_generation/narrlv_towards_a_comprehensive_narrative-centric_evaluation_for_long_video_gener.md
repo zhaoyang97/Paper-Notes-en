@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f248c757a50a4ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # NarrLV: Towards a Comprehensive Narrative-Centric Evaluation for Long Video Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f248c757a50a4ed
 **Project Page**: [https://amap-ml.github.io/NarrLV-Website/](https://amap-ml.github.io/NarrLV-Website/)  
 **Area**: Video Generation / Evaluation Benchmark  
 **Keywords**: Long Video Generation, Narrative Evaluation, Benchmark, Temporal Narrative Atom (TNA), MLLM Q&A Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/](https://en.papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/)  
 
 ## TL;DR
 NarrLV introduces "Temporal Narrative Atoms (TNA)" as the fundamental unit for quantifying narrative richness. It features a prompt suite with an arbitrarily extendable number of TNAs and a three-stage progressive evaluation metric based on MLLM Q&A. This work systematically measures the "storytelling" capability of long video generation models for the first time, revealing that current models can only reliably express approximately 2 narrative units.

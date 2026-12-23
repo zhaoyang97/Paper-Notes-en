@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 155df21428a17874
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do MLLMs Capture How Interfaces Guide User Behavior? A Benchmark for Multimodal UI/UX Design Understanding
 
 **Conference**: ACL2026  
 **arXiv**: [2505.05026](https://arxiv.org/abs/2505.05026)  
 **Code**: Not reported in cache  
 **Area**: Multimodal VLM / UI Understanding  
-**Keywords**: UI/UX, A/B Testing, Multimodal Evaluation, User Behavior, Visual Reasoning
+**Keywords**: UI/UX, A/B Testing, Multimodal Evaluation, User Behavior, Visual Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/](https://en.papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/)  
 
 ## TL;DR
 This paper proposes WiserUI-Bench, which utilizes 300 pairs of real-world A/B test-verified UI images and 684 expert explanations to evaluate whether MLLMs understand how interface design influences user behavior. Results show that existing models perform near random chance in selecting winners and significantly lag behind expert levels in explaining the underlying reasons.

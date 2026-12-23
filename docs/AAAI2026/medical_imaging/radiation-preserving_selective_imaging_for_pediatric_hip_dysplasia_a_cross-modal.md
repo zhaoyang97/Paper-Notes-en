@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a153b43f5282eb71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radiation-Preserving Selective Imaging for Pediatric Hip Dysplasia: A Cross-Modal Approach
 
 **Conference**: AAAI 2026 Best Paper Oral  
 **arXiv**: [2511.18457](https://arxiv.org/abs/2511.18457)  
 **Code**: None  
 **Area**: Medical Imaging / Cross-Modal Learning / Selective Imaging
-**Keywords**: Developmental dysplasia of the hip, ultrasound–X-ray cross-modal learning, conformal prediction, selective imaging, self-supervised learning
+**Keywords**: Developmental dysplasia of the hip, ultrasound–X-ray cross-modal learning, conformal prediction, selective imaging, self-supervised learning  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/](https://en.papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/)  
 
 ## TL;DR
 

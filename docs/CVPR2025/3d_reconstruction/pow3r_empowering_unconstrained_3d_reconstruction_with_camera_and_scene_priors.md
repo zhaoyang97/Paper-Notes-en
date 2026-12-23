@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afbda0d6b3aa00b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pow3R: Empowering Unconstrained 3D Reconstruction with Camera and Scene Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17316](https://arxiv.org/abs/2503.17316)  
 **Code**: [Project Page](https://europe.naverlabs.com/pow3r)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Reconstruction, DUSt3R, Multimodal Priors, Depth Completion, Pose Estimation
+**Keywords**: 3D Reconstruction, DUSt3R, Multimodal Priors, Depth Completion, Pose Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/](https://en.papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/)  
 
 ## TL;DR
 

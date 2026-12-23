@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfe5e28512dc5cf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/fast_and_highly_expressive_policy_learning_for_offline_reinforcement_learning_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/fast_and_highly_expressive_policy_learning_for_offline_reinforcement_learning_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast and Highly Expressive Policy Learning for Offline Reinforcement Learning via Bootstrapped Flow Q-Learning
 
 **Conference**: ICML2026  
 **arXiv**: [2606.10613](https://arxiv.org/abs/2606.10613)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Offline RL  
-**Keywords**: Offline Reinforcement Learning, Flow Matching, Single-step Policy, Bootstrapping, Behavior-regularized Actor-Critic
+**Keywords**: Offline Reinforcement Learning, Flow Matching, Single-step Policy, Bootstrapping, Behavior-regularized Actor-Critic  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/fast_and_highly_expressive_policy_learning_for_offline_reinforcement_learning_vi/](https://en.papernotes.org/ICML2026/reinforcement_learning/fast_and_highly_expressive_policy_learning_for_offline_reinforcement_learning_vi/)  
 
 ## TL;DR
 Addressing the limitations of multi-step denoising and BPTT in Diffusion Q-Learning—which are slow and unstable—BFQ employs a divide-and-conquer bootstrapping approach for the "noise to action" displacement. By learning short-range displacements (precisely estimable via Flow Matching marginal velocity) and progressively assembling them into a single-step direct mapping, it enables single-step action generation in both training and inference without auxiliary networks, distillation, or multi-stage pipelines, significantly improving both performance and speed on D4RL.

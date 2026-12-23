@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b93e0acc224b8b6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/d2cache_second-order_delta_caching_for_higher_video_diffusion_acceleration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/d2cache_second-order_delta_caching_for_higher_video_diffusion_acceleration/) for clean math rendering, diagrams, and cross-venue search.
+
 # D2Cache: Second-Order Delta Caching for Higher Video Diffusion Acceleration
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b93e0acc224b8b6c
 **Code**: https://github.com/VG-Huai/D2Cache  
 **Area**: Video Diffusion Acceleration  
 **Keywords**: Video Diffusion, Cache Acceleration, Second-Order Residual, Training-Free, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/d2cache_second-order_delta_caching_for_higher_video_diffusion_acceleration/](https://en.papernotes.org/CVPR2026/video_generation/d2cache_second-order_delta_caching_for_higher_video_diffusion_acceleration/)  
 
 ## TL;DR
 D2Cache is a training-free, plug-and-play video diffusion cache acceleration method. It identifies that the "second-order difference" (residual of the first-order residuals) between outputs of adjacent timesteps is significantly smoother than the first-order residual. By adding a second-order correction term to the first-order residual reuse, the method reduces cache prediction error from $O((\Delta t)^2)$ to $O((\Delta t)^3)$. Furthermore, it utilizes scaling factors estimated from timestep embeddings to adapt to non-uniform skipping. At the same acceleration ratio, its VBench score is 0.4%–2.5% higher than the SOTA method, TeaCache.

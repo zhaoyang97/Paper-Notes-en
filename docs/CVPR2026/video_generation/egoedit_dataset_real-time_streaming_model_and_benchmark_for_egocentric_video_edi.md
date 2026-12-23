@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bb7e59b21f14ab1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bb7e59b21f14ab1e
 **Code**: [Project Page](https://snap-research.github.io/EgoEdit) (Dataset and benchmark promised to be public; model code not yet released)  
 **Area**: Video Generation  
 **Keywords**: Egocentric video editing, real-time streaming generation, instructive editing, autoregressive distillation, AR  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/](https://en.papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/)  
 
 ## TL;DR
 Addressing egocentric video editing scenarios in Augmented Reality (AR) characterized by "first-person perspective, frequent hand-object interaction, and large ego-motion," the authors introduce a complete ecosystem: data (EgoEditData, 93.6k editing pairs), a model (EgoEdit, a channel-concatenation editor + EgoEdit-RT, a real-time streaming version distilled in two stages achieving 38.1 fps and 855 ms first-frame latency on a single H100), and a benchmark (EgoEditBench, 1700 samples across 15 task categories). It significantly outperforms existing methods in egocentric editing while maintaining competitive performance on general editing tasks.

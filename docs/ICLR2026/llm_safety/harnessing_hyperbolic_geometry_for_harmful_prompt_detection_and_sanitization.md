@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4012a49dcfa7f33c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing Hyperbolic Geometry for Harmful Prompt Detection and Sanitization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4012a49dcfa7f33c
 **Code**: [github.com/HyPE-VLM/Hyperbolic-Prompt-Detection-and-Sanitization](https://github.com/HyPE-VLM/Hyperbolic-Prompt-Detection-and-Sanitization)  
 **Area**: AI Safety / VLM Content Safety / Anomaly Detection  
 **Keywords**: Hyperbolic Geometry, Harmful Prompt Detection, Prompt Sanitization, One-Class Anomaly Detection, SVDD, Lorentz Model  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/](https://en.papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/)  
 
 ## TL;DR
 This paper reformulates harmful prompt detection as an anomaly detection problem of "finding outliers in hyperbolic space." By using a hyperbolic SVDD (HyPE) that learns only a single radius parameter, benign prompts are enclosed within a compact region. Combined with an attribution-based word-by-word sanitization module (HyPS), the framework is more accurate, robust, and interpretable than existing classifiers across six datasets and various adversarial attacks.

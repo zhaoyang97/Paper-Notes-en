@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3d7f3fab3b7ee12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # VITA-1.5: Towards GPT-4o Level Real-Time Vision and Speech Interaction
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.01957](https://arxiv.org/abs/2501.01957)  
 **Code**: [https://github.com/VITA-MLLM/VITA](https://github.com/VITA-MLLM/VITA)  
 **Area**: Multimodal LLM / Speech Interaction
-**Keywords**: multimodal LLM, vision-speech interaction, end-to-end speech, three-stage training, omni model
+**Keywords**: multimodal LLM, vision-speech interaction, end-to-end speech, three-stage training, omni model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/](https://en.papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/)  
 
 ## TL;DR
 

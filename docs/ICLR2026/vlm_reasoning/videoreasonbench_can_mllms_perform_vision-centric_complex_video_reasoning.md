@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 979108ac0e1d2fef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoReasonBench: Can MLLMs Perform Vision-Centric Complex Video Reasoning?
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 979108ac0e1d2fef
 **Code**: https://llyx97.github.io/video_reason_bench/  
 **Area**: Multimodal VLM Reasoning / Video Understanding Evaluation  
 **Keywords**: Video Reasoning, MLLM Evaluation, Long Chain-of-Thought, Fine-grained Temporal Perception, Vision-Centric Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/)  
 
 ## TL;DR
 VideoReasonBench constructs a vision-centric complex reasoning benchmark centered on "visible operations + partially visible latent states." The study demonstrates that most current MLLMs remain weak in fine-grained video perception and multi-step state reasoning, while longer test-time thinking significantly benefits such tasks.

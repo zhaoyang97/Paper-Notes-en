@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a030e19e1b5c3504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/vision-language_attribute_disentanglement_and_reinforcement_for_lifelong_person_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/vision-language_attribute_disentanglement_and_reinforcement_for_lifelong_person_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Language Attribute Disentanglement and Reinforcement for Lifelong Person Re-Identification
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19678](https://arxiv.org/abs/2603.19678)  
 **Code**: [https://github.com/zhoujiahuan1991/CVPR2026-VLADR](https://github.com/zhoujiahuan1991/CVPR2026-VLADR)  
 **Area**: Pedestrian Understanding  
-**Keywords**: Lifelong Person Re-Identification, Vision-Language Models, Attribute Disentanglement, Cross-modal Alignment, Forgetting Mitigation
+**Keywords**: Lifelong Person Re-Identification, Vision-Language Models, Attribute Disentanglement, Cross-modal Alignment, Forgetting Mitigation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/vision-language_attribute_disentanglement_and_reinforcement_for_lifelong_person_/](https://en.papernotes.org/CVPR2026/human_understanding/vision-language_attribute_disentanglement_and_reinforcement_for_lifelong_person_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb36e90c6299e398
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Guardrail for Safety Preservation: When Safety-Sensitive Subspace Meets Harmful-Resistant Null-Space
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=887vde4ZAW](https://openreview.net/forum?id=887vde4ZAW)  
 **Code**: To be confirmed  
 **Area**: LLM Safety / Safety Alignment Maintenance / Parameter-Efficient Fine-Tuning  
-**Keywords**: Safety Alignment, Fine-tuning Safety, LoRA, Subspace Decomposition, Null-space Projection
+**Keywords**: Safety Alignment, Fine-tuning Safety, LoRA, Subspace Decomposition, Null-space Projection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/](https://en.papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/)  
 
 ## TL;DR
 GuardSpace utilizes a two-stage guardrail—"covariance-preconditioned SVD to isolate and freeze safety-related weights + null-space projection to constrain adapter updates"—ensuring that LLMs lose almost no safety alignment during downstream fine-tuning while slightly improving downstream accuracy.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e9b67e4b345bdc2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeISF++: Neural Incident Stokes Field for Polarized Inverse Rendering of Conductors and Dielectrics
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.10189](https://arxiv.org/abs/2411.10189)  
 **Code**: To be released  
 **Area**: Others  
-**Keywords**: Polarized Inverse Rendering, Conductors, Complex Refractive Index, Stokes Vector, pBRDF
+**Keywords**: Polarized Inverse Rendering, Conductors, Complex Refractive Index, Stokes Vector, pBRDF  
+**Web**: [https://en.papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/](https://en.papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/)  
 
 ## TL;DR
 

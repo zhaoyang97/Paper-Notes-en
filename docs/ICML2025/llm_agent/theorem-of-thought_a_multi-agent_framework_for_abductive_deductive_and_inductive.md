@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6c45348c111ceb3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theorem-of-Thought: A Multi-Agent Framework for Abductive, Deductive, and Inductive Reasoning in Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.07106](https://arxiv.org/abs/2506.07106)  
 **Code**: [https://github.com/KurbanIntelligenceLab/theorem-of-thought](https://github.com/KurbanIntelligenceLab/theorem-of-thought)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Reasoning, Abductive Reasoning, Deductive Reasoning, Inductive Reasoning, Bayesian Belief Propagation, Reasoning Graph
+**Keywords**: Multi-Agent Reasoning, Abductive Reasoning, Deductive Reasoning, Inductive Reasoning, Bayesian Belief Propagation, Reasoning Graph  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive/](https://en.papernotes.org/ICML2025/llm_agent/theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive/)  
 
 ## TL;DR
 

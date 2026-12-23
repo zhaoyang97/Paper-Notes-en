@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d60a222e5ea3b3cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/matcha_gaussians_atlas_of_charts_for_high-quality_geometry_and_photorealism_from/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/matcha_gaussians_atlas_of_charts_for_high-quality_geometry_and_photorealism_from/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAtCha Gaussians: Atlas of Charts for High-Quality Geometry and Photorealism From Sparse Views
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06767](https://arxiv.org/abs/2412.06767)  
 **Code**: [https://anttwo.github.io/matcha/](https://anttwo.github.io/matcha/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view reconstruction, 3D Gaussian Splatting, surface reconstruction, monocular depth prior, manifold representation
+**Keywords**: Sparse-view reconstruction, 3D Gaussian Splatting, surface reconstruction, monocular depth prior, manifold representation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/matcha_gaussians_atlas_of_charts_for_high-quality_geometry_and_photorealism_from/](https://en.papernotes.org/CVPR2025/3d_reconstruction/matcha_gaussians_atlas_of_charts_for_high-quality_geometry_and_photorealism_from/)  
 
 ## TL;DR
 

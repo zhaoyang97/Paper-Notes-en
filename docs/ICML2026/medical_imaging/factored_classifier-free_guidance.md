@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6ffb060b81e3288
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factored Classifier-Free Guidance
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.14399](https://arxiv.org/abs/2506.14399)  
 **Code**: No public link  
 **Area**: Diffusion Models / Counterfactual Generation / Medical Imaging  
-**Keywords**: Classifier-Free Guidance, Counterfactual Generation, Causal Intervention, Attribute Amplification, DDIM
+**Keywords**: Classifier-Free Guidance, Counterfactual Generation, Causal Intervention, Attribute Amplification, DDIM  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/](https://en.papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/)  
 
 ## TL;DR
 This paper identifies the "attribute amplification" failure mode of Classifier-Free Guidance (CFG) in counterfactual generation—where a single global $\omega$ amplifies attributes that should remain unchanged. The authors propose FCFG: grouping attributes based on a causal graph and assigning independent guidance weights to each group. This approach significantly reduces off-target attribute drift and improves counterfactual reversibility on CelebA-HQ, EMBED, and MIMIC-CXR.

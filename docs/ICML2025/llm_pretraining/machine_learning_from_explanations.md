@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 902ee05f8fdb2a56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/machine_learning_from_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/machine_learning_from_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Machine Learning from Explanations
 
 **Conference**: ICML2025  
 **arXiv**: [2507.04788](https://arxiv.org/abs/2507.04788)  
 **Code**: TBD  
 **Area**: Robotics  
-**Keywords**: Explanation-guided learning, Small-data learning, Spurious correlation, Attention alignment, Sample efficiency
+**Keywords**: Explanation-guided learning, Small-data learning, Spurious correlation, Attention alignment, Sample efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/machine_learning_from_explanations/](https://en.papernotes.org/ICML2025/llm_pretraining/machine_learning_from_explanations/)  
 
 ## TL;DR
 Proposes a method to guide machine learning using simple explanation signals (important input features). By employing a two-stage training loop that alternately optimizes prediction accuracy and attention alignment, this method significantly improves performance and stability in scenarios with small data, class imbalance, and spurious features.

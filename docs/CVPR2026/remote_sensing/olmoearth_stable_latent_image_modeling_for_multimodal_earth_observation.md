@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c73748fe54532c27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OlmoEarth: Stable Latent Image Modeling for Multimodal Earth Observation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Herzog_OlmoEarth_Stable_Latent_Image_Modeling_for_Multimodal_Earth_Observation_CVPR_2026_paper.html)  
 **Code**: https://github.com/allenai/olmoearth_pretrain  
 **Area**: Remote Sensing / Earth Observation Foundation Models / Self-supervised Representation Learning  
-**Keywords**: Earth Observation, Foundation Models, Latent Masked Modeling, Multimodal, Stable Training
+**Keywords**: Earth Observation, Foundation Models, Latent Masked Modeling, Multimodal, Stable Training  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/](https://en.papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/)  
 
 ## TL;DR
 OlmoEarth utilizes a self-supervised recipe designed specifically for Earth Observation (Latent MIM Lite with frozen random projections as target encoders + modality-aware masking + intra-modality contrastive loss). This approach stably trains spatio-temporal multimodal foundation models in latent space. It outperforms 12 other foundation models on 15 out of 24 embedding tasks and 19 out of 29 fine-tuning tasks, and has been deployed as an end-to-end platform for non-profit organizations.

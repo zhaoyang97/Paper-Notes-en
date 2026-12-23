@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1bd014955121211
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04855](https://arxiv.org/abs/2510.04855)  
 **Code**: None (Uses CARLA library)  
 **Area**: Explainable AI / Causal Inference  
-**Keywords**: Counterfactual Explanations, Variational Autoencoders, Gaussian Mixtures, Robustness, Algorithmic Recourse
+**Keywords**: Counterfactual Explanations, Variational Autoencoders, Gaussian Mixtures, Robustness, Algorithmic Recourse  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/](https://en.papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/)  
 
 ## TL;DR
 The paper proposes L-GMVAE (Label-Conditional Gaussian Mixture VAE) and the LAPACE algorithm. By learning multiple class-specific Gaussian cluster centroids in the latent space and performing linear interpolation from the input latent representation to these target centroids, the method generates path-based counterfactual explanations that simultaneously ensure validity, plausibility, diversity, and perfect robustness to input perturbations.

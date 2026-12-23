@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6203dda250345593
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionEdit: Benchmarking and Learning Motion-Centric Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wan_MotionEdit_Benchmarking_and_Learning_Motion-Centric_Image_Editing_CVPR_2026_paper.html)  
 **Code**: https://github.com/elainew728/motion-edit  
 **Area**: Image Generation / Instruction-based Image Editing  
-**Keywords**: Motion Editing, Image Editing Benchmark, Optical Flow Reward, Negative-Aware Fine-Tuning, Diffusion Post-Training
+**Keywords**: Motion Editing, Image Editing Benchmark, Optical Flow Reward, Negative-Aware Fine-Tuning, Diffusion Post-Training  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/)  
 
 ## TL;DR
 This paper formally establishes **motion-centric image editing**—modifying the subject's action, pose, or interaction while retaining its appearance—as an independent task. By mining 10,157 high-quality "before-and-after" frame triplets from real videos, the authors construct the MotionEdit dataset and benchmark. They propose MotionNFT, a post-training framework that utilizes optical flow motion alignment scores as rewards to extend DiffusionNFT, significantly improving motion editing fidelity for FLUX.1 Kontext and Qwen-Image-Edit without compromising general editing capabilities.

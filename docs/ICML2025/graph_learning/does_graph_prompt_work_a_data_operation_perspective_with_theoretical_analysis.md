@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6117929b186ffe51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Graph Prompt Work? A Data Operation Perspective with Theoretical Analysis
 
 **Conference**: ICML2025  
 **arXiv**: [2410.01635](https://arxiv.org/abs/2410.01635)  
 **Code**: [GitHub - dgpw](https://github.com/qunzhongwang/dgpw)  
 **Area**: Graph Learning  
-**Keywords**: Graph Prompt, Bridge Set, Data Operation, Theoretical Analysis, Error Upper Bound
+**Keywords**: Graph Prompt, Bridge Set, Data Operation, Theoretical Analysis, Error Upper Bound  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/](https://en.papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/)  
 
 ## TL;DR
 Provides the first comprehensive theoretical framework for Graph Prompts from the perspective of "data operation": proves that prompts can map the original graph to a "bridge graph" by simulating graph data transformations to adapt the frozen model to downstream tasks, and derives the error upper bounds and distributions in both single-graph and multi-graph scenarios.

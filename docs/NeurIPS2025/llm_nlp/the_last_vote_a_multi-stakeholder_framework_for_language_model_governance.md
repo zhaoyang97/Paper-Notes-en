@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44d9214db6a62cfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/the_last_vote_a_multi-stakeholder_framework_for_language_model_governance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/the_last_vote_a_multi-stakeholder_framework_for_language_model_governance/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Last Vote: A Multi-Stakeholder Framework for Language Model Governance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.13432](https://arxiv.org/abs/2511.13432)  
 **Code**: Unavailable  
 **Area**: Signal Communication
-**Keywords**: AI governance, democratic risk, multi-stakeholder, incident severity scoring, language model regulation
+**Keywords**: AI governance, democratic risk, multi-stakeholder, incident severity scoring, language model regulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/the_last_vote_a_multi-stakeholder_framework_for_language_model_governance/](https://en.papernotes.org/NeurIPS2025/llm_nlp/the_last_vote_a_multi-stakeholder_framework_for_language_model_governance/)  
 
 ## TL;DR
 

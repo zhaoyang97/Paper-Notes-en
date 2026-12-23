@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 297b12ddd88ee531
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized-CVO: Fast and Correspondence-Free Local Point Cloud Registration with Second Order Riemannian Optimization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 297b12ddd88ee531
 **Code**: None (Project page: https://sites.google.com/tri.global/gcvo)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Point cloud registration, correspondence-free registration, RKHS kernel embedding, anisotropic kernels, Riemannian optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/](https://en.papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/)  
 
 ## TL;DR
 G-CVO represents point clouds as continuous functions in RKHS, encodes local surface geometry using anisotropic kernels, and solves registration via second-order Gaussian-Newton with approximate Riemannian Hessian on the SE(3) manifold. This achieves correspondence-free registration robust to feature-sparse scenes, running approximately 10x faster than similar first-order RKHS methods.

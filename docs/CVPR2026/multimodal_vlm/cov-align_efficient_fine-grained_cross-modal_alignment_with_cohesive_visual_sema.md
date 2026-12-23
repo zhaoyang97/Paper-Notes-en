@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5af63fe45701ca89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/cov-align_efficient_fine-grained_cross-modal_alignment_with_cohesive_visual_sema/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/cov-align_efficient_fine-grained_cross-modal_alignment_with_cohesive_visual_sema/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoV-Align: Efficient Fine-grained Cross-Modal Alignment with Cohesive Visual Semantics Priority
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5af63fe45701ca89
 **Code**: Undisclosed  
 **Area**: Multimodal VLM  
 **Keywords**: Cross-modal alignment, fine-grained image-text retrieval, text-free aggregation, visual semantic regions, deformable attention  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/cov-align_efficient_fine-grained_cross-modal_alignment_with_cohesive_visual_sema/](https://en.papernotes.org/CVPR2026/multimodal_vlm/cov-align_efficient_fine-grained_cross-modal_alignment_with_cohesive_visual_sema/)  
 
 ## TL;DR
 CoV-Align proposes a fine-grained image-text retrieval framework that aggregates image patches into semantic regions **without text involvement** before performing region-word alignment. It uses deformable attention and consistent assign attention to generate regions, refined by spatial concentration and visual contrastive losses. On Flickr30K and MS-COCO, it achieves new SOTA results while being 3–5 times faster than text-guided methods.

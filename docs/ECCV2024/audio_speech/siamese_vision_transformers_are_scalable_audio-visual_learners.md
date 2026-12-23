@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0726f9377ea75385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Siamese Vision Transformers are Scalable Audio-Visual Learners
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.19638](https://arxiv.org/abs/2403.19638)  
 **Code**: [https://github.com/GenjiB/AVSiam](https://github.com/GenjiB/AVSiam)  
 **Area**: Audio and Speech  
-**Keywords**: Audio-Visual Learning, Siamese Networks, Vision Transformer, Contrastive Learning, Masked Autoencoder
+**Keywords**: Audio-Visual Learning, Siamese Networks, Vision Transformer, Contrastive Learning, Masked Autoencoder  
+**Web**: [https://en.papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/](https://en.papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/)  
 
 ## TL;DR
 

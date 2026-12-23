@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d43e09e645e80b27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/balm_a_model-agnostic_framework_for_balanced_multimodal_learning_under_imbalance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/balm_a_model-agnostic_framework_for_balanced_multimodal_learning_under_imbalance/) for clean math rendering, diagrams, and cross-venue search.
+
 # BALM: A Model-Agnostic Framework for Balanced Multimodal Learning under Imbalanced Missing Rates
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19718](https://arxiv.org/abs/2603.19718)  
 **Code**: [https://github.com/np4s/BALM_CVPR2026.git](https://github.com/np4s/BALM_CVPR2026.git)  
 **Area**: Multimodal Learning / VLM  
-**Keywords**: Multimodal Learning, Missing Modality, Imbalanced Missing Rate, Gradient Rebalancing, Feature Calibration
+**Keywords**: Multimodal Learning, Missing Modality, Imbalanced Missing Rate, Gradient Rebalancing, Feature Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/balm_a_model-agnostic_framework_for_balanced_multimodal_learning_under_imbalance/](https://en.papernotes.org/CVPR2026/multimodal_vlm/balm_a_model-agnostic_framework_for_balanced_multimodal_learning_under_imbalance/)  
 
 ## TL;DR
 BALM proposes a model-agnostic, plug-and-play framework to address multimodal learning under **Imbalanced Missing Rates (IMR)**. By employing a Feature Calibration Module (FCM) to align representations across different missing patterns and a Gradient Rebalancing Module (GRM) to balance the optimization dynamics of each modality from both distributional and spatial dimensions, BALM consistently improves the robustness of various backbone networks across multiple multimodal emotion recognition benchmarks.

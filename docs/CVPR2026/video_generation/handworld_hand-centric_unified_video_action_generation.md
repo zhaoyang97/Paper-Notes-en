@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4e459f7b3eef1b9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/handworld_hand-centric_unified_video_action_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/handworld_hand-centric_unified_video_action_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HandWorld: Hand-Centric Unified Video Action Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4e459f7b3eef1b9c
 **Code**: https://sunzhihao18.github.io/HandWorld (Project page, code not explicitly open-sourced)  
 **Area**: Video Generation / Diffusion Models  
 **Keywords**: Hand-Object Interaction, Egocentric Video, Joint Action-Video Generation, Cross-Domain Conditioning, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/handworld_hand-centric_unified_video_action_generation/](https://en.papernotes.org/CVPR2026/video_generation/handworld_hand-centric_unified_video_action_generation/)  
 
 ## TL;DR
 HandWorld utilizes a shared cross-domain conditioning network to bind "hand action" and "egocentric video" domains together, followed by decoupled Diffusion Transformers for each. Combined with MANO-rendered hands as an intermediate bridge and flexible multi-task training, it enables simultaneous action-conditioned video generation and future hand action prediction within a single framework, outperforming existing specialized baselines in both tasks.

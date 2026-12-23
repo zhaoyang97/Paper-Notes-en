@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2895b620d39bece2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_help_uncover_insights_about_llms_a_large-scale_evolving_literature_anal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_help_uncover_insights_about_llms_a_large-scale_evolving_literature_anal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Help Uncover Insights about LLMs? A Large-Scale, Evolving Literature Analysis of Frontier LLMs
 
 **Conference**: ACL2025  
 **arXiv**: [2502.18791](https://arxiv.org/abs/2502.18791)  
 **Code**: [JJumSSu/meta-analysis-frontier-LLMs](https://github.com/JJumSSu/meta-analysis-frontier-LLMs)  
 **Area**: LLM/NLP  
-**Keywords**: Literature analysis, automatic data extraction, LLM evaluation, Chain-of-Thought, In-Context Learning, prompting strategy
+**Keywords**: Literature analysis, automatic data extraction, LLM evaluation, Chain-of-Thought, In-Context Learning, prompting strategy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_llms_help_uncover_insights_about_llms_a_large-scale_evolving_literature_anal/](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_help_uncover_insights_about_llms_a_large-scale_evolving_literature_anal/)  
 
 ## TL;DR
 

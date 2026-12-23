@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0d13f8c0f4e1f6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/ctpd_cross_tokenizer_preference_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/ctpd_cross_tokenizer_preference_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CTPD: Cross Tokenizer Preference Distillation
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.11865](https://arxiv.org/abs/2601.11865)  
 **Code**: [Available](https://github.com/dinhtruongng/CTPD)  
 **Area**: Model Compression
-**Keywords**: Knowledge Distillation, Preference Alignment, Cross-Tokenizer, DPO, Language Models
+**Keywords**: Knowledge Distillation, Preference Alignment, Cross-Tokenizer, DPO, Language Models  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/ctpd_cross_tokenizer_preference_distillation/](https://en.papernotes.org/AAAI2026/model_compression/ctpd_cross_tokenizer_preference_distillation/)  
 
 ## TL;DR
 

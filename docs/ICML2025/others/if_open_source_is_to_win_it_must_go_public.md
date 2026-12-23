@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e6eb0b2f91105040
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/if_open_source_is_to_win_it_must_go_public/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/if_open_source_is_to_win_it_must_go_public/) for clean math rendering, diagrams, and cross-venue search.
+
 # If Open Source Is to Win, It Must Go Public
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.09296](https://arxiv.org/abs/2507.09296)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Open-source AI, Public AI, AI Governance, AI Infrastructure, AI Democratization
+**Keywords**: Open-source AI, Public AI, AI Governance, AI Infrastructure, AI Democratization  
+**Web**: [https://en.papernotes.org/ICML2025/others/if_open_source_is_to_win_it_must_go_public/](https://en.papernotes.org/ICML2025/others/if_open_source_is_to_win_it_must_go_public/)  
 
 ## TL;DR
 

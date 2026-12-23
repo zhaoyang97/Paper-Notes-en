@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5d7799a5ca75fbda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any-Subgroup Equivariant Networks via Symmetry Breaking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jz3d7nvtGz](https://openreview.net/forum?id=jz3d7nvtGz)  
 **Code**: https://github.com/amgoel21/perm_equivariance_graph_formulation  
 **Area**: Equivariant Networks / Geometric Deep Learning  
-**Keywords**: Equivariant Networks, Symmetry Breaking, Permutation Subgroups, 2-closure, Graph Neural Networks
+**Keywords**: Equivariant Networks, Symmetry Breaking, Permutation Subgroups, 2-closure, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/](https://en.papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/)  
 
 ## TL;DR
 This paper proposes ASEN (Any-Subgroup Equivariant Network), which utilizes an equivariant backbone network for a large group combined with a "breaking input" whose automorphism group exactly matches the target subgroup. This allows a **single network** to become equivariant to any permutation subgroup by simply switching the auxiliary input. Utilizing the 2-closure for an efficient approximation algorithm, the model outperforms discrete equivariant models and non-equivariant baselines in symmetry selection for graphs and images, as well as in sequential multi-task and transfer learning.

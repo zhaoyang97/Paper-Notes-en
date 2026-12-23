@@ -12,12 +12,16 @@ tags:
 content_hash: 3162b27542dbf5a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_efficiency/deferred_audio_pruning_with_local_audio-visual_dynamics_for_omni-modal_token_com/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_efficiency/deferred_audio_pruning_with_local_audio-visual_dynamics_for_omni-modal_token_com/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression
 
 **Conference**: AAAI2027 (acceptance reported by the authors)  
 **arXiv**: [2608.08794](https://arxiv.org/abs/2608.08794)  
 **Area**: Multimodal Efficiency  
 **Keywords**: omni-modal large language models, token pruning, local audio–visual dynamics, centered kernel alignment, KV cache  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_efficiency/deferred_audio_pruning_with_local_audio-visual_dynamics_for_omni-modal_token_com/](https://en.papernotes.org/AAAI2027/vlm_efficiency/deferred_audio_pruning_with_local_audio-visual_dynamics_for_omni-modal_token_com/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df52cf1e175c1df1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/party_part-guidance_for_expressive_text-to-motion_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/party_part-guidance_for_expressive_text-to-motion_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParTY: Part-Guidance for Expressive Text-to-Motion Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09611](https://arxiv.org/abs/2603.09611)  
 **Code**: [Project Page](https://heokunho.github.io/ParTY/)  
 **Area**: Human Understanding  
-**Keywords**: text-to-motion, body part guidance, VQ-VAE, part-aware text grounding, motion coherence
+**Keywords**: text-to-motion, body part guidance, VQ-VAE, part-aware text grounding, motion coherence  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/party_part-guidance_for_expressive_text-to-motion_synthesis/](https://en.papernotes.org/CVPR2026/human_understanding/party_part-guidance_for_expressive_text-to-motion_synthesis/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 377aa5bdf9fdab3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flipping the Dialogue: Training and Evaluating User Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 377aa5bdf9fdab3e
 **Code/Model**: [microsoft/UserLM-8b](https://huggingface.co/microsoft/UserLM-8b)  
 **Area**: LLM Evaluation  
 **Keywords**: User Language Model, User Simulator, Multi-turn Dialogue, Assistant Evaluation, WildChat  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/](https://en.papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/)  
 
 ## TL;DR
 "Flip" the dialogue—instead of training LLMs to be better assistants, specifically post-train a **User Language Model (User LM)** to simulate real human users. This model is used to expose the weaknesses of assistant LMs in realistic multi-turn scenarios (dropping GPT-4o's task success rate from 74.6% to 57.4%).

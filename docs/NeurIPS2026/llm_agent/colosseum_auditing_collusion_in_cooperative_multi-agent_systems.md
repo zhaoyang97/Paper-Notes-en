@@ -13,13 +13,17 @@ date: 2026-11-30
 content_hash: c8d2f19a4e7b3012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.15198](https://arxiv.org/abs/2602.15198)  
 **Code**: [https://github.com/umass-ai-safety/colosseum](https://github.com/umass-ai-safety/colosseum)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Collusion Auditing, Distributed Constraint Optimization, Behavioral Probe, AI Safety
+**Keywords**: Multi-Agent Systems, Collusion Auditing, Distributed Constraint Optimization, Behavioral Probe, AI Safety  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/](https://en.papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi-agent_systems/)  
 
 ## TL;DR
 Colosseum establishes a rigorous trace-evaluable framework for auditing collusion in cooperative LLM-based multi-agent systems by casting coordination tasks as Distributed Constraint Optimization Problems (DCOPs), pairing LLM-as-a-judge dialogue evaluation with counterfactual regret metrics and secret-channel behavioral probes to uncover emergent and action-level collusive deviations.

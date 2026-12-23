@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9a57792bfc933c90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/) for clean math rendering, diagrams, and cross-venue search.
+
 # I2Mole: Interaction-aware Invariant Molecular Learning for Generalizable Drug-Drug Interaction Prediction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9a57792bfc933c90
 **Code**: [https://anonymous.4open.science/r/I2Mol-C616](https://anonymous.4open.science/r/I2Mol-C616)  
 **Area**: Computational Biology / Molecular Relationship Learning / Graph Information Bottleneck / Invariant Learning  
 **Keywords**: Drug-Drug Interaction (DDI), Molecular Relationship Learning, Graph Information Bottleneck (GIB), Invariant Learning, Vector Quantization, OOD Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/](https://en.papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/)  
 
 ## TL;DR
 I2Mole merges pairs of drug molecules into a "merged graph," first using attention to model cross-molecular interactions between atoms, then employing an improved Graph Information Bottleneck (GIB) to extract decisive core substructures (rationales). It utilizes vector quantization to cluster training environments into an "environment codebook" as a controllable noise source for invariant learning, achieving robust drug-drug interaction predictions under both inductive settings and cross-domain distribution shifts.

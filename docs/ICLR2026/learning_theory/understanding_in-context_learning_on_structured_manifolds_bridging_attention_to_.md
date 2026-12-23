@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 46690104f2576154
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding In-Context Learning on Structured Manifolds: Bridging Attention to Kernel Methods
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WbRULwqsIy](https://openreview.net/forum?id=WbRULwqsIy)  
 **Area**: Learning Theory / In-Context Learning Theory  
-**Keywords**: In-Context Learning, Kernel Methods, Attention Mechanism, Manifold Regression, Generalization Error Bound
+**Keywords**: In-Context Learning, Kernel Methods, Attention Mechanism, Manifold Regression, Generalization Error Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/](https://en.papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/)  
 
 ## TL;DR
 This paper establishes the first theoretical framework for In-Context Learning (ICL) of Hölder function regression on manifolds. It proves that the attention mechanism of transformers essentially performs Gaussian kernel regression (Nadaraya–Watson estimation) and derives generalization error bounds revealing that the error decay rate depends solely on the **intrinsic dimension** $d$ of the data rather than the ambient dimension $D$.

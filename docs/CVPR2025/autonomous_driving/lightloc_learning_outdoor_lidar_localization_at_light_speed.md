@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 569b12b9f2f4b924
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightLoc: Learning Outdoor LiDAR Localization at Light Speed
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17814](https://arxiv.org/abs/2503.17814)  
 **Code**: [liw95/LightLoc](https://github.com/liw95/LightLoc)  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR localization, Scene Coordinate Regression, training acceleration, sample classification guidance, redundant downsampling, SLAM
+**Keywords**: LiDAR localization, Scene Coordinate Regression, training acceleration, sample classification guidance, redundant downsampling, SLAM  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/](https://en.papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/)  
 
 ## TL;DR
 

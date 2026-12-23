@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d89c6577c05cd186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # CATSplat: Context-Aware Transformer with Spatial Guidance for Generalizable 3D Gaussian Splatting from A Single-View Image
 
 **Conference**: ICCV 2025
@@ -23,7 +26,8 @@ content_hash: d89c6577c05cd186
 **Code**: [Project Page](https://kuai-lab.github.io/catsplat2025)  
 **Authors**: Wonseok Roh, Hwanhee Jung, Jong Wook Kim et al. (Korea University, Google, Purdue University)
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-view 3D reconstruction, 3D Gaussian Splatting, vision-language model, text guidance, spatial guidance, point cloud features
+**Keywords**: Single-view 3D reconstruction, 3D Gaussian Splatting, vision-language model, text guidance, spatial guidance, point cloud features  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/](https://en.papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/)  
 
 ## TL;DR
 This paper proposes CATSplat, a generalizable Transformer framework for feed-forward single-view 3DGS reconstruction. It enhances image features via dual cross-attention using VLM text embeddings (contextual prior) and 3D point cloud features (spatial prior), achieving comprehensive improvements over Flash3D in PSNR/SSIM/LPIPS on RE10K and other datasets, with strong cross-dataset generalization.

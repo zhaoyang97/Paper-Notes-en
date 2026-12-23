@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca18777fe7b3bbd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/spatial-ssrl_enhancing_spatial_understanding_via_self-supervised_reinforcement_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/spatial-ssrl_enhancing_spatial_understanding_via_self-supervised_reinforcement_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.27606](https://arxiv.org/abs/2510.27606)  
 **Code**: [GitHub](https://github.com/InternLM/Spatial-SSRL)  
 **Area**: Image Generation  
-**Keywords**: Spatial Understanding, Self-Supervised Learning, Reinforcement Learning (RLVR), Large Vision-Language Models, Depth Perception
+**Keywords**: Spatial Understanding, Self-Supervised Learning, Reinforcement Learning (RLVR), Large Vision-Language Models, Depth Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/spatial-ssrl_enhancing_spatial_understanding_via_self-supervised_reinforcement_l/](https://en.papernotes.org/CVPR2026/image_generation/spatial-ssrl_enhancing_spatial_understanding_via_self-supervised_reinforcement_l/)  
 
 ## TL;DR
 This paper proposes Spatial-SSRL, a self-supervised reinforcement learning paradigm. By automatically constructing five pretext tasks (patch reordering, flip identification, crop inpainting, depth ordering, and relative 3D position prediction) from standard RGB/RGB-D images, it utilizes GRPO to optimize the spatial understanding capabilities of LVLMs. This approach achieves an average improvement of 3.89%-4.63% across seven spatial benchmarks without requiring human annotations or external tools.

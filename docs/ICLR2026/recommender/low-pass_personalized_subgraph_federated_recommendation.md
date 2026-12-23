@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 61c47f9454a5fd2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-pass Personalized Subgraph Federated Recommendation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 61c47f9454a5fd2a
 **Code**: To be confirmed  
 **Area**: Federated Recommendation / Graph Learning  
 **Keywords**: Federated Recommendation Systems, Subgraph Structural Imbalance, Graph Fourier Transform, Low-pass Spectral Filtering, Popularity Bias, Personalized Federated Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/](https://en.papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/)  
 
 ## TL;DR
 Addressing the issues of representation misalignment and popularity bias caused by immense differences in "subgraph size and connectivity" among clients in federated recommendation, LPSFed utilizes low-pass spectral filtering to extract structural signals that remain stable across subgraphs. These signals measure the similarity between clients and a neutral anchor graph to guide personalized parameter aggregation, supplemented by an adaptive margin correction to handle long-tail popularity. Results show an NDCG improvement of up to 24% across five datasets.

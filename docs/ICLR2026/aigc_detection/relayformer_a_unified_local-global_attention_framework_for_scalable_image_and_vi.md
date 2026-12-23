@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e1bc1c88698bf25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/relayformer_a_unified_local-global_attention_framework_for_scalable_image_and_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/relayformer_a_unified_local-global_attention_framework_for_scalable_image_and_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # RelayFormer: A Unified Local-Global Attention Framework for Scalable Image and Video Manipulation Localization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e61YQdLIam](https://openreview.net/forum?id=e61YQdLIam)  
 **Code**: https://github.com/WenOOI/RelayFormer  
 **Area**: AIGC Detection / Manipulation Localization / Efficient Attention  
-**Keywords**: Visual manipulation localization, local-global relay attention, resolution adaptation, unified image-video modeling, parameter efficient
+**Keywords**: Visual manipulation localization, local-global relay attention, resolution adaptation, unified image-video modeling, parameter efficient  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/relayformer_a_unified_local-global_attention_framework_for_scalable_image_and_vi/](https://en.papernotes.org/ICLR2026/aigc_detection/relayformer_a_unified_local-global_attention_framework_for_scalable_image_and_vi/)  
 
 ## TL;DR
 RelayFormer partitions images/videos of arbitrary resolutions into fixed-size sub-images and utilizes a small set of [GLR] relay tokens to propagate scene-level global consistency cues across sub-images. Without interpolation or dense full-resolution attention, this unified architecture achieves SOTA performance on both image and video manipulation localization benchmarks, with FLOPs that scale dynamically with the input.

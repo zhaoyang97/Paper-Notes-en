@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02b401ebb18ae3d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Understanding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19208](https://arxiv.org/abs/2601.19208)  
 **Code**: None  
 **Area**: LLM / NLP (Mechanistic Interpretability)  
-**Keywords**: Transformer Interpretability, Training Dynamics, Gradient Leading Terms, Semantic Association, Closed-form Weight Expression
+**Keywords**: Transformer Interpretability, Training Dynamics, Gradient Leading Terms, Semantic Association, Closed-form Weight Expression  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha/](https://en.papernotes.org/ICLR2026/interpretability/how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha/)  
 
 ## TL;DR
 Through leading-term approximation analysis of training gradients, this study derives closed-form expressions for Transformer weights during early training. These weights are decomposable into a simple combination of three basis functions (bigram, token-interchangeability, context mapping), revealing how Transformers learn semantic associations like "bird"↔"flew" from natural language data. Theoretical predictions align closely with weights learned in real LLMs.

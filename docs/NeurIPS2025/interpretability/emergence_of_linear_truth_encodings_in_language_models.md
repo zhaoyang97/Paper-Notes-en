@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da9afef4cd90e62a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergence of Linear Truth Encodings in Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15804](https://arxiv.org/abs/2510.15804)  
 **Code**: [https://github.com/shauli-ravfogel/truth-encoding-neurips](https://github.com/shauli-ravfogel/truth-encoding-neurips)  
 **Area**: Interpretability
-**Keywords**: truth encoding, linear representation, associative memory, training dynamics, LayerNorm
+**Keywords**: truth encoding, linear representation, associative memory, training dynamics, LayerNorm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/](https://en.papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/)  
 
 ## TL;DR
 This paper proposes the **Truth Co-occurrence Hypothesis (TCH)**—that true statements tend to co-occur with other true statements—and uses a minimal single-layer Transformer toy model to provide an end-to-end demonstration of how linear truth subspaces emerge naturally through a two-phase training dynamic (memorization first → truth encoding later). This constitutes the first mechanistic explanation for the widely reported linear truth representations in LLMs.

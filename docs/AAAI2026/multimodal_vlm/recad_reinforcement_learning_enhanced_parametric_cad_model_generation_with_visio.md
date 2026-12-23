@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: d8c0747501f2ab8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/recad_reinforcement_learning_enhanced_parametric_cad_model_generation_with_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/recad_reinforcement_learning_enhanced_parametric_cad_model_generation_with_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCAD: Reinforcement Learning Enhanced Parametric CAD Model Generation with Vision-Language Models
+
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/recad_reinforcement_learning_enhanced_parametric_cad_model_generation_with_visio/](https://en.papernotes.org/AAAI2026/multimodal_vlm/recad_reinforcement_learning_enhanced_parametric_cad_model_generation_with_visio/)  
 
 | Info | Content |
 |------|------|

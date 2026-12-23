@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b040f04cc99f0543
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/on_large_multimodal_models_as_open-world_image_classifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/on_large_multimodal_models_as_open-world_image_classifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Large Multimodal Models as Open-World Image Classifiers
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.21851](https://arxiv.org/abs/2503.21851)  
 **Code**: [GitHub](https://github.com/altndrr/lmms-owc)  
 **Area**: Multimodal VLM
-**Keywords**: large multimodal models, open-world classification, evaluation protocol, LMM, image classification
+**Keywords**: large multimodal models, open-world classification, evaluation protocol, LMM, image classification  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/on_large_multimodal_models_as_open-world_image_classifiers/](https://en.papernotes.org/ICCV2025/multimodal_vlm/on_large_multimodal_models_as_open-world_image_classifiers/)  
 
 ## TL;DR
 

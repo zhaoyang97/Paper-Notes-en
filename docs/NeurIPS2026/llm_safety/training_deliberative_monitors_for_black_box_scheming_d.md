@@ -14,12 +14,16 @@ date: 2026-10-30
 content_hash: 58e1c6b39a47d2f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Deliberative Monitors for Black-Box Scheming Detection
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.29601](https://arxiv.org/abs/2605.29601)  
 **Area**: Safety  
 **Keywords**: black-box monitoring, scheming and sabotage detection, deliberative alignment, open-weight distillation, AI control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d/](https://en.papernotes.org/NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d/)  
 
 ## TL;DR
 

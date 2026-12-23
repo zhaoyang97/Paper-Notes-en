@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ec0c6784bad9f58d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/detect_anything_via_next_point_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/detect_anything_via_next_point_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detect Anything via Next Point Prediction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ec0c6784bad9f58d
 **Code**: https://github.com/IDEA-Research/Rex-Omni  
 **Area**: Object Detection / Multimodal VLM  
 **Keywords**: Open-vocabulary detection, MLLM detection, quantized coordinate tokens, GRPO reinforcement learning, unified visual perception  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/detect_anything_via_next_point_prediction/](https://en.papernotes.org/CVPR2026/object_detection/detect_anything_via_next_point_prediction/)  
 
 ## TL;DR
 Object detection is reformulated as "generating quantized coordinate token sequences with an MLLM." By combining three components—learnable coordinate tokens, a self-built data engine generating 22 million annotations, and SFT followed by GRPO reinforcement training to rectify behavior—the authors develop Rex-Omni, a 3B model. It surpasses regression-based detectors like DINO and Grounding DINO in zero-shot performance on benchmarks such as COCO, while simultaneously handling eight task categories including referring, pointing, GUI localization, and OCR.

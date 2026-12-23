@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49fe0fea0a553600
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Policy Transfer for Safety-Aware End-to-End Driving with Deep Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html)  
 **Code**: https://github.com/szu-ai/safe-driving-drl/  
 **Area**: Autonomous Driving  
-**Keywords**: End-to-end driving, Deep reinforcement learning, Uncertainty modeling, Policy transfer, Safety control
+**Keywords**: End-to-end driving, Deep reinforcement learning, Uncertainty modeling, Policy transfer, Safety control  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/](https://en.papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/)  
 
 ## TL;DR
 This paper proposes an end-to-end (E2E) driving deep reinforcement learning (DRL) framework organized around a "reliability interface at the control layer." A single normalized uncertainty signal $\bar{\sigma}$ simultaneously drives ego-centric relational attention, gated policy entropy, and regularizes cross-domain transfer alignment. Experiments in CARLA under adverse weather and cross-city closed-loop tests demonstrate significant improvements in success rate, reduced violation rates, and better lane keeping compared to strong baselines.

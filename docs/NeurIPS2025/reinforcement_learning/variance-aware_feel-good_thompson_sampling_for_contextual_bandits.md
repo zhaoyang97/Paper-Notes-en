@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a01f8218203aab6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/variance-aware_feel-good_thompson_sampling_for_contextual_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/variance-aware_feel-good_thompson_sampling_for_contextual_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variance-Aware Feel-Good Thompson Sampling for Contextual Bandits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02123](https://arxiv.org/abs/2511.02123)  
 **Code**: Not available  
 **Area**: Reinforcement Learning
-**Keywords**: contextual bandits, Thompson sampling, variance-aware, feel-good exploration, regret bounds
+**Keywords**: contextual bandits, Thompson sampling, variance-aware, feel-good exploration, regret bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/variance-aware_feel-good_thompson_sampling_for_contextual_bandits/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/variance-aware_feel-good_thompson_sampling_for_contextual_bandits/)  
 
 ## TL;DR
 

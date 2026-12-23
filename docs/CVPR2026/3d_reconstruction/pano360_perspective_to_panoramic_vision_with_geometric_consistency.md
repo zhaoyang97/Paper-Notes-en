@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 249cf8a4cb762cf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pano360: Perspective to Panoramic Vision with Geometric Consistency
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.12013](https://arxiv.org/abs/2603.12013)  
 **Code**: [KiMomota/Pano360](https://github.com/KiMomota/Pano360)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: panorama stitching, 3D geometric consistency, transformer, multi-view alignment, seam detection
+**Keywords**: panorama stitching, 3D geometric consistency, transformer, multi-view alignment, seam detection  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/](https://en.papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27f2ea5fb6ce9c8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Radio-Frequency Radiance Fields for Spatial Spectrum Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Generalizable_Radio-Frequency_Radiance_Fields_for_Spatial_Spectrum_Synthesis_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the paper)  
 **Area**: Time Series  
-**Keywords**: Radio-Frequency Radiance Fields, Spatial Spectrum Synthesis, Spectrum Interpolation Theorem, Geometry-aware Transformer, Neural Ray Tracing
+**Keywords**: Radio-Frequency Radiance Fields, Spatial Spectrum Synthesis, Spectrum Interpolation Theorem, Geometry-aware Transformer, Neural Ray Tracing  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/](https://en.papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/)  
 
 ## TL;DR
 GRaF transfers the NeRF concept to the RF domain. By introducing a theorem stating that "the spatial spectrum of a target transmitter can be approximated by interpolating the spectra of neighboring transmitters," it transforms the "per-scene retraining" NeRF into a generalizable latent RF radiance field. Leveraging a geometry-aware Transformer to encode neighbor spectra and complex-valued neural ray tracing to reconstruct the spatial spectrum, GRaF outperforms NeRF2 in both single-scene and unseen-scene settings.

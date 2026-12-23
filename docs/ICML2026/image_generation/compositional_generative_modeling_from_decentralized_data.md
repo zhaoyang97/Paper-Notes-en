@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85e8f60c8f4ad295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/compositional_generative_modeling_from_decentralized_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/compositional_generative_modeling_from_decentralized_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Generative Modeling from Decentralized Data
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.10153](https://arxiv.org/abs/2606.10153)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Models / Flow Matching / Federated Learning  
-**Keywords**: Compositional Generalization, Decentralized Generation, Flow Matching, Conditional Independence, Knowledge Distillation
+**Keywords**: Compositional Generalization, Decentralized Generation, Flow Matching, Conditional Independence, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/compositional_generative_modeling_from_decentralized_data/](https://en.papernotes.org/ICML2026/image_generation/compositional_generative_modeling_from_decentralized_data/)  
 
 ## TL;DR
 When generative factors are partitioned across multiple clients that do not share raw data, this paper proposes **DCFM (Decentralized Compositional Flow Matching)** to enforce global conditional independence constraints on attributes. This allows the model to generate attribute combinations never observed by any single client, significantly outperforming federated learning and mixture-of-experts baselines across conditional image generation, robotic spatial planning, and chest X-ray disease co-occurrence tasks.

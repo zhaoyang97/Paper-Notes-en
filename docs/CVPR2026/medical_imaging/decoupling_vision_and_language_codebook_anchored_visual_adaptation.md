@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 461ed27eda7af571
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/decoupling_vision_and_language_codebook_anchored_visual_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/decoupling_vision_and_language_codebook_anchored_visual_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Vision and Language: Codebook Anchored Visual Adaptation
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.19449](https://arxiv.org/abs/2602.19449)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging / Vision-Language Models  
-**Keywords**: Discrete visual tokens, codebook, vision encoder adaptation, domain transfer, token pruning, LVLM
+**Keywords**: Discrete visual tokens, codebook, vision encoder adaptation, domain transfer, token pruning, LVLM  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/decoupling_vision_and_language_codebook_anchored_visual_adaptation/](https://en.papernotes.org/CVPR2026/medical_imaging/decoupling_vision_and_language_codebook_anchored_visual_adaptation/)  
 
 ## TL;DR
 

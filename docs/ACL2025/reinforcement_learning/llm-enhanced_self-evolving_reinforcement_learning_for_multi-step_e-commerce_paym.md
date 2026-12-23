@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cb175567209df7ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection
 
 **Conference**: ACL 2025  
 **arXiv**: [2509.18719](https://arxiv.org/abs/2509.18719)  
 **Code**: None  
 **Area**: Reinforcement Learning / LLM Application  
-**Keywords**: Fraud Detection, Reinforcement Learning, LLM Reward Function Design, Evolutionary Algorithm, E-Commerce Payment
+**Keywords**: Fraud Detection, Reinforcement Learning, LLM Reward Function Design, Evolutionary Algorithm, E-Commerce Payment  
+**Web**: [https://en.papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/](https://en.papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/)  
 
 ## TL;DR
 Formulates e-commerce payment fraud detection as a multi-step MDP and utilizes LLMs (Mixtral/LLaMA/Gemma) to automatically generate and optimize RL reward functions through an evolutionary algorithm, significantly improving dollar-wise precision on real eBay transaction data compared to human-designed rewards and traditional SL baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6d9110e813a49b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/foresightkv_optimizing_kv_cache_eviction_for_reasoning_models_by_learning_long-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/foresightkv_optimizing_kv_cache_eviction_for_reasoning_models_by_learning_long-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForesightKV: Optimizing KV Cache Eviction for Reasoning Models by Learning Long-Term Contribution
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03203](https://arxiv.org/abs/2602.03203)  
 **Code**: https://github.com/RUCAIBox/ForesightKV  
 **Area**: LLM Efficiency / KV Cache Compression / Long-term Reasoning  
-**Keywords**: KV cache eviction, reasoning models, Golden Eviction, GRPO, long-term contribution prediction
+**Keywords**: KV cache eviction, reasoning models, Golden Eviction, GRPO, long-term contribution prediction  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/foresightkv_optimizing_kv_cache_eviction_for_reasoning_models_by_learning_long-t/](https://en.papernotes.org/ICML2026/llm_reasoning/foresightkv_optimizing_kv_cache_eviction_for_reasoning_models_by_learning_long-t/)  
 
 ## TL;DR
 ForesightKV trains a lightweight scoring model to dynamically evict KV pairs based on "future attention contribution." It utilizes a "Golden Eviction" algorithm to distill optimal eviction sequences from complete traces as supervision signals, followed by GRPO reinforcement learning fine-tuning with a reward based on the "sum of squared loss increments of low-entropy tokens." On AIME2024/2025, it outperforms SnapKV/H2O/R-KV with half the KV budget; a 4K budget preserves 99% of the original model performance.

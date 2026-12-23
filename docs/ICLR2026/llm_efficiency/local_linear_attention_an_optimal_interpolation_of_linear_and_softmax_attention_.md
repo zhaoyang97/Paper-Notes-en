@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8aabdbff3827d073
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Linear Attention: An Optimal Interpolation of Linear and Softmax Attention for Test-Time Regression
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8aabdbff3827d073
 **Code**: TBD  
 **Area**: Efficient Attention / Sequence Modeling Architectures  
 **Keywords**: Local Linear Attention, Test-Time Regression, Non-parametric Statistics, Bias-Variance Tradeoff, FlashLLA, Associative Memory  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/](https://en.papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/)  
 
 ## TL;DR
 Viewing attention as a "test-time regression solver," the authors upgrade Softmax attention using **local linear regression** from statistics to derive Local Linear Attention (LLA). LLA combines the asymptotic convergence of linear attention with the strength of Softmax. Additionally, a hardware-efficient FlashLLA tiling algorithm is designed to reduce the memory complexity of a naive implementation from quadratic back to linear.

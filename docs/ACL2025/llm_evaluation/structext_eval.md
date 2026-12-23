@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1178725e8f0ebe16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/structext_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/structext_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # StrucText-Eval: Evaluating LLM's Reasoning on Structure-Rich Text
 
 **Conference**: ACL 2025 (Long Paper)  
@@ -22,6 +25,7 @@ content_hash: 1178725e8f0ebe16
 **Code**: [MikeGu721/StrucText-Eval](https://github.com/MikeGu721/StrucText-Eval)  
 **Area**: LLM Evaluation  
 **Keywords**: Structured Text Reasoning, Automated Benchmark Generation, Complexity-Controlled Evaluation, Semantic-Free Evaluation, LLM Capability Boundary  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/structext_eval/](https://en.papernotes.org/ACL2025/llm_evaluation/structext_eval/)  
 
 ## TL;DR
 This paper proposes StrucText-Eval, which automatically generates semantic-free structured text samples covering 8 structured languages and 29 tasks with a total of 5,800 samples. By adjusting difficulty through controllable nesting depth and width, it reveals that the strongest open-source LLM achieves only 45.8% accuracy on the hard set compared to 92.6% for humans, systematically exposing serious shortcomings of LLMs in pure structural reasoning.

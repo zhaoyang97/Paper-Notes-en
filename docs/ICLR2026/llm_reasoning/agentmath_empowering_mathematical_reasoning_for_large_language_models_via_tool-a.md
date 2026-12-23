@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 866cf15137e94890
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/agentmath_empowering_mathematical_reasoning_for_large_language_models_via_tool-a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/agentmath_empowering_mathematical_reasoning_for_large_language_models_via_tool-a/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentMath: Empowering Mathematical Reasoning for Large Language Models via Tool-Augmented Agent
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.20745](https://arxiv.org/abs/2512.20745)  
 **Code**: N/A  
 **Area**: LLM Reasoning  
-**Keywords**: Mathematical Reasoning, Tool Augmentation, Reinforcement Learning, Code Interpreter, Agent Framework
+**Keywords**: Mathematical Reasoning, Tool Augmentation, Reinforcement Learning, Code Interpreter, Agent Framework  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/agentmath_empowering_mathematical_reasoning_for_large_language_models_via_tool-a/](https://en.papernotes.org/ICLR2026/llm_reasoning/agentmath_empowering_mathematical_reasoning_for_large_language_models_via_tool-a/)  
 
 ## TL;DR
 AgentMath proposes a tool-augmented agent framework that seamlessly integrates LLM reasoning with the computational precision of a code interpreter through automated data synthesis, multi-turn interactive reinforcement learning (RL), and an efficient asynchronous training system. It achieves SOTA performance on AIME24/25 and HMMT25 at the 30B-A3B scale (90.6%/86.4%/73.8%), surpassing o3-mini and Claude-Opus-4.0-Thinking.

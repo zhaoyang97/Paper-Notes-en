@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 691331543551b3db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaRa: Efficient Large-Baseline Radiance Fields
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.04699](https://arxiv.org/abs/2407.04699)  
 **Code**: [https://apchenstu.github.io/LaRa/](https://apchenstu.github.io/LaRa/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Large-baseline reconstruction, feed-forward radiance fields, Gaussian volume, group attention, 2D Gaussian Splatting
+**Keywords**: Large-baseline reconstruction, feed-forward radiance fields, Gaussian volume, group attention, 2D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/](https://en.papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/)  
 
 ## TL;DR
 

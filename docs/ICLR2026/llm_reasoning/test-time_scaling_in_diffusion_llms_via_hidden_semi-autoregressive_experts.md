@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0b699b61ed7f526
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Scaling in Diffusion LLMs via Hidden Semi-Autoregressive Experts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L5y7in91vd](https://openreview.net/forum?id=L5y7in91vd)  
 **Code**: [https://github.com/junos-ai-org/Test-Time-Scaling](https://github.com/junos-ai-org/Test-Time-Scaling)  
 **Area**: LLM Inference / Diffusion Models  
-**Keywords**: Diffusion Language Models, Test-Time Scaling, Semi-autoregressive Decoding, Hidden Mixture-of-Experts, Majority Voting
+**Keywords**: Diffusion Language Models, Test-Time Scaling, Semi-autoregressive Decoding, Hidden Mixture-of-Experts, Majority Voting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/](https://en.papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/)  
 
 ## TL;DR
 This paper discovers that Diffusion Language Models (dLLMs) implicitly learn a set of "semi-autoregressive experts" during training, where different block decoding orders activate different experts. Based on this, it proposes HEX, a training-free inference method that runs multiple generation paths via various block schedules and applies majority voting. It improves GSM8K accuracy from 24.72% to 88.10%, even outperforming models fine-tuned with GRPO reinforcement learning.

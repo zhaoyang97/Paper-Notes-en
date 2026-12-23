@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a9504b6ac0b919a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/) for clean math rendering, diagrams, and cross-venue search.
+
 # ILLUME: Illuminating Your LLMs to See, Draw, and Self-Enhance
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.06673](https://arxiv.org/abs/2412.06673)  
 **Code**: Not publicly available  
 **Area**: Image Generation
-**Keywords**: Unified multimodal model, visual understanding and generation, semantic visual tokenizer, self-enhancement alignment, next-token prediction
+**Keywords**: Unified multimodal model, visual understanding and generation, semantic visual tokenizer, self-enhancement alignment, next-token prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/](https://en.papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/)  
 
 ## TL;DR
 

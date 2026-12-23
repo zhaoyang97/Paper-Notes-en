@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b870c6e8e0afb1fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow-NeRF: Joint Learning of Geometry, Poses, and Dense Flow within Unified Neural Representations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10464](https://arxiv.org/abs/2503.10464)  
 **Code**: [https://zhengxunzhi.github.io/flownerf/](https://zhengxunzhi.github.io/flownerf/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural Radiance Fields, Pose-free NeRF, Optical Flow, Joint Optimization, Novel View Flow
+**Keywords**: Neural Radiance Fields, Pose-free NeRF, Optical Flow, Joint Optimization, Novel View Flow  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/](https://en.papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/)  
 
 ## TL;DR
 This paper proposes Flow-NeRF, which is the first to integrate scene geometry, camera poses, and dense optical flow as a unified joint optimization target within a pose-free NeRF framework. Through shared point sampling, a pose-conditioned bijective mapping, and a feature message passing mechanism, it significantly outperforms prior methods in novel view synthesis and depth estimation, while defining and achieving novel view optical flow estimation for the first time.

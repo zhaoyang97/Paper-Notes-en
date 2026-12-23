@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1922a2c0906ea34c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/searching_for_synergy_in_shared_workspace_human-ai_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/searching_for_synergy_in_shared_workspace_human-ai_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Searching for Synergy in Shared Workspace Human-AI Collaboration
 
 **Conference**: ICML 2026 (Workshop on Human-AI Co-Creativity)  
 **arXiv**: [2606.18413](https://arxiv.org/abs/2606.18413)  
 **Code**: The paper states it is released alongside the reference workflow graph (see original Appendix B)  
 **Area**: LLM Agent  
-**Keywords**: Human-AI Collaboration, Shared Workspace, Process Loss, Group Memory, Human-in-the-loop Gating
+**Keywords**: Human-AI Collaboration, Shared Workspace, Process Loss, Group Memory, Human-in-the-loop Gating  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/searching_for_synergy_in_shared_workspace_human-ai_collaboration/](https://en.papernotes.org/ICML2026/llm_agent/searching_for_synergy_in_shared_workspace_human-ai_collaboration/)  
 
 ## TL;DR
 This paper identifies a counter-intuitive phenomenon in shared-workspace human-AI collaboration environments: **adding (simulated) human collaborators with relevant expertise can actually degrade performance**. The root cause is identified as "process loss" resulting from a lack of coordination structure. By borrowing two mechanisms from group psychology—Shared Group Memory and Simulated HITL Approval Gating—as scaffolds, the authors restore the average score of a three-agent team from 0.63 to 0.76.

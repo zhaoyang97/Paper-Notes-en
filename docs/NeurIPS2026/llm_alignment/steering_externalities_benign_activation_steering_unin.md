@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2602048960000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.04896](https://arxiv.org/abs/2602.04896)  
 **Code**: [https://anonymous.4open.science/r/SteeringExternality](https://anonymous.4open.science/r/SteeringExternality)  
 **Area**: LLM Alignment  
-**Keywords**: Activation Steering, Jailbreak Attacks, Steering Externalities, Shallow Safety Alignment, Autoregressive Inertia
+**Keywords**: Activation Steering, Jailbreak Attacks, Steering Externalities, Shallow Safety Alignment, Autoregressive Inertia  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/](https://en.papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/)  
 
 ## TL;DR
 Reveals that benign, utility-driven activation steering applied by model developers (e.g., enforcing compliance or JSON formatting) introduces severe "steering externalities" by shifting harmful representations into benign manifolds and bypassing the early refusal gate, elevating black-box jailbreak success rates to over 90%.

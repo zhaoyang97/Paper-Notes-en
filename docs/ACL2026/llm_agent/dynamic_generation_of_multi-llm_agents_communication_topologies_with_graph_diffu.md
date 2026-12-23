@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec6043ee604e7b51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Generation of Multi-LLM Agents Communication Topologies with Graph Diffusion Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.07799](https://arxiv.org/abs/2510.07799)  
 **Code**: code is available  
 **Area**: LLM Agent / Multi-agent Collaboration  
-**Keywords**: Multi-agent systems, Communication topology, Graph diffusion, Zero-order optimization, Proxy reward model
+**Keywords**: Multi-agent systems, Communication topology, Graph diffusion, Zero-order optimization, Proxy reward model  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/](https://en.papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/)  
 
 ## TL;DR
 This paper proposes Guided Topology Diffusion (GTD), which models the communication topology generation of multi-LLM agents as a conditional graph diffusion process. It utilizes a proxy reward model to perform zero-order guidance at each denoising step, thereby generating task-adaptive collaboration networks that are sparser, more token-efficient, and more robust.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6d67dcac781975ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/on_temperature_scaling_and_conformal_prediction_of_deep_classifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/on_temperature_scaling_and_conformal_prediction_of_deep_classifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Temperature Scaling and Conformal Prediction of Deep Classifiers
 
 **Conference**: ICML2025  
 **arXiv**: [2402.05806](https://arxiv.org/abs/2402.05806)  
 **Code**: Not provided  
 **Area**: LLM Evaluation  
-**Keywords**: Temperature Scaling, Conformal Prediction, Uncertainty Quantification, Calibration, Prediction Set Size, Conditional Coverage
+**Keywords**: Temperature Scaling, Conformal Prediction, Uncertainty Quantification, Calibration, Prediction Set Size, Conditional Coverage  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/on_temperature_scaling_and_conformal_prediction_of_deep_classifiers/](https://en.papernotes.org/ICML2025/optimization/on_temperature_scaling_and_conformal_prediction_of_deep_classifiers/)  
 
 ## TL;DR
 This paper presents the first systematic study on the impact of Temperature Scaling (TS) calibration on Conformal Prediction (CP) methods, revealing the counter-intuitive phenomenon where TS improves class-conditional coverage of APS/RAPS-like methods at the expense of increasing the prediction set size. It establishes a complete non-monotonic theoretical explanation and proposes practical guidelines.

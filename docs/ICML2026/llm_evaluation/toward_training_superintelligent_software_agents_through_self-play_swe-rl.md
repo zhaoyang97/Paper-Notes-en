@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27ea559f9b41eb1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Training Superintelligent Software Agents through Self-Play SWE-RL
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.18552](https://arxiv.org/abs/2512.18552)  
 **Code**: None  
 **Area**: LLM Agent / Software Engineering Agent / RL  
-**Keywords**: Self-play, SWE-RL, Bug Injection, Consistency Check, Curriculum Evolution
+**Keywords**: Self-play, SWE-RL, Bug Injection, Consistency Check, Curriculum Evolution  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/](https://en.papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/)  
 
 ## TL;DR
 This paper proposes Self-play SWE-RL (SSR), where a single LLM acts as both a "bug-creating proposer" and a "bug-fixing solver" within sandboxed code repositories. Using only Docker images as input and employing consistency checks and solve-rates as rewards for joint RL, SSR achieves self-improvements of +10.4 and +7.8 points on SWE-bench Verified and SWE-Bench Pro, respectively, consistently outperforming "human-data" baselines that rely on human-annotated issues and test suites.

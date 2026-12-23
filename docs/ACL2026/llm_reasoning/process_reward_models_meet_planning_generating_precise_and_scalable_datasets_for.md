@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46c168d6ffe4a990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/process_reward_models_meet_planning_generating_precise_and_scalable_datasets_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/process_reward_models_meet_planning_generating_precise_and_scalable_datasets_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Process Reward Models Meet Planning: Generating Precise and Scalable Datasets for Step-Level Rewards
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17957](https://arxiv.org/abs/2604.17957)  
 **Code**: [https://github.com/Babelscape/prm-meets-planning/](https://github.com/Babelscape/prm-meets-planning/)  
 **Area**: LLM Reasoning  
-**Keywords**: Process Reward Models, PDDL, Planning Tasks, Step-level Rewards, Reasoning Evaluation
+**Keywords**: Process Reward Models, PDDL, Planning Tasks, Step-level Rewards, Reasoning Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/process_reward_models_meet_planning_generating_precise_and_scalable_datasets_for/](https://en.papernotes.org/ACL2026/llm_reasoning/process_reward_models_meet_planning_generating_precise_and_scalable_datasets_for/)  
 
 ## TL;DR
 This paper proposes utilizing Planning Domain Definition Language (PDDL) to automatically generate large-scale, high-precision step-level reward datasets for training Process Reward Models (PRM), achieving significant improvements across both mathematical and non-mathematical reasoning benchmarks.

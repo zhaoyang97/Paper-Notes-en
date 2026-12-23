@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 05c0bcd6b5c5f891
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/curiosity_driven_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/curiosity_driven_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curiosity-Driven Reinforcement Learning from Human Feedback
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.11463](https://arxiv.org/abs/2501.11463)  
 **Code**: [github](https://github.com/ernie-research/CD-RLHF)  
 **Area**: LLM Alignment / RLHF  
-**Keywords**: curiosity-driven, RLHF, diversity, intrinsic reward, exploration, ICM
+**Keywords**: curiosity-driven, RLHF, diversity, intrinsic reward, exploration, ICM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/curiosity_driven_rlhf/](https://en.papernotes.org/ACL2025/llm_alignment/curiosity_driven_rlhf/)  
 
 ## TL;DR
 

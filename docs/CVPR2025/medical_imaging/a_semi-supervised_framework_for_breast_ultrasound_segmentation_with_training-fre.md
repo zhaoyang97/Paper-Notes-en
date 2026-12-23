@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41073082a80ab989
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/a_semi-supervised_framework_for_breast_ultrasound_segmentation_with_training-fre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/a_semi-supervised_framework_for_breast_ultrasound_segmentation_with_training-fre/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Semi-Supervised Framework for Breast Ultrasound Segmentation with Training-Free Pseudo-Label Generation and Label Refinement
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.06167](https://arxiv.org/abs/2603.06167)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: semi-supervised learning, breast ultrasound segmentation, pseudo label, vision-language model, contrastive learning
+**Keywords**: semi-supervised learning, breast ultrasound segmentation, pseudo label, vision-language model, contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/a_semi-supervised_framework_for_breast_ultrasound_segmentation_with_training-fre/](https://en.papernotes.org/CVPR2025/medical_imaging/a_semi-supervised_framework_for_breast_ultrasound_segmentation_with_training-fre/)  
 
 ## TL;DR
 

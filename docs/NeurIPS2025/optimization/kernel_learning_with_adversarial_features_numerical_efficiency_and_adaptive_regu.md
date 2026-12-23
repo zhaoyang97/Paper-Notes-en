@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36668874dc0f014f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kernel Learning with Adversarial Features: Numerical Efficiency and Adaptive Regularization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20883](https://arxiv.org/abs/2510.20883)  
 **Code**: [antonior92/adversarial_training_kernel](https://github.com/antonior92/adversarial_training_kernel)  
 **Area**: Optimization
-**Keywords**: adversarial training, kernel methods, RKHS, adaptive regularization, multiple kernel learning
+**Keywords**: adversarial training, kernel methods, RKHS, adaptive regularization, multiple kernel learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/](https://en.papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/)  
 
 ## TL;DR
 This paper proposes a new paradigm that relocates adversarial perturbations from the input space to the feature space within reproducing kernel Hilbert spaces (RKHS), enabling exact closed-form solutions to the inner maximization problem. The outer minimization is solved efficiently via iterative reweighted kernel ridge regression, and the resulting adaptive regularization matches cross-validation performance without any hyperparameter tuning.

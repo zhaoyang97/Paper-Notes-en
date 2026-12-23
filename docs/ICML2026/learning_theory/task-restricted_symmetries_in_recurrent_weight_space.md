@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a757bcbe1c9f4308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Restricted Symmetries in Recurrent Weight Space
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: a757bcbe1c9f4308
 **Code**: Not disclosed  
 **Area**: Learning Theory / RNN Weight Space Analysis  
 **Keywords**: Weight space symmetry, Recurrent networks, Schur decomposition, Non-normality, Mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/](https://en.papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/)  
 
 ## TL;DR
 The paper uses "ordered real Schur coordinates" to decompose the recurrent matrix of a trained single-layer tanh RNN into spectral blocks and non-normal coupling blocks. Through structured ablation by zeroing out blocks, it reveals that certain non-normal couplings can be removed with almost no impact on task behavior (approximate functional invariance), while others are task-critical directions. This profile of "removable/non-removable" components varies across tasks and training solutions, rather than being a universal symmetry of the recurrent weight space.

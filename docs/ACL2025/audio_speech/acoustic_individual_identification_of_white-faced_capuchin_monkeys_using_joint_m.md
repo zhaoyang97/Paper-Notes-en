@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e21dde32f6e2d3c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/acoustic_individual_identification_of_white-faced_capuchin_monkeys_using_joint_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/acoustic_individual_identification_of_white-faced_capuchin_monkeys_using_joint_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Acoustic Individual Identification of White-Faced Capuchin Monkeys Using Joint Multi-Species Embeddings
 
 **Conference**: ACL 2025 (Short Paper)  
 **Code**: None  
 **Area**: Speech & Audio  
-**Keywords**: Animal Individual Identification, Cross-Species Transfer Learning, Acoustic Embeddings, Multi-Species Representations, White-Faced Capuchin Monkeys
+**Keywords**: Animal Individual Identification, Cross-Species Transfer Learning, Acoustic Embeddings, Multi-Species Representations, White-Faced Capuchin Monkeys  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/acoustic_individual_identification_of_white-faced_capuchin_monkeys_using_joint_m/](https://en.papernotes.org/ACL2025/audio_speech/acoustic_individual_identification_of_white-faced_capuchin_monkeys_using_joint_m/)  
 
 ## TL;DR
 

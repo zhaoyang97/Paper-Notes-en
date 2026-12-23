@@ -19,13 +19,17 @@ date: 2026-05-08
 content_hash: 6920a71960f2163d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/fin3r_fine-tuning_feed-forward_3d_reconstruction_models_via_monocular_knowledge_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/fin3r_fine-tuning_feed-forward_3d_reconstruction_models_via_monocular_knowledge_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fin3R: Fine-tuning Feed-forward 3D Reconstruction Models via Monocular Knowledge Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.22429](https://arxiv.org/abs/2511.22429)  
 **Code**: [visual-ai/fin3r](https://github.com/visual-ai/fin3r)  
 **Area**: 3D Vision
-**Keywords**: 3D Reconstruction, Feed-forward Reconstruction, Knowledge Distillation, LoRA Fine-tuning, Monocular Depth Estimation, DUSt3R, MASt3R, CUT3R, VGGT
+**Keywords**: 3D Reconstruction, Feed-forward Reconstruction, Knowledge Distillation, LoRA Fine-tuning, Monocular Depth Estimation, DUSt3R, MASt3R, CUT3R, VGGT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/fin3r_fine-tuning_feed-forward_3d_reconstruction_models_via_monocular_knowledge_/](https://en.papernotes.org/NeurIPS2025/model_compression/fin3r_fine-tuning_feed-forward_3d_reconstruction_models_via_monocular_knowledge_/)  
 
 ## TL;DR
 

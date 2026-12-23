@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: af6259c2f4a1b974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/transferring_textual_preferences_to_vision-language_understanding_through_model_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/transferring_textual_preferences_to_vision-language_understanding_through_model_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferring Textual Preferences to Vision-Language Understanding through Model Merging
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: af6259c2f4a1b974
 **Code**: [GitHub](https://github.com/lca0503/MergeToVLRM)  
 **Area**: Multimodal VLM  
 **Keywords**: Model Merging, Vision-Language Reward Model, Preference Transfer, Training-Free, RLHF  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/transferring_textual_preferences_to_vision-language_understanding_through_model_/](https://en.papernotes.org/ACL2025/multimodal_vlm/transferring_textual_preferences_to_vision-language_understanding_through_model_/)  
 
 ## TL;DR
 

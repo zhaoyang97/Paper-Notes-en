@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e079d3116e94a4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Texture-GS: Disentangling the Geometry and Texture for 3D Gaussian Splatting Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.10050](https://arxiv.org/abs/2403.10050)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, texture mapping, geometry-appearance disentanglement, scene editing, real-time rendering
+**Keywords**: 3D Gaussian Splatting, texture mapping, geometry-appearance disentanglement, scene editing, real-time rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/](https://en.papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/)  
 
 ## TL;DR
 

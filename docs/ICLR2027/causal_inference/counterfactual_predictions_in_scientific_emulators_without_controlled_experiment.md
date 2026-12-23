@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: cd736a6b5e88c4a3
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Predictions in Scientific Emulators Without Controlled Experiments
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.02252](https://arxiv.org/abs/2610.02252)  
 **OpenReview**: [https://openreview.net/forum?id=4WswWFZt6y](https://openreview.net/forum?id=4WswWFZt6y)  
 **Area**: Causal Inference  
-**Keywords**: Counterfactual Prediction, Scientific Emulators, Causal Identification, Mechanism-Guided Fine-Tuning, Climate Emulation
+**Keywords**: Counterfactual Prediction, Scientific Emulators, Causal Identification, Mechanism-Guided Fine-Tuning, Climate Emulation  
+**Web**: [https://en.papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/](https://en.papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/)  
 
 ## TL;DR
 This paper introduces ReRoute, a framework that clamps a queried input variable in a pretrained scientific emulator to a fixed reference value, reintroduces its variation exclusively through a known first-level mechanistic pathway, and fine-tunes on the original factual data alone, reducing severe-shift climate counterfactual error by 18.2%–31.8% without controlled intervention experiments.

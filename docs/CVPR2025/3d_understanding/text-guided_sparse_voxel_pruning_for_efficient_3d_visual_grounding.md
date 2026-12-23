@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 746666382a402092
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/text-guided_sparse_voxel_pruning_for_efficient_3d_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/text-guided_sparse_voxel_pruning_for_efficient_3d_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-Guided Sparse Voxel Pruning for Efficient 3D Visual Grounding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.10392](https://arxiv.org/abs/2502.10392)  
 **Code**: [https://github.com/GWxuan/TSP3D](https://github.com/GWxuan/TSP3D)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Visual Grounding, Sparse Convolution, Text-Guided Pruning, Multimodal Fusion, Real-Time Inference
+**Keywords**: 3D Visual Grounding, Sparse Convolution, Text-Guided Pruning, Multimodal Fusion, Real-Time Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/text-guided_sparse_voxel_pruning_for_efficient_3d_visual_grounding/](https://en.papernotes.org/CVPR2025/3d_understanding/text-guided_sparse_voxel_pruning_for_efficient_3d_visual_grounding/)  
 
 ## TL;DR
 

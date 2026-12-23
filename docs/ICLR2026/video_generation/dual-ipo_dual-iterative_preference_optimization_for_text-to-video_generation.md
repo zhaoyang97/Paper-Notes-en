@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 58010f4c13523a94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-IPO: Dual-Iterative Preference Optimization for Text-to-Video Generation
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 58010f4c13523a94
 **Code**: [https://github.com/SAIS-FUXI/IPO](https://github.com/SAIS-FUXI/IPO)  
 **Area**: Diffusion Models / Video Generation  
 **Keywords**: Preference Optimization, Video Generation, Reward Model, DPO, Iterative Training  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/](https://en.papernotes.org/ICLR2026/video_generation/dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/)  
 
 ## TL;DR
 

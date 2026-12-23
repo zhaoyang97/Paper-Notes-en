@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72febf4fe1987a93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matrix3D: Large Photogrammetry Model All-in-One
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.07685](https://arxiv.org/abs/2502.07685)  
 **Code**: [https://nju-3dv.github.io/projects/matrix3d](https://nju-3dv.github.io/projects/matrix3d) (Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Photogrammetry, Multi-modal Diffusion, Pose Estimation, Depth Prediction, Novel View Synthesis
+**Keywords**: Photogrammetry, Multi-modal Diffusion, Pose Estimation, Depth Prediction, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/](https://en.papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/)  
 
 ## TL;DR
 Matrix3D proposes a unified photogrammetry model based on a multi-modal diffusion Transformer. Through a masked learning strategy, it simultaneously performs pose estimation, depth prediction, and novel view synthesis within a single model. It achieves a pose estimation rotation accuracy of 96.5% on CO3D, significantly outperforming all specialized methods.

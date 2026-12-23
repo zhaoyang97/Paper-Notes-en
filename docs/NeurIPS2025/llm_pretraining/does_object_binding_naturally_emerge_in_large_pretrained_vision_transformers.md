@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07137b432e443bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/does_object_binding_naturally_emerge_in_large_pretrained_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/does_object_binding_naturally_emerge_in_large_pretrained_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Object Binding Naturally Emerge in Large Pretrained Vision Transformers?
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.24709](https://arxiv.org/abs/2510.24709)  
 **Code**: [GitHub](https://github.com/liyihao0302/vit-object-binding)  
 **Area**: LLM Pretraining
-**Keywords**: Object Binding, Vision Transformer, IsSameObject, Self-Supervised Learning, Probing Analysis
+**Keywords**: Object Binding, Vision Transformer, IsSameObject, Self-Supervised Learning, Probing Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/does_object_binding_naturally_emerge_in_large_pretrained_vision_transformers/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/does_object_binding_naturally_emerge_in_large_pretrained_vision_transformers/)  
 
 ## TL;DR
 

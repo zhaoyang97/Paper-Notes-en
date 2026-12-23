@@ -14,13 +14,17 @@ content_hash: 16f1b1cafa9bbac7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Estimation of Transduced Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.27428](https://arxiv.org/abs/2608.27428)  
 **OpenReview**: [https://openreview.net/forum?id=NFRnhbCokv](https://openreview.net/forum?id=NFRnhbCokv)  
 **Area**: LLM (Other)  
-**Keywords**: Transduced Language Models, Unbiased Estimation, Sampling Without Replacement, Beam Summing, Sequential Monte Carlo
+**Keywords**: Transduced Language Models, Unbiased Estimation, Sampling Without Replacement, Beam Summing, Sequential Monte Carlo  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models/](https://en.papernotes.org/ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models/)  
 
 ## TL;DR
 This paper replaces deterministic threshold pruning in transduced language model (TLM) beam summing with adaptive-budget sampling without replacement (SWOR) and Horvitz–Thompson reweighting, proving unbiasedness and almost-sure halting while improving the compute–variance frontier on WikiText-2 text and accelerating DNA-to-amino-acid transduction by orders of magnitude.

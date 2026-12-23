@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 837cfe574e1b0240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety Subspaces are Not Linearly Distinct: A Fine-Tuning Case Study
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.14185](https://arxiv.org/abs/2505.14185)  
 **Code**: [GitHub](https://github.com/CERT-Lab/safety-subspaces)  
 **Area**: LLM Safety / Alignment  
-**Keywords**: Safety alignment, subspace, fine-tuning attacks, linear separability, weight space
+**Keywords**: Safety alignment, subspace, fine-tuning attacks, linear separability, weight space  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/](https://en.papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/)  
 
 ## TL;DR
 

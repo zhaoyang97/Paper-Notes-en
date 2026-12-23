@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49e7accdbba7c46e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/fixed_anchors_are_not_enough_dynamic_retrieval_and_persistent_homology_for_datas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/fixed_anchors_are_not_enough_dynamic_retrieval_and_persistent_homology_for_datas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fixed Anchors Are Not Enough: Dynamic Retrieval and Persistent Homology for Dataset Distillation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.24144](https://arxiv.org/abs/2602.24144)  
 **Code**: To be confirmed  
 **Area**: Dataset Distillation / Model Compression  
-**Keywords**: dataset distillation, residual matching, persistent homology, topology alignment, dynamic retrieval
+**Keywords**: dataset distillation, residual matching, persistent homology, topology alignment, dynamic retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/fixed_anchors_are_not_enough_dynamic_retrieval_and_persistent_homology_for_datas/](https://en.papernotes.org/CVPR2026/model_compression/fixed_anchors_are_not_enough_dynamic_retrieval_and_persistent_homology_for_datas/)  
 
 ## TL;DR
 RETA decouples two failure modes of residual matching in dataset distillation (fit-complexity gap and pull-to-anchor effect). It adaptively selects real patch anchors via Dynamic Retrieval Connection (DRC) and preserves intra-class diversity through Persistent Topology Alignment (PTA), achieving 64.3% on ImageNet-1K ResNet-18 IPC=50 (+3.1% vs. FADRM).

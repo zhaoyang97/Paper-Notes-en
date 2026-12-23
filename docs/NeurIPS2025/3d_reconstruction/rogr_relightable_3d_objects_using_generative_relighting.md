@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71775d897a248884
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/rogr_relightable_3d_objects_using_generative_relighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/rogr_relightable_3d_objects_using_generative_relighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROGR: Relightable 3D Objects using Generative Relighting
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.03163](https://arxiv.org/abs/2510.03163)  
 **Code**: Project Page available  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Relighting, Neural Radiance Field, Generative Relighting, Diffusion Model, Environment Lighting
+**Keywords**: Relighting, Neural Radiance Field, Generative Relighting, Diffusion Model, Environment Lighting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/rogr_relightable_3d_objects_using_generative_relighting/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/rogr_relightable_3d_objects_using_generative_relighting/)  
 
 ## TL;DR
 

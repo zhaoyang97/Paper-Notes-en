@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 93f1a2048cce1614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Flexible Forward Trajectories for Masked Molecular Diffusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 93f1a2048cce1614
 **Code**: [https://holymollyhao.github.io/MELD](https://holymollyhao.github.io/MELD)  
 **Area**: Computational Biology / Molecular Generation / Discrete Diffusion  
 **Keywords**: Masked Diffusion Models, Molecular Graph Generation, Learnable Noise Schedule, state-clashing, Element-wise Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/](https://en.papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/)  
 
 ## TL;DR
 This paper discovers that directly applying Masked Diffusion Models (MDM) to molecular graph generation leads to severe degradation due to "state-clashing," where different molecules collapse into the same intermediate state during forward noise addition. The authors propose MELD, which uses a learnable noise schedule network to assign unique masking rates to each atom/bond, effectively staggering forward trajectories. This achieves 100% chemical validity and SOTA distribution alignment on QM9 and ZINC250K.

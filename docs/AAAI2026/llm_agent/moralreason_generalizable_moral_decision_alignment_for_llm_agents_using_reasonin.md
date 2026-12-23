@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 307f4ccd9411246e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/moralreason_generalizable_moral_decision_alignment_for_llm_agents_using_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/moralreason_generalizable_moral_decision_alignment_for_llm_agents_using_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoralReason: Generalizable Moral Decision Alignment For LLM Agents Using Reasoning-Level Reinforcement Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12271](https://arxiv.org/abs/2511.12271)  
 **Code**: [Project Page](https://ryeii.github.io/MoralReason/) / [Dataset](https://huggingface.co/datasets/zankjhk/Moral-Reason-QA)  
 **Area**: LLM Agent / Alignment RLHF
-**Keywords**: Moral Alignment, GRPO, Reasoning-Level Reinforcement Learning, Out-of-Distribution Generalization, Ethical Frameworks
+**Keywords**: Moral Alignment, GRPO, Reasoning-Level Reinforcement Learning, Out-of-Distribution Generalization, Ethical Frameworks  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/moralreason_generalizable_moral_decision_alignment_for_llm_agents_using_reasonin/](https://en.papernotes.org/AAAI2026/llm_agent/moralreason_generalizable_moral_decision_alignment_for_llm_agents_using_reasonin/)  
 
 ## TL;DR
 This work employs Group Relative Policy Optimization (GRPO) to train LLMs at the reasoning level for ethical framework alignment, achieving out-of-distribution generalization on the Moral-Reason-QA dataset (680 high-ambiguity scenarios) with utilitarian alignment scores improving from 0.207 to 0.964.

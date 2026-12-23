@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3ac248ff1e18189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/tree_search_for_llm_agent_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/tree_search_for_llm_agent_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree Search for LLM Agent Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZpQwAFhU13](https://openreview.net/forum?id=ZpQwAFhU13)  
 **Code**: https://github.com/AMAP-ML/Tree-GRPO  
 **Area**: Agent / Reinforcement Learning  
-**Keywords**: Agent RL, Tree Search, Process Supervision, GRPO, Multi-turn Tool Use
+**Keywords**: Agent RL, Tree Search, Process Supervision, GRPO, Multi-turn Tool Use  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/tree_search_for_llm_agent_reinforcement_learning/](https://en.papernotes.org/ICLR2026/llm_agent/tree_search_for_llm_agent_reinforcement_learning/)  
 
 ## TL;DR
 The authors replace "independent chain sampling" in multi-turn agent RL with "agent-step tree search sampling." By sharing prefixes, approximately $1.5\times$ trajectories are sampled under a fixed token/tool-call budget. The tree branching structure implicitly converts sparse outcome rewards into step-level process supervision (theoretically equivalent to step-level DPO), consistently outperforming chain-based GRPO across 11 QA datasets.

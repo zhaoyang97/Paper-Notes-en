@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c74a75eaf4e26845
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/delta_rectified_flow_sampling_for_text-to-image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/delta_rectified_flow_sampling_for_text-to-image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Delta Rectified Flow Sampling for Text-to-Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Beaudouin_Delta_Rectified_Flow_Sampling_for_Text-to-Image_Editing_CVPR_2026_paper.html)  
 **Code**: https://github.com/Harvard-AI-and-Robotics-Lab/DeltaRectifiedFlowSampling  
 **Area**: Image Generation / Text-to-Image Editing / Rectified Flow  
-**Keywords**: Rectified Flow, Distillation Sampling, Text Editing, Inversion-Free, Energy Function
+**Keywords**: Rectified Flow, Distillation Sampling, Text Editing, Inversion-Free, Energy Function  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/delta_rectified_flow_sampling_for_text-to-image_editing/](https://en.papernotes.org/CVPR2026/image_generation/delta_rectified_flow_sampling_for_text-to-image_editing/)  
 
 ## TL;DR
 DRFS transfers the concept of "subtraction to cancel out mutual information" from DDS to the velocity field distillation sampling of Rectified Flow (RF). By introducing a time-decaying offset term that pulls the target latent back onto the correct trajectory, it resolves the over-smoothing issue of RFDS during editing without architectural modifications, inversion, or training. It achieves state-of-the-art editing fidelity and controllability on the PIE benchmark.

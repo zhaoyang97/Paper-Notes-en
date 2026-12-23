@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1d50fd1706b72b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/freecus_free_lunch_subject-driven_customization_in_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/freecus_free_lunch_subject-driven_customization_in_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeCus: Free Lunch Subject-driven Customization in Diffusion Transformers
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15249](https://arxiv.org/abs/2507.15249)  
 **Code**: [https://github.com/Monalissaa/FreeCus](https://github.com/Monalissaa/FreeCus)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Subject-driven customization, Diffusion Transformer, Training-free, Attention sharing, Zero-shot generation
+**Keywords**: Subject-driven customization, Diffusion Transformer, Training-free, Attention sharing, Zero-shot generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/freecus_free_lunch_subject-driven_customization_in_diffusion_transformers/](https://en.papernotes.org/ICCV2025/image_generation/freecus_free_lunch_subject-driven_customization_in_diffusion_transformers/)  
 
 ## TL;DR
 

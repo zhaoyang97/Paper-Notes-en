@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 484cfc0593c017d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/semi-supervised_regression_with_heteroscedastic_pseudo-labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/semi-supervised_regression_with_heteroscedastic_pseudo-labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Supervised Regression with Heteroscedastic Pseudo-Labels
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15266](https://arxiv.org/abs/2510.15266)  
 **Code**: [GitHub](https://github.com/sxq/Heteroscedastic-Pseudo-Labels)  
 **Area**: Semi-Supervised Learning / Regression
-**Keywords**: semi-supervised regression, pseudo-labels, heteroscedastic uncertainty, bilevel optimization, uncertainty estimation
+**Keywords**: semi-supervised regression, pseudo-labels, heteroscedastic uncertainty, bilevel optimization, uncertainty estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/semi-supervised_regression_with_heteroscedastic_pseudo-labels/](https://en.papernotes.org/NeurIPS2025/others/semi-supervised_regression_with_heteroscedastic_pseudo-labels/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a851212f56e8465b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/towards_effective_in-context_cross-domain_knowledge_transfer_via_domain-invarian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/towards_effective_in-context_cross-domain_knowledge_transfer_via_domain-invarian/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Effective In-context Cross-domain Knowledge Transfer via Domain-invariant-neurons-based Retrieval
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05383](https://arxiv.org/abs/2604.05383)  
 **Code**: [GitHub](https://github.com/Leon221220/DIN-Retrieval)  
 **Area**: LLM Reasoning  
-**Keywords**: Cross-domain knowledge transfer, domain-invariant neurons, in-context learning retrieval, reasoning structure alignment, math-logic reasoning
+**Keywords**: Cross-domain knowledge transfer, domain-invariant neurons, in-context learning retrieval, reasoning structure alignment, math-logic reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/towards_effective_in-context_cross-domain_knowledge_transfer_via_domain-invarian/](https://en.papernotes.org/ACL2026/llm_reasoning/towards_effective_in-context_cross-domain_knowledge_transfer_via_domain-invarian/)  
 
 ## TL;DR
 

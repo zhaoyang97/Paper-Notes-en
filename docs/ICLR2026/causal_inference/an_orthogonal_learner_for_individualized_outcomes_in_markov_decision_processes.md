@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 82ffa2e08c1c6ff0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.26429](https://arxiv.org/abs/2509.26429)  
 **Code**: [EmilJavurek/Orthogonal-Q-in-MDPs](https://github.com/EmilJavurek/Orthogonal-Q-in-MDPs)  
 **Area**: Causal Inference  
-**Keywords**: Q-function estimation, Double Robustness, Neyman Orthogonality, Causal Inference, Offline Policy Evaluation
+**Keywords**: Q-function estimation, Double Robustness, Neyman Orthogonality, Causal Inference, Offline Policy Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/](https://en.papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/)  
 
 ## TL;DR
 

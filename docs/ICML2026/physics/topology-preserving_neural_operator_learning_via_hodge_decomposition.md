@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b32d60f99bb6c8eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology-Preserving Neural Operator Learning via Hodge Decomposition
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13834](https://arxiv.org/abs/2605.13834)  
 **Code**: https://github.com/ContinuumCoder/Hodge-Spectral-Duality (Available)  
 **Area**: 3D Vision / Neural Operators / Manifold PDEs  
-**Keywords**: Hodge decomposition, Neural operators, Discrete exterior calculus, Manifold PDEs, Spectral methods
+**Keywords**: Hodge decomposition, Neural operators, Discrete exterior calculus, Manifold PDEs, Spectral methods  
+**Web**: [https://en.papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/](https://en.papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/)  
 
 ## TL;DR
 This paper proposes the Hodge Spectral Duality (HSD) neural operator, which decomposes the solution operator of manifold PDEs according to Hodge orthogonal decomposition into a dual-branch structure: a "low-frequency topological component (spectral basis) + high-frequency geometric component (FNO auxiliary grid)." These are coupled via a commutator correction term, achieving both high precision and conservation law fidelity on complex meshes.

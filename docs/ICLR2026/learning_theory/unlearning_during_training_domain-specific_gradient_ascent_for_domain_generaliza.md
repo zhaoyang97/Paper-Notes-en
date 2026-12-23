@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2bc178f2686efcf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlearning During Training: Domain-Specific Gradient Ascent for Domain Generalization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9ufS5Jl0O0](https://openreview.net/forum?id=9ufS5Jl0O0)  
 **Area**: Domain Generalization / Generalization Theory / Machine Unlearning  
-**Keywords**: Domain Generalization, Machine Unlearning, Influence Function, Domain-Specific Channels, Gradient Ascent
+**Keywords**: Domain Generalization, Machine Unlearning, Influence Function, Domain-Specific Channels, Gradient Ascent  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/](https://en.papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/)  
 
 ## TL;DR
 This paper proposes Identify and Unlearn (IU): a model-agnostic "in-training unlearning" module. After each epoch, influence functions are used to identify training samples that "increase model complexity while contributing little to generalization," and Inter-Domain Variance (IDV) is employed to precisely locate channels capturing domain-specific features. Domain-Specific Gradient Ascent (DSGA) is then performed on these channels using the identified samples to erase domain-specific dependencies while preserving domain-invariant features, achieving an average gain of up to 3.0% across 7 benchmarks and 15+ DG baselines.

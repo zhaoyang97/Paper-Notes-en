@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2912ecb1851ffc07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Linear Mode Connectivity for Transformers
 
 **Conference**: NeurIPS 2025 Oral  
@@ -22,7 +25,8 @@ content_hash: 2912ecb1851ffc07
 **Code**: Available (link provided in the paper)  
 **Area**: Model Merging / Transformer Theory
 **Keywords**: linear mode connectivity, model merging, permutation symmetry, orthogonal symmetry, ViT, GPT-2
-**Authors**: Alexander Theus, Alessandro Cabodi, Sotiris Anagnostidis, Antonio Orvieto, Sidak Pal Singh, Valentina Boeva (ETH Zürich, MPI, et al.)
+**Authors**: Alexander Theus, Alessandro Cabodi, Sotiris Anagnostidis, Antonio Orvieto, Sidak Pal Singh, Valentina Boeva (ETH Zürich, MPI, et al.)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/](https://en.papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/)  
 
 ## TL;DR
 

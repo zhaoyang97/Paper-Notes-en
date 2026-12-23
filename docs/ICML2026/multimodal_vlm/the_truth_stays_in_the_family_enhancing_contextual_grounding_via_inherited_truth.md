@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: febcd817694d2004
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Truth Stays in the Family: Enhancing Contextual Truthfulness via Inherited Heads in Model Lineages
 
 **Conference**: ICML2026  
 **arXiv**: [2606.15821](https://arxiv.org/abs/2606.15821)  
 **Code**: https://github.com/miso-choi/TruthProbe  
 **Area**: Multimodal VLM  
-**Keywords**: Hallucination Mitigation, Attention Head Probes, Model Lineages, Soft Gating, Contextual Faithfulness
+**Keywords**: Hallucination Mitigation, Attention Head Probes, Model Lineages, Soft Gating, Contextual Faithfulness  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/](https://en.papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/)  
 
 ## TL;DR
 The authors discovered that "attention heads encoding contextual faithfulness" are **inherited** across LLMs/MLLMs derived from the same base model. They propose TruthProbe—a plug-and-play mechanism using head-level Truth Scores for soft gating. Scores probed from a base LLM can be directly transferred to its fine-tuned LLM and multimodal descendants, simultaneously reducing hallucinations in HaluEval, POPE, and CHAIR.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd7bf29fbe18cd29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/beyond_frameworks_multi_agent_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/beyond_frameworks_multi_agent_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Frameworks: Unpacking Collaboration Strategies in Multi-Agent Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12467](https://arxiv.org/abs/2505.12467)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: multi-agent collaboration, governance, interaction patterns, context management, LLM agents
+**Keywords**: multi-agent collaboration, governance, interaction patterns, context management, LLM agents  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/beyond_frameworks_multi_agent_collaboration/](https://en.papernotes.org/ACL2025/llm_agent/beyond_frameworks_multi_agent_collaboration/)  
 
 ## TL;DR
 This paper systematically decomposes multi-agent collaboration into four dimensions (governance mode, participation control, interaction pattern, context management). Through extensive experiments on two context-dependent tasks, it demonstrates that the combination of centralized governance + instructor-controlled participation + ordered interaction + instructor summarization is optimal, reducing token consumption by up to 93% while maintaining or even improving accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e393e9f4cf57e70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Generate Unit Test via Adversarial Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.21107](https://arxiv.org/abs/2508.21107)  
 **Code**: [Project Page](https://dgjun32.github.io/UTRL)  
 **Area**: Code Generation/Reinforcement Learning  
-**Keywords**: Unit Test Generation, Adversarial Training, RLVR, Self-play, Discriminative Reward
+**Keywords**: Unit Test Generation, Adversarial Training, RLVR, Self-play, Discriminative Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/)  
 
 ## TL;DR
 The UTRL framework is proposed to iteratively train a unit test generator and a code generator through adversarial RL. The test generator learns to produce discriminative test cases that distinguish LLM-generated code from correct code, while the code generator learns to pass these tests. After training, Qwen3-4B surpasses GPT-4.1 in test generation quality.

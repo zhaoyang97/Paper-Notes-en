@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24413f0b9581cc13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_coordination_via_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_coordination_via_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-agent Coordination via Flow Matching
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.05005](https://arxiv.org/abs/2511.05005)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent Coordination, Flow Matching, Offline MARL, IGM Policy Distillation, Decentralized Execution
+**Keywords**: Multi-agent Coordination, Flow Matching, Offline MARL, IGM Policy Distillation, Decentralized Execution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_coordination_via_flow_matching/](https://en.papernotes.org/ICLR2026/llm_agent/multi-agent_coordination_via_flow_matching/)  
 
 ## TL;DR
 

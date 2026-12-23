@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d21ed15caf2aab99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/paretoq_improving_scaling_laws_in_extremely_low-bit_llm_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/paretoq_improving_scaling_laws_in_extremely_low-bit_llm_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParetoQ: Improving Scaling Laws in Extremely Low-bit LLM Quantization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.02631](https://arxiv.org/abs/2502.02631)  
 **Code**: Not available  
 **Area**: Model Compression
-**Keywords**: Extremely low-bit quantization, scaling laws, quantization-aware training, 2-bit quantization, Pareto optimality
+**Keywords**: Extremely low-bit quantization, scaling laws, quantization-aware training, 2-bit quantization, Pareto optimality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/paretoq_improving_scaling_laws_in_extremely_low-bit_llm_quantization/](https://en.papernotes.org/NeurIPS2025/model_compression/paretoq_improving_scaling_laws_in_extremely_low-bit_llm_quantization/)  
 
 ## TL;DR
 

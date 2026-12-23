@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 329d93c24f4f0082
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Learning with Low-Rank Structure for Data Selection
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.16045](https://arxiv.org/abs/2606.16045)  
 **Code**: Not released  
 **Area**: Learning Theory / Data Selection / Coreset  
-**Keywords**: Data selection, coreset, low-rank approximation, sensitivity sampling, active learning
+**Keywords**: Data selection, coreset, low-rank approximation, sensitivity sampling, active learning  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/](https://en.papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/)  
 
 ## TL;DR
 Addressing the mismatch where existing coreset methods assume geometric clustering while modern datasets exhibit global algebraic (low-rank) structures, this paper proposes a data selection framework based on low-rank approximation and residual sensitivity sampling. Using a weighted subset of size $\tilde{O}(k+1/\varepsilon^2)$, the method approximates the full average loss to a $(1\pm\varepsilon)$ relative error (with an additive term proportional to the optimal rank-$k$ approximation cost $\Phi_k$). It outperforms uniform and cluster-based sampling on tabular data and Llama3-8B / Qwen2.5-3B fine-tuning.

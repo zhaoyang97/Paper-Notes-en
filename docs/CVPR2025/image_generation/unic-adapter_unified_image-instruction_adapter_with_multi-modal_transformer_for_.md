@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bf1748a79d67355
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNIC-Adapter: Unified Image-Instruction Adapter with Multi-modal Transformer for Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.18928](https://arxiv.org/abs/2412.18928)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Unified controllable generation, adapter, MM-DiT, cross-attention, rotary position embedding
+**Keywords**: Unified controllable generation, adapter, MM-DiT, cross-attention, rotary position embedding  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/](https://en.papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/)  
 
 ## TL;DR
 Based on the MM-DiT architecture, UNIC-Adapter designs a unified image-instruction adapter. Through a cross-attention mechanism and RoPE-enhanced spatial-aware injection, a single SD3 model is enabled to handle 14 conditional image generation tasks, including pixel-level control, subject-driven generation, and style transfer.

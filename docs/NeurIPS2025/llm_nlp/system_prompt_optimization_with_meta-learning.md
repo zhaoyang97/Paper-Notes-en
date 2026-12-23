@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94834f7621b49e3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/system_prompt_optimization_with_meta-learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/system_prompt_optimization_with_meta-learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # System Prompt Optimization with Meta-Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.09666](https://arxiv.org/abs/2505.09666)  
 **Code**: [GitHub](https://github.com/Dozi01/MetaSPO)  
 **Area**: LLM/NLP
-**Keywords**: system prompt optimization, meta-learning, bilevel optimization, prompt engineering, cross-task generalization
+**Keywords**: system prompt optimization, meta-learning, bilevel optimization, prompt engineering, cross-task generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/system_prompt_optimization_with_meta-learning/](https://en.papernotes.org/NeurIPS2025/llm_nlp/system_prompt_optimization_with_meta-learning/)  
 
 ## TL;DR
 

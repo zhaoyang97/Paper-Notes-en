@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3ee9ec35c5a7201e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoOcc: Automatic Open-Ended Semantic Occupancy Annotation via Vision-Language Guided Gaussian Splatting
 
 **Conference**: ICCV 2025 (Highlight)  
@@ -22,6 +25,7 @@ content_hash: 3ee9ec35c5a7201e
 **Code**: Not publicly available  
 **Area**: Autonomous Driving  
 **Keywords**: Semantic occupancy annotation, vision-language models, 3D Gaussian splatting, open-vocabulary, automatic annotation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/](https://en.papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/)  
 
 ## TL;DR
 This paper proposes AutoOcc, a fully automatic vision-centric pipeline for open-ended semantic occupancy annotation. By leveraging vision-language model (VLM)-guided differentiable Gaussian splatting (VL-GS), AutoOcc generates 3D semantic occupancy without any human labels, achieving IoU 83.01 / mIoU 20.92 on Occ3D-nuScenes with camera-only input, substantially outperforming existing automatic annotation methods.

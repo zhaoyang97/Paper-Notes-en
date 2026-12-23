@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5105d6eacf9e73d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PETRI: Learning Unified Cell Embeddings from Unpaired Modalities via Early-Fusion Joint Reconstruction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vu8YXDooG5](https://openreview.net/forum?id=Vu8YXDooG5)  
 **Code**: TBD (Authors promise to release code and anonymized HepG2 dataset)  
 **Area**: Computational Biology / Single-cell Multimodal Representation Learning  
-**Keywords**: Single-cell, Multimodal, Early-fusion, Masked Joint Reconstruction, Perturbation Screening
+**Keywords**: Single-cell, Multimodal, Early-fusion, Masked Joint Reconstruction, Perturbation Screening  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/](https://en.papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/)  
 
 ## TL;DR
 PETRI treats a batch of cells with the same perturbation as a "multimodal document," using an early-fusion Transformer to perform joint reconstruction of masked images and transcriptomes. It learns unified cell embeddings without requiring cell-level pairing and significantly outperforms unimodal and late-fusion baselines in recovering known gene relationships.

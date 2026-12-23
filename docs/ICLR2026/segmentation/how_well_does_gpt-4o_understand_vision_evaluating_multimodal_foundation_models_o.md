@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: 5a0aff9b8d0496eb
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Well Does GPT-4o Understand Vision? Evaluating Multimodal Foundation Models on Standard Computer Vision Tasks
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: 5a0aff9b8d0496eb
 **Full-Text Cache**: paper_cache/ICLR2026/or-how_well_does_gpt-4o_understand_vision_evaluating_multimodal_foundation_models_o.txt
 **Code**: To be confirmed  
 **Area**: unsupervised, self-supervised, semi-supervised, and supervised representation learning  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 To be added after in-depth paper reading.

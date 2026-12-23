@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6ff5964afb011fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/contrastive_decoding_mitigates_score_range_bias_in_llm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/contrastive_decoding_mitigates_score_range_bias_in_llm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Decoding Mitigates Score Range Bias in LLM-as-a-Judge
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.18196](https://arxiv.org/abs/2510.18196)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-a-Judge, Contrastive Decoding, Score Range Bias, Direct Assessment, Model Family Bias
+**Keywords**: LLM-as-a-Judge, Contrastive Decoding, Score Range Bias, Direct Assessment, Model Family Bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/contrastive_decoding_mitigates_score_range_bias_in_llm-as-a-judge/](https://en.papernotes.org/ACL2026/llm_evaluation/contrastive_decoding_mitigates_score_range_bias_in_llm-as-a-judge/)  
 
 ## TL;DR
 

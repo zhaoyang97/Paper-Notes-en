@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50e5e7bbd99ad2d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/information_theoretic_optimal_surveillance_for_epidemic_prevalence_in_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/information_theoretic_optimal_surveillance_for_epidemic_prevalence_in_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Theoretic Optimal Surveillance for Epidemic Prevalence in Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.04267](https://arxiv.org/abs/2601.04267)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: epidemic surveillance, information theory, mutual information, network spreading, sensor selection
+**Keywords**: epidemic surveillance, information theory, mutual information, network spreading, sensor selection  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/information_theoretic_optimal_surveillance_for_epidemic_prevalence_in_networks/](https://en.papernotes.org/AAAI2026/multimodal_vlm/information_theoretic_optimal_surveillance_for_epidemic_prevalence_in_networks/)  
 
 ## TL;DR
 

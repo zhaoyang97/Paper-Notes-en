@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 353e3cce0fb356d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Chain-of-Thought Works? Tracing Information Flow from Decoding, Projection, and Activation
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 353e3cce0fb356d7
 **Code**: https://github.com/How-Young-X/cot  
 **Area**: LLM Reasoning / Mechanistic Interpretability / Prompt Analysis  
 **Keywords**: Chain-of-Thought, Information Flow Tracing, Decoding Space Pruning, Neuron Activation, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/](https://en.papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/)  
 
 ## TL;DR
 This paper traces the information flow of CoT in reverse from three levels: decoding, probability projection, and FFN activation. It finds that CoT primarily improves reasoning performance by constraining answer structures, reducing prediction entropy, and modulating neuron activation based on task types, rather than simply making the model "truly more capable of logical reasoning."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42af4fc5f7b1cdc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChronoPlay: A Framework for Modeling Dual Dynamics and Authenticity in Game RAG Benchmarks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NLFxQedK9y](https://openreview.net/forum?id=NLFxQedK9y)  
 **Code**: https://github.com/hly1998/ChronoPlay  
 **Area**: RAG Evaluation / Dynamic Benchmarks / Games  
-**Keywords**: Game RAG, Dynamic Benchmarks, Knowledge Evolution, Interest Drift, Automatic Synthesis
+**Keywords**: Game RAG, Dynamic Benchmarks, Knowledge Evolution, Interest Drift, Automatic Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/](https://en.papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/)  
 
 ## TL;DR
 ChronoPlay is the first RAG benchmark generation framework for the gaming domain. It utilizes a "dual-source synthesis engine" (official knowledge to ensure factual accuracy + player community templates to ensure question authenticity) for automated data creation. It further implements a "dual dynamic update mechanism" (refreshing knowledge based on version updates and resampling question distributions by detecting interest drift via JS divergence), allowing the benchmark to evolve with game versions and player focus, thereby exposing RAG system performance fluctuations that static benchmarks fail to detect.

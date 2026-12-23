@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcdecc278acf93aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do 3D Large Language Models Really Understand 3D Spatial Relationships?
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3vlMiJwo8b](https://openreview.net/forum?id=3vlMiJwo8b)  
 **Code**: https://real-3dqa.github.io/ (Project page for Code & Dataset)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D-LLM, spatial reasoning, language shortcuts, diagnostic benchmark, viewpoint rotation
+**Keywords**: 3D-LLM, spatial reasoning, language shortcuts, diagnostic benchmark, viewpoint rotation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/](https://en.papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/)  
 
 ## TL;DR
 The authors find that the high scores of existing 3D Large Language Models (3D-LLMs) on benchmarks like SQA3D are largely driven by "language shortcuts"—a **"blind model" that ignores 3D input and fine-tunes only on text QA pairs** can match or even outperform SOTA models. Consequently, they construct the more rigorous Real-3DQA benchmark (filtering questions guessable without 3D and introducing viewpoint rotation consistency evaluation) and propose 3D Reweighted Fine-Tuning (3DR-FT) to compel models to utilize 3D cues.

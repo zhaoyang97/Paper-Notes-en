@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 02b50ea4e5ef9a9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jacobian Aligned Random Forests
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 02b50ea4e5ef9a9f
 **Code**: To be confirmed  
 **Area**: Tabular Learning / Tree Ensembles / Supervised Representation Learning  
 **Keywords**: Random Forest, Oblique Decision Trees, Expected Jacobian Outer Product (EJOP), Global Preconditioning, Supervised Dimension Reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/](https://en.papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/)  
 
 ## TL;DR
 JARF estimates the Expected Jacobian Outer Product (EJOP) of class probability gradients using a random forest to obtain a **globally shared linear preconditioning matrix**. This rotates "oblique" splitting directions toward the coordinate axes, allowing standard axis-aligned random forests to achieve the accuracy of oblique decision trees with almost no additional training cost.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 582e5bf6108b546a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/why_does_it_look_there_structured_explanations_for_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/why_does_it_look_there_structured_explanations_for_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Does It Look There? Structured Explanations for Image Classification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10234](https://arxiv.org/abs/2603.10234)  
 **Code**: None  
 **Area**: Interpretability / XAI  
-**Keywords**: Structured Explanation, Prototype Learning, GradCAM, Training Trajectory Analysis, Explainable AI
+**Keywords**: Structured Explanation, Prototype Learning, GradCAM, Training Trajectory Analysis, Explainable AI  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/why_does_it_look_there_structured_explanations_for_image_classification/](https://en.papernotes.org/CVPR2025/interpretability/why_does_it_look_there_structured_explanations_for_image_classification/)  
 
 ## TL;DR
 

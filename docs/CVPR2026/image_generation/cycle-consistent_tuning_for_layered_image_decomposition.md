@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 840ebab5533ddb02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cycle-consistent_tuning_for_layered_image_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cycle-consistent_tuning_for_layered_image_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cycle-Consistent Tuning for Layered Image Decomposition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20989](https://arxiv.org/abs/2602.20989)  
 **Code**: None (Project page available)  
 **Area**: Image Decomposition / Image Editing  
-**Keywords**: Image Decomposition, Cycle Consistency, Diffusion Models, LoRA Fine-tuning, In-Context Learning
+**Keywords**: Image Decomposition, Cycle Consistency, Diffusion Models, LoRA Fine-tuning, In-Context Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cycle-consistent_tuning_for_layered_image_decomposition/](https://en.papernotes.org/CVPR2026/image_generation/cycle-consistent_tuning_for_layered_image_decomposition/)  
 
 ## TL;DR
 

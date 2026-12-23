@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 414414b08ff25c85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-as-a-Prophet: Understanding Predictive Intelligence with Prophet Arena
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 414414b08ff25c85
 **Code**: [https://www.prophetarena.co](https://www.prophetarena.co)  
 **Area**: LLM Evaluation / Predictive Intelligence / Live Benchmarks  
 **Keywords**: Prediction Markets, Open-domain Prediction, Calibration Error, Brier Score, Data Contamination, Live Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/](https://en.papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/)  
 
 ## TL;DR
 This paper proposes the "LLM-as-a-Prophet" evaluation paradigm and **Prophet Arena**, a live benchmark. By using continuously updated real-world future events from the Kalshi prediction market to assess the predictive intelligence of LLMs, the framework is naturally immune to data contamination. It systematically decomposes bottlenecks in event recall, information source understanding, and information aggregation near settlement using Brier scores, calibration errors, and market returns.

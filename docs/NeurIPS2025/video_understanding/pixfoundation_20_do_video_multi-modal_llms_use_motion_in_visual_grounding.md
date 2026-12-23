@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77fed4b184a36d2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/pixfoundation_20_do_video_multi-modal_llms_use_motion_in_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/pixfoundation_20_do_video_multi-modal_llms_use_motion_in_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # PixFoundation 2.0: Do Video Multi-Modal LLMs Use Motion in Visual Grounding?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.02807](https://arxiv.org/abs/2509.02807)  
 **Code**: [https://github.com/MSiam/PixFoundation-2.0](https://github.com/MSiam/PixFoundation-2.0)  
 **Area**: Video Understanding / Visual Grounding
-**Keywords**: Motion-centric evaluation, visual grounding, video MLLM, referring segmentation, motion understanding
+**Keywords**: Motion-centric evaluation, visual grounding, video MLLM, referring segmentation, motion understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/pixfoundation_20_do_video_multi-modal_llms_use_motion_in_visual_grounding/](https://en.papernotes.org/NeurIPS2025/video_understanding/pixfoundation_20_do_video_multi-modal_llms_use_motion_in_visual_grounding/)  
 
 ## TL;DR
 

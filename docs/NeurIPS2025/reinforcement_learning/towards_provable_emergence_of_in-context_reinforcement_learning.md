@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f08c24cf61bfb24f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/towards_provable_emergence_of_in-context_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/towards_provable_emergence_of_in-context_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Provable Emergence of In-Context Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18389](https://arxiv.org/abs/2509.18389)  
 **Code**: None  
 **Area**: Reinforcement Learning / In-Context Learning
-**Keywords**: In-Context RL, Transformer, Pretraining, Policy Evaluation, Temporal Difference Learning
+**Keywords**: In-Context RL, Transformer, Pretraining, Policy Evaluation, Temporal Difference Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/towards_provable_emergence_of_in-context_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/towards_provable_emergence_of_in-context_reinforcement_learning/)  
 
 ## TL;DR
 

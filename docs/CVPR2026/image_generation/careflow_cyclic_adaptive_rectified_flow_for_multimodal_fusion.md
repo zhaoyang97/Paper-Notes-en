@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3e96ce35e1116c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19140](https://arxiv.org/abs/2602.19140)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: rectified flow, modality gap, multimodal fusion, affective computing, distribution mapping
+**Keywords**: rectified flow, modality gap, multimodal fusion, affective computing, distribution mapping  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/](https://en.papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/)  
 
 ## TL;DR
 The paper proposes CaReFlow, the first to use rectified flow for multimodal distribution mapping to bridge the modality gap. Through one-to-many mapping, source modality data points observe the global distribution of the target modality; adaptive relaxed alignment applies varying alignment strengths to modality pairs with different correlations; and cyclic rectified flow ensures no information is lost after mapping. It achieves SOTA on multiple multimodal affective computing benchmarks even with simple concatenation fusion.

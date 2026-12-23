@@ -12,13 +12,17 @@ tags:
 content_hash: 16a91973685cfe38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/heterogeneous_co-evolution_learning_for_tool-efficient_search_agents_with_zero_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/heterogeneous_co-evolution_learning_for_tool-efficient_search_agents_with_zero_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Co-Evolution Learning for Tool-Efficient Search Agents with Zero Labels
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2610.39682](https://arxiv.org/abs/2610.39682)  
 **Code**: [https://github.com/qinwenluo/ZestSearch](https://github.com/qinwenluo/ZestSearch)  
 **Area**: Reinforcement Learning  
-**Keywords**: verifiable rewards, heterogeneous co-evolution, multi-hop question answering, tool use
+**Keywords**: verifiable rewards, heterogeneous co-evolution, multi-hop question answering, tool use  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/heterogeneous_co-evolution_learning_for_tool-efficient_search_agents_with_zero_l/](https://en.papernotes.org/AAAI2027/reinforcement_learning/heterogeneous_co-evolution_learning_for_tool-efficient_search_agents_with_zero_l/)  
 
 ## TL;DR
 

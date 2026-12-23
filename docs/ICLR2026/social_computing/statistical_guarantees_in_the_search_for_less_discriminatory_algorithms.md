@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 548dd4f125b0c616
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Guarantees in the Search for Less Discriminatory Algorithms
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n8FKO0DIl8](https://openreview.net/forum?id=n8FKO0DIl8)  
 **Code**: https://github.com/johnchrishays/lda  
 **Area**: Algorithmic Fairness / Learning Theory  
-**Keywords**: Fairness, Less Discriminatory Alternative, Optimal Stopping, Anytime-valid Inference, Disparate Impact
+**Keywords**: Fairness, Less Discriminatory Alternative, Optimal Stopping, Anytime-valid Inference, Disparate Impact  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/](https://en.papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/)  
 
 ## TL;DR
 This paper formalizes the corporate process of searching for a "Less Discriminatory Alternative" (LDA) to comply with anti-discrimination laws as an **optimal stopping problem**. It provides an adaptive stopping algorithm that, under realistic conditions of unknown model distributions and finite evaluation data, provides a high-confidence upper bound on the marginal reduction in disparate impact from further retraining. This allows companies to stop when gains no longer justify the costs and issue a **statistical certificate of "sufficient search"** to regulators or legal teams.

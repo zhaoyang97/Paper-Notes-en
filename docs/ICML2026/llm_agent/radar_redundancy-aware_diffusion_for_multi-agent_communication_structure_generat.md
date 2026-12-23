@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 384700382a175007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # RADAR: Redundancy-Aware Diffusion for Multi-Agent Communication Structure Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09907](https://arxiv.org/abs/2605.09907)  
 **Code**: https://github.com/cszhangzhen/RADAR  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent collaboration, graph diffusion, communication topology, effective size, redundancy-aware
+**Keywords**: Multi-agent collaboration, graph diffusion, communication topology, effective size, redundancy-aware  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/](https://en.papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/)  
 
 ## TL;DR
 RADAR models the communication topology design of multi-LLM-agent systems as a "redundancy-aware" discrete graph diffusion process. By using effective size as a guiding signal to incrementally generate query-adaptive collaboration graphs, it achieves higher accuracy, lower token consumption, and stronger robustness across six benchmarks.

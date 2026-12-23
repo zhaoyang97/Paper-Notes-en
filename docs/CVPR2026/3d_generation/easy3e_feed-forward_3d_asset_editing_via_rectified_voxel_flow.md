@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 776b794d556d31e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/easy3e_feed-forward_3d_asset_editing_via_rectified_voxel_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/easy3e_feed-forward_3d_asset_editing_via_rectified_voxel_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # Easy3E: Feed-Forward 3D Asset Editing via Rectified Voxel Flow
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21499](https://arxiv.org/abs/2602.21499)  
 **Code**: TBD  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Editing, Feed-forward Generation, Voxel Flow, Flow Matching, Texture Optimization
+**Keywords**: 3D Editing, Feed-forward Generation, Voxel Flow, Flow Matching, Texture Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/easy3e_feed-forward_3d_asset_editing_via_rectified_voxel_flow/](https://en.papernotes.org/CVPR2026/3d_generation/easy3e_feed-forward_3d_asset_editing_via_rectified_voxel_flow/)  
 
 ## TL;DR
 

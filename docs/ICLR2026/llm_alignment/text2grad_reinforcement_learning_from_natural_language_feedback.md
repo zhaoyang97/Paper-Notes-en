@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f37b0708044dce8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text2Grad: Reinforcement Learning from Natural Language Feedback
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2f37b0708044dce8
 **Code**: https://github.com/microsoft/Text2Grad (Available)  
 **Area**: Alignment RLHF / LLM Training / Reinforcement Learning  
 **Keywords**: Natural Language Feedback, span-level reward, token-level credit assignment, PPO, generative reward models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/](https://en.papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/)  
 
 ## TL;DR
 The paper aligns free-form textual criticism with output token segments, converts them into token-level pseudo-rewards, and constructs "Natural Language Gradients" to drive PPO updates. This approach ensures the model modifies only the "criticized tokens" rather than making global haphazard adjustments. It outperforms scalar reward RL and pure prompting-based reflection baselines across summarization, code generation, and question-answering tasks.

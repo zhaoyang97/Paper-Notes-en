@@ -14,13 +14,17 @@ content_hash: 48d90b9dc37def70
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/) for clean math rendering, diagrams, and cross-venue search.
+
 # VEDJE: Video-Efficient Discriminative Joint Encoder for Scalable Video-Text Retrieval
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.11850](https://arxiv.org/abs/2610.11850)  
 **OpenReview**: [https://openreview.net/forum?id=1OW8KrZY8s](https://openreview.net/forum?id=1OW8KrZY8s)  
 **Area**: Video Understanding  
-**Keywords**: Video-Text Retrieval, Cached Reranking, Joint Encoder, Feature-Change Supervision, Frame-Indexed Cache
+**Keywords**: Video-Text Retrieval, Cached Reranking, Joint Encoder, Feature-Change Supervision, Frame-Indexed Cache  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/](https://en.papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/)  
 
 ## TL;DR
 VEDJE introduces an offline frame-indexed video cache trained with a discarded future feature-change objective and scored online by a lightweight 33M joint reranker, removing visual encoding from the query path while raising fine-tuned VideoCLIP-XL MSR-VTT T2V R@1 from 56.2 to 59.8 and preserving recall within 0.2 points at just 12 KiB per video.

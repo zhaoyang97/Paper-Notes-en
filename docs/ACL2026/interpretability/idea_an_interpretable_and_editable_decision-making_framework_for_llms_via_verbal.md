@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ece7122b8855993
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/idea_an_interpretable_and_editable_decision-making_framework_for_llms_via_verbal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/idea_an_interpretable_and_editable_decision-making_framework_for_llms_via_verbal/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDEA: An Interpretable and Editable Decision-Making Framework for LLMs via Verbal-to-Numeric Calibration
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12573](https://arxiv.org/abs/2604.12573)  
 **Code**: [https://github.com/leonbig/IDEA](https://github.com/leonbig/IDEA)  
 **Area**: Interpretability / LLM Decision Making  
-**Keywords**: Interpretable Decision Making, Verbal Probability Calibration, EM Algorithm, Parameter Editing, Human-AI Collaboration
+**Keywords**: Interpretable Decision Making, Verbal Probability Calibration, EM Algorithm, Parameter Editing, Human-AI Collaboration  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/idea_an_interpretable_and_editable_decision-making_framework_for_llms_via_verbal/](https://en.papernotes.org/ACL2026/interpretability/idea_an_interpretable_and_editable_decision-making_framework_for_llms_via_verbal/)  
 
 ## TL;DR
 

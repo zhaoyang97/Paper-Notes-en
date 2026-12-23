@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ff2213fce4ca790
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # PNG: Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04870](https://arxiv.org/abs/2603.04870)  
 **Code**: None  
 **Area**: Image Denoising / Noise Generation  
-**Keywords**: sRGB noise generation, prompt learning, consistency models, denoising, metadata-free
+**Keywords**: sRGB noise generation, prompt learning, consistency models, denoising, metadata-free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/](https://en.papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/)  
 
 ## TL;DR
 

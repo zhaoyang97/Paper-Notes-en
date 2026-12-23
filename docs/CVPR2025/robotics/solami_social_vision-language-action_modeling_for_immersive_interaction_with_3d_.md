@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c195489251d180d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/solami_social_vision-language-action_modeling_for_immersive_interaction_with_3d_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/solami_social_vision-language-action_modeling_for_immersive_interaction_with_3d_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOLAMI: Social Vision-Language-Action Modeling for Immersive Interaction with 3D Autonomous Characters
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00174](https://arxiv.org/abs/2412.00174)  
 **Code**: [Project Page](https://solami-ai.github.io/)  
 **Area**: Human Understanding / Multimodal  
-**Keywords**: Social Interaction, VLA Model, Motion Generation, 3D Characters, VR Immersion
+**Keywords**: Social Interaction, VLA Model, Motion Generation, 3D Characters, VR Immersion  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/solami_social_vision-language-action_modeling_for_immersive_interaction_with_3d_/](https://en.papernotes.org/CVPR2025/robotics/solami_social_vision-language-action_modeling_for_immersive_interaction_with_3d_/)  
 
 ## TL;DR
 

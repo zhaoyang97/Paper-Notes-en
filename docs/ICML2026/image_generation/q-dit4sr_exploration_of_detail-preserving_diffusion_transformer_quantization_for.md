@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c72765bd758508c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01273](https://arxiv.org/abs/2602.01273)  
 **Code**: https://github.com/xunzhang1128/Q-DiT4SR (To be released)  
 **Area**: Model Compression / Diffusion Model Quantization / Real-World Image Super-Resolution  
-**Keywords**: PTQ, Diffusion Transformer, Hierarchical SVD, Mixed Precision, Real-ISR
+**Keywords**: PTQ, Diffusion Transformer, Hierarchical SVD, Mixed Precision, Real-ISR  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/](https://en.papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/)  
 
 ## TL;DR
 This paper introduces Q-DiT4SR, the first PTQ framework designed for DiT-based Real-World Image Super-Resolution (Real-ISR). It preserves high-frequency details through a "global low-rank + local block-wise rank-1" hierarchical SVD decomposition (H-SVD). Furthermore, it proposes data-free inter-layer weight bit-width allocation (VaSMP) based on rate-distortion theory and dynamic programming-based timestep activation bit-width scheduling (VaTMP). Q-DiT4SR achieves SOTA performance under ultra-low bit settings of W4A6 / W4A4, compressing the model by 5.8× and reducing computations by 6.14×.

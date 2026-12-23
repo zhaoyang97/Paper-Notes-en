@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a682032134fd9769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mouse-Guided Gaze: Semi-Supervised Learning of Intention-Aware Representations for Reading Detection
 
 **Conference**: NeurIPS 2025 (Workshop: Foundation Models for the Brain and Body)  
 **arXiv**: [2509.19574](https://arxiv.org/abs/2509.19574)  
 **Code**: None  
 **Area**: LLM Pretraining  
-**Keywords**: Semi-supervised learning, eye tracking, screen magnification, reading behavior classification, accessibility
+**Keywords**: Semi-supervised learning, eye tracking, screen magnification, reading behavior classification, accessibility  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/)  
 
 ## TL;DR
 

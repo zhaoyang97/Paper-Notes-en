@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f654e533492bdff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fair_in_mind_fair_in_action_a_synchronous_benchmark_for_understanding_and_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fair_in_mind_fair_in_action_a_synchronous_benchmark_for_understanding_and_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair in Mind, Fair in Action? A Synchronous Benchmark for Understanding and Generation in UMLLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00590](https://arxiv.org/abs/2603.00590)  
 **Code**: None  
 **Area**: AI Safety / Fairness  
-**Keywords**: Fairness Benchmark, Unified Multimodal LLM, Bias Evaluation, Demographic Fairness, Generation-Understanding Gap
+**Keywords**: Fairness Benchmark, Unified Multimodal LLM, Bias Evaluation, Demographic Fairness, Generation-Understanding Gap  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fair_in_mind_fair_in_action_a_synchronous_benchmark_for_understanding_and_genera/](https://en.papernotes.org/ICLR2026/llm_safety/fair_in_mind_fair_in_action_a_synchronous_benchmark_for_understanding_and_genera/)  
 
 ## TL;DR
 

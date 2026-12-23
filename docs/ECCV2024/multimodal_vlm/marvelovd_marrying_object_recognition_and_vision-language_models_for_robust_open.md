@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c14f6cc26b6215e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/) for clean math rendering, diagrams, and cross-venue search.
+
 # MarvelOVD: Marrying Object Recognition and Vision-Language Models for Robust Open-Vocabulary Object Detection
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.21465](https://arxiv.org/abs/2407.21465)  
 **Code**: [https://github.com/wkfdb/MarvelOVD](https://github.com/wkfdb/MarvelOVD)  
 **Area**: Multimodal VLM  
-**Keywords**: Open-Vocabulary Object Detection, Pseudo-label Learning, CLIP, Online Mining, Adaptive Reweighting
+**Keywords**: Open-Vocabulary Object Detection, Pseudo-label Learning, CLIP, Online Mining, Adaptive Reweighting  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/](https://en.papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/)  
 
 ## TL;DR
 

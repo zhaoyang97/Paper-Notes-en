@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a6161f384ea26cf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRAGen: Structure-Aware Weight Space Learning for LoRA Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a6161f384ea26cf9
 **Code**: [https://github.com/tsinghua-fib-lab/LoRAGen](https://github.com/tsinghua-fib-lab/LoRAGen)  
 **Area**: Efficient LLM Adaptation / Parameter Generation / LoRA  
 **Keywords**: LoRA Generation, Weight Space Learning, Latent Diffusion Model, MoE, Zero-shot Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation/](https://en.papernotes.org/ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation/)  
 
 ## TL;DR
 LoRAGen focuses on the "structural characteristics of the LoRA parameter space" by employing **weight space loss on the full adaptation matrix $\Delta W$** and a **module-aware MoE decoder**. This allows a latent diffusion model to generate LoRA parameters directly from natural language task descriptions, achieving performance close to task-specific LoRAs in-distribution and exceeding baselines by nearly 5 points on unseen tasks.

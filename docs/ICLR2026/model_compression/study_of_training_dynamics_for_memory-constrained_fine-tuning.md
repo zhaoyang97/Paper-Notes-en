@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a37309d7dffe1e8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Study of Training Dynamics for Memory-Constrained Fine-Tuning (TraDy)
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BhfIg0tuti](https://openreview.net/forum?id=BhfIg0tuti)  
 **Code**: Anonymous repository provided (includes training_metrics and reproduction scripts)  
 **Area**: Model Compression / Memory-Efficient Training / On-Device Learning  
-**Keywords**: Memory-Constrained Fine-Tuning, Gradient Pruning, Dynamic Channel Selection, Heavy-Tailed Gradients, On-Device Learning
+**Keywords**: Memory-Constrained Fine-Tuning, Gradient Pruning, Dynamic Channel Selection, Heavy-Tailed Gradients, On-Device Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/](https://en.papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/)  
 
 ## TL;DR
 Addressing the issue where edge devices are extremely memory-constrained and cannot perform full backpropagation, this paper utilizes three observations regarding fine-tuning training dynamics (heavy-tailed gradients, architecture-driven layer importance, and task-dependent channel importance) to decompose "where to update" into two steps: offline layer selection and online dynamic channel selection. The proposed TraDy randomly resamples input channels within pre-selected high-importance layers every epoch to approximate the full gradient under strict memory budgets. It achieves up to 99% activation sparsity, 95% weight derivative sparsity, and a 97% reduction in backward FLOPs, with accuracy even surpassing the deterministic oracle.

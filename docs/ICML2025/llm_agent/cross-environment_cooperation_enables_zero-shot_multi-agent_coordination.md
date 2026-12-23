@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e54fde6be0585a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/cross-environment_cooperation_enables_zero-shot_multi-agent_coordination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/cross-environment_cooperation_enables_zero-shot_multi-agent_coordination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-environment Cooperation Enables Zero-shot Multi-agent Coordination
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: e54fde6be0585a35
 **Code**: [https://kjha02.github.io/publication/cross-env-coop](https://kjha02.github.io/publication/cross-env-coop)  
 **Area**: LLM Agent  
 **Keywords**: Zero-shot Coordination, Cross-Environment Cooperation, Procedural Generation, Multi-agent RL, Human-AI Collaboration  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/cross-environment_cooperation_enables_zero-shot_multi-agent_coordination/](https://en.papernotes.org/ICML2025/llm_agent/cross-environment_cooperation_enables_zero-shot_multi-agent_coordination/)  
 
 ## TL;DR
 

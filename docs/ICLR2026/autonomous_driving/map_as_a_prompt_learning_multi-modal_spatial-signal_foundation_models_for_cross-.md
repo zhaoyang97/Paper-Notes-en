@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 35bd8fd11968e953
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Map as a Prompt: Learning Multi-Modal Spatial-Signal Foundation Models for Cross-scenario Wireless Localization
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 35bd8fd11968e953
 **Code**: To be confirmed  
 **Area**: Wireless Localization / Multi-Modal Foundation Models  
 **Keywords**: Wireless Localization, Channel State Information (CSI), Self-Supervised Pre-training, Masked Modeling, Prompt Tuning, 3D Map, Foundation Model  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/](https://en.papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/)  
 
 ## TL;DR
 The authors propose **SigMap**, a method that feeds 3D maps as "soft prompts" into a wireless channel foundation model. Using cycle-adaptive masking for self-supervised pre-training and map-conditioned Graph Neural Network (GNN) prompts for parameter-efficient fine-tuning, the model achieves strong zero-shot/few-shot generalization in cross-scenario wireless localization.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2599c6addc7d8721
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe Continuous-time Multi-Agent Reinforcement Learning via Epigraph Form
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17078](https://arxiv.org/abs/2602.17078)  
 **Code**: [GitHub Link](https://github.com/xuefeng-wang/EPI)  
 **Area**: Reinforcement Learning  
-**Keywords**: Continuous-time RL, Multi-agent, Safety constraints, HJB equation, Epigraph reformulation
+**Keywords**: Continuous-time RL, Multi-agent, Safety constraints, HJB equation, Epigraph reformulation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form/](https://en.papernotes.org/ICLR2026/reinforcement_learning/safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form/)  
 
 ## TL;DR
 

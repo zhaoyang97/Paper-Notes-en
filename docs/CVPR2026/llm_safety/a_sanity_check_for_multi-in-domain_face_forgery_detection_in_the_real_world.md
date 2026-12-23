@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f80910a58a9dbff8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Sanity Check for Multi-In-Domain Face Forgery Detection in the Real World
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_A_Sanity_Check_for_Multi-In-Domain_Face_Forgery_Detection_in_the_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Face Forgery Detection, Multi-Domain Training, Frame-level Discrimination, Dictionary Learning, Model-Agnostic Post-processing
+**Keywords**: Face Forgery Detection, Multi-Domain Training, Frame-level Discrimination, Dictionary Learning, Model-Agnostic Post-processing  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/](https://en.papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/)  
 
 ## TL;DR
 This paper performs a "sanity check": it reveals that existing deepfake detectors achieve seemingly high AUC on multi-domain mixed data but suffer from low frame-level real/fake Accuracy (ACC) because "inter-domain discrepancies" overshadow "real/fake differences" in the feature space. Subsequently, it proposes a model-agnostic two-stage framework, DevDet (FFDev to expose forgery traces + DAFT for dose-adaptive fine-tuning), which significantly boosts frame-level ACC while preserving original generalization capabilities.

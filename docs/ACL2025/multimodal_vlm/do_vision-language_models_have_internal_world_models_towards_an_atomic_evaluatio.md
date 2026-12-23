@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d450bd8b43e0db9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Vision-Language Models Have Internal World Models? Towards an Atomic Evaluation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d450bd8b43e0db9d
 **Code**: [Project Homepage](https://wm-abench.maitrix.org/)  
 **Area**: Multimodal VLMs  
 **Keywords**: World Models, VLM Evaluation, Perception-Prediction Framework, Intuitive Physics, Atomic Benchmarks  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/](https://en.papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/)  
 
 ## TL;DR
 

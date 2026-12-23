@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d8ad1d6a43aa9a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/bach-v_bridging_abstract_and_concrete_human-values_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/bach-v_bridging_abstract_and_concrete_human-values_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # BACH-V: Bridging Abstract and Concrete Human-Values in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.14007](https://arxiv.org/abs/2601.14007)  
 **Code**: None  
 **Area**: LLM Alignment / Values / Interpretability  
-**Keywords**: Value representation, concept probing, activation steering, alignment mechanism, abstraction-grounding
+**Keywords**: Value representation, concept probing, activation steering, alignment mechanism, abstraction-grounding  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/bach-v_bridging_abstract_and_concrete_human-values_in_large_language_models/](https://en.papernotes.org/ACL2026/llm_alignment/bach-v_bridging_abstract_and_concrete_human-values_in_large_language_models/)  
 
 ## TL;DR
 This paper proposes an abstraction-grounding framework that decomposes the conceptual understanding of LLMs into three layers: "abstract-abstract, abstract-concrete, and concrete-concrete." Using concept probing and activation steering across 6 open-source LLMs and 10 value dimensions, the authors demonstrate that structured value representations exist within LLMs, migrate across abstraction layers, and causally drive concrete decisions.

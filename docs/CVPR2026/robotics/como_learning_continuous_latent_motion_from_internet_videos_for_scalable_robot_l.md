@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1d0955c0d88cd20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/como_learning_continuous_latent_motion_from_internet_videos_for_scalable_robot_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/como_learning_continuous_latent_motion_from_internet_videos_for_scalable_robot_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.17006](https://arxiv.org/abs/2505.17006)  
 **Code**: [github.com/MCG-NJU/CoMo](https://github.com/MCG-NJU/CoMo)  
 **Area**: Robot Learning  
-**Keywords**: Continuous latent motion, pseudo-action labels, inverse dynamics model, temporal contrastive learning, video-robot co-training
+**Keywords**: Continuous latent motion, pseudo-action labels, inverse dynamics model, temporal contrastive learning, video-robot co-training  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/como_learning_continuous_latent_motion_from_internet_videos_for_scalable_robot_l/](https://en.papernotes.org/CVPR2026/robotics/como_learning_continuous_latent_motion_from_internet_videos_for_scalable_robot_l/)  
 
 ## TL;DR
 

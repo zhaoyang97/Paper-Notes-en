@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce4d1fd245c1fe20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Prompt Learning for Image- and Text-Based Person Re-Identification
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13575](https://arxiv.org/abs/2511.13575)  
 **Code**: [https://github.com/LH-Z-Ac/HPL-AAAI26](https://github.com/LH-Z-Ac/HPL-AAAI26)  
 **Area**: Autonomous Driving
-**Keywords**: Person Re-Identification, Prompt Learning, Cross-Modal Alignment, CLIP, Unified Retrieval Framework
+**Keywords**: Person Re-Identification, Prompt Learning, Cross-Modal Alignment, CLIP, Unified Retrieval Framework  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/](https://en.papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/)  
 
 ## TL;DR
 

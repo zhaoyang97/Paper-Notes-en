@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7f310dd728b0aace
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Phase Transition for Opinion Dynamics with Competing Biases
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09434](https://arxiv.org/abs/2511.09434)  
 **Code**: None  
 **Area**: Other
-**Keywords**: phase transition, opinion dynamics, directed graphs, competing biases, metastability
+**Keywords**: phase transition, opinion dynamics, directed graphs, competing biases, metastability  
+**Web**: [https://en.papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/](https://en.papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/)  
 
 ## TL;DR
 This paper models the competition between two opposing forces — external subversive bias and individual stubbornness — on binary opinion spreading over directed random graphs. It proves that the system exhibits a sharp phase transition: when the bias exceeds a critical threshold $p_c$, the population rapidly reaches a new consensus; below the threshold, the system remains in a long-lived metastable polarized state. The critical point is determined solely by two simple statistics of the degree sequence.

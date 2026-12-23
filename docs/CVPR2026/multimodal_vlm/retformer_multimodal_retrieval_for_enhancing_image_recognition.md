@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9d2a6c1d9f472e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/retformer_multimodal_retrieval_for_enhancing_image_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/retformer_multimodal_retrieval_for_enhancing_image_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # RetFormer: Multimodal Retrieval for Enhancing Image Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_RetFormer_Multimodal_Retrieval_for_Enhancing_Image_Recognition_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Retrieval-Augmented Classification, Image-Text Multimodal, Long-tail Recognition, Noisy Labels, Cross-attention
+**Keywords**: Retrieval-Augmented Classification, Image-Text Multimodal, Long-tail Recognition, Noisy Labels, Cross-attention  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/retformer_multimodal_retrieval_for_enhancing_image_recognition/](https://en.papernotes.org/CVPR2026/multimodal_vlm/retformer_multimodal_retrieval_for_enhancing_image_recognition/)  
 
 ## TL;DR
 RetFormer shifts world knowledge from "compressed model weights" to an "external image-text knowledge base." It performs k-NN retrieval for query images, calculates the contribution of each neighbor using an image-text cross-fusion attention module, and merges this with the backbone branch. This approach improves the overall accuracy on ImageNet-LT from 78.3% to 81.9% in long-tail recognition and noisy label learning.

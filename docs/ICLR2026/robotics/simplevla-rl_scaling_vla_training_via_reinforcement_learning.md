@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 496fe987da9c500c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 496fe987da9c500c
 **Code**: [https://github.com/PRIME-RL/SimpleVLA-RL](https://github.com/PRIME-RL/SimpleVLA-RL)  
 **Area**: Robotics / VLA Reinforcement Learning  
 **Keywords**: VLA, Robot Manipulation, Online RL, GRPO, Sparse Rewards  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/](https://en.papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/)  
 
 ## TL;DR
 SimpleVLA-RL adapts outcome-driven online RL from the LLM domain into a closed-loop robotic training framework suitable for Vision-Language-Action (VLA) models. By utilizing interactive trajectory sampling, binary success rewards, and exploration-enhanced GRPO, it significantly improves data efficiency, generalization, and success rates for long-horizon manipulation across LIBERO, RoboTwin, and real-world robotic tasks.

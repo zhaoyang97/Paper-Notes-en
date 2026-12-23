@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaaa9cfd176cef0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Chain-of-Thought Reasoning via Quasi-Symbolic Abstractions
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12616](https://arxiv.org/abs/2502.12616)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought, Quasi-Symbolic Reasoning, Abstract Representation, In-Context Learning, Robustness
+**Keywords**: Chain-of-Thought, Quasi-Symbolic Reasoning, Abstract Representation, In-Context Learning, Robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/](https://en.papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/)  
 
 ## TL;DR
 This paper proposes QuaSAR (Quasi-Symbolic Abstract Reasoning), a Chain-of-Thought (CoT) variant that guides LLMs to first abstract the problem symbolically (extracting variables/predicates), reconstruct it using a semi-formal representation, and finally solve it based on a quasi-symbolic reasoning chain. QuaSAR achieves up to an 8% accuracy improvement over standard CoT on GPT-4o, while significantly enhancing robustness against adversarial variants (e.g., option shuffling, numerical substitution).

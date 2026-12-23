@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e7cbcf014e3c681
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Efficient Guardrails for Compliance
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.03485](https://arxiv.org/abs/2510.03485)  
 **Code**: Project Page: learning-efficient-guardrails-for-compliance (link provided in paper)  
 **Area**: LLM Safety / Agent Compliance / Guardrail  
-**Keywords**: Policy Compliance, Trajectory Auditing, Guardrail Model, Web Agent, Prefix Detection
+**Keywords**: Policy Compliance, Trajectory Auditing, Guardrail Model, Web Agent, Prefix Detection  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/](https://en.papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/)  
 
 ## TL;DR
 This paper constructs PolicyGuardBench, a 60k-scale dataset (5 domains, 733 standardized trajectories × 2195 atomic policies → 60,000 trajectory-policy pairs including cross-subdomain and prefix truncation settings). Based on Qwen3-4B-Instruct, the authors perform full-parameter SFT to create PolicyGuard-4B, a lightweight guardrail model. It achieves 90.14% accuracy and an 87.59% F1 score with a latency of 22.5 ms/sample, matching or exceeding 70B-class open-source models and Claude-Sonnet-4, while demonstrating strong cross-domain generalization (LODO OOD F1 $\approx$ 0.91).

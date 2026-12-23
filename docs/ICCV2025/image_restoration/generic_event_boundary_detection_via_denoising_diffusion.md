@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26b9b473d483b5b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/generic_event_boundary_detection_via_denoising_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/generic_event_boundary_detection_via_denoising_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generic Event Boundary Detection via Denoising Diffusion (DiffGEBD)
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.12084](https://arxiv.org/abs/2508.12084)  
 **Code**: [https://cvlab.postech.ac.kr/research/DiffGEBD](https://cvlab.postech.ac.kr/research/DiffGEBD)  
 **Area**: Image Restoration
-**Keywords**: Generic Event Boundary Detection, Diffusion Models, Classifier-Free Guidance, Diversity Evaluation, Temporal Self-Similarity
+**Keywords**: Generic Event Boundary Detection, Diffusion Models, Classifier-Free Guidance, Diversity Evaluation, Temporal Self-Similarity  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/generic_event_boundary_detection_via_denoising_diffusion/](https://en.papernotes.org/ICCV2025/image_restoration/generic_event_boundary_detection_via_denoising_diffusion/)  
 
 ## TL;DR
 

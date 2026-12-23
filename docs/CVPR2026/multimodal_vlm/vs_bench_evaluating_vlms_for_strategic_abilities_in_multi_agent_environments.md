@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b36c387d96e342a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # VS-Bench: Evaluating VLMs for Strategic Abilities in Multi-Agent Environments
 
 **Conference**: CVPR 2026 (Oral)  
 **arXiv**: [2506.02387](https://arxiv.org/abs/2506.02387)  
 **Code**: [GitHub](https://github.com/VS-Bench/VS-Bench)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Models, Multi-agent Evaluation, Game Theory, Strategic Reasoning, Benchmark
+**Keywords**: Vision-Language Models, Multi-agent Evaluation, Game Theory, Strategic Reasoning, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/)  
 
 ## TL;DR
 This paper introduces VS-Bench, a multimodal benchmark consisting of ten visualized game environments. It systematically evaluates the strategic capabilities of VLMs in multi-agent settings across three dimensions: perception, strategic reasoning, and decision-making. The study reveals that current state-of-the-art models still exhibit a significant gap from optimal performance in reasoning and decision-making.

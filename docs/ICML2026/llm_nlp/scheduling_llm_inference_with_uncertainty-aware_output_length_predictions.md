@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e147012724f0ada9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scheduling LLM Inference with Uncertainty-Aware Output Length Predictions
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.00499](https://arxiv.org/abs/2604.00499)  
 **Code**: https://github.com/Hyzheng-code/TIE  
 **Area**: LLM Efficiency / Inference Scheduling  
-**Keywords**: SJF Scheduling, Output Length Prediction, Heavy-tailed Distribution, log-t Distribution, CVaR
+**Keywords**: SJF Scheduling, Output Length Prediction, Heavy-tailed Distribution, log-t Distribution, CVaR  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/](https://en.papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/)  
 
 ## TL;DR
 This paper replaces the point estimation of "predicting a single output length" in LLM inference scheduling with log-t distribution fitting. It substitutes the output length in SJF with Tail Inflated Expectation (TIE), which incorporates a CVaR tail penalty. On LMSYS-Chat-1M, it reduces online per-token latency by $2.31\times$ compared to the strongest baseline LTR and improves offline SDG throughput by $1.42\times$.

@@ -14,13 +14,17 @@ content_hash: 0517599dd0812444
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpertMuon-Compass: Alignment-Guided Step Sizes for Mixture-of-Experts Training
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04140](https://arxiv.org/abs/2610.04140)  
 **OpenReview**: [https://openreview.net/forum?id=TZhaKP3ihm](https://openreview.net/forum?id=TZhaKP3ihm)  
 **Area**: Optimization  
-**Keywords**: Mixture-of-Experts, Muon Optimizer, Alignment-Guided Step Sizes, Matrix Orthogonalization, Distribution Shift
+**Keywords**: Mixture-of-Experts, Muon Optimizer, Alignment-Guided Step Sizes, Matrix Orthogonalization, Distribution Shift  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/](https://en.papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/)  
 
 ## TL;DR
 ExpertMuon-Compass (Compass) modulates each MoE expert's Muon step length using two scalar alignment factors—a cross-expert family factor and a direction-preserving scalar radius—preserving Muon's orthogonalized direction and single momentum buffer while matching or beating Muon and NorMuon in standard pretraining and yielding clear gains when expert data distributions shift.

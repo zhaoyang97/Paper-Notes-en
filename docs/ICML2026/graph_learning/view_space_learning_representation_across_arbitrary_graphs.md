@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dbcaf36aa197d95b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # View Space: Representation Learning Across Arbitrary Graphs
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.11561](https://arxiv.org/abs/2512.11561)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / Graph Neural Networks / Cross-domain Transfer  
-**Keywords**: Graph Representation Learning, Feature Heterogeneity, Fully Inductive Learning, View Space
+**Keywords**: Graph Representation Learning, Feature Heterogeneity, Fully Inductive Learning, View Space  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/](https://en.papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/)  
 
 ## TL;DR
 This paper proposes the concept of View Space, elevating graphs from 2 dimensions (node-feature) to 3 dimensions (node-feature-view) to achieve a unified representation across arbitrary feature dimensions and semantic graphs. This marks the first time a graph model can perform cross-domain reasoning without fine-tuning, similar to NLP/CV foundation models, outperforming GraphAny by an average of 8.93% across 27 downstream tasks.

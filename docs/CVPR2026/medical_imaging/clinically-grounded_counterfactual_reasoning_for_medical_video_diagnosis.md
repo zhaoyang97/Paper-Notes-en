@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 07070c3cdef7a2b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 07070c3cdef7a2b8
 **Code**: [Project Page](https://gaozzzz.github.io/MedVCR/) (Project Site)  
 **Area**: Medical Imaging  
 **Keywords**: Counterfactual Reasoning, Medical Video Diagnosis, Diffusion Models, Clinical Priors, Spatiotemporal Representation Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/](https://en.papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/)  
 
 ## TL;DR
 MEDVCR enables medical video diagnosis models to perform counterfactual reasoning similar to physicians (i.e., "how would this tissue look if it were benign?"). It utilizes diffusion models to synthesize tissue evolution under different pathological hypotheses, constrains representation learning with three clinical rules, and integrates the comparison of "factual observation vs. counterfactual hypothesis" into predictions. It improves Recall@1 / AP to 93.0% (+10.2%) and 94.8% (+2.6%) on hysteroscopic biopsy localization and colonoscopic polyp detection, respectively.

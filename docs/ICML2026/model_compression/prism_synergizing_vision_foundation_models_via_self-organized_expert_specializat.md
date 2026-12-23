@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1cfb9af5bcd44a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Synergizing Vision Foundation Models via Self-Organized Expert Specialization
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a1cfb9af5bcd44a7
 **Code**: https://github.com/robotyingtang/PRISM-VFM  
 **Area**: Multimodal VLM / Vision Foundation Model Distillation  
 **Keywords**: Multi-teacher distillation, Vision Foundation Models, MoE, Contextual routing, Gradient conflict  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/](https://en.papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/)  
 
 ## TL;DR
 PRISM distills three heterogeneous Vision Foundation Models (CLIP, SAM, and DINOv2) into a single ViT student. By employing a "dual-stream conditional MoE"—consisting of a shared anchor stream for gradient stability and a context-routed sparse expert stream for conflict resolution—experts self-organize to share consensus knowledge and branch for conflicting knowledge. It outperforms the previous SOTA, SAK, across all five tasks on PASCAL-Context.

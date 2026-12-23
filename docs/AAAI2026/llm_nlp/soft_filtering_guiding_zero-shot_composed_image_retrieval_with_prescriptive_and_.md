@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 232c11f15fcca933
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/soft_filtering_guiding_zero-shot_composed_image_retrieval_with_prescriptive_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/soft_filtering_guiding_zero-shot_composed_image_retrieval_with_prescriptive_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Filtering: Guiding Zero-Shot Composed Image Retrieval with Prescriptive and Proscriptive Prompts
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: 232c11f15fcca933
 - **Code**: [https://github.com/jjungyujin/SoFT](https://github.com/jjungyujin/SoFT)
 - **Area**: Multimodal Vision-Language Models / Composed Image Retrieval
 - **Keywords**: Zero-shot CIR, soft filtering, prescriptive constraints, proscriptive constraints, CLIP, LLM reranking
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/soft_filtering_guiding_zero-shot_composed_image_retrieval_with_prescriptive_and_/](https://en.papernotes.org/AAAI2026/llm_nlp/soft_filtering_guiding_zero-shot_composed_image_retrieval_with_prescriptive_and_/)
 
 ## TL;DR
 

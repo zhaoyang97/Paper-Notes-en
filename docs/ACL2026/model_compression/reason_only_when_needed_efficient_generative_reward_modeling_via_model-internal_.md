@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0aa81f3b3fb00f8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/reason_only_when_needed_efficient_generative_reward_modeling_via_model-internal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/reason_only_when_needed_efficient_generative_reward_modeling_via_model-internal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reason Only When Needed: Efficient Generative Reward Modeling via Model-Internal Uncertainty
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.10072](https://arxiv.org/abs/2604.10072)  
 **Code**: None  
 **Area**: Model Compression/LLM Efficiency  
-**Keywords**: Generative Reward Model, Dynamic CoT Triggering, Model-Internal Uncertainty, Discriminative Scoring, Inference Efficiency
+**Keywords**: Generative Reward Model, Dynamic CoT Triggering, Model-Internal Uncertainty, Discriminative Scoring, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/reason_only_when_needed_efficient_generative_reward_modeling_via_model-internal_/](https://en.papernotes.org/ACL2026/model_compression/reason_only_when_needed_efficient_generative_reward_modeling_via_model-internal_/)  
 
 ## TL;DR
 

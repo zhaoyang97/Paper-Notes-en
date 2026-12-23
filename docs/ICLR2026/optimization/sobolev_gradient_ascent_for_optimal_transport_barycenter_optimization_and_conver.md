@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5930f90432d4eab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sobolev Gradient Ascent for Optimal Transport: Barycenter Optimization and Convergence Analysis
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5930f90432d4eab9
 **Code**: Supplementary Material  
 **Area**: Optimal Transport / Barycenter Optimization  
 **Keywords**: Wasserstein Barycenter, Sobolev Gradient Ascent, Unconstrained Dual, Exact Optimal Transport, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver/](https://en.papernotes.org/ICLR2026/optimization/sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 321f9c8cfada62ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/pitfalls_of_scale_investigating_the_inverse_task_of_redefinition_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/pitfalls_of_scale_investigating_the_inverse_task_of_redefinition_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pitfalls of Scale: Investigating the Inverse Task of Redefinition in Large Language Models
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 321f9c8cfada62ef
 **Code**: —  
 **Area**: LLM/NLP, Evaluation of Reasoning  
 **Keywords**: inverse scaling, redefinition, anchoring, memorization, reasoning flexibility, physical constants  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/pitfalls_of_scale_investigating_the_inverse_task_of_redefinition_in_large_langua/](https://en.papernotes.org/ACL2025/llm_nlp/pitfalls_of_scale_investigating_the_inverse_task_of_redefinition_in_large_langua/)  
 
 ## TL;DR
 

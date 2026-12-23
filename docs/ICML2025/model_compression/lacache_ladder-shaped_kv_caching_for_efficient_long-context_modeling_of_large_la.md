@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2bcb6d05d909b8a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaCache: Ladder-Shaped KV Caching for Efficient Long-Context Modeling of Large Language Models
 
 **Conference**: ICML2025  
@@ -22,7 +25,8 @@ content_hash: 2bcb6d05d909b8a3
 **Code**: [GATECH-EIC/LaCache](https://github.com/GATECH-EIC/LaCache)  
 **Area**: Model Compression  
 **Keywords**: KV Cache Compression, Long-Context Inference, Ladder-Shaped Cache Pattern, Training-Free Optimization, Efficient LLM Inference  
-**Authors**: Dachuan Shi, Yonggan Fu, Xiangchi Yuan, Zhongzhi Yu, Haoran You, Sixu Li, Xin Dong, Jan Kautz, Pavlo Molchanov, Yingyan (Celine) Lin
+**Authors**: Dachuan Shi, Yonggan Fu, Xiangchi Yuan, Zhongzhi Yu, Haoran You, Sixu Li, Xin Dong, Jan Kautz, Pavlo Molchanov, Yingyan (Celine) Lin  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la/](https://en.papernotes.org/ICML2025/model_compression/lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la/)  
 
 ## TL;DR
 

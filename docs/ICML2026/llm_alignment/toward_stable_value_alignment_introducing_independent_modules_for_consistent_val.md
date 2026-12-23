@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9b309dbe83bed46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/toward_stable_value_alignment_introducing_independent_modules_for_consistent_val/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/toward_stable_value_alignment_introducing_independent_modules_for_consistent_val/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Stable Value Alignment: Introducing Independent Modules for Consistent Value Guidance
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.11712](https://arxiv.org/abs/2605.11712)  
 **Code**: https://github.com/Clervils/SVGT.git (Available)  
 **Area**: LLM Alignment / RLHF Alternatives / Inference-time Guidance  
-**Keywords**: Value Alignment, Inference-time Guidance, Bridge Tokens, Independent Value Modules, Safety
+**Keywords**: Value Alignment, Inference-time Guidance, Bridge Tokens, Independent Value Modules, Safety  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/toward_stable_value_alignment_introducing_independent_modules_for_consistent_val/](https://en.papernotes.org/ICML2026/llm_alignment/toward_stable_value_alignment_introducing_independent_modules_for_consistent_val/)  
 
 ## TL;DR
 This paper proposes SVGT, which shifts value alignment from "embedding in backbone parameters/activations" to "attaching an independent value module." It first continuously determines safety directions within an isolated value space based on current hidden states, and then explicitly guides generation trajectories using a set of learnable Bridge Tokens as attention anchors. Across four backbones, it consistently reduces toxicity scores by over 70% with almost no loss in fluency.

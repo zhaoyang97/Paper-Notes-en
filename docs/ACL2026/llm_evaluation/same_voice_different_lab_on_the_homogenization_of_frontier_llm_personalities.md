@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2b41a250bb3c9d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Same Voice, Different Lab: On the Homogenization of Frontier LLM Personalities
 
 **Conference**: ACL2026  
 **arXiv**: [2605.02897](https://arxiv.org/abs/2605.02897)  
 **Code**: https://github.com/p3rciv3l/character_elicitation  
 **Area**: LLM Evaluation / Human-Computer Interaction / Model Personality  
-**Keywords**: LLM personality, trait ELO, personality homogenization, character training, user experience
+**Keywords**: LLM personality, trait ELO, personality homogenization, character training, user experience  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/](https://en.papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/)  
 
 ## TL;DR
 This paper uses an external ELO preference evaluation of 144 personality traits to find that nine frontier LLMs, despite originating from different laboratories, generally converge toward a "structured, systematic, and precise" assistant-like personality. Distinctions are primarily concentrated in mid-range stylistic traits such as being poetic or playful.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92fb79fcc7e7e77b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/dora_sampling_and_benchmarking_for_3d_shape_variational_auto-encoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/dora_sampling_and_benchmarking_for_3d_shape_variational_auto-encoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dora: Sampling and Benchmarking for 3D Shape Variational Auto-Encoders
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.17808](https://arxiv.org/abs/2412.17808)  
 **Code**: [https://aruichen.github.io/Dora](https://aruichen.github.io/Dora)  
 **Area**: LLM Evaluation  
-**Keywords**: 3D shape reconstruction, VAE, sharp edge sampling, cross-attention, benchmark
+**Keywords**: 3D shape reconstruction, VAE, sharp edge sampling, cross-attention, benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/dora_sampling_and_benchmarking_for_3d_shape_variational_auto-encoders/](https://en.papernotes.org/CVPR2025/llm_nlp/dora_sampling_and_benchmarking_for_3d_shape_variational_auto-encoders/)  
 
 ## TL;DR
 Proposes Dora-VAE, which focuses on sharp geometric edge regions via Sharp Edge Sampling (SES) and handles uniform and salient sampled points separately using Dual Cross-Attention. It achieves superior 3D shape reconstruction quality with only 1,280 latent codes (8× fewer than XCube-VAE's 10,000+), while establishing a new evaluation benchmark, Dora-Bench.

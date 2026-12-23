@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2fa0ac842492aa0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Textual Bayes: Quantifying Prompt Uncertainty in LLM-based Systems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VPmsAr1OTl](https://openreview.net/forum?id=VPmsAr1OTl)  
 **Area**: LLM Evaluation / Uncertainty Quantification  
-**Keywords**: Bayesian Inference, Prompt Uncertainty, MCMC, Calibration, Black-box LLMs
+**Keywords**: Bayesian Inference, Prompt Uncertainty, MCMC, Calibration, Black-box LLMs  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/](https://en.papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/)  
 
 ## TL;DR
 This paper treats prompts in LLM systems as "textual parameters $\theta$" within a statistical model and performs Bayesian inference using a small training set. It proposes a textual MCMC algorithm, MHLP (Metropolis-Hastings through LLM Proposals), to sample from the prompt posterior. This achieves principled quantification of predictions and uncertainty for black-box LLMs, outperforming several frequentist baselines in both accuracy and calibration (ECE/SECE).

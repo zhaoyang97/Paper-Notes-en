@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3da51f9bd429d80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TagRAG: Tag-guided Hierarchical Knowledge Graph Retrieval-Augmented Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.05254](https://arxiv.org/abs/2601.05254)  
 **Code**: None  
 **Area**: Graph Learning / Graph RAG  
-**Keywords**: GraphRAG, Hierarchical Tag Chain, Knowledge Graph Retrieval, Incremental Update, Lightweight RAG
+**Keywords**: GraphRAG, Hierarchical Tag Chain, Knowledge Graph Retrieval, Incremental Update, Lightweight RAG  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/](https://en.papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/)  
 
 ## TL;DR
 TagRAG replaces expensive entity community partitioning and global graph summarization in GraphRAG with "object tags + domain tag chains." While significantly reducing construction and retrieval costs, it maintains global knowledge integration capabilities and achieves higher win rates than NaiveRAG, GraphRAG, LightRAG, and MiniRAG on four UltraDomain datasets using the small model Qwen3-4B.

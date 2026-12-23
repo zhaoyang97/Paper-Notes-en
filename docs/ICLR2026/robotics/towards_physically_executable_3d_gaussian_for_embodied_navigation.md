@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bef1e39dddf502a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Physically Executable 3D Gaussian for Embodied Navigation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HB6KvsqcAn](https://openreview.net/forum?id=HB6KvsqcAn)  
 **Code**: https://sage-3d.github.io  
 **Area**: Robotics  
-**Keywords**: 3D Gaussian Splatting, Vision-Language Navigation, Physical Simulation, Semantic Annotation, Embodied AI
+**Keywords**: 3D Gaussian Splatting, Vision-Language Navigation, Physical Simulation, Semantic Annotation, Embodied AI  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/](https://en.papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/)  
 
 ## TL;DR
 This paper proposes the SAGE-3D paradigm, upgrading 3DGS from a "rendering-only" scene representation to an environment for training and evaluating embodied agents by adding **object-level semantics** and **physical collision structures**. It releases the InteriorGS dataset with 1k annotated scenes and SAGE-Bench, the first 3DGS-based VLN benchmark (2M trajectory-instruction pairs).

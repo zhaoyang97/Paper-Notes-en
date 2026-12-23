@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c7f0278554b4a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/context_tuning_for_in-context_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/context_tuning_for_in-context_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Tuning for In-Context Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.04221](https://arxiv.org/abs/2507.04221)  
 **Code**: [https://agenticlearning.ai/context-tuning](https://agenticlearning.ai/context-tuning)  
 **Area**: Model Compression  
-**Keywords**: In-context learning, prompt tuning, Prefix Tuning, KV Cache optimization, parameter-efficient adaptation
+**Keywords**: In-context learning, prompt tuning, Prefix Tuning, KV Cache optimization, parameter-efficient adaptation  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/context_tuning_for_in-context_optimization/](https://en.papernotes.org/ICML2025/model_compression/context_tuning_for_in-context_optimization/)  
 
 ## TL;DR
 

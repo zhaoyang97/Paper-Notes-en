@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dc94096758d45c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/) for clean math rendering, diagrams, and cross-venue search.
+
 # Browsing Like Human: A Multimodal Web Agent with Experiential Fast-and-Slow Thinking
 
 **Conference**: ACL 2025  
 **Link**: [ACL Anthology](https://aclanthology.org/2025.acl-long.697/)  
 **Code**: None  
 **Area**: LLM Agent / Web Navigation / Multimodal Reasoning  
-**Keywords**: Web Agent, Fast-and-Slow Thinking, Experiential Learning, Multimodal, Web Navigation
+**Keywords**: Web Agent, Fast-and-Slow Thinking, Experiential Learning, Multimodal, Web Navigation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/](https://en.papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/)  
 
 ## TL;DR
 

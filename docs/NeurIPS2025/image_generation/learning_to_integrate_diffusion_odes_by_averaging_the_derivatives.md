@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b96cebf82aa1450
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Integrate Diffusion ODEs by Averaging the Derivatives
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.14502](https://arxiv.org/abs/2505.14502)  
 **Code**: [GitHub](https://github.com/poppuppy/secant-expectation)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Diffusion model acceleration, secant loss, ODE integration, Monte Carlo integration, Picard iteration
+**Keywords**: Diffusion model acceleration, secant loss, ODE integration, Monte Carlo integration, Picard iteration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/](https://en.papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/)  
 
 ## TL;DR
 

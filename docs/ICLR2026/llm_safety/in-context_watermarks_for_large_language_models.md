@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eb05f9e32e7a3228
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Watermarks for Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: eb05f9e32e7a3228
 **Code**: [https://github.com/yepengliu/In-Context-Watermarks](https://github.com/yepengliu/In-Context-Watermarks)  
 **Area**: LLM Security / Text Watermarking / Content Provenance  
 **Keywords**: In-Context Watermark, Black-box Watermarking, Prompt Engineering, Indirect Prompt Injection, AI Generation Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/)  
 
 ## TL;DR
 This paper proposes In-Context Watermark (ICW), which enables any black-box LLM to embed detectable invisible watermarks into outputs **solely through meticulously designed prompts**, without requiring access to the decoding process. Its practical utility is demonstrated in the typical scenario of "detecting AI-generated reviews in academic peer review."

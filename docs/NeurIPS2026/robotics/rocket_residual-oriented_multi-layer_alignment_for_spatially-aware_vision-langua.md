@@ -13,13 +13,17 @@ tags:
   - "Gradient Conflict"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.17951](https://arxiv.org/abs/2602.17951)  
 **Code**: [https://github.com/CASE-Lab-UMD/ROCKET-VLA](https://github.com/CASE-Lab-UMD/ROCKET-VLA)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Embodied AI, Vision-Language-Action Models, Representation Alignment, Residual Stream, Gradient Conflict
+**Keywords**: Embodied AI, Vision-Language-Action Models, Representation Alignment, Residual Stream, Gradient Conflict  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/](https://en.papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/)  
 
 ## TL;DR
 ROCKET introduces a residual-oriented multi-layer representation alignment framework that eliminates cross-layer gradient interference via a shared projector and balances depth-wise supervision using Matryoshka-style sparse activation, achieving a 98.5% state-of-the-art success rate on LIBERO with only ~4% of previous training compute.

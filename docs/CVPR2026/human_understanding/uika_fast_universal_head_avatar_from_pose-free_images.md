@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 22b9b6205e0699ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # UIKA: Fast Universal Head Avatar from Pose-Free Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.07603](https://arxiv.org/abs/2601.07603)  
 **Code**: https://zijian-wu.github.io/uika-page/ (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, Head Avatar, Feed-forward Reconstruction, Pose-free, UV Attention, Drivable Avatar
+**Keywords**: 3D Gaussian Splatting, Head Avatar, Feed-forward Reconstruction, Pose-free, UV Attention, Drivable Avatar  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/](https://en.papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/)  
 
 ## TL;DR
 UIKA proposes a feed-forward drivable 3D Gaussian head avatar model. It projects an arbitrary number of "pose-free" input images (single image, multi-view, or mobile video) into a shared UV space via per-pixel face UV correspondence. A UV attention branch aggregates multi-view information to decode canonical space Gaussians, enabling reconstruction in a single forward pass and real-time driving at 220 FPS. It outperforms existing SOTA in both monocular and multi-view settings.

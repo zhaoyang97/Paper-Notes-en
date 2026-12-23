@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0a36820edef0f2d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MicroVerse: A Preliminary Exploration Toward a Micro-World Simulation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0a36820edef0f2d4
 **Code**: [https://github.com/FreedomIntelligence/MicroVerse](https://github.com/FreedomIntelligence/MicroVerse)  
 **Area**: Video Generation / Micro-World Simulation / Biomedicine  
 **Keywords**: Micro-world simulation, Video generation, Rubric benchmark, Biomedicine, World models  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/](https://en.papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/)  
 
 ## TL;DR
 This paper introduces the concept of "Micro-World Simulation" for the first time. It constructs a fine-grained rubric benchmark (MicroWorldBench), an expert-verified dataset (MicroSim-10K), and fine-tunes a micro-scale video generation model (MicroVerse) based on Wan2.1. It reveals and bridges the gap where current SOTA video models appear "visually plausible but physically/biologically incorrect" in simulating micro-biological mechanisms.

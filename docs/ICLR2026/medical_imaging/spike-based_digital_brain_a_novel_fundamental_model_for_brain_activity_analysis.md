@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a059bbbc3f746e7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spike-based Digital Brain: A Novel Fundamental Model for Brain Activity Analysis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Mkjcuo6PN4](https://openreview.net/forum?id=Mkjcuo6PN4)  
 **Code**: https://github.com/UAIBC-Brain/Spike-DB  
 **Area**: Medical Imaging / Spiking Neural Networks / fMRI Brain Activity Modeling  
-**Keywords**: Digital Brain, Spiking Neural Networks, fMRI, Self-supervised Prediction, Effective Connectivity
+**Keywords**: Digital Brain, Spiking Neural Networks, fMRI, Self-supervised Prediction, Effective Connectivity  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/](https://en.papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/)  
 
 ## TL;DR
 This paper proposes Spike-DB, which introduces the spiking computation paradigm into fMRI time-series modeling. By using spiking neurons simulated with IIR filters to encode BOLD signals into spike trains, it employs an "anchor region $\rightarrow$ target region" self-supervised prediction framework to learn temporal driving relationships between brain regions. It achieves high-precision brain activity prediction, disease classification, anomalous region identification, and effective connectivity inference on epilepsy and Alzheimer's (ADNI) datasets.

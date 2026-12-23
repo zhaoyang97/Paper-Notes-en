@@ -14,13 +14,17 @@ content_hash: a9ea06ab74ef3666
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/whatif-bench_benchmarking_intervention-aware_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/whatif-bench_benchmarking_intervention-aware_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # WhatIf-Bench: Benchmarking Intervention-Aware Time Series Forecasting
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.26582](https://arxiv.org/abs/2610.26582)  
 **OpenReview**: [https://openreview.net/forum?id=d2mhNurONL](https://openreview.net/forum?id=d2mhNurONL)  
 **Area**: Time Series  
-**Keywords**: time series forecasting, intervention-aware forecasting, time series foundation models, scenario analysis, extrapolation benchmark
+**Keywords**: time series forecasting, intervention-aware forecasting, time series foundation models, scenario analysis, extrapolation benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/whatif-bench_benchmarking_intervention-aware_time_series_forecasting/](https://en.papernotes.org/ICLR2027/time_series/whatif-bench_benchmarking_intervention-aware_time_series_forecasting/)  
 
 ## TL;DR
 WhatIf-Bench introduces a semi-synthetic benchmark of 37,665 controlled tasks built on four mechanistic simulators to evaluate intervention-aware forecasting, showing that frontier LLMs and time series foundation models perform strongly on seen covariate patterns (Replay) yet suffer sharp degradation when extrapolating to unseen covariate values (Novel, dropping from 48%–85% to -7%–50% skill).

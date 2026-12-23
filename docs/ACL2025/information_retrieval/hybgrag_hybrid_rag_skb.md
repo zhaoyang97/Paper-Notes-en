@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a48da17a71bd0da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/hybgrag_hybrid_rag_skb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/hybgrag_hybrid_rag_skb/) for clean math rendering, diagrams, and cross-venue search.
+
 # HybGRAG: Hybrid Retrieval-Augmented Generation on Textual and Relational Knowledge Bases
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.16311](https://arxiv.org/abs/2412.16311)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: RAG, Graph RAG, hybrid question answering, semi-structured knowledge base, self-reflection
+**Keywords**: RAG, Graph RAG, hybrid question answering, semi-structured knowledge base, self-reflection  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/hybgrag_hybrid_rag_skb/](https://en.papernotes.org/ACL2025/information_retrieval/hybgrag_hybrid_rag_skb/)  
 
 ## TL;DR
 This paper proposes HybGRAG, a method that leverages both textual and relational information through a Retriever Bank, coupled with a Critic module's self-reflection to iteratively correct question routing errors, achieving an average Hit@1 improvement of 51% on hybrid question answering tasks over semi-structured knowledge bases.

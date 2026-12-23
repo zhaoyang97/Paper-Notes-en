@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61e6249c8533669e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/trigreason_trigger-based_collaboration_between_small_and_large_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/trigreason_trigger-based_collaboration_between_small_and_large_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrigReason: Trigger-Based Collaboration between Small and Large Reasoning Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.14847](https://arxiv.org/abs/2604.14847)  
 **Code**: [https://github.com/QQQ-yi/TrigReason](https://github.com/QQQ-yi/TrigReason)  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Acceleration, Small-Large Model Collaboration, Speculative Reasoning, Event-Triggered, Reasoning Models
+**Keywords**: Reasoning Acceleration, Small-Large Model Collaboration, Speculative Reasoning, Event-Triggered, Reasoning Models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/trigreason_trigger-based_collaboration_between_small_and_large_reasoning_models/](https://en.papernotes.org/ACL2026/llm_reasoning/trigreason_trigger-based_collaboration_between_small_and_large_reasoning_models/)  
 
 ## TL;DR
 

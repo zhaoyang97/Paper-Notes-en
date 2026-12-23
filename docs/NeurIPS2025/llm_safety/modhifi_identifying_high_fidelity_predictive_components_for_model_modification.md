@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: baefb4bd4a8aaa32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/modhifi_identifying_high_fidelity_predictive_components_for_model_modification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/modhifi_identifying_high_fidelity_predictive_components_for_model_modification/) for clean math rendering, diagrams, and cross-venue search.
+
 # ModHiFi: Identifying High Fidelity Predictive Components for Model Modification
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -23,7 +26,8 @@ content_hash: baefb4bd4a8aaa32
 **Code**: [DhruvaKashyap/modhifi](https://github.com/DhruvaKashyap/modhifi)  
 **Authors**: Dhruva Kashyap, Chaitanya Murti, Pranav Nayak, Tanay Narshana, Chiranjib Bhattacharyya (IISc, HP AI Lab, Google)
 **Area**: Model Compression
-**Keywords**: model modification, structured pruning, machine unlearning, subset fidelity, Lipschitz continuity, synthetic data
+**Keywords**: model modification, structured pruning, machine unlearning, subset fidelity, Lipschitz continuity, synthetic data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/modhifi_identifying_high_fidelity_predictive_components_for_model_modification/](https://en.papernotes.org/NeurIPS2025/llm_safety/modhifi_identifying_high_fidelity_predictive_components_for_model_modification/)  
 
 ## TL;DR
 

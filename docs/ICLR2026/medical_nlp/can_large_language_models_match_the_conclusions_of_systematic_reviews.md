@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b05fb0a4229fb202
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Large Language Models Match the Conclusions of Systematic Reviews?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b05fb0a4229fb202
 **Code/Data**: MedEvidence Benchmark (public release promised)  
 **Area**: Medical NLP / LLM Evaluation Benchmark  
 **Keywords**: Systematic Reviews, Evidence-based Medicine, LLM Evaluation, Evidence Synthesis, Scientific Skepticism, MedEvidence  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/](https://en.papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/)  
 
 ## TL;DR
 The authors constructed the **MedEvidence** benchmark—rewriting conclusions from 100 Cochrane Systematic Reviews (SRs) into 284 closed-ended questions paired with their source studies. This allows LLMs to replicate expert conclusions under "same material" controlled conditions. Evaluating 25 LLMs revealed: reasoning models are not necessarily better, marginal gains diminish with model size, and medical fine-tuning often decreases performance. Models generally lack "scientific skepticism" regarding low-quality evidence, failing to match expert conclusions in at least 37% of cases.

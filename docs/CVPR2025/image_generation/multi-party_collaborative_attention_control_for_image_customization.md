@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: bed1615f05a8156b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/multi-party_collaborative_attention_control_for_image_customization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/multi-party_collaborative_attention_control_for_image_customization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-party Collaborative Attention Control for Image Customization
+
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/multi-party_collaborative_attention_control_for_image_customization/](https://en.papernotes.org/CVPR2025/image_generation/multi-party_collaborative_attention_control_for_image_customization/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: a9683f75610514f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Bias of Mirror Flow in Homogeneous Neural Networks: Sparse and Dense Feature Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.19458](https://arxiv.org/abs/2605.19458)  
 **Area**: Learning Theory  
-**Keywords**: mirror flow, implicit bias, homogeneous neural networks, max-margin, feature learning
+**Keywords**: mirror flow, implicit bias, homogeneous neural networks, max-margin, feature learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/](https://en.papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/)  
 
 ## TL;DR
 This paper derives a conserved dual balance equation for mirror flow in homogeneous neural networks via convex duality, defines the induced Q-margin, and proves directional convergence to max-margin KKT points, unifying sparse and dense feature learning across different mirror potentials.

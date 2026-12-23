@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 182dd1043835670b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/dual_mixture-of-experts_framework_for_discrete-time_survival_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/dual_mixture-of-experts_framework_for_discrete-time_survival_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Mixture-of-Experts Framework for Discrete-Time Survival Analysis
 
 **Conference**: NeurIPS 2025 (TS4H Workshop)
 **arXiv**: [2510.26014](https://arxiv.org/abs/2510.26014)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: Survival Analysis, Mixture-of-Experts, Discrete Time, Patient Heterogeneity, Breast Cancer
+**Keywords**: Survival Analysis, Mixture-of-Experts, Discrete Time, Patient Heterogeneity, Breast Cancer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/dual_mixture-of-experts_framework_for_discrete-time_survival_analysis/](https://en.papernotes.org/NeurIPS2025/medical_imaging/dual_mixture-of-experts_framework_for_discrete-time_survival_analysis/)  
 
 ## TL;DR
 This paper proposes a Dual Mixture-of-Experts (Dual MoE) framework for discrete-time survival analysis, combining a feature encoder MoE (for modeling patient subgroup heterogeneity) with a hazard network MoE (for capturing temporal dynamics). The framework achieves improvements of up to 0.04 in time-dependent C-index on the METABRIC and GBSG breast cancer datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67df36b6c102e12f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/humoto_a_4d_dataset_of_mocap_human_object_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/humoto_a_4d_dataset_of_mocap_human_object_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # HUMOTO: A 4D Dataset of Mocap Human Object Interactions
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.10414](https://arxiv.org/abs/2504.10414)  
 **Code**: [https://jiaxin-lu.github.io/humoto/](https://jiaxin-lu.github.io/humoto/)  
 **Area**: Human Understanding / Human-Object Interaction
-**Keywords**: HOI dataset, motion capture, hand pose, multi-object interaction, LLM script generation
+**Keywords**: HOI dataset, motion capture, hand pose, multi-object interaction, LLM script generation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/humoto_a_4d_dataset_of_mocap_human_object_interactions/](https://en.papernotes.org/ICCV2025/human_understanding/humoto_a_4d_dataset_of_mocap_human_object_interactions/)  
 
 ## TL;DR
 

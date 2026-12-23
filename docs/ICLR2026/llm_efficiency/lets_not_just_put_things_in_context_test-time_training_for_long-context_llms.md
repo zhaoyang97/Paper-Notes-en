@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a210574431f4e4a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let's (not) just put things in Context: Test-time Training for Long-context LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a210574431f4e4a0
 **Code**: To be confirmed  
 **Area**: Efficient LLM Inference / Long Context / Test-time Training  
 **Keywords**: Long Context, Test-time Training, Inference-time Compute, KV cache, score dilution, query-only TTT  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/](https://en.papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/)  
 
 ## TL;DR
 This paper identifies that retrieval failure in long-context LLMs stems from the **score dilution** of static self-attention (distractor tokens dilute the attention quality on the target) and demonstrates that "thinking tokens" cannot fix this issue. It proposes **query-only Test-time Training (qTTT)**—caching KV during a single prefill, then performing a few gradient updates solely on the query projection matrix with fixed KV. Under an equivalent FLOP budget, qTTT significantly outperforms thinking tokens by redistributing inference-time compute from "generating more tokens" to "a few targeted query updates."

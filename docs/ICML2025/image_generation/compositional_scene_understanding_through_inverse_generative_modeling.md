@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f5d08461dfdbec34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/compositional_scene_understanding_through_inverse_generative_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/compositional_scene_understanding_through_inverse_generative_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Scene Understanding through Inverse Generative Modeling
 
 **Conference**: ICML2025  
@@ -22,6 +25,7 @@ content_hash: f5d08461dfdbec34
 **Code**: [energy-based-model/compositional-inference](https://energy-based-model.github.io/compositional-inference)  
 **Area**: Image Generation  
 **Keywords**: compositional generation, inverse generative modeling, diffusion models, scene understanding, object discovery  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/compositional_scene_understanding_through_inverse_generative_modeling/](https://en.papernotes.org/ICML2025/image_generation/compositional_scene_understanding_through_inverse_generative_modeling/)  
 
 ## TL;DR
 

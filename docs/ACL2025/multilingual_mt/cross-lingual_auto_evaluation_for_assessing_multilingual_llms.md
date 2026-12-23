@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a51b7d8a4df5a442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_auto_evaluation_for_assessing_multilingual_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_auto_evaluation_for_assessing_multilingual_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Lingual Auto Evaluation for Assessing Multilingual LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.13394](https://arxiv.org/abs/2410.13394)  
 **Code**: [github.com/CIA](https://github.com/CIA) / [huggingface.co/CIA-Suite](https://huggingface.co/CIA-Suite)  
 **Area**: LLM NLP / Multilingual Evaluation  
-**Keywords**: Cross-Lingual Evaluation, Multilingual LLM, Evaluator LLM, Reference-Based, Weight Merging, Low-Resource Languages
+**Keywords**: Cross-Lingual Evaluation, Multilingual LLM, Evaluator LLM, Reference-Based, Weight Merging, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_auto_evaluation_for_assessing_multilingual_llms/](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_auto_evaluation_for_assessing_multilingual_llms/)  
 
 ## TL;DR
 

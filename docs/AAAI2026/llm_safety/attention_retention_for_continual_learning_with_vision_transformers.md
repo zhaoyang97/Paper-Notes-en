@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57508e33fc36246d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Retention for Continual Learning with Vision Transformers
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.05454](https://arxiv.org/abs/2602.05454)  
 **Code**: None  
 **Area**: LLM Safety
-**Keywords**: Continual Learning, Vision Transformer, Attention Retention, Catastrophic Forgetting, Gradient Masking
+**Keywords**: Continual Learning, Vision Transformer, Attention Retention, Catastrophic Forgetting, Gradient Masking  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/](https://en.papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/)  
 
 ## TL;DR
 This paper proposes ARCL-ViT, a framework that prevents attention drift in Vision Transformers during continual learning via a two-step strategy of attention mask generation and gradient masking. It achieves state-of-the-art results on ImageNet-R and CIFAR-100, demonstrating that preserving attention patterns is key to mitigating catastrophic forgetting.

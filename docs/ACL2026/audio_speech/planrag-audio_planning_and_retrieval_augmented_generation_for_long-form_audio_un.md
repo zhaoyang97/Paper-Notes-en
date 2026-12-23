@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e34c6440c2691f2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/planrag-audio_planning_and_retrieval_augmented_generation_for_long-form_audio_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/planrag-audio_planning_and_retrieval_augmented_generation_for_long-form_audio_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlanRAG-Audio: Planning and Retrieval Augmented Generation for Long-form Audio Understanding
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.20414](https://arxiv.org/abs/2605.20414)  
 **Code**: Data and code are stated to be released upon acceptance  
 **Area**: Long-form Audio Understanding / Audio RAG  
-**Keywords**: Long-form Audio Understanding, Retrieval Planning, Structured Audio Database, SQL Retrieval, Multimodal Audio Reasoning
+**Keywords**: Long-form Audio Understanding, Retrieval Planning, Structured Audio Database, SQL Retrieval, Multimodal Audio Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/planrag-audio_planning_and_retrieval_augmented_generation_for_long-form_audio_un/](https://en.papernotes.org/ACL2026/audio_speech/planrag-audio_planning_and_retrieval_augmented_generation_for_long-form_audio_un/)  
 
 ## TL;DR
 PlanRAG-Audio reformulates long-form audio understanding as a process of "planning which modalities and time segments to query, then retrieving evidence from a structured audio database." This reduces the LLM input for a 60-minute audio from approximately 115k tokens to about 1k tokens, while significantly improving performance in speaker counting, event ordering, and speaker-constrained QA.

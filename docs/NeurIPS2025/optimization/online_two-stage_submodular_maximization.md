@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f2f519ce55720c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Two-Stage Submodular Maximization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19480](https://arxiv.org/abs/2510.19480)  
 **Code**: [GitHub](https://github.com/jasonNikolaou/online-two-stage-sub-max)  
 **Area**: Optimization / Submodular Functions / Online Learning
-**Keywords**: submodular maximization, online learning, two-stage optimization, regret minimization, matroid constraints
+**Keywords**: submodular maximization, online learning, two-stage optimization, regret minimization, matroid constraints  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/](https://en.papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/)  
 
 ## TL;DR
 This paper introduces the Online Two-Stage Submodular Maximization (O2SSM) problem for the first time, and proposes the RAOCO algorithm for Weighted Threshold Potential (WTP) functions. By combining fractional relaxation with randomized pipage rounding, RAOCO achieves sublinear $(1-1/e)^2$-regret in polynomial time, while also improving the approximation ratio for the offline problem.

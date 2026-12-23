@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7f99ade3a5762d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # D$^2$USt3R: Enhancing 3D Reconstruction for Dynamic Scenes
 
 **Conference**: NEURIPS2025
 **arXiv**: [2504.06264](https://arxiv.org/abs/2504.06264)  
 **Code**: [cvlab-kaist/DDUSt3R](https://cvlab-kaist.github.io/DDUSt3R)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: dynamic 3D reconstruction, pointmap regression, dense correspondence, optical flow, DUSt3R
+**Keywords**: dynamic 3D reconstruction, pointmap regression, dense correspondence, optical flow, DUSt3R  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/)  
 
 ## TL;DR
 This paper proposes the Static-Dynamic Aligned Pointmap (SDAP) representation, which unifies 3D alignment of static and dynamic regions into a single framework, enabling DUSt3R-based methods to achieve accurate dense 3D reconstruction and correspondence estimation in dynamic scenes.

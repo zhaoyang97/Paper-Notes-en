@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4e1c03f57c9008fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Node-Based Editing for Multimodal Generation of Text, Audio, Image, and Video
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03227](https://arxiv.org/abs/2511.03227)  
 **Code**: Expected to be released  
 **Area**: Human-Computer Interaction / AI-Assisted Creation
-**Keywords**: Node graph interface, narrative generation, multimodal generation, human-AI collaboration
+**Keywords**: Node graph interface, narrative generation, multimodal generation, human-AI collaboration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/](https://en.papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/)  
 
 ## TL;DR
 

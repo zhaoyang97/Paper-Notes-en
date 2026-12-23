@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fc08e4306fc24c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focus-N-Fix: Region-Aware Fine-Tuning for Text-to-Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06481](https://arxiv.org/abs/2501.06481)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Region-aware fine-tuning, reward fine-tuning, safe generation, artifact correction, diffusion models
+**Keywords**: Region-aware fine-tuning, reward fine-tuning, safe generation, artifact correction, diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/](https://en.papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/)  
 
 ## TL;DR
 Proposes Focus-N-Fix, a region-aware fine-tuning method for T2I models. By localizing problematic regions and constraining non-problematic regions to remain unchanged, it achieves precise correction of local quality issues (such as artifacts, over-sexualization, and violence) while avoiding catastrophic forgetting and reward hacking induced by global fine-tuning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4072c1d4f0ce8605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiFileTest: A Multi-File-Level LLM Unit Test Generation Benchmark and Impact of Error Fixing Mechanisms
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2502.06556](https://arxiv.org/abs/2502.06556)  
 **Code**: [GitHub](https://github.com/MultiFileTest)  
 **Area**: LLM Evaluation  
-**Keywords**: Unit test generation, multi-file benchmark, cross-file dependency, error fixing, code quality
+**Keywords**: Unit test generation, multi-file benchmark, cross-file dependency, error fixing, code quality  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/](https://en.papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/)  
 
 ## TL;DR
 Ours proposes MultiFileTest, the first multi-file level LLM unit test generation benchmark, covering 20 projects each for Python/Java/JavaScript. It evaluates 11 frontier LLMs and analyzes the impact of manual fixing and self-repair mechanisms on test quality, revealing that even the strongest models exhibit numerous basic executability errors.

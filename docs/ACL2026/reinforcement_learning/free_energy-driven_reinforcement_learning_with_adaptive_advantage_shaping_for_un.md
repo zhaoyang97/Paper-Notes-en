@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d370ab3a5a68255e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free Energy-Driven Reinforcement Learning with Adaptive Advantage Shaping for Unsupervised Reasoning in LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.04065](https://arxiv.org/abs/2605.04065)  
 **Code**: Not yet released  
 **Area**: Reinforcement Learning / Unsupervised RL / LLM Reasoning / GRPO  
-**Keywords**: Free Energy Principle, Unsupervised RL, Advantage Shaping, GRPO, Self-improvement
+**Keywords**: Free Energy Principle, Unsupervised RL, Advantage Shaping, GRPO, Self-improvement  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/](https://en.papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/)  
 
 ## TL;DR
 FREIA introduces the Free Energy Principle (FEP) into label-free RL fine-tuning, simultaneously addressing the premature convergence of traditional majority voting/confidence rewards and the advantage estimation mismatch during training. It employs a "consensus + exploration" adaptive reward (FER) and adaptive advantage shaping (AAS) based on reward distribution skewness, achieving performance comparable to or better than supervised GRPO across 3 reasoning tasks and 9 datasets.

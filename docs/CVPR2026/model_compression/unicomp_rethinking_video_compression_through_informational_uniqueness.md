@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2d11635c5bc34ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/unicomp_rethinking_video_compression_through_informational_uniqueness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/unicomp_rethinking_video_compression_through_informational_uniqueness/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniComp: Rethinking Video Compression Through Informational Uniqueness
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.03575](https://arxiv.org/abs/2512.03575)  
 **Code**: [TimeMarker-LLM/UniComp](https://github.com/TimeMarker-LLM/UniComp)  
 **Area**: Model Compression  
-**Keywords**: Visual token compression, informational uniqueness, video understanding, MLLM efficiency, plug-and-play
+**Keywords**: Visual token compression, informational uniqueness, video understanding, MLLM efficiency, plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/unicomp_rethinking_video_compression_through_informational_uniqueness/](https://en.papernotes.org/CVPR2026/model_compression/unicomp_rethinking_video_compression_through_informational_uniqueness/)  
 
 ## TL;DR
 

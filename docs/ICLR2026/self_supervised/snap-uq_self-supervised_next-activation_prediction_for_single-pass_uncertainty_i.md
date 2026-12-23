@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3f3e2d92452dc389
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # SNAP-UQ: Self-supervised Next-Activation Prediction for Single-Pass Uncertainty
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.12907](https://arxiv.org/abs/2508.12907)  
 **Code**: None  
 **Area**: Self-supervised  
-**Keywords**: Uncertainty Estimation, TinyML, Single-pass, Self-supervised, Microcontroller Deployment, OOD Detection
+**Keywords**: Uncertainty Estimation, TinyML, Single-pass, Self-supervised, Microcontroller Deployment, OOD Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/](https://en.papernotes.org/ICLR2026/self_supervised/snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/)  
 
 ## TL;DR
 

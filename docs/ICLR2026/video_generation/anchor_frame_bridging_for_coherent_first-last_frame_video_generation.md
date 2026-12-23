@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2995b02c3531f5fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/anchor_frame_bridging_for_coherent_first-last_frame_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/anchor_frame_bridging_for_coherent_first-last_frame_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchor Frame Bridging for Coherent First-Last Frame Video Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=isNjWnVsUR](https://openreview.net/forum?id=isNjWnVsUR)  
 **Code**: TBD  
 **Area**: Video Generation  
-**Keywords**: First-Last Frame Video Generation, Anchor Frame, Training-free, Temporal Consistency, Diffusion Models
+**Keywords**: First-Last Frame Video Generation, Anchor Frame, Training-free, Temporal Consistency, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/anchor_frame_bridging_for_coherent_first-last_frame_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/anchor_frame_bridging_for_coherent_first-last_frame_video_generation/)  
 
 ## TL;DR
 To address semantic decay and visual collapse in the intermediate frames of First-Last Frame Video Generation (FLF2V), this paper proposes a training-free Anchor Frame Bridging (AFB) method. By adaptively inserting an "anchor frame" at the point of most severe temporal rupture to "relay" semantics from start to end, AFB achieves a 16.58% improvement in FVD and 10.21% in PSNR on Wan2.1-I2V.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21bbf5eafffc469d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigate Position Bias in LLMs via Scaling a Single Hidden States Channel
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.02536](https://arxiv.org/abs/2406.02536)  
 **Code**: [https://aka.ms/PositionalHidden](https://aka.ms/PositionalHidden)  
 **Area**: LLM/NLP  
-**Keywords**: position bias, lost in the middle, hidden states, positional channel, attention
+**Keywords**: position bias, lost in the middle, hidden states, positional channel, attention  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/](https://en.papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/)  
 
 ## TL;DR
 It is discovered that specific channels in the hidden states of LLMs encode absolute position information (positional hidden states). By scaling this single channel, the "lost in the middle" position bias can be mitigated, yielding up to a 15.2% improvement on multi-document QA benchmarks without affecting other capabilities of the model.

@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 683c4dde84b3b577
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/focal_fine-grained_optimal-transport-driven_contrastive_alignment_of_language_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/focal_fine-grained_optimal-transport-driven_contrastive_alignment_of_language_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOCAL: Fine-Grained Optimal-Transport-Driven Contrastive Alignment of Language and ECGs with Waveform Enhancement
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1244/)  
 **Code**: [https://github.com/CuCl-2/FOCAL](https://github.com/CuCl-2/FOCAL)  
 **Area**: Reasoning  
-**Keywords**: Multimodal ECG Alignment, Optimal Transport, Semantic Soft Targets, Waveform Enhancement, Cross-Modal Representation
+**Keywords**: Multimodal ECG Alignment, Optimal Transport, Semantic Soft Targets, Waveform Enhancement, Cross-Modal Representation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/focal_fine-grained_optimal-transport-driven_contrastive_alignment_of_language_an/](https://en.papernotes.org/EMNLP2026/llm_reasoning/focal_fine-grained_optimal-transport-driven_contrastive_alignment_of_language_an/)  
 
 ## TL;DR
 

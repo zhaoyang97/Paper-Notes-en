@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0206c8608d1085eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Grouped Lattice Vector Quantizers for Low-Bit LLM Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20984](https://arxiv.org/abs/2510.20984)  
 **Code**: [GitHub](https://github.com/xzhang9308/GLVQ)  
 **Area**: Model Compression
-**Keywords**: lattice vector quantization, low-bit compression, post-training quantization, learnable codebook, companding transform
+**Keywords**: lattice vector quantization, low-bit compression, post-training quantization, learnable codebook, companding transform  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/](https://en.papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/)  
 
 ## TL;DR
 GLVQ learns a dedicated lattice codebook (defined by a learnable generator matrix) for each weight group of an LLM, combined with group-specific μ-law companding to handle heavy-tailed distributions. Under 2-bit quantization, it achieves a Wikitext-2 perplexity of 3.36 on Llama-2-70B, substantially outperforming QuIP# (3.91) and QTIP (3.78).

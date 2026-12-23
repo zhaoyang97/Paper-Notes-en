@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: a6b6153561d1989d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/whats_making_that_sound_right_now_video-centric_audio-visual_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/whats_making_that_sound_right_now_video-centric_audio-visual_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # What's Making That Sound Right Now? Video-centric Audio-Visual Localization
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: a6b6153561d1989d
 - **Code**: [Project Page](https://hahyeon610.github.io/Video-centric_Audio_Visual_Localization/)
 - **Area**: Human Understanding
 - **Keywords**: Audio-visual localization, temporal modeling, video-level annotation, multi-scenario evaluation, self-supervised learning
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/whats_making_that_sound_right_now_video-centric_audio-visual_localization/](https://en.papernotes.org/ICCV2025/human_understanding/whats_making_that_sound_right_now_video-centric_audio-visual_localization/)
 
 ## TL;DR
 

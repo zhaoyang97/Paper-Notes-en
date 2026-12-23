@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64146f03f70d2c7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-model Transferability among Large Language Models on the Platonic Representations of Concepts
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.02009](https://arxiv.org/abs/2501.02009)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: steering vectors, cross-model transfer, representation alignment, linear transformation, LLM interpretability
+**Keywords**: steering vectors, cross-model transfer, representation alignment, linear transformation, LLM interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/](https://en.papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/)  
 
 ## TL;DR
 Proposes the L-Cross Modulation method, which transfers concept steering vectors (SVs) from one LLM to another via simple linear transformations to achieve behavioral control. Three key findings are identified: (1) cross-model SV transfer is effective; (2) different concepts share the same transformation matrix; (3) SVs of smaller models can control larger models (weak-to-strong transfer).

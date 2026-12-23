@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a9b47ecc57dcffa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/surfsplat_conquering_feedforward_2d_gaussian_splatting_with_surface_continuity_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/surfsplat_conquering_feedforward_2d_gaussian_splatting_with_surface_continuity_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # SurfSplat: Conquering Feedforward 2D Gaussian Splatting with Surface Continuity Priors
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.02000](https://arxiv.org/abs/2602.02000)  
 **Code**: [https://hebing-sjtu.github.io/SurfSplat-website/](https://hebing-sjtu.github.io/SurfSplat-website/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 2D Gaussian Splatting, Feedforward 3D Reconstruction, Surface Continuity, High-Resolution Rendering Consistency, Sparse View
+**Keywords**: 2D Gaussian Splatting, Feedforward 3D Reconstruction, Surface Continuity, High-Resolution Rendering Consistency, Sparse View  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/surfsplat_conquering_feedforward_2d_gaussian_splatting_with_surface_continuity_p/](https://en.papernotes.org/ICLR2026/3d_reconstruction/surfsplat_conquering_feedforward_2d_gaussian_splatting_with_surface_continuity_p/)  
 
 ## TL;DR
 

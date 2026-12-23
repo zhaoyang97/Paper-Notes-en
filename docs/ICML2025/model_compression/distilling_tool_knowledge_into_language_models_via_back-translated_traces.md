@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ac3319c7f43ea23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Tool Knowledge into Language Models via Back-Translated Traces
 
 **Conference**: ICML 2025 (Workshop: Multi-Agent Systems in the Era of Foundation Models)  
 **arXiv**: [2506.19171](https://arxiv.org/abs/2506.19171)  
 **Code**: No public code  
 **Area**: Knowledge Distillation / Mathematical Reasoning / LLMs  
-**Keywords**: Tool-Integrated Reasoning, Knowledge Distillation, Back-Translation, Multi-Agent, Mathematical Reasoning
+**Keywords**: Tool-Integrated Reasoning, Knowledge Distillation, Back-Translation, Multi-Agent, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/](https://en.papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/)  
 
 ## TL;DR
 This paper proposes a multi-agent back-translation pipeline: it first utilizes a Solver Agent to invoke tools (code interpreters) for solving mathematical problems and generating Tool-Integrated Reasoning (TIR) traces, then leverages a Translator Agent and a Rephrase Agent to translate the tool-execution trajectories into pure natural language reasoning chains. Finally, these synthetic data are used to fine-tune small language models, enabling them to internalize tool knowledge and structured reasoning capabilities without requiring tool access at inference time.

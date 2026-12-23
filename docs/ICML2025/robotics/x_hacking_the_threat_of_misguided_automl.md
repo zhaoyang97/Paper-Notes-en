@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 473146fa81968186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-Hacking: The Threat of Misguided AutoML
 
 **Conference**: ICML2025  
 **arXiv**: [2401.08513](https://arxiv.org/abs/2401.08513)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: AutoML, X-hacking, Explainable AI, Rashomon set, Adversarial safety
+**Keywords**: AutoML, X-hacking, Explainable AI, Rashomon set, Adversarial safety  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/](https://en.papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/)  
 
 ## TL;DR
 Reveals a new security threat in the Explainable AI (XAI) domain termed "X-hacking": by leveraging the pipeline search capabilities of AutoML, adversaries can find explanatory results within the Rashomon set of models that support predetermined conclusions, with Bayesian optimization running approximately 3 times faster than random search.

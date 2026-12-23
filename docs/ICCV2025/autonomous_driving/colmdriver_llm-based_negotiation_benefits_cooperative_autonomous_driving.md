@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 42babed7043b6293
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLMDriver: LLM-based Negotiation Benefits Cooperative Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08683](https://arxiv.org/abs/2503.08683)  
 **Code**: [cxliu0314/CoLMDriver](https://github.com/cxliu0314/CoLMDriver)  
 **Area**: Autonomous Driving
-**Keywords**: cooperative driving, V2V, LLM negotiation, actor-critic, waypoint planning, CARLA
+**Keywords**: cooperative driving, V2V, LLM negotiation, actor-critic, waypoint planning, CARLA  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/](https://en.papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/)  
 
 ## TL;DR
 

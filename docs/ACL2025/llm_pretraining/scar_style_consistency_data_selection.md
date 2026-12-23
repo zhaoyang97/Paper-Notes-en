@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 35517313dbcb00de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCAR: Data Selection via Style Consistency-Aware Response Ranking for Efficient Instruction-Tuning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 35517313dbcb00de
 **Code**: [https://github.com/zhuang-li/SCAR](https://github.com/zhuang-li/SCAR)  
 **Area**: LLM Pre-training  
 **Keywords**: Data selection, Instruction tuning, Style consistency, Data-efficient, LoRA  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/](https://en.papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/)  
 
 ## TL;DR
 SCAR identifies "linguistic form" and "instructional surprisal" of responses as two key style factors influencing LLM instruction-tuning performance. It proposes a style-consistency-aware ranking method to automatically select high-quality training data, enabling the fine-tuned LLM to match or exceed the performance of training on the full dataset using only 0.7% of the original data.

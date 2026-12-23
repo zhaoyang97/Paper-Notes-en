@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 241b8b583847e09d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking the Idiomaticity Decomposability Hypothesis: Evidence from Distributional Learning
 
 **Conference**: ACL2026  
 **arXiv**: [2606.03817](https://arxiv.org/abs/2606.03817)  
 **Code**: https://github.com/mi-m1/idiom_decomp  
 **Area**: NLP Understanding / Phrase Semantics / Language Model Analysis  
-**Keywords**: idiom decomposability, syntactic flexibility, distributional learning, contextual representations, OLMo
+**Keywords**: idiom decomposability, syntactic flexibility, distributional learning, contextual representations, OLMo  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/](https://en.papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/)  
 
 ## TL;DR
 This paper re-examines the Idiom Decomposability Hypothesis using contextualized language models as "controlled distributional learners." It finds that model-derived decomposability is only weakly correlated with human judgments and exhibits a small but stable negative correlation with syntactic flexibility, suggesting that idiomatic behavior is better explained by distributional experience, surprisal, and representational stabilization.

@@ -13,6 +13,9 @@ tags:
   - "Diffusion Planner"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoWorld-VLA: Thinking in a Multi-Expert World Model for Autonomous Driving
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=19TafUAsz0](https://openreview.net/forum?id=19TafUAsz0)  
 **Code**: [https://github.com/AFARI-Research/CoWorld-VLA](https://github.com/AFARI-Research/CoWorld-VLA)  
 **Area**: Autonomous Driving
-**Keywords**: End-to-End Autonomous Driving, Vision-Language-Action (VLA), World Model, Latent CoT, Diffusion Planner
+**Keywords**: End-to-End Autonomous Driving, Vision-Language-Action (VLA), World Model, Latent CoT, Diffusion Planner  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/)  
 
 ## TL;DR
 CoWorld-VLA formulates intermediate world reasoning as a multi-expert Latent CoT spanning semantic, geometric, dynamic, and trajectory priors within a VLM, and leverages a two-stream hierarchical diffusion planner to directly condition continuous trajectory generation on these physical world representations.

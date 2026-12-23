@@ -13,13 +13,17 @@ tags:
   - "decentralized training"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/) for clean math rendering, diagrams, and cross-venue search.
+
 # AsyncMesh: Fully Asynchronous Optimization for Data and Pipeline Parallelism
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.22442](https://arxiv.org/abs/2601.22442)  
 **Code**: [https://github.com/PluralisResearch/AsyncMesh](https://github.com/PluralisResearch/AsyncMesh)  
 **Area**: Optimization  
-**Keywords**: asynchronous optimization, sparse parameter averaging, pipeline parallelism, data parallelism, decentralized training
+**Keywords**: asynchronous optimization, sparse parameter averaging, pipeline parallelism, data parallelism, decentralized training  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/](https://en.papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/)  
 
 ## TL;DR
 AsyncMesh establishes a fully asynchronous optimization framework across both data and pipeline parallelism axes in a 2D mesh, eliminating synchronization bubbles via weight look-ahead and exponential moving average (EMA) delay-corrected sparse averaging while matching fully synchronous convergence.

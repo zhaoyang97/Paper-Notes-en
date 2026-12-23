@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 701857e85af5ae4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01166](https://arxiv.org/abs/2602.01166)  
 **Code**: Public (Project Page)  
 **Area**: Multimodal VLA / Embodied AI / Robotics  
-**Keywords**: VLA, Latent CoT, Visual Prediction, Curriculum Training, Inference Efficiency
+**Keywords**: VLA, Latent CoT, Visual Prediction, Curriculum Training, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/](https://en.papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/)  
 
 ## TL;DR
 LaRA-VLA internalizes both textual and visual Chain-of-Thought (CoT) into continuous latents. Through a three-stage curriculum training process (explicit CoT → latent replacement → action expert adaptation), reasoning is performed within the latent space. This reduces inference latency by up to 90% compared to explicit CoT, restoring control frequencies to real-time ranges.

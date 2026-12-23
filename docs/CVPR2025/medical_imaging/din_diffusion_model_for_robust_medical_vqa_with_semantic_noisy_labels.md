@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcafb9dab18f7c54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/din_diffusion_model_for_robust_medical_vqa_with_semantic_noisy_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/din_diffusion_model_for_robust_medical_vqa_with_semantic_noisy_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiN: Diffusion Model for Robust Medical VQA with Semantic Noisy Labels
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18536](https://arxiv.org/abs/2503.18536)  
 **Code**: [Erjian96/DiN](https://github.com/Erjian96/DiN)  
 **Area**: Medical Imaging  
-**Keywords**: Medical VQA, Diffusion Models, Semantic Noisy Labels, Label Denoising, Multimodal Fusion
+**Keywords**: Medical VQA, Diffusion Models, Semantic Noisy Labels, Label Denoising, Multimodal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/din_diffusion_model_for_robust_medical_vqa_with_semantic_noisy_labels/](https://en.papernotes.org/CVPR2025/medical_imaging/din_diffusion_model_for_robust_medical_vqa_with_semantic_noisy_labels/)  
 
 ## TL;DR
 

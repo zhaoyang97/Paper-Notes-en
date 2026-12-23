@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: dad3999eaa5f3f21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/) for clean math rendering, diagrams, and cross-venue search.
+
 # M2FMoE: Multi-Resolution Multi-View Frequency Mixture-of-Experts for Extreme-Adaptive Time Series Forecasting
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08631](https://arxiv.org/abs/2601.08631)  
 **Code**: [https://github.com/Yaohui-Huang/M2FMoE](https://github.com/Yaohui-Huang/M2FMoE)  
 **Area**: Time Series Forecasting
-**Keywords**: Extreme event forecasting, frequency-domain modeling, Mixture-of-Experts, wavelet transform, Fourier transform, multi-resolution fusion, hydrological forecasting
+**Keywords**: Extreme event forecasting, frequency-domain modeling, Mixture-of-Experts, wavelet transform, Fourier transform, multi-resolution fusion, hydrological forecasting  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/](https://en.papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/)  
 
 ## TL;DR
 This paper proposes M2FMoE, a framework that models both regular and extreme temporal patterns via frequency-domain Mixture-of-Experts from dual Fourier and wavelet perspectives. It incorporates a cross-view shared frequency-band splitter to align semantic correspondence across domains, multi-resolution adaptive fusion to capture multi-scale information, and temporal gated integration to combine short- and long-term features. On five hydrological extreme event datasets, M2FMoE surpasses all state-of-the-art methods — including label-supervised approaches — without requiring any extreme event labels, achieving an average RMSE improvement of 22.3%.

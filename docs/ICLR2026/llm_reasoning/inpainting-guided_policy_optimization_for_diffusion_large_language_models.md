@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f8b766417c9850a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/inpainting-guided_policy_optimization_for_diffusion_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/inpainting-guided_policy_optimization_for_diffusion_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inpainting-Guided Policy Optimization for Diffusion Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f8b766417c9850a5
 **Code**: [https://github.com/facebookresearch/igpo](https://github.com/facebookresearch/igpo)  
 **Area**: LLM Reasoning / Diffusion Language Models / Reinforcement Learning  
 **Keywords**: diffusion LLM, GRPO, inpainting, RLVR, exploration, LLaDA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/inpainting-guided_policy_optimization_for_diffusion_large_language_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/inpainting-guided_policy_optimization_for_diffusion_large_language_models/)  
 
 ## TL;DR
 By leveraging the unique "inpainting" capability of diffusion language models (dLLMs), partial ground-truth reasoning segments are injected to guide exploration when GRPO training encounters "all-wrong groups with zero advantage." This restores gradient signals and improves sample efficiency, achieving new SoTA results for full-attention masked dLLMs on four mathematical reasoning benchmarks.

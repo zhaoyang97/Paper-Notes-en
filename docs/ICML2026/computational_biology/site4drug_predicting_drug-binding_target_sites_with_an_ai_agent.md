@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 86da753bd5dc3a66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Site4Drug: Predicting Drug-Binding Target Sites with an AI Agent
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 86da753bd5dc3a66
 **Code**: https://github.com/winterrykim/Site4Drug_Demo  
 **Area**: Scientific Computing / Drug Discovery / LLM Agent  
 **Keywords**: Drug targets, Epitope discovery, Pocket discovery, LLM Agent, Auditability  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/](https://en.papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/)  
 
 ## TL;DR
 Site4Drug reformulates the upstream bottleneck of "where to target on a protein" as a constraint-first evidence integration problem. An LLM Agent derives feasibility signals such as topology, PTM, Motif, and cysteine networks from sequences, outputting ranked candidate sites with scores, risk labels, and traceable logs, while automatically recommending whether to use antibody/peptide or small molecule modalities.

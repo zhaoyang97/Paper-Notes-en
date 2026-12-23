@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eca13e4d89623753
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Binary Rewards: Training LMs to Reason About Their Uncertainty
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ASQ649zdHm](https://openreview.net/forum?id=ASQ649zdHm)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Reinforcement Learning / Uncertainty Calibration  
-**Keywords**: RLVR, Calibration Reward, Brier Score, Proper Scoring Rules, Confidence Reasoning
+**Keywords**: RLVR, Calibration Reward, Brier Score, Proper Scoring Rules, Confidence Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/)  
 
 ## TL;DR
 This paper proposes RLCR (Reinforcement Learning with Calibration Rewards), which overlays a Brier score term on top of standard "binary correctness rewards." This allows reasoning models to output a **calibrated confidence** while generating answers. Without significant loss in accuracy, it reduces Expected Calibration Error (ECE) from 0.37 to 0.03 on HotpotQA and reverses the degradation trend of standard RL—where models typically become "more confident and more chaotic" as training progresses—on out-of-distribution (OOD) tasks.

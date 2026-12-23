@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c08ebede5010f10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniLS: End-to-End Audio-Driven Avatars for Unified Listening and Speaking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.09327](https://arxiv.org/abs/2512.09327)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Dyadic avatars, Unified speaking-listening generation, Audio-driven, Facial animation, Two-stage training
+**Keywords**: Dyadic avatars, Unified speaking-listening generation, Audio-driven, Facial animation, Two-stage training  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/](https://en.papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/)  
 
 ## TL;DR
 The first end-to-end unified speaking-listening facial expression generation framework, UniLS, is proposed. Through a two-stage training paradigm (learning intrinsic motion priors first, followed by dual-track audio fine-tuning), it simultaneously generates natural speaking and listening facial movements from dyadic audio inputs, achieving up to a 44.1% improvement in listening metrics.

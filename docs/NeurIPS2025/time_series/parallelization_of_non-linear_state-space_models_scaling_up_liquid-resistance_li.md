@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40c22726db0a1c45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/parallelization_of_non-linear_state-space_models_scaling_up_liquid-resistance_li/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/parallelization_of_non-linear_state-space_models_scaling_up_liquid-resistance_li/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallelization of Non-linear State-Space Models: Scaling Up Liquid-Resistance Liquid-Capacitance Networks for Efficient Sequence Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21717](https://arxiv.org/abs/2505.21717)  
 **Code**: [GitHub](https://github.com/MoniFarsang/LrcSSM)  
 **Area**: Time Series
-**Keywords**: State Space Models, Nonlinear RNN, Parallelization, Biologically Inspired, Diagonal Jacobian
+**Keywords**: State Space Models, Nonlinear RNN, Parallelization, Biologically Inspired, Diagonal Jacobian  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/parallelization_of_non-linear_state-space_models_scaling_up_liquid-resistance_li/](https://en.papernotes.org/NeurIPS2025/time_series/parallelization_of_non-linear_state-space_models_scaling_up_liquid-resistance_li/)  
 
 ## TL;DR
 

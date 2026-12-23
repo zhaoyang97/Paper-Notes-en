@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61b620f9cfeca028
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ULD-Net: Enabling Ultra-Low-Degree Fully Polynomial Networks for Homomorphically Encrypted Inference
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jngc6oTe8R](https://openreview.net/forum?id=Jngc6oTe8R)  
 **Code**: https://github.com/xiexi51/ULD-Net  
 **Area**: Safety  
-**Keywords**: Homomorphic Encryption, Fully Polynomial Networks, Ultra-Low-Degree Polynomials, Normalization, Privacy-Preserving Inference
+**Keywords**: Homomorphic Encryption, Fully Polynomial Networks, Ultra-Low-Degree Polynomials, Normalization, Privacy-Preserving Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/](https://en.papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/)  
 
 ## TL;DR
 ULD-Net proposes a method to train "fully polynomial networks" from scratch. By utilizing a polynomial-only normalization layer, PolyNorm (consisting only of additions and multiplications), activation values are stabilized within a well-behaved range. This allows ultra-low-degree fully polynomial models with multiplication depth $\le 3$ to scale to ViT/ImageNet for the first time (ViT-Small achieves 76.70% top-1 on ImageNet), achieving a 2.76× homomorphic encryption inference speedup compared to previous SOTA.

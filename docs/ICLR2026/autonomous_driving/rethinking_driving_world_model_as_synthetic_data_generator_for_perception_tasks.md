@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39f6159f8799dcfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Driving World Model as Synthetic Data Generator for Perception Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z3cFADf6zZ](https://openreview.net/forum?id=z3cFADf6zZ)  
 **Code**: https://wm-research.github.io/Dream4Drive/ (Project Page)  
 **Area**: Autonomous Driving / World Models / Synthetic Data  
-**Keywords**: Driving World Model, Synthetic Data, 3D Perception, Video Editing, Data Augmentation
+**Keywords**: Driving World Model, Synthetic Data, 3D Perception, Video Editing, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/](https://en.papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/)  
 
 ## TL;DR
 This paper points out that previous experiments using driving world models for synthetic data were based on "unfair training epochs." It proposes Dream4Drive—which decomposes real videos into dense 3D-aware guidance maps and renders 3D assets into them to fine-tune a world model for multi-view edited video generation. Under fair comparison with aligned epochs, adding less than 2% synthetic samples consistently improves 3D detection and tracking.

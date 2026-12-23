@@ -19,6 +19,9 @@ date: 2026-05-08
 content_hash: 2c66995f4217cd10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # Humanline: Online Alignment as Perceptual Loss
 
 **Conference**: ICLR 2026  
@@ -26,6 +29,7 @@ content_hash: 2c66995f4217cd10
 **Code**: To be confirmed  
 **Area**: LLM Alignment / Preference Optimization  
 **Keywords**: Online Alignment, Offline Alignment, Prospect Theory, Perceptual Loss, GRPO, DPO, KTO, Rejection Sampling, Clipping  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/](https://en.papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/)  
 
 ## TL;DR
 This paper explains "why online alignment is superior to offline alignment" using **Prospect Theory** from behavioral economics—online on-policy sampling is closer to the subjective human perception distribution of model outputs. Furthermore, the clipping mechanism in PPO/GRPO implicitly recovers this perceptual bias, making them essentially "perceptual losses." Based on this, a design paradigm (humanline variants) is proposed to explicitly inject perceptual distortion into DPO/KTO/GRPO, matching online performance with offline data while training up to 6× faster.

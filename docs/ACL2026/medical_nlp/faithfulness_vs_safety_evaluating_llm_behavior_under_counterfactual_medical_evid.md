@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c90b9933e530c8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/faithfulness_vs_safety_evaluating_llm_behavior_under_counterfactual_medical_evid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/faithfulness_vs_safety_evaluating_llm_behavior_under_counterfactual_medical_evid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithfulness vs. Safety: Evaluating LLM Behavior Under Counterfactual Medical Evidence
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.11886](https://arxiv.org/abs/2601.11886)  
 **Code**: [GitHub](https://github.com/KaijieMo-kj/Counterfactual-Medical-Evidence)  
 **Area**: Medical NLP  
-**Keywords**: Faithfulness-Safety Conflict, Counterfactual Evidence, Medical QA, Safety Guardrails, RAG
+**Keywords**: Faithfulness-Safety Conflict, Counterfactual Evidence, Medical QA, Safety Guardrails, RAG  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/faithfulness_vs_safety_evaluating_llm_behavior_under_counterfactual_medical_evid/](https://en.papernotes.org/ACL2026/medical_nlp/faithfulness_vs_safety_evaluating_llm_behavior_under_counterfactual_medical_evid/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-11-10
 content_hash: 631f15625c09f052
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Import What You Need: Learning When and How to Augment Domain Knowledge in Clinical LLMs
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: 631f15625c09f052
 **Code**: [https://github.com/ChenC2002/ReTA/](https://github.com/ChenC2002/ReTA/)  
 **Area**: Medical NLP  
 **Keywords**: electronic health records, knowledge graph augmentation, reinforcement learning routing, topology augmentation, dynamic knowledge injection  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/](https://en.papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/)  
 
 ## TL;DR
 Addressing the noise dilution and computational bloat caused by indiscriminate external knowledge graph expansion in longitudinal EHR prediction, this paper introduces ReTA—a reinforcement learning-based routing framework that dynamically selects between semantic Soft Import, topological Hard Import, or adaptive Skip over an offline-distilled template pool, harmonizing high predictive accuracy with low inference latency via decoupled dual-channel encoding.

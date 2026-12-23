@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4704f17f2352770c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/samtok_representing_any_mask_with_two_words/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/samtok_representing_any_mask_with_two_words/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAMTok: Representing Any Mask with Two Words
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.html)  
 **Code**: None (Project page https://zhouyiks.github.io/projects/SAMTok/)  
 **Area**: Segmentation / Pixel-level Multimodal VLM  
-**Keywords**: mask tokenizer, residual vector quantization, pixel-level MLLM, referring expression segmentation, text-reward RL
+**Keywords**: mask tokenizer, residual vector quantization, pixel-level MLLM, referring expression segmentation, text-reward RL  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/samtok_representing_any_mask_with_two_words/](https://en.papernotes.org/CVPR2026/segmentation/samtok_representing_any_mask_with_two_words/)  
 
 ## TL;DR
 SAMTok compresses any region mask into two discrete text tokens, enabling standard MLLMs (like QwenVL) to understand and generate masks just like text via next-token prediction. It requires no specialized segmentation heads or custom losses, and by turning masks into "text," it allows reinforcement learning with pure character-matching rewards for the first time.

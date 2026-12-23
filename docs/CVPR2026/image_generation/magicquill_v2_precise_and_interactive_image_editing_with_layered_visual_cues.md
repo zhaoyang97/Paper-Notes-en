@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffd585b29ebfce86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagicQuill V2: Precise and Interactive Image Editing with Layered Visual Cues
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_MagicQuill_V2_Precise_and_Interactive_Image_Editing_with_Layered_Visual_CVPR_2026_paper.html)  
 **Code**: TBD (project page demo only)  
 **Area**: Image Generation / Interactive Image Editing  
-**Keywords**: Layered Editing, Diffusion Transformer, Controllable Generation, FLUX Kontext, Interactive Systems
+**Keywords**: Layered Editing, Diffusion Transformer, Controllable Generation, FLUX Kontext, Interactive Systems  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/](https://en.papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/)  
 
 ## TL;DR
 MagicQuill V2 decomposes the paradigm of "editing the entire image with a single-sentence prompt" into four independently stackable visual cues: **content layer / spatial layer / structural layer / color layer**. Based on FLUX Kontext, it precisely injects these cues into the diffusion process using a unified control module + causal modulated attention, coupled with a Photoshop-like layered interactive interface. This allows users to achieve precise, itemized control over "what to draw, where to place it, what it looks like, and what color it should be."

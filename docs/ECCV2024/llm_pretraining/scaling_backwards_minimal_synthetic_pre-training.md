@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46c54412673bff45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Backwards: Minimal Synthetic Pre-training?
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.00677](https://arxiv.org/abs/2408.00677)  
 **Code**: [GitHub](https://github.com/SUPER-TADORY/1p-frac)  
 **Area**: LLM Pre-training  
-**Keywords**: synthetic pre-training, fractal images, minimal datasets, visual representation learning, ViT
+**Keywords**: synthetic pre-training, fractal images, minimal datasets, visual representation learning, ViT  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/](https://en.papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/)  
 
 ## TL;DR
 

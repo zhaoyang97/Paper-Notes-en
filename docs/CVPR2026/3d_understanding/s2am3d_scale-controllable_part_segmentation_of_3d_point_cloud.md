@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf12b6ac5ba8e4e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2AM3D: Scale-controllable Part Segmentation of 3D Point Clouds
 
 **Conference**: CVPR2026  
@@ -22,6 +25,7 @@ content_hash: bf12b6ac5ba8e4e4
 **Code**: [Project Page](https://sumuru789.github.io/S2AM3D-website/)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Point cloud part segmentation, multi-granularity control, contrastive learning, joint 2D-3D supervision, SAM  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud/](https://en.papernotes.org/CVPR2026/3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud/)  
 
 ## TL;DR
 

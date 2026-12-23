@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ed2311c24bc712bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMaDA-Parallel: Multimodal Large Diffusion Language Models for Thinking-Aware Editing and Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ed2311c24bc712bb
 **Code**: [MMaDA-Parallel (HuggingFace + GitHub)](https://huggingface.co/MMaDA-Parallel-Model)  
 **Area**: Image Generation / Multimodal Diffusion Language Models  
 **Keywords**: thinking-aware generation, discrete diffusion, parallel denoising, cross-modal alignment, reinforcement learning, ParaRL  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/](https://en.papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/)  
 
 ## TL;DR
 Addressing the issue where serial thinking-aware paradigms ("reasoning before drawing") degrade image quality due to reasoning error propagation, this paper proposes MMaDA-Parallel, a pure discrete diffusion parallel multimodal framework. It allows text and images to interact bidirectionally and generate synchronously across the entire denoising trajectory. By employing Parallel RL (ParaRL) to provide semantic rewards along the trajectory, cross-modal consistency is reinforced, improving Output Alignment by 6.9% over the SOTA open-source model Bagel on the self-constructed ParaBench.

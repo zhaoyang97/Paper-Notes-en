@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3f44ffe2df125e3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/internlm-xcomposer25-reward_a_simple_yet_effective_multi-modal_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/internlm-xcomposer25-reward_a_simple_yet_effective_multi-modal_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # InternLM-XComposer2.5-Reward: A Simple Yet Effective Multi-Modal Reward Model
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 3f44ffe2df125e3a
 **Code**: [GitHub](https://github.com/InternLM/InternLM-XComposer)  
 **Area**: Multi-Modal VLM  
 **Keywords**: Multi-modal reward model, RLHF, preference alignment, PPO, test-time scaling, data cleaning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/internlm-xcomposer25-reward_a_simple_yet_effective_multi-modal_reward_model/](https://en.papernotes.org/ACL2025/multimodal_vlm/internlm-xcomposer25-reward_a_simple_yet_effective_multi-modal_reward_model/)  
 
 ## TL;DR
 

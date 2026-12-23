@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dafcc25c70c305d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18768](https://arxiv.org/abs/2501.18768)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Offline Optimization, Model-Based Optimization, Design Diversity, Distribution Matching, Adversarial Training
+**Keywords**: Offline Optimization, Model-Based Optimization, Design Diversity, Distribution Matching, Adversarial Training  
+**Web**: [https://en.papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/](https://en.papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/)  
 
 ## TL;DR
 This paper proposes DynAMO, which explicitly models design diversity as a distribution matching problem to simultaneously discover high-quality and highly diverse candidate designs in offline model-based optimization (MBO).

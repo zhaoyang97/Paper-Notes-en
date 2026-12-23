@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 3e8c3cd8c5f9a95c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/source_prompt_disentangled_inversion_for_boosting_image_editability_with_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/source_prompt_disentangled_inversion_for_boosting_image_editability_with_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Source Prompt Disentangled Inversion for Boosting Image Editability with Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11105](https://arxiv.org/abs/2403.11105)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/source_prompt_disentangled_inversion_for_boosting_image_editability_with_diffusi/](https://en.papernotes.org/ECCV2024/image_generation/source_prompt_disentangled_inversion_for_boosting_image_editability_with_diffusi/)  
 
 ## TL;DR
 

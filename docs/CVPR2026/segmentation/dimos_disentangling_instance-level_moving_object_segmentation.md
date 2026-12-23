@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f614ee524fa7ff4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIMOS: Disentangling Instance-level Moving Object Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_DIMOS_Disentangling_Instance-level_Moving_Object_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/Neuromorphic-Electronics-Photonics-Lab/DIMOS-Moving-Instance-Segmentation-CVPR2026  
 **Area**: Semantic Segmentation  
-**Keywords**: Moving Instance Segmentation, Event Camera, Multi-modal Fusion, Feature Disentanglement, Cross-modal Alignment
+**Keywords**: Moving Instance Segmentation, Event Camera, Multi-modal Fusion, Feature Disentanglement, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/)  
 
 ## TL;DR
 Addressing the challenges of "entangled appearance and motion information in event cameras and sparse features for small objects," DIMOS employs dual disentangled encoders to **extract dual branches of appearance and motion features from both image and event modalities**. By utilizing adversarial domain adaptation and modality translation for distribution-level and semantic-level alignment before fusion, DIMOS achieves State-of-the-Art (SOTA) performance on three small-object moving instance segmentation benchmarks: MouseSIS, SEVD-Fixed, and EVIMO.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44e56e6ff697cec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/modeling_all-atom_glycan_structures_via_hierarchical_message_passing_and_multi-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/modeling_all-atom_glycan_structures_via_hierarchical_message_passing_and_multi-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # GlycanAA: Modeling All-Atom Glycan Structures via Hierarchical Message Passing and Multi-Scale Pre-training
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.01376](https://arxiv.org/abs/2506.01376)  
 **Code**: [https://github.com/kasawa1234/GlycanAA](https://github.com/kasawa1234/GlycanAA)  
 **Area**: Graph Learning  
-**Keywords**: Glycan modeling, all-atom graphs, hierarchical message passing, multi-scale pre-training, GNN
+**Keywords**: Glycan modeling, all-atom graphs, hierarchical message passing, multi-scale pre-training, GNN  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/modeling_all-atom_glycan_structures_via_hierarchical_message_passing_and_multi-s/](https://en.papernotes.org/ICML2025/graph_learning/modeling_all-atom_glycan_structures_via_hierarchical_message_passing_and_multi-s/)  
 
 ## TL;DR
 

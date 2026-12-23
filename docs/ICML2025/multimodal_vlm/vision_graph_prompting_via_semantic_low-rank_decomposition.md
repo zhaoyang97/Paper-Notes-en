@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8b6f23dead43b71e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/vision_graph_prompting_via_semantic_low-rank_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/vision_graph_prompting_via_semantic_low-rank_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision Graph Prompting via Semantic Low-Rank Decomposition
 
 **Conference**: ICML2025  
@@ -23,6 +26,7 @@ content_hash: 8b6f23dead43b71e
 **Code**: [GitHub](https://github.com/zhoujiahuan1991/ICML2025-VGP)  
 **Area**: Multimodal VLM  
 **Keywords**: Vision GNN, visual prompt learning, low-rank decomposition, parameter-efficient fine-tuning, graph neural networks  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/vision_graph_prompting_via_semantic_low-rank_decomposition/](https://en.papernotes.org/ICML2025/multimodal_vlm/vision_graph_prompting_via_semantic_low-rank_decomposition/)  
 
 ## TL;DR
 

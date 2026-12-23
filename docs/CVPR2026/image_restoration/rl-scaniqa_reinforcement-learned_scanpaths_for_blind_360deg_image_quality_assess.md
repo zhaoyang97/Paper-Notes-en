@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f122a9d8755dc5b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL-ScanIQA: Reinforcement-Learned Scanpaths for Blind 360deg Image Quality Assessment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RL-ScanIQA_Reinforcement-Learned_Scanpaths_for_Blind_360deg_Image_Quality_Assessment_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Quality Assessment / Low-level Vision  
-**Keywords**: 360° Image Quality Assessment, Blind Quality Assessment, Reinforcement Learning, scanpath, PPO
+**Keywords**: 360° Image Quality Assessment, Blind Quality Assessment, Reinforcement Learning, scanpath, PPO  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/](https://en.papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/)  
 
 ## TL;DR
 RL-ScanIQA reformulates blind 360° image quality assessment (BIQA) as an "active perception" problem: a PPO-trained scanpath policy autonomously selects which viewports to inspect, and a quality evaluator assigns scores. The two are jointly optimized end-to-end, with the policy directly driven by feedback from quality prediction (eliminating the need for human eye-tracking annotations). Combined with multi-level rewards and distortion-space augmentation, it achieves state-of-the-art (SOTA) performance on three 360° IQA benchmarks.

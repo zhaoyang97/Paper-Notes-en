@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 36e69881c5870318
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/code-switching_and_syntax_a_large-scale_experiment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/code-switching_and_syntax_a_large-scale_experiment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Code-Switching and Syntax: A Large-Scale Experiment
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2506.01846](https://arxiv.org/abs/2506.01846)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: Code-Switching, Syntactic Analysis, Bilingual Processing, Minimal Pair Experiments, Cross-Lingual Generalization
+**Keywords**: Code-Switching, Syntactic Analysis, Bilingual Processing, Minimal Pair Experiments, Cross-Lingual Generalization  
+**Web**: [https://en.papernotes.org/ACL2025/others/code-switching_and_syntax_a_large-scale_experiment/](https://en.papernotes.org/ACL2025/others/code-switching_and_syntax_a_large-scale_experiment/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af71141d51df6fda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/) for clean math rendering, diagrams, and cross-venue search.
+
 # Put the Space of LoRA Initialization to the Extreme to Preserve Pre-trained Knowledge
 
 **Conference**: AAAI2026
 **arXiv**: [2503.02659](https://arxiv.org/abs/2503.02659)  
 **Code**: [HungerPWAY/LoRA-Null](https://github.com/HungerPWAY/LoRA-Null)  
 **Area**: Model Compression
-**Keywords**: LoRA, catastrophic forgetting, knowledge preservation, null space, activation-aware initialization
+**Keywords**: LoRA, catastrophic forgetting, knowledge preservation, null space, activation-aware initialization  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/](https://en.papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/)  
 
 ## TL;DR
 This paper proposes LoRA-Null, which initializes LoRA within the null space of pre-trained input activations (rather than the null space of weights). From an information-theoretic perspective, the effective rank of activations is much lower than that of weights, meaning their null space encodes less pre-trained knowledge, thereby substantially mitigating catastrophic forgetting during fine-tuning.

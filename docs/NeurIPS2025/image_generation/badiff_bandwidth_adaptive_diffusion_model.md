@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dbfdb13da5694d53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/badiff_bandwidth_adaptive_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/badiff_bandwidth_adaptive_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # BADiff: Bandwidth Adaptive Diffusion Model
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: dbfdb13da5694d53
 **Code**: [GitHub](https://github.com/xzhang9308/BADiff)  
 **Authors**: Xi Zhang, Hanwei Zhu, Yan Zhong, Jiamang Wang, Weisi Lin (NTU & Alibaba)
 **Area**: Diffusion Models / Image Compression / Bandwidth-Adaptive Generation
-**Keywords**: bandwidth-adaptive, diffusion model, entropy conditioning, early stopping, cloud streaming
+**Keywords**: bandwidth-adaptive, diffusion model, entropy conditioning, early stopping, cloud streaming  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/badiff_bandwidth_adaptive_diffusion_model/](https://en.papernotes.org/NeurIPS2025/image_generation/badiff_bandwidth_adaptive_diffusion_model/)  
 
 ## TL;DR
 

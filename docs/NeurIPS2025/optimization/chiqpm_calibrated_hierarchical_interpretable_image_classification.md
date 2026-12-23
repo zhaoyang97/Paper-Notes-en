@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ff78a0a96989edd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/chiqpm_calibrated_hierarchical_interpretable_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/chiqpm_calibrated_hierarchical_interpretable_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHiQPM: Calibrated Hierarchical Interpretable Image Classification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20779](https://arxiv.org/abs/2511.20779)  
 **Code**: None  
 **Area**: Explainable AI / Image Classification
-**Keywords**: Interpretable Machine Learning, Hierarchical Explanation, Conformal Prediction, Image Classification, Human-AI Complementarity
+**Keywords**: Interpretable Machine Learning, Hierarchical Explanation, Conformal Prediction, Image Classification, Human-AI Complementarity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/chiqpm_calibrated_hierarchical_interpretable_image_classification/](https://en.papernotes.org/NeurIPS2025/optimization/chiqpm_calibrated_hierarchical_interpretable_image_classification/)  
 
 ## TL;DR
 

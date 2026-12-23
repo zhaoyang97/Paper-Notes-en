@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5ae5e78081b358c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding 3D Perception via BrainSSD: Synergistic Fusion of EEG Representations from Static and Dynamic Visual Streams
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yao_Decoding_3D_Perception_via_BrainSSD_Synergistic_Fusion_of_EEG_Representations_CVPR_2026_paper.html)  
 **Code**: https://github.com/vziacq/BrainSSD  
 **Area**: Medical Imaging / Brain Signal Decoding (EEG)  
-**Keywords**: EEG Decoding, 3D Perception, Phase-Amplitude Coupling, Dual-Stream Fusion, Cross-Modal Alignment
+**Keywords**: EEG Decoding, 3D Perception, Phase-Amplitude Coupling, Dual-Stream Fusion, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/](https://en.papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/)  
 
 ## TL;DR
 BrainSSD utilizes a neuro-inspired Hierarchical PAC-Guided Fusion (HPACF) module to synergistically fuse two sets of EEG signals from subjects viewing **static 3D object images** and **rotating object videos**. This system decodes semantically rich 3D visual representations, setting a new SOTA across classification/retrieval and 2D/3D generative reconstruction, and provides the first direct visual evidence that the "static stream captures global shape, while the dynamic stream encodes fine geometric details."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75a945f175c80cac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/rad_region-aware_diffusion_models_for_image_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/rad_region-aware_diffusion_models_for_image_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAD: Region-Aware Diffusion Models for Image Inpainting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09191](https://arxiv.org/abs/2412.09191)  
 **Code**: None  
 **Area**: Image Generation / Image Inpainting  
-**Keywords**: Diffusion Models, Image Inpainting, Region-Aware, Pixel-wise Noise Scheduling, LoRA Fine-tuning
+**Keywords**: Diffusion Models, Image Inpainting, Region-Aware, Pixel-wise Noise Scheduling, LoRA Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/rad_region-aware_diffusion_models_for_image_inpainting/](https://en.papernotes.org/CVPR2025/image_generation/rad_region-aware_diffusion_models_for_image_inpainting/)  
 
 ## TL;DR
 

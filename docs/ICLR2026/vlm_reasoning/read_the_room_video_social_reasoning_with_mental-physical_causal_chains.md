@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83a9fd5ea1db19ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Read the Room: Video Social Reasoning with Mental-Physical Causal Chains
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TJilJnZjpw](https://openreview.net/forum?id=TJilJnZjpw)  
 **Code**: https://github.com/LiXingNiu/Read-the-Room  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Video Social Reasoning, Mental-Physical Causal Chains, Theory of Mind, VLM Evaluation, Social Cognition Benchmark
+**Keywords**: Video Social Reasoning, Mental-Physical Causal Chains, Theory of Mind, VLM Evaluation, Social Cognition Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/](https://en.papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/)  
 
 ## TL;DR
 This paper introduces the R3-Bench benchmark and the R3-FDT large-scale training set to systematically evaluate the video social reasoning capabilities of LVLMs through a "Mental-Physical Causal Chain" structure. The study reveals a significant gap between current state-of-the-art models and human performance and demonstrates that fine-tuning on R3-FDT significantly improves social reasoning across multiple benchmarks.

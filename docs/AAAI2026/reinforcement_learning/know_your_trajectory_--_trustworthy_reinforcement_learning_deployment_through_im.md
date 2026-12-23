@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87d9c956d9e03150
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/know_your_trajectory_--_trustworthy_reinforcement_learning_deployment_through_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/know_your_trajectory_--_trustworthy_reinforcement_learning_deployment_through_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # Know your Trajectory -- Trustworthy Reinforcement Learning Deployment through Importance-Based Trajectory Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.06917](https://arxiv.org/abs/2512.06917)  
 **Code**: [github.com/clif-ford/XRL_Codebase](https://github.com/clif-ford/XRL_Codebase)  
 **Area**: Reinforcement Learning
-**Keywords**: Explainable RL, Trajectory Analysis, State Importance, Counterfactual Explanation, Trustworthy AI
+**Keywords**: Explainable RL, Trajectory Analysis, State Importance, Counterfactual Explanation, Trustworthy AI  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/know_your_trajectory_--_trustworthy_reinforcement_learning_deployment_through_im/](https://en.papernotes.org/AAAI2026/reinforcement_learning/know_your_trajectory_--_trustworthy_reinforcement_learning_deployment_through_im/)  
 
 ## TL;DR
 

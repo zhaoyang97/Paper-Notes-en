@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d7b7dd98f015143
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/hume_measuring_the_human-model_performance_gap_in_text_embedding_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/hume_measuring_the_human-model_performance_gap_in_text_embedding_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # HUME: Measuring the Human-Model Performance Gap in Text Embedding Tasks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.10062](https://arxiv.org/abs/2510.10062)  
 **Code**: [GitHub](https://github.com/embeddings-benchmark/mteb)  
 **Area**: Information Retrieval  
-**Keywords**: text embedding, human baseline, MTEB, evaluation framework, multilingual
+**Keywords**: text embedding, human baseline, MTEB, evaluation framework, multilingual  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/hume_measuring_the_human-model_performance_gap_in_text_embedding_tasks/](https://en.papernotes.org/ICLR2026/information_retrieval/hume_measuring_the_human-model_performance_gap_in_text_embedding_tasks/)  
 
 ## TL;DR
 

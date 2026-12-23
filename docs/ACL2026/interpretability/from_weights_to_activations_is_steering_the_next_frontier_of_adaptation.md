@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dbfc31a5b8d3ab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/from_weights_to_activations_is_steering_the_next_frontier_of_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/from_weights_to_activations_is_steering_the_next_frontier_of_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Weights to Activations: Is Steering the Next Frontier of Adaptation?
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14090](https://arxiv.org/abs/2604.14090)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Activation space intervention, Model adaptation taxonomy, steering, parameter efficient, inference-time behavior modification
+**Keywords**: Activation space intervention, Model adaptation taxonomy, steering, parameter efficient, inference-time behavior modification  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/from_weights_to_activations_is_steering_the_next_frontier_of_adaptation/](https://en.papernotes.org/ACL2026/interpretability/from_weights_to_activations_is_steering_the_next_frontier_of_adaptation/)  
 
 ## TL;DR
 

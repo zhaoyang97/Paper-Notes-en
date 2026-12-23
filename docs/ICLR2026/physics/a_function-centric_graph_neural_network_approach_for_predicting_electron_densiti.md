@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d81089963f56f8ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Function-Centric Graph Neural Network Approach for Predicting Electron Densities
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d81089963f56f8ee
 **Code**: [https://github.com/sciai-lab/boa](https://github.com/sciai-lab/boa)  
 **Area**: Machine Learning for Quantum Chemistry / Equivariant Graph Neural Networks  
 **Keywords**: Electron Density Prediction, KS-DFT Surrogate Model, Equivariant Message Passing, Overlap Matrix, Density Matrix, Gaussian Basis Functions  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/](https://en.papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/)  
 
 ## TL;DR
 This paper proposes **Basis Overlap Architecture (BOA)**—an equivariant GNN that interprets internal features as "spatial functions expanded in a basis" and passes messages using overlap integrals between atomic basis functions. It represents electron density via a quadratic expansion of basis function products (i.e., density matrix). BOA achieves new SOTA results on QM9 and MD density datasets and generalizes from small molecules (9 heavy atoms) to large systems with nearly 200 atoms.

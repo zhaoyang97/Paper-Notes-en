@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eecc22bb1e4024a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flexible Tails for Normalizing Flows
 
 **Conference**: ICML 2025  
 **arXiv**: [2406.16971](https://arxiv.org/abs/2406.16971)  
 **Code**: [GitHub](https://github.com/Tennessee-Wallaceh/tailnflows)  
 **Area**: Optimization  
-**Keywords**: normalizing flows, heavy tails, extreme value theory, density estimation, variational inference
+**Keywords**: normalizing flows, heavy tails, extreme value theory, density estimation, variational inference  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/](https://en.papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/)  
 
 ## TL;DR
 

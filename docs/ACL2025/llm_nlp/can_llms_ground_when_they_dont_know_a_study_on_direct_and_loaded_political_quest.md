@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1a1a0c0d7bafc9c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Ground when they (Don't) Know: A Study on Direct and Loaded Political Questions
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1a1a0c0d7bafc9c7
 **Code**: None  
 **Area**: LLM Analysis / Conversational Grounding / Political Bias  
 **Keywords**: conversational grounding, loaded questions, political bias, knowledge boundaries, misinformation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/)  
 
 ## TL;DR
 

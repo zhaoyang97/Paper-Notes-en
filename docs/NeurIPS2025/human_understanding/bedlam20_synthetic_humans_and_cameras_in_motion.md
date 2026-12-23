@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9cf141aa72de1516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/bedlam20_synthetic_humans_and_cameras_in_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/bedlam20_synthetic_humans_and_cameras_in_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEDLAM2.0: Synthetic Humans and Cameras in Motion
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2511.14394](https://arxiv.org/abs/2511.14394)  
 **Code/Data**: [bedlam2.is.tuebingen.mpg.de](https://bedlam2.is.tuebingen.mpg.de/)
 **Area**: Human Pose Estimation / Synthetic Data
-**Keywords**: synthetic data, SMPL-X, camera motion, HPS estimation, world coordinates, BEDLAM
+**Keywords**: synthetic data, SMPL-X, camera motion, HPS estimation, world coordinates, BEDLAM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/bedlam20_synthetic_humans_and_cameras_in_motion/](https://en.papernotes.org/NeurIPS2025/human_understanding/bedlam20_synthetic_humans_and_cameras_in_motion/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ed5bba4ca932c6d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoC: Mixtures of Text Chunking Learners for Retrieval-Augmented Generation System
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: ed5bba4ca932c6d5
 **Code**: [github.com/IAAR-Shanghai/Meta-Chunking/tree/main/MoC](https://github.com/IAAR-Shanghai/Meta-Chunking/tree/main/MoC)  
 **Area**: RAG / Text Chunking / Information Retrieval  
 **Keywords**: text chunking, RAG, mixture of experts, boundary clarity, chunk stickiness, regex-guided chunking  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/](https://en.papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/)  
 
 ## TL;DR
 

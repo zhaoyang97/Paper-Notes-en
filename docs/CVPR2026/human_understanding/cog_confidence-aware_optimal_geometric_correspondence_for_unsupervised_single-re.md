@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bc6178f4c7d6eac3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/cog_confidence-aware_optimal_geometric_correspondence_for_unsupervised_single-re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/cog_confidence-aware_optimal_geometric_correspondence_for_unsupervised_single-re/) for clean math rendering, diagrams, and cross-venue search.
+
 # COG: Confidence-aware Optimal Geometric Correspondence for Unsupervised Single-reference Novel Object Pose Estimation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.00493](https://arxiv.org/abs/2603.00493)  
 **Code**: [YC-Che/COG](https://github.com/YC-Che/COG)  
 **Area**: Human understanding / 6DoF object pose estimation  
-**Keywords**: Novel object pose estimation, Optimal Transport, Confidence learning, Unsupervised learning, Point cloud registration, Visual Foundation Models
+**Keywords**: Novel object pose estimation, Optimal Transport, Confidence learning, Unsupervised learning, Point cloud registration, Visual Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/cog_confidence-aware_optimal_geometric_correspondence_for_unsupervised_single-re/](https://en.papernotes.org/CVPR2026/human_understanding/cog_confidence-aware_optimal_geometric_correspondence_for_unsupervised_single-re/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2a4899b289dcc14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # FuXi-RTM: A Physics-Guided Prediction Framework with Radiative Transfer Modeling
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.19940](https://arxiv.org/abs/2503.19940)  
 **Code**: None  
 **Area**: Weather Forecasting  
-**Keywords**: Physics-guided deep learning, radiative transfer modeling, weather forecasting, spatiotemporal sequence prediction, physical consistency
+**Keywords**: Physics-guided deep learning, radiative transfer modeling, weather forecasting, spatiotemporal sequence prediction, physical consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/](https://en.papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/)  
 
 ## TL;DR
 

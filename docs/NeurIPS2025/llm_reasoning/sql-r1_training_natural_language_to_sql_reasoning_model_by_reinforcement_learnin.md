@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7f838159e4096385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # SQL-R1: Training Natural Language to SQL Reasoning Model By Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.08600](https://arxiv.org/abs/2504.08600)  
 **Code**: [https://github.com/IDEA-FinAI/SQL-R1](https://github.com/IDEA-FinAI/SQL-R1)  
 **Area**: LLM Reasoning
-**Keywords**: NL2SQL, Reinforcement Learning, GRPO, Cold Start, Synthetic Data, Reasoning Capability
+**Keywords**: NL2SQL, Reinforcement Learning, GRPO, Cold Start, Synthetic Data, Reasoning Capability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/)  
 
 ## TL;DR
 This work presents the first systematic application of GRPO-based reinforcement learning to NL2SQL tasks. Through a four-level progressive reward function and a training strategy combining 200K cold-start data with 5K complex-sample RL fine-tuning, the 7B model achieves 88.7% on Spider and 66.6% on BIRD, surpassing GPT-4-based methods at comparable scale.

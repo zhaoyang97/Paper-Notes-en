@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 490a4826941db829
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 490a4826941db829
 **OpenReview**: [https://openreview.net/forum?id=5RERl0ybCa](https://openreview.net/forum?id=5RERl0ybCa)  
 **Code**: [https://github.com/frenzymath/LeanSearch-v2](https://github.com/frenzymath/LeanSearch-v2)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Lean 4, global premise retrieval, Mathlib, theorem proving, reasoning retrieval
+**Keywords**: Lean 4, global premise retrieval, Mathlib, theorem proving, reasoning retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/](https://en.papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/)  
 
 ## TL;DR
 Addressing the challenge of locating scattered, non-vocabulary-overlapping supporting lemmas in Lean 4 formalization, LeanSearch v2 introduces a two-mode system combining a hierarchy-informalized embedding–reranker substrate (standard mode) and an iterative sketch-retrieve-reflect loop (reasoning mode), substantially advancing global premise recall and downstream proof success.

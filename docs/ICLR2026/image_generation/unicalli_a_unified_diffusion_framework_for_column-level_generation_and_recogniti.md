@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1dcdc3c0c0d8060d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniCalli: A Unified Diffusion Framework for Column-Level Generation and Recognition of Chinese Calligraphy
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OSIPdrw56X](https://openreview.net/forum?id=OSIPdrw56X)  
 **Code**: The authors promise to release code, datasets, and pre-trained weights after publication.  
 **Area**: Diffusion Models / Image Generation / Calligraphy Generation and Recognition  
-**Keywords**: Chinese Calligraphy Generation, Column-level Layout, Diffusion Transformer, Calligraphy Recognition, Cultural Heritage Digitalization
+**Keywords**: Chinese Calligraphy Generation, Column-level Layout, Diffusion Transformer, Calligraphy Recognition, Cultural Heritage Digitalization  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/](https://en.papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/)  
 
 ## TL;DR
 UniCalli unifies column-level generation and recognition of Chinese calligraphy into a multimodal Diffusion Transformer. Through asymmetric denoising, box map spatial priors, and joint training, the model generates entire columns of calligraphy with natural ligatures and layout rhythm while maintaining robust recognition capabilities across long-tail calligraphers and styles.

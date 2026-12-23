@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 39a6c2c6b0267a48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/3d-llava_towards_generalist_3d_lmms_with_omni_superpoint_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/3d-llava_towards_generalist_3d_lmms_with_omni_superpoint_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-LLaVA: Towards Generalist 3D LMMs with Omni Superpoint Transformer
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: 39a6c2c6b0267a48
 **Code**: [https://github.com/djiajunustc/3D-LLaVA](https://github.com/djiajunustc/3D-LLaVA)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3D LMM, Superpoint Transformer, Visual Connector, Referring Segmentation, Scene Understanding  
-**Authors**: Jiajun Deng, Tianyu He, Li Jiang, Tianyu Wang, Feras Dayoub, Ian Reid
+**Authors**: Jiajun Deng, Tianyu He, Li Jiang, Tianyu Wang, Feras Dayoub, Ian Reid  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/3d-llava_towards_generalist_3d_lmms_with_omni_superpoint_transformer/](https://en.papernotes.org/CVPR2025/3d_understanding/3d-llava_towards_generalist_3d_lmms_with_omni_superpoint_transformer/)  
 
 ## TL;DR
 

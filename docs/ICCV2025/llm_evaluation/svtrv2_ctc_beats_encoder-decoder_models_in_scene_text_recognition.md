@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63209d34a61b49c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVTRv2: CTC Beats Encoder-Decoder Models in Scene Text Recognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.15858](https://arxiv.org/abs/2411.15858)  
 **Code**: [https://github.com/Topdu/OpenOCR](https://github.com/Topdu/OpenOCR)  
 **Area**: LLM Evaluation
-**Keywords**: Scene Text Recognition, CTC, Irregular Text, Semantic Guidance, Multi-Size Resize
+**Keywords**: Scene Text Recognition, CTC, Irregular Text, Semantic Guidance, Multi-Size Resize  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition/](https://en.papernotes.org/ICCV2025/llm_evaluation/svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition/)  
 
 ## TL;DR
 

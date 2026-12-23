@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11dc5274f4cb0534
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology of Reasoning: Understanding Large Reasoning Models through Reasoning Graph Properties
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05744](https://arxiv.org/abs/2506.05744)  
 **Code**: [GitHub](https://github.com/gouki510/Topology_of_Reasoning)  
 **Area**: LLM Reasoning / Interpretability / Graph-Theoretic Analysis
-**Keywords**: reasoning graph, induction heads, small-world, cycle detection, chain-of-thought
+**Keywords**: reasoning graph, induction heads, small-world, cycle detection, chain-of-thought  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/)  
 
 ## TL;DR
 This paper introduces the concept of a *reasoning graph* — a directed graph constructed by clustering the hidden states of LLMs — and analyzes large reasoning models (e.g., the DeepSeek-R1 distillation series) along three graph-theoretic dimensions: cycle density, diameter, and small-world index. Reasoning models are found to exhibit significantly more cycles (~5 per sample), larger diameters, and stronger small-world properties (~6×), all of which grow with task difficulty and model scale.

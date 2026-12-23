@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 1adc78b100452b2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRAWER: Digital Reconstruction and Articulation with Environment Realism
 
 **Conference**: CVPR 2025  
@@ -24,6 +27,7 @@ content_hash: 1adc78b100452b2f
 **Institution**: UIUC / University of Washington / Allen Institute for AI / Cornell University  
 **Area**: Robotics / 3D Reconstruction  
 **Keywords**: digital twin, articulated objects, Gaussian splatting, SDF, game engine, real-to-sim-to-real, robotic manipulation  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/](https://en.papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/)  
 
 ## TL;DR
 The DRAWER framework automatically constructs interactive digital twins from static scene videos. By combining a dual scene representation of SDF and Gaussian Splatting, it achieves high-fidelity rendering and precise geometry. It supports articulation identification and simulation, Unreal Engine game creation, and real-to-sim-to-real robotic policy transfer.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23d315af467226b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiteVGGT: Boosting Vanilla VGGT via Geometry-aware Cached Token Merging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_LiteVGGT_Boosting_Vanilla_VGGT_via_Geometry-aware_Cached_Token_Merging_CVPR_2026_paper.html)  
 **Code**: https://garlicba.github.io/LiteVGGT/ (Project Page)  
 **Area**: Model Compression / 3D Vision  
-**Keywords**: VGGT acceleration, token merging, geometry-aware, cache reuse, 3D reconstruction
+**Keywords**: VGGT acceleration, token merging, geometry-aware, cache reuse, 3D reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/](https://en.papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/)  
 
 ## TL;DR
 To address the quadratic complexity bottleneck of global attention in the 3D foundation model VGGT on long sequences, LiteVGGT proposes a "geometry-aware + cross-layer cached" token merging strategy. It preserves critical tokens based on geometric importance, merges redundant tokens into anchors, and reuses merging indices across layers. Coupled with fine-tuning and FP8 quantization, it achieves approximately 10× speedup compared to VGGT on 1000-image inputs with almost no performance degradation.

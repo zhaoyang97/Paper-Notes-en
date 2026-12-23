@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4776be85611fac8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flash Cache: Reducing Bias in Radiance Cache Based Inverse Rendering
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.05867](https://arxiv.org/abs/2409.05867)  
 **Code**: [https://benattal.github.io/flash-cache/](https://benattal.github.io/flash-cache/) (project page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Inverse Rendering, Radiance Cache, Variance Reduction, Control Variates, Importance Sampling
+**Keywords**: Inverse Rendering, Radiance Cache, Variance Reduction, Control Variates, Importance Sampling  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/](https://en.papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)  
 
 ## TL;DR
 

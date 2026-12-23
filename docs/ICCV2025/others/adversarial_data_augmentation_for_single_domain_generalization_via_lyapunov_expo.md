@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4fa408df88f16258
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/adversarial_data_augmentation_for_single_domain_generalization_via_lyapunov_expo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/adversarial_data_augmentation_for_single_domain_generalization_via_lyapunov_expo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Data Augmentation for Single Domain Generalization via Lyapunov Exponents
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04302](https://arxiv.org/abs/2507.04302)  
 **Code**: N/A  
 **Area**: Other
-**Keywords**: single domain generalization, adversarial data augmentation, Lyapunov exponents, edge of chaos, optimizer
+**Keywords**: single domain generalization, adversarial data augmentation, Lyapunov exponents, edge of chaos, optimizer  
+**Web**: [https://en.papernotes.org/ICCV2025/others/adversarial_data_augmentation_for_single_domain_generalization_via_lyapunov_expo/](https://en.papernotes.org/ICCV2025/others/adversarial_data_augmentation_for_single_domain_generalization_via_lyapunov_expo/)  
 
 ## TL;DR
 

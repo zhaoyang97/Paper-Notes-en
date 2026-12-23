@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 151fc2c42e3efe63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/rethinking_meeting_effectiveness_a_benchmark_and_framework_for_temporal_fine-gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/rethinking_meeting_effectiveness_a_benchmark_and_framework_for_temporal_fine-gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Meeting Effectiveness: A Benchmark and Framework for Temporal Fine-grained Automatic Meeting Effectiveness Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17260](https://arxiv.org/abs/2604.17260)  
 **Code**: [GitHub](https://github.com)  
 **Area**: LLM Evaluation  
-**Keywords**: Meeting Effectiveness Evaluation, Temporal Fine-grained Evaluation, LLM-as-Judge, Topic Segmentation, Multi-party Dialogue
+**Keywords**: Meeting Effectiveness Evaluation, Temporal Fine-grained Evaluation, LLM-as-Judge, Topic Segmentation, Multi-party Dialogue  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/rethinking_meeting_effectiveness_a_benchmark_and_framework_for_temporal_fine-gra/](https://en.papernotes.org/ACL2026/llm_evaluation/rethinking_meeting_effectiveness_a_benchmark_and_framework_for_temporal_fine-gra/)  
 
 ## TL;DR
 

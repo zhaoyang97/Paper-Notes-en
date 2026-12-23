@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 867a84f907b846c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/perk_long-context_reasoning_as_parameter-efficient_test-time_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/perk_long-context_reasoning_as_parameter-efficient_test-time_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PERK: Long-Context Reasoning as Parameter-Efficient Test-Time Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qxDTe8fIyA](https://openreview.net/forum?id=qxDTe8fIyA)  
 **Code**: https://perk-long-context.web.app (Project Page)  
 **Area**: LLM Reasoning / Long Context / Meta-Learning  
-**Keywords**: Long-context reasoning, test-time learning, meta-learning, LoRA, truncated gradient unrolling
+**Keywords**: Long-context reasoning, test-time learning, meta-learning, LoRA, truncated gradient unrolling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/perk_long-context_reasoning_as_parameter-efficient_test-time_learning/](https://en.papernotes.org/ICLR2026/llm_reasoning/perk_long-context_reasoning_as_parameter-efficient_test-time_learning/)  
 
 ## TL;DR
 PERK reformulates long-context reasoning as "test-time learning": instead of cramming ultra-long text into the context window during inference, it uses gradient descent to "write" the context into a LoRA adapter, allowing the model to recall and reason from this parameterized memory. Combined with a bi-level meta-learning framework and truncated gradient unrolling, a 0.5B Qwen model achieves a ~20% average improvement in long-context reasoning over same-scale in-context fine-tuning baselines, outperforming specialized 7B+ long-context models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0ab77990e358dbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoGuide: Improving Video Diffusion Models without Training Through a Teacher's Guide
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.04364](https://arxiv.org/abs/2410.04364)  
 **Code**: [https://github.com/dohunlee1/videoguide](https://github.com/dohunlee1/videoguide)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Video Diffusion Models, Temporal Consistency, Training-Free Guidance, Teacher-Student Distillation, Low-Pass Filtering
+**Keywords**: Video Diffusion Models, Temporal Consistency, Training-Free Guidance, Teacher-Student Distillation, Low-Pass Filtering  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/](https://en.papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/)  
 
 ## TL;DR
 

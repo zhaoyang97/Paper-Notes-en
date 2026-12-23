@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fed0a3357098e7b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/) for clean math rendering, diagrams, and cross-venue search.
+
 # AQER: A Scalable and Efficient Data Loader for Digital Quantum Computers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0zKfU1rsXd](https://openreview.net/forum?id=0zKfU1rsXd)  
 **Code**: Yes (The paper claims it is open-sourced on GitHub; ⚠️ refer to the original text for the specific repository address)  
 **Area**: Quantum Computing / Quantum Machine Learning  
-**Keywords**: Approximate Quantum Loader, Quantum State Preparation, Entanglement Measurement, Information-Theoretic Bounds, Variational Quantum Circuits
+**Keywords**: Approximate Quantum Loader, Quantum State Preparation, Entanglement Measurement, Information-Theoretic Bounds, Variational Quantum Circuits  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/](https://en.papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/)  
 
 ## TL;DR
 This paper unifies various Approximate Quantum Loaders (AQL) into a single optimization problem of "minimizing the distance between the target state and the circuit output state." It proves that the approximate loading error is linearly dominated by a newly proposed entanglement measure $S$. Based on this, it designs AQER—a method that gradually reduces entanglement by greedily appending two-qubit gate blocks to the circuit, followed by analytical single-qubit rotations and parameter fine-tuning. AQER achieves lower infidelity with fewer two-qubit gates on classical data (MNIST/CIFAR-10/SST-2) and quantum many-body states up to 50 qubits.

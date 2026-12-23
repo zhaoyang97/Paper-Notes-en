@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b3bf8f19f2a8517b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/neural_graduated_assignment_for_maximum_common_edge_subgraphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/neural_graduated_assignment_for_maximum_common_edge_subgraphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Graduated Assignment for Maximum Common Edge Subgraphs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b3bf8f19f2a8517b
 **Code**: To be confirmed  
 **Area**: Graph Learning / Combinatorial Optimization / Graph Matching  
 **Keywords**: Maximum Common Edge Subgraph (MCES), Quadratic Assignment Problem (QAP), Graph Matching, Unsupervised Learning, Annealing Mechanism, Learnable Temperature  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/neural_graduated_assignment_for_maximum_common_edge_subgraphs/](https://en.papernotes.org/ICLR2026/graph_learning/neural_graduated_assignment_for_maximum_common_edge_subgraphs/)  
 
 ## TL;DR
 This paper reformulates the NP-complete Maximum Common Edge Subgraph (MCES) problem as a Quadratic Assignment Problem (QAP) on an Associated Common Graph. It introduces a "Neural Graduated Assignment" network with fully learnable high-dimensional temperature parameters to approximate the optimal solution in polynomial time without supervision, outperforming traditional search solvers in both speed and accuracy.

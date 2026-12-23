@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e5c87043fbac583
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/on_the_relation_between_rectified_flows_and_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/on_the_relation_between_rectified_flows_and_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Relation between Rectified Flows and Optimal Transport
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19712](https://arxiv.org/abs/2505.19712)  
 **Code**: Unavailable  
 **Area**: Diffusion Models / Flow Matching / Optimal Transport
-**Keywords**: Rectified Flow, Optimal Transport, Flow Matching, Counterexample Construction, Wasserstein Distance
+**Keywords**: Rectified Flow, Optimal Transport, Flow Matching, Counterexample Construction, Wasserstein Distance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/on_the_relation_between_rectified_flows_and_optimal_transport/](https://en.papernotes.org/NeurIPS2025/image_generation/on_the_relation_between_rectified_flows_and_optimal_transport/)  
 
 ## TL;DR
 

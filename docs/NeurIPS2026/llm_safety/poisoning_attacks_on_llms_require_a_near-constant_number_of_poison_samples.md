@@ -14,12 +14,16 @@ tags:
   - "Sample Efficiency"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/poisoning_attacks_on_llms_require_a_near-constant_number_of_poison_samples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/poisoning_attacks_on_llms_require_a_near-constant_number_of_poison_samples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.07192](https://arxiv.org/abs/2510.07192)  
 **Area**: LLM Safety  
-**Keywords**: Data Poisoning, Backdoor Attacks, Pretraining Safety, Scaling Laws, Sample Efficiency
+**Keywords**: Data Poisoning, Backdoor Attacks, Pretraining Safety, Scaling Laws, Sample Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/poisoning_attacks_on_llms_require_a_near-constant_number_of_poison_samples/](https://en.papernotes.org/NeurIPS2026/llm_safety/poisoning_attacks_on_llms_require_a_near-constant_number_of_poison_samples/)  
 
 ## TL;DR
 

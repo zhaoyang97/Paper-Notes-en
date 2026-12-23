@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2b545eac2caa611b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/return-to-go_is_more_than_a_number_q-guided_alignment_for_return-conditioned_sup/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/return-to-go_is_more_than_a_number_q-guided_alignment_for_return-conditioned_sup/) for clean math rendering, diagrams, and cross-venue search.
+
 # Return-to-Go is More Than a Number: Q-Guided Alignment for Return-Conditioned Supervised Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29028](https://arxiv.org/abs/2605.29028)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Decision Transformer  
-**Keywords**: Offline RL, Conditional Sequence Models, Return Alignment, Q-Learning, Decision Transformer
+**Keywords**: Offline RL, Conditional Sequence Models, Return Alignment, Q-Learning, Decision Transformer  
+**Web**: [https://en.papernotes.org/ICML2026/others/return-to-go_is_more_than_a_number_q-guided_alignment_for_return-conditioned_sup/](https://en.papernotes.org/ICML2026/others/return-to-go_is_more_than_a_number_q-guided_alignment_for_return-conditioned_sup/)  
 
 ## TL;DR
 Addressing the insufficient return-to-go (RTG) alignment in conditional sequence models (like Decision Transformer), this paper proposes the Q-align DT framework. By combining an RTG-to-behavior alignment loss (enforcing monotonic correspondence between RTG and Q-value shifts) with Q-function co-training under RTG perturbation, it creates a positive feedback loop that achieves SOTA performance on D4RL and significantly reduces alignment errors (68.9 vs 102.3 for QCS on HalfCheetah-medium).

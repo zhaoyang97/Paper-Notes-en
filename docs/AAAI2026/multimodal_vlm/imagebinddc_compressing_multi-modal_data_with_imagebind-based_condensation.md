@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 057e1b5bd9f02ef7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/imagebinddc_compressing_multi-modal_data_with_imagebind-based_condensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/imagebinddc_compressing_multi-modal_data_with_imagebind-based_condensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ImageBindDC: Compressing Multi-modal Data with ImageBind-based Condensation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.08263](https://arxiv.org/abs/2511.08263)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Dataset distillation, multimodal compression, ImageBind, characteristic function distance, distribution matching
+**Keywords**: Dataset distillation, multimodal compression, ImageBind, characteristic function distance, distribution matching  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/imagebinddc_compressing_multi-modal_data_with_imagebind-based_condensation/](https://en.papernotes.org/AAAI2026/multimodal_vlm/imagebinddc_compressing_multi-modal_data_with_imagebind-based_condensation/)  
 
 ## TL;DR
 

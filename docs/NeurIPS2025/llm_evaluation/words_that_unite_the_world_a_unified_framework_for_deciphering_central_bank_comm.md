@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 919e09c797590c97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/words_that_unite_the_world_a_unified_framework_for_deciphering_central_bank_comm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/words_that_unite_the_world_a_unified_framework_for_deciphering_central_bank_comm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Words That Unite The World: A Unified Framework for Deciphering Central Bank Communications Globally
 
 **Conference**: NeurIPS 2025 (Main Conference)  
 **arXiv**: [2505.17048](https://arxiv.org/abs/2505.17048)  
 **Code**: HuggingFace + GitHub (available, CC-BY-NC-SA 4.0)  
 **Area**: LLM Evaluation  
-**Keywords**: central bank communication, monetary policy, stance detection, large language models, dataset benchmark
+**Keywords**: central bank communication, monetary policy, stance detection, large language models, dataset benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/words_that_unite_the_world_a_unified_framework_for_deciphering_central_bank_comm/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/words_that_unite_the_world_a_unified_framework_for_deciphering_central_bank_comm/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0cd654ccac911ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Cloud Agents Meet Device Agents: Lessons from Hybrid Multi-Agent Systems
 
 **Conference**: ICML2026  
 **arXiv**: [2605.30102](https://arxiv.org/abs/2605.30102)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Hybrid Multi-Agent Systems, Cloud Models, On-device Models, Agent Evaluation, Context Efficiency
+**Keywords**: Hybrid Multi-Agent Systems, Cloud Models, On-device Models, Agent Evaluation, Context Efficiency  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/](https://en.papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/)  
 
 ## TL;DR
 This paper systematically investigates hybrid multi-agent systems consisting of a cloud-based GPT-4o supervisor and on-device Qwen3 executors. It finds that PEVR and EVA have respective advantages in UI assistance and deep search. More cloud intervention is not necessarily better, while context resetting and summarization significantly improve costs and KV-cache pressure for long-duration on-device tasks.

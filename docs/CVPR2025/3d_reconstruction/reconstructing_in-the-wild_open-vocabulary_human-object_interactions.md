@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c4a9206b4b63c00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing In-the-Wild Open-Vocabulary Human-Object Interactions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15898](https://arxiv.org/abs/2503.15898)  
 **Code**: [GitHub](https://wenboran2002.github.io/3dhoi/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Human-Object Interaction Reconstruction, Open-Vocabulary, 3D Gaussian Splatting, Contact Region Estimation, HOI Dataset
+**Keywords**: Human-Object Interaction Reconstruction, Open-Vocabulary, 3D Gaussian Splatting, Contact Region Estimation, HOI Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/](https://en.papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/)  
 
 ## TL;DR
 

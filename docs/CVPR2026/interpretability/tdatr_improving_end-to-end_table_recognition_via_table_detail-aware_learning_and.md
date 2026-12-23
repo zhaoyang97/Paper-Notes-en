@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b718766faf572f6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/tdatr_improving_end-to-end_table_recognition_via_table_detail-aware_learning_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/tdatr_improving_end-to-end_table_recognition_via_table_detail-aware_learning_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # TDATR: Improving End-to-End Table Recognition via Table Detail-Aware Learning and Cell-Level Visual Alignment
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.22819](https://arxiv.org/abs/2603.22819)  
 **Code**: [github.com/Chunchunwumu/TDATR.git](https://github.com/Chunchunwumu/TDATR.git)  
 **Area**: Explainability  
-**Keywords**: Table Recognition, End-to-End, Detail-Aware Learning, Cell Localization, Vision-Language Alignment
+**Keywords**: Table Recognition, End-to-End, Detail-Aware Learning, Cell Localization, Vision-Language Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/tdatr_improving_end-to-end_table_recognition_via_table_detail-aware_learning_and/](https://en.papernotes.org/CVPR2026/interpretability/tdatr_improving_end-to-end_table_recognition_via_table_detail-aware_learning_and/)  
 
 ## TL;DR
 The TDATR framework is proposed, utilizing a "perceive-then-fuse" strategy and a structure-guided cell localization module to achieve end-to-end table recognition with limited annotated data, reaching SOTA on 7 benchmarks without dataset-specific fine-tuning.

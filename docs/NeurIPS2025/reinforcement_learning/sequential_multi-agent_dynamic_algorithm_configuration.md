@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86473fb8a4cbc681
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/sequential_multi-agent_dynamic_algorithm_configuration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/sequential_multi-agent_dynamic_algorithm_configuration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sequential Multi-Agent Dynamic Algorithm Configuration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23535](https://arxiv.org/abs/2510.23535)  
 **Code**: [https://github.com/lamda-bbo/seq-madac](https://github.com/lamda-bbo/seq-madac)  
 **Area**: Reinforcement Learning
-**Keywords**: Dynamic Algorithm Configuration, Multi-Agent Reinforcement Learning, Sequential Dependency, Advantage Decomposition, Hyperparameter Optimization
+**Keywords**: Dynamic Algorithm Configuration, Multi-Agent Reinforcement Learning, Sequential Dependency, Advantage Decomposition, Hyperparameter Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/sequential_multi-agent_dynamic_algorithm_configuration/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/sequential_multi-agent_dynamic_algorithm_configuration/)  
 
 ## TL;DR
 This paper proposes Seq-MADAC, a framework that models multi-hyperparameter dynamic configuration as a contextual sequential multi-agent MDP. By exploiting inherent inter-parameter dependencies via a Sequential Advantage Decomposition Network (SADN), it outperforms existing MARL methods on multi-objective optimization algorithm configuration.

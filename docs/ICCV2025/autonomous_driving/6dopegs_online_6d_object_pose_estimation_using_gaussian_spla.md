@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85f0f5fccc15b40e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/6dopegs_online_6d_object_pose_estimation_using_gaussian_spla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/6dopegs_online_6d_object_pose_estimation_using_gaussian_spla/) for clean math rendering, diagrams, and cross-venue search.
+
 # 6DOPE-GS: Online 6D Object Pose Estimation using Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.01543](https://arxiv.org/abs/2412.01543)  
 **Code**: No public code  
 **Area**: Autonomous Driving
-**Keywords**: 6D Object Pose Estimation, Gaussian Splatting, Online Tracking, Model-Free, RGB-D
+**Keywords**: 6D Object Pose Estimation, Gaussian Splatting, Online Tracking, Model-Free, RGB-D  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/6dopegs_online_6d_object_pose_estimation_using_gaussian_spla/](https://en.papernotes.org/ICCV2025/autonomous_driving/6dopegs_online_6d_object_pose_estimation_using_gaussian_spla/)  
 
 ## TL;DR
 Leveraging the efficient differentiable rendering capability of 2D Gaussian Splatting, this paper proposes a CAD-model-free online 6D object pose estimation and tracking method. By jointly optimizing a Gaussian object field and keyframe poses, it achieves approximately 5× speedup over BundleSDF while maintaining comparable accuracy.

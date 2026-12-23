@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 054d413b20d7f4de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Light Forcing: Accelerating Autoregressive Video Diffusion via Sparse Attention
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04789](https://arxiv.org/abs/2602.04789)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Diffusion Models / Model Acceleration  
-**Keywords**: Autoregressive Video Generation, Sparse Attention, Chunk-Aware Growth, Hierarchical Sparsity
+**Keywords**: Autoregressive Video Generation, Sparse Attention, Chunk-Aware Growth, Hierarchical Sparsity  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/](https://en.papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/)  
 
 ## TL;DR
 Light Forcing is the first sparse attention scheme customized for autoregressive (AR) video diffusion models. Chunk-Aware Growth (CAG) quantifies the cumulative error contribution of each generated chunk to dynamically allocate sparsity, while Hierarchical Sparse Attention (HSA) flexibly captures historical dependencies through frame-level → chunk-level dual-mask selection. It achieves 1.30× end-to-end / 3.79× attention speedup on Self Forcing, with a VBench total score of 84.5 > dense baseline 84.1.

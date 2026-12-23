@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54e14c286c711ff6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/towards_faithful_multimodal_concept_bottleneck_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/towards_faithful_multimodal_concept_bottleneck_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Faithful Multimodal Concept Bottleneck Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13163](https://arxiv.org/abs/2603.13163)  
 **Code**: To be confirmed  
 **Area**: Interpretability  
-**Keywords**: concept bottleneck model, interpretability, leakage, KAN, multimodal XAI
+**Keywords**: concept bottleneck model, interpretability, leakage, KAN, multimodal XAI  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/towards_faithful_multimodal_concept_bottleneck_models/](https://en.papernotes.org/CVPR2025/physics/towards_faithful_multimodal_concept_bottleneck_models/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6d5ef526ccc9d4d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/statistically_reliable_llm-based_ranking_evaluation_via_prediction-powered_infer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/statistically_reliable_llm-based_ranking_evaluation_via_prediction-powered_infer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistically Reliable LLM-Based Ranking Evaluation via Prediction-Powered Inference
 
 **Conference**: ACL2026  
 **arXiv**: [2606.05308](https://arxiv.org/abs/2606.05308)  
 **Code**: TBD  
 **Area**: LLM Evaluation  
-**Keywords**: PPI, LLM-as-Judge, Bias Correction, Ranking Evaluation, Precision@K, Semi-supervised Estimation
+**Keywords**: PPI, LLM-as-Judge, Bias Correction, Ranking Evaluation, Precision@K, Semi-supervised Estimation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/statistically_reliable_llm-based_ranking_evaluation_via_prediction-powered_infer/](https://en.papernotes.org/ACL2026/llm_evaluation/statistically_reliable_llm-based_ranking_evaluation_via_prediction-powered_infer/)  
 
 ## TL;DR
 

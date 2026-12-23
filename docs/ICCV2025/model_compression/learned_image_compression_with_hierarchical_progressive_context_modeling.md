@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ecfd63398013817
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/learned_image_compression_with_hierarchical_progressive_context_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/learned_image_compression_with_hierarchical_progressive_context_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learned Image Compression with Hierarchical Progressive Context Modeling
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19125](https://arxiv.org/abs/2507.19125)  
 **Code**: [github.com/lyq133/LIC-HPCM](https://github.com/lyq133/LIC-HPCM)  
 **Area**: Image Compression
-**Keywords**: Learned image compression, context modeling, entropy coding, hierarchical coding, progressive fusion
+**Keywords**: Learned image compression, context modeling, entropy coding, hierarchical coding, progressive fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/learned_image_compression_with_hierarchical_progressive_context_modeling/](https://en.papernotes.org/ICCV2025/model_compression/learned_image_compression_with_hierarchical_progressive_context_modeling/)  
 
 ## TL;DR
 

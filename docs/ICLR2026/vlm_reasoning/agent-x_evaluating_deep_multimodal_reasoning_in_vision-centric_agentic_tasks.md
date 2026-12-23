@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e850d3722552e06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent-X: Evaluating Deep Multimodal Reasoning in Vision-Centric Agentic Tasks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vjruxvp1Xd](https://openreview.net/forum?id=Vjruxvp1Xd)  
 **Code**: https://github.com/mbzuai-oryx/Agent-X  
 **Area**: Multimodal VLM / Agent / Evaluation Benchmark  
-**Keywords**: Vision-centric Agent, Deep Multimodal Reasoning, Tool Calling, Step-level Evaluation, Benchmark
+**Keywords**: Vision-centric Agent, Deep Multimodal Reasoning, Tool Calling, Step-level Evaluation, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/](https://en.papernotes.org/ICLR2026/vlm_reasoning/agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/)  
 
 ## TL;DR
 Agent-X is a large-scale benchmark for "vision-centric agents," covering 6 types of scenarios with 828 real-world multimodal tasks (image/multi-image/video/instructional text). It features a fine-grained "step-level + reasoning chain + outcome" three-mode evaluation system. Results indicate that even the strongest models from GPT, Gemini, and Qwen series achieve full-link success rates below 50%, exposing significant flaws in current LMMs regarding multi-step visual reasoning and tool invocation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdcee03f58f789ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/sparse_autoencoders_are_topic_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/sparse_autoencoders_are_topic_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Autoencoders are Topic Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.16309](https://arxiv.org/abs/2511.16309)  
 **Code**: https://github.com/ExplainableML/SAE-TM (Available)  
 **Area**: Interpretability / Representation Learning  
-**Keywords**: Sparse Autoencoders, Topic Models, LDA, Continuous Topic Models, Embedding Interpretation
+**Keywords**: Sparse Autoencoders, Topic Models, LDA, Continuous Topic Models, Embedding Interpretation  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/sparse_autoencoders_are_topic_models/](https://en.papernotes.org/ICML2026/interpretability/sparse_autoencoders_are_topic_models/)  
 
 ## TL;DR
 This paper proves that the $L_1$ objective of Sparse Autoencoders (SAE) is exactly the MAP estimation of an LDA-style "Continuous Topic Model" (CTM) under the limit of high activity and small contribution. Based on this, the SAE-TM framework is proposed: pre-training SAEs to obtain reusable topic atoms, learning word distributions post-hoc, and merging them into an arbitrary number of topics via clustering. Topic coherence on text and image datasets significantly exceeds current mainstream neural topic models.

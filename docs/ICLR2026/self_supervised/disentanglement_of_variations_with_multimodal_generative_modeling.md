@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 92c2dc449cb3e81e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentanglement of Variations with Multimodal Generative Modeling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 92c2dc449cb3e81e
 **Code**: To be confirmed  
 **Area**: Self-supervised / Multimodal representation learning  
 **Keywords**: Multimodal VAE, Shared-private disentanglement, Mutual information regularization, Generative data augmentation, Diffusion prior  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling/](https://en.papernotes.org/ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling/)  
 
 ## TL;DR
 IDMVAE builds upon the multimodal VAE framework by adding two types of mutual information (MI) regularization—maximizing cross-view MI to extract shared variables and using cycle-consistent generative augmentation to remove redundancy. By replacing Gaussian priors with diffusion models, it achieves clean separation of shared and private information on challenging datasets where likelihood models are insufficient.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4ae3159ebfc7671c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/latent_concept_disentanglement_in_transformer-based_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/latent_concept_disentanglement_in_transformer-based_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Concept Disentanglement in Transformer-based Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4ae3159ebfc7671c
 **Code**: Not released  
 **Area**: Interpretability / Mechanistic Interpretability  
 **Keywords**: in-context learning, mechanistic interpretability, latent variables, task vectors, activation patching, concept composition  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/latent_concept_disentanglement_in_transformer-based_language_models/](https://en.papernotes.org/ICLR2026/interpretability/latent_concept_disentanglement_in_transformer-based_language_models/)  
 
 ## TL;DR
 This paper uses mechanistic interpretability methods to demonstrate that transformers explicitly disentangle latent "concepts" within demonstrations during in-context learning. In discrete world-knowledge tasks, a small cluster of attention heads first parses a hidden "bridge entity" before composing the answer. In continuous numerical tasks, latent parameters are compressed onto low-dimensional smooth manifolds that are susceptible to linear interpolation and causal intervention.

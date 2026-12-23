@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba2ffe3d34236168
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/inst-it_boosting_instance_understanding_via_explicit_visual_prompt_instruction_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/inst-it_boosting_instance_understanding_via_explicit_visual_prompt_instruction_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # INST-IT: Boosting Instance Understanding via Explicit Visual Prompt Instruction Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.03565](https://arxiv.org/abs/2412.03565)  
 **Code**: [GitHub](https://github.com/inst-it/inst-it) | [HuggingFace](https://huggingface.co/Inst-IT)  
 **Area**: Video Understanding / Multimodal Learning
-**Keywords**: Instance-level Understanding, Visual Prompting, Instruction Tuning, Large Multimodal Models, Spatiotemporal Understanding
+**Keywords**: Instance-level Understanding, Visual Prompting, Instruction Tuning, Large Multimodal Models, Spatiotemporal Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/inst-it_boosting_instance_understanding_via_explicit_visual_prompt_instruction_t/](https://en.papernotes.org/NeurIPS2025/video_understanding/inst-it_boosting_instance_understanding_via_explicit_visual_prompt_instruction_t/)  
 
 ## TL;DR
 

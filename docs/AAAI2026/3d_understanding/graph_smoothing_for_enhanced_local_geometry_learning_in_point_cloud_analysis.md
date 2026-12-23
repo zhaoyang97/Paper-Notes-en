@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1718ab7b4301d4b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Smoothing for Enhanced Local Geometry Learning in Point Cloud Analysis
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.11102](https://arxiv.org/abs/2601.11102)  
 **Code**: [https://github.com/shangboyuan/GSPoint](https://github.com/shangboyuan/GSPoint)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: point cloud analysis, graph smoothing, local geometry learning, von Neumann kernel, cylindrical coordinate system
+**Keywords**: point cloud analysis, graph smoothing, local geometry learning, von Neumann kernel, cylindrical coordinate system  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/](https://en.papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/)  
 
 ## TL;DR
 

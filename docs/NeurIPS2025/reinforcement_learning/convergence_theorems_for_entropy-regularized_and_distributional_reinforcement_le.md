@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f3a60db5831fd71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/convergence_theorems_for_entropy-regularized_and_distributional_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/convergence_theorems_for_entropy-regularized_and_distributional_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergence Theorems for Entropy-Regularized and Distributional Reinforcement Learning
 
 **Conference**: NeurIPS 2025
@@ -24,7 +27,8 @@ content_hash: 6f3a60db5831fd71
 **Keywords**: entropy regularization, distributional reinforcement learning, convergence, temperature decoupling, optimal policy
 **arXiv**: [2510.08526](https://arxiv.org/abs/2510.08526)  
 **Code**: None  
-**Area**: Reinforcement Learning
+**Area**: Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/convergence_theorems_for_entropy-regularized_and_distributional_reinforcement_le/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/convergence_theorems_for_entropy-regularized_and_distributional_reinforcement_le/)  
 
 ## TL;DR
 

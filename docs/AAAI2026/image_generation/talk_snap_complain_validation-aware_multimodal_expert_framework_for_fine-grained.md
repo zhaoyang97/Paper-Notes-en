@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a37c533edde51178
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/talk_snap_complain_validation-aware_multimodal_expert_framework_for_fine-grained/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/talk_snap_complain_validation-aware_multimodal_expert_framework_for_fine-grained/) for clean math rendering, diagrams, and cross-venue search.
+
 # Talk, Snap, Complain: Validation-Aware Multimodal Expert Framework for Fine-Grained Customer Grievances
 
 **Conference**: AAAI2026  
@@ -23,6 +26,7 @@ content_hash: a37c533edde51178
 **Code**: [GitHub](https://github.com/sarmistha-D/VALOR)  
 **Area**: Image Generation  
 **Keywords**: Multimodal complaint analysis, Mixture-of-Experts, Chain-of-Thought, semantic alignment, fine-grained classification  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/talk_snap_complain_validation-aware_multimodal_expert_framework_for_fine-grained/](https://en.papernotes.org/AAAI2026/image_generation/talk_snap_complain_validation-aware_multimodal_expert_framework_for_fine-grained/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12ded66753798eb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyPortal: Zero-Shot Consistent Video Background Replacement
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.07472](https://arxiv.org/abs/2509.07472)  
 **Code**: To be released  
 **Area**: Diffusion Models / Video Editing
-**Keywords**: Video background replacement, foreground relighting, zero-shot, diffusion models, temporal consistency
+**Keywords**: Video background replacement, foreground relighting, zero-shot, diffusion models, temporal consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/](https://en.papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/)  
 
 ## TL;DR
 AnyPortal presents a zero-shot, training-free video background replacement framework that synergistically leverages IC-Light's relighting capability and the temporal prior of a video diffusion model (CogVideoX), together with a newly proposed Refinement Projection Algorithm (RPA) for pixel-level foreground preservation, running efficiently on a single 24 GB GPU.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bbbc7baa988a0cff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/b-clip_text-conditioned_contrastive_learning_for_multi-granular_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/b-clip_text-conditioned_contrastive_learning_for_multi-granular_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # β-CLIP: Text-Conditioned Contrastive Learning for Multi-Granular Vision-Language Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bbbc7baa988a0cff
 **Code**: https://github.com/fzohra/B-CLIP  
 **Area**: Multimodal VLM  
 **Keywords**: CLIP Fine-Tuning, Fine-Grained Alignment, Text-Conditioned Attention Pooling, Contrastive Learning, Long-Text Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/b-clip_text-conditioned_contrastive_learning_for_multi-granular_vision-language_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/b-clip_text-conditioned_contrastive_learning_for_multi-granular_vision-language_/)  
 
 ## TL;DR
 β-CLIP decomposes a long description into a three-layer hierarchy of text queries ("full caption → sentences → phrases"). It utilizes cross-attention to dynamically aggregate these queries into query-specific visual features. A contrastive loss with $\beta$ adjustment ($\beta$-CAL) is introduced to handle the inherent semantic overlap between these hierarchical features. Without using any hard negatives, it improves fine-grained retrieval (FG-OVD Hard) to 30.9% and Urban1K retrieval to 91.8/92.3%, establishing a new SOTA under the "no hard negative" setting.

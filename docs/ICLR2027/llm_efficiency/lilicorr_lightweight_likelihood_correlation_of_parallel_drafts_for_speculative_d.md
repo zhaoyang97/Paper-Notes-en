@@ -14,13 +14,18 @@ date: 2026-12-19
 content_hash: 24091397599b3ef8
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.20530](https://arxiv.org/abs/2608.20530)  
 **OpenReview**: [https://openreview.net/forum?id=Ahc6GUSVu3](https://openreview.net/forum?id=Ahc6GUSVu3)  
 **Area**: LLM Efficiency  
-**Keywords**: speculative decoding, parallel drafting, diffusion drafter, candidate reranking, inference acceleration
+**Keywords**: speculative decoding, parallel drafting, diffusion drafter, candidate reranking, inference acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/](https://en.papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/)  
 
 ## TL;DR
 To fix the incoherence of diffusion-style parallel drafters (such as DFlash) trained only on per-position marginals, LiLiCorr runs a single lightweight pass over the top-$K$ candidates at every slot to produce context-aware `out`/`in` vectors and batched cosine compatibility scores, raising acceptance length by 7–19% with only ~3% latency overhead and achieving the highest throughput in 63 of 72 benchmark and concurrency settings.

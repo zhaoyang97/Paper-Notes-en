@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 807cea9eb67556aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/the_right_to_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/the_right_to_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: The Right to AI
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.17899](https://arxiv.org/abs/2501.17899)  
 **Code**: None  
 **Area**: Recommender Systems  
-**Keywords**: AI Governance, Participatory Design, Right to AI, Democratic Legitimacy, Data Sovereignty
+**Keywords**: AI Governance, Participatory Design, Right to AI, Democratic Legitimacy, Data Sovereignty  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/the_right_to_ai/](https://en.papernotes.org/ICML2025/recommender/the_right_to_ai/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 35f24f8b1c510326
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 35f24f8b1c510326
 **Code**: [https://github.com/sani903/InteractiveSWEAgents](https://github.com/sani903/InteractiveSWEAgents)  
 **Area**: Code Intelligence  
 **Keywords**: underspecification, interactive agent, SWE-Bench, clarification, software engineering  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/](https://en.papernotes.org/ICLR2026/code_intelligence/ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/)  
 
 ## TL;DR
 The authors construct Ambig-SWE (an underspecified variant based on SWE-Bench Verified) to systematically evaluate the interaction capabilities of LLM programming agents across three dimensions: detecting underspecification, asking clarifying questions, and utilizing interactive information. They find that interaction can improve resolution rates in underspecified scenarios by up to 74%, yet models default to non-interactive behavior and struggle to distinguish between sufficient and underspecified instructions.

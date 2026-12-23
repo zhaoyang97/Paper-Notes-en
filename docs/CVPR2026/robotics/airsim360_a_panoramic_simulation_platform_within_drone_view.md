@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be9784a310d88609
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/) for clean math rendering, diagrams, and cross-venue search.
+
 # AirSim360: A Panoramic Simulation Platform within Drone View
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_AirSim360_A_Panoramic_Simulation_Platform_within_Drone_View_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (authors promise to release toolkits, plug-ins, and datasets)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Panoramic Simulation, UAV, Closed-loop Simulation, Omnidirectional Perception, Synthetic Data
+**Keywords**: Panoramic Simulation, UAV, Closed-loop Simulation, Omnidirectional Perception, Synthetic Data  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/](https://en.papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/)  
 
 ## TL;DR
 Based on Unreal Engine (compatible with UE 4.27–5.6), this work develops a 360° panoramic closed-loop simulation platform named AirSim360 tailored for drone views. Equipped with a three-piece toolchain consisting of "render-aligned pixel-level annotation, an interactive pedestrian system, and automatic trajectory generation," the platform synthesizes over 60,000 frames of omnidirectional data with depth/panoptic segmentation/3D human keypoints. It demonstrates that the synthetic data can successfully transfer to real-world scenarios across five categories of tasks, including depth estimation, segmentation, pedestrian distance estimation, and vision-language navigation.

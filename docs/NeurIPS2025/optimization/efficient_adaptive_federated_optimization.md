@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51106461456503d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/efficient_adaptive_federated_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/efficient_adaptive_federated_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Adaptive Federated Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.18117](https://arxiv.org/abs/2410.18117)  
 **Code**: None (no public code mentioned)  
 **Area**: Federated Learning / Distributed Optimization
-**Keywords**: Federated Learning, Adaptive Optimization, Communication Efficiency, Memory Efficiency, Joint Adaptivity
+**Keywords**: Federated Learning, Adaptive Optimization, Communication Efficiency, Memory Efficiency, Joint Adaptivity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/efficient_adaptive_federated_optimization/](https://en.papernotes.org/NeurIPS2025/optimization/efficient_adaptive_federated_optimization/)  
 
 ## TL;DR
 FedAda2/FedAda2++ proposes efficient server–client joint adaptive optimization for federated learning: client-side local preconditioners are initialized from zero (eliminating server-to-client transmission), with an optional SM3-based memory-efficient compression of local statistics. The method is theoretically shown to achieve the same $O(T^{-1/2})$ convergence rate as full joint adaptivity, while incurring the same communication cost as FedAvg.

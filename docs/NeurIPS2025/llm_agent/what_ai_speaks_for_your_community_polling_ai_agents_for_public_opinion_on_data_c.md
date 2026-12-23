@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1d61c163b37cb16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/what_ai_speaks_for_your_community_polling_ai_agents_for_public_opinion_on_data_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/what_ai_speaks_for_your_community_polling_ai_agents_for_public_opinion_on_data_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # What AI Speaks for Your Community: Polling AI Agents for Public Opinion on Data Center Projects
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.22037](https://arxiv.org/abs/2511.22037)  
 **Code**: None  
 **Area**: LLM Agent
-**Keywords**: AI agent polling, public opinion, data center, LLM simulation, community engagement
+**Keywords**: AI agent polling, public opinion, data center, LLM simulation, community engagement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/what_ai_speaks_for_your_community_polling_ai_agents_for_public_opinion_on_data_c/](https://en.papernotes.org/NeurIPS2025/llm_agent/what_ai_speaks_for_your_community_polling_ai_agents_for_public_opinion_on_data_c/)  
 
 ## TL;DR
 This paper proposes an LLM-based AI agent polling framework that synthesizes demographically representative virtual resident agents to conduct large-scale, low-cost public opinion surveys on data center projects. Cross-model and cross-region experiments demonstrate high thematic alignment between agent opinions and real-world polls.

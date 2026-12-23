@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 34321b3729677735
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matryoshka Language Model Suites
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.09703](https://arxiv.org/abs/2608.09703)  
 **Code**: [https://huggingface.co/nthngdy/matryoshka-3B](https://huggingface.co/nthngdy/matryoshka-3B)  
 **Area**: Pretraining  
-**Keywords**: nested language model suite, joint pretraining, online knowledge distillation, speculative decoding, width-depth scaling
+**Keywords**: nested language model suite, joint pretraining, online knowledge distillation, speculative decoding, width-depth scaling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/](https://en.papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/)  
 
 ## TL;DR
 This paper introduces Matryoshka Language Model Suites, an end-to-end pretraining framework that stacks sub-models of increasing width and depth into a single nested architecture, matching independently trained 500M/1.5B/3B baselines with 36% less training compute while improving speculative decoding throughput by 14–26%.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: b8d4a6e12f0c975a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Language Model Scaling under Transferable Hypersphere Optimization
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: b8d4a6e12f0c975a
 **OpenReview**: [https://openreview.net/forum?id=Yiph6nL9MR](https://openreview.net/forum?id=Yiph6nL9MR)  
 **Code**: [https://github.com/microsoft/ArchScale](https://github.com/microsoft/ArchScale)  
 **Area**: LLM (Other)  
-**Keywords**: hypersphere optimization, learning rate transfer laws, Muon optimizer, mixture of experts, training stability
+**Keywords**: hypersphere optimization, learning rate transfer laws, Muon optimizer, mixture of experts, training stability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/](https://en.papernotes.org/NeurIPS2026/llm_nlp/rethinking_language_model_scaling_under_transferable_hypersphere_optimization/)  
 
 ## TL;DR
 Addressing the absence of hyperparameter transfer laws and training instability under second-order matrix optimizers, this paper proposes HyperP (Hypersphere Parameterization) and SqrtGate on Frobenius hyperspheres, achieving zero-shot optimal learning rate transfer across model width, depth, token budgets, and MoE granularity while delivering 1.58x compute efficiency leverage at $6\times 10^{21}$ FLOPs with non-increasing instability metrics.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0e4201157a0db7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CacheQuant: Comprehensively Accelerated Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01323](https://arxiv.org/abs/2503.01323)  
 **Code**: Open-sourced (mentioned in the paper)  
 **Area**: Diffusion Models / Model Compression  
-**Keywords**: Diffusion Model Acceleration, Model Caching, Quantization, Dynamic Programming, Training-free
+**Keywords**: Diffusion Model Acceleration, Model Caching, Quantization, Dynamic Programming, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/)  
 
 ## TL;DR
 CacheQuant is proposed, a training-free paradigm that comprehensively accelerates diffusion models by jointly optimizing model caching (temporal level) and quantization (structural level). It achieves 5.18× acceleration and 4× compression on Stable Diffusion, with a CLIP score loss of only 0.02.

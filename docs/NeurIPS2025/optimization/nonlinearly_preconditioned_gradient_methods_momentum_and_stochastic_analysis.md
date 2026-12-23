@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1525f8f7966779e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonlinearly Preconditioned Gradient Methods: Momentum and Stochastic Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11312](https://arxiv.org/abs/2510.11312)  
 **Code**: [GitHub](https://github.com/JanQ/nonlin-prec-mom-stoch)  
 **Area**: Others
-**Keywords**: nonlinear preconditioning, gradient clipping, anisotropic smoothness, heavy ball momentum, stochastic optimization
+**Keywords**: nonlinear preconditioning, gradient clipping, anisotropic smoothness, heavy ball momentum, stochastic optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/](https://en.papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/)  
 
 ## TL;DR
 

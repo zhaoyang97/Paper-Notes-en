@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3571819cb3a81cb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Compact Language Models Search Like Agents? Distillation-Guided Policy Optimization for Preserving Agentic RAG Capabilities
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.20324](https://arxiv.org/abs/2508.20324)  
 **Code**: https://github.com/omron-sinicx/dgpo  
 **Area**: Information Retrieval / LLM Agent  
-**Keywords**: Agentic RAG, Knowledge Distillation, Reinforcement Learning, Compact Models, PPO
+**Keywords**: Agentic RAG, Knowledge Distillation, Reinforcement Learning, Compact Models, PPO  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/](https://en.papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/)  
 
 ## TL;DR
 This paper proposes DGPO: using teacher demonstrations for cold-start KD initialization, followed by applying KL distillation penalties to "error samples" during the PPO stage. This allows 0.5B compact models to acquire Agentic RAG capabilities, increasing the average EM across 7 QA benchmarks from 0.006 to 0.329, with some datasets even surpassing the 3B teacher.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30202fbe0d447ce8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Open Set Recognition Performance through Modulated Representation Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vpBKry7kL5](https://openreview.net/forum?id=vpBKry7kL5)  
 **Code**: https://github.com/amit31416/NegCosSch/  
 **Area**: Self-Supervised / Representation Learning / Open Set Recognition  
-**Keywords**: Open Set Recognition, Temperature Scheduling, Representation Learning, Contrastive Loss, Negative Cosine Schedule
+**Keywords**: Open Set Recognition, Temperature Scheduling, Representation Learning, Contrastive Loss, Negative Cosine Schedule  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/](https://en.papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/)  
 
 ## TL;DR
 This paper points out that nearly all Open Set Recognition (OSR) methods employ a **fixed temperature** $\tau$ for logits, restricting the model to a single point on the spectrum between "instance-level" and "class-level" features. The authors propose **temperature scheduling** (centering on a novel Negative Cosine Schedule, NegCosSch), allowing the model to initially define coarse decision boundaries at low temperatures and subsequently tighten intra-class samples as temperature increases. This improves both open-set and closed-set performance without additional computational overhead, particularly yielding the highest gains on the challenging Semantic Shift Benchmark (SSB).

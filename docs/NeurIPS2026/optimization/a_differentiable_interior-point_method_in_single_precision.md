@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: 44b8d3fbb8654e86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Differentiable Interior-Point Method in Single Precision
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 44b8d3fbb8654e86
 **Paper**: [https://arxiv.org/abs/2605.17913](https://arxiv.org/abs/2605.17913)  
 **Code**: [https://github.com/qpax-solver/qpax](https://github.com/qpax-solver/qpax)  
 **Area**: Optimization  
-**Keywords**: Differentiable Convex Optimization, Quadratic Programming, Interior-Point Method, Single Precision, Implicit Complementarity
+**Keywords**: Differentiable Convex Optimization, Quadratic Programming, Interior-Point Method, Single Precision, Implicit Complementarity  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/](https://en.papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/)  
 
 ## TL;DR
 Addressing the severe ill-conditioning and arithmetic breakdowns of standard interior-point methods in low precision, this paper introduces a softplus-based implicit complementarity formulation that produces a spectrally bounded symmetric KKT linear system, enabling robust QP solving and high-fidelity differentiation natively in single precision (float32).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 746f0e4a22b5cc2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_large_language_models_accurately_generate_answer_keys_for_health-related_que/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_large_language_models_accurately_generate_answer_keys_for_health-related_que/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Large Language Models Accurately Generate Answer Keys for Health-related Questions?
 
 **Conference**: ACL 2025 (Short Paper)  
 **Link**: [ACL Anthology](https://aclanthology.org/2025.acl-short.28/)
 **Code**: None  
 **Area**: Medical NLP / QA Systems / Factuality Evaluation  
-**Keywords**: Medical QA, Information Nugget, Answer Keys, LLM Evaluation, Fact Extraction
+**Keywords**: Medical QA, Information Nugget, Answer Keys, LLM Evaluation, Fact Extraction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_large_language_models_accurately_generate_answer_keys_for_health-related_que/](https://en.papernotes.org/ACL2025/llm_nlp/can_large_language_models_accurately_generate_answer_keys_for_health-related_que/)  
 
 ## TL;DR
 

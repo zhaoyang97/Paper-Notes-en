@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e76dae315a81034
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/) for clean math rendering, diagrams, and cross-venue search.
+
 # UAVLight: A Benchmark for Illumination-Robust 3D Reconstruction in Unmanned Aerial Vehicle (UAV) Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_UAVLight_A_Benchmark_for_Illumination-Robust_3D_Reconstruction_in_Unmanned_Aerial_CVPR_2026_paper.html)  
 **Code**: Project page https://uavlight.github.io/ (dataset / benchmark)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: UAV Reconstruction, Illumination Robustness, Neural Rendering, 3D Benchmark, Inverse Rendering
+**Keywords**: UAV Reconstruction, Illumination Robustness, Neural Rendering, 3D Benchmark, Inverse Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/](https://en.papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/)  
 
 ## TL;DR
 UAVLight constructs the first multi-view 3D reconstruction benchmark for UAV scenes that isolates "natural illumination variation" as a single control variable. It contains 18 real outdoor scenes captured via repeated flights along fixed trajectories at multiple times of day, keeping the geometry, viewpoints, and calibration consistent while only the sunlight changes. Equipped with centimeter-level ground-truth point clouds calibrated by RTK and physical sun direction annotations, it enables the first fair quantitative comparison of robustness between "implicit vs. explicit illumination modeling" under cross-illumination conditions.

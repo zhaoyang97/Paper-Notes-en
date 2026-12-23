@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e646f8037f993edd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Descriptive Captions with Visual Attributes for Multimodal Perception
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e646f8037f993edd
 **Code**: https://github.com/syp2ysy/CapWorkflow  
 **Area**: Multimodal VLM / Image Captioning  
 **Keywords**: Descriptive image captioning, Visual expert models, Fine-grained attributes, 3D spatial relations, LMM pre-training data  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/](https://en.papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/)  
 
 ## TL;DR
 This paper proposes Cap-Workflow, which utilizes a suite of off-the-shelf visual expert models (detection, depth, emotion, OCR, fine-grained recognition, HOI) to extract fine-grained attributes and object relationships "unseen by general LMMs" from images. These attributes are integrated into accurate and detailed image descriptions using a two-stage LLM approach. This process re-labels 1.1M images into superior LMM pre-training corpora, enhancing the perception and reasoning capabilities of LLaVA-v1.5/NeXT across 14 benchmarks.

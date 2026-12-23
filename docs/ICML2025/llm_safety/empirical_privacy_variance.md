@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b71190ed5c4d5536
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empirical Privacy Variance
 
 **Conference**: ICML2025  
 **arXiv**: [2503.12314](https://arxiv.org/abs/2503.12314)  
 **Code**: [empvv/empirical-privacy-variance](https://github.com/empvv/empirical-privacy-variance)  
 **Area**: Privacy / AI Safety  
-**Keywords**: Differential Privacy, DP-SGD, Empirical Privacy, Memorization, Hyperparameter Selection, Language Model Fine-tuning
+**Keywords**: Differential Privacy, DP-SGD, Empirical Privacy, Memorization, Hyperparameter Selection, Language Model Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/](https://en.papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/)  
 
 ## TL;DR
 

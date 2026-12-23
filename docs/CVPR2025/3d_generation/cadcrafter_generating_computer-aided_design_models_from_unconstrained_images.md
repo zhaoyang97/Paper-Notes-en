@@ -9,11 +9,16 @@ tags:
 date: 2025-04-07
 content_hash: ade2db5d9eb5b683
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/cadcrafter_generating_computer-aided_design_models_from_unconstrained_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/cadcrafter_generating_computer-aided_design_models_from_unconstrained_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # CADCrafter: Generating Computer-Aided Design Models from Unconstrained Images
 
 **Authors**: Cheng Chen, Xiaohui Zeng, Yuwei Li, Hippolyte Music, Tobias Ritschel, Sanja Fidler, Florian Shkurti  
 **Affiliations**: NTU / A*STAR / UT Austin  
 **Conference**: CVPR 2025  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/cadcrafter_generating_computer-aided_design_models_from_unconstrained_images/](https://en.papernotes.org/CVPR2025/3d_generation/cadcrafter_generating_computer-aided_design_models_from_unconstrained_images/)  
 
 ## TL;DR
 

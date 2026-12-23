@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 599fcb618f2101a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dense Metric Depth Completion from Sparse Direct Time-of-Flight Sensors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 599fcb618f2101a7
 **Code**: Open-sourced as promised (paper, models, and project page); repository URL pending  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Depth Completion, dToF Sensors, Metric Depth, Zero-shot Generalization, Cross-modal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/](https://en.papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/)  
 
 ## TL;DR
 Addressing the "extremely sparse + low resolution + noisy" depth maps from direct Time-of-Flight (dToF) sensors, this paper proposes a **depth-guided dual-branch ViT encoder with masked joint attention**. This allows sparse depth to unidirectionally guide RGB features without being contaminated by RGB cues, coupled with a lightweight DPT decoder to directly output dense metric depth. Trained entirely on a simulation pipeline covering flash/rotating dToF synthetic data, the model achieves zero-shot generalization across 6 datasets and 3 real dToF devices, matching or exceeding Prev. SOTA while being 20× faster and using 10× less VRAM.

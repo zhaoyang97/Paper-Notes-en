@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8b4f00a1c5dcda7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRIMU: Uncertainty Estimation for Novel Views in Gaussian Splatting from Primitive-Based Representations of Error and Coverage
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gottwald_PRIMU_Uncertainty_Estimation_for_Novel_Views_in_Gaussian_Splatting_from_CVPR_2026_paper.html)  
 **Code**: https://osvia.org/PRIMU  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Uncertainty Estimation, Novel View Synthesis, Active View Selection, Post-processing
+**Keywords**: Gaussian Splatting, Uncertainty Estimation, Novel View Synthesis, Active View Selection, Post-processing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/](https://en.papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/)  
 
 ## TL;DR
 PRIMU is a **post-processing** uncertainty estimation (UE) framework for Gaussian Splatting (GS). It back-projects rendering error, coverage, and field-of-view (FoV) statistics from training views onto each Gaussian primitive to construct a set of "uncertainty feature maps" renderable from any novel view. A gradient boosting regressor, trained on a single held-out view, then directly predicts pixel-wise error. This approach achieves new SOTA results in both RGB and depth uncertainty estimation and enables active view selection using coverage feature maps.

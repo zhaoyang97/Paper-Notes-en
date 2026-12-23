@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bbff838df478d6cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hista and Numca: Estimate State Value Effectively for LLM Reinforcement Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: bbff838df478d6cc
 **Code**: https://github.com/VOXXXX1874/Hista  
 **Area**: Reinforcement Learning / LLM Post-training / Credit Assignment  
 **Keywords**: LLM RL, GRPO, State Value Estimation, Hindsight, Latent Representation  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/)  
 
 ## TL;DR
 This paper first empirically demonstrates through a newly created State Value Estimation Benchmark (SVEB) that PPO critics in LLM RL almost completely degenerate into the group relative reward baseline of GRPO. It then proposes two state value estimation methods aimed at "no extra rollouts and nearly zero additional compute": Numca Uses numerical milestones to rewrite mathematical reasoning as goal-conditioned RL for credit assignment, while Hista uses the last-layer hidden states of the LLM plus MinDistance for probability-weighted reward averaging. These methods reduce MAE below GRPO/PPO across five SVEB subsets and consistently improve strong algorithms like DAPO/CSIPO on multiple mathematical benchmarks.

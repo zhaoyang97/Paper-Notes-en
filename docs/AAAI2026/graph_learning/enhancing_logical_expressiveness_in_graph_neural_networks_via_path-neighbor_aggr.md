@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47d518c5a83d841e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Logical Expressiveness in GNNs via Path-Neighbor Aggregation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07994](https://arxiv.org/abs/2511.07994)  
 **Code**: None  
 **Area**: Graph Learning / Knowledge Graph Reasoning
-**Keywords**: Logical Expressiveness, Knowledge Graph Reasoning, Path-Neighbor Aggregation, Conditional GNN, Labeling Trick
+**Keywords**: Logical Expressiveness, Knowledge Graph Reasoning, Path-Neighbor Aggregation, Conditional GNN, Labeling Trick  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr/](https://en.papernotes.org/AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr/)  
 
 ## TL;DR
 

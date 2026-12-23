@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 6ed65a97aba4665a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.10181](https://arxiv.org/abs/2610.10181)  
 **OpenReview**: [https://openreview.net/forum?id=TOJUj2GbtX](https://openreview.net/forum?id=TOJUj2GbtX)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Scene Change Detection, Geometric Foundation Models, 4D Mapping, Co-visibility Reasoning, Online SLAM
+**Keywords**: Scene Change Detection, Geometric Foundation Models, 4D Mapping, Co-visibility Reasoning, Online SLAM  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/](https://en.papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/)  
 
 ## TL;DR
 Argos adapts a frozen Geometric Foundation Model (VGGT-$\Omega$) with a co-visibility-aware spatio-temporal comparator to jointly predict per-frame change masks and 3D geometry in a single feedforward pass from unposed RGB sequences, and integrates into Argos-SLAM for real-time change-aware 4D mapping with gains of up to +42.01% change IoU and +27.91% F1.

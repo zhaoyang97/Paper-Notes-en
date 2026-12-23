@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c97c06427219d649
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRO: Multi-Reward Conditioned Pretraining for Simultaneously Improving T2I Quality and Efficiency
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.25897](https://arxiv.org/abs/2510.25897)  
 **Code**: Yes (Paper states "Code and weights available here")  
 **Area**: Diffusion Models / Text-to-Image  
-**Keywords**: Multi-reward conditioning, Flow Matching Pretraining, Classifier-Free Guidance, Reward-guided sampling, Inference-time scaling
+**Keywords**: Multi-reward conditioning, Flow Matching Pretraining, Classifier-Free Guidance, Reward-guided sampling, Inference-time scaling  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/](https://en.papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/)  
 
 ## TL;DR
 MIRO moves "alignment" from the RLHF post-training stage directly into pretraining: it assigns 7 reward scores (aesthetics, user preference, text-alignment, visual reasoning, scientific correctness, etc.) to each training image, enabling the Flow Matching model to learn $p(x|c, s)$. During inference, multi-reward CFG guides the generation toward high-reward regions. A 0.36B parameter model exceeds the 12B FLUX-dev on GenEval with 370× less training compute, and its single-sample inference quality surpasses the baseline performed 128 times.

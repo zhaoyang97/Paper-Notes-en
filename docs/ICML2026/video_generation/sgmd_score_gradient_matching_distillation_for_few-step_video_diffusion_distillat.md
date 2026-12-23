@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 09ac9c06946a451e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGMD: Score Gradient Matching Distillation for Few-Step Video Diffusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30116](https://arxiv.org/abs/2605.30116)  
 **Code**: TBD  
 **Area**: Video Generation / Diffusion Model Distillation  
-**Keywords**: Diffusion Model Distillation, Score Matching, Few-step Generation, Motion Preservation
+**Keywords**: Diffusion Model Distillation, Score Matching, Few-step Generation, Motion Preservation  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/](https://en.papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/)  
 
 ## TL;DR
 SGMD introduces a **stable teacher stop-gradient Fisher objective** and a **dual potential (NR/RC) mechanism** to solve the high cost of fake score tracking (5 updates per round in DMD2) and motion suppression issues in few-step video diffusion distillation. It achieves ~3× training acceleration and improves motion quality from 0.65 to 0.78 (VideoAlign) under 4-step distillation.

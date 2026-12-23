@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 5cf1f45aa2450399
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models
 
 - **Conference**: ICML 2025 (Spotlight)
@@ -16,6 +19,7 @@ content_hash: 5cf1f45aa2450399
 - **Code**: [GitHub - MapEval](https://github.com/MapEval)
 - **Area**: Remote Sensing / Geo-Spatial Reasoning
 - **Keywords**: Geo-Spatial Reasoning, Benchmark, Foundation Models, Map-Based QA, LLM Evaluation
+- **Web**: [https://en.papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/](https://en.papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/)
 
 ## TL;DR
 

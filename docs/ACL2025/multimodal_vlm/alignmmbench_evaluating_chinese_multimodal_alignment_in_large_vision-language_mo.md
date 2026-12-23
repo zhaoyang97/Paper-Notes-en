@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aff88032aeeb831c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlignMMBench: Evaluating Chinese Multimodal Alignment in Large Vision-Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.09295](https://arxiv.org/abs/2406.09295)  
 **Code**: [https://github.com/THUDM/AlignMMBench](https://github.com/THUDM/AlignMMBench)  
 **Area**: Multimodal VLM / Evaluation Benchmark  
-**Keywords**: VLM Evaluation, Chinese Multimodal, alignment benchmark, CritiqueVLM, prompt robustness
+**Keywords**: VLM Evaluation, Chinese Multimodal, alignment benchmark, CritiqueVLM, prompt robustness  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/](https://en.papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/)  
 
 ## TL;DR
 Proposes AlignMMBench, the first multimodal alignment evaluation benchmark for Chinese visual contexts, covering 13 tasks across 3 major categories, with 1054 images and 4978 QA pairs (including single-turn/multi-turn dialogues). Additionally, a ChatGLM3-6B-based evaluator, CritiqueVLM, is trained, which outperforms GPT-4 in evaluation consistency.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 452ac408c6b50d9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/confetti_conversational_function-calling_evaluation_through_turn-level_interacti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/confetti_conversational_function-calling_evaluation_through_turn-level_interacti/) for clean math rendering, diagrams, and cross-venue search.
+
 # CONFETTI: Conversational Function-Calling Evaluation Through Turn-Level Interactions
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01859](https://arxiv.org/abs/2506.01859)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Function calling, conversational evaluation benchmark, multi-turn interaction, tool use, LLM evaluation
+**Keywords**: Function calling, conversational evaluation benchmark, multi-turn interaction, tool use, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/others/confetti_conversational_function-calling_evaluation_through_turn-level_interacti/](https://en.papernotes.org/ACL2025/others/confetti_conversational_function-calling_evaluation_through_turn-level_interacti/)  
 
 ## TL;DR
 

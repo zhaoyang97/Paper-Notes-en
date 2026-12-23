@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d2c111b4df7a7ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/storycoder_narrative_reformulation_for_structured_reasoning_in_llm_code_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/storycoder_narrative_reformulation_for_structured_reasoning_in_llm_code_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # StoryCoder: Narrative Reformulation for Structured Reasoning in LLM Code Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14631](https://arxiv.org/abs/2604.14631)  
 **Code**: Yes  
 **Area**: Code Intelligence  
-**Keywords**: Narrative Reformulation, Code Generation, Prompt Engineering, Structured Reasoning, Algorithm Selection
+**Keywords**: Narrative Reformulation, Code Generation, Prompt Engineering, Structured Reasoning, Algorithm Selection  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/storycoder_narrative_reformulation_for_structured_reasoning_in_llm_code_generati/](https://en.papernotes.org/ACL2026/code_intelligence/storycoder_narrative_reformulation_for_structured_reasoning_in_llm_code_generati/)  
 
 ## TL;DR
 

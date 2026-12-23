@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfc54ef5cf95b29b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/in-context_compositional_learning_via_sparse_coding_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/in-context_compositional_learning_via_sparse_coding_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Compositional Learning via Sparse Coding Transformer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20194](https://arxiv.org/abs/2511.20194)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: Sparse Coding, Attention Mechanism, Compositional Learning, In-Context Learning, Transformer
+**Keywords**: Sparse Coding, Attention Mechanism, Compositional Learning, In-Context Learning, Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/in-context_compositional_learning_via_sparse_coding_transformer/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/in-context_compositional_learning_via_sparse_coding_transformer/)  
 
 ## TL;DR
 

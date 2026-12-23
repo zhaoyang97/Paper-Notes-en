@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cd6e7652f0d7c1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/choreographing_a_world_of_dynamic_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/choreographing_a_world_of_dynamic_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Choreographing a World of Dynamic Objects
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Choreographing_a_World_of_Dynamic_Objects_CVPR_2026_paper.html)  
 **Code**: Project Page https://yanzhelyu.github.io/chord (Code not explicitly released; ⚠️ refer to original text)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D scene generation, Score Distillation, Rectified Flow, 3D Gaussian Splatting, Fenwick Tree
+**Keywords**: 4D scene generation, Score Distillation, Rectified Flow, 3D Gaussian Splatting, Fenwick Tree  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/choreographing_a_world_of_dynamic_objects/](https://en.papernotes.org/CVPR2026/3d_generation/choreographing_a_world_of_dynamic_objects/)  
 
 ## TL;DR
 CHORD treats static 3D objects as "actors" and a video generation model as a "choreographer." Through a distillation objective customized for rectified-flow video models and a spatio-temporal hierarchical 4D motion representation, it generates physically plausible 4D animations of multi-object interactions using only 3D shapes and a text prompt. It further enables zero-shot robot manipulation.

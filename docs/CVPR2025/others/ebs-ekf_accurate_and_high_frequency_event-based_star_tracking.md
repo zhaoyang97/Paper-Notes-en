@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e2f671ab05fde00e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # EBS-EKF: Accurate and High Frequency Event-based Star Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20101](https://arxiv.org/abs/2503.20101)  
 **Code**: Yes (open-source code and datasets)  
 **Area**: Video Understanding / Event Camera  
-**Keywords**: Event Camera, Star Tracking, Extended Kalman Filter, Low-Light Signal Modeling, Pose Estimation
+**Keywords**: Event Camera, Star Tracking, Extended Kalman Filter, Low-Light Signal Modeling, Pose Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/](https://en.papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/)  
 
 ## TL;DR
 This paper proposes EBS-EKF, which models the circuit behavior of event cameras under low-light conditions to obtain intensity-dependent centroid offset correction, combined with a 3D Extended Kalman Filter for star tracking, achieving an order of magnitude higher accuracy than existing methods on real night-sky data.

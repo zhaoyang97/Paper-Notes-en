@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ced3f8e077a92c64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowPalm: Optical Flow Driven Non-Rigid Deformation for Geometrically Diverse Palmprint Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ced3f8e077a92c64
 **Code**: https://yuchenzou.github.io/FlowPalm/ (Project Page)  
 **Area**: Human Understanding / Biometrics / Diffusion Models  
 **Keywords**: Palmprint Generation, Optical Flow, Non-rigid Deformation, Diffusion Models, Identity Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/](https://en.papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/)  
 
 ## TL;DR
 FlowPalm utilizes RAFT optical flow to statistically derive non-rigid deformation fields from real palmprint pairs, constructing a "deformation library." During diffusion sampling, these deformations are injected into the pipeline via three stages: crease warping for the backbone and warped noise for the texture. This produces geometrically diverse and identity-consistent synthetic palmprints. Notably, a recognition model trained solely on synthetic data (85.20% TAR) outperforms one trained on real data (73.59%).

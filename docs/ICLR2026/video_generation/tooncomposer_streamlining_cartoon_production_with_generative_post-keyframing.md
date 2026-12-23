@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d1f700ee7756ecc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToonComposer: Streamlining Cartoon Production with Generative Post-Keyframing
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: d1f700ee7756ecc3
 **Paper**: [Project Page](https://lg-li.github.io/project/tooncomposer)  
 **Code**: See project page (Repository not yet public)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Cartoon Generation, Post-keyframing, Sparse Sketch Injection, DiT Adaptation, Low-rank Adapter
+**Keywords**: Cartoon Generation, Post-keyframing, Sparse Sketch Injection, DiT Adaptation, Low-rank Adapter  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/](https://en.papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/)  
 
 ## TL;DR
 ToonComposer merges the traditionally fragmented "inbetweening" and "colorization" stages of cartoon production into a unified generative "post-keyframing" stage. With only one colored reference frame and a minimal set of keyframe sketches, it leverages a DiT video foundation model to directly generate high-quality cartoon videos, surpassing prior two-stage methods in quality, motion consistency, and efficiency.

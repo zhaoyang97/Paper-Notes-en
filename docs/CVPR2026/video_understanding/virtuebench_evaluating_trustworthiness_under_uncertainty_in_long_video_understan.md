@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b3bcf9fb0f6510a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/) for clean math rendering, diagrams, and cross-venue search.
+
 # VirtueBench: Evaluating Trustworthiness under Uncertainty in Long Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07071](https://arxiv.org/abs/2603.07071)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video Understanding Benchmark, Trustworthiness under Uncertainty, Long Video Understanding, Refusal Behavior Evaluation, VLM Evaluation
+**Keywords**: Video Understanding Benchmark, Trustworthiness under Uncertainty, Long Video Understanding, Refusal Behavior Evaluation, VLM Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/](https://en.papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/)  
 
 ## TL;DR
 This paper proposes VirtueBench, the first long video understanding benchmark evaluating VLM trustworthiness under uncertainty. By constructing multi-level frame sampling for each video and labeling answerable/unanswerable ground truths, it reveals a widespread tendency among existing models to guess rather than honestly refuse.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6baf3848653e19e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/) for clean math rendering, diagrams, and cross-venue search.
+
 # AD-GS: Object-Aware B-Spline Gaussian Splatting for Self-Supervised Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12137](https://arxiv.org/abs/2507.12137)  
 **Code**: [Project Page](https://jiaweixu8.github.io/AD-GS-web/)  
 **Area**: Autonomous Driving Scene Reconstruction
-**Keywords**: Gaussian Splatting, Autonomous Driving, Self-Supervised Learning, B-Spline Motion Modeling, Dynamic Scene Rendering
+**Keywords**: Gaussian Splatting, Autonomous Driving, Self-Supervised Learning, B-Spline Motion Modeling, Dynamic Scene Rendering  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/](https://en.papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/)  
 
 ## TL;DR
 This paper proposes AD-GS, a self-supervised autonomous driving scene rendering framework based on 3D Gaussian Splatting. The core innovation is combining learnable B-spline curves with trigonometric functions for local-global motion modeling, coupled with a simplified binary pseudo-segmentation for robust scene decomposition. Without relying on manual 3D annotations, AD-GS substantially outperforms existing self-supervised methods.

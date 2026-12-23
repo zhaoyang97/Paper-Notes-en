@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f073ccd9d9ea007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f073ccd9d9ea007
 **Code**: [https://github.com/Ayanami0730/deep_research_bench](https://github.com/Ayanami0730/deep_research_bench)  
 **Area**: LLM Evaluation / Deep Research Agent / Benchmark  
 **Keywords**: Deep Research Agent, Long-form report evaluation, Citation reliability, LLM-as-a-Judge, Automated evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/](https://en.papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/)  
 
 ## TL;DR
 Proposes **DeepResearch Bench**, the first systematic benchmark for "Deep Research Agents" (DRA)—comprising 100 PhD-level research tasks across 22 disciplines crafted by experts, supported by two automated and highly human-aligned evaluation frameworks: RACE for report quality and FACT for information retrieval and citation reliability.

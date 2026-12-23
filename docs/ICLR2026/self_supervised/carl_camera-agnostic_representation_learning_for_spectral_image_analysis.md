@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ba4ebd78d4889b98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARL: Camera-Agnostic Representation Learning for Spectral Image Analysis
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ba4ebd78d4889b98
 **Code**: [https://github.com/IMSY-DKFZ/CARL](https://github.com/IMSY-DKFZ/CARL)  
 **Area**: Self-Supervised Representation Learning / Spectral Imaging / Cross-Camera Generalization  
 **Keywords**: Spectral imaging, camera-agnostic representation, wavelength position encoding, self-supervised pre-training, I-JEPA, cross-domain generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/](https://en.papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/)  
 
 ## TL;DR
 CARL uses "wavelength position encoding + self-attention-cross-attention spectral encoder" to distill spectral images with arbitrary channel counts (RGB/MSI/HSI) into camera-agnostic feature representations. Combined with a feature-level spatio-spectral self-supervised strategy (CARL-SSL), it achieves cross-camera spatio-spectral joint representation learning for the first time, outperforming camera-specific and channel-independent baselines in medical, autonomous driving, and satellite domains.

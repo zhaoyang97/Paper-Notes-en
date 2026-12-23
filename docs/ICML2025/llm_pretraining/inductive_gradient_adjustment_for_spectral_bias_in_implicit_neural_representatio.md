@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cbbe6c52416c2e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/inductive_gradient_adjustment_for_spectral_bias_in_implicit_neural_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/inductive_gradient_adjustment_for_spectral_bias_in_implicit_neural_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inductive Gradient Adjustment for Spectral Bias in Implicit Neural Representations
 
 **Conference**: ICML2025  
 **arXiv**: [2410.13271](https://arxiv.org/abs/2410.13271)  
 **Code**: [LabShuHangGU/IGA-INR](https://github.com/LabShuHangGU/IGA-INR)  
 **Area**: Implicit Neural Representations (INR) / Spectral Bias  
-**Keywords**: Implicit Neural Representations, Spectral Bias, Neural Tangent Kernel, Gradient Adjustment, Training Dynamics
+**Keywords**: Implicit Neural Representations, Spectral Bias, Neural Tangent Kernel, Gradient Adjustment, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/inductive_gradient_adjustment_for_spectral_bias_in_implicit_neural_representatio/](https://en.papernotes.org/ICML2025/llm_pretraining/inductive_gradient_adjustment_for_spectral_bias_in_implicit_neural_representatio/)  
 
 ## TL;DR
 

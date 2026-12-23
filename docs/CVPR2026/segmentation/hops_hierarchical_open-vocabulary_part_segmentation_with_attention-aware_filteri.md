@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85e5f830f17b734c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOPS: Hierarchical Open-vocabulary Part Segmentation with Attention-Aware Filtering and Affinity-Guided Enhancement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HOPS_Hierarchical_Open-vocabulary_Part_Segmentation_with_Attention-Aware_Filtering_and_Affinity-Guided_CVPR_2026_paper.html)  
 **Code**: https://github.com/TJU-IDVLab/HOPS  
 **Area**: Open-vocabulary Segmentation / Part Segmentation  
-**Keywords**: Open-vocabulary Part Segmentation, CLIP-DINO Fusion, Attention Filtering, Affinity Propagation, Over-segmentation/Under-segmentation
+**Keywords**: Open-vocabulary Part Segmentation, CLIP-DINO Fusion, Attention Filtering, Affinity Propagation, Over-segmentation/Under-segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/](https://en.papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/)  
 
 ## TL;DR
 HOPS utilizes a bidirectional attention fusion mechanism of "CLIP Semantics $\otimes$ DINO Structure" within a two-stage framework to address Open-vocabulary Part Segmentation (OVPS). The first stage employs an Attention-Aware Filtering Module (AFM) to eliminate object-level over-segmentation, while the second stage uses an Affinity-Guided Enhancement Module (AEM) to iteratively expand weak activations for small parts. It achieves new SOTA performance on Pascal-Part-116, ADE20K-Part-234, and PartImageNet.

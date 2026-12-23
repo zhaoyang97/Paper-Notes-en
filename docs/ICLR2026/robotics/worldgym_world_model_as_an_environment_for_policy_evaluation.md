@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 153993ee777e6f37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/worldgym_world_model_as_an_environment_for_policy_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/worldgym_world_model_as_an_environment_for_policy_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldGym: World Model as an Environment for Policy Evaluation
 
 **Conference**: ICLR 2026  
 **Paper**: [Project Page](https://world-model-eval.github.io)  
 **Code**: https://world-model-eval.github.io (Available)  
 **Area**: Robotics / World Models / Policy Evaluation  
-**Keywords**: World Models, Offline Policy Evaluation, VLA Policies, Action-conditioned Video Generation, Monte Carlo Rollout
+**Keywords**: World Models, Offline Policy Evaluation, VLA Policies, Action-conditioned Video Generation, Monte Carlo Rollout  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/worldgym_world_model_as_an_environment_for_policy_evaluation/](https://en.papernotes.org/ICLR2026/robotics/worldgym_world_model_as_an_environment_for_policy_evaluation/)  
 
 ## TL;DR
 This paper trains WorldGym, an action-conditioned autoregressive video world model, as a "virtual environment." Robot policies perform rollouts within this model, and a VLM is used for scoring to estimate policy success rates before real-world deployment. Experiments demonstrate that the success rates in the world model are highly correlated with real-world success rates (Pearson $r=0.78$) and maintain consistent relative rankings across different policy versions, scales, and training steps.

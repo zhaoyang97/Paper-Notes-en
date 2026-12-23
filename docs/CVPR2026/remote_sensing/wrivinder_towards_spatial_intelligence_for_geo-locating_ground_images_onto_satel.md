@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a6e8baf02df7af0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/) for clean math rendering, diagrams, and cross-venue search.
+
 # WRIVINDER: Towards Spatial Intelligence for Geo-locating Ground Images onto Satellite Imagery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gudavalli_WRIVINDER_Towards_Spatial_Intelligence_for_Geo-locating_Ground_Images_onto_Satellite_CVPR_2026_paper.html)  
 **Code**: https://github.com/Mayachitra-Inc/wrivinder  
 **Area**: Remote Sensing / Cross-View Geo-Localization / 3D Reconstruction  
-**Keywords**: Cross-view geo-localization, zero-shot, 3D Gaussian Splatting, SfM, satellite imagery alignment
+**Keywords**: Cross-view geo-localization, zero-shot, 3D Gaussian Splatting, SfM, satellite imagery alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/](https://en.papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/)  
 
 ## TL;DR
 Wrivinder reconstructs a set of ground photos into a 3D scene using SfM+3DGS, renders a zenith view, and aligns it with georeferenced satellite imagery using a test-time self-supervised template matcher. This enables the estimation of GPS coordinates for each ground camera under **completely zero-shot and pairing-supervision-free** conditions, achieving sub-30-meter localization accuracy on MC-Sat.

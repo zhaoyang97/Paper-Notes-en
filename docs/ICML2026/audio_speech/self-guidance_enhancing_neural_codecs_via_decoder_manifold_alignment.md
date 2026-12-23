@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a4f1d289f7ac189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/self-guidance_enhancing_neural_codecs_via_decoder_manifold_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/self-guidance_enhancing_neural_codecs_via_decoder_manifold_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Guidance: Enhancing Neural Codecs via Decoder Manifold Alignment
 
 **Conference**: ICML2024  
 **arXiv**: [2606.12940](https://arxiv.org/abs/2606.12940)  
 **Code**: [Demo Website](https://sgvqvae.github.io/sgvqvae-demo) (demo only, code not explicitly open-sourced)  
 **Area**: Speech Codec / Audio Tokenizer / VQ-VAE  
-**Keywords**: Neural Speech Codec, Quantization Error, Decoder Manifold Alignment, Self-Guidance, Low Bitrate
+**Keywords**: Neural Speech Codec, Quantization Error, Decoder Manifold Alignment, Self-Guidance, Low Bitrate  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/self-guidance_enhancing_neural_codecs_via_decoder_manifold_alignment/](https://en.papernotes.org/ICML2026/audio_speech/self-guidance_enhancing_neural_codecs_via_decoder_manifold_alignment/)  
 
 ## TL;DR
 During VQ-VAE speech codec training, the decoder is fed both the "quantized tokens" and "pre-quantization continuous latents." A lightweight feature alignment loss forces the decoder's internal features from the former path to align with those of the latter. This significantly enhances reconstruction fidelity with zero inference overhead and allows the codebook size to be reduced fourfold without performance loss.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38a46bbb82d75b0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIMCAN: Visual-Inertial 3D Human Pose Estimation with Hybrid Mamba-Cross-Attention Network
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.07552](https://arxiv.org/abs/2605.07552)  
 **Code**: https://github.com/Eddieyzp/VIMCAN (Available)  
 **Area**: Human Understanding  
-**Keywords**: Visual-Inertial Fusion, 3D Human Pose, Mamba, Cross-Attention, Real-time Inference
+**Keywords**: Visual-Inertial Fusion, 3D Human Pose, Mamba, Cross-Attention, Real-time Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/](https://en.papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/)  
 
 ## TL;DR
 VIMCAN integrates Mamba's linear complexity for temporal modeling with Cross-Attention's cross-modal spatial reasoning into a hybrid architecture. By fusing RGB keypoints and wearable IMU data, it achieves 17.2 mm MPJPE on TotalCapture while supporting real-time inference at 60+ FPS on consumer-grade hardware.

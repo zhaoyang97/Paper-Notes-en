@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4a3cd65dc5478326
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/msf-cnn_patch-based_multi-stage_fusion_with_convolutional_neural_networks_for_ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/msf-cnn_patch-based_multi-stage_fusion_with_convolutional_neural_networks_for_ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # msf-CNN: Patch-based Multi-Stage Fusion with Convolutional Neural Networks for TinyML
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11483](https://arxiv.org/abs/2505.11483)  
 **Code**: [GitHub](https://github.com/TinyPART/msf-CNN)  
 **Area**: LLM/NLP
-**Keywords**: TinyML, CNN fusion, microcontroller, patch-based inference, memory optimization, DAG shortest path, IoT
+**Keywords**: TinyML, CNN fusion, microcontroller, patch-based inference, memory optimization, DAG shortest path, IoT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/msf-cnn_patch-based_multi-stage_fusion_with_convolutional_neural_networks_for_ti/](https://en.papernotes.org/NeurIPS2025/llm_nlp/msf-cnn_patch-based_multi-stage_fusion_with_convolutional_neural_networks_for_ti/)  
 
 ## TL;DR
 

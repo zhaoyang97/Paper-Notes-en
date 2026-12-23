@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 295ffcf88e72e239
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Correspondence to Actions: Human-Like Multi-Image Spatial Reasoning in Multi-modal Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2602.08735](https://arxiv.org/abs/2602.08735)  
 **Code**: https://stjohn2007.github.io/HATCH_project/ (Project Page)  
 **Area**: Multimodal VLM / Spatial Reasoning / Reinforcement Learning  
-**Keywords**: Multi-image Spatial Reasoning, Cross-view Correspondence, Viewpoint Transformation, GRPO, Geometric Supervision
+**Keywords**: Multi-image Spatial Reasoning, Cross-view Correspondence, Viewpoint Transformation, GRPO, Geometric Supervision  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/](https://en.papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/)  
 
 ## TL;DR
 Inspired by human spatial cognition, HATCH designs two complementary training objectives for MLLMs: aligning cross-view patch features using geometric supervision (PaStA), and using reinforcement learning to force models to generate explicit "viewpoint change actions" before answering (ActoR). Using only a 3B base model, it achieves multi-image spatial reasoning performance comparable to GPT-5.2.

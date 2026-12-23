@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4c91bc63b08f645
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Learning with Vision-Language Models via Semantic-Geometry Preservation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12055](https://arxiv.org/abs/2603.12055)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: continual learning, VLM, semantic geometry, adversarial anchor, knowledge distillation
+**Keywords**: continual learning, VLM, semantic geometry, adversarial anchor, knowledge distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/](https://en.papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/)  
 
 ## TL;DR
 This paper proposes the SeGP-CL framework, which precisely detects vulnerable regions at the semantic boundaries of old and new tasks using adversarial anchors via Dual-Targeted PGD (DPGD). By combining Anchor-guided Cross-modal Geometry Distillation (ACGD) and Text Semantic-Geometry Regularization (TSGR) to preserve the cross-modal geometric structure of VLMs, SeGP-CL achieves state-of-the-art (SOTA) performance on five continual learning benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92f066a9d90aa665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Space as a Scratchpad for Editable Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Saha_3D_Space_as_a_Scratchpad_for_Editable_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **Code**: https://oindrilasaha.github.io/3DScratchpad/ (Project page available)  
 **Area**: Diffusion Models / Image Generation / Controllable Generation  
-**Keywords**: 3D Spatial Reasoning, Spatial Scratchpad, Agentic Planning, Compositional Generation, Editable Generation
+**Keywords**: 3D Spatial Reasoning, Spatial Scratchpad, Agentic Planning, Compositional Generation, Editable Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/](https://en.papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/)  
 
 ## TL;DR
 This paper proposes treating an editable **3D scene as a "spatial scratchpad"** for text-to-image generation. A suite of LLM agents parses text prompts into subject meshes, plans placements/orientations/cameras in 3D, and renders this layout into an image via identity-preserving depth-conditioned generation. It achieves a **32% training-free improvement** in text alignment on GenAI-Bench and supports consistent image updates through simple 3D modifications.

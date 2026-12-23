@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ae885e5139d5df3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.24024](https://arxiv.org/abs/2605.24024)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: LVLM Hallucination, Causal Intervention, Attention Head Gating, Route Decomposition, Training-free
+**Keywords**: LVLM Hallucination, Causal Intervention, Attention Head Gating, Route Decomposition, Training-free  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/](https://en.papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/)  
 
 ## TL;DR
 CRG performs a precise linear decomposition of each attention head's output into visual and textual routes. It estimates the causal "do-effect" of both routes on the current token through one forward and one backward pass. It then systematically mitigates language prior hallucinations in LVLMs without training by suppressing only the textual routes of heads where visual and textual signs conflict and the VRI is low (i.e., prior-dominated).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e7f876be6bab7800
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Algorithmic Recourse of In-Context Learning for Tabular Data
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e7f876be6bab7800
 **Code**: No public code  
 **Area**: Explainability / Tabular Data / Algorithmic Recourse  
 **Keywords**: Tabular ICL, Algorithmic Recourse, Black-box Optimization, Counterfactual Explanations, Actionability  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/](https://en.papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/)  
 
 ## TL;DR
 This paper presents the first systematic study of the algorithmic recourse problem in tabular in-context learning (ICL). It proves that dynamic decision rules induced by ICL can still yield definable recourse and proposes ASR-ICL, which uses adaptive subspace zero-order optimization to generate low-cost, sparse, and actionable counterfactual modifications for black-box ICL models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71e06b14c8386d91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/language-free_generative_editing_from_one_visual_example/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/language-free_generative_editing_from_one_visual_example/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-Free Generative Editing from One Visual Example
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25441](https://arxiv.org/abs/2603.25441)  
 **Code**: [Project Page](https://omaralezaby.github.io/vdc/)  
 **Area**: Image Generation  
-**Keywords**: Image Editing, Diffusion Models, Visual Conditioning, Language-Free, Training-Free
+**Keywords**: Image Editing, Diffusion Models, Visual Conditioning, Language-Free, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/language-free_generative_editing_from_one_visual_example/](https://en.papernotes.org/CVPR2026/image_generation/language-free_generative_editing_from_one_visual_example/)  
 
 ## TL;DR
 

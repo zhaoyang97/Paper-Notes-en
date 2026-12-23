@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1df8352f70c38220
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/tspulse_tiny_pre-trained_models_with_disentangled_representations_for_rapid_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/tspulse_tiny_pre-trained_models_with_disentangled_representations_for_rapid_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSPulse: Tiny Pre-Trained Models with Disentangled Representations for Rapid Time Series
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.13033](https://arxiv.org/abs/2505.13033)  
 **Code**: [https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1](https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1)  
 **Area**: Time Series  
-**Keywords**: Time Series Pre-trained Model, Disentangled Representations, Dual-Space Reconstruction, Anomaly Detection, Tiny Model
+**Keywords**: Time Series Pre-trained Model, Disentangled Representations, Dual-Space Reconstruction, Anomaly Detection, Tiny Model  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/tspulse_tiny_pre-trained_models_with_disentangled_representations_for_rapid_time/](https://en.papernotes.org/ICLR2026/time_series/tspulse_tiny_pre-trained_models_with_disentangled_representations_for_rapid_time/)  
 
 ## TL;DR
 

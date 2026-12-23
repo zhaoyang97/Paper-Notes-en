@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b69ae6cb33dc36fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/) for clean math rendering, diagrams, and cross-venue search.
+
 # I2E: Real-Time Image-to-Event Conversion for High-Performance Spiking Neural Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08065](https://arxiv.org/abs/2511.08065)  
 **Code**: [GitHub](https://github.com/Ruichen0424/I2E)  
 **Area**: Neuromorphic Computing / Spiking Neural Networks
-**Keywords**: Spiking Neural Networks, Event Stream Generation, Image-to-Event Conversion, Data Augmentation, Sim-to-Real
+**Keywords**: Spiking Neural Networks, Event Stream Generation, Image-to-Event Conversion, Data Augmentation, Sim-to-Real  
+**Web**: [https://en.papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/](https://en.papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/)  
 
 ## TL;DR
 

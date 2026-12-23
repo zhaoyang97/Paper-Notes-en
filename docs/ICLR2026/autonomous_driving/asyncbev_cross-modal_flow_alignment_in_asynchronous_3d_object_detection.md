@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1fcfcfc0e0f2ad21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # AsyncBEV: Cross-modal Flow Alignment in Asynchronous 3D Object Detection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1fcfcfc0e0f2ad21
 **Code**: [https://github.com/tudelft-iv/AsyncBEV](https://github.com/tudelft-iv/AsyncBEV)  
 **Area**: Autonomous Driving / Multimodal 3D Object Detection / Sensor Asynchrony  
 **Keywords**: BEV Detection, Sensor Asynchrony, Cross-modal Alignment, Scene Flow, LiDAR-Camera Fusion, Feature Warping  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/](https://en.papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/)  
 
 ## TL;DR
 Addressing the real-world issue of imperfect sensor synchronization, AsyncBEV proposes a lightweight, plug-and-play module. By defining a new task, $\Delta$-BEVFlow, it predicts dense 2D flow fields directly from asynchronous multimodal BEV features to warp and align delayed features to the reference timestamp. Under extreme 0.5s asynchrony, it improves the dynamic object NDS of CMT by 16.6% compared to the EMC baseline.

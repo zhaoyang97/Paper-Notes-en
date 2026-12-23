@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c84f970d38d4a5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/magma_a_multi-graph_based_agentic_memory_architecture_for_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/magma_a_multi-graph_based_agentic_memory_architecture_for_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGMA: A Multi-Graph based Agentic Memory Architecture for AI Agents
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 4c84f970d38d4a5f
 **Code**: https://github.com/FredJiang0324/MAGMA (Available)  
 **Area**: LLM Agent / Long-term Memory / Graph Retrieval  
 **Keywords**: Multi-graph memory, agentic memory, intent-aware, dual-stream writing, LoCoMo  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/magma_a_multi-graph_based_agentic_memory_architecture_for_ai_agents/](https://en.papernotes.org/ACL2026/llm_agent/magma_a_multi-graph_based_agentic_memory_architecture_for_ai_agents/)  
 
 ## TL;DR
 MAGMA decouples the memory of LLM agents into four orthogonal relation graphs: semantic, temporal, causal, and entity. It employs intent routing and adaptive beam search for policy-guided traversal across the appropriate graphs, complemented by a dual-stream writing mechanism ("Fast Path" for synchronous ingestion and "Slow Path" for asynchronous LLM consolidation). On LoCoMo, it achieves a Judge score of 0.700, comprehensively outperforming A-MEM, Nemori, and MemoryOS, while maintaining a query latency of only 1.47s (40% faster than the runner-up).

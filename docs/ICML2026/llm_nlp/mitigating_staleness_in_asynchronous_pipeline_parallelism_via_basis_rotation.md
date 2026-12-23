@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5491b7bed69d459
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Staleness in Asynchronous Pipeline Parallelism via Basis Rotation
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03515](https://arxiv.org/abs/2602.03515)  
 **Code**: https://github.com/LOG-postech/basis-rotation (Available)  
 **Area**: LLM Efficiency / Distributed Training / Optimizers  
-**Keywords**: Asynchronous Pipeline Parallelism, Gradient Staleness, Basis Rotation, Adam, Hessian Eigenbasis
+**Keywords**: Asynchronous Pipeline Parallelism, Gradient Staleness, Basis Rotation, Adam, Hessian Eigenbasis  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/](https://en.papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/)  
 
 ## TL;DR
 The authors attribute the "culprit" of convergence collapse caused by delayed gradients in asynchronous pipeline parallelism (APP) training of LLMs to Adam's basis mismatch (where the Hessian eigenbasis is not aligned with coordinate axes). They propose performing basis rotation to the Hessian eigenbasis before executing Adam updates. On a 3B model, this reaches the same loss with 81.7% fewer iterations compared to the strongest asynchronous baseline.

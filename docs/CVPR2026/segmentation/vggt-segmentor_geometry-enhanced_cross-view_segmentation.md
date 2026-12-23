@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d0ae35a8a14b5325
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGGT-Segmentor: Geometry-Enhanced Cross-View Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_VGGT-Segmentor_Geometry-Enhanced_Cross-View_Segmentation_CVPR_2026_paper.html)  
 **Area**: Cross-view segmentation / 3D Computer Vision  
-**Keywords**: Cross-view segmentation, ego-exo, VGGT, geometry prior, self-supervised
+**Keywords**: Cross-view segmentation, ego-exo, VGGT, geometry prior, self-supervised  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/)  
 
 ## TL;DR
 VGGT-Segmentor (VGGT-S) utilizes the multi-view geometry foundation model VGGT as a frozen backbone, appending a three-stage "Union Segmentation Head." It translates VGGT's reliable object-level feature alignment into pixel-level masks and eliminates the need for paired annotations through single-image self-supervised training. It achieves an average IoU of 67.7%/68.0% on Ego–Exo4D cross-view segmentation, outperforming the previous SOTA by 18.0%/12.8%.

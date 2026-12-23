@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 09f4b73ed65922f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/) for clean math rendering, diagrams, and cross-venue search.
+
 # General search techniques without common knowledge for imperfect-information games, and application to superhuman Fog of War chess
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 09f4b73ed65922f1
 **Code**: No public code available  
 **Area**: Reinforcement Learning / Imperfect-Information Game Search  
 **Keywords**: Imperfect-information games, subgame solving, Fog of War chess, CFR, game search  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/](https://en.papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/)  
 
 ## TL;DR
 This paper proposes Obscuro, which extends real-time imperfect-information search to Fog of War chess by employing knowledge-limited subgame solving that avoids enumerating common knowledge sets, single-sided GT-CFR expansion, and policy purification, achieving superhuman performance in this game for the first time.

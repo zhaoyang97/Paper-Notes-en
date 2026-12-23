@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91b38c2e1a55bc63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Interaction of Compressibility and Adversarial Robustness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zSsNzxjWP4](https://openreview.net/forum?id=zSsNzxjWP4)  
 **Code**: https://github.com/mbarsbey/advcomp  
 **Area**: Safety  
-**Keywords**: Structured Compression, Adversarial Robustness, Lipschitz Constant, Operator Norm, Low-rank
+**Keywords**: Structured Compression, Adversarial Robustness, Lipschitz Constant, Operator Norm, Low-rank  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/](https://en.papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/)  
 
 ## TL;DR
 This paper provides a unified theoretical framework proving that "structured compression" (at both neuron and spectral levels) concentrates parameter energy into a few dominant directions. This concentration raises the operator norm and Lipschitz constant of the network, creating "high-sensitivity directions" in the representation space that adversarial attacks can exploit, ultimately leading to a systematic degradation of adversarial robustness. These predictions are validated across various architectures, datasets, and training paradigms.

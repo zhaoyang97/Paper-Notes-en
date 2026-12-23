@@ -16,6 +16,9 @@ tags:
 - Circuit Faithfulness
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=DA12jH1hET](https://openreview.net/forum?id=DA12jH1hET)  
 **Code**: [https://github.com/sankaranv/mech-interp-mediation-analysis](https://github.com/sankaranv/mech-interp-mediation-analysis)  
 **Area**: Interpretability  
-**Keywords**: Activation Patching, Causal Mediation Analysis, Interaction Effects, Pure Indirect Effect, Circuit Faithfulness
+**Keywords**: Activation Patching, Causal Mediation Analysis, Interaction Effects, Pure Indirect Effect, Circuit Faithfulness  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/](https://en.papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/)  
 
 ## TL;DR
 The paper proves that the natural indirect effect measured by noising equals the pure indirect effect measured by denoising plus a component–bypass interaction, and shows how that interaction changes component rankings and circuit faithfulness on GPT-2's indirect object identification task.

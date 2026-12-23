@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdaeb22077110e7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/collaborative_performance_prediction_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/collaborative_performance_prediction_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaborative Performance Prediction for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.01300](https://arxiv.org/abs/2407.01300)  
 **Code**: [https://github.com/Don-Joey/CPP_LLM](https://github.com/Don-Joey/CPP_LLM)  
 **Area**: LLM/NLP  
-**Keywords**: Performance Prediction, Scaling Law, Collaborative Filtering, LLM Evaluation, Model Selection
+**Keywords**: Performance Prediction, Scaling Law, Collaborative Filtering, LLM Evaluation, Model Selection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/collaborative_performance_prediction_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/collaborative_performance_prediction_for_large_language_models/)  
 
 ## TL;DR
 This paper proposes a Collaborative Performance Prediction (CPP) framework that leverages the historical performance of multiple LLMs across multiple tasks alongside design factors of models/tasks to perform collaborative-filtering-style prediction, overcoming the limitation of traditional Scaling Laws restricted to single-family prediction and accurately forecasting downstream performance across different model families.

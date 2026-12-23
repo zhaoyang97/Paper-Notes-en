@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0d8c9ba15066977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/video_generation/q2e_query-to-event_decomposition_for_zero-shot_multilingual_text-to-video_retrie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/video_generation/q2e_query-to-event_decomposition_for_zero-shot_multilingual_text-to-video_retrie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Q2E: Query-to-Event Decomposition for Zero-Shot Multilingual Text-to-Video Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.10202](https://arxiv.org/abs/2506.10202)  
 **Code**: [Available](https://dipta007.github.io/Q2E/)  
 **Area**: Video Generation  
-**Keywords**: Text-to-Video Retrieval, Event Decomposition, Zero-shot, LLM knowledge transfer, Multimodal fusion
+**Keywords**: Text-to-Video Retrieval, Event Decomposition, Zero-shot, LLM knowledge transfer, Multimodal fusion  
+**Web**: [https://en.papernotes.org/ACL2025/video_generation/q2e_query-to-event_decomposition_for_zero-shot_multilingual_text-to-video_retrie/](https://en.papernotes.org/ACL2025/video_generation/q2e_query-to-event_decomposition_for_zero-shot_multilingual_text-to-video_retrie/)  
 
 ## TL;DR
 

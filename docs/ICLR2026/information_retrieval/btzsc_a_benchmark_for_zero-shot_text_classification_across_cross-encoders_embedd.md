@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b77803c8cca4220
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/btzsc_a_benchmark_for_zero-shot_text_classification_across_cross-encoders_embedd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/btzsc_a_benchmark_for_zero-shot_text_classification_across_cross-encoders_embedd/) for clean math rendering, diagrams, and cross-venue search.
+
 # BTZSC: A Benchmark for Zero-Shot Text Classification Across Cross-Encoders, Embedding Models, Rerankers and LLMs
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.11991](https://arxiv.org/abs/2603.11991)  
 **Code**: [GitHub](https://github.com/IliasAarab/btzsc)  
 **Area**: Information Retrieval  
-**Keywords**: zero-shot classification, benchmark, reranker, embedding model, NLI
+**Keywords**: zero-shot classification, benchmark, reranker, embedding model, NLI  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/btzsc_a_benchmark_for_zero-shot_text_classification_across_cross-encoders_embedd/](https://en.papernotes.org/ICLR2026/information_retrieval/btzsc_a_benchmark_for_zero-shot_text_classification_across_cross-encoders_embedd/)  
 
 ## TL;DR
 The authors propose the BTZSC benchmark (spanning 22 datasets), which for the first time systematically compares four major model families—NLI Cross-Encoders, Embedding Models, Rerankers, and instruction-tuned LLMs (38 models in total)—under a unified zero-shot protocol. The study finds that Qwen3-Reranker-8B achieves a new SOTA with a macro $F1=0.72$, while embedding models offer the optimal trade-off between precision and latency.

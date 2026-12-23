@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 72cbf56f9f65358a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/multi-hop_question_generation_via_dual-perspective_keyword_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/multi-hop_question_generation_via_dual-perspective_keyword_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Hop Question Generation via Dual-Perspective Keyword Guidance
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.15299](https://arxiv.org/abs/2505.15299)  
 **Code**: [GitHub](https://github.com/imaodong/DPKG)  
 **Area**: Other  
-**Keywords**: Multi-Hop Question Generation, Dual-Perspective Keywords, Answer-aware Attention, Keyword Guidance, HotpotQA
+**Keywords**: Multi-Hop Question Generation, Dual-Perspective Keywords, Answer-aware Attention, Keyword Guidance, HotpotQA  
+**Web**: [https://en.papernotes.org/ACL2025/others/multi-hop_question_generation_via_dual-perspective_keyword_guidance/](https://en.papernotes.org/ACL2025/others/multi-hop_question_generation_via_dual-perspective_keyword_guidance/)  
 
 ## TL;DR
 

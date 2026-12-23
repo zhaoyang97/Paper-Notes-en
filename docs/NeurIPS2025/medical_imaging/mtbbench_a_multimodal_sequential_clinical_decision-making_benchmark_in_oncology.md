@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0edc234e8d6e169d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/mtbbench_a_multimodal_sequential_clinical_decision-making_benchmark_in_oncology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/mtbbench_a_multimodal_sequential_clinical_decision-making_benchmark_in_oncology/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTBBench: A Multimodal Sequential Clinical Decision-Making Benchmark in Oncology
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20490](https://arxiv.org/abs/2511.20490)  
 **Code**: [GitHub](https://github.com/bunnelab/MTBBench) / [HuggingFace](https://huggingface.co/datasets/EeshaanJain/MTBBench)  
 **Area**: Medical Imaging
-**Keywords**: Multimodal Benchmark, Oncology, Molecular Tumor Board, Longitudinal Reasoning, Clinical Decision-Making Agent
+**Keywords**: Multimodal Benchmark, Oncology, Molecular Tumor Board, Longitudinal Reasoning, Clinical Decision-Making Agent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/mtbbench_a_multimodal_sequential_clinical_decision-making_benchmark_in_oncology/](https://en.papernotes.org/NeurIPS2025/medical_imaging/mtbbench_a_multimodal_sequential_clinical_decision-making_benchmark_in_oncology/)  
 
 ## TL;DR
 

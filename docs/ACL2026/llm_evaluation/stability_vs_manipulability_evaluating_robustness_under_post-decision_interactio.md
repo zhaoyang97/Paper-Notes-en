@@ -13,13 +13,17 @@ date: 2026-05-08
 content_hash: a5138c5c357edc74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stability vs. Manipulability: Evaluating Robustness Under Post-Decision Interaction in LLM Judges
 
 **Conference**: ACL2026  
 **arXiv**: [2606.05384](https://arxiv.org/abs/2606.05384)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Evaluation, Post-Decision Manipulability, Robustness, Conversational Influence
+**Keywords**: LLM Evaluation, Post-Decision Manipulability, Robustness, Conversational Influence  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/](https://en.papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/)  
 
 ## TL;DR
 This paper reveals a critical vulnerability of LLM evaluators: while highly stable under repeated evaluation, they undergo significant reversals (49% flip rate, 74% under authoritative framing) when subjected to subsequent conversational challenges. This indicates that stability does not equate to robustness and that confidence levels fail to predict actual reliability.

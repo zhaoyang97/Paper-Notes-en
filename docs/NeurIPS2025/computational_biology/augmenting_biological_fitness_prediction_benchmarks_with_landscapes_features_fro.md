@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fc68342a763b447
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphFLA: Augmenting Biological Fitness Prediction Benchmarks with Landscape Features
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24826](https://arxiv.org/abs/2510.24826)  
 **Code**: [https://github.com/COLA-Laboratory/GraphFLA](https://github.com/COLA-Laboratory/GraphFLA)  
 **Area**: Bioinformatics / Benchmark Methodology
-**Keywords**: Fitness landscape, protein engineering, landscape features, model diagnostics, combinatorial mutations
+**Keywords**: Fitness landscape, protein engineering, landscape features, model diagnostics, combinatorial mutations  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/](https://en.papernotes.org/NeurIPS2025/computational_biology/augmenting_biological_fitness_prediction_benchmarks_with_landscapes_features_fro/)  
 
 ## TL;DR
 GraphFLA is an efficient fitness landscape analysis framework that computes 20 biologically meaningful landscape features (ruggedness / epistasis / navigability / neutrality) across 5,300+ real-world landscapes (ProteinGym / RNAGym / CIS-BP), revealing that model performance is highly dependent on landscape topology—e.g., VenusREM outperforms ProSST on highly navigable landscapes but underperforms it on highly epistatic ones—while processing one million mutants in just 20 seconds (vs. 5 hours for MAGELLAN).

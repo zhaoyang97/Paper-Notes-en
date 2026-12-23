@@ -14,13 +14,17 @@ content_hash: ea049a69ac3a8a60
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/) for clean math rendering, diagrams, and cross-venue search.
+
 # CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.33342](https://arxiv.org/abs/2609.33342)  
 **OpenReview**: [https://openreview.net/forum?id=4TdELAVM6d](https://openreview.net/forum?id=4TdELAVM6d)  
 **Area**: Computational Biology  
-**Keywords**: Few-Shot Molecular Property Prediction, Relational Hypergraph, Chance-Corrected Residuals, Swap Equivariance, Molecular Context Graph
+**Keywords**: Few-Shot Molecular Property Prediction, Relational Hypergraph, Chance-Corrected Residuals, Swap Equivariance, Molecular Context Graph  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/](https://en.papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/)  
 
 ## TL;DR
 CalibHyper replaces binary label agreement supervision with chance-corrected, reliability-shrunk four-state joint label residuals and lets those predicted residuals directly route and sign molecule-conditioned ternary hyperedge messages, surpassing the strongest prior baselines such as ReCoG on all 26 dataset-and-shot conditions across 13 MoleculeNet datasets.

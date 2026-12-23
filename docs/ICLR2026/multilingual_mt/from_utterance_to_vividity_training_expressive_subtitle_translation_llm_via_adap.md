@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f220ab5212272b8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Utterance to Vividity: Training Expressive Subtitle Translation LLM via Adaptive Local Preference Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01068](https://arxiv.org/abs/2602.01068)  
 **Code**: [GitHub](https://github.com/CcQunResearch/ALPO)  
 **Area**: LLM Alignment/NLP  
-**Keywords**: Subtitle Translation, Preference Optimization, LLM-as-Judge, Free Translation, Process Supervision
+**Keywords**: Subtitle Translation, Preference Optimization, LLM-as-Judge, Free Translation, Process Supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/](https://en.papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/)  
 
 ## TL;DR
 This paper proposes ALPO (Adaptive Local Preference Optimization) for training expressive subtitle translation LLMs. Empirical findings show that subtitle translation favors free translation and that reasoning-based LLMs outperform chat-based LLMs in paraphrasing capability. After verifying that LLMs as translation evaluators are highly consistent with humans, the authors propose a fine-grained process-supervised preference alignment method (adaptive weighting + dynamic beta + prefix mixing). The 14B model exceeds SOTA models like GPT-4o and DeepSeek-R1 in translation vividness across multiple language directions.

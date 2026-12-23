@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 175898d810d6d51b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniRestorer: Universal Image Restoration via Adaptively Estimating Image Degradation at Proper Granularity
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 175898d810d6d51b
 **Code**: https://github.com/mrluin/UniRestorer  
 **Area**: Image Restoration / Universal Image Restoration  
 **Keywords**: Universal Image Restoration, Multi-degradation Modeling, Multi-granularity Degradation Representation, Mixture-of-Experts, Robust Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/](https://en.papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/)  
 
 ## TL;DR
 UniRestorer hierarchically organizes the image degradation space into multi-granularity degradation groups and trains corresponding MoE restoration experts. By jointly routing via degradation estimation and granularity estimation, the universal restoration model leverages fine-grained degradation priors while remaining robust against incorrect degradation estimation.

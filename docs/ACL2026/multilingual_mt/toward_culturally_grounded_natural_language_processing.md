@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cd52352d0fc2eed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Culturally Grounded Natural Language Processing
 
 **Conference**: ACL2026  
 **arXiv**: [2603.26013](https://arxiv.org/abs/2603.26013)  
 **Code**: None  
 **Area**: Multilingual NLP / Cultural Alignment  
-**Keywords**: Culturally Grounded NLP, Multilingual Evaluation, Cultural Alignment, Community Validation, Ecological Validity
+**Keywords**: Culturally Grounded NLP, Multilingual Evaluation, Cultural Alignment, Community Validation, Ecological Validity  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/](https://en.papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/)  
 
 ## TL;DR
 This synthesis paper integrates over 50 works on multilingual and cultural NLP, pointing out that "language coverage" does not equate to "cultural competence," and proposes a layered evaluation protocol and research agenda centered on communicative ecologies.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d754bc4192331e38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protect to Adapt: Orthogonal Subspace Control with Ranked Negative-Prompt Curriculum for Few-Shot Action Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Protect_to_Adapt_Orthogonal_Subspace_Control_with_Ranked_Negative-Prompt_Curriculum_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multi-modal VLM  
-**Keywords**: VLM Adaptation, PEFT, Orthogonal Subspace, Hard Negative Curriculum, Few-Shot Action Recognition
+**Keywords**: VLM Adaptation, PEFT, Orthogonal Subspace, Hard Negative Curriculum, Few-Shot Action Recognition  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/](https://en.papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/)  
 
 ## TL;DR
 When adapting CLIP to Few-Shot Action Recognition (FSAR), the authors employ "Orthogonal Subspace Control (OSC)" to constrain LoRA updates to the orthogonal complement of the pre-trained weights' principal subspace, preventing the destruction of general semantics and suppressing catastrophic forgetting. Furthermore, a "Ranked Negative-Prompt Curriculum (RNC)" uses an LLM to generate rank-ordered intra-class hard negative samples, filtered by a verifier, to sharpen decision boundaries. By fine-tuning only 2% of parameters, this method achieves SOTA results across 5 FSAR benchmarks.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8a75a96c318a7f5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Perspectives on Non-Contrastive Self-Supervised Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8a75a96c318a7f5e
 **Code**: Not released  
 **Area**: Self-Supervised Learning / Representation Learning Theory  
 **Keywords**: Non-contrastive self-supervised learning, stop-gradient, EMA, representation collapse, dynamical systems, optimization theory  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/](https://en.papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/)  
 
 ## TL;DR
 This paper rigorously proves from both optimization and dynamical systems perspectives that the stop-gradient (SG) and EMA training processes commonly used in non-contrastive self-supervised learning do not minimize any well-defined objective function. However, they do avoid collapse upon convergence, and their non-trivial equilibria are asymptotically stable in the linear case.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 26f65f0e647fe0ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/) for clean math rendering, diagrams, and cross-venue search.
+
 # It's All Just Vectorization: einx, a Universal Notation for Tensor Operations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 26f65f0e647fe0ea
 **Code**: [https://github.com/fferflo/einx](https://github.com/fferflo/einx)  
 **Area**: Tensor Programming / Scientific Computing Notation  
 **Keywords**: Tensor operations, vectorization, einops, einsum, declarative notation, shape errors  
+**Web**: [https://en.papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/](https://en.papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/)  
 
 ## TL;DR
 This paper elevates "vectorization" to a unified meta-concept, pointing out that almost all Numpy-style tensor operations can be decomposed into "a few base operations + their respective vectorizations." Based on this, it designs a declarative, bracketed universal tensor notation called einx, analogous to loop notation, which compresses a vast and inconsistent array of tensor APIs into a small set of base operations.

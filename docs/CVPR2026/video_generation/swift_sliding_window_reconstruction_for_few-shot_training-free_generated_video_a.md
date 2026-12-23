@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ba9e7870ab3abc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/swift_sliding_window_reconstruction_for_few-shot_training-free_generated_video_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/swift_sliding_window_reconstruction_for_few-shot_training-free_generated_video_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWIFT: Sliding Window Reconstruction for Few-Shot Training-Free Generated Video Attribution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.08536](https://arxiv.org/abs/2603.08536)  
 **Code**: [GitHub](https://github.com/wangchao0708/SWIFT)  
 **Area**: Video Generation  
-**Keywords**: Generated video attribution, 3D VAE, Sliding window reconstruction, Training-free, Temporal consistency
+**Keywords**: Generated video attribution, 3D VAE, Sliding window reconstruction, Training-free, Temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/swift_sliding_window_reconstruction_for_few-shot_training-free_generated_video_a/](https://en.papernotes.org/CVPR2026/video_generation/swift_sliding_window_reconstruction_for_few-shot_training-free_generated_video_a/)  
 
 ## TL;DR
 

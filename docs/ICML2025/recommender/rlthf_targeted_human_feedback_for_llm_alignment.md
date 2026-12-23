@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d655cf21b77153f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/rlthf_targeted_human_feedback_for_llm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/rlthf_targeted_human_feedback_for_llm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLTHF: Targeted Human Feedback for LLM Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.13417](https://arxiv.org/abs/2502.13417)  
 **Code**: None  
 **Area**: Recommender Systems  
-**Keywords**: RLHF, LLM Alignment, Human Feedback, Reward Model, Active Learning
+**Keywords**: RLHF, LLM Alignment, Human Feedback, Reward Model, Active Learning  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/rlthf_targeted_human_feedback_for_llm_alignment/](https://en.papernotes.org/ICML2025/recommender/rlthf_targeted_human_feedback_for_llm_alignment/)  
 
 ## TL;DR
 

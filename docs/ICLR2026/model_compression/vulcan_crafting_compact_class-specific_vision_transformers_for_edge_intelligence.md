@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2995880a96c6d62b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vulcan: Tailoring Compact Class-Specific Vision Transformers for Edge Intelligence
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0xE0kNdGIz](https://openreview.net/forum?id=0xE0kNdGIz)  
 **Code**: Available (as noted in paper, link in OpenReview)  
 **Area**: Model Compression  
-**Keywords**: Vision Transformers, Structured Pruning, Class-Specific Models, Edge Deployment, Knowledge Decoupling
+**Keywords**: Vision Transformers, Structured Pruning, Class-Specific Models, Edge Deployment, Knowledge Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/](https://en.papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/)  
 
 ## TL;DR
 Vulcan discovers that the Feed-Forward Network (FFN) in a ViT stores "class-specific knowledge" while the Multi-Head Attention (MHA) stores "class-agnostic patterns." It proposes a "train-then-prune" post-training method that collapses FFN neurons toward high-activation anchor neurons and uses Truncated Nuclear Norm Regularization (TNNR) to compress MHA projection matrices into low-rank structures. This approach yields compact edge ViTs (20%–40% of the original size) that recognize target classes with nearly lossless accuracy—sometimes outperforming the original ViT on specific classes by up to 15.12%.

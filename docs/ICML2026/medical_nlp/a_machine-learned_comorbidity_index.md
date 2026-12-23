@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3eb33ed59f4cb856
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Machine-Learned Comorbidity Index
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 3eb33ed59f4cb856
 **Code**: Not released  
 **Area**: Medical NLP / Clinical Risk Modeling / Kernel Dependence Learning  
 **Keywords**: Comorbidity Index, ICD Diagnosis Codes, HSIC, Multi-outcome Learning, Patient Stratification  
+**Web**: [https://en.papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/](https://en.papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/)  
 
 ## TL;DR
 Traditional comorbidity scores (Charlson, Elixhauser) are linear rules with weights manually calibrated for mortality, performing poorly on other clinical outcomes. This paper utilizes neural networks to compress ICD codes from an admission into a scalar score, trained by **maximizing the normalized HSIC (kernel dependence) between this score and multiple clinical outcomes**. This ensures the single score provides consistent severity ranking across mortality, readmission, length of stay, and ICU admission. The dependence metrics on MIMIC-III/IV significantly exceed those of traditional indices and various machine learning baselines.

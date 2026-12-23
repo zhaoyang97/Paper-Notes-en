@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e6d1e6029030a704
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Judging by the Rules: Compliance-Aligned Framework for Modern Slavery Statement Monitoring
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07803](https://arxiv.org/abs/2511.07803)  
 **Code**: [GitHub](https://github.com/mila-ai4h/aims-reasoning-alignment)  
 **Area**: Other
-**Keywords**: Compliance Verification, Modern Slavery Act, LLM-as-Judge, Rule Alignment, GRPO
+**Keywords**: Compliance Verification, Modern Slavery Act, LLM-as-Judge, Rule Alignment, GRPO  
+**Web**: [https://en.papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/](https://en.papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: 02ac5c1fb2b6540c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.211/)  
 **Code**: [https://github.com/sssr-lab/saber](https://github.com/sssr-lab/saber)  
 **Area**: Code Intelligence  
-**Keywords**: LLM coding agents, operational safety, environment-aware reasoning, benchmark evaluation, prompt injection
+**Keywords**: LLM coding agents, operational safety, environment-aware reasoning, benchmark evaluation, prompt injection  
+**Web**: [https://en.papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/](https://en.papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/)  
 
 ## TL;DR
 SABER establishes a stateful benchmark of 716 executable Docker-sandboxed project tasks to evaluate the operational safety of LLM coding agents from multi-step execution traces and persistent workspace state deltas, revealing that even frontier models exhibit over 54.7% harmful safety-violation rates.

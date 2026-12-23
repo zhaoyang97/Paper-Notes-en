@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e03c4c5288bdffa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Image Restoration Using Few-Step Guidance of Consistency Models (and Beyond)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.20596](https://arxiv.org/abs/2412.20596)  
 **Code**: [https://github.com/tirer-lab/CM4IR](https://github.com/tirer-lab/CM4IR)  
 **Area**: Image Generation  
-**Keywords**: Zero-shot image restoration, consistency models, noise injection, back-projection guidance, few-step inference
+**Keywords**: Zero-shot image restoration, consistency models, noise injection, back-projection guidance, few-step inference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/](https://en.papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/)  
 
 ## TL;DR
 CM4IR proposes a zero-shot image restoration scheme based on Consistency Models (CM). By combining a novel noise injection mechanism (decoupled denoising/injected noise levels + randomized/estimated noise splitting) with back-projection guidance and improved initialization, it surpasses existing diffusion model methods that require 20–1000 steps using only 4 neural network evaluations (NFEs).

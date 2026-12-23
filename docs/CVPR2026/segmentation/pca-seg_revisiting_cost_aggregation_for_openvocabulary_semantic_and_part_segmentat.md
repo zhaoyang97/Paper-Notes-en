@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3474e51b26c7cbcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCA-Seg: Revisiting Cost Aggregation for Open-Vocabulary Semantic and Part Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17520](https://arxiv.org/abs/2603.17520)  
 **Code**: [https://github.com/NUST-Machine-Intelligence-Laboratory/PCA-Seg](https://github.com/NUST-Machine-Intelligence-Laboratory/PCA-Seg)  
 **Area**: Semantic Segmentation / Open-Vocabulary Segmentation  
-**Keywords**: Open-vocabulary segmentation, Cost Aggregation, Parallel Architecture, Expert-driven Perception Learning, Feature Orthogonal Decoupling
+**Keywords**: Open-vocabulary segmentation, Cost Aggregation, Parallel Architecture, Expert-driven Perception Learning, Feature Orthogonal Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/](https://en.papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/)  
 
 ## TL;DR
 

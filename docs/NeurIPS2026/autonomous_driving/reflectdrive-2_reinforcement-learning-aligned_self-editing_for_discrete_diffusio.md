@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: c784f932e6a105da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReflectDrive-2: Reinforcement-Learning-Aligned Self-Editing for Discrete Diffusion Driving
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.04647](https://arxiv.org/abs/2605.04647)  
 **Paper**: [https://arxiv.org/abs/2605.04647](https://arxiv.org/abs/2605.04647)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Driving Planning, Discrete Diffusion, Self-Editing (AutoEdit), Reinforcement Learning Fine-Tuning, VLA Planner
+**Keywords**: Autonomous Driving Planning, Discrete Diffusion, Self-Editing (AutoEdit), Reinforcement Learning Fine-Tuning, VLA Planner  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/)  
 
 ## TL;DR
 ReflectDrive-2 introduces a masked discrete diffusion planner for autonomous driving that represents trajectories as discrete tokens and performs in-place self-editing (AutoEdit) without auxiliary networks, using full-rollout reinforcement learning to amplify the post-editing gain from +0.3 to +1.9 PDMS and reaching 91.0 PDMS on NAVSIM with camera-only input at 30.2 ms latency on NVIDIA Thor.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41739b67e8347647
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/cutting_the_skip_training_residual-free_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/cutting_the_skip_training_residual-free_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cutting the Skip: Training Residual-Free Transformers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iJl3L059s6](https://openreview.net/forum?id=iJl3L059s6)  
 **Code**: None (Paper states release after acceptance)  
 **Area**: Network Optimization / Transformer Initialization  
-**Keywords**: Residual Connections, Network Initialization, Jacobian Condition Number, Second-order Optimization, Vision Transformer
+**Keywords**: Residual Connections, Network Initialization, Jacobian Condition Number, Second-order Optimization, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/cutting_the_skip_training_residual-free_transformers/](https://en.papernotes.org/ICLR2026/optimization/cutting_the_skip_training_residual-free_transformers/)  
 
 ## TL;DR
 Starting from the condition number of the Transformer Jacobian, this paper reveals that the essence of skip (residual) connections is to improve the network's condition number. Based on this, a scheme is proposed that **modifies only the initialization without changing the architecture**. This allows a Transformer completely devoid of residual connections to be trained as fast as models with residuals for the first time, while learning more abstract and hierarchically clear representations on dense prediction tasks, outperforming residual-based baselines.

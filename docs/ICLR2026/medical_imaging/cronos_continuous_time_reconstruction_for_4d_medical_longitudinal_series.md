@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c60ca756ec73c642
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRONOS: Continuous time reconstruction for 4D medical longitudinal series
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XxqdbYD74l](https://openreview.net/forum?id=XxqdbYD74l)  
 **Code**: https://github.com/MIC-DKFZ/Longitudinal4DMed (To be released)  
 **Area**: Medical Imaging / Spatiotemporal Prediction / Flow Matching  
-**Keywords**: 4D Medical Imaging, Longitudinal Series, Continuous Time, Flow Matching, Sequence-to-Image Prediction
+**Keywords**: 4D Medical Imaging, Longitudinal Series, Continuous Time, Flow Matching, Sequence-to-Image Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/](https://en.papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/)  
 
 ## TL;DR
 CRONOS reframes Flow Matching (FM) as a "sequence-to-image" transport problem. By utilizing a shared spatiotemporal velocity field to simultaneously transport multiple historical 3D scans toward a target volume, it supports both discrete grid-aligned and continuous real-valued timestamp voxel-level 4D medical image prediction within a single model. It outperforms existing spatiotemporal baselines and the strong LCI heuristic across three datasets: Cine-MRI, perfusion CT, and longitudinal glioma MRI.

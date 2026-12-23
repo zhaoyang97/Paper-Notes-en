@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cc06543a3b2e824
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/trans-env_a_framework_for_evaluating_the_linguistic_robustness_of_llms_against_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/trans-env_a_framework_for_evaluating_the_linguistic_robustness_of_llms_against_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trans-EnV: A Framework for Evaluating the Linguistic Robustness of LLMs Against English Varieties
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20875](https://arxiv.org/abs/2505.20875)  
 **Code**: [GitHub](https://github.com/jiyounglee-0523/TransEnV)  
 **Area**: AI Safety
-**Keywords**: Linguistic Robustness, English Dialects, Fairness, LLM Evaluation, ESL English
+**Keywords**: Linguistic Robustness, English Dialects, Fairness, LLM Evaluation, ESL English  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/trans-env_a_framework_for_evaluating_the_linguistic_robustness_of_llms_against_e/](https://en.papernotes.org/NeurIPS2025/llm_safety/trans-env_a_framework_for_evaluating_the_linguistic_robustness_of_llms_against_e/)  
 
 ## TL;DR
 

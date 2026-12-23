@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23b82c853ed5c64f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saddle-to-Saddle Dynamics Explains A Simplicity Bias Across Neural Network Architectures
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.20607](https://arxiv.org/abs/2512.20607)  
 **Code**: None  
 **Area**: Optimization Theory / Deep Learning Theory  
-**Keywords**: simplicity bias, saddle-to-saddle dynamics, neural network learning dynamics, invariant manifolds, gradient descent
+**Keywords**: simplicity bias, saddle-to-saddle dynamics, neural network learning dynamics, invariant manifolds, gradient descent  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi/](https://en.papernotes.org/ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi/)  
 
 ## TL;DR
 

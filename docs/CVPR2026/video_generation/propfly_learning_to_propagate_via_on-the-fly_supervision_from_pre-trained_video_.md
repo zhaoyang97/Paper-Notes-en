@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb3e75d24dcaef97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PropFly: Learning to Propagate via On-the-Fly Supervision from Pre-trained Video Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seo_PropFly_Learning_to_Propagate_via_On-the-Fly_Supervision_from_Pre-trained_Video_CVPR_2026_paper.html)  
 **Code**: None (Project page https://kaist-viclab.github.io/PropFly_site/)  
 **Area**: Video Generation  
-**Keywords**: Propagation-based Video Editing, Video Diffusion Models, Flow Matching, Classifier-Free Guidance, On-the-fly Supervision
+**Keywords**: Propagation-based Video Editing, Video Diffusion Models, Flow Matching, Classifier-Free Guidance, On-the-fly Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/](https://en.papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/)  
 
 ## TL;DR
 PropFly utilizes a frozen pre-trained Video Diffusion Model (VDM) as its own "supervision source": it performs one-step denoising estimates on the same noisy latent using two different CFG scales (low and high) to obtain structure-aligned but semantically distinct "source/target" video pairs. Subsequently, a new GMFM loss is used to train an adapter to learn to propagate the "edited first frame" to the entire video sequence—requiring no paired (original, edited) datasets while significantly surpassing SOTA across multiple video editing benchmarks.

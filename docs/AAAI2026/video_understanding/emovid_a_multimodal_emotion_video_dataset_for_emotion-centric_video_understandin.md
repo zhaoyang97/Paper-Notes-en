@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc4155618de1cd59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmoVid: A Multimodal Emotion Video Dataset for Emotion-Centric Video Understanding and Generation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.11002](https://arxiv.org/abs/2511.11002)  
 **Code**: [https://zane-zyqiu.github.io/EmoVid](https://zane-zyqiu.github.io/EmoVid) (Project Page)  
 **Area**: Video Understanding
-**Keywords**: emotion video dataset, video generation, emotion annotation, text-to-video, affective computing
+**Keywords**: emotion video dataset, video generation, emotion annotation, text-to-video, affective computing  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/](https://en.papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/)  
 
 ## TL;DR
 This paper presents EmoVid, the first large-scale multimodal emotion video dataset targeting artistic and non-photorealistic content (22,758 video clips), spanning three content types—animation, film, and emoji stickers—and demonstrates the effectiveness of emotion-conditioned video generation by fine-tuning the Wan2.1 model, achieving significant improvements over baselines on emotion accuracy metrics.

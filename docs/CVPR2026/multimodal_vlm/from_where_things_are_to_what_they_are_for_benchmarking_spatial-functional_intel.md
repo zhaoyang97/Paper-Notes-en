@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4053540d99e4561
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Where Things Are to What They Are For: Benchmarking Spatial–Functional Intelligence in Multimodal LLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.02130](https://arxiv.org/abs/2605.02130)  
 **Code**: Yes (Project Page SFI-Bench, Apple × Mila × NYU)  
 **Area**: Multimodal VLM / Spatial Intelligence / Video Understanding / Benchmark  
-**Keywords**: Spatial cognitive maps, functional affordance, egocentric video, cognitive-level evaluation, knowledge-grounded reasoning
+**Keywords**: Spatial cognitive maps, functional affordance, egocentric video, cognitive-level evaluation, knowledge-grounded reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/)  
 
 ## TL;DR
 SFI-Bench is proposed—a video benchmark based on 134 egocentric indoor videos and 1,555 expert-annotated four-choice questions. It shifts the evaluation of Multimodal Large Language Models (MLLMs) from "where objects are" (geometric perception) to "what objects are for" (functional cognition). Covering six task categories across spatial cognition and functional reasoning, it reveals that the integration of "spatial memory + functional reasoning + external knowledge" remains a significant bottleneck for current MLLMs.

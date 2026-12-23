@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: a1b2c3d4e5f67890
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhGPO: Pheromone-Guided Policy Optimization for Long-Horizon Tool Planning
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: a1b2c3d4e5f67890
 **OpenReview**: [https://openreview.net/forum?id=sAUmVeY7RI](https://openreview.net/forum?id=sAUmVeY7RI)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: tool planning, reinforcement learning, ant colony optimization, pheromone prior, LLM agent
+**Keywords**: tool planning, reinforcement learning, ant colony optimization, pheromone prior, LLM agent  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/](https://en.papernotes.org/NeurIPS2026/llm_agent/phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning/)  
 
 ## TL;DR
 Inspired by ant colony optimization, PhGPO distills verified successful tool-use trajectories into an explicit pheromone transition prior on an MCP-grounded tool graph, using evaporation, deposition, and task retrieval to guide GRPO sampling and progressive curriculum training for long-horizon tool planning.

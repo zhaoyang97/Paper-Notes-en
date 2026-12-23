@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c68a6339625696ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scene-Centric Unsupervised Video Panoptic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.04925](https://arxiv.org/abs/2606.04925)  
 **Code**: https://github.com/visinf/videocups (Available, Project Page: https://visinf.github.io/videocups/)  
 **Area**: Video Understanding / Panoptic Segmentation  
-**Keywords**: Unsupervised Panoptic Segmentation, Video Panoptic Segmentation (VPS), Pseudo-labels, Self-supervised Depth and Optical Flow, Temporal Consistency
+**Keywords**: Unsupervised Panoptic Segmentation, Video Panoptic Segmentation (VPS), Pseudo-labels, Self-supervised Depth and Optical Flow, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/](https://en.papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/)  
 
 ## TL;DR
 This paper introduces the first **fully unsupervised Video Panoptic Segmentation (VPS)** task and proposes VideoCUPS. Starting from monocular "scene-centric" videos, the method generates **temporally consistent** panoptic pseudo-labels using self-supervised depth, motion, and visual cues. A novel **Video DropLoss** is then employed to train a VPS model on these pseudo-labels. VideoCUPS significantly outperforms four strong baselines on Cityscapes-VPS, KITTI-STEP, Waymo, and MOTS, while demonstrating robust label-efficient transfer capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a61d688d5ce9ff4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/enhancing_diffusion_models_with_text-encoder_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/enhancing_diffusion_models_with_text-encoder_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Diffusion Models with Text-Encoder Reinforcement Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.15657](https://arxiv.org/abs/2311.15657)  
 **Code**: [GitHub](https://github.com/chaofengc/TexForce)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Text Encoder, Reinforcement Learning, LoRA, Text-Image Alignment
+**Keywords**: Diffusion Models, Text Encoder, Reinforcement Learning, LoRA, Text-Image Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/enhancing_diffusion_models_with_text-encoder_reinforcement_learning/](https://en.papernotes.org/ECCV2024/image_generation/enhancing_diffusion_models_with_text-encoder_reinforcement_learning/)  
 
 ## TL;DR
 

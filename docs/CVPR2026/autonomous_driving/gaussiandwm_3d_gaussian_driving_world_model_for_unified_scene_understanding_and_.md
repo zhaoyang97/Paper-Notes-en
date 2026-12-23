@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e6e51149f746fe3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/gaussiandwm_3d_gaussian_driving_world_model_for_unified_scene_understanding_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/gaussiandwm_3d_gaussian_driving_world_model_for_unified_scene_understanding_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianDWM: 3D Gaussian Driving World Model for Unified Scene Understanding and Multi-Modal Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e6e51149f746fe3b
 **Code**: https://github.com/dtc111111/GaussianDWM (Available)  
 **Area**: Autonomous Driving / World Model / 3D Vision  
 **Keywords**: Driving World Model, 3D Gaussian, Scene Understanding, Multi-modal Generation, Visual Question Answering  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/gaussiandwm_3d_gaussian_driving_world_model_for_unified_scene_understanding_and_/](https://en.papernotes.org/CVPR2026/autonomous_driving/gaussiandwm_3d_gaussian_driving_world_model_for_unified_scene_understanding_and_/)  
 
 ## TL;DR
 GaussianDWM utilizes "Language-enhanced 3D Gaussians" as a unified scene representation. By embedding CLIP language features into each Gaussian ellipsoid, it achieves explicit alignment between text and 3D geometry. Through task-aware sampling, compact 3D tokens are fed into an LLM for scene understanding (description/2D-3D grounding/planning), while dual-condition diffusion performs RGB-D spatiotemporal generation. On the NuInteract understanding task, the average score improved from 52.12 to 59.23; on nuScenes spatial generation, the FID for $\pm 2m$ offset was reduced to 11.27.

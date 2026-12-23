@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 23832dc9764af954
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/joint_asymmetric_loss_for_learning_with_noisy_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/joint_asymmetric_loss_for_learning_with_noisy_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Asymmetric Loss for Learning with Noisy Labels
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.17692](https://arxiv.org/abs/2507.17692)  
 **Code**: [github.com/cswjl/joint-asymmetric-loss](https://github.com/cswjl/joint-asymmetric-loss)  
 **Area**: Other
-**Keywords**: learning with noisy labels, asymmetric loss functions, robust loss, APL framework, noise tolerance
+**Keywords**: learning with noisy labels, asymmetric loss functions, robust loss, APL framework, noise tolerance  
+**Web**: [https://en.papernotes.org/ICCV2025/others/joint_asymmetric_loss_for_learning_with_noisy_labels/](https://en.papernotes.org/ICCV2025/others/joint_asymmetric_loss_for_learning_with_noisy_labels/)  
 
 ## TL;DR
 

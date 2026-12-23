@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3bd678dfc67c47ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/moscar_a_large-scale_multilingual_and_multimodal_document-level_corpus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/moscar_a_large-scale_multilingual_and_multimodal_document-level_corpus/) for clean math rendering, diagrams, and cross-venue search.
+
 # mOSCAR: A Large-scale Multilingual and Multimodal Document-level Corpus
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 3bd678dfc67c47ad
 **Code**: [oscar-project](https://oscar-project.github.io/documentation/versions/mOSCAR/)  
 **Area**: Multilingual Translation  
 **Keywords**: Multilingual, Multimodal, Interleaved Image-text Data, Web Crawling, Few-shot Learning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/moscar_a_large-scale_multilingual_and_multimodal_document-level_corpus/](https://en.papernotes.org/ACL2025/multimodal_vlm/moscar_a_large-scale_multilingual_and_multimodal_document-level_corpus/)  
 
 ## TL;DR
 

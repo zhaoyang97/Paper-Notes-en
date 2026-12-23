@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 17f2d3370bd1de2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/soscontrol_enhancing_human_motion_generation_through_saliency-aware_symbolic_ori/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/soscontrol_enhancing_human_motion_generation_through_saliency-aware_symbolic_ori/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOSControl: Enhancing Human Motion Generation through Saliency-Aware Symbolic Orientation and Timing Control
 
 **Conference**: AAAI2026
@@ -23,7 +26,8 @@ content_hash: 17f2d3370bd1de2f
 **Authors**: Ho Yin Au, Junkun Jiang, Jie Chen (The Hong Kong Polytechnic University)
 **Code**: [GitHub](https://github.com/asdryau/SOSControl)  
 **Area**: Human Understanding
-**Keywords**: Human Motion Generation, Symbolic Control, Labanotation, Diffusion Models, Saliency Detection, ControlNet
+**Keywords**: Human Motion Generation, Symbolic Control, Labanotation, Diffusion Models, Saliency Detection, ControlNet  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/soscontrol_enhancing_human_motion_generation_through_saliency-aware_symbolic_ori/](https://en.papernotes.org/AAAI2026/human_understanding/soscontrol_enhancing_human_motion_generation_through_saliency-aware_symbolic_ori/)  
 
 ## TL;DR
 

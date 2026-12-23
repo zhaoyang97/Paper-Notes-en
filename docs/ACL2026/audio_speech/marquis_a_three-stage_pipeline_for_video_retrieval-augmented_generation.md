@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84ed478313c90496
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARQUIS: A Three-Stage Pipeline for Video Retrieval-Augmented Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2605.17640](https://arxiv.org/abs/2605.17640)  
 **Code**: https://github.com/debashishc/marquis  
 **Area**: Video RAG / Multimodal Retrieval / Evidence-Attributed Generation  
-**Keywords**: Video Retrieval-Augmented Generation, Query Decomposition, Evidence Extraction, Uncertainty Calibration, RLM Controller
+**Keywords**: Video Retrieval-Augmented Generation, Query Decomposition, Evidence Extraction, Uncertainty Calibration, RLM Controller  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/](https://en.papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/)  
 
 ## TL;DR
 MARQUIS decomposes multi-video retrieval-augmented article generation into a three-stage pipeline: "Query Decomposition and Reranking Retrieval—Calibrated Structured Evidence Extraction—Article Generation with Citations." It also employs an RLM controller for iterative evidence management. On MAGMaR2026, it improved retrieval nDCG@10 from 0.195 to 0.759, while the Iter-QA-Base variant achieved a human rating of 3.83 on the generation side.

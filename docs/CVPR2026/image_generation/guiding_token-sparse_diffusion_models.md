@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 59bc3eb590242041
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/guiding_token-sparse_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/guiding_token-sparse_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding Token-Sparse Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 59bc3eb590242041
 **Code**: https://compvis.github.io/sparse-guidance (Project Page)  
 **Area**: Diffusion Models  
 **Keywords**: token sparsity, diffusion guidance, efficient inference, capacity gap, text-to-image  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/guiding_token-sparse_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/guiding_token-sparse_diffusion_models/)  
 
 ## TL;DR
 Addressing the issue that "diffusion models trained with token sparsity barely respond to CFG," this paper proposes Sparse Guidance (SG). During inference, two conditional predictions are computed using different token sparsity rates—one strong and one weak. The "capacity gap" between them replaces the unconditional branch in CFG to guide the generation. Without any dense fine-tuning, it achieves a 1.58 FID on ImageNet-256 while saving 25% FLOPs, proving equally effective on 2.5B text-to-image models.

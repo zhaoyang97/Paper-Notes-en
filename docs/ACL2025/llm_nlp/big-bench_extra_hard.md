@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f54300e638f1a69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/) for clean math rendering, diagrams, and cross-venue search.
+
 # BIG-Bench Extra Hard
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19187](https://arxiv.org/abs/2502.19187)  
 **Code**: [github.com/google-deepmind/bbeh](https://github.com/google-deepmind/bbeh)  
 **Area**: Others  
-**Keywords**: LLM Evaluation, General Reasoning, BIG-Bench, Benchmark Saturation, Reasoning Ability
+**Keywords**: LLM Evaluation, General Reasoning, BIG-Bench, Benchmark Saturation, Reasoning Ability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/](https://en.papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8976449ec7c70bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Judgment to Interference: Early Stopping LLM Harmful Outputs via Streaming Content Monitoring
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09996](https://arxiv.org/abs/2506.09996)  
 **Code**: [Project](https://liesy.github.io/SCM)  
 **Area**: LLM Alignment
-**Keywords**: streaming moderation, harmful content detection, early stopping, token-level annotation, partial detection
+**Keywords**: streaming moderation, harmful content detection, early stopping, token-level annotation, partial detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/](https://en.papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/)  
 
 ## TL;DR
 This paper proposes the Streaming Content Monitor (SCM)—the first harmful content monitor natively designed for partial detection. Built upon the FineHarm dataset (29K samples with token-level annotations) and hierarchical consistency-aware learning, SCM achieves a macro F1 of 0.95+ after observing on average only 18% of response tokens, enabling real-time early stopping of harmful LLM outputs.

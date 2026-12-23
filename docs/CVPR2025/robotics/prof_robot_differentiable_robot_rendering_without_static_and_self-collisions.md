@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c8e315dffaad1fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/prof_robot_differentiable_robot_rendering_without_static_and_self-collisions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/prof_robot_differentiable_robot_rendering_without_static_and_self-collisions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prof. Robot: Differentiable Robot Rendering without Static and Self-Collisions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.11269](https://arxiv.org/abs/2503.11269)  
 **Code**: Available  
 **Area**: Robotics / Differentiable Rendering  
-**Keywords**: Differentiable Robot Rendering, Collision Avoidance, Self-collision, Inverse Kinematics, 3DGS
+**Keywords**: Differentiable Robot Rendering, Collision Avoidance, Self-collision, Inverse Kinematics, 3DGS  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/prof_robot_differentiable_robot_rendering_without_static_and_self-collisions/](https://en.papernotes.org/CVPR2025/robotics/prof_robot_differentiable_robot_rendering_without_static_and_self-collisions/)  
 
 ## TL;DR
 

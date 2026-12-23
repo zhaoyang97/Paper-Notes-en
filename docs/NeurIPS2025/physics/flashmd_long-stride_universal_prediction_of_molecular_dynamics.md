@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 86a1e5ef80e5ebe7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/flashmd_long-stride_universal_prediction_of_molecular_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/flashmd_long-stride_universal_prediction_of_molecular_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashMD: Long-Stride, Universal Prediction of Molecular Dynamics
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -23,7 +26,8 @@ content_hash: 86a1e5ef80e5ebe7
 **Authors**: Filippo Bigi*, Sanggyu Chong* (EPFL), Agustinus Kristiadi (Western/Vector), Michele Ceriotti (EPFL)
 **Code**: [flashmd (PyPI)](https://flashmd.org) | [HuggingFace](https://huggingface.co/) | [Materials Cloud](https://www.materialscloud.org/)  
 **Area**: Other
-**Keywords**: molecular dynamics, graph neural network, long-stride prediction, universal model, Hamiltonian dynamics, energy conservation
+**Keywords**: molecular dynamics, graph neural network, long-stride prediction, universal model, Hamiltonian dynamics, energy conservation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/flashmd_long-stride_universal_prediction_of_molecular_dynamics/](https://en.papernotes.org/NeurIPS2025/physics/flashmd_long-stride_universal_prediction_of_molecular_dynamics/)  
 
 ## TL;DR
 

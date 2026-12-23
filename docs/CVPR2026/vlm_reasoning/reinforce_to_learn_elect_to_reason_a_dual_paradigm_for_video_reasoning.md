@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 968fd8a5c8799377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforce_to_learn_elect_to_reason_a_dual_paradigm_for_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforce_to_learn_elect_to_reason_a_dual_paradigm_for_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforce to Learn, Elect to Reason: A Dual Paradigm for Video Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04379](https://arxiv.org/abs/2604.04379)  
 **Code**: None  
 **Area**: Video Understanding / Multimodal Reasoning / Reinforcement Learning  
-**Keywords**: Video Reasoning, Reinforcement Learning, Evidence-driven, Multi-candidate Election, Test-time Inference
+**Keywords**: Video Reasoning, Reinforcement Learning, Evidence-driven, Multi-candidate Election, Test-time Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforce_to_learn_elect_to_reason_a_dual_paradigm_for_video_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/reinforce_to_learn_elect_to_reason_a_dual_paradigm_for_video_reasoning/)  
 
 ## TL;DR
 

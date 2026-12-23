@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7c91fd3a05cde1c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # 7 Points to Tsinghua but 10 Points to Tsinghua? Assessing Agentic Large Language Models in Multilingual National Bias
 
 **Conference**: ACL 2025 Findings  
@@ -23,6 +26,7 @@ content_hash: 7c91fd3a05cde1c1
 **Code**: [GitHub](https://github.com/yiyunya/assess_agentic_national_bias)  
 **Area**: Multilingual Translation  
 **Keywords**: Multilingual Bias, National Bias, LLM Agent, Decision Reasoning, Chain-of-Thought, Fairness  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/](https://en.papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/)  
 
 ## TL;DR
 This paper presents the first systematic study of national bias in LLMs acting as multilingual recommendation agents in reasoning-based decision-making tasks. Utilizing three scenarios (university application, travel, and relocation) alongside the Thurstone Case III (comparative judgment) method, the study quantifies rating discrepancies for GPT-3.5, GPT-4, and Claude Sonnet across six languages. The findings reveal a widespread prevalence of "local language bias," and demonstrate that Chain-of-Thought (CoT) reasoning paradoxically exacerbates bias in non-English languages.

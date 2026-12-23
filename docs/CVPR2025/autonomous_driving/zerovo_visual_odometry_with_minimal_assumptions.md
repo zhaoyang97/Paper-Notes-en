@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15850a41f3c094c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeroVO: Visual Odometry with Minimal Assumptions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.08005](https://arxiv.org/abs/2506.08005)  
 **Code**: [https://zvocvpr.github.io/](https://zvocvpr.github.io/)  
 **Area**: Autonomous Driving / Visual Odometry  
-**Keywords**: Visual Odometry, Zero-Shot Generalization, Language Prior, Semi-Supervised Learning, Calibration-Free
+**Keywords**: Visual Odometry, Zero-Shot Generalization, Language Prior, Semi-Supervised Learning, Calibration-Free  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/](https://en.papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/)  
 
 ## TL;DR
 This paper proposes ZeroVO, a Transformer-based monocular visual odometry method. Through a calibration-free geometry-aware network architecture, language prior integration, and a semi-supervised training paradigm, it achieves over 30% improvement in zero-shot generalization performance across KITTI, nuScenes, Argoverse 2, and a self-built GTA dataset.

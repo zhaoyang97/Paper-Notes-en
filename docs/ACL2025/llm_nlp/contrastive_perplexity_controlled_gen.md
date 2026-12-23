@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e10e709ca893d433
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Perplexity for Controlled Generation: An Application in Detoxifying Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: e10e709ca893d433
 **Code**: [https://github.com/SAP-samples/acl2025-contrastive-perplexity/](https://github.com/SAP-samples/acl2025-contrastive-perplexity/)  
 **Area**: LLM/NLP  
 **Keywords**: Controlled Generation, Detoxification, Contrastive Learning, Perplexity, Hard Negatives  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/](https://en.papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/)  
 
 ## TL;DR
 This paper proposes a framework based on Prototype Contrastive Perplexity (CP). By constructing positive and negative sample pairs that are semantically similar but possess different toxic attributes, and performing contrastive learning in the perplexity space to fine-tune LLMs, the framework achieves a significant reduction in toxicity (Mistral-7b toxicity drops from 33.1% to 4.3%) while having almost no impact on downstream task performance.

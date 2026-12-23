@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac7730f061354a48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/ell_1_latent_distance_based_continuous-time_graph_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/ell_1_latent_distance_based_continuous-time_graph_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\ell_1$ Latent Distance Based Continuous-Time Graph Representation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pW1Kg9CYyw](https://openreview.net/forum?id=pW1Kg9CYyw)  
 **Code**: [laizhr/L1LD-CTGR](https://github.com/laizhr/L1LD-CTGR)  
 **Area**: Graph Representation Learning / Continuous-Time Dynamic Graphs  
-**Keywords**: Continuous-time graph representation, sequential survival process, $\ell_1$ distance, latent metric space, dynamic networks
+**Keywords**: Continuous-time graph representation, sequential survival process, $\ell_1$ distance, latent metric space, dynamic networks  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/ell_1_latent_distance_based_continuous-time_graph_representation/](https://en.papernotes.org/ICLR2026/graph_learning/ell_1_latent_distance_based_continuous-time_graph_representation/)  
 
 ## TL;DR
 

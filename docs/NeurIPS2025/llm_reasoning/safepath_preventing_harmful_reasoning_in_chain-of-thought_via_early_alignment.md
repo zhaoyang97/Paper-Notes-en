@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 226aeaaf393a0d12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafePath: Preventing Harmful Reasoning in Chain-of-Thought via Early Alignment
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.14667](https://arxiv.org/abs/2505.14667)  
 **Code**: [GitHub](https://ai-isl.github.io/safepath)  
 **Area**: AI Safety / LLM Reasoning  
-**Keywords**: LRM safety, chain-of-thought, safety alignment, jailbreak defense, safety primer
+**Keywords**: LRM safety, chain-of-thought, safety alignment, jailbreak defense, safety primer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/)  
 
 ## TL;DR
 SafePath proposes fine-tuning only an 8-token "Safety Primer" ("Let's think about safety first") at the very beginning of the reasoning chain, effectively steering Large Reasoning Models (LRMs) toward safe reasoning paths. On DeepSeek-R1-Distill, it reduces harmful outputs by 90% while requiring only 1/296 of the training compute of Direct Refusal.

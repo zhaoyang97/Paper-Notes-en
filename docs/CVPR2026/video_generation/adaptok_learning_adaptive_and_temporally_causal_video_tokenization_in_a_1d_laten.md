@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8bca65be1587e36e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdapTok: Learning Adaptive and Temporally Causal Video Tokenization in a 1D Latent Space
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8bca65be1587e36e
 **Code**: https://github.com/VisionXLab/AdapTok  
 **Area**: Video Generation / Video Tokenizer  
 **Keywords**: Video tokenization, 1D latent space, temporal causality, adaptive token allocation, integer programming  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/](https://en.papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/)  
 
 ## TL;DR
 AdapTok encodes video into a **temporally causal 1D discrete token sequence**. During training, it learns "variable-length" representations by randomly dropping tail tokens in blocks. During inference, a scorer predicts "reconstruction quality for $N$ tokens," and Integer Linear Programming (ILP) dynamically allocates tokens to different frames or samples under a fixed total budget. This achieves rFVD=28 reconstruction on UCF-101 with fewer tokens and significantly improves autoregressive video generation quality.

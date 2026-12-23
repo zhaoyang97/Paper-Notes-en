@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c3a87fd7be55e7d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.16499](https://arxiv.org/abs/2509.16499)  
 **Code**: None  
 **Area**: Diffusion Models / Generative Model Theory
-**Keywords**: model collapse, self-consuming loop, generalization, memorization, entropy, data selection
+**Keywords**: model collapse, self-consuming loop, generalization, memorization, entropy, data selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/](https://en.papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/)  
 
 ## TL;DR
 This paper identifies a generalization-to-memorization transition in diffusion models under self-consuming loops (where each generation of models is trained on synthetic data from the previous one), reveals a strong linear correlation between training set entropy and model generalization (Pearson $r=0.91$), and proposes entropy-based data selection strategies (Greedy Selection / Threshold Decay Filter) that effectively slow this transition—reducing FID from 75.7 to 44.7 at iteration 8 under the CIFAR-10 accumulate paradigm.

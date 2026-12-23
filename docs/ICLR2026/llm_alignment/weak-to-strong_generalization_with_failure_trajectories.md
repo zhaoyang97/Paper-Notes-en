@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c9209fb6ed926ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/weak-to-strong_generalization_with_failure_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/weak-to-strong_generalization_with_failure_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weak-to-Strong Generalization with Failure Trajectories
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TXZ54qxdAF](https://openreview.net/forum?id=TXZ54qxdAF)  
 **Code**: https://github.com/yeruimeng/TraTree.git  
 **Area**: Alignment RLHF / LLM Agent  
-**Keywords**: Weak-to-Strong Generalization, Failure Trajectories, Trajectory Tree, MCTS, DPO
+**Keywords**: Weak-to-Strong Generalization, Failure Trajectories, Trajectory Tree, MCTS, DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/weak-to-strong_generalization_with_failure_trajectories/](https://en.papernotes.org/ICLR2026/llm_alignment/weak-to-strong_generalization_with_failure_trajectories/)  
 
 ## TL;DR
 This paper extends "Weak-to-Strong Generalization" (W2SG) from binary classification to multi-step interactive decision-making tasks. A weak model explores numerous action trajectories containing both successes and failures, which are merged into a "Trajectory Tree" based on common prefixes. Structured preference pairs (TreeDPO) or offline MCTS path search are then used to fine-tune a strong model. The resulting strong model not only outperforms the SFT weak model across three Agent environments but even surpasses the SFT strong model trained on expert data.

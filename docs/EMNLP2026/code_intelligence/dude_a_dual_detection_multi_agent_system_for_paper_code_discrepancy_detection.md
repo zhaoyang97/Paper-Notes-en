@@ -14,13 +14,17 @@ tags:
 content_hash: eedffce12d03b43d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/code_intelligence/dude_a_dual_detection_multi_agent_system_for_paper_code_discrepancy_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/code_intelligence/dude_a_dual_detection_multi_agent_system_for_paper_code_discrepancy_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dude: A Dual-Detection Multi-Agent System for Paper-Code Discrepancy Detection
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1017/)  
 **Code**: [https://github.com/VinnyLiu0817/Dude](https://github.com/VinnyLiu0817/Dude)  
 **Area**: Code Intelligence  
-**Keywords**: paper-code discrepancy detection, large language model multi-agent, granularity-aligned negotiation, salience filtering, research reproducibility
+**Keywords**: paper-code discrepancy detection, large language model multi-agent, granularity-aligned negotiation, salience filtering, research reproducibility  
+**Web**: [https://en.papernotes.org/EMNLP2026/code_intelligence/dude_a_dual_detection_multi_agent_system_for_paper_code_discrepancy_detection/](https://en.papernotes.org/EMNLP2026/code_intelligence/dude_a_dual_detection_multi_agent_system_for_paper_code_discrepancy_detection/)  
 
 ## TL;DR
 Addressing the poor recall (46%–58%) of single-agent LLMs caused by limited context windows and one-sided detection, Dude introduces the first dual-detection multi-agent framework. By integrating a granularity-aligned negotiation mechanism to eliminate over-interpretation and a two-stage salience filtering module to suppress over-reporting of trivial code, Dude achieves up to an 18.7% F1 improvement on the SciCoQA benchmark.

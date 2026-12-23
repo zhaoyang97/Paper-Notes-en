@@ -11,6 +11,10 @@ tags:
   - Exposure normalization
 content_hash: bd77463fde3753cb
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/revisiting_graph_collaborative_filtering_a_propagator-conditioned_optimization_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/revisiting_graph_collaborative_filtering_a_propagator-conditioned_optimization_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -18,6 +22,7 @@ content_hash: bd77463fde3753cb
 **Code**: [https://github.com/LingFeng-Liu-AI/EQUIP](https://github.com/LingFeng-Liu-AI/EQUIP)  
 **Area**: Optimization  
 **Keywords**: graph collaborative filtering, optimization conditioning, ranking measurements, exposure normalization, polar equalization  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/revisiting_graph_collaborative_filtering_a_propagator-conditioned_optimization_p/](https://en.papernotes.org/AAAI2027/optimization/revisiting_graph_collaborative_filtering_a_propagator-conditioned_optimization_p/)  
 
 ## TL;DR
 

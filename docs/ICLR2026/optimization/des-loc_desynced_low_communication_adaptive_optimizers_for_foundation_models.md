@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02aa015f47680f62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DES-LOC: Desynced Low Communication Adaptive Optimizers for Foundation Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6N2qFixxYZ](https://openreview.net/forum?id=6N2qFixxYZ)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Distributed Optimization  
-**Keywords**: Distributed Training, Communication Efficiency, Adaptive Optimizers, Local Adam, Fault-tolerant Training
+**Keywords**: Distributed Training, Communication Efficiency, Adaptive Optimizers, Local Adam, Fault-tolerant Training  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/](https://en.papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/)  
 
 ## TL;DR
 DES-LOC assigns **independent synchronization periods** to parameters and various momentum states of adaptive optimizers—parameters are synchronized frequently, while momenta are synchronized sparsely according to their "half-lives." While maintaining provable convergence, it reduces communication volume by 170× compared to DDP and 2× compared to the previous SOTA, Local Adam, achieving 1.3–2.1× end-to-end acceleration on 1–13B models.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: c04926f5d8b7b85a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/relative_illumination_fields_learning_medium_and_light_independent_underwater_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/relative_illumination_fields_learning_medium_and_light_independent_underwater_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relative Illumination Fields: Learning Medium and Light Independent Underwater Scenes
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: c04926f5d8b7b85a
 - **Code**: Not released
 - **Area**: 3D Vision
 - **Keywords**: Underwater NeRF, illumination field, scattering medium, joint optimization, color restoration
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/relative_illumination_fields_learning_medium_and_light_independent_underwater_sc/](https://en.papernotes.org/ICCV2025/3d_reconstruction/relative_illumination_fields_learning_medium_and_light_independent_underwater_sc/)
 
 ## TL;DR
 

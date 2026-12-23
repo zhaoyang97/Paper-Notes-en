@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96258dfa50f7b53b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeSTR: A Neuro-Symbolic Abductive Framework for Temporal Reasoning in Large Language Models
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.07218](https://arxiv.org/abs/2512.07218)  
 **Code**: [https://github.com/fungloeng/NeSTR.git](https://github.com/fungloeng/NeSTR.git)  
 **Area**: LLM Evaluation  
-**Keywords**: Temporal QA, Neuro-Symbolic Reasoning, Abductive Reasoning, LLM Prompting, Consistency Verification
+**Keywords**: Temporal QA, Neuro-Symbolic Reasoning, Abductive Reasoning, LLM Prompting, Consistency Verification  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/](https://en.papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/)  
 
 ## TL;DR
 This paper proposes NeSTR, a neuro-symbolic prompting strategy that converts natural language temporal facts into structured symbolic predicates, combined with consistency verification and abductive reflection for error correction. Under a zero-shot setting, NeSTR enables LLMs to achieve high-quality temporal reasoning, attaining an average F1 of 89.7 on GPT-4o-mini, compared to 64.9 for vanilla prompting and 85.8 for TISER.

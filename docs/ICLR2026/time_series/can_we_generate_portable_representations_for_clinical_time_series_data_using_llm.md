@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3c667b73378d587
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can we generate portable representations for clinical time series data using LLMs?
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pXw0uRTSKT](https://openreview.net/forum?id=pXw0uRTSKT)  
 **Code**: https://github.com/Jerryji007/Record2Vec-ICLR2026  
 **Area**: Clinical Time Series / Representation Learning / LLM Application / Cross-hospital Transfer  
-**Keywords**: Portable Representations, ICU Time Series, LLM Summarization, Text Embeddings, Distribution Shift
+**Keywords**: Portable Representations, ICU Time Series, LLM Summarization, Text Embeddings, Distribution Shift  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/](https://en.papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/)  
 
 ## TL;DR
 This paper proposes **Record2Vec**: using a frozen LLM to convert irregular ICU time-series records into concise clinical handoff-style natural language summaries, then encoding these summaries into fixed-length vectors using a frozen text embedding model for a standard predictor. Across three hospital cohorts and five task categories, it is not only competitive in-distribution but, more importantly, experiences less performance decay during cross-hospital transfer, requires less data for few-shot scenarios, and does not increase demographic privacy leakage.

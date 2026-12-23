@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cb4a9db845dd47ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interaction-aware Representation Modeling With Co-Occurrence Consistency for Egocentric Hand-Object Parsing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cb4a9db845dd47ef
 **Code**: [https://github.com/yuggiehk/InterFormer](https://github.com/yuggiehk/InterFormer)  
 **Area**: Egocentric Vision / Hand-Object Segmentation (EgoHOS)  
 **Keywords**: egocentric vision, hand-object segmentation, interaction-aware query, transformer decoder, physical consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/](https://en.papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/)  
 
 ## TL;DR
 For pixel-level segmentation of hands and active objects in egocentric images, this paper proposes InterFormer. It utilizes interaction boundary priors to dynamically generate "interaction-aware queries," purifies decoding features, and incorporates a "conditional co-occurrence loss" to encode the physical common sense that "an active object should not appear if its interacting hand is not detected" into training. It achieves SOTA performance on EgoHOS and cross-domain mini-HOI4D.

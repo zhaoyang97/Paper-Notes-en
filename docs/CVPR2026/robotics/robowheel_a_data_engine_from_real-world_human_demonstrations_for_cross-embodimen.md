@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 370b884b6e7c250d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RoboWheel_A_Data_Engine_from_Real-World_Human_Demonstrations_for_Cross-Embodiment_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://zhangyuhong01.github.io/Robowheel)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Data Engine, Hand-Object Interaction Reconstruction, Cross-Embodiment Retargeting, Physics-Plausible, VLA
+**Keywords**: Data Engine, Hand-Object Interaction Reconstruction, Cross-Embodiment Retargeting, Physics-Plausible, VLA  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/](https://en.papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/)  
 
 ## TL;DR
 RoboWheel automatically converts monocular RGB(D) videos of "human-hand-object interaction" into robot supervision data suitable for training VLA / imitation learning policies. Through high-precision reconstruction, physics-plausible optimization, cross-embodiment retargeting, and simulation-domain augmentation, it generates the HORA dataset with 150,000 trajectories, providing the first quantitative proof that HOI videos can serve as effective supervision for robotic learning.

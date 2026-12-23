@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81b3370f4dde683d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.11005](https://arxiv.org/abs/2402.11005)  
 **Code**: None  
 **Area**: LLM Theory / Cognitive Science  
-**Keywords**: LLM Sampling, Prescriptive Bias, Descriptive Norms, Prototype Theory, System-1
+**Keywords**: LLM Sampling, Prescriptive Bias, Descriptive Norms, Prototype Theory, System-1  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/](https://en.papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/)  
 
 ## TL;DR
 

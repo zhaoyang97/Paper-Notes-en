@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a824d9096cbfa3c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model
 
 **Conference**: ICLR2026  
 **arXiv**: [2512.11582](https://arxiv.org/abs/2512.11582)  
 **Code**: [https://github.com/SamGijsen/Brain-Semantoks](https://github.com/SamGijsen/Brain-Semantoks)  
 **Area**: Time Series  
-**Keywords**: fMRI Foundation Model, Self-Distillation, Semantic Tokenizer, Brain Dynamic Representation Learning, Linear Probing
+**Keywords**: fMRI Foundation Model, Self-Distillation, Semantic Tokenizer, Brain Dynamic Representation Learning, Linear Probing  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/](https://en.papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/)  
 
 ## TL;DR
 Brain-Semantoks is proposed as an fMRI foundation model based on a semantic tokenizer and a self-distillation objective. It aggregates brain functional networks into robust semantic tokens and learns abstract brain dynamic representations through consistency across temporal views, achieving SOTA performance under linear probing settings.

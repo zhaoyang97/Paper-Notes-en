@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 891c4373f8173742
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/exploring_clips_dense_knowledge_for_weakly_supervised_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/exploring_clips_dense_knowledge_for_weakly_supervised_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring CLIP's Dense Knowledge for Weakly Supervised Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20826](https://arxiv.org/abs/2503.20826)  
 **Code**: [https://github.com/zwyang6/ExCEL](https://github.com/zwyang6/ExCEL)  
 **Area**: Semantic Segmentation  
-**Keywords**: Weakly Supervised Semantic Segmentation, CLIP, patch-text alignment, Class Activation Map, vision-language pre-training
+**Keywords**: Weakly Supervised Semantic Segmentation, CLIP, patch-text alignment, Class Activation Map, vision-language pre-training  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/exploring_clips_dense_knowledge_for_weakly_supervised_semantic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/exploring_clips_dense_knowledge_for_weakly_supervised_semantic_segmentation/)  
 
 ## TL;DR
 

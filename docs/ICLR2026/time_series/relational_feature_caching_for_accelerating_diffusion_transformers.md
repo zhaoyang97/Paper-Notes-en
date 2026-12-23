@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92b80c4026417051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relational Feature Caching for Accelerating Diffusion Transformers
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.19506](https://arxiv.org/abs/2602.19506)  
 **Code**: [Project Page](https://cvlab.yonsei.ac.kr/projects/RFC)  
 **Area**: Diffusion Models / Inference Acceleration  
-**Keywords**: Feature Caching, DiT Acceleration, Input-Output Relationship, Dynamic Scheduling, Prediction Accuracy
+**Keywords**: Feature Caching, DiT Acceleration, Input-Output Relationship, Dynamic Scheduling, Prediction Accuracy  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/](https://en.papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/)  
 
 ## TL;DR
 The Relational Feature Caching (RFC) framework is proposed to enhance the precision of cached feature prediction by leveraging the strong correlation between input and output features of DiT modules. It includes Relational Feature Estimation (RFE) to estimate output change magnitudes from input changes and Relational Cache Scheduling (RCS) to trigger full computation using input errors as a proxy. RFC significantly outperforms existing temporal extrapolation-based caching methods in image and video generation tasks.

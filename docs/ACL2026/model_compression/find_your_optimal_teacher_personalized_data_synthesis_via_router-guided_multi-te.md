@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63f43d41d2db3a6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/find_your_optimal_teacher_personalized_data_synthesis_via_router-guided_multi-te/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/find_your_optimal_teacher_personalized_data_synthesis_via_router-guided_multi-te/) for clean math rendering, diagrams, and cross-venue search.
+
 # Find Your Optimal Teacher: Personalized Data Synthesis via Router-Guided Multi-Teacher Distillation
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.10925](https://arxiv.org/abs/2510.10925)  
 **Code**: None (but opensources PerSyn-Math dataset)  
 **Area**: Model Compression / Knowledge Distillation  
-**Keywords**: Knowledge Distillation, Synthetic Data, Multi-teacher, Routing Mechanism, Personalized Distillation
+**Keywords**: Knowledge Distillation, Synthetic Data, Multi-teacher, Routing Mechanism, Personalized Distillation  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/find_your_optimal_teacher_personalized_data_synthesis_via_router-guided_multi-te/](https://en.papernotes.org/ACL2026/model_compression/find_your_optimal_teacher_personalized_data_synthesis_via_router-guided_multi-te/)  
 
 ## TL;DR
 

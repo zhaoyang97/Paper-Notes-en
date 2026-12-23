@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8670b00fe2fa40d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/ensemble_prediction_of_task_affinity_for_efficient_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/ensemble_prediction_of_task_affinity_for_efficient_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ensemble Prediction of Task Affinity for Efficient Multi-Task Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RuVT3PeX1M](https://openreview.net/forum?id=RuVT3PeX1M)  
 **Code**: Open-sourced via paper attachment (supplementary material)  
 **Area**: Multi-Task Learning / Transfer Learning  
-**Keywords**: Multi-task learning, task affinity, task grouping, ensemble prediction, gradient affinity
+**Keywords**: Multi-task learning, task affinity, task grouping, ensemble prediction, gradient affinity  
+**Web**: [https://en.papernotes.org/ICLR2026/others/ensemble_prediction_of_task_affinity_for_efficient_multi-task_learning/](https://en.papernotes.org/ICLR2026/others/ensemble_prediction_of_task_affinity_for_efficient_multi-task_learning/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5ed3b43435a1c3f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongDocURL: a Comprehensive Multimodal Long Document Benchmark Integrating Understanding, Reasoning, and Locating
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 5ed3b43435a1c3f8
 **Code**: [dengc2023/LongDocURL](https://github.com/dengc2023/LongDocURL)  
 **Area**: Multimodal VLM / Document Understanding  
 **Keywords**: Long Document Understanding, Multimodal Benchmark, LVLM, Cross-Element Locating, Document QA  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/](https://en.papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/)  
 
 ## TL;DR
 

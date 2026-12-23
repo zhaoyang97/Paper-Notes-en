@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 98752f10083fee15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/revealing_weaknesses_in_text_watermarking_through_self-information_rewrite_attac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/revealing_weaknesses_in_text_watermarking_through_self-information_rewrite_attac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revealing Weaknesses in Text Watermarking Through Self-Information Rewrite Attacks
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05190](https://arxiv.org/abs/2505.05190)  
 **Code**: [SIRA](https://github.com/YixinCheng/SIRA)  
 **Area**: AI Safety  
-**Keywords**: Text Watermarking, Watermark Robustness, Self-Information, Rewrite Attack, LLM Safety
+**Keywords**: Text Watermarking, Watermark Robustness, Self-Information, Rewrite Attack, LLM Safety  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/revealing_weaknesses_in_text_watermarking_through_self-information_rewrite_attac/](https://en.papernotes.org/ICML2025/llm_safety/revealing_weaknesses_in_text_watermarking_through_self-information_rewrite_attac/)  
 
 ## TL;DR
 

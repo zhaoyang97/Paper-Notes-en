@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d2d7ad22de1e45ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/samwise_infusing_wisdom_in_sam2_for_text-driven_video_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/samwise_infusing_wisdom_in_sam2_for_text-driven_video_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAMWise: Infusing Wisdom in SAM2 for Text-Driven Video Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17646](https://arxiv.org/abs/2411.17646)  
 **Code**: [https://github.com/ClaudiaCuttano/SAMWISE](https://github.com/ClaudiaCuttano/SAMWISE)  
 **Area**: Video Segmentation / Multimodal VLM  
-**Keywords**: Referring Video Object Segmentation, SAM2, Cross-Modal Temporal Adapter, Tracking Bias, Streaming Processing
+**Keywords**: Referring Video Object Segmentation, SAM2, Cross-Modal Temporal Adapter, Tracking Bias, Streaming Processing  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/samwise_infusing_wisdom_in_sam2_for_text-driven_video_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/samwise_infusing_wisdom_in_sam2_for_text-driven_video_segmentation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdf5e3f660600bc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Illusions of the Gold Standard: A Large-scale Analysis of Human Evaluation Protocols for Long-form Text Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.07936](https://arxiv.org/abs/2606.07936)  
 **Code**: https://github.com/larchlab/Illusions-of-the-Gold-Standard  
 **Area**: LLM Evaluation / NLP Generation / Reproducibility  
-**Keywords**: Human Evaluation, Reproducibility, Reporting Standards, Long-form Text Generation, LLM-as-judge
+**Keywords**: Human Evaluation, Reproducibility, Reporting Standards, Long-form Text Generation, LLM-as-judge  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/](https://en.papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/)  
 
 ## TL;DR
 The authors turn the research lens on the NLP community itself: using a "reportability codebook" of 20 standards, they perform a large-scale audit of 9100+ *CL papers from 2023–2025 (284 fully manually annotated + 1800+ LLM-assisted). They demonstrate that human evaluation, revered as the "gold standard," suffers from widespread underreporting—more than half of the papers report $\le 7$ out of 20 items, statistical significance is rarely mentioned, and power analysis is virtually non-existent, suggesting the gold standard is more of an "illusion."

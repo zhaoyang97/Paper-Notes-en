@@ -14,13 +14,17 @@ content_hash: f9e40a8706aa0faf
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Getting Your Guidance Weights Right in diffusion and flow-matching posterior sampling
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.03503](https://arxiv.org/abs/2610.03503)  
 **OpenReview**: [https://openreview.net/forum?id=eD7cww8QVc](https://openreview.net/forum?id=eD7cww8QVc)  
 **Area**: Image Restoration  
-**Keywords**: Diffusion Models, Flow Matching, Posterior Sampling, Inverse Problems, Guidance Weight Calibration
+**Keywords**: Diffusion Models, Flow Matching, Posterior Sampling, Inverse Problems, Guidance Weight Calibration  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/](https://en.papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/)  
 
 ## TL;DR
 This paper introduces SIMCA, a greedy offline calibration strategy that reduces per-step prior and measurement guidance weight tuning in training-free diffusion and flow-matching inverse problem solvers to a $2\times 2$ linear least-squares problem, surpassing state-of-the-art baselines from a single minibatch of trajectories while enabling a $20\times$ step reduction from 1000 to 50 steps.

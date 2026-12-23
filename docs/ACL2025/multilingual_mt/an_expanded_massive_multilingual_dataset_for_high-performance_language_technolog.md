@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46b1e0cfec2e7abf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/an_expanded_massive_multilingual_dataset_for_high-performance_language_technolog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/an_expanded_massive_multilingual_dataset_for_high-performance_language_technolog/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Expanded Massive Multilingual Dataset for High-Performance Language Technologies (HPLT)
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.10267](https://arxiv.org/abs/2503.10267)  
 **Code**: [github](https://github.com/hplt-project/HPLT-textpipes)  
 **Area**: Others (Multilingual Datasets/Corpus Construction)  
-**Keywords**: Multilingual Corpora, Web Crawling, Data Pipeline, Machine Translation, Language Model Pre-training
+**Keywords**: Multilingual Corpora, Web Crawling, Data Pipeline, Machine Translation, Language Model Pre-training  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/an_expanded_massive_multilingual_dataset_for_high-performance_language_technolog/](https://en.papernotes.org/ACL2025/multilingual_mt/an_expanded_massive_multilingual_dataset_for_high-performance_language_technolog/)  
 
 ## TL;DR
 

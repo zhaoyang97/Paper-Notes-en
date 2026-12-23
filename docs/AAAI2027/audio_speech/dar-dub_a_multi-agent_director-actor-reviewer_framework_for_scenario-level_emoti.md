@@ -12,12 +12,16 @@ tags:
 content_hash: 6c9af2ecc186e711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/dar-dub_a_multi-agent_director-actor-reviewer_framework_for_scenario-level_emoti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/dar-dub_a_multi-agent_director-actor-reviewer_framework_for_scenario-level_emoti/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAR-Dub: A Multi-Agent Director-Actor-Reviewer Framework for Scenario-level Emotionally Consistent Movie Dubbing
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.06997](https://arxiv.org/abs/2612.06997)  
 **Area**: Audio & Speech  
 **Keywords**: movie dubbing, speech synthesis, emotion trajectories, multi-agent systems, retrieval-augmented generation  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/dar-dub_a_multi-agent_director-actor-reviewer_framework_for_scenario-level_emoti/](https://en.papernotes.org/AAAI2027/audio_speech/dar-dub_a_multi-agent_director-actor-reviewer_framework_for_scenario-level_emoti/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e91fef4f69f13b98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # TVHighlights: LLM-Guided Human-Free Collaborative Training for Video Highlight Detection in Movies and TV Dramas
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_TVHighlights_LLM-Guided_Human-Free_Collaborative_Training_for_Video_Highlight_Detection_in_CVPR_2026_paper.html)  
 **Area**: Video Understanding  
-**Keywords**: Video Highlight Detection, Movies and TV Dramas, Weakly Supervised, LLM Pseudo-labels, Noisy Label Learning
+**Keywords**: Video Highlight Detection, Movies and TV Dramas, Weakly Supervised, LLM Pseudo-labels, Noisy Label Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/](https://en.papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/)  
 
 ## TL;DR
 To address the challenge where highlight segments in movies and TV dramas lack a unified definition and manual annotation is both expensive and subjective, the authors first automatically construct the human-free TVHighlights dataset by repurposing community derivative works. Subsequently, LTV-HD is proposed: a lightweight multimodal network is pre-trained with video-level weak labels, followed by a self-improving closed loop involving an LLM for mutual error correction. Ultimately, this achieves SOTA performance of 92.74% AUC / 71.20% AP without any human annotation.

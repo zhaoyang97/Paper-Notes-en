@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b7fea7d46285427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attack for Defense: Adversarial Agents for Point Prompt Optimization Empowering Segment Anything Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Attack_for_Defense_Adversarial_Agents_for_Point_Prompt_Optimization_Empowering_CVPR_2026_paper.html)  
 **Code**: https://github.com/L-AILab/PPD  
 **Area**: Segmentation / Reinforcement Learning / Vision Foundation Models  
-**Keywords**: SAM, Point Prompt Optimization, Adversarial Reinforcement Learning, Dual-Space Graph, DQN
+**Keywords**: SAM, Point Prompt Optimization, Adversarial Reinforcement Learning, Dual-Space Graph, DQN  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/](https://en.papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/)  
 
 ## TL;DR
 PPD (Point Prompt Defender) formulates SAM's point prompt optimization as an "attack-defense" adversarial reinforcement learning game: an attacker agent specializes in activating prompt points that degrade segmentation quality, while a defender agent learns to deactivate these bad points to restore precision. After training, only the defender agent is deployed. It can purify any coarse prompt set in a plug-and-play manner without any retraining, making SAM's segmentation more accurate and robust on both natural and medical images.

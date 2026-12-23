@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9de50cdafc2fa413
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/sarl-stg_a_spatially_aware_reinforcement_learning_framework_for_refining_mllms_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/sarl-stg_a_spatially_aware_reinforcement_learning_framework_for_refining_mllms_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # SARL-STG: A Spatially Aware Reinforcement Learning Framework for Refining MLLMs in Spatio-Temporal Video Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_SARL-STG_A_Spatially_Aware_Reinforcement_Learning_Framework_for_Refining_MLLMs_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Spatio-Temporal Video Grounding / Multimodal VLM / Reinforcement Learning  
-**Keywords**: Spatio-temporal video grounding, MLLM, RLVR, GRPO, Spatial discriminator
+**Keywords**: Spatio-temporal video grounding, MLLM, RLVR, GRPO, Spatial discriminator  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/sarl-stg_a_spatially_aware_reinforcement_learning_framework_for_refining_mllms_i/](https://en.papernotes.org/CVPR2026/video_understanding/sarl-stg_a_spatially_aware_reinforcement_learning_framework_for_refining_mllms_i/)  
 
 ## TL;DR
 SARL-STG cascades a pretrained MLLM (responsible for temporal localization) and an open-vocabulary detector (responsible for spatial localization) into a unified framework. It utilizes a two-stage training paradigm of "supervised fine-tuning (SFT) first, then GRPO refinement," and presents a dynamic spatio-temporal reward that leverages spatial grounding quality as a feedback signal to calibrate temporal boundaries. Consequently, this work introduces reinforcement learning to spatio-temporal video grounding (STVG) for the first time, achieving state-of-the-art (SOTA) performance on multiple benchmarks such as HCSTVG, VidSTG, and Charades.

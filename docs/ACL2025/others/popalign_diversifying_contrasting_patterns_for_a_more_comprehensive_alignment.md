@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5a78bcf86a29190
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/popalign_diversifying_contrasting_patterns_for_a_more_comprehensive_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/popalign_diversifying_contrasting_patterns_for_a_more_comprehensive_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # PopAlign: Diversifying Contrasting Patterns for a More Comprehensive Alignment
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: e5a78bcf86a29190
 **Code**: -  
 **Area**: Others  
 **Keywords**: PopAlign, Contrasting Patterns, DPO, Preference Data, Alignment, Elicitive Contrast  
+**Web**: [https://en.papernotes.org/ACL2025/others/popalign_diversifying_contrasting_patterns_for_a_more_comprehensive_alignment/](https://en.papernotes.org/ACL2025/others/popalign_diversifying_contrasting_patterns_for_a_more_comprehensive_alignment/)  
 
 ## TL;DR
 

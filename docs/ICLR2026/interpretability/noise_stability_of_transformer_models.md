@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3d7e8994b508a81e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/noise_stability_of_transformer_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/noise_stability_of_transformer_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise Stability of Transformer Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.08287](https://arxiv.org/abs/2602.08287)  
 **Code**: Not public  
 **Area**: Interpretability  
-**Keywords**: noise stability, simplicity bias, Transformer, grokking, Fourier analysis, regularization, Boolean function analysis
+**Keywords**: noise stability, simplicity bias, Transformer, grokking, Fourier analysis, regularization, Boolean function analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/noise_stability_of_transformer_models/](https://en.papernotes.org/ICLR2026/interpretability/noise_stability_of_transformer_models/)  
 
 ## TL;DR
 

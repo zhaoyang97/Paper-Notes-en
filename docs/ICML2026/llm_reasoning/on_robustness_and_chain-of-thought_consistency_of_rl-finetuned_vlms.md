@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f896014ba89485e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.12506](https://arxiv.org/abs/2602.12506)  
 **Code**: None  
 **Area**: LLM Reasoning / Multimodal VLM / RL Post-training Evaluation  
-**Keywords**: RL Finetuning, Vision-Language Models, CoT Faithfulness, Robustness, Textual Perturbations
+**Keywords**: RL Finetuning, Vision-Language Models, CoT Faithfulness, Robustness, Textual Perturbations  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/](https://en.papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/)  
 
 ## TL;DR
 This paper systematically exposes the vulnerability of open-source VLMs in visual grounding and Chain-of-Thought (CoT) faithfulness after RL finetuning by injecting two types of controlled textual perturbations—"misleading captions" and "wrong CoT prefixes"—into visual reasoning benchmarks. It reveals an explicit trade-off between "accuracy $\uparrow$ vs. CoT faithfulness $\downarrow$" under RL optimization and demonstrates that neither data augmentation nor faithfulness rewards can simultaneously resolve both issues.

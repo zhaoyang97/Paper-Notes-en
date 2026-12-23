@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 122eb27f42c568bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/detect_all-type_deepfake_audio_wavelet_prompt_tuning_for_enhanced_auditory_perce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/detect_all-type_deepfake_audio_wavelet_prompt_tuning_for_enhanced_auditory_perce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detect All-Type Deepfake Audio: Wavelet Prompt Tuning for Enhanced Auditory Perception
 
 **Conference**: AAAI 2026  
 **arXiv**: [2504.06753](https://arxiv.org/abs/2504.06753)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Deepfake Audio Detection, Wavelet Prompt Tuning, Self-Supervised Learning, Cross-Type Detection, Frequency Domain Analysis
+**Keywords**: Deepfake Audio Detection, Wavelet Prompt Tuning, Self-Supervised Learning, Cross-Type Detection, Frequency Domain Analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/detect_all-type_deepfake_audio_wavelet_prompt_tuning_for_enhanced_auditory_perce/](https://en.papernotes.org/AAAI2026/llm_safety/detect_all-type_deepfake_audio_wavelet_prompt_tuning_for_enhanced_auditory_perce/)  
 
 ## TL;DR
 

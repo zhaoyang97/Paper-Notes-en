@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9e7e0401eb54dde3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Multi-Stage Recovery Framework for Kronecker Compressed Sensing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=40e58sTE5F](https://openreview.net/forum?id=40e58sTE5F)  
 **Area**: Optimization and Sparse Recovery  
 **Keywords**: Kronecker Compressed Sensing, Sparse Recovery, Hierarchical Sparsity, RIP Analysis, Tensor Unfolding  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/](https://en.papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/)  
 
 ## TL;DR
 This paper proposes a "hierarchical observation" perspective for Kronecker Compressed Sensing (KCS), noting that each factor matrix of the Kronecker product measurement matrix actually probes signal sparsity at different levels. Based on this, it designs a Multi-Stage Recovery (MSR) framework that decomposes high-dimensional recovery into layer-wise MMV subproblems. MSR uniformly handles standard, hierarchical, and Kronecker support sparsity models with a unified $(s,N)$-RIP theoretical guarantee. While maintaining accuracy comparable to SOTA, it reduces runtime by one to three orders of magnitude.

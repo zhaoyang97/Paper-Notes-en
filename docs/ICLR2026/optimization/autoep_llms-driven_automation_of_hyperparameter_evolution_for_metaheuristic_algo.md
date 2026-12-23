@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 902800abb5038b9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 902800abb5038b9d
 **Code**: [https://github.com/YiZheZhang12/AutoEP](https://github.com/YiZheZhang12/AutoEP)  
 **Area**: optimization  
 **Keywords**: Metaheuristic Algorithms, Dynamic Hyperparameter Tuning, Large Language Models, Exploratory Landscape Analysis (ELA), Zero-shot Control, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/](https://en.papernotes.org/ICLR2026/optimization/autoep_llms-driven_automation_of_hyperparameter_evolution_for_metaheuristic_algo/)  
 
 ## TL;DR
 AutoEP inputs "online Exploratory Landscape Analysis (ELA) quantitative metrics" into a multi-LLM reasoning chain, allowing LLMs to dynamically adjust hyperparameters of metaheuristics (e.g., GA, PSO, ACO) generation by generation under **zero-training** conditions. By "grounding" reasoning in data to suppress hallucinations, an open-source 30B model can match the tuning performance of GPT-4.

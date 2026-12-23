@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 1f6764ddb7d9953b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/) for clean math rendering, diagrams, and cross-venue search.
+
 # Industrializing Prediction-Powered Inference: The GLIDE Library for Reliable GenAI and Agentic Systems Evaluation
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: 1f6764ddb7d9953b
 **Code**: https://github.com/EmertonData/glide  
 **Area**: LLM Evaluation / Statistical Inference / Agentic Systems  
 **Keywords**: Prediction-Powered Inference, LLM-as-Judge, Stratified Sampling, Active Sampling, Effective Sample Size  
+**Web**: [https://en.papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/](https://en.papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/)  
 
 ## TL;DR
 GLIDE unifies the latest estimators (PPI++, Stratified PPI, PTD, ASI) and samplers (uniform, stratified, active, cost-optimal) from the PPI (prediction-powered inference) family into a scipy-style mean estimation library. It specifically addresses the hybrid evaluation challenge of "expensive human annotation + cheap but biased LLM-as-judge," accompanied by Monte Carlo validation and a decision tree to enable industrialized, reliable assessment of GenAI and Agentic systems.

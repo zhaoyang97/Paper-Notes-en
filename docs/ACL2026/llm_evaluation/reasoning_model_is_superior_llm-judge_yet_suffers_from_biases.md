@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93607bed71b419d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Model Is Superior LLM-Judge, Yet Suffers from Biases
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.03630](https://arxiv.org/abs/2601.03630)  
 **Code**: https://github.com/HuihuiChyan/LRM-Judge  
 **Area**: LLM Security / LLM Evaluation / LLM-as-a-Judge  
-**Keywords**: Reasoning Model Judgment, Evaluation Biases, PlanJudge, RewardBench, BiasBench
+**Keywords**: Reasoning Model Judgment, Evaluation Biases, PlanJudge, RewardBench, BiasBench  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/](https://en.papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/)  
 
 ## TL;DR
 This paper systematically compares the performance of reasoning models versus standard LLMs as judges. It finds that while reasoning models exhibit superior accuracy, evaluation instruction following, and attack robustness, they remain susceptible to surface-level quality biases. The authors propose PlanJudge, a prompt-only strategy to mitigate these biases.

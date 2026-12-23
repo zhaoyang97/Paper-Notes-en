@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 54b003d1386996ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent4FaceForgery: Multi-Agent LLM Framework for Realistic Face Forgery Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 54b003d1386996ec
 **Code**: https://github.com/laiyingxin2/Agent4FaceForgery  
 **Area**: Agent / Multimodal VLM / AI Safety  
 **Keywords**: Face Forgery Detection, Multi-Agent LLM, Data Synthesis, Deepfake, Social Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/](https://en.papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/)  
 
 ## TL;DR
 A multi-agent system driven by LLMs is used to "act" as both forgers and social network observers, simulating the complete life cycle of face forgery from creation to propagation. It synthesizes training data with text-image consistency annotations, leading to significant performance gains for deepfake detectors in cross-domain and cross-algorithm real-world scenarios (e.g., Celeb-DF AUC improved from the 70% range to 87.1%).

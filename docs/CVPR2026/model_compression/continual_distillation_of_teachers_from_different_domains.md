@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44ce5fa2a609b4c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Distillation of Teachers from Different Domains
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.04059](https://arxiv.org/abs/2605.04059)  
 **Code**: https://github.com/Nicolas1203/continual_distillation (Available)  
 **Area**: Model Compression / Knowledge Distillation / Continual Learning  
-**Keywords**: Continual Distillation, Knowledge Distillation, External Data, Unseen Knowledge Forgetting, Foundation Models
+**Keywords**: Continual Distillation, Knowledge Distillation, External Data, Unseen Knowledge Forgetting, Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/](https://en.papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/)  
 
 ## TL;DR
 The paper proposes a new paradigm called "Continual Distillation (CD)" — where a student sequentially distills from **a stream of teachers who arrive one after another, belong to different domains, and are mutually invisible**. It identifies that distilling with "external data" (unseen by teachers) can transfer unseen domain knowledge (UKT), but sequential progression leads to the forgetting of this knowledge (UKF). Consequently, the authors propose SE2D (restricting self-distillation to external data) to alleviate forgetting and improve cross-domain average accuracy across multiple benchmarks.

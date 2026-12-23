@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3488449b61670ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-grained Image Aesthetic Assessment: Learning Discriminative Scores from Relative Ranks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.03907](https://arxiv.org/abs/2603.03907)  
 **Code**: [Project Page](https://yzc-ippl.github.io/FG-IAA/)  
 **Area**: AIGC Detection  
-**Keywords**: Fine-grained aesthetics, Relative ranking, Difference-preserving tokenization, Rank regression, FGAesthetics
+**Keywords**: Fine-grained aesthetics, Relative ranking, Difference-preserving tokenization, Rank regression, FGAesthetics  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela/](https://en.papernotes.org/CVPR2026/aigc_detection/fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela/)  
 
 ## TL;DR
 

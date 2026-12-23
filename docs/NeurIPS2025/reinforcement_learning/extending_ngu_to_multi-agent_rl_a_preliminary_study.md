@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cae09daa5cf4a852
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/extending_ngu_to_multi-agent_rl_a_preliminary_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/extending_ngu_to_multi-agent_rl_a_preliminary_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending NGU to Multi-Agent RL: A Preliminary Study
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2512.01321](https://arxiv.org/abs/2512.01321)  
 **Code**: [GitHub](https://github.com/juan-hernandez/extending-ngu-marl)  
 **Area**: Reinforcement Learning  
-**Keywords**: Never Give Up, Multi-Agent Reinforcement Learning, Intrinsic Motivation, Exploration, Sparse Rewards
+**Keywords**: Never Give Up, Multi-Agent Reinforcement Learning, Intrinsic Motivation, Exploration, Sparse Rewards  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/extending_ngu_to_multi-agent_rl_a_preliminary_study/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/extending_ngu_to_multi-agent_rl_a_preliminary_study/)  
 
 ## TL;DR
 This paper extends the single-agent NGU (Never Give Up) algorithm to multi-agent settings and conducts a systematic ablation across three design dimensions: shared replay buffer, shared novelty signal, and heterogeneous β parameters. The results show that NGU combined with a shared experience replay buffer significantly outperforms a multi-agent DQN baseline on the PettingZoo simple_tag pursuit task.

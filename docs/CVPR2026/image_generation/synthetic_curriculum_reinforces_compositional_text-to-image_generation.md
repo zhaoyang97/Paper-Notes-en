@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 085f6aac22c8ff4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/synthetic_curriculum_reinforces_compositional_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/synthetic_curriculum_reinforces_compositional_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Curriculum Reinforces Compositional Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Synthetic_Curriculum_Reinforces_Compositional_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Text-to-Image Generation / Reinforcement Learning  
-**Keywords**: Compositional Generation, Curriculum Learning, Scene Graphs, MCMC Sampling, GRPO
+**Keywords**: Compositional Generation, Curriculum Learning, Scene Graphs, MCMC Sampling, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/synthetic_curriculum_reinforces_compositional_text-to-image_generation/](https://en.papernotes.org/CVPR2026/image_generation/synthetic_curriculum_reinforces_compositional_text-to-image_generation/)  
 
 ## TL;DR
 CompGen defines "compositional difficulty" through the structural complexity of scene graphs, utilizes adaptive MCMC to sample scene graphs within specified difficulty intervals to construct training prompts, and integrates "easy-to-hard" curriculum weights into the rewards of Group Relative Policy Optimization (GRPO). **Without requiring any ground-truth images**, this approach improves the compositional generation capabilities of diffusion and autoregressive T2I models by an average of 7~12 points.

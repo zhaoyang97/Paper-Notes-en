@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edf8b663b6b1d0cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mocap-2-to-3_multi-view_lifting_for_monocular_motion_recovery_with_2d_pretrainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mocap-2-to-3_multi-view_lifting_for_monocular_motion_recovery_with_2d_pretrainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mocap-2-to-3: Multi-view Lifting for Monocular Motion Recovery with 2D Pretraining
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Mocap-2-to-3_Multi-view_Lifting_for_Monocular_Motion_Recovery_with_2D_Pretraining_CVPR_2026_paper.html)  
 **Code**: https://wangzhumei.github.io/mocap-2-to-3/ (Project Page)  
 **Area**: Human Understanding / Monocular Human Motion Recovery / Diffusion Models  
-**Keywords**: Monocular Motion Capture, Multi-view Lifting, 2D Pretraining, Absolute Pose, Diffusion Models
+**Keywords**: Monocular Motion Capture, Multi-view Lifting, 2D Pretraining, Absolute Pose, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mocap-2-to-3_multi-view_lifting_for_monocular_motion_recovery_with_2d_pretrainin/](https://en.papernotes.org/CVPR2026/human_understanding/mocap-2-to-3_multi-view_lifting_for_monocular_motion_recovery_with_2d_pretrainin/)  
 
 ## TL;DR
 Mocap-2-to-3 reformulates "recovering 3D motion from monocular 2D poses" as a multi-view synthesis problem: a single-view motion diffusion model is first pretrained on massive 2D data, followed by multi-view fine-tuning on limited 3D data. Combined with decoupled local pose/global displacement representations and ground pointmap constraints, it recovers full-body motion with metric absolute positions from monocular input, outperforming SOTA methods in both camera-space and world-coordinates on RICH/AIST++.

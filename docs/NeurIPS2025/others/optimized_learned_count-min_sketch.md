@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3131c1e5c40ed5e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimized Learned Count-Min Sketch
 
 **Conference**: NeurIPS 2025 (Workshop: ML for Systems)
 **arXiv**: [2512.12252](https://arxiv.org/abs/2512.12252)  
 **Code**: None  
 **Area**: Data Structures / Learning-Augmented Systems
-**Keywords**: Count-Min Sketch, frequency estimation, learned data structures, dynamic programming, KKT conditions
+**Keywords**: Count-Min Sketch, frequency estimation, learned data structures, dynamic programming, KKT conditions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/](https://en.papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/)  
 
 ## TL;DR
 

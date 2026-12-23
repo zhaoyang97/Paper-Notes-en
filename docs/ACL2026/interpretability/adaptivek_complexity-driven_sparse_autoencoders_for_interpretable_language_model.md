@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d4261ba90d63c0f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaptiveK: Complexity-Driven Sparse Autoencoders for Interpretable Language Model Representations
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: d4261ba90d63c0f2
 **Code**: https://github.com/hiyukie/adaptiveK  
 **Area**: Model Interpretability / Sparse Autoencoder  
 **Keywords**: Sparse Autoencoder, Mechanistic Interpretability, Linear Probe, Adaptive Sparsity, Representation Complexity  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/](https://en.papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/)  
 
 ## TL;DR
 AdaptiveK proposes a Sparse Autoencoder driven by input semantic complexity, allowing simple text to activate fewer features and complex text to activate more. Across experiments on eight autoregressive LLMs and additional architectures, it improves reconstruction quality, conceptual decoupling, and training efficiency while reducing the need for repetitive hyperparameter tuning common in fixed TopK approaches.

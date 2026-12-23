@@ -13,13 +13,17 @@ tags:
   - "implicit spatio-temporal features"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coarse-to-Real: Generative Rendering for Populated Dynamic Scenes
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.22301](https://arxiv.org/abs/2601.22301)  
 **Code**: [https://github.com/xxx](https://github.com/xxx)  
 **Area**: Video Generation  
-**Keywords**: generative rendering, populated dynamic scenes, coarse-to-real, domain hedging, implicit spatio-temporal features
+**Keywords**: generative rendering, populated dynamic scenes, coarse-to-real, domain hedging, implicit spatio-temporal features  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/](https://en.papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/)  
 
 ## TL;DR
 C2R introduces a two-stage generative rendering framework that takes lightweight coarse 3D simulations to control scene layout, camera trajectories, and crowd dynamics, transforming highly abstract 3D proxy renders into high-fidelity, temporally consistent real-world urban videos via self-supervised implicit spatio-temporal features and a synthetic-real domain-hedging strategy.

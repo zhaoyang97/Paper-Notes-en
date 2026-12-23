@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 179449afd1d0247a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Note 7: Value-Guided Search - Efficient Chain-of-Thought Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.18428](https://arxiv.org/abs/2504.18428)  
 **Code**: [GitHub](https://github.com/kaiwenw/value-guided-search)  
 **Area**: Other
-**Keywords**: Value model, block-level search, beam search, VGS, inference efficiency
+**Keywords**: Value model, block-level search, beam search, VGS, inference efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/)  
 
 ## TL;DR
 This paper proposes Value-Guided Search (VGS), which employs a token-level value model to guide block-level beam search without requiring predefined "steps." VGS achieves a +14.5% relative accuracy improvement over majority voting on competition mathematics while reducing inference computation by 30%, outperforming existing PRM-based approaches.

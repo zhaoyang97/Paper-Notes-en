@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5734e50194c42caa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # AvatarPointillist: AutoRegressive 4D Gaussian Avatarization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04787](https://arxiv.org/abs/2604.04787)  
 **Code**: [https://kumapowerliu.github.io/AvatarPointillist](https://kumapowerliu.github.io/AvatarPointillist)  
 **Area**: Human Understanding  
-**Keywords**: 4D Avatar, Autoregressive, 3D Gaussian Splatting, Point Cloud Generation, One-shot
+**Keywords**: 4D Avatar, Autoregressive, 3D Gaussian Splatting, Point Cloud Generation, One-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/](https://en.papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/)  
 
 ## TL;DR
 AvatarPointillist proposes an autoregressive (AR) generation framework to construct 4D Gaussian avatars. It utilizes a decoder-only Transformer to generate 3DGS point clouds point-by-point (including binding information) and employs a Gaussian Decoder to predict rendering attributes. This approach breaks the limitations of fixed template topologies and enables adaptive point density adjustments, outperforming baselines like LAM and GAGAvatar on the NeRSemble dataset.

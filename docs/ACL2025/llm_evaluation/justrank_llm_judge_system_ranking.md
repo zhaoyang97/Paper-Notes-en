@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37a2924e93b284ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/justrank_llm_judge_system_ranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/justrank_llm_judge_system_ranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # JuStRank: Benchmarking LLM Judges for System Ranking
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.09569](https://arxiv.org/abs/2412.09569)  
 **Code**: [JuStRank Data](https://github.com/IBM/JuStRank)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM-as-Judge, system ranking, judge benchmark, decisiveness, bias analysis
+**Keywords**: LLM-as-Judge, system ranking, judge benchmark, decisiveness, bias analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/justrank_llm_judge_system_ranking/](https://en.papernotes.org/ACL2025/llm_evaluation/justrank_llm_judge_system_ranking/)  
 
 ## TL;DR
 

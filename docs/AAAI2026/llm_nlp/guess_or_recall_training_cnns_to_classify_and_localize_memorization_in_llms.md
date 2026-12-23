@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d05df0b5bee2b0bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guess or Recall? Training CNNs to Classify and Localize Memorization in LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.02573](https://arxiv.org/abs/2508.02573)  
 **Code**: [https://github.com/orailix/cnn-4-llm-memo](https://github.com/orailix/cnn-4-llm-memo)  
 **Area**: LLM/NLP
-**Keywords**: memorization taxonomy, attention analysis, CNN classifier, LLM privacy, verbatim memorization
+**Keywords**: memorization taxonomy, attention analysis, CNN classifier, LLM privacy, verbatim memorization  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms/](https://en.papernotes.org/AAAI2026/llm_nlp/guess_or_recall_training_cnns_to_classify_and_localize_memorization_in_llms/)  
 
 ## TL;DR
 CNNs trained on LLM attention weights are used to evaluate the alignment between memorization taxonomies and actual attention mechanisms. A new three-class taxonomy (Guess/Recall/Non-Memorized) is proposed, improving the minimum F1 from 64.7% to 89.0%, while localizing that different memorization types rely on low-layer (Guess) and high-layer (Recall) attention, respectively.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c0d40305713f0da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Scale Diffusion Distillation via Score-Regularized Continuous-Time Consistency
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.08431](https://arxiv.org/abs/2510.08431)  
 **Code**: [Project Page](https://research.nvidia.com/labs/dir/rcm)  
 **Area**: Image Generation  
-**Keywords**: Continuous-time Consistency Models, Score Distillation, Large-scale Distillation, JVP, Few-step Generation
+**Keywords**: Continuous-time Consistency Models, Score Distillation, Large-scale Distillation, JVP, Few-step Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/](https://en.papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/)  
 
 ## TL;DR
 The authors propose rCM (score-regularized continuous-time consistency model), which extends continuous-time consistency distillation to 14B parameter text-to-image/video models for the first time. By combining forward divergence (consistency) and backward divergence (score distillation), the method matches the quality of DMD2 while preserving diversity, achieving 15-50× acceleration.

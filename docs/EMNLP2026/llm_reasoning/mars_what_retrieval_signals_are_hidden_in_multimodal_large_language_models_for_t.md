@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 78d97cd7c0aea120
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS: What Retrieval Signals Are Hidden in Multimodal Large Language Models for Text-Video Retrieval?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1347/)  
 **Code**: [https://github.com/sejong-rcv/MARS](https://github.com/sejong-rcv/MARS)  
 **Area**: LLM Reasoning  
-**Keywords**: Text-Video Retrieval, Multimodal Large Language Models, Multi-Layer Fusion, Adaptive Representation Slots, Hard-Negative Specialization
+**Keywords**: Text-Video Retrieval, Multimodal Large Language Models, Multi-Layer Fusion, Adaptive Representation Slots, Hard-Negative Specialization  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/](https://en.papernotes.org/EMNLP2026/llm_reasoning/mars_what_retrieval_signals_are_hidden_in_multimodal_large_language_models_for_t/)  
 
 ## TL;DR
 

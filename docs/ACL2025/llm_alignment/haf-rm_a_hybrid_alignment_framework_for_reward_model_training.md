@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c29cace0bf16ac9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/haf-rm_a_hybrid_alignment_framework_for_reward_model_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/haf-rm_a_hybrid_alignment_framework_for_reward_model_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAF-RM: A Hybrid Alignment Framework for Reward Model Training
 
 **Conference**: ACL 2025  
@@ -25,6 +28,7 @@ content_hash: c29cace0bf16ac9c
 **Institutions**: Fudan University, Eastern Institute of Technology (Ningbo), University of Southern California  
 **Area**: LLM Alignment / Reward Model  
 **Keywords**: Reward Model Training, Hybrid Alignment Framework, Policy Loss Regularization, DPO, RLHF, Bradley-Terry Model  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/haf-rm_a_hybrid_alignment_framework_for_reward_model_training/](https://en.papernotes.org/ACL2025/llm_alignment/haf-rm_a_hybrid_alignment_framework_for_reward_model_training/)  
 
 ## TL;DR
 

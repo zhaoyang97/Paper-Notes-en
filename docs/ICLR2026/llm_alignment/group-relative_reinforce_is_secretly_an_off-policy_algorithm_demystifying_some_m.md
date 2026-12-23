@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8edc9d25c96b7fac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/group-relative_reinforce_is_secretly_an_off-policy_algorithm_demystifying_some_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/group-relative_reinforce_is_secretly_an_off-policy_algorithm_demystifying_some_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group-Relative REINFORCE Is Secretly an Off-Policy Algorithm: Demystifying Some Myths About GRPO and Its Friends
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24203](https://arxiv.org/abs/2509.24203)  
 **Code**: [Trinity-RFT](https://github.com/agentscope-ai/Trinity-RFT/tree/main/examples/rec_gsm8k)  
 **Area**: LLM Alignment / RL  
-**Keywords**: GRPO, off-policy RL, importance sampling, clipping, REINFORCE, Policy Optimization
+**Keywords**: GRPO, off-policy RL, importance sampling, clipping, REINFORCE, Policy Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/group-relative_reinforce_is_secretly_an_off-policy_algorithm_demystifying_some_m/](https://en.papernotes.org/ICLR2026/llm_alignment/group-relative_reinforce_is_secretly_an_off-policy_algorithm_demystifying_some_m/)  
 
 ## TL;DR
 

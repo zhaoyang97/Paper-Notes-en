@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a805676a26b11b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/sting-bee_towards_vision-language_model_for_real-world_x-ray_baggage_security_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/sting-bee_towards_vision-language_model_for_real-world_x-ray_baggage_security_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02823](https://arxiv.org/abs/2504.02823)  
 **Code**: [https://divs1159.github.io/STING-BEE/](https://divs1159.github.io/STING-BEE/)  
 **Area**: Multimodal VLM  
-**Keywords**: X-ray security inspection, domain-specific VLM, multimodal dataset, threat detection, visual grounding
+**Keywords**: X-ray security inspection, domain-specific VLM, multimodal dataset, threat detection, visual grounding  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/sting-bee_towards_vision-language_model_for_real-world_x-ray_baggage_security_in/](https://en.papernotes.org/CVPR2025/multimodal_vlm/sting-bee_towards_vision-language_model_for_real-world_x-ray_baggage_security_in/)  
 
 ## TL;DR
 

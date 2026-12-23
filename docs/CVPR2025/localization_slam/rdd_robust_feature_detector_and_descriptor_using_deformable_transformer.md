@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17a070842b1eb4fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # RDD: Robust Feature Detector and Descriptor Using Deformable Transformer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.08013](https://arxiv.org/abs/2505.08013)  
 **Code**: [https://xtcpete.github.io/rdd/](https://xtcpete.github.io/rdd/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Feature Detection and Description, Deformable Transformer, Sparse Matching, Semi-Dense Matching, Cross-View Matching
+**Keywords**: Feature Detection and Description, Deformable Transformer, Sparse Matching, Semi-Dense Matching, Cross-View Matching  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/](https://en.papernotes.org/CVPR2025/localization_slam/rdd_robust_feature_detector_and_descriptor_using_deformable_transformer/)  
 
 ## TL;DR
 

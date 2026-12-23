@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: df4369cb2211fa42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepWeightFlow: Re-Basined Flow Matching for Generating Neural Network Weights
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fOwsr1VTi8](https://openreview.net/forum?id=fOwsr1VTi8)  
 **Code**: https://github.com/NNeuralDynamics/DeepWeightFlow  
 **Area**: Weight Generation / Hypernetworks / Generative Models  
-**Keywords**: Flow Matching, Neural Network Weight Generation, Permutation Symmetry, Git Re-Basin, Hypernetworks
+**Keywords**: Flow Matching, Neural Network Weight Generation, Permutation Symmetry, Git Re-Basin, Hypernetworks  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/](https://en.papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/)  
 
 ## TL;DR
 DeepWeightFlow utilizes a simple MLP-based flow matching model to directly learn a velocity field in the "weight space," mapping Gaussian noise to trained full network weights in a single pass. It first normalizes the training set networks using Git Re-Basin or TransFusion (eliminating permutation symmetries) and employs PCA to compress dimensions to a trainable scale. This allows the generation of hundreds of high-precision, ready-to-use networks (covering MLP, ResNet, ViT, and BERT, up to O(100M) parameters) within minutes without fine-tuning, significantly faster than diffusion-based approaches.

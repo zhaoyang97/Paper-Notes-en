@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b96c20730035d09e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.12139](https://arxiv.org/abs/2404.12139)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Viewpoint Invariance, CLIP, Parameter-Efficient Fine-Tuning, Multi-View Dataset, Contrastive Learning
+**Keywords**: Viewpoint Invariance, CLIP, Parameter-Efficient Fine-Tuning, Multi-View Dataset, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/](https://en.papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)  
 
 ## TL;DR
 

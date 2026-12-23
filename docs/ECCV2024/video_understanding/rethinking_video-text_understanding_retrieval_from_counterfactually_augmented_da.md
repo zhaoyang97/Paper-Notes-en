@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14bc1de9aef70098
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Video-Text Understanding: Retrieval from Counterfactually Augmented Data
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13094](https://arxiv.org/abs/2407.13094)  
 **Code**: Yes (Project Page)  
 **Area**: Video Understanding / Vision-Language  
-**Keywords**: video-text understanding, counterfactual augmentation, action semantics, contrastive learning, LLM-teacher
+**Keywords**: video-text understanding, counterfactual augmentation, action semantics, contrastive learning, LLM-teacher  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/](https://en.papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/)  
 
 ## TL;DR
 Proposal of the Retrieval from Counterfactually Augmented Data (RCAD) task and the Feint6K dataset, revealing that SOTA video-text models lag far behind humans in action semantic understanding (InternVideo 58.2% vs. Human 95.2%), and introduction of the LLM-teacher method to improve action embedding learning via LLM knowledge distillation.

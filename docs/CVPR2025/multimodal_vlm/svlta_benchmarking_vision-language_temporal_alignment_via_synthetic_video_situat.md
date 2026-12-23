@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e66d228d313fa79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/svlta_benchmarking_vision-language_temporal_alignment_via_synthetic_video_situat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/svlta_benchmarking_vision-language_temporal_alignment_via_synthetic_video_situat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVLTA: Benchmarking Vision-Language Temporal Alignment via Synthetic Video Situation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05925](https://arxiv.org/abs/2504.05925)  
 **Code**: [https://svlta-ai.github.io/SVLTA](https://svlta-ai.github.io/SVLTA)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Temporal Alignment, Synthetic Video, Temporal Bias, Benchmarking, Video Large Multimodal Models
+**Keywords**: Vision-Language Temporal Alignment, Synthetic Video, Temporal Bias, Benchmarking, Video Large Multimodal Models  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/svlta_benchmarking_vision-language_temporal_alignment_via_synthetic_video_situat/](https://en.papernotes.org/CVPR2025/multimodal_vlm/svlta_benchmarking_vision-language_temporal_alignment_via_synthetic_video_situat/)  
 
 ## TL;DR
 

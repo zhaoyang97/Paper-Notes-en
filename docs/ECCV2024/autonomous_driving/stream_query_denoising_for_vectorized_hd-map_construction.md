@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 703b06faf1c54023
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stream Query Denoising for Vectorized HD-Map Construction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.09112](https://arxiv.org/abs/2401.09112)  
 **Code**: The paper mentions code will be available soon  
 **Area**: Image Restoration  
-**Keywords**: HD map construction, Temporal modeling, Query denoising, Streaming inference, Vectorized map
+**Keywords**: HD map construction, Temporal modeling, Query denoising, Streaming inference, Vectorized map  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/](https://en.papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/)  
 
 ## TL;DR
 

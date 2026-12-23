@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73ec813ac9faa45d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Diffusion Models into Conditional GANs
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.05967](https://arxiv.org/abs/2405.05967)  
 **Code**: Yes (provided on project page)  
 **Area**: Diffusion Models / Image Generation / Knowledge Distillation  
-**Keywords**: Diffusion Distillation, Conditional GAN, Perceptual Loss, Latent Space, Single-Step Generation
+**Keywords**: Diffusion Distillation, Conditional GAN, Perceptual Loss, Latent Space, Single-Step Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/](https://en.papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/)  
 
 ## TL;DR
 

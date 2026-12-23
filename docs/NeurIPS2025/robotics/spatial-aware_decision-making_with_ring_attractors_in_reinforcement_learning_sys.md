@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7531536b0e84c430
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial-Aware Decision-Making with Ring Attractors in Reinforcement Learning Systems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.03119](https://arxiv.org/abs/2410.03119)  
 **Code**: [https://github.com/marcosaura/RA_RL](https://github.com/marcosaura/RA_RL)  
 **Area**: Reinforcement Learning
-**Keywords**: Ring Attractors, Biologically Inspired RL, Spatial Awareness, Action Space Encoding, Uncertainty Quantification
+**Keywords**: Ring Attractors, Biologically Inspired RL, Spatial Awareness, Action Space Encoding, Uncertainty Quantification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/](https://en.papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/)  
 
 ## TL;DR
 This paper integrates ring attractor models from neuroscience into action selection in deep reinforcement learning (DRL). By mapping actions to spatial positions on a ring and injecting Gaussian signals encoding Q-values and uncertainty, the proposed approach achieves a 53% improvement over baseline on Atari 100K.

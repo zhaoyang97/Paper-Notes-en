@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b1c7cd6b378ee0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/planargs_high-fidelity_indoor_3d_gaussian_splatting_guided_by_vision-language_pl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/planargs_high-fidelity_indoor_3d_gaussian_splatting_guided_by_vision-language_pl/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlanarGS: High-Fidelity Indoor 3D Gaussian Splatting Guided by Vision-Language Planar Priors
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23930](https://arxiv.org/abs/2510.23930)  
 **Code**: [Project Page](https://planargs.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Indoor Reconstruction, Planar Priors, Vision-Language Models, DUSt3R
+**Keywords**: 3D Gaussian Splatting, Indoor Reconstruction, Planar Priors, Vision-Language Models, DUSt3R  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/planargs_high-fidelity_indoor_3d_gaussian_splatting_guided_by_vision-language_pl/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/planargs_high-fidelity_indoor_3d_gaussian_splatting_guided_by_vision-language_pl/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 085c3ac296965432
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # When would Vision-Proprioception Policies Fail in Robotic Manipulation?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.12032](https://arxiv.org/abs/2602.12032)  
 **Code**: [Project Page](https://gewu-lab.github.io/GAP/)  
 **Area**: Robotics  
-**Keywords**: Vision-proprioception policies, modality temporality, gradient adjustment, motion-transition phases, robotic manipulation
+**Keywords**: Vision-proprioception policies, modality temporality, gradient adjustment, motion-transition phases, robotic manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/](https://en.papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/)  
 
 ## TL;DR
 This paper reveals why vision-proprioception manipulation policies fail during motion-transition phases—proprioception signals dominate optimization and suppress vision learning. It proposes the Gradient Adjustment with Phase-guidance (GAP) algorithm, which adaptively reduces proprioception gradients to restore vision modality learning, significantly enhancing policy generalization in both simulated and real-world environments.

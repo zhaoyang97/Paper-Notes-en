@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b454658fcf72b25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/) for clean math rendering, diagrams, and cross-venue search.
+
 # CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds
 
 **Conference**: AAAI 2026 (Neuro for AI & AI for Neuro Workshop, PMLR)
 **arXiv**: [2603.15184](https://arxiv.org/abs/2603.15184)  
 **Code**: N/A  
 **Area**: LLM Safety
-**Keywords**: Spiking Neural Networks, Continual Learning, Dynamic Thresholds, Class-Incremental Learning, Vision Transformer
+**Keywords**: Spiking Neural Networks, Continual Learning, Dynamic Thresholds, Class-Incremental Learning, Vision Transformer  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/](https://en.papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/)  
 
 ## TL;DR
 

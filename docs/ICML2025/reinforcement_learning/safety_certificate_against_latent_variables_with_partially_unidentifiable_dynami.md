@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 44b5bae54c0afa90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/safety_certificate_against_latent_variables_with_partially_unidentifiable_dynami/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/safety_certificate_against_latent_variables_with_partially_unidentifiable_dynami/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety Certificate against Latent Variables with Partially Unidentifiable Dynamics
 
 **Conference**: ICML2025  
 **arXiv**: [2506.17927](https://arxiv.org/abs/2506.17927)  
 **Code**: None  
 **Area**: Safe RL / Safe Control  
-**Keywords**: Safety Certificate, Latent Variables, Partially Unidentifiable Dynamics, Causal Reinforcement Learning, Control Barrier Functions, Distribution Shift, Front-door Adjustment
+**Keywords**: Safety Certificate, Latent Variables, Partially Unidentifiable Dynamics, Causal Reinforcement Learning, Control Barrier Functions, Distribution Shift, Front-door Adjustment  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/safety_certificate_against_latent_variables_with_partially_unidentifiable_dynami/](https://en.papernotes.org/ICML2025/reinforcement_learning/safety_certificate_against_latent_variables_with_partially_unidentifiable_dynami/)  
 
 ## TL;DR
 

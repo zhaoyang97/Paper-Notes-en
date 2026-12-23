@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31a279d6a58857b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leave My Images Alone: Preventing Multi-Modal Large Language Models from Analyzing Unauthorized Images
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.09024](https://arxiv.org/abs/2604.09024)  
 **Code**: None  
 **Area**: AI Safety / Multi-modal Privacy Protection  
-**Keywords**: Visual Prompt Injection, Image Privacy Protection, Multi-modal Large Language Models, Adversarial Perturbation, Refusal Response
+**Keywords**: Visual Prompt Injection, Image Privacy Protection, Multi-modal Large Language Models, Adversarial Perturbation, Refusal Response  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/](https://en.papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/)  
 
 ## TL;DR
 

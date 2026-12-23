@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73afd4c5726dc538
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.14059](https://arxiv.org/abs/2505.14059)  
 **Code**: [https://github.com/ByteDance/Dolphin](https://github.com/ByteDance/Dolphin)  
 **Area**: Document Understanding / OCR  
-**Keywords**: Document Parsing, Layout Analysis, Multimodal VLM, Parallel Decoding, Anchor Prompting
+**Keywords**: Document Parsing, Layout Analysis, Multimodal VLM, Parallel Decoding, Anchor Prompting  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/](https://en.papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/)  
 
 ## TL;DR
 This work proposes Dolphin, a lightweight (322M) document image parsing model that adopts an "analyze-then-parse" two-stage paradigm. It first performs page-level layout analysis to generate an element sequence in reading order, and then utilizes heterogeneous anchor prompting to parse the content of each element in parallel. With only 322M parameters, it outperforms 7B+ models and commercial systems on both page-level and element-level parsing tasks.

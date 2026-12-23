@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01ba41b5c14dc68c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolWeaver: Weaving Collaborative Semantics for Scalable Tool Use in Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21947](https://arxiv.org/abs/2601.21947)  
 **Code**: Yes  
 **Area**: LLM Agent  
-**Keywords**: Tool Use, Vector Quantization, Collaborative Semantics, Vocabulary Expansion, Generative Tool Retrieval
+**Keywords**: Tool Use, Vector Quantization, Collaborative Semantics, Vocabulary Expansion, Generative Tool Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/](https://en.papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/)  
 
 ## TL;DR
 ToolWeaver is proposed to represent each tool as a hierarchical discrete code sequence rather than a single token through collaboration-aware vector quantization. This achieves logarithmic vocabulary expansion (covering 47,000+ tools with only ~512 new tokens), comprehensively outperforming the ToolGen baseline on ToolBench while reducing language model perplexity degradation from 16.5x to 4x.

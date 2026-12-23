@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d0f4687bdb1cc8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/) for clean math rendering, diagrams, and cross-venue search.
+
 # KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.19316](https://arxiv.org/abs/2510.19316)  
 **Code**: Underspecified (paper mentions "public upon acceptance")  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Injection, Multimodal Large Language Models, Catastrophic Forgetting, Null Space Projection, Data Augmentation
+**Keywords**: Knowledge Injection, Multimodal Large Language Models, Catastrophic Forgetting, Null Space Projection, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/](https://en.papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/)  
 
 ## TL;DR
 KORE injects new knowledge into LMMs through two-stage "knowledge-oriented controls": automatically expanding single facts into structured multi-turn conversations and instruction tasks (to enhance generalization), while initializing LoRA adapters using the null space of the covariance matrix of prior knowledge (to minimize interference with existing capabilities). It achieves both strong adaptation and strong retention on LLaVA-v1.5 / Qwen2.5-VL.

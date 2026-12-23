@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 72ea310a0c8a4a9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/manipulating_feature_visualizations_with_gradient_slingshots/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/manipulating_feature_visualizations_with_gradient_slingshots/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manipulating Feature Visualizations with Gradient Slingshots
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2401.06122](https://arxiv.org/abs/2401.06122)  
 **Code**: [GitHub](https://github.com/dilyabareeva/grad-slingshot)  
 **Area**: Explainable AI / Adversarial Attacks
-**Keywords**: Feature Visualization, Gradient Slingshot, Activation Maximization, XAI Security, Adversarial Fine-tuning
+**Keywords**: Feature Visualization, Gradient Slingshot, Activation Maximization, XAI Security, Adversarial Fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/manipulating_feature_visualizations_with_gradient_slingshots/](https://en.papernotes.org/NeurIPS2025/others/manipulating_feature_visualizations_with_gradient_slingshots/)  
 
 ## TL;DR
 

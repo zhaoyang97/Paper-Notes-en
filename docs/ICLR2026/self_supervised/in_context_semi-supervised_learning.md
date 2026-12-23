@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f54c77ce475aa81f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # In Context Semi-Supervised Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: f54c77ce475aa81f
 **Code**: https://github.com/Jason-fan20/ICL_Semi  
 **Area**: Semi-Supervised Learning / In-Context Learning / Representation Learning  
 **Keywords**: Semi-supervised learning, in-context learning, Transformer, Laplacian Eigenmaps, spectral representation learning  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/](https://en.papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/)  
 
 ## TL;DR
 This paper introduces the In-Context Semi-Supervised Learning (IC-SSL) problem and constructs a two-stage Transformer. It first learns geometric spectral representations from a large number of unlabeled samples within the same context, then executes categorical ICL with a few labels during forward propagation, significantly improving classification accuracy and cross-geometric generalization in low-label scenarios.

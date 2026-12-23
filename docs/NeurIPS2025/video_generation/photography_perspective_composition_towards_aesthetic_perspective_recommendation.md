@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7d2bb8b5feb599d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Photography Perspective Composition: Towards Aesthetic Perspective Recommendation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20655](https://arxiv.org/abs/2505.20655)  
 **Code**: [Project Page](https://vivocameraresearch.github.io/ppc)  
 **Area**: Video Generation
-**Keywords**: Photography Composition, Perspective Transformation, Video Generation, Aesthetic Assessment, RLHF
+**Keywords**: Photography Composition, Perspective Transformation, Video Generation, Aesthetic Assessment, RLHF  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/](https://en.papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/)  
 
 ## TL;DR
 

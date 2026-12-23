@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e008f4b8005ad067
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scenes as Tokens: Multi-Scale Normal Distributions Transform Tokenizer for General 3D Vision-Language Understanding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e008f4b8005ad067
 **Code**: https://github.com/snldmt/NDTokenizer3D  
 **Area**: Multimodal VLM  
 **Keywords**: 3D VLM, Scene Tokenizer, Normal Distributions Transform, Multi-Scale, Referring Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/](https://en.papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/)  
 
 ## TL;DR
 NDTokenizer3D introduces a three-stage scene tokenizer based on the multi-scale Normal Distributions Transform (NDT) to compress high-resolution point clouds into information-rich "scene tokens" for LLMs. By repurposing a single decoder (MSDec) as both a user interaction interface and a segmentation mask decoder, this unified model simultaneously handles 3D referring segmentation, visual question answering, and dense captioning, achieving state-of-the-art performance among generalist 3D VLMs in segmentation, QA, and hallucination resistance.

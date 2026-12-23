@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abf4f2cc9a419e9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prefill-Time Intervention for Mitigating Hallucination in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.25642](https://arxiv.org/abs/2604.25642)  
 **Code**: https://github.com/huaiyi66/PTI  
 **Area**: Multimodal VLM / Hallucination Mitigation  
-**Keywords**: LVLM Hallucination, KV cache, steering vector, prefill intervention, modality decoupling
+**Keywords**: LVLM Hallucination, KV cache, steering vector, prefill intervention, modality decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/](https://en.papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/)  
 
 ## TL;DR
 PTI shifts steering intervention to mitigate LVLM hallucinations from the "token-by-token decoding phase" forward to the "one-time prefill phase." By applying modality-aware and key/value-decoupled steering vectors to the initial KV cache, it corrects hallucination-prone representations at the source. It outperforms existing decoding-time methods across three LVLMs and five benchmarks and is compatible with them as a plug-and-play enhancement.

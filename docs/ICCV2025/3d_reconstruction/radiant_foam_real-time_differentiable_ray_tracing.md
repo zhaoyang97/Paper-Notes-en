@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55e09aab1e16bfde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/radiant_foam_real-time_differentiable_ray_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/radiant_foam_real-time_differentiable_ray_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radiant Foam: Real-Time Differentiable Ray Tracing
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.01157](https://arxiv.org/abs/2502.01157)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Differentiable Rendering, Ray Tracing, Voxel Grid, Scene Representation, Real-Time Rendering
+**Keywords**: Differentiable Rendering, Ray Tracing, Voxel Grid, Scene Representation, Real-Time Rendering  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/radiant_foam_real-time_differentiable_ray_tracing/](https://en.papernotes.org/ICCV2025/3d_reconstruction/radiant_foam_real-time_differentiable_ray_tracing/)  
 
 ## TL;DR
 

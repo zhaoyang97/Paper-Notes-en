@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b43cc40ad88419d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Density-Guided Robust Counterfactual Explanations on Tabular Data under Model Multiplicity
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30901](https://arxiv.org/abs/2605.30901)  
 **Code**: https://github.com/G-AILab/DensityFlow (Available)  
 **Area**: Explainability / XAI / Counterfactual Explanations / Tabular Data  
-**Keywords**: Counterfactual Explanations, Model Multiplicity, Neural ODE, Noise Contrastive Estimation, Density Guidance
+**Keywords**: Counterfactual Explanations, Model Multiplicity, Neural ODE, Noise Contrastive Estimation, Density Guidance  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/](https://en.papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/)  
 
 ## TL;DR
 DensityFlow reformulates "generating Robust Counterfactual Explanations (RCE) under model multiplicity" as an optimal transport problem with density constraints. It uses Noise Contrastive Estimation (NCE) to train a (K+1)-way discriminator that simultaneously learns classification and class-conditional density. It then employs a Neural ODE to transport query samples along density gradients to the high-density manifold of the target class. In black-box scenarios, it aligns the surrogate only via local distillation on generated trajectories, achieving higher cross-model validity with significantly fewer queries than ensemble baselines.

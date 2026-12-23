@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4a89fff05b78830a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenSplat: Bridging the Generalization Gap in 3DGS Language Comprehension
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4a89fff05b78830a
 **Code**: https://github.com/fawnliu/GenSplat (Open source committed by authors, not yet released at the time of submission)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3D Gaussian Splatting, Language Comprehension, Referring Segmentation, MLLM Reasoning, Cross-scene Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/](https://en.papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/)  
 
 ## TL;DR
 GenSplat decomposes language comprehension in 3DGS scenes into a progressive curriculum of "semantics → instance → free-form text". By utilizing a `<SEG>` token inferred from an MLLM to query 3D Gaussian features in conjunction with a geometry-aware keyframe selector, the model achieves SOTA performance across scenes and tasks (referring segmentation / VQA / open-vocabulary) without requiring per-scene optimization during inference.

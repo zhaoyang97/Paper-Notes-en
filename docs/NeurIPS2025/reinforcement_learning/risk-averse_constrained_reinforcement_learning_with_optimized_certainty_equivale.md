@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b097b3cdc07ee279
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_constrained_reinforcement_learning_with_optimized_certainty_equivale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_constrained_reinforcement_learning_with_optimized_certainty_equivale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk-Averse Constrained Reinforcement Learning with Optimized Certainty Equivalents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20199](https://arxiv.org/abs/2510.20199)  
 **Code**: [Available](https://github.com/baturaysaglam/risk-averse-constrained-RL)  
 **Area**: Reinforcement Learning / Risk Aversion
-**Keywords**: Constrained Reinforcement Learning, Risk Aversion, Optimized Certainty Equivalent (OCE), CVaR, Partial Lagrangian Relaxation
+**Keywords**: Constrained Reinforcement Learning, Risk Aversion, Optimized Certainty Equivalent (OCE), CVaR, Partial Lagrangian Relaxation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_constrained_reinforcement_learning_with_optimized_certainty_equivale/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_constrained_reinforcement_learning_with_optimized_certainty_equivale/)  
 
 ## TL;DR
 

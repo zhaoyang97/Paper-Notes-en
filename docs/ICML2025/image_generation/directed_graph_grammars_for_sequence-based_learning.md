@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2fea921323cfdcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/directed_graph_grammars_for_sequence-based_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/directed_graph_grammars_for_sequence-based_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Directed Graph Grammars for Sequence-based Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22949](https://arxiv.org/abs/2505.22949)  
 **Code**: [https://github.com/shiningsunnyday/induction](https://github.com/shiningsunnyday/induction)  
 **Area**: Graph Generation / Graph Representation Learning / Structure Search  
-**Keywords**: Directed Acyclic Graphs, Graph Grammars, Serialized Representation, Minimum Description Length, Bayesian Optimization
+**Keywords**: Directed Acyclic Graphs, Graph Grammars, Serialized Representation, Minimum Description Length, Bayesian Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/directed_graph_grammars_for_sequence-based_learning/](https://en.papernotes.org/ICML2025/image_generation/directed_graph_grammars_for_sequence-based_learning/)  
 
 ## TL;DR
 

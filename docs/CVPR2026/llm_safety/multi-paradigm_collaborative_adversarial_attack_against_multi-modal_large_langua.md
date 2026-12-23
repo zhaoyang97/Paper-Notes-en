@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0de2b0f9edcbe88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/multi-paradigm_collaborative_adversarial_attack_against_multi-modal_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/multi-paradigm_collaborative_adversarial_attack_against_multi-modal_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Paradigm Collaborative Adversarial Attack Against Multi-Modal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04846](https://arxiv.org/abs/2603.04846)  
 **Code**: [LiYuanBoJNU/MPCAttack](https://github.com/LiYuanBoJNU/MPCAttack)  
 **Area**: Safety  
-**Keywords**: adversarial attack, MLLM, Transferability, Multi-Paradigm, Collaborative Optimization
+**Keywords**: adversarial attack, MLLM, Transferability, Multi-Paradigm, Collaborative Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/multi-paradigm_collaborative_adversarial_attack_against_multi-modal_large_langua/](https://en.papernotes.org/CVPR2026/llm_safety/multi-paradigm_collaborative_adversarial_attack_against_multi-modal_large_langua/)  
 
 ## TL;DR
 

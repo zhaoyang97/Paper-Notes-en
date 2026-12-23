@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05dcf28cc6bc303d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZPressor: Bottleneck-Aware Compression for Scalable Feed-Forward 3DGS
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23734](https://arxiv.org/abs/2505.23734)  
 **Code**: [Project Page](https://lhmd.top/zpressor)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Feed-Forward 3DGS, Information Bottleneck, Multi-View Compression, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Feed-Forward 3DGS, Information Bottleneck, Multi-View Compression, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/)  
 
 ## TL;DR
 Grounded in the Information Bottleneck (IB) principle, this paper analyzes the capacity bottleneck of feed-forward 3DGS and proposes ZPressor, a lightweight, architecture-agnostic module that compresses multi-view inputs into a compact anchor-view representation, enabling existing models to scale to 100+ input views (480P, 80GB GPU) with consistent performance gains on DL3DV-10K and RealEstate10K.

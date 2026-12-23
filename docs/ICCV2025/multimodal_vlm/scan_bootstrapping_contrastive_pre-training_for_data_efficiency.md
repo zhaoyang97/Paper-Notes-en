@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 97bb4c653f5c6a45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCAN: Bootstrapping Contrastive Pre-training for Data Efficiency
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 97bb4c653f5c6a45
 - **Code**: [https://github.com/guoyang9/SCAN](https://github.com/guoyang9/SCAN)
 - **Area**: Multimodal VLM
 - **Keywords**: Contrastive Pre-training, Data Efficiency, Dataset Pruning, Dynamic Sparse Training, CLIP, MoCo
+- **Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/](https://en.papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/)
 
 ## TL;DR
 

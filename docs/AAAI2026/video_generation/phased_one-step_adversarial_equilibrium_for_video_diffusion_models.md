@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f91fcdd30d58f08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/phased_one-step_adversarial_equilibrium_for_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/phased_one-step_adversarial_equilibrium_for_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phased One-Step Adversarial Equilibrium for Video Diffusion Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.21019](https://arxiv.org/abs/2508.21019)  
 **Code**: [https://v-pae.github.io/](https://v-pae.github.io/)  
 **Area**: Diffusion Models / Video Generation
-**Keywords**: Video diffusion distillation, one-step generation, adversarial training, image-to-video, sampling acceleration
+**Keywords**: Video diffusion distillation, one-step generation, adversarial training, image-to-video, sampling acceleration  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/phased_one-step_adversarial_equilibrium_for_video_diffusion_models/](https://en.papernotes.org/AAAI2026/video_generation/phased_one-step_adversarial_equilibrium_for_video_diffusion_models/)  
 
 ## TL;DR
 

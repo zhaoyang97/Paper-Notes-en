@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b45c4f1f82d49c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # A3: Towards Advertising Aesthetic Assessment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24037](https://arxiv.org/abs/2603.24037)  
 **Code**: [https://github.com/euleryuan/A3-Align](https://github.com/euleryuan/A3-Align)  
 **Area**: Multimodal VLM  
-**Keywords**: Advertising Aesthetic Assessment, Multimodal Large Language Models, AIDA Model, Chain-of-Thought, GRPO
+**Keywords**: Advertising Aesthetic Assessment, Multimodal Large Language Models, AIDA Model, Chain-of-Thought, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/)  
 
 ## TL;DR
 The authors propose the A3 framework, which includes a theory-driven three-stage advertising aesthetic assessment paradigm A3-Law (Perceptive Attention → Formal Interest → Desire Impact), a dataset of 120,000 annotated samples (A3-Dataset), a model aligned via SFT and GRPO (A3-Align), and an evaluation benchmark (A3-Bench). It outperforms existing MLLMs in automated advertising aesthetic assessment.

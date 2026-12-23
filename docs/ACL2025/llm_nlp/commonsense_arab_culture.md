@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e7d8d99d82480c36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/commonsense_arab_culture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/commonsense_arab_culture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Commonsense Reasoning in Arab Culture
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: e7d8d99d82480c36
 **Code**: None  
 **Area**: Other / Cultural Commonsense Reasoning  
 **Keywords**: Arabic Culture, Commonsense Reasoning, LLM Evaluation, Multilingual, Cultural Benchmark, ArabCulture  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/commonsense_arab_culture/](https://en.papernotes.org/ACL2025/llm_nlp/commonsense_arab_culture/)  
 
 ## TL;DR
 

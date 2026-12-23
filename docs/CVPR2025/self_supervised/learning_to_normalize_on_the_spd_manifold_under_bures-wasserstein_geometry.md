@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54209ba4bad48109
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Normalize on the SPD Manifold under Bures-Wasserstein Geometry
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00660](https://arxiv.org/abs/2504.00660)  
 **Code**: [https://github.com/jjscc/GBWBN](https://github.com/jjscc/GBWBN)  
 **Area**: Manifold Learning / SPD Networks  
-**Keywords**: SPD Manifold, Bures-Wasserstein Metric, Riemannian Batch Normalization, Ill-conditioned Matrices, Learnable Geometry
+**Keywords**: SPD Manifold, Bures-Wasserstein Metric, Riemannian Batch Normalization, Ill-conditioned Matrices, Learnable Geometry  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/](https://en.papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/)  
 
 ## TL;DR
 This paper proposes GBWBN, the first batch normalization method for the SPD manifold based on generalized Bures-Wasserstein geometry. By introducing learnable metric parameters and matrix power non-linear transformations to effectively handle ill-conditioned covariance matrices, it achieves SOTA performance on skeleton-based action recognition and EEG classification.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 896678e3869ad849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/radar_benchmarking_language_models_on_imperfect_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/radar_benchmarking_language_models_on_imperfect_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radar: Benchmarking Language Models on Imperfect Tabular Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08249](https://arxiv.org/abs/2506.08249)  
 **Code**: [GitHub](https://github.com/kenqgu/RADAR) / [HuggingFace](https://huggingface.co/datasets/kenqgu/RADAR)  
 **Area**: Other
-**Keywords**: tabular reasoning, data awareness, data artifacts, language model benchmarking, robustness evaluation
+**Keywords**: tabular reasoning, data awareness, data artifacts, language model benchmarking, robustness evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/radar_benchmarking_language_models_on_imperfect_tabular_data/](https://en.papernotes.org/NeurIPS2025/others/radar_benchmarking_language_models_on_imperfect_tabular_data/)  
 
 ## TL;DR
 

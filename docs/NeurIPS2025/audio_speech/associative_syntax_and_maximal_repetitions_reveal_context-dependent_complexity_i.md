@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 842cb9465ca5b3ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/associative_syntax_and_maximal_repetitions_reveal_context-dependent_complexity_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/associative_syntax_and_maximal_repetitions_reveal_context-dependent_complexity_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Associative Syntax and Maximal Repetitions Reveal Context-Dependent Complexity in Fruit Bat Communication
 
 **Conference**: NeurIPS 2025 (Workshop on AI for Non-Human Animal Communication)  
 **arXiv**: [2512.01033](https://arxiv.org/abs/2512.01033)  
 **Code**: [https://github.com/gg4u/decodingNonHumanCommunication](https://github.com/gg4u/decodingNonHumanCommunication)  
 **Area**: Audio & Speech / Animal Communication  
-**Keywords**: animal communication, fruit bat vocalizations, unsupervised clustering, associative syntax, maximal repetitions
+**Keywords**: animal communication, fruit bat vocalizations, unsupervised clustering, associative syntax, maximal repetitions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/associative_syntax_and_maximal_repetitions_reveal_context-dependent_complexity_i/](https://en.papernotes.org/NeurIPS2025/audio_speech/associative_syntax_and_maximal_repetitions_reveal_context-dependent_complexity_i/)  
 
 ## TL;DR
 

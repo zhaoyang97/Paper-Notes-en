@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60d42d527fcd85d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/unik3d_universal_camera_monocular_3d_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/unik3d_universal_camera_monocular_3d_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniK3D: Universal Camera Monocular 3D Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16591](https://arxiv.org/abs/2503.16591)  
 **Code**: [GitHub](https://github.com/lpiccinelli-eth/unik3d)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Universal camera depth estimation, Spherical harmonics representation, Panoramic depth, Fisheye camera, Zero-shot 3D reconstruction
+**Keywords**: Universal camera depth estimation, Spherical harmonics representation, Panoramic depth, Fisheye camera, Zero-shot 3D reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/unik3d_universal_camera_monocular_3d_estimation/](https://en.papernotes.org/CVPR2025/depth_stereo/unik3d_universal_camera_monocular_3d_estimation/)  
 
 ## TL;DR
 

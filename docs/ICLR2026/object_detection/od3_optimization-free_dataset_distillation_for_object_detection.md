@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5c286c5a98f8412b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # OD3: Optimization-Free Dataset Distillation for Object Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W6gbWvvovB](https://openreview.net/forum?id=W6gbWvvovB)  
 **Code**: https://github.com/VILA-Lab/OD3  
 **Area**: Object Detection / Dataset Distillation  
-**Keywords**: Dataset Distillation, Object Detection, Optimization-Free Synthesis, Knowledge Distillation, Soft Labels
+**Keywords**: Dataset Distillation, Object Detection, Optimization-Free Synthesis, Knowledge Distillation, Soft Labels  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/](https://en.papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/)  
 
 ## TL;DR
 OD3 extends dataset distillation from image classification to object detection by proposing a **completely optimization-free** synthesis pipeline. Starting from a blank canvas, it iteratively pastes real objects (candidate selection) and uses a pre-trained observer model to filter out low-confidence objects (candidate screening). Combined with channel-level soft labels to train student detectors, OD3 achieves a mAP50 14.8% higher than the previously sole detection distillation method, DCOD, at a 1% compression rate on COCO.

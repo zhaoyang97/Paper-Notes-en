@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9037ac9c42a94709
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/pixels_dont_lie_but_your_detector_might_bootstrapping_mllm-as-a-judge_for_trustw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/pixels_dont_lie_but_your_detector_might_bootstrapping_mllm-as-a-judge_for_trustw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixels Don't Lie (But Your Detector Might): Bootstrapping MLLM-as-a-Judge for Trustworthy Deepfake Detection and Reasoning Supervision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19715](https://arxiv.org/abs/2602.19715)  
 **Code**: Available (Dataset, model, and code are open-sourced)  
 **Area**: Multimodal VLM  
-**Keywords**: Deepfake Detection, Reasoning Supervision, MLLM-as-a-Judge, Visual Forensics, Bootstrapping, VLM Evaluation
+**Keywords**: Deepfake Detection, Reasoning Supervision, MLLM-as-a-Judge, Visual Forensics, Bootstrapping, VLM Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/pixels_dont_lie_but_your_detector_might_bootstrapping_mllm-as-a-judge_for_trustw/](https://en.papernotes.org/CVPR2026/multimodal_vlm/pixels_dont_lie_but_your_detector_might_bootstrapping_mllm-as-a-judge_for_trustw/)  
 
 ## TL;DR
 

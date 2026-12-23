@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d176191f68901209
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/tabstruct_measuring_structural_fidelity_of_tabular_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/tabstruct_measuring_structural_fidelity_of_tabular_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabStruct: Measuring Structural Fidelity of Tabular Data
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2509.11950](https://arxiv.org/abs/2509.11950)  
 **Code**: [https://github.com/SilenceX12138/TabStruct](https://github.com/SilenceX12138/TabStruct)  
 **Area**: Data Generation / Tabular Data / Causal Structure  
-**Keywords**: Tabular data generation, structural fidelity, causal structure, global utility, conditional independence
+**Keywords**: Tabular data generation, structural fidelity, causal structure, global utility, conditional independence  
+**Web**: [https://en.papernotes.org/ICLR2026/others/tabstruct_measuring_structural_fidelity_of_tabular_data/](https://en.papernotes.org/ICLR2026/others/tabstruct_measuring_structural_fidelity_of_tabular_data/)  
 
 ## TL;DR
 

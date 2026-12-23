@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8580453fbbf07303
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Aware Cross-Modal Graph Alignment for Referring Segmentation in 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tao_Geometry-Aware_Cross-Modal_Graph_Alignment_for_Referring_Segmentation_in_3D_Gaussian_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Referring Segmentation, 3D Gaussian Splatting, Cross-Modal Alignment, Graph Matching, Spatial Reasoning
+**Keywords**: Referring Segmentation, 3D Gaussian Splatting, Cross-Modal Alignment, Graph Matching, Spatial Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/](https://en.papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/)  
 
 ## TL;DR
 GeoCGA reformulates the task of "identifying and segmenting target objects in 3DGS scenes using natural language" as a **geometry-aware cross-modal graph alignment** problem. It expands text into a semantic-spatial graph representing spatial relationships while abstracting Gaussian point clouds into an object-level geometric graph. By aligning these graphs at both node and edge levels and applying multi-view consistency constraints, it achieves relative mIoU improvements of 20.8% / 5.7% / 1.0% on Ref-LERF / LERF-OVS / 3D-OVS respectively, while significantly reducing parameters and FLOPs.

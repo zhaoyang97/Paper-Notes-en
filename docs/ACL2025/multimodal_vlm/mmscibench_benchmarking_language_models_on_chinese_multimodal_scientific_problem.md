@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce34f1e6bdc891b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMSciBench: Benchmarking Language Models on Chinese Multimodal Scientific Problems
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01891](https://arxiv.org/abs/2503.01891)  
 **Code**: [GitHub](https://github.com/xinwuye/MMSciBench-code) | [HuggingFace](https://huggingface.co/datasets/XinwuYe/MMSciBench)  
 **Area**: Multimodal VLM  
-**Keywords**: scientific reasoning benchmark, multimodal evaluation, Chinese science problems, vision-language models, mathematical and physical reasoning
+**Keywords**: scientific reasoning benchmark, multimodal evaluation, Chinese science problems, vision-language models, mathematical and physical reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/](https://en.papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/)  
 
 ## TL;DR
 

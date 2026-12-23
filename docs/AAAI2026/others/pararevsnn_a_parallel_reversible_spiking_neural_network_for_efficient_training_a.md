@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2ef7c4247d7f0091
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/pararevsnn_a_parallel_reversible_spiking_neural_network_for_efficient_training_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/pararevsnn_a_parallel_reversible_spiking_neural_network_for_efficient_training_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParaRevSNN: A Parallel Reversible Spiking Neural Network for Efficient Training and Inference
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01223](https://arxiv.org/abs/2508.01223)  
 **Code**: None  
 **Area**: Others
-**Keywords**: spiking neural networks, reversible computation, parallel training, memory efficiency, edge deployment
+**Keywords**: spiking neural networks, reversible computation, parallel training, memory efficiency, edge deployment  
+**Web**: [https://en.papernotes.org/AAAI2026/others/pararevsnn_a_parallel_reversible_spiking_neural_network_for_efficient_training_a/](https://en.papernotes.org/AAAI2026/others/pararevsnn_a_parallel_reversible_spiking_neural_network_for_efficient_training_a/)  
 
 ## TL;DR
 

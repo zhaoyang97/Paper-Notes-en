@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70f2a55374b47403
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/sampling_innovation-based_adaptive_compressive_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/sampling_innovation-based_adaptive_compressive_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sampling Innovation-Based Adaptive Compressive Sensing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13241](https://arxiv.org/abs/2503.13241)  
 **Code**: [GitHub](https://github.com/giant-pandada/SIB-ACS_CVPR2025)  
 **Area**: Model Compression  
-**Keywords**: Adaptive Compressive Sensing, Sampling Innovation, Negative Feedback Mechanism, Deep Unfolding Network, Principal Component Gradient Descent
+**Keywords**: Adaptive Compressive Sensing, Sampling Innovation, Negative Feedback Mechanism, Deep Unfolding Network, Principal Component Gradient Descent  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/sampling_innovation-based_adaptive_compressive_sensing/](https://en.papernotes.org/CVPR2025/model_compression/sampling_innovation-based_adaptive_compressive_sensing/)  
 
 ## TL;DR
 

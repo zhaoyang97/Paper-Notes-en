@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a17333a59e164a3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching LLM to be Persuasive: Reward-Enhanced Policy Optimization for Alignment from Heterogeneous Rewards
 
 **Conference**: ACL2026  
 **arXiv**: [2510.04214](https://arxiv.org/abs/2510.04214)  
 **Code**: None  
 **Area**: Task-oriented Dialogue / Alignment RLHF / Industrial Agents  
-**Keywords**: Persuasive Dialogue, Multi-source Rewards, PPO, Business Negotiation, Rule Constraints
+**Keywords**: Persuasive Dialogue, Multi-source Rewards, PPO, Business Negotiation, Rule Constraints  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/](https://en.papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/)  
 
 ## TL;DR
 Addressing hotel price reduction negotiation scenarios on online travel platforms (OTA), this paper proposes REPO. It co-trains Qwen3-32B using three types of rewards: preference reward models, LLM reviewers, and rule functions. The method simultaneously improves persuasiveness, SOP compliance, and badcase repair quality across expert evaluations and 9,653 real A/B dialogues.

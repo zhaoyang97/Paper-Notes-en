@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c9f67add1bee622
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # H²A²: Homogeneity-Aware and Heterogeneity-Aware Feature Perception for Unified Indoor 3D Object Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4c9f67add1bee622
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Indoor 3D Detection, Cross-Scene Joint Training, Homogeneous/Heterogeneous Features, Sparse Kernel Selection, Gradient Balancing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/](https://en.papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/)  
 
 ## TL;DR
 The authors discover that basic geometric structures such as lines, planes, and corners in indoor 3D detection induce **highly consistent offset responses in sparse convolution kernels** (homogeneous features) across different scenes, while scene-specific structures produce heterogeneous responses. H²A² utilizes a structure-aware kernel selection mechanism (SF-KS) to dynamically decide whether to use a "cross-scene shared kernel" or a "scene-exclusive kernel" at each offset position. Combined with a Norm Gradient Harmonization (NGH) algorithm to stabilize multi-source joint training, it achieves universal gains of 1~7.6 mAP over the strong baseline TR3D on ScanNet/SUN RGB-D/S3DIS.

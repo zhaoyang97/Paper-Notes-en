@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3b4cbaadb5894f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Inference Consistent Segmented Execution for Long-Context LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.11744](https://arxiv.org/abs/2605.11744)  
 **Code**: The paper mentions "Our code is available at: link", but no specific repository address is provided.  
 **Area**: LLM Efficiency / Long Context Modeling  
-**Keywords**: Long Context, Segmented Execution, Training-Inference Consistency, TBPTT, KV Cache
+**Keywords**: Long Context, Segmented Execution, Training-Inference Consistency, TBPTT, KV Cache  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/](https://en.papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/)  
 
 ## TL;DR
 This paper proposes a long-context LLM framework that shares identical segmented forward execution semantics for both training and inference: it maintains a fixed-length differentiable KV tail across segments plus a forward-only retrieval bypass. On LLaMA2-7B 32K/80K, it achieves LongBench/RULER performance comparable to or better than full attention with approximately $6\times$ lower peak prefill memory.

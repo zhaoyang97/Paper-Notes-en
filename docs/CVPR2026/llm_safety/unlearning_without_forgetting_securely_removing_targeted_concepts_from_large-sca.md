@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9f869ecca9932406
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlearning without Forgetting: Securely Removing Targeted Concepts from Large-Scale Vision-Language Open-Vocabulary Detectors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unlearning_without_Forgetting_Securely_Removing_Targeted_Concepts_from_Large-Scale_Vision-Language_CVPR_2026_paper.html)  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Open-Vocabulary Detection, Null-space Projection, Cross-modal Decoupling, Privacy Compliance
+**Keywords**: Machine Unlearning, Open-Vocabulary Detection, Null-space Projection, Cross-modal Decoupling, Privacy Compliance  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/](https://en.papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/)  
 
 ## TL;DR
 SafeDetect constrains the concept unlearning of open-vocabulary detectors (e.g., GroundingDINO, LLM-Det) to parameter updates within the "null space of the retained concept subspace." Combined with a one-step mean-flow unlearning target and cross-modal decoupling loss, it removes target concepts (such as faces or specific individuals) with minimal damage to retained concepts and zero-shot generalization. It achieves a 64.75% improvement in forgetting efficacy over NPO and converges 1.5× faster.

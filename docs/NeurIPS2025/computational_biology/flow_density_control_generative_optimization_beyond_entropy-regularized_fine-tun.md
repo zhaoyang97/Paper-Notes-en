@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82a639d355b5333b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/flow_density_control_generative_optimization_beyond_entropy-regularized_fine-tun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/flow_density_control_generative_optimization_beyond_entropy-regularized_fine-tun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Density Control: Generative Optimization Beyond Entropy-Regularized Fine-Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.22640](https://arxiv.org/abs/2511.22640)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: flow model fine-tuning, generative optimization, mirror descent, density control, nonlinear utility functions
+**Keywords**: flow model fine-tuning, generative optimization, mirror descent, density control, nonlinear utility functions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/flow_density_control_generative_optimization_beyond_entropy-regularized_fine-tun/](https://en.papernotes.org/NeurIPS2025/computational_biology/flow_density_control_generative_optimization_beyond_entropy-regularized_fine-tun/)  
 
 ## TL;DR
 

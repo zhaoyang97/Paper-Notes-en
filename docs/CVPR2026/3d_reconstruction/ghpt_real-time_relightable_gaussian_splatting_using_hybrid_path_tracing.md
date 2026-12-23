@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d22b62c93b9b18d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # GHPT: Real-Time Relightable Gaussian Splatting using Hybrid Path Tracing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d22b62c93b9b18d5
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Relightable Gaussian Splatting, Hybrid Path Tracing, Inverse Rendering, G-buffer Deferred Shading, Real-Time Global Illumination  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/)  
 
 ## TL;DR
 GHPT utilizes a "Gaussian-splatted G-buffer and hardware-accelerated ray tracing on an underlying mesh" hybrid path tracing paradigm, coupled with a three-stage inverse rendering pipeline (reconstructing geometry, decomposing materials and environment light, and finally performing factorized inverse path tracing on Gaussians). This approach marks the first time a 3DGS model has achieved high-quality relighting and real-time (113 fps) scene composition with soft shadows and indirect lighting on an RTX 4080 at 1920×1080 resolution.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 753a4f655cc7bfdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cover Learning for Large-Scale Topology Representation
 
 **Conference**: ICML2025  
 **arXiv**: [2503.09767](https://arxiv.org/abs/2503.09767)  
 **Code**: [github.com/luisscoccola/shapediscover](https://github.com/luisscoccola/shapediscover)  
 **Area**: LLM (Other)  
-**Keywords**: Cover Learning, Topological Data Analysis, Simplicial Complex, Nerve Construction, Fuzzy Cover
+**Keywords**: Cover Learning, Topological Data Analysis, Simplicial Complex, Nerve Construction, Fuzzy Cover  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/](https://en.papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/)  
 
 ## TL;DR
 

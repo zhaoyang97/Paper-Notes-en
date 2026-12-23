@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e02ba235ea8148f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Same Content, Different Answers: Cross-Modal Inconsistency in MLLMs
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.08923](https://arxiv.org/abs/2512.08923)  
 **Code**: https://github.com/angelavansprang/Same-Content-Different-Answers  
 **Area**: Multimodal VLM  
-**Keywords**: Cross-modal consistency, modality gap, benchmark, OCR, render text-as-image
+**Keywords**: Cross-modal consistency, modality gap, benchmark, OCR, render text-as-image  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/)  
 
 ## TL;DR
 The authors propose two benchmarks, REST and REST+, which present the same problem to MLLMs in three forms: "pure text," "pure image (rendered text-as-image)," and "mixed text-image." Under strict control of OCR accuracy, they measure the phenomenon of "same content, different answers" (cross-modal inconsistency). Evaluation of 15 frontier MLLMs reveals that none achieve stable consistency across all three modalities (inconsistency rates of at least ~10%, exceeding 80% at worst). Models generally prefer the text modality, and this inconsistency is significantly correlated with the cosine similarity of internal text-image representations (modality gap).

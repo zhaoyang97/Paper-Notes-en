@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9c2907a2438846cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Weight Grafting: Localizing Finetuned Factual Knowledge in Transformers
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 9c2907a2438846cb
 **Code**: https://github.com/toddnief/dynamic-weight-grafting  
 **Area**: Interpretability / Mechanistic Interpretability / Knowledge Localization  
 **Keywords**: Dynamic Weight Grafting, Factual Knowledge Localization, Fine-tuned Knowledge, Transformer Mechanistic Interpretation, Relation Completion  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/](https://en.papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/)  
 
 ## TL;DR
 This paper proposes Dynamic Weight Grafting to locate the retrieval mechanisms of fine-tuned factual knowledge in LLMs by temporarily replacing weights based on token position and Transformer components during generation. It finds that new knowledge is primarily retrieved via two paths: enrichment at the entity position and recall at the final token.

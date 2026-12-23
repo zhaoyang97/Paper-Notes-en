@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01ac99bf336ae7c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Textual Prompt Learning with Anchored Attributes
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.09442](https://arxiv.org/abs/2412.09442)  
 **Code**: [https://github.com/zhengli97/ATPrompt](https://github.com/zhengli97/ATPrompt)  
 **Area**: Multimodal VLM
-**Keywords**: Prompt Learning, CLIP, Attribute Anchoring, Zero-Shot Generalization, Differentiable Attribute Search
+**Keywords**: Prompt Learning, CLIP, Attribute Anchoring, Zero-Shot Generalization, Differentiable Attribute Search  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/](https://en.papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/)  
 
 ## TL;DR
 This paper proposes ATPrompt, which embeds general-purpose attribute tokens (e.g., color, shape) into textual prompts, extending the learning space of soft prompts from a one-dimensional class level to a multi-dimensional attribute level. ATPrompt serves as a plug-and-play module that integrates seamlessly into existing textual prompt learning methods, consistently improving baseline performance across 11 datasets.

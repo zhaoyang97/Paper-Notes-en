@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fcf2664266e3402
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # MADFormer: Mixed Autoregressive and Diffusion Transformers for Continuous Image Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9zUJbyR62q](https://openreview.net/forum?id=9zUJbyR62q)  
 **Code**: Publicly released (Paper states Code and models will be released upon publication)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Autoregressive-Diffusion Hybrid, Continuous Image Generation, Block-wise Autoregression, Compute-Quality Trade-off, Unified Transformer
+**Keywords**: Autoregressive-Diffusion Hybrid, Continuous Image Generation, Block-wise Autoregression, Compute-Quality Trade-off, Unified Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/](https://en.papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/)  
 
 ## TL;DR
 MADFormer mixes Autoregression (AR) and Diffusion along both the "token axis" and the "layer axis." It utilizes AR for one-time global conditioning between blocks and Diffusion for iterative refinement within blocks. By treating early Transformer layers as AR conditioners and later layers as diffusion denoisers, it serves as a controllable testbed to systematically answer "how to allocate compute between AR and Diffusion," improving FID by up to 60–75% under constrained inference compute.

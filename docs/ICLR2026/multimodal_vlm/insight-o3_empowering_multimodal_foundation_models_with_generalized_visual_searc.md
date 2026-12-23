@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4849a66db4f426d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/) for clean math rendering, diagrams, and cross-venue search.
+
 # InSight-o3: Empowering Multimodal Foundation Models with Generalized Visual Search
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vlraTIgUD3](https://openreview.net/forum?id=vlraTIgUD3)  
 **Code**: https://github.com/m-Just/InSight-o3  
 **Area**: Multimodal VLM  
-**Keywords**: Visual search, multimodal reasoning, high-resolution images, multi-agent, reinforcement learning
+**Keywords**: Visual search, multimodal reasoning, high-resolution images, multi-agent, reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/](https://en.papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/)  
 
 ## TL;DR
 InSight-o3 introduces O3-BENCH to evaluate the capability of models to find details while reasoning within high-information-density images. It utilizes a two-agent framework comprising a vReasoner and a vSearcher to train generalized visual search as a plug-and-play component, significantly enhancing multimodal foundation models such as GPT-5-mini and Gemini-2.5-Flash.

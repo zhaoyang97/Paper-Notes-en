@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff0957f4e35c231d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Model to Translate Them All: Universal Any-to-Any Translation for Heterogeneous Collaborative Perception
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.17907](https://arxiv.org/abs/2605.17907)  
 **Code**: https://github.com/CheeryLeeyy/UniTrans (Available)  
 **Area**: Safety  
-**Keywords**: Collaborative Perception, Heterogeneous Features, Modality Mapping, Zero-shot Translation, Parameter-level MoE
+**Keywords**: Collaborative Perception, Heterogeneous Features, Modality Mapping, Zero-shot Translation, Parameter-level MoE  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/](https://en.papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/)  
 
 ## TL;DR
 UniTrans reformulates the traditional collaborative perception translation paradigm from "training an adapter for every pair of vehicle-side modalities" to "inferring mapping in a modality-intrinsic latent space $\rightarrow$ linearly combining a set of expert parameters via a router $\rightarrow$ instantiating a mapping-specific translator on the fly." This achieves zero-shot BEV feature translation for unseen new vehicle models, improving average AP@0.7 by ~7 / 3 points over the strongest baselines on OPV2V-H / DAIR-V2X, while maintaining lower GFLOPs/CPU time than Classic MoE.

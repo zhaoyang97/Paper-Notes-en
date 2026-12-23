@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21984c265e3192ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/drexperts_differential_refinement_of_distortion-aware_experts_for_blind_image_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/drexperts_differential_refinement_of_distortion-aware_experts_for_blind_image_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DR.Experts: Differential Refinement of Distortion-Aware Experts for Blind Image Quality Assessment
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.09531](https://arxiv.org/abs/2602.09531)  
 **Code**: [https://github.com/FuBohan01/DR.Experts](https://github.com/FuBohan01/DR.Experts)  
 **Area**: Interpretability
-**Keywords**: Blind Image Quality Assessment, Distortion Prior, Mixture of Experts, DA-CLIP, Differential Attention
+**Keywords**: Blind Image Quality Assessment, Distortion Prior, Mixture of Experts, DA-CLIP, Differential Attention  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/drexperts_differential_refinement_of_distortion-aware_experts_for_blind_image_qu/](https://en.papernotes.org/AAAI2026/interpretability/drexperts_differential_refinement_of_distortion-aware_experts_for_blind_image_qu/)  
 
 ## TL;DR
 

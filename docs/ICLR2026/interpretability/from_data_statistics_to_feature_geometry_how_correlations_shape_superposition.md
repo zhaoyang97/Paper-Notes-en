@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 481fd2d9203dbda1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Data Statistics to Feature Geometry: How Correlations Shape Superposition
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 481fd2d9203dbda1
 **Code**: [https://github.com/LucasPrietoAl/correlations-feature-geometry](https://github.com/LucasPrietoAl/correlations-feature-geometry)  
 **Area**: Mechanistic Interpretability / Superposition  
 **Keywords**: superposition, mechanistic interpretability, feature geometry, sparse autoencoder, constructive interference  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/](https://en.papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/)  
 
 ## TL;DR
 This paper argues that the classic "superposition = interference = noise" paradigm is incomplete for real-world data. When features are correlated, interference can be **constructive**: models arrange features based on co-activation patterns, allowing interference between active features to mutually reinforce signals. This enables reconstruction with smaller weight norms and lower rank, naturally explaining geometric structures like semantic clustering and circular arrangements of months observed in real language models.

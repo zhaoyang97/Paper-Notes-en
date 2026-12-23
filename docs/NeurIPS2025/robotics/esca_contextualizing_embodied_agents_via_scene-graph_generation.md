@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32d2688078238b8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/esca_contextualizing_embodied_agents_via_scene-graph_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/esca_contextualizing_embodied_agents_via_scene-graph_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ESCA: Contextualizing Embodied Agents via Scene-Graph Generation
 
 **Conference**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.15963](https://arxiv.org/abs/2510.15963)  
 **Code**: [SGCLIP](https://github.com/video-fm/LASER) / [ESCA](https://github.com/video-fm/ESCA)  
 **Area**: Graph Learning / Embodied AI  
-**Keywords**: Scene graph generation, embodied agents, CLIP, vision-language models, neuro-symbolic learning
+**Keywords**: Scene graph generation, embodied agents, CLIP, vision-language models, neuro-symbolic learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/esca_contextualizing_embodied_agents_via_scene-graph_generation/](https://en.papernotes.org/NeurIPS2025/robotics/esca_contextualizing_embodied_agents_via_scene-graph_generation/)  
 
 ## TL;DR
 

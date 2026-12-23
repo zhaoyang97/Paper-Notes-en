@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5584d9a701ca53ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReTabAD: A Benchmark for Restoring Semantic Context in Tabular Anomaly Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UFwgg44VZq](https://openreview.net/forum?id=UFwgg44VZq)  
 **Code**: https://yoonsanghyu.github.io/ReTabAD/  
 **Area**: Others  
-**Keywords**: Tabular Anomaly Detection, Semantic Context, Text Metadata, Zero-shot LLM, Explainability
+**Keywords**: Tabular Anomaly Detection, Semantic Context, Text Metadata, Zero-shot LLM, Explainability  
+**Web**: [https://en.papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/](https://en.papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/)  
 
 ## TL;DR
 ReTabAD is the first "context-aware" tabular anomaly detection benchmark. It restores discarded textual semantics (feature descriptions, domain knowledge, original categorical values) into 20 curated datasets, provides implementations for 20 classic/deep/LLM-based algorithms, and proposes a training-free zero-shot LLM framework. Experiments demonstrate that semantic context improves detection AUROC by an average of 7.6 percentage points, allowing zero-shot LLMs to approach Prev. SOTAs.

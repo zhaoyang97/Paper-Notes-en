@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b67d6669816c2fb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # L2D: Large Language Models to Diffusion Finetuning
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.15781](https://arxiv.org/abs/2501.15781)  
 **Code**: [github.com/SakanaAI/L2D](https://github.com/SakanaAI/L2D)  
 **Area**: Self-Supervised  
-**Keywords**: LLM Finetuning, Diffusion Framework, Test-Time Scaling, LoRA, Classifier-free Guidance
+**Keywords**: LLM Finetuning, Diffusion Framework, Test-Time Scaling, LoRA, Classifier-free Guidance  
+**Web**: [https://en.papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/](https://en.papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/)  
 
 ## TL;DR
 This paper proposes the L2D finetuning method, which treats a seed pretrained LLM as a single-step diffusion model and introduces a parallel diffusion path to achieve multi-step inference scaling. Without modifying the original weights, it obtains monotonically increasing accuracy as the number of inference steps increases, achieving consistent improvements across mathematical, coding, and reasoning tasks on four LLMs.

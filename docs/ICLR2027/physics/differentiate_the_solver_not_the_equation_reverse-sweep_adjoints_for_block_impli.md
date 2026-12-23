@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 05ca66a4ea622dec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiate the Solver, Not the Equation: Reverse-Sweep Adjoints for Block Implicit Simulation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.08559](https://arxiv.org/abs/2608.08559)  
 **OpenReview**: [https://openreview.net/forum?id=QSQXQsIZLO](https://openreview.net/forum?id=QSQXQsIZLO)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Differentiable Simulation, Block Implicit Solver, Adjoint Method, Vertex Block Descent, Elastodynamics
+**Keywords**: Differentiable Simulation, Block Implicit Solver, Adjoint Method, Vertex Block Descent, Elastodynamics  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/](https://en.papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/)  
 
 ## TL;DR
 This paper introduces solver-level differentiation for block-coordinate implicit simulators, replacing global adjoint systems and unrolled autodiff with reverse-ordered local $3\times 3$ adjoint sweeps that match autodiff to machine precision at any solver depth, run $33\times$ faster with $71\times$ less memory than unrolled AD, and scale differentiable contact-coupled elastodynamics to $10^6$ soft bodies (~8M vertices) on a single GPU.

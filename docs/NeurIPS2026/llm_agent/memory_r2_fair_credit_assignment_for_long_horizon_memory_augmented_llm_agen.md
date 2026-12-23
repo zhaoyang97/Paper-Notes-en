@@ -12,13 +12,18 @@ tags:
   - "GRPO"
 content_hash: a2d5daab20c23e29
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.21768](https://arxiv.org/abs/2605.21768)  
 **Code**: [https://github.com/SikuanYan/Memory-R2](https://github.com/SikuanYan/Memory-R2)  
 **Area**: LLM Agent  
-**Keywords**: Memory-Augmented Agents, Reinforcement Learning, Credit Assignment, GRPO, Multi-Session Interaction
+**Keywords**: Memory-Augmented Agents, Reinforcement Learning, Credit Assignment, GRPO, Multi-Session Interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/](https://en.papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/)  
 
 ## TL;DR
 Addressing the non-stationary environment and unfair trajectory comparisons caused by memory modifications in multi-session agent RL, this paper proposes LoGo-GRPO, a credit-assignment algorithm combining global trajectory optimization with local rerollouts from shared intermediate memory states, alongside shared-backbone extractor-manager co-learning and curriculum training.

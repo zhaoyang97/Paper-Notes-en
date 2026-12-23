@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d649b7584d08295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust3R: Evidential Uncertainty for Feed-Forward 3D Reconstruction
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.19539](https://arxiv.org/abs/2605.19539)  
 **Code**: https://trust3r-z.github.io/  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Evidential Learning, Uncertainty Quantification, 3D Reconstruction, Point Maps, Geometric Foundation Models
+**Keywords**: Evidential Learning, Uncertainty Quantification, 3D Reconstruction, Point Maps, Geometric Foundation Models  
+**Web**: [https://en.papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/](https://en.papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/)  
 
 ## TL;DR
 Trust3R introduces a probabilistic evidential learning framework for feed-forward 3D reconstruction models like MASt3R. By utilizing a Normal-Inverse-Wishart prior to predict a closed-form multivariate Student-t distribution for each 3D point, it replaces heuristic confidence scores. This allows for the output of probabilistically interpretable point-wise uncertainty in a single forward pass, reducing AURC by 25% and AUSE by 41% on ScanNet++.

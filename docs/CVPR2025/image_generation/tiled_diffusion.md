@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31fbc6d123f9b9e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/tiled_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/tiled_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tiled Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15185](https://arxiv.org/abs/2412.15185)  
 **Code**: [Project Page](https://arxiv.org/abs/2412.15185)  
 **Area**: Image Generation  
-**Keywords**: Image tiling, diffusion models, seamless textures, panoramic synthesis, latent space constraints
+**Keywords**: Image tiling, diffusion models, seamless textures, panoramic synthesis, latent space constraints  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/tiled_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/tiled_diffusion/)  
 
 ## TL;DR
 

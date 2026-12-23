@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a597f69b3344877
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/gtr_turbo_merged_checkpoint_free_teacher/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/gtr_turbo_merged_checkpoint_free_teacher/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.13043](https://arxiv.org/abs/2512.13043)  
 **Code**: [https://github.com/TongWei1105/GTR-Turbo](https://github.com/TongWei1105/GTR-Turbo)  
 **Area**: Multimodal VLM / Agent / Reinforcement Learning  
-**Keywords**: VLM Agent, Multi-turn Reinforcement Learning, Model Merging, Knowledge Distillation, Self-evolution
+**Keywords**: VLM Agent, Multi-turn Reinforcement Learning, Model Merging, Knowledge Distillation, Self-evolution  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/gtr_turbo_merged_checkpoint_free_teacher/](https://en.papernotes.org/CVPR2026/multimodal_vlm/gtr_turbo_merged_checkpoint_free_teacher/)  
 
 ## TL;DR
 This paper proposes GTR-Turbo, which generates a "free teacher model" by merging historical checkpoints via TIES during the RL training process to guide subsequent training (via either SFT or KL distillation). It matches or even exceeds the GTR method, which relies on external teachers like GPT-4o, across multiple vision agent tasks while reducing training time by 50% and computational costs by 60%.

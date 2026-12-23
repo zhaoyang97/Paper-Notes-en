@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b78a112aa93cbd98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/imitating_the_truth_attention-aware_truth-guided_enhancement_for_hallucination_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/imitating_the_truth_attention-aware_truth-guided_enhancement_for_hallucination_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Imitating the Truth: Attention-aware Truth-Guided Enhancement for Hallucination Mitigation in Large Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b78a112aa93cbd98
 **Code**: TBD  
 **Area**: Multimodal Large Language Models / Hallucination Mitigation  
 **Keywords**: LVLM, Hallucination Mitigation, Attention Intervention, Training-free, Decoding-time Enhancement  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/imitating_the_truth_attention-aware_truth-guided_enhancement_for_hallucination_m/](https://en.papernotes.org/ICLR2026/hallucination/imitating_the_truth_attention-aware_truth-guided_enhancement_for_hallucination_m/)  
 
 ## TL;DR
 This paper discovers that LVLMs exhibit **phased and model-specific** attention differences when generating "truth tokens" versus "hallucinated tokens." It proposes AGE, a training-free framework that "calibrates" visual and textual attention during inference to mimic the attention patterns of truth tokens, thereby mitigating hallucinations without retraining or compromising fluency.

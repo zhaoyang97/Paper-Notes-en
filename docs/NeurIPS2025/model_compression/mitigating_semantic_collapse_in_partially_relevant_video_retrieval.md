@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 6533b614e0d50ccf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/mitigating_semantic_collapse_in_partially_relevant_video_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/mitigating_semantic_collapse_in_partially_relevant_video_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Semantic Collapse in Partially Relevant Video Retrieval
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/mitigating_semantic_collapse_in_partially_relevant_video_retrieval/](https://en.papernotes.org/NeurIPS2025/model_compression/mitigating_semantic_collapse_in_partially_relevant_video_retrieval/)  
 
 **arXiv**: [2510.27432](https://arxiv.org/abs/2510.27432)
 

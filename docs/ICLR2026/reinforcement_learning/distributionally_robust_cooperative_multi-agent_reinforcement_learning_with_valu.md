@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f1d5af0ec1452dec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/distributionally_robust_cooperative_multi-agent_reinforcement_learning_with_valu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/distributionally_robust_cooperative_multi-agent_reinforcement_learning_with_valu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributionally Robust Cooperative Multi-agent Reinforcement Learning with Value Factorization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f1d5af0ec1452dec
 **Code**: https://github.com/crqu/robust-coMARL  
 **Area**: Multi-agent Reinforcement Learning / Robust Reinforcement Learning  
 **Keywords**: Distributionally Robust Reinforcement Learning, Multi-agent Cooperation, Value Factorization, CTDE, DrIGM  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/distributionally_robust_cooperative_multi-agent_reinforcement_learning_with_valu/](https://en.papernotes.org/ICLR2026/reinforcement_learning/distributionally_robust_cooperative_multi-agent_reinforcement_learning_with_valu/)  
 
 ## TL;DR
 This paper introduces distributionally robust reinforcement learning into cooperative multi-agent value factorization and proposes the DrIGM principle. This ensures that the robust greedy actions of individual agents can still be combined into a globally robust optimal joint action. Based on this, the authors implement robust versions of VDN, QMIX, and QTRAN that are more stable under environmental distribution shifts.

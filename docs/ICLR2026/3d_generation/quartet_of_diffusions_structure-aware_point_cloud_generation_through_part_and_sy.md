@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a195880c9ca59247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quartet of Diffusions: Structure-Aware Point Cloud Generation through Part and Symmetry Guidance
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a195880c9ca59247
 **Code**: None  
 **Area**: 3D Generation & Editing  
 **Keywords**: Point cloud generation, part composition, symmetry constraints, diffusion models, structure-aware generation  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/](https://en.papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/)  
 
 ## TL;DR
 This paper decomposes point cloud generation into four diffusion processes: shape latent variables, symmetry groups, semantic parts, and part assembly. By using explicit part and symmetry priors, it generates more consistent and controllable 3D point clouds that closely follow the ground truth distribution on ShapeNetPart.

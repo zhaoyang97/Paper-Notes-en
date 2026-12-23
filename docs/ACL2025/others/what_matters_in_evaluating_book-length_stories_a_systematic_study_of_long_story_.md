@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9f9cd67d6c5a9109
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Matters in Evaluating Book-Length Stories? A Systematic Study of Long Story Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2512.12839](https://arxiv.org/abs/2512.12839)  
 **Code**: [github](https://github.com/DingyiYang/LongStoryEval)  
 **Area**: Others  
-**Keywords**: Long-context evaluation, novel evaluation, story evaluation, evaluation criteria, LLM evaluation
+**Keywords**: Long-context evaluation, novel evaluation, story evaluation, evaluation criteria, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_/](https://en.papernotes.org/ACL2025/others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_/)  
 
 ## TL;DR
 

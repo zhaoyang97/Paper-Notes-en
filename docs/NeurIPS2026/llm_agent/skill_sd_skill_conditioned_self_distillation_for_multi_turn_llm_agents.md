@@ -12,6 +12,9 @@ tags:
   - "Cross-Prompt Reverse KL"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ZeThM3k7x0](https://openreview.net/forum?id=ZeThM3k7x0)  
 **Code**: [https://skill-sd.github.io](https://skill-sd.github.io)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Self-Distillation, Reinforcement Learning, Skill Conditioning, Cross-Prompt Reverse KL
+**Keywords**: LLM Agent, Self-Distillation, Reinforcement Learning, Skill Conditioning, Cross-Prompt Reverse KL  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/)  
 
 ## TL;DR
 Skill-SD summarizes an agent's historical interaction trajectories into compact natural language skills that condition only a privileged teacher during training, utilizing an importance-weighted reverse-KL loss and dynamic parameter synchronization to internalize strategic guidance into an on-policy student without inference-time retrieval overhead.

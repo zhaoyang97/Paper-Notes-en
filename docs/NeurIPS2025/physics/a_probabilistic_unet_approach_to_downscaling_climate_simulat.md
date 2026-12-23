@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39a82156d3e580f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/a_probabilistic_unet_approach_to_downscaling_climate_simulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/a_probabilistic_unet_approach_to_downscaling_climate_simulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Probabilistic U-Net Approach to Downscaling Climate Simulations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03197](https://arxiv.org/abs/2511.03197)  
 **Code**: [https://github.com/MaryamAlipourH/prob-unet-climate-downscaling](https://github.com/MaryamAlipourH/prob-unet-climate-downscaling)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Probabilistic U-Net, climate downscaling, variational inference, extreme events, training objectives
+**Keywords**: Probabilistic U-Net, climate downscaling, variational inference, extreme events, training objectives  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/a_probabilistic_unet_approach_to_downscaling_climate_simulat/](https://en.papernotes.org/NeurIPS2025/physics/a_probabilistic_unet_approach_to_downscaling_climate_simulat/)  
 
 ## TL;DR
 

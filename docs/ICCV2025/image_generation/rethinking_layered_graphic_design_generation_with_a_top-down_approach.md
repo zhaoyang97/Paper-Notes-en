@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: f9b740a44245ce09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Layered Graphic Design Generation with a Top-Down Approach
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: f9b740a44245ce09
 - **Code**: Not released
 - **Area**: Diffusion Models · Graphic Design Generation
 - **Keywords**: Layered design, VLM, top-down, text rendering, design automation
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/](https://en.papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/)
 
 ## TL;DR
 This paper proposes Accordion, a top-down framework that converts AI-generated rasterized design images into editable layered designs (comprising background, foreground object, and vectorized text layers), where a VLM plays distinct roles across three stages: reference creation, design planning, and layer generation.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7a2ae39fe8a18dc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Noise Resilience in Face Clustering via Sparse Differential Transformer
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.22612](https://arxiv.org/abs/2512.22612)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Face Clustering, Jaccard Similarity, Sparse Differential Transformer, Noise Edges, Adaptive Neighbor Discovery
+**Keywords**: Face Clustering, Jaccard Similarity, Sparse Differential Transformer, Noise Edges, Adaptive Neighbor Discovery  
+**Web**: [https://en.papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/](https://en.papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/)  
 
 ## TL;DR
 This paper proposes a prediction-driven Top-K Jaccard similarity coefficient to improve neighbor purity, combined with a Sparse Differential Transformer (SDT) to eliminate noisy attention, achieving state-of-the-art performance on large-scale face clustering datasets such as MS-Celeb-1M.

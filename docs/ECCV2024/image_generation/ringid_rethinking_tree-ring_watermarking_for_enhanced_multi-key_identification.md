@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc5b4986eaced4c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.14055](https://arxiv.org/abs/2404.14055)  
 **Code**: [https://github.com/showlab/RingID](https://github.com/showlab/RingID)  
 **Area**: AI Security  
-**Keywords**: Diffusion Model Watermarking, Tree-Ring Watermarking, Multi-Key Identification, Frequency Domain Watermarking, Distribution Shift
+**Keywords**: Diffusion Model Watermarking, Tree-Ring Watermarking, Multi-Key Identification, Frequency Domain Watermarking, Distribution Shift  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/](https://en.papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)  
 
 ## TL;DR
 This paper deeply analyzes the source of robustness of the Tree-Ring watermarking method (discovering that distribution shift is an unexpected hidden helper in its verification task), reveals its severe limitations in multi-key identification tasks, and proposes RingID—a multi-channel heterogeneous watermarking framework. Through discretization, lossless embedding, and a more circular ring design, RingID improves the identification accuracy for 2048 keys from 0.07 to 0.82.

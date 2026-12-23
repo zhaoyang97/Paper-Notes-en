@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 98712ce79c3e1146
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/) for clean math rendering, diagrams, and cross-venue search.
+
 # Homeostatic Adaptation of Optimal Population Codes under Metabolic Stress
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 98712ce79c3e1146
 **Code**: To be confirmed  
 **Area**: Computational Neuroscience / Optimal Population Coding  
 **Keywords**: Efficient coding, Population coding, Fisher information, Energy constraints, Firing rate homeostasis, Biophysical simulation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/](https://en.papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/)  
 
 ## TL;DR
 This paper supplements the classic "Optimal Population Coding" theory with two overlooked biological constraints—firing rate homeostasis and a direct ATP-linked energy budget. It is the first to mathematically predict the "flattening of tuning curves" observed in the mouse visual cortex under metabolic stress while unifying previously contradictory models as special cases of its own framework.

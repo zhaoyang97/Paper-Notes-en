@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d39671f17b3d309a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/neuro-symbolic_evaluation_of_text-to-video_models_using_formal_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/neuro-symbolic_evaluation_of_text-to-video_models_using_formal_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuS-V: Neuro-Symbolic Evaluation of Text-to-Video Models using Formal Verification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16718](https://arxiv.org/abs/2411.16718)  
 **Code**: [https://utaustin-swarmlab.github.io/NeuS-V](https://utaustin-swarmlab.github.io/NeuS-V)  
 **Area**: Autonomous Driving / Video Generation Evaluation  
-**Keywords**: Text-to-Video Evaluation, Temporal Logic, Model Checking, Formal Verification, VLM
+**Keywords**: Text-to-Video Evaluation, Temporal Logic, Model Checking, Formal Verification, VLM  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/neuro-symbolic_evaluation_of_text-to-video_models_using_formal_verification/](https://en.papernotes.org/CVPR2025/video_generation/neuro-symbolic_evaluation_of_text-to-video_models_using_formal_verification/)  
 
 ## TL;DR
 

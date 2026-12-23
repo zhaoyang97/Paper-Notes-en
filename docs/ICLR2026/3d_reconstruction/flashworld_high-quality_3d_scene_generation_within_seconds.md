@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: d3ddfbc5cb32dd3b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashWorld: High-quality 3D Scene Generation within Seconds
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: d3ddfbc5cb32dd3b
 **Full text cache**: paper_cache/ICLR2026/or-flashworld_high-quality_3d_scene_generation_within_seconds.txt
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 To be added after in-depth reading

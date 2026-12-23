@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1029180211f61649
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightCtrl: Training-free Controllable Video Relighting
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1029180211f61649
 **Code**: [https://github.com/GVCLab/LightCtrl](https://github.com/GVCLab/LightCtrl)  
 **Area**: Video Generation / Controllable Video Relighting  
 **Keywords**: Video Relighting, Light Trajectory Control, Training-free, Diffusion Prior, Frequency Domain Fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/](https://en.papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/)  
 
 ## TL;DR
 LightCtrl extends the training-free paradigm of "per-frame image relighting + video diffusion prior for temporal consistency" into the first controllable video relighting method supporting **user-defined light trajectories**. By utilizing two modules, Light Map Injection and Geometry-Aware Relighting, it enables the generated lighting to follow user-drawn paths while suppressing interference from the original illumination in the source video.

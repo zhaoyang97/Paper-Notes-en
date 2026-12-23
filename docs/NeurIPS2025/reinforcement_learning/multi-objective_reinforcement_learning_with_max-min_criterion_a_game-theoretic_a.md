@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc6aaa2c44f26af1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/multi-objective_reinforcement_learning_with_max-min_criterion_a_game-theoretic_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/multi-objective_reinforcement_learning_with_max-min_criterion_a_game-theoretic_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Objective Reinforcement Learning with Max-Min Criterion: A Game-Theoretic Approach
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20235](https://arxiv.org/abs/2510.20235)  
 **Code**: [GitHub](https://github.com/whbyeon/ERAM-ARAM)  
 **Area**: Reinforcement Learning
-**Keywords**: Multi-objective reinforcement learning, max-min fairness, game theory, mirror descent, last-iterate convergence
+**Keywords**: Multi-objective reinforcement learning, max-min fairness, game theory, mirror descent, last-iterate convergence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/multi-objective_reinforcement_learning_with_max-min_criterion_a_game-theoretic_a/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/multi-objective_reinforcement_learning_with_max-min_criterion_a_game-theoretic_a/)  
 
 ## TL;DR
 

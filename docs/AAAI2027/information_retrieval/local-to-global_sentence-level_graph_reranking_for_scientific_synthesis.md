@@ -12,12 +12,16 @@ tags:
 content_hash: 521d5089637765cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2608.30525](https://arxiv.org/abs/2608.30525)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: scientific synthesis, sentence-level reranking, graph attention, evidence organization  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/](https://en.papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/)  
 
 ## TL;DR
 

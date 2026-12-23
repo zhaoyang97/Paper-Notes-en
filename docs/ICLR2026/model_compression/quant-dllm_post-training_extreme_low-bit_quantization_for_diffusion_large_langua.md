@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4a431c036ea826f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quant-dLLM: Post-Training Extreme Low-Bit Quantization for Diffusion Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HD7tuVakmR](https://openreview.net/forum?id=HD7tuVakmR)  
 **Code**: https://github.com/ZTA2785/Quant-dLLM (to be open-sourced)  
 **Area**: Model Compression / Quantization  
-**Keywords**: Diffusion Language Models, Post-Training Quantization, 2-bit, Multi-binarization, Mixed-precision
+**Keywords**: Diffusion Language Models, Post-Training Quantization, 2-bit, Multi-binarization, Mixed-precision  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/](https://en.papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/)  
 
 ## TL;DR
 This paper proposes Quant-dLLM, a 2-bit weight-only post-training quantization (PTQ) framework specifically designed for Diffusion Large Language Models (dLLMs). It utilizes Masked Calibration Simulation (MCS) to align calibration data with the timestep-mask distribution of diffusion denoising, a Data-Aware arbitrary-order Quantizer (DAQ) to represent weights as an aggregation of multiple binary matrices, and Adaptive Block Mixed-Precision (ABMP) to distribute bits by importance under a strict average 2-bit budget. This improves average accuracy from the Prev. SOTA of 40.9% to 51.3% at 2-bit.

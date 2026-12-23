@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 92166245781edfa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.00894](https://arxiv.org/abs/2610.00894)  
 **OpenReview**: [https://openreview.net/forum?id=6mobCb4hQ7](https://openreview.net/forum?id=6mobCb4hQ7)  
 **Area**: LLM (Other)  
-**Keywords**: continuous diffusion language models, semi-autoregressive generation, position-dependent noise schedules, KV cache, self-speculative decoding
+**Keywords**: continuous diffusion language models, semi-autoregressive generation, position-dependent noise schedules, KV cache, self-speculative decoding  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/](https://en.papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/)  
 
 ## TL;DR
 Clock Diffusion introduces position-dependent local clocks to turn continuous Gaussian diffusion language models into semi-autoregressive generators (ClockDLMs) with arbitrary-length decoding, KV caching, and Cache Grab accelerated samplers, achieving a 19.5 variational perplexity on OpenWebText (beating block discrete diffusion BD3LM) and 67.6% zero-shot pass@1 on GSM8K in 35.5 NFEs with self-speculative decoding.

@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: b48e2df83c4b9247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Rubric Generation for Improving LLM Judge and Reward Modeling for Open-ended Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.05125](https://arxiv.org/abs/2602.05125)  
 **OpenReview**: [https://openreview.net/forum?id=HY04Lr2rBq](https://openreview.net/forum?id=HY04Lr2rBq)  
 **Area**: Alignment & RLHF  
-**Keywords**: rubric generation, LLM judge, reward modeling, reinforcement fine-tuning, whitened weighting
+**Keywords**: rubric generation, LLM judge, reward modeling, reinforcement fine-tuning, whitened weighting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/](https://en.papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_and_reward_modeling_for_ope/)  
 
 ## TL;DR
 Introduces Recursive Rubric Decomposition (RRD), a principled framework that decomposes coarse rubrics, filters directionally misaligned and redundant criteria, and applies whitened uniform weighting to significantly improve LLM judge accuracy and stabilize reinforcement fine-tuning rewards for open-ended tasks.

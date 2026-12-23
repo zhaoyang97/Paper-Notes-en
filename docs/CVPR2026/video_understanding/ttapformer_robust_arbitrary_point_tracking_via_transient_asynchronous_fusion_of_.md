@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 113cbd245fe75f4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/ttapformer_robust_arbitrary_point_tracking_via_transient_asynchronous_fusion_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/ttapformer_robust_arbitrary_point_tracking_via_transient_asynchronous_fusion_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPFormer: Robust Arbitrary Point Tracking via Transient Asynchronous Fusion of Frames and Events
 
 **Conference**: CVPR 2026  
 **Area**: Video Understanding  
-**Keywords**: Arbitrary Point Tracking, Frame-Event Fusion, Event Camera, Asynchronous Fusion, Transformer
+**Keywords**: Arbitrary Point Tracking, Frame-Event Fusion, Event Camera, Asynchronous Fusion, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/ttapformer_robust_arbitrary_point_tracking_via_transient_asynchronous_fusion_of_/](https://en.papernotes.org/CVPR2026/video_understanding/ttapformer_robust_arbitrary_point_tracking_via_transient_asynchronous_fusion_of_/)  
 
 ## TL;DR
 TAPFormer utilizes a "Transient Asynchronous Fusion" mechanism to integrate low-frame-rate RGB frames with high-frequency event streams into a continuous latent representation that updates alongside events. This enables stable, high-frequency arbitrary point tracking in motion-blurred, low-light, and high-speed scenarios, improving average pixel error within thresholds by 28.2% on a self-built real-world frame-event dataset.

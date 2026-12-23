@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3326840a540520dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOS: Mitigating Optical-SAR Modality Gap for Cross-Modal Ship Re-Identification
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.03404](https://arxiv.org/abs/2512.03404)  
 **Code**: Coming soon  
 **Area**: Image Generation / Cross-Modal Retrieval  
-**Keywords**: Cross-modal ReID, Optical-SAR, Ship Identification, Diffusion Bridge Model, Modality Alignment
+**Keywords**: Cross-modal ReID, Optical-SAR, Ship Identification, Diffusion Bridge Model, Modality Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/](https://en.papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/)  
 
 ## TL;DR
 The MOS framework is proposed to address the Optical-SAR modality gap in ship re-identification via two core modules: (1) MCRL, which narrows the gap during training through SAR denoising and category-level modality alignment loss; (2) CDGF, which utilizes a Brownian Bridge Diffusion Model during inference to generate pseudo-SAR samples from optical images for feature fusion. On the HOSS ReID dataset, it achieves a +16.4% R1 improvement in the SAR→Optical task.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c1546fe7c97dbf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mmada_multimodal_large_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mmada_multimodal_large_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMaDA: Multimodal Large Diffusion Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15809](https://arxiv.org/abs/2505.15809)  
 **Code**: [GitHub](https://github.com/Gen-Verse/MMaDA)  
 **Area**: Diffusion Models / Multimodal Foundation Models
-**Keywords**: Diffusion language models, unified multimodal architecture, UniGRPO, mixed long chain-of-thought, discrete diffusion
+**Keywords**: Diffusion language models, unified multimodal architecture, UniGRPO, mixed long chain-of-thought, discrete diffusion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mmada_multimodal_large_diffusion_language_models/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/mmada_multimodal_large_diffusion_language_models/)  
 
 ## TL;DR
 

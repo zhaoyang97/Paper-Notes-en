@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc74c576ca66e537
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/) for clean math rendering, diagrams, and cross-venue search.
+
 # PG-VTON: Single-Pass Training-Free Virtual Try-On via Patch-Guided Reference Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_PG-VTON_Single-Pass_Training-Free_Virtual_Try-On_via_Patch-Guided_Reference_Alignment_CVPR_2026_paper.html)  
 **Code**: https://github.com/PKU-ICST-MIPL/PG-VTON  
 **Area**: Diffusion Models / Image Generation / Virtual Try-On  
-**Keywords**: Virtual Try-On, training-free, single-pass inference, diffusion inpainting models, attention modulation
+**Keywords**: Virtual Try-On, training-free, single-pass inference, diffusion inpainting models, attention modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/](https://en.papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/)  
 
 ## TL;DR
 Without training, pose estimation, or explicit warping, PG-VTON achieves high-fidelity virtual try-on in a **single-pass diffusion** process simply by inserting two lightweight controllers into a frozen MM-DiT inpainting model during inference (injecting small garment patches early on to anchor identity + amplifying "person-to-garment" attention). It achieves state-of-the-art (SOTA) performance among training-free methods on DressCode / VITON-HD and can be directly transferred to subject insertion tasks.

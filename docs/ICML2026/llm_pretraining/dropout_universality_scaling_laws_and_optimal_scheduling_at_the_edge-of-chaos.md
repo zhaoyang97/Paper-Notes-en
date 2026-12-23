@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb870c76e281be44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/dropout_universality_scaling_laws_and_optimal_scheduling_at_the_edge-of-chaos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/dropout_universality_scaling_laws_and_optimal_scheduling_at_the_edge-of-chaos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dropout Universality: Scaling Laws and Optimal Scheduling at the Edge-of-Chaos
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21648](https://arxiv.org/abs/2605.21648)  
 **Code**: Available (dropout-universality-experiments, commit-pinned repository in paper)  
 **Area**: Training Theory / Dropout / Mean Field / Signal Propagation / Scheduling  
-**Keywords**: Mean Field Theory, edge-of-chaos, dropout scheduling, universality classes, scaling laws
+**Keywords**: Mean Field Theory, edge-of-chaos, dropout scheduling, universality classes, scaling laws  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/dropout_universality_scaling_laws_and_optimal_scheduling_at_the_edge-of-chaos/](https://en.papernotes.org/ICML2026/llm_pretraining/dropout_universality_scaling_laws_and_optimal_scheduling_at_the_edge-of-chaos/)  
 
 ## TL;DR
 The authors interpret dropout as an "external field" $h$ that breaks the $c^*=1$ perfect alignment fixed point in mean field signal propagation theory. They derive the Landau equation, two-parameter scaling collapse, and identify two distinct universality classes for smooth and kinked activations. This leads to a "zero-overhead" practical conclusion: a **front-loaded schedule** reduces test loss by 18–35% in MLPs and ViTs compared to constant dropout under the same budget.

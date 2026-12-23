@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 21e15a95519b4590
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Noise Calculation in Deep Learning-based MRI Reconstructions
 
 **Conference**: ICML2025  
 **arXiv**: [2505.02007](https://arxiv.org/abs/2505.02007)  
 **Code**: To be released  
 **Area**: Medical Imaging / Uncertainty Quantification  
-**Keywords**: MRI reconstruction, noise propagation, Jacobian Sketching, voxel variance, uncertainty quantification, g-factor
+**Keywords**: MRI reconstruction, noise propagation, Jacobian Sketching, voxel variance, uncertainty quantification, g-factor  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/](https://en.papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/)  
 
 ## TL;DR
 

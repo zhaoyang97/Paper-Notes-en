@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7869f7bccc70f918
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/foresight_in_motion_reinforcing_trajectory_prediction_with_reward_heuristics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/foresight_in_motion_reinforcing_trajectory_prediction_with_reward_heuristics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foresight in Motion: Reinforcing Trajectory Prediction with Reward Heuristics
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12083](https://arxiv.org/abs/2507.12083)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: Trajectory Prediction, Inverse Reinforcement Learning, Intent Reasoning, Autonomous Driving, Mamba
+**Keywords**: Trajectory Prediction, Inverse Reinforcement Learning, Intent Reasoning, Autonomous Driving, Mamba  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/foresight_in_motion_reinforcing_trajectory_prediction_with_reward_heuristics/](https://en.papernotes.org/ICCV2025/autonomous_driving/foresight_in_motion_reinforcing_trajectory_prediction_with_reward_heuristics/)  
 
 ## TL;DR
 

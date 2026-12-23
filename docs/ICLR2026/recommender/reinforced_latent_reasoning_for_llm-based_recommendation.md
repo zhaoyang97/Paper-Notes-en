@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2a3edd07f01b47a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforced Latent Reasoning for LLM-based Recommendation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eUtIZT2ONS](https://openreview.net/forum?id=eUtIZT2ONS)  
 **Code**: [https://github.com/xuwenxinedu/R3](https://github.com/xuwenxinedu/R3)  
 **Area**: LLM Recommendation / Latent Reasoning / Reinforcement Learning  
-**Keywords**: Latent Reasoning, LLM Recommendation, GRPO, Reinforcement Learning, Inference Efficiency
+**Keywords**: Latent Reasoning, LLM Recommendation, GRPO, Reinforcement Learning, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/](https://en.papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/)  
 
 ## TL;DR
 Addressing the pain points where explicit Chain-of-Thought (CoT) in LLM recommendations is both difficult to obtain as supervisory data and slow during inference, this paper proposes LatentR3. By adding a LatentRATT attention layer at the top of the LLM to compress reasoning into a **continuous latent space** (requiring only 1 latent token) and employing a modified GRPO (utilizing PPL continuous rewards + batch-level advantage), the model learns latent reasoning end-to-end without any CoT supervision. This approach yields relative improvements of 17.0% and 8.4% when applied to BIGRec and D3, respectively.

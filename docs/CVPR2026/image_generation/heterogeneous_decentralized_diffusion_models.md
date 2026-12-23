@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f507baf442892694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/heterogeneous_decentralized_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/heterogeneous_decentralized_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Decentralized Diffusion Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.06741](https://arxiv.org/abs/2603.06741)  
 **Code**: TBD  
 **Area**: Image Generation  
-**Keywords**: Decentralized Diffusion Models, Heterogeneous Training Objectives, DDPM, Flow Matching, Mixture of Experts, DiT, PixArt-α
+**Keywords**: Decentralized Diffusion Models, Heterogeneous Training Objectives, DDPM, Flow Matching, Mixture of Experts, DiT, PixArt-α  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/heterogeneous_decentralized_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/heterogeneous_decentralized_diffusion_models/)  
 
 ## TL;DR
 

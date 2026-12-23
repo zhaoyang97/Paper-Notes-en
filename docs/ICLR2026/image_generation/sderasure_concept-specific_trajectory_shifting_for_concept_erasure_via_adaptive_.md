@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b53436f079a2f7c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDErasure: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EWM9JQ6gX7](https://openreview.net/forum?id=EWM9JQ6gX7)  
 **Area**: Diffusion Models / Concept Erasure  
-**Keywords**: Concept Erasure, Text-to-Image Diffusion, Denoising Trajectory, Diffusion Classifier, Timestep Selection
+**Keywords**: Concept Erasure, Text-to-Image Diffusion, Denoising Trajectory, Diffusion Classifier, Timestep Selection  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/](https://en.papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/)  
 
 ## TL;DR
 SDErasure identifies that "the generation of each concept depends only on a small segment of critical denoising timesteps." It utilizes a Diffusion Classifier to adaptively select these critical steps for each concept to be erased. By performing trajectory shifting fine-tuning only on these steps and incorporating dual-path quality regulation losses, the method achieves thorough concept erasure while reducing MSCOCO FID from 9.51 to 6.74.

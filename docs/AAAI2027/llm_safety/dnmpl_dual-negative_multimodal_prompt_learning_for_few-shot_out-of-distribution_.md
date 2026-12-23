@@ -12,6 +12,9 @@ tags:
 content_hash: 9225aeeea4f3499a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DNMPL: Dual-Negative Multimodal Prompt Learning for Few-Shot Out-of-Distribution Detection
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 9225aeeea4f3499a
 **Code**: [https://github.com/jh-yang77/DNMPL](https://github.com/jh-yang77/DNMPL)  
 **Area**: Safety  
 **Keywords**: out-of-distribution detection, few-shot learning, vision-language models, multimodal prompt learning, negative semantics  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_/](https://en.papernotes.org/AAAI2027/llm_safety/dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_/)  
 
 ## TL;DR
 

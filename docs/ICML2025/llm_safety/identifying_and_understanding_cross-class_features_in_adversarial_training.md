@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c80f51aa7d46f928
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying and Understanding Cross-Class Features in Adversarial Training
 
 **Conference**: ICML2025  
 **arXiv**: [2506.05032](https://arxiv.org/abs/2506.05032)  
 **Code**: [PKU-ML/Cross-Class-Features-AT](https://github.com/PKU-ML/Cross-Class-Features-AT)  
 **Area**: Safety  
-**Keywords**: Adversarial Training, Cross-Class Features, Robust Overfitting, Knowledge Distillation, Feature Attribution
+**Keywords**: Adversarial Training, Cross-Class Features, Robust Overfitting, Knowledge Distillation, Feature Attribution  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/](https://en.papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/)  
 
 ## TL;DR
 

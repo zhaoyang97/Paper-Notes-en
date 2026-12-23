@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d88fba566863bd51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Multilingual Multimodal Machine Translation with Speech-Text Fusion
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.21646](https://arxiv.org/abs/2602.21646)  
 **Code**: [https://github.com/yxduir/LLM-SRT](https://github.com/yxduir/LLM-SRT)  
 **Area**: Multimodal Translation / Speech  
-**Keywords**: Speech-guided translation, Multimodal LLM, Self-evolution, TTS, Multilingual translation
+**Keywords**: Speech-guided translation, Multimodal LLM, Self-evolution, TTS, Multilingual translation  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/](https://en.papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/)  
 
 ## TL;DR
 The authors propose the Speech-guided Machine Translation (SMT) framework, which utilizes TTS to synthesize speech from source text as a joint input with text for MLLM translation. A self-evolution mechanism automatically filters beneficial synthesized speech samples for continuous training. Ours achieves SOTA on Multi30K, surpassing all MMT methods, and reaches average SOTA across 108 translation directions in FLORES-200 with only 9B parameters.

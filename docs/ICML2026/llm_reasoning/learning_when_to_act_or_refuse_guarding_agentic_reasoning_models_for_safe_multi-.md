@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b754373848b2461f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/learning_when_to_act_or_refuse_guarding_agentic_reasoning_models_for_safe_multi-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/learning_when_to_act_or_refuse_guarding_agentic_reasoning_models_for_safe_multi-/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOSAIC: Learning When to Act or Refuse — Guarding Agentic Reasoning Models for Safe Multi-step Tool Use
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b754373848b2461f
 **Code**: TBD  
 **Area**: LLM Safety / Agent / Tool Use  
 **Keywords**: Agent Safety, Tool Use, Explicit Safety Checks, Pairwise Preference RL, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/learning_when_to_act_or_refuse_guarding_agentic_reasoning_models_for_safe_multi-/](https://en.papernotes.org/ICML2026/llm_reasoning/learning_when_to_act_or_refuse_guarding_agentic_reasoning_models_for_safe_multi-/)  
 
 ## TL;DR
 MOSAIC transforms "safety decision-making" from an implicit byproduct of reasoning into an explicit first-class action within a plan-check-act/refuse loop (featuring `<safety_thoughts>` and `refusal_tool`). It utilizes pairwise trajectory preferences analyzed by an LLM judge combined with GRPO training. On Qwen2.5-7B, Qwen3-4B-Thinking, and Phi-4, it achieves a 50% reduction in harmful behaviors in zero-shot OOD scenarios, a 20% increase in prompt injection rejection rates, and decreased privacy leakage—all while maintaining utility on benign tasks.

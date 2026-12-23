@@ -15,13 +15,17 @@ content_hash: a87e3812f0be5f04
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEMS: MOLECULAR STRUCTURE ELUCIDATION AS LEARNED SEARCH OVER ISOMER GRAPHS
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.23617](https://arxiv.org/abs/2610.23617)  
 **OpenReview**: [https://openreview.net/forum?id=BnxBls3w8x](https://openreview.net/forum?id=BnxBls3w8x)  
 **Area**: Computational Biology  
-**Keywords**: Molecular Structure Elucidation, Tandem Mass Spectrometry, Isomer Graph Search, Molecular Fingerprints, 2-Switch Bond Edits
+**Keywords**: Molecular Structure Elucidation, Tandem Mass Spectrometry, Isomer Graph Search, Molecular Fingerprints, 2-Switch Bond Edits  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/](https://en.papernotes.org/ICLR2027/computational_biology/gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs/)  
 
 ## TL;DR
 This paper introduces GEMS, which casts known-formula small-molecule structure elucidation from tandem mass spectra (MS/MS) as learned search over isomer graphs: by aligning frozen MIST fingerprint predictions to the exact atoms and bonds generating each candidate's local substructures, a neural policy scores all valid formula- and valence-preserving 2-switch bond edits in a single forward pass, achieving leading Hit@1/Hit@10 of 29.64%/50.81% on NPLIB1 and 30.22%/41.33% on MassSpecGym while running end to end on NPLIB1 in ~3.3 minutes (versus 26.2 hours for FRIGID).

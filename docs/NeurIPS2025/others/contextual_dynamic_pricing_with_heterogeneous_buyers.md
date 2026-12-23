@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 450319efb494a746
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual Dynamic Pricing with Heterogeneous Buyers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.09513](https://arxiv.org/abs/2512.09513)  
 **Area**: Others
-**Keywords**: Dynamic Pricing, Heterogeneous Buyers, Contextual Bandits, Posterior Sampling, Disagreement Coefficient, Lipschitz Bandits
+**Keywords**: Dynamic Pricing, Heterogeneous Buyers, Contextual Bandits, Posterior Sampling, Disagreement Coefficient, Lipschitz Bandits  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/](https://en.papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/)  
 
 ## TL;DR
 This paper presents the first systematic study of contextual dynamic pricing with heterogeneous buyers of $K_\star$ unknown types. It proposes an Optimistic Posterior Sampling (OPS)-based algorithm achieving an $\tilde{O}(K_\star\sqrt{dT})$ regret bound (optimal in $d$ and $T$), and further introduces ZoomV—a variance-aware adaptive discretization algorithm—achieving the optimal $\tilde{O}(\sqrt{K_\star T})$ regret in the non-contextual setting.

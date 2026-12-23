@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 744dcbcd30c7894f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/information_theoretic_learning_for_diffusion_models_with_warm_start/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/information_theoretic_learning_for_diffusion_models_with_warm_start/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Theoretic Learning for Diffusion Models with Warm Start
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20903](https://arxiv.org/abs/2510.20903)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Diffusion Models, Likelihood Estimation, information theory, Fisher Divergence, Warm Start
+**Keywords**: Diffusion Models, Likelihood Estimation, information theory, Fisher Divergence, Warm Start  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/information_theoretic_learning_for_diffusion_models_with_warm_start/](https://en.papernotes.org/NeurIPS2025/image_generation/information_theoretic_learning_for_diffusion_models_with_warm_start/)  
 
 ## TL;DR
 

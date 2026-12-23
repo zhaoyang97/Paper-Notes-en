@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f21efd95f5f78853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-ControlNet: Training-Free Fusion of Multiple Conditions for Text-to-Image Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=89j1hUxOiF](https://openreview.net/forum?id=89j1hUxOiF)  
 **Code**: None  
 **Area**: Diffusion Models / Controllable Image Generation  
-**Keywords**: Multi-condition controllable generation, ControlNet, Training-free fusion, Feature variance, KV injection
+**Keywords**: Multi-condition controllable generation, ControlNet, Training-free fusion, Feature variance, KV injection  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/](https://en.papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/)  
 
 ## TL;DR
 This paper proposes Cross-ControlNet, a **completely training-free** multi-condition T2I framework. Grounded in two observations—natural spatial alignment of intermediate features across ControlNet branches and quantifiable condition strength via variance—the framework utilizes PixFusion (pixel-level variance-guided fusion), ChannelFusion (channel-level consistency ratio gated fusion), and KV-Injection (FG/BG decoupled KV injection) to fuse multi-path control signals during inference. It achieves approximately a 5.4% mIoU improvement over the strongest training-free baseline under conflicting conditions and generalizes to FLUX (DiT architecture) at zero cost.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 79e2d98f4a373bbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human3R: Everyone Everywhere All at Once
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 79e2d98f4a373bbb
 **Code**: [fanegg.github.io/Human3R](https://fanegg.github.io/Human3R)  
 **Area**: Human Understanding  
 **Keywords**: Human Mesh Recovery, Global Human Motion Estimation, 4D Reconstruction Foundation Model, CUT3R, Visual Prompt Tuning, Online Feed-forward Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/](https://en.papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/)  
 
 ## TL;DR
 Human3R freezes the online 4D reconstruction foundation model CUT3R and uses Visual Prompt Tuning (VPT) to insert "human prompts." This allows the model to simultaneously output multi-person SMPL-X meshes (everyone), dense scene point clouds (everywhere), and camera trajectories (all-at-once) in a single feed-forward pass at 15 FPS with 8 GB VRAM, reaching SOTA after training on a single GPU for just one day.

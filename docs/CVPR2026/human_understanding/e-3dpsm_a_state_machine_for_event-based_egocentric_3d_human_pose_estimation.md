@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89b527cbbb657384
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/e-3dpsm_a_state_machine_for_event-based_egocentric_3d_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/e-3dpsm_a_state_machine_for_event-based_egocentric_3d_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-3DPSM: A State Machine for Event-Based Egocentric 3D Human Pose Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08543](https://arxiv.org/abs/2604.08543)  
 **Code**: [https://4dqv.mpi-inf.mpg.de/E-3DPSM/](https://4dqv.mpi-inf.mpg.de/E-3DPSM/)  
 **Area**: Human Understanding  
-**Keywords**: Event camera, Egocentric pose estimation, State space model, 3D human pose, Temporal consistency
+**Keywords**: Event camera, Egocentric pose estimation, State space model, 3D human pose, Temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/e-3dpsm_a_state_machine_for_event-based_egocentric_3d_human_pose_estimation/](https://en.papernotes.org/CVPR2026/human_understanding/e-3dpsm_a_state_machine_for_event-based_egocentric_3d_human_pose_estimation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6601826d00ba9143
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/human_knowledge_integrated_multi-modal_learning_for_single_source_domain_general/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/human_knowledge_integrated_multi-modal_learning_for_single_source_domain_general/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Knowledge Integrated Multi-modal Learning for Single Source Domain Generalization
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12369](https://arxiv.org/abs/2603.12369)  
 **Code**: [GitHub](https://github.com/IMPACTLabASU/GenEval)  
 **Area**: Medical Imaging  
-**Keywords**: domain generalization, vision-language model, diabetic retinopathy, conformal inference, LoRA
+**Keywords**: domain generalization, vision-language model, diabetic retinopathy, conformal inference, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/human_knowledge_integrated_multi-modal_learning_for_single_source_domain_general/](https://en.papernotes.org/CVPR2025/medical_imaging/human_knowledge_integrated_multi-modal_learning_for_single_source_domain_general/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb582b5e5594e77b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/) for clean math rendering, diagrams, and cross-venue search.
+
 # "My life is miserable, have to sign 500 autographs everyday": Exposing Humblebragging, the Brags in Disguise
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.20057](https://arxiv.org/abs/2412.20057)  
 **Code**: [Yes (GitHub)](https://github.com/SharathHN/HB-24)  
 **Area**: Other  
-**Keywords**: Humblebragging, Text Classification, Sarcasm Detection, Synthetic Data, LLM
+**Keywords**: Humblebragging, Text Classification, Sarcasm Detection, Synthetic Data, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/](https://en.papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/)  
 
 ## TL;DR
 

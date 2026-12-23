@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 065f3af4cbb48e64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/) for clean math rendering, diagrams, and cross-venue search.
+
 # The False Promise of Zero-Shot Super-Resolution in Machine-Learned Operators
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hkF7ZM7fEp](https://openreview.net/forum?id=hkF7ZM7fEp)  
 **Code**: https://github.com/msakarvadia/operator_aliasing  
 **Area**: Scientific Machine Learning / Neural Operators / PDE Modeling  
-**Keywords**: Fourier Neural Operator, Zero-Shot Super-Resolution, Aliasing, Multi-resolution Inference, PDE Solver Operators
+**Keywords**: Fourier Neural Operator, Zero-Shot Super-Resolution, Aliasing, Multi-resolution Inference, PDE Solver Operators  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/](https://en.papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/)  
 
 ## TL;DR
 This paper systematically refutes the promise of "zero-shot super-resolution" for Machine-Learned Operators (MLOs) such as the Fourier Neural Operator (FNO). By decomposing multi-resolution inference into two sub-capabilities—"resolution interpolation" and "frequency information extrapolation"—the authors find that FNO fails at both and exhibits severe aliasing. Neither physical constraints nor band-limited learning effectively addresses this issue. Finally, a simple yet effective multi-resolution training protocol is proposed, achieving robust cross-resolution generalization using a minimal amount of high-resolution data.

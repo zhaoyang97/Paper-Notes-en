@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 136f0d79f43883c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # EfficientMonoHair: Fast Strand-Level Reconstruction from Monocular Video via Multi-View Direction Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_EfficientMonoHair_Fast_Strand-Level_Reconstruction_from_Monocular_Video_via_Multi-View_Direction_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Strand-level hair reconstruction, monocular video, multi-view direction fusion, parallel growth, implicit-explicit hybrid
+**Keywords**: Strand-level hair reconstruction, monocular video, multi-view direction fusion, parallel growth, implicit-explicit hybrid  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/](https://en.papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/)  
 
 ## TL;DR
 Building upon the implicit-explicit hybrid pipeline of MonoHair, EfficientMonoHair introduces Fast Patch-based Multi-View Orientation Fusion (FPMVO) to aggregate multi-view candidate directions in a single pass instead of performing exhaustive per-frame searches, and Parallel Hair Growth (PHG), which relaxes voxel occupancy constraints to allow tens of thousands of strands to grow simultaneously on the GPU. This slashes the computational time of strand-level hair reconstruction from monocular video from 4–9 hours to approximately 23–50 minutes (yielding a ~28× speedup in the outer orientation optimization stage and a ~6–8× overall speedup) while maintaining geometric accuracy on par with the state-of-the-art.

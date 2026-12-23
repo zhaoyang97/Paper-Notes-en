@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4b655227c8cc88b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATEX-CF: Attack-Informed Counterfactual Explanations for Graph Neural Networks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a4b655227c8cc88b
 **Code**: [https://github.com/zhangyuo/ATEX_CF](https://github.com/zhangyuo/ATEX_CF)  
 **Area**: Safety  
 **Keywords**: Graph Neural Networks, Counterfactual Explanations, Adversarial Attacks, Explainability, Graph Structure Perturbations  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/](https://en.papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93fbf515de37b019
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/healing_entropy_collapse_enhancing_exploration_in_few-shot_rlvr_via_hybrid-domai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/healing_entropy_collapse_enhancing_exploration_in_few-shot_rlvr_via_hybrid-domai/) for clean math rendering, diagrams, and cross-venue search.
+
 # HEALing Entropy Collapse: Enhancing Exploration in Few-Shot RLVR via Hybrid-Domain Entropy Dynamics Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17928](https://arxiv.org/abs/2604.17928)  
 **Code**: [https://github.com/XMUDeepLIT/HEAL](https://github.com/XMUDeepLIT/HEAL)  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: RLVR, Entropy Collapse, Few-Shot Reinforcement Learning, Cross-Domain Alignment, Exploration Diversity
+**Keywords**: RLVR, Entropy Collapse, Few-Shot Reinforcement Learning, Cross-Domain Alignment, Exploration Diversity  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/healing_entropy_collapse_enhancing_exploration_in_few-shot_rlvr_via_hybrid-domai/](https://en.papernotes.org/ACL2026/reinforcement_learning/healing_entropy_collapse_enhancing_exploration_in_few-shot_rlvr_via_hybrid-domai/)  
 
 ## TL;DR
 

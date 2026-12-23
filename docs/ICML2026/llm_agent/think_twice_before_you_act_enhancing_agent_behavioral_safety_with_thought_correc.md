@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff35229e0c3daf19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Twice Before You Act: Enhancing Agent Behavioral Safety with Thought Correction
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.11063](https://arxiv.org/abs/2505.11063)  
 **Code**: https://huggingface.co/WhitzardAgent/Thought-Aligner-7B  
 **Area**: LLM Agent / Agent Safety / Behavioral Guardrails  
-**Keywords**: Thought-Aligner, Thought-level Intervention, Agent Safety, Preference Contrastive Learning, ReAct
+**Keywords**: Thought-Aligner, Thought-level Intervention, Agent Safety, Preference Contrastive Learning, ReAct  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/](https://en.papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/)  
 
 ## TL;DR
 This paper proposes Thought-Aligner—a lightweight (1.5B/7B) plug-and-play safety model that performs causal debiasing of intermediate thoughts within the LLM agent's think-act-observe loop. By intervening before actions are executed, it improves the behavioral safety rate of six mainstream LLMs from approximately 50% to approximately 90% on ToolEmu/Agent-SafetyBench, while simultaneously increasing helpfulness by about 5%.

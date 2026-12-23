@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f8251b82f0775ade
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Share Beliefs, I Adapt: Progressive Heterogeneous Collaborative Perception
 
 **Conference**: ICCV2025
 **arXiv**: [2509.09310](https://arxiv.org/abs/2509.09310)  
 **Code**: [GitHub](https://github.com/sihaoo1/PHCP)  
 **Area**: Other
-**Keywords**: heterogeneous collaborative perception, few-shot domain adaptation, self-training, pseudo labels, inference-time adaptation
+**Keywords**: heterogeneous collaborative perception, few-shot domain adaptation, self-training, pseudo labels, inference-time adaptation  
+**Web**: [https://en.papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/](https://en.papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/)  
 
 ## TL;DR
 This paper proposes PHCP, the first framework that addresses the domain gap in heterogeneous collaborative perception at inference time. By leveraging collaborating agents' pseudo labels for few-shot unsupervised domain adaptation, PHCP trains lightweight adapters via self-training to align feature spaces—requiring no joint training—and achieves near-SOTA (HEAL) performance on OPV2V with only a small number of unlabeled samples.

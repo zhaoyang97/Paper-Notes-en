@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 870f01ca18194f41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysicsCorrect: A Training-Free Approach for Stable Neural PDE Simulations
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2507.02227](https://arxiv.org/abs/2507.02227)  
 **Code**: [https://github.com/summerwine668/PhysicsCorrect](https://github.com/summerwing668/PhysicsCorrect)  
 **Area**: Scientific Computing / PDE Solving
-**Keywords**: Neural PDE Solver, Error Accumulation, Predict-Correct, Training-Free, Jacobian Caching
+**Keywords**: Neural PDE Solver, Error Accumulation, Predict-Correct, Training-Free, Jacobian Caching  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/](https://en.papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/)  
 
 ## TL;DR
 This paper proposes PhysicsCorrect, a training-free correction framework that models PDE residual correction as a linearized inverse problem and precomputes a cached pseudoinverse. At inference time, it achieves up to 100× error reduction with less than 5% computational overhead, and is applicable to arbitrary pretrained neural operators including FNO, UNet, and ViT.

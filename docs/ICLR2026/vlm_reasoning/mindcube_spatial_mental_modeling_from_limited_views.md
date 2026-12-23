@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 293a1853c16df2e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindCube: Spatial Mental Modeling from Limited Views
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 293a1853c16df2e5
 **Code**: [Project Page / Code / Dataset Released](https://openreview.net/forum?id=0FhrtdKLtD)  
 **Area**: Multimodal VLM / Spatial Reasoning / Benchmark + Training  
 **Keywords**: Spatial Mental Model, Cognitive Map, View Interpolation, map-then-reason, GRPO, VLM Spatial Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/)  
 
 ## TL;DR
 The MindCube benchmark (21,154 questions / 3,268 images) is proposed to systematically expose the deficiency of VLMs in "reconstructing unseen spaces from limited views," where they perform near random guessing. A "map-then-reason" (SFT + RL) scheme is introduced, where the model first draws a cognitive map and then reasons upon it, improving the accuracy of Qwen2.5-VL-3B from 37.8% to 61.3%.

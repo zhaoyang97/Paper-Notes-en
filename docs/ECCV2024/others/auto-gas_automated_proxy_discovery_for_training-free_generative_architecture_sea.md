@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: f6a595a3ea50bc38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-GAS: Automated Proxy Discovery for Training-Free Generative Architecture Search
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/lliai/Auto-GAS](https://github.com/lliai/Auto-GAS)  
 **Area**: Others  
-**Keywords**: Generative Architecture Search, Training-Free Proxies, Evolutionary Algorithms, GAN Compression, Zero-Cost Proxies
+**Keywords**: Generative Architecture Search, Training-Free Proxies, Evolutionary Algorithms, GAN Compression, Zero-Cost Proxies  
+**Web**: [https://en.papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/](https://en.papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)  
 
 ## TL;DR
 

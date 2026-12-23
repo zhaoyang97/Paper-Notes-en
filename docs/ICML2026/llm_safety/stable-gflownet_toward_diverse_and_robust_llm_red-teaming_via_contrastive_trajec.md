@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ae30797d902338a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.00553](https://arxiv.org/abs/2605.00553)  
 **Code**: Links not disclosed in the paper  
 **Area**: Safety  
-**Keywords**: Red-Teaming, GFlowNet, Trajectory Balance, Contrastive Objective, Noisy Gradient Pruning
+**Keywords**: Red-Teaming, GFlowNet, Trajectory Balance, Contrastive Objective, Noisy Gradient Pruning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/](https://en.papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/)  
 
 ## TL;DR
 This paper identifies two major sources of instability in existing GFlowNet red-teaming: the high variance from partition function $Z_\theta$ estimation and the mode collapse triggered by noisy rewards from toxicity classifiers on OOD gibberish text. By introducing three simple components—a pairwise contrastive objective (CTB) to eliminate $Z$, Noisy Gradient Pruning (NGP) to filter uninformative pairs, and a Min-K Fluency Stabilizer (MKS) to exclude gibberish—ours increases the number of unique attacks from 17 to 134 (approx. 7×) on Qwen2.5-1.5B while maintaining an ASR of 92%, significantly outperforming baselines in cross-model and cross-defense transferability.

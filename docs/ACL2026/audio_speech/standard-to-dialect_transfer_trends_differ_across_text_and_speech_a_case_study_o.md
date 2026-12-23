@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e9f9b030a6cf41b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Standard-to-Dialect Transfer Trends Differ across Text and Speech: A Case Study on Intent and Topic Classification in German Dialects
 
 **Conference**: ACL2026  
 **arXiv**: [2510.07890](https://arxiv.org/abs/2510.07890)  
 **Code**: https://github.com/mainlp/dialects-text-vs-speech  
 **Area**: Speech / Dialect NLP  
-**Keywords**: Dialect Transfer, Speech Understanding, Intent Classification, ASR Cascade, German Dialects
+**Keywords**: Dialect Transfer, Speech Understanding, Intent Classification, ASR Cascade, German Dialects  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/](https://en.papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/)  
 
 ## TL;DR
 This paper systematically compares three transfer paths—text, speech, and ASR cascade—using German-Bavarian intent classification and German-Swiss German topic classification. The study finds that optimal solutions for standard language do not necessarily apply to dialects: while text models excel on standard German, speech models are generally more robust on dialectal input.

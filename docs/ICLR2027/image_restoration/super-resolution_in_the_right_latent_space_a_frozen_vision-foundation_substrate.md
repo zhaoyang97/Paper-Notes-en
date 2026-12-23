@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: ccab570614c272ca
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Super-Resolution in the Right Latent Space: A Frozen Vision-Foundation Substrate
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04781](https://arxiv.org/abs/2610.04781)  
 **OpenReview**: [https://openreview.net/forum?id=TWHGQoKsP3](https://openreview.net/forum?id=TWHGQoKsP3)  
 **Area**: Image Restoration  
-**Keywords**: real-world super-resolution, representation autoencoder, frozen vision foundation model, multi-layer feature fusion, adversarial training
+**Keywords**: real-world super-resolution, representation autoencoder, frozen vision foundation model, multi-layer feature fusion, adversarial training  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/](https://en.papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/)  
 
 ## TL;DR
 RAESR replaces pixel and VAE latent spaces with 23 fused layers of a frozen DINOv3-L encoder and trains a single 415M one-pass ViT decoder supervised by a multi-layer frozen DINOv3-B relativistic critic, achieving state-of-the-art fidelity-perception and efficiency-perception trade-offs across RealSR, DRealSR, LSDIR, and DIV2K-Val at 37.2 ms per $512\times 512$ image on a single H20 GPU.

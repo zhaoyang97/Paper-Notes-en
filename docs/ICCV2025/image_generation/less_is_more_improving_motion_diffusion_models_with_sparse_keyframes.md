@@ -9,12 +9,16 @@ date: 2026-05-08
 content_hash: b0fb189c23c6b6aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less is More: Improving Motion Diffusion Models with Sparse Keyframes
 
 > **Conference**: ICCV 2025
 > **arXiv**: [2503.13859](https://arxiv.org/abs/2503.13859)
 > **Area**: Motion Generation · Diffusion Models · Keyframes
-> **Keywords**: motion diffusion, sparse keyframes, masking-interpolation, Visvalingam-Whyatt, Lipschitz MLP
+> **Keywords**: motion diffusion, sparse keyframes, masking-interpolation, Visvalingam-Whyatt, Lipschitz MLP  
+> **Web**: [https://en.papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/](https://en.papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/)  
 
 ## TL;DR
 

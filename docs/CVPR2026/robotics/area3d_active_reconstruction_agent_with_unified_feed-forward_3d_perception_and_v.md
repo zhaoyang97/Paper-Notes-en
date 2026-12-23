@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 823855e0dfcb0c24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # AREA3D: Active Reconstruction Agent with Unified Feed-Forward 3D Perception and Vision-Language Guidance
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 823855e0dfcb0c24
 **Code**: TBD  
 **Area**: Robotics  
 **Keywords**: Active Reconstruction, Feed-Forward 3D Models, Vision-Language Models, Uncertainty Field, Next-Best-View  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/](https://en.papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/)  
 
 ## TL;DR
 AREA3D is an active 3D reconstruction agent. It decouples the decision of "where to look next" into two complementary signals—geometric confidence provided by a feed-forward 3D model (indicating areas already clearly perceived) and semantic reasoning provided by a VLM (identifying potentially occluded or unobserved regions). These signals are fused on a voxel grid to form a unified "where-to-look" uncertainty field. Subsequently, a greedy strategy with visibility constraints is employed to select the most valuable viewpoints under a tight viewpoint budget, enabling high-fidelity geometric reconstruction from sparse observations.

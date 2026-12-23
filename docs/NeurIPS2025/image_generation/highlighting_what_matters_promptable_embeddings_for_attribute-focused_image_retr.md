@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 549984f5cf17256f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/highlighting_what_matters_promptable_embeddings_for_attribute-focused_image_retr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/highlighting_what_matters_promptable_embeddings_for_attribute-focused_image_retr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Highlighting What Matters: Promptable Embeddings for Attribute-Focused Image Retrieval
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 549984f5cf17256f
 **Authors**: Siting Li, Xiang Gao, Simon Shaolei Du
 **Code**: N/A  
 **Area**: Computer Vision / Image Retrieval
-**Keywords**: attribute-focused retrieval, promptable image embeddings, CLIP, multimodal large language models, text-to-image retrieval
+**Keywords**: attribute-focused retrieval, promptable image embeddings, CLIP, multimodal large language models, text-to-image retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/highlighting_what_matters_promptable_embeddings_for_attribute-focused_image_retr/](https://en.papernotes.org/NeurIPS2025/image_generation/highlighting_what_matters_promptable_embeddings_for_attribute-focused_image_retr/)  
 
 ## TL;DR
 

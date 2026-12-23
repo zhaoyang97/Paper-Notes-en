@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 09987961967e45b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucination Reduction with CASAL: Contrastive Activation Steering for Amortized Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 09987961967e45b3
 **Code**: [https://github.com/facebookresearch/CASAL](https://github.com/facebookresearch/CASAL)  
 **Area**: Hallucination Mitigation / Interpretability / Representation Engineering  
 **Keywords**: Hallucination, Activation Steering, Amortized Optimization, Knowledge Boundary, Representation Loss, MoE  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/](https://en.papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/)  
 
 ## TL;DR
 CASAL "amortizes" inference-time activation steering into model weights—by training only a sub-module of a single layer using only representation loss (without cross-entropy), the LLM learns to "answer what it knows and abstain from what it doesn't." This reduces hallucination rates by 30%–40% on multiple short-form QA benchmarks while requiring ~30× less compute and ~20× less data than LoRA-style baselines.

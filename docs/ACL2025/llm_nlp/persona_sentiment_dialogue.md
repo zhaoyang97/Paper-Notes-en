@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 361a1ab2c72cf5d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Persona Sentiment Sensitivity in Personalized Dialogue Generation
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 361a1ab2c72cf5d4
 - **Code**: [GitHub](https://github.com/imsongpasimin/PesonaSensitivity)
 - **Area**: NLP Generation / Dialogue Systems / Persona
 - **Keywords**: Personalized Dialogue, Persona Sentiment, Polarity Sensitivity, LLM Robustness, ConvAI2
+- **Web**: [https://en.papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/](https://en.papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/)
 
 ## TL;DR
 

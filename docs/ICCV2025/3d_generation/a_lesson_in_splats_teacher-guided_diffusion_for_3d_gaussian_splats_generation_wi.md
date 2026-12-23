@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3c17ec02ed28051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Lesson in Splats: Teacher-Guided Diffusion for 3D Gaussian Splats Generation with 2D Supervision
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.00623](https://arxiv.org/abs/2412.00623)  
 **Code**: [https://lesson-in-splats.github.io/](https://lesson-in-splats.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian Splatting, Diffusion Models, 2D Supervision, Teacher Guidance, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Diffusion Models, 2D Supervision, Teacher Guidance, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/](https://en.papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/)  
 
 ## TL;DR
 This paper proposes a novel framework for training 3D diffusion models using only 2D image supervision. By employing a deterministic 3D reconstruction model as a "noisy teacher" to generate 3D noisy samples, and combining a multi-step denoising strategy with cycle-consistency regularization, the proposed method achieves 3D Gaussian Splatting generation quality that surpasses the teacher model (PSNR gain of 0.5–0.85).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d90282140a855b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/tkg-dm_training-free_chroma_key_content_generation_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/tkg-dm_training-free_chroma_key_content_generation_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # TKG-DM: Training-Free Chroma Key Content Generation Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15580](https://arxiv.org/abs/2411.15580)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Chroma key, Foreground-background separation, Initial noise manipulation, Training-free, Channel mean shift
+**Keywords**: Chroma key, Foreground-background separation, Initial noise manipulation, Training-free, Channel mean shift  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/tkg-dm_training-free_chroma_key_content_generation_diffusion_model/](https://en.papernotes.org/CVPR2025/image_generation/tkg-dm_training-free_chroma_key_content_generation_diffusion_model/)  
 
 ## TL;DR
 

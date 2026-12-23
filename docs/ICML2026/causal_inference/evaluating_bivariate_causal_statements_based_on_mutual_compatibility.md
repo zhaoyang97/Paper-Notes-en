@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 8963f5948e8ba1a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Bivariate Causal Statements Based on Mutual Compatibility
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 8963f5948e8ba1a7
 **Code**: https://github.com/ejahn17/compatibility-scores  
 **Area**: Causal Inference / Causal Discovery Evaluation / LLM Causal Reasoning  
 **Keywords**: Bivariate causal statements, compatibility scores, confounding backdoors, LLM causal evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/](https://en.papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/)  
 
 ## TL;DR
 This paper addresses scenarios where "only pairwise (bivariate) causal statements are available without ground truth." It proposes two compatibility scores that do not rely on faithfulness: `comp` for linear cases and `incomp` for graph structures. By determining whether the multivariate model formed by stitching these pairwise statements requires "anomalous extra confounding" to explain the observed covariance, the method identifies incorrect causal claims and uses it to score LLM causal outputs.

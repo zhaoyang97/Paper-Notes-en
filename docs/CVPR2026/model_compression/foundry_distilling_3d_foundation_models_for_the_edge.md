@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f548e9d7c2d01dde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/foundry_distilling_3d_foundation_models_for_the_edge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/foundry_distilling_3d_foundation_models_for_the_edge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundry: Distilling 3D Foundation Models for the Edge
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.20721](https://arxiv.org/abs/2511.20721)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Foundation model distillation, 3D point clouds, SuperToken, representation space compression, edge deployment
+**Keywords**: Foundation model distillation, 3D point clouds, SuperToken, representation space compression, edge deployment  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/foundry_distilling_3d_foundation_models_for_the_edge/](https://en.papernotes.org/CVPR2026/model_compression/foundry_distilling_3d_foundation_models_for_the_edge/)  
 
 ## TL;DR
 

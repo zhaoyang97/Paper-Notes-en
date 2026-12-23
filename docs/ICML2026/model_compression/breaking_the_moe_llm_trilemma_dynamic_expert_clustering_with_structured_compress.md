@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab358d0128206220
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/breaking_the_moe_llm_trilemma_dynamic_expert_clustering_with_structured_compress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/breaking_the_moe_llm_trilemma_dynamic_expert_clustering_with_structured_compress/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the MoE LLM Trilemma: Dynamic Expert Clustering with Structured Compression
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.02345](https://arxiv.org/abs/2510.02345)  
 **Code**: https://github.com/szdtzpj/Breaking_the_moe_trilemma (Available)  
 **Area**: Model Compression / MoE LLM / System Optimization  
-**Keywords**: Mixture-of-Experts, Dynamic Expert Clustering, Low-rank Residuals, Hierarchical Routing, Heterogeneous Precision
+**Keywords**: Mixture-of-Experts, Dynamic Expert Clustering, Low-rank Residuals, Hierarchical Routing, Heterogeneous Precision  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/breaking_the_moe_llm_trilemma_dynamic_expert_clustering_with_structured_compress/](https://en.papernotes.org/ICML2026/model_compression/breaking_the_moe_llm_trilemma_dynamic_expert_clustering_with_structured_compress/)  
 
 ## TL;DR
 To address the "load imbalance – parameter redundancy – communication overhead" trilemma in MoE LLMs, this paper proposes a unified framework: using online clustering based on "parameter + activation" dual similarity to group experts. Within groups, structured compression (~5×) is applied via a "shared base matrix + low-rank residuals." This is combined with two-stage hierarchical routing ("select group then select expert"), FP16/INT4 heterogeneous precision, and offline offloading of idle groups. On GLUE/WikiText-103, Ours matches standard MoE performance with ~80% parameter reduction, 10–20% throughput gain, and a 3× reduction in expert load variance.

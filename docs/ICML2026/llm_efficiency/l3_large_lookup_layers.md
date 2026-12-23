@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb8f67f771044936
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/l3_large_lookup_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/l3_large_lookup_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # L$^3$: Large Lookup Layers
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21461](https://arxiv.org/abs/2601.21461)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Sparse Architectures  
-**Keywords**: Sparse models, static routing, embedding lookup, LZW allocation, CPU offload
+**Keywords**: Sparse models, static routing, embedding lookup, LZW allocation, CPU offload  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/l3_large_lookup_layers/](https://en.papernotes.org/ICML2026/llm_efficiency/l3_large_lookup_layers/)  
 
 ## TL;DR
 The paper proposes L$^3$ (Large Lookup Layer), generalizing the tokenizer embedding table into "large lookup layers" that can be inserted into the decoder. By using **static routing** based on token IDs to retrieve a set of learned key/value embeddings and performing attention-based aggregation using the current hidden state, it achieves a higher level of model sparsity without the pain points of MoE (dynamic routing, auxiliary losses, offloading challenges). It outperforms dense models with equivalent compute and MoEs with equivalent sparsity across 800M–2.6B active parameters.

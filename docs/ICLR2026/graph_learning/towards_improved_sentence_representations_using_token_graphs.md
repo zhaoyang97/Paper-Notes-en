@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26fe2a6a932cd731
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Improved Sentence Representations using Token Graphs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.03389](https://arxiv.org/abs/2603.03389)  
 **Code**: [https://github.com/ipsitmantri/GLOT](https://github.com/ipsitmantri/GLOT)  
 **Area**: NLP / Graph Learning  
-**Keywords**: Sentence Representations, Graph Neural Networks, Token Graphs, Pooling, Frozen LLMs
+**Keywords**: Sentence Representations, Graph Neural Networks, Token Graphs, Pooling, Frozen LLMs  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/](https://en.papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/)  
 
 ## TL;DR
 The authors propose Glot, a lightweight structure-aware pooling module that constructs latent similarity graphs from the token-level hidden states of frozen LLMs. These are refined via GNNs and aggregated into sentence representations, achieving performance competitive with fine-tuning on GLUE/MTEB while requiring 20× fewer parameters and 100× faster training.

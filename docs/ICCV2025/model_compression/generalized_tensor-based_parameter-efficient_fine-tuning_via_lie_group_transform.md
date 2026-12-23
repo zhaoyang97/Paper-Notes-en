@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 793f614145c3f4a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Tensor-based Parameter-Efficient Fine-Tuning via Lie Group Transformations
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.00851](https://arxiv.org/abs/2504.00851)  
 **Code**: [https://github.com/Chongjie-Si/Subspace-Tuning](https://github.com/Chongjie-Si/Subspace-Tuning)  
 **Area**: Parameter-Efficient Fine-Tuning / Model Compression
-**Keywords**: PEFT, LoRA, Lie Group, High-Dimensional Parameter Space, Convolutional Kernel Fine-Tuning
+**Keywords**: PEFT, LoRA, Lie Group, High-Dimensional Parameter Space, Convolutional Kernel Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/](https://en.papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/)  
 
 ## TL;DR
 

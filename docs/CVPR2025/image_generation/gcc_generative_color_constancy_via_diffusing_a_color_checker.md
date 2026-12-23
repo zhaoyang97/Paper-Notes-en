@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63af737331114570
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/) for clean math rendering, diagrams, and cross-venue search.
+
 # GCC: Generative Color Constancy via Diffusing a Color Checker
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.17435](https://arxiv.org/abs/2502.17435)  
 **Code**: Yes (planned to be open-source, including training/inference code and pre-trained weights)  
 **Area**: Diffusion Models  
-**Keywords**: Color Constancy, Diffusion Models, Color Checker Generation, Illuminant Estimation, Cross-camera Generalization
+**Keywords**: Color Constancy, Diffusion Models, Color Checker Generation, Illuminant Estimation, Cross-camera Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/](https://en.papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/)  
 
 ## TL;DR
 GCC leverages the image priors of pre-trained diffusion models to estimate illuminant color by generating a color checker reflecting scene illumination via inpainting. Incorporating Laplacian decomposition to preserve structural details while adapting to illumination variations, it demonstrates superior generalization capabilities in cross-camera scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 337fe8ceac984d5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computational Narrative Understanding for Expressive Text-to-Speech
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2509.04072](https://arxiv.org/abs/2509.04072)  
 **Code**: [GitHub](https://github.com/deezer/libriquote)  
 **Area**: Speech Synthesis / Expressive TTS  
-**Keywords**: Audiobooks, Expressive Speech, Narrative Understanding, Character Dialogue, Dataset
+**Keywords**: Audiobooks, Expressive Speech, Narrative Understanding, Character Dialogue, Dataset  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/](https://en.papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/)  
 
 ## TL;DR
 

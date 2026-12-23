@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d55952ca735a3304
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15081](https://arxiv.org/abs/2605.15081)  
 **Code**: https://github.com/codefuse-ai/CodeFuse-Embeddings  
 **Area**: Text Embedding / Multilingual Models / Efficient Training  
-**Keywords**: Matryoshka Representation Learning, Multidimensional Nesting, MTEB, Low-resource Languages, Decoder-based Embeddings
+**Keywords**: Matryoshka Representation Learning, Multidimensional Nesting, MTEB, Low-resource Languages, Decoder-based Embeddings  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/](https://en.papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/)  
 
 ## TL;DR
 ML-Embed extends the Matryoshka concept from one dimension (representation dimension) to **three dimensions**—implementing full-stack nested training across embedding parameters (MEL), model depth (MLL), and representation dimension (MRL). Simultaneously, it constructs a multilingual training set of 50 million samples covering 282 natural languages and 40 programming languages. A family of open-source models (140M-8B) is released, achieving first place on 9 out of 17 MTEB benchmarks, with improvements of $+22.89$ in Polish and $+6.88$ in Vietnamese.

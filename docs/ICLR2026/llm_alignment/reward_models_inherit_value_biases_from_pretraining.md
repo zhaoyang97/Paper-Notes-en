@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0cd4b8e62e8e3016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/reward_models_inherit_value_biases_from_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/reward_models_inherit_value_biases_from_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Models Inherit Value Biases from Pretraining
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dT399j1Azv](https://openreview.net/forum?id=dT399j1Azv)  
 **Area**: Alignment RLHF  
-**Keywords**: Reward Model, Value Bias, Pretraining, Interpretability, Psycholinguistics
+**Keywords**: Reward Model, Value Bias, Pretraining, Interpretability, Psycholinguistics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/reward_models_inherit_value_biases_from_pretraining/](https://en.papernotes.org/ICLR2026/llm_alignment/reward_models_inherit_value_biases_from_pretraining/)  
 
 ## TL;DR
 This paper employs an interpretability method of "exhaustive token search + psycholinguistic corpora" to systematically examine 10 mainstream open-source Reward Models (RMs). It finds that RM preferences across multiple human value dimensions—such as "agency vs. communion"—highly depend on the base LLM (Llama series prefers agency; Gemma series prefers communion). These biases are traced back to the log-probabilities of the base models, proving that they are difficult to "wash away" during the preference fine-tuning process.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 88e6b1c0cead275e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 88e6b1c0cead275e
 **Code**: [https://peterbaile.github.io/lag/](https://peterbaile.github.io/lag/)  
 **Area**: LLM Reasoning / Test-time Computation Reuse / Agents  
 **Keywords**: Test-time Reasoning, KV Cache Reuse, Log-Augmented Generation, Multi-hop QA, ReAct Agents  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/](https://en.papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/)  
 
 ## TL;DR
 LAG stores reasoning trajectories from past tasks as logs that "retain only a few tokens, but whose KV values encode the full context." When a new task arrives, these KV values are retrieved and concatenated for direct computation reuse. This allows LLMs to learn from historical experience like humans, simultaneously improving accuracy and efficiency in multi-hop QA and reasoning tasks.

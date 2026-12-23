@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2bafb19ff92b9765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2bafb19ff92b9765
 **Code**: [https://xiaoxinyyx.github.io/augs](https://xiaoxinyyx.github.io/augs)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Radiance Field Enhancement, View-dependent Opacity, Specular Modeling, Inverse Gaussian Projection  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/](https://en.papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/)  
 
 ## TL;DR
 This paper proposes the Augmented Radiance Field (AugS) framework, which explicitly models specular components by designing augmented Gaussian kernels with view-dependent opacity. It introduces an error-driven compensation strategy (2D Gaussian initialization → inverse projection to 3D → joint optimization) as a plug-and-play post-processing step to enhance existing 3DGS scenes. It outperforms SOTA NeRF methods on several datasets while capturing complex lighting using only second-order Spherical Harmonics (SH).

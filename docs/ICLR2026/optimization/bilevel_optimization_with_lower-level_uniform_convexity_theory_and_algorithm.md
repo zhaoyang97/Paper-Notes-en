@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f5745dfc5c13bd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilevel Optimization with Lower-Level Uniform Convexity: Theory and Algorithm
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dJgb3ngAvT](https://openreview.net/forum?id=dJgb3ngAvT)  
 **Code**: https://github.com/MingruiLiu-ML-Lab/bilevel-optimization-lower-level-uniform-convexity  
 **Area**: optimization  
-**Keywords**: bilevel optimization, uniform convexity, implicit differentiation, hypergradient, oracle complexity
+**Keywords**: bilevel optimization, uniform convexity, implicit differentiation, hypergradient, oracle complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/](https://en.papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/)  
 
 ## TL;DR
 This paper bridges the solvable gap between lower-level strong convexity ($p=2$) and general convexity by introducing "lower-level uniform convexity (LLUC, index $p\ge 2$)". It establishes an implicit differentiation theorem under uniform convexity (providing explicit hypergradient formulas and Hölder smoothness) and designs a stochastic algorithm, UniBiO, proving an oracle complexity of $\widetilde{O}(\epsilon^{-5p+6})$ to find an $\epsilon$-stationary point, which recovers the optimal $\widetilde{O}(\epsilon^{-4})$ when $p=2$.

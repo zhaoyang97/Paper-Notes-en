@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1bda1fad8a85dac0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/) for clean math rendering, diagrams, and cross-venue search.
+
 # TempSamp-R1: Effective Temporal Sampling with Reinforcement Fine-Tuning for Video LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18056](https://arxiv.org/abs/2509.18056)  
 **Code**: [github.com/HVision-NKU/TempSamp-R1](https://github.com/HVision-NKU/TempSamp-R1)  
 **Area**: Video Temporal Understanding / Reinforcement Fine-Tuning
-**Keywords**: temporal grounding, GRPO, off-policy, soft advantage, hybrid CoT, video LLM
+**Keywords**: temporal grounding, GRPO, off-policy, soft advantage, hybrid CoT, video LLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/](https://en.papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/)  
 
 ## TL;DR
 TempSamp-R1 is a reinforcement fine-tuning framework that addresses the inefficiency of on-policy sampling in GRPO for video temporal grounding—caused by the vast search space—by introducing ground-truth annotations as off-policy supervision signals, non-linear soft advantage estimation, and a hybrid CoT training paradigm, achieving new state-of-the-art results on Charades-STA, ActivityNet, and QVHighlights.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfed85230131d02f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/lets_explore_step_by_step_generating_provable_formal_statements_with_deductive_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/lets_explore_step_by_step_generating_provable_formal_statements_with_deductive_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let's Explore Step by Step: Generating Provable Formal Statements with Deductive Exploration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Njrkeo3DiJ](https://openreview.net/forum?id=Njrkeo3DiJ)  
 **Code**: https://github.com/Purewhite2019/dexploration_main  
 **Area**: LLM Reasoning / Formal Theorem Proving / Mathematical Problem Synthesis  
-**Keywords**: Formal Proof, Lean 4, Problem Synthesis, Deductive Exploration, Data Distillation
+**Keywords**: Formal Proof, Lean 4, Problem Synthesis, Deductive Exploration, Data Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/lets_explore_step_by_step_generating_provable_formal_statements_with_deductive_e/](https://en.papernotes.org/ICLR2026/llm_reasoning/lets_explore_step_by_step_generating_provable_formal_statements_with_deductive_e/)  
 
 ## TL;DR
 This paper proposes DExploration, which transforms mathematical problem synthesis from "one-shot generation" into "incremental deductive exploration in Lean 4." By using three atomic actions (introducing variables/hypotheses, deducing new facts, and submitting conclusions) with step-by-step verification, it generates naturally provable, broad-coverage, and high-difficulty formal statements. Furthermore, an Exploratory Transformation is used to distill exploration trajectories from existing proof data to train the agent, ultimately increasing the success rate from 40.70% to 54.52% and reducing token costs by 83%.

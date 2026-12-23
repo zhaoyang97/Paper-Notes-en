@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 29d0a3df7054bfdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploration of Perceptual Speech Features for Clinical Decision-Support in Mental Health Care
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 29d0a3df7054bfdd
 **Code**: No public code (source code repository not found in cache)  
 **Area**: Clinical Speech Analysis / Mental Health  
 **Keywords**: Vocal Mental Health, Explainable Machine Learning, Acoustic Features, Linguistic Features, SHAP/LIME  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/](https://en.papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/)  
 
 ## TL;DR
 This paper proposes an explainable speech analysis framework for clinical mental health assistance. It combines perceptually understandable acoustic and linguistic features with XGBoost, statistical testing, SHAP, and LIME to identify stable behavioral vocal cues across multiple datasets (stress, depression, anxiety, ADHD), rather than pursuing black-box end-to-end diagnosis.

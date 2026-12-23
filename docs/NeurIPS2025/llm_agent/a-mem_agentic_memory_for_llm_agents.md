@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 71f1bc9a861aab2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/a-mem_agentic_memory_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/a-mem_agentic_memory_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # A-MEM: Agentic Memory for LLM Agents
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.12110](https://arxiv.org/abs/2502.12110)  
 **Code**: [https://github.com/WujiangXu/AgenticMemory](https://github.com/WujiangXu/AgenticMemory)  
 **Area**: LLM Agent / Memory Systems
-**Keywords**: Agentic Memory, Zettelkasten, Long-term Memory, LLM Agent, Knowledge Management
+**Keywords**: Agentic Memory, Zettelkasten, Long-term Memory, LLM Agent, Knowledge Management  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/a-mem_agentic_memory_for_llm_agents/](https://en.papernotes.org/NeurIPS2025/llm_agent/a-mem_agentic_memory_for_llm_agents/)  
 
 ## TL;DR
 This paper proposes A-Mem, a Zettelkasten-inspired agentic memory system for LLM agents. Each memory entry automatically generates a structured note (keywords/tags/contextual description), dynamically establishes inter-memory links, and triggers evolutionary updates to existing memories upon the insertion of new ones. A-Mem substantially outperforms baselines such as MemGPT on the LoCoMo long-conversation QA benchmark.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ece6f43a52c97043
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Triple-BERT: Do We Really Need MARL for Ride-hailing Dispatching?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=symgW6FhA6](https://openreview.net/forum?id=symgW6FhA6)  
 **Code**: https://github.com/RS2002/Triple-BERT (Available)  
 **Area**: Reinforcement Learning  
-**Keywords**: Ride-hailing Dispatching, Single-Agent Reinforcement Learning, Action Decomposition, BERT, TD3
+**Keywords**: Ride-hailing Dispatching, Single-Agent Reinforcement Learning, Action Decomposition, BERT, TD3  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/)  
 
 ## TL;DR
 Addressing real-time ride-hailing dispatching—a task that is "essentially centralized but has long been hard-solved as a multi-agent problem"—this paper replaces mainstream MARL with a centralized single-agent reinforcement learning (SARL) framework, Triple-BERT (a variant of TD3 + action decomposition + BERT network + two-stage training). It achieves an overall improvement of approximately 11.95% over state-of-the-art methods on real Manhattan taxi data, with +4.26% served orders and -22.25% pickup time.

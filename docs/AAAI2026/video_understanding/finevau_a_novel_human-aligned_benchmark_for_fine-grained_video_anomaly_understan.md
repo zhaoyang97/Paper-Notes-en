@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c94951c90b269834
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineVAU: A Novel Human-Aligned Benchmark for Fine-Grained Video Anomaly Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.17258](https://arxiv.org/abs/2601.17258)  
 **Code**: [https://finevau.github.io](https://finevau.github.io)  
 **Area**: Interpretability
-**Keywords**: Video Anomaly Understanding, Benchmark, LLM-as-Judge, Fine-Grained Evaluation, Human Alignment
+**Keywords**: Video Anomaly Understanding, Benchmark, LLM-as-Judge, Fine-Grained Evaluation, Human Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/](https://en.papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/)  
 
 ## TL;DR
 This paper proposes the FineVAU benchmark, which decomposes Video Anomaly Understanding (VAU) into three dimensions — Event (What), Entity (Who), and Location (Where) — introduces the FV-Score metric with high alignment to human perception, and constructs the FineW³ dataset via a fully automated LVLM-assisted pipeline. Experiments reveal critical shortcomings of current LVLMs in fine-grained anomalous event perception.

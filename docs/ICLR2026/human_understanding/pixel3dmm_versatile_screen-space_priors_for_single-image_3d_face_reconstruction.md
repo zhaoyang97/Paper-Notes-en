@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91e6f94815aff271
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel3DMM: Versatile Screen-Space Priors for Single-Image 3D Face Reconstruction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UmOdd5KQ8K](https://openreview.net/forum?id=UmOdd5KQ8K)  
 **Code**: To be released  
 **Area**: Human Understanding  
-**Keywords**: 3D Face Reconstruction, 3DMM, FLAME, Surface Normals, UV Coordinates
+**Keywords**: 3D Face Reconstruction, 3DMM, FLAME, Surface Normals, UV Coordinates  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/](https://en.papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/)  
 
 ## TL;DR
 Pixel3DMM utilizes DINOv2-driven pixel-level normal and UV coordinate priors to constrain FLAME optimization, significantly improving 3D face reconstruction accuracy—especially in exaggerated expression scenarios—and proposes a new benchmark for simultaneously evaluating posed and neutral geometry.

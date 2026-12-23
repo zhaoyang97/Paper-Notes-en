@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b91088bdd35558b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/beyond_duality_a_hybrid_framework_of_leveraging_shared_and_private_features_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/beyond_duality_a_hybrid_framework_of_leveraging_shared_and_private_features_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Duality: A Hybrid Framework of Leveraging Shared and Private Features for RGB-Event Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Beyond_Duality_A_Hybrid_Framework_of_Leveraging_Shared_and_Private_CVPR_2026_paper.html)  
 **Code**: https://github.com/git-KeYw/SPFD  
 **Area**: Object Detection / Multimodal Fusion  
-**Keywords**: RGB-Event Detection, Shared-Private Feature Decoupling, Frequency Domain Coherence, DETR, Multimodal Fusion
+**Keywords**: RGB-Event Detection, Shared-Private Feature Decoupling, Frequency Domain Coherence, DETR, Multimodal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/beyond_duality_a_hybrid_framework_of_leveraging_shared_and_private_features_for_/](https://en.papernotes.org/CVPR2026/object_detection/beyond_duality_a_hybrid_framework_of_leveraging_shared_and_private_features_for_/)  
 
 ## TL;DR
 SPFD explicitly decouples RGB and event features into three streams—"Shared," "RGB-Private," and "Event-Private"—in the **frequency domain** using "spectral coherence." These features are then injected into a DETR-based encoder (via adaptive gated fusion of private features) and decoder (through layer-wise asymmetric injection), improving mAP on DSEC-Det from the SOTA of 30.4 to 34.6.

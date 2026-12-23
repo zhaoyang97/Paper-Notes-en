@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70e3233ce6f12764
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/pr-iqa_partial-reference_image_quality_assessment_for_diffusion-based_novel_view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/pr-iqa_partial-reference_image_quality_assessment_for_diffusion-based_novel_view/) for clean math rendering, diagrams, and cross-venue search.
+
 # PR-IQA: Partial-Reference Image Quality Assessment for Diffusion-Based Novel View Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04576](https://arxiv.org/abs/2604.04576)  
 **Code**: [https://github.com/Kakaomacao/PR-IQA](https://github.com/Kakaomacao/PR-IQA)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Image Quality Assessment, Cross-reference, Novel View Synthesis, 3D Gaussian Splatting, Diffusion Models
+**Keywords**: Image Quality Assessment, Cross-reference, Novel View Synthesis, 3D Gaussian Splatting, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/pr-iqa_partial-reference_image_quality_assessment_for_diffusion-based_novel_view/](https://en.papernotes.org/CVPR2026/3d_reconstruction/pr-iqa_partial-reference_image_quality_assessment_for_diffusion-based_novel_view/)  
 
 ## TL;DR
 

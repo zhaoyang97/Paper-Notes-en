@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 715726e0f47480b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.19757](https://arxiv.org/abs/2503.19757)  
 **Code**: [Project](https://robodita.github.io)  
 **Area**: Robot Policy / VLA Models
-**Keywords**: VLA, diffusion policy, DiT, in-context conditioning, cross-embodiment
+**Keywords**: VLA, diffusion policy, DiT, in-context conditioning, cross-embodiment  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/](https://en.papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/)  
 
 ## TL;DR
 

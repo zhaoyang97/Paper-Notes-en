@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b41456e2b974b760
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/information_retrieval/ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/information_retrieval/ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.02592](https://arxiv.org/abs/2412.02592)  
 **Code**: [GitHub](https://github.com/opendatalab/OHR-Bench)  
 **Area**: Information Retrieval
-**Keywords**: OCR noise, RAG systems, document parsing, knowledge base quality, benchmark
+**Keywords**: OCR noise, RAG systems, document parsing, knowledge base quality, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/information_retrieval/ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/](https://en.papernotes.org/ICCV2025/information_retrieval/ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/)  
 
 ## TL;DR
 

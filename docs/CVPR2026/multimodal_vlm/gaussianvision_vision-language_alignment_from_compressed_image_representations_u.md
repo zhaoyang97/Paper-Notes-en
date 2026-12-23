@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fe8951af455d9f09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fe8951af455d9f09
 **Code**: https://github.com/Tambe-Lab/GaussianVision  
 **Area**: Multimodal VLM  
 **Keywords**: 2D Gaussian Splatting, Vision-Language Alignment, CLIP, Compressed Image Representations, Visual Token Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/](https://en.papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/)  
 
 ## TL;DR
 This work uses a set of anisotropic 2D Gaussians (position + covariance + color) as a compact surrogate representation for images fed into vision-language models. By "reusing a frozen RGB ViT backbone + a lightweight splat input head + two-stage transfer training," it achieves 3–23.5× compression of visual inputs and up to 31× faster loading on the 12.8M DataComp dataset. It maintains 90–98% of the zero-shot accuracy of RGB baselines across 38 datasets and even outperforms RGB on 6 VQA benchmarks when integrated into LLaVA.

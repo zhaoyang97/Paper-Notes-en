@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ff81223290f4292
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/) for clean math rendering, diagrams, and cross-venue search.
+
 # SteerEval: How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.02578](https://arxiv.org/abs/2603.02578)  
 **Code**: https://github.com/zjunlp/EasyEdit/blob/main/examples/SteerEval.md  
 **Area**: Interpretability / Model Controllability / Benchmark  
-**Keywords**: LLM steering, controllability, hierarchical benchmark, activation steering, Marr's levels
+**Keywords**: LLM steering, controllability, hierarchical benchmark, activation steering, Marr's levels  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/](https://en.papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/)  
 
 ## TL;DR
 SteerEval decomposes LLM controllability into L1 (what to express), L2 (how to express), and L3 (specific words) following Marr’s three-level analytical framework. Covering 7,560 paired samples across three domains—Personality, Sentiment, and Language Features—it systematically reveals a critical gap: "existing steering methods generally collapse at a fine-grained level."

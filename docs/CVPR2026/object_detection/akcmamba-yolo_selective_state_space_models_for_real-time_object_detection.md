@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 813705af6be3b31a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/akcmamba-yolo_selective_state_space_models_for_real-time_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/akcmamba-yolo_selective_state_space_models_for_real-time_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # AKCMamba-YOLO: Selective State Space Models For Real-Time Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AKCMamba-YOLO_Selective_State_Space_Models_For_Real-Time_Object_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/xlllchen/AKCMamba_YOLO (Available)  
 **Area**: Real-Time Object Detection  
-**Keywords**: YOLO, State Space Models, Mamba, Adaptive Kernel Convolution, Multi-scale Feature Fusion
+**Keywords**: YOLO, State Space Models, Mamba, Adaptive Kernel Convolution, Multi-scale Feature Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/akcmamba-yolo_selective_state_space_models_for_real-time_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/akcmamba-yolo_selective_state_space_models_for_real-time_object_detection/)  
 
 ## TL;DR
 This paper integrates Selective State Space Models (Mamba/SSM) and adaptive kernel convolutions into YOLOv8. By replacing the C2f blocks in the backbone and neck with 3CAKCMamba and 4CAKCMamba modules, it compensates for the "short-range" limitation of standard convolutions while maintaining linear complexity and real-time speed. On COCO2017, the model achieves 46.3% mAP with 14.9G FLOPs (a 1.4% mAP improvement with 47.9% fewer FLOPs compared to YOLOv8-S).

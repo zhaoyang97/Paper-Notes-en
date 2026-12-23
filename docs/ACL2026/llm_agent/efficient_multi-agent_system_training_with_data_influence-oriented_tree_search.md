@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e9c64e6a9cd8689
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Multi-Agent System Training with Data Influence-Oriented Tree Search
 
 **Conference**: ACL 2026  
 **arXiv**: [2502.00955](https://arxiv.org/abs/2502.00955)  
 **Code**: https://github.com/swt-user/DITS  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Influence Functions, Monte Carlo Tree Search, DPO, Self-Training
+**Keywords**: Multi-Agent Systems, Influence Functions, Monte Carlo Tree Search, DPO, Self-Training  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/](https://en.papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/)  
 
 ## TL;DR
 This paper proposes DITS, using "training data influence scores" instead of traditional Q-values as the guiding signal for MCTS tree search and preference data selection. It derives an influence score estimation formula for non-differentiable metrics that can be calculated via forward inference, enabling MAS to achieve a 2.5–2.7% average improvement over Optima-iSFT-DPO across 7 datasets and 3 multi-agent tasks.

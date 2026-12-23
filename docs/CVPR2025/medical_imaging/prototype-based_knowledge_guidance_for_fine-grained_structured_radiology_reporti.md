@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 94f3b5d828b6375c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prototype-Based Knowledge Guidance for Fine-Grained Structured Radiology Reporting
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.11938](https://arxiv.org/abs/2603.11938)  
 **Code**: To be released  
 **Area**: Medical Imaging  
-**Keywords**: structured radiology reporting, prototype learning, knowledge base, free-text mining, late fusion, VQA
+**Keywords**: structured radiology reporting, prototype learning, knowledge base, free-text mining, late fusion, VQA  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/](https://en.papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/)  
 
 ## TL;DR
 

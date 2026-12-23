@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d4cd078aff1f8c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/move_motion-guided_few-shot_video_object_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/move_motion-guided_few-shot_video_object_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOVE: Motion-Guided Few-Shot Video Object Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.22061](https://arxiv.org/abs/2507.22061)  
 **Code**: [https://henghuiding.com/MOVE/](https://henghuiding.com/MOVE/)  
 **Area**: Segmentation / Video Understanding / Few-Shot
-**Keywords**: few-shot video segmentation, motion understanding, video object segmentation, temporal modeling, benchmark
+**Keywords**: few-shot video segmentation, motion understanding, video object segmentation, temporal modeling, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/move_motion-guided_few-shot_video_object_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/move_motion-guided_few-shot_video_object_segmentation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e151fa65edebfa83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoMamba: Spatio-Temporal Selective State Space Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.08476](https://arxiv.org/abs/2407.08476)  
 **Code**: [https://github.com/jinyjelly/VideoMamba](https://github.com/jinyjelly/VideoMamba)  
 **Area**: Video Understanding  
-**Keywords**: State Space Model, Mamba, Spatio-temporal Modeling, Video Recognition, Bidirectional Scanning
+**Keywords**: State Space Model, Mamba, Spatio-temporal Modeling, Video Recognition, Bidirectional Scanning  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/](https://en.papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/)  
 
 ## TL;DR
 

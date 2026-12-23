@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 200fcd80c64c7f7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/translate_with_care_addressing_gender_bias_neutrality_and_reasoning_in_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/translate_with_care_addressing_gender_bias_neutrality_and_reasoning_in_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Translate With Care: Addressing Gender Bias, Neutrality, and Reasoning in Large Language Model Translations
 
 **Conference**: ACL2025  
 **arXiv**: [2506.00748](https://arxiv.org/abs/2506.00748)  
 **Code**: [GitHub](https://github.com/PardisTagworksopen/TWC)  
 **Area**: Social Computing  
-**Keywords**: Machine Translation, Gender Bias, Genderless Languages, Pronoun Disambiguation, Low-resource Languages, mBART-50
+**Keywords**: Machine Translation, Gender Bias, Genderless Languages, Pronoun Disambiguation, Low-resource Languages, mBART-50  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/translate_with_care_addressing_gender_bias_neutrality_and_reasoning_in_large_lan/](https://en.papernotes.org/ACL2025/social_computing/translate_with_care_addressing_gender_bias_neutrality_and_reasoning_in_large_lan/)  
 
 ## TL;DR
 

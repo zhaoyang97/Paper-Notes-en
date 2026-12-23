@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4e9cc30a03a641f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildFeedback: Aligning LLMs With In-situ User Interactions And Feedback
 
 **Conference**: ACL2024  
 **arXiv**: [2408.15549](https://arxiv.org/abs/2408.15549)  
 **Code**: No public training code; Dataset: https://huggingface.co/datasets/microsoft/WildFeedback  
 **Area**: LLM Alignment / User Feedback / Preference Learning  
-**Keywords**: In-situ User Feedback, Preference Data Construction, SAT/DSAT, DPO, Checklist Evaluation
+**Keywords**: In-situ User Feedback, Preference Data Construction, SAT/DSAT, DPO, Checklist Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/](https://en.papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/)  
 
 ## TL;DR
 WildFeedback automatically identifies satisfied/dissatisfied feedback from real multi-turn ChatGPT conversations. It transforms naturally occurring user preferences into preference training samples and instance-specific checklist evaluation standards. This enables small open-source instruction models to align more closely with real user needs than those trained on UltraFeedback, both on general benchmarks and in real-world user preference tests.

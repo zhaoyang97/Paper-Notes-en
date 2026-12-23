@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c7f065f94e4acd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/lr2bench_evaluating_long-chain_reflective_reasoning_capabilities_of_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/lr2bench_evaluating_long-chain_reflective_reasoning_capabilities_of_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # LR²Bench: Evaluating Long-chain Reflective Reasoning Capabilities of Large Language Models via Constraint Satisfaction Problems
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17848](https://arxiv.org/abs/2502.17848)  
 **Code**: Yes (with the paper)  
 **Area**: LLM/NLP  
-**Keywords**: Reflective Reasoning, Constraint Satisfaction Problems, Reasoning Evaluation, Large Language Models, Benchmarking
+**Keywords**: Reflective Reasoning, Constraint Satisfaction Problems, Reasoning Evaluation, Large Language Models, Benchmarking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/lr2bench_evaluating_long-chain_reflective_reasoning_capabilities_of_large_langua/](https://en.papernotes.org/ACL2025/llm_nlp/lr2bench_evaluating_long-chain_reflective_reasoning_capabilities_of_large_langua/)  
 
 ## TL;DR
 

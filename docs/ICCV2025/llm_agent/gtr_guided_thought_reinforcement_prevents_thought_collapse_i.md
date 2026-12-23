@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b14d736d903ce24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_agent/gtr_guided_thought_reinforcement_prevents_thought_collapse_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_agent/gtr_guided_thought_reinforcement_prevents_thought_collapse_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based VLM Agent Training
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08525](https://arxiv.org/abs/2503.08525)  
 **Code**: [GitHub](see paper)  
 **Area**: VLM Agent / Reinforcement Learning
-**Keywords**: Thought Collapse, CoT Reasoning, Process Guidance, PPO, VLM Agent
+**Keywords**: Thought Collapse, CoT Reasoning, Process Guidance, PPO, VLM Agent  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_agent/gtr_guided_thought_reinforcement_prevents_thought_collapse_i/](https://en.papernotes.org/ICCV2025/llm_agent/gtr_guided_thought_reinforcement_prevents_thought_collapse_i/)  
 
 ## TL;DR
 

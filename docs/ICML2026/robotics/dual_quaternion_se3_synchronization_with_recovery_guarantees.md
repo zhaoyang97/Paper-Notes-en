@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa9a2d71fb929706
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Quaternion SE(3) Synchronization with Recovery Guarantees
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: fa9a2d71fb929706
 **Code**: https://github.com/jnzhao333/dq_sync  
 **Area**: 3D Vision / Optimization / Pose Synchronization  
 **Keywords**: SE(3) synchronization, dual quaternions, spectral methods, generalized power method, multi-scan point cloud registration  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/](https://en.papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/)  
 
 ## TL;DR
 This paper parameterizes the SE(3) synchronization problem using Unit Dual Quaternions (UDQ) instead of $4\times4$ matrices. It calculates spectral initialization via power iteration on Hermitian dual quaternion matrices, followed by iterative refinement using the Dual Quaternion Generalized Power Method (DQGPM) with element-wise projection to $\mathrm{UDQ}^n$. It provides the first finite-step linear convergence and explicit error bounds for SE(3) synchronization, reducing both rotation/translation errors and computational time below those of matrix-based methods in multi-scan point cloud registration.

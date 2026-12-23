@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63921a6b9d9463a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping 1,000+ Language Models via the Log-Likelihood Vector
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16173](https://arxiv.org/abs/2502.16173)  
 **Code**: [https://github.com/shimo-lab/modelmap](https://github.com/shimo-lab/modelmap)  
 **Area**: LLM / NLP  
-**Keywords**: model mapping, log-likelihood vector, KL divergence, model clustering, benchmark prediction
+**Keywords**: model mapping, log-likelihood vector, KL divergence, model clustering, benchmark prediction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/](https://en.papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/)  
 
 ## TL;DR
 This paper proposes mapping 1,000+ language models into a unified space using the log-likelihood vector, proving that the Euclidean distance between vectors approximates the KL divergence. This approach enables model clustering visualization, benchmark performance prediction ($r=0.96$), and data leakage detection.

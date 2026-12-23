@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34e4f7cac58d1eab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Visual Composition through Improved Semantic Guidance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15396](https://arxiv.org/abs/2412.15396)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Visual Compositionality, CLIP, Contrastive Learning, Recaptioning, Semantic Guidance
+**Keywords**: Visual Compositionality, CLIP, Contrastive Learning, Recaptioning, Semantic Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/](https://en.papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/)  
 
 ## TL;DR
 

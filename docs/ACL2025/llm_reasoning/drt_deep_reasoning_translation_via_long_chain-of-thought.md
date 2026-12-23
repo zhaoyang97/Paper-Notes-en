@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d30ce301c03bdf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRT: Deep Reasoning Translation via Long Chain-of-Thought
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.17498](https://arxiv.org/abs/2412.17498)  
 **Code**: [https://github.com/krystalan/DRT](https://github.com/krystalan/DRT) (Yes, including data and models)  
 **Area**: LLM Reasoning  
-**Keywords**: Machine Translation, Chain-of-Thought, Literary Translation, Multi-Agent, Metaphor Translation
+**Keywords**: Machine Translation, Chain-of-Thought, Literary Translation, Multi-Agent, Metaphor Translation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/](https://en.papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/)  
 
 ## TL;DR
 This work introduces long CoT reasoning into machine translation by establishing a multi-agent framework (Translator $\to$ Advisor $\to$ Evaluator) to iteratively refine literary translations containing metaphors and similes. It synthesizes a 22K long-thought translation training dataset, and the resulting DRT-14B model outperforms large models such as QwQ-32B and DeepSeek-R1-Distill-32B in literary translation.

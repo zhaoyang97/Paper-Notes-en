@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbc967e2fdce6990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Prompt Design for Inference-time Scaling in Text-to-Visual Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Rethinking_Prompt_Design_for_Inference-time_Scaling_in_Text-to-Visual_Generation_CVPR_2026_paper.html)  
 **Code**: https://subin-kim-cv.github.io/PRIS (Project Page)  
 **Area**: Diffusion Models / Image Generation / Inference-time Scaling  
-**Keywords**: text-to-visual, inference-time scaling, prompt redesign, MLLM verifier, text-to-video
+**Keywords**: text-to-visual, inference-time scaling, prompt redesign, MLLM verifier, text-to-video  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/](https://en.papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/)  
 
 ## TL;DR
 This paper introduces PRIS: In text-to-image/video inference-time scaling, instead of simply increasing computation for "sampling more images," it utilizes a fine-grained verifier (EFC) to identify "common failure elements" recurring across multiple samples. It then redesigns the prompt for regeneration, allowing the prompt and visual quality to scale together with computation. This achieves a $+7\%$ gain on GenAI-Bench and a $+15\%$ gain on VBench 2.0.

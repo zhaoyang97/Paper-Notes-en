@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2c32303501ed90f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/parrot_a_benchmark_for_evaluating_llms_in_cross-system_sql_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/parrot_a_benchmark_for_evaluating_llms_in_cross-system_sql_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PARROT: A Benchmark for Evaluating LLMs in Cross-System SQL Translation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23338](https://arxiv.org/abs/2509.23338)  
 **Code**: [https://github.com/weAIDB/PARROT](https://github.com/weAIDB/PARROT)  
 **Area**: LLM Evaluation
-**Keywords**: SQL translation, cross-database systems, SQL dialects, LLM evaluation, benchmark
+**Keywords**: SQL translation, cross-database systems, SQL dialects, LLM evaluation, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/parrot_a_benchmark_for_evaluating_llms_in_cross-system_sql_translation/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/parrot_a_benchmark_for_evaluating_llms_in_cross-system_sql_translation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb1676e422a00562
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/diffumatch_category-agnostic_spectral_diffusion_priors_for_robust_non-rigid_shap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/diffumatch_category-agnostic_spectral_diffusion_priors_for_robust_non-rigid_shap/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffuMatch: Category-Agnostic Spectral Diffusion Priors for Robust Non-rigid Shape Matching
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23715](https://arxiv.org/abs/2507.23715)  
 **Code**: [https://github.com/daidedou/diffumatch/](https://github.com/daidedou/diffumatch/)  
 **Area**: Diffusion Models / 3D Shape Matching
-**Keywords**: Functional Maps, Spectral Diffusion Priors, Non-rigid Shape Matching, Score Distillation, Zero-shot Generalization
+**Keywords**: Functional Maps, Spectral Diffusion Priors, Non-rigid Shape Matching, Score Distillation, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/diffumatch_category-agnostic_spectral_diffusion_priors_for_robust_non-rigid_shap/](https://en.papernotes.org/ICCV2025/image_generation/diffumatch_category-agnostic_spectral_diffusion_priors_for_robust_non-rigid_shap/)  
 
 ## TL;DR
 

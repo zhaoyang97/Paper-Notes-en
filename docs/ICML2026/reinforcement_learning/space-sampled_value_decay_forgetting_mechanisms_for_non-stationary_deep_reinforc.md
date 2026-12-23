@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8abddec5a556c38d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Space-sampled Value Decay: Forgetting Mechanisms for Non-stationary Deep Reinforcement Learning
 
 **Conference**: ICML2026 (EIML Workshop)  
@@ -22,6 +25,7 @@ content_hash: 8abddec5a556c38d
 **Code**: Not disclosed (based on Stable-Baselines3 + Non-stationary Gym)  
 **Area**: Reinforcement Learning / Non-stationary Environments / Continual Learning  
 **Keywords**: Non-stationary RL, Forgetting Mechanisms, Value Decay, DQN, SAC  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/](https://en.papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/)  
 
 ## TL;DR
 For non-stationary reinforcement learning scenarios where the environment silently "drifts" without task IDs or context prompts, this paper proposes **Space-sampled Value Decay (SsVD)**. By sampling from the state space and continuously decaying the Q-values of "unvisited or stale" states toward a baseline, the agent actively forgets outdated knowledge, thereby maintaining high returns in dynamically changing environments.

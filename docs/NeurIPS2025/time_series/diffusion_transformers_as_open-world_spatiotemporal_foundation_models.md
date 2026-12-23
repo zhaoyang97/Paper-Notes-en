@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb568b0adc807e86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Transformers as Open-World Spatiotemporal Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.12164](https://arxiv.org/abs/2411.12164)  
 **Code**: [tsinghua-fib-lab/UrbanDiT](https://github.com/tsinghua-fib-lab/UrbanDiT)  
 **Area**: Time Series
-**Keywords**: Diffusion Transformer, Spatiotemporal Foundation Model, Urban Computing, Prompt Learning, Zero-shot
+**Keywords**: Diffusion Transformer, Spatiotemporal Foundation Model, Urban Computing, Prompt Learning, Zero-shot  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/](https://en.papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/)  
 
 ## TL;DR
 This paper proposes UrbanDiT, the first open-world urban spatiotemporal foundation model based on Diffusion Transformers. It integrates heterogeneous data types (grid/graph) and diverse tasks (prediction, interpolation, extrapolation, imputation) through a unified prompt learning framework, achieving state-of-the-art performance across multiple cities and scenarios while demonstrating strong zero-shot generalization.

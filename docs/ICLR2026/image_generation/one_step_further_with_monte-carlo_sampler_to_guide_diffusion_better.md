@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3822e2ba6817f7b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Step Further with Monte-Carlo Sampler to Guide Diffusion Better
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cpdHmRtx7d](https://openreview.net/forum?id=cpdHmRtx7d)  
 **Code**: https://github.com/AI4Science-WestlakeU/ABMS  
 **Area**: Diffusion Models / Conditional Generation / Training-free Guidance  
-**Keywords**: Diffusion Posterior Sampling, Training-free Guidance, Monte-Carlo Sampling, Estimation Bias, Inverse Problems
+**Keywords**: Diffusion Posterior Sampling, Training-free Guidance, Monte-Carlo Sampling, Estimation Bias, Inverse Problems  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/](https://en.papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/)  
 
 ## TL;DR
 To address the systematic gradient bias in training-free guidance (DPS family) caused by approximating the conditional expectation $\mathbb{E}_{x_0|x_t}[f(x_0)]$ with a single point $\hat{x}_0(x_t)$, this paper proposes ABMS. By taking an additional backward denoising step and performing Monte Carlo sampling on the intermediate state before averaging, ABMS obtains more accurate guidance gradients. It is plug-and-play, combined with hypersphere-constrained step size control and "dual-focus" evaluation, achieving consistent improvements in generation quality across tasks such as handwriting trajectory, image inverse problems, molecular inverse design, and text style transfer.

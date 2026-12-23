@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f879d2594482a3da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/opinion_towards_unified_expressive_policy_optimization_for_robust_robot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/opinion_towards_unified_expressive_policy_optimization_for_robust_robot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Opinion: Towards Unified Expressive Policy Optimization for Robust Robot Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10087](https://arxiv.org/abs/2511.10087)  
 **Code**: Unavailable  
 **Area**: Reinforcement Learning / Robot Learning
-**Keywords**: Offline-to-Online RL, Diffusion Policy, Policy Diversity, Dynamics Modeling, D4RL
+**Keywords**: Offline-to-Online RL, Diffusion Policy, Policy Diversity, Dynamics Modeling, D4RL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/opinion_towards_unified_expressive_policy_optimization_for_robust_robot_learning/](https://en.papernotes.org/NeurIPS2025/robotics/opinion_towards_unified_expressive_policy_optimization_for_robust_robot_learning/)  
 
 ## TL;DR
 

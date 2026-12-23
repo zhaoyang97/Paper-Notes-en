@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e3ff01681ac2b00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/sage_scalable_agentic_3d_scene_generation_for_embodied_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/sage_scalable_agentic_3d_scene_generation_for_embodied_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Scalable Agentic 3D Scene Generation for Embodied AI
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_SAGE_Scalable_Agentic_3D_Scene_Generation_for_Embodied_AI_CVPR_2026_paper.html)  
 **Code**: Project Page (The paper claims open-source Code/demo/SAGE-10k dataset)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Agentic Generation, 3D Scene Synthesis, Embodied AI, Simulation-Ready, Self-Correction
+**Keywords**: Agentic Generation, 3D Scene Synthesis, Embodied AI, Simulation-Ready, Self-Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/sage_scalable_agentic_3d_scene_generation_for_embodied_ai/](https://en.papernotes.org/CVPR2026/3d_generation/sage_scalable_agentic_3d_scene_generation_for_embodied_ai/)  
 
 ## TL;DR
 SAGE formalizes 3D indoor scene generation as an agent operating under the MCP protocol. It invokes layout/asset generators on demand and employs a closed-loop self-correction mechanism via "Visual Review + Physical Review (Isaac Sim in-the-loop verification)." It produces physically stable, open-vocabulary scenes that can be directly imported into simulators for robot policy training, scaled through multi-layer augmentation.

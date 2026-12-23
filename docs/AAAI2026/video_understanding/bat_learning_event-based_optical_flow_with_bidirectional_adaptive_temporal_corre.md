@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78b12a6b56ce7082
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/bat_learning_event-based_optical_flow_with_bidirectional_adaptive_temporal_corre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/bat_learning_event-based_optical_flow_with_bidirectional_adaptive_temporal_corre/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAT: Learning Event-based Optical Flow with Bidirectional Adaptive Temporal Correlation
 
 **Conference**: AAAI2026
 **arXiv**: [2503.03256](https://arxiv.org/abs/2503.03256)  
 **Code**: [gangweix/BAT](https://github.com/gangweix/BAT)  
 **Area**: Video Understanding
-**Keywords**: event camera, optical flow, bidirectional temporal correlation, deformable attention, event-based vision
+**Keywords**: event camera, optical flow, bidirectional temporal correlation, deformable attention, event-based vision  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/bat_learning_event-based_optical_flow_with_bidirectional_adaptive_temporal_corre/](https://en.papernotes.org/AAAI2026/video_understanding/bat_learning_event-based_optical_flow_with_bidirectional_adaptive_temporal_corre/)  
 
 ## TL;DR
 

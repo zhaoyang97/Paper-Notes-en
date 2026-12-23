@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2027e6ed82ee381f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/pipesd_an_efficient_cloud-edge_collaborative_pipeline_inference_framework_with_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/pipesd_an_efficient_cloud-edge_collaborative_pipeline_inference_framework_with_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # PipeSD: An Efficient Cloud-Edge Collaborative Pipeline Inference Framework with Speculative Decoding
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13319](https://arxiv.org/abs/2605.13319)  
 **Code**: [anonymous.4open.science/r/PipeSD](https://anonymous.4open.science/r/PipeSD)  
 **Area**: Safety  
-**Keywords**: Speculative Decoding, Cloud-Edge, Pipeline Scheduling, Bayesian Optimization, Dynamic Programming
+**Keywords**: Speculative Decoding, Cloud-Edge, Pipeline Scheduling, Bayesian Optimization, Dynamic Programming  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/pipesd_an_efficient_cloud-edge_collaborative_pipeline_inference_framework_with_s/](https://en.papernotes.org/ICML2026/llm_safety/pipesd_an_efficient_cloud-edge_collaborative_pipeline_inference_framework_with_s/)  
 
 ## TL;DR
 This paper proposes PipeSD: a framework that transforms speculative decoding from sequential cloud-edge execution into a token-batch pipeline. It replaces fixed draft lengths with a dual-threshold NAV trigger and Bayesian autotuning, achieving 1.16×–2.16× speedup and 14–25% cloud energy reduction on real 5G cloud-edge testbeds.

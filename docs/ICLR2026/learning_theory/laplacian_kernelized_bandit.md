@@ -19,6 +19,9 @@ date: 2026-05-08
 content_hash: 13243612465072b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/laplacian_kernelized_bandit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/laplacian_kernelized_bandit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Laplacian Kernelized Bandit
 
 **Conference**: ICLR 2026  
@@ -26,6 +29,7 @@ content_hash: 13243612465072b1
 **Code**: Not publicly available  
 **Area**: Learning Theory / Online Learning / Kernelized Bandits  
 **Keywords**: Multi-user Contextual Bandits, Gang of Bandits, Graph Homophily, RKHS, Gaussian Process, Effective Dimension, Regret Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/laplacian_kernelized_bandit/](https://en.papernotes.org/ICLR2026/learning_theory/laplacian_kernelized_bandit/)  
 
 ## TL;DR
 This paper reduces the multi-user, nonlinear reward Gang-of-Bandits problem on graphs to learning a single "lifted function" in a **unified multi-user RKHS**. The reproducing kernel elegantly fuses the graph Laplacian and the arm kernel as $K((x,u),(x',u'))=[L_\rho^{-1}]_{u,u'}K_x(x,x')$, leading to the design of LK-GP-UCB / LK-GP-TS algorithms with theoretical regret guarantees.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8baa56695933e084
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # DTP: Delta-Guided Two Stage Pruning for Mamba-based Multimodal Large Language Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 8baa56695933e084
 **Code**: To be confirmed  
 **Area**: Model Compression  
 **Keywords**: Mamba, Multimodal Large Language Models, Vision Token Pruning, Inference Acceleration, Delta Importance  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/](https://en.papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/)  
 
 ## TL;DR
 Addressing the vision token redundancy in Mamba-based Multimodal Large Language Models (MLLMs), DTP utilizes the input-dependent internal parameter $\Delta_t$ of Mamba to estimate token importance. It employs selective pruning in early layers and complete pruning in late layers to nearly halve FLOPs while maintaining multimodal task performance.

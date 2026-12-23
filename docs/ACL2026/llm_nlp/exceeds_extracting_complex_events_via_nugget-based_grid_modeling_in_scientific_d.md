@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 473159dee5b003f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/exceeds_extracting_complex_events_via_nugget-based_grid_modeling_in_scientific_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/exceeds_extracting_complex_events_via_nugget-based_grid_modeling_in_scientific_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # EXCEEDS: Extracting Complex Events via Nugget-based Grid Modeling in Scientific Domain
 
 **Conference**: ACL 2026  
 **arXiv**: [2406.14075](https://arxiv.org/abs/2406.14075)  
 **Code**: https://github.com/HammerScholar/EXCEEDS  
 **Area**: LLM (Other)  
-**Keywords**: Event Extraction, Document-level, Word-Word Relation Grid, Scientific Literature, Hierarchical Events
+**Keywords**: Event Extraction, Document-level, Word-Word Relation Grid, Scientific Literature, Hierarchical Events  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/exceeds_extracting_complex_events_via_nugget-based_grid_modeling_in_scientific_d/](https://en.papernotes.org/ACL2026/llm_nlp/exceeds_extracting_complex_events_via_nugget-based_grid_modeling_in_scientific_d/)  
 
 ## TL;DR
 The authors identify two major pain points in "scientific abstract" EE scenarios that are absent in legacy datasets: **high information density** (5.54 events + 12.82 arguments per 100 tokens) and **complex event structures** (overlapping/discontinuous/reverse-order nuggets + sub-events). Consequently, they (a) annotated the SciEvents dataset with 2,508 documents and 24,381 events, and (b) proposed EXCEEDS—an end-to-end framework that reformulates EE as "multi-label relation classification on an $l \times l$ word-word grid." By utilizing three types of edges (HTL/THL/EAL) to unify the modeling of triggers, arguments, and sub-events, EXCEEDS outperforms 9 SOTA baselines in both main metrics and complex scenarios.

@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 4dc57c3f988b353a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/Qwen-Applications/DIR](https://github.com/Qwen-Applications/DIR)  
 **Area**: llm_alignment  
 **Keywords**: Reward Models, RLHF, Inductive Bias, Reward Hacking, Mutual Information, Information Bottleneck, Debiasing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/](https://en.papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/)  
 
 ## TL;DR
 DIR formalizes reward model debiasing as an information-theoretic optimization problem—maximizing the mutual information between "reward prediction ↔ human preference" while minimizing it between "reward latent representation ↔ bias attributes." Using Barber-Agakov (BA) lower bounds and CLUB upper bounds for variational estimation, it unifiedly handles non-linear inductive biases such as length, sycophancy, and formatting.

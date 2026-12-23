@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c1fe299b4b921425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatially Guided Training for Vision-Language-Action Model
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: c1fe299b4b921425
 **Code**: https://internrobotics.github.io/internvla-m1.github.io  
 **Area**: Robotics / VLA Training  
 **Keywords**: Vision-Language-Action models, spatial grounding, robotic manipulation, spatial prompting, dual-system strategy  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/](https://en.papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/)  
 
 ## TL;DR
 

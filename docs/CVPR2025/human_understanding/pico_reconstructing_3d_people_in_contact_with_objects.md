@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 438407a636351c63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # PICO: Reconstructing 3D People In Contact with Objects
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.17695](https://arxiv.org/abs/2504.17695)  
 **Code**: [https://pico.is.tue.mpg.de](https://pico.is.tue.mpg.de)  
 **Area**: Human Understanding  
-**Keywords**: Human-Object Interaction Reconstruction, Contact Estimation, 3D Object Retrieval, Human Pose, Optimization Fitting
+**Keywords**: Human-Object Interaction Reconstruction, Contact Estimation, 3D Object Retrieval, Human Pose, Optimization Fitting  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/](https://en.papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/)  
 
 ## TL;DR
 

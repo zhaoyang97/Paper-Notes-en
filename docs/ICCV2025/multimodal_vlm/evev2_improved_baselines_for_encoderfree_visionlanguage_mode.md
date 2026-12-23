@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5dd7552956a8b3ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/evev2_improved_baselines_for_encoderfree_visionlanguage_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/evev2_improved_baselines_for_encoderfree_visionlanguage_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVEv2: Improved Baselines for Encoder-Free Vision-Language Models
 
 **Conference**: ICCV 2025 (Highlight)  
@@ -22,6 +25,7 @@ content_hash: 5dd7552956a8b3ae
 **Code**: [https://github.com/baaivision/EVE](https://github.com/baaivision/EVE)  
 **Area**: Multimodal VLM / Encoder-Free Architecture  
 **Keywords**: encoder-free VLM, Divide-and-Conquer, modality sparsity, decoder-only, visual perception learned from scratch  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/evev2_improved_baselines_for_encoderfree_visionlanguage_mode/](https://en.papernotes.org/ICCV2025/multimodal_vlm/evev2_improved_baselines_for_encoderfree_visionlanguage_mode/)  
 
 ## TL;DR
 This work systematically investigates the optimal architecture and training strategy for encoder-free VLMs, proposing a Divide-and-Conquer architecture that fully decomposes a transformer into modality-specific components (independent attention/FFN/LayerNorm per modality). Using only 100M publicly available data, EVEv2 surpasses all encoder-free counterparts and approaches the performance of encoder-based VLMs.

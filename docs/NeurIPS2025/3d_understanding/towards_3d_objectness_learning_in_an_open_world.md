@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14c9aa3c15816a57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards 3D Objectness Learning in an Open World
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17686](https://arxiv.org/abs/2510.17686)  
 **Code**: [https://github.com/op3det](https://github.com/op3det)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D objectness, open-world detection, class-agnostic, cross-modal MoE, SAM
+**Keywords**: 3D objectness, open-world detection, class-agnostic, cross-modal MoE, SAM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/](https://en.papernotes.org/NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world/)  
 
 ## TL;DR
 

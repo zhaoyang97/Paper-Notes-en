@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f92f4d2ad69c5579
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reference-Based 3D-Aware Image Editing with Triplanes
 
 **Conference**: CVPR 2025 (Highlight)  
 **arXiv**: [2404.03632](https://arxiv.org/abs/2404.03632)  
 **Code**: None (to be released)  
 **Area**: Image Generation  
-**Keywords**: Triplane representation, Reference-based image editing, 3D-aware, EG3D, Spatial disentanglement, Fusion learning
+**Keywords**: Triplane representation, Reference-based image editing, 3D-aware, EG3D, Spatial disentanglement, Fusion learning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/](https://en.papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/)  
 
 ## TL;DR
 

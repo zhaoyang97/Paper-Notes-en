@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34b4707f51a64afe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hermite-NGP: Gradient-Augmented Hash Encoding for Learning PDEs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24774](https://arxiv.org/abs/2605.24774)  
 **Code**: To be confirmed  
 **Area**: Scientific Computing / Physics-Informed Neural Networks / Neural Field Representation  
-**Keywords**: PINN, Hash Encoding, Hermite Interpolation, Analytical Differentiation, Multi-scale Curriculum
+**Keywords**: PINN, Hash Encoding, Hermite Interpolation, Analytical Differentiation, Multi-scale Curriculum  
+**Web**: [https://en.papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/](https://en.papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/)  
 
 ## TL;DR
 The paper upgrades Instant-NGP's multi-resolution hash table to a "gradient-augmented" version—storing function values and all mixed partial derivatives at each hash grid point. It utilizes Hermite interpolation to reconstruct a $C^1$ continuous, analytically twice-differentiable field, effectively enabling NGP for PINN-based PDE solving for the first time. It achieves up to a $20\times$ error reduction over SOTA neural PDE solvers on 2D/3D benchmarks, with training times of only $2$–$3.5\,\mathrm{ms}$ per epoch.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6473ce8025908e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/transformers_are_inherently_succinct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/transformers_are_inherently_succinct/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers Are Inherently Succinct
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Yxz92UuPLQ](https://openreview.net/forum?id=Yxz92UuPLQ)  
 **Code**: None (Theoretical)  
 **Area**: Learning Theory / Transformer Expressivity  
-**Keywords**: Transformer Expressivity, Succinctness, Formal Languages, UHAT, EXPSPACE
+**Keywords**: Transformer Expressivity, Succinctness, Formal Languages, UHAT, EXPSPACE  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/transformers_are_inherently_succinct/](https://en.papernotes.org/ICLR2026/learning_theory/transformers_are_inherently_succinct/)  
 
 ## TL;DR
 This paper evaluates Transformer capabilities using a different metric: instead of asking "which languages it can recognize," it asks "how concisely it can describe a language." The results prove that fixed-precision Transformers (UHAT) are extremely "succinct," describing certain languages exponentially more concisely than LTL and RNNs, and doubly-exponentially more than finite automata. The trade-off is that its emptiness/equivalence verification problem is EXPSPACE-complete (impossible to solve efficiently in the worst case).

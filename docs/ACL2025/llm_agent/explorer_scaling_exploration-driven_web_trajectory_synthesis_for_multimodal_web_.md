@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1af87ce756b7a189
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explorer: Scaling Exploration-Driven Web Trajectory Synthesis for Multimodal Web Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11357](https://arxiv.org/abs/2502.11357)  
 **Code**: [https://osu-nlp-group.github.io/Explorer/](https://osu-nlp-group.github.io/Explorer/)  
 **Area**: LLM Agent  
-**Keywords**: Web Agent, Trajectory Synthesis, Multimodal, Data Scaling, Multi-Agent
+**Keywords**: Web Agent, Trajectory Synthesis, Multimodal, Data Scaling, Multi-Agent  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/](https://en.papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/)  
 
 ## TL;DR
 Proposes Explorer, a scalable multi-agent pipeline that synthesizes large-scale multimodal web trajectory datasets (94K successful trajectories, 49K+ URLs, 720K screenshots) through autonomous web exploration and step-by-step refinement. The trained Explorer-7B matches or exceeds GPT-4 performance on benchmarks like Mind2Web-Live and MiniWob++.

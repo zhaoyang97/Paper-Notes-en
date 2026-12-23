@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d229ce265c3fb67c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/secmoe_communication-efficient_secure_moe_inference_via_select-then-compute/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/secmoe_communication-efficient_secure_moe_inference_via_select-then-compute/) for clean math rendering, diagrams, and cross-venue search.
+
 # SecMoE: Communication-Efficient Secure MoE Inference via Select-Then-Compute
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.06790](https://arxiv.org/abs/2601.06790)  
 **Code**: Unreleased  
 **Area**: Safety  
-**Keywords**: MoE, Privacy-Preserving Inference, Secure Multi-Party Computation, Homomorphic Encryption, Select-Then-Compute
+**Keywords**: MoE, Privacy-Preserving Inference, Secure Multi-Party Computation, Homomorphic Encryption, Select-Then-Compute  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/secmoe_communication-efficient_secure_moe_inference_via_select-then-compute/](https://en.papernotes.org/AAAI2026/llm_safety/secmoe_communication-efficient_secure_moe_inference_via_select-then-compute/)  
 
 ## TL;DR
 

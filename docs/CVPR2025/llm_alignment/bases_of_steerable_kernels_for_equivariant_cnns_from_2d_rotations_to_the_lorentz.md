@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4227357e03710c23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bases of Steerable Kernels for Equivariant CNNs: From 2D Rotations to the Lorentz Group
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12459](https://arxiv.org/abs/2603.12459)  
 **Code**: None  
 **Area**: 3D Vision (Note: This paper belongs to equivariant networks/geometric deep learning, but was misclassified into llm_alignment)  
-**Keywords**: Equivariant CNNs, steerable kernels, representation theory of groups, Clebsch-Gordan coefficients, SO(2), SO(3), Lorentz group
+**Keywords**: Equivariant CNNs, steerable kernels, representation theory of groups, Clebsch-Gordan coefficients, SO(2), SO(3), Lorentz group  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/](https://en.papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/)  
 
 ## TL;DR
 Proposes an alternative method to solve the constraint equations of steerable equivariant CNN kernels. By solving simpler invariance conditions at a fixed point and then "steering" to arbitrary points, this approach bypasses the need for computing Clebsch-Gordan coefficients, providing explicit kernel basis formulas for SO(2), O(2), SO(3), O(3), and the Lorentz group.

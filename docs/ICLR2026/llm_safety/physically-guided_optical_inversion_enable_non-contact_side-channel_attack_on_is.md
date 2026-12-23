@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36a13d49ceb90086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physically-Guided Optical Inversion Enable Non-Contact Side-Channel Attack on Isolated Screens
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=evepIXBxL8](https://openreview.net/forum?id=evepIXBxL8)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: side-channel attack, optical projection, physically-guided inversion, screen content reconstruction, diffuse scattering
+**Keywords**: side-channel attack, optical projection, physically-guided inversion, screen content reconstruction, diffuse scattering  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/](https://en.papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/)  
 
 ## TL;DR
 This paper demonstrates for the first time that wall diffuse scattering can serve as an "optical projection side-channel." It proposes IR4Net, a physically-guided inversion network that reconstructs display content from air-gapped screens using only passively captured scattering spots, without line-of-sight, electromagnetic leakage, or network connectivity.

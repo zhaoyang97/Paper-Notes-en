@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84081ed2ef8e4114
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Quality-Guided Mixture of Score-Fusion Experts Framework for Human Recognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00053](https://arxiv.org/abs/2508.00053)  
 **Code**: [GitHub](https://github.com/jiezhu23/QME_ICCV25)  
 **Area**: Multimodal VLM
-**Keywords**: Whole-body biometric recognition, score fusion, mixture of experts, quality estimation, multimodal fusion
+**Keywords**: Whole-body biometric recognition, score fusion, mixture of experts, quality estimation, multimodal fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/](https://en.papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/)  
 
 ## TL;DR
 

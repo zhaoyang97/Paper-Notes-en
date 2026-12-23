@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29fd44e0a7ac28d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMPATHIA: Multi-Faceted Human-AI Collaboration for Refugee Integration
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.07671](https://arxiv.org/abs/2508.07671)  
 **Code**: [KurbanIntelligenceLab/empathia](https://github.com/KurbanIntelligenceLab/empathia)  
 **Area**: Recommendation / Social AI / Humanitarian
-**Keywords**: refugee integration, multi-agent framework, selector-validator, culturally-aware AI, ethical AI
+**Keywords**: refugee integration, multi-agent framework, selector-validator, culturally-aware AI, ethical AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/](https://en.papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/)  
 
 ## TL;DR
 This paper proposes EMPATHIA, a multi-agent framework grounded in Kegan's constructive-developmental theory. Three specialized agents—emotional, cultural, and ethical—engage in selector-validator negotiation to evaluate refugee resettlement recommendations. On real-world data from 6,359 refugees, the framework achieves an 87.4% convergence rate and 92.1% cultural expert agreement rate.

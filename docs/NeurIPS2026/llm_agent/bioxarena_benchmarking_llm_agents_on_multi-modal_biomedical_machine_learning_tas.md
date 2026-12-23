@@ -14,13 +14,17 @@ date: 2026-11-30
 content_hash: 7d6c8b9a1e2f3a4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.15766](https://arxiv.org/abs/2605.15766)  
 **Code**: [https://github.com/BioXArena/BioXArena](https://github.com/BioXArena/BioXArena)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Biomedical Machine Learning, Multi-Modal Benchmark, Code Generation, Autonomous Modeling
+**Keywords**: LLM Agent, Biomedical Machine Learning, Multi-Modal Benchmark, Code Generation, Autonomous Modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas/](https://en.papernotes.org/NeurIPS2026/llm_agent/bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas/)  
 
 ## TL;DR
 BioXArena introduces a standardized biomedical machine learning coding benchmark spanning 76 tasks across 9 domains, requiring LLM agents to write runnable code, train predictive models, and submit predictions on held-out test splits under controlled compute and runtime budgets, comprehensively evaluating 18 agent-backbone configurations across predictive accuracy and execution reliability.

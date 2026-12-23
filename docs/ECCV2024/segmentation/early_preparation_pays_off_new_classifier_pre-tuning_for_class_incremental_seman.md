@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60a5d5a09738b27a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/) for clean math rendering, diagrams, and cross-venue search.
+
 # Early Preparation Pays Off: New Classifier Pre-tuning for Class Incremental Semantic Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.14142](https://arxiv.org/abs/2407.14142)  
 **Code**: [https://github.com/zhengyuan-xie/ECCV24_NeST](https://github.com/zhengyuan-xie/ECCV24_NeST)  
 **Area**: Image Segmentation  
-**Keywords**: Class Incremental Semantic Segmentation, New Classifier Pre-tuning, Catastrophic Forgetting, Stability-Plasticity Trade-off, Knowledge Transfer
+**Keywords**: Class Incremental Semantic Segmentation, New Classifier Pre-tuning, Catastrophic Forgetting, Stability-Plasticity Trade-off, Knowledge Transfer  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/](https://en.papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)  
 
 ## TL;DR
 This paper proposes NeST (New claSsifier pre-Tuning), which initializes new classifier weights by learning a linear transformation from all old classifiers to the new ones prior to formal training. It also designs a transformation matrix initialization strategy based on cross-task class similarity. NeST significantly improves the performance of multiple CISS methods on Pascal VOC and ADE20K.

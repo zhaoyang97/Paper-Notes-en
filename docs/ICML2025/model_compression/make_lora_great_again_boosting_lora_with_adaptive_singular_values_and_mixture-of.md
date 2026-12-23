@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b0f4ea2a4f322e65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and Mixture-of-Experts Optimization Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.16894](https://arxiv.org/abs/2502.16894)  
 **Code**: [https://github.com/Facico/GOAT-PEFT](https://github.com/Facico/GOAT-PEFT)  
 **Area**: model_compression (LLM Parameter-Efficient Fine-Tuning / LoRA)  
-**Keywords**: LoRA, Mixture-of-Experts, SVD Initialization, Optimization Alignment, PEFT
+**Keywords**: LoRA, Mixture-of-Experts, SVD Initialization, Optimization Alignment, PEFT  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/](https://en.papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/)  
 
 ## TL;DR
 GOAT significantly enhances LoRA performance without altering the training algorithm or main architecture via "SVD-segmented initialized LoRA-MoE + theoretically derived scaling alignment", achieving SOTA on 25 tasks and substantially narrowing the gap with Full FT.

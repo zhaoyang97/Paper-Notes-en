@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2024f81ee181ac84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Power of Source: Source-based Minimum Bayes Risk Decoding for Neural Machine Translation
 
 **Conference**: ACL2025  
@@ -23,7 +26,8 @@ content_hash: 2024f81ee181ac84
 **Institutions**: Institute of Science Tokyo, Nara Institute of Science and Technology  
 **Code**: [vlaks425/sMBR](https://github.com/vlaks425/sMBR)  
 **Area**: Multilingual Translation  
-**Keywords**: MBR decoding, quality estimation, neural machine translation, reranking, paraphrasing
+**Keywords**: MBR decoding, quality estimation, neural machine translation, reranking, paraphrasing  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/](https://en.papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/)  
 
 ## TL;DR
 

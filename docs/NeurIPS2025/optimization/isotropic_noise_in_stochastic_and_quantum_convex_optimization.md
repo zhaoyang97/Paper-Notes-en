@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d54464901df1655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Isotropic Noise in Stochastic and Quantum Convex Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20745](https://arxiv.org/abs/2510.20745)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: stochastic convex optimization, isotropic noise, cutting plane, sub-exponential distribution, quantum optimization
+**Keywords**: stochastic convex optimization, isotropic noise, cutting plane, sub-exponential distribution, quantum optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/](https://en.papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/)  
 
 ## TL;DR
 This paper introduces the concept of an Isotropic Stochastic Gradient Oracle (ISGO)—where noise is bounded in every direction with high probability—and designs a stochastic cutting-plane algorithm achieving a query complexity of $\tilde{O}(R^2\sigma_I^2/\epsilon^2 + d)$, improving over SGD by a factor of $d$ in certain parameter regimes. As corollaries, the paper establishes new state-of-the-art complexities under sub-exponential noise and improves the dimension dependence of quantum stochastic convex optimization via a quantum isotropization subroutine.

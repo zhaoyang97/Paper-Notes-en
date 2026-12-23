@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: 4b2060659674a0af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Selection Effect: Why Compact LLM Verifiers for Emotion Classification Fail Behind Encoder Confidence Gates
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1049/)  
 **Code**: [https://github.com/tikhomirovd/selective-emotion-classification](https://github.com/tikhomirovd/selective-emotion-classification)  
 **Area**: LLM Agent  
-**Keywords**: Compact LLM Verifiers, Selection Effect, Selective Routing, Confidence Gating, Split-Conformal Prediction
+**Keywords**: Compact LLM Verifiers, Selection Effect, Selective Routing, Confidence Gating, Split-Conformal Prediction  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/](https://en.papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/)  
 
 ## TL;DR
 By formalizing inference-time verification as cost-aware selective routing across closed-label emotion benchmarks, this paper discovers a fundamental selection effect: confidence gates forward an ambiguous and novel slice where compact LLM verifiers fail to beat the supervised encoder itself, rendering pure encoder abstention and split-conformal gating strictly superior on the Pareto frontier.

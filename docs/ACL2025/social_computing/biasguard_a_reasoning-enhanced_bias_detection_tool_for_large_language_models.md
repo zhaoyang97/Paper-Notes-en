@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6ce1e2db1eb7a8d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiasGuard: A Reasoning-Enhanced Bias Detection Tool for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.21299](https://arxiv.org/abs/2504.21299)  
 **Code**: None  
 **Area**: Social Computing  
-**Keywords**: Bias Detection, Reasoning Enhancement, Fairness Specifications, SFT, DPO, CoT reasoning
+**Keywords**: Bias Detection, Reasoning Enhancement, Fairness Specifications, SFT, DPO, CoT reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/](https://en.papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/)  
 
 ## TL;DR
 BiasGuard is proposed to detect LLM output bias by explicitly reasoning about fairness specifications. In the first stage, a teacher model generates reasoning trajectories for SFT initialization; in the second stage, DPO is utilized to enhance reasoning quality. The method outperforms classifiers and LLM-as-the-Judge approaches across 5 datasets while reducing over-fairness false positives.

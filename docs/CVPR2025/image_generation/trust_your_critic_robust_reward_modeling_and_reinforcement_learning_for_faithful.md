@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 88795ca5c02b7fbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/trust_your_critic_robust_reward_modeling_and_reinforcement_learning_for_faithful/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/trust_your_critic_robust_reward_modeling_and_reinforcement_learning_for_faithful/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust Your Critic: Robust Reward Modeling and Reinforcement Learning for Faithful Image Editing and Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12247](https://arxiv.org/abs/2603.12247)  
 **Code**: [https://github.com/VisionXLab/FIRM-Reward](https://github.com/VisionXLab/FIRM-Reward)  
 **Area**: Image Generation and Editing / Reward Modeling  
-**Keywords**: Reward Model, Reinforcement Learning, Image Editing, T2I Generation, Reward Hacking, MLLM
+**Keywords**: Reward Model, Reinforcement Learning, Image Editing, T2I Generation, Reward Hacking, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/trust_your_critic_robust_reward_modeling_and_reinforcement_learning_for_faithful/](https://en.papernotes.org/CVPR2025/image_generation/trust_your_critic_robust_reward_modeling_and_reinforcement_learning_for_faithful/)  
 
 ## TL;DR
 

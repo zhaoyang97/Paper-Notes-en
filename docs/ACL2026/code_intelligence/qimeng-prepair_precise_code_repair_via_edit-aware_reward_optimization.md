@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 046304c46ab30b75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # QiMeng-PRepair: Precise Code Repair via Edit-Aware Reward Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05963](https://arxiv.org/abs/2604.05963)  
 **Code**: [GitHub](https://github.com/...)  
 **Area**: Code Intelligence / Program Repair  
-**Keywords**: Precise Code Repair, Over-editing, Edit-aware Reward, GRPO, Speculative Editing
+**Keywords**: Precise Code Repair, Over-editing, Edit-aware Reward, GRPO, Speculative Editing  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/](https://en.papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/)  
 
 ## TL;DR
 

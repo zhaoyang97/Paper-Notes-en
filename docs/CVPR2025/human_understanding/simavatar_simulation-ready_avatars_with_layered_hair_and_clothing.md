@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce3a4bd1d49d8787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/simavatar_simulation-ready_avatars_with_layered_hair_and_clothing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/simavatar_simulation-ready_avatars_with_layered_hair_and_clothing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimAvatar: Simulation-Ready Avatars with Layered Hair and Clothing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09545](https://arxiv.org/abs/2412.09545)  
 **Code**: [Project Page](https://nvlabs.github.io/SimAvatar)  
 **Area**: Human Understanding  
-**Keywords**: Simulation-ready avatars, layered representation, hair strand simulation, clothing simulation, text-driven generation
+**Keywords**: Simulation-ready avatars, layered representation, hair strand simulation, clothing simulation, text-driven generation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/simavatar_simulation-ready_avatars_with_layered_hair_and_clothing/](https://en.papernotes.org/CVPR2025/human_understanding/simavatar_simulation-ready_avatars_with_layered_hair_and_clothing/)  
 
 ## TL;DR
 

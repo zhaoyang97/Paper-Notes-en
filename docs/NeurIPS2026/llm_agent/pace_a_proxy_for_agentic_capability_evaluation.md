@@ -13,6 +13,9 @@ tags:
   - "SVD leverage"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PACE: A Proxy for Agentic Capability Evaluation
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **Code**: [https://github.com/neulab/pace](https://github.com/neulab/pace)  
 **Area**: LLM Agent  
 **Keywords**: agent evaluation, proxy benchmark, capability prediction, subset selection, SVD leverage  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/](https://en.papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/)  
 
 ## TL;DR
 PACE introduces a framework that constructs a compact proxy benchmark from atomic non-agentic evaluation instances via decoupled SVD leverage and target-relevance selection combined with bootstrap regression, accurately predicting expensive agentic benchmark performances with under 4% MAE using only 100 static questions and slashing evaluation costs by over 99%.

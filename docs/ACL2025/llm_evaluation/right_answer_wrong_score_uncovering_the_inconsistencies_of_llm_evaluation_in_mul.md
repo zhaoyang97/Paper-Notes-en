@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa383b5ac3bff0c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/right_answer_wrong_score_uncovering_the_inconsistencies_of_llm_evaluation_in_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/right_answer_wrong_score_uncovering_the_inconsistencies_of_llm_evaluation_in_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Right Answer, Wrong Score: Uncovering the Inconsistencies of LLM Evaluation in Multiple-Choice QA
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: fa383b5ac3bff0c5
 **Authors**: Francesco Maria Molfese, Luca Moroni, Luca Gioffré, Alessandro Scirè, Simone Conia, Roberto Navigli (Sapienza University of Rome / Babelscape)
 **Code**: [github.com/SapienzaNLP/mcqa-eval](https://github.com/SapienzaNLP/mcqa-eval)  
 **Area**: LLM Evaluation  
-**Keywords**: Multiple-Choice QA Evaluation, LLM Evaluation Consistency, Answer Extraction Strategies, CoT Reasoning, Adversarial Evaluation
+**Keywords**: Multiple-Choice QA Evaluation, LLM Evaluation Consistency, Answer Extraction Strategies, CoT Reasoning, Adversarial Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/right_answer_wrong_score_uncovering_the_inconsistencies_of_llm_evaluation_in_mul/](https://en.papernotes.org/ACL2025/llm_evaluation/right_answer_wrong_score_uncovering_the_inconsistencies_of_llm_evaluation_in_mul/)  
 
 ## TL;DR
 

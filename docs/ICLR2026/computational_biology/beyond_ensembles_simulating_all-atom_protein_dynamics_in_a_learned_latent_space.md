@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afbcab81ced32cfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Ensembles: Simulating All-Atom Protein Dynamics in a Learned Latent Space
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AwowReRWXI](https://openreview.net/forum?id=AwowReRWXI)  
 **Code**: TBD  
 **Area**: Computational Biology / Protein Dynamics / Generative Models  
-**Keywords**: Latent space simulation, all-atom protein dynamics, autoregressive propagator, Koopman operator, score-guided Langevin
+**Keywords**: Latent space simulation, all-atom protein dynamics, autoregressive propagator, Koopman operator, score-guided Langevin  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/](https://en.papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/)  
 
 ## TL;DR
 This paper embeds a temporal propagator, GLDP, into the pre-trained LD-FPG all-atom latent space, upgrading it from "only sampling static conformational ensembles" to "simulating conformational evolution over time." By conducting a fair comparison of three types of propagators (autoregressive neural network, Koopman linear operator, and score-guided Langevin) within the same frozen latent space, it concludes that autoregressive NNs are the most stable for long trajectories and most accurate for backbone dynamics; Langevin is the sharpest for side-chain thermodynamics; and Koopman serves as a lightweight but relatively rigid interpretable baseline.

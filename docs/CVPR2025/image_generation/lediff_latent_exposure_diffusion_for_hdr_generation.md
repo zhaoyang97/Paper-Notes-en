@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92971e34302e13c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/lediff_latent_exposure_diffusion_for_hdr_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/lediff_latent_exposure_diffusion_for_hdr_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEDiff: Latent Exposure Diffusion for HDR Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14456](https://arxiv.org/abs/2412.14456)  
 **Code**: [https://lediff.mpi-inf.mpg.de/](https://lediff.mpi-inf.mpg.de/) (Project Page)  
 **Area**: Image Generation  
-**Keywords**: High Dynamic Range Imaging, Latent Exposure Fusion, Diffusion Models, Inverse Tone Mapping, HDR Generation
+**Keywords**: High Dynamic Range Imaging, Latent Exposure Fusion, Diffusion Models, Inverse Tone Mapping, HDR Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/lediff_latent_exposure_diffusion_for_hdr_generation/](https://en.papernotes.org/CVPR2025/image_generation/lediff_latent_exposure_diffusion_for_hdr_generation/)  
 
 ## TL;DR
 LEDiff is proposed to enable HDR generation in existing generative models and achieve SOTA LDR-to-HDR translation. This is achieved by performing exposure fusion in the latent space of a pre-trained diffusion model (rather than the image space) and fine-tuning the VAE decoder and denoiser with a small amount of HDR data.

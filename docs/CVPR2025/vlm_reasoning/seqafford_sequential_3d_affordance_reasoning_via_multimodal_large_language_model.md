@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15d205f41f6a62e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/seqafford_sequential_3d_affordance_reasoning_via_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/seqafford_sequential_3d_affordance_reasoning_via_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeqAfford: Sequential 3D Affordance Reasoning via Multimodal Large Language Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01550](https://arxiv.org/abs/2412.01550)  
 **Code**: [https://github.com/seq-afford](https://github.com/seq-afford)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D affordance, sequential reasoning, multimodal large language model, point cloud segmentation, embodied AI
+**Keywords**: 3D affordance, sequential reasoning, multimodal large language model, point cloud segmentation, embodied AI  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/seqafford_sequential_3d_affordance_reasoning_via_multimodal_large_language_model/](https://en.papernotes.org/CVPR2025/vlm_reasoning/seqafford_sequential_3d_affordance_reasoning_via_multimodal_large_language_model/)  
 
 ## TL;DR
 

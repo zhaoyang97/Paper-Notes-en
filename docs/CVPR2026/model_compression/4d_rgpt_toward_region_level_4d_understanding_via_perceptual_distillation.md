@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbe5b054b3b6b695
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/4d_rgpt_toward_region_level_4d_understanding_via_perceptual_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/4d_rgpt_toward_region_level_4d_understanding_via_perceptual_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D-RGPT: Toward Region-level 4D Understanding via Perceptual Distillation
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2512.17012](https://arxiv.org/abs/2512.17012)  
 **Code**: [GitHub](https://github.com/NVIDIA/4D-RGPT)  
 **Area**: Model Compression  
-**Keywords**: 4D Understanding, Region-level VQA, Perceptual Distillation, Timestamp Positional Encoding, Depth Perception
+**Keywords**: 4D Understanding, Region-level VQA, Perceptual Distillation, Timestamp Positional Encoding, Depth Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/4d_rgpt_toward_region_level_4d_understanding_via_perceptual_distillation/](https://en.papernotes.org/CVPR2026/model_compression/4d_rgpt_toward_region_level_4d_understanding_via_perceptual_distillation/)  
 
 ## TL;DR
 

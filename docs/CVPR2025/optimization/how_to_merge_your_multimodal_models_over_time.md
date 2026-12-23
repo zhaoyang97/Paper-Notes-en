@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 668abae2055a65e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to Merge Your Multimodal Models Over Time?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.06712](https://arxiv.org/abs/2412.06712)  
 **Code**: [https://github.com/explainableml/time](https://github.com/explainableml/time)  
 **Area**: Multimodal VLM  
-**Keywords**: Model Merging, Temporal Model Merging, Multimodal Learning, Continual Learning, Foundation Models
+**Keywords**: Model Merging, Temporal Model Merging, Multimodal Learning, Continual Learning, Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/](https://en.papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/)  
 
 ## TL;DR
 This paper proposes the TIME (Temporal Integration of Model Expertise) framework to systematically study the progressive merging of multimodal expert models over time. By defining a search space across three axes—initialization strategy, deployment strategy, and merging technique, the work uncovers key design principles for temporal model merging on the FoMo-in-Flux benchmark.

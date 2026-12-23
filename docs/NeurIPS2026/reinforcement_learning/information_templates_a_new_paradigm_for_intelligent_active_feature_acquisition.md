@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: a6a9ec5bb29254ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Templates: A New Paradigm for Intelligent Active Feature Acquisition
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2508.18380](https://arxiv.org/abs/2508.18380)  
 **Area**: Reinforcement Learning  
 **Keywords**: Active Feature Acquisition, Information Templates, Submodular Optimization, Continuous Relaxation, Decision Tree Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/)  
 
 ## TL;DR
 TAFA replaces unconstrained, combinatorial feature acquisition policies with a compact library of jointly informative feature templates optimized via submodular genetic search and Gumbel-Softmax relaxation, distilling the policy into transparent step-wise decision trees that achieve state-of-the-art accuracy-cost tradeoffs with orders-of-magnitude faster inference.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb9a34b7355b9b23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GCE-Pose: Global Context Enhancement for Category-Level Object Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.04293](https://arxiv.org/abs/2502.04293)  
 **Code**: [https://colin-de.github.io/GCE-Pose/](https://colin-de.github.io/GCE-Pose/)  
 **Area**: 3D Vision / Human Understanding  
-**Keywords**: Category-level pose estimation, global context, semantic shape reconstruction, deep linear shape model, feature fusion
+**Keywords**: Category-level pose estimation, global context, semantic shape reconstruction, deep linear shape model, feature fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/)  
 
 ## TL;DR
 

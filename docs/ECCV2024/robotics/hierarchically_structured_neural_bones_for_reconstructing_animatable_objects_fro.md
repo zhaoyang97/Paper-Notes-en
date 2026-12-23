@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de261622508f04c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchically Structured Neural Bones for Reconstructing Animatable Objects from Casual Videos
 
 **Conference**: ECCV2024  
 **arXiv**: [2408.00351](https://arxiv.org/abs/2408.00351)  
 **Code**: [subin6/HSNB](https://github.com/subin6/HSNB)  
 **Area**: Robotics  
-**Keywords**: Animatable 3D Reconstruction, Neural Bones, Hierarchical Deformation, NeRF, Manipulation
+**Keywords**: Animatable 3D Reconstruction, Neural Bones, Hierarchical Deformation, NeRF, Manipulation  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/](https://en.papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/)  
 
 ## TL;DR
 

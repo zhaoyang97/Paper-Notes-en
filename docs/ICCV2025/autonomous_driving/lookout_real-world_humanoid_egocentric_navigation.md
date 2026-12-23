@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17ecb781b7531877
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/lookout_real-world_humanoid_egocentric_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/lookout_real-world_humanoid_egocentric_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LookOut: Real-World Humanoid Egocentric Navigation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.14466](https://arxiv.org/abs/2508.14466)  
 **Code**: [https://sites.google.com/stanford.edu/lookout](https://sites.google.com/stanford.edu/lookout) (Project Page)  
 **Area**: Autonomous Driving / Embodied Navigation
-**Keywords**: Egocentric Navigation, 6D Head Pose Prediction, BEV Features, DINO Unprojection, Humanoid Robot
+**Keywords**: Egocentric Navigation, 6D Head Pose Prediction, BEV Features, DINO Unprojection, Humanoid Robot  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/lookout_real-world_humanoid_egocentric_navigation/](https://en.papernotes.org/ICCV2025/autonomous_driving/lookout_real-world_humanoid_egocentric_navigation/)  
 
 ## TL;DR
 

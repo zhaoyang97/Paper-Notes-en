@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ba07d1045bf781ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/rethinking_knowledge_transfer_in_image_quality_assessment_a_perceptual_preferenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/rethinking_knowledge_transfer_in_image_quality_assessment_a_perceptual_preferenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Knowledge Transfer in Image Quality Assessment: A Perceptual Preference Structure Alignment Perspective
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ba07d1045bf781ef
 **Code**: https://github.com/Li-aobo/PreSTA  
 **Area**: Image Quality Assessment / Knowledge Transfer / Low-level Vision  
 **Keywords**: Image Quality Assessment, Knowledge Transfer, Perceptual Preference Structure, Conditional Distribution Alignment, Data Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/rethinking_knowledge_transfer_in_image_quality_assessment_a_perceptual_preferenc/](https://en.papernotes.org/CVPR2026/image_restoration/rethinking_knowledge_transfer_in_image_quality_assessment_a_perceptual_preferenc/)  
 
 ## TL;DR
 The authors attribute the failure of cross-dataset transfer in IQA to the mismatch of "perceptual preference structure" (i.e., differences in conditional distributions $P(Y|X)$ across datasets). They propose Perceptual Preference Representation (PPR) as a feature-score correlation vector to quantify these preferences, Perceptual Preference Compatibility (PPC) using cosine similarity to measure dataset compatibility, and a greedy pruning strategy (PreSTA) to select source samples aligned with the target domain. Using only 20% of source data, this method outperforms full-data baselines.

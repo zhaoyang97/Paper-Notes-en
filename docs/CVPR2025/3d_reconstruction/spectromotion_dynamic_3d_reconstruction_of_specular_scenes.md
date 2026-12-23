@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f01a24e704cfa292
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/spectromotion_dynamic_3d_reconstruction_of_specular_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/spectromotion_dynamic_3d_reconstruction_of_specular_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpectroMotion: Dynamic 3D Reconstruction of Specular Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.17249](https://arxiv.org/abs/2410.17249)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Dynamic Scenes, Specular Reflection, Environment Illumination, Deformable Gaussians
+**Keywords**: 3D Gaussian Splatting, Dynamic Scenes, Specular Reflection, Environment Illumination, Deformable Gaussians  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/spectromotion_dynamic_3d_reconstruction_of_specular_scenes/](https://en.papernotes.org/CVPR2025/3d_reconstruction/spectromotion_dynamic_3d_reconstruction_of_specular_scenes/)  
 
 ## TL;DR
 

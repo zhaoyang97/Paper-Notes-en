@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e638ed331950530
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciCustom: A Framework for Custom Evaluation of Scientific Capabilities in Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2605.19357](https://arxiv.org/abs/2605.19357)  
 **Code**: https://github.com/yjwtheonly/SciCustom  
 **Area**: LLM Evaluation / Scientific Evaluation / Automated Benchmark Construction  
-**Keywords**: Scientific LLM evaluation, custom benchmark, ontology, knowledge units, ranking consistency
+**Keywords**: Scientific LLM evaluation, custom benchmark, ontology, knowledge units, ranking consistency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/](https://en.papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/)  
 
 ## TL;DR
 SciCustom decomposes scientific evaluation requirements into reusable ontological knowledge units and automatically constructs domain-specific benchmarks via a tagger, multi-model voting, binary-search relevance filtering, and proxy subset selection, achieving the highest Spearman rank consistency across 10/11 chemistry and medical subtasks.

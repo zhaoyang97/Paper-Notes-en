@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: a4819ce11a5e97d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metropolis-Hastings Dominates Importance Resampling for Policy Composition
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: a4819ce11a5e97d4
 **OpenReview**: [https://openreview.net/forum?id=d7pIOjGLTu](https://openreview.net/forum?id=d7pIOjGLTu)  
 **Code**: [https://github.com/akurennoy/mh-policy-composition.git](https://github.com/akurennoy/mh-policy-composition.git)  
 **Area**: Alignment & RLHF  
-**Keywords**: Multi-objective alignment, Policy composition, Metropolis-Hastings, Importance resampling, Decoding-time sampling
+**Keywords**: Multi-objective alignment, Policy composition, Metropolis-Hastings, Importance resampling, Decoding-time sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/](https://en.papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/)  
 
 ## TL;DR
 To eliminate the local sampling bias of token-wise policy composition in multi-objective LLM alignment, this paper proves that proposal-initialized independence Metropolis-Hastings (MH) is at least as close to the sequence-level product target as ordinary sampling-importance-resampling (SIR) at every finite rollout budget $M$ under every convex $f$-divergence, backed by fitting-free consensus certificates and experiments across enumerable settings and Gemma-4-E2B-it on GSM8K, HH-RLHF, and MATH.

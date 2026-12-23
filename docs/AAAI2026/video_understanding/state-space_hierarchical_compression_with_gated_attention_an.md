@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c07d46969f84edf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaMia: State-Space Hierarchical Compression for Hour-Long Video Understanding in Large Multimodal Models
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2506.13564](https://arxiv.org/abs/2506.13564)  
 **Code**: [https://github.com/naver-ai/mambamia](https://github.com/naver-ai/mambamia)  
 **Area**: Large Multimodal Models / Video Understanding
-**Keywords**: Long video compression, state space models, Mamba, gated patch aggregation, adaptive frame sampling
+**Keywords**: Long video compression, state space models, Mamba, gated patch aggregation, adaptive frame sampling  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/](https://en.papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/)  
 
 ## TL;DR
 MambaMia proposes a two-stage hierarchical video token compression framework based on bidirectional Mamba: Gated Patch Aggregation (GPA) for spatial-temporal local compression, and a Temporal Axis Aggregator (TAA) that leverages Mamba's adaptive step size $\Delta_t$ for data-driven keyframe sampling. The method compresses hour-long videos to only 4.7K tokens, achieving 44.6 on LVBench and surpassing Qwen2-VL and mPLUG-Owl3.

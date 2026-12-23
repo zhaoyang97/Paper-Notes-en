@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e5c4aadc884f78a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image-to-Point Cloud Feature Back-Projection for Multimodal Training of 3D Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Image-to-Point_Cloud_Feature_Back-Projection_for_Multimodal_Training_of_3D_Semantic_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving  
-**Keywords**: Multimodal fusion, 3D semantic segmentation, feature back-projection, single-branch network, LiDAR-only inference
+**Keywords**: Multimodal fusion, 3D semantic segmentation, feature back-projection, single-branch network, LiDAR-only inference  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/](https://en.papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/)  
 
 ## TL;DR
 IPFP proposes a "training-only" image-LiDAR fusion strategy: aggregated image features are **back-projected into the 3D physical space** based on estimated depths, residing in the same coordinate system as LiDAR features and sharing a single-branch backbone for training. At inference time, the image branch is disabled for pure LiDAR deployment. Ours consistently improves SOTA segmentation models like PTv3 and SPVCNN on nuScenes/KITTI/Waymo datasets with almost no additional inference cost.

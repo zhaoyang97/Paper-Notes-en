@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5e24383903afa4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/grounding_3d_object_affordance_with_language_instructions_visual_observations_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/grounding_3d_object_affordance_with_language_instructions_visual_observations_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding 3D Object Affordance with Language Instructions, Visual Observations and Interactions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.04744](https://arxiv.org/abs/2504.04744)  
 **Code**: [Project Page](https://sites.google.com/view/lmaffordance3d)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D affordance grounding, multi-modal fusion, point cloud, VLM, embodied intelligence
+**Keywords**: 3D affordance grounding, multi-modal fusion, point cloud, VLM, embodied intelligence  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/grounding_3d_object_affordance_with_language_instructions_visual_observations_an/](https://en.papernotes.org/CVPR2025/3d_understanding/grounding_3d_object_affordance_with_language_instructions_visual_observations_an/)  
 
 ## TL;DR
 

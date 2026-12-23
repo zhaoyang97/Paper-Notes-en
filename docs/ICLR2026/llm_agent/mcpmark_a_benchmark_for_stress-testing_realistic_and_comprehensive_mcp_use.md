@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 45a05a5c621edb23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 45a05a5c621edb23
 **Code**: [eval-sys/mcpmark](https://github.com/eval-sys/mcpmark) · [mcpmark.ai](https://mcpmark.ai)  
 **Area**: LLM Agent / MCP / Benchmark  
 **Keywords**: Model Context Protocol, Agent Benchmark, Tool Use, CRUD, Programmatic Verification, pass^4  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/](https://en.papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/)  
 
 ## TL;DR
 MCPMark constructs 127 high-difficulty tasks across 5 types of realistic MCP environments (Notion / GitHub / Filesystem / PostgreSQL / Playwright), polished through expert-agent collaboration and accompanied by programmatic verification scripts. Emphasizing multi-step CRUD workflows, results show that even the strongest gpt-5-medium achieves only 52.56% pass@1 and 33.86% pass^4, significantly pushing the performance limits of current agents in realistic MCP usage.

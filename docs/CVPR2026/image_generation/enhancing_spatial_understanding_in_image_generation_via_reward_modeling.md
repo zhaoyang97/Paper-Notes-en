@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 037a8a244048824d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/enhancing_spatial_understanding_in_image_generation_via_reward_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/enhancing_spatial_understanding_in_image_generation_via_reward_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Spatial Understanding in Image Generation via Reward Modeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.24233](https://arxiv.org/abs/2602.24233)  
 **Code**: None  
 **Area**: Text-to-Image Generation / Reinforcement Learning  
-**Keywords**: Spatial Understanding, Reward Modeling, GRPO, Diffusion Models, FLUX
+**Keywords**: Spatial Understanding, Reward Modeling, GRPO, Diffusion Models, FLUX  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/enhancing_spatial_understanding_in_image_generation_via_reward_modeling/](https://en.papernotes.org/CVPR2026/image_generation/enhancing_spatial_understanding_in_image_generation_via_reward_modeling/)  
 
 ## TL;DR
 

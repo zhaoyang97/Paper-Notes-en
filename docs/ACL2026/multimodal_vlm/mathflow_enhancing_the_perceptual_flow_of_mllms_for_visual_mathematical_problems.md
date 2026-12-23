@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87a7a4def7b54721
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/mathflow_enhancing_the_perceptual_flow_of_mllms_for_visual_mathematical_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/mathflow_enhancing_the_perceptual_flow_of_mllms_for_visual_mathematical_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # MathFlow: Enhancing the Perceptual Flow of MLLMs for Visual Mathematical Problems
 
 **Conference**: ACL 2026  
 **arXiv**: [2503.16549](https://arxiv.org/abs/2503.16549)  
 **Code**: [GitHub](https://github.com/MathFlow-zju/MathFlow)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Mathematical Reasoning, Multimodal Large Language Models, Decoupling Perception and Reasoning, Mathematical Diagram Understanding, Benchmarking
+**Keywords**: Visual Mathematical Reasoning, Multimodal Large Language Models, Decoupling Perception and Reasoning, Mathematical Diagram Understanding, Benchmarking  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/mathflow_enhancing_the_perceptual_flow_of_mllms_for_visual_mathematical_problems/](https://en.papernotes.org/ACL2026/multimodal_vlm/mathflow_enhancing_the_perceptual_flow_of_mllms_for_visual_mathematical_problems/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6a165beff0a7808
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/reference-free_image_quality_assessment_for_virtual_try-on_via_human_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/reference-free_image_quality_assessment_for_virtual_try-on_via_human_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reference-Free Image Quality Assessment for Virtual Try-On via Human Feedback
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13057](https://arxiv.org/abs/2603.13057)  
 **Code**: [GitHub](https://github.com/litelightlite/VTON-IQA)  
 **Area**: Human Understanding  
-**Keywords**: virtual try-on, image quality assessment, human feedback, cross-attention, benchmark
+**Keywords**: virtual try-on, image quality assessment, human feedback, cross-attention, benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/reference-free_image_quality_assessment_for_virtual_try-on_via_human_feedback/](https://en.papernotes.org/CVPR2025/human_understanding/reference-free_image_quality_assessment_for_virtual_try-on_via_human_feedback/)  
 
 ## TL;DR
 

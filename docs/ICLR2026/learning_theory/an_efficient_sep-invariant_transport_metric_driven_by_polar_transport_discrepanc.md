@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 311cfcaaf81f706e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oyxExc7TEl](https://openreview.net/forum?id=oyxExc7TEl)  
 **Code**: https://github.com/junyilin559/SEINT  
 **Area**: Learning Theory / Optimal Transport / Geometric Invariant Metrics  
-**Keywords**: Optimal Transport, SE(p)-invariance, Metric Learning, Point Clouds, Molecule Generation
+**Keywords**: Optimal Transport, SE(p)-invariance, Metric Learning, Point Clouds, Molecule Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/](https://en.papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/)  
 
 ## TL;DR
 This paper proposes SEINT, a distribution distance that is strictly invariant to translation and rotation (the Special Euclidean group $SE(p)$) and proven to be a true metric (satisfying the triangle inequality). It utilizes training-free "Polar Transport Discrepancy (PTD)" to encode high-dimensional distributions into 1D scalar features, then restores intrinsic geometric information using "Distance Convolutional PTD (DcPTD)." By computing the Wasserstein distance in 1D, the complexity is reduced from $O(n^3)\sim O(n^4)$ of GW to $O(n\log n)\sim O(n^2)$. Effectiveness is validated on point cloud classification (100% accuracy) and 3D molecule generation (SOTA stability).

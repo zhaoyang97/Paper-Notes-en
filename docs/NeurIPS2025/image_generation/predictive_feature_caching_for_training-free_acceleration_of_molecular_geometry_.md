@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 071204c8c8a6bd1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/predictive_feature_caching_for_training-free_acceleration_of_molecular_geometry_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/predictive_feature_caching_for_training-free_acceleration_of_molecular_geometry_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive Feature Caching for Training-free Acceleration of Molecular Geometry Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04646](https://arxiv.org/abs/2510.04646)  
 **Code**: None  
 **Area**: Molecular Generation / Inference Acceleration
-**Keywords**: molecular geometry generation, flow matching, feature caching, training-free acceleration, SE(3) equivariance
+**Keywords**: molecular geometry generation, flow matching, feature caching, training-free acceleration, SE(3) equivariance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/predictive_feature_caching_for_training-free_acceleration_of_molecular_geometry_/](https://en.papernotes.org/NeurIPS2025/image_generation/predictive_feature_caching_for_training-free_acceleration_of_molecular_geometry_/)  
 
 ## TL;DR
 

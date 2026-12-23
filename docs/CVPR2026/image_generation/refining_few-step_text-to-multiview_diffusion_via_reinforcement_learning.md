@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 240be480880bdaaa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/refining_few-step_text-to-multiview_diffusion_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/refining_few-step_text-to-multiview_diffusion_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refining Few-Step Text-to-Multiview Diffusion via Reinforcement Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2505.20107](https://arxiv.org/abs/2505.20107)  
 **Code**: [ZiyiZhang27/MVC-ZigAL](https://github.com/ZiyiZhang27/MVC-ZigAL)  
 **Area**: Image Generation  
-**Keywords**: Multi-view generation, diffusion models, reinforcement learning fine-tuning, few-step inference, cross-view consistency
+**Keywords**: Multi-view generation, diffusion models, reinforcement learning fine-tuning, few-step inference, cross-view consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/refining_few-step_text-to-multiview_diffusion_via_reinforcement_learning/](https://en.papernotes.org/CVPR2026/image_generation/refining_few-step_text-to-multiview_diffusion_via_reinforcement_learning/)  
 
 ## TL;DR
 

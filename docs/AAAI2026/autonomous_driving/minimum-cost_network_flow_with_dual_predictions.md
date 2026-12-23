@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 77c7b6f1a9181853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimum-Cost Network Flow with Dual Predictions
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.20203](https://arxiv.org/abs/2601.20203)  
 **Code**: Not available  
 **Area**: Autonomous Driving / Combinatorial Optimization / Algorithms with Predictions
-**Keywords**: Minimum-cost flow, dual predictions, ε-relaxation, algorithms with predictions, chip routing, traffic networks
+**Keywords**: Minimum-cost flow, dual predictions, ε-relaxation, algorithms with predictions, chip routing, traffic networks  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/](https://en.papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/)  
 
 ## TL;DR
 This paper presents the first learning-augmented algorithm for minimum-cost network flow (MCF) based on dual predictions. By warm-starting the classical ε-relaxation algorithm with machine-learned dual solutions, the proposed method ties its complexity bound to the $\ell_\infty$-norm of the prediction error (achieving both consistency and robustness), and demonstrates average speedups of 12.74× on traffic networks and 1.64× on chip escape routing.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 023d5daa5ef2f74a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/steer_away_from_mode_collisions_improving_composition_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/steer_away_from_mode_collisions_improving_composition_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steer Away From Mode Collisions: Improving Composition In Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 023d5daa5ef2f74a
 **Code**: [https://github.com/debottam-dutta7/co3](https://github.com/debottam-dutta7/co3)  
 **Area**: Diffusion Models / Compositional Generation  
 **Keywords**: Compositional Generation, Mode Collision, Tweedie Mean Composition, Gradient-free correction, Plug-and-play  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/steer_away_from_mode_collisions_improving_composition_in_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/steer_away_from_mode_collisions_improving_composition_in_diffusion_models/)  
 
 ## TL;DR
 

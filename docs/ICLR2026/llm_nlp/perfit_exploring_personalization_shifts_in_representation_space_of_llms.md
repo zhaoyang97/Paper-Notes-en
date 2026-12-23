@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b000397bf76db22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PerFit: Exploring Personalization Shifts in Representation Space of LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lwn67fk9e1](https://openreview.net/forum?id=Lwn67fk9e1)  
 **Code**: The paper states that project code is provided; however, a specific URL is not provided in the cache.  
 **Area**: LLM / NLP  
-**Keywords**: Personalized LLM, Representation Fine-tuning, Activation Steering, Low-rank Subspace, User Preference
+**Keywords**: Personalized LLM, Representation Fine-tuning, Activation Steering, Low-rank Subspace, User Preference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/](https://en.papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/)  
 
 ## TL;DR
 PerFit discovers that personalized information in LLMs can be characterized by low-rank representation shifts. By employing a two-stage representation space intervention consisting of "collective shared shifts + personalized exclusive shifts," it approaches or exceeds LoRA/OPPU performance on six LaMP personalization tasks while reducing trainable parameters by approximately 92.3% on average compared to OPPU.

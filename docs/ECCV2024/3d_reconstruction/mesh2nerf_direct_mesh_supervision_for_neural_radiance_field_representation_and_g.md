@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0bff5c7dd1c145c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mesh2NeRF: Direct Mesh Supervision for Neural Radiance Field Representation and Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.19319](https://arxiv.org/abs/2403.19319)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: NeRF, Mesh Supervision, Radiance Field Generation, 3D Generation, Diffusion Models
+**Keywords**: NeRF, Mesh Supervision, Radiance Field Generation, 3D Generation, Diffusion Models  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/](https://en.papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)  
 
 ## TL;DR
 

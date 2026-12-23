@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fffee2d025a287c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/universal_retrieval_for_multimodal_trajectory_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/universal_retrieval_for_multimodal_trajectory_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Retrieval for Multimodal Trajectory Modeling
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.22056](https://arxiv.org/abs/2506.22056)  
 **Code**: None  
 **Area**: Multimodal / GUI Agent  
-**Keywords**: trajectory retrieval, GUI agents, multimodal embedding, contrastive learning, VLM
+**Keywords**: trajectory retrieval, GUI agents, multimodal embedding, contrastive learning, VLM  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/universal_retrieval_for_multimodal_trajectory_modeling/](https://en.papernotes.org/ICML2025/multimodal_vlm/universal_retrieval_for_multimodal_trajectory_modeling/)  
 
 ## TL;DR
 

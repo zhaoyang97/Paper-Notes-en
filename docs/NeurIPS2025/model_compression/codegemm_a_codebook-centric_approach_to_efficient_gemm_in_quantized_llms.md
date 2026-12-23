@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 057471adcb92820b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/codegemm_a_codebook-centric_approach_to_efficient_gemm_in_quantized_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/codegemm_a_codebook-centric_approach_to_efficient_gemm_in_quantized_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeGEMM: A Codebook-Centric Approach to Efficient GEMM in Quantized LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.17970](https://arxiv.org/abs/2512.17970)  
 **Code**: [GitHub](https://github.com/naver-aics/codegemm)  
 **Area**: Model Compression
-**Keywords**: model quantization, codebook quantization, GEMM acceleration, LLM inference, low-bit quantization, CUDA kernel, lookup table
+**Keywords**: model quantization, codebook quantization, GEMM acceleration, LLM inference, low-bit quantization, CUDA kernel, lookup table  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/codegemm_a_codebook-centric_approach_to_efficient_gemm_in_quantized_llms/](https://en.papernotes.org/NeurIPS2025/model_compression/codegemm_a_codebook-centric_approach_to_efficient_gemm_in_quantized_llms/)  
 
 ## TL;DR
 

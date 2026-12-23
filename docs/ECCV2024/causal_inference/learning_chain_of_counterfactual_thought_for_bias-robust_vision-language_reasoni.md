@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23f538d01fa7dfe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Chain of Counterfactual Thought for Bias-Robust Vision-Language Reasoning
 
 **Conference**: ECCV 2024  
 **Paper**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1309_ECCV_2024_paper.php)  
 **Code**: [GitHub](https://github.com/SuperJohnZhang/CoBRa)  
 **Area**: Multimodal VLM / Causal Reasoning  
-**Keywords**: Counterfactual Reasoning, Knowledge Bias, Vision-Language Reasoning, VQA, Large Vision-Language Models
+**Keywords**: Counterfactual Reasoning, Knowledge Bias, Vision-Language Reasoning, VQA, Large Vision-Language Models  
+**Web**: [https://en.papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/](https://en.papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/)  
 
 ## TL;DR
 

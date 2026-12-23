@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7568ceed42805753
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/f-lmm_grounding_frozen_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/f-lmm_grounding_frozen_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # F-LMM: Grounding Frozen Large Multimodal Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.05821](https://arxiv.org/abs/2406.05821)  
 **Code**: [https://github.com/wusize/F-LMM](https://github.com/wusize/F-LMM)  
 **Area**: Visual Grounding / Multimodal VLM  
-**Keywords**: Visual Grounding, Large Multimodal Models, Frozen Parameters, Attention Maps, Referring Expression Segmentation
+**Keywords**: Visual Grounding, Large Multimodal Models, Frozen Parameters, Attention Maps, Referring Expression Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/f-lmm_grounding_frozen_large_multimodal_models/](https://en.papernotes.org/CVPR2025/segmentation/f-lmm_grounding_frozen_large_multimodal_models/)  
 
 ## TL;DR
 

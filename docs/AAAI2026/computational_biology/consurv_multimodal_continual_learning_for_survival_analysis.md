@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb7f7e95eb30765e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/consurv_multimodal_continual_learning_for_survival_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/consurv_multimodal_continual_learning_for_survival_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConSurv: Multimodal Continual Learning for Survival Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09853](https://arxiv.org/abs/2511.09853)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: Continual Learning, Multimodal Fusion, Survival Analysis, Whole Slide Images, Catastrophic Forgetting
+**Keywords**: Continual Learning, Multimodal Fusion, Survival Analysis, Whole Slide Images, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/consurv_multimodal_continual_learning_for_survival_analysis/](https://en.papernotes.org/AAAI2026/computational_biology/consurv_multimodal_continual_learning_for_survival_analysis/)  
 
 ## TL;DR
 

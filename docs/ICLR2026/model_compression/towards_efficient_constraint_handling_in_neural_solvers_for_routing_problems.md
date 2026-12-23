@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01fcbf13d44a0592
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/towards_efficient_constraint_handling_in_neural_solvers_for_routing_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/towards_efficient_constraint_handling_in_neural_solvers_for_routing_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Efficient Constraint Handling in Neural Solvers for Routing Problems
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.16012](https://arxiv.org/abs/2602.16012)  
 **Code**: [https://github.com/jieyibi/CaR-constraint](https://github.com/jieyibi/CaR-constraint)  
 **Area**: Model Compression  
-**Keywords**: Neural Combinatorial Optimization, Vehicle Routing Problem, Constraint Handling, Construct-and-Refine, Feasibility Restoration
+**Keywords**: Neural Combinatorial Optimization, Vehicle Routing Problem, Constraint Handling, Construct-and-Refine, Feasibility Restoration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/towards_efficient_constraint_handling_in_neural_solvers_for_routing_problems/](https://en.papernotes.org/ICLR2026/model_compression/towards_efficient_constraint_handling_in_neural_solvers_for_routing_problems/)  
 
 ## TL;DR
 

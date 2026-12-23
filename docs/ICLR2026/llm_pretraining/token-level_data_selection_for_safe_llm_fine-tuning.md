@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bed8812e231b5cec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/token-level_data_selection_for_safe_llm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/token-level_data_selection_for_safe_llm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token-level Data Selection for Safe LLM Fine-tuning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01185](https://arxiv.org/abs/2603.01185)  
 **Code**: [github.com/Polly-LYP/TOSS](https://github.com/Polly-LYP/TOSS)  
 **Area**: LLM Pre-training  
-**Keywords**: LLM safety, fine-tuning safety, token-level selection, data curation, safety-utility tradeoff
+**Keywords**: LLM safety, fine-tuning safety, token-level selection, data curation, safety-utility tradeoff  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/token-level_data_selection_for_safe_llm_fine-tuning/](https://en.papernotes.org/ICLR2026/llm_pretraining/token-level_data_selection_for_safe_llm_fine-tuning/)  
 
 ## TL;DR
 

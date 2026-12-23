@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22310dedf9a3f1ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/sparseworld_tc_trajectory_conditioned_sparse_occupancy_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/sparseworld_tc_trajectory_conditioned_sparse_occupancy_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseWorld-TC: Trajectory-Conditioned Sparse Occupancy World Model
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22039](https://arxiv.org/abs/2511.22039)  
 **Code**: [GitHub](https://github.com/MrPicklesGG/SparseWorld)  
 **Area**: Autonomous Driving / World Models  
-**Keywords**: 4D Occupancy Prediction, World Models, Sparse Representation, Trajectory Conditioning, Pure-Attention Architecture
+**Keywords**: 4D Occupancy Prediction, World Models, Sparse Representation, Trajectory Conditioning, Pure-Attention Architecture  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/sparseworld_tc_trajectory_conditioned_sparse_occupancy_world_model/](https://en.papernotes.org/CVPR2026/autonomous_driving/sparseworld_tc_trajectory_conditioned_sparse_occupancy_world_model/)  
 
 ## TL;DR
 

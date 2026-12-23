@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 946158f8ff432740
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/fast3r_towards_3d_reconstruction_of_1000_images_in_one_forward_pass/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/fast3r_towards_3d_reconstruction_of_1000_images_in_one_forward_pass/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast3R: Towards 3D Reconstruction of 1000+ Images in One Forward Pass
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.13928](https://arxiv.org/abs/2501.13928)  
 **Code**: [https://fast3r-3d.github.io](https://fast3r-3d.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D reconstruction, multi-view, Transformer, pointmap regression, DUSt3R, scalability
+**Keywords**: 3D reconstruction, multi-view, Transformer, pointmap regression, DUSt3R, scalability  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/fast3r_towards_3d_reconstruction_of_1000_images_in_one_forward_pass/](https://en.papernotes.org/CVPR2025/3d_reconstruction/fast3r_towards_3d_reconstruction_of_1000_images_in_one_forward_pass/)  
 
 ## TL;DR
 

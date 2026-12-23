@@ -12,12 +12,16 @@ tags:
 content_hash: 347a3369603b3dd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shortcut Mitigation via Spurious-Positive Samples
 
 **Conference**: AAAI2027 (acceptance reported by the authors only)  
 **arXiv**: [2605.13340](https://arxiv.org/abs/2605.13340)  
 **Area**: Others  
 **Keywords**: shortcut learning, spurious correlations, image classification, layer-wise relevance propagation, group robustness  
+**Web**: [https://en.papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/](https://en.papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/)  
 
 ## TL;DR
 

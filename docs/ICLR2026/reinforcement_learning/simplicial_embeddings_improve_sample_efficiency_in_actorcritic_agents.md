@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d051d39b4eda744
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simplicial Embeddings Improve Sample Efficiency in Actor-Critic Agents
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mCpq1GCKxA](https://openreview.net/forum?id=mCpq1GCKxA)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Actor-critic / Sample Efficiency  
-**Keywords**: Simplicial Embeddings, Actor-Critic, Sample Efficiency, Representation Collapse, FastTD3
+**Keywords**: Simplicial Embeddings, Actor-Critic, Sample Efficiency, Representation Collapse, FastTD3  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/](https://en.papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/)  
 
 ## TL;DR
 This paper introduces Simplicial Embeddings (SEM) as a lightweight geometric constraint for representation layers in actor-critic networks. By mapping hidden features of the actor and critic into a product space of multiple simplices, it mitigates representation collapse caused by non-stationary bootstrapping. The method improves sample efficiency across FastTD3, FastSAC, PPO, and various robotic and Atari environments.

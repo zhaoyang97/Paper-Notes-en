@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2195fc28924c2708
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding the Shape of Representations in Protein Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2195fc28924c2708
 **Code**: https://github.com/KBeshkov/ProtGeom (Available)  
 **Area**: Computational Biology / Protein Language Models / Representation Geometry / Explainability  
 **Keywords**: Protein Language Models, ESM2, Shape Space, SRV Representation, Graph Filtration  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/](https://en.papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/)  
 
 ## TL;DR
 Rather than explaining how Protein Language Models (PLMs) process individual sequences, this work utilizes Square-Root Velocity (SRV) representation from shape analysis and graph filtration tools to characterize "how the entire protein space is deformed by PLMs" as measurable geometric objects. It discovers that representations in ESM2 layers undergo expansion followed by contraction, and that the model most faithfully encodes 3D structures and captures local contexts of approximately 2 and 8 residues near the penultimate layer.

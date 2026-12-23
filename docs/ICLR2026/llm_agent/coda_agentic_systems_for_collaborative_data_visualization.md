@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a97db40d2fed4e49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoDA: Agentic Systems for Collaborative Data Visualization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a97db40d2fed4e49
 **Project Page**: [https://coda-agent.github.io/CoDA/](https://coda-agent.github.io/CoDA/)  
 **Area**: Agent / LLM Code Generation / Data Visualization  
 **Keywords**: Multi-agent systems, NL2Vis, Metadata preprocessing, Self-reflection, Code generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/](https://en.papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/)  
 
 ## TL;DR
 CoDA remodels "natural language to data visualization" as a multi-agent collaboration problem. It uses 8 specialized LLM agents to complete understanding, planning, generation, and self-reflection in stages. By "reading only metadata rather than raw data," it bypasses token limits, and through a "quality-driven reflection loop," it iteratively refines charts. It improves overall scores by up to 41.5% over strong baselines on MatplotBench, Qwen, and DA-Code.

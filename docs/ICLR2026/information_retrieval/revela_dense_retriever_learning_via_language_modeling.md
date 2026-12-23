@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7131773fbdf51e70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revela: Dense Retriever Learning via Language Modeling
 
 **Conference**: ICLR2026 Oral  
 **arXiv**: [2506.16552](https://arxiv.org/abs/2506.16552)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval  
-**Keywords**: dense retrieval, self-supervised learning, language modeling, in-batch attention, retriever
+**Keywords**: dense retrieval, self-supervised learning, language modeling, in-batch attention, retriever  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/](https://en.papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/)  
 
 ## TL;DR
 The authors propose Revela, which integrates retriever learning into language modeling via an in-batch attention mechanism. In this framework, Next Token Prediction (NTP) depends not only on the intra-sequence context but also on other sequences within the batch (weighted by retriever similarity), enabling the training of powerful dense retrievers without labeled query-document pairs.

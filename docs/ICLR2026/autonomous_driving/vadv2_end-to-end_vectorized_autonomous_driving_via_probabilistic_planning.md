@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba3b17e4d93d6ed2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VADv2: End-to-End Vectorized Autonomous Driving via Probabilistic Planning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0a4dA6eUHN](https://openreview.net/forum?id=0a4dA6eUHN)  
 **Code**: https://github.com/hustvl/VAD (Available)  
 **Area**: Autonomous Driving / End-to-End Planning  
-**Keywords**: End-to-end driving, probabilistic planning, planning vocabulary, probabilistic field, imitation learning
+**Keywords**: End-to-end driving, probabilistic planning, planning vocabulary, probabilistic field, imitation learning  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/](https://en.papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/)  
 
 ## TL;DR
 VADv2 reformulates end-to-end driving planning from "regressing a single trajectory" to "learning a probability distribution over the action space." It first discretizes the continuous action space into a 4096-word planning vocabulary via furthest trajectory sampling, then uses a NeRF-inspired probabilistic field and cascaded Transformer to predict probabilities for each candidate action, and finally samples a trajectory for vehicle control. Using only camera inputs, it achieved a Driving Score of 85.1 on CARLA Town05 and led several benchmarks including Bench2Drive, NAVSIM, and 3DGS.

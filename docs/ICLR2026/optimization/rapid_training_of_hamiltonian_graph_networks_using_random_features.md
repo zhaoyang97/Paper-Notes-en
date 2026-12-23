@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 704aa56b653c6188
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/rapid_training_of_hamiltonian_graph_networks_using_random_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/rapid_training_of_hamiltonian_graph_networks_using_random_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rapid Training of Hamiltonian Graph Networks using Random Features
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.06558](https://arxiv.org/abs/2506.06558)  
 **Code**: [GitLab](https://gitlab.com/fd-research/swimhgn)  
 **Area**: Physical Simulation / Graph Neural Networks  
-**Keywords**: Hamiltonian Graph Networks, Random Features, N-body Simulation, Zero-shot Generalization, Gradient-free Training
+**Keywords**: Hamiltonian Graph Networks, Random Features, N-body Simulation, Zero-shot Generalization, Gradient-free Training  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/rapid_training_of_hamiltonian_graph_networks_using_random_features/](https://en.papernotes.org/ICLR2026/optimization/rapid_training_of_hamiltonian_graph_networks_using_random_features/)  
 
 ## TL;DR
 

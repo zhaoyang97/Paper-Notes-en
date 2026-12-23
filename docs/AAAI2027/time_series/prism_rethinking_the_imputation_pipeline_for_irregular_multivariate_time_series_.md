@@ -12,12 +12,16 @@ tags:
 content_hash: 576592b16fd243c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.07577](https://arxiv.org/abs/2612.07577)  
 **Area**: Time Series  
-**Keywords**: irregular time series, missing-value imputation, temporal point processes, latent states, multivariate forecasting
+**Keywords**: irregular time series, missing-value imputation, temporal point processes, latent states, multivariate forecasting  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/](https://en.papernotes.org/AAAI2027/time_series/prism_rethinking_the_imputation_pipeline_for_irregular_multivariate_time_series_/)  
 
 ## TL;DR
 

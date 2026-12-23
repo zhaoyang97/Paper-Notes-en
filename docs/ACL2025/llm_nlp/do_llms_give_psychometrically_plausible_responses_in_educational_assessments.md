@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 165d255903c19991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/do_llms_give_psychometrically_plausible_responses_in_educational_assessments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/do_llms_give_psychometrically_plausible_responses_in_educational_assessments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do LLMs Give Psychometrically Plausible Responses in Educational Assessments?
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.09796](https://arxiv.org/abs/2506.09796)  
 **Code**: [https://github.com/mainlp/llm-psychometrics](https://github.com/mainlp/llm-psychometrics)  
 **Area**: LLM/NLP, Educational Assessment  
-**Keywords**: Psychometrics, Item Response Theory, Classical Test Theory, Educational Assessment, LLM Evaluation
+**Keywords**: Psychometrics, Item Response Theory, Classical Test Theory, Educational Assessment, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/do_llms_give_psychometrically_plausible_responses_in_educational_assessments/](https://en.papernotes.org/ACL2025/llm_nlp/do_llms_give_psychometrically_plausible_responses_in_educational_assessments/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff91f5a97c229297
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/multimodalpfn_extending_prior-data_fitted_networks_for_multimodal_tabular_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/multimodalpfn_extending_prior-data_fitted_networks_for_multimodal_tabular_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiModalPFN: Extending Prior-Data Fitted Networks for Multimodal Tabular Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20223](https://arxiv.org/abs/2602.20223)  
 **Code**: [Available](https://github.com/too-z/MultiModalPFN)  
 **Area**: Medical Imaging  
-**Keywords**: Tabular Learning, Multimodal Fusion, TabPFN, Attention Imbalance, Modality Projection
+**Keywords**: Tabular Learning, Multimodal Fusion, TabPFN, Attention Imbalance, Modality Projection  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/multimodalpfn_extending_prior-data_fitted_networks_for_multimodal_tabular_learni/](https://en.papernotes.org/CVPR2026/medical_imaging/multimodalpfn_extending_prior-data_fitted_networks_for_multimodal_tabular_learni/)  
 
 ## TL;DR
 

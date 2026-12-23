@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fc469a20fdb92df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/bapo_boundary-aware_policy_optimization_for_reliable_agentic_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/bapo_boundary-aware_policy_optimization_for_reliable_agentic_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAPO: Boundary-Aware Policy Optimization for Reliable Agentic Search
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.11037](https://arxiv.org/abs/2601.11037)  
 **Code**: https://github.com/Liushiyu-0709/BAPO-Reliable-Search (Available)  
 **Area**: LLM Agent / Reinforcement Learning  
-**Keywords**: agentic search, boundary-aware, GRPO, IDK rejection, reliability
+**Keywords**: agentic search, boundary-aware, GRPO, IDK rejection, reliability  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/bapo_boundary-aware_policy_optimization_for_reliable_agentic_search/](https://en.papernotes.org/ACL2026/llm_agent/bapo_boundary-aware_policy_optimization_for_reliable_agentic_search/)  
 
 ## TL;DR
 Addressing the reliability issue where RL-trained agentic search models rarely say "I DON'T KNOW," leading to hallucinations, BAPO introduces "group-based boundary-aware rewards + adaptive reward modulators" on top of GRPO. This allows the model to reject answering only when truly exceeding its boundaries. Compared to GRPO, BAPO improves reliability across four multi-hop QA datasets by approximately 9.7% on average and outperforms Search-R1 (trained on 90k samples) using only 5k training samples.

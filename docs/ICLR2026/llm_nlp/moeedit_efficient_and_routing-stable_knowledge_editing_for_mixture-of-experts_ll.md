@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 0443071d755b6307
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoEEdit: Efficient and Routing-Stable Knowledge Editing for Mixture-of-Experts LLMs
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 0443071d755b6307
 **Code**: [https://github.com/Terence-Gu/MoEEdit](https://github.com/Terence-Gu/MoEEdit)  
 **Area**: LLM (Other)  
 **Keywords**: Knowledge Editing, MoE, Routing Stability, Null Space Projection, Block Coordinate Descent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/](https://en.papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/)  
 
 ## TL;DR
 MoEEdit is the first "routing-stable" parameter-modifying knowledge editing framework for MoE LLMs. It employs "per-expert null space projection" to ensure that edits do not perturb input manifolds for downstream routers, combined with a stochastic Block Coordinate Descent (BCD) solver to decouple computational costs from the total number of experts to the expert hidden dimension. This achieves high editing success rates, strong generalization, and routing stability on sparse architectures simultaneously.

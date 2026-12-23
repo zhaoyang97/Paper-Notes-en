@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dab4ccfacbe02132
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improving_retrieval-augmented_generation_through_multi-agent_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improving_retrieval-augmented_generation_through_multi-agent_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Retrieval-Augmented Generation through Multi-Agent Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.15228](https://arxiv.org/abs/2501.15228)  
 **Code**: [GitHub](https://github.com/chenyiqun/MMOA-RAG)  
 **Area**: Reinforcement Learning / NLP
-**Keywords**: RAG, multi-agent reinforcement learning, MAPPO, joint optimization, question answering
+**Keywords**: RAG, multi-agent reinforcement learning, MAPPO, joint optimization, question answering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improving_retrieval-augmented_generation_through_multi-agent_reinforcement_learn/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/improving_retrieval-augmented_generation_through_multi-agent_reinforcement_learn/)  
 
 ## TL;DR
 

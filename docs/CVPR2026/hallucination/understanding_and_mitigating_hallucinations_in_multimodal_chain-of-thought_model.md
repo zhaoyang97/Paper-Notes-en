@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af61f68ddc83ec75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/understanding_and_mitigating_hallucinations_in_multimodal_chain-of-thought_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/understanding_and_mitigating_hallucinations_in_multimodal_chain-of-thought_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Mitigating Hallucinations in Multimodal Chain-of-Thought Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27201](https://arxiv.org/abs/2603.27201)  
 **Code**: [https://github.com/ASGO-MM/MCoT-hallucination](https://github.com/ASGO-MM/MCoT-hallucination)  
 **Area**: Hallucination Detection  
-**Keywords**: Multimodal Hallucination, Chain-of-Thought Reasoning, Divergent Thinking, Visual Entropy, Decoding Intervention
+**Keywords**: Multimodal Hallucination, Chain-of-Thought Reasoning, Divergent Thinking, Visual Entropy, Decoding Intervention  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/understanding_and_mitigating_hallucinations_in_multimodal_chain-of-thought_model/](https://en.papernotes.org/CVPR2026/hallucination/understanding_and_mitigating_hallucinations_in_multimodal_chain-of-thought_model/)  
 
 ## TL;DR
 

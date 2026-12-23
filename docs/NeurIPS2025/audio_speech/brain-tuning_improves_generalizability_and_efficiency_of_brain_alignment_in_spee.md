@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1bb7d21f0db94db9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/brain-tuning_improves_generalizability_and_efficiency_of_brain_alignment_in_spee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/brain-tuning_improves_generalizability_and_efficiency_of_brain_alignment_in_spee/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brain-tuning Improves Generalizability and Efficiency of Brain Alignment in Speech Models
 
 **Conference**: NEURIPS2025  
@@ -23,6 +26,7 @@ content_hash: 1bb7d21f0db94db9
 **Code**: [bridge-ai-neuro/multi-brain-tuning](https://github.com/bridge-ai-neuro/multi-brain-tuning)  
 **Area**: LLM Pretraining  
 **Keywords**: brain-tuning, fMRI, speech model, brain alignment, multi-participant, LoRA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/brain-tuning_improves_generalizability_and_efficiency_of_brain_alignment_in_spee/](https://en.papernotes.org/NeurIPS2025/audio_speech/brain-tuning_improves_generalizability_and_efficiency_of_brain_alignment_in_spee/)  
 
 ## TL;DR
 This paper proposes Multi-brain-tuning, a method that jointly fine-tunes pretrained speech models on fMRI data from multiple participants, reducing the data required for brain alignment by 5×, improving alignment by up to 50%, and generalizing to unseen participants and datasets.

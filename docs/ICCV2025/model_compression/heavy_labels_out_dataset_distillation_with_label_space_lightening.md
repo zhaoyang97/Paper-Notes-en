@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2c608c793d764de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/heavy_labels_out_dataset_distillation_with_label_space_lightening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/heavy_labels_out_dataset_distillation_with_label_space_lightening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heavy Labels Out! Dataset Distillation with Label Space Lightening
 
 **Conference**: ICCV 2025
 **arXiv**: [2408.08201](https://arxiv.org/abs/2408.08201)  
 **Code**: Coming soon  
 **Area**: Model Compression / Dataset Distillation
-**Keywords**: dataset distillation, soft label compression, CLIP, LoRA, label space lightening
+**Keywords**: dataset distillation, soft label compression, CLIP, LoRA, label space lightening  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/heavy_labels_out_dataset_distillation_with_label_space_lightening/](https://en.papernotes.org/ICCV2025/model_compression/heavy_labels_out_dataset_distillation_with_label_space_lightening/)  
 
 ## TL;DR
 

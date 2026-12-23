@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cfe879d5e27119f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Yours or Mine? Overwriting Attacks Against Neural Audio Watermarking
 
 **Conference**: AAAI 2026  
 **arXiv**: [2509.05835](https://arxiv.org/abs/2509.05835)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Audio Watermarking, Overwriting Attack, Copyright Protection, Adversarial Security, Deep Watermarking
+**Keywords**: Audio Watermarking, Overwriting Attack, Copyright Protection, Adversarial Security, Deep Watermarking  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/](https://en.papernotes.org/AAAI2026/llm_safety/yours_or_mine_overwriting_attacks_against_neural_audio_watermarking/)  
 
 ## TL;DR
 

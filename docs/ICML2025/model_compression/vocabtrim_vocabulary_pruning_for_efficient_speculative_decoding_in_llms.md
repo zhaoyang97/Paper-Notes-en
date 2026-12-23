@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 641869f6cd6e78c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/vocabtrim_vocabulary_pruning_for_efficient_speculative_decoding_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/vocabtrim_vocabulary_pruning_for_efficient_speculative_decoding_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # VocabTrim: Vocabulary Pruning for Efficient Speculative Decoding in LLMs
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 641869f6cd6e78c0
 **Code**: -  
 **Area**: Model Compression  
 **Keywords**: speculative decoding, vocabulary pruning, LM head, EAGLE, inference acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/vocabtrim_vocabulary_pruning_for_efficient_speculative_decoding_in_llms/](https://en.papernotes.org/ICML2025/model_compression/vocabtrim_vocabulary_pruning_for_efficient_speculative_decoding_in_llms/)  
 
 ## TL;DR
 

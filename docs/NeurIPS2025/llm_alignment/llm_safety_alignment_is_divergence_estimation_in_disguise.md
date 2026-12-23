@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2336cd887f883c84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Safety Alignment is Divergence Estimation in Disguise
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.00657](https://arxiv.org/abs/2502.00657)  
 **Code**: None  
 **Area**: Alignment / RLHF
-**Keywords**: safety alignment, divergence estimation, DPO, KTO, KLDO, representation separation
+**Keywords**: safety alignment, divergence estimation, DPO, KTO, KLDO, representation separation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/](https://en.papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/)  
 
 ## TL;DR
 This paper establishes a unified theoretical framework demonstrating that alignment methods such as RLHF, DPO, KTO, and BCO are essentially estimating the divergence between a safe distribution $\mathcal{D}^+$ and an unsafe distribution $\mathcal{D}^-$. This perspective explains the latent-space separation phenomenon observed after alignment. Building on this insight, the paper proposes KLDO, a KL divergence-based alignment method that achieves state-of-the-art robustness across 5 models.

@@ -12,6 +12,9 @@ tags:
 content_hash: 02485c91d0a9495a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/) for clean math rendering, diagrams, and cross-venue search.
+
 # StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 02485c91d0a9495a
 **Code**: [https://github.com/mihoutao-liu/StructRecon](https://github.com/mihoutao-liu/StructRecon)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: online 3D mapping, structural priors, tri-plane representation, volume rendering, geometric arbitration  
+**Web**: [https://en.papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/](https://en.papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/)  
 
 ## TL;DR
 

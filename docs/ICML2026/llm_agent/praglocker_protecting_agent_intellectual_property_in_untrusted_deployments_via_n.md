@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 869aa1b7e4cc7356
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # PragLocker: Protecting Agent Intellectual Property in Untrusted Deployments via Non-Portable Prompts
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05974](https://arxiv.org/abs/2605.05974)  
 **Code**: None  
 **Area**: Agent Security / Prompt Protection / LLM IP Protection  
-**Keywords**: prompt obfuscation, agent IP, non-portability, black-box optimization, random search
+**Keywords**: prompt obfuscation, agent IP, non-portability, black-box optimization, random search  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/](https://en.papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/)  
 
 ## TL;DR
 PragLocker employs a two-stage strategy consisting of "code-symbol initialization + noise injection under target model feedback" to encode an agent system prompt into obfuscated text. This text functions solely on the target LLM and fails when migrated to any other LLM, ensuring that attackers cannot reuse stolen prompts.

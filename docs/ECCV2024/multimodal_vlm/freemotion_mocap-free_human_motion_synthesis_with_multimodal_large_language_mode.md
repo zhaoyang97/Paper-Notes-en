@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7da9a512134d23c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeMotion: MoCap-Free Human Motion Synthesis with Multimodal Large Language Models
 
 **Conference**: ECCV2024  
 **arXiv**: [2406.10740](https://arxiv.org/abs/2406.10740)  
 **Code**: Not open-sourced  
 **Area**: Multimodal VLM  
-**Keywords**: Human motion synthesis, Multimodal Large Language Models, MoCap-free, Keyframe generation, Physical simulation, GPT-4V
+**Keywords**: Human motion synthesis, Multimodal Large Language Models, MoCap-free, Keyframe generation, Physical simulation, GPT-4V  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/](https://en.papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)  
 
 ## TL;DR
 

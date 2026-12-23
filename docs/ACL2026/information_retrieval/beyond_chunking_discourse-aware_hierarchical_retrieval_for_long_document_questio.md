@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c9b247c6d8381379
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Chunking: Discourse-Aware Hierarchical Retrieval for Long Document Question Answering
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.06313](https://arxiv.org/abs/2506.06313)  
 **Code**: <https://github.com/DreamH1gh/DISRetrieval>  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Long Document Question Answering, Rhetorical Structure Theory (RST), Hierarchical Retrieval, Cross-lingual
+**Keywords**: Long Document Question Answering, Rhetorical Structure Theory (RST), Hierarchical Retrieval, Cross-lingual  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/](https://en.papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/)  
 
 ## TL;DR
 This paper leverages Rhetorical Structure Theory (RST) to parse the discourse organization of long documents, constructing a sentence-level hierarchical tree with intermediate nodes enhanced by LLM summarization. By performing structure-aware multi-granularity retrieval on this tree, the proposed method consistently outperforms fixed-size chunking and RAPTOR-style semantic clustering across four benchmarks: QASPER, QuALITY, NarrativeQA, and MultiFieldQA-zh.

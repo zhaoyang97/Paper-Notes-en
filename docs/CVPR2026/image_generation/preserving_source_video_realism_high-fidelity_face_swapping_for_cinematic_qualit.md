@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3b1e92ce4f705ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/preserving_source_video_realism_high-fidelity_face_swapping_for_cinematic_qualit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/preserving_source_video_realism_high-fidelity_face_swapping_for_cinematic_qualit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserving Source Video Realism: High-Fidelity Face Swapping for Cinematic Quality
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.07951](https://arxiv.org/abs/2512.07951)  
 **Code**: [Project Page](https://aim-uofa.github.io/LivingSwap)  
 **Area**: Diffusion Models / Video Editing  
-**Keywords**: Face swapping, video-reference guidance, keyframe injection, temporal stitching, cinematic quality
+**Keywords**: Face swapping, video-reference guidance, keyframe injection, temporal stitching, cinematic quality  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/preserving_source_video_realism_high-fidelity_face_swapping_for_cinematic_qualit/](https://en.papernotes.org/CVPR2026/image_generation/preserving_source_video_realism_high-fidelity_face_swapping_for_cinematic_qualit/)  
 
 ## TL;DR
 

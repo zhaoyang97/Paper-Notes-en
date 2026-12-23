@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31a4cd6a3ff0a5ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVATAR: Reinforcement Learning to See, Hear, and Reason Over Video
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.03100](https://arxiv.org/abs/2508.03100)  
 **Code**: [https://people-robots.github.io/AVATAR/](https://people-robots.github.io/AVATAR/)  
 **Area**: Human Understanding / Multimodal Reasoning  
-**Keywords**: Audio-Visual Reasoning, GRPO Enhancement, Off-policy Reinforcement Learning, Time Advantage Shaping, Multimodal Large Language Model (MLLM)
+**Keywords**: Audio-Visual Reasoning, GRPO Enhancement, Off-policy Reinforcement Learning, Time Advantage Shaping, Multimodal Large Language Model (MLLM)  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/](https://en.papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/)  
 
 ## TL;DR
 The AVATAR framework is proposed to improve GRPO through two core components: an off-policy training architecture (stratified replay buffer) and Time Advantage Shaping (TAS, using U-shaped weighting to emphasize the beginning and end of reasoning chains). This approach addresses three major issues of GRPO—data inefficiency, vanishing advantages, and uniform credit assignment—significantly outperforming the GRPO baseline on audio-visual reasoning benchmarks.

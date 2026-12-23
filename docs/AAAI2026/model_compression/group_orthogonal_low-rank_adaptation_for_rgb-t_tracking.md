@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 762fcbda2bd4c9cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/group_orthogonal_low-rank_adaptation_for_rgb-t_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/group_orthogonal_low-rank_adaptation_for_rgb-t_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group Orthogonal Low-Rank Adaptation for RGB-T Tracking
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.05359](https://arxiv.org/abs/2512.05359)  
 **Code**: [GitHub](https://github.com/MelanTech/GOLA)  
 **Area**: Video Understanding
-**Keywords**: RGB-T Tracking, LoRA, Low-Rank Adaptation, Orthogonal Constraint, Parameter-Efficient Fine-Tuning
+**Keywords**: RGB-T Tracking, LoRA, Low-Rank Adaptation, Orthogonal Constraint, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/group_orthogonal_low-rank_adaptation_for_rgb-t_tracking/](https://en.papernotes.org/AAAI2026/model_compression/group_orthogonal_low-rank_adaptation_for_rgb-t_tracking/)  
 
 ## TL;DR
 

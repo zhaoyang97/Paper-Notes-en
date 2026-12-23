@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f33bbab311023ba2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/f2hdr_two-stage_hdr_video_reconstruction_via_flow_adapter_and_physical_motion_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/f2hdr_two-stage_hdr_video_reconstruction_via_flow_adapter_and_physical_motion_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # F²HDR: Two-Stage HDR Video Reconstruction via Flow Adapter and Physical Motion Modeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14920](https://arxiv.org/abs/2603.14920)  
 **Code**: [https://github.com/wei1895/F2HDR](https://github.com/wei1895/F2HDR)  
 **Area**: Model Compression  
-**Keywords**: HDR video reconstruction, Flow Adapter, physical motion modeling, alternating exposure, two-stage reconstruction
+**Keywords**: HDR video reconstruction, Flow Adapter, physical motion modeling, alternating exposure, two-stage reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/f2hdr_two-stage_hdr_video_reconstruction_via_flow_adapter_and_physical_motion_mo/](https://en.papernotes.org/CVPR2026/model_compression/f2hdr_two-stage_hdr_video_reconstruction_via_flow_adapter_and_physical_motion_mo/)  
 
 ## TL;DR
 The authors propose F²HDR, a two-stage HDR video reconstruction framework. It employs a Flow Adapter to adapt general pre-trained optical flow to alternating exposure scenarios for robust alignment. It utilizes physical motion modeling to extract continuous motion masks from optical flow, guiding artifact removal in the second stage. It achieves SOTA performance on real HDR video benchmarks.

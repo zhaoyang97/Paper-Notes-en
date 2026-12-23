@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5145970782a79c84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/neuron_empirical_gradient_discovering_and_quantifying_neurons_global_linear_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/neuron_empirical_gradient_discovering_and_quantifying_neurons_global_linear_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neuron Empirical Gradient: Discovering and Quantifying Neurons' Global Linear Controllability
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.18053](https://arxiv.org/abs/2412.18053)  
 **Code**: [Yes (GitHub)](https://github.com/xzhao-tkl/NEG)  
 **Area**: Others  
-**Keywords**: Neuron Interpretability, Neuron Gradient, Knowledge Attribution, Skill Neurons, Language Models
+**Keywords**: Neuron Interpretability, Neuron Gradient, Knowledge Attribution, Skill Neurons, Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/others/neuron_empirical_gradient_discovering_and_quantifying_neurons_global_linear_cont/](https://en.papernotes.org/ACL2025/others/neuron_empirical_gradient_discovering_and_quantifying_neurons_global_linear_cont/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08146229a52fb244
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/chain_of_event-centric_causal_thought_for_physically_plausible_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/chain_of_event-centric_causal_thought_for_physically_plausible_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain of Event-Centric Causal Thought for Physically Plausible Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09094](https://arxiv.org/abs/2603.09094)  
 **Code**: Coming soon  
 **Area**: Video Generation  
-**Keywords**: Physically plausible video generation, causal reasoning, event chain, cross-modal prompting, Chain-of-Thought
+**Keywords**: Physically plausible video generation, causal reasoning, event chain, cross-modal prompting, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/chain_of_event-centric_causal_thought_for_physically_plausible_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/chain_of_event-centric_causal_thought_for_physically_plausible_video_generation/)  
 
 ## TL;DR
 

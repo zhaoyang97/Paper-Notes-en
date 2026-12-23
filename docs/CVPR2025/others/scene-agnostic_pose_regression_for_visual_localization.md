@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5b43707d4b320cfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/scene-agnostic_pose_regression_for_visual_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/scene-agnostic_pose_regression_for_visual_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scene-Agnostic Pose Regression for Visual Localization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19543](https://arxiv.org/abs/2503.19543)  
 **Code**: [https://github.com/junweizheng93/SPR](https://github.com/junweizheng93/SPR)  
 **Area**: LLM Evaluation  
-**Keywords**: Visual Localization, Pose Regression, Scene-Agnostic, Panorama, Mamba
+**Keywords**: Visual Localization, Pose Regression, Scene-Agnostic, Panorama, Mamba  
+**Web**: [https://en.papernotes.org/CVPR2025/others/scene-agnostic_pose_regression_for_visual_localization/](https://en.papernotes.org/CVPR2025/others/scene-agnostic_pose_regression_for_visual_localization/)  
 
 ## TL;DR
 

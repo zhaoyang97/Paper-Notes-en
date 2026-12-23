@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90d7cc0a64a40884
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/attention_sparsity_is_input-stable_training-free_sparse_attention_for_video_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/attention_sparsity_is_input-stable_training-free_sparse_attention_for_video_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Sparsity is Input-Stable: Training-Free Sparse Attention for Video Generation via Offline Sparsity Profiling and Online QK Co-Clustering
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.18636](https://arxiv.org/abs/2603.18636)  
 **Code**: https://github.com/Mutual-Luo/SVOO  
 **Area**: Video Generation / Diffusion Models / Model Efficiency  
-**Keywords**: Sparse Attention, DiT, Video Generation Acceleration, Co-Clustering, Layer-wise Sparsity
+**Keywords**: Sparse Attention, DiT, Video Generation Acceleration, Co-Clustering, Layer-wise Sparsity  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/attention_sparsity_is_input-stable_training-free_sparse_attention_for_video_gene/](https://en.papernotes.org/ICML2026/video_generation/attention_sparsity_is_input-stable_training-free_sparse_attention_for_video_gene/)  
 
 ## TL;DR
 SVOO discovers that the attention sparsity of each layer in video DiT is an intrinsic property that is "input-independent within layers and significantly heterogeneous between layers." Based on this, it performs offline per-layer sparsity calibration followed by online QK bidirectional co-clustering for block partitioning. It achieves up to 1.93× speedup while maintaining a PSNR of 29 dB across 7 models (e.g., Wan, HunyuanVideo) without any training.

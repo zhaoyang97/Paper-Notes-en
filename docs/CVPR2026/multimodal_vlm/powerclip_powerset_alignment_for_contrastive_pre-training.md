@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f7e3fec7eb3ac08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # PowerCLIP: Powerset Alignment for Contrastive Pre-Training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kawamura_PowerCLIP_Powerset_Alignment_for_Contrastive_Pre-Training_CVPR_2026_paper.html)  
 **Code**: The authors declare that the code will be open-sourced (no repository link provided in the paper)  
 **Area**: Multimodal VLM  
-**Keywords**: Contrastive Pre-training, Local-to-Global Alignment, Powerset, Syntax Tree, Compositionality
+**Keywords**: Contrastive Pre-training, Local-to-Global Alignment, Powerset, Syntax Tree, Compositionality  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/](https://en.papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/)  
 
 ## TL;DR
 PowerCLIP performs exhaustive local-to-global alignment between the "powerset of image region subsets" and "textual syntax tree phrases." It utilizes a linear-complexity Nonlinear Aggregator (NLA) to reduce the exponential overhead of powerset alignment to $O(M)$. On 28 zero-shot benchmarks, it outperforms existing CLIP-like methods in 22 cases, showing significant gains in compositionality and robustness.

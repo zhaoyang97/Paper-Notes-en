@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd7e11572bf56be2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/mpd-sgr_robust_spiking_neural_networks_with_membrane_potential_distribution-driv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/mpd-sgr_robust_spiking_neural_networks_with_membrane_potential_distribution-driv/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPD-SGR: Robust Spiking Neural Networks with Membrane Potential Distribution-Driven Surrogate Gradient Regularization
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12199](https://arxiv.org/abs/2511.12199)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Spiking Neural Networks, Adversarial Robustness, Surrogate Gradient, Membrane Potential Distribution, Regularization
+**Keywords**: Spiking Neural Networks, Adversarial Robustness, Surrogate Gradient, Membrane Potential Distribution, Regularization  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/mpd-sgr_robust_spiking_neural_networks_with_membrane_potential_distribution-driv/](https://en.papernotes.org/AAAI2026/llm_safety/mpd-sgr_robust_spiking_neural_networks_with_membrane_potential_distribution-driv/)  
 
 ## TL;DR
 

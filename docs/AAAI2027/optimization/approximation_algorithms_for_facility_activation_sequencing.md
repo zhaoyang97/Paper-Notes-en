@@ -11,12 +11,17 @@ tags:
   - Linear Programming
 content_hash: 1420be248c0e1764
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Approximation Algorithms for Facility Activation Sequencing
 
 **Conference**: AAAI 2027 (acceptance as reported by the authors)  
 **arXiv**: [2612.08916](https://arxiv.org/abs/2612.08916)  
 **Area**: Optimization  
 **Keywords**: facility activation sequencing, approximation algorithms, single-machine scheduling, linear programming, randomized rounding  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing/](https://en.papernotes.org/AAAI2027/optimization/approximation_algorithms_for_facility_activation_sequencing/)  
 
 ## TL;DR
 

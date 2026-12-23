@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56a4ab5bd7dae074
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04037](https://arxiv.org/abs/2412.04037)  
 **Code**: [https://grisoon.github.io/INFP/](https://grisoon.github.io/INFP/) (Project Page)  
 **Area**: Image Restoration  
-**Keywords**: Interactive Head Generation, Dyadic Conversation, Audio-Driven, Motion Latent Space, Diffusion Transformer
+**Keywords**: Interactive Head Generation, Dyadic Conversation, Audio-Driven, Motion Latent Space, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/](https://en.papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/)  
 
 ## TL;DR
 

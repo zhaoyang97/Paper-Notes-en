@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74db4e4bf2d1fcd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_evaluation/postero_structuring_layout_trees_to_enable_language_models_in_generalized_conten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_evaluation/postero_structuring_layout_trees_to_enable_language_models_in_generalized_conten/) for clean math rendering, diagrams, and cross-venue search.
+
 # PosterO: Structuring Layout Trees to Enable Language Models in Generalized Content-Aware Layout Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.07843](https://arxiv.org/abs/2505.07843)  
 **Code**: [https://thekinsley.github.io/PosterO/](https://thekinsley.github.io/PosterO/)  
 **Area**: LLM Evaluation  
-**Keywords**: Content-aware layout, layout tree, SVG, LLM in-context learning, poster design
+**Keywords**: Content-aware layout, layout tree, SVG, LLM in-context learning, poster design  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_evaluation/postero_structuring_layout_trees_to_enable_language_models_in_generalized_conten/](https://en.papernotes.org/CVPR2025/llm_evaluation/postero_structuring_layout_trees_to_enable_language_models_in_generalized_conten/)  
 
 ## TL;DR
 

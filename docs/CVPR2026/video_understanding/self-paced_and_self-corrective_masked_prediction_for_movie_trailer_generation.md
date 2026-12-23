@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e7803de12c7479b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Paced and Self-Corrective Masked Prediction for Movie Trailer Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Self-Paced_and_Self-Corrective_Masked_Prediction_for_Movie_Trailer_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/Dixin-Lab/SSMP (Available)  
 **Area**: Video Understanding  
-**Keywords**: Movie trailer generation, masked prediction, self-paced learning, self-correction, bidirectional context modeling
+**Keywords**: Movie trailer generation, masked prediction, self-paced learning, self-correction, bidirectional context modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/](https://en.papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/)  
 
 ## TL;DR
 Reformulates movie trailer generation as a task of "mask reconstruction on trailer shot sequences using movie shots as prompts." By employing a Transformer encoder with self-paced mask rate scheduling and iterative re-masking (self-correction), the model significantly outperforms selection-then-ranking and autoregressive methods in F1 and ranking accuracy.

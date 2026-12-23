@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e3cc6f609f4c346
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/uni-x_mitigating_modality_conflict_with_a_two-end-separated_architecture_for_uni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/uni-x_mitigating_modality_conflict_with_a_two-end-separated_architecture_for_uni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-X: Mitigating Modality Conflict with a Two-End-Separated Architecture for Unified Multimodal Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24365](https://arxiv.org/abs/2509.24365)  
 **Code**: [https://github.com/CURRENTF/Uni-X](https://github.com/CURRENTF/Uni-X)  
 **Area**: Image Generation  
-**Keywords**: Unified Multimodal Models, Gradient Conflict, Modality Separation, Autoregressive Generation, Image Generation and Understanding
+**Keywords**: Unified Multimodal Models, Gradient Conflict, Modality Separation, Autoregressive Generation, Image Generation and Understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/uni-x_mitigating_modality_conflict_with_a_two-end-separated_architecture_for_uni/](https://en.papernotes.org/ICLR2026/image_generation/uni-x_mitigating_modality_conflict_with_a_two-end-separated_architecture_for_uni/)  
 
 ## TL;DR
 Uni-X proposes an X-shaped architecture that is separated at both ends and shared in the middle to mitigate gradient conflicts between visual and textual modalities in Unified Multimodal Models (UMM). By setting shallow and deep layers as modality-specific while keeping middle layers parameter-shared, it matches or exceeds the performance of 7B AR-UMMs in image generation and multimodal understanding with only 3B parameters.

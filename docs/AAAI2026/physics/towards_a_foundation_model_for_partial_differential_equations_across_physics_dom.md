@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 435cb94b80d20656
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Foundation Model for Partial Differential Equations Across Physics Domains
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21861](https://arxiv.org/abs/2511.21861)  
 **Code**: None  
 **Area**: Scientific Computing
-**Keywords**: PDE, foundation model, neural operator, Mamba, FNO, multi-physics, The Well benchmark
+**Keywords**: PDE, foundation model, neural operator, Mamba, FNO, multi-physics, The Well benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/](https://en.papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/)  
 
 ## TL;DR
 This paper proposes PDE-FM, a modular PDE foundation model combining spatial-spectral dual-modal tokenization, FiLM-based physics modulation, and a Mamba state-space backbone. It achieves an average 46% reduction in VRMSE across 12 heterogeneous physics-domain datasets from The Well benchmark.

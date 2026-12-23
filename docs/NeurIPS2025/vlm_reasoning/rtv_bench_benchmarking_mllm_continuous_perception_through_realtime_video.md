@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3da7a1ef3753d742
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # RTV-Bench: Benchmarking MLLM Continuous Perception, Understanding and Reasoning through Real-Time Video
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.02064](https://arxiv.org/abs/2505.02064)  
 **Code**: [https://ljungang.github.io/RTV-Bench](https://ljungang.github.io/RTV-Bench)  
 **Area**: Multimodal VLM
-**Keywords**: real-time video understanding, multimodal large model evaluation, continuous analysis, multi-timestamp QA, video benchmark
+**Keywords**: real-time video understanding, multimodal large model evaluation, continuous analysis, multi-timestamp QA, video benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/)  
 
 ## TL;DR
 This paper proposes RTV-Bench, a fine-grained evaluation benchmark for assessing the continuous real-time video analysis capabilities of MLLMs. Comprising 552 videos and 4,608 QA pairs, it comprehensively evaluates model perception, understanding, and reasoning in dynamic video streams through a multi-timestamp QA mechanism, hierarchical question structure, and multi-dimensional assessment.

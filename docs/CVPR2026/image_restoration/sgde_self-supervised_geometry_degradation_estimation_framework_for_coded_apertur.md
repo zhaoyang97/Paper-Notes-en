@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de92749bd6f38db3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/sgde_self-supervised_geometry_degradation_estimation_framework_for_coded_apertur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/sgde_self-supervised_geometry_degradation_estimation_framework_for_coded_apertur/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGDE: Self-supervised Geometry Degradation Estimation Framework for Coded Aperture Compressive Spectral Imaging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_SGDE_Self-supervised_Geometry_Degradation_Estimation_Framework_for_Coded_Aperture_Compressive_CVPR_2026_paper.html)  
 **Code**: https://github.com/heyuqiao/SGDE  
 **Area**: Image Restoration / Computational Spectral Imaging  
-**Keywords**: Coded Aperture Compressive Spectral Imaging, CASSI, mask misalignment, self-supervised degradation estimation, affine transform
+**Keywords**: Coded Aperture Compressive Spectral Imaging, CASSI, mask misalignment, self-supervised degradation estimation, affine transform  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/sgde_self-supervised_geometry_degradation_estimation_framework_for_coded_apertur/](https://en.papernotes.org/CVPR2026/image_restoration/sgde_self-supervised_geometry_degradation_estimation_framework_for_coded_apertur/)  
 
 ## TL;DR
 To address the issue where slight misalignments of the mask in Coded Aperture Compressive Spectral Imaging (CASSI) severely degrade reconstruction quality, this work explicitly models mask misalignment as an affine transform embedded into the imaging model. Using a self-supervised "dual-generator + multi-kernel estimation" framework, it simultaneously estimates the affine parameters and reconstructs high-spectral images (HSIs) without requiring any reference targets or device-specific training data. This enables the reconstruction to stably maintain PSNR > 35 dB under perturbations such as 1-pixel shift and 0.4° rotation, and the estimated affine parameters can be transferred to existing reconstruction algorithms in a plug-and-play manner.

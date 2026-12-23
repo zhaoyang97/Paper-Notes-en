@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3ec1034509e33139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # RayNova: Scale-Temporal Autoregressive World Modeling in Ray Space
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: 3ec1034509e33139
 **Authors**: Yichen Xie, Chensheng Peng, Mazen Abdelfattah, Yihan Hu et al. (Applied Intuition, UC Berkeley)  
 **Code**: [Project Page](https://raynova-ai.github.io/)  
 **Area**: Video Generation  
-**Keywords**: World Models, Multi-view Video Generation, Autoregressive, Plücker Rays, Autonomous Driving
+**Keywords**: World Models, Multi-view Video Generation, Autoregressive, Plücker Rays, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/](https://en.papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 27b7ec17f5c4fae8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedSDR: Federated Graph Learning with Structural Noise Detection and Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FedSDR_Federated_Graph_Learning_with_Structural_Noise_Detection_and_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://github.com/Subtleazure/FedSDR  
 **Area**: Federated Graph Learning / Graph Neural Networks  
-**Keywords**: Federated Graph Learning, Structural Noise, Spectral Graph Theory, Robust Aggregation, Graph Structure Reconstruction
+**Keywords**: Federated Graph Learning, Structural Noise, Spectral Graph Theory, Robust Aggregation, Graph Structure Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/](https://en.papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/)  
 
 ## TL;DR
 Addressing the neglected issue of "client graph structure contaminated by random edge addition/deletion" in subgraph federated learning, FedSDR employs a spectral-domain structural fidelity metric $S_{\text{ide}}$ to identify and downweight contaminated clients during aggregation (SNAA). It then leverages feature similarity from the healthy global model to perform "spurious edge pruning + missing edge completion" (RLSR) on local damaged graphs, outperforming 17 federated baselines across 7 datasets.

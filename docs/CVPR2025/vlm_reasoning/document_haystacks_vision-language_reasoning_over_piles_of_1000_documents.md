@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 40e3534f8ac7338e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/document_haystacks_vision-language_reasoning_over_piles_of_1000_documents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/document_haystacks_vision-language_reasoning_over_piles_of_1000_documents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Document Haystacks: Vision-Language Reasoning Over Piles of 1000+ Documents
+
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/document_haystacks_vision-language_reasoning_over_piles_of_1000_documents/](https://en.papernotes.org/CVPR2025/vlm_reasoning/document_haystacks_vision-language_reasoning_over_piles_of_1000_documents/)  
 
 | Attribute | Value |
 |------|------|

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d93b6bc86a63cf16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/ultrasoundagents_hierarchical_multi-agent_evidence-chain_reasoning_for_breast_ul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/ultrasoundagents_hierarchical_multi-agent_evidence-chain_reasoning_for_breast_ul/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltrasoundAgents: Hierarchical Multi-Agent Evidence-Chain Reasoning for Breast Ultrasound Diagnosis
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.10852](https://arxiv.org/abs/2603.10852)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: multi-agent, breast ultrasound, BI-RADS, VLM, reinforcement-learning, evidence-chain
+**Keywords**: multi-agent, breast ultrasound, BI-RADS, VLM, reinforcement-learning, evidence-chain  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/ultrasoundagents_hierarchical_multi-agent_evidence-chain_reasoning_for_breast_ul/](https://en.papernotes.org/CVPR2025/medical_imaging/ultrasoundagents_hierarchical_multi-agent_evidence-chain_reasoning_for_breast_ul/)  
 
 ## TL;DR
 

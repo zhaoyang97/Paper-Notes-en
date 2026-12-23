@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfe2e60e83f3816d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrickNet: Graph-Backed Generative Brick Assembly
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.22984](https://arxiv.org/abs/2604.22984)  
 **Code**: https://kulits.github.io/BrickNet (Project page, dataset and models available)  
 **Area**: 3D Generation & Editing  
-**Keywords**: LEGO Brick Assembly, Graph Parametrization, Autoregressive Generation, LDraw Dataset, Connector Semantics
+**Keywords**: LEGO Brick Assembly, Graph Parametrization, Autoregressive Generation, LDraw Dataset, Connector Semantics  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/](https://en.papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/)  
 
 ## TL;DR
 This paper treats LEGO brick assembly sequences as "programs" for autoregressive generation via LLMs. The key innovation is moving away from direct regression of 6-DoF coordinates for each brick, instead using a graph-backed parametrization (spanning trees) where "connectivity" is treated as a first-class citizen. Combined with the newly constructed BrickNet dataset—comprising 320,000 large-scale human-designed LDraw samples—the model improves the number of valid connected steps from < 50 to 94+.

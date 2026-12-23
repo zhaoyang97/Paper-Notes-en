@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c496b69db4fabe6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/neighbor_grpo_contrastive_ode_policy_optimization_aligns_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/neighbor_grpo_contrastive_ode_policy_optimization_aligns_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neighbor GRPO: Contrastive ODE Policy Optimization Aligns Flow Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.16955](https://arxiv.org/abs/2511.16955)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: GRPO, Flow Matching, Human Preference Alignment, Contrastive Learning, ODE Sampling
+**Keywords**: GRPO, Flow Matching, Human Preference Alignment, Contrastive Learning, ODE Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/neighbor_grpo_contrastive_ode_policy_optimization_aligns_flow_models/](https://en.papernotes.org/CVPR2026/image_generation/neighbor_grpo_contrastive_ode_policy_optimization_aligns_flow_models/)  
 
 ## TL;DR
 This paper reinterprets SDE-based GRPO as distance optimization/contrastive learning and proposes Neighbor GRPO. It completely bypasses SDE conversion by constructing neighborhood candidate trajectories through perturbed ODE initial noise and implements policy gradient optimization via a softmax distance proxy policy, thereby preserving all advantages of deterministic ODE sampling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55e9fb11015d689b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Uncertainty-Guided Composed Image Retrieval with Fine-Grained Probabilistic Learning
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2601.11393](https://arxiv.org/abs/2601.11393)  
 **Code**: [https://github.com/tanghme0w/AAAI26-HUG](https://github.com/tanghme0w/AAAI26-HUG)  
 **Area**: Multimodal VLM
-**Keywords**: Composed Image Retrieval, Uncertainty Modeling, Probabilistic Embedding, Fine-Grained Matching, Gaussian Representation
+**Keywords**: Composed Image Retrieval, Uncertainty Modeling, Probabilistic Embedding, Fine-Grained Matching, Gaussian Representation  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/](https://en.papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/)  
 
 ## TL;DR
 

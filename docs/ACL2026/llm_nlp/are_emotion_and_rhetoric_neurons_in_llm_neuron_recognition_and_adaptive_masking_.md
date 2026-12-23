@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aef613b09cbb00c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/are_emotion_and_rhetoric_neurons_in_llm_neuron_recognition_and_adaptive_masking_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/are_emotion_and_rhetoric_neurons_in_llm_neuron_recognition_and_adaptive_masking_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Emotion and Rhetoric Neurons in LLM? Neuron Recognition and Adaptive Masking for Emotion-Rhetoric Prediction Steering
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17255](https://arxiv.org/abs/2604.17255)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Emotion Neurons, Rhetorical Neurons, Adaptive Masking, Neuron Regulation, LLM Interpretability
+**Keywords**: Emotion Neurons, Rhetorical Neurons, Adaptive Masking, Neuron Regulation, LLM Interpretability  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/are_emotion_and_rhetoric_neurons_in_llm_neuron_recognition_and_adaptive_masking_/](https://en.papernotes.org/ACL2026/llm_nlp/are_emotion_and_rhetoric_neurons_in_llm_neuron_recognition_and_adaptive_masking_/)  
 
 ## TL;DR
 

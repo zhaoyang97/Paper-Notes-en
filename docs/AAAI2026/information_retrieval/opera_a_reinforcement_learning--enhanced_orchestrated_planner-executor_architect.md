@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e272fdaa10ca25d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPERA: A Reinforcement Learning--Enhanced Orchestrated Planner-Executor Architecture for Reasoning-Oriented Multi-Hop Retrieval
 
 **Conference**: AAAI2026
 **arXiv**: [2508.16438](https://arxiv.org/abs/2508.16438)  
 **Code**: [Ameame1/OPERA](https://github.com/Ameame1/OPERA)  
 **Area**: Information Retrieval
-**Keywords**: RAG, multi-hop retrieval, reinforcement-learning, GRPO, multi-agent
+**Keywords**: RAG, multi-hop retrieval, reinforcement-learning, GRPO, multi-agent  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/](https://en.papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/)  
 
 ## TL;DR
 This paper proposes OPERA, a hierarchical framework comprising a Goal Planning Module and a Reason-Execute Module, combined with MAPGRPO—a training algorithm specifically designed for multi-agent settings—to substantially improve performance on reasoning-oriented multi-hop retrieval tasks.

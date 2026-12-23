@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d2c583a988fba28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benefits and Limitations of Communication in Multi-Agent Reasoning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0aPIVJUz5T](https://openreview.net/forum?id=0aPIVJUz5T)  
 **Code**: https://github.com/michaelrizvi/coa-algorithmic  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, Communication complexity, State tracking, k-hop reasoning, Transformer expressivity
+**Keywords**: Multi-agent systems, Communication complexity, State tracking, k-hop reasoning, Transformer expressivity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/](https://en.papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/)  
 
 ## TL;DR
 This paper establishes a theoretical framework based on Transformer expressivity for multi-agent reasoning systems that "chunk long contexts, process them via multiple LLM agents, and aggregate results." It proves tight bounds on **how many agents and how much communication are needed to achieve specific parallel speedups** across associative recall, state tracking, and k-hop reasoning. It identifies three depth–communication trade-off regimes and validates the theoretically predicted inflection points using Llama on synthetic benchmarks.

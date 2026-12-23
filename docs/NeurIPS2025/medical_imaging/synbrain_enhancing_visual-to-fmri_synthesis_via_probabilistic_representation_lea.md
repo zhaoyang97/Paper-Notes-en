@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be64104304a9a431
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/synbrain_enhancing_visual-to-fmri_synthesis_via_probabilistic_representation_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/synbrain_enhancing_visual-to-fmri_synthesis_via_probabilistic_representation_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynBrain: Enhancing Visual-to-fMRI Synthesis via Probabilistic Representation Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.10298](https://arxiv.org/abs/2508.10298)  
 **Code**: [GitHub](https://github.com/MichaelMaiii/SynBrain)  
 **Area**: Interpretability
-**Keywords**: visual-to-fMRI synthesis, variational autoencoder, probabilistic representation learning, brain encoding, few-shot adaptation
+**Keywords**: visual-to-fMRI synthesis, variational autoencoder, probabilistic representation learning, brain encoding, few-shot adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/synbrain_enhancing_visual-to-fmri_synthesis_via_probabilistic_representation_lea/](https://en.papernotes.org/NeurIPS2025/medical_imaging/synbrain_enhancing_visual-to-fmri_synthesis_via_probabilistic_representation_lea/)  
 
 ## TL;DR
 

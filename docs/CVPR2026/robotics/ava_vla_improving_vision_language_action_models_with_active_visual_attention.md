@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c3dcdbc9f2f4aa8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/ava_vla_improving_vision_language_action_models_with_active_visual_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/ava_vla_improving_vision_language_action_models_with_active_visual_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVA-VLA: Improving Vision-Language-Action models with Active Visual Attention
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2511.18960](https://arxiv.org/abs/2511.18960)  
 **Code**: [Project Page](https://liauto-dsr.github.io/AVA-VLA-Page)  
 **Area**: Robotics
-**Keywords**: VLA Models, Active Visual Attention, POMDP, Recurrent State, Visual Token Modulation
+**Keywords**: VLA Models, Active Visual Attention, POMDP, Recurrent State, Visual Token Modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/ava_vla_improving_vision_language_action_models_with_active_visual_attention/](https://en.papernotes.org/CVPR2026/robotics/ava_vla_improving_vision_language_action_models_with_active_visual_attention/)  
 
 ## TL;DR
 

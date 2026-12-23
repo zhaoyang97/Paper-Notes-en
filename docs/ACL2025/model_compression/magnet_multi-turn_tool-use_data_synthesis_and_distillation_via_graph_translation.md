@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 0cedcb2c81350083
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Magnet: Multi-turn Tool-use Data Synthesis and Distillation via Graph Translation
 
 **Conference**: ACL 2025  
@@ -26,6 +29,7 @@ content_hash: 0cedcb2c81350083
 **Affiliations**: Google, UCLA  
 **Area**: Model Distillation / Tool-use Agents  
 **Keywords**: Function Calling, Multi-turn Dialogue, Graph Translation, Data Synthesis, Context Distillation, DPO, Preference Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/](https://en.papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/)  
 
 ## TL;DR
 

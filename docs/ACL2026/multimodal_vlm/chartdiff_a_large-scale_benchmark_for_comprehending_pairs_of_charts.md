@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c8d5eeb8ac80acc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartDiff: A Large-Scale Benchmark for Comprehending Pairs of Charts
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.28902](https://arxiv.org/abs/2603.28902)  
 **Code**: https://ckchaos.github.io/ChartDiff  
 **Area**: Multimodal / Chart Understanding  
-**Keywords**: Chart Comparison, Benchmark, VLM Evaluation, Cross-chart Reasoning, ROUGE vs GPT Score
+**Keywords**: Chart Comparison, Benchmark, VLM Evaluation, Cross-chart Reasoning, ROUGE vs GPT Score  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/](https://en.papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/)  
 
 ## TL;DR
 The authors constructed ChartDiff, the first large-scale benchmark for "comparative summarization of chart pairs" (8,541 pairs, covering 6 chart types, 3 visualization libraries, ~60 visual styles, with LLM-generated + human-verified comparative summaries). Systematic evaluation of 14 VLMs/pipelines reveals that state-of-the-art closed-source models lead in GPT Score but yield low ROUGE scores, while specialized chart models show the opposite, exposing a severe mismatch between ROUGE and human-perceived quality. Furthermore, multi-series charts remain a consistent blind spot for all models.

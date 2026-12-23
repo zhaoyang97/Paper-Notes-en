@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c0cc696fcd5e03e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAQN: Semantic-based Adaptive Query Network for 3D Referring Expression Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SAQN_Semantic-based_Adaptive_Query_Network_for_3D_Referring_Expression_Segmentation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Referring Expression Segmentation, Semantic-level Query, Adaptive Query, Point Cloud Segmentation, Vision-Language
+**Keywords**: 3D Referring Expression Segmentation, Semantic-level Query, Adaptive Query, Point Cloud Segmentation, Vision-Language  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/](https://en.papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/)  
 
 ## TL;DR
 SAQN replaces the "point-based query generation" approach in 3D referring expression segmentation with "one learnable query per semantic class." It utilizes a minimal set of queries (21 classes + 10 adaptive queries, totaling 31) to replace the hundreds of queries used in previous works. The Adaptive Query Fusion module resolves ambiguities caused by a single class query representing all identical objects in a scene, achieving SOTA performance for both 3D-RES and 3D-GRES on ScanRefer and Multi3DRefer.

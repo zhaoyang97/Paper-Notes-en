@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8b6b626df0e01c74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLOCK: A Knowledge Graph Foundation Model via Learning on Random Walks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8b6b626df0e01c74
 **Code**: [https://github.com/jw9730/flock](https://github.com/jw9730/flock)  
 **Area**: Graph Learning / Knowledge Graph Foundation Models  
 **Keywords**: Knowledge Graph Foundation Models, Zero-shot Link Prediction, Random Walks, Probabilistic Equivariance, Sequence Models  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/](https://en.papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/)  
 
 ## TL;DR
 FLOCK replaces the conventional message passing and deterministic equivariance constraints of Knowledge Graph Foundation Models (KGFMs) with a paradigm of "sampling random walks → anonymizing into sequences → encoding with sequence models → consensus pooling." By leveraging **probabilistic node-relation equivariance**, it maintains cross-graph generalization while breaking symmetry to distinguish "structurally isomorphic but semantically opposite" relations. As a universal approximator for link-invariant functions, it achieves SOTA performance across 54 KGs.

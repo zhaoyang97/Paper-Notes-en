@@ -13,13 +13,17 @@ tags:
   - "Inductive Bias"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distinguishing Performance From Competence in Evaluations of Humanlike Abstract Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.02125](https://arxiv.org/abs/2510.02125)  
 **Code**: [https://github.com/claasbeger/performance-competence-gap](https://github.com/claasbeger/performance-competence-gap)  
 **Area**: VLM Reasoning  
-**Keywords**: Abstract Reasoning, Performance vs Competence, ConceptARC, ARC Benchmark, Inductive Bias
+**Keywords**: Abstract Reasoning, Performance vs Competence, ConceptARC, ARC Benchmark, Inductive Bias  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/)  
 
 ## TL;DR
 By evaluating frontier reasoning models on the ConceptARC benchmark across text and vision modalities and auditing their generated natural-language rules, this paper reveals that benchmark accuracy significantly overestimates AI competence in text by rewarding spurious shortcuts, while substantially underestimating underlying competence in vision due to perceptual hurdles.

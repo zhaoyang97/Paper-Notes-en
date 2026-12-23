@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c93e40bb127cc015
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monocular Open Vocabulary Occupancy Prediction for Indoor Scenes (LegoOcc)
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22667](https://arxiv.org/abs/2602.22667)  
 **Code**: [https://github.com/JuIvyy/LegoOcc](https://github.com/JuIvyy/LegoOcc)  
 **Area**: Autonomous Driving / Indoor Scene Understanding  
-**Keywords**: Open-vocabulary occupancy prediction, 3D Gaussian representation, Poisson aggregation, Temperature decay, Indoor scenes
+**Keywords**: Open-vocabulary occupancy prediction, 3D Gaussian representation, Poisson aggregation, Temperature decay, Indoor scenes  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/](https://en.papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ddd437fccacf8c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnLoc: Leveraging Depth Uncertainties for Floorplan Localization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TNfjckDeh4](https://openreview.net/forum?id=TNfjckDeh4)  
 **Code**: https://github.com/matthias-wueest/UnLoc  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Floorplan Localization, Monocular Depth, Uncertainty Modeling, Histogram Filtering, Sequential Localization
+**Keywords**: Floorplan Localization, Monocular Depth, Uncertainty Modeling, Histogram Filtering, Sequential Localization  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/](https://en.papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/)  
 
 ## TL;DR
 UnLoc explicitly models monocularly predicted "floorplan depth" as a Laplace distribution with uncertainty. By replacing scene-specific depth networks with an off-the-shelf pre-trained monocular depth model (Depth Anything v2), it achieves significant improvements over the SOTA (F3Loc) in sequential visual floorplan localization—improving recall by 42.2x on 15-frame short sequences of the real-world dataset LaMAR HGE.

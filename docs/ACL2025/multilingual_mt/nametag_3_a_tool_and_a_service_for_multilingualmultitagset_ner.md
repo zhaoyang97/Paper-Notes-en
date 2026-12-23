@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e52b9f9a76b14682
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/) for clean math rendering, diagrams, and cross-venue search.
+
 # NameTag 3: A Tool and a Service for Multilingual/Multitagset NER
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05949](https://arxiv.org/abs/2506.05949)  
 **Code**: [https://github.com/ufal/nametag3](https://github.com/ufal/nametag3)  
 **Area**: Multilingual Translation  
-**Keywords**: Named Entity Recognition, Multilingual NER, Nested NER, Multitagset, Open-source Tool
+**Keywords**: Named Entity Recognition, Multilingual NER, Nested NER, Multitagset, Open-source Tool  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/](https://en.papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/)  
 
 ## TL;DR
 This paper introduces NameTag 3, an open-source multilingual, multi-dataset, and multi-tagset named entity recognition (NER) tool and cloud service. Based on fine-tuned pre-trained language models, a single 355M parameter model achieves SOTA performance on 21 test sets across 15 languages, while being over 10,000 times faster than LLMs such as DeepSeek-R1.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c11a078b5007669e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15510](https://arxiv.org/abs/2505.15510)  
 **Code**: None  
 **Area**: LLM Reasoning / Multimodal
-**Keywords**: Multimodal CoT, Visual Thoughts, T-MCoT, I-MCoT, Visual Information Transfer
+**Keywords**: Multimodal CoT, Visual Thoughts, T-MCoT, I-MCoT, Visual Information Transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/)  
 
 ## TL;DR
 

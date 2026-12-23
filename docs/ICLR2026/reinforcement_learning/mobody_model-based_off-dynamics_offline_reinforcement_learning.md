@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 21ffd6bfea579e1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOBODY: Model-Based Off-Dynamics Offline Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 21ffd6bfea579e1a
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Offline RL / Domain Adaptation  
 **Keywords**: Offline Reinforcement Learning, Dynamics Mismatch, Model-based RL, Representation Learning, Behavior Cloning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/)  
 
 ## TL;DR
 MOBODY shifts focus in "off-dynamics offline RL" from "filtering/penalizing high-offset source data" to "directly learning an accurate target domain dynamics model for rollout exploration." It employs dual action encoders with shared state/transition functions to learn target dynamics, combined with target Q-weighted behavior cloning for policy optimization, achieving average improvements of 25%–44% on MuJoCo/Adroit.

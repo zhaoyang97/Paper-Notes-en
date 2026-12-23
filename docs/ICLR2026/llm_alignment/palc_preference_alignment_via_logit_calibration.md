@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cfa831fc5ed2459
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # PALC: Preference Alignment via Logit Calibration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0cmuYj3WeG](https://openreview.net/forum?id=0cmuYj3WeG)  
 **Code**: https://github.com/s4n9hyun/PALC  
 **Area**: Alignment RLHF / LLM Efficiency / Test-time Alignment  
-**Keywords**: Test-time alignment, logit calibration, representation engineering, bottleneck structure, preference optimization
+**Keywords**: Test-time alignment, logit calibration, representation engineering, bottleneck structure, preference optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/](https://en.papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/)  
 
 ## TL;DR
 PALC attaches a minimal "calibration module" to a frozen LLM, moving the alignment intervention from the entangled latent space to the naturally decoupled vocabulary logit space. By treating hidden states as read-only context to generate position-dependent logit offsets, it achieves adjustable preference alignment at test time with only 0.002%–0.13% extra parameters and almost no inference overhead.

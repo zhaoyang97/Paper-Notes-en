@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb0fa60d6f5f59e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # HeatFormer: A Neural Optimizer for Multiview Human Mesh Recovery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04456](https://arxiv.org/abs/2412.04456)  
 **Code**: [https://vision.ist.i.kyoto-u.ac.jp/research/heatformer/](https://vision.ist.i.kyoto-u.ac.jp/research/heatformer/) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Multi-view, Neural Optimizer, Heatmap, Transformer
+**Keywords**: Human Mesh Recovery, Multi-view, Neural Optimizer, Heatmap, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/](https://en.papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/)  
 
 ## TL;DR
 

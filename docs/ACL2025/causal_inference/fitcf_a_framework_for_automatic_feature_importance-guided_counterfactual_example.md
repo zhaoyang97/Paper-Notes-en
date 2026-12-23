@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b8cd55fcc1c42f1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/) for clean math rendering, diagrams, and cross-venue search.
+
 # FitCF: A Framework for Automatic Feature Importance-guided Counterfactual Example Generation
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: b8cd55fcc1c42f1c
 **Affiliations**: TU Berlin, DFKI, Deutsche Telekom, Saarland Informatics Campus  
 **Area**: Causal Inference / Explainable AI  
 **Keywords**: Counterfactual Generation, Feature Attribution, Few-shot Prompting, Label Flip Validation, Explainability  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/](https://en.papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8d5937d9b0976ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_learning_framework_for_cooperative_collision_avoidance_of_uav_swarms_leveragin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_learning_framework_for_cooperative_collision_avoidance_of_uav_swarms_leveragin/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Learning Framework For Cooperative Collision Avoidance of UAV Swarms Leveraging Domain Knowledge
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.10913](https://arxiv.org/abs/2507.10913)  
 **Code**: N/A  
 **Area**: Agent / Multi-Agent Reinforcement Learning
-**Keywords**: UAV swarm, collision avoidance, MARL, domain knowledge, active contour model
+**Keywords**: UAV swarm, collision avoidance, MARL, domain knowledge, active contour model  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/a_learning_framework_for_cooperative_collision_avoidance_of_uav_swarms_leveragin/](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_learning_framework_for_cooperative_collision_avoidance_of_uav_swarms_leveragin/)  
 
 ## TL;DR
 

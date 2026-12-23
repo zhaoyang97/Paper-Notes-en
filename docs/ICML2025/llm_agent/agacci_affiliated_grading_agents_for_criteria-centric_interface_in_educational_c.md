@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 437f79618ce602fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGACCI: Affiliated Grading Agents for Criteria-Centric Interface in Educational Coding Contexts
 
 **Conference**: ICML 2025 (Workshop on Multi-Agent Systems)  
 **arXiv**: [2507.05321](https://arxiv.org/abs/2507.05321)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Educational Assessment, Code Evaluation, rubric alignment, automated feedback
+**Keywords**: Multi-Agent Systems, Educational Assessment, Code Evaluation, rubric alignment, automated feedback  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/](https://en.papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/)  
 
 ## TL;DR
 

@@ -15,10 +15,14 @@ date: 2026-05-08
 content_hash: 23320b1bf9e97b7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/learning_ordinal_probabilistic_reward_from_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/learning_ordinal_probabilistic_reward_from_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Ordinal Probabilistic Reward from Preferences (OPRM)
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.12660](https://arxiv.org/abs/2602.12660)  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/learning_ordinal_probabilistic_reward_from_preferences/](https://en.papernotes.org/ICLR2026/llm_alignment/learning_ordinal_probabilistic_reward_from_preferences/)  
 
 **Code**: [https://github.com/ritzz-ai/OPRM](https://github.com/ritzz-ai/OPRM)  
 

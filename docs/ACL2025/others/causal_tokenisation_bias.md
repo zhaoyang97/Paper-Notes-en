@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ce7208c1997f9832
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/causal_tokenisation_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/causal_tokenisation_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Estimation of Tokenisation Bias
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: ce7208c1997f9832
 **Code**: [GitHub](https://github.com/pietrolesci/tokenisation-bias)  
 **Institution**: University of Cambridge & ETH Zürich  
 **Area**: Others  
-**Keywords**: tokenisation bias, causal inference, regression discontinuity, BPE, WordPiece, vocabulary, language model
+**Keywords**: tokenisation bias, causal inference, regression discontinuity, BPE, WordPiece, vocabulary, language model  
+**Web**: [https://en.papernotes.org/ACL2025/others/causal_tokenisation_bias/](https://en.papernotes.org/ACL2025/others/causal_tokenisation_bias/)  
 
 ## TL;DR
 

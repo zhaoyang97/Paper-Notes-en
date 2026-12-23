@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f68a623361b2caae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.19761](https://arxiv.org/abs/2505.19761)  
 **Code**: [https://github.com/NJU-RL/GLIDER](https://github.com/NJU-RL/GLIDER)  
 **Area**: Reinforcement Learning / LLM Agents  
-**Keywords**: Hierarchical Reinforcement Learning, Offline RL, LLM Decision-Making, Divide-and-Conquer, Temporal Abstraction
+**Keywords**: Hierarchical Reinforcement Learning, Offline RL, LLM Decision-Making, Divide-and-Conquer, Temporal Abstraction  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/](https://en.papernotes.org/ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/)  
 
 ## TL;DR
 

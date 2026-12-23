@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e6b430fdfe9307a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Squeeze the Soaked Sponge: Efficient Off-Policy RFT for Large Language Model
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e6b430fdfe9307a1
 **Code**: https://anitaleungxx.github.io/ReMix/  
 **Area**: Reinforcement Learning / LLM Post-training  
 **Keywords**: Off-policy RL, Reinforcement Fine-Tuning (RFT), Mathematical Reasoning, Sample Efficiency, Policy Reincarnation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model/](https://en.papernotes.org/ICLR2026/reinforcement_learning/squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model/)  
 
 ## TL;DR
 This paper proposes ReMix, which transforms naturally on-policy reinforcement fine-tuning (RFT) methods like PPO/GRPO into mixed-policy algorithms capable of reusing historical rollouts. Utilizing a trio of Mix-PPG, KL-Convex constraints, and policy reincarnation, it achieves SOTA-level accuracy across five mathematical reasoning benchmarks with 30×–450× less rollout data.

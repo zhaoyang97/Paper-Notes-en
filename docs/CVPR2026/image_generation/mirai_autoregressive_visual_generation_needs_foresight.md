@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4278f28884787615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mirai_autoregressive_visual_generation_needs_foresight/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mirai_autoregressive_visual_generation_needs_foresight/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mirai: Autoregressive Visual Generation Needs Foresight
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Mirai_Autoregressive_Visual_Generation_Needs_Foresight_CVPR_2026_paper.html)  
 **Code**: Available (Project page https://y0uroy.github.io/Mirai )  
 **Area**: Image Generation / Autoregressive Generation / Representation Alignment  
-**Keywords**: Autoregressive Visual Generation, Foresight Signals, Representation Alignment, 2D Grid, Training Acceleration
+**Keywords**: Autoregressive Visual Generation, Foresight Signals, Representation Alignment, 2D Grid, Training Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mirai_autoregressive_visual_generation_needs_foresight/](https://en.papernotes.org/CVPR2026/image_generation/mirai_autoregressive_visual_generation_needs_foresight/)  
 
 ## TL;DR
 Autoregressive (AR) image generators model sequences token-by-token causally, looking only at the "next token," which leads to disordered global structures and slow convergence. This paper proposes Mirai, which introduces an additional "foresight" signal during training. It aligns the intermediate layer representations of the AR model on a **2D grid** with the representations of future tokens (either explicit foresight Mirai-E from EMA or implicit foresight Mirai-I from a frozen bidirectional DINOv2 encoder). Without altering the architecture or increasing inference overhead, it accelerates the convergence of LlamaGen-B by up to 10× and reduces the FID from 5.34 to 4.34.

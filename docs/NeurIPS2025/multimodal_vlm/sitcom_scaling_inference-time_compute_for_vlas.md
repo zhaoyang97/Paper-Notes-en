@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a35a8907aaea4e7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sitcom_scaling_inference-time_compute_for_vlas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sitcom_scaling_inference-time_compute_for_vlas/) for clean math rendering, diagrams, and cross-venue search.
+
 # SITCOM: Scaling Inference-Time COMpute for VLAs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04041](https://arxiv.org/abs/2510.04041)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: Inference-time compute scaling, VLA, world model, model predictive control, robotic manipulation
+**Keywords**: Inference-time compute scaling, VLA, world model, model predictive control, robotic manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sitcom_scaling_inference-time_compute_for_vlas/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sitcom_scaling_inference-time_compute_for_vlas/)  
 
 ## TL;DR
 

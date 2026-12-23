@@ -12,6 +12,9 @@ tags:
 content_hash: 56fef9b93e8c4cc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/shark_a_sequential_head_for_agentic_roadmaps_over_evolving_toolkits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/shark_a_sequential_head_for_agentic_roadmaps_over_evolving_toolkits/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 56fef9b93e8c4cc0
 **Code**: [https://github.com/ManFenn/SHARK](https://github.com/ManFenn/SHARK)  
 **Area**: LLM Agent  
 **Keywords**: tool use, sequential planning, continual learning, recursive least squares  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/shark_a_sequential_head_for_agentic_roadmaps_over_evolving_toolkits/](https://en.papernotes.org/AAAI2027/llm_agent/shark_a_sequential_head_for_agentic_roadmaps_over_evolving_toolkits/)  
 
 ## TL;DR
 

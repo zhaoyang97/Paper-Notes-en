@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08aa7180231e8256
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/lost_in_translation_found_in_context_sign_language_translation_with_contextual_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/lost_in_translation_found_in_context_sign_language_translation_with_contextual_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Translation, Found in Context: Sign Language Translation with Contextual Cues
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09754](https://arxiv.org/abs/2501.09754)  
 **Code**: [https://www.robots.ox.ac.uk/~vgg/research/litfic/](https://www.robots.ox.ac.uk/~vgg/research/litfic/)  
 **Area**: LLM Pre-training  
-**Keywords**: Sign Language Translation, In-Context Learning, LLM Fine-Tuning, Multimodal Fusion, Pseudo-Vocabulary
+**Keywords**: Sign Language Translation, In-Context Learning, LLM Fine-Tuning, Multimodal Fusion, Pseudo-Vocabulary  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/lost_in_translation_found_in_context_sign_language_translation_with_contextual_c/](https://en.papernotes.org/CVPR2025/human_understanding/lost_in_translation_found_in_context_sign_language_translation_with_contextual_c/)  
 
 ## TL;DR
 By introducing three contextual cues—background video descriptions, historical translations, and a pseudo-vocabulary—and combining them with LoRA fine-tuning of Llama3-8B, precise continuous sign language-to-text translation is achieved, yielding an improvement of over 40% compared to the SOTA on the BOBSL dataset.

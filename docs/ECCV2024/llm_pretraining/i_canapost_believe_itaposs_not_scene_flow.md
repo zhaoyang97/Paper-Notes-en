@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5158172c4c7334f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # I Can't Believe It's Not Scene Flow!
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.04739](https://arxiv.org/abs/2403.04739)  
 **Code**: [https://github.com/kylevedder/BucketedSceneFlowEval](https://github.com/kylevedder/BucketedSceneFlowEval)  
 **Area**: LLM Pre-training  
-**Keywords**: Scene Flow Estimation, Evaluation Protocol, Category-Aware, 3D Object Tracking, LiDAR
+**Keywords**: Scene Flow Estimation, Evaluation Protocol, Category-Aware, 3D Object Tracking, LiDAR  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/](https://en.papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)  
 
 ## TL;DR
 Reveals that the catastrophic failure of existing scene flow methods on small objects like pedestrians is masked by current evaluation metrics, and proposes a category-aware and velocity-normalized Bucket Normalized EPE evaluation protocol, alongside a simple yet SOTA baseline, TrackFlow (generating scene flow from a detector + tracker), achieving a 1.5x improvement in pedestrian motion description.

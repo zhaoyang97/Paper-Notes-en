@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c3d6c6f80eca4b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22159](https://arxiv.org/abs/2505.22159)  
 **Code**: To be released  
 **Area**: Multimodal VLM
-**Keywords**: VLA, force feedback, MoE, contact-rich manipulation, robot manipulation
+**Keywords**: VLA, force feedback, MoE, contact-rich manipulation, robot manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/)  
 
 ## TL;DR
 This paper proposes ForceVLA, which introduces 6-axis force/torque sensing as a first-class modality within the VLA framework. A Force-aware Vision-Language Mixture-of-Experts (FVLMoE) module dynamically fuses visual-language embeddings with real-time force feedback at the action decoding stage, achieving an average success rate improvement of 23.2% across five contact-rich manipulation tasks, with individual tasks reaching up to 80%.

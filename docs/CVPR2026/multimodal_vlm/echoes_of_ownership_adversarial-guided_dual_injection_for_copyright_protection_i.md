@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 98f703eb2a35dbbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/echoes_of_ownership_adversarial-guided_dual_injection_for_copyright_protection_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/echoes_of_ownership_adversarial-guided_dual_injection_for_copyright_protection_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Echoes of Ownership: Adversarial-Guided Dual Injection for Copyright Protection in MLLMs
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.18845](https://arxiv.org/abs/2602.18845)  
 **Code**: [GitHub](https://github.com/kunzhan/AGDI)  
 **Area**: Multimodal Large Language Model Security  
-**Keywords**: MLLM Copyright Protection, Adversarial Attack, Trigger Image, Dual Injection, CLIP Semantic Alignment, Black-box Tracking
+**Keywords**: MLLM Copyright Protection, Adversarial Attack, Trigger Image, Dual Injection, CLIP Semantic Alignment, Black-box Tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/echoes_of_ownership_adversarial-guided_dual_injection_for_copyright_protection_i/](https://en.papernotes.org/CVPR2026/multimodal_vlm/echoes_of_ownership_adversarial-guided_dual_injection_for_copyright_protection_i/)  
 
 ## TL;DR
 

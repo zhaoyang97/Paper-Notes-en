@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c60d815e94525b05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongDPO: Unlock Better Long-form Generation Abilities for LLMs via Critique-augmented Stepwise Information
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.02095](https://arxiv.org/abs/2502.02095)  
 **Code**: [https://github.com/pingbowen23/LongDPO](https://github.com/pingbowen23/LongDPO)  
 **Area**: LLM NLP  
-**Keywords**: Long-form text generation, stepwise DPO, MCTS, preference learning, critique enhancement
+**Keywords**: Long-form text generation, stepwise DPO, MCTS, preference learning, critique enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/](https://en.papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/)  
 
 ## TL;DR
 This paper proposes LongDPO, which collects step-level preference pairs via MCTS, maintains factual consistency using a global memory pool, and enhances low-quality candidates through critiques. It then performs fine-grained optimization using stepwise DPO, significantly improving long-form text generation quality on LongBench-Write while preserving general capabilities.

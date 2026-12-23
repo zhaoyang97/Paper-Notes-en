@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3efe2cef800f07f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoTok: A Unified Image Tokenizer via Residual Latent Evolution for Visual Understanding and Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12108](https://arxiv.org/abs/2603.12108)  
 **Code**: [https://github.com/VisionXLab/EvoTok](https://github.com/VisionXLab/EvoTok)  
 **Area**: Image Generation / Multimodal  
-**Keywords**: Unified Image Tokenizer, Residual Quantization, Visual Understanding and Generation, VQ-VAE, Multimodal LLM
+**Keywords**: Unified Image Tokenizer, Residual Quantization, Visual Understanding and Generation, VQ-VAE, Multimodal LLM  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders/](https://en.papernotes.org/CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders/)  
 
 ## TL;DR
 EvoTok proposes a unified image tokenizer based on Residual Latent Evolution. By cascading residual vector quantization in a shared latent space, it allows representations to progressively evolve from shallow pixel-level details to deep semantic-level abstractions. Trained on only 13M images, it achieves a reconstruction quality of 0.43 rFID and delivers outstanding performance across 7/9 understanding benchmarks, GenEval, and GenAI-Bench.

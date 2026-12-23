@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0db81ff2fc6e1a90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Information-Theoretic Parameter-Free Bayesian Framework for Probing Labeled Dependency Trees from Attention Score
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=q7raIuTQDK](https://openreview.net/forum?id=q7raIuTQDK)  
 **Code**: https://github.com/ChristLBUPT/IPBP  
 **Area**: Interpretability / Syntactic Probing / Attention Analysis  
-**Keywords**: Syntactic Probing, Mutual Information, Bayesian Inference, Dependency Trees, Attention Score
+**Keywords**: Syntactic Probing, Mutual Information, Bayesian Inference, Dependency Trees, Attention Score  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/](https://en.papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/)  
 
 ## TL;DR
 IPBP does not train any probing network. It directly performs kernel density estimation on the joint distribution of "attention scores" and "dependency relations" to calculate the mutual information (MI) between each attention head and various dependency types in closed form. Using Bayesian posterior + geometric mean pooling + Eisner decoding, it reconstructs **labeled** dependency trees. On several 7B/8B LLMs, it proves more accurate than many supervised/unsupervised baselines and is inherently interpretable.

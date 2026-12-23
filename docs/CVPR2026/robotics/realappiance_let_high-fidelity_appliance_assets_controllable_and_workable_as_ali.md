@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fba6191d2f5ed82c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/) for clean math rendering, diagrams, and cross-venue search.
+
 # RealAppliance: Let High-fidelity Appliance Assets Controllable and Workable as Aligned Real Manuals
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_RealAppiance_Let_High-fidelity_Appliance_Assets_Controllable_and_Workable_as_Aligned_CVPR_2026_paper.html)  
 **Code**: https://realappliance.github.io/  
 **Area**: Embodied Intelligence / 3D Digital Assets / Robotics  
-**Keywords**: Appliance operation planning, high-fidelity articulated assets, manual alignment, simulation mechanism, multimodal large model evaluation
+**Keywords**: Appliance operation planning, high-fidelity articulated assets, manual alignment, simulation mechanism, multimodal large model evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/](https://en.papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/)  
 
 ## TL;DR
 The authors manually modeled 100 high-fidelity appliance digital assets strictly aligned with real-world manuals (dimensions, textures, physical mechanisms, electronic mechanisms, and program logic are all reproduced according to real manuals). Based on these, they established RealAppliance-Bench to evaluate mainstream MLLMs and embodied planning models through four tasks: "manual retrieval, component grounding, open-loop planning, and closed-loop correction." It was discovered that even GPT-5's success rate for complete open-loop planning is only in the single digits.

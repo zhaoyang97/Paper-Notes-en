@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9184d788fb6b6fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/guiding_cross-modal_representations_with_mllm_priors_via_preference_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/guiding_cross-modal_representations_with_mllm_priors_via_preference_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guiding Cross-Modal Representations with MLLM Priors via Preference Alignment
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06970](https://arxiv.org/abs/2506.06970)  
 **Code**: N/A  
 **Area**: Multimodal VLM
-**Keywords**: Cross-modal retrieval, preference alignment, DPO, modality gap, MLLM
+**Keywords**: Cross-modal retrieval, preference alignment, DPO, modality gap, MLLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/guiding_cross-modal_representations_with_mllm_priors_via_preference_alignment/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/guiding_cross-modal_representations_with_mllm_priors_via_preference_alignment/)  
 
 ## TL;DR
 

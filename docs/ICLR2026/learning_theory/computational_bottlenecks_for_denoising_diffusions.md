@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1229ad0dcb4d5d67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/computational_bottlenecks_for_denoising_diffusions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/computational_bottlenecks_for_denoising_diffusions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computational Bottlenecks for Denoising Diffusions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rAjHUNXybH](https://openreview.net/forum?id=rAjHUNXybH)  
 **Code**: None  
 **Area**: Learning Theory / Diffusion Models  
-**Keywords**: Diffusion sampling, information-computation gap, score matching, computational lower bounds, sparse low-rank matrices
+**Keywords**: Diffusion sampling, information-computation gap, score matching, computational lower bounds, sparse low-rank matrices  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/computational_bottlenecks_for_denoising_diffusions/](https://en.papernotes.org/ICLR2026/learning_theory/computational_bottlenecks_for_denoising_diffusions/)  
 
 ## TL;DR
 This paper proves that if the denoising problem corresponding to a distribution $\mu$ exhibits an "information-computation gap," denoising diffusion sampling will inevitably fail even if direct sampling from $\mu$ is easy. Specifically, there exist drifts that are nearly optimal for score matching yet lead to completely erroneous sampling trajectories, and all Lipschitz polynomial-time drifts with near-optimal score matching also fail. Theoretical and numerical evidence is provided using the toy example of sparse low-rank matrices.

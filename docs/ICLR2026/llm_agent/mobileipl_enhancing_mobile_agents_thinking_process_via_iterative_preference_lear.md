@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ba0e999b435793b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileIPL: Enhancing Mobile Agents Thinking Process via Iterative Preference Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ba0e999b435793b2
 **Code**: [MobileIPL-dataset (HuggingFace)](https://huggingface.co/datasets/xwk123/MobileIPL-dataset)  
 **Area**: Mobile GUI Agent / Preference Learning  
 **Keywords**: Mobile GUI Agent, CoaT, Iterative Preference Learning, Thinking-level DPO, Rule-based Reward, Instruction Evolution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/](https://en.papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/)  
 
 ## TL;DR
 To address the lack of CoaT (Chain of Action-Planning Thoughts) reasoning trajectories and the difficulty of step-level annotation for mobile GUI agents, MobileIPL uses MCTS-style iterative sampling to construct a CoaT-tree. It scores leaf nodes based on rule-based rewards and backpropagates values to intermediate thinking steps, constructing "Thinking-level" DPO pairs (T-DPO) to optimize the reasoning process. This approach outperforms large-scale continuously pre-trained models such as OS-ATLAS and UI-TARS on three mobile GUI benchmarks.

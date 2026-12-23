@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a2f7a6fdc6be355
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/consistency-aware_self-training_for_iterative-based_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/consistency-aware_self-training_for_iterative-based_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistency-aware Self-Training for Iterative-based Stereo Matching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23747](https://arxiv.org/abs/2503.23747)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Self-Training, Pseudo-label Filtering, Consistency-aware, Iterative Optimization
+**Keywords**: Stereo Matching, Self-Training, Pseudo-label Filtering, Consistency-aware, Iterative Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/consistency-aware_self-training_for_iterative-based_stereo_matching/](https://en.papernotes.org/CVPR2025/depth_stereo/consistency-aware_self-training_for_iterative-based_stereo_matching/)  
 
 ## TL;DR
 

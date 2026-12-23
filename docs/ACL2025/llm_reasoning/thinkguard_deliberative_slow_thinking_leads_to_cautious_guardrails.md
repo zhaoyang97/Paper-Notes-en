@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbc09be7dc91d8b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinkGuard: Deliberative Slow Thinking Leads to Cautious Guardrails
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13458](https://arxiv.org/abs/2502.13458)  
 **Code**: [https://github.com/luka-group/ThinkGuard](https://github.com/luka-group/ThinkGuard)  
 **Area**: LLM Reasoning/Safety  
-**Keywords**: Safety Guardrails, Slow Thinking, Critique Augmentation, Knowledge Distillation, LLaMA Guard
+**Keywords**: Safety Guardrails, Slow Thinking, Critique Augmentation, Knowledge Distillation, LLaMA Guard  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/](https://en.papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/)  
 
 ## TL;DR
 By distilling structured critique (safety labels + detailed reasoning) from GPT-4o/DeepSeek-R1, the guardrail model is fine-tuned to implement "slow thinking" safety judgment. It achieves the highest average F1 (75.5%) and AUPRC (79.5%) across 4 safety benchmarks, outperforming LLaMA Guard 3 with a 16.1% increase in accuracy and a 27.0% increase in Macro F1.

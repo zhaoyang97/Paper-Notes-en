@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0aab194f844f2bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiShotMaster: A Controllable Multi-Shot Video Generation Framework
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MultiShotMaster_A_Controllable_Multi-Shot_Video_Generation_Framework_CVPR_2026_paper.html)  
 **Code**: Project Page https://qinghew.github.io/MultiShotMaster (Code TBD)  
 **Area**: Video Generation / Controllable Generation / Diffusion Models  
-**Keywords**: Multi-shot video generation, RoPE, reference injection, narrative consistency, DiT
+**Keywords**: Multi-shot video generation, RoPE, reference injection, narrative consistency, DiT  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/](https://en.papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/)  
 
 ## TL;DR
 MultiShotMaster adapts a pre-trained ~1B parameter single-shot T2V model by implementing two types of RoPE (narrative phase shift + spatiotemporal positioning) and an attention mask. It achieves multi-shot video generation with variable shot counts/durations, independent per-shot text, specified subject positioning/motion, and customizable backgrounds without additional adapters. It significantly outperforms CineTrans / EchoShot / VACE / Phantom in text alignment, cross-shot consistency, transition accuracy, and narrative coherence.

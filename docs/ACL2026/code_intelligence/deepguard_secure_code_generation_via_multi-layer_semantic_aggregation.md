@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f7fd27bd51c8a12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepGuard: Secure Code Generation via Multi-Layer Semantic Aggregation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.09089](https://arxiv.org/abs/2604.09089)  
 **Code**: [https://github.com/unknownhl/DeepGuard](https://github.com/unknownhl/DeepGuard)  
 **Area**: Code Intelligence / Security  
-**Keywords**: Secure Code Generation, Multi-layer Aggregation, Vulnerability Detection, Contrastive Learning, Inference-time Guidance
+**Keywords**: Secure Code Generation, Multi-layer Aggregation, Vulnerability Detection, Contrastive Learning, Inference-time Guidance  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/](https://en.papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/)  
 
 ## TL;DR
 DeepGuard is proposed to overcome the "final-layer bottleneck" by aggregating multi-layer representations from the upper Transformer layers through an attention mechanism. Combined with multi-objective training and a lightweight inference-time security guidance strategy, it improves the security-correctness generation rate by an average of 11.9% across 5 Code LLMs.

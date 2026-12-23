@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a433b316b25ce732
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneCrafter: Controllable Multi-View Driving Scene Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.19488](https://arxiv.org/abs/2506.19488)  
 **Code**: None  
 **Area**: Autonomous Driving / Scene Editing  
-**Keywords**: Multi-View Consistency, Driving Scene Editing, Diffusion Models, Synthetic Data Generation, Sensor Simulation
+**Keywords**: Multi-View Consistency, Driving Scene Editing, Diffusion Models, Synthetic Data Generation, Sensor Simulation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/](https://en.papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/)  
 
 ## TL;DR
 

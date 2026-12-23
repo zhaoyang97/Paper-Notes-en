@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f60700494812602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/towards_cross-modal_preservation_consistency_and_alignment_for_privacy-preservin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/towards_cross-modal_preservation_consistency_and_alignment_for_privacy-preservin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Cross-Modal Preservation, Consistency and Alignment for Privacy-Preserving Visible-Infrared Person Re-Identification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Towards_Cross-Modal_Preservation_Consistency_and_Alignment_for_Privacy-Preserving_Visible-Infrared_Person_CVPR_2026_paper.html)  
 **Code**: https://github.com/Dige945/PPA_CVPR26  
 **Area**: Human Understanding / Person Re-identification / Privacy Protection  
-**Keywords**: Privacy-preserving ReID, Visible-Infrared, Cross-modal Alignment, Keypoint Regularization, Anonymization Offset
+**Keywords**: Privacy-preserving ReID, Visible-Infrared, Cross-modal Alignment, Keypoint Regularization, Anonymization Offset  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/towards_cross-modal_preservation_consistency_and_alignment_for_privacy-preservin/](https://en.papernotes.org/CVPR2026/human_understanding/towards_cross-modal_preservation_consistency_and_alignment_for_privacy-preservin/)  
 
 ## TL;DR
 This paper introduces a new task, PP-VI-ReID (Privacy-Preserving Visible-Infrared Person Re-Identification), and proposes a PPA framework to address two major challenges: "anonymization destroying identity information" and "inconsistent anonymization distortion across modalities." The KPR module utilizes human pose priors for structure-aware precise anonymization, while the DCMA module treats anonymization perturbations as learnable stable offsets to align cross-modal features. The method significantly outperforms a modified version of SecureReID on SYSU-MM01 and RegDB, establishing a strong baseline.

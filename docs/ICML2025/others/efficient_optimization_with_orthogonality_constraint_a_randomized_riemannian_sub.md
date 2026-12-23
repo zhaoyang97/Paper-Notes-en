@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 437c97e8509186c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Optimization with Orthogonality Constraint: a Randomized Riemannian Submanifold Method
 
 **Conference**: ICML2025  
 **arXiv**: [2505.12378](https://arxiv.org/abs/2505.12378)  
 **Code**: [andyjm3/RSDM](https://github.com/andyjm3/RSDM)  
 **Area**: Others/Optimization  
-**Keywords**: Orthogonality-constrained optimization, Riemannian optimization, Stiefel manifold, Randomized submanifold, Coordinate descent
+**Keywords**: Orthogonality-constrained optimization, Riemannian optimization, Stiefel manifold, Randomized submanifold, Coordinate descent  
+**Web**: [https://en.papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/](https://en.papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/)  
 
 ## TL;DR
 

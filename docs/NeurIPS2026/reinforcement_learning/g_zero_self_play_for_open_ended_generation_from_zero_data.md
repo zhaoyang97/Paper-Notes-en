@@ -16,13 +16,17 @@ date: 2026-10-30
 content_hash: 3a820fda6c7d0e0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # G-Zero: Self-Play for Open-Ended Generation from Zero Data
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.09959](https://arxiv.org/abs/2605.09959)  
 **Code**: [https://github.com/Chengsong-Huang/G-Zero](https://github.com/Chengsong-Huang/G-Zero)  
 **Area**: Reinforcement Learning  
-**Keywords**: Self-Evolving LLMs, Verifier-Free RL, Co-Evolutionary Game, Hint-δ, Direct Preference Optimization
+**Keywords**: Self-Evolving LLMs, Verifier-Free RL, Co-Evolutionary Game, Hint-δ, Direct Preference Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/)  
 
 ## TL;DR
 G-Zero trains a Proposer on how much hints change the likelihood of original answers, then pairs assisted with unassisted answers to train a Generator to answer independently; both pretrained models improve on the seven-metric average after two rounds.

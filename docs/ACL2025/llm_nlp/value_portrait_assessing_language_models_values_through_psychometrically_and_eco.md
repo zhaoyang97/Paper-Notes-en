@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00b52d1f91ff356e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/value_portrait_assessing_language_models_values_through_psychometrically_and_eco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/value_portrait_assessing_language_models_values_through_psychometrically_and_eco/) for clean math rendering, diagrams, and cross-venue search.
+
 # Value Portrait: Assessing Language Models' Values through Psychometrically and Ecologically Valid Items
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.01015](https://arxiv.org/abs/2505.01015)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Value Assessment, Psychometrics, Schwartz Theory of Basic Human Values, LLM Alignment, Demographic Bias
+**Keywords**: Value Assessment, Psychometrics, Schwartz Theory of Basic Human Values, LLM Alignment, Demographic Bias  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/value_portrait_assessing_language_models_values_through_psychometrically_and_eco/](https://en.papernotes.org/ACL2025/llm_nlp/value_portrait_assessing_language_models_values_through_psychometrically_and_eco/)  
 
 ## TL;DR
 

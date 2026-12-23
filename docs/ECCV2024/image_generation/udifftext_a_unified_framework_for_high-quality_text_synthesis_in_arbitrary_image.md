@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d2cda37d6d31d43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/udifftext_a_unified_framework_for_high-quality_text_synthesis_in_arbitrary_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/udifftext_a_unified_framework_for_high-quality_text_synthesis_in_arbitrary_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # UDiffText: A Unified Framework for High-quality Text Synthesis in Arbitrary Images via Character-aware Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.04884](https://arxiv.org/abs/2312.04884)  
 **Code**: [https://github.com/ZYM-PKU/UDiffText](https://github.com/ZYM-PKU/UDiffText)  
 **Area**: Text Image Generation / Scene Text Editing  
-**Keywords**: Text Synthesis, diffusion model, Character-level Encoder, Cross-Attention, Scene Text Editing
+**Keywords**: Text Synthesis, diffusion model, Character-level Encoder, Cross-Attention, Scene Text Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/udifftext_a_unified_framework_for_high-quality_text_synthesis_in_arbitrary_image/](https://en.papernotes.org/ECCV2024/image_generation/udifftext_a_unified_framework_for_high-quality_text_synthesis_in_arbitrary_image/)  
 
 ## TL;DR
 

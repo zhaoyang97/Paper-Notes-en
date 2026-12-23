@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63d5b5e860d8b086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/) for clean math rendering, diagrams, and cross-venue search.
+
 # SASNet: Spatially-Adaptive Sinusoidal Networks for INRs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.09750](https://arxiv.org/abs/2503.09750)  
 **Code**: [https://github.com/Fengyee/SASNet_inr](https://github.com/Fengyee/SASNet_inr)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Implicit Neural Representations, SIREN, Spatial Adaptivity, Frequency Leakage, Hash Grid
+**Keywords**: Implicit Neural Representations, SIREN, Spatial Adaptivity, Frequency Leakage, Hash Grid  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/](https://en.papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/)  
 
 ## TL;DR
 

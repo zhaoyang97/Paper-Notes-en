@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a3d8720b8acba346
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Factorized Encoder Models: Time and Memory Reduction for Scalable and Efficient Action Recognition
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Video Understanding / Action Recognition  
-**Keywords**: Video Transformer, ViViT, Factorised Encoder, Training Efficiency, Action Recognition
+**Keywords**: Video Transformer, ViViT, Factorised Encoder, Training Efficiency, Action Recognition  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/](https://en.papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)  
 
 ## TL;DR
 By freezing the spatial Transformers in the ViViT factorised encoder and introducing a rational temporal Transformer initialization strategy along with compact adapters, this paper significantly reduces training costs and memory consumption while preserving or even slightly improving accuracy, offering a more efficient action recognition training solution for resource-constrained researchers.

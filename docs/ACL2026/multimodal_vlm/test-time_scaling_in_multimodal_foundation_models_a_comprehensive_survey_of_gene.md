@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 668f06895bf9a802
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Scaling in Multimodal Foundation Models: A Comprehensive Survey of Generation and Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.08231](https://arxiv.org/abs/2606.08231)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Test-Time Scaling / Survey / Multimodal Reasoning / Multimodal Generation  
-**Keywords**: Test-Time Scaling, Multimodal Foundation Models, Sampling, Feedback, Search, Survey
+**Keywords**: Test-Time Scaling, Multimodal Foundation Models, Sampling, Feedback, Search, Survey  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/](https://en.papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/)  
 
 ## TL;DR
 The first survey dedicated to **Test-Time Scaling (TTS) in Multimodal Foundation Models (MFM)**: it unifies various methods of "dynamically allocating compute at the inference stage" into a framework of $\pi^*=\arg\max_\pi \mathbb{E}[U(x,y)]$ s.t. compute budget constraints. It categorizes these into three paradigms: **Sampling-based, Feedback-based, and Search-based**, covering both multimodal generation and reasoning tasks, and provides a roadmap of representative methods, benchmarks, and open challenges.

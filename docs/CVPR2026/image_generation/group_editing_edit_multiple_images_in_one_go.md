@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4ed30c72aab43a1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/group_editing_edit_multiple_images_in_one_go/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/group_editing_edit_multiple_images_in_one_go/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group Editing: Edit Multiple Images in One Go
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4ed30c72aab43a1f
 **Code**: [https://group-editing.github.io/](https://group-editing.github.io/)  
 **Area**: Diffusion Models / Image Editing  
 **Keywords**: Multi-image consistent editing, video diffusion prior, geometric correspondence, RoPE, pseudo-video  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/group_editing_edit_multiple_images_in_one_go/](https://en.papernotes.org/CVPR2026/image_generation/group_editing_edit_multiple_images_in_one_go/)  
 
 ## TL;DR
 Ours proposes GroupEditing, which reconstructs a set of related images as pseudo-video frames. By combining explicit geometric correspondences provided by VGGT with implicit temporal priors from video models through enhanced positional encodings (Ge-RoPE and Identity-RoPE), it achieves cross-view consistent group image editing, significantly outperforming existing methods in visual quality, editing consistency, and semantic alignment.

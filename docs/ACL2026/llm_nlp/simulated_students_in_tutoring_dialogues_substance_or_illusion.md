@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 202b9a040c3a0f9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simulated Students in Tutoring Dialogues: Substance or Illusion?
 
 **Conference**: ACL2026  
 **arXiv**: [2601.04025](https://arxiv.org/abs/2601.04025)  
 **Code**: https://github.com/umass-ml4ed/sim-student-eval  
 **Area**: LLM (Other)  
-**Keywords**: Simulated Student, Intelligent Tutoring, Dialogue Evaluation, DPO, Learning Sciences
+**Keywords**: Simulated Student, Intelligent Tutoring, Dialogue Evaluation, DPO, Learning Sciences  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/](https://en.papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/)  
 
 ## TL;DR
 This paper proposes a evaluation framework for simulated students in mathematics tutoring dialogues. It finds that simple prompting often produces "students who seem to know how to answer," whereas SFT and DPO align more closely with real student behavior, though error replication and modeling of individual differences remain largely unresolved.

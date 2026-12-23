@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b135cdd532a7d535
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/ecsel_explainable_classification_via_signomial_equation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/ecsel_explainable_classification_via_signomial_equation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECSEL: Explainable Classification via Signomial Equation Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b135cdd532a7d535
 **Code**: https://github.com/AdiaLumadjeng/ecsel (Available)  
 **Area**: Explainable Machine Learning / Symbolic Regression / Inherently Interpretable Classifier  
 **Keywords**: signomial functions, symbolic regression, explainable classification, L1 sparse regularization, closed-form attribution  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/ecsel_explainable_classification_via_signomial_equation_learning/](https://en.papernotes.org/ICML2026/causal_inference/ecsel_explainable_classification_via_signomial_equation_learning/)  
 
 ## TL;DR
 ECSEL employs "one signomial (sum of power-law terms with real exponents) per category + softmax" as a classifier. Combined with L1 sparse regularization and multi-stage optimization, it recovers 95.86% of target equations on symbolic regression benchmarks like AI Feynman with significantly lower compute than SOTA, while achieving parity with XGBoost/MLP on 11 classification datasets. All feature attributions are derived in closed-form from model parameters.

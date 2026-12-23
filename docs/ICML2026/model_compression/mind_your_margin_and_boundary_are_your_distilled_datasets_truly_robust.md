@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61320d607bfcbffb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind Your Margin and Boundary: Are Your Distilled Datasets Truly Robust?
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20606](https://arxiv.org/abs/2605.20606)  
 **Code**: https://github.com/SLGSP/CCR  
 **Area**: Model Compression / Dataset Distillation / Adversarial Robustness  
-**Keywords**: Dataset Distillation, Robust Distillation, Adversarial Curriculum, Robust Margin, Contrastive Learning
+**Keywords**: Dataset Distillation, Robust Distillation, Adversarial Curriculum, Robust Margin, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/](https://en.papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/)  
 
 ## TL;DR
 This paper proposes the C2R framework, which reframes the robustness issue in dataset distillation as a "minimum robust margin" problem. By utilizing a triad of "Attack-Aware Curriculum (AAC) + Contrastive Robustness Loss (CRL) + Line-Search PGD (LS-PGD)," models trained on the resulting synthetic sets achieve approximately 2.8% higher average robust accuracy across six types of attacks compared to previous robust distillation SOTAs.

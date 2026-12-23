@@ -13,13 +13,17 @@ date: 2026-05-08
 content_hash: e126fcb030f398b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_forecast_research_success_through_comparative_idea_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_forecast_research_success_through_comparative_idea_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching Language Models to Forecast Research Success Through Comparative Idea Evaluation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.21491](https://arxiv.org/abs/2605.21491)  
 **Code**: To be released  
 **Area**: LLM Evaluation / LLM Reasoning  
-**Keywords**: Comparative Forecasting, LLM Evaluation, Research Idea Ranking, Reinforcement Learning for Reasoning
+**Keywords**: Comparative Forecasting, LLM Evaluation, Research Idea Ranking, Reinforcement Learning for Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_forecast_research_success_through_comparative_idea_e/](https://en.papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_forecast_research_success_through_comparative_idea_e/)  
 
 ## TL;DR
 

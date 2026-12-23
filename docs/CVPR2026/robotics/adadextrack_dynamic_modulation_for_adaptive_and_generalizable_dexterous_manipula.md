@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 90cba5ff99751915
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/adadextrack_dynamic_modulation_for_adaptive_and_generalizable_dexterous_manipula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/adadextrack_dynamic_modulation_for_adaptive_and_generalizable_dexterous_manipula/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaDexTrack: Dynamic Modulation for Adaptive and Generalizable Dexterous Manipulation Tracking
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 90cba5ff99751915
 **Code**: Project Page https://janebek.github.io/AdaDexTrack (Public repository not yet available)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Dexterous Manipulation, Hand-Object Interaction Tracking, Language Guidance, In-loop Modulation, Sim-to-real  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/adadextrack_dynamic_modulation_for_adaptive_and_generalizable_dexterous_manipula/](https://en.papernotes.org/CVPR2026/robotics/adadextrack_dynamic_modulation_for_adaptive_and_generalizable_dexterous_manipula/)  
 
 ## TL;DR
 AdaDexTrack redefines the "Language Command → Dexterous Hand-Object Interaction" pipeline as **modulated tracking**. A distilled general tracker acts as the "skill carrier," while an RL-trained modulator is integrated into the feedback loop. This modulator performs real-time correction through three interfaces—reference trajectory, object latent variables, and position targets—enabling the stable execution of noisy text-generated references for long-horizon, drift-resistant manipulation and achieving zero-shot sim-to-real transfer.

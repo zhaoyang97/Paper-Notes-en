@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f453dd90257a54d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/revisiting_uncertainty_quantification_evaluation_in_language_models_spurious_int/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/revisiting_uncertainty_quantification_evaluation_in_language_models_spurious_int/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Uncertainty Quantification Evaluation in Language Models: Spurious Interactions with Response Length Bias Results
 
 **Conference**: ACL 2025 (Main)  
 **arXiv**: [2504.13677](https://arxiv.org/abs/2504.13677)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Uncertainty Quantification, Length Bias, AUROC, Evaluation Bias, LLM-as-a-Judge
+**Keywords**: Uncertainty Quantification, Length Bias, AUROC, Evaluation Bias, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/revisiting_uncertainty_quantification_evaluation_in_language_models_spurious_int/](https://en.papernotes.org/ACL2025/llm_nlp/revisiting_uncertainty_quantification_evaluation_in_language_models_spurious_int/)  
 
 ## TL;DR
 

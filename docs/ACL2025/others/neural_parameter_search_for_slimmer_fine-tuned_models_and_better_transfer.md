@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 6ae6db9536ae2134
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Parameter Search for Slimmer Fine-Tuned Models and Better Transfer
 
 **Conference**: ACL2025  
@@ -21,6 +24,7 @@ content_hash: 6ae6db9536ae2134
 **Code**: [NPS-Pruning](https://github.com/duguodong7/NPS-Pruning)  
 **Area**: Others  
 **Keywords**: Task Vector, Model Pruning, Evolutionary Search, Knowledge Transfer, Model Merging  
+**Web**: [https://en.papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/](https://en.papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/)  
 
 ## TL;DR
 

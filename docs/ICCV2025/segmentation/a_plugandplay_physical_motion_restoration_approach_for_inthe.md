@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56f1d35d3d479f33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/a_plugandplay_physical_motion_restoration_approach_for_inthe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/a_plugandplay_physical_motion_restoration_approach_for_inthe/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Plug-and-Play Physical Motion Restoration Approach for In-the-Wild High-Difficulty Motions
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.17377](https://arxiv.org/abs/2412.17377)  
 **Code**: [Project Page](https://physicalmotionrestoration.github.io/)  
 **Area**: Human Motion / Physics Simulation
-**Keywords**: physical motion restoration, motion imitation, test-time adaptation, diffusion model, high-difficulty motions
+**Keywords**: physical motion restoration, motion imitation, test-time adaptation, diffusion model, high-difficulty motions  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/a_plugandplay_physical_motion_restoration_approach_for_inthe/](https://en.papernotes.org/ICCV2025/segmentation/a_plugandplay_physical_motion_restoration_approach_for_inthe/)  
 
 ## TL;DR
 

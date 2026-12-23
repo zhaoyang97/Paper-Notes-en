@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64861a12488c9da0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeSeg: An Information-Theoretic Segment-Wise Explainer for Time-Series Predictions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=alt9mSWULk](https://openreview.net/forum?id=alt9mSWULk)  
 **Code**: Available (provided in paper footnote, see original text for repository URL)  
 **Area**: Explainability / Time-Series / Information Theory / Reinforcement Learning  
-**Keywords**: Time-series explanation, segment-wise explanation, mutual information, conditional mutual information, PPO
+**Keywords**: Time-series explanation, segment-wise explanation, mutual information, conditional mutual information, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/](https://en.papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/)  
 
 ## TL;DR
 TimeSeg redefines "explaining black-box time-series models" as selecting a set of continuous sub-sequences that maximize the joint mutual information with the model's prediction. By using the chain rule, this intractable joint optimization is decomposed into a sequential decision-making problem solved via reinforcement learning. This allows for producing variable-length segment explanations with high alignment to ground truth and precise boundaries under strict black-box conditions (input-output access only).

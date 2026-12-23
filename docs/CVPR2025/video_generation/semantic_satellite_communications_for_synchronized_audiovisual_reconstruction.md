@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a14014f94e948ad3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/semantic_satellite_communications_for_synchronized_audiovisual_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/semantic_satellite_communications_for_synchronized_audiovisual_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Satellite Communications for Synchronized Audiovisual Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10791](https://arxiv.org/abs/2603.10791)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Semantic Communications, Satellite Communications, Synchronized Audiovisual Reconstruction, LLM Agent, Cross-Modal Generation
+**Keywords**: Semantic Communications, Satellite Communications, Synchronized Audiovisual Reconstruction, LLM Agent, Cross-Modal Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/semantic_satellite_communications_for_synchronized_audiovisual_reconstruction/](https://en.papernotes.org/CVPR2025/video_generation/semantic_satellite_communications_for_synchronized_audiovisual_reconstruction/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ee67c3880483f6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/v-clr_view-consistent_learning_for_open-world_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/v-clr_view-consistent_learning_for_open-world_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # V-CLR: View-Consistent Learning for Open-World Instance Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01383](https://arxiv.org/abs/2504.01383)  
 **Code**: [https://visual-ai.github.io/vclr](https://visual-ai.github.io/vclr)  
 **Area**: Segmentation  
-**Keywords**: Open-world instance segmentation, appearance-invariant representations, view consistency, texture bias, cross-category generalization
+**Keywords**: Open-world instance segmentation, appearance-invariant representations, view consistency, texture bias, cross-category generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/v-clr_view-consistent_learning_for_open-world_instance_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/v-clr_view-consistent_learning_for_open-world_instance_segmentation/)  
 
 ## TL;DR
 

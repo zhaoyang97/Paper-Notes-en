@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c61a4f61013feacd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/trojanto_action-level_backdoor_attacks_against_trajectory_optimization_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/trojanto_action-level_backdoor_attacks_against_trajectory_optimization_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrojanTO: Action-Level Backdoor Attacks Against Trajectory Optimization Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CNrU5kGJYG](https://openreview.net/forum?id=CNrU5kGJYG)  
 **Code**: https://github.com/AndssY/TrojanTO (Available)  
 **Area**: Safety  
-**Keywords**: Backdoor Attack, Trajectory Optimization Models, Offline RL, Post-training Attack, Decision Transformer
+**Keywords**: Backdoor Attack, Trajectory Optimization Models, Offline RL, Post-training Attack, Decision Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/trojanto_action-level_backdoor_attacks_against_trajectory_optimization_models/](https://en.papernotes.org/ICLR2026/llm_safety/trojanto_action-level_backdoor_attacks_against_trajectory_optimization_models/)  
 
 ## TL;DR
 The authors propose TrojanTO, the first action-level backdoor attack against Trajectory Optimization (TO) models such as the Decision Transformer. As a "post-training" attack, it requires poisoning only 0.3% of trajectories without manipulating reward signals. By employing "Trajectory Filtering + Batch Poisoning + Alternating Training," it establishes a strong coupling between the trigger and target actions. Across six D4RL tasks and three TO architectures, TrojanTO improves the composite score (CP) from a baseline of 0.34 to 0.70.

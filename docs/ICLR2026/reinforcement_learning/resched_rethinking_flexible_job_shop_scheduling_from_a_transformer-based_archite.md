@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8f9a8efdca254cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/) for clean math rendering, diagrams, and cross-venue search.
+
 # RESCHED: Rethinking Flexible Job Shop Scheduling from a Transformer-based Architecture with Simplified States
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s5pWbwf2tk](https://openreview.net/forum?id=s5pWbwf2tk)  
 **Code**: https://github.com/XiangjieXiao/ReSched  
 **Area**: Reinforcement Learning / Combinatorial Optimization / Neural Scheduling  
-**Keywords**: Flexible Job Shop Scheduling, Deep Reinforcement Learning, Transformer, Minimalist State, RoPE
+**Keywords**: Flexible Job Shop Scheduling, Deep Reinforcement Learning, Transformer, Minimalist State, RoPE  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/](https://en.papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/)  
 
 ## TL;DR
 RESCHED reduces the state of Flexible Job Shop Scheduling (FJSP) from "20+ manual features + historical dependency" to just 4 core features. It pairs this with a dual-branch Transformer tailored for scheduling (using RoPE for operation ordering, embedding processing time as edge features into attention values, and employing self-connections to mitigate imbalances in operation/machine counts). Using only basic REINFORCE for training, it outperforms all scheduling rules and SOTA Graph Neural Network methods on FJSP, while generalizing to JSSP and FFSP variants with zero modifications.

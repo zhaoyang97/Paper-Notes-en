@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0722424585b862b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/remogen_real-time_human_interaction-to-reaction_generation_via_modular_learning_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/remogen_real-time_human_interaction-to-reaction_generation_via_modular_learning_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReMoGen: Real-time Human Interaction-to-Reaction Generation via Modular Learning from Diverse Data
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01082](https://arxiv.org/abs/2604.01082)  
 **Code**: None  
 **Area**: Human Motion Generation / Human Understanding / Interaction Motion Generation  
-**Keywords**: Interaction Reaction Generation, Modular Learning, Motion Prior, Real-time Generation, Human-Human/Human-Scene Interaction
+**Keywords**: Interaction Reaction Generation, Modular Learning, Motion Prior, Real-time Generation, Human-Human/Human-Scene Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/remogen_real-time_human_interaction-to-reaction_generation_via_modular_learning_/](https://en.papernotes.org/CVPR2026/human_understanding/remogen_real-time_human_interaction-to-reaction_generation_via_modular_learning_/)  
 
 ## TL;DR
 

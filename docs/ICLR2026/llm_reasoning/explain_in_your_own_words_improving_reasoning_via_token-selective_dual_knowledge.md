@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 6b4d6cecd819124d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explain in Your Own Words: Improving Reasoning via Token-Selective Dual Knowledge Distillation
 
 **Conference**: ICLR 2026  
 **Code**: [github.com/kmswin1/TSD-KD](https://github.com/kmswin1/TSD-KD)  
 **Area**: LLM Reasoning / Knowledge Distillation  
 **Keywords**: Knowledge Distillation, Reasoning Distillation, on-policy KD, Preference Ranking, Token Entropy, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/](https://en.papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/)  
 
 ## TL;DR
 TSD-KD enables small student models to reason "in their own words" by distilling only on high-entropy key tokens at the beginning of responses. It combines indirect preference distillation (where the teacher ranks student candidates) with direct distillation (targeting tokens where the student is uncertain but the teacher is certain) and entropy regularization. TSD-KD achieves SOTA results on 10 reasoning benchmarks for a 1.5B student, even outperforming the 14B teacher on specific tasks.

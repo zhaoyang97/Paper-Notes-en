@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 407828ef295c6dbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Polysemanticity in LLMs: Theory-Grounded Feature Recovery via Sparse Autoencoders
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VtWkPIbAQ8](https://openreview.net/forum?id=VtWkPIbAQ8)  
 **Code**: https://github.com/FFishy-git/TamingSAE_GBA  
 **Area**: Interpretability / Mechanistic Interpretability / Sparse Autoencoders  
-**Keywords**: Sparse Autoencoders, Polysemanticity, Feature Recovery, Neuron Resonance, Bias Adaptation
+**Keywords**: Sparse Autoencoders, Polysemanticity, Feature Recovery, Neuron Resonance, Bias Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/](https://en.papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/)  
 
 ## TL;DR
 This paper revisits Sparse Autoencoder (SAE) training from the perspective of "neuron activation frequency," identifying and proving the **neuron resonance** phenomenon—where monosemantic features are reliably learned only when the neuron's activation frequency $p$ falls within a "resonance band" around the feature occurrence frequency $f$. Based on this, the authors propose the **Group Bias Adaptation (GBA)** algorithm, providing the first SAE training method with theoretical recovery guarantees that scales to 2B-parameter LLMs.

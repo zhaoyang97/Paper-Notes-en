@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c712a1178b8ccfc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # All Changes May Have Invariant Principles: Improving Ever-Shifting Harmful Meme Detection via Design Concept Reproduction
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.04567](https://arxiv.org/abs/2601.04567)  
 **Code**: [GitHub](https://github.com/jzySaber1996/RepMD)  
 **Area**: Multimodal Safety / Meme Detection  
-**Keywords**: Harmful Meme Detection, Design Concept Graph, Attack Tree, MLLM Reasoning Guidance, Type Drift
+**Keywords**: Harmful Meme Detection, Design Concept Graph, Attack Tree, MLLM Reasoning Guidance, Type Drift  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/](https://en.papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/)  
 
 ## TL;DR
 

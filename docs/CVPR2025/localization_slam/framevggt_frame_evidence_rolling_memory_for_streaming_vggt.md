@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0770dc11cc51a26b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/) for clean math rendering, diagrams, and cross-venue search.
+
 # FrameVGGT: Frame Evidence Rolling Memory for streaming VGGT
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.07690](https://arxiv.org/abs/2603.07690)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Streaming 3D Reconstruction, KV Cache Management, Bounded Memory, VGGT, Online Geometric Inference
+**Keywords**: Streaming 3D Reconstruction, KV Cache Management, Bounded Memory, VGGT, Online Geometric Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/](https://en.papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/)  
 
 ## TL;DR
 FrameVGGT is proposed to reorganize the KV cache of streaming VGGT from token-level retention to frame-level evidence block retention. Through a dual-layer bounded memory structure consisting of a middle bank and sparse anchors, it maintains more coherent geometric support under a fixed memory budget, achieving an optimal trade-off between accuracy and memory for long-sequence 3D reconstruction, depth, and pose estimation.

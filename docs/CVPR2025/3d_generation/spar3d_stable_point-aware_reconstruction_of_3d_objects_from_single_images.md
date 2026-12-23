@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be969421573ac51c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPAR3D: Stable Point-Aware Reconstruction of 3D Objects from Single Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.04689](https://arxiv.org/abs/2501.04689)  
 **Code**: [https://spar3d.github.io](https://spar3d.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Single-image 3D Reconstruction, Point Cloud Diffusion, Two-stage Reconstruction, Interactive Editing, PBR Material
+**Keywords**: Single-image 3D Reconstruction, Point Cloud Diffusion, Two-stage Reconstruction, Interactive Editing, PBR Material  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/](https://en.papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/)  
 
 ## TL;DR
 SPAR3D proposes a two-stage method for reconstructing 3D objects from a single image. The first stage utilizes a lightweight point cloud diffusion model to generate a sparse point cloud to handle occlusion uncertainty, while the second stage employs a triplane transformer to convert the point cloud into a high-quality mesh with PBR materials, achieving 0.7-second inference and supporting interactive editing.

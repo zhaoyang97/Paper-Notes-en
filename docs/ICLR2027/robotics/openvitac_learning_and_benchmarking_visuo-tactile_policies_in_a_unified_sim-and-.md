@@ -14,6 +14,9 @@ content_hash: 4917d2ea5cd21ffb
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=CewABh0Frn](https://openreview.net/forum?id=CewABh0Frn)  
 **Paper**: [Project Page](https://fvl-repo.github.io/OpenViTac/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Visuo-Tactile Manipulation, Embodied AI Benchmark, VTLA, Sim-to-Real Co-Training, Tactile Representation
+**Keywords**: Visuo-Tactile Manipulation, Embodied AI Benchmark, VTLA, Sim-to-Real Co-Training, Tactile Representation  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/](https://en.papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/)  
 
 ## TL;DR
 This paper introduces OpenViTac, a unified sim-and-real visuo-tactile manipulation benchmark spanning four capability dimensions (11 simulated and 8 paired real-world tasks), and derives OpenVTLA from a systematic study of tactile adaptation for pretrained VLAs, achieving 68.7% simulated and 54.6% real-world average success rates alongside clear gains from sim-real co-training.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 547c90d20a971ae1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute
 
 **Conference**: ICLR 2026  
@@ -21,7 +24,8 @@ content_hash: 547c90d20a971ae1
 **Project Page**: [Project page (NVIDIA GenAIR)](https://research.nvidia.com/labs/genair/proteina-complexa/)  
 **Code**: To be open-sourced (Source code / Model weights / Teddymer dataset)  
 **Area**: AI for Science / Protein Design / Generative Modeling  
-**Keywords**: protein binder design, flow matching, test-time scaling, all-atom generation, synthetic datasets
+**Keywords**: protein binder design, flow matching, test-time scaling, all-atom generation, synthetic datasets  
+**Web**: [https://en.papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/](https://en.papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/)  
 
 ## TL;DR
 This paper proposes **Proteína-Complexa (Complexa)**, unifying the long-separated "generative modeling" and "hallucination sequence optimization" paradigms in protein binder design into a single framework. First, a large-scale synthetic dataset, **Teddymer**, derived from domain interactions in AFDB, is used to pretrain an all-atom flow-matching generative base model. During inference, test-time scaling algorithms (Best-of-N, beam search, FKS, MCTS) are adapted with structure predictor confidence as rewards to "search" for strong binders, significantly outperforming hallucination methods like BindCraft under normalized compute budgets.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8e2541f6889baaea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/parallelised_differentiable_straightest_geodesics_for_3d_meshes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/parallelised_differentiable_straightest_geodesics_for_3d_meshes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallelised Differentiable Straightest Geodesics for 3D Meshes
 
 **Conference**: CVPR 2026  
@@ -24,7 +27,8 @@ content_hash: 8e2541f6889baaea
 **Code**: [circle-group/DSG](https://circle-group.github.io/research/DSG) (pip install digeo)  
 **Authors**: Hippolyte Verninas, Caner Korkmaz, Stefanos Zafeiriou, Tolga Birdal, Simone Foti (Imperial College London)  
 **Area**: Others  
-**Keywords**: Geodesics, Differentiable, Exponential Map, Mesh Learning, Parallelization, Flow Matching, Geodesic Convolution
+**Keywords**: Geodesics, Differentiable, Exponential Map, Mesh Learning, Parallelization, Flow Matching, Geodesic Convolution  
+**Web**: [https://en.papernotes.org/CVPR2026/others/parallelised_differentiable_straightest_geodesics_for_3d_meshes/](https://en.papernotes.org/CVPR2026/others/parallelised_differentiable_straightest_geodesics_for_3d_meshes/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6aeb71ceb58890e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling LLM Unlearning as an Asymmetric Two-Task Learning Problem
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.14808](https://arxiv.org/abs/2604.14808)  
 **Code**: https://github.com/sustech-nlp/SAGO  
 **Area**: LLM Safety / Machine Unlearning  
-**Keywords**: LLM Unlearning, Gradient Conflict, Multi-Task Learning, PCGrad, Sign Alignment
+**Keywords**: LLM Unlearning, Gradient Conflict, Multi-Task Learning, PCGrad, Sign Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/](https://en.papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/)  
 
 ## TL;DR
 LLM unlearning is explicitly modeled as an asymmetric two-task problem where "retention is primary and forgetting is auxiliary." The proposed SAGO method applies **element-wise sign alignment gating** to retain/forget gradients, achieving retention performance close to the original model on WMDP and RWKU benchmarks with almost no loss in forgetting effectiveness.

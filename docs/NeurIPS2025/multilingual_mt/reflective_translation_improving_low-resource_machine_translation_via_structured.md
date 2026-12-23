@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3c4e6ef3abb6bb93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reflective Translation: Improving Low-Resource Machine Translation via Structured Self-Reflection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.19871](https://arxiv.org/abs/2601.19871)  
 **Code**: [GitHub](https://github.com/Nickcheng123/reflective-translation-mt)  
 **Area**: Machine Translation / Low-Resource Languages / Prompt Engineering
-**Keywords**: low-resource translation, self-reflection, structured prompting, LLM translation, isiZulu, isiXhosa, RAKE masking
+**Keywords**: low-resource translation, self-reflection, structured prompting, LLM translation, isiZulu, isiXhosa, RAKE masking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/)  
 
 ## TL;DR
 This paper proposes the Reflective Translation framework, which enables LLMs to perform structured self-critique of their initial translations at inference time—identifying mistranslations, omissions, and semantic distortions—and subsequently generate revised translations based on this critique. The approach requires no fine-tuning or additional annotated data, yet achieves statistically significant improvements in BLEU and COMET on low-resource African languages such as isiZulu and isiXhosa.

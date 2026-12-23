@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96d064bfc80d8af1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/2handedafforder_learning_precise_actionable_bimanual_affordances_from_human_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/2handedafforder_learning_precise_actionable_bimanual_affordances_from_human_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # 2HandedAfforder: Learning Precise Actionable Bimanual Affordances from Human Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.09320](https://arxiv.org/abs/2503.09320)  
 **Code**: [https://sites.google.com/view/2handedafforder](https://sites.google.com/view/2handedafforder)  
 **Area**: Segmentation / Robotic Manipulation / Affordance
-**Keywords**: bimanual affordance, affordance segmentation, VLM, hand-object interaction, egocentric video
+**Keywords**: bimanual affordance, affordance segmentation, VLM, hand-object interaction, egocentric video  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/2handedafforder_learning_precise_actionable_bimanual_affordances_from_human_vide/](https://en.papernotes.org/ICCV2025/segmentation/2handedafforder_learning_precise_actionable_bimanual_affordances_from_human_vide/)  
 
 ## TL;DR
 

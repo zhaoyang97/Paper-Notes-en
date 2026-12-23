@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e478933ecfff3ce4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilled Prompt Learning for Incomplete Multimodal Survival Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01653](https://arxiv.org/abs/2503.01653)  
 **Code**: [Innse/DisPro](https://github.com/Innse/DisPro)  
 **Area**: Medical Imaging  
-**Keywords**: Survival Prediction, Missing Modality, Prompt Learning, LLM Robustness, Pathology WSI, Genomics, Knowledge Distillation
+**Keywords**: Survival Prediction, Missing Modality, Prompt Learning, LLM Robustness, Pathology WSI, Genomics, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/](https://en.papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/)  
 
 ## TL;DR
 

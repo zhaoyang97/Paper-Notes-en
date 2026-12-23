@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 6d9c692869bedc6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Organizing Visual Prototypes for Non-Parametric Representation Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.21533](https://arxiv.org/abs/2505.21533)  
 **Area**: Object Detection  
-**Keywords**: Self-Supervised Learning, Non-Parametric Prototypes, Support Embeddings, Representation Learning, Masked Image Modeling, Vision Transformer
+**Keywords**: Self-Supervised Learning, Non-Parametric Prototypes, Support Embeddings, Representation Learning, Masked Image Modeling, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/](https://en.papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/)  
 
 ## TL;DR
 

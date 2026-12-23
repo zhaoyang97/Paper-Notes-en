@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c5547ed3b6a71ad2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single-Rollout Hidden-State Dynamics for Training-Free RLVR Data Selection
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c5547ed3b6a71ad2
 **Code**: https://github.com/JianghaoWu/SHIFT  
 **Area**: Reinforcement Learning / LLM Reasoning / Data Selection  
 **Keywords**: RLVR, Data Selection, Hidden-State Dynamics, CoreSet, Training-Free  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/](https://en.papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/)  
 
 ## TL;DR
 SHIFT utilizes the "start token → end token" hidden-state difference $\Delta(x)=\mathbf{e}(x)-\mathbf{s}(x)$ from a single greedy decoding rollout as both a utility proxy and a diversity feature for RLVR samples. It then employs a quality-weighted farthest-first CoreSet to select a minimal set of samples from a large unlabeled pool without training, rewards, or ground truth answers.

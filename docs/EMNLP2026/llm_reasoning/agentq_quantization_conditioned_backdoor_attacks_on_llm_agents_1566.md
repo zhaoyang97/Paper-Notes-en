@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: 361c39ddb715e684
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGENTQ: Quantization-Conditioned Backdoor Attacks on LLM Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1566/)  
 **Area**: LLM Reasoning  
-**Keywords**: LLM Agents, Quantization-Conditioned Attack, Post-Training Quantization, Backdoor Robustness, Tool Calling
+**Keywords**: LLM Agents, Quantization-Conditioned Attack, Post-Training Quantization, Backdoor Robustness, Tool Calling  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/](https://en.papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/)  
 
 ## TL;DR
 Addressing the widespread reliance on low-precision deployment for on-device and latency-critical LLM agents, AGENTQ establishes the first quantization-conditioned backdoor attack (QCA) in the agentic regime. By combining layer-banded LoRA injection with partial-PGD repair over a multi-codebook equivalence class (NF4, FP4, INT8), it ensures that full-precision weights pass standard audits while the quantized artifact triggers malicious structured tool execution at up to 100% success rate without degrading benign utility.

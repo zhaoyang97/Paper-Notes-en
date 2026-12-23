@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e168d7a796354f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kawano_Breaking_the_Scalability_Limit_of_Multi-Projector_Calibration_with_Embedded_Cameras_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Multi-projector calibration, Embedded camera, Structured light, Directional encoding, Homography compensation
+**Keywords**: Multi-projector calibration, Embedded camera, Structured light, Directional encoding, Homography compensation  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/](https://en.papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/)  
 
 ## TL;DR
 By embedding several cameras directly into the calibration board surface with their optical centers aligned with the calibration plane, all projectors can project structured light "simultaneously." The overlapping patterns are separated and decoded based on the incident light direction, compressing the projection-capture steps required for multi-projector calibration from "linear scaling with the number of projectors" to "near-constant" — reducing 25-projector calibration from 1100 patterns in 12 minutes to just 54 patterns, with accuracy comparable to traditional one-by-one projector calibration.

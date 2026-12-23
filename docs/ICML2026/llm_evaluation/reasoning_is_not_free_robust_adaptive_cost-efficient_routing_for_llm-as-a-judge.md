@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bca0837e90a2d5b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Is Not Free: Robust Adaptive Cost-Efficient Routing for LLM-as-a-Judge
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10805](https://arxiv.org/abs/2605.10805)  
 **Code**: None  
 **Area**: LLM Evaluation / Model Routing / Distributionally Robust Optimization  
-**Keywords**: LLM-as-a-Judge, reasoning model routing, KL uncertainty set, primal-dual, OOD robustness
+**Keywords**: LLM-as-a-Judge, reasoning model routing, KL uncertainty set, primal-dual, OOD robustness  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/](https://en.papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/)  
 
 ## TL;DR
 RACER models the decision of whether to invoke reasoning mode for each judge query as a distributionally robust constrained optimization problem with a KL uncertainty set. It uses a primal-dual algorithm to derive an optimal routing strategy that satisfies cost budgets under OOD conditions and provides the first theoretical guarantee of linear convergence for LLM router policies.

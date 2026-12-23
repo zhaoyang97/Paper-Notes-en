@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 782616aa7091d8fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.00919](https://arxiv.org/abs/2512.00919)  
 **Code**: None  
 **Area**: Causal Inference / Instrumental Variable Regression / Nonparametric IV / Spectral Methods  
-**Keywords**: Instrumental Variable Regression, Spectral Feature Learning, Augmented Operator, Contrastive Loss, Causal Effect Estimation
+**Keywords**: Instrumental Variable Regression, Spectral Feature Learning, Augmented Operator, Contrastive Loss, Causal Effect Estimation  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/](https://en.papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/)  
 
 ## TL;DR
 Addressing the blind spot in Nonparametric Instrumental Variable (NPIV) regression where SpecIV learns spectral features focusing solely on the $X-Z$ relationship while ignoring the outcome $Y$, this paper proposes Augmented Spectral Feature Learning. By adding a regression loss of $Y$ projected onto $Z$ features to the contrastive loss of SpecIV, the method is equivalent to performing a truncated SVD on an "augmented operator" $\mathcal{T}_\delta = [\mathcal{T} \mid \delta r_0]$ that incorporates $Y$ information. This allows for causal effect recovery using extremely low-rank features even in "bad" cases where the structural function $h_0$ is poorly aligned with the top singular functions of $\mathcal{T}$.

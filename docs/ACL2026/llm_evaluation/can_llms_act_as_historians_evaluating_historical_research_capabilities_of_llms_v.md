@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06d9897a09afe58d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Act as Historians? Evaluating Historical Research Capabilities of LLMs via the Chinese Imperial Examination
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.24690](https://arxiv.org/abs/2604.24690)  
 **Code**: https://github.com/inclusionAI/ABench/tree/main/ProHist-Bench  
 **Area**: LLM Evaluation / Historical Research  
-**Keywords**: ProHist-Bench, Imperial Examination, Rubric Evaluation, LLM-as-judge, Historical Reasoning
+**Keywords**: ProHist-Bench, Imperial Examination, Rubric Evaluation, LLM-as-judge, Historical Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/](https://en.papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/)  
 
 ## TL;DR
 This paper constructs ProHist-Bench: anchored by the 1,300-year history of the Chinese Imperial Examination, it features 400 expert-level questions handwritten by historians and 10,891 fine-grained rubrics to evaluate the professional historical research capabilities of 18 SOTA LLMs. Even the strongest models, Gemini-3-Pro and Qwen3-235B, achieved Rubric Scores of only approximately 28, significantly lower than those of open-book historians.

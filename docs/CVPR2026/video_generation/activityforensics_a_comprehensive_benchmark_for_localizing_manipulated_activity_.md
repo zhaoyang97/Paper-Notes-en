@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74ee2e26c5606b79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActivityForensics: A Comprehensive Benchmark for Localizing Manipulated Activity in Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03819](https://arxiv.org/abs/2604.03819)  
 **Code**: [https://activityforensics.github.io](https://activityforensics.github.io)  
 **Area**: Video Generation  
-**Keywords**: Video Manipulation Detection, Activity-level Forgery, Temporal Localization, Diffusion Feature Regularization, Video Forensics
+**Keywords**: Video Manipulation Detection, Activity-level Forgery, Temporal Localization, Diffusion Feature Regularization, Video Forensics  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/](https://en.papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/)  
 
 ## TL;DR
 This paper introduces the activity-level video forgery localization task and the ActivityForensics large-scale benchmark (6K+ forged clips). It utilizes a grounding-assisted automated data construction pipeline to create highly realistic activity manipulations and proposes the Temporal Artifact Diffuser (TADiff) baseline, which amplifies forgery clues through diffusion-based feature regularization.

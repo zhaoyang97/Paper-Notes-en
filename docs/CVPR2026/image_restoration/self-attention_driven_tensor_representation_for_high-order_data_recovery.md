@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7dc57f38e7bce8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Attention Driven Tensor Representation for High-Order Data Recovery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Self-Attention_Driven_Tensor_Representation_for_High-Order_Data_Recovery_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Low-Rank Tensor Representation / Tensor Completion  
-**Keywords**: Low-rank tensor representation, self-attention, implicit sparsity, tensor completion, high-order data recovery
+**Keywords**: Low-rank tensor representation, self-attention, implicit sparsity, tensor completion, high-order data recovery  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/](https://en.papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/)  
 
 ## TL;DR
 This paper integrates the self-attention mechanism into the factor modeling of Low-Rank Tensor Representation (LRTR). Specifically, "Factor Self-Representation" is proposed to replace fixed MLP/CNN mappings for dynamically capturing local and non-local non-linear dependencies in the factor space. Furthermore, an MLP is utilized to parameterize the core tensor to implicitly impose sparsity constraints. Supported by theoretical proofs of recoverability, this approach consistently outperforms existing SOTA methods across three high-order data recovery tasks: completion, denoising, and video frame interpolation.

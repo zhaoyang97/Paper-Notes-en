@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48b83deae66cbfb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/moto_latent_motion_token_as_the_bridging_language_for_learning_robot_manipulatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/moto_latent_motion_token_as_the_bridging_language_for_learning_robot_manipulatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moto: Latent Motion Token as the Bridging Language for Learning Robot Manipulation from Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.04445](https://arxiv.org/abs/2412.04445)  
 **Code**: [https://chenyi99.github.io/moto/](https://chenyi99.github.io/moto/)  
 **Area**: Robotics
-**Keywords**: Video Pre-training, Motion Token, Autoregressive, Robot Manipulation, Cross-Embodiment Transfer
+**Keywords**: Video Pre-training, Motion Token, Autoregressive, Robot Manipulation, Cross-Embodiment Transfer  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/moto_latent_motion_token_as_the_bridging_language_for_learning_robot_manipulatio/](https://en.papernotes.org/ICCV2025/robotics/moto_latent_motion_token_as_the_bridging_language_for_learning_robot_manipulatio/)  
 
 ## TL;DR
 

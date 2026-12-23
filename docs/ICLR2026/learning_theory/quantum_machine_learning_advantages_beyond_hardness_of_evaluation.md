@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e009e3854bd9762a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantum Machine Learning Advantages Beyond Hardness of Evaluation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=on2lie43Kl](https://openreview.net/forum?id=on2lie43Kl)  
 **Code**: None (Theoretical paper)  
 **Area**: Learning Theory / Quantum Machine Learning / Computational Complexity  
-**Keywords**: Quantum Machine Learning, PAC Learning, Learning Separations, BQP, Polynomial Hierarchy
+**Keywords**: Quantum Machine Learning, PAC Learning, Learning Separations, BQP, Polynomial Hierarchy  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/](https://en.papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/)  
 
 ## TL;DR
 This paper provides the first proof that for data labeled by quantum functions ($\mathsf{BQP}$-complete), classical algorithms cannot even "identify" the labeling function itself, even without the requirement to "evaluate" new samples, unless $\mathsf{BQP}$ falls into the lower levels of the polynomial hierarchy (a collapse widely believed to be false). This shifts the quantum machine learning advantage from "hardness of evaluation" to "hardness of the learning process itself."

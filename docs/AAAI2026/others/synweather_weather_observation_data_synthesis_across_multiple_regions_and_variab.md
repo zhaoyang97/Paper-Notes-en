@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 124090233026f896
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/synweather_weather_observation_data_synthesis_across_multiple_regions_and_variab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/synweather_weather_observation_data_synthesis_across_multiple_regions_and_variab/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynWeather: Weather Observation Data Synthesis across Multiple Regions and Variables via a General Diffusion Transformer
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08291](https://arxiv.org/abs/2511.08291)  
 **Code**: [https://github.com/Dtdtxuky/SynWeather](https://github.com/Dtdtxuky/SynWeather)  
 **Area**: Meteorological Data Synthesis / Diffusion Models
-**Keywords**: weather data synthesis, diffusion Transformer, multi-region multi-variable, radar reflectivity, precipitation estimation
+**Keywords**: weather data synthesis, diffusion Transformer, multi-region multi-variable, radar reflectivity, precipitation estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/synweather_weather_observation_data_synthesis_across_multiple_regions_and_variab/](https://en.papernotes.org/AAAI2026/others/synweather_weather_observation_data_synthesis_across_multiple_regions_and_variab/)  
 
 ## TL;DR
 

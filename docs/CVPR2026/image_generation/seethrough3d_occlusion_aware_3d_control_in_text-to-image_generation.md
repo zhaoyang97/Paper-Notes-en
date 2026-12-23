@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 62cb5467fcb5bea2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/seethrough3d_occlusion_aware_3d_control_in_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/seethrough3d_occlusion_aware_3d_control_in_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeeThrough3D: Occlusion Aware 3D Control in Text-to-Image Generation
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.23359](https://arxiv.org/abs/2602.23359)  
 **Code**: [Project Page](https://seethrough3d.github.io)  
 **Area**: Image Generation
-**Keywords**: 3D Layout Control, Occlusion Awareness, Text-to-Image Generation, DiT, FLUX, Attention Masking, LoRA
+**Keywords**: 3D Layout Control, Occlusion Awareness, Text-to-Image Generation, DiT, FLUX, Attention Masking, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/seethrough3d_occlusion_aware_3d_control_in_text-to-image_generation/](https://en.papernotes.org/CVPR2026/image_generation/seethrough3d_occlusion_aware_3d_control_in_text-to-image_generation/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: cd2ad4866a4ea923
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constant Regret in Finite Games via Higher-Order Optimism
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.04113](https://arxiv.org/abs/2609.04113)  
 **OpenReview**: [https://openreview.net/forum?id=3LkAAAp6uA](https://openreview.net/forum?id=3LkAAAp6uA)  
 **Area**: Optimization & Theory  
-**Keywords**: learning in games, higher-order optimism, constant regret, lifted entropic regularization, OFTRL
+**Keywords**: learning in games, higher-order optimism, constant regret, lifted entropic regularization, OFTRL  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/](https://en.papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/)  
 
 ## TL;DR
 This paper introduces HOOD, an uncoupled and horizon-free full-information learning rule that pairs a geometrically discounted $(N+1)$-th order optimistic predictor with a custom lifted entropic regularizer to guarantee $\mathcal{O}(N^3\log^2 K)$ individual regret uniformly over time in any $N$-player, $K$-action finite normal-form game, yielding $\mathcal{O}(1/T)$ convergence to coarse correlated equilibria.

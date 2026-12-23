@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f83ffb10f510b734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/masrouter_learning_to_route_llms_for_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/masrouter_learning_to_route_llms_for_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # MasRouter: Learning to Route LLMs for Multi-Agent Systems
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11133](https://arxiv.org/abs/2502.11133)  
 **Code**: [https://github.com/yanweiyue/masrouter](https://github.com/yanweiyue/masrouter)  
 **Area**: LLM/NLP  
-**Keywords**: Multi-agent routing, LLM routing, Collaboration mode, Cascade controller, Cost efficiency
+**Keywords**: Multi-agent routing, LLM routing, Collaboration mode, Cascade controller, Cost efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/masrouter_learning_to_route_llms_for_multi-agent_systems/](https://en.papernotes.org/ACL2025/llm_nlp/masrouter_learning_to_route_llms_for_multi-agent_systems/)  
 
 ## TL;DR
 

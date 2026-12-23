@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: bbe619053552769d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/a_conformal_risk_control_framework_for_granular_word_assessment_and_uncertainty_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/a_conformal_risk_control_framework_for_granular_word_assessment_and_uncertainty_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Conformal Risk Control Framework for Granular Word Assessment and Uncertainty Calibration of CLIPScore Quality Estimates
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: bbe619053552769d
 - **Code**: Not provided
 - **Area**: LLM Evaluation / Image-Text Evaluation / Uncertainty Quantification
 - **Keywords**: CLIPScore, Conformal Risk Control, Foil Word Detection, Uncertainty Calibration, Image Captioning Evaluation
+- **Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/a_conformal_risk_control_framework_for_granular_word_assessment_and_uncertainty_/](https://en.papernotes.org/ACL2025/llm_evaluation/a_conformal_risk_control_framework_for_granular_word_assessment_and_uncertainty_/)
 
 ## TL;DR
 

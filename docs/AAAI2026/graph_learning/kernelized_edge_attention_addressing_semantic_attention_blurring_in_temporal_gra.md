@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13906242f73768e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/kernelized_edge_attention_addressing_semantic_attention_blurring_in_temporal_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/kernelized_edge_attention_addressing_semantic_attention_blurring_in_temporal_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kernelized Edge Attention: Addressing Semantic Attention Blurring in Temporal Graph Neural Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.00596](https://arxiv.org/abs/2602.00596)  
 **Code**: N/A  
 **Area**: Graph Learning
-**Keywords**: Temporal Graph Neural Networks, Edge Attention, Continuous-Time Kernel, Semantic Blurring, Link Prediction
+**Keywords**: Temporal Graph Neural Networks, Edge Attention, Continuous-Time Kernel, Semantic Blurring, Link Prediction  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/kernelized_edge_attention_addressing_semantic_attention_blurring_in_temporal_gra/](https://en.papernotes.org/AAAI2026/graph_learning/kernelized_edge_attention_addressing_semantic_attention_blurring_in_temporal_gra/)  
 
 ## TL;DR
 

@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 5c7ec2c73d9091ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # LumiNet: Latent Intrinsics Meets Diffusion Models for Indoor Scene Relighting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00177](https://arxiv.org/abs/2412.00177)  
 **Code**: [https://luminet-relight.github.io](https://luminet-relight.github.io)  
 **Area**: Image Generation  
-**Keywords**: relighting, latent intrinsics, diffusion model, ControlNet, StyleGAN, indoor scene, light transfer, cross-attention
+**Keywords**: relighting, latent intrinsics, diffusion model, ControlNet, StyleGAN, indoor scene, light transfer, cross-attention  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/](https://en.papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/)  
 
 ## TL;DR
 

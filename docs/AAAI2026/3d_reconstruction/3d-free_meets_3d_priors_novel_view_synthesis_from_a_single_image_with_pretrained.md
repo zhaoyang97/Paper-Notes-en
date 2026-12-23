@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: 2984dde29851802b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-Free Meets 3D Priors: Novel View Synthesis from a Single Image with Pretrained Diffusion Guidance
 
 **Conference**: AAAI 2026  
@@ -25,6 +28,7 @@ content_hash: 2984dde29851802b
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Novel View Synthesis, Single Image Generation, Stable Diffusion, CLIP, Zero123++, 3D-free, Camera Control, LoRA  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/](https://en.papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/)  
 
 ## TL;DR
 

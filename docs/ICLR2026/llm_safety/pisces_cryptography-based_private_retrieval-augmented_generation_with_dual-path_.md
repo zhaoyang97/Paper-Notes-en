@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb2da088f2695527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/pisces_cryptography-based_private_retrieval-augmented_generation_with_dual-path_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/pisces_cryptography-based_private_retrieval-augmented_generation_with_dual-path_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pisces: Cryptography-based Private Retrieval-Augmented Generation with Dual-Path Retrieval
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Re3A6vzCTC](https://openreview.net/forum?id=Re3A6vzCTC)  
 **Code**: https://github.com/liang-xiaojian/Pisces  
 **Area**: LLM Security / Privacy Protection / Cryptography  
-**Keywords**: Private RAG, Secure Multi-party Computation, Labeled PSI, Dual-path Retrieval, BM25
+**Keywords**: Private RAG, Secure Multi-party Computation, Labeled PSI, Dual-path Retrieval, BM25  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/pisces_cryptography-based_private_retrieval-augmented_generation_with_dual-path_/](https://en.papernotes.org/ICLR2026/llm_safety/pisces_cryptography-based_private_retrieval-augmented_generation_with_dual-path_/)  
 
 ## TL;DR
 Pisces is the first **cryptography-based** private RAG retrieval framework that supports dual-path "semantic + lexical" retrieval. It utilizes SimHash + oblivious filter for semantic coarse filtering and multi-instance labeled PSI to calculate all word frequencies required for BM25 in a single execution. While protecting both user queries and the knowledge base, it maintains retrieval accuracy within 1.87% of the plaintext baseline.

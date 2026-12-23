@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 985a83d85c798080
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Minima of ReLU Neural Networks Suffer from the Curse of Dimensionality: The Neural Shattering Phenomenon
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.20779](https://arxiv.org/abs/2506.20779)  
 **Code**: None  
 **Area**: Scientific Computing
-**Keywords**: stable minima, ReLU networks, curse of dimensionality, implicit bias, nonparametric estimation
+**Keywords**: stable minima, ReLU networks, curse of dimensionality, implicit bias, nonparametric estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/](https://en.papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/)  
 
 ## TL;DR
 This paper investigates the generalization properties of stable minima (flat minima) in two-layer overparameterized ReLU networks. It proves that while flatness does imply generalization, the convergence rate deteriorates exponentially with input dimension (i.e., the curse of dimensionality applies), forming an exponential separation from low-norm solutions (weight decay) that are immune to this curse. The paper further identifies the "neural shattering" phenomenon as the geometric mechanism underlying failure in high dimensions.

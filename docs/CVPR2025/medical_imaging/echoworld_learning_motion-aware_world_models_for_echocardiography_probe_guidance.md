@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a55335eeddf66e39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/echoworld_learning_motion-aware_world_models_for_echocardiography_probe_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/echoworld_learning_motion-aware_world_models_for_echocardiography_probe_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoWorld: Learning Motion-Aware World Models for Echocardiography Probe Guidance
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.13065](https://arxiv.org/abs/2504.13065)  
 **Code**: [https://github.com/LeapLabTHU/EchoWorld](https://github.com/LeapLabTHU/EchoWorld)  
 **Area**: Medical Image  
-**Keywords**: Echocardiography, probe guidance, world models, motion-aware attention, representation learning
+**Keywords**: Echocardiography, probe guidance, world models, motion-aware attention, representation learning  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/echoworld_learning_motion-aware_world_models_for_echocardiography_probe_guidance/](https://en.papernotes.org/CVPR2025/medical_imaging/echoworld_learning_motion-aware_world_models_for_echocardiography_probe_guidance/)  
 
 ## TL;DR
 

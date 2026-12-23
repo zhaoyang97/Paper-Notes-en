@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 03a649aad36efe19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CheXalign: Preference Fine-tuning in Chest X-ray Interpretation Models without Human Feedback
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 03a649aad36efe19
 **Code**: [https://github.com/StanfordMIMI/CheXalign](https://github.com/StanfordMIMI/CheXalign)  
 **Area**: Medical NLP  
 **Keywords**: Preference Alignment, Radiology Report Generation, DPO, Chest X-ray, Length Exploitation  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/](https://en.papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/)  
 
 ## TL;DR
 CheXalign proposes an automated preference data generation pipeline without radiologist feedback. It leverages reference reports from public datasets and reference-based evaluation metrics (such as GREEN and BERTScore) to construct preference pairs, and performs preference fine-tuning on chest X-ray report generation models using direct alignment algorithms like DPO, achieving SOTA CheXbert scores on MIMIC-CXR.

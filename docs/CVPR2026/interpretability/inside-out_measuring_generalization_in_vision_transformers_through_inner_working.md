@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23f00ea39722f00a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/inside-out_measuring_generalization_in_vision_transformers_through_inner_working/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/inside-out_measuring_generalization_in_vision_transformers_through_inner_working/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inside-Out: Measuring Generalization in Vision Transformers Through Inner Workings
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.08192](https://arxiv.org/abs/2604.08192)  
 **Code**: [GitHub](https://github.com/deep-real/GenCircuit)  
 **Area**: Interpretability  
-**Keywords**: Generalization Metrics, Circuit Discovery, Vision Transformer, Distribution Shift, Mechanistic Interpretability
+**Keywords**: Generalization Metrics, Circuit Discovery, Vision Transformer, Distribution Shift, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/inside-out_measuring_generalization_in_vision_transformers_through_inner_working/](https://en.papernotes.org/CVPR2026/interpretability/inside-out_measuring_generalization_in_vision_transformers_through_inner_working/)  
 
 ## TL;DR
 

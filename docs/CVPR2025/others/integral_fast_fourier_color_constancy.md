@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4b1710a0e5442375
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Integral Fast Fourier Color Constancy
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.03494](https://arxiv.org/abs/2502.03494)  
 **Code**: None  
 **Area**: Computational Photography / Color Constancy  
-**Keywords**: Automatic White Balance, Multi-Illuminant Scenes, Integral Histogram, Fast Fourier Transform, Real-Time Processing
+**Keywords**: Automatic White Balance, Multi-Illuminant Scenes, Integral Histogram, Fast Fourier Transform, Real-Time Processing  
+**Web**: [https://en.papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/](https://en.papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/)  
 
 ## TL;DR
 This paper proposes IFFCC, which extends the FFCC algorithm to multi-illuminant scenes. By using an integral UV histogram to accelerate regional histogram computation and parallelize Fourier convolution operations, it achieves accuracy comparable to pixel-level neural networks while achieving real-time multi-illuminant automatic white balance with 400x fewer parameters and 20-100x speedups.

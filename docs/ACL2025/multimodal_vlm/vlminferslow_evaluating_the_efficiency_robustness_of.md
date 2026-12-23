@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd1fbfe8aded90f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/vlminferslow_evaluating_the_efficiency_robustness_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/vlminferslow_evaluating_the_efficiency_robustness_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLMInferSlow: Evaluating the Efficiency Robustness of Large Vision-Language Models as a Service
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15755](https://arxiv.org/abs/2506.15755)  
 **Code**: [https://github.com/wangdaha1/VLMInferSlow](https://github.com/wangdaha1/VLMInferSlow)  
 **Area**: Multimodal VLM  
-**Keywords**: efficiency robustness, adversarial attack, VLM, black-box, inference slowdown
+**Keywords**: efficiency robustness, adversarial attack, VLM, black-box, inference slowdown  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/vlminferslow_evaluating_the_efficiency_robustness_of/](https://en.papernotes.org/ACL2025/multimodal_vlm/vlminferslow_evaluating_the_efficiency_robustness_of/)  
 
 ## TL;DR
 This work is the first to investigate the efficiency robustness of VLMs in black-box settings, proposing the VLMInferSlow method. By searching for adversarial image perturbations via zeroth-order optimization to force VLMs to generate longer sequences, it increases computational costs by up to 128.47%, revealing the efficiency-related security vulnerabilities of VLMs deployed under MLaaS scenarios.

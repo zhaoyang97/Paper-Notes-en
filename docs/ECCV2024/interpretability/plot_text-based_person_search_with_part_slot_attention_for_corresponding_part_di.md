@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd757bd7a1adf248
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLOT: Text-based Person Search with Part Slot Attention for Corresponding Part Discovery
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.13475](https://arxiv.org/abs/2409.13475)  
 **Code**: [https://cvlab.postech.ac.kr/research/PLOT](https://cvlab.postech.ac.kr/research/PLOT)  
 **Area**: Cross-Modal Retrieval / Person Search  
-**Keywords**: text-based person search, slot attention, part discovery, cross-modal retrieval, contrastive learning
+**Keywords**: text-based person search, slot attention, part discovery, cross-modal retrieval, contrastive learning  
+**Web**: [https://en.papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/](https://en.papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)  
 
 ## TL;DR
 This paper proposes the PLOT framework, which utilizes a Part Discovery Module based on Slot Attention to automatically discover corresponding human body parts across modalities (image-text). Combined with Text-based Dynamic Part Attention (TDPA) to dynamically adjust the importance of each part, it thoroughly outperforms state-of-the-art (SOTA) methods on three benchmarks without requiring part-level annotations.

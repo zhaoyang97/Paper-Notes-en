@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a933a369092a4bfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Infinite-ID: Identity-preserved Personalization via ID-semantics Decoupling Paradigm
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11781](https://arxiv.org/abs/2403.11781)  
 **Code**: [Project Page](https://infinite-id.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Identity-preserved Generation, Personalized Text-to-Image, Style Control, Attention Mechanism, SDXL
+**Keywords**: Identity-preserved Generation, Personalized Text-to-Image, Style Control, Attention Mechanism, SDXL  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/](https://en.papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/)  
 
 ## TL;DR
 

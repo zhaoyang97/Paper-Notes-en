@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 689c7b4cb93ee819
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/sparsed_sparse_attention_for_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/sparsed_sparse_attention_for_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseD: Sparse Attention for Diffusion Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dwbrZtYP04](https://openreview.net/forum?id=dwbrZtYP04)  
 **Code**: https://github.com/INV-WZQ/SparseD  
 **Area**: LLM Efficiency / Diffusion Language Models / Sparse Attention  
-**Keywords**: Diffusion Language Models, Sparse Attention, Inference Acceleration, Long Context, Lossless Acceleration
+**Keywords**: Diffusion Language Models, Sparse Attention, Inference Acceleration, Long Context, Lossless Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/sparsed_sparse_attention_for_diffusion_language_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/sparsed_sparse_attention_for_diffusion_language_models/)  
 
 ## TL;DR
 To address the quadratic explosion of bidirectional attention with context length and slow inference in Diffusion Language Models (DLMs), SparseD employs three strategies: using full attention in early steps, one-time pre-computation of head-specific sparse patterns reused across steps, and isolated selection for prefill/generation. It achieves up to 1.50× lossless acceleration relative to FlashAttention on 64k context and 1024 denoising steps.

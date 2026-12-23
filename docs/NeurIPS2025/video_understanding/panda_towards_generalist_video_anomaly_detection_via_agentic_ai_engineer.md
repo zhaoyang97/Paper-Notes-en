@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95be787026854715
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/) for clean math rendering, diagrams, and cross-venue search.
+
 # PANDA: Towards Generalist Video Anomaly Detection via Agentic AI Engineer
 
 **Conference**: NEURIPS2025
 **arXiv**: [2509.26386](https://arxiv.org/abs/2509.26386)  
 **Code**: [GitHub](https://github.com/showlab/PANDA)  
 **Area**: LLM Agent
-**Keywords**: video anomaly detection, agentic AI, RAG, self-reflection, chain-of-memory
+**Keywords**: video anomaly detection, agentic AI, RAG, self-reflection, chain-of-memory  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/](https://en.papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/)  
 
 ## TL;DR
 

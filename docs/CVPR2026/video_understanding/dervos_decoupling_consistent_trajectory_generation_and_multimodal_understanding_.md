@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 85edc61e7a9d7018
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/dervos_decoupling_consistent_trajectory_generation_and_multimodal_understanding_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/dervos_decoupling_consistent_trajectory_generation_and_multimodal_understanding_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeRVOS: Decoupling Consistent Trajectory Generation and Multimodal Understanding for Referring Video Object Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 85edc61e7a9d7018
 **Code**: Not publicly available  
 **Area**: Video Understanding  
 **Keywords**: Referring Video Object Segmentation, Trajectory Consistency, Multimodal Understanding, DVIS++, BEiT-3  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/dervos_decoupling_consistent_trajectory_generation_and_multimodal_understanding_/](https://en.papernotes.org/CVPR2026/video_understanding/dervos_decoupling_consistent_trajectory_generation_and_multimodal_understanding_/)  
 
 ## TL;DR
 DeRVOS decouples Referring Video Object Segmentation (RVOS) into two upstream branches: "Consistent Trajectory Generation" and "Multimodal Understanding." Using a frozen DVIS++ and a pre-trained BEiT-3, the model directly produces stable instance trajectories and aligned vision-language features. A TAIS module then converges the task into "Referring Expression $\leftrightarrow$ Instance Trajectory" matching, outperforming LVLM-based methods by 4.7% on MeViS.

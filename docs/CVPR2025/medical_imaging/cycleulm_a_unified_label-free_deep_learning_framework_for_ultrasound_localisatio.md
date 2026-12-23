@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af8d7dcc15967548
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CycleULM: A Unified Label-Free Deep Learning Framework for Ultrasound Localisation Microscopy
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.09840](https://arxiv.org/abs/2603.09840)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: ultrasound localisation microscopy, CycleGAN, domain translation, microbubble, super-resolution
+**Keywords**: ultrasound localisation microscopy, CycleGAN, domain translation, microbubble, super-resolution  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/](https://en.papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/)  
 
 ## TL;DR
 CycleULM is proposed as the first unified, label-free deep learning framework for ultrasound localization microscopy (ULM). It bridges the simulation-to-real domain gap by employing CycleGAN to learn a physics-informed bidirectional translation between contrast-enhanced ultrasound (CEUS) frames and a simplified microbubble (MB) domain. This delivers improvements in MB localization accuracy by up to 40% recall and 46% precision, while enabling real-time processing at 18.3 fps.

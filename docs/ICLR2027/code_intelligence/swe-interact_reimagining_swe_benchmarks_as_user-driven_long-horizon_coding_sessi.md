@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 56277ad6d750faa9
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-Interact: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.30573](https://arxiv.org/abs/2606.30573)  
 **Code**: [https://github.com/scaleapi/SWE-Interact](https://github.com/scaleapi/SWE-Interact)  
 **Area**: Code Intelligence  
-**Keywords**: Software Engineering Benchmark, Coding Agents, Multi-Turn Interaction, User Simulator, Long-Horizon Coding
+**Keywords**: Software Engineering Benchmark, Coding Agents, Multi-Turn Interaction, User Simulator, Long-Horizon Coding  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/](https://en.papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/)  
 
 ## TL;DR
 SWE-Interact reframes 75 frontier single-turn SWE benchmark tasks as multi-turn, user-driven coding sessions led by a persona-conditioned, workspace-grounded user simulator, revealing that top coding agents' resolve rates drop roughly in half from ~50% to ~25% under progressive requirement disclosure.

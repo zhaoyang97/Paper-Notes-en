@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: aa29288cfe9e7d20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zeroth-Order Optimization Finds Flat Minima
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: aa29288cfe9e7d20
 **Authors**: Liang Zhang (ETH Zurich / MPI-IS), Bingcong Li (ETH Zurich), Kiran Koshy Thekumparampil (Amazon), Sewoong Oh (UW), Michael Muehlebach (MPI-IS), Niao He (ETH Zurich)
 **Code**: [Liang137/FlatZero](https://github.com/Liang137/FlatZero)  
 **Area**: Reinforcement Learning
-**Keywords**: Zeroth-order optimization, implicit regularization, Hessian trace, flat minima, language model fine-tuning, sharpness-aware minimization
+**Keywords**: Zeroth-order optimization, implicit regularization, Hessian trace, flat minima, language model fine-tuning, sharpness-aware minimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/)  
 
 ## TL;DR
 

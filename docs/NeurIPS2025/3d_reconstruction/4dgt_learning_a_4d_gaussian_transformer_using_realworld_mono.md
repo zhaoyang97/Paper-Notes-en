@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cb2050b19fe8f70a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DGT: Learning a 4D Gaussian Transformer Using Real-World Monocular Videos
 
 **Conference**: NeurIPS 2025 (Spotlight)  
@@ -22,6 +25,7 @@ content_hash: cb2050b19fe8f70a
 **Code**: [https://github.com/facebookresearch/4dgt](https://github.com/facebookresearch/4dgt)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 4D Gaussian Splatting, Transformer, Dynamic Scene Reconstruction, Feed-Forward Inference, Monocular Video  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/)  
 
 ## TL;DR
 This paper proposes 4DGT — a 4D Gaussian-based Transformer model trained entirely on real-world monocular posed videos that reconstructs dynamic scenes in seconds via feed-forward inference, significantly outperforming comparable feed-forward networks while achieving accuracy on par with optimization-based methods.

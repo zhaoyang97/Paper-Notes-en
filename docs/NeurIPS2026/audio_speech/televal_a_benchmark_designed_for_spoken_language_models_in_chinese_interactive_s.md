@@ -13,12 +13,16 @@ tags:
   - "Caption Trap"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # TELEVAL: A Benchmark Designed for Spoken Language Models in Chinese Interactive Scenarios
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2507.18061](https://arxiv.org/abs/2507.18061)  
 **Area**: Audio and Speech Processing  
-**Keywords**: Spoken Language Models (SLM), Chinese Interactive Benchmark, Paralinguistic Cues, Instruction-free Interaction, Caption Trap
+**Keywords**: Spoken Language Models (SLM), Chinese Interactive Benchmark, Paralinguistic Cues, Instruction-free Interaction, Caption Trap  
+**Web**: [https://en.papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/](https://en.papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/)  
 
 ## TL;DR
 TELEVAL introduces a large-scale benchmark of over 40,000 instruction-free audio samples designed to bridge the gap between acoustic perception and conversational action in Chinese Spoken Language Models, establishing decoupled assessments for content fulfillment and interactional appropriateness while exposing the pervasive "Caption Trap."

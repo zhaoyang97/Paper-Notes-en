@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79327fe05241c5fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/rng_a_unified_transformer_for_complete_3d_modeling_from_partial_observations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/rng_a_unified_transformer_for_complete_3d_modeling_from_partial_observations/) for clean math rendering, diagrams, and cross-venue search.
+
 # RnG: A Unified Transformer for Complete 3D Modeling from Partial Observations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01194](https://arxiv.org/abs/2603.01194)  
 **Code**: [https://npucvr.github.io/RnG](https://npucvr.github.io/RnG)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D reconstruction, novel view synthesis, transformer, KV-Cache, feed-forward
+**Keywords**: 3D reconstruction, novel view synthesis, transformer, KV-Cache, feed-forward  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/rng_a_unified_transformer_for_complete_3d_modeling_from_partial_observations/](https://en.papernotes.org/CVPR2026/3d_reconstruction/rng_a_unified_transformer_for_complete_3d_modeling_from_partial_observations/)  
 
 ## TL;DR
 

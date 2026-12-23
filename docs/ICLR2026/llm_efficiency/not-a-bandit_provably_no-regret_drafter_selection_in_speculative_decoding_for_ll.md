@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 65afd130ff49bf7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs
 
 **Conference**: ICLR 2026  
 **Code**: Yes (Code available here)  
 **Area**: LLM Efficiency / Speculative Decoding / Online Learning  
-**Keywords**: Speculative Decoding, Drafter Selection, Full-information Online Learning, No-regret Algorithm, Acceptance Length
+**Keywords**: Speculative Decoding, Drafter Selection, Full-information Online Learning, No-regret Algorithm, Acceptance Length  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/](https://en.papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/)  
 
 ## TL;DR
 Addressing the problem of "how to dynamically select the optimal drafter from multiple domain experts for each query," this paper points out that **exploration is redundant** in speculative decoding. A single trajectory verified by the target can counterfactually evaluate all drafters. Thus, the original multi-armed bandit problem is transformed into a full-information online learning problem. The proposed HedgeSpec achieves no-regret across $N$ drafters, accelerating EAGLE-3 by up to 83.7% and improving MAT by up to 49% compared to bandit baselines.

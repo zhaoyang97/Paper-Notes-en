@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff3ffd16cee64f7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Visual Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ff3ffd16cee64f7f
 **Code**: To be open-sourced (Paper promises release of code and weights)  
 **Area**: Multimodal Visual Reasoning / MLLM  
 **Keywords**: Latent Space Reasoning, Visual Semantic Reconstruction, MLLM, GRPO, Fine-grained Visual Understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/)  
 
 ## TL;DR
 LVR enables Multimodal Large Language Models (MLLMs) to move beyond "thinking" solely in text space. Instead, it uses the LLM's last hidden states to autoregressively reconstruct question-related visual semantics directly in the visual embedding space ("think before speaking"). Combined with a modified GRPO reinforcement learning, this approach significantly outperforms the "Think about/with Images" paradigms on perception-intensive VQA tasks.

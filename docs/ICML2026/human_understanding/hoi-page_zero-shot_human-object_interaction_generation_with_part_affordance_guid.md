@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f3a4cef7bf2ec53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOI-PAGE: Zero-Shot Human-Object Interaction Generation with Part Affordance Guidance
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.07209](https://arxiv.org/abs/2506.07209)  
 **Code**: https://craigleili.github.io/projects/hoipage (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: 4D HOI, Part-level affordance, Affordance graph, Video diffusion distillation, Zero-shot generation
+**Keywords**: 4D HOI, Part-level affordance, Affordance graph, Video diffusion distillation, Zero-shot generation  
+**Web**: [https://en.papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/](https://en.papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/)  
 
 ## TL;DR
 HOI-PAGE enables an LLM to first "reason" precisely which body part should contact which object component, encoding this reasoning into a "Part Affordance Graph" (PAG). This PAG then drives 3D part segmentation, video diffusion, and optimization, generating 4D human-object interaction sequences for complex scenarios like "multiple people/single object" or "single person/multiple objects" without any 4D training data.

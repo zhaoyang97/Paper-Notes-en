@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 3f4916d7f81af64b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangMap: A Human-Verified Benchmark for Hierarchical Open-Vocabulary Goal Navigation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.02220](https://arxiv.org/abs/2602.02220)  
 **Code**: [https://github.com/bo-miao/LangMap](https://github.com/bo-miao/LangMap)  
 **Area**: Robotics  
-**Keywords**: language goal navigation, hierarchical goal navigation, embodied benchmark, contrastive annotation, bounded diverse memory
+**Keywords**: language goal navigation, hierarchical goal navigation, embodied benchmark, contrastive annotation, bounded diverse memory  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/](https://en.papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/)  
 
 ## TL;DR
 Introduces HieraNav and LangMap, an open-vocabulary embodied navigation benchmark with human-verified annotations across four hierarchical levels (scene, room, region, instance), together with PlaNaVid, a decoupled RGB-only baseline that outperforms heavy 3D-map methods without requiring depth, point clouds, or masks.

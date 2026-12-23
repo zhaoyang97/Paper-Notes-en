@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e25021918f1883fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Class-Conditional Distribution Balancing for Debiased Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e25021918f1883fc
 **Code**: https://github.com/MiaoyunZhao/FG_CCDB  
 **Area**: Safety  
 **Keywords**: Spurious Correlation, Debiased Learning, Worst-group Robustness, Class-conditional Distribution Balancing, Sample Reweighting  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/](https://en.papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/)  
 
 ## TL;DR
 This paper decomposes group-robust learning without bias annotations into "overfitting a model to identify bias patterns followed by fine-grained class-conditional distribution matching via a confusion matrix." It proposes MST and FG-CCDB, which approach or exceed the performance of methods relying on manual group annotations in binary, multi-shortcut, and extreme multi-class scenarios.

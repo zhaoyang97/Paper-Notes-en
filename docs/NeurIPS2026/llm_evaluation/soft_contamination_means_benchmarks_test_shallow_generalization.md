@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260212413a9f07bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Contamination Means Benchmarks Test Shallow Generalization
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260212413a9f07bc
 **OpenReview**: [https://openreview.net/forum?id=UBmysDOEQQ](https://openreview.net/forum?id=UBmysDOEQQ)  
 **Code**: [https://github.com/AriSpiesberger/Soft-Contamination-Prevelance](https://github.com/AriSpiesberger/Soft-Contamination-Prevelance)  
 **Area**: LLM Evaluation  
-**Keywords**: data contamination, soft contamination, semantic duplicates, shallow generalization, LLM evaluation
+**Keywords**: data contamination, soft contamination, semantic duplicates, shallow generalization, LLM evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization/)  
 
 ## TL;DR
 This paper demonstrates that conventional string-matching decontamination fails to filter semantic duplicates ("soft contamination") across massive training corpora, and proves via controlled finetuning on Olmo3 that ecologically valid amounts of soft contamination induce substantial in-benchmark shallow generalization that fails to transfer to independent same-domain benchmarks.

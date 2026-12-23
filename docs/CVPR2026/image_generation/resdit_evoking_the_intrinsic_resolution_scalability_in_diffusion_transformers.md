@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99deefc9c1e5ce6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/resdit_evoking_the_intrinsic_resolution_scalability_in_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/resdit_evoking_the_intrinsic_resolution_scalability_in_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResDiT: Evoking the Intrinsic Resolution Scalability in Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_ResDiT_Evoking_the_Intrinsic_Resolution_Scalability_in_Diffusion_Transformers_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Training-Free High-Resolution Generation, Diffusion Transformer, Positional Encoding, Local Attention, Frequency-Domain Fusion
+**Keywords**: Training-Free High-Resolution Generation, Diffusion Transformer, Positional Encoding, Local Attention, Frequency-Domain Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/resdit_evoking_the_intrinsic_resolution_scalability_in_diffusion_transformers/](https://en.papernotes.org/CVPR2026/image_generation/resdit_evoking_the_intrinsic_resolution_scalability_in_diffusion_transformers/)  
 
 ## TL;DR
 Through mechanistic analysis, ResDiT discovers that in DiT high-resolution inference, "positional encodings determine spatial layout, while attention receptive fields determine details." Based on this, the original attention is decoupled into a global branch with scaled positional encodings and a patch-level local branch, which are then fused in the frequency domain. It enables training-free, direct generation of 3K–4K high-fidelity images with FLUX/SD3 without relying on low-resolution image guidance.

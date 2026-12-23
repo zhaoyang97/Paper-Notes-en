@@ -12,12 +12,16 @@ tags:
 content_hash: 258bbe2e8ac2e26b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/vista_auditing_semantic_divergence_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/vista_auditing_semantic_divergence_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISTA: Auditing Semantic Divergence in Vision-Language Models
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2607.02995](https://arxiv.org/abs/2607.02995)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-language models, semantic divergence auditing, semantic entropy, selective refusal
+**Keywords**: Vision-language models, semantic divergence auditing, semantic entropy, selective refusal  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/vista_auditing_semantic_divergence_in_vision-language_models/](https://en.papernotes.org/AAAI2027/multimodal_vlm/vista_auditing_semantic_divergence_in_vision-language_models/)  
 
 ## TL;DR
 

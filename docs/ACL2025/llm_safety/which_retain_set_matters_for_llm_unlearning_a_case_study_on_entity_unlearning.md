@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6bf0996c9b994bd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which Retain Set Matters for LLM Unlearning? A Case Study on Entity Unlearning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11441](https://arxiv.org/abs/2502.11441)  
 **Code**: Unreleased  
 **Area**: LLM Safety  
-**Keywords**: machine unlearning, retain set, entity unlearning, syntactic similarity, neighbor set, regularization
+**Keywords**: machine unlearning, retain set, entity unlearning, syntactic similarity, neighbor set, regularization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/](https://en.papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/)  
 
 ## TL;DR
 

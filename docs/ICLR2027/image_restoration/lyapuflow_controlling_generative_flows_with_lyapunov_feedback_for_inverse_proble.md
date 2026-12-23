@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 3fc87ff41b4d556b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/) for clean math rendering, diagrams, and cross-venue search.
+
 # LyapuFlow: Controlling Generative Flows with Lyapunov Feedback for Inverse Problems
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04326](https://arxiv.org/abs/2610.04326)  
 **OpenReview**: [https://openreview.net/forum?id=og3q6q0PxP](https://openreview.net/forum?id=og3q6q0PxP)  
 **Area**: Image Restoration  
-**Keywords**: flow matching, inverse problems, Lyapunov feedback control, test-time constrained generation, physics-constrained generation
+**Keywords**: flow matching, inverse problems, Lyapunov feedback control, test-time constrained generation, physics-constrained generation  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/](https://en.papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/)  
 
 ## TL;DR
 This paper proposes LyapuFlow, a training-free test-time feedback controller for pretrained generative flows that evaluates constraint energy on predicted terminal samples and applies a closed-form minimum-norm correction bounded by a flow-relative trust region, outperforming prior guidance and projection methods on both PDE physics-constrained generation and latent-space image inverse problems.

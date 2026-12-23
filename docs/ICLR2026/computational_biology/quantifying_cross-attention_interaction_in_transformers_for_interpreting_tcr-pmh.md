@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fa1400942baaf948
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Cross-Attention Interaction in Transformers for Interpreting TCR-pMHC Binding
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: fa1400942baaf948
 **Project Page**: [https://qcai.jiarui.li/](https://qcai.jiarui.li/)  
 **Code**: TBD  
 **Area**: Computational Biology / Explainable AI / Transformer  
-**Keywords**: TCR-pMHC binding, Cross-attention, Post-hoc interpretability, Encoder-decoder, Immunology
+**Keywords**: TCR-pMHC binding, Cross-attention, Post-hoc interpretability, Encoder-decoder, Immunology  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/](https://en.papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/)  
 
 ## TL;DR
 Aiming at the blind spot where existing interpretability methods only handle self-attention in the "encoder-decoder" architectures commonly used in TCR-pMHC binding prediction models, this paper proposes QCAI. It decomposes asymmetric cross-attention matrices in the decoder into importance scores for both query and key residues and constructs a TCR-XAI benchmark with structural ground truth, achieving SOTA in both interpretability and prediction consistency.

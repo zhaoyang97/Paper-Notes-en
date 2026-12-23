@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 02fb1313fdb1e7a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/towards_in-the-wild_3d_plane_reconstruction_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/towards_in-the-wild_3d_plane_reconstruction_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards In-the-Wild 3D Plane Reconstruction from a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.02493](https://arxiv.org/abs/2506.02493)  
 **Code**: [https://github.com/jcliu0428/ZeroPlane](https://github.com/jcliu0428/ZeroPlane)  
 **Area**: LLM Evaluation  
-**Keywords**: Plane Reconstruction, Zero-shot Generalization, Single-image 3D Reconstruction, Cross-domain Learning, Transformer
+**Keywords**: Plane Reconstruction, Zero-shot Generalization, Single-image 3D Reconstruction, Cross-domain Learning, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/others/towards_in-the-wild_3d_plane_reconstruction_from_a_single_image/](https://en.papernotes.org/CVPR2025/others/towards_in-the-wild_3d_plane_reconstruction_from_a_single_image/)  
 
 ## TL;DR
 

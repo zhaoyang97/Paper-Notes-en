@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 20fd01a7a0415a99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event Structural Valley: A Unified Theoretical and Practical Framework for Event Camera Autofocus
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 20fd01a7a0415a99
 **Code**: Not disclosed  
 **Area**: Others  
 **Keywords**: Event Camera, Autofocus, Bimodal-Valley Structure, Event Rate Curve, Neuromorphic Vision  
+**Web**: [https://en.papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/](https://en.papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/)  
 
 ## TL;DR
 Starting from the physical mechanism of event generation, the paper refutes the traditional assumption that "event rate is highest at the sharpest focus." It proves that the true focus corresponds to a **valley (local minimum) between two peaks** on the event rate curve. Based on this, the ESVA framework is proposed, which requires no image reconstruction or supervision, reducing autofocus error to SOTA on multiple synthetic and real datasets.

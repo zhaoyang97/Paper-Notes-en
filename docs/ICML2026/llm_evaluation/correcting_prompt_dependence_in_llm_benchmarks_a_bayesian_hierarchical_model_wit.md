@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3578af12fc30b82c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correcting Prompt Dependence in LLM Benchmarks: A Bayesian Hierarchical Model with Embedding-Space Clustering
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 3578af12fc30b82c
 **Code**: TBD  
 **Area**: LLM Evaluation / Bayesian Statistics  
 **Keywords**: LLM Benchmarks, Prompt Dependence, Bayesian Hierarchical Model, Embedding Clustering, Effective Sample Size  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/](https://en.papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/)  
 
 ## TL;DR
 The authors argue that mainstream LLM benchmark metrics rely on two frequently violated assumptions: a sufficient number of evaluations (permitting the Central Limit Theorem) and independence between prompts. They propose BHM-ESC, a Bayesian Hierarchical Model with "Embedding-Space Clustering": it groups semantically similar prompts into clusters sharing a success probability, and infers the number of clusters as an unknown variable. This provides more reliable performance estimates that correct for prompt dependence under small sample sizes, reducing Mean Absolute Error (MAE) by 4–73% and increasing Expected Log Posterior Density (ELPD) by 40–450 on adversarial robustness benchmarks.

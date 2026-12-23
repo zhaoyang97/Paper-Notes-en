@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1f886f2d01603f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Through the Noise: Improving Infrared Small Target Detection and Segmentation from Noise Suppression Perspective
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Seeing_Through_the_Noise_Improving_Infrared_Small_Target_Detection_and_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Object Detection / Infrared Small Target  
-**Keywords**: Infrared Small Target, Noise Suppression, Frequency Domain Analysis, Feature Pyramid, False Alarm Suppression
+**Keywords**: Infrared Small Target, Noise Suppression, Frequency Domain Analysis, Feature Pyramid, False Alarm Suppression  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/](https://en.papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/)  
 
 ## TL;DR
 Addressing the issue where enhancing high-frequency features simultaneously increases false alarm rates in infrared small target detection, this paper proposes a noise-suppression feature pyramid network (NS-FPN) from a frequency-domain perspective. By replacing the 1×1 convolutions and upsampling in the FPN with a Low-frequency-guided Feature Purification (LFP) module and a Spiral-aware Feature Sampling (SFS) module, it significantly reduces false alarms and improves localization accuracy with almost no added computational cost.

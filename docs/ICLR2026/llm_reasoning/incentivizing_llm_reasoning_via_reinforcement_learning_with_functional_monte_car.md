@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a423edf0716630b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentivizing LLM Reasoning via Reinforcement Learning with Functional Monte Carlo Tree Search
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a423edf0716630b8
 **Code**: [https://github.com/sastpg/RFTT](https://github.com/sastpg/RFTT)  
 **Area**: LLM Reasoning / Reinforcement Fine-tuning  
 **Keywords**: functional tokens, Monte Carlo Tree Search, reinforcement learning, self-improvement, learn-to-reason  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/](https://en.papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/)  
 
 ## TL;DR
 RFTT embeds a set of learnable "functional tokens" such as `<analyze>`, `<verify>`, and `<refine>` directly into the model's vocabulary. It first generates annotated SFT data using functional prompt-guided MCTS for warmup, and subsequently enables the model to directly sample functional tokens for tree search exploration during the RL stage. This allows 7B/8B small models to acquire human-like multi-step reasoning without any prompting.

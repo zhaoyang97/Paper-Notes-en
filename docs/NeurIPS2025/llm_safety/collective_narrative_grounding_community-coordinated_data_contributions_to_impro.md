@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1d209bd56147f354
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/collective_narrative_grounding_community-coordinated_data_contributions_to_impro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/collective_narrative_grounding_community-coordinated_data_contributions_to_impro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collective Narrative Grounding: Community-Coordinated Data Contributions to Improve Local AI Systems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.04201](https://arxiv.org/abs/2601.04201)  
 **Code**: None  
 **Area**: AI Safety
-**Keywords**: local knowledge, LLM grounding, participatory design, narrative unit, community governance, RAG
+**Keywords**: local knowledge, LLM grounding, participatory design, narrative unit, community governance, RAG  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/collective_narrative_grounding_community-coordinated_data_contributions_to_impro/](https://en.papernotes.org/NeurIPS2025/llm_safety/collective_narrative_grounding_community-coordinated_data_contributions_to_impro/)  
 
 ## TL;DR
 

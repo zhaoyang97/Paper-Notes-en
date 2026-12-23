@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab2592a8992bb661
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Textual-Visual Logic Challenge: Understanding and Reasoning in Text-to-Image Generation
 
 **Conference**: ECCV 2024  
 **Paper Link**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/796_ECCV_2024_paper.php)  
 **Code**: [GitHub](https://github.com/IntelLabs/Textual-Visual-Logic-Challenge)  
 **Area**: Image Generation / Multimodal Reasoning / Text-to-Image  
-**Keywords**: Text-to-Image Generation, Logical Reasoning, Relation Understanding, Multimodal Fusion, Benchmark Dataset
+**Keywords**: Text-to-Image Generation, Logical Reasoning, Relation Understanding, Multimodal Fusion, Benchmark Dataset  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/](https://en.papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 7223930ba3105610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/meta_dynamic_graph_for_traffic_flow_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/meta_dynamic_graph_for_traffic_flow_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta Dynamic Graph for Traffic Flow Prediction
 
 **Conference**: AAAI 2026
@@ -24,7 +27,8 @@ content_hash: 7223930ba3105610
 **Code**: [zouyiqing-221/MetaDG](https://github.com/zouyiqing-221/MetaDG)  
 **Authors**: Yiqing Zou, Hanning Yuan, Qianyu Yang, Ziqiang Yuan, Shuliang Wang, Sijie Ruan (Beijing Institute of Technology)
 **Area**: Autonomous Driving
-**Keywords**: Traffic Flow Prediction, Spatio-Temporal Graph, Dynamic Graph, Meta-Learning, GCN, GRU, Spatio-Temporal Heterogeneity
+**Keywords**: Traffic Flow Prediction, Spatio-Temporal Graph, Dynamic Graph, Meta-Learning, GCN, GRU, Spatio-Temporal Heterogeneity  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/meta_dynamic_graph_for_traffic_flow_prediction/](https://en.papernotes.org/AAAI2026/autonomous_driving/meta_dynamic_graph_for_traffic_flow_prediction/)  
 
 ## TL;DR
 

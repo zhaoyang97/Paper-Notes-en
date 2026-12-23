@@ -14,13 +14,17 @@ content_hash: 65668e36048f125e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORTEX: Learning to Share and Specialize in Dense Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34449](https://arxiv.org/abs/2609.34449)  
 **OpenReview**: [https://openreview.net/forum?id=eNPLqnZHfT](https://openreview.net/forum?id=eNPLqnZHfT)  
 **Area**: LLM Pretraining  
-**Keywords**: dense language models, internal modularization, domain-conditioned gradients, parameter sharing and specialization, interpretability metrics
+**Keywords**: dense language models, internal modularization, domain-conditioned gradients, parameter sharing and specialization, interpretability metrics  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/](https://en.papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/)  
 
 ## TL;DR
 Without modifying the dense Transformer architecture, CORTEX partitions trainable weight matrices into parameter groups and jointly learns soft shared and domain-specialized module assignments from cross-domain gradient alignment and magnitude, achieving the largest average perplexity reduction and identifiable internal modules across 160M, Qwen3-8B, and Qwen3-32B backbones.

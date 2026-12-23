@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9126024422428168
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUSE-VL: Modeling Unified VLM through Semantic Discrete Encoding
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.17762](https://arxiv.org/abs/2411.17762)  
 **Code**: None  
 **Area**: Multimodal VLM / Unified Understanding and Generation
-**Keywords**: unified VLM, visual tokenizer, semantic discrete encoding, autoregressive, image generation
+**Keywords**: unified VLM, visual tokenizer, semantic discrete encoding, autoregressive, image generation  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/](https://en.papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/)  
 
 ## TL;DR
 This paper proposes a Semantic Discrete Encoding (SDE) visual tokenizer that augments VQGAN with SigLIP semantic feature constraints, enabling discrete visual tokens to align semantically with language tokens. Built upon SDE, a unified autoregressive VLM (MUSE-VL) is constructed that, using only 24M training samples, outperforms Emu3 by 4.8% on understanding benchmarks, surpasses the specialist model LLaVA-NeXT 34B by 3.7%, and simultaneously supports image generation.

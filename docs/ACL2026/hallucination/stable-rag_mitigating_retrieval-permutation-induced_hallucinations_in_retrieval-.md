@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74e3cd4769c32ab7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/stable-rag_mitigating_retrieval-permutation-induced_hallucinations_in_retrieval-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/stable-rag_mitigating_retrieval-permutation-induced_hallucinations_in_retrieval-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.02993](https://arxiv.org/abs/2601.02993)  
 **Code**: [GitHub](https://github.com/zqc1023/Stable-RAG)  
 **Area**: Hallucination Detection  
-**Keywords**: Retrieval-Augmented Generation, Permutation Sensitivity, Hallucination, Hidden State Clustering, Preference Alignment
+**Keywords**: Retrieval-Augmented Generation, Permutation Sensitivity, Hallucination, Hidden State Clustering, Preference Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/stable-rag_mitigating_retrieval-permutation-induced_hallucinations_in_retrieval-/](https://en.papernotes.org/ACL2026/hallucination/stable-rag_mitigating_retrieval-permutation-induced_hallucinations_in_retrieval-/)  
 
 ## TL;DR
 

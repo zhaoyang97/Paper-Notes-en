@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 000d400f355110e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal-Tune: Mining Causal Factors from Vision Foundation Models for Domain Generalized Semantic Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.16567](https://arxiv.org/abs/2512.16567)  
 **Code**: [https://github.com/zhangyin1996/Causal-Tune](https://github.com/zhangyin1996/Causal-Tune)  
 **Area**: Semantic Segmentation / Domain Generalization
-**Keywords**: Causal Analysis, VFM Fine-tuning, Frequency Domain Decomposition, Band-pass Filtering, Domain Generalized Segmentation
+**Keywords**: Causal Analysis, VFM Fine-tuning, Frequency Domain Decomposition, Band-pass Filtering, Domain Generalized Segmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/](https://en.papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/)  
 
 ## TL;DR
 This paper proposes Causal-Tune, a causality-driven VFM fine-tuning strategy that decomposes VFM features into causal (domain-invariant) and non-causal (domain-specific) components via DCT frequency-domain transformation and Gaussian band-pass filtering. Learnable tokens are applied exclusively to the causal components for refinement, effectively suppressing VFM artifacts and improving generalization in domain generalized semantic segmentation.

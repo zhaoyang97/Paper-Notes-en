@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ee5b34a20ce08e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # G2SF: Geometry-Guided Score Fusion for Multimodal Industrial Anomaly Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.10091](https://arxiv.org/abs/2503.10091)  
 **Code**: [GitHub](https://github.com/ctaoaa/G2SF)  
 **Area**: Self-Supervised Learning  
-**Keywords**: multimodal anomaly detection, metric learning, anisotropic distance, industrial inspection, point cloud–RGB fusion
+**Keywords**: multimodal anomaly detection, metric learning, anisotropic distance, industrial inspection, point cloud–RGB fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/](https://en.papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 96c57e80d28bf7de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Minimum Variance Path Principle for Accurate and Stable Score-Based Density Ratio Estimation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vf16PZJWD1](https://openreview.net/forum?id=vf16PZJWD1)  
 **Code**: TBD (the paper claims "code for MVP" is open-sourced)  
 **Area**: Learning Theory / Probabilistic Methods / Density Ratio Estimation  
-**Keywords**: Density Ratio Estimation, Score Matching, Path Variance, Learnable Interpolation Path, Kumaraswamy Mixture Model
+**Keywords**: Density Ratio Estimation, Score Matching, Path Variance, Learnable Interpolation Path, Kumaraswamy Mixture Model  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/](https://en.papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/)  
 
 ## TL;DR
 This paper identifies the root of the "theoretical path-invariance vs. practical path-sensitivity" paradox in score-based density ratio estimation as a neglected term—the **path variance** of the score function. The authors propose the Minimum Variance Path (MVP) principle to explicitly incorporate this term into the objective and use the Kumaraswamy Mixture Model to parametrize the path as a learnable function, achieving more accurate and stable density ratio estimation across multiple challenging benchmarks.

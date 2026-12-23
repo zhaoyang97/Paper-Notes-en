@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f1dd9ea48163247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/visual_modality_prompt_for_adapting_vision-language_object_detectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/visual_modality_prompt_for_adapting_vision-language_object_detectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Modality Prompt for Adapting Vision-Language Object Detectors
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.00622](https://arxiv.org/abs/2412.00622)  
 **Code**: [GitHub](https://github.com/heitorrapela/ModPrompt)  
 **Area**: Object Detection
-**Keywords**: Visual Prompt, Modality Adaptation, Vision-Language Detectors, Zero-Shot Detection, Cross-Modal Transfer
+**Keywords**: Visual Prompt, Modality Adaptation, Vision-Language Detectors, Zero-Shot Detection, Cross-Modal Transfer  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/visual_modality_prompt_for_adapting_vision-language_object_detectors/](https://en.papernotes.org/ICCV2025/object_detection/visual_modality_prompt_for_adapting_vision-language_object_detectors/)  
 
 ## TL;DR
 

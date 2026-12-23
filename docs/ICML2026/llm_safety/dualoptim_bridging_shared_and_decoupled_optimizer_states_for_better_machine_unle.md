@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cae5e7329cad51b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualOptim+: Bridging Shared and Decoupled Optimizer States for Better Machine Unlearning in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.21539](https://arxiv.org/abs/2605.21539)  
 **Code**: https://github.com/CityU-MLO/DualOptimPlus  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Optimizer States, Gradient Conflicts, 8-bit Quantization, AdamW
+**Keywords**: Machine Unlearning, Optimizer States, Gradient Conflicts, 8-bit Quantization, AdamW  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/](https://en.papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/)  
 
 ## TL;DR
 DualOptim+ decomposes Adam optimizer states into a "shared base state + decoupled delta states," allowing LLM machine unlearning to adaptively transition between shared and decoupled optimizers as forget/retain gradients fluctuate between conflict and synergy. Theoretically, it reduces to Alternate optimization (under positive correlation) and DualOptim (under negative correlation), while an 8-bit quantized variant reduces extra memory overhead back to baseline levels.

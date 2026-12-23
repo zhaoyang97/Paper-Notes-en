@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 77f4c965d644dca6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Serial Scaling Hypothesis
 
 **Conference**: ICLR 2026  
@@ -24,7 +27,8 @@ content_hash: 77f4c965d644dca6
 **Project Page**: [serial-scaling-hypothesis.github.io](https://serial-scaling-hypothesis.github.io)  
 **Code**: None (Position and theoretical paper, containing only new theorems and proofs)  
 **Area**: Learning Theory / Computational Complexity  
-**Keywords**: Serial Computation, Parallel Computation, Complexity Theory, Diffusion Models, Reinforcement Learning, Scaling
+**Keywords**: Serial Computation, Parallel Computation, Complexity Theory, Diffusion Models, Reinforcement Learning, Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/](https://en.papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/)  
 
 ## TL;DR
 This is a position + theoretical paper: the authors use computational complexity (the TC circuit class) to categorize machine learning problems into "efficiently parallelizable" and "inherently serial." They argue that key tasks such as reasoning, decision-making, and physical simulation belong to the latter. They prove for the first time that even if a diffusion model samples for thousands of steps, its computational depth remains constant, rendering it unable to solve inherently serial problems. Therefore, merely stacking parallel compute (wider networks, more GPUs) is destined to plateau; progress must rely on scaling **serial** computation.

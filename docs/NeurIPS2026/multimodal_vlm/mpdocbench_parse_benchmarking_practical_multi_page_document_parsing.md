@@ -13,7 +13,12 @@ date: 2026-10-30
 content_hash: 84e3640c19c461c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPDocBench-Parse: Benchmarking Practical Multi-Page Document Parsing
+
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/)  
 
 > English edition: standardized with glossary and reviewed for quality.
 

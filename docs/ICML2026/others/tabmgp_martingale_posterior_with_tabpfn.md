@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: abf0872ac0befa76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/tabmgp_martingale_posterior_with_tabpfn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/tabmgp_martingale_posterior_with_tabpfn/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabMGP: Martingale Posterior with TabPFN
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.25154](https://arxiv.org/abs/2510.25154)  
 **Code**: Not yet public  
 **Area**: Self-supervised / Tabular Foundation Models / Bayesian Uncertainty  
-**Keywords**: Martingale Posterior, TabPFN, Tabular Foundation Models, Generalized Bayes, Credible Sets
+**Keywords**: Martingale Posterior, TabPFN, Tabular Foundation Models, Generalized Bayes, Credible Sets  
+**Web**: [https://en.papernotes.org/ICML2026/others/tabmgp_martingale_posterior_with_tabpfn/](https://en.papernotes.org/ICML2026/others/tabmgp_martingale_posterior_with_tabpfn/)  
 
 ## TL;DR
 This paper treats TabPFN, a pre-trained tabular Transformer, directly as a prediction rule for Martingale Posteriors (MGP). Through in-context forward rolling sampling, it obtains credible sets for parameters $\theta$ under arbitrary loss functions. This approach avoids manual design of priors/likelihoods and hyperparameter tuning, outperforming manual MGP and classical Bayes in both coverage and credible set area across 30 real/synthetic scenarios.

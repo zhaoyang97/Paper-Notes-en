@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cc49567725b3f825
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\partial^\infty$-Grid: A Neural Differential Equation Solver with Differentiable Feature Grids
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cc49567725b3f825
 **Code/Project Page**: [https://4dqv.mpi-inf.mpg.de/DInf-Grid/](https://4dqv.mpi-inf.mpg.de/DInf-Grid/)  
 **Area**: Physics-Informed Machine Learning / Neural Fields / PDE Solving  
 **Keywords**: Neural Differential Equation Solver, Feature Grid, Radial Basis Function Interpolation, High-Order Differentiability, Multi-Resolution Grid, PINN  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/](https://en.papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/)  
 
 ## TL;DR
 By replacing the common linear interpolation in feature grids with infinitely differentiable Radial Basis Function (RBF) interpolation, fast grid representations—originally designed for "signal fitting"—can stably compute high-order derivatives for the first time. This reduces the training time for solving differential equations such as Poisson, Helmholtz, and Kirchhoff-Love from hours to seconds or minutes (5–20× acceleration) with accuracy comparable to Siren.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24daf2167da99c11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D Gaussian Splatting SLAM
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16710](https://arxiv.org/abs/2503.16710)  
 **Code**: [https://github.com/yanyan-li/4DGS-SLAM](https://github.com/yanyan-li/4DGS-SLAM)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 4D Gaussian, Dynamic Scene SLAM, Optical Flow Rendering, Sparse Control Points, RGB-D
+**Keywords**: 4D Gaussian, Dynamic Scene SLAM, Optical Flow Rendering, Sparse Control Points, RGB-D  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/](https://en.papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/)  
 
 ## TL;DR
 This paper presents the first complete 4D Gaussian Splatting SLAM system capable of simultaneously performing camera pose tracking and 4D Gaussian radiance field reconstruction in dynamic scenes. Gaussian primitives are partitioned into static and dynamic sets; dynamic object motion is modeled via sparse control points and an MLP; and a novel 2D optical flow map rendering algorithm is introduced to supervise dynamic Gaussian motion learning.

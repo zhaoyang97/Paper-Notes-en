@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbdb60440d40bdac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_360_evaluating_the_width-centric_reasoning_capability_of_mllms_beyond_dept/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_360_evaluating_the_width-centric_reasoning_capability_of_mllms_beyond_dept/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think360: Evaluating the Width-centric Reasoning Capability of MLLMs Beyond Depth
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22689](https://arxiv.org/abs/2603.22689)  
 **Code**: [Think360](https://github.com/Think360-Benchmark/Think360)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Reasoning, Reasoning Width, Tree-of-Thought Evaluation, Benchmark, Large Language Models
+**Keywords**: Multimodal Reasoning, Reasoning Width, Tree-of-Thought Evaluation, Benchmark, Large Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/think_360_evaluating_the_width-centric_reasoning_capability_of_mllms_beyond_dept/](https://en.papernotes.org/CVPR2026/vlm_reasoning/think_360_evaluating_the_width-centric_reasoning_capability_of_mllms_beyond_dept/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe55182ee714d6c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/global_minimizers_of_sigmoid_contrastive_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/global_minimizers_of_sigmoid_contrastive_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Minimizers of Sigmoid Contrastive Loss
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18552](https://arxiv.org/abs/2509.18552)  
 **Code**: [RepresentationLearningTheory/SigLIP](https://github.com/RepresentationLearningTheory/SigLIP)  
 **Area**: LLM Pretraining
-**Keywords**: Contrastive Learning, Sigmoid Loss, SigLIP, Representation Synchronization, Modality Gap
+**Keywords**: Contrastive Learning, Sigmoid Loss, SigLIP, Representation Synchronization, Modality Gap  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/global_minimizers_of_sigmoid_contrastive_loss/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/global_minimizers_of_sigmoid_contrastive_loss/)  
 
 ## TL;DR
 This work provides the first rigorous characterization of the global minimizer geometry of the Sigmoid contrastive loss (SigLIP) with trainable temperature and bias in the practically relevant regime $N \gg d$. It introduces a novel combinatorial object called the $(m, b_\text{rel})$-Constellation, and uses it to explain retrieval success, the modality gap phenomenon, and to propose an explicit relative bias parameterization that improves training dynamics.

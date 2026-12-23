@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51dc3c6ec65e3ab3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.04326](https://arxiv.org/abs/2602.04326)  
 **Code**: Available (Anonymous Supplementary Material)  
 **Area**: LLM/NLP  
-**Keywords**: Uncertainty-Aware Planning, LLM Multi-Agent Collaboration, Decision Tree, Partially Observable Environments, Communication Optimization
+**Keywords**: Uncertainty-Aware Planning, LLM Multi-Agent Collaboration, Decision Tree, Partially Observable Environments, Communication Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/](https://en.papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18d013675a0136b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/mind_the_gap_bridging_thought_leap_for_improved_chain-of-thought_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/mind_the_gap_bridging_thought_leap_for_improved_chain-of-thought_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: Bridging Thought Leap for Improved Chain-of-Thought Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.14684](https://arxiv.org/abs/2505.14684)  
 **Code**: [Project Page](https://zju-real.github.io/CoT-Bridge)  
 **Area**: LLM Reasoning
-**Keywords**: Chain-of-Thought, Thought Leap, Reasoning Completeness, Data Augmentation, Mathematical Reasoning
+**Keywords**: Chain-of-Thought, Thought Leap, Reasoning Completeness, Data Augmentation, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/mind_the_gap_bridging_thought_leap_for_improved_chain-of-thought_tuning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/mind_the_gap_bridging_thought_leap_for_improved_chain-of-thought_tuning/)  
 
 ## TL;DR
 This paper provides the first systematic formalization of the "Thought Leap" phenomenon in CoT reasoning chains, and proposes CoT-Bridge, a model that automatically detects and fills omitted intermediate steps. It achieves up to +5.87% improvement on NuminaMath and can serve as a plug-and-play module to enhance distillation and RL pipelines.

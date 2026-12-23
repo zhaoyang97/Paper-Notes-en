@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: e43968b491814d70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCFlow: Implicitly Learning Style and Content Disentanglement with Flow Models
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: e43968b491814d70
 - **Code**: [GitHub](https://github.com/CompVis/SCFlow)
 - **Area**: Diffusion Models · Style-Content Disentanglement
 - **Keywords**: Flow Matching, style-content disentanglement, invertible mapping, CLIP embedding space, dataset construction
+- **Web**: [https://en.papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/](https://en.papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/)
 
 ## TL;DR
 SCFlow is proposed to learn an invertible merging mapping between style and content via Flow Matching, leveraging the invertibility of the mapping to allow disentanglement to emerge naturally as an implicit property of the merging process, without requiring explicit disentanglement supervision.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3c1b327bce80a7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/horizon-gs_unified_3d_gaussian_splatting_for_large-scale_aerial-to-ground_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/horizon-gs_unified_3d_gaussian_splatting_for_large-scale_aerial-to-ground_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01745](https://arxiv.org/abs/2412.01745)  
 **Code**: [https://city-super.github.io/horizon-gs/](https://city-super.github.io/horizon-gs/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Unified Aerial-to-Ground Reconstruction, Coarse-to-Fine Training, Multi-Scale LOD, Large-Scale Scene Rendering
+**Keywords**: 3D Gaussian Splatting, Unified Aerial-to-Ground Reconstruction, Coarse-to-Fine Training, Multi-Scale LOD, Large-Scale Scene Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/horizon-gs_unified_3d_gaussian_splatting_for_large-scale_aerial-to-ground_scenes/](https://en.papernotes.org/CVPR2025/3d_reconstruction/horizon-gs_unified_3d_gaussian_splatting_for_large-scale_aerial-to-ground_scenes/)  
 
 ## TL;DR
 

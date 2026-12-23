@@ -18,13 +18,17 @@ date: 2026-11-10
 content_hash: 195d8e6b558c674d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concise and Sufficient Sub-Sentence Citations for Retrieval-Augmented Generation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1082/)  
 **Code**: [https://github.com/chen-kkk/cs-citation](https://github.com/chen-kkk/cs-citation)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Retrieval-Augmented Generation, Sub-Sentence Citations, Evidence Alignment, Citation Sufficiency, Data Augmentation
+**Keywords**: Retrieval-Augmented Generation, Sub-Sentence Citations, Evidence Alignment, Citation Sufficiency, Data Augmentation  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/](https://en.papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/)  
 
 ## TL;DR
 Addressing the cognitive burden of verbose sentence-level citations and incomplete keyword-level attributions in RAG systems, this paper formulates concise and sufficient sub-sentence citation generation, constructs a double-annotated benchmark, and proposes an evaluator-filtered synthetic data augmentation framework with two-stage fine-tuning that boosts citation F1 to 80.46 while significantly cutting user verification time.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: f96b26b3f5d8ddcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/learning_to_collaborate_an_orchestrated-decentralized_framework_for_peer-to-peer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/learning_to_collaborate_an_orchestrated-decentralized_framework_for_peer-to-peer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Collaborate: An Orchestrated-Decentralized Framework for Peer-to-Peer Collaborative Learning
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: f96b26b3f5d8ddcb
 - **Code**: [FujitsuResearch/knexa-fl](https://github.com/FujitsuResearch/knexa-fl)
 - **Area**: ai_safety (Federated Learning / Decentralized Collaboration / Privacy Protection)
 - **Keywords**: Decentralized Federated Learning, P2P Collaboration, Knowledge Distillation, Contextual Bandit, LLM Fine-tuning, LoRA, Privacy Protection
+- **Web**: [https://en.papernotes.org/AAAI2026/llm_safety/learning_to_collaborate_an_orchestrated-decentralized_framework_for_peer-to-peer/](https://en.papernotes.org/AAAI2026/llm_safety/learning_to_collaborate_an_orchestrated-decentralized_framework_for_peer-to-peer/)
 
 ## TL;DR
 

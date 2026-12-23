@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86cc26e02c00e7e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Unified Copernicus Foundation Model for Earth Vision
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11849](https://arxiv.org/abs/2503.11849)  
 **Code**: [GitHub](https://github.com/zhu-xlab/Copernicus-FM)  
 **Area**: Remote Sensing
-**Keywords**: Earth observation foundation model, multimodal pretraining, Copernicus Sentinel, dynamic hypernetwork, atmospheric monitoring
+**Keywords**: Earth observation foundation model, multimodal pretraining, Copernicus Sentinel, dynamic hypernetwork, atmospheric monitoring  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/](https://en.papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/)  
 
 ## TL;DR
 

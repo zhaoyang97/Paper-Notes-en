@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5f50ef4728da57d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/moral_change_or_noise_on_problems_of_aligning_ai_with_temporally_unstable_human_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/moral_change_or_noise_on_problems_of_aligning_ai_with_temporally_unstable_human_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moral Change or Noise? On Problems of Aligning AI With Temporally Unstable Human Feedback
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10032](https://arxiv.org/abs/2511.10032)  
 **Code**: None  
 **Area**: Recommender Systems / AI Alignment
-**Keywords**: AI Alignment, Preference Instability, Moral Preferences, Temporal Dynamics, Kidney Allocation
+**Keywords**: AI Alignment, Preference Instability, Moral Preferences, Temporal Dynamics, Kidney Allocation  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/moral_change_or_noise_on_problems_of_aligning_ai_with_temporally_unstable_human_/](https://en.papernotes.org/AAAI2026/recommender/moral_change_or_noise_on_problems_of_aligning_ai_with_temporally_unstable_human_/)  
 
 ## TL;DR
 

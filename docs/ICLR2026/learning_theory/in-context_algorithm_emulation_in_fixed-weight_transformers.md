@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fc325ae7dda99221
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Algorithm Emulation in Fixed-Weight Transformers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fc325ae7dda99221
 **Code**: [MAGICS-LAB/algo_emu](https://github.com/MAGICS-LAB/algo_emu)  
 **Area**: Learning Theory / Transformer Expressivity / In-Context Learning  
 **Keywords**: in-context learning, softmax attention, algorithm emulation, prompt programming, universality  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/](https://en.papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/)  
 
 ## TL;DR
 The authors provide a constructive proof demonstrating that a **fixed-weight minimalist softmax Transformer can emulate a broad class of algorithms solely by modifying the prompt**. A single-head single-layer attention can approximate algorithms in the form of $f(w^\top x-y)x$ (e.g., gradient descent, linear/ridge regression), while a fixed two-layer attention module further encodes target algorithm weights into tokens. This enables "switching algorithms by changing prompts" without any parameter updates.

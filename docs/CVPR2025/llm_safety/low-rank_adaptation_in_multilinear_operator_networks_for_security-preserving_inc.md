@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d06799f96afaeb6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/low-rank_adaptation_in_multilinear_operator_networks_for_security-preserving_inc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/low-rank_adaptation_in_multilinear_operator_networks_for_security-preserving_inc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Rank Adaptation in Multilinear Operator Networks for Security-Preserving Incremental Learning
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: Secure Incremental Learning  
-**Keywords**: Multilinear Operator Networks, Fully Homomorphic Encryption, Low-Rank Adaptation, Catastrophic Forgetting, Gradient Projection Memory
+**Keywords**: Multilinear Operator Networks, Fully Homomorphic Encryption, Low-Rank Adaptation, Catastrophic Forgetting, Gradient Projection Memory  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/low-rank_adaptation_in_multilinear_operator_networks_for_security-preserving_inc/](https://en.papernotes.org/CVPR2025/llm_safety/low-rank_adaptation_in_multilinear_operator_networks_for_security-preserving_inc/)  
 
 ## TL;DR
 

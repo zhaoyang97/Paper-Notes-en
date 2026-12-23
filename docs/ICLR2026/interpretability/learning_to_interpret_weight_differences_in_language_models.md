@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c8c05007fdb753ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/learning_to_interpret_weight_differences_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/learning_to_interpret_weight_differences_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Interpret Weight Differences in Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c8c05007fdb753ee
 **Code**: [https://github.com/Aviously/diff-interpretation-tuning](https://github.com/Aviously/diff-interpretation-tuning)  
 **Area**: Interpretability / Model Introspection / AI Safety  
 **Keywords**: weight diff, interpretability for fine-tuning, LoRA, model introspection, backdoor detection, Diff Interpretation Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/learning_to_interpret_weight_differences_in_language_models/](https://en.papernotes.org/ICLR2026/interpretability/learning_to_interpret_weight_differences_in_language_models/)  
 
 ## TL;DR
 By training a LoRA adapter (DIT-adapter) using "synthetic, labeled weight differences," any fine-tuned language model can **describe in natural language how it was changed by fine-tuning**, thereby converting unreadable weight differences (weight diffs) into human-readable behavioral descriptions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd94a6ac803fb5de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/frame_of_reference_addressing_the_challenges_of_common_ground_representation_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/frame_of_reference_addressing_the_challenges_of_common_ground_representation_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frame of Reference: Addressing the Challenges of Common Ground Representation in Dialogue
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.09365](https://arxiv.org/abs/2601.09365)  
 **Code**: [GitHub](https://github.com/biswesh/IndiRef)  
 **Area**: LLM (Other)  
-**Keywords**: common ground establishment, relational reference, situated dialogue, reinforcement learning, dialogue memory
+**Keywords**: common ground establishment, relational reference, situated dialogue, reinforcement learning, dialogue memory  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/frame_of_reference_addressing_the_challenges_of_common_ground_representation_in_/](https://en.papernotes.org/ACL2026/llm_nlp/frame_of_reference_addressing_the_challenges_of_common_ground_representation_in_/)  
 
 ## TL;DR
 

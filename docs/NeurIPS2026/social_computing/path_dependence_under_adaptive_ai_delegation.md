@@ -12,6 +12,9 @@ tags:
   - "human-AI collaboration"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Path Dependence under Adaptive AI Delegation
 
 **Conference**: NeurIPS 2026  
@@ -19,6 +22,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=PkZ0HjhBDH](https://openreview.net/forum?id=PkZ0HjhBDH)  
 **Area**: Social Computing  
 **Keywords**: AI delegation, path dependence, skill degradation, dynamical systems, human-AI collaboration  
+**Web**: [https://en.papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/](https://en.papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/)  
 
 ## TL;DR
 This paper develops a non-linear dynamical system framework modeling long-run human-AI interaction, proving that performance-driven adaptive AI delegation induces bistability and an interior saddle separatrix, causing subtle initial skill or reliance differences to trigger path-dependent divergence and cognitive debt.

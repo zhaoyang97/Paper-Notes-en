@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a5d5d022d6fedcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/encoder-decoder_diffusion_language_models_for_efficient_training_and_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/encoder-decoder_diffusion_language_models_for_efficient_training_and_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Encoder-Decoder Diffusion Language Models for Efficient Training and Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22852](https://arxiv.org/abs/2510.22852)  
 **Code**: [kuleshov-group/e2d2](https://github.com/kuleshov-group/e2d2)  
 **Area**: Image Generation
-**Keywords**: discrete diffusion, encoder-decoder, block diffusion, language model, KV caching
+**Keywords**: discrete diffusion, encoder-decoder, block diffusion, language model, KV caching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/encoder-decoder_diffusion_language_models_for_efficient_training_and_inference/](https://en.papernotes.org/NeurIPS2025/image_restoration/encoder-decoder_diffusion_language_models_for_efficient_training_and_inference/)  
 
 ## TL;DR
 

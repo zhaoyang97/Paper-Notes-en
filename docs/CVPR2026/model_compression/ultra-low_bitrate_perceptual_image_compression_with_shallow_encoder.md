@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20e11dd62aae985d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/ultra-low_bitrate_perceptual_image_compression_with_shallow_encoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/ultra-low_bitrate_perceptual_image_compression_with_shallow_encoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ultra-Low Bitrate Perceptual Image Compression with Shallow Encoder
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Ultra-Low_Bitrate_Perceptual_Image_Compression_with_Shallow_Encoder_CVPR_2026_paper.html)  
 **Code**: https://github.com/LuizScarlet/AEIC  
 **Area**: Model Compression / Image Compression  
-**Keywords**: Ultra-low bitrate compression, Shallow encoder, Single-step diffusion decoding, Feature distillation, Asymmetric encoding-decoding
+**Keywords**: Ultra-low bitrate compression, Shallow encoder, Single-step diffusion decoding, Feature distillation, Asymmetric encoding-decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/ultra-low_bitrate_perceptual_image_compression_with_shallow_encoder/](https://en.papernotes.org/CVPR2026/model_compression/ultra-low_bitrate_perceptual_image_compression_with_shallow_encoder/)  
 
 
 ## TL;DR

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b8be52f47263c36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporally Detailed Hypergraph Neural ODEs for Disease Progression Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3XRAkZtMPK](https://openreview.net/forum?id=3XRAkZtMPK)  
 **Code**: Provided with supplementary materials (no independent repository link provided in the paper)  
 **Area**: Computational Biology / Clinical Temporal Modeling / Graph Neural Networks  
-**Keywords**: Disease progression modeling, Hypergraph neural ODE, EHR, continuous-time dynamics, patient subtyping
+**Keywords**: Disease progression modeling, Hypergraph neural ODE, EHR, continuous-time dynamics, patient subtyping  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/](https://en.papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/)  
 
 ## TL;DR
 The paper models clinically recognized disease progression pathways as "Temporally Detailed Hypergraphs" (TD-Hypergraphs) with per-marker timestamps. It utilizes a Neural ODE driven by a learnable Hypergraph Laplacian to characterize continuous-time progression dynamics under irregular visit data. On two real-world EHR datasets, it predicts complication markers for the next visit, with the F1 score significantly outperforming baselines such as LSTM, Transformer, Temporal Graph Networks, and Neural ODEs.

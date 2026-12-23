@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70771a9f24ccf5ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/from_images_to_physics_probabilistic_inference_of_galaxy_parameters_and_emission/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/from_images_to_physics_probabilistic_inference_of_galaxy_parameters_and_emission/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Images to Physics: Probabilistic Inference of Galaxy Parameters and Emission Lines via VAE & Normalizing Flows
 
 **Conference**: NEURIPS2025
 **arXiv**: [2511.12737](https://arxiv.org/abs/2511.12737)  
 **Code**: To be confirmed  
 **Area**: Scientific Computing
-**Keywords**: VAE, Normalizing Flows, galaxy parameter inference, emission line prediction, probabilistic inference
+**Keywords**: VAE, Normalizing Flows, galaxy parameter inference, emission line prediction, probabilistic inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/from_images_to_physics_probabilistic_inference_of_galaxy_parameters_and_emission/](https://en.papernotes.org/NeurIPS2025/physics/from_images_to_physics_probabilistic_inference_of_galaxy_parameters_and_emission/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbbc74145f7d4384
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/set_valued_predictions_for_robust_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/set_valued_predictions_for_robust_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Set-Valued Predictions for Robust Domain Generalization
 
 **Conference**: ICML2025  
 **arXiv**: [2507.03146](https://arxiv.org/abs/2507.03146)  
 **Code**: [ront65/set-valued-ood](https://github.com/ront65/set-valued-ood)  
 **Area**: LLM Evaluation  
-**Keywords**: Set-valued prediction, Domain generalization, Robustness, Conformal prediction, VC dimension, Worst-case guarantee
+**Keywords**: Set-valued prediction, Domain generalization, Robustness, Conformal prediction, VC dimension, Worst-case guarantee  
+**Web**: [https://en.papernotes.org/ICML2025/others/set_valued_predictions_for_robust_domain_generalization/](https://en.papernotes.org/ICML2025/others/set_valued_predictions_for_robust_domain_generalization/)  
 
 ## TL;DR
 

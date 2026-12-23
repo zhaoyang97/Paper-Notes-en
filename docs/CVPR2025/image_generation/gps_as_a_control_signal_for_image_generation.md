@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a348e732530c5299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/gps_as_a_control_signal_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/gps_as_a_control_signal_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPS as a Control Signal for Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12390](https://arxiv.org/abs/2501.12390)  
 **Code**: [Project Page](https://cfeng16.github.io/gps-gen/)  
 **Area**: Image Generation  
-**Keywords**: GPS conditioning, diffusion model, geotagged photos, NeRF, score distillation sampling, compositional generation
+**Keywords**: GPS conditioning, diffusion model, geotagged photos, NeRF, score distillation sampling, compositional generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/gps_as_a_control_signal_for_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/gps_as_a_control_signal_for_image_generation/)  
 
 ## TL;DR
 

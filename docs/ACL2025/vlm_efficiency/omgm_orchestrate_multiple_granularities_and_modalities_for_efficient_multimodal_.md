@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7611616d82aa06e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OMGM: Orchestrate Multiple Granularities and Modalities for Efficient Multimodal Retrieval
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 7611616d82aa06e9
 **Authors**: Wei Yang, Jingjing Fu, Rui Wang, Jinyu Wang, Lei Song, Jiang Bian (Microsoft Research Asia)
 **Code**: Not released  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Retrieval, Knowledge-bound VQA, RAG, Granularity Alignment, Multimodal Fusion Re-ranking, Coarse-to-fine Retrieval
+**Keywords**: Multimodal Retrieval, Knowledge-bound VQA, RAG, Granularity Alignment, Multimodal Fusion Re-ranking, Coarse-to-fine Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/](https://en.papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8682681e5d43eba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Sparse Sensor Fusion for Long Range Perception
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.13995](https://arxiv.org/abs/2508.13995)  
 **Code**: [https://light.princeton.edu/LRS4Fusion](https://light.princeton.edu/LRS4Fusion)  
 **Area**: Autonomous Driving
-**Keywords**: long-range perception, sparse voxel fusion, self-supervised pretraining, LiDAR-camera fusion, depth estimation
+**Keywords**: long-range perception, sparse voxel fusion, self-supervised pretraining, LiDAR-camera fusion, depth estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/](https://en.papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/)  
 
 ## TL;DR
 

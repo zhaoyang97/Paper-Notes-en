@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d685ac16246d852c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GROW: Watermark Generation with Progressive Guidance for Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_GROW_Watermark_Generation_with_Progressive_Guidance_for_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: None (Authors committed to open-source; not released at the time of writing)  
 **Area**: Safety  
-**Keywords**: Digital Watermarking, Diffusion Models, Training-free, Frequency Domain Guidance, Inversion-free Extraction
+**Keywords**: Digital Watermarking, Diffusion Models, Training-free, Frequency Domain Guidance, Inversion-free Extraction  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/](https://en.papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/)  
 
 ## TL;DR
 GROW reformulates diffusion model watermarking from "one-time embedding in initial noise requiring expensive DDIM inversion during extraction" to "progressive guidance using frequency-domain gradients during denoising." This allows the watermark to naturally grow into the image texture, enabling **inversion-free** extraction—surpassing existing methods in robustness and invisibility while achieving nearly 100x faster extraction.

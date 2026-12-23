@@ -14,6 +14,9 @@ date: 2026-12-19
 content_hash: 8316548b3361a6d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/) for clean math rendering, diagrams, and cross-venue search.
+
 # e-means: Outperforming k-means (in one-tenth the epochs)
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: 8316548b3361a6d2
 **OpenReview**: [https://openreview.net/forum?id=pt14gnV3dl](https://openreview.net/forum?id=pt14gnV3dl)  
 **Paper**: [Project Page](https://e-means.github.io)  
 **Area**: Optimization & Theory  
-**Keywords**: k-means clustering, exponential moving average, scaling laws, approximate nearest neighbor search, balanced clustering
+**Keywords**: k-means clustering, exponential moving average, scaling laws, approximate nearest neighbor search, balanced clustering  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/](https://en.papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/)  
 
 ## TL;DR
 This paper introduces `e-means`, a mini-batch exponential moving average (EMA) clustering algorithm equipped with cosine step-size annealing, removal-cost-based dead-cluster revival, dual train/test finalizers, and automatic hyperparameter scaling laws, beating 25-epoch Lloyd k-means (and often greedy k-means++) in 0.7–1.6 epochs with 12–102× GPU wall-clock speedups.

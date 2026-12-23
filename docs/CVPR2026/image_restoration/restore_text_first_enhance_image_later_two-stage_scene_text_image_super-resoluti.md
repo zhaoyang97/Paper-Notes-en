@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f53d279f3dcc1c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/restore_text_first_enhance_image_later_two-stage_scene_text_image_super-resoluti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/restore_text_first_enhance_image_later_two-stage_scene_text_image_super-resoluti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Restore Text First, Enhance Image Later: Two-Stage Scene Text Image Super-Resolution with Glyph Structure Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Restore_Text_First_Enhance_Image_Later_Two-Stage_Scene_Text_Image_CVPR_2026_paper.html)  
 **Code**: Project page (Annotated as "Project page: link" in the paper, specific address not provided ⚠️ Subject to the original text)  
 **Area**: Image Restoration / Super-Resolution  
-**Keywords**: Scene Text Super-Resolution, Glyph Structure, Two-Stage, Diffusion Models, ControlNet Guidance
+**Keywords**: Scene Text Super-Resolution, Glyph Structure, Two-Stage, Diffusion Models, ControlNet Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/restore_text_first_enhance_image_later_two-stage_scene_text_image_super-resoluti/](https://en.papernotes.org/CVPR2026/image_restoration/restore_text_first_enhance_image_later_two-stage_scene_text_image_super-resoluti/)  
 
 ## TL;DR
 TiGeSR decouples the inherent trade-off between "image quality" and "text readability" in scene text super-resolution using a "restore text first, enhance image later" two-stage paradigm. It first reconstructs precise glyph structures in text regions via a diffusion model, then injects these glyphs as conditions into ControlNet for full-image super-resolution. The authors also released UZ-ST, the first Chinese scene text dataset with a maximum zoom of $\times 14.29$, achieving SOTA in both image quality and OCR accuracy on Real-CE and UZ-ST.

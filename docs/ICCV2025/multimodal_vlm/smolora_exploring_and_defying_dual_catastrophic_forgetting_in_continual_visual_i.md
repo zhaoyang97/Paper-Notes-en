@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9e69f25528ad396
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning
 
 **Conference**: ICCV 2025  
 **arXiv**: [2411.13949](https://arxiv.org/abs/2411.13949)  
 **Code**: [https://github.com/Minato-Zackie/SMoLoRA](https://github.com/Minato-Zackie/SMoLoRA)  
 **Area**: Multimodal VLM  
-**Keywords**: Continual Learning, Visual Instruction Tuning, Catastrophic Forgetting, Mixture of LoRA Experts, Separable Routing
+**Keywords**: Continual Learning, Visual Instruction Tuning, Catastrophic Forgetting, Mixture of LoRA Experts, Separable Routing  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/](https://en.papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/)  
 
 ## TL;DR
 

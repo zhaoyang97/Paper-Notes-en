@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 350e31bdc3c5b489
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/semi-supervised_high_dynamic_range_image_reconstructing_via_bi-level_uncertain_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/semi-supervised_high_dynamic_range_image_reconstructing_via_bi-level_uncertain_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semi-Supervised High Dynamic Range Image Reconstructing via Bi-Level Uncertain Area Masking
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12939](https://arxiv.org/abs/2511.12939)  
 **Code**: [https://github.com/JW20211/SmartHDR](https://github.com/JW20211/SmartHDR)  
 **Area**: Computational Photography / Semi-Supervised Learning
-**Keywords**: HDR reconstruction, semi-supervised learning, uncertainty estimation, pseudo labels, bi-level masking
+**Keywords**: HDR reconstruction, semi-supervised learning, uncertainty estimation, pseudo labels, bi-level masking  
+**Web**: [https://en.papernotes.org/AAAI2026/others/semi-supervised_high_dynamic_range_image_reconstructing_via_bi-level_uncertain_a/](https://en.papernotes.org/AAAI2026/others/semi-supervised_high_dynamic_range_image_reconstructing_via_bi-level_uncertain_a/)  
 
 ## TL;DR
 

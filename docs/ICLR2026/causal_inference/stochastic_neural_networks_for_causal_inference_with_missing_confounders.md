@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d32e2b8707649134
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Neural Networks for Causal Inference with Missing Confounders
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1tTs2gZAJN](https://openreview.net/forum?id=1tTs2gZAJN)  
 **Code**: https://github.com/nixay/Stochastic-Neural-Networks-for-Causal-Inference-with-Missing-Confounders  
 **Area**: Causal Inference / Latent Variable Modeling / Bayesian Deep Learning  
-**Keywords**: Missing Confounders, Stochastic Neural Networks, Latent Variable Imputation, SGHMC, Model Identifiability
+**Keywords**: Missing Confounders, Stochastic Neural Networks, Latent Variable Imputation, SGHMC, Model Identifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/](https://en.papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/)  
 
 ## TL;DR
 This paper proposes CI-StoNet: a stochastic neural network (StoNet) that directly encodes the Markov decomposition of a causal DAG into the network architecture. It employs adaptive Stochastic Gradient Hamiltonian Monte Carlo (SGHMC) to simultaneously impute missing latent confounders and estimate sparse network parameters. This provides causal effect estimation with model-level identifiability guarantees and strong nonlinear modeling capabilities for observational data where not all confounders are observed.

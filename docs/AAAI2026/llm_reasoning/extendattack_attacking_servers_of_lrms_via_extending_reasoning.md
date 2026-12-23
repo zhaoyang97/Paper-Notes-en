@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81b0ca9f3dc722f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExtendAttack: Attacking Servers of LRMs via Extending Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.13737](https://arxiv.org/abs/2506.13737)  
 **Code**: [GitHub](https://github.com/zzh-thu-22/ExtendAttack)  
 **Area**: LLM Reasoning
-**Keywords**: LRM Security, Resource Exhaustion Attack, Reasoning Extension, Adversarial Attack, DDoS
+**Keywords**: LRM Security, Resource Exhaustion Attack, Reasoning Extension, Adversarial Attack, DDoS  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/](https://en.papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/)  
 
 ## TL;DR
 This paper proposes ExtendAttack, a resource exhaustion attack targeting Large Reasoning Models (LRMs): by randomly converting characters in the prompt into multi-base ASCII encodings, the attack forces models to perform extensive character-by-character decoding before answering, increasing o3's response length by more than 2.7× and doubling latency, while keeping answer accuracy largely intact.

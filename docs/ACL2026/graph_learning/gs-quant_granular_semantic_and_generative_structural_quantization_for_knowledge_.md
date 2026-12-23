@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 781e0af74f496c5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/gs-quant_granular_semantic_and_generative_structural_quantization_for_knowledge_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/gs-quant_granular_semantic_and_generative_structural_quantization_for_knowledge_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GS-Quant: Granular Semantic and Generative Structural Quantization for Knowledge Graph Completion
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21649](https://arxiv.org/abs/2604.21649)  
 **Code**: https://github.com/mikumifa/GS-Quant (Available)  
 **Area**: Graph Learning / Knowledge Graph Completion / Quantization  
-**Keywords**: KGC, RQ-VAE, hierarchical clustering, codebook, LLM vocabulary expansion
+**Keywords**: KGC, RQ-VAE, hierarchical clustering, codebook, LLM vocabulary expansion  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/gs-quant_granular_semantic_and_generative_structural_quantization_for_knowledge_/](https://en.papernotes.org/ACL2026/graph_learning/gs-quant_granular_semantic_and_generative_structural_quantization_for_knowledge_/)  
 
 ## TL;DR
 GS-Quant quantizes Knowledge Graph (KG) entities into "coarse-to-fine" discrete code sequences. By constraining RQ-VAE with a hierarchical clustering tree, shallow codes encode global categories (e.g., "Person") while deep codes encode fine-grained attributes (e.g., "Artist"). A GPT-style decoder reconstructs both the entity and its ancestors to enforce causal dependencies among codes. These codes are subsequently added to the LLM vocabulary for LoRA fine-tuning, achieving a Hits@1 improvement of 2.2-2.4 points over the SOTA SSQR on WN18RR and FB15k-237.

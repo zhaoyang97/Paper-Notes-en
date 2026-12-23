@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d16c6b41313ff0be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/flowmoe_a_scalable_pipeline_scheduling_framework_for_distributed_mixture-of-expe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/flowmoe_a_scalable_pipeline_scheduling_framework_for_distributed_mixture-of-expe/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowMoE: A Scalable Pipeline Scheduling Framework for Distributed MoE Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00207](https://arxiv.org/abs/2510.00207)  
 **Code**: [GitHub](https://github.com/ZJU-CNLAB/FlowMoE)  
 **Area**: Other
-**Keywords**: Pipeline Scheduling, MoE Training, Communication-Computation Overlap, Bayesian Optimization, Expert Parallelism
+**Keywords**: Pipeline Scheduling, MoE Training, Communication-Computation Overlap, Bayesian Optimization, Expert Parallelism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/flowmoe_a_scalable_pipeline_scheduling_framework_for_distributed_mixture-of-expe/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/flowmoe_a_scalable_pipeline_scheduling_framework_for_distributed_mixture-of-expe/)  
 
 ## TL;DR
 

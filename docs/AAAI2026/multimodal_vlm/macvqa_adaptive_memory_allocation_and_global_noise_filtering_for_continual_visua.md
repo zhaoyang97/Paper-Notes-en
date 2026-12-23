@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a2427052ef27e32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/macvqa_adaptive_memory_allocation_and_global_noise_filtering_for_continual_visua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/macvqa_adaptive_memory_allocation_and_global_noise_filtering_for_continual_visua/) for clean math rendering, diagrams, and cross-venue search.
+
 # MacVQA: Adaptive Memory Allocation and Global Noise Filtering for Continual Visual Question Answering
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.01926](https://arxiv.org/abs/2601.01926)  
 **Code**: [https://github.com/HubuKG/MacVQA](https://github.com/HubuKG/MacVQA)  
 **Area**: Multimodal VLM
-**Keywords**: Continual Learning, Visual Question Answering, Noise Filtering, Memory Allocation, Prototype Learning
+**Keywords**: Continual Learning, Visual Question Answering, Noise Filtering, Memory Allocation, Prototype Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/macvqa_adaptive_memory_allocation_and_global_noise_filtering_for_continual_visua/](https://en.papernotes.org/AAAI2026/multimodal_vlm/macvqa_adaptive_memory_allocation_and_global_noise_filtering_for_continual_visua/)  
 
 ## TL;DR
 

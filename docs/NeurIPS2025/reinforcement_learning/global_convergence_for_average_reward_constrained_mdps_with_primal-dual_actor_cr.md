@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a99d454f75bdabbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Convergence for Average Reward Constrained MDPs with Primal-Dual Actor-Critic
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15138](https://arxiv.org/abs/2505.15138)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Constrained MDP, Average Reward, Primal-Dual, Natural Policy Gradient, Global Convergence
+**Keywords**: Constrained MDP, Average Reward, Primal-Dual, Natural Policy Gradient, Global Convergence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7de063b8fd9eef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/gain-mlp_improving_hdr_gain_map_encoding_via_a_lightweight_mlp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/gain-mlp_improving_hdr_gain_map_encoding_via_a_lightweight_mlp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gain-MLP: Improving HDR Gain Map Encoding via a Lightweight MLP
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11883](https://arxiv.org/abs/2503.11883)  
 **Code**: None (authors state code will be released upon acceptance)  
 **Area**: Model Compression
-**Keywords**: HDR Gain Map, MLP, Implicit Neural Representation, Image Compression, Tone Mapping
+**Keywords**: HDR Gain Map, MLP, Implicit Neural Representation, Image Compression, Tone Mapping  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/gain-mlp_improving_hdr_gain_map_encoding_via_a_lightweight_mlp/](https://en.papernotes.org/ICCV2025/model_compression/gain-mlp_improving_hdr_gain_map_encoding_via_a_lightweight_mlp/)  
 
 ## TL;DR
 

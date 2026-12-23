@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: afc2d72d4fb4d0ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/videochatm1_collaborative_policy_planning_for_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/videochatm1_collaborative_policy_planning_for_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoChat-M1: Collaborative Policy Planning for Video Understanding via Multi-Agent Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.19524](https://arxiv.org/abs/2511.19524)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Multi-Agent, Collaborative Policy Planning, MARL, GRPO, Video Understanding
+**Keywords**: Multi-Agent, Collaborative Policy Planning, MARL, GRPO, Video Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/videochatm1_collaborative_policy_planning_for_vide/](https://en.papernotes.org/CVPR2026/video_understanding/videochatm1_collaborative_policy_planning_for_vide/)  
 
 ## TL;DR
 

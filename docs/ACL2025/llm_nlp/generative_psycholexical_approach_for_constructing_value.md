@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 548458b12576ba27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/generative_psycholexical_approach_for_constructing_value/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/generative_psycholexical_approach_for_constructing_value/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Psycho-Lexical Approach for Constructing Value Systems in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.02444](https://arxiv.org/abs/2502.02444)  
 **Code**: None  
 **Area**: LLM Values / AI Safety  
-**Keywords**: value system, psycho-lexical approach, LLM alignment, safety prediction, generative psychometrics
+**Keywords**: value system, psycho-lexical approach, LLM alignment, safety prediction, generative psychometrics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/generative_psycholexical_approach_for_constructing_value/](https://en.papernotes.org/ACL2025/llm_nlp/generative_psycholexical_approach_for_constructing_value/)  
 
 ## TL;DR
 

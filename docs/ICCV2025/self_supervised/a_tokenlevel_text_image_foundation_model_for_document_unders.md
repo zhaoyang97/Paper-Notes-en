@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9537f65b7d8b734d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/a_tokenlevel_text_image_foundation_model_for_document_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/a_tokenlevel_text_image_foundation_model_for_document_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Token-level Text Image Foundation Model for Document Understanding (TokenFD/TokenVL)
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.02304](https://arxiv.org/abs/2503.02304)  
 **Code**: [Token-family/TokenFD](https://github.com/Token-family/TokenFD)  
 **Area**: Self-supervised Learning / Representation Learning
-**Keywords**: token-level alignment, visual foundation model, document understanding, OCR-free, multimodal large language model
+**Keywords**: token-level alignment, visual foundation model, document understanding, OCR-free, multimodal large language model  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/a_tokenlevel_text_image_foundation_model_for_document_unders/](https://en.papernotes.org/ICCV2025/self_supervised/a_tokenlevel_text_image_foundation_model_for_document_unders/)  
 
 ## TL;DR
 

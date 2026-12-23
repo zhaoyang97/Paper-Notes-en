@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f1ca4a39fe04445
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saliency-Driven Token Merging for Vision Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2f1ca4a39fe04445
 **Code**: TBD (Paper states it will be open-sourced)  
 **Area**: Model Compression / ViT Acceleration  
 **Keywords**: Token Merging, Vision Transformer, Saliency, Training-free acceleration, Class Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/](https://en.papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/)  
 
 ## TL;DR
 SAD-TM observes that existing token merging methods rely only on "current-layer" attention parameters, which fluctuate drastically across layers. It proposes a **cross-layer consistent** criterion using saliency (via backpropagation) to identify "saliency outlier" tokens that deviate from the global gradient direction. By fusing these with class attention and employing a "delayed merging" strategy that skips initial layers, it achieves almost lossless FLOPs reductions of 23%~45% on DeiT, MAE, and LV-ViT without training.

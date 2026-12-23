@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a7113d0d3c8a0619
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/zipmoe_efficient_on-device_moe_serving_via_lossless_compression_and_cache-affini/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/zipmoe_efficient_on-device_moe_serving_via_lossless_compression_and_cache-affini/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZipMoE: Efficient On-Device MoE Serving via Lossless Compression and Cache-Affinity Scheduling
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: a7113d0d3c8a0619
 **Code**: https://github.com/npnothard/ZipMoE-ICML26  
 **Area**: Model Compression / LLM Systems / Edge Inference  
 **Keywords**: MoE Inference, Lossless Compression, Edge Deployment, Cache Scheduling, Unified Memory Architecture  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/zipmoe_efficient_on-device_moe_serving_via_lossless_compression_and_cache-affini/](https://en.papernotes.org/ICML2026/model_compression/zipmoe_efficient_on-device_moe_serving_via_lossless_compression_and_cache-affini/)  
 
 ## TL;DR
 ZipMoE targets Large MoE model inference on mobile and edge devices. It decomposes BF16 expert parameters into compressible exponent bits and high-entropy sign-mantissa bits. Through lossless compression, hierarchical caching, and cache-affinity scheduling, it transforms the expert loading process—previously bottlenecked by SSD I/O—into a parallelized decompression and reconstruction pipeline hidden by multi-core CPUs. This reduces latency and enhances throughput without altering model semantics.

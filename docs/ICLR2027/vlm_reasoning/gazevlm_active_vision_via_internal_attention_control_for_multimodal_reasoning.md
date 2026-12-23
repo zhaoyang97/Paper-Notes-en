@@ -13,13 +13,18 @@ lang: en
 date: 2026-12-19
 content_hash: 5614444ef3356fe9
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.07817](https://arxiv.org/abs/2605.07817)  
 **OpenReview**: [https://openreview.net/forum?id=Mmqyvcl3j5](https://openreview.net/forum?id=Mmqyvcl3j5)  
 **Area**: VLM Reasoning  
-**Keywords**: active vision, internal attention control, multimodal reasoning, high-resolution VQA, GRPO
+**Keywords**: active vision, internal attention control, multimodal reasoning, high-resolution VQA, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/](https://en.papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/)  
 
 ## TL;DR
 GazeVLM trains standard vision-language models (VLMs) to emit `<LOOK>` bounding-box actions paired with a training-time-only Gaussian attention suppression bias via SFT and GRPO, internalizing top-down spatial focus into the weights so the unmodified forward pass lifts 4B backbones by ~4 points on HRBench-4k/8k while using ~5x fewer output tokens than 7B zoom-in agents.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6464dd091544714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/wildseg3d_segment_any_3d_objects_in_the_wild_from_2d_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/wildseg3d_segment_any_3d_objects_in_the_wild_from_2d_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildSeg3D: Segment Any 3D Objects in the Wild from 2D Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08407](https://arxiv.org/abs/2503.08407)  
 **Code**: Coming soon  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D segmentation, feed-forward, SAM2, global alignment, real-time interaction
+**Keywords**: 3D segmentation, feed-forward, SAM2, global alignment, real-time interaction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/wildseg3d_segment_any_3d_objects_in_the_wild_from_2d_images/](https://en.papernotes.org/ICCV2025/3d_understanding/wildseg3d_segment_any_3d_objects_in_the_wild_from_2d_images/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad1d2f4c27fdfe22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/adaptive_online_emulation_for_accelerating_complex_physical_simulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/adaptive_online_emulation_for_accelerating_complex_physical_simulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Online Emulation for Accelerating Complex Physical Simulations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.08012](https://arxiv.org/abs/2508.08012)  
 **Code**: Coming soon (GitHub)  
 **Area**: Remote Sensing  
-**Keywords**: Online learning, neural network surrogate models, time-stepping simulation, ELM, atmospheric modeling
+**Keywords**: Online learning, neural network surrogate models, time-stepping simulation, ELM, atmospheric modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/adaptive_online_emulation_for_accelerating_complex_physical_simulations/](https://en.papernotes.org/NeurIPS2025/remote_sensing/adaptive_online_emulation_for_accelerating_complex_physical_simulations/)  
 
 ## TL;DR
 This paper proposes Adaptive Online Emulation (AOE), a framework that dynamically trains an ELM-based neural network surrogate model during physical simulation execution to replace expensive computational components, requiring no offline pretraining. On an exoplanetary atmospheric simulation, AOE achieves an 11.1× speedup (91% time savings) with only ~0.01% accuracy loss.

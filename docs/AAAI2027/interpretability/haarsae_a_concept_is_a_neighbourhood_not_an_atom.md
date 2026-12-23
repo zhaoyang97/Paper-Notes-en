@@ -12,6 +12,9 @@ tags:
 content_hash: 92e373d59d03790c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom/) for clean math rendering, diagrams, and cross-venue search.
+
 # HaarSAE: A Concept Is a Neighbourhood, Not an Atom
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 92e373d59d03790c
 **Code**: [https://github.com/gmum/HaarSAE](https://github.com/gmum/HaarSAE)  
 **Area**: Interpretability  
 **Keywords**: sparse autoencoders, concept neighbourhoods, Haar regularization, semantic locality  
+**Web**: [https://en.papernotes.org/AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom/](https://en.papernotes.org/AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom/)  
 
 ## TL;DR
 

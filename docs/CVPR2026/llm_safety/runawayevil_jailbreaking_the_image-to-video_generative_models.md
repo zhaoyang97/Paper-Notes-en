@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 515e1566711124e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/runawayevil_jailbreaking_the_image-to-video_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/runawayevil_jailbreaking_the_image-to-video_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RunawayEvil: Jailbreaking the Image-to-Video Generative Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RunawayEvil_Jailbreaking_the_Image-to-Video_Generative_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/DeepSota/RunawayEvil  
 **Area**: Safety  
-**Keywords**: Jailbreak Attack, Image-to-Video, Multimodal Attack, Reinforcement Learning, Self-evolving Agent
+**Keywords**: Jailbreak Attack, Image-to-Video, Multimodal Attack, Reinforcement Learning, Self-evolving Agent  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/runawayevil_jailbreaking_the_image-to-video_generative_models/](https://en.papernotes.org/CVPR2026/llm_safety/runawayevil_jailbreaking_the_image-to-video_generative_models/)  
 
 ## TL;DR
 This paper proposes RunawayEvil—the first multimodal jailbreak attack framework targeting "Image-to-Video (I2V)" models. It utilizes a "Strategy-Tactic-Action" paradigm to coordinate attacks across text and image modalities, evolving through Reinforcement Learning and LLMs to increase attack success rates on COCO2017 by 58.5%–79% compared to existing methods.

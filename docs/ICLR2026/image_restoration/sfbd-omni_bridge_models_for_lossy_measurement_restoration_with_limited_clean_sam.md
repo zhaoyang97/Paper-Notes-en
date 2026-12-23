@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c212dc4e9f3e7010
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/) for clean math rendering, diagrams, and cross-venue search.
+
 # SFBD-OMNI: Bridge Models for Lossy Measurement Restoration with Limited Clean Samples
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=28IuGdneJQ](https://openreview.net/forum?id=28IuGdneJQ)  
 **Code**: https://github.com/watml/SFBD-omni.git  
 **Area**: Diffusion Models / Image Restoration / Inverse Problems  
-**Keywords**: Distribution Restoration, Bridge Models, Entropic Optimal Transport, Identifiability, Weakly Supervised Generation
+**Keywords**: Distribution Restoration, Bridge Models, Entropic Optimal Transport, Identifiability, Weakly Supervised Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/](https://en.papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/)  
 
 ## TL;DR
 When only massive corrupted measurements and almost no clean samples are available, this work reformulates the task of "restoring the true distribution from a corrupted one" as a **one-sided entropic Optimal Transport (OT)** problem. By using bridge models for alternating minimization, the proposed SFBD-OMNI framework handles arbitrary black-box corruptions (masking, grayscale, blurring, noise). It proves that restoration is possible with purely noisy samples when the corruption is identifiable; otherwise, as few as 50 clean images can steer the distribution back to the ground truth, significantly outperforming baselines like AmbientGAN, EMDiffusion, and SFBD in FID.

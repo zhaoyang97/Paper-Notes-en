@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bc78a6b1c761d0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Stochastic Differential Equation Framework for Multi-Objective LLM Interactions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10739](https://arxiv.org/abs/2510.10739)  
 **Code**: None  
 **Area**: Code Intelligence
-**Keywords**: stochastic differential equation, multi-objective optimization, LLM interaction, interference matrix, code generation
+**Keywords**: stochastic differential equation, multi-objective optimization, LLM interaction, interference matrix, code generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/](https://en.papernotes.org/NeurIPS2025/code_intelligence/a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/)  
 
 ## TL;DR
 This paper models multi-objective optimization in iterative LLM interactions as an SDE (drift-diffusion process), quantifies inter-objective coupling via an interference matrix, and analyzes strategy convergence behavior through eigenvalue spectral analysis. Validation on code generation (three objectives: security, efficiency, functionality) demonstrates convergence rates ranging from 0.33 to 1.29 and predictability up to $R^2 = 0.74$ across different strategies.

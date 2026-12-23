@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da1f8b336f0a3e85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Factor(U,T): Controlling Untrusted AI by Monitoring their Plans
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.14745](https://arxiv.org/abs/2512.14745)  
 **Code**: [https://github.com/edward-lcl/factor-ut-untrusted-decomposer](https://github.com/edward-lcl/factor-ut-untrusted-decomposer)  
 **Area**: Audio and Speech  
-**Keywords**: AI Control, Factorized Cognition, Trusted Monitoring, Plan Monitoring, Backdoor Detection
+**Keywords**: AI Control, Factorized Cognition, Trusted Monitoring, Plan Monitoring, Backdoor Detection  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/](https://en.papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/)  
 
 ## TL;DR
 This study investigates the safety of the Factor(U,T) protocol, where an untrusted AI decomposes tasks and a trusted AI executes them. It is found that the AUROC for monitoring decomposition plans is only 0.52 (near random), whereas monitoring specific code implementations reaches 0.96. This indicates that malicious intent is difficult to detect in abstract plans but is exposed in concrete implementations, leading to the conclusion that "structural prevention (trusted decomposer) is superior to post-hoc monitoring."

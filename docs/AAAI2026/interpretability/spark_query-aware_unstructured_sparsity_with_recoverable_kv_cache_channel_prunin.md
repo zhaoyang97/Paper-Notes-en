@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c56dc0d93a8d84a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparK: Query-Aware Unstructured Sparsity with Recoverable KV Cache Channel Pruning
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.15212](https://arxiv.org/abs/2508.15212)  
 **Code**: To be released  
 **Area**: Interpretability
-**Keywords**: KV Cache Compression, Channel Pruning, Unstructured Sparsity, Long-Context Inference, Attention Mechanism
+**Keywords**: KV Cache Compression, Channel Pruning, Unstructured Sparsity, Long-Context Inference, Attention Mechanism  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/](https://en.papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/)  
 
 ## TL;DR
 This paper proposes SparK — a training-free, token-wise unstructured channel pruning method for KV cache. It selects salient channels via query-aware saliency scoring and recovers the contribution of pruned channels through a recovery mechanism. At an 80% pruning ratio, performance degradation remains below 5%. The method is orthogonal to token eviction approaches and can reduce KV cache storage by an additional 30%+.

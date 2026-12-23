@@ -14,6 +14,9 @@ content_hash: 5808be0227e4134e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Empowered Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=xfUuHllNd9](https://openreview.net/forum?id=xfUuHllNd9)  
 **Code**: [https://empowerment-geometry.github.io/scaling-empowerment/](https://empowerment-geometry.github.io/scaling-empowerment/)  
 **Area**: Reinforcement Learning  
-**Keywords**: Empowerment Maximization, Unsupervised Skill Discovery, Mutual Information, Intrinsic Motivation, Reinforcement Learning
+**Keywords**: Empowerment Maximization, Unsupervised Skill Discovery, Mutual Information, Intrinsic Motivation, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/](https://en.papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/)  
 
 ## TL;DR
 This paper introduces SEE (Skills Estimate Empowerment), a scalable online empowerment-maximization algorithm that turns mutual-information skill learning into a pointwise closed-loop empowerment lower-bound estimator, scaling to high-DoF continuous control and open-ended Craftax-Classic where agents emergently gather resources, build houses, craft tools, and survive without extrinsic rewards.

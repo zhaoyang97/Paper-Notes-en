@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: be51b85b7677b2ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reparameterized Tensor Ring Functional Decomposition for Multi-Dimensional Data Recovery
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.01034](https://arxiv.org/abs/2603.01034)  
 **Code**: [YangyangXu2002/RepTRFD](https://github.com/YangyangXu2002/RepTRFD)  
 **Area**: Image Restoration  
-**Keywords**: Tensor Ring Decomposition, Implicit Neural Representation, Reparameterization, Image Inpainting, Point Cloud Recovery, Frequency Analysis
+**Keywords**: Tensor Ring Decomposition, Implicit Neural Representation, Reparameterization, Image Inpainting, Point Cloud Recovery, Frequency Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/](https://en.papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/)  
 
 ## TL;DR
 

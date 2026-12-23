@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ead1ad9c254b0d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Diffusion Guidance for Spatial Inverse Problems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=B4BSxOdKYU](https://openreview.net/forum?id=B4BSxOdKYU)  
 **Code**: TBD  
 **Area**: Diffusion Models / Inverse Problem Solving  
-**Keywords**: Inverse Problems, Diffusion Posterior Sampling, Contrastive Learning, Likelihood Proxy, Indoor Layout Reconstruction
+**Keywords**: Inverse Problems, Diffusion Posterior Sampling, Contrastive Learning, Likelihood Proxy, Indoor Layout Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/](https://en.papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/)  
 
 ## TL;DR
 Addressing "spatial inverse problems" where the forward operator is non-differentiable, non-smooth, and only partially known (a typical scenario being the reconstruction of floor plans from human walking trajectories), CoGuide shifts likelihood-based diffusion guidance from the original pixel space to a smooth embedding space trained via contrastive learning. By using the inner product of embedding vectors as a likelihood proxy to steer denoising, the method stably directs noise towards floor plans consistent with observed trajectories, outperforming six baselines in sparse and medium trajectory scenarios.

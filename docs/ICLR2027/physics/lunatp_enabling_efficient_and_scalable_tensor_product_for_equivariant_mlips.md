@@ -14,6 +14,9 @@ content_hash: e6eeafb9a94b01e1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/) for clean math rendering, diagrams, and cross-venue search.
+
 # LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=mnSqH5lBww](https://openreview.net/forum?id=mnSqH5lBww)  
 **Code**: [https://github.com/HPC-AI-Team/LunaEquivariance](https://github.com/HPC-AI-Team/LunaEquivariance)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: equivariant MLIPs, Clebsch-Gordan tensor product, GPU kernel optimization, node-centric execution, higher-order differentiation
+**Keywords**: equivariant MLIPs, Clebsch-Gordan tensor product, GPU kernel optimization, node-centric execution, higher-order differentiation  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/](https://en.papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/)  
 
 ## TL;DR
 LunaTP accelerates Clebsch-Gordan tensor product (CGTP) convolutions—the core bottleneck of equivariant machine learning interatomic potentials (MLIPs)—through node-centric on-chip reduction, budgeted path-group parallelism, and multi-level compile-time reuse extended up to third-order derivatives, achieving up to 250.0x kernel speedup and 28.7x end-to-end training throughput gain over e3nn on an NVIDIA H100 without altering the mathematical formulation.

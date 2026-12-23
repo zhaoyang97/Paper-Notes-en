@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ad1c75456b48593
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/dual_stage_curriculum_learning_sequence_labeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/dual_stage_curriculum_learning_sequence_labeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Effective Incorporating Heterogeneous Knowledge Curriculum Learning for Sequence Labeling
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.13534](https://arxiv.org/abs/2402.13534)  
 **Code**: [GitHub](https://github.com/tangxuemei1995/DCL4SeqLabeling)  
 **Area**: Sequence Labeling / Curriculum Learning  
-**Keywords**: Curriculum Learning, Sequence Labeling, Bayesian Uncertainty, Chinese Word Segmentation, Named Entity Recognition
+**Keywords**: Curriculum Learning, Sequence Labeling, Bayesian Uncertainty, Chinese Word Segmentation, Named Entity Recognition  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/dual_stage_curriculum_learning_sequence_labeling/](https://en.papernotes.org/ACL2025/llm_pretraining/dual_stage_curriculum_learning_sequence_labeling/)  
 
 ## TL;DR
 

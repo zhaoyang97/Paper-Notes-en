@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 655ccaf6cb663334
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # EasyCreator: Empowering 4D Creation through Video Inpainting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mU8Ubd8aNK](https://openreview.net/forum?id=mU8Ubd8aNK)  
 **Code**: To be confirmed  
 **Area**: Video Generation  
-**Keywords**: 4D Video Generation, Video Inpainting, Dynamic Point Clouds, Camera Trajectory Control, Multi-view Consistency
+**Keywords**: 4D Video Generation, Video Inpainting, Dynamic Point Clouds, Camera Trajectory Control, Multi-view Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/](https://en.papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/)  
 
 ## TL;DR
 EasyCreator reformulates the task of "generating 4D video with variable camera trajectories and editable content from monocular video" as a **video inpainting task**. It renders visibility masks of occluded regions using dynamic point clouds and employs a strong video inpainting base (Wan2.1) for completion. Combined with composite masks, self-iterative tuning, and temporal packing inference, it outperforms several camera redirection SOTAs with minimal additional large-scale training.

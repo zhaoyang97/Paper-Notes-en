@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ce0f739a4f246df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Exponential Convergence for Offline RLHF with Pairwise Comparisons
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2406.12205](https://arxiv.org/abs/2406.12205)  
 **Code**: None  
 **Area**: LLM Alignment / Reinforcement Learning Theory
-**Keywords**: Offline RLHF, Exponential Convergence, Pairwise Comparisons, Instance-Dependent Lower Bound, Differential Privacy
+**Keywords**: Offline RLHF, Exponential Convergence, Pairwise Comparisons, Instance-Dependent Lower Bound, Differential Privacy  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/](https://en.papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/)  
 
 ## TL;DR
 

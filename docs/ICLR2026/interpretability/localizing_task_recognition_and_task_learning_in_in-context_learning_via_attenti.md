@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8249f71ef8e88ced
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Localizing Task Recognition and Task Learning in In-Context Learning via Attention Head Analysis
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8249f71ef8e88ced
 **Code**: https://github.com/HLYang2001/Localizing_TR_TL  
 **Area**: Interpretability / Mechanistic Interpretability / In-Context Learning  
 **Keywords**: Attention Head Analysis, Task Recognition, Task Learning, TSLA, ICL Mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/](https://en.papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/)  
 
 ## TL;DR
 This paper proposes Task Subspace Logit Attribution (TSLA) to localize Task Recognition (TR) and Task Learning (TL) in in-context learning to different attention heads. Through correlation, ablation, input perturbation, task vector steering, and geometric analysis of hidden states, the authors demonstrate that TR heads are responsible for pulling states toward the task label subspace, while TL heads steering toward the correct labels within that subspace.

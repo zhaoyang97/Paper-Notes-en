@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d87f6066c49a5040
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mirrorverse_pushing_diffusion_models_to_realistically_reflect_the_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mirrorverse_pushing_diffusion_models_to_realistically_reflect_the_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # MirrorVerse: Pushing Diffusion Models to Realistically Reflect the World
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.15397](https://arxiv.org/abs/2504.15397)  
 **Code**: [https://mirror-verse.github.io/](https://mirror-verse.github.io/)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Mirror Reflection Generation, Synthetic Dataset, Diffusion Model Fine-tuning, Curriculum Training, Physics-aware
+**Keywords**: Mirror Reflection Generation, Synthetic Dataset, Diffusion Model Fine-tuning, Curriculum Training, Physics-aware  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mirrorverse_pushing_diffusion_models_to_realistically_reflect_the_world/](https://en.papernotes.org/CVPR2025/image_generation/mirrorverse_pushing_diffusion_models_to_realistically_reflect_the_world/)  
 
 ## TL;DR
 MirrorVerse constructs an enhanced synthetic dataset SynMirrorV2 (featuring random poses, rotations, and multi-object scenes) and leverages a three-stage curriculum training strategy to train MirrorFusion 2.0. This allows diffusion models to generate realistic mirror reflections for the first time, significantly outperforming prior methods in both synthetic and real-world scenarios.

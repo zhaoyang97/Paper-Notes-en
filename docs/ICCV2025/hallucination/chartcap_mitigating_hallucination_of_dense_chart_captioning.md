@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24391cbdd8755e1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/hallucination/chartcap_mitigating_hallucination_of_dense_chart_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/hallucination/chartcap_mitigating_hallucination_of_dense_chart_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartCap: Mitigating Hallucination of Dense Chart Captioning
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.03164](https://arxiv.org/abs/2508.03164)  
 **Code**: [https://junyoung-00.github.io/ChartCap/](https://junyoung-00.github.io/ChartCap/)  
 **Area**: Hallucination Detection
-**Keywords**: Chart understanding, vision-language models, hallucination mitigation, chart captioning, dataset construction
+**Keywords**: Chart understanding, vision-language models, hallucination mitigation, chart captioning, dataset construction  
+**Web**: [https://en.papernotes.org/ICCV2025/hallucination/chartcap_mitigating_hallucination_of_dense_chart_captioning/](https://en.papernotes.org/ICCV2025/hallucination/chartcap_mitigating_hallucination_of_dense_chart_captioning/)  
 
 ## TL;DR
 

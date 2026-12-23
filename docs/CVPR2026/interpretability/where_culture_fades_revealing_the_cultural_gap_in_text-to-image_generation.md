@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71c38d067e04e55d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Culture Fades: Revealing the Cultural Gap in Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Where_Culture_Fades_Revealing_the_Cultural_Gap_in_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Interpretability / Text-to-Image Generation / Cultural Alignment  
-**Keywords**: Cultural Consistency, Neuronal Interpretability, Sparse Autoencoders, Multilingual T2I, CultureBench
+**Keywords**: Cultural Consistency, Neuronal Interpretability, Sparse Autoencoders, Multilingual T2I, CultureBench  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/](https://en.papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/)  
 
 ## TL;DR
 The authors observe that multilingual text-to-image (T2I) models generate culturally neutral or Anglo-centric images when prompted with only nouns. Through attention and sparse autoencoder (SAE) probing, they demonstrate that this is a case of "under-activation" rather than a "lack of knowledge"—cultural signals are actually concentrated in only a few layers and a few specific neurons of the text encoder. Based on this, they propose two lightweight solutions: a training-free amplification of these neurons and fine-tuning only the cultural layer. On their self-constructed 15-country benchmark CultureBench, they improve the culture recognition accuracy (CultureVQA) from ~22% to 36.6%.

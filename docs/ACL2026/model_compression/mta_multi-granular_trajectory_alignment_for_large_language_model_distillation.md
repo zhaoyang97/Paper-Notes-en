@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb7fa95c7e1b203b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTA: Multi-Granular Trajectory Alignment for Large Language Model Distillation
 
 **Conference**: ACL2026  
 **arXiv**: [2605.01374](https://arxiv.org/abs/2605.01374)  
 **Code**: No public code (repository link not provided in the paper)  
 **Area**: Model Compression  
-**Keywords**: Large Language Model Distillation, Trajectory Alignment, Hierarchical Semantics, Structural Distillation, Hidden State Alignment
+**Keywords**: Large Language Model Distillation, Trajectory Alignment, Hierarchical Semantics, Structural Distillation, Hidden State Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/](https://en.papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/)  
 
 ## TL;DR
 MTA advances LLM distillation from "aligning specific static layers" to "aligning representation evolution trajectories based on network depth": lower layers align word-level information, while higher layers align phrase-level relationship geometry. As a plug-in, it consistently improves the ROUGE-L performance of FDD, DistiLLM, and DistiLLM-2 on instruction-following tasks.

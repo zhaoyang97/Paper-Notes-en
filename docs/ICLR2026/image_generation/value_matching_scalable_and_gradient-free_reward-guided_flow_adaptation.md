@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cfcddd26d7115107
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Value Matching: Scalable and Gradient-Free Reward-Guided Flow Adaptation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7iXt44Actj](https://openreview.net/forum?id=7iXt44Actj)  
 **Area**: Diffusion Models / Flow Matching / Reward Alignment  
-**Keywords**: Flow model adaptation, value function learning, stochastic optimal control, non-differentiable rewards, memory-efficient
+**Keywords**: Flow model adaptation, value function learning, stochastic optimal control, non-differentiable rewards, memory-efficient  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/](https://en.papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/)  
 
 ## TL;DR
 The authors reformulate "reward adaptation for large-scale flow/diffusion models" as a stochastic optimal control (SOC) problem, **learning only a small value network online** while freezing the base model. This approach supports non-differentiable (black-box) rewards and allows for on-demand GPU memory adjustment, achieving comparable performance on image and molecular generation using less than 5% of the memory required by fine-tuning methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f8a2e355d5dd16a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/) for clean math rendering, diagrams, and cross-venue search.
+
 # WILD-Diffusion: A WDRO-inspired Training Method for Limited Data Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OrCVuQAYzF](https://openreview.net/forum?id=OrCVuQAYzF)  
 **Code**: Yes (The paper declares open source, github repo)  
 **Area**: Diffusion Models  
-**Keywords**: Limited data generation, Diffusion models, Distributionally Robust Optimization, WDRO, Overfitting mitigation
+**Keywords**: Limited data generation, Diffusion models, Distributionally Robust Optimization, WDRO, Overfitting mitigation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/](https://en.papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/)  
 
 ## TL;DR
 This paper introduces Wasserstein Distributionally Robust Optimization (WDRO) into diffusion model training. By iteratively generating "worst-case" samples within a Wasserstein uncertainty set centered on the limited data distribution, the training support set is dynamically expanded. This approach reduces FID by more than 10% when using only 20% of the data and provides a plug-and-play training framework with convergence guarantees.

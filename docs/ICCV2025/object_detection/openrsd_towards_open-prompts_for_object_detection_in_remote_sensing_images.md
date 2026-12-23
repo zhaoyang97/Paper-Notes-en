@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b1e68b3ad5f83b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06146](https://arxiv.org/abs/2503.06146)  
 **Code**: Unavailable (promised future release)  
 **Area**: Object Detection / Remote Sensing
-**Keywords**: Open-prompt detection, remote sensing object detection, oriented bounding box detection, multimodal prompts, self-training
+**Keywords**: Open-prompt detection, remote sensing object detection, oriented bounding box detection, multimodal prompts, self-training  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/](https://en.papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/)  
 
 ## TL;DR
 

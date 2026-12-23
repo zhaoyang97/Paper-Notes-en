@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d664440e2f57028
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialReward: Bridging the Perception Gap in Online RL for Image Editing via Explicit Spatial Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07458](https://arxiv.org/abs/2602.07458)  
 **Code**: Project Page https://lorangan-ddup.github.io/SpatialReward/ (Available)  
 **Area**: Image Generation / Image Editing / RLHF / Reward Model / Multimodal Evaluation  
-**Keywords**: Reward Model, Image Editing, Online RL, Think-with-Boxes, Spatial Reasoning
+**Keywords**: Reward Model, Image Editing, Online RL, Think-with-Boxes, Spatial Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/](https://en.papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/)  
 
 ## TL;DR
 The authors identify an "attention collapse" issue in MLLM-based editing reward models—where the model focuses on sink tokens rather than comparing the original and edited images—and propose SpatialReward. It directs an 8B model to first predict bounding boxes for edited regions and then use these box tokens as anchors for interleaved cross-image reasoning. Combined with a 260K-sample spatial-aware dataset and a two-stage GRPO training process, it achieves SOTA on three reward benchmarks and improves the GEdit-Bench score of OmniGen2 by +0.90 (double the improvement of GPT-4.1).

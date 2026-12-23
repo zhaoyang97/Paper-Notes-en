@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 27c0184ede01dae4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Radiology and Pathology Foundation Models via Concept-Based Multimodal Co-Adaptation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 27c0184ede01dae4
 **Code**: [https://github.com/HKU-MedAI/CTF](https://github.com/HKU-MedAI/CTF)  
 **Area**: Medical Imaging / Multimodal Fusion / Parameter-Efficient Fine-Tuning  
 **Keywords**: Medical Foundation Models, Radiology-Pathology Fusion, Concept Bottleneck, Prompt Tuning, Interpretability, Survival Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/](https://en.papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/)  
 
 ## TL;DR
 This paper proposes the CTF (Concept Tuning and Fusing) framework, which utilizes a set of clinical concepts as a "shared semantic interface" between radiology and pathology foundation models. It enables cross-domain co-adaptation of concept representations before fusion by conditioning them on each other. By training only 0.15% additional parameters, it surpasses various latent space fusion baselines in survival analysis and cancer grading while providing interpretable predictions.

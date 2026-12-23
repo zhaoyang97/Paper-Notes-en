@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9643cf6c2caa5715
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Through the Frequency Lens: Cross-Domain Generalisable Gaze Estimation with Adaptive Modulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Through_the_Frequency_Lens_Cross-Domain_Generalisable_Gaze_Estimation_with_Adaptive_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Gaze Estimation / Domain Generalization  
-**Keywords**: Gaze Estimation, Domain Generalization, Frequency Domain Analysis, Adaptive Modulation, Histogram Matching
+**Keywords**: Gaze Estimation, Domain Generalization, Frequency Domain Analysis, Adaptive Modulation, Histogram Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/](https://en.papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/)  
 
 ## TL;DR
 This paper dissects cross-domain degradation in gaze estimation from a frequency-domain perspective. It discovers that facial images contain both generalisation-assisting "gaze-related frequency bands" and generalisation-harming "interference bands," and their distribution shifts across datasets. Based on this, the FGAL framework is proposed: a lightweight attention network generates a learnable frequency modulation map for each image to adaptively suppress interference bands (AISM), and intra-source histogram matching expands the spectrum distributions seen during training (SDM). Across four cross-domain settings, FGAL reduces error by up to 28.2% compared to the baseline and up to 19.5% compared to the state-of-the-art (SOTA).

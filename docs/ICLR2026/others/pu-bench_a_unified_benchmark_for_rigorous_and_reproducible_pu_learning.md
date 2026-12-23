@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a1916a08cb4c09be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PU-Bench: A Unified Benchmark for Rigorously Reproducible PU Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tb8DabMbMq](https://openreview.net/forum?id=tb8DabMbMq)  
 **Code**: https://github.com/XiXiphus/PU-Bench  
 **Area**: Representation Learning / Semi-supervised Learning / Benchmarking  
-**Keywords**: PU learning, Positive-Unlabeled, Benchmark, Reproducibility, Selection Bias
+**Keywords**: PU learning, Positive-Unlabeled, Benchmark, Reproducibility, Selection Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/](https://en.papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/)  
 
 ## TL;DR
 PU-Bench is the first unified open-source PU (Positive-Unlabeled) learning benchmark. Utilizing a configurable data generator, a unified training pipeline, and a standardized evaluation suite, it re-evaluates 18 representative methods across 8 datasets with 2,880 controlled experiments. It reveals conclusions previously obscured by inconsistent experimental settings, such as "no universal winner," the continued competitiveness of the simple nnPU baseline, and a clear trade-off between performance and efficiency.

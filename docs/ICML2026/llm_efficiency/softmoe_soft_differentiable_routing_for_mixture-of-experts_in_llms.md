@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e96579b8595aaadf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoftMoE: Soft Differentiable Routing for Mixture-of-Experts in LLMs
 
 **Conference**: ICML2026  
 **arXiv**: [2606.17952](https://arxiv.org/abs/2606.17952)  
 **Code**: https://github.com/dlcuda/SoftMoE  
 **Area**: LLM Efficiency / Mixture-of-Experts  
-**Keywords**: Mixture-of-Experts, Differentiable Routing, Soft top-k, LapSum, Expert Allocation, Autoregressive
+**Keywords**: Mixture-of-Experts, Differentiable Routing, Soft top-k, LapSum, Expert Allocation, Autoregressive  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/](https://en.papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/)  
 
 ## TL;DR
 SoftMoE replaces the non-differentiable hard top-$k$ selection in MoE with a LapSum-based differentiable "soft top-$k$" operator. This enables gradient optimization for routing and allows the number of activated experts to adapt per token. Furthermore, a global budget constraint allows the model to **self-learn the optimal expert allocation per layer**. Results show that SoftMoE matches or exceeds sparse MoE while using experts more efficiently, revealing an intriguing pattern: **deeper layers tend to activate more experts**.

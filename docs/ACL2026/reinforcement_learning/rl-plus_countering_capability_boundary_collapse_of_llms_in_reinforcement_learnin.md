@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 687579126eeaf084
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/rl-plus_countering_capability_boundary_collapse_of_llms_in_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/rl-plus_countering_capability_boundary_collapse_of_llms_in_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # RL-PLUS: Countering Capability Boundary Collapse of LLMs in Reinforcement Learning with Hybrid-policy Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.00222](https://arxiv.org/abs/2508.00222)  
 **Code**: [GitHub](https://github.com/YihongDong/RL-PLUS)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Capability Boundary Collapse, Hybrid-policy Optimization, Multiple Importance Sampling, Exploration Advantage Function, RLVR
+**Keywords**: Capability Boundary Collapse, Hybrid-policy Optimization, Multiple Importance Sampling, Exploration Advantage Function, RLVR  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/rl-plus_countering_capability_boundary_collapse_of_llms_in_reinforcement_learnin/](https://en.papernotes.org/ACL2026/reinforcement_learning/rl-plus_countering_capability_boundary_collapse_of_llms_in_reinforcement_learnin/)  
 
 ## TL;DR
 

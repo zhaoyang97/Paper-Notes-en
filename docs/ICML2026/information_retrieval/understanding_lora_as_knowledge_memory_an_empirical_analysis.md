@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00410afcab5f32ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding LoRA as Knowledge Memory: An Empirical Analysis
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.01097](https://arxiv.org/abs/2603.01097)  
 **Code**: None  
 **Area**: Information Retrieval / LoRA Knowledge Memory / Parametric Memory  
-**Keywords**: LoRA, Parametric Memory, Knowledge Capacity, Multi-LoRA, RAG/ICL Comparison
+**Keywords**: LoRA, Parametric Memory, Knowledge Capacity, Multi-LoRA, RAG/ICL Comparison  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/](https://en.papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/)  
 
 ## TL;DR
 The authors perform a systematic empirical audit using PhoneBook and a newly constructed PaperQA benchmark, treating LoRA as a knowledge memory unit that can be independently trained, loaded, and combined. They quantitatively provide full-link design guidelines covering "Rank $\rightarrow$ Capacity $\rightarrow$ Efficiency $\rightarrow$ Multi-module Combination $\rightarrow$ Complementarity with RAG/ICL."

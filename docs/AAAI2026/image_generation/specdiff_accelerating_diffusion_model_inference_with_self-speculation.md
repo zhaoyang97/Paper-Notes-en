@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6e8a1e60aadddd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/specdiff_accelerating_diffusion_model_inference_with_self-speculation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/specdiff_accelerating_diffusion_model_inference_with_self-speculation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpecDiff: Accelerating Diffusion Model Inference with Self-Speculation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2509.13848](https://arxiv.org/abs/2509.13848)  
 **Code**: Unavailable  
 **Area**: Image Generation
-**Keywords**: Diffusion model acceleration, feature caching, self-speculation, DiT, information utilization
+**Keywords**: Diffusion model acceleration, feature caching, self-speculation, DiT, information utilization  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/specdiff_accelerating_diffusion_model_inference_with_self-speculation/](https://en.papernotes.org/AAAI2026/image_generation/specdiff_accelerating_diffusion_model_inference_with_self-speculation/)  
 
 ## TL;DR
 

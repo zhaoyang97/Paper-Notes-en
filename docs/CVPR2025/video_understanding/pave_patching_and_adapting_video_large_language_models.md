@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20d53d7f2f882267
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAVE: Patching and Adapting Video Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19794](https://arxiv.org/abs/2503.19794)  
 **Code**: [https://github.com/dragonlzm/PAVE](https://github.com/dragonlzm/PAVE)  
 **Area**: Multimodal VLM / Video Understanding  
-**Keywords**: Video LLM adaptation, side-channel signals, lightweight adapter, audio-visual QA, 3D scene understanding
+**Keywords**: Video LLM adaptation, side-channel signals, lightweight adapter, audio-visual QA, 3D scene understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/](https://en.papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/)  
 
 ## TL;DR
 

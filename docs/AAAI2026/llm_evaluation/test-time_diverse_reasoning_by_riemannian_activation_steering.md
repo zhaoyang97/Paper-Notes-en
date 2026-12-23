@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 0af3da9c0f42a6c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-time Diverse Reasoning by Riemannian Activation Steering
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08305](https://arxiv.org/abs/2511.08305)  
 **Code**: [https://github.com/lythk88/SPREAD](https://github.com/lythk88/SPREAD)  
 **Area**: LLM Evaluation
-**Keywords**: Activation Steering, Reasoning Diversity, Riemannian Optimization, Best-of-N Sampling, Language Model Reasoning, Manifold Optimization, Mathematical Reasoning
+**Keywords**: Activation Steering, Reasoning Diversity, Riemannian Optimization, Best-of-N Sampling, Language Model Reasoning, Manifold Optimization, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/](https://en.papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf702268139bda9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Manifold Departure: Uncertainty-Aware Subspace Rectification for Trustworthy MLLM Decoding
 
 **Conference**: ICML2026  
 **arXiv**: [2606.09859](https://arxiv.org/abs/2606.09859)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Hallucination suppression, training-free decoding, language prior subspace, representation geometry, manifold departure
+**Keywords**: Hallucination suppression, training-free decoding, language prior subspace, representation geometry, manifold departure  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/](https://en.papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/)  
 
 ## TL;DR
 To address the issue where training-free decoding methods "indiscriminately suppress language priors," pushing hidden states away from the normal decoding manifold (manifold departure) and harming generation, MGAP uses SVD to estimate a low-rank "language prior subspace" from blind text hidden states. During decoding, it adaptively attenuates only the projection components of the hidden states on this subspace based on "visual conflict degree + prediction uncertainty," achieving stronger hallucination suppression and more stable generation fidelity on POPE and CHAIR.

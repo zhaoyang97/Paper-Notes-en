@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdf552b2c70c18b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # PD²GS: Part-Level Decoupling and Continuous Deformation of Articulated Objects via Gaussian Splatting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.09663](https://arxiv.org/abs/2506.09663)  
 **Code**: Available  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: articulated objects, 3D Gaussian Splatting, part segmentation, continuous deformation, SAM
+**Keywords**: articulated objects, 3D Gaussian Splatting, part segmentation, continuous deformation, SAM  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/](https://en.papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/)  
 
 ## TL;DR
 The PD²GS framework is proposed to achieve part-level decoupling, reconstruction, and continuous control of articulated objects by learning a shared canonical Gaussian field and modeling each interaction state as its continuous deformation. It employs coarse-to-fine motion trajectory clustering and SAM-guided boundary refinement without manual supervision.

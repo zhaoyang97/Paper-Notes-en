@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 697bd7b87535626a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/optimal_aggregation_of_llm_and_prm_signals_for_efficient_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/optimal_aggregation_of_llm_and_prm_signals_for_efficient_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Aggregation of LLM and PRM Signals for Efficient Test-Time Scaling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x85kiYqL4y](https://openreview.net/forum?id=x85kiYqL4y)  
 **Code**: TBD  
 **Area**: LLM Inference / Test-Time Scaling  
-**Keywords**: Test-time scaling, Process Reward Model, Weighted Majority Vote, Signal Aggregation, Calibration
+**Keywords**: Test-time scaling, Process Reward Model, Weighted Majority Vote, Signal Aggregation, Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/optimal_aggregation_of_llm_and_prm_signals_for_efficient_test-time_scaling/](https://en.papernotes.org/ICLR2026/llm_reasoning/optimal_aggregation_of_llm_and_prm_signals_for_efficient_test-time_scaling/)  
 
 ## TL;DR
 This paper demonstrates through MAP estimation that the optimal combination of LLM majority consensus and PRM scoring is equivalent to a **weighted majority vote**. It reveals that optimal weights are highly dependent on the specific LLM-PRM combination and should assign **negative weights** to low-scoring responses. Based on this, several low-cost offline calibration methods are proposed to approximate this weight function, outperforming vanilla weighted voting while using only approximately 21.3% of the compute.

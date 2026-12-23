@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 202e72fd0b7f5c42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/guideflow_constraint-guided_flow_matching_for_planning_in_end-to-end_autonomous_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/guideflow_constraint-guided_flow_matching_for_planning_in_end-to-end_autonomous_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuideFlow: Constraint-Guided Flow Matching for Planning in End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 202e72fd0b7f5c42
 **Code**: https://github.com/adept-thu/GuideFlow (Coming Soon)  
 **Area**: End-to-End Autonomous Driving / Trajectory Planning  
 **Keywords**: End-to-end driving planning, Flow matching, Constrained generation, Energy-based models, Mode collapse  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/guideflow_constraint-guided_flow_matching_for_planning_in_end-to-end_autonomous_/](https://en.papernotes.org/CVPR2026/autonomous_driving/guideflow_constraint-guided_flow_matching_for_planning_in_end-to-end_autonomous_/)  
 
 ## TL;DR
 GuideFlow employs "Flow Matching + Energy-Based Models" for end-to-end driving planning, directly embedding safety and physical hard constraints into the generation process via three mechanisms: Constrained Velocity Field (CVF), Constrained Flow states (CF), and Refining the Flow by EBM (RFE). This approach mitigates multi-modal mode collapse in imitation learning and eliminates the need for post-optimization in generative methods, achieving a SOTA 43.0 EPDMS on NavSim Navhard.

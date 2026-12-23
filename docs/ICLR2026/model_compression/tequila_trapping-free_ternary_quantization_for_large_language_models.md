@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52cf1fa08f0216eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tequila: Trapping-free Ternary Quantization for Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9CZzD5LWdy](https://openreview.net/forum?id=9CZzD5LWdy)  
 **Code**: https://github.com/Tencent/AngelSlim/tree/tequila/TernaryQuant  
 **Area**: Model Compression  
-**Keywords**: Ternary Quantization, Deadzone Trapping, Dynamic Bias, Quantization-Aware Training (QAT), Edge Deployment
+**Keywords**: Ternary Quantization, Deadzone Trapping, Dynamic Bias, Quantization-Aware Training (QAT), Edge Deployment  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/](https://en.papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/)  
 
 ## TL;DR
 Addressing the issue in ternary quantization (compressing weights to $\{-1, 0, +1\}$) where many weights become "trapped" at the deadzone boundary and fail to receive effective gradients, this paper proposes Tequila. This method reactivates these "dead weights" as differentiable **dynamic biases**, allowing them to contribute signals in the forward pass and receive direct gradients in the backward pass. This improves accuracy on ARC by >4% over SOTA ternary methods with near-zero inference overhead, approaching full-precision performance (gap <1%) while achieving $3.0\times$ inference acceleration.

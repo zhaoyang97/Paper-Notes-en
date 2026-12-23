@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3fc17b593baad293
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/) for clean math rendering, diagrams, and cross-venue search.
+
 # F2Net: A Frequency-Fused Network for Ultra-High Resolution Remote Sensing Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3fc17b593baad293
 **Code**: https://github.com/easm002/F2Net  
 **Area**: Remote Sensing Segmentation / Ultra-High Resolution Segmentation  
 **Keywords**: Ultra-high resolution remote sensing, frequency domain decomposition, multi-branch network, semantic segmentation, gradient balancing  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/](https://en.papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/)  
 
 ## TL;DR
 F2Net decomposes ultra-high resolution (UHR) remote sensing images in the frequency domain into high-frequency and low-frequency components for separate processing. A high-frequency branch preserves full resolution for boundary details, while the low-frequency branch is downsampled and split into two sub-branches (short-range and long-range) for semantic capture. A Hybrid Frequency Fusion (HFF) module integrates the three features, supported by two cross-frequency losses to stabilize multi-branch training, achieving SOTA results of 80.22 and 83.39 mIoU on DeepGlobe and Inria Aerial, respectively.

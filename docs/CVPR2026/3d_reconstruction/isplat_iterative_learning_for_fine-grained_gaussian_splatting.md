@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b60018f8a8435653
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # iSplat: Iterative Learning for Fine-Grained Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_iSplat_Iterative_Learning_for_Fine-Grained_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: https://github.com/haifengwu205/iSplat  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward Gaussian Splatting, Iterative Refinement, GRU Recurrent Optimization, Uncertainty Depth, Cross-domain Generalization
+**Keywords**: Feed-forward Gaussian Splatting, Iterative Refinement, GRU Recurrent Optimization, Uncertainty Depth, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/)  
 
 ## TL;DR
 iSplat transforms feed-forward 3D Gaussian Splatting from "one-shot prediction" into "recurrent iterative refinement via GRU." By leveraging uncertainty-driven depth refinement and region-aware feature enhancement for progressive self-correction, it outperforms the 354M-parameter DepthSplat on RealEstate10K with only 42.6M parameters and improves PSNR by 2.88 dB on the cross-domain DTU dataset.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c0ea31b1b79a7e9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_nlp/any-ssr_how_recursive_least_squares_works_in_continual_learning_of_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_nlp/any-ssr_how_recursive_least_squares_works_in_continual_learning_of_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any-SSR: How Recursive Least Squares Works in Continual Learning of Large Language Models
 
 **Conference**: ICCV 2025
 **Code**: [https://github.com/ZHUANGHP/Any-SSR](https://github.com/ZHUANGHP/Any-SSR)  
 **Area**: LLM/NLP
-**Keywords**: LLM continual learning, catastrophic forgetting, recursive least squares, LoRA subspace routing, replay-free learning
+**Keywords**: LLM continual learning, catastrophic forgetting, recursive least squares, LoRA subspace routing, replay-free learning  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_nlp/any-ssr_how_recursive_least_squares_works_in_continual_learning_of_large_languag/](https://en.papernotes.org/ICCV2025/llm_nlp/any-ssr_how_recursive_least_squares_works_in_continual_learning_of_large_languag/)  
 
 ## TL;DR
 

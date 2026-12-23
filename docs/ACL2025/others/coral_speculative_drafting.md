@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b51729d0d5b27980
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/coral_speculative_drafting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/coral_speculative_drafting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CORAL: Learning Consistent Representations across Multi-step Training with Lighter Speculative Drafter
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16880](https://arxiv.org/abs/2502.16880)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: speculative decoding, draft model, representation alignment, LM head compression, vocabulary
+**Keywords**: speculative decoding, draft model, representation alignment, LM head compression, vocabulary  
+**Web**: [https://en.papernotes.org/ACL2025/others/coral_speculative_drafting/](https://en.papernotes.org/ACL2025/others/coral_speculative_drafting/)  
 
 ## TL;DR
 CORAL improves the feature consistency of the draft model in multi-step training via Cross-Step Representation Alignment (CSRA), and compresses the inference latency of the large-vocabulary LM head via a weight grouping mechanism, achieving a $2.50\text{--}4.07\times$ speedup on LLaMA3/Qwen2.5, outperforming EAGLE-2 and HASS.

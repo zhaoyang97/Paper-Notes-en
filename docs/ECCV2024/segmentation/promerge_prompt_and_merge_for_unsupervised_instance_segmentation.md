@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a421bc116ea5b987
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProMerge: Prompt and Merge for Unsupervised Instance Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.18961](https://arxiv.org/abs/2409.18961)  
 **Code**: None  
 **Area**: Segmentation / Unsupervised Learning  
-**Keywords**: Unsupervised Instance Segmentation, Self-Supervised Features, DINO, Group-and-Merge, Pseudo-Labels
+**Keywords**: Unsupervised Instance Segmentation, Self-Supervised Features, DINO, Group-and-Merge, Pseudo-Labels  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)  
 
 ## TL;DR
 ProMerge is proposed to utilize self-supervised visual features (DINO) for initial patch grouping, followed by strategic merging and background-aware mask pruning for unsupervised instance segmentation. Its inference speed significantly outperforms normalized-cut methods, and training a detector with the generated pseudo-labels outpaces existing unsupervised SOTA models.

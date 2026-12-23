@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 61e9da1caac48f81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEIM: DETR with Improved Matching for Fast Convergence
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04234](https://arxiv.org/abs/2412.04234)  
 **Code**: [https://www.shihuahuang.cn/DEIM/](https://www.shihuahuang.cn/DEIM/)  
 **Area**: Object Detection  
-**Keywords**: DETR Acceleration, One-to-One Matching Improvement, Dense Supervision, Matchability-Aware Loss, Object Detection
+**Keywords**: DETR Acceleration, One-to-One Matching Improvement, Dense Supervision, Matchability-Aware Loss, Object Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/](https://en.papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/)  
 
 ## TL;DR
 This paper accelerates DETR training convergence through two simple improvements: Dense O2O (increasing targets per image via data augmentation to achieve dense one-to-one matching) and MAL (replacing VFL to better optimize low-quality matches). It cuts the training epochs in half while boosting performance (COCO AP 56.5 with D-FINE-X).

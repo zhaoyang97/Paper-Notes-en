@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 30033e866f5b32c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning to What? Limits to RLHF Based Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.09025](https://arxiv.org/abs/2503.09025)  
 **Code**: None  
 **Area**: RLHF Alignment  
-**Keywords**: RLHF, covert bias, DPO, ORPO, dialect bias, alignment limits
+**Keywords**: RLHF, covert bias, DPO, ORPO, dialect bias, alignment limits  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/](https://en.papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/)  
 
 ## TL;DR
 Through systematic experiments, this paper finds that RLHF (including DPO, ORPO, RLOO, etc.) is fundamentally ineffective at reducing covert racial bias in LLMs. Furthermore, executing SFT prior to RLHF "solidifies" model biases, revealing the deep limitations of current alignment techniques when dealing with ambiguous goals such as bias elimination.

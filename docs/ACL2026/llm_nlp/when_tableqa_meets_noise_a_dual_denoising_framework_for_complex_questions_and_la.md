@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc221fd6e09a3af2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # When TableQA Meets Noise: A Dual Denoising Framework for Complex Questions and Large Tables
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.17680](https://arxiv.org/abs/2509.17680)  
 **Code**: Not provided  
 **Area**: LLM / NLP / Table Question Answering  
-**Keywords**: Table Question Answering, Data Denoising, LLM Reasoning, Evidence Filtering, Table Pruning
+**Keywords**: Table Question Answering, Data Denoising, LLM Reasoning, Evidence Filtering, Table Pruning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/](https://en.papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/)  
 
 ## TL;DR
 By decomposing semantic units in questions and constructing evidence trees for transparent table pruning, the EnoTab framework achieves significant performance gains when processing complex questions and ultra-large tables, effectively mitigating the negative impact of noisy data on reasoning through a dual denoising mechanism.

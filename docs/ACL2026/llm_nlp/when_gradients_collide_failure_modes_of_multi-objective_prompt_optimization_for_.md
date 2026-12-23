@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd4e25f61f5bcd01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/when_gradients_collide_failure_modes_of_multi-objective_prompt_optimization_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/when_gradients_collide_failure_modes_of_multi-objective_prompt_optimization_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Gradients Collide: Failure Modes of Multi-Objective Prompt Optimization for LLM Judges
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.26046](https://arxiv.org/abs/2605.26046)  
 **Code**: None  
 **Area**: LLM / Prompt Optimization  
-**Keywords**: Multi-objective optimization, Textual gradients, LLM Judge, Prompt engineering, Gradient dilution
+**Keywords**: Multi-objective optimization, Textual gradients, LLM Judge, Prompt engineering, Gradient dilution  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/when_gradients_collide_failure_modes_of_multi-objective_prompt_optimization_for_/](https://en.papernotes.org/ACL2026/llm_nlp/when_gradients_collide_failure_modes_of_multi-objective_prompt_optimization_for_/)  
 
 ## TL;DR
 

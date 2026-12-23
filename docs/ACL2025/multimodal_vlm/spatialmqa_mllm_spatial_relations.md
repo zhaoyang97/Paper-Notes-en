@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 82ea9dccae1b1466
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/spatialmqa_mllm_spatial_relations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/spatialmqa_mllm_spatial_relations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Multimodal Large Language Models Understand Spatial Relations?
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 82ea9dccae1b1466
 - **Code**: [GitHub](https://github.com/ziyan-xiaoyu/SpatialMQA)
 - **Area**: Multimodal VLM
 - **Keywords**: Spatial relations, multimodal benchmarks, MLLM evaluation, SpatialMQA, perspective shifts
+- **Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/spatialmqa_mllm_spatial_relations/](https://en.papernotes.org/ACL2025/multimodal_vlm/spatialmqa_mllm_spatial_relations/)
 
 ## TL;DR
 

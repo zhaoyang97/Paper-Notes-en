@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb5c397dc9722c7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/solving_probabilistic_verification_problems_of_neural_networks_using_branch_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/solving_probabilistic_verification_problems_of_neural_networks_using_branch_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Probabilistic Verification Problems of Neural Networks Using Branch and Bound
 
 **Conference**: ICML 2025  
 **arXiv**: [2405.17556](https://arxiv.org/abs/2405.17556)  
 **Code**: Yes  
 **Area**: Safety  
-**Keywords**: neural network verification, probabilistic verification, branch and bound, bound propagation, fairness
+**Keywords**: neural network verification, probabilistic verification, branch and bound, bound propagation, fairness  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/solving_probabilistic_verification_problems_of_neural_networks_using_branch_and_/](https://en.papernotes.org/ICML2025/llm_safety/solving_probabilistic_verification_problems_of_neural_networks_using_branch_and_/)  
 
 ## TL;DR
 This paper proposes a neural network probabilistic verification algorithm based on Branch and Bound. By iteratively refining the upper and lower bounds of the output probability, it answers "what is the probability that the network output satisfies a specific condition under a given input distribution," achieving a speedup of one to two orders of magnitude compared to existing methods.

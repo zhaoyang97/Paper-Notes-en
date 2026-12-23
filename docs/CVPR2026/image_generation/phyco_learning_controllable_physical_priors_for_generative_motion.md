@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 320ffcd3f2d70214
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhyCo: Learning Controllable Physical Priors for Generative Motion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.28169](https://arxiv.org/abs/2604.28169)  
 **Code**: https://phyco-video.github.io (Project Page)  
 **Area**: Diffusion Models / Controllable Video Generation  
-**Keywords**: Physical Consistency, Video Diffusion, ControlNet, Physical Attribute Conditioning, VLM Reward Optimization
+**Keywords**: Physical Consistency, Video Diffusion, ControlNet, Physical Attribute Conditioning, VLM Reward Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/](https://en.papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/)  
 
 ## TL;DR
 PhyCo enables video diffusion models to generate motion consistent with physics (friction, restitution, deformation, external forces) in a continuous and controllable manner **without relying on any simulators or geometric reconstruction** during inference. This is achieved through a triad: a 100k physical simulation dataset, supervised fine-tuning using ControlNet with pixel-aligned physical attribute maps, and differentiable reward optimization using a fine-tuned VLM for physical Q&A scoring. It improves the IQ Score on the Physics-IQ benchmark from a baseline of ~28 to 43.6.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59b43d2ba68ea1d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/pace_pretrained_audio_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/pace_pretrained_audio_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PACE: Pretrained Audio Continual Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03355](https://arxiv.org/abs/2602.03355)  
 **Code**: Yes (to be released with the paper)  
 **Area**: Audio and Speech  
-**Keywords**: Audio Continual Learning, Pretrained Models, Parameter-Efficient Fine-Tuning, Analytic Classifier, Catastrophic Forgetting
+**Keywords**: Audio Continual Learning, Pretrained Models, Parameter-Efficient Fine-Tuning, Analytic Classifier, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/pace_pretrained_audio_continual_learning/](https://en.papernotes.org/ICLR2026/audio_speech/pace_pretrained_audio_continual_learning/)  
 
 ## TL;DR
 

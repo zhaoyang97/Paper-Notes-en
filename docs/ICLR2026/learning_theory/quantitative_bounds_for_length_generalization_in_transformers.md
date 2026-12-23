@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d9750af10cc672bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantitative Bounds for Length Generalization in Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TLSUIyBIfs](https://openreview.net/forum?id=TLSUIyBIfs)  
 **Code**: TBD  
 **Area**: Learning Theory / Transformer Theory / Length Generalization  
-**Keywords**: Length Generalization, Limit Transformers, Simulation Argument, Finite-Precision Attention, Training Length Lower Bound
+**Keywords**: Length Generalization, Limit Transformers, Simulation Argument, Finite-Precision Attention, Training Length Lower Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/](https://en.papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/)  
 
 ## TL;DR
 This paper provides the **first quantitative upper bound on the minimum training sequence length** required for "length generalization" (LG)—where a Transformer trained on short sequences maintains performance on arbitrarily long ones. The core argument is a simulation: as long as the internal behavior of a Transformer on a long sequence can be "simulated" by a short sequence of bounded length, LG occurs. This "short sequence upper bound $N$" grows polynomially (or exponentially) with the parameter norm, positional period $\Delta$, locality $\tau$, vocabulary size $|\Sigma|$, and inverse error $\varepsilon^{-1}$.

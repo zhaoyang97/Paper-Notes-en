@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8a959ad251f7ad23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRAM-DTI: Adaptive Multimodal Representation Learning for Drug-Target Interaction Prediction
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 8a959ad251f7ad23
 **Code**: https://github.com/uta-smile/GRAM-DTI  
 **Area**: Computational Biology / Drug-Target Interaction Prediction  
 **Keywords**: Drug-target interaction, multimodal pre-training, Gramian volume alignment, adaptive modality dropout, IC50 weak supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/](https://en.papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/)  
 
 ## TL;DR
 GRAM-DTI integrates drug SMILES, molecular text, hierarchical taxonomic annotations (HTA), and protein sequences into a unified pre-training framework. It utilizes Gramian volume alignment, adaptive modality dropout, and IC50 weak supervision to learn robust drug-target representations, overall surpassing strong baselines in DTI / MoA prediction and zero-shot retrieval.

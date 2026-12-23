@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6e172ab6f7208bcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # BA-MCTS: Bayes Adaptive Monte Carlo Tree Search for Offline Model-based RL
 
 **Conference**: ICLR 2026  
 **arXiv**: [2410.11234](https://arxiv.org/abs/2410.11234)  
 **Code**: None  
 **Area**: Reinforcement Learning / Offline RL / Model-based Methods  
-**Keywords**: Offline RL, Model-based RL, Bayes Adaptive MDP, MCTS, Uncertainty Quantification, Deep Ensemble
+**Keywords**: Offline RL, Model-based RL, Bayes Adaptive MDP, MCTS, Uncertainty Quantification, Deep Ensemble  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/](https://en.papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/)  
 
 ## TL;DR
 This work introduces Bayes Adaptive MDP (BAMDP) into offline model-based RL for the first time, proposing Continuous BAMCP to solve Bayesian planning in continuous state/action spaces. By combining pessimistic reward penalties with search-based policy iteration (the "RL + Search" paradigm), it significantly outperforms 19 baselines on 12 D4RL tasks (Cohen's $d > 1.8$) and is successfully applied to nuclear fusion tokamak control.

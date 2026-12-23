@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f8a00be0875990d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiple Choice Learning of Low-Rank Adapters for Language Modeling
 
 **Conference**: ICML 2026  
 **arXiv**: [2507.10419](https://arxiv.org/abs/2507.10419)  
 **Code**: https://github.com/Victorletzelter/LoRA-MCL (Available)  
 **Area**: LLM Efficiency / PEFT / Diverse Decoding  
-**Keywords**: LoRA, Multiple Choice Learning, Winner-Takes-All, Diverse Generation, Mixture Distribution
+**Keywords**: LoRA, Multiple Choice Learning, Winner-Takes-All, Diverse Generation, Mixture Distribution  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/](https://en.papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/)  
 
 ## TL;DR
 This paper introduces LoRA-MCL, which integrates the "Winner-Takes-All" training paradigm of Multiple Choice Learning into LoRA fine-tuning. By treating $K$ sets of low-rank adapters as $K$ competing hypotheses and updating only the most suitable adapter for each training sample, a single base model can generate multiple diverse and plausible texts covering different modes of the conditional distribution in a single forward pass. It achieves a new Pareto frontier for quality-diversity in audio/image captioning and machine translation.

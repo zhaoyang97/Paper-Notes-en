@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16d595e523206ffc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/strict_subgoal_execution_reliable_long-horizon_planning_in_hierarchical_reinforc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/strict_subgoal_execution_reliable_long-horizon_planning_in_hierarchical_reinforc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strict Subgoal Execution: Reliable Long-Horizon Planning in Hierarchical Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.21039](https://arxiv.org/abs/2506.21039)  
 **Code**: [https://github.com/Jaebak1996/SSE](https://github.com/Jaebak1996/SSE)  
 **Area**: Hierarchical Reinforcement Learning / Goal-Conditioned RL  
-**Keywords**: Hierarchical RL, Subgoal Execution, Graph Planning, Frontier Experience Replay, Long-Horizon Tasks
+**Keywords**: Hierarchical RL, Subgoal Execution, Graph Planning, Frontier Experience Replay, Long-Horizon Tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/strict_subgoal_execution_reliable_long-horizon_planning_in_hierarchical_reinforc/](https://en.papernotes.org/ICLR2026/reinforcement_learning/strict_subgoal_execution_reliable_long-horizon_planning_in_hierarchical_reinforc/)  
 
 ## TL;DR
 

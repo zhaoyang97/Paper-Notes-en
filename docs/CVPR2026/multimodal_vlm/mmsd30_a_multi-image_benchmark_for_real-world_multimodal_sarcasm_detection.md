@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94fed504fdde3944
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mmsd30_a_multi-image_benchmark_for_real-world_multimodal_sarcasm_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mmsd30_a_multi-image_benchmark_for_real-world_multimodal_sarcasm_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMSD3.0: A Multi-Image Benchmark for Real-World Multimodal Sarcasm Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_MMSD3.0_A_Multi-Image_Benchmark_for_Real-World_Multimodal_Sarcasm_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZHCMOONWIND/MMSD3.0  
 **Area**: Multimodal VLM / Multimodal Sarcasm Detection / Benchmark Datasets  
-**Keywords**: Multimodal sarcasm detection, multi-image benchmark, cross-image reasoning, OCR alignment, dataset
+**Keywords**: Multimodal sarcasm detection, multi-image benchmark, cross-image reasoning, OCR alignment, dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mmsd30_a_multi-image_benchmark_for_real-world_multimodal_sarcasm_detection/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mmsd30_a_multi-image_benchmark_for_real-world_multimodal_sarcasm_detection/)  
 
 ## TL;DR
 The authors observe that existing multimodal sarcasm detection datasets/methods are restricted to "single-image" settings, failing to capture sarcasm triggered by cross-image comparisons. Consequently, they construct MMSD3.0, the first real-world benchmark consisting entirely of multi-image samples (2–4 images each), and propose a companion Cross-Image Reasoning Model (CIRM) featuring dual-stage bridging and relevance-guided fusion, achieving SOTA performance on MMSD, MMSD2.0, and MMSD3.0.

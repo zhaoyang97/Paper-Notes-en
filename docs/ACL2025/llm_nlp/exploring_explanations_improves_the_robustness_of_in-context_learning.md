@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7ddf54472e6a506
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/exploring_explanations_improves_the_robustness_of_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/exploring_explanations_improves_the_robustness_of_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Explanations Improves the Robustness of In-Context Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02378](https://arxiv.org/abs/2506.02378)  
 **Code**: [https://github.com/CyberAgentAILab/x2-icl](https://github.com/CyberAgentAILab/x2-icl)  
 **Area**: LLM/NLP  
-**Keywords**: In-Context Learning, OOD Robustness, Explanation Exploration, Latent Variable Models, Natural Language Understanding
+**Keywords**: In-Context Learning, OOD Robustness, Explanation Exploration, Latent Variable Models, Natural Language Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/exploring_explanations_improves_the_robustness_of_in-context_learning/](https://en.papernotes.org/ACL2025/llm_nlp/exploring_explanations_improves_the_robustness_of_in-context_learning/)  
 
 ## TL;DR
 

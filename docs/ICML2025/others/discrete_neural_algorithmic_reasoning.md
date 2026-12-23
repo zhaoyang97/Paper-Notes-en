@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 785bf897ffc0f97d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/discrete_neural_algorithmic_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/discrete_neural_algorithmic_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Neural Algorithmic Reasoning
 
 **Conference**: ICML2025  
 **arXiv**: [2402.11628](https://arxiv.org/abs/2402.11628)  
 **Code**: [yandex-research/dnar](https://github.com/yandex-research/dnar)  
 **Area**: Other  
-**Keywords**: Discretization, Graph Neural Networks, Algorithmic Simulation, Generalization, Interpretability, Hard Attention
+**Keywords**: Discretization, Graph Neural Networks, Algorithmic Simulation, Generalization, Interpretability, Hard Attention  
+**Web**: [https://en.papernotes.org/ICML2025/others/discrete_neural_algorithmic_reasoning/](https://en.papernotes.org/ICML2025/others/discrete_neural_algorithmic_reasoning/)  
 
 ## TL;DR
 

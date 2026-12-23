@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 67fa36c2678fce71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EdgeCAPE: Edge Weight Prediction for Category-Agnostic Pose Estimation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 67fa36c2678fce71
 **Area**: 3D Vision / Pose Estimation / Few-Shot Learning  
 **Keywords**: Category-Agnostic Pose Estimation, Graph Prediction, Edge Weight Learning, Graph Transformer  
 **Authors**: Or Hirschorn, Shai Avidan (Tel Aviv University)  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/](https://en.papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/)  
 
 ## TL;DR
 

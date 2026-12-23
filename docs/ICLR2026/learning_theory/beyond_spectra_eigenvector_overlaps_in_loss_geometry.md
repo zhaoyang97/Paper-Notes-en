@@ -19,6 +19,9 @@ date: 2026-05-08
 content_hash: 8e92927fa2761dad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Spectra: Eigenvector Overlaps in Loss Geometry
 
 **Conference**: ICLR 2026  
@@ -26,6 +29,7 @@ content_hash: 8e92927fa2761dad
 **Code**: To be confirmed  
 **Area**: learning theory / loss geometry / random matrix theory  
 **Keywords**: eigenvector overlap, dual loss geometry, Hessian, generalization, covariate shift, multiple descent, random matrix  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/](https://en.papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/)  
 
 ## TL;DR
 The local loss geometry of machine learning is essentially a "two-operator" problem: the training loss and the test loss each have a Hessian. Analyzing their respective spectra (eigenvalues) alone is insufficient; what truly determines generalization is the **alignment (eigenvector overlap)** between the two Hessian eigenspaces. This paper establishes a universal fluctuation law, a noise propagation law, and provides a scalable overlap estimation algorithm for ResNet.

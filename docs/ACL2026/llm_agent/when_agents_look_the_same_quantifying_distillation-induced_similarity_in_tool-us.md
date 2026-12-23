@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e46a86462c68c3a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Agents Look the Same: Quantifying Distillation-Induced Similarity in Tool-Use Behaviors
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21255](https://arxiv.org/abs/2604.21255)  
 **Code**: [https://github.com/Syuchin/AgentEcho](https://github.com/Syuchin/AgentEcho)  
 **Area**: LLM Agent  
-**Keywords**: Model Distillation, Behavioral Homogenization, Tool-use, Agent Evaluation, Behavioral Similarity
+**Keywords**: Model Distillation, Behavioral Homogenization, Tool-use, Agent Evaluation, Behavioral Similarity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/](https://en.papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/)  
 
 ## TL;DR
 This paper proposes two complementary metrics, RPS and AGS, to quantify distillation-induced homogenization in LLM Agent tool-use behaviors. By distinguishing between mandatory and optional behaviors, cross-family behavioral inheritance patterns are revealed across 18 models. Notably, the behavioral similarity between Kimi-K2 and Claude Sonnet 4.5 is found to exceed even that of Anthropic's own models.

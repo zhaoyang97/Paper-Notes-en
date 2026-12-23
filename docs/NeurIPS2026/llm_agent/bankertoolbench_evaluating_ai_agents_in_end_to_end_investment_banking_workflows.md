@@ -15,6 +15,9 @@ tags:
 - Agent-as-a-Judge
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/) for clean math rendering, diagrams, and cross-venue search.
+
 # BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=lPjj0sxRGD](https://openreview.net/forum?id=lPjj0sxRGD)  
 **Code**: [https://github.com/Handshake-AI-Research/bankertoolbench](https://github.com/Handshake-AI-Research/bankertoolbench)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Financial Evaluation, Investment Banking Workflows, Multi-File Deliverables, Agent-as-a-Judge
+**Keywords**: LLM Agent, Financial Evaluation, Investment Banking Workflows, Multi-File Deliverables, Agent-as-a-Judge  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/](https://en.papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/)  
 
 ## TL;DR
 Introduces BankerToolBench, the first end-to-end benchmark for junior investment banking workflows developed with 502 bankers spanning 100 multi-file tasks and 100+ rubric criteria per task, alongside Gandalf, an executable Agent-as-a-Judge verifier, demonstrating that 0% of outputs from current frontier models are client-ready.

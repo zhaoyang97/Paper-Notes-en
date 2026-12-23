@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 22ea868f50e69876
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoAct-1: Computer-using Multi-agent System with Coding Actions
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l1MQVgIKEU](https://openreview.net/forum?id=l1MQVgIKEU)  
 **Code**: https://github.com/SalesforceAIResearch/CoAct-1  
 **Area**: LLM Agent  
-**Keywords**: Computer-using Agent, Coding Actions, Multi-agent, GUI Operations, Task Decomposition
+**Keywords**: Computer-using Agent, Coding Actions, Multi-agent, GUI Operations, Task Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/](https://en.papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/)  
 
 ## TL;DR
 CoAct-1 treats "writing and executing code" as a first-class action alongside GUI clicking. It utilizes an Orchestrator to dynamically assign subtasks to a Programmer (proficient in Python/Bash) or a GUI Operator (capable of screen interaction). This approach pushes the success rate to 60.8% on OSWorld (52.5% on WindowsAgentArena) while reducing the average number of steps to 10.15.

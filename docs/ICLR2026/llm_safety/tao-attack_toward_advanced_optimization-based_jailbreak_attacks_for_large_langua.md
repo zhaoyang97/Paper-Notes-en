@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9e5f619ef8077262
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/tao-attack_toward_advanced_optimization-based_jailbreak_attacks_for_large_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/tao-attack_toward_advanced_optimization-based_jailbreak_attacks_for_large_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAO-Attack: Toward Advanced Optimization-based Jailbreak Attacks for Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XfbBiBG46D](https://openreview.net/forum?id=XfbBiBG46D)  
 **Area**: Alignment and Security / LLM Jailbreak Attacks  
-**Keywords**: Jailbreak Attacks, Optimization-based Attacks, GCG, Two-stage Loss, Direction-Prioritized
+**Keywords**: Jailbreak Attacks, Optimization-based Attacks, GCG, Two-stage Loss, Direction-Prioritized  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/tao-attack_toward_advanced_optimization-based_jailbreak_attacks_for_large_langua/](https://en.papernotes.org/ICLR2026/llm_safety/tao-attack_toward_advanced_optimization-based_jailbreak_attacks_for_large_langua/)  
 
 ## TL;DR
 Addressing three chronic issues in optimization-based jailbreak attacks (represented by GCG)—vulnerability to refusal responses, generation of "pseudo-harmful" content, and inefficient token updates—TAO-Attack employs a **two-stage loss function** (suppressing refusal first, then penalizing pseudo-harmfulness) combined with **Direction-Prioritized Token Optimization (DPTO)**. It achieves a 100% Attack Success Rate (ASR) on three aligned LLMs and significantly outperforms I-GCG with fewer iterations under stricter fixed-initialization settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ece06f695fd0ca9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-Training Quantization for Video Matting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XAXT7A8EWh](https://openreview.net/forum?id=XAXT7A8EWh)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Post-training quantization, Video matting, Optical flow prior, BN statistics correction, Low-bit quantization
+**Keywords**: Post-training quantization, Video matting, Optical flow prior, BN statistics correction, Low-bit quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/](https://en.papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/)  
 
 ## TL;DR
 This paper proposes PTQ4VM, the first post-training quantization framework specifically designed for video matting models. By utilizing a "Block-wise Initial Quantization + Global Affine Correction + Optical Flow Assistance" triad, it reduces errors by 10%–20% compared to existing PTQ methods under 4-bit settings, approaching full-precision performance while achieving an 8× reduction in computational cost.

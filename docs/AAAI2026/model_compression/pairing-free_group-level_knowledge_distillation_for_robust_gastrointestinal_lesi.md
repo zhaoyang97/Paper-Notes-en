@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 712396cb2fe1814b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/pairing-free_group-level_knowledge_distillation_for_robust_gastrointestinal_lesi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/pairing-free_group-level_knowledge_distillation_for_robust_gastrointestinal_lesi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pairing-free Group-level Knowledge Distillation for Robust Gastrointestinal Lesion Classification in White-Light Endoscopy
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.09209](https://arxiv.org/abs/2601.09209)  
 **Code**: [Huster-Hq/PaGKD](https://github.com/Huster-Hq/PaGKD)  
 **Area**: Medical Imaging / Endoscopy
-**Keywords**: Knowledge Distillation, Cross-modal Learning, White-Light Endoscopy, Narrow-Band Imaging, Pairing-free, Group-level Distillation, Gastrointestinal Lesion Classification
+**Keywords**: Knowledge Distillation, Cross-modal Learning, White-Light Endoscopy, Narrow-Band Imaging, Pairing-free, Group-level Distillation, Gastrointestinal Lesion Classification  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/pairing-free_group-level_knowledge_distillation_for_robust_gastrointestinal_lesi/](https://en.papernotes.org/AAAI2026/model_compression/pairing-free_group-level_knowledge_distillation_for_robust_gastrointestinal_lesi/)  
 
 ## TL;DR
 

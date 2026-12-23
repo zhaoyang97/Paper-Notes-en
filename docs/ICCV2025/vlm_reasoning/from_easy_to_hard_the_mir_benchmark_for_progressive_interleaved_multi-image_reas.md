@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d828271cb53240d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/from_easy_to_hard_the_mir_benchmark_for_progressive_interleaved_multi-image_reas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/from_easy_to_hard_the_mir_benchmark_for_progressive_interleaved_multi-image_reas/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Easy to Hard: The MIR Benchmark for Progressive Interleaved Multi-Image Reasoning
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.17040](https://arxiv.org/abs/2509.17040)  
 **Code**: [https://github.com/Shelly-coder239/MIRBench](https://github.com/Shelly-coder239/MIRBench)  
 **Area**: Multimodal VLM
-**Keywords**: multi-image reasoning, interleaved data, benchmark, curriculum learning, MLLM
+**Keywords**: multi-image reasoning, interleaved data, benchmark, curriculum learning, MLLM  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/from_easy_to_hard_the_mir_benchmark_for_progressive_interleaved_multi-image_reas/](https://en.papernotes.org/ICCV2025/vlm_reasoning/from_easy_to_hard_the_mir_benchmark_for_progressive_interleaved_multi-image_reas/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a78bd2ee4463ebe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/pre3_deterministic_pda_structured_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/pre3_deterministic_pda_structured_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pre³: Enabling Deterministic Pushdown Automata for Faster Structured LLM Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: a78bd2ee4463ebe4
 **Code**: [https://github.com/ModelTC/lightllm](https://github.com/ModelTC/lightllm)  
 **Area**: LLM/NLP  
 **Keywords**: Structured Generation, Constrained Decoding, Deterministic Pushdown Automata, JSON Generation, LLM Inference Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/pre3_deterministic_pda_structured_gen/](https://en.papernotes.org/ACL2025/llm_nlp/pre3_deterministic_pda_structured_gen/)  
 
 ## TL;DR
 Pre³ is proposed to transform LR(1) grammars into Deterministic Pushdown Automata (DPDA). By precomputing prefix-conditioned edges to eliminate runtime non-deterministic exploration, it significantly accelerates structured LLM generation, reducing per-token latency by up to 40% and improving throughput by up to 36%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07f3327adf357a36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/dac_prompt_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/dac_prompt_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAC: A Dynamic Attention-aware Approach for Task-Agnostic Prompt Compression
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.11942](https://arxiv.org/abs/2507.11942)  
 **Code**: [https://github.com/QQQ-yi/DAC](https://github.com/QQQ-yi/DAC)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: prompt compression, attention score, information entropy, task-agnostic, long context
+**Keywords**: prompt compression, attention score, information entropy, task-agnostic, long context  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/dac_prompt_compression/](https://en.papernotes.org/ACL2025/model_compression/dac_prompt_compression/)  
 
 ## TL;DR
 DAC proposes a dynamic attention-aware prompt compression method. By integrating information entropy and attention scores as token importance metrics, and dynamically perceiving the entropy shift during the compression process for fine-grained compression, it improves the average score by 1.33 points over SOTA methods on LongBench.

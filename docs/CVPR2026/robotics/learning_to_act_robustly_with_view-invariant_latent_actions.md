@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d5a555e99f635ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Act Robustly with View-Invariant Latent Actions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Learning_to_Act_Robustly_with_View-Invariant_Latent_Actions_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Robotics/Embodied AI  
-**Keywords**: View-Invariance, Latent Actions, Visuomotor Policy, Contrastive Learning, Robot Pre-training
+**Keywords**: View-Invariance, Latent Actions, Visuomotor Policy, Contrastive Learning, Robot Pre-training  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/](https://en.papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/)  
 
 ## TL;DR
 VILA proposes that view-invariance should not be imposed on the "visual representation of the entire scene," but rather solely on "action-related dynamic changes." It learns a compact latent action encoding adjacent frame changes via IDM/FDM, then uses ground-truth action sequences for action-guided weighted contrastive learning and structural alignment to align latent actions of the same movement across different views. Finally, this latent policy serves as a view-invariant encoder to condition downstream policies, achieving significantly higher robustness to unseen views and new tasks in both simulation and real-world experiments.

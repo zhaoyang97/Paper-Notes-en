@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f676c60e54cbc8a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Sample is Enough to Make Conformal Prediction Robust
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.16553](https://arxiv.org/abs/2506.16553)  
 **Code**: None  
 **Area**: Machine Learning / Uncertainty Quantification
-**Keywords**: conformal prediction, robustness, randomized smoothing, prediction sets, conformal risk control
+**Keywords**: conformal prediction, robustness, randomized smoothing, prediction sets, conformal risk control  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/](https://en.papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/)  
 
 ## TL;DR
 This paper proposes RCP1 (Robust Conformal Prediction with One sample), which certifies the conformal procedure itself rather than individual conformity scores. Requiring only a single randomly perturbed forward pass at inference, RCP1 yields smaller robust prediction sets than state-of-the-art methods that require 100 forward passes.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 960d3678972df5dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/gg-bbq_german_gender_bias_benchmark_for_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/gg-bbq_german_gender_bias_benchmark_for_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # GG-BBQ: German Gender Bias Benchmark for Question Answering
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 960d3678972df5dc
 **Code**: [github.com/shalakasatheesh/GG-BBQ](https://github.com/shalakasatheesh/GG-BBQ)  
 **Area**: Social Computing  
 **Keywords**: Gender Bias, German LLMs, Bias Benchmark, Question Answering, Fairness Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/gg-bbq_german_gender_bias_benchmark_for_question_answering/](https://en.papernotes.org/ACL2025/social_computing/gg-bbq_german_gender_bias_benchmark_for_question_answering/)  
 
 ## TL;DR
 

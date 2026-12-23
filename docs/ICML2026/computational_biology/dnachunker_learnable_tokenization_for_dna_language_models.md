@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4b3110f6906cc25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/dnachunker_learnable_tokenization_for_dna_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/dnachunker_learnable_tokenization_for_dna_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DNAChunker: Learnable Tokenization for DNA Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2601.03019](https://arxiv.org/abs/2601.03019)  
 **Code**: Not yet public  
 **Area**: Scientific Computing / Genomic Language Models  
-**Keywords**: DNA language models, learnable tokenization, adaptive chunking, masked language modeling, BiMamba
+**Keywords**: DNA language models, learnable tokenization, adaptive chunking, masked language modeling, BiMamba  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/dnachunker_learnable_tokenization_for_dna_language_models/](https://en.papernotes.org/ICML2026/computational_biology/dnachunker_learnable_tokenization_for_dna_language_models/)  
 
 ## TL;DR
 DNAChunker embeds an end-to-end learnable "dynamic chunker" into masked DNA language models. It compresses base-pair sequences into variable-length chunks via bidirectional Mamba encoding and cosine similarity boundary prediction. Combined with mask protection and residual gating to prevent information leakage, it outperforms 2.5B-scale multi-species pre-trained baselines on five genomic benchmarks using only 172M parameters and the human reference genome.

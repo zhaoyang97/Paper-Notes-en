@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dd6cbe369e7174e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/bayesian_attention_mechanism_a_probabilistic_framework_for_positional_encoding_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/bayesian_attention_mechanism_a_probabilistic_framework_for_positional_encoding_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Attention Mechanism: A Probabilistic Framework for Positional Encoding and Context Length Extrapolation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: dd6cbe369e7174e2
 **Code**: [https://github.com/ArthurSBianchessi/BAM](https://github.com/ArthurSBianchessi/BAM)  
 **Area**: Information Retrieval  
 **Keywords**: Bayesian Attention, Positional Encoding, Context Extrapolation, Generalized Gaussian Distribution, Long Context  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/bayesian_attention_mechanism_a_probabilistic_framework_for_positional_encoding_a/](https://en.papernotes.org/ICLR2026/information_retrieval/bayesian_attention_mechanism_a_probabilistic_framework_for_positional_encoding_a/)  
 
 ## TL;DR
 The paper reformulates positional encoding as a prior distribution within a Bayesian attention mechanism, unifying NoPE (uniform prior) and ALiBi (Laplace prior). It proposes a Generalized Gaussian Prior (GGD-BAM) that achieves perfect passkey retrieval at 500x training length with an addition of only 384 parameters.

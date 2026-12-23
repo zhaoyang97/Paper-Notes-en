@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8ee21393e6355470
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Evaluation Paradigms in IBP-based Certified Training
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 8ee21393e6355470
 **Code**: https://github.com/ada-research/CTRAIN  
 **Area**: Safety  
 **Keywords**: Interval Bound Propagation, Certified Training, Pareto Front, Multi-objective Bayesian Optimization, Robust-Accuracy trade-off  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/](https://en.papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/)  
 
 ## TL;DR
 The authors point out that comparing IBP-based certified training methods using "biased configurations" is unfair. They propose drawing the Pareto front for each method using multi-objective Bayesian hyperparameter search, proving that existing SOTA methods are generally under-tuned—CROWN-IBP clean accuracy can increase by approximately $6\%$, and MTL-IBP on Tiny ImageNet can simultaneously gain $\sim2\%$ in both clean and certified accuracy.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0e9314ee062b680b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # Note2Chat: Improving LLMs for Multi-Turn Clinical History Taking Using Medical Notes
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.21551](https://arxiv.org/abs/2601.21551)  
 **Code**: [GitHub](https://github.com/zhentingsheng/Note2Chat)  
 **Area**: Medical AI / Clinical Dialogue
-**Keywords**: Clinical history taking, multi-turn dialogue, large language models, medical notes, preference optimization, differential diagnosis
+**Keywords**: Clinical history taking, multi-turn dialogue, large language models, medical notes, preference optimization, differential diagnosis  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/](https://en.papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/)  
 
 ## TL;DR
 

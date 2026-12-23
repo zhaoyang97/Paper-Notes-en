@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59a07d138f86bad4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/flow_sampling_learning_to_sample_from_unnormalized_densities_via_denoising_condi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/flow_sampling_learning_to_sample_from_unnormalized_densities_via_denoising_condi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Sampling: Learning to Sample from Unnormalized Densities via Denoising Conditional Processes
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.03984](https://arxiv.org/abs/2605.03984)  
 **Code**: Not disclosed  
 **Area**: Diffusion Models / Sampling / Molecular Conformation Generation  
-**Keywords**: Diffusion Sampling, Flow Matching, Amortized Sampling, Riemannian Manifolds, Molecular Conformation
+**Keywords**: Diffusion Sampling, Flow Matching, Amortized Sampling, Riemannian Manifolds, Molecular Conformation  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/flow_sampling_learning_to_sample_from_unnormalized_densities_via_denoising_condi/](https://en.papernotes.org/ICML2026/computational_biology/flow_sampling_learning_to_sample_from_unnormalized_densities_via_denoising_condi/)  
 
 ## TL;DR
 This paper proposes Flow Sampling, which inverts the flow matching/diffusion model paradigm from "data-driven" to "noise-driven"—constructing a denoising diffusion drift conditioned on source noise samples. By using a detached model to sample $X_1$ on the interpolant and utilizing the energy gradient of $X_1$ as the regression target, it learns an efficient diffusion sampler under data-free conditions and naturally extends to constant-curvature Riemannian manifolds.

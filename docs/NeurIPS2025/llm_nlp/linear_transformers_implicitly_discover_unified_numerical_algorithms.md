@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 959445987722ed28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linear Transformers Implicitly Discover Unified Numerical Algorithms
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19702](https://arxiv.org/abs/2509.19702)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP
-**Keywords**: in-context learning, linear transformer, numerical algorithm discovery, matrix completion, Newton-Schulz
+**Keywords**: in-context learning, linear transformer, numerical algorithm discovery, matrix completion, Newton-Schulz  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/](https://en.papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/)  
 
 ## TL;DR
 After training linear Transformers on a masked block matrix completion task, algebraic analysis of the learned weights reveals that the models implicitly converge to the same two-line iterative update rule—EAGLE—under three fundamentally different computational constraints (centralized, distributed, and compute-limited). This rule achieves second-order convergence with only logarithmic dependence on the condition number.

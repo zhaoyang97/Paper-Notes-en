@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 77fbc9672badfe50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nemotron-CC: Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 77fbc9672badfe50
 **Institution**: NVIDIA  
 **Area**: LLM Pretraining / Pretraining Data  
 **Keywords**: Common Crawl, Data Quality, Classifier Ensembles, Synthetic Data, Long-Horizon Pretraining  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/](https://en.papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/)  
 
 ## TL;DR
 

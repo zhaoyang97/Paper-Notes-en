@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 66471d5cd642abb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/efficient-sam2_accelerating_sam2_with_object-aware_visual_encoding_and_memory_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/efficient-sam2_accelerating_sam2_with_object-aware_visual_encoding_and_memory_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient-SAM2: Accelerating SAM2 with Object-Aware Visual Encoding and Memory Retrieval
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 66471d5cd642abb0
 **Code**: [GitHub](https://github.com/jingjing0419/Efficient-SAM2)  
 **Area**: Video Segmentation / Model Acceleration  
 **Keywords**: SAM2, video object segmentation, post-training acceleration, sparse window routing, memory compression  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/efficient-sam2_accelerating_sam2_with_object-aware_visual_encoding_and_memory_re/](https://en.papernotes.org/ICLR2026/segmentation/efficient-sam2_accelerating_sam2_with_object-aware_visual_encoding_and_memory_re/)  
 
 ## TL;DR
 The study identifies that SAM2 exhibits sparse perception patterns similar to biological vision (the decoder focuses on the foreground while the encoder computes globally; only a few tokens in memory frames are effective and remain temporally consistent in saliency). Based on this, Efficient-SAM2 is proposed, eliminating redundant computation through Object-Aware Sparse Window Routing (SWR) and Sparse Memory Retrieval (SMR). This achieves a 1.68× end-to-end acceleration on SAM2.1-L with only a 1% accuracy loss.

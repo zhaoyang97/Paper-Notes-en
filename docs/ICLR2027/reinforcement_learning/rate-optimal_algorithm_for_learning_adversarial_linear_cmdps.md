@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 2e848c8bdd1b8746
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rate-Optimal Algorithm for Learning Adversarial Linear CMDPs
 
 **Conference**: ICLR 2027  
@@ -20,6 +23,7 @@ content_hash: 2e848c8bdd1b8746
 **OpenReview**: [https://openreview.net/forum?id=EBhtPdtKOL](https://openreview.net/forum?id=EBhtPdtKOL)  
 **Area**: Reinforcement Learning  
 **Keywords**: Adversarial Linear CMDP, Safe Reinforcement Learning, Primal-Dual Optimization, Adaptive FTRL, Hard Constraint Violation  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps/](https://en.papernotes.org/ICLR2027/reinforcement_learning/rate-optimal_algorithm_for_learning_adversarial_linear_cmdps/)  
 
 ## TL;DR
 This paper introduces a model-free, Slater-free primal-dual algorithm for episodic adversarial linear CMDPs with unknown transitions, achieving rate-optimal $\widetilde{\mathcal{O}}(\sqrt{K})$ regret, cumulative constraint violation, and hard constraint violation with $|\mathcal{S}|$-independent complexity by eliminating policy mixing through adaptive FTRL, adaptively regularized exponential Lyapunov dual updates, and polynomial dual clipping.

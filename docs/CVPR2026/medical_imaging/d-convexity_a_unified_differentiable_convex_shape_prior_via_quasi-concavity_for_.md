@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43fc1cafdf25bf6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-Convexity: A Unified Differentiable Convex Shape Prior via Quasi-Concavity for Data-driven Image Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.19210](https://arxiv.org/abs/2605.19210)  
 **Code**: https://github.com/ShengzheC/D-Convexity (Available)  
 **Area**: Medical Image / Image Segmentation / Shape Prior  
-**Keywords**: Convex shape prior, Quasi-concavity, Differentiable segmentation, Retinal segmentation, Level set
+**Keywords**: Convex shape prior, Quasi-concavity, Differentiable segmentation, Retinal segmentation, Level set  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/](https://en.papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/)  
 
 ## TL;DR
 The "convex segmentation" prior is reformulated from a global constraint on binary sets into a **quasi-concavity** constraint on the network's output probability map $u$. This yields a threshold-free, differentiable, and densely computable convexity loss. Further, a Convex Gradient Projection Module (CGPM) is used to enforce hard convexity during inference. The method consistently improves Dice/IoU and reduces Hausdorff distance for near-convex structures such as retinal and cardiac anatomy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3eb0bd224d8e9ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/magnitude_matters_a_superior_class_of_similarity_metrics_for_holistic_semantic_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/magnitude_matters_a_superior_class_of_similarity_metrics_for_holistic_semantic_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # Magnitude Matters: A Superior Class of Similarity Metrics for Holistic Semantic Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.19323](https://arxiv.org/abs/2509.19323)  
 **Code**: To be released (MIT License)  
 **Area**: Information Retrieval
-**Keywords**: Similarity Metrics, Sentence Embeddings, Anisotropy, Overlap Similarity, Hyperbolic Tangent Similarity
+**Keywords**: Similarity Metrics, Sentence Embeddings, Anisotropy, Overlap Similarity, Hyperbolic Tangent Similarity  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/magnitude_matters_a_superior_class_of_similarity_metrics_for_holistic_semantic_u/](https://en.papernotes.org/AAAI2026/information_retrieval/magnitude_matters_a_superior_class_of_similarity_metrics_for_holistic_semantic_u/)  
 
 ## TL;DR
 

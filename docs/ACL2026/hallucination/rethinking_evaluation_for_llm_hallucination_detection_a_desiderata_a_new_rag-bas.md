@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b1622f46112ab80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Evaluation for LLM Hallucination Detection: A Desiderata, A New RAG-based Benchmark, New Insights
 
 **Conference**: ACL2026  
 **arXiv**: [2605.11330](https://arxiv.org/abs/2605.11330)  
 **Code**: https://github.com/amazon-science/hallucination-benchmark-trivialplus  
 **Area**: Hallucination Detection  
-**Keywords**: RAG Hallucination Detection, Long Context Evaluation, Label Noise, Trivia++, LLM-as-a-Judge
+**Keywords**: RAG Hallucination Detection, Long Context Evaluation, Label Noise, Trivia++, LLM-as-a-Judge  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/](https://en.papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/)  
 
 ## TL;DR
 This paper redefines seven requirements for RAG hallucination detection benchmarks and constructs Trivia++, a new benchmark featuring long contexts, multi-round human annotations, and realistic noisy labels. The study finds that existing detectors perform significantly below ideal levels on organic RAG hallucinations.

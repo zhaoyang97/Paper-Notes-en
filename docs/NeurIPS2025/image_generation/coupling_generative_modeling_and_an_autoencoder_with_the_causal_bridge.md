@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2909dfbbdd3fefcf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/coupling_generative_modeling_and_an_autoencoder_with_the_causal_bridge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/coupling_generative_modeling_and_an_autoencoder_with_the_causal_bridge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coupling Generative Modeling and an Autoencoder with the Causal Bridge
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25599](https://arxiv.org/abs/2509.25599)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Generative Models / Proxy Variables
-**Keywords**: causal bridge, proxy variable, unobserved confounder, autoencoder, treatment effect, survival analysis
+**Keywords**: causal bridge, proxy variable, unobserved confounder, autoencoder, treatment effect, survival analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/coupling_generative_modeling_and_an_autoencoder_with_the_causal_bridge/](https://en.papernotes.org/NeurIPS2025/image_generation/coupling_generative_modeling_and_an_autoencoder_with_the_causal_bridge/)  
 
 ## TL;DR
 In the presence of unobserved confounders, this paper proposes coupling a generative model with an autoencoder to improve estimation of the causal bridge function—sharing statistical strength across treatment, control, and outcome variables via a shared encoder—and extends the framework to survival analysis.

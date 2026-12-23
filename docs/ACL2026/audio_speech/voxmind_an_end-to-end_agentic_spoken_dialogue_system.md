@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6f04d5fc49f129c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/voxmind_an_end-to-end_agentic_spoken_dialogue_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/voxmind_an_end-to-end_agentic_spoken_dialogue_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoxMind: An End-to-End Agentic Spoken Dialogue System
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15710](https://arxiv.org/abs/2604.15710)  
 **Code**: [GitHub](https://github.com/MM-Speech/VoxMind)  
 **Area**: Dialogue Systems / Agent  
-**Keywords**: End-to-end spoken dialogue, Tool calling, Think-before-Speak mechanism, Multi-agent dynamic tool management, Speech Agent
+**Keywords**: End-to-end spoken dialogue, Tool calling, Think-before-Speak mechanism, Multi-agent dynamic tool management, Speech Agent  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/voxmind_an_end-to-end_agentic_spoken_dialogue_system/](https://en.papernotes.org/ACL2026/audio_speech/voxmind_an_end-to-end_agentic_spoken_dialogue_system/)  
 
 ## TL;DR
 

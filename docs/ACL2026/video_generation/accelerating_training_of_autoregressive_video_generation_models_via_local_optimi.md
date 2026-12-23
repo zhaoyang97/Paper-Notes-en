@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddb98078a271d297
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Training of Autoregressive Video Generation Models via Local Optimization with Representation Continuity
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.07402](https://arxiv.org/abs/2604.07402)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Autoregressive video generation, training acceleration, local optimization, representation continuity, Lipschitz continuity
+**Keywords**: Autoregressive video generation, training acceleration, local optimization, representation continuity, Lipschitz continuity  
+**Web**: [https://en.papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/](https://en.papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/)  
 
 ## TL;DR
 The authors propose the Local Optimization + Representation Continuity (ReCo) training strategy. By optimizing within local windows and constraining smooth transitions of hidden states, they achieve a 2x acceleration in training autoregressive video generation models without sacrificing generation quality.

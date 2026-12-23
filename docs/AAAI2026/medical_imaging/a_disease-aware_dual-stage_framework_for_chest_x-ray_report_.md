@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b8ca91d9dc810c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/a_disease-aware_dual-stage_framework_for_chest_x-ray_report_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/a_disease-aware_dual-stage_framework_for_chest_x-ray_report_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Disease-Aware Dual-Stage Framework for Chest X-ray Report Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12259](https://arxiv.org/abs/2511.12259)  
 **Code**: None  
 **Area**: Medical Imaging / Report Generation
-**Keywords**: chest X-ray report generation, disease-aware semantic tokens, visual-language alignment, retrieval-augmented generation, state space models
+**Keywords**: chest X-ray report generation, disease-aware semantic tokens, visual-language alignment, retrieval-augmented generation, state space models  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/a_disease-aware_dual-stage_framework_for_chest_x-ray_report_/](https://en.papernotes.org/AAAI2026/medical_imaging/a_disease-aware_dual-stage_framework_for_chest_x-ray_report_/)  
 
 ## TL;DR
 

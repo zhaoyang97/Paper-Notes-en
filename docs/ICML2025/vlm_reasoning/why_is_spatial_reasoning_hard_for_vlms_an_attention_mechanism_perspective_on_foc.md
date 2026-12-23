@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43511094906284c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/vlm_reasoning/why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/vlm_reasoning/why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.01773](https://arxiv.org/abs/2503.01773)  
 **Code**: [github.com/shiqichen17/AdaptVis](https://github.com/shiqichen17/AdaptVis)  
 **Area**: Multimodal VLM  
-**Keywords**: Spatial Reasoning, Attention Mechanism, VLM Interpretability, Confidence-aware Decoding, Attention Intervention
+**Keywords**: Spatial Reasoning, Attention Mechanism, VLM Interpretability, Confidence-aware Decoding, Attention Intervention  
+**Web**: [https://en.papernotes.org/ICML2025/vlm_reasoning/why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/](https://en.papernotes.org/ICML2025/vlm_reasoning/why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/)  
 
 ## TL;DR
 

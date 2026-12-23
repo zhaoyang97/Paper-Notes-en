@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8d7c582a5617a1c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Multimodal Language Models as Visual Assistants for Visually Impaired Users
 
 **Conference**: ACL 2025  
@@ -25,7 +28,8 @@ content_hash: 8d7c582a5617a1c3
 **Authors**: Antonia Karamolegkou, Malvina Nikandrou, Georgios Pantazopoulos, Danae Sanchez Villegas, Phillip Rust, Ruchira Dhar, Daniel Hershcovich, Anders Søgaard  
 **Institutions**: University of Copenhagen, Heriot-Watt University  
 **Area**: Multimodal Large Language Models / Assistive Technologies  
-**Keywords**: Visual Assistance, Visually Impaired Users, MLLM Evaluation, Braille Recognition, Cultural Sensitivity, Multilingual VQA, Video Understanding
+**Keywords**: Visual Assistance, Visually Impaired Users, MLLM Evaluation, Braille Recognition, Cultural Sensitivity, Multilingual VQA, Video Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/](https://en.papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/)  
 
 ## TL;DR
 

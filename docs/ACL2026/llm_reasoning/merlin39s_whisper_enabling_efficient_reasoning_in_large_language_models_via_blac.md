@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fca9790575c28a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Merlin's Whisper: Enabling Efficient Reasoning in Large Language Models via Black-box Persuasive Prompting
 
 **Conference**: ACL2026  
 **arXiv**: [2510.10528](https://arxiv.org/abs/2510.10528)  
 **Code**: https://github.com/hemingkx/Whisper  
 **Area**: LLM Reasoning Efficiency / Prompt Optimization  
-**Keywords**: Reasoning compression, black-box prompting, persuasive prompting, overthinking, LRM efficiency
+**Keywords**: Reasoning compression, black-box prompting, persuasive prompting, overthinking, LRM efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/](https://en.papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/)  
 
 ## TL;DR
 Whisper models the problem of "reducing thinking without sacrificing accuracy" in Large Reasoning Models (LRMs) as black-box persuasive prompting. By automatically generating and iteratively filtering prompt suffixes through multiple perspectives, it significantly reduces output tokens on Qwen3, DeepSeek-R1-Distill, and Claude/Gemini APIs while maintaining reasoning accuracy.

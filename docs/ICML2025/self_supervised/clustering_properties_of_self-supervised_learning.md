@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1f9e5532d461884a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReSA: Clustering Properties of Self-Supervised Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18452](https://arxiv.org/abs/2501.18452)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: self-supervised learning, clustering properties, ReSA, positive feedback, Sinkhorn-Knopp
+**Keywords**: self-supervised learning, clustering properties, ReSA, positive feedback, Sinkhorn-Knopp  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/](https://en.papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/)  
 
 ## TL;DR
 This work systematically analyzes the clustering properties of various components in JEA-based SSL. It discovers that the encoding possesses superior and more stable clustering capabilities compared to the embedding and hidden layers of the projector. Based on this, ReSA (Representation Self-Assignment) is proposed to utilize encoding clustering information to guide embedding learning, forming a positive-feedback SSL framework that significantly outperforms SOTA on multiple standard benchmarks.

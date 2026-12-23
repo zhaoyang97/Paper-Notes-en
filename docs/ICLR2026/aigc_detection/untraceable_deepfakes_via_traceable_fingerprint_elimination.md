@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2215f13755621dbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Untraceable DeepFakes via Traceable Fingerprint Elimination
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LkWsQ3Tawx](https://openreview.net/forum?id=LkWsQ3Tawx)  
 **Area**: AIGC Detection / DeepFake Attribution / Adversarial Attacks  
-**Keywords**: DeepFake attribution, model fingerprint, multiplicative attack, anti-forensics, black-box attack
+**Keywords**: DeepFake attribution, model fingerprint, multiplicative attack, anti-forensics, black-box attack  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/](https://en.papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/)  
 
 ## TL;DR
 This paper points out that existing attacks to evade attribution are "additive"—they only obscure but cannot eliminate the model fingerprints left by generative models in images, making them vulnerable to adversarial training. The authors propose a "multiplicative attack" that uses an adversarial network trained solely on real data to eliminate fingerprints at the source. It achieves an average Attack Success Rate (ASR) of 97.08% across 12 generative models and 6 attribution models, exceeding 72.39% even when facing defenses.

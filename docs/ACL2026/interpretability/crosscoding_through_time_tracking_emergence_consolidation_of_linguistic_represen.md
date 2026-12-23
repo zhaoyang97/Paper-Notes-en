@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d2ec15c49e7b7dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Crosscoding Through Time: Tracking Emergence & Consolidation Of Linguistic Representations Throughout LLM Pretraining
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.05291](https://arxiv.org/abs/2509.05291)  
 **Code**: [github.com/bayazitdeniz/crosscoding-through-time](https://github.com/bayazitdeniz/crosscoding-through-time)  
 **Area**: LLM Interpretability / Training Dynamics / Representation Learning  
-**Keywords**: sparse crosscoder, pretraining dynamics, RelIE, causal attribution, syntax concept emergence
+**Keywords**: sparse crosscoder, pretraining dynamics, RelIE, causal attribution, syntax concept emergence  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/](https://en.papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/)  
 
 ## TL;DR
 By training a shared feature dictionary across multiple pretraining checkpoints of the same LLM using a sparse crosscoder, this work proposes the Relative Indirect Effect (RelIE) to measure how the causal importance of individual features "emerges, persists, or vanishes" over token counts. This study provides the first observation of the concept-level evolutionary trajectory in Pythia, OLMo, and BLOOM—from "specific subword detectors" to "internalized abstract syntactic/cross-lingual detectors."

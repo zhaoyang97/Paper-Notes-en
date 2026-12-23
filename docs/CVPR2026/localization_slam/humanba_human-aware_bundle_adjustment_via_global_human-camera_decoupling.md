@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 276bdfe0dbb65c97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanBA: Human-Aware Bundle Adjustment via Global Human-Camera Decoupling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_HumanBA_Human-Aware_Bundle_Adjustment_via_Global_Human-Camera_Decoupling_CVPR_2026_paper.html)  
 **Code**: https://github.com/MartaYang/HumanBA  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Global Human Reconstruction, SLAM, Bundle Adjustment, Motion Decoupling, Monocular Video
+**Keywords**: Global Human Reconstruction, SLAM, Bundle Adjustment, Motion Decoupling, Monocular Video  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/](https://en.papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/)  
 
 ## TL;DR
 To address the failure of traditional SLAM in monocular videos where the foreground human occupies most of the frame, HumanBA treats humans not as dynamic distractions to be masked, but as structured landmarks. It uses HMR to estimate human motion and subtracts it from observed trajectories to obtain "pseudo-static" human joint landmarks. These landmarks, adaptively weighted by motion stability, are integrated into Bundle Adjustment (BA). This allows camera poses and global human reconstruction to mutually enhance each other during iteration, reducing trajectory errors for both on EMDB2 / SLOPER4D.

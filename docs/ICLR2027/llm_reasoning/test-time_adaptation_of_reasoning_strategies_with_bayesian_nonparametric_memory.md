@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: a75f3aefcff523e3
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Adaptation of Reasoning Strategies with Bayesian Nonparametric Memory
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.06516](https://arxiv.org/abs/2610.06516)  
 **OpenReview**: [https://openreview.net/forum?id=1yBVddIkKK](https://openreview.net/forum?id=1yBVddIkKK)  
 **Area**: Reasoning  
-**Keywords**: test-time adaptation, Bayesian nonparametric memory, metacognitive reasoning, Hierarchical Dirichlet Process, online strategy retrieval
+**Keywords**: test-time adaptation, Bayesian nonparametric memory, metacognitive reasoning, Hierarchical Dirichlet Process, online strategy retrieval  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/](https://en.papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/)  
 
 ## TL;DR
 This paper introduces Bayesian Cheatsheet, a structured external memory that organizes cross-domain LLM reasoning behaviors via a Hierarchical Dirichlet Process Gaussian Mixture Model (HDP-GMM) and adapts online through additive sufficient statistics and periodic collapsed Gibbs refitting, consistently outperforming existing adaptive memory baselines on AIME'25, Omni-MATH, and PhysReason.

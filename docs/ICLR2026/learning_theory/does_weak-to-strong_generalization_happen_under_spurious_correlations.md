@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c6d2aa17b0d63f19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Weak-to-strong Generalization Happen under Spurious Correlations?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c6d2aa17b0d63f19
 **Code**: TBD  
 **Area**: learning theory / weak-to-strong generalization  
 **Keywords**: weak-to-strong generalization, superalignment, spurious correlations, group imbalance, ridgeless regression, proportional asymptotics  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/](https://en.papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/)  
 
 ## TL;DR
 This paper provides the first precise theoretical characterization of Weak-to-Strong (W2S) generalization on downstream tasks with spurious correlations. It demonstrates that W2S inevitably occurs when the minority group proportions in the weak teacher's labeled data and the unlabeled data are equal ($\eta_u=\eta_\ell$); otherwise, the W2S gain decays by $(\eta_u-\eta_\ell)^2$ or even fails. Based on this, a simple remedy algorithm named "High-confidence Subset + Generalized Cross-Entropy Retraining" is proposed, which consistently improves W2S across 10 teacher-student pairs without requiring group labels.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 050521ba6b7de28f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoFAR: Geography-Informed Frequency-Aware Super-Resolution for Climate Data
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 050521ba6b7de28f
 **Code**: https://eceo-epfl.github.io/GeoFAR/  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Climate Downscaling, Super-Resolution, Frequency-Aware Representation, Geographic Implicit Representation, Complex Terrain  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/](https://en.papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/)  
 
 ## TL;DR
 GeoFAR decomposes the low-frequency bias in climate super-resolution into two problems: "under-represented frequency components" and "missing geographical conditions." It utilizes DCT frequency convolutional kernels to extract fine-grained frequency band representations and modulates these representations pixel-wise using a geographic implicit representation (Geo-INR) composed of longitude, latitude, and elevation. This approach significantly reduces high-frequency errors and prediction biases in complex terrain across multi-scale climate downscaling tasks such as ERA5, PRISM, and CERRA.

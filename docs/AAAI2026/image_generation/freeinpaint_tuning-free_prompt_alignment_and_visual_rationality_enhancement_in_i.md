@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 811e8cdacda8e428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeInpaint: Tuning-free Prompt Alignment and Visual Rationality Enhancement in Image Inpainting
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.21104](https://arxiv.org/abs/2512.21104)  
 **Code**: [https://github.com/CharlesGong12/FreeInpaint](https://github.com/CharlesGong12/FreeInpaint)  
 **Area**: Image Generation
-**Keywords**: Image Inpainting, Diffusion Models, Training-free Guidance, Initial Noise Optimization, Prompt Alignment
+**Keywords**: Image Inpainting, Diffusion Models, Training-free Guidance, Initial Noise Optimization, Prompt Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/](https://en.papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/)  
 
 ## TL;DR
 

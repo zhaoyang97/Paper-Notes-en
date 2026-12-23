@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 76f7a5e6128f7072
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ego-InBetween: Generating Object State Transitions in Ego-Centric Videos
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 76f7a5e6128f7072
 **Code**: None  
 **Area**: Video Generation  
 **Keywords**: Egocentric video, object state transition, video interpolation, vision-language model, frame-level condition injection  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/](https://en.papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/)  
 
 ## TL;DR
 Addressing the new task of "generating intermediate frames to smoothly transition an object from an initial to a final state given an initial frame, a target frame, and an action instruction" (EIVST), EgoIn first uses a fine-tuned TransitionVLM to reason through the number of steps and their respective time intervals. These conditions are then injected frame-by-frame into a diffusion interpolation model, supplemented by object positioning auxiliary supervision to maintain object appearance consistency. It significantly leads in FVD and other metrics across four egocentric and robotic manipulation datasets.

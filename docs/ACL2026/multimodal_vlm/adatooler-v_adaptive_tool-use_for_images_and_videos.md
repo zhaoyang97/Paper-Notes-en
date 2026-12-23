@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4bf938f3a5c21589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaTooler-V: Adaptive Tool-Use for Images and Videos
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 4bf938f3a5c21589
 **Code**: https://github.com/CYWang735/AdaTooler-V  
 **Area**: Multimodal VLM / Tool-use / Reinforcement Learning  
 **Keywords**: Multimodal Reasoning, Adaptive Tool-use, AT-GRPO, Tool Benefit Score, V* bench  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/](https://en.papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/)  
 
 ## TL;DR
 This paper identifies a widespread **blind tool-use** problem in existing "thinking with images" MLLMs—models tend to force zoom-in or frame extraction for all visual questions, resulting in overthinking that degrades accuracy and increases inference costs. To address this, the authors propose AdaTooler-V, which introduces the AT-GRPO reinforcement learning algorithm. By using a sample-level Tool Benefit Score to dynamically adjust reward scales (encouraging tool use when effective and penalizing it when unnecessary), a 7B model achieves 89.8% on the V* high-resolution benchmark, surpassing GPT-4o and Gemini 1.5 Pro.

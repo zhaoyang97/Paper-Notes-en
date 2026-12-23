@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73711f1bcf91cd4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking in Structures: Evaluating Spatial Intelligence in Constraint-Governed Spaces
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07864](https://arxiv.org/abs/2602.07864)  
 **Code**: https://ssi-bench.github.io  
 **Area**: Multimodal VLM  
-**Keywords**: Spatial Intelligence, Structured Reasoning, Ordering VQA, VLM Benchmark, 3D Constraints
+**Keywords**: Spatial Intelligence, Structured Reasoning, Ordering VQA, VLM Benchmark, 3D Constraints  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/](https://en.papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/)  
 
 ## TL;DR
 The authors construct SSI-Bench, a benchmark consisting of 1,000 ordering-based VQA questions focused on "constrained structured spaces" (real 3D structures like roofs, bridges, and towers). It requires VLMs to provide a complete permutation of 3–4 candidate components based on geometric or topological criteria. Evaluations of 31 VLMs reveal that the strongest closed-source model, Gemini-3-Flash, achieves only 33.6%, and the best open-source model, GLM-4.6V, reaches 22.2%, while humans achieve 91.6%. This highlights the lack of consistent spatial reasoning capabilities in current VLMs within real 3D scenes governed by joint geometric, connectivity, and physical feasibility constraints.

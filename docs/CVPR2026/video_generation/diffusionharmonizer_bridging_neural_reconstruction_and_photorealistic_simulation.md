@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 317d5f20b0e9135b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffusionHarmonizer: Bridging Neural Reconstruction and Photorealistic Simulation with Online Diffusion Enhancer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DiffusionHarmonizer_Bridging_Neural_Reconstruction_and_Photorealistic_Simulation_with_Online_Diffusion_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Video Generation  
-**Keywords**: Neural Reconstruction, Online Simulation, One-step Diffusion, Temporal Consistency, Shadow Synthesis, Data Synthesis Pipeline
+**Keywords**: Neural Reconstruction, Online Simulation, One-step Diffusion, Temporal Consistency, Shadow Synthesis, Data Synthesis Pipeline  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/](https://en.papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/)  
 
 ## TL;DR
 The authors transform a pre-trained multi-step image diffusion model into a "single-step, deterministic, temporally-conditioned" enhancer. Combined with a five-way data pipeline specializing in "artifact-ridden rendering ↔ realistic photo" pairs, it enhances simulation frames reconstructed via NeRF/3DGS (characterized by artifacts and lighting mismatches) into temporally coherent, high-realism visuals in real-time. In user studies, 84.28% of participants preferred this method.

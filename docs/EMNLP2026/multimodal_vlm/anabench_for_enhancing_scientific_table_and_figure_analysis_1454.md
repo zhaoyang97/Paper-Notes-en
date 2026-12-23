@@ -13,12 +13,16 @@ date: 2026-11-10
 content_hash: 5d5fcea6cf2391b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnaBench for Enhancing Scientific Table & Figure Analysis
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1454/)  
 **Area**: Multimodal VLM  
-**Keywords**: scientific table & figure analysis, multi-agent collaboration, ANABENCH benchmark, modular reinforcement learning, multimodal long-context reasoning
+**Keywords**: scientific table & figure analysis, multi-agent collaboration, ANABENCH benchmark, modular reinforcement learning, multimodal long-context reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/)  
 
 ## TL;DR
 This paper introduces ANABENCH, a large-scale benchmark of 63,178 instances across 9 scientific domains and 170 subdisciplines categorized along seven complexity dimensions, and proposes ANAGENT, a four-agent collaborative framework (PLANNER, EXPERT, SOLVER, CRITIC) with modular SFT and GRPO training that outperforms baselines by up to +42.12%.

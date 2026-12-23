@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5e1bc0cea74e913
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/target_refocusing_via_attention_redistribution_for_open-vocabulary_semantic_segm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/target_refocusing_via_attention_redistribution_for_open-vocabulary_semantic_segm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Target Refocusing via Attention Redistribution for Open-Vocabulary Semantic Segmentation: An Explainability Perspective
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16170](https://arxiv.org/abs/2511.16170)  
 **Code**: [github.com/liblacklucy/RF-CLIP](https://github.com/liblacklucy/RF-CLIP)  
 **Area**: Segmentation
-**Keywords**: Open-vocabulary semantic segmentation, CLIP, attention redistribution, distraction phenomenon, training-free
+**Keywords**: Open-vocabulary semantic segmentation, CLIP, attention redistribution, distraction phenomenon, training-free  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/target_refocusing_via_attention_redistribution_for_open-vocabulary_semantic_segm/](https://en.papernotes.org/AAAI2026/segmentation/target_refocusing_via_attention_redistribution_for_open-vocabulary_semantic_segm/)  
 
 ## TL;DR
 

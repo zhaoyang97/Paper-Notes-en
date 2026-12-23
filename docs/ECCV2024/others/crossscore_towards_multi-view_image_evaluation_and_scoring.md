@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c201b7fd6786ff4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossScore: Towards Multi-View Image Evaluation and Scoring
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.14409](https://arxiv.org/abs/2404.14409)  
 **Code**: Yes ([https://crossscore.active.vision](https://crossscore.active.vision))  
 **Area**: Others  
-**Keywords**: Image Quality Assessment, Cross-Reference Evaluation, Novel View Synthesis, Cross-Attention, Self-Supervising
+**Keywords**: Image Quality Assessment, Cross-Reference Evaluation, Novel View Synthesis, Cross-Attention, Self-Supervising  
+**Web**: [https://en.papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/](https://en.papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/)  
 
 ## TL;DR
 

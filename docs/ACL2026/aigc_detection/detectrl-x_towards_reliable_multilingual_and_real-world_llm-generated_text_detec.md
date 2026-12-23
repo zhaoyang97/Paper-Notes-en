@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e07267e25c9d8e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection
 
 **Conference**: ACL2026  
 **arXiv**: [2605.15518](https://arxiv.org/abs/2605.15518)  
 **Code**: https://github.com/AIDC-AI/Marco-LLM/tree/main/DetectRL-X  
 **Area**: AIGC Detection / LLM-Generated Text Detection  
-**Keywords**: LLM-Generated Text Detection, Multilingual Robustness, Ternary Classification, Attack Evaluation, DetectRL-X
+**Keywords**: LLM-Generated Text Detection, Multilingual Robustness, Ternary Classification, Attack Evaluation, DetectRL-X  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/](https://en.papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/)  
 
 ## TL;DR
 DetectRL-X constructs a benchmark containing 3.456 million samples across multiple languages, domains, attacks, and lengths with parallel binary/ternary classification, proving that existing detectors still have significant robustness gaps in real-world multilingual and human-AI collaborative writing scenarios.

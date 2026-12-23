@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: d02c71add88b9eef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/flare_feed-forward_geometry_appearance_and_camera_estimation_from_uncalibrated_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/flare_feed-forward_geometry_appearance_and_camera_estimation_from_uncalibrated_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLARE: Feed-forward Geometry, Appearance and Camera Estimation from Uncalibrated Sparse Views
+
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/flare_feed-forward_geometry_appearance_and_camera_estimation_from_uncalibrated_s/](https://en.papernotes.org/CVPR2025/3d_reconstruction/flare_feed-forward_geometry_appearance_and_camera_estimation_from_uncalibrated_s/)  
 
 ## TL;DR
 

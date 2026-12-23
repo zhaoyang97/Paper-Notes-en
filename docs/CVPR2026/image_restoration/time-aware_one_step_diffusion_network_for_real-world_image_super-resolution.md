@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5fb306add55ee22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-Aware One Step Diffusion Network for Real-World Image Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.html)  
 **Code**: https://github.com/zty557/TADSR  
 **Area**: Image Restoration / Diffusion Models  
-**Keywords**: Real-world SR, One-step Diffusion, Variational Score Distillation, Time-aware, Fidelity-Realism Trade-off
+**Keywords**: Real-world SR, One-step Diffusion, Variational Score Distillation, Time-aware, Fidelity-Realism Trade-off  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/](https://en.papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/)  
 
 ## TL;DR
 TADSR identifies that existing one-step diffusion SR methods fix the student's timestep at 999, wasting the diverse generative priors of Stable Diffusion (SD) across different timesteps. It introduces a time embedding to the VAE encoder, allowing the same image to encode different latents based on the timestep, and utilizes a mapping function to bind student and teacher timesteps. This enables consistent generative guidance in a single step and allows for seamless adjustment between fidelity and realism by simply tuning $t_s$, achieving SOTA performance on non-reference metrics across multiple real and synthetic datasets.

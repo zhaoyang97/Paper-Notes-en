@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7af9225e1c34b342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forget Many, Forget Right: Scalable and Precise Concept Unlearning in Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7af9225e1c34b342
 **Code**: [https://github.com/kaiyuan02415/scapre](https://github.com/kaiyuan02415/scapre)  
 **Area**: Image Generation / Diffusion Model Concept Unlearning  
 **Keywords**: concept unlearning, diffusion model, closed-form editing, cross-attention, mutual information  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/](https://en.papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/)  
 
 ## TL;DR
 ScaPre utilizes a training-free and data-free closed-form solution to simultaneously address "update conflicts" and "collateral damage to similar concepts" in large-scale concept unlearning. It stably forgets 50 concepts within 120 seconds, unlearning 5 times more concepts than the strongest baseline without degrading generation quality.

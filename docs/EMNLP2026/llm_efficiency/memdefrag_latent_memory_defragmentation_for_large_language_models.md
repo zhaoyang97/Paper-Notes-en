@@ -8,6 +8,9 @@ tags:
 content_hash: f66c1a9252ddd3e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemDefrag: Latent Memory Defragmentation for Large Language Models
 
 **Title**: MemDefrag: Latent Memory Defragmentation for Large Language Models<br>
@@ -15,7 +18,8 @@ content_hash: f66c1a9252ddd3e4
 **Affiliation**: Kyoto University, LIGHTSPEED, Independent Researcher<br>
 **Paper**: https://aclanthology.org/2026.emnlp-main.1043/<br>
 **Code**: [https://github.com/ryehr/MemDefrag](https://github.com/ryehr/MemDefrag)<br>
-**Area**: LLM Efficiency<br>
+**Area**: LLM Efficiency<br>  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/](https://en.papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/)  
 
 ## TL;DR
 MemDefrag identifies inherent target memory density in middle transformer layers and introduces a training-free inference-time defragmentation and informativeness-guided proportional forgetting framework, effectively resolving positional distortion and retrieval noise in lifelong latent memory LLMs.

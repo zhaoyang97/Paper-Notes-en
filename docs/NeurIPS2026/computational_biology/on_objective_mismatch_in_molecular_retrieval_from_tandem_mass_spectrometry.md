@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2602165070000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Objective Mismatch in Molecular Retrieval from Tandem Mass Spectrometry
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.16507](https://arxiv.org/abs/2602.16507)  
 **Code**: [https://github.com/gdewael/ms-mole](https://github.com/gdewael/ms-mole)  
 **Area**: Computational Biology  
-**Keywords**: tandem mass spectrometry, molecular retrieval, molecular fingerprints, objective mismatch, Bayes-risk and regret bounds
+**Keywords**: tandem mass spectrometry, molecular retrieval, molecular fingerprints, objective mismatch, Bayes-risk and regret bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/](https://en.papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/)  
 
 ## TL;DR
 This paper investigates the objective mismatch between fingerprint prediction accuracy and downstream candidate retrieval (HR@k) in tandem mass spectrometry from a decision-theoretic perspective, deriving tight regret bounds driven by candidate similarity bands and aleatoric uncertainty, and demonstrating an inherent Pareto trade-off.

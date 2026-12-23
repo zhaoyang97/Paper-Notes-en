@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a365cc86d3d02fbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agents Under Siege: Breaking Pragmatic Multi-Agent LLM Systems with Optimized Prompt Attacks
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.00218](https://arxiv.org/abs/2504.00218)  
 **Code**: None  
 **Area**: LLM Agent / LLM Security  
-**Keywords**: Multi-agent security, jailbreak attacks, permutation invariance, minimum-cost maximum-flow, adversarial prompt propagation
+**Keywords**: Multi-agent security, jailbreak attacks, permutation invariance, minimum-cost maximum-flow, adversarial prompt propagation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/](https://en.papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/)  
 
 ## TL;DR
 This paper is the first to systematically study adversarial attacks in realistic multi-agent LLM systems featuring bandwidth constraints, latency, and security mechanisms. It proposes attack methods based on Minimum-Cost Maximum-Flow (MCMF) topological optimization and Permutation-Invariant Evasion Loss (PIEL), achieving up to a 7-fold increase in success rate compared to traditional attacks across multiple LLM architectures.

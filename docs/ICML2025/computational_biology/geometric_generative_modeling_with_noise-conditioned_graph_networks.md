@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c0398685fd1be91a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/geometric_generative_modeling_with_noise-conditioned_graph_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/geometric_generative_modeling_with_noise-conditioned_graph_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Generative Modeling with Noise-Conditioned Graph Networks
 
 **Conference**: ICML2025  
 **arXiv**: [2507.09391](https://arxiv.org/abs/2507.09391)  
 **Code**: [GitHub](https://github.com/peterpaohuang/ncgn)  
 **Area**: Computational Biology  
-**Keywords**: Noise-Conditioned Graph Networks, Diffusion Models, Flow Matching, Dynamic Message Passing, Graph Coarsening, 3D Point Cloud Generation
+**Keywords**: Noise-Conditioned Graph Networks, Diffusion Models, Flow Matching, Dynamic Message Passing, Graph Coarsening, 3D Point Cloud Generation  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/geometric_generative_modeling_with_noise-conditioned_graph_networks/](https://en.papernotes.org/ICML2025/computational_biology/geometric_generative_modeling_with_noise-conditioned_graph_networks/)  
 
 ## TL;DR
 

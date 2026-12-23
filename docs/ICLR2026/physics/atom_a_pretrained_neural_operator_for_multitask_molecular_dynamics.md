@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 450ca5e8961b85ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATOM: A Pretrained Neural Operator for Multitask Molecular Dynamics
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=e9cV4xSjbR](https://openreview.net/forum?id=e9cV4xSjbR)  
 **Code**: TBD (Paper claims repository is open-sourced)  
 **Area**: Molecular Dynamics / Neural Operator / Scientific Machine Learning  
-**Keywords**: Molecular Dynamics, Neural Operator, Quasi-equivariant, Transformer, Zero-shot Generalization
+**Keywords**: Molecular Dynamics, Neural Operator, Quasi-equivariant, Transformer, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/](https://en.papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/)  
 
 ## TL;DR
 ATOM reformulates molecular dynamics (MD) prediction as "learning a trajectory operator." It utilizes a quasi-equivariant Transformer neural operator to parallelly decode future atomic coordinates across multiple timestamps. Combined with a self-constructed multi-molecule MD dataset, TG80, for multi-task pretraining, it achieves zero-shot generalization to unseen molecules and unseen time horizons for the first time.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54d14209c0931faa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution-Free Uncertainty Quantification for Continuous AI Agent Evaluation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.19779](https://arxiv.org/abs/2605.19779)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Uncertainty Quantification  
-**Keywords**: conformal prediction, ACI, agent evaluation, FDR, Mondrian
+**Keywords**: conformal prediction, ACI, agent evaluation, FDR, Mondrian  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/](https://en.papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/)  
 
 ## TL;DR
 This paper proposes the AgentPulse framework, which combines split conformal prediction, adaptive conformal inference (ACI), Mondrian conformal, and BH-FDR to provide distribution-free coverage guarantees, composite pipeline uncertainty bounds, and ranking abstention mechanisms with FDR control for continuous scoring of 50 AI agents, treating "measurement uncertainty" as a first-class evaluation output.

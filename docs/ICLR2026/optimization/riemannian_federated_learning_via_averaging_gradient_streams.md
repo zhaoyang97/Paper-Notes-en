@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f2a6b5f90fd5511
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/riemannian_federated_learning_via_averaging_gradient_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/riemannian_federated_learning_via_averaging_gradient_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Federated Learning via Averaging Gradient Streams
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8f2a6b5f90fd5511
 **Code**: https://github.com/zhenwei-huang/RFedAGS.git  
 **Area**: Riemannian Optimization / Federated Optimization  
 **Keywords**: Riemannian Federated Learning, Gradient Stream Aggregation, Arbitrary Partial Participation, Non-IID Data, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/riemannian_federated_learning_via_averaging_gradient_streams/](https://en.papernotes.org/ICLR2026/optimization/riemannian_federated_learning_via_averaging_gradient_streams/)  
 
 ## TL;DR
 

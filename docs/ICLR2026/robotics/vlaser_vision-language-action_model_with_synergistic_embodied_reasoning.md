@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fef55c15c32ea04c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8xTDnj39Ti](https://openreview.net/forum?id=8xTDnj39Ti)  
 **Code**: https://github.com/OpenGVLab/Vlaser/ (Available)  
 **Area**: Embodied AI / Robotics / Multimodal VLM  
-**Keywords**: Embodied Reasoning, Vision-Language-Action Model, Data Engine, Flow Matching, Domain Shift
+**Keywords**: Embodied Reasoning, Vision-Language-Action Model, Data Engine, Flow Matching, Domain Shift  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/](https://en.papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/)  
 
 ## TL;DR
 This paper constructs Vlaser (based on InternVL3, 2B/8B versions), a vision-language-action model using the self-developed Vlaser-6M dataset to integrate "high-level embodied reasoning" and "low-level robot control" into a single backbone. It systematically addresses a long-ignored question: **which type of pre-training data is most useful for downstream VLA policy learning?** The conclusion is that "higher scores on online reasoning benchmarks do not equal improved downstream manipulation performance; what truly works is in-domain data within the same observation domain as the robot hardware."

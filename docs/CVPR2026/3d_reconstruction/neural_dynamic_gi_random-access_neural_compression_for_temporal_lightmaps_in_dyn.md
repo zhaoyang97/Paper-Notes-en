@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 175d3b282d0d55b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Dynamic GI: Random-Access Neural Compression for Temporal Lightmaps in Dynamic Lighting Environments
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.12625](https://arxiv.org/abs/2604.12625)  
 **Code**: https://magicdawnlab.github.io/ (Project Homepage)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Global Illumination, Lightmap Compression, Neural Texture Compression, Tri-plane Features, Block Compression
+**Keywords**: Global Illumination, Lightmap Compression, Neural Texture Compression, Tri-plane Features, Block Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/](https://en.papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/)  
 
 ## TL;DR
 Addressing the pain point that "dynamic lighting requires multiple sets of lightmaps, resulting in massive data volumes," NDGI compresses the entire temporal sequence of lightmaps into a compact model using mixed-dimension feature maps and a lightweight MLP. Combined with Block Compression (BC) simulation during training and Virtual Texturing (VT) for on-demand runtime decoding, it achieves a high reconstruction quality of 46.7 dB PSNR at an extremely low bitrate of 0.68 BPP. This significantly outperforms traditional GPU compression (BC7/ASTC) and existing neural compression (NTC), while reducing decoding latency to approximately one-quarter of NTC's.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7f8ea296e149bf75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # GMT: Effective Global Framework for Multi-Camera Multi-Target Tracking
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7f8ea296e149bf75
 **Code**: https://github.com/FoxCanned/GMT  
 **Area**: Object Detection and Tracking  
 **Keywords**: Multi-Camera Multi-Target Tracking (MCMT), Global Tracklet Association, Cross-view Feature Consistency, DETR Tracking, MCMT Datasets  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/](https://en.papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/)  
 
 ## TL;DR
 GMT reformulates the traditional two-stage pipeline of "Single-Camera Tracking (SCT) + Inter-Camera Association (ICT)" into a unified "Global Tracklet-to-Target" association. It first uses the CFCE module to align appearance and spatial features across different views into a consistent space, then employs a DETR-style GTA module to directly match new detections with global tracklets that encode multi-view historical information. The method achieves state-of-the-art results in metrics such as IDF1 and CVIDF1 across six datasets, including the large-scale self-collected VisionTrack.

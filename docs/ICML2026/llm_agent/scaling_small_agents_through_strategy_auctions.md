@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b7368cad5b7de666
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/scaling_small_agents_through_strategy_auctions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/scaling_small_agents_through_strategy_auctions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Small Agents Through Strategy Auctions
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: b7368cad5b7de666
 **Code**: TBD  
 **Area**: LLM Agent / Multi-agent Routing  
 **Keywords**: Strategy Auctions, Heterogeneous Agent Routing, Freelance Marketplace, Test-time Self-improvement, Deep Search  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/scaling_small_agents_through_strategy_auctions/](https://en.papernotes.org/ICML2026/llm_agent/scaling_small_agents_through_strategy_auctions/)  
 
 ## TL;DR
 The paper proposes sale (Strategy Auctions for Workload Efficiency): letting Qwen3 agents of varying sizes submit "strategy short plans" as bids for each task. Executors are selected based on a cost-minus-value metric, while historical auction memory allows lower-cost agents to continuously refine their bids. In deep search and coding tasks, this approach exceeds the pass@1 of the largest model while reducing dependence on the largest agent by 52% and total costs by 35%.

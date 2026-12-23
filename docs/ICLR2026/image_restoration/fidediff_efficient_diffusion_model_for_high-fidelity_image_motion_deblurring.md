@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8f9d4e7b918b7a56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/fidediff_efficient_diffusion_model_for_high-fidelity_image_motion_deblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/fidediff_efficient_diffusion_model_for_high-fidelity_image_motion_deblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # FideDiff: Efficient Diffusion Model for High-Fidelity Image Motion Deblurring
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8f9d4e7b918b7a56
 **Code**: [https://github.com/xyLiu339/FideDiff](https://github.com/xyLiu339/FideDiff)  
 **Area**: Image Restoration / Motion Deblurring / Diffusion Models  
 **Keywords**: Single-step diffusion, motion deblurring, consistency models, Kernel ControlNet, high-fidelity restoration  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/fidediff_efficient_diffusion_model_for_high-fidelity_image_motion_deblurring/](https://en.papernotes.org/ICLR2026/image_restoration/fidediff_efficient_diffusion_model_for_high-fidelity_image_motion_deblurring/)  
 
 ## TL;DR
 This work reformulates motion deblurring as a diffusion-like process where the "blur level serves as the timestep." By employing consistency training, all timesteps are aligned to predict the same sharp image, achieving **single-step, high-fidelity** deblurring with a pre-trained diffusion model, complemented by a Kernel ControlNet for blur kernel prior injection and adaptive timestep prediction.

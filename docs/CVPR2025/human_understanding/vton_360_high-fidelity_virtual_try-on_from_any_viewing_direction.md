@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2838c8f64833c30e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/) for clean math rendering, diagrams, and cross-venue search.
+
 # VTON 360: High-Fidelity Virtual Try-On from Any Viewing Direction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12165](https://arxiv.org/abs/2503.12165)  
 **Code**: [Project Page](https://scnuhealthy.github.io/VTON360)  
 **Area**: Human Understanding  
-**Keywords**: 3D Virtual Try-On, Multi-View Consistency, Gaussian Splatting, Diffusion Models, Garment Texture Preservation
+**Keywords**: 3D Virtual Try-On, Multi-View Consistency, Gaussian Splatting, Diffusion Models, Garment Texture Preservation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/](https://en.papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/)  
 
 ## TL;DR
 

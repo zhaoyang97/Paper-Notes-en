@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 392b791be300aca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speculative End-Turn Detector for Efficient Speech Chatbot Assistant
 
 **Conference**: ACL2026  
 **arXiv**: [2503.23439](https://arxiv.org/abs/2503.23439)  
 **Code**: The paper mentions the release of processing code and OpenETD data scripts; no full repository URL is provided in the main text.  
 **Area**: Speech Dialogue / End-Turn Detection / Efficient Inference  
-**Keywords**: End-Turn Detection, Speech Chat, OpenETD, Collaborative Inference, Low Latency
+**Keywords**: End-Turn Detection, Speech Chat, OpenETD, Collaborative Inference, Low Latency  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/](https://en.papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/)  
 
 ## TL;DR
 The paper constructs the first public end-turn detection dataset, OpenETD, and proposes SpeculativeETD. This approach utilizes an on-device GRU to continuously monitor speaking/non-speaking states, invoking a server-side Wav2Vec2 to distinguish between Gaps and Pauses only when a 200 ms silence is encountered. On real speech, it achieves real-time turn-taking performance close to large models while reducing FLOPs by 38x and maintainining sub-millisecond on-device latency.

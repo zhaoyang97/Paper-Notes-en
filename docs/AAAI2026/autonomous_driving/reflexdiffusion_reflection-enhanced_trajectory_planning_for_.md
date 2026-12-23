@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 644266616c69689f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReflexDiffusion: Reflexion-Enhanced Trajectory Planning for High Lateral Acceleration in Autonomous Driving
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.09377](https://arxiv.org/abs/2601.09377)  
 **Code**: [https://github.com/Luminous2028/ReflexDiffusion.git](https://github.com/Luminous2028/ReflexDiffusion.git)  
 **Area**: Autonomous Driving / Trajectory Planning / Diffusion Models
-**Keywords**: Diffusion Planning, Reflection Mechanism, High Lateral Acceleration, Curvature-Velocity Coupling, Classifier-Free Guidance
+**Keywords**: Diffusion Planning, Reflection Mechanism, High Lateral Acceleration, Curvature-Velocity Coupling, Classifier-Free Guidance  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/](https://en.papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/)  
 
 ## TL;DR
 

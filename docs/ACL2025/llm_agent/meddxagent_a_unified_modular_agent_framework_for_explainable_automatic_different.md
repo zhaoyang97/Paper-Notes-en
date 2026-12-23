@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64f65396fc18ff30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/meddxagent_a_unified_modular_agent_framework_for_explainable_automatic_different/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/meddxagent_a_unified_modular_agent_framework_for_explainable_automatic_different/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEDDxAgent: A Unified Modular Agent Framework for Explainable Automatic Differential Diagnosis
 
 **Conference**: ACL 2025 (main)  
 **arXiv**: [2502.19175](https://arxiv.org/abs/2502.19175)  
 **Code**: [https://github.com/nec-research/meddxagent](https://github.com/nec-research/meddxagent)  
 **Area**: Agent / Medical Diagnosis  
-**Keywords**: Differential Diagnosis, Multi-Modular Agents, Iterative Learning, Explainable Reasoning, Medical LLMs
+**Keywords**: Differential Diagnosis, Multi-Modular Agents, Iterative Learning, Explainable Reasoning, Medical LLMs  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/meddxagent_a_unified_modular_agent_framework_for_explainable_automatic_different/](https://en.papernotes.org/ACL2025/llm_agent/meddxagent_a_unified_modular_agent_framework_for_explainable_automatic_different/)  
 
 ## TL;DR
 

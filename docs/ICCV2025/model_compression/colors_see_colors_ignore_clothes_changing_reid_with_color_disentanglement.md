@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df8f30497ef4a8af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Colors See Colors Ignore: Clothes Changing ReID with Color Disentanglement
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07230](https://arxiv.org/abs/2507.07230)  
 **Code**: [https://github.com/ppriyank/ICCV-CSCI-Person-ReID](https://github.com/ppriyank/ICCV-CSCI-Person-ReID)  
 **Area**: Person Re-Identification / Model Compression
-**Keywords**: Clothes-Changing ReID, Color Disentanglement, Self-Attention Mechanism, Vision Transformer, Appearance Bias Elimination
+**Keywords**: Clothes-Changing ReID, Color Disentanglement, Self-Attention Mechanism, Vision Transformer, Appearance Bias Elimination  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/](https://en.papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61c7c05ee5e14fc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-Spy: Combining Semantic and Pixel Features to Detect Synthetic Images by AI
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18286](https://arxiv.org/abs/2503.18286)  
 **Code**: [https://github.com/Megum1/Co-Spy](https://github.com/Megum1/Co-Spy)  
 **Area**: Image Generation  
-**Keywords**: AI-generated image detection, semantic-artifact fusion, VAE artifacts, CLIP classification, JPEG robustness
+**Keywords**: AI-generated image detection, semantic-artifact fusion, VAE artifacts, CLIP classification, JPEG robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/](https://en.papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/)  
 
 ## TL;DR
 Co-Spy is proposed to fuse two complementary detection pathways: VAE reconstruction artifact features and CLIP semantic features. VAE artifacts generalize well across models but are vulnerable to JPEG compression, while CLIP semantics are robust to JPEG compression but generalize poorly. An adaptive regulator dynamically allocates weights to the two pathways based on the input, establishing a new SOTA across 22 generative models.

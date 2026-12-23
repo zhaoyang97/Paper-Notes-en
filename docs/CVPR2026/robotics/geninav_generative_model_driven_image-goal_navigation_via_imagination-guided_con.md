@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2fb7f922748eb1eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeniNav: Generative Model Driven Image-Goal Navigation via Imagination-Guided Consistency Flow Matching
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2fb7f922748eb1eb
 **Code**: Project Page https://cyq638.github.io/geninav/ (No public repository seen)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Image-goal navigation, generative policy, flow matching, latent subgoal, trajectory evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/](https://en.papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/)  
 
 ## TL;DR
 GeniNav employs a VLM to "imagine" intermediate subgoals in a latent space to guide a Multi-Segment Consistency Flow Matching (MS-CFM) policy for generating smooth trajectories. A Hybrid Ranking Module (HRM), which integrates geometric safety, semantic alignment, and field-of-view gain, is then used to select the optimal path, improving the success rate from ~54% to 68.7% in mapless image-goal navigation.

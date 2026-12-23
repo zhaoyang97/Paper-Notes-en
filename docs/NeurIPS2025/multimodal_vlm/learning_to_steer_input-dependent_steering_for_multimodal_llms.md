@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3482f363423f326e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_steer_input-dependent_steering_for_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_steer_input-dependent_steering_for_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Steer: Input-dependent Steering for Multimodal LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.12815](https://arxiv.org/abs/2508.12815)  
 **Code**: [https://github.com/jayneelparekh/learn-to-steer](https://github.com/jayneelparekh/learn-to-steer)  
 **Area**: Multimodal VLM / Model Safety / Hallucination Mitigation / Representation Steering
-**Keywords**: steering, input-dependent, hallucination mitigation, safety enforcement, contrastive prompting
+**Keywords**: steering, input-dependent, hallucination mitigation, safety enforcement, contrastive prompting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_steer_input-dependent_steering_for_multimodal_llms/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_steer_input-dependent_steering_for_multimodal_llms/)  
 
 ## TL;DR
 Addressing the limitation of existing steering methods that rely on fixed direction vectors incapable of adapting to diverse inputs, this paper proposes L2S (Learn-to-Steer): it first generates ideal input-specific steering vectors via contrastive prompting (P2S), then trains a lightweight 2-layer MLP to predict these vectors from the input context. This achieves input-dependent behavioral steering at negligible overhead, significantly outperforming static steering baselines on both safety enforcement and hallucination mitigation.

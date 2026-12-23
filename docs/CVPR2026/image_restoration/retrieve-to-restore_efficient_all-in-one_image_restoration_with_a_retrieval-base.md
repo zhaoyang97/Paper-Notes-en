@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89d625d0bf73b512
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/retrieve-to-restore_efficient_all-in-one_image_restoration_with_a_retrieval-base/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/retrieve-to-restore_efficient_all-in-one_image_restoration_with_a_retrieval-base/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieve-to-Restore: Efficient All-in-One Image Restoration with a Retrieval-Based Degradation Bank
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Retrieve-to-Restore_Efficient_All-in-One_Image_Restoration_with_a_Retrieval-Based_Degradation_Bank_CVPR_2026_paper.html)  
 **Code**: [https://github.com/cscxwang/R2R](https://github.com/cscxwang/R2R)  
 **Area**: Image Restoration  
-**Keywords**: All-in-One Image Restoration, Degradation Decoupling, Retrieval-Based Prior, Degradation Bank, Lightweight
+**Keywords**: All-in-One Image Restoration, Degradation Decoupling, Retrieval-Based Prior, Degradation Bank, Lightweight  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/retrieve-to-restore_efficient_all-in-one_image_restoration_with_a_retrieval-base/](https://en.papernotes.org/CVPR2026/image_restoration/retrieve-to-restore_efficient_all-in-one_image_restoration_with_a_retrieval-base/)  
 
 ## TL;DR
 R2R decouples "degradation adaptation" from the backbone by offloading it to an external retrievable "degradation bank." During training, a degradation amalgamator distills clean priors from various degradations into the bank; during inference, degradation matching retrieves the most relevant priors to modulate features. This allows a single lightweight backbone to handle multiple degradations stably, matching SOTA PSNR while using only 9% of the computational cost.

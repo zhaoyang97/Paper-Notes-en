@@ -14,13 +14,17 @@ content_hash: d385970592d94cc5
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where You Inject Matters: The Trust Region Effect in LLM Agents
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.38867](https://arxiv.org/abs/2610.38867)  
 **OpenReview**: [https://openreview.net/forum?id=7aSYWuCuYK](https://openreview.net/forum?id=7aSYWuCuYK)  
 **Area**: Safety  
-**Keywords**: Indirect Prompt Injection, Trust Region Effect, Placement Optimization, LLM Agent Security, RL Red-Teaming
+**Keywords**: Indirect Prompt Injection, Trust Region Effect, Placement Optimization, LLM Agent Security, RL Red-Teaming  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/](https://en.papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/)  
 
 ## TL;DR
 This paper systematically characterizes how injection placement across heterogeneous environmental surfaces and within-surface positions governs indirect prompt injection success against LLM agents, uncovering the model-dependent "trust region effect" and introducing a two-stage RL attacker that jointly optimizes content and placement to boost attacks and transfer to stronger victims.

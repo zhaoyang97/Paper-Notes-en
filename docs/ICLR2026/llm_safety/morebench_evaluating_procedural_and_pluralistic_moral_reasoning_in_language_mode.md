@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 98c643e1b9896471
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoReBench: Evaluating Procedural and Pluralistic Moral Reasoning in Language Models, More than Outcomes
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 98c643e1b9896471
 **Data**: [https://hf.co/datasets/morebench/morebench](https://hf.co/datasets/morebench/morebench)  
 **Area**: Safety  
 **Keywords**: Moral Reasoning, Process Evaluation, Rubric Scoring, Pluralistic Values, Normative Ethics, Reasoning Models  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/](https://en.papernotes.org/ICLR2026/llm_safety/morebench_evaluating_procedural_and_pluralistic_moral_reasoning_in_language_mode/)  
 
 ## TL;DR
 MoReBench proposes evaluating the **structural quality of the reasoning process** (rather than the correctness of the final conclusion) of reasoning models across 1,000 moral dilemmas using 23,018 expert-written rubric criteria. The study finds that neither scaling laws nor performance on math/code benchmarks can predict a model's moral reasoning capabilities.

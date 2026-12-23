@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6cbde2bc8dcd5fef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/lidarcrafter_dynamic_4d_world_modeling_from_lidar_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/lidarcrafter_dynamic_4d_world_modeling_from_lidar_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiDARCrafter: Dynamic 4D World Modeling from LiDAR Sequences
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.03692](https://arxiv.org/abs/2508.03692)  
 **Code**: [https://github.com/worldbench/lidarcrafter](https://github.com/worldbench/lidarcrafter)  
 **Area**: Autonomous Driving
-**Keywords**: LiDAR generation, 4D world model, diffusion model, scene graph, autonomous driving
+**Keywords**: LiDAR generation, 4D world model, diffusion model, scene graph, autonomous driving  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/lidarcrafter_dynamic_4d_world_modeling_from_lidar_sequences/](https://en.papernotes.org/AAAI2026/autonomous_driving/lidarcrafter_dynamic_4d_world_modeling_from_lidar_sequences/)  
 
 ## TL;DR
 

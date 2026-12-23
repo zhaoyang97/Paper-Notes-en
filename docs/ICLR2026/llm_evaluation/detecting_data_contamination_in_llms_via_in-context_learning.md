@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb0321380939980f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Data Contamination in LLMs via In-Context Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YlpaaYxx4t](https://openreview.net/forum?id=YlpaaYxx4t)  
 **Code**: https://github.com/NVIDIA-NeMo/Evaluator (CoDeC demo notebook)  
 **Area**: LLM Evaluation / Data Contamination Detection  
-**Keywords**: Data Contamination, In-Context Learning, Membership Inference, Benchmark Leakage, Model Auditing
+**Keywords**: Data Contamination, In-Context Learning, Membership Inference, Benchmark Leakage, Model Auditing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/](https://en.papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/)  
 
 ## TL;DR
 The paper proposes CoDeC (Contamination Detection via Context), which determines if an LLM was trained on a specific dataset by observing whether model confidence rises or falls when samples from the same dataset are provided as context. Confidence typically drops for "seen" datasets and rises for "unseen" ones. By requiring only gray-box access to token probabilities and two forward passes, it achieves near-perfect separation (99.9% AUC) at the dataset level.

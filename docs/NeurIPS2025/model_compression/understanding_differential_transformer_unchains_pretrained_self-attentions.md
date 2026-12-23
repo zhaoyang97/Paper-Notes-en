@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 979fee6a409e169f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Differential Transformer Unchains Pretrained Self-Attentions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16333](https://arxiv.org/abs/2505.16333)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Differential Transformer, attention mechanism analysis, attention noise cancellation, pretrained attention liberation, interpretability
+**Keywords**: Differential Transformer, attention mechanism analysis, attention noise cancellation, pretrained attention liberation, interpretability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/](https://en.papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/)  
 
 ## TL;DR
 This paper conducts an in-depth analysis of the internal mechanism of the Differential Transformer, revealing that the differential operation is equivalent to a robust attention denoising process — it "unchains" pretrained self-attentions from the constraints of softmax normalization, enabling attention weights to be more freely allocated to genuinely important tokens.

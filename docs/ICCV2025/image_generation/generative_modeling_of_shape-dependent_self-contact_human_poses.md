@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 07c510390529849e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Modeling of Shape-Dependent Self-Contact Human Poses
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.23393](https://arxiv.org/abs/2509.23393)  
 **Code**: [https://tkhkaeio.github.io/projects/25-scgen](https://tkhkaeio.github.io/projects/25-scgen)  
 **Area**: Image Generation / Human Pose Modeling / Self-Contact Pose
-**Keywords**: Self-Contact, Body Shape, diffusion model, SMPL-X, Pose Generation, Pose Refinement
+**Keywords**: Self-Contact, Body Shape, diffusion model, SMPL-X, Pose Generation, Pose Refinement  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/](https://en.papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/)  
 
 ## TL;DR
 This work constructs Goliath-SC, the first large-scale self-contact pose dataset with accurate shape annotations (383K poses / 130 subjects), proposes PAPoseDiff—a shape-conditioned part-aware latent diffusion model for modeling body-shape-dependent self-contact pose distributions—and leverages the learned diffusion prior for monocular pose refinement, outperforming SOTA methods such as BUDDI and SMPLer-X on unseen subjects.

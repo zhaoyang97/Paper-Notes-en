@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccf30ab28c8675b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perturbed Dynamic Time Warping: A Probabilistic Framework and Generalized Variants
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gxCOTacltM](https://openreview.net/forum?id=gxCOTacltM)  
 **Code**: Provided in supplementary materials (UCR dataset is public)  
 **Area**: Time Series / Differentiable Dynamic Programming  
-**Keywords**: Dynamic Time Warping, soft-DTW, perturbed optimization, generalized extreme value distribution, random utility theory
+**Keywords**: Dynamic Time Warping, soft-DTW, perturbed optimization, generalized extreme value distribution, random utility theory  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/](https://en.papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/)  
 
 ## TL;DR
 This paper reinterprets soft-DTW from the perspective of perturbed optimization—where random noise is added to alignment costs before taking the expected minimum—proving it to be a special case under Gumbel noise. The noise is generalized to the Generalized Extreme Value (GEV) distribution to derive nested-soft-DTW (ns-DTW) with adjustable skewness, which consistently outperforms soft-DTW in time series barycenter computation, clustering, and classification.

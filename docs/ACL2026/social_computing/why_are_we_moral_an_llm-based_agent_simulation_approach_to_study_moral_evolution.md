@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b39517e999cc4135
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Are We Moral? An LLM-based Agent Simulation Approach to Study Moral Evolution
 
 **Conference**: ACL2026  
 **arXiv**: [2509.17703](https://arxiv.org/abs/2509.17703)  
 **Code**: https://github.com/MoralAgentSim/Simulation-Engine  
 **Area**: Agent Simulation / Social Evolution  
-**Keywords**: LLM Agent, Moral Evolution, Social Simulation, Multi-agent Systems, Cognitive Architecture
+**Keywords**: LLM Agent, Moral Evolution, Social Simulation, Multi-agent Systems, Cognitive Architecture  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/](https://en.papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/)  
 
 ## TL;DR
 This paper constructs a prehistoric hunter-gatherer society simulation platform using LLM agents, incorporating moral types, memory, judgment, cooperation, and reproduction into evolutionary experiments. It finds that cooperation and mutual aid generally enhance survival stability, while the cognitive cost of judging others' moral types dictates which moral strategy prevails.

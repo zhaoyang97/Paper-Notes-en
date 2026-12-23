@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41618d712a0d3e72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive Medical Image Segmentation: A Benchmark Dataset and Baseline
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12814](https://arxiv.org/abs/2411.12814)  
 **Code**: [https://github.com/uni-medical/IMIS-Bench](https://github.com/uni-medical/IMIS-Bench)  
 **Area**: Medical Image / Interactive Segmentation  
-**Keywords**: Interactive medical image segmentation, large-scale dataset, SAM fine-tuning, dense annotation, multimodal medical imaging
+**Keywords**: Interactive medical image segmentation, large-scale dataset, SAM fine-tuning, dense annotation, multimodal medical imaging  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/](https://en.papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/)  
 
 ## TL;DR
 This paper proposes IMed-361M, a large-scale interactive medical image segmentation benchmark dataset containing 6.4 million images and 361 million masks (averaging 56 masks per image) covering 14 imaging modalities and 204 segmentation targets. Based on this, the authors develop an IMIS baseline network that supports click, bounding box, text, and combined interactions, which outperforms existing vision foundation models across multiple scenarios.

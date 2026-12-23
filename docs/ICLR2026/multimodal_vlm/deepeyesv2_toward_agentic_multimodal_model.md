@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 52b03e096e25dde4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/deepeyesv2_toward_agentic_multimodal_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/deepeyesv2_toward_agentic_multimodal_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepEyesV2: Toward Agentic Multimodal Model
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yDKawwfJ5O](https://openreview.net/forum?id=yDKawwfJ5O)  
 **Code**: Project Page https://visual-agent.github.io/  
 **Area**: Multimodal VLM / Agent / Tool-use  
-**Keywords**: agentic multimodal, tool-use, cold-start SFT, reinforcement learning, code execution, web search
+**Keywords**: agentic multimodal, tool-use, cold-start SFT, reinforcement learning, code execution, web search  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/deepeyesv2_toward_agentic_multimodal_model/](https://en.papernotes.org/ICLR2026/multimodal_vlm/deepeyesv2_toward_agentic_multimodal_model/)  
 
 ## TL;DR
 DeepEyesV2 aims to truly weave "external tool calling" into the inference process of multimodal models. It allows models to autonomously decide when to write Python code or initiate a web search within a single inference trajectory, backfilling tool outputs for further reasoning. The authors found that pure RL fails to learn stable tool calling; thus, they proposed a "cold-start SFT + reinforcement learning" two-stage training approach. This resulted in consistent improvements across perception, mathematical reasoning, and search benchmarks (e.g., MathVerse +7.1; MMSearch 63.7%, significantly surpassing the 53.8% of specialized search models).

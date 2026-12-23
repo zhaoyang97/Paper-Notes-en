@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adcc6c39a40662e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/fuel_unveiling_environmental_impacts_of_llm_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/fuel_unveiling_environmental_impacts_of_llm_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # FUEL: Unveiling Environmental Impacts of Large Language Model Serving: A Functional Unit View
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11256](https://arxiv.org/abs/2502.11256)  
 **Code**: [https://github.com/jojacola/FUEL](https://github.com/jojacola/FUEL)  
 **Area**: LLM Efficiency / Green AI  
-**Keywords**: Carbon Emissions, LLM Serving, Functional Unit, Quantification, Hardware Selection
+**Keywords**: Carbon Emissions, LLM Serving, Functional Unit, Quantification, Hardware Selection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/fuel_unveiling_environmental_impacts_of_llm_serving/](https://en.papernotes.org/ACL2025/llm_efficiency/fuel_unveiling_environmental_impacts_of_llm_serving/)  
 
 ## TL;DR
 

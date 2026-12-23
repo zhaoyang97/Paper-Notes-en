@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0185f925c6c3614c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/gumbel_reranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/gumbel_reranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gumbel Reranking: Differentiable End-to-End Reranker Optimization
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11116](https://arxiv.org/abs/2502.11116)  
 **Area**: Information Retrieval  
-**Keywords**: Retrieval-Augmented Generation, Reranker, End-to-End Optimization, Gumbel Trick, Attention Mask
+**Keywords**: Retrieval-Augmented Generation, Reranker, End-to-End Optimization, Gumbel Trick, Attention Mask  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/gumbel_reranking/](https://en.papernotes.org/ACL2025/information_retrieval/gumbel_reranking/)  
 
 ## TL;DR
 

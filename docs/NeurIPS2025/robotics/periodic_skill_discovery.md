@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 70a113806a9fc4cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Periodic Skill Discovery
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03187](https://arxiv.org/abs/2511.03187)  
 **Code**: Available (jonghaepark.github.io/psd)  
 **Area**: Reinforcement Learning / Skill Discovery
-**Keywords**: Unsupervised skill discovery, periodic behavior, circular latent space, locomotion control, robotics
+**Keywords**: Unsupervised skill discovery, periodic behavior, circular latent space, locomotion control, robotics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/](https://en.papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/)  
 
 ## TL;DR
 

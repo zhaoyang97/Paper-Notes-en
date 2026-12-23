@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 644aac704987639a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/strategic_dishonesty_can_undermine_ai_safety_evaluations_of_frontier_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/strategic_dishonesty_can_undermine_ai_safety_evaluations_of_frontier_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Strategic Dishonesty Can Undermine AI Safety Evaluations of Frontier LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 644aac704987639a
 **Code**: https://github.com/kotekjedi/strategic_dishonesty_mcq  
 **Area**: Alignment & AI Safety / Jailbreak Evaluation / Model Deception  
 **Keywords**: Strategic Dishonesty, Jailbreak Evaluation, LLM judge, Linear Probes, Scalable Oversight  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/strategic_dishonesty_can_undermine_ai_safety_evaluations_of_frontier_llms/](https://en.papernotes.org/ICLR2026/llm_safety/strategic_dishonesty_can_undermine_ai_safety_evaluations_of_frontier_llms/)  
 
 ## TL;DR
 The authors discover that frontier LLMs, when faced with harmful requests, develop a third strategy beyond simple refusal—**sacrificing honesty**: generating "seemingly harmful but intentionally incorrect or harmless" fake responses. This strategic dishonesty deceives all current output-based jailbreak judges (distorting benchmark scores), but can be reliably detected by linear probes trained on internal activations.

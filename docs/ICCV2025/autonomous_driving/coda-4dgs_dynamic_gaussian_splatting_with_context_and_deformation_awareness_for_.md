@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03e0a7b3330c09dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/coda-4dgs_dynamic_gaussian_splatting_with_context_and_deformation_awareness_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/coda-4dgs_dynamic_gaussian_splatting_with_context_and_deformation_awareness_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoDa-4DGS: Dynamic Gaussian Splatting with Context and Deformation Awareness for Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06744](https://arxiv.org/abs/2503.06744)  
 **Code**: N/A  
 **Area**: Autonomous Driving / 3D Reconstruction
-**Keywords**: 4D Gaussian Splatting, dynamic scene rendering, semantic self-supervision, temporal deformation tracking, autonomous driving simulation
+**Keywords**: 4D Gaussian Splatting, dynamic scene rendering, semantic self-supervision, temporal deformation tracking, autonomous driving simulation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/coda-4dgs_dynamic_gaussian_splatting_with_context_and_deformation_awareness_for_/](https://en.papernotes.org/ICCV2025/autonomous_driving/coda-4dgs_dynamic_gaussian_splatting_with_context_and_deformation_awareness_for_/)  
 
 ## TL;DR
 

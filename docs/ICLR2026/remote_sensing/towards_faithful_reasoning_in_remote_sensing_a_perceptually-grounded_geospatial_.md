@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c7204beba5d343db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Faithful Reasoning in Remote Sensing: A Perceptually-Grounded Geospatial Chain-of-Thought for Vision-Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lJ7zecny2e](https://openreview.net/forum?id=lJ7zecny2e)  
 **Code**: Not yet released (Authors state the Geo-CoT380k dataset and RSThinker model will be released after publication)  
 **Area**: Remote Sensing / Multimodal VLM / LLM Reasoning  
-**Keywords**: Remote Sensing, Geospatial Chain-of-Thought, Perceptual Grounding, Vision-Language Models, GRPO
+**Keywords**: Remote Sensing, Geospatial Chain-of-Thought, Perceptual Grounding, Vision-Language Models, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/](https://en.papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/)  
 
 ## TL;DR
 This paper proposes "Perceptually-Grounded Geospatial Chain-of-Thought" (Geo-CoT), which decomposes the analysis process of remote sensing VLMs into three steps: "Planning → Grounding Evidence → Synthesis." Each step anchors assertions to specific pixel regions using bounding boxes. By constructing the Geo-CoT380k dataset with 380,000 structured reasoning entries and employing two-stage alignment (SFT for cognitive structure and GRPO for faithfulness refinement), the resulting RSThinker significantly outperforms existing SOTA models across over ten remote sensing tasks, including visual grounding, counting, detection, captioning, and VQA.

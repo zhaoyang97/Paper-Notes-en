@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 17a3e16baf3690fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Channel-Aware Mixed-Precision Quantization for Efficient Long-Context Inference
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 17a3e16baf3690fe
 **Code**: [https://github.com/cxiliao/ChanMix](https://github.com/cxiliao/ChanMix)  
 **Area**: Model Compression / KV Cache Quantization / Long-Context Inference  
 **Keywords**: KV Cache Compression, Mixed-Precision Quantization, Channel Sensitivity, Retrieval Channels, Long Context, Triton Kernel  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/](https://en.papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/)  
 
 ## TL;DR
 ChanMix identifies significant differences in quantization sensitivity across different **channels** of the KV cache—retrieval and outlier channels are fragile, while subnormal channels are robust. Based on this, it non-uniformly allocates bits by channel sensitivity (4-bit retrieval / 3-bit outlier / 2-bit normal / 1-bit subnormal) and implements 8-bit aligned packing using custom Triton kernels, significantly mitigating precision collapse in long-context retrieval under a 2-bit average budget.

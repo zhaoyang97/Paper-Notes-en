@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: ace9872226c4af9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoBE: Mixture-of-Basis-Experts for Compressing MoE-based LLMs
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: ace9872226c4af9f
 **Code**: TBD  
 **Area**: Model Compression / MoE Compression  
 **Keywords**: Mixture-of-Experts, Model Compression, Matrix Decomposition, Basis Matrices, Reconstruction Error  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/](https://en.papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/)  
 
 ## TL;DR
 MoBE decomposes the up/gate matrices of MoE experts into a rank decomposition $W=AB$, where the larger $B$ is represented as a linear combination of a **small set of shared basis matrices** across all experts in a layer. By minimizing reconstruction error alone, it compresses trillion-parameter MoEs like DeepSeek-V3 and Kimi-K2 by 24%–30% with an accuracy drop of only 1%–2%.

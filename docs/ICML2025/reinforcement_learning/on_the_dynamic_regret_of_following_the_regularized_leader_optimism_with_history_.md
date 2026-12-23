@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 993e212ff243ef0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/on_the_dynamic_regret_of_following_the_regularized_leader_optimism_with_history_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/on_the_dynamic_regret_of_following_the_regularized_leader_optimism_with_history_/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Dynamic Regret of Following the Regularized Leader: Optimism with History Pruning
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: 993e212ff243ef0f
 **Code**: Unreleased  
 **Area**: Online Learning / Online Convex Optimization  
 **Keywords**: FTRL, Dynamic Regret, Online Convex Optimization, Optimistic Learning, History Pruning  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/on_the_dynamic_regret_of_following_the_regularized_leader_optimism_with_history_/](https://en.papernotes.org/ICML2025/reinforcement_learning/on_the_dynamic_regret_of_following_the_regularized_leader_optimism_with_history_/)  
 
 ## TL;DR
 

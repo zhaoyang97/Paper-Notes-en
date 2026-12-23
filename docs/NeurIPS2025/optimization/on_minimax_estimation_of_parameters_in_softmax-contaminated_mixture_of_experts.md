@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e026c3f274081d2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Minimax Estimation of Parameters in Softmax-Contaminated Mixture of Experts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18455](https://arxiv.org/abs/2505.18455)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Mixture of Experts, Softmax Gating, Parameter Estimation, Minimax Optimality, Distinguishability
+**Keywords**: Mixture of Experts, Softmax Gating, Parameter Estimation, Minimax Optimality, Distinguishability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/](https://en.papernotes.org/NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts/)  
 
 ## TL;DR
 

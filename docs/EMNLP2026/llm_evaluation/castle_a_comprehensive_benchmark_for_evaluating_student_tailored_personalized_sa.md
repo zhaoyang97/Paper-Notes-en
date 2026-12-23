@@ -14,13 +14,17 @@ tags:
 content_hash: af702e4e892e6668
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/) for clean math rendering, diagrams, and cross-venue search.
+
 # CASTLE: A Comprehensive Benchmark for Evaluating Student-Tailored Personalized Safety in Large Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1008/)  
 **Code**: [https://github.com/ECNU-RAIL/CASTLE-EMNLP2026](https://github.com/ECNU-RAIL/CASTLE-EMNLP2026)  
 **Area**: LLM Evaluation  
-**Keywords**: Large Language Model Safety, Personalized Safety, Educational Benchmark, Student Profile, LLM Evaluation
+**Keywords**: Large Language Model Safety, Personalized Safety, Educational Benchmark, Student Profile, LLM Evaluation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/](https://en.papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/)  
 
 ## TL;DR
 Addressing the hazard where "one-size-fits-all" responses inadvertently trigger severe behavioral or psychological harms in vulnerable learners, this paper introduces the concept of "Student-Tailored Personalized Safety" and presents CASTLE, a comprehensive benchmark spanning 15 educational risk domains, 14 student attributes, and 92,908 bilingual scenarios, demonstrating that existing LLMs exhibit severe personalized safety deficiencies.

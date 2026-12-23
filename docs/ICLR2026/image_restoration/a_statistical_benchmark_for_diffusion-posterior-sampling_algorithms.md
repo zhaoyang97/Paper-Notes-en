@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e81d5981388c598
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Statistical Benchmark for Diffusion-Posterior-Sampling Algorithms
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zDI2G8t0of](https://openreview.net/forum?id=zDI2G8t0of)  
 **Code**: https://github.com/zacmar/dps-benchmark  
 **Area**: Diffusion Models / Image Restoration / Bayesian Inverse Problems / Benchmark  
-**Keywords**: Diffusion Posterior Sampling, Linear Inverse Problems, Gibbs Sampling, Posterior Calibration, MMSE Optimality
+**Keywords**: Diffusion Posterior Sampling, Linear Inverse Problems, Gibbs Sampling, Posterior Calibration, MMSE Optimality  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/](https://en.papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/)  
 
 ## TL;DR
 This paper establishes a "standard ruler" for Diffusion Posterior Sampling (DPS) algorithms: by utilizing Lévy process signals—which allow for exact Gibbs sampling—as the test distribution, it obtains "gold standard" posterior samples at the distribution level. The authors systematically evaluate mainstream DPS algorithms (C-DPS / DiffPIR / DPnP) across four types of inverse problems (denoising, deconvolution, inpainting, and partial Fourier reconstruction) using MMSE optimality gap and posterior coverage metrics. The conclusion reveals that these algorithms are generally **not calibrated**.

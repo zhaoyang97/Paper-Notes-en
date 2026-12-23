@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4075372bbbede203
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Camera Dolly: Extreme Monocular Dynamic Novel View Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.14868](https://arxiv.org/abs/2405.14868)  
 **Code**: [https://gcd.cs.columbia.edu](https://gcd.cs.columbia.edu) (Yes, project page)  
 **Area**: Video Generation  
-**Keywords**: Dynamic Novel View Synthesis, Video Diffusion Models, Stable Video Diffusion, Camera Control, Monocular Video
+**Keywords**: Dynamic Novel View Synthesis, Video Diffusion Models, Stable Video Diffusion, Camera Control, Monocular Video  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/](https://en.papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ccf7827d5cced3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-Machine Ritual: Synergic Performance through Real-Time Motion Recognition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02351](https://arxiv.org/abs/2511.02351)  
 **Code**: None  
 **Area**: Human-Computer Interaction / Creative AI
-**Keywords**: IMU sensors, motion recognition, MiniRocket, real-time interaction, dance-music synergy
+**Keywords**: IMU sensors, motion recognition, MiniRocket, real-time interaction, dance-music synergy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/](https://en.papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/)  
 
 ## TL;DR
 This paper proposes a lightweight real-time motion recognition system that leverages wearable IMU sensors combined with the MiniRocket time-series classifier to achieve dancer-specific motion recognition with <50ms latency and 96.05% accuracy. Through "embodied memory mapping," the system encodes each dancer's personal movement-sound associations, establishing a human-machine collaborative performance paradigm that respects the expressive depth of the human body.

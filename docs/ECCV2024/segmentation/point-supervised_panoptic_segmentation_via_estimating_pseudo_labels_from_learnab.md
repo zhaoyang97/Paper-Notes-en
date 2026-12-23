@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7407c33ae30a928d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point-Supervised Panoptic Segmentation via Estimating Pseudo Labels from Learnable Distance
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Segmentation / Weakly Supervised Learning  
-**Keywords**: Point supervision, panoptic segmentation, pseudo labels, learnable distance, anchor query
+**Keywords**: Point supervision, panoptic segmentation, pseudo labels, learnable distance, anchor query  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/](https://en.papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)  
 
 ## TL;DR
 This paper proposes a point-supervised panoptic segmentation method based on learnable distance, representing each instance with an anchor query and predicting pixel-to-instance distance via cross-attention. The distance learning is supervised by point labels in an end-to-end manner. Combined with iterative query aggregation and enhancement processes, it continuously optimizes pseudo-label quality and achieves state-of-the-art results in point-supervised panoptic segmentation.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 62642725cdcad4bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Agent Q-weighted Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 62642725cdcad4bb
 **Code**: TBD  
 **Area**: Reinforcement Learning / Multi-Agent Reinforcement Learning  
 **Keywords**: Multi-Agent Reinforcement Learning, Heterogeneous agents, Diffusion policy, Q-weighted variational objective, Sequential updates, Trust region, Monotonic improvement guarantees  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/)  
 
 ## TL;DR
 HAQO integrates sequential advantage updates, Q-weighted diffusion policies, and entropy regularization into a unified framework. This allows heterogeneous agents to represent multimodal policies using diffusion models while ensuring monotonic improvement of joint returns, similar to trust region methods.

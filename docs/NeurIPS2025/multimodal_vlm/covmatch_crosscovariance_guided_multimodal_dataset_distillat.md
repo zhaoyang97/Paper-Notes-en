@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e820a0e8c6a65b69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/covmatch_crosscovariance_guided_multimodal_dataset_distillat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/covmatch_crosscovariance_guided_multimodal_dataset_distillat/) for clean math rendering, diagrams, and cross-venue search.
+
 # CovMatch: Cross-Covariance Guided Multimodal Dataset Distillation with Trainable Text Encoder
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18583](https://arxiv.org/abs/2510.18583)  
 **Code**: Not mentioned  
 **Area**: Multimodal VLM / Dataset Distillation
-**Keywords**: dataset distillation, multimodal, cross-covariance, CLIP, trainable text encoder, data efficiency
+**Keywords**: dataset distillation, multimodal, cross-covariance, CLIP, trainable text encoder, data efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/covmatch_crosscovariance_guided_multimodal_dataset_distillat/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/covmatch_crosscovariance_guided_multimodal_dataset_distillat/)  
 
 ## TL;DR
 This paper proposes CovMatch, which reduces the bi-level optimization of multimodal contrastive learning to a closed-form cross-covariance matrix alignment problem, enabling for the first time joint optimization of both image and text encoders for multimodal dataset distillation. Using only 500 synthetic image-text pairs, CovMatch achieves a mean retrieval recall of 38.4 on Flickr30K (+6.8% over SOTA LoRS), substantially outperforming frozen-text-encoder approaches in extremely data-efficient settings.

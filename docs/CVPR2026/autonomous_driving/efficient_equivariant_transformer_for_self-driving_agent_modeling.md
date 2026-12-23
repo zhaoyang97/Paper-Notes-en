@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b6f6902ecaa293c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/efficient_equivariant_transformer_for_self-driving_agent_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/efficient_equivariant_transformer_for_self-driving_agent_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Equivariant Transformer for Self-Driving Agent Modeling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01466](https://arxiv.org/abs/2604.01466)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: SE(2)-Equivariance, Geometric Algebra, Transformer, Traffic Simulation, Autonomous Driving
+**Keywords**: SE(2)-Equivariance, Geometric Algebra, Transformer, Traffic Simulation, Autonomous Driving  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/efficient_equivariant_transformer_for_self-driving_agent_modeling/](https://en.papernotes.org/CVPR2026/autonomous_driving/efficient_equivariant_transformer_for_self-driving_agent_modeling/)  
 
 ## TL;DR
 

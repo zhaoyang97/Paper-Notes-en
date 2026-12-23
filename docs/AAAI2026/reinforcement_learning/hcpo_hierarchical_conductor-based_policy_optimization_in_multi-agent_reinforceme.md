@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a486f9498e9017d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # HCPO: Hierarchical Conductor-Based Policy Optimization in Multi-Agent Reinforcement Learning
 
 **Conference**: AAAI2026
 **arXiv**: [2511.12123](https://arxiv.org/abs/2511.12123)  
 **Area**: Reinforcement Learning
-**Keywords**: multi-agent RL, cooperative MARL, joint policy optimization, hierarchical framework, trust region
+**Keywords**: multi-agent RL, cooperative MARL, joint policy optimization, hierarchical framework, trust region  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/](https://en.papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/)  
 
 ## TL;DR
 This paper proposes HCPO, an algorithm that enhances the expressiveness and exploration efficiency of multi-agent joint policies by introducing a conductor mechanism, constructing a Gaussian mixture model-like joint policy framework, and providing monotonic improvement guarantees for two-level policy updates.

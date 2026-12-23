@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 129f464346420821
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/flam_frame-wise_language-audio_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/flam_frame-wise_language-audio_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLAM: Frame-Wise Language-Audio Modeling
 
 **Conference**: ICML2025  
 **arXiv**: [2505.05335](https://arxiv.org/abs/2505.05335)  
 **Code**: [flam-model.github.io](https://flam-model.github.io/)  
 **Area**: Audio & Speech  
-**Keywords**: Open-Vocabulary Sound Event Detection, Frame-Level Contrastive Learning, Logit Adjustment, Audio-Language Alignment, Data Augmentation
+**Keywords**: Open-Vocabulary Sound Event Detection, Frame-Level Contrastive Learning, Logit Adjustment, Audio-Language Alignment, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/flam_frame-wise_language-audio_modeling/](https://en.papernotes.org/ICML2025/audio_speech/flam_frame-wise_language-audio_modeling/)  
 
 ## TL;DR
 

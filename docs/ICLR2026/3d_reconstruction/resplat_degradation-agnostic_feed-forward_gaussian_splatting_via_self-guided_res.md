@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0636e742868d0516
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReSplat: Degradation-agnostic Feed-forward Gaussian Splatting via Self-guided Residual Diffusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=461VpgnLsi](https://openreview.net/forum?id=461VpgnLsi)  
 **Code**: https://github.com/yh-yoon/ReSplat  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward Gaussian Splatting, Degradation-agnostic Restoration, Residual Diffusion, Multi-view Alignment, Novel View Synthesis
+**Keywords**: Feed-forward Gaussian Splatting, Degradation-agnostic Restoration, Residual Diffusion, Multi-view Alignment, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/](https://en.papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/)  
 
 ## TL;DR
 ReSplat couples a universal diffusion-based image restoration model and a feed-forward 3D Gaussian Splatting (3DGS) model into a self-guided closed loop. 3D Gaussian centers generated midway through diffusion sampling serve as "self-guidance" to achieve multi-view consistent restoration. The restored images are then fed back into the GS model for scene reconstruction, enabling clearer and more robust novel view synthesis under various degradations such as blur, low light, fog, rain, and snow.

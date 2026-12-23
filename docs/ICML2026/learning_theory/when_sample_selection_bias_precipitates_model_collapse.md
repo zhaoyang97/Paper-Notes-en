@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3c7e0babd045d42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/when_sample_selection_bias_precipitates_model_collapse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/when_sample_selection_bias_precipitates_model_collapse/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Sample Selection Bias Precipitates Model Collapse
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.13732](https://arxiv.org/abs/2606.13732)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Model Collapse  
-**Keywords**: Model Collapse, Data Selection Bias, Data Islands, Wasserstein Geometry, Synthetic Data
+**Keywords**: Model Collapse, Data Selection Bias, Data Islands, Wasserstein Geometry, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/when_sample_selection_bias_precipitates_model_collapse/](https://en.papernotes.org/ICML2026/learning_theory/when_sample_selection_bias_precipitates_model_collapse/)  
 
 ## TL;DR
 This paper demonstrates that in low-resource and data-island scenarios, data selection—widely regarded as a "remedy" for model collapse—actually accelerates it. Since each verifier only observes a biased local slice of the target manifold, they prioritize samples matching local references and prune globally relevant tail modes, theoretically collapsing variance to point masses at a power-law rate. The authors propose constructing Wasserstein proxy references (geodesic interpolation/barycenters) across multiple islands to enable collaborative selection without sharing raw data.

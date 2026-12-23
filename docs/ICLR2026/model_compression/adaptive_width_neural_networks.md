@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 32850afa589d8251
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Width Neural Networks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 32850afa589d8251
 **Code**: [https://github.com/nec-research/Adaptive-Width-Neural-Networks](https://github.com/nec-research/Adaptive-Width-Neural-Networks)  
 **Area**: Model Compression / Neural Architecture Learning  
 **Keywords**: Adaptive width, variational inference, neuron importance ordering, network compression, hyperparameter learning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/](https://en.papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/)  
 
 ## TL;DR
 The AWN framework is proposed to automatically learn unbounded layer widths (number of neurons) during training via variational inference. By applying a soft ordering to neurons using a monotonically decreasing importance function, it enables width adaptation to task difficulty and supports zero-cost post-training truncation compression.

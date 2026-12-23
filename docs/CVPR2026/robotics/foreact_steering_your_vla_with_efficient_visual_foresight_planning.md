@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c80f5c91b51275f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForeAct: Steering Your VLA with Efficient Visual Foresight Planning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8c80f5c91b51275f
 **Code**: https://github.com/mit-han-lab/foreact  
 **Area**: Robotics / Embodied AI  
 **Keywords**: VLA, Visual Foresight Planning, World Model, Closed-loop Control, Sub-task Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/](https://en.papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/)  
 
 ## TL;DR
 Instead of driving a VLA with a single high-level language instruction, ForeAct utilizes an efficient "foresight image generator + VLM sub-task planner" to progressively provide the VLA with "imagined future observations + sub-task text." This allows the VLA to focus exclusively on visuo-motor mapping. On 11 real-world multi-step tasks, it improves the average success rate of $\pi_0$ from 46.5% to 87.4% (+40.9%).

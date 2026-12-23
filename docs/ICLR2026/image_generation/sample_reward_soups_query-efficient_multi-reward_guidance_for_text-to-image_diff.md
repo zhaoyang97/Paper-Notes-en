@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db09925afc72f239
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample Reward Soups: Query-efficient Multi-Reward Guidance for Text-to-Image Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MNVxrgRcJV](https://openreview.net/forum?id=MNVxrgRcJV)  
 **Code**: https://github.com/EvaFlower/Sample-Reward-Soups-ICLR26  
 **Area**: Diffusion Models / Text-to-Image Generation / Inference-time Alignment  
-**Keywords**: Multi-reward Alignment, Inference-time Guidance, Black-box Rewards, Search Gradients, Pareto Optimality
+**Keywords**: Multi-reward Alignment, Inference-time Guidance, Black-box Rewards, Search Gradients, Pareto Optimality  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/](https://en.papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/)  
 
 ## TL;DR
 Without training the diffusion model, this paper replaces "querying black-box rewards for every weight combination" with "interpolated search gradients." This allows text-to-image models to align with multiple black-box rewards simultaneously during inference, significantly reducing reward queries in the early denoising stages (up to 2.7×) while avoiding the reward over-optimization common in fine-tuning methods.

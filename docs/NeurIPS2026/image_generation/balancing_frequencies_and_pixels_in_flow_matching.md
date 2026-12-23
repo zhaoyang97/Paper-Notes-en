@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2609027480000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing Frequencies and Pixels in Flow Matching
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2609.02748](https://arxiv.org/abs/2609.02748)  
 **Code**: [https://github.com/LucasDegeorge/fv-loss](https://github.com/LucasDegeorge/fv-loss)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, Spectral Balance, Focal Frequency Loss, Pixel-Space Generation, Spectral Bias
+**Keywords**: Flow Matching, Spectral Balance, Focal Frequency Loss, Pixel-Space Generation, Spectral Bias  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/](https://en.papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/)  
 
 ## TL;DR
 Addressing the issue where standard regression objectives in pixel-space flow matching are overwhelmingly dominated by low-frequency energy, this paper proposes the Focal Log-Frequency Loss ($f$-loss) paired with a dynamic schedule transitioning to pixel-space $v$-loss ($fv$-loss), achieving up to 40% convergence speedup and state-of-the-art ImageNet pixel synthesis without modifying the network architecture.

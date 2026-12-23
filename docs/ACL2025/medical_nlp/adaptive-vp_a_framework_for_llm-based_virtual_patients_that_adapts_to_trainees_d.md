@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22be4c3409c01d31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/adaptive-vp_a_framework_for_llm-based_virtual_patients_that_adapts_to_trainees_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/adaptive-vp_a_framework_for_llm-based_virtual_patients_that_adapts_to_trainees_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive-VP: A Framework for LLM-Based Virtual Patients that Adapts to Trainees' Dialogue to Facilitate Nurse Communication Training
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00386](https://arxiv.org/abs/2506.00386)  
 **Code**: [https://github.com/keyeun/adaptive-vp](https://github.com/keyeun/adaptive-vp)  
 **Area**: Medical NLP  
-**Keywords**: Virtual patients, Adaptive dialogue, Nurse communication training, LLM Agent, Safety monitoring
+**Keywords**: Virtual patients, Adaptive dialogue, Nurse communication training, LLM Agent, Safety monitoring  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/adaptive-vp_a_framework_for_llm-based_virtual_patients_that_adapts_to_trainees_d/](https://en.papernotes.org/ACL2025/medical_nlp/adaptive-vp_a_framework_for_llm-based_virtual_patients_that_adapts_to_trainees_d/)  
 
 ## TL;DR
 

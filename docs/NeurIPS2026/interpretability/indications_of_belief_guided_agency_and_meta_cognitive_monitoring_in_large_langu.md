@@ -16,13 +16,17 @@ date: 2026-10-30
 content_hash: 381a5c60bd0d5f26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Indications of Belief-Guided Agency and Meta-Cognitive Monitoring in Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.02467](https://arxiv.org/abs/2602.02467)  
 **Code**: [https://github.com/Noamste21/HOT-3](https://github.com/Noamste21/HOT-3)  
 **Area**: Interpretability  
-**Keywords**: Large Language Models, Consciousness Indicators, HOT-3, Belief Dominance, Metacognitive Monitoring
+**Keywords**: Large Language Models, Consciousness Indicators, HOT-3, Belief Dominance, Metacognitive Monitoring  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/](https://en.papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/)  
 
 ## TL;DR
 Grounding the neuroscientific Higher-Order Theory indicator HOT-3 in mechanistic interpretability, this work introduces a Patchscopes-based Belief Dominance metric to track latent belief competition during generation, empirically and causally validating belief-guided agency and metacognitive monitoring in LLMs.

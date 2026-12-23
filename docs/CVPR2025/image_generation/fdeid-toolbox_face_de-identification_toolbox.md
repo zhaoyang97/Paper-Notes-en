@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ae014ddf3fb8b22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/) for clean math rendering, diagrams, and cross-venue search.
+
 # FDeID-Toolbox: Face De-Identification Toolbox
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13121](https://arxiv.org/abs/2603.13121)  
 **Code**: Yes (Technical Report accompanied by codebase link)  
 **Area**: Diffusion Models  
-**Keywords**: Face De-Identification, Privacy Protection, Evaluation Toolbox, Reproducibility, Benchmark
+**Keywords**: Face De-Identification, Privacy Protection, Evaluation Toolbox, Reproducibility, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/](https://en.papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/)  
 
 ## TL;DR
 This paper proposes FDeID-Toolbox, a comprehensive toolbox oriented towards face de-identification (FDeID) research. By unifying four core components—data loading, method implementation, inference pipeline, and evaluation protocols—through a modular architecture, it addresses the long-standing pain points of fragmented implementations, inconsistent evaluation standards, and incomparable results in this field.

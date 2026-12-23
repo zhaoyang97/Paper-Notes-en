@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 47129c425934ddad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pseudo-Non-Linear Data Augmentation: A Constrained Energy Minimization Viewpoint
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p9A1oyktVB](https://openreview.net/forum?id=p9A1oyktVB)  
 **Code**: TBD  
 **Area**: Learning Theory / Information Geometry / Data Augmentation  
-**Keywords**: Information Geometry, Energy Models, Poset Log-Linear Models, Projection Theory, Learning-free Data Augmentation
+**Keywords**: Information Geometry, Energy Models, Poset Log-Linear Models, Projection Theory, Learning-free Data Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/](https://en.papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/)  
 
 ## TL;DR
 Starting from information geometry and energy models, this paper embeds data onto a dually flat statistical manifold and mimics an autoencoder via "forward projection encoding + backward projection decoding." It proposes PNL, a **training-free, controllable, and cross-modal** data augmentation method that achieves comparable or superior accuracy to generative/classical augmentation on multiple downstream classification tasks while significantly reducing variance.

@@ -11,11 +11,16 @@ tags:
 date: 2026-05-08
 content_hash: f7c20fc93d9d6fa3
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/anomize_better_open_vocabulary_video_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/anomize_better_open_vocabulary_video_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anomize: Better Open Vocabulary Video Anomaly Detection
 
 **Conference**: CVPR 2025  
 **Institution**: Wuhan University / Fudan University / Peking University  
 **Keywords**: Video Anomaly Detection, Open Vocabulary, LSTM, GPT-4, Two-Stream Architecture  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/anomize_better_open_vocabulary_video_anomaly_detection/](https://en.papernotes.org/CVPR2025/video_understanding/anomize_better_open_vocabulary_video_anomaly_detection/)  
 
 ## Background & Motivation
 

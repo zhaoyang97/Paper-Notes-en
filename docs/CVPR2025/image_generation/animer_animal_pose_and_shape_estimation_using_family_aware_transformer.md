@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca2f08a966767e35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00837](https://arxiv.org/abs/2412.00837)  
 **Code**: [https://luoxue-star.github.io/AniMer_project_page/](https://luoxue-star.github.io/AniMer_project_page/) (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Animal Pose Estimation, SMAL Model, Transformer, Contrastive Learning, Synthetic Dataset
+**Keywords**: Animal Pose Estimation, SMAL Model, Transformer, Contrastive Learning, Synthetic Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/](https://en.papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/)  
 
 ## TL;DR
 This paper proposes AniMer, which introduces a high-capacity ViT backbone to quadrupedal SMAL parameter estimation for the first time. By distinguishing shape distributions of different species through animal family-level supervised contrastive learning, and using ControlNet-based synthetic dataset CtrlAni3D (10k images), it comprehensively outperforms existing methods on Animal3D, CtrlAni3D, and the cross-domain Animal Kingdom dataset.

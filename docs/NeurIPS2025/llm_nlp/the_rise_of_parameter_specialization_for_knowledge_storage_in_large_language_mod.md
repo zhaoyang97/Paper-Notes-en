@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27fea2ec0027f85f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/the_rise_of_parameter_specialization_for_knowledge_storage_in_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/the_rise_of_parameter_specialization_for_knowledge_storage_in_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Rise of Parameter Specialization for Knowledge Storage in Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17260](https://arxiv.org/abs/2505.17260)  
 **Code**: Not released  
 **Area**: LLM/NLP
-**Keywords**: Parameter Specialization, Knowledge Storage, MLP Interpretability, Knowledge Superposition, Large Language Models
+**Keywords**: Parameter Specialization, Knowledge Storage, MLP Interpretability, Knowledge Superposition, Large Language Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/the_rise_of_parameter_specialization_for_knowledge_storage_in_large_language_mod/](https://en.papernotes.org/NeurIPS2025/llm_nlp/the_rise_of_parameter_specialization_for_knowledge_storage_in_large_language_mod/)  
 
 ## TL;DR
 

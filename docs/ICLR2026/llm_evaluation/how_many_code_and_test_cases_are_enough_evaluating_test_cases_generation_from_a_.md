@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d833b4c044fb74b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Many Code and Test Cases Are Enough? Evaluating Test Cases Generation from a Binary-Matrix Perspective
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: d833b4c044fb74b1
 **Dataset**: [https://huggingface.co/datasets/Luoberta/TC-Bench](https://huggingface.co/datasets/Luoberta/TC-Bench)  
 **Area**: LLM Evaluation / Test Case Generation / Code Evaluation Benchmark  
 **Keywords**: Test case generation, Binary matrix, Matrix rank, Diagnostic basis, Score inflation, Competitive programming  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/](https://en.papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/)  
 
 ## TL;DR
 This paper formalizes the evaluation of test case generation methods as finding a "diagnostic basis"—a subset with a rank equal to the matrix rank and maximized internal diversity—within a binary matrix of "Wrong Code × Test Cases." Based on this, it constructs TC-Bench, a compact benchmark resistant to score inflation, revealing that even the strongest methods achieve a HackRate of only approximately 60%.

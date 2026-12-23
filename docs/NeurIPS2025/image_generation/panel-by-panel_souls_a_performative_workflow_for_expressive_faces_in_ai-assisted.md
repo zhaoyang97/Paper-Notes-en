@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5bfd0ad8ec2cf7d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/) for clean math rendering, diagrams, and cross-venue search.
+
 # Panel-by-Panel Souls: A Performative Workflow for Expressive Faces in AI-Assisted Manga Creation
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2511.16038](https://arxiv.org/abs/2511.16038)  
 **Code**: None  
 **Area**: Image Generation / Human-AI Co-Creation  
-**Keywords**: Manga Creation, Expression Mapping, Facial Reenactment, Human-AI Co-Creation, LivePortrait, Dual-Hybrid Pipeline
+**Keywords**: Manga Creation, Expression Mapping, Facial Reenactment, Human-AI Co-Creation, LivePortrait, Dual-Hybrid Pipeline  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/](https://en.papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/)  
 
 ## TL;DR
 

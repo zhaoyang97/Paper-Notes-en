@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 672acf536ca500b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hard vs. Noise: Resolving Hard-Noisy Sample Confusion in Recommender Systems via Large Language Models
 
 **Conference**: AAAI2026
 **arXiv**: [2511.07295](https://arxiv.org/abs/2511.07295)  
 **Code**: [GitHub](https://github.com/TianRui-Song717/LLMHNI)  
 **Area**: Image Restoration
-**Keywords**: recommender systems, denoising, hard sample, LLM, contrastive learning
+**Keywords**: recommender systems, denoising, hard sample, LLM, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/](https://en.papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: daff807544286059
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fantastic Tractor-Dogs and How Not to Find Them With Open-Vocabulary Detectors
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: daff807544286059
 **Code**: Appendix A.1 provides standalone code snippets (MM-Grounding DINO)  
 **Area**: Open-vocabulary object detection / Vision-language fusion  
 **Keywords**: open-vocabulary detection, false positives, attention sink, early fusion, hallucination, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/](https://en.papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/)  
 
 ## TL;DR
 This paper reveals that early-fusion open-vocabulary detectors produce a large number of high-confidence false positives on background images that "do not contain the target object" (e.g., confidently framing a "tractor" in a photo of a Golden Retriever). The root cause is identified as the inability of cross-modal attention in the vision-language fusion layer to select "nothing." A training-free solution is proposed: appending several semantically neutral "attention sink" tokens to the prompt to absorb displaced attention, thereby nearly eliminating background false positives.

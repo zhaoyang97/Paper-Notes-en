@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7c99d7ea7e84f033
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expertise Can Be Helpful for Reinforcement Learning-based Macro Placement
 
 **Conference**: ICLR 2026  
 **Code**: [lamda-bbo/EXPlace](https://github.com/lamda-bbo/EXPlace)  
 **Area**: Reinforcement Learning / AI for EDA / Chip Macro Placement  
 **Keywords**: Macro placement, Reinforcement Learning, EDA expert knowledge, Dataflow, Preference optimization, Timing optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/](https://en.papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/)  
 
 ## TL;DR
 EXPlace explicitly encodes four types of expert knowledge accumulated by chip layout engineers (dataflow, macro grouping, periphery bias, and I/O keepout) into dense rewards and state masks for RL. It then employs Direct Preference Optimization (DPO) to mimic the expert workflow of "iterative refinement based on backend PPA feedback" for timing fine-tuning. This allows RL-based placement to significantly outperform analytical, black-box, and RL peers on real sign-off metrics such as TNS/WNS for the first time.

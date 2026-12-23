@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c266633798c4f8b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/gmnet_revisiting_gating_mechanisms_from_a_frequency_view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/gmnet_revisiting_gating_mechanisms_from_a_frequency_view/) for clean math rendering, diagrams, and cross-venue search.
+
 # GmNet: Revisiting Gating Mechanisms From A Frequency View
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c266633798c4f8b5
 **Code**: [https://github.com/YFWang1999/GmNet](https://github.com/YFWang1999/GmNet)  
 **Area**: Lightweight Networks / Efficient Model Design  
 **Keywords**: Gated Linear Unit (GLU), Frequency Analysis, Spectral Bias, Lightweight Networks, Convolution Theorem  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/gmnet_revisiting_gating_mechanisms_from_a_frequency_view/](https://en.papernotes.org/ICLR2026/model_compression/gmnet_revisiting_gating_mechanisms_from_a_frequency_view/)  
 
 ## TL;DR
 This paper provides the first systematic frequency-domain explanation for the effectiveness of Gated Linear Units (GLUs): element-wise multiplication corresponds to frequency-domain convolution that widens the spectrum, and non-smooth activations preserve high-frequency energy. Based on this, the authors design GmNet, a minimalist architecture using a simple $\sigma(x)\cdot x$ gate to correct the spectral bias in lightweight models, achieving new SOTA results for efficient models on ImageNet.

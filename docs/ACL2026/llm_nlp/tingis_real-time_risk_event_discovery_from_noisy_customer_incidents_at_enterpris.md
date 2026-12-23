@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cb05bba84b444e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/tingis_real-time_risk_event_discovery_from_noisy_customer_incidents_at_enterpris/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/tingis_real-time_risk_event_discovery_from_noisy_customer_incidents_at_enterpris/) for clean math rendering, diagrams, and cross-venue search.
+
 # TingIS: Real-time Risk Event Discovery from Noisy Customer Incidents at Enterprise Scale
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21889](https://arxiv.org/abs/2604.21889)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Risk event discovery, customer complaint mining, incident linking, streaming processing, SNR optimization
+**Keywords**: Risk event discovery, customer complaint mining, incident linking, streaming processing, SNR optimization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/tingis_real-time_risk_event_discovery_from_noisy_customer_incidents_at_enterpris/](https://en.papernotes.org/ACL2026/llm_nlp/tingis_real-time_risk_event_discovery_from_noisy_customer_incidents_at_enterpris/)  
 
 ## TL;DR
 

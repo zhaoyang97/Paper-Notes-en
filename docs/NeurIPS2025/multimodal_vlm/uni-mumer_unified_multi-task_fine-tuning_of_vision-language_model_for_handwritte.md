@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79b8e12457c53343
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/uni-mumer_unified_multi-task_fine-tuning_of_vision-language_model_for_handwritte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/uni-mumer_unified_multi-task_fine-tuning_of_vision-language_model_for_handwritte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-MuMER: Unified Multi-Task Fine-Tuning of Vision-Language Model for Handwritten Mathematical Expression Recognition
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23566](https://arxiv.org/abs/2505.23566)  
 **Code**: [https://github.com/BFlameSwift/Uni-MuMER](https://github.com/BFlameSwift/Uni-MuMER)  
 **Area**: Multimodal VLM
-**Keywords**: Handwritten Mathematical Expression Recognition, Vision-Language Model, Multi-Task Fine-Tuning, Chain-of-Thought, Error-Driven Learning
+**Keywords**: Handwritten Mathematical Expression Recognition, Vision-Language Model, Multi-Task Fine-Tuning, Chain-of-Thought, Error-Driven Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/uni-mumer_unified_multi-task_fine-tuning_of_vision-language_model_for_handwritte/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/uni-mumer_unified_multi-task_fine-tuning_of_vision-language_model_for_handwritte/)  
 
 ## TL;DR
 

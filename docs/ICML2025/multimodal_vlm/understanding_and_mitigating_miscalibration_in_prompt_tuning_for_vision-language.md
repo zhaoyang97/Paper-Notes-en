@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3adda76d5681feb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/understanding_and_mitigating_miscalibration_in_prompt_tuning_for_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/understanding_and_mitigating_miscalibration_in_prompt_tuning_for_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Mitigating Miscalibration in Prompt Tuning for Vision-Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.02681](https://arxiv.org/abs/2410.02681)  
 **Code**: [ml-stat-Sustech/Outlier-Calibration](https://github.com/ml-stat-Sustech/Outlier-Calibration)  
 **Area**: Multimodal VLMs  
-**Keywords**: Vision-Language Models, Prompt Tuning, Calibration, CLIP, Outlier Regularization
+**Keywords**: Vision-Language Models, Prompt Tuning, Calibration, CLIP, Outlier Regularization  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/understanding_and_mitigating_miscalibration_in_prompt_tuning_for_vision-language/](https://en.papernotes.org/ICML2025/multimodal_vlm/understanding_and_mitigating_miscalibration_in_prompt_tuning_for_vision-language/)  
 
 ## TL;DR
 

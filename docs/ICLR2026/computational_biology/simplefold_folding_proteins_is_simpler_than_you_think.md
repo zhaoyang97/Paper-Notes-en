@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85a7b4f3474ab36e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimpleFold: Folding Proteins is Simpler Than You Think
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0j0MmK7EMA](https://openreview.net/forum?id=0j0MmK7EMA)  
 **Code**: None  
 **Area**: Computational Biology / Protein Folding / Generative Modeling  
-**Keywords**: Protein Folding, Flow Matching, General Transformer, Generative Models, Conformational Ensembles
+**Keywords**: Protein Folding, Flow Matching, General Transformer, Generative Models, Conformational Ensembles  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/](https://en.papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/)  
 
 ## TL;DR
 SimpleFold treats protein folding as a conditional generation task from "amino acid sequence to all-atom 3D structure." By utilizing only standard Transformer blocks with a flow-matching objective, it completely discards AlphaFold2’s MSA, pair representations, triangle updates, and equivariant modules. Scaled to 3B parameters on 9M distilled structures, it approaches SOTA on standard folding benchmarks and excels particularly in conformational ensemble generation.

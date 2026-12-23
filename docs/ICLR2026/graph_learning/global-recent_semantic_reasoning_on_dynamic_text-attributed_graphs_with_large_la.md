@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8239ce73c9d8d19a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global-Recent Semantic Reasoning on Dynamic Text-Attributed Graphs with Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 8239ce73c9d8d19a
 **Code**: [https://github.com/Nala-YN/DyGRASP](https://github.com/Nala-YN/DyGRASP)  
 **Area**: Graph Learning / Dynamic Text-Attributed Graphs / LLM × GNN  
 **Keywords**: DyTAG, Dynamic Graphs, Temporal GNN, LLM Reasoning, Implicit/Explicit Reasoning, Link Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/](https://en.papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/)  
 
 ## TL;DR
 DyGRASP utilizes the **implicit reasoning** of LLMs to capture "recent semantic dependencies" and **explicit reasoning** to capture "global semantic evolution". By fusing these with temporal GNNs, it improves destination node retrieval Hit@10 by up to 34% on Dynamic Text-Attributed Graphs (DyTAG) while reducing LLM reasoning complexity from $O(|E|\cdot d)$ to $O(|E|)$.

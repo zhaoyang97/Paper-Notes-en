@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4203f50adb5d8bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relightable Holoported Characters: Capturing and Relighting Dynamic Human Performance from Sparse Views
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Singh_Relightable_Holoported_Characters_Capturing_and_Relighting_Dynamic_Human_Performance_from_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Full-body Relighting, Sparse Views, 3D Gaussian, Rendering Equation, Light Stage
+**Keywords**: Full-body Relighting, Sparse Views, 3D Gaussian, Rendering Equation, Light Stage  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/](https://en.papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/)  
 
 ## TL;DR
 RHC utilizes a transformer network, RelightNet, to perform cross-attention between "physics-inspired features (geometry/albedo/shading/view)" and environment lighting to implicitly solve the rendering equation in a **single forward pass**. It enables photo-realistic, free-viewpoint relighting of dynamic full-body characters with unseen motions from just 4 flat-lit cameras—avoiding slow OLAT-based acquisition and achieving significantly higher clarity than inverse rendering methods.

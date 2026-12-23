@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 2a7dba7efa595c48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/collapse-proof_non-contrastive_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/collapse-proof_non-contrastive_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collapse-Proof Non-Contrastive Self-Supervised Learning
 
-**Conference**: ICML 2025
+**Conference**: ICML 2025  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/collapse-proof_non-contrastive_self-supervised_learning/](https://en.papernotes.org/ICML2025/self_supervised/collapse-proof_non-contrastive_self-supervised_learning/)  
 
 **arXiv**: [2410.04959](https://arxiv.org/abs/2410.04959)
 

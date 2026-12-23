@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a42b26ca4fd8ee64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVDiff: Omni Controllable Video Diffusion for Generation and Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.10825](https://arxiv.org/abs/2504.10825)  
 **Code**: [https://tele-ai.github.io/OmniVDiff/](https://tele-ai.github.io/OmniVDiff/) (project page available)  
 **Area**: Video Generation
-**Keywords**: Video diffusion models, multimodal generation, controllable video generation, video understanding, unified framework
+**Keywords**: Video diffusion models, multimodal generation, controllable video generation, video understanding, unified framework  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding/](https://en.papernotes.org/AAAI2026/video_generation/omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding/)  
 
 ## TL;DR
 This paper proposes OmniVDiff, a unified controllable video diffusion framework that jointly models multiple visual modalities (RGB, depth, segmentation, Canny) in color space and introduces an Adaptive Modality Control Strategy (AMCS). Within a single diffusion model, OmniVDiff simultaneously supports three task types—text-conditioned generation, X-conditioned generation, and video understanding—achieving state-of-the-art performance on VBench.

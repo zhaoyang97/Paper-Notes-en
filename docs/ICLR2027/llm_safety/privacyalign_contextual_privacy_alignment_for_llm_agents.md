@@ -14,6 +14,9 @@ content_hash: 17cf14cb8419ba56
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrivacyAlign: Contextual Privacy Alignment for LLM Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=DaxTQCSuCf](https://openreview.net/forum?id=DaxTQCSuCf)  
 **Paper**: [Project Page](https://privacyalign.github.io/)  
 **Area**: LLM Safety  
-**Keywords**: Contextual Privacy, LLM Agent, Privacy Alignment, Annotation-Conditioned Reward Modeling, Reinforcement Learning
+**Keywords**: Contextual Privacy, LLM Agent, Privacy Alignment, Annotation-Conditioned Reward Modeling, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/](https://en.papernotes.org/ICLR2027/llm_safety/privacyalign_contextual_privacy_alignment_for_llm_agents/)  
 
 ## TL;DR
 This paper introduces PrivacyAlign, the first human-annotated dataset and benchmark for contextual privacy in tool-using, memory-equipped LLM agents, and proposes annotation-conditioned pairwise reward modeling for reinforcement learning (RL), enabling 4B-8B open-weight agents to substantially improve privacy-utility clean rates and approach proprietary frontier models.

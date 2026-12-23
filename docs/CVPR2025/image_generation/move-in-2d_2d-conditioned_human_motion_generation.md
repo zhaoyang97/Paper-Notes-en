@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5b63da4c97f189d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/move-in-2d_2d-conditioned_human_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/move-in-2d_2d-conditioned_human_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Move-in-2D: 2D-Conditioned Human Motion Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.13185](https://arxiv.org/abs/2412.13185)  
 **Code**: [Project Page](https://hhsinping.github.io/Move-in-2D)  
 **Area**: Image Generation  
-**Keywords**: motion generation, 2D scene conditioning, diffusion transformer, in-context learning, HiC-Motion
+**Keywords**: motion generation, 2D scene conditioning, diffusion transformer, in-context learning, HiC-Motion  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/move-in-2d_2d-conditioned_human_motion_generation/](https://en.papernotes.org/CVPR2025/image_generation/move-in-2d_2d-conditioned_human_motion_generation/)  
 
 ## TL;DR
 

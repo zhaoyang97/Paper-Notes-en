@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d8ed002c6d327c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionAgent: Fine-grained Controllable Video Generation via Motion Field Agent
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.03207](https://arxiv.org/abs/2502.03207)  
 **Code**: [GitHub](https://github.com/leoisufa/MotionAgent)  
 **Area**: Video Generation
-**Keywords**: Image-to-video generation, motion field agent, optical flow, fine-grained motion control, diffusion models
+**Keywords**: Image-to-video generation, motion field agent, optical flow, fine-grained motion control, diffusion models  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/](https://en.papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/)  
 
 ## TL;DR
 

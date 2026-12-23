@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54dda6fd59506ea8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2602.02680](https://arxiv.org/abs/2602.02680)  
 **Code**: https://github.com/RickZack/FlexRank  
 **Area**: Model Compression / Elastic Inference / Low-Rank Decomposition  
-**Keywords**: Elastic Models, Low-Rank Decomposition, Nested Sub-models, Knowledge Distillation, Pareto Frontier
+**Keywords**: Elastic Models, Low-Rank Decomposition, Nested Sub-models, Knowledge Distillation, Pareto Frontier  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/](https://en.papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/)  
 
 ## TL;DR
 FlexRank performs activation-aware low-rank decomposition (DataSVD) on each linear layer of a pre-trained large model, uses dynamic programming to select a set of **strictly nested** sub-models corresponding to different compute budgets in $O(L\cdot K)$ time, and jointly trains this shared weight set using knowledge distillation. Finally, via Gauge-Aligned Reparametrization, rank savings are translated into actual FLOPs savings—yielding a "family" of deployable models for LLMs and ViTs that approach the true Pareto frontier with a single training run.

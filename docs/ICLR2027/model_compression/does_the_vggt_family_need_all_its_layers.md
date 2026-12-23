@@ -14,13 +14,17 @@ content_hash: e98f25fe7ecd0138
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does the VGGT Family Need All Its Layers?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.36842](https://arxiv.org/abs/2609.36842)  
 **OpenReview**: [https://openreview.net/forum?id=FVjawByGSK](https://openreview.net/forum?id=FVjawByGSK)  
 **Area**: Model Compression  
-**Keywords**: Layer Pruning, VGGT Family, 3D Reconstruction, Closed-Form Calibration, Layer Redundancy
+**Keywords**: Layer Pruning, VGGT Family, 3D Reconstruction, Closed-Form Calibration, Layer Redundancy  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/](https://en.papernotes.org/ICLR2027/model_compression/does_the_vggt_family_need_all_its_layers/)  
 
 ## TL;DR
 This paper probes layer redundancy across VGGT, $\pi^3$, and VGGT-$\Omega$ via 3,018 interval deletions, uncovers a consistent early-broad and late-narrow two-region redundancy structure, and turns it into an $O(L^2)$/CKA two-interval pruning pipeline with adaptive token-type-aware closed-form recovery that removes up to 44.5% of aggregator parameters using just 100 calibration scenes and zero end-to-end retraining.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c45e2053b5a06671
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Affordance Field Intervention: Enabling VLAs to Escape Memory Traps in Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Affordance_Field_Intervention_Enabling_VLAs_to_Escape_Memory_Traps_in_CVPR_2026_paper.html)  
 **Code**: https://vla-afi.github.io/ (Project Page)  
 **Area**: Embodied AI / VLA Robotic Manipulation  
-**Keywords**: VLA, Spatial Affordance Field, Memory Trap, Distribution Shift, Plug-and-play Intervention
+**Keywords**: VLA, Spatial Affordance Field, Memory Trap, Distribution Shift, Plug-and-play Intervention  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/](https://en.papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/)  
 
 ## TL;DR
 Addressing the "Memory Trap" issue where VLA models rigidly follow training trajectories towards old object locations under scene perturbations, this paper proposes a training-free 3D Spatial Affordance Field (SAF) as a plug-and-play plugin. The system uses proprioception to detect traps, rolls back to safe historical poses, and employs SAF to sample waypoints and rerank VLA candidate trajectories based on cumulative affordance, achieving an average improvement of 23.5% in real-world OOD scenarios.

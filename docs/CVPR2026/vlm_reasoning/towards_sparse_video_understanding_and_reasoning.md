@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75edd74f6cc41588
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/towards_sparse_video_understanding_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/towards_sparse_video_understanding_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Sparse Video Understanding and Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.13602](https://arxiv.org/abs/2602.13602)  
 **Code**: https://sparsevideounderstanding.github.io (Project page, no open-source code)  
 **Area**: Video Understanding  
-**Keywords**: Video Question Answering, Frame Selection, Multi-turn Reasoning, Summary-as-State, Reinforced Fine-tuning
+**Keywords**: Video Question Answering, Frame Selection, Multi-turn Reasoning, Summary-as-State, Reinforced Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/towards_sparse_video_understanding_and_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/towards_sparse_video_understanding_and_reasoning/)  
 
 ## TL;DR
 ReViSe reforms video question answering as "question-driven multi-turn sparse frame selection"—selecting only a few frames per turn, compressing verified evidence into a structured "summary-as-state" across turns, and stopping early once confident. It serves as a plug-and-play wrapper for any VLM and supports reinforced fine-tuning using the label-free reward EAGER, achieving higher accuracy on multiple VQA benchmarks with only a few frames.

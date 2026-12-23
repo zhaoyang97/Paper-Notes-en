@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c694fb755fbb6db8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-guided Perturbation for Image Super-Resolution Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18512](https://arxiv.org/abs/2503.18512)  
 **Code**: [https://github.com/LabShuHangGU/UPSR](https://github.com/LabShuHangGU/UPSR)  
 **Area**: Image Generation  
-**Keywords**: Image Super-Resolution, Diffusion Model, Uncertainty Estimation, Anisotropic Noise, Region Adaptation
+**Keywords**: Image Super-Resolution, Diffusion Model, Uncertainty Estimation, Anisotropic Noise, Region Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/](https://en.papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/)  
 
 ## TL;DR
 This work discovers that different regions of LR images (flat areas vs. textured edge regions) correspond to different timesteps in the diffusion process, and proposes an Uncertainty-guided Noise Weighting (UNW) strategy. UNW applies less noise to flat regions to preserve crucial LR information, achieving state-of-the-art (SOTA) super-resolution performance with a smaller model size and lower training cost.

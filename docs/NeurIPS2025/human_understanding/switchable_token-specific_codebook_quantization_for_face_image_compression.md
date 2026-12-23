@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2684ccf8aa29697f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/switchable_token-specific_codebook_quantization_for_face_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/switchable_token-specific_codebook_quantization_for_face_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Switchable Token-Specific Codebook Quantization for Face Image Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22943](https://arxiv.org/abs/2510.22943)  
 **Code**: Not available  
 **Area**: Human Understanding
-**Keywords**: face image compression, vector quantization, codebook learning, low bitrate, face recognition
+**Keywords**: face image compression, vector quantization, codebook learning, low bitrate, face recognition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/switchable_token-specific_codebook_quantization_for_face_image_compression/](https://en.papernotes.org/NeurIPS2025/human_understanding/switchable_token-specific_codebook_quantization_for_face_image_compression/)  
 
 ## TL;DR
 

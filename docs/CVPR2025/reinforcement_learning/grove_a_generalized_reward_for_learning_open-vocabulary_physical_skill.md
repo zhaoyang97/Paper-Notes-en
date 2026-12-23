@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 39c4bd6d179af61f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/) for clean math rendering, diagrams, and cross-venue search.
+
 # GROVE: A Generalized Reward for Learning Open-Vocabulary Physical Skill
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.04191](https://arxiv.org/abs/2504.04191)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Open-vocabulary physical skills, generalized reward function, LLM constraint generation, VLM motion evaluation, reinforcement learning
+**Keywords**: Open-vocabulary physical skills, generalized reward function, LLM constraint generation, VLM motion evaluation, reinforcement learning  
+**Web**: [https://en.papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/](https://en.papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/)  
 
 ## TL;DR
 This paper proposes the GROVE framework, which constructs a generalized reward function by leveraging LLMs to generate physical constraints and VLMs to evaluate motion semantics in a complementary manner. By using a lightweight Pose2CLIP mapper to skip rendering and project poses directly into the semantic space, GROVE achieves open-vocabulary physical skill learning, yielding 8.4x faster training speed and a 22.2% improvement in motion naturalness compared to existing methods.

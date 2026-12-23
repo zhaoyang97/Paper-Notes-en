@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d09cb28be1e664e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ghost-FWL: A Large-Scale Full-Waveform LiDAR Dataset for Ghost Detection and Removal
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28224](https://arxiv.org/abs/2603.28224)  
 **Code**: [https://keio-csg.github.io/Ghost-FWL/](https://keio-csg.github.io/Ghost-FWL/)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: Full-Waveform LiDAR, Ghost Detection, Dataset, Self-Supervised Learning, Masked Autoencoder
+**Keywords**: Full-Waveform LiDAR, Ghost Detection, Dataset, Self-Supervised Learning, Masked Autoencoder  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/](https://en.papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/)  
 
 ## TL;DR
 Ghost-FWL introduces the first large-scale mobile full-waveform LiDAR dataset (24K frames, 7.5 billion peak-level annotations) and designs the FWL-MAE self-supervised pre-training framework to achieve ghost detection and removal, reducing SLAM trajectory errors by over 66% and 3D detection false positive rates by 50 times.

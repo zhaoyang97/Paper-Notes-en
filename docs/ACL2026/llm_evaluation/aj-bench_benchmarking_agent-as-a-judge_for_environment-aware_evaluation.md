@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5581477a0857f89b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18240](https://arxiv.org/abs/2604.18240)  
 **Code**: [https://aj-bench.github.io/](https://aj-bench.github.io/)  
 **Area**: Reinforcement Learning  
-**Keywords**: Agent Evaluation, Agent-as-a-Judge, Environment Interaction Verification, Trajectory Evaluation, Benchmarking
+**Keywords**: Agent Evaluation, Agent-as-a-Judge, Environment Interaction Verification, Trajectory Evaluation, Benchmarking  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/](https://en.papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/)  
 
 ## TL;DR
 This paper introduces AJ-Bench, the first benchmark to systematically evaluate the capabilities of Agent-as-a-Judge. It covers three domains—Search, Data Systems, and GUI—with a total of 155 tasks and 516 annotated trajectories. Experiments demonstrate that Agent-as-a-Judge improves the average $F1$ score by approximately 13 percentage points compared to LLM-as-a-Judge.

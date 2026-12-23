@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7bea19663e301dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # First SFT, Second RL, Third UPT: Continual Improving Multi-Modal LLM Reasoning via Unsupervised Post-Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22453](https://arxiv.org/abs/2505.22453)  
 **Code**: [https://github.com/waltonfuture/MM-UPT](https://github.com/waltonfuture/MM-UPT)  
 **Area**: Multimodal VLM / LLM Reasoning
-**Keywords**: unsupervised post-training, multimodal reasoning, GRPO, majority voting, self-improvement
+**Keywords**: unsupervised post-training, multimodal reasoning, GRPO, majority voting, self-improvement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/)  
 
 ## TL;DR
 This paper proposes MM-UPT, a framework that introduces a third-stage "unsupervised post-training" phase following SFT and RL. By combining majority voting as a pseudo-reward signal with GRPO, MM-UPT enables self-improvement of MLLMs, boosting Qwen2.5-VL-7B from 66.3% to 72.9% on MathVista.

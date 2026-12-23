@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 7b36f897bcf9d201
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/) for clean math rendering, diagrams, and cross-venue search.
+
 # URDF-Anything+: End-to-End Generation for Simulation-Ready Articulated Assets
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 7b36f897bcf9d201
 **OpenReview**: [https://openreview.net/forum?id=kuegPlpgT1](https://openreview.net/forum?id=kuegPlpgT1)  
 **Code**: [https://urdf-anything-plus.github.io/](https://urdf-anything-plus.github.io/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: articulated object modeling, URDF generation, autoregressive diffusion model, embodied digital twins, Real-Follow-Sim
+**Keywords**: articulated object modeling, URDF generation, autoregressive diffusion model, embodied digital twins, Real-Follow-Sim  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/](https://en.papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/)  
 
 ## TL;DR
 URDF-Anything+ introduces an end-to-end autoregressive diffusion framework that directly generates simulation-ready URDF models with rigid link meshes and kinematic joint parameters from a single RGB image, enabling zero-shot real-robot policy transfer under a Real-Follow-Sim paradigm.

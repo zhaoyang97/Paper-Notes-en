@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edc1d2514c03c8d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpineBench: A Clinically Significant, Segment-Aware Spinal Diagnosis and Treatment Evaluation Benchmark and SpineMed-450k Corpus
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sHeQG5aav8](https://openreview.net/forum?id=sHeQG5aav8)  
 **Code**: None  
 **Area**: Medical Imaging / Multimodal VLM / Evaluation Benchmark  
-**Keywords**: Spinal Diagnosis and Treatment, Segment-Aware Reasoning, Clinical Instruction Data, Evaluation Benchmark, Curriculum Learning
+**Keywords**: Spinal Diagnosis and Treatment, Segment-Aware Reasoning, Clinical Instruction Data, Evaluation Benchmark, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/](https://en.papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/)  
 
 ## TL;DR
 This paper constructs **SpineMed-450k**, a traceable multimodal spinal diagnosis and treatment instruction corpus with 450,000 entries, and an accompanying benchmark **SpineBench** through a clinician-in-the-loop approach. It reveals systematic weaknesses in current Large Vision-Language Models (LVLMs) regarding fine-grained reasoning for "locating specific vertebral segments." Using a fine-tuned 7B model, **SpineGPT**, the authors demonstrate that specialized instruction data enables small models to achieve clinical performance comparable to Gemini-2.5-Pro.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cd466a916ae2a04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrderDP: A Theoretically Guaranteed Lossless Dynamic Data Pruning Framework
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e77QyyRQPz](https://openreview.net/forum?id=e77QyyRQPz)  
 **Code**: https://github.com/shengze-xu/OrderDP  
 **Area**: Model Compression / Data Pruning / Efficient Training  
-**Keywords**: Dynamic Data Pruning, Unbiased Gradient, Surrogate Loss, Order Statistics, Convergence and Generalization
+**Keywords**: Dynamic Data Pruning, Unbiased Gradient, Surrogate Loss, Order Statistics, Convergence and Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/](https://en.papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/)  
 
 ## TL;DR
 OrderDP reformulates dynamic data pruning as a straightforward two-stage process: uniformly sampling a candidate pool followed by training on the Top-q samples with the highest losses. It proves that this mechanism unbiasedly minimizes a surrogate loss defined by weighted order statistics. This provides the first theoretical guarantee for convergence and generalization in dynamic pruning, achieving near-lossless performance with over 40% training cost savings on CIFAR/ImageNet.

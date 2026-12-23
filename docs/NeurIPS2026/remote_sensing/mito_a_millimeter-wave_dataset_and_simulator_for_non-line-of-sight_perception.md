@@ -16,6 +16,9 @@ tags:
 - Sim2Real
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # MITO: A Millimeter-Wave Dataset and Simulator for Non-Line-of-Sight Perception
 
 **Conference**: NeurIPS 2026  
@@ -23,6 +26,7 @@ tags:
 **Code**: [https://github.com/signalkinetics/MITO_Codebase](https://github.com/signalkinetics/MITO_Codebase)  
 **Area**: Remote Sensing  
 **Keywords**: Millimeter-Wave Radar, Non-Line-of-Sight Perception, Synthetic Aperture Radar, Multi-Spectral Imaging, Sim2Real  
+**Web**: [https://en.papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/](https://en.papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/)  
 
 ## TL;DR
 MITO introduces the first millimeter-wave (mmWave) non-line-of-sight (NLOS) perception benchmark and open-source physical simulator for everyday objects, capturing 24 million raw radar frames and 550 high-resolution 3D SAR images across 76 objects to enable occlusion-penetrating segmentation and Sim2Real shape classification.

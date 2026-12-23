@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f4699357b7183b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/progressive_multimodal_reasoning_via_active_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/progressive_multimodal_reasoning_via_active_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Multimodal Reasoning via Active Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.14835](https://arxiv.org/abs/2412.14835)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Reasoning, Monte Carlo Tree Search, Active Retrieval, Process Reward Model, Retrieval-Augmented Generation
+**Keywords**: Multimodal Reasoning, Monte Carlo Tree Search, Active Retrieval, Process Reward Model, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/progressive_multimodal_reasoning_via_active_retrieval/](https://en.papernotes.org/ACL2025/vlm_reasoning/progressive_multimodal_reasoning_via_active_retrieval/)  
 
 ## TL;DR
 This paper proposes the AR-MCTS framework, which combines Active Retrieval with Monte Carlo Tree Search (MCTS) to dynamically retrieve key knowledge at each step of multi-step multimodal reasoning, replacing traditional beam search sampling. It automatically generates step-by-step reasoning annotations to progressively align the Process Reward Model (PRM), significantly improving the reasoning performance of multiple MLLMs on MathVista, We-Math, and GAOKAO-MM.

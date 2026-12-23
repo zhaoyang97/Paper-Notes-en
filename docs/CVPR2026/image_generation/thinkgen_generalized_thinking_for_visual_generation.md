@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0511b5f672ceb60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ThinkGen: Generalized Thinking for Visual Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiao_ThinkGen_Generalized_Thinking_for_Visual_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/jiaosiyuu/ThinkGen  
 **Area**: Image Generation / Multimodal VLM  
-**Keywords**: Chain-of-Thought Generation, MLLM, Diffusion Transformer, GRPO, Unified Generation Framework
+**Keywords**: Chain-of-Thought Generation, MLLM, Diffusion Transformer, GRPO, Unified Generation Framework  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/](https://en.papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/)  
 
 ## TL;DR
 ThinkGen explicitly integrates the MLLM `<think>` Chain-of-Thought (CoT) into image generation. It utilizes a decoupled "MLLM thinking + DiT rendering" architecture and SepGRPO training that alternately reinforces the MLLM and DiT. This enables the model to **automatically** trigger CoT reasoning across various scenarios such as text-to-image, text rendering, image editing, and reasoning-based generation, achieving SOTA performance on benchmarks including GenEval (0.89), CVTG (0.84), and ImgEdit (4.21).

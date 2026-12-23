@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93d102c497ed2056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # mmWaveFlow: Unified Enhancement and Generation of mmWave Human Point Clouds
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_mmWaveFlow_Unified_Enhancement_and_Generation_of_mmWave_Human_Point_Clouds_CVPR_2026_paper.html)  
 **Code**: https://github.com/suchang-99/mmWaveFlow  
 **Area**: 3D Generation & Editing  
-**Keywords**: mmWave Point Clouds, Flow Matching, Point Cloud Enhancement, Cross-modal Alignment, Human Perception
+**Keywords**: mmWave Point Clouds, Flow Matching, Point Cloud Enhancement, Cross-modal Alignment, Human Perception  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/](https://en.papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/)  
 
 ## TL;DR
 The tasks of "densifying sparse mmWave point clouds" and "generating mmWave point clouds from dense ones" are unified as a single **reversible transport** between dense and sparse distributions. By learning this transport path via flow matching, and addressing the challenges of asymmetric distributions and path crossing through a cross-modal latent space alignment and an origin-aware module, a single model achieves SOTA performance in both enhancement and generation tasks across three datasets.

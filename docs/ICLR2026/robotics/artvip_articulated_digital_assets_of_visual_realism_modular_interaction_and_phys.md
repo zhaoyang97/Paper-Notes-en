@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a86931809da4483e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtVIP: Articulated Digital Assets of Visual Realism, Modular Interaction, and Physical Fidelity for Robot Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SqPLEZ66BO](https://openreview.net/forum?id=SqPLEZ66BO)  
 **Code**: https://huggingface.co/datasets/x-humanoid-robomind/ArtVIP  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Articulated Object Assets, Digital Twin, Robot Learning, Physical Simulation, sim-to-real
+**Keywords**: Articulated Object Assets, Digital Twin, Robot Learning, Physical Simulation, sim-to-real  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/](https://en.papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/)  
 
 ## TL;DR
 ArtVIP constructs a set of 992 high-quality digital twin articulated objects and accompanying indoor scenes. By utilizing unified modeling standards, articulated physics parameter tuning, asset-embedded interaction behaviors, and pixel-level affordance labeling, it enables robot learning algorithms to be trained, evaluated, and transferred in simulation environments that more closely resemble the real world.

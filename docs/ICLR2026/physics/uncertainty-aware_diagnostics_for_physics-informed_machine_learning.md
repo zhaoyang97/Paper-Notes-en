@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4dced079da56e920
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Aware Diagnostics for Physics-Informed Machine Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 4dced079da56e920
 **Code**: None  
 **Area**: Physics-Informed Machine Learning / Uncertainty Quantification  
 **Keywords**: Physics-Informed Machine Learning, Gaussian Process, Model Diagnostics, PILE, PDE Solving  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/](https://en.papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/)  
 
 ## TL;DR
 This paper proposes Physics-Informed Log Evidence (PILE) within the Gaussian Process framework of physics-informed kernel learning. It uses a marginal likelihood index with an uncertainty interpretation to uniformly diagnose data fitting, physical constraints, and kernel/regularization hyperparameter selection, avoiding the multi-objective tuning ambiguity common in PIML.

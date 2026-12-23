@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e41c066abd03614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Language Models Conflate Logical Validity with Plausibility: A Representational Analysis of Content Effects
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.06700](https://arxiv.org/abs/2510.06700)  
 **Code**: [https://github.com/leobertolazzi/content-effect-interpretability](https://github.com/leobertolazzi/content-effect-interpretability)  
 **Area**: Social Computing  
-**Keywords**: Content Effects, Logical Validity, Plausibility, Linear Representation, Steering Vectors
+**Keywords**: Content Effects, Logical Validity, Plausibility, Linear Representation, Steering Vectors  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/](https://en.papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/)  
 
 ## TL;DR
 Representational analysis reveals that "logical validity" and "plausibility" are highly aligned in the latent space of LLMs, causing the model to conflate the two concepts (content effect). Constructing debiasing steering vectors effectively decouples these concepts, reducing content effects while improving reasoning accuracy.

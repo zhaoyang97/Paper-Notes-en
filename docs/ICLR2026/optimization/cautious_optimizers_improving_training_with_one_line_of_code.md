@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72493cde5df1951d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cautious Optimizers: Improving Training with One Line of Code
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zBPZeRjfgu](https://openreview.net/forum?id=zBPZeRjfgu)  
 **Code**: To be confirmed  
 **Area**: Optimizers / LLM Pre-training  
-**Keywords**: Momentum optimizers, sign consistency mask, Hamiltonian dynamics, monotonic descent, AdamW
+**Keywords**: Momentum optimizers, sign consistency mask, Hamiltonian dynamics, monotonic descent, AdamW  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/](https://en.papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/)  
 
 ## TL;DR
 Add a single line of code to any momentum optimizer: only update coordinates where the "update direction" and "current gradient" share the same sign; otherwise, zero out the update for those coordinates and scale up others proportionally. This yields "cautious" versions like C-AdamW / C-Lion, which consistently accelerate LLM pre-training and image classification without modifying original hyperparameters.

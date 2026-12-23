@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 206d3d241d28d93b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/simpact_simulation-enabled_action_planning_using_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/simpact_simulation-enabled_action_planning_using_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIMPACT: Simulation-Enabled Action Planning using Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.05955](https://arxiv.org/abs/2512.05955)  
 **Code**: None (coming soon)  
 **Area**: Multimodal VLM / Robotic Manipulation  
-**Keywords**: Simulation-enabled Reasoning, Vision-Language Models, Action Planning, Physical Reasoning, Robotic Manipulation
+**Keywords**: Simulation-enabled Reasoning, Vision-Language Models, Action Planning, Physical Reasoning, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/simpact_simulation-enabled_action_planning_using_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/simpact_simulation-enabled_action_planning_using_vision-language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d279da89a3b8b14d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboTAG: End-to-end Robot Pose Estimation via Topological Alignment Graph
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RoboTAG_End-to-end_Robot_Pose_Estimation_via_Topological_Alignment_Graph_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Robot Pose Estimation, 3D Prior, Topological Alignment Graph, Cross-dimensional Consistency Supervision, Unlabeled Alignment
+**Keywords**: Robot Pose Estimation, 3D Prior, Topological Alignment Graph, Cross-dimensional Consistency Supervision, Unlabeled Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/](https://en.papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/)  
 
 ## TL;DR
 To address the pain points of monocular RGB robot pose estimation—specifically its high reliance on annotations and the loss of spatial priors when compressing 3D problems into 2D—RoboTAG organizes camera-robot system state variables into a "Topological Alignment Graph" featuring 2D and 3D branches. By identifying "closed loops" within the graph to impose 2D-3D consistency supervision, the two backbone networks co-evolve. This allows training on unlabeled in-the-wild images, achieving SOTA on 5 out of 9 DREAM benchmarks with an average AUC of 76.9%.

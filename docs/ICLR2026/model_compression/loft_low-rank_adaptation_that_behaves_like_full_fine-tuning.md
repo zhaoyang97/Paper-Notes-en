@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55fc2f9391ae4140
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/loft_low-rank_adaptation_that_behaves_like_full_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/loft_low-rank_adaptation_that_behaves_like_full_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.21289](https://arxiv.org/abs/2505.21289)  
 **Code**: None  
 **Area**: Parameter-Efficient Fine-Tuning / Model Compression  
-**Keywords**: LoRA, Low-Rank Adaptation, Full Fine-Tuning, Optimizer State Alignment, AdamW
+**Keywords**: LoRA, Low-Rank Adaptation, Full Fine-Tuning, Optimizer State Alignment, AdamW  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/loft_low-rank_adaptation_that_behaves_like_full_fine-tuning/](https://en.papernotes.org/ICLR2026/model_compression/loft_low-rank_adaptation_that_behaves_like_full_fine-tuning/)  
 
 ## TL;DR
 

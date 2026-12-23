@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bbb553c27a625630
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond One-Size-Fits-All: Tailored Benchmarks for Efficient Evaluation
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: bbb553c27a625630
 **Authors**: Peiwen Yuan, Yueqi Zhang, Shaoxiong Feng, Yiwei Li, Xinglin Wang, Jiayi Shi, Chuyi Tan, Boyuan Pan, Yao Hu, Kan Li  
 **Institutions**: Beijing Institute of Technology, Xiaohongshu Inc  
 **Area**: Efficient Evaluation / Benchmark Compression  
-**Keywords**: Efficient Evaluation, Benchmark Compression, Coreset Selection, Prediction Consistency, K-Medoids Clustering, Model Ranking
+**Keywords**: Efficient Evaluation, Benchmark Compression, Coreset Selection, Prediction Consistency, K-Medoids Clustering, Model Ranking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/](https://en.papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bb21b5573cb5907
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantized Gradient Projection for Memory-Efficient Continual Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xJtxpJ6QdD](https://openreview.net/forum?id=xJtxpJ6QdD)  
 **Code**: The paper claims to be open-sourced ("Our code is available here", link subject to the original text)  
 **Area**: Model Compression / Continual Learning  
-**Keywords**: Continual Learning, Gradient Projection, Quantization, Memory-Efficient, NormalFloat
+**Keywords**: Continual Learning, Gradient Projection, Quantization, Memory-Efficient, NormalFloat  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/](https://en.papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/)  
 
 ## TL;DR
 Ours proposes QGPM, which compresses the basis vectors in "Gradient Projection Memory" (GPM) used for anti-forgetting in continual learning via quantization. By utilizing a trio of designs—Outlier-robust Quantization (CINF), Error-Aware Gradient Projection (QEA), and Sparse Sketching Acceleration—the memory overhead is reduced to 1/4–1/6 of the original while maintaining nearly full precision (8-bit drops <0.5% ACC compared to full-precision GPM).

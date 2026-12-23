@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2209b7294931d55e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # AirCache: Activating Inter-Modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference
 
 **Conference**: ICCV 2025
 **Code**: Unavailable  
 **Area**: Multimodal VLM
-**Keywords**: KV Cache compression, large vision-language models, cross-modal attention, layer-wise budget allocation, inference acceleration
+**Keywords**: KV Cache compression, large vision-language models, cross-modal attention, layer-wise budget allocation, inference acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/](https://en.papernotes.org/ICCV2025/vlm_efficiency/aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/)  
 
 ## TL;DR
 

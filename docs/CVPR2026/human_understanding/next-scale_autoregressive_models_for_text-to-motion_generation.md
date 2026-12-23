@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee82c84744d6ec53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Next-Scale Autoregressive Models for Text-to-Motion Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03799](https://arxiv.org/abs/2604.03799)  
 **Code**: See project homepage  
 **Area**: Human Understanding  
-**Keywords**: Text-to-motion generation, autoregressive models, multi-scale prediction, hierarchical generation, motion synthesis
+**Keywords**: Text-to-motion generation, autoregressive models, multi-scale prediction, hierarchical generation, motion synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/](https://en.papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/)  
 
 ## TL;DR
 

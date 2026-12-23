@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f3af9ea02cfed06e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rolling Forcing: Autoregressive Long Video Diffusion in Real Time
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: f3af9ea02cfed06e
 **Code**: To be confirmed  
 **Area**: Video Generation / Long Video Diffusion / Real-time Streaming Generation  
 **Keywords**: Long video generation, streaming video diffusion, autoregressive generation, error accumulation, attention sink  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/](https://en.papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/)  
 
 ## TL;DR
 Rolling Forcing transforms frame-by-frame autoregressive video diffusion into a rolling multi-frame joint denoising process, utilizing initial frame attention sinks to anchor global appearance. This achieves near 16 FPS real-time generation of multi-minute long videos on a single GPU while significantly suppressing long-term error accumulation.

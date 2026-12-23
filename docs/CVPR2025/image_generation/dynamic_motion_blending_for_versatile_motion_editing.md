@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 83dcf4aad3895ccd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dynamic_motion_blending_for_versatile_motion_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dynamic_motion_blending_for_versatile_motion_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Motion Blending for Versatile Motion Editing (MotionReFit)
+
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dynamic_motion_blending_for_versatile_motion_editing/](https://en.papernotes.org/CVPR2025/image_generation/dynamic_motion_blending_for_versatile_motion_editing/)  
 
 ## TL;DR
 

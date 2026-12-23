@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 817cc6856db9cc7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revealing Temporal Framing in News Text
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2606.00294](https://arxiv.org/abs/2606.00294)  
 **Code**: https://mbzuai-nlp.github.io/temporal-framing/  
 **Area**: LLM (Other)  
-**Keywords**: Temporal Framing, Rhetorical Analysis, News Discourse, Multilingual Corpus, Text Classification
+**Keywords**: Temporal Framing, Rhetorical Analysis, News Discourse, Multilingual Corpus, Text Classification  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/](https://en.papernotes.org/ACL2026/llm_nlp/uncovering_temporal_framing_in_the_news/)  
 
 ## TL;DR
 

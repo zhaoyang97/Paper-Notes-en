@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55d85b89564c372e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/) for clean math rendering, diagrams, and cross-venue search.
+
 # VaseVQA-3D: Benchmarking 3D VLMs on Ancient Greek Pottery
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LcgzZZ921O](https://openreview.net/forum?id=LcgzZZ921O)  
 **Code**: https://github.com/AIGeeksGroup/VaseVQA-3D  
 **Area**: Multimodal VLM / 3D Vision / Digital Cultural Heritage  
-**Keywords**: 3D VQA, Ancient Greek Pottery, Cultural Heritage, Verifiable Rewards, Domain Adaptation
+**Keywords**: 3D VQA, Ancient Greek Pottery, Cultural Heritage, Verifiable Rewards, Domain Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/](https://en.papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/)  
 
 ## TL;DR
 This paper constructs VaseVQA-3D, the first 3D visual question answering dataset for ancient Greek pottery (664 3D models + 4460 QAs). By utilizing a synthetic pipeline involving "2D image filtering → single-image 3D reconstruction → six-dimensional archaeological semantic cleaning," the authors trained a domain-specific model, VaseVLM. Its 7B-RL version achieves a 12.8% improvement in R@1 and a 6.6% increase in lexical similarity compared to the strongest baseline.

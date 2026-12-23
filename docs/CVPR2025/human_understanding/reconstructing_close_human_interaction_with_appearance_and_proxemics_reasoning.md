@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5914f3aa0ddc1fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing Close Human Interaction with Appearance and Proxemics Reasoning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.02565](https://arxiv.org/abs/2507.02565)  
 **Code**: [https://www.buzhenhuang.com/works/CloseApp.html](https://www.buzhenhuang.com/works/CloseApp.html)  
 **Area**: Human Understanding  
-**Keywords**: Human Interaction Reconstruction, 3D Gaussian Splatting, Proxemics Prior, Dual-Branch Optimization, Close Interaction
+**Keywords**: Human Interaction Reconstruction, 3D Gaussian Splatting, Proxemics Prior, Dual-Branch Optimization, Close Interaction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/](https://en.papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6ebfa45b79da806
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # MiniMax Learning of Interpretable Factored Stochastic Policies from Conjoint Data, with Uncertainty Quantification
 
 **Conference**: ICML 2026  
 **arXiv**: [2504.19043](https://arxiv.org/abs/2504.19043)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Offline Policy Learning / Conjoint Analysis / Minimax Games  
-**Keywords**: conjoint analysis, factored stochastic policy, minimax, Delta method, AMCE
+**Keywords**: conjoint analysis, factored stochastic policy, minimax, Delta method, AMCE  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/](https://en.papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/)  
 
 ## TL;DR
 This paper reformulates traditional conjoint analysis—moving from "estimating AMCE marginal effects" to "learning interpretable product-form Categorical stochastic policies over an exponential factor action space." It provides a closed-form solution with $L_2$ trust regions under a second-order interaction model, a differentiable general solution, and a two-player minimax extension incorporating primary election systems. By propagating uncertainty from the outcome model to policy probabilities and values via the Delta method, it successfully brings adversarial equilibrium "vote shares" back to historical ranges for the first time in the 2016 US Presidential conjoint data.

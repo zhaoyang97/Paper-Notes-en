@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3aa315f941aaee03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology-Enhanced Alignment for Large Language Models: Trajectory Topology Loss and Topological Preference Optimization
 
 **Conference**: ACL2026  
 **arXiv**: [2605.07172](https://arxiv.org/abs/2605.07172)  
 **Code**: To be confirmed  
 **Area**: LLM Alignment  
-**Keywords**: Topological Data Analysis, Persistent Homology, SFT, DPO, Representation Trajectories
+**Keywords**: Topological Data Analysis, Persistent Homology, SFT, DPO, Representation Trajectories  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/](https://en.papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/)  
 
 ## TL;DR
 This paper views LLM alignment as a "semantic trajectory" shaping problem in the hidden space. It extracts prompt-answer topological bridges using 0D persistent homology to incorporate TTL during the SFT stage, and utilizes topic-specific preference directions for TPO during the DPO stage. This approach consistently outperforms non-topological baselines in reward, win rate, and harmlessness metrics on UltraChat and HH-RLHF.

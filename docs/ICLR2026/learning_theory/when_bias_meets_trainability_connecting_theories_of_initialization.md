@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c3a9f1a4d929f0a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Bias Meets Trainability: Connecting Theories of Initialization
 
 **Conference**: ICLR 2026  
 **Paper**: When Bias Meets Trainability: Connecting Theories of Initialization  
 **Code**: https://github.com/abassi98/igb_and_trainability  
 **Area**: Learning Theory / Neural Network Initialization  
-**Keywords**: Mean-Field Theory, Initial Guessing Bias (IGB), Edge of Chaos (EOC), Trainability, Vanishing/Exploding Gradients
+**Keywords**: Mean-Field Theory, Initial Guessing Bias (IGB), Edge of Chaos (EOC), Trainability, Vanishing/Exploding Gradients  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/](https://en.papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/)  
 
 ## TL;DR
 This work demonstrates a rigorous mathematical equivalence between the core quantities of two independent theories characterizing randomly initialized wide networks: **Mean-Field (MF) theory**, which analyzes gradient stability/trainability, and **Initial Guessing Bias (IGB) theory**, which analyzes initial prediction preferences. It derives the counter-intuitive conclusion that the "Edge of Chaos" initialization, which makes networks most trainable, corresponds precisely to the **most biased (rather than neutral)** state, where this bias is rapidly absorbed during early training.

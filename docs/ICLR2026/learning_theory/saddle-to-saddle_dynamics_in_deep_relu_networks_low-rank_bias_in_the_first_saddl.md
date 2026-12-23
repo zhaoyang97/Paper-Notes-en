@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ee8d8dcb26812fa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saddle-To-Saddle Dynamics in Deep ReLU Networks: Low-Rank Bias in the First Saddle Escape
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ee8d8dcb26812fa2
 **Code**: None  
 **Area**: Learning Theory / Deep Network Training Dynamics  
 **Keywords**: Saddle-to-Saddle Dynamics, ReLU Networks, Low-Rank Bias, Bottleneck Rank, Small Initialization  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/](https://en.papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/)  
 
 ## TL;DR
 Starting from the local dynamics of deep ReLU networks near the origin saddle point under small initialization, this paper characterizes the optimal direction of the first gradient descent escape. It proves that deep weights and activations develop an approximate rank-one bias that strengthens with depth. It further uses a counterexample to show that the first layer of a ReLU network does not strictly require a rank-one structure, unlike deep linear networks.

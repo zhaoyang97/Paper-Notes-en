@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: ea5b043ae18092c0
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language models recognize dropout and Gaussian noise applied to their activations
 
 **Conference**: ICLR 2027  
 **arXiv**: [2604.17465](https://arxiv.org/abs/2604.17465)  
 **OpenReview**: [https://openreview.net/forum?id=uiDb5HXVfi](https://openreview.net/forum?id=uiDb5HXVfi)  
 **Area**: Interpretability  
-**Keywords**: introspective awareness, activation perturbation, dropout, Gaussian noise, training awareness
+**Keywords**: introspective awareness, activation perturbation, dropout, Gaussian noise, training awareness  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/](https://en.papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/)  
 
 ## TL;DR
 Using a-semantic activation perturbations (dropout and additive Gaussian noise) under a four-stage binary forced-choice protocol, this paper shows that 8B–36B open-weight LLMs reliably localize and detect activation perturbations, Qwen3-32B and Qwen3.8-27B distinguish the two perturbations zero-shot, and most models learn to separate them in-context—pointing to a prompt-independent signal for potential training awareness.

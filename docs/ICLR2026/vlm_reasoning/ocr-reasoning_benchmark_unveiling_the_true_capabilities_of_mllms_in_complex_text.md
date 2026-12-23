@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8237f9b78752ca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # OCR-Reasoning Benchmark: Unveiling the True Capabilities of MLLMs in Complex Text-Rich Image Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aH7eyx64pC](https://openreview.net/forum?id=aH7eyx64pC)  
 **Code**: https://github.com/SCUT-DLVCLab/OCR-Reasoning  
 **Area**: Multimodal VLM / LLM Reasoning / Benchmarks & Datasets  
-**Keywords**: Text-Rich Image Reasoning, OCR, Slow Thinking, Reasoning Process Evaluation, Benchmark
+**Keywords**: Text-Rich Image Reasoning, OCR, Slow Thinking, Reasoning Process Evaluation, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/](https://en.papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/)  
 
 ## TL;DR
 The authors constructed OCR-Reasoning—the first benchmark to systematically evaluate the "text-rich image reasoning" capabilities of multimodal large language models (MLLMs). It includes 1,069 human-annotated samples covering 6 core reasoning capabilities across 18 practical tasks, providing both final answers and step-by-step reasoning processes. Results show that even the strongest MLLMs do not exceed 50% accuracy, revealing that this direction remains far from resolved.

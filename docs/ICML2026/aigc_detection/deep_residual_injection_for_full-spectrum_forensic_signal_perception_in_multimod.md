@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 60a20f27d94b08fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Residual Injection for Full-Spectrum Forensic Signal Perception in Multimodal Large Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 60a20f27d94b08fe
 **Code**: https://github.com/KQL11/Deep-VRM  
 **Area**: Multimodal VLM / AIGC Detection  
 **Keywords**: AI-Generated Image Detection, Multimodal Large Language Models, Residual Injection, Catastrophic Forgetting, Layer-wise Analysis  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/](https://en.papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/)  
 
 ## TL;DR
 This paper discovers that directly fine-tuning MLLMs to learn low-level artifacts left by generators damages their early-formed semantic representations (catastrophic forgetting). To address this, the authors propose Deep-VRM, which freezes the early and middle layers to preserve semantics while utilizing a LoRA-based bypass to "residually inject" artifact features into the deep layers of the LLM. This allows a single MLLM to achieve SOTA performance on most AIGI benchmarks without relying on any external expert detectors.

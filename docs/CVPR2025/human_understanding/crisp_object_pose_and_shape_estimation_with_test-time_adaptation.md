@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: b3c722e02ae70dff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/crisp_object_pose_and_shape_estimation_with_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/crisp_object_pose_and_shape_estimation_with_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRISP: Object Pose and Shape Estimation with Test-Time Adaptation
+
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/crisp_object_pose_and_shape_estimation_with_test-time_adaptation/](https://en.papernotes.org/CVPR2025/human_understanding/crisp_object_pose_and_shape_estimation_with_test-time_adaptation/)  
 
 | Property | Value |
 |------|------|

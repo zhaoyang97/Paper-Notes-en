@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b12cc6ceb8839f53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/information-geometric_adaptive_sampling_for_graph_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/information-geometric_adaptive_sampling_for_graph_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information-Geometric Adaptive Sampling for Graph Diffusion
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00250](https://arxiv.org/abs/2605.00250)  
 **Code**: None  
 **Area**: Diffusion Models / Graph Generation / Adaptive Sampling  
-**Keywords**: Graph Diffusion, Fisher-Rao Metric, Adaptive Step Size, Information Geometry, Molecule Generation
+**Keywords**: Graph Diffusion, Fisher-Rao Metric, Adaptive Step Size, Information Geometry, Molecule Generation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/information-geometric_adaptive_sampling_for_graph_diffusion/](https://en.papernotes.org/ICML2026/image_generation/information-geometric_adaptive_sampling_for_graph_diffusion/)  
 
 ## TL;DR
 This paper treats the sampling trajectory of the reverse SDE in graph diffusion as a parametric curve on a Riemannian statistical manifold. Using the Fisher-Rao metric, a training-free Drift Variation Score (DVS) is derived to measure the local "information curvature" of the trajectory. The step size is adaptively scaled to ensure equal-length progression on the information manifold, achieving higher FCD/MMD fidelity with fewer steps in molecular (QM9/ZINC250k) and graph (Planar/SBM/Ego) generation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5317f79be5ca3f13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerate 3D Object Detection Models via Zero-Shot Attention Key Pruning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08101](https://arxiv.org/abs/2503.08101)  
 **Code**: [https://github.com/iseri27/tg_gbc](https://github.com/iseri27/tg_gbc)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Object Detection, Transformer Pruning, Attention Key Pruning, Zero-Shot Acceleration, Autonomous Driving
+**Keywords**: 3D Object Detection, Transformer Pruning, Attention Key Pruning, Zero-Shot Acceleration, Autonomous Driving  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/](https://en.papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/)  
 
 ## TL;DR
 This paper proposes tgGBC (trim keys gradually Guided By Classification scores), a zero-shot runtime pruning method that computes key importance by element-wise multiplication of classification scores and attention maps, progressively pruning unimportant keys across layers. It achieves nearly 2× acceleration of the Transformer decoder on multiple 3D detectors with less than 1% performance degradation.

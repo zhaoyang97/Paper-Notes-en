@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e804c98d52a3e27c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/fedafd_multimodal_federated_learning_via_adversarial_fusion_and_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/fedafd_multimodal_federated_learning_via_adversarial_fusion_and_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedAFD: Multimodal Federated Learning via Adversarial Fusion and Distillation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04890](https://arxiv.org/abs/2603.04890)  
 **Code**: [Chao2433/FedAFD](https://github.com/Chao2433/FedAFD)  
 **Area**: Safety  
-**Keywords**: Multimodal Federated Learning, Adversarial Alignment, Feature Fusion, knowledge distillation, Model Heterogeneity
+**Keywords**: Multimodal Federated Learning, Adversarial Alignment, Feature Fusion, knowledge distillation, Model Heterogeneity  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/fedafd_multimodal_federated_learning_via_adversarial_fusion_and_distillation/](https://en.papernotes.org/CVPR2026/llm_safety/fedafd_multimodal_federated_learning_via_adversarial_fusion_and_distillation/)  
 
 ## TL;DR
 

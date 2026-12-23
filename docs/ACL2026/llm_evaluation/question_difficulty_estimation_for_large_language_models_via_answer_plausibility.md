@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5cdeb79e176ce7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/question_difficulty_estimation_for_large_language_models_via_answer_plausibility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/question_difficulty_estimation_for_large_language_models_via_answer_plausibility/) for clean math rendering, diagrams, and cross-venue search.
+
 # Question Difficulty Estimation for Large Language Models via Answer Plausibility Scoring
 
 **Conference**: ACL2026  
 **arXiv**: [2605.12398](https://arxiv.org/abs/2605.12398)  
 **Code**: https://github.com/DataScienceUIBK/Q-DAPS  
 **Area**: Interpretability / Question Answering Difficulty Estimation  
-**Keywords**: Question Difficulty, Answer Plausibility, Entropy, Popularity Bias, Hallucination Risk
+**Keywords**: Question Difficulty, Answer Plausibility, Entropy, Popularity Bias, Hallucination Risk  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/question_difficulty_estimation_for_large_language_models_via_answer_plausibility/](https://en.papernotes.org/ACL2026/llm_evaluation/question_difficulty_estimation_for_large_language_models_via_answer_plausibility/)  
 
 ## TL;DR
 Q-Daps estimates LLM question-answering difficulty by generating multiple candidate answers and calculating the Shannon entropy of the plausibility distribution after debiasing for popularity. It systematically outperforms readability, retrieval complexity, prompt-based scoring, and uncertainty baselines on TriviaQA, NQ, MuSiQue, and QASC.

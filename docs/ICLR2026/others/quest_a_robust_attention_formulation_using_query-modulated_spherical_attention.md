@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c2cc39872fcfab4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # QUEST: A Robust Attention Formulation Using Query-Modulated Spherical Attention
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HkztQWZfl2](https://openreview.net/forum?id=HkztQWZfl2)  
 **Code**: To be confirmed  
 **Area**: Transformer Architecture / Attention Mechanism / Training Stability / Robustness  
-**Keywords**: Attention Mechanism, Training Stability, Hyperspherical Normalization, Robustness, Vision Transformer
+**Keywords**: Attention Mechanism, Training Stability, Hyperspherical Normalization, Robustness, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/](https://en.papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/)  
 
 ## TL;DR
 QUEST normalizes the key vectors in standard scaled dot-product attention to a hypersphere while maintaining the norm degrees of freedom for the queries (i.e., $A=\mathrm{softmax}(Q\bar{K}^\top)$). With a modification of less than one line, it simultaneously eliminates training instability caused by attention logit explosion and enables the model to learn more dispersed and robust attention. It consistently outperforms standard attention and QKNorm across multiple tasks including ImageNet classification, segmentation, and adversarial attacks.

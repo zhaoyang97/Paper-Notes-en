@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 1f5b14e43e077f32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/swe-rl_advancing_llm_reasoning_via_reinforcement_learning_on_open_software_evolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/swe-rl_advancing_llm_reasoning_via_reinforcement_learning_on_open_software_evolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.18449](https://arxiv.org/abs/2502.18449)  
 **Code**: [facebookresearch/swe-rl](https://github.com/facebookresearch/swe-rl)  
 **Area**: LLM Reinforcement Learning / Software Engineering
-**Keywords**: Reinforcement Learning, Software Evolution Data, GRPO, SWE-bench, Reasoning Generalization, Code Editing, Pull Request
+**Keywords**: Reinforcement Learning, Software Evolution Data, GRPO, SWE-bench, Reasoning Generalization, Code Editing, Pull Request  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/swe-rl_advancing_llm_reasoning_via_reinforcement_learning_on_open_software_evolu/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/swe-rl_advancing_llm_reasoning_via_reinforcement_learning_on_open_software_evolu/)  
 
 ## TL;DR
 

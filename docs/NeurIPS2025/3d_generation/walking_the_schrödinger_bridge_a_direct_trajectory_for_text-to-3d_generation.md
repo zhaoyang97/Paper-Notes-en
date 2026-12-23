@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaf4ff063b92b71d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/walking_the_schrödinger_bridge_a_direct_trajectory_for_text-to-3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/walking_the_schrödinger_bridge_a_direct_trajectory_for_text-to-3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Walking the Schrödinger Bridge: A Direct Trajectory for Text-to-3D Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05609](https://arxiv.org/abs/2511.05609)  
 **Code**: [GitHub](https://github.com/emmaleee789/TraCe.git)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D Generation, Score Distillation Sampling, Schrödinger Bridge, Diffusion Models, 3D Gaussian Splatting
+**Keywords**: Text-to-3D Generation, Score Distillation Sampling, Schrödinger Bridge, Diffusion Models, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/walking_the_schrödinger_bridge_a_direct_trajectory_for_text-to-3d_generation/](https://en.papernotes.org/NeurIPS2025/3d_generation/walking_the_schrödinger_bridge_a_direct_trajectory_for_text-to-3d_generation/)  
 
 ## TL;DR
 

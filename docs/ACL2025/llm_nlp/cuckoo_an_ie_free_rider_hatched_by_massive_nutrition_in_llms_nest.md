@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce1d3d0c7494b95f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cuckoo_an_ie_free_rider_hatched_by_massive_nutrition_in_llms_nest/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cuckoo_an_ie_free_rider_hatched_by_massive_nutrition_in_llms_nest/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cuckoo: An IE Free Rider Hatched by Massive Nutrition in LLM's Nest
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11275](https://arxiv.org/abs/2502.11275)  
 **Code**: [github](https://github.com/KomeijiForce/Cuckoo)  
 **Area**: LLM/NLP  
-**Keywords**: Information Extraction, Pre-training, Next Tokens Extraction, BIO Tagging, Free Rider
+**Keywords**: Information Extraction, Pre-training, Next Tokens Extraction, BIO Tagging, Free Rider  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cuckoo_an_ie_free_rider_hatched_by_massive_nutrition_in_llms_nest/](https://en.papernotes.org/ACL2025/llm_nlp/cuckoo_an_ie_free_rider_hatched_by_massive_nutrition_in_llms_nest/)  
 
 ## TL;DR
 

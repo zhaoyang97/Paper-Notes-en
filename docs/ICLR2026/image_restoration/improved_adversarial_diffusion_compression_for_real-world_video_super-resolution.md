@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1383c0783162f8f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Adversarial Diffusion Compression for Real-World Video Super-Resolution
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1383c0783162f8f5
 **Code**: To be confirmed  
 **Area**: Video Super-Resolution / Diffusion Model Compression  
 **Keywords**: Real-VSR, Diffusion Model Compression, Adversarial Distillation, One-step Diffusion, Temporal Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/](https://en.papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/)  
 
 ## TL;DR
 The 11B 3D DiT video super-resolution teacher DOVE is compressed into a 0.57B "2D+1D" student network, AdcVSR. By utilizing dual-head dual-discriminator adversarial distillation, the conflicting objectives of "rich details" and "temporal consistency" are decoupled and optimized, achieving a 95% parameter reduction and an 8x speedup with almost no loss in image quality.

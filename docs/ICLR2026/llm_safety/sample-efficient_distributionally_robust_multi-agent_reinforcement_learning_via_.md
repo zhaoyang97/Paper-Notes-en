@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41b5ab43d5bdff39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/sample-efficient_distributionally_robust_multi-agent_reinforcement_learning_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/sample-efficient_distributionally_robust_multi-agent_reinforcement_learning_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample-Efficient Distributionally Robust Multi-Agent Reinforcement Learning via Online Interaction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.02948](https://arxiv.org/abs/2508.02948)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Distributionally Robust, Multi-Agent RL, Markov Games, online learning, Regret Bounds
+**Keywords**: Distributionally Robust, Multi-Agent RL, Markov Games, online learning, Regret Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/sample-efficient_distributionally_robust_multi-agent_reinforcement_learning_via_/](https://en.papernotes.org/ICLR2026/llm_safety/sample-efficient_distributionally_robust_multi-agent_reinforcement_learning_via_/)  
 
 ## TL;DR
 

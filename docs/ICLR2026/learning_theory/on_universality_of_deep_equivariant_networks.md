@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bf2b3c72084260ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Universality of Deep Equivariant Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q2D1PI6zY1](https://openreview.net/forum?id=Q2D1PI6zY1)  
 **Code**: None (Theoretical paper, no experimental code)  
 **Area**: Learning Theory / Equivariant Networks / Expressive Power  
-**Keywords**: Equivariant networks, invariant networks, universal approximation, separation power, entry-wise separability
+**Keywords**: Equivariant networks, invariant networks, universal approximation, separation power, entry-wise separability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/](https://en.papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/)  
 
 ## TL;DR
 This paper establishes the theorem of "universality under separation constraints" for deep invariant/equivariant networks, identifying depth and readout layers as the decisive mechanisms for achieving universality. It introduces a finer "entry-wise separability" criterion for the equivariant case than standard separation, unifying and generalizing previous conclusions limited to shallow or specific architectures.

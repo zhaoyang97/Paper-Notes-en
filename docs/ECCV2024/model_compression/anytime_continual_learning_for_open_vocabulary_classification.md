@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a5f2666807a2a8ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anytime Continual Learning for Open Vocabulary Classification
 
 **Conference**: ECCV2024  
@@ -22,7 +25,8 @@ content_hash: a5f2666807a2a8ac
 **Code**: [GitHub](https://github.com/jessemelpolio/AnytimeCL)  
 **Area**: Model Compression  
 **Keywords**: continual learning, open vocabulary, CLIP, online learning, feature compression  
-**Authors**: Zhen Zhu, Yiming Gong, Derek Hoiem (UIUC)
+**Authors**: Zhen Zhu, Yiming Gong, Derek Hoiem (UIUC)  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/](https://en.papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/)  
 
 ## TL;DR
 

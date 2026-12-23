@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d20a4b0e946255c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Latent Shifts of In-Context Learning with Weak Supervision
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.01508](https://arxiv.org/abs/2410.01508)  
 **Code**: [github.com/josipjukic/wilda](https://github.com/josipjukic/wilda)  
 **Area**: Model Compression / LLM Efficiency
-**Keywords**: In-Context Learning, Weak Supervision, Adapter Arithmetic, Latent Shift Disentanglement, LoRA
+**Keywords**: In-Context Learning, Weak Supervision, Adapter Arithmetic, Latent Shift Disentanglement, LoRA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/](https://en.papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/)  
 
 ## TL;DR
 WILDA treats ICL as a weak supervision signal and encodes demonstration-induced latent shifts into lightweight LoRA adapters via a teacher-student framework, enabling efficient inference without repeated prompting. The student surpasses the teacher through pseudo-label correction and coverage extension, demonstrating weak-to-strong generalization.

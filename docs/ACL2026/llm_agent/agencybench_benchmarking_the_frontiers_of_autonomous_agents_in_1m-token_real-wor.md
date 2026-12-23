@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b27d38a3025fcb6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/agencybench_benchmarking_the_frontiers_of_autonomous_agents_in_1m-token_real-wor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/agencybench_benchmarking_the_frontiers_of_autonomous_agents_in_1m-token_real-wor/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgencyBench: Benchmarking the Frontiers of Autonomous Agents in 1M-Token Real-World Contexts
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.11044](https://arxiv.org/abs/2601.11044)  
 **Code**: [GitHub](https://github.com/GAIR-NLP/AgencyBench)  
 **Area**: LLM Agent / Benchmark  
-**Keywords**: Autonomous Agents, Long-horizon Tasks, Real-world Benchmark, User Simulation, Docker Sandbox Evaluation
+**Keywords**: Autonomous Agents, Long-horizon Tasks, Real-world Benchmark, User Simulation, Docker Sandbox Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/agencybench_benchmarking_the_frontiers_of_autonomous_agents_in_1m-token_real-wor/](https://en.papernotes.org/ACL2026/llm_agent/agencybench_benchmarking_the_frontiers_of_autonomous_agents_in_1m-token_real-wor/)  
 
 ## TL;DR
 

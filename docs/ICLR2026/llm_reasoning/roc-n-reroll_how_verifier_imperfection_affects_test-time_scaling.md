@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 847aab1919404035
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROC-n-Reroll: How Verifier Imperfection Affects Test-Time Scaling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 847aab1919404035
 **Code**: https://github.com/socialfoundations/roc-n-reroll  
 **Area**: LLM Reasoning  
 **Keywords**: Test-time scaling, Verifier, ROC curve, Rejection sampling, Best-of-N  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/](https://en.papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/)  
 
 ## TL;DR
 This paper utilizes the classical ROC curve to provide a precise theoretical characterization of how Best-of-N and Rejection Sampling scale under imperfect verifiers. It proves two counter-intuitive conclusions: Rejection Sampling outperforms Best-of-N at fixed compute budgets, and high-compute performance cannot be extrapolated from low-compute observations.

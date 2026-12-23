@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13181bdb47e09555
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # SK-VQA: Synthetic Knowledge Generation at Scale for Training Context-Augmented Multimodal LLMs
 
 **Conference**: ICML2025 Oral Spotlight  
 **arXiv**: [2406.19593](https://arxiv.org/abs/2406.19593)  
 **Code**: [GitHub](https://github.com/UKPLab/SK-VQA) / [HuggingFace](https://huggingface.co/datasets/skvqa/SK-VQA)  
 **Area**: Multimodal VLM  
-**Keywords**: Knowledge-based VQA, Synthetic Data, Multimodal RAG, Context-Augmented Generation, MLLM Fine-tuning
+**Keywords**: Knowledge-based VQA, Synthetic Data, Multimodal RAG, Context-Augmented Generation, MLLM Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/](https://en.papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/)  
 
 ## TL;DR
 Fully automated generation of SK-VQA, a large-scale synthetic KB-VQA dataset containing over 2 million QA pairs, using GPT-4 to train MLLMs for context-augmented generation, significantly outperforming existing datasets in cross-domain generalization.

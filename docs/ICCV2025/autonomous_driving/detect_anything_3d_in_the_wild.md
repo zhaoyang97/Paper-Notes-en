@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1de7f7e684574a6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/detect_anything_3d_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/detect_anything_3d_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detect Anything 3D in the Wild
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.07958](https://arxiv.org/abs/2504.07958)  
 **Code**: [https://github.com/OpenDriveLab/DetAny3D](https://github.com/OpenDriveLab/DetAny3D)  
 **Area**: Autonomous Driving / 3D Object Detection
-**Keywords**: 3D detection foundation model, zero-shot generalization, monocular 3D detection, 2D-to-3D knowledge transfer, open-world detection
+**Keywords**: 3D detection foundation model, zero-shot generalization, monocular 3D detection, 2D-to-3D knowledge transfer, open-world detection  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/detect_anything_3d_in_the_wild/](https://en.papernotes.org/ICCV2025/autonomous_driving/detect_anything_3d_in_the_wild/)  
 
 ## TL;DR
 

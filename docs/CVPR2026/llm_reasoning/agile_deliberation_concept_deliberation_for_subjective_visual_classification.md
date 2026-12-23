@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4203d17b4220f480
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/agile_deliberation_concept_deliberation_for_subjective_visual_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/agile_deliberation_concept_deliberation_for_subjective_visual_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agile Deliberation: Concept Deliberation for Subjective Visual Classification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4203d17b4220f480
 **Code**: https://github.com/google-research/google-research/tree/master/agile_deliberation  
 **Area**: LLM Reasoning / Human-in-the-loop / Multimodal VLM  
 **Keywords**: Subjective Visual Classification, Concept Deliberation, Human-in-the-loop, Prompt Optimization, Boundary Case Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/agile_deliberation_concept_deliberation_for_subjective_visual_classification/](https://en.papernotes.org/CVPR2026/llm_reasoning/agile_deliberation_concept_deliberation_for_subjective_visual_classification/)  
 
 ## TL;DR
 For subjective concepts with fuzzy boundaries like "healthy food" or "clickbait," this work proposes Agile Deliberation, a human-in-the-loop framework. The system decomposes concepts into hierarchies of positive/negative sub-concepts, iteratively retrieves "semantic boundary samples" for user annotation and reflection, and automatically compiles feedback into VLM prompts. This allows the image classifier to align with users' evolving intentions. In 18 real-user experiments, it outperformed automatic decomposition baselines by 7.5% in F1 and manual deliberation by over 3%.

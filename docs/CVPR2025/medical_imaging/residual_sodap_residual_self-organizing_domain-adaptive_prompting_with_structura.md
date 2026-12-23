@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 09cb9259b4206fd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/residual_sodap_residual_self-organizing_domain-adaptive_prompting_with_structura/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/residual_sodap_residual_self-organizing_domain-adaptive_prompting_with_structura/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual SODAP: Residual Self-Organizing Domain-Adaptive Prompting with Structural Knowledge Preservation for Continual Learning
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12816](https://arxiv.org/abs/2603.12816)  
 **Code**: To be confirmed  
 **Area**: Medical Images  
-**Keywords**: Continual learning, domain-incremental learning, prompt-based learning, catastrophic forgetting, knowledge distillation, sparse selection
+**Keywords**: Continual learning, domain-incremental learning, prompt-based learning, catastrophic forgetting, knowledge distillation, sparse selection  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/residual_sodap_residual_self-organizing_domain-adaptive_prompting_with_structura/](https://en.papernotes.org/CVPR2025/medical_imaging/residual_sodap_residual_self-organizing_domain-adaptive_prompting_with_structura/)  
 
 ## TL;DR
 

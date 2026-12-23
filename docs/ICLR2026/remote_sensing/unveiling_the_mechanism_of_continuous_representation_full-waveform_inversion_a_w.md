@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 12237a537a916ab0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering the Mechanism of Continuous Representation Full Waveform Inversion: A Wave-based Neural Tangent Kernel Framework
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=blqYa21WOv](https://openreview.net/forum?id=blqYa21WOv)  
 **Area**: Remote Sensing  
-**Keywords**: Full Waveform Inversion, Continuous Representation, Neural Tangent Kernel, Eigenvalue Decay, Implicit Neural Representation
+**Keywords**: Full Waveform Inversion, Continuous Representation, Neural Tangent Kernel, Eigenvalue Decay, Implicit Neural Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/](https://en.papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/)  
 
 ## TL;DR
 This paper extends Neural Tangent Kernel (NTK) theory to Full Waveform Inversion (FWI), proposing a "Wave-based NTK" to unify the characterization of traditional FWI and Continuous Representation FWI (CR-FWI). It explains the phenomenon "why INR representations are more robust but converge slowly at high frequencies" through eigenvalue decay rates. Based on this, it designs IG-FWI, a hybrid of INR and multi-resolution grids, achieving a superior trade-off between robustness and convergence speed.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7239cbb8c8e5fbbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniDAC: Universal Metric Depth Estimation for Any Camera
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ganesan_UniDAC_Universal_Metric_Depth_Estimation_for_Any_Camera_CVPR_2026_paper.html)  
 **Code**: https://girish1511.github.io/UniDAC (Project Page)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Metric Depth, Cross-Camera Generalization, ERP, Scale Estimation, Rotary Positional Embedding
+**Keywords**: Monocular Metric Depth, Cross-Camera Generalization, ERP, Scale Estimation, Rotary Positional Embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/](https://en.papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/)  
 
 ## TL;DR
 UniDAC decouples monocular metric depth into two components: relative depth and a spatially-varying scale map. Using a unified model trained exclusively on perspective views, it achieves zero-shot metric depth estimation on wide field-of-view cameras like fisheye and 360°. By leveraging a depth-guided scale upsampling module and RoPE-ϕ, a positional encoding adapted for Equirectangular Projection (ERP) geometry, it significantly outperforms previous SOTA in cross-camera generalization.

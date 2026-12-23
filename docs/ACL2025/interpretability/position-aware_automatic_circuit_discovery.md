@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e024e0645035ee01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/position-aware_automatic_circuit_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/position-aware_automatic_circuit_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position-aware Automatic Circuit Discovery
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.04577](https://arxiv.org/abs/2502.04577)  
 **Code**: [https://github.com/technion-cs-nlp/PEAP](https://github.com/technion-cs-nlp/PEAP)  
 **Area**: Interpretability  
-**Keywords**: Circuit Discovery, Position-awareness, Mechanistic Interpretability, Attribution Patching, Schema
+**Keywords**: Circuit Discovery, Position-awareness, Mechanistic Interpretability, Attribution Patching, Schema  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/position-aware_automatic_circuit_discovery/](https://en.papernotes.org/ACL2025/interpretability/position-aware_automatic_circuit_discovery/)  
 
 ## TL;DR
 

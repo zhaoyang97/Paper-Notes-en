@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4b6240b8efc378c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Be Uncertainty: Pre-training World Models with Horizon-Calibrated Uncertainty
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4b6240b8efc378c2
 **Code**: To be confirmed  
 **Area**: reinforcement learning  
 **Keywords**: World models, action-free video pre-training, uncertainty calibration, ensemble models, model-based reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/)  
 
 ## TL;DR
 Addressing the issue where world models are "forced to predict a single deterministic future" during action-free video pre-training, this paper proposes HAUWM. It utilizes an ensemble of dynamics heads with variable horizon prediction and explicitly compels prediction variance to grow monotonically with the prediction horizon via a Horizon-Calibrated Uncertainty (HCU) loss. This allows the model to learn a latent space with "temporal confidence decay awareness," significantly outperforming the SOTA on downstream control tasks.

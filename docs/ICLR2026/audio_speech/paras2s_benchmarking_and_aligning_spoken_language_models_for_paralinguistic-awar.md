@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16e7deb4422754fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParaS2S: Benchmarking and Aligning Spoken Language Models for Paralinguistic-Aware Speech-to-Speech Interaction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.08723](https://arxiv.org/abs/2511.08723)  
 **Code**: [Project Page](https://paras2sbench.github.io/)  
 **Area**: Speech Dialogue / Reinforcement Learning  
-**Keywords**: Speech-to-Speech, Paralinguistic-Aware, Benchmark, GRPO, Reward Model
+**Keywords**: Speech-to-Speech, Paralinguistic-Aware, Benchmark, GRPO, Reward Model  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/](https://en.papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/)  
 
 ## TL;DR
 

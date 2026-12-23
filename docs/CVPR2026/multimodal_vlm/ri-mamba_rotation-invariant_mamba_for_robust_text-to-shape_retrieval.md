@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b9bc375a08577e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # RI-Mamba: Rotation-Invariant Mamba for Robust Text-to-Shape Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_RI-Mamba_Rotation-Invariant_Mamba_for_Robust_Text-to-Shape_Retrieval_CVPR_2026_paper.html)  
 **Code**: None (ndkhanh360.github.io/project-rimamba for project page)  
 **Area**: Multimodal VLM  
-**Keywords**: Text-to-shape retrieval, rotation invariant, state space models, Mamba, point cloud
+**Keywords**: Text-to-shape retrieval, rotation invariant, state space models, Mamba, point cloud  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/](https://en.papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/)  
 
 ## TL;DR
 Addressing the retrieval challenges of 3D objects with arbitrary orientations and diverse categories in real-world scenarios, this paper proposes RI-Mamba, the first pure-Mamba rotation-invariant point cloud model. It decouples pose from geometry using local and global reference frames, constructs rotation-invariant token sequences via Hilbert curves, and recovers discarded pose information through linear-time orientation embeddings. Combined with cross-modal contrastive learning using automatic triplet generation, it achieves SOTA performance in arbitrary-orientation retrieval across 200+ categories in OmniObject3D.

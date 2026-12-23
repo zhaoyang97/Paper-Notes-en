@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb592c1eee3281c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Performance-Guided Evaluation Data Selection for Effective Prompt Optimization
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10736](https://arxiv.org/abs/2505.10736)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Prompt Optimization, Coreset Selection, Evaluation Data Selection, Real-Time Model Performance, Semantic Clustering
+**Keywords**: Prompt Optimization, Coreset Selection, Evaluation Data Selection, Real-Time Model Performance, Semantic Clustering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/](https://en.papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/)  
 
 ## TL;DR
 

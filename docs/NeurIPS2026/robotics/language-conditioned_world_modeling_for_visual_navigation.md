@@ -15,6 +15,9 @@ tags:
 content_hash: 537579993b4e5c65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language-Conditioned World Modeling for Visual Navigation
 
 **Conference**: NeurIPS 2026 (task metadata labels it Oral / 0.36%; the official acceptance designation and statistical denominator were not independently verified)  
@@ -22,6 +25,7 @@ content_hash: 537579993b4e5c65
 **Code**: [https://github.com/UWMILab/LCVN](https://github.com/UWMILab/LCVN)  
 **Area**: Robotics & Embodied AI  
 **Keywords**: language-conditioned navigation, world models, latent imagination, actor–critic, offline trajectory prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/](https://en.papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/)  
 
 ## TL;DR
 

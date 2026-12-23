@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 601b1604879214a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/) for clean math rendering, diagrams, and cross-venue search.
+
 # T2I-RiskyPrompt: A Benchmark for Safety Evaluation, Attack, and Defense on Text-to-Image Model
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.22300](https://arxiv.org/abs/2510.22300)  
 **Code**: [https://github.com/datar001/T2I-RiskyPrompt](https://github.com/datar001/T2I-RiskyPrompt)  
 **Area**: Diffusion Models
-**Keywords**: T2I Safety, Risk Evaluation, Hierarchical Risk Taxonomy, Jailbreak Attack, Safety Filter
+**Keywords**: T2I Safety, Risk Evaluation, Hierarchical Risk Taxonomy, Jailbreak Attack, Safety Filter  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/](https://en.papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/)  
 
 ## TL;DR
 This paper constructs T2I-RiskyPrompt — a comprehensive benchmark comprising 6,432 valid risky prompts spanning 6 major categories and 14 subcategories, each annotated with hierarchical labels and detailed risk rationales. A reason-driven MLLM-based risk detection method is proposed (achieving 91.8% accuracy with a 3B model), and a systematic evaluation is conducted across 8 T2I models, 9 defense methods, 5 safety filters, and 5 attack strategies.

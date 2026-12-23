@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f14c7c2d2eb7986
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVRG and Beyond via Posterior Correction
 
 **Conference**: ICML2026  
 **arXiv**: [2512.01930](https://arxiv.org/abs/2512.01930)  
 **Code**: Yes (The paper claims it is public on GitHub, though no specific URL is provided in the text. ⚠️ Refer to the original paper)  
 **Area**: Optimization Theory / Variational Bayes / Variance Reduction  
-**Keywords**: SVRG, Variance Reduction, Posterior Correction, Bayesian Learning Rule, Natural Gradient
+**Keywords**: SVRG, Variance Reduction, Posterior Correction, Bayesian Learning Rule, Natural Gradient  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/](https://en.papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/)  
 
 ## TL;DR
 This paper demonstrates that the classic variance reduction algorithm SVRG is essentially a special case of Bayesian "Posterior Correction" (PoCo) under an isotropic Gaussian posterior. Based on this, it automatically derives two new extensions previously difficult to obtain: a Newton-type variant that simultaneously corrects the Hessian, and an Adam-type variant (IVON-PoCo) scalable to deep learning.

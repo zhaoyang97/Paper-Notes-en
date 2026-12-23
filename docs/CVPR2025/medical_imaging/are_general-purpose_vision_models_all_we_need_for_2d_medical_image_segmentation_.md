@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6365f85e9b86342
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are General-Purpose Vision Models All We Need for 2D Medical Image Segmentation?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13044](https://arxiv.org/abs/2603.13044)  
 **Code**: [GitHub](https://github.com/VanessaBorst/GPVision4MIS/)  
 **Area**: Medical Images  
-**Keywords**: Medical Image Segmentation, General-Purpose Vision Models, Cross-Dataset Benchmarking, Interpretability Analysis, Model Selection
+**Keywords**: Medical Image Segmentation, General-Purpose Vision Models, Cross-Dataset Benchmarking, Interpretability Analysis, Model Selection  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/](https://en.papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/)  
 
 ## TL;DR
 

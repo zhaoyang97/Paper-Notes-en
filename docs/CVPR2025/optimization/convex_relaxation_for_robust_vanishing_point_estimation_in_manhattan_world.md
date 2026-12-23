@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cdec22543e3dbfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/convex_relaxation_for_robust_vanishing_point_estimation_in_manhattan_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/convex_relaxation_for_robust_vanishing_point_estimation_in_manhattan_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convex Relaxation for Robust Vanishing Point Estimation in Manhattan World
 
 **Conference**: CVPR 2025 (Best Paper Award Candidate & Oral)  
 **arXiv**: [2505.04788](https://arxiv.org/abs/2505.04788)  
 **Code**: [https://github.com/WU-CVGL/GlobustVP](https://github.com/WU-CVGL/GlobustVP)  
 **Area**: Optimization / 3D Vision  
-**Keywords**: Vanishing Point Estimation, Convex Relaxation, Manhattan World, Semidefinite Programming, Global Optimality
+**Keywords**: Vanishing Point Estimation, Convex Relaxation, Manhattan World, Semidefinite Programming, Global Optimality  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/convex_relaxation_for_robust_vanishing_point_estimation_in_manhattan_world/](https://en.papernotes.org/CVPR2025/optimization/convex_relaxation_for_robust_vanishing_point_estimation_in_manhattan_world/)  
 
 ## TL;DR
 

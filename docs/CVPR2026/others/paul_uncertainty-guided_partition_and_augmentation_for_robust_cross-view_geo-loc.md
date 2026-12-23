@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0048590007d41937
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAUL: Uncertainty-Guided Partition and Augmentation for Robust Cross-View Geo-Localization under Noisy Correspondence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PAUL_Uncertainty-Guided_Partition_and_Augmentation_for_Robust_Cross-View_Geo-Localization_under_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Cross-View Geo-Localization / Remote Sensing  
-**Keywords**: Noisy Correspondence, Cross-View Geo-Localization, Evidential Deep Learning, Uncertainty, Co-training
+**Keywords**: Noisy Correspondence, Cross-View Geo-Localization, Evidential Deep Learning, Uncertainty, Co-training  
+**Web**: [https://en.papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/](https://en.papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/)  
 
 ## TL;DR
 Addressing the "semi-positive" alignment noise caused by GPS drift in UAV-satellite cross-view localization, PAUL utilizes a Gaussian Mixture Model (GMM) to softly partition clean/noisy pairs, employs Evidential Deep Learning (EDL) for uncertainty-guided region mask augmentation, and uses dual-network co-training to absorb effective signals from noisy samples, consistently outperforming existing noisy correspondence methods under various noise ratios.

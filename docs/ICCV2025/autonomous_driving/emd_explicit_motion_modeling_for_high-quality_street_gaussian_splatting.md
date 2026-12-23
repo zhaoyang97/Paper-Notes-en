@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cbc1fcf192ef1ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/emd_explicit_motion_modeling_for_high-quality_street_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/emd_explicit_motion_modeling_for_high-quality_street_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMD: Explicit Motion Modeling for High-Quality Street Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.15582](https://arxiv.org/abs/2411.15582)  
 **Code**: [qingpowuwu.github.io/emd](https://qingpowuwu.github.io/emd)  
 **Area**: Autonomous Driving
-**Keywords**: 3D Gaussian Splatting, Dynamic Scene Reconstruction, Motion Modeling, Self-Supervised Learning, Street View Simulation
+**Keywords**: 3D Gaussian Splatting, Dynamic Scene Reconstruction, Motion Modeling, Self-Supervised Learning, Street View Simulation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/emd_explicit_motion_modeling_for_high-quality_street_gaussian_splatting/](https://en.papernotes.org/ICCV2025/autonomous_driving/emd_explicit_motion_modeling_for_high-quality_street_gaussian_splatting/)  
 
 ## TL;DR
 

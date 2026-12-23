@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: bc1e1c4296d634b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/dune_distilling_a_universal_encoder_from_heterogeneous_2d_and_3d_teachers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/dune_distilling_a_universal_encoder_from_heterogeneous_2d_and_3d_teachers/) for clean math rendering, diagrams, and cross-venue search.
+
 # DUNE: Distilling a Universal Encoder from Heterogeneous 2D and 3D Teachers
+
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/dune_distilling_a_universal_encoder_from_heterogeneous_2d_and_3d_teachers/](https://en.papernotes.org/CVPR2025/model_compression/dune_distilling_a_universal_encoder_from_heterogeneous_2d_and_3d_teachers/)  
 
 ## TL;DR
 

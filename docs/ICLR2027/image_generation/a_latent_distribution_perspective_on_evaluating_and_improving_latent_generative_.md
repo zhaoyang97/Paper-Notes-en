@@ -14,12 +14,16 @@ content_hash: 97c0fdb5b30a1280
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Latent Distribution Perspective on Evaluating and Improving Latent Generative Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.24088](https://arxiv.org/abs/2609.24088)  
 **Area**: Image Generation  
-**Keywords**: Latent Generative Models, Latent Distribution Mismatch, Generation-Aware Reconstruction, Decoder Adaptation, Visual Tokenizer
+**Keywords**: Latent Generative Models, Latent Distribution Mismatch, Generation-Aware Reconstruction, Decoder Adaptation, Visual Tokenizer  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/](https://en.papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/)  
 
 ## TL;DR
 This paper explains why reconstruction FID (rFID) diverges from generation FID (gFID) through encoder-versus-generator latent distribution mismatch, introduces generation-aware reconstruction (GAR) to produce a strongly correlated diagnostic proxy (GAR-FID, achieving 0.94–0.99 SRCC with gFID across 13 VAEs and mixed SiT-B/XL models), and fine-tunes only the decoder on intermediate GAR latents to improve 1-NFE iMF-XL/2 ImageNet 256×256 gFID from 1.72 to 1.50 with zero inference overhead.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16a59e9b37309ea5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Scale to Speed: Adaptive Test-Time Scaling for Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_From_Scale_to_Speed_Adaptive_Test-Time_Scaling_for_Image_Editing_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Image Editing, Test-Time Scaling, Image-CoT, Adaptive Sampling, Early-Stopping Pruning
+**Keywords**: Image Editing, Test-Time Scaling, Image-CoT, Adaptive Sampling, Early-Stopping Pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/)  
 
 ## TL;DR
 Addressing the issue that T2I-oriented Image-CoT wastes computational power when directly applied to image editing, this paper proposes ADE-CoT. It dynamically allocates sampling budgets based on editing difficulty, replaces generic MLLM scoring with specialized "edit region + instruction consistency" verifiers for early pruning, and employs a depth-first "stop when sufficient" mechanism to eliminate redundant sampling. ADE-CoT achieves better image quality while accelerating inference by over 2× compared to Best-of-N across three SOTA editing models.

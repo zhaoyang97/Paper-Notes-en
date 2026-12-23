@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a5a9b404c8882897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/sgi_structured_2d_gaussians_for_efficient_and_compact_large_image_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/sgi_structured_2d_gaussians_for_efficient_and_compact_large_image_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGI: Structured 2D Gaussians for Efficient and Compact Large Image Representation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a5a9b404c8882897
 **Code**: None  
 **Area**: Image Restoration  
 **Keywords**: 2D Gaussian Splatting, image representation, neural compression, entropy coding, multi-scale optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/sgi_structured_2d_gaussians_for_efficient_and_compact_large_image_representation/](https://en.papernotes.org/CVPR2026/image_restoration/sgi_structured_2d_gaussians_for_efficient_and_compact_large_image_representation/)  
 
 ## TL;DR
 

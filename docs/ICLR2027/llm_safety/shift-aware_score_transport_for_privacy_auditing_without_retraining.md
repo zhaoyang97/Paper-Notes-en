@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: eee0487110ad8af6
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shift-Aware Score Transport for Privacy Auditing Without Retraining
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.31549](https://arxiv.org/abs/2610.31549)  
 **OpenReview**: [https://openreview.net/forum?id=ruNZQYtXsp](https://openreview.net/forum?id=ruNZQYtXsp)  
 **Area**: Safety  
-**Keywords**: Privacy Auditing, Membership Inference Attack, Distribution Shift, Counterfactual Score Transport, Differential Privacy
+**Keywords**: Privacy Auditing, Membership Inference Attack, Distribution Shift, Counterfactual Score Transport, Differential Privacy  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/](https://en.papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/)  
 
 ## TL;DR
 This paper introduces a black-box observational privacy auditing framework that reconstructs missing in-distribution (IID) non-member membership-inference scores from out-of-distribution (OOD) non-members via counterfactual score transport in pretrained representation space, paired with a within-OOD slab-extrapolation calibration that yields stable and tighter $\mu$-GDP privacy lower bounds under distribution shift without retraining.

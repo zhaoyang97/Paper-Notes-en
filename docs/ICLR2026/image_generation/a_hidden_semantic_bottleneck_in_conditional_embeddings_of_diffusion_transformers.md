@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7bb9bcd9dbccaece
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/a_hidden_semantic_bottleneck_in_conditional_embeddings_of_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/a_hidden_semantic_bottleneck_in_conditional_embeddings_of_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7bb9bcd9dbccaece
 **Code**: Available  
 **Area**: Diffusion Models  
 **Keywords**: diffusion transformer, conditioning, embedding sparsity, cosine similarity, AdaLN  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/a_hidden_semantic_bottleneck_in_conditional_embeddings_of_diffusion_transformers/](https://en.papernotes.org/ICLR2026/image_generation/a_hidden_semantic_bottleneck_in_conditional_embeddings_of_diffusion_transformers/)  
 
 ## TL;DR
 The first systematic analysis of conditional embeddings in Diffusion Transformers reveals extreme angular similarity (inter-class cosine similarity >99%) and dimensional sparsity (only 1-2% of dimensions carry semantic information). Generation quality remains largely unchanged after pruning 2/3 of low-magnitude dimensions, uncovering a hidden semantic bottleneck in conditional embeddings.

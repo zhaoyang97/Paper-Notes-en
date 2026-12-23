@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e7b04843415af49f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating SAE Interpretability Without Generating Explanations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e7b04843415af49f
 **Code**: TBD  
 **Area**: Interpretability / Machine Learning Interpretability  
 **Keywords**: Sparse Autoencoders, SAE Evaluation, Interpretability Metrics, Intruder Detection, Embedding Scoring, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/](https://en.papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/)  
 
 ## TL;DR
 This paper proposes two evaluation methods for Sparse Autoencoder (SAE) interpretability—intruder detection and example embedding scoring—that **do not require generating natural language explanations**. By basing evaluation directly on latent activation examples, the study verifies that LLM evaluation is highly correlated with human judgment through manual annotation.

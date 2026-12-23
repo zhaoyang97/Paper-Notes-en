@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 70e8384b2d435696
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/evaluating_in_silico_creativity_an_expert_review_of_ai_chess_compositions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/evaluating_in_silico_creativity_an_expert_review_of_ai_chess_compositions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating In Silico Creativity: An Expert Review of AI Chess Compositions
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.23772](https://arxiv.org/abs/2510.23772)  
 **Code**: None  
 **Area**: AI Creativity / Generative AI  
-**Keywords**: Chess puzzles, AI creativity, Generative models, Expert review, Counter-intuitiveness
+**Keywords**: Chess puzzles, AI creativity, Generative models, Expert review, Counter-intuitiveness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/evaluating_in_silico_creativity_an_expert_review_of_ai_chess_compositions/](https://en.papernotes.org/NeurIPS2025/others/evaluating_in_silico_creativity_an_expert_review_of_ai_chess_compositions/)  
 
 ## TL;DR
 

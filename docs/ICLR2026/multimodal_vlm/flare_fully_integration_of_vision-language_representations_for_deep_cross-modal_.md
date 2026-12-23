@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 943bc60ca2f7a471
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLARE: Fully Integration of Vision-Language Representations for Deep Cross-Modal Understanding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 943bc60ca2f7a471
 **Code**: To be open-sourced (Paper promises release of code/data/models)  
 **Area**: Multimodal / Vision-Language Model (VLM)  
 **Keywords**: Vision-Language Model, Modality Alignment, Text-Guided Vision Encoding, Cross-Modal Fusion, Data Synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/](https://en.papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/)  
 
 ## TL;DR
 FLARE permeates "deep vision-language fusion" throughout the entire VLM workflow—guiding vision with text during encoding, dynamically aggregating vision based on text context during decoding, bridging modality spaces with dual reconstruction losses, and feeding training with "text-first" data synthesis. This enables a 3B model to outperform Cambrian-1 8B and Florence-VL 8B using only 630 visual tokens.

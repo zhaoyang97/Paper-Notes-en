@@ -16,12 +16,16 @@ date: 2026-11-10
 content_hash: 13efaf9a9dce7d03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/mitigating_llm_over_refusal_via_dynamic_semantic_routing_calibration_1413/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/mitigating_llm_over_refusal_via_dynamic_semantic_routing_calibration_1413/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating LLM Over-Refusal via Dynamic Semantic Routing Calibration
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1413/)  
 **Area**: LLM Safety  
-**Keywords**: Over-Refusal, Semantic Routing, Self-Attention, Dynamic Calibration, Training-Free Inference
+**Keywords**: Over-Refusal, Semantic Routing, Self-Attention, Dynamic Calibration, Training-Free Inference  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/mitigating_llm_over_refusal_via_dynamic_semantic_routing_calibration_1413/](https://en.papernotes.org/EMNLP2026/llm_safety/mitigating_llm_over_refusal_via_dynamic_semantic_routing_calibration_1413/)  
 
 ## TL;DR
 To resolve the over-refusal dilemma where safety-aligned LLMs mistakenly reject benign queries containing sensitive words, this paper introduces Semantic Routing Calibration (SRC)—a training-free inference framework that localizes and suppresses hypersensitive safety heads, determines refusal tendencies dynamically, and incorporates dual-branch logits fusion to restore helpfulness without compromising safety guardrails.

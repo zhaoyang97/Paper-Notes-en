@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3270407ed6ad6a5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Public Health Impacts of Electricity Usage
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.22031](https://arxiv.org/abs/2511.22031)  
 **Code**: [https://github.com/Ren-Research/Health-Impact-Predictor](https://github.com/Ren-Research/Health-Impact-Predictor)  
 **Area**: Remote Sensing  
-**Keywords**: Public Health, Power Systems, Air Pollution, End-to-End Prediction, EV Charging Optimization
+**Keywords**: Public Health, Power Systems, Air Pollution, End-to-End Prediction, EV Charging Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/](https://en.papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/)  
 
 ## TL;DR
 This paper proposes HealthPredictor, an AI pipeline that maps electricity consumption end-to-end to public health damages (measured in $/MWh), comprising three modules: fuel mix prediction, air quality conversion, and health impact assessment. Health-driven optimization significantly reduces health impact prediction error compared to fuel-mix-driven baselines, and achieves a 24–42% reduction in health damages in an EV charging scheduling case study.

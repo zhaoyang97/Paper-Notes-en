@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4b8c9843d00b91b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/retrieval-augmented_fine-tuning_with_preference_optimization_for_visual_program_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/retrieval-augmented_fine-tuning_with_preference_optimization_for_visual_program_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval-Augmented Fine-Tuning With Preference Optimization For Visual Program Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16529](https://arxiv.org/abs/2502.16529)  
 **Code**: None  
 **Area**: RLHF Alignment  
-**Keywords**: Visual Programming Language, Ladder Diagram Generation, Retrieval-Augmented Fine-Tuning, Preference Optimization, Industrial Automation
+**Keywords**: Visual Programming Language, Ladder Diagram Generation, Retrieval-Augmented Fine-Tuning, Preference Optimization, Industrial Automation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/retrieval-augmented_fine-tuning_with_preference_optimization_for_visual_program_/](https://en.papernotes.org/ACL2025/llm_alignment/retrieval-augmented_fine-tuning_with_preference_optimization_for_visual_program_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46cf717ed9a8d838
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/decoupling_positional_and_symbolic_attention_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/decoupling_positional_and_symbolic_attention_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Positional and Symbolic Attention in Transformers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=V38yAoqddQ](https://openreview.net/forum?id=V38yAoqddQ)  
 **Code**: https://github.com/furrutiav/positional-and-symbolic-iclr2026  
 **Area**: Interpretability / Transformer Mechanistic Analysis  
-**Keywords**: Attention mechanisms, RoPE, Positional encoding, Frequency analysis, Permutation invariance
+**Keywords**: Attention mechanisms, RoPE, Positional encoding, Frequency analysis, Permutation invariance  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/decoupling_positional_and_symbolic_attention_in_transformers/](https://en.papernotes.org/ICLR2026/interpretability/decoupling_positional_and_symbolic_attention_in_transformers/)  
 
 ## TL;DR
 This paper provides a rigorous mathematical definition for whether an attention head operates "positionally" or "symbolically," proves that the two are mutually exclusive (unless attention degrades into a uniform distribution), and designs a scoring metric based on permutation sensitivity. It reveals that high frequencies in RoPE correspond to positional behavior while low frequencies correspond to symbolic behavior. Finally, using controlled synthetic tasks, it demonstrates that "restricting the frequency bands accessible to a head can causally control the model's performance on positional versus symbolic tasks."

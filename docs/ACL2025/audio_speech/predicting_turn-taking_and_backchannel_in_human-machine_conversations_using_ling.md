@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6a8369502f3aeae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/predicting_turn-taking_and_backchannel_in_human-machine_conversations_using_ling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/predicting_turn-taking_and_backchannel_in_human-machine_conversations_using_ling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Turn-Taking and Backchannel in Human-Machine Conversations Using Linguistic, Acoustic, and Visual Signals
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.12654](https://arxiv.org/abs/2505.12654)  
 **Code**: [GitHub](https://github.com/Linyx1125/MM-F2F)  
 **Area**: Speech  
-**Keywords**: turn-taking prediction, backchannel, multi-modal fusion, face-to-face conversation, low-rank fusion
+**Keywords**: turn-taking prediction, backchannel, multi-modal fusion, face-to-face conversation, low-rank fusion  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/predicting_turn-taking_and_backchannel_in_human-machine_conversations_using_ling/](https://en.papernotes.org/ACL2025/audio_speech/predicting_turn-taking_and_backchannel_in_human-machine_conversations_using_ling/)  
 
 ## TL;DR
 

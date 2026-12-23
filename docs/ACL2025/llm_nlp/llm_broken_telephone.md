@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80bd2456549d8e38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM as a Broken Telephone: Iterative Generation Distorts Information
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20258](https://arxiv.org/abs/2502.20258)  
 **Code**: [https://github.com/amr-mohamedd/LLM-as-a-Broken-Telephone](https://github.com/amr-mohamedd/LLM-as-a-Broken-Telephone)  
 **Area**: LLM / NLP  
-**Keywords**: Information distortion, iterative generation, model collapse, machine translation, factuality
+**Keywords**: Information distortion, iterative generation, model collapse, machine translation, factuality  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/](https://en.papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/)  
 
 ## TL;DR
 Using translation as a testbed to simulate the "Telephone Game" in LLMs, this study finds that information becomes severely distorted after 100 iterations of translation. For example, a news report about a truck driver being fined is transformed into "a car exploded after receiving compensation" after 100 rounds of English-Thai translation. The choice of pivot language, chain complexity, and decoding temperature are identified as key factors regulating the rate of distortion.

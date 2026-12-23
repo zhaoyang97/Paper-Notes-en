@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7ab6df0edc1d3443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # SORA: Free Second-Order Attacks in Fast Adversarial Training
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7ab6df0edc1d3443
 **Code**: https://github.com/SecondOrderAT/SORA  
 **Area**: Safety  
 **Keywords**: Fast Adversarial Training, Catastrophic Overfitting, Second-Order Optimization, Adaptive Step-Size, Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/](https://en.papernotes.org/ICML2026/llm_safety/sora_free_second-order_attacks_in_fast_adversarial_training/)  
 
 ## TL;DR
 This paper revisits catastrophic overfitting (CO) in single-step adversarial training from a second-order perspective. It proposes a zero-cost curvature metric, PertAlign, to provide early warning of CO. Based on this, the authors derive SORA: an adaptive fast adversarial training algorithm that estimates the Hessian for free using gradients from the previous backpropagation and performs per-channel randomized sampling of the optimal step size. Across 6 datasets and 4 architectures, SORA stably avoids CO and improves the robustness/clean accuracy trade-off of single-step AT using a single set of hyperparameters.

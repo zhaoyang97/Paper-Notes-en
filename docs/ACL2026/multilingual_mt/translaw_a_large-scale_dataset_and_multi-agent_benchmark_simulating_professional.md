@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00711b8ff7448593
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/) for clean math rendering, diagrams, and cross-venue search.
+
 # TransLaw: A Large-Scale Dataset and Multi-Agent Benchmark Simulating Professional Translation of Hong Kong Case Law
 
 **Conference**: ACL2026  
 **arXiv**: [2507.00875](https://arxiv.org/abs/2507.00875)  
 **Code**: No public code link (the paper claims to release the HKCFA Judgement 97-22 dataset)  
 **Area**: Information Retrieval / Legal Machine Translation / Multi-agent Systems  
-**Keywords**: Legal Translation, Hong Kong Case Law, Multi-agent, RAG Terminology Retrieval, Human Evaluation
+**Keywords**: Legal Translation, Hong Kong Case Law, Multi-agent, RAG Terminology Retrieval, Human Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/](https://en.papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/)  
 
 ## TL;DR
 This paper constructs the first sentence-level parallel dataset, HKCFA Judgement 97-22, specifically for English-Chinese translation of Hong Kong Court of Final Appeal judgements. It proposes the TransLaw multi-agent system, which simulates professional legal translation workflows. TransLaw significantly outperforms single-agent benchmarks in automatic metrics, professional legal translator evaluations, and cost-efficiency.

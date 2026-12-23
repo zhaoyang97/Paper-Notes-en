@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ce9e56d73ba843a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tensorial Template Matching for Fast Cross-Correlation with Rotations and Its Application for Tomography
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.02398](https://arxiv.org/abs/2408.02398)  
 **Code**: None (but algorithmic pseudocode is complete)  
 **Area**: Object Detection (Template Matching)  
-**Keywords**: Template Matching, Tensor Analysis, Rotation-Invariant Detection, Cryo-Electron Tomography, Cross-Correlation
+**Keywords**: Template Matching, Tensor Analysis, Rotation-Invariant Detection, Cryo-Electron Tomography, Cross-Correlation  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/](https://en.papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6eda7f2c88dd4769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explainable Token-level Noise Filtering for LLM Fine-tuning Datasets
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6eda7f2c88dd4769
 **Code**: TBD  
 **Area**: llm_efficiency  
 **Keywords**: Fine-tuning data optimization, token-level noise, gradient masking, explainability, attention scoring  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/](https://en.papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/)  
 
 ## TL;DR
 Addressing the mismatch where "fine-tuning data is sentence-level, but LLM optimization is token-level," this paper proposes XTF. It decomposes the contribution of each token into three explainable attributes: Reasoning Importance (RI), Knowledge Novelty (KN), and Task Relevance (TR). Tokens lacking any of these attributes are identified as noise and masked during training. This approach improves fine-tuning accuracy by up to 13.7% across math, code, and medical tasks on 7 mainstream LLMs.

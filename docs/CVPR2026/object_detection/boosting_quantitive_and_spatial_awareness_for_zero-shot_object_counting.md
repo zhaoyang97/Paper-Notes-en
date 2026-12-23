@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0754ce4566926ba1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Quantitive and Spatial Awareness for Zero-Shot Object Counting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16129](https://arxiv.org/abs/2603.16129)  
 **Code**: Coming soon  
 **Area**: Object Detection  
-**Keywords**: zero-shot counting, vision-language model, prompt tuning, cost aggregation, quantity awareness
+**Keywords**: zero-shot counting, vision-language model, prompt tuning, cost aggregation, quantity awareness  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/](https://en.papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/)  
 
 ## TL;DR
 The QICA framework is proposed to address the lack of quantity awareness and spatial insensitivity in zero-shot object counting. By utilizing a Synergistic Prompting Strategy (SPS) to jointly adapt vision-language encoders with quantity-conditioned prompts, combined with a Cost Aggregation Decoder (CAD) operating directly on similarity maps to maintain zero-shot transferability, it achieves zero-shot SOTA (12.41 MAE) on FSC-147 and demonstrates strong cross-domain generalization.

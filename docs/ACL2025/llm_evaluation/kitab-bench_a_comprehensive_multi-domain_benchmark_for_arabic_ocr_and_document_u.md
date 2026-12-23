@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d3b25bebc4caadc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/kitab-bench_a_comprehensive_multi-domain_benchmark_for_arabic_ocr_and_document_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/kitab-bench_a_comprehensive_multi-domain_benchmark_for_arabic_ocr_and_document_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14949](https://arxiv.org/abs/2502.14949)  
 **Code**: [Available](https://mbzuai-oryx.github.io/KITAB-Bench/)  
 **Area**: LLM Evaluation  
-**Keywords**: Arabic OCR, Document Understanding, Benchmark, Vision-Language Models, Multi-domain Evaluation
+**Keywords**: Arabic OCR, Document Understanding, Benchmark, Vision-Language Models, Multi-domain Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/kitab-bench_a_comprehensive_multi-domain_benchmark_for_arabic_ocr_and_document_u/](https://en.papernotes.org/ACL2025/llm_evaluation/kitab-bench_a_comprehensive_multi-domain_benchmark_for_arabic_ocr_and_document_u/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 080be1901fa746db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/inductionbench_llms_fail_in_the_simplest_complexity_class/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/inductionbench_llms_fail_in_the_simplest_complexity_class/) for clean math rendering, diagrams, and cross-venue search.
+
 # InductionBench: LLMs Fail in the Simplest Complexity Class
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 080be1901fa746db
 **Code**: [GitHub](https://github.com/Wenyueh/inductive_reasoning_benchmark)  
 **Area**: LLM/NLP  
 **Keywords**: Inductive reasoning, benchmarking, subregular hierarchy, function learning, LLM evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/inductionbench_llms_fail_in_the_simplest_complexity_class/](https://en.papernotes.org/ACL2025/llm_nlp/inductionbench_llms_fail_in_the_simplest_complexity_class/)  
 
 ## TL;DR
 

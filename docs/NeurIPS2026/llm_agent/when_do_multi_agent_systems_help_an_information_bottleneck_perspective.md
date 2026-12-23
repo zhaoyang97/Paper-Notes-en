@@ -13,13 +13,17 @@ tags:
   - "relay communication"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/when_do_multi_agent_systems_help_an_information_bottleneck_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/when_do_multi_agent_systems_help_an_information_bottleneck_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Do Multi-Agent Systems Help? An Information Bottleneck Perspective
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.16133](https://arxiv.org/abs/2607.16133)  
 **Code**: [https://github.com/divelab/MAS-SAS](https://github.com/divelab/MAS-SAS)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent systems, single-agent systems, information bottleneck, local context isolation, relay communication
+**Keywords**: multi-agent systems, single-agent systems, information bottleneck, local context isolation, relay communication  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/when_do_multi_agent_systems_help_an_information_bottleneck_perspective/](https://en.papernotes.org/NeurIPS2026/llm_agent/when_do_multi_agent_systems_help_an_information_bottleneck_perspective/)  
 
 ## TL;DR
 This paper formulates multi-agent systems (MAS) and single-agent systems (SAS) under an information bottleneck perspective, proving their equivalence under infinite bandwidth and revealing that MAS gains hinge on the trade-off between reducing upstream redundant context and suffering task-relevant information loss from bounded relays.

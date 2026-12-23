@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c92527a8fa99689e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dropouts in Confidence: Moral Uncertainty in Human-LLM Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13290](https://arxiv.org/abs/2511.13290)  
 **Code**: [GitHub](https://github.com/jeakwon/MoralUncertainty)  
 **Area**: LLM Reasoning
-**Keywords**: Moral Reasoning, LLM Alignment, Uncertainty, Dropout, Moral Machine
+**Keywords**: Moral Reasoning, LLM Alignment, Uncertainty, Dropout, Moral Machine  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/](https://en.papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/)  
 
 ## TL;DR
 This paper systematically investigates decision-making uncertainty across 32 open-source LLMs in moral dilemma scenarios (trolley problem variants), finding that uncertainty is primarily driven by model architecture rather than moral dimension. Introducing attention dropout at inference time significantly increases mutual information and improves human-LLM moral alignment, suggesting that reducing overconfidence in moral scenarios can enhance consistency with human preferences.

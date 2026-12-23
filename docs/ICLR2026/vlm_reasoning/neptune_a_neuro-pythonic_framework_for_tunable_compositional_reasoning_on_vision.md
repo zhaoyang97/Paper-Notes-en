@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 21cfd3e3bb90b29d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # NePTune: A Neuro-Pythonic Framework for Tunable Compositional Reasoning on Vision-Language
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 21cfd3e3bb90b29d
 **Code**: [https://github.com/HLR/NePTune](https://github.com/HLR/NePTune)  
 **Area**: Vision-Language Reasoning / Neuro-Symbolic  
 **Keywords**: Compositional Reasoning, VLM, Neuro-Symbolic, Soft Logic, Program Generation, Visual Prompting, Domain Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/](https://en.papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/)  
 
 ## TL;DR
 NePTune enables LLMs to translate natural language questions into "hybrid Python programs"—combining imperative control flow with soft logic operators—executed by scoring atomic concepts with a VLM under uncertainty to achieve training-free yet fine-tunable compositional visual reasoning.

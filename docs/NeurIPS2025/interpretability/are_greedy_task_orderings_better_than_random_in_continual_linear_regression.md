@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fb34df8e48e5d99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Greedy Task Orderings Better Than Random in Continual Linear Regression?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19941](https://arxiv.org/abs/2510.19941)  
 **Code**: None  
 **Area**: Continual Learning / Optimization Theory
-**Keywords**: Continual Learning, Task Ordering, Linear Regression, Kaczmarz Method, Greedy Strategy
+**Keywords**: Continual Learning, Task Ordering, Linear Regression, Kaczmarz Method, Greedy Strategy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/](https://en.papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/)  
 
 ## TL;DR
 

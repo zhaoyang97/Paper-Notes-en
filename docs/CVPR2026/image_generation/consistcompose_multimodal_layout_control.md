@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa84c7b195f3d839
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConsistCompose: Unified Multimodal Layout Control for Image Composition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18333](https://arxiv.org/abs/2511.18333)  
 **Code**: None  
 **Area**: Image Generation / Layout Control  
-**Keywords**: Layout-controlled generation, Multi-instance image synthesis, LELG, Coordinate embedded prompt, Identity preservation
+**Keywords**: Layout-controlled generation, Multi-instance image synthesis, LELG, Coordinate embedded prompt, Identity preservation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/](https://en.papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/)  
 
 ## TL;DR
 The paper proposes ConsistCompose, achieving layout-controllable multi-instance image generation within a unified multimodal framework by directly embedding layout coordinates into language prompts (the LELG paradigm). It constructs the ConsistCompose3M dataset with 3.4 million samples to provide layout and identity supervision. Coupled with a coordinate-aware CFG mechanism, it achieves a 7.2% mIoU Gain and a 13.7% AP Gain on COCO-Position while maintaining general multimodal understanding capabilities.

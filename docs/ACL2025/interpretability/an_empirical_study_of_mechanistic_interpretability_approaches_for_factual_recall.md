@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 26d7d4fafed1462e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Study of Mechanistic Interpretability Approaches for Factual Recall
 
 **Conference**: ACL 2025  
 **Area**: LLM/NLP (Interpretability)  
-**Keywords**: Mechanistic Interpretability, Factual Recall, Causal Tracing, Activation Patching, Knowledge Localization
+**Keywords**: Mechanistic Interpretability, Factual Recall, Causal Tracing, Activation Patching, Knowledge Localization  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/](https://en.papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/)  
 
 ## TL;DR
 This paper systematically compares multiple mechanistic interpretability methods (such as causal tracing, activation patching, and probing analysis) in localizing and explaining the mechanisms of factual recall in LLMs, revealing the consistencies, discrepancies, and respective application scenarios of different approaches.

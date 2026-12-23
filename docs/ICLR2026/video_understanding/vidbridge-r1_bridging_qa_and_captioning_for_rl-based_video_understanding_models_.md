@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 83e5d51bb92e9990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VidBridge-R1: Bridging QA and Captioning for RL-based Video Understanding Models with Intermediate Proxy Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=K7SdrTobcY](https://openreview.net/forum?id=K7SdrTobcY)  
 **Code**: https://github.com/VidBridge-R1/VidBridge-R1  
 **Area**: Video Understanding  
-**Keywords**: Video Understanding, Reinforcement Learning, Video QA, Video Captioning, Intermediate Proxy Tasks
+**Keywords**: Video Understanding, Reinforcement Learning, Video QA, Video Captioning, Intermediate Proxy Tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/](https://en.papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/)  
 
 ## TL;DR
 VidBridge-R1 discovers a conflict between convergent answering in Video QA and divergent description in video captioning during RL training. It bridges these through two intermediate proxy tasks, DarkEventInfer and MixVidQA, simultaneously enhancing QA, reasoning, and captioning capabilities within a Reason-Then-Respond video model.

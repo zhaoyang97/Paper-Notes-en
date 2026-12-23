@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: dd041fa8eb6a1bee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/risk_and_cross_validation_in_ridge_regression_with_correlated_samples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/risk_and_cross_validation_in_ridge_regression_with_correlated_samples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk and Cross Validation in Ridge Regression with Correlated Samples
 
 **Conference**: ICML2025  
 **arXiv**: [2408.04607](https://arxiv.org/abs/2408.04607)  
 **Code**: [Pehlevan-Group/S_transform](https://github.com/Pehlevan-Group/S_transform)  
 **Area**: Time Series  
-**Keywords**: Ridge Regression, Cross-Validation, Correlated Samples, Random Matrix Theory, Free Probability, Time Series Forecasting, High-dimensional Asymptotics
+**Keywords**: Ridge Regression, Cross-Validation, Correlated Samples, Random Matrix Theory, Free Probability, Time Series Forecasting, High-dimensional Asymptotics  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/risk_and_cross_validation_in_ridge_regression_with_correlated_samples/](https://en.papernotes.org/ICML2025/time_series/risk_and_cross_validation_in_ridge_regression_with_correlated_samples/)  
 
 ## TL;DR
 

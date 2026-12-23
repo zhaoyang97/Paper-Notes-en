@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 53d938685f629cf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- English edition: Terminology standardized via glossary + human reviewed -->
 
 # MMSkills: Towards Multimodal Skills for General Visual Agents
@@ -22,7 +25,8 @@ content_hash: 53d938685f629cf6
 **OpenReview**: [https://openreview.net/forum?id=up4CskJQ0w](https://openreview.net/forum?id=up4CskJQ0w)  
 **Code**: [https://github.com/zkangning/MMSkills_for_Visual_Agents](https://github.com/zkangning/MMSkills_for_Visual_Agents)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Skills, Visual Agents, Embodied & GUI Decision Making, Branch Loading, State Cards
+**Keywords**: Multimodal Skills, Visual Agents, Embodied & GUI Decision Making, Branch Loading, State Cards  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/)  
 
 ## TL;DR
 Addressing the core bottleneck of conventional agent skill libraries that rely solely on textual specifications while missing state visual cues, MMSkills couples textual procedures with runtime state cards and multi-view keyframes, leveraging an automated trajectory generation pipeline and branch loading to substantially improve visual agent success and execution efficiency across GUI and game benchmarks.

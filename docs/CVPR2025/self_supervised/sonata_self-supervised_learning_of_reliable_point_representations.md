@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88f36aa42575311a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/sonata_self-supervised_learning_of_reliable_point_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/sonata_self-supervised_learning_of_reliable_point_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sonata: Self-Supervised Learning of Reliable Point Representations
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16429](https://arxiv.org/abs/2503.16429)  
 **Code**: [GitHub](https://github.com/facebookresearch/sonata)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Point cloud self-supervised learning, geometric shortcut, linear probe, self-distillation, semantic representation
+**Keywords**: Point cloud self-supervised learning, geometric shortcut, linear probe, self-distillation, semantic representation  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/sonata_self-supervised_learning_of_reliable_point_representations/](https://en.papernotes.org/CVPR2025/self_supervised/sonata_self-supervised_learning_of_reliable_point_representations/)  
 
 ## TL;DR
 

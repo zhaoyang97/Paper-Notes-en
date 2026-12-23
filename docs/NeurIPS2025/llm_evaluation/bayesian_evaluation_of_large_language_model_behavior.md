@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cddc8937505455d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Evaluation of Large Language Model Behavior
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10661](https://arxiv.org/abs/2511.10661)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation
-**Keywords**: Bayesian inference, LLM evaluation, uncertainty quantification, sequential sampling, Thompson sampling, binary metrics
+**Keywords**: Bayesian inference, LLM evaluation, uncertainty quantification, sequential sampling, Thompson sampling, binary metrics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/)  
 
 ## TL;DR
 This paper proposes a Beta-Binomial Bayesian framework for evaluating LLM behavior. By modeling the posterior distribution of $\theta_m$ over stochastic generations for each prompt, the framework quantifies statistical uncertainty in evaluation metrics and introduces sequential sampling strategies such as Thompson sampling to achieve narrower credible intervals with fewer API calls.

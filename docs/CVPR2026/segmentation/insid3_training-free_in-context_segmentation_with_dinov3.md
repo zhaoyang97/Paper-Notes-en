@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08772eb2974a0f2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/insid3_training-free_in-context_segmentation_with_dinov3/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/insid3_training-free_in-context_segmentation_with_dinov3/) for clean math rendering, diagrams, and cross-venue search.
+
 # INSID3: Training-Free In-Context Segmentation with DINOv3
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28480](https://arxiv.org/abs/2603.28480)  
 **Code**: [GitHub](https://visinf.github.io/INSID3)  
 **Area**: Segmentation  
-**Keywords**: In-context segmentation, DINOv3, training-free, self-supervised, positional bias correction
+**Keywords**: In-context segmentation, DINOv3, training-free, self-supervised, positional bias correction  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/insid3_training-free_in-context_segmentation_with_dinov3/](https://en.papernotes.org/CVPR2026/segmentation/insid3_training-free_in-context_segmentation_with_dinov3/)  
 
 ## TL;DR
 

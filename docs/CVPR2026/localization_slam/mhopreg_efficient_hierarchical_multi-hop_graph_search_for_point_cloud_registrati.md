@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 981c77b100f92ac6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/) for clean math rendering, diagrams, and cross-venue search.
+
 # MHopReg: Efficient Hierarchical Multi-Hop Graph Search for Point Cloud Registration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.html)  
 **Code**: Not released  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Point Cloud Registration, Outlier Removal, Compatibility Graph, Multi-Hop Search, SE(3) Equivariance
+**Keywords**: Point Cloud Registration, Outlier Removal, Compatibility Graph, Multi-Hop Search, SE(3) Equivariance  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/](https://en.papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/)  
 
 ## TL;DR
 MHopReg reformulates correspondence-based outlier removal for point cloud registration as a "hierarchical multi-hop graph search": it first predicts correspondence confidence using SE(3) equivariant graph encoding, then ensures coverage of fragmented inliers via cluster-balanced seed sampling, expands inliers layer-by-layer from seeds along the compatibility graph, and finally selects the optimal transformation using distribution-aware ranking that considers both geometric consistency and spatial coverage. It achieves a balance between accuracy and efficiency in low-overlap and large-scale scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e0ad7bdf12926b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/) for clean math rendering, diagrams, and cross-venue search.
+
 # Positional Encoding Field
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=STPO8onj9d](https://openreview.net/forum?id=STPO8onj9d)  
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Diffusion Transformer, Positional Encoding, Rotary Positional Encoding (RoPE), Depth-aware
+**Keywords**: Novel View Synthesis, Diffusion Transformer, Positional Encoding, Rotary Positional Encoding (RoPE), Depth-aware  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/](https://en.papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/)  
 
 ## TL;DR
 This paper discovers that image tokens in DiT are highly independent, with spatial coherence almost entirely determined by positional encodings (PE). Based on this, it extends 2D PE into a 3D "Positional Encoding Field" (PE-Field) with depth and hierarchy. By simply modifying the PE, the Diffusion Transformer can rearrange image content in 3D space, achieving SOTA results in single-image novel view synthesis (NVS) and naturally generalizing to controllable spatial editing.

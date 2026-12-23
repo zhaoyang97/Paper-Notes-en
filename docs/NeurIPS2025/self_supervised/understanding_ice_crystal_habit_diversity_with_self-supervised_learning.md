@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2418fa54e0646848
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/understanding_ice_crystal_habit_diversity_with_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/understanding_ice_crystal_habit_diversity_with_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Ice Crystal Habit Diversity with Self-Supervised Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.07688](https://arxiv.org/abs/2509.07688)  
 **Code**: None  
 **Area**: Self-Supervised Learning / AI for Science
-**Keywords**: self-supervised learning, ice crystal habit, climate science, Vision Transformer, data curation
+**Keywords**: self-supervised learning, ice crystal habit, climate science, Vision Transformer, data curation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/understanding_ice_crystal_habit_diversity_with_self-supervised_learning/](https://en.papernotes.org/NeurIPS2025/self_supervised/understanding_ice_crystal_habit_diversity_with_self-supervised_learning/)  
 
 ## TL;DR
 

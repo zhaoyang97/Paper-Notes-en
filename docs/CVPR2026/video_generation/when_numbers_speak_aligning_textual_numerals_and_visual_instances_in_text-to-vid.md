@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32f865bfd4a92aad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/when_numbers_speak_aligning_textual_numerals_and_visual_instances_in_text-to-vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/when_numbers_speak_aligning_textual_numerals_and_visual_instances_in_text-to-vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Numbers Speak: Aligning Textual Numerals and Visual Instances in Text-to-Video Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08546](https://arxiv.org/abs/2604.08546)  
 **Code**: [https://github.com/H-EmbodVis/NUMINA](https://github.com/H-EmbodVis/NUMINA)  
 **Area**: Video Generation  
-**Keywords**: Quantity Alignment, Text-to-Video, Training-free, Attention Head Selection, Layout-guided Generation
+**Keywords**: Quantity Alignment, Text-to-Video, Training-free, Attention Head Selection, Layout-guided Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/when_numbers_speak_aligning_textual_numerals_and_visual_instances_in_text-to-vid/](https://en.papernotes.org/CVPR2026/video_generation/when_numbers_speak_aligning_textual_numerals_and_visual_instances_in_text-to-vid/)  
 
 ## TL;DR
 

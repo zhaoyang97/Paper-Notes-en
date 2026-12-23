@@ -15,13 +15,17 @@ content_hash: 67121be4393bd6b7
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/model-aware_tokenizer_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/model-aware_tokenizer_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model-Aware Tokenizer Transfer
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.21954](https://arxiv.org/abs/2510.21954)  
 **Code**: [https://github.com/Goader/matt](https://github.com/Goader/matt)  
 **Area**: LLM Pretraining  
-**Keywords**: Tokenizer Transfer, Attention Influence Modeling, Embedding Initialization, Low-Resource Adaptation, Knowledge Distillation
+**Keywords**: Tokenizer Transfer, Attention Influence Modeling, Embedding Initialization, Low-Resource Adaptation, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/model-aware_tokenizer_transfer/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/model-aware_tokenizer_transfer/)  
 
 ## TL;DR
 Proposes Model-Aware Tokenizer Transfer (MATT), which leverages an Attention Influence Modeling (AIM) distillation objective to align inter-token attention dynamics between source and target tokenizers at a truncated layer depth, recovering over 90% of generative and discriminative performance within a few GPU hours.

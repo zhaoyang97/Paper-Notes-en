@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a5739fe06df081a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/explaining_matters_leveraging_definitions_and_semantic_expansion_for_sexism_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/explaining_matters_leveraging_definitions_and_semantic_expansion_for_sexism_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining Matters: Leveraging Definitions and Semantic Expansion for Sexism Detection
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.06238](https://arxiv.org/abs/2506.06238)  
 **Code**: Yes ([https://github.com/Sahrish42/explaining_matters_sexism_detection_acl2025](https://github.com/Sahrish42/explaining_matters_sexism_detection_acl2025))  
 **Area**: Others  
-**Keywords**: Sexism Detection, Data Augmentation, Definition-driven, Semantic Expansion, Ensemble Learning
+**Keywords**: Sexism Detection, Data Augmentation, Definition-driven, Semantic Expansion, Ensemble Learning  
+**Web**: [https://en.papernotes.org/ACL2025/others/explaining_matters_leveraging_definitions_and_semantic_expansion_for_sexism_dete/](https://en.papernotes.org/ACL2025/others/explaining_matters_leveraging_definitions_and_semantic_expansion_for_sexism_dete/)  
 
 ## TL;DR
 

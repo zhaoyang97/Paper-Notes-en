@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ba481d64e816bbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/rewardbench_2_advancing_reward_model_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/rewardbench_2_advancing_reward_model_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RewardBench 2: Advancing Reward Model Evaluation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fb0G86Dewb](https://openreview.net/forum?id=fb0G86Dewb)  
 **Code**: Open-sourced after acceptance (Code Apache 2.0, Data ODC-By)  
 **Area**: Alignment RLHF  
-**Keywords**: Reward Model, Evaluation Benchmark, best-of-N, RLHF, Downstream Correlation
+**Keywords**: Reward Model, Evaluation Benchmark, best-of-N, RLHF, Downstream Correlation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/rewardbench_2_advancing_reward_model_evaluation/](https://en.papernotes.org/ICLR2026/llm_alignment/rewardbench_2_advancing_reward_model_evaluation/)  
 
 ## TL;DR
 This paper introduces RewardBench 2, a reward model evaluation benchmark utilizing completely new, unseen human prompts and transitioning from a "1-vs-1" to a "1-vs-3 (1 positive, 3 negatives)" format. Covering six major domains (including new areas like Ties, Precise IF, and Factuality), it is on average 20 points more difficult than the original RewardBench and exhibits significantly stronger correlation with downstream applications such as best-of-N sampling and PPO training.

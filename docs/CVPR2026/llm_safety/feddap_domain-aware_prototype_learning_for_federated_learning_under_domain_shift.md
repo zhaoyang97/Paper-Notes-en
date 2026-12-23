@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8371e85dce186d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedDAP: Domain-Aware Prototype Learning for Federated Learning under Domain Shift
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.06795](https://arxiv.org/abs/2604.06795)  
 **Code**: [GitHub](https://github.com/quanghuy6997/FedDAP)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Domain Shift, Prototype Learning, Contrastive Learning, Domain Awareness
+**Keywords**: Federated Learning, Domain Shift, Prototype Learning, Contrastive Learning, Domain Awareness  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/](https://en.papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/)  
 
 ## TL;DR
 

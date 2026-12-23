@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f9ffb79689421252
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Models as Dataset Distillation Priors
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: f9ffb79689421252
 **Paper**: [Project Page](https://suduo94.github.io/Diffusion-As-Priors)  
 **Code**: https://suduo94.github.io/Diffusion-As-Priors (Project Page)  
 **Area**: Model Compression / Dataset Distillation / Diffusion Models  
-**Keywords**: Dataset Distillation, Diffusion Prior, Mercer Kernel, Representativeness, Guided Sampling
+**Keywords**: Dataset Distillation, Diffusion Prior, Mercer Kernel, Representativeness, Guided Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/](https://en.papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/)  
 
 ## TL;DR
 This paper formalizes "representativeness" as the Mercer kernel induced distance between synthetic and real samples within the feature space of diffusion models. By injecting this as an energy-based guidance into the reverse diffusion process, the method enables pre-trained diffusion models to output distilled datasets characterized by diversity, generalization, and representativeness in a **training-free** manner. It outperforms various SOTA generative distillation methods on ImageNet-1K and its subsets.

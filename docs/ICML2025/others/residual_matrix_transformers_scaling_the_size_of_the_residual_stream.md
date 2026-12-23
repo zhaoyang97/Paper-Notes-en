@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4432034215d38235
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/) for clean math rendering, diagrams, and cross-venue search.
+
 # Residual Matrix Transformers: Scaling the Size of the Residual Stream
 
 **Conference**: ICML2025  
 **arXiv**: [2506.22696](https://arxiv.org/abs/2506.22696)  
 **Code**: [bmac3/residual-matrix-transformer](https://github.com/bmac3/residual-matrix-transformer)  
 **Area**: Transformer Architecture  
-**Keywords**: Residual Stream, Outer Product Memory, Parameter Efficiency, Computational Efficiency, Variance Propagation
+**Keywords**: Residual Stream, Outer Product Memory, Parameter Efficiency, Computational Efficiency, Variance Propagation  
+**Web**: [https://en.papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/](https://en.papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/)  
 
 ## TL;DR
 Replaces the residual stream vector of the Transformer with an outer-product memory matrix, allowing the size of the residual stream to be scaled independently of the model parameter count and FLOPS, saving 58% FLOPS, 25% parameters, and 41% training tokens for the same loss.

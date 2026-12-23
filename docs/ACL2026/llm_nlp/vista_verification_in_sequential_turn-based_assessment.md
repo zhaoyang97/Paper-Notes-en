@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae130b16f2f48f7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/vista_verification_in_sequential_turn-based_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/vista_verification_in_sequential_turn-based_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISTA: Verification In Sequential Turn-based Assessment
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.27052](https://arxiv.org/abs/2510.27052)  
 **Code**: [https://github.com/ashleylew/VISTA](https://github.com/ashleylew/VISTA)  
 **Area**: Video Understanding  
-**Keywords**: Hallucination detection, dialogue factuality, claim-level verification, sequential consistency tracking, multi-turn dialogue
+**Keywords**: Hallucination detection, dialogue factuality, claim-level verification, sequential consistency tracking, multi-turn dialogue  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/vista_verification_in_sequential_turn-based_assessment/](https://en.papernotes.org/ACL2026/llm_nlp/vista_verification_in_sequential_turn-based_assessment/)  
 
 ## TL;DR
 

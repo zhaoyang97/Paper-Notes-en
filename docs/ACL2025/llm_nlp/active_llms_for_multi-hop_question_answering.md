@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 77c2a1de6f1764c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/active_llms_for_multi-hop_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/active_llms_for_multi-hop_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active LLMs for Multi-hop Question Answering
 
 **Conference**: ACL 2025  
 **Area**: LLM (Other)  
-**Keywords**: Multi-hop QA, Active Learning, Large Language Models, Retrieval-Augmented Generation, Chain-of-Thought
+**Keywords**: Multi-hop QA, Active Learning, Large Language Models, Retrieval-Augmented Generation, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/active_llms_for_multi-hop_question_answering/](https://en.papernotes.org/ACL2025/llm_nlp/active_llms_for_multi-hop_question_answering/)  
 
 ## TL;DR
 This paper proposes an active large language model framework that enables the LLM to actively decide when external information retrieval is required and when direct reasoning can be performed, thereby achieving a more efficient and accurate reasoning process in multi-hop question answering tasks.

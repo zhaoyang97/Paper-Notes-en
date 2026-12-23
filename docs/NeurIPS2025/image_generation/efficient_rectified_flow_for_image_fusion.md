@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecf21a73022080d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/efficient_rectified_flow_for_image_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/efficient_rectified_flow_for_image_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Rectified Flow for Image Fusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16549](https://arxiv.org/abs/2509.16549)  
 **Code**: [zirui0625/RFfusion](https://github.com/zirui0625/RFfusion)  
 **Area**: Image Generation
-**Keywords**: Image Fusion, Rectified Flow, diffusion model, VAE, One-Step Sampling
+**Keywords**: Image Fusion, Rectified Flow, diffusion model, VAE, One-Step Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/efficient_rectified_flow_for_image_fusion/](https://en.papernotes.org/NeurIPS2025/image_generation/efficient_rectified_flow_for_image_fusion/)  
 
 ## TL;DR
 

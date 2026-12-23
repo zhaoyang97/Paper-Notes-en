@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13945ff67d59859c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # BabelDOC: Better Layout-Preserving PDF Translation via Intermediate Representation
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.10845](https://arxiv.org/abs/2605.10845)  
 **Code**: https://github.com/funstory-ai/BabelDOC  
 **Area**: Multilingual Machine Translation / Document Translation / Layout-aware NLP  
-**Keywords**: PDF Translation, Intermediate Representation, Adaptive Typesetting, Formula Placeholders, Terminology Consistency
+**Keywords**: PDF Translation, Intermediate Representation, Adaptive Typesetting, Formula Placeholders, Terminology Consistency  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/](https://en.papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/)  
 
 ## TL;DR
 BabelDOC is proposed as a layout-preserving PDF translation system based on an Intermediate Representation (IR) that decouples visual layout from semantic content. This allows NLP operations—such as LLM translation, terminology extraction, cross-page context awareness, and formula masking—to be performed at the semantic layer before being re-anchored to the original layout via an adaptive typesetting engine. On a 200-page benchmark, it outperforms PDFMathTranslate and DeepL Document Translation in BIoU, layout fidelity, and terminology consistency.

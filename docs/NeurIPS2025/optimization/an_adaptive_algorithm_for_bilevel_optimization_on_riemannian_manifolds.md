@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21e23faee7d2b124
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Adaptive Algorithm for Bilevel Optimization on Riemannian Manifolds
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.06042](https://arxiv.org/abs/2504.06042)  
 **Code**: [https://github.com/RufengXiao/AdaRHD](https://github.com/RufengXiao/AdaRHD)  
 **Area**: Riemannian Optimization / Bilevel Optimization
-**Keywords**: Riemannian manifold, bilevel optimization, adaptive step size, hypergradient, conjugate gradient
+**Keywords**: Riemannian manifold, bilevel optimization, adaptive step size, hypergradient, conjugate gradient  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/](https://en.papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/)  
 
 ## TL;DR
 AdaRHD is the first adaptive algorithm for Riemannian bilevel optimization (RBO) that requires no prior knowledge of problem-specific parameters (strong convexity constants, Lipschitz bounds, manifold curvature). By adopting an inverse cumulative gradient norm strategy for adaptive step size selection and solving the lower-level problem, linear system, and upper-level update sequentially within a three-stage framework, AdaRHD achieves a convergence rate of $O(1/\epsilon)$ matching non-adaptive methods, while exhibiting substantially greater robustness to initial step size choices compared to RHGD.

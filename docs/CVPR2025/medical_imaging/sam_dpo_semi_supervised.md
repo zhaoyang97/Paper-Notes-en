@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 354a819220a48d56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing SAM with Efficient Prompting and Preference Optimization for Semi-supervised Medical Image Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.04639](https://arxiv.org/abs/2503.04639)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: SAM, Semi-supervised Segmentation, Preference Optimization, Unsupervised Prompting, Medical Imaging
+**Keywords**: SAM, Semi-supervised Segmentation, Preference Optimization, Unsupervised Prompting, Medical Imaging  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/](https://en.papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/)  
 
 ## TL;DR
 This paper proposes an enhanced SAM framework that generates unsupervised semantic/locational/shape prompts using BiomedCLIP, VQA, and GPT-4, and introduces a DPO-inspired preference alignment loss to simulate human feedback, achieving superior performance in lung, breast tumor, and abdominal organ segmentation under a semi-supervised setup with only 10% labeled data.

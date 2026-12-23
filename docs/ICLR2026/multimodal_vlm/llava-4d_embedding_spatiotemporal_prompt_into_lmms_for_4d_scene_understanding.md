@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f425ce1af8690d8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLaVA-4D: Embedding SpatioTemporal Prompt into LMMs for 4D Scene Understanding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f425ce1af8690d8f
 **Code**: [https://github.com/hyzhouboy/LLaVA-4D](https://github.com/hyzhouboy/LLaVA-4D)  
 **Area**: Multimodal Large Language Models / 4D Scene Understanding  
 **Keywords**: LMM, 4D Scene Understanding, Spatiotemporal Prompt, Spatiotemporal Decoupling, Multi-view Video, Dynamic Objects  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/](https://en.papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/)  
 
 ## TL;DR
 LLaVA-4D encodes "3D position + 1D time" into dynamic-aware 4D coordinates as spatiotemporal prompts. It decouples visual features into spatial and temporal components before fusing them with these prompts via cross-attention, enabling multimodal models to simultaneously understand static backgrounds and dynamic objects for the first time.

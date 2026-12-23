@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 982d5602776f2e9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/learning_concept_bottleneck_models_from_mechanistic_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/learning_concept_bottleneck_models_from_mechanistic_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Concept Bottleneck Models from Mechanistic Explanations
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.07343](https://arxiv.org/abs/2603.07343)  
 **Code**: [GitHub](https://github.com/Antonio-Dee/M-CBM)  
 **Area**: Graph Learning  
-**Keywords**: Concept Bottleneck Model, Sparse Autoencoder, mechanistic interpretability, Explainable AI, Multimodal LLM
+**Keywords**: Concept Bottleneck Model, Sparse Autoencoder, mechanistic interpretability, Explainable AI, Multimodal LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/learning_concept_bottleneck_models_from_mechanistic_explanations/](https://en.papernotes.org/ICLR2026/graph_learning/learning_concept_bottleneck_models_from_mechanistic_explanations/)  
 
 ## TL;DR
 

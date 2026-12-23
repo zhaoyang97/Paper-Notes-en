@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b913f8210176f916
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/effective_training_data_synthesis_for_improving_mllm_chart_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/effective_training_data_synthesis_for_improving_mllm_chart_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Effective Training Data Synthesis for Improving MLLM Chart Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.06492](https://arxiv.org/abs/2508.06492)  
 **Code**: [https://github.com/yuweiyang-anu/ECD](https://github.com/yuweiyang-anu/ECD)  
 **Area**: Multimodal VLM
-**Keywords**: chart understanding, data synthesis, multimodal large language models, training data, data quality
+**Keywords**: chart understanding, data synthesis, multimodal large language models, training data, data quality  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/effective_training_data_synthesis_for_improving_mllm_chart_understanding/](https://en.papernotes.org/ICCV2025/multimodal_vlm/effective_training_data_synthesis_for_improving_mllm_chart_understanding/)  
 
 ## TL;DR
 

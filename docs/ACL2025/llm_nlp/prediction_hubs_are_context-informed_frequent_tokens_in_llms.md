@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a2f9d0fda9e5a76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prediction Hubs are Context-Informed Frequent Tokens in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.10201](https://arxiv.org/abs/2502.10201)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: High-dimensional space, hubness phenomenon, prediction hubs, probability distance, token frequency distribution
+**Keywords**: High-dimensional space, hubness phenomenon, prediction hubs, probability distance, token frequency distribution  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/](https://en.papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/)  
 
 ## TL;DR
 

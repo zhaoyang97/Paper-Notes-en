@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a006d3f84bd7d7f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/star_rethinking_moe_routing_as_structure-aware_subspace_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/star_rethinking_moe_routing_as_structure-aware_subspace_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAR: Rethinking MoE Routing as Structure-Aware Subspace Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.08814](https://arxiv.org/abs/2606.08814)  
 **Code**: https://github.com/psmiz/STAR  
 **Area**: LLM Efficiency / MoE Routing  
-**Keywords**: Mixture-of-Experts, Routing, Principal Subspace, Generalized Hebbian Algorithm, Expert Specialization
+**Keywords**: Mixture-of-Experts, Routing, Principal Subspace, Generalized Hebbian Algorithm, Expert Specialization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/star_rethinking_moe_routing_as_structure-aware_subspace_learning/](https://en.papernotes.org/ICML2026/llm_efficiency/star_rethinking_moe_routing_as_structure-aware_subspace_learning/)  
 
 ## TL;DR
 STAR reinterprets MoE routing as a "subspace learning" problem. Beyond the traditional shallow linear router, it employs the Generalized Hebbian Algorithm (GHA) to online-learn a set of orthogonal bases tracking the principal directions of the input. This aligns routing decisions directly with the input structure, achieving more stable expert specialization and superior downstream performance across synthetic tasks, LLaMA-MoE pre-training, BERT-GLUE fine-tuning, and ViT ImageNet-C.

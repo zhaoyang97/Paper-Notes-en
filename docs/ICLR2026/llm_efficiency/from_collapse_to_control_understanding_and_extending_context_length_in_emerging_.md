@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3a3183ad295175e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/from_collapse_to_control_understanding_and_extending_context_length_in_emerging_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/from_collapse_to_control_understanding_and_extending_context_length_in_emerging_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Collapse to Control: Understanding and Extending Context Length in Emerging Hybrid Models via Universal Position Interpolation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3a3183ad295175e8
 **Code**: None  
 **Area**: LLM Efficiency  
 **Keywords**: Long Context Extension, Hybrid Mamba-Transformer, State Space Models, Position Interpolation, Training-Free Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/from_collapse_to_control_understanding_and_extending_context_length_in_emerging_/](https://en.papernotes.org/ICLR2026/llm_efficiency/from_collapse_to_control_understanding_and_extending_context_length_in_emerging_/)  
 
 ## TL;DR
 This paper systematically explains why hybrid Mamba-Transformer models suffer from context collapse beyond their training window and proposes Universal Position Interpolation (UPI). By simultaneously scaling Transformer RoPE frequencies and the step size $\Delta_t$ of a few unstable Mamba heads, UPI extends the usable context of Bamba, Nemotron-H, and Mamba2 from 4K/8K up to 64K without retraining.

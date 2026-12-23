@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87b91b579743a009
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/) for clean math rendering, diagrams, and cross-venue search.
+
 # OLAF: A Plug-and-Play Framework for Enhanced Multi-object Multi-part Scene Parsing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2411.02858](https://arxiv.org/abs/2411.02858)  
 **Code**: [olafseg.github.io](https://olafseg.github.io)  
 **Area**: Segmentation  
-**Keywords**: multi-part segmentation, plug-and-play, input augmentation, low-level features, weight adaptation
+**Keywords**: multi-part segmentation, plug-and-play, input augmentation, low-level features, weight adaptation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/](https://en.papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/)  
 
 ## TL;DR
 

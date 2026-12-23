@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8940def33898b5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mem^p: Exploring Agent Procedural Memory
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2508.06433](https://arxiv.org/abs/2508.06433)  
 **Code**: [GitHub](https://github.com/zjunlp/MemP)  
 **Area**: Model Compression  
-**Keywords**: Procedural Memory, Agent Learning, Trajectory Distillation, Memory Update, Lifelong Learning
+**Keywords**: Procedural Memory, Agent Learning, Trajectory Distillation, Memory Update, Lifelong Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/](https://en.papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/)  
 
 ## TL;DR
 

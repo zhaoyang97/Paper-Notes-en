@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ec843fd4c9c387b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/meta-black-box-optimization_through_offline_q-function_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/meta-black-box-optimization_through_offline_q-function_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Black-Box-Optimization through Offline Q-function Learning (Q-Mamba)
 
 **Conference**: ICML2025  
 **arXiv**: [2505.02010](https://arxiv.org/abs/2505.02010)  
 **Code**: Open-sourced  
 **Area**: Meta-Learning / Black-Box Optimization  
-**Keywords**: Meta-BBO, Offline Reinforcement Learning, Q-function Decomposition, Mamba, Dynamic Algorithm Configuration, Conservative Q-Learning
+**Keywords**: Meta-BBO, Offline Reinforcement Learning, Q-function Decomposition, Mamba, Dynamic Algorithm Configuration, Conservative Q-Learning  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/meta-black-box-optimization_through_offline_q-function_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/meta-black-box-optimization_through_offline_q-function_learning/)  
 
 ## TL;DR
 

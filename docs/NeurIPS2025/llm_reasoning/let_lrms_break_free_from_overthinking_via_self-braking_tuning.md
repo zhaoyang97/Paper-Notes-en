@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c35c51b0ae3697a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/let_lrms_break_free_from_overthinking_via_self-braking_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/let_lrms_break_free_from_overthinking_via_self-braking_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let LRMs Break Free from Overthinking via Self-Braking Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.14604](https://arxiv.org/abs/2505.14604)  
 **Code**: [https://github.com/ZJU-REAL/Self-Braking-Tuning](https://github.com/ZJU-REAL/Self-Braking-Tuning)  
 **Area**: LLM Reasoning
-**Keywords**: Efficient Reasoning, Overthinking, Self-Braking, Chain-of-Thought, Reasoning Efficiency
+**Keywords**: Efficient Reasoning, Overthinking, Self-Braking, Chain-of-Thought, Reasoning Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/let_lrms_break_free_from_overthinking_via_self-braking_tuning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/let_lrms_break_free_from_overthinking_via_self-braking_tuning/)  
 
 ## TL;DR
 

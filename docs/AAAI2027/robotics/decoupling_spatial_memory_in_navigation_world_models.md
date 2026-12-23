@@ -11,6 +11,10 @@ tags:
   - Spatial Memory
 content_hash: 5ad2785eef5a334e
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/decoupling_spatial_memory_in_navigation_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/decoupling_spatial_memory_in_navigation_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Spatial Memory in Navigation World Models
 
 **Conference**: AAAI 2027 (acceptance author-reported, not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 5ad2785eef5a334e
 **Code**: [https://github.com/robotnav-bot/DS-NWM](https://github.com/robotnav-bot/DS-NWM)  
 **Area**: Robotics  
 **Keywords**: visual navigation, world models, spatial memory, gradient reversal, cross-scene generalization  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/decoupling_spatial_memory_in_navigation_world_models/](https://en.papernotes.org/AAAI2027/robotics/decoupling_spatial_memory_in_navigation_world_models/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-10-27
 content_hash: 98e538fa8e6d3cbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileWan: Closing the Quality Gap for Mobile Video Diffusion
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.06173](https://arxiv.org/abs/2607.06173)  
 **Code**: [https://qualcomm-ai-research.github.io/MobileWan](https://qualcomm-ai-research.github.io/MobileWan)  
 **Area**: Video Understanding
-**Keywords**: Video Diffusion, On-Device AI, Recurrent Distillation, Head Pruning, Step Distillation
+**Keywords**: Video Diffusion, On-Device AI, Recurrent Distillation, Head Pruning, Step Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/](https://en.papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/)  
 
 ## TL;DR
 MobileWan deploys a server-scale 5-billion parameter video diffusion transformer (Wan2.2-5B) directly onto a commercial mobile NPU by combining noise-biased learnable head pruning, recurrent linear-softmax hybrid distillation, few-step sampling distillation, and a long-receptive-field VAE decoder, synthesizing 5-second 480×832 videos at 16 FPS in 20 seconds end-to-end latency.

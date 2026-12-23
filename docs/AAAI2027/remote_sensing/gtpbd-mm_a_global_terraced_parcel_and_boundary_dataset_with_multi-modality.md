@@ -11,12 +11,17 @@ tags:
   - Boundary Delineation
 content_hash: a6e17c802cf8a4f0
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTPBD-MM: A Global Terraced Parcel and Boundary Dataset with Multi-Modality
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2604.12315](https://arxiv.org/abs/2604.12315)  
 **Area**: Remote Sensing  
 **Keywords**: agricultural remote sensing, terraced parcels, boundary delineation, digital elevation models, cross-modal fusion  
+**Web**: [https://en.papernotes.org/AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality/](https://en.papernotes.org/AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality/)  
 
 ## TL;DR
 

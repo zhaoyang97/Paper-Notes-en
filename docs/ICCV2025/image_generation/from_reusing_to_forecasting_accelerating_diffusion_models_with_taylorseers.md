@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 03519dcd07a8c404
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/from_reusing_to_forecasting_accelerating_diffusion_models_with_taylorseers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/from_reusing_to_forecasting_accelerating_diffusion_models_with_taylorseers/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Reusing to Forecasting: Accelerating Diffusion Models with TaylorSeers
 
 **Conference**: ICCV 2025
 **Code**: [https://github.com/Shenyi-Z/TaylorSeer](https://github.com/Shenyi-Z/TaylorSeer)  
 **Area**: Image Generation
-**Keywords**: Diffusion model acceleration, feature caching, Taylor expansion, training-free acceleration, DiT, FLUX, HunyuanVideo
+**Keywords**: Diffusion model acceleration, feature caching, Taylor expansion, training-free acceleration, DiT, FLUX, HunyuanVideo  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/from_reusing_to_forecasting_accelerating_diffusion_models_with_taylorseers/](https://en.papernotes.org/ICCV2025/image_generation/from_reusing_to_forecasting_accelerating_diffusion_models_with_taylorseers/)  
 
 ## TL;DR
 

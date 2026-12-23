@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d611be70f87c5d65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantum Doubly Stochastic Transformers
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2504.16275](https://arxiv.org/abs/2504.16275)  
 **Code**: None  
 **Area**: Quantum Computing / Transformer
-**Keywords**: Variational quantum circuits, doubly stochastic matrices, attention mechanism, ViT, Birkhoff polytope
+**Keywords**: Variational quantum circuits, doubly stochastic matrices, attention mechanism, ViT, Birkhoff polytope  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/](https://en.papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/)  
 
 ## TL;DR
 

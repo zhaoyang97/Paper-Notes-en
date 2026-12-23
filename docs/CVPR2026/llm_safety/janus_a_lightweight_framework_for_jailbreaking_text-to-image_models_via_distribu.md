@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2160da8e62e5725d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/) for clean math rendering, diagrams, and cross-venue search.
+
 # JANUS: A Lightweight Framework for Jailbreaking Text-to-Image Models via Distribution Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_JANUS_A_Lightweight_Framework_for_Jailbreaking_Text-to-Image_Models_via_Distribution_CVPR_2026_paper.html)  
 **Code**: https://github.com/dimshimmer/JANUS  
 **Area**: Safety  
-**Keywords**: Text-to-Image Models, Jailbreaking Attacks, Safety Filtering, Distribution Optimization, Black-box Policy Gradient
+**Keywords**: Text-to-Image Models, Jailbreaking Attacks, Safety Filtering, Distribution Optimization, Black-box Policy Gradient  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/](https://en.papernotes.org/CVPR2026/llm_safety/janus_a_lightweight_framework_for_jailbreaking_text-to-image_models_via_distribu/)  
 
 ## TL;DR
 JANUS reformulates jailbreaking attacks on Text-to-Image (T2I) models as a "low-dimensional distribution optimization" problem. By employing two semantically anchored Gaussian distributions for "wave interference" mixing and a lightweight policy gradient to learn optimal mixing coefficients under black-box rewards, it improves the ASR-8 on SD3.5 Large Turbo from 25.30% to 43.15% without a large model generator, exposing structural weaknesses in T2I safety pipelines.

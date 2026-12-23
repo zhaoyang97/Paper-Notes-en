@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f517e4991e350970
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Flows for 3D Molecule and Synthesis Pathway Co-design
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.08051](https://arxiv.org/abs/2504.08051)  
 **Code**: None  
 **Area**: Image Generation/Molecular Design  
-**Keywords**: Compositional Generative Flows, 3D Molecular Design, Synthesis Pathways, GFlowNet, Drug Design
+**Keywords**: Compositional Generative Flows, 3D Molecular Design, Synthesis Pathways, GFlowNet, Drug Design  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/](https://en.papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/)  
 
 ## TL;DR
 Proposes CGFlow (Compositional Generative Flows)—extending flow matching to the step-by-step generation of compositional objects. It interleaves discrete compositional structure sampling (synthesis pathways) and continuous state transport (3D conformations). Applied as 3DSynthFlow to synthesizable drug design, it achieves SOTA results in both binding affinity and synthesizability across 15 targets of LIT-PCBA for the first time.

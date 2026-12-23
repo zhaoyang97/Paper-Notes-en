@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ef7fab893ffbdb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/compositional_amortized_inference_for_large-scale_hierarchical_bayesian_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/compositional_amortized_inference_for_large-scale_hierarchical_bayesian_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional amortized inference for large-scale hierarchical Bayesian models
 
 **Conference**: ICLR2026  
 **arXiv**: [2505.14429](https://arxiv.org/abs/2505.14429)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: amortized Bayesian inference, hierarchical model, compositional score matching, diffusion model, scalability
+**Keywords**: amortized Bayesian inference, hierarchical model, compositional score matching, diffusion model, scalability  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/compositional_amortized_inference_for_large-scale_hierarchical_bayesian_models/](https://en.papernotes.org/ICLR2026/image_generation/compositional_amortized_inference_for_large-scale_hierarchical_bayesian_models/)  
 
 ## TL;DR
 Extends Compositional Score Matching (CSM) to hierarchical Bayesian models by introducing a new error-damping estimator and mini-batch strategy to solve numerical instability under massive data groups. This work achieves the first amortized inference for large-scale hierarchical models exceeding 750,000 parameters (250,000+ data groups) and validates its effectiveness in real-world fluorescence lifetime imaging (FLIM).

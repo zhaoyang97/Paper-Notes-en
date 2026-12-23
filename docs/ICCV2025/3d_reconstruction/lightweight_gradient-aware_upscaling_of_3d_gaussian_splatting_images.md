@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 279984c296b5e039
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/lightweight_gradient-aware_upscaling_of_3d_gaussian_splatting_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/lightweight_gradient-aware_upscaling_of_3d_gaussian_splatting_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lightweight Gradient-Aware Upscaling of 3D Gaussian Splatting Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14171](https://arxiv.org/abs/2503.14171)  
 **Code**: Not released  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, image upscaling, analytic gradients, spline interpolation, lightweight rendering
+**Keywords**: 3D Gaussian Splatting, image upscaling, analytic gradients, spline interpolation, lightweight rendering  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/lightweight_gradient-aware_upscaling_of_3d_gaussian_splatting_images/](https://en.papernotes.org/ICCV2025/3d_reconstruction/lightweight_gradient-aware_upscaling_of_3d_gaussian_splatting_images/)  
 
 ## TL;DR
 

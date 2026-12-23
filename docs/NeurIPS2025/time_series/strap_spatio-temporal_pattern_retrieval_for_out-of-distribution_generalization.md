@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04293817ee6ac3c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # StRap: Spatio-Temporal Pattern Retrieval for Out-of-Distribution Generalization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19547](https://arxiv.org/abs/2505.19547)  
 **Code**: None  
 **Area**: Spatio-Temporal Forecasting / Graph Neural Networks
-**Keywords**: Spatio-Temporal Graph Neural Networks, OOD Generalization, Retrieval-Augmented Learning, Continual Learning, Pattern Memory Bank
+**Keywords**: Spatio-Temporal Graph Neural Networks, OOD Generalization, Retrieval-Augmented Learning, Continual Learning, Pattern Memory Bank  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/](https://en.papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/)  
 
 ## TL;DR
 

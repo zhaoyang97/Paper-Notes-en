@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd4a21ebd379680b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models Meet Extreme Multi-label Classification: Scaling and Multi-modal Framework
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13189](https://arxiv.org/abs/2511.13189)  
 **Code**: [https://github.com/DiegoOrtego/vixml](https://github.com/DiegoOrtego/vixml)  
 **Area**: Image Restoration
-**Keywords**: Extreme Multi-label Classification, Large Language Models, Visual Metadata, Siamese Learning, Dual-Decoder
+**Keywords**: Extreme Multi-label Classification, Large Language Models, Visual Metadata, Siamese Learning, Dual-Decoder  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-/](https://en.papernotes.org/AAAI2026/multimodal_vlm/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-/)  
 
 ## TL;DR
 

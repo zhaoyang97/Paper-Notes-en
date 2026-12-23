@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfb18e28ab8163c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robot-Gated Interactive Imitation Learning with Adaptive Intervention Mechanism
 
 **Conference**: ICML2025  
 **arXiv**: [2506.09176](https://arxiv.org/abs/2506.09176)  
 **Code**: [metadriverse/AIM](https://github.com/metadriverse/AIM)  
 **Area**: Imitation Learning / Interactive Imitation Learning  
-**Keywords**: Interactive Imitation Learning, Robot-Gated Intervention, Proxy Q-function, Adaptive Mechanism, Human-in-the-Loop
+**Keywords**: Interactive Imitation Learning, Robot-Gated Intervention, Proxy Q-function, Adaptive Mechanism, Human-in-the-Loop  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/](https://en.papernotes.org/ICML2025/robotics/robot-gated_interactive_imitation_learning_with_adaptive_intervention_mechanism/)  
 
 ## TL;DR
 

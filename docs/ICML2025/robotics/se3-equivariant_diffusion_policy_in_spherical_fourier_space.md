@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1dd6c10317bfddca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # SE(3)-Equivariant Diffusion Policy in Spherical Fourier Space
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.01723](https://arxiv.org/abs/2507.01723)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: SE(3)-equivariant, diffusion policy, spherical Fourier, robot manipulation
+**Keywords**: SE(3)-equivariant, diffusion policy, spherical Fourier, robot manipulation  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/](https://en.papernotes.org/ICML2025/robotics/se3-equivariant_diffusion_policy_in_spherical_fourier_space/)  
 
 ## TL;DR
 This paper proposes constructing SE(3)-equivariant diffusion policies in spherical Fourier space, leveraging the equivariant properties of spherical harmonics to make the policy equivariant under rigid body transformations of the input scene, thereby achieving better spatial generalization in robot manipulation tasks.

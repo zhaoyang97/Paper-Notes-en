@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f93c715c14f1d2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/cos3d_collaborative_open-vocabulary_3d_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/cos3d_collaborative_open-vocabulary_3d_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # COS3D: Collaborative Open-Vocabulary 3D Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20238](https://arxiv.org/abs/2510.20238)  
 **Code**: [GitHub](https://github.com/Runsong123/COS3D)  
 **Area**: 3D Segmentation
-**Keywords**: Open-vocabulary 3D segmentation, 3D Gaussian, collaborative segmentation, instance-language mapping, prompt segmentation
+**Keywords**: Open-vocabulary 3D segmentation, 3D Gaussian, collaborative segmentation, instance-language mapping, prompt segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/cos3d_collaborative_open-vocabulary_3d_segmentation/](https://en.papernotes.org/NeurIPS2025/segmentation/cos3d_collaborative_open-vocabulary_3d_segmentation/)  
 
 ## TL;DR
 

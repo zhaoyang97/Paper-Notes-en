@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: c8eed71d80c68d39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2R-HDR: A Large-Scale Rendered Dataset for HDR Fusion
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: c8eed71d80c68d39
 - **Code**: [Project Page](https://openimaginglab.github.io/S2R-HDR)
 - **Area**: Computer Vision / Image Processing
 - **Keywords**: HDR Fusion, Synthetic Dataset, Domain Adaptation, Unreal Engine, Sim-to-Real
+- **Web**: [https://en.papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/](https://en.papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/)
 
 ## TL;DR
 

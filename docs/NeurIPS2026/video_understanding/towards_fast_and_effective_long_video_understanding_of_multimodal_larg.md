@@ -14,6 +14,9 @@ date: 2026-11-01
 content_hash: b847f314f4c657b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/towards_fast_and_effective_long_video_understanding_of_multimodal_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/towards_fast_and_effective_long_video_understanding_of_multimodal_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Fast and Effective Long Video Understanding of Multimodal Large Language Models via Adaptive Quasi-Gaussian Sampling
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: b847f314f4c657b2
 **Code**: [https://github.com/Zkayovo-xmu/AdaQ](https://github.com/Zkayovo-xmu/AdaQ)  
 **Area**: Video Understanding  
 **Keywords**: Multimodal Large Language Models, Long Video Understanding, Keyframe Selection, Quasi-Gaussian Distribution, 3-Sigma Rule  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/towards_fast_and_effective_long_video_understanding_of_multimodal_larg/](https://en.papernotes.org/NeurIPS2026/video_understanding/towards_fast_and_effective_long_video_understanding_of_multimodal_larg/)  
 
 ## TL;DR
 

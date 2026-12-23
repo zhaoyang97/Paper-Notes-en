@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84f7b309a9f4c5e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Activation Verbalization Methods Convey Privileged Information?
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.13316](https://arxiv.org/abs/2509.13316)  
 **Code**: https://github.com/millicentli/verb_faithfulness  
 **Area**: Interpretability / LLM Probing / Benchmark Critique  
-**Keywords**: Activation Verbalization, Patchscopes, LIT, Faithfulness, Privileged Knowledge
+**Keywords**: Activation Verbalization, Patchscopes, LIT, Faithfulness, Privileged Knowledge  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/](https://en.papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/)  
 
 ## TL;DR
 This paper systematically demonstrates that the performance of currently popular activation verbalization methods (Patchscopes / LIT / SelfIE), when used as LLM interpretability tools, can be entirely explained by the "verbalizer model's own knowledge" without requiring any internal activations from the target model. This implies that these tools appear effective on existing benchmarks due to flawed benchmark design, and they tend to fabricate "explanations" that the target does not actually possess when the verbalizer's knowledge exceeds that of the target.

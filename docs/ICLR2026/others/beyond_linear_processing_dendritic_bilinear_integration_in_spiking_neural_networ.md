@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4ff2647fbe74ad63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Linear Processing: Dendritic Bilinear Integration in Spiking Neural Networks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5MB5vakrhB](https://openreview.net/forum?id=5MB5vakrhB)  
 **Code**: https://github.com/majingyang0119/DLIF  
 **Area**: Spiking Neural Networks / Neuromorphic Computing / Neuron Models  
-**Keywords**: Spiking Neural Networks, Dendritic Nonlinearity, Bilinear Integration, LIF Model, Neuromorphic Computing
+**Keywords**: Spiking Neural Networks, Dendritic Nonlinearity, Bilinear Integration, LIF Model, Neuromorphic Computing  
+**Web**: [https://en.papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/](https://en.papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/)  
 
 ## TL;DR
 This paper introduces a biologically inspired "bilinear dendritic integration" term to the commonly used LIF neuron in Spiking Neural Networks (SNNs). In addition to the linear summation of synaptic inputs, it incorporates an interaction term $s^T K s$ between pairs of inputs, enabling a single neuron to perform non-linear computations like XOR. Theoretically, it is proven to exploit and propagate input correlation structures across layers. Experimentally, it consistently outperforms LIF and various enhanced neurons across ResNet, VGG, and Transformer architectures on both static and neuromorphic datasets, improving average accuracy from 83.95% to 85.18% with only an approximate 3% increase in energy consumption.

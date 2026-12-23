@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: a1b2c3d4e5f67890
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # SETA: Scaling Environments for Terminal Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: a1b2c3d4e5f67890
 **OpenReview**: [https://openreview.net/forum?id=9UIuxqt9cc](https://openreview.net/forum?id=9UIuxqt9cc)  
 **Code**: [https://github.com/camel-ai/seta](https://github.com/camel-ai/seta)  
 **Area**: LLM Agent  
-**Keywords**: terminal agent, reinforcement learning, environment synthesis, adaptive evolution, automated verification
+**Keywords**: terminal agent, reinforcement learning, environment synthesis, adaptive evolution, automated verification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/seta_scaling_environments_for_terminal_agents/)  
 
 ## TL;DR
 Addressing the critical lack of scalable training environments and reliable verification signals for terminal agents, SETA introduces a scalable framework combining grounded multi-source synthesis (SETA-Synth) with adaptive difficulty and context evolution (SETA-Evol), creating SETA-Env with over 4,500 executable containerized RL environments and achieving state-of-the-art results on Terminal-Bench 2.0 for both 8B and large-scale backbones.

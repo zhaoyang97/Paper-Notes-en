@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0f6acdc000d40a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_understanding/fine-grained_captioning_of_long_videos_through_scene_graph_consolidation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_understanding/fine-grained_captioning_of_long_videos_through_scene_graph_consolidation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Captioning of Long Videos through Scene Graph Consolidation
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.16427](https://arxiv.org/abs/2502.16427)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Long Video Captioning, Scene Graphs, Graph Consolidation, Zero-Shot Video Captioning, Graph-to-Text Generation
+**Keywords**: Long Video Captioning, Scene Graphs, Graph Consolidation, Zero-Shot Video Captioning, Graph-to-Text Generation  
+**Web**: [https://en.papernotes.org/ICML2025/video_understanding/fine-grained_captioning_of_long_videos_through_scene_graph_consolidation/](https://en.papernotes.org/ICML2025/video_understanding/fine-grained_captioning_of_long_videos_through_scene_graph_consolidation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94d3935afb7232ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MZi9SYPVz5](https://openreview.net/forum?id=MZi9SYPVz5)  
 **Code**: https://github.com/bingjunluo/ST-GridPool  
 **Area**: Multimodal VLM / Video Understanding / VLM Efficiency  
-**Keywords**: Video Large Language Models, visual token compression, training-free, spatio-temporal pooling, token norm
+**Keywords**: Video Large Language Models, visual token compression, training-free, spatio-temporal pooling, token norm  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/](https://en.papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/)  
 
 ## TL;DR
 Addressing the issue where Video Large Language Models (Video LLMs) lose spatio-temporal information when compressing thousands of visual tokens into a limited context, this paper proposes ST-GridPool, a training-free method. It utilizes "Pyramidal Temporal Gridding" to aggregate frame tokens across different time scales, injecting multi-granularity motion information, and "Norm-based Spatial Pooling" to weighted-preserve high-information regions based on L2 norms. It achieves consistent performance gains as a plug-and-play solution on LLaVA-Video / LLaVA-OneVision without retraining.

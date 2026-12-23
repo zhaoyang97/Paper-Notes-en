@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf5b05147e5a10de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/investigating_the_robustness_of_retrieval-augmented_generation_at_the_query_leve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/investigating_the_robustness_of_retrieval-augmented_generation_at_the_query_leve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating the Robustness of Retrieval-Augmented Generation at the Query Level
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: bf5b05147e5a10de
 **Code**: Coming soon  
 **Area**: Information Retrieval / RAG Robustness  
 **Keywords**: RAG, Query Perturbation, Robustness Evaluation Framework, Dense/Sparse Retrievers, Modular Decoupling Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/investigating_the_robustness_of_retrieval-augmented_generation_at_the_query_leve/](https://en.papernotes.org/ACL2025/information_retrieval/investigating_the_robustness_of_retrieval-augmented_generation_at_the_query_leve/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ac01ed695f0ca90e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDEN: Enhanced Diffusion for High-quality Large-motion Video Frame Interpolation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15831](https://arxiv.org/abs/2503.15831)  
 **Code**: [https://github.com/bbldCVer/EDEN](https://github.com/bbldCVer/EDEN)  
 **Area**: Image/Video Generation  
-**Keywords**: Video Frame Interpolation, Diffusion Model, DiT, Transformer tokenizer, Large Motion, Temporal Attention
+**Keywords**: Video Frame Interpolation, Diffusion Model, DiT, Transformer tokenizer, Large Motion, Temporal Attention  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/](https://en.papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d3ae560a8d9ff88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theory of Multi-Agent Generative Flow Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20408](https://arxiv.org/abs/2509.20408)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: GFlowNet, multi-agent, flow matching, CTDE, cooperative decision-making
+**Keywords**: GFlowNet, multi-agent, flow matching, CTDE, cooperative decision-making  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/)  
 
 ## TL;DR
 This paper proposes a theoretical framework for Multi-Agent Generative Flow Networks (MA-GFlowNets) and establishes a "local-global principle" — the joint flow function can be decomposed into a product of individual agents' local flows. Four algorithms are designed (CFN/IFN/JFN/CJFN), among which JFN and CJFN realize Centralized Training with Decentralized Execution (CTDE). The proposed methods outperform RL and MCMC baselines on Hyper-Grid and StarCraft environments.

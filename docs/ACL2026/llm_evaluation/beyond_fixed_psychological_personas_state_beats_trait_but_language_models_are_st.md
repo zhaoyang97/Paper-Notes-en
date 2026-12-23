@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a54774559336d56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Fixed Psychological Personas: State Beats Trait, but Language Models are State-Blind
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.15395](https://arxiv.org/abs/2601.15395)  
 **Code**: <https://huggingface.co/datasets/tonyeh/chameleon-dataset> (Dataset)  
 **Area**: LLM Alignment / Role-playing / RLHF / Psychology  
-**Keywords**: Latent State-Trait, persona, reward model, RLHF, state-blind
+**Keywords**: Latent State-Trait, persona, reward model, RLHF, state-blind  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/)  
 
 ## TL;DR
 The authors construct the Chameleon psychological profile dataset covering 1,667 users across multiple subreddit contexts. Using ICC decomposition, they demonstrate that 72-74% of psychological variation stems from "state (context)" rather than "trait (personality)." They further reveal that LLMs are nearly blind to these states, while reward models react to states in contradictory directions—consequently, RLHF blindly inherits these state-based biases from the reward models.

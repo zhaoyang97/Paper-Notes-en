@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 86318b555b853f68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-Grounded Sparse Autoencoders for Vision-Language-Action Policies
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.17204](https://arxiv.org/abs/2605.17204)  
 **Code**: [https://github.com/xc-j/Event-SAE](https://github.com/xc-j/Event-SAE)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action policies, mechanistic interpretability, sparse autoencoders, event grounding, closed-loop causal intervention
+**Keywords**: Vision-Language-Action policies, mechanistic interpretability, sparse autoencoders, event grounding, closed-loop causal intervention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/](https://en.papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/)  
 
 ## TL;DR
 Addressing the fundamental barrier that vision-language-action (VLA) policy actions cannot be interpreted via text vocabulary projections, this paper introduces an event-grounded sparse autoencoder (SAE) pipeline that anchors feature discovery in kinematic keyframe clusters and validates feature causality via closed-loop residual-preserving latent edits.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c59c5f241e3b800d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGSoft: Learning Fused Semantic-Geometric Features for 3D Shape Correspondence via Template-Guided Soft Signals
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yoon_SGSoft_Learning_Fused_Semantic_Geometric_Features_for_3D_Shape_Correspondence_via_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Dense Correspondence, Geodesic, Multimodal Descriptors, Template Supervision, Symmetry Disambiguation
+**Keywords**: 3D Dense Correspondence, Geodesic, Multimodal Descriptors, Template Supervision, Symmetry Disambiguation  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/](https://en.papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/)  
 
 ## TL;DR
 SGSoft reformulates the task of "finding dense point correspondences between deforming 3D shapes" as "aligning geodesic probability fields on a canonical template." It utilizes this topologically invariant soft supervision signal to train per-vertex descriptors that fuse geometric, semantic, and spatial cues. During inference, a single forward pass followed by nearest neighbor retrieval yields correspondences without requiring pre-alignment, pair-wise optimization, or post-refinement, reducing the per-pair latency to 1.7 seconds while maintaining high accuracy.

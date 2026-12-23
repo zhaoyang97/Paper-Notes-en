@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bf89e198924f809
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/beyond_cls_token_query-driven_token-level_forgery_purification_for_generalizable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/beyond_cls_token_query-driven_token-level_forgery_purification_for_generalizable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond [CLS] Token: Query-Driven Token-Level Forgery Purification for Generalizable Deepfake Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Beyond_CLS_Token_Query-Driven_Token_Level_Forgery_Purification_for_Generalizable_Deepfake_CVPR_2026_paper.html)  
 **Code**: https://banishedknight.github.io/CVPR_QTFP/ (Project Page)  
 **Area**: Safety  
-**Keywords**: Deepfake Detection, Visual Foundation Models, query token, contrastive learning, generalizability
+**Keywords**: Deepfake Detection, Visual Foundation Models, query token, contrastive learning, generalizability  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/beyond_cls_token_query-driven_token-level_forgery_purification_for_generalizable/](https://en.papernotes.org/CVPR2026/llm_safety/beyond_cls_token_query-driven_token-level_forgery_purification_for_generalizable/)  
 
 ## TL;DR
 Addressing the "Pre-trained Information Bias" (PIB) where the [CLS] token in ViT foundation models excessively focuses on global semantics and ignores local forgery traces during deepfake detection, this paper proposes the QTFP framework. By replacing [CLS] with a set of randomly initialized learnable query tokens to aggregate local evidence, combined with "Forgery Likelihood Weighted Contrastive Loss" and "Real-Graph Attention Alignment" regularizations, the average cross-dataset AUC is improved from 0.923 (Effort) to 0.947.

@@ -15,13 +15,17 @@ date: 2026-11-09
 content_hash: c6cad3a699e28907
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciLENS: RL-Driven Autonomous Agents for Scientific Localized Evidence Navigation and Synthesis
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.589/)  
 **Code**: [https://github.com/LQgdwind/SciLENS](https://github.com/LQgdwind/SciLENS)  
 **Area**: LLM Agent  
-**Keywords**: Scientific Literature Synthesis, Offline Autonomous Agent, Structural Data Visualization, Reverse-Decomposition Rubrics, Reinforcement Learning Alignment
+**Keywords**: Scientific Literature Synthesis, Offline Autonomous Agent, Structural Data Visualization, Reverse-Decomposition Rubrics, Reinforcement Learning Alignment  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/](https://en.papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/)  
 
 ## TL;DR
 SciLENS introduces a fully localized autonomous research agent operating on a dual-tier 12-million-record scholarly store, pioneering the use of structured data-driven visualization as an actionable tool to overcome context bottlenecks and aligning the policy via citation subgraph consensus synthesis and reverse-decomposition rubric reinforcement learning.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3974a45d00bcda10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3974a45d00bcda10
 **Code**: TBD  
 **Area**: Multimodal VLM / Spatial Intelligence Evaluation  
 **Keywords**: Multi-image Spatial Reasoning, MLLM Evaluation, VQA Benchmark, Spatial Intelligence, Error Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/](https://en.papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/)  
 
 ## TL;DR
 Six 3D vision researchers spent 300+ hours manually crafting 1,000 **multi-image spatial reasoning** multiple-choice questions from 120,000 real images to form MMSI-Bench. Among 37 mainstream MLLMs, the strongest open-source model scores only 30%, GPT-5 reaches 41.9%, while humans achieve 97%. It also provides an automated error diagnosis pipeline leveraging manual reasoning annotations.

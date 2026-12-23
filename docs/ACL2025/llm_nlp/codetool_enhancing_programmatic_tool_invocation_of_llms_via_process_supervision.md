@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48e096808ea2ce58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/codetool_enhancing_programmatic_tool_invocation_of_llms_via_process_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/codetool_enhancing_programmatic_tool_invocation_of_llms_via_process_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeTool: Enhancing Programmatic Tool Invocation of LLMs via Process Supervision
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.20840](https://arxiv.org/abs/2503.20840)  
 **Code**: [LimOkii/CodeTool](https://github.com/LimOkii/CodeTool)  
 **Area**: LLM/NLP  
-**Keywords**: Tool Invocation, Code Generation, Process Supervision, Process Reward Model, Step-by-step Reasoning
+**Keywords**: Tool Invocation, Code Generation, Process Supervision, Process Reward Model, Step-by-step Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/codetool_enhancing_programmatic_tool_invocation_of_llms_via_process_supervision/](https://en.papernotes.org/ACL2025/llm_nlp/codetool_enhancing_programmatic_tool_invocation_of_llms_via_process_supervision/)  
 
 ## TL;DR
 

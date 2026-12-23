@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 927df30328f0947c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # WUSH: Near-Optimal Adaptive Transforms for LLM Quantization
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 927df30328f0947c
 **Code**: https://github.com/IST-DASLab/WUSH  
 **Area**: Model Compression / LLM Quantization  
 **Keywords**: W4A4 Quantization, Adaptive Transforms, Hadamard, MXFP4, GPTQ  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/](https://en.papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/)  
 
 ## TL;DR
 WUSH derives closed-form, data-adaptive blockwise linear transforms for LLM weight-activation low-bit quantization. It combines the uniform diffusion capability of Hadamard with second-order statistics of weights and activations, significantly improving accuracy for W4A4 (especially MXFP4) scenarios with almost no sacrifice to FP4 kernel throughput.

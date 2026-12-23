@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edd60fed2baf8082
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/vill-e_video_llm_embeddings_for_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/vill-e_video_llm_embeddings_for_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViLL-E: Video LLM Embeddings for Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12148](https://arxiv.org/abs/2604.12148)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video Retrieval, Video LLM, Embedding Generation, Contrastive Learning, Temporal Grounding
+**Keywords**: Video Retrieval, Video LLM, Embedding Generation, Contrastive Learning, Temporal Grounding  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/vill-e_video_llm_embeddings_for_retrieval/](https://en.papernotes.org/ACL2026/multimodal_vlm/vill-e_video_llm_embeddings_for_retrieval/)  
 
 ## TL;DR
 Proposes ViLL-E, the first unified Video LLM architecture supporting both text generation and embedding generation. Through a three-stage generation-contrastive joint training and an adaptive KV-Former embedding head, it approaches expert models in video retrieval and temporal grounding while maintaining competitiveness in VideoQA.

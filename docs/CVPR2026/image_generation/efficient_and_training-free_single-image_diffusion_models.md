@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f64fd9447a1309f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient and Training-Free Single-Image Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.04299](https://arxiv.org/abs/2606.04299)  
 **Code**: https://haojunqiu.github.io/efficient-SID/ (Available)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Single-image generation, training-free diffusion, closed-form denoiser, patch prior, coarse-to-fine
+**Keywords**: Single-image generation, training-free diffusion, closed-form denoiser, patch prior, coarse-to-fine  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/)  
 
 ## TL;DR
 By treating "all patches within a single image" as a finite dataset, it is demonstrated that the denoising score on this dataset has an analytical closed-form solution (a weighted denoiser similar to non-local-means). This transforms single-image diffusion models into a completely **training-free** process—matching or exceeding the quality and diversity of SinDDM/SinFusion which require hours of training, while enabling the generation of megapixel images in seconds and gigapixel images in minutes.

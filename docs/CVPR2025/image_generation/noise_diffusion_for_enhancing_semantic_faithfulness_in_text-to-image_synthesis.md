@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee117b67dbf1fd66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/noise_diffusion_for_enhancing_semantic_faithfulness_in_text-to-image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/noise_diffusion_for_enhancing_semantic_faithfulness_in_text-to-image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise Diffusion for Enhancing Semantic Faithfulness in Text-to-Image Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16503](https://arxiv.org/abs/2411.16503)  
 **Code**: [https://github.com/Bomingmiao/NoiseDiffusion](https://github.com/Bomingmiao/NoiseDiffusion)  
 **Area**: Image Generation  
-**Keywords**: Noise optimization, semantic faithfulness, VLM supervision, distribution preservation, plug-and-play
+**Keywords**: Noise optimization, semantic faithfulness, VLM supervision, distribution preservation, plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/noise_diffusion_for_enhancing_semantic_faithfulness_in_text-to-image_synthesis/](https://en.papernotes.org/CVPR2025/image_generation/noise_diffusion_for_enhancing_semantic_faithfulness_in_text-to-image_synthesis/)  
 
 ## TL;DR
 

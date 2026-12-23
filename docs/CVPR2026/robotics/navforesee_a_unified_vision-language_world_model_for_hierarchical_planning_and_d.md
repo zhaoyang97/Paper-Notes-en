@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3fa6f6edd9ed0c22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3fa6f6edd9ed0c22
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied Navigation / Vision-Language Navigation  
 **Keywords**: Vision-Language Navigation, World Models, Hierarchical Planning, VLM, Dual-Horizon Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/](https://en.papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/)  
 
 ## TL;DR
 NavForesee unifies "high-level language planning" and "world model future prediction" into a single Qwen2.5-VL-3B. It decomposes long instructions into milestone subgoals and tracks progress, while predicting short-term ($k$ steps) and long-term (until the next milestone) depth/semantic features in the latent space. A lightweight MLP then translates these "imagined futures" into continuous waypoint actions, achieving 66.2% SR / 78.4% OSR on R2R-CE, approaching SOTA using only publicly available data.

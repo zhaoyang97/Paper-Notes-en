@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 45c3d4b0607477e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/video_generation/how_far_is_video_generation_from_world_model_a_physical_law_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/video_generation/how_far_is_video_generation_from_world_model_a_physical_law_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far is Video Generation from World Model: A Physical Law Perspective
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.02385](https://arxiv.org/abs/2411.02385)  
 **Code**: None (Project page: [phyworld.github.io](https://phyworld.github.io))  
 **Area**: Video Generation  
-**Keywords**: Video Generation, World Model, Physical Law, Generalization Ability, Diffusion Models
+**Keywords**: Video Generation, World Model, Physical Law, Generalization Ability, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICML2025/video_generation/how_far_is_video_generation_from_world_model_a_physical_law_perspective/](https://en.papernotes.org/ICML2025/video_generation/how_far_is_video_generation_from_world_model_a_physical_law_perspective/)  
 
 ## TL;DR
 

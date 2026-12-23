@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e25f80c88d4e92b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/pgr-net_prior-guided_roi_reasoning_network_for_brain_tumor_mri_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/pgr-net_prior-guided_roi_reasoning_network_for_brain_tumor_mri_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PGR-Net: Prior-Guided ROI Reasoning Network for Brain Tumor MRI Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21626](https://arxiv.org/abs/2603.21626)  
 **Code**: [https://github.com/CNU-MedAI-Lab/PGR-Net](https://github.com/CNU-MedAI-Lab/PGR-Net)  
 **Area**: Medical Image Segmentation  
-**Keywords**: Brain Tumor Segmentation, ROI Priors, Spatial Guidance, RetNet, MRI
+**Keywords**: Brain Tumor Segmentation, ROI Priors, Spatial Guidance, RetNet, MRI  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/pgr-net_prior-guided_roi_reasoning_network_for_brain_tumor_mri_segmentation/](https://en.papernotes.org/CVPR2026/medical_imaging/pgr-net_prior-guided_roi_reasoning_network_for_brain_tumor_mri_segmentation/)  
 
 ## TL;DR
 

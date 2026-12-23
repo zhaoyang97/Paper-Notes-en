@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 804f42c7e90508d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAMamba: Efficient All-Around Vision State Space Model for Image Restoration
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22246](https://arxiv.org/abs/2506.22246)  
 **Code**: [https://github.com/daidaijr/EAMamba](https://github.com/daidaijr/EAMamba)  
 **Area**: Image Restoration
-**Keywords**: Vision Mamba, state space model, image restoration, multi-head selective scan, all-around scanning
+**Keywords**: Vision Mamba, state space model, image restoration, multi-head selective scan, all-around scanning  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/](https://en.papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/)  
 
 ## TL;DR
 This paper proposes EAMamba, a framework that introduces a Multi-Head Selective Scan Module (MHSSM) and an all-around scanning strategy to achieve multi-directional scanning without increasing computational complexity or parameter count. EAMamba addresses the computational overhead and local pixel forgetting issues of Vision Mamba in image restoration, achieving 31–89% FLOPs reduction while maintaining competitive performance across super-resolution, denoising, deblurring, and dehazing tasks.

@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 18763aacbd9cadb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Core: Robust Factual Precision with Informative Sub-Claim Identification
 
 **Conference**: ACL 2025  
 **Area**: LLM Safety  
-**Keywords**: Factual precision evaluation, sub-claim decomposition, robust evaluation, informativeness filtering, factual verification
+**Keywords**: Factual precision evaluation, sub-claim decomposition, robust evaluation, informativeness filtering, factual verification  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/](https://en.papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/)  
 
 ## TL;DR
 This paper proposes the Core framework, which achieves robust factual precision evaluation by identifying and filtering informative sub-claims, addressing the issue of inaccurate evaluation in existing methods caused by the dilution effect of uninformative claims.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5bbc0bcd932565a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/symbolic_planning_and_multi-agent_path_finding_in_extremely_dense_environments_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/symbolic_planning_and_multi-agent_path_finding_in_extremely_dense_environments_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symbolic Planning and Multi-Agent Path Finding in Extremely Dense Environments with Unassigned Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2509.01022](https://arxiv.org/abs/2509.01022)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Block Rearrangement, MAPF, Symbolic Planning, PDDL, LaCAM, Dense Environments, Warehouse Robotics
+**Keywords**: Block Rearrangement, MAPF, Symbolic Planning, PDDL, LaCAM, Dense Environments, Warehouse Robotics  
+**Web**: [https://en.papernotes.org/AAAI2026/others/symbolic_planning_and_multi-agent_path_finding_in_extremely_dense_environments_w/](https://en.papernotes.org/AAAI2026/others/symbolic_planning_and_multi-agent_path_finding_in_extremely_dense_environments_w/)  
 
 ## TL;DR
 

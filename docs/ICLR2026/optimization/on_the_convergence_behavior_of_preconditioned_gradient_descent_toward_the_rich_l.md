@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c70aee112ec85df4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Convergence Behavior of Preconditioned Gradient Descent Toward the Rich Learning Regime
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CXlsqTAf1E](https://openreview.net/forum?id=CXlsqTAf1E)  
 **Code**: To be open-sourced (Authors promise release at https://github.com/sandialabs)  
 **Area**: Optimization / Learning Theory  
-**Keywords**: Preconditioned Gradient Descent, Spectral Bias, Grokking, Neural Tangent Kernel, Gauss-Newton
+**Keywords**: Preconditioned Gradient Descent, Spectral Bias, Grokking, Neural Tangent Kernel, Gauss-Newton  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/](https://en.papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/)  
 
 ## TL;DR
 Starting from the eigenvalue dynamics of the Neural Tangent Kernel (NTK), this paper demonstrates theoretically and experimentally that preconditioned gradient descent (PGD), such as Gauss-Newton/Levenberg-Marquardt, can flatten the "disparity in convergence rates across frequency modes" caused by spectral bias into uniform convergence. This significantly compresses the delayed generalization window of grokking. However, PGD tends to remain trapped in the lazy NTK subspace, leading to weaker final generalization; it is necessary to switch back to first-order methods (e.g., Adam) after the lazy phase is exhausted to restore generalization.

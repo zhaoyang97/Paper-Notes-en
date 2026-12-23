@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21c8ddccc73bcbcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning with Preserving for Continual Multitask Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11676](https://arxiv.org/abs/2511.11676)  
 **Code**: [LwP](https://github.com/AICPS-Lab/lwp)  
 **Area**: Continual Learning / Multitask Learning
-**Keywords**: Continual Multitask Learning, Representation Space Preservation, Distance-Preserving Loss, Catastrophic Forgetting, Replay-Free
+**Keywords**: Continual Multitask Learning, Representation Space Preservation, Distance-Preserving Loss, Catastrophic Forgetting, Replay-Free  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/](https://en.papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/)  
 
 ## TL;DR
 

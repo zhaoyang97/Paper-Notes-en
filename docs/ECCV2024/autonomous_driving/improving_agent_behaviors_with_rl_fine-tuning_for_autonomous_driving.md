@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2eec01769f95f52c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Agent Behaviors with RL Fine-tuning for Autonomous Driving
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.18343](https://arxiv.org/abs/2409.18343)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: reinforcement learning fine-tuning, agent behavior modeling, autonomous driving simulation, distribution shift, Waymo
+**Keywords**: reinforcement learning fine-tuning, agent behavior modeling, autonomous driving simulation, distribution shift, Waymo  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/](https://en.papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)  
 
 ## TL;DR
 

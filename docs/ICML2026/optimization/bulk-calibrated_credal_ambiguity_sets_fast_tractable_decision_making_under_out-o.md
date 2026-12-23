@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdd8cfcfba4946bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bulk-Calibrated Credal Ambiguity Sets: Fast, Tractable Decision Making under Out-of-Sample Contamination
 
 **Conference**: ICML2026  
 **arXiv**: [2601.21324](https://arxiv.org/abs/2601.21324)  
 **Code**: https://github.com/MengqiChenMC/credal-ambiguity-sets-code-repo  
 **Area**: Distributionally Robust Optimization / Imprecise Probabilities / Robust Statistics  
-**Keywords**: Distributionally Robust Optimization, Huber Contamination, Imprecise Probabilities, credal set, Decision Robustness
+**Keywords**: Distributionally Robust Optimization, Huber Contamination, Imprecise Probabilities, credal set, Decision Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/](https://en.papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/)  
 
 ## TL;DR
 To address the long-standing issue where placing a "Huber (linear-vacuous) contamination set" in an unbounded space causes the worst-case risk to become $+\infty$ and the DRO objective to fail, this paper proposes **bulk-calibrated credal ambiguity sets**. By learning a high-probability "bulk set" $\Xi_0$ from data, restricting the contamination budget solely within $\Xi_0$, and using moment conditions to separately control the tail, the authors derive a **closed-form $\text{mean}+\sup$** robust objective. This objective is fast, finite, and can be solved via common LP/SOCP for standard losses.

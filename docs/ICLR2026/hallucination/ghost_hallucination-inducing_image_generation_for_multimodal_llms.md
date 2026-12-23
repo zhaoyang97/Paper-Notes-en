@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 386217ccbbf549f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 386217ccbbf549f2
 **Code**: [https://github.com/sudoparsa/GHOST](https://github.com/sudoparsa/GHOST)  
 **Area**: Multimodal Large Language Models / Object Hallucination / Adversarial Robustness  
 **Keywords**: object hallucination, MLLM, stress-test, CLIP embedding optimization, diffusion, transferability  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/](https://en.papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/)  
 
 ## TL;DR
 GHOST moves away from evaluating object hallucinations in Multimodal LLMs (MLLMs) using fixed static benchmarks. Instead, it **actively generates** a set of images that appear natural and object-free to humans but trick models into believing a target object is present. This approach increases the hallucination success rate from approximately 1% in existing methods to over 28% and reveals that these images are highly transferable across different models.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a63aefde6f87c23e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs Process Lists With General Filter Heads
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a63aefde6f87c23e
 **Code**: [filter.baulab.info](https://filter.baulab.info)  
 **Area**: Mechanistic Interpretability / Attention Mechanism Analysis  
 **Keywords**: filter heads, causal mediation, activation patching, list processing, functional programming, predicate representation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/](https://en.papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/)  
 
 ## TL;DR
 This paper discovers that when LLMs perform tasks like "selecting items from a list that satisfy a condition," a small set of mid-layer attention heads (filter heads) encode the "filtering predicate" as a compact, portable geometric direction in the query space, replicating the abstract computational primitive of the `filter` operation in functional programming.

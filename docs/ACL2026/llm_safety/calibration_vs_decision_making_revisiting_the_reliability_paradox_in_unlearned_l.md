@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75ebca9305b0a686
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2605.20915](https://arxiv.org/abs/2605.20915)  
 **Code**: https://github.com/Exploration-Lab/Unlearning-Reliability-Paradox  
 **Area**: LLM Security / Machine Unlearning / Reliability Evaluation  
-**Keywords**: machine unlearning, calibration, reliability paradox, shortcut learning, Integrated Gradients
+**Keywords**: machine unlearning, calibration, reliability paradox, shortcut learning, Integrated Gradients  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/](https://en.papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/)  
 
 ## TL;DR
 This paper demonstrates that after machine unlearning, LLMs may rely more on dataset shortcut tokens for decision-making even while maintaining low calibration error. Consequently, using ECE, MCE, or Brier score alone is insufficient to determine if an unlearned model is reliable.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e27efaa77df54d75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents
 
 **Conference**: ICLR2026  
 **arXiv**: [2601.21872](https://arxiv.org/abs/2601.21872)  
 **Code**: [WebArbiter Project Page](https://webarbiter.github.io/)  
 **Area**: LLM Agent  
-**Keywords**: Web Agent, Process Reward Model, Reasoning-First, Principle-Guided, Reinforcement Learning, Reasoning Distillation
+**Keywords**: Web Agent, Process Reward Model, Reasoning-First, Principle-Guided, Reinforcement Learning, Reasoning Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/](https://en.papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/)  
 
 ## TL;DR
 WebArbiter proposes a reasoning-first, principle-guided process reward model (WebPRM) that formalizes reward modeling as a text generation task. Through a two-stage training process involving reasoning distillation and reinforcement learning, the 7B model outperforms GPT-5 by 9.1 percentage points on WebPRMBench.

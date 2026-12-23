@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fdf1f7c448ef993
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TOFA: Training-Free One-Shot Federated Adaptation for Vision-Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16423](https://arxiv.org/abs/2511.16423)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM
-**Keywords**: Federated Learning, CLIP Adaptation, One-Shot FL, Hierarchical Bayes, Training-Free
+**Keywords**: Federated Learning, CLIP Adaptation, One-Shot FL, Hierarchical Bayes, Training-Free  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/](https://en.papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/)  
 
 ## TL;DR
 TOFA is a federated learning framework that adapts CLIP via hierarchical Bayesian inference of personalized visual prototype distributions, globally aligned LLM-based text augmentation, and adaptive modality fusion — achieving training-free, single-round communication adaptation that outperforms one-shot baselines and even some multi-round training methods across 9 datasets.

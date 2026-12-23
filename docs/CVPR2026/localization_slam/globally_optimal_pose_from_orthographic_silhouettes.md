@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a0de87586c83d5b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Globally Optimal Pose from Orthographic Silhouettes
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a0de87586c83d5b8
 **Code**: https://agnivsen.github.io/pose-from-silhouette/  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Pose Estimation, Silhouette, Global Optimality, Orthographic Projection, Shape Signature  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/](https://en.papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/)  
 
 ## TL;DR
 Given a known 3D template and its unoccluded silhouette in an image, this work models "Pose-from-Silhouette (PfS)" as minimizing the Hausdorff distance between two silhouettes on $\mathbb{SO}(3)$. By leveraging the overlooked property that "silhouette area changes continuously with rotation," the search space is heavily branched. This resulting method is the **first globally optimal PfS solver for arbitrary shapes (regardless of convexity or genus) without requiring point correspondences**, achieving an orientation error ~86%–90% lower than the closest baseline on synthetic and real data.

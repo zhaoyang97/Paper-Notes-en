@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16c1453248be321b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/watermod_modular_token-rank_partitioning_for_probability-balanced_llm_watermarki/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/watermod_modular_token-rank_partitioning_for_probability-balanced_llm_watermarki/) for clean math rendering, diagrams, and cross-venue search.
+
 # WaterMod: Modular Token-Rank Partitioning for Probability-Balanced LLM Watermarking
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.07863](https://arxiv.org/abs/2511.07863)  
 **Code**: [github](https://github.com/Shinwoo-Park/WaterMod)  
 **Area**: AI Safety
-**Keywords**: LLM watermarking, text watermarking, modular arithmetic, zero-bit/multi-bit watermarking, probability balancing
+**Keywords**: LLM watermarking, text watermarking, modular arithmetic, zero-bit/multi-bit watermarking, probability balancing  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/watermod_modular_token-rank_partitioning_for_probability-balanced_llm_watermarki/](https://en.papernotes.org/AAAI2026/llm_safety/watermod_modular_token-rank_partitioning_for_probability-balanced_llm_watermarki/)  
 
 ## TL;DR
 

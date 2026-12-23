@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9f8a516a174493eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Human Trajectory Prediction via Latent Corridors
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 9f8a516a174493eb
 **Code**: [https://neerja.me/atp_latent_corridors/](https://neerja.me/atp_latent_corridors/) (Project Page)  
 **Area**: Autonomous Driving  
 **Keywords**: Pedestrian trajectory prediction, adaptive prediction, test-time training, visual prompt tuning, low-rank representation  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/](https://en.papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)  
 
 ## TL;DR
 This paper introduces prompt tuning to pedestrian trajectory prediction. By adding learnable low-rank visual prompts (termed latent corridors) to the input of a pre-trained trajectory predictor, it achieves highly parameter-efficient adaptation to scene-specific behavioral patterns with less than 0.1% extra parameters, improving ADE by up to 23.9% and 26.8% on synthetic and real-world data, respectively.

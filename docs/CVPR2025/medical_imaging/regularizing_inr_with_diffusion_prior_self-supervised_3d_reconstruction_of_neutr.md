@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eab0b38452d73c4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regularizing INR with Diffusion Prior for Self-Supervised 3D Reconstruction of Neutron CT Data
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10947](https://arxiv.org/abs/2603.10947)  
 **Code**: To be released  
 **Area**: Medical Imaging  
-**Keywords**: Implicit Neural Representation, Diffusion Prior, Neutron CT, Sparse-view Reconstruction, Self-supervised 3D Reconstruction
+**Keywords**: Implicit Neural Representation, Diffusion Prior, Neutron CT, Sparse-view Reconstruction, Self-supervised 3D Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/](https://en.papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/)  
 
 ## TL;DR
 This paper proposes DINR (Diffusive INR), which combines implicit neural representation (INR/SIREN) with a pretrained diffusion model prior. By regularizing the INR reconstruction with the diffusion denoising output using a proximal loss at each DDIM timestep, DINR outperforms FBP, pure INR, DD3IP, and classical MBIR (qGGMRF) methods on sparse-view neutron CT (down to 4-5 views).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a330dbb56b92de4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference Time Optimization with Confidence Dynamics
 
 **Conference**: ICML2026  
 **arXiv**: [2605.25244](https://arxiv.org/abs/2605.25244)  
 **Code**: https://github.com/Accenture/CDG.git  
 **Area**: LLM Inference  
-**Keywords**: Confidence Dynamics, Best-of-N, Voting Aggregation, GRPO, Inference-time Scaling
+**Keywords**: Confidence Dynamics, Best-of-N, Voting Aggregation, GRPO, Inference-time Scaling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics/](https://en.papernotes.org/ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics/)  
 
 ## TL;DR
 The authors observe that during LLM multi-sample inference, the confidence of correct trajectories systematically increases along the reasoning chain, while incorrect trajectories decay or decrease. Based on this, they propose CDG (Confidence Dynamic Gain) voting—using "tail confidence − head confidence" as an additional discriminative signal embedded in Best-of-N weighted voting. Across four open-source reasoning models and four mathematical olympiad benchmarks, CDG achieves an average improvement of 5.4% over majority voting and 1.7–4.8% over DeepConf.

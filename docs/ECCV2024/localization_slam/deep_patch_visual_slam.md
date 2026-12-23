@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8385d1f6e5c19ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Patch Visual SLAM
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.01654](https://arxiv.org/abs/2408.01654)  
 **Code**: [https://github.com/princeton-vl/DPVO](https://github.com/princeton-vl/DPVO)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual SLAM, Loop Closure Detection, Sparse Optical Flow, Deep Networks, Monocular Vision
+**Keywords**: Visual SLAM, Loop Closure Detection, Sparse Optical Flow, Deep Networks, Monocular Vision  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/](https://en.papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/)  
 
 ## TL;DR
 

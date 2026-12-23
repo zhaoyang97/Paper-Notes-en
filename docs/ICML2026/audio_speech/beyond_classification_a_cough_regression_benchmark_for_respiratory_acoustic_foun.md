@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eaeee03f9255f56c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Classification: A Cough Regression Benchmark for Respiratory Acoustic Foundation Models
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: eaeee03f9255f56c
 **Code**: TBD  
 **Area**: Audio & Speech / Respiratory Acoustics / Foundation Model Evaluation  
 **Keywords**: Cough Acoustics, Respiratory Foundation Models, Regression Benchmark, Linear Probe, Cross-dataset Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/](https://en.papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/)  
 
 ## TL;DR
 Existing respiratory acoustic foundation models (FMs) have been evaluated almost exclusively on cough **classification**. This paper presents the first systematic evaluation of FMs on **continuous regression** tasks (passively estimating age, BMI, and disease probability from cough audio). Using a multi-model multi-target benchmark protocol consisting of 5 FMs × 6 targets × 3 datasets with frozen encoders and three types of regression heads, the study reveals findings obscured by classification-based evaluations, including the "data scale × head capacity" tradeoff, the advantages of generative pre-training, and strongly asymmetric cross-dataset transfer.

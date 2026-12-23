@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6299c6b3031b3f08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate/) for clean math rendering, diagrams, and cross-venue search.
+
 # Behavioural vs. Representational Systematicity in End-to-End Models: An Opinionated Survey
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.04461](https://arxiv.org/abs/2506.04461)  
 **Code**: None  
 **Area**: Cognitive Linguistics / Compositional Generalization  
-**Keywords**: Systematicity, Compositionality, Behavioural vs. Representational, Hadley Classification, Mechanistic Interpretability
+**Keywords**: Systematicity, Compositionality, Behavioural vs. Representational, Hadley Classification, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate/](https://en.papernotes.org/ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate/)  
 
 ## TL;DR
 

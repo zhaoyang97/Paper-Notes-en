@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cd9e4924dc6e0d1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/atgen_a_framework_for_active_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/atgen_a_framework_for_active_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATGen: A Framework for Active Text Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: cd9e4924dc6e0d1b
 **Code**: [GitHub](https://github.com/Aktsvigun/atgen)  
 **Area**: LLM (Other)  
 **Keywords**: active learning, NLG, annotation efficiency, LLM annotation, framework  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/atgen_a_framework_for_active_text_generation/](https://en.papernotes.org/ACL2025/llm_nlp/atgen_a_framework_for_active_text_generation/)  
 
 ## TL;DR
 

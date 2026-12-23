@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0bed9458bd6cda34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Stackelberg Speaker: Optimizing Persuasive Communication in Social Deduction Games
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.09087](https://arxiv.org/abs/2510.09087)  
 **Code**: [https://3dagentworld.github.io/leader_follower](https://3dagentworld.github.io/leader_follower)  
 **Area**: Reinforcement Learning / Social Deduction Games  
-**Keywords**: Persuasive Communication, Social Deduction Games, Stackelberg Game, GRPO, LLM Agents
+**Keywords**: Persuasive Communication, Social Deduction Games, Stackelberg Game, GRPO, LLM Agents  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/](https://en.papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/)  
 
 ## TL;DR
 

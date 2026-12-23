@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d14f21f2cd5a4be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeatherCity: Urban Scene Reconstruction with Controllable Multi-Weather Transformation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_WeatherCity_Urban_Scene_Reconstruction_with_Controllable_Multi-Weather_Transformation_CVPR_2026_paper.html)  
 **Code**: https://github.com/IRMVLab/WeatherCity  
 **Area**: Autonomous Driving  
-**Keywords**: 4D Reconstruction, Gaussian Splatting, Multi-weather Editing, Autonomous Driving Simulation, Physical Particle Simulation
+**Keywords**: 4D Reconstruction, Gaussian Splatting, Multi-weather Editing, Autonomous Driving Simulation, Physical Particle Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/](https://en.papernotes.org/CVPR2026/autonomous_driving/weathercity_urban_scene_reconstruction_with_controllable_multi-weather_transform/)  
 
 ## TL;DR
 WeatherCity integrates "2D image weather editing + a multi-weather Gaussian representation with shared features + physics-driven particle simulation" into a unified framework. This allows 4D autonomous driving scenes to undergo controllable switching and intensity adjustment for sunny, rainy, snowy, and foggy conditions after reconstruction. It leads in metrics such as CLIP-S and Sem-CS on Waymo/nuScenes datasets and achieves a rendering speed of 25.67 FPS.

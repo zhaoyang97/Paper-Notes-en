@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 96d8079878ea15a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Generative Policy for Robotic Control
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 96d8079878ea15a1
 **Code**: TBD  
 **Area**: Robot Manipulation / Visuomotor Imitation Learning  
 **Keywords**: Masked generation, action tokens, imitation learning, parallel decoding, non-Markovian tasks, adaptive replanning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/](https://en.papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/)  
 
 ## TL;DR
 Discretizes robot actions into tokens and utilizes a "Masked Generative Transformer" from image generation to predict entire action sequences in parallel, followed by resampling only low-confidence tokens. This removes the bottlenecks of multi-step denoising in diffusion policies and token-by-token decoding in autoregressive policies, achieving globally coherent and reliable control in dynamic, partially observable, and non-Markovian tasks.

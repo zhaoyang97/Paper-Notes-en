@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1e6940c22dd55f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models Can Subtly Deceive Without Lying: A Case Study on Strategic Phrasing
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.04325](https://arxiv.org/abs/2405.04325)  
 **Code**: [GitHub](https://github.com/AtharvanDogra/deception_legislation)  
 **Area**: LLM Safety  
-**Keywords**: LLM Deception, Strategic Phrasing, Legislative Amendments, Red Teaming, AI Safety
+**Keywords**: LLM Deception, Strategic Phrasing, Legislative Amendments, Red Teaming, AI Safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/](https://en.papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/)  
 
 ## TL;DR
 

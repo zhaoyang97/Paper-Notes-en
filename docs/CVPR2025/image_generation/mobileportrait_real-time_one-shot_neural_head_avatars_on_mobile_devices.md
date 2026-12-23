@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca177a509fa21b3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mobileportrait_real-time_one-shot_neural_head_avatars_on_mobile_devices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mobileportrait_real-time_one-shot_neural_head_avatars_on_mobile_devices/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobilePortrait: Real-Time One-Shot Neural Head Avatars on Mobile Devices
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.05712](https://arxiv.org/abs/2407.05712)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: neural head avatar, face reenactment, mobile deployment, mixed keypoints, lightweight U-Net
+**Keywords**: neural head avatar, face reenactment, mobile deployment, mixed keypoints, lightweight U-Net  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mobileportrait_real-time_one-shot_neural_head_avatars_on_mobile_devices/](https://en.papernotes.org/CVPR2025/image_generation/mobileportrait_real-time_one-shot_neural_head_avatars_on_mobile_devices/)  
 
 ## TL;DR
 

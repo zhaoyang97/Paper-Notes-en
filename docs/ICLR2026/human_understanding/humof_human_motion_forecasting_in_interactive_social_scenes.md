@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7b5987f2f317ad01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/humof_human_motion_forecasting_in_interactive_social_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/humof_human_motion_forecasting_in_interactive_social_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # HUMOF: Human Motion Forecasting in Interactive Social Scenes
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7b5987f2f317ad01
 **Code**: [https://github.com/scy639/HUMOF](https://github.com/scy639/HUMOF)  
 **Area**: Human Understanding / Human Motion Prediction  
 **Keywords**: Human Motion Prediction, Human-Human Interaction, Human-Scene Interaction, Hierarchical Representation, Coarse-to-Fine, DCT  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/humof_human_motion_forecasting_in_interactive_social_scenes/](https://en.papernotes.org/ICLR2026/human_understanding/humof_human_motion_forecasting_in_interactive_social_scenes/)  
 
 ## TL;DR
 HUMOF uniformly encodes "human-human interaction" (HHI) and "human-scene interaction" (HSI) in dynamic social scenes into hierarchical features (high-level semantics + low-level geometry). These features are injected layer-by-layer via a coarse-to-fine Transformer reasoning module, achieving state-of-the-art (SOTA) performance on four public datasets.

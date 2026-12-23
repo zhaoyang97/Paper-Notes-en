@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e88eddd95dfda9f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept Lancet: Image Editing with Compositional Representation Transplant
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02828](https://arxiv.org/abs/2504.02828)  
 **Code**: [https://peterljq.github.io/project/colan](https://peterljq.github.io/project/colan) (Project Page + CoLan-150K Dataset)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Image Editing, Concept Transplant, Sparse Decomposition, Zero-shot Plug-and-Play, Editing Intensity Calibration
+**Keywords**: Image Editing, Concept Transplant, Sparse Decomposition, Zero-shot Plug-and-Play, Editing Intensity Calibration  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/](https://en.papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/)  
 
 ## TL;DR
 Proposes Concept Lancet (CoLan), a zero-shot plug-and-play image editing framework. By sparsely decomposing the latent representation of the source image into a linear combination of visual concept vectors and then performing customized concept transplantation according to the editing task (replacement/addition/removal), CoLan resolves the challenge of editing intensity calibration.

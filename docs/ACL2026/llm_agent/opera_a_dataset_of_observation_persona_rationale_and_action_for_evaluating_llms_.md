@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a528b7409950d9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/opera_a_dataset_of_observation_persona_rationale_and_action_for_evaluating_llms_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/opera_a_dataset_of_observation_persona_rationale_and_action_for_evaluating_llms_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation
 
 **Conference**: ACL 2026  
 **arXiv**: [2506.05606](https://arxiv.org/abs/2506.05606)  
 **Code**: No public code; Dataset: [HuggingFace](https://huggingface.co/datasets/NEU-HAI/OPeRA)  
 **Area**: LLM Agent / User Behavior Simulation / Dataset  
-**Keywords**: User behavior simulation, Online shopping, Persona, Rationale, Web Agent evaluation
+**Keywords**: User behavior simulation, Online shopping, Persona, Rationale, Web Agent evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/opera_a_dataset_of_observation_persona_rationale_and_action_for_evaluating_llms_/](https://en.papernotes.org/ACL2026/llm_agent/opera_a_dataset_of_observation_persona_rationale_and_action_for_evaluating_llms_/)  
 
 ## TL;DR
 

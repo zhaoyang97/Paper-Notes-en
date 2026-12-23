@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19c4fce9ff9395c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/rethinking_rainy_3d_scene_reconstruction_via_perspective_transforming_and_bright/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/rethinking_rainy_3d_scene_reconstruction_via_perspective_transforming_and_bright/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Rainy 3D Scene Reconstruction via Perspective Transforming and Brightness Tuning
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.06734](https://arxiv.org/abs/2511.06734)  
 **Code**: [https://github.com/ncfjd/REVR-GSNet](https://github.com/ncfjd/REVR-GSNet)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Rainy 3D reconstruction, 3D Gaussian Splatting, deraining, brightness enhancement, end-to-end framework
+**Keywords**: Rainy 3D reconstruction, 3D Gaussian Splatting, deraining, brightness enhancement, end-to-end framework  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/rethinking_rainy_3d_scene_reconstruction_via_perspective_transforming_and_bright/](https://en.papernotes.org/AAAI2026/3d_reconstruction/rethinking_rainy_3d_scene_reconstruction_via_perspective_transforming_and_bright/)  
 
 ## TL;DR
 

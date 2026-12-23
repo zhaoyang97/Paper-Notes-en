@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 992e0f03852994c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLAC: Reinforcement Learning with Adversarial Critic for Free-Form Generation Tasks
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 992e0f03852994c5
 **Project Page**: [https://mianwu01.github.io/RLAC-website/](https://mianwu01.github.io/RLAC-website/)  
 **Code**: See project page  
 **Area**: Alignment RLHF / LLM Post-training / Reinforcement Learning  
-**Keywords**: Free-form generation, Adversarial Critic, Dynamic rubric verification, DPO, Reward hacking
+**Keywords**: Free-form generation, Adversarial Critic, Dynamic rubric verification, DPO, Reward hacking  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/)  
 
 ## TL;DR
 RLAC reformulates free-form generation post-training, which requires satisfying numerous implicit rubrics, as a minimax game between a generator and a learnable Critic. Instead of enumerating all rubrics, the Critic selects the single most likely-to-fail rubric for external verification. This approach outperforms both exhaustive verification and reward models in biographical factuality and code generation, while reducing verification calls by up to 5.7×.

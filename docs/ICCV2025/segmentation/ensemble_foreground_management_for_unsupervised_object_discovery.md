@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 381bbd50ca8e48f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ensemble Foreground Management for Unsupervised Object Discovery
 
 **Conference**: ICCV 2025 (Highlight)  
 **arXiv**: [2507.20860](https://arxiv.org/abs/2507.20860)  
 **Code**: [UnionCut](https://github.com/YFaris/UnionCut)  
 **Area**: Segmentation / Unsupervised Object Discovery  
-**Keywords**: Unsupervised object discovery, foreground prior, ensemble methods, minimum cut, knowledge distillation
+**Keywords**: Unsupervised object discovery, foreground prior, ensemble methods, minimum cut, knowledge distillation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/](https://en.papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/)  
 
 ## TL;DR
 

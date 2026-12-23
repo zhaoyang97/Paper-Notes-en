@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69b5ea55530b1849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_social_science_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_social_science_/) for clean math rendering, diagrams, and cross-venue search.
+
 # REPRO-Bench: Can Agentic AI Systems Assess the Reproducibility of Social Science?
 
 **Conference**: ACL2025  
 **arXiv**: [2507.18901](https://arxiv.org/abs/2507.18901)  
 **Code**: [GitHub](https://github.com/uiuc-kang-lab/REPRO-Bench)  
 **Area**: LLM Agent  
-**Keywords**: AI Agent, reproducibility assessment, social science, benchmark, code execution
+**Keywords**: AI Agent, reproducibility assessment, social science, benchmark, code execution  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_social_science_/](https://en.papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_social_science_/)  
 
 ## TL;DR
 This work introduces REPRO-Bench, which comprises 112 reproducibility assessment tasks for social science papers. The study reveals that existing AI agents (with the highest accuracy at only 21.4%) are far from capable of automating this process. Consequently, REPRO-Agent is developed to improve the accuracy to 36.6%.

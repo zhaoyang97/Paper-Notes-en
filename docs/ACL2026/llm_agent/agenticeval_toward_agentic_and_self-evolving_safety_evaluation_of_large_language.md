@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3ff542caa71bdb5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2509.26100](https://arxiv.org/abs/2509.26100)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: agentic evaluation, regulation-grounded, self-evolving red-teaming, multi-agent, EU AI Act
+**Keywords**: agentic evaluation, regulation-grounded, self-evolving red-teaming, multi-agent, EU AI Act  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/](https://en.papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/)  
 
 ## TL;DR
 AgenticEval redefines LLM safety evaluation as a "continuous, self-evolving red-teaming process": the Specialist decomposes unstructured regulatory text into an atomic rule knowledge base; the Generator creates multimodal and multi-format Question Groups centered around each rule; the Evaluator + Analyst continuously transform failures from the current round into more aggressive attack strategies for the next. After three iterations, the compliance rate of GPT-5 under the EU AI Act plummeted from 72.50% to 36.36%, revealing that static benchmarks significantly overestimate the safety levels of large models.

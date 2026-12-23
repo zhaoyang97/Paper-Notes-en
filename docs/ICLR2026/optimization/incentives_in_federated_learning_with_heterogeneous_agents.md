@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1056b4e3c25a934d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentives in Federated Learning with Heterogeneous Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21612](https://arxiv.org/abs/2509.21612)  
 **Code**: None  
 **Area**: Medical Image  
-**Keywords**: Federated Learning, Incentive Mechanism, Heterogeneity, Game Theory, PAC Learning
+**Keywords**: Federated Learning, Incentive Mechanism, Heterogeneity, Game Theory, PAC Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents/](https://en.papernotes.org/ICLR2026/optimization/incentives_in_federated_learning_with_heterogeneous_agents/)  
 
 ## TL;DR
 Analyses incentive problems in heterogeneous Federated Learning (FL) from a game-theoretic perspective, proving the existence of Pure Strategy Nash Equilibrium (PSNE) under heterogeneous data distributions and PAC accuracy targets, and proposes a linear programming-based approximation algorithm to determine optimal contribution levels.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f4e9128bdd6f8900
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMPD: Diverse Time Series Forecasting via Multi-Mode Patch Diffusion Loss
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f4e9128bdd6f8900
 **Code**: [https://github.com/Thinklab-SJTU/MMPD](https://github.com/Thinklab-SJTU/MMPD)  
 **Area**: Time Series Forecasting / Diffusion Models / Loss Function Design  
 **Keywords**: Time series forecasting, Diffusion loss, Multimodal forecasting, Patch-based Backbone, Variational Gaussian Mixture, Probabilistic forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/](https://en.papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/)  
 
 ## TL;DR
 The training loss is upgraded from MSE, which assumes the future follows a unimodal Gaussian distribution, to a **MMPD loss** parameterized by a diffusion process. It serves as a plug-and-play module attached to any patch-based time series backbone, enabling the prediction of multiple probabilistic futures with diverse shapes from the same historical input.

@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 96ea22d48366e861
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/androidlab_autonomous_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/androidlab_autonomous_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # AndroidLab: Training and Systematic Benchmarking of Android Autonomous Agents
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 96ea22d48366e861
 - **Code**: [https://github.com/THUDM/Android-Lab](https://github.com/THUDM/Android-Lab)
 - **Area**: LLM Evaluation
 - **Keywords**: Android Agent, Mobile Agent, Benchmark, Instruction Tuning, Multimodal Models
+- **Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/androidlab_autonomous_agent/](https://en.papernotes.org/ACL2025/llm_evaluation/androidlab_autonomous_agent/)
 
 ## TL;DR
 

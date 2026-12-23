@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7046bb91e5e2b983
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/grass_scalable_data_attribution_with_gradient_sparsification_and_sparse_projecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/grass_scalable_data_attribution_with_gradient_sparsification_and_sparse_projecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraSS: Scalable Data Attribution with Gradient Sparsification and Sparse Projection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18976](https://arxiv.org/abs/2505.18976)  
 **Code**: [GitHub](https://github.com/TRAIS-Lab/GraSS)  
 **Area**: Model Compression / Data Attribution
-**Keywords**: Data Attribution, Gradient Compression, Sparse Projection, Influence Functions, Random Projection
+**Keywords**: Data Attribution, Gradient Compression, Sparse Projection, Influence Functions, Random Projection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/grass_scalable_data_attribution_with_gradient_sparsification_and_sparse_projecti/](https://en.papernotes.org/NeurIPS2025/model_compression/grass_scalable_data_attribution_with_gradient_sparsification_and_sparse_projecti/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14ca0e2f28f272ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Minimal Agent for Automated Theorem Proving
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.24273](https://arxiv.org/abs/2602.24273)  
 **Code**: https://github.com/Axiomatic-AI/ax-prover-base  
 **Area**: LLM Agent / Formal Mathematics  
-**Keywords**: Theorem Proving, Lean 4, Agent Architecture, Iterative Refinement, Self-Managed Memory
+**Keywords**: Theorem Proving, Lean 4, Agent Architecture, Iterative Refinement, Self-Managed Memory  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/](https://en.papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/)  
 
 ## TL;DR
 This paper proposes AxProverBase—a minimalist Lean 4 theorem-proving agent. By relying on only three components—"compiler feedback + self-managed notebook + lightweight tool search"—it achieves or exceeds the performance of specialized systems like Hilbert/Seed-Prover using non-fine-tuned frontier LLMs (Claude Opus), while reducing costs by 100x.

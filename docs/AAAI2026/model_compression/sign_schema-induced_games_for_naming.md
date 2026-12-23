@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1517782625dd5994
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIGN: Schema-Induced Games for Naming
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2510.21855](https://arxiv.org/abs/2510.21855)  
 **Code**: [github.com/ryanzhangofficial/llm-naming-game-steering](https://github.com/ryanzhangofficial/llm-naming-game-steering)  
 **Area**: Model Compression
-**Keywords**: Naming Game, LLM Multi-Agent, Convention Formation, Schema Guidance, Multi-Agent Coordination
+**Keywords**: Naming Game, LLM Multi-Agent, Convention Formation, Schema Guidance, Multi-Agent Coordination  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/](https://en.papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/)  
 
 ## TL;DR
 SIGN introduces lightweight message Schemas (e.g., `@say {name: Ck}`) into LLM multi-agent naming games, demonstrating that structured priors can improve group convention agreement by up to 5.8×, reduce convergence token cost by an order of magnitude, and provide a simple, controllable "tuning knob" for efficient multi-agent coordination.

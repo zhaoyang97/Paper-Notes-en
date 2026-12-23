@@ -12,12 +12,16 @@ tags:
 content_hash: 6e8e01c01e8d0e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # TranSMT: Joint Semantic Reasoning for String Transformation Constraints
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.09621](https://arxiv.org/abs/2612.09621)  
 **Area**: Optimization  
 **Keywords**: SMT string solving, global replacement, guarded semantic contract, factor flow, Post Correspondence Problem  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/](https://en.papernotes.org/AAAI2027/optimization/transmt_joint_semantic_reasoning_for_string_transformation_constraints/)  
 
 ## TL;DR
 

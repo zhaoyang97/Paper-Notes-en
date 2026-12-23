@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d53cd9e9c1b3c968
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/sheaves_reloaded_a_direction_awakening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/sheaves_reloaded_a_direction_awakening/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sheaves Reloaded: A Directional Awakening
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iDiiETH7Qv](https://openreview.net/forum?id=iDiiETH7Qv)  
 **Code**: https://github.com/hakanaktas0/DSNN  
 **Area**: Graph Learning / Sheaf Neural Networks / Directed Graphs  
-**Keywords**: Cellular Sheaves, Directed Graphs, Sheaf Laplacian, Magnetic Laplacian, Spectral Graph Neural Networks
+**Keywords**: Cellular Sheaves, Directed Graphs, Sheaf Laplacian, Magnetic Laplacian, Spectral Graph Neural Networks  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/sheaves_reloaded_a_direction_awakening/](https://en.papernotes.org/ICLR2026/graph_learning/sheaves_reloaded_a_direction_awakening/)  
 
 ## TL;DR
 This paper proposes **Directed Cellular Sheaves**, which encode edge directions into phases using complex-valued, direction-aware restriction maps. This construction forms a Hermitian **Directed Sheaf Laplacian $L_{\tilde F}$**, leading to DSNN—the first Sheaf Neural Network to embed directional inductive biases into its architecture. It achieves SOTA results on 10 out of 12 node classification benchmarks.

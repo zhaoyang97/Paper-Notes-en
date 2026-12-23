@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58964f686962e853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/fedal_federated_dataset_learning_for_general_time_series_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/fedal_federated_dataset_learning_for_general_time_series_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FeDaL: Federated Dataset Learning for General Time Series Foundation Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.04045](https://arxiv.org/abs/2508.04045)  
 **Code**: [GitHub](https://github.com/shengchaochen82/FeDaL)  
 **Area**: Time Series / Federated Learning  
-**Keywords**: Time Series Foundation Model, Federated Learning, Dataset Heterogeneity, Domain Bias Elimination, Cross-domain Generalization
+**Keywords**: Time Series Foundation Model, Federated Learning, Dataset Heterogeneity, Domain Bias Elimination, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/fedal_federated_dataset_learning_for_general_time_series_foundation_models/](https://en.papernotes.org/ICLR2026/time_series/fedal_federated_dataset_learning_for_general_time_series_foundation_models/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ab4ab1f41a705689
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # OASIS: Order-Augmented Strategy for Improved Code Search
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.08161](https://arxiv.org/abs/2503.08161)  
 **Code**: [HuggingFace](https://huggingface.co/Kwaipilot/OASIS-code-embedding-1.5B)  
 **Area**: Other (Code Search / Code Embeddings)  
-**Keywords**: Code Search, Code Embedding, Contrastive Learning, Order Label, Negative Pairs, Similarity Refinement
+**Keywords**: Code Search, Code Embedding, Contrastive Learning, Order Label, Negative Pairs, Similarity Refinement  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/](https://en.papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/)  
 
 ## TL;DR
 

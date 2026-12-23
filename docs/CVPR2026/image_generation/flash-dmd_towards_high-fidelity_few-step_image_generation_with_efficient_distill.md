@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fb6286f05d03241
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flash-DMD: Towards High-Fidelity Few-Step Image Generation with Efficient Distillation and Joint Reinforcement Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Flash-DMD_Towards_High-Fidelity_Few-Step_Image_Generation_with_Efficient_Distillation_and_CVPR_2026_paper.html)  
 **Code**: None (The original text states "Codes are coming soon")  
 **Area**: Image Generation / Diffusion Model Distillation  
-**Keywords**: Timestep Distillation, Distribution Matching Distillation (DMD), Few-step Generation, Adversarial Training, Reinforcement Learning Alignment
+**Keywords**: Timestep Distillation, Distribution Matching Distillation (DMD), Few-step Generation, Adversarial Training, Reinforcement Learning Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/](https://en.papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/)  
 
 ## TL;DR
 Flash-DMD decouples the two losses of Distribution Matching Distillation (DMD) by timestep—using DM loss at high-noise steps to learn global structure, and SAM-based Pixel-GAN at low-noise steps to extract realistic textures. By performing preference reinforcement learning designed specifically for few-step models **simultaneously with distillation**, it distills SDXL into a 4-step generator using only about 2.1% of DMD2's training cost, while surpassing the teacher model in human preference scores.

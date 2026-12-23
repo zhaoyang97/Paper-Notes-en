@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c32366fe4a617f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/kαlos_finds_consensus_a_meta-algorithm_for_evaluating_inter-annotator_agreement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/kαlos_finds_consensus_a_meta-algorithm_for_evaluating_inter-annotator_agreement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kαlos finds Consensus: A Meta-Algorithm for Evaluating Inter-Annotator Agreement in Complex Vision Tasks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27197](https://arxiv.org/abs/2603.27197)  
 **Code**: [GitHub](https://github.com/Madave94/kalos)  
 **Area**: Segmentation  
-**Keywords**: Inter-Annotator Agreement (IAA), Data Quality Assessment, Krippendorff's Alpha, Object Detection, Benchmark Evaluation
+**Keywords**: Inter-Annotator Agreement (IAA), Data Quality Assessment, Krippendorff's Alpha, Object Detection, Benchmark Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/kαlos_finds_consensus_a_meta-algorithm_for_evaluating_inter-annotator_agreement_/](https://en.papernotes.org/CVPR2026/segmentation/kαlos_finds_consensus_a_meta-algorithm_for_evaluating_inter-annotator_agreement_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53fb0ced66afeeca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Generalization of Depth Estimation Foundation Model via Weakly-Supervised Adaptation with Regularization
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.14238](https://arxiv.org/abs/2511.14238)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Domain Adaptation, Weakly-Supervised, LoRA, Self-Training
+**Keywords**: Monocular Depth Estimation, Domain Adaptation, Weakly-Supervised, LoRA, Self-Training  
+**Web**: [https://en.papernotes.org/AAAI2026/depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi/](https://en.papernotes.org/AAAI2026/depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi/)  
 
 ## TL;DR
 This work proposes the WeSTAR framework, which synergizes semantic-aware hierarchical normalized self-training, sparse pairwise ordinal weak supervision, and LoRA weight regularization. This parameter-efficient approach enhances the generalization capability of the depth estimation foundation model (Depth Anything V2) on unseen domains and corrupted data, achieving SOTA performance on multiple OOD benchmarks.

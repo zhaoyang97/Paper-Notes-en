@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed45c5a456fe9670
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # L2V-CoT: Cross-Modal Transfer of Chain-of-Thought Reasoning via Latent Intervention
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.17910](https://arxiv.org/abs/2511.17910)  
 **Code**: None  
 **Area**: Multimodal VLM / Reasoning Enhancement
-**Keywords**: CoT reasoning transfer, activation engineering, frequency-domain analysis, LLM to VLM, training-free
+**Keywords**: CoT reasoning transfer, activation engineering, frequency-domain analysis, LLM to VLM, training-free  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/](https://en.papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/)  
 
 ## TL;DR
 Through LAT analysis, this paper reveals that the low-frequency CoT directional representations of LLMs and VLMs share similar distributions. It proposes L2V-CoT: extract CoT directional representations from an LLM → apply low-pass filtering → frequency-domain resampling for dimension alignment → inject into VLM hidden layers. This training-free approach transfers LLM reasoning capabilities to VLMs, achieving an average improvement of 3.7% and a maximum gain of 8.6%.

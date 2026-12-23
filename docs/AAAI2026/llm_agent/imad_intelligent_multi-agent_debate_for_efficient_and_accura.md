@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5650a6df141a8c48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura/) for clean math rendering, diagrams, and cross-venue search.
+
 # iMAD: Intelligent Multi-Agent Debate for Efficient and Accurate LLM Inference
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.11306](https://arxiv.org/abs/2511.11306)  
 **Code**: [https://github.com/Fanwei100/iMAD](https://github.com/Fanwei100/iMAD)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Debate, Selective Triggering, Token Efficiency, Confidence Calibration, Self-Critique
+**Keywords**: Multi-Agent Debate, Selective Triggering, Token Efficiency, Confidence Calibration, Self-Critique  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura/](https://en.papernotes.org/AAAI2026/llm_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura/)  
 
 ## TL;DR
 iMAD proposes a framework for selectively triggering multi-agent debate (MAD): a single agent first generates a structured response with self-critique, from which 41 interpretable linguistic/semantic features are extracted; a lightweight MLP classifier trained with the FocusCal loss then determines whether to trigger MAD. Across 6 QA/VQA benchmarks, iMAD reduces token overhead by up to 92% while improving accuracy by up to 13.5%.

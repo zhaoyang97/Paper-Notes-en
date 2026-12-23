@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b072143decffb2c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/avion_aerial_visionlanguage_instruction_from_offli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/avion_aerial_visionlanguage_instruction_from_offli/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVION: Aerial Vision-Language Instruction from Offline Teacher to Prompt-Tuned Network
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12659](https://arxiv.org/abs/2603.12659)  
 **Code**: [https://github.com/yuhu990424/AVION](https://github.com/yuhu990424/AVION)  
 **Area**: Remote Sensing / Vision-Language Models  
-**Keywords**: Remote Sensing, Knowledge Distillation, prompt tuning, Vision-Language Models, Cross-modal Retrieval
+**Keywords**: Remote Sensing, Knowledge Distillation, prompt tuning, Vision-Language Models, Cross-modal Retrieval  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/avion_aerial_visionlanguage_instruction_from_offli/](https://en.papernotes.org/CVPR2026/remote_sensing/avion_aerial_visionlanguage_instruction_from_offli/)  
 
 ## TL;DR
 

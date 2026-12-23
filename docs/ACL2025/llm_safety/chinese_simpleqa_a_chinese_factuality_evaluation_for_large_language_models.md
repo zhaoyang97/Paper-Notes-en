@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 82b1be0f6e764987
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chinese SimpleQA: A Chinese Factuality Evaluation for Large Language Models
 
 **Conference**: ACL 2025  
@@ -25,7 +28,8 @@ content_hash: 82b1be0f6e764987
 **Authors**: Yancheng He, Shilong Li, Jiaheng Liu et al.  
 **Institution**: Alibaba Taobao and Tmall Group  
 **Area**: LLM Evaluation / Factuality  
-**Keywords**: Chinese Benchmark, Factuality Evaluation, SimpleQA, Knowledge Boundary, RAG, Alignment Tax, Calibration
+**Keywords**: Chinese Benchmark, Factuality Evaluation, SimpleQA, Knowledge Boundary, RAG, Alignment Tax, Calibration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/)  
 
 ## TL;DR
 

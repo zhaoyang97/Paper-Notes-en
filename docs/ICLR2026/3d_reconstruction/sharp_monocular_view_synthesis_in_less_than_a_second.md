@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58318049922739f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharp Monocular View Synthesis in Less Than a Second
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.10685](https://arxiv.org/abs/2512.10685)  
 **Code**: [github.com/apple/ml-sharp](https://github.com/apple/ml-sharp)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: view synthesis, 3D Gaussian splatting, monocular depth, real-time rendering, feedforward
+**Keywords**: view synthesis, 3D Gaussian splatting, monocular depth, real-time rendering, feedforward  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/](https://en.papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/)  
 
 ## TL;DR
 

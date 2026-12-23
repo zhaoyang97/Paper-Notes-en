@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 369aa2baf58a850a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes Good Synthetic Training Data for Zero-Shot Stereo Matching?
 
 **Conference**: CVPR2026  
 **arXiv**: [2504.16930](https://arxiv.org/abs/2504.16930)  
 **Code**: None (The paper mentions that procedural generation code will be open-sourced, but no specific link is provided in the cache)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo matching, synthetic data, procedural generation, zero-shot generalization, dataset design, Infinigen
+**Keywords**: Stereo matching, synthetic data, procedural generation, zero-shot generalization, dataset design, Infinigen  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching/](https://en.papernotes.org/CVPR2026/depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching/)  
 
 ## TL;DR
 

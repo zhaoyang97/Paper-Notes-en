@@ -12,12 +12,16 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Many Faces of On-Policy Distillation: Pitfalls, Mechanisms, and Fixes
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11182](https://arxiv.org/abs/2605.11182)  
 **Area**: Model Compression  
-**Keywords**: on-policy distillation, on-policy self-distillation, reverse-KL divergence, privileged information, reinforcement learning with verifiable rewards
+**Keywords**: on-policy distillation, on-policy self-distillation, reverse-KL divergence, privileged information, reinforcement learning with verifiable rewards  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/](https://en.papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/)  
 
 ## TL;DR
 This paper investigates the failure and success modes of on-policy distillation (OPD) and self-distillation (OPSD), identifies three core failure mechanisms—student prefix distortion, biased TopK reverse-KL gradients, and instance-specific PI marginalization—and proposes practical stabilizers including a stop-gradient TopK surrogate, RLVR-adapted teachers, and SFT student warm-up.

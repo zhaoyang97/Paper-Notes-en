@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e648232205f38ae5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/diffusion_curriculum_synthetic-to-real_data_curriculum_via_image-guided_diffusio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/diffusion_curriculum_synthetic-to-real_data_curriculum_via_image-guided_diffusio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Curriculum: Synthetic-to-Real Data Curriculum via Image-Guided Diffusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.13674](https://arxiv.org/abs/2410.13674)  
 **Code**: [tianyi-lab/DisCL](https://github.com/tianyi-lab/DisCL)  
 **Area**: Object Detection / Data Augmentation
-**Keywords**: Diffusion Models, Curriculum Learning, Synthetic Data, Long-Tail Classification, Low-Quality Data
+**Keywords**: Diffusion Models, Curriculum Learning, Synthetic Data, Long-Tail Classification, Low-Quality Data  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/diffusion_curriculum_synthetic-to-real_data_curriculum_via_image-guided_diffusio/](https://en.papernotes.org/ICCV2025/object_detection/diffusion_curriculum_synthetic-to-real_data_curriculum_via_image-guided_diffusio/)  
 
 ## TL;DR
 

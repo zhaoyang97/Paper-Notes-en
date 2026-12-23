@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 043db6c4146b8cc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution Transformers: Fast Approximate Bayesian Inference With On-The-Fly Prior Adaptation
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 043db6c4146b8cc7
 **Code**: https://github.com/GWhittle110/distribution-transformers  
 **Area**: Scientific Computing / Bayesian Inference / Transformer Amortized Inference  
 **Keywords**: Amortized Bayesian Inference, Prior Adaptation, Gaussian Mixture Models, Sequential Filtering, Transformer  
+**Web**: [https://en.papernotes.org/ICML2026/physics/distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr/](https://en.papernotes.org/ICML2026/physics/distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr/)  
 
 ## TL;DR
 Distribution Transformer (DT) explicitly tokenizes the "prior distribution" into a set of Gaussian Mixture Model (GMM) components and injects "observations" into the decoder via cross-attention, learning an end-to-end mapping from "prior + data → posterior." While maintaining conjugacy within the same family (GMM→GMM) to support sequential filtering, it compresses inference time from minutes to milliseconds and allows arbitrary prior replacement at test time without retraining.

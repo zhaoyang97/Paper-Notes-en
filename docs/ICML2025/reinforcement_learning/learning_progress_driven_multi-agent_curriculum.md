@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa2df6d24b5c6311
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Progress Driven Multi-Agent Curriculum
 
 **Conference**: ICML2025  
 **arXiv**: [2205.10016](https://arxiv.org/abs/2205.10016)  
 **Code**: [GitHub](https://github.com/wenshuaizhao/spmarl)  
 **Area**: Multi-Agent Curriculum Learning / Reinforcement Learning  
-**Keywords**: Multi-Agent Reinforcement Learning, Curriculum Learning, Learning Progress, TD Error, Self-Paced Learning
+**Keywords**: Multi-Agent Reinforcement Learning, Curriculum Learning, Learning Progress, TD Error, Self-Paced Learning  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/](https://en.papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/)  
 
 ## TL;DR
 

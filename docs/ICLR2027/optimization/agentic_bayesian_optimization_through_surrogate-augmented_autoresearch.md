@@ -15,13 +15,17 @@ content_hash: 37d3026c906d2ce3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Bayesian Optimization through Surrogate-Augmented Autoresearch
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.00316](https://arxiv.org/abs/2608.00316)  
 **OpenReview**: [https://openreview.net/forum?id=ZIF61XReMF](https://openreview.net/forum?id=ZIF61XReMF)  
 **Area**: Optimization & Theory  
-**Keywords**: Bayesian optimization, agentic optimization, surrogate-augmented autoresearch, natural language priors, BoTorch
+**Keywords**: Bayesian optimization, agentic optimization, surrogate-augmented autoresearch, natural language priors, BoTorch  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/](https://en.papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/)  
 
 ## TL;DR
 This paper introduces agentic Bayesian optimization and instantiates it in Sara and lenz, placing an LLM agent at the center of the optimization loop while delegating calibrated Gaussian process modeling and acquisition search to a lossless, modular BoTorch CLI backend—matching Ax without priors, outperforming Ax and LLAMBO with natural-language priors, and enabling lossless mid-run reformulation of objectives and constraints.

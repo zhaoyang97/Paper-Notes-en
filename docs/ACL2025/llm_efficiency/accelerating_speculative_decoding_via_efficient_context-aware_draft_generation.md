@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b7c99cbe41f7bf59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Speculative Decoding via Efficient Context-Aware Draft Generation
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative Decoding, Context-Aware, Draft Generation, LLM Inference Acceleration, Autoregressive Decoding
+**Keywords**: Speculative Decoding, Context-Aware, Draft Generation, LLM Inference Acceleration, Autoregressive Decoding  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/](https://en.papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/)  
 
 ## TL;DR
 This paper proposes an efficient context-aware draft generation strategy to accelerate speculative decoding. By enabling the draft model to dynamically adjust the generation quality based on the current context, it significantly improves LLM inference throughput while maintaining output consistency.

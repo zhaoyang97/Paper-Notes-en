@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a490484bb076b371
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/) for clean math rendering, diagrams, and cross-venue search.
+
 # GKGNet: Group K-Nearest Neighbor Based Graph Convolutional Network for Multi-Label Image Recognition
 
 **Conference**: ECCV2024  
 **arXiv**: [2308.14378](https://arxiv.org/abs/2308.14378)  
 **Code**: [jin-s13/GKGNet](https://github.com/jin-s13/GKGNet)  
 **Area**: Graph Learning  
-**Keywords**: multi-label image recognition, graph convolutional network, group KNN, label-region correlation
+**Keywords**: multi-label image recognition, graph convolutional network, group KNN, label-region correlation  
+**Web**: [https://en.papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/](https://en.papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/)  
 
 ## TL;DR
 

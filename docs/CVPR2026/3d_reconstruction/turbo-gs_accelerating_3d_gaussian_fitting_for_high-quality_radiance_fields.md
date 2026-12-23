@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37adeeea8c911184
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turbo-GS: Accelerating 3D Gaussian Fitting for High-Resolution Radiance Fields
 
 **Conference**: CVPR 2026  
 **arXiv**: [2412.13547](https://arxiv.org/abs/2412.13547)  
 **Code**: https://ivl.cs.brown.edu/research/turbo-gs (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, High-Resolution, Dilated Rendering, Densification, Training Acceleration
+**Keywords**: 3D Gaussian Splatting, High-Resolution, Dilated Rendering, Densification, Training Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/](https://en.papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/)  
 
 ## TL;DR
 Turbo-GS reduces the 3DGS fitting time for 4K scenes from hours to approximately 10 minutes (e.g., 13 minutes for 4K bicycle, 3× faster than Taming 3DGS and 14× faster than 3DGS) through a trifecta of "dilated rendering computing sparse sub-pixel pairs + power-law convergence-aware Gaussian budget scheduling + color gradient-assisted densification," while maintaining or even improving rendering quality (especially LPIPS).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3440b3bd5dcecf10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/a_stitch_in_time_learning_procedural_workflow_via_self_supervised_plackett_luce_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/a_stitch_in_time_learning_procedural_workflow_via_self_supervised_plackett_luce_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Stitch in Time: Learning Procedural Workflow via Self-Supervised Plackett-Luce Ranking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.17805](https://arxiv.org/abs/2511.17805)  
 **Code**: [https://github.com/visurg-ai/PL-Stitch](https://github.com/visurg-ai/PL-Stitch)  
 **Area**: Video Understanding / Self-Supervised Learning  
-**Keywords**: Procedural Activity Understanding, Temporal Ranking, Plackett-Luce Model, Self-Supervised Learning, Surgical Video
+**Keywords**: Procedural Activity Understanding, Temporal Ranking, Plackett-Luce Model, Self-Supervised Learning, Surgical Video  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/a_stitch_in_time_learning_procedural_workflow_via_self_supervised_plackett_luce_r/](https://en.papernotes.org/CVPR2026/video_understanding/a_stitch_in_time_learning_procedural_workflow_via_self_supervised_plackett_luce_r/)  
 
 ## TL;DR
 

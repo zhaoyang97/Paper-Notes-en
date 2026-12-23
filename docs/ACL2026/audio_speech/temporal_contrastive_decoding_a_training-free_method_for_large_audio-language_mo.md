@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3750057060cd3a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/temporal_contrastive_decoding_a_training-free_method_for_large_audio-language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/temporal_contrastive_decoding_a_training-free_method_for_large_audio-language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Contrastive Decoding: A Training-Free Method for Large Audio-Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.15383](https://arxiv.org/abs/2604.15383)  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Large Audio-Language Models, Contrastive Decoding, Temporal Smoothing Bias, Training-free Inference, Gated Update
+**Keywords**: Large Audio-Language Models, Contrastive Decoding, Temporal Smoothing Bias, Training-free Inference, Gated Update  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/temporal_contrastive_decoding_a_training-free_method_for_large_audio-language_mo/](https://en.papernotes.org/ACL2026/audio_speech/temporal_contrastive_decoding_a_training-free_method_for_large_audio-language_mo/)  
 
 ## TL;DR
 

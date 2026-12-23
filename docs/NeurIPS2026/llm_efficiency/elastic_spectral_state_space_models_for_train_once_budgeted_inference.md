@@ -13,12 +13,16 @@ date: 2026-10-29
 content_hash: 395d8df476351b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elastic Spectral State Space Models for Train-Once Budgeted Inference
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.22488](https://arxiv.org/abs/2601.22488)  
 **Area**: LLM Efficiency  
-**Keywords**: State space models, elastic inference, Hankel spectral filtering, operator approximation, budget dropout
+**Keywords**: State space models, elastic inference, Hankel spectral filtering, operator approximation, budget dropout  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/)  
 
 ## TL;DR
 Addressing the deployment bottleneck across heterogeneous platforms, ES-SSM leverages Hankel spectral operator approximation coupled with input-adaptive gating and log-scale budget dropout to enable train-once, export-many budgeted inference without search or fine-tuning.

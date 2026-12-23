@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c9c113fbf0c44bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniCode: Learning a Unified Codebook for Multimodal Large Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.09072](https://arxiv.org/abs/2403.09072)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Unified Codebook, Visual Quantization, Multimodal Generation, Vector Quantization, Image Generation
+**Keywords**: Unified Codebook, Visual Quantization, Multimodal Generation, Vector Quantization, Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/](https://en.papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/)  
 
 ## TL;DR
 

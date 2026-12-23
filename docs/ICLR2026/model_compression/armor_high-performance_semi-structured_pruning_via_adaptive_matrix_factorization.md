@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cf1754ccd953122
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARMOR: High-Performance Semi-Structured Pruning via Adaptive Matrix Factorization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8NE554wv0m](https://openreview.net/forum?id=8NE554wv0m)  
 **Code**: https://github.com/LawrenceRLiu/ARMOR  
 **Area**: Model Compression  
-**Keywords**: Semi-structured pruning, 2:4 sparsity, matrix factorization, block coordinate descent, one-shot post-training compression
+**Keywords**: Semi-structured pruning, 2:4 sparsity, matrix factorization, block coordinate descent, one-shot post-training compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/](https://en.papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/)  
 
 ## TL;DR
 ARMOR reformulates 2:4 semi-structured pruning as a "factorization" problem. Instead of directly deleting weights, it decomposes each weight matrix into a 2:4 sparse kernel plus two lightweight block-diagonal "wrapper matrices" acting as error correctors. These components are jointly optimized using block coordinate descent, theoretically guaranteeing a proxy loss no worse than SOTA. Locally, it narrows the perplexity gap between 2:4 pruning and dense models by nearly 50% on Llama/Qwen while preserving most of the 2:4 acceleration and memory efficiency gains.

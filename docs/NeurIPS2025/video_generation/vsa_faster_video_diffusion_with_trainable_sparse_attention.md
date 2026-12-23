@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fffcb8b3ccb9dc17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # VSA: Faster Video Diffusion with Trainable Sparse Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13389](https://arxiv.org/abs/2505.13389)  
 **Code**: [https://github.com/hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo)  
 **Area**: Video Generation / Attention Acceleration
-**Keywords**: Sparse Attention, Video Diffusion Transformer, End-to-End Training, Key Token Prediction, Hardware Alignment
+**Keywords**: Sparse Attention, Video Diffusion Transformer, End-to-End Training, Key Token Prediction, Hardware Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/](https://en.papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/)  
 
 ## TL;DR
 

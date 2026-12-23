@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8c8fbb4e1cea274
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/temporal_object-aware_vision_transformer_for_few-shot_video_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/temporal_object-aware_vision_transformer_for_few-shot_video_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Object-Aware Vision Transformer for Few-Shot Video Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13784](https://arxiv.org/abs/2511.13784)  
 **Code**: [https://github.com/yogesh-iitj/fs-video-vit](https://github.com/yogesh-iitj/fs-video-vit)  
 **Area**: Object Detection
-**Keywords**: Few-Shot Detection, Video Object Detection, Temporal Modeling, OWL-ViT, Object-Awareness
+**Keywords**: Few-Shot Detection, Video Object Detection, Temporal Modeling, OWL-ViT, Object-Awareness  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/temporal_object-aware_vision_transformer_for_few-shot_video_object_detection/](https://en.papernotes.org/AAAI2026/object_detection/temporal_object-aware_vision_transformer_for_few-shot_video_object_detection/)  
 
 ## TL;DR
 

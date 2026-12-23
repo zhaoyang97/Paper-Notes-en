@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 67d16c16521b8534
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaTIM: Measuring Latent Token-to-Token Interactions in Mamba Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.15612](https://arxiv.org/abs/2502.15612)  
 **Code**: [https://github.com/deep-spin/latim](https://github.com/deep-spin/latim)  
 **Area**: Other  
-**Keywords**: State Space Models, Mamba, Interpretability, Token Interaction Decomposition, Attention Attribution
+**Keywords**: State Space Models, Mamba, Interpretability, Token Interaction Decomposition, Attention Attribution  
+**Web**: [https://en.papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/](https://en.papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/)  
 
 ## TL;DR
 

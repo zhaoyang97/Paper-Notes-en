@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cfba434018d8514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/when_identity_skews_debate_anonymization_for_bias-reduced_multi-agent_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/when_identity_skews_debate_anonymization_for_bias-reduced_multi-agent_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Identity Skews Debate: Anonymization for Bias-Reduced Multi-Agent Reasoning
 
 **Conference**: ACL 2024 (Note: Input listed ACL 2026, translated as per input data)
 **arXiv**: [2510.07517](https://arxiv.org/abs/2510.07517)
 **Code**: https://github.com/deeplearning-wisc/MAD-identity-bias
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Debate, Identity Bias, Anonymization, Conformity, Self-Bias
+**Keywords**: Multi-Agent Debate, Identity Bias, Anonymization, Conformity, Self-Bias  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/when_identity_skews_debate_anonymization_for_bias-reduced_multi-agent_reasoning/](https://en.papernotes.org/ACL2026/llm_agent/when_identity_skews_debate_anonymization_for_bias-reduced_multi-agent_reasoning/)  
 
 ## TL;DR
 This paper points out that LLMs in multi-agent debates change their stances based on "who said it" rather than "what was said," and quantifies and mitigates this identity-driven bias through response anonymization and the Identity Bias Coefficient (IBC).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e632192ad6b1466
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge is Overrated: A Zero-Knowledge ML and Cryptographic Hashing-Based Framework for Verifiable, Low Latency Inference at the LHC
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.12592](https://arxiv.org/abs/2511.12592)  
 **Code**: [PHAZE](https://zenodo.org/records/17370252) (open source)  
 **Area**: Physics
-**Keywords**: zero-knowledge proof, LHC trigger, early-exit, cryptographic hashing, verifiable inference
+**Keywords**: zero-knowledge proof, LHC trigger, early-exit, cryptographic hashing, verifiable inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/](https://en.papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/)  
 
 ## TL;DR
 This paper proposes PHAZE, a framework that combines cryptographic hashing (Rabin fingerprinting) and zero-knowledge machine learning (zkML) to enable verifiable early-exit inference at LHC trigger latency, achieving a theoretical online latency of ~152–253 ns while providing built-in anomaly detection capability.

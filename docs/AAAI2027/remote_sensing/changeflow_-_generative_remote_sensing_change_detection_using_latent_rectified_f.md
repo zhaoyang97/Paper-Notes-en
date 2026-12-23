@@ -12,6 +12,9 @@ tags:
 content_hash: 720cfec6d9987060
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChangeFlow - Generative Remote Sensing Change Detection Using Latent Rectified Flow
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 720cfec6d9987060
 **Code**: [https://blaz-r.github.io/changeflow_cd](https://blaz-r.github.io/changeflow_cd)  
 **Area**: Remote Sensing  
 **Keywords**: remote sensing change detection, rectified flow, latent space, bi-temporal features, sampling-based ensembling  
+**Web**: [https://en.papernotes.org/AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f/](https://en.papernotes.org/AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe223d5630e375bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # G2D: Boosting Multimodal Learning with Gradient-Guided Distillation
 
 **Conference**: ICCV 2025  
 **arXiv**: [2506.21514](https://arxiv.org/abs/2506.21514)  
 **Code**: [GitHub](https://github.com/rakib062/G2D)  
 **Area**: Multimodal VLM / Modality Imbalance / Knowledge Distillation  
-**Keywords**: modality imbalance, knowledge distillation, gradient modulation, sequential modality prioritization, multimodal fusion
+**Keywords**: modality imbalance, knowledge distillation, gradient modulation, sequential modality prioritization, multimodal fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/](https://en.papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/)  
 
 ## TL;DR
 This paper proposes G2D (Gradient-Guided Distillation), which addresses the modality imbalance problem in multimodal learning by combining feature distillation and logit distillation from unimodal teachers to a multimodal student, together with a Sequential Modality Prioritization (SMP) gradient modulation strategy guided by unimodal teacher confidence scores. G2D achieves 85.89% accuracy on CREMA-D, surpassing all state-of-the-art methods focused on modality imbalance.

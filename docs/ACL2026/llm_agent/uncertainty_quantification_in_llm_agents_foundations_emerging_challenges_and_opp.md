@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a0c2a551330e134b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.05073](https://arxiv.org/abs/2602.05073)  
 **Code**: [Project Homepage](https://agentuq.github.io/)  
 **Area**: LLM Agent / Uncertainty Quantification  
-**Keywords**: Uncertainty Quantification, LLM Agent, Dynamic Bayesian Network, Trajectory Uncertainty, Interactive Reasoning
+**Keywords**: Uncertainty Quantification, LLM Agent, Dynamic Bayesian Network, Trajectory Uncertainty, Interactive Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/](https://en.papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/)  
 
 ## TL;DR
 

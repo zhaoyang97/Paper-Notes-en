@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9e0f0de53b59ae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/contrastive_representation_regularization_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/contrastive_representation_regularization_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Representation Regularization for Vision-Language-Action Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.01711](https://arxiv.org/abs/2510.01711)  
 **Code**: To be confirmed  
 **Area**: Robotics / VLA / Representation Learning  
-**Keywords**: Vision-Language-Action Models, Proprioceptive Contrastive Learning, Representation Regularization, view cutoff, GR00T
+**Keywords**: Vision-Language-Action Models, Proprioceptive Contrastive Learning, Representation Regularization, view cutoff, GR00T  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/contrastive_representation_regularization_for_vision-language-action_models/](https://en.papernotes.org/ICML2026/robotics/contrastive_representation_regularization_for_vision-language-action_models/)  
 
 ## TL;DR
 The authors observe that representations in VLA models inherited from VLMs are dominated by visual appearance and are insensitive to robot proprioceptive states. They propose Robot State-aware Contrastive Loss (RS-CL), which uses the Euclidean distance between proprioceptive states as "soft contrastive labels" to reshape representations. Combined with "view cutoff" feature-level augmentation, this method achieves a SOTA success rate of 69.7% on RoboCasa-Kitchen using GR00T N1.5 and improves success rates from 45.0% to 58.3% on real-world Franka pick-and-place tasks.

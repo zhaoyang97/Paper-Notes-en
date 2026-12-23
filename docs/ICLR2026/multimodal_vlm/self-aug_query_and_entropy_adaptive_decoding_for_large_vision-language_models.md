@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0641f6ce793bf71a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Aug: Query and Entropy Adaptive Decoding for Large Vision-Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13315](https://arxiv.org/abs/2510.13315)  
 **Code**: [https://eunwooim.github.io/selfaug](https://eunwooim.github.io/selfaug)  
 **Area**: Multimodal VLM / Decoding Strategy  
-**Keywords**: visual contrastive decoding, hallucination mitigation, self-augmentation, entropy-aware thresholding, training-free
+**Keywords**: visual contrastive decoding, hallucination mitigation, self-augmentation, entropy-aware thresholding, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/)  
 
 ## TL;DR
 This paper proposes Self-Aug, a training-free decoding strategy that utilizes Self-Augmented Selection (SAS) Prompting to allow LVLMs to dynamically select visual augmentations aligned with query semantics using their own knowledge. It also introduces the Sparsity-Adaptive Thresholding (SAT) algorithm, which utilizes the full entropy information of the output distribution to dynamically adjust the candidate vocabulary size. Self-Aug consistently outperforms existing contrastive decoding methods across 5 LVLMs and 7 benchmarks.

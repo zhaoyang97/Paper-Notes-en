@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d67cc3227f07ffc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/navigating_large-scale_document_collections_mudabench_for_multi-document_analyti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/navigating_large-scale_document_collections_mudabench_for_multi-document_analyti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Navigating Large-Scale Document Collections: MuDABench for Multi-Document Analytical QA
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.22239](https://arxiv.org/abs/2604.22239)  
 **Code**: https://github.com/Zhanli-Li/MuDABench  
 **Area**: Information Retrieval / Multi-Document QA / Document Intelligence  
-**Keywords**: Multi-Document Analytical QA, RAG Evaluation, Financial Documents, Metadata Planning, Agent Workflow
+**Keywords**: Multi-Document Analytical QA, RAG Evaluation, Financial Documents, Metadata Planning, Agent Workflow  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/navigating_large-scale_document_collections_mudabench_for_multi-document_analyti/](https://en.papernotes.org/ACL2026/information_retrieval/navigating_large-scale_document_collections_mudabench_for_multi-document_analyti/)  
 
 ## TL;DR
 This paper introduces MuDABench, shifting multi-document QA from "finding relevant snippets" to "extraction, aggregation, and quantitative analysis over large-scale semi-structured collections." It demonstrates that vanilla RAG struggle even with increased recall, while metadata-aware multi-agent workflows significantly improve results but still trail human experts.

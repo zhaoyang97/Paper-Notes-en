@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e263146cdbdfbb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/stead_robust_provably_secure_linguistic_steganography_with_diffusion_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/stead_robust_provably_secure_linguistic_steganography_with_diffusion_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEAD: Robust Provably Secure Linguistic Steganography with Diffusion Language Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.14778](https://arxiv.org/abs/2601.14778)  
 **Code**: [GitHub](https://github.com/7-yaya/STEAD)  
 **Area**: Image Segmentation
-**Keywords**: linguistic steganography, diffusion language model, provable security, robustness, error-correcting codes
+**Keywords**: linguistic steganography, diffusion language model, provable security, robustness, error-correcting codes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/stead_robust_provably_secure_linguistic_steganography_with_diffusion_language_mo/](https://en.papernotes.org/NeurIPS2025/segmentation/stead_robust_provably_secure_linguistic_steganography_with_diffusion_language_mo/)  
 
 ## TL;DR
 

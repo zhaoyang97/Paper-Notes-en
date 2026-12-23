@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cedc1510469ee9e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GIT-BO: High-Dimensional Bayesian Optimization with Tabular Foundation Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9iTdKS4SRQ](https://openreview.net/forum?id=9iTdKS4SRQ)  
 **Code**: To be released  
 **Area**: High-Dimensional Bayesian Optimization / Tabular Foundation Models  
-**Keywords**: High-Dimensional Bayesian Optimization, TabPFN, Tabular Foundation Models, Active Subspace, UCB
+**Keywords**: High-Dimensional Bayesian Optimization, TabPFN, Tabular Foundation Models, Active Subspace, UCB  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/](https://en.papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/)  
 
 ## TL;DR
 GIT-BO utilizes a frozen TabPFN v2 as a zero-training Bayesian optimization surrogate model, estimates a low-dimensional active subspace from the gradients of its predictive mean, and performs point selection using UCB within this subspace. It achieves a superior performance-time trade-off compared to various GP-based high-dimensional BO methods on synthetic and engineering optimization tasks up to 500 dimensions.

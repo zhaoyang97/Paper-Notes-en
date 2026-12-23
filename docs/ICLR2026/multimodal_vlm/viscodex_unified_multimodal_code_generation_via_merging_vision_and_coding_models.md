@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60db2ce973e2bb12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hUXzPauNEM](https://openreview.net/forum?id=hUXzPauNEM)  
 **Code**: https://github.com/JackLingjie/VisCodex  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Code Generation, Model Merging, Task Vectors, Instruction Tuning Data, Vision-to-Code
+**Keywords**: Multimodal Code Generation, Model Merging, Task Vectors, Instruction Tuning Data, Vision-to-Code  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/)  
 
 ## TL;DR
 VisCodex utilizes "task vectors" to arithmetically merge a powerful code LLM into the language backbone of a Vision-Language Model (VLM), while keeping the vision encoder and projection layer frozen. Combined with a self-constructed 598k multimodal coding dataset (MCD) for supervised fine-tuning, the MLLM retains vision understanding while gaining strong coding capabilities. It achieves open-source SOTA on UI-to-code and chart-to-code tasks, approaching GPT-4o performance.

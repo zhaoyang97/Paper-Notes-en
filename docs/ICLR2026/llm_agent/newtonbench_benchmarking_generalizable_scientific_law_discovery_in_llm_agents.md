@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 663c107c9c7a6b54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.07172](https://arxiv.org/abs/2510.07172)  
 **Code**: Available  
 **Area**: LLM Agent  
-**Keywords**: Scientific discovery, benchmark, counterfactual physical laws, symbolic regression, interactive exploration
+**Keywords**: Scientific discovery, benchmark, counterfactual physical laws, symbolic regression, interactive exploration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/](https://en.papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/)  
 
 ## TL;DR
 NewtonBench is proposed as a benchmark for scientific law discovery featuring 324 tasks across 12 physical domains. It generates novel, memorization-resistant tasks via "counterfactual law shifts," requiring agents to discover hidden physical equations through interactive experimental exploration. Results show GPT-5 performs best (75.9% symbolic accuracy) but degrades sharply in complex systems (40.3%), and code tools unexpectedly yield negative effects for strong models.

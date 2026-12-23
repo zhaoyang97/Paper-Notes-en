@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4abe8910d478d7e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Safe Mechanical Ventilation Using Offline RL With Hybrid Actions and Clinically Aligned Rewards
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.14375v2](https://arxiv.org/abs/2506.14375v2)  
 **Code**: [Available](https://github.com/NIMI-research/intellilung-advancing-mechanical-ventilation)  
 **Area**: Medical AI / Offline Reinforcement Learning
-**Keywords**: Offline reinforcement learning, mechanical ventilation, hybrid action space, clinical reward design, ICU decision support
+**Keywords**: Offline reinforcement learning, mechanical ventilation, hybrid action space, clinical reward design, ICU decision support  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/](https://en.papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/)  
 
 ## TL;DR
 This paper addresses the problem of optimizing mechanical ventilation (MV) settings in the ICU via offline RL. A hybrid action space approach (HybridIQL/HybridEDAC) is proposed to avoid distributional shift caused by conventional discretization. Clinically aligned reward functions are introduced based on ventilator-free days (VFD) and physiological safety ranges, with multi-objective optimization used to select the optimal reward. The number of optimizable ventilation parameters is scaled from 2–3 to 6, and HybridIQL achieves the best balance between performance and policy coverage.

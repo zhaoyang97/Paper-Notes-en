@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cf34171dd5a172c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden Error Awareness in Chain-of-Thought Reasoning: The Signal Is Diagnostic, Not Causal
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09502](https://arxiv.org/abs/2605.09502)  
 **Code**: Key code snippets provided in the paper appendix  
 **Area**: LLM Reasoning / Mechanistic Interpretability / CoT Faithfulness  
-**Keywords**: Chain-of-Thought, Hidden State Probing, Error Detection, Activation Steering, Causal Intervention
+**Keywords**: Chain-of-Thought, Hidden State Probing, Error Detection, Activation Steering, Causal Intervention  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/](https://en.papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/)  
 
 ## TL;DR
 Using a simple logistic regression probe on the hidden states of an LLM during Chain-of-Thought (CoT) generation can predict whether the entire reasoning process will fail with an AUROC of 0.95 (0.79 starting from the very first step). In contrast, a classifier trained on the surface text only achieves 0.59. However, four types of interventions (activation steering, probe-guided best-of-N, self-correction, and activation patching) all failed—indicating that this error signal is "diagnostic" rather than "causal."

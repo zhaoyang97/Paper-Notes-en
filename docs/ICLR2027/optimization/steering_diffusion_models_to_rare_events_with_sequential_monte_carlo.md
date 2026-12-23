@@ -14,13 +14,17 @@ content_hash: 467f5695e405c319
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Diffusion Models to Rare Events with Sequential Monte Carlo
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.08652](https://arxiv.org/abs/2610.08652)  
 **OpenReview**: [https://openreview.net/forum?id=8k8TDJiXMj](https://openreview.net/forum?id=8k8TDJiXMj)  
 **Area**: Optimization  
-**Keywords**: Diffusion Model, Rare-Event Sampling, Sequential Monte Carlo, Inference-Time Guidance, Probability Estimation
+**Keywords**: Diffusion Model, Rare-Event Sampling, Sequential Monte Carlo, Inference-Time Guidance, Probability Estimation  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/](https://en.papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/)  
 
 ## TL;DR
 This paper introduces DireSMC, a training-free Sequential Monte Carlo scheme built directly onto the denoising bridge of a pretrained diffusion model using a smooth Gaussian-CDF event reward and closed-form Tweedie look-ahead guidance, jointly producing conditional rare-event samples and unbiased probability estimates with $9\times$ to $1413\times$ net speed-ups over crude Monte Carlo on a climate emulator at rarities from $10^{-3}$ to $10^{-5}$.

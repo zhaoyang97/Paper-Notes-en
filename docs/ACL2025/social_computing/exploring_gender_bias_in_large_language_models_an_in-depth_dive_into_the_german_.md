@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 180343fddf57aef3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Gender Bias in Large Language Models: An In-depth Dive into the German Language
 
 **Conference**: ACL 2025 (GeBNLP Workshop)  
 **arXiv**: [2507.16557](https://arxiv.org/abs/2507.16557)  
 **Code**: [https://github.com/rwth-i6/Gender-Bias-in-German-LLMs](https://github.com/rwth-i6/Gender-Bias-in-German-LLMs)  
 **Area**: Social Computing  
-**Keywords**: Gender Bias, German, Large Language Models, Bias Evaluation, Multilingual
+**Keywords**: Gender Bias, German, Large Language Models, Bias Evaluation, Multilingual  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/](https://en.papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/)  
 
 ## TL;DR
 

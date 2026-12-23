@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99ca17534b02d734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparing the learning dynamics of in-context learning and fine-tuning in language models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cJAtzOcAnd](https://openreview.net/forum?id=cJAtzOcAnd)
 **Code**: https://github.com/basile6/ICLvsSFT  
 **Area**: Interpretability / Mechanistic Analysis  
-**Keywords**: In-context learning, supervised fine-tuning, learning dynamics, inductive bias, representation collapse
+**Keywords**: In-context learning, supervised fine-tuning, learning dynamics, inductive bias, representation collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/](https://en.papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/)  
 
 ## TL;DR
 The authors treat In-Context Learning (ICL) and Supervised Fine-Tuning (SFT) as two "learning algorithms" and compare their learning trajectories and internal representations shot-by-shot on a geometrically controllable 2D linear classification toy task. They find that while both achieve similar generalization accuracy, their mechanisms differ significantly: ICL preserves rich input representations but carries stronger pre-training priors (numerical comparison, pattern matching), whereas SFT collapses representations along the label axis, resulting in higher confidence but greater brittleness.

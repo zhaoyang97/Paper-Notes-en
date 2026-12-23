@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac429a0fe4be5b2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partial Soft-Matching Distance for Neural Representational Comparison with Partial Unit Correspondence
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=peMOI4RjmJ](https://openreview.net/forum?id=peMOI4RjmJ)  
 **Code**: https://github.com/NeuroML-Lab/partial-metric/  
 **Area**: Representational Similarity / Interpretability  
-**Keywords**: Representational Similarity, Optimal Transport, Partial Matching, Neuronal Correspondence, fMRI
+**Keywords**: Representational Similarity, Optimal Transport, Partial Matching, Neuronal Correspondence, fMRI  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/](https://en.papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/)  
 
 ## TL;DR
 This paper generalizes "soft-matching distance" to **partial optimal transport**, allowing a portion of neurons to remain unmatched. This approach finds robust unit-level correspondences between neural populations containing noise or missing counterparts. It uses an L-curve heuristic to automatically select the optimal matching mass. Results in simulations, cross-subject fMRI alignment, and deep network neuron ranking show significant improvements over standard soft-matching that forces full correspondence.

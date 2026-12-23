@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a15601cd0454c3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Part-level Semantic-guided Contrastive Learning for Fine-grained Visual Classification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Bzmb5LeCKx](https://openreview.net/forum?id=Bzmb5LeCKx)  
 **Code**: https://github.com/joker-lin9/PSCL  
 **Area**: Fine-grained Visual Classification / Vision-Language Contrastive Learning / Part Localization  
-**Keywords**: Fine-grained Classification, ClearCLIP, Part Localization, Multi-granularity Text, Contrastive Learning
+**Keywords**: Fine-grained Classification, ClearCLIP, Part Localization, Multi-granularity Text, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/](https://en.papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/)  
 
 ## TL;DR
 PSCL utilizes ClearCLIP to decouple "region selection" and "region representation" into two separate branches. Combined with multi-scale multi-part progressive reasoning and a vision-language contrastive loss incorporating intermediate-granularity categories, it achieves SOTA or highly competitive accuracy across five FGVC datasets.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dec9f20ceae53d63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/pcf-lift_panoptic_lifting_by_probabilistic_contrastive_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/pcf-lift_panoptic_lifting_by_probabilistic_contrastive_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCF-Lift: Panoptic Lifting by Probabilistic Contrastive Fusion
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: dec9f20ceae53d63
 **Code**: [GitHub](https://github.com/Runsong123/PCF-Lift)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Panoptic Lifting, Probabilistic Feature Embedding, Contrastive Learning, Multi-view Fusion, NeRF  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/pcf-lift_panoptic_lifting_by_probabilistic_contrastive_fusion/](https://en.papernotes.org/ECCV2024/3d_understanding/pcf-lift_panoptic_lifting_by_probabilistic_contrastive_fusion/)  
 
 ## TL;DR
 

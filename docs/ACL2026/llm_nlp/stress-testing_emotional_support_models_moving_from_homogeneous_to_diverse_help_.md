@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9a715c229a3843a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/stress-testing_emotional_support_models_moving_from_homogeneous_to_diverse_help_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/stress-testing_emotional_support_models_moving_from_homogeneous_to_diverse_help_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stress-Testing Emotional Support Models: Moving from Homogeneous to Diverse Help Seekers
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 9a715c229a3843a7
 **Code**: None  
 **Area**: LLM (Other)  
 **Keywords**: Emotional Support Models, Seeker Simulator, Controllable Evaluation, MoE Routing, Stress-Testing  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/stress-testing_emotional_support_models_moving_from_homogeneous_to_diverse_help_/](https://en.papernotes.org/ACL2026/llm_nlp/stress-testing_emotional_support_models_moving_from_homogeneous_to_diverse_help_/)  
 
 ## TL;DR
 This paper constructs nine-dimensional seeker profiles using Reddit emotional support dialogues and trains a controllable seeker simulator using LoRA-MoE with behavioral routing. This enables interactive stress-testing of emotional support models on more realistic, difficult, and diverse seeker populations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02438126c8240073
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMFace-DiT: A Dual-Stream Diffusion Transformer for High-Fidelity Multimodal Face Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Krishnamurthy_MMFace-DiT_A_Dual-Stream_Diffusion_Transformer_for_High-Fidelity_Multimodal_Face_Generation_CVPR_2026_paper.html)  
 **Code**: Project Page vcbsl/MMFace-DiT (The paper states that the code and dataset are open-sourced)  
 **Area**: Diffusion Models / Multimodal Controllable Face Generation  
-**Keywords**: Diffusion Transformer, Dual-stream fusion, RoPE Attention, Multimodal controllable generation, Face synthesis
+**Keywords**: Diffusion Transformer, Dual-stream fusion, RoPE Attention, Multimodal controllable generation, Face synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/](https://en.papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/)  
 
 ## TL;DR
 MMFace-DiT utilizes a dual-stream DiT that **parallelly and equally processes** a "text semantic stream" and a "mask/sketch spatial stream" within the same Transformer. Through layer-wise deep fusion using shared RoPE attention and a Modality Embedder that allows switching between mask/sketch conditions without retraining, the model improves FID and other metrics by approximately 40% compared to 6 SOTA methods in both text+mask and text+sketch controllable face generation.

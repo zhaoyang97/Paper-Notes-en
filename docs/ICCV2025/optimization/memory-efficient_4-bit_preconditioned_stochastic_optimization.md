@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dc7cad86839f4429
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Efficient 4-bit Preconditioned Stochastic Optimization
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.10663](https://arxiv.org/abs/2412.10663)  
 **Code**: To be confirmed  
 **Area**: Optimization / Preconditioned Stochastic Optimization
-**Keywords**: Shampoo, quantization, Cholesky decomposition, error feedback, low-precision optimizer, memory-efficient training
+**Keywords**: Shampoo, quantization, Cholesky decomposition, error feedback, low-precision optimizer, memory-efficient training  
+**Web**: [https://en.papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/](https://en.papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/)  
 
 ## TL;DR
 

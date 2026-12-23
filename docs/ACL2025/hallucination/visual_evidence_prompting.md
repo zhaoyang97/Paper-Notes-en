@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f3ea2e0c08e297e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/visual_evidence_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/visual_evidence_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Evidence Prompting Mitigates Hallucinations in Large Vision-Language Models
 
 **Conference**: ACL 2025 (Long Paper)  
 **Code**: Unreleased  
 **Area**: Hallucination Detection  
 **Keywords**: LVLM Hallucination, Visual Evidence Prompting, Small Model assisting Large Model, Object Detection, Scene Graph Generation  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/visual_evidence_prompting/](https://en.papernotes.org/ACL2025/hallucination/visual_evidence_prompting/)  
 
 ## TL;DR
 This paper proposes Visual Evidence Prompting (VEP), which uses the outputs of small vision expert models (such as object detectors and scene graph generators) as textualized "visual evidence" input for LVLMs. This training-free approach significantly reduces hallucinations across 11 LVLMs—improving LLaVA-1.5 by 7.2% and Claude 3 by 12.1% on the POPE benchmark.

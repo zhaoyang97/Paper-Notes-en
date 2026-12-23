@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4264140af3ecf89a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flowing from Words to Pixels: A Noise-Free Framework for Cross-Modality Evolution
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.15213](https://arxiv.org/abs/2412.15213)  
 **Code**: [https://cross-flow.github.io/](https://cross-flow.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Cross-modality generation, Flow Matching, text-to-image, noise-free source distribution, variational encoder
+**Keywords**: Cross-modality generation, Flow Matching, text-to-image, noise-free source distribution, variational encoder  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/](https://en.papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/)  
 
 ## TL;DR
 CrossFlow is proposed, a general cross-modality Flow Matching framework that directly evolves from the data distribution of one modality to that of another (instead of starting from noise) without cross-attention conditioning mechanisms. It slightly outperforms standard Flow Matching baselines in text-to-image generation and demonstrates superior scaling properties regarding model size and training steps.

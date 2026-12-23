@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f16b65595481b439
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hist2Style: Histogram-Guided Stylization with Bilateral Grids
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Galor_Hist2Style_Histogram-Guided_Stylization_with_Bilateral_Grids_CVPR_2026_paper.html)  
 **Code**: Project page dgalor.github.io/hist2style/ (the paper does not provide an explicit repository link)  
 **Area**: Image Generation / Photorealistic Style Transfer  
-**Keywords**: Photorealistic Style Transfer, Bilateral Grids, Histogram Conditioning, Model Distillation, Real-time Color Grading
+**Keywords**: Photorealistic Style Transfer, Bilateral Grids, Histogram Conditioning, Model Distillation, Real-time Color Grading  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/](https://en.papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/)  
 
 ## TL;DR
 Hist2Style distills a large image editing model into a lightweight network with only 1.5M parameters. By utilizing "bilateral grids + color histogram conditioning," it constrains style transfer to locally affine tone/color transformations. This approach preserves content structure and eliminates hallucinations while achieving real-time performance at high resolutions and enabling interactive color grading via direct histogram manipulation.

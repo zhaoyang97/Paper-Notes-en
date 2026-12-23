@@ -11,6 +11,10 @@ tags:
   - Netlist Generation
 content_hash: 7e038061657a7b21
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/graph_learning/circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/graph_learning/circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt
 
 **Conference**: AAAI2027 (acceptance reported by the authors only)  
@@ -18,6 +22,7 @@ content_hash: 7e038061657a7b21
 **Code**: [https://github.com/touhid314/CircuitFormer](https://github.com/touhid314/CircuitFormer)  
 **Area**: Graph Learning  
 **Keywords**: analog circuit topology, graph tokenization, graph grammar, netlist generation  
+**Web**: [https://en.papernotes.org/AAAI2027/graph_learning/circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l/](https://en.papernotes.org/AAAI2027/graph_learning/circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l/)  
 
 ## TL;DR
 

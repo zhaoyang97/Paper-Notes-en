@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1292d16fc3f69a0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lingo_Research_Group at SemEval-2026 Task 9: Evaluating Prompt Variants for Polarization Detection
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.03334](https://arxiv.org/abs/2606.03334)  
 **Code**: None  
 **Area**: Multilingual NLP / Social Issue Text Classification / Prompting  
-**Keywords**: Multilingual Classification, Polarization Detection, Prompt Engineering, SemEval, Social Issues
+**Keywords**: Multilingual Classification, Polarization Detection, Prompt Engineering, SemEval, Social Issues  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/](https://en.papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/)  
 
 ## TL;DR
 This SemEval-2026 Task 9 system paper utilizes Gemma3-27B and 12 types of English prompt variants to perform online polarization detection across 22 languages. It finds that prompt-only methods effectively complete coarse-grained binary classification but exhibit significant degradation in fine-grained multi-label tasks such as identifying polarization targets and manifestations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfae3ca50b4f0584
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/revisiting_orbital_minimization_method_for_neural_operator_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/revisiting_orbital_minimization_method_for_neural_operator_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Orbital Minimization Method for Neural Operator Decomposition
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21952](https://arxiv.org/abs/2510.21952)  
 **Code**: [GitHub](https://github.com/jongharyu/operator-omm)  
 **Area**: Optimization
-**Keywords**: Spectral Decomposition, Orbital Minimization Method, Eigenfunction Learning, Neural Operator, Self-Supervised Learning
+**Keywords**: Spectral Decomposition, Orbital Minimization Method, Eigenfunction Learning, Neural Operator, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/revisiting_orbital_minimization_method_for_neural_operator_decomposition/](https://en.papernotes.org/NeurIPS2025/optimization/revisiting_orbital_minimization_method_for_neural_operator_decomposition/)  
 
 ## TL;DR
 

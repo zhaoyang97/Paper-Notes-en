@@ -14,13 +14,17 @@ content_hash: 513d738925ccabaf
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Canzona: A Unified, Asynchronous, and Load-Balanced Framework for Distributed Matrix-based Optimizers
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.06079](https://arxiv.org/abs/2602.06079)  
 **OpenReview**: [https://openreview.net/forum?id=Pi6m3hGMbz](https://openreview.net/forum?id=Pi6m3hGMbz)  
 **Area**: LLM Efficiency  
-**Keywords**: Matrix-based Optimizers, Distributed Training, Load Balancing, ZeRO-1, Tensor Parallelism
+**Keywords**: Matrix-based Optimizers, Distributed Training, Load Balancing, ZeRO-1, Tensor Parallelism  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri/](https://en.papernotes.org/ICLR2027/llm_efficiency/canzona_a_unified_asynchronous_and_load-balanced_framework_for_distributed_matri/)  
 
 ## TL;DR
 Canzona decouples logical optimizer-task assignment from physical parameter distribution through $\alpha$-balanced static partitioning for Data Parallelism and asynchronous micro-group scheduling for Tensor Parallelism, reconciling matrix-based optimizer atomicity with Megatron parallelism to achieve a 1.57× end-to-end speedup and 5.8× lower optimizer-step latency on Qwen3-32B across 256 GPUs without altering optimizer mathematics.

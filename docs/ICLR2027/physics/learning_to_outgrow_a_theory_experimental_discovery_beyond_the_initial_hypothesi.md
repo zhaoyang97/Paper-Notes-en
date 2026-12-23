@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 71a32db2f5de1e8f
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Outgrow a Theory: Experimental Discovery Beyond the Initial Hypothesis Space
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.07627](https://arxiv.org/abs/2610.07627)  
 **OpenReview**: [https://openreview.net/forum?id=Dtt178l9kS](https://openreview.net/forum?id=Dtt178l9kS)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Automated Scientific Discovery, Model-Class Revision, Joint Experimental Design, Anytime-Valid Testing, Dynamical System Identification
+**Keywords**: Automated Scientific Discovery, Model-Class Revision, Joint Experimental Design, Anytime-Valid Testing, Dynamical System Identification  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/](https://en.papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/)  
 
 ## TL;DR
 This paper introduces experimental model-class revision for shared structural misspecification by coupling a learned joint edit-experiment policy, a shared-parameter class-level distinguishability score, and anytime-valid sequential evidence, achieving 89.5% exact recovery across 400 held-out dynamical environments under a 32-experiment budget (+10.0 pp over the strongest matched baseline) and 88.0% open-set library-insufficiency detection.

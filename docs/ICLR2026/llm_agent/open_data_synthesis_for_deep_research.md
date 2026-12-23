@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a3e3c25bf93086d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open Data Synthesis for Deep Research
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2c9TjRbAib](https://openreview.net/forum?id=2c9TjRbAib)  
 **Code**: Open source (the paper claims to release the accompanying code and datasets)  
 **Area**: Agent / LLM Reasoning / Data Synthesis  
-**Keywords**: Agentic Search, Deep Research, Data Synthesis, Hierarchical Constraint Satisfaction, Verifiable QA
+**Keywords**: Agentic Search, Deep Research, Data Synthesis, Hierarchical Constraint Satisfaction, Verifiable QA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/](https://en.papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/)  
 
 ## TL;DR
 This paper proposes the InfoSeek data synthesis framework, formalizing the "deep research" task as a **Hierarchical Constraint Satisfaction Problem (HCSP)**. Using a two-stage "Diffusion–Retrospection" approach, it automatically grows research trees from seed webpages and retroactively weaves them into QA pairs requiring multi-layer reasoning with unique, verifiable answers. By training an InfoSeeker agent of only 3B parameters with 50k+ synthesized QA pairs and 16.5k trajectories, the model outperforms numerous larger open-source and even some closed-source systems on benchmarks like Multi-hop QA and BrowseComp-Plus.

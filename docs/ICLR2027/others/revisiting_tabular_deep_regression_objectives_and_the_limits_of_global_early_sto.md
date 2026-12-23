@@ -14,6 +14,9 @@ content_hash: 38c91c965889b27d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Tabular Deep Regression: Objectives and the Limits of Global Early Stopping
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=wfkAb1ORCz](https://openreview.net/forum?id=wfkAb1ORCz)  
 **Code**: [https://github.com/yandex-research/tabular-regression](https://github.com/yandex-research/tabular-regression)  
 **Area**: Others  
-**Keywords**: Tabular Deep Regression, Quantile Loss, Heteroskedastic Noise, Global Early Stopping, Adaptive Smoothing
+**Keywords**: Tabular Deep Regression, Quantile Loss, Heteroskedastic Noise, Global Early Stopping, Adaptive Smoothing  
+**Web**: [https://en.papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/](https://en.papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/)  
 
 ## TL;DR
 This paper benchmarks 18 regression objectives across 41 tabular datasets to show that quantile loss is the most consistent alternative to tuned MSE across backbones, uncovers how heteroskedastic noise causes conflicting optimal stopping epochs across uncertainty regions, and proposes Adaptive Quantile Regression (AdaQR) with input-dependent smoothing to mitigate this compromise.

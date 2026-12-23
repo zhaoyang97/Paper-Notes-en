@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82fb687655caa6c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointLoRA: Low-Rank Adaptation with Token Selection for Point Cloud Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.16023](https://arxiv.org/abs/2504.16023)  
 **Code**: [https://github.com/songw-zju/PointLoRA](https://github.com/songw-zju/PointLoRA)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Learning, Parameter-Efficient Fine-Tuning, LoRA, Token Selection, Pre-trained Models
+**Keywords**: Point Cloud Learning, Parameter-Efficient Fine-Tuning, LoRA, Token Selection, Pre-trained Models  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/](https://en.papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/)  
 
 ## TL;DR
 

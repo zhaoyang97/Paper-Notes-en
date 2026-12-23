@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39fb93e7a2844794
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/judging_the_judges_can_large_vision-language_models_fairly_evaluate_chart_compre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/judging_the_judges_can_large_vision-language_models_fairly_evaluate_chart_compre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.08468](https://arxiv.org/abs/2505.08468)  
 **Code**: [https://github.com/tahmedge/chart_lvlm_judge](https://github.com/tahmedge/chart_lvlm_judge)  
 **Area**: Multimodal & VLM  
-**Keywords**: LVLM-as-a-Judge, Chart Comprehension, Evaluation Benchmark, Vision-Language Model, Bias Analysis
+**Keywords**: LVLM-as-a-Judge, Chart Comprehension, Evaluation Benchmark, Vision-Language Model, Bias Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/judging_the_judges_can_large_vision-language_models_fairly_evaluate_chart_compre/](https://en.papernotes.org/ACL2025/vlm_reasoning/judging_the_judges_can_large_vision-language_models_fairly_evaluate_chart_compre/)  
 
 ## TL;DR
 

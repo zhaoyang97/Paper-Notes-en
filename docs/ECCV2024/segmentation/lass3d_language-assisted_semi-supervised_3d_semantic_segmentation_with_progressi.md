@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2d7391d4773fd9b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LASS3D: Language-Assisted Semi-Supervised 3D Semantic Segmentation with Progressive Unreliable Data Exploitation
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: 3D Vision / Semantic Segmentation  
-**Keywords**: Semi-Supervised Learning, 3D Point Cloud Segmentation, Large Vision-Language Models, Pseudo-labeling, Negative Learning
+**Keywords**: Semi-Supervised Learning, 3D Point Cloud Segmentation, Large Vision-Language Models, Pseudo-labeling, Negative Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/](https://en.papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)  
 
 ## TL;DR
 

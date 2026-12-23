@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 460e7624b16790d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Multi-Scale Molecular Conformer Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 460e7624b16790d3
 **Code**: [https://github.com/Taserita/MSGEN-Full](https://github.com/Taserita/MSGEN-Full)  
 **Area**: Computational Biology / Molecular Conformer Generation / Diffusion Generative Models  
 **Keywords**: Molecular Conformer Generation, Multi-scale Hierarchical Generation, Geometric Guidance, Molecular Upsampling, Diffusion Models, Plug-and-play Framework  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/](https://en.papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/)  
 
 ## TL;DR
 MSGEN decomposes molecular conformer generation into a multi-stage hierarchical process from "coarse scaffold to fine atoms." It utilizes the positions of key substructures generated in previous stages as geometric guidance and incorporates "molecular upsampling" that respects chemical connectivity to bridge scale gaps. This plug-and-play framework enables various generative models like GeoDiff, ET-Flow, and EBD to produce more stable and chemically reasonable conformations.

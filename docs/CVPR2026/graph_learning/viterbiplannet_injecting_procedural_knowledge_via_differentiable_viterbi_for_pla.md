@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0db964410364bc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/graph_learning/viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/graph_learning/viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViterbiPlanNet: Injecting Procedural Knowledge via Differentiable Viterbi for Planning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04265](https://arxiv.org/abs/2603.04265)  
 **Code**: [Project Page](https://gigi-g.github.io/ViterbiPlanNet/)  
 **Area**: Graph Learning  
-**Keywords**: Procedure Planning, Differentiable Viterbi, Procedural Knowledge Graph, Instructional Video, Structure-Aware Training
+**Keywords**: Procedure Planning, Differentiable Viterbi, Procedural Knowledge Graph, Instructional Video, Structure-Aware Training  
+**Web**: [https://en.papernotes.org/CVPR2026/graph_learning/viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla/](https://en.papernotes.org/CVPR2026/graph_learning/viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla/)  
 
 ## TL;DR
 

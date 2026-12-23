@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 417655bccffbd28f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/) for clean math rendering, diagrams, and cross-venue search.
+
 # DQA: Diagnostic Question Answering for IT Support
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05350](https://arxiv.org/abs/2604.05350)  
 **Code**: None  
 **Area**: Information Retrieval / Dialogue Systems  
-**Keywords**: Diagnostic QA, IT Support, RAG, Root Cause Analysis, Diagnostic State Tracking
+**Keywords**: Diagnostic QA, IT Support, RAG, Root Cause Analysis, Diagnostic State Tracking  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/](https://en.papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/)  
 
 ## TL;DR
 This paper proposes the DQA framework, which achieves systematic troubleshooting in enterprise IT support by maintaining a persistent diagnostic state and aggregating retrieval evidence at the root-cause level (instead of per-document processing). It improves the success rate from a 41.3% baseline to 78.7% and reduces the average number of turns from 8.4 to 3.9.

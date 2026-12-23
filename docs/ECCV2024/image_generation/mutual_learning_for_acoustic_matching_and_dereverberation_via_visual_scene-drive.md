@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 1f11f4d8dc1e1e0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/mutual_learning_for_acoustic_matching_and_dereverberation_via_visual_scene-drive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/mutual_learning_for_acoustic_matching_and_dereverberation_via_visual_scene-drive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mutual Learning for Acoustic Matching and Dereverberation via Visual Scene-driven Diffusion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10373](https://arxiv.org/abs/2407.10373)  
 **Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/mutual_learning_for_acoustic_matching_and_dereverberation_via_visual_scene-drive/](https://en.papernotes.org/ECCV2024/image_generation/mutual_learning_for_acoustic_matching_and_dereverberation_via_visual_scene-drive/)  
 
 ## TL;DR
 

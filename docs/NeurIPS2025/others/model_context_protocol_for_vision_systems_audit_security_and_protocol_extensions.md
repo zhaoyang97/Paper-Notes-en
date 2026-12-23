@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bb88eb0c9c9fac8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/model_context_protocol_for_vision_systems_audit_security_and_protocol_extensions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/model_context_protocol_for_vision_systems_audit_security_and_protocol_extensions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model Context Protocol for Vision Systems: Audit, Security, and Protocol Extensions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.22814](https://arxiv.org/abs/2509.22814)  
 **Code**: Coming soon (benchmark and validator suite)  
 **Area**: AI Systems / Protocol Security / Computer Vision Workflows
-**Keywords**: Model Context Protocol, vision system orchestration, protocol security, schema validation, multimodal agents
+**Keywords**: Model Context Protocol, vision system orchestration, protocol security, schema validation, multimodal agents  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/model_context_protocol_for_vision_systems_audit_security_and_protocol_extensions/](https://en.papernotes.org/NeurIPS2025/others/model_context_protocol_for_vision_systems_audit_security_and_protocol_extensions/)  
 
 ## TL;DR
 

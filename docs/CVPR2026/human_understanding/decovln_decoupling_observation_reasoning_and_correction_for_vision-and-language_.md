@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20eb89d6981341f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/decovln_decoupling_observation_reasoning_and_correction_for_vision-and-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/decovln_decoupling_observation_reasoning_and_correction_for_vision-and-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DecoVLN: Decoupling Observation, Reasoning, and Correction for Vision-and-Language Navigation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.13133](https://arxiv.org/abs/2603.13133)  
 **Code**: [Project Page](https://arxiv.org/abs/2603.13133) (Project Page and Code links provided)  
 **Area**: Human Understanding / Embodied Navigation  
-**Keywords**: Vision-and-Language Navigation, Adaptive Memory Optimization, Correction Fine-tuning, POMDP, Long-term Navigation
+**Keywords**: Vision-and-Language Navigation, Adaptive Memory Optimization, Correction Fine-tuning, POMDP, Long-term Navigation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/decovln_decoupling_observation_reasoning_and_correction_for_vision-and-language_/](https://en.papernotes.org/CVPR2026/human_understanding/decovln_decoupling_observation_reasoning_and_correction_for_vision-and-language_/)  
 
 ## TL;DR
 

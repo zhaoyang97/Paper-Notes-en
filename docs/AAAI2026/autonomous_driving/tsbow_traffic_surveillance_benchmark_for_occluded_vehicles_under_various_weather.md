@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f933577f951aaf21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/tsbow_traffic_surveillance_benchmark_for_occluded_vehicles_under_various_weather/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/tsbow_traffic_surveillance_benchmark_for_occluded_vehicles_under_various_weather/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSBOW: Traffic Surveillance Benchmark for Occluded Vehicles Under Various Weather Conditions
 
 **Conference**: AAAI2026
@@ -23,7 +26,8 @@ content_hash: f933577f951aaf21
 **Code**: [SKKUAutoLab/TSBOW](https://github.com/SKKUAutoLab/TSBOW)  
 **Authors**: Ngoc Doan-Minh Huynh, Duong Nguyen-Ngoc Tran, Long Hoang Pham et al. (Sungkyunkwan University)
 **Area**: Autonomous Driving
-**Keywords**: Object Detection, Traffic Surveillance, Benchmark Dataset, Occlusion Detection, Adverse Weather, CCTV
+**Keywords**: Object Detection, Traffic Surveillance, Benchmark Dataset, Occlusion Detection, Adverse Weather, CCTV  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/tsbow_traffic_surveillance_benchmark_for_occluded_vehicles_under_various_weather/](https://en.papernotes.org/AAAI2026/autonomous_driving/tsbow_traffic_surveillance_benchmark_for_occluded_vehicles_under_various_weather/)  
 
 ## TL;DR
 

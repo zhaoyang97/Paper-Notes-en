@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adcd326b5656c5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/continuous_3d_perception_model_with_persistent_state/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/continuous_3d_perception_model_with_persistent_state/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous 3D Perception Model with Persistent State
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12387](https://arxiv.org/abs/2501.12387)  
 **Code**: [cut3r.github.io](https://cut3r.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Online 3D Reconstruction, Continuous Perception, Recurrent State, Pointmap Prediction, Dynamic Scenes
+**Keywords**: Online 3D Reconstruction, Continuous Perception, Recurrent State, Pointmap Prediction, Dynamic Scenes  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/continuous_3d_perception_model_with_persistent_state/](https://en.papernotes.org/CVPR2025/3d_reconstruction/continuous_3d_perception_model_with_persistent_state/)  
 
 ## TL;DR
 

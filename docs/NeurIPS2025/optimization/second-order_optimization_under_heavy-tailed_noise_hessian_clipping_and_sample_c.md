@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d453167c01445d20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/second-order_optimization_under_heavy-tailed_noise_hessian_clipping_and_sample_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/second-order_optimization_under_heavy-tailed_noise_hessian_clipping_and_sample_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Second-Order Optimization Under Heavy-Tailed Noise: Hessian Clipping and Sample Complexity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10690](https://arxiv.org/abs/2510.10690)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: second-order optimization, heavy-tailed noise, Hessian clipping, sample complexity, high-probability convergence
+**Keywords**: second-order optimization, heavy-tailed noise, Hessian clipping, sample complexity, high-probability convergence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/second-order_optimization_under_heavy-tailed_noise_hessian_clipping_and_sample_c/](https://en.papernotes.org/NeurIPS2025/optimization/second-order_optimization_under_heavy-tailed_noise_hessian_clipping_and_sample_c/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 91b27d590a7fa436
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/difftod_diffusion_dialogue_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/difftod_diffusion_dialogue_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Planning with Diffusion Models for Target-Oriented Dialogue Systems
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 91b27d590a7fa436
 **Code**: [https://github.com/ninglab/DiffTOD](https://github.com/ninglab/DiffTOD)  
 **Area**: Image Generation  
 **Keywords**: Dialogue Planning, Diffusion Models, Target-Oriented Dialogue, Non-Sequential Planning, Trajectory Generation  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/difftod_diffusion_dialogue_planning/](https://en.papernotes.org/ACL2025/image_generation/difftod_diffusion_dialogue_planning/)  
 
 ## TL;DR
 DiffTOD models dialogue planning as a trajectory generation problem, leveraging a masked diffusion language model to achieve non-sequential dialogue planning. It designs three guidance mechanisms (word-level/semantic-level/search-based) to flexibly control the dialogue toward the target, significantly outperforming baselines in negotiation, recommendation, and chitchat scenarios.

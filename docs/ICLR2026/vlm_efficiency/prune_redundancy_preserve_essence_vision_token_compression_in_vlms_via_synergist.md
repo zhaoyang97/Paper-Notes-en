@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3afd08d3ec13dc49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prune Redundancy, Preserve Essence: Vision Token Compression in VLMs via Synergistic Importance-Diversity
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i36E5Ezm0H](https://openreview.net/forum?id=i36E5Ezm0H)  
 **Code**: https://github.com/ZhengyaoFang/PruneSID  
 **Area**: Multimodal VLM / VLM Efficiency  
-**Keywords**: Vision token compression, training-free, importance-diversity, semantic clustering, non-maximum suppression
+**Keywords**: Vision token compression, training-free, importance-diversity, semantic clustering, non-maximum suppression  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/](https://en.papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/)  
 
 ## TL;DR
 PRUNESID is a training-free vision token compression framework that balances token semantic importance and information diversity through a two-stage pipeline consisting of "Principal Semantic Component Analysis (PSCA) clustering + Intra-group Non-Maximum Suppression (NMS)". By dynamically allocating token budgets according to image complexity, it maintains 96.3% relative accuracy on LLaVA-1.5 with only 11.1% of tokens, and achieves 92.8% relative performance under extreme compression (5.6%) on LLaVA-NeXT.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf35c462e95b1807
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViDia2Std: A Parallel Corpus and Methods for Low-Resource Vietnamese Dialect-to-Standard Translation
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.10211](https://arxiv.org/abs/2603.10211)  
 **Code**: [GitHub](https://github.com/biuinvincible/ViDia2Std.git)  
 **Area**: Multilingual Translation
-**Keywords**: Vietnamese dialect, dialect normalization, low-resource language, parallel corpus, sequence-to-sequence model
+**Keywords**: Vietnamese dialect, dialect normalization, low-resource language, parallel corpus, sequence-to-sequence model  
+**Web**: [https://en.papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/](https://en.papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c6fb0ed969b83724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/video-ktr_reinforcing_video_reasoning_via_key_token_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/video-ktr_reinforcing_video_reasoning_via_key_token_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-KTR: Reinforcing Video Reasoning via Key Token Attribution
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19686](https://arxiv.org/abs/2601.19686)  
 **Area**: Video Understanding  
-**Keywords**: Video Reasoning, Reinforcement Learning, Token Attribution, Multimodal LLM, GRPO
+**Keywords**: Video Reasoning, Reinforcement Learning, Token Attribution, Multimodal LLM, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/video-ktr_reinforcing_video_reasoning_via_key_token_attribution/](https://en.papernotes.org/ICLR2026/video_understanding/video-ktr_reinforcing_video_reasoning_via_key_token_attribution/)  
 
 ## TL;DR
 

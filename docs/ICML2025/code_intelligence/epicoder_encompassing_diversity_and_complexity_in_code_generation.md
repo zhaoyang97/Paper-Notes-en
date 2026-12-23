@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b25d65700012172f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EpiCoder: Encompassing Diversity and Complexity in Code Generation
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.04694](https://arxiv.org/abs/2501.04694)  
 **Code**: [microsoft/EpiCoder](https://github.com/microsoft/EpiCoder)  
 **Area**: Code Intelligence  
-**Keywords**: Code Generation, Feature Tree, Data Synthesis, Instruction Tuning, Code LLMs
+**Keywords**: Code Generation, Feature Tree, Data Synthesis, Instruction Tuning, Code LLMs  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/](https://en.papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/)  
 
 ## TL;DR
 

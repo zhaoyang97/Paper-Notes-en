@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ba04f37cfdd3ad6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedSIGHT: Towards Grounded Visual Comprehension in Medical Large Vision-Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06760](https://arxiv.org/abs/2606.06760)  
 **Code**: Public (The paper states "Code and model available at GitHub," please refer to the original text for the specific link)  
 **Area**: Multimodal VLM / Medical Imaging  
-**Keywords**: Medical Large Vision-Language Models, pixel-level grounding, regional codebook, unified segmentation and understanding, progressive training
+**Keywords**: Medical Large Vision-Language Models, pixel-level grounding, regional codebook, unified segmentation and understanding, progressive training  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/](https://en.papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/)  
 
 ## TL;DR
 MedSIGHT incorporates a "region perceiver" and a set of "modality-grouped regional codebooks" into a medical LVLM. This allows a single generative model to perform diagnostic reasoning while directly generating discrete region codes that are decoded into segmentation masks. Using only 72K instruction samples, it achieves SOTA performance simultaneously on both understanding and segmentation tasks.

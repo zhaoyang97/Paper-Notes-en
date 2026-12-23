@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e858ea98471a0c10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/incremental_transformer_neural_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/incremental_transformer_neural_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incremental Transformer Neural Processes
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.18955](https://arxiv.org/abs/2602.18955)  
 **Code**: https://github.com/philipmortimer/incTNP-code  
 **Area**: Time Series / Neural Processes  
-**Keywords**: Neural Processes, Causal Masking, KV Caching, Streaming Inference, Implicit Bayesianness
+**Keywords**: Neural Processes, Causal Masking, KV Caching, Streaming Inference, Implicit Bayesianness  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/incremental_transformer_neural_processes/](https://en.papernotes.org/ICML2026/time_series/incremental_transformer_neural_processes/)  
 
 ## TL;DR
 By incorporating causal masking and KV caching—mechanisms common in Large Language Models—into Transformer Neural Processes (TNP), the update cost for each new observation in streaming scenarios is reduced from $\mathcal{O}(N^2)$ to $\mathcal{O}(N)$. Combined with a "dense autoregressive training" strategy that covers all context lengths in a single forward pass, incTNP maintains or exceeds the performance of standard TNP, while its "implicit Bayesianness" (prediction consistency) remains comparable to permutation-invariant TNPs.

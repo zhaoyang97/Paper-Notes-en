@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e70890cf49b6359b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/gap_gaussianize_any_point_clouds_with_text_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/gap_gaussianize_any_point_clouds_with_text_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAP: Gaussianize Any Point Clouds with Text Guidance
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.05631](https://arxiv.org/abs/2508.05631)  
 **Code**: [Project Page](https://weiqi-zhang.github.io/GAP)  
 **Area**: Image Generation
-**Keywords**: Point Cloud to Gaussian, Text Guidance, Diffusion Model, Surface Anchoring, Appearance Generation
+**Keywords**: Point Cloud to Gaussian, Text Guidance, Diffusion Model, Surface Anchoring, Appearance Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/gap_gaussianize_any_point_clouds_with_text_guidance/](https://en.papernotes.org/ICCV2025/image_generation/gap_gaussianize_any_point_clouds_with_text_guidance/)  
 
 ## TL;DR
 

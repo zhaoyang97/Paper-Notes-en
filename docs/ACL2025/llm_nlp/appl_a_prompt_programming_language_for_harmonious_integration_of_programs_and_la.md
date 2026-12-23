@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c93a74eaa722d08c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/appl_a_prompt_programming_language_for_harmonious_integration_of_programs_and_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/appl_a_prompt_programming_language_for_harmonious_integration_of_programs_and_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # APPL: A Prompt Programming Language for Harmonious Integration of Programs and Large Language Model Prompts
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.13161](https://arxiv.org/abs/2406.13161)  
 **Code**: [https://github.com/appl-team/appl](https://github.com/appl-team/appl)  
 **Area**: LLM / Prompt Engineering  
-**Keywords**: Prompt Programming Language, LLM Workflows, Python Integration, Asynchronous Execution, Reproducibility
+**Keywords**: Prompt Programming Language, LLM Workflows, Python Integration, Asynchronous Execution, Reproducibility  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/appl_a_prompt_programming_language_for_harmonious_integration_of_programs_and_la/](https://en.papernotes.org/ACL2025/llm_nlp/appl_a_prompt_programming_language_for_harmonious_integration_of_programs_and_la/)  
 
 ## TL;DR
 This paper proposes APPL, a prompt programming language that seamlessly embeds LLM prompts into Python programs. It provides Python-native syntax, an asynchronous parallel runtime, and a traceable debugging module, simplifying the development and maintenance of complex LLM workflows.

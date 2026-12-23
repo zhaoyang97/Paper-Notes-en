@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 00deab11d274b654
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anti-Degradation Lifelong Multi-View Clustering
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 00deab11d274b654
 **Code**: https://github.com/lee-xingfeng/ALMC/  
 **Area**: Multi-View Clustering / Lifelong Learning  
 **Keywords**: Multi-view clustering, Lifelong learning, Null space projection, Knowledge degradation, Streaming views  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/](https://en.papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/)  
 
 ## TL;DR
 Addressing the "streaming views arriving over time" scenario, ALMC projects the prototypes of each new view onto the **null space** (orthogonal direction) of the old knowledge subspace before fusion. This mathematically ensures that new knowledge does not overwrite old knowledge, achieving SOTA results on six benchmarks (e.g., ALOI-10 ACC improved from 87.4% to 90.9%).

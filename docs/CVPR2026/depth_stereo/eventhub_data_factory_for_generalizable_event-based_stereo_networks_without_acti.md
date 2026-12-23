@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 780ecfc91bb24b1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # EventHub: Data Factory for Generalizable Event-Based Stereo Networks without Active Sensors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 780ecfc91bb24b1e
 **Code**: [https://bartn8.github.io/eventhub](https://bartn8.github.io/eventhub)  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Event camera, Stereo matching, Data factory, Novel view synthesis, Cross-modal distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/](https://en.papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/)  
 
 ## TL;DR
 This paper proposes EventHub, a data factory for event-based stereo matching training without LiDAR or other active sensor annotations. By generating proxy events and depth labels via novel view synthesis and transferring knowledge from RGB stereo models through cross-modal distillation, the trained event stereo models surpass LiDAR-supervised models in cross-domain generalization (reducing error by up to 50% on M3ED and MVSEC).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b45dd0fbcd4621a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoScan: Information-Efficient Visual Scanning via Resource-Adaptive Walks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b45dd0fbcd4621a9
 **Code**: [https://github.com/SIAT-CV-wuyifeng/Infoscan-ICLR2026](https://github.com/SIAT-CV-wuyifeng/Infoscan-ICLR2026)  
 **Area**: Efficient Visual Backbones / State Space Models (Mamba)  
 **Keywords**: Visual Mamba, Content-Adaptive Scanning, Information Theory, RL Scanning Strategy, High-Resolution Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/](https://en.papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/)  
 
 ## TL;DR
 InfoScan replaces the fixed raster or Hilbert scanning orders in Mamba-like visual backbones with content-adaptive paths. By quantifying the information of each patch via "entropy + local variance," it utilizes reinforcement learning to learn a scanning sequence that prioritizes information-dense regions, achieving higher accuracy with fewer parameters across classification, detection, and segmentation tasks.

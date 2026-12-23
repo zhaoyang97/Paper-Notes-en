@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48f552016a26083e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAPS: Preserving Vision-Language Representations via Module-Wise Proximity Scheduling for Better Vision-Language-Action Generalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MAPS_Preserving_Vision-Language_Representations_via_Module-Wise_Proximity_Scheduling_for_Better_CVPR_2026_paper.html)  
 **Code**: https://mapsvla.github.io (Project Page)  
 **Area**: Robotics / VLA Generalization  
-**Keywords**: VLA, Robust Fine-tuning, Catastrophic Forgetting, Projection Regularization, Module-wise Scheduling
+**Keywords**: VLA, Robust Fine-tuning, Catastrophic Forgetting, Projection Regularization, Module-wise Scheduling  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/](https://en.papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/)  
 
 ## TL;DR
 Addressing the issue where fine-tuning VLA models initialized from VLMs destroys pre-trained representations and compromises generalization, MAPS replaces the "global proximity constraint" in robust fine-tuning with a module-wise schedule that linearly decays from the vision encoder to the language layers. By keeping vision layers strictly tethered to pre-trained geometric priors while allowing action-oriented language layers to adapt freely—without adding parameters or data—OOD generalization is improved by up to 30% across SimplerEnv, CALVIN, LIBERO, and real-world Franka robots.

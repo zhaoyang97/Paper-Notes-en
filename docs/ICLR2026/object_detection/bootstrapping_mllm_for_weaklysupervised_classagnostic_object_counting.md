@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df03835f7e91174e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QUE0CuClXe](https://openreview.net/forum?id=QUE0CuClXe)  
 **Code**: https://github.com/viscom-tongji/WS-COC  
 **Area**: Object Counting / Multimodal VLM / Weakly Supervised Learning  
-**Keywords**: Class-agnostic counting, Weakly-supervised, MLLM, Conversational curriculum learning, Ranking optimization
+**Keywords**: Class-agnostic counting, Weakly-supervised, MLLM, Conversational curriculum learning, Ranking optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/](https://en.papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/)  
 
 ## TL;DR
 WS-COC is the first framework to utilize Multimodal Large Language Models (MLLM) for weakly-supervised class-agnostic object counting. Using only image-level total counts for supervision, it activates the counting capabilities of MLLMs through three simple strategies: "Binary Dialogue Tuning + Comparative Ranking Optimization + Global-Local Fusion." It approaches or even surpasses some fully-supervised methods using point-level supervision on four datasets, including FSC-147.

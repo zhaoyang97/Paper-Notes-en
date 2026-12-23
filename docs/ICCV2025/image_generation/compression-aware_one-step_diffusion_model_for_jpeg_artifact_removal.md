@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e733d4b89146c4b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/compression-aware_one-step_diffusion_model_for_jpeg_artifact_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/compression-aware_one-step_diffusion_model_for_jpeg_artifact_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compression-Aware One-Step Diffusion Model for JPEG Artifact Removal
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.09873](https://arxiv.org/abs/2502.09873)  
 **Code**: [github.com/jp-guo/CODiff](https://github.com/jp-guo/CODiff)  
 **Area**: Image Generation / Image Restoration
-**Keywords**: JPEG artifact removal, one-step diffusion model, compression prior, dual learning, image restoration
+**Keywords**: JPEG artifact removal, one-step diffusion model, compression prior, dual learning, image restoration  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/compression-aware_one-step_diffusion_model_for_jpeg_artifact_removal/](https://en.papernotes.org/ICCV2025/image_generation/compression-aware_one-step_diffusion_model_for_jpeg_artifact_removal/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0a0953fc732532e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/if_eleanor_rigby_had_met_chatgpt_a_study_on_loneliness_in_a_post-llm_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/if_eleanor_rigby_had_met_chatgpt_a_study_on_loneliness_in_a_post-llm_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # If Eleanor Rigby Had Met ChatGPT: A Study on Loneliness in a Post-LLM World
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.01617](https://arxiv.org/abs/2412.01617)  
 **Code**: [GitHub](https://github.com/adewynter/EleanorRigby)  
 **Area**: LLM/NLP  
-**Keywords**: loneliness, human-AI interaction, ChatGPT, toxicity, mental health, social impact
+**Keywords**: loneliness, human-AI interaction, ChatGPT, toxicity, mental health, social impact  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/if_eleanor_rigby_had_met_chatgpt_a_study_on_loneliness_in_a_post-llm_world/](https://en.papernotes.org/ACL2025/llm_nlp/if_eleanor_rigby_had_met_chatgpt_a_study_on_loneliness_in_a_post-llm_world/)  
 
 ## TL;DR
 

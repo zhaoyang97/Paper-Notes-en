@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3b4a69822f9b6f4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/cadreview_automatically_reviewing_cad_programs_with_error_detection_and_correcti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/cadreview_automatically_reviewing_cad_programs_with_error_detection_and_correcti/) for clean math rendering, diagrams, and cross-venue search.
+
 # CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22304](https://arxiv.org/abs/2505.22304)  
 **Code**: [Available](https://cgl-pro.github.io/cadreview)  
 **Area**: Others  
-**Keywords**: CAD program review, 3D modeling, multimodal large language models, error detection and correction, geometric component identification
+**Keywords**: CAD program review, 3D modeling, multimodal large language models, error detection and correction, geometric component identification  
+**Web**: [https://en.papernotes.org/ACL2025/others/cadreview_automatically_reviewing_cad_programs_with_error_detection_and_correcti/](https://en.papernotes.org/ACL2025/others/cadreview_automatically_reviewing_cad_programs_with_error_detection_and_correcti/)  
 
 ## TL;DR
 

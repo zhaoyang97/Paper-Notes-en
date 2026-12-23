@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1ae5e8b18a5c46c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_cross-modal_anchor_alignment_for_mitigating_error_accumulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_cross-modal_anchor_alignment_for_mitigating_error_accumulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Cross-Modal Anchor Alignment for Mitigating Error Accumulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Rethinking_Cross-Modal_Anchor_Alignment_for_Mitigating_Error_Accumulation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multi-modal VLM / Cross-modal Retrieval / Noisy Correspondence Learning  
-**Keywords**: Noisy Correspondence, Anchor Alignment, Fourier Transform, Soft Label Correction, Triplet Loss
+**Keywords**: Noisy Correspondence, Anchor Alignment, Fourier Transform, Soft Label Correction, Triplet Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_cross-modal_anchor_alignment_for_mitigating_error_accumulation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/rethinking_cross-modal_anchor_alignment_for_mitigating_error_accumulation/)  
 
 ## TL;DR
 Addressing a long-ignored error source in "noisy correspondence learning" for image-text retrieval—where clean anchor pairs themselves exhibit cross-modal inconsistency (anchor correlation discrepancy)—this paper uses Fourier Transform to align anchor representations in the frequency domain. Based on this, it performs geometry-aware soft label correction combined with a Semantic-Constrained Triplet loss to suppress error accumulation, consistently achieving SOTA retrieval accuracy across three datasets.

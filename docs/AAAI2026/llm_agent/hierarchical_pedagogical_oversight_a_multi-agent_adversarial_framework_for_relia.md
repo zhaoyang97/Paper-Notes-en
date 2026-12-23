@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d7c665465951a56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Pedagogical Oversight: A Multi-Agent Adversarial Framework for Reliable AI Tutoring
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.22496](https://arxiv.org/abs/2512.22496)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent adversarial framework, Educational AI, Sycophancy, Tutoring quality assessment, Debate protocol
+**Keywords**: Multi-agent adversarial framework, Educational AI, Sycophancy, Tutoring quality assessment, Debate protocol  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/](https://en.papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/)  
 
 ## TL;DR
 

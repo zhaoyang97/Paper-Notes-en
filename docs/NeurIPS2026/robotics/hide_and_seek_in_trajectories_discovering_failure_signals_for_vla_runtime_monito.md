@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: f3935d2e73d61960
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.30834](https://arxiv.org/abs/2605.30834)  
 **Code**: [https://github.com/wisc-sharonli-lab/hide-and-seek](https://github.com/wisc-sharonli-lab/hide-and-seek)  
 **Area**: Robotics  
-**Keywords**: Vision-Language-Action (VLA), Runtime Failure Detection, Coarsely Supervised Learning, Contrastive Learning, Conformal Prediction
+**Keywords**: Vision-Language-Action (VLA), Runtime Failure Detection, Coarsely Supervised Learning, Contrastive Learning, Conformal Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/](https://en.papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/)  
 
 ## TL;DR
 Hide-and-Seek formulates VLA failure detection as a coarsely supervised learning problem, utilizing dual-granularity inter- and intra-trajectory contrastive losses to isolate failure-indicative actions from trajectory-level supervision alone, delivering accurate, millisecond-level runtime monitoring and test-time policy steering via functional conformal prediction.

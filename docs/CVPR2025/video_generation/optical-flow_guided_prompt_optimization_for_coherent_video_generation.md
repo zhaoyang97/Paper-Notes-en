@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b04c1f86fc4f9b49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/optical-flow_guided_prompt_optimization_for_coherent_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/optical-flow_guided_prompt_optimization_for_coherent_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optical-Flow Guided Prompt Optimization for Coherent Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15540](https://arxiv.org/abs/2411.15540)  
 **Code**: [motionprompt.github.io](https://motionprompt.github.io/)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Video Diffusion Models, Temporal Consistency, Optical Flow Guidance, Prompt Optimization, Training-free
+**Keywords**: Video Diffusion Models, Temporal Consistency, Optical Flow Guidance, Prompt Optimization, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/optical-flow_guided_prompt_optimization_for_coherent_video_generation/](https://en.papernotes.org/CVPR2025/video_generation/optical-flow_guided_prompt_optimization_for_coherent_video_generation/)  
 
 ## TL;DR
 

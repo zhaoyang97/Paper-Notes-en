@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 600208d1ef86c701
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled Conformal Optimisation: Efficient Prediction Sets via Independent Tuning and Calibration
 
 **Conference**: ICML2026  
 **arXiv**: [2605.18354](https://arxiv.org/abs/2605.18354)  
 **Code**: No public link provided  
 **Area**: Uncertainty Quantification / Conformal Prediction / Bayesian Optimization  
-**Keywords**: Split Conformal Prediction, Bayesian Optimization, Marginal Coverage, Data Partitioning, Efficiency–Validity Decoupling
+**Keywords**: Split Conformal Prediction, Bayesian Optimization, Marginal Coverage, Data Partitioning, Efficiency–Validity Decoupling  
+**Web**: [https://en.papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/](https://en.papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/)  
 
 ## TL;DR
 This paper proposes DCO-Warmstart—a "train–tune–calibrate" tripartite Bayesian conformal optimization paradigm. By placing efficiency search on an independent tuning split and reserving the conformal quantile for an untouched calibration split, it achieves standard finite-sample marginal coverage guarantees on candidate structures of any size (even infinite) without requiring a confidence parameter $\delta$. Empirically, it typically produces smaller prediction sets than coupled calibration methods like CRC or BQ.

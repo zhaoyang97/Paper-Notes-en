@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e495d0c461f5add
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/plant_taxonomy_meets_plant_counting_a_fine-grained_taxonomic_dataset_for_countin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/plant_taxonomy_meets_plant_counting_a_fine-grained_taxonomic_dataset_for_countin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plant Taxonomy Meets Plant Counting: A Fine-Grained, Taxonomic Dataset for Counting Hundreds of Plant Species
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.21229](https://arxiv.org/abs/2603.21229)  
 **Code**: [https://github.com/tiny-smart/TPC-268](https://github.com/tiny-smart/TPC-268)  
 **Area**: Autonomous Driving  
-**Keywords**: Plant Counting, Class-Agnostic Counting, Taxonomic Hierarchy, Fine-grained Dataset, Density Estimation
+**Keywords**: Plant Counting, Class-Agnostic Counting, Taxonomic Hierarchy, Fine-grained Dataset, Density Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/plant_taxonomy_meets_plant_counting_a_fine-grained_taxonomic_dataset_for_countin/](https://en.papernotes.org/CVPR2026/autonomous_driving/plant_taxonomy_meets_plant_counting_a_fine-grained_taxonomic_dataset_for_countin/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6098fb7daed962ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/straighten_viscous_rectified_flow_via_noise_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/straighten_viscous_rectified_flow_via_noise_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Straighten Viscous Rectified Flow via Noise Optimization
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.10218](https://arxiv.org/abs/2507.10218)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Rectified Flow, Noise Optimization, Few-step Generation, Trajectory Straightening, Velocity Field
+**Keywords**: Rectified Flow, Noise Optimization, Few-step Generation, Trajectory Straightening, Velocity Field  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/straighten_viscous_rectified_flow_via_noise_optimization/](https://en.papernotes.org/ICCV2025/image_generation/straighten_viscous_rectified_flow_via_noise_optimization/)  
 
 ## TL;DR
 

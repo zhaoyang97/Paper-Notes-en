@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bad45c5aa760b5c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00569](https://arxiv.org/abs/2506.00569)  
 **Code**: None  
 **Area**: Alignment RLHF  
-**Keywords**: data mixing, multi-task DPO, minimax optimization, excess loss, preference learning
+**Keywords**: data mixing, multi-task DPO, minimax optimization, excess loss, preference learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/](https://en.papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/)  
 
 ## TL;DR
 AutoMixAlign proposes a theory-driven data mixing method for multi-task preference optimization: it first trains specialist models for each task to establish optimal loss baselines, and then adaptively adjusts data mixing proportions via minimax optimization, prioritizing tasks with the largest excess loss (gap from the specialist). It achieves an average improvement of 9.42% in helpfulness/harmlessness/reasoning multi-task DPO.

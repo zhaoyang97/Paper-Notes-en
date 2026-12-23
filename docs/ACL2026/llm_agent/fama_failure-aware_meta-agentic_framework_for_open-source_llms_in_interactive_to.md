@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 729100eb9b4912f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAMA: Failure-Aware Meta-Agentic Framework for Open-Source LLMs in Interactive Tool Use Environments
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.25135](https://arxiv.org/abs/2604.25135)  
 **Code**: None (not explicitly disclosed in the paper)  
 **Area**: LLM Agent / Tool-use / Multi-agent Orchestration  
-**Keywords**: Failure-aware, Meta-Agent, Tool-use, τ-bench, Open-source LLM
+**Keywords**: Failure-aware, Meta-Agent, Tool-use, τ-bench, Open-source LLM  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/](https://en.papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/)  
 
 ## TL;DR
 FAMA employs an independent "failure analysis agent + orchestration agent" set to automatically diagnose dominant failure modes of a baseline tool-use agent on multi-turn benchmarks like τ-bench. It then directs a mitigation agent to select a minimal subset of helper agents for context injection, achieving up to a 27% increase in task success rate on Qwen series open-source models.

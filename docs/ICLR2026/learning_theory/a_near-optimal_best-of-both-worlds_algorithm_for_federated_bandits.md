@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 546c82187f52b3c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Near-Optimal Best-of-Both-Worlds Algorithm for Federated Bandits
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Lkndkxeemx](https://openreview.net/forum?id=Lkndkxeemx)  
 **Code**: TBD (Source code included in supplementary materials)  
 **Area**: Online Learning Theory / Multi-Armed Bandits  
-**Keywords**: Federated Bandits, Best-of-Both-Worlds, FTRL, Delayed Feedback, Regret Bound
+**Keywords**: Federated Bandits, Best-of-Both-Worlds, FTRL, Delayed Feedback, Regret Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/](https://en.papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/)  
 
 ## TL;DR
 This paper proposes FEDFTRL—the first algorithm in federated multi-armed bandits to simultaneously achieve near-optimal individual regret bounds for both stochastic and adversarial environments. The core approach involves reinterpreting the "information delay induced by decentralized communication" as "delayed feedback bandits," and utilizing FTRL with a hybrid regularizer paired with a truncated loss estimator and a bias-recording communication scheme, reducing the adversarial regret from the previous SOTA $O(T^{2/3})$ to $O(T^{1/2})$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcfab21dd7dd49d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ryze: Evidence-Enriched Data Synthesis from Biomedical Papers
 
 **Conference**: ACL2026  
 **arXiv**: [2606.00902](https://arxiv.org/abs/2606.00902)  
 **Code**: https://github.com/Chivier/Ryze  
 **Area**: Medical NLP  
-**Keywords**: Biomedical VLM, Evidence-enriched Data Synthesis, Scientific PDF Understanding, Chart-aware OCR, GRPO
+**Keywords**: Biomedical VLM, Evidence-enriched Data Synthesis, Scientific PDF Understanding, Chart-aware OCR, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/](https://en.papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/)  
 
 ## TL;DR
 Ryze automatically converts biomedical paper PDFs into evidence-enriched QA data that preserves figures, captions, structured extractions, and cited paragraphs. Using a progress-gated SFT+GRPO strategy to train BioVLM-8B, it achieves 48.0% weighted accuracy on LAB-Bench, outperforming the Qwen3-VL-8B base by 12.6 percentage points and GPT-5.2 by 3.8 percentage points.

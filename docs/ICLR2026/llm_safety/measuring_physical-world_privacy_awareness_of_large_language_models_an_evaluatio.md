@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6c8ce38dedbd79e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Physical-World Privacy Awareness of Large Language Models: An Evaluation Benchmark
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02356](https://arxiv.org/abs/2510.02356)  
 **Code**: [GitHub](https://github.com/Graph-COM/EAPrivacy)  
 **Area**: AI Safety / Privacy / Embodied AI  
-**Keywords**: privacy awareness, embodied agent, physical privacy, contextual integrity, benchmark, PDDL
+**Keywords**: privacy awareness, embodied agent, physical privacy, contextual integrity, benchmark, PDDL  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/](https://en.papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/)  
 
 ## TL;DR
 This paper introduces EAPrivacy, the first 4-tier benchmark for evaluating the physical-world privacy awareness of LLMs, featuring $400+$ procedurally generated scenarios across $60+$ physical settings. The study reveals that all frontier models exhibit "asymmetric conservatism" (being overly conservative in task execution while providing insufficient privacy protection). Enabling reasoning modes actually degrades privacy performance, with the best model (Gemini 2.5 Pro) achieving only $59\%$ accuracy in dynamic environments.

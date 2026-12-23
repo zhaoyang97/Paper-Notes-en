@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 004640ba00f4a32f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teach2Eval: An Interaction-Driven LLMs Evaluation Method via Teaching Effectiveness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HreYquZ5xs](https://openreview.net/forum?id=HreYquZ5xs)  
 **Code**: https://github.com/zhiqix/Teach2Eval  
 **Area**: LLM Evaluation  
-**Keywords**: Model Evaluation, Teaching Effectiveness, Interactive Evaluation, Data Contamination Robustness, Capability Decomposition
+**Keywords**: Model Evaluation, Teaching Effectiveness, Interactive Evaluation, Data Contamination Robustness, Capability Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/](https://en.papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/)  
 
 ## TL;DR
 Teach2Eval redefines "evaluating an LLM" as "tasking it to teach weaker student models." Instead of answering questions directly, the candidate model provides feedback, error correction, and multi-turn guidance without seeing the options or correct answers. The score is determined by the improvement in the students' accuracy. Tested across 33 models and 60 datasets, it achieves a Spearman correlation of 0.94–0.975 with Chatbot Arena and LiveBench, is naturally robust to data contamination, and decomposes into four orthogonal fine-grained capability dimensions.

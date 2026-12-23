@@ -12,12 +12,16 @@ tags:
 content_hash: 3e8ba726618f6a23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/diverse_evidence_better_forecasts_multi-agent_deliberation_under_information_asy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/diverse_evidence_better_forecasts_multi-agent_deliberation_under_information_asy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diverse Evidence, Better Forecasts: Multi-Agent Deliberation Under Information Asymmetry
 
 **Conference**: AAAI 2027 (acceptance reported by the authors)  
 **arXiv**: [2607.01661](https://arxiv.org/abs/2607.01661)  
 **Area**: LLM Agent  
 **Keywords**: multi-agent deliberation, information asymmetry, probabilistic forecasting, evidence routing, probability calibration  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/diverse_evidence_better_forecasts_multi-agent_deliberation_under_information_asy/](https://en.papernotes.org/AAAI2027/llm_agent/diverse_evidence_better_forecasts_multi-agent_deliberation_under_information_asy/)  
 
 ## TL;DR
 

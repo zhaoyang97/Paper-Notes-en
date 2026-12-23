@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc7b7872efc8b68d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/forensiczip_more_tokens_are_better_but_not_necessary_in_forensic_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/forensiczip_more_tokens_are_better_but_not_necessary_in_forensic_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12208](https://arxiv.org/abs/2603.12208)  
 **Code**: [https://github.com/laiyingxin2/ForensicZip](https://github.com/laiyingxin2/ForensicZip)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision Forensics, Token Compression, Optimal Transport, Deepfake Detection, Inference Acceleration
+**Keywords**: Vision Forensics, Token Compression, Optimal Transport, Deepfake Detection, Inference Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/forensiczip_more_tokens_are_better_but_not_necessary_in_forensic_vision-language/](https://en.papernotes.org/CVPR2025/llm_safety/forensiczip_more_tokens_are_better_but_not_necessary_in_forensic_vision-language/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9df47aea5585e146
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/reinforced_rate_control_for_neural_video_compression_via_inter-frame_rate-distor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/reinforced_rate_control_for_neural_video_compression_via_inter-frame_rate-distor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforced Rate Control for Neural Video Compression via Inter-Frame Rate-Distortion Awareness
 
 **Conference**: AAAI 2026
@@ -23,7 +26,8 @@ content_hash: 9df47aea5585e146
 **Authors**: Wuyang Cong, Junqi Shi, Lizhong Wang, Weijing Shi, Ming Lu, Hao Chen, Zhan Ma (Nanjing University)
 **Code**: To be released  
 **Area**: Model Compression
-**Keywords**: Neural video compression, rate control, reinforcement learning, inter-frame dependency, Actor-Critic, rate-distortion optimization
+**Keywords**: Neural video compression, rate control, reinforcement learning, inter-frame dependency, Actor-Critic, rate-distortion optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/reinforced_rate_control_for_neural_video_compression_via_inter-frame_rate-distor/](https://en.papernotes.org/AAAI2026/model_compression/reinforced_rate_control_for_neural_video_compression_via_inter-frame_rate-distor/)  
 
 ## TL;DR
 

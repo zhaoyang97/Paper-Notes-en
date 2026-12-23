@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 411e96189d4a5fd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/mobilellm-r1_exploring_the_limits_of_sub-billion_language_model_reasoners_with_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/mobilellm-r1_exploring_the_limits_of_sub-billion_language_model_reasoners_with_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # MobileLLM-R1: Exploring the Limits of Sub-Billion Language Model Reasoners with Open Training Recipes
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24945](https://arxiv.org/abs/2509.24945)  
 **Code**: [GitHub](https://github.com/facebookresearch/MobileLLM-R1)  
 **Area**: Model Compression  
-**Keywords**: Small Language Model Reasoning, Data Filtering, Influence Score, Data Mixing, On-device Deployment
+**Keywords**: Small Language Model Reasoning, Data Filtering, Influence Score, Data Mixing, On-device Deployment  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/mobilellm-r1_exploring_the_limits_of_sub-billion_language_model_reasoners_with_o/](https://en.papernotes.org/ICLR2026/model_compression/mobilellm-r1_exploring_the_limits_of_sub-billion_language_model_reasoners_with_o/)  
 
 ## TL;DR
 Through meticulous data filtering and adaptive mixing strategies, the sub-billion parameter reasoning model MobileLLM-R1-950M was pre-trained using only 4.2T tokens (11.7% of Qwen3). It matches or exceeds Qwen3-0.6B on reasoning benchmarks such as AIME while fully open-sourcing data sources and training recipes.

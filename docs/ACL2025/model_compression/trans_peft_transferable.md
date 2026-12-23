@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e94a7e8beb21d636
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/trans_peft_transferable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/trans_peft_transferable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trans-PEFT: Transferable Parameter-Efficient Fine-Tuning on Evolving Base Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: e94a7e8beb21d636
 **Code**: [https://github.com/gccnlp/Trans-PEFT](https://github.com/gccnlp/Trans-PEFT)  
 **Area**: Model Compression  
 **Keywords**: PEFT, LoRA Transferability, Base Model Evolving, FFN Knowledge Masking, Adapter  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/trans_peft_transferable/](https://en.papernotes.org/ACL2025/model_compression/trans_peft_transferable/)  
 
 ## TL;DR
 Trans-PEFT discovers that base model updates (e.g., Qwen2→Qwen2.5) primarily alter task knowledge stored in FFN layers while minimally affecting task patterns in Attention layers. Based on this insight, it proposes two strategies—intra-layer knowledge masking and cross-layer knowledge dropping—enabling PEFT modules trained on older versions to be directly transferred to newer versions without re-fine-tuning, yielding performance gains of up to 30%.

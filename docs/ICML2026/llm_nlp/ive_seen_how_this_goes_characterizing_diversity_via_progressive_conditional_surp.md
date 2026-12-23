@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 749bb1116bef2a59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/) for clean math rendering, diagrams, and cross-venue search.
+
 # "I've Seen How This Goes": Characterizing LLM vs. Human Writing Diversity using Progressive Conditional Surprisal
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01811](https://arxiv.org/abs/2606.01811)  
 **Code**: https://github.com/AMindToThink/icl-diversity (Available)  
 **Area**: LLM Evaluation / Diversity Metrics / Information Theory  
-**Keywords**: Diversity Measurement, Conditional Surprisal, In-Context Learning, Mode Collapse, RLHF Evaluation
+**Keywords**: Diversity Measurement, Conditional Surprisal, In-Context Learning, Mode Collapse, RLHF Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/](https://en.papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/)  
 
 ## TL;DR
 This paper proposes $D_{Ca_n}=C\cdot a_n$, an embedding-free, reference-free, and label-free diversity metric. It uses a base model $\theta$ to process all responses in a single forward pass to measure "how much per-byte conditional surprisal remains in the last response after seeing $n-1$ priors," multiplied by the "overall coherence of the responses." It approaches SentBERT performance on the McDiv human evaluation benchmark and captures the monotonic decrease in diversity (mode collapse) across the OLMo-2-7B post-training pipeline (base → SFT → DPO → RLVR).

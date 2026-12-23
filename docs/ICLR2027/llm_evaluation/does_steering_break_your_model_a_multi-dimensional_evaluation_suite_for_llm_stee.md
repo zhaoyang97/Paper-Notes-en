@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 7774fd26ca9852ab
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=d57mTGAPPY](https://openreview.net/forum?id=d57mTGAPPY)  
 **Code**: [https://github.com/yht0511/steerscope](https://github.com/yht0511/steerscope)  
 **Area**: LLM Evaluation  
-**Keywords**: activation steering, LLM evaluation benchmark, side-effect trade-offs, cross-lingual generalization, sample efficiency
+**Keywords**: activation steering, LLM evaluation benchmark, side-effect trade-offs, cross-lingual generalization, sample efficiency  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/](https://en.papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/)  
 
 ## TL;DR
 This paper introduces SteerScope, a two-axis, 15-metric evaluation suite benchmarking 23 LLM steering methods across target efficacy, multi-dimensional side effects, cross-lingual generalization, and data dependence, showing that no evaluated activation steering method yet dominates the Prompt Steering baseline in the overall efficacy–side-effect trade-off.

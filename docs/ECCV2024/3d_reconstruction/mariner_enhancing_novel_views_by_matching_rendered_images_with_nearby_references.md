@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14d9c324a902c308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaRINeR: Enhancing Novel Views by Matching Rendered Images with Nearby References
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13745](https://arxiv.org/abs/2407.13745)  
 **Code**: [Project Page](https://boelukas.github.io/mariner/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Enhancement, Reference Image Super-Resolution, Feature Matching, Render Optimization, 3D Reconstruction
+**Keywords**: Novel View Enhancement, Reference Image Super-Resolution, Feature Matching, Render Optimization, 3D Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/](https://en.papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/)  
 
 ## TL;DR
 

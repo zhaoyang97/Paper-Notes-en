@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 887e128f78b1ab36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/feat_a_preference_feedback_dataset_through_a_cost-effective_auto-generation_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/feat_a_preference_feedback_dataset_through_a_cost-effective_auto-generation_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FEAT: A Preference Feedback Dataset through a Cost-Effective Auto-Generation and Labeling Framework for English AI Tutoring
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.19325](https://arxiv.org/abs/2506.19325)  
 **Code**: [hyenee/FEAT](https://github.com/hyenee/FEAT)  
 **Area**: Others  
-**Keywords**: AI Tutoring, Preference Dataset, Teacher Feedback, knowledge distillation, Ranking Model
+**Keywords**: AI Tutoring, Preference Dataset, Teacher Feedback, knowledge distillation, Ranking Model  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/feat_a_preference_feedback_dataset_through_a_cost-effective_auto-generation_and_/](https://en.papernotes.org/ACL2025/llm_nlp/feat_a_preference_feedback_dataset_through_a_cost-effective_auto-generation_and_/)  
 
 ## TL;DR
 

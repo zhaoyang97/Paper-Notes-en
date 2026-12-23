@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f556e1e10bac8d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/bayesian_active_learning_with_gaussian_processes_guided_by_llm_relevance_scoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/bayesian_active_learning_with_gaussian_processes_guided_by_llm_relevance_scoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Active Learning with Gaussian Processes Guided by LLM Relevance Scoring
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17906](https://arxiv.org/abs/2604.17906)  
 **Code**: [GitHub](https://github.com/junieberry/BAGEL)  
 **Area**: Information Retrieval  
-**Keywords**: Passage Retrieval, Gaussian Process, Active Learning, LLM Reranking, Bayesian Optimization
+**Keywords**: Passage Retrieval, Gaussian Process, Active Learning, LLM Reranking, Bayesian Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/bayesian_active_learning_with_gaussian_processes_guided_by_llm_relevance_scoring/](https://en.papernotes.org/ACL2026/information_retrieval/bayesian_active_learning_with_gaussian_processes_guided_by_llm_relevance_scoring/)  
 
 ## TL;DR
 

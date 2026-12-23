@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e37988550376b7a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Libra: Effective yet Efficient Load Balancing for Large-scale MoE Inference
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e37988550376b7a6
 **Code**: [https://github.com/SNU-ARC/Libra](https://github.com/SNU-ARC/Libra)  
 **Area**: LLM Efficient Inference / MoE Systems / Load Balancing  
 **Keywords**: Mixture-of-Experts, Expert Parallelism, Expert Load Balancing, Hot Expert Replication, Token Sharding, Speculative Execution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/](https://en.papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/)  
 
 ## TL;DR
 Libra achieves near-perfect load balancing for Qwen3MoE and GLM-4.5 on 8 H200 GPUs by combining "speculative execution to predict next-layer expert activation" with a "two-stage locality-aware execution flow," completely hiding the overhead of expert replication and token sharding behind MoE computation. It improves prefill throughput by up to 19.2%.

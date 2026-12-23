@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d3f794d46e358130
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/modified_k-means_algorithm_with_local_optimality_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/modified_k-means_algorithm_with_local_optimality_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modified K-means Algorithm with Local Optimality Guarantees
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06990](https://arxiv.org/abs/2506.06990)  
 **Code**: [GitHub](https://github.com/lmingyi/LO-K-means)  
 **Area**: Others/Clustering  
-**Keywords**: K-means, Local Optimality, Bregman Divergence, Clustering Algorithm, Combinatorial Optimization
+**Keywords**: K-means, Local Optimality, Bregman Divergence, Clustering Algorithm, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/others/modified_k-means_algorithm_with_local_optimality_guarantees/](https://en.papernotes.org/ICML2025/others/modified_k-means_algorithm_with_local_optimality_guarantees/)  
 
 ## TL;DR
 

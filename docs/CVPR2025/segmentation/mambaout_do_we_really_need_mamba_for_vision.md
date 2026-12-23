@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4b2b21c4c78346a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # MambaOut: Do We Really Need Mamba for Vision?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.07992](https://arxiv.org/abs/2405.07992)  
 **Code**: [https://github.com/yuweihao/MambaOut](https://github.com/yuweihao/MambaOut)  
 **Area**: Image Classification / Vision Backbones  
-**Keywords**: Mamba, SSM, Gated CNN, Visual Recognition, Image Classification
+**Keywords**: Mamba, SSM, Gated CNN, Visual Recognition, Image Classification  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/](https://en.papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/)  
 
 ## TL;DR
 Through conceptual analysis, this paper points out that the SSM mechanism in Mamba is suited for long-sequence + autoregressive tasks, neither of which is satisfied by ImageNet image classification. Consequently, the authors construct the MambaOut series (a pure Gated CNN) by removing SSM. MambaOut completely outperforms all state-of-the-art vision Mamba models on image classification, thoroughly demonstrating that SSM is unnecessary for visual classification.

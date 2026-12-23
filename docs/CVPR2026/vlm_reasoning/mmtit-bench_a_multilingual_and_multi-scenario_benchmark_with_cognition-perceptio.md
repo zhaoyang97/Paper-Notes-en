@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e53b173c4c315ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/mmtit-bench_a_multilingual_and_multi-scenario_benchmark_with_cognition-perceptio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/mmtit-bench_a_multilingual_and_multi-scenario_benchmark_with_cognition-perceptio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMTIT-Bench: A Multilingual and Multi-Scenario Benchmark with Cognition-Perception-Reasoning Guided Text-Image Machine Translation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23896](https://arxiv.org/abs/2603.23896)  
 **Code**: None (MMTIT-Bench planned for release)  
 **Area**: Multimodal VLM / Machine Translation  
-**Keywords**: Text-Image Translation, Multilingual Benchmark, Chain-of-Thought, Cognition-Perception-Reasoning, VLLM Evaluation
+**Keywords**: Text-Image Translation, Multilingual Benchmark, Chain-of-Thought, Cognition-Perception-Reasoning, VLLM Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/mmtit-bench_a_multilingual_and_multi-scenario_benchmark_with_cognition-perceptio/](https://en.papernotes.org/CVPR2026/vlm_reasoning/mmtit-bench_a_multilingual_and_multi-scenario_benchmark_with_cognition-perceptio/)  
 
 ## TL;DR
 

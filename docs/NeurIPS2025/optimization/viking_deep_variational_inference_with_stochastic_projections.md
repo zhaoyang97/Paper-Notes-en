@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2b6db4e0c4e7339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/viking_deep_variational_inference_with_stochastic_projections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/viking_deep_variational_inference_with_stochastic_projections/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIKING: Deep Variational Inference with Stochastic Projections
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23684](https://arxiv.org/abs/2510.23684)  
 **Code**: [GitHub](https://github.com/fadel/viking)  
 **Area**: Optimization
-**Keywords**: Variational Inference, Bayesian Deep Learning, Overparameterization, Fisher-Rao Metric, Stochastic Alternating Projections
+**Keywords**: Variational Inference, Bayesian Deep Learning, Overparameterization, Fisher-Rao Metric, Stochastic Alternating Projections  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/viking_deep_variational_inference_with_stochastic_projections/](https://en.papernotes.org/NeurIPS2025/optimization/viking_deep_variational_inference_with_stochastic_projections/)  
 
 ## TL;DR
 

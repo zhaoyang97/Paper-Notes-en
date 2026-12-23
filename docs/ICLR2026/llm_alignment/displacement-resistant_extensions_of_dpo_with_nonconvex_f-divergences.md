@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0561e03d163ecd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Displacement-Resistant Extensions of DPO with Nonconvex $f$-Divergences
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06788](https://arxiv.org/abs/2602.06788)  
 **Code**: None  
 **Area**: LLM Alignment / Preference Optimization  
-**Keywords**: DPO, f-divergence, likelihood displacement, preference optimization, SquaredPO
+**Keywords**: DPO, f-divergence, likelihood displacement, preference optimization, SquaredPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/](https://en.papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/)  
 
 ## TL;DR
 It is discovered that the solvability of f-DPO does not require $f$ to be convex (only $\lim_{t\to 0^+} f'(t) = -\infty$). Furthermore, it is proven that $\arg\min f(t) \geq 1$ is a necessary condition to resist probability displacement. Based on this, SquaredPO ($f(t) = \frac{1}{2}(\log t)^2$, non-convex) is proposed, which significantly alleviates the decline in winner probability while maintaining performance.

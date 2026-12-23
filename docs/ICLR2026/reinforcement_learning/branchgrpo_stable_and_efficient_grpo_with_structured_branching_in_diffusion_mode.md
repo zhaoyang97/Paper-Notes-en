@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a4d94b81ed33501
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # BranchGRPO: Stable and Efficient GRPO with Structured Branching in Diffusion Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=T2nP2IQasd](https://openreview.net/forum?id=T2nP2IQasd)  
 **Code**: Not public (the paper does not provide a link)  
 **Area**: Alignment RLHF / Diffusion Models  
-**Keywords**: GRPO, Diffusion Model Alignment, Tree-based rollout, Dense rewards, Credit assignment
+**Keywords**: GRPO, Diffusion Model Alignment, Tree-based rollout, Dense rewards, Credit assignment  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/](https://en.papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/)  
 
 ## TL;DR
 BranchGRPO transforms the "independent sequential sampling" of GRPO in diffusion/flow models into a structured branching tree with shared prefixes. This tree structure simultaneously addresses two issues: prefix reuse amortizes sampling costs, and leaf-reward backward fusion provides depth-normalized dense step-level advantages. Combined with width/depth pruning to backpropagate gradients only on valuable subsets, it achieves up to a 16% improvement in HPSv2.1 image alignment compared to DanceGRPO and reduces single-round training time by nearly 55%, with a hybrid variant reaching 4.7× acceleration.

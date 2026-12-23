@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c929434f40a64f2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy on the Fly: A Predictive Adversarial Transformation Network for Mobile Sensor Data
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.07242](https://arxiv.org/abs/2511.07242)  
 **Code**: [https://github.com/skysky4/PATN](https://github.com/skysky4/PATN)  
 **Area**: Safety  
-**Keywords**: Sensor Privacy, Adversarial Perturbation, Real-time Privacy Protection, Mobile Security, Time-series Data
+**Keywords**: Sensor Privacy, Adversarial Perturbation, Real-time Privacy Protection, Mobile Security, Time-series Data  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/](https://en.papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/)  
 
 ## TL;DR
 

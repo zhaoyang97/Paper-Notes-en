@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09752c9ec0ca2321
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/theoretical_limitations_of_ensembles_in_the_age_of_overparameterization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/theoretical_limitations_of_ensembles_in_the_age_of_overparameterization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical Limitations of Ensembles in the Age of Overparameterization
 
 **Conference**: ICML2025  
 **arXiv**: [2410.16201](https://arxiv.org/abs/2410.16201)  
 **Code**: Not open-sourced  
 **Area**: LLM/NLP Theory · Ensemble Learning · Overparameterization Theory  
-**Keywords**: Overparameterized ensembles, random feature models, uncertainty quantification, kernel regression, generalization theory
+**Keywords**: Overparameterized ensembles, random feature models, uncertainty quantification, kernel regression, generalization theory  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/theoretical_limitations_of_ensembles_in_the_age_of_overparameterization/](https://en.papernotes.org/ICML2025/llm_nlp/theoretical_limitations_of_ensembles_in_the_age_of_overparameterization/)  
 
 ## TL;DR
 

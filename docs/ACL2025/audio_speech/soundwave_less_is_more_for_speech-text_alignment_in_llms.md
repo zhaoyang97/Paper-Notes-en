@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 48cc81b8a2d1f1ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/soundwave_less_is_more_for_speech-text_alignment_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/soundwave_less_is_more_for_speech-text_alignment_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soundwave: Less is More for Speech-Text Alignment in LLMs
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 48cc81b8a2d1f1ce
 **Code**: [GitHub](https://github.com/FreedomIntelligence/Soundwave)  
 **Area**: NLP/Speech  
 **Keywords**: Speech LLMs, Speech-Text Alignment, Data-Efficient Training, Sequence Length Inconsistency, Representation Space Gap  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/soundwave_less_is_more_for_speech-text_alignment_in_llms/](https://en.papernotes.org/ACL2025/audio_speech/soundwave_less_is_more_for_speech-text_alignment_in_llms/)  
 
 ## TL;DR
 

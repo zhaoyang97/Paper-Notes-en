@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: efd945c6ded709b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/) for clean math rendering, diagrams, and cross-venue search.
+
 # Web-CogReasoner: Towards Multimodal Knowledge-Induced Cognitive Reasoning for Web Agents
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: efd945c6ded709b7
 **Project Page**: [https://Gnonymous.github.io/Web-CogReasoner](https://Gnonymous.github.io/Web-CogReasoner)  
 **Code**: https://github.com/Gnonymous/Web-CogReasoner (Available)  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: Web Agent, Bloom's Taxonomy, Knowledge-induced CoT, Curriculum Learning, Multimodal
+**Keywords**: Web Agent, Bloom's Taxonomy, Knowledge-induced CoT, Curriculum Learning, Multimodal  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/](https://en.papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/)  
 
 ## TL;DR
 By drawing on Bloom's Taxonomy, this paper decouples Web Agent capabilities into two stages: "Knowledge Content Learning" and "Cognitive Processes." It constructs a three-layered Web-CogKnowledge system (Factual/Conceptual/Procedural), a supporting Web-CogDataset, and a Web-CogBench. Through three-stage curriculum learning and knowledge-induced CoT, Web-CogReasoner is trained. With only 7B parameters, it surpasses open-source agents of the same scale on multiple web navigation benchmarks and demonstrates strong generalization on unseen tasks due to structured knowledge.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f482fe1bd9d9f4d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORD: Object-Relation Decoupling for Generalized 3D Visual Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_ORD_Object-Relation_Decoupling_for_Generalized_3D_Visual_Grounding_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Visual Grounding, Target-Anchor Relation, Predicate Decoupling, Relative Geometry, Contrastive Alignment
+**Keywords**: 3D Visual Grounding, Target-Anchor Relation, Predicate Decoupling, Relative Geometry, Contrastive Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/](https://en.papernotes.org/CVPR2026/3d_understanding/ord_object-relation_decoupling_for_generalized_3d_visual_grounding/)  
 
 ## TL;DR
 ORD proposes an "Object-Relation Decoupling" framework that explicitly models target-anchor spatial relations as first-class geometric/semantic primitives. By utilizing anchor-centric relative geometry, predicate-decoupled cross-modal alignment, and anchor-guided regression, it severs the dependence on "shortcuts from entity names," consistently outperforming SOTA on multiple 3D visual grounding benchmarks including NR3D/SR3D.

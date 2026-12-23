@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 410dc608eed82bbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/recall_recalibrating_capability_degradation_for_mllm-based_composed_image_retrie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/recall_recalibrating_capability_degradation_for_mllm-based_composed_image_retrie/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCALL: Recalibrating Capability Degradation for MLLM-based Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.01639](https://arxiv.org/abs/2602.01639)  
 **Code**: [https://github.com/RemRico/Recall](https://github.com/RemRico/Recall)  
 **Area**: Multimodal Retrieval  
-**Keywords**: Composed Image Retrieval, Capability Degradation, MLLM Self-Improvement, Contrastive Learning, Diagnosis-Generation-Refinement
+**Keywords**: Composed Image Retrieval, Capability Degradation, MLLM Self-Improvement, Contrastive Learning, Diagnosis-Generation-Refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/recall_recalibrating_capability_degradation_for_mllm-based_composed_image_retrie/](https://en.papernotes.org/CVPR2026/multimodal_vlm/recall_recalibrating_capability_degradation_for_mllm-based_composed_image_retrie/)  
 
 ## TL;DR
 This work reveals the "Capability Degradation" phenomenon when adapting generative MLLMs into discriminative retrievers. It proposes the ReCALL framework, a three-stage pipeline (Diagnosis of retriever blind spots → Generation of corrective triplets via base MLLM CoT reasoning → Grouped Contrastive Refining), to effectively restore degraded fine-grained compositional reasoning. ReCALL achieves 55.52% R@1 on CIRR and 57.04% R@10 on FashionIQ.

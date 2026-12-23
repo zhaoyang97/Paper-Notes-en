@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37628c223c483444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.07365](https://arxiv.org/abs/2502.07365)  
 **Code**: [https://github.com/RUCAIBox/LongReD](https://github.com/RUCAIBox/LongReD)  
 **Area**: Model Compression  
-**Keywords**: Long-context extension, knowledge distillation, distribution drift, catastrophic forgetting, positional encoding
+**Keywords**: Long-context extension, knowledge distillation, distribution drift, catastrophic forgetting, positional encoding  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/](https://en.papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/)  
 
 ## TL;DR
 This paper systematically analyzes two causes of short-text performance degradation in long-context LLMs (distribution drift and catastrophic forgetting), and proposes LongReD. Through two training objectives, namely short-text distillation and short-to-long distillation, LongReD minimizes the distribution discrepancy between the extended model and the original model, preserving short-text performance up to 99.4% of the original model while maintaining long-text modeling capabilities.

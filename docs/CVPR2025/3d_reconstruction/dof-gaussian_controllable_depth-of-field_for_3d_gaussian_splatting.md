@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 596da55ac71e88d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/dof-gaussian_controllable_depth-of-field_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/dof-gaussian_controllable_depth-of-field_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # DoF-Gaussian: Controllable Depth-of-Field for 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00746](https://arxiv.org/abs/2503.00746)  
 **Code**: [https://dof-gaussian.github.io/](https://dof-gaussian.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Depth-of-Field Control, Defocus Deblurring, Lens Imaging Model, Depth Prior, Circle of Confusion
+**Keywords**: 3D Gaussian Splatting, Depth-of-Field Control, Defocus Deblurring, Lens Imaging Model, Depth Prior, Circle of Confusion  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/dof-gaussian_controllable_depth-of-field_for_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/3d_reconstruction/dof-gaussian_controllable_depth-of-field_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 

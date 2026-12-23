@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e655e95c0eda3e7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/dashgaussian_optimizing_3d_gaussian_splatting_in_200_seconds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/dashgaussian_optimizing_3d_gaussian_splatting_in_200_seconds/) for clean math rendering, diagrams, and cross-venue search.
+
 # DashGaussian: Optimizing 3D Gaussian Splatting in 200 Seconds
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18402](https://arxiv.org/abs/2503.18402)  
 **Code**: [dashgaussian.github.io](https://dashgaussian.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussians, Training Acceleration, Frequency Scheduling, Resolution Scheduling, Adaptive Densification
+**Keywords**: 3D Gaussians, Training Acceleration, Frequency Scheduling, Resolution Scheduling, Adaptive Densification  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/dashgaussian_optimizing_3d_gaussian_splatting_in_200_seconds/](https://en.papernotes.org/CVPR2025/3d_reconstruction/dashgaussian_optimizing_3d_gaussian_splatting_in_200_seconds/)  
 
 ## TL;DR
 

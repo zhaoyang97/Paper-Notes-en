@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0ed2f1180eb69055
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-aware Disentangled Representation for Compositional Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0ed2f1180eb69055
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Object-Centric Representation  
 **Keywords**: object-centric representation, 3D disentanglement, block-slot attention, goal-conditioned RL, compositional generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/)  
 
 ## TL;DR
 This work extends the structured decomposition of "object attributes $\rightarrow$ discrete blocks" from 2D to 3D multi-view space. By utilizing a policy network with block-level cross-attention for goal-conditioned reinforcement learning, it enables a robot to stably push objects to target positions even under unseen attribute combinations and novel viewpoints.

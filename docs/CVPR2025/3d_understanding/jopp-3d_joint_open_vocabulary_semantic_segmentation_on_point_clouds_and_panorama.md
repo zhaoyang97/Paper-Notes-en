@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97cb4df42e3876c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/) for clean math rendering, diagrams, and cross-venue search.
+
 # JOPP-3D: Joint Open Vocabulary Semantic Segmentation on Point Clouds and Panoramas
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.06168](https://arxiv.org/abs/2603.06168)  
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary segmentation, point cloud semantic segmentation, panoramic images, vision-language models, cross-modal alignment
+**Keywords**: Open-vocabulary segmentation, point cloud semantic segmentation, panoramic images, vision-language models, cross-modal alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/](https://en.papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/)  
 
 ## TL;DR
 This work proposes the JOPP-3D framework, which achieves the first joint open-vocabulary semantic segmentation of 3D point clouds and panoramic images by tangentially decomposing panoramas into perspective images and leveraging SAM+CLIP for 3D instance-semantic alignment. It outperforms existing methods on the Stanford-2D-3D-s and ToF-360 datasets.

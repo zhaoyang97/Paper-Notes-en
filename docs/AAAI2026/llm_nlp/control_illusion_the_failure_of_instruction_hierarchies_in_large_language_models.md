@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a84894085a19869c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/control_illusion_the_failure_of_instruction_hierarchies_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/control_illusion_the_failure_of_instruction_hierarchies_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Control Illusion: The Failure of Instruction Hierarchies in Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2502.15851](https://arxiv.org/abs/2502.15851)  
 **Code**: [https://github.com/yilin-geng/llm-instruction-conflicts](https://github.com/yilin-geng/llm-instruction-conflicts)  
 **Area**: LLM Safety & Instruction Following
-**Keywords**: Instruction hierarchy, system/user separation, conflicting instructions, constraint preference, social hierarchy prior
+**Keywords**: Instruction hierarchy, system/user separation, conflicting instructions, constraint preference, social hierarchy prior  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/control_illusion_the_failure_of_instruction_hierarchies_in_large_language_models/](https://en.papernotes.org/AAAI2026/llm_nlp/control_illusion_the_failure_of_instruction_hierarchies_in_large_language_models/)  
 
 ## TL;DR
 This paper systematically demonstrates that the system/user prompt separation mechanism in current LLMs **fails to establish reliable instruction priority**, and finds that social hierarchy priors acquired during pretraining (authority, expertise, consensus) exert stronger control over model behavior than explicit system/user role markers.

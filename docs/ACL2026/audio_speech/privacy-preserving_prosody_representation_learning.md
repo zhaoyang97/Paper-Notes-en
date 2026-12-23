@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 75d8004438210b03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/privacy-preserving_prosody_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/privacy-preserving_prosody_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy-preserving Prosody Representation Learning
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 75d8004438210b03
 **Code**: https://github.com/kpeverson/speaker_disentangled_prosody  
 **Area**: Speech Privacy / AI Security  
 **Keywords**: Prosody representation, speaker disentanglement, self-supervised learning, privacy protection, speech security  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/privacy-preserving_prosody_representation_learning/](https://en.papernotes.org/ACL2026/audio_speech/privacy-preserving_prosody_representation_learning/)  
 
 ## TL;DR
 This paper proposes a self-supervised prosody encoder using glottal source as input, which reduces identity leakage through F0 speaker normalization and adversarial speaker loss. It outperforms raw prosody and HuBERT baselines in phrase boundary detection, syllable prominence, and pitch reconstruction, while reducing VoxCeleb1 speaker identification accuracy from 0.64 (HuBERT) to 0.14.

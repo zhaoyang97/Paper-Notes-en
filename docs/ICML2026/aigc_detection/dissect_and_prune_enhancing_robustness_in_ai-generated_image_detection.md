@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efa828f5036cb22e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dissect and Prune: Enhancing Robustness in AI-Generated Image Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.10309](https://arxiv.org/abs/2606.10309)  
 **Code**: https://github.com/dahyedahye/dear  
 **Area**: AIGC Detection / Model Interpretability  
-**Keywords**: AI-Generated Image Detection, Prediction Asymmetry, Network Dissection, Feature Pruning, Robustness
+**Keywords**: AI-Generated Image Detection, Prediction Asymmetry, Network Dissection, Feature Pruning, Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/](https://en.papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/)  
 
 ## TL;DR
 Addressing the "prediction asymmetry" issue where existing AI-generated image (AIGI) detectors appear accurate but primarily classify images as real, this paper proposes DEAR. By using inpainting images as probes and "dissecting" the model based on the Regional Activation Discrepancy (RAD) between channel activations and generated areas, the method prunes extreme channels on both sides and retrains only the linear classification head. This forces the detector to discard fragile shortcut features, significantly enhancing robustness against unseen generators and post-processing.

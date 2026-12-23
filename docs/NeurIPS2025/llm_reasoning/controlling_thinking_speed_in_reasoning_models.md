@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79f5a345b84b6cbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controlling Thinking Speed in Reasoning Models
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.03704](https://arxiv.org/abs/2507.03704)  
 **Code**: Implemented based on vLLM  
 **Area**: LLM Reasoning Efficiency / Representation Engineering
-**Keywords**: thinking speed, representation engineering, System 1/2, test-time scaling, steering vector
+**Keywords**: thinking speed, representation engineering, System 1/2, test-time scaling, steering vector  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/)  
 
 ## TL;DR
 By applying Representation Engineering (RepE) to extract steering vectors that control fast/slow thinking transitions from the hidden space of Large Reasoning Models (LRMs), and combining these with a real-time reasoning difficulty estimator based on inter-layer logit divergence, the method achieves training-free adaptive reasoning speed control — yielding an average of +1.3% accuracy improvement and −8.6% token reduction across 4 LRMs.

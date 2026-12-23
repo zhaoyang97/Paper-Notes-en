@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 61f32db257fa0a51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/sec-promptsemantic_complementary_prompting_for_few-shot_class-incremental_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/sec-promptsemantic_complementary_prompting_for_few-shot_class-incremental_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEC-Prompt: SEmantic Complementary Prompting for Few-Shot Class-Incremental Learning
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: Few-Shot Class-Incremental Learning  
-**Keywords**: Few-Shot Incremental Learning, Semantic Complementary Prompt, Discriminative Features, Data Augmentation, Prompt Clustering Loss
+**Keywords**: Few-Shot Incremental Learning, Semantic Complementary Prompt, Discriminative Features, Data Augmentation, Prompt Clustering Loss  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/sec-promptsemantic_complementary_prompting_for_few-shot_class-incremental_learni/](https://en.papernotes.org/CVPR2025/self_supervised/sec-promptsemantic_complementary_prompting_for_few-shot_class-incremental_learni/)  
 
 ## TL;DR
 

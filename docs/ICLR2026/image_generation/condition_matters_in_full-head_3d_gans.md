@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a84ad75df496eaaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Condition Matters in Full-head 3D GANs
 
 **Conference**: ICLR2026  
 **arXiv**: [2602.07198](https://arxiv.org/abs/2602.07198)  
 **Code**: [https://lhyfst.github.io/balancehead/](https://lhyfst.github.io/balancehead/)  
 **Area**: Others  
-**Keywords**: 3D-aware GAN, full-head generation, semantic conditioning, view conditioning, synthetic data
+**Keywords**: 3D-aware GAN, full-head generation, semantic conditioning, view conditioning, synthetic data  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/](https://en.papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/)  
 
 ## TL;DR
 This work identifies that view conditioning in full-head 3D GANs causes severe directional bias (where generation quality at conditioned views far exceeds others). It proposes replacing camera views with view-invariant semantic features (frontal CLIP features) as conditions, paired with the BalanceHead360 dataset containing 11.2 million 360° balanced images synthesized via Flux.1 Kontext. This achieves high-fidelity, diverse full-head generation with consistency across all views for the first time.

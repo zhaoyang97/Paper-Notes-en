@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 47ea756ebf45976f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/cautious_next_token_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/cautious_next_token_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cautious Next Token Prediction
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.03038](https://arxiv.org/abs/2507.03038)  
 **Code**: [Available](https://github.com/wyzjack/CNTP)  
 **Area**: Others  
-**Keywords**: Decoding Strategy, Entropy-Adaptive Sampling, Perplexity Ranking, Training-free, LLM Inference
+**Keywords**: Decoding Strategy, Entropy-Adaptive Sampling, Perplexity Ranking, Training-free, LLM Inference  
+**Web**: [https://en.papernotes.org/ACL2025/others/cautious_next_token_prediction/](https://en.papernotes.org/ACL2025/others/cautious_next_token_prediction/)  
 
 ## TL;DR
 

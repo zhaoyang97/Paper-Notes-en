@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acd56fbc89cdab95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01151](https://arxiv.org/abs/2603.01151)  
 **Code**: [drex.github.io](https://drex.github.io)  
 **Area**: 3D Vision / Robotic Manipulation  
-**Keywords**: real-to-sim-to-real, differentiable physics simulation, system identification, dexterous grasping, Gaussian representation
+**Keywords**: real-to-sim-to-real, differentiable physics simulation, system identification, dexterous grasping, Gaussian representation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/](https://en.papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/)  
 
 ## TL;DR
 This paper proposes D-REX, a differentiable real-to-sim-to-real engine based on Gaussian representation. It performs end-to-end object mass identification through visual observations and robot control signals, and utilizes the identified mass for force-aware dexterous grasping policy learning, effectively narrowing the sim-to-real gap.

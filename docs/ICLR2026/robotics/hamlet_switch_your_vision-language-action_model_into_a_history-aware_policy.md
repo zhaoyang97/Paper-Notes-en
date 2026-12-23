@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0e9020bd4fd1b31b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAMLET: Switch Your Vision-Language-Action Model into a History-Aware Policy
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0e9020bd4fd1b31b
 **Code**: [https://myungkyukoo.github.io/hamlet/](https://myungkyukoo.github.io/hamlet/)  
 **Area**: Robotics / Embodied AI (VLA, History-Aware Policy)  
 **Keywords**: Vision-Language-Action, history-aware, moment token, time-contrastive learning, memory module, long-horizon manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/](https://en.papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/)  
 
 ## TL;DR
 HAMLET enables "single-frame" pretrained VLAs to gain history-awareness in a plug-and-play, near-zero overhead manner by appending a few learnable moment tokens (initialized via time-contrastive learning) and a lightweight memory module. It improves success rates from 29.2% to 76.4% on real-world long-horizon tasks.

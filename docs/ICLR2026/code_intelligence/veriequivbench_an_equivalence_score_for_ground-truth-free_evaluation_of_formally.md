@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d622c509b4011658
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/) for clean math rendering, diagrams, and cross-venue search.
+
 # VeriEquivBench: An Equivalence Score for Ground-Truth-Free Evaluation of Formally Verifiable Code
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tRRHVUwP2B](https://openreview.net/forum?id=tRRHVUwP2B)  
 **Code**: https://github.com/PunyGoood/VeriEquivBench  
 **Area**: Code Intelligence / Formal Verification / LLM Evaluation  
-**Keywords**: Verifiable code generation, formal specification, equivalence score, Dafny, ground-truth-free evaluation
+**Keywords**: Verifiable code generation, formal specification, equivalence score, Dafny, ground-truth-free evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/](https://en.papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/)  
 
 ## TL;DR
 To address the issue where "verifiable code generation" evaluation is limited by the scale and errors of manually annotated ground-truth specifications, this paper proposes an **equivalence score**. It uses the Dafny verifier to automatically check the **bidirectional entailment** between code and specifications, enabling quality assessment without ground truth. Based on this, VeriEquivBench is constructed with 2,389 complex algorithmic problems, where results show that even Claude-4-sonnet completely fails under pass@4.

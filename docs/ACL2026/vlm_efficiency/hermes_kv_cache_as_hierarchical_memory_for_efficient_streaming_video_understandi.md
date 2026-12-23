@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9581c06f0ab4a4bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_efficiency/hermes_kv_cache_as_hierarchical_memory_for_efficient_streaming_video_understandi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_efficiency/hermes_kv_cache_as_hierarchical_memory_for_efficient_streaming_video_understandi/) for clean math rendering, diagrams, and cross-venue search.
+
 # HERMES: KV Cache as Hierarchical Memory for Efficient Streaming Video Understanding
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.14724](https://arxiv.org/abs/2601.14724)  
 **Code**: [GitHub](https://github.com/haowei-freesky/HERMES)  
 **Area**: Video Understanding / Streaming Inference  
-**Keywords**: Streaming Video, KV Cache Management, Hierarchical Memory, Real-time Response, Training-free
+**Keywords**: Streaming Video, KV Cache Management, Hierarchical Memory, Real-time Response, Training-free  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_efficiency/hermes_kv_cache_as_hierarchical_memory_for_efficient_streaming_video_understandi/](https://en.papernotes.org/ACL2026/vlm_efficiency/hermes_kv_cache_as_hierarchical_memory_for_efficient_streaming_video_understandi/)  
 
 ## TL;DR
 

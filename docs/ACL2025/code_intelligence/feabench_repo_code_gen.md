@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3932301f9ee59ca3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/feabench_repo_code_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/feabench_repo_code_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.06680](https://arxiv.org/abs/2503.06680)  
 **Code**: [https://github.com/microsoft/FEA-Bench](https://github.com/microsoft/FEA-Bench)  
 **Area**: Code Intelligence  
-**Keywords**: Code Generation, Repository-Level Development, Feature Implementation, Benchmark, Incremental Development
+**Keywords**: Code Generation, Repository-Level Development, Feature Implementation, Benchmark, Incremental Development  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/feabench_repo_code_gen/](https://en.papernotes.org/ACL2025/code_intelligence/feabench_repo_code_gen/)  
 
 ## TL;DR
 FEA-Bench is proposed as the first benchmark evaluating LLM capabilities in feature implementation within repository-level codebases. It contains 1,401 task instances from 83 GitHub repositories, with each instance equipped with unit tests. The strongest model, DeepSeek-R1, solves only about 10% of the tasks, revealing the significant challenges repository-level incremental development poses to current LLMs.

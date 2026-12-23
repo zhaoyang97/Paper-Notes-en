@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e8fa7de32b996522
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Silent Vote: Improving Zero-Shot LLM Reliability by Aggregating Semantic Neighborhoods
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: e8fa7de32b996522
 **Code**: None  
 **Area**: LLM Evaluation / Calibration / Zero-shot Classification  
 **Keywords**: Semantic Softmax, Calibration Error, Constrained Decoding, Semantic Neighborhoods, Uncertainty Estimation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/](https://en.papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/)  
 
 ## TL;DR
 This paper points out that constrained softmax in zero-shot LLM classification discards probability mass near label synonyms. It proposes a training-free Semantic Softmax that aggregates the "silent votes" of top-K vocabulary tokens back to target labels, significantly reducing ECE and Brier Score while improving AUROC/F1.

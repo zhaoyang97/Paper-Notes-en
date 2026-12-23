@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4125d10e8fbc1404
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/human-inspired_multi-level_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/human-inspired_multi-level_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-Inspired Multi-Level Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.07502](https://arxiv.org/abs/2501.07502)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: rating-based RL, KL divergence, human feedback, multi-level learning, reward-free RL
+**Keywords**: rating-based RL, KL divergence, human feedback, multi-level learning, reward-free RL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/human-inspired_multi-level_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/human-inspired_multi-level_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes RbRL-KL, which augments rating-based RL (RbRL) with a KL divergence-driven policy loss term. By leveraging failure experiences across different rating levels with varying weights to repel the current policy, RbRL-KL outperforms standard RbRL across 6 DeepMind Control environments.

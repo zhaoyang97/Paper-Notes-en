@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ec601614dedecb97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Early Exit in Reasoning Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ec601614dedecb97
 **Code**: [https://github.com/iie-ycx/DEER](https://github.com/iie-ycx/DEER)  
 **Area**: LLM Reasoning / Efficient Inference  
 **Keywords**: Large Reasoning Models, Chain-of-Thought, Overthinking, Dynamic Early Exit, Training-free, Test-time Compute  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/)  
 
 ## TL;DR
 DEER enables Large Reasoning Models (LRMs) to trial-answer at "reasoning switch points" within the Chain-of-Thought (CoT). It uses the confidence of these trial answers to judge if the reasoning is sufficient, allowing for training-free dynamic early exit. Across 11 models and 10 benchmarks, it reduces CoT length by an average of 19.1%~80.1% while improving accuracy by 0.3%~5.0%.

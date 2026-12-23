@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b30591a937d94989
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/clicare_grounding_large_language_models_in_clinical_guidelines_for_decision_supp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/clicare_grounding_large_language_models_in_clinical_guidelines_for_decision_supp/) for clean math rendering, diagrams, and cross-venue search.
+
 # CliCARE: Grounding Large Language Models in Clinical Guidelines for Decision Support over Longitudinal Cancer Electronic Health Records
 
 **Conference**: AAAI 2026  
 **arXiv**: [2507.22533](https://arxiv.org/abs/2507.22533)  
 **Code**: [Available](https://github.com/sakurakawa1/CliCARE)  
 **Area**: Medical Imaging  
-**Keywords**: LLM clinical decision support, electronic health records, temporal knowledge graph, clinical guideline alignment, RAG
+**Keywords**: LLM clinical decision support, electronic health records, temporal knowledge graph, clinical guideline alignment, RAG  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/clicare_grounding_large_language_models_in_clinical_guidelines_for_decision_supp/](https://en.papernotes.org/AAAI2026/medical_nlp/clicare_grounding_large_language_models_in_clinical_guidelines_for_decision_supp/)  
 
 ## TL;DR
 

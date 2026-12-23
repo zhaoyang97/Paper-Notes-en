@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 066ad618897f3cfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/prospero_active_learning_for_robust_protein_design_beyond_wild-type_neighborhood/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/prospero_active_learning_for_robust_protein_design_beyond_wild-type_neighborhood/) for clean math rendering, diagrams, and cross-venue search.
+
 # PROSPERO: Active Learning for Robust Protein Design Beyond Wild-Type Neighborhood
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22494](https://arxiv.org/abs/2505.22494)  
 **Code**: [GitHub](https://github.com/szczurek-lab/ProSpero)  
 **Area**: Medical Imaging / Protein Engineering
-**Keywords**: protein design, active learning, sequential Monte Carlo, pretrained generative model guidance, surrogate model robustness
+**Keywords**: protein design, active learning, sequential Monte Carlo, pretrained generative model guidance, surrogate model robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/prospero_active_learning_for_robust_protein_design_beyond_wild-type_neighborhood/](https://en.papernotes.org/NeurIPS2025/computational_biology/prospero_active_learning_for_robust_protein_design_beyond_wild-type_neighborhood/)  
 
 ## TL;DR
 

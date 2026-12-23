@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f61b649aa66c8b89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/evolprover_advancing_automated_theorem_proving_by_evolving_formalized_problems_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/evolprover_advancing_automated_theorem_proving_by_evolving_formalized_problems_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cBoYkLG3EJ](https://openreview.net/forum?id=cBoYkLG3EJ)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Formal Theorem Proving / Data Augmentation  
-**Keywords**: Formal theorem proving, data augmentation, Abstract Syntax Tree (AST), difficulty evolution, robustness
+**Keywords**: Formal theorem proving, data augmentation, Abstract Syntax Tree (AST), difficulty evolution, robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/evolprover_advancing_automated_theorem_proving_by_evolving_formalized_problems_v/](https://en.papernotes.org/ICLR2026/llm_reasoning/evolprover_advancing_automated_theorem_proving_by_evolving_formalized_problems_v/)  
 
 ## TL;DR
 EvolProver proposes a dual-perspective "Symmetry + Difficulty" formal statement data augmentation pipeline (EvolDomain cross-domain translation + EvolDifficulty difficulty evolution + EvolAST AST-based deterministic syntactic rewriting). Using this augmented data, a 7B non-CoT theorem prover was trained, achieving a new SOTA for its size with 53.8% pass@32 on FormalMATH-Lite, even surpassing reasoning models.

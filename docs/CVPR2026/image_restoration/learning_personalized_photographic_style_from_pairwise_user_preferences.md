@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 588768a2eadc1f21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Personalized Photographic Style from Pairwise User Preferences
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Learning_Personalized_Photographic_Style_from_Pairwise_User_Preferences_CVPR_2026_paper.html)  
 **Area**: Image Restoration / Personalized Retouching  
-**Keywords**: Personalized Photographic Style, Pairwise Preferences, Image Retouching, Implicit Style Learning, Preference Evaluation
+**Keywords**: Personalized Photographic Style, Pairwise Preferences, Image Retouching, Implicit Style Learning, Preference Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/](https://en.papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/)  
 
 ## TL;DR
 This paper defines a new task called PPS (Personalized Photographic Style), which involves learning personalized aesthetic preferences from pairwise user judgments and applying them to new photos. The authors provide the PPSD dataset (approximately 60,000 preference judgments from 767 users), three baseline models, and a specialized evaluation metric, CQS, which balances "fidelity" and "preference alignment." The study demonstrates that it is feasible to learn individual aesthetics from purely comparative signals.

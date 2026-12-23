@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 366089fcc62e21c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization Bounds via Meta-Learned Model Representations: PAC-Bayes and Sample Compression Hypernetworks
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.13577](https://arxiv.org/abs/2410.13577)  
 **Code**: [GRAAL-Research/DeepRM](https://github.com/GRAAL-Research/DeepRM)  
 **Area**: Model Compression  
-**Keywords**: Generalization Bounds, PAC-Bayes, Sample Compression, Meta-Learning, Hypernetwork
+**Keywords**: Generalization Bounds, PAC-Bayes, Sample Compression, Meta-Learning, Hypernetwork  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/](https://en.papernotes.org/ICML2025/model_compression/generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/)  
 
 ## TL;DR
 

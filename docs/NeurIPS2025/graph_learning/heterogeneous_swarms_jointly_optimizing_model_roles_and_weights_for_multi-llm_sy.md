@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6ec829a78068904
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Swarms: Jointly Optimizing Model Roles and Weights for Multi-LLM Systems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04510](https://arxiv.org/abs/2502.04510)  
 **Code**: [https://github.com/BunsenFeng/heterogeneous_swarm](https://github.com/BunsenFeng/heterogeneous_swarm)  
 **Area**: Graph Learning
-**Keywords**: Multi-LLM systems, particle swarm optimization, DAG structure learning, model collaboration, joint role and weight optimization
+**Keywords**: Multi-LLM systems, particle swarm optimization, DAG structure learning, model collaboration, joint role and weight optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/](https://en.papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/)  
 
 ## TL;DR
 This paper proposes the Heterogeneous Swarms algorithm, which models multi-LLM systems as directed acyclic graphs (DAGs) and employs particle swarm optimization (PSO) to jointly optimize model roles (graph topology) and model weights, achieving an average improvement of 18.5% over 17 baselines across 12 tasks.

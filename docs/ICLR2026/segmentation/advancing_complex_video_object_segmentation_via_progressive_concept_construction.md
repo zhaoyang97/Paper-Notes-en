@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ff445e0703c11d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Complex Video Object Segmentation via Progressive Concept Construction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hDM3YphhVx](https://openreview.net/forum?id=hDM3YphhVx)  
 **Code**: To be confirmed  
 **Area**: Video Object Segmentation / Semantic Segmentation  
-**Keywords**: Video Object Segmentation, Concept Guidance, LVLM, Scene Switching, SeCVOS
+**Keywords**: Video Object Segmentation, Concept Guidance, LVLM, Scene Switching, SeCVOS  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/](https://en.papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/)  
 
 ## TL;DR
 This paper introduces Segment Concept (SeC), which injects object-level "concept representations" extracted by Large Vision-Language Models (LVLMs) into a SAM 2.1-style Video Object Segmentation (VOS) pipeline on demand. This approach significantly reduces appearance-based interference and object reappearance failures in complex multi-shot scenarios while establishing the SeCVOS benchmark specifically for evaluating semantic-level VOS capabilities.

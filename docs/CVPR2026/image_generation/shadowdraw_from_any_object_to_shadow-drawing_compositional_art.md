@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0d8116e9ad06eff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShadowDraw: From Any Object to Shadow-Drawing Compositional Art
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_ShadowDraw_From_Any_Object_to_Shadow-Drawing_Compositional_Art_CVPR_2026_paper.html)  
 **Code**: None (project page only)  
 **Area**: Image Generation / Computational Visual Art  
-**Keywords**: Shadow Art, Line Drawing Generation, Shadow Contour, Differentiable Rendering, Diffusion Models
+**Keywords**: Shadow Art, Line Drawing Generation, Shadow Contour, Differentiable Rendering, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/](https://en.papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/)  
 
 ## TL;DR
 ShadowDraw transforms arbitrary 3D objects into "shadow-drawing" compositional art: the system jointly optimizes lighting and object pose to cast "interesting" shadows, then conditions a line-drawing diffusion model using the shadow contour and VLM text prompts. This allows the projected shadow to precisely complete a hand-drawn partial sketch into a unified composition. High-quality results are filtered via an automatic evaluation pipeline that discards cases where the shadow's contribution is insufficient.

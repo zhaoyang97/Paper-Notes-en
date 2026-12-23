@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df67c2f5c05b8008
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rewriting Pre-training Data Boosts LLM Performance in Math and Code
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=45btPYgSSX](https://openreview.net/forum?id=45btPYgSSX)  
 **Code**: https://github.com/rioyokotalab/swallow-code-math  
 **Area**: LLM Pre-training / Data Engineering  
-**Keywords**: Pre-training data, Data rewriting, Code generation, Mathematical reasoning, transform-and-retain
+**Keywords**: Pre-training data, Data rewriting, Code generation, Mathematical reasoning, transform-and-retain  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/](https://en.papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/)  
 
 ## TL;DR
 Instead of "filtering and discarding," this paper uses a 70B model to "rewrite clean and retain" open-source code and math corpora, constructing two datasets: SwallowCode (≈16.1B tokens) and SwallowMath (≈2.3B tokens). In continued pre-training with a fixed budget of 50B tokens, Llama-3.1-8B achieves a +17.0 improvement in HumanEval pass@1 and a +12.4 improvement in GSM8K, proving that data quality is the fundamental bottleneck for code and mathematical capabilities.

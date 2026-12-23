@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c62e26cbb23563a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smaller Models, Smarter Rewards: A Two-Sided Approach to Process and Outcome Rewards
 
 **Conference**: NeurIPS 2025 (Workshop: Foundations of Reasoning in Language Models)  
 **arXiv**: [2510.23083](https://arxiv.org/abs/2510.23083)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Reward Model, Process Reward, Outcome Reward, Code Generation, Small Models
+**Keywords**: Reward Model, Process Reward, Outcome Reward, Code Generation, Small Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/)  
 
 ## TL;DR
 The final layer of Phi-4 family small models (3.8B/14B) is replaced with a regression head and fine-tuned, enabling them to serve simultaneously as ORM (outcome reward model) and PRM (process reward model). On code generation tasks, selecting the optimal rollout yields 20%+ improvements in pass@k.

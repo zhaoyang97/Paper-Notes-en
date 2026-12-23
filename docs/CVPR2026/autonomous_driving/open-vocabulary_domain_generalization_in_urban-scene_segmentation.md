@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52f893484a18945b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/open-vocabulary_domain_generalization_in_urban-scene_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/open-vocabulary_domain_generalization_in_urban-scene_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-Vocabulary Domain Generalization in Urban-Scene Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.18853](https://arxiv.org/abs/2602.18853)  
 **Code**: [DZhaoXd/s2_corr](https://github.com/DZhaoXd/s2_corr)  
 **Area**: Autonomous Driving  
-**Keywords**: Open-vocabulary segmentation, Domain generalization, State space models, Text-image correlation, Urban scene segmentation
+**Keywords**: Open-vocabulary segmentation, Domain generalization, State space models, Text-image correlation, Urban scene segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/open-vocabulary_domain_generalization_in_urban-scene_segmentation/](https://en.papernotes.org/CVPR2026/autonomous_driving/open-vocabulary_domain_generalization_in_urban-scene_segmentation/)  
 
 ## TL;DR
 

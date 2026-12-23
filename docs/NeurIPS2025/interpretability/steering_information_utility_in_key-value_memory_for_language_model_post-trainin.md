@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0147386f57a04fdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/steering_information_utility_in_key-value_memory_for_language_model_post-trainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/steering_information_utility_in_key-value_memory_for_language_model_post-trainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Information Utility in Key-Value Memory for Language Model Post-Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.05158](https://arxiv.org/abs/2507.05158)  
 **Code**: [GitHub](https://github.com/chili-lab/InfoSteer)  
 **Area**: Interpretability
-**Keywords**: post-training optimization, FFN key-value memory, information steering, memory vector activation, SFT enhancement
+**Keywords**: post-training optimization, FFN key-value memory, information steering, memory vector activation, SFT enhancement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/steering_information_utility_in_key-value_memory_for_language_model_post-trainin/](https://en.papernotes.org/NeurIPS2025/interpretability/steering_information_utility_in_key-value_memory_for_language_model_post-trainin/)  
 
 ## TL;DR
 

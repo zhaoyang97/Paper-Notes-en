@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 1cb97cd20255437a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/infobridge_mutual_information_estimation_via_bridge_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/infobridge_mutual_information_estimation_via_bridge_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoBridge: Mutual Information Estimation via Bridge Matching
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 1cb97cd20255437a
 **Code**: [https://github.com/SKholkin/infobridge](https://github.com/SKholkin/infobridge)  
 **Area**: Learning Theory / Information Theory / Generative Models  
 **Keywords**: Mutual Information Estimation, Diffusion Bridge Matching, Reciprocal Process, Girsanov Theorem, Unbiased Estimator  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/infobridge_mutual_information_estimation_via_bridge_matching/](https://en.papernotes.org/ICLR2026/learning_theory/infobridge_mutual_information_estimation_via_bridge_matching/)  
 
 ## TL;DR
 The paper **reformulates Mutual Information (MI) estimation** between two random variables as a "domain translation" problem: expressing MI as the difference between the drift terms of a pair of diffusion bridges (one connecting the joint distribution and one connecting the product of marginals), resulting in InfoBridge—an estimator that is theoretically unbiased and significantly outperforms existing methods in high-dimensional or high-MI scenarios.

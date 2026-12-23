@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e58f9705055844b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dependency Parsing is More Parameter-Efficient with Normalization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20215](https://arxiv.org/abs/2505.20215)  
 **Code**: [https://github.com/paolo-gajo/EfficientSDP](https://github.com/paolo-gajo/EfficientSDP)  
 **Area**: Model Compression
-**Keywords**: dependency parsing, biaffine scoring, normalization, parameter efficiency, overparameterization
+**Keywords**: dependency parsing, biaffine scoring, normalization, parameter efficiency, overparameterization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/](https://en.papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/)  
 
 ## TL;DR
 This paper identifies that the lack of normalization in biaffine scoring for dependency and semantic parsing leads to systematic overparameterization, and demonstrates that a simple $1/\sqrt{d}$ scaling can reduce BiLSTM parameters by up to 85% while matching or surpassing original performance.

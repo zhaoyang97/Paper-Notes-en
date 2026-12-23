@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22bd20633c3623a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoSound: Benchmarking Sound Understanding in Egocentric Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.14122](https://arxiv.org/abs/2602.14122)  
 **Code**: https://groolegend.github.io/EgoSound/ (Project Page)  
 **Area**: Multimodal VLM / Audio-Visual Understanding / Benchmark  
-**Keywords**: Egocentric Perspective, Sound Understanding, Audio-Visual QA, MLLM Evaluation, Automated Data Generation
+**Keywords**: Egocentric Perspective, Sound Understanding, Audio-Visual QA, MLLM Evaluation, Automated Data Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/](https://en.papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/)  
 
 ## TL;DR
 EgoSound is the first benchmark to systematically evaluate the "egocentric sound understanding" capabilities of Multimodal Large Language Models (MLLMs). By merging Ego4D and EgoBlind data sources and defining a 7-task taxonomy covering intrinsic sound perception and cross-modal reasoning, it utilizes a three-stage automated pipeline—"interaction annotation → audio-centric captioning → visually-verified OpenQA"—to produce 7,315 open-ended QAs across 900 video segments. Experiments on 9 SOTA omni models show a maximum accuracy of only 56.7% (compared to 83.9% for humans), exposing significant weaknesses in fine-grained spatial and causal sound reasoning.

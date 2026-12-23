@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5e1698bbce31e98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeInit: Bridging Initialization Gap in Video Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.07537](https://arxiv.org/abs/2312.07537)  
 **Code**: [Project Page](https://tianxingwu.github.io/pages/FreeInit/)  
 **Area**: Video Generation  
-**Keywords**: Video Diffusion Models, Noise Initialization, Temporal Consistency, Frequency Domain, Inference Strategy
+**Keywords**: Video Diffusion Models, Noise Initialization, Temporal Consistency, Frequency Domain, Inference Strategy  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/](https://en.papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/)  
 
 ## TL;DR
 

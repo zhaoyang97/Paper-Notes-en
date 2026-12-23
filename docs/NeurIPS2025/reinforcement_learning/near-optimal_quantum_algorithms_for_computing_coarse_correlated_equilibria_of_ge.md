@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50b4fa443f71b391
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near-Optimal Quantum Algorithms for Computing (Coarse) Correlated Equilibria of General-Sum Games
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16782](https://arxiv.org/abs/2510.16782)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: quantum algorithms, game theory, correlated equilibrium, multiplicative weights update, query complexity
+**Keywords**: quantum algorithms, game theory, correlated equilibrium, multiplicative weights update, query complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge/)  
 
 ## TL;DR
 This work presents the first quantum algorithms for computing correlated equilibria (CE) and coarse correlated equilibria (CCE) in multi-player general-sum games. By quantizing the multi-scale MWU framework and introducing a unified QRAM scheme, the paper achieves a near-optimal query complexity of $\tilde{O}(m\sqrt{n})$ in both the number of players $m$ and actions $n$, along with matching quantum lower bounds.

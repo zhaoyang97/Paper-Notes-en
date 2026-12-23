@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4809d5ef37899135
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/politnuggets_benchmarking_agentic_discovery_of_long-tail_political_facts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/politnuggets_benchmarking_agentic_discovery_of_long-tail_political_facts/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts
 
 **Conference**: ACL2026  
 **arXiv**: [2605.14002](https://arxiv.org/abs/2605.14002)  
 **Code**: https://github.com/yifeifrank/poli_searcher  
 **Area**: Information Retrieval  
-**Keywords**: agentic retrieval, political biographies, long-tail facts, multilingual retrieval, FactNet
+**Keywords**: agentic retrieval, political biographies, long-tail facts, multilingual retrieval, FactNet  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/politnuggets_benchmarking_agentic_discovery_of_long-tail_political_facts/](https://en.papernotes.org/ACL2026/llm_evaluation/politnuggets_benchmarking_agentic_discovery_of_long-tail_political_facts/)  
 
 ## TL;DR
 PolitNuggets proposes a multilingual agentic discovery benchmark featuring 400 global political figures and over 10,000 career facts. Using the FactNet dynamic evidence verification protocol, it finds that current agents exhibit high precision but low recall, with the primary bottlenecks being long-tail fact discovery, non-English evidence, and efficient tool utility.

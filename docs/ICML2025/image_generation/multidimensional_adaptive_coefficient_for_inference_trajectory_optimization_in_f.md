@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f0dc1f411dddec3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/multidimensional_adaptive_coefficient_for_inference_trajectory_optimization_in_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/multidimensional_adaptive_coefficient_for_inference_trajectory_optimization_in_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multidimensional Adaptive Coefficient for Inference Trajectory Optimization in Flow and Diffusion
 
 **Conference**: ICML2025  
 **arXiv**: [2404.14161](https://arxiv.org/abs/2404.14161)  
 **Code**: To be confirmed  
 **Area**: Flow Model Acceleration / image_generation  
-**Keywords**: Flow Matching, Diffusion acceleration, inference trajectory optimization, multidimensional adaptive coefficient, adversarial training
+**Keywords**: Flow Matching, Diffusion acceleration, inference trajectory optimization, multidimensional adaptive coefficient, adversarial training  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/multidimensional_adaptive_coefficient_for_inference_trajectory_optimization_in_f/](https://en.papernotes.org/ICML2025/image_generation/multidimensional_adaptive_coefficient_for_inference_trajectory_optimization_in_f/)  
 
 ## TL;DR
 

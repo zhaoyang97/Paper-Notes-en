@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f8b813b9a3411f43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/mirror_mean-field_langevin_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/mirror_mean-field_langevin_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mirror Mean-Field Langevin Dynamics
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: f8b813b9a3411f43
 **Code**: Not released  
 **Area**: Optimization  
 **Keywords**: mean-field Langevin, mirror descent, constrained sampling, propagation of chaos, logarithmic Sobolev inequality  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/mirror_mean-field_langevin_dynamics/](https://en.papernotes.org/ICML2026/optimization/mirror_mean-field_langevin_dynamics/)  
 
 ## TL;DR
 This paper merges mean-field Langevin dynamics (MFLD) with mirror Langevin dynamics (MLD) to create "Mirror Mean-Field Langevin Dynamics" (MMFLD). It provides the first global convergence algorithm for minimizing the entropy-regularized functional $\mathcal{L}(\mu)=F(\mu)+\lambda\,\mathrm{Ent}(\mu)$ on a convex constrained domain $X\subseteq\mathbb{R}^d$. In continuous time, it proves $e^{-2C_{\mathrm{LSI}}\lambda t}$ linear convergence using uniform mirror LSI; for discretization, it provides uniform-in-time propagation of chaos using an $N$-particle system with Euler-Maruyama.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c07ebf10113fe5fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/when_are_concepts_erased_from_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/when_are_concepts_erased_from_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Are Concepts Erased From Diffusion Models?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17013](https://arxiv.org/abs/2505.17013)  
 **Code**: [https://github.com/kevinlu4588/WhenAreConceptsErased](https://github.com/kevinlu4588/WhenAreConceptsErased)  
 **Area**: Image Generation
-**Keywords**: Concept Erasure, Diffusion Models, Knowledge Residual, Guidance-Based Avoidance, Destruction-Based Removal
+**Keywords**: Concept Erasure, Diffusion Models, Knowledge Residual, Guidance-Based Avoidance, Destruction-Based Removal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/when_are_concepts_erased_from_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/when_are_concepts_erased_from_diffusion_models/)  
 
 ## TL;DR
 

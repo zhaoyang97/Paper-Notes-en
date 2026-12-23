@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c963df96500615d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Rules to Pick a Rule: Aggregation by Consistency
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xxsacQ3tdb](https://openreview.net/forum?id=xxsacQ3tdb)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Social Choice / Rank Aggregation  
-**Keywords**: Rank Aggregation, Social Choice, Rule Selection, Consistency, Axiomatic Analysis
+**Keywords**: Rank Aggregation, Social Choice, Rule Selection, Consistency, Axiomatic Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/](https://en.papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/)  
 
 ## TL;DR
 Addressing the challenge of choosing among various rank aggregation rules (Borda, plurality, veto, etc.) with diverse pros and cons, this paper proposes the "Rule Picking Rule" (RPR) framework and a specific instantiation called AbC. By randomly splitting voters into two groups and selecting the rule that yields the most consistent rankings across both halves, AbC automatically identifies the most suitable aggregation rule for any given dataset without prior commitment to specific axioms or generative models.

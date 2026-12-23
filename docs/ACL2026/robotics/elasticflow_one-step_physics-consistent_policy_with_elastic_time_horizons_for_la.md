@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0792d19ec30b95b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # ElasticFlow: One-Step Physics-Consistent Policy with Elastic Time Horizons for Language-Guided Manipulation
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 0792d19ec30b95b2
 **Code**: TBD  
 **Area**: Embodied AI / Diffusion Policy / Flow Matching / Robot Manipulation  
 **Keywords**: One-step diffusion, Mean velocity field, Elastic time, Flow matching, VLA  
+**Web**: [https://en.papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/](https://en.papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/)  
 
 ## TL;DR
 The paper proposes ElasticFlow, which replaces instantaneous velocity fields with MeanFlow (mean velocity fields) for learning language-conditioned robotic actions. By explicitly encoding control granularity using an "Elastic Time Horizon $\Delta t=t-r$", it achieves 1-NFE single-step inference (~71Hz) and outperforms OpenVLA and $\pi_0$ on long-horizon tasks such as LIBERO-Long and CALVIN ABC-D.

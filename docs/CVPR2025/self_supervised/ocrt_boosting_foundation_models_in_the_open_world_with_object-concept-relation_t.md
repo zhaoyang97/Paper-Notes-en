@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 963e1e1764e06a67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # OCRT: Boosting Foundation Models in the Open World with Object-Concept-Relation Triad
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18695](https://arxiv.org/abs/2503.18695)  
 **Code**: See paper (Github)  
 **Area**: Foundation Models / Generalization & Robustness / Concept Learning  
-**Keywords**: SAM, CLIP, Slot Attention, Concept Graph, Adversarial Fine-tuning
+**Keywords**: SAM, CLIP, Slot Attention, Concept Graph, Adversarial Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/](https://en.papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/)  
 
 ## TL;DR
 OCRT proposes a plug-and-play three-stage pipeline—Object (Slot Attention decoupling), Concept (importance filtering), and Relation (concept graph reasoning)—which significantly improves the accuracy of SAM on weakly-supervised medical/camouflaged segmentation and the robustness of CLIP under adversarial attacks, without altering the FM backbone.

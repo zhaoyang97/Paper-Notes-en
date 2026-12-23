@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a66b822789a50fe8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Masking on Spatial Data: An Information-Theoretic Case for Learning Spatial Datasets with Unimodal Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.27009](https://arxiv.org/abs/2510.27009)  
 **Code**: Not open-sourced  
 **Area**: Time Series / Spatial Data
-**Keywords**: causal masking, spatial data, chess, FEN encoding, bidirectional attention, information theory, unimodal LLM
+**Keywords**: causal masking, spatial data, chess, FEN encoding, bidirectional attention, information theory, unimodal LLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/](https://en.papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/)  
 
 ## TL;DR
 This paper demonstrates that applying causal masking directly to spatial data (chess board states in FEN format) for training a unimodal LLM outperforms first linearizing the data into sequences (PGN move records) and then applying causal masking — Llama 1.3B trained with FEN + causal masking achieves ~2630 Elo, whereas PGN + causal masking yields only ~2130 Elo.

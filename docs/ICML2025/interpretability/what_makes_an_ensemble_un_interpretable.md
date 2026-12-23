@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8d59e1008a5fb72c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes an Ensemble (Un)interpretable?
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08216](https://arxiv.org/abs/2506.08216)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: ensemble learning, interpretability, model complexity, feature importance, transparency
+**Keywords**: ensemble learning, interpretability, model complexity, feature importance, transparency  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/](https://en.papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/)  
 
 ## TL;DR
 This paper systematically investigates the interpretability of ensemble learning methods—identifying what factors make ensemble models difficult to interpret and how to improve ensemble interpretability while maintaining predictive performance. It proposes a theoretical framework to quantify ensemble interpretability and practical methods to construct interpretable ensembles.

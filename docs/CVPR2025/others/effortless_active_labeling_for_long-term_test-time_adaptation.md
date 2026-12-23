@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 77cdd1beaff0a049
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Effortless Active Labeling for Long-Term Test-Time Adaptation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14564](https://arxiv.org/abs/2503.14564)  
 **Code**: [https://github.com/flash1803/EATTA](https://github.com/flash1803/EATTA)  
 **Area**: Others  
-**Keywords**: Test-Time Adaptation, Active Learning, Pseudo-Labeling, Gradient Normalization, Long-Term Adaptation
+**Keywords**: Test-Time Adaptation, Active Learning, Pseudo-Labeling, Gradient Normalization, Long-Term Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/](https://en.papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/)  
 
 ## TL;DR
 This work proposes EATTA, an approach that labels only one most valuable sample per batch (instead of multiple) based on feature perturbation sensitivity during long-term test-time adaptation (TTA). Combined with a gradient norm debiasing strategy to balance the gradients of supervised and unsupervised losses, EATTA achieves an average error rate of 50.9% on ImageNet-C with an extremely low annotation cost, outperforming SimATTA with three times the labeling budget by 3.9%.

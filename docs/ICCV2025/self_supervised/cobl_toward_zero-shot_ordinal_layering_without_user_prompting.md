@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a13a7e0cb2dcb9d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/cobl_toward_zero-shot_ordinal_layering_without_user_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/cobl_toward_zero-shot_ordinal_layering_without_user_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CObL: Toward Zero-Shot Ordinal Layering without User Prompting
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.08498](https://arxiv.org/abs/2508.08498)  
 **Code**: [Project Page](https://vision.seas.harvard.edu/cobl/)  
 **Area**: Self-Supervised Learning / Scene Decomposition / Diffusion Models / Perceptual Organization
-**Keywords**: object layers, amodal completion, diffusion model, zero-shot generalization, occlusion ordering, scene decomposition
+**Keywords**: object layers, amodal completion, diffusion model, zero-shot generalization, occlusion ordering, scene decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/cobl_toward_zero-shot_ordinal_layering_without_user_prompting/](https://en.papernotes.org/ICCV2025/self_supervised/cobl_toward_zero-shot_ordinal_layering_without_user_prompting/)  
 
 ## TL;DR
 

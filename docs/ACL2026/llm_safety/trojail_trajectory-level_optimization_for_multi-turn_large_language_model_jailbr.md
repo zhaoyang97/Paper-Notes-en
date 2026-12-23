@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f2ec14042cd0c06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/trojail_trajectory-level_optimization_for_multi-turn_large_language_model_jailbr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/trojail_trajectory-level_optimization_for_multi-turn_large_language_model_jailbr/) for clean math rendering, diagrams, and cross-venue search.
+
 # TROJail: Trajectory-Level Optimization for Multi-Turn Large Language Model Jailbreaks with Process Rewards
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.07761](https://arxiv.org/abs/2512.07761)  
 **Code**: [GitHub](https://github.com/xxiqiao/TROJail)  
 **Area**: AI Safety / LLM Reasoning  
-**Keywords**: Multi-turn Jailbreak Attacks, Trajectory-Level Optimization, Process Rewards, Reinforcement Learning, Red Teaming
+**Keywords**: Multi-turn Jailbreak Attacks, Trajectory-Level Optimization, Process Rewards, Reinforcement Learning, Red Teaming  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/trojail_trajectory-level_optimization_for_multi-turn_large_language_model_jailbr/](https://en.papernotes.org/ACL2026/llm_safety/trojail_trajectory-level_optimization_for_multi-turn_large_language_model_jailbr/)  
 
 ## TL;DR
 

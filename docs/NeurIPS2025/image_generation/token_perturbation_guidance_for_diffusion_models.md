@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33bcfc3a0c7bda97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/token_perturbation_guidance_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/token_perturbation_guidance_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Perturbation Guidance for Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10036](https://arxiv.org/abs/2506.10036)  
 **Code**: [https://github.com/TaatiTeam/Token-Perturbation-Guidance](https://github.com/TaatiTeam/Token-Perturbation-Guidance)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Training-free guidance, token perturbation, unconditional generation, CFG alternative, diffusion models
+**Keywords**: Training-free guidance, token perturbation, unconditional generation, CFG alternative, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/token_perturbation_guidance_for_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/token_perturbation_guidance_for_diffusion_models/)  
 
 ## TL;DR
 

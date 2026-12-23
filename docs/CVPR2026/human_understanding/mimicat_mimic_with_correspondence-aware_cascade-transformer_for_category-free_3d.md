@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27080443be628f6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # MimiCAT: Mimic with Correspondence-Aware Cascade-Transformer for Category-Free 3D Pose Transfer
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18370](https://arxiv.org/abs/2511.18370)  
 **Code**: [https://mimicat3d.github.io/](https://mimicat3d.github.io/) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: 3D Pose Transfer, Cross-Category Transfer, Soft Correspondence, Cascade Transformer, Large-scale Motion Dataset
+**Keywords**: 3D Pose Transfer, Cross-Category Transfer, Soft Correspondence, Cascade Transformer, Large-scale Motion Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/](https://en.papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/)  
 
 ## TL;DR
 This paper proposes MimiCAT, a cascaded Transformer framework that learns flexible many-to-many soft correspondences via semantic keypoint labels. Combined with PokeAnimDB, a million-scale multi-category motion dataset, it achieves high-quality 3D pose transfer across categories (e.g., humanoid to quadruped/bird) for the first time.

@@ -14,6 +14,9 @@ date: 2026-10-31
 content_hash: eca8237992debdd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Challenges of Solving the Continuous Gromov-Wasserstein Problem
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: eca8237992debdd0
 **Code**: [https://github.com/applied-ai-lab/neural-gw](https://github.com/applied-ai-lab/neural-gw)  
 **Area**: Learning Theory  
 **Keywords**: Gromov-Wasserstein distance, optimal transport, continuous transport solvers, data correlation artifact, minimax adversarial optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/](https://en.papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/)  
 
 ## TL;DR
 

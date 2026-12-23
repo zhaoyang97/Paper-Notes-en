@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9211a237ba49b25f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-Search and Refinement: An Automated Framework for Gender Bias Mitigation in LLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.11559](https://arxiv.org/abs/2502.11559)  
 **Code**: [GitHub](https://github.com/SavannahXu79/FaIRMaker)  
 **Area**: Social Computing
-**Keywords**: gender bias mitigation, automated prompt search, Fairwords, debiasing, LLM fairness
+**Keywords**: gender bias mitigation, automated prompt search, Fairwords, debiasing, LLM fairness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/](https://en.papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/)  
 
 ## TL;DR
 This paper proposes FaIRMaker, a framework that adopts an "auto-search + refinement" paradigm: it first employs gradient-based optimization to identify debiasing trigger tokens (Fairwords), then trains a seq2seq model to transform them into human-readable instructions, effectively mitigating gender bias on both open-source and closed-source LLMs while preserving or even improving task performance.

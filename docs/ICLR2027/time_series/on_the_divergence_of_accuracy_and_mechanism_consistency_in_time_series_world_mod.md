@@ -14,6 +14,9 @@ content_hash: f6991b0e3437926b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Divergence of Accuracy and Mechanism Consistency in Time Series World Models
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=CU01X3V9Eo](https://openreview.net/forum?id=CU01X3V9Eo)  
 **Code**: [https://github.com/HaochenZhang717/TSWM-Official-Repo](https://github.com/HaochenZhang717/TSWM-Official-Repo)  
 **Area**: Time Series  
-**Keywords**: Time Series World Model, Mechanism Consistency, Directional Supervision, Action-Conditioned Forecasting, Latent-Space Forecasting
+**Keywords**: Time Series World Model, Mechanism Consistency, Directional Supervision, Action-Conditioned Forecasting, Latent-Space Forecasting  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/](https://en.papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/)  
 
 ## TL;DR
 This paper formalizes the time series world model (TSWM), systematically benchmarks prediction space, plan fusion, and plan encoding across eight engineered and clinical datasets with real actions, uncovers a stark divergence between forecast accuracy and mechanism consistency, and introduces an architecture-agnostic directional supervision loss that raises mechanism consistency above 0.99 without sacrificing MAE.

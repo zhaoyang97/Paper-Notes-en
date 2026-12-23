@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93947aa3449af661
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiTS: A Modular Framework for LLM Tree Search
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.00631](https://arxiv.org/abs/2603.00631)  
 **Code**: https://github.com/xinzhel/lits-llm  
 **Area**: LLM Agent / Tree Search / Reasoning Framework  
-**Keywords**: LLM Tree Search, MCTS, BFS, Agent Framework, Tool Use
+**Keywords**: LLM Tree Search, MCTS, BFS, Agent Framework, Tool Use  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/](https://en.papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/)  
 
 ## TL;DR
 LiTS decomposes LLM tree search into Policy, Transition, RewardModel, and unified data structures. Utilizing a decorator registry, it enables the modular reuse of search algorithms, components, and task logic across mathematical reasoning, environmental planning, and tool-use tasks. Furthermore, the study identifies that policy diversity in open-text action spaces serves as a primary bottleneck for tree search.

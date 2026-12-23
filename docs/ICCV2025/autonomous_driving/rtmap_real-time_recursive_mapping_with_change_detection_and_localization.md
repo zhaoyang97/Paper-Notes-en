@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2444853464e62f3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/rtmap_real-time_recursive_mapping_with_change_detection_and_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/rtmap_real-time_recursive_mapping_with_change_detection_and_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # RTMap: Real-Time Recursive Mapping with Change Detection and Localization
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.00980](https://arxiv.org/abs/2507.00980)  
 **Code**: [github.com/CN-ADLab/RTMap](https://github.com/CN-ADLab/RTMap)  
 **Area**: Autonomous Driving / Online HD Map Construction
-**Keywords**: HD Map, Crowdsourced Mapping, Change Detection, Map Localization, Uncertainty Modeling, Multi-Traversal Fusion
+**Keywords**: HD Map, Crowdsourced Mapping, Change Detection, Map Localization, Uncertainty Modeling, Multi-Traversal Fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/rtmap_real-time_recursive_mapping_with_change_detection_and_localization/](https://en.papernotes.org/ICCV2025/autonomous_driving/rtmap_real-time_recursive_mapping_with_change_detection_and_localization/)  
 
 ## TL;DR
 

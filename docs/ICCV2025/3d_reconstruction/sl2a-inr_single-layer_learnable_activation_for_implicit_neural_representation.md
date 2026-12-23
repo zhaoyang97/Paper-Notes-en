@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 86d7a40eed98cedf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/sl2a-inr_single-layer_learnable_activation_for_implicit_neural_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/sl2a-inr_single-layer_learnable_activation_for_implicit_neural_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SL2A-INR: Single-Layer Learnable Activation for Implicit Neural Representation
+
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/sl2a-inr_single-layer_learnable_activation_for_implicit_neural_representation/](https://en.papernotes.org/ICCV2025/3d_reconstruction/sl2a-inr_single-layer_learnable_activation_for_implicit_neural_representation/)  
 
 | Info | Content |
 |------|------|

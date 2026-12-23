@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fec80b439ec1931
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Bottleneck: One Token to Remember Dynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.06543](https://arxiv.org/abs/2507.06543)  
 **Code**: [GitHub](https://github.com/naver-ai/tobo)  
 **Area**: Video Understanding
-**Keywords**: Self-supervised learning, visual representation, robot manipulation, token bottleneck, sequential scene understanding
+**Keywords**: Self-supervised learning, visual representation, robot manipulation, token bottleneck, sequential scene understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/](https://en.papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/)  
 
 ## TL;DR
 

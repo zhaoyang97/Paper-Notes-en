@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 2adddd351a263d3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/) for clean math rendering, diagrams, and cross-venue search.
+
 # VCD-Texture: Variance Alignment based 3D-2D Co-Denoising for Text-Guided Texturing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.04461](https://arxiv.org/abs/2407.04461)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/](https://en.papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)  
 
 ## TL;DR
 

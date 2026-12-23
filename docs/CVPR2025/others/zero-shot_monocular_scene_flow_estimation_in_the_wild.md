@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45172c044a438769
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Monocular Scene Flow Estimation in the Wild
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.10357](https://arxiv.org/abs/2501.10357)  
 **Code**: [Project Page](https://research.nvidia.com/labs/lpr/zero_msf/)  
 **Area**: Others  
-**Keywords**: Scene Flow, Zero-Shot Generalization, Monocular Estimation, Pointmaps, Large-Scale Training Data
+**Keywords**: Scene Flow, Zero-Shot Generalization, Monocular Estimation, Pointmaps, Large-Scale Training Data  
+**Web**: [https://en.papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/](https://en.papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/)  
 
 ## TL;DR
 

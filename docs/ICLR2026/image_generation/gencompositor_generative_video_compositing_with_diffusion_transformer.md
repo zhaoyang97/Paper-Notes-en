@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 08be8240eab1b725
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/gencompositor_generative_video_compositing_with_diffusion_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/gencompositor_generative_video_compositing_with_diffusion_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenCompositor: Generative Video Compositing with Diffusion Transformer
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 08be8240eab1b725
 **Code**: To be released  
 **Area**: Diffusion Models / Video Generation / Video Editing  
 **Keywords**: Generative Video Compositing, Diffusion Transformer, Video Editing, ERoPE, Trajectory Control  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/gencompositor_generative_video_compositing_with_diffusion_transformer/](https://en.papernotes.org/ICLR2026/image_generation/gencompositor_generative_video_compositing_with_diffusion_transformer/)  
 
 ## TL;DR
 GenCompositor introduces the task of "Generative Video Compositing," using a specially designed DiT pipeline to inject external foreground videos into background videos based on user-specified trajectories and scales. It maintains background consistency while inheriting foreground identity and dynamics, significantly outperforming alternative solutions in video harmonization, trajectory control, and ablation studies.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: af45f8637c7221ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/is_llm_an_overconfident_judge_unveiling_the_capabilities_of_llms_in_detecting_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/is_llm_an_overconfident_judge_unveiling_the_capabilities_of_llms_in_detecting_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is LLM an Overconfident Judge? Unveiling the Capabilities of LLMs in Detecting Offensive Language with Annotation Disagreement
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.06207](https://arxiv.org/abs/2502.06207)  
 **Code**: [github.com/DUT-lujunyu/Disagreement](https://github.com/DUT-lujunyu/Disagreement)  
 **Area**: Social Computing  
-**Keywords**: Offensive language detection, annotation disagreement, LLM-as-a-judge, overconfidence, human-AI alignment, confidence calibration
+**Keywords**: Offensive language detection, annotation disagreement, LLM-as-a-judge, overconfidence, human-AI alignment, confidence calibration  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/is_llm_an_overconfident_judge_unveiling_the_capabilities_of_llms_in_detecting_of/](https://en.papernotes.org/ACL2025/social_computing/is_llm_an_overconfident_judge_unveiling_the_capabilities_of_llms_in_detecting_of/)  
 
 ## TL;DR
 

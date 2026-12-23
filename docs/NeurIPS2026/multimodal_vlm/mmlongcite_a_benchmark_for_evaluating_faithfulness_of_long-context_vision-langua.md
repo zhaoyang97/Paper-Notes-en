@@ -13,13 +13,17 @@ tags:
   - "Multimodal Hallucination"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMLongCite: A Benchmark for Evaluating Faithfulness of Long-Context Vision-Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.13276](https://arxiv.org/abs/2510.13276)  
 **Code**: [https://github.com/bytedance/MMLongCite](https://github.com/bytedance/MMLongCite)  
 **Area**: Multimodal Vision-Language Models  
-**Keywords**: Long-Context VLM, Multimodal Citation, Faithfulness Benchmark, Visual Grounding, Multimodal Hallucination
+**Keywords**: Long-Context VLM, Multimodal Citation, Faithfulness Benchmark, Visual Grounding, Multimodal Hallucination  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/)  
 
 ## TL;DR
 MMLongCite is the first comprehensive benchmark evaluating the fine-grained citation faithfulness of long-context vision-language models (scaling from 16K to 128K tokens across 8 diverse datasets), demonstrating across 28 leading models that high answer correctness frequently decouples from citation faithfulness and collapses under spatial grid re-stitching (MMLongCite-HR).

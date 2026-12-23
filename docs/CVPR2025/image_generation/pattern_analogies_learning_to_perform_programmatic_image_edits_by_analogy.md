@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b09b31ec168253e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/pattern_analogies_learning_to_perform_programmatic_image_edits_by_analogy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/pattern_analogies_learning_to_perform_programmatic_image_edits_by_analogy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pattern Analogies: Learning to Perform Programmatic Image Edits by Analogy
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.12463](https://arxiv.org/abs/2412.12463)  
 **Code**: None  
 **Area**: Image Generation / Image Editing  
-**Keywords**: Pattern Editing, Analogical Reasoning, Programmatic Editing, Domain-Specific Language, Diffusion Models
+**Keywords**: Pattern Editing, Analogical Reasoning, Programmatic Editing, Domain-Specific Language, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/pattern_analogies_learning_to_perform_programmatic_image_edits_by_analogy/](https://en.papernotes.org/CVPR2025/image_generation/pattern_analogies_learning_to_perform_programmatic_image_edits_by_analogy/)  
 
 ## TL;DR
 

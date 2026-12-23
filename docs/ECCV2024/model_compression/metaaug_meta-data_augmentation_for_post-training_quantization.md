@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce24f2ce1e36e538
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaAug: Meta-Data Augmentation for Post-Training Quantization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.14726](https://arxiv.org/abs/2407.14726)  
 **Code**: Yes  
 **Area**: Model Compression  
-**Keywords**: Post-Training Quantization, Meta-Learning, Bi-Level Optimization, Data Augmentation, Overfitting Mitigation
+**Keywords**: Post-Training Quantization, Meta-Learning, Bi-Level Optimization, Data Augmentation, Overfitting Mitigation  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/](https://en.papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88610916abbe6236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/mcmoe_completing_missing_modalities_with_mixture_of_experts_for_incomplete_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/mcmoe_completing_missing_modalities_with_mixture_of_experts_for_incomplete_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCMoE: Completing Missing Modalities with Mixture of Experts for Incomplete Multimodal Action Quality Assessment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17397](https://arxiv.org/abs/2511.17397)  
 **Code**: [https://github.com/XuHuangbiao/MCMoE](https://github.com/XuHuangbiao/MCMoE)  
 **Area**: Multimodal VLM
-**Keywords**: Incomplete multimodal learning, action quality assessment, mixture of experts, modality completion, cross-modal fusion
+**Keywords**: Incomplete multimodal learning, action quality assessment, mixture of experts, modality completion, cross-modal fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/mcmoe_completing_missing_modalities_with_mixture_of_experts_for_incomplete_multi/](https://en.papernotes.org/AAAI2026/multimodal_vlm/mcmoe_completing_missing_modalities_with_mixture_of_experts_for_incomplete_multi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 887c9e434fc999d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/what_are_the_essential_factors_in_crafting_effective_long_context_multi-hop_inst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/what_are_the_essential_factors_in_crafting_effective_long_context_multi-hop_inst/) for clean math rendering, diagrams, and cross-venue search.
+
 # What are the Essential Factors in Crafting Effective Long Context Multi-Hop Instruction Datasets? Insights and Best Practices
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.01893](https://arxiv.org/abs/2409.01893)  
 **Code**: [WowCZ/LongMIT](https://github.com/WowCZ/LongMIT)  
 **Area**: LLM Efficiency  
-**Keywords**: Long Context, Multi-hop Reasoning, Instruction Tuning, Data Synthesis, Multi-Agent
+**Keywords**: Long Context, Multi-hop Reasoning, Instruction Tuning, Data Synthesis, Multi-Agent  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/what_are_the_essential_factors_in_crafting_effective_long_context_multi-hop_inst/](https://en.papernotes.org/ACL2025/llm_efficiency/what_are_the_essential_factors_in_crafting_effective_long_context_multi-hop_inst/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c951dd1b5f708aee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/toward_real-world_bev_perception_depth_uncertainty_estimation_via_gaussian_splat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/toward_real-world_bev_perception_depth_uncertainty_estimation_via_gaussian_splat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Real-World BEV Perception: Depth Uncertainty Estimation via Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01957](https://arxiv.org/abs/2504.01957)  
 **Code**: [https://hcis-lab.github.io/GaussianLSS/](https://hcis-lab.github.io/GaussianLSS/)  
 **Area**: Autonomous Driving  
-**Keywords**: BEV Perception, Depth Uncertainty, Gaussian Splatting, Lift-Splat-Shoot, Semantic Segmentation
+**Keywords**: BEV Perception, Depth Uncertainty, Gaussian Splatting, Lift-Splat-Shoot, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/toward_real-world_bev_perception_depth_uncertainty_estimation_via_gaussian_splat/](https://en.papernotes.org/CVPR2025/autonomous_driving/toward_real-world_bev_perception_depth_uncertainty_estimation_via_gaussian_splat/)  
 
 ## TL;DR
 

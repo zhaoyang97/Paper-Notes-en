@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1bf3f015285fb3a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimePoint: Accelerated Time Series Alignment via Self-Supervised Keypoint and Descriptor Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23475](https://arxiv.org/abs/2505.23475)  
 **Code**: [https://github.com/BGU-CS-VIL/TimePoint](https://github.com/BGU-CS-VIL/TimePoint)  
 **Area**: Time Series  
-**Keywords**: Time Series Alignment, DTW Acceleration, Keypoint Detection, Self-Supervised Learning, Diffeomorphism, Wavelet Convolution
+**Keywords**: Time Series Alignment, DTW Acceleration, Keypoint Detection, Self-Supervised Learning, Diffeomorphism, Wavelet Convolution  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/](https://en.papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/)  
 
 ## TL;DR
 Proposes TimePoint—a self-supervised method inspired by 2D keypoint detection but rewritten for 1D signals. It learns sparse representations of time series by detecting keypoints and extracting descriptors, applying DTW to sparse keypoints instead of the full signal. This significantly accelerates alignment while frequently improving alignment accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 747c77093e443b6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Safety Controllers with Learned Prophecies
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11390](https://arxiv.org/abs/2511.11390)  
 **Code**: [UCLearn](https://github.com/) (uclearn tool)  
 **Area**: Interpretability
-**Keywords**: Universal Safety Controllers, Temporal Logic, CTL Learning, Reactive Synthesis, Prophecy Approximation
+**Keywords**: Universal Safety Controllers, Temporal Logic, CTL Learning, Reactive Synthesis, Prophecy Approximation  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/](https://en.papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/)  
 
 ## TL;DR
 

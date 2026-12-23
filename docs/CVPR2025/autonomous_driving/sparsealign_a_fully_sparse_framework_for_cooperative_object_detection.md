@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 305c59fc35f71c52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/sparsealign_a_fully_sparse_framework_for_cooperative_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/sparsealign_a_fully_sparse_framework_for_cooperative_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseAlign: A Fully Sparse Framework for Cooperative Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12982](https://arxiv.org/abs/2503.12982)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Cooperative Perception, Sparse Detection, LiDAR, Object Detection, Communication Efficiency
+**Keywords**: Cooperative Perception, Sparse Detection, LiDAR, Object Detection, Communication Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/sparsealign_a_fully_sparse_framework_for_cooperative_object_detection/](https://en.papernotes.org/CVPR2025/autonomous_driving/sparsealign_a_fully_sparse_framework_for_cooperative_object_detection/)  
 
 ## TL;DR
 

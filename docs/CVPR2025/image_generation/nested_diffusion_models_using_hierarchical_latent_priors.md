@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3e1606ee23bb392
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/nested_diffusion_models_using_hierarchical_latent_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/nested_diffusion_models_using_hierarchical_latent_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nested Diffusion Models Using Hierarchical Latent Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05984](https://arxiv.org/abs/2412.05984)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Nested Diffusion, Hierarchical Latent Variables, Semantic Priors, Information Compression, Non-Markovian Generation
+**Keywords**: Nested Diffusion, Hierarchical Latent Variables, Semantic Priors, Information Compression, Non-Markovian Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/nested_diffusion_models_using_hierarchical_latent_priors/](https://en.papernotes.org/CVPR2025/image_generation/nested_diffusion_models_using_hierarchical_latent_priors/)  
 
 ## TL;DR
 

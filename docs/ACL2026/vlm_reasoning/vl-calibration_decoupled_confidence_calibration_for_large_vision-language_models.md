@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4aef9c4c86ced6e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning
 
 **Conference**: ACL2026  
 **arXiv**: [2604.09529](https://arxiv.org/abs/2604.09529)  
 **Code**: https://github.com/Mr-Loevan/VL-Calibration  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Calibration, Confidence Decoupling, Visual Uncertainty, Reinforcement Learning, Hallucination Suppression
+**Keywords**: Multimodal Calibration, Confidence Decoupling, Visual Uncertainty, Reinforcement Learning, Hallucination Suppression  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/](https://en.papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/)  
 
 ## TL;DR
 VL-Calibration decouples the verbalized confidence of LVLMs into visual confidence and reasoning confidence. By utilizing image-perturbation KL divergence, token entropy, and token-level advantage reweighting for training, the model simultaneously reduces ECE and improves accuracy across 13 visual reasoning benchmarks.

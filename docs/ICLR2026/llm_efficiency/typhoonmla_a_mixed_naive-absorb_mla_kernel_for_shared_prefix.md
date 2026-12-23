@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4f8c6e59ccc20ccc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/) for clean math rendering, diagrams, and cross-venue search.
+
 # TyphoonMLA: A Mixed Naive-Absorb MLA Kernel For Shared Prefix
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 4f8c6e59ccc20ccc
 **Code**: https://github.com/huawei-csl/TyphoonMLA-community  
 **Area**: LLM Efficiency  
 **Keywords**: MLA Inference, shared prefix, attention kernel, KV-cache, decoding acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/](https://en.papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/)  
 
 ## TL;DR
 TyphoonMLA identifies that in shared prefix scenarios, the shared segment of Multi-Head Latent Attention (MLA) decoding is better suited for naive computation, while the non-shared segment remains suitable for absorb computation. By splitting a single attention operation into two kernel paths and merging them via Log-Sum-Exp (LSE), the method achieves up to a $3.24\times$ increase in MLA attention throughput and a $1.48\times$ improvement in end-to-end token generation rate without modifying model precision or requiring retraining.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 609c318b5ea237c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-To-Inconsistency: A Survival Analysis of Large Language Model Robustness to Adversarial Attacks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=88C7vSdn0t](https://openreview.net/forum?id=88C7vSdn0t)  
 **Area**: AI Safety / LLM Robustness  
-**Keywords**: Multi-turn dialogue robustness, Survival analysis, Semantic drift, Consistency evaluation, Risk monitoring
+**Keywords**: Multi-turn dialogue robustness, Survival analysis, Semantic drift, Consistency evaluation, Risk monitoring  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/](https://en.papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/)  
 
 ## TL;DR
 Ours models "at which round an LLM starts to provide incorrect answers in multi-turn adversarial dialogues" as a **time-to-event** survival analysis problem. Using Cox, AFT, and Random Survival Forest models on 36,951 turns across 9 LLMs, the study finds that "abrupt semantic drift" sharply increases failure risk while "cumulative drift is actually protective." Furthermore, a lightweight AFT model is transformed into a real-time risk monitor capable of providing early warnings for failures several rounds in advance.

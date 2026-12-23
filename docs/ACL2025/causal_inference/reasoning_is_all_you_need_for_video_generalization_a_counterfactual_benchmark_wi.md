@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 138a4aadcafc6971
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning is All You Need for Video Generalization: A Counterfactual Benchmark with Sub-question Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.10691](https://arxiv.org/abs/2503.10691)  
 **Code**: [https://github.com/gongyifan-hash/COVER-Benchmark](https://github.com/gongyifan-hash/COVER-Benchmark)  
 **Area**: Causal Reasoning / Video Understanding  
-**Keywords**: Counterfactual Reasoning, Video QA, Sub-question Decomposition, Multimodal Evaluation, Benchmark
+**Keywords**: Counterfactual Reasoning, Video QA, Sub-question Decomposition, Multimodal Evaluation, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/](https://en.papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/)  
 
 ## TL;DR
 This paper proposes COVER (COunterfactual VidEo Reasoning), a multi-dimensional video counterfactual reasoning benchmark. It classifies evaluation tasks into four quadrants comprising 13 categories across two dimensions (abstract-concrete and perception-cognition). By decomposing complex questions into sub-questions (necessary conditions), the benchmark reveals that sub-question accuracy is strongly correlated with counterfactual reasoning ability, and enhancing reasoning capacity is the key to improving robustness in video understanding.

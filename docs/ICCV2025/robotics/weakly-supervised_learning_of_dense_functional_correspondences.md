@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6d201a8e553a209
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/weakly-supervised_learning_of_dense_functional_correspondences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/weakly-supervised_learning_of_dense_functional_correspondences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weakly-Supervised Learning of Dense Functional Correspondences
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.03893](https://arxiv.org/abs/2509.03893)  
 **Code**: [Project Page](https://dense-functional-correspondence.github.io/)  
 **Area**: Robotics
-**Keywords**: Dense Functional Correspondence, Weakly-Supervised Learning, Vision-Language Models, Contrastive Learning, Robotic Manipulation
+**Keywords**: Dense Functional Correspondence, Weakly-Supervised Learning, Vision-Language Models, Contrastive Learning, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/weakly-supervised_learning_of_dense_functional_correspondences/](https://en.papernotes.org/ICCV2025/robotics/weakly-supervised_learning_of_dense_functional_correspondences/)  
 
 ## TL;DR
 

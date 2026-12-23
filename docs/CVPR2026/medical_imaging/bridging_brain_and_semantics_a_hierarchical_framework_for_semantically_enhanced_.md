@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6027ef2248fca917
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Brain and Semantics: A Hierarchical Framework for Semantically Enhanced fMRI-to-Video Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.14569](https://arxiv.org/abs/2605.14569)  
 **Code**: None (Not provided by the paper)  
 **Area**: Medical Imaging / Brain Decoding / Video Generation  
-**Keywords**: fMRI-to-video reconstruction, Brain decoding, Semantic enrichment, Memory mixture, Diffusion models
+**Keywords**: fMRI-to-video reconstruction, Brain decoding, Semantic enrichment, Memory mixture, Diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/](https://en.papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/)  
 
 ## TL;DR
 CineNeuron adopts the dual-pathway mechanism of the brain—"bottom-up perception + top-down memory." It first uses multi-task alignment to map noisy fMRI signals into a semantic space that simultaneously encodes images, text, actions, and categories. Then, it utilizes the Mixture-of-Memories (MoM) module to retrieve and fuse multimodal "memories" from historical samples to complete details, eventually driving a video diffusion model. It comprehensively outperforms SOTA on the cc2017 and CineBrain fMRI-to-video benchmarks.

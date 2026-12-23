@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3311b5e38d243125
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JRlNrcTllN](https://openreview.net/forum?id=JRlNrcTllN)  
 **Code**: https://github.com/decisionintelligence/CoRA  
 **Area**: Time Series / Time Series Foundation Models / Multivariate Forecasting  
-**Keywords**: Time Series Foundation Models, Channel Correlation, Plug-and-play Adapter, Contrastive Learning, Low-rank Decomposition
+**Keywords**: Time Series Foundation Models, Channel Correlation, Plug-and-play Adapter, Contrastive Learning, Low-rank Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/](https://en.papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/)  
 
 ## TL;DR
 CoRA is a lightweight plug-and-play adapter that enables "channel-independent" Time Series Foundation Models (TSFMs)—which typically ignore inter-channel correlations—to simultaneously learn dynamic, heterogeneous (positive/negative), and partial (existing only between specific channels) correlations during downstream fine-tuning. It significantly improves multivariate forecasting accuracy across 10 real-world datasets in few-shot settings (using only 5% of samples) while introducing only linear complexity overhead during inference.

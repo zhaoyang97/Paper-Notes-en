@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbe1c5083ec0923e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Discovery from Conditionally Stationary Time Series
 
 **Conference**: ICML 2025  
 **arXiv**: [2110.06257](https://arxiv.org/abs/2110.06257)  
 **Code**: None  
 **Area**: Time Series  
-**Keywords**: Causal Discovery, Non-stationary Time Series, Conditional Stationarity, Graph Neural Networks, Latent State
+**Keywords**: Causal Discovery, Non-stationary Time Series, Conditional Stationarity, Graph Neural Networks, Latent State  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/](https://en.papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/)  
 
 ## TL;DR
 Proposed SDCI (State-Dependent Causal Inference)—a causal discovery method for conditionally stationary time series. It models non-stationary behavior using discrete latent state variables to perform state-dependent causal structure recovery, with its effectiveness validated on physical particle systems, gene regulatory networks, and NBA player motion prediction.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6bc8a8000587c8a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_conformational_ensembles_of_proteins_based_on_backbone_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_conformational_ensembles_of_proteins_based_on_backbone_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Conformational Ensembles of Proteins Based on Backbone Geometry
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.05738](https://arxiv.org/abs/2503.05738)  
 **Code**: [GitHub](https://github.com/graeter-group/bbflow)  
 **Area**: Medical Imaging / Computational Biology
-**Keywords**: protein conformational ensembles, flow matching, backbone geometry, molecular dynamics simulation
+**Keywords**: protein conformational ensembles, flow matching, backbone geometry, molecular dynamics simulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/learning_conformational_ensembles_of_proteins_based_on_backbone_geometry/](https://en.papernotes.org/NeurIPS2025/computational_biology/learning_conformational_ensembles_of_proteins_based_on_backbone_geometry/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 410b6eb450fe8d68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Data Curation for Object Detection via Marginal Contributions to Dataset-level Average Precision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Online_Data_Curation_for_Object_Detection_via_Marginal_Contributions_to_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Object Detection / Online Data Curation / Data-efficient Learning  
-**Keywords**: Online Data Curation, Object Detection, Marginal mAP Contribution, Teacher–Student Learnability, Plug-and-play Sampling
+**Keywords**: Online Data Curation, Object Detection, Marginal mAP Contribution, Teacher–Student Learnability, Plug-and-play Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/](https://en.papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/)  
 
 ## TL;DR
 DetGain is the first truly effective online data curation method for object detection. Instead of relying on unstable training losses, it estimates the "marginal contribution" of each image to the "dataset-level mAP." By using the teacher–student contribution difference as the learnability signal to select the most informative samples in each iteration, it is architecture-agnostic and plug-and-play. It brings stable improvements of up to +2.7 mAP for various detectors on COCO and up to +6.9 mAP under low-quality data.

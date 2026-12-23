@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50a35ed4f8da3c12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RefAny3D: 3D Asset-Referenced Diffusion Models for Image Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 50a35ed4f8da3c12
 **Code**: [https://judgementh.github.io/RefAny3D](https://judgementh.github.io/RefAny3D)  
 **Area**: 3D-guided Image Generation / Diffusion Models  
 **Keywords**: 3D asset reference, dual-branch generation, point map, domain decoupling, subject-driven generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation/](https://en.papernotes.org/ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation/)  
 
 ## TL;DR
 

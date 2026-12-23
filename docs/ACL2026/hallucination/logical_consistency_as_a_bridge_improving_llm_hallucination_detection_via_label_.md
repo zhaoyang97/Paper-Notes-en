@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44a0e584d08c6c4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.03971](https://arxiv.org/abs/2605.03971)  
 **Code**: https://summerrice.github.io/LaaB (Project Homepage)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, Self-Judgment, Meta-Judgment, Logical Constraints, Mutual Learning, Intrinsic Features
+**Keywords**: Hallucination Detection, Self-Judgment, Meta-Judgment, Logical Constraints, Mutual Learning, Intrinsic Features  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/](https://en.papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/)  
 
 ## TL;DR
 This work treats an LLM's self-judgment ("Does it think its previous answer was correct?") as another potentially hallucinated generation. It first trains a "meta-judgment detector" using intrinsic features to estimate self-judgment credibility. Then, by applying the logical rule "if self-judgment says True → labels are identical" and "if False → labels are opposite," the response detector and meta-judgment detector are jointly trained via Huber loss and confidence-weighted mutual learning. At inference time, only the response detector is used, absorbing knowledge from self-judgment with zero additional inference cost while achieving dual-perspective gains.

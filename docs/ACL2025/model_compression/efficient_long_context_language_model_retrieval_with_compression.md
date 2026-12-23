@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34fe662842aff139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/efficient_long_context_language_model_retrieval_with_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/efficient_long_context_language_model_retrieval_with_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Long Context Language Model Retrieval with Compression
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.18232](https://arxiv.org/abs/2412.18232)  
 **Code**: [GitHub](https://github.com/going-doer/CoLoR)  
 **Area**: Model Compression  
-**Keywords**: Long-context Language Models, Information Retrieval, Passage Compression, Preference Optimization, Length Regularization
+**Keywords**: Long-context Language Models, Information Retrieval, Passage Compression, Preference Optimization, Length Regularization  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/efficient_long_context_language_model_retrieval_with_compression/](https://en.papernotes.org/ACL2025/model_compression/efficient_long_context_language_model_retrieval_with_compression/)  
 
 ## TL;DR
 

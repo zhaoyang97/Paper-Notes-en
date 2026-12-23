@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4d1a10e25540d7a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/vace_all-in-one_video_creation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/vace_all-in-one_video_creation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # VACE: All-in-One Video Creation and Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07598](https://arxiv.org/abs/2503.07598)  
 **Code**: [https://ali-vilab.github.io/VACE-Page/](https://ali-vilab.github.io/VACE-Page/)  
 **Area**: Video Understanding / Video Generation / Video Editing
-**Keywords**: Video Generation, Video Editing, Diffusion Transformer, Unified Framework, Video Condition Unit
+**Keywords**: Video Generation, Video Editing, Diffusion Transformer, Unified Framework, Video Condition Unit  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/vace_all-in-one_video_creation_and_editing/](https://en.papernotes.org/ICCV2025/video_generation/vace_all-in-one_video_creation_and_editing/)  
 
 ## TL;DR
 

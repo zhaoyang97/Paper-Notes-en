@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 764c6abbc8a61540
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Improving Length Generalization in Hierarchical Sparse Attention Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.17196](https://arxiv.org/abs/2510.17196)  
 **Code**: [https://github.com/jacky-leng/length-generalizable-sparse-attention](https://github.com/jacky-leng/length-generalizable-sparse-attention)  
 **Area**: LLM Efficiency  
-**Keywords**: Long Context, Sparse Attention, Length Generalization, Chunk-based Attention, Hierarchical Sparse Attention
+**Keywords**: Long Context, Sparse Attention, Length Generalization, Chunk-based Attention, Hierarchical Sparse Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/](https://en.papernotes.org/ICLR2026/llm_efficiency/understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/)  
 
 ## TL;DR
 This paper systematically dissects chunk-based sparse attention architectures and identifies three critical design principles (Non-linear Chunk Encoder + CLS token, Bypassing Residual Path, and Forced Sparsity during training). These principles enable a model trained on a 4K context to successfully extrapolate to 32 million tokens.

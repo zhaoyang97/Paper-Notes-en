@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1f42c5a3eba30946
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # IRIS: Interactive Research Ideation System for Accelerating Scientific Discovery
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.16728](https://arxiv.org/abs/2504.16728)  
 **Code**: Yes (Open-source platform)  
 **Area**: Other  
-**Keywords**: Scientific hypothesis generation, Human-in-the-Loop, MCTS, Research ideation, LLM-assisted discovery
+**Keywords**: Scientific hypothesis generation, Human-in-the-Loop, MCTS, Research ideation, LLM-assisted discovery  
+**Web**: [https://en.papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/](https://en.papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/)  
 
 ## TL;DR
 

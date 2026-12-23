@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5be432acb87b2163
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rerank Before You Reason: Analyzing Reranking Tradeoffs through Effective Token Cost in Deep Search Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.14224](https://arxiv.org/abs/2601.14224)  
 **Code**: [https://github.com/sahel-sh/DeepHone](https://github.com/sahel-sh/DeepHone)  
 **Area**: Information Retrieval  
-**Keywords**: Deep Search Agents, Reranking, Reasoning Budget Allocation, Effective Token Cost, Retrieval-Augmented Reasoning
+**Keywords**: Deep Search Agents, Reranking, Reasoning Budget Allocation, Effective Token Cost, Retrieval-Augmented Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/](https://en.papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/)  
 
 ## TL;DR
 This paper systematically investigates the efficiency-effectiveness trade-offs of listwise reranking in deep search agents. By introducing the Effective Token Cost (ETC) metric, the study finds that moderate-depth reranking is generally more cost-effective than increasing search-time reasoning budgets, achieving comparable or higher end-to-end accuracy with lower token overhead.

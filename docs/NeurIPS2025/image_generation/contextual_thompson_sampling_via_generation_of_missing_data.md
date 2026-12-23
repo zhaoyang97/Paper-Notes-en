@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 79aa702046c0e6bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual Thompson Sampling via Generation of Missing Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.07064](https://arxiv.org/abs/2502.07064)  
 **Code**: To be confirmed  
 **Area**: Generative Models / Decision Systems / Contextual Bandits
-**Keywords**: Thompson sampling, contextual bandit, generative models, missing data imputation, meta-learning, regret bounds
+**Keywords**: Thompson sampling, contextual bandit, generative models, missing data imputation, meta-learning, regret bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/](https://en.papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/)  
 
 ## TL;DR
 This paper proposes Generative Thompson Sampling (TS-Gen), which reframes uncertainty in contextual bandits as missing data rather than unknown parameters. A generative model autoregressively imputes missing outcomes to implement Thompson sampling, and a regret bound directly tied to offline prediction loss is established.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ade1df335ec0b34d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scale-wise Distillation of Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: ade1df335ec0b34d
 **Paper**: [Project Page](https://yandex-research.github.io/swd)  
 **Code**: https://github.com/yandex-research/swd (available on project page)  
 **Area**: Diffusion Models / Model Distillation / Image Generation  
-**Keywords**: Diffusion Distillation, Scale-progressive Generation, few-step sampling, MMD, T2I/T2V
+**Keywords**: Diffusion Distillation, Scale-progressive Generation, few-step sampling, MMD, T2I/T2V  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/)  
 
 ## TL;DR
 SwD proposes a "distillation by scale" framework that transforms any pretrained diffusion model into a few-step generator. It progressively increases the resolution at each sampling step—running initial steps at low resolution and only reaching full resolution at the end. This reduces single-step computation by half without increasing total steps. Additionally, a patch-level distillation loss based on MMD is introduced, which independently approaches SOTA performance, accelerating text-to-image by ~2× and text-to-video by ~3× without degrading image quality.

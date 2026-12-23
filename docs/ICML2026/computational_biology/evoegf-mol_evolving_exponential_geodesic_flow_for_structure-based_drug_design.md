@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3b9039c52cb418e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/evoegf-mol_evolving_exponential_geodesic_flow_for_structure-based_drug_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/evoegf-mol_evolving_exponential_geodesic_flow_for_structure-based_drug_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoEGF-Mol: Evolving Exponential Geodesic Flow for Structure-based Drug Design
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22466](https://arxiv.org/abs/2601.22466)  
 **Code**: https://github.com/BLEACH366/EvoEGF-Mol (Available)  
 **Area**: Scientific Computing / Molecule Generation / Structure-based Drug Design  
-**Keywords**: Information Geometry, Exponential Geodesic, Fisher-Rao Metric, Flow Matching, SBDD
+**Keywords**: Information Geometry, Exponential Geodesic, Fisher-Rao Metric, Flow Matching, SBDD  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/evoegf-mol_evolving_exponential_geodesic_flow_for_structure-based_drug_design/](https://en.papernotes.org/ICML2026/computational_biology/evoegf-mol_evolving_exponential_geodesic_flow_for_structure-based_drug_design/)  
 
 ## TL;DR
 EvoEGF-Mol maps the continuous coordinates and discrete atom/bond types of SBDD into the same natural parameter space of the exponential family. By replacing singular Dirac endpoints with dynamically tightening target distributions and evolving them synchronously along exponential geodesics under the Fisher-Rao geometry, it pushes the PoseBusters pass rate on CrossDock to 93.4%, approaching the level of reference molecules.

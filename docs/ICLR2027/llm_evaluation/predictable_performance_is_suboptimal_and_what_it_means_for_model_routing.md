@@ -14,6 +14,9 @@ content_hash: ba34e9b122cc792c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictable performance is suboptimal, and what it means for model routing
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=YESnLwnbDF](https://openreview.net/forum?id=YESnLwnbDF)  
 **Code**: [https://github.com/socialfoundations/performance-prediction](https://github.com/socialfoundations/performance-prediction)  
 **Area**: LLM Evaluation  
-**Keywords**: Performance Prediction, Model Routing, Confidence Calibration, Model Suboptimality, Model Cascading
+**Keywords**: Performance Prediction, Model Routing, Confidence Calibration, Model Suboptimality, Model Cascading  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/](https://en.papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/)  
 
 ## TL;DR
 This paper proves theoretically and verifies empirically that a separate performance predictor's advantage over a model's own self-confidence is bounded by the model's suboptimality plus the capacity gain from the predictor's added parameters, and shows that the same bound governs extra weak-model errors captured in two-model cascades, with task-specific finetuning sharply shrinking both advantages.

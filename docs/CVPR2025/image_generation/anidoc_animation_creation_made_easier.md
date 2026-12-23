@@ -9,7 +9,13 @@ tags:
 date: 2024-12-18
 content_hash: c0adfa8de2282d1b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/) for clean math rendering, diagrams, and cross-venue search.
+
 # AniDoc: Animation Creation Made Easier
+
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/](https://en.papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6738e631ca793088
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/latent_space_factorization_in_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/latent_space_factorization_in_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Space Factorization in LoRA
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19640](https://arxiv.org/abs/2510.19640)  
 **Code**: [GitHub](https://github.com/idiap/FVAE-LoRA)  
 **Area**: Audio/Speech (Parameter-Efficient Fine-Tuning)
-**Keywords**: LoRA, VAE, latent space factorization, parameter-efficient fine-tuning, spurious correlation robustness
+**Keywords**: LoRA, VAE, latent space factorization, parameter-efficient fine-tuning, spurious correlation robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/latent_space_factorization_in_lora/](https://en.papernotes.org/NeurIPS2025/audio_speech/latent_space_factorization_in_lora/)  
 
 ## TL;DR
 

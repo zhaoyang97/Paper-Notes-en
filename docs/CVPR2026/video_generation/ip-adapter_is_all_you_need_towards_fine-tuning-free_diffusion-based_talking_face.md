@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c33faf7729ecd565
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/ip-adapter_is_all_you_need_towards_fine-tuning-free_diffusion-based_talking_face/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/ip-adapter_is_all_you_need_towards_fine-tuning-free_diffusion-based_talking_face/) for clean math rendering, diagrams, and cross-venue search.
+
 # IP-Adapter Is All You Need: Towards Fine-Tuning-Free Diffusion-Based Talking Face Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_IP-Adapter_Is_All_You_Need_Towards_Fine-Tuning-Free_Diffusion-Based_Talking_Face_CVPR_2026_paper.html)  
 **Code**: https://github.com/tlemangen/FreeTalkDiff  
 **Area**: Video Generation / Diffusion Models / Talking Face  
-**Keywords**: Talking Face Generation, Fine-Tuning-Free, IP-Adapter, 3DMM, Temporal Consistency
+**Keywords**: Talking Face Generation, Fine-Tuning-Free, IP-Adapter, 3DMM, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/ip-adapter_is_all_you_need_towards_fine-tuning-free_diffusion-based_talking_face/](https://en.papernotes.org/CVPR2026/video_generation/ip-adapter_is_all_you_need_towards_fine-tuning-free_diffusion-based_talking_face/)  
 
 ## TL;DR
 This paper proposes FreeTalkDiff, a **completely fine-tuning-free, zero-trainable-parameter** talking face generation framework. It directly leverages pre-trained Stable Diffusion + IP-Adapter as the backbone to mine lip semantics, and integrates three parameter-free modules: Structurist (decoupling lip shape and appearance via 3DMM), Structure Controller (adaptively correcting embeddings based on quasi-monotonicity), and Noise Sensor (modeling and filtering jitter/flicker with a Gaussian prior). With zero training steps, it outperforms state-of-the-art (SOTA) methods that require tens of thousands of fine-tuning steps on CREMA and HDTF (PCLD improved by at least 0.16, FID improved by at least 0.7).

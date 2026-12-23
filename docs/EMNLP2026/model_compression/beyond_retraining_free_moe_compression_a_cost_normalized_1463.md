@@ -15,6 +15,9 @@ date: 2026-11-10
 content_hash: a018136c7af448fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Retraining-Free MoE Compression: A Cost-Normalized Study of Post-Compression Adjustment
 
 **Conference**: EMNLP 2026  
@@ -22,6 +25,7 @@ content_hash: a018136c7af448fa
 **Code**: [https://aidaslab.github.io/Post-Compression-Adjustment/](https://aidaslab.github.io/Post-Compression-Adjustment/)  
 **Area**: Model Compression  
 **Keywords**: Mixture-of-Experts, MoE Compression, Expert Pruning & Merging, Post-Compression Adjustment, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/](https://en.papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/)  
 
 ## TL;DR
 This paper revisits the prevailing paradigm of retraining-free MoE compression by arguing that compressed checkpoints are compressed initializations rather than final deployable artifacts; across 28 benchmarks and measured GPU budgets, a single-epoch full-parameter causal LM fine-tuning with only 3,000 examples recovers 37.3% of the original-to-compressed degradation gap.

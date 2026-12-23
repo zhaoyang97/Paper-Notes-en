@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffc0d623adfa7bd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/a_certified_unlearning_approach_without_access_to_source_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/a_certified_unlearning_approach_without_access_to_source_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Certified Unlearning Approach without Access to Source Data
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.06486](https://arxiv.org/abs/2506.06486)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Certified Unlearning, Surrogate Dataset, Differential Privacy, Noise Calibration
+**Keywords**: Machine Unlearning, Certified Unlearning, Surrogate Dataset, Differential Privacy, Noise Calibration  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/a_certified_unlearning_approach_without_access_to_source_data/](https://en.papernotes.org/ICML2025/llm_safety/a_certified_unlearning_approach_without_access_to_source_data/)  
 
 ## TL;DR
 

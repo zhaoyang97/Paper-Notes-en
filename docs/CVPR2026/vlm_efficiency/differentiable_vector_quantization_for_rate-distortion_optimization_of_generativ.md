@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 35a255ea33fea123
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentiable Vector Quantization for Rate-Distortion Optimization of Generative Image Compression
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 35a255ea33fea123
 **Code**: https://github.com/CVL-UESTC/RDVQ  
 **Area**: Model Compression / Generative Image Compression  
 **Keywords**: Vector Quantization, Rate-Distortion Optimization, Differentiable Relaxation, Entropy Model, Ultra-low Bitrate Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/](https://en.papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/)  
 
 ## TL;DR
 RDVQ replaces the non-differentiable nearest neighbor indexing in vector quantization with a "distance-aware soft distribution," allowing rate loss gradients to flow back to the encoder. This achieves the first end-to-end rate-distortion joint optimization for VQ compression. Combined with a masked autoregressive entropy model, it obtains superior perceptual quality at ultra-low bitrates with less than 20% of the parameters of similar methods (saving up to 75.71% bitrate in DISTS on DIV2K-val compared to RDEIC).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2794c54cd469668c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # HumanPCR: Probing MLLM Capabilities in Diverse Human-Centric Scenes
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 2794c54cd469668c
 **Code**: TBD  
 **Area**: Multimodal VLM / Evaluation Benchmark / Human-Centric Visual Understanding  
 **Keywords**: MLLM Evaluation, Human-Centric Scenes, Video Reasoning, Proactive Visual Evidence, Multimodal Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/](https://en.papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/)  
 
 ## TL;DR
 

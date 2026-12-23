@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5885e0c919d3aec0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/computational_barriers_to_filtering_for_ai_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/computational_barriers_to_filtering_for_ai_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computational Barriers to Filtering for AI Alignment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CwoM9T55lG](https://openreview.net/forum?id=CwoM9T55lG)  
 **Code**: To be confirmed  
 **Area**: AI Safety / Alignment Theory / Cryptography  
-**Keywords**: Safety Filters, Jailbreak Attacks, Time-Lock Puzzles, Computational Indistinguishability, Impossibility Results
+**Keywords**: Safety Filters, Jailbreak Attacks, Time-Lock Puzzles, Computational Indistinguishability, Impossibility Results  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/computational_barriers_to_filtering_for_ai_alignment/](https://en.papernotes.org/ICLR2026/llm_safety/computational_barriers_to_filtering_for_ai_alignment/)  
 
 ## TL;DR
 This paper provides a cryptographic proof that when a safety filter's computational power is strictly weaker than the supervised LLM, there exist adversarial prompts that are "provably indistinguishable to efficient filters yet reliably induce harmful behavior in the LLM." Consequently, **purely external (black-box) filtering cannot guarantee alignment**; oversight must access the internal model weights.

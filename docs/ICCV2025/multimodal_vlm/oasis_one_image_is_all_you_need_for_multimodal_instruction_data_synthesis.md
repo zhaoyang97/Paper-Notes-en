@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30b0e0e2b395ae23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/oasis_one_image_is_all_you_need_for_multimodal_instruction_data_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/oasis_one_image_is_all_you_need_for_multimodal_instruction_data_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Oasis: One Image is All You Need for Multimodal Instruction Data Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08741](https://arxiv.org/abs/2503.08741)  
 **Code**: [https://github.com/Letian2003/MM_INF](https://github.com/Letian2003/MM_INF)  
 **Area**: AI Safety / Multimodal Data Synthesis
-**Keywords**: multimodal data synthesis, instruction-following data, quality control, LLaVA, MLLM
+**Keywords**: multimodal data synthesis, instruction-following data, quality control, LLaVA, MLLM  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/oasis_one_image_is_all_you_need_for_multimodal_instruction_data_synthesis/](https://en.papernotes.org/ICCV2025/multimodal_vlm/oasis_one_image_is_all_you_need_for_multimodal_instruction_data_synthesis/)  
 
 ## TL;DR
 

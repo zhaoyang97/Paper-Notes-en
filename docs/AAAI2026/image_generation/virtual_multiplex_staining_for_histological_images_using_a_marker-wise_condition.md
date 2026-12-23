@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e61e1ae7f81e6a28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/virtual_multiplex_staining_for_histological_images_using_a_marker-wise_condition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/virtual_multiplex_staining_for_histological_images_using_a_marker-wise_condition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Virtual Multiplex Staining for Histological Images Using a Marker-wise Conditioned Diffusion Model
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.14681](https://arxiv.org/abs/2508.14681)  
 **Code**: N/A  
 **Area**: Medical Imaging / Pathology
-**Keywords**: Virtual multiplex staining, conditional diffusion model, H&E-to-immunofluorescence, marker-wise conditional generation, latent diffusion model
+**Keywords**: Virtual multiplex staining, conditional diffusion model, H&E-to-immunofluorescence, marker-wise conditional generation, latent diffusion model  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/virtual_multiplex_staining_for_histological_images_using_a_marker-wise_condition/](https://en.papernotes.org/AAAI2026/image_generation/virtual_multiplex_staining_for_histological_images_using_a_marker-wise_condition/)  
 
 ## TL;DR
 

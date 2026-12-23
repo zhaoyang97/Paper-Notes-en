@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a17112a222b000cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAIR: Learning Semantic-aware Implicit Representation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2310.09285](https://arxiv.org/abs/2310.09285)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Implicit Neural Representation, Semantic-aware, Image Inpainting, CLIP, Image Reconstruction
+**Keywords**: Implicit Neural Representation, Semantic-aware, Image Inpainting, CLIP, Image Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/](https://en.papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/)  
 
 ## TL;DR
 This paper proposes Semantic-Aware Implicit Representation (SAIR). By constructing two modules, Semantic Implicit Representation (SIR) and Appearance Implicit Representation (AIR), SAIR integrates text-aligned semantic embeddings extracted by CLIP into implicit neural functions. This enables it to significantly outperform methods relying solely on appearance information in image inpainting tasks with large missing regions, achieving a PSNR improvement of 1.65-2.69dB on CelebA-HQ.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7fac0bdca28d132b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Computable Game-Theoretic Framework for Multi-Agent Theory of Mind
 
 **Conference**: AAAI 2026  
@@ -23,7 +26,8 @@ content_hash: 7fac0bdca28d132b
 **Authors**: Fengming Zhu, Yuxin Pan, Xiaomeng Zhu, Fangzhen Lin  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Theory of Mind, Cognitive Hierarchy, Game Theory, Bayesian Inference, Gamma-Poisson Conjugate, Stochastic Games
+**Keywords**: Theory of Mind, Cognitive Hierarchy, Game Theory, Bayesian Inference, Gamma-Poisson Conjugate, Stochastic Games  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/](https://en.papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/)  
 
 ## TL;DR
 

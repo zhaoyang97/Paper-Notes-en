@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b1dceae4c62a7fae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/touchdream_3d_object_completion_through_imagined_touch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/touchdream_3d_object_completion_through_imagined_touch/) for clean math rendering, diagrams, and cross-venue search.
+
 # TouchDream: 3D Object Completion through Imagined Touch
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_TouchDream_3D_Object_Completion_through_Imagined_Touch_CVPR_2026_paper.html)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point cloud completion, tactile generation, diffusion model, local geometry, cross-modal guidance
+**Keywords**: Point cloud completion, tactile generation, diffusion model, local geometry, cross-modal guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/touchdream_3d_object_completion_through_imagined_touch/](https://en.papernotes.org/CVPR2026/3d_generation/touchdream_3d_object_completion_through_imagined_touch/)  
 
 ## TL;DR
 TouchDream uses a conditional diffusion model to "imagine" tactile signals on object surfaces—generating compact tactile latent vectors from coarse point clouds and sampled poses. These vectors are decoded into local geometry and fused back into the point cloud. This provides fine-grained local geometric guidance for point cloud completion without any physical touch, achieving SOTA performance on PCN, ShapeNet55-34, and KITTI.

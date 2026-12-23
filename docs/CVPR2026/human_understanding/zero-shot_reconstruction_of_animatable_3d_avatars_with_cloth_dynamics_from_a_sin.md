@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0757b492d689bb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Reconstruction of Animatable 3D Avatars with Cloth Dynamics from a Single Image
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.14772](https://arxiv.org/abs/2603.14772)  
 **Code**: [https://juhyeon-kwon.github.io/DynaAvatar.github.io/](https://juhyeon-kwon.github.io/DynaAvatar.github.io/) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: 3D Human Reconstruction, Animatable Avatar, Cloth Dynamics, 3D Gaussian Splatting, Single-view Reconstruction
+**Keywords**: 3D Human Reconstruction, Animatable Avatar, Cloth Dynamics, 3D Gaussian Splatting, Single-view Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/](https://en.papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/)  
 
 ## TL;DR
 DynaAvatar proposes the first zero-shot framework to reconstruct animatable 3D human avatars with motion-dependent cloth dynamics from a single image. By utilizing a static-to-dynamic knowledge transfer strategy and an optical flow-guided DynaFlow loss, it achieves realistic garment dynamic modeling under limited dynamic data, significantly outperforming existing methods.

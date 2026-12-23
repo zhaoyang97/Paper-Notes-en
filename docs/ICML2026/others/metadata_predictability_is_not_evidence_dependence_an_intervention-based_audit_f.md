@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e0fbd60c618399c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metadata Predictability Is Not Evidence Dependence: An Intervention-Based Audit for Weak-Label Benchmarks
 
 **Conference**: ICML 2026 Workshop on Hypothesis Testing  
 **arXiv**: [2605.23701](https://arxiv.org/abs/2605.23701)  
 **Code**: TBD  
 **Area**: Benchmark Auditing / Weak-Label Evaluation / Hypothesis Testing  
-**Keywords**: MPDS, ΔEvi, shortcut detection, weak-label benchmark, reader calibration
+**Keywords**: MPDS, ΔEvi, shortcut detection, weak-label benchmark, reader calibration  
+**Web**: [https://en.papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/](https://en.papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/)  
 
 ## TL;DR
 The authors point out that "output predictability from metadata" $\neq$ "output dependence on evidence." They propose a dual-statistic audit protocol: using MPDS to measure metadata predictability and evidence-shuffling $\Delta\text{Evi}$ to measure evidence sensitivity, supplemented by a stronger-reader calibration layer and input ablation, forming a reusable 4-step diagnostic scheme for weak-label benchmarks.

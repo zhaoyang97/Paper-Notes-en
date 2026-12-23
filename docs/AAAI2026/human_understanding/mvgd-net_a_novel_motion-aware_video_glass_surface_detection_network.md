@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1381886f01e2036c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/mvgd-net_a_novel_motion-aware_video_glass_surface_detection_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/mvgd-net_a_novel_motion-aware_video_glass_surface_detection_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVGD-Net: A Novel Motion-aware Video Glass Surface Detection Network
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.13715](https://arxiv.org/abs/2601.13715)  
 **Code**: [github](https://github.com/YT3DVision/MVGDNet)  
 **Area**: Human Understanding
-**Keywords**: Glass surface detection, video segmentation, optical flow motion cues, cross-modal fusion, temporal attention
+**Keywords**: Glass surface detection, video segmentation, optical flow motion cues, cross-modal fusion, temporal attention  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/mvgd-net_a_novel_motion-aware_video_glass_surface_detection_network/](https://en.papernotes.org/AAAI2026/human_understanding/mvgd-net_a_novel_motion-aware_video_glass_surface_detection_network/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79c2b2b89d4fc182
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Video and Body-worn IMU Autoencoder for Egocentric Action Recognition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.06628](https://arxiv.org/abs/2407.06628)  
 **Code**: None  
 **Area**: Video Understanding / Action Recognition  
-**Keywords**: Egocentric Action Recognition, Inertial Measurement Unit (IMU), Multimodal Masked Autoencoder, Graph Neural Network, Self-Supervised Learning
+**Keywords**: Egocentric Action Recognition, Inertial Measurement Unit (IMU), Multimodal Masked Autoencoder, Graph Neural Network, Self-Supervised Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/](https://en.papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)  
 
 ## TL;DR
 

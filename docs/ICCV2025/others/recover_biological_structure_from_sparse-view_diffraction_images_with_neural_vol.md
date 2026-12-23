@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4a8410293e7903a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recover Biological Structure from Sparse-View Diffraction Images with Neural Volumetric Prior
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.16391](https://arxiv.org/abs/2510.16391)  
 **Code**: None  
 **Area**: Other / Computational Imaging
-**Keywords**: sparse-view reconstruction, neural volumetric prior, diffractive optics, refractive index reconstruction, fluorescence diffraction tomography
+**Keywords**: sparse-view reconstruction, neural volumetric prior, diffractive optics, refractive index reconstruction, fluorescence diffraction tomography  
+**Web**: [https://en.papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/](https://en.papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/)  
 
 ## TL;DR
 This paper proposes Neural Volumetric Prior (NVP), a hybrid neural representation combining an explicit 3D feature grid with an implicit MLP, integrated with a physically accurate diffraction-based rendering equation. NVP enables, for the first time, high-fidelity volumetric reconstruction of the 3D refractive index of semi-transparent biological specimens from sparse-view inputs (as few as 6–7 fluorescence images), reducing the required number of images by approximately 50× and processing time by 3×.

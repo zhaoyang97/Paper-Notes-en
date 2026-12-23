@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ffdffee1783a798
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/manivideo_generating_hand-object_manipulation_video_with_dexterous_and_generaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/manivideo_generating_hand-object_manipulation_video_with_dexterous_and_generaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # ManiVideo: Generating Hand-Object Manipulation Video with Dexterous and Generalizable Grasping
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16212](https://arxiv.org/abs/2412.16212)  
 **Code**: To be confirmed  
 **Area**: 3D Vision  
-**Keywords**: hand-object interaction, video generation, multi-layer occlusion, diffusion model, Objaverse
+**Keywords**: hand-object interaction, video generation, multi-layer occlusion, diffusion model, Objaverse  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/manivideo_generating_hand-object_manipulation_video_with_dexterous_and_generaliz/](https://en.papernotes.org/CVPR2025/robotics/manivideo_generating_hand-object_manipulation_video_with_dexterous_and_generaliz/)  
 
 ## TL;DR
 

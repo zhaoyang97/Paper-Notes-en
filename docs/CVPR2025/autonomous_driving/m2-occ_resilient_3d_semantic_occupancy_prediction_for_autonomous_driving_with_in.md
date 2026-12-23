@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ea0809b7bce09e57
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # M²-Occ: Resilient 3D Semantic Occupancy Prediction for Autonomous Driving with Incomplete Camera Inputs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.09737](https://arxiv.org/abs/2603.09737)  
 **Code**: [GitHub](https://github.com/qixi7up/M2-Occ)  
 **Area**: Autonomous Driving / 3D Occupancy Prediction  
-**Keywords**: Semantic occupancy prediction, missing view robustness, masked reconstruction, semantic prototype memory, sensor failure, surround-view camera
+**Keywords**: Semantic occupancy prediction, missing view robustness, masked reconstruction, semantic prototype memory, sensor failure, surround-view camera  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/](https://en.papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/)  
 
 ## TL;DR
 M²-Occ addresses the problem of semantic occupancy prediction under incomplete multi-camera inputs. It proposes a Multi-view Masked Reconstruction (MMR) module to recover missing view features using overlapping regions of adjacent cameras, and a Feature Memory Module (FMM) to refine uncertain voxel features through class-level semantic prototypes, improving IoU by 4.93% under the missing rear-view setup. The significance of this work lies not only in the method itself but also in providing the first systematic study of occupancy prediction behavior under sensor failures.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 9007f06332fa8507
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoWorld 2: Learning Transferable Knowledge from Real-world Videos
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 9007f06332fa8507
 **Code**: https://VideoWorld2.github.io/ (Open source, includes data/models)  
 **Area**: World Models / Embodied AI / Learning from Unlabeled Videos  
 **Keywords**: World Models, Latent Dynamics Models, Video Diffusion Priors, Appearance-Action Decoupling, Long-horizon Manipulation  
+**Web**: [https://en.papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/](https://en.papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/)  
 
 ## TL;DR
 VideoWorld 2 proposes the "Dynamic-enhanced Latent Dynamics Model (dLDM)," which utilizes a pre-trained Video Diffusion Model (VDM) to handle appearance reconstruction. This forces latent codes to encode only task-relevant action dynamics, enabling the first-ever learning of transferable and executable long-horizon task knowledge from raw real-world videos. On a minute-level manual origami task, the 7-step continuous success rate improved from a 0% baseline to 68.8%, with the capability to transfer manipulation knowledge learned on Open-X to CALVIN.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a2891806c69d1ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # FAIR-Calib: Frontier-Aware Instability-Reweighted Calibration for Post-Training Quantization of Diffusion Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.06547](https://arxiv.org/abs/2606.06547)  
 **Code**: TBD  
 **Area**: Model Compression / Quantization  
-**Keywords**: Post-Training Quantization, Diffusion Large Language Models, W4A4, Calibration, KL Proxy Objective
+**Keywords**: Post-Training Quantization, Diffusion Large Language Models, W4A4, Calibration, KL Proxy Objective  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/](https://en.papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/)  
 
 ## TL;DR
 Addressing the "write-once, no-edit" vulnerability in Diffusion Large Language Models (dLLMs), FAIR-Calib utilizes a full-precision teacher to detect a "frontier-aware position prior." This prior is then applied as weights for layer-wise hidden-state MSE calibration. By specifically protecting boundary tokens that, once flipped by quantization errors, would be permanently locked and amplified, FAIR-Calib consistently outperforms existing quantization baselines under W4A4 on LLaDA and Dream.

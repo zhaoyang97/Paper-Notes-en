@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 125300f61bcce1ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Machine Learning for Heart Transplant Allocation Policy Optimization Should Account for Incentives
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 125300f61bcce1ef
 **Code**: None (Position Paper)  
 **Area**: Safety  
 **Keywords**: Organ Allocation, Incentive Alignment, Strategic Classification, Mechanism Design, RLHF  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/](https://en.papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/)  
 
 ## TL;DR
 This ICML 2026 position paper argues, using historical UNOS data, that the next-generation ML strategies for the U.S. heart transplant allocation system must model the incentive misalignment among "organ procurement organizations (OPOs), transplant centers, physicians, patients, and regulators" as a first-class citizen. It calls for integrating mechanism design, strategic classification, causal inference, and social choice into the ML pipeline; otherwise, even the strongest predictive models will be undermined by strategic behaviors during deployment.

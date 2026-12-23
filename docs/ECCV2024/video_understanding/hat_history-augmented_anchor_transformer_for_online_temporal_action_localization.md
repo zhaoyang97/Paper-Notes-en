@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd54347424d13e40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # HAT: History-Augmented Anchor Transformer for Online Temporal Action Localization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.06437](https://arxiv.org/abs/2408.06437)  
 **Code**: [https://github.com/sakibreza/ECCV24-HAT/](https://github.com/sakibreza/ECCV24-HAT/)  
 **Area**: Video Understanding  
-**Keywords**: Online Temporal Action Localization, Transformer, Historical Context, Egocentric Vision, Adaptive Focal Loss
+**Keywords**: Online Temporal Action Localization, Transformer, Historical Context, Egocentric Vision, Adaptive Focal Loss  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/](https://en.papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/)  
 
 ## TL;DR
 

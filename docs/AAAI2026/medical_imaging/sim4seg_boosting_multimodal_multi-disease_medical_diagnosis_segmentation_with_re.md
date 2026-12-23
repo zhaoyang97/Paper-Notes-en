@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83a2350f213e7c62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/sim4seg_boosting_multimodal_multi-disease_medical_diagnosis_segmentation_with_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/sim4seg_boosting_multimodal_multi-disease_medical_diagnosis_segmentation_with_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sim4Seg: Boosting Multimodal Multi-disease Medical Diagnosis Segmentation with Region-Aware Vision-Language Similarity Masks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06665](https://arxiv.org/abs/2511.06665)  
 **Code**: [https://github.com/SLR567/Sim4Seg](https://github.com/SLR567/Sim4Seg)  
 **Area**: Medical Imaging / Vision-Language Models
-**Keywords**: Medical Diagnosis Segmentation, Vision-Language Similarity, Chain-of-Thought Diagnosis, Multimodal Multi-disease, Test-Time Scaling
+**Keywords**: Medical Diagnosis Segmentation, Vision-Language Similarity, Chain-of-Thought Diagnosis, Multimodal Multi-disease, Test-Time Scaling  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/sim4seg_boosting_multimodal_multi-disease_medical_diagnosis_segmentation_with_re/](https://en.papernotes.org/AAAI2026/medical_imaging/sim4seg_boosting_multimodal_multi-disease_medical_diagnosis_segmentation_with_re/)  
 
 ## TL;DR
 

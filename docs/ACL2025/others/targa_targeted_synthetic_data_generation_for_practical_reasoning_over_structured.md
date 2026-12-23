@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 77c33ce3bf900e53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/targa_targeted_synthetic_data_generation_for_practical_reasoning_over_structured/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/targa_targeted_synthetic_data_generation_for_practical_reasoning_over_structured/) for clean math rendering, diagrams, and cross-venue search.
+
 # TARGA: Targeted Synthetic Data Generation for Practical Reasoning over Structured Data
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.19544](https://arxiv.org/abs/2412.19544)  
 **Code**: [https://github.com/cdhx/TARGA](https://github.com/cdhx/TARGA)  
 **Area**: Other  
-**Keywords**: Semantic parsing, Knowledge Base Question Answering (KBQA), Synthetic Data Generation, In-Context Learning, Structured Reasoning
+**Keywords**: Semantic parsing, Knowledge Base Question Answering (KBQA), Synthetic Data Generation, In-Context Learning, Structured Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/others/targa_targeted_synthetic_data_generation_for_practical_reasoning_over_structured/](https://en.papernotes.org/ACL2025/others/targa_targeted_synthetic_data_generation_for_practical_reasoning_over_structured/)  
 
 ## TL;DR
 

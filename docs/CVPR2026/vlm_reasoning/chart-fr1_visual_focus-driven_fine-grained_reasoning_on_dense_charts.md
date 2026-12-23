@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c8ae7925377bdeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/chart-fr1_visual_focus-driven_fine-grained_reasoning_on_dense_charts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/chart-fr1_visual_focus-driven_fine-grained_reasoning_on_dense_charts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chart-FR1: Visual Focus-Driven Fine-Grained Reasoning on Dense Charts
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1c8ae7925377bdeb
 **Code**: https://github.com/phkhub/Chart-FR1  
 **Area**: Multimodal VLM  
 **Keywords**: Chart Reasoning, Visual Focus, Reinforcement Learning, GRPO, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/chart-fr1_visual_focus-driven_fine-grained_reasoning_on_dense_charts/](https://en.papernotes.org/CVPR2026/vlm_reasoning/chart-fr1_visual_focus-driven_fine-grained_reasoning_on_dense_charts/)  
 
 ## TL;DR
 Targeting "High Information Density (HID) charts" with dense subplots and numerous legend annotations, Chart-FR1 explicitly anchors reasoning steps to OCR text and local bounding boxes using a `<focus>` tag (Focus-CoT). By employing Focus-GRPO with "Information Efficiency Reward + Adaptive KL Penalty" for reinforcement learning, it improves Qwen2.5-VL-7B by an average of 6.1% across five chart benchmarks, surpassing GPT-4o.

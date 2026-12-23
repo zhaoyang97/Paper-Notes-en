@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fb6359c68560e2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Block Boundaries: Anchor-based History-stable Decoding for Diffusion Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08964](https://arxiv.org/abs/2604.08964)  
 **Code**: [GitHub](https://github.com/zs1314/AHD)  
 **Area**: LLM Efficiency  
-**Keywords**: Diffusion Language Models, Semi-autoregressive Decoding, Cross-block Stable Tokens, Dynamic Anchors, Inference Acceleration
+**Keywords**: Diffusion Language Models, Semi-autoregressive Decoding, Cross-block Stable Tokens, Dynamic Anchors, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/](https://en.papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/)  
 
 ## TL;DR
 This paper proposes AHD (Anchor-based History-stable Decoding), a training-free, plug-and-play dynamic decoding strategy. By utilizing dynamic anchors to backtrack historical trajectories and identify cross-block stable tokens in diffusion LLMs, AHD achieves early unlocking. It reduces decoding steps by 80% on BBH while simultaneously improving performance by 3.67%.

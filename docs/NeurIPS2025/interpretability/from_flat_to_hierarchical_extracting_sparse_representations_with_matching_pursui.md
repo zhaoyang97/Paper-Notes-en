@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e213e4e100f551fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Flat to Hierarchical: Extracting Sparse Representations with Matching Pursuit
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2506.03093](https://arxiv.org/abs/2506.03093)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Sparse Autoencoders, Matching Pursuit, Hierarchical Representation, Interpretability, Conditional Orthogonality
+**Keywords**: Sparse Autoencoders, Matching Pursuit, Hierarchical Representation, Interpretability, Conditional Orthogonality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/](https://en.papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/)  
 
 ## TL;DR
 Proposes MP-SAE, which unrolls the classic Matching Pursuit algorithm into a sequential encoder for SAEs. By achieving conditional orthogonality through residual-guided greedy feature selection, it captures hierarchical structures, non-linearly accessible features, and cross-modal features that standard SAEs fail to detect, while natively supporting adaptive sparsity adjustment at inference time.

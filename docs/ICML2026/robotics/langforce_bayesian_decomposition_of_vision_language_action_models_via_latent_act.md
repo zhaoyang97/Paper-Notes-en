@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2841b9a7d9922f44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangForce: Bayesian Decomposition of Vision-Language-Action Models via Latent Action Queries
 
 **Conference**: ICML 2026
 **arXiv**: [2601.15197](https://arxiv.org/abs/2601.15197)  
 **Code**: The paper notes "Code and videos are available," but the actual repository URL is not provided.  
 **Area**: Robotics / Embodied AI / VLA
-**Keywords**: VLA, visual shortcuts, Bayesian decomposition, latent action queries, pointwise mutual information
+**Keywords**: VLA, visual shortcuts, Bayesian decomposition, latent action queries, pointwise mutual information  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/](https://en.papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/)  
 
 ## TL;DR
 LangForce formulates the VLA policy as a Bayesian decomposition $\pi(a\mid v,\ell)=p(\ell\mid a,v)\,p(a\mid v)/p(\ell\mid v)$. By introducing learnable Latent Action Queries, it executes both "vision-only" and "vision+language" branches using a single set of VLM weights. It explicitly penalizes "visual shortcuts" by maximizing the log-likelihood ratio between actions and instructions, achieving an 11.3 percentage point absolute improvement over the QwenGR00T baseline on SimplerEnv.

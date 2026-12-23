@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c372890b0b33b37f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/remote_sensing/perceive_act_and_correct_confidence_is_not_enough_for_hyperspectral_classificati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/remote_sensing/perceive_act_and_correct_confidence_is_not_enough_for_hyperspectral_classificati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceive, Act and Correct: Confidence Is Not Enough for Hyperspectral Classification
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10068](https://arxiv.org/abs/2511.10068)  
 **Code**: To be confirmed  
 **Area**: Remote Sensing / Hyperspectral Classification
-**Keywords**: hyperspectral, semi-supervised, uncertainty, pseudo-label, evidential deep learning
+**Keywords**: hyperspectral, semi-supervised, uncertainty, pseudo-label, evidential deep learning  
+**Web**: [https://en.papernotes.org/AAAI2026/remote_sensing/perceive_act_and_correct_confidence_is_not_enough_for_hyperspectral_classificati/](https://en.papernotes.org/AAAI2026/remote_sensing/perceive_act_and_correct_confidence_is_not_enough_for_hyperspectral_classificati/)  
 
 ## TL;DR
 

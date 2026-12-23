@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88d2045528b24408
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are LLMs Really Not Knowledgeable? Mining the Submerged Knowledge in LLMs' Memory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gvUufgeJvV](https://openreview.net/forum?id=gvUufgeJvV)  
 **Code**: https://github.com/taoxj2001/Hits_at_k  
 **Area**: LLM Evaluation / Knowledge Probing / Factual QA  
-**Keywords**: Parametric Knowledge, Storage-Expression Gap, Hits@k, Decoding Inhibition, Hallucination
+**Keywords**: Parametric Knowledge, Storage-Expression Gap, Hits@k, Decoding Inhibition, Hallucination  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/](https://en.papernotes.org/ICLR2026/llm_evaluation/are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/)  
 
 ## TL;DR
 This paper argues that when LLMs fail QA tasks or respond with "unsure," it is often not because the knowledge is missing from the parameters, but because it is "submerged" and not expressed. It proposes the Hits@k metric to demonstrate that correct answers frequently reside within the top-k logits but are not selected (e.g., LLaMA3-8B achieves only 17.2% Hits@1 on DBpedia but 57.9% Hits@5). It further reveals that the prevalent "allow unsure" prompting paradigm actively suppresses low-confidence correct answers.

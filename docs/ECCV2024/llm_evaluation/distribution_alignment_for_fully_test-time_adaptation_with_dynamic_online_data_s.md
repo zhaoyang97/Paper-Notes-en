@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8203b3654bef2b46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution Alignment for Fully Test-Time Adaptation with Dynamic Online Data Streams
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12128](https://arxiv.org/abs/2407.12128)  
 **Code**: [Yes](https://github.com/WZq975/DA-TTA)  
 **Area**: LLM Evaluation  
-**Keywords**: Test-Time Adaptation, Distribution Alignment, Non-i.i.d., Domain Shift, Batch Normalization
+**Keywords**: Test-Time Adaptation, Distribution Alignment, Non-i.i.d., Domain Shift, Batch Normalization  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/](https://en.papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/)  
 
 ## TL;DR
 

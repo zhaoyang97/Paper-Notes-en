@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ad20e37ce7a1943
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kinetic Langevin Diffusion for Crystalline Materials Generation
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.03602](https://arxiv.org/abs/2507.03602)  
 **Code**: None  
 **Area**: Computational Biology  
-**Keywords**: Crystal material generation, Langevin diffusion, hypertorus, equivariance, structure prediction
+**Keywords**: Crystal material generation, Langevin diffusion, hypertorus, equivariance, structure prediction  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/](https://en.papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/)  
 
 ## TL;DR
 KLDM proposes using Kinetic Langevin Diffusion to address the issue of fractional atomic coordinates residing on a hypertorus in crystal material generation. By introducing an auxiliary velocity variable, the diffusion process is shifted to a flat Euclidean space while preserving periodic translational symmetry, achieving competitive performance on crystal structure prediction and de novo generation tasks.

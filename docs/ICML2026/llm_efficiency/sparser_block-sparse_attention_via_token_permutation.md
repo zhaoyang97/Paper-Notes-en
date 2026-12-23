@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9705f052ff6603cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/sparser_block-sparse_attention_via_token_permutation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/sparser_block-sparse_attention_via_token_permutation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparser Block-Sparse Attention via Token Permutation
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.21270](https://arxiv.org/abs/2510.21270)  
 **Code**: https://github.com/xinghaow99/pbs-attn (Available)  
 **Area**: LLM Efficiency / Long Context / Sparse Attention  
-**Keywords**: Block-Sparse Attention, Token Permutation, Long-Context Prefilling, FlashAttention, Heavy Hitter
+**Keywords**: Block-Sparse Attention, Token Permutation, Long-Context Prefilling, FlashAttention, Heavy Hitter  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/sparser_block-sparse_attention_via_token_permutation/](https://en.papernotes.org/ICML2026/llm_efficiency/sparser_block-sparse_attention_via_token_permutation/)  
 
 ## TL;DR
 This paper proposes PBS-Attn, which leverages the permutation invariance of attention to reorder keys within segments based on "global importance." This gathers scattered heavy hitters into continuous high-density blocks before performing block-sparse computation, achieving up to 2.75x end-to-end acceleration for long-context prefilling while maintaining accuracy nearly equal to full attention.

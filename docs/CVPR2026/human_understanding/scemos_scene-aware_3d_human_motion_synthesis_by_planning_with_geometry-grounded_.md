@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b3a01be755f900b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceMoS: Scene-Aware 3D Human Motion Synthesis by Planning with Geometry-Grounded Tokens
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b3a01be755f900b0
 **Code**: https://anindita127.github.io/SceMoS  
 **Area**: Human Understanding  
 **Keywords**: Scene-aware motion synthesis, human-scene interaction, BEV, height map, geometry-grounded tokenization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/](https://en.papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/)  
 
 ## TL;DR
 SceMoS replaces expensive 3D voxel/point cloud supervision with two lightweight 2D scene cues—DINOv2 features from Birds-Eye-View (BEV) for global semantic planning and local 2D height maps to embed surface physics directly into the motion token vocabulary. It achieves SOTA motion realism and contact accuracy on TRUMANS while reducing trainable scene encoding parameters by an order of magnitude (~4M vs. ~50M).

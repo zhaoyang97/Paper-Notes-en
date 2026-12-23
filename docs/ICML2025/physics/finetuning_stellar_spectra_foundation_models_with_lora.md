@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8d499eb98f0f20f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/finetuning_stellar_spectra_foundation_models_with_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/finetuning_stellar_spectra_foundation_models_with_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finetuning Stellar Spectra Foundation Models with LoRA
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.20972](https://arxiv.org/abs/2507.20972)  
 **Code**: None  
 **Area**: AI4Science / Astrophysics  
-**Keywords**: LoRA, Foundation Models, Stellar Spectra, Cross-Survey Adaptation, Few-Shot Learning
+**Keywords**: LoRA, Foundation Models, Stellar Spectra, Cross-Survey Adaptation, Few-Shot Learning  
+**Web**: [https://en.papernotes.org/ICML2025/physics/finetuning_stellar_spectra_foundation_models_with_lora/](https://en.papernotes.org/ICML2025/physics/finetuning_stellar_spectra_foundation_models_with_lora/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0dd5dd9d559ac88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/egothinker_unveiling_egocentric_reasoning_with_spatiotempora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/egothinker_unveiling_egocentric_reasoning_with_spatiotempora/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoThinker: Unveiling Egocentric Reasoning with Spatio-Temporal CoT
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23569](https://arxiv.org/abs/2510.23569)  
 **Code**: [https://github.com/InternRobotics/EgoThinker](https://github.com/InternRobotics/EgoThinker)  
 **Area**: Embodied Intelligence / Egocentric Video Understanding
-**Keywords**: Egocentric video, chain-of-thought reasoning, hand-object grounding, GRPO reinforcement fine-tuning, large-scale dataset
+**Keywords**: Egocentric video, chain-of-thought reasoning, hand-object grounding, GRPO reinforcement fine-tuning, large-scale dataset  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/egothinker_unveiling_egocentric_reasoning_with_spatiotempora/](https://en.papernotes.org/NeurIPS2025/robotics/egothinker_unveiling_egocentric_reasoning_with_spatiotempora/)  
 
 ## TL;DR
 

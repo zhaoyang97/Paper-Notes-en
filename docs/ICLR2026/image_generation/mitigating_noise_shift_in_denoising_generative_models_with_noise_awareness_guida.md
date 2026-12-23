@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f2011d7f52f32c49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/mitigating_noise_shift_in_denoising_generative_models_with_noise_awareness_guida/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/mitigating_noise_shift_in_denoising_generative_models_with_noise_awareness_guida/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Noise Shift in Denoising Generative Models with Noise Awareness Guidance
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f2011d7f52f32c49
 **Code**: [https://github.com/KlingAIResearch/noise-awareness-guidance](https://github.com/KlingAIResearch/noise-awareness-guidance)  
 **Area**: Image Generation / Diffusion Models / Sampling Correction  
 **Keywords**: Diffusion Models, Flow Matching, noise shift, classifier-free guidance, sampling trajectory correction, ImageNet generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/mitigating_noise_shift_in_denoising_generative_models_with_noise_awareness_guida/](https://en.papernotes.org/ICLR2026/image_generation/mitigating_noise_shift_in_denoising_generative_models_with_noise_awareness_guida/)  
 
 ## TL;DR
 The authors observe that the noise levels encoded in the intermediate states of diffusion/flow models systematically bias toward "larger" values during sampling (termed **noise shift**). They propose **Noise Awareness Guidance (NAG)**—a classifier-free guidance applied along the "noise condition" axis rather than the "class condition" axis. This pulls deviated trajectories back to the intended noise schedule, significantly enhancing generation quality.

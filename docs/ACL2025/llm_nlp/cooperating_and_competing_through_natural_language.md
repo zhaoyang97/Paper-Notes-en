@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: e691e6b78b7b4f0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cooperating_and_competing_through_natural_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cooperating_and_competing_through_natural_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cooperating and Competing Through Natural Language
 
 **Conference**: ACL 2025  
 **Area**: Other  
-**Keywords**: Natural Language Games, Cooperation and Competition, Multi-agent Dialogue, Language Strategies, Social Interaction
+**Keywords**: Natural Language Games, Cooperation and Competition, Multi-agent Dialogue, Language Strategies, Social Interaction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cooperating_and_competing_through_natural_language/](https://en.papernotes.org/ACL2025/llm_nlp/cooperating_and_competing_through_natural_language/)  
 
 ## TL;DR
 This paper investigates the cooperative and competitive behaviors of LLM agents in natural language interaction environments. By designing multi-player game scenarios, it analyzes how linguistic strategies (such as persuasion, deception, and negotiation) affect game outcomes, revealing the emergent strategic capabilities and limitations of LLMs in social interactions.

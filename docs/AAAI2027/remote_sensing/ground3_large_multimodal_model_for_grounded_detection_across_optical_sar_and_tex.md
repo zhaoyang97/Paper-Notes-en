@@ -13,12 +13,16 @@ date: 2026-12-10
 content_hash: b86f1d25af1e9ae1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/remote_sensing/ground3_large_multimodal_model_for_grounded_detection_across_optical_sar_and_tex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/remote_sensing/ground3_large_multimodal_model_for_grounded_detection_across_optical_sar_and_tex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities
 
 **Conference**: AAAI 2027 (acceptance author-reported only; not independently verified)  
 **arXiv**: [2612.11050](https://arxiv.org/abs/2612.11050)  
 **Area**: Remote Sensing  
 **Keywords**: multimodal grounding, civilian remote sensing, cross-sensor representations, aggregate evaluation, token compression  
+**Web**: [https://en.papernotes.org/AAAI2027/remote_sensing/ground3_large_multimodal_model_for_grounded_detection_across_optical_sar_and_tex/](https://en.papernotes.org/AAAI2027/remote_sensing/ground3_large_multimodal_model_for_grounded_detection_across_optical_sar_and_tex/)  
 
 ## TL;DR
 Ground3 represents image examples and category names in a unified vision-language model, scoring 76.9% overall F1 for visual references and 75.6% for text references in the trained-model comparison on Ground3-Bench.

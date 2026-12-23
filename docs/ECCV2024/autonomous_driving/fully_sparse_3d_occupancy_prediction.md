@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05f60689c74b187a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fully Sparse 3D Occupancy Prediction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.17118](https://arxiv.org/abs/2312.17118)  
 **Code**: [GitHub](https://github.com/MCG-NJU/SparseOcc)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Occupancy, Sparse Network, Mask Transformer, Evaluation Metric, BEV Perception
+**Keywords**: 3D Occupancy, Sparse Network, Mask Transformer, Evaluation Metric, BEV Perception  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/](https://en.papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/)  
 
 ## TL;DR
 

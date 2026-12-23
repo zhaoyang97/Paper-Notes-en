@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2947a18b4ffbecf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 2947a18b4ffbecf0
 **Code**: TBD  
 **Area**: Robotics / Cross-Embodiment Vision-Language-Action  
 **Keywords**: Cross-embodiment robotics, VLA, soft prompt, flow matching, robot pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/](https://en.papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/)  
 
 ## TL;DR
 X-VLA encodes hardware and collection variances from each robot data source into a set of learnable soft prompts. Combined with a concise Transformer + flow matching action generation framework, it achieves robust cross-embodiment adaptation after pre-training on large-scale heterogeneous robot data.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a34168c60fb35ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # iSegMan: Interactive Segment-and-Manipulate 3D Gaussians
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.11934](https://arxiv.org/abs/2505.11934)  
 **Code**: [https://zhao-yian.github.io/iSegMan](https://zhao-yian.github.io/iSegMan)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Interactive Segmentation, Scene Manipulation, Epipolar Constraint, SAM
+**Keywords**: 3D Gaussian Splatting, Interactive Segmentation, Scene Manipulation, Epipolar Constraint, SAM  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/](https://en.papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/)  
 
 ## TL;DR
 iSegMan proposes an interactive 3DGS segmentation and manipulation framework that requires no scene-specific training. It achieves precise 3D region control via Epipolar-guided Interaction Propagation (EIP) and Visibility-based Gaussian Voting (VGV), paired with a comprehensive manipulation toolbox supporting various functions such as semantic editing, colormapping, scaling, copying-and-pasting, combining, and deleting.

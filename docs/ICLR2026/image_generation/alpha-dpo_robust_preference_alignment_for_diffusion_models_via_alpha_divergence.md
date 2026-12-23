@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 672ccac61b1ff67c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\alpha$-DPO: Robust Preference Alignment for Diffusion Models via $\alpha$ Divergence
 
 **Conference**: ICLR 2026  
 **Code**: [github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026](https://github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026)  
 **Area**: image_generation  
 **Keywords**: Diffusion-DPO, Preference Alignment, Noise Robustness, $\alpha$-divergence, mode-seeking, dynamic scheduling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/](https://en.papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/)  
 
 ## TL;DR
 This paper demonstrates from a distribution matching perspective that Diffusion-DPO is equivalent to minimizing the forward KL divergence and is therefore naturally sensitive to noisy preference pairs. It proposes replacing FKL with $\alpha$-divergence combined with a dynamic $\alpha$ schedule, making diffusion model preference alignment significantly more robust under label-flipping noise.
